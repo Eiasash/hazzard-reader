@@ -41,9 +41,7 @@ Extrinsic nutritional and social vulnerabilities compound these intrinsic immune
 | Vitamin D deficiency | Documented deficiency | Linked to TB, *C. difficile*, and SARS-CoV-2 |
 | Routine supplements | Normal vitamin levels or high protein | No consistent infection prevention |
 
-Replete documented micronutrient deficiencies, such as vitamin D. Low vitamin D links to TB, *Clostridioides difficile*, and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). High-protein supplements have not consistently prevented infection, and minimal data support supplementing normal vitamin levels.
-
-> Current practice (not the book): Systemic inflammation lowers serum albumin independently. Low albumin alone cannot diagnose malnutrition — Harrison 22e, p. 2621, 2025.
+Replete documented micronutrient deficiencies, such as vitamin D. Low vitamin D links to TB, *Clostridioides difficile*, and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). High-protein supplements have not consistently prevented infection, and minimal data support supplementing normal vitamin levels. Inflammation also lowers serum albumin, so a low value alone does not diagnose malnutrition<span class="study-source-link"> (Hazzard p. 406; Harrison 22e, p. 2621, 2025)</span>.
 
 ### Socioeconomic and long-term care risk
 
@@ -68,9 +66,7 @@ Long-term care (LTC) facilities amplify infections through close contact among f
 
 Serious infections often present atypically as worsening chronic comorbidities or nonspecific functional and cognitive decline. Localized signs such as dysuria or cough are often absent. Compare mental status, oral intake, and daily function against the patient's baseline.
 
-Frail older adults often keep lower basal temperatures (<37 °C) and mount blunted inflammatory responses. Conventional **fever (≥38 °C) is absent in up to one-third** of older adults with serious infection. This absence delays treatment.
-
-> Current practice (not the book): In long-term care, evaluate oral temperature >37.8 °C once or >37.2 °C repeatedly. Also evaluate rectal >37.5 °C repeatedly or >1.1 °C above baseline. — Revised McGeer criteria (Stone et al.), 2012, adopting the IDSA long-term care fever guideline (2008).
+Frail older adults often keep lower basal temperatures (<37 °C) and mount blunted inflammatory responses. Conventional **fever (≥38 °C) is absent in up to one-third** of older adults with serious infection. This absence delays treatment. In long-term care, count as fever one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (Hazzard p. 1705; revised McGeer criteria, 2012)</span>.
 
 ### Culture stewardship
 
@@ -85,9 +81,7 @@ Practice **culture stewardship** by almost universally avoiding surface wound sw
 | Body temperature | Baseline <37 °C; fever ≥38 °C absent in ≤1/3 | Compare with baseline; apply long-term care thresholds |
 | Skin or pressure ulcer | Surface is always colonized | Almost universally avoid surface wound swabs |
 | Chronic urinary catheter | ASB is ubiquitous | Avoid routine cultures without urinary or systemic signs |
-| Isolated delirium or falls | May reflect dehydration or drug toxicity | Observe closely if urinary and systemic signs are absent |
-
-> Current practice (not the book): In older adults with bacteriuria and isolated delirium or a fall, without urinary or systemic signs, look for other causes and observe rather than give antibiotics. — IDSA asymptomatic bacteriuria guideline, 2019.
+| Bacteriuria with isolated delirium or a fall | May reflect dehydration or drug toxicity | Without urinary or systemic signs, look for other causes and observe, no antibiotics<span class="study-source-link"> (IDSA, 2019)</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668–1669</a>, <a href="?chapter=104#p1671">p. 1671</a></p>
 
@@ -150,9 +144,7 @@ Reassess with culture data, consider OPAT or oral step-down, and align with adva
 
 Early 30-day sepsis mortality is **50% higher** in adults older than 65 years than in younger adults. Poor physiologic reserve and multimorbidity drive this excess, and gram-negative bacilli from gastrointestinal or genitourinary sources are more common in older adults. Early sepsis is hard to recognize and manage in nursing homes because presentation is nonspecific and stat laboratories, intravenous antibiotics, and pharmacy services are lacking.
 
-Start broad empiric antimicrobials promptly, especially with MDRO risks like LTC devices or colonization. De-escalate therapy once culture results return. For septic shock without a clear focus, pair IV vancomycin with imipenem-cilastatin, meropenem, or piperacillin-tazobactam. Consider intravenous immunoglobulin (IVIG) and added clindamycin if streptococcal toxic shock syndrome is suspected.
-
-> Current practice (not the book): Give antimicrobials immediately, ideally within 1 hour, for septic shock or probable sepsis; for possible sepsis without shock, investigate rapidly and give them within 3 hours if concern persists. Draw blood cultures without delaying therapy. An initial mean arterial pressure of 60 to 65 mm Hg is suggested at age 65 or older. — Surviving Sepsis Campaign guidelines, 2026.
+Start broad empiric antimicrobials immediately, ideally within 1 hour, in septic shock or probable sepsis, with extra breadth for MDRO risks like LTC devices or colonization<span class="study-source-link"> (Surviving Sepsis Campaign, 2026)</span>. Draw blood cultures first without delaying treatment, and de-escalate once results return. For septic shock without a clear focus, pair IV vancomycin with imipenem-cilastatin, meropenem, or piperacillin-tazobactam. Consider intravenous immunoglobulin (IVIG) and added clindamycin if streptococcal toxic shock syndrome is suspected. In possible sepsis without shock, investigate rapidly and start antimicrobials within 3 hours if concern persists. In septic shock at age 65 or older, aim first for a mean arterial pressure of 60 to 65 mm Hg<span class="study-source-link"> (Surviving Sepsis Campaign, 2026)</span>.
 
 Sepsis also leaves lasting disability in older survivors. In one study, moderate-to-severe cognitive impairment rose from 6% to nearly 17%. Many develop new declines in activities of daily living (ADLs) and instrumental activities of daily living (IADLs). About 40% of survivors older than 65 years required LTC admission, versus 15% of younger survivors.
 
@@ -177,9 +169,9 @@ Leukocytosis, younger adults | 60% | p. 1671
 |---|---|---|
 | Native valve | Vancomycin + ceftriaxone | Severe penicillin allergy: vancomycin + gentamicin, or daptomycin alone |
 | Prosthetic valve or cardiac device | Vancomycin + gentamicin | Rifampin may be added once the pathogen is identified and bacteremia is reduced |
-| Prophylaxis indications | Same indications across ages | Age alone never changes endocarditis prophylaxis |
+| Prophylaxis indications | Same indications across ages | Age alone never changes endocarditis prophylaxis; clindamycin is no longer advised for it<span class="study-source-link"> (Harrison 22e, p. 1048, 2025; ESC, 2023)</span> |
 
-> Current practice (not the book): Add cefepime for culture-pending prosthetic-valve endocarditis when the valve has been in place ≤1 year. Reserve dental prophylaxis for the highest-risk cardiac conditions, do not use clindamycin, and omit routine gastrointestinal or genitourinary prophylaxis; it may be considered only in the highest-risk patients — Harrison 22e, p. 1045, 2025; European Society of Cardiology (ESC) endocarditis guideline, 2023.
+> Current practice (not the book): Exam: vancomycin plus gentamicin for any prosthetic valve. Now: vancomycin, gentamicin and cefepime in the valve's first year; after that vancomycin and ceftriaxone, which a past basic question also keys. <span class="study-source-link">— Harrison 22e, p. 1045, 2025</span>
 
 ### Prosthetic device and prosthetic joint infections
 
@@ -199,9 +191,9 @@ In clinically stable patients, **withhold empiric antibiotics** before sampling.
 | Retention with suppression | Stable >3 wk/30 d; life expectancy <5 years or no surgery | Debridement/aspiration + 2–6 wk IV, then prolonged/lifelong oral | Suppression |
 | Palliative care | Curative surgery unsuitable | Lifelong oral antibiotics; consider amputation if needed | Pain relief; prevent sepsis |
 
-Prophylaxis around dental, gastrointestinal, or genitourinary procedures is recommended for prosthetic heart valves and, by extrapolation, vascular grafts (particularly in the first 12 to 24 months), yet even there the evidence is thin. Evidence is even weaker for prosthetic joints. Historical advice (2012, American Dental Association) was to consider prophylaxis for high-risk joints: placed within 2 years, in immunosuppressed patients (including diabetes, rheumatoid arthritis, or malnourishment), or after prior joint infection.
+In the book, prophylaxis around dental, gastrointestinal, or genitourinary procedures is recommended for prosthetic heart valves and, by extrapolation, vascular grafts (particularly in the first 12 to 24 months), yet even there the evidence is thin. Evidence is even weaker for prosthetic joints. Historical advice (2012, American Dental Association) was to consider prophylaxis for high-risk joints: placed within 2 years, in immunosuppressed patients (including diabetes, rheumatoid arthritis, or malnourishment), or after prior joint infection.
 
-> Current practice (not the book): Periprosthetic joint timing is <3 weeks acute hematogenous or ≤30 days early postinterventional. Timing >3 weeks is chronic. In general, dental prophylaxis is not recommended for prosthetic joints — Harrison 22e, pp. 1065–1066, 2025; American Dental Association (Sollecito et al.), 2015.
+> Current practice (not the book): Exam: with a prosthetic valve, prophylaxis before dental, gastrointestinal and genitourinary procedures; consider it for high-risk joints. Now: before dental work only (also a past exam key), and generally not for joints. <span class="study-source-link">— Harrison 22e, p. 1048, 2025; American Dental Association, 2015</span>
 
 ### Empiric antimicrobial regimens across common syndromes
 
@@ -231,11 +223,9 @@ In Hazzard, recently hospitalized patients with severe pneumonia and prior CDI w
 
 Special adjustments guide empiric coverage across major syndromes. Cover *Pseudomonas aeruginosa* during inpatient CAP in structural lung disease or severe COPD. Severe chronic obstructive pulmonary disease (COPD) means forced expiratory volume in 1 second (FEV₁) <30% predicted. Add ampicillin for *Listeria* in meningitis after age 50.
 
-Avoid antibiotics in Shiga-toxin diarrhea. Antibiotics risk triggering hemolytic uremic syndrome (HUS) or thrombotic thrombocytopenic purpura (TTP). Neuropathic ulcers without inflammation need no antibiotics. Uncomplicated mild-to-moderate cellulitis can receive single-dose dalbavancin or oritavancin without admission.
+Avoid antibiotics in Shiga-toxin diarrhea. Antibiotics risk triggering hemolytic uremic syndrome (HUS) or thrombotic thrombocytopenic purpura (TTP). Neuropathic ulcers without inflammation need no antibiotics. Uncomplicated mild-to-moderate cellulitis can receive single-dose dalbavancin or oritavancin without admission. For cystitis, fosfomycin and pivmecillinam are further options, and nitrofurantoin is avoided when creatinine clearance is below 30 mL/min; none of the three treats pyelonephritis<span class="study-source-link"> (Harrison 22e, pp. 1093–1094, 2025)</span>. Reduce the TMP-SMX dose at a creatinine clearance of 15 to 29 mL/min and avoid it below that<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. In severe pneumonia not caused by influenza, consider a systemic corticosteroid, which European guidance limits to patients in shock<span class="study-source-link"> (ATS, 2025; ERS/ESICM, 2023)</span>.
 
-> Current practice (not the book): For clinically stable immunocompetent adults with nonsevere community-acquired pneumonia (CAP), suggest <5 days of antibiotics (minimum 3 days), weakening for recent hospitalization, long-term care residence, underlying lung disease, or pathogens requiring longer therapy. Treat severe CAP ≥5 days, and consider systemic steroids in severe non-viral CAP (European guidance limits steroids to patients with shock). <span class="study-source-link">— ATS community-acquired pneumonia guideline, 2025; ERS/ESICM/ESCMID/ALAT severe CAP guideline, 2023</span>
-
-> Current practice (not the book): Avoid nitrofurantoin if creatinine clearance is <30 mL/min. Adjust TMP-SMX at 15 to 29 mL/min (avoid <15 mL/min). Fosfomycin and pivmecillinam are further first-line cystitis options; like nitrofurantoin, fosfomycin reaches low renal tissue levels and is not used for pyelonephritis — Harrison 22e, p. 1093, 2025; AGS Beers Criteria, 2023.
+> Current practice (not the book): Exam: 5 days for outpatient pneumonia, 5 to 7 days in hospital. Now: at least 3 but under 5 days once stable; 5 or more if severe. <span class="study-source-link">— ATS, 2025</span>
 
 Table 104-1 (p. 1672): first antibiotic choice and key comments for each outpatient, inpatient and hospital-acquired infection.
 
@@ -286,17 +276,17 @@ First-line nonfulminant therapy drops metronidazole and favors oral vancomycin. 
 - **Fulminant CDI (escalation trigger):** **hypotension, shock, ileus, or toxic megacolon** → escalate immediately to **enteral vancomycin 500 mg every 6 hours + IV metronidazole 500 mg every 8 hours** (add rectal vancomycin for ileus) and call surgery early.
 - **Recurrent & safety trap:** treat relapse with vancomycin taper or FMT (80%–90% cure); **avoid antiperistaltics** (loperamide/opiates) and never rely on stopping the inciting antibiotic alone.
 
-> Current practice (not the book): Fidaxomicin 200 mg twice daily (10 days) is preferred over oral vancomycin. Fulminant disease adds rectal vancomycin for ileus. — European Society of Clinical Microbiology and Infectious Diseases (ESCMID) C. difficile guideline, 2021; IDSA/SHEA focused update, 2021.
+> Current practice (not the book): Exam: oral vancomycin first for a nonfulminant episode. Now: fidaxomicin 200 mg twice daily for 10 days first, with oral vancomycin as the acceptable alternative. <span class="study-source-link">— IDSA/SHEA, 2021; AGA, 2026</span>
 
 <span data-exam-ids="mcq-1eb064d03b4a7940c7ca9ab5" data-exam-read-page="1675" data-reader-metadata="exam"></span><a id="cdi-recurrence-prevention"></a>
 
 ### Relapse and secondary prevention
 
-Relapse occurs in 15% to 30% of treated patients overall and is **much higher after age 65**. Treat first recurrences with a prolonged oral vancomycin taper or fidaxomicin. For multiple recurrences, FMT achieves an 80% to 90% cure rate.
+Relapse occurs in 15% to 30% of treated patients overall and is **much higher after age 65**. Treat first recurrences with a prolonged oral vancomycin taper or fidaxomicin. For multiple recurrences, FMT achieves an 80% to 90% cure rate; offer it after treating the second recurrence<span class="study-source-link"> (AGA, 2026)</span>.
 
-Some high-risk patients with recent CDI need subsequent systemic antibiotics without diarrhea. Per Hazzard, **oral vancomycin prophylaxis** cuts recurrence from 26% to 4% in this setting. Hazzard also describes passive antibody given before later antibiotics as protective for up to 6 months.
+Some high-risk patients with recent CDI need subsequent systemic antibiotics without diarrhea. Per Hazzard, **oral vancomycin prophylaxis** cuts recurrence from 26% to 4% in this setting. Hazzard also describes passive antibody given before later antibiotics as protective for up to 6 months, and finds too few data on probiotics, which are now not advised<span class="study-source-link"> (AGA, 2026)</span>.
 
-> Current practice (not the book): Guidelines advise against routine vancomycin or probiotic prophylaxis during systemic antibiotics. Offer microbiota restoration therapy after a second recurrence. Bezlotoxumab was given during treatment of an active episode and has since been discontinued. <span class="study-source-link">— AGA C. difficile clinical practice update, 2026; ESCMID C. difficile guideline, 2021; FDA Drug Shortages, 2025</span>
+> Current practice (not the book): Exam: oral vancomycin or the passive antibody during later antibiotics; a past question also credited no prophylaxis. Now: no routine vancomycin prophylaxis, and the antibody (bezlotoxumab) is discontinued. <span class="study-source-link">— AGA, 2026; FDA, 2026</span>
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1672">Hazzard pp. 1672–1673</a>, <a href="?chapter=104#p1675">p. 1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · Harrison 22e, pp. 1084–1086 (recurrence 15–30%) · IDSA/SHEA 2017 (severity cutoffs, doses) · ESCMID 2021 · <a href="https://doi.org/10.1016/j.cmi.2021.09.038">European Society of Clinical Microbiology and Infectious Diseases (ESCMID) C. difficile guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-9314de1137fde9d2d0386670,mcq-f487d5826d3f57bd7350d653,mcq-a7798f290b31f35764fbf6d8,mcq-2f8468da786ef8f8b77c15fe">Asked 5x · 2026, 2025, 2023, 2022, 2020</a></p>
@@ -337,7 +327,7 @@ Standard active TB regimens do not change with age. However, adverse reactions i
 
 Fever of unknown origin (FUO) means fever >38.3 °C lasting **at least 3 weeks**. It remains undiagnosed after 1 week of evaluation, and this 3-week rule never shortens with age.
 
-> Current practice (not the book): Modern criteria require fever ≥38.3 °C on at least two occasions over ≥3 weeks in immunocompetent patients, undiagnosed after obligatory baseline tests. A negative positron emission tomography (PET) scan does not exclude giant cell arteritis limited to the temporal arteries, so temporal artery biopsy is still advised from age 55. Threatened vision loss calls for immediate glucocorticoids, conditionally as intravenous pulses — Harrison 22e, pp. 149, 153, 2025; ACR/Vasculitis Foundation GCA guideline, 2021.
+> Current practice (not the book): Exam: above 38.3 °C for at least 3 weeks, undiagnosed after 1 week of evaluation. Now: at least twice over that time, undiagnosed after a fixed set of baseline tests. <span class="study-source-link">— Harrison 22e, p. 149, 2025</span>
 
 Pooled cohorts identify a cause in 87% of older adults, leaving 13% undiagnosed. Autoimmune disease rises sharply after age 60, causing **nearly 1 in 4** FUOs. Systemic lupus erythematosus (SLE), common in young adults, is essentially absent in older cohorts.
 
@@ -353,7 +343,7 @@ Giant cell arteritis (GCA) causes nearly 1 in 6 FUOs at age 60 or older. GCA is 
 | Other causes | 5% | Pulmonary embolism (PE) and drug fever |
 | No diagnosis | 13% | Remains undiagnosed after workup |
 
-> Current practice (not the book): In Western cohorts, noninfectious inflammatory diseases outrank infections as the most common cause of fever of unknown origin, whereas infections remain the leading cause in non-Western cohorts including the Middle East and Asia. <span class="study-source-link">— Harrison 22e, pp. 149–150, 2025</span>
+Infections lead in these older adults and in non-Western cohorts, whereas noninfectious inflammatory diseases lead in Western cohorts<span class="study-source-link"> (Harrison 22e, p. 150, 2025)</span>.
 
 ### Diagnostic evaluation
 
@@ -369,7 +359,7 @@ Drug fever is common in older adults. **Deep venous thrombosis (DVT)**, with or 
 | Inflammatory, immune, infectious | Erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), IGRA, human immunodeficiency virus (HIV) serology, creatine kinase, antinuclear antibodies (ANAs), serum protein electrophoresis (SPEP) |
 | Basic and cross-sectional imaging | Chest radiograph; then chest, abdominal, and pelvic computed tomography (CT) if unrevealing |
 
-When the **ESR is elevated**, consider temporal artery biopsy even without cranial symptoms or physical findings. ¹⁸F-FDG-PET/CT outperforms tagged white-cell or gallium scans. Small studies show temporal, maxillary, or vertebral artery uptake in 64% to 82% of GCA cases. Corticosteroids given beyond a few days sharply lower ¹⁸F-FDG-PET/CT and biopsy sensitivity.
+When the **ESR is elevated**, consider temporal artery biopsy even without cranial symptoms or physical findings. ¹⁸F-FDG-PET/CT outperforms tagged white-cell or gallium scans. Small studies show temporal, maxillary, or vertebral artery uptake in 64% to 82% of GCA cases, so a negative scan does not exclude GCA and temporal artery biopsy is still advised<span class="study-source-link"> (Harrison 22e, p. 153, 2025)</span>. Corticosteroids given beyond a few days sharply lower ¹⁸F-FDG-PET/CT and biopsy sensitivity, but when GCA threatens vision start them at once, before the biopsy<span class="study-source-link"> (Hazzard p. 1605; ACR, 2021)</span>.
 
 **Algorithm — diagnostic evaluation of fever of unknown origin in older adults (pp. 1675–1676)**
 
@@ -398,19 +388,17 @@ Novel vaccine platforms overcome immune senescence with higher antigen doses, ad
 | COVID-19 | mRNA SARS-CoV-2 (viral-carrier vaccines also exist) | mRNA: ≥90% efficacy overall (>80% in frail older adults) |
 | Pneumococcal (Israel) | Single 20-valent pneumococcal conjugate vaccine (PCV20) | Replaced 13-valent pneumococcal conjugate vaccine (PCV13) on Feb 1, 2025; age ≥65 y or high-risk ≥18 y |
 
-Complement direct immunization with **cocooning** by vaccinating family members, caregivers, and nursing-home staff. Childhood pneumococcal vaccination also lowers older-adult pneumonia. If records cannot confirm prior vaccination, treat the patient as unvaccinated and vaccinate. Prior pneumococcal pneumonia never substitutes for vaccination.
-
-> Current practice (not the book): Israel also recommends shared clinical decision-making for respiratory syncytial virus vaccination. Offer a single dose beginning at age 60. — Ministry of Health RSV vaccine guide 380, August 2026.
+Complement direct immunization with **cocooning** by vaccinating family members, caregivers, and nursing-home staff. Childhood pneumococcal vaccination also lowers older-adult pneumonia. If records cannot confirm prior vaccination, treat the patient as unvaccinated and vaccinate. Prior pneumococcal pneumonia never substitutes for vaccination. In Israel, offer one dose of the respiratory syncytial virus (RSV) vaccine from age 60 after a shared decision, above all with chronic illness<span class="study-source-link"> (Ministry of Health, August 2026)</span>.
 
 ### Travel medicine
 
 Older travelers face elevated risks from live vaccines, prophylaxis toxicity, and enteric illness. Careful pre-travel review protects both efficacy and safety:
 
-- **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. Viscerotropic disease is a key hazard. Weigh low urban travel risk carefully, because exemption letters often suffice.
+- **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. Viscerotropic disease is a key hazard. Weigh low urban travel risk carefully, because exemption letters often suffice, and one dose is enough for most, with a booster after 10 years only for certain groups<span class="study-source-link"> (Harrison 22e, pp. 1014–1015, 2025)</span>.
 - **Malaria chemoprophylaxis:** Adverse effects increase with age. Mefloquine causes dizziness, altered mental status, bradycardia, and QT prolongation. Verify local resistance patterns and cardiac drug interactions before prescribing.
 - **Travelers' diarrhea:** Illness affects 25% to 50% of travelers to developing regions. Fluid and electrolyte replacement is primary. Hazzard lists a fluoroquinolone for febrile, bloody, or prolonged illness, with antimotility agents safe when coadministered with antibiotics.
 
-> Current practice (not the book): Routine 10-year yellow fever boosters are no longer given, except for certain groups. Azithromycin (500 mg daily for 3 days, or a single 1000 mg dose) is preferred over fluoroquinolones for severe travelers' diarrhea — Harrison 22e, pp. 1014, 1019, 2025.
+> Current practice (not the book): Exam: a quinolone when travelers' diarrhea brings fever or bloody stools or is prolonged. Now: azithromycin instead, 500 mg daily for 3 days or a single 1000 mg dose. <span class="study-source-link">— Harrison 22e, p. 1019, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1676">p. 1676</a> · Israel Ministry of Health pneumococcal vaccine guide 330 (May 2025) and RSV vaccine guide 380 (August 2026) · <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf">Ministry of Health RSV vaccine guide 380</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4022e7f03af5b3eaeb7ba769">Asked 1x · 2020</a></p>

@@ -84,6 +84,16 @@ In the second step of the CASES approach, information relevant to the case is As
 
 *TABLE 72-1 ■ THE CASES APPROACH*
 
+| |
+|---|
+| 1. C—Clarify<br>a. Does this case involve an ethics concern about the right thing to do?<br>b. What is the conflict in values that is leading to the concern?<br>i. Values are defined as strongly held beliefs, ideals, principles, or standards that inform ethical decisions or actions. |
+| 2. A—Assemble the relevant information<br>a. What types of information is needed?<br>i. Medical facts<br>ii. Patients preferences and interests<br>iii. Other parties’ preferences and interests<br>iv. Ethics knowledge<br>1. Codes of ethics, ethics guidelines, and consensus statements<br>2. Published literature<br>3. Precedent cases<br>4. Institutional policy and documents, and law<br>5. Outside ethics experts<br>b. Which stakeholders need to be interviewed? |
+| 3. S—Synthesize the information<br>a. Analyze the information<br>i. Review the range of ethically justifiable options<br>ii. Weigh the different potential outcomes and the impact of these outcomes on the stakeholders |
+| 4. E—Explain the synthesis<br>a. Communicate the ethically justifiable options to the key stakeholders |
+| 5. S—Support the consultation process<br>a. Follow up with stakeholders |
+
+Data from Berkowitz KA, Chanko BL, Foglia MB, et al. Ethics Consultation: Responding to Ethics Questions in Health Care, 2nd ed. Washington, DC: U.S. Department of Veterans Affairs; 2015.
+
 Once we have gathered the relevant information about Mrs. C’s case, including the stakeholders’ perspectives, we would need to begin to consider the different possible options and the impacts of each option on the stakeholders. In the Synthesize step, we would weigh the potential risks and benefits to Mrs. C of honoring her preference and sending her home versus insisting that she be discharged to sub-acute rehab. An important aspect of the case is whether Mrs. C has decisional capacity to make the “poor” decision to return to her home or not. (Decisional capacity is discussed in Chapter 10.) In assessing her capacity to make this specific decision, it would be important to find out if she understands the risks and benefits of going to a nursing home for rehab versus going directly home.
 
 If Mrs. C has decisional capacity to make the decision to go home, her medical team cannot force her to go to a nursing home against her will. In light of this, her team should consider ways to promote her continued recovery and safety at home. This could include arranging for more resources in her home, such as a visiting nurse, physical therapist, occupational therapist, Meals on Wheels, and a product she could use to quickly call for help in the future. Or it might involve brainstorming about how to get help for her frail neighbor, so she would feel more comfortable going to the nursing home for rehab.
@@ -118,6 +128,17 @@ After recognizing that a case is causing moral distress, what can health care pr
 
 *TABLE 72-2 ■ SELECTED ROOT CAUSES OF MORAL DISTRESS*
 
+| | |
+|---|---|
+| **CLINICAL SITUATIONS** | |
+| • Providing unnecessary/futile treatment<br>• Prolonging the dying process through aggressive treatment<br>• Inadequate informed consent<br>• Working with caregivers who are not as competent as care requires<br>• Lack of consensus regarding treatment plan<br>• Lack of continuity of care<br>• Conflicting duties | • Using resources inappropriately<br>• Providing care that is not in the best interest of the patient<br>• Providing inadequate pain relief<br>• Providing false hope to patients and families<br>• Hastening the dying process<br>• Lack of truth-telling<br>• Disregard for patient wishes |
+| **INTERNAL CONSTRAINTS** | |
+| • Perceived powerlessness<br>• Inability to identify the ethical issues<br>• Lack of understanding the full situation<br>• Self-doubt | • Lack of knowledge of alternative treatment plans<br>• Increased moral sensitivity<br>• Lack of assertiveness<br>• Socialization to follow others |
+| **EXTERNAL CONSTRAINTS** | |
+| • Inadequate communication among team members<br>• Differing inter- (eg, RN to MD) or intraprofessional (eg, RN to RN) perspectives<br>• Inadequate staffing and increased turnover<br>• Lack of administrative support<br>• Policies and priorities that conflict with care needs<br>• Following family wishes of patient care for fear of litigation | • Tolerance of disruptive and abusive behavior<br>• Compromising care due to pressures to reduce costs<br>• Hierarchies within healthcare system<br>• Lack of collegial relationships<br>• Nurses not involved in decision-making<br>• Compromised care due to insurance pressure or fear of litigation |
+
+Reproduced with permission from Hamric AB, Borchers CT, Epstein EG. Development and testing of an instrument to measure moral distress in healthcare professionals. Am J Bioeth Prim Res. 2012;3(2):1–9.
+
 <a id="p1101"></a>**[p. 1101]**
 
 ![Figure 72-1](hazzard8e_ch72_figure-72-1_p1101.webp)
@@ -143,6 +164,17 @@ One method advocated for use when breaking bad news is the six-step SPIKES appro
 ![Table 72-3](hazzard8e_ch72_table-72-3_p1102.webp)
 
 *TABLE 72-3 ■ THE SPIKES APPROACH TO BREAKING BAD NEWS*
+
+| |
+|---|
+| 1. **S—Setting** up the interview<br>a. Find a private, quiet room with room for all participants to sit down<br>b. Encourage family and involved others to participate<br>c. Minimize distractions—turn off sound from pagers and phones<br>d. Establish rapport with the patient with eye contact and touch |
+| 2. **P**—Assessing the patient’s **Perception**<br>a. What do the patient and family understand about the patient’s medical condition?<br>b. Correct any misperceptions |
+| 3. **I**—Obtaining the patient’s **Invitation**<br>a. Ask the patient and family how much information and what kind of information they want or don’t want |
+| 4. **K**—Giving **Knowledge** and information to the patient<br>a. Start with a statement that you’re about to share bad news<br>b. Share the information succinctly in lay language<br>c. Allow time for the patient and family to absorb this information |
+| 5. **E**—Addressing the patient’s **Emotions** with empathic responses<br>a. Acknowledge and validate the patient and family’s emotional response |
+| 6. **S—Strategy and Summary**<br>a. Summarize the conversation and answer questions<br>b. Develop a clear plan for what comes next |
+
+Data from Baile WF, Buckman R, Lenzi R, et al. SPIKES-A six-step protocol for delivering bad news: application to the patient with cancer. Oncologist. 2000;5(4):302–311.
 
 ## DECISION-MAKING IN CHRONIC AND ADVANCED ILLNESS
 
@@ -194,6 +226,13 @@ In terminally ill patients such as Mr. P, questions may arise about ways to redu
 
 *TABLE 72-4 ■ KEY TERMS, DEFINITIONS, AND LEGAL STATUS OF INTERVENTIONS TO MANAGE INTRACTABLE SUFFERING AT THE END OF LIFE*
 
+| TERM | DEFINITION | STATUS | SOURCE |
+|---|---|---|---|
+| Palliative sedation<br>Also called terminal sedation, end-of-life sedation, total sedation, and proportional palliative sedation | Lowering of patient consciousness using medications for the express purpose of limiting patient awareness of suffering that is intractable and intolerable.<br>Proportional palliative sedation is the process of reducing consciousness only as much as needed to reduce patient suffering. Patients may only be mildly sedated, not necessarily sedated to unconsciousness.<br>Deep continuous sedation is used to describe the last step of a gradual process of palliative sedation in which the patient is sedated to deep unconsciousness. | Legal in the United States | Kirk et al. NHPCO Consensus JPSM 2010<br>AMA Code of Medical Ethics https://www.ama-assn.org/system/files/2019-06/code-of-medical-ethics-chapter-5.pdf<br>AAHPM position statement 2014 |
+| Voluntary stopping of eating and drinking (VSED) | "An action of a competent, capacitated person who voluntarily and deliberately chooses to stop eating and drinking with the primary intention to hasten death because unacceptable suffering persists." | Legal in the United States | Wax JW, An AW, Kosier N, Quill TE. Voluntary stopping eating and drinking. *J Am Geriatr Soc.* 2018;66(3):441–445. |
+| Physician aid in dying (PAD)<br>Also called physician-assisted suicide (PAS) or physician-assisted death | A practice that "occurs when a physician facilitates a patient's death by providing the necessary means and/or information to enable the patient to perform the life-ending act." Medications are self-administered by the patient, thereby distinguishing it from euthanasia.<br>Physician-assisted suicide is a term being used less often because of the impression that the patient commits suicide. | Legal in some US states, and in Canada, Belgium, the Netherlands, and Luxembourg | AMA Code of Medical Ethics https://www.ama-assn.org/system/files/2019-06/code-of-medical-ethics-chapter-5.pdf |
+| Euthanasia | The administration of a lethal agent by another person, such as a clinician, to a patient for the purpose of relieving the patient's intolerable and incurable suffering by ending the patient's life. Intentionally ending the life of another person, usually with the goal of alleviating or avoiding suffering. | Not legal in the United States<br>Legal in Belgium, the Netherlands, and Luxembourg under specific circumstances with procedures to guide use | AMA Code of Medical Ethics. https://www.ama-assn.org/system/files/2019-06/code-of-medical-ethics-chapter-5.pdf |
+
 <a id="p1105"></a>**[p. 1105]**
 
 <span id="ch72-sedation" data-reader-metadata="exam"></span>Palliative sedation is legal in the United States. It is an intervention provided to relieve intractable and intolerable symptoms at the end of life, and is accomplished by intentionally lowering the patient’s level of consciousness using sedating medications. Palliative sedation should be used as an intervention of last resort in the setting of a palliative care interdisciplinary team strategy to achieve symptom control within the spectrum of palliative care interventions. The American Medical Association, the American Academy of Hospice and Palliative Medicine, and guidelines from Europe, Canada, and Japan consider palliative sedation to unconsciousness to be appropriate as a last resort in terminally ill patients with goals for comfort and severe refractory distressing symptoms including agitated delirium, dyspnea, pain, nausea and vomiting, shortness of breath, urinary retention due to clot formation, gastrointestinal pain, uncontrolled bleeding, and myoclonus. Palliative sedation for suffering that does not result from physical symptoms, but from existential, psychological, or spiritual distress remains controversial.
@@ -228,6 +267,15 @@ Decisions regarding older adults’ driving ability can lead to ethical dilemmas
 
 *TABLE 72-5 ■ STRATEGIES TO EMPLOY WHEN WORKING WITH OLDER ADULTS REGARDING DRIVING CESSATION*
 
+| SITUATION | PROPOSED STRATEGIES |
+|---|---|
+| Patient threatens to sue physician if reported to Department of Motor Vehicles | • Clearly document how the patient was determined to be an unsafe driver (driving fitness evaluation, assessing driving-related skills [ADReS] battery, driving rehabilitation referral, medications, etc).<br>• Advise patient that the state has the ultimate responsibility to determine licensing.<br>• If physician is mandated to report in that state, physician must report. The physician should also advise the patient of this.<br>• Check if the state has legislation protecting health professionals against liability for reporting unsafe drivers in good faith.<br>• Consult malpractice insurance or legal counsel to determine degree of risk (physicians generally run little risk of liability for following mandatory reporting). |
+| Physician identifies patient as an unsafe driver, state does not have mandatory reporting laws | • Attempt to counsel patient to stop driving voluntarily without revocation of license.<br>• Explore ways to ensure that patient no longer drives.<br>• If patient refuses to stop driving, physician must weigh breach of confidentiality vs potential injury to patient and others from a crash. |
+| Patient had license suspended, but continues to drive | • Talk to the patient about why he or she continues to drive.<br>• With the patient's permission, involve the patient's family or caregivers to identify transportation resources and alternative transportation.<br>• Counsel patient that he or she is breaking the law, cite concerns about patient's safety, and discuss consequences of a crash (being injured, injuring others, financial and legal implications).<br>• If the patient is cognitively impaired and lacks insight, counsel surrogate decision-makers regarding responsibility to prevent patient from driving.<br>• Report patient as an unsafe driver again. |
+| Patient threatens to find a new doctor if physician reports to Department of Motor Vehicles | • Diffuse the situation by reiterating how unsafe driving determination was made.<br>• Convey concern for patient's safety, and safety of others who would be affected if patient crashed.<br>• Remind patient that driving safety is part of good health care as much as other physician responsibilities.<br>• Encourage patient to be evaluated by a driving rehabilitation specialist.<br>• Emphasize that the state Department of Motor Vehicles makes the final determination of driving safety.<br>• Maintain professional behavior by not expressing hostility even if he or she seeks a new physician. |
+
+Data from Clinician's Guide to Assessing and Counseling Older Drivers, 4th ed. New York, NY: American Geriatrics Society; 2019.
+
 Careful documentation of a patient’s risks regarding driving and counseling provided, as well as additional referrals made to social workers, driving rehabilitation or other professionals, may reduce clinician liability. In addition, physicians must make sure they are in compliance with their own state reporting laws for physicians, available from each state’s Department of Motor Vehicles (DMV). Six states have mandatory reporting requirements (California, Delaware, Nevada, New Jersey, Oregon, and Pennsylvania). In states without mandatory reporting laws, providers need to obtain release of information to report patients to the DMV, or they could be held liable for breach of confidentiality. Some states provide civil immunity if health care professionals report in good faith.
 
 ## FIREARMS
@@ -239,6 +287,13 @@ The possession of firearms by people with dementia is another area in which the 
 ![Table 72-6](hazzard8e_ch72_table-72-6_p1108.webp)
 
 *TABLE 72-6 ■ RECOMMENDED STRATEGIES FOR COUNSELING PERSONS WITH DEMENTIA AND THEIR FAMILIES REGARDING FIREARMS*
+
+| |
+|---|
+| **5 Ls (Loaded, Locked, Little Children, Low, and Learned)**<br>Is it Loaded?<br>Is it Locked? (gun safe, trigger lock or cable lock in place, ammunition locked separate)<br>Are Little children present? (grandchildren at risk for injury)<br>Is the person feeling Low? (risk of suicide)<br>Is the person Learned? (knows how to use the weapon, or is the weapon inherited or not intentionally purchased, presence of dementia) |
+| **Firearm Safety Counseling Protocol Questions to Assess Access, Safety Profile, and Capacity**<br>• Assess dementia severity:<br>◦ Include person with dementia in assessment and counseling when dementia is mild.<br>◦ As dementia severity increases, the protocol involves family members only.<br>• Risk assessment:<br>◦ Firearm: type, number, status (locked, unloaded, with ammunition)<br>◦ Patient: vision, neurological changes, PHQ-2<br>◦ Environment: small children, teenagers<br>◦ Behaviors: last time handled/disarmed firearm<br>• Counseling based on risk profile:<br>◦ Safe storage (locked, unloaded, stored separate from ammunition, safety device)<br>◦ Access for suicide and injury-related fatalities (Lethal Means Access)<br>◦ Firearm sunset: ways to remove firearm from home, remove ammunition/ disable firearm (remove firing pins), red flag laws if family feels unsafe. |
+
+Data from Pinholt EM, Mitchell JD, Butler JH, et al. “Is there a gun in the home?” Assessing the risks of gun ownership in older adults. J Am Geriatr Soc. 2014;62(6):1142–1146 and Doucette ML, Dayton H, Lapidus G, et al. Firearms, dementia, and the clinician: development of a safety counseling protocol. J Am Geriatr Soc. 2020;68(9):2128–2133.
 
 ## MANAGING SEXUAL INTIMACY AND OTHER ETHICAL ISSUES IN NURSING HOMES
 
@@ -254,6 +309,14 @@ Common ethical issues encountered in long-term care are summarized in Table 72-7
 
 *TABLE 72-7 ■ ETHICAL ISSUES IN LONG-TERM CARE FACILITIES*
 
+| ETHICAL ISSUE | KEY CONSIDERATIONS |
+|---|---|
+| Conflict between resident autonomy and beneficence | Managing resident refusal of care, medications, bathing, or wanting to leave the facility. The facility staff and physician must communicate standards of care clearly with the patient and the surrogate decision-makers at the time of admission and at regular intervals. |
+| Decision-making at the end of life | A facility ethics committee can assist with decisions regarding withholding, withdrawing, or otherwise limiting aggressive medical care. |
+| Ethical issues in the care of LBGT persons in the long-term care setting | Adoption of congruent and appropriate wording on admission and procedure forms; nonrestriction of visitation and inclusion of partner in family meetings; create programs and staff education to facilitate respect; cultural competency and genuine inclusion; reducing isolation. |
+| Role of ethics committees in nursing homes | Each nursing facility should have a mechanism to assist the facility, residents, physicians, leadership, and staff in managing ethical dilemmas, including policy development and review, quality assurance, education, monitoring judicial decisions and legislative action and consultation, and review of case-specific dilemmas. |
+| Long-term care research | Autonomy and informed consent—residents may lack decision-making capacity necessitating consent by surrogate. |
+
 <span id="ch72-consent" data-reader-metadata="exam"></span>Sexual intimacy in the long-term care setting requires a specific approach that is different from usual medical decision-making capacity evaluations. One recommended approach is summarized in Table 72-8.
 
 In the case, the physician caring for Mrs. N and Mr. O must assess their capacity for sexual consent and the long-term care facility must develop a plan for sexual intimacy within the facility. Involving the residents’ surrogate decision-makers is recommended for open communication and a coordinated approach that balances patient preference (if the patient is determined to have capacity for sexual consent) with safety and privacy.
@@ -267,6 +330,22 @@ A hospital system is approaching 100% ICU capacity due to the COVID-19 pandemic.
 ![Table 72-8](hazzard8e_ch72_table-72-8_p1109.webp)
 
 *TABLE 72-8 ■ COMPONENTS OF SEXUAL CONSENT IN THE NURSING HOME*
+
+| COMPONENT OF DETERMINATION OF SEXUAL CONSENT | KEY CONSIDERATIONS |
+|---|---|
+| **Is the person with dementia (PWD)...** | |
+| • Familiar with the sexual partner and the nature of that person’s relationship to the PWD? | Can the PWD name the person who would be in sexual contact with them? Can the PWD accurately explain their relationship (ie, does the PWD mistake someone else for their spouse)? |
+| • Able to describe or name the type of intimate sexual activity they are comfortable with? | Can the PWD state what kind of intimate sexual activity they would like to have with this person? (Note that the standard for capacity might be different, for example, for kissing their spouse versus sexual penetration.) |
+| • Able to decline unwanted sexual activity? | Can the PWD say “no” to this person or to this activity? Can the PWD physically stop the person or the activity? |
+| • Able to articulate what their reaction will be if sexual activity ends? | Can the PWD say how this activity will make them feel, react after it is over, or after the relationship ends? |
+| Is this behavior consistent with previously expressed beliefs and preferences? | Observe the PWD in the long-term care setting: Are they acting in a manner that is consistent with how they would have acted prior to dementia? |
+| **Can the facility...** | |
+| • Enlist the PWD’s proposed sexual partner in the assessment? | Observe partner for signs of cognitive impairment, awareness of the PWD’s wishes, ability to assure their safety and privacy, and potential conflict of interest, coercion, or undue influence. Involve additional surrogate decision-makers if there are concerns. |
+| • Address concerns of family or surrogate decision-makers? | Consider family members’ personal, generational, and cultural background and acknowledge sensitive nature of the topic when discussing with family. |
+| • Address concerns of staff members? | Elicit concerns from staff in a safe forum when developing plan regarding sexual intimacy and how to protect privacy and dignity of patients during sanctioned sexual activity. |
+| • Address safety concerns? | Discuss with PWD, partner, and surrogate decision-maker the nature of the sexual activity and physical and other risks, including risk of falling, infection, or cardiovascular event. Develop plan for staff monitoring, if necessary. |
+
+Data from Metzger 2017 and American Medical Directors Association, 2008, White paper.
 
 *[Note: Table 72-8 cites AMDA 2008 (facility ethics committees) in error for AMDA 2016 (capacity for sexual consent in dementia in long-term care), listed in Further Reading on p. 1110.]*
 

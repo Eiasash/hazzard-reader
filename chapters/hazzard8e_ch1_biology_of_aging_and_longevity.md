@@ -204,6 +204,21 @@ As mentioned earlier, diminution of GH or IGF-1 levels can create mice that are 
 
 *TABLE 1-1 ■ POPULATION-BASED ASSOCIATION BETWEEN SHORT STATURE AND LOWER MORTALITY RISK FOR MULTIPLE NEOPLASTIC DISEASES*
 
+| TEST POPULATION | TALL PEOPLE DO BETTER | SHORT PEOPLE DO BETTER |
+|---|---|---|
+| 15,000 Scots | All-cause mortality<br>Stroke<br>Coronary disease | Colorectal, prostate, hematopoietic cancers |
+| 12,000 NHANES (United States) men | | Cancers; 40%–60% effect; adjusted for race, smoking, income |
+| NHANES women | | Breast and colorectal cancer |
+| 22,000 US male physicians | | Cancer; adjusted for age, BMI, exercise, smoking |
+| 570,000 Norwegian women | | Breast cancer |
+| 400,000 American women | | Breast cancer, postmenopause |
+| 1.1 million Norwegians | | Esophageal cancer |
+| England and Wales (by county) | All-cause mortality<br>Ischemic heart disease | Breast, prostate, ovarian cancer |
+
+BMI, body mass index; NHANES, National Health and Nutrition Examination Survey.
+
+*Data from Masoro EJ, Austad SN: Handbook of the Biology of Aging, 6th ed. New York, NY: Academic Press; 2006.*
+
 <a id="p16"></a>**[p. 16]**
 
 mortality risk from a wide range of neoplastic diseases. There is also limited data that centenarians, on average, were shorter as mature adults than those who do not attain centenarian status. Testing the idea that short midlife stature is associated with delayed or decelerated aging in humans will depend on measuring a wide range of age-dependent traits, rather than merely lifespan, on large populations of middle-aged people. Individuals with a genetic abnormality in GH receptor (“Laron dwarf mutation”) in an Ecuadorian community had very low serum levels of IGF-1 and IGF-2, and were much less likely than control subjects to die of cancer or to be diagnosed with adult-onset diabetes, findings consistent with the low age-adjusted cancer incidence and excellent insulin sensitivity of the corresponding long-lived, mutant mouse stock.

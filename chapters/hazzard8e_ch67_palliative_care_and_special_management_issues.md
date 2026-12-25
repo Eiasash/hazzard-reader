@@ -110,6 +110,19 @@ While the exact definition of frailty remains a subject of debate (see Chapter 4
 
 ![Table 67-1](hazzard8e_ch67_table-67-1_p1048.webp)
 
+**Table 67-1 - Resources available for dementia-specific advance care planning**
+
+| |
+|---|
+| **Dementia-Specific Advance Directive** |
+| https://dementia-directive.org |
+| **Communication Tools** |
+| https://www.capc.org/training/best-practices-in-dementia-care-and-caregiver-support/ |
+| **For Caregivers and Surrogate Decision Makers** |
+| https://theconversationproject.org/wp-content/uploads/2020/12/DementiaGuide.pdf |
+| https://www.alz.org |
+| https://www.caregiver.org |
+
 <a id="p1049"></a>**[p. 1049]**
 
 managing the palliative needs of frailty is determining goals and recognizing the patient with poor potential to improve. When in doubt, a therapeutic trial of improving performance status is always appropriate, but if not achieved should prompt a repeat discussion of goals and prognosis.
@@ -127,6 +140,16 @@ Providing optimal care for older adults with multiple chronic conditions, or mul
 The US population is ethnically diverse and there may be differences on perceptions and readiness for palliative care based on race and socioeconomic factors. Ornstein’s 2020
 
 ![Table 67-2](hazzard8e_ch67_table-67-2_p1049.webp)
+
+**Table 67-2 - A clinical management approach to frailty**
+
+| STAGE | CLINICAL | MANAGEMENT |
+|---|---|---|
+| Latent stage or “pre-frail”<br>(1-2 frailty criteria met) | Not clinically apparent in the absence of stressors | Likely most responsive to **prevention:**<br>• Minimize and/or treat precipitants.<br>• Prevent and minimize immobility, and maintain physical activity.<br>• Maintain muscle mass and strength through resistance exercises; this can be supplemented by aerobic and balance training.<br>• Prevent nutritional inadequacy (including vitamin D deficiency).<br>• Treat depression.<br>• Reduce polypharmacy. |
+| Early stage or “frail”<br>(3 frailty criteria met) | Clinically apparent; earliest presentations tend to be weakness, slowed walking speed, and/or decreased physical activity | Likely most responsive to **intervention:**<br>• Implement preventive measures (as above).<br>• Encourage resistance and strength exercise. Evidence is substantial that resistance or strengthening exercise is effective in increasing muscle mass, strength, and walking speed in frail older adults. Other forms of exercise, including stretching, Tai chi, and aerobic exercise, are also helpful.<br>• Prevent nutritional inadequacy; nutritional supplementation appears to be effective only when added to resistance exercise.<br>• Offer “prehabilitation” before surgery. |
+| End-stage or “severe frailty”<br>(4-5 frailty criteria met and low cholestrol and albumin levels) | Severely frail older adults appear to be in an **irreversible**, pre-death phase with high mortality over 6-12 months; associated with high short-term mortality rates and suggest a poor response to treatment | Consider **palliative** approaches for these patients:<br>• Focus on optimizing abilities needed to reach individual patient goals.<br>• Compensate for diminished abilities by modification of living environment and/or increased support from caregivers. |
+
+*Reproduced with permission of American Geriatrics Society. American Geriatrics Society and Talebreza S, ed. Frailty. In Geriatrics Evaluation & Management Tools. New York: American Geriatrics Society; 2021.*
 
 <a id="p1050"></a>**[p. 1050]**
 
@@ -156,6 +179,17 @@ Prognostication can be broken into three general steps: (1) estimating the proba
 
 ![Table 67-3](hazzard8e_ch67_table-67-3_p1051.webp)
 
+**Table 67-3 - Getting to know the patient in an inclusive way**
+
+| QUESTION | RELEVANCE |
+|---|---|
+| What name do you use?<br>How would you like me to address you? | • A person may have a legal name but may have a name of their choice they like to go by that may be different.<br>• Listening to the patient pronounce their name gives you an opportunity to learn the pronunciation if it is a name you are not familiar with pronouncing. |
+| What gender pronouns do you use? | • It can be awkward to ask a person their pronouns, and a way to achieve this is by introducing yourself and the pronouns you use.<br>“My name is … and the pronouns I use are… [she/her, he/him, they/them]. What pronouns do you use?”<br>• You don’t have to assume based on the appearance of the person or their name what pronouns are preferred.<br>• The person may not want to correct you. |
+| To whom do you turn for support?<br>Who are those you consider close to you that are either your family of origin or choice? | • Some persons may be estranged from the biological family and have informal communities of support.<br>• Some patients may not be open about their sexual identity and may identify a significant other as a friend.<br>• Asking broadly gives you the opportunity to gather information on who is important to the patient.<br>• After a person dies, those important to the patient, whether they are the family of origin or choice or both, will benefit from bereavement care. |
+| Do you have any groups or organizations that you belong to that are important to you? | • When asked broadly, this opens the opportunity for the patient to share what groups or organizations are meaningful to them.<br>• The answers may be diverse and may include religious affiliation or groups like the Veterans of Foreign Wars (VFW) or the AA (Alcoholics Anonymous). |
+| I’d like to learn about the things that give you meaning or strength. In times when you face challenges, what are some ways you cope and find strength? | • A question like this gives an opportunity for a wide range of answers to assess the spiritual or religious beliefs or existential concerns. |
+| If you are unable to make your own decisions, who would make decisions for you?<br>Have you formally named a medical decision maker? | • Do not assume that because a person refers to someone as their spouse that they are legally married. This is particularly relevant for unmarried LGBT couples, who may need to specify their preference in a formal document because the person the patient may choose may not be in the traditional surrogacy ranking.<br>• Ask not only who their legal decision maker is (eg, the person they have appointed to serve as their durable power of attorney for health care or health care proxy) but also about who they would have included—and excluded—from discussions surrounding decisions about their care. |
+
 ### Step 1: Estimating Prognosis
 
 Estimating prognosis in geriatric populations is more complicated than in younger populations, as older adults are more likely to have more than one chronic progressive illness that impacts life expectancy. Estimation of prognosis in multimorbid older adults requires clinicians to account for interaction of their medical problems, clinical and laboratory findings, and functional and cognitive status. While prognostication based on clinician judgment is correlated with actual survival, it is subject to numerous biases, most importantly that clinicians tend to overestimate patient survival by a factor of 3 to 5. Prognostic indices that incorporate age and clinical characteristics such as multimorbidity and functional status may improve the accuracy of prognostication compared to clinician judgment alone. A helpful repository of published geriatric prognostic indices can be found at www.ePrognosis.org.
@@ -180,6 +214,16 @@ Patients’ and surrogates’ personal estimates of prognosis are often differen
 
 ![Table 67-4](hazzard8e_ch67_table-67-4_p1052.webp)
 
+**Table 67-4 - Advance directives and physician orders**
+
+| |
+|---|
+| **ADVANCE DIRECTIVES (FUTURE CARE)** |
+| **Durable Power of Attorney for Health Care (DPOA-HC) or Health Care Proxy**<br>1. Allows a patient to designate a person to make health care decisions on behalf of the patient should they lose decision-making capacity<br>2. Does not specify wishes for medical care<br>3. Ideal proxy is someone who the patient knows well, is a competent adult, and is willing/able to assist in health care decision making respecting the preferences of the patient should the need arise<br>4. Particularly important when the patient is estranged from their family or if the patient wants to name a friend who would not be in the hierarchy of surrogate decision makers |
+| **Living Will**<br>1. Allows a patient to specify in writing wishes for future medical care in the hypothetical situation where they lose decision-making capacity<br>2. Difficult to cover all future possibilities making the health care proxy choice important |
+| **PHYSICIAN ORDERS (CURRENT CARE)** |
+| **Physician Orders for Life-Sustaining Treatment (POLST)**<br>1. Standing medical order specifying decisions regarding *current* medical care for patients with progressive chronic illnesses<br>2. Translates patient preferences for resuscitative efforts, artificial nutrition, and other life-sustaining treatment measures into an effective state-authorized medical order<br>3. Order accompanies patients in different settings (home, hospital, nursing home) |
+
 Priorities in ACP discussions vary depending on the setting. In a relatively healthy person, the focus may be on making goals of care choices based on hypothetical situations or choosing a health care proxy. If a health care proxy is not chosen, the surrogate decision maker authorized to make health care decisions for an incapacitated patient is based on a hierarchy of closeness to the patient (eg, spouse, adult children, parents, etc), which may vary based on the state. In someone with a predictable progressive condition who is likely to lose functional or cognitive abilities, such as ALS or dementia, the conversation should include information on treatment options with significant long-term impact, such as tracheostomy or hemodialysis, as well as prognosis. In a seriously ill person, the choices are less hypothetical and an actual decision regarding treatment may be needed. In this circumstance, it is important to inform patients (or their proxies) of the risks, benefits, and alternative treatments available. Consideration should
 
 <a id="p1053"></a>**[p. 1053]**
@@ -197,6 +241,16 @@ Comprehensive palliative care attends to the whole needs of the patient. The fou
 While patients with serious illness wish to have spiritual needs addressed as part of their care, most physicians report discomfort doing so. Screening for spiritual needs allows for referral for support, which can be in the form of pastoral support of a health care team or within the patient’s own spiritual support network. A screening tool that has been well validated is FICA Spiritual History Tool. FICA asks questions about Faith, Importance, Community, and how to Address these issues. Additional questions for communication within the FICA framework can be found at https&#58;//smhs.gwu.edu/spirituality-health/.
 
 ![Table 67-5](hazzard8e_ch67_table-67-5_p1053.webp)
+
+**Table 67-5 - ICARE goals of care for code status**
+
+| | | |
+|---|---|---|
+| **Introduction** | Orient patient or surrogate to the conversation | It is really important for us to honor our patient’s choices. I’d like to spend a little time learning about things that are important to you and about the kind of medical treatments you would and would not want in an emergency. Does this sound OK to you? |
+| **Care goals** | Patient’s goals are the foundation of your recommendation | What matters most to you? What does a good day look like for you?<br>As you think about your medical care, are there any medical treatments or procedures that aren’t acceptable to you? |
+| **Alignment** | Repeat what the patient said to ensure you got it right | As I listen, it sounds like what’s most important to you is … [reflect back the patient’s stated care goals]. |
+| **Recommendation** | Ask permission and make a recommendation aligned with the patient’s goals | **If the outcomes of CPR do not align with the patient’s goals:** Would it be OK if I offered a recommendation? Given what you have told me is most important, I’m concerned CPR won’t help you live the life you want [repeat patient’s goals]. For these reasons, I recommend we allow for a natural death instead of attempting CPR.<br>**If the outcomes of CPR align with the patient’s goals:** Would it be OK if I offered a recommendation? Given what you have told me is most important, it sounds like you would want to pursue any treatment that would give you a chance of living longer, even if that means your life might be supported by machines. For these reasons, I recommend we attempt CPR. |
+| **Exploration** | Explore further if decision regarding code status seems inconsistent with stated goals | I worry that CPR won’t help you reach your goals. Can you tell me more about what you are hoping for with CPR?<br>Is there a situation you could imagine when you wouldn’t want CPR? |
 
 <a id="p1054"></a>**[p. 1054]**
 

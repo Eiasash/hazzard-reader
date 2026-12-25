@@ -3000,7 +3000,7 @@
     "id": "ch68-diabetic-neuropathy-renal",
     "chapter": "68",
     "front": "At creatinine clearance 25 mL/min, how do duloxetine, gabapentin, pregabalin and capsaicin cream differ for painful diabetic neuropathy?",
-    "back": "Avoid duloxetine below 30 mL/min; renally dose gabapentin and pregabalin with CNS monitoring, and consider capsaicin cream for localized pain.",
+    "back": "Avoid duloxetine below 30 mL/min; Hazzard contraindicates gabapentin and pregabalin in renal impairment, but today they are renally dosed with CNS monitoring; consider capsaicin cream for localized pain.",
     "page": 1064,
     "anchor": "ch68-renal-neuropathy",
     "questionIds": [
@@ -4102,7 +4102,7 @@
     "id": "ch74-exercise-ecg",
     "chapter": "74",
     "front": "An independent 82-year-old has predictable pressure on climbing stairs and a normal resting ECG. What can the first functional test tell you?",
-    "back": "Exercise ECG assesses symptoms, workload, BP response, and ST depression if exercise is adequate; stress imaging is often preferred.",
+    "back": "Exercise ECG is the exam's first test: it assesses symptoms, workload, BP response, and ST depression if exercise is adequate; today the European guideline prefers CT angiography or stress imaging.",
     "page": 1137,
     "anchor": "exam-p1137-mcq-fa33b286f3d03d33e2242529",
     "questionIds": [
@@ -4768,7 +4768,7 @@
     "id": "ch75-avr-triggers",
     "chapter": "75",
     "front": "Which findings make replacement appropriate in severe aortic stenosis even before symptoms become apparent?",
-    "back": "EF below 50% or planned cardiac surgery. With preserved EF, check exercise tolerance; low-risk severe high-gradient stenosis permits early replacement or close monitoring.",
+    "back": "EF below 50% or planned cardiac surgery. With preserved EF and normal exercise tolerance, the exam answer is follow-up; today early replacement is also accepted if procedural risk is low.",
     "page": 1152,
     "anchor": "exam-p1152-mcq-76fb4ce0edbbab9f1ac529f2",
     "questionIds": [
@@ -4848,7 +4848,7 @@
     "id": "ch75-mechanical-mitral",
     "chapter": "75",
     "front": "After mechanical mitral valve replacement, can aspirin or apixaban replace warfarin?",
-    "back": "No; use lifelong warfarin (INR target 3.0, range 2.5–3.5). Antiplatelets alone are inadequate and direct anticoagulants are unsuitable for mechanical valves.",
+    "back": "No; use lifelong warfarin (INR 2.5–3.5; today's target is 3.0). Antiplatelets alone are inadequate and direct anticoagulants are unsuitable for mechanical valves.",
     "page": 1161,
     "anchor": "exam-p1161-mcq-ca4ef9243406c07cf8276806",
     "questionIds": [
@@ -5185,7 +5185,7 @@
     "id": "ch44-parkinson-nightmares",
     "chapter": "44",
     "front": "Parkinson disease, hyposmia and nightmares prompt questions about witnessed dream enactment. Which offered drug addresses RBD (REM sleep behavior disorder)?",
-    "back": "Melatonin (specifically immediate-release). Prolonged-release formulations like Circadin have uncertain efficacy for RBD, and environmental safety must also be addressed.",
+    "back": "Melatonin; the exam key names Circadin. Today's guideline suggests immediate-release melatonin, since prolonged-release formulations like Circadin have uncertain efficacy for RBD, and environmental safety must also be addressed.",
     "page": 655,
     "anchor": "exam-p655-mcq-4c92bbd3cca86626e195a256",
     "questionIds": [
@@ -5218,7 +5218,7 @@
     "id": "ch44-injurious-rbd",
     "chapter": "44",
     "front": "A man with Parkinson disease taking bupropion falls from bed during a dream and fractures his hip. What intervention targets the sleep disorder?",
-    "back": "Improve bedroom safety and consider immediate-release melatonin for RBD. Prolonged-release formulations have weaker evidence, and bupropion is not a typical RBD precipitant.",
+    "back": "Improve bedroom safety and give melatonin for RBD; the exam key names Circadin. Today's guideline suggests the immediate-release form, prolonged-release melatonin has weaker evidence, and bupropion is not a typical RBD precipitant.",
     "page": 655,
     "anchor": "exam-p655-mcq-0e047bf953f0e6f426a35fb0",
     "questionIds": [
@@ -7904,7 +7904,7 @@
     "page": 1539,
     "anchor": "exam-p1539-mcq-22e94436a9815853eed097a3",
     "front": "Does a T-score of minus 2.1 by itself meet a parathyroid surgery criterion? What other skeletal finding matters?",
-    "back": "No; a vertebral fracture is the other skeletal criterion. Surgical criteria require T-score ≤-2.5 at any site (or medically suitable patients may elect surgery).",
+    "back": "No; a vertebral fracture is the other skeletal criterion. Surgical criteria require a T-score below −2.5 at any site (today −2.5 itself counts too), or medically suitable patients may elect surgery.",
     "questionIds": [
       "mcq-22e94436a9815853eed097a3"
     ]
@@ -8074,8 +8074,8 @@
     "chapter": "100",
     "page": 1601,
     "anchor": "exam-p1601-mcq-1fcd40e8291a57c865060963",
-    "front": "A patient has prolonged morning stiffness and struggles to dress. Which pattern favors polymyalgia rheumatica (PMR), and how do 2025 EULAR recommendations guide starting treatment?",
-    "back": "Symmetric shoulder (75%–90%) > hip (50%–70%) pain with preserved strength. Refer and confirm diagnosis before prednisone 15–25 mg/day.",
+    "front": "A patient has prolonged morning stiffness and struggles to dress. Which pattern favors polymyalgia rheumatica (PMR), and how is treatment started?",
+    "back": "Symmetric shoulder (75%–90%) > hip (50%–70%) pain with preserved strength. Prednisone 12.5–25 mg/day, in most patients only after the diagnosis is confirmed.",
     "questionIds": [
       "mcq-1fcd40e8291a57c865060963"
     ],
@@ -8220,7 +8220,7 @@
     "page": 667,
     "anchor": "p667",
     "front": "On standing, only diastolic blood pressure falls substantially (130/80 to 125/65 mm Hg). Does that satisfy orthostatic hypotension, and what is the caution with head-up sleeping?",
-    "back": "Yes; a sustained drop of at least 10 mm Hg diastolic (or at least 20 systolic) within 3 minutes qualifies. Whole-bed head-up tilt of at least 12° is not practical, tolerable, or safe. Head-up sleeping at 30 to 45 degrees is also suggested, though nighttime transfer and fall safety must be weighed.",
+    "back": "Yes; a sustained drop of at least 10 mm Hg diastolic (or at least 20 systolic) within 3 minutes qualifies. The book suggests sleeping head-up at 30 to 45 degrees. Today even a whole-bed tilt of at least 12° is considered impractical, poorly tolerated, or unsafe, so weigh nighttime falls.",
     "questionIds": [
       "mcq-b83da14732e3306ed9970cce",
       "mcq-e90ba9f3a5ff4e26159342cb"
@@ -8968,7 +8968,7 @@
     "page": 1672,
     "anchor": "ch104-stable-cdi",
     "front": "A stable 87-year-old develops diarrhea and a positive stool toxin on cefuroxime. Is stopping cefuroxime sufficient?",
-    "back": "No; stop cefuroxime and start oral fidaxomicin 200 mg BID or vancomycin 125 mg QID for 10 days (fidaxomicin lowers relapse).",
+    "back": "No; stop cefuroxime and start oral vancomycin 125 mg QID (the exam answer) or fidaxomicin 200 mg BID (now preferred, fewer relapses) for 10 days.",
     "questionIds": [
       "mcq-a7798f290b31f35764fbf6d8"
     ]
@@ -9757,7 +9757,7 @@
     "id": "ch81-gold-abe",
     "chapter": "81",
     "front": "In the current GOLD (Global Initiative for Obstructive Lung Disease) framework, which exacerbation history puts a patient in group E, and when may initial triple therapy be appropriate?",
-    "back": "One or more moderate/severe exacerbations in 12 months (group E). Use LABA plus LAMA, adding ICS if eosinophils ≥300 cells/µL or concomitant asthma.",
+    "back": "One or more moderate/severe exacerbations in 12 months (group E). The book starts with a LAMA alone; GOLD now starts LABA plus LAMA, adding ICS if eosinophils ≥300 cells/µL or concomitant asthma.",
     "page": null,
     "anchor": "p1253",
     "questionIds": [],
@@ -10179,7 +10179,7 @@
     "id": "ch96-andexxa-withdrawal",
     "chapter": "96",
     "front": "How is life-threatening bleeding reversed for warfarin, dabigatran, heparin, and factor Xa inhibitors (rivaroxaban/apixaban) after December 2025?",
-    "back": "Warfarin: 4F-PCC plus IV vitamin K 5–10 mg; dabigatran: idarucizumab; heparin: protamine; Xa inhibitors: 4F-PCC, because andexanet alfa was withdrawn for excess thrombosis.",
+    "back": "Warfarin: four-factor PCC plus IV vitamin K; dabigatran: idarucizumab; heparin: protamine; Xa inhibitors: andexanet alfa in the book, four-factor PCC today, because andexanet causes excess thrombosis and has left the American market.",
     "questionIds": [
       "mcq-96abb64790d26ee96534dede",
       "mcq-4be5e3d7aa22af8252cd7e38"
@@ -10325,7 +10325,7 @@
     "id": "ch93-study-7",
     "chapter": "93",
     "front": "How do indications differ between vismodegib, sonidegib, and cemiplimab for advanced keratinocyte carcinomas?",
-    "back": "Vismodegib and sonidegib treat metastatic or locally advanced inoperable BCC; cemiplimab treats unresectable or adjuvant high-risk cSCC and post-hedgehog BCC after local-therapy failure.",
+    "back": "Vismodegib and sonidegib treat metastatic or locally advanced inoperable BCC; for advanced cSCC the book has no standard systemic drug, and today cemiplimab is the choice (also for BCC after a Hedgehog inhibitor).",
     "questionIds": [
       "mcq-18c32735090147ca21409515"
     ],
@@ -10412,7 +10412,7 @@
     "id": "ch93-study-13",
     "chapter": "93",
     "front": "Under AJCC 8th edition and MSLT-II, when is melanoma SLNB discussed/recommended, and what replaces routine CLND after a positive SLNB?",
-    "back": "Discuss SLNB for pT1b (0.8–1.0 or ulcerated <0.8 mm), recommend >1.0 mm; nodal ultrasound replaces CLND (equal 86% survival, lymphedema 6.3% vs 24.1%).",
+    "back": "The book: consider SLNB for >1 mm, or 0.76–1.0 mm with a high-risk feature, then CLND if positive; today SLNB is also discussed for thinner ulcerated tumors, and nodal ultrasound replaces routine CLND.",
     "questionIds": [],
     "recallKeys": [
       "93s:13",
@@ -10923,7 +10923,7 @@
   {
     "id": "ch44-study-recall-4",
     "chapter": "44",
-    "front": "What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is 1-year adherence, and what pharmacotherapy is now approved for OSA with obesity?",
+    "front": "What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is adherence after a year, and which drug, not yet in Hazzard, is now approved for OSA with obesity?",
     "back": "CPAP (5–20 cm H2O), 50%–70% 1-year adherence, and weekly tirzepatide; CPAP is well tolerated in mild-moderate dementia, and tirzepatide reduces obesity-driven moderate-severe OSA. (p. 649)",
     "questionIds": [],
     "recallKeys": [
@@ -12629,7 +12629,7 @@
     "id": "ch87-study-recall-1",
     "chapter": "87",
     "front": "How do Hazzard's printed functional constipation criteria differ from Rome IV and Rome V?",
-    "back": "Rome IV/V (chronic constipation) require 3 months (onset ≥6 months, <3 spontaneous/week), vs ≥12 weeks in 12 months (≤2/week); both need ≥2/6 features (>25%). (p. 1354)",
+    "back": "Hazzard's table requires ≥12 weeks in the last 12 months; Rome IV and V look at the last three months, with onset at least six months earlier; both need two or more of six features on >25% of occasions. (p. 1354)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-1"
@@ -12733,7 +12733,7 @@
     "id": "ch87-study-recall-9",
     "chapter": "87",
     "front": "Why must metoclopramide be time-limited in older adults, and how does Hazzard compare with current boxed-warning guidance?",
-    "back": "Irreversible tardive dyskinesia limits total use to ≤12 weeks (boxed warning); Hazzard allowed a 2-week holiday/dose reduction, which fails to reset cumulative exposure. (p. 1361)",
+    "back": "Hazzard avoids continuous use beyond 12 weeks because of tardive dyskinesia, with drug holidays or a lower dose where possible; the boxed warning now limits total use to 12 weeks, and a holiday does not reset it. (p. 1361)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-9"
@@ -12967,7 +12967,7 @@
     "id": "ch99-study-recall-12",
     "chapter": "99",
     "front": "What is the eGFR contraindication for metformin, and how does current practice update SGLT-2 inhibitor eGFR cutoffs in CKD?",
-    "back": "Metformin: contraindicated eGFR <30 mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. [pp. 1576, 1578, 1580]",
+    "back": "Metformin: contraindicated eGFR <30 mL/min/1.73 m²; Hazzard also contraindicates SGLT-2 inhibitors below 30, whereas ADA/KDIGO start them at eGFR ≥20 and continue until dialysis or transplant for cardiorenal protection. [pp. 1576, 1578, 1580]",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-12"
@@ -13929,7 +13929,7 @@
     "id": "ch68-study-recall-12",
     "chapter": "68",
     "front": "What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?",
-    "back": "Per AGS Beers Criteria, avoid duloxetine if CrCl <30 and reduce gabapentinoids if CrCl <60 mL/min. Avoid baclofen if eGFR <60 mL/min due to encephalopathy. Monitor BP, avoid concurrent opioids, and note Hazzard lists renal impairment as a contraindication to gabapentinoids. [p. 1063]",
+    "back": "Hazzard contraindicates gabapentinoids in renal impairment. Per AGS Beers Criteria, avoid duloxetine if CrCl <30, reduce gabapentinoids if CrCl <60 mL/min, and avoid baclofen if eGFR <60 mL/min due to encephalopathy. Monitor BP and avoid concurrent opioids. [p. 1063]",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-12"
@@ -14683,7 +14683,7 @@
     "id": "ch101-study-recall-12",
     "chapter": "101",
     "front": "What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?",
-    "back": "Schirmer ≤5 mm/5 min and biopsy ≥1 focus/4 mm² (≥50 lymphocytes) per 2016 ACR/EULAR criteria, confirming objective lacrimal hypofunction and focal sialadenitis. (p. 1622)",
+    "back": "Schirmer less than 5 mm in 5 minutes and biopsy with more than 1 focus per 4 mm²; the ACR/EULAR criteria also count exactly 5 mm and exactly 1 focus. (p. 1622)",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-12"
@@ -20683,7 +20683,7 @@
     "id": "ch85-study-18",
     "chapter": "85",
     "front": "How is variceal rebleeding prevented?",
-    "back": "Current: nonselective beta-blocker, preferably carvedilol, plus band ligation (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (pp. 1334–1335)",
+    "back": "Exam: repeated band ligation alone (beta-blockers not established); now: ligation plus a nonselective beta-blocker, preferably carvedilol, and TIPS if bleeding recurs. (pp. 1334–1335)",
     "questionIds": [],
     "recallKeys": [
       "85s:18"
@@ -20696,7 +20696,7 @@
     "id": "ch85-study-19",
     "chapter": "85",
     "front": "When should secondary-prevention aspirin restart after a bleeding ulcer?",
-    "back": "Do not hold, or restart on day of endoscopic hemostasis (book: 1–3 days, up to 7 days, with long-term PPI); usually stop primary-prevention aspirin. (p. 1334)",
+    "back": "Exam: ideally within 1–3 days, certainly within 7 days, with a long-term PPI; now: do not stop it, or restart on the day of endoscopic hemostasis; usually stop primary-prevention aspirin. (p. 1334)",
     "questionIds": [],
     "recallKeys": [
       "85s:19"
@@ -20708,8 +20708,8 @@
   {
     "id": "ch85-study-20",
     "chapter": "85",
-    "front": "What is the current first-line H. pylori regimen when susceptibility is unknown?",
-    "back": "14-day bismuth quadruple therapy (alternatives if no penicillin allergy: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. Current regimen: ACG H. pylori treatment guideline. (p. 1328)",
+    "front": "Which first-line H. pylori regimen does the exam expect, and which is used now when susceptibility is unknown?",
+    "back": "Exam: PPI–clarithromycin–amoxicillin (or a nitroimidazole) for at least 7 days. Now: 14-day bismuth quadruple therapy, or without penicillin allergy 14-day rifabutin triple or vonoprazan dual therapy. Current regimen: ACG H. pylori treatment guideline. (p. 1328)",
     "questionIds": [],
     "recallKeys": [
       "85s:20"
@@ -21150,8 +21150,8 @@
   {
     "id": "ch107-study-18",
     "chapter": "107",
-    "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults today?",
-    "back": "Two doses for immunocompromised adults, in Israel's basket from age 18, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; p. 1730)",
+    "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults?",
+    "back": "Exam: decide case by case; now: two doses, in Israel's basket from age 18, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; p. 1730)",
     "questionIds": [],
     "recallKeys": [
       "107s:18"
@@ -21931,8 +21931,8 @@
   {
     "id": "ch84-study-20",
     "chapter": "84",
-    "front": "When is fecal microbiota therapy offered for C. difficile infection in current practice?",
-    "back": "Current practice: offer fecal microbiota-based therapy after antibiotics for a second recurrence (third episode), or earlier if at high risk for further recurrence (AGA Clinical Practice Update). Avoid fecal microbiota-based therapies in severely immunocompromised adults (AGA guideline). Hazzard's indication is 3 or more mild-to-moderate episodes and failure of a 6- to 8-week vancomycin taper [p. 1305].",
+    "front": "When is fecal microbiota therapy offered for C. difficile infection?",
+    "back": "Exam: after 3 or more mild-to-moderate episodes and failure of a 6- to 8-week vancomycin taper [p. 1305]. Now: offer it after antibiotics for a second recurrence (third episode), or earlier if at high risk for further recurrence (AGA Clinical Practice Update). Avoid fecal microbiota-based therapies in severely immunocompromised adults (AGA guideline).",
     "questionIds": [],
     "recallKeys": [
       "84s:20"
@@ -22283,7 +22283,7 @@
     "id": "ch90-study-12",
     "chapter": "90",
     "front": "What should be assessed before zoledronic acid?",
-    "back": "Renal function and dental health, due to nephrotoxicity and jaw osteonecrosis; dose by creatinine clearance, check pre-dose creatinine, avoid in severe renal impairment. (p. 1418)",
+    "back": "Renal function and dental health, due to nephrotoxicity and jaw osteonecrosis; Hazzard makes renal insufficiency a contraindication, while the label lowers the dose by creatinine clearance and avoids only severe impairment. (p. 1418)",
     "questionIds": [],
     "recallKeys": [
       "90s:12"
@@ -22296,7 +22296,7 @@
     "id": "ch90-study-13",
     "chapter": "90",
     "front": "What does denosumab target, and what outcome did the comparison assess?",
-    "back": "RANK ligand; skeletal-related event prevention in metastatic castration-resistant disease; superior to zoledronic acid in delaying the first event (Hazzard says noninferior), with similar survival. (p. 1418; Fizazi, Lancet 2011)",
+    "back": "RANK ligand; skeletal-related event prevention in metastatic castration-resistant disease; noninferior to zoledronic acid in Hazzard, and in the trial itself superior in delaying the first event, with similar survival. (p. 1418; Fizazi, Lancet 2011)",
     "questionIds": [],
     "recallKeys": [
       "90s:13"
@@ -22425,15 +22425,15 @@
   {
     "id": "ch11-study-4",
     "chapter": "11",
-    "front": "How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?",
-    "back": "Israel offers eligible adults annual FOBT from age 50 (Ministry of Health). Refer a positive result for colonoscopy [p. 161]. Hazzard advises discussing willingness to undergo colonoscopy before testing [p. 163].",
+    "front": "From what age is an average-risk adult screened for colorectal cancer in the book and in Israel, and what follows a positive test?",
+    "back": "The book starts at age 45 [p. 163]. Israel offers annual FOBT from age 50 (Ministry of Health). Refer a positive result for colonoscopy [p. 161], and ask before testing whether the patient would accept one [p. 163].",
     "questionIds": [],
     "recallKeys": [
       "11s:4"
     ],
     "fromRecall": true,
-    "anchor": "p161",
-    "page": 161
+    "anchor": "p163",
+    "page": 163
   },
   {
     "id": "ch11-study-5",
@@ -22451,8 +22451,8 @@
   {
     "id": "ch11-study-6",
     "chapter": "11",
-    "front": "When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?",
-    "back": "Low-dose CT reduced lung cancer mortality after 6 years [p. 163]. Israel screens adults aged 60–74 with ≥20 pack-years who smoke or quit within 15 years (Ministry of Health). Repeat screening biennially after a Lung-RADS 1 result.",
+    "front": "When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in the book and in Israel?",
+    "back": "Low-dose CT reduced lung cancer mortality after 6 years [p. 163]. Book: annual scans at ages 55–74 (up to 80) with ≥30 pack-years, smoking now or quit within 15 years [p. 164]. Israel: ages 60–74 with ≥20 pack-years, repeated biennially after a normal scan (Ministry of Health).",
     "questionIds": [],
     "recallKeys": [
       "11s:6"
@@ -24403,8 +24403,8 @@
   {
     "id": "ch100-study-recall-4",
     "chapter": "100",
-    "front": "How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?",
-    "back": "Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed in most (15–25 mg/day); add an IL-6 receptor inhibitor (PMR, GCA) or upadacitinib (GCA). Hazzard itself gives PMR 12.5–25 mg/day and GCA 1 mg/kg. (pp. 1601, 1605)",
+    "front": "How do the timing and the starting dose of glucocorticoids differ between suspected PMR and suspected GCA?",
+    "back": "Suspected GCA: start immediately, prednisone 1 mg/kg (40–60 mg) per day, IV if vision is threatened. PMR: 12.5–25 mg/day, today in most patients only after the diagnosis is confirmed. (pp. 1601, 1605)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-4"
@@ -24754,7 +24754,7 @@
   {
     "id": "ch91-study-1",
     "chapter": "91",
-    "front": "What did NLST and NELSON show, and who qualifies for low-dose CT screening in Israel?",
+    "front": "Hazzard screens yearly with low-dose CT at ages 55–80 with 30 pack-years: what did NLST and NELSON show, and who qualifies in Israel?",
     "back": "LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men); Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years. (p. 1422)",
     "questionIds": [],
     "recallKeys": [

@@ -102,6 +102,26 @@ In contrast to the overwhelming evidence of the benefit of aerobic exercise to r
 
 *TABLE 54-1 ■ EXERCISE EFFECTS IN COMMON GERIATRIC DISORDERS*
 
+| DISORDER | AEROBIC EXERCISE | RESISTANCE EXERCISE | COMBINED EXERCISE | ALSO SEE CHAPTER # |
+|---|---|---|---|---|
+| Coronary heart disease | + | + | + | Chapter 74 |
+| Heart failure | + | + | + | Chapter 76 |
+| Peripheral artery disease | + | ? | ? | Chapter 78 |
+| Stroke | + | + | + | Chapter 62 |
+| Hypertension | + | ? | ? | Chapter 79 |
+| Diabetes mellitus | + | + | + | Chapter 99 |
+| Obesity | + | ? | + | Chapter 30 |
+| Osteoporosis | + | + | + | Chapter 52 |
+| Falls | + | ? | ? | Chapter 43 |
+| Arthritis | + | ? | + | Chapters 52, 102, and 103 |
+| Cancer | + | + | + | Chapter 88 |
+| Depressed mood | + | + | + | Chapter 65 |
+| Impaired cognition | + | + | + | Chapter 59 |
+| Sleep disorders | + | ? | ? | Chapter 44 |
+| Parkinson disease | + | + | ? | Chapter 61 |
+
++ = benefit; ? = unknown benefit.
+
 > *[sic — Table 54-1 cross-references Osteoporosis to Chapter 52 (which is Osteoarthritis; Osteoporosis is Chapter 51, as cited on p. 810) and lists Arthritis as Chapters 52, 102, and 103 (omitting Chapter 101, Rheumatoid Arthritis; Chapters 102 and 103 cover Back Pain/Spinal Stenosis and Fibromyalgia).]*
 
 > Current practice (not the book): For fall prevention, multicomponent programs combining balance, functional, and resistance exercises—not aerobic exercise alone—are recommended (GRADE 1A/1B). Dynamic and isometric resistance training also lower blood pressure (adding ~1.5–2 mm Hg to aerobic systolic blood pressure reductions), and exercise (aerobic and/or resistance training, with no hierarchy regarding type) is established therapy for knee and hip osteoarthritis to lessen pain and improve physical function. — World Falls Guidelines, 2022; WHO Physical Activity Guidelines, 2020; Harrison 22e, pp. 2137, 2142, 2954.
@@ -113,6 +133,10 @@ Both aerobic exercise and strength training improve aerobic exercise capacity to
 ![Table 54-2](hazzard8e_ch54_table-54-2_p808.webp)
 
 *TABLE 54-2 ■ EFFECTS OF EXERCISE TRAINING ON THE CARDIOVASCULAR SYSTEM AND CARDIOVASCULAR RISK FACTORS*
+
+| |
+|---|
+| • Improved maximal oxygen uptake (VO<sub>2max</sub>)<br>• Improved insulin sensitivity<br>• Improved glucose homeostasis<br>• Reduced arterial stiffness<br>• Improved endothelial function<br>• Improved blood lipid profile<br>◦ Increased high-density lipoprotein (HDL)-C and HDL2-C<br>◦ Reduced triglycerides<br>◦ Reduced very-low-density lipoprotein (VLDL)<br>◦ Reduced apolipoprotein A-I |
 
 > *[sic — Table 54-2 prints "Reduced apolipoprotein A-I"; apolipoprotein A-I is the principal protein of HDL-C and typically increases with exercise, whereas apolipoprotein B decreases.]*
 
@@ -219,6 +243,12 @@ In older patients with diabetes mellitus, careful attention to the possibility o
 ![Table 54-3](hazzard8e_ch54_table-54-3_p813.webp)
 
 *TABLE 54-3 ■ SUMMARY OF PHYSICAL ACTIVITY RECOMMENDATIONS FOR OLDER ADULTS*
+
+| |
+|---|
+| • Perform (1) moderate-intensity endurance activities at least 30 min/d in bouts of at least 10 min each to total 150–300 min/wk; (2) at least 20–30 min/d or more of vigorous-intensity endurance activities to total 75–150 min/wk; or (3) an equivalent combination of moderate and vigorous activity.<br>• Perform 8–10 strengthening activities involving the major muscle groups between moderate and vigorous intensity (8–12 repetitions) at least 2 d/wk.<br>• Perform flexibility exercises that use sustained stretches involving the major muscle groups with static movements at moderate intensity at least 2 d/wk.<br>• For frequent fallers or individuals with mobility problems, perform balance exercises including (1) progressively difficult postures that gradually reduce the base of support (eg, two-legged stand, semitandem stand, tandem stand, one-legged stand), (2) dynamic movements that perturb the center of gravity (eg, tandem walk, circle turns); (3) stressing postural muscle groups (eg, heel stands, toe stands); or (4) reducing sensory input (eg, standing with eyes closed).<br>• The intensity and duration of physical activity should be low at the outset for older adults who are highly deconditioned, functionally limited, or have chronic conditions that affect their ability to perform physical tasks. The progression of activities should be individual and tailored to tolerance and preference. Muscle-strengthening activities and/or balance training may need to precede aerobic training activities among very frail individuals. Older adults should exceed the recommended minimum amounts of physical activity if they desire to improve their fitness. If chronic conditions preclude activity at the recommended minimum amount, older adults should perform physical activities as tolerated so as to avoid being sedentary. |
+
+Data from American College of Sports Medicine, Chodzko-Zajko WJ, Proctor DN, et al. American College of Sports Medicine position stand. Exercise and physical activity for older adults. Med Sci Sports Exerc. 2009;41(7):1510–1530.
 
 > Current practice (not the book): Table 54-3 retains the 2009 ACSM requirement for bouts of at least 10 minutes; the WHO 2020 guidelines eliminated the 10-minute minimum so moderate-to-vigorous bouts of any duration count toward the 150–300 min/wk target. WHO 2020 also strongly recommends varied multicomponent functional balance and strength training on ≥3 days/week for all adults ≥65 years. When beta-blockers, arrhythmias, or pacemakers blunt heart rate, monitor intensity with perceived exertion (e.g., Borg RPE 6–20 scale: 12–14 for moderate aerobic, 15–18 for high-intensity resistance). — WHO, 2020; Piercy et al., JAMA 2018; ICFSR Global Consensus (Izquierdo et al.), 2025.
 

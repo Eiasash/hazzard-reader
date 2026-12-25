@@ -100,13 +100,11 @@ Against endoscopy or 24-hour pH testing, a PPI trial has **78% sensitivity and 5
 
 Symptom relief cannot separate esophagitis from other acid-responsive diseases. Treatment failure requires checking adherence, pill-taking technique, prior endoscopy, and true dysphagia. Decisions on further testing depend on alarm features, procedural fitness, and whether results change management.
 
-> Current practice (not the book): For classic heartburn and regurgitation without alarm features, offer an 8-week once-daily pre-meal PPI trial and stop if symptoms resolve; perform endoscopy first for dysphagia, weight loss, or gastrointestinal (GI) bleeding. <span class="study-source-link">— ACG GERD guideline, 2022</span>
+> Current practice (not the book): Exam: endoscopy first, rarely a PPI trial without it; now: with classic heartburn and no alarm feature, 8 weeks of a once-daily PPI first; endoscopy first for dysphagia, weight loss or bleeding. <span class="study-source-link">— ACG, 2022</span>
 
 **Barium radiography** detects hiatus hernia, motility disorders, peptic strictures, rings, and webs. Pair a barium swallow with endoscopy in every older patient with dysphagia. Adding videofluoroscopic swallowing studies identifies Zenker diverticulum and cricopharyngeal dysfunction, which acid suppression cannot treat.
 
-Twenty-four-hour esophageal pH testing guides antireflux surgery and refractory symptoms. It separates ongoing acid reflux from functional disorders or drug-induced and biliary injury. In older patients, esophageal manometry mainly localizes the LES before pH testing and assesses peristalsis before surgery.
-
-> Current practice (not the book): In dysphagia, consider eosinophilic esophagitis (EoE), diagnosed by 15 or more eosinophils per high-power field; treat with PPIs (30%–50% response), elimination diets, topical swallowed glucocorticoids (50%–80%), or weekly subcutaneous dupilumab. <span class="study-source-link">— Harrison 22e, ch. 334, p. 2512</span>
+Twenty-four-hour esophageal pH testing guides antireflux surgery and refractory symptoms. It separates ongoing acid reflux from functional disorders or drug-induced and biliary injury. In older patients, esophageal manometry mainly localizes the LES before pH testing and assesses peristalsis before surgery. In dysphagia, also look for eosinophilic esophagitis on biopsy; treat it first with a PPI, or with an elimination diet or a swallowed topical glucocorticoid<span class="study-source-link"> (Harrison 22e, p. 2512, 2025)</span>.
 
 ### Los Angeles grading
 
@@ -127,25 +125,19 @@ Treatment aims to relieve symptoms, heal esophagitis, prevent relapse, and preve
 
 ### Lifestyle measures and antacids
 
-Certain triggers can worsen symptoms or esophageal pH, though evidence for avoiding them is limited. Common culprits include smoking, alcohol, chocolate, peppermint, coffee, and fatty or citrus foods. Elevating the head of the bed and losing weight improved GERD variables in case-control studies.
-
-> Current practice (not the book): Recommend weight loss for overweight or obese patients and head-of-bed elevation for nocturnal GERD symptoms. <span class="study-source-link">— ACG GERD guideline, 2022</span>
+Certain triggers can worsen symptoms or esophageal pH, though evidence for avoiding them is limited. Common culprits include smoking, alcohol, chocolate, peppermint, coffee, and fatty or citrus foods. Elevating the head of the bed and losing weight improved GERD variables in case-control studies; advise the first for night symptoms and the second in overweight patients<span class="study-source-link"> (ACG, 2022)</span>.
 
 Antacids and alginic acid relieve mild nonerosive symptoms but do not achieve PPI healing rates in erosive disease. Side effects include salt overload, constipation, hypercalcemia, and reduced absorption of tetracycline, azithromycin, and quinolones. Use caution in chronic kidney disease or liver failure because of reduced clearance and altered electrolyte metabolism.
 
 ### Prokinetics, H2-receptor antagonists and PPIs
 
-**Prokinetic drugs** include metoclopramide, clebopride, domperidone, and levosulpiride. They are only moderately effective and lack controlled trials in older adults. Older patients face higher risks of tardive dyskinesia, confusion, drowsiness, and renal accumulation on these agents.
+**Prokinetic drugs** include metoclopramide, clebopride, domperidone, and levosulpiride. They are only moderately effective and lack controlled trials in older adults. Older patients face higher risks of tardive dyskinesia (sometimes irreversible), confusion, drowsiness, and renal accumulation on these agents; the Israeli label usually limits metoclopramide to 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
 
 Prokinetics did not heal esophagitis better than placebo (relative risk 0.71, 95% confidence interval [CI] 0.46–1.10). Treatment therefore relies on acid suppression.
 
-> Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure, a particular danger in older adults. The Israeli Ministry of Health Pramin label generally limits adult use to 5 days outside diabetic gastroparesis and diagnostic procedures. The European Medicines Agency (EMA, 2013) also sets a 5-day limit (at most 10 mg three times daily) and no longer licenses it for chronic reflux, dyspepsia, or gastroparesis.
-
 **Across 34 trials (1314 participants), PPIs relieved heartburn better than H2-blockers (H2RAs) and prokinetics in empiric GERD and endoscopy-negative disease.** Against placebo, PPIs improved empiric heartburn across 2 trials (relative risk 0.37, 95% CI 0.32–0.44). They also outperformed placebo across 10 trials in endoscopy-negative disease (relative risk 0.71, 95% CI 0.65–0.78).
 
-Across a 134-trial meta-analysis (35,978 patients), standard-dose PPIs and H2RAs, unlike prokinetics, healed esophagitis better than placebo. In the pooled comparisons, PPIs beat placebo (5 trials, 956 patients; relative risk 0.22, 0.15–0.31), H2RAs beat placebo less strongly (10 trials, 1241 patients; 0.74, 0.66–0.84), and PPIs beat H2RAs directly (26 trials, 4032 patients; 0.51, 0.44–0.59).
-
-> Current practice (not the book): Potassium-competitive acid blockers (PCABs) like vonoprazan are more potent than PPIs for erosive esophagitis; healing efficacy ranks PCABs above PPIs above H2RAs, especially in severe disease. <span class="study-source-link">— Harrison 22e, ch. 334, p. 2511</span>
+Across a 134-trial meta-analysis (35,978 patients), standard-dose PPIs and H2RAs, unlike prokinetics, healed esophagitis better than placebo. In the pooled comparisons, PPIs beat placebo (5 trials, 956 patients; relative risk 0.22, 0.15–0.31), H2RAs beat placebo less strongly (10 trials, 1241 patients; 0.74, 0.66–0.84), and PPIs beat H2RAs directly (26 trials, 4032 patients; 0.51, 0.44–0.59). PPIs stay the first choice; the newer potassium-competitive acid blockers, such as vonoprazan, heal better still<span class="study-source-link"> (Harrison 22e, p. 2511, 2025)</span>.
 
 ### Choosing a PPI and its dose
 
@@ -184,9 +176,7 @@ Several baseline features predict higher relapse risk after stopping acid suppre
 
 Step-up therapy escalates from an H2RA or half-dose PPI. Step-down therapy starts with a full-dose PPI and tapers down. Step-down is more rational given PPI superiority, though cost-effectiveness comparisons in older adults are lacking.
 
-Unchecked chronic PPI use adds polypharmacy, drug interactions, and adverse events. Therefore, **avoid long-term PPIs without clear indications and deprescribe whenever possible**. A Cochrane review found on-demand deprescribing lowered pill burden and cost but increased symptom dissatisfaction. Maintenance decisions rightly differ between uncomplicated nonerosive reflux and severe esophagitis, stricture, or Barrett esophagus.
-
-> Current practice (not the book): Regularly review long-term PPI indications, stepping twice-daily dosing to once daily and offering deprescribing trials if unindicated; continue PPIs in severe esophagitis, stricture, Barrett esophagus, EoE, or high bleeding risk. <span class="study-source-link">— AGA clinical practice update on PPI de-prescribing, 2022</span>
+Unchecked chronic PPI use adds polypharmacy, drug interactions, and adverse events. Therefore, **avoid long-term PPIs without clear indications and deprescribe whenever possible**. A Cochrane review found on-demand deprescribing lowered pill burden and cost but increased symptom dissatisfaction. Keep the PPI after severe esophagitis, esophageal ulcer, or stricture, in Barrett esophagus or eosinophilic esophagitis, and at high risk of upper gastrointestinal bleeding<span class="study-source-link"> (AGA, 2022)</span>. Step most other twice-daily users down to once daily<span class="study-source-link"> (AGA, 2022)</span>.
 
 ### Antireflux surgery
 
@@ -197,9 +187,9 @@ Laparoscopic fundoplication has lowered surgical morbidity and mortality in olde
 - Severe dysphagia or aspiration with a large hiatal hernia.
 - Barrett esophagus with high-grade dysplasia.
 
-> Current practice (not the book): For Barrett esophagus with high-grade dysplasia, guidelines endorse endoscopic mucosal ablation rather than esophagectomy, which carries 3%–10% mortality; Barrett metaplasia progresses to cancer at 0.1%–0.3% per year. <span class="study-source-link">— Harrison 22e, ch. 334, pp. 2510–2511</span>
+> Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic ablation, not surgery. <span class="study-source-link">— Harrison 22e, pp. 2510–2511, 2025</span>
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4); metoclopramide: European Medicines Agency referral, 2013.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4); metoclopramide: Israeli Pramin label, 2024.</p>
 
 ## Long-term PPI safety
 
@@ -216,8 +206,6 @@ PPIs are widely prescribed for prolonged periods. Figure 85-10 diagrams plausibl
 - **Coronavirus disease 2019 (COVID-19).** Meta-analyses report nonsignificantly higher infection rates (odds ratio 1.33) without proven causation. Severe outcomes (odds ratios 1.46–1.67) and secondary infections (odds ratio 2.91) were higher.
 - **Microbiota, frailty, and mortality.** In hospitalized older adults, PPIs were among the drugs most strongly associated with gut microbiota composition, and dysbiosis was associated with mortality. Chronic use links to functional decline in frail elders. High-dose PPIs at hospital discharge correlate with higher 1-year mortality.
 
-> Current practice (not the book): PPI side effects are generally minimal; observational links to kidney disease, dementia, cardiovascular disease, and fractures carry substantial confounding. Keep the lowest effective dose and deprescribe only for lack of indication. <span class="study-source-link">— Harrison 22e, ch. 334, p. 2511; AGA clinical practice update on PPI de-prescribing, 2022</span>
-
 ### Drug interactions
 
 Raising intragastric pH reduces bioavailability of acid-dependent drugs like ketoconazole and atazanavir by 50% or more. Metabolized mainly by cytochrome P450 2C19 (CYP2C19), omeprazole cuts diazepam clearance by 30% and phenytoin clearance by 10%. **Omeprazole and esomeprazole** are discouraged with clopidogrel because they block CYP2C19 bioactivation.
@@ -226,7 +214,7 @@ Pantoprazole, rabeprazole, and lansoprazole lack formal contraindication with cl
 
 ### Overuse
 
-In one study of 946 PPI users, 35% had a documented upper GI disorder. Another 10% received empirical symptom therapy and 18% gastroprotection, while **up to 36%** lacked an appropriate indication. PPIs are frequently started in hospital, and up to 50% continue after discharge without a clear indication. Review every older long-term user periodically.
+In one study of 946 PPI users, 35% had a documented upper GI disorder. Another 10% received empirical symptom therapy and 18% gastroprotection, while **up to 36%** lacked an appropriate indication. PPIs are frequently started in hospital, and up to 50% continue after discharge without a clear indication. Review every older long-term user periodically, and stop a PPI because its indication is missing, not for fear of the reported adverse effects<span class="study-source-link"> (AGA, 2022)</span>.
 
 Figure 85-10 (p. 1323): possible mechanisms behind the adverse events linked to long-term proton pump inhibitors, organ by organ.
 
@@ -285,9 +273,7 @@ With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only i
 | Stool antigen | Noninvasive; 94%–97%; shows active infection; monitoring after treatment | Less acceptable to some; active bleeding lowers specificity, not sensitivity |
 | Carbon-13 (13C)-urea breath test | Noninvasive; 91%–92%; shows active infection; monitoring after treatment | False negatives with PPIs, bismuth, antibiotics, or active ulcer bleeding |
 
-**Confirm eradication** at least 1 month after therapy to avoid false negatives, as symptom relief never proves cure. Perform repeat endoscopy with histology after peptic ulcer, gastric mucosa-associated lymphoid tissue (MALT) lymphoma, or severe gastritis. A noninvasive test may be used for mild or moderate chronic gastritis. The 13C-urea breath test outperforms serology in older adults and outperformed stool antigen testing in frail hospitalized patients.
-
-> Current practice (not the book): Test every treated patient for cure at least 4 weeks post-therapy via urea breath, stool antigen, or biopsy testing. Hold PPIs for 2 weeks and avoid bismuth and antibiotics for 4 weeks beforehand; never use serology. <span class="study-source-link">— ACG H. pylori treatment guideline, 2024</span>
+**Confirm eradication** at least 1 month after therapy to avoid false negatives, as symptom relief never proves cure. Perform repeat endoscopy with histology after peptic ulcer, gastric mucosa-associated lymphoid tissue (MALT) lymphoma, or severe gastritis. A noninvasive test may be used for mild or moderate chronic gastritis. The 13C-urea breath test outperforms serology in older adults and outperformed stool antigen testing in frail hospitalized patients. Stop PPIs for 2 weeks before a breath or stool antigen test; an H2-blocker or antacid may continue<span class="study-source-link"> (ACG, 2024)</span>. Avoid bismuth and antibiotics for at least 4 weeks before any test of cure<span class="study-source-link"> (ACG, 2024)</span>.
 
 Serum pepsinogen I and II rise in nonatrophic *H. pylori* gastritis. Pepsinogen II then falls significantly after cure in older adults. A low pepsinogen I level or I/II ratio may identify corpus atrophy, whereas gastrin-17 reflects antral mucosa.
 
@@ -299,7 +285,7 @@ The book's standard first-line **triple therapy** combines a twice-daily PPI wit
 
 In older adults, 7-day regimens achieved under 13% adverse events and under 6% discontinuation. Once-daily standard PPI and clarithromycin 250 mg twice daily matched higher doses in older trials. Extending therapy from 7 to 14 days or using a 10-day sequential regimen raises eradication.
 
-> Current practice (not the book): Give 14-day bismuth quadruple therapy first-line when clarithromycin resistance exceeds 15% or is unknown; 14-day rifabutin triple or vonoprazan dual therapy are alternatives without penicillin allergy, and 7–10-day courses are inferior. <span class="study-source-link">— ACG H. pylori treatment guideline, 2024; Harrison 22e, ch. 335, p. 2528</span>
+> Current practice (not the book): Exam: a PPI, clarithromycin and amoxicillin (or a nitroimidazole) for at least a week; now: a PPI, bismuth, tetracycline and metronidazole for 14 days when clarithromycin susceptibility is unknown. <span class="study-source-link">— ACG, 2024; Harrison 22e, p. 2528, 2025</span>
 
 Pooled trials in older patients report intention-to-treat (ITT) and per-protocol (PP) eradication rates alongside historical drug regimens. Keep in mind that side effects, nausea, or complex schedules can limit real-world adherence in older adults.
 
@@ -339,11 +325,11 @@ Prevention targets high-risk older patients before ulcer bleeding occurs. Six pr
 
 ### Treating idiopathic ulcers and PPI regimens
 
-For ulcers unrelated to *H. pylori* or NSAIDs, give a standard-dose PPI. Treat for **at least 4 weeks (duodenal) or 8 weeks (gastric)**. Investigate nonresponders for nonadherence, occult NSAIDs, acid hypersecretion, or false-negative *H. pylori* tests during bleeding, PPI, or antibiotic use. Refer persistent ulcers to gastroenterology.
+For ulcers unrelated to *H. pylori* or NSAIDs, give a standard-dose PPI. Treat for **at least 4 weeks (duodenal) or 8 weeks (gastric)**. Investigate nonresponders for nonadherence, occult NSAIDs, acid hypersecretion, or false-negative *H. pylori* tests during bleeding, PPI, or antibiotic use, and refer persistent ulcers to gastroenterology.
 
-> Current practice (not the book): Keep a PPI indefinitely after a bleeding ulcer unrelated to *H. pylori* or NSAIDs, because 42% rebleed within 7 years without protection. <span class="study-source-link">— Harrison 22e, ch. 51, p. 317</span>
+> Current practice (not the book): Exam: after a bleeding ulcer without *H. pylori* or NSAIDs, a PPI for at least 4 weeks (duodenal) or 8 weeks (gastric). Now: keep the PPI indefinitely. <span class="study-source-link">— Harrison 22e, p. 317, 2025</span>
 
-Specific PPI regimens apply across gastric indications. **Steroids alone need no gastroprotection unless combined with NSAIDs, and anticoagulants alone need none unless paired with antiplatelets.**
+In intensive care, keep stress-ulcer prophylaxis for patients at high risk of bleeding, such as ventilation without enteral feeding, cirrhosis, platelets below 50 thousand per microliter, or an international normalized ratio above 1.5<span class="study-source-link"> (Harrison 22e, p. 318, 2025)</span>. **Steroids alone need no gastroprotection unless combined with NSAIDs, and anticoagulants alone need none unless paired with antiplatelets.**
 
 **Proton pump inhibitor regimens and durations by ulcer indication**
 
@@ -355,8 +341,6 @@ Specific PPI regimens apply across gastric indications. **Steroids alone need no
 | Peptic ulcer bleeding | 80 mg IV bolus, then 8 mg/hour | 72 hours |
 | NSAID or antiplatelet prevention | Standard or half dose from first dose | Long term |
 | NSAID-induced mucosal lesions | Standard dose | 8 weeks |
-
-> Current practice (not the book): Give stress-ulcer PPI prophylaxis to critically ill patients with at least 4% bleeding risk, including mechanical ventilation without enteral feeding, cirrhosis, platelets below 50 × 10⁹/L, or international normalized ratio above 1.5. <span class="study-source-link">— Harrison 22e, ch. 51, p. 318</span>
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard p. 1329–1331</a> (Figures 85-17 to 85-19).</p>
 
@@ -404,15 +388,15 @@ Life-threatening peptic ulcer bleeding on NOACs carries all-cause mortality up t
 
 **Resuscitate first.** Assess hemodynamic status immediately and stabilize the patient before endoscopy, without waiting for hemoglobin to reach its nadir. Risk stratification then guides endoscopy timing, level of care, and discharge planning.
 
-The book transfuses when hemoglobin falls to **8 g/dL (80 g/L) or less**. Transfuse at higher levels with volume depletion or severe coronary, pulmonary, or renal disease.
+The book transfuses when hemoglobin falls to **8 g/dL or less**, and at higher levels with volume depletion or severe coronary, pulmonary, or renal disease.
 
-> Current practice (not the book): In hospitalized UGIB, transfuse red cells at a restrictive hemoglobin threshold below 7 g/dL (70 g/L), which reduces rebleeding and death compared with 9 g/dL (90 g/L). <span class="study-source-link">— Harrison 22e, ch. 51, p. 318; ACG upper GI and ulcer bleeding guideline, 2021</span>
+> Current practice (not the book): Exam: transfuse at hemoglobin 8 g/dL or less. Now: below 7 g/dL. <span class="study-source-link">— ACG, 2021; Harrison 22e, p. 318, 2025</span>
 
 ### Endoscopy and the Forrest classification
 
-Endoscopy within 24 to 48 hours identifies a bleeding site in most patients, with 15%–30% actively bleeding. Routine 24-hour second-look endoscopy is not recommended, but repeat endoscopy is indicated for clinical rebleeding.
+Endoscopy within 24 to 48 hours identifies a bleeding site in most patients, with 15%–30% actively bleeding; routine 24-hour second-look endoscopy is not recommended, but repeat endoscopy is indicated for clinical rebleeding.
 
-> Current practice (not the book): Perform endoscopy within 24 hours of presentation (within 6–12 hours adds no benefit); erythromycin 250 mg IV given 30–90 minutes beforehand improves visualization. <span class="study-source-link">— Harrison 22e, ch. 51, p. 319; ACG upper GI and ulcer bleeding guideline, 2021</span>
+> Current practice (not the book): Exam: endoscopy within 24 to 48 hours of the bleed. Now: within 24 hours in most patients; going faster adds no benefit. <span class="study-source-link">— ACG, 2021; Harrison 22e, p. 319, 2025</span>
 
 **Forrest ulcer classification findings, rebleeding rates, and mortality**
 
@@ -460,13 +444,9 @@ Forrest type 1 denotes active bleeding, type 2 recent bleeding, and type 3 a les
 
 Mortality did not differ significantly in any comparison. Combined therapy still reduced rebleeding and need for surgery.
 
-> Current practice (not the book): High-dose PPI after endoscopic therapy cuts further bleeding and mortality in high-risk ulcers (active bleeding, visible vessel, or adherent clot), with comparable efficacy via continuous or intermittent dosing. <span class="study-source-link">— Harrison 22e, ch. 51, p. 317</span>
+A **pre-endoscopic PPI** (omeprazole or pantoprazole 80 mg IV bolus, then 8 mg/hour) reduces the need for endoscopic therapy but does not improve final clinical outcomes. Erythromycin 250 mg IV, given 30–90 minutes before endoscopy, improves the view<span class="study-source-link"> (Harrison 22e, p. 319, 2025)</span>. Give continuous IV PPI for 72 hours after hemostasis of active bleeding, a visible vessel, or an adherent clot.
 
-A **pre-endoscopic PPI** (omeprazole or pantoprazole 80 mg IV bolus, then 8 mg/hour) reduces the need for endoscopic therapy. However, it does not improve final clinical outcomes. Give continuous IV PPI for 72 hours after hemostasis of active bleeding, a visible vessel, or an adherent clot.
-
-A meta-analysis showed similar rebleeding, surgery, and mortality rates with oral and IV PPIs. Oral therapy is therefore a cheaper alternative. However, acid suppression never replaces endoscopic control of active bleeding.
-
-> Current practice (not the book): After endoscopic hemostasis, give high-dose PPI continuously or intermittently for 3 days, followed by twice-daily oral PPI for 2 weeks. <span class="study-source-link">— ACG upper GI and ulcer bleeding guideline, 2021</span>
+A meta-analysis showed similar rebleeding, surgery, and mortality rates with oral and IV PPIs. Oral or intermittent doses, such as 40 mg 2–4 times a day for 3 days after the IV bolus, are therefore a cheaper alternative to the infusion<span class="study-source-link"> (Harrison 22e, p. 317, 2025)</span>. However, acid suppression never replaces endoscopic control of active bleeding.
 
 Manage rebleeding after initial hemostasis with repeat endoscopic therapy. Persistent or recurrent bleeding requires surgery or interventional radiology.
 
@@ -484,31 +464,25 @@ no: Avoid routine 24-hour second-look endoscopy and plan ulcer prevention (p. 13
 
 ### Bleeding on a newer oral anticoagulant
 
-For NOAC-related UGIB, the book withholds the anticoagulant and delays endoscopy. In severe bleeding, the book adds urgent endoscopy and targeted reversal. Give **idarucizumab** for dabigatran or andexanet alfa for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban).
+For NOAC-related UGIB, the book withholds the anticoagulant and delays endoscopy. In severe bleeding, the book adds urgent endoscopy and targeted reversal. Give **idarucizumab** for dabigatran or andexanet alfa for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban). Where andexanet alfa is unavailable, four-factor prothrombin complex concentrate 25–50 units/kg is the alternative<span class="study-source-link"> (Harrison 22e, p. 954, 2025)</span>.
 
-> Current practice (not the book): For urgent reversal of a factor Xa inhibitor in life-threatening bleeding, use four-factor prothrombin complex concentrate (PCC; 25–50 units/kg) — Harrison 22e, p. 954.
-
-> Current practice (not the book): Do not routinely give PCC, idarucizumab, or andexanet alfa for GI bleeding on direct oral anticoagulants. Reserve reversal for life-threatening bleeding within 24 hours of the last dose — American College of Gastroenterology–Canadian Association of Gastroenterology guideline, 2022.
+> Current practice (not the book): Exam: reverse severe bleeding with idarucizumab (dabigatran) or andexanet alfa (factor Xa inhibitors). Now: no routine reversal; consider it only in life-threatening bleeding within 24 hours of the last dose. <span class="study-source-link">— ACG–CAG, 2022</span>
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); Harrison 22e, p. 954.</p>
 
 ## Variceal bleeding
 
-Manage suspected variceal hemorrhage on its own pathway. Start vasoactive drugs (somatostatin or octreotide; vasopressin or terlipressin) immediately when variceal bleeding is suspected. **Endoscopic band ligation** has replaced sclerotherapy due to fewer complications.
+Manage suspected variceal hemorrhage on its own pathway. Start vasoactive drugs (somatostatin or octreotide; vasopressin or terlipressin) immediately when variceal bleeding is suspected, and in cirrhosis give an antibiotic such as ceftriaxone at the same time<span class="study-source-link"> (Harrison 22e, p. 319, 2025)</span>. **Endoscopic band ligation** has replaced sclerotherapy due to fewer complications.
 
-Selected high-risk patients may qualify for early (within 72 hours) transjugular intrahepatic portosystemic shunt (TIPS). However, older adults face higher mortality and hospitalization, so obtain gastroenterology consultation.
-
-> Current practice (not the book): Give cirrhotic patients presenting with UGIB prophylactic antibiotics (such as ceftriaxone) and IV vasoactive therapy immediately; transfuse below hemoglobin 7 g/dL (70 g/L) targeting 7–9 g/dL (70–90 g/L). <span class="study-source-link">— Harrison 22e, pp. 319, 2714 (Baveno VIII consensus, 2026, targets 7–8 g/dL)</span>
+Selected high-risk patients may qualify for early (within 72 hours) transjugular intrahepatic portosystemic shunt (TIPS). However, older adults face higher mortality and hospitalization, so obtain gastroenterology consultation. When transfusing in variceal bleeding, aim for a hemoglobin of 7–8 g/dL, not higher<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
 ### Primary and secondary prophylaxis
 
-**Primary prophylaxis.** Nonselective beta-blockers prevent first variceal bleeding effectively, though older adults need monitoring for orthostasis, fatigue, and mood changes. Portal hypertensive gastropathy usually bleeds chronically and occultly; nonselective beta-blockers may help, though geriatric data are limited.
-
-> Current practice (not the book): Carvedilol is preferred in compensated cirrhosis because it lowers portal pressure more than propranolol or nadolol and improves survival in clinically significant portal hypertension. <span class="study-source-link">— Baveno VIII consensus, 2026; Harrison 22e, p. 2714</span>
+**Primary prophylaxis.** Nonselective beta-blockers, in compensated cirrhosis preferably carvedilol<span class="study-source-link"> (Baveno VIII, 2026)</span>, prevent first variceal bleeding effectively, though older adults need monitoring for orthostasis, fatigue, and mood changes. Portal hypertensive gastropathy usually bleeds chronically and occultly; nonselective beta-blockers may help, though geriatric data are limited. Reduce or stop the beta-blocker if systolic pressure stays below 90 mm Hg, mean pressure stays below 65 mm Hg, or hepatorenal kidney injury develops<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
 **Preventing variceal rebleeding.** The book regards nonselective beta-blockers as unestablished for secondary prophylaxis. It designates repeated endoscopic band ligation as the treatment of choice.
 
-> Current practice (not the book): Combine a nonselective beta-blocker with endoscopic band ligation to prevent variceal rebleeding, reserving TIPS for failure; reduce or stop beta-blockers in ascites if systolic pressure falls below 90 mm Hg or hepatorenal injury occurs. <span class="study-source-link">— Baveno VIII consensus, 2026</span>
+> Current practice (not the book): Exam: repeated band ligation alone, beta-blockers not established; now: ligation plus a nonselective beta-blocker, preferably carvedilol, and TIPS if bleeding recurs. <span class="study-source-link">— Baveno VIII, 2026; Harrison 22e, p. 2714, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1335</a></p>
 
@@ -530,17 +504,17 @@ Early risk stratification guides medical, endoscopic, and surgical care. Functio
 - **Post-endoscopy risk (Rockall, 0–11):** complete score **0–2** low, **3–7** intermediate, **8–11** high (pre-endoscopy clinical Rockall >0 is intermediate/high).
 - **Geriatric prognosis (MPI, 0–1):** averages 8 comprehensive geriatric assessment domains — **<0.33** low, **0.34–0.66** moderate, **>0.66** high risk for mortality, prolonged stay, and institutionalization.
 
-The MPI averages eight domain scores (each 0, 0.5, or 1) to predict mortality, length of stay, and institutionalization. Meanwhile, the Forrest classification remains the primary endoscopic tool separating high- and low-risk ulcers. Post-discharge support needs still require assessment.
+The MPI averages eight domain scores (each 0, 0.5, or 1) to predict mortality, length of stay, and institutionalization. Meanwhile, the Forrest classification remains the primary endoscopic tool separating high- and low-risk ulcers, and post-discharge support needs still require assessment.
 
-> Current practice (not the book): A Glasgow-Blatchford score of 0–1 identifies very-low-risk patients safe for emergency department discharge with outpatient follow-up, as only about 1% require intervention or die. <span class="study-source-link">— ACG upper GI and ulcer bleeding guideline, 2021; Harrison 22e, p. 319</span>
+> Current practice (not the book): Exam: only a Glasgow-Blatchford score of 0 may suit outpatient care; above 0 is high risk. Now: a score of 0 or 1 can go home with outpatient follow-up. <span class="study-source-link">— ACG, 2021; Harrison 22e, p. 319, 2025</span>
 
 ### Preventing the next bleed
 
 **Preventing recurrent ulcer bleeding** targets the underlying cause, confirms *H. pylori* eradication, and reviews every antithrombotic agent. To resume an NSAID, use a COX-2-selective inhibitor at the lowest effective dose plus a daily PPI.
 
-For bleeding ulcers on low-dose aspirin, clarify the indication. The book resumes **secondary-prevention aspirin** for established cardiovascular disease as soon as bleeding stops, alongside a long-term daily PPI. Restart it ideally within 1–3 days and certainly within 7 days. Primary-prevention aspirin should generally not be resumed.
+For bleeding ulcers on low-dose aspirin, clarify the indication. The book resumes **secondary-prevention aspirin** for established cardiovascular disease as soon as bleeding stops, ideally within 1–3 days and certainly within 7 days. It adds a long-term daily PPI, and primary-prevention aspirin should generally not be resumed.
 
-> Current practice (not the book): Continue secondary-prevention aspirin during GI bleeding (or resume immediately once endoscopic hemostasis is confirmed, lowering 8-week mortality from 13% to 1%); stop aspirin used solely for primary prevention. <span class="study-source-link">— ACG–CAG antithrombotic guideline, 2022; Harrison 22e, p. 317</span>
+> Current practice (not the book): Exam: restart secondary-prevention aspirin ideally within 1–3 days after the bleeding stops, certainly within 7. Now: do not stop it, or restart it the day endoscopy confirms hemostasis. <span class="study-source-link">— ACG–CAG, 2022; Harrison 22e, p. 317, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1334">Hazzard p. 1334–1335</a> (Table 85-9).</p>
 
@@ -586,10 +560,10 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 | > 50% | Share of upper gastrointestinal bleeding (UGIB) in cirrhosis that is nonvariceal | — |
 | > 12 mm Hg | Hepatic venous pressure gradient at which varices can bleed | — |
 | ≤ 8 g/dL (80 g/L) | Book transfusion threshold in UGIB (higher if unstable or comorbid; current < 7) | — |
-| 24–48 h | Endoscopy window in acute UGIB (repeat only if rebleeding) | — |
+| 24–48 h | Book's endoscopy window in acute UGIB; current: within 24 h (repeat only if rebleeding) | — |
 | 55% / 43% / 5% | Forrest rebleeding: 1a–1b active, 2a visible vessel, 3 clean base | — |
 | 80 mg + 8 mg/h × 72 h | IV PPI bolus and infusion after high-risk ulcer hemostasis | — |
-| 1–3 days (≤ 7 days) | Restart secondary-prevention aspirin after hemostasis | — |
+| 1–3 days (≤ 7 days) | Book's restart of secondary-prevention aspirin after hemostasis; current: do not stop it, or restart the same day | — |
 | 0 / ≤ 2 | Low risk: Glasgow-Blatchford 0 (range 0–23); complete Rockall ≤ 2 (range 0–11) | — |
 | < 0.33 / > 0.66 | Multidimensional Prognostic Index (0–1) low / high risk | — |
 | Every 3 years | Surveillance endoscopy in autoimmune atrophic gastritis | — |
@@ -711,19 +685,19 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 
 <details class="study-self-check" data-check-key="85s:18"><summary>How is variceal rebleeding prevented?</summary>
 
-<strong>Current: nonselective beta-blocker, preferably carvedilol, plus band ligation</strong> (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (pp. 1334–1335)
+<strong>Exam: repeated band ligation alone</strong> (beta-blockers not established); now: ligation plus a nonselective beta-blocker, preferably carvedilol, and TIPS if bleeding recurs. (pp. 1334–1335)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:19"><summary>When should secondary-prevention aspirin restart after a bleeding ulcer?</summary>
 
-<strong>Do not hold, or restart on day of endoscopic hemostasis</strong> (book: 1–3 days, up to 7 days, with long-term PPI); usually stop primary-prevention aspirin. (p. 1334)
+<strong>Exam: ideally within 1–3 days, certainly within 7 days</strong>, with a long-term PPI; now: do not stop it, or restart on the day of endoscopic hemostasis; usually stop primary-prevention aspirin. (p. 1334)
 
 </details>
 
-<details class="study-self-check" data-check-key="85s:20"><summary>What is the current first-line H. pylori regimen when susceptibility is unknown?</summary>
+<details class="study-self-check" data-check-key="85s:20"><summary>Which first-line H. pylori regimen does the exam expect, and which is used now when susceptibility is unknown?</summary>
 
-<strong>14-day bismuth quadruple therapy</strong> (alternatives if no penicillin allergy: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. Current regimen: <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG H. pylori treatment guideline</a>. (p. 1328)
+<strong>Exam: PPI–clarithromycin–amoxicillin (or a nitroimidazole) for at least 7 days.</strong> <strong>Now: 14-day bismuth quadruple therapy</strong>, or without penicillin allergy 14-day rifabutin triple or vonoprazan dual therapy. Current regimen: <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG H. pylori treatment guideline</a>. (p. 1328)
 
 </details>
 

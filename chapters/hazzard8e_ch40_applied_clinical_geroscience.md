@@ -52,6 +52,10 @@ Aging is no longer a mysterious “black box.” It used to be common for a rese
 
 *TABLE 40-1 ■ GEROSCIENCE GLOSSARY*
 
+| |
+|---|
+| • **Geroscience.** Posits that fundamental biological mechanisms play important roles in the susceptibility of aged individuals to multiple chronic diseases<br>• **Healthspan.** Duration of healthy, active life before the occurrence of functional limitation and dependence<br>• **Lifespan.** Normal duration of life of members of a given species, typically as median lifespan<br>• **Hallmarks or pillars of aging:** Interrelated cellular biologic processes that are manifest with aging and could be potential targets to extend healthspan<br>◦ **Macromolecular damage.** Accumulation of damaged proteins, lipids, and DNA often attributed to oxidative damage<br>◦ **Altered metabolism.** Processes of cellular biochemistry, signal transduction pathways, and energy homeostasis that lead to age-related changes in pathways that regulate growth, metabolism, and nutrient sensing<br>◦ **Proteostasis.** Impaired folding during synthesis of protein and failure to renew or degrade misfolded proteins leading to damaged cellular components<br>◦ **Inflammation.** Non-cell-autonomous processes leading to elevated levels of blood inflammatory markers that are both consequent of and causative to chronic disease<br>◦ **Stress adaptation.** Continuum from psychological to molecular stresses that encompass both beneficial short-term stress and prolonged exposure to stress can overwhelm compensatory responses<br>◦ **Epigenetics.** Changes in how genes are turned on or expressed, inclusive of DNA methylation, histone modification, chromatin remodeling, and enzymatic systems<br>◦ **Cellular senescence.** Cell cycle arrest and a proinflammatory senescent cell phenotype triggered by molecular damage and metabolic stressors<br>◦ **Stem cells / regeneration.** Loss of adult stem cells and ability of cells or tissues to regenerate<br>• **Multifactorial complexity.** Conditions caused by many contributing factors or do not stem from a single genetic cause<br>• **Geriatric syndrome.** Unifying features of multifactorial clinical conditions that involve multiple systems and do not fit into discrete disease categories (eg, frailty, falls, delirium, incontinence) |
+
 ![Figure 40-1](hazzard8e_ch40_figure-40-1_p594.webp)
 
 *FIGURE 40-1. Hallmarks/pillars of aging.*
@@ -61,6 +65,10 @@ These insightful discoveries suggest that aging processes can be modified to inc
 ![Table 40-2](hazzard8e_ch40_table-40-2_p594.webp)
 
 *TABLE 40-2 ■ GEROSCIENCE HYPOTHESIS: SUPPORTING OBSERVATIONS AND DISCOVERIES*
+
+| |
+|---|
+| 1. Biological aging involves categories of distinct processes referred to as the hallmarks or pillars of biological aging.<br>2. These processes can be manipulated in animal models using genetics and drugs.<br>3. Such manipulations can result in favorable changes to lifespan and/or healthspan.<br>4. Biological aging represents the greatest shared factor for multiple chronic diseases. |
 
 <a id="p595"></a>**[p. 595]**
 
@@ -140,6 +148,20 @@ One way to assess the likelihood of successful translation of a geroscience-base
 
 *TABLE 40-3 ■ PRECLINICAL EVIDENCE FOR GEROSCIENCE-BASED INTERVENTIONS*
 
+| |
+|---|
+| **Extension of healthspan and lifespan** |
+| Caloric restriction/food-clocking/ketogenic diets<br>Exercise<br>Rapamycin<br>17-α-estradiol<br>Angiotensin-converting enzyme (ACE) inhibitor, angiotensin II receptor blockers (ARBs)<br>Metformin<br>Senolytics: dasatinib, quercetin, navitoclax, piperlongumine, fisetin, A1331852, A1155463, FOXO4-related peptide, others |
+| **Extension of healthspan<sup>a</sup>** |
+| Flavonoids/resveratrol/sirtuin activators<br>Senescence-associated secretory phenotype (SASP) inhibitors: ruxolitinib, rapamycin, metformin |
+| **Extension of lifespan<sup>b</sup>** |
+| Acarbose<br>Nordihydroguaiaretic acid (NDGA; median lifespan only)<br>Protandim<br>Methionine restriction<br>Aspirin (median lifespan only), salicylic acid |
+| **Other potential interventions** |
+| Anti-GDF8, GDF11, anti-activin A<br>CD38 inhibitors, NAD mimetics<br>Humanins<br>Protein aggregation inhibitors |
+
+<sup>a</sup>In some cases, information on lifespan extension is not available
+<sup>b</sup>In some cases, information on healthspan extension is not available.
+
 ### Senotherapeutics as an Example of Geroscience Discovery-to-Translation
 
 Progress has been made toward targeting fundamental aging processes, and multiple interventions are currently being explored, especially cellular senescence. Senolytic agents <a id="p599"></a>**[p. 599]** were first described on the basis of their inhibition of senescent cell apoptotic pathways. In preclinical models, clearance of senescent cells improves age-related phenotypes, such as chronic diseases, poor resilience, and geriatric syndromes including frailty. Interventions that genetically or pharmacologically remove senescent cells in animal models of aging offer proof-of-concept that they can be translated to human conditions associated with aging, especially those with heavy senescent cell burden. There are many potential interventions proposed to intervene in primary aging processes that may be distinct from cellular senescence; however, these processes are not necessarily mutually exclusive, and in fact may be interdependent. This suggests that any intervention that targets a single fundamental aging process could affect multiple processes that impact aging. Translation of promising pharmacologic senolytic agents has begun with assessments of safety and target engagement, and these early studies will provide lessons for future geroscience-based interventions.
@@ -196,6 +218,31 @@ Geroscience-based clinical trials must adopt a geriatric-centric design so as to
 
 *TABLE 40-4 ■ OUTCOME MEASURES FOR CLINICAL TRIALS ON TRANSLATIONAL GEROSCIENCE*
 
+| |
+|---|
+| All-cause mortality |
+| Age-related diseases |
+| Functional disability |
+| Disease-free survival |
+| Time to incidence of a second or third age-related disease |
+| Composite outcomes (ie, from subsets of chronic diseases) |
+| Time to incidence of impairment of a first activity of daily living (ADL) |
+| Time between disability and death<sup>a</sup> |
+| End-of-life functional trajectory<sup>a</sup> |
+| Quality of death<sup>a</sup> |
+| Length of stay after elective surgery<sup>b</sup> |
+| Gait speed<sup>c</sup> |
+| Grip strength<sup>c</sup> |
+| Mobility stress test<sup>c</sup> |
+| Basic and instrumental ADLs<sup>c</sup> |
+| Number of chronic prescription medications |
+| Cognitive tests (eg, digit symbol substitution test) |
+| Surrogate endpoint biomarkers (see biomarker section) |
+
+<sup>a</sup>Could be included in longer clinical trials.
+<sup>b</sup>For clinical trials on resilience.
+<sup>c</sup>Quantitative intermediate or secondary outcome.
+
 Aging studies centered on geroscience-based interventions must be broadly inclusive to capture the heterogeneity of the aging population with respect to gender, race and ethnicity, genetics, socioeconomic status, physical functioning, comorbidities, disabilities, and complex physiology. Exclusion based on very old age or multiple comorbidities would limit those who would most likely benefit from geroscience interventions. Design strategies that may increase statistical power and clinical benefit include stratification by function, comorbidities, or surrogate biomarkers, as well as targeting patients at higher risk for the primary outcome. These approaches may also decrease the time to carry out the study and increase the likelihood of detecting an effect of the intervention. Caveats must be considered for inclusion of individuals with many major morbidities and/or profound functional impairment with limited life expectancy to avoid futile intervention or possible harm. Conversely, recruitment of older individuals lacking any age-related conditions and disabilities could minimize detection of new onset disease or disability during the prescribed study period.
 
 Lastly, standardization of geroscience-based clinical trial outcomes across interventional studies offers the advantages of comparing efficacy and safety findings, establishing benchmarks for assays of target engagement and changes in clinically meaningful endpoints, and assuring quality measures associated with reproducibility. Standardized outcome measures would necessarily apply to a common or core set of measurements and would vary slightly depending on target population (outpatient/community-dwelling, in-hospital, skilled nursing facility).
@@ -213,6 +260,15 @@ The search for biomarkers of longevity or use in clinical trials in geroscience 
 ![Table 40-5](hazzard8e_ch40_table-40-5_p602.webp)
 
 *TABLE 40-5 ■ CRITERIA FOR BIOMARKERS OF AGING IN CLINICAL TRIALS*
+
+| |
+|---|
+| 1. Association with chronologic age |
+| 2. Association with long-term mortality |
+| 3. Association with multiple age-related conditions/outcomes |
+| 4. Sensitivity to change |
+| 5. Changes in the biomarker associated with change in risk of outcome |
+| 6. Evidence of mediation in the context of effective interventions |
 
 Collaborative efforts to develop and validate biomarkers of aging for use in clinical research and practice are underway. Several candidate biomarkers outlined below reflect underlying cellular and molecular aging pathways, are associated with long-term mortality, and show association with multiple age-related conditions and outcomes other than mortality. The latter criteria are most difficult to meet. Longitudinal assessment of biomarkers not implicated in specific disease pathways are infrequently measured clinically or in large cohort studies; this greatly limits evaluation of sensitivity to change and association of change in biomarker with change in outcome risk. In order to meet the final criteria, “evidence of mediation in the context of effective intervention,” there must first be: (1) an accepted outcome for a geroscience trial, and (2) an intervention that is proven effective at changing the risk of that outcome. The field is making strides to meet these challenges. Aging outcomes trials are in progress, and interventions are under investigation that could one day demonstrate efficacy. Such investigations will provide needed validation of biomarkers of aging for use in clinical trials targeting aging biology.
 

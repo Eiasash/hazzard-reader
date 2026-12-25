@@ -69,6 +69,17 @@ Many of the risk factors for OSA increase with age ( **Table 44-1** ). Estimates
 
 ![Table 44-1](hazzard8e_ch44_table44-1_p646.webp)
 
+**Table 44-1 - Potential age-dependent risk factors in sleep-disordered breathing**
+
+| |
+|---|
+| Increased body mass index (central obesity) |
+| Decreased muscle tension |
+| Changes in airway anatomy |
+| Increased airway collapsibility |
+| Decreased thyroid function |
+| Decreased lung volume |
+
 A cohort between 2007 and 2010 of middle-aged adults has estimated moderate to severe SDB to occur in 6% of women and 13% men. Evidence suggests that OSA is underdiagnosed in the general population, particularly in women. If the rate of obesity and overweight continues to increase, the rates of SDB will also increase. Less is known about the epidemiology of SDB in an older population; however, most studies have shown that the risk of OSA increases with increasing age until the age of 70 at which time there is a plateau (Figure 44-4). Furthermore, premenopausal status appears to protect against OSA meaning that the gender discrepancy between men and women narrows in the older population. OSA may be more severe in African-American and Asian populations compared to the Caucasian population.
 
 The risk of CSA increases substantially with aging. CSA is two to three times more prevalent in those aged 65 to 90 than in those aged 39 to 64. Most likely this is due to the accrual of conditions that predispose to CSA such as congestive heart failure, atrial fibrillation, chronic kidney disease, and chronic pain conditions requiring opiates. It is estimated that upwards of 50% of patients with stable heart failure have some form of SDB. Many of these patients have a combination of CSA and OSA.
@@ -236,6 +247,26 @@ The primary long-acting dopamine agonists that are used for persistent RLS inclu
 > *[sic — Table 44-2 (p653) lists pramipexole 0.125–2 mg; Harrison 22e, p217, gives 0.25–0.5 mg for RLS, and this paragraph advises not exceeding maximal RLS doses.]*
 
 ![Table 44-2](hazzard8e_ch44_table44-2_p653.webp)
+
+**Table 44-2 - Pharmacologic treatment of PLMS/RLS**
+
+| CLASS | GENERIC | BRAND | DOSE |
+|---|---|---|---|
+| Dopaminergic agents | Ropinirole | Requip | 0.25–4 mg |
+| Dopaminergic agents | Pramipexole | Mirapex | 0.125–2 mg |
+| Dopaminergic agents | Carbidopa/levodopa<sup>a</sup> | Sinemet | 25/100–25/200 mg |
+| α2δ calcium channel ligands | Gabapentin encarbil | Horizant | 600–1200 mg |
+| α2δ calcium channel ligands | Gabapentin<sup>a</sup> | Neurontin | 100–1800 mg |
+| α2δ calcium channel ligands | Pregabalin<sup>a</sup> | Lyrica | 300 mg |
+| Benzodiazepines | Clonazepam<sup>a</sup> | Klonopin | 0.25–2 mg |
+| Benzodiazepines | Temazepam<sup>a</sup> | Restoril | 15–30 mg |
+| Opiate agents | Codeine<sup>a</sup> | Tylenol #3/#4 | 30–60 mg (codeine) |
+| Opiate agents | Tramadol<sup>a</sup> | Ultram | 50–100 mg |
+| Opiate agents | Oxycodone<sup>a</sup> | Roxycodone | 5–15 mg |
+| Opiate agents | Hydrocodone<sup>a</sup> | Vicodin | 5–15 mg |
+| Opiate agents | Methadone<sup>a</sup> | | 5–10 mg |
+
+<sup>a</sup>Off-label.
 
 > *[sic — book misprints "Gabapentin encarbil" [sic - enacarbil] and "Roxycodone" [sic - Roxicodone]]*
 
@@ -435,6 +466,24 @@ Behavioral and nonpharmacologic interventions appear to have better long-term ef
 
 ![Table 44-4](hazzard8e_ch44_table44-4_p659.webp)
 
+**Table 44-4 - Sample sleep diary**
+
+| | DATE: _____________ TO _____________ | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **NAME:** _________________________ | **MONDAY** | **TUESDAY** | **WEDNESDAY** | **THURSDAY** | **FRIDAY** | **SATURDAY** | **SUNDAY** |
+| 1. Bedtime | | | | | | | |
+| 2. Time taken to fall asleep (after lights off) | | | | | | | |
+| 3. Number of nighttime awakenings | | | | | | | |
+| 4. Wake-up time | | | | | | | |
+| 5. Time out of bed (morning) | | | | | | | |
+| 6. Total sleep time (night only) | | | | | | | |
+| 7. Total wake time (night only) | | | | | | | |
+| 8. Nap time (if any) | | | | | | | |
+| 9. Medication (time/dosage) | | | | | | | |
+| 10. Alcohol (time/dosage) | | | | | | | |
+| 11. How was your sleep last night?<sup>a</sup> | | | | | | | |
+| 12. How tired were you in the morning?<sup>b</sup> | | | | | | | |
+
 <p class="caption-in-image"><sup>a</sup>1 = excellent to 5 = very poor; <sup>b</sup>1 = not tired to 5 = very tired.</p>
 
 Cognitive behavioral therapy for insomnia (CBT-I) has been recommended as the first-line treatment for all insomnia in adults by multiple practice guidelines.
@@ -450,6 +499,26 @@ Cognitive behavioral therapy for insomnia (CBT-I) has been recommended as the fi
 _Melatonin receptor agonists_ (eg, ramelteon) are approved for insomnia. Rather than activating GABA receptors, ramelteon is selective for the MT1/MT2 melatonin receptors. Ramelteon has been shown to reduce total sleep latency and increase sleep time in older adults, with fewer <a id="p660"></a>**[p. 660]** side effects.
 
 ![Table 44-5](hazzard8e_ch44_table44-5_p660.webp)
+
+**Table 44-5 - Prescription medications commonly used for insomnia in older adults**
+
+| CLASS, MEDICATION | STARTING DOSE (MG) | USUAL DOSE (MG) | HALF-LIFE (H) | COMMENTS |
+|---|---|---|---|---|
+| **INTERMEDIATE-ACTING BENZODIAZEPINE** | | | | |
+| Temazepam | 7.5 | 7.5–30 | 8.8 | Psychomotor impairment, increased risk of falls |
+| **SHORT-ACTING NONBENZODIAZEPINES** | | | | |
+| Eszopiclone | 1 | 1–2 | 6 | Reportedly effective for long-term use in selected individuals; may be associated with unpleasant taste, headache; avoid administration with high-fat meal |
+| Zaleplon | 5 | 5–10 | 1 (reportedly unchanged in older adults) | Reportedly little daytime carryover, tolerance, or rebound insomnia |
+| Zolpidem | 5 | 5 | 1.5–4.5 (3 in older adults, 10 in hepatic cirrhosis) | Reportedly little daytime carryover, tolerance, or rebound insomnia |
+| **MELATONIN RECEPTOR AGONIST** | | | | |
+| Ramelteon | 8 | 8 | 1.5 (2.6 in older adults) | Dizziness, myalgia, headache, other adverse events reported; no significant rebound insomnia or withdrawal with discontinuation |
+| **SEDATING ANTIDEPRESSANTS** | | | | |
+| Doxepin | 3 | 3–6 | 15.3 (doxepin); 31 (metabolite) | Somnolence/sedation, nausea, and upper respiratory tract infection reported; antagonizes central H<sub>1</sub> receptors (antihistamine); active metabolite; should not be taken within 3 h of a meal |
+| Mirtazapine | 7.5 | 7.5–45 | 31–39 in older adults; 13–34 in younger adults; mean = 21 | Increased appetite, weight gain, headache, dizziness, daytime carryover; used for insomnia with depression |
+| Trazodone | 25–50 | 25–150 | Reportedly 6 ± 2; prolonged in older adults and obese individuals | Moderate orthostatic effects; administration after food minimizes sedation and postural hypotension; used for insomnia with depression |
+| **DUAL OREXIN RECEPTOR ANTAGONISTS** | | | | |
+| Lemborexant | 5 | 5–10 | 17–19 | Next day drowsiness, complex sleep-related disorder, abnormal dreams, and sleep paralysis may occur. Metabolism through CYP3A4. |
+| Suvorexant | 5 | 10–20 | 12 | Next day drowsiness, complex sleep-related disorder, abnormal dreams, and sleep paralysis may occur. Metabolism through CYP3A4. |
 
 However, somnolence, dizziness, headache, and fatigue can be side effects of this agent. Ramelteon does not seem to be associated with significant withdrawal or rebound insomnia effects. The major downside of ramelteon is that its lack of amnestic properties makes it somewhat less effective for subjective improvement in sleep.
 

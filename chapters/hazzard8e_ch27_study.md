@@ -164,9 +164,7 @@ Prediabetes and isolated right bundle-branch block do not score. Proceed directl
 
 Order **pharmacologic stress imaging**, such as dobutamine echocardiography, when risk is elevated and capacity is poor or unmeasurable. Severe hip osteoarthritis is one common example, but test only if results alter management. Do not perform coronary revascularization solely to prevent perioperative events.
 
-> Current practice (not the book): Before intermediate- or high-risk surgery, measure high-sensitivity troponin in patients with cardiovascular disease, cardiovascular risk factors, or **age 65 or older**. Also consider B-type natriuretic peptide (BNP) or N-terminal pro-BNP (NT-proBNP). — European Society of Cardiology (ESC) noncardiac surgery guideline, 2022.
-
-> Current practice (not the book): Continue chronic beta-blockers and statins, and avoid starting beta-blockers on the day of surgery (Harrison [p. 3908]). Start newly indicated beta-blockers more than 7 days before surgery (AHA/ACC perioperative guideline). Hold renin-angiotensin-aldosterone system (RAAS) inhibitors 24 hours before high-risk surgery for controlled hypertension without heart failure (AHA/ACC perioperative guideline; whereas Harrison advises continuing RAAS inhibitors and ESC considers day-of-surgery omission without heart failure). Avoid prophylactic clonidine (Harrison [p. 3908]).
+Before elevated-risk surgery, natriuretic peptide (BNP or NT-proBNP) and troponin levels refine the risk estimate in patients with cardiovascular disease or older than 65 years<span class="study-source-link"> (ESC, 2022; AHA/ACC, 2026)</span>. Continue chronic beta-blockers and statins, and never start a beta-blocker on the day of surgery<span class="study-source-link"> (Harrison 22e, p. 3908, 2025; AHA/ACC, 2026)</span>. If a beta-blocker is newly indicated, start it more than 7 days before surgery<span class="study-source-link"> (AHA/ACC, 2026)</span>. In selected patients who take an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker for hypertension, omitting it 24 hours before elevated-risk surgery may limit intraoperative hypotension; continue it in heart failure<span class="study-source-link"> (AHA/ACC, 2026)</span>.
 
 ### Organ-system aging and perioperative implications
 
@@ -209,7 +207,7 @@ Two mechanisms may increase aspiration risk in older surgical patients. Neurolog
 - Delayed gastric emptying
 - Reflux and **hiatal hernia**
 
-> Current practice (not the book): Risk rises with chronic obstructive pulmonary disease (COPD). Age >60, albumin <3.5 g/dL (35 g/L), or prolonged surgery raises risk. Use incentive spirometry and early ambulation over routine spirometry or chest radiographs — Harrison 22e, pp. 3908–3909 (Table 492-5), 2025.
+A serum albumin below 3.5 g/dL also marks a higher risk of pulmonary complications<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>. Do not order spirometry or a chest radiograph routinely to predict them; either may be appropriate in chronic obstructive pulmonary disease (COPD) or asthma<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>.
 
 ### Renal, infectious, metabolic, and skin risks
 
@@ -224,7 +222,7 @@ Prolonged catheters, ventilation, and antibiotics promote device and *Clostridio
 
 Stress hyperglycemia and impaired glucose tolerance are common and may elevate infection risk, warranting careful monitoring. Reduced mobility and sensory perception heighten pressure-injury risk, demanding frequent skin checks and pressure offloading.
 
-> Current practice (not the book): Target perioperative glucose 100–180 mg/dL (5.6–10 mmol/L). Hold morning oral hypoglycemics. Intensive control does not improve outcomes and may cause hypoglycemia. Treat hyperglycemia with short-acting insulin — Harrison 22e, p. 3909, 2025.
+Aim for a perioperative glucose of 100 to 180 mg/dL; tighter control does not improve outcomes and may cause hypoglycemia<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>. Do not give oral glucose-lowering drugs on the morning of surgery<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>.
 
 ### Emergency surgery and acute cholecystitis
 
@@ -257,7 +255,7 @@ Limited **social support** is a risk factor, and orthopedic patients with adequa
 
 Anesthesia itself is generally safe for older adults. Preoperative patient risk factors predict 7-day mortality better than anesthesia duration or anesthesiologist experience. Once baseline risk is adjusted, spinal versus general anesthesia fails to predict overall outcomes. The peak danger window comes immediately after surgery, with **half of adverse events** occurring within 3 weeks.
 
-> Current practice (not the book): Neuraxial anesthesia lowers pneumonia and respiratory failure versus general anesthesia without changing cardiac events. However, neither regional anesthesia without sedation for hip fracture nor electroencephalography (EEG) guidance reduces postoperative delirium — Harrison 22e, p. 3908, 2025; RAGA (Li et al., JAMA 2022); ENGAGES (Wildes et al., JAMA 2019).
+Spinal or epidural anesthesia has lower rates of pneumonia and respiratory failure than general anesthesia, with no difference in cardiac events<span class="study-source-link"> (Harrison 22e, p. 3908, 2025)</span>. It does not lower the risk of delirium after hip fracture surgery<span class="study-source-link"> (Li et al., JAMA, 2022)</span>.
 
 ### Interdisciplinary coordination and Geriatric 5 Ms
 
@@ -319,15 +317,15 @@ Dementia, prior delirium, advanced age, and prior cognitive decline are risk fac
 - Preserved sleep-wake cycles
 - Formal intensive care unit (ICU) protocols
 
-Reserve short-acting benzodiazepines strictly for alcohol withdrawal. Avoid anticholinergic low-potency drugs like chlorpromazine and thioridazine. Hazzard describes cautious titration of haloperidol, risperidone, olanzapine, or quetiapine only when agitation threatens harm.
+Reserve short-acting benzodiazepines strictly for alcohol withdrawal. Avoid anticholinergic low-potency drugs like chlorpromazine and thioridazine. Only when agitation threatens harm and nondrug measures have failed, titrate haloperidol, risperidone, olanzapine, or quetiapine cautiously, at the lowest effective dose for the shortest time<span class="study-source-link"> (AGS, 2015)</span>.
 
-> Current practice (not the book): Use multicomponent nonpharmacologic prevention such as the Hospital Elder Life Program (HELP). Consider dexmedetomidine rather than other sedatives for major surgery or ICU ventilation. Do not use antipsychotics to prevent or treat delirium, keeping them for severe agitation that threatens harm; avoid benzodiazepines unless there is a specific indication such as alcohol withdrawal. — APA delirium guideline, 2025.
+Antipsychotics do not shorten delirium or lower mortality. [[p. 889](?chapter=58#p889)] For sedation of ventilated intensive care patients, prefer dexmedetomidine to propofol when light sedation or less delirium is the priority<span class="study-source-link"> (SCCM, 2025)</span>.
 
 ### Myocardial ischemia and arrhythmias
 
 Postoperative myocardial ischemia is the strongest predictor of cardiac morbidity, yet opioids may mask anginal pain. Postoperative ischemic ST-segment electrocardiogram (ECG) changes independently predict events. Evaluate suspected MI with troponin and clinical context because both plaque rupture and supply-demand mismatch occur. Hazzard likens postoperative MI to spontaneous coronary thrombosis and considers opening the infarct-related artery in suitable patients.
 
-> Current practice (not the book): Most perioperative MI and myocardial injury is **type 2 (supply-demand mismatch)**. Correct bleeding, hypotension, tachycardia, and hypoxia first. Keep invasive coronary treatment for type 1 MI (plaque rupture) or ST-elevation MI. — European Society of Cardiology (ESC) noncardiac surgery guideline, 2022; Frontiers in Cardiovascular Medicine review (Kashlan et al.), 2024.
+> Current practice (not the book): Exam: postoperative infarction is as a rule coronary thrombosis, so consider opening the artery. Now: it is mostly supply-demand mismatch, so first correct anemia, hypotension or tachycardia; angiography for ST elevation or suspected plaque rupture. <span class="study-source-link">— ESC, 2022; AHA/ACC, 2026</span>
 
 Roughly **25%** of older patients develop postoperative atrial fibrillation (AF). Frequent ventricular ectopy or nonsustained VT may occur in over one-third of high-risk patients. Before treating arrhythmias, correct five noncardiac triggers:
 
@@ -339,7 +337,7 @@ Roughly **25%** of older patients develop postoperative atrial fibrillation (AF)
 
 Routine antiarrhythmic prophylaxis beyond beta-blockers is not recommended. Sustained ventricular tachycardia requires cardiology consultation.
 
-> Current practice (not the book): Check troponin at **24 and 48 hours** after intermediate- or high-risk surgery. This applies to patients with cardiovascular disease, cardiovascular risk factors, or age 65 or older. Myocardial injury after noncardiac surgery (MINS) carries about 10% 30-day mortality. — European Society of Cardiology (ESC) noncardiac surgery guideline, 2022.
+> Current practice (not the book): Exam: without documented coronary disease, look for postoperative ischemia only when signs or symptoms appear. Now: after elevated-risk surgery, troponin at 24 and 48 hours without waiting for symptoms, in cardiovascular disease or from age 65 with risk factors. <span class="study-source-link">— ESC, 2022; AHA/ACC, 2026</span>
 
 ### Anemia and postoperative neurocognitive decline
 
@@ -349,7 +347,7 @@ About 26% of patients over 60 show cognitive decline 1 week after intra-abdomina
 
 Contemporary taxonomy groups delirium, 30-day delayed recovery, and 12-month decline as **perioperative neurocognitive disorders (PND)**. Postoperative critical pathways with low-dose opioids, early extubation, and accelerated functional recovery can be safely applied to older patients.
 
-> Current practice (not the book): In hemodynamically stable adults, transfuse red blood cells below 7 g/dL (70 g/L). Consider 7.5 g/dL (75 g/L) in cardiac surgery and 8 g/dL (80 g/L) in orthopedic surgery or preexisting cardiovascular disease. — AABB guideline (Carson et al., JAMA), 2023.
+> Current practice (not the book): Exam: transfuse for symptoms and possibly below 7 g/dL. Now: the threshold is 8 g/dL in orthopedic surgery or preexisting cardiovascular disease, and 7.5 g/dL in cardiac surgery. <span class="study-source-link">— AABB, 2023</span>
 
 **Common postoperative complications, rates, and management actions**
 
@@ -378,15 +376,15 @@ Postoperative delirium after hip fracture (up to, one study) | 50% | p. 379
 
 ### Warfarin and direct oral anticoagulants (DOACs)
 
-For warfarin targeting an international normalized ratio (INR) of 2.0 to 3.0, hold 4 scheduled doses. Aim for an INR **below 1.5**, and check it on the morning of surgery. If the INR is still high, a small vitamin K dose (1 mg intravenous or 2.5 mg oral) may reverse it within 24 hours; give fresh frozen plasma (FFP) when rapid reversal is needed.
+For warfarin targeting an international normalized ratio (INR) of 2.0 to 3.0, hold 4 scheduled doses to bring the INR **below 1.5**, and check it on the morning of surgery. Procedures with a low bleeding risk, such as cataract surgery, simple dental extraction or skin biopsy, need no interruption<span class="study-source-link"> (Harrison 22e, p. 952, 2025)</span>. If the INR is still high, a small vitamin K dose (1 mg intravenous or 2.5 mg oral) may reverse it within 24 hours; give fresh frozen plasma (FFP) when rapid reversal is needed.
 
-Delay elective surgery at least **3 months** after deep vein thrombosis or pulmonary embolism (PE). When surgery cannot wait, Hazzard bridges warfarin with low-molecular-weight heparin (LMWH) while INR stays below 2.0. Stop LMWH 24 hours preoperatively and consider restarting 24–48 hours later, depending on surgery type, bleeding risk, and thrombotic risk.
+Delay elective surgery at least **3 months** after deep vein thrombosis or pulmonary embolism (PE). When surgery cannot wait, Hazzard bridges warfarin with low-molecular-weight heparin (LMWH) while INR stays below 2.0. Stop LMWH 24 hours preoperatively and consider restarting 24–48 hours later, depending on surgery type, bleeding risk, and thrombotic risk. Do not bridge for atrial fibrillation alone; keep bridging for high thrombotic risk, such as a mechanical heart valve<span class="study-source-link"> (CHEST, 2022; Harrison 22e, p. 952, 2025)</span>.
 
-> Current practice (not the book): Continue warfarin for low-bleeding-risk procedures, and stop it 5 days before moderate- or high-bleeding-risk procedures. Do not bridge with heparin in atrial fibrillation; keep low-molecular-weight heparin bridging for high thrombotic risk such as mechanical heart valves. Treat serious elevated-INR bleeding with intravenous vitamin K plus four-factor prothrombin complex concentrate (PCC), which corrects the INR faster than FFP — Harrison 22e, p. 952, 2025; CHEST perioperative guideline (Douketis et al.), 2022; BRIDGE (Douketis et al., NEJM 2015).
+> Current practice (not the book): Exam: fresh frozen plasma for rapid warfarin reversal. Now: four-factor prothrombin complex concentrate (PCC) with intravenous vitamin K, which corrects the INR faster. <span class="study-source-link">— Harrison 22e, p. 952, 2025</span>
 
 Direct oral anticoagulants (DOACs), including dabigatran, rivaroxaban, and apixaban, do **not require heparin bridging** due to short half-lives. Hazzard stops them 1 to 4 days preoperatively based on bleeding risk, thrombosis risk, and kidney function. Confirm secure surgical hemostasis before restarting therapy.
 
-> Current practice (not the book): Pause DOACs 1 day before low-bleeding-risk procedures. Pause 2 days before high-bleeding-risk procedures, or longer in kidney impairment. Resume after 1–3 days without bridging or coagulation testing — Harrison 22e, p. 953, 2025; PAUSE (Douketis et al., JAMA Intern Med 2019).
+In practice, omit the DOAC for 1 day before a low-bleeding-risk procedure and 2 days before a high-bleeding-risk one, longer if kidney function is impaired<span class="study-source-link"> (PAUSE, 2019; Harrison 22e, p. 953, 2025)</span>. Resume 1 day after a low-bleeding-risk procedure and 2 to 3 days after a high-bleeding-risk one<span class="study-source-link"> (PAUSE, 2019)</span>.
 
 **Algorithm — perioperative warfarin and DOAC interruption (p. 380)**
 
@@ -641,7 +639,7 @@ Hazzard defers cardiac evaluation to ACC/AHA guidelines [<a href="?chapter=27#p3
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Regional vs general anesthesia** | After adjusting for baseline risk, spinal vs general anesthesia did not predict overall outcomes (Current Practice note: neuraxial lowers pneumonia and respiratory failure) | States **regional anesthesia is preferred when possible** to reduce postoperative pulmonary complications (PPCs) |
+| **Regional vs general anesthesia** | After adjusting for baseline risk, spinal vs general anesthesia did not predict overall outcomes (Harrison: less pneumonia and respiratory failure with spinal or epidural) | States **regional anesthesia is preferred when possible** to reduce postoperative pulmonary complications (PPCs) |
 
 - **PPC epidemiology and age gradient:** PPCs occur at rates similar to cardiac complications, with higher mortality above age **70**. Surgical pulmonary risk rises above age **50**, and patients aged **>80** have **5-fold** higher odds of a PPC. Additional chronic risk factors include **interstitial lung disease**, **obesity**, and **obstructive sleep apnea**.
 - **Preoperative pulmonary testing cutoffs:** Recommend **spirometry** before **lung resection** (and selectively to assess underlying lung disease); baseline arterial blood gas can establish reference values if postoperative ventilation may be needed. On **pulse oximetry**, resting oxygen saturation **<95%** **doubles** PPC risk and **<90%** increases PPC risk **10-fold**.

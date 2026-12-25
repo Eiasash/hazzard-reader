@@ -139,13 +139,11 @@ Patients can spend long hours in bed yet wake unrefreshed. Ask plainly about unr
 
 Clinical complaints mirror trouble falling asleep, staying asleep, and early-morning awakening.
 
-> Current practice (not the book): A polysomnography meta-analysis by Wu and colleagues confirmed shorter total sleep and lower sleep efficiency than healthy controls. Patients also showed greater wake after sleep onset, more stage 1 sleep, and less slow-wave sleep.
-
 <a id="p1649"></a>
 
 ![Table 103-4, p1649](hazzard8e_ch103_table103-4_p1649.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard p. 1646</a>, <a href="?chapter=103#p1649">p. 1649</a>; Wu et al., J Psychosom Res 2017</p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard p. 1646</a>, <a href="?chapter=103#p1649">p. 1649</a></p>
 
 ## Assessment and differential diagnosis
 
@@ -178,11 +176,9 @@ Symptoms typically start weeks to months after exposure and resolve after stoppi
 
 ## Fibromyalgia treatment: principles
 
-**Treatment begins with education and targets the most bothersome symptom.** Care combines nonpharmacologic and drug therapy, and overall response is usually modest. There are no first-line fibromyalgia treatments, and clinical guidelines vary. Antidepressants and certain antiseizure drugs may help, especially when sleep disruption, depression, or anxiety accompany pain.
+**Treatment begins with education and targets the most bothersome symptom.** Care combines nonpharmacologic and drug therapy, and overall response is usually modest; exercise has the strongest support, and drugs are added mainly for severe pain or sleep disturbance<span class="study-source-link"> (European League Against Rheumatism, EULAR, 2017)</span>. There are no first-line fibromyalgia treatments, and clinical guidelines vary. Antidepressants and certain antiseizure drugs may help, especially when sleep disruption, depression, or anxiety accompany pain.
 
 Set concrete functional goals, such as a morning walk or shopping trip. At follow-up, verify that pain relief came with useful function. Watch for dizziness, daytime somnolence, or falls.
-
-> Current practice (not the book): European League Against Rheumatism (EULAR) 2016 guidelines make exercise the only "strong for" therapy. Start with patient education and nonpharmacologic care. Add tailored drugs mainly for severe pain or sleep disturbance.
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard p. 1647</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27377815/">EULAR, Macfarlane 2017</a></p>
 
@@ -202,9 +198,9 @@ Obtain a baseline electrocardiogram (ECG) and monitor periodically. A corrected 
 
 Desipramine and nortriptyline have fewer side effects but less evidence. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists nortriptyline 10–50 mg nightly. It warns against use in narrow-angle glaucoma or QT prolongation.
 
-Cyclobenzaprine is a muscle relaxant structurally related to TCAs with efficacy in short-term trials. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists **5–10 mg** nightly, noting sedation and TCA-like adverse effects.
+Cyclobenzaprine is a muscle relaxant structurally related to TCAs with efficacy in short-term trials. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists **5–10 mg** nightly, noting sedation and TCA-like adverse effects. If it is clearly needed, start with the lowest dose and stop within 2 or 3 weeks<span class="study-source-link"> (FDA cyclobenzaprine label, 2026)</span>.
 
-> Current practice (not the book): The American Geriatrics Society (AGS) Beers Criteria<span class="study-source-link"> (2023)</span> advise avoiding amitriptyline, desipramine, nortriptyline and cyclobenzaprine in older adults. If cyclobenzaprine is clearly needed, start at 5 mg and titrate slowly<span class="study-source-link"> (FDA cyclobenzaprine label, 2026)</span>. Limit use to 2 or 3 weeks<span class="study-source-link"> (FDA cyclobenzaprine tablet label, 2026)</span>.
+> Current practice (not the book): Exam: an SNRI is preferred, but a tricyclic (10 to 50 mg) or cyclobenzaprine (5 to 10 mg) at night is an option. Now: avoid tricyclics and cyclobenzaprine in older adults. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
 ### Serotonin-norepinephrine reuptake inhibitors
 
@@ -222,25 +218,21 @@ SNRIs can raise blood pressure, so monitor vital signs. Taking doses with food a
 | Milnacipran | Start 12.5 mg/day → 50 mg twice daily (authors avoid in older adults due to limited data) | Higher grade (++) for fatigue and HRQOL; lower grade (+) for pain, sleep, and mood; headache, nausea |
 | Venlafaxine | 75–100 mg/day (<a href="?chapter=103#book-table-103-6">Table 103-6</a>) | Monitor blood pressure, hepatotoxicity, and discontinuation symptoms |
 
-> Current practice (not the book): Start duloxetine at 30 mg daily for 1 week, then 60 mg (Cymbalta label). Avoid in chronic liver disease or cirrhosis (Cymbalta label), or at creatinine clearance (CrCl) below 30 mL/min (AGS Beers Criteria).
+> Current practice (not the book): Exam: start duloxetine at 20 mg daily and reach 60 mg slowly over at least several weeks. Now: 30 mg daily for 1 week, then 60 mg. <span class="study-source-link">— Cymbalta label, 2023</span>
 
-> Current practice (not the book): Halve milnacipran maintenance to 25 mg twice daily at CrCl 5–29 mL/min, and avoid in end-stage renal disease (Savella label). Cut venlafaxine 25%–50% at CrCl 30–89 mL/min and ≥50% in severe renal impairment (<30 mL/min or hemodialysis; Effexor XR label; European SmPCs use different GFR thresholds).
-
-Favoring an SNRI over a TCA reflects tolerability, not a mandate to medicate every new patient. When severe generalized pain coexists with depression, duloxetine is a reasonable choice. Titrate slowly to detect intolerance while maintaining education and graded activity.
+Below a creatinine clearance (CrCl) of 30 mL/min, avoid duloxetine and cut venlafaxine by at least half<span class="study-source-link"> (AGS Beers Criteria, 2023; Effexor XR label, 2023)</span>. At CrCl 5 to 29 mL/min, limit milnacipran to 25 mg twice daily<span class="study-source-link"> (Savella label, 2025)</span>. Favoring an SNRI over a TCA reflects tolerability, not a mandate to medicate every new patient. When severe generalized pain coexists with depression, duloxetine is a reasonable choice. Titrate slowly to detect intolerance while maintaining education and graded activity.
 
 ### Selective serotonin reuptake inhibitors
 
-Selective serotonin reuptake inhibitors (SSRIs) may be less effective than SNRIs for chronic pain. Some clinicians still find them better for depression and better tolerated than TCAs. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists fluoxetine 20–80 mg daily and citalopram **20–40 mg** daily.
+Selective serotonin reuptake inhibitors (SSRIs) may be less effective than SNRIs for chronic pain. Some clinicians still find them better for depression and better tolerated than TCAs; like SNRIs, they can cause hyponatremia, so check sodium when starting or changing the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists fluoxetine 20–80 mg daily and citalopram **20–40 mg** daily.
 
-> Current practice (not the book): The Israeli citalopram label limits dosing to **20 mg/day over age 65** due to QT prolongation risk, as in the European restriction (Medicines and Healthcare products Regulatory Agency [MHRA] Drug Safety Update, 2011). SSRIs and SNRIs can also cause SIADH or hyponatremia; monitor sodium closely when starting or changing doses (AGS Beers Criteria).
+> Current practice (not the book): Exam and now: at most 20 mg of citalopram a day above age 65, because of QT prolongation, as the book's own chapter on behavioral symptoms says; the 20 to 40 mg of the table is out of date. <span class="study-source-link">— Hazzard p. 929; Israeli citalopram label; MHRA, 2011</span>
 
 ### Gabapentinoids
 
 Pregabalin binds the alpha-2-delta subunit of voltage-gated calcium channels. First approved at **300 to 450 mg** daily, it yields mild gains in pain, sleep, and fatigue. Gabapentin lacks conclusive trial evidence. Still, low doses (100–600 mg/day) may help reduce pain and improve sleep in the authors' experience.
 
-Sedation and dizziness are common with both agents, so start low at bedtime and titrate slowly. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists gabapentin 100–600 mg/day (max 1800 mg). It lists pregabalin 150–300 mg/day (max 450 mg) with renal adjustment. <a href="?chapter=103#book-table-103-7">Table 103-7</a> gives pregabalin higher grades for pain, sleep, fatigue, and HRQOL than mood.
-
-> Current practice (not the book): Reduce doses of both drugs below CrCl 60 mL/min<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. At CrCl 30 to 60 mL/min the pregabalin table halves the usual dose<span class="study-source-link"> (FDA Lyrica label, 2025)</span>. For gabapentin at CrCl above 30 through 59 mL/min, the labeled range is 400 to 1,400 mg/day<span class="study-source-link"> (FDA Neurontin label, 2022)</span>. The UK gabapentin table gives 300 to 900 mg/day at CrCl 30 to 49 mL/min<span class="study-source-link"> (UK Neurontin SmPC, renal dosing table)</span>. Avoid concurrent opioids except during a switch to a gabapentinoid or when reducing the opioid dose, and use caution even then<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+Sedation and dizziness are common with both agents, so start low at bedtime and titrate slowly. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists gabapentin 100–600 mg/day (max 1800 mg). It lists pregabalin 150–300 mg/day (max 450 mg) with renal adjustment. <a href="?chapter=103#book-table-103-7">Table 103-7</a> gives pregabalin higher grades for pain, sleep, fatigue, and HRQOL than mood. Reduce both drugs below CrCl 60 mL/min: halve pregabalin at 30 to 60 mL/min, and start it at 25 to 50 mg daily at 15 to 30 mL/min<span class="study-source-link"> (AGS Beers Criteria, 2023; Lyrica label, 2025)</span>. At CrCl above 30 to 59 mL/min, give gabapentin 400 to 1,400 mg/day<span class="study-source-link"> (Neurontin label, 2022)</span>. Do not combine either drug with an opioid, except while replacing or reducing the opioid<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 If a patient cannot walk safely after a dose increase, review the drug before treating fall risk. Combining partly effective drugs is particularly hazardous when several impair balance.
 
@@ -250,9 +242,7 @@ If a patient cannot walk safely after a dose increase, review the drug before tr
 
 Aside from tramadol, no evidence supports analgesics in fibromyalgia. Tramadol is a weak mu-receptor agonist with serotonin and norepinephrine reuptake inhibition. Three randomized trials showed efficacy. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists **50–100 mg every 6 hours** as needed.
 
-Table 103-6 warns against seizure disorders, serotonin syndrome with antidepressants, sedation, confusion, and renal impairment. Review the entire drug list before adding tramadol to an antidepressant. Harrison's textbook advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects.
-
-> Current practice (not the book): Over age 75, limit immediate-release tramadol to 300 mg/day. Below CrCl 30 mL/min, extend the dosing interval to 12 hours and limit the total daily dose to 200 mg<span class="study-source-link"> (FDA immediate-release tramadol label, Teva, 2025)</span>. Avoid extended-release tramadol below CrCl 30 mL/min and monitor for hyponatremia<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+Table 103-6 warns against seizure disorders, serotonin syndrome with antidepressants, sedation, confusion, and renal impairment. Review the entire drug list before adding tramadol to an antidepressant. Harrison's textbook advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects. Over age 75, limit immediate-release tramadol to 300 mg/day<span class="study-source-link"> (FDA tramadol label, 2025)</span>. Below CrCl 30 mL/min, give it every 12 hours, with a daily maximum of 200 mg<span class="study-source-link"> (FDA tramadol label, 2025)</span>. Avoid the extended-release form below CrCl 30 mL/min, and check sodium when starting or changing the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 ### Hormones, supplements, vitamin D and cannabis
 
@@ -393,8 +383,6 @@ no: Escalate to trigger point intervention (dry needling, or anesthetic with or 
 
 - **Medications:** Oral drugs are adjuncts only. Generally avoid nonsteroidal anti-inflammatory drugs (NSAIDs), benzodiazepines, TCAs, and thiocolchicoside in older adults. In the authors' experience, low-dose gabapentin (300 mg twice daily) helps neuropathic MPS with cervical spondylosis. Topical diclofenac, lidocaine, capsaicin, and eutectic mixture of local anesthetics (EMLA; lidocaine-prilocaine) cream offer limited benefit. Perpetuating anxiety and insomnia require treatment.
 - **Home exercise:** Because structural contributors like spondylosis persist, active self-management sustains gains. Water aerobics may reduce generalized pain and MTrP counts, and isometric strengthening can improve pain tolerance. Learn stretching and rolling self-massage under a therapist experienced in MPS.
-
-> Current practice (not the book): AGS Beers Criteria advise reducing the gabapentin dose when creatinine clearance (CrCl) is below 60 mL/min.
 
 Focal and widespread symptoms often overlap, such as one reproducible tender band alongside fatigue, unrefreshing sleep, and diffuse pain. Local therapy can ease the focal problem without testing the entire diagnosis. If local pain improves without functional gain, reconsider fibromyalgia, mood, or sleep disorders.
 

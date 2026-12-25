@@ -44,11 +44,34 @@ While it is still unclear whether the incidence and the prevalence of GERD sympt
 
 *TABLE 85-1 ■ PATHOPHYSIOLOGIC CHANGES AFFECTING THE ESOPHAGUS WITH AGING*
 
+| FUNCTIONAL | ANATOMICAL |
+|---|---|
+| Impaired motility of the esophagus | Hiatus hernia |
+| | Difficulty in maintaining an upright position |
+| Reduced LES pressure and length | |
+| Normal or slightly reduced gastric acid secretion | |
+| Delayed gastric emptying transit time | |
+| Reduced salivary secretion | |
+| Decreased tissue resistance as a result of impaired epithelial cell regeneration | |
+| Duodenogastroesophageal reflux of bile salts | |
+
+LES, lower esophageal sphincter.
+
 **Presentation** Particular attention has been given to the clinical presentation of GERD in older adults since important differences have been reported when compared to younger individuals. Older patients report fewer typical symptoms of heartburn, acid regurgitation, and epigastric pain (Figure 85-1). Atypical symptoms also are relatively rare in older adults (Table 85-3). In contrast, the prevalence of nonspecific symptoms of vomiting, anorexia, weight loss, and anemia increase with age (Figure 85-2). Reflux esophagitis in older adults may thus be missed, and a substantial number of patients may suffer subclinical relapses of the disease. The cause of such a different clinical expression of GERD in older adults is not clear, but a diminished sensitivity to visceral pain has been documented in older adults. Moreover, 24-hour esophageal pH monitoring and endoscopy examinations demonstrate an age-related reduction in acid chemosensitivity and a reduced symptom severity despite a
 
 ![Table 85-2](hazzard8e_ch85_table-85-2_p1316.webp)
 
 *TABLE 85-2 ■ DRUGS THAT MAY INCREASE THE RISK OF SEVERE GERD*
+
+| DIRECT EFFECT ON ESOPHAGEAL MUCOSA | REDUCTION IN LES PRESSURE |
+|---|---|
+| Aspirin | Theophylline |
+| NSAIDs | Nitroderivates |
+| Potassium salts | Calcium channel blockers |
+| Ferrous sulfate | Benzodiazepines |
+| Corticosteroids | Dopaminergics |
+| Alendronate | Tricyclic antidepressants |
+| | Anticholinergics |
 
 <a id="p1317"></a>**[p. 1317]**
 
@@ -63,6 +86,19 @@ tendency toward increased severity of esophageal mucosal injury.
 ![Table 85-3](hazzard8e_ch85_table-85-3_p1317.webp)
 
 *TABLE 85-3 ■ TYPICAL AND ATYPICAL SYMPTOMS OF GASTROESOPHAGEAL REFLUX DISEASE*
+
+| TYPICAL SYMPTOMS | ATYPICAL SYMPTOMS |
+|---|---|
+| Heartburn | Pulmonary symptoms: |
+| Acid regurgitation | Bronchial asthma |
+| Epigastric pain | Bronchiectasis |
+| | Chronic bronchitis |
+| | Chronic cough |
+| | Otorhinolaryngeal symptoms: |
+| | Hoarseness |
+| | Chronic laryngitis |
+| | Odynophagia |
+| | Noncardiac chest pain |
 
 A barium study may also identify rings, webs, or other obstructive lesions. The barium swallow test is also a key test in studying older patients with dysphagia, and it should be performed in conjunction with endoscopy in all older patients with this symptomatology. Moreover, coupled with videofluoroscopic swallowing studies, barium swallow (esophagram) allows the identification of Zenker diverticulum and cricopharyngeal dysfunction. Barium studies are widely available and usually well tolerated by older people. Esophageal 24-hour pH testing is helpful before antireflux surgery and in those patients not responsive to medical treatment. In the patient with persistent symptoms and a negative endoscopy, an abnormal esophageal pH test may suggest the need for more aggressive drug therapy, whereas a normal test may indicate the presence of a functional disorder. In the patient with persistent esophagitis, a normal test could differentiate pathophysiologic mechanisms, that is, a drug-induced esophagitis from acid reflux disease or biliary reflux. Esophageal manometry is useful in identifying abnormalities of LES pressure or esophageal motility. In older patients, its major use in GERD is reserved for the localization of LES before pH testing and for obtaining preoperative information on esophageal peristalsis.
 
@@ -141,6 +177,22 @@ older than 65 years (Figure 85-8). Presently, no comparative studies have been c
 ![Table 85-4](hazzard8e_ch85_table-85-4_p1321.webp)
 
 *TABLE 85-4 ■ RISK FACTORS FOR RELAPSE OF ESOPHAGITIS*
+
+| |
+|---|
+| **Patient characteristics** |
+| Old age |
+| High body mass index (BMI) |
+| **Clinical features** |
+| Long history of reflux symptoms |
+| Latency prolonged between appearance of symptoms and therapy |
+| Persistence of symptoms after the healing of esophagitis |
+| **Endoscopic characteristics** |
+| Severity of the esophagitis at baseline |
+| Presence of a large hiatus hernia |
+| **Pathophysiology features** |
+| Reduced pressure of the lower esophageal sphincter (manometry) |
+| Modified curve of 24-h ph-metry |
 
 ![Figure 85-8](hazzard8e_ch85_figure-85-8_p1321.webp)
 
@@ -274,6 +326,17 @@ The presence and severity of histologically proven gastritis can be investigated
 
 *TABLE 85-5 ■ TESTING FOR H PYLORI*
 
+| TEST | PROS | LIMITS |
+|---|---|---|
+| Histology | • Establishes the presence and severity of *H pylori* gastritis at different sites of the stomach<br>• High sensitivity/specificity (95%–98%) | • Invasive (requires EGD)<br>• Sensitivity reduced by acute peptic bleeding and use of PPIs<br>• Interobserver variability<br>• Unequal distribution of *H pylori* upon different gastric sites |
+| Rapid urease test | • Rapid (1 h)<br>• High sensitivity/specificity (90%–95%) | • Invasive (requires EGD)<br>• False-negative related to acute upper GI bleeding, use of PPIs, antibiotics or bismuth-containing compounds |
+| Culture | • High specificity<br>• Antibiotic sensitivity testing (antibiogram) | • Invasive (requires EGD)<br>• Long response times (> 7 d)<br>• Difficult to culture (low sensibility) |
+| Serology | • Easy to perform<br>• Local prevalence of *H pylori* affects the positive predictive value of antibody testing | • Low specificity and sensitivity (85%–79%)<br>• Cannot distinguish between active and past infection<br>• Inaccurate in older people |
+| *H pylori* stool antigen | • Noninvasive<br>• High sensitivity/specificity (94%–97%)<br>• Indicates the presence of active infection<br>• Useful for monitoring after *H pylori* treatment | • Less acceptable in some patients<br>• Active bleeding reduces specificity (but not sensitivity) |
+| <sup>13</sup>C-urea breath test | • Noninvasive<br>• High sensitivity/specificity (91%–92%)<br>• Indicates the presence of active infection<br>• Useful for monitoring after *H pylori* treatment | • False-negative related to PPIs, bismuth, antibiotics, or active peptic ulcer bleeding |
+
+EGD, esophagogastroduodenoscopy; PPI, proton pump inhibitors.
+
 severity of inflammation. A study in older people reported that sPGII levels decreased significantly after a successful H pylori cure. Moreover, sPGI or the ratio of sPGI/sPGII measurements may be useful to identify atrophic gastritis of the gastric corpus. Assays for gastrin (particularly gastrin-17) could be an indicator of the morphological status of the antral mucosa.
 
 ### Management
@@ -291,6 +354,26 @@ Because failure of therapy is often associated with secondary antibiotic resista
 ![Table 85-6](hazzard8e_ch85_table-85-6_p1329.webp)
 
 *TABLE 85-6 ■ CUMULATIVE RESULTS OF CLINICAL TRIALS EVALUATING 1-WEEK PPI-BASED TRIPLE THERAPIES, SEQUENTIAL THERAPIES, AND QUADRUPLE THERAPIES AGAINST HELICOBACTER PYLORI INFECTION IN OLDER PATIENTS*
+
+| | PATIENTS (N) | ERADICATION<br>ITT (%) | ERADICATION<br>PP (%) | DROP OUTS (%) | SIDE EFFECTS (%) |
+|---|---|---|---|---|---|
+| **TRIPLE THERAPY** | | | | | |
+| PPI + C + M or T | 296 | 88 | 91 | 3.0 | 3.4 |
+| PPI + A<sup>a</sup> + C | 253 | 84 | 89 | 5.5 | 7.1 |
+| PPI + A<sup>a</sup> + M | 154 | 80 | 84 | 4.5 | 7.1 |
+| PPI + A<sup>a</sup> + C | 90 | 80 | 83 | 3.3 | 12 |
+| **SEQUENTIAL THERAPY** | | | | | |
+| PPI + A, PPI C + T<sup>b</sup> | 89 | 94 | 97 | 2.2 | 10 |
+| **QUADRUPLE THERAPY** | | | | | |
+| PPI + TE + M + BS | 95 | 91 | 95 | 4.2 | 28 |
+
+ITT, intent-to-treat analysis; PP, per-protocol analysis; PPI, proton pump inhibitors, that is, omeprazole 20 mg daily or twice daily, lansoprazole 30 mg twice daily, pantoprazole 40 mg daily, or esomeprazole 20 mg daily or twice daily; R, rabeprazole 20 mg twice daily; A, amoxicillin; BS, bismuth subcitrate 240 mg twice daily for 10 days; C, clarithromycin 250 mg twice daily; M, metronidazole 250 mg four times a day or 500 mg twice daily; T, tinidazole 500 mg twice daily; TE, tetracycline 500 mg.
+
+<sup>a</sup>1 g twice daily or 500 mg three times a day.
+
+<sup>b</sup>For 5 days followed by 5 additional days.
+
+*Data from Pilotto A, Franceschi M. Helicobacter pylori infection in older people. World J Gastroenterol. 2014;20(21):6364–6373.*
 
 be guided by data on susceptibility. Since such information is often unavailable, the choice of a second-line treatment depends on which treatment was used initially. Indeed, eradication of H pylori infection is more difficult when a first treatment attempt has failed, and the optimal strategy for retreatment has not yet been established in older patients. Thus, specialist referral should be made in this situation.
 
@@ -349,6 +432,19 @@ The mortality of patients who present with variceal hemorrhage has historically 
 ![Table 85-7](hazzard8e_ch85_table-85-7_p1332.webp)
 
 *TABLE 85-7 ■ CAUSES OF UPPER GASTROINTESTINAL BLEEDING*
+
+| ENDOSCOPIC DIAGNOSIS | % |
+|---|---|
+| Peptic ulcer | 31–67 |
+| Erosive gastritis | 7–31 |
+| Variceal bleeding | 4–20 |
+| Esophagitis | 3–12 |
+| Mallory-Weiss tear | 4–8 |
+| Neoplasm | 2–8 |
+| Other | 2–8 |
+| None | 3–19 |
+
+Data from Holster IL, Kuipers EJ. Management of acute nonvariceal upper gastrointestinal bleeding: current policies and future perspectives. World J Gastroenterol. 2012;18(11):1202–1207.
 
 has decreased over time, possibly as a result of advances in medical and endoscopic therapy; however, these data come from cohorts of patients with a mean age well below 65 years, and extensive data about older patients with variceal bleeding are lacking.
 
@@ -414,6 +510,19 @@ Recurrent bleeding after endoscopic therapy is treated with a second endoscopic 
 
 *TABLE 85-8 ■ PPI THERAPY AND OUTCOME OF ENDOSCOPIC HEMOSTASIS IN BLEEDING PEPTIC ULCER*
 
+| | REBLEEDING | SURGERY | MORTALITY |
+|---|---|---|---|
+| EndoTx + PPI vs PPI alone | 0.2 (0.09–0.4) | 0.17 (0.06–0.4) | NS |
+| EndoTx + PPI vs EndoTx alone | 0.5 (0.37–0.7) | NS | NS |
+| EndoTx + PPI bolus vs infusion | NS | NS | NS |
+| PPI after EndoTx vs EndoTx alone | 0.52 (0.4–0.7) | 0.53 (0.35–0.8) | NS |
+| Oral PPI | 0.32 (0.2–0.5) | 0.38 (0.2–0.6) | NS |
+| Intravenous PPI | 0.57 (0.4–0.7) | 0.67 (0.5–0.9) | NS |
+
+EndoTx, endoscopic treatment; NS, not significant.
+
+Data from Andriulli A, Annese V, Caruso N, et al. Proton-pump inhibitors and outcome of endoscopic hemostasis in bleeding peptic ulcers: a series of meta-analyses. Am J Gastroenterol. 2005;100:207–219 and Leontiadis GI, Sharma VK, Howden CW. Systematic review and meta-analysis of proton pump inhibitor therapy in peptic ulcer bleeding. BMJ. 2005;330:568–570.
+
 orthostasis, fatigue, and affective disturbance. Vasoactive drugs (somatostatin or its analogue, octreotide; vasopressin or its analogue, terlipressin) should be initiated as soon as variceal hemorrhage is suspected. Selected patients at high risk of liver failure or rebleeding may be considered for an “early” (within 72 hours) trans-jugular intrahepatic portosystemic shunt (TIPS). However, TIPS placement for control of variceal bleeding may be associated with higher mortality and hospitalization rates in older compared to younger patients. Thus, the decision regarding use of TIPS should be made in consultation with a gastroenterologist.
 
 > Current practice (not the book): Give cirrhotic patients with upper GI bleeding an antibiotic such as ceftriaxone and an IV vasoactive drug at presentation; carvedilol is the preferred nonselective beta-blocker in compensated cirrhosis — Harrison 22e, pp. 319, 2714; Baveno VIII consensus, 2026.
@@ -449,6 +558,19 @@ In patients with low-dose ASA-associated bleeding ulcers, the need for aspirin s
 ![Table 85-9](hazzard8e_ch85_table-85-9_p1335.webp)
 
 *TABLE 85-9 ■ CLINICAL PROGNOSTIC SCORES IN ACUTE UPPER GASTROINTESTINAL BLEEDING*
+
+| | GLASGOW BLATCHFORD SCORING SYSTEM | ROCKALL SCORING SYSTEM | MULTIDIMENSIONAL PROGNOSTIC INDEX (MPI) |
+|---|---|---|---|
+| **Variable** | 1. Blood urea nitrogen<br>2. Hemoglobin<br>3. SBP<br>4. Pulse (HR/bpm)<br>5. Presence of melena<br>6. Syncope<br>7. Hepatic disease<br>8. Cardiac failure | 1. Age<br>2. Presence of shock<br>3. Comorbidity (CHF, IHD, major morbidity, renal failure, liver failure, metastatic cancer)<br>4. Endoscopic diagnosis nonmalignant, non-Mallory-Weiss diagnosis, upper GI tract malignancy<br>5. Evidence of bleeding adherent clot, active bleeding | 1. ADL<br>2. IADL<br>3. SPMSQ<br>4. CIRS<br>5. MNA<br>6. ESS<br>7. Number of drugs<br>8. Cohabitation status |
+| **Items** | 8 | 5 | 8 domains |
+| **Score ranges** | 0–23 | 0–11 | 0–1 |
+| **Score risk** | Low risk (0)<br>High risk (> 0) | Low risk (0–2)<br>Intermediate risk (3–7)<br>High risk (8–11) | MPI risk class:<br>MPI class 1 (low risk): MPI value < 0.33<br>MPI class 2 (moderate risk): MPI value 0.34–0.66<br>MPI class 3 (high risk): MPI value > 0.66 |
+| **Type** | Pre-endoscopic clinical score | Clinical and endoscopic score | Multidimensional, comprehensive, geriatric assessment-based |
+| **Evaluation** | Management and timing of endoscopy for upper GI bleeding | Risk of rebleeding and mortality | Risk of mortality<br>Risk of hospitalization<br>Length of in-hospital stay |
+
+<sup>a</sup>For each domain, a tripartite hierarchy was used, ie, 0 = no problems, 0.5 = minor problems, and 1 = major problems. The sum of the calculated scores from the eight domains was divided by 8 to obtain a final MPI score ranging from 0 = no risk to 1 = highest risk. MPI tool is available for free download at multiplat-age.it /index.php/en/tools/.
+
+ADL, activities of daily living; CHF, congestive heart failure; CIRS, cumulative illness rating scale; ESS, Exton-Smith scale; GI, gastrointestinal; HR, heart rate; IADL, instrumental-ADL; IHD, ischemic heart disease; MNA, mini nutritional assessment; SBP, systolic blood pressure; SPMSQ, short portable mental status questionnaire.
 
 <p data-content-block="how-to-read"><strong>How to read the prognostic scores in acute upper gastrointestinal bleeding</strong></p>
 

@@ -190,6 +190,16 @@ Population surveys, such as the General Social Survey (GSS) and Eurobarometer, t
 
 *TABLE 4-1 ■ AGE AT WHICH LIFE SATISFACTION IS LOWEST*
 
+| | MALES | FEMALES |
+|---|---|---|
+| Western Europe | 45 | 47 |
+| Eastern Europe | 47 | 48 |
+| Developing countries | 43 | 44 |
+| Latin America | 50 | 43 |
+| Asia | 47 | 39 |
+
+Data from Blanchflower DG, Oswald AJ. Is well-being U-shaped over the life cycle? Soc Sci Med. 2008;66(8):1733–1749.
+
 The GSS and Eurobarometer surveys (which cover 72 countries and over a half million respondents) show that “life satisfaction” and depressed mood follow a U-shape distribution over the lifespan. Life satisfaction is assessed with subjective global appraisals, such as “Taken all together, how would you say things are these days—Would you say that you are very happy, pretty happy, or not too happy?” Table 4-1 shows the age at which life satisfaction is lowest in cross-sectional surveys, adjusted for a number of important covariates, such as income, health indicators, marital status, and education. Life satisfaction is lowest at age 40 to 50 in both men and women and remarkably stable across continents.
 
 Self-reported depressed mood follows the same pattern. Using the same surveys, depressed mood is also most common at ages 40 to 50, as shown in Figure 4-4.
@@ -216,9 +226,39 @@ One theory advanced to explain these changes in emotional experience with age an
 
 *TABLE 4-2 ■ AFFECTIVE EXPERIENCE, WOMEN’S HEALTH AND AGING STUDY I, BY AGE GROUP*
 
+| | AGE GROUP | | |
+|---|---|---|---|
+| | **65–74** | **75–84** | **85+** |
+| High level of depressive symptoms, % GDS > 13 | 19 | 17 | 14 |
+| High level of anxiety, % | 2.8 | 4.0 | 5.1 |
+| Satisfied with help received from family and friends, % | 79 | 81 | 78 |
+| Satisfied with help you give to family and friends, % | 78 | 70 | 68 |
+| Satisfied with amount of variety in your life, % | 66 | 62 | 62 |
+| Satisfied with the meaning and purpose of your life, % | 76 | 76 | 76 |
+| I can do just about anything I really set my mind to do, % strongly agree | 49 | 45 | 44 |
+| I feel helpless in dealing with the problems of life, % strongly agree | 8.8 | 10 | 12 |
+
+Data from Guralnik JM, Fried LP, Simonsick EM, et al. The Women’s Health and Aging Study: Health and Social Characteristics of Older Women with Disability. Bethesda, MD: National Institute on Aging; 1995; NIH Pub. No. 95-4009.
+
 ![Table 4-3](hazzard8e_ch4_table-4-3_p73.webp)
 
 *TABLE 4-3 ■ AFFECTIVE EXPERIENCE, WOMEN’S HEALTH AND AGING STUDY I, BY DISABILITY STATUS*
+
+| DISABILITY STATUS | | | |
+|---|---|---|---|
+| | **MODERATE<sup>a</sup>** | **ADL DISABILITY: NO HELP<sup>b</sup>** | **ADL: HELP<sup>c</sup>** |
+| High level of depressive symptoms, % GDS > 13 | 13 | 16 | 29 |
+| High level of anxiety, % | 2.1 | 4.4 | 4.7 |
+| Satisfied with help received from family and friends, % | 84 | 79 | 75 |
+| Satisfied with help you give to family and friends, % | 84 | 71 | 56 |
+| Satisfied with amount of variety in your life, % | 70 | 64 | 51 |
+| Satisfied with the meaning and purpose of your life, % | 80 | 75 | 72 |
+| I can do just about anything I really set my mind to do, % strongly agree | 51 | 45 | 40 |
+| I feel helpless in dealing with the problems of life, % strongly agree | 9.3 | 6.8 | 20 |
+
+<sup>a</sup>Moderate = IADL disability, no ADL disability.
+<sup>b</sup>ADL disability: No help = Difficulty with ADL, not receiving help.
+<sup>c</sup>ADL: Help = Difficulty with ADL, receiving help.
 
 A related theory of psychosocial aging suggests that emotional change is part of a more general “selection, optimization, compensation” process. Older people become expert in managing depleted resources. Successful aging requires selecting domains to focus limited resources, optimizing investments of time, energy, and emotion to maximize gains, and compensating for losses. Minimizing losses in the emotional domain is consistent with socioemotional selectivity.
 

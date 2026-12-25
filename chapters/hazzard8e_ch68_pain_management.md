@@ -40,6 +40,13 @@ High-impact chronic pain is defined as chronic pain that limits life or work act
 
 ![Table 68-1](hazzard8e_ch68_table68-1_p1056.webp)
 
+**Table 68-1 - Complexities of pain and aging**
+
+| | |
+|---|---|
+| **Pathophysiology of Aging**<br>Cognitive impairment<br>Gastrointestinal system dysfunction<br>Hepatic system dysfunction<br>Renal system dysfunction<br>Pulmonary system dysfunction | **Comorbidities**<br>Chronic complex medical conditions |
+| **Treatment Considerations**<br>Polypharmacy<br>Side effects<br>Caregivers<br>Multiple specialists<br>Compliance | **Diagnosis**<br>Disparities in care (underdiagnosed, underreported, undertreated)<br>Multifactorial/multisite pain<br>Psychosocial considerations |
+
 prevalence among older adults (11% for 65 to 84-year-old adults and 16% for ≥85-year-old adults).
 
 ## Pathophysiology Of Chronic Pain
@@ -47,6 +54,21 @@ prevalence among older adults (11% for 65 to 84-year-old adults and 16% for ≥8
 In a normal response to tissue injury with a noxious stimulus, the body will respond by activating immune cells, such as macrophages, leukocytes, and mast cells, that release proinflammatory mediators. These proinflammatory mediators include bradykinin, histamine, tumor necrosis factor, interleukin-1β, and interleukin-6, all of which promote the release of substance P and calcitonin gene-related peptide from nerve endings to ultimately activate spinal pathways that cause pain. These pain signals occur in response to the initial inflammation to help “teach” a person to avoid further injuring the damaged tissue during the healing process. In acute pain, healing occurs over the ensuing days to weeks, leading to resolution of inflammation and pain signals in the body. Contrarily, in patients with chronic pain, the nervous system will continue to send signals for pain even after the initial injury has subsided. The pathophysiology of chronic pain revolves around this concept of central plasticity of the brain (“neuroplasticity”) in which neural connections are rewired and sensitivity to stimuli changes in response to an initial injury.
 
 ![Table 68-2](hazzard8e_ch68_table68-2_p1056.webp)
+
+**Table 68-2 - Updated chronic pain classifications**
+
+| CHRONIC PRIMARY PAIN | CHRONIC SECONDARY PAIN |
+|---|---|
+| **MUSCULOSKELETAL PAIN** | |
+| Chronic primary musculoskeletal pain<br>Chronic widespread pain | Chronic secondary musculoskeletal pain |
+| **NEUROPATHIC PAIN** | |
+| Complex regional pain syndrome | Chronic neuropathic pain |
+| **HEADACHE/FACIAL PAIN** | |
+| Chronic primary headache or orofacial pain | Chronic secondary headache or orofacial pain |
+| **VISCERAL PAIN** | |
+| Chronic primary visceral pain | Chronic secondary visceral pain |
+| **OTHER PAIN** | |
+| | Chronic cancer-related pain<br>Chronic postsurgical or posttraumatic pain |
 
 <p data-content-block="how-to-read"><strong>How to read the ICD-11 chronic pain classification</strong></p>
 
@@ -112,6 +134,16 @@ Age-related organ dysfunction poses significant challenges for nonopioid and opi
 
 ![Table 68-3](hazzard8e_ch68_table68-3_p1059.webp)
 
+**Table 68-3 - Unidimensional scales for pain measurement**
+
+| SCALE | ORIENTATION OF SCALE | DESCRIPTION | RECOMMENDATIONS FOR OLDER ADULTS |
+|---|---|---|---|
+| Numeric Rating Scale (NRS) | Horizontal or vertical | Numeric range 0–5, 0–10, 0–20, or 0–100, where 0 represents no pain and 5, 10, 20, or 100 represent extreme pain | • May be difficult for older adults with cognitive impairment<br>• Vertical orientation preferred over horizontal |
+| Visual Analog Scale (VAS) | Horizontal or vertical | 100 mm line, with one end representing no pain and the other end representing pain at its worst | • May be difficult for older adults to understand<br>• High rates of failure and low reliability<br>• Avoid in older adults |
+| Colored Analog Scale (CAS) | Horizontal or vertical | Uses colors to represent increasing pain, with white representing no pain and increasing intensity of red representing extreme pain | • Can be used in older adults with and without cognitive impairment<br>• May not be appropriate for all cultures<br>• Requires visual acuity |
+| Iowa Pain Thermometers (IPT) | Vertical | Utilizes a picture of a thermometer with use of colors to represent increasing pain, with verbal descriptors and numbers | • Allows for numeric rating of intensity and description of pain<br>• Recommended in older adults, including those with cognitive impairment, as well as ethnic minorities<br>• Requires visual acuity |
+| Faces Pain Scale-revised (FPS-R) | Horizontal | Utilizes a series of faces expressing pain, where the first face (face 1) is zero pain and the last face (face 6) represents maximum pain | • Recommended in older adults and ethnic minorities<br>• Requires visual acuity |
+
 <p data-content-block="how-to-read"><strong>How to read the unidimensional pain scales</strong></p>
 
 - **What they are for:** single-item measures of pain intensity in older adults; read the last column for which scale suits whom.
@@ -129,6 +161,16 @@ Lastly, changes in the pulmonary systems such as decreased elasticity of the lun
 
 ![Table 68-4](hazzard8e_ch68_table68-4_p1059.webp)
 
+**Table 68-4 - Multidimensional pain scales for pain measurement**
+
+| SCALE | DESCRIPTION | COMMENTS |
+|---|---|---|
+| McGill Pain Questionnaire | 78 words grouped into 20 categories that are related to pain | • Extensively studied; may discriminate between types of pain<br>• Long, difficult to score |
+| Brief Pain Inventory-Short Form (BPI-SF) | 15 questions that assess pain intensity from 0 to 100, location, and interference with life, as well as any current treatments or medications | • Useful for gauging impact of pain on life, including activities of daily living<br>• Helpful for assessing fall risk |
+| Geriatric Pain Measure-Short Form | 12 questions ask about pain intensity and interference with ambulation, social engagement, ability to accomplish tasks, and sleep | • Useful for gauging impact of pain on life, including activities of daily living<br>• Involves more simple yes or no questions |
+| Pain Intensity, Enjoyment in Life, and General Activity (PEG scale) | 3 questions that assess pain intensity, interference on enjoyment in life, and general activity | • Can be given regularly to assess for benefits of treatment and level of pain control |
+| Western Ontario and McMaster Universities Arthritis Index (WOMAC) | 41 items in five domains: pain, stiffness, physical function, social function, and emotional function | • Specific for arthritis<br>• Difficult to use |
+
 <p data-content-block="how-to-read"><strong>How to read the multidimensional pain scales</strong></p>
 
 - **What they are for:** measure pain beyond intensity (its quality, location and effect on daily life); choose by length and purpose.
@@ -143,6 +185,15 @@ Lastly, changes in the pulmonary systems such as decreased elasticity of the lun
 <a id="p1060"></a>**[p. 1060]**
 
 ![Table 68-5](hazzard8e_ch68_table68-5_p1060.webp)
+
+**Table 68-5 - Physiological changes associated with aging**
+
+| ORGAN SYSTEM | PHARMACOKINETIC CHANGES |
+|---|---|
+| Gastrointestinal system | Decreased gastric secretion<br>Decreased intestinal motility<br>Decreased absorption |
+| Hepatic system | Decreased hepatic volume<br>Decreased hepatic blood flow |
+| Renal system | Decreased renal blood flow<br>Decreased glomerular filtration rate |
+| Pulmonary system | Decreased lung elasticity<br>Increased chest wall rigidity |
 
 rigidity may lead to an increase in respiratory complications such as respiratory depression, which is of paramount importance when prescribing and dosing opioid medications.
 
@@ -165,6 +216,24 @@ Despite the number of different opioid medications, they generally possess simil
 <a id="p1061"></a>**[p. 1061]**
 
 ![Table 68-6](hazzard8e_ch68_table68-6_p1061.webp)
+
+**Table 68-6 - Commonly prescribed oral opioid pain medications**
+
+| DRUG | INITIAL DOSING | COMMENTS |
+|---|---|---|
+| Morphine, immediate release | 10 mg every 4–6 hours | Titrate to comfort: continuous use for constant pain and intermittent use for episodic pain |
+| Morphine, extended release | Tablet: 15 mg BID-TID<br>Capsule: 30 mg QD vs 15 mg BID | Should be avoided in opioid-naive patients |
+| Oxymorphone, immediate release (Opana) | 5–10 mg every 4–6 hours | Titrate to comfort: continuous use for constant pain and intermittent use for episodic pain |
+| Hydromorphone (Dilaudid, Exalgo) | 1–2 mg every 3–4 hours | Titrate to comfort: continuous use for constant pain and intermittent use for episodic pain |
+| Oxycodone, immediate release (Roxicodone) | 5–10 mg every 4–6 hours | Titrate to comfort: continuous use for constant pain and intermittent use for episodic pain |
+| Oxycodone, extended release (OxyContin) | Tablet: 10 mg BID<br>Capsule: 9 mg BID | Should be avoided in opioid-naive patients |
+| Hydrocodone-acetaminophen (Norco) | 2.5–10 mg every 4–6 hours | Maximum dose dictated by acetaminophen 4 g total daily dose |
+| Codeine (codeine, Tylenol 3) | 15–60 mg every 4 hours as needed; maximum total daily dose: 360 mg/day | Variability in effectiveness between individuals due to drug metabolism into its seven active metabolites |
+| Tramadol (Ultram) | 25–50 mg every 4–6 hours; maximum total daily dose: 300 mg | • Acts both as an opioid receptor agonist and a serotonin-reuptake inhibitor<br>• Avoid in patients with other serotonergic drugs or history of seizures |
+| Methadone (Dolophine) | 2.5–10 mg QD | Long half-life and risk of accumulation; difficult to titrate |
+| Fentanyl, transdermal (Duragesic) | 25-mcg patch (every-72-hour dosing) | • Should be avoided in opioid-naive patients<br>• Dose dependent on previous 24-hour total morphine milligram equivalent dose |
+| Tapentadol (Nucynta) | 50 mg every q 4–6 hours moderate to severe pain | • Partial opioid and norepinephrine reuptake receptor activity<br>• May be helpful in treating patients with neuropathic pain |
+| Buprenorphine | Belbuca (SL): 75–150 mcg BID, max dose 900 mcg BID<br>Butrans (transdermal): 5 mcg/h every 7 days, max dose 20 mcg/h<br>Buprenex (IV/IM): 0.3 mg every 6 hours | • FDA-approved for the treatment of pain<br>• Buprenorphine is a partial agonist at the mu opioid receptor with a high binding affinity to the mu receptor and slow dissociation from the receptor<br>• May act as an antidepressant at the kappa receptor |
 
 > *[sic — Table 68-6 prints “May act as an antidepressant at the kappa receptor”; the buprenorphine label describes an antagonist at the kappa-opioid receptors.]* [Butrans prescribing information, section 12.1](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=butrans).
 
@@ -204,6 +273,20 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 ![Table 68-7](hazzard8e_ch68_table68-7_p1063.webp)
 
+**Table 68-7 - Commonly prescribed nonsteroidal anti-inflammatory drugs (NSAIDs)**
+
+| DRUG | DOSING | MECHANISM OF ACTION | COMMENTS |
+|---|---|---|---|
+| Celecoxib (Celebrex) | 100–200 mg BID | Selective COX-2 inhibition | Reduced GI toxicity and platelet compared to other NSAIDs |
+| Ibuprofen (Motrin, Advil) | 2400 mg maximum total daily dose, dosed every 6–8 hours | Reversibly inhibits COX-1 and COX-2 to decrease formation of prostaglandin precursors | • High risk for side effects, particularly peptic ulcers, in older patients<br>• Avoid long-term use due to GI, renal, cardiovascular toxicity<br>• Older adults at risk for CNS side effects (confusion, agitation) |
+| Naproxen (Aleve, Naprosyn) | 1000 mg maximum total daily dose, dosed every 8–12 hours | Same as ibuprofen | Same as ibuprofen |
+| Meloxicam (Mobic) | 7.5–15 mg QD | Same as ibuprofen | Same as ibuprofen |
+| Diclofenac (Cataflam) | 150–200 mg maximum total daily dose, dosed every 6–12 hours | Same as ibuprofen | Same as ibuprofen |
+| Indomethacin (Indocin) | 25–50 mg, up to TID | Same as ibuprofen | Beers Criteria (AGS 2019): avoid use due to high risk for GI toxicity and acute kidney injury |
+| Nabumetone (Relafen) | 1,000 mg QD-BID | Same as ibuprofen | Same as ibuprofen |
+| Ketorolac (Toradol) | **IM:** 120 per day, with 30–60 mg loading dose followed by half the loading dose<br>**PO:** 60 mg per day, with 6-hour dosing | Same as ibuprofen | Beers Criteria (AGS 2019): avoid use due to high risk for GI toxicity and acute kidney injury |
+| Diclofenac 1% topical gel (Voltaren gel) | 2–4 g applied QID PRN | Same as ibuprofen | Topical gel to avoid systemic side effects, can be massaged onto intact skin |
+
 > *[sic — Table 68-7's ketorolac doses are the under-65 injection maximum (120 mg/day) and an oral 60 mg/day; the US labels limit oral ketorolac to 40 mg/day, injection to 60 mg/day at age 65 or older, and combined use to 5 days.]* [Ketorolac tromethamine prescribing information](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ketorolac+tromethamine).
 
 <span id="ch68-renal-neuropathy" data-reader-metadata="exam"></span>
@@ -217,6 +300,30 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 <a id="p1064"></a>**[p. 1064]**
 
 ![Table 68-8](hazzard8e_ch68_table68-8_p1064.webp)
+
+**Table 68-8 - Nonopioid coanalgesic medications**
+
+| DRUG | DOSING | MECHANISM OF ACTION | COMMENTS |
+|---|---|---|---|
+| **Serotonin-norepinephrine reuptake inhibitors (SNRIs)** | | | |
+| • Venlafaxine (Effexor)<br>• Duloxetine (Cymbalta) | 37.5–75 mg QD<br>20–60 mg QD | Modulation of pain pathway via serotonin, norepinephrine | • Low sedation and anticholinergic effects compared to TCAs<br>• Beers Criteria (AGS 2019): avoid SNRIs in patients with history of falls or fracture<br>• Avoid abrupt discontinuation, slow taper over 4 weeks to avoid withdrawal symptoms |
+| **Tricyclic antidepressants (TCAs)** | | | |
+| • Amitriptyline (Elavil)<br>• Nortriptyline (Pamelor) | 10–50 mg QHS<br>10–50 mg QHS | Increases concentration of serotonin and/or norepinephrine to modulate pain pathways | • Beers Criteria (AGS 2019): avoid due to high anticholinergic activity; avoid in patients with history of falls or fracture<br>• Avoid abrupt discontinuation, slow taper over 4 weeks to avoid withdrawal symptoms |
+| **Gabapentinoids** | | | |
+| • Gabapentin (Neurontin)<br>• Pregabalin (Lyrica) | 100 mg QHS, up to 900 mg TID PRN<br>25 mg QHS, up to 75 mg TID PRN | Block voltage-gated calcium channels to reduce neuronal hyperexcitability | • Initiate at lowest dose and gradually titrate<br>• Contraindicated in those with renal impairment<br>• Avoid in patients with concurrent opioid use |
+| **Sodium channel blockers** | | | |
+| • Carbamazepine (Tegretol)<br>• Oxcarbazepine (Trileptal) | 200–400 mg BID, maximum total daily dose of 1200 mg daily<br>150–300 mg BID, maximum total daily dose of 2400 mg daily | Block voltage-gated sodium channels to reduce neuronal hyperexcitability | • Consider testing for HLA-B*1502 allele<br>• Risk for hyponatremia—monitor Na<sup>+</sup> and drug levels |
+| **Benzodiazepines** | | | |
+| • Clonazepam (Klonopin)<br>• Diazepam (Valium) | 0.5 mg QHS<br>2–2.5 mg up to BID PRN | Increases activity of GABA to reduce neuronal excitability | • Initiate with low doses and monitor, particularly if any hepatic or renal impairment<br>• Risk for sedation and falls—avoid in patients with concurrent opioid use |
+| **Muscle relaxers** | | | |
+| • Baclofen (Lioresal) | 5–10 mg, up to TID | Muscle relaxer; inhibits transmission of monosynaptic and polysynaptic reflexes to reduce muscle spasticity | • Avoid if possible due to high risk of sedation and cholinergic effects<br>• Gradual taper recommended if discontinuing |
+| • Methocarbamol (Robaxin) | 500 mg up to TID | Centrally acting skeletal muscle relaxer | Beers Criteria (AGS 2019): avoid use; limited efficacy at doses tolerated by older adults |
+| • Tizanidine (Zanaflex) | 2–4 mg up to QID | Alpha<sub>2</sub>-adrenergic agonist, inhibits transmission of polysynaptic reflexes to reduce muscle spasticity | Caution in renally impaired patients |
+| • Cyclobenzaprine (Flexeril) | 5–10 mg up to TID | Centrally acting skeletal muscle relaxer | High risk of sedation and anticholinergic effects |
+| • Metaxalone (Skelaxin) | 800 mg up to QID | CNS depressant | Beers Criteria (AGS 2019): avoid use; limited efficacy at doses tolerated by older adults |
+| **Topical adjunct treatments** | | | |
+| • Topical lidocaine | Available as topical creams (3–5%), mucosal jelly 2%, mucosal solution 2%, and transdermal patches (1.8–5%) | Decreases neuronal membrane to sodium ions to reduce nerve initiation and | |
+| • Capsaicin 0.075% cream | Apply thin film to affected area up to QID PRN | Binds TRPV-1 receptors on nociceptors, leading to increased pain followed by pain relief mediated by depletion of substance P | |
 
 management of chronic pain. These medications are often categorized as being “adjuvant” or “co-analgesics,” as their initial indication was for conditions other than pain, such as depression or seizures; however, many of these medications can be used as a first-line treatment option for specific chronic pain conditions.
 

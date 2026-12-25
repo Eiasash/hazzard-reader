@@ -72,6 +72,16 @@ advanced age and at both extremes of the weight spectrum. These limitations shou
 
 ![Table 82-1](hazzard8e_ch82_table-82-1_p1269.webp)
 
+**Table 82-1 - National Kidney Foundation classification of chronic kidney disease**
+
+| STAGE | DESCRIPTION | GFR (mL/min/1.73 m<sup>2</sup>) |
+|---|---|---|
+| 1 | Kidney damage with normal or increased GFR | > 90 |
+| 2 | Kidney damage with mild reduction in GFR | 60–89 |
+| 3 | Moderate decrease in GFR | 30–59<br>3A: 45–59<br>3B: 30–44 |
+| 4 | Severe decrease in GFR | 15–29 |
+| 5 | Kidney failure | < 15 (or dialysis) |
+
 > *[sic — Table 82-1 gives stage 1 as GFR > 90; the current KDIGO GFR categories (2024, Table 2) set G1 at 90 or more, so a GFR of exactly 90 is G1, and G2 (60–89) counts as CKD only with a marker of kidney damage.]*
 
 <p data-content-block="how-to-read"><strong>How to read the National Kidney Foundation classification of chronic kidney disease</strong></p>
@@ -83,6 +93,20 @@ advanced age and at both extremes of the weight spectrum. These limitations shou
 - **Memory hook:** below **60** the stage lines fall like a clock's **quarter-hours**: **45, 30, 15** (3A, 3B, 4), and under 15 is failure.
 
 ![Table 82-2](hazzard8e_ch82_table-82-2_p1269.webp)
+
+**Table 82-2 - Complications of chronic kidney disease**
+
+| |
+|---|
+| Hypertension |
+| Anemia |
+| Increased cardiovascular mortality and morbidity |
+| Disorders of calcium and phosphorus metabolism |
+| Compromised nutritional status |
+| Metabolic bone disease |
+| Neuropathy |
+| Impaired functioning and well-being |
+| Depression |
 
 of patients and there was significant heterogeneity in complications that develop within this group. Early recognition of impaired kidney function allows the physician to screen for and manage these complications and thus prevent comorbidities and declines in quality of life. National Kidney Foundation guidelines recommend referral to a nephrologist when a patient reaches stage 4 CKD for management of the complications of impaired function such as acidosis, phosphorus retention, and anemia. An informed discussion regarding kidney replacement therapy should also begin during stage 4.
 
@@ -197,6 +221,18 @@ observational study that included individuals up to 80 years of age compared hea
 <a id="p1275"></a>**[p. 1275]**
 
 ![Table 82-3](hazzard8e_ch82_table-82-3_p1275.webp)
+
+**Table 82-3 - Life expectancies for selected age groups, comparing dialysis patients with general population statistics**
+
+| AGE (y) | DIALYSIS POPULATION (y) | US POPULATION (y) |
+|---|---|---|
+| 40–44 | 6.7–9.2 | 30.1–40.8 |
+| 50–54 | 5.1–6.9 | 22.5–31.5 |
+| 60–64 | 3.7–5.1 | 16.0–22.8 |
+| 70–74 | 2.7–3.5 | 10.8–15.2 |
+| 80–84 | 2.0–2.4 | 6.9–8.8 |
+
+Numbers are shown as ranges to accommodate differences by gender and ethnic group.
 
 benefits so clearly seen with caloric restriction in laboratory animals.
 

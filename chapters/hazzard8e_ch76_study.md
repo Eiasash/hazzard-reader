@@ -182,13 +182,13 @@ A BNP below 100 pg/mL in a nonobese patient makes HF unlikely. Levels **rise wit
 
 ![Figure 76-6: B-type natriuretic peptide levels by age and sex in healthy volunteers (p. 1174)](hazzard8e_ch76_figure76-6.webp)
 
-> Current practice (not the book): Outpatient NT-proBNP thresholds suggesting heart failure are ≥125 pg/mL below age 50, ≥250 pg/mL at ages 50–74 and ≥500 pg/mL from age 75 <span class="study-source-link">(European Society of Cardiology, 2026, Figure 4)</span>. In acute presentations, NT-proBNP below 300 pg/mL or BNP below 100 pg/mL makes heart failure unlikely. Add baseline urine albumin-to-creatinine ratio (UACR), iron studies, glycated hemoglobin, liver function tests, thyroid function, ECG, echocardiography, and chest X-ray <span class="study-source-link">(ESC 2026)</span>.
+In outpatients, NT-proBNP suggests HF from ≥125 pg/mL below age 50, ≥250 pg/mL at 50–74 years, and ≥500 pg/mL at ≥75 years<span class="study-source-link"> (ESC, 2026)</span>. In acute dyspnea, NT-proBNP below 300 pg/mL makes HF unlikely<span class="study-source-link"> (ESC, 2026)</span>. Add glycated hemoglobin and a urine albumin-to-creatinine ratio to the baseline tests<span class="study-source-link"> (ESC, 2026)</span>.
 
 ### Reduced versus preserved ejection fraction
 
 HFrEF is generally defined as an EF below 40% to 50%. The textbook uses a working cutoff **below 45%** for HFrEF and ≥45% for HFpEF. Systolic and diastolic dysfunction often overlap, so bedside signs alone cannot separate them. Transthoracic echocardiography, cardiac magnetic resonance imaging (MRI), or radionuclide ventriculography is essential in new or worsening HF.
 
-> Current practice (not the book): The American College of Cardiology/American Heart Association/Heart Failure Society of America (ACC/AHA/HFSA) 2022 guideline defines HFrEF as left ventricular ejection fraction (LVEF) ≤40%, mildly reduced (HFmrEF) 41%–49%, HFpEF ≥50%, and improved (HFimpEF) >40%. ESC 2026 sets HFrEF <50% and HFpEF ≥50%.
+> Current practice (not the book): Exam: HFrEF is an ejection fraction below 45%, HFpEF 45% or more. Now: HFrEF is below 50%, HFpEF 50% or more. <span class="study-source-link">— ESC, 2026</span>
 
 **HFrEF, HFmrEF, and HFpEF definitions across classification systems**
 
@@ -243,9 +243,7 @@ Pneumonia, influenza, and severe acute respiratory syndrome coronavirus 2 (SARS-
 
 ### Nutrition, sodium, and fluid management
 
-Consensus advice avoids **excess sodium (>2 to 3 g/day) and fluids (>2 L/day)** while preserving calories. Fluid restriction applies especially when serum sodium falls below 130 mEq/L. Overly strict sodium restriction in frail older adults risks hypovolemia, orthostasis, renal hypoperfusion, and malnutrition.
-
-> Current practice (not the book): The SODIUM-HF trial enrolled 806 ambulatory patients with HF. Targeting dietary sodium below 1,500 mg/day did not cut death, cardiovascular admission, or cardiovascular emergency visits at 12 months.
+Consensus advice avoids **excess sodium (>2 to 3 g/day) and fluids (>2 L/day)** while preserving calories. Fluid restriction applies especially when serum sodium falls below 130 mEq/L. Overly strict sodium restriction in frail older adults risks hypovolemia, orthostasis, renal hypoperfusion, and malnutrition. A target below 1,500 mg/day did not reduce deaths or cardiovascular admissions<span class="study-source-link"> (Ezekowitz, Lancet, 2022)</span>.
 
 Treating malnutrition strongly improves outcomes. In a Spanish trial of 120 malnourished discharged patients (mean age 79 years), dietary counseling ran 6 months. Individualized nutrition cut 1-year death or HF hospitalization from 61% to 27%.
 
@@ -314,11 +312,11 @@ Versus enalapril, sacubitril/valsartan causes **less creatinine elevation**, hyp
 
 ### Mineralocorticoid antagonists and SGLT2 inhibitors
 
-Spironolactone and eplerenone benefit NYHA class II–IV HFrEF (EF ≤35%) and post-MI HF (EF ≤40%). MRAs cut mortality by 30% in RALES and 15% post-MI in EPHESUS. In EMPHASIS-HF (NYHA class II), eplerenone cut cardiovascular death or HF hospitalization (hazard ratio 0.63). Neither drug slows heart rate.
+Spironolactone and eplerenone benefit NYHA class II–IV HFrEF (EF ≤35%) and post-MI HF (EF ≤40%). MRAs cut mortality by 30% in RALES and 15% post-MI in EPHESUS. In EMPHASIS-HF (NYHA class II), eplerenone cut cardiovascular death or HF hospitalization (hazard ratio 0.63). Neither drug slows heart rate, and both are contraindicated at serum creatinine ≥2.5 mg/dL or with preexisting hyperkalemia.
 
-Contraindications include serum creatinine ≥2.5 mg/dL or preexisting hyperkalemia. Recheck renal function and potassium within 3 to 14 days after starting therapy.
+Recheck renal function and potassium within 3 to 14 days after starting therapy or increasing the dose.
 
-> Current practice (not the book): Guidelines and the Israeli eplerenone label require estimated glomerular filtration rate (eGFR) >30 mL/min/1.73 m² and potassium <5.0 mmol/L. Check potassium before treatment, within 1 week, and at 1 month.
+> Current practice (not the book): Exam: no MRA at creatinine 2.5 mg/dL or more or with preexisting hyperkalemia. Now: start one only if eGFR is above 30 mL/min/1.73 m² and potassium is below 5.0 mEq/L. <span class="study-source-link">— AHA/ACC/HFSA, 2022; Israeli eplerenone label, 2025</span>
 
 SGLT2 inhibitors block roughly 90% of proximal-tubule glucose reabsorption. They cut worsening HF or cardiovascular death by about 25%. <span class="study-source-link">(Harrison 22e, p. 1996)</span> Benefits hold regardless of diabetes or age over 75. Loop or thiazide diuretics cause hypomagnesemia, **not SGLT2 inhibitors**, though watch for:
 
@@ -326,7 +324,7 @@ SGLT2 inhibitors block roughly 90% of proximal-tubule glucose reabsorption. They
 - Urinary frequency and volume depletion
 - Rare diabetic ketoacidosis (DKA) or amputation
 
-> Current practice (not the book): Kidney Disease: Improving Global Outcomes (KDIGO) 2024 allows SGLT2 inhibitors down to eGFR ≥20 mL/min/1.73 m². Continue below 20. Early reversible dips reflect hemodynamics, not injury.
+Start an SGLT2 inhibitor at an eGFR of 20 mL/min/1.73 m² or more, and continue it if eGFR later falls below 20<span class="study-source-link"> (KDIGO, 2024)</span>. An early, reversible dip in eGFR is expected and no reason to stop<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 ### Hydralazine-nitrates, diuretics, and digoxin
 
@@ -342,9 +340,7 @@ Low doses targeting 0.5 to 0.9 ng/mL may be associated with better survival and 
 
 Ivabradine inhibits the sinoatrial *I*f current to cut HF admissions when sinus HR stays ≥70/min (EF ≤35%). Always optimize beta blockers first. Avoid nondihydropyridine CCBs (diltiazem, verapamil) because of negative inotropy. Long-acting dihydropyridines (amlodipine, felodipine) are neutral in HFrEF and may treat refractory angina.
 
-Routine warfarin is not recommended without AF, prior embolus, LV/LA thrombus, or rheumatic mitral disease, and aspirin's value is unestablished in older HF patients without established vascular disease or diabetes. In WARCEF, patients over 60 gained no benefit from warfarin over aspirin, and warfarin caused more major bleeding. In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk.
-
-> Current practice (not the book): ESC 2026 defines HF iron deficiency as transferrin saturation (TSAT) <20%. In LVEF <50%, intravenous iron is Class I for symptoms and Class IIa for hospitalizations.
+Routine warfarin is not recommended without AF, prior embolus, LV/LA thrombus, or rheumatic mitral disease, and aspirin's value is unestablished in older HF patients without established vascular disease or diabetes. In WARCEF, patients over 60 gained no benefit from warfarin over aspirin, and warfarin caused more major bleeding. In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk. Iron deficiency in HF now means a transferrin saturation below 20%<span class="study-source-link"> (ESC, 2026)</span>.
 
 **Alternative, symptom-relief, and rate-control HFrEF drug limits**
 
@@ -397,15 +393,13 @@ Left bundle branch block (LBBB) occurs in 20% to 30% of HFrEF and predicts the s
 
 More than half of older adults with HF have HFpEF, and 70% to 80% have hypertension. It may be reasonable to target blood pressure **below 130/90 mm Hg** in community-dwelling older adults, personalized for frailty, falls, and orthostasis. Loop diuretics require caution because HFpEF is preload-dependent. Overdiuresis drops stroke volume sharply, causing fatigue, hypotension, and prerenal azotemia.
 
-Avoid routine beta blockers in HFpEF (EF ≥50%) because they worsen chronotropic incompetence without survival gain. Reserve them for angina, AF rate control, or prior MI. Correct ischemia, repair severe valve stenosis, and prescribe exercise plus weight management. Caloric restriction plus aerobic exercise improved peak oxygen consumption in obese older HFpEF.
-
-> Current practice (not the book): For symptomatic HF with LVEF ≥45% and BMI ≥30 kg/m², ESC 2026 suggests semaglutide or tirzepatide (Class IIa). Both reduce weight and improve exercise capacity and QoL.
+Avoid routine beta blockers in HFpEF (EF ≥50%) because they worsen chronotropic incompetence without survival gain. Reserve them for angina, AF rate control, or prior MI. Correct ischemia, repair severe valve stenosis, and prescribe exercise plus weight management. Caloric restriction plus aerobic exercise improved peak oxygen consumption in obese older HFpEF. For symptomatic HF with LVEF ≥45% and BMI ≥30 kg/m², consider semaglutide or tirzepatide to reduce weight and improve exercise capacity and QoL<span class="study-source-link"> (ESC, 2026)</span>.
 
 ### Pharmacologic pillars and trials in preserved ejection fraction
 
 **No HFpEF drug trial conclusively lowered all-cause mortality alone.** In Hazzard, only SGLT2 inhibitors showed major trial benefit, while other agents remain largely empiric.
 
-> Current practice (not the book): SGLT2 inhibitors (empagliflozin or dapagliflozin) are Class I foundational therapy regardless of LVEF <span class="study-source-link">(ESC 2026)</span>. Steroidal MRAs are Class I in HFrEF, whereas steroidal MRAs or nonsteroidal MRAs (finerenone) are Class I in symptomatic HFpEF <span class="study-source-link">(ESC 2026)</span>.
+> Current practice (not the book): Exam: in HFpEF, SGLT2 inhibitors can be considered to reduce HF admissions; an MRA may help. Now: both an SGLT2 inhibitor and an MRA (spironolactone or finerenone) are recommended in every symptomatic patient. <span class="study-source-link">— ESC, 2026</span>
 
 **HFpEF drug trials, primary outcomes, and clinical role**
 
@@ -428,9 +422,7 @@ Avoid routine beta blockers in HFpEF (EF ≥50%) because they worsen chronotropi
 
 In ATTR-ACT, the TTR stabilizer tafamidis lowered all-cause mortality (29.5% versus 42.9%) in TTR cardiac amyloidosis. Cardiovascular hospitalizations also dropped by 32%. Because NYHA class III patients had more admissions on therapy, **early diagnosis before advanced class is vital**.
 
-Tafamidis meglumine 80 mg daily (four 20-mg capsules) and free acid 61 mg daily (one capsule) are bioequivalent. However, the two formulations are not milligram-substitutable.
-
-> Current practice (not the book): For NYHA I–III TTR cardiac amyloidosis, use stabilizers (tafamidis, acoramidis) or the silencer vutrisiran. Anticoagulate AF regardless of thromboembolic risk (CHA2DS2-VA) and avoid digoxin <span class="study-source-link">(ESC 2026)</span>.
+Tafamidis meglumine 80 mg daily (four 20-mg capsules) and free acid 61 mg daily (one capsule) are bioequivalent. However, the two formulations are not milligram-substitutable. Acoramidis (a stabilizer) and vutrisiran (a silencer) are alternatives to tafamidis in NYHA class I–III<span class="study-source-link"> (ESC, 2026)</span>. In cardiac amyloidosis with AF, anticoagulate whatever the stroke risk score, and avoid digoxin<span class="study-source-link"> (ESC, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1184">Hazzard pp. 1184–1189</a> (<a href="?chapter=76#book-table-76-11">Table 76-11</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-edd8a3bd4e1d30138e1e61de,mcq-ad8f9b04acffdb6278c04c33,mcq-84d3d5742962924755e8f0b3">Asked 3x · 2024, 2022</a></p>

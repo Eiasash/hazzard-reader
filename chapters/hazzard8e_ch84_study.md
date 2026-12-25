@@ -88,8 +88,6 @@ Incidental diverticulosis requires no treatment or follow-up. Cohort studies sug
 
 Painful diverticular disease causes crampy left lower quadrant pain relieved by defecation or flatus, overlapping with IBS. Clinicians must still exclude diverticulitis, obstruction, and incarcerated hernia.
 
-> Current practice (not the book): Advise a high-quality diet, healthy weight, exercise, and smoking cessation. Avoid regular nonsteroidal anti-inflammatory drugs, except aspirin for secondary cardiovascular prevention. Avoiding nuts is unsupported <span class="study-source-link">(AGA clinical practice update, 2021)</span>.
-
 ### Diverticulitis and segmental colitis
 
 Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. Current data estimate only about 5% develop acute diverticular disease (Harrison [p. 2578]). **Reduced visceral sensation** may blunt rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
@@ -98,13 +96,11 @@ Diverticulitis occurs when stool obstructs a diverticular neck, causing microper
 
 ### Diagnosis, treatment, and surgery
 
-**Diagnosis.** Abdominal and pelvic CT confirms diverticulitis. Colonoscopy should wait until acute inflammation resolves to avoid perforation.
+**Diagnosis.** Abdominal and pelvic CT confirms diverticulitis. Colonoscopy should wait until acute inflammation resolves, at least 6 to 8 weeks<span class="study-source-link"> (AGA, 2021)</span>, to avoid perforation.
 
-> Current practice (not the book): Perform colonoscopy after complicated diverticulitis, and after uncomplicated disease only with alarm symptoms or outdated colorectal cancer screening — ACG colonic diverticulitis guideline. Skip it if high-quality colonoscopy occurred within the past year — AGA clinical practice update <span class="study-source-link">(Peery et al., 2021)</span>.
+> Current practice (not the book): Exam: colonoscopy in older patients after diverticulitis, once inflammation has improved. Now: after complicated disease; after uncomplicated disease only with alarm symptoms or overdue colorectal cancer screening. <span class="study-source-link">— ACG, 2026</span>
 
-**Admission thresholds should be low** because older adults face high dehydration and complication risks. Patients with severe pain, nausea, or vomiting often need hospitalization. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours.
-
-> Current practice (not the book): Give antibiotics in uncomplicated diverticulitis for frailty, comorbidities, vomiting, refractory symptoms, or immunocompromise. Also treat if C-reactive protein exceeds 140 mg/L or white blood cells exceed 15 × 10⁹/L — AGA clinical practice update <span class="study-source-link">(Peery et al., 2021)</span>.
+**Admission thresholds should be low** because older adults face high dehydration and complication risks. Patients with severe pain, nausea, or vomiting often need hospitalization. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours. Do give antibiotics in uncomplicated disease with frailty, comorbidities, immunosuppression, vomiting, refractory symptoms, C-reactive protein above 140 mg/L or white blood cells above 15 × 10⁹/L<span class="study-source-link"> (AGA, 2021)</span>. To prevent recurrence, advise a healthy diet, normal weight, exercise and no smoking; avoid regular nonsteroidal anti-inflammatory drugs (except aspirin for secondary cardiovascular prevention), and do not forbid nuts or popcorn<span class="study-source-link"> (AGA, 2021; ACG, 2026)</span>.
 
 **Surgery.** Interventional radiology or surgical drainage treats abscesses. Surgery is indicated when medical therapy fails within 72 hours, or for refractory abscess, obstruction, or bladder involvement. Elective segmental resection is individualized by disease severity, surgical risk, and patient preference rather than episode count.
 
@@ -149,17 +145,15 @@ Poor functional status independently predicts severe disease (<a href="?chapter=
 
 Diagnostic tests perform similarly across age groups. Stool toxin enzyme immunoassay is rapid and specific, though sensitivity is lower. Polymerase chain reaction (PCR) detects toxin genes and can turn positive in asymptomatic carriers.
 
-Stool culture and cytotoxicity assays resolve equivocal cases. Reserve flexible sigmoidoscopy for severe or uncertain cases, where **pseudomembranes** are nearly pathognomonic (<a href="?chapter=84#book-figure-84-3">Figure 84-3</a>).
-
-> Current practice (not the book): Diagnose clinically using compatible symptoms plus supportive multistep stool testing. Do not retest stool as a test of cure <span class="study-source-link">(IDSA/SHEA 2017/2021; AGA 2026)</span>.
+Stool culture and cytotoxicity assays resolve equivocal cases. Reserve flexible sigmoidoscopy for severe or uncertain cases, where **pseudomembranes** are nearly pathognomonic (<a href="?chapter=84#book-figure-84-3">Figure 84-3</a>). Diagnose only when compatible symptoms, typically acute diarrhea, accompany the laboratory result, preferably from multistep testing<span class="study-source-link"> (AGA, 2026)</span>. Do not retest stool after treatment as a test of cure<span class="study-source-link"> (AGA, 2026)</span>.
 
 ### Treatment
 
-Stop the offending antibiotic whenever possible, or narrow its spectrum if treatment must continue. Metronidazole carries higher failure and relapse rates in older adults. In mild-to-moderate disease, Hazzard recommends oral vancomycin **125 mg four times daily** for 10 days. Oral fidaxomicin 200 mg twice daily for 10 days is an alternative.
+Stop the offending antibiotic whenever possible, or narrow its spectrum if treatment must continue. Metronidazole carries higher failure and relapse rates in older adults; do not use it outside fulminant disease<span class="study-source-link"> (AGA, 2026)</span>. In mild-to-moderate disease, Hazzard gives a 10-day course of either oral vancomycin **125 mg four times daily** or oral fidaxomicin 200 mg twice daily.
 
-> Current practice (not the book): Prefer fidaxomicin over vancomycin for an initial episode to lower recurrence. Reserve intravenous metronidazole for fulminant disease alongside oral or nasogastric vancomycin <span class="study-source-link">(IDSA/SHEA 2017/2021; AGA 2026)</span>.
+> Current practice (not the book): Exam: oral vancomycin or fidaxomicin, either one, for an initial episode. Now: fidaxomicin first, for fewer recurrences; oral vancomycin is acceptable. <span class="study-source-link">— IDSA/SHEA, 2021; AGA, 2026</span>
 
-Fulminant disease presents with hypotension, shock, ileus, or megacolon. Give oral vancomycin **500 mg four times daily** plus intravenous metronidazole 500 mg every 8 hours.
+Fulminant disease presents with hypotension, shock, ileus, or megacolon. Give vancomycin **500 mg four times daily**, by mouth or nasogastric tube, plus intravenous metronidazole 500 mg every 8 hours.
 
 If oral dosing is impossible, give vancomycin retention enemas (500 mg in 100 mL normal saline) every 6 hours. Intravenous vancomycin does not enter the colonic lumen and is ineffective. Probiotics such as *Lactobacillus GG* and *Saccharomyces boulardii* lack proven effectiveness in well-designed studies.
 
@@ -167,13 +161,13 @@ If oral dosing is impossible, give vancomycin retention enemas (500 mg in 100 mL
 
 Relapse of the same strain usually occurs within **28 days**, though new-strain reinfection also occurs. Because drug resistance is rare, Hazzard retreats a first recurrence with the original drug. For a second relapse, Hazzard uses a vancomycin taper (<a href="?chapter=84#book-table-84-6">Table 84-6</a>). Give 125 mg four times daily, twice daily, once daily, every other day, and every 3 days for 7 days each.
 
-> Current practice (not the book): Treat a first recurrence with fidaxomicin or a tapering, pulsed vancomycin regimen rather than repeating standard initial therapy <span class="study-source-link">(IDSA/SHEA 2017/2021; AGA 2026)</span>.
+> Current practice (not the book): Exam: for a first recurrence, the original antibiotic again, and a vancomycin taper for the second; now: fidaxomicin or a vancomycin taper already for the first. <span class="study-source-link">— IDSA/SHEA, 2021; AGA, 2026</span>
 
 Fecal microbiota transplantation works well after a failed **6- to 8-week** vancomycin taper. It also treats selected severe refractory cases (<a href="?chapter=84#book-table-84-7">Table 84-7</a>). Hazzard lists four indications:
 - Three or more mild-to-moderate episodes after failed tapering.
 - Two or more hospitalizations.
 - Moderate disease unresponsive after 1 week.
-- Possibly severe, or even fulminant, disease that has not responded to 48 hours of standard therapy.
+- Possibly severe, or even fulminant, disease that has not responded to 48 hours of standard therapy; use only conventional transplantation here<span class="study-source-link"> (AGA, 2024)</span>.
 
 **Algorithm — treatment and recurrence management of C. difficile colitis (p. 1304–1305)**
 
@@ -189,9 +183,9 @@ no: Complete 10-day course and avoid reflexive antibiotics or unproven probiotic
 
 Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refractory infection. Clinical experience in older adults remains limited.
 
-> Current practice (not the book): Offer fecal microbiota-based therapy after a second recurrence, avoiding it in severely immunocompromised adults. Use only conventional transplantation for refractory fulminant disease <span class="study-source-link">(AGA 2024, 2026)</span>.
+> Current practice (not the book): Exam: fecal transplant after 3 or more mild-to-moderate episodes and a failed 6- to 8-week vancomycin taper. Now: offer it after treating the second recurrence (third episode), but not in severe immunocompromise. <span class="study-source-link">— AGA, 2024 and 2026</span>
 
-> Current practice (not the book): Bezlotoxumab was studied as an antibiotic adjunct in high-risk patients to reduce recurrence <span class="study-source-link">(IDSA/SHEA 2021)</span>. It has since been discontinued, and is not a treatment for refractory infection <span class="study-source-link">(FDA Drug Shortages, 2026)</span>.
+> Current practice (not the book): Exam: bezlotoxumab is an option in disease refractory to other treatments. Now: bezlotoxumab is discontinued; it had only been an add-on to antibiotics to lower recurrence. <span class="study-source-link">— FDA, 2026; IDSA/SHEA, 2021</span>
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1304">Hazzard p. 1304–1305</a>; AGA fecal microbiota-based therapies guideline (Peery et al.), 2024; AGA Clinical Practice Update on <em>C. difficile</em>, 2026</p>
 
@@ -255,7 +249,7 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 | Infliximab (anti-TNF) | **5 to 10 mg/kg** intravenously | Contraindicated in class III–IV heart failure; infection, lupus-like syndrome, malignancy |
 | Metronidazole / ciprofloxacin | Up to **1 g/day** | Used for perineal Crohn disease; irreversible neuropathy (metronidazole), tendon rupture and diarrhea (ciprofloxacin) |
 
-> Current practice (not the book): Check thiopurine methyltransferase activity before starting thiopurines (deficient in 1 in 300, intermediate in 11%). Monitor blood counts regularly for delayed dose-related myelosuppression. [Harrison 22e, p. 2565]
+Before azathioprine or 6-mercaptopurine, check thiopurine methyltransferase activity, because low activity raises toxicity<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>. Then monitor the complete blood count regularly, since marrow suppression is often delayed<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>.
 
 Integrin antagonists, interleukin antagonists, and Janus kinase inhibitors treat both diseases. However, clinical experience in older adults remains limited.
 
@@ -276,9 +270,7 @@ After 10 years of disease | 2% | p. 1309
 After 30 years of disease | 18% | p. 1309
 ```
 
-Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 years**, starting 8 to 10 years after onset. Dysplasia or carcinoma prompts consideration of proctocolectomy. A normal exam does not reset the clock; repeat surveillance within 1 to 3 years. No fixed upper age stops IBD surveillance, which continues until life expectancy falls below 10 years.
-
-> Current practice (not the book): Start colonoscopic surveillance risk assessment 8 years after symptom onset for colonic IBD proximal to the rectum (immediately at diagnosis for primary sclerosing cholangitis, with risk-stratified intervals) — BSG IBD surveillance guideline. Prefer chromoendoscopy in high-risk patients such as primary sclerosing cholangitis. [Harrison 22e, p. 2570]
+Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 years**, starting 8 to 10 years after onset. Dysplasia or carcinoma prompts consideration of proctocolectomy. A normal exam does not reset the clock; repeat surveillance within 1 to 3 years. No fixed upper age stops IBD surveillance, which continues until life expectancy falls below 10 years. With primary sclerosing cholangitis, start as soon as IBD is diagnosed and repeat every year<span class="study-source-link"> (BSG, 2025)</span>, preferably with chromoendoscopy<span class="study-source-link"> (Harrison 22e, p. 2570, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2565, 2570; BSG IBD colorectal surveillance guideline (East et al.), 2025</p>
 
@@ -358,7 +350,7 @@ For refractory cases, Hazzard recommends the cholinesterase inhibitor **neostigm
 - Asthma and bradycardia.
 - Peptic ulcer disease and beta-blocker use.
 
-> Current practice (not the book): Wait up to 72 hours of conservative failure and exclude mechanical obstruction. Then give neostigmine 2 mg intravenously over 3 to 5 minutes with cardiac monitoring and atropine ready — ASGE guideline <span class="study-source-link">(2020)</span>.
+Give neostigmine once conservative care (up to 72 hours) has failed: 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>.
 
 Patients failing medical therapy may undergo careful colonoscopic decompression without excess air insufflation, or surgical cecostomy. Prognosis remains guarded, with in-hospital mortality approaching **30%**, largely from underlying illness. Colonic perforation occurred in 3% of cases in one series.
 
@@ -389,7 +381,7 @@ Roughly **12%** of presumed lower GI bleeds originate in the upper GI tract. A B
 
 Hazzard recommends urgent colonoscopy after a rapid colonic purge for most significant lower GI bleeding. Its diagnostic yield and therapeutic capability are high.
 
-> Current practice (not the book): Non-urgent colonoscopy after preparation is standard; within 24 hours does not improve outcomes. If ongoing instability prevents preparation, perform computed tomography angiography first, then embolization if positive <span class="study-source-link">(ACG 2023)</span>.
+> Current practice (not the book): Exam: urgent colonoscopy after a rapid purge for most significant lower GI bleeding. Now: colonoscopy after preparation, but not urgently; CT angiography first if ongoing major bleeding prevents preparation. <span class="study-source-link">— ACG, 2023; Harrison 22e, p. 320, 2025</span>
 
 Tagged red cell scintigraphy detects bleeding above **0.1 mL/min** and is positive in about 45% of cases. However, it cannot treat bleeding. Conventional angiography needs 0.5 mL/min or faster and allows selective embolization, stopping bleeding in 70% to 90% of patients. If surgery is needed, preoperative localization allows limited resection instead of subtotal colectomy.
 
@@ -570,9 +562,9 @@ Past-exam questions linked to this chapter (2):
 
 </details>
 
-<details class="study-self-check" data-check-key="84s:20"><summary>When is fecal microbiota therapy offered for C. difficile infection in current practice?</summary>
+<details class="study-self-check" data-check-key="84s:20"><summary>When is fecal microbiota therapy offered for C. difficile infection?</summary>
 
-<strong>Current practice: offer fecal microbiota-based therapy after antibiotics for a second recurrence (third episode)</strong>, or earlier if at high risk for further recurrence (AGA Clinical Practice Update). Avoid fecal microbiota-based therapies in severely immunocompromised adults (AGA guideline). Hazzard's indication is 3 or more mild-to-moderate episodes and failure of a 6- to 8-week vancomycin taper [p. 1305].
+<strong>Exam: after 3 or more mild-to-moderate episodes and failure of a 6- to 8-week vancomycin taper</strong> [p. 1305]. Now: offer it after antibiotics for a second recurrence (third episode), or earlier if at high risk for further recurrence (AGA Clinical Practice Update). Avoid fecal microbiota-based therapies in severely immunocompromised adults (AGA guideline).
 
 </details>
 

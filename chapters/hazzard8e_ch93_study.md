@@ -148,11 +148,11 @@ Regular skin exams, sun protection, and monthly self-checks; close node checks f
 | Standard surgical excision | 4–10 mm lateral margins to mid fat | 5-year disease-free: 98% low-risk BCC, >91% low-risk SCC; provides margin histology |
 | Mohs micrographic surgery (MMS) | Serial 1–3 mm tangential stages; ~100% en face horizontal frozen margins | Up to 96% cure (high-risk cSCC); 1% BCC recurrence; rare adjuvant RT for perineural spread |
 
-> Current practice (not the book): With many AKs on badly sun-damaged skin, field therapy with topical 5-fluorouracil (with or without calcipotriol) or imiquimod reduces progression to SCC, and oral nicotinamide 500 mg twice daily may reduce new AKs and SCCs — Harrison 22e, p. 609, 2025. UV protection and cryosurgery remain first-line, with photodynamic therapy and diclofenac as alternatives (2021 American AK guideline).
+When many AKs cover a large area and freezing is impractical, treat the whole area with topical fluorouracil or imiquimod. Nicotinamide 500 mg twice daily may be added in patients with large numbers of AKs and SCCs<span class="study-source-link"> (Harrison 22e, p. 609, 2025)</span>.
 
 MMS is safe in older adults, with identical 7% complication rates at age ≥80 and <80. In one study, adults <66 reported higher postoperative pain. **Extensive reconstruction**, rather than the staged excisions, often drives morbidity. Physical or cognitive limits can hinder long awake procedures and wound care.
 
-Incomplete standard excision requires further treatment or MMS re-excision. Regional nodal metastasis, mainly from cSCC, requires complete lymph node dissection. Add adjuvant local RT when dictated by node count or extranodal extension.
+Incomplete standard excision requires further treatment or MMS re-excision. Regional nodal metastasis, mainly from cSCC, requires complete lymph node dissection. Add adjuvant local RT when dictated by node count or extranodal extension; in cSCC at high risk of recurrence, cemiplimab after surgery and RT lowers recurrence<span class="study-source-link"> (NEJM, 2025)</span>.
 
 ### Systemic therapy and follow-up
 
@@ -164,9 +164,9 @@ In sonidegib's BOLT trial, 54% of patients were ≥65 years old. Older adults sh
 
 Check baseline and periodic **creatine kinase (CK)** and creatinine on sonidegib because of severe musculoskeletal adverse events. Macrolides (clarithromycin, erythromycin, azithromycin) raise vismodegib exposure. Conversely, proton pump inhibitors, histamine-2 (H2) blockers, and antacids may lower vismodegib absorption. Avoid moderate or strong cytochrome P450 3A (CYP3A) inhibitors (ketoconazole, diltiazem) and inducers with sonidegib.
 
-> Current practice (not the book): Cemiplimab treats unresectable squamous cell carcinoma and basal cell carcinoma after Hedgehog inhibitor failure. It also improves disease-free survival as adjuvant therapy for high-risk squamous cell carcinoma after surgery and radiotherapy — Harrison 22e, p. 608, 2025; C-POST trial, 2025.
+> Current practice (not the book): Exam: advanced SCC has no standard systemic treatment, though programmed death-1 (PD-1) inhibitors are gaining popularity. Now: the PD-1 inhibitor cemiplimab is the systemic treatment of choice. <span class="study-source-link">— Harrison 22e, p. 608, 2025</span>
 
-Before checkpoint immunotherapy, screen carefully for autoimmune disease and solid-organ transplant rejection risk. Within 5 years, 30% to 50% of patients develop another keratinocyte carcinoma. They also face higher melanoma risk.
+Before any checkpoint inhibitor, including cemiplimab for BCC that progresses on a Hedgehog inhibitor<span class="study-source-link"> (Harrison 22e, p. 608, 2025)</span>, screen carefully for autoimmune disease and solid-organ transplant rejection risk. Within 5 years, 30% to 50% of patients develop another keratinocyte carcinoma. They also face higher melanoma risk.
 
 Regular clinician skin exams, sun protection, and monthly self-checks are essential. For SCC, follow-up prioritizes regional lymph nodes during the first 2 years. For **low-risk BCC in low-risk sites** with limited life expectancy, some providers offer active surveillance; it is not the standard of care but can avoid unnecessary treatment.
 
@@ -234,11 +234,11 @@ Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. 
 **How to read melanoma Breslow excision margins and SLNB cutoffs**
 
 - **Margin ladder (NCCN; Harrison 22e, p. 603):** **in situ** = 0.5–1.0 cm; **≤1.0 mm** = 1 cm; **>1.0–2.0 mm** = 1–2 cm; **>2.0 mm** = 2 cm (never do a superficial shave biopsy, which destroys Breslow staging).
-- **Sentinel lymph node biopsy (SLNB) thresholds:** **recommend** it for melanoma **>1.0 mm** (T2) or an ulcerated T1 tumor (T1b); consider it at 5%–10% nodal risk, such as **0.75–1.0 mm**; omit it at or below **0.75 mm** without high-risk features (NCCN; Harrison [p. 603]). Hazzard's older criteria: consider SLNB for stage IB with depth >1 mm or 0.76–1.0 mm plus a high-risk feature, and for stage II; not for stage 0 or ≤0.75 mm stage IA–IB (p. 1468).
+- **Sentinel lymph node biopsy (SLNB) thresholds:** Hazzard: consider it for stage IB with depth **>1 mm** or **0.76–1.0 mm** plus a high-risk feature, and for stage II; not for stage 0 or very thin stage IA–IB [<a href="?chapter=93#p1468">p. 1468</a>]. Today: **recommend** it for melanoma **>1.0 mm** (T2) or an ulcerated T1 tumor (T1b); consider it at 5%–10% nodal risk, such as **0.75–1.0 mm**; omit it below that without high-risk features (NCCN; Harrison [p. 603]).
 
-Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). It also cites routine completion lymph node dissection (CLND).
+Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). Today, also discuss SLNB for every tumor of 0.8–1.0 mm, and for a thinner one (<0.8 mm) if it is ulcerated<span class="study-source-link"> (ESMO, 2025)</span>.
 
-> Current practice (not the book): AJCC 8th edition drops mitotic rate; T1b is 0.8–1.0 mm or <0.8 mm ulcerated. ESMO recommends SLNB for clinically node-negative tumors thicker than 1.0 mm, discusses it for pT1b, and omits it routinely in pT1a (NCCN also recommends it for ulcerated pT1) — ESMO cutaneous melanoma guideline. Nodal ultrasound surveillance replaces routine completion lymphadenectomy — AJCC 8th edition, 2017; MSLT-II trial, 2017 (Harrison 22e, p. 603).
+> Current practice (not the book): Exam: after a positive sentinel node, completion lymph node dissection (CLND). Now: no routine dissection, but node checks by examination and ultrasound or CT every 4–6 months for about 3 years. <span class="study-source-link">— ESMO, 2025; Harrison 22e, p. 603, 2025</span>
 
 **Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
 
@@ -252,13 +252,13 @@ no: Omit sentinel node biopsy for stage 0 or very thin (≤0.75 mm) stage IA to 
 
 ### Systemic therapy and staging workup
 
-Consider adjuvant RT for desmoplastic or neurotropic melanoma and selected high-risk nodal cases; interferon-α is obsolete. Confirm **BRAF V600** status before targeted therapy. Pair vemurafenib, dabrafenib, or encorafenib with a mitogen-activated extracellular signal-regulated kinase (MEK) inhibitor: trametinib, cobimetinib, or binimetinib.
+Consider adjuvant RT for desmoplastic or neurotropic melanoma and selected high-risk nodal cases; interferon-α is obsolete. Confirm **BRAF V600** status before targeted therapy. Pair vemurafenib, dabrafenib, or encorafenib with a mitogen-activated extracellular signal-regulated kinase (MEK) inhibitor: trametinib, cobimetinib, or binimetinib; in metastatic disease, nivolumab plus ipilimumab usually comes before this pair unless a rapid response is needed<span class="study-source-link"> (ESMO, 2025)</span>.
 
 Dabrafenib plus trametinib preserves efficacy in older adults. However, older patients have more peripheral edema (26% vs 12%) and anorexia (21% vs 9%). Because dabrafenib lowers warfarin exposure, monitor the international normalized ratio (INR) closely at start and stop.
 
 Checkpoint inhibitors maintain efficacy and safety in older trial enrollees. **Ipilimumab** blocks cytotoxic T-lymphocyte-associated protein 4 (CTLA-4). Nivolumab and pembrolizumab block programmed cell death receptor 1 (PD-1). Monitor closely for severe or fatal immune-mediated hepatitis, pneumonitis, colitis, endocrinopathies, and nephritis.
 
-> Current practice (not the book): Adjuvant checkpoint immunotherapy is considered in stage IIB–IIC and resected stage III except eighth-edition stage IIIA with nodal tumor burden under 1 mm (where it is generally not standard), and neoadjuvant immunotherapy precedes macroscopic stage III surgery — ESMO cutaneous melanoma guideline. Metastatic therapy uses combined checkpoint blockade (started first in BRAF-mutant disease) or BRAF-MEK inhibition — Harrison 22e, pp. 603–606, 2025; KEYNOTE-716 trial, 2022; NADINA trial, 2024.
+Adjuvant use is often considered in stage II; after surgery for stage IIB or IIC, pembrolizumab or nivolumab for 1 year is standard<span class="study-source-link"> (Harrison 22e, p. 603, 2025)</span>. In resectable stage III disease with clinically evident nodes, immunotherapy before surgery works better than surgery first<span class="study-source-link"> (NEJM, 2024)</span>.
 
 Asymptomatic **stage I melanoma** requires no routine lab screening. Also skip routine computed tomography (CT), positron emission tomography (PET), or magnetic resonance imaging (MRI). In stage II, use symptom-directed imaging.
 
@@ -274,9 +274,7 @@ In older adults, MCC typically arises on sun-exposed head and neck skin (versus 
 
 Under AJCC 8th edition, **stage I** is local disease with a primary ≤2 cm. Stage II is local disease with a larger tumor. Stage III is regional nodal disease, and stage IV is distant spread.
 
-Even small primaries carry ≥15%–20% risk of occult nodal spread. Localized care combines wide excision with RT to the tumor bed and nodes. Nonsurgical patients receive RT alone.
-
-> Current practice (not the book): Checkpoint inhibitors (avelumab, pembrolizumab, retifanlimab) replace chemotherapy first-line in advanced MCC, and sentinel node biopsy is recommended for clinically node-negative patients fit for radical treatment — ESMO-EURACAN MCC guideline, 2024 (Harrison 22e, p. 609).
+Even small primaries carry ≥15%–20% risk of occult nodal spread. Localized care combines wide excision with RT to the tumor bed and nodes, and a sentinel node biopsy at excision if the nodes are clinically negative<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>. Nonsurgical patients receive RT alone. Distant metastases can be treated with chemotherapy or a checkpoint inhibitor; start with the checkpoint inhibitor, such as avelumab or pembrolizumab<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a>; Harrison 22e, pp. 607, 609.</p>
 
@@ -315,7 +313,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | Years 1–2; 5 yr | Peak SCC recurrence window; horizon for 30%–50% second keratinocyte carcinoma | — |
 | 2 mm | Narrow full-thickness biopsy margin for suspected melanoma (no superficial shave) | — |
 | 0.5–1.0 / 1 / 1–2 / 2 cm | Melanoma wide excision: in situ; ≤1.0; >1.0–2.0; >2.0 mm thick (NCCN; Harrison 22e) | — |
-| >1 mm, or ulcerated T1 | Melanoma SLNB recommended (NCCN; Harrison [p. 603]). Discuss/consider at 0.75–1.0 mm (5%–10% nodal risk). AJCC eighth-edition T1b is 0.8–1.0 mm or ulcerated <0.8 mm. Hazzard: consider SLNB for >1 mm or 0.76–1.0 mm with high-risk features | — |
+| >1 mm, or 0.76–1.0 mm with a high-risk feature | Consider melanoma SLNB (Hazzard [<a href="?chapter=93#p1468">p. 1468</a>]). Today: recommended for >1 mm or an ulcerated T1 tumor (NCCN; Harrison [p. 603]). AJCC eighth-edition T1b is 0.8–1.0 mm or ulcerated <0.8 mm | — |
 | Stage IIB–III | Adjuvant anti-PD-1 immunotherapy today (Harrison 22e; Hazzard: often considered in stage II) | — |
 | ≤2 cm | Stage I Merkel cell carcinoma primary diameter (AJCC 8th) | — |
 
@@ -362,7 +360,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <details class="study-self-check" data-check-key="93s:recall-5"><summary>How did AJCC 8th edition and MSLT-II change melanoma sentinel lymph node biopsy thresholds and completion lymph node dissection?</summary>
 
-<strong>Recommend SLNB for >1 mm or ulcerated T1 tumors (discuss/consider for thinner non-ulcerated lesions)</strong> (Harrison [p. 603]; Hazzard [<a href="?chapter=93#p1468">p. 1468</a>]). <strong>In MSLT-II, nodal observation replaced routine CLND with similar 3-year melanoma-specific survival (86% vs 86%)</strong> and less lymphedema.
+<strong>The book considers SLNB for >1 mm, or 0.76–1.0 mm with a high-risk feature, and CLND if the node is positive</strong>; today SLNB is also discussed for thinner ulcerated tumors [<a href="?chapter=93#p1468">p. 1468</a>]. <strong>In MSLT-II, nodal observation replaced routine CLND with similar 3-year melanoma-specific survival (86% vs 86%)</strong> and less lymphedema.
 
 </details>
 

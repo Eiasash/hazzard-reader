@@ -54,6 +54,15 @@ The oral cavity is richly endowed with sensory systems that contribute to the en
 
 *TABLE 32-1 ■ ORAL TISSUES AND THEIR FUNCTIONS*
 
+| ORAL TISSUE | FUNCTION |
+|---|---|
+| Teeth | Mastication, bone regeneration |
+| Periodontium | Mastication, bone regeneration, host defense |
+| Salivary glands | Lubrication, buffering acids, antimicrobial activity, mechanical cleansing, mediation of taste, remineralization of teeth, oral mucosal repair |
+| Taste buds | Taste, host defense |
+| Oral mucosa | Host defense, mastication, swallowing, speech |
+| Muscles of mastication and facial expression | Mastication, swallowing, speech, posture |
+
 Biomarkers of systemic (eg, C-reactive protein [CRP], interleukin [IL]-6) and oral inflammation are present in saliva. Other proteins maintain the functional integrity of teeth by keeping saliva supersaturated with respect to calcium and phosphate salts and provide the first role in repairing early dental caries (tooth decay) via a remineralization process.
 
 ## TOOTH LOSS AND DENTAL CARIES
@@ -66,9 +75,37 @@ Tooth loss has two major causes: dental caries (discussed later) and periodontal
 
 *TABLE 32-2 ■ ORAL-PHARYNGEAL PROCESSES IN OLDER ADULTS*
 
+| PROCESS | HEALTHY OLDER ADULTS | MEDICALLY COMPLEX OLDER ADULTS |
+|---|---|---|
+| Taste | Unaffected | Diminished |
+| Smell | Diminished | Diminished |
+| Food enjoyment | Unaffected | Diminished |
+| Salivary output | Unaffected | Diminished |
+| Chewing efficiency | Slightly diminished | Diminished |
+| Swallowing | Slightly diminished | Diminished |
+
 ![Table 32-3](hazzard8e_ch32_table-32-3_p454.webp)
 
 *TABLE 32-3 ■ CLINICAL MANIFESTATIONS OF ORAL INFECTIONS*
+
+| DISEASE | ORAL MANIFESTATIONS |
+|---|---|
+| **Dental and periodontal infections** | |
+| Dental caries | Soft to hard discolored defect on tooth surface |
+| Gingivitis and periodontitis | Erythematous, edematous, and hemorrhagic gingiva, which may be accompanied by gingival recession and tooth mobility |
+| **Viral infections** | |
+| Primary herpes simplex infection | Clear to yellow vesicles that rupture and form shallow, painful ulcers on all mucosal surfaces; gingival tissues inflamed, edematous, and painful |
+| Recurrent herpes simplex infection | Burning or tingling prodrome in lesion sites (lip, hard palate, attached gingiva); whitish-gray vesicles rupture to form painful ulcers, which then develop a crust |
+| Herpes zoster | Unilateral vesicular eruptions in areas following the distribution of ophthalmic, maxillary, or mandibular divisions of trigeminal sensory nerves |
+| Cytomegalovirus | Mononucleosis-like symptoms, petechial hemorrhages, enlarged salivary glands, pharyngotonsillitis |
+| **Fungal infections** | |
+| Pseudomembranous candidiasis | Soft, white or yellow plaques that can be wiped off to expose an underlying erythematous mucosa |
+| Hyperplastic candidiasis | Leukoplakic or keratotic lesions that cannot be removed by scraping |
+| Erythemic or atrophic candidiasis | Painful erythematous oral mucosal lesions; tongue appears “bald”; diffuse inflammation of denture-bearing areas |
+| Angular cheilitis | Erythematous cracked or fissured lesions at the lip commissures |
+| **Salivary gland infections** | |
+| Acute sialoadenitis | Tender salivary gland swelling with purulent discharge on palpation of the gland duct |
+| Chronic sialoadenitis | Recurrent, tender swellings of salivary gland progressing to a firm and atrophic gland |
 
 <a id="p455"></a>**[p. 455]**
 
@@ -130,6 +167,13 @@ The physiologic findings contrast with the morphologic changes seen in aging sal
 
 *TABLE 32-4 ■ CAUSES OF SALIVARY HYPOFUNCTION IN OLDER ADULTS*
 
+| CATEGORY | EXAMPLES |
+|---|---|
+| Medications | Anticholinergics<br>Antidepressants<br>Antihistamines<br>Antihypertensives<br>Anti-Parkinson disease<br>Anxiolytics<br>Diuretics |
+| Oncologic therapy | Cytotoxic chemotherapy<br>Head and neck radiotherapy |
+| Oral conditions | Bacterial and viral infections<br>Salivary gland obstructions<br>Traumatic lesions<br>Neoplasms |
+| Other conditions | Alzheimer disease<br>Cerebrovascular accidents<br>Dehydration<br>Diabetes mellitus<br>Late-stage liver disease<br>Sjögren syndrome<br>Systemic lupus erythematosus<br>Thyroid disorders (hyper and hypo) |
+
 The most common disease affecting salivary glands is Sjögren syndrome, an autoimmune exocrinopathy that occurs predominantly in postmenopausal women. Alzheimer disease, diabetes, dehydration, rheumatoid arthritis, and cerebrovascular accidents may also affect salivary output. Several oral inflammatory and obstructive salivary gland disorders (eg, bacterial infections, sialoliths, trauma, neoplasms) result in salivary dysfunction, as well as benign and malignant salivary tumors.
 
 A clinician is likely to encounter many older patients with oral complaints related to salivary gland hypofunction. Clinical examination includes palpation of all major glands and inspection of the duct orifices while milking the glands to ensure gland patency.
@@ -188,6 +232,26 @@ Oral mucosal alterations in an older person are often a result of multiple oral 
 
 *TABLE 32-5 ■ CONDITIONS ASSOCIATED WITH ORAL MUCOSAL CHANGES*
 
+| CLASSIFICATION | DISEASE/DISORDER | EXAMPLES |
+|---|---|---|
+| Oral conditions | Infections | Candidiasis, herpes simplex, herpes zoster |
+| Oral conditions | Ulcerative conditions | Recurrent aphthous stomatitis |
+| Oral conditions | Cancer | Oral squamous cell carcinoma |
+| Oral conditions | Periodontal diseases | Gingivitis, periodontitis |
+| Oral conditions | Prosthodontic problems | Poorly fitting dentures, denture stomatitis |
+| Oral conditions | Salivary gland hypofunction | Desiccated oral tissues |
+| Oral conditions | Food allergies | Lichenoid changes |
+| Oral conditions | Trauma | Traumatic fibroma, mucocele |
+| Systemic diseases | Dermatologic disorders | Systemic lupus erythematosus, lichen planus, pemphigus vulgaris, cicatricial pemphigoid, erythema multiforme |
+| Systemic diseases | Endocrine disorders | Diabetes mellitus |
+| Systemic diseases | Neurologic disorders | Alzheimer, Parkinson, CVA |
+| Systemic diseases | Immunocompromising disorders | HIV, AIDS, rheumatoid arthritis |
+| Medical therapies | Medications | Diuretics, calcium channel blockers, antibiotics, antiseizures, immunomodulating drugs, bisphosphonates |
+| Medical therapies | Radiotherapy | Head and neck radiotherapy |
+| Medical therapies | Cytotoxic chemotherapy | Methotrexate, 5-FU, cyclosporine |
+
+5-FU, 5-fluorouracil; AIDS, acquired immunodeficiency syndrome; CVA, cerebrovascular accident; HIV, human immunodeficiency virus.
+
 Many oral mucosal disorders can affect older people, ranging from benign (eg, recurrent aphthous ulcers and traumatic lesions) to malignant (eg, squamous cell carcinomas) (Figure 32-6A and B). The diagnosis of mucosal diseases requires a detailed history and a thorough head and neck and oral examination, including all mucosal tissues. For vesiculobullous and erosive diseases, a simple three-item classification is helpful: (1) acute multiple lesions (eg, erythema multiforme, herpes simplex, herpes zoster, allergic reaction), (2) recurring oral ulcers (eg, recurrent aphthous stomatitis, traumatic ulcer), and (3) chronic multiple lesions (eg, pemphigus vulgaris, mucous membrane pemphigoid, lupus erythematosus, lichen planus, dysplasia, squamous cell carcinoma). If a lesion does not resolve after 2 to 3 weeks, a tissue biopsy is required. For lesions that are suspected to be oral manifestations of autoimmune connective tissue disorders (eg, pemphigus, pemphigoid, lichen planus), biopsies should also include specimens for direct immunofluorescence.
 
 ![Figure 32-6](hazzard8e_ch32_figure-32-6_p460.webp)
@@ -199,6 +263,27 @@ Many oral mucosal disorders can affect older people, ranging from benign (eg, re
 ![Table 32-6](hazzard8e_ch32_table-32-6_p461.webp)
 
 *TABLE 32-6 ■ TREATMENT OF COMMON VESICULOBULLOUS AND EROSIVE DISEASES IN OLDER ADULTS*
+
+| MEDICATION | REGIMEN |
+|---|---|
+| **Topical treatments**<sup>a–d</sup> | |
+| Fluocinonide gel 0.05% | Apply to affected regions TID and QHS |
+| Triamcinolone acetonide in gel base 0.1% | Apply to affected regions TID and QHS |
+| Clobetasol propionate gel 0.05% | Apply to affected regions TID and QHS |
+| **Oral rinses**<sup>b,c,e</sup> | |
+| Dexamethasone elixir 0.5 mg/5 mL | Rinse and spit 10 mL QID for 5 min |
+| Diphenhydramine elixir 12.5 mg/5 mL | Rinse and spit 10 mL QID for 5 min |
+| **Systemic medications**<sup>b,f,g</sup> | |
+| Prednisone 5 mg | 12 tabs QOD × 2 d, decreasing by 2 tabs every other day |
+| Azathioprine 50 mg | 1 tab BID |
+
+<sup>a</sup>If extensive gingival lesions are present, use with a custom-fabricated tray.
+<sup>b</sup>Oral candidiasis may result, and concomitant antifungal therapy may be necessary.
+<sup>c</sup>Taper as indicated by clinical response.
+<sup>d</sup>Can be combined in a 1:1 mixture with orabase.
+<sup>e</sup>Can be combined in a 1:1 mixture with sucralfate, Kaopectate, or Maalox.
+<sup>f</sup>Dose and duration depend on severity of disease and concomitant systemic diseases.
+<sup>g</sup>Azathioprine in combination with prednisone permits use of lower doses of prednisone.
 
 > Note on Table 32-6: The printed prednisone 5-mg regimen ('12 tabs QOD × 2 d, decreasing by 2 tabs every other day') is ambiguous with alternate-day dosing ('× 2 d'); do not infer consecutive-day dosing, and individualize systemic corticosteroid dose and duration to disease severity and comorbidities.
 
@@ -293,6 +378,19 @@ First, it is important to identify any limitations the patient may have. Oral he
 ![Table 32-7](hazzard8e_ch32_table-32-7_p465.webp)
 
 *TABLE 32-7 ■ TOP 10 ORAL HEALTH OUTCOMES IN LONG-TERM CARE*
+
+| |
+|---|
+| Patient will be free from oral pain. |
+| Patient will not be at risk for aspiration of teeth, crowns, dentures, and dental material. |
+| Emergency dental treatment will be available when needed. |
+| Prevent mouth infections. |
+| Daily mouth care is as much a part of daily care as shaving or brushing hair. |
+| Prevent discomfort from loose teeth or sore gums. |
+| Teeth will be brushed thoroughly once a day. |
+| Staff will be able to provide oral hygiene care as needed. |
+| Provide dental care to prevent problems eating. |
+| Recognize oral problems early. |
 
 <a id="p466"></a>**[p. 466]**
 

@@ -218,6 +218,18 @@ More recent reviews have identified collaborative primary-care-based depression 
 
 *TABLE 66-1 ■ PROSPECT<sup>a</sup> RECOMMENDED GUIDELINES AND MANAGEMENT TECHNIQUES FOR WORKING WITH PATIENTS WITH SUICIDE*
 
+| |
+|---|
+| **Guidelines while working with patients with suicidal ideation** |
+| • Be attentive<br>• Stay calm and nonthreatening<br>• Provide the patient with space and time to vent<br>• Be collaborative, use a team approach<br>• Be willing to say the word “suicide” |
+| **Management techniques for patients with high risk** |
+| • Directly assess the frequency and content of suicidal ideation and risk factors<br>• Explore the initial problem<br>• Have the patient describe reasons for and against suicide<br>• Assess the patient’s access to means<br>  ◦ Provide the patient with education regarding depression including its etiology, prognosis, and treatment<br>  ◦ Decide how to manage an increase in suicidal ideation through either a formal contract or some other formality<br>  ◦ Provide education regarding alcohol and illicit substances and encourage their discontinuation<br>• Meet with the patient weekly at minimum if suicidal ideation is present<br>• Write prescriptions for no more than 1 week until suicidal risk has decreased<br>  ◦ Provide family education regarding suicide, including how to appropriately respond to the patient and assuring the living environment is safe (ie, remove firearms)<br>• Provide supportive and collaborative interaction with the patient |
+| At each treatment assess hopelessness, suicidal ideation, and substance abuse |
+
+<sup>a</sup>PROSPECT, Prevention of Suicide in Primary Care Elderly: Collaborative Trial.
+
+*Data from Brown GK, Bruce ML, Pearson JL. High-risk management guidelines for elderly suicidal patients in primary care settings. Int J Geriatr Psychiatry. 2001;16(6):593–601.*
+
 <sup>a</sup> PROSPECT, Prevention of Suicide in Primary Care Elderly: Collaborative Trial. Data from Brown GK, Bruce ML, Pearson JL. High-risk management guidelines for elderly suicidal patients in primary care settings. Int J Geriatr Psychiatry. 2001;16(6):593–601.
 
 > Current practice (not the book): No-suicide contracts ('a formal contract' in Table 66-1) lack evidence of preventing suicide and do not establish acute safety; modern practice uses the collaborative Safety Planning Intervention (SPI), associated with 45% fewer suicidal behaviors (OR 0.56) and doubled outpatient mental health engagement — Stanley & Brown, JAMA Psychiatry, 2018.

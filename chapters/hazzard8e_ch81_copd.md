@@ -60,6 +60,14 @@ Healthy aging is associated with structural and functional changes in the lungs 
 
 **Table 81-1 — Respiratory impairments of the aging lung and COPD**
 
+| DOMAIN | AGING LUNG<sup>a</sup> | COPD<sup>b</sup> |
+|---|---|---|
+| Respiratory mechanics | • ↑ chest wall rigidity, kyphosis, ↓ elastic recoil of the lung, ↓ small airway diameter, “senile” emphysema<br>*Contributing to:*<br>• Airflow limitation (↓FEV<sub>1</sub>/FVC and FEV<sub>1</sub>)<br>• ↓ mucociliary clearance efficiency<br>• ↑ prevalence of chronic bronchitis<br>• Air trapping (↑ RV)<br>• Hyperinflation (↑ FRC, unchanged or decreased TLC)<br>• ↑ closing volume (approaching FRC)<br>• ↑ dead space ventilation<sup>c</sup><br>• ↓ maximum breathing capacity<sup>d</sup> | • Progressive small airways disease, emphysematous destruction of the alveolar-capillary interface<br>*Contributing to:*<br>• Airflow obstruction (↓↓ FEV<sub>1</sub>/FVC and FEV<sub>1</sub>)<br>• ↓↓ mucociliary clearance<br>• ↑↑ prevalence of chronic bronchitis<br>• Air trapping (↑↑ RV)<br>• Resting +/or dynamic hyperinflation (↑↑ FRC, ↑↑ TLC); low inspiratory capacity (IC)<br>• ↑↑ closing volume (exceeding FRC)<br>• ↑↑ dead space ventilation<sup>c</sup><br>• ↓↓ maximum breathing capacity<sup>d</sup> |
+| Respiratory muscles | • Impaired respiratory mechanics/sarcopenia, leading to ↓ inspiratory and expiratory muscle strength | • Impaired respiratory mechanics/sarcopenia, leading to ↓↓ inspiratory and expiratory muscle strength |
+| Ventilatory control | • ↓ cerebrovascular response to CO<sub>2</sub> (tightly linked to the CO<sub>2</sub> ventilatory response)<br>*Other putative mechanisms:*<br>• ↓ peripheral chemoreflex CO<sub>2</sub> sensitivity<br>• ↓ feedback from peripheral mechanoreceptors<br>• ↓ number of medullary ventral respiratory neurons | • Impaired respiratory mechanics leads to ↓↓ ventilatory responsiveness to elevations in CO<sub>2</sub><br>*Other putative mechanisms:*<br>• ↓↓ central chemosensitivity (chronic hypercapnia)<br>• ↓↓ intrinsic ventilatory drive |
+| Gas exchange | • ↑ closing volume<br>• ↓ alveolar surface area and density of lung capillaries<br>• ↑ pulmonary vascular resistance<br>• ↓ cardiac output response to exercise<br>*Contributing to:*<br>• ↑ ventilation-perfusion mismatch, including ↓ V̇<sub>a</sub>/Q̇ ratio and ↑ dead space ventilation<br>• ↑ PA pressure, ↓D<sub>LCO</sub>, ↓PaO<sub>2</sub>, normal PaCO<sub>2</sub> | • ↑↑ closing volume<br>• ↓↓ alveolar surface area and density of lung capillaries<br>• ↑↑ pulmonary vascular resistance<br>• ↓↓ cardiac output response to exercise<br>*Contributing to:*<br>• ↑↑ ventilation-perfusion mismatch, including ↓↓ V̇<sub>a</sub>/Q̇ ratio and ↑↑ dead space ventilation<sup>c</sup><br>• ↑↑ PA pressure, ↓↓ D<sub>LCO</sub>, ↓↓ PaO<sub>2</sub>, normal to ↑ PaCO<sub>2</sub> |
+| Exercise | • Reduced exercise capacity due to:<br>• ↓ V<sub>Emax</sub>, including flow and volume limited, dynamic hyperinflation with ↑ PEEPi<br>• ↓ PaO<sub>2</sub>,<sup>e</sup> ↑ dead space ventilation,<sup>c</sup> normal PaCO<sub>2</sub><sup>f</sup> | • Reduced exercise capacity due to:<br>• ↓↓ V<sub>Emax</sub>, including flow and volume limited, and dynamic hyperinflation with ↑↑ PEEPi<br>• ↓↓ PaO<sub>2</sub>, ↑↑ dead space ventilation,<sup>c</sup> normal to ↑ PaCO<sub>2</sub><sup>g</sup> |
+
 DLCO, diffusing capacity of the lung for carbon monoxide; FEV1, forced expiratory volume in 1 second; FRC, functional residual capacity; FVC, forced vital capacity; PA, pulmonary arterial; PEEPi, intrinsic positive end-expiratory pressure; RV, residual volume; TLC, total lung capacity; V̇a/Q̇, ventilation to perfusion ratio; V̇Emax, minute ventilation at maximal exercise.
 
 <sup>a</sup>The noted impairments occur in an otherwise healthy older person.
@@ -92,6 +100,19 @@ The pathogenesis of COPD is incompletely understood, especially in the context o
 Most of these studies addressed the early, initiating phases of COPD development. However, COPD develops over decades despite smoking cessation, thought to be due to “progression” and “consolidation” phases of disease in genetically susceptible hosts. **Table 81-2** summarizes current understanding of COPD pathogenesis, in which, in addition to the three key mechanisms noted above, accelerated aging, aberrant immune responses, dysregulated tissue repair, and chronic viral infection have emerging
 
 ![Table 81-2](hazzard8e_ch81_table81-2_p1239.webp)
+
+**Table 81-2 - Summary of COPD pathogenesis**
+
+| PROCESS | GENES AND PROTEINS |
+|---|---|
+| Protease/antiproteases | • Neutrophil elastase<br>• MMPs (1, 2, 9, 12)<br>• Cathepsins (L, S, E)<br>• Serpine2<br>• TIMPs |
+| Oxidants/antioxidants | • General oxidants: OH<sup>–</sup>, H<sub>2</sub>O<sub>2</sub><br>• Intrinsic oxidant production: NADPH oxidase, xanthine oxidase, myeloperoxidase, mitochondrial oxidants<br>• Antioxidants: NRF-2, HMOX-1, catalase, SOD2, SOD3, glutathione S-transferase |
+| Immune responses | • Transcription factor NF-κB<br>• Cytokines: TNF-α, IL-6, IL-8, IL-1α, IL-1β, IL-13, IL-17<br>• Chemokines: IL-8, MCP-2, MIP-1α, MIP-3α, CCL-18<br>• Toll-like receptors<br>• Leukotrienes: LTE4, LTB4<br>• Autoreactive T cells<br>• Antitissue antibodies |
+| Growth and repair factors | • MIF<br>• VEGF<br>• HGF<br>• MTOR |
+| DNA damage, cellular senescence, and telomere shortening | • γ-H2AX<br>• p16, p21, p53<br>• XRCC5<br>• FOXO3<br>• RORα<br>• microRNA |
+| Epigenetics | • HDAC2<br>• DNA methylation<br>• Sirtuins |
+| Cell death, metabolism, and organelle homeostasis | • Ceramides<br>• Leptins/adiponectin<br>• Autophagy<br>• Mitochondrial fission-fusion |
+| Genetic susceptibility | • α<sub>1</sub>-antitrypsin<br>• Multiple candidate susceptibility genes |
 
 CCL, chemokine (C-C motif) ligand; FOXO3, forkhead box O3; γ-H2AX, phosphorylated Histone 2A family member X; HDAC, histone deacetylase; HGF, hepatocyte growth factor; HMOX, heme-oxygenase; IL, interleukin; MCP, monocyte chemoattractant protein; MIF, macrophage migration inhibitory factor; MIP, macrophage inflammatory protein; MMP, matrix metalloproteases; MTOR, mammalian target of rapamycin; NRF-2, nuclear factor erythroid 2–related factor 2; RORα, retinoid orphan receptor alpha; Serpine, serpin peptidase inhibitor; SOD, superoxide dismutase; TIMP, tissue inhibitors of MMPs; TNF, tumor necrosis factor; VEGF, vascular endothelial growth factor.
 
@@ -141,6 +162,17 @@ Accordingly, the impairments imposed by advancing age and COPD (see **Tables 81-
 ![Table 81-3](hazzard8e_ch81_table81-3_p1242.webp)
 
 **Table 81-3 — Cardiovascular and musculoskeletal impairments of the aging person and COPD**
+
+| DOMAIN | AGING PERSON<sup>a</sup> | COPD<sup>b</sup> | COMMENT |
+|---|---|---|---|
+| **Cardiovascular** | • ↓ heart rate<br>• ↓ cardiac contractility<br>• ↑ cardiac dilatation<br>• ↑ arterial stiffness<br>*Contributing to:*<br>• ↓ cardiac output<sup>c</sup><br>• ↑ peripheral vascular resistance<sup>d</sup> | • Cor pulmonale<br>• Ventricular interdependence<br>• Intrathoracic pressure swings<br>• Comorbid cardiovascular disease<br>*Contributing to:*<br>• ↓↓ cardiac output<sup>c</sup><br>• ↑↑ peripheral vascular resistance<sup>d</sup> | • Adverse effects on gas exchange at the lung and in (systemic) oxygen delivery<br>• Leads to an earlier exercise-induced lactic acidosis (at a lower workload), increasing CO<sub>2</sub> flux (bicarbonate buffering of lactate) to the lung, ventilatory demand, and, ultimately, exercise intolerance and dyspnea |
+| **Musculoskeletal** | • ↑ osteopenia<br>• ↑ sarcopenia<sup>e</sup><br>*Contributing to:*<br>• ↓ musculoskeletal capacity<br>• ↓↓ peripheral oxygen extraction | • Osteoporosis<br>• ↑↑ sarcopenia<sup>e</sup><br>*Contributing to:*<br>• ↓↓ musculoskeletal capacity<br>• ↓↓ peripheral oxygen extraction | • Adverse effects on mobility<br>• Leads to earlier exercise-induced lactic acidosis (at a lower workload), increasing CO<sub>2</sub> flux (bicarbonate buffering of lactate) to the lung, ventilatory demand, and, ultimately, exercise intolerance and dyspnea |
+
+<sup>a</sup>The noted impairments occur in an otherwise healthy older person.
+<sup>b</sup>The noted impairments occur most often in patients who have moderate-to-severe airflow obstruction.
+<sup>c</sup>The predominant mechanism is an age-related reduction in sympathetic modulation, inclusive of adaptive cardiac structural and functional alterations in response to increased vascular stiffness.
+<sup>d</sup>Includes less efficient redistribution of blood flow to the exercising muscle.
+<sup>e</sup>Loss of skeletal muscle mass and function, accompanied by reduced physical performance.
 
 ## Diagnosis
 
@@ -200,6 +232,32 @@ FEV1/FVC. The ATS/ERS approach currently defines the LLN as the fifth percentile
 
 **Table 81-5 — Spirometric criteria for establishing and staging chronic airflow obstruction**
 
+| METHOD | CHRONIC AIRFLOW OBSTRUCTION<sup>a,b</sup> | | | COMMENT |
+|---|---|---|---|---|
+| | **Mild** | **Moderate** | **Severe** | |
+| **AMERICAN THORACIC AND EUROPEAN RESPIRATORY SOCIETIES (ATS/ERS)** | | | | |
+| FEV<sub>1</sub>/FVC | < LLN<sup>c</sup> | | | • Accounts for age-related airflow limitation, but not age-related variability in spirometric performance<br>• LLN and %Pred calculations are often based on NHANES III reference equations, which are limited to age < 80<br>• Yields a COPD prevalence rate of 19.2% |
+| FEV<sub>1</sub> | ≥ 70 %Pred | 50–69 %Pred | < 50 %Pred | • Accounts for age-related airflow limitation, but not age-related variability in spirometric performance<br>• LLN and %Pred calculations are often based on NHANES III reference equations, which are limited to age < 80<br>• Yields a COPD prevalence rate of 19.2% |
+| **GLOBAL LUNG INITIATIVE (GLI)** | | | | |
+| FEV<sub>1</sub>/FVC | Z-score < –1.64<sup>d</sup> | | | • Accounts for age-related airflow limitation and age-related variability in spirometric performance<br>• GLI reference equations include ages up to 95 and multiple ethnicities (worldwide)<br>• Strong clinical precedence: Z-scores used in bone mineral density testing and pediatric growth charts<br>• Novel, not yet widely applied<br>• Yields a COPD prevalence rate of 15.4% |
+| FEV<sub>1</sub> | Z-score<sup>e</sup> | | | • Accounts for age-related airflow limitation and age-related variability in spirometric performance<br>• GLI reference equations include ages up to 95 and multiple ethnicities (worldwide)<br>• Strong clinical precedence: Z-scores used in bone mineral density testing and pediatric growth charts<br>• Novel, not yet widely applied<br>• Yields a COPD prevalence rate of 15.4% |
+| FEV<sub>1</sub> | ≥ –1.64 | < –1.64 but ≥ –2.55 | < –2.55 | • Accounts for age-related airflow limitation and age-related variability in spirometric performance<br>• GLI reference equations include ages up to 95 and multiple ethnicities (worldwide)<br>• Strong clinical precedence: Z-scores used in bone mineral density testing and pediatric growth charts<br>• Novel, not yet widely applied<br>• Yields a COPD prevalence rate of 15.4% |
+| **GLOBAL INITIATIVE FOR OBSTRUCTIVE LUNG DISEASE (GOLD)** | | | | |
+| FEV<sub>1</sub>/FVC | < 0.70 | | | • Widely used in research and clinical practice<br>• Does not account for age-related airflow limitation or age-related variability in spirometric performance<br>• FEV<sub>1</sub>/FVC fixed ratio of 0.70 will often misidentify COPD in aging populations<br>• %Pred calculations are often based on NHANES III reference equations, limited to age < 80<br>• Yields a COPD prevalence rate of 37.7% |
+| FEV<sub>1</sub> | ≥ 80 %Pred | 50–79 %Pred | < 50 %Pred | • Widely used in research and clinical practice<br>• Does not account for age-related airflow limitation or age-related variability in spirometric performance<br>• FEV<sub>1</sub>/FVC fixed ratio of 0.70 will often misidentify COPD in aging populations<br>• %Pred calculations are often based on NHANES III reference equations, limited to age < 80<br>• Yields a COPD prevalence rate of 37.7% |
+
+FEV<sub>1</sub>/FVC, ratio of forced expiratory volume in 1 second (FEV<sub>1</sub>) to forced vital capacity (FVC); LLN, lower limit of normal; NHANES III, Third National Health and Nutrition Examination Survey; %Pred, percent predicted (measured/predicted × 100).
+
+<sup>a</sup>Airflow obstruction is first established by FEV<sub>1</sub>/FVC, with severity thereafter staged by FEV<sub>1</sub>.
+
+<sup>b</sup>The use of prebronchodilator spirometric measures provides a more reasonable approach when establishing and staging airflow obstruction in older persons, with reversibility best evaluated by serial spirometry over time.
+
+<sup>c</sup>Defined by the fifth percentile distribution of reference values.
+
+<sup>d</sup>Calculated as: [(measured FEV<sub>1</sub>/FVC ÷ median FEV<sub>1</sub>/FVC)<sup>Lambda</sup> – 1] ÷ (lambda × sigma), wherein (1) median represents how the spirometric variable changes with a predictor variable (age and height); (2) sigma is the coefficient of variation, which models the spread of spirometric reference values; and (3) lambda, which models the departure from normality (skewness). GLI equations provide values for the median, lambda, and skewness, and are specific to sex and ethnicity. An FEV<sub>1</sub>/FVC Z-score of –1.64 defines the LLN as the fifth percentile distribution of Z-scores.
+
+<sup>e</sup>Calculated as: [(measured FEV<sub>1</sub> ÷ median FEV<sub>1</sub>)<sup>Lambda</sup> – 1] ÷ (lambda × sigma). An FEV<sub>1</sub> Z-score of –1.64 defines the LLN (fifth percentile), whereas –2.55 corresponds to the 0.5th percentile distribution of Z-scores.
+
 FEV1/FVC, ratio of forced expiratory volume in 1 second (FEV1) to forced vital capacity (FVC); LLN, lower limit of normal; NHANES III, Third National Health and Nutrition Examination Survey; %Pred, percent predicted (measured/predicted × 100). <sup>a</sup>Airflow obstruction is first established by FEV1/FVC, with severity thereafter staged by FEV1. <sup>b</sup>The use of prebronchodilator spirometric measures provides a more reasonable approach when establishing and staging airflow obstruction in older persons, with reversibility best evaluated by serial spirometry over time. <sup>c</sup>Defined by the fifth percentile distribution of reference values. <sup>d</sup>Calculated as: [(measured FEV1/FVC ÷ median FEV1/FVC)<sup>Lambda</sup> – 1] ÷ (lambda × sigma), wherein (1) median represents how the spirometric variable changes with a predictor variable (age and height); (2) sigma is the coefficient of variation, which models the spread of spirometric reference values; and (3) lambda, which models the departure from normality (skewness). GLI equations provide values for the median, lambda, and skewness, and are specific to sex and ethnicity. An FEV1/FVC Z-score of –1.64 defines the LLN as the fifth percentile distribution of Z-scores. <sup>e</sup>Calculated as: [(measured FEV1 ÷ median FEV1)<sup>Lambda</sup> – 1] ÷ (lambda × sigma). An FEV1 Z-score of –1.64 defines the LLN (fifth percentile), whereas –2.55 corresponds to the 0.5th percentile distribution of Z-scores. *[sic — the GOLD row merges GOLD grades 3 (30%–49%) and 4 (below 30%) into "< 50 %Pred"; the book's own p1262 uses very severe obstruction, FEV1 < 30% predicted.]*
 
 <p data-content-block="how-to-read"><strong>How to read the spirometric criteria for chronic airflow obstruction</strong></p>
@@ -227,6 +285,23 @@ Given the limitations of spirometry alone in establishing the diagnosis of COPD,
 
 **Table 81-6 — Respiratory impairments that are commonly evaluated to establish a diagnosis of COPD**
 
+| PHYSIOLOGIC IMPAIRMENT | CRITERIA | OUTCOMES |
+|---|---|---|
+| Chronic airflow obstruction | • See Table 81-5 for spirometric criteria<br>• Not fully reversible, as defined by serial spirometry over time<br>• Necessary and sufficient criterion to establish a diagnosis of COPD | • ↑↑ respiratory symptoms<br>• ↓↓ functional status<br>• ↑↑ risk of respiratory failure |
+| Hyperinflation | • Static lung volumes (helium dilution or whole-body plethysmography): ↑↑ TLC and ↑↑ FRC | • ↑↑ respiratory symptoms<br>• ↓↓ functional status<br>• ↑↑ risk of respiratory failure |
+| Air trapping | • Static lung volumes (helium dilution or whole-body plethysmography): ↑↑ RV and ↑↑ RV/TLC | • ↑↑ respiratory symptoms<br>• ↓↓ functional status<br>• ↑↑ risk of respiratory failure |
+| Pulmonary hypertension | • Echocardiography estimates of ↑↑ pulmonary arterial systolic pressure<br>• Presence suggested by exercise-induced oxygen desaturation | • ↑↑ respiratory symptoms<br>• ↓↓ functional status<br>• ↑↑ risk of respiratory failure |
+| Gas exchange | • Reduced DLCO, adjusted for hemoglobin<br>• Hypoxemia at rest, asleep, or with exercise: pulse oximetry<br>• Hypercapnia while awake, asleep, or with exercise: arterial blood gases | • ↑↑ respiratory symptoms<br>• ↓↓ functional status<br>• ↑↑ risk of respiratory failure |
+| Exercise intolerance | • Reduced 6-minute walk distance<br>• Maximal cardiopulmonary stress test with gas exchange:<br>◦ Pulmonary mechanical limitation: V<sub>Emax</sub> ≥ 85% of MBC,<sup>a</sup> expiratory flow limitation (over more than 80% of the tidal volume by peak exercise), inspiratory flow limitation (approach those available over higher lung volumes), volume limitation (↑↑ end-inspiratory lung volume relative to TLC), dynamic hyperinflation (↑↑ end-expiratory lung volume, ↑↑ PEEPi)<br>◦ Pulmonary vascular limitation: ↓↓PaO<sub>2</sub>, ↑↑ dead space,<sup>b</sup> normal or ↑PaCO<sub>2</sub><sup>c</sup> | • ↑↑ respiratory symptoms<br>• ↓↓ functional status<br>• ↑↑ risk of respiratory failure |
+
+D<sub>LCO</sub>, diffusing capacity of the lung for carbon monoxide; FEV<sub>1</sub>, forced expiratory volume in 1 second; FRC, functional residual capacity; MBC, maximum breathing capacity; PEEPi, intrinsic positive end-expiratory pressure; RV, residual volume; TLC, total lung capacity; V.<sub>Emax</sub>, minute ventilation at peak exercise.
+
+<sup>a</sup>Maximal attainable minute ventilation in liters/min, estimated as follows: FEV<sub>1</sub> × 40 for males or FEV<sub>1</sub> × 35 for females. It may also be directly measured by a 12-second maximum voluntary ventilation maneuver.
+
+<sup>b</sup>Dead space refers to wasted ventilation (V.<sub>d</sub>), including regions that are ventilated but poorly perfused. This increases ventilatory demand (and dyspnea), as an increase in total ventilation (V.<sub>T</sub>) is required to maintain alveolar ventilation (V.<sub>a</sub>), where V.<sub>a</sub> = V.<sub>T</sub> – V.<sub>d</sub>.
+
+<sup>c</sup>A combined COPD-level increase in dead space and decrease in maximum breathing capacity, when severe, can lead to alveolar hypoventilation (↓V.<sub>T</sub> – ↑V.<sub>d</sub> = ↓V.<sub>a</sub>), resulting in higher PaCO<sub>2</sub> levels (normally decrease in response to exercise).
+
 relevant exposures, spirometry, and radiologic (CT scan) features all play a key role (see Further Reading). Use of such an approach leads to establishment of the diagnosis in a much larger population of people as compared with use of lung function testing alone. It would also have major implications for identification/selection/inclusion of participants for clinical trials of therapeutic interventions in COPD. Further research is needed to determine the impact of current therapies for COPD among those with chronic bronchitis and/or radiologic features of COPD without airflow obstruction, and those with PRISm. Currently, the diagnostic evaluation should assess additional respiratory impairments, as these further confirm COPD and are associated with adverse outcomes ( **Table 81-6** ).
 
 Lastly, several subgroups (“phenotypes”) of COPD with distinct features are recognized ( **Table 81-7** ). While the pathobiologic processes underlying these different groups is incompletely understood, combining the physiologic respiratory impairments with clinical and radiologic features further establishes clinical phenotypes and informs more personalized COPD-related treatment options and prognosis ( **Table 81-7** ). Additional assessments that should be made routinely include measurement of peripheral blood eosinophil count and serum α1-AT level (and phenotype), because these features both characterize patients and inform specific aspects of disease management.
@@ -240,6 +315,29 @@ Because of shared risk factors (eg, tobacco smoke) and sequelae of progressive c
 ![Table 81-7](hazzard8e_ch81_table81-7_p1246.webp)
 
 **Table 81-7 — COPD clinical subgroups (phenotypes)**
+
+| CLINICAL PHENOTYPE<sup>a</sup> | CRITERIA | TREATMENT<sup>b</sup> |
+|---|---|---|
+| **AIRWAY PREDOMINANT** | | |
+| Airflow obstruction | • Airflow obstruction, without chronic bronchitis, bronchiectasis, or emphysema<br>• ↑ small airway wall thickness on volumetric chest computed tomography<br>• Variable reversibility, but lacks some features of COPD-asthma overlap (eg, sputum eosinophilia, high IgE) | Bronchodilator, anti-inflammatory<sup>c</sup> |
+| Chronic bronchitis | • Airflow obstruction, with chronic cough and sputum production for at least 3 mo/y for 2 consecutive years, and with persistent airway inflammation and colonization/infection<br>• ↑ small airway wall thickness on volumetric chest computed tomography | Bronchodilator, anti-inflammatory,<sup>c,d</sup> ± mucolytics<sup>e</sup> |
+| Bronchiectasis | • Airflow obstruction (usually severe), with isolation of bacteria from sputum (especially *Pseudomonas*), increased sputum inflammatory markers, and at least one COPD exacerbation in the prior year<br>• ↑ small airway wall thickness and bronchiectasis on volumetric chest computed tomography | Bronchodilator, airway-clearance techniques |
+| COPD-asthma overlap | • Airflow obstruction, with enhanced response to inhaled corticosteroids (but not fully reversible), eosinophilia in respiratory secretions, high IgE<br>• History of smoking (≥ 10 pack-years), asthma, and/or atopy<br>• ↑ small airway wall thickness on volumetric chest computed tomography | Bronchodilator, anti-inflammatory,<sup>c</sup> consider biologics |
+| **EMPHYSEMA PREDOMINANT** | | |
+| Emphysema | • Airflow obstruction, with alveolar-capillary destruction and airspace enlargement<br>• Moderate-to-severe hyperinflation and air trapping, reduced DLCO (adjusted for hemoglobin), ± pulmonary hypertension, emphysema on volumetric chest computed tomography<br>• Severe dyspnea and exercise intolerance, low BMI | Bronchodilator, anti-inflammatory,<sup>c</sup> lung volume reduction or transplantation surgery,<sup>f</sup> α<sub>1</sub>-antiprotease<sup>g</sup> |
+| Combined pulmonary fibrosis-emphysema syndrome (CPEFS) | • Includes both upper-lobe emphysema and lower-lobe fibrosis. Usually occurs in male smokers and associated with pulmonary hypertension, acute lung injury, and lung cancer. | Bronchodilator, anti-inflammatory,<sup>c</sup> other<sup>h</sup> |
+| **OTHER** | | |
+| COPD with eosinophilia | • Airflow obstruction<br>• Variable computed tomography features<br>• Blood eosinophil levels > 200–300 cells/μL<br>• Absent history of atopy or asthma | Bronchodilator, anti-inflammatory (ICS), consider biologics |
+| Frequent exacerbator | • Defined by two or more symptom-defined exacerbations per year<br>• ↓ health-related quality of life and accelerated decline in lung function | Bronchodilator, anti-inflammatory<sup>c,d</sup> |
+| COPD-OSA overlap | • Worse nocturnal hypoxemia/hypercapnia than COPD and OSA alone<br>• Severity of airflow obstruction and hyperinflation correlates with OSA severity | Positive airway pressure: may improve survival, pulmonary hypertension, hypoxemia, and risk of hospitalization |
+
+<sup>a</sup>Although defined by the predominant clinical phenotype, patients may have multiple features (eg, combined chronic bronchitis, emphysema, and frequent exacerbator).
+<sup>b</sup>Apply to stable COPD (see Management section for indications and comprehensive treatment considerations).
+<sup>c</sup>Most often an inhaled corticosteroid and indicated in severe airflow obstruction, chronic bronchitis, and/or frequent exacerbator.
+<sup>d</sup>In select cases, may also include roflumilast or a macrolide antibiotic.
+<sup>e</sup>Includes thiols (eg, N-acetylcysteine), but indication limited to tenacious sputum production that is refractory to standard therapy.
+<sup>f</sup>In selected patients (see Management section).
+<sup>g</sup>Consider α<sub>1</sub>-antitrypsin (AAT) deficiency as the underlying mechanism of emphysema, if the affected individual is aged ≤ 45, if a nonsmoker or minimal smoker, if the predominant distribution is basilar on chest imaging, if coexisting panniculitis or unexplained chronic liver disease, and/or if a family history of emphysema or liver disease. Treatment includes intravenous supplementation with pooled human α<sub>1</sub>-antiprotease for those with a high-risk phenotype (PI*ZZ), a plasma AAT level < 11 micromol/L, persistent airflow obstruction, likely to comply with the treatment protocol, and aged ≥ 18.
 
 DLCO, diffusing capacity of the lung for carbon monoxide; OSA, obstructive sleep apnea.
 
@@ -313,6 +411,59 @@ The anticholinergic ipratropium is a short-acting inhaled bronchodilator, with l
 <span id="exam-p1252-mcq-d70f2a703a025f91d3f9a0c2" data-exam-ids="mcq-d70f2a703a025f91d3f9a0c2" data-exam-read-page="1252" data-reader-metadata="exam"></span>
 
 ![Table 81-10](hazzard8e_ch81_table81-10_p1252.webp)
+
+**Table 81-10 - COPD pharmacology<sup>a</sup>**
+
+| MEDICATION (GENERIC/BRAND) | DOSAGE FORM/FREQUENCY | THERAPEUTIC BENEFITS | SIDE EFFECTS<sup>b</sup> | PATIENT TECHNIQUE INFLUENCES DRUG DELIVERY<sup>c</sup> | COMPLEXITY |
+|---|---|---|---|---|---|
+| **SHORT-ACTING β<sub>2</sub>-AGONIST (SABA) BRONCHODILATOR—*RESCUE THERAPY*** | | | | | |
+| Albuterol<br>(ProAir HFA and Ventolin HFA) | pMDI<br>1–2 puffs Q4–6 h prn | Improve respiratory symptoms, exercise capacity, airflow obstruction | Class effect: tremor, headache, insomnia, palpitations, reflex tachycardia, arrhythmia, mortality, ± hypokalemia, ± hyperglycemia | ++++ (inhaler alone)<br>+++ (if spacer used) | Prime before first use and if not used in > 2 wk |
+| Albuterol<br>(Accuneb) | Nebulizer<br>1 vial 3–4× daily prn | Improve respiratory symptoms, exercise capacity, airflow obstruction | Class effect: tremor, headache, insomnia, palpitations, reflex tachycardia, arrhythmia, mortality, ± hypokalemia, ± hyperglycemia | + (if mask is used)<br>++ (if mouthpiece used) | Vials need to be opened and placed inside nebulizer |
+| Levalbuterol Tartrate<br>(Xopenex HFA) | pMDI<br>2 puffs Q4–6 h prn | Improve respiratory symptoms, exercise capacity, airflow obstruction | Class effect: tremor, headache, insomnia, palpitations, reflex tachycardia, arrhythmia, mortality, ± hypokalemia, ± hyperglycemia | ++++ (inhaler alone)<br>+++ (if spacer used) | Prime before first use and if not used in > 3 d |
+| Levalbuterol Hydrochloride<br>(Xopenex) | Nebulizer<br>1 vial Q6–8 h prn (max 3× daily) | Improve respiratory symptoms, exercise capacity, airflow obstruction | Class effect: tremor, headache, insomnia, palpitations, reflex tachycardia, arrhythmia, mortality, ± hypokalemia, ± hyperglycemia | + (if mask used)<br>++ (if mouthpiece used) | Vials need to be opened and placed inside nebulizer |
+| **LONG-ACTING β<sub>2</sub>-AGONIST (LABA) BRONCHODILATOR—*MAINTENANCE THERAPY*** | | | | | |
+| Formoterol<br>(Foradil Aerolizer) | DPI<br>1 capsule (12 μg) Q12 h | Improve respiratory symptoms, exercise capacity, and airflow obstruction in patients not controlled with a SABA<br>Also improve adherence, improve health-related quality of life, and reduce exacerbations | See class effect:<br>Generally milder side effects than short-acting agents | +++ | Capsules should be stored in blister pack and only removed before use |
+| Arformoterol<br>(Brovana) | Nebulizer<br>1 vial (15 μg) BID | Improve respiratory symptoms, exercise capacity, and airflow obstruction in patients not controlled with a SABA<br>Also improve adherence, improve health-related quality of life, and reduce exacerbations | See class effect:<br>Generally milder side effects than short-acting agents | + (if mask used)<br>++ (if mouthpiece used) | Vials need to be opened and placed inside nebulizer |
+| Formoterol<br>(Peforomist) | Nebulizer<br>1 vial (20 μg) BID | Improve respiratory symptoms, exercise capacity, and airflow obstruction in patients not controlled with a SABA<br>Also improve adherence, improve health-related quality of life, and reduce exacerbations | See class effect:<br>Generally milder side effects than short-acting agents | + (if mask used)<br>++ (if mouthpiece used) | Vials need to be opened and placed inside nebulizer |
+| Indacaterol<br>(Arcapta Neohaler) | DPI<br>1 capsule (75 μg) once daily | Improve respiratory symptoms, exercise capacity, and airflow obstruction in patients not controlled with a SABA<br>Also improve adherence, improve health-related quality of life, and reduce exacerbations | See class effect:<br>Generally milder side effects than short-acting agents | +++ | Capsules should be stored in blister pack and only removed before use |
+| Salmeterol<br>(Serevent Diskus) | DPI<br>50 μg Q12 h | Improve respiratory symptoms, exercise capacity, and airflow obstruction in patients not controlled with a SABA<br>Also improve adherence, improve health-related quality of life, and reduce exacerbations | See class effect:<br>Generally milder side effects than short-acting agents | +++ | Capsule has to be pierced before use |
+| Olodaterol<br>(Striverdi Respimat) | SMI<br>2 inhalations once daily | Improve respiratory symptoms, exercise capacity, and airflow obstruction in patients not controlled with a SABA<br>Also improve adherence, improve health-related quality of life, and reduce exacerbations | See class effect:<br>Generally milder side effects than short-acting agents | ++ | Prime prior to first use and if not used in > 21 d |
+| Vilanterol | See combination inhalers below | Improve respiratory symptoms, exercise capacity, and airflow obstruction in patients not controlled with a SABA<br>Also improve adherence, improve health-related quality of life, and reduce exacerbations | See class effect:<br>Generally milder side effects than short-acting agents | | |
+| **SHORT-ACTING ANTICHOLINERGIC BRONCHODILATOR—*MAINTENANCE THERAPY*** | | | | | |
+| Ipratropium<br>(Atrovent HFA) | pMDI<br>2 puffs 4× daily (not to exceed 12 puffs in 24 h) | Improve respiratory symptoms, exercise capacity, and airflow obstruction | Class effect:<br>Headache, dry mouth, bad taste, pharyngitis, sinusitis, urinary retention, constipation, cardiovascular (arrhythmia, mortality), glaucoma, paradoxical bronchospasm | ++++ (inhaler alone)<br>+++ (if spacer used) | Prime prior to first use and if not used in > 3 d |
+| Ipratropium<br>(Atrovent) | Nebulizer<br>1 vial (500 μg) 3–4× daily | Improve respiratory symptoms, exercise capacity, and airflow obstruction | Class effect:<br>Headache, dry mouth, bad taste, pharyngitis, sinusitis, urinary retention, constipation, cardiovascular (arrhythmia, mortality), glaucoma, paradoxical bronchospasm | + (if mask used)<br>++ (if mouthpiece used) | Vials need to be opened and placed inside nebulizer |
+| **COMBINED SHORT-ACTING ANTICHOLINERGIC + SABA BRONCHODILATOR—*MAINTENANCE THERAPY*** | | | | | |
+| Albuterol + Ipratropium<br>(Combivent Respimat) | SMI<br>2 inhalations 4× daily | Additive improvement | See corresponding class effects | ++ | Prime prior to first use and if not used in > 21 d |
+| Albuterol + Ipratropium<br>(DuoNeb) | Nebulizer<br>1 vial (3 mL) Q4–6 h | Additive improvement | See corresponding class effects | + (if mask used)<br>++ (if mouthpiece used) | Vials need to be opened and placed inside nebulizer |
+| **LONG-ACTING ANTICHOLINERGIC (LAMA) BRONCHODILATOR—*MAINTENANCE THERAPY*** | | | | | |
+| Aclidinium Bromide<br>(Tudorza Pressair) | DPI<br>1 inhalation 2× daily | Improve respiratory symptoms, exercise capacity, airflow obstruction, adherence, and health-related quality of life; and reduce exacerbations | See class effect; generally milder side effects than short-acting agents<br>*Note:* when LAMA is prescribed, the short-acting anticholinergic is discontinued | ++ | Need to press and release the green button prior to use; after correctly administering full dose, the button should turn red |
+| Tiotropium<br>(Spiriva Handihaler) | DPI<br>1 capsule (18 μg) once daily | Improve respiratory symptoms, exercise capacity, airflow obstruction, adherence, and health-related quality of life; and reduce exacerbations | See class effect; generally milder side effects than short-acting agents<br>*Note:* when LAMA is prescribed, the short-acting anticholinergic is discontinued | +++ | Capsule has to be pierced before use, may need to repeat inhalation in order to get full dose |
+| Umeclidinium<br>(Incruse Ellipta) | DPI<br>1 inhalation once daily | Improve respiratory symptoms, exercise capacity, airflow obstruction, adherence, and health-related quality of life; and reduce exacerbations | See class effect; generally milder side effects than short-acting agents<br>*Note:* when LAMA is prescribed, the short-acting anticholinergic is discontinued | ++ | No |
+| Glycopyrrolate<br>(Lonhala Magnair) | Nebulizer<br>1 vial (25 μg) twice daily | Improve respiratory symptoms, exercise capacity, airflow obstruction, adherence, and health-related quality of life; and reduce exacerbations | See class effect; generally milder side effects than short-acting agents<br>*Note:* when LAMA is prescribed, the short-acting anticholinergic is discontinued | ++ | Vials need to be opened and placed inside nebulizer |
+| Revefenacin<br>(Yupelri) | Nebulizer<br>1 vial (175 μg) daily | Improve respiratory symptoms, exercise capacity, airflow obstruction, adherence, and health-related quality of life; and reduce exacerbations | See class effect; generally milder side effects than short-acting agents<br>*Note:* when LAMA is prescribed, the short-acting anticholinergic is discontinued | ++ | Vials need to be opened and placed inside nebulizer; requires use of mouthpiece |
+| **COMBINED LABA + LAMA BRONCHODILATOR—*MAINTENANCE THERAPY*** | | | | | |
+| Vilanterol + Umeclidinium<br>(Anoro Ellipta) | DPI<br>1 inhalation once daily | Additive improvement, including increased adherence and decreased polypharmacy and caregiver burden | See corresponding class effects | ++ | No |
+| Olodaterol + Tiotropium<br>(Stiolto Respimat) | Fine mist<br>2 puffs once daily | Same as for vilanterol/umeclidinium above | See corresponding class effects | ++ | No |
+| **INHALED CORTICOSTEROID (ICS)—*MAINTENANCE THERAPY*** | | | | | |
+| Beclomethasone<br>(Qvar) | pMDI<br>1 inhalation BID | Improve symptoms, lung function, and health-related quality of life, and reduce exacerbations<br>*Note:* single therapy with ICS is not recommended in COPD, as it is less effective than ICS+LABA | Class effect:<br>Dysphonia, oropharyngeal candidiasis, headache, skin bruising, pain in extremities, reduce bone mineral density, posterior subcapsular cataract, pneumonia | +++ | Prime before first use or if not used > 10 d.<br>Rinse mouth after use |
+| Ciclesonide<br>(Alvesco) | pMDI<br>1 inhalation BID | Improve symptoms, lung function, and health-related quality of life, and reduce exacerbations<br>*Note:* single therapy with ICS is not recommended in COPD, as it is less effective than ICS+LABA | Class effect:<br>Dysphonia, oropharyngeal candidiasis, headache, skin bruising, pain in extremities, reduce bone mineral density, posterior subcapsular cataract, pneumonia | +++ | Prime before first use or if not used in 7–10 d. Rinse mouth after use |
+| Flunisolide<br>(Aerospan HFA) | pMDI<br>1 inhalation BID | Improve symptoms, lung function, and health-related quality of life, and reduce exacerbations<br>*Note:* single therapy with ICS is not recommended in COPD, as it is less effective than ICS+LABA | Class effect:<br>Dysphonia, oropharyngeal candidiasis, headache, skin bruising, pain in extremities, reduce bone mineral density, posterior subcapsular cataract, pneumonia | +++ | Prime before first use or if not used in 2 wk. Rinse mouth after use |
+| Fluticasone<br>(Flovent Diskus) | DPI<br>1 inhalation BID | Improve symptoms, lung function, and health-related quality of life, and reduce exacerbations<br>*Note:* single therapy with ICS is not recommended in COPD, as it is less effective than ICS+LABA | Class effect:<br>Dysphonia, oropharyngeal candidiasis, headache, skin bruising, pain in extremities, reduce bone mineral density, posterior subcapsular cataract, pneumonia | +++ | Use in horizontal position. Rinse mouth after use |
+| Fluticasone<br>(Flovent HFA) | pMDI<br>1 inhalation BID | Improve symptoms, lung function, and health-related quality of life, and reduce exacerbations<br>*Note:* single therapy with ICS is not recommended in COPD, as it is less effective than ICS+LABA | Class effect:<br>Dysphonia, oropharyngeal candidiasis, headache, skin bruising, pain in extremities, reduce bone mineral density, posterior subcapsular cataract, pneumonia | +++ | Prime before first use, if not used in > 7 d, and if inhaler has been dropped. Rinse mouth after use |
+| Mometasone<br>(Asmanex Twisthaler) | pMDI<br>1 inhalation once daily in evening | Improve symptoms, lung function, and health-related quality of life, and reduce exacerbations<br>*Note:* single therapy with ICS is not recommended in COPD, as it is less effective than ICS+LABA | Class effect:<br>Dysphonia, oropharyngeal candidiasis, headache, skin bruising, pain in extremities, reduce bone mineral density, posterior subcapsular cataract, pneumonia | +++ | Twist to activate dose. Rinse mouth after use |
+| **COMBINED LABA BRONCHODILATOR + ICS—*MAINTENANCE THERAPY*** | | | | | |
+| Formoterol + Budesonide<br>(Symbicort) | pMDI<br>2 inhalations BID | Additive improvement, including increased adherence, and decreased polypharmacy and caregiver burden | See corresponding class effects | ++++ (inhaler alone)<br>+++ (if spacer used) | Prime before first use, if not used in > 7 d, and if inhaler has been dropped, wait 1 min between doses. Rinse mouth after use |
+| Formoterol + Mometasone<br>(Dulera) | pMDI<br>2 inhalations BID | Additive improvement, including increased adherence, and decreased polypharmacy and caregiver burden | See corresponding class effects | ++++ (inhaler alone)<br>+++ (if spacer used) | Prime before first use and if not used in > 5 d, wait 30–60 s between doses. Rinse mouth after use |
+| Salmeterol + Fluticasone<br>(Advair Diskus) | DPI<br>1 inhalation Q12 h | Additive improvement, including increased adherence, and decreased polypharmacy and caregiver burden | See corresponding class effects | +++ | Use in horizontal position, have to slide lever to actuate dose. Rinse mouth after use |
+| Vilanterol + Fluticasone<br>(Breo Ellipta) | DPI<br>1 inhalation once daily | Additive improvement, including increased adherence, and decreased polypharmacy and caregiver burden | See corresponding class effects | ++ | Rinse mouth after use |
+| **OTHER MEDICATIONS—*MAINTENANCE THERAPY*** | | | | | |
+| Roflumilast<br>(Daliresp) | Oral tablets<br>Take one 500 μg tablet once daily | Reduced exacerbations in chronic bronchitis and frequent exacerbators | Weight loss, decreased appetite, nausea, diarrhea, insomnia, headache, suicidal thoughts | + | N/A |
+| Theophylline | Oral tablets, capsules, or solution;<br>Aim for serum theophylline level of 8–12 mcg/mL | Third line bronchodilator: improve symptoms, exercise capacity, airflow obstruction, and quality of life | Headache, insomnia, nausea, diarrhea, seizure, arrhythmias | + | Take with water 1 h before meals or 2 h after meals. Monitor for drug interactions. |
+| Azithromycin | Oral tablets<br>Take one 250 mg tablet daily | Frequent exacerbators, not controlled by long-acting bronchodilators | QT prolongation; macrolide-resistant organisms, hearing decrements of 5% | + | Avoid coadministration with calcium supplements |
+| **TRIPLE-INHALER THERAPY: LAMA, LABA, AND ICS VIA A COMMON INHALATION DEVICE (ELLIPTA)<sup>d</sup>—*MAINTENANCE THERAPY*** | | | | | |
+| Umeclidinium<br>(Incruse Ellipta) | DPI<br>1 inhalation once daily | | | | |
+| Vilanterol + Fluticasone<br>(Breo Ellipta) | DPI<br>1 inhalation once daily | | | | |
+| Umeclidinium + Vilanterol + Fluticasone (Trelegy Ellipta) | DPI<br>1 inhalation once daily | | | | |
 
 DPI, dry powder inhaler; HFA, hydrofluoroalkane; LABA, long-acting β2-selective agonist; LAMA, long-acting muscarinic antagonist; pMDI, pressurized metered-dose inhaler; PIF, peak inspiratory flow; SABA, short acting β2-agonist; SMI, soft-mist inhaler.
 
@@ -563,6 +714,31 @@ Inhaled BD, inhaled and systemic corticosteroids (where appropriate), and other 
 ![Table 81-14](hazzard8e_ch81_table81-14_p1263.webp)
 
 **Table 81-14 — Symptom burden and management in advanced COPD**
+
+| SYMPTOM | PREVALENCE | THERAPIES | NOTES |
+|---|---|---|---|
+| **PHYSICAL** | | | |
+| Dyspnea | 94% | Blowing fan/air | See Table 81-10, and text on pharmacologic and nonpharmacologic management sections |
+| Dyspnea | 94% | Bronchodilators | See Table 81-10, and text on pharmacologic and nonpharmacologic management sections |
+| Dyspnea | 94% | Inhaled corticosteroids | See Table 81-10, and text on pharmacologic and nonpharmacologic management sections |
+| Dyspnea | 94% | Mucolytics (glycopyrrolate) | See Table 81-10, and text on pharmacologic and nonpharmacologic management sections |
+| Dyspnea | 94% | Pulmonary rehabilitation | See Table 81-10, and text on pharmacologic and nonpharmacologic management sections |
+| Dyspnea | 94% | Opioids | Monitor for respiratory depression, delirium, and constipation |
+| Dyspnea | 94% | Benzodiazepines | Monitor for respiratory depression and delirium |
+| Pain | 54% | Acetaminophen, NSAIDs, opioids | Monitor for liver and renal dysfunction, delirium, and see above opioid note |
+| **GASTROINTESTINAL** | | | |
+| Anorexia | 67% | Dietary counseling, food fortification, mirtazapine (if depressed) | Monitor for underlying cause, particularly medication-related adverse effects |
+| Nausea/vomiting | | Haloperidol | |
+| Constipation | 44% | Bowel regimen, increased mobility, careful hydration, dietary modification as tolerated | Routinely required when using opioids |
+| Fatigue/weakness | 68% | Dietary counseling, food fortification, pulmonary rehabilitation | Monitor for underlying cause, particularly medication-related adverse effects |
+| **PSYCHOLOGICAL** | | | |
+| Depression | > 90% | Antidepressants, supportive counseling | Palliative care social worker and physicians discuss with patient and family future treatment and needs |
+| Anxiety | > 90% | Benzodiazepines, behavioral interventions | Palliative care social worker and physicians discuss with patient and family future treatment and needs |
+| Delirium | | Antipsychotics and behavioral interventions | Monitor for underlying cause, including medication-related, infection, etc |
+| **SLEEP DISTURBANCES** | | | |
+| | 40% | • Symptom management (COPD-specific and psychological treatments), with judicious use of hypnotics (trazodone, Z-meds<sup>a</sup>)<br>• Nocturnal supplemental oxygen<br>• Continuous positive airway pressure (CPAP)<br>• Cognitive-behavioral: reduce light and noise, comfortably cool temperature in bedroom; may benefit from hospital bed and relaxation techniques (muscle relaxation, imagery, meditation) | • Sleep efficiency and quality in COPD<br>• COPD and obstructive sleep apnea (OSA) overlap syndrome<br>• Poor sleep contributes to fatigue and low quality of life |
+
+<sup>a</sup>Z-meds include eszopiclone, zaleplon, and zolpidem (nonbenzodiazepine GABA receptor agonists).
 
 <sup>a</sup>Z-meds include eszopiclone, zaleplon, and zolpidem (nonbenzodiazepine GABA receptor agonists). *[sic — "Mucolytics (glycopyrrolate)": the book's own Table 81-10, p1250, lists glycopyrrolate as a long-acting anticholinergic (LAMA), not a mucolytic.]*
 

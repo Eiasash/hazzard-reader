@@ -44,6 +44,17 @@ The basic functional unit of skeletal muscles is the motor unit. Each motor unit
 
 ![Table 49-1](hazzard8e_ch49_table-49-1_p730.webp)
 
+**Table 49-1 - Characteristics of muscle fibers**
+
+| | TYPE I | TYPE IIA | TYPE IIX |
+|---|---|---|---|
+| **Contraction speed** | Slow | Fast | Very fast |
+| **Diameter** | Small | Intermediate | Large |
+| **Fatigue resistance** | High | Intermediate | Slow *[sic: low]* |
+| **Contractile force** | Low | High | Very high |
+| **ATP activity** | Low | High | High |
+| **Energy** | Aerobic | Combined | Anaerobic |
+
 fibers (slow-twitch) are well adapted to perform aerobic exercise and are highly resistant to fatigue, having high oxidative capacity and a low capacity to generate adenosine triphosphate (ATP). Type IIx fibers (fast-twitch) contract several times faster but fatigue rapidly, adapted to brief, intense contractions (as in weight lifting) and have a high ATP-generating capacity and low glycolytic capacity. Type IIa fibers (also fast-twitch) are also fast but are fatigue-resistant (Table 49-1). Muscle myofibrils are made of two main contractile proteins actin and myosin, with a double helix structure, regulated by troponin and tropomyosin.
 
 > *[sic — Type IIx fibers are fast and fatigable, with high glycolytic capacity and relatively low oxidative capacity. Table 49-1 on this page describes their energy supply as anaerobic and prints "Slow" [sic] for their fatigue resistance.]* [Human muscle metabolic and fiber-type study, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4967754/).
@@ -77,6 +88,19 @@ Building on this evidence, six expert consensus definitions were published from 
 <a id="p732"></a>**[p. 732]**
 
 ![Table 49-2](hazzard8e_ch49_table-49-2_p732.webp)
+
+**Table 49-2 - Parameters included in definitions of sarcopenia around 2010**
+
+| DEFINITION | MUSCLE MASS | MUSCLE STRENGTH | PHYSICAL PERFORMANCE | CUTOFFS DEFINED | TIMES CITED* |
+|---|---|---|---|---|---|
+| **ESPEN (2010)** | ▪ | | ▪ | ▪ | 967 |
+| **EWGSOP (2010)** | ▪ | ▪ | ▪ | | 6368 |
+| **IWGS (2011)** | ▪ | | ▪ | ▪ | 1727 |
+| **SSCWD (2011)** | ▪ | | ▪ | ▪ | 613 |
+| **AWGS (2014)** | ▪ | ▪ | ▪ | ▪ | 2036 |
+| **FNIH (2014)** | ▪ | ▪ | | ▪ | 1005 |
+
+*Web of Science. https://www.webofscience.com/wos/alldb/basic-search. Accessed mid-December 2021.
 
 sarcopenia as low muscle mass plus low muscle function was a relevant clinical construct that predicted outcomes and was potentially amenable to improve with interventions. These advances led to the recognition of sarcopenia as a disease with an ICD-10-CM code in 2016.
 
@@ -132,6 +156,12 @@ Awaiting a global consensus on the definition of sarcopenia, clinicians will pro
 
 ![Table 49-3](hazzard8e_ch49_table-49-3_p734.webp)
 
+**Table 49-3 - Components of the SARC-F screening test**
+
+| AREAS ADDRESSED BY THE QUESTIONS OF THE SARC-F: |
+|---|
+| • Perceived muscle strength<br>• Assistance in walking<br>• Rising from a chair<br>• Climbing stairs<br>• Falls |
+
 <p data-content-block="how-to-read"><strong>How to read the SARC-F screening test</strong></p>
 
 - **What it is for:** a 5-item, self-administered sarcopenia screen with the strongest evidence among screens; suited to settings where sarcopenia is common (geriatric clinics, hospital wards, rehabilitation, nursing homes).
@@ -157,6 +187,16 @@ The recommended first parameter to be measured when sarcopenia is suspected clin
 <a id="p735"></a>**[p. 735]**
 
 ![Table 49-4](hazzard8e_ch49_table-49-4_p735.webp)
+
+**Table 49-4 - Cutoff points to define low grip strength and reduced gait speed**
+
+| DEFINITION | GS MALES | GS FEMALES | GAIT SPEED |
+|---|---|---|---|
+| **EWGSOP2** | < 27 kg | < 16 kg | ≤ 0.8 m/s |
+| **AWGS** | < 28 kg | < 18 kg | < 1.0 m/s |
+| **SDOC** | < 35.5 kg | < 20 kg | ≤ 0.8 m/s* |
+
+*SDOC does not propose a precise cutoff; this is based on the 2014 FNIH consensus.
 
 <p data-content-block="how-to-read"><strong>How to read the cut-offs for low grip strength and reduced gait speed</strong></p>
 
@@ -197,6 +237,15 @@ Most of the proposed diagnostic measures are (physical) biomarkers of sarcopenia
 Once sarcopenia has been confirmed, a systematic approach that includes a comprehensive geriatric assessment is recommended to search for potential underlying causes. Frequent causes of sarcopenia are described in Table 49-5. Most older patients will have more than one associated condition, and not all may be treatable. However, understanding the full picture of the individual patient will be helpful when deciding a therapeutic approach. When no evident cause of a gradual-onset chronic sarcopenia is present in an older person, age-associated (primary) sarcopenia is diagnosed, and further exploration of long-term habits that may have led to sarcopenia is appropriate.
 
 ![Table 49-5](hazzard8e_ch49_table-49-5_p736.webp)
+
+**Table 49-5 - Frequent underlying causes of sarcopenia**
+
+| TYPE | SOME EXAMPLES |
+|---|---|
+| **Diseases that may cause sarcopenia** | Bone and joint diseases (eg, arthritis, osteoporosis)<br>Cancer (with or without cachexia)<br>Cardiorespiratory (eg, heart failure, chronic obstructive pulmonary disease)<br>Endocrine and metabolic disorders (eg, diabetes mellitus, hypoandrogenism)<br>Liver and kidney chronic disorders<br>Neurological diseases |
+| **Activity** | Low level of physical activity, sedentary<br>Prolonged bed rest, immobility |
+| **Nutritional** | Anorexia (aging, oral problems)<br>Low food intake (especially low protein intake)<br>Micronutrient deficiencies<br>Malabsorption and other gastrointestinal conditions |
+| **Iatrogenic** | Drugs (eg, corticosteroids)<br>Hospital admission<br>Medical recommendation to limit mobility or activities |
 
 ## DIFFERENTIAL DIAGNOSIS WITH CACHEXIA, MALNUTRITION, AND FRAILTY
 

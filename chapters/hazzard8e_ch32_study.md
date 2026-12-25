@@ -38,7 +38,7 @@ By contrast, medically complex older adults decline across all six oral-pharynge
 | Acute sialoadenitis | Tender gland swelling with pus expressed from duct | Hydration, warm compresses, antibiotics |
 | Chronic sialoadenitis | Recurrent tender swellings progressing to a firm, atrophic gland | Evaluate for obstruction or autoimmune disease |
 
-> Current practice (not the book): Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg five times daily or a miconazole 50-mg mucoadhesive buccal tablet once daily; alternatives are nystatin suspension (100,000 units/mL, 4 to 6 mL four times daily) or 1 to 2 nystatin pastilles (200,000 units each) four times daily. Moderate-to-severe disease: oral fluconazole 100 to 200 mg daily for 7 to 14 days. In denture-related candidiasis, disinfect the denture as well as giving antifungal therapy — Infectious Diseases Society of America (IDSA) candidiasis guideline (Pappas et al.), 2016.
+Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg 5 times daily or a miconazole 50-mg buccal tablet once daily<span class="study-source-link"> (IDSA, 2016)</span>. Nystatin suspension 4 times daily is the alternative<span class="study-source-link"> (IDSA, 2016)</span>. For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a>; Harrison 22e, pp. 261–266 (management notes); Infectious Diseases Society of America candidiasis guideline, 2016</p>
 
@@ -87,8 +87,6 @@ Periodontal disease is more common in older adults and destroys tissue in episod
 - *Porphyromonas gingivalis*, *Bacteroides*, and *Fusobacterium*
 - *Prevotella*, *Actinobacillus*, *Actinomyces*, and *Capnocytophaga*
 
-> Current practice (not the book): The 2017 periodontal classification gives each patient a **Stage I–IV** (severity: attachment loss and tooth loss; and complexity of management) and a Grade A–C (slow, moderate, or rapid progression, adjusted by risk factors) — Tonetti et al., J Periodontol 2018.
-
 ### Systemic links and aspiration risk
 
 Nifedipine, other calcium channel blockers, phenytoin, and cyclosporine can cause gingival hyperplasia. Overgrown gums trap plaque and may require surgical removal.
@@ -99,8 +97,6 @@ Oropharyngeal colonization from periodontitis raises **aspiration pneumonia** ri
 - Older age, immunocompromise, or deteriorating health
 - Mechanical ventilation or feeding tubes
 - Poor oral hygiene or wearing dentures during sleep
-
-> Current practice (not the book): In nursing-home trials, professional oral care may reduce pneumonia-associated mortality at 24 months compared with usual care (risk ratio 0.43, 95% confidence interval 0.25–0.76; low-certainty evidence); effects on pneumonia incidence and all-cause mortality were unclear — Cao et al., Cochrane Database Syst Rev 2022.
 
 Debilitated older patients without adequate oral hygiene care are highly susceptible to aspiration pneumonia (<a href="?chapter=32#p456">p. 456</a>), so daily oral hygiene remains essential.
 
@@ -114,7 +110,7 @@ Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatm
 
 | Periodontal drug (Hazzard) | Regimen and key note |
 | :--- | :--- |
-| Chlorhexidine 0.12% rinse | Oral rinse |
+| Chlorhexidine 0.12% rinse | Oral rinse, for a limited period; can stain teeth and alter taste |
 | Minocycline microspheres | 1-mg subgingival placement |
 | Clindamycin (short-term) | 300 mg four times daily for 7–10 days |
 | Metronidazole (short-term) | 400 mg three times daily for 7–10 days |
@@ -122,7 +118,7 @@ Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatm
 
 Postsurgical healing tends to be slower even in healthy older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
 
-> Current practice (not the book): Systemic antibiotics, including clindamycin and metronidazole, are not routine alongside scaling and root planing, and clindamycin carries a high *Clostridioides difficile* risk. Subantimicrobial doxycycline is not suggested either. Locally placed sustained-release antibiotics may be considered in selected patients, and chlorhexidine rinse (which can stain teeth and alter taste) only for a limited period — European Federation of Periodontology guideline (Sanz et al.), 2020; European Society of Cardiology (ESC) endocarditis guideline, 2023 (clindamycin risk).
+> Current practice (not the book): Exam: drug options include short courses of clindamycin or metronidazole, and doxycycline 20 mg. Now: no routine systemic antibiotics or low-dose doxycycline with scaling and root planing; clindamycin carries a high *Clostridioides difficile* risk. <span class="study-source-link">— European Federation of Periodontology, 2020; ESC, 2023</span>
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a></p>
 
@@ -135,8 +131,6 @@ Whole saliva comes from three major gland pairs: parotid, submandibular, and sub
 Major causes fall into four categories: medications, head-and-neck oncology therapy, local gland disorders, and systemic illnesses. At the bedside, palpate all major glands and milk duct orifices for patency. Apply mild citric acid or lemon juice to test gustatory output.
 
 Sjögren syndrome, an autoimmune exocrinopathy mainly of postmenopausal women, is the most common disease of the salivary glands (<a href="?chapter=32#p457">p. 457</a>).
-
-> Current practice (not the book): The 2016 American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) classification scores five items. How to read: anti-SSA/Ro antibodies and a labial gland focus score of ≥1 focus/4 mm² score 3 points each; an ocular staining score ≥5 (or van Bijsterveld ≥4), a Schirmer test ≤5 mm/5 minutes, and unstimulated salivary flow ≤0.1 mL/minute score 1 point each; a total of ≥4 in a person with signs or symptoms suggesting Sjögren classifies primary Sjögren — Shiboski et al., Arthritis Rheumatol 2017.
 
 Unmanaged salivary hypofunction causes severe oral complications:
 - Accelerated caries, tooth loss, and candidiasis
@@ -170,7 +164,7 @@ no: Provide saliva substitutes, rinses, moisturizing gels, and frequent sugar-fr
 Protect teeth and mucosa with topical fluoride, at least twice-daily hygiene, lip lubrication, and overnight denture removal (p. 458)
 ```
 
-> Current practice (not the book): Pilocarpine is for dry mouth after head-and-neck radiotherapy (5 mg three times daily, up to 30 mg/day) and in Sjögren syndrome (5 mg four times daily); in Sjögren, build up from 5 mg once daily while some gland function remains. Start lower in hepatic impairment. Use it with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones. It is contraindicated in uncontrolled asthma, narrow-angle glaucoma, and acute iritis; apply the same cautions to cevimeline, which is used for Sjögren dry mouth only. Tumor necrosis factor-α inhibitors should not be used to treat sicca symptoms — European product information for pilocarpine 5 mg; British Society for Rheumatology Sjögren guideline, 2025.
+Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones, and start pilocarpine lower in hepatic impairment<span class="study-source-link"> (US label, 2024)</span>. In Sjögren syndrome, build pilocarpine up from 5 mg once daily<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>. Anti-tumor necrosis factor (anti-TNF) agents are not recommended for its dryness<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a>; Shiboski et al., Arthritis Rheumatol 2017; Carsons et al., 2016</p>
 
@@ -201,11 +195,7 @@ Aging epithelium thins and renews more slowly, sometimes forming lingual varicos
 
 Stop culprit medications causing oral lichenoid reactions, which typically resolve within 2 to 3 weeks. Common triggers include arthritis, antihypertensive, antiarrhythmic, antiseizure, and dementia agents.
 
-Bisphosphonates for cancer metastasis and osteoporosis, especially intravenous ones, are associated with a higher risk of jaw osteonecrosis, a severe destruction of oral mucosa and bone. Weigh this rare event against preventing common osteoporotic fractures.
-
-> Current practice (not the book): The risk depends on the dose. It is very low with osteoporosis doses (0.01%–0.06%), and highest with the high, frequent doses used in cancer, especially with tooth extraction or other dentoalveolar surgery. Examine the teeth before bone-modifying therapy in everyone: before cancer doses, treat dental infection and finish extractions first; in osteoporosis, a dental examination can also be done soon after starting — European Calcified Tissue Society review (Anastasilakis et al.), J Clin Endocrinol Metab 2022.
-
-> Current practice (not the book): Now termed medication-related osteonecrosis of the jaw (MRONJ): current or previous treatment with a bone-modifying agent or angiogenic inhibitor, exposed or probeable jawbone persisting >8 weeks, and no jaw radiation or jaw metastasis. In cancer patients starting a bone-modifying agent, give a comprehensive dental assessment and avoid elective dentoalveolar surgery during treatment — international supportive-care and oral-oncology (MASCC/ISOO/ASCO) guideline, 2019.
+Bisphosphonates for cancer metastasis and osteoporosis, especially intravenous ones, are associated with a higher risk of jaw osteonecrosis, a severe destruction of oral mucosa and bone. Weigh this rare event against preventing common osteoporotic fractures. The risk is very low with osteoporosis doses and highest with high cancer doses, especially after a tooth extraction<span class="study-source-link"> (European Calcified Tissue Society, 2022; Harrison 22e, p. 3304, 2025)</span>. Denosumab and angiogenesis inhibitors can cause it too, so it is now called medication-related osteonecrosis of the jaw (MRONJ): exposed or probeable jawbone for more than 8 weeks, without jaw radiation or metastasis<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>. Before cancer doses, treat dental infection and finish extractions, then avoid elective dentoalveolar surgery during treatment<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>. In osteoporosis, examine the teeth before treatment or soon after starting; a routine dental checkup should not delay it<span class="study-source-link"> (European Calcified Tissue Society, 2022; Hazzard, p. 777)</span>.
 
 ### Vesiculobullous and erosive oral disorders
 
@@ -302,9 +292,9 @@ Do not routinely interrupt therapeutic warfarin or low-dose aspirin (81 to 325 m
 
 ### Antibiotic prophylaxis before dental procedures
 
-Hazzard notes that antibiotic premedication is often considered for endocarditis risk, autoimmune disease, chemotherapy, joint replacements, or heart murmurs. However, current guidelines substantially restrict routine antibiotic prophylaxis.
+Hazzard notes that antibiotic premedication is often considered for endocarditis risk, autoimmune disease, chemotherapy, joint replacements, or heart murmurs.
 
-> Current practice (not the book): Endocarditis prophylaxis is recommended only for high-risk cardiac conditions before dental extractions, oral surgery, or procedures that manipulate the gingiva or periapical region, not for murmurs in general. The adult oral regimen is amoxicillin 2 g, and clindamycin is not recommended. Prophylaxis is not indicated before dental procedures to protect prosthetic joints — European Society of Cardiology (ESC) endocarditis guideline (Delgado et al.), 2023; Dutch orthopaedic and dental societies (Rademacher et al.), Acta Orthop 2017.
+> Current practice (not the book): Exam: antibiotics are often considered for endocarditis risk, heart murmurs, joint replacement, autoimmune disease, or chemotherapy. Now: only for the highest-risk hearts, such as a prosthetic valve or previous endocarditis; not for murmurs or prosthetic joints. <span class="study-source-link">— ESC, 2023; Rademacher et al., Acta Orthop, 2017</span>
 
 **Endocarditis antibiotic prophylaxis criteria and dental regimens**
 

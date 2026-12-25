@@ -77,10 +77,9 @@ Muscle-mass estimates lacked uniform cutoffs and correlated weakly with clinical
 - **EWGSOP2 (2019):** Assesses muscle strength first when sarcopenia is suspected, identifying probable sarcopenia. Low muscle mass or quality confirms muscular involvement, and low physical performance grades severity. Reduced handgrip strength paired with low lean mass forms the diagnostic combination.
 - **AWGS 2019 (published 2020):** Screens via calf circumference, SARC-F, or SARC-CalF. SARC-F covers Strength, Assistance in walking, Rising from a chair, Climbing stairs, and Falls; SARC-CalF adds calf circumference. Specialized settings test strength first, then performance and mass. Sarcopenia requires low mass plus low strength or performance (all three = severe); primary care uses "possible sarcopenia."
 - **SDOC (2020, formerly FNIH):** Thirteen expert statements from the Sarcopenia Definition and Outcomes Consortium confirmed predictors. Low grip strength and slow gait speed independently predict falls, mobility limitation, hip fractures, and mortality. Dual-energy X-ray absorptiometry (DXA) lean mass did not predict outcomes. SDOC excludes DXA mass and issues no practice guidelines.
+- **Global concept:** Names muscle mass, strength, and muscle-specific strength as the components<span class="study-source-link"> (GLIS, 2024)</span>. It gives no cutoffs yet, so keep to a recent definition from this list.
 
-> Current practice (not the book): AWGS 2025 updates AWGS 2019 by requiring concurrent low mass and low strength. It treats physical performance as an outcome and extends diagnosis to ages 50 to 64 years — AWGS (Chen et al.), 2025.
-
-> Current practice (not the book): In 2024, Global Leadership Initiative in Sarcopenia (GLIS) defined three conceptual components. These are mass, strength, and muscle-specific strength. Impaired physical performance is an outcome; cutoffs await an operational definition — GLIS (Kirk et al.), 2024.
+> Current practice (not the book): Exam: the Asian definition (AWGS) needs low muscle mass plus low strength or low performance. Now: low mass plus low strength; poor performance is an outcome, not a criterion. <span class="study-source-link">— AWGS, 2025; GLIS, 2024</span>
 
 <p class="section-sources">Sources: <a href="?chapter=49#p730">Hazzard p. 730–734</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f6ef6ea91e391566fe18e81f">Asked 1x · 2021</a></p>
@@ -120,9 +119,7 @@ Multiple long-term dietary and lifestyle factors shape sarcopenia risk. Adults i
 - **Healthy or Mediterranean diets:** High intake of fruits, vegetables, fatty fish, and whole grains helps muscle. These diets correlate with better function and less disability.
 - **Weak evidence:** Low vitamin D, omega-3 fatty acids, magnesium, selenium, and lifelong sedentariness show weak links to sarcopenia.
 
-Chronic diseases raise risk when limiting mobility or nutrition. Low-grade inflammation is associated with sarcopenia, and when inflammation is severe, sarcopenia blends into cachexia. **Diabetes mellitus** shows a bidirectional link because low muscle mass and intramuscular fat alter glucose disposal. Sarcopenic obesity pairs excess adiposity with low lean mass. However, normal muscle mass may still lack sufficient strength for body load.
-
-> Current practice (not the book): The ESPEN and European Association for the Study of Obesity (EASO) 2022 definition screens high body mass index (BMI) or waist circumference. It tests function first, confirms excess adiposity and low mass, and stages complications (Stage I vs II) — ESPEN/EASO (Donini et al.), 2022.
+Chronic diseases raise risk when limiting mobility or nutrition. Low-grade inflammation is associated with sarcopenia, and when inflammation is severe, sarcopenia blends into cachexia. **Diabetes mellitus** shows a bidirectional link because low muscle mass and intramuscular fat alter glucose disposal. Sarcopenic obesity pairs excess adiposity with low lean mass; test muscle function first, then confirm both by body composition<span class="study-source-link"> (ESPEN/EASO, 2022)</span>. However, normal muscle mass may still lack sufficient strength for body load.
 
 ### Prognosis and clinical outcomes
 
@@ -166,9 +163,7 @@ Modern definitions combine at least two domains among muscle mass, strength, and
 
 ### Screening and case finding
 
-Screening for sarcopenia is not proved cost-effective overall or in defined settings. High-prevalence populations include geriatric clinics, hospitalized older patients, rehabilitation units, and nursing homes. Here, the self-administered five-item **SARC-F** questionnaire carries the strongest evidence; modified versions add calf circumference (SARC-CalF).
-
-> Current practice (not the book): In 2018, the International Conference on Frailty and Sarcopenia Research (ICFSR) conditionally recommended screening. Screen adults aged 65 and older yearly or after major events using gait speed or SARC-F — ICFSR (Dent et al.), 2018.
+Screening for sarcopenia is not proved cost-effective overall or in defined settings, though one guideline weakly advises it for everyone from age 65, yearly and after a major health event<span class="study-source-link"> (ICFSR, 2018)</span>. High-prevalence populations include geriatric clinics, hospitalized older patients, rehabilitation units, and nursing homes. Here, the self-administered five-item **SARC-F** questionnaire carries the strongest evidence; modified versions add calf circumference (SARC-CalF).
 
 ![Table 49-3: Components of the SARC-F screening test (p. 734)](hazzard8e_ch49_table-49-3_p734.webp)
 
@@ -197,7 +192,7 @@ Clinical triggers prompt direct strength testing without prior screening. Watch 
 
 ### Muscle strength
 
-Under EWGSOP2, **muscle strength** is tested first. Leg strength testing requires costly equipment and lacks population cutoffs. Handgrip strength via a hydraulic Jamar dynamometer serves as the validated proxy.
+Under EWGSOP2, **muscle strength** is tested first. Leg strength testing requires costly equipment and lacks population cutoffs. Handgrip strength via a hydraulic Jamar dynamometer serves as the validated proxy; when grip cannot be tested, time five chair rises, with more than 15 s meaning low strength<span class="study-source-link"> (EWGSOP2, 2019)</span>.
 
 **Grip strength and gait speed cutoffs by framework**
 
@@ -228,7 +223,7 @@ Low grip points to sarcopenia, though clinicians should consider other causes. H
 
 Measuring muscle mass is the optional second step linking weakness to muscle. Not all experts require it because every tool relies on assumptions and shows high rater variability. Mass also correlates weakly with outcomes and falls in malnutrition or cachexia. Creatine dilution using oral deuterium-labeled D3-creatine in urine is emerging to measure active mass.
 
-- **DXA:** Has the widest evidence base and measures bone mineral density simultaneously. It estimates **appendicular skeletal muscle mass (ASM)**, usually height-adjusted.
+- **DXA:** Has the widest evidence base and measures bone mineral density simultaneously. It estimates **appendicular skeletal muscle mass (ASM)**, usually height-adjusted; low is below 7.0 kg/m² in men and below 5.5 kg/m² in women<span class="study-source-link"> (EWGSOP2, 2019)</span>.
 - **BIA:** Estimates mass at the bedside from electrical conductivity using DXA-calibrated, device- and population-specific equations.
 - **CT, MRI, and ultrasound:** Opportunistic psoas or thigh computed tomography (CT) or magnetic resonance imaging (MRI) needs larger outcome studies. Sarcopenia through Ultrasound (SARCUS) lacks validated cutoffs. Very low mass plus low grip makes sarcopenia very likely, whereas borderline values are equivocal.
 - **Muscle quality:** Means either force per unit muscle mass or structural traits like fat infiltration and fiber-type ratios. It is not yet defined for routine care.
@@ -248,16 +243,12 @@ The SPPB adds three standing balance stances and five chair rises to a 4-m walk.
 | Barthel Index | Basic ADLs | Does not test instrumental activities of daily living (IADLs) |
 | Functional Independence Measure (FIM) | Inpatient rehabilitation disability | Does not screen fall risk |
 | Timed Up and Go (TUG) | Rising, 3-m walk, turn, sit | Falls work-up if >12 s (Ch. 8) or 14 s (Ch. 51) |
-| 6-minute and 400-m walks | Endurance walking alternatives | Used in research or severe grading |
+| 6-minute and 400-m walks | Endurance walking alternatives | Used in research or severe grading: 400 m not completed or taking 6 min or more<span class="study-source-link"> (EWGSOP2, 2019)</span> |
 
 **How to read functional performance tools in sarcopenia**
 
 - **Core cutoffs:** **SPPB <10** signals disability risk (≤8 marks severe sarcopenia in EWGSOP2); **TUG >12–14 s** flags fall risk (Ch. 8, Ch. 51; ≥20 s marks severe sarcopenia in EWGSOP2); even a **0.1 m/s** drop in gait speed is clinically meaningful.
 - **Exam trap:** **Barthel Index** measures basic ADLs (not IADLs) and **FIM** measures inpatient rehabilitation disability (not fall risk).
-
-> Current practice (not the book): EWGSOP2 adds five chair rises >15 s for low strength. Low mass is ASM <20/<15 kg or <7.0/<5.5 kg/m². Severe disease is SPPB ≤8, TUG ≥20 s, or a 400-m walk not completed or taking ≥6 min — EWGSOP2 (Cruz-Jentoft et al.), 2019.
-
-> Current practice (not the book): AWGS 2019 low mass is <7.0/<5.4 kg/m² by DXA or <7.0/<5.7 kg/m² by BIA (men/women). Low performance is a 6-m walk <1.0 m/s, SPPB ≤9, or five chair stands ≥12 s; case finding uses calf circumference <34/<33 cm, SARC-F ≥4, or SARC-CalF ≥11 — AWGS (Chen et al.), 2019.
 
 ### Underlying causes: primary versus secondary sarcopenia
 
@@ -349,9 +340,7 @@ That equals 70 to 84 g/day for a 70-kg adult. Disease targets reach up to 1.5 g/
 | Healthy older adult | 1.0 to 1.2 g/kg/day (formerly 0.8 g/kg/day) |
 | Acute or chronic disease | Up to 1.5 g/kg/day |
 | Severe stress or sepsis | 1.4 to 1.8 g/kg/day (not for uncomplicated sarcopenia) |
-| Estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² without dialysis | May need to limit protein (PROT-AGE study group, 2013) |
-
-> Current practice (not the book): Kidney Disease: Improving Global Outcomes (KDIGO) 2024 guides chronic kidney disease (CKD) stages G3–G5. It suggests 0.8 g/kg/day and avoiding >1.3 g/kg/day when CKD may progress, but considers higher protein targets in older adults with frailty or sarcopenia — KDIGO, 2024.
+| Chronic kidney disease (CKD) stages G3–G5 without dialysis | 0.8 g/kg/day<span class="study-source-link"> (KDIGO, 2024)</span> | In CKD that may progress, avoid more than 1.3 g/kg/day; in frailty or sarcopenia, consider a higher target<span class="study-source-link"> (KDIGO, 2024)</span>. |
 
 ### Supplements, nutrients, and timing
 
@@ -379,9 +368,7 @@ A timed protein boost immediately after exercise appears preferable to spreading
 | Myostatin inhibitors (bimagrumab, antibodies) | Experimental (phase II) | Raise muscle mass and reduce fat, limited function gain |
 | Testosterone | Serum levels <200 to 300 ng/dL | Raises mass in hypogonadal men without clear function gain |
 
-**Testosterone** may raise muscle mass in men with levels below 200 to 300 ng/dL. That equals 6.9 to 10.4 nmol/L, but function does not seem to improve and side effects occur.
-
-> Current practice (not the book): In hypogonadal men, trials show testosterone raises lean mass, muscle strength, and some measures of physical function. In TRAVERSE (5,246 men), major cardiac events were noninferior (7.0% vs 7.3%; hazard ratio 0.96), while atrial fibrillation, acute kidney injury, and pulmonary embolism rose — Harrison 22e ch. 411, 2025; TRAVERSE (Lincoff et al.), 2023.
+**Testosterone** may raise muscle mass in men with levels below 200 to 300 ng/dL. That equals 6.9 to 10.4 nmol/L, but function does not seem to improve and side effects occur. Later trials also show better grip strength and self-reported function<span class="study-source-link"> (Harrison 22e, p. 3117, 2025)</span>, but more atrial fibrillation, acute kidney injury, and pulmonary embolism than placebo<span class="study-source-link"> (Lincoff, N Engl J Med, 2023)</span>.
 
 ### Assessing treatment response
 

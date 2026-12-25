@@ -202,6 +202,24 @@ Clearly, there are biological features and properties that distinguish young and
 
 *TABLE 94-1 ■ PROPERTIES OF YOUNG AND AGED HEMATOPOIETIC STEM CELLS (HSCS)* *[sic — Table 94-1 labels young HSC self-renewal "Brisk" (reflecting preserved repopulation capacity under demand relative to aged HSCs), whereas p. 1474 emphasizes HSCs are highly quiescent and undergo only four lifetime self-renewal divisions before dormancy; the table footnote also expands MSC as "mesenchymal stem cells" versus "mesenchymal stromal cells" in the body text on pp. 1478–1479.]*
 
+| PROPERTIES | YOUNG HSCS | AGED HSCS |
+|---|---|---|
+| Hematopoietic skewing | Balanced | Myelopoiesis skewing |
+| Clonal hematopoiesis | Minimal | Common |
+| Self-renewal | Brisk | Restricted |
+| **Intrinsic changes** | | |
+| DNA damage | Minimal | Accumulated |
+| Epigenetic modification | Normal | Local hypo- or hypermethylation |
+| Mitochondria | Normal | mtDNA mutation, ROS production |
+| Signaling pathway | Canonical Wnt signaling | Non-canonical Wnt signaling |
+| **Extrinsic changes** | | |
+| Niche switch | Arteriole niche | Sinusoidal niche |
+| MSC function | Normal | Dysfunctional |
+| Sympathetic activity | Suppressed | Activated |
+| Proinflammatory cytokine | Reduced | Elevated |
+
+MSC, mesenchymal stem cells; mtDNA, mitochondrial DNA; ROS, reactive oxygen species.
+
 <a id="p1481"></a>**[p. 1481]**
 
 of diseases, especially the increased risk of immunologic, hematologic, myelodysplastic, and HSC-proliferative disorders that so frequently accompany aging. Furthermore, aging affects not only the cellular or the HSC compartment, but also the bone marrow microenvironment. With improved understanding of the fundamental molecular events contributing to these pathogenic changes, there have been prospects to develop mechanism-based therapeutic interventions to preserve and maintain normal hematopoiesis. This may provide opportunities to prevent these diseases and further identify, in a more rational manner, novel therapeutic approaches in treating these disorders in older adults.
