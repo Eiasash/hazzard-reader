@@ -6,23 +6,18 @@ Personal, phone-first study site for *Hazzard's Geriatric Medicine and Gerontolo
 
 ## What's on it
 
-- **108 chapters**, each with a **Summary**, the **Book text** and its **Questions**. Quick revision (memory aids and key numbers) opens from the Summary.
+- **Every chapter** opens on four tabs: **Revision** (key numbers and memory hooks), **Summary**, **Book** and **Questions**. The Harrison chapters of the syllabus and the required articles have a summary of their own.
 - **Israeli law block** (`?chapter=law`, study `?chapter=laws`, Hebrew): end-of-life and patient rights, legal capacity and guardianship, enduring power of attorney, Ministry of Health circulars, geriatric-hospital procedures and Brookdale data.
-- **Question bank:** official past papers (exam simulation draws only on these) and practice questions; retired questions are never served.
-- Highlights, notes and saved places are collected in the **Notebook**; reading position is saved per chapter and restored when reopened. Highlights can become flashcards, and the notebook is backed up as a file from Settings.
-- **Small/Medium/Large** text sizes, Light/Dark/Same as phone themes, and previous/next chapter navigation.
-- **Practice**: Daily review, flashcards, chapters by marks lost, official sittings and a mock builder.
-- Works offline once Home or Settings shows **Available offline**.
+- **Question bank:** official past papers (full past papers draw only on these), practice questions and the Harrison review questions. Retired questions are never served.
+- **Practice:** Today, Quick 4 and Next questions, weak spots, a test builder, full past papers, flashcards and Medicines.
+- Highlights, notes, saved places and tables are collected in the **Notebook**, which is backed up as a file from Settings. The reading place is kept.
+- Small, Medium and Large text, light and dark. Works offline once Settings shows that the offline copy is complete.
 
-## How it was checked
+## What it is held to
 
-The original 32 chapters were reviewed against the book (two-way text diff plus page images), every study page was read against the book twice, and every crop was compared full-size with its page.
-
-The remaining chapters are fast builds from the book, with rendered table/figure checks; they are not lane-reviewed.
-
-Conventions on the pages:
-- *[sic — the book's own …]* marks a book misprint that the book itself contradicts elsewhere (e.g. units).
-- **Current practice (not the book):** one line under a statement that is faithful to the book but outdated; added only from a fetched, cited source. The book's answer stays, because the exam is drawn from the book.
+- It exists to help a doctor study with ease. That is the measure for every page ([CLAUDE.md](CLAUDE.md#by-eye-and-in-use)).
+- The book is canonical. A misprint shows the right word, and a dot tells what the book prints. Where practice has moved on, a **Current practice** box says what the exam expects and what is done now, with its source and year.
+- Every new or changed fact carries its source. Official past-paper questions keep the wording and the key of the printed paper.
 
 ## How it works
 
