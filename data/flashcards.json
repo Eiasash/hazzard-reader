@@ -4768,7 +4768,7 @@
     "id": "ch75-avr-triggers",
     "chapter": "75",
     "front": "Which findings make replacement appropriate in severe aortic stenosis even before symptoms become apparent?",
-    "back": "EF below 50% or planned cardiac surgery. With preserved EF, check exercise tolerance; low-risk severe high-gradient stenosis permits early replacement or close monitoring.",
+    "back": "EF below 50% or planned cardiac surgery. With preserved EF and normal exercise tolerance, the exam answer is follow-up; today early replacement is also accepted if procedural risk is low.",
     "page": 1152,
     "anchor": "exam-p1152-mcq-76fb4ce0edbbab9f1ac529f2",
     "questionIds": [
@@ -4848,7 +4848,7 @@
     "id": "ch75-mechanical-mitral",
     "chapter": "75",
     "front": "After mechanical mitral valve replacement, can aspirin or apixaban replace warfarin?",
-    "back": "No; use lifelong warfarin (INR target 3.0, range 2.5–3.5). Antiplatelets alone are inadequate and direct anticoagulants are unsuitable for mechanical valves.",
+    "back": "No; use lifelong warfarin (INR 2.5–3.5; today's target is 3.0). Antiplatelets alone are inadequate and direct anticoagulants are unsuitable for mechanical valves.",
     "page": 1161,
     "anchor": "exam-p1161-mcq-ca4ef9243406c07cf8276806",
     "questionIds": [
@@ -7904,7 +7904,7 @@
     "page": 1539,
     "anchor": "exam-p1539-mcq-22e94436a9815853eed097a3",
     "front": "Does a T-score of minus 2.1 by itself meet a parathyroid surgery criterion? What other skeletal finding matters?",
-    "back": "No; a vertebral fracture is the other skeletal criterion. Surgical criteria require T-score ≤-2.5 at any site (or medically suitable patients may elect surgery).",
+    "back": "No; a vertebral fracture is the other skeletal criterion. Surgical criteria require a T-score below −2.5 at any site (today −2.5 itself counts too), or medically suitable patients may elect surgery.",
     "questionIds": [
       "mcq-22e94436a9815853eed097a3"
     ]
@@ -8968,7 +8968,7 @@
     "page": 1672,
     "anchor": "ch104-stable-cdi",
     "front": "A stable 87-year-old develops diarrhea and a positive stool toxin on cefuroxime. Is stopping cefuroxime sufficient?",
-    "back": "No; stop cefuroxime and start oral fidaxomicin 200 mg BID or vancomycin 125 mg QID for 10 days (fidaxomicin lowers relapse).",
+    "back": "No; stop cefuroxime and start oral vancomycin 125 mg QID (the exam answer) or fidaxomicin 200 mg BID (now preferred, fewer relapses) for 10 days.",
     "questionIds": [
       "mcq-a7798f290b31f35764fbf6d8"
     ]
@@ -9757,7 +9757,7 @@
     "id": "ch81-gold-abe",
     "chapter": "81",
     "front": "In the current GOLD (Global Initiative for Obstructive Lung Disease) framework, which exacerbation history puts a patient in group E, and when may initial triple therapy be appropriate?",
-    "back": "One or more moderate/severe exacerbations in 12 months (group E). Use LABA plus LAMA, adding ICS if eosinophils ≥300 cells/µL or concomitant asthma.",
+    "back": "One or more moderate/severe exacerbations in 12 months (group E). The book starts with a LAMA alone; GOLD now starts LABA plus LAMA, adding ICS if eosinophils ≥300 cells/µL or concomitant asthma.",
     "page": null,
     "anchor": "p1253",
     "questionIds": [],
@@ -12967,7 +12967,7 @@
     "id": "ch99-study-recall-12",
     "chapter": "99",
     "front": "What is the eGFR contraindication for metformin, and how does current practice update SGLT-2 inhibitor eGFR cutoffs in CKD?",
-    "back": "Metformin: contraindicated eGFR <30 mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. [pp. 1576, 1578, 1580]",
+    "back": "Metformin: contraindicated eGFR <30 mL/min/1.73 m²; Hazzard also contraindicates SGLT-2 inhibitors below 30, whereas ADA/KDIGO start them at eGFR ≥20 and continue until dialysis or transplant for cardiorenal protection. [pp. 1576, 1578, 1580]",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-12"
@@ -20683,7 +20683,7 @@
     "id": "ch85-study-18",
     "chapter": "85",
     "front": "How is variceal rebleeding prevented?",
-    "back": "Current: nonselective beta-blocker, preferably carvedilol, plus band ligation (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (pp. 1334–1335)",
+    "back": "Exam: repeated band ligation alone (beta-blockers not established); now: ligation plus a nonselective beta-blocker, preferably carvedilol, and TIPS if bleeding recurs. (pp. 1334–1335)",
     "questionIds": [],
     "recallKeys": [
       "85s:18"
@@ -20696,7 +20696,7 @@
     "id": "ch85-study-19",
     "chapter": "85",
     "front": "When should secondary-prevention aspirin restart after a bleeding ulcer?",
-    "back": "Do not hold, or restart on day of endoscopic hemostasis (book: 1–3 days, up to 7 days, with long-term PPI); usually stop primary-prevention aspirin. (p. 1334)",
+    "back": "Exam: ideally within 1–3 days, certainly within 7 days, with a long-term PPI; now: do not stop it, or restart on the day of endoscopic hemostasis; usually stop primary-prevention aspirin. (p. 1334)",
     "questionIds": [],
     "recallKeys": [
       "85s:19"
@@ -20708,8 +20708,8 @@
   {
     "id": "ch85-study-20",
     "chapter": "85",
-    "front": "What is the current first-line H. pylori regimen when susceptibility is unknown?",
-    "back": "14-day bismuth quadruple therapy (alternatives if no penicillin allergy: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. Current regimen: ACG H. pylori treatment guideline. (p. 1328)",
+    "front": "Which first-line H. pylori regimen does the exam expect, and which is used now when susceptibility is unknown?",
+    "back": "Exam: PPI–clarithromycin–amoxicillin (or a nitroimidazole) for at least 7 days. Now: 14-day bismuth quadruple therapy, or without penicillin allergy 14-day rifabutin triple or vonoprazan dual therapy. Current regimen: ACG H. pylori treatment guideline. (p. 1328)",
     "questionIds": [],
     "recallKeys": [
       "85s:20"
@@ -22283,7 +22283,7 @@
     "id": "ch90-study-12",
     "chapter": "90",
     "front": "What should be assessed before zoledronic acid?",
-    "back": "Renal function and dental health, due to nephrotoxicity and jaw osteonecrosis; dose by creatinine clearance, check pre-dose creatinine, avoid in severe renal impairment. (p. 1418)",
+    "back": "Renal function and dental health, due to nephrotoxicity and jaw osteonecrosis; Hazzard makes renal insufficiency a contraindication, while the label lowers the dose by creatinine clearance and avoids only severe impairment. (p. 1418)",
     "questionIds": [],
     "recallKeys": [
       "90s:12"
@@ -22296,7 +22296,7 @@
     "id": "ch90-study-13",
     "chapter": "90",
     "front": "What does denosumab target, and what outcome did the comparison assess?",
-    "back": "RANK ligand; skeletal-related event prevention in metastatic castration-resistant disease; superior to zoledronic acid in delaying the first event (Hazzard says noninferior), with similar survival. (p. 1418; Fizazi, Lancet 2011)",
+    "back": "RANK ligand; skeletal-related event prevention in metastatic castration-resistant disease; noninferior to zoledronic acid in Hazzard, and in the trial itself superior in delaying the first event, with similar survival. (p. 1418; Fizazi, Lancet 2011)",
     "questionIds": [],
     "recallKeys": [
       "90s:13"
