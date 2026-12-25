@@ -289,6 +289,12 @@ window.HazzardRouter=(()=>{
     }
     return render(url,activeState,false,force,activeState?.hazzardSnapshot||null);
   }
+  // The outgoing snapshot records the actual tab, even when its URL had no focus.
+  function fromRevision(chapter){
+    const prior=trail.entries[trail.cursor-1]?.snapshot;
+    return prior?.view==='reader'&&prior.mode==='study'&&prior.cid===chapter&&
+      !prior.pane&&prior.summaryMode==='quick';
+  }
   function canBack(){
     if(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'))return false;
     return trail.cursor>0;
@@ -372,7 +378,7 @@ window.HazzardRouter=(()=>{
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
     return render(new URL(location.href),history.state,false,false,initialSnap);
   }
-  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,stepBackInsideSet,finishedSet,ensureParent,leaveSet,returnTo,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
+  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,fromRevision,back,forward,stepBackInsideSet,finishedSet,ensureParent,leaveSet,returnTo,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
 })();
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {

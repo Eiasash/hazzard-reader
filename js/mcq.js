@@ -1145,32 +1145,40 @@ window.HazzardMCQ = (() => {
     }
     return {total:list.length,done,right,misses,pending};
   }
-  // A save or a stale list is not permission to repeat a correct answer.
-  // A closed mistake stays closed on the wording that was graded.
-  function readyForPractice({rows,answers,allowDue=true,redo=false,unansweredOnly=false}){
-    if(redo)return rows;
-    if(unansweredOnly)return unanswered(rows,answers);
-    const grades=answers??readStore().answers;
-    const review=allowDue?HazzardReview.read().items:null,today=HazzardReview.day();
+  // Compare the precise answer time with the minute-resolution log. The
+  // checked answer breaks ties, including a retry in the same minute.
+  function latestGrades(grades){
     const log=mergeLog(emptyLog(),rawValue(LOG_KEY,validLog,emptyLog)).items;
-    return rows.filter(q=>{
+    return q=>{
       const id=currentId(q.id),raw=grades instanceof Map?grades.get(id):grades[id];
-      if(HazzardChanged.rewritten(q,raw))return true;
+      if(HazzardChanged.rewritten(q,raw))return null;
       const entries=log[id]||[],a=standing(q,raw,entries);
       const last=entries.findLast(e=>e[4]==='answer'&&!e[5]&&e[1]!=='u');
-      // A logged grade survives changed choices and old backups with no answer row.
-      const right=last&&(!a?.checked||last[0]>Math.floor(a.at/60000))?last[1]==='c':
-        a?.checked&&(a.right??q.accepted?.includes(a.selected));
-      return !right||allowDue&&HazzardReview.isDue(HazzardReview.withGradeTime(review[id],raw),today);
+      if(last&&(!a?.checked||last[0]>Math.floor(a.at/60000)))return last[1];
+      if(!a?.checked)return null;
+      return (a.right??q.accepted?.includes(a.selected))?'c':'w';
+    };
+  }
+  // A save or a stale list is not permission to repeat a correct answer.
+  function readyForPractice({rows,answers,allowDue=true,redo=false,unansweredOnly=false,lastWrong=false}){
+    if(redo)return rows;
+    if(unansweredOnly)return unanswered(rows,answers);
+    const grades=answers??readStore().answers,latest=latestGrades(grades);
+    if(lastWrong)return rows.filter(q=>latest(q)==='w');
+    const review=allowDue?HazzardReview.read().items:null,today=HazzardReview.day();
+    return rows.filter(q=>{
+      if(latest(q)!=='c')return true;
+      const id=currentId(q.id),raw=grades instanceof Map?grades.get(id):grades[id];
+      return allowDue&&HazzardReview.isDue(HazzardReview.withGradeTime(review[id],raw),today);
     });
   }
   // The one question-set picker: every set is a kind with its options, and every kind uses the same rules (servable,
   // answered, the seeded draw, shuffle). Returns ids, or a review batch for the review kinds.
   // Count the rows the draw can offer now, retaining the distinction between
   // an exhausted set and an unanswered variant held until the next day.
-  function setAvailability({rows,answers,redo=false,retry=false,allowDue=false,weakDrill=false}){
+  function setAvailability({rows,answers,redo=false,retry=false,allowDue=false,weakDrill=false,lastWrong=false}){
     if(weakDrill)rows=rows.filter(inSyllabusMix);
-    const eligible=redo?rows:retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers);
+    const eligible=redo?rows:retry?readyForPractice({rows,answers,allowDue,lastWrong}):unanswered(rows,answers);
     const available=onePerDecision(eligible);
     // A fully graded set can still have fewer questions to redo today.
     // A sibling in another chapter may even block the whole redraw.
@@ -1183,7 +1191,8 @@ window.HazzardMCQ = (() => {
     setRows:options=>setAvailability(options).available,
     ready:options=>onePerDecision(readyForPractice(options)),
     // Keep the menu order and row identities, even for grouped and linked questions.
-    menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf):rows,
+    menu:({rows,unansweredOnly,answers,questionOf,lastWrong})=>lastWrong?readyForPractice({rows,answers,lastWrong}):
+      unansweredOnly?unanswered(rows,answers,questionOf):rows,
     // A current wording without a grade is eligible for Today and Next.
     todayNew:({candidates,count,day,run,topics,weakSlots,prior})=>drawTodayNew(candidates.filter(dailyEligible),count,day,run,topics,weakSlots,prior),
     // Take a short sitting only from unfilled Today slots. Its existing
@@ -1210,13 +1219,18 @@ window.HazzardMCQ = (() => {
     todayBatch:({items,session})=>dailyReviewBatch(items,session),
     // Next draws up to 30, including practice wordings that have yet to be answered.
     next:({items,topics})=>drawNext(items,topics),
-    // Clear overdue: every overdue review, yesterday's misses first, then oldest due.
+    // Clear overdue uses the complete queue behind the Practice count.
     overdue:({items})=>HazzardReview.overdueBatch(items),
     // Normal starts draw unanswered questions. A retry draws open work only (misses, and with allowDue
     // a saved question due again). Only an explicit Redo may draw every question again.
     set:options=>{
       const {size=0,redo=false}=options,{available:open,held,redoCount}=setAvailability(options);
-      const ids=shuffle(open).map(q=>q.id);
+      const draw=shuffle(open);
+      if(options.unansweredFirst&&!redo){
+        const fresh=new Set(unanswered(draw,options.answers));
+        draw.sort((a,b)=>Number(fresh.has(b))-Number(fresh.has(a)));
+      }
+      const ids=draw.map(q=>q.id);
       return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length,held,redoCount:size>0?Math.min(size,redoCount):redoCount};
     },
     // Review mistakes and a test's Retry missed: the set's misses, in the set's order.

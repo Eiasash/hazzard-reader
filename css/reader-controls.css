@@ -10,7 +10,7 @@
   display:flex;align-items:center;flex-wrap:wrap;gap:0 4px;
   min-inline-size:0;max-inline-size:100%;padding:0;border:0;background:none;
 }
-body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswered],
+body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswered],button[data-picture],
   .directory-topic-line,.reading-toggle,
   a.reading-asked,.exam-count-toggle,.asked-question-links a,#companionReopen,
   #tableViewer .table-views button):not([hidden]) {

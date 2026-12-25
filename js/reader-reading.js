@@ -77,6 +77,7 @@ function readingToggle(chapter){
 function chapterNavigation(mcq){
   const {cid,copy,currentMode}=host;
   $('#reader .chapter-nav.endcap')?.remove();
+  copy.querySelector('.revision-return')?.remove();
   const base=cid==='laws'?'law':cid==='articles'?'articles':cid.replace(/s$/,''),chapter=orderedChapters.find(c=>String(c.number)===base);
    const title=$('#chapterHeaderTitle');
    $('#chapterSyllabus').textContent=HazzardChapterLabel.syllabus(base);
@@ -1241,13 +1242,17 @@ function goToPlace(p,exact=false){
 // Resolve an explicit destination before the first visible frame. A timer
 // after navigation can both save the wrong scroll position and undo a swipe.
 async function landAtRoute(url,state,back,snap=null,reload=false){
-  if(!url.hash||back||reload)return landAtSource(url,state,back,snap,reload);
   const article=host.copy;
-  article.dataset.restoringPlace='';
-  try{
-    await document.fonts.ready;
-    if(article===host.copy&&location.href===url.href)await landAtSource(url,state,back,snap,reload);
-  }finally{delete article.dataset.restoringPlace;}
+  if(!url.hash||back||reload)await landAtSource(url,state,back,snap,reload);
+  else{
+    article.dataset.restoringPlace='';
+    try{
+      await document.fonts.ready;
+      if(article===host.copy&&location.href===url.href)await landAtSource(url,state,back,snap,reload);
+    }finally{delete article.dataset.restoringPlace;}
+  }
+  if(article===host.copy&&location.href===url.href&&article.dataset.summaryMode==='full'&&router.fromRevision(host.cid))
+    HazzardSections.revisionReturn(article,routeAnchor(url));
 }
 async function landAtSource(url,state,back,snap,reload){
   const h=routeAnchor(url);let done=url.searchParams.get('chapterTop')==='1';
@@ -1545,6 +1550,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     else if(id==='articles')host.companion?.renderCompanionState({hidden:true,reopenHidden:true});
     if(host.media?.zoom.open)host.media.zoom.close();
     $('#reader .chapter-nav.endcap')?.remove();
+  copy.querySelector('.revision-return')?.remove();
     host.requestedChapter=id;host.chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||HazzardHealth.trouble.chapterUnavailable):resolvedTitle;
     if(reading)host.lastChapterContext=baseChapterId(id);
     host.lastReaderY=0;host.lastReadingAnchor=null;

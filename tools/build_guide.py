@@ -170,7 +170,7 @@ def steps(page, url):
     go('?practice=1')
     page.locator('#openStatistics').wait_for()
     yield ('Start Today',
-           'Today brings 15 new questions, mixed from past exams and practice, and the reviews that are due: up to 15, or 30 when some are overdue. Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. When two counts appear, Now shows what you can start today and Total includes every question in that chapter.',
+           'Today brings 15 new questions, mixed from past exams and practice, and the reviews that are due: up to 15, or 30 when some are overdue. Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Overdue reviews to start with the oldest. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. When two counts appear, Now shows what you can start today and Total includes every question in that chapter.',
            292, [control('.practice-today [data-review-link]')])
 
     control('#openStatistics').click()
@@ -180,7 +180,7 @@ def steps(page, url):
     page.locator('.directory-start:visible').wait_for()
     assert only.get_attribute('aria-pressed')=='true'
     yield ('Find questions you haven’t answered',
-           'In Practice, tap Questions & progress. The question list is open under your score. Choose past exams, practice questions or both. Open Topics to choose whole groups or individual chapters. Tap Done. You can also filter by track or exam sitting. Tap Not answered, then Start questions. Saved and Weak spots each show a separate list.',
+           'In Practice, tap Questions & progress. The question list is open under your score. Choose past exams, practice questions or both. Open Topics to choose whole groups or individual chapters. Tap Done. You can also filter by track or exam sitting. Tap Not answered, then Start questions. With picture alone starts ten questions with pictures, unanswered ones first. Last try wrong lets you retry a question until you get it right. Saved and Weak spots each show a separate list.',
            HEIGHT, [only, control('.directory-start')])
 
     go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
@@ -248,7 +248,7 @@ def steps(page, url):
     first=page.get_by_role('button',name='Learn 10 new cards')
     first.wait_for()
     yield ('Review flashcards',
-           'In Practice, open Flashcards. If nothing is due, tap Learn 10 new cards. Recall the answer before you tap Show answer. Then choose Again or Got it.',
+           'In Practice, open Flashcards. Tap the count at the top to review up to ten due cards, oldest first. If nothing is due, tap Learn 10 new cards. Recall the answer before you tap Show answer. Then choose Again or Got it.',
            303, [(first,'above-right')])
     first.click()
     page.locator('#flashcardReveal:visible').click()
@@ -279,7 +279,7 @@ def steps(page, url):
     go('?chapter=43s&focus=revision')
     page.locator('#chapterHeader .chapter-switch').wait_for()
     yield ('Read a chapter',
-           'Choose a chapter in Chapters. Start with Revision for the main points. Tap Summary for more detail, Book for the full text or Questions to practise. Sections at the bottom lists the headings of the page.',
+           'Choose a chapter in Chapters. Start with Revision for the main points. Tap Summary for more detail, Book for the full text or Questions to practise. When you open Summary from Revision, tap Back to Revision at the end of the section to return to your line. Sections at the bottom lists the headings of the page.',
            310, [(page.locator('#chapterHeader .chapter-switch a',has_text='Summary').first,'above')])
 
     go('?chapter=75s&focus=full')

@@ -377,7 +377,13 @@ def generate(out, paths):
     # Share the official sitting directory with the chooser. Question bodies are
     # fetched only for the sitting the reader actually opens.
     sittings = {}
+    # Keep the directory independent of the question bodies. As in questionImagesHTML,
+    # older questions without a cut point put every picture before the choices.
+    compact["stemImages"] = {}
     for question in json.loads((src / "data/mcq/all.json").read_text(encoding="utf-8")):
+        count = question.get("stemImageCount", len(question.get("images", [])))
+        if count and question["id"] in positions:
+            compact["stemImages"][positions[question["id"]]] = count
         if question["kind"] == "past" and question.get("examNumber"):
             sitting = question["t"].rsplit("-", 1)[0]
             sittings.setdefault(sitting, []).append(clean_question(question))

@@ -7,6 +7,7 @@ window.HazzardFlashcards = (() => {
     const raw = record.due || HazzardReview.plus(HazzardReview.day(record.at), HazzardReview.STEPS[0]);
     return HazzardReview.effectiveDue ? HazzardReview.effectiveDue(raw, record.at, today) : raw;
   }
+  const DUE_LIMIT=10;
   const dailyVisitKey='hazzard-today-cards:'+location.pathname;
   let dailyVisit=null;
   function dailyState(){
@@ -20,13 +21,18 @@ window.HazzardFlashcards = (() => {
     try{sessionStorage.setItem(dailyVisitKey,JSON.stringify(dailyVisit));}catch{}
   }
   const dailyRoute=()=>new URL(location.href).searchParams.get('daily')==='1';
+  // The Flashcards line and the invitation after Today use the same dates.
+  // Today keeps its original ten-card allowance and its own saved selection.
+  function dailyProgress(cards,records,today){
+    const due=cards.filter(({id})=>records[id]&&!records[id].removed&&dueDay(records[id],today)<=today)
+      .sort((a,b)=>dueDay(records[a.id],today).localeCompare(dueDay(records[b.id],today))).map(c=>c.id);
+    const done=Object.values(records).filter(r=>!r.removed&&r.grade!=='new'&&r.at>0&&HazzardReview.day(r.at)===today).length;
+    return {due,done};
+  }
   async function dailyCards(){
-    const {cards}=await index(),records=gradesFor(cards),plan=dailyState(),now=plan.day;
-    const due=[...cards,...personalCards(records)].filter(card=>records[card.id]&&!records[card.id].removed&&dueDay(records[card.id])<=now);
-    const ids=new Set(due.map(card=>card.id));
-    const gradedToday=Object.values(records).filter(r=>!r.removed&&r.grade!=='new'&&r.at>0&&HazzardReview.day(r.at)===now).length;
-    const selection=plan.ids||due.slice().sort((a,b)=>dueDay(records[a.id]).localeCompare(dueDay(records[b.id]))).slice(0,Math.max(0,10-gradedToday)).map(c=>c.id);
-    return selection.filter(id=>ids.has(id));
+    const {cards}=await index(),records=gradesFor(cards),plan=dailyState();
+    const {due,done}=dailyProgress([...cards,...personalCards(records)],records,plan.day);
+    return plan.ids?plan.ids.filter(id=>due.includes(id)):due.slice(0,Math.max(0,DUE_LIMIT-done));
   }
   async function dailyHook(){
     const plan=dailyState();
@@ -238,6 +244,15 @@ window.HazzardFlashcards = (() => {
      pane.querySelector('.flash-screen-title').textContent=daily?'Today':'Flashcards';
      pane.setAttribute('aria-label',daily?'Today':'Flashcards');
     element('flashcardOrder').hidden=daily;hookHost.hidden=!daily||!!card;
+    const line=element('flashcardToday');
+    line.hidden=daily;
+    if(!daily){
+      const {due,done}=dailyProgress(catalog,records,HazzardReview.day());
+      line.hidden=!due.length&&!done;
+      line.disabled=!due.length;
+      line.textContent=(due.length+done)+' due today · '+done+' done · '+due.length+' left';
+      line.onclick=()=>restart('due',due.slice(0,DUE_LIMIT),'all');
+    }
     if(daily&&!card)showDailyHook(hookHost).catch(error=>showError(HazzardHealth.plain(error,HazzardHealth.trouble.hooks)));
     article.hidden = !card;
     completion.hidden = !!card;
@@ -368,6 +383,7 @@ window.HazzardFlashcards = (() => {
     requested = null;
     if (isRequested || saved&&!keepDeck(saved)) lastUndo = null;
     session = null;
+    element('flashcardToday').hidden=true;
     element('flashcardCount').textContent = 'Opening flashcards…';
     element('flashcardArticle').hidden = element('flashcardCompletion').hidden = element('dailyMemoryHook').hidden = true;
     const undoBar = element('flashcardUndo');
@@ -410,7 +426,7 @@ window.HazzardFlashcards = (() => {
         if(next.cardId&&inDeck.has(next.cardId))ids=[next.cardId,...ids.filter(id=>id!==next.cardId)];
         ids=ids.slice(0,10);
       }
-      if(next.order==='due'&&!dailyRoute())ids=ids.slice(0,10);
+      if(next.order==='due'&&!dailyRoute())ids=ids.slice(0,DUE_LIMIT);
       if(daily){
         const remaining=await dailyCards(),plan=dailyState();
         if(request!==currentRequest||!isShowing())return;
@@ -437,9 +453,9 @@ window.HazzardFlashcards = (() => {
     }
   }
 
-  function restart(order, ids) {
+  function restart(order, ids, scope=session?.scope || history.state?.hazzardFlashcards?.scope || 'all') {
     lastUndo = null;
-    requested = {scope: session?.scope || history.state?.hazzardFlashcards?.scope || 'all', order, ids, day:HazzardReview.day()};
+    requested = {scope, order, ids, day:HazzardReview.day()};
     show();
   }
 
@@ -533,7 +549,8 @@ window.HazzardFlashcards = (() => {
     pane.dataset.title = 'Flashcards';
     pane.dataset.readerMetadata = 'flashcards';
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
-      pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button></div>' +
+      pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1>' +
+      '<button type="button" id="flashcardToday" hidden></button><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button></div>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +

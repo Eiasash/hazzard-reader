@@ -49,6 +49,11 @@ body #mcqViewport .today-reset button {
 .sim-confirm button+button {margin-inline-start:8px}
 .mcq-page:has([data-mcq="start"]) h2 {margin:1em 0 .4em;font:600 var(--type-control)/1.4 var(--ui)}
 #flashcardView #flashcardFront {font:600 var(--type-body)/1.45 var(--ui);margin:.2em 0 .8em}
+#flashcardView #flashcardToday {
+  align-self:flex-start;flex:none;min-height:44px;padding:0;border:0;background:none;
+  font:500 var(--type-label)/1.4 var(--ui);color:var(--accent);text-align:start;
+}
+#flashcardView #flashcardToday:disabled {color:var(--muted);opacity:1}
 #flashcardView #flashcardCount {margin-block:.6em;color:var(--muted);font:400 var(--type-label)/1.45 var(--ui)}
 #flashcardView #flashcardAnswer {border-top:1px solid var(--rule);padding-top:.15em}
 #flashcardView [data-flash-grade=know]:enabled,.sim-page button[type=submit]:not(.sitting-row),.mcq-page [data-mcq=start] {color:var(--on-accent);background:var(--action-fill,var(--accent));border-color:var(--accent);text-align:center}

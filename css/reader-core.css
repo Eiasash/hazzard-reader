@@ -370,6 +370,11 @@ body #mcqViewport .today-reset button {
 .sim-confirm button+button {margin-inline-start:8px}
 .mcq-page:has([data-mcq="start"]) h2 {margin:1em 0 .4em;font:600 var(--type-control)/1.4 var(--ui)}
 #flashcardView #flashcardFront {font:600 var(--type-body)/1.45 var(--ui);margin:.2em 0 .8em}
+#flashcardView #flashcardToday {
+  align-self:flex-start;flex:none;min-height:44px;padding:0;border:0;background:none;
+  font:500 var(--type-label)/1.4 var(--ui);color:var(--accent);text-align:start;
+}
+#flashcardView #flashcardToday:disabled {color:var(--muted);opacity:1}
 #flashcardView #flashcardCount {margin-block:.6em;color:var(--muted);font:400 var(--type-label)/1.45 var(--ui)}
 #flashcardView #flashcardAnswer {border-top:1px solid var(--rule);padding-top:.15em}
 #flashcardView [data-flash-grade=know]:enabled,.sim-page button[type=submit]:not(.sitting-row),.mcq-page [data-mcq=start] {color:var(--on-accent);background:var(--action-fill,var(--accent));border-color:var(--accent);text-align:center}
@@ -1538,6 +1543,11 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
 @media(width < 700px){
   .cram-numbers table.phone-records.card-single-field tr>[data-field]::before {content:none}
 }
+#reader #copy .revision-return {
+  display:block;min-height:44px;margin:0;padding:0;border:0;background:none;color:var(--accent);
+  font:500 var(--type-label)/1.4 var(--ui);text-align:start;text-decoration:underline;text-underline-offset:.16em;
+}
+#questions .question-modes .directory-count {flex:1 1 10em;margin:0;text-align:end;text-wrap:balance}
  .question-filters {display:grid;gap:2px;margin-block:var(--s1)}
  .directory-sitting,.test-length {display:flex;align-items:center;gap:var(--s2);min-block-size:var(--tap-min);margin:0}
  .directory-sitting {justify-content:space-between;font:600 var(--filter-type)/1.3 var(--ui)}
@@ -2256,7 +2266,7 @@ body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table:no
   display:flex;align-items:center;flex-wrap:wrap;gap:0 4px;
   min-inline-size:0;max-inline-size:100%;padding:0;border:0;background:none;
 }
-body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswered],
+body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswered],button[data-picture],
   .directory-topic-line,.reading-toggle,
   a.reading-asked,.exam-count-toggle,.asked-question-links a,#companionReopen,
   #tableViewer .table-views button):not([hidden]) {

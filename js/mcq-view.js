@@ -181,7 +181,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // A practice set (Start questions, a chapter's Asked link, a Weak spots topic row): built once per start
     // by the picker (HazzardMCQ.pick 'set': unanswered only, or Redo these; fresh order) and kept for this sitting in history.
     const practiceSetRun=!mockMode&&!todayMode&&params.get('set')==='1';
-    // setOpenWork: the Saved and Weak spots filters start open work, as the Questions panel counts it.
+    // Start and reconcile the same work the directory counted.
     let setPool=null,emptySet=null,setOpenWork={allowDue:false,unansweredOnly:params.get('unanswered')==='1'};
     const browsing=!mockMode&&!todayMode&&!conceptsMode&&!conceptCardId&&readerListRequest(params)&&
       (params.has('browse')||!bankMode||(!history.state?.mcqView?.id&&!history.state?.hazzardPracticeTab?.id&&
@@ -1623,7 +1623,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
              const weak=selection.mode==='weak'?await directory.weakSpots(candidates,selection,directoryMembers,answers):null;
              if(lifetime.signal.aborted)return;
              const rows=directory.selected(candidates,selection,directoryMembers,null,answers,weak?.ids);
-             if(directoryRun){setPool=rows;setOpenWork=directory.openWork(selection.mode);}
+             if(directoryRun){setPool=rows;setOpenWork=directory.openWork(selection);}
              else{directoryRows=rows;HazzardScreenResume.keep({directorySession:rows.map(q=>q.id)});}
            }
         }
