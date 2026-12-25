@@ -74,6 +74,18 @@ Fibromyalgia patients are likely to describe a wide variety of nonmusculoskeleta
 
 ![Table 103-1](hazzard8e_ch103_table-103-1_p1646.webp)
 
+**Table 103-1 - Comparison of fibromyalgia diagnostic criteria**
+
+| CRITERIA | ACR 1990 | ACR 2011 MODIFIED | ACR 2011 WITH 2016 PROPOSED CHANGES | ACTTION-APS TAXONOMY INITIATIVE (AAPT) |
+|---|---|---|---|---|
+| Duration of symptoms | ≥ 3 months | ≥ 3 months | ≥ 3 months | ≥ 3 months for pain and fatigue/sleep |
+| Pain | 11/18 tender points on exam | Widespread pain index (WPI) | WPI and generalized pain (pain in ≥ 4 of 5 body regions: upper left, upper right, lower left, lower right, and axial) | ≥ 6 of 9 pain site of map (head, left arm, right arm, chest, abdomen, upper back, lower back/buttocks, left leg, right leg) |
+| Fibromyalgia Symptom (FS) score (widespread pain index and symptom severity score [SSS] of non-musculoskeletal symptoms such as headache, depression, fatigue, and abdominal pain) | Not used as part of ACR 1990 criteria | WPI score ≥ 7 and SSS ≥ 5 or WPI score 4–6 and SSS ≥ 9 | WPI score ≥ 7 and SSS ≥ 5 or WPI score 4–6 and SSS ≥ 9 | Not used as part of the AAPT criteria |
+| Fatigue/sleep | Not used as part of ACR 1990 criteria | Not used as part of ACR 2011 modified criteria | Not used as part of 2016 criteria | Moderate to severe sleep problems or fatigue |
+| Comments | Pain not attributable to another cause | Pain not attributable to another cause | Diagnosis of fibromyalgia valid regardless of other diagnoses | Additional features support diagnosis but not required (tenderness, cognitive problems, muscle stiffness, environmental sensitivities, hypervigilance) |
+
+*Reproduced with permission from Bair MJ, Krebs EE. Fibromyalgia, Ann Intern Med. 2020;172(5):ITC33-ITC48.*
+
 *[sic — the book's own Figures 103-1 (p1645) and 103-2 (p1652), like the 2010 original (Wolfe 2010), give WPI 3–6 with SS ≥ 9 for the 2010/2011 criteria; the 4–6 band belongs to the 2016 revision only]*
 
 <p data-content-block="how-to-read"><strong>How to read the comparison of fibromyalgia diagnostic criteria</strong></p>
@@ -100,6 +112,44 @@ The practitioner should review all medications when assessing the older adult wi
 
 ![Table 103-2](hazzard8e_ch103_table-103-2_p1647.webp)
 
+**Table 103-2 - Fibromyalgia-associated symptoms and disorders**
+
+| |
+|---|
+| **Musculoskeletal** |
+| Stiffness |
+| Sensation of joint swelling |
+| **Nonmusculoskeletal** |
+| Fatigue |
+| Difficulty sleeping |
+| Dysesthesias |
+| Paresthesias |
+| Depression |
+| Anxiety |
+| Stress |
+| Dyspnea |
+| Palpitations |
+| Difficulty concentrating |
+| Tinnitus |
+| Dizziness |
+| Vertigo |
+| Pelvic pain |
+| Restless leg syndrome |
+| **Chronic overlapping pain conditions that may co-occur with fibromyalgia** |
+| Vulvodynia |
+| Temporomandibular disorders |
+| Myalgic encephalomyelitis/chronic fatigue syndrome |
+| Irritable bowel syndrome |
+| Interstitial cystitis/painful bladder syndrome |
+| Endometriosis |
+| Chronic tension-type headache |
+| Chronic migraine headache |
+| Chronic low back pain |
+| **Associated rheumatological disorders** |
+| Systemic lupus erythematosus |
+| Rheumatoid arthritis |
+| Sjögren syndrome |
+
 ## TREATMENT
 
 A variety of pharmacologic and nonpharmacologic interventions are available for the treatment of fibromyalgia. There are not first-line fibromyalgia treatments, and evidence-based guidelines vary. Most experts agree that effective treatment starts with patient education and integrates both pharmacologic and nonpharmacologic therapies, as illustrated in Figure 103-2. Although the response is likely to be modest, we have successfully employed a number of management approaches in our older adult patients with fibromyalgia. Patients may benefit from treatment with antidepressants and some antiseizure medications, especially if they report associated symptoms such as disrupted sleep, depression, and/or anxiety (Table 103-6). Experts recommend a tailored treatment approach that addresses the patient’s most bothersome symptoms.
@@ -118,9 +168,40 @@ Practitioners may favor SNRIs compared to TCAs for fibromyalgia as they have few
 
 ![Table 103-3](hazzard8e_ch103_table-103-3_p1648.webp)
 
+**Table 103-3 - Proposed mechanisms in fibromyalgia pathogenesis**
+
+| PROPOSED MECHANISM | SUPPORTIVE EVIDENCE IN FIBROMYALGIA PATIENTS VERSUS CONTROLS | COMMENTS |
+|---|---|---|
+| *Peripheral tissue abnormalities* | Minimal evidence to support peripheral mechanisms | |
+| Muscle | High muscle nitric acid *[sic: nitric oxide]* levels | High nitric acid may be associated with increased cell death |
+| | Low muscle phosphocreatine and ATP. Increased muscle substance P, DNA fragmentation, interleukin-1, and perfusion deficits | May suggest abnormal muscle metabolism in fibromyalgia patients |
+| Peripheral nerve | Reduced epidermal nerve fiber density on skin biopsy | Reduced nerve density similar to that found in small fiber neuropathy. Nonspecific finding and relationship to pain is unclear |
+| *Sensitization and pain amplification* | Abnormalities of pain processing are well established in fibromyalgia | See Phillips and Clauw, Sluka and Clauw, and Sarzi-Puttini et al. references in Further Reading section |
+| Peripheral sensitization | Increased neuronal excitability and nociceptive fields | Contributes to peripheral pain sensitization |
+| Central sensitization | Increased pain sensitivity after repeated exposure to noxious stimuli | Increased pain after repeated exposure to painful stimuli is known as “windup” or temporal summation and is an example of central sensitization.<br>Diminished endogenous pain inhibition also contributes to sensitization |
+| *Neuroendocrine and autonomic abnormalities* | Dysregulation of the hypothalamic-pituitary axis (HPA) and autonomic system | |
+| Neuroendocrine abnormalities | Abnormal levels of ACTH and cortisol | HPA may be less responsive to stress in fibromyalgia patients compared to controls |
+| Autonomic system abnormalities | Abnormal heart rate variability and peripheral blood flow suggesting high levels of sympathetic activity<br>Attenuated orthostatic challenge and cold pressor response suggests sympathetic dysfunction<br>Reduced plasma and CSF catecholamines | Autonomic nervous system dysregulation is also found in disorders that overlap with fibromyalgia, ie, chronic fatigue syndrome, interstitial cystitis and irritable bowel syndrome |
+| *Functional imaging of pain* | Functional imaging demonstrates central nervous system involvement in fibromyalgia | |
+| Functional MRI | Increased activation in the anterior cingulate cortex, insula, and secondary somatosensory cortex | Functional MRI demonstrates increased blood flow after exposure to noxious, positive and negative stimuli |
+| Voxel-based morphology | Decreased gray matter volume in areas involved in pain processing | Reduced gray matter volume found in a variety of chronic pain disorders and is similar to that found in the aging process |
+| | | Reduced brain volume may reflect abnormal pain processing and cognitive function |
+| SPECT scanning | Reduced blood flow in selective brain regions | |
+| *Genetics* | Suggests fibromyalgia is a heritable disorder<br>Familial aggregation, ie, siblings 14× as likely to develop fibromyalgia<br>Lower pain threshold in first-degree relatives of fibromyalgia patients<br>Linkage to chromosome 17<br>Genetic polymorphisms in promoter region of the serotonin transporter gene (5HTT)<br>Epigenetic changes such as histone modification and DNA methylation | Epigenetic changes are modifications of DNA without alteration of DNA sequence<br>These changes are believed to occur as a response environmental stress such as childhood abuse |
+
 <a id="p1649"></a>**[p. 1649]**
 
 ![Table 103-4](hazzard8e_ch103_table-103-4_p1649.webp)
+
+**Table 103-4 - Sleep abnormalities in fibromyaglia**
+
+| FINDINGS | COMMENTS |
+|---|---|
+| Insomnia | Delayed sleep onset in fibromyalgia patients versus controls. Sleep hygiene education may be helpful, ie, keeping regular schedules, eliminating daytime naps, establishing a restful sleep environment, and excluding caffeine |
+| Frequent awakenings | Overall sleep time reduced in fibromyalgia patients |
+| Abnormalities of sleep architecture<br>Alpha intrusion | Alpha waves (usually present in light sleep) are present during slow wave, deep sleep<br>Alpha intrusion may be associated with reduced growth hormone and insulin growth factor production |
+| Rapid eye movement sleep (REM) deficiency | REM sleep considered restorative sleep |
+| Increased prevalence of primary sleep disorders<br>Sleep apnea<br>Restless legs syndrome<br>Periodic limb movement disorders | Recommend screening and diagnostic polysomnography if needed |
 
 We recommend starting duloxetine at 20 mg daily and increasing to 60 mg slowly over at least several weeks. If the practitioner decides to discontinue the drug, this also must be done slowly to avoid SNRI withdrawal syndrome. We recommend slowly decreasing the dose by no more than 50% at 1 to 2 weeks intervals. Standard recommendations for milnacipran are to start with 12.5 mg daily and slowly titrate to 50 mg bid. The authors of this chapter do not prescribe milnacipran for older adults because of lack of data in this age group.
 > Current practice (not the book): the duloxetine label starts fibromyalgia treatment at 30 mg once daily for 1 week, then 60 mg, and advises avoiding duloxetine with glomerular filtration rate below 30 mL/min (Beers: creatinine clearance below 30 mL/min); the milnacipran label halves the maintenance dose to 25 mg twice daily at creatinine clearance 5–29 mL/min and does not recommend it in end-stage renal disease — Cymbalta label, 2023; Savella label, 2025; AGS Beers Criteria, 2023.
@@ -149,6 +230,24 @@ Nonpharmacologic therapies for fibromyalgia include cognitive-behavioral techniq
 
 ![Table 103-5 continued](hazzard8e_ch103_table-103-5-continued_p1651.webp)
 
+**Table 103-5 - Differentiation of osteoarthritis from other common rheumatologic disorders: history, physical examination, and other diagnostic features**
+
+| DISORDER | HISTORY: AM STIFFNESS | HISTORY: LOCATION OF PAIN | PHYSICAL EXAMINATION: SYNOVITIS | PHYSICAL EXAMINATION: EXTRASYNOVIAL DISEASE | OTHER DIAGNOSTIC FEATURES/COMMENTS |
+|---|---|---|---|---|---|
+| Osteoarthritis | Generally short-lived, eg, < 30 min | Weight-bearing appendicular joints, cervical and lumbar spine, DIPs, PIPs, and first CMC. MCP and wrist involvement go against OA | Absent or mild | None related to arthritis itself | Since OA is ubiquitous in older adults, x-rays should be used to rule out other disorders, not to diagnose OA. |
+| Pseudogout | Pseudorheumatoid pattern may be associated with prolonged AM stiffness | Knee and wrist are most common locations; disease is often symmetrical | Acute flares are intensely inflammatory | Chondrocalcinosis on x-rays; eye deposits, bursitis, tendonitis, carpal, and cubital tunnel syndromes may occur<br>Tophaceous soft tissue deposits uncommon | Chondrocalcinosis may be asymptomatic. Identification of intracellular CPPD crystals offers a definitive diagnosis in acute flares.<br>Acute and chronic forms occur. |
+| Gout | Pseudorheumatoid pattern may be associated with prolonged AM stiffness | Joints of the lower extremities are most often involved, especially first MTP; disease is typically asymmetrical | Acute flares are intensely inflammatory | Tophi may deposit in soft tissues | Hyperuricemia may be asymptomatic. Serum uric acid cannot diagnose gout. Identification of intracellular monosodium urate monohydrate crystals offers a definitive diagnosis in acute flares. |
+| Rheumatoid arthritis | Prolonged, eg, > 30 min. Duration of stiffness is used as one parameter of disease activity | Any synovial joint. The lumbar spine is typically spared. | Present | Not uncommon; rheumatoid nodules can develop in soft tissues. Many other possible manifestations including anemia, vasculitis (skin lesions, peripheral neuropathy, pericarditis, visceral arteritis, palpable purpura), pulmonary disease, etc | Patients may be seronegative.<br>If disease is suspected, patient should promptly be referred to a rheumatologist to retard disease progression. |
+| Systemic lupus erythematosus | Not a prominent feature | Depends on tissues involved—may or may not be limited to joints. Comorbid fibromyalgia is not uncommon | Generally absent; arthralgias are more common than arthritis | Common—eg, anemia, skin rash, pleuritis, peritonitis, pericarditis, nephritis, meningitis, etc | Anyone with suspected SLE should promptly be referred to a rheumatologist. |
+| Fibromyalgia syndrome | Generally short-lived, eg, < 30 min | Typically diffuse. Worst symptoms often involve the axial skeleton | Absent<br>Joints themselves are not involved, although patients experience pain in joints and soft tissues | Many other disorders may coexist (see **Table 103-2**) | Fibromyalgia syndrome is not a diagnosis of exclusion, but one based upon careful history (see text). |
+| Polymyalgia rheumatica | May be prolonged, lasting several hours | Typically proximal—eg, shoulder girdle, hip girdle, neck. If headaches, jaw claudication, and/or prominent systemic symptoms (eg, fever), consider temporal arteritis | May occur, especially in small joints of hands | Occurs if comorbid temporal arteritis and relates to involvement of arteries (eg, Raynaud phenomenon, bruits, claudication) | Because the erythrocyte sedimentation and C-reactive protein are very nonspecific, these tests should be used to assist with confirmation of a suspected diagnosis. Note that cases of PMR and TA with a normal ESR/CRP have been reported. |
+| Vitamin D deficiency | Absent | Typically described as diffuse, deep pain. Bony pain is often present | Absent | Fatigue is a common feature with proximal muscular weakness (pelvic-girdle myopathy). Tenderness with palpation of bony structures | Fatigue and difficulty climbing stairs are common complaints. Gait imbalance and falls may be seen. In severe cases, the profound weakness results in need for a wheelchair. Radiologic findings include fractures and Looser-Milkman pseudofractures (osteomalacia giving a striped appearance to bones). Direct measurement of serum 25(OH)D is the best marker for vitamin D deficiency. |
+| Hypothyroidism | Absent | Diffuse myalgias and arthralgias | Joint swelling may be present with noninflammatory joint effusions. Hand, knee, and wrist involvement. Avascular necrosis, gout, and/or pseudogout may coexist | Myalgias, generalized weakness, and carpal tunnel may exist | Fatigue, mental slowing, and depression often seen. Associated symptoms include hair loss, edema, cold intolerance, dry skin, constipation, and weight gain. |
+
+CMC, carpometacarpal joint; CPPD, calcium pyrophosphate dehydrate; DIP, distal interphalangeal joint; ESR, erythrocyte sedimentation rate; MCP, metacarpophalangeal joint; MTP, metatarsophalangeal; OA, osteoarthritis; PIP, proximal interphalangeal joint; PMR, polymyalgia rheumatica; SLE, systemic lupus erythematosus; TA, temporal arteritis.
+
+*Reproduced with permission from Weiner DK. Office management of chronic pain in the elderly.* Am J Med. *2007;120(4):306–315.*
+
 <a id="p1652"></a>**[p. 1652]**
 
 ![Figure 103-2](hazzard8e_ch103_figure-103-2_p1652.webp)
@@ -157,6 +256,17 @@ Nonpharmacologic therapies for fibromyalgia include cognitive-behavioral techniq
 
 ![Table 103-6](hazzard8e_ch103_table-103-6_p1653.webp)
 
+**Table 103-6 - Medications used in fibromyalgia treatment**
+
+| DRUG | RECOMMENDED DOSE | COMMENTS |
+|---|---|---|
+| *Antiepileptic medications*<br>Gabapentin<br>Pregabalin | 100–600 mg daily<br>Max dose 1800 mg daily<br>150–300 mg daily<br>Max dose of 450 mg | Titrate slowly<br>May cause sedation or dizziness<br>Dose adjustment for renal failure |
+| *Tricyclic antidepressants (TCA)*<br>Nortriptyline | 10–50 mg nightly | Sedation and confusion<br>Avoid in narrow angle glaucoma<br>Recommend baseline ECG to evaluate QT prolongation; if present, avoid use |
+| *Selective serotonin reuptake inhibitors (SSRI)*<br>Fluoxetine<br>Citalopram | 20–80 mg daily<br>20–40 mg daily | SSRIs have superior tolerability compared to TCAs |
+| *Serotonin norepinephrine reuptake inhibitors (SNRI)*<br>Venlafaxine<br>Duloxetine<br>Milnacipran | 75–100 mg daily<br>30–60 mg daily<br>100–200 mg daily | Avoid in those with uncontrolled hypertension<br>Avoid in patients with liver disease<br>Avoid in those with narrow angle glaucoma<br>More potent for inhibition of norepinephrine reuptake than duloxetine |
+| *Analgesics*<br>Tramadol | 50–100 mg every 6 h as needed | May cause sedation and confusion<br>Avoid in patients with seizures<br>May cause serotonin syndrome in combination with SSRIs or other antidepressants<br>Dose adjustment for renal failure |
+| *Muscle relaxants*<br>Cyclobenzaprine | 5–10 mg nightly | Likely to cause sedation<br>Similar side effects to tricyclic antidepressants |
+
 > Current practice (not the book): citalopram is limited to 20 mg/day above age 65 (dose-dependent QT prolongation; US label: above age 60); fluoxetine generally should not exceed 40 mg/day in older adults with a 60 mg/day maximum (US label: 80 mg/day); venlafaxine requires no routine dose cut at GFR 30–70 mL/min (use caution) and is reduced by 50% at GFR <30 mL/min or hemodialysis (US label: 25%–50% cut at CrCl 30–89 mL/min) — MHRA Drug Safety Update, 2011; Fluoxetine and Efexor XL SmPCs; Celexa label, 2023; Prozac label, 2026; Effexor XR label, 2023.
 
 Most therapists recommend individualizing programs based on patient abilities and symptoms. During pain flares, which may occur after physical exertion, exercise and daily routines should be modified but not ceased. Water aerobics may benefit those who have difficulty with traditional physical therapy. The evidence supporting strength training is not as robust as that for aerobic exercise. Strength training is beneficial for fibromyalgia patients who may be deconditioned and up to 30% weaker than control subjects.
@@ -164,6 +274,17 @@ Most therapists recommend individualizing programs based on patient abilities an
 Data support the benefits of coupling exercise programs with educational sessions and cognitive-behavioral techniques. Lectures on fibromyalgia and the benefits of exercise improve treatment outcomes.
 
 ![Table 103-7](hazzard8e_ch103_table-103-7_p1653.webp)
+
+**Table 103-7 - Summary comparison of FDA-approved drugs for the treatment of fibromyalgia**
+
+| DRUG | EFFICACY OF SX RELIEF | | | | | SAFETY/TOLERABILITY |
+|---|---|---|---|---|---|---|
+| | **PAIN** | **SLEEP** | **FATIGUE** | **MOOD** | **HRQOL** | |
+| Pregabalin | ++ | ++ | ++ | + | ++ | Dizziness<br>Somnolence<br>Weight gain |
+| Duloxetine | ++ | ++ | + | ++ | ++ | Headache<br>Nausea<br>Diarrhea<br>Hepatotoxicity |
+| Milnacipran | + | + | ++ | + | ++ | Headache<br>Nausea |
+
+HRQOL, health-related quality of life.
 
 <a id="p1654"></a>**[p. 1654]**
 
@@ -219,6 +340,17 @@ Diagnosing MPS requires an accurate physical examination that relies on palpatio
 
 ![Table 103-8](hazzard8e_ch103_table-103-8_p1657.webp)
 
+**Table 103-8 - Theories of MTrP pathogenesis**
+
+| HYPOTHESIS | MECHANISM | SUPPORTING STUDIES |
+|---|---|---|
+| Integrated | Energy crisis – muscle injury → aberrant ACh release in neuromuscular junction → excessive Ca<sup>2+</sup> released from sarcoplasmic reticulum and ATP depletion → sustained fiber contracture and capillary compression → tissue distress, development of MTrP, production of inflammatory substances | EMG—spontaneous electrical activity (SEA) in MTrP vs silence in healthy muscle; SEA is linked to dysfunctional motor endplates (uncoordinated, excessive, prolonged release of ACh); SEA is correlated highly with decreased pain threshold and increased pain intensity<br>Biochemical milieu—inflammatory substances found in the area of MTrP such as SP, CGRP, BK, 5-HT, TNF-α, IL-1b, IL-6, IL-8, H<sup>+</sup>. These are by-products of tissue distress following the cascade of events in energy crisis |
+| Cinderella | Small fiber recruitment in recurring low- to mid-level exertion and small fibers are last to be deactivated after the movement has occurred. Large fibers in the same region will rarely be activated. Disequilibrium with muscle fiber recruitment leads to tissue damage and pain | Office workers engaged in 30 min of typing developed MTrPs in upper trapezius muscles, exemplifying relation between low-level, continuous muscle contractions and MTrP formation. Poor posture also can facilitate MTrP formation |
+| Neurogenic | Selective fiber overuse, decreased muscle perfusion, and inflammatory biochemical milieu set stage for **peripheral sensitization** of nociceptive terminals (decrease in threshold for nociceptive activation). **Central sensitization** also occurs with persistent nociceptive bombardment to dorsal horn neurons and increased activity in specific brain regions associated with hyperalgesia, maintaining the MTrPs | MPS/MTrPs described in patients with no signs of muscle trauma but those who suffered from visceral or somatic diseases (IBS, chronic pelvic pain, osteoarthritis), deemed as primary pathology. Primary pathology leads to persistent nociceptive bombardment<br>fMRI studies—MTrP stimulation demonstrates increased activity of brain regions associated with hyperalgesia, such as primary and secondary somatosensory cortices, mid and anterior insula, and inferior parietal cortex. Decreased activity of right dorsal hippocampus, involved in descending pain modulation, also has been observed |
+| Shift | Challenges Cinderella hypothesis by delineating differences in recruitment patterns between postural (tonic) and phasic muscles. While phasic muscles follow the Cinderella pattern (small fibers first, large fibers last), postural muscles recruit by **rotation** instead of size, allowing fibers to contract in sequential “shift-like” patterns of relaxation and contraction. MPS onset is predicted by a reduced relaxation time for fibers → less time for blood flow and oxygen replenishment. The weaker the muscle, the more fibers recruited and the lesser the time for relaxation | Phasic muscle studies—Phasic muscles predominantly contain fast-twitch fibers and are more adapted to short contractions under higher loads. Here, motor units are recruited in a hierarchal pattern. Postural (antigravity) muscles involved with keeping individuals upright (lesser loads, prolonged periods of work) work in shifts. In pathological conditions, the relaxation/contraction ratio is below a threshold value |
+
+Ach, acetylcholine; ATP, adenosine triphosphate; BK, bradykinin; Ca<sup>2+</sup>, calcium ions; CGRP, calcitonin gene-related peptide; EMG, electromyography; fMRI, functional magnetic resonance imaging; H<sup>+</sup>, protons; IBS, irritable bowel syndrome; IL, interleukin; MPS, myofascial pain syndrome; MTrP, myofascial trigger point; SP, substance P; 5-HT, serotonin; TNF-α, tumor necrosis factor alpha.
+
 Accurate diagnosis of MPS requires the use of precise physical examination technique, summarized in Table 103-9. Before examining the painful muscles, a general physical examination including comprehensive musculoskeletal, neurologic, and mobility examinations must be performed. These examinations must be carried out with an eye toward identifying abnormalities that create muscular dysfunction. Examples in the musculoskeletal examination include decreased motor strength, abnormal muscle tone, decreased range of motion of the hips, knees, cervical spine, and shoulders; congenital or acquired deformities such as scoliosis; kyphosis; and functional or actual leg length discrepancy. Inspection of the patient’s gait allows for an integrated assessment of body mechanics.
 
 Prior to palpating the musculature, the examiner should assess the movement of the skin over the subcutaneous tissues using very light palpation and simply gliding the skin in a direction that is perpendicular to the orientation of the involved muscle fibers. Patients with chronic MPS commonly have reduced skin movement over the involved region. After palpating the skin, the muscles should be examined. MTrPs are associated with the finding of a “nodule.” The MTrP may be large and easily palpable or small and difficult to identify; regardless, the muscle should be palpated thoroughly to search for the area of greatest tenderness. Sweeping hand motion is needed to appreciate taut bands and better elicits the radiating pain that is a pathognomonic feature of MTrPs.
@@ -238,6 +370,19 @@ Common presentations of MPS include cervicogenic headaches, piriformis MPS, trap
 Cervicogenic headaches are characterized by neck and pericranial pain and are often associated with structural abnormalities of the cervical spine, including osteoarthritis and facet arthrosis. Typically, cervicogenic headaches are unilateral in location and range from moderate to severe in intensity. While cervicogenic headaches lack the pulsating quality of migraine headaches, they may have migraine-associated features such as photophobia, phonophobia, nausea, vomiting, and dizziness.
 
 ![Table 103-9](hazzard8e_ch103_table-103-9_p1658.webp)
+
+**Table 103-9 - Physical examination technique for examining the patient with myofascial pain**
+
+| |
+|---|
+| 1. Perform a general musculoskeletal examination looking for contributors to myofascial pain (eg, spinal malalignment, leg length discrepancy, arthritis). |
+| 2. Place the patient in a comfortable and relaxed position.<br>a. When examining the upper body, the patient should be sitting with forearms resting in lap.<br>b. When examining the lower back, the patient may be standing, sitting, or lying prone. If none of these positions are comfortable, examine side-lying.<br>c. When examining the lower extremities, the patient should be lying supine or prone. |
+| 3. Place yourself in a comfortable and relaxed position.<br>a. When examining the upper body, the examiner should be standing squarely in front of the patient.<br>b. When examining the lower back, the examiner should be standing to the side of the patient, allowing for the use of one arm to brace the patient from the front and the other hand to palpate. If the patient is lying, stand beside the patient. If the patient is sitting, stand to the side of the exam table and behind the patient.<br>c. When examining the lower extremities, the examiner should be standing at the bedside. |
+| 4. When there is unilateral pain, always palpate the nonpainful side first. |
+| 5. Assess the movement of the skin over the subcutaneous tissue before palpating the muscles. |
+| 6. When palpating taut bands, sweep the examining hand firmly across the involved muscle, in a direction that is perpendicular to the orientation of the muscle fibers and in the same plane as the fibers. |
+| 7. When palpating trigger points, palpate firmly over the muscle in a direction that is perpendicular to the orientation of the muscle fibers and in a plane that is perpendicular to the fibers. |
+| 8. Physical examination targeting potential visceral pathology of the abdomen and/or pelvis should be performed if myofascial pain of these regions is diagnosed. |
 
 Triggers include specific neck postures and movements especially in extension, extension with rotation toward the side of pain, on applying digital pressure to the involved facet regions, over the ipsilateral greater occipital nerve, or pressure applied to the cervical spine. Palpation of these neck muscles including paraspinal muscles, suboccipital muscles, and trapezius also may produce pain, which usually radiates through the head and may extend to the ipsilateral shoulder. MTrPs are usually found in the suboccipital, cervical, and shoulder musculature, and can also refer pain to the head when manually or physically stimulated. There are no neurologic findings of cervical radiculopathy, though the patient might report scalp paresthesia or dysesthesia.
 
@@ -266,6 +411,23 @@ These syndromes may be caused by MPS in the thoracolumbar paraspinal musculature
 <a id="p1660"></a>**[p. 1660]**
 
 ![Table 103-10](hazzard8e_ch103_table-103-10_p1660.webp)
+
+**Table 103-10 - Physical examination in older adults with low back and leg pain: detection of MTrPs, biomechanical perpetuating factors, and other pain generators**
+
+| FINDING | OPERATIONAL DEFINITION | EXAMINATION TECHNIQUE |
+|---|---|---|
+| Functional leg length discrepancy | Pelvic asymmetry | Have patient stand with both feet on floor, shoes removed. Ask him to stand with feet together, and as erect as possible.<br>Kneel behind patient. With palms parallel to floor, and fingers extended, place lateral surface of index finger of both hands atop pelvic brim bilaterally. Level of eyes doing the examination should be level with hands.<br>Determine if right and left hands are at different heights. |
+| Scoliosis (lateral/rotational) | Lateral/rotational curvature of thoracolumbar spine | Have patient stand on floor with shoes removed. Stand behind patient. Run index finger along spinous processes (do not lift hand between vertebrae) a series of 3 times. If you do not detect scoliosis, then:<br>Ask patient to bend forward. Determine if there is asymmetry in height of paraspinal musculature. |
+| Sacroiliac joint pain | Pain with direct palpation of sacroiliac joint or with Patrick test | *Direct palpation:* Have patient stand on floor with shoes removed. Stand behind patient. Exert firm pressure over sacroiliac joint, first on one side, then the other. Palpate right joint with right thumb, standing to left side of patient; palpate left joint with left thumb, standing to right of patient.<br>*Patrick (FABER) test*—Have the patient lie supine on the examining table and place the foot of involved side on opposite knee.<br>Then slowly lower the test leg in abduction toward the examining table.<br>If patient reports pain in back (*not* groin, buttocks, or leg), then test is positive.<br>Other commonly performed SI provocation tests include supine distraction and compression; compression in side-lying; Gaenslen maneuver; thigh thrust |
+| Myofascial pain, piriformis | Presence of pain on deep palpation of piriformis | Have patient lay supine on examination table.<br>Have patient flex right hip and knee, keeping sole of foot on table.<br>Cross bent leg over opposite leg; again place sole on table and exert mild medially directed pressure on lateral aspect of knee to put piriformis in stretch.<br>Exert firm pressure (4 kg) over middle extent of piriformis.<br>Repeat examination on opposite side. |
+| Myofascial pain, TFL ± iliotibial (IT) band pain | Presence of pain on deep palpation of tensor fascia lata and/or IT band | Have patient lying supine on examination table. Using thumbs of both hands, exert firm pressure (4 kg) over full extent of TFL and IT band.<br>Repeat examination on opposite side. |
+| Kyphosis | Deformity of thoracic spine creating forward flexed posture | Have patient stand on floor with shoes removed. Ask him to stand fully erect.<br>Inspect posture from the side. |
+| Myofascial pain of paralumbar musculature | Presence of pain on deep palpation of paralumbar musculature | Have patient stand on floor with shoes removed. Stand behind and to left of patient and brace him in front with left arm and palpate full extent of right paravertebral musculature with right thumb. Exert approximately 4 kg of force.<br>Repeat, palpating the left paravertebral musculature. |
+| Myofascial pain of gluteus medius | Presence of pain on deep palpation of gluteus medius | Have the patient either prone or side-lying. Palpate just distal to the iliac crest, following its course on either side of the hip joint. |
+| Vertebral body pain | Presence of pain on firm palpation of lumbar spinous processes | Position yourself behind patient, as for examination of paravertebral musculature above. Using dominant thumb, firmly palpate spinous processes |
+| Hip disease | Pain and restricted motion of hip | *Hip internal rotation*—measure with patient sitting and leg dangling, OR have patient lie supine on examining table with hip and knee bent to 90 degrees. Put the hip into maximum internal rotation and ask patient if he experiences pain.<br>*Hip flexion*—have patient lie supine and pull knee to chest; then have patient let go and examiner should hold leg in maximum flexion, ensuring that pelvis is flush with exam table.<br>American College of Rheumatology clinical criteria for hip OA, ie, self-reported pain in hip + exam consistent with hip OA<br>• Internal hip rotation < 15° + hip flexion < 115°<br>OR<br>• Internal hip rotation > 15° and painful + hip AM stiffness < 60 min<br>*Patrick test*—as above. |
+
+*Adapted with permission from Weiner DK, Sakamoto S, Perera S, et al. Chronic low back pain in older adults: prevalence, reliability, and validity of physical examination findings. J Am Geriatr Soc. 2006;54(1):11–20.*
 
 *[sic — the ACR clinical criteria for hip osteoarthritis (Altman 1991) are hip pain plus either internal rotation ≥ 15°, pain on internal rotation, morning hip stiffness ≤ 60 min and age > 50 years, or internal rotation < 15° with ESR ≤ 45 mm/h (hip flexion ≤ 115° if no ESR)]*
 
@@ -300,6 +462,20 @@ As noted earlier in this chapter, myofascial dysfunction is not always associate
 An overview of MPS treatment is provided in Table 103-11 and Figure 103-6. Effective treatment of MPS involves a three-pronged approach. First, it is important to identify and address perpetuating factors that maintain the pain/muscle dysfunction, and precipitating factors that initiate the syndrome. In the older adult, these may lie along a continuum. Second, the MTrPs should be treated. Third, muscle resilience should be addressed through a home exercise program. Treatments should focus not only on resolving the MTrP but also on the health of the surrounding environment (eg, fascia, connective tissue) that may contribute to MPS. In addition, the presence of biochemical markers of pain are very important. This thinking has led clinicians to try to reduce the size of the MTrP, correct underlying contributors to the pain, and restore the normal working relationship between the muscles and surrounding connective tissues of the affected functional units. There are two phases for effective treatment: a pain-control phase and a deep conditioning phase. During the pain-control phase, MTrPs are deactivated, improving blood circulation, decreasing pathological nociceptive activity, and eliminating the abnormal biomechanical force patterns. During the deep conditioning phase, the intra- and inter-tissue mobility of the functional unit is improved, which may include specific muscle stretches, neurodynamic mobilizations, joint mobilizations, orthotics, and strengthening muscle.
 
 ![Table 103-11](hazzard8e_ch103_table-103-11_p1662.webp)
+
+**Table 103-11 - Approach to treating MPS**
+
+| |
+|---|
+| 1. Identify and treat perpetuating factors (eg, correct leg length discrepancy, optimize treatment of underlying pathology such as rotator cuff tendinitis, osteoarthritis, prescribe assistive devices and adaptive equipment if needed, correct vitamin and electrolyte deficiencies). |
+| 2. Refer to a physical therapist or other manual therapist (eg, chiropractic, massage) who is experienced in treating patients with MPS with gentle stretching, strengthening, and education regarding postural correction, activity pacing, flare self-management techniques, and home exercise programs. |
+| 3. Treat MTrPs:<br>◦ Noninvasive techniques: Manual therapies including myofascial release and myofascial manipulation. Other nonpharmacological interventions include manual therapies, which continue to include postisometric relaxation, counterstrain method MTrP compression, muscle energy techniques, and myotherapy<br>◦ Invasive techniques:<br>▪ Dry needling with the insertion of a small-caliber needle (eg, acupuncture needle or small-caliber hypodermic needle) directly into the MTrP, to either a superficial or deep level. The goal of deep dry needling is to induce an LTR.<br>▪ MTrP injections with a local anesthetic (wet needling): no added benefit to dry needling<br>▪ Steroid injections into MTrPs: controversial, not enough evidence, higher risk for systemic and local side effects<br>▪ Botulinum toxin A (BTA) for deactivating MTrPs: is not superior to dry needling, causes muscle weakness, and is very expensive |
+| 4. If psychological stressors are identified as a perpetuating factor, refer for CBT and treat underlying mood and sleep disorders. |
+| 5. Prescribe aerobic exercise for cardiovascular fitness and prevention of pain flares. |
+| 6. Prescribe oral medications only as adjunctive therapy, not as the primary mode of treatment. |
+| 7. Refer patients who do not respond to these treatments to interdisciplinary management in a pain clinic for trial of alternative modalities including acupuncture, massage, electrotherapy, laser, ultrasonography, and more invasive treatments such as nerve blocks and dorsal rhizotomy. |
+
+CBT, cognitive behavioral therapy; LTR, local twitch response; MPS, myofascial pain syndrome; MTrP, myofascial trigger point.
 
 ### Addressing Precipitating and Perpetuating Factors
 

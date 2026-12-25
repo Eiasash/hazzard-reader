@@ -54,6 +54,25 @@ The prevalence of ASB increases with age and is more prevalent in those residing
 
 ![Table 106-1](hazzard8e_ch106_table-106-1_p1701.webp)
 
+**Table 106-1 - Common definitions**
+
+| | |
+|---|---|
+| **Asymptomatic bacteriuria** | Broadly defined as a urinary pathogen isolated in appropriate quantitative counts from a urine culture in adults without genitourinary tract signs or symptoms.<br>In older women: Two consecutive clean-catch midstream urine samples growing at least 10<sup>5</sup> colony-forming units (cfu)/mL with no more than two species of microorganisms or a single *catheterized* urine specimen with one uropathogen isolated in a quantitative count ≥ 10<sup>2</sup> cfu/mL.<br>In older men: One clean-catch midstream urine sample growing at least 10<sup>5</sup> cfu/mL with no more than two species of microorganisms or a single *catheterized* urine specimen with one uropathogen isolated in a quantitative count ≥ 10<sup>2</sup> cfu/mL. |
+| **Pyuria** | Presence of ≥ 10 white blood cells (WBC/mm<sup>3</sup>) per high power field (hpf) in a urine specimen. |
+| **Leukocyte esterase** | Component of a urinary dipstick that is used to detect a substance that suggests there are white blood cells in the urine. |
+| **Nitrite** | Component of a urinary dipstick used to indicate that bacteria may be present in significant numbers in the urine. |
+| **Acute simple cystitis (or uncomplicated cystitis)** | A UTI syndrome in which pyuria and bacteriuria are accompanied by urinary symptoms confined to the bladder (eg, dysuria, frequency, gross hematuria, suprapubic tenderness, and new or worsening urinary incontinence or urgency). |
+| **Complicated UTI<sup>a</sup>** | A UTI syndrome with signs and symptoms indicating extension of UTI beyond the bladder (eg, fever, chills/rigors, marked fatigue/malaise, nausea/vomiting, flank pain, costovertebral angle tenderness, or pelvic or perineal pain in men). |
+| **Recurrent UTI** | ≥ 3 confirmed urinary tract infections within a 12-mo period or ≥ 2 symptomatic UTIs in a 6-mo period following clinical resolution of each infection with antimicrobial treatment. |
+| **Catheter-associated UTI<sup>b</sup>** | Signs or symptoms of a UTI in adults who have an indwelling urethral or suprapubic catheter, perform intermittent catheterization, or in those whose catheters have been removed within the previous 48 h *and* ≥ 10<sup>5</sup> cfu/mL of ≥ 1 bacterial species in a single catheter urine specimen. |
+
+UTI, urinary tract infection.
+
+<sup>a</sup>Usually signs and symptoms of systemic illness in complicated UTI will accompany localizing signs and symptoms of UTI. However, complicated UTI (including acute pyelonephritis) may sometimes present without symptoms of cystitis.
+
+<sup>b</sup>Even though most patients with catheter-associated UTI have higher colony counts (> 10<sup>5</sup> cfu/mL) of bacteria, some patients may have lower colony counts (10<sup>2</sup>–10<sup>3</sup> cfu/mL).
+
 <p data-content-block="how-to-read"><strong>How to read the definitions of bacteriuria and urinary tract infection</strong></p>
 
 - **What it is for:** the working definitions for urine findings and urinary tract infection (UTI) syndromes in older adults, so that asymptomatic bacteriuria is not treated as infection.
@@ -92,6 +111,15 @@ The presentation of UTI varies significantly in the older population and is part
 
 ![Table 106-2](hazzard8e_ch106_table-106-2_p1703.webp)
 
+**Table 106-2 - Summary of recommendations for screening and treatment of ASB in older adults**
+
+| PROFESSIONAL SOCIETY | RECOMMENDATION |
+|---|---|
+| Infectious Diseases Society of America | • Screening for or treatment of ASB is NOT recommended for the following persons: (1) healthy postmenopausal women, (2) older, community-dwelling men and women who are functionally impaired, (3) older adults residing in long-term care facilities, (4) patients with diabetes, (5) renal transplant recipients > 1 month posttransplant, (6) nonrenal solid organ transplant recipients, (7) patients with spinal cord injury, (8) patients with indwelling catheters, (9) patients undergoing elective nonurologic surgery, and (10) patients living with implanted urologic devices or planning to undergo surgery for an artificial urine sphincter or penile prosthesis implantation (although they should still receive standard perioperative antimicrobial prophylaxis prior to device implantation).<br>• Screening for and treatment of ASB is recommended for patients who will undergo endoscopic urologic procedures associated with mucosal trauma. |
+| US Preventative Services Task Force | • Recommends against screening for and treatment of ASB in nonpregnant adults. |
+| American Geriatrics Society, Choosing Wisely | • Recommends against using antimicrobials to treat bacteriuria in older adults unless specific urinary tract symptoms are present. |
+| AMDA—The Society for Post-Acute and Long-Term Care Medicine’s UTI Consensus Statement | • Screening for and treatment of ASB is not recommended for older adults residing in postacute and long-term care settings except before undergoing transurethral resection of the prostate or other urologic procedures associated with mucosal trauma. |
+
 ### Community-Dwelling Older Adults
 
 **Presentation** In older, cognitively intact adults, the presentation of a symptomatic UTI is similar to that of younger adults and generally begins with the presence of new or worsening genitourinary symptoms. Acute simple cystitis is the most common presentation of symptomatic UTI, and usually manifests as dysuria with or without frequency, urgency, suprapubic pain, or hematuria. Older adults are often suspected for having a UTI when they manifest nonspecific signs and symptoms (eg, confusion, falls, anorexia, functional decline). However, evidence is building that unless more specific localizing signs and symptoms for UTI are present, clinicians should NOT initiate UTI treatment for these symptoms. A prospective cohort study studied older adults who were admitted to the hospital with delirium to determine the association of treating asymptomatic UTI (defined as suspected UTI without concurrent infectious or urinary symptoms) with functional recovery. They defined poor functional recovery as either death, new permanent long-term institutionalization, or decreased ability to perform activities of daily living. Treatment for asymptomatic UTI was associated with poor functional recovery compared to other older inpatients with delirium (RR 1.30; 95% CI, 1.14–1.48 overall). It is important to carefully evaluate the etiology for various nonspecific symptoms as they may have noninfectious etiologies. Patients with upper tract disease (eg, pyelonephritis) typically have additional symptoms such as fever, chills, nausea/vomiting, and flank pain. Presence of warning signs (such as fever, rigors, acute delirium, or unstable vital signs) should also alert clinicians to evaluate a resident for possible infection. Delirium should be carefully distinguished from other behavioral changes. In addition, alternative etiologies for delirium should also be considered before attributing it to UTI, especially in the absence of additional signs and symptoms of UTI.
@@ -112,6 +140,15 @@ Based on above-mentioned evidence, it is reasonable to delay empiric antibiotics
 
 ![Table 106-3](hazzard8e_ch106_table-106-3_p1705.webp)
 
+**Table 106-3 - 2012 SHEA surveillance definitions for UTI in LTC residents without an indwelling catheter**
+
+| |
+|---|
+| **≥ 1 of the following signs or symptoms:**<br>1. Acute dysuria or acute pain, swelling, or tenderness of the testes, epididymis, or prostate<br>*or*<br>2. Fever<sup>a</sup> or leukocytosis<sup>b</sup> and ≥ 1 of the following:<br>a. Acute costovertebral angle pain or tenderness<br>b. Suprapubic pain<br>c. Gross hematuria<br>d. New or marked increase in incontinence<br>e. New or marked increase in urgency<br>f. New or marked increase in frequency<br>*or*<br>3. ≥ 2 of the following:<br>a. Suprapubic pain<br>b. Gross hematuria<br>c. New or marked increase in incontinence<br>d. New or marked increase in urgency<br>e. New or marked increase in frequency<br>**AND**<br>**At least 10<sup>5</sup> cfu/mL of ≤ 2 species of microorganisms in a voided urine sample or at least 10<sup>2</sup> cfu/mL of any number of organisms in a specimen collected by an in-and-out catheter.** |
+
+<sup>a</sup>Single oral temperature > 37.8°C or repeated oral temperatures > 37.2°C or rectal temperatures > 37.5°C or single temperature > 1.1°C over baseline from any site (oral, tympanic, axillary).
+<sup>b</sup>Neutrophilia > 14,000 leukocytes/mm<sup>3</sup> or left shift (> 6% bands or ≥ 1500 bands/mm<sup>3</sup>).
+
 <p data-content-block="how-to-read"><strong>How to read the 2012 SHEA (revised McGeer) surveillance definitions for UTI without a catheter</strong></p>
 
 - **What it is for:** the Society for Healthcare Epidemiology of America (SHEA) revision of the McGeer criteria counts urinary tract infections (UTI) in long-term care residents without an indwelling catheter for infection surveillance, not for deciding treatment.
@@ -128,6 +165,23 @@ More recent consensus-based criteria incorporate the use of active monitoring pr
 <a id="p1706"></a>**[p. 1706]**
 
 ![Table 106-4](hazzard8e_ch106_table-106-4_p1706.webp)
+
+**Table 106-4 - Consensus-based criteria for evaluation of suspected UTI in postacute and long-term care settings**
+
+| CONSENSUS-BASED CRITERIA | COMMENTS |
+|---|---|
+| Loeb minimum criteria | Established minimum criteria for the initiation of antibiotics in residents of long-term care facilities.<br><br>For residents without an indwelling urinary catheter, the minimum criteria to initiate antibiotics are described as presence of acute dysuria alone OR fever (100°F or 2.4°F over baseline) and at least one or more of the following new or worsening signs and symptoms: urgency, frequency, gross hematuria, suprapubic tenderness, costovertebral angle tenderness, or urinary incontinence.<br><br>For residents with an indwelling urinary catheter, the minimum criteria to initiate antibiotics are described as presence of at least one of the following: fever, rigors, new-onset delirium, or costovertebral angle tenderness. |
+| AHRQ decision tool for suspected UTI | A decision aid tool for diagnosis of UTI that incorporated standard communication guidance and an order set including option for initiating active monitoring protocol,<sup>a</sup> when applicable.<br><br>For residents without an indwelling catheter, the protocol criteria to initiate antibiotics require the presence of (1) acute dysuria alone, OR (2) fever (100°F) with any of the following new or worsening signs and symptoms: urgency, frequency, back or flank pain, suprapubic pain, gross hematuria, or urinary incontinence, OR (3) two or more of the following signs and symptoms in absence of fever: urgency, frequency, back or flank pain, suprapubic pain, gross hematuria, or urinary incontinence.<br><br>For residents with an indwelling catheter, the protocol criteria to initiate antibiotics require presence of one or more of the following: (1) fever (100°F or repeated temperatures of 99°F or 2°F above the baseline), (2) back or flank pain, (3) acute pain, (4) rigors/shaking chills, (5) new dramatic change in mental status, or (6) hypotension (significant change from baseline BP or a systolic BP < 90). |
+| IOU Consensus Guidelines for the Diagnosis of Uncomplicated Cystitis | Identified five signs and symptoms likely indicative of uncomplicated cystitis in nursing home residents and developed a diagnostic algorithm that can be used to promote antibiotic stewardship in nursing homes.<br><br>Also described warning signs and symptoms that can suggest possible complicated UTI including fever, flank pain, rigors/chills, prostatic/scrotal pain, urinary catheter, hypotension, and elevated serum WBC.<br><br>Uncomplicated cystitis diagnosis is considered to be likely if resident has: (1) dysuria along with one of the following: gross hematuria, suprapubic pain, or urinary frequency/urgency, OR (2) hematuria and suprapubic pain.<br><br>Active monitoring and evaluation for other causes are recommended if no warning signs or symptoms are present and uncomplicated cystitis criteria are not met. |
+| International Delphi Consensus decision tool | A decision tool for suspected UTI in frail older adults that emphasizes that the majority of nonspecific signs and symptoms should be evaluated for causes other than UTI. Active monitoring is also recommended in those clinical scenarios.<br><br>For frail older adults without an indwelling catheter, prescribing antibiotics for suspected UTI is recommended (unless urinalysis shows negative nitrite and leukocyte esterase) in any one of the following scenarios: (1) recent onset of any one of the following localizing signs/symptoms: dysuria, urgency, frequency, incontinence, or visible uretheral purulence AND presence of systemic signs/symptoms (fever,<sup>b</sup> rigors/shaking chills, and/or clear-cut delirium<sup>c</sup>); (2) recent onset of ≥ 2 of the aforementioned localizing signs/symptoms OR one very bothersome localizing sign and symptom with no other cause; (3) recent onset of any one of the localizing signs and symptoms AND presence of costovertebral angle pain/tenderness and/or suprapubic pain; (4) recent onset of costovertebral angle pain/tenderness AND presence of systemic signs/symptoms without another infectious focus. Clinicians are recommended to consider obtaining urine culture to evaluate empiric antibiotic choice when diagnostic criteria for UTI are met.<br><br>For frail older adults with an indwelling catheter, prescribing antibiotics for suspected UTI is recommended when fever<sup>b</sup> (lasting for ≥ 24 hours), rigors/shaking chills, or clear-cut delirium (after excluding urinary retention as a possible cause) is present in the absence of other infectious focus. Discontinuation of catheter and obtaining a urine specimen for culture are recommended before prescribing antibiotics. If discontinuation of catheter is not possible, replacing the catheter and obtaining a urine specimen for culture from the new catheter are recommended. |
+
+AHRQ, Agency for Healthcare Research and Quality; BP, blood pressure; IOU, improving outcomes of UTI; UTI, urinary tract infection; WBC, white blood cell.
+
+<sup>a</sup>An active monitoring protocol usually consists of an order set that specifies (1) frequency for repeated clinical assessments including vital signs, other signs/symptoms for infection, and hydration status (eg, fluid intake); (2) amount of fluid a resident should be offered at predefined intervals; and (3) triggers for physician notification.
+
+<sup>b</sup>Fever in International Delphi Consensus decision tool is defined as single oral temperature > 37.8°C or repeated oral temperatures > 37.2°C or rectal temperatures > 37.5°C or a 1.1°C increase over the baseline temperature.
+
+<sup>c</sup>International Delphi Consensus decision tool recommended *Diagnostic and Statistical Manual of Mental Disorders*-V definition for delirium.
 
 <p data-content-block="how-to-read"><strong>How to read the consensus criteria for suspected UTI in postacute and long-term care</strong></p>
 
@@ -160,6 +214,26 @@ If upon active monitoring symptoms persist and no other identifiable cause is fo
 
 ![Table 106-5](hazzard8e_ch106_table-106-5_p1708.webp)
 
+**Table 106-5 - Definitions for UTI in residents with an indwelling catheter**
+
+| IDSA GUIDELINES 2009 | SHEA SURVEILLANCE DEFINITION 2012 | AMDA UTI CONSENSUS STATEMENT 2019 |
+|---|---|---|
+| **≥ 1 of the following:**<br>1. New onset of ≥ 1 of the following with no other identifiable cause:<br>a. Worsening fever<br>b. Rigors<br>c. Altered mental status<sup>a</sup><br>d. Malaise<br>e. Lethargy<br>2. Flank pain<br>3. Costovertebral angle tenderness<br>4. Acute hematuria<br>5. Pelvic discomfort<br>6. Dysuria, urgent, or frequent urination, or suprapubic pain or tenderness in those whose catheters have been removed | **≥ 1 of the following:**<br>1. Fever,<sup>b</sup> rigors, or new-onset hypotension, with no alternate site of infection<br>2. Either acute change in mental status<sup>a</sup> or acute functional decline,<sup>c</sup> with no alternate diagnosis and leukocytosis<sup>d</sup><br>3. New-onset suprapubic pain or costovertebral angle pain or tenderness<br>4. Purulent discharge from around the catheter or acute pain, swelling, or tenderness of the testes, epididymis, or prostate | **≥1 of the following:**<br>1. Systemic or nonspecific signs and symptoms such as fever, rigors/chills, or new-onset clear-cut delirium with no other identified cause<br>2. Signs and symptoms localizing to genitourinary tract such as suprapubic or costovertebral angle tenderness; or acute pain swelling or tenderness of the testes, epididymis, or prostate (in men)<br>3. If a catheter was removed in the previous 48 hours, presence of signs and symptoms that localize to the genitourinary tract such as urgency, frequency, dysuria, gross hematuria, suprapubic tenderness, or costovertebral angle tenderness |
+| ***Plus*** | ***Plus*** | ***Plus*** |
+| ≥ 10<sup>3</sup> cfu/mL of ≥ 1 bacterial species in a single catheter urine specimen *or* in a midstream voided urine specimen from a patient whose catheter has been removed within the previous 48 h | ≥ 10<sup>5</sup> cfu/mL of ≥ 1 of any organism from a urinary catheter specimen | ≥10<sup>5</sup> cfu/mL of ≥ 1 species of bacteria<sup>e</sup> |
+
+CDC, Centers for Disease Control and Prevention; IDSA, Infectious Diseases Society of America; SHEA, Society for Healthcare Epidemiology of America.
+
+<sup>a</sup>Acute onset of inattention, disorganized thinking, altered level of consciousness, or fluctuating changes in mental status from baseline.
+
+<sup>b</sup>Single oral temperature > 37.8°C (100°F) or repeated oral temperatures > 37.2°C (99°F) or rectal temperatures > 37.5°C (99.5°F) or single temperature > 1.1°C (2°F) over baseline from any site (oral, tympanic, axillary).
+
+<sup>c</sup>New ≥ 3 point increase in total activities of daily living score from baseline (bed mobility, transfer, locomotion within long-term care facility, dressing, toilet use, personal hygiene, eating).
+
+<sup>d</sup>Neutrophilia > 14,000 leukocytes/mm<sup>3</sup> or left shift (> 6% bands or ≥ 1500 bands/mm<sup>3</sup>).
+
+<sup>e</sup>AMDA UTI consensus statement also alerted clinicians that CAUTI can present with lower colony counts of bacteria (10<sup>2</sup>–10<sup>3</sup>) but most will have higher colony counts.
+
 <p data-content-block="how-to-read"><strong>How to read the definitions of urinary tract infection with an indwelling catheter</strong></p>
 
 - **What it is for:** separates catheter-associated urinary tract infection (CAUTI) from catheter-associated asymptomatic bacteriuria in long-term care residents, by three definitions: Infectious Diseases Society of America (IDSA) 2009, Society for Healthcare Epidemiology of America (SHEA) surveillance 2012 and the Society for Post-Acute and Long-Term Care Medicine (AMDA) consensus 2019.
@@ -172,6 +246,20 @@ If upon active monitoring symptoms persist and no other identifiable cause is fo
 It is important to consider prior culture data (if available) or local resistance pattern when choosing antibiotics empirically. In one study, three-quarters of empiric antibiotics provided adequate coverage for the current UTI when clinicians chose the regimen based on susceptibility results from the urine cultures in the preceding 6 to 24 months. In contrast, when the chosen antibiotics were not effective against previously identified pathogens, only one-third of empiric antibiotics provided adequate coverage for UTI. When previous culture results are not available, clinicians should consider looking at local resistance pattern before prescribing the antibiotics. The 2010 guidelines recommend avoiding using TMP/SMX for acute simple cystitis if local resistance rates of uropathogens exceed 20%. Nitrofurantoin is listed on the American Geriatric Society’s Beers Criteria for potentially inappropriate medication use in older adults due to potential for pulmonary toxicity, hepatotoxicity, and peripheral neuropathy, especially with long-term use. It recommends avoiding using nitrofurantoin in individuals with creatinine clearance less than 30/mL/min [sic - 30 mL/min] or for long-term suppression. However, nitrofurantoin has consistently lower rates of resistance to <a id="p1709"></a>**[p. 1709]** E coli (the most commonly identified pathogen in urine cultures), and when given for 5 to 7 days has been shown to have similar effectiveness as other antimicrobials for treatment of acute simple cystitis. Therefore, nitrofurantoin remains a good option for treatment of acute simple cystitis in older adults with creatinine clearance greater than or equal to 30 mL/min.
 
 ![Table 106-6](hazzard8e_ch106_table-106-6_p1709.webp)
+
+**Table 106-6 - Commonly used oral antibiotics for treatment of UTI**
+
+| ANTIBIOTIC | STANDARD DOSE FOR CRCL<sup>a</sup> > 60 mL/min | SIDE EFFECTS | COMMENTS |
+|---|---|---|---|
+| Trimethoprim + sulfamethoxazole | Acute simple cystitis: 800/160 mg orally twice daily for 3 d<br>Complicated UTI: 800/160 mg orally twice daily for up to 14 d | GI intolerance<br>Elevation in serum creatinine (~ 20%) | First-line treatment for acute simple cystitis, although avoid empiric use if local resistance rates to uropathogens exceed 20%<br>If used for empiric treatment of complicated UTI, then patient should at least receive an initial dose of long-standing parenteral agent and clinicians may consider waiting for the culture and susceptibility result before switching to oral trimethoprim + sulfamethoxazole<br>Significant interaction with warfarin (increases international normalized ratio) and sulfonylurea (increases risk of hypoglycemia) |
+| Nitrofurantoin monohydrate/macrocrystals | Acute simple cystitis: 100 mg orally twice daily for 5 d | GI intolerance<br>Pulmonary toxicity (rare) | First-line treatment for acute simple cystitis, *E coli* resistance remains low (< 10%)<br>Not appropriate for treatment of complicated UTI<br>Avoid if CrCl<sup>a</sup> < 30 |
+| Fosfomycin trometamol | Acute simple cystitis: 3 g single oral dose | GI intolerance (diarrhea ~ 10%)<br>Headache, dizziness<br>Vaginitis | First-line treatment for acute simple cystitis but generally reserved for infections with highly resistant pathogens (including to ESBL<sup>b</sup> gram-negative rods and VRE<sup>c</sup>) or when other first-line agents cannot be used<br>Not recommended for complicated UTI<br>Additional doses of fosfomycin will be administered every 2–3 d if intended treatment duration is > 3 d |
+| Amoxicillin + clavulanate | Acute simple cystitis: 500/125 mg orally twice daily for 5–7 d<br>Complicated UTI: 875 mg twice daily for 10–14 d | GI intolerance<br>Rash | Second-line treatment due to high resistance rates<br>Avoid in complicated UTI and, if used for treatment of complicated UTI, should follow appropriate parenteral therapy |
+| Ciprofloxacin | Acute simple cystitis: 250 mg orally twice daily for 3 d<br>Complicated UTI: 500 mg orally twice daily for 5–7 d | Higher risk of *C difficile*-associated colitis<br>Tendinopathy and tendon rupture<br>Peripheral neuropathy<br>Aortic aneurysm/aortic dissection<br>Hyperglycemia and hypoglycemia<br>CNS side effects<br>QT prolongation | Second-line treatment for acute simple cystitis due to high resistance and significant side effects<br>Only oral antibiotic recommended for empiric treatment for complicated UTI, although use is limited in clinical settings due to increasing resistance rates and significant side effects<br>If used for treatment of complicated UTI in areas where local resistance rates to common uropathogens exceeds 10%, it should follow an initial dose of long-acting parenteral agent<br>Significant interactions with antacids and vitamins, may decrease absorption |
+
+<sup>a</sup>Creatinine clearance.
+<sup>b</sup>Extended spectrum β-lactamase.
+<sup>c</sup>Vancomycin-resistant enterococci.
 
 *[sic — Table 106-6 prints the trimethoprim + sulfamethoxazole dose as 800/160 mg and asks for an initial dose of a "long-standing" parenteral agent; the book's own text gives 160/800 mg (p1708) and a "long-acting" parenteral agent (p1711)]*
 
@@ -188,6 +276,18 @@ In general, evidence supports that for older adults with acute simple cystitis a
 > *[sic — In the cited double-blind RCT of older women (aged ≥65 years) with uncomplicated UTI ([Vogel et al., CMAJ 2004](https://pubmed.ncbi.nlm.nih.gov/14970093/)), bacterial eradication 2 days after treatment was 98% (91/93) in the 3-day ciprofloxacin group versus 93% (83/89) in the 7-day group (p = 0.16); the book's 83% is the 7-day participant count, not the percentage.]*
 
 ![Table 106-7](hazzard8e_ch106_table-106-7_p1710.webp)
+
+**Table 106-7 - Factors that may predispose older adults with a UTI to treatment failure or complications**
+
+| Complicating factors | Clinical Examples | Considerations |
+|---|---|---|
+| Obstruction | Ureteric or urethral strictures<br>Tumors of the urinary tract<br>Urolithiasis<br>Prostatic hypertrophy<br>Diverticulae<br>Pelvicalyceal obstruction<br>Renal cysts<br>Congenital abnormalities | A history of obstruction, by itself, is not a complicating factor unless the obstruction is still ongoing.<br>Older male patients have been historically considered to be at high risk as many presenting with UTI may also have underlying urologic abnormalities like prostate hypertrophy. More recent evidence indicates that 7 d of antibiotic is sufficient to treat cystitis in men (see text). Prostatitis (which requires longer length of therapy) should be suspected in residents with recurrent cystitis or if resident also has fever or pelvic or perineal pain.<br>Management of obstruction is also a key component of UTI treatment |
+| Instrumentation | Indwelling urethral catheter<br>Intermittent catheterization<br>Ureteric stent<br>Nephrostomy tube<br>Urological procedures | Frequently reassess the need for an indwelling catheter and if deemed unnecessary, remove the catheter. |
+| Impaired voiding | Neurogenic bladder<br>Cystocele<br>Vesicoureteral reflux<br>Ileal conduit | Risks of complication may depend on severity of the voiding impairment. |
+| Metabolic abnormalities | Nephrocalcinosis<br>Medullary sponge kidney<br>Renal failure (eCrCl <30 mL/min)<br>Diabetes mellitus | Risks of complications in patients with diabetes with good glycemic control and without long-term diabetes complications will be lower than those with poor glycemic control and presence of diabetic compications. |
+| Immunocompromised | Renal transplant | |
+
+Reproduced with permission from Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. Cytokine Growth Factor Rev. 2021;59:9–21.
 
 > *[sic — The credit under this table on p1710 cites an article on immunosenescence. The same credit accompanies Figure 104-1 on p1669.]*
 

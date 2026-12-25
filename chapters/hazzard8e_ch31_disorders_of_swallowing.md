@@ -66,6 +66,26 @@ Swallowing is an integrated neuromuscular process consisting of a combination of
 
 *TABLE 31-1 ■ SUMMARY DESCRIPTIONS OF SELECTED TOOLS FOR ASSESSING OUTCOMES RELATED TO EATING AND SWALLOWING*
 
+| DOMAIN | TOOL | SHORT DESCRIPTION |
+|---|---|---|
+| Nutrition/Dietary Intake | Functional Oral Intake Scale (FOIS) | Describes the functional level of oral intake of food and liquid (1 = tube dependent; 7 = unrestricted oral intake). |
+| Nutrition/Dietary Intake | International Dysphagia Diet Standardization Initiative-Functional Diet Scale (IDDSI-FDS) | Captures the nature and degree of diet texture modification using the IDDSI framework. |
+| Patient-Reported Outcomes | Eating Assessment Tool (EAT-10) | 10-item questionnaire focused on self-perceived oropharyngeal dysphagia. |
+| Patient-Reported Outcomes | Swallowing Quality of Life (Swal-QOL) | Questionnaire designed to measure quality of life related to oropharyngeal dysphagia. |
+| Patient-Reported Outcomes | Sydney Swallow Questionnaire (SSQ) | 17-question self-report inventory developed to measure symptomatic severity of oropharyngeal dysphagia. |
+| Patient-Reported Outcomes | MD Anderson Dysphagia Inventory (MDADI) | Self-administered questionnaire designed specifically for evaluating the impact of dysphagia on quality of life of patients with head and neck cancer. |
+| Clinical Assessment of Swallowing Function | 3-ounce water swallow test (WST) | Screening technique for aspiration risk. Involves administering 3 ounces of water to the individual and monitoring for signs of aspiration before, during, and after administration. |
+| Clinical Assessment of Swallowing Function | Yale Swallow Protocol | Screening protocol designed to identify patients at high risk for aspiration. Incorporates assessment of cognition, oral motor function, and the 3-ounce water swallow test. |
+| Clinical Assessment of Swallowing Function | Toronto Bedside Swallow Screening Test (TOR-BSST) | Screening tool administered at the bedside by trained screeners that identifies patients at risk for dysphagia following stroke. |
+| Clinical Assessment of Swallowing Function | Timed Water Swallowing Test (TWST) | Timed test of swallowing capacity with water designed for use in patients with neurogenic dysphagia. |
+| Clinical Assessment of Swallowing Function | Test of Mastication and Swallowing Solids (TOMASS) | Quantitative clinical assessment of solid bolus ingestion. |
+| Instrumental Assessment of Swallowing Function | Penetration-Aspiration Scale (PAS) | Scale designed to capture multidimensional depth of airway invasion during the modified barium swallow assessment. |
+| Instrumental Assessment of Swallowing Function | Modified Barium Swallow Impairment Profile (MBSImP) | Standardized assessment of swallowing impairment on the MBS study through examination of 17 physiologic components and associated standardized impairment scores. |
+| Instrumental Assessment of Swallowing Function | Dynamic Imaging Grade of Swallowing Toxicity (DIGEST) | Grading scale for use with MBS studies that reflects the interaction between safety (airway invasion) and efficiency (pharyngeal residue) to yield a global grade of pharyngeal dysphagia. |
+| Instrumental Assessment of Swallowing Function | Yale Pharyngeal Residue Severity Rating Scale | Anatomically defined and image-based tool to determine residue location and severity based on Fiberoptic Endoscopic Evaluation of Swallowing (FEES). |
+| Global Functional Scales | American Speech-Language-Hearing Association (ASHA) National Outcomes Measurement System (NOMS) Functional Communication Measure (FCM) for Swallowing | Assessment of overall swallowing function on a 7-point scale based on level of oral intake/method of feeding, need for compensatory strategies, and level of cueing. |
+| Global Functional Scales | Dysphagia Outcome and Severity Scale (DOSS) | 7-point scale developed to systematically rate the functional severity of dysphagia based on instrumental assessment (MBS or FEES) and recommendations for diet level, independence level, and type of nutrition. |
+
 <p data-content-block="how-to-read"><strong>How to read the tools for eating and swallowing outcomes</strong></p>
 
 - **What it is for:** groups the tools used to measure swallowing and eating in older adults with dysphagia by what they measure: diet, the patient's own report, bedside screening, instrumental studies and global function.
@@ -115,6 +135,13 @@ Healthy persons depend on a highly automated neuromuscular sensorimotor process 
 ![Table 31-2](hazzard8e_ch31_table-31-2_p441.webp)
 
 *TABLE 31-2 ■ NEUROMUSCULAR CONTROL OF SWALLOWING*
+
+| |
+|---|
+| **NEURAL CONTROL** |
+| • Afferent sensory fibers contained in cranial nerves<br>• Cerebral and midbrain fibers that synapse with brainstem swallowing centers<br>• Paired swallowing centers in the brain stem<br>• Efferent motor fibers contained in cranial nerves and the ansa cervicalis |
+| **MUSCLE CONTROL** |
+| • The masseters, temporalis, and pterygoids (innervated by cranial nerve V)<br>• The lip and buccal musculature, the orbicularis oris, and the buccinator (innervated by cranial nerve VII)<br>• The intrinsic and extrinsic lingual muscles (innervated by cranial nerve XII). |
 
 <a id="p442"></a>**[p. 442]**
 
@@ -180,9 +207,56 @@ Material can penetrate into the upper airway in normal individuals if the bolus 
 
 *TABLE 31-3 ■ NEUROLOGIC DISORDERS CAUSING DYSPHAGIA*
 
+| |
+|---|
+| Stroke |
+| Head trauma |
+| Parkinsonism and other movement and neurodegenerative disorders |
+| Progressive supranuclear palsy<br>Olivopontocerebellar atrophy<br>Huntington disease<br>Wilson disease |
+| Torticollis<br>Tardive dyskinesia |
+| Alzheimer disease and other dementias |
+| Motor neuron disease (amyotrophic lateral sclerosis) |
+| Guillain-Barré syndrome and other polyneuropathies |
+| Neoplasms and other structural disorders<br>Primary brain tumors<br>Intrinsic and extrinsic brainstem tumors<br>Base of skull tumors<br>Syringobulbia<br>Arnold-Chiari malformation<br>Neoplastic meningitis |
+| Multiple sclerosis |
+| Postpolio myelitis syndrome |
+| Infectious disorders<br>Chronic infectious meningitis<br>Syphilis and Lyme disease<br>Diphtheria<br>Botulism<br>Viral encephalitis, including rabies |
+| Myasthenia gravis |
+| Myopathy<br>Polymyositis, dermatomyositis, inclusion body myositis, and sarcoidosis<br>Myotonic and oculopharyngeal muscular dystrophy<br>Hyper- and hypothyroidism<br>Cushing syndrome |
+| Iatrogenic conditions<br>Medication side effects<br>Postsurgical neurogenic dysphagia<br>Neck surgery<br>Posterior fossa surgery<br>Irradiation of the head and neck |
+
 ![Table 31-4](hazzard8e_ch31_table-31-4_p445.webp)
 
 *TABLE 31-4 ■ WARNING SIGNS ASSOCIATED WITH DYSPHAGIA AND ASPIRATION RISK*
+
+| |
+|---|
+| **Decreased alertness or cognitive dysfunction** |
+| Stupor, coma, heavy sedation, delirium, “sundowning,” dementia, agitation |
+| Playing with food, inappropriate size of bites, talking or emotional lability during attempts to swallow |
+| **Changes in approach to food** |
+| Avoidance of eating in company |
+| Increase in amount of food remaining on plate |
+| Special physical preparation of food or avoidance of foods of specific consistency |
+| Prolonged mealtime, intermittent cessation of intake, frequent “wash downs” |
+| Compensatory measures (head and neck movements) |
+| Laborious chewing, repetitive swallowing |
+| Coughing and choking on swallowing, increased need to clear throat |
+| **Manifestations of impaired oropharyngeal functions** |
+| Dysarthria |
+| Wet, hoarse voice and other voice changes |
+| Dysfunction of focal musculature (facial asymmetries, abnormal reflexes or dystonia, dyskinesias or fasciculations) |
+| Drooling or oral spillage, pooling and pocketing of food |
+| Frequent throat clearing |
+| **Patient complaints or observations of** |
+| Difficulty initiating a swallow |
+| Sensation of obstruction of bolus in the throat or chest |
+| Regurgitation of food or acid |
+| Inability to handle secretions |
+| Unexplained weight loss |
+| Impaired breathing during meals or immediately after eating |
+| Pain on swallowing |
+| Leakage of food or saliva from a tracheostomy site |
 
 Because cognitive function and/or communication may be impaired, it is important for the practitioner to note the warning signs associated with dysphagia and risk of aspiration (Table 31-4). The entire eating process, which includes self-feeding (transferring food from the table to the mouth) in addition to swallowing, is affected in patients with dementia. The inability to eat safely is one of the most life-threatening impairments for these patients frequently leading to pneumonia onset. Between 50% and 75% of patients who have had a recent acute stroke develop eating and swallowing problems, with ensuing complications of malnutrition and pneumonia. Brainstem or bilateral hemispheric strokes predictably produce dysphagia, but unilateral lesions also can contribute to dysphagia.
 
@@ -199,6 +273,13 @@ Older adults are much more likely to be taking medications for multiple medical 
 ![Table 31-5](hazzard8e_ch31_table-31-5_p446.webp)
 
 *TABLE 31-5 ■ MECHANISMS BY WHICH COMMON MEDICATIONS CONTRIBUTE TO DYSPHAGIA*
+
+| |
+|---|
+| **Xerostomia**<br>Anticholinergic effects<br>Tricyclic antidepressants<br>Antipsychotic agents<br>Antihistamine drugs<br>Antispasmodic drugs<br>Anti-parkinsonism drugs<br>Antiemetic drugs<br>Other mechanisms<br>Antihypertensives (eg, diuretics, calcium channel blockers) |
+| **Reduction in esophageal and/or laryngeal peristalsis**<br>Antihypertensive drugs (eg, dihydropyridine calcium channel blockers)<br>Antianginal drugs (eg, nitrates) |
+| **Delayed neuromuscular responses**<br>Drugs that promote delirium (eg, anticholinergic agents, opiates, benzodiazepines)<br>Drugs that have extrapyramidal side effects (eg, antipsychotic drugs) |
+| **Esophageal injury and/or inflammation**<br>Drugs that relax the lower esophageal sphincter (eg, calcium channel blockers, nitrates)<br>Large pills that have incomplete esophageal transit |
 
 An altered level of attention and cognition may also produce special concerns with regard to safe eating and swallowing. Delirium is frequently underrecognized and undertreated in both hospital and institutional settings. In general, testing an inattentive adult for dysphagia results in the poorest evaluation. If swallowing is assessed during one of these episodes, aspiration is likely to occur. If a staff member at a hospital or nursing home feeds a patient during one of these intervals, the outcome may be disastrous.
 
@@ -217,6 +298,37 @@ Symptoms of esophageal dysphagia include food “hanging up” behind the sternu
 ![Table 31-6](hazzard8e_ch31_table-31-6_p447.webp)
 
 *TABLE 31-6 ■ HISTORICAL DATA USED FOR CLINICAL DIAGNOSIS OF DYSPHAGIA*
+
+| |
+|---|
+| **Site or timing of impairment** |
+| Oral (problems with chewing, bolus gathering, initiation of swallow) |
+| Pharyngeal (problem immediately on swallowing, choking after a long delay, suggestive of passage of residue from the pharynx into the larynx) |
+| Esophageal (seconds after swallow, behind chest bone) |
+| **Onset, frequency, and progression** |
+| Duration, sudden onset related to a specific event (stroke, pill impaction, etc), or gradual |
+| Frequency (constant, intermittent) |
+| Progression and severity (including more and more foods and impairing nutrition and hydration) |
+| **Aggravating factors and compensatory mechanisms** |
+| Food consistency (solids and/or liquids) |
+| Temperature |
+| Usefulness of sucking, turning, and tilting of head, and so on |
+| Intermittent, constant, or fatiguing symptoms |
+| **Associated symptoms** |
+| Change in speech or voice |
+| Weakness; lack of control of musculature, particularly of the head and neck |
+| Choking or coughing |
+| Repetitive swallows or increased need to clear the throat |
+| Regurgitation (pharyngeal and nasal, or esophageal and gastric; immediately on swallow, or long delay, undigested food, putrefied or secretions?) |
+| Fullness/tightness in the throat (globus sensation) |
+| Pain, localized or radiating |
+| Odynophagia (pain on passage of bolus) |
+| **Ancillary symptoms and evidence of complications** |
+| Loss of weight or loss of energy (including from dehydration) |
+| Change in appetite; attitude toward food, toward eating in company; preparation of foods |
+| Respiratory problems (cough, increased sputum production, shortness of breath, pneumonias and other respiratory infections) |
+| Sleep disturbances (secondary to secretion management or regurgitation) |
+| Changes in salivation (water brash or dry mouth) |
 
 ## SCREENING ACROSS A CONTINUUM OF CARE SETTINGS
 
@@ -241,6 +353,13 @@ The clinical evaluation is noninstrumental and although often referred to as a �
 ![Table 31-7](hazzard8e_ch31_table-31-7_p448.webp)
 
 *TABLE 31-7 ■ CLINICAL AND BEDSIDE SWALLOWING METHODS AND MEASURES*
+
+| | |
+|---|---|
+| **History**<br>Patient report of problem<br>Family report of problem<br>History of pneumonia<br>Type of neurologic insult<br>Nutritional status<br>Gastrointestinal anomaly<br>Structural abnormality<br>Previous surgery<br>Other disease<br>Medications | **Oral motor**<br>Tongue strength/range of motion<br>Lip seal/pucker<br>Jaw strength/lateralization<br>Soft palate movement/symmetry<br>Dysarthria<br>Speech intelligibility<br>Oral apraxia<br>Volitional cough<br>Ability to follow directions<br>Management of secretions |
+| **Voice**<br>Breathiness<br>Harshness<br>Wet/gurgly<br>Strained/strangled<br>Overall dysphonia/aphonia<br>Resonance | **Trial swallows**<br>*Bolus type:*<br>Thin liquid<br>Thick liquid<br>Puree<br>Solid<br>*Swallowing-related events:*<br>Oral transit estimate<br>Estimate swallow duration<br>Laryngeal elevation<br>Voice quality after swallow<br>Ability to feed self<br>Swallows per bolus<br>Spontaneous cough<br>Estimate of penetration/aspiration<br>Estimate of oral stasis<br>**Observation of meal** |
+
+Reproduced with permission from McCullough GH, Wertz RT, Rosenbek JC, et al. Clinicians’ preferences and practices in conducting clinical/bedside and videofluoroscopic swallowing examination in an adult/neurogenic population. Am J Speech Lang Pathol. 1999;8(2):149–163.
 
 Although a noninstrumental assessment provides a breadth of information, it can only increase the suspicion of aspiration through findings such as increased secretions or a wet and/or gurgly voice quality. Given the possibility of silent aspiration as a result of decreased cognition or diminished sensation in older people, coughing and throat clearing, which are the characteristic signs of aspiration, may be absent. To rule out aspiration with an acceptable level of confidence, an instrumental assessment is often necessary. Moreover, effective dysphagia intervention relies on an accurate diagnosis of the specific pathophysiology. That is, the underlying movement disorder that results in disordered bolus flow in terms of direction, duration, and clearance, must be defined and remediated in order to eliminate or minimize the dysphagia. Most frequently, instrumental methods are necessary to clarify the aspects of the swallowing sequence that must be modified to effect safe and efficient bolus flow. Although clinicians must pursue a complete oropharyngeal and esophageal assessment of many dysphagic patients, this section focuses on oropharyngeal dysphagia, and the reader is referred to Chapter 85 for a discussion of esophageal disorder.
 

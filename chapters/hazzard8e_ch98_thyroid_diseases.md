@@ -127,6 +127,28 @@ Overt hyperthyroidism is defined as a low TSH with elevated free T4 or T3. The p
 
 ![Table 98-3](hazzard8e_ch98_table98-3_p1549.webp)
 
+**Table 98-3 - Comparison of clinical features of hyperthyroidism in older versus young patients**
+
+| SYMPTOMS AND SIGNS | OLDER, ≥ 70 Y (%) | YOUNG, ≤ 50 Y (%) |
+|---|---|---|
+| Tachycardia | 71 | 96 |
+| Fatigue | 56 | 84 |
+| Weight loss | 50 | 51 |
+| Tremor | 44 | 84 |
+| Dyspnea | 41 | 56 |
+| Apathy | 41 | 25 |
+| Anorexia | 32 | 4 |
+| Nervousness | 31 | 84 |
+| Hyperactive reflexes | 28 | 96 |
+| Weakness | 27 | 61 |
+| Depression | 24 | 22 |
+| Increased sweating | 24 | 95 |
+| Diarrhea | 18 | 43 |
+| Muscular atrophy | 16 | 10 |
+| Confusion | 16 | 0 |
+| Heat intolerance | 15 | 92 |
+| Constipation | 15 | 0 |
+
 > *Table 98-3. Comparison of clinical features of hyperthyroidism in older versus young patients.*
 
 Thyroid storm describes the most severe symptomatic presentation of thyrotoxicosis. In thyroid storm, central nervous and cardiovascular systems may be particularly compromised, and patients may present with delirium, psychosis, coma, extreme tachycardia, or heart failure. Such patients usually require hospitalization and management by an endocrinologist. Although diagnostic criteria have been proposed for the diagnosis of thyroid storm, any patient whose clinical status is compromised from the effects of hyperthyroidism should be managed aggressively to remove the impact of thyroid dysfunction from the clinical picture.
@@ -176,6 +198,26 @@ Overt hyperthyroidism [sic - hypothyroidism] is defined as a high TSH with low f
 - *Cardiovascular*: bradycardia, pericardial effusion, congestive heart failure
 
 ![Table 98-5](hazzard8e_ch98_table98-5_p1551.webp)
+
+**Table 98-5 - Comparison of clinical features of overt hypothyroidism in older versus young patients**
+
+| SYMPTOMS AND SIGNS | OLDER, ≥ 70 Y (%) | YOUNG, ≤ 55 Y (%) |
+|---|---|---|
+| Bradycardia | 12 | 19 |
+| Fatigue | 68 | 83 |
+| Weight gain | 24 | 59 |
+| Cold intolerance | 35 | 65 |
+| Depression | 28 | 52 |
+| Disorientation | 9 | 0 |
+| Hypoactive reflexes | 24 | 31 |
+| Weakness | 53 | 67 |
+| Paresthesia | 18 | 61 |
+| Dry skin | 35 | 45 |
+| Hair loss | 12 | 28 |
+| Reduced hearing | 32 | 25 |
+| Muscle cramps | 20 | 55 |
+| Snoring | 18 | 22 |
+| Constipation | 33 | 41 |
 
 > *Table 98-5. Comparison of clinical features of overt hypothyroidism in older versus young patients.*
 
@@ -259,6 +301,12 @@ The evaluation of a thyroid nodule does not differ by age. The main consideratio
 <span id="ch98-fna-pattern" data-reader-metadata="exam"></span>All other patients meeting the criteria in **Table 98-8** should undergo fine-needle aspiration (FNA) with ultrasound guidance, which improves the accuracy. For multinodular goiters, any nodule that meets criteria for aspiration should undergo FNA. Categories of FNA results are summarized in **Figure 98-5**. Nodules with either atypia of undetermined significance or follicular lesions of undetermined significance should have additional analysis of aspirates using molecular analysis, using either an mRNA classifier system or mutational analysis. Nodules determined to be benign should have ultrasound follow-up, and those at high risk of malignancy should be removed surgically, usually a total thyroidectomy.
 
 ![Table 98-8](hazzard8e_ch98_table98-8_p1555.webp)
+
+**Table 98-8 - Fine-needle aspiration (FNA) of a thyroid nodule**
+
+| |
+|---|
+| FNA indicated<br>• Abnormal cervical lymph nodes<br>• Nodules ≥ 1 cm that are solid and hypoechoic<br>• Nodules ≥ 1.5 cm that are isoechoic or hyperechoic solid<br>FNA or observation<br>• Mixed cystic-solid nodules or spongiform nodules ≥ 2 cm<br>FNA not required/indicated<br>• Purely cystic nodules<br>• Nodules < 1 cm |
 
 > *Table 98-8. Fine-needle aspiration (FNA) of a thyroid nodule.*
 

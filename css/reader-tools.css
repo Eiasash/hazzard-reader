@@ -212,7 +212,8 @@ button:disabled[data-unavailable]::after{content:attr(data-unavailable);display:
 
 #markUndoToast:not([hidden]){display:flex;min-block-size:44px;align-items:center;justify-content:center;gap:8px;color:var(--ink);font:400 var(--type-label)/1.25 var(--ui)}
 body>#markUndoToast:not([hidden]){position:fixed;z-index:11;inset:auto;left:50%;transform:translateX(-50%);width:max-content;max-inline-size:calc(var(--vv-width,100vw) - 24px);padding:0 8px 0 14px;background:var(--surface);border:1px solid var(--control);border-radius:999px;box-shadow:0 3px 12px rgb(0 0 0 / .16)}
-body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 8px)}
+body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
+body>#markUndoToast[data-place="bottom"]:not([hidden]){top:auto;bottom:calc(var(--undo-floor) + 6px)}
 #highlightEditor:has(>#markUndoToast:not([hidden])){display:flex;flex-direction:column}
 #highlightEditor>#markUndoToast{order:-1;color:var(--muted)}
 #markUndoToast button{min-block-size:44px;min-inline-size:44px;padding:2px 8px;font:600 var(--type-label)/1.25 var(--ui);color:var(--accent)}

@@ -50,6 +50,15 @@ Table 2-1 summarizes the actual and projected aging population of the United Sta
 
 *TABLE 2-1 ■ ACTUAL AND PROJECTED GROWTH OF THE OLDER US POPULATION, 1900 TO 2050 (MILLIONS)*
 
+| | TOTAL POPULATION (ALL AGES) | 65 YEARS AND OLDER<br>NUMBER | 65 YEARS AND OLDER<br>% OF TOTAL | 85 YEARS AND OLDER<br>NUMBER | 85 YEARS AND OLDER<br>% OF ≥ 65 |
+|---|---|---|---|---|---|
+| 1900 | 76 | 3.1 | 4.1 | 0.1 | 3.3 |
+| 1950 | 151 | 12 | 8.1 | 0.6 | 4.9 |
+| 2000 | 281 | 35 | 12 | 4.2 | 12 |
+| 2050 | 400 | 84 | 21 | 18 | 22 |
+
+Data from Population Division, US Census Bureau, Washington, DC, 20233.
+
 This aging of the population has important implications for family structures, the labor market, economy, medicine, and long-term care; moreover, it ensures that older adults will be an increasingly influential segment of our population.
 
 ### Global Aging
@@ -73,6 +82,15 @@ Survival curves are commonly used to illustrate the proportion of a population t
 ![Table 2-2](hazzard8e_ch2_table-2-2_p25.webp)
 
 *TABLE 2-2 ■ LIFE EXPECTANCY IN 2017 (YEARS)*
+
+| AGE | MALE<br>ALL | MALE<br>WHITE | MALE<br>BLACK | MALE<br>HISPANIC | FEMALE<br>ALL | FEMALE<br>WHITE | FEMALE<br>BLACK | FEMALE<br>HISPANIC |
+|---|---|---|---|---|---|---|---|---|
+| At birth | 76 | 76 | 72 | 79 | 81 | 81 | 79 | 84 |
+| At 65 years | 18 | 18 | 16 | 20 | 21 | 21 | 20 | 23 |
+| At 75 years | 11 | 11 | 11 | 13 | 13 | 13 | 13 | 15 |
+| At 85 years | 5.9 | 5.9 | 6.1 | 6.7 | 7 | 6.9 | 7.3 | 8 |
+
+Data from Arias E. United States Life Tables, 2017. Natl Vital Stat Rep. 2019;68(7):1–66.
 
 While the above survival curves are based on observed data, life tables project the life expectancy for a given birth cohort. These projections assume that period-specific death rates apply to the future. While there may be deviations from this assumption, this method evaluates the long-range implications of the contemporary death rates. Table 2-2 illustrates the life expectancy projections at birth, 65, 75, and 85 years for men and women, and across race and Hispanic ethnicity. Notably, the older age groups in 2017 have a higher expected age at death compared with those born in 2017. This is because survival to older age represents a selected group of individuals who are more likely to continue to survive. For example, those who are 85 years in 2017 represent a selected group who have already exceeded the median life expectancy for the population, so it is not surprising that this group represent a healthy survivor group with an additional life expectancy of another 5.9 years for men and 7 years for women. In developed countries, women have a greater projected life expectancy than men. At any given age, including preconception, women have lower mortality rates than men. Many explanations for the female survival advantage have been proposed including genetics, hormones, lower rates of smoking and alcohol <a id="p26"></a>**[p. 26]** use, greater health-seeking behavior, differences in occupational hazards, and others.
 
@@ -136,6 +154,23 @@ Recent estimates from the National Vital Statistics Report (Table 2-3) have impl
 
 *TABLE 2-3 ■ LEADING CAUSES OF DEATH AMONG PERSONS 65 YEARS AND OLDER IN 2017*
 
+| CAUSE OF DEATH | NUMBER OF DEATHS | DEATH RATE (PER 100,000 POPULATION) | % OF ALL DEATHS IN PERSONS ≥ 65 YEARS |
+|---|---|---|---|
+| Heart disease | 519,052 | 1021 | 25 |
+| Malignant neoplasms | 427,896 | 841 | 21 |
+| Chronic lower respiratory disease | 136,139 | 268 | 6.6 |
+| Cerebrovascular disease | 125,653 | 247 | 6.1 |
+| Alzheimer disease | 120,107 | 236 | 5.8 |
+| Diabetes mellitus | 59,020 | 116 | 2.9 |
+| Unintentional injuries | 55,951 | 110 | 2.7 |
+| Influenza and pneumonia | 46,862 | 92 | 2.3 |
+| Nephritis, nephrotic syndrome, and nephrosis | 41,670 | 82 | 2.0 |
+| Parkinson disease | 31,177 | 61 | 1.5 |
+| All other causes (residual) | 503,877 | 24 | 24 |
+| **Total** | **2,067,404** | **4,065** | **100** |
+
+Data from Heron M. Deaths: Leading Causes for 2017. Natl Vital Stat Rep. 2019;68(6):1–77.
+
 > *[sic — Table 2-3 prints "24" for the death rate (per 100,000) of "All other causes (residual)", duplicating the percentage column; the listed total (4,065) minus the 10 named causes (3,074) gives 991 per 100,000.]*
 
 The risk of nonintentional accidents and falls that result in death can be partially a consequence of sensory and functional decline. Thus the leading causes of death have overlapping and underlying causal risk factors.
@@ -174,6 +209,26 @@ Population-based surveys and epidemiologic cohort studies can provide more accur
 
 *TABLE 2-4 ■ MOST COMMON CHRONIC CONDITIONS PER 100 MEDICARE BENEFICIARIES 65 YEARS AND OLDER IN 2017*
 
+| CONDITION | MALE | FEMALE |
+|---|---|---|
+| Hypertension | 56 | 58 |
+| Hyperlipidemia | 41 | 41 |
+| Ischemic heart disease | 32 | 22 |
+| Arthritis | 27 | 38 |
+| Diabetes | 29 | 26 |
+| Chronic kidney disease | 26 | 23 |
+| Depression | 13 | 22 |
+| Heart failure | 14 | 13 |
+| Chronic obstructive pulmonary disease | 12 | 12 |
+| Alzheimer disease | 9 | 12 |
+| Atrial fibrillation | 9 | 8 |
+| Cancer | 9 | 7 |
+| Osteoporosis | 0 | 11 |
+| Asthma | 3 | 6 |
+| Stroke | 4 | 4 |
+
+Data from chronic conditions among Medicare beneficiaries, 2017. https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Chronic-Conditions/CC_Main.
+
 ### Co-Occurrence of Multiple Chronic Conditions
 
 A core principle of geriatric medicine is that chronic conditions often occur in combination among older adults. Multiple chronic conditions are common among older adults. In 2018, 33% of adults 45 to 64 years had two or more chronic conditions, compared with 64% of adults 65 years and older. When one or more chronic conditions occur in relation to an index condition, this is often termed comorbidity; whereas when multiple chronic conditions occur together, this is termed multimorbidity. Multimorbidity accumulates with time, varies by ethnicity, and accelerates in later life. African-Americans have substantially higher levels of multimorbidity at every age, with similar age acceleration (Figure 2-8). Multimorbidity is a risk factor for multiple outcomes that include hospitalization, disability, and death, and comorbidity can increase the risk of outcomes associated with an index condition. For example, comorbidity can increase the risk of all-cause mortality among women with breast cancer, compared with women with breast cancer and no comorbid conditions. Moreover, comorbidity can complicate the treatment of a given condition, and certain therapies may be contraindicated, such as the use of diuretics to treat hypertension in the presence of comorbid gout.
@@ -198,11 +253,45 @@ Another way to appreciate the burden of chronic conditions in older adults is to
 
 *TABLE 2-5 ■ OUTPATIENT MEDICAL VISITS AND REASONS FOR THE VISIT<sup>a</sup> ACCORDING TO AGE GROUP, UNITED STATES, 2016*
 
+| AGE GROUP | NUMBER OF VISITS PER 100 PERSONS PER YEAR<sup>b</sup> | PERCENT VISITS FOR CHRONIC PROBLEMS (ROUTINE OR FLARE-UP) |
+|---|---|---|
+| < 15 | 257 | 16 |
+| 15–24 | 153 | 31 |
+| 25–44 | 205 | 33 |
+| 45–64 | 302 | 44 |
+| 65–74 | 465 | 49 |
+| 75+ | 547 | 54 |
+
+<sup>a</sup>Table does not account for pre- or postsurgery/injury follow-up, nonillness care, or unknown reason for visit.
+<sup>b</sup>Per person estimates utilizing 2010 census numbers.
+Data from National Ambulatory Medical Care Survey: 2016 National Summary Tables. https://www.cdc.gov/nchs/data/ahcd/namcs_summary/2016_namcs_web_tables.pdf.
+
 Based on data from the National Hospital Discharge Survey, heart disease is the top cause of hospitalization in persons aged 65 and older and accounts for nearly 600 hospitalizations per 10,000 people per year (Table 2-6). Among the different types of heart disease, heart failure results in the highest burden of hospitalizations, due to the recurrent nature of this condition. After heart disease, the most common causes of hospitalization are cerebrovascular disease, pneumonia, cancer, fractures, osteoarthritis, septicemia, and <a id="p33"></a>**[p. 33]** urinary tract infections, which all have rates that exceed 100 hospitalizations per 10,000 people per year.
 
 ![Table 2-6](hazzard8e_ch2_table-2-6_p33.webp)
 
 *TABLE 2-6 ■ THE 10 LEADING CAUSES OF HOSPITALIZATION IN PERSONS AGED 65 AND OLDER, FIRST LISTED DIAGNOSIS IN UNITED STATES, 2010*
+
+| | DISCHARGE RATE PER 10,000 POPULATION |
+|---|---|
+| 1. Heart disease | 582 |
+| Acute myocardial infarction | 87 |
+| Coronary atherosclerosis | 92 |
+| Other ischemic heart disease | 11 |
+| Cardiac dysrhythmias | 124 |
+| Congestive heart failure | 178 |
+| 2. Pneumonia | 153 |
+| 3. Cerebrovascular disease | 164 |
+| 4. Malignant neoplasms | 146 |
+| 5. Fractures, all sites | 145 |
+| Fractures, neck of femur | 64 |
+| 6. Osteoarthrosis and allied disorders | 141 |
+| 7. Septicemia | 129 |
+| 8. Urinary tract infection | 104 |
+| 9. Chronic bronchitis | 98 |
+| 10. Psychoses | 52 |
+
+Data from National Hospital Discharge Survey: 2010 annual summary with detailed diagnosis and pocedure data. National Center for Health Statistics. Vital Health Stat. 2012;13(151). http://www.cdc.gov/nchs/data/nhds/3firstlisted/2010first3_rateage.pdf.
 
 > *[sic — Table 2-6 numbers Pneumonia (153) as 2 and Cerebrovascular disease (164) as 3 despite the higher rate for cerebrovascular disease; the text on p. 32 lists cerebrovascular disease before pneumonia.]*
 
@@ -359,6 +448,39 @@ Health behavior can precipitate or slow functional decline among older adults. S
 ![Table 2-7](hazzard8e_ch2_table-2-7_p42.webp)
 
 *TABLE 2-7 ■ BEHAVIORAL RISK FACTORS IN MIDDLE-AGED AND OLDER PERSONS, UNITED STATES, 2018*
+
+| | PERCENTAGE OF AGE GROUP<br>45–64 | PERCENTAGE OF AGE GROUP<br>65+ |
+|---|---|---|
+| **Alcoholic beverages** | | |
+| ≥ 1 within the past 30 days | 53 | 42 |
+| Men > 14/wk Women > 7/wk | 35 | 14 |
+| Men ≥ 5 / Women ≥ 4 at one time within the past 30 days | 8.9 | 4.1 |
+| **BMI** | | |
+| Overweight (25.0–29.9) | 37 | 39 |
+| Obese (≥ 30.0) | 36 | 29 |
+| Any physical activity within past 30 days | 32 | 19 |
+| **Smoking status** | | |
+| Everyday | 13 | 6.3 |
+| Some days | 4.6 | 2.5 |
+| Former | 26 | 40 |
+| Never | 56 | 52 |
+| **Immunization** | | |
+| Flu in past year | 34 | 54 |
+| Pneumonia ever | 25 | 71 |
+| **Use of seatbelts** | | |
+| Always | 89 | 90 |
+| Nearly always | 5.3 | 2.1 |
+| Sometimes | 2.2 | 0.6 |
+| Seldom | 0.8 | 2 |
+| Never | 1.8 | 0.5 |
+| **Length of time since last routine checkup** | | |
+| Past 12 mo | 80 | 92 |
+| 1–2 y ago | 9.8 | 4.9 |
+| 2–5 y ago | 5 | 1.5 |
+| > 5 y ago | 4.6 | 1.6 |
+| Never | 0.5 | 0.3 |
+
+Reproduced with permission from Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance System Survey Questionnaire. Atlanta, Georgia: US Department of Health and Human Services, Centers for Disease Control and Prevention, 2018.
 
 A plurality of randomized controlled trials among older adult populations target specific health behaviors to slow disease progression or reduce the incidence of functional decline. Smoking abstention or cessation, regular physical activity, and healthy diet are certainly recommended for the preservation of older adult health and independence. However, the associations between individual behaviors and health outcomes appear to weaken among older adult populations in observational data as well as in randomized trials. Compared to those assigned to health education control groups, older adult participants engaging in behavioral intervention arms commonly experience modest reduction in the incidence of transient or permanent impairment over follow-up. The smaller than expected differences in incident mobility limitation between trial
 

@@ -30,7 +30,7 @@ Normal young-adult GFR is about 125 mL/min/1.73 m². GFR below 15 mL/min/1.73 m�
 - **Exam trap:** an older adult with GFR 60–89 and albuminuria under 30 mg/g (G2 A1) and no other marker of kidney damage does not have CKD; albuminuria shifts prognosis as much as GFR does, so stage both letters (for example G3a A2), never the GFR alone.
 - **Memory hook:** **G** for **G**FR goes down the rows, **A** for **A**lbuminuria goes **A**cross; the colours climb like a traffic light, green to red.
 
-> Current practice (not the book): Use the race-free 2021 Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) formula. Avoid creatinine alone or race-adjusted estimates — KDIGO CKD guideline, 2024.
+The book's equations estimate GFR from creatinine, sex, age and race; the 2021 CKD-EPI equation now in use leaves race out<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 ### Epidemiology and progression risk
 
@@ -86,11 +86,11 @@ Older-adult CKD care weighs disease-modifying benefit against side effects, poly
 
 Blood pressure control slows CKD progression. The CKD target is **120 to 130/< 90 mm Hg**, or below 130/80 mm Hg with diabetes. An angiotensin-converting enzyme inhibitor (ACEI) or angiotensin receptor blocker (ARB) lowers blood pressure and proteinuria. Avoid combining an ACEI with an ARB because complications increase.
 
-> Current practice (not the book): KDIGO 2024 suggests standardized systolic blood pressure below 120 mm Hg when tolerated. Relax targets for frailty, falls, postural hypotension, or limited life expectancy — KDIGO CKD guideline, 2024.
+> Current practice (not the book): Exam: systolic 120 to 130 mm Hg and diastolic under 90. Now: systolic below 120 mm Hg if tolerated, by standardized measurement; less strict with frailty, falls, postural hypotension or very limited life expectancy. <span class="study-source-link">— KDIGO, 2024</span>
 
 **Sodium-glucose cotransporter-2 (SGLT2) inhibitors** lower kidney risks in type 2 diabetes with CKD. Glucagon-like peptide-1 (GLP-1) receptor agonists also reduce kidney risks. Emerging evidence supports SGLT2 inhibitors in nondiabetic CKD such as immunoglobulin A (IgA) nephropathy. Statins, alone or with ezetimibe, are recommended once eGFR falls below 60 mL/min/1.73 m².
 
-> Current practice (not the book): Start SGLT2 inhibitors at eGFR ≥ 20 mL/min/1.73 m². Use in diabetic CKD, heart failure, or ACR ≥ 200 mg/g, continuing below 20 — KDIGO CKD guideline, 2024.
+> Current practice (not the book): Exam: SGLT2 inhibitors for type 2 diabetes with CKD; without diabetes the data are still emerging. Now: also without diabetes, at eGFR 20 or more with ACR 200 mg/g or more, or with heart failure. <span class="study-source-link">— KDIGO, 2024</span>
 
 ### Nephrotoxins, salt, and dietary protein
 
@@ -98,15 +98,13 @@ CKD predisposes to AKI, which speeds ESKD progression. Avoid **nonsteroidal anti
 
 Protein restriction lacks clear benefit in nondiabetic stage 3 or lower CKD. In stages 4 to 5, low-protein diets (0.5 to 0.6 g/kg/day) may slow progression. Very-low-protein diets (0.3 to 0.4 g/kg/day) may do the same; either needs regular monitoring to prevent malnutrition.
 
-> Current practice (not the book): KDIGO 2024 suggests 0.8 g/kg/day protein in CKD G3 to G5. Supervise very-low-protein diets closely, and raise targets in frailty or sarcopenia — KDIGO CKD guideline, 2024.
+> Current practice (not the book): Exam: in stages 4 to 5, 0.5 to 0.6 or even 0.3 to 0.4 g/kg/day may slow progression. Now: 0.8 g/kg/day in stages G3 to G5, and consider more with frailty or sarcopenia. <span class="study-source-link">— KDIGO, 2024</span>
 
 ### Pre-dialysis mineral and bone care
 
-Phosphate retention and low vitamin D activation drive secondary hyperparathyroidism. Monitor serum phosphate, 25-hydroxyvitamin D, and parathyroid hormone (PTH) regularly. Start with dietary phosphate restriction. Add mealtime **phosphate binders** (calcium acetate, sevelamer, or lanthanum carbonate) if hyperphosphatemia persists.
+Phosphate retention and low vitamin D activation drive secondary hyperparathyroidism. Monitor serum phosphate, 25-hydroxyvitamin D, and parathyroid hormone (PTH) regularly. Start with dietary phosphate restriction. Add mealtime **phosphate binders** (calcium acetate, sevelamer, or lanthanum carbonate) if hyperphosphatemia persists, and limit the dose of calcium-based ones<span class="study-source-link"> (KDIGO, 2017)</span>.
 
-Replace low 25-hydroxyvitamin D with cholecalciferol or ergocalciferol. Use active vitamin D analogs such as calcitriol cautiously only for severe unresponsive PTH elevation. Evaluate nonresponders for tertiary hyperparathyroidism.
-
-> Current practice (not the book): Avoid routine calcitriol in non-dialysis CKD G3a to G5. Reserve analogs for severe progressive hyperparathyroidism in G4 to G5, and limit calcium-based binders — KDIGO CKD-MBD guideline update, 2017.
+Replace low 25-hydroxyvitamin D with cholecalciferol or ergocalciferol. Do not use active vitamin D analogs such as calcitriol routinely; reserve them, with great care because of hypercalcemia, for severe, progressive, unresponsive PTH elevation in stages G4 to G5<span class="study-source-link"> (KDIGO, 2017)</span>. Evaluate nonresponders for tertiary hyperparathyroidism.
 
 ```chart
 type: bar
@@ -125,7 +123,7 @@ ESKD cutoff (<) | 15 | p. 1278
 
 ### Definition and epidemiology
 
-Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days. Creatinine lags behind early renal injury. Urine output classifies AKI and guides prognosis, with **nonoliguric AKI** carrying better outcomes.
+Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days: by at least 0.3 mg/dL (26.5 µmol/L) within 48 hours or to at least 1.5 times baseline within 7 days; urine output below 0.5 mL/kg/h for 6 hours also qualifies<span class="study-source-link"> (KDIGO, 2012)</span>. Creatinine lags behind early renal injury. Urine output classifies AKI and guides prognosis, with **nonoliguric AKI** carrying better outcomes.
 
 **Urine output categories and prognosis in acute kidney injury**
 
@@ -139,8 +137,6 @@ Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days
 
 - **Prognostic ladder:** **nonoliguric (>400 mL/day)** carries the best prognosis; **oliguric (100–400 mL/day)** signals intermediate severity; **anuric (<100 mL/day)** signals severe injury or complete obstruction.
 - **Trap:** a rising creatinine is not very sensitive to early injury, so a small rise already matters.
-
-> Current practice (not the book): KDIGO defines AKI as creatinine rising ≥ 0.3 mg/dL (26.5 µmol/L) in 48 hours. Baseline rises ≥1.5x in 7 days or urine < 0.5 mL/kg/h for 6 hours also qualify — KDIGO AKI guideline, 2012.
 
 Most patients with AKI are **older than 65 years**. Preexisting CKD, polypharmacy, and blunted thirst drive this vulnerability. Even a creatinine rise under 50% is associated with a significantly higher long-term CKD risk.
 
@@ -173,9 +169,7 @@ Unilateral ureteral obstruction rarely raises creatinine markedly without CKD or
 
 ### Drugs and nephrotoxins
 
-Older adults develop AKI chiefly from hypovolemia, sepsis, and drug toxicity. Common culprits are NSAIDs, diuretics, ACEIs, ARBs, and antibiotics. **NSAID use doubles AKI risk after age 65**. NSAIDs block afferent arteriolar dilation while ACEIs and ARBs remove efferent arteriolar constriction.
-
-> Current practice (not the book): <span id="ch83s-sglt2-aki" data-practice-ids="mcq-7e475d72d1c6b9b8c726614b" data-reader-metadata="exam"></span>SGLT2 inhibitors cause natriuresis **without raising AKI risk**; in trials they lowered it by 23%. — KDIGO CKD guideline, 2024.
+Older adults develop AKI chiefly from hypovolemia, sepsis, and drug toxicity. Common culprits are NSAIDs, diuretics, ACEIs, ARBs, and antibiotics. **NSAID use doubles AKI risk after age 65**. NSAIDs block afferent arteriolar dilation while ACEIs and ARBs remove efferent arteriolar constriction. <span id="ch83s-sglt2-aki" data-practice-ids="mcq-7e475d72d1c6b9b8c726614b" data-reader-metadata="exam"></span>SGLT2 inhibitors cause natriuresis, and a past exam question counted empagliflozin among the drugs that can cause AKI, but overall they **lower AKI risk**<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 ATN follows tubular uptake of toxins like intravenous contrast, chemotherapy, or aminoglycosides. Pigment injury from hemoglobin or myoglobin after trauma, hemolysis, or prolonged seizures also causes ATN. **Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
 
@@ -190,7 +184,7 @@ Preventive planning begins before contrast exposure. Risk factors for **contrast
 
 Confirm the imaging study's benefit before ordering contrast. Stop nephrotoxins when possible, hydrate with isotonic saline, and choose a low- or iso-osmolar contrast agent.
 
-> Current practice (not the book): Give intravenous normal saline before iodinated contrast in AKI or eGFR < 30 mL/min/1.73 m² if not on maintenance dialysis; in individual high-risk cases it may be considered at eGFR 30 to 44 — ACR–NKF consensus, 2020.
+> Current practice (not the book): Exam: isotonic saline before contrast in higher-risk patients, which includes old age, diabetes and any CKD; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and case by case slightly above 30. <span class="study-source-link">— ACR–NKF, 2020</span>
 
 ### Presentation and diagnostic evaluation
 
@@ -208,7 +202,7 @@ Renal ultrasound checks hydronephrosis, size, and echogenicity, which rises in b
 
 Treatment reverses the primary cause while closely tracking volume, electrolytes, and acid-base status. Replete prerenal hypovolemia with isotonic fluid while monitoring respiratory status. Relieve postrenal obstruction promptly with a bladder catheter, ureteral stent, or nephrostomy.
 
-Diuretics help control intrinsic volume overload and prevent respiratory failure. However, maintaining urine output above oliguric thresholds does not improve AKI outcomes. Manage nonacute hyperkalemia with dietary potassium restriction and diuretics.
+Diuretics help control intrinsic volume overload and prevent respiratory failure. However, maintaining urine output above oliguric thresholds does not improve AKI outcomes. Manage nonacute hyperkalemia with dietary potassium restriction and diuretics; in severe hyperkalemia give intravenous calcium gluconate if the electrocardiogram has changed, then insulin with glucose, checking blood glucose for hours afterwards, and consider patiromer or sodium zirconium cyclosilicate<span class="study-source-link"> (UKKA, 2026)</span>.
 
 Indications, not a creatinine number, decide dialysis. Start **urgent dialysis** for life-threatening complications that cannot be managed medically:
 
@@ -218,8 +212,6 @@ Indications, not a creatinine number, decide dialysis. Start **urgent dialysis**
 - Symptomatic uremia
 
 Discuss dialysis goals early in severe AKI. Older adults starting dialysis in an intensive care unit (ICU) face reduced survival.
-
-> Current practice (not the book): Treat severe hyperkalemia with intravenous calcium gluconate plus insulin and glucose. Monitor glucose for 6 hours, and consider oral patiromer or sodium zirconium cyclosilicate — UKKA hyperkalaemia guideline, 2026.
 
 **Acute kidney injury evaluation and management**
 
@@ -310,9 +302,9 @@ Approximately **30%** of people with type 1 or type 2 diabetes develop diabetic 
 
 Once eGFR drops below 60 mL/min/1.73 m² in diabetes, diabetic nephropathy is likely even without heavy proteinuria. Decline often accelerates below 45 mL/min/1.73 m². Monitor albuminuria, eGFR, serum albumin, lipids, and hyperkalemia from **type IV renal tubular acidosis (RTA)** regularly.
 
-Treatment targets glycemic control, blood pressure below 130/80 mm Hg, and diuretics for edema. Kidney-protective drugs include ACEIs or ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists. Patients with diabetes who reach dialysis face higher cardiovascular, infectious, and mortality risks.
+Treatment targets glycemic control, blood pressure below 130/80 mm Hg (systolic below 120 when safe<span class="study-source-link">; ADA, 2027</span>), and diuretics for edema. Kidney-protective drugs include ACEIs or ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists. Patients with diabetes who reach dialysis face higher cardiovascular, infectious, and mortality risks.
 
-> Current practice (not the book): In diabetic CKD, target blood pressure below 130/80 mm Hg if safe, and favor a systolic below 120 mm Hg. Start SGLT2 inhibitors at eGFR ≥20 mL/min/1.73 m²<span class="study-source-link"> — ADA Standards of Care 2027, section 11</span>.
+> Current practice (not the book): Exam: in diabetes, start an SGLT2 inhibitor at any stage of CKD if tolerated. Now: start at eGFR 20 mL/min/1.73 m² or more, then continue until dialysis or transplant. <span class="study-source-link">— ADA, 2027</span>
 
 ```chart
 type: bar
@@ -420,11 +412,11 @@ Renal anemia typically develops around GFR 35 mL/min from inadequate erythropoie
 
 On peripheral smear, uremia produces **burr cells (echinocytes)** with numerous small, regularly spaced spiny projections. They differ from irregular acanthocytes (spur cells) and bull's-eye target cells (thalassemia or liver disease). They also differ from Howell-Jolly bodies seen with absent splenic function.
 
-Recombinant erythropoietin and darbepoetin treat renal anemia; oral hypoxia-inducible factor prolyl hydroxylase inhibitors (HIF-PHIs) are noninferior for raising hemoglobin, with mixed cardiovascular results. Correcting anemia has been associated with fewer transfusions and better quality of life, cognition, and left ventricular hypertrophy. Adverse effects include **iron depletion**, hypertension, cardiovascular events, and vascular thrombosis. Keep a conservative hemoglobin target near 11.5 g/dL (115 g/L).
+Recombinant erythropoietin and darbepoetin treat renal anemia; oral hypoxia-inducible factor prolyl hydroxylase inhibitors (HIF-PHIs) are noninferior for raising hemoglobin, with mixed cardiovascular results. Correcting anemia has been associated with fewer transfusions and better quality of life, cognition, and left ventricular hypertrophy. Adverse effects include **iron depletion**, hypertension, cardiovascular events, and vascular thrombosis. Keep a conservative hemoglobin target near 11.5 g/dL (115 g/L), and below it on these drugs<span class="study-source-link"> (KDIGO, 2026)</span>.
 
 Oral iron absorbs poorly in ESKD, and erythropoiesis depletes stores. Iron-deficient patients therefore usually receive intravenous iron at the end of dialysis. Iron deficiency is functional when ferritin falls below 500 ng/mL or transferrin saturation (TSAT) below 30%.
 
-> Current practice (not the book): Give intravenous iron on hemodialysis when ferritin ≤500 ng/mL and TSAT ≤30%. Keep hemoglobin <11.5 g/dL (115 g/L) on erythropoiesis-stimulating agents — KDIGO anemia in CKD guideline, 2026.
+> Current practice (not the book): Exam: iron deficiency on dialysis is ferritin below 500 ng/mL or TSAT below 30%. Now: start iron on hemodialysis only when both hold: ferritin 500 ng/mL or less and TSAT 30% or less. <span class="study-source-link">— KDIGO, 2026</span>
 
 ### Cardiovascular, mineral, and bone complications
 

@@ -221,8 +221,16 @@ const tableText=node=>node?.textContent.replace(/\s+/g,' ').trim()||'';
    const rows=[...table.rows];
    const columns=Math.max(0,...rows.map(row=>[...row.cells].reduce((total,cell)=>total+cell.colSpan,0)));
    if(!force&&columns<3)return;
+   // Printed reviews can encode the column headings as bold data cells.
+   // A blank corner belongs to the row letters, not an unnamed field.
+   const printedHead=table.matches('.mcq-lab-table')&&columns>1&&rows.length>1&&rows[0].cells.length===columns&&
+     [...rows[0].cells].every((cell,i)=>{
+       const value=tableText(cell);
+       return value?value===tableText(cell.querySelector('strong')):i===0;
+     });
    const heading=table.tHead?.rows[table.tHead.rows.length-1]||
-     rows.find(row=>row.cells.length>1&&[...row.cells].every(cell=>cell.tagName==='TH'&&cell.scope!=='row'));
+     rows.find(row=>row.cells.length>1&&[...row.cells].every(cell=>cell.tagName==='TH'&&cell.scope!=='row'))||
+     (printedHead&&rows[0]);
    const fields=heading?[...heading.cells].flatMap(cell=>Array(cell.colSpan).fill(tableText(cell))):[];
    const spans=[];
    let group=null;

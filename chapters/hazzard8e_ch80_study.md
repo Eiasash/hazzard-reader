@@ -46,8 +46,6 @@ Normal oxygen metabolism generates reactive molecules that expand the senescent 
 
 Telomeres are protective DNA caps that shorten with each cell division. Further replication eventually triggers **senescence**. This threshold arrives earlier in inherited short-telomere syndromes or high-turnover states.
 
-> Current practice (not the book): Senolytic drugs targeting senescent cells remain investigational. A 12-patient pilot trial of intermittent dasatinib plus quercetin showed feasibility in idiopathic pulmonary fibrosis. It caused no serious drug-related adverse events, though it was underpowered for benefit — Nambiar et al., EBioMedicine, 2023.
-
 ### Immune senescence, cilia and extracellular matrix
 
 Adaptive immunity shifts with age toward **immune senescence**. Repeated exposures expand memory T cells while depleting naive T cells. Faced with a new infection, weaker adaptive clearance triggers an exaggerated innate response. This imbalance causes excess inflammation, oxidative stress, and poorer antigen clearance.
@@ -132,13 +130,9 @@ Pulmonary function tests usually show a restrictive pattern with reduced TLC and
 
 IPF is primarily fibrotic rather than inflammatory, so treatment centers on the antifibrotics **nintedanib** and pirfenidone. Chronic corticosteroids and immunosuppressants increase morbidity and mortality, and preventive antibiotics do not treat fibrosis. Antifibrotics slow pulmonary function decline without reversing scar and may not bring immediate relief of dyspnea. Meta-analyses suggest they may also improve survival, and nintedanib reduced acute exacerbations in one of two trials.
 
-> Current practice (not the book): Nintedanib and pirfenidone slow FVC loss. Prednisone, azathioprine, and N-acetylcysteine raised deaths (8 vs 1) and hospitalizations (23 vs 7). Preventive antibiotics failed to cut hospitalization or death — INPULSIS and ASCEND, 2014; PANTHER-IPF, 2012; EME-TIPAC, 2020; CleanUP-IPF, 2021.
+Antifibrotics carry **significant gastrointestinal adverse effects**, particularly nausea and diarrhea. Discontinuation from intolerance is common, so starting and continuing therapy requires individualized discussion. With nintedanib, treat diarrhea at the first signs with fluids and loperamide, follow weight, and lower the dose if it persists<span class="study-source-link"> (nintedanib label, 2025)</span>. Pirfenidone can cause a photosensitivity rash: advise daily sunscreen and protective clothing<span class="study-source-link"> (pirfenidone label, 2026)</span>. After 14 or more missed days, restart pirfenidone with the full 2-week titration<span class="study-source-link"> (pirfenidone label, 2026)</span>.
 
-Antifibrotics carry **significant gastrointestinal adverse effects**, particularly nausea and diarrhea. Discontinuation from intolerance is common, so starting and continuing therapy requires individualized discussion.
-
-> Current practice (not the book): Nintedanib causes diarrhea in 61.5%–63.2% vs 18% placebo (11% dose cuts, 5% diarrhea stopping, 21% vs 15% total stopping). Pirfenidone causes photosensitivity (9% vs 1%) and 14.6% vs 9.6% stopping. Monitor weight and missed doses — INPULSIS, 2014; nintedanib (Ofev) label, 2025; pirfenidone label, 2026.
-
-Even with treatment, IPF progresses steadily, with an estimated 50% survival at 3 to 5 years (Hazzard: median survival of only a few years). Known or unknown triggers, including infections and clots, can cause life-threatening **acute exacerbations** of inflammation and scarring. Consider referring suitable patients for lung transplant evaluation, and provide supplemental oxygen when hypoxic.
+Even with treatment, IPF progresses steadily, with an estimated 50% survival at 3 to 5 years (Hazzard: median survival of only a few years). Known or unknown triggers, including infections and clots, can cause life-threatening **acute exacerbations** of inflammation and scarring. Consider referring suitable patients for lung transplant evaluation, and provide supplemental oxygen when hypoxic; for severe chronic hypoxemia at rest, prescribe it for at least 15 hours a day<span class="study-source-link"> (American Thoracic Society, 2020)</span>.
 
 **Algorithm — idiopathic pulmonary fibrosis evaluation and management (p. 1231)**
 
@@ -148,11 +142,7 @@ yes: Start nintedanib or pirfenidone (avoid chronic steroids) to slow decline, m
 no: Tailor supportive care, give oxygen if hypoxic (p. 1229), manage flares, and evaluate suitable patients for lung transplant (p. 1231)
 ```
 
-> Current practice (not the book): Guidelines strongly recommend long-term oxygen ≥ 15 hours/day in ILD with severe chronic resting hypoxemia, despite very-low-quality evidence — American Thoracic Society home oxygen guideline, 2020.
-
-> Current practice (not the book): Guidelines advise against antacids or antireflux surgery in IPF. They suggest nintedanib for progressive pulmonary fibrosis (fibrotic ILD other than IPF) after standard management fails. Progression means at least two of three within 1 year: worse symptoms, imaging progression, or an absolute drop of ≥ 5% predicted in FVC or ≥ 10% in DLCO — ATS/ERS/JRS/ALAT guideline, 2022.
-
-> Current practice (not the book): Nerandomilast 18 mg twice daily slowed 52-week FVC loss (−114.7 vs −183.5 mL). Diarrhea rose (41.3% vs 16.0%), without cutting exacerbation, hospitalization, or death (~15 months; composite hazard ratio 0.99; death hazard ratio 0.66, not significant) — FIBRONEER-IPF, 2025 and 2026.
+In IPF, antacids and antireflux surgery are for reflux symptoms, not for the lungs<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>. In fibrotic ILD other than IPF that progresses despite standard treatment, nintedanib is suggested<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>. Progression means at least two of three in the past year: worse symptoms, worse imaging, or worse lung function<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>. Worse lung function is an absolute fall within 1 year of at least 5% predicted in FVC or 10% predicted in DLCO<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>. Nerandomilast, a newer antifibrotic, also slows the loss of FVC in IPF<span class="study-source-link"> (Richeldi et al., 2025)</span>.
 
 Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with subpleural honeycombing, traction bronchiectasis and worse disease in the lower lungs.
 
@@ -178,14 +168,12 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | Preventive measure | Clinical rationale |
 | --- | --- |
 | **Avoid tobacco and air pollution** | Prevents direct airway injury and inflammation; quitting slows future decline rather than restoring lost function |
-| **Vaccinate against respiratory infections** | Hazzard advises influenza, 13-valent and 23-valent pneumococcal, and COVID-19 vaccines |
+| **Vaccinate against respiratory infections** | Hazzard advises influenza, 13-valent and 23-valent pneumococcal, and COVID-19 vaccines; in Israel, also discuss one dose of respiratory syncytial virus (RSV) vaccine from age 60, or from age 18 with COPD<span class="study-source-link"> (Ministry of Health, August 2026)</span> |
 | **Maintain ideal body weight** | Limiting abdominal fat makes it easier for the diaphragm and other respiratory muscles to work |
 | **Support linked organs and oxygenation** | Treat heart failure, prevent osteoporotic vertebral fractures that restrict the thorax, and give oxygen if hypoxic |
 | **Refer for rehabilitation** | Cardiac and pulmonary rehabilitation (exercise, education, nutrition, psychosocial support) mitigates decline after acute illness |
 
-> Current practice (not the book): Israel recommends 20-valent pneumococcal conjugate vaccine (PCV20) from age 65 (or 18 with chronic lung disease) and discussing respiratory syncytial virus (RSV) vaccination from age 60, plus ages 18–59 at increased risk including COPD — Ministry of Health pneumococcal vaccine guide, May 2025 (PCV20)<span class="study-source-link"> and <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf">RSV vaccine guide, August 2026</a> (RSV)</span>.
-
-> Current practice (not the book): In Israel, pulmonary rehabilitation is in the national health basket, funded by the health maintenance organization (HMO), with specialist or family-physician referral and ambulatory hospital-based options — Ministry of Health pulmonary rehabilitation page, 2026.
+> Current practice (not the book): Exam: PCV13 once, then PPSV23 once, 6 to 12 months later. Now: in Israel, one dose of the 20-valent vaccine (PCV20) instead of both. <span class="study-source-link">— Ministry of Health, May 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1232–1233</a>; Ministry of Health pneumococcal vaccine guide 330, May 2025 (PCV20); Ministry of Health RSV vaccine guide 380, August 2026 (RSV ≥60, 18–59 at increased risk including COPD)</p>
 
@@ -208,7 +196,7 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | Up to 60 mL/year | FEV1 decline can double to this after age 70 | — |
 | 100 to 89 mm Hg | Mean normal arterial oxygen tension (PaO2), ages 18–24 vs ≥ 65 (Chapter 81) | — |
 | ~62% | Diarrhea with nintedanib vs 18% on placebo | — |
-| ≥ 65 years (≥ 18 lung disease) | 20-valent pneumococcal conjugate vaccine (PCV20) age threshold (Israel, Ministry of Health 2025) | — |
+| ≥ 65 years (≥ 18 lung disease) | Age for pneumococcal vaccination: in the exam the older conjugate vaccine, then the polysaccharide vaccine; now, in Israel, one dose of the newer conjugate vaccine instead of both (Ministry of Health 2025) | — |
 | ≥ 60 years (18–59 if COPD) | Respiratory syncytial virus (RSV) vaccination discussion age (Israel); 18–59 with chronic obstructive pulmonary disease (COPD) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006; nintedanib (Ofev) label, 2025; Ministry of Health pneumococcal vaccine guide 330, May 2025; Ministry of Health RSV vaccine guide 380, August 2026</p>

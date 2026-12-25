@@ -60,6 +60,26 @@ The physical examination serves four main purposes: (1) to understand the patien
 
 *TABLE 36-1 ■ GYNECOLOGIC HISTORY AND EXAMINATION*
 
+| | COGNITIVELY INTACT | COGNITIVELY IMPAIRED<sup>a</sup> |
+|---|---|---|
+| **History** | Hormones: menarche, menopause, past and current hormone use | Current hormone use |
+| **History** | Breast complaints: pain, lump, nipple discharge | Staining of brassiere or clothing, pain |
+| **History** | Vulvovaginal issues: bulge, bleeding, discharge, pain | Apparent discomfort in perineal area |
+| **History** | Urinary issues: incontinence, urinary frequency, urinary urgency, hesitancy, nocturia, dysuria, hematuria, infections | Toileting practices, pad use |
+| **History** | Defecation issues: constipation, fecal incontinence (gas, liquid, solid stool) | Defecation frequency, stool consistency |
+| **History** | Sexual health issues: sexual activity, contacts, satisfaction, potential sexual abuse | Sexual behaviors |
+| **History** | Family history of gynecologic, breast, intestinal, endocrine malignancies | |
+| **Physical examination** | Breast examination (annually) | Breast examination if tolerated |
+| **Physical examination** | Pelvic examination<br>• Upon assuming care for new patient<br>• For symptoms<br>• For vague concerns<br>• To ensure optimal referral<br>Routine examinations controversial, low yield | Annual inspection of the external genitalia is probably useful. Initial internal examination may also be worthwhile. Subsequent internal examinations are indicated for symptoms or to rule out fecal impaction. |
+| **Physical examination** | External genitalia and perineum: architecture and integument | |
+| **Physical examination** | Urethra: meatus, caruncle | |
+| **Physical examination** | Bladder: tenderness, fullness | |
+| **Physical examination** | Vagina: mucosal tissue quality, discharge, mass, prolapse | |
+| **Physical examination** | Cervix: lesions, mobility | |
+| **Physical examination** | Uterus: size and mobility | |
+| **Physical examination** | Adnexa: palpability or mass | |
+| **Physical examination** | Rectum: anal sphincter tone, mass, stool for occult blood | |
+
 <sup>a</sup> Suggestions for examination in the cognitively impaired older woman (moderate or severe impairment) are based on clinical experience (Level D evidence).
 
 <a id="p529"></a>**[p. 529]**
@@ -129,6 +149,17 @@ Lichen simplex chronicus is characterized as an eczematoid disease of hyperkerat
 ![Table 36-2](hazzard8e_ch36_table-36-2_p532.webp)
 
 *TABLE 36-2 ■ CLASSIFICATION OF VULVAR DERMATOSES: PATHOLOGIC SUBSETS AND CLINICAL CORRELATES (2006 INTERNATIONAL SOCIETY FOR THE STUDY OF VULVOVAGINAL DISEASE CLASSIFICATION)*
+
+| |
+|---|
+| Spongiotic pattern<br>Atopic dermatitis<br>Allergic contact dermatitis<br>Irritant contact dermatitis |
+| Acanthotic pattern (formerly squamous cell hyperplasia)<br>Psoriasis<br>Lichen simplex chronicus<br>Primary (idiopathic)<br>Secondary (superimposed on lichen sclerosus, lichen planus, or other) |
+| Lichenoid pattern<br>Lichen sclerosus<br>Lichen planus |
+| Dermal homogenization/sclerosus pattern<br>Lichen sclerosus |
+| Vesiculobullous pattern<br>Pemphigoid, cicatricial type<br>Linear IgA disease |
+| Acantholytic pattern<br>Hailey-Hailey disease<br>Darier disease<br>Papular genitocrural acantholysis |
+| Granulomatous pattern<br>Crohn disease<br>Melkersson-Rosenthal syndrome |
+| Vasculopathic pattern<br>Aphthous ulcers<br>Behçet disease<br>Plasma cell vulvitis |
 
 <p data-content-block="how-to-read"><strong>How to read the classification of vulvar dermatoses</strong></p>
 
@@ -218,6 +249,22 @@ The location of the squamocolumnar junction, the border between squamous (ectoce
 
 *TABLE 36-3 ■ CHARACTERISTICS OF LOCAL VAGINAL HORMONAL TREATMENTS*
 
+| FORMULATION | BRAND NAME | GENERIC AVAILABLE | USUAL CLINICAL DOSING | COMMENTS |
+|---|---|---|---|---|
+| **LOW-DOSE VAGINAL ESTROGEN (SERUM ESTRADIOL < 20 pg/mL)** | | | | |
+| 4 μg estradiol insert | Imvexxy | No | 1 insert daily for 2 wk, then 1 insert twice weekly | Formulated as a medium-chain triglyceride |
+| 7.5 μg estradiol ring | Estring | No | 1 ring per vagina every 90 d | Should not be confused with Femring, which is a systemic vaginal estrogen ring |
+| 10 μg insert and tablet | Imvexxy and Vagifem | Yuvafem | 1 insert daily for 2 wk, then 1 insert twice weekly | |
+| **MODERATE-DOSE VAGINAL ESTROGEN (SERUM ESTRADIOL > 20 pg/mL, INTERMITTENTLY)** | | | | |
+| 0.5 g (0.3 mg) CEE cream | Premarin vaginal cream (0.625 mg/g) | No | 0.5–1 g 1–3 times/wk | FDA-approved frequency includes daily for 21 d then off 7 d, but may lead to higher systemic absorption |
+| **HIGHER-DOSE VAGINAL ESTROGEN (SERUM ESTRADIOL CAN INTERMITTENTLY REACH PREMENOPAUSAL LEVELS)** | | | | |
+| ≥ 1g (0.625 mg) CEE cream | Premarin vaginal cream (0.625 mg/g) | No | 0.5–1 g 1–3 times/wk | FDA-approved dose is up to 2 g, which may lead to higher systemic absorption |
+| ≥ 0.5 gm (50 μg) estradiol cream | Estrace cream (100 μg/g) | Estradiol | 0.5–1g daily for 2 wk, then twice/wk | FDA-approved dose: 2–4 g daily, then 1 g 1–3 times/wk, which may lead to higher systemic absorption |
+| **VAGINAL DHEA** | | | | |
+| 6.5 mg (0.5%) DHEA insert | Intrarosa, Prasterone | No | 1 insert daily | |
+
+CEE, conjugated equine estrogen; FDA, Food and Drug Administration.
+
 CEE, conjugated equine estrogen; FDA, Food and Drug Administration. Modified with permission from Crean-Tate KK, Faubion SS, Pederson HJ, et al. Management of genitourinary syndrome of menopause in female cancer patients: a focus on vaginal hormonal therapy. Am J Obstet Gynecol. 2020;222(2):103–113.
 
 It is usually within the endocervical canal in older women and not visible. Its importance lies in the fact that it is the most common site of cervical neoplasia. Cystic structures near this border are almost invariably Nabothian cysts. These are not true cysts, but collections of mucus trapped during metaplastic transition, when squamous cells cover mucus-secreting crypts. They do not require biopsy. Any lesion whose benignity is uncertain should be biopsied or referred. Cytology is a screening test and alone is not an appropriate evaluation of a visible lesion.
@@ -237,6 +284,12 @@ The excess deaths from this mostly preventable malignancy are only avoided throu
 ![Table 36-4](hazzard8e_ch36_table-36-4_p537.webp)
 
 *TABLE 36-4 ■ CRITERIA (ALL OF WHICH SHOULD BE MET PRIOR TO DISCONTINUING CERVICAL CANCER SCREENING)*
+
+| | |
+|---|---|
+| Age > 65 **OR** 25 years post hysterectomy if performed for CIN2 or greater dysplasia | |
+| Low risk | No preceding CIN2 or 3<br>Not diagnosed with HIV or other immunosuppression |
+| Adequate negative screening | 3 consecutive negative cervical cytology tests OR 2 negative cytologic tests with negative HPV co-testing in the past 10 years, the most recent within the last 5 years |
 
 <p data-content-block="how-to-read"><strong>How to read the criteria for stopping cervical cancer screening</strong></p>
 
@@ -287,6 +340,18 @@ All pelvic bleeding sources should be investigated, including hematuria, hematoc
 ![Table 36-5](hazzard8e_ch36_table-36-5_p538.webp)
 
 *TABLE 36-5 ■ DIFFERENTIAL DIAGNOSIS OF VAGINAL BLEEDING IN OLDER WOMEN*
+
+| | |
+|---|---|
+| Uterus<br>*(corpus uteri)* | Endometrial atrophy<br>Endometrial proliferation from estrogen stimulation<br>Endometrial polyp<br>Endometrial hyperplasia<br>Endometrial cancer<br>Endometritis<br>Myometrial cancer |
+| Cervix<br>*(cervix uteri)* | Cervical polyp<br>Cervicitis<br>Cancer |
+| Vagina | Atrophy<br>Infection<br>Cancer<br>Trauma<br>Foreign body<br>Prolapse with abrasion |
+| Vulva | Ulcerations<br>Excoriations<br>Cancer trauma |
+| Urinary tract | Urethral caruncle<br>Urethral mucosal prolapse<br>Hematuria |
+| Gastrointestinal tract | Rectal polyp<br>Rectal prolapse<br>Hemorrhoids<br>Hematochezia |
+| Other (rare causes) | Oviduct cancer<br>Ovarian cancer<br>Metastatic nongynecologic cancer<br>Endometriosis |
+| Systemic illness | Coagulation disorder<br>Hepatic cirrhosis |
+| Iatrogenic | Anticoagulation<br>Estrogen therapy |
 
 <a id="p539"></a>**[p. 539]**
 
@@ -377,6 +442,30 @@ Clinical evaluation includes careful history and physical examination (Table 36-
 ![Table 36-6](hazzard8e_ch36_table-36-6_p542.webp)
 
 *TABLE 36-6 ■ EVALUATION AND MANAGEMENT OF PELVIC ORGAN PROLAPSE*
+
+| |
+|---|
+| **History** |
+| Vaginal bulge, pressure or pain (often worse in late afternoon or evening) |
+| Vaginal bleeding or discharge |
+| Urinary frequency or incontinence |
+| Difficulty initiating urinary stream |
+| Sense of incomplete bladder emptying |
+| Constipation |
+| Fecal incontinence |
+| Need to elevate the bladder to urinate or “splint” the perineum or rectum to defecate |
+| **Physical examination** |
+| Vaginal bulge |
+| Mucosal abrasions or ulcerations |
+| Degree of descent of prolapse<br>Does prolapse extend beyond midpoint of vagina<br>Does prolapse extend beyond the vaginal introitus/hymenal ring<br>Does prolapse increase with maximal Valsalva or cough effort |
+| Anterior vaginal wall, posterior vaginal wall, vaginal apex |
+| Cervix and uterus—support and mobility |
+| Urethra and bladder neck—support and mobility |
+| Postvoid residual urine volume and urinalysis |
+| **Management** |
+| Nonsurgical<br>Observation<br>Pessary<br>Estrogen cream—to prevent and treat ulcerations and improve mucosal quality<br>Barrier creams or ointments to protect vaginal mucosa<br>Truss-strong elastic support |
+| Surgical-reconstructive<br>Transvaginal<br>Transabdominal<br>Laparoscopic/robotic<br>Uterosacral or sacrospinous ligament fixation of vaginal vault |
+| Surgical-vaginal obliterative<br>Colpocleisis<br>Colpectomy |
 
 Careful pelvic examination is critical in making the correct diagnosis of POP. Prolapse of the anterior vaginal wall is a cystocele, and the posterior vaginal wall is typically a rectocele. Loss of support of the vaginal apex may include small bowel which is known as an enterocele. Uterine prolapse may also occur due to loss of support of the cardinal or uterosacral ligaments. Complete vaginal eversion may occur in women with a prior hysterectomy, or “procidentia” if the uterus is in situ.
 

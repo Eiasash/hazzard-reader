@@ -44,6 +44,22 @@ UV radiation is part of the electromagnetic radiation that is released by the su
 
 ![Table 93-1](hazzard8e_ch93_table-93-1_p1456.webp)
 
+**Table 93-1 - Screening questions to assess risk for skin cancer**
+
+| |
+|---|
+| **FOR ALL TYPES OF SKIN CANCER** |
+| Do you have a history of skin cancer? What type of skin cancer was it and how was it treated? |
+| What is/was your occupation? Do/did you spend a lot of time outdoors for work? |
+| What are/were your hobbies? Do/did you spend a lot of time outdoors for recreational activity? |
+| Do you currently use tanning beds? Have you ever in the past? |
+| Have you had sunburns? How many were blistering sunburns? |
+| What type of sun-protective measures do you use (hat, clothing, sunscreen, shade-seeking)? |
+| **FOR SCC** |
+| Do you have a history of solid-organ transplant or other immunosuppression? |
+| **FOR MELANOMA** |
+| Does anyone in your family have a history of melanoma? |
+
 Not every patient with the same history of UV exposure has an equal risk of developing skin cancer. The risk is greatest in patients who are most sensitive to UV radiation, that is, light-skinned individuals with blue or green eyes and red, blonde, or light brown hair. Light-colored skin is more likely to burn than tan on UV exposure, and as epidermal melanin increases, individuals instead tend to tan and are less likely to burn. This association between UV sensitivity and skin pigmentation is illustrated by the Fitzpatrick Phototyping Scale, which categorizes skin into six phototypes, with each successive type having increased UV resistance and epidermal melanin. Individuals with darker skin tones therefore have reduced skin cancer risk compared to those with lighter skin. For example, in the case of melanoma, while non-Hispanic Whites have an annual incidence rate of 28 cases of melanoma per 100,000 individuals, and this decreases to 5 per 100,000 for Hispanics and 1 per 100,000 in non-Hispanic Blacks and Asians/Pacific Islanders.
 
 Chronic solar damage from UV exposure leads to “photoaging” of the skin. The skin changes of photoaging are distinct from changes caused by chronologic aging. In photoaging, UV radiation induces an inflammatory cytokine cascade that leads to collagen degradation. Over time, this degradation manifests as cutaneous atrophy, mottled pigmentation, wrinkling, dryness, telangiectasia, and decreased skin elasticity. In comparison, chronologic aging is characterized by fine lines and decreased skin elasticity. Given that darker pigmentation attenuates the effect of UV radiation on skin, patients with darker skin tend to experience delayed and less severe photoaging.
@@ -138,6 +154,25 @@ macule), and BCC. Any lesion suspicious for cancer, including persistent ulcers,
 
 ![Table 93-2](hazzard8e_ch93_table-93-2_p1460.webp)
 
+**Table 93-2 - Basal cell carcinoma (BCC) and squamous cell carcinoma (SCC) high-risk factors for occult subclinical invasion and recurrence**
+
+| |
+|---|
+| **FOR BOTH TUMORS** |
+| Recurrent tumor |
+| High-risk location<br>Mask areas of face (eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, in front/behind ear)<br>Genitalia<br>Hands<br>Feet |
+| Size<br>Lesions > 5 mm on high-risk areas: mask areas of face, genitalia, hands, feet<br>Lesions > 9 mm on medium-risk areas: cheeks, forehead, scalp, neck<br>Lesions > 19 mm on low-risk areas: trunk and extremities (excluding pretibial, hands, feet, ankles) |
+| Ill-defined clinical borders |
+| Perineural invasion or vascular involvement |
+| Immunosuppression |
+| Development in site of prior radiation, scar, chronic inflammatory process |
+| **FOR BCC** |
+| Histology<br>Aggressive growth (morpheaform, fibrosing, sclerosing, infiltrating, micronodular) |
+| **FOR SCC** |
+| Histology<br>Poorly differentiated<br>Subtypes: adenoid, adenosquamous, desmoplastic<br>Depth of invasion ≥ 2 mm or Clark level IV or V |
+| Rapid growth |
+| Neurologic symptoms |
+
 **Cryotherapy** Cryotherapy with liquid nitrogen is the gold standard treatment for isolated AKs. Liquid nitrogen (–196°C) is directly sprayed on the lesion, destroying it via intracellular and extracellular ice formation. The spraying, or “freezing,” should last about 10 seconds, during which the patient will feel a burning or stinging at the site. The lesion is then allowed to thaw, and a repeat freeze-thaw cycle should be performed. Although generally reserved for AKs, cryotherapy can be a highly effective treatment for BCCs or SCCs when timed and performed under local anesthesia or done with thermocouples to measure temperature. Cryotherapy is generally well tolerated by older adults.
 
 <a id="p1461"></a>**[p. 1461]**
@@ -201,6 +236,16 @@ The genetic discoveries that have perhaps been the most critical to shaping our 
 The earliest clinical features of melanoma include a change in the size, shape, or color of a lesion. Persistent itching of a lesion can also occasionally be an early clinical feature of melanoma. Later features include ulceration, bleeding, and tenderness. The clinical changes associated with melanoma can be remembered by the ABCD rule (Table 93-3, Figure 93-9). “A” stands for asymmetry—one half of the lesion is not a mirror image of the other half. “B” stands for irregular borders—the edges of the lesion might appear ragged, notched, jagged, scalloped, or fuzzy. “C” stands for color, since the lesion will typically lack homogenous pigmentation throughout; varying and mottled shades of tan, dark brown to jet-black, or shades of red, white, and/or blue may be present. Historically, “D” stood for a diameter greater than 6 mm; however, this has proven to be relatively insensitive as an independent factor. Therefore, in many melanoma centers, “D” stands for difference. This could be interpreted as any change or difference in an individual lesion, especially with respect to size, shape, color, or persistent itching. “Difference” could also refer to being suspicious of a lesion that looks different from others, which is known as the “ugly duckling sign.” This means that in patients with multiple normal or slightly abnormal-appearing nevi, any isolated lesion that appears different from the overwhelming majority should be regarded with suspicion and biopsied for further testing. “D” can also stand for dark since melanoma is typically heavily pigmented even when very small. The ABCD rule has now been expanded to include “E,” denoting how evolution or change in any of the ABCD characteristics is what can be most concerning for melanoma.
 
 ![Table 93-3](hazzard8e_ch93_table-93-3_p1464.webp)
+
+**Table 93-3 - ABCDs of melanoma**
+
+| CHARACTERISTIC | DESCRIPTION |
+|---|---|
+| Asymmetry | One-half of the lesion is not the mirror image of the other |
+| Border | The border of the lesion is irregular, ragged, notched, jagged, scalloped, or fuzzy |
+| Color | There are varying colors within the lesion |
+| Diameter/Difference | Diameter > 6 mm<br>Or the “ugly duckling sign”—it does not look like other moles the patient has |
+| Evolution | Changing in size, shape, or color |
 
 ![Figure 93-9](hazzard8e_ch93_figure-93-9_p1464.webp)
 

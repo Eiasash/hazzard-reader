@@ -309,25 +309,30 @@ markBar.prepend($('#highlightEditor'));
 let scrollIntentUntil=0;
 const undoToast=document.createElement('div');undoToast.id='markUndoToast';undoToast.hidden=true;
 undoToast.innerHTML='<span role="status">Highlight deleted</span><button type="button">Undo</button>';
-let undoAction,lastStrokeClientY=null;
+let undoAction;
 function clearMarkUndo(){undoAction=null;undoToast.hidden=true;delete undoToast.dataset.place;syncMarkingUI();}
-function offerMarkUndo(action,message,insideEditor=false){
+function offerMarkUndo(action,message,insideEditor=false,stroke=null){
   if(!action)return;
   // The flashcard decision is part of this removal. Start the Undo window after
   // the dialog closes, so its own button press cannot dismiss the new action.
   const decision=$('#keepFlashcards');
   if(decision.open){
-    decision.addEventListener('close',()=>offerMarkUndo(action,message,insideEditor),{once:true});
+    decision.addEventListener('close',()=>offerMarkUndo(action,message,insideEditor,stroke),{once:true});
     return;
   }
-   if(insideEditor){delete undoToast.dataset.place;readingTools.editor.append(undoToast);}
-    else{
-    const vh=window.visualViewport?.height||innerHeight;
-    undoToast.dataset.place=lastStrokeClientY!==null&&lastStrokeClientY>vh-145?'top':'bottom';
-    document.body.append(undoToast);
-  }
+  delete undoToast.dataset.place;
+  (insideEditor?readingTools.editor:document.body).append(undoToast);
   undoToast.querySelector('[role=status]').textContent=message;
   undoAction=action;undoToast.hidden=false;
+  if(stroke&&!insideEditor){
+    const box=undoToast.getBoundingClientRect();
+    const footer=document.querySelector('#mcqViewport:not([hidden]) > :is(.mcq-actions,.sim-actions)');
+    const bottom=Math.min($('#appTabs').getBoundingClientRect().top,footer?.getBoundingClientRect().top??Infinity);
+    if(stroke.top<box.bottom+4&&stroke.bottom>box.top&&bottom-box.height>stroke.bottom+10){
+      undoToast.dataset.place='bottom';
+      undoToast.style.setProperty('--undo-floor',(innerHeight-bottom)+'px');
+    }
+  }
   syncMarkingUI();if(insideEditor&&!markBar.hidden)readingTools.positionMarkBar();
   HazzardTransient.arm('#markUndoToast',clearMarkUndo);
 }
@@ -415,7 +420,6 @@ function loadReadingTools(){
     get cid(){return cid;}, set cid(value){cid=value;},
     get scrollIntentUntil(){return scrollIntentUntil;}, set scrollIntentUntil(value){scrollIntentUntil=value;},
     get undoAction(){return undoAction;},
-    get lastStrokeClientY(){return lastStrokeClientY;}, set lastStrokeClientY(value){lastStrokeClientY=value;},
     get contentsTargets(){return contentsTargets;}, set contentsTargets(value){contentsTargets=value;},
     get clearResumeNotice(){return clearResumeNotice;}, set clearResumeNotice(value){clearResumeNotice=value;},
     get colour(){return colour;}, set colour(value){colour=value;},
@@ -1812,8 +1816,8 @@ function handleEdgeTap(clientY,target){
   if(target?.closest?.('button,a[href],summary,label,input,textarea,select,[role=button],[role=link],.mcq-actions,.sim-actions,#highlightEditor,#markBar,#fastScroll'))return;
   const now=performance.now();
   if(now-lastEdgeTapAt<40)return;
-  const vvTop=visualViewport?.offsetTop||0;
-  if(clientY<=vvTop+36){lastEdgeTapAt=now;setHeaderHidden(false);}
+  const safeTop=(visualViewport?.offsetTop||0)+chapterHeader.clientTop;
+  if(clientY<=safeTop+36){lastEdgeTapAt=now;setHeaderHidden(false);}
 }
 function finishTouch(event){
   if(event.touches.length>0)return;

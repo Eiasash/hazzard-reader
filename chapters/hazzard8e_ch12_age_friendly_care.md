@@ -80,6 +80,12 @@ Documenting and incorporating What Matters information is a reliable, timely non
 
 *TABLE 12-1 ■ CHECKLIST FOR CULTURALLY APPROPRIATE “WHAT MATTERS” CONVERSATIONS*
 
+| |
+|---|
+| • Learn the older adult’s preferred term for his or her cultural identity.<br>• Determine the appropriate degree of formality. Learn the older adult’s preference for how he or she would like to be addressed and use this title and the surname (eg, Mrs. Smith), unless a less formal address is requested.<br>• Determine the older adult’s preferred language. If the older adult has basic or below basic literacy or English language proficiency, seek permission from the person to have a medical interpreter assist in the “What Matters” conversation, or determine if a trusted individual who is literate can be present during the “What Matters” conversation.<br>• Be respectful of nonverbal communication. Watch for body language cues that might be linked to cultural norms. Adopt conservative body language, use a calm demeanor, and avoid expressive gestures.<br>• Address issues linked to culture such as a lack of trust, fear of medical experimentation, fear of side effects, and unfamiliarity with Western biomedical belief systems.<br>• Review the medical records to determine if there has been a history of trauma, including refugee status, survivors of violence, genocide, and torture. These are very sensitive issues and must be approached with caution. Reassure the older adult of the confidentiality of the clinician–patient relationship.<br>• Determine the level of acculturation and recognize that this is a factor for individuals who are recent immigrants, as well as for those who are not recent immigrants.<br>• Recognize health beliefs that include the use of alternative therapies.<br>• Consider how gender or gender identity might affect decision making.<br>• Consider an approach to decision making that recognizes family and community decisions and does not automatically exclude them in favor of individual autonomy |
+
+Data from Laderman M, Jackson C, Little K, et al.“What Matters” to Older Adults? A Toolkit for Health Systems to Design Better Care with Older Adult. Copyright ©2019. Institute for Healthcare Improvement.
+
 ### Medication
 
 Managing medications to ensure that they are only prescribed when necessary, are financially accessible, and well-understood and safely adhered to is central to the health of older adults who need them. Deprescribing may be even more important. In 2015, an estimated 29% of Medicare beneficiaries filled a prescription for at least one medication included in the 2015 American Geriatrics Society Beers Criteria list of drugs to avoid in older adults. The risk of dangerous side effects in older adults is high. The 4Ms framework, and medication management specifically, includes attention to age-friendly medications that do not interfere with What Matters to an older adult, Mobility, or Mentation across settings of care.
@@ -113,6 +119,17 @@ Dementia is more prevalent with advanced age but should not be conflated with no
 ![Table 12-2](hazzard8e_ch12_table-12-2_p175.webp)
 
 *TABLE 12-2 ■ PRACTICE RECOMMENDATIONS FOR PERSON-CENTERED CARE FOR PEOPLE LIVING WITH DEMENTIA*
+
+| | |
+|---|---|
+| **1. Know the person living with dementia** | The individual living with dementia is more than a diagnosis. It is important to know the unique and complete person, including their values, beliefs, interests, abilities, likes, and dislikes—both past and present. This information should inform every interaction and experience. |
+| **2. Recognize and accept the person’s reality** | It is important to see the world from the perspective of the individual living with dementia. Doing so recognizes behavior as a form of communication, thereby promoting effective and empathetic communication that validates feelings and connects with the individual’s in their reality. |
+| **3. Identify and support ongoing opportunities for meaningful engagement** | Every experience and interaction can be seen as an opportunity for engagement. Engagement should be meaningful to, and purposeful for, the individual living with dementia. It should support interests and preferences, allow for choice and success, and recognize that even when the dementia is most severe, the person can experience joy, comfort, and meaning in life. |
+| **4. Build and nurture authentic, caring relationships** | Persons living with dementia should be part of relationships that treat them with dignity and respect, and where their individuality is always supported. This type of caring relationship is about being present and concentrating on the interaction, rather than the task. It is about “doing with” rather than “doing for” as part of a supportive and mutually beneficial relationship. |
+| **5. Create and maintain a supportive community for individuals, families, and staff** | A supportive community allows for comfort and creates opportunities for success. It is a community that values each person and respects individual differences, celebrates accomplishments and occasions, and provides access to and opportunities for autonomy, engagement, and shared experiences. |
+| **6. Evaluate care practices regularly and make appropriate changes** | Several tools are available to assess person-centered care practices for people living with dementia. It is important to regularly evaluate practices and models, share findings, and make changes to interactions, programs, and practices as needed. |
+
+*Reproduced with permission from Institute for Healthcare Improvement (IHI).*
 
 <a id="p176"></a>**[p. 176]**
 
@@ -151,6 +168,16 @@ As seen in Table 12-3, delirium was shown to have serious consequences leading t
 ![Table 12-3](hazzard8e_ch12_table-12-3_p177.webp)
 
 *TABLE 12-3 ■ HARTFORD HOSPITAL PER-PATIENT COSTS ASSOCIATED WITH DELIRIUM<sup>a</sup>*
+
+| | WITH DELIRIUM | WITHOUT DELIRIUM | DIFFERENCE |
+|---|---|---|---|
+| Hospital length of stay (LOS) | 12 d | 4 d | 8 d |
+| Daily cost | $2,798 | $2,225 | $573 |
+| Total cost of stay | $31,284 | $8,900 | $22,384 |
+
+<sup>a</sup>Data is from July 2015 to June 2016.
+
+*Reproduced with permission from Hartford Hospital.*
 
 Another example that has exhibited beneficial results has been Providence St. Joseph Health in Oregon, one of the original five locations chosen to take place in the development of AFHS. Beginning in 2017, changes in care included coordinating fall-risk screening and management, developing an outpatient mobility program, creating a dementia care pathway, educating clinical staff on polypharmacy and high-risk medication, and utilizing a What Matters Discussion Guide to direct communication. To implement these changes on a greater scale, Providence St. Joseph Health formed the Geriatric Mini-Fellowship in 2018, training providers at 12 primary care clinics.
 

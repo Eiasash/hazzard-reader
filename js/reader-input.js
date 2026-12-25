@@ -105,7 +105,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     }
     else if(!s.moved&&s.hit&&!event.target.closest?.('a[href]:not(.study-abbr),[role="link"]')){
       if(event.cancelable)event.preventDefault();
-      openedMarkAt=event.timeStamp;openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2],{x:point.clientX,y:point.clientY});
+      openedMarkAt=event.timeStamp;openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2]);
     }
   }
   // Dismissal owns the whole contact, including the compatibility click.

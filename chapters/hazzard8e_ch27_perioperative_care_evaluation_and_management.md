@@ -40,6 +40,25 @@ Nearly 40% of all surgical procedures are performed on older adults. Major surge
 
 ![Table 27-1](hazzard8e_ch27_table-27-1_p372.webp)
 
+**Table 27-1 - Top 10 operating room procedures in the US**
+
+| RANK | PROCEDURE IN US | PER 100,000 POP |
+|---|---|---|
+| 1 | **Arthroplasty knee** | **223** |
+| 2 | Percutaneous coronary angioplasty (PTCA) | 170 |
+| 3 | **Laminectomy, excision intervertebral disc** | **149** |
+| 4 | **Hip replacement, total and partial** | **149** |
+| 5 | **Spinal fusion** | **144** |
+| 6 | Cholecystectomy and common duct exploration | 129 |
+| 7 | **Partial excision bone** | **108** |
+| 8 | Hysterectomy, abdominal and vaginal | 99 |
+| 9 | Colorectal resection | 97 |
+| 10 | Excision, lysis peritoneal adhesions | 97 |
+
+Note: This table shows that over half of the top 10 procedures performed in the United States are to address musculoskeletal issues, which are frequently related to degenerative changes related to aging.
+
+*Data from Fingar KR, Stocks C, Weiss AJ, et al. Most Frequent Operating Room Procedures Performed in U.S. Hospitals, 2003–2012. HCUP Statistical Brief #186. December 2014. Agency for Healthcare Research and Quality, Rockville, MD.*
+
 More importantly the deconditioning and decreased mobility from degenerative musculoskeletal disorders and potentially inappropriate medications to treat symptoms are directly related to increased risk of poor postsurgical outcomes, increased postoperative complications, and prolonged recovery after surgery.
 
 ## ASSESSING SURGICAL RISK IN COMPLEX OLDER PATIENTS
@@ -55,6 +74,20 @@ Frailty: The oldest of old patients are more likely to be frail, which is a clin
 nursing or assisted-living facility. Because of the many available frailty scales, it is important to understand the strengths and weaknesses of the differing scales used. The phenotypic frailty scale is more often used for research and strongly associated with the development of postoperative delirium, whereas the Edmonton Frail Scale was a better predictor of complications, and the Clinical Frailty Scale tends to be more strongly associated with mortality and for discharge locations other than directly back to home. Acceptability, implementation, and feasibility are potential barriers to the use of frailty scales but selected use of these instruments can improve risk assessment particularly when used in combination with other risk-assessment tools. Table 27-2 reviews some of the more common scales mainly used during assessments preceding elective surgery unless otherwise noted.
 
 ![Table 27-2](hazzard8e_ch27_table-27-2_p373.webp)
+
+**Table 27-2 - Selected frailty scales used in surgical risk estimation**
+
+| SCALE | DOMAINS | ASSOCIATED POST-SURGICAL OUTCOMES |
+|---|---|---|
+| Frailty phenotype | 5 domains:<br>Exhaustion, weakness, low physical activity, slow walking speed, and unintentional weight loss | • Postoperative delirium |
+| FRAIL Scale | 5 domains:<br>Fatigue, resistance, ambulation, illnesses, loss of weight | • Postoperative delirium<br>• Predictive for mortality and complications in emergency surgery |
+| Edmonton Frail Scale | 17 deficits: Cognition, general health status, functional independence, social support, medication use, nutrition, mood, continence, and functional performance | • Postoperative complications<br>• Weakly to moderately discriminative for mortality |
+| Clinical Frailty Scale | 9-point scale: Judgment-based tool to broadly stratify the degrees of fitness/frailty | • Mortality<br>• Discharge not to home |
+| Risk Analysis Index | 14-item questionnaire including: gender, age, cancer, comorbidity, residence, and ADLs | • Weakly to moderately discriminative for mortality<br>• Prediction of longer-term outcomes up to 1 year |
+| The Frailty Index | At least 30 health variables | • Moderate to strong discrimination for mortality<br>• More sensitive to health change |
+
+ADLs: activities of daily living.
+Note: This table shows the domains that make up the more commonly used frailty assessment instruments and associated postoperative outcomes.
 
 *Note: Printed table lists the Edmonton Frail Scale as “17 deficits” [sic — the scale's own publication (Rolfson et al., 2006, Age Ageing 35:526) gives 10 domains scored on 11 items to a maximum score of 17].*
 
@@ -110,6 +143,19 @@ In summary, because normal aging does not account for the bulk of operative risk
 Postoperative pulmonary complications are another important cause of postoperative morbidity and mortality. Besides patient-related risk factors such as cigarette smoking and history of chronic lung disease, advanced age is an important predictor of adverse postoperative pulmonary complications. With increasing age, the respiratory system demonstrates several changes in function, which may include a loss of pulmonary elastic recoil, decreased diffusion capacity, and reduced cough and gag reflexes, as a consequence of either neurologic injury or respiratory muscle weakness. Postoperatively, it is common for older patients to experience atelectasis or aspiration. An estimated 14% of older patients will have a major pulmonary perioperative complication (atelectasis, pneumonia, respiratory failure, exacerbation of chronic lung disease, bronchospasm, pleural effusion, pneumothorax, and airway obstruction), particularly after an abdominal or a cardiothoracic procedure.
 
 ![Table 27-3](hazzard8e_ch27_table-27-3_p375.webp)
+
+**Table 27-3 - Physiologic changes of aging and effects on perioperative care**
+
+| SYSTEM | CHANGE | SIGNIFICANCE |
+|---|---|---|
+| General | ↓ Skeletal muscle mass<br>↓ Thermoregulation | Altered volume of distribution<br>Potential drug toxicity<br>Greater frailty<br>↓ Functional recovery |
+| Skin | ↓ Re-epithelialization<br>↓ Dermal blood vessels | ↓ Rate of wound healing |
+| Cardiac | ↑ Vascular stiffness<br>↑ Ventricular stiffness<br>Conduction system degeneration<br>Valvular degeneration<br>↓ Maximal heart rate<br>Cardiopulmonary deconditioning<br>↑ Prevalence of coronary artery disease | ↑ Blood pressure and ventricular vascular load<br>Hypertension<br>Ventricular hypertrophy<br>↑ Sensitivity to volume shifts<br>↓ Heart rate response<br>↑ Risk of high-grade arteriovenous blocks<br>↑ Risk of myocardial ischemia |
+| Pulmonary | ↓ Elastic recoil<br>↑ Chest wall stiffness<br>↑ V/Q mismatch<br>↓ Airway protections | ↑ Potential for respiratory failure (eg, sedative drugs)<br>↑ Risk of aspiration and infections |
+| Renal | ↓ Number of nephrons<br>↓ Decreased sodium and water excretion<br>Prostatic hypertrophy | ↓ Half-life of drugs cleared by the kidney<br>↑ Risk for fluid overload<br>↑ Urinary retention and infection risk |
+| Immune | ↓ Immune function | ↑ Risk of infections |
+| Hepatic | ↓ Blood flow<br>↓ Microsomal oxidation | ↑ Half-life for drugs cleared by the liver |
+| Endocrine | Insulin resistance<br>Impaired insulin secretion | Hyperglycemia |
 
 *Note: Printed table misprints “arteriovenous blocks” [sic — prose on p. 375 says atrioventricular blocks] and “↓ Half-life of drugs cleared by the kidney” [sic — reduced clearance prolongs drug half-life; prose on p. 376 notes greater perioperative drug-toxicity risk].*
 
@@ -168,6 +214,29 @@ ACS NSQIP<sup>©</sup>/AGS Best Practice Guidelines: The American College of Sur
 <a id="p378"></a>**[p. 378]**
 
 ![Table 27-4 continued](hazzard8e_ch27_table-27-4-continued_p378.webp)
+
+**Table 27-4 - ACS NSQIP ®/AGS Best Practice Guidelines for optimal perioperative management of the geriatric surgical patient**
+
+| RECOMMENDED PREOPERATIVE ASSESSMENTS | ASSESSMENT AND MANAGEMENT STRATEGIES |
+|---|---|
+| What Matters Most | • Determine the patient’s treatment goals and expectations in the context of the possible treatment outcomes |
+| Mentation | • Assess the patient’s cognitive ability and capacity to understand the anticipated surgery<br>• Screen for depression<br>• Identify risk factors for developing postoperative delirium |
+| Mobility | • Determine baseline frailty score<br>• Document functional status and history of falls |
+| Medication | • Take accurate/detailed medication history and consider appropriate perioperative adjustments. Monitor for polypharmacy<br>• Screen for alcohol and other substance abuse/dependence |
+| Multimorbidity/Multicomplexity | • Perform a preoperative cardiac evaluation according to the American College of Cardiology/American Heart Association (ACC/AHA)<br>• Identify risk factors for postoperative pulmonary complications and implement appropriate strategies for prevention<br>• Assess nutritional status and consider preoperative interventions if the patient is at severe nutritional risk<br>• Determine family and social support system<br>• Order appropriate preoperative diagnostic tests focused on older adults |
+| **RECOMMENDED DAILY POSTOP ASSESSMENTS** | |
+| Delirium/cognitive impairment | • Pain control<br>• Optimize physical environment (eg, sleep hygiene, sleep protocol, minimize tethers, encourage family at bedside)<br>• Vision and hearing aids accessible<br>• Remove catheters<br>• Monitor for substance withdrawal syndromes<br>• Minimize psychoactive medications<br>• Avoid potentially inappropriate medications |
+| Perioperative acute pain | • Ongoing education regarding safe and effective use of institutional treatment options<br>• Directed pain history<br>• Multimodal, individualized pain control<br>• Vigilant dose titration |
+| Pulmonary complications | • Chest physiotherapy and incentive spirometry<br>• Early mobilization/ambulation<br>• Aspiration precautions |
+| Fall risk | • Universal fall precautions<br>• Vision and hearing aids accessible<br>• Appropriate treatment of delirium<br>• Early mobilization/ambulation<br>• Early physical/occupational therapy if indicated<br>• Assistive walking devices |
+| Ability to maintain adequate nutrition | • Resume diet as early as feasible<br>• Dentures made available<br>• Supplementation if indicated |
+| Urinary tract infection (UTI) prevention | • Daily documentation of Foley catheter indication<br>• Catheter care bundles, hand hygiene, barrier precautions |
+| Functional decline | • Care models and pathways<br>• Structural: uncluttered hallways, large clocks and calendars<br>• Multidisciplinary rounds<br>• Early mobilization and/or PT/OT<br>• Family participation<br>• Nutritional support<br>• Minimize patient tethers |
+| Pressure ulcers | • Reduce/minimize pressure, friction, humidity, shear force<br>• Maintain adequate nutrition<br>• Wound care |
+
+PT/OT, physical therapy/occupational therapy.
+
+Note: This table shows adapted checklist evaluations from the ACS NSQIP ®/AGS Best Practice Guidelines for both optimal preoperative assessment and optimal perioperative management of the geriatric surgical patient.
 
 Structured perioperative care around evidence-based best practices improves the quality of care, reduces unnecessary hospital admissions, reduces hospital acquired complications, while providing a patient-centered approach by eliciting individual goals and preferences for each patient. If the decision is to pursue surgery, this approach creates the opportunity for collaboration across different settings of health care delivery during the entire continuum of surgical need, until full recovery.
 

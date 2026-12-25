@@ -54,6 +54,13 @@ Second, the individual must have the conceptual ability to appreciate the conseq
 
 *TABLE 10-1 ■ FOUR ELEMENTS THAT CONSTITUTE DECISION-MAKING ABILITIES*
 
+| ABILITY | DESCRIPTION |
+|---|---|
+| Understanding | 1. Comprehension of appropriately communicated information<br>2. Retention of information long enough to be able to recall it in discussion<br>3. Perception of the relationship between interventions and outcomes |
+| Appreciation | 1. Recognition of how the information relates to his or her own circumstances<br>2. Insight into the advantages and disadvantages of a proposed solution |
+| Reasoning | 1. Manipulation of information to generate comparisons between different alternatives and their consequences<br>2. Justification of a rationale as a context for making these comparisons |
+| Expressing a choice | Articulation of a clear choice with regard to a specific decision |
+
 <p data-content-block="how-to-read"><strong>How to read the four elements of decision-making capacity</strong></p>
 
 - **What it is for:** the four abilities a clinician checks when judging whether an older adult has the capacity to make a specific decision at a specific time.

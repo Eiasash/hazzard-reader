@@ -44,6 +44,17 @@ As older NH residents suffer from multiple underlying conditions, high quality c
 
 *TABLE 16-1 ■ GOALS OF NURSING HOME CARE*
 
+| |
+|---|
+| 1. Provide a safe and supportive environment. |
+| 2. Restore and maintain the highest practicable level of functional independence. |
+| 3. Preserve individual autonomy. |
+| 4. Maximize quality of life, perceived well-being, and life satisfaction. |
+| 5. Provide effective rehabilitative, medical, nursing, and psychosocial care to individuals discharged from an acute hospital in order to facilitate their transition to their previous or desired living environment. |
+| 6. Provide comfort and dignity for terminally ill residents and their care partners. |
+| 7. Stabilize and delay progression of chronic conditions. |
+| 8. Prevent acute medical and iatrogenic illnesses and identify and treat them rapidly when they occur. |
+
 Fundamental to achieving these improvements is a clear perspective on the goals of NH care, which differ in some respects from the goals of medical care in other settings and populations.
 
 ## GOALS OF NURSING HOME CARE AND SUPPORT
@@ -64,6 +75,19 @@ The underlying social contract implied by NH admission is quite different for ea
 
 *TABLE 16-2 ■ FACTORS THAT DISTINGUISH ASSESSMENT AND TREATMENT IN THE NURSING HOME VS IN OTHER SETTINGS*
 
+| |
+|---|
+| 1. The goals of care are often different (see Table 16-1). |
+| 2. Specific clinical disorders are prevalent among nursing home residents (see Table 16-3). |
+| 3. The approach to health maintenance and prevention may differ (see Table 16-6). |
+| 4. Mental and functional status are just as important, if not more so, than medical diagnoses. |
+| 5. Assessment must be interdisciplinary, including:<br>a. Nursing<br>b. Psychosocial<br>c. Rehabilitation<br>d. Nutritional<br>e. Pharmacy<br>f. Other (eg, dental, podiatry, audiology, ophthalmology, spiritual) |
+| 6. Sources of information are variable:<br>a. Residents often cannot give a precise history.<br>b. Family members and CNAs with limited assessment skills may provide the most important information.<br>c. Information is often obtained over the telephone. |
+| 7. Administrative procedures for record keeping in both nursing homes and acute care hospitals can result in inadequate and disjointed information. |
+| 8. Clinical decision making is complicated for several reasons:<br>a. Many diagnostic and therapeutic procedures are expensive, unavailable, or difficult to obtain and involve higher risks of iatrogenic illness and discomfort than are warranted by the potential outcome.<br>b. The potential long-term benefits of “tight” control of certain chronic illnesses (e.g., diabetes mellitus, congestive heart failure, hypertension) may be outweighed by the risks of iatrogenic illness in many very old and functionally disabled residents.<br>c. Many residents are not capable (or are questionably capable) of participating in medical decision making, and their personal preferences based on previous decisions are often unknown (see Table 16-7). |
+| 9. The appropriate site for and intensity of treatment are often difficult decisions involving medical, emotional, ethical, economic, and legal considerations that may be in conflict with each other in the nursing home setting. |
+| 10. Logistic considerations, resource constraints, and restrictive reimbursement policies may limit the ability of and incentives for clinicians to carry out optimal medical care of nursing home residents. |
+
 ## CLINICAL ASPECTS OF CARE FOR NURSING HOME RESIDENTS
 
 In addition to the different goals for care in the NH, several factors make the assessment and treatment of NH residents different from those in other settings (Table 16-2). Many of these factors relate to the process of care (see the following section). A fundamental difference in NH care compared to care in other settings is that medical evaluation and treatment is one component of an assessment and care-planning process involving staff from multiple disciplines. The integral involvement of certified nursing assistants (CNAs) in the development and implementation of care plans is crucial to high-quality NH care. Data on clinical conditions and their treatment are integrated with assessments of the functional, mental, nutritional, and behavioral status of the resident in order to develop a comprehensive database and individualized plan of care.
@@ -77,6 +101,25 @@ Table 16-3 lists the most commonly encountered clinical disorders in the NH popu
 ![Table 16-3](hazzard8e_ch16_table-16-3_p224.webp)
 
 *TABLE 16-3 ■ COMMON CLINICAL DISORDERS IN THE NURSING HOME POPULATION*
+
+| MEDICAL CONDITIONS |
+|---|
+| Congestive heart failure |
+| Degenerative joint disease |
+| Diabetes mellitus |
+| Gastrointestinal disorders<br>Reflux esophagitis<br>Constipation<br>Diarrhea<br>Gastroenteritis |
+| Infections<br>Respiratory<br>Urinary<br>Skin<br>Conjunctivitis |
+| Kidney disease (chronic kidney disease, renal failure) |
+| Lung disease (chronic obstructive, emphysema, asthma) |
+| Malignancies |
+| Neuropsychiatric conditions<br>Dementia<br>Depression<br>Psychosis |
+| Behavioral disorders associated with dementia<br>Anxiety<br>Aggression<br>Depression |
+| Neurologic disorders other than dementia<br>Stroke<br>Parkinsonism<br>Multiple sclerosis<br>Brain or spinal cord injury |
+| Pain: musculoskeletal conditions, neuropathies, malignancy |
+| Geriatric conditions and syndromes<br>Delirium<br>Incontinence<br>Gait disturbances, instability, falls<br>Malnutrition, feeding difficulties, dehydration<br>Pressure sores<br>Insomnia |
+| Functional disabilities necessitating rehabilitation<br>Stroke<br>Hip fracture<br>Joint replacement<br>Amputation |
+| Iatrogenic disorders<br>Adverse drug reactions<br>Falls<br>Nosocomial infections<br>Induced disabilities<br>Restraints and immobility, catheters, unnecessary help with basic activities of daily living |
+| Palliative care and end-of-life care |
 
 broad spectrum of chronic illnesses; neurologic, psychiatric, and behavioral disorders; and problems that are especially prevalent in frail older adults (eg, incontinence, falls, nutritional disorders, chronic pain syndromes). The management of many of the conditions listed in Table 16-3 is discussed in some detail in other chapters of this book.
 
@@ -114,6 +157,21 @@ In addition to these strategies, strong leadership of a medical director (and in
 
 *Table 16-4 continued*
 
+| TYPE OF ASSESSMENT | TIMING | MAJOR OBJECTIVES | IMPORTANT ASPECTS |
+|---|---|---|---|
+| Medical initial | Within 72 h to 1 wk after admission | Verify medical diagnoses<br>Medication reconciliation<br>Document baseline physical findings, mental and functional status, vital signs, and skin condition<br>Attempt to identify potentially remediable, previously unrecognized medical conditions<br>Get to know the resident and family (if this is a new resident)<br>Establish goals for the admission and a medical treatment plan | A thorough review of medical records and physical examinations is necessary<br>Relevant medical diagnoses and baseline findings should be clearly and concisely documented in the patient's record<br>Medication lists should be carefully reviewed and only essential medications continued<br>Request for specific types of assessment and input from other disciplines should be made<br>A database should be established (see example in Figure 16-2) |
+| Periodic | Monthly or every other month | Monitor progress of active medical conditions<br>Update medical orders<br>Communicate with patient and nursing home staff | Progress notes should include clinical data rélevant to active medical conditions and focus on changes in status<br>Unnecessary medications, orders for care, and laboratory tests should be discontinued<br>Mental, functional, and psychosocial status should be reviewed with nursing home staff and changes from baseline noted<br>The medical problem list should be updated |
+| As needed | When acute changes in status occur | Identify and treat causes of acute changes | Onsite clinical assessment by the physician (or nurse practitioner or physician's assistant), as opposed to telephonic consultations, will result in more accurate diagnoses, more appropriate treatment, and fewer unnecessary emergency room visits and hospitalization<br>Vital signs, food and fluid intake, and mental status often provide essential information<br>Infection, dehydration, and adverse drug effects should be at the top of the differential diagnosis for acute changes in status |
+| Major reassessment | Annual | Identify and document any significant changes in status and new potentially remediable conditions | Targeted physical examination and assessment of mental, functional, and psychosocial status and selected laboratory tests should be done (see Table 16-6) |
+| Nursing | On admission, and then routinely with monitoring of daily and weekly progress<br>Minimum data set on admission; update when major change in status occurs and annually; update selected sections quarterly | Identify biopsychosocial and functional status, strengths, and weaknesses<br>Develop an individualized care plan<br>Document baseline data for ongoing assessments | Particular attention should be given to emotional state, personal preferences, and sensory function<br>Careful observation during the first few days of admission is important to detect effects of relocation<br>Potential problems related to other disciplines should be recorded and communicated to appropriate members of the interdisciplinary care team |
+| Psychosocial | Within 1–2 wk of admission and as needed thereafter | Identify any potentially serious psychosocial signs and symptoms and refer to mental health professional if appropriate<br>Determine past social history, family relationships, and social resources<br>Become familiar with personal preferences regarding living arrangements | Getting to know the family and their preferences and concerns is critical to good nursing home care<br>Relevant psychosocial data should be communicated to the interdisciplinary team<br>Discharge potential should be assessed |
+| Rehabilitation (physical and occupational therapy) | On admission and daily or weekly thereafter (depending on the rehabilitation care plan) | Determine functional status as it relates to basic activities of daily living<br>Identify specific goals and time frame for improving specific areas of function<br>Monitor progress toward goals<br>Assess progress in relation to potential discharge | Small gains in functional status can improve chances for discharge as well as quality of life<br>Not all residents have areas in which they can reasonably be expected to improve; strategies to maintain function should be developed for these residents<br>Assessment of and recommendation for modifying the environment can be critically important for improving function and discharge planning |
+| Nutritional | Within days of admission and then periodically thereafter | Determine nutritional status and needs<br>Identify dietary preferences<br>Plan an appropriate diet | Restrictive diets may not be medically necessary and can be unappetizing<br>Weight loss should be identified and reported to nursing and medical staff |
+| Pharmacy | Within days of admission and periodically | Medication reconciliation and drug regimen review | Check for high-risk medications, appropriate indications, drug-drug and drug-disease interactions, stop dates, monitoring parameters |
+| Interdisciplinary care plan | Within 1–2 wk of admission and every 3 mo thereafter | Identify interdisciplinary problems<br>Establish goals and treatment plans<br>Determine when maximum progress toward goals has been reached | Each discipline should prepare specific plans for communication to other team members based on their own assessment |
+| Capacity for medical decision making | Within days of admission and then whenever changes in status occur | Determine which types of medical decisions the resident is capable of participating in<br>A resident who is still capable of making decisions independently should be encouraged to identify a surrogate decision maker in the event the resident later loses this decision-making capacity<br>If the resident lacks capacity for many or all decisions, appropriate surrogate decision makers should be identified (if not already done) | Residents with varying degrees of dementia may still be capable of participating in many decisions regarding their medical care<br>Attention should be given to potentially reversible factors that can interfere with decision-making capacity (eg, depression, fear, delirium, metabolic and drug effects)<br>Concerns of the family and health professional should be considered, but the resident's desires should be paramount<br>The resident's capacity may fluctuate over time because of physical and emotional conditions |
+| Preferences regarding treatment intensity and nursing home routines | Within days of admission and periodically thereafter | Determine residents' wishes as to the intensity of treatment they would want in the event of acute or chronic progressive illness | Attempt to identify specific procedures the resident would or would not want<br>This assessment is often made by ascertaining the resident's prior-expressed wishes (if known), or through surrogate decision makers (legal guardian, durable power of attorney for health care, family) |
+
 <a id="p228"></a>**[p. 228]**
 
 presentations, teaching rounds, and appropriate documentation procedures. Federal quality measures, as well as other quality indicators, developed through literature review and expert consensus should be used to track improvements in overall care in the NH setting. Medical directors should use these indicators and other approaches in their quality improvement programs and assisting the NH with meeting CMS requirements for Quality Assurance and Performance Improvement (“QAPI”).
@@ -148,6 +206,29 @@ A third strategy that may help improve care in NHs is partnering with or employi
 
 *TABLE 16-5 ■ SOAP FORMAT FOR PROGRESS NOTES ON NURSING HOME RESIDENTS*
 
+| | |
+|---|---|
+| **S**ubjective | New complaints |
+| | Symptoms related to active medical conditions |
+| **O**bjective | General appearance and mood |
+| | Weight |
+| | Vital signs |
+| | Physical findings relevant to new complaints and active medical conditions |
+| | Laboratory data |
+| | Reports from nursing staff |
+| | Progress in rehabilitative therapy (if applicable) |
+| | Reports of other interdisciplinary team members |
+| | Consultant reports |
+| **A**ssessment | Presumptive diagnosis(es) for new complaints or changes in status |
+| | Stability of active medical conditions |
+| | Responses to psychotropic medications (if applicable) |
+| **P**lans | Changes in medications (optimal prescribing or deprescribing when appropriate) or diet |
+| | Nursing interventions (e.g., monitoring of vital signs, skin care) |
+| | Assessments by other disciplines |
+| | Consultants |
+| | Laboratory studies |
+| | Discharge planning (if relevant) |
+
 in Table 16-6, and in communicating with interdisciplinary staff, residents, and family members or care partners at times when the physician is not available. One of the most appropriate roles for nurse practitioners and physician assistants is in the initial assessment of acute or subacute changes in resident condition. They can perform a focused history and physical examination and can order appropriate diagnostic studies. The INTERACT quality improvement program has several care paths for this purpose that address 10 of the most common conditions associated with hospital transfers, one of which is shown in Figure 16-3. Use of such care paths and other tools available through the INTERACT website (https://pathway-interact.com/), as well as through AMDA, enables onsite assessment of acute change, detection and treatment of new problems early in their course, more appropriate utilization of acute care hospital emergency rooms, and rapid identification of residents who need to be hospitalized.
 
 ### Clinical Practice Guidelines and Quality Improvement Activities
@@ -172,6 +253,53 @@ Because of the risks of acute care hospitalization, the decision to transfer a r
 
 *TABLE 16-6 ■ SCREENING, HEALTH MAINTENANCE, AND PREVENTIVE PRACTICES IN THE NURSING HOME FOR LONG-STAY RESIDENTS (CONTINUED)*
 
+| PRACTICE | RECOMMENDED FREQUENCY<sup>a</sup> | COMMENT |
+|---|---|---|
+| **SCREENING** | | |
+| History and physical examination | Yearly | Focused examination including rectal, breast, and, in some women, pelvic examination |
+| Weight | Monthly | Generally required |
+| | | Persistent weight loss should prompt a search for treatable medical, psychiatric, and functional conditions |
+| Functional status assessment, including gait and mental status testing and screening for depression | Yearly | Functional status assessed periodically by nursing staff using the minimum data set (MDS)<br>Systematic global functional assessment done at least yearly using MDS to detect potentially treatable conditions (or prevent complications) such as early dementia, depression, gait disturbances, urinary incontinence |
+| Visual screening | Yearly | Assess acuity, intraocular pressure, identify correctable problems |
+| Auditory | Yearly | Identify correctable problems |
+| Dental | Yearly | Assess status of any remaining teeth, fit of dentures, and identify any pathology |
+| Podiatry | Yearly | More frequently in diabetics and residents with peripheral vascular disease |
+| | | Identify correctable problems and ensure appropriateness of shoes |
+| Tuberculosis | On admission and yearly (may vary by state) | All residents and staff should be tested<br>Booster testing recommended for nursing home residents |
+| Laboratory tests | Yearly | Not all tests are appropriate for individual residents |
+| Stool for occult blood | | |
+| Complete blood count | | |
+| Fasting glucose | | |
+| Electrolytes | | |
+| Renal function tests | | |
+| Albumin, calcium, phosphorus | | |
+| Thyroid function tests | | |
+| **MONITORING IN SELECTED RESIDENTS** | | |
+| All residents | | |
+| Vital signs, including weight | Monthly | More often if unstable or ill |
+| Diabetes<br>Fasting and postprandial glucose, glycosylated hemoglobin (HgbA<sub>1C</sub>) | Every 1–2 mo when stable (fasting)<br>Every 4–6 mo (HgbA<sub>1C</sub>) | Sliding scale insulin should be avoided. Periodic glucometer testing can be useful, but should not be overused for stable residents |
+| Residents on diuretics or with renal insufficiency: electrolytes, BUN, creatinine | Every 2–3 mo | Nursing home residents are more prone to dehydration, azotemia, hyponatremia, and hypokalemia |
+| Anemic residents who are on iron replacement or who have hemoglobin <10: hemoglobin/hematocrit | Monthly until stable, then every 2–3 mo | Iron replacement and/or erythropoietin should be discontinued once hemoglobin value stabilizes |
+| Blood level of drug for residents on specific drugs, for example: | Every 3–6 mo | More frequently if drug treatment has just been initiated |
+| Anticonvulsants | | |
+| Digoxin | | |
+| Lithium | | |
+| **PREVENTION** | | |
+| Influenza vaccine | Yearly | All residents and staff with close resident contact should be vaccinated |
+| Oseltamivir, zanamivir | Within 24–48 h of outbreak of suspected influenza | Residents and staff should be treated throughout outbreak |
+| Zoster vaccination | Once | Selected residents |
+| Pneumococcal vaccine | Once | All residents who have not had the vaccine |
+| Tetanus booster | Every 10 y, or every 5 y with tetanus-prone wounds | Many older people have not received primary vaccinations; they require tetanus toxoid, 250–500 units of tetanus immune globulin, and completion of the immunization series with toxoid injection 4–6 wk later and then 6–12 mo after the second injection |
+| Tuberculosis<br>Isoniazid 300 mg/d for 9–12 mo | Skin-test conversion in selected residents | Residents with abnormal chest film (more than granuloma), diabetes, end-stage renal disease, hematologic malignancies, steroid or immunosuppressive therapy, or malnutrition should be treated |
+| Antimicrobial prophylaxis for residents at risk | Generally recommended for dental procedures, genitourinary procedures, and most operative procedures | Chronically catheterized residents should not be treated with continuous prophylaxis |
+| Body positioning and range of motion for immobile residents | Ongoing | Frequent turning of very immobile residents is necessary to prevent pressure sores |
+| | | Semi-upright position is necessary for residents with swallowing disorders or enteral feeding to help prevent aspiration |
+| | | Range of motion to immobile limbs and joints is necessary to prevent contractures |
+| Infection-control procedures and surveillance | Ongoing | Policies and protocols should be in effect in all nursing homes<br>Surveillance of all infections should be continuous to identify outbreaks and resistance patterns |
+| Environmental safety | Ongoing | Appropriate lighting, colors, and the removal of hazards for falling are essential in order to prevent accidents<br>Routine monitoring of potential safety hazards and accidents may lead to alterations that may prevent further accidents |
+
+<sup>a</sup>Frequency may vary depending on resident's condition. Not all recommendations are relevant to every resident. Some recommendations are not appropriate for residents with life-limiting illnesses in whom the time to benefit exceeds life expectancy or the risks and discomforts outweigh the potential benefits.
+
 and the NH staff to provide services in the NH, the preferences of the resident and, when indicated, the family, and the logistic and administrative arrangements for hospital care. If, for example, the NH staff has been trained and has the personnel to institute intravenous therapy without detracting from the care of other residents, or if it has arranged for an outside agency to oversee intravenous therapy and there is a nurse practitioner or physician’s assistant to perform follow-up assessments, the resident with an acute infection who is otherwise stable may best be managed in the NH. Better advance care planning and advance directive use can also help to avoid unnecessary hospitalization of NH residents when the palliative or hospice care may be more appropriate than hospital transfer.
 
 AMDA has developed a clinical practice guideline and related tools on care transitions ([https://paltc.org/topic/transitions-care](<https://paltmed.org/clinical-topics/transitions-care>)). The INTERACT program includes educational resources and tools that have been developed and have shown promise in reducing unnecessary hospital transfers. The INTERACT program uses several basic strategies to improve the management of acute changes in condition and prevent unnecessary
@@ -195,6 +323,20 @@ NHs care for a high concentration of individuals who are unable or are questiona
 ![Table 16-7](hazzard8e_ch16_table-16-7_p234.webp)
 
 *TABLE 16-7 ■ COMMON ETHICAL ISSUES IN THE NURSING HOME<sup>a</sup>*
+
+| ETHICAL ISSUE | EXAMPLES |
+|---|---|
+| Preservation of autonomy | Choices in many areas are limited in most nursing homes (eg, mealtimes, sleeping hours) |
+| | Families, physicians, and nursing home staff tend to be paternalistic |
+| Decision-making capacity | Many nursing home residents are incapable or are questionably capable of participating in decisions about their care |
+| | There are no standard methods of assessing decision-making capacity in this population |
+| Surrogate decision making | Many nursing home residents have not clearly stated their preferences or appointed a surrogate before becoming unable to decide for themselves |
+| | Family members may be in conflict, have hidden agendas, or be incapable of or unwilling to make decisions |
+| Quality of life | This concept is often entered into decision making, but it is difficult to measure, especially among those with dementia |
+| | Ageist biases can influence perceptions of nursing home residents’ quality of life |
+| Intensity of treatment | A range of options must be considered, including cardiopulmonary resuscitation and mechanical ventilation, hospitalization, treatment of specific conditions (eg, infection) in the nursing home without hospitalization, enteral feeding, comfort, or supportive care only |
+
+<sup>a</sup>See Chapter 72 for further information.
 
 ## IMPACT OF THE CORONOVIRUS-19 *[sic — CORONAVIRUS-19]* (COVID-19) PANDEMIC IN NURSING HOMES
 

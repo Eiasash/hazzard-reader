@@ -66,6 +66,7 @@ def metrics(page, targets):
 
 def visit(page, url, route, ms=370):
     page.goto(url + route, wait_until='load')
+    page.wait_for_function('()=>!!window.HazzardRouter')
     page.evaluate('HazzardRouter.settled()')
     settle(page, ms)
 
@@ -100,6 +101,18 @@ def prepare(page, url):
     if not page.locator('.mcq-result').is_visible():
         page.locator('.mcq-options [data-option="0"]').click()
     page.locator('.mcq-explanation').wait_for()
+
+    # Today now mixes sources. Reach the past-paper threshold for the Home ring.
+    more = page.evaluate("""async () => {
+      await HazzardLoadScript('js/stats.js');
+      const model=HazzardStats.model(await HazzardStats.files());
+      const need=HazzardStats.MIN_FIRST_TRY-HazzardStats.progressCounts(model).past.answered;
+      return model.questions.filter(q=>q.kind==='past'&&!model.answered(q)&&q.accepted.length===1)
+        .slice(0,Math.max(0,need)).map(q=>q.id);
+    }""")
+    for i, qid in enumerate(more):
+        go('?chapter=bank&q='+qid)
+        answer(i==0)
 
     # A different daily draw may overlap a single topic.
     for _ in range(6):
@@ -146,7 +159,7 @@ def steps(page, url):
     go('?practice=1')
     page.locator('#openStatistics').wait_for()
     yield ('Start Today',
-           'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Harrison review to start the whole book or a section. Choose By chapter to find a chapter by number or title and see its question count.',
+           'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. When two counts appear, Now shows what you can start today and Total includes every question in that chapter.',
            292, [control('.practice-today [data-review-link]')])
 
     control('#openStatistics').click()
@@ -323,7 +336,7 @@ def steps(page, url):
     restore=control('#restoreNotebook')
     centre(save)
     yield ('Back up your progress',
-           'In Settings, go to Backup and tap Save file. On your new phone, open Backup, tap Restore and choose the file. On iPhone, Safari and the Home Screen app keep separate notebooks. To move your progress, save the file from Safari to Files, then restore it in the Home Screen app.',
+           'In Settings, go to Backup and tap Save file. On the new phone, open Backup, tap Restore and choose the file. Your answers and reading place transfer. Today and Next may start a different set. On iPhone, Safari and the Home Screen app keep separate notebooks. Save the backup from Safari to Files, then restore it in the Home Screen app.',
            228, [(save,'above-right'),restore])
 
 

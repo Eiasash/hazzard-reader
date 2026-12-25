@@ -59,10 +59,10 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 #chapterCompanion { display: none; }
 #companionReopen { display: none; }
 .skip-link {
-  position: fixed; inset-block-start: 6px; inset-inline-start: 8px; z-index: 40;
+  position: fixed; inset-block-start: 6px; inset-inline-start: max(8px,var(--safe-side)); z-index: 40;
   padding: 8px 14px; border-radius: 8px; background: var(--surface); color: var(--accent);
   border: 2px solid var(--accent); font: 600 var(--type-control)/1.2 var(--ui); text-decoration: none;
-  transform: translateY(-200%);
+  transform: translateY(calc(-200% - env(safe-area-inset-top,0px)));
 }
 .skip-link:focus-visible { transform: translateY(0); }
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {

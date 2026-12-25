@@ -68,6 +68,16 @@ Every older person experiences age-related changes in vision. The majority of th
 
 *TABLE 33-1 ■ NORMAL AGE-RELATED CHANGES IN VISION*
 
+| CHANGES | REASON | IMPLICATIONS FOR DAILY LIFE |
+|---|---|---|
+| Loss of accommodation | • Crystalline lenses lose flexibility<br>• Ciliary muscles lose tone | • Increasing inability to focus on close targets beginning around age 45.<br>• Plus lenses prescribed in a bifocal, reading glasses, or contact lenses; required to compensate for loss of accommodative ability. |
+| Loss of low-contrast acuity | • Decreased transmission of ocular media<br>• Decreased pupil size | • Functional loss of acuity under glare or low lighting may cause small targets to be missed, bumping or tripping into low-lying objects. |
+| Increased sensitivity to glare | • Increased light scatter in cornea, lenses, vitreous body, and retina | • Discomfort even in low glare conditions such as cloudy days. High glare causes decreased acuity and difficulty in seeing targets in the environment.<br>• Sun lenses, hats, visors, and umbrellas provide more comfort outdoors; tinted lenses may be prescribed for indoors. |
+| Increased difficulty with light and dark adaptation | • Losses in ocular transmittance and pupillary miosis | • Require longer to adjust to sudden or extreme shifts in lighting conditions, such as when moving bright to dim environments or vice versa. Risk for stumbling or falling is greater under these circumstances. Fear of balance problems or falling may cause compensatory behaviors such as shuffling, reaching for hand-holds, etc. Change environmental lighting to avoid light/dim areas. If not possible, wear sunglasses outdoors and remove coming indoors. When emerging into disabling light, wait before ambulating. |
+| Loss of color discrimination | • Smaller pupil diameter, reduced light transmission through the lens, changes in photoreceptors and neural pathways | • Difficulty detecting differences in dark colors and pastels and distinguishing hues of blues/greens/violet; adding directional lamps with daylight bulbs or matching colors near a sunny window helps. |
+| Loss of attentional visual field | • Decline of higher-order visual processes such as selective and divided attention and rapid processing speed | • Risk factor for balance and mobility problems and vehicle crashes in driving. Training improves performance. |
+| Increased difficulty with visual reading ability | • Related to attentional visual field, low-contrast acuity and slower, less accurate eye movement performance | • Reading speed of older readers reduced by one-third that of younger readers; text navigation skills decline with age. Training improves performance as does attention to typographical design (font, size, contrast, spacing, etc.). |
+
 **Accommodation** The ability to accommodate for focus on visual targets from distance to near, which is dependent on a flexible crystalline lens and the ciliary muscle, is altered with age, beginning around age 45. During this change, an increasing amount of plus in a concave lens (usually prescribed in bifocal lenses or reading glasses) is required to boost the focusing power of the eye to compensate for the loss in refracting ability of the lens for near tasks.
 
 > *[sic — A near addition supplies positive, converging optical power. A simple concave lens is diverging. Individual lens surfaces can have different curvatures.]* [OpenStax, Vision Correction](https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction).
@@ -108,6 +118,14 @@ The changes in healthy aging vision described above are common and experienced b
 
 *TABLE 33-2 ■ AGE-RELATED CAUSES OF VISUAL IMPAIRMENT*
 
+| CONDITION | COMMON CLINICAL PRESENTATION | IMPLICATIONS FOR REHABILITATION |
+|---|---|---|
+| Macular degeneration | • Reduced visual acuity<br>• Loss of central visual field and contrast sensitivity | Difficulty with tasks requiring fine detail vision such as reading, inability to recognize faces, distortion or disappearance of the visual field straight ahead, loss of color and contrast perception, mobility difficulties related to loss of depth and contrast cues. |
+| Diabetic retinopathy | • Reduced visual acuity<br>• Scattered central scotomas<br>• Peripheral and midperipheral scotomas<br>• Macular edema | Difficulty with tasks requiring fine detail vision such as reading, distorted central vision, fluctuating vision, loss of color perception, mobility problems because of loss of depth and contrast cues. |
+| Cataract | • Reduced visual acuity<br>• Light scatter<br>• Sensitivity to glare<br>• Altered color perception<br>• Loss of contrast sensitivity<br>• Image distortion<br>• Possible myopia | Usually remedied by lens extraction and implant, except in extreme cases. If not managed by implant, difficulty with detail vision, difficulty with bright and changing light, color perception, decreased contrast perception, some mobility problems caused by loss of perception of depth and distance, sensitivity to glare, and loss of contrast. |
+| Glaucoma | • Degeneration of optic disk<br>• Loss of peripheral visual fields | If not managed by medication or surgery, reduced peripheral fields result. Reading and mobility problems because of restricted visual fields. People suddenly appearing in the small visual field seen as “jack in the box.” |
+| Traumatic brain injury and stroke | • Loss of hemi/quadrant visual field, or paracentral scotoma<br>• Possible visual neglect<br>• Visual perceptual difficulties<br>• Visual agnosia | Mobility and reading problems due to visual field loss and spatial perceptual difficulties that reduce ability to drive, reach accurately, and execute eye movements related to reading; difficulty with visual and cognitive processing. Visual neglect may include inability to complete shaving and/or dressing. Difficulty completing other rehabilitation assessments and interventions because visual impairment may not be recognized as disabling. |
+
 <a id="p474"></a>**[p. 474]**
 
 **Cataract** Age-related cataract is manifested by gradual opacity of the lens, which interferes with the passage of light, causing reduced visual acuity, light scatter, sensitivity to glare, altered color perception, and image distortion (straight lines appear wavy). People with cataracts may experience trouble with glare and loss of contrast, may have decreased acuity, and report areas of metamorphopsia or small scotomas in the visual field. When the cataract has begun to interfere with lifestyle, surgery may be performed to remove either the entire lens or the posterior portion. *[sic — standard extracapsular/phacoemulsification cataract surgery removes the opacified lens nucleus and cortex while leaving the posterior lens capsule intact inside the eye to support the intraocular lens implant; laser posterior capsulotomy is performed only later if the remaining posterior capsule opacifies (Harrison 22e, Ch. 34, p. 230)]* Correction for the removal of the lens is provided primarily through intraocular lens implants, but occasionally eyeglasses or contact lens are used instead. Cataract surgery is the most common major surgical procedure done for people older than age 65 who are receiving Medicare funding. Cataract surgery with lens implantation is associated with improved objective and subjective measures of function in ADLs, as well as improved levels of vision to normal acuity in most cases.
@@ -139,6 +157,39 @@ A geriatrician can provide the following services for their patients related to 
 ![Table 33-3](hazzard8e_ch33_table-33-3_p475.webp)
 
 *TABLE 33-3 ■ VA LOW-VISION VISUAL FUNCTIONING QUESTIONNAIRE-20 (WITHOUT OVERALL SCORING)*
+
+**Directions:** Select one of the responses listed below to indicate the level of difficulty for each activity which pertains to the following question: “Is it difficult to________?”
+
+1. Not difficult
+2. Slightly/moderately difficult
+3. Extremely difficult
+4. Impossible
+5. Unscored/don’t do because of *nonvisual* reasons
+
+*Note: If you use a low-vision device, adaptive device, or an adaptive technique to assist with the activity, respond as though you were using the device or technique.*
+
+| ACTIVITY | LEVEL OF DIFFICULTY |
+|---|---|
+| 1. Read newspaper or magazine articles | |
+| 2. Read mail | |
+| 3. Read menus | |
+| 4. Read small print on package label | |
+| 5. Keep your place while reading | |
+| 6. Read street signs and store names | |
+| 7. Read print on TV | |
+| 8. See photos | |
+| 9. Find something on a crowded shelf | |
+| 10. Identify medicine | |
+| 11. Tell time | |
+| 12. Watch TV | |
+| 13. Handle finances | |
+| 14. Get around outdoors in places you know | |
+| 15. Adjust to bright light | |
+| 16. Take a message | |
+| 17. Prepare meals | |
+| 18. Use appliance dials | |
+| 19. Groom yourself | |
+| 20. Eat and drink neatly | |
 
 Patients likely to benefit from vision rehabilitation include those with reduced acuity of less than 20/50 in the better-seeing eye, central or peripheral field loss with intact visual acuity, reduced contrast sensitivity, glare sensitivity, and/or light/dark adaptation difficulties as well as those with TBI.
 
@@ -180,6 +231,11 @@ Despite the fact as many as half the people in nursing homes have visual impairm
 
 *TABLE 33-4 ■ CLINICAL LOW-VISION EXAMINATION*
 
+| | |
+|---|---|
+| Settings for the examination | • Long-term care facilities<br>• Individual’s home<br>• Community service agency<br>• Rehabilitation center |
+| Aspects of the examination | • Distance/near acuities<br>• Internal/external health examination<br>• Retinoscopy<br>• Tonometry<br>• Slit-lamp biomicroscopy<br>• Ophthalmoscopy<br>• Ophthalmometry<br>• Central/peripheral field measurement<br>• Color vision testing<br>• Contrast-sensitivity testing<br>• Evaluation of low-vision devices (optical, nonoptical, and electronic) |
+
 <a id="p477"></a>**[p. 477]**
 
 Providing information about vision and vision impairment to the nursing home staff is important for assisting residents in using their remaining vision effectively. Because stroke is another common medical condition requiring rehabilitation for older adults, it is important that the low-vision team work closely with those professionals who diagnose, treat, and rehabilitate older adults who have experienced cerebrovascular accident. Currently, Hadley School for the Blind provides an online curriculum in visual impairment for in-service training for people with visual impairment and their family members as well as professionals and technicians who work with them ([www.Hadley.edu](<https://hadleyhelps.org/> "Hadley resources for living with vision loss")). The use of curricular materials by long-term care staff has proven effective in increasing staff knowledge and positive outcomes for patients.
@@ -205,6 +261,17 @@ Whenever possible, a functional assessment should take place in the older adult�
 ![Table 33-5](hazzard8e_ch33_table-33-5_p478.webp)
 
 *TABLE 33-5 ■ KEY ASPECTS OF THE FUNCTIONAL VISUAL ASSESSMENT*
+
+| | |
+|---|---|
+| Functional visual acuities | Distance and lighting required for discriminating detail of objects in the environment |
+| Functional visual fields | Ability to perceive objects in the environment in central and peripheral quadrants of the visual field at near and distance |
+| Color/contrast discrimination | Ability to detect objects, their color, and contrast with the varying light/dark backgrounds at varying distances |
+| Ocular motor skills | Ability to maintain fixation and move the eyes/head/body to fixate, scan, track, and localize targets in the environment |
+| Visual perceptual skills | Ability to make sense of what is seen; recognize critical features, perceive part-to-whole relationships, identify figure-ground, etc |
+| Lighting | Analysis of the usefulness of environmental lighting; need for greater/less illumination and controls such as filters, sun lenses, etc. |
+| Use of visual and nonvisual cues | Availability and use of visual and nonvisual cues in the environment that enhance task performance |
+| Performance of activities of daily living and instrumental activities of daily living that are affected by vision | Observe for ability to perform, ease and speed of performance, comfort and stress level, safety |
 
 The functional low-vision assessment may be completed by a wide variety of rehabilitation professionals. Traditionally, the functional low-vision assessment of older people has been provided by a low-vision therapist, a rehabilitation teacher for the visually impaired, an orientation and mobility specialist, or some other professional from the field of visual impairment, such as an eye care technician or technologist. Now, as vision rehabilitation is increasingly a part of hospital services and comprehensive outpatient rehabilitation facilities, the functional assessment may be provided by a rehabilitation nurse, an occupational therapist, or some other rehabilitation professional who has received specialized training in low vision.
 
@@ -270,6 +337,23 @@ Magnification may also be provided by stand or handheld magnifiers, which are of
 
 *TABLE 33-6 ■ LOW-VISION AND SPEECH-OUTPUT DEVICES*
 
+| OPTICAL/ELECTRONIC DEVICES | TYPICAL USE |
+|---|---|
+| Stand or handheld magnifiers (both optical and electronic, eg, smartphones with universal design) | Short-term reading or writing tasks such as checking a price tag or recipe, signing a check |
+| Spectacle-mounted magnifiers | Long-term reading such as newspaper; used for writing in low powers |
+| Handheld monoculars or binoculars | Traffic or street signs, spectator events |
+| Spectacle-mounted monocular or binocular telescope | Television viewing, spectator events, possible driving<br>Short-focus telescope can be used for cards, reading music, games, woodworking, etc |
+| Closed-circuit television system (may be free-standing or incorporated into computer) | Reading, writing, independent activities of daily living, with distance camera, can be used like a telescope with very wide field of view |
+| Field-expansion devices:<br>• Reverse telescope<br>• Field-expansion prisms<br>• Hemianopic mirrors | Field expansion for ambulating or obstacle detection, identification, and/or avoidance<br>Best with normal or near-normal acuity |
+| **NONOPTICAL DEVICES** | **TYPICAL USE** |
+| Lamps | Provide brighter illumination, primarily used as task lighting |
+| Illumination control devices | Control glare, may increase contrast: sun lenses, hats, visors, colored filters |
+| Handwriting implements | Felt-tip pens, bold-line paper, check- and letter-writing stencils, allow user to stay on line and write legibly |
+| Posture and focal distance support | Upright reading stand, footstool, chair with arms and high back<br>Cervical and lumbar support: provide comfort and allow user to read or write for a longer period |
+| Large print | Large-print books and news, large phone dials, etc, to enhance visibility |
+| Color/contrast aids | Brightly colored tape/paint for marking dials, edge of steps, etc, to enhance visibility and safety |
+| Speech-output (aka voice-over) devices | Software, hardware, or applications that provide salient electronic information in spoken format. Spoken format reduces reading fatigue for long-term reading tasks or mobile tasks, such as electronic global positioning systems with spoken format. |
+
 <a id="p481"></a>**[p. 481]**
 
 These devices do not require a close eye-to-lens distance, but the closer to the eye the lens is held, the wider the field of view. Some are available with built-in illumination, which overcomes the problem of illuminating the target the older adult is viewing. Handheld magnifiers require a steady hand to maintain focus and may be fatiguing to use for long periods. Older adults who use stand magnifiers must wear their bifocal correction for visual accommodation, as the lens is set slightly inside the true focal distance of the lens in order to provide a better optical image at the periphery of the lens.
@@ -324,6 +408,15 @@ Most older people require two to three times more light than do younger people f
 
 *TABLE 33-7 ■ WAYS TO MAKE AN ENVIRONMENT MORE VISUALLY ACCESSIBLE*
 
+| | |
+|---|---|
+| Change the real or perceived size of objects to be viewed | For loss of detailed vision:<br>• Increase size (large print)<br>• Move closer (move chair closer to the television)<br>• Use magnification<br>For loss of peripheral fields with normal acuity:<br>• Minify image (reverse telescope)<br>• Move further away<br>• Use field-enhancement devices such as mirrors |
+| Improve lighting | Use appropriate environmental lighting to decrease glare and increase overall light level; use illumination controls such as sun lenses, hats with brims, visors, colored filters; use task lighting such as flex-arm lamps |
+| Increase contrast between objects and background | Eliminate busy background patterns, mark down steps with contrasting color on risers; increase contrast between furniture, eating utensils, etc, and their background |
+| Use bright, clear colors | Mark light switches, dials, etc, with colored tape; use large areas of bright color for discrimination of objects |
+| Organize the environment for ease and safety | Doors completely open or closed, chairs under table when not in use, furniture against the wall, organize clothing for color and function, organize and mark food stuff, etc |
+| Consider alternative strategies that do not use vision | Use of other senses for task performance, such as voice-output for reading materials, use of long white cane for safe travel, olfactory cues for doneness of food, etc |
+
 <a id="p483"></a>**[p. 483]**
 
 An older person with low vision might function as if blind in that environment and be unable to find a chair, recognize his friends, serve his plate, or identify the food in a buffet line.
@@ -376,6 +469,12 @@ Anxiety and depression are common reactions to loss, and age-related visual impa
 ![Table 33-8](hazzard8e_ch33_table-33-8_p484.webp)
 
 *TABLE 33-8 ■ ORIENTATION TO A NEW SETTING FOR OLDER ADULTS WITH VISION LOSS*
+
+| | |
+|---|---|
+| Using a starting/ending point | Begin at one starting/ending place in the room, such as the door. While leading an older adult via human guide, have the older adult reach out and feel both sides of the doorway, then describe the contents of the room. While leading him, allow him to trail his hand against the wall and furniture to feel their features. Give simple names to the walls using some feature of the wall (eg, the wall to the right is the bed wall, the wall opposite is the window wall). |
+| Using compass directions or clock face | Some older adults will be more familiar with compass directions. Using the same starting point of the doorway, proceed as the older adult’s human guide and use north wall, south wall, east wall, and west wall to name the four sides of the room. Use compass directions as the way of finding and naming locations in the room. Use clock face numbers in a similar manner for those who can more easily understand them. |
+| Using landmarks and cues | Use familiar landmarks for orientation to a new environment, for example, the smell of food is a landmark for the dining room. The audible hum and red glow of a soft-drink machine may be another landmark. |
 
 Some rehabilitation professionals subscribe to a “loss theory” of psychological adjustment. This theory proposes that the person must “die” as a sighted person, and be “reborn” as a visually impaired person, incorporating the visual impairment into the sense of self. According to this theory, attempting rehabilitation would be fruitless until the process is complete. Others subscribe to the theory that anxiety and depression are related to a person’s negative stereotypes about visual impairment and a lack of confidence and motivation to attempt rehabilitation, but that if rehabilitation is successful, depression and anxiety should be reduced.
 

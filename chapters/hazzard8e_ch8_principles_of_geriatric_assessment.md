@@ -98,6 +98,15 @@ Malnutrition is a global term that encompasses many different nutritional proble
 
 ![Table 8-1](hazzard8e_ch8_table-8-1_p119.webp)
 
+**Table 8-1 - Simple tests of hearing loss**
+
+| QUESTION/TEST | TIME TO ADMINISTER | LIKELIHOOD RATIO<br>POSITIVE<br>For 25 or > 30 dB loss | LIKELIHOOD RATIO<br>POSITIVE<br>For > 40 dB loss | LIKELIHOOD RATIO<br>NEGATIVE<br>For 25 or > 30 dB loss | LIKELIHOOD RATIO<br>NEGATIVE<br>For > 40 dB loss |
+|---|---|---|---|---|---|
+| Audioscope | 1–2 min | 3.1–5.8 | 3.4 | 0.20–0.40 | 0.05 |
+| Single question: “Do you think you have a hearing loss?” | < 1 min | 2.5 | 3.0 | 0.40 | 0.26 |
+| Whisper test | 1 min | 5.1 | N/A | 0.03 | N/A |
+| Hearing Handicap Inventory for the Elderly | 2 min | 3.5 | 3.1 | 0.52 | 0.43 |
+
 <p data-content-block="how-to-read"><strong>How to read the simple tests of hearing loss</strong></p>
 
 - **What it is for:** office screens for hearing loss in older adults, compared by how long they take and by likelihood ratios for mild (25–30 dB or more) and moderate (over 40 dB) loss.
@@ -125,6 +134,20 @@ The Women’s Preventative Screening Initiative (WPSI) recommends annual screeni
 
 ![Table 8-2](hazzard8e_ch8_table-8-2_p120.webp)
 
+**Table 8-2 - The three incontinence questions (3IQ)**
+
+| | |
+|---|---|
+| 1. During the last 3 mo, have you leaked urine (even a small amount?)<br>Yes<br>No → Questionnaire completed | |
+| 2. During the last 3 mo, did you leak urine: *(Check all that apply.)*<br>a. When you were performing some physical activity, such as coughing, sneezing, lifting, or exercise?<br>b. When you had the urge or the feeling that you needed to empty your bladder, but you could not get to the toilet fast enough?<br>c. Without physical activity and without a sense of urgency? | |
+| 3. During the last 3 mo, did you leak urine *most often:* *(Check only one.)*<br>a. When you were performing some physical activity, such as coughing, sneezing, lifting, or exercise?<br>b. When you had the urge or the feeling that you needed to empty your bladder, but you could not get to the toilet fast enough?<br>c. Without physical activity and without a sense of urgency?<br>d. About equally as often with physical activity as with a sense of urgency? | |
+| Definitions of type of urinary incontinence are based on response to question 3: | |
+| *Response to Question 3* | *Type of Incontinence* |
+| a. Most often with physical activity | Stress only or stress predominant |
+| b. Most often with the urge to empty the bladder predominant | Urge only or urge predominant |
+| c. Without physical activity or sense of urgency cause | Other cause only or other predominant |
+| d. About equally with physical activity and sense of urgency | Mixed |
+
 ### Balance and Gait Impairments and Falling
 
 Over one-third of community-dwelling persons older than 65 fall every year. Falls are independently associated with functional and mobility decline.
@@ -140,6 +163,16 @@ pressures; assessment of feet and footwear; and a home safety evaluation. Their 
 Observing patients walking and performing balance maneuvers best assesses balance and gait disorders. Once the clinician is trained to assess gait, this evaluation can be performed while the patient is entering or leaving the examining room. Several simple tests of balance and mobility (Table 8-3) can also be performed quickly in the office setting, including the ability to maintain a side-by-side, semi-tandem, and full-tandem stance for 10 seconds; resistance to a nudge; and stability during a 360-degree turn. <span id="ch8-chair-stand" data-practice-ids="mcq-04264ad2870fe33fb2ff62e0" data-reader-metadata="exam"></span>Quadriceps strength can be briefly assessed by observing an older person arising from a hard armless chair without the use of his or her hands. The timed “up and go” test is a timed measure of the patient’s ability to rise from an arm chair, walk 3 m (10 ft), turn, walk back, and sit down again; those who take longer than 12 seconds to complete the test should receive further evaluation. *[sic — the book's own p331 gives "≥ 12 seconds" (CDC STEADI: 12 seconds or more); Table 8-3 reports accuracy at > 15 s.]* Gait speed is also a helpful marker for recurrent falls. Patients who take more than 13 seconds to walk 10 m are more likely to have recurrent falls. The Short Physical Performance Battery incorporates
 
 ![Table 8-3](hazzard8e_ch8_table-8-3_p121.webp)
+
+**Table 8-3 - Simple tests of lower extremities: strength, balance, gait, and fall risk**
+
+| QUESTION/TEST | TIME TO ADMINISTER | COMMENTS |
+|---|---|---|
+| Timed up and go | <1 min | Sensitivity 88%, specificity 94% compared to geriatrician’s evaluation using cutpoint > 15 s |
+| Gait speed over 10 m | < 30 s | > 13 s predicts recurrent falls (likelihood ratio: 2.0; 95% CI, 1.5–2.7) |
+| Office-based maneuvers<br>Observed gait<br>Resistance to nudge<br>Tandem/semitandem stand<br>Rising from chair<br>360° turn | 2–3 min | Some are part of performance-oriented assessment of mobility |
+| Functional reach | 2 min | Adjusted odds ratios for > 2 falls within 6 mo<br>8.1 if unable to reach<br>4.0 if reach ≤ 6″<br>2.0 if reach ≥ 6″ but < 10″ |
+| Short physical performance battery | 5–7 min | Combines quadriceps strength, standing balance, and gait speed to generate a score from 0 (worst) to 12 (best) |
 
 <p data-content-block="how-to-read"><strong>How to read the simple tests of lower-extremity strength, balance, gait and fall risk</strong></p>
 
@@ -165,6 +198,18 @@ Because the prevalence of Alzheimer disease, other dementias, and cognitive impa
 <a id="p122"></a>**[p. 122]**
 
 ![Table 8-4](hazzard8e_ch8_table-8-4_p122.webp)
+
+**Table 8-4 - Commonly used cognitive screens**
+
+| INSTRUMENT | TIME TO ADMINISTER (MINUTES) | SENSITIVITY | SPECIFICITY | STRENGTHS | LIMITATIONS |
+|---|---|---|---|---|---|
+| Mini-Cog™ | 2–4 | 76% | 89% | • Developed for and validated in primary care and multiple languages/cultures<br>• Little education/language bias<br>• Short administration time | • Use of different word lists may affect failure rates<br>• Requires in-person administration because of clock drawing |
+| Montreal Cognitive Assessment (MoCA) | 10–15 | 94% | 94% | • Designed to test for mild cognitive impairment<br>• Multiple languages accessible at www.mocatest.org<br>• Tests many separate domains | • Lacks studies in general practice settings<br>• Education bias when ≤ 12 y of education<br>• Longer than many screens<br>• Requires in-person administration, though blind and telephone versions are available<br>• Requires paid certification at https://www.mocatest.org/training-certification/ |
+| Brief Alzheimer Screen (BAS) | < 5 | 92% | 97% | • Short administration time<br>• Does not require visual tasks | • Difficult for clinicians to remember items<br>• Insensitive to mild cognitive impairment |
+| Memory Impairment Screen (MIS) | 4 | 87% | 97% | • Verbal memory test (no writing/drawing)<br>• Little education bias | • Does not test executive function or visuospatial skills |
+| Mini-Mental State Exam (MMSE) | 7–10 | 88% | 94% | • Most widely used and studied worldwide<br>• Often used as reference for comparative evaluations of other assessments<br>• Required for some drug insurance reimbursements | • Education/age/language/culture bias<br>• Ceiling effect (highly educated impaired subjects pass)<br>• Requires in-person administration<br>• Proprietary—unless administered from memory, test needs to be purchased at www.parinc.com |
+| General Practitioner Assessment of Cognition (GPCOC)<br>• Patient<br>• Informant | • 2–5<br>• 1–3 | 96% | 62% | • Developed for and validated in primary care<br>• Informant component useful<br>• Little education bias<br>• Multiple languages accessible at www.gpcog.com.au | • Patient component scoring has an indeterminate range that requires an informant score to determine pass or fail<br>• Informant component alone has low specificity<br>• Requires in-person administration to draw clock |
+| Rowland Universal Dementia Assessment Scale (RUDAS) | 10 | 89% | 98% | • Developed for culturally and linguistically diverse population<br>• User friendly and can be translated in various languages | • Requires in-person administration for visuospatial orientation<br>• Cube drawing task requires an education adjustment in individuals with limited or no education |
 
 *[sic — the table prints "GPCOC", whereas the chapter text on p. 121 and the URL inside Table 8-4 give "GPCOG".]*
 
@@ -238,6 +283,20 @@ Many older adults live on fixed incomes, and the rising costs of medical expense
 
 ![Table 8-5](hazzard8e_ch8_table-8-5_p125.webp)
 
+**Table 8-5 - Physical frailty phenotype**
+
+| CHARACTERISTIC | MEASUREMENT | MEETS CRITERIA IF: |
+|---|---|---|
+| **Shrinking**<br>• Unintentional weight loss<br>• Sarcopenia (loss of muscle mass) | Weight changes | > 10 lb or 5% body weight unintentional weight loss in the past year<br>Or<br>BMI < 19 kg/m<sup>2</sup> |
+| **Weakness** | Grip strength<br><sup>a</sup>Requires hand dynamometer | Lowest 20% (by gender, BMI)<br>**Males**<br>BMI ≤ 24 ≤ 29<br>BMI 24–26 ≤ 30<br>BMI 26–28 ≤30<br>BMI > 28 ≤32<br>**Females**<br>BMI ≤ 23 ≤ 17<br>BMI 23–26 ≤ 17<br>BMI 26–29 ≤ 18<br>BMI > 29 ≤ 21 |
+| **Poor Endurance**<br>• Exhaustion | "Exhaustion" | Subjective patient report to following:<br>**I felt that everything I did was an effort**<br>(Answers: Yes, No, Refused, Don't Know)<br>**If Yes, how often in the last week did you feel this way?**<br>3 - Most of the time<br>2 - Moderate amount of time (3–4 d)<br>1 - Some of the time (1–2 d)<br>0 - Rarely/none of the time (< 1 d)<br>**I could not get going**<br>(Answers: Yes, No, Refused, Don't Know)<br>**If Yes, how often in the last week did you feel this way?**<br>3 - Most of the time<br>2 - Moderate amount of time (3–4 d)<br>1- Some of the time (1–2 d)<br>0 - Rarely/none of the time (< 1 d)<br>**Answers of 2 or 3 to either question meet criteria for exhaustion** |
+| **Slowness** | Gait speed per 15 ft distance | Slowest 20% by gender, height<br>**Males**<br>≤ 0.7 s for height ≤ 173 cm<br>≤ 6 s for height > 173 cm<br>**Females**<br>≤ 7 s for height ≤ 159 cm<br>≤ 6 s for height > 159 cm |
+| **Low Activity** | Based on short version of the Minnesota Leisure Time Activity Questionnaire to determine Kcals per week expended | Lowest 20%<br>• **Males:** < 383 Kcals/wk expended<br>• **Females:** < 270 Kcals/wk expended |
+
+*Frailty:* ≥ 3/5 of the following characteristics present.
+*Intermediate or Prefrail:* 1–2/5 of the following characteristics present.
+*Robust:* 0/5 characteristics present.
+
 *[sic — under Slowness ("Slowest 20% by gender, height" per 15 ft [4.6 m]), the book prints reversed inequality signs (≤ instead of ≥) and "≤ 0.7 s" for males ≤ 173 cm instead of ≥ 7 s; the superscript "a" on "Requires hand dynamometer" also has no matching footnote.]*
 
 <p data-content-block="how-to-read"><strong>How to read the physical frailty phenotype</strong></p>
@@ -261,6 +320,20 @@ Environmental assessment encompasses two dimensions, the safety of the home envi
 <a id="p126"></a>**[p. 126]**
 
 ![Table 8-6](hazzard8e_ch8_table-8-6_p126.webp)
+
+**Table 8-6 - Vulnerable Elders Survey (VES 13)**
+
+| QUESTION | RESPONSES | SCORING |
+|---|---|---|
+| Age | 75–84 | 1 point |
+| | ≥ 85 | 3 points |
+| Health Self-Evaluation | Excellent<br>Very Good<br>Good<br>Fair<br>Poor | 1 point for “fair” or “poor” |
+| On average, how difficult are the following physical activities? | | |
+| a) Stooping, crouching, kneeling<br>b) Lifting or carrying objects as heavy as 10 lb<br>c) Reaching or extending arms above shoulder level<br>d) Writing, or handling and grasping small objects<br>e) Walking a quarter of a mile<br>f) Heavy housework such as scrubbing floors or washing windows | No difficulty<br>A little difficulty<br>Some difficulty<br>A lot of difficulty<br>Unable to do | 1 point for each answer of “a lot of difficulty” or “unable to do”<br>**Max:** 2 points |
+| Because of your health, do you have any difficulty: | | |
+| a) Shopping for personal items?<br>b) Managing money?<br>c) Walking across the room? (cane or walker use is OK)<br>d) Doing light housework?<br>e) Bathing or showering? | Yes<br>No | 4 points for one or more “Yes” responses |
+
+Score ≥ 3 considered vulnerable.
 
 <p data-content-block="how-to-read"><strong>How to read the Vulnerable Elders Survey (VES-13)</strong></p>
 
@@ -310,6 +383,30 @@ During the COVID-19 pandemic, most health care systems transitioned to telehealt
 
 ![Table 8-7](hazzard8e_ch8_table-8-7_p128.webp)
 
+**Table 8-7 - Strategy for efficient office-based assessment**
+
+| ASPECT BEING ASSESSED | METHOD AND DEPTH OF ASSESSMENT<sup>a</sup> | | | | |
+|---|---|---|---|---|---|
+| | **PREVISIT QUESTIONNAIRE** | **OFFICE STAFF ADMINISTERED** | **CLINICIAN ROUTINE** | **CLINICIAN AS NEEDED** | **REFERRAL<sup>b</sup> AS NEEDED** |
+| Past medical history | D | | R | | |
+| **Geriatric syndromes/health conditions** | | | | | |
+| Visual impairment | B | B | R | | Ophthalmologist or optometrist |
+| Hearing impairment | B | B (if needed) | R | | Audiologist |
+| Urinary incontinence | B | B | R | D | Urologist, gynecologist, or geriatrician |
+| Malnutrition | D | | R | | Dietitian or social worker |
+| Sexual dysfunction | B | | R | | Urologist or geriatrician |
+| Polypharmacy | B | | R | | Pharmacist or geriatrician |
+| Dental problems | B | | R | | Dentist |
+| Gait, balance, falls | B | B | B | D | Physical therapist |
+| Affective problems | D | | R | D | Psychiatrist |
+| Cognitive problems | | B | R | D | Geriatrician, psychiatrist, or neurologist |
+| Functional disability | D | | R | D | Physical or occupational therapist, social worker |
+| Environmental problems | D | | R | | Home health |
+| Preventive services | D | | R | | |
+
+<sup>a</sup>B, brief screen (eg, less than 2 min); D, detailed evaluation (usually 5 min or more); R, review of collected information.
+<sup>b</sup>Examples of referrals to specific health professional or comprehensive geriatric assessment might be used.
+
 video visits, and digital messaging. Yet, approximately 38% of older adults are simply not ready for telehealth.
 
 Many older adults have difficulties with technology including not having adequate access to telephones or internet, poor hearing and vision, as well as having dementia or cognitive impairment. Thus, it is important to screen for the capabilities to utilize telehealth. A social work referral may provide additional state or locally funded resources such as a free phone or cellphone plan.
@@ -329,6 +426,17 @@ Within this broad conceptualization, CGA has been implemented using many differe
 <a id="p129"></a>**[p. 129]**
 
 ![Table 8-8](hazzard8e_ch8_table-8-8_p129.webp)
+
+**Table 8-8 - Spectrum of comprehensive geriatric assessment–like interventions**
+
+| | MOST INTENSIVE | ↔ | LEAST INTENSIVE |
+|---|---|---|---|
+| Setting | CGA, GEM, and rehabilitation units | CGA consultation and comanagement inpatient or outpatient | Community-based and in-home outreach programs |
+| Targeting | Most restrictive | | Least restrictive |
+| Process | Large team, extensive evaluations | | Screening and referral |
+| Cost | Very expensive | | Relatively inexpensive |
+
+CGA, comprehensive geriatric assessment; GEM, geriatric evaluation and management.
 
 and community-based assessment. Furthermore, most of the early programs focused on restorative or rehabilitative goals (tertiary prevention), whereas many newer programs are aimed at primary and secondary prevention.
 

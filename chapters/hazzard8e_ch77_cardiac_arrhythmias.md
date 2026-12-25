@@ -48,6 +48,15 @@ Vasovagal syncope (VVS) is the most common form of syncope in younger population
 
 ![Table 77-1](hazzard8e_ch77_table77-1_p1194.webp)
 
+**Table 77-1 - Types of orthostatic hypotension (OH)**
+
+| | |
+|---|---|
+| Initial (immediate) OH | A transient BP decreases within 15 s after standing |
+| Classic OH | A sustained reduction of systolic BP of ≥ 20 mm Hg or diastolic BP of ≥ 10 mm Hg within 3 min of assuming upright posture |
+| Delayed OH | A sustained reduction of systolic BP of ≥ 20 mm Hg or diastolic BP of ≥ 10 mm Hg in > 3 min of assuming upright posture |
+| Neurogenic OH | A subtype of OH that is due to dysfunction of the autonomic nervous system and not solely due to environmental triggers (eg, dehydration or drugs) |
+
 <p data-content-block="how-to-read"><strong>How to read the types of orthostatic hypotension</strong></p>
 
 - **What it is for:** classifies orthostatic hypotension (OH) in an older adult with dizziness, falls or syncope by when the pressure falls after standing and by whether the autonomic nervous system is at fault.
@@ -57,6 +66,14 @@ Vasovagal syncope (VVS) is the most common form of syncope in younger population
 - **Memory hook:** OH in three clocks: **I**nitial in **15** seconds, **C**lassic by **3** minutes, **D**elayed after **3**; the "**20/10** rule" sets the size of the fall.
 
 ![Table 77-2](hazzard8e_ch77_table77-2_p1194.webp)
+
+**Table 77-2 - Three types of vasovagal response**
+
+| | |
+|---|---|
+| Cardioinhibitory response | Pauses of ≥ 3 s or heart rate < 40 bpm for more than 10 s |
+| Vasodepressor response | Systolic BP falls by 50 mm Hg or more without symptoms or 30 to 50 mm Hg with symptoms of syncope or presyncope, and the heart rate does not decrease by more than 10% |
+| Mixed response | Heart rate decreases but the ventricular rate does not fall below 40 bpm for more than 10 s, and there are no pauses > 3 s; BP usually decreases before the heart rate drop |
 
 <a id="p1195"></a>**[p. 1195]**
 
@@ -103,6 +120,12 @@ The benefit of <mark>PPM</mark> is to relieve symptoms and to improve quality of
 Before PPM is considered, transient reversible causes should be corrected. The synopsis on indications and selection of PPM for SND from 2018 ACC/AHA/HRS bradyarrhythmia guideline can be found in Table 77-3. Based on randomized studies comparing atrial-based pacing (single-chamber AAI or dual-chamber DDD) versus single-chamber ventricular-based pacing (VVI), the incidence of AF is higher in ventricular-based pacing. The ventricular-based pacing causes pacemaker syndrome due to uncoordinated atrial and ventricular depolarization leading to valvular regurgitation and heart failure symptoms.
 
 ![Table 77-3](hazzard8e_ch77_table77-3_p1197.webp)
+
+**Table 77-3 - Indications and selection of pacemaker (PPM) therapy in sinus node dysfunction (SND)**
+
+| |
+|---|
+| • PPM for symptomatic SND not attributable to reversible or physiologic causes<br>• PPM for symptomatic SND as a consequence of medication required for treating other coexisting conditions<br>• Single-chamber atrial-based PPM when there is no evidence of AV conduction abnormality<br>• Dual-chamber PPM when there is evidence of AV conduction abnormalities |
 
 However, for patients with symptomatic SND that is infrequent or in those who are frail/bedridden with limited functional capacity or unfavorable prognosis (survival <1 year), single-chamber ventricular pacing could be considered to reduce complications related to the pacemaker implantation. When single ventricular pacing is deemed appropriate, a leadless pacemaker could be considered in selected patients. A standard dual-chamber PPM is shown in **Figure 77-2A, B** ; a contemporary single-chamber leadless PPM is shown in **Figure 77-3A, B** .
 
@@ -165,6 +188,12 @@ Other physiologic pacing methodology is evolving such as HIS bundle pacing (HBP)
 
 ![Table 77-4](hazzard8e_ch77_table77-4_p1199.webp)
 
+**Table 77-4 - Indications and selection of pacemaker (PPM) therapy in atrioventricular block (AVB)**
+
+| |
+|---|
+| • PPM for symptomatic acquired second-degree Mobitz type II AVB, high-grade AVB, or third-degree AVB not attributable to reversible or physiologic causes<br>• PPM for symptomatic acquired second-degree Mobitz type II AVB, high-grade AVB, or third-degree AVB as consequence of medication required for patient’s other medical conditions<br>• Single-chamber ventricular PPM for patients with expected infrequent ventricular pacing |
+
 > *[sic — Table 77-4 restricts pacing to "symptomatic" Mobitz II, high-grade or third-degree AVB; the 2018 ACC/AHA/HRS guideline it summarizes recommends permanent pacing for these blocks regardless of symptoms (Harrison 22e, p. 1930).]*
 
 <details><summary>View printed Table 77-5</summary>
@@ -174,6 +203,12 @@ Other physiologic pacing methodology is evolving such as HIS bundle pacing (HBP)
 </details>
 
 **Table 77-5 — Indications for Cardiac Resynchronization Therapy (CRT), as printed in the table** *(p. 1199)*
+
+| |
+|---|
+| Patients with highest likelihood to respond to CRT are those with:<br>• LVEF ≤ 35%, sinus rhythm, LBBB, QRS ≥ 150 msec, NYHA II, III, and ambulatory IV |
+| Patients with moderate likelihood to respond to CRT are those with:<br>• LVEF ≤ 35%, sinus rhythm, LBBB, QRS 120–149 msec, NYHA II-ambulatory IV<br>• LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS ≥ 150 msec, NYHA III-ambulatory IV<br>• LVEF ≤ 35%, AF with indications for CRT or requirement for ventricular pacing<br>• LVEF ≤ 35%, AF after AV nodal ablation with required 100% ventricular pacing<br>• LVEF ≤ 35% on PPM at the time of device change if RV pacing rate > 40%<br>• LVEF < 30%, ischemic, sinus rhythm, LBBB, QRS ≥ 150 msec, NYHA I<br>• LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS 120–149 msec, NYHA III-ambulatory IV<br>• LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS ≥ 150 msec, NYHA II |
+| Patients who would not derive benefit from CRT are those with:<br>• NYHA I-II, non-LBBB, QRS < 150 msec<br>• Comorbidities and frailty that limit survival with good functional capacity to < 1 y |
 
 Patients with highest likelihood to respond to CRT are those with:
 
@@ -251,6 +286,14 @@ It has been shown in multiple randomized controlled trials that catheter ablatio
 
 ![Table 77-6](hazzard8e_ch77_table77-6_p1201.webp)
 
+**Table 77-6 - Summary of antiarrhythmic drug (AAD) therapy for rhythm control in atrial fibrillation (AF)**
+
+| |
+|---|
+| 1. Patients without heart disease<br>a. Class Ic AAD (flecainide, propafenone) and class III AAD (sotalol, amiodarone, dronedarone, dofetilide) |
+| 2. Patients with CAD<br>a. Class Ic AAD are contraindicated (flecainide, propafenone)<br>b. Class III AAD can be used (sotalol, amiodarone, dronedarone, dofetilide) |
+| 3. Patients with reduced EF or HF<br>a. Amiodarone and dofetilide can be used<br>b. Dronedarone and class Ic AAD are contraindicated |
+
 <a id="p1202"></a>**[p. 1202]**
 
 of catheter ablation to reduce risk of stroke, especially in patients with high CHA2DS2-VASc score.
@@ -270,6 +313,42 @@ The available anticoagulation drugs include vitamin K antagonist (warfarin) and 
 > Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding rivaroxaban for long-term treatment of AF in favour of safer alternatives, particularly apixaban, and using dabigatran with caution; gastroprotection is individualized to the patient's overall bleeding risk — AGS Beers Criteria, 2023; ESC AF guideline, 2024.
 
 ![Table 77-7](hazzard8e_ch77_table77-7_p1202.webp)
+
+**Table 77-7 - Scoring systems for stratification of stroke and bleeding risk in atrial fibrillation (AF)**
+
+| | |
+|---|---|
+| **A: CHA<sub>2</sub>DS<sub>2</sub>-Vasc Score and Stroke Risk** | |
+| **CHA<sub>2</sub>DS<sub>2</sub>-VASc SCORE** | **POINTS** |
+| Congestive heart failure | 1 |
+| Hypertension | 1 |
+| Age ≥ 65 | 1 |
+| Age ≥ 75 | 2 |
+| Diabetes mellitus | 1 |
+| Stroke/TIA/thromboembolism | 2 |
+| Sex category—female | 1 |
+| Vascular disease (primary MI, PAD, or aortic plaque) | 1 |
+| Maximum score | 9 |
+| **CHA<sub>2</sub>DS<sub>2</sub>-VASc SCORE** | **ADJUSTED STROKE RISK (% PER YEAR)** |
+| 0 | 0 |
+| 1 | 1.3 |
+| 2 | 2.2 |
+| 3 | 3.2 |
+| 4 | 4.0 |
+| 5 | 6.7 |
+| 6 | 9.8 |
+| 7 | 9.6 |
+| 8 | 6.7 |
+| 9 | 15.2 |
+| **B: Has-Bled Score and Bleeding Risk** | |
+| **HAS-BLED SCORE** | **SCORE** |
+| Hypertension | 1 |
+| Abnormal liver or renal function | 1 point each |
+| Stroke | 1 |
+| Bleeding history | 1 |
+| Labile INR | 1 |
+| Elderly (> 65 y) | 1 |
+| Drugs (antiplatelet or NSAIDs) or alcohol use | 1 point each |
 
 > *Note (Table 77-7A): under Vascular disease, the table prints "primary MI" [sic - prior MI]; age tiers print "Age ≥ 65" (1 point) and "Age ≥ 75" (2 points) with maximum score 9 (mutually exclusive bands).*
 
@@ -303,6 +382,13 @@ The synopsis of recommendations for stroke prevention in AF is described in **Ta
 
 ![Table 77-8](hazzard8e_ch77_table77-8_p1203.webp)
 
+**Table 77-8 - Stroke prevention in patients with atrial fibrillation (AF)**
+
+| |
+|---|
+| • Shared decision-making (risk of stroke vs bleeding, values, and preferences)<br>• CHA<sub>2</sub>DS<sub>2</sub>-VASc score stroke risk stratification for nonvalvular AF<br>• Warfarin for *valvular AF regardless of CHA<sub>2</sub>D<sub>2</sub>-VASc score (target INR 2–3)<br>• CHA<sub>2</sub>DS<sub>2</sub>-VASc ≥ 2 in men or ≥ 3 in women → anticoagulation<br>• DOACs over warfarin for *nonvalvular AF (monitor renal function)<br>• Switch to DOAC if unable to maintain therapeutic INR with warfarin<br>• Warfarin or apixaban (only for nonvalvular AF) when CrCl < 15 mL/min<br>• Reduce DOAC dose in moderate-to-severe CKD (serum creatinine ≥ 1.5 mg/dL [apixaban], CrCl 15 to 30 mL/min [dabigatran], CrCl ≤ 50 mL/min [rivaroxaban], or CrCl 15 to 50 mL/min [edoxaban])<br>• Percutaneous LAA occlusion for contraindications to long-term anticoagulation<br>• Surgical occlusion of the LAA for nonvalvular AF patients undergoing cardiac surgery<br>• No dabigatran, rivaroxaban, or edoxaban in end-stage CKD or dialysis<br>• DOACs should not be used in patients with mechanical valve |
+| **\*Definitions**<br>**Valvular AF**<br>• Valvular AF refers to AF in the setting of moderate to severe mitral stenosis (MS) or presence of mechanical valve.<br>**Nonvalvular AF**<br>• Nonvalvular AF is an AF in the setting of absence of moderate to severe MS or absence of mechanical valve. |
+
 > *Note (Table 77-8): bullet 3 prints "CHA2D2-VASc" [sic - CHA2DS2-VASc].*
 
 > *[sic — Table 77-8 gives a target INR of 2–3 for all valvular AF, mechanical valves included; the book's own Table 75-15, p. 1161, gives 2.5–3.5 for a mechanical mitral valve and for a mechanical aortic valve with atrial fibrillation.]*
@@ -331,6 +417,15 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 ![Table 77-9](hazzard8e_ch77_table77-9_p1205.webp)
 
+**Table 77-9 - Summary on direct oral anticoagulants (DOACs)**
+
+| DOAC | MECHANISM OF ACTION | RTC | RESULTS (STROKE AND BLEEDING RISK) | COMMENTS | DOSAGE RECOMMENDATION | REVERSAL AGENTS |
+|---|---|---|---|---|---|---|
+| Dabigatran<br>(Pradaxa) | Factor IIa inhibitor | RE-LY trial | **Primary outcomes (stroke or systemic embolism)**<br>• 110 mg twice daily vs warfarin (1.53% vs 1.69% per year, RR 0.91; 95% CI, 0.74 to 1.11; *p* < 0.001 for noninferiority)<br>• 150 mg twice daily vs warfarin (1.115% vs 1.69% per year, RR 0.66; 95% CI, 0.53 to 0.82; *p* < 0.001 for superiority).<br>**Hemorrhagic stroke**<br>• 110 mg twice daily vs warfarin (0.12% vs 0.38% per year, *p* < 0.001)<br>• 150 mg twice daily vs warfarin (0.10% vs 0.38% per year, *p* < 0.001)<br>**Major bleeding**<br>• 110 mg twice daily vs warfarin (2.71% vs 3.36% per year, *p* = 0.003)<br>• 150 mg twice daily vs warfarin (3.11% vs 3.36% per year, *p* = 0.31).<br>**Mortality rate**<br>• 110 mg twice daily vs warfarin (3.75% vs 4.13% per year, *p* = 0.13)<br>• 150 mg twice daily vs warfarin (3.64% vs 4.13% per year, *p* = 0.051). | Dabigatran 150 mg twice daily reduced the rate of stroke or systemic embolism by 34% with a similar rate of major bleeds compared to warfarin<br>Dabigatran 110 mg twice daily showed a similar rate of stroke or systemic embolism but reduced the rate of major bleeding by 20% compared to warfarin | 150 mg twice daily<br>110 mg twice daily<br>• With concomitant verapamil<br>• Age ≥ 80<br>• Increased risk of GI bleeding | The monoclonal antibody **Idarucizumab**<br>**Hemodialysis**<br>**PCC or aPCC** (for severe or life-threatening bleeding if a specific reversal agent is not available)<br>**Ciraparantag** (under investigation) |
+| Rivaroxaban<br>(Xarelto) | Factor Xa inhibitor | ROCKET AF trial | **Primary outcomes (stroke or systemic embolism)**<br>• 20 mg daily vs warfarin (1.7% vs 2.22% per year, HR 0.79; 95% CI, 0.66 to 0.96; *p* < 0.001 for noninferiority)<br>• Intention-to-treat: 20 mg daily vs warfarin (2.1% vs 2.4% per year, HR 0.88; 95% CI, 0.74 to 1.03; *p* < 0.001 for noninferiority; *p* = 0.12 for superiority)<br>**Major and nonmajor clinical bleeding**<br>• 20 mg daily vs warfarin (14.9% vs 14.5% per year, HR 1.03; 95% CI, 0.96 to 1.11; *p* = 0.44)<br>**Intracranial bleeding**<br>• 20 mg daily vs warfarin (0.5% vs 0.7% per year, *p* = 0.02)<br>**Fatal bleeding**<br>• 20 mg daily vs warfarin (0.2% vs 0.5% per year, *p* = 0.003) | Rivaroxaban is effective for prevention of stroke or systemic embolism with a similar rate of major bleeds to warfarin | 20 mg daily<br>15 mg once daily (CrCl 30–49 mL/min) | **Andexanet alfa (Andexxa)**<br>**PCC or aPCC** (for severe or life-threatening bleeding if a specific reversal agent is not available)<br>**Ciraparantag** (under investigation) |
+| Apixaban<br>(Eliquis) | Factor Xa inhibitor | ARISTOTLE | **Primary outcomes (stroke or systemic embolism)**<br>• 5 mg twice daily vs warfarin (1.27% vs 1.6% per year, HR 0.79; 95% CI, 0.66 to 0.95; *p* < 0.001 for noninferiority; *p* = 0.01 for superiority)<br>**Major bleeding**<br>• 5 mg twice daily vs warfarin (2.13% vs 2.09% *[sic: 3.09%]* per year, HR, 0.69; 95% CI, 0.60 to 0.80; *p* < 0.001)<br>**All-cause mortality**<br>• 5 mg twice daily vs warfarin (3.52% vs 3.94% per year, HR 0.89; 95% CI, 0.80 to 0.99; *p* = 0.047).<br>**Hemorrhagic stroke**<br>• 5 mg twice daily vs warfarin (0.24% vs 0.47%, HR 0.51; 95% CI, 0.35 to 0.75; *p* < 0.001)<br>**Ischemic or uncertain stroke type**<br>• 5 mg twice daily vs warfarin (0.97% vs 1.05% per year, HR 0.92; 95% CI, 0.74 to 1.13; *p* = 0.42). | Apixaban reduced the rate of stroke or systemic embolism by 21% and the rate of major bleeding by 31% compared to warfarin | 5 mg twice daily<br>2.5 mg twice daily (for at least two criteria)<br>• Age ≥ 80<br>• Body weight < 60 kg<br>• Serum creatinine ≥ 1.5 mg/dL | **Andexanet alfa (Andexxa)**<br>**PCC or aPCC** (for severe or life-threatening bleeding if a specific reversal agent is not available)<br>**Ciraparantag** (under investigation) |
+| Endoxaban *[sic: edoxaban]*<br>(Savaysa) | Factor Xa inhibitor | ENGAGE AF-TIMI 48 | **Primary outcomes**<br>• 60 mg once daily vs warfarin (1.18% vs 1.50% per year, HR 0.79; 97.5%; CI, 0.63 to 0.99; *p* < 0.001 for noninferiority)<br>• Intention to treat: 60 mg once daily vs warfarin (HR 0.87; 97.5% CI, 0.73 to 1.04; *p* = 0.08)<br>• 30 mg once daily vs warfarin (1.61% vs 1.50% per year, HR 1.07; 97.5% CI, 0.87 to 1.31; *p* = 0.005 for noninferiority).<br>• Intention to treat: 30 mg once daily vs warfarin (HR 1.13; 97.5% CI, 0.96 to 1.34; *p* = 0.10)<br>**Major bleeding**<br>• 60 mg once daily vs warfarin (2.75% vs 3.43% per year, HR 0.80; 95% CI, 0.71 to 0.91; *p* < 0.001)<br>• 30 mg once daily vs warfarin (1.61% vs 3.43%, HR 0.47; 95% CI, 0.41 to 0.55; *p* < 0.001)<br>**Cardiovascular mortality**<br>• 60 mg once daily vs warfarin (2.74% vs 3.17% per year, HR 0.86; 95% CI, 0.77 to 0.97; *p* = 0.01)<br>• 30 mg once daily vs warfarin (2.71% vs 3.17% per year, HR 0.85; 95% CI, 0.76 to 0.96; *p* = 0.008)<br>**Secondary end point (a composite of stroke, systemic embolism, or death from cardiovascular causes)**<br>• 60 mg once daily vs warfarin (3.85% vs 4.43% per year, HR 0.87; 95% CI, 0.78 to 0.96; *p* = 0.005)<br>• 30 mg once daily vs warfarin (4.23% vs 4.43% per year, HR 0.95; 95% CI, 0.86 to 1.05; *p* = 0.32) | Endoxaban is effective in preventing stroke or systemic embolism (nonsignificant reduction by 13%) and reduced major bleeding by 20% compared to Warfarin | 60 mg once daily<br>30 mg once daily (for at least one criterion)<br>• Estimated creatinine clearance 30–50 mL/min<br>• Body weight ≤ 60 kg<br>• Concomitant use: cyclosporine, dronedarone, erythromycin, or ketoconazole | **Andexanet alfa (Andexxa)**<br>**PCC or aPCC** (for severe or life-threatening bleeding if a specific reversal agent is not available)<br>**Ciraparantag** (under investigation) |
+
 > *Note: table prints "Endoxaban" [sic - Edoxaban] and, under Apixaban major bleeding, "2.13% vs 2.09% per year" [sic - 3.09% per year in ARISTOTLE, consistent with HR 0.69 / 31% reduction].*
 
 <a id="p1206"></a>**[p. 1206]**
@@ -343,6 +438,12 @@ Typical atrial flutter (AFL) is a reentrant tachycardia utilizing the inferior v
 Supraventricular tachyarrhythmia (SVT) is less common in older patients since most SVTs have been ablated when patients were young. AV nodal reentrant tachycardia (AVNRT) localized to the region of AV node is the most common type of SVT identified among older patients, followed by atrial tachycardia and atrioventricular reciprocating tachycardia (AVRT). The principles of drug and nondrug management of SVT are similar between younger and older patients as recommended in the ACC/AHA/HRS Guidelines 2015 (a synopsis is provided in **Table 77-10** ). β-Blockers and CCBs are considered the first line of therapy for treating SVTs. Class I and III antiarrhythmic agents are effective for treating SVTs. Catheter ablation therapy is highly effective for the treatment of SVTs, even in older patients. Success rates for catheter ablation of SVT, regardless of age, range from 85% to better than 95%, depending primarily on the nature of the arrhythmia and the experience of the operator. The incidence of major complications associated with SVT ablation is less than 2% to 3%.
 
 ![Table 77-10](hazzard8e_ch77_table77-10_p1206.webp)
+
+**Table 77-10 - Treatment recommendations for supraventricular arrhythmia (SVT)**
+
+| |
+|---|
+| • Vagal maneuver for acute SVT (education for future episodes recommended)<br>• Adenosine for acute SVT<br>• Synchronized cardioversion for acute SVT with hemodynamic instability<br>• Synchronized cardioversion for acute SVT refractory to adenosine<br>• Oral β-blocker or diltiazem/verapamil for ongoing SVT<br>• EPS with option of ablation for diagnosis and treatment of SVT<br>• Ibutilide or procainamide IV for pre-excited SVT<br>• IV β-blocker or diltiazem channel blocker for acute SVT<br>• IV Amiodarone for stable acute AVNRT<br>• Flecainide or propafenone for ongoing management of SVT with no structural heart disease or ischemia (if ablation not preferred)<br>• Pill in pocket β-blocker, diltiazem, or verapamil for well-tolerated AVNRT<br>• Sotalol for ongoing management of SVT (if ablation not preferred)<br>• Dofetilide for ongoing management of SVT (when other medications are not tolerated, contraindicated or not effective, and if ablation not preferred)<br>• Amiodarone for ongoing management of SVT (when other medications including dofetilide are not tolerated, contraindicated or not effective, and if ablation not preferred)<br>• Digoxin for ongoing management of SVT<br>• β-Blocker, diltiazem, verapamil, amiodarone, and digoxin are harmful for pre-excitation<br>• Treatment of SVT should be individualized in patients older than 75 years to incorporate age, comorbid illness, physical and cognitive functions, patient preferences, and severity of symptoms |
 
 ### Ventricular Tachyarrhythmia
 

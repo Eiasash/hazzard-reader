@@ -44,6 +44,13 @@ In this chapter, we will provide an approach as well as key skills to prepare pr
 
 *TABLE 71-1 ■ PROVIDER BARRIERS AND SUGGESTED SOLUTIONS TO ENHANCE COMMUNICATION AROUND ADVANCED ILLNESS*
 
+| BARRIER | SUGGESTED SOLUTIONS |
+|---|---|
+| Provider time | • Reserve specific (and if possible, longer) visits for goals of care, advance care planning conversations<br>• Have conversations over time, in small chunks, rather than in crisis only<br>• Utilize resources (eg, prepareforyourcare.org) that help patients and family to reflect on their wishes before and after visits |
+| Provider training | • Engage in standardized communication training during medical school and residency<br>• Participate in continuing medical education (potential resources include Vital Talk and the American Academy of HealthCare Communication) |
+| Prognostic uncertainty | • Acknowledge uncertainty upfront with patients<br>• Frame discussions within best, worst, and most likely scenarios<br>• Use prognostic calculators (eg, eprognosis.org) |
+| Fear of offending patients | • Routinize goals of care and advance care planning conversations with all patients<br>• Ask patient for permission to have conversation and how much information they want |
+
 conversations about goals of care and advance care planning with patients and families. We will also discuss unique challenges and situations specific to communication with older adults.
 
 ## SUGGESTED APPROACH TO COMMUNICATING WITH PATIENTS WITH ADVANCED ILLNESS
@@ -72,11 +79,22 @@ Once you have a sense of the amount of information the patient desires, the foun
 
 *TABLE 71-2 ■ SUGGESTED LANGUAGE FOR ELICITING A PATIENT’S UNDERSTANDING OF THEIR ILLNESS*
 
+| |
+|---|
+| *“Tell me how things are going for you.”*<br>*“Just so we’re on the same page, could you tell me what you have heard about your medical condition?”*<br>*“What do you understand about your current health situation?”*<br>*“What do you think is causing your illness?”* |
+
 <a id="p1091"></a>**[p. 1091]**
 
 ![Table 71-3](hazzard8e_ch71_table-71-3_p1091.webp)
 
 *TABLE 71-3 ■ SUGGESTED LANGUAGE FOR ELICITING A PATIENT’S PREFERENCES FOR INFORMATION AND MEDICAL DECISION MAKING*
+
+| |
+|---|
+| **Preferences for Information** |
+| *“How much do you want to know about your illness?”*<br>*“I have information about your condition. Some patients want to know the details, other patients want me to talk to someone else. How do you feel?”*<br>*“Are you the type of person who wants detailed information about their health?”* |
+| **Preferences for Medical Decision Making** |
+| *“How involved would you like to be in medical decisions regarding your illness?”*<br>*“How do you like to make medical decisions with your doctors?”*<br>*“Some patients prefer to make medical decisions entirely on their own, others prefer to make the decision jointly with their doctor, and others prefer the doctor to decide for them. Where do you fall?”* |
 
 convey (eg, help them better understand their illness, treatment preferences, difficult news, etc) in short, digestible chunks. The second “TELL” is an additional check for understanding or perspective. *[sic — in the ASK-TELL-ASK sequence, the check for understanding is the second “ASK”]* An easy way to ask is, “To make sure I was explaining things clearly, can you summarize what I just said?” This ASK-TELL-ASK cycle is often repeated several times during the same conversation, to ensure information is provided in a sensitive manner in digestible pieces.
 
@@ -85,6 +103,12 @@ Understanding a patient’s hopes and values can help the provider provide sound
 ![Table 71-4](hazzard8e_ch71_table-71-4_p1091.webp)
 
 *TABLE 71-4 ■ SUGGESTED LANGUAGE FOR EXPLORING HOPES AND VALUES*
+
+| |
+|---|
+| **Psychosocial Aspects of Illness**<br>*“What is the most difficult part of this illness for you and your family?”* |
+| **What Gives Life Meaning**<br>*“As you think about what lies ahead, what is most important to you?”*<br>*“What do you enjoy?”*<br>*“How do you weigh quantity vs quality of life? What does quality of life mean to you?”* |
+| **Hopes and Concerns**<br>*“When you think about the future, what do you hope for?”*<br>*“What do you fear about your illness?”*<br>*“When you think about getting very sick, what worries you the most?”* |
 
 ### Step 4: Respond to Emotions
 
@@ -98,11 +122,26 @@ Every conversation is different and in many cases, exploring hopes, values, and 
 
 *TABLE 71-5 ■ NURSE STATEMENTS AND SUGGESTED LANGUAGE*
 
+| SKILL | TASK | SUGGESTED LANGUAGE |
+|---|---|---|
+| **N: NAME** | State the patient’s emotion | *“It sounds like this experience has been frustrating.”* |
+| **U: UNDERSTAND** | Empathize with and legitimize the emotion | *“I can understand why you’re nervous.”* |
+| **R: RESPECT** | Praise the patient for things they are proud of/have done well | *“You’ve taken incredible care of your mother.”*<br>*“I’m impressed by how thoughtfully you’ve approached this decision.”* |
+| **S: SUPPORT** | Show support | *“No matter what decision we make, I’ll be here for you.”* |
+| **E: EXPLORE** | Ask the patient to elaborate on the emotion | *“Tell me more about how you’re feeling.”* |
+
 <a id="p1092"></a>**[p. 1092]**
 
 ![Table 71-6](hazzard8e_ch71_table-71-6_p1092.webp)
 
 *TABLE 71-6 ■ PROVIDING A RECOMMENDATION, SUGGESTED LANGUAGE*
+
+| TASK | SUGGESTED LANGUAGE |
+|---|---|
+| Restate primary goal(s) and confirm understanding | *“Given what you have told me, it sounds like you want to continue treatments that may extend your life if your quality of life is similar to what it is now. Even if that means coming back to the hospital.”*<br>*“What I understand as most important to you is that you remain comfortable and we get you back home. Is that right?”* |
+| Suggest possible plan(s) of care to meet goals | *“Have you heard of hospice? In my experience, it can be one of the best programs for achieving the goals you mentioned for symptom management and care in the home.”*<br>*“I’m hearing that you don’t want a lot of medical interventions. Given that, I think we should consider focusing on symptom control as opposed to putting you on life support or doing CPR if your breathing gets worse. What do you think?”* |
+
+CPR, cardiopulmonary resuscitation.
 
 In practice, this often means not expecting a decision to be made at the end of one discussion. Suggested language is in Table 71-6.
 
@@ -165,6 +204,15 @@ Difficult news is defined as any news that drastically and negatively alters the
 
 *TABLE 71-7 ■ ADDRESSING PROGNOSTIC UNCERTAINTY*
 
+| TASK | SUGGESTED LANGUAGE |
+|---|---|
+| Acknowledge it is difficult to make a 100% certain prediction about the patient’s prognosis | *“Like the weather, it is difficult for me to be 100% accurate regarding how long you have to live.”* |
+| Use NURSE statements to respond to the patient’s emotion around uncertainty | *“I can imagine it’s frustrating to not know exactly what will happen.”* |
+| Provide prognostic estimates using ranges, eg, days to weeks, weeks to months, months to years | *“My best estimate is that you have weeks to months to live.”* |
+| Provide estimates that relate to a population of patients, not just the patient in front of you | *“In patients with medical issues similar to yours, the data suggest patients live an additional 1–2 years.”* |
+| Ask open-ended questions that enhance understanding of what is important to your patient | *“How do you view your quality of life currently?”*<br>*“How do you think about balancing quality of life with quantity?”*<br>*“When you think about the future, what do you hope for?”*<br>*“Would there be any circumstances under which you would find life not worth living?”* |
+| After addressing emotion, gently encourage patients and families to refocus on the present, as opposed to fixating on uncertain future | *“What can we do now, given that we are unsure of exactly what the future will bring?”* |
+
 we often associate discussing difficult news with the practice of oncology, all providers, regardless of specialty, are called upon to discuss difficult news with patients. Difficult news may relate to a diagnosis (eg, terminal, chronic, cancer, etc), prognosis, test results significant for disease progression, a bad outcome, or even medical mistakes. For older adults, difficult news may come in the form of a loss of independence, such as being deemed unsafe to continue driving a car or, requiring a higher level of care that will force the patient to move from their home of many years. It is important to remember that (1) most patients want to know difficult news (in studies, 75–90%) and (2) how a patient responds to news is influenced by a patient’s perspective, life experiences, occupation, personality and coping skills, religion, and social support. It is also important to recognize that a patient’s desire for medical information and a family’s desire to disclose such information (eg, the difficult news of a new cancer diagnosis) is influenced by a number of factors including, but not limited to, culture, ethnicity, religion, and past experiences with illness. Asking specifically about your patient’s preferences regarding how much information they want to know about their health, diagnosis, and treatment options and also how they prefer to make medical decisions is key to providing person-centered medical care.
 
 When difficult news is communicated in an effective manner, it can have an important impact on patient satisfaction and decreasing patient anxiety and depression. Discussing difficult news poorly can not only negatively impact patient outcomes, but can also have short-term (eg, anxiety) and long-term (eg, feelings of failure, regret, identification, higher rate of “burn-out”) effects on the provider. Challenges to discussing difficult news include providing information consistent with the patient’s understanding of their disease, concerns about taking away patient hope, and addressing emotion. A useful roadmap for discussing difficult news uses the acronym SPIKES (Table 71-8). The GUIDE framework from VitalTalk (www.vitaltalk.org) can also be useful.
@@ -184,6 +232,15 @@ Discussions regarding preferences for feeding support should begin early in the 
 ![Table 71-8](hazzard8e_ch71_table-71-8_p1095.webp)
 
 *TABLE 71-8 ■ SPIKES FOR DISCUSSING DIFFICULT NEWS*
+
+| | |
+|---|---|
+| **S: Setup** | • Ensure a private space where everyone can be seated<br>• Obtain collateral information from other providers<br>• Check in with yourself regarding your emotional status and worries regarding the conversation |
+| **P: Perception** | • Use ASK-TELL-ASK to assess the patient’s current understanding of their condition<br>• Clarify misunderstandings |
+| **I: Invitation** | • Find out how much information the patient wants to know (eg, *“How would you like me to talk with you about your test results?”* or *“I have some serious news about your health, would you like me to discuss with you or someone else?”*) |
+| **K: Knowledge** | • Convey the difficult news in plain language without jargon (eg, *“The CT scan shows your cancer is not responding to the chemotherapy”* or *“Unfortunately, your vision has gotten worse to the point I think it is unsafe for you to be driving”*)<br>• Pause for 10–15 seconds after you have delivered the difficult news to allow time for processing and emotion |
+| **E: Empathize** | • Use empathetic statements to respond to patient emotions (draw upon the mnemonic NURSE found in Table 71-5)<br>• Resist the temptation to make things better<br>• Consider using “I wish” statements (eg, *“I wish I had better news”* or *“I wish things had turned out differently”*) |
+| **S: Summarize and Strategize** | • Summarize the clinical information and plan next steps<br>• Provide reassurance you will not abandon the patient<br>• Ask patient to summarize information in his/her own words to check for understanding |
 
 when the patient’s cognition is intact enough to express their own preferences. These discussions should not be delayed until a crisis develops. Any decisions made with the patient should be documented in the medical record and an advance directive. This decision-making process includes aligning what patients and families are hoping for, with the realistic expectations and potential outcomes of tube feeding. Questions that can be particularly helpful, both early in the patient’s illness and in crisis situations (eg, recurrent hospitalizations for aspiration pneumonia in a patient with advanced dementia) include, “What do you hope a feeding tube would do for you (or your loved one)?,” “What worries do you have about feeding tubes?,” and “Have you seen any other patients with severe dementia with a feeding tube? What do you think that experience was like for them?”
 

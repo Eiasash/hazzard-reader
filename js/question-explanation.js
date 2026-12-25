@@ -313,8 +313,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       if(typeof part==='number'){
         const start=at;
         at+=part;
-        // The export leaves two separator bars from its table toolbar.
-        return escape(text.slice(start,at).replaceAll('||',''));
+        // The export leaves the toolbar bars and joins a printed number
+        // to its title. Restore their space without shifting source offsets.
+        const run=text.slice(start,at).replace(/(\|\|TABLE [IVX]+-\d+(?:[A-Z](?=[A-Z][a-z]))?\.?)(?=[A-Z]|$)/g,'$1 ');
+        return escape(run.replaceAll('||',''));
       }
       const image=/^image(\d+)$/.exec(part);
       if(image){

@@ -13,7 +13,8 @@
   #abbrTip a {display:inline-block!important;min-block-size:var(--control-hit-height,44px)!important;vertical-align:middle;align-content:center;max-inline-size:100%}
   #tableViewer :is(button,[role="button"],a[href]) {min-inline-size:var(--control-hit-height,44px)!important}
   :where(#chapterHeader button,nav>header button,#findBar button,#markBar button,.zoom-bar button) {min-inline-size:var(--control-hit-width,44px)!important}
-  :where(#chapterHeader,.chapter-heading:has(>button:not([hidden])),#bottomSlot #appTabs) {min-block-size:46px!important}
+  :where(#chapterHeader) {min-block-size:calc(46px + env(safe-area-inset-top,0px))!important}
+  :where(.chapter-heading:has(>button:not([hidden])),#bottomSlot #appTabs) {min-block-size:46px!important}
 }
 /* Painting a saved passage must preserve the original line boxes. */
 :is(.reading-copy,.mcq-explanation) span[data-mark-key] {
@@ -59,10 +60,10 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 #chapterCompanion { display: none; }
 #companionReopen { display: none; }
 .skip-link {
-  position: fixed; inset-block-start: 6px; inset-inline-start: 8px; z-index: 40;
+  position: fixed; inset-block-start: 6px; inset-inline-start: max(8px,var(--safe-side)); z-index: 40;
   padding: 8px 14px; border-radius: 8px; background: var(--surface); color: var(--accent);
   border: 2px solid var(--accent); font: 600 var(--type-control)/1.2 var(--ui); text-decoration: none;
-  transform: translateY(-200%);
+  transform: translateY(calc(-200% - env(safe-area-inset-top,0px)));
 }
 .skip-link:focus-visible { transform: translateY(0); }
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
@@ -253,12 +254,12 @@ body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([
   #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:5}
 }
 @media(max-height:460px){
-  #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px 6px!important;gap:2px!important}
+  #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px max(6px,var(--safe-side))!important;gap:2px!important}
   #findBar #findText {flex:1 1 80px;min-width:0;height:40px;padding:4px 6px}
   #findBar .find-actions {flex:0 0 auto;display:inline-flex;align-items:center;gap:2px}
   .finding #reader {padding-top:104px}
 }
-body.keyboard-open #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px 4px!important;gap:2px!important}
+body.keyboard-open #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px max(4px,var(--safe-side))!important;gap:2px!important}
 body.keyboard-open #findBar #findText {flex:1 1 64px;min-width:0;height:44px;padding:4px 6px}
 body.keyboard-open #findBar #findClose,body.keyboard-open #findBar #findPrevious,body.keyboard-open #findBar #findNext {flex:0 0 44px;padding:0}
 body.keyboard-open #findBar .find-actions {flex:0 0 auto;display:inline-flex;align-items:center;gap:2px}
@@ -432,6 +433,22 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
   min-block-size:var(--question-actions-height);margin:auto 0 0;padding-block:var(--s1);
   padding-inline:max(var(--app-gutter),calc((100% - var(--app-column)) / 2 + var(--app-gutter)));
   border-block-start:1px solid var(--rule);background:var(--page);
+}
+
+/* In a short landscape window, one strip fits both the four tabs and Prev/Next.
+   The question actions stay sticky in their own scroller, reserving the last line. */
+@media (min-width:560px) and (max-height:460px) and (orientation:landscape) {
+  body:has(#readerViewport:not([hidden],[inert]) > #mcqViewport.question-run:not([hidden]) > :is(.mcq-actions,.sim-actions)) {
+    & #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
+    &:not(:has(dialog[open])) #bottomSlot {inset-inline-end:50%}
+    & #mcqViewport.question-run {
+      --question-actions-height:calc(49px + env(safe-area-inset-bottom,0px));
+    }
+    & #mcqViewport.question-run > :is(.mcq-actions,.sim-actions) {
+      padding-block:0 env(safe-area-inset-bottom,0px);
+      padding-inline:calc(50% + 4px) max(4px,var(--safe-side));
+    }
+  }
 }
 
 .paper-progress {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:var(--row-gap) .55em;margin:.2em 0 .45em;font:600 var(--type-control)/1.35 var(--ui)}
@@ -643,6 +660,9 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-topic-label>.mcq-question-tools{float:inline-end;margin-inline-start:8px}
 /* A long topic goes on below the buttons on its line. It is never cut. */
 #mcqViewport .mcq-topic-text{display:block;padding-block-start:calc((var(--tap-min) - 1.35em)/2)}
+@media(max-width:320px){
+  #mcqViewport .mcq-topic-label:has(>.question-counter) .mcq-topic-text{clear:both;padding-block-start:0}
+}
 #mcqViewport .mcq-stem{margin:4px 0 10px}
 #mcqViewport .mcq-source-note{margin:4px 0;padding:0;border-radius:0;background:none;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.45 var(--ui)}
 /* After answering: verdict, explanation, one source line. */
@@ -1153,7 +1173,6 @@ body :is(#panel [data-pane=practice],#desk) .practice-due[data-review-link] {
 body #bottomSlot #appTabs button {position:relative}
 body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){padding-inline-start:1.6em}
 
-body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
 #statsViewport .stats-arc{animation:home-ring-entry .7s ease-out}
 #statsViewport .topic-performance-row{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;width:100%;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
 #statsViewport .topic-performance-row>span{color:var(--ink);font-weight:600}
@@ -1179,7 +1198,7 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
 
 
 /* Content has one measure. The enclosing scroll surface includes both gutters. */
-:root {--app-column:100%;--app-gutter:var(--s4)}
+:root {--app-column:100%;--app-gutter:max(var(--s4),var(--safe-side))}
 @media(min-width:900px) {
   :root {--app-gutter:24px}
 }
@@ -1539,7 +1558,8 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
  .previous-test {margin-block:12px;padding:12px;border:1px solid var(--rule);border-radius:8px}
  .note-sheet-open [data-note-editor], dialog.sim-submit-sheet {
    position:fixed;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px) + 4px);z-index:12;
-   inline-size:min(100% - 16px,560px);box-sizing:border-box;margin-inline:auto;padding:12px;
+   inline-size:min(100% - 16px - 2 * var(--safe-side),560px);box-sizing:border-box;margin-inline:auto;padding:12px;
+   max-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,48px) - env(safe-area-inset-top,0px) - 8px);overflow:auto;
    border:1px solid var(--control);border-radius:10px;background:var(--surface);color:var(--ink);box-shadow:0 4px 24px #0004
  }
  .note-sheet-title {display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -1639,7 +1659,7 @@ body #mcqViewport .practice-result .show-all {display:block;min-block-size:44px;
 #bottomSlot #appTabs {
   box-sizing:border-box;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;
   height:var(--nav-bar-height,calc(52px + env(safe-area-inset-bottom,0px)));
-  padding:1px max(4px,calc((var(--vv-width,100vw) - 760px)/2)) max(1px,env(safe-area-inset-bottom,0px));
+  padding:1px max(4px,var(--safe-side),calc((var(--vv-width,100vw) - 760px)/2)) max(1px,env(safe-area-inset-bottom,0px));
   background:var(--surface);border-block-start:1px solid var(--rule);
 }
 @media(min-width:900px) {
@@ -1658,8 +1678,10 @@ body #bottomSlot #appTabs svg {
 #chapterHeader,#bottomSlot #appTabs {
   --surface:var(--bar-surface);--ink:var(--bar-ink);--muted:var(--bar-muted);--accent:var(--bar-accent);--rule:var(--bar-rule);
 }
-body {--bar-edge:0px}
-body #chapterHeader {--header-row:46px;--title-gutter:50px}
+/* The header observer includes the safe-area border in its measured height. */
+:root {--safe-side:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
+body {--bar-edge:var(--safe-side)}
+body #chapterHeader {--header-row:46px;--title-gutter:50px;border-block-start:env(safe-area-inset-top,0px) solid var(--surface)}
 /* The header's buttons and the Find box stay beside the shared column, like the bottom bar, not in the far corners of a wide window. */
 @media(min-width:1200px) {
   body {--bar-edge:calc((var(--vv-width,100vw) - var(--app-column))/2)}
@@ -1669,7 +1691,7 @@ body #chapterHeader {--header-row:46px;--title-gutter:50px}
 body:not(:has(#mcqViewport:is([data-timed-exam],.weak-practice,.asked-practice):not([hidden]))) #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]) .chapter-heading,
 body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:92px}
 body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
-  position:absolute;inset:0 var(--title-gutter) auto;height:var(--header-row);
+  position:absolute;inset:0 calc(var(--title-gutter) + var(--safe-side)) auto;height:var(--header-row);
   min-inline-size:0;max-inline-size:none;width:auto;margin:0;padding:0;
   align-content:center;justify-content:center;text-align:center;pointer-events:none;
 }
@@ -1685,7 +1707,8 @@ body:has(#panel[open][data-current-pane=contents]) #chapterHeader #chapterHeader
 body:has(#mcqViewport:is(.weak-practice,.asked-practice):not([hidden])) #chapterHeader #chapterHeaderTitle {font-size:var(--type-control)}
 body #chapterHeader #findToggle {right:calc(var(--bar-edge) + 48px)}
 .reader-standalone #chapterHeader {
-  position:sticky;top:0;z-index:2;box-sizing:border-box;min-height:var(--header-row);
+  position:sticky;top:0;z-index:2;box-sizing:border-box;min-height:calc(var(--header-row) + env(safe-area-inset-top,0px));
+  padding-inline:max(0px,var(--safe-side)) max(10px,var(--safe-side));
   background:var(--surface);border-block-end:1px solid var(--rule);
 }
 .reader-standalone #navBack {
@@ -2300,12 +2323,41 @@ body button[data-filter-unanswered] {justify-self:start;align-self:center}
 body :is(.directory-topic-actions.choice-chips>button:last-child,.note-sheet-title>button) {margin-inline-start:auto;border-color:transparent;background:none;color:var(--accent);font-weight:600}
 body #statsViewport div.topic-performance-row>span {font-weight:400;color:var(--muted)}
 
+/* iOS WebKit zooms in on small fields when the keyboard opens. Keep native pinch zoom. */
+@supports (-webkit-touch-callout:none) or (-webkit-hyphens:auto) {
+  @media (pointer:coarse) {
+    :root body :is(input:not([type=checkbox],[type=radio],[type=range],[type=file],[type=hidden]),textarea,select) {
+      font-size:max(16px,1em)!important;
+    }
+  }
+}
+
 /* The tabs occupy their own strip, including while reading, filtering or looking at a plate. */
 body :is(#tableViewer,#imageZoom)[open] {
   z-index:24;
   inset:0 0 var(--sheet-floor);block-size:auto;height:auto;max-height:none;margin:0;
 }
+body #tableViewer[open] {
+  box-sizing:border-box;padding:env(safe-area-inset-top,0px) var(--safe-side) 0;
+}
+body #imageZoom[open] .zoom-bar {padding-inline:max(var(--s3),var(--safe-side))}
 dialog::backdrop {bottom:var(--sheet-floor)}
+/* A wide question image can fill the height next to its tools. */
+@media (min-width:560px) and (min-height:316px) and (max-height:460px) and (orientation:landscape) {
+  body:has(#mcqViewport.question-run:not([hidden])) #imageZoom[open]:not(.printed-table-viewer) {
+    --zoom-tools:max(92px,6.5em);
+    grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) var(--zoom-tools);
+    padding-inline:var(--safe-side);box-sizing:border-box;
+    & .zoom-stage {grid-area:1 / 1}
+    & .zoom-caption {inset-inline:var(--safe-side) calc(var(--zoom-tools) + var(--safe-side))}
+    & .zoom-bar {
+      grid-area:1 / 2;justify-content:center;min-block-size:0;padding:0;
+      border-block-end:0;border-inline-start:1px solid var(--rule);
+    }
+    & :is(.zoom-bar,.table-zoom-controls).action-bar {flex-flow:column nowrap;gap:2px}
+    & .zoom-close {order:-1}
+  }
+}
 /* The icon stays compact. Transparent space in the button belongs to that action alone. */
 :is(.sheet-head,.action-bar,#chapterHeader,#inkStyle)>button,.section-group-toggle,.nb-row-actions,button[data-sim=flag] {
   --control-hit-height:var(--tap-min);--control-hit-width:var(--tap-min);

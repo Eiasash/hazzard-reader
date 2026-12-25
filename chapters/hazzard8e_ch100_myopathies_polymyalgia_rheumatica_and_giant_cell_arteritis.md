@@ -72,6 +72,13 @@ Table 100-1 provides a more specific list of conditions that should be considere
 
 *TABLE 100-1 ■ MYOPATHIES MORE SPECIFIC FOR THE OLDER PERSON*
 
+| |
+|---|
+| **Acquired Myopathies** |
+| • *Idiopathic inflammatory myopathies*<br>◦ Dermatomyositis<br>◦ Polymyositis<br>◦ Immune-mediated necrotizing myopathy<br>◦ Anti-synthetase syndrome<br>◦ Sporadic inclusion body myositis<br>• *Endocrine/metabolic diseases*<br>◦ Thyroid disease<br>◦ Osteomalacia<br>• *Amyloid myopathy*<br>• *Drug-induced myopathies*<br>◦ Corticosteroids<br>◦ Alcohol<br>◦ Colchicine<br>◦ Lipid-lowering agents<br>◦ Immune checkpoint inhibitors<br>◦ Hydroxychloroquine |
+| **Inherited Myopathies** |
+| • *Late-onset muscular dystrophies*<br>◦ Facioscapulohumeral dystrophy<br>◦ Oculopharyngeal dystrophy<br>◦ Late-onset limb girdle dystrophy<br>• *Late-onset mitochondrial myopathy*<br>• *Paraspinal myopathies*<br>◦ Bent spine syndrome (camptocormia)<br>◦ Dropped head syndrome |
+
 <a id="p1592"></a>**[p. 1592]**
 
 ### Idiopathic Inflammatory Myopathies
@@ -87,6 +94,22 @@ Patients with classic dermatomyositis (DM) typically present with symmetric prox
 ![Table 100-2](hazzard8e_ch100_table-100-2_p1592.webp)
 
 *TABLE 100-2 ■ ASSOCIATIONS OF MYOSITIS-SPECIFIC AUTOANTIBODIES IN INFLAMMATORY MYOPATHIES*
+
+| AUTOANTIBODY | TARGET AUTOANTIGEN AND FUNCTION | FREQUENCY IN IDIOPATHIC INFLAMMATORY MYOPATHIES, % | CLINICAL PHENOTYPE |
+|---|---|---|---|
+| Anti-ARS<br>Anti-Jo-1<br>Anti-PL-7<br>Anti-PL-12<br>Anti-EJ<br>Anti-OJ<br>Anti-KS<br>Anti-Ha<br>Anti-Zo | ARS—intracytoplasmic protein synthesis<br>Histidyl<br>Threonyl<br>Alanyl<br>Glycyl<br>Isoleucyl<br>Asparaginyl<br>Tyrosyl<br>Phenylalanyl | 15–20<br>5–10<br>< 5<br>5–10<br>< 5<br>< 5<br>< 1<br>< 1 | Antisynthetase syndrome myositis, mechanic’s hand, Gottron papules, arthritis, fever, high frequency of interstitial pneumonitis; sometimes clinically amyopathic |
+| Anti-200/100 | HMGCR (3-hydroxy-3-methylglutaryl-coenzyme A reductase) | 40% of necrotizing myopathy | Immune-mediated necrotizing myopathy, frequently associated with prior statin use |
+| Anti-SRP | SRP—intracytoplasmic protein translocation (six polypeptides and RNP 7SLRNA) | 5–10 | Acute-onset necrotizing myopathy (severe weakness, high CK, frequent myocardial involvement); may be refractory to treatment |
+| Anti-Mi-2 | Helicase protein—nuclear transcription (forms the NuRD complex) | 5–30 | Adult DM and JDM (classical DM, often sudden onset, generally without ILD or malignancy, milder muscle disease with good response to treatment) |
+| Anti-p155/140 | TIF1-γ (p155)—nuclear transcription + cellular differentiation | 15%–25% adult DM<br>40%–75% cancer-associated DM<br>30% juvenile DM | CAM in adult DM; severe cutaneous disease in adult DM and JDM |
+| Anti-MJ | NXP-2—nuclear transcription + RNA metabolism | < 5;<br>25% juvenile DM | JDM with calcinosis |
+| Anti-SAE | SAE—posttranslational modification (targets include transcription factors) | 5 | Adult DM; may present with CADM first |
+| Anti-CADM-140 | Intracytoplasmic MDA5—innate immune | 50% of CADM | CADM; rapidly progressive interstitial pneumonia |
+| Anti-PMS1 | Subunit of a DNA-binding protein complex | 7.5 | Rare DM and PM |
+
+ARS, aminoacyl-tRNA synthetase; CADM, cancer-associated dermatomyositis; CAM, cancer-associated myositis; ILD, interstitial lung disease; JDM, juvenile dermatomyositis; MDA5, melanoma-differentiation associated gene 5; NA, not applicable; NuRD, nucleosome remodeling histone deacetylase; NXP-2, nuclear matrix protein NXP-2; SAE, small-ubiquitin-like modifier activating enzyme; SRP, signal recognition particle; TIF1- γ, transcriptional intermediary factor 1-gamma.
+
+_Adapted with permission from Lazarou IN, Guerne PA. Classification, diagnosis, and management of idiopathic inflammatory myopathies. J Rheumatol. 2013;40(5):550–564._
 
 *Note: The Table 100-2 footnote prints "CADM, cancer-associated dermatomyositis" [sic — clinically amyopathic dermatomyositis, as defined on p. 1593; CAM denotes cancer-associated myositis].*
 
@@ -258,6 +281,23 @@ PMR is a clinical diagnosis based on a combination of clinical and laboratory fi
 
 *TABLE 100-3 ■ PROVISIONAL CLASSIFICATION CRITERIA FOR POLYMYALGIA RHEUMATICA*
 
+| REQUIRED FINDINGS: AGE ≥ 50, BILATERAL SHOULDER ACHING, ABNORMAL CRP AND/OR ESR | | |
+|---|---|---|
+| **VARIABLE FINDINGS (ODDS RATIO [95% CI])** | **POINTS WITHOUT ULTRASOUND (0–6)** | **POINTS WITH ULTRASOUND (0–8)** |
+| Morning stiffness duration > 45 min<br>(5.0 [2.8, 9.1]) | 2 | 2 |
+| Hip pain or limited range of motion<br>(1.4 [0.8, 2.6]) | 1 | 1 |
+| Absence of rheumatoid factor or anticitrullinated peptide antibody (eg, CCP)<br>(5.2 [2.1, 12.6]) | 2 | 2 |
+| Absence of other joint involvement<br>(2.2 [1.3, 4.0]) | 1 | 1 |
+| At least:<br>*1 shoulder:* subdeltoid bursitis and/or biceps tenosynovitis and/or glenohumeral synovitis<br>AND<br>*1 hip:* synovitis and/or trochanteric bursitis<br>(2.6 [1.3, 5.3]) | Not applicable | 1 |
+| Both shoulders with subdeltoid bursitis, biceps tenosynovitis, or glenohumeral synovitis<br>(2.1 [1.2, 3.7]) | Not applicable | 1 |
+| **SCORE TO BE CATEGORIZED AS PMR** | **≥ 4** | **≥ 5** |
+| Sensitivity of criteria | 68% | 66% |
+| Specificity of criteria | 78% | 81% |
+
+CRP, C-reactive protein; ESR, erythrocyte sedimentation rate.
+
+*Reproduced with permission from Dasgupta B, Cimmino MA, Kremers HM, et al. 2012 Provisional classification criteria for polymyalgia rheumatica: a European League Against Rheumatism/American College of Rheumatology collaborative initiative. Arthritis Rheum. 2012;64(4):943–954.*
+
 <p data-content-block="how-to-read"><strong>How to read the 2012 classification criteria for polymyalgia rheumatica</strong></p>
 
 - **What it is for:** the 2012 European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) provisional criteria that classify polymyalgia rheumatica (PMR) in a patient with new bilateral shoulder pain.
@@ -296,6 +336,29 @@ Examination reveals signs related to affected arteries in up to two-thirds of pa
 
 *TABLE 100-4 ■ LIKELIHOOD RATIOS FOR SINGLE SYMPTOMS AND IN COMBINATION FOR GIANT CELL ARTERITIS*
 
+| | LIKELIHOOD RATIO (LR)<br>LR+ (95% CI) | LIKELIHOOD RATIO (LR)<br>LR− (95% CI) |
+|---|---|---|
+| **SINGLE SYMPTOMS** | | |
+| Jaw claudication | 6.9 (5.0–9.5) | 0.64 (0.59–0.70) |
+| Diplopia | 3.7 (1.5–9.2) | 0.97 (0.95–0.99) |
+| Scalp tenderness | 3.1 (2.4–4.0) | 0.75 (0.70–0.81) |
+| Myalgia/arthralgia | 2.2 (1.6–3.1) | 0.90 (0.86–0.95) |
+| New headache | 1.7 (1.5–1.9) | 0.54 (0.46–0.63) |
+| Decreased vision | 1.5 (1.0–2.1) | 0.95 (0.91–0.99) |
+| Weight loss | 1.3 (1.0–1.6) | 0.93 (0.87–0.99) |
+| **COMBINATIONS OF SYMPTOMS** | | |
+| Jaw claudication + decreased vision | 44 (5.9–322) | 0.98 (0.97–0.99) |
+| Jaw claudication + diplopia | 30 (1.7–519) | 0.98 (0.97–0.99) |
+| New headache + jaw claudication + scalp tenderness | 19 (8.1–42) | 0.86 (0.82–0.90) |
+| Jaw claudication + scalp tenderness | 18 (8.3–39) | 0.84 (0.80–0.88) |
+| New headache + jaw claudication | 8.7 (5.8–13) | 0.71 (0.66–0.76) |
+| New headache + decreased vision | 6.2 (2.7–14) | 0.95 (0.93–0.98) |
+| New headache + scalp tenderness | 3.9 (2.9–5.3) | 0.77 (0.72–0.82) |
+
+CI, confidence interval; LR+, positive likelihood ratio; LR–, negative likelihood ratio.
+
+*Data from Simel DL, Rennie D. The Rational Clinical Examination: Evidence-Based Clinical Diagnosis. Chicago, IL: American Medical Association; 2009.*
+
 loss). Fundoscopic exam revealing a chalky white edematous optic disc suggests infarction of the optic nerve head, whereas optic disc cupping is a late finding. Visual loss occurs in 10% to 15% of patients, may be sudden and without warning, with the risk for permanent loss increased in patients with prior transient loss. Warning signs include symptoms of amaurosis fugax, visual disturbance with postural change, or diplopia. Vision loss for more than a few hours only very rarely returns. Less common findings in patients with GCA include peripheral neuropathy, scalp necrosis, cerebral infarction, and lesions that may mimic CNS vasculitis, tinnitus, and deafness.
 
 The ESR is usually markedly elevated, not uncommonly to 80 to 100 mm/h or higher. A normo to hypochromic anemia may be seen and can be accompanied by reactive thrombocytosis. Other acute phase reactants such as C-reactive protein, haptoglobin, and alpha-2 globulin can be elevated; however, these measures, including an elevated ESR, should not be the only indication to begin immunosuppressive medication. A mild hepatic transaminitis and/or an elevated alkaline phosphatase can occur. The presence of anticardiolipin antibodies at presentation may be a poor prognostic marker for the subsequent development of vascular complications.
@@ -321,6 +384,18 @@ The 1990 American College of Rheumatology classification criteria for GCA have b
 ![Table 100-5](hazzard8e_ch100_table-100-5_p1605.webp)
 
 *TABLE 100-5 ■ CLASSIFICATION CRITERIA FOR GIANT CELL ARTERITIS*
+
+| CRITERION | DEFINITION |
+|---|---|
+| 1. Age at onset ≥ 50 years | Development of symptoms or findings beginning at age ≥ 50 |
+| 2. New headache | New onset of or new type of localized pain in the head |
+| 3. Temporal artery abnormality | Temporal artery tenderness to palpation or decreased pulsation, unrelated to arteriosclerosis of cervical arteries |
+| 4. Elevated ESR | Erythrocyte sedimentation rate (ESR) ≥ 50 mm/h by the Westergren method |
+| 5. Abnormal artery biopsy | Biopsy specimen with artery showing vasculitis characterized by a predominance of mononuclear cell infiltration or granulomatous inflammation, usually with multinucleated giant cells |
+
+For purposes of classification, a patient shall be said to have GCA if at least three of the five criteria are present.
+
+_Reproduced with permission from Hunder GG, Bloch DA, Michel BA, et al. The American College of Rheumatology 1990 criteria for the classification of giant cell arteritis. Arthritis Rheum. 1990;33(8):1122–1128._
 
 <p data-content-block="how-to-read"><strong>How to read the 1990 classification criteria for giant cell arteritis</strong></p>
 
