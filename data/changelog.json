@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1023",
+      "date": "2026-12-25",
+      "changes": [
+        "Reading pages: clearer book order, paragraphs and print notes.",
+        "Tables: readable groups, labels and keys.",
+        "Timed tests, question filters and notebook actions are easier to use."
+      ]
+    },
+    {
       "version": "v1022",
       "date": "2026-12-25",
       "changes": [

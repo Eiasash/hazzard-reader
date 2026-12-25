@@ -309,7 +309,7 @@ function insertParagraphBreak(p,pieces,offset,kind){
 }
 const bookParagraph='p:not([hidden],.eyebrow,.reading-source-former,.reading-tested-former,.section-sources,.study-sources,.read-opening-page-source,[data-reader-metadata])';
 const bookMediaFrame='figure,.reading-table-frame,table,.table-wrap:has(>table)';
-const bookMediaAccessory='.book-reference-target,[data-printed-object],.exam-missed[data-reader-metadata=exam],.caption-in-image,.book-media-caption,[data-table-heading-copy]';
+const bookMediaAccessory='.reading-guidance-link,.reading-source-former,.book-section-notes,p:has(>a[data-standalone-link]:only-child),.reading-section-footer,.reading-asked,.book-table-footnote,.reading-tested-former,.reading-media-footer,.book-reference-target,[data-printed-object],.exam-missed[data-reader-metadata=exam],.caption-in-image,.book-media-caption,[data-table-heading-copy]';
 function bookTableTranscripts(root){
   const members=new Set();
   let group=null;
@@ -335,7 +335,7 @@ function joinsWithBookMedia(node,frame){
   const id=label.match(printedObject)?.[0].toLowerCase().replace(/[–—.]/g,'-');
   return !!id&&node.textContent.match(printedObject)?.[0].toLowerCase().replace(/[–—.]/g,'-')===id;
 }
-const bookPageBreak=node=>node.matches?.('p:has(.pg),p:empty')&&!paragraphText(node).text.trim()&&
+const bookPageBreak=node=>node.matches?.('p')&&/^[.\s]*$/.test(paragraphText(node).text.trim())&&
   !node.matches('.read-opening-page-source');
 function mergeBookContinuations(root){
   const transcripts=bookTableTranscripts(root);
@@ -356,12 +356,12 @@ function mergeBookContinuations(root){
         if(next.nodeType===Node.COMMENT_NODE||next.nodeType===Node.TEXT_NODE&&!next.data.trim())continue;
         break;
       }
-      if(mediaEnd>=0&&!frame||!next?.matches?.(bookParagraph)||p.querySelector('img,svg,br')||next.querySelector('img,svg,br'))break;
+      if(!next?.matches?.(bookParagraph)||p.querySelector('img,svg')||next.querySelector('img,svg'))break;
       const before=paragraphText(p).text.trimEnd(),after=paragraphText(next).text.trimStart();
       const atPage=p.querySelector('.pg')||between.some(bookPageBreak)||next.querySelector('.pg');
       const lower=/^\p{Ll}/u.test(after);
       const incomplete=before&&!/[.!?]["”’)\]]*$/.test(before);
-      if(!lower||!incomplete||!frame&&(before.length<24||after.length<8)||!atPage&&/[;:]$/.test(before))break;
+      if(!lower||!incomplete||!frame&&mediaEnd<0&&!atPage&&(before.length<24||after.length<8)||!atPage&&/[;:]$/.test(before))break;
       const media=between.slice(0,mediaEnd+1),inline=between.slice(mediaEnd+1);
       // A frame and its labels can be moved whole. Do not replace a paragraph
       // element that owns a highlight unit directly.
@@ -370,7 +370,7 @@ function mergeBookContinuations(root){
         p.append(' ');
         const span=document.createElement('span');
         for(const attr of part.attributes)span.setAttribute(attr.name,attr.value);
-        span.append(...part.childNodes);part.remove();
+        span.append(...part.childNodes);if(part!==next&&bookPageBreak(part))span.classList.add('reading-empty-anchor');part.remove();
         p.append(span);
       }
       if(media.length){tail.after(...media);tail=media.at(-1);}
@@ -463,7 +463,7 @@ async function decorateArticle(stale){
 // Units are registered by now; show the topic order before the Cram, evidence and practice decorations.
 if(/^\d+s$/.test(reader.cid))HazzardStudyPage.applyTopicOrder(reader.copy,reader.cid);
 HazzardChapterContent.formatReadEndMatter(reader.copy,reader.cid);
-if(/^(?:\d+s?|laws|articles)$/.test(reader.cid))HazzardChapterContent.foldPractice(reader.copy,part=>{
+if(/^(?:\d+s?|laws|articles|H\d+s)$/.test(reader.cid))HazzardChapterContent.foldPractice(reader.copy,part=>{
   const unit=reader.unitMap.get(part.dataset.unit);
   if(unit&&!unit.parts.includes(part))unit.parts.push(part);
 });
@@ -732,6 +732,11 @@ recoverSavedText();
 if(/^\d+$/.test(reader.cid)){
   mergeBookContinuations(reader.copy);
   groupBookBullets(reader.copy);
+  for(const p of reader.copy.querySelectorAll('p:not([hidden])')){
+    if(!/^[.\s]*$/.test(paragraphText(p).text.trim())||p.querySelector('img,svg,button,input,a[href]:not(.pg),[data-marked]')||p.hasAttribute('data-marked'))continue;
+    if(p.querySelector('.pg,[id]')||p.id){p.classList.add('reading-empty-anchor');}
+    else p.hidden=true;
+  }
 }
 if(reader.copy.querySelector('[data-point]'))syncPointBadges(reader.copy);
 }

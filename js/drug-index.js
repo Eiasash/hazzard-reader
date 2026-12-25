@@ -401,7 +401,7 @@ window.HazzardDrugs = (() => {
         const page=s.page||(/^p\d+$/.test(s.anchor)?Number(s.anchor.slice(1)):null);
         if(!page)continue;
         const p=el('p'),link=el('a','Ch. '+s.chapter+' · p. '+page);
-        link.href=passageURL(s);p.append(link,el('q',s.quote));sources.append(p);
+        link.href=passageURL(s);p.append(link,' · ',el('q',s.quote));sources.append(p);
       }
       if(sources.children.length>1)body.append(sources);
     }
@@ -453,7 +453,7 @@ window.HazzardDrugs = (() => {
         const next=current[step];
         fill(next?.matches('h2')?next[step]:next);
       }else if(event.shiftKey&&event.target===letters.firstElementChild)fill(results.lastElementChild);
-      else if(!event.shiftKey&&event.target===kind.lastElementChild)fill(results.firstElementChild?.nextElementSibling);
+      else if(!event.shiftKey&&event.target===input)fill(results.firstElementChild?.nextElementSibling);
     });
 
     const initial=name=>(normalize(name).replace(/^α/,'alpha').replace(/^β/,'beta').replace(/^μ/,'mu').match(/^[a-z]/)?.[0]||'#').toUpperCase();

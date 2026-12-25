@@ -31,16 +31,17 @@ function ensureChapterRows(){
     li.dataset.chapterRow=id;li.dataset.readingChapter=hasSummary?studyId:id;frag.append(li);
   }
   $('#chapterRows').append(frag);
+  const harrison=notebookElement('li','library-group-label','Harrison');harrison.id='harrisonGroupLabel';$('#chapterRows').append(harrison);
   const group=document.createElement('li'),fold=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
   group.id='offSyllabusGroup';summary.textContent=syllabusLabel;list.className='rows';list.id='offSyllabusRows';
   fold.append(summary,list);group.append(fold);$('#chapterRows').append(group);
   placeChapterRows($$('#chapterRows [data-chapter-row]'));
 }
 function placeChapterRows(rows){
-   const normal=$('#chapterRows'),off=$('#offSyllabusRows'),group=$('#offSyllabusGroup');
+   const normal=$('#chapterRows'),off=$('#offSyllabusRows'),group=$('#offSyllabusGroup'),harrison=$('#harrisonGroupLabel');
    for(const row of rows){
      if(excludedSyllabusChapters.has(row.dataset.chapterRow))off.append(row);
-     else normal.insertBefore(row,group);
+     else normal.insertBefore(row,/^H\d+$/.test(row.dataset.chapterRow)?group:harrison);
    }
 }
 function routeChapterSort(){
@@ -297,6 +298,7 @@ function renderLibraryHits(rows,host,groups){
           const snippet=notebookElement('span','search-snippet');
           const {at,length}=row.hit,text=row.text;
           if(row.stem)snippet.append(notebookElement('span','search-question-stem',row.stem));
+          if(row.rowName)snippet.append(notebookElement('span','search-table-row-name',row.rowName));
           snippet.dir=snippetDirection(text);
           if(row.tableCaption)snippet.classList.add('search-table-caption');
           if(!length)snippet.append(document.createTextNode(text));
@@ -503,7 +505,7 @@ async function searchChapters(groups){
         const view=viewFor(hit.index);
         const caption=kinds[hit.index]==='table-title';
         const text=cleanSearchSnippet(blocks[hit.index]),shownHit=match(text,caption)||hit;
-        add({...info,text,hit:shownHit,
+        add({...info,text,hit:shownHit,rowName:!caption?table.rowNames?.[hit.index]||'':'',
           heading:caption,number:true,source:view==='Revision'?view:'Table',
           href:passage(id,view,blocks[hit.index],hit),tableCaption:caption,view});
       }

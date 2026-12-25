@@ -245,7 +245,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
     font:700 var(--small-size)/var(--small-line) var(--reading);
     & :is(strong,b,em,a,p,span,bdi,cite,small) {font:inherit;color:inherit}
   }
-  & .table-actions {float:inline-end;display:flex;margin:-4px 0 -16px;margin-inline-start:8px;gap:0}
+  & .table-actions {float:inline-end;display:flex;margin:0;margin-inline-start:8px;gap:0}
   & .table-actions button {
     display:grid;place-items:center;width:27px;min-height:36px;margin:0;padding:0;
     color:var(--blue);border:0;background:none;box-shadow:none;
@@ -394,3 +394,55 @@ body #copy .reading-media-footer button.reading-book-table::before {display:none
 #copy .chapter-syllabus-status {font:500 13px/18px var(--ui);color:var(--muted);margin:0 0 10px}
 
 body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!important;color:var(--muted);margin:0 0 10px}
+
+#copy .reading-empty-anchor {margin:0!important;padding:0!important;line-height:0!important;min-block-size:0}
+#copy .reading-empty-anchor>.pg {position:absolute}
+
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-line {padding-inline-start:8px;text-indent:-8px;margin-block:0 5px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-line:last-child {margin-block-end:0}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=lower] {text-transform:lowercase}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=first] {text-transform:capitalize}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-row-bracket {display:block;font-weight:400!important;margin-block-start:5px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .key-number-source {font:400 var(--type-small)/1.35 var(--ui)!important;color:var(--muted);margin-block-start:6px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .key-number-source :is(a,bdi,span) {font:inherit!important}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-upper-name {display:none}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .table-upper-name {display:block;background:var(--table-head);color:var(--title);font-weight:700;padding:6px 8px;margin:-8px -8px 8px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards tr[data-row-name]::before {content:none}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-band {text-indent:0}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .printed-notes {font:400 var(--type-small)/1.4 var(--ui)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .printed-notes :is(p,li,small,span) {font:inherit!important;line-height:inherit!important}
+#copy .reading-table-subject sup {font-size:.65em!important;vertical-align:super}
+#copy .reading-table-subject {font-weight:700!important}
+#copy li.printed-list-marker {list-style:none}
+
+#copy .sic-replacement::before {content:attr(data-shown)}
+#copy .sic-printed-original,#copy .sic-printed-original * {font-size:0!important;line-height:0!important}
+#copy .practice-inline-label {text-transform:capitalize}
+#copy .reading-guidance-link {font:600 var(--type-small)/1.4 var(--ui)!important}
+#mcqViewport [data-mcq="mark-test"][aria-pressed=true] svg {fill:currentColor}
+
+#copy .reading-empty-anchor {font-size:0!important;line-height:0!important}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-lower-name {display:none}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards td:has(.table-upper-name)::before {content:none}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .table-lower-name {display:block;color:var(--title);font-weight:700;margin-block-end:6px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards [data-field-break] {border-block-start:0}
+
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-subhead td {background:var(--table-head);font-weight:700;color:var(--title)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards > thead {display:none!important}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-columns="2"] tbody tr>[data-column]::before {content:attr(data-column)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards tr>[data-row-title-detail] {grid-column:1/-1}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid tr[data-group-band]>td {background:var(--table-head);font-weight:700}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .drug-dose-pair {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;padding-block:6px;border-block-end:1px solid var(--grid-line)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .drug-dose-pair:last-child {border-block-end:0}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .paired-name {font-weight:600}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .paired-route {font-size:var(--type-small);color:var(--muted);margin-block:4px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .paired-multiple>.paired-name {grid-column:1/-1}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .paired-value small {display:block;color:var(--muted);font-size:var(--type-small)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid td[data-paired-fields] .row-band {display:block;padding:7px 8px;background:var(--table-head);margin:0 0 4px}
+
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-name {background:var(--pale)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.reading-notes-table {margin-block-start:6px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.reading-notes-table:not(:has(.printed-notes:not([hidden]))) {display:none}
+
+body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 9px;border-inline-start:2px solid var(--amber);color:var(--ink);background:var(--amber-bg);font:400 13px/1.45 var(--ui)!important}
+body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}

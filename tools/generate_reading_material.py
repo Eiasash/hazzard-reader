@@ -300,6 +300,13 @@ def reading_sections():
 
 def reading_material():
     target = ROOT/'data/reading-material.json'
-    target.write_text(json.dumps(reading_sections(),ensure_ascii=False,separators=(',',':'))+'\n',
+    sections = reading_sections()
+    placements = json.loads((ROOT/'data/reading-placements.json').read_text(encoding='utf-8'))
+    for chapter, entries in placements.items():
+        sections.setdefault(chapter, {})['placements'] = entries
+    doses = json.loads((ROOT/'data/reading-dose-notes.json').read_text(encoding='utf-8'))
+    for chapter, entries in doses.items():
+        sections.setdefault(chapter.rstrip('s'), {}).setdefault('doseNotes', {})[chapter] = entries
+    target.write_text(json.dumps(sections,ensure_ascii=False,separators=(',',':'))+'\n',
                       encoding='utf-8',newline='\n')
     return target

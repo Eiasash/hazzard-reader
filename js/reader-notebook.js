@@ -699,6 +699,22 @@ window.HazzardCreateNotebook=reader=>{
     });
     const date=({item})=>Number.isFinite(item.at)&&item.at>0?item.at:0;
     records.sort((a,b)=>date(b)-date(a));
+    // Numbered marks in one section keep their sequence at the most recent
+    // position of the run. Unnumbered marks retain creation-time order.
+    const runs=new Map();
+    for(const record of records){
+      if(!record.item.number||record.unplaced)continue;
+      const key=[record.ch,record.qid||record.heading||''].join(' ');
+      if(!runs.has(key))runs.set(key,[]);
+      runs.get(key).push(record);
+    }
+    for(const run of runs.values()){
+      if(run.length<2)continue;
+      const members=new Set(run),at=records.findIndex(r=>members.has(r));
+      const ordered=run.slice().sort((a,b)=>Number(a.item.number)-Number(b.item.number));
+      records.splice(at,0,...ordered);
+      for(let i=records.length-1;i>=at+ordered.length;i--)if(members.has(records[i]))records.splice(i,1);
+    }
     return new Map(records.map((record,position)=>[record,{
       position,chapterHeading:position===0||record.group!==records[position-1].group
     }]));

@@ -1023,7 +1023,10 @@ async function restoreLibrarySnapshot(libSnap,marksPromise){
 }
 function activeTab(){
   const pane=document.body.classList.contains('flashcards-open')?'flashcards':panel.open?panel.dataset.currentPane:null;
-  if((!pane||pane==='contents')&&currentView==='reader'&&['articles','drugs'].includes(cid)&&new URLSearchParams(location.search).get('via')==='practice')return 'practice';
+  if((!pane||pane==='contents')&&currentView==='reader'&&['articles','drugs'].includes(cid)){
+    const via=new URLSearchParams(location.search).get('via');
+    if(['home','practice','chapters','tools'].includes(via))return via;
+  }
   return pane&&pane!=='contents'?(['practice','syllabus','flashcards'].includes(pane)?'practice':['notebook','backup'].includes(pane)?'notebook':['whatsNew','cram'].includes(pane)?'home':pane==='tools'?'tools':'reading'):$('#statsViewport')?'practice':currentView==='library'||cid==='drugs'&&currentView==='reader'?'chapters':currentView==='desk'?'home':['mock','bank'].includes(cid)?'practice':chapterScreen()?'chapters':'home';
 }
 function tabVisitKey(){
@@ -2621,6 +2624,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(media?.dialog?.open&&url.href!==media.dialogURL)media.dialog.close();
   const requested=url.href;router.canonical(url);
   const params=url.searchParams;
+  if(params.get('chapter')==='drugs'&&!params.has('via')&&priorURL&&cid!=='drugs'){
+    const tab=activeTab();
+    if(['home','practice','chapters','tools'].includes(tab)){params.set('via',tab);HazzardScreenResume.keep({},url);}
+  }
   if(!url.hash&&params.get('resume')==='1'&&params.size===2&&studyPlaceMoves[params.get('chapter')]?.chapter){
     await followMovedPlace(params);
     if(!isCurrent())return;
