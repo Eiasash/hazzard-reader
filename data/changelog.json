@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v998",
+      "date": "2026-12-25",
+      "changes": [
+        "14 new questions with an electrocardiogram to read, among them right ventricular infarction, pericarditis, hypokalemia, bundle branch block and heart block. 30 explanations follow newer guideline editions."
+      ]
+    },
+    {
       "version": "v997",
       "date": "2026-12-25",
       "changes": [
