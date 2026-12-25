@@ -386,7 +386,7 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 | Efficacy in mCRPC | Proven superior to other bisphosphonates. The median time to the first SRE was 17.1 months. | It delayed the first SRE longer, to a median of 20.7 months. Overall survival was similar. |
 | Renal rules | Reduce the dose for a clearance of 30 to 60 mL/min (3.5, 3.3 or 3.0 mg). Check creatinine before each dose. It is not recommended in severe renal impairment. | It can cause severe or fatal hypocalcemia. The risk rises with creatinine clearance below 30 mL/min or on dialysis (Xgeva label). Chronic kidney disease-mineral and bone disorder (CKD-MBD) markedly raises the risk (Prolia label). |
 | Supportive measures | Hold for creatinine rise ≥ 0.5 mg/dL (44 µmol/L) or ≥ 1.0 mg/dL (88 µmol/L) if baseline abnormal; daily calcium 500 mg, vitamin D 400 IU | Correct hypocalcemia first; give calcium and vitamin D; monitor calcium closely in early weeks |
-| Osteonecrosis of the jaw | About 1% in the head-to-head trial. Examine the teeth before starting. | About 2% in the head-to-head trial. Avoid invasive dental procedures. |
+| Osteonecrosis of the jaw | About 1% in the head-to-head trial. Send the patient to the dentist before starting. | About 2% in the head-to-head trial. Avoid invasive dental procedures. |
 
 > Current practice (not the book): Exam: renal insufficiency rules out zoledronic acid; denosumab is safe. Now: zoledronic acid in a lower dose at creatinine clearance 30 to 60 mL/min, none below. Denosumab below 30 mL/min or on dialysis risks severe hypocalcemia. <span class="study-source-link">— zoledronic acid 4 mg and Xgeva labels, 2026</span>
 
@@ -430,7 +430,7 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 | Testosterone below 50 ng/dL (1.7 nmol/L) | This castrate level defines castration-resistant prostate cancer. | — |
 | 500 mg and 400 IU | Hazzard's daily calcium and vitamin D on ADT. Current practice: calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU daily. | — |
 | 2%–3% per year | Hip and spine bone density loss early on ADT | — |
-| Below 30 mL/min | Below this creatinine clearance, denosumab risks severe hypocalcemia (drug label). The label also advises against zoledronic acid in severe renal impairment. Hazzard says any renal insufficiency rules out zoledronic acid. Hazzard also calls denosumab safe. | — |
+| Below 30 mL/min | Below this creatinine clearance, denosumab risks severe hypocalcemia (drug label). The label of zoledronic acid advises against it in severe renal impairment. Hazzard says any renal insufficiency rules out zoledronic acid. Hazzard also calls denosumab safe. | — |
 | 1 to 10 fractions | Most palliative radiation for bone pain is given in this range, and 80% to 90% of patients get durable relief. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a> · EAU prostate cancer guideline 2026 (active surveillance follow-up)</p>

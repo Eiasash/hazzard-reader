@@ -15,7 +15,7 @@ Normal breathing requires the heart and lungs to work together. Four structures 
 
 Lung growth continues after birth into young adulthood. Peak capacity usually sits well above resting breathing needs. Pulmonary function declines gradually from the fourth decade of life. This decline affects oxygenation, ventilation, and infection defense.
 
-Normal age-related decline often never causes symptomatic lung disease. Dyspnea, lower exercise capacity and death can follow. Adults either start from a **reduced peak** in early life or face accelerated decline from cumulative injury. Much chronic obstructive pulmonary disease (COPD) arises in adults who never reached optimal early-life lung function.
+Normal age-related decline often never causes symptomatic lung disease. When injuries add up, the lung ages faster, and dyspnea, lower exercise capacity and death can follow. Adults either start from a **reduced peak** in early life or face accelerated decline from cumulative injury. Much chronic obstructive pulmonary disease (COPD) arises in adults who never reached optimal early-life lung function.
 
 Evaluating an older adult's lungs requires weighing childhood development, cumulative injury, and drivers of faster decline. New dyspnea warrants checking the airways, parenchyma, respiratory muscles, chest wall, and heart. Immune aging fuels inflammation while blunting antigen responses, making four preventive measures essential:
 

@@ -75,7 +75,11 @@ By contrast, **acquired hemophilia A (AHA)** is a rare autoimmune bleeding disor
 
 Up to 50% of AHA cases have no identifiable cause. Other cases reflect malignancy, autoimmune disease, or pregnancy. Suspect AHA in older adults without trauma or prior bleeding who develop acute bleeding with an isolated prolonged aPTT. Bleeding affects subcutaneous tissue, muscle, or the gastrointestinal (GI) tract, whereas hemarthrosis is rare.
 
-Delayed diagnosis carries **mortality exceeding 20%**. Mixing studies with normal pooled plasma fail to correct after incubation at 37 °C. Treatment pairs immunosuppression with one of three bypassing agents:
+Delayed diagnosis carries **mortality exceeding 20%**. Mixing studies with normal pooled plasma fail to correct after incubation at 37 °C.
+
+
+
+Treatment must stop the bleeding and remove the antibody with immunosuppression. For the bleeding, give a bypassing agent (aPCC or recombinant FVIIa) or a porcine factor VIII, which does not bypass:
 
 - Activated prothrombin complex concentrate (aPCC)
 - Recombinant FVIIa
@@ -370,7 +374,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 | 5–14 days | Heparin-induced thrombocytopenia (HIT) typically starts this long after heparin is begun. | <span class="exam-chip">2022</span> |
 | Heart rate over 100 | In the Wells pulmonary embolism (PE) score it gives 1.5 points. Signs of deep vein thrombosis (DVT) give 3 points. An alternative diagnosis less likely than PE also gives 3 points. | <span class="exam-chip">2021</span> |
 | Padua points | Previous venous thromboembolism (VTE) scores 3. Cancer also scores 3. Immobility for 3 days or more scores 3. Trauma or surgery in the last month scores 2. | <span class="exam-chip">2021</span> |
-| Under 24 hours or over 2 weeks | In drug-induced thrombocytopenia, a fall within 24 hours means an antibody was already there, and one after more than 2 weeks means marrow suppression. | — |
+| Under 24 hours or over 2 weeks | In drug-induced thrombocytopenia, a fall within 24 hours means an antibody was already there, and one after more than 2 weeks means marrow suppression or a new antibody (primary alloimmunization). | — |
 | Below 100 × 10⁹/L | An isolated platelet count this low defines primary immune thrombocytopenia (ITP). | — |
 | Below 30 × 10⁹/L | In newly diagnosed ITP with no bleeding or minor bleeding, steroids are started below this count. | — |
 | 0.5–2.0 mg/kg a day | The first-line prednisone dose in ITP. The other choice is dexamethasone 40 mg a day for 4 days. | — |

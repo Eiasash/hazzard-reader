@@ -11336,7 +11336,7 @@
           {
             "title": "",
             "items": [
-              "Cholinergic deficits are far more severe in Alzheimer disease than in normal aging, and differ in quality. Muscarinic agonists activate guanosine triphosphate (GTP)-binding proteins poorly.",
+              "Cholinergic deficits are far more severe in Alzheimer disease than in normal aging, and differ in quality. In Alzheimer disease, muscarinic agonists activate guanosine triphosphate (GTP)-binding proteins poorly.",
               "Striatal dopamine, transporters and D2 sites fall with age, likely explaining older adults' extrapyramidal sensitivity to dopamine blockers.",
               "Norepinephrine may rise while serotonin may fall; gamma-aminobutyric acid (GABA) interneurons are typically spared in Alzheimer disease."
             ]
@@ -11347,7 +11347,7 @@
       },
       {
         "title": "Neuroendocrine and choroid aging",
-        "mnemonic": "Stress steroids hurt the hippocampus. Estrogen is unproven.",
+        "mnemonic": "Stress steroids make the hippocampus more vulnerable. Estrogen is unproven.",
         "page": "843–844",
         "groups": [
           {
@@ -16676,7 +16676,7 @@
       },
       {
         "title": "Systolic pressure primacy",
-        "mnemonic": "The higher category wins. Pulse pressure may outweigh both.",
+        "mnemonic": "Systolic counts more than diastolic, and the higher category wins. Pulse pressure may outweigh both.",
         "page": "1220–1222",
         "groups": [
           {
@@ -16967,7 +16967,7 @@
             "title": "",
             "items": [
               "From 65 to 79, start treatment at 140/90 in the clinic or 135/85 at home. An older person who is independent and has no dementia is treated the same way. Aim below 130/80 if it is tolerated, but not below 120/60. Start with a combination of drugs.",
-              "From age 80, treatment starts at a systolic pressure of 160. This holds without kidney or heart disease or an earlier stroke. Start with one drug. Aim first for 140 to 150. Then 130 to 139 may follow if tolerated, with care when the diastolic is below 60.",
+              "From age 80, treatment starts at a systolic pressure of 160. This holds without kidney or heart disease or an earlier stroke. The summary of the paper gives 140 to 160, depending on frailty and other illnesses. Start with one drug. Aim first for 140 to 150. Then 130 to 139 may follow if tolerated, with care when the diastolic is below 60.",
               "With partial dependence in daily activities, start above 160. Aim for 140 to 150. With marked dependence and cognitive decline, decide for each patient. In dementia aim for about 140–150/70–80, and check the standing pressure."
             ]
           }
@@ -20104,7 +20104,7 @@
       },
       {
         "title": "CRC biologics and MSI",
-        "mnemonic": "Bevacizumab clots. An early rash is good news.",
+        "mnemonic": "Bevacizumab clots. With cetuximab or panitumumab, an early severe rash is good news.",
         "page": "1443–1445",
         "groups": [
           {
@@ -20231,7 +20231,7 @@
       },
       {
         "title": "Esophageal cancer",
-        "mnemonic": "Age alone does not bar surgery, but complications rise.",
+        "mnemonic": "Age alone does not bar surgery, but a complication lowers survival at 1 year.",
         "page": "1449–1450",
         "groups": [
           {
@@ -20896,7 +20896,7 @@
       },
       {
         "title": "Thrombocytopenia, ITP, and drug timing",
-        "mnemonic": "Hours mean old antibodies, days mean recall, weeks mean marrow.",
+        "mnemonic": "Hours mean old antibodies, days mean recall, weeks mean marrow or new antibodies.",
         "page": "1513–1515",
         "groups": [
           {
