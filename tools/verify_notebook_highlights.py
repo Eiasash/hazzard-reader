@@ -16,7 +16,7 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 
 # Older releases expand the quote. In the chapter archive the full saved words
-# are already in the link. Open its group and inspect the removal menu without deleting.
+# are already in the link. Open its group and see that the row has its waste bin, without using it.
 ROWS = r"""(rows, saved) => {
   const seen=new Set(), errors=[], changed=[], links={}, archived={};
   for(const row of rows){
@@ -37,10 +37,10 @@ ROWS = r"""(rows, saved) => {
       const heading=archive?.querySelector(':scope > summary .nb-heading')||row.closest('ul').previousElementSibling;
       const button=row.querySelector('button.nb-quote');
       const place=row.querySelector('a.nb-original-place[data-original-place]');
-      const menu=row.querySelector('button.nb-row-actions[aria-haspopup="dialog"]');
+      const remove=row.querySelector('button.nb-row-actions[aria-label^="Remove "]');
       if(heading?.textContent!=='Saved text from an earlier version'||
           !place?.innerText.trim()||!place.getClientRects().length||
-          (archive?!menu?.getClientRects().length:!button?.getClientRects().length||!row.querySelector('.nb-quiet-remove'))){
+          (archive?!remove?.getClientRects().length:!button?.getClientRects().length||!row.querySelector('.nb-quiet-remove'))){
         errors.push(id);continue;
       }
       const url=new URL(place.href);
@@ -55,10 +55,6 @@ ROWS = r"""(rows, saved) => {
         if(original?.textContent!==saved[id].text || !original.getClientRects().length ||
             archive.parentElement.lastElementChild!==archive ||
             getComputedStyle(original).whiteSpace==='nowrap')errors.push(id);
-        menu.click();
-        const sheet=document.getElementById(menu.getAttribute('aria-controls'));
-        if(!sheet?.open||!sheet.querySelector('[data-remove]')?.getClientRects().length)errors.push(id);
-        sheet?.close();
         changed.push(id);
         continue;
       }
