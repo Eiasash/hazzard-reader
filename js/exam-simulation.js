@@ -207,7 +207,7 @@ window.HazzardSimulation = (() => {
     function reviewTargetFor(q){
       const refEntry=examRefs?.questions?.[HazzardMCQ.currentId(q.id)]||examRefs?.questions?.[q.id];
       const resolved=window.HazzardEvidence?.resolveReferenceTarget?.(q,refEntry,tocChapters,null);
-      return {...resolved,sourceChapter:q.chapter,refEntry};
+      return {...resolved,sourceChapter:q.chapter,...HazzardEvidence.questionReading(q,resolved,studyPassages,harrisonSummaries,refEntry)};
     }
     function linkifyReviewReferences(q,target){
       HazzardMCQ.sourceLine(host,target);
@@ -301,16 +301,6 @@ window.HazzardSimulation = (() => {
       const missed=questions(s,all).filter((q,i)=>s.flags.includes(s.ids[i])||(scored(q,s.sitting)&&!scoreAccepted(q,s.sitting).includes(s.answers[s.ids[i]])));
       return HazzardMCQ.pick('ready',{rows:missed,allowDue:false}).map(q=>q.id);
     }
-    function summaryURL(q,target){
-      const chapter=String(q.chapter||target.readChapter||'');
-      const summary=HazzardEvidence.summaryTarget(q,{chapters:[target.readChapter,chapter,...(target.parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean),...(target.parsed?.pdfChapters||[])],readPage:target.readPage||0,
-        pages:[...new Set([...(target.readPage?[target.readPage]:[]),...(target.parsed?.pageSet||[])])],passages:studyPassages,harrison:harrisonSummaries,ref:target.refEntry});
-      if(summary||/^\d+$/.test(chapter))return summary;
-      if(/^ima-harrison-/.test(chapter))return examRefs?.harrisonCards?.includes(chapter)
-        ?'?chapter=articles&examBack=1&lawCard='+encodeURIComponent(chapter)+'#law-card-'+encodeURIComponent(chapter):'';
-      if(target.readHref&&/[?&]chapter=(laws?|articles)\b/.test(target.readHref))return target.readHref;
-      return '';
-    }
     function chapterResults(s){
        const groups=new Map(),titles=Object.fromEntries(tocChapters.map(c=>[c.chapter,c.title])),blank=blankSubmission(s);
       for(const [i,q] of questions(s,all).entries()){
@@ -320,7 +310,7 @@ window.HazzardSimulation = (() => {
         const group=groups.get(key),answer=s.answers[s.ids[i]],right=counts&&scoreAccepted(q,s.sitting).includes(answer),skipped=answer===undefined;
         if(skipped)group.unanswered++;
         if(counts){group.total++;if(right)group.correct++;else if(skipped)group.skipped++;}
-        group.rows.push({q,i,outcome:!counts?'Not scored':skipped?'Unanswered':right?'Correct':'Missed',href:summaryURL(q,target)});
+        group.rows.push({q,i,outcome:!counts?'Not scored':skipped?'Unanswered':right?'Correct':'Missed',href:target.readingHref,summary:!!target.studyHref});
       }
       const wrong=g=>g.total-g.correct-g.skipped;
       const scoreRate=g=>g.total?g.correct/g.total:Infinity;
@@ -329,7 +319,7 @@ window.HazzardSimulation = (() => {
       const render=g=>{
         // Keep the clinical title as the sort key when chapter names overlap across books.
         const heading=HazzardMCQ.chapterLabel(g.rows[0].q,titles,{withSource:true})||g.title;
-        const entries=g.rows.map(({q,i,outcome,href})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">'+(outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○')+' Q'+(i+1)+' · '+outcome+'</button>'+(href&&(outcome==='Missed'||outcome==='Unanswered')?'<a href="'+esc(href)+'">Chapter summary</a>':'')+'</li>').join('');
+        const entries=g.rows.map(({q,i,outcome,href,summary})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">'+(outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○')+' Q'+(i+1)+' · '+outcome+'</button>'+(href&&(outcome==='Missed'||outcome==='Unanswered')?'<a href="'+esc(href)+'">'+(summary?'Chapter summary':'Read passage')+'</a>':'')+'</li>').join('');
         const quick=/^\d+$/.test(g.key)||g.key==='law'?'?chapter='+g.key+'s&amp;focus=revision':g.key==='articles'?'?chapter=articles':'';
          return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(heading)+'</span><span>'+(blank?g.unanswered+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(quick?'<a href="'+quick+'">Revision</a>':'')+'<ul>'+entries+'</ul></details>';
       };
@@ -480,7 +470,7 @@ window.HazzardSimulation = (() => {
           const q=questions(s,all)[s.position],target=reviewTargetFor(q);
           linkifyReviewReferences(q,target);
           HazzardMCQ.finishExplanation(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),
-            {accepted:scoreAccepted(q,s.sitting),summary:summaryURL(q,target),highlights:true});
+            {accepted:scoreAccepted(q,s.sitting),summary:target.studyHref,highlights:true});
           restoreSourceLink(host,q);
         }
         if(host.querySelector('.mcq-question'))window.HazzardTables?.question(host,questions(s,all)[s.position]);
@@ -515,7 +505,7 @@ window.HazzardSimulation = (() => {
           setup=reviewing=gridOpen=false;gridFilter='all';resultPlace=null;error='';host.scrollTop=0;}catch(e){error=HazzardHealth.plain(e,HazzardHealth.trouble.examStart);}finally{busy=false;render();}
     });
     listen(host,'click',async e=>{
-      const b=e.target.closest('button');if(!b||b.disabled||busy)return;const action=b.dataset.sim,y=host.scrollTop;
+      const b=HazzardMCQ.questionButton(e.target);if(!b||b.disabled||busy)return;const action=b.dataset.sim,y=host.scrollTop;
        if(b.dataset.examSitting){
          // The latest paper opens its score from the list. Sit again opens the same
          // start card as older papers. Only an explicit Start exam creates a new attempt.

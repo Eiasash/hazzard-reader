@@ -42,6 +42,36 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     const atom = `(?:${bracketed}|${quoted}|${minus}|${tail}|${token}%?)`;
     return latinPattern=new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*`, 'gu');
   }
+  // Join only one result at a time. A single Latin isolate in a Hebrew
+  // sentence can hold several different tests, and a Hebrew unit may be
+  // just outside the isolate. Keep the printed text and emphasis intact.
+  const labName=String.raw`(?:albumin(?:\/creatinine)?|creatinine|glucose|sodium|potassium|bicarbonate|chloride|calcium|magnesium|phosph(?:ate|orus)|ferritin|hemoglobin|haemoglobin|lactate|urea|bilirubin|troponin|TSH|FT4|T4|CRP|CK|PTH|B12|HbA1c|Hb|BUN|e?GFR|WBC|PLT|Na|K|Cl|Ca|LDL|HDL|MCV|INR)`;
+  const labUnit=String.raw`(?:%|(?:[munpfµμ]?(?:g|mol|[il]?U|eq|osm|L)|gr)\/(?:[mdµμ]?L|kg|g[r]?|min(?:\/1\.73[ \t]*m[²2])?)|(?:[x×][ \t]*10[³⁶]?[ \t]*)?\/[µμ]L|mm[ \t]*Hg|\u05de["\u05f4]\u05d2\/\u05d3["\u05f4]\u05dc|\u05e1["\u05f4]\u05de²|\u05e0\u05de\u05d5\u05dc\/\u05dc)`;
+  const labResult=new RegExp(String.raw`(?<![\p{L}\p{N}])(?:[A-Za-z\u05d0-\u05ea][a-z0-9\u05d0-\u05ea+/]{0,25}[ \t]*=[ \t]*|${labName}[ \t]+(?:is[ \t]+)?)[<>≤≥]?[\-−]?\d+(?:[.,/]\d+)*(?:[ \t]*${labUnit})?`,'giu');
+  function keepLabResults(box){
+    for(const row of box.querySelectorAll('p,li,td,th')){
+      if(row.querySelector('p,li,td,th'))continue;
+      const matches=[...row.textContent.matchAll(labResult)];
+      if(!matches.length)continue;
+      const walker=proseWalker(row),nodes=[];let offset=0;
+      while(walker.nextNode()){
+        const node=walker.currentNode;
+        nodes.push({node,start:offset,end:offset+node.length});offset+=node.length;
+      }
+      for(const hit of matches.reverse()){
+        const end=hit.index+hit[0].length;
+        const a=nodes.find(n=>n.end>hit.index),b=nodes.find(n=>n.end>=end);
+        // Never split a Markdown choice heading. Its printed option is
+        // rendered independently below and receives its own result grouping.
+        if(!a||!b||a.node.parentElement.closest('strong')!==b.node.parentElement.closest('strong'))continue;
+        const range=new Range(),group=document.createElement('span');
+        range.setStart(a.node,hit.index-a.start);
+        range.setEnd(b.node,end-b.start);
+        group.className='mcq-lab-result';
+        group.append(range.extractContents());range.insertNode(group);
+      }
+    }
+  }
   function rich(value, {stem = false, explanation = false} = {}) {
     const box = document.createElement('div');
     const decoder = document.createElement('textarea');
@@ -284,6 +314,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       const source=text=>{const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-source-title';bdi.textContent=text;return bdi;};
       block.replaceChildren(document.createTextNode(match[1]),source(match[2]),document.createTextNode(' \u00b7 '),source(match[3]));
     }
+    if(/\d/.test(text))keepLabResults(box);
     return box.innerHTML;
   }
   function boldLabResults(text){
@@ -341,6 +372,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     };
     if(!table||!table.span||!q.q.includes(table.span))return stem(table?q.q:boldLabResults(q.q));
     const at=q.q.indexOf(table.span);
+    // Preserve merged assessment rows and side-by-side patient comparisons.
+    const results=!table.groups&&table.header.length<=4?' data-lab-results':'';
     const cell=value=>table.direction==='rtl'?rich(value):String(value).split(/(\d+(?:[.,]\d+)*(?:\s*[-\u2013\u2212]\s*\d+(?:[.,]\d+)*)?)/g).map((part,i)=>i%2?'<span class="mcq-lab-number">'+escape(part)+'</span>':escape(part)).join('');
     let start=0;
     const body=(table.groups||[table.rows.length]).map(size=>{
@@ -351,7 +384,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         return '<td>'+(table.header[i]?.startsWith('Value')?'<strong>'+cell(v)+'</strong>':cell(v))+'</td>';
       }).join('')+'</tr>').join('')+'</tbody>';
     }).join('');
-    return stem(q.q.slice(0,at))+'<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="'+escape(table.caption||'Laboratory results')+'"><table class="mcq-lab-table" dir="'+(table.direction==='rtl'?'rtl':'ltr')+'"><thead><tr>'+table.header.map(h=>'<th scope="col">'+cell(h)+'</th>').join('')+'</tr></thead>'+body+'</table></div>'+stem(q.q.slice(at+table.span.length));
+    return stem(q.q.slice(0,at))+'<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="'+escape(table.caption||'Laboratory results')+'"><table class="mcq-lab-table"'+results+' dir="'+(table.direction==='rtl'?'rtl':'ltr')+'"><thead><tr>'+table.header.map(h=>'<th scope="col">'+cell(h)+'</th>').join('')+'</tr></thead>'+body+'</table></div>'+stem(q.q.slice(at+table.span.length));
   }
   // Retain the full, ordered image list for offline and saved sessions. Only
   // the diagnostic images belong above the choices. Teaching figures follow

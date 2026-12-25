@@ -6,7 +6,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     mountQuestionControls,drillTier,emptyLog,escape,failedNotes,generated,isAnnulledOfficial,
     grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,samePaper,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
-    preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
+    preview,bindSourceReturn,questionWindow,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,
     stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
@@ -54,7 +54,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        attemptRoute+(todayMode?':'+(reviewBatch?.day||HazzardReview.day()):''),previousRoute);
      const directoryRun=!mockMode&&!todayMode&&params.has('startPractice');
     let preferredVariant=params.get('q');
-     const bonusMode=todayMode&&params.get('bonus')==='1';
+     let bonusMode=todayMode&&params.get('bonus')==='1';
      const quickMode=todayMode&&!bonusMode&&params.get('quick4')==='1';
      let quickIds=null;
      // Clear overdue: a Bonus set of every overdue review (HazzardReview.overdueBatch), answers counted as Today's.
@@ -120,7 +120,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      function persistTodaySession(){
        if(!todayMode)return;
        const stored=!bonusMode&&todaySession(),same=stored?.run===todayRun?.run?stored:null;
-       const quick4=quickIds?{ids:quickIds,activeId:todayActive}:same?.quick4;
+       const quick4=quickIds?{ids:quickIds,activeId:todayActive}:bonusMode?history.state?.todaySession?.quick4:same?.quick4;
        const session={day:reviewBatch?.day||HazzardReview.day(),activeId:quickMode?same?.activeId||null:todayActive,newIds:todayNewIds,
          ...(quick4?{quick4}:null),
          answers:{...(todayRun?reviewBatch.answers:null),...Object.fromEntries(todayNewAnswers)},misses:Object.fromEntries(todayMisses),
@@ -433,21 +433,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
     function resolveReadingTargets(q){
       if(!q)return null;
-      const ref=evidence.questions[q.id],practice=practicePage(q);
+      const ref=q.officialReference||evidence.questions[q.id],practice=practicePage(q);
       const resolved=HazzardEvidence.resolveReferenceTarget(q,ref,bookChapters,practice);
-      const {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks}=resolved;
-      const assigned=ref?.chapters?.length?ref.chapters.map(String):(q.chapter!=null?[String(q.chapter)]:[]);
-      const isArticleItem=q.source!=='harrison-rq'&&(q.chapter==='articles'||/^ima-harrison-/.test(String(q.chapter||''))||(articleIds.has(q.id)&&!(ref?.chapters?.length)&&!(q.kind==='practice'&&/^\d+$/.test(String(q.chapter??'')))));
-      const parsedChapters=(parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean);
-      const studyCandidates=q.requiredCard?[]:[readChapter,studyChapter(q),...assigned,...parsedChapters,...(parsed?.pdfChapters||[])].filter(c=>/^\d+$/.test(String(c))&&evidence.study[c]);
-      let studyHref=HazzardEvidence.summaryTarget(q,{chapters:studyCandidates,readPage,pages:[...new Set([...(readPage?[readPage]:[]),...(parsed?.pageSet||[])])],
-        passages:evidence.studyPassages||{},harrison:harrisonSummaries,ref});
-      let studyLabel=studyHref.includes('#study-target')?'Summary passage':'Chapter summary';
-      // Keep the directory for Saved reading. Only questionLinks can identify
-      // the law or article lesson behind an otherwise unanchored reference.
-      if(!studyHref&&!readHref&&(q.chapter==='law'||lawIds.has(q.id)))studyHref='?chapter=laws&examBack=1';
-      if(!studyHref&&isArticleItem){studyHref='?chapter=articles&examBack=1';studyLabel='Chapter summary';}
-      return {sourceChapter:q.chapter,readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks,studyHref,studyLabel,supportOnly:!!practice?.support};
+      const reading=HazzardEvidence.questionReading(q,resolved,evidence.studyPassages,harrisonSummaries,ref);
+      return {...resolved,...reading,sourceChapter:q.chapter,supportOnly:!!practice?.support};
     }
     // A finish-card list (saved topics, Missed) shows its first three entries and a Show all control for the rest.
     const firstRows=3;
@@ -465,15 +454,22 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       };
       list.after(all);
     }
-    // Today's finish card: one row per chapter with a question saved today, newest first, each opening the Chapter summary
-    // target of its newest saved question (the explanation's own link, without its Back to question bar).
-    function showSavedReading(host,saved){
+    // Keep the newest usable link in each chapter. A saved question without
+    // a relevant passage remains in Saved even when it has no reading row.
+    async function showSavedReading(host,saved){
       const byId=new Map(items.map(q=>[currentId(q.id),q])),found=saved.map(r=>({...r,q:byId.get(r.id)})).filter(r=>r.q);
-      const paint=()=>{
-        if(!host.isConnected)return;
+      try{
+        const need=found.map(r=>r.q).filter(q=>!HazzardQuestionData.ready(q));
+        if(need.length)await HazzardQuestionData.hydrate(need);
         const groups=new Map();
-        for(const r of found){
-          const href=resolveReadingTargets(r.q)?.studyHref;if(!href)continue;
+        for(const {q} of found){
+          if(!host.isConnected)return;
+          let href=resolveReadingTargets(q).readingHref;
+          if(!href&&(q.chapter==='law'||q.chapter==='articles'||q.requiredCard||lawIds.has(q.id)||articleIds.has(q.id))){
+            if(!window.HazzardLawCards)await HazzardLoadScript('js/law-cards.js');
+            href=await HazzardLawCards.questionLesson(q.id);
+          }
+          if(!href)continue;
           const url=new URL(href,location.href),key=(url.searchParams.get('chapter')||'').replace(/^(\d+|law)s$/,'$1');
           if(!key)continue;
           url.searchParams.delete('examBack');
@@ -486,10 +482,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         }
         host.innerHTML=[...groups].map(([key,g])=>'<a href="'+escape(g.href)+'"><span><bdi>'+escape(window.HazzardChapterLabel?.(key)||key)+'</bdi><small> · '+g.count+' saved</small></span></a>').join('');
         showFirst(host);
-      };
-      const need=found.map(r=>r.q).filter(q=>!HazzardQuestionData.ready(q));
-      if(!need.length){paint();return;}
-      HazzardQuestionData.hydrate(need).then(paint).catch(()=>{if(host.isConnected)host.innerHTML='<p class="meta" role="alert">'+HazzardHealth.trouble.savedTopics+'</p>';});
+      }catch{if(host.isConnected)host.innerHTML='<p class="meta" role="alert">'+HazzardHealth.trouble.savedTopics+'</p>';}
     }
     function syncCompanionMetadata(q){
       const targets=(q&&!timedRun())?resolveReadingTargets(q):null;
@@ -503,22 +496,18 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(host.querySelector('[data-bank-id]')?.dataset.bankId!==questionId)return;
         const explanation=host.querySelector('.mcq-explanation');
         if(!explanation)return;
-        const zoom=parseFloat(getComputedStyle(document.documentElement).zoom)||1;
-        const hostRect=host.getBoundingClientRect();
-        let visibleTop=hostRect.top;
-        const headerEl=document.getElementById('chapterHeader');
-        if(headerEl){
-          const hr=headerEl.getBoundingClientRect();
-          if(hr.height>0&&hr.bottom>visibleTop&&hr.top<hostRect.bottom)visibleTop=Math.max(visibleTop,hr.bottom);
-        }
-        const footer=host.querySelector(':scope > .mcq-actions');
-        let visibleBottom=footer?.getBoundingClientRect().top??hostRect.bottom;
-        const vv=window.visualViewport;
-        if(vv)visibleBottom=Math.min(visibleBottom,vv.offsetTop+vv.height);
-        const tabs=document.getElementById('appTabs');
-        if(tabs&&!tabs.hidden&&getComputedStyle(tabs).display!=='none'){
-          const tr=tabs.getBoundingClientRect();
-          if(tr.height>0&&tr.top<visibleBottom&&tr.bottom>visibleTop)visibleBottom=Math.min(visibleBottom,tr.top);
+        const {zoom,visibleTop,visibleBottom}=questionWindow(host);
+        const picked=explanation.querySelector('.mcq-option-explanation.picked');
+        if(picked){
+          const reason=picked.querySelector('.mcq-option-rationale')||picked;
+          const rect=reason.getBoundingClientRect();
+          const line=parseFloat(getComputedStyle(reason).lineHeight)||22;
+          // Scroll just enough for the first lines. A long stem, preamble or
+          // list of choices may put the selected row above the visible area.
+          const bottom=Math.min(rect.bottom,rect.top+3*line*zoom)+6*zoom;
+          const delta=(bottom-visibleBottom)/zoom;
+          if(delta>0){host.scrollTop+=Math.ceil(delta);saveView();}
+          return;
         }
         const firstContent=explanation.querySelector('.mcq-mixed > p, .mcq-mixed > h1, .mcq-mixed > h2, .mcq-mixed > h3, .mcq-mixed > ul, .mcq-mixed > ol, .mcq-mixed > div')||explanation;
         const neededBottom=firstContent.getBoundingClientRect().top+44*zoom;
@@ -720,14 +709,16 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       return HazzardMCQ.todayOrder(dueQs,newQs);
     }
+    function quickDraw(rows){
+      return pick('quickFour',{rows,review:inReviewBatch,done:doneInSet,next:reviewBatch.next});
+    }
     function chooseQuick(saved,restore=false){
       const rows=todayRows(),byId=new Map(rows.map(q=>[q.id,q]));
       const kept=Array.isArray(saved?.ids)?saved.ids.map(currentId).filter(id=>byId.has(id)).slice(0,4):[];
       if(kept.length&&(restore||kept.some(id=>!doneInSet(byId.get(id))))){
         quickIds=kept;todayActive=saved.activeId;
       }else{
-        quickIds=pick('quickFour',{rows,review:inReviewBatch,done:doneInSet});
-        if(!quickIds.length)quickIds=kept;
+        quickIds=quickDraw(rows);
         todayActive=quickIds[0]||null;
       }
     }
@@ -1129,10 +1120,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(fixedPractice&&!conceptsMode&&!conceptCardId&&(!q&&(todayMode||list.length))){
         syncCompanionMetadata(null);
          if(quickMode){
-           const result=setScore(list),more=todayRows().some(item=>!doneInSet(item));
-           HazzardSetComplete.mount(content,{title:list.length?'Quick 4 complete':'Today questions complete',
+           const result=setScore(list),more=quickDraw(todayRows()).length;
+           HazzardSetComplete.mount(content,{title:list.length?'Quick 4 complete':bonusMode?HazzardHealth.trouble.emptyBank:'Today questions complete',
              score:list.length?result.right+' / '+list.length+' right':'',
-             steps:[more?{label:'Four more',attrs:'data-mcq="quick-more"'}:null,
+             steps:[more?{label:more===4?'Four more':more+' more',attrs:'data-mcq="quick-more"'}:null,
                {label:'Done',href:'?home=1',back:true}],bar:!!list.length});
            mountQuestionControls(host);saveView();return;
          }
@@ -1265,7 +1256,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        const meter=savedOnly?'<progress class="question-position" max="'+list.length+'" value="'+(position+1)+'" aria-label="Question position"></progress>':'';
         const navigator=todayMode?'':meter+listButton(navigatorLabel);
         const name=questionTopic(q),topicLabel=name===collectionName()||name===chapterTitles[chapter]?'':name;
-        const nextDisabled=(!state.checked&&(bonusMode||weakTopic&&position===list.length-1))||
+        const soleBlank=fixedPractice&&!directoryPick&&!state.checked&&list.every((item,i)=>i===position||doneInSet(item));
+        const nextDisabled=soleBlank||(!state.checked&&(bonusMode||weakTopic&&position===list.length-1))||
           (!fixedPractice&&!mockMode&&nextPosition(list)<0);
       const answerOptions=()=>optionRowsHTML({q,order,accepted,pick:state.checked?state.selected:undefined,shown,locked:shown,crossed:i=>crossed.has(q.id,i)});
       const last=shown&&state.checked?lastTimes.get(q.id):null;
@@ -1479,8 +1471,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       // Only grading and the list depend on the index. Let Save, Note, pictures
       // and crossing out go to their usual handlers even on a slow connection.
       page.addEventListener('click',event=>{
-        const option=event.target.closest('[data-option]'),list=event.target.closest('[data-mcq="navigate"]');
-        if(!option&&!list)return;
+        const option=HazzardMCQ.questionButton(event.target),list=event.target.closest('[data-mcq="navigate"]');
+        if(!option?.hasAttribute('data-option')&&!list)return;
         event.stopPropagation();event.preventDefault();
         if(list){
           early.list=true;
@@ -1556,12 +1548,17 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            // Today and Next questions draw new questions by topic (the weak half, then fewest answered topics).
            if(!overdueMode){await HazzardLoadScript('js/stats.js');todayTopicData=await HazzardStats.files();}
            if(lifetime.signal.aborted)return;
+           // A new Home tap after Today continues Next. Back and reload keep the
+           // round and result that belong to their own history entry.
+           if(quickMode)bonusMode=!!history.state?.bonusBatch?.next||
+             (!history.state?.reviewView&&publishTodayProgress(items).left===0);
            if(bonusMode){
              // The set open in this entry continues (a Bonus set from before Next questions included); otherwise
              // Overdue reviews takes every overdue review and Next questions draws a new set.
              // A link of its own (the app icon's Next questions) carries no set: the one still open goes on.
              const open=!overdueMode&&!history.state?.bonusBatch&&openNextSet?.();
-             if(open)HazzardScreenResume.keep({bonusBatch:open.state.bonusBatch,todaySession:open.state.todaySession,reviewView:open.state.reviewView});
+             if(open)HazzardScreenResume.keep({bonusBatch:open.state.bonusBatch,todaySession:open.state.todaySession,
+               reviewView:quickMode||open.state.todaySession?.quick4?null:open.state.reviewView});
              const saved=history.state?.bonusBatch;
              try{
                reviewBatch=overdueMode?(saved?.day===HazzardReview.day()&&saved.overdue?saved:pick('overdue',{items})):
@@ -1851,7 +1848,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const url=new URL(link.href,location.href),ch=url.searchParams.get('chapter');
         if(url.origin===location.origin&&ch&&/^(?:\d+s?|laws?|articles)$/.test(ch)){event.preventDefault();flushErrorRule();saveView();save();openPreview(url.href,host,link);return;}
       }
-      const button=event.target.closest('button');if(!button||!host.contains(button)||button.disabled)return;
+      const button=HazzardMCQ.questionButton(event.target);if(!button||!host.contains(button)||button.disabled)return;
       const action=button.dataset.mcq;
       if(action==='language'){
         if(!flushErrorRule())return;

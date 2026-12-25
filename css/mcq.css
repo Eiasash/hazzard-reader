@@ -48,6 +48,22 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 @media(max-width:480px){.mcq-lab-table :is(th,td){padding-inline:3px}}
 .mcq-lab-table[dir="rtl"]{text-align:right}
 .mcq-lab-number{white-space:nowrap}
+.mcq-lab-result{display:inline-block;inline-size:max-content;max-inline-size:100%;vertical-align:baseline}
+/* In a lab row the test, result and units can fit beside one another.
+   Let longer field labels and reference ranges wrap as whole fields. */
+@media(width < 700px){
+  body #mcqViewport .mcq-stem table.phone-records[data-lab-results] tbody tr{
+    display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.5em;padding-block:4px
+  }
+  body #mcqViewport .mcq-stem table.phone-records[data-lab-results] tbody tr>:is(th,td){
+    inline-size:auto!important;margin:0;overflow-wrap:anywhere
+  }
+  #mcqViewport table[data-lab-results] tbody tr>:is(th,td) p{display:inline}
+  #mcqViewport table[data-lab-results] tbody tr>th{order:-2}
+  #mcqViewport table[data-lab-results] tbody tr>[data-field="Value"]{order:-1}
+  #mcqViewport table[data-lab-results] tbody tr>:is([data-field="Value"],[data-field="Unit"])::before{content:none}
+  #mcqViewport table[data-lab-results] tbody tr>[data-field="Normal range"]{margin-inline-start:auto}
+}
 .mcq-lab-table[dir="rtl"] p{margin:0}
 .mcq-lab-scroll:has(.mcq-lab-table[dir="rtl"]){direction:rtl}
 .mcq-explanation :is(h1,h2,h3,h4,h5,h6){font:600 var(--type-body)/1.4 var(--ui);margin:12px 0 6px}

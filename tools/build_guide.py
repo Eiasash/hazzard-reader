@@ -153,7 +153,7 @@ def steps(page, url):
         page.wait_for_timeout(250)
 
     yield ('Start on Home',
-           'Tap Quick 4 for up to four questions from Today. Tap it again to continue an unfinished round. At the score, choose Four more if questions remain or Done to return Home. Resume opens your last chapter. Recently read lists earlier chapters. How to use this site reopens this guide, and What’s new shows recent changes.',
+           'Quick 4 starts or resumes a short round from Today. The score shows how many more you can take. Tap Done for Home. After Today, Quick 4 takes up to four new questions from Next. Resume opens your last chapter. Recently read lists earlier chapters. How to use this site reopens this guide, and What’s new shows recent changes.',
            558, [control('#homeQuick'), control('#homeGuide')])
 
     go('?practice=1')
@@ -176,7 +176,7 @@ def steps(page, url):
     cross=page.locator('#mcqViewport [data-cross]').nth(2)
     cross.wait_for()
     yield ('Answer a question',
-           'Tap the crossed circle to rule out a choice. Tap it again to undo. Choose your answer and scroll down to see why each choice is right or wrong. Tap Next to continue. On a computer, press the letter shown beside a choice, or its number. Enter goes on.',
+           'Tap the crossed circle to rule out a choice. Tap that choice or its circle to restore it. Tap the restored choice to answer. After a miss, the reason for your choice comes first. Tap Next to continue. On a computer, press the letter shown beside a choice, or its number. Enter goes on.',
            546, [cross])
 
     yield ('Save a question',
@@ -251,7 +251,7 @@ def steps(page, url):
     page.locator('#chapterResults .search-source').first.wait_for()
     page.wait_for_function("()=>{const s=document.querySelector('#chapterSearchStatus');return !s.hidden&&s.textContent.includes('matches')&&!s.textContent.includes('Searching')}")
     yield ('Search the reader',
-           'Open Chapters and enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open the passage. Use the filters to search in the book, summaries, questions or tables.',
+           'Open Chapters and enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open its passage in the tab shown. Use the filters to search in the book, summaries, questions or tables.',
            420, [control('#chapterSearch')])
 
     go('?chapter=43s&focus=revision')
