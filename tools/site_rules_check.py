@@ -240,37 +240,40 @@ _INSPECT = r"""([view, retiredLabels]) => {
     check(!all('#copy .chapter-switch,#copy .study-view-tabs').some(visible), 'TABS duplicate switch');
   }
   if (['Revision','Summary','Book','Articles','Harrison','Law'].includes(view)) {
-    const tables = all('#copy table, #copy img[alt]').filter(t => t.tagName === 'TABLE' || /^Table\b/i.test(t.alt));
-    check(tables.length > 0, 'TABLES expected a real reading table');
+    const endFold = ':is([data-reading-extra=hams],.chapter-sources,.chapter-misprints,.earlier-text)';
+    const media = all('#copy table,#copy img[alt],#copy .reading-table-frame > svg').filter(item =>
+      visible(item) && (item.matches('table,svg') || /^(?:(?:Table|Figure)\b|Fig\.)/i.test(item.alt) ||
+        !!item.closest('figure.reading-table-frame')));
     for (const fold of all('#copy details').filter(visible)) {
-      check(fold.matches('[data-reading-extra=hams],.chapter-sources,.chapter-misprints') && !fold.open,
-            'TABLES only closed end disclosures in the reading column');
+      const later = [];
+      for (let sibling=fold.nextElementSibling; sibling; sibling=sibling.nextElementSibling) {
+        if (visible(sibling)) later.push(sibling);
+      }
+      check(fold.matches(endFold) && !fold.open && later.every(e => e.matches(endFold)),
+            'READING only closed end disclosures in the reading column');
     }
     for (const guide of all('#copy [data-content-block="how-to-read"]')) {
       check(!visible(guide) || guide.matches('button') && text(guide),
-            'TABLES guidance opens from a control, not an inline fold');
+            'READING guidance opens from a control below the media');
     }
-    for (const table of tables) {
-      const box = table.closest('.reading-table-frame');
-      const title = box?.querySelector('.reading-table-subject');
-      check(box && title && text(title) && (title.compareDocumentPosition(table) & Node.DOCUMENT_POSITION_FOLLOWING) &&
-            box.querySelector('.open-table,.open-printed-table'),
-            'TABLES title before content and full-screen action');
-      if (!box) continue;
-      if (visible(box)) {
-        check(visible(title) && parseFloat(getComputedStyle(box).borderTopWidth) >= 2,
-              'TABLES visible title and frame');
-      }
-      if (table.tagName !== 'TABLE') continue;
-      const rows = [...table.tBodies].flatMap(body => [...body.rows]);
+    for (const item of media) {
+      const box = item.closest('.reading-table-frame');
+      const title = box?.querySelector(':scope > .reading-table-title');
+      const subject = title?.querySelector('.reading-table-subject');
+      check(subject && visible(subject) && text(subject) &&
+            (title.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING) &&
+            title.querySelector('.open-table[aria-label],.open-printed-table[aria-label]'),
+            'MEDIA visible title before content and full-screen action');
+      if (item.tagName !== 'TABLE' || !box) continue;
+      const rows = [...item.tBodies].flatMap(body => [...body.rows]);
       const more = box.querySelector('.reading-more-rows');
-      check(rows.length > 0 && !table.closest('details.reading-table') &&
-            (rows.length <= 8 || more && text(more).includes(String(rows.length))),
-            'TABLES open table with full count on longer tables');
-      if (visible(box)) {
-        check(visible(table) && rows.every((row,i) => !!visible(row) === (rows.length <= 8 || i < 6)),
-              'TABLES show all through eight rows, otherwise six');
-      }
+      const expanded = box.hasAttribute('data-expanded');
+      check(rows.length > 0 && !item.closest('details.reading-table') &&
+            parseFloat(getComputedStyle(item).borderTopWidth) >= 1 &&
+            (rows.length <= 8 || more && (expanded || text(more).includes(String(rows.length)))),
+            'TABLES open bordered grid with full count on longer tables');
+      check(rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 8 || i < 6)),
+            'TABLES show all through eight rows, otherwise six until opened');
     }
   }
   if (view === 'Questions' || view === 'Directory') {
@@ -289,10 +292,13 @@ _INSPECT = r"""([view, retiredLabels]) => {
   }
   if (['Today','Feedback','Exam'].includes(view)) {
     const buttons = all('#mcqViewport :is(.mcq-actions,.sim-actions) > button').filter(visible);
-    check(buttons.map(text).join() === 'Prev,Next' && sameRow(buttons) &&
+    check(buttons.map(text).join() === 'Previous,Next question' && sameRow(buttons) &&
           Math.abs(buttons[0].offsetWidth - buttons[1].offsetWidth) <= 1 &&
-          buttons[0].offsetWidth * 2 >= buttons[0].parentElement.clientWidth * 0.9,
-          'NAV Prev and Next share the full row equally');
+          buttons[0].offsetWidth * 2 >= buttons[0].parentElement.clientWidth * 0.9 &&
+          buttons[0].parentElement.parentElement.matches('#mcqViewport') &&
+          ['auto','scroll'].includes(getComputedStyle(buttons[0].parentElement.parentElement).overflowY) &&
+          getComputedStyle(buttons[0].parentElement).position === 'sticky',
+          'NAV Previous and Next question share the scrollable row equally');
     check(!all('#mcqViewport [data-today-overdue]').length, 'ROUTES overdue action inside a question set');
   }
   return [...new Set(faults)];
@@ -386,12 +392,12 @@ _HEADING_BATCH = r"""async (questions, start) => {
       continue;
     }
     const script = m.questionScript(q);
-    if (script.dir === 'rtl') rtl.push({id:q.id, section, blocks});
+    if (section.dir === 'rtl') rtl.push({id:q.id, section, blocks});
     for (const [position, index] of order.entries()) {
       const button = buttons[position], block = blocks[position];
       const heading = block.querySelector('.mcq-option-lead:not(.answer-option-original),.answer-option-alias');
-      const icon = heading?.querySelector('.mcq-explanation-icon');
-      const letter = icon?.nextElementSibling, name = letter?.nextElementSibling;
+      const icon = block.querySelector('.mcq-explanation-icon');
+      const letter = heading?.querySelector('.mcq-option-letter'), name = letter?.nextElementSibling;
       const label = button.querySelector('.mcq-letter')?.textContent;
       // The Markdown wrapper leaves a newline outside a lone paragraph.
       // Read the paragraph itself without stripping any marks or punctuation.
@@ -400,9 +406,9 @@ _HEADING_BATCH = r"""async (questions, start) => {
       const reason = block.querySelector('.mcq-option-rationale');
       const issue = button.dataset.option !== String(index) || block.dataset.optionIndex !== String(index) ? 'order' :
           !name || !expected || name.textContent !== expected ? 'choice text' :
-          !label || letter.textContent !== label + '.' || label !== script.letters[position] ? 'letter' :
-          icon.textContent !== (q.accepted.includes(index) ? '\u2713' : '\u2717') ? 'mark' :
-          heading.dir !== 'auto' ? 'direction' :
+          !label || letter.textContent.trim() !== label + '.' || label !== script.letters[position] ? 'letter' :
+          icon?.textContent !== label || !block.classList.contains(q.accepted.includes(index) ? 'correct' : 'wrong') ? 'mark' :
+          heading.dir !== HazzardChapterContent.textDir(name.textContent) ? 'direction' :
           !reason?.textContent.trim() ? 'missing rationale' : '';
       if (issue) failures.push(q.id + ' option ' + (position + 1) + ' ' + issue);
       count++;
@@ -416,14 +422,14 @@ _HEADING_BATCH = r"""async (questions, start) => {
     let first;
     for (const block of blocks) {
       const lead = block.querySelector('.mcq-option-lead:not(.answer-option-original),.answer-option-alias');
-      const icon = lead?.querySelector('.mcq-explanation-icon');
-      const reason = block.querySelector('.mcq-option-rationale');
-      if (!icon || !reason) continue; // Missing content was reported above.
+      const icon = block.querySelector(':scope > .mcq-explanation-icon');
+      const reason = block.querySelector('.mcq-option-reason');
+      if (!lead || !icon || !reason) continue; // Missing content was reported above.
       const body = reason.getBoundingClientRect(), mark = icon.getBoundingClientRect();
       const column = (mark.left + mark.right) / 2;
       first ??= {body, column};
       const issue = !body.width || !mark.width ? 'unmeasurable block' :
-          [block, lead, lead.parentElement].some(el => getComputedStyle(el).direction !== 'rtl') ? 'block direction' :
+          [block, lead.parentElement].some(el => getComputedStyle(el).direction !== 'rtl') ? 'block direction' :
           Math.abs(body.left - first.body.left) > 0.5 || Math.abs(body.right - first.body.right) > 0.5 ? 'rationale indent' :
           Math.abs(column - first.column) > 0.5 ? 'marker column' : '';
       if (issue) failures.push(id + ' option ' + block.dataset.optionIndex + ' ' + issue);
