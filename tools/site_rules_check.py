@@ -148,7 +148,7 @@ def _teaching(root):
 
 # Inspect the real DOM after routing and font layout. HTML tables have a
 # measurable row count. A printed image has a title but no machine-readable rows.
-_INSPECT = r"""([view, retiredLabels, shortTables]) => {
+_INSPECT = r"""([view, retiredLabels]) => {
   const retired = new RegExp("^(?:" + retiredLabels + "|Unsure|Practice settings|More|Less|…|[.]{3})$", "i");
   const all = selector => [...document.querySelectorAll(selector)];
   const visible = e => e.checkVisibility({visibilityProperty: true}) && e.offsetWidth && e.offsetHeight;
@@ -240,39 +240,40 @@ _INSPECT = r"""([view, retiredLabels, shortTables]) => {
     check(!all('#copy .chapter-switch,#copy .study-view-tabs').some(visible), 'TABS duplicate switch');
   }
   if (['Revision','Summary','Book','Articles','Harrison','Law'].includes(view)) {
-    const tables = all('#copy table, #copy img[alt]').filter(t => t.tagName === 'TABLE' || /^Table\b/i.test(t.alt));
-    check(tables.length > 0, 'TABLES expected a real reading table');
-    for (const fold of all('#copy details:not(.reading-table)')) {
-      const guide = shortTables && fold.matches('.reading-guide');
-      check(fold.open === !guide, 'TABLES only How to read starts closed outside tables');
+    const endFold = ':is([data-reading-extra=hams],.chapter-sources,.chapter-misprints,.earlier-text)';
+    const media = all('#copy table,#copy img[alt],#copy .reading-table-frame > svg').filter(item =>
+      visible(item) && (item.matches('table,svg') || /^(?:(?:Table|Figure)\b|Fig\.)/i.test(item.alt) ||
+        !!item.closest('figure.reading-table-frame')));
+    for (const fold of all('#copy details').filter(visible)) {
+      const later = [];
+      for (let sibling=fold.nextElementSibling; sibling; sibling=sibling.nextElementSibling) {
+        if (visible(sibling)) later.push(sibling);
+      }
+      check(fold.matches(endFold) && !fold.open && later.every(e => e.matches(endFold)),
+            'READING only closed end disclosures in the reading column');
     }
-    if (shortTables) {
-      for (const title of all('#copy [data-content-block="how-to-read"]')) {
-        check(title.closest('details.reading-guide > summary') && text(title),
-              'TABLES How to read has a named disclosure');
-      }
+    for (const guide of all('#copy [data-content-block="how-to-read"]')) {
+      check(!visible(guide) || guide.matches('button') && text(guide),
+            'READING guidance opens from a control below the media');
     }
-    for (const table of tables) {
-      const fold = table.closest('details.reading-table'), box = fold?.closest('.reading-table-frame');
-      const title = fold?.querySelector(':scope > summary .reading-table-subject');
-      check(box && title && text(title) && box.querySelector('.open-table,.open-printed-table'),
-            'TABLES frame, title and full-screen action');
-      if (!box) continue;
-      // A plate and its transcription share the transcription's row count.
-      const grid = fold.querySelector('table');
-      const rows = grid ? [...grid.tBodies].reduce((n, body) => n + body.rows.length, 0) : 0;
-      check(fold.open === (shortTables && rows > 0 && rows <= 6),
-            'TABLES start by body row count, image alone closed');
-      if (visible(box)) {
-        check(visible(title) && parseFloat(getComputedStyle(box).borderTopWidth) > 0,
-              'TABLES visible title and frame');
-      }
-      if (table.tagName === 'TABLE') {
-        const n = [...table.tBodies].reduce((total, body) => total + body.rows.length, 0);
-        const count = fold.querySelector(':scope > summary .reading-table-count')?.textContent.trim() || '';
-        check(n > 0 && (parseInt(count, 10) === n || (n === 1 && count === '\u05e9\u05d5\u05e8\u05d4 \u05d0\u05d7\u05ea')),
-              'TABLES title-bar row count matches table body');
-      }
+    for (const item of media) {
+      const box = item.closest('.reading-table-frame');
+      const title = box?.querySelector(':scope > .reading-table-title');
+      const subject = title?.querySelector('.reading-table-subject');
+      check(subject && visible(subject) && text(subject) &&
+            (title.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING) &&
+            title.querySelector('.open-table[aria-label],.open-printed-table[aria-label]'),
+            'MEDIA visible title before content and full-screen action');
+      if (item.tagName !== 'TABLE' || !box) continue;
+      const rows = [...item.tBodies].flatMap(body => [...body.rows]);
+      const more = box.querySelector('.reading-more-rows');
+      const expanded = box.hasAttribute('data-expanded');
+      check(rows.length > 0 && !item.closest('details.reading-table') &&
+            parseFloat(getComputedStyle(item).borderTopWidth) >= 1 &&
+            (rows.length <= 8 || more && (expanded || text(more).includes(String(rows.length)))),
+            'TABLES open bordered grid with full count on longer tables');
+      check(rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 8 || i < 6)),
+            'TABLES show all through eight rows, otherwise six until opened');
     }
   }
   if (view === 'Questions' || view === 'Directory') {
@@ -291,10 +292,13 @@ _INSPECT = r"""([view, retiredLabels, shortTables]) => {
   }
   if (['Today','Feedback','Exam'].includes(view)) {
     const buttons = all('#mcqViewport :is(.mcq-actions,.sim-actions) > button').filter(visible);
-    check(buttons.map(text).join() === 'Prev,Next' && sameRow(buttons) &&
+    check(buttons.map(text).join() === 'Previous,Next question' && sameRow(buttons) &&
           Math.abs(buttons[0].offsetWidth - buttons[1].offsetWidth) <= 1 &&
-          buttons[0].offsetWidth * 2 >= buttons[0].parentElement.clientWidth * 0.9,
-          'NAV Prev and Next share the full row equally');
+          buttons[0].offsetWidth * 2 >= buttons[0].parentElement.clientWidth * 0.9 &&
+          buttons[0].parentElement.parentElement.matches('#mcqViewport') &&
+          ['auto','scroll'].includes(getComputedStyle(buttons[0].parentElement.parentElement).overflowY) &&
+          getComputedStyle(buttons[0].parentElement).position === 'sticky',
+          'NAV Previous and Next question share the scrollable row equally');
     check(!all('#mcqViewport [data-today-overdue]').length, 'ROUTES overdue action inside a question set');
   }
   return [...new Set(faults)];
@@ -305,7 +309,7 @@ class _LocalReader(SimpleHTTPRequestHandler):
         pass
 
 
-def _views(page, size, short_tables):
+def _views(page, size):
     faults = []
 
     def visit(view, url=None, ready=None):
@@ -318,7 +322,7 @@ def _views(page, size, short_tables):
             }""", url)
         if ready:
             page.locator(ready).first.wait_for(state="visible")
-        faults.extend(f"{message} ({size})" for message in page.evaluate(_INSPECT, [view, RETIRED_LABELS, short_tables]))
+        faults.extend(f"{message} ({size})" for message in page.evaluate(_INSPECT, [view, RETIRED_LABELS]))
 
     visit("Settings", "?tab=settings", "#sizeChoices")
     page.locator(f'#sizeChoices [data-size="{size}"]').click()
@@ -388,12 +392,12 @@ _HEADING_BATCH = r"""async (questions, start) => {
       continue;
     }
     const script = m.questionScript(q);
-    if (script.dir === 'rtl') rtl.push({id:q.id, section, blocks});
+    if (section.dir === 'rtl') rtl.push({id:q.id, section, blocks});
     for (const [position, index] of order.entries()) {
       const button = buttons[position], block = blocks[position];
       const heading = block.querySelector('.mcq-option-lead:not(.answer-option-original),.answer-option-alias');
-      const icon = heading?.querySelector('.mcq-explanation-icon');
-      const letter = icon?.nextElementSibling, name = letter?.nextElementSibling;
+      const icon = block.querySelector('.mcq-explanation-icon');
+      const letter = heading?.querySelector('.mcq-option-letter'), name = letter?.nextElementSibling;
       const label = button.querySelector('.mcq-letter')?.textContent;
       // The Markdown wrapper leaves a newline outside a lone paragraph.
       // Read the paragraph itself without stripping any marks or punctuation.
@@ -402,9 +406,9 @@ _HEADING_BATCH = r"""async (questions, start) => {
       const reason = block.querySelector('.mcq-option-rationale');
       const issue = button.dataset.option !== String(index) || block.dataset.optionIndex !== String(index) ? 'order' :
           !name || !expected || name.textContent !== expected ? 'choice text' :
-          !label || letter.textContent !== label + '.' || label !== script.letters[position] ? 'letter' :
-          icon.textContent !== (q.accepted.includes(index) ? '\u2713' : '\u2717') ? 'mark' :
-          heading.dir !== 'auto' ? 'direction' :
+          !label || letter.textContent.trim() !== label + '.' || label !== script.letters[position] ? 'letter' :
+          icon?.textContent !== label || !block.classList.contains(q.accepted.includes(index) ? 'correct' : 'wrong') ? 'mark' :
+          heading.dir !== HazzardChapterContent.textDir(name.textContent) ? 'direction' :
           !reason?.textContent.trim() ? 'missing rationale' : '';
       if (issue) failures.push(q.id + ' option ' + (position + 1) + ' ' + issue);
       count++;
@@ -418,14 +422,14 @@ _HEADING_BATCH = r"""async (questions, start) => {
     let first;
     for (const block of blocks) {
       const lead = block.querySelector('.mcq-option-lead:not(.answer-option-original),.answer-option-alias');
-      const icon = lead?.querySelector('.mcq-explanation-icon');
-      const reason = block.querySelector('.mcq-option-rationale');
-      if (!icon || !reason) continue; // Missing content was reported above.
+      const icon = block.querySelector(':scope > .mcq-explanation-icon');
+      const reason = block.querySelector('.mcq-option-reason');
+      if (!lead || !icon || !reason) continue; // Missing content was reported above.
       const body = reason.getBoundingClientRect(), mark = icon.getBoundingClientRect();
       const column = (mark.left + mark.right) / 2;
       first ??= {body, column};
       const issue = !body.width || !mark.width ? 'unmeasurable block' :
-          [block, lead, lead.parentElement].some(el => getComputedStyle(el).direction !== 'rtl') ? 'block direction' :
+          [block, lead.parentElement].some(el => getComputedStyle(el).direction !== 'rtl') ? 'block direction' :
           Math.abs(body.left - first.body.left) > 0.5 || Math.abs(body.right - first.body.right) > 0.5 ? 'rationale indent' :
           Math.abs(column - first.column) > 0.5 ? 'marker column' : '';
       if (issue) failures.push(id + ' option ' + block.dataset.optionIndex + ' ' + issue);
@@ -519,10 +523,7 @@ def _browser(root, *, headings=False, headings_only=False):
                     elif case == "counts":
                         faults.extend(page.evaluate(fixture))
                     else:
-                        # The trusted checker lands before the reader. Honour the old
-                        # specification only while main still carries that exact rule.
-                        old_rule = "Every reading table starts collapsed in the same"
-                        faults.extend(_views(page, case, old_rule not in (root / "CLAUDE.md").read_text(encoding="utf-8")))
+                        faults.extend(_views(page, case))
                 except Exception as exc:
                     faults.append(f"RUNTIME {case} {exc}" + (f" Not loaded: {lost[:4]}" if lost else ""))
                 finally:
