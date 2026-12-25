@@ -521,6 +521,15 @@ function guideFor(box,nodes){
   }
 }
 function listTable(list,number){
+  if(number==='47-8'){
+    // The authored flat list uses italic headings for the six printed groups.
+    let points;
+    for(const item of [...list.children]){
+      if(item.firstElementChild?.matches('em,i')){
+        points=document.createElement('ul');item.append(points);
+      }else if(points)points.append(item);
+    }
+  }
   const grid=document.createElement('table'),body=grid.createTBody();
   for(const item of [...list.children]){
     const row=body.insertRow();
@@ -543,7 +552,6 @@ function listTable(list,number){
       while(item.firstChild!==nested)label.append(item.firstChild);
       cell.append(label);
     }
-    if(number==='47-8'&&!nested&&item.firstElementChild?.matches('em,i'))cell.classList.add('row-band');
     cell.append(...item.childNodes);
   }
   return grid;
