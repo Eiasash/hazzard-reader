@@ -320,7 +320,12 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & tr {border-block-end:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child {border-block-end:0}
   & :is(colgroup,thead):not([hidden]) {display:none}
-  &[data-columns="2"] > thead:not([hidden]) {display:block}
+  &[data-columns="2"] > thead:not([hidden]) {
+    display:block;
+    & > tr {display:flex;flex-wrap:wrap}
+    & > tr > :is(th,td) {flex:1 1 0;min-inline-size:min-content}
+    & > tr > [colspan]:not([colspan="1"]) {flex-basis:100%}
+  }
   &[data-columns="2"] tbody tr > [data-column]::before {content:none}
   & tr > [data-column]::before {
     display:block;content:attr(data-column);margin-bottom:6px;
