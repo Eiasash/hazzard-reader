@@ -67,7 +67,7 @@ Selective screening at ages 76 to 85 depends on overall health and prior screeni
 - Cardiorespiratory events: 12 per 1,000
 - Death: 1 per 1,000
 
-> Current practice (not the book): Israel offers average-risk adults annual fecal occult blood testing at ages 50–74, referring positive tests for colonoscopy.
+> Current practice (not the book): Israel offers average-risk adults annual fecal occult blood testing at ages 50–75, referring positive tests for colonoscopy.
 
 > Current practice (not the book): In COLONPREV, biennial fecal immunochemical testing was noninferior to colonoscopy for colorectal cancer mortality at 10 years<span class="study-source-link"> — COLONPREV, 2025</span>. At ages 50–69, participation was 39.9% versus 31.8%.
 
@@ -123,7 +123,7 @@ Lung low-dose CT (heavy smokers) | 6 | p. 163
 | Cancer | Time to benefit (Hazzard) | Hazzard stop criteria | Israeli Ministry of Health |
 | :--- | :--- | :--- | :--- |
 | Breast | ~11 years (9.5 years cost-effective) | Life expectancy <10 years | Biennial mammography ages 50–74 |
-| Colorectal | ~10 years | Age >85 or life expectancy <10 years | Annual FOBT ages 50–74 |
+| Colorectal | ~10 years | Age >85 or life expectancy <10 years | Annual FOBT ages 50–75 |
 | Cervical | 2–7 years (ages 30–59) | Age >65 with adequate negative history | Not listed |
 | Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (≥20 pack-years) |
 | Prostate | >10 years. | The authors advise against routine screening [p. 164]. The text attributes ages 55–69 and life expectancy >10–15 years to the ACS [p. 164]. The table assigns those criteria to the American Urological Association (AUA) [p. 162]. The AUA discourages routine screening over 70 [p. 162]. The ACS row allows discussion from age 50 with life expectancy >10 years [p. 162]. | Decide jointly based on medical and family history. |
