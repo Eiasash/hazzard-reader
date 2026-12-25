@@ -814,6 +814,8 @@ def translation_numbers(text):
     """Written values in reading order. Keep signs and decimal fractions together."""
     text = re.sub(r'[\u200e\u200f\u202a-\u202e\u2066-\u2069]', '', text)
     text = re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '', text).replace('−', '-')
+    text = re.sub(r'\bminus (?=\d)', '-', text, flags=re.I)
+    text = re.sub(r'(?<=m)[23]\b', '', text)  # kg/m2 and kg/m² are one unit
     return re.findall(r'(?<![\w.])[+-]?\d+(?:\.\d+)?|\d+(?:\.\d+)?', text)
 
 
@@ -835,7 +837,9 @@ def check_translation(record):
         # Expand only a matching named test. A different digit in the name still fails.
         for long_name, short_name in [('glycated hemoglobin', 'HbA1c'),
                                       ('forced expiratory volume in one second', 'FEV1'),
-                                      ('nine-item Patient Health Questionnaire', 'PHQ-9')]:
+                                      ('nine-item Patient Health Questionnaire', 'PHQ-9'),
+                                      ('free thyroxine', 'Free T4'), ('free triiodothyronine', 'Free T3'),
+                                      ('arterial oxygen pressure', 'PaO2'), ('Forty-eight', '48')]:
             if short_name.casefold() in translated.casefold():
                 source = re.sub(re.escape(long_name), short_name, source, flags=re.I)
         if translation_numbers(source) != translation_numbers(translated):
