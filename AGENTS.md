@@ -6,6 +6,6 @@ For question authoring and explanations, follow [the question standard](docs/QUE
 
 ## Review
 
-Report an issue when it risks teaching the wrong thing, losing work or wasting study time. Give the affected route, the observed result, the expected result and a way to reproduce it. Prioritize unsafe content, lost grades or place, wrong totals and blocked navigation. Skip stylistic preferences and speculative refactors.
+Report an issue when it risks teaching the wrong thing, losing work or wasting study time. Give the affected route, the observed result, the expected result and a way to reproduce it. Prioritize unsafe content, lost grades or place, wrong totals and blocked navigation. A page that does not make sense to a doctor seeing it for the first time wastes study time: report it ([By eye and in use](CLAUDE.md#by-eye-and-in-use)). Skip personal taste and speculative refactors.
 
 Review the actual changes and evidence against the trusted main-branch checks. Follow the [pre-merge stop](CLAUDE.md#build-and-release). A passing build or a READY report does not authorize a merge. Keep private records and identifying examples out of the repository.
