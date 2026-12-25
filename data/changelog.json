@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1009",
+      "date": "2026-12-25",
+      "changes": [
+        "28 new questions on the FIM score and on rehabilitation after stroke, hip fracture and amputation."
+      ]
+    },
+    {
       "version": "v1008",
       "date": "2026-12-25",
       "changes": [
