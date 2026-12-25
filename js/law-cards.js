@@ -107,7 +107,7 @@ window.HazzardLawCards = (() => {
   }
   function read() {
     return promise ||= Promise.all(['data/law-cards.json','data/law-card-layout.json'].map(path=>fetch(path).then(response => {
-      if (!response.ok) throw Error('Law cards unavailable. Reconnect and retry.');
+      if (!response.ok) throw Error(HazzardHealth.trouble.readingLaw);
       return response.json();
     }))).then(([data,layout])=>({...data,layout})).catch(error => { promise = null; throw error; });
   }

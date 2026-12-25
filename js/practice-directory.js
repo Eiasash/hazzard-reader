@@ -318,14 +318,14 @@ window.HazzardPracticeDirectory = (() => {
     bySection.type=byChapter.type='button';
     modes.append(bySection,byChapter);
     const search=element('input','directory-search');
-    search.type='search';search.placeholder='Chapter number or title';search.autocomplete='off';
+    search.type='search';search.placeholder='Chapter number or title';HazzardControls.field(search);
     search.setAttribute('aria-label',search.placeholder);
     const columns=element('div','review-columns');
     columns.append(search,element('small','','Questions'));
     header.append(modes,columns);list.before(header);
 
     // Keep the short section menu cheap. Build the chapter links only on first use.
-    const words=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+    const words=HazzardSearchTerms.normalize;
     let chapters;
     function showChapters(){
       chapters||=[...members].filter(([,ids])=>ids.reviewChapter).map(([key,ids])=>{
@@ -389,7 +389,7 @@ window.HazzardPracticeDirectory = (() => {
     const sheet=HazzardControls.sheet('Topics','directory-topic-sheet');
     const header=element('div','directory-topic-header');
     const find=element('input','directory-search');
-    find.type='search';find.placeholder='Find a chapter';find.autocomplete='off';
+    find.type='search';find.placeholder='Find a chapter';HazzardControls.field(find);
     find.setAttribute('aria-label',find.placeholder);
     const actions=element('div','directory-topic-actions choice-chips');
     const all=element('button','','All'),none=element('button','','None'),done=element('button','','Done');
@@ -447,10 +447,10 @@ window.HazzardPracticeDirectory = (() => {
       refresh();onChange();
     }
     function findTopics(){
-      const term=find.value.trim().toLocaleLowerCase();
+      const term=HazzardSearchTerms.normalize(find.value);
       let matches=0;
       for(const {label,name,count,breakdown} of choices){
-        label.hidden=!count||Boolean(term)&&!(name+' '+breakdown.textContent).toLocaleLowerCase().includes(term);
+        label.hidden=!count||Boolean(term)&&!HazzardSearchTerms.normalize(name+' '+breakdown.textContent).includes(term);
         if(!label.hidden)matches++;
       }
       empty.hidden=matches>0;
@@ -498,8 +498,8 @@ window.HazzardPracticeDirectory = (() => {
     }
     const input=element('input','directory-search');
     if(search){
-      input.type='search';input.autocomplete='off';input.placeholder='Search questions';
-      input.setAttribute('aria-label','Search questions');input.dir='auto';input.value=state.term;
+      input.type='search';input.placeholder='Search questions';
+      input.setAttribute('aria-label','Search questions');input.value=state.term;
       input.oninput=()=>{state.term=input.value;onChange();};
       form.append(input);
     }
@@ -601,6 +601,7 @@ window.HazzardPracticeDirectory = (() => {
       start.hidden=true;results.replaceChildren();
       searchTimer=setTimeout(draw,selection.term.trim()?120:0);
     }});
+    HazzardControls.field(filters.input,()=>{if(searchTimer)draw()});
     filters.input.dataset.chapterQuestionSearch='';
     filters.input.hidden=chapter!=='bank'&&!selection.term;
     page.append(filters.form);
@@ -631,6 +632,7 @@ window.HazzardPracticeDirectory = (() => {
     }
     let drawTurn=0,searchTimer;
     async function draw(refreshPlace){
+      clearTimeout(searchTimer);searchTimer=0;
       const ticket=++drawTurn;
       delete results._groupTurn;
       start.hidden=true;
@@ -638,9 +640,9 @@ window.HazzardPracticeDirectory = (() => {
       status.hidden=selection.mode==='weak'&&!selection.term;
       let weak=null;
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
-      catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
+      catch{if(ticket===drawTurn&&!signal.aborted)status.textContent=HazzardHealth.trouble.searchQuestions;return;}
       try{if(selection.mode==='weak')weak=await weakSpots(rows,selection,members,answers);}
-      catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent='Weak spots could not load. Try again.';}return;}
+      catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent=HazzardHealth.trouble.weakLoad;}return;}
       if(ticket!==drawTurn||signal.aborted)return;
       // The topic rows lead the Weak spots list, ready before the questions so nothing below them jumps.
       const matches=selected(rows,selection,members,pool=>filters.showPool?.(pool,weak?.preview),answers,weak?.ids);

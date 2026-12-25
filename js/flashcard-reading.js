@@ -4,7 +4,7 @@ window.HazzardFlashcardReading=(()=>{
   let dueIndex;
   function index(){
     return dueIndex ||= fetch('data/flashcard-due-index.json').then(async r=>{
-      if(!r.ok)throw Error('Flashcard index unavailable');
+      if(!r.ok)throw Error(HazzardHealth.trouble.deck);
       const data=await r.json();
       return {chapters:new Set(data.chapters),cards:data.ids.map((id,i)=>({id,chapter:data.scope[i],part:data.part[i],recallKeys:data.legacy[id]}))};
     }).catch(e=>{dueIndex=null;throw e;});
@@ -16,7 +16,7 @@ window.HazzardFlashcardReading=(()=>{
   function hasHighlight(id,records=progress().cards){return Boolean(records[id]?.passage&&!records[id].removed);}
   function writable(){
     const saved=progress();
-    if(HazzardStorage.blockedKeys().includes(KEY))throw Error('Restore your flashcards before editing them.');
+    if(HazzardStorage.blockedKeys().includes(KEY))throw Error(HazzardHealth.trouble.cardHistory);
     return saved;
   }
   const withCardLock=write=>navigator.locks?.request?navigator.locks.request(KEY,write):Promise.resolve().then(write);
@@ -39,7 +39,7 @@ window.HazzardFlashcardReading=(()=>{
     dialog.querySelector('p').textContent=pending.size===1?'Keep the flashcard from this highlight?':'Keep the '+pending.size+' flashcards from these highlights?';
     dialog.onclose=()=>{
       dialog.pending=null;
-      if(dialog.returnValue==='remove')removeHighlights([...pending]).catch(error=>window.alert(HazzardHealth.plain(error,'The flashcards could not be removed. Try again.')));
+      if(dialog.returnValue==='remove')removeHighlights([...pending]).catch(error=>window.alert(HazzardHealth.plain(error,HazzardHealth.trouble.removeCards)));
     };
     if(!dialog.open){dialog.returnValue='keep';dialog.showModal();}
   }

@@ -80,7 +80,7 @@ if(launchScreen?.scroll>0)addEventListener('hazzard-reader-ready',()=>{
 },{once:true});
 try{
   if(launchParams.get('home')!=='1'&&launchParams.get('tab')!=='settings')await HazzardMCQ.loadAliases();
-}catch(error){HazzardStorage.setError('migration','Saved questions could not be brought up to date. Your answers are unchanged.',error);}
+}catch(error){HazzardStorage.setError('migration',HazzardHealth.trouble.aliases,error);}
 let examClock;
 function loadPastExams(){
   return examClock ||= Promise.all([HazzardMCQ.loadAliases(),HazzardLoadScript('js/exam-simulation.js')])
@@ -106,7 +106,7 @@ async function refreshStorageProtection(){
 $('#keepOnPhone').onclick=async()=>{
   const ok=await HazzardStorage.requestPersistence();await refreshStorageProtection();
   const help=$('#storageProtectionHelp');help.hidden=false;
-   help.textContent=ok?'Storage protection granted.':'Storage protection was not granted by this browser.';
+   help.textContent=ok?'Storage protection granted.':HazzardHealth.trouble.persistence;
 };
 HazzardStorage.persistence.then(refreshStorageProtection);
 addEventListener('hazzard-storage-status',refreshStorageProtection);
@@ -117,9 +117,9 @@ function readerRecovery(){
   const host=$('#readerRecovery'),warning=$('#notebookBackupWarning');
   setStatusHidden(warning,!blocked.length);
   const issue=blocked.length?HazzardStorage.storeLabel(blocked[0]):'';
-  setStatusText(warning.querySelector('span'),issue?issue+' needs recovery.':'');
+  setStatusText(warning.querySelector('span'),issue?HazzardHealth.recovery(issue):'');
   setStatusText(warning.querySelector('button'),issue?'Recover '+issue:'Open backup settings');
-  setStatusText($('#backupOverview'),issue?issue+' needs recovery.':notice||(HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone'));
+  setStatusText($('#backupOverview'),issue?HazzardHealth.recovery(issue):notice||(HazzardStorage.status.error?HazzardHealth.plain({message:HazzardStorage.status.error},HazzardHealth.trouble.recovery):'Saved on this phone'));
   setStatusHidden($('#backupOverview'),!issue&&!notice&&!HazzardStorage.status.error);
   if(!keys)dismissedRecovery='';
   setStatusHidden(host,!html||keys===dismissedRecovery);
@@ -302,7 +302,7 @@ function syncLibraryHeader(){
 
 }
 const findBar=document.createElement('div');findBar.id='findBar';findBar.hidden=true;findBar.setAttribute('role','search');
-findBar.innerHTML='<input id="findText" type="search" aria-label="Find on this page" placeholder="Find on this page" autocomplete="off"><button id="findClose" aria-label="Close find">✕</button><div class="find-actions"><span id="findCount" role="status" hidden></span><button id="findPrevious" aria-label="Previous match" hidden>↑</button><button id="findNext" aria-label="Next match" hidden>↓</button></div>';
+findBar.innerHTML='<input id="findText" type="search" aria-label="Find on this page" placeholder="Find on this page"><button id="findClose" aria-label="Close find">✕</button><div class="find-actions"><span id="findCount" role="status" hidden></span><button id="findPrevious" aria-label="Previous match" hidden>↑</button><button id="findNext" aria-label="Next match" hidden>↓</button></div>';
 $('#readerViewport').append(findBar);
 const markBar=document.createElement('div');markBar.id='markBar';markBar.hidden=true;
 markBar.prepend($('#highlightEditor'));
@@ -332,7 +332,7 @@ function offerMarkUndo(action,message,insideEditor=false){
   HazzardTransient.arm('#markUndoToast',clearMarkUndo);
 }
 HazzardControls.offerUndo=offerMarkUndo;
-undoToast.querySelector('button').onclick=()=>{const action=undoAction;clearMarkUndo();try{action?.();if(readingTools?.activeMark)readingTools.closeMark();}catch(error){flash(error.message);}};
+undoToast.querySelector('button').onclick=()=>{const action=undoAction;clearMarkUndo();try{action?.();if(readingTools?.activeMark)readingTools.closeMark();}catch(error){flash(HazzardHealth.plain(error,HazzardHealth.trouble.undo));}};
 document.addEventListener('pointerdown',event=>{if(undoAction&&!undoToast.contains(event.target)&&!event.target.closest('#highlightEditor'))clearMarkUndo();},true);
 document.addEventListener('keydown',e=>{
   if(undoAction&&(e.ctrlKey||e.metaKey)&&!e.shiftKey&&HazzardControls.letterKey(e)==='z'&&!e.target.closest('input,textarea,[contenteditable]:not([contenteditable="false"])')){
@@ -365,7 +365,7 @@ let readingPage=false;
 const metadataRequests=new Map();
 function readingJSON(path,options){
   if(!metadataRequests.has(path)){
-    const request=routeFetch(path,options).then(r=>{if(!r.ok)throw Object.assign(Error('Reading metadata unavailable. Reconnect and reload.'),{network:true});return r.json();}).catch(error=>{metadataRequests.delete(path);throw error;});
+    const request=routeFetch(path,options).then(r=>{if(!r.ok)throw Object.assign(Error(HazzardHealth.trouble.chapter),{network:true});return r.json();}).catch(error=>{metadataRequests.delete(path);throw error;});
     metadataRequests.set(path,request);
   }
   return metadataRequests.get(path);
@@ -379,7 +379,7 @@ async function chapterMarkUnits(id){
     try{return await readingJSON(chapter.markUnits);}catch{/* Older cached editions carry the complete registry. */}
   }
   try{return (await readingJSON('data/mark-unit-registry.json'))[id];}
-  catch{throw Error('Chapter highlight anchors could not load. Reconnect and reload. Your saved marks are kept.');}
+  catch{throw Error(HazzardHealth.trouble.chapterMarks);}
 }
 let retainedMarkIds=null;
 let highlightStorageKey='stage-a-highlights-v1:home';
@@ -517,11 +517,12 @@ settingsBackup.className='settings-appearance';settingsBackup.id='settingsBackup
 settingsBackup.innerHTML='<h2 id="backupHeading">'+HazzardIcon('box')+'<span>Backup</span></h2>';
 backupPart.hidden=false;settingsBackup.append(backupPart);settingsPage.append(settingsBackup);
 settingsParts.set('backup',settingsBackup);
+$('#backupSentStatus').insertAdjacentHTML('afterend',HazzardTip('tipBackup','About backups','Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.'));
  // Exam links stay on and printed-book highlighting stays off.
 document.documentElement.classList.add('hide-printed-marks');
 
 const offlineGroup=document.createElement('section');offlineGroup.className='settings-appearance';offlineGroup.setAttribute('aria-labelledby','offlineHeading');
-offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span><button type="button" class="tip" popovertarget="offlineNotebookNote" aria-label="About the offline copy">'+HazzardIcon('info')+'</button></h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" hidden aria-describedby="offlineNotebookNote">'+HazzardIcon('redo')+'<span>Download again</span></button></div><p id="offlineNotebookNote" popover class="tip-text">The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.</p>';
+offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span>'+HazzardTip('offlineNotebookNote','About the offline copy','The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.')+'</h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" hidden aria-describedby="offlineNotebookNote">'+HazzardIcon('redo')+'<span>Download again</span></button></div>';
 const advanced=document.createElement('section');advanced.id='settingsAdvanced';advanced.className='settings-appearance';advanced.setAttribute('aria-labelledby','advancedHeading');
 advanced.innerHTML='<h2 id="advancedHeading">Advanced</h2><a class="settings-row" href="?tab=settings&amp;panel=diagnostics">Diagnostics</a>';
 advanced.append($('#keepOnPhone'),$('#storageProtectionHelp'));
@@ -564,7 +565,7 @@ function displayPane(name,snap=null){
   let paneReady=null;
   if(name==='syllabus'){
     const content=$('#syllabusContent');
-    if($('#practiceSyllabus').hidden)content.textContent='Required syllabus is not available in this release.';
+    if($('#practiceSyllabus').hidden)content.textContent=HazzardHealth.trouble.syllabus;
     else if(!content.dataset.loaded){
       const syllabus=loadChapterText({file:'required_syllabus.md',textBytes:manifestData.syllabusBytes});
       paneReady=Promise.all([HazzardLoadScript('js/marked.min.js'),syllabus]).then(([,source])=>{
@@ -573,7 +574,7 @@ function displayPane(name,snap=null){
         for(const link of template.content.querySelectorAll('a'))link.replaceWith(...link.childNodes);
         for(const block of template.content.querySelectorAll('div[dir=rtl]'))HazzardChapterContent.isolateMixedText(block);
         content.replaceChildren(template.content);content.dataset.loaded='1';
-      }).catch(()=>{content.textContent='Required syllabus is not available in this release.';});
+      }).catch(()=>{content.textContent=HazzardHealth.trouble.syllabus;});
     }
   }
   if(name==='notebook'){
@@ -1209,10 +1210,10 @@ function setRouteFailure(issue){
 }
 function updateStorageNotice(){
   const storageMessages=[];
-  if(highlightLoadFailed)storageMessages.push('Saved highlights could not be read. The saved data has not been replaced.');
+  if(highlightLoadFailed)storageMessages.push(HazzardHealth.trouble.highlights);
   if(noteFailures.size)storageMessages.push('A highlight note was not saved: '+[...new Set(noteFailures.values())].join(' ')+' Back up the notebook to keep it, or discard it.');
-  else if(highlightSaveFailed)storageMessages.push('Highlight history could not be saved. Keep this page open.');
-  if(displaySaveFailed)storageMessages.push('Display changes are not saved.');
+  else if(highlightSaveFailed)storageMessages.push(HazzardHealth.trouble.highlightSave);
+  if(displaySaveFailed)storageMessages.push(HazzardHealth.trouble.displaySave);
   const storageText=storageMessages.join(' ');
   $('#highlightStorageStatus').textContent=storageText;$('#highlightStorageStatus').hidden=!storageText||!panel.open;
   const discardButton=()=>{const b=document.createElement('button');b.type='button';b.className='notice-link';b.dataset.discardNote='';b.textContent='Discard note';b.onclick=discardFailedNotes;return b;};
@@ -1273,7 +1274,7 @@ function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,o
       // An unreadable store takes this tab's copy in memory only (HazzardStorage leaves its bytes alone).
       if(!HazzardStorage.blockedKeys().includes(key)){
         HazzardHealth.error('highlight merge',error);
-        throw Error('Highlights changed in another tab. Reopen the chapter.');
+        throw Error(HazzardHealth.trouble.chapterChanged);
       }
     }
   }
@@ -1317,8 +1318,8 @@ function refreshQuestionMenus(){
 function cleanSearchSnippet(text){
   return text.replace(/\(\s*(?:printed\s+|pp?\.?\s*)\d+(?:(?:\s*[-–—,]\s*)(?:pp?\.?\s*)?\d+)*\s*\)/gi,'').replace(/\s+([,.;:])/g,'$1').replace(/\s+/g,' ').trim();
 }
-function wordStart(text,q,from=0){
-  if(!q)return -1;const lower=text.toLowerCase();q=q.toLowerCase();let at=from;
+function wordStart(lower,q,from=0){
+  if(!q)return -1;let at=from;
   while((at=lower.indexOf(q,at))!==-1){if(at===0||!/[\p{L}\p{N}\p{M}_]/u.test(lower[at-1]))return at;at+=1}return -1;
 }
 function blockTextMap(block){
@@ -1370,10 +1371,22 @@ function openFind(){
   navigateUI('reader',null,true,panel.open);$('#findText').focus({preventScroll:true});
 }
 function updateFind(index=0){
-  findMatches=[];findIndex=-1;const q=$('#findText').value.trim().replace(/\s+/g,' ').toLowerCase();
+  clearTimeout(findTimer);findTimer=0;
+  findMatches=[];findIndex=-1;
+  const typed=$('#findText').value.trim().replace(/\s+/g,' ');
+  if(typed&&!window.HazzardSearchTerms){
+    return HazzardLoadScript('js/search-terms.js').then(()=>{if(!findBar.hidden)updateFind(index);})
+      .catch(()=>{const counter=$('#findCount');counter.hidden=false;counter.textContent=HazzardHealth.trouble.find;});
+  }
+  const q=typed&&HazzardSearchTerms.fold(typed);
   if(q)for(const block of searchBlocks(copy)){
-    const map=blockTextMap(block);let at=0;
-    while((at=wordStart(map.text,q,at))!==-1){const range=mappedRange(map,at,q.length);if(range)findMatches.push({range,block});at+=q.length}
+    const map=blockTextMap(block),lower=HazzardSearchTerms.fold(map.text);let at=0;
+    while((at=wordStart(lower,q,at))!==-1){
+      const original=HazzardSearchTerms.originalRange(map.text,lower,at,q.length);
+      const range=mappedRange(map,original.at,original.length);
+      if(range)findMatches.push({range,block});
+      at+=q.length;
+    }
   }
   if(CSS.highlights)CSS.highlights.set('page-find',new Highlight(...findMatches.map(m=>m.range)));
   stepFind(Math.max(0,Math.min(index,findMatches.length-1))+1,false);
@@ -1390,7 +1403,7 @@ function stepFind(delta,remember=true){
 }
 $('#findToggle').onclick=openFind;$('#findClose').onclick=closeFind;
 $('#findText').oninput=()=>{clearTimeout(findTimer);findIndex=-1;rememberFind();findTimer=setTimeout(()=>{updateFind();rememberFind();},120)};
-$('#findText').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();stepFind(e.shiftKey?-1:1)}};
+HazzardControls.field($('#findText'),e=>{if(findTimer)updateFind();else stepFind(e.shiftKey?-1:1)});
 $('#findPrevious').onclick=()=>stepFind(-1);$('#findNext').onclick=()=>stepFind(1);
 readerScroll.addEventListener('scroll',()=>{if(readerScroll.scrollTop>0)readerHasScrolled=true;},{passive:true});
 function scrollReadingTo(y){if(y===0&&!readerHasScrolled)return;readerScroll.scrollTo(0,y);readerHasScrolled=y>0;}
@@ -1412,7 +1425,7 @@ function flash(msg){if(/quota|setItem|storage.*(full|exceeded)/i.test(String(msg
 // ---------- free-range highlights (select exact words) ----------
 // Unwritten edits belong to this tab. Keep them across navigation while local storage is full.
 const draftSessionKey=HazzardAnswerHighlights.KEY;
-const pendingNoteNotice='Note pending: your notebook is full. Remove old highlights, then leave the note to retry, or save a backup file.';
+const pendingNoteNotice=HazzardHealth.trouble.pendingNote;
 let noteDrafts=new Map(),pendingNoteTimer=0;
 function discardFailedNotes(){
   if(!noteFailures.size||!confirm(noteFailures.size===1?'Discard the unsaved note? Its text will be lost.':'Discard '+noteFailures.size+' unsaved notes? Their text will be lost.'))return;
@@ -1430,7 +1443,7 @@ function stashNoteDrafts(){
 }
 function applyNoteDraft(store,job){
   const entry=job.kind==='answer'?store.items?.[job.id]:store[job.kind]?.[job.id];
-  if(!entry||entry.removed)throw Error('The original highlight is unavailable. Your note is still in this tab.');
+  if(!entry||entry.removed)throw Error(HazzardHealth.trouble.originalHighlight);
   const timestamp=job.kind==='answer'?'updatedAt':'at';
   entry.note=job.note;entry[timestamp]=Math.max(job.at,(entry[timestamp]||0)+1);
   return entry;
@@ -1440,7 +1453,7 @@ function flushPendingNote(){
   clearTimeout(pendingNoteTimer);pendingNoteTimer=0;
   for(const [key,job] of noteDrafts){
     try{
-      if(HazzardStorage.blockedKeys().includes(job.storageKey))throw Error('Highlight storage needs recovery.');
+      if(HazzardStorage.blockedKeys().includes(job.storageKey))throw Error(HazzardHealth.trouble.recoverHighlight);
       let mark;
       if(job.kind==='answer'){
         HazzardAnswerHighlights.edit(job.id,{note:job.note},job.prior);
@@ -1460,7 +1473,7 @@ function flushPendingNote(){
       else{
         // Not a full phone: retrying cannot help. Say why, and offer Discard note (backups keep it meanwhile).
         if(!noteFailures.has(key))HazzardHealth.error('note save',e);
-        noteFailures.set(key,HazzardHealth.plain(e,'The note could not be attached to its highlight.'));updateStorageNotice();
+        noteFailures.set(key,HazzardHealth.plain(e,HazzardHealth.trouble.highlightNote));updateStorageNotice();
       }
     }
   }
@@ -1502,7 +1515,7 @@ function rememberFurthest(place){
   const ratio=Math.min(1,Math.max(old.ratio,place.ratio,readingPeak.ratio)),read=old.read;
   if(ratio===old.ratio&&read===old.read)return true;
   data.chapters={...data.chapters,[place.chapter]:{...old,ratio,read}};
-  const saved=writeJSON(READING_KEY,data);if(!saved)flash('Reading progress could not be saved.');return saved;
+  const saved=writeJSON(READING_KEY,data);if(!saved)flash(HazzardHealth.trouble.readingSave);return saved;
 }
 function refreshLibraryMarks(){return chapterSearch?.refreshLibraryMarks();}
 
@@ -1635,7 +1648,7 @@ function rememberPlace(force=false){
   all.chapters[cid]={...place,...readingTools.storedSheetFields(previous)};
   if(readingPage)all.last=place;
   const saved=writeJSON(PLACE_KEY,all);
-  if(!saved)flash('Reading position could not be saved. Keep this page open.');
+  if(!saved)flash(HazzardHealth.trouble.position);
   else placeDirty=false;
   if(saved&&readingPage&&userScrolled){
     // Keep the existing device-only launch row in step with this actual
@@ -1893,7 +1906,7 @@ if(matchMedia('(pointer: coarse)').matches){
       await prepareReaderUpdate();
     }catch(error){
       refreshing=false;
-      indicator.textContent='Not refreshed · '+HazzardHealth.plain(error,'Your changes could not be saved.');
+      indicator.textContent='Not refreshed · '+HazzardHealth.plain(error,HazzardHealth.trouble.updateSave);
       setTimeout(()=>{if(!refreshing&&!indicator.hidden)indicator.hidden=true;},4000);
       return;
     }
@@ -2004,7 +2017,7 @@ $('#bookmark').onclick=()=>{
   const place=bookmarkContext();
   if(!place||bookmarkAtPlace(place)){syncBookmark();return;}
   if(writeJSON(BOOKMARK_KEY,[place,...readJSON(BOOKMARK_KEY,[])])){window.HazzardDebug?.study?.bookmark(place);showSaved();refreshSavedPlaces();}
-  else flash('This bookmark could not be saved. Storage may be full or unavailable.');
+  else flash(HazzardHealth.trouble.bookmarkSave);
 };
 // Refresh open saved places after another tab or a restored page changes storage.
 function refreshSavedPlaces(){if(panel.open&&panel.dataset.currentPane==='notebook')notebook?.renderNotebook();syncBookmark();refreshResume()}
@@ -2035,7 +2048,7 @@ function paintTodayProgress(daily){
    const left=daily?.left??null;
    const done=left===0;
    const firstTries=HazzardMCQ.dailyScore(daily);
-   const label=left===null?'Questions could not load':done&&daily.total?'Done'+(firstTries?' · '+firstTries:''):left+' of '+daily.total+' left';
+   const label=left===null?HazzardHealth.trouble.openQuestions:done&&daily.total?'Done'+(firstTries?' · '+firstTries:''):left+' of '+daily.total+' left';
   const overdue=window.HazzardMCQ?.overdueLine?.(daily?.overdue||0)||'';
   // Update and offline reload are reads. Only a study action changes the cold-start hint.
   if(daily&&cacheTodayLine){
@@ -2078,9 +2091,9 @@ harrisonButton.onclick=async()=>{
   list.onclick=event=>{if(event.target.closest('a'))sheet.close();};
   HazzardControls.show(sheet);
   try{
-    const [context]=await Promise.all([HazzardStudyHome.reviewContext(),HazzardLoadScript('js/practice-directory.js')]);
+    const [context]=await Promise.all([HazzardStudyHome.reviewContext(),scripts(['practice-directory','search-terms'])]);
     if(sheet.open)HazzardPracticeDirectory.mountReview(list,context);
-  }catch{if(sheet.open)list.textContent='Questions could not load. Close and try again.';}
+  }catch{if(sheet.open)list.textContent=HazzardHealth.trouble.openQuestions;}
 };
 async function refreshPracticeRows(){
   // Once a day: gone when today's ten are done.
@@ -2192,7 +2205,7 @@ function refreshBackupStatus(){
   }catch{line.hidden=true;}
 }
 $('#homeBackup button').onclick=()=>loadBackup().then(backup=>backup.saveFile())
-  .catch(error=>notebookStatus(HazzardHealth.plain(error,'Backup tools could not load. Try again.')));
+  .catch(error=>notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.backupTools)));
 $('#homeGuide').addEventListener('click',()=>{guideOpened=true;saveDisplay();});
 // ---------- practice ----------
 
@@ -2232,7 +2245,7 @@ function loadBackup(){
   })).catch(error=>{backupLoaded=null;throw error;});
 }
 $('#notebookBackupFile').onchange=event=>loadBackup().then(backup=>backup.restoreFile(event))
-  .catch(error=>notebookStatus(HazzardHealth.plain(error,'Backup tools could not load. Try again.')));
+  .catch(error=>notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.backupTools)));
 
 const draggingFiles=event=>event.dataTransfer?.types.includes('Files');
 function hideDropHint(){if(backupPopovers)dropHint.hidePopover()}
@@ -2250,13 +2263,13 @@ addEventListener('drop',event=>{
   if(files.length!==1||!(/\.(?:json|txt)$/i.test(file.name)||file.type==='application/json'||file.type==='text/plain')){
     notebookStatus('Drop one Hazzard notebook backup (.json or .txt).');return;
   }
-  if($('#restoreNotebook').disabled){notebookStatus('A restore is already in progress. Drop the file again when it finishes.');return}
+  if($('#restoreNotebook').disabled){notebookStatus(HazzardHealth.trouble.busyRestore);return}
   const transfer=new DataTransfer();transfer.items.add(file);
   loadBackup().then(()=>{
-    if($('#restoreNotebook').disabled){notebookStatus('A restore is already in progress. Drop the file again when it finishes.');return;}
+    if($('#restoreNotebook').disabled){notebookStatus(HazzardHealth.trouble.busyRestore);return;}
     const picker=$('#notebookBackupFile');picker.files=transfer.files;
     picker.dispatchEvent(new Event('change',{bubbles:true}));
-  }).catch(error=>notebookStatus(HazzardHealth.plain(error,'Backup tools could not load. Try again.')));
+  }).catch(error=>notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.backupTools)));
 });
 
 let chapterReader;
@@ -2326,13 +2339,13 @@ function mountQuestionView(chapter,readOnlyChapter,resumeView,restoringScreen){
 // Updates use the existing synchronous saves and wait for their snapshot queue.
 async function prepareReaderUpdate(){
   flushPendingNote();
-  if(mcq?.flushErrorRule?.()===false)throw Error('The question note could not be saved. Back it up in Settings before updating.');
+  if(mcq?.flushErrorRule?.()===false)throw Error(HazzardHealth.trouble.updateNote);
   await window.HazzardFlashcards?.flush();
   mcq?.remember();
   mcq?.save();
-  if(noteFailures.size)throw Error('A highlight note could not be saved. Back up the notebook (the file keeps the note), then tap Discard note in Settings and update.');
-  if(mcq?.hasUnsaved||highlightSaveFailed||displaySaveFailed)throw Error('Some changes are not saved. Keep this page open and save them before updating.');
-  if(!copy.dataset.notLoaded&&rememberPlace()===false)throw Error('Progress could not be saved. Keep this page open and try again.');
+  if(noteFailures.size)throw Error(HazzardHealth.trouble.updateNote);
+  if(mcq?.hasUnsaved||highlightSaveFailed||displaySaveFailed)throw Error(HazzardHealth.trouble.unsavedUpdate);
+  if(!copy.dataset.notLoaded&&rememberPlace()===false)throw Error(HazzardHealth.trouble.updateSave);
   await HazzardStorage.flush();
   HazzardStorage.invalidateStudyValues();
   if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw Error(HazzardStorage.status.snapshotError);
@@ -2362,11 +2375,11 @@ document.addEventListener('click',async event=>{
   if(button.hasAttribute('data-storage-snapshot')){
     setButtonUnavailable(button,'Restoring the local snapshot…');
     try{await HazzardStorage.restoreSnapshot(button.dataset.storageSnapshot);refreshRecoveredReader(button.dataset.storageSnapshot);mcq?.sync();}
-    catch(error){flash(error.message||'Could not restore local snapshot. Existing history kept.');}
+    catch(error){flash(HazzardHealth.plain(error,HazzardHealth.trouble.copyLost));}
     finally{setButtonUnavailable(button);}
   }
   else if(button.hasAttribute('data-storage-file'))$('#notebookBackupFile').click();
-  else{try{HazzardStorage.startFresh(button.dataset.storageFresh);refreshRecoveredReader(button.dataset.storageFresh);mcq?.sync();}catch{flash('Could not start fresh. Existing history kept.');}}
+  else{try{HazzardStorage.startFresh(button.dataset.storageFresh);refreshRecoveredReader(button.dataset.storageFresh);mcq?.sync();}catch{flash(HazzardHealth.trouble.fresh);}}
 });
 const wideReader=matchMedia('(min-width:1200px)');
 function syncQuestionReturn(){
@@ -2578,8 +2591,8 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
       const chapter=new URL(link.href).searchParams.get('chapter');
       const p=all.chapters[chapter]||{chapter,title:notebookTitle(baseChapterId(chapter)),unit:null,snippet:'',ratio:0,at:0};
       all.chapters[chapter]={...p,summaryMode:mode,summaryModeAt:Math.max(Date.now(),(p.summaryModeAt||0)+1)};
-      if(!writeJSON(PLACE_KEY,all))flash('Summary preference could not be saved.');
-    }catch{flash('Summary preference could not be saved.');}
+      if(!writeJSON(PLACE_KEY,all))flash(HazzardHealth.trouble.summaryMode);
+    }catch{flash(HazzardHealth.trouble.summaryMode);}
   },true);
   return {on,hides,sync,requested};
 })();
@@ -2664,7 +2677,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(medicines)styles.push('drug-index');
   let styleFailure=null;
   if(styles.length)modules.push(HazzardLoadScreenStyles(styles).then(loaded=>{
-    if(loaded.includes(false))styleFailure={styles,message:'The page layout did not load. Reconnect and try again.'};
+    if(loaded.includes(false))styleFailure={styles,message:HazzardHealth.trouble.styles};
   }));
   if(questions||books||medicines)modules.push(scripts(readerContentNames));
   if(questions||books||medicines||pane==='notebook'||pane==='cram')modules.push(loadMedia(),loadPassages());
@@ -2873,7 +2886,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
        if(book.markUnits)readingJSON(book.markUnits,low).catch(()=>{});
     },600);
   }
-  setRouteFailure(styleFailure||(missingPage?{missing:true,message:'This link could not be found. Home is open.'}:null));
+  setRouteFailure(styleFailure||(missingPage?{missing:true,message:HazzardHealth.trouble.unknownLink}:null));
   document.dispatchEvent(new CustomEvent('reader-route-ready',{detail:{chapter:mountedId,mode:currentMode,url:url.href}}));
   }finally{
      if(isCurrent()){
@@ -2884,7 +2897,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
 }
 document.addEventListener('reader-route-error',event=>{
   delete document.documentElement.dataset.resolvingRoot;
-  setRouteFailure({message:'This page could not open. Reconnect and try again.'});
+  setRouteFailure({message:HazzardHealth.trouble.route});
   console.error('Reader navigation:',event.detail);
 });
 

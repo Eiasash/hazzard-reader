@@ -67,7 +67,7 @@ window.HazzardMistakeCards = (() => {
     window.HazzardEarlyFetch?.delete(path);
     promise = Promise.all([
       (early||fetch(path)).then(response => {
-        if (!response.ok) throw Error('Mistake cards unavailable. Reconnect and try again.');
+        if (!response.ok) throw Error(HazzardHealth.trouble.weakLoad);
         return response.json();
       }),
       aliasesReady
@@ -90,7 +90,7 @@ window.HazzardMistakeCards = (() => {
   const PRACTICE_KEY='hazzard-weak-practice-v1';
   function readPractice(){
     const value=JSON.parse(localStorage.getItem(PRACTICE_KEY)||'{}');
-    if(!value||typeof value!=='object'||Array.isArray(value))throw Error('Weak spots practice could not be read.');
+    if(!value||typeof value!=='object'||Array.isArray(value))throw Error(HazzardHealth.trouble.weakRead);
     return value;
   }
   function writePractice(topic,session){
@@ -120,7 +120,7 @@ window.HazzardMistakeCards = (() => {
   }
   function updatePractice(topic,token,update){
     const saved=readPractice()[topic];
-    if(saved?.token!==token)throw Error('This set was restarted in another tab.');
+    if(saved?.token!==token)throw Error(HazzardHealth.trouble.setRestart);
     update(saved);
     writePractice(topic,saved);
     return saved;
@@ -183,7 +183,7 @@ window.HazzardMistakeCards = (() => {
         remember();
       },true);
       draw();
-    }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak spots unavailable.</p>';}
+    }catch{if(host.isConnected)host.innerHTML='<p role="alert">'+HazzardHealth.trouble.weakLoad+'</p>';}
   }
 
   function sourceLinks(passages){
@@ -207,7 +207,7 @@ window.HazzardMistakeCards = (() => {
     const card = data.byId.get(cardId);
     if (!card) {
       host.innerHTML = '<div class="weak-concepts-page">' +
-        '<p class="meta">This weak-concept card could not be found.</p>' +
+        '<p class="meta">'+HazzardHealth.trouble.missingConcept+'</p>' +
       '</div>';
       return;
     }

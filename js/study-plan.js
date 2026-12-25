@@ -32,24 +32,24 @@ window.HazzardPlan = (() => {
     return {version: 1, examDate: exam.examDate, examAt: exam.examAt, errors, timer};
   }
   function checkReadable() {
-    if (window.HazzardStorage?.blocked(KEY)) throw Error('Study plan could not be read.');
+    if (window.HazzardStorage?.blocked(KEY)) throw Error(HazzardHealth.trouble.plan);
     const raw = localStorage.getItem(KEY);
     if (raw !== null) {
       let parsed;
-      try { parsed = JSON.parse(raw); } catch { throw Error('Study plan could not be read.'); }
-      if (!valid(parsed)) throw Error('Study plan could not be read.');
+      try { parsed = JSON.parse(raw); } catch { throw Error(HazzardHealth.trouble.plan); }
+      if (!valid(parsed)) throw Error(HazzardHealth.trouble.plan);
     }
   }
   function read() {
     checkReadable();
     const v = HazzardStorage.readProtected(KEY, empty);
-    if (!valid(v)) throw Error('Study plan could not be read');
+    if (!valid(v)) throw Error(HazzardHealth.trouble.plan);
     return canonical(v);
   }
   function safeRead() { try { return read(); } catch { return null; } }
   function write(v) {
     checkReadable();
-    if (!valid(v)) throw Error('Study plan could not be saved');
+    if (!valid(v)) throw Error(HazzardHealth.trouble.planSave);
     HazzardStorage.setItem(KEY, JSON.stringify(v));
     dispatchEvent(new Event('hazzard-plan-change'));
     return v;
@@ -69,7 +69,7 @@ window.HazzardPlan = (() => {
     return left >= 0 ? left : null;
   }
   function setExamDate(value) {
-    if (value !== null && !dateOK(value)) throw Error('Enter a valid date');
+    if (value !== null && !dateOK(value)) throw Error(HazzardHealth.trouble.date);
     const v = read(); v.examDate = value; v.examAt = Math.max(Date.now(), v.examAt + 1);
     const saved = write(v);
     dispatchEvent(new Event('hazzard-review-change'));
@@ -87,7 +87,7 @@ window.HazzardPlan = (() => {
   function errors() { const v = safeRead(); return v ? Object.entries(v.errors).filter(([, e]) => e.rule).map(([id, e]) => ({id, ...e})).sort((a, b) => b.at - a.at) : []; }
   function setError(id, rule) {
     const v = read(), old = v.errors[id] || {tag: '', rule: '', at: 0};
-    const next = {tag: old.tag, rule: String(rule).replace(/\s+/g, ' ').trim().slice(0, 300), at: Math.max(Date.now(), old.at + 1)};
+    const next = {tag: old.tag, rule: String(rule).slice(0, 300), at: Math.max(Date.now(), old.at + 1)};
     if (next.rule === old.rule) return v;
     v.errors[id] = next; return write(v);
   }
@@ -130,16 +130,18 @@ window.HazzardPlan = (() => {
       input.removeAttribute('aria-invalid');
     }
     try { checkReadable(); } catch {
-      if (document.activeElement !== input) input.value = '';
+      if (!input.dataset.draft && document.activeElement !== input) input.value = '';
       clear.hidden = true;
-      note.textContent = 'Study plan could not be read. Restore from backup before changing the exam date.';
+      note.textContent = HazzardHealth.trouble.plan;
       note.setAttribute('role', 'alert');
       return;
     }
-    if(input.dataset.draft&&input.form.classList.contains('settings-active-section'))return;
+    if(input.dataset.draft)return;
     note.removeAttribute('role');
     const value = examDate() || '', left = daysLeft();
-    if (reset===true || document.activeElement !== input) input.value = displayDate(value);
+    // A valid date may have been entered with dots or digits alone.
+    // Background status updates leave both that spelling and an invalid draft intact.
+    if ((reset===true || document.activeElement !== input) && inputDate(input.value)!==(value||null)) input.value = displayDate(value);
     clear.hidden = !value || input.form.classList.contains('settings-active-section');
     note.textContent = value ? left === null ? 'Exam date has passed' : left === 0 ? 'Exam is today' : left + (left === 1 ? ' day left' : ' days left') : '';
     showPace(note, left);
@@ -159,7 +161,7 @@ window.HazzardPlan = (() => {
       const unanswered = HazzardMCQ.unseenPool(catalog).length;
       const studied = Array.from({length: PACE_DAYS}, (_, i) => HazzardMCQ.answeredToday(HazzardReview.plus(today, -i))).filter(d => d.answered);
       const rate = studied.reduce((sum, d) => sum + d.new, 0) / studied.length || 0, need = Math.ceil(unanswered / rate);
-      text = !unanswered ? 'No new past-exam or practice questions available.' :
+      text = !unanswered ? HazzardHealth.trouble.emptyBank :
         !rate ? 'No new questions answered in the last two weeks, so there is no pace yet.' :
         (need <= left ? 'On pace: ' : 'Behind: ') + number(unanswered) + ' new questions take ' + number(need) + (need === 1 ? ' study day' : ' study days') +
           ' at your ' + number(Math.max(1, Math.round(rate))) + ' new a day.' + (need <= left ? '' : ' It takes ' + number(Math.ceil(unanswered / left)) + ' a day.');
@@ -173,8 +175,8 @@ window.HazzardPlan = (() => {
     const countdown=()=>form.classList.contains('settings-active-section');
     function persist(value) {
       let message='';
-      if(value===undefined || (countdown() && value===null)) message='Enter a valid date as DD/MM/YYYY.';
-      else if(countdown() && value<day()) message='Choose today or a future date for the countdown.';
+      if(value===undefined || (countdown() && value===null)) message=HazzardHealth.trouble.date;
+      else if(countdown() && value<day()) message=HazzardHealth.trouble.laterDate;
       if(message) {
         input.setAttribute('aria-invalid','true');note.setAttribute('role','alert');note.textContent=message;
         return false;
@@ -184,7 +186,7 @@ window.HazzardPlan = (() => {
       }
       try { setExamDate(value); } catch (err) {
         if (!HazzardHealth.isQuota(err)) HazzardHealth.error('exam date save', err);
-        note.textContent = HazzardHealth.isQuota(err) ? HazzardHealth.NOTEBOOK_FULL : 'Not saved — ' + HazzardHealth.plain(err, 'something went wrong while saving.');
+        note.textContent = HazzardHealth.isQuota(err) ? HazzardHealth.NOTEBOOK_FULL : HazzardHealth.plain(err, HazzardHealth.trouble.planSave);
         note.setAttribute('role','alert');
         return false;
       }
@@ -192,7 +194,7 @@ window.HazzardPlan = (() => {
       return true;
     }
     input.addEventListener('input',()=>{
-      if(countdown())input.dataset.draft='1';
+      input.dataset.draft='1';
     });
     input.addEventListener('change',()=>{
       if(!countdown())persist(inputDate(input.value));
