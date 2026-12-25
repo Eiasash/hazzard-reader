@@ -99,7 +99,7 @@ Always exclude reversible triggers before pacing. Pace symptomatic irreversible 
 
 ### Atrioventricular conduction block
 
-Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV node, His bundle, bundle branches, or Purkinje fibers. Always exclude transient causes before pacing. Pace acquired **Mobitz type II**, high-grade, or complete AVB, plus symptomatic AVB from required medications. Use VVI pacing only when expected ventricular pacing is infrequent.
+Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV node, His bundle, bundle branches, or Purkinje fibers. Always exclude transient causes before pacing. Pace symptomatic acquired **Mobitz type II**, high-grade, or complete AVB, including AVB caused by a required medication. Use VVI pacing only when expected ventricular pacing is infrequent.
 
 **Atrioventricular block ECG patterns and pacing indications**
 
@@ -114,19 +114,19 @@ Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV no
 
 **How to read AV block pacing rules**
 
-- **Always pace (current guidance: if nonreversible, regardless of symptoms):** **Mobitz type II** (constant PR before/after dropped beat), **high-grade AVB** (≥2 consecutive blocked P waves), and **complete (3rd-degree) AVB**.
+- **Pace (the book: when symptomatic):** **Mobitz type II** (constant PR before/after dropped beat), **high-grade AVB** (consecutive blocked P waves), and **complete (third-degree) AVB**.
 - **Pace selectively:** **1st-degree AVB** (PR >200 ms) needs no pacemaker alone; **Mobitz I** (progressive PR prolongation) and **2:1 AVB** require pacing only if symptomatic or infra-Hisian/infranodal.
 - **Pre-pacing check:** always exclude transient/reversible causes (drugs, ischemia, electrolytes) before implanting a permanent pacemaker.
 
-> Current practice (not the book): Acquired Mobitz II, high-grade, or third-degree AVB that is not reversible or physiologic warrants permanent pacing regardless of symptoms (2018 ACC/AHA/HRS bradycardia guideline) — Harrison 22e, p. 1930, 2025.
+> Current practice (not the book): Exam: pace acquired Mobitz type II, high-grade or third-degree AV block when it is symptomatic; now: pace it regardless of symptoms unless it is reversible or physiologic. <span class="study-source-link">— Harrison 22e, p. 1930, 2025</span>
 
 ### Pacing burden and cardiac resynchronization
 
 Frequent RV pacing is associated with ventricular dyssynchrony, left ventricular (LV) dilation, functional mitral regurgitation (MR), and pacing-induced cardiomyopathy. In the Mode Selection Trial (MOST), RV pacing **40% or more** of the time increased heart failure (HF) hospitalizations 2.6-fold.
 
-For AVB with left ventricular ejection fraction (LVEF) below 50% and expected pacing over 40%, cardiac resynchronization therapy (CRT) is reasonable. Conventional RV pacing suits expected pacing below 40%. Conduction-system alternatives include His-bundle pacing (HBP) and left bundle branch area pacing (LBBAP).
+For AVB with left ventricular ejection fraction (LVEF) below 50% and expected pacing over 40%, cardiac resynchronization therapy (CRT) is reasonable. Conventional RV pacing suits expected pacing below 40%, and conduction-system alternatives include His-bundle pacing (HBP) and left bundle branch area pacing (LBBAP).
 
-> Current practice (not the book): With high-degree AV block and LVEF ≤40% needing ventricular pacing, ESC guidance recommends biventricular CRT rather than RV pacing regardless of NYHA class or QRS duration when frequent (>20%) pacing is anticipated, and the ESC/EHRA conduction-system pacing consensus also considers conduction-system pacing appropriate in lieu of BiV-CRT when LVEF is <40% with >20% expected pacing or when LVEF is >40% with >20% expected pacing. <span class="study-source-link">— ESC/European Heart Rhythm Association conduction-system pacing consensus, 2025</span>
+> Current practice (not the book): Exam: in AV block, CRT when LVEF is below 50% and expected ventricular pacing is over 40%. Now: CRT rather than RV pacing for any AV block that needs pacing when LVEF is 40% or less. <span class="study-source-link">— ESC, 2025</span>
 
 **Algorithm — choosing pacing mode in irreversible bradycardia (pp. 1197–1199)**
 
@@ -159,7 +159,7 @@ no: Use atrial-based pacing (AAI or DDD), reserving VVI or leadless pacing for i
 
 Transcatheter aortic valve replacement (TAVR) causes new LBBB in 19% to 55% and high-degree AVB in 10%. Half of these may resolve before discharge. Pace new symptomatic AVB with hemodynamic instability before discharge. Indications for pacing persistent asymptomatic LBBB are evolving. Monitor prolonged PR or new block because up to **30% with new LBBB** develop delayed high-degree AVB.
 
-> Current practice (not the book): Implant a permanent pacemaker when complete or high-degree AVB **persists for 24–48 hours** after TAVR, whatever the symptoms. — European Society of Cardiology (ESC) cardiac pacing guideline, 2021.
+> Current practice (not the book): Exam: before discharge, pace new AV block after TAVR that causes symptoms and instability; now: also pace high-grade or complete block that persists, regardless of symptoms. <span class="study-source-link">— ESC, 2021; Harrison 22e, p. 1930, 2025</span>
 
 Predictors of post-TAVR pacing include:
 
@@ -211,23 +211,21 @@ In the Atrial Fibrillation Follow-up Investigation of Rhythm Management (AFFIRM)
 
 Older adults experience more AAD toxicity from altered pharmacokinetics, drug interactions, and organ dysfunction. Rate control is preferred in older adults with mild or no symptoms; rhythm control is preferred when AF causes symptoms.
 
-> Current practice (not the book): In EAST-AFNET 4, rhythm control started within 1 year of diagnosis (80% with antiarrhythmic drugs) reduced cardiovascular death, stroke, or hospitalization for HF or acute coronary syndrome versus usual rate control, in patients older than 75 or with cardiovascular conditions — ESC AF guideline, 2024.
+> Current practice (not the book): Exam: rate control in older patients with mild or no symptoms; now: rhythm control can also be offered in the first year after diagnosis, to reduce admissions, stroke, and death. <span class="study-source-link">— ACC/AHA, 2023; ESC, 2024</span>
 
 ### Rate control
 
-Beta-blockers and nondihydropyridine calcium channel blockers (CCBs), diltiazem and verapamil, slow AV-nodal conduction as first-line agents. Dihydropyridines such as amlodipine do not control AF rate. Target a resting rate of 80 to 110 bpm when symptoms and HF are controlled.
+Beta-blockers and nondihydropyridine calcium channel blockers (CCBs), diltiazem and verapamil, slow AV-nodal conduction as first-line agents. Dihydropyridines such as amlodipine do not control AF rate. Target a resting rate of 80 to 110 bpm when symptoms and HF are controlled; today any resting rate below 110 bpm is accepted<span class="study-source-link"> (ESC, 2024)</span>.
 
-Rapid titration or high doses risk hypotension, blunted baroreceptors, and **conduction disturbances** such as AV block. Nondihydropyridine CCBs are associated with higher mortality when LVEF is below 40%. Avoid diltiazem and verapamil in heart failure with reduced ejection fraction (HFrEF). Digoxin is less effective and carries a narrow window requiring caution in unstable kidney function.
+Rapid titration or high doses risk hypotension, blunted baroreceptors, and **conduction disturbances** such as AV block. Nondihydropyridine CCBs are associated with higher mortality when LVEF is below 40%, so avoid diltiazem and verapamil in heart failure with reduced ejection fraction (HFrEF). Digoxin is less effective, not a first-line drug, and carries a narrow window requiring caution in unstable kidney function; do not exceed 0.125 mg/day<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. When a digoxin level is measured, keep it below 1.2 ng/mL<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
 For refractory severe symptoms, AV-node ablation plus a PPM controls ventricular rate. It improves symptoms, quality of life (QOL), and tachycardia-induced cardiomyopathy. In pre-existing HF, biventricular pacing after AV-node ablation is associated with a longer 6-minute walk than RV pacing. However, AV-node ablation does not eliminate AF or the need for anticoagulation.
-
-> Current practice (not the book): Guidelines target a lenient rate below 110 bpm with no 80 bpm floor. Restrict diltiazem and verapamil to LVEF above 40%. Cap digoxin at 0.125 mg/day (level <1.2 ng/mL; lower in stage 4–5 chronic kidney disease [CKD]) — ESC AF guideline, 2024; ACC/AHA/ACCP/HRS AF guideline, 2023; American Geriatrics Society Beers Criteria, 2023.
 
 ### Rhythm control drugs
 
 Acutely, intravenous (IV) or oral AADs restore sinus rhythm in 30% to 75% of patients. Direct-current cardioversion (DCCV) succeeds in 75% to 90%. Long-term drug choice depends on underlying heart structure.
 
-In reduced ejection fraction or HF (including NYHA class IV), **amiodarone or dofetilide** can be used; dronedarone and class Ic drugs are contraindicated. Monitor QT intervals inpatient when starting dofetilide or sotalol. Avoid dofetilide below creatinine clearance (CrCl) 20 mL/min for corrected QT (QTc) risk. Watch for thyroid, lung, liver, or skin toxicity on amiodarone.
+In reduced ejection fraction or HF (including NYHA class IV), **amiodarone or dofetilide** (not marketed in Israel) can be used; dronedarone and class Ic drugs are contraindicated, and dronedarone is also avoided in permanent AF<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Monitor QT intervals inpatient when starting dofetilide or sotalol. Avoid dofetilide below creatinine clearance (CrCl) 20 mL/min for corrected QT (QTc) risk. Watch for thyroid, lung, liver, or skin toxicity on amiodarone.
 
 **Atrial fibrillation rhythm options by cardiac status**
 
@@ -237,15 +235,11 @@ In reduced ejection fraction or HF (including NYHA class IV), **amiodarone or do
 | Coronary artery disease (CAD) | Class III (sotalol, dofetilide, dronedarone, amiodarone) | Class Ic (flecainide, propafenone) contraindicated |
 | Reduced ejection fraction or HF (including NYHA IV) | Amiodarone or dofetilide | Class Ic and dronedarone contraindicated |
 
-> Current practice (not the book): Avoid flecainide and propafenone after MI or at LVEF ≤40%. Also avoid them with severe left ventricular hypertrophy (LVH). Avoid dronedarone in permanent AF, NYHA III–IV, or recent decompensated HF — ACC/AHA/ACCP/HRS AF guideline, 2023; ESC AF guideline, 2024.
-
 ### Catheter and surgical ablation
 
 Catheter ablation isolates the pulmonary vein antra and beats AADs at preventing recurrence. The Catheter Ablation versus Antiarrhythmic Drug Therapy in Atrial Fibrillation (CABANA) trial randomized 2,204 patients. Ablation did not improve 5-year primary outcomes. However, it cut AF recurrence and the secondary composite of death or cardiovascular hospitalization.
 
-HFrEF meta-analyses show lower mortality with ablation. CABANA subgroup analyses, however, suggested more benefit in HF **below age 65** and none evident above 75. No compelling data show that ablation lowers stroke risk, so continue stroke prevention by risk score. Surgical Cox maze is an option during cardiac surgery.
-
-> Current practice (not the book): Catheter ablation is first-line in selected younger, low-comorbidity patients with symptomatic paroxysmal AF. It also benefits suitable HFrEF patients on guideline-directed medical therapy (GDMT) — ACC/AHA/ACCP/HRS AF guideline, 2023.
+HFrEF meta-analyses show lower mortality with ablation. CABANA subgroup analyses, however, suggested more benefit in HF **below age 65** and none evident above 75. No compelling data show that ablation lowers stroke risk, so continue stroke prevention by risk score. Surgical Cox maze is an option during cardiac surgery. In selected younger patients with few comorbidities and symptomatic paroxysmal AF, catheter ablation can be the first-line treatment<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1200">1200–1202</a> · <a href="?chapter=77#book-table-77-6">Table 77-6</a> · 2023 ACC/AHA/ACCP/HRS AF guideline (weight target, dofetilide, amiodarone)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2f108a771e027a49d0986f2e,mcq-cdc9bd78706bb7538460a9ec,mcq-f2071d46927ab12d9f43632b">Asked 3x · 2026, 2024</a></p>
@@ -289,7 +283,7 @@ Score 6 | 9.8% | p. 1202
 - **Exam trap:** age and stroke count in both scores, so most older patients score high on both; since the benefit of anticoagulation outweighs bleeding risk in most, a high HAS-BLED calls for closer follow-up (blood count, liver and kidney tests), not by itself for withholding the anticoagulant.
 - **Memory hook:** in **CHA₂DS₂** the subscript **2** marks the two **double** items: **A**ge 75 and **S**troke.
 
-> Current practice (not the book): The 2024 ESC guideline replaces sex with CHA₂DS₂-VA, anticoagulating at ≥2 and considering at 1. Bleeding risk scores should not be used to decide on starting or withdrawing anticoagulation — ESC AF guideline, 2024.
+> Current practice (not the book): Exam: CHA₂DS₂-VASc, which counts female sex: anticoagulate at 2 or more in men, 3 or more in women. Now: CHA₂DS₂-VA, without sex: anticoagulate at 2 or more, consider it at 1. <span class="study-source-link">— ESC, 2024 and 2026</span>
 
 High HAS-BLED scores or falls prompt fixing modifiable risks rather than withholding OAC. In stable CAD over 1 year post-revascularization, give OAC without aspirin. After AF during acute medical illness or surgery, outpatient follow-up for thromboembolic risk stratification, OAC decision-making, and AF surveillance is beneficial given high recurrence risk. <span class="study-source-link">(ACC/AHA/ACCP/HRS AF guideline, 2023)</span>
 
@@ -333,11 +327,11 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 | Apixaban | 5 mg twice daily, 2.5 mg if ≥2: ≥80 years, ≤60 kg, creatinine ≥1.5 mg/dL (133 µmol/L) | Usable in dialysis per ACC, preferred by Beers in NVAF |
 | Rivaroxaban | 20 mg daily, 15 mg if CrCl 15–49 mL/min | Avoid Child-Pugh B/C, Beers avoids long-term use |
 | Edoxaban | 60 mg daily, 30 mg if CrCl 15–50, ≤60 kg, or strong P-glycoprotein inhibitor | None in end-stage CKD or dialysis; less effective at CrCl >95 mL/min |
-| Dabigatran | 150 mg twice daily, 110 mg if ≥80 years, verapamil, or GI bleed risk | Contraindicated at CrCl <30 mL/min, end-stage CKD, or dialysis; Beers: use with caution |
+| Dabigatran | 150 mg twice daily, 110 mg if ≥80 years, verapamil, or GI bleed risk | Not in end-stage CKD or dialysis; at CrCl <30 mL/min exam and Israel differ (see below); Beers: use with caution |
 
-> Current practice (not the book): The 2023 American Geriatrics Society (AGS) Beers Criteria avoid rivaroxaban for long-term treatment of nonvalvular AF in favor of safer DOACs, particularly apixaban. The Israeli dabigatran label sets **110 mg twice daily from age 80** and contraindicates treatment at CrCl <30 mL/min. The lower dose some tables list for CrCl 15–30 does not apply in Israel or Europe. Rivaroxaban 15 mg daily covers CrCl 15–49 mL/min, with caution at 15–29. — AGS Beers Criteria, 2023; Pradaxa prescribing information, Ministry of Health, 2022; Xarelto product information, European Medicines Agency, 2026.
+> Current practice (not the book): Exam: dabigatran at a lower dose when CrCl is 15 to 30 mL/min. Now: in Israel dabigatran is contraindicated when CrCl is below 30 mL/min. <span class="study-source-link">— Israeli dabigatran label (Ministry of Health), 2022; AGS Beers Criteria, 2023</span>
 
-> Current practice (not the book): The <span class="study-source-link">2023</span> ACC guideline recommends warfarin or an evidence-based dose of apixaban at CrCl <15 mL/min or on dialysis, while its dosing table lists rivaroxaban 15 mg daily from pharmacokinetic data only. However, the European (EMA) label does not recommend rivaroxaban at CrCl <15 mL/min. <span class="study-source-link">— ACC/AHA/ACCP/HRS AF guideline, 2023; Xarelto product information, European Medicines Agency</span>
+> Current practice (not the book): Exam: warfarin or apixaban when CrCl is below 15 mL/min. Now: in Israel apixaban is not recommended below 15 mL/min or on dialysis. <span class="study-source-link">— Israeli apixaban physician guide, 2026</span>
 
 ### Reversal, occlusion, and occult AF
 
@@ -345,9 +339,7 @@ Reverse dabigatran with **idarucizumab**, hemodialysis, or prothrombin complex c
 
 For patients who cannot take long-term OAC but can tolerate short-term warfarin, the **Watchman** left atrial appendage occlusion (LAAO) device is an option. Its protocol gives warfarin (INR 2–3) for 45 days until transesophageal echocardiography (TEE) confirms closure. Give aspirin plus clopidogrel for 6 months afterward, then lifelong aspirin. Surgical left atrial appendage (LAA) ligation can accompany cardiac surgery.
 
-In about 30% of embolic strokes no cause is apparent (cryptogenic stroke, or embolic stroke of undetermined source [ESUS]). Empiric rivaroxaban or dabigatran failed to beat aspirin and raised bleeding, so confirm AF by loop recorder first. Device-detected atrial high-rate episodes (AHREs) above 180 to 190 bpm require electrogram review. Consider OAC for confirmed AF **longer than 6 minutes** if CHA₂DS₂-VASc >2, or >24 hours if >1.
-
-> Current practice (not the book): In device-detected subclinical AF (ARTESiA), apixaban reduced stroke or systemic embolism versus aspirin but increased major bleeding; a DOAC may be considered at elevated stroke risk unless bleeding risk is high — ESC AF guideline, 2024.
+In about 30% of embolic strokes no cause is apparent (cryptogenic stroke, or embolic stroke of undetermined source [ESUS]). Empiric rivaroxaban or dabigatran failed to beat aspirin and raised bleeding, so confirm AF by loop recorder first. Device-detected atrial high-rate episodes (AHREs) above 180 to 190 bpm require electrogram review. Consider OAC for confirmed AF **longer than 6 minutes** if CHA₂DS₂-VASc >2, or >24 hours if >1. In device-detected AF lasting 6 minutes to 24 hours, apixaban lowers stroke or systemic embolism but raises major bleeding, so first exclude a high bleeding risk<span class="study-source-link"> (Harrison 22e, p. 1950, 2025; ESC, 2024)</span>.
 
 Table 77-8 (p. 1203): who needs anticoagulation in atrial fibrillation, which drug to choose, and how kidney function changes it.
 
@@ -357,7 +349,7 @@ Table 77-8 (p. 1203): who needs anticoagulation in atrial fibrillation, which dr
 
 > *[sic — Table 77-8 gives a target INR of 2–3 for all valvular AF, mechanical valves included; the book's own Table 75-15 (p. 1161) gives 2.5–3.5 for a mechanical mitral valve and for a mechanical aortic valve with atrial fibrillation.]*
 
-> Current practice (not the book): in Israel dabigatran is contraindicated at a creatinine clearance below 30 mL/min, so the reduced dose this table gives for 15 to 30 mL/min does not apply — Pradaxa prescribing information, Ministry of Health, 2022.
+> Current practice (not the book): Exam and now: for long-term treatment avoid rivaroxaban and prefer apixaban, which causes less bleeding; the book's equal choice between them is out of date. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1202">1202–1205</a> · <a href="?chapter=77#book-table-77-7">Table 77-7</a> · <a href="?chapter=77#book-table-77-8">Table 77-8</a> · <a href="?chapter=77#book-table-77-9">Table 77-9</a> · <a href="?chapter=75#p1161">Ch. 75, p. 1161 (Table 75-15)</a> · Harrison 22e, pp. 954 (PCC dose), 1950 · AGS Beers Criteria 2023 · ESC AF guideline 2024 (FRAIL-AF) · 2020 ACC/AHA valve guideline (INR 3.0 for mechanical mitral valve and mechanical aortic valve with AF) · andexanet withdrawal: US Food and Drug Administration safety communication, 2025 · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3">Pradaxa prescribing information, Ministry of Health</a> · <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto">Xarelto product information, European Medicines Agency</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-85190c8c8b3e355b84d145cd">Asked 7x · 2026, 2025, 2024, 2023, 2020</a></p>
@@ -394,9 +386,7 @@ Incidental asymptomatic nonsustained ventricular tachycardia (NSVT) warrants che
 | Primary (nonischemic) | Nonischemic cardiomyopathy on GDMT | LVEF ≤35% (NYHA II–III) |
 | Secondary | Nonreversible VT or ventricular fibrillation (VF) arrest, structural sustained VT, or unexplained syncope with EPS-inducible sustained VT/VF | No LVEF cutoff |
 
-> Current practice (not the book): Primary ICD timing requires ≥40 days after MI and ≥90 days after revascularization. The 2017 AHA/ACC/HRS guideline uses LVEF ≤30% for NYHA I and meaningful survival >1 year — AHA/ACC/HRS ventricular arrhythmia guideline, 2017.
-
-An **ICD** placed just 2 weeks after MI or 1 month after bypass is premature. Compared with AADs, ICDs reduce SCD and total mortality in both primary and secondary prevention.
+For primary prevention, first give at least 3 months of optimal drug therapy, and refer only when survival beyond 1 year with good function is expected<span class="study-source-link"> (ESC, 2026)</span>. An **ICD** placed just 2 weeks after MI or 1 month after bypass is premature. Compared with AADs, ICDs reduce SCD and total mortality in both primary and secondary prevention.
 
 Age alone should not bar an ICD, though octogenarian survival data remain limited. Individualize by function, cognition, and comorbidities. Discuss shock burdens at implantation and the option to deactivate shocks near death (see Israeli context below).
 

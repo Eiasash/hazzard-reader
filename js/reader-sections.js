@@ -389,10 +389,10 @@ window.HazzardSections = (() => {
     observer.observe(panel);
     return ()=>observer.disconnect();
   }
-  let release=()=>{};
+  let release=()=>{},visible=()=>null,headingFor=()=>null;
   function mount({copy, scroll, scrollFromReadingGutter, readingTopEdge, landOnHeading, title, questions}) {
     installSheetGestures();
-    release();release=()=>{};targets=new Map();refreshHeading=()=>{};captureHeading=()=>{};
+    release();release=()=>{};visible=()=>null;headingFor=()=>null;targets=new Map();refreshHeading=()=>{};captureHeading=()=>{};
     document.body.classList.remove('with-section-outline');
     scroll.querySelector(':scope > .section-outline-slot')?.remove();
     const pane = document.querySelector('[data-pane="contents"]');
@@ -474,8 +474,7 @@ window.HazzardSections = (() => {
     }
     let outline,outlineSlot;
     function invalidate(){cachedOffsets=null;queue();}
-    function update(){
-      frame=0;if(!copy.isConnected||scroll.inert)return;
+    function offsets(){
       if(!cachedOffsets){
         const view=scroll.getBoundingClientRect(),y=scroll.scrollTop;
         cachedOffsets=[];
@@ -485,6 +484,23 @@ window.HazzardSections = (() => {
           cachedOffsets.push({row,top:box.top-view.top+y});
         }
       }
+      return cachedOffsets;
+    }
+    // Diagnostics reuses the printed outline. Only measure after a scroll settles.
+    // Each section ends at the next visible heading, including in long chapters.
+    visible=()=>{
+      if(!copy.isConnected||scroll.inert||questions())return null;
+      const top=scroll.scrollTop+readingTopEdge()-scroll.getBoundingClientRect().top;
+      return {rows:offsets(),top,bottom:scroll.scrollTop+scroll.clientHeight};
+    };
+    headingFor=node=>{
+      if(!node||!copy.contains(node))return null;
+      return sections.findLast(({heading})=>heading.contains(node)||
+        (heading.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING))?.title||null;
+    };
+    function update(){
+      frame=0;if(!copy.isConnected||scroll.inert)return;
+      offsets();
       // Use the live reading edge, including Find and a collapsed header.
       // A jump places its heading eight pixels below that edge.
       const line=scroll.scrollTop+readingTopEdge()-scroll.getBoundingClientRect().top+8+0.5;
@@ -576,5 +592,5 @@ window.HazzardSections = (() => {
       layout();
     }
   }
-  return {addPanelHandle,panelPreference,setPanelPreference,recentChapterIds:()=>recentChapters('').map(item=>item.base),refresh:()=>refreshHeading(),capture:()=>captureHeading(),mount,jump};
+  return {visible:()=>visible(),headingFor:node=>headingFor(node),addPanelHandle,panelPreference,setPanelPreference,recentChapterIds:()=>recentChapters('').map(item=>item.base),refresh:()=>refreshHeading(),capture:()=>captureHeading(),mount,jump};
 })();

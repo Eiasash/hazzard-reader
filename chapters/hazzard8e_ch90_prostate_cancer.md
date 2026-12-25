@@ -76,6 +76,18 @@ A summary of the various screening recommendations is provided in Table 90-1. Th
 
 ![Table 90-1](hazzard8e_ch90_table-90-1_p1411.webp)
 
+**Table 90-1 - PSA screening recommendations in older adults<sup>a</sup>**
+
+| ORGANIZATION | RECOMMENDATIONS |
+|---|---|
+| NCCN | > Age 75: PSA screening should be done only in very healthy men with little or no comorbidity to detect the small number of aggressive cancers that pose a significant risk if left undetected. |
+| USPSTF 2018 | Age 55–69: individualized and informed decision-making regarding PSA screening (grade C)<br>> Age 70: PSA screening not recommended (Grade D) |
+| AUA 2018 | Age 55–69: Shared decision-making and review of risks/benefits prior to PSA screening. If electing PSA screening, an interval of 2 or more years may be preferred over annual screening.<br>> Age 70: No PSA screening with less than 10–15 years of life expectancy |
+
+<sup>a</sup>Not applicable to men at higher risk for prostate cancer.
+
+AUA, American Urological Association; NCCN, National Comprehensive Cancer Network; PSA, prostate-specific antigen; USPSTF, US Preventative Services Task Force.
+
 > Current practice (not the book): the Ministry of Health/ICDC cancer registry report notes that bodies such as the USPSTF recommended against blanket population PSA screening of average-risk men, and the decision to test is individual based on personal and family history in shared decision with the physician. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">MoH</a>)</span>
 
 <a id="p1412"></a>**[p. 1412]**
@@ -105,6 +117,19 @@ After an initial diagnosis of prostate cancer, treatment decisions should take i
 <a id="p1413"></a>**[p. 1413]**
 
 ![Table 90-2](hazzard8e_ch90_table-90-2_p1413.webp)
+
+**Table 90-2 - Guidelines for staging imaging evaluation**
+
+| RISK | PARAMETERS | | | IMAGING EVALUATION |
+|---|---|---|---|---|
+| Very low | • T1c AND<br>• Grade group 1 AND<br>• PSA < 10 ng/mL AND<br>• Fewer than 3 prostate biopsy cores positive, ≤ 50% cancer in each core AND<br>• PSA density < 0.15 ng/mL | | | Not indicated |
+| Low | • T1-T2a AND<br>• Grade group 1 AND<br>• PSA < 10 ng/mL | | | Not indicated |
+| Intermediate | Has no high- or very high-risk features and has one or more of these:<br>• T2b-T2c<br>• Grade group 2 or 3<br>• PSA 10–20 ng/mL | Favorable | • 1 intermediate risk factor AND<br>• Grade group 1 or 2 AND<br>• < 50% biopsy core positive | Bone scan is not recommended. Perform pelvic/abdominal imaging. |
+| Intermediate | Has no high- or very high-risk features and has one or more of these:<br>• T2b-T2c<br>• Grade group 2 or 3<br>• PSA 10–20 ng/mL | Unfavorable | • 2 or 3 intermediate risk factor AND/OR<br>• Grade group 3 AND/OR<br>• ≥ 50% biopsy core positive | Bone scan is recommended if T2 and PSA > 10 ng/mL. Perform pelvic/abdominal imaging. |
+| High | • T3a OR<br>• Grade group 4 or 5 OR<br>• PSA > 20 ng/mL | | | Perform bone scan and pelvic/abdominal imaging. |
+| Very high | • T3b-T4 OR<br>• Primary Gleason pattern 5 OR<br>• > 4 cores with grade group 4 or 5 | | | Perform bone scan and pelvic/abdominal imaging. |
+
+PSA, prostate-specific antigen; T, tumor size based on the standard TNM classification.
 
 *[sic — Table 90-2 prints the very-low-risk PSA density as "< 0.15 ng/mL"; PSA density is serum PSA (ng/mL) divided by prostate volume (cc), so the threshold is below 0.15 ng/mL/cc (AUA/ASTRO localized prostate cancer guideline, 2022)]*
 
@@ -161,6 +186,18 @@ Patients with a rising PSA and no clinical, symptomatic, or radiographic evidenc
 <a id="p1416"></a>**[p. 1416]**
 
 ![Table 90-3](hazzard8e_ch90_table-90-3_p1416.webp)
+
+**Table 90-3 - Commonly used hormonal therapy options**
+
+| TREATMENT | MECHANISM | EXAMPLE | ADMINISTRATION |
+|---|---|---|---|
+| Orchiectomy | Removal of major source of testosterone | | Surgical |
+| LHRH agonist/antagonist | Stops the pulsatile secretion of LHRH from the pituitary and production of testosterone by the testes | Zoladex, Lupron, Trelstar | By depot injection, every 3–4 mo |
+| First-generation antiandrogen | Androgen receptor antagonist | Casodex, Eulexin, Nilandron | Daily pill |
+| CYP17 inhibitors | Inhibit synthesis of adrenal and testicular androgens | Abiraterone acetate | Daily pill |
+| Second-generation antiandrogen | Androgen receptor antagonist | Enzalutamide, apalutamide, darolutamide | Daily pill |
+
+LHRH, luteinizing hormone–releasing hormone.
 
 *[sic — the table says LHRH agonists/antagonists stop the pulsatile secretion of LHRH "from the pituitary"; the book's own p1533 places gonadotropin-releasing hormone secretion in the hypothalamus, and Harrison 22e, p701, gives the drugs acting on pituitary receptors. The table's examples (Zoladex, Lupron, Trelstar) are all agonists]*
 

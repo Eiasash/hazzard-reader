@@ -64,15 +64,35 @@ The GI tract is the largest immunological system in mammals. Older people appear
 
 *TABLE 84-1 ■ SMALL INTESTINAL FUNCTION*
 
+| AGING EFFECTS ON SMALL INTESTINAL FUNCTION | CLINICAL IMPLICATIONS |
+|---|---|
+| Mucosal epithelial cell regeneration ↑<br>Crypt cell proliferation ↑ | Uncertain |
+| Maturation and expression of brush border enzymes ↓ | May affect absorption during recovery from epithelial damage due to infection or inflammation |
+| Specific activity of disaccharidases, aminopeptidases unchanged | Absorption of lactose, mannitol and lipid unaffected in age > 60 years |
+| Rapidly absorbed proteins (eg, whey) ↑ | Possible greater net protein gain |
+| Specific micronutrient absorption ↓ | Decreased uptake of vitamin D, folic acid, vitamin B<sub>12</sub>, calcium, copper, zinc, fatty acids, cholesterol |
+| Iron absorption ↓ | Dietary iron content usually more than adequate to replace losses |
+| Visceral chemosensitivity and hormone responsiveness ↑ | Increased satiety |
+
 complex process that involves a series of events: antigen uptake and presentation of antigen at the mucosal surface by specialized epithelial cells (M cells) overlying Peyer patches in the small intestine; differentiation and migration of immunologically competent lymphocytes to the lamina propria; regulation of local antibody production in the intestinal wall; and mucosal epithelial cell receptor–mediated transport of antibodies to the intestinal lumen. Table 84-3 summarizes the effect of aging on intestinal immunity.
 
 ![Table 84-2](hazzard8e_ch84_table-84-2_p1301.webp)
 
 *TABLE 84-2 ■ COLONIC FUNCTION*
 
+| AGING EFFECTS ON COLONIC FUNCTION | CLINICAL IMPLICATIONS |
+|---|---|
+| 1. Mucosal epithelial cell growth and differentiation altered | Increased risk of colonic mucosal dysplasia and cancer |
+| 2. Release of acetylcholine in myenteric neurons ↓<br>3. Calcium entry into ↓ myenteric neurons<br>4. Colonic muscle cells ↓ | Higher prevalence of constipation older than age 60 |
+| 5. Nitric oxide-containing neurons in myenteric plexus ↓ | Impaired relaxation of colonic muscle predisposing to development of colonic diverticulosis |
+
 ![Table 84-3](hazzard8e_ch84_table-84-3_p1301.webp)
 
 *TABLE 84-3 ■ GASTROINTESTINAL IMMUNITY*
+
+| AGING EFFECTS ON GASTROINTESTINAL IMMUNITY | |
+|---|---|
+| • Antigen presentation and uptake in small bowel +/-<br>• Gastrointestinal T-cell immunity and recruitment ↓<br>• Gastrointestinal B-cell immunity and recruitment ↓ | • Number of Peyer patches in small bowel +/-<br>• ↓ Number of rectal T lymphocytes<br>• ↓ IL-2 release<br>• ↓ Recruitment of IgA-producing B lymphocytes in small bowel<br>• ↓ IgA production |
 
 ### Gastrointestinal Drug Metabolism
 
@@ -89,6 +109,12 @@ Differences in usual diagnosis for common presenting lower GI symptoms among old
 ![Table 84-4](hazzard8e_ch84_table-84-4_p1302.webp)
 
 *TABLE 84-4 ■ INFLUENCE OF AGE ON LIKELY DIAGNOSIS OF LOWER GASTROINTESTINAL SYMPTOMS*
+
+| SYMPTOM | YOUNGER PATIENT | OLDER PATIENT |
+|---|---|---|
+| Rectal bleeding | Hemorrhoids<br>Inflammatory bowel disease<br>Colonic polyp | Diverticulosis<br>Vascular ectasia<br>Colon cancer |
+| Constipation | Irritable bowel syndrome | Obstructing lesion |
+| Anal stricture | Inflammatory bowel disease | Neoplasm<br>Radiation-induced injury |
 
 examination and some laboratory tests including tests of liver function are unaffected by aging, and any abnormality should be evaluated for the presence of a disease state and not dismissed as an age-related change.
 
@@ -166,6 +192,16 @@ Risk factors for the development of C difficile colitis are summarized in Table 
 
 *TABLE 84-5 ■ RISK FACTORS FOR CLOSTRIDIUM DIFFICILE INFECTION*
 
+| |
+|---|
+| Antimicrobial therapy |
+| Older age |
+| Use of nasogastric tube |
+| Gastrointestinal procedures |
+| Acid antisecretory medications |
+| Intensive care unit stay |
+| Length of hospitalization |
+
 C difficile infection disproportionally affects older patients. Approximately two out of three infections occur in patients aged 65 or older, and older people are also at high risk for recurrent infection. Risk factors that may especially predispose older patients include exposure to systemic antibiotics used to treat other diseases, contact with bacterial spores as a result of frequent health care exposure, and age-related changes in the immune system. Decreased functional status is also an independent risk factor for severe infection.
 
 Clinical manifestations of C difficile infection range from asymptomatic carriage to mild to moderate diarrhea to life-threatening pseudomembranous colitis (Figure 84-2). While there is no evidence that age per se is a risk for asymptomatic carriage of C difficile, older patients appear to be at risk for developing severe disease including complications such as colonic ileus or toxic dilation.
@@ -198,6 +234,14 @@ Colonoscopy, or more often flexible sigmoidoscopy, may be helpful in making the 
 
 *TABLE 84-6 ■ VANCOMYCIN TAPER FOR SECOND RELAPSE OF CLOSTRIDIUM DIFFICILE COLITIS*
 
+| |
+|---|
+| Vancomycin 125 mg po QID for 7 d |
+| Vancomycin 125 mg po BID for 7 d |
+| Vancomycin 125 mg po QD for 7 d |
+| Vancomycin 125 mg po QOD for 7 d |
+| Vancomycin 125 mg po Q 3 d for 7 d |
+
 Unfortunately, recurrent C difficile infection is a common problem, and older patients are at increased risk. Symptomatic recurrence may result from relapse of the same strain (usually within 28 days) or reinfection with a different strain of C difficile. Resistance to initial treatment is seldom an important factor in recurrence. Therefore, patients with recurrent C difficile colitis generally are given another trial with the antibiotic used to treat the initial infection. In some patients, a prolonged taper of vancomycin may be needed to prevent further recurrence (Table 84-6). Fecal microbiota transplantation is highly effective in the treatment of recurrent C difficile infection in older patients with disease refractory to usual vancomycin taper and use of oral probiotics, and is also very effective therapy for selected patients with severe or fulminant disease (Table 84-7).
 
 > Current practice (not the book): a first recurrence is treated with fidaxomicin or a tapering, pulsed vancomycin course; fecal microbiota-based therapy (conventional transplantation, fecal microbiota live-jslm, fecal microbiota spores live-brpk) is offered after treatment of a second recurrence, not in severely immunocompromised adults, and only conventional transplantation is used for severe or fulminant disease not responding to antibiotics — IDSA/SHEA focused update, 2021; AGA guideline, 2024; AGA clinical practice update, 2026.
@@ -218,6 +262,10 @@ Both lymphocytic and collagenous colitis occur most commonly in people in their 
 
 *TABLE 84-8 ■ TREATMENT OF MICROSCOPIC COLITIS*
 
+| |
+|---|
+| • Review medications and consider elimination of those associated with microscopic colitis (NSAIDs, lansoprazole, acarbose, ranitidine, sertraline, ticlopidine)<br>• Recommend discontinue smoking<br>• Antidiarrheals (Kayopectate, Pepto-Bismol, loperamide). Avoid lomotil, which contains atropine<br>• Stool bulking agents such as psyllium<br>• Corticosteroids (budesonide best due to low systemic absorption)<br>• Other anti-inflammatory medications: mesalamine, sulfadiazine, immunomodulators, anti-TNF therapies |
+
 and consists of exacerbations and remissions over years. Crampy abdominal pain is common, and symptoms often improve with fasting. Patients are more likely to be active smokers and use drugs such as NSAIDs and acid-suppressing medications for heartburn. Physical examination is usually unremarkable, and occult blood in the stool is uncommon. Colonoscopy is usually normal. It is important to exclude infectious causes of diarrhea by testing the stool for ova and parasites, bacterial pathogens, and C difficile toxin prior to making the diagnosis of microscopic colitis. The diagnosis relies on histopathologic evaluation of biopsied material from the diseased colon.
 
 *[sic — Harrison 22e, p2561, gives a 9:1 female predominance for collagenous colitis but an almost equal sex incidence for lymphocytic colitis]*
@@ -231,6 +279,15 @@ Crohn disease and UC comprise the vast majority of IBD (Table 84-9). They are ch
 ![Table 84-9](hazzard8e_ch84_table-84-9_p1306.webp)
 
 *TABLE 84-9 ■ DIFFERENTIATING CROHN DISEASE AND ULCERATIVE COLITIS*
+
+| | CROHN DISEASE | ULCERATIVE COLITIS |
+|---|---|---|
+| Distribution | Throughout the GI tract, with skipped segments | Continuous disease from the rectum involving only the colon |
+| Rectum | Relatively spared | Typically involved |
+| Mucosal lesions | Aphthous ulcers, cobblestoning | Micro ulcers, linear ulcers |
+| Rectal bleeding | Uncommon | Common |
+| Depth of inflammation | Transmural | Mucosal |
+| Fistulas | Present | Not present |
 
 There appears to be a bimodal distribution of the age of onset, with the peak incidence of IBD occurring in the second and third decades, and a second smaller peak in older adults between the ages of 60 and 70. “Late-onset” IBD accounts for approximately 12% cases of UC and 16% cases of Crohn disease.
 
@@ -259,6 +316,16 @@ Older adults with ileal or ileal–colonic Crohn disease occasionally require in
 ![Table 84-10](hazzard8e_ch84_table-84-10_p1307.webp)
 
 *TABLE 84-10 ■ DOSES AND ADVERSE REACTIONS WITH COMMONLY USED MEDICATIONS TO TREAT INFLAMMATORY BOWEL DISEASE*
+
+| MEDICATION | DOSE | ADVERSE REACTIONS |
+|---|---|---|
+| Sulfasalazine | 4–6 g/d | Nausea, folate deficiency, hemolytic anemia with glucose-6-phosphatase dehydrogenase *[sic: glucose-6-phosphate dehydrogenase]* deficiency |
+| Mesalamine | Up to 4.8 g/d | Headaches |
+| Prednisone | Up to 60 mg/d | Cushingoid appearance, glucose intolerance, osteoporosis, avascular necrosis, proximal myopathy, irritability, hypertension, cataract, glaucoma |
+| 6-Mercaptopurine, azathioprine | 6-MP 1.5 mg/kg, AZA 3 mg/kg | Pancreatitis, pancytopenia, hepatitis |
+| Metronidazole | Up to 1 g/d | Anorexia, nausea/vomiting, disulfiram-like effect, peripheral neuropathy |
+| Ciprofloxacin | Up to 1 g/d | Nausea/vomiting, rash, hepatitis, spontaneous tendon rupture |
+| Infliximab | 5–10 mg/kg IV | Headache, nausea, vomiting, infections, induction and lupus-like syndrome, malignancy then maintenance *[sic: "induction and then maintenance" belongs to the dose]* |
 
 *[sic — "glucose-6-phosphatase dehydrogenase" in the table is glucose-6-phosphate dehydrogenase (G6PD); Harrison 22e, p2565, gives azathioprine 2 to 3 mg/kg per day and mercaptopurine 1 to 1.5 mg/kg per day]*
 
@@ -308,6 +375,10 @@ Colon ischemia (CI) is the most common intestinal vascular disorder in older adu
 
 *TABLE 84-11 ■ CAUSES OF COLONIC ISCHEMIA*
 
+| | |
+|---|---|
+| • Inferior mesenteric artery thrombosis<br>• Arterial embolus<br>• Cholesterol emboli<br>• Cardiac arrhythmia<br>• Shock | • Volvulus<br>• Strangulated hernia<br>• Vasculitis<br>• Inherited and/or acquired hypercoagulable states<br>• Medications |
+
 **Pathophysiology** The colon receives its blood supply from branches of the SMA and inferior mesenteric artery. The colon is protected from ischemia by an abundant collateral circulation formed by the marginal arterial complex of Drummond, central anastomotic artery, and arc of Riolan. Occlusion of a major vessel results in opening of collateral pathways in response to arterial hypotension distal to the occlusion. Increased blood flow through collateral pathways maintains adequate perfusion for a variable but brief period of time. If blood flow is diminished for a prolonged period, vasoconstriction develops in the affected bed and may persist after the primary cause of the mesenteric ischemia is reversed.
 
 In most cases, the cause of an episode of CI cannot be established with certainty, and no vascular occlusion can be identified. The causes of CI are vast (Table 84-11) and include thrombosis, embolus, shock, volvulus, hematologic disorders, infections, trauma, surgery, as well as several medications (Table 84-12). The colon is particularly susceptible to ischemia, perhaps owing to its relatively low blood flow during periods of functional activity and its sensitivity to autonomic stimulation.
@@ -319,6 +390,15 @@ Approximately 90% of persons with CI are older than age 60 and have widespread e
 ![Table 84-12](hazzard8e_ch84_table-84-12_p1309.webp)
 
 *TABLE 84-12 ■ MEDICATIONS ASSOCIATED WITH COLON ISCHEMIA*
+
+| | |
+|---|---|
+| • Digitalis | • Vasopressin |
+| • Gold | • Pseudoephedrine |
+| • Sumatriptan | • Cocaine |
+| • Methamphetamine | • Nonsteroidal anti-inflammatory drugs |
+| • Imipramine | • Saline laxatives |
+| • Estrogens | • Psychotropic drugs |
 
 <a id="p1310"></a>**[p. 1310]**
 
@@ -348,6 +428,16 @@ The hallmark of the disease is colonic dilation on standard abdominal radiograph
 
 *TABLE 84-13 ■ CLASSIFICATION OF COLON ISCHEMIA (CI) SEVERITY AND MANAGEMENT*
 
+| DISEASE SEVERITY | CRITERIA | TREATMENT |
+|---|---|---|
+| Mild | Typical symptoms of CI with a segmental colitis not isolated to the right colon and with none of the commonly associated risk factors for poorer outcome that are seen in moderate disease | Observation<br>Supportive care |
+| Moderate | Any patient with CI and up to three of the following factors:<br>Male gender<br>Hypotension (systolic blood pressure < 90 mm Hg)<br>Tachycardia (> 100 bpm)<br>Abdominal pain without rectal bleeding<br>BUN > 20 mg/dL<br>Hgb < 12 g/dL<br>Serum LDH > 350 U/L<br>Serum sodium > 136 mEq/L (mmol/L)<br>WBC 15 cells/mm<sup>3</sup> (×10<sup>9</sup>/L)<br>Colonic mucosal ulceration identified by colonoscopy | Correction of cardiovascular abnormalities (eg, volume replacement)<br>Broad-spectrum antibiotic therapy<br>Surgical consultation |
+| Severe | Any patient with CI and more than three of the criteria for moderate disease or any of the following:<br>Peritoneal signs on physical examination<br>Pneumotosis or portal venous gas on radiologic imaging<br>Gangrene on colonoscopy<br>Pancolonic distribution or IRCI on imaging or colonoscopy | Emergent surgical consultation (treatment is likely to be surgical)<br>Transfer to intensive care unit<br>Correction of cardiovascular abnormalities (eg, volume replacement)<br>Broad-spectrum antibiotic therapy |
+
+BUN, blood urea nitrogen; CI, colon ischemia; Hgb, hemoglobin; IRCI, isolated right colon ischemia; LDH, lactate dehydrogenase; WBC, white blood cell count.
+
+*Reproduced with permission from Brandt LJ, Feuerstadt P, Longstreth GF, et al. ACG clinical guideline: epidemiology, risk factors, patterns of presentation, diagnosis, and management of colon ischemia (CI). Am J Gastroenterol. 2015;110(1):18–44.*
+
 *[sic — the ACG guideline the table reproduces (Brandt 2015, Table 6) gives serum sodium < 136 mEq/L and WBC > 15 × 10⁹/L; "Pneumotosis" is pneumatosis]* [ACG colon ischemia guideline summary, 2015](https://acgcdn.gi.org/wp-content/uploads/2018/04/ACG-Colon-Ischemia-Guideline-Summary.pdf)
 
 <p data-content-block="how-to-read"><strong>How to read the severity classes of colon ischemia</strong></p>
@@ -367,6 +457,10 @@ Neostigmine, a cholinesterase inhibitor, given in doses of 1 to 2 mg IV or SC is
 
 *TABLE 84-14 ■ CONTRAINDICATIONS TO USE OF NEOSTIGMINE IN ACUTE COLONIC PSEUDO-OBSTRUCTION*
 
+| ABSOLUTE | RELATIVE |
+|---|---|
+| Hypersensitivity to neostigmine<br>Mechanical urinary or intestinal obstruction | Recent myocardial infarction<br>Acidosis<br>Asthma<br>Bradycardia<br>Peptic ulcer disease<br>Therapy with β-blockers |
+
 In selected patients who fail conservative and medical management, colonoscopic decompression of the unprepped bowel can be attempted. However, care is required since during colonoscopy air is insufflated into an already dilated colon and the risk of colon perforation is increased. Surgical decompression, sometimes via placement of a cecostomy tube, remains another option for patients who do not respond to medical and endoscopic interventions.
 
 The overall prognosis of patients with acute colonic pseudo-obstruction is poor, with an in-hospital mortality approaching 30%, attributable primarily to the severity of the underlying illness. The most significant complication of acute dilatation is colonic perforation, which occurred in 3% of cases in one retrospective series.
@@ -382,6 +476,25 @@ Acute lower GI bleeding presents with bright red blood per rectum, hematochezia,
 ![Table 84-15](hazzard8e_ch84_table-84-15_p1312.webp)
 
 *TABLE 84-15 ■ CAUSES OF LOWER GI HEMORRHAGE*
+
+| |
+|---|
+| Diverticulosis |
+| Ischemic colitis |
+| Vascular ectasia |
+| Hemorrhoids |
+| Neoplasm |
+| Postpolypectomy |
+| Inflammatory bowel disease |
+| Infectious colitis |
+| NSAID-induced colopathy |
+| Radiation colopathy |
+| Dieulafoy lesion |
+| Colonic ulcerations |
+| Meckel diverticulum |
+| Rectal varices |
+| Aortoenteric fistula |
+| Small bowel sources |
 
 the location of the bleeding. Bright red blood per rectum usually indicates a distal colonic source or rapidly bleeding upper source. Melena usually indicates a right-sided colonic lesion or a source in the upper GI tract.
 

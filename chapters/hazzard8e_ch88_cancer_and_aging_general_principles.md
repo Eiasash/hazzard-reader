@@ -136,6 +136,24 @@ be an important assessment of biological aging in cancer. Individuals with epige
 
 ![Table 88-1](hazzard8e_ch88_table88-1_p1387.webp)
 
+**Table 88-1 - Aging physiology and cancer**
+
+| AGING PHYSIOLOGY | CANCER RELEVANCE |
+|---|---|
+| Cardiopulmonary | |
+| ↓ Max CO, VO<sub>2</sub> max | Surgery |
+| ↓ Elasticity | C/P toxic drugs |
+| Skin—↓ wound healing | Surgery |
+| CNS—↓ brain weight, cerebral blood flow | Patient interactions CNS toxic drugs |
+| Special senses—↓ taste, smell, salivary flow | Nutrition radiation therapy |
+| Hematopoiesis—↓ response under stress | Chemotherapy and radiation therapy |
+| Immune system—↓ response | Infection |
+| Body composition—↓ lean, ↑ fat | Drug distribution |
+| Liver—↓ mass and flow | Hepatic drug metabolism |
+| Kidney—↓ GFR | Renal drug excretion |
+
+CNS, central nervous system; C/P, cardiopulmonary; GFR, glomerular filtration rate.
+
 ### Clinical Markers of Aging
 
 In the absence of an easily measurable or precise marker of aging, clinical tools remain the gold standard for evaluating an individual’s functional and physiologic status in older patients with cancer. The multidimensional CGA (as described in detail in Chapter 8) has been demonstrated to be feasible in both daily clinical practice and oncology clinical trials, and the American Society of Clinical Oncology (ASCO), the National Comprehensive Cancer Network (NCCN), and the International Society of Geriatric Oncology (SIOG) have all recommended performing a CGA in all older patients with cancer receiving systemic therapy.
@@ -167,6 +185,18 @@ Surgery and other invasive procedures are frequently involved in initial diagnos
 <a id="p1389"></a>**[p. 1389]**
 
 ![Table 88-2](hazzard8e_ch88_table88-2_p1389.webp)
+
+**Table 88-2 - Comparisons of various screening comprehensive geriatric assessment (CGA) methodologies**
+
+| INSTRUMENT | METHOD | SCORING | INTERPRETATION | REMARKS |
+|---|---|---|---|---|
+| **G8** | Interview | Total score 17 | Score 0–14 = presence of geriatric risk profile<br>Score > 14 = absence of geriatric risk profile | Takes 2–3 min to complete screening |
+| **Groningen Frailty Indicator (GFI)** | Conducting screening tests on patient | Total score 15 | Score 0–3 = absence of geriatric risk profile<br>Score 4–15 = presence of geriatric risk profile | Circle answers and use specific scoring rules set by the test |
+| **Vulnerable Elders Survey 13 (VES-13)** | Self-report and interview | Total score 10 | Score 0–2 = absence of vulnerability<br>Score 3–10 = presence of vulnerability | Takes less than 5 min to complete |
+| **Senior Adult Oncology Program 2 (SAOP2)** | Self-report and interview | N/A | If one item is positive: respective specialist consulted<br>If several items impaired: geriatric referral for MDT | Clinic staff administers last page of interview |
+| **Abbreviated CGA (aCGA)** | Interview<br>3 questions about ADLs<br>4 questions about IADLs<br>4 questions from the MMSE<br>4 questions from the GDS | | GDS score ≥ 2: complete full 15-item GDS<br>ADLs: any impairment: complete full ADLs<br>IADLs: any impairment: complete full IADLs<br>Cognitive screening score ≤ 6: complete full MMSE | |
+
+ADLs, activities of daily living; GDS, Geriatric Depression Scale; IADL, instrumental activities of daily living; MDT, multidisciplinary team; MMSE, Mini Mental State Examination.
 
 <p data-content-block="how-to-read"><strong>How to read the screening tools for comprehensive geriatric assessment in cancer</strong></p>
 

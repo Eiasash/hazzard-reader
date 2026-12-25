@@ -17500,17 +17500,17 @@
     "kind": "practice",
     "q": "A 74-year-old woman with obesity and painful knee osteoarthritis started a supervised nutrition and walking program at 92 kg. After 12 weeks she weighs 90 kg. What is the smallest additional whole-kilogram loss that would reach the usual initial percentage goal by week 20?",
     "o": [
-      "Another 1 kg",
-      "Another 2 kg",
       "Another 3 kg",
-      "Another 4 kg"
+      "Another 5 kg",
+      "Another 6 kg",
+      "Another 8 kg"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**The initial aim is to lose more than 5% of starting weight within 20 weeks. She has already lost 2 kg.**\n\n**A. Another 1 kg.** The total would be 3 kg, well below 5% of 92 kg. That is the lower end of the modest loss of 3 to 5 kg that lifestyle management typically achieves compared with no treatment or usual care.\n**B. Another 2 kg.** The total would be 4 kg, still short of 5% of 92 kg. It would be enough for a patient who started below 80 kg, because 4 kg is exactly 5% of 80 kg.\n**C. Another 3 kg.** This brings her total loss to 5 kg from 92 kg, the first whole-kilogram total above 5%.\n**D. Another 4 kg.** The total of 6 kg would pass the goal, but 5 kg in all already does, so this is not the smallest step. It would be right if she had lost only 1 kg so far and now weighed 91 kg.\n\nTrap: Another 2 kg looks right if 5% of 92 kg, which is 4.6 kg, is rounded down to 4 kg, but the goal is a loss of more than 5%.\n\nReference · Hazzard 8e, ch. 52, p. 786. Kolasinski et al., Arthritis Care and Research 2020, Weight loss in knee or hip osteoarthritis. Harrison 22e, p. 3190.",
+    "explanation": "**The initial aim is to lose more than 5% of starting weight within 20 weeks. She has already lost 2 kg.**\n\n**A. Another 3 kg.** This brings her total loss to 5 kg from 92 kg, the first whole-kilogram total above 5%.\n**B. Another 5 kg.** This reaches 7 kg total loss, the smallest whole-kilogram step above the 7% lower end of the 7% to 8% weight loss reported with meal replacements. The usual initial osteoarthritis goal is more than 5% of body weight.\n**C. Another 6 kg.** This reaches 8 kg total loss, the smallest whole-kilogram step reaching the 8% lower bound of the general 8% to 10% six-month obesity target. For knee osteoarthritis, clinically meaningful benefits already begin above 5%.\n**D. Another 8 kg.** This reaches 10 kg total loss, crossing the 10% weight-loss tier where knee osteoarthritis benefits continue to grow beyond the initial goal. Because she already lost 2 kg, only 3 kg more is needed to reach the usual initial goal above 5%.\n\nTrap: Another 6 kg is tempting because general obesity management often sets an initial goal of 8% to 10% over 6 months, but for knee osteoarthritis clinically important benefits begin above 5% of starting weight, which another 3 kg already reaches.\n\nReference · Hazzard 8e, ch. 52, p. 786. Kolasinski et al., Arthritis Care and Research 2020, Weight loss in knee or hip osteoarthritis. Harrison 22e, p. 3190.",
     "ref": "Hazzard 8e, ch. 52, p. 786. Kolasinski et al., Arthritis Care and Research 2020, Weight loss in knee or hip osteoarthritis. Harrison 22e, p. 3190",
     "images": [],
     "topic": 16,
@@ -17519,40 +17519,40 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-42-fix",
-      "route": "practice-rewrite",
+      "release": "v1005",
+      "route": "leftq-agy-2512",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
-      "locator": "Hazzard 8e, ch. 52, p. 786. Kolasinski et al., Arthritis Care and Research 2020, Weight loss in knee or hip osteoarthritis",
+      "locator": "Hazzard 8e, ch. 52, p. 786. Kolasinski et al., Arthritis Care and Research 2020, Weight loss in knee or hip osteoarthritis. Harrison 22e, p. 3190",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T10:26:35+00:00"
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Another 1 kg.** The total would be 3 kg, well below 5% of 92 kg. That is the lower end of the modest loss of 3 to 5 kg that lifestyle management typically achieves compared with no treatment or usual care."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Another 2 kg.** The total would be 4 kg, still short of 5% of 92 kg. It would be enough for a patient who started below 80 kg, because 4 kg is exactly 5% of 80 kg."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". Another 3 kg.** This brings her total loss to 5 kg from 92 kg, the first whole-kilogram total above 5%."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Another 5 kg.** This reaches 7 kg total loss, the smallest whole-kilogram step above the 7% lower end of the 7% to 8% weight loss reported with meal replacements. The usual initial osteoarthritis goal is more than 5% of body weight."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Another 6 kg.** This reaches 8 kg total loss, the smallest whole-kilogram step reaching the 8% lower bound of the general 8% to 10% six-month obesity target. For knee osteoarthritis, clinically meaningful benefits already begin above 5%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Another 4 kg.** The total of 6 kg would pass the goal, but 5 kg in all already does, so this is not the smallest step. It would be right if she had lost only 1 kg so far and now weighed 91 kg."
+          "body": ". Another 8 kg.** This reaches 10 kg total loss, crossing the 10% weight-loss tier where knee osteoarthritis benefits continue to grow beyond the initial goal. Because she already lost 2 kg, only 3 kg more is needed to reach the usual initial goal above 5%."
         }
       ]
     ],
@@ -17581,7 +17581,7 @@
         ]
       },
       {
-        "text": "\nTrap: Another 2 kg looks right if 5% of 92 kg, which is 4.6 kg, is rounded down to 4 kg, but the goal is a loss of more than 5%.\n\nReference · Hazzard 8e, ch. 52, p. 786. Kolasinski et al., Arthritis Care and Research 2020, Weight loss in knee or hip osteoarthritis. Harrison 22e, p. 3190."
+        "text": "\nTrap: Another 6 kg is tempting because general obesity management often sets an initial goal of 8% to 10% over 6 months, but for knee osteoarthritis clinically important benefits begin above 5% of starting weight, which another 3 kg already reaches.\n\nReference · Hazzard 8e, ch. 52, p. 786. Kolasinski et al., Arthritis Care and Research 2020, Weight loss in knee or hip osteoarthritis. Harrison 22e, p. 3190."
       }
     ],
     "content_changed": true
@@ -26304,17 +26304,17 @@
     "kind": "practice",
     "q": "An 84-year-old woman in rehabilitation has a stage 3 sacral pressure injury documented on hospital day 1. The current dressing and pressure-relief plan began on day 8. Weekly reviews show unchanged size and drainage, without infection. On which hospital day should the plan first be reconsidered?",
     "o": [
-      "Hospital day 15",
       "Hospital day 36",
-      "Hospital day 29",
-      "Hospital day 22"
+      "Hospital day 22",
+      "Hospital day 68",
+      "Hospital day 29"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**A pressure injury showing no signs of healing has its treatment reconsidered at 2 weeks. For this patient, the count starts with the current plan on day 8.**\n\n**A. Hospital day 15.** The current plan has run for only one week by then. This day would be right if the wound were deteriorating at that review, since a worsening wound does not wait 2 weeks.\n**B. Hospital day 36.** This allows 4 weeks on the current plan, past the 2-week point for reconsidering it. Day 36 answers a different question: full-thickness injuries should show improvement every 2 to 4 weeks, and it marks the outer end of that interval for this plan.\n**C. Hospital day 29.** This allows 3 weeks on a plan that is not producing healing. It would be right if the current plan had begun on day 15.\n**D. Hospital day 22.** The current dressing and pressure-relief plan has then run for 2 weeks, and unchanged size and drainage show no progress toward healing.\n\nTrap: Hospital day 15 is 2 weeks after the injury was documented on hospital day 1, but the plan now being judged began on day 8.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689.",
+    "explanation": "**A pressure injury showing no signs of healing has its treatment reconsidered at 2 weeks. For this patient, the count starts with the current plan on day 8.**\n\n**A. Hospital day 36.** This allows 4 weeks on the current plan, past the 2-week point for reconsidering it. Day 36 answers a different question: full-thickness injuries should show improvement every 2 to 4 weeks, and it marks the outer end of that interval for this plan.\n**B. Hospital day 22.** The current dressing and pressure-relief plan has then run for 2 weeks, and unchanged size and drainage show no progress toward healing.\n**C. Hospital day 68.** This allows 60 days after starting the current plan, matching the 60-day healing benchmark in which 75% of stage 2 wounds heal, while only 17% of stage 3 or 4 wounds do. A stalled stage 3 injury is reconsidered at 2 weeks on the current plan, not after 60 days.\n**D. Hospital day 29.** This is 4 weeks after the injury was first documented on hospital day 1, matching the outer end of the 2-to-4-week improvement window if counted from admission. The 2-week reconsideration clock instead starts when the current plan began on day 8.\n\nTrap: Hospital day 29 is tempting because full-thickness injuries should show improvement every 2 to 4 weeks if counted from admission on day 1. A stalled plan is instead reconsidered after 2 weeks from day 8, on day 22.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689.",
     "ref": "Hazzard 8e, ch. 46, pp. 680, 688–689",
     "images": [],
     "topic": 10,
@@ -26323,40 +26323,40 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "unpark-v830",
-      "route": "unpark",
+      "release": "v1005",
+      "route": "leftq-agy-2512",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, pp. 680, 688–689",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T19:24:36+00:00"
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hospital day 15.** The current plan has run for only one week by then. This day would be right if the wound were deteriorating at that review, since a worsening wound does not wait 2 weeks."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Hospital day 36.** This allows 4 weeks on the current plan, past the 2-week point for reconsidering it. Day 36 answers a different question: full-thickness injuries should show improvement every 2 to 4 weeks, and it marks the outer end of that interval for this plan."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hospital day 22.** The current dressing and pressure-relief plan has then run for 2 weeks, and unchanged size and drainage show no progress toward healing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hospital day 29.** This allows 3 weeks on a plan that is not producing healing. It would be right if the current plan had begun on day 15."
+          "body": ". Hospital day 68.** This allows 60 days after starting the current plan, matching the 60-day healing benchmark in which 75% of stage 2 wounds heal, while only 17% of stage 3 or 4 wounds do. A stalled stage 3 injury is reconsidered at 2 weeks on the current plan, not after 60 days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hospital day 22.** The current dressing and pressure-relief plan has then run for 2 weeks, and unchanged size and drainage show no progress toward healing."
+          "body": ". Hospital day 29.** This is 4 weeks after the injury was first documented on hospital day 1, matching the outer end of the 2-to-4-week improvement window if counted from admission. The 2-week reconsideration clock instead starts when the current plan began on day 8."
         }
       ]
     ],
@@ -26385,7 +26385,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hospital day 15 is 2 weeks after the injury was documented on hospital day 1, but the plan now being judged began on day 8.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689."
+        "text": "\nTrap: Hospital day 29 is tempting because full-thickness injuries should show improvement every 2 to 4 weeks if counted from admission on day 1. A stalled plan is instead reconsidered after 2 weeks from day 8, on day 22.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689."
       }
     ],
     "content_changed": true
@@ -128314,18 +128314,18 @@
     "kind": "practice",
     "q": "A 78-year-old with mild Alzheimer dementia has completed a week on a prescribed restricted sleep window of 23:30–06:30. His caregiver's diary records 399 minutes asleep per 420 minutes in bed. He still feels short of sleep. With rising fixed, which bedtime should be prescribed next?",
     "o": [
-      "At 23:00",
+      "At 22:30",
+      "At 23:10",
       "At 23:15",
-      "At 23:30",
-      "At 23:45"
+      "At 23:30"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Sleep efficiency is time asleep divided by time in bed. When a week's efficiency is high, reaching 80 to 85% or more, bedtime moves 15 minutes earlier while rising stays fixed.**\n\n**A. At 23:00.** A 30-minute extension skips a step, since each successful week moves bedtime by only 15 minutes. It would follow a second successful week, from 23:15.\n**B. At 23:15.** Sleeping 399 of 420 minutes is 95% efficiency, well above the 80 to 85% that allows advancing, so his 23:30 bedtime moves earlier by one 15-minute step.\n**C. At 23:30.** Keeping the window unchanged suits a week when efficiency has not yet reached the level that allows advancing. His 95% calls for extending time in bed.\n**D. At 23:45.** Moving bedtime later shortens time in bed and suits low efficiency, when time awake in bed is still too long. His 95% shows the window can widen.\n\nTrap: At 23:30 feels safe while he adjusts, but 95% efficiency is well above the 80 to 85% at which the window may widen.\n\nReference · Hazzard 8e, Ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29.",
-    "ref": "Hazzard 8e, Ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
+    "explanation": "**Sleep efficiency is time asleep divided by time in bed. When a week's efficiency is high, reaching 80 to 85% or more, bedtime moves 15 minutes earlier while rising stays fixed.**\n\n**A. At 22:30.** Going to bed 8 hours before the fixed 06:30 rise time jumps straight to the final 8-hour sleep goal of sleep restriction. Each successful week instead widens time in bed by only 15 minutes.\n**B. At 23:10.** Advancing bedtime by 20 minutes confuses the 15-minute sleep-restriction step with the 20-minute stimulus-control rule for leaving bed when unable to fall asleep. Sleep restriction moves bedtime earlier by 15 minutes at a time.\n**C. At 23:15.** Sleeping 399 of 420 minutes is 95% efficiency, well above the 80 to 85% that allows advancing, so his 23:30 bedtime moves earlier by one 15-minute step.\n**D. At 23:30.** Keeping the window unchanged suits a week when efficiency has not yet reached the level that allows advancing. His 95% calls for extending time in bed.\n\nTrap: At 23:30 feels safe while he adjusts, but 95% efficiency is well above the 80 to 85% at which the window widens by 15 minutes to 23:15.\n\nReference · Hazzard 8e, Ch. 44, pp. 643, 662, Tables 44-7 and 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29.",
+    "ref": "Hazzard 8e, Ch. 44, pp. 643, 662, Tables 44-7 and 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
     "images": [],
     "topic": 13,
     "law": false,
@@ -128333,40 +128333,40 @@
     "chapterTitle": "Sleep Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-A4",
-      "route": "practice-rewrite",
+      "release": "v1005",
+      "route": "leftq-agy-2512",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 915, and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
+      "locator": "Hazzard 8e, Ch. 44, pp. 643, 662, Tables 44-7 and 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T03:13:43+00:00"
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". At 23:00.** A 30-minute extension skips a step, since each successful week moves bedtime by only 15 minutes. It would follow a second successful week, from 23:15."
+          "body": ". At 22:30.** Going to bed 8 hours before the fixed 06:30 rise time jumps straight to the final 8-hour sleep goal of sleep restriction. Each successful week instead widens time in bed by only 15 minutes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At 23:15.** Sleeping 399 of 420 minutes is 95% efficiency, well above the 80 to 85% that allows advancing, so his 23:30 bedtime moves earlier by one 15-minute step."
+          "body": ". At 23:10.** Advancing bedtime by 20 minutes confuses the 15-minute sleep-restriction step with the 20-minute stimulus-control rule for leaving bed when unable to fall asleep. Sleep restriction moves bedtime earlier by 15 minutes at a time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". At 23:30.** Keeping the window unchanged suits a week when efficiency has not yet reached the level that allows advancing. His 95% calls for extending time in bed."
+          "body": ". At 23:15.** Sleeping 399 of 420 minutes is 95% efficiency, well above the 80 to 85% that allows advancing, so his 23:30 bedtime moves earlier by one 15-minute step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At 23:45.** Moving bedtime later shortens time in bed and suits low efficiency, when time awake in bed is still too long. His 95% shows the window can widen."
+          "body": ". At 23:30.** Keeping the window unchanged suits a week when efficiency has not yet reached the level that allows advancing. His 95% calls for extending time in bed."
         }
       ]
     ],
@@ -128395,7 +128395,7 @@
         ]
       },
       {
-        "text": "\nTrap: At 23:30 feels safe while he adjusts, but 95% efficiency is well above the 80 to 85% at which the window may widen.\n\nReference · Hazzard 8e, Ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29."
+        "text": "\nTrap: At 23:30 feels safe while he adjusts, but 95% efficiency is well above the 80 to 85% at which the window widens by 15 minutes to 23:15.\n\nReference · Hazzard 8e, Ch. 44, pp. 643, 662, Tables 44-7 and 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29."
       }
     ],
     "content_changed": true
@@ -169579,18 +169579,18 @@
     "kind": "practice",
     "q": "A healthy 72-year-old woman had a positive stool blood test. At colonoscopy a 24 mm tubular adenoma was removed in fragments. Her first surveillance colonoscopy 6 months later shows a clear scar and no other lesions. When should she next undergo colonoscopy?",
     "o": [
-      "In 6 months",
-      "In 1 year",
+      "In 5 years",
+      "In 10 years",
       "In 3 years",
-      "In 10 years"
+      "In 1 year"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**After piecemeal removal of an adenoma at least 20 mm across, the second surveillance examination is due 1 year after the first.**\n\n**A. In 6 months.** Six months is the interval from resection to the first check, which she has already undergone.\n**B. In 1 year.** The early site check has been completed, so the interval to the next examination is 1 year despite a clear scar.\n**C. In 3 years.** Three years is the interval after the second surveillance examination, whereas she has completed just the first.\n**D. In 10 years.** A normal initial screening colonoscopy could justify a decade between tests, but her original examination found a large adenoma.\n\nTrap: Waiting 3 years moves ahead one step in the surveillance sequence and skips the check due a year from now.\n\nReference · Hazzard 8e, ch. 11, pp. 161–163 and ch. 92, p. 1439. Gupta et al., Gastrointestinal Endoscopy 2020, Results, follow-up after piecemeal resection.",
-    "ref": "Hazzard 8e, ch. 11, pp. 161–163 and ch. 92, p. 1439. Gupta et al., Gastrointestinal Endoscopy 2020, Results, follow-up after piecemeal resection",
+    "explanation": "**After piecemeal removal of an adenoma at least 20 mm across, the second surveillance examination is due 1 year after the first.**\n\n**A. In 5 years.** Five years is the second surveillance interval after a normal first surveillance colonoscopy following en-bloc removal of a baseline adenoma 10 mm or larger. After piecemeal removal of a 20 mm or larger lesion, the second surveillance interval is 1 year.\n**B. In 10 years.** A normal initial screening colonoscopy could justify a decade between tests, but her original examination found a large adenoma.\n**C. In 3 years.** Three years is the interval after the second surveillance examination, whereas she has completed just the first.\n**D. In 1 year.** The early site check has been completed, so the interval to the next examination is 1 year despite a clear scar.\n\nTrap: Waiting 3 years moves ahead one step in the surveillance sequence and skips the check due a year from now.\n\nReference · Hazzard 8e, ch. 11, pp. 161–163 and ch. 92, p. 1439. Gupta et al., Gastrointestinal Endoscopy 2020, Results and Table 7, follow-up after piecemeal resection.",
+    "ref": "Hazzard 8e, ch. 11, pp. 161–163 and ch. 92, p. 1439. Gupta et al., Gastrointestinal Endoscopy 2020, Results and Table 7, follow-up after piecemeal resection",
     "images": [],
     "topic": 44,
     "law": false,
@@ -169598,26 +169598,26 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-42",
-      "route": "practice-rewrite",
+      "release": "v1005",
+      "route": "leftq-agy-2512",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
-      "locator": "Hazzard 8e, ch. 11, pp. 161–163 and ch. 92, p. 1439. Gupta et al., Gastrointestinal Endoscopy 2020, Results, follow-up after piecemeal resection",
+      "locator": "Hazzard 8e, ch. 11, pp. 161–163 and ch. 92, p. 1439. Gupta et al., Gastrointestinal Endoscopy 2020, Results and Table 7, follow-up after piecemeal resection",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T10:02:30+00:00"
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". In 6 months.** Six months is the interval from resection to the first check, which she has already undergone."
+          "body": ". In 5 years.** Five years is the second surveillance interval after a normal first surveillance colonoscopy following en-bloc removal of a baseline adenoma 10 mm or larger. After piecemeal removal of a 20 mm or larger lesion, the second surveillance interval is 1 year."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". In 1 year.** The early site check has been completed, so the interval to the next examination is 1 year despite a clear scar."
+          "body": ". In 10 years.** A normal initial screening colonoscopy could justify a decade between tests, but her original examination found a large adenoma."
         }
       ],
       [
@@ -169631,7 +169631,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". In 10 years.** A normal initial screening colonoscopy could justify a decade between tests, but her original examination found a large adenoma."
+          "body": ". In 1 year.** The early site check has been completed, so the interval to the next examination is 1 year despite a clear scar."
         }
       ]
     ],
@@ -169660,7 +169660,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting 3 years moves ahead one step in the surveillance sequence and skips the check due a year from now.\n\nReference · Hazzard 8e, ch. 11, pp. 161–163 and ch. 92, p. 1439. Gupta et al., Gastrointestinal Endoscopy 2020, Results, follow-up after piecemeal resection."
+        "text": "\nTrap: Waiting 3 years moves ahead one step in the surveillance sequence and skips the check due a year from now.\n\nReference · Hazzard 8e, ch. 11, pp. 161–163 and ch. 92, p. 1439. Gupta et al., Gastrointestinal Endoscopy 2020, Results and Table 7, follow-up after piecemeal resection."
       }
     ],
     "content_changed": true
@@ -493614,7 +493614,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Repeated unexplained biomarker elevation above three times the adjusted limit supports early intervention despite normal exercise capacity. With suitable anatomy at age 72, the preferred approach is transcatheter replacement.**\n\n**A. Elective surgical valve replacement.** Surgery is favored in low-risk patients younger than 70, whereas at 72 he has a three-cusp valve and suitable anatomy for catheter treatment.\n**B. Early transcatheter replacement.** Both values exceed three times the adjusted limit of 110 pg/mL, strengthening the case for offering replacement before symptoms develop.\n**C. Echocardiographic review in two years.** A two-year interval could fit moderate disease, but the mean gradient of 49 mm Hg indicates severe obstruction requiring closer management.\n**D. Balloon dilation before replacement.** Dilation can bridge an unstable patient to replacement, whereas he remains stable with normal exercise tolerance.\n\nTrap: Elective surgery seems attractive at low operative risk, but at 72 with suitable three-cusp anatomy a catheter approach is preferred.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1153, Tables 75-1 to 75-3. European valvular heart disease guidelines 2025, p. 4670, Recommendation Table 4.",
+    "explanation": "**Repeated unexplained biomarker elevation above three times the adjusted limit supports early intervention despite normal exercise capacity. With suitable anatomy at age 72, the preferred approach is transcatheter replacement.**\n\n**A. Elective surgical valve replacement.** Surgery is favored in low-risk patients younger than 70, whereas at 72 he has a three-cusp valve and suitable anatomy for catheter treatment.\n**B. Early transcatheter replacement.** Both values exceed three times the adjusted limit of 110 pg/mL, strengthening the case for offering replacement before symptoms develop.\n**C. Echocardiographic review in two years.** A two-year interval could fit moderate disease, but the mean gradient of 49 mm Hg indicates severe obstruction requiring closer management.\n**D. Balloon dilation before replacement.** Dilation can bridge an unstable patient to replacement, whereas he remains stable with normal exercise tolerance.\n\nTrap: Elective surgery seems attractive at low operative risk, but at 72 with suitable three-cusp anatomy a catheter approach is preferred.\n\nKey note: Hazzard advises multidisciplinary heart-team selection between transcatheter and surgical aortic valve replacement rather than setting a fixed age-70 cutoff. The European valvular heart disease guideline recommends transcatheter replacement in patients aged 70 years or older with tricuspid aortic stenosis and suitable anatomy, so early transcatheter replacement is the answer the evidence supports.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1153, Tables 75-1 to 75-3. European valvular heart disease guidelines 2025, p. 4670, Recommendation Table 4.",
     "ref": "Hazzard 8e, ch. 75, pp. 1150–1153, Tables 75-1 to 75-3. European valvular heart disease guidelines 2025, p. 4670, Recommendation Table 4",
     "images": [],
     "topic": 52,
@@ -493685,7 +493685,7 @@
         ]
       },
       {
-        "text": "\nTrap: Elective surgery seems attractive at low operative risk, but at 72 with suitable three-cusp anatomy a catheter approach is preferred.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1153, Tables 75-1 to 75-3. European valvular heart disease guidelines 2025, p. 4670, Recommendation Table 4."
+        "text": "\nTrap: Elective surgery seems attractive at low operative risk, but at 72 with suitable three-cusp anatomy a catheter approach is preferred.\n\nKey note: Hazzard advises multidisciplinary heart-team selection between transcatheter and surgical aortic valve replacement rather than setting a fixed age-70 cutoff. The European valvular heart disease guideline recommends transcatheter replacement in patients aged 70 years or older with tricuspid aortic stenosis and suitable anatomy, so early transcatheter replacement is the answer the evidence supports.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1153, Tables 75-1 to 75-3. European valvular heart disease guidelines 2025, p. 4670, Recommendation Table 4."
       }
     ],
     "content_changed": true
@@ -502233,17 +502233,17 @@
     "kind": "practice",
     "q": "A 77-year-old woman with polymyalgia rheumatica tapered prednisone from 20 to 10 mg daily over 7 weeks. After another 4 weeks, shoulder movement is painless and her morning stiffness has resolved. Sedimentation rate rose from 19 to 27 mm/h, still normal. Which daily dose fits the next standard taper step?",
     "o": [
-      "7.5 mg each morning",
       "9 mg each morning",
       "10 mg each morning",
-      "12.5 mg each morning"
+      "12.5 mg each morning",
+      "20 mg each morning"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**At 10 mg daily with sustained remission, reduce prednisone by 1 mg every 4 weeks. A small change in sedimentation rate alone does not indicate relapse.**\n\n**A. 7.5 mg each morning.** A reduction of 2.5 mg fits the earlier phase down to 10 mg, but would continue that faster schedule below the transition dose.\n**B. 9 mg each morning.** She has completed 4 weeks at 10 mg in remission, so a reduction by 1 mg fits the slower taper.\n**C. 10 mg each morning.** Holding the current dose could be appropriate if further reduction brought back symptoms. Her normal sedimentation rate has drifted upward without a clinical relapse.\n**D. 12.5 mg each morning.** An increase could treat renewed pain and stiffness during tapering, whereas her shoulders remain painless.\n\nTrap: Going from 10 mg to 7.5 mg is tempting because steps of 2.5 mg are standard until 10 mg is reached. Once in remission, a 2.5 mg step is taken every 10 weeks, and she has had only 4 weeks at 10 mg.\n\nReference · Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction.",
+    "explanation": "**At 10 mg daily with sustained remission, reduce prednisone by 1 mg every 4 weeks. A small change in sedimentation rate alone does not indicate relapse.**\n\n**A. 9 mg each morning.** She has completed 4 weeks at 10 mg in remission, so a reduction by 1 mg fits the slower taper.\n**B. 10 mg each morning.** Holding the current dose could be appropriate if further reduction brought back symptoms. Her normal sedimentation rate has drifted upward without a clinical relapse.\n**C. 12.5 mg each morning.** This is the lower end of the 12.5 to 25 mg daily starting dose range for newly diagnosed polymyalgia rheumatica, and an increase would fit renewed pain and stiffness. Her shoulders remain painless in remission.\n**D. 20 mg each morning.** This is the upper end of the 10 to 20 mg daily starting dose range for isolated polymyalgia rheumatica, which was her own starting dose. Raising back to 20 mg is unnecessary when she has no clinical relapse.\n\nTrap: Holding at 10 mg each morning is tempting because her sedimentation rate rose from 19 to 27 mm/h, but that value remains normal without symptoms and should not halt the 1 mg taper to 9 mg.\n\nReference · Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction.",
     "ref": "Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction",
     "images": [],
     "topic": 54,
@@ -502252,40 +502252,40 @@
     "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-41",
-      "route": "practice-rewrite",
+      "release": "v1005",
+      "route": "leftq-agy-2512",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 100",
       "locator": "Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T09:46:53+00:00"
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 7.5 mg each morning.** A reduction of 2.5 mg fits the earlier phase down to 10 mg, but would continue that faster schedule below the transition dose."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". 9 mg each morning.** She has completed 4 weeks at 10 mg in remission, so a reduction by 1 mg fits the slower taper."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "C",
+          "sourceLabel": "B",
           "body": ". 10 mg each morning.** Holding the current dose could be appropriate if further reduction brought back symptoms. Her normal sedimentation rate has drifted upward without a clinical relapse."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 12.5 mg each morning.** This is the lower end of the 12.5 to 25 mg daily starting dose range for newly diagnosed polymyalgia rheumatica, and an increase would fit renewed pain and stiffness. Her shoulders remain painless in remission."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 12.5 mg each morning.** An increase could treat renewed pain and stiffness during tapering, whereas her shoulders remain painless."
+          "body": ". 20 mg each morning.** This is the upper end of the 10 to 20 mg daily starting dose range for isolated polymyalgia rheumatica, which was her own starting dose. Raising back to 20 mg is unnecessary when she has no clinical relapse."
         }
       ]
     ],
@@ -502314,7 +502314,7 @@
         ]
       },
       {
-        "text": "\nTrap: Going from 10 mg to 7.5 mg is tempting because steps of 2.5 mg are standard until 10 mg is reached. Once in remission, a 2.5 mg step is taken every 10 weeks, and she has had only 4 weeks at 10 mg.\n\nReference · Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction."
+        "text": "\nTrap: Holding at 10 mg each morning is tempting because her sedimentation rate rose from 19 to 27 mm/h, but that value remains normal without symptoms and should not halt the 1 mg taper to 9 mg.\n\nReference · Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction."
       }
     ],
     "content_changed": true
@@ -524008,17 +524008,17 @@
     "kind": "practice",
     "q": "An undernourished 86-year-old remains acidotic after diarrhea and saline replacement. Bicarbonate is 15 mmol/L, potassium 4 mmol/L and albumin 24 g/L. Her laboratory reports a potassium-free anion gap of 9, upper limit 12 mmol/L at albumin 40 g/L. Which corrected gap should guide further investigation?",
     "o": [
+      "5 mmol/L",
       "9 mmol/L",
       "13 mmol/L",
-      "14 mmol/L",
       "17 mmol/L"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Hypoalbuminemia conceals a raised anion gap. The corrected value exceeds 12 mmol/L, prompting evaluation for an additional acid load.**\n\n**A. 9 mmol/L.** This would fit albumin of 40 g/L, but the measured gap underestimates unmeasured anions at 24 g/L.\n**B. 13 mmol/L.** Albumin is 16 g/L below reference, so the correction of 0.25 per missing gram adds 4 to the measured gap of 9.\n**C. 14 mmol/L.** This is about the result when 45 g/L is taken as the normal albumin. Her laboratory sets its limit at an albumin of 40 g/L, so her deficit is 16 g/L and adds 4.\n**D. 17 mmol/L.** Adding potassium would raise the corrected result by another 4 mmol/L, whereas the laboratory excludes it.\n\nTrap: A gap of 9 mmol/L would fit bicarbonate loss from diarrhea alone. The albumin correction moves her above the normal range.\n\nReference · Hazzard 8e, ch. 82, p. 1270. Harrison 22e, p. 368. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia.",
+    "explanation": "**Hypoalbuminemia conceals a raised anion gap. The corrected value exceeds 12 mmol/L, prompting evaluation for an additional acid load.**\n\n**A. 5 mmol/L.** This subtracts 4 mmol/L instead of adding it to the measured gap of 9 mmol/L. Hypoalbuminemia lowers the measured anion gap, so 0.25 mmol/L is added for every 1 g/L drop below 40 g/L.\n**B. 9 mmol/L.** This would fit albumin of 40 g/L, but the measured gap underestimates unmeasured anions at 24 g/L.\n**C. 13 mmol/L.** Albumin is 16 g/L below reference, so the correction of 0.25 per missing gram adds 4 to the measured gap of 9.\n**D. 17 mmol/L.** Adding potassium would raise the corrected result by another 4 mmol/L, whereas the laboratory excludes it.\n\nTrap: A gap of 9 mmol/L would fit bicarbonate loss from diarrhea alone. The albumin correction moves her above the normal range.\n\nReference · Hazzard 8e, ch. 82, p. 1270. Harrison 22e, p. 368. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia.",
     "ref": "Hazzard 8e, ch. 82, p. 1270. Harrison 22e, p. 368. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia",
     "images": [],
     "topic": 69,
@@ -524028,32 +524028,32 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Habib et al.",
-      "locator": "Hazzard 8e, ch. 82, p. 1270. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia",
+      "locator": "Hazzard 8e, ch. 82, p. 1270. Harrison 22e, p. 368. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia",
       "outcome": "VERIFIED",
-      "release": "unpark-v826",
-      "route": "unpark",
-      "changedAt": "2026-12-16T16:19:21+00:00"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 9 mmol/L.** This would fit albumin of 40 g/L, but the measured gap underestimates unmeasured anions at 24 g/L."
+          "body": ". 5 mmol/L.** This subtracts 4 mmol/L instead of adding it to the measured gap of 9 mmol/L. Hypoalbuminemia lowers the measured anion gap, so 0.25 mmol/L is added for every 1 g/L drop below 40 g/L."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 13 mmol/L.** Albumin is 16 g/L below reference, so the correction of 0.25 per missing gram adds 4 to the measured gap of 9."
+          "body": ". 9 mmol/L.** This would fit albumin of 40 g/L, but the measured gap underestimates unmeasured anions at 24 g/L."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 14 mmol/L.** This is about the result when 45 g/L is taken as the normal albumin. Her laboratory sets its limit at an albumin of 40 g/L, so her deficit is 16 g/L and adds 4."
+          "body": ". 13 mmol/L.** Albumin is 16 g/L below reference, so the correction of 0.25 per missing gram adds 4 to the measured gap of 9."
         }
       ],
       [
@@ -591298,9 +591298,9 @@
     "kind": "practice",
     "q": "כמה בני 65 ומעלה צפויים לחיות בישראל בשנת 2045, לפי תחזית הלמ״ס בהודעה לחודש האזרח הוותיק 2026?",
     "o": [
-      "כ־1.9 מיליון",
+      "כ־1.317 מיליון",
       "כ־2.123 מיליון",
-      "כ־2.407 מיליון",
+      "כ־1.780 מיליון",
       "כ־3.043 מיליון"
     ],
     "c": 1,
@@ -591308,7 +591308,7 @@
       1
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**בשנת 2045 צפויים לחיות בישראל כ־2.123 מיליון אזרחים ותיקים.**\n\n**א. כ־1.9 מיליון.** כ־1.9 מיליון הוא המספר הצפוי עד שנת 2040, שבה חלקם באוכלוסייה יגיע ל־14%.\n**ב. כ־2.123 מיליון.** התחזית לשנת 2045 היא כ־2.123 מיליון אזרחים ותיקים, מהם כ־343 אלף ערבים.\n**ג. כ־2.407 מיליון.** כ־2.407 מיליון הוא מספר היהודים והאחרים בקרב האזרחים הוותיקים הצפוי בשנת 2065.\n**ד. כ־3.043 מיליון.** כ־3.043 מיליון הוא מספר האזרחים הוותיקים הצפוי בשנת 2065.\n\nמלכודת: כ־1.9 מיליון מפתה כי זו התחזית לשנה סמוכה, 2040. עד שנת 2045 המספר צפוי להגיע לכ־2.123 מיליון, מהם כ־1.780 מיליון יהודים ואחרים.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7.",
+    "explanation": "**בשנת 2045 צפויים לחיות בישראל כ־2.123 מיליון אזרחים ותיקים.**\n\n**א. כ־1.317 מיליון.** כ־1.317 מיליון הוא מספר התושבים בני 65 ומעלה שחיו בישראל בפועל בסוף שנת 2025, ולא התחזית לשנת 2045.\n**ב. כ־2.123 מיליון.** התחזית לשנת 2045 היא כ־2.123 מיליון אזרחים ותיקים, מהם כ־343 אלף ערבים.\n**ג. כ־1.780 מיליון.** כ־1.780 מיליון הוא מספר היהודים והאחרים בלבד הצפוי בשנת 2045, ללא האוכלוסייה הערבית.\n**ד. כ־3.043 מיליון.** כ־3.043 מיליון הוא מספר האזרחים הוותיקים הצפוי בשנת 2065.\n\nמלכודת: כ־1.780 מיליון מפתה כי זו התחזית לאותה שנת יעד, 2045, אבל היא מתייחסת ליהודים ואחרים בלבד; עם כ־343 אלף ערבים המספר הכולל מגיע לכ־2.123 מיליון.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7.",
     "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7",
     "images": [],
     "topic": 1,
@@ -591321,7 +591321,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". כ־1.9 מיליון.** כ־1.9 מיליון הוא המספר הצפוי עד שנת 2040, שבה חלקם באוכלוסייה יגיע ל־14%."
+          "body": ". כ־1.317 מיליון.** כ־1.317 מיליון הוא מספר התושבים בני 65 ומעלה שחיו בישראל בפועל בסוף שנת 2025, ולא התחזית לשנת 2045."
         }
       ],
       [
@@ -591335,7 +591335,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". כ־2.407 מיליון.** כ־2.407 מיליון הוא מספר היהודים והאחרים בקרב האזרחים הוותיקים הצפוי בשנת 2065."
+          "body": ". כ־1.780 מיליון.** כ־1.780 מיליון הוא מספר היהודים והאחרים בלבד הצפוי בשנת 2045, ללא האוכלוסייה הערבית."
         }
       ],
       [
@@ -591371,18 +591371,18 @@
         ]
       },
       {
-        "text": "\nמלכודת: כ־1.9 מיליון מפתה כי זו התחזית לשנה סמוכה, 2040. עד שנת 2045 המספר צפוי להגיע לכ־2.123 מיליון, מהם כ־1.780 מיליון יהודים ואחרים.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7."
+        "text": "\nמלכודת: כ־1.780 מיליון מפתה כי זו התחזית לאותה שנת יעד, 2045, אבל היא מתייחסת ליהודים ואחרים בלבד; עם כ־343 אלף ערבים המספר הכולל מגיע לכ־2.123 מיליון.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7."
       }
     ],
     "examForm": "fact",
     "content_changed": true,
     "sourceChecked": {
-      "release": "v968",
-      "route": "parked-rewrite",
+      "release": "v1005",
+      "route": "leftq-agy-2512",
       "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7",
       "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-23T23:56:02+00:00"
+      "changedAt": "2026-12-25T02:38:00+00:00"
     }
   },
   {
@@ -592114,17 +592114,17 @@
     "kind": "practice",
     "q": "איזה אחוז מהנשים בנות 65 ומעלה בישראל גרו עם בן זוג בשנת 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
     "o": [
+      "כ־24%",
       "כ־32%",
       "כ־51%",
-      "כ־61%",
-      "כ־80%"
+      "כ־48%"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**כ־51% מהנשים בנות 65 ומעלה גרו עם בן זוג, לעומת כ־80% מהגברים בגיל זה שגרו עם בת זוג.**\n\n**א. כ־32%.** כ־32% הוא אחוז הנשים בנות 65 ומעלה שגרו בגפן, יותר מפי 2 מאחוז הגברים.\n**ב. כ־51%.** כ־51% בלבד מהנשים בגיל זה גרו עם בן זוג. כשליש מהנשים בנות 65 ומעלה אלמנות.\n**ג. כ־61%.** כ־61% הוא אחוז הנשואים בקרב כלל האזרחים הוותיקים, גברים ונשים יחד.\n**ד. כ־80%.** כ־80% הוא אחוז הגברים בני 65 ומעלה שגרו עם בת זוג.\n\nמלכודת: כ־80% מפתה כי זהו הנתון על מגורים עם בן זוג, אבל הוא נכון לגברים, ובקרב הנשים האחוז הוא כ־51%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9.",
+    "explanation": "**כ־51% מהנשים בנות 65 ומעלה גרו עם בן זוג, לעומת כ־80% מהגברים בגיל זה שגרו עם בת זוג.**\n\n**א. כ־24%.** כ־24% הוא שיעור כלל בני 65 ומעלה שגרו בגפם במשק הבית בשנת 2025, ולא שיעור הנשים שגרו עם בן זוג.\n**ב. כ־32%.** כ־32% הוא אחוז הנשים בנות 65 ומעלה שגרו בגפן, יותר מפי 2 מאחוז הגברים.\n**ג. כ־51%.** כ־51% בלבד מהנשים בגיל זה גרו עם בן זוג. כשליש מהנשים בנות 65 ומעלה אלמנות.\n**ד. כ־48%.** כ־48% הוא אחוז הנשים הנשואות בגיל 65 ומעלה, מעט נמוך מהשיעור שגרו בפועל עם בן זוג.\n\nמלכודת: כ־48% מפתה כי זהו אחוז הנשים הנשואות בגיל 65 ומעלה, אבל שיעור הנשים שגרו בפועל עם בן זוג בשנת 2025 היה כ־51%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9.",
     "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9",
     "images": [],
     "topic": 1,
@@ -592137,28 +592137,28 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". כ־32%.** כ־32% הוא אחוז הנשים בנות 65 ומעלה שגרו בגפן, יותר מפי 2 מאחוז הגברים."
+          "body": ". כ־24%.** כ־24% הוא שיעור כלל בני 65 ומעלה שגרו בגפם במשק הבית בשנת 2025, ולא שיעור הנשים שגרו עם בן זוג."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". כ־51%.** כ־51% בלבד מהנשים בגיל זה גרו עם בן זוג. כשליש מהנשים בנות 65 ומעלה אלמנות."
+          "body": ". כ־32%.** כ־32% הוא אחוז הנשים בנות 65 ומעלה שגרו בגפן, יותר מפי 2 מאחוז הגברים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". כ־61%.** כ־61% הוא אחוז הנשואים בקרב כלל האזרחים הוותיקים, גברים ונשים יחד."
+          "body": ". כ־51%.** כ־51% בלבד מהנשים בגיל זה גרו עם בן זוג. כשליש מהנשים בנות 65 ומעלה אלמנות."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". כ־80%.** כ־80% הוא אחוז הגברים בני 65 ומעלה שגרו עם בת זוג."
+          "body": ". כ־48%.** כ־48% הוא אחוז הנשים הנשואות בגיל 65 ומעלה, מעט נמוך מהשיעור שגרו בפועל עם בן זוג."
         }
       ]
     ],
@@ -592187,18 +592187,18 @@
         ]
       },
       {
-        "text": "\nמלכודת: כ־80% מפתה כי זהו הנתון על מגורים עם בן זוג, אבל הוא נכון לגברים, ובקרב הנשים האחוז הוא כ־51%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9."
+        "text": "\nמלכודת: כ־48% מפתה כי זהו אחוז הנשים הנשואות בגיל 65 ומעלה, אבל שיעור הנשים שגרו בפועל עם בן זוג בשנת 2025 היה כ־51%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9."
       }
     ],
     "examForm": "fact",
     "content_changed": true,
     "sourceChecked": {
-      "release": "v968",
-      "route": "parked-rewrite",
+      "release": "v1005",
+      "route": "leftq-agy-2512",
       "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9",
       "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-23T23:56:02+00:00"
+      "changedAt": "2026-12-25T02:38:00+00:00"
     }
   },
   {
@@ -695574,17 +695574,17 @@
     "kind": "practice",
     "q": "שירות גריאטרי אזורי מתכנן מקומות בטיפול יום לדמנציה. נמצא כי בתחומו חיים 200 גברים בני 85 ומעלה. מה מספר הגברים עם דמנציה שעליו לתכנן עבורם, לפי שכיחותה בישראל?",
     "o": [
+      "כ־14",
       "כ־20",
-      "כ־55",
-      "כ־65",
-      "כ־71"
+      "כ־27",
+      "כ־55"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**לפי הלוח, שכיחות הדמנציה בגברים בני 85 ומעלה היא 27.3 ל־100 נפש, ולכן ב־200 גברים כאלה צפויים כ־55 חולים. הלוח מהווה אומדן חסר.**\n\n**א. כ־20.** זהו חישוב לפי שיעור הגברים בני 75–84, 10.2 ל־100 נפש, ולא לפי קבוצת הגיל של הגברים בתחום השירות. הוא היה נכון אילו הגברים היו בני 75–84.\n**ב. כ־55.** שיעור של 27.3 ל־100 נפש בגברים בני 85 ומעלה, כפול 200, נותן כ־55. משרד הבריאות מעריך שהנתונים בלוח הם אומדן חסר, ולכן 55 הוא האומדן לפי השיעור הארצי ולא מספר מזערי מובטח לקבוצה מסוימת של 200 גברים.\n**ג. כ־65.** זהו חישוב לפי השיעור הכולל בבני 85 ומעלה, 32.5 ל־100 נפש, המשלב נשים וגברים. הוא היה נכון אילו הקבוצה כללה גברים ונשים בהרכב הארצי.\n**ד. כ־71.** זהו חישוב לפי שיעור הנשים בנות 85 ומעלה, 35.7 ל־100 נפש, ולא לפי שיעור הגברים. הוא היה נכון אילו הקבוצה כללה נשים בלבד.\n\nמלכודת: כ־65, לפי השיעור הכולל של בני 85 ומעלה, אך בגברים השיעור הוא 27.3 ל־100 נפש, נמוך מהשיעור הכולל.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 155.",
+    "explanation": "**לפי הלוח, שכיחות הדמנציה בגברים בני 85 ומעלה היא 27.3 ל־100 נפש, ולכן ב־200 גברים כאלה צפויים כ־55 חולים. הלוח מהווה אומדן חסר.**\n\n**א. כ־14.** זהו חישוב לפי שיעור הדמנציה בכלל הגברים בני 65 ומעלה, 6.8 ל־100 נפש, ולא לפי גילי 85 ומעלה. הוא היה נכון אילו הקבוצה הייתה מדגם של כלל הגברים בני 65 ומעלה.\n**ב. כ־20.** זהו חישוב לפי שיעור הגברים בני 75–84, 10.2 ל־100 נפש, ולא לפי קבוצת הגיל של הגברים בתחום השירות. הוא היה נכון אילו הגברים היו בני 75–84.\n**ג. כ־27.** זהו השיעור ל־100 נפש בגברים בני 85 ומעלה, 27.3 ל־100 נפש, בלי להכפיל ב־2 עבור 200 גברים. הוא היה נכון אילו חיו בתחום השירות 100 גברים בלבד.\n**ד. כ־55.** שיעור של 27.3 ל־100 נפש בגברים בני 85 ומעלה, כפול 200, נותן כ־55. משרד הבריאות מעריך שהנתונים בלוח הם אומדן חסר, ולכן 55 הוא האומדן לפי השיעור הארצי ולא מספר מזערי מובטח לקבוצה מסוימת של 200 גברים.\n\nמלכודת: כ־27 מפתה כי שכיחות הדמנציה בגברים בני 85 ומעלה היא 27.3 ל־100 נפש, אך בתחום השירות חיים 200 גברים ולכן האומדן הוא כפול, כ־55.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 155.",
     "ref": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 155",
     "images": [],
     "topic": 1,
@@ -695596,9 +695596,9 @@
       "source": "מכון מאיירס־ג׳וינט־ברוקדייל",
       "locator": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 155",
       "outcome": "VERIFIED",
-      "release": "gaps1912-7",
-      "route": "gaps1912",
-      "changedAt": "2026-12-20T01:54:32+00:00",
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -695606,28 +695606,28 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". כ־20.** זהו חישוב לפי שיעור הגברים בני 75–84, 10.2 ל־100 נפש, ולא לפי קבוצת הגיל של הגברים בתחום השירות. הוא היה נכון אילו הגברים היו בני 75–84."
+          "body": ". כ־14.** זהו חישוב לפי שיעור הדמנציה בכלל הגברים בני 65 ומעלה, 6.8 ל־100 נפש, ולא לפי גילי 85 ומעלה. הוא היה נכון אילו הקבוצה הייתה מדגם של כלל הגברים בני 65 ומעלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". כ־55.** שיעור של 27.3 ל־100 נפש בגברים בני 85 ומעלה, כפול 200, נותן כ־55. משרד הבריאות מעריך שהנתונים בלוח הם אומדן חסר, ולכן 55 הוא האומדן לפי השיעור הארצי ולא מספר מזערי מובטח לקבוצה מסוימת של 200 גברים."
+          "body": ". כ־20.** זהו חישוב לפי שיעור הגברים בני 75–84, 10.2 ל־100 נפש, ולא לפי קבוצת הגיל של הגברים בתחום השירות. הוא היה נכון אילו הגברים היו בני 75–84."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". כ־65.** זהו חישוב לפי השיעור הכולל בבני 85 ומעלה, 32.5 ל־100 נפש, המשלב נשים וגברים. הוא היה נכון אילו הקבוצה כללה גברים ונשים בהרכב הארצי."
+          "body": ". כ־27.** זהו השיעור ל־100 נפש בגברים בני 85 ומעלה, 27.3 ל־100 נפש, בלי להכפיל ב־2 עבור 200 גברים. הוא היה נכון אילו חיו בתחום השירות 100 גברים בלבד."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". כ־71.** זהו חישוב לפי שיעור הנשים בנות 85 ומעלה, 35.7 ל־100 נפש, ולא לפי שיעור הגברים. הוא היה נכון אילו הקבוצה כללה נשים בלבד."
+          "body": ". כ־55.** שיעור של 27.3 ל־100 נפש בגברים בני 85 ומעלה, כפול 200, נותן כ־55. משרד הבריאות מעריך שהנתונים בלוח הם אומדן חסר, ולכן 55 הוא האומדן לפי השיעור הארצי ולא מספר מזערי מובטח לקבוצה מסוימת של 200 גברים."
         }
       ]
     ],
@@ -695656,10 +695656,11 @@
         ]
       },
       {
-        "text": "\nמלכודת: כ־65, לפי השיעור הכולל של בני 85 ומעלה, אך בגברים השיעור הוא 27.3 ל־100 נפש, נמוך מהשיעור הכולל.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 155."
+        "text": "\nמלכודת: כ־27 מפתה כי שכיחות הדמנציה בגברים בני 85 ומעלה היא 27.3 ל־100 נפש, אך בתחום השירות חיים 200 גברים ולכן האומדן הוא כפול, כ־55.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 155."
       }
     ],
-    "studyChapter": "13"
+    "studyChapter": "13",
+    "content_changed": true
   },
   {
     "id": "mcq-e682a6eb87b835873f6eacff",
@@ -779419,8 +779420,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Bridging low-molecular-weight heparin is stopped 24 hours before surgery.**\n\n**A. 12 hours.** This is the shortest wait after a prophylactic dose of low-molecular-weight heparin before a spinal or epidural needle is placed. After the higher, therapeutic doses the recommended delay is at least 24 hours.\n**B. 24 hours.** Low-molecular-weight heparin should be stopped 24 hours before the operation, and restarting it can be considered afterwards.\n**C. 48 hours.** This figure belongs to the other side of the operation. Restarting low-molecular-weight heparin can be considered 24 to 48 hours after surgery, depending on the procedure, bleeding risk and thrombotic risk.\n**D. 72 hours.** Stopping days ahead suits the newer oral anticoagulants, which are discontinued 1 to 4 days before surgery by thrombosis risk, bleeding risk and renal function.\n\nTrap: 12 hours is tempting because some schedules give the last dose 12 to 24 hours before the procedure, depending on whether the heparin is injected twice or once daily. At therapeutic bridging doses, including those injected every 12 hours, the last preoperative dose should be given at least 24 hours before surgery.\n\nKey note: Hazzard gives 24 hours, whereas Harrison gives the last dose 12 to 24 hours before the procedure, depending on whether it is injected twice or once daily. The regional anesthesia guideline recommends at least 24 hours after therapeutic doses, so 24 hours is the answer the evidence supports.\n\nReference · Hazzard 8e, Ch. 27, p. 380. Harrison 22e, Ch. 123, p. 952. American Society of Regional Anesthesia and Pain Medicine antithrombotic therapy guideline, fifth edition, 2026, preoperative low-molecular-weight heparin, PDF p. 14.",
-    "ref": "Hazzard 8e, Ch. 27, p. 380. Harrison 22e, Ch. 123, p. 952. American Society of Regional Anesthesia and Pain Medicine antithrombotic therapy guideline, fifth edition, 2026, preoperative low-molecular-weight heparin, PDF p. 14",
+    "explanation": "**Bridging low-molecular-weight heparin is stopped 24 hours before surgery.**\n\n**A. 12 hours.** This is the shortest wait after a prophylactic dose of low-molecular-weight heparin before a spinal or epidural needle is placed. After the higher, therapeutic doses the recommended delay is at least 24 hours.\n**B. 24 hours.** Low-molecular-weight heparin should be stopped 24 hours before the operation, and restarting it can be considered afterwards.\n**C. 48 hours.** This figure belongs to the other side of the operation. Restarting low-molecular-weight heparin can be considered 24 to 48 hours after surgery, depending on the procedure, bleeding risk and thrombotic risk.\n**D. 72 hours.** Waiting 48 to 72 hours applies postoperatively before resuming therapeutic low-molecular-weight heparin after high-bleeding-risk surgery. Preoperatively, therapeutic low-molecular-weight heparin is stopped 24 hours before the procedure.\n\nTrap: 12 hours is tempting because some schedules give the last dose 12 to 24 hours before the procedure, depending on whether the heparin is injected twice or once daily. At therapeutic bridging doses, including those injected every 12 hours, the last preoperative dose should be given at least 24 hours before surgery.\n\nKey note: Hazzard gives 24 hours, whereas Harrison gives the last dose 12 to 24 hours before the procedure, depending on whether it is injected twice or once daily. The regional anesthesia guideline recommends at least 24 hours after therapeutic doses, so 24 hours is the answer the evidence supports.\n\nReference · Hazzard 8e, Ch. 27, p. 380. Harrison 22e, Ch. 123, p. 952. American Society of Regional Anesthesia and Pain Medicine antithrombotic therapy guideline, fifth edition, 2026, low-molecular-weight heparin, PDF pp. 14–15.",
+    "ref": "Hazzard 8e, Ch. 27, p. 380. Harrison 22e, Ch. 123, p. 952. American Society of Regional Anesthesia and Pain Medicine antithrombotic therapy guideline, fifth edition, 2026, low-molecular-weight heparin, PDF pp. 14–15",
     "images": [],
     "topic": 38,
     "law": false,
@@ -779459,7 +779460,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 72 hours.** Stopping days ahead suits the newer oral anticoagulants, which are discontinued 1 to 4 days before surgery by thrombosis risk, bleeding risk and renal function."
+          "body": ". 72 hours.** Waiting 48 to 72 hours applies postoperatively before resuming therapeutic low-molecular-weight heparin after high-bleeding-risk surgery. Preoperatively, therapeutic low-molecular-weight heparin is stopped 24 hours before the procedure."
         }
       ]
     ],
@@ -779488,7 +779489,7 @@
         ]
       },
       {
-        "text": "\nTrap: 12 hours is tempting because some schedules give the last dose 12 to 24 hours before the procedure, depending on whether the heparin is injected twice or once daily. At therapeutic bridging doses, including those injected every 12 hours, the last preoperative dose should be given at least 24 hours before surgery.\n\nKey note: Hazzard gives 24 hours, whereas Harrison gives the last dose 12 to 24 hours before the procedure, depending on whether it is injected twice or once daily. The regional anesthesia guideline recommends at least 24 hours after therapeutic doses, so 24 hours is the answer the evidence supports.\n\nReference · Hazzard 8e, Ch. 27, p. 380. Harrison 22e, Ch. 123, p. 952. American Society of Regional Anesthesia and Pain Medicine antithrombotic therapy guideline, fifth edition, 2026, preoperative low-molecular-weight heparin, PDF p. 14."
+        "text": "\nTrap: 12 hours is tempting because some schedules give the last dose 12 to 24 hours before the procedure, depending on whether the heparin is injected twice or once daily. At therapeutic bridging doses, including those injected every 12 hours, the last preoperative dose should be given at least 24 hours before surgery.\n\nKey note: Hazzard gives 24 hours, whereas Harrison gives the last dose 12 to 24 hours before the procedure, depending on whether it is injected twice or once daily. The regional anesthesia guideline recommends at least 24 hours after therapeutic doses, so 24 hours is the answer the evidence supports.\n\nReference · Hazzard 8e, Ch. 27, p. 380. Harrison 22e, Ch. 123, p. 952. American Society of Regional Anesthesia and Pain Medicine antithrombotic therapy guideline, fifth edition, 2026, low-molecular-weight heparin, PDF pp. 14–15."
       }
     ],
     "examForm": "fact"
@@ -780492,16 +780493,16 @@
     "q": "At about what share of counted deficits does the Frailty Index reach its universal limit?",
     "o": [
       "70%",
-      "80%",
+      "30%",
       "20%",
-      "100%"
+      "60%"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The Frailty Index is the share of counted deficits that a person has, and its rise meets a universal limit at about 0.7, or 70%.**\n\n**A. 70%.** The index rises with age but stops at about 0.7, well before every counted deficit is present.\n**B. 80%.** This is the upper end of the range of frailty prevalence reported in older hospitalized patients, 27% to 80%. The index instead measures the deficits present within a person.\n**C. 20%.** In a study that compared the index with the frailty phenotype, 0.2 was the mean value of people classed as prefrail, so it describes a typical prefrail person and not the ceiling.\n**D. 100%.** This is the arithmetic maximum of the ratio, with every counted deficit present. The observed limit is lower, at about 0.7.\n\nTrap: 100% tempts because deficits accumulate, as if the oldest would end with all of them, but the limit to frailty is age independent, at 0.67.\n\nReference · Hazzard 8e, Ch. 42, pp. 623, 626 and Searle et al., BMC Geriatrics 2008, PMC2573877, Discussion.",
+    "explanation": "**The Frailty Index is the share of counted deficits that a person has, and its rise meets a universal limit at about 0.7, or 70%.**\n\n**A. 70%.** The index rises with age but stops at about 0.7, well before every counted deficit is present.\n**B. 30%.** This is the lower end of the reported prevalence range of frailty in institutionalized older adults, from 30% to 70%. It describes population prevalence in institutions rather than the individual deficit ceiling.\n**C. 20%.** In a study that compared the index with the frailty phenotype, 0.2 was the mean value of people classed as prefrail, so it describes a typical prefrail person and not the ceiling.\n**D. 60%.** Using the Fried definition, nearly 60% of people older than age 70 experience at least one transition between frailty states. That figure measures state transitions rather than the Frailty Index limit.\n\nTrap: 60% tempts as a high threshold close to the true ceiling, but nearly 60% is the share of people older than 70 who transition between Fried frailty states, whereas the Frailty Index limit is about 0.7, or 70%.\n\nReference · Hazzard 8e, Ch. 42, pp. 623, 626 and Searle et al., BMC Geriatrics 2008, PMC2573877, Discussion.",
     "ref": "Hazzard 8e, Ch. 42, pp. 623, 626 and Searle et al., BMC Geriatrics 2008, PMC2573877, Discussion",
     "images": [],
     "topic": 3,
@@ -780513,8 +780514,9 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 42, pp. 623, 626 and Searle et al., BMC Geriatrics 2008, PMC2573877, Discussion",
       "outcome": "VERIFIED",
-      "release": "blocks2412",
-      "changedAt": "2026-12-24T16:23:51+02:00"
+      "release": "v1005",
+      "changedAt": "2026-12-25T02:38:00+00:00",
+      "route": "leftq-agy-2512"
     },
     "optionRationales": [
       [
@@ -780528,7 +780530,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 80%.** This is the upper end of the range of frailty prevalence reported in older hospitalized patients, 27% to 80%. The index instead measures the deficits present within a person."
+          "body": ". 30%.** This is the lower end of the reported prevalence range of frailty in institutionalized older adults, from 30% to 70%. It describes population prevalence in institutions rather than the individual deficit ceiling."
         }
       ],
       [
@@ -780542,7 +780544,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 100%.** This is the arithmetic maximum of the ratio, with every counted deficit present. The observed limit is lower, at about 0.7."
+          "body": ". 60%.** Using the Fried definition, nearly 60% of people older than age 70 experience at least one transition between frailty states. That figure measures state transitions rather than the Frailty Index limit."
         }
       ]
     ],
@@ -780571,7 +780573,7 @@
         ]
       },
       {
-        "text": "\nTrap: 100% tempts because deficits accumulate, as if the oldest would end with all of them, but the limit to frailty is age independent, at 0.67.\n\nReference · Hazzard 8e, Ch. 42, pp. 623, 626 and Searle et al., BMC Geriatrics 2008, PMC2573877, Discussion."
+        "text": "\nTrap: 60% tempts as a high threshold close to the true ceiling, but nearly 60% is the share of people older than 70 who transition between Fried frailty states, whereas the Frailty Index limit is about 0.7, or 70%.\n\nReference · Hazzard 8e, Ch. 42, pp. 623, 626 and Searle et al., BMC Geriatrics 2008, PMC2573877, Discussion."
       }
     ],
     "examForm": "fact",
@@ -790169,17 +790171,17 @@
     "kind": "practice",
     "q": "As few as what percentage of patients have complete resolution of delirium symptoms at 6 months?",
     "o": [
-      "15%",
-      "20%",
       "40%",
-      "50%"
+      "50%",
+      "20%",
+      "80%"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium often outlasts the acute illness: symptoms generally persist for a month or more, and as few as 20% of patients have complete resolution at 6 months.**\n\n**A. 15%.** Perceptual disturbances such as illusions and hallucinations can occur with delirium in about 15% of cases. That is the frequency of a symptom during the episode, not of recovery from it.\n**B. 20%.** Complete symptom resolution at 6-month follow-up is reached by as few as 20% of patients. Cognitive function is impacted for up to a year following delirium, and the risk of dementia is increased.\n**C. 40%.** This is the risk reduction for delirium in hospitalized older patients when preventive interventions were compared with standard care. It comes from a controlled clinical trial of a delirium prevention strategy, not from follow-up of patients who already had delirium.\n**D. 50%.** Over 50% of those admitted to postacute care with delirium are still delirious 1 month later. That is persistence at 1 month in this group, not complete resolution at 6 months.\n\nTrap: 50% is tempting because delirium has long been thought to be a reversible, transient condition. Symptoms generally persist for a month or more, and as few as 20% of patients have complete resolution at 6 months.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 886, 890.",
+    "explanation": "**Delirium often outlasts the acute illness: symptoms generally persist for a month or more, and as few as 20% of patients have complete resolution at 6 months.**\n\n**A. 40%.** This is the risk reduction for delirium in hospitalized older patients when preventive interventions were compared with standard care. It comes from a controlled clinical trial of a delirium prevention strategy, not from follow-up of patients who already had delirium.\n**B. 50%.** Over 50% of those admitted to postacute care with delirium are still delirious 1 month later. That is persistence at 1 month in this group, not complete resolution at 6 months.\n**C. 20%.** Complete symptom resolution at 6-month follow-up is reached by as few as 20% of patients. Cognitive function is impacted for up to a year following delirium, and the risk of dementia is increased.\n**D. 80%.** Delirium occurs in more than 80% of patients at the end of life. That figure reflects end-of-life frequency rather than 6-month complete resolution.\n\nTrap: 50% is tempting because delirium has long been thought to be a reversible, transient condition. Symptoms generally persist for a month or more, and as few as 20% of patients have complete resolution at 6 months.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 886, 890.",
     "ref": "Hazzard 8e, Ch. 58, pp. 884, 886, 890",
     "images": [],
     "topic": 5,
@@ -790191,36 +790193,37 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 58, pp. 884, 886, 890",
       "outcome": "VERIFIED",
-      "release": "blocks2412",
-      "changedAt": "2026-12-24T16:23:51+02:00"
+      "release": "v1005",
+      "changedAt": "2026-12-25T02:38:00+00:00",
+      "route": "leftq-agy-2512"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 15%.** Perceptual disturbances such as illusions and hallucinations can occur with delirium in about 15% of cases. That is the frequency of a symptom during the episode, not of recovery from it."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". 20%.** Complete symptom resolution at 6-month follow-up is reached by as few as 20% of patients. Cognitive function is impacted for up to a year following delirium, and the risk of dementia is increased."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". 40%.** This is the risk reduction for delirium in hospitalized older patients when preventive interventions were compared with standard care. It comes from a controlled clinical trial of a delirium prevention strategy, not from follow-up of patients who already had delirium."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "B",
           "body": ". 50%.** Over 50% of those admitted to postacute care with delirium are still delirious 1 month later. That is persistence at 1 month in this group, not complete resolution at 6 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 20%.** Complete symptom resolution at 6-month follow-up is reached by as few as 20% of patients. Cognitive function is impacted for up to a year following delirium, and the risk of dementia is increased."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 80%.** Delirium occurs in more than 80% of patients at the end of life. That figure reflects end-of-life frequency rather than 6-month complete resolution."
         }
       ]
     ],
@@ -790531,18 +790534,18 @@
     "kind": "practice",
     "q": "What is the longest delirium duration after postacute admission still compatible with recovering prehospital function?",
     "o": [
-      "1 week",
-      "2 weeks",
       "1 month",
-      "6 months"
+      "6 months",
+      "1 year",
+      "2 weeks"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium has to clear within 2 weeks of postacute admission for the patient to regain prehospital function.**\n\n**A. 1 week.** Clearing this early is compatible with recovery, but it is not the longest such duration, because patients whose delirium cleared within 2 weeks of admission also recovered. A limit of 1 week or less is the usual one for short-term haloperidol in a distressed patient with delirium when de-escalation is ineffective or inappropriate.\n**B. 2 weeks.** Patients whose delirium cleared within 2 weeks of admission returned to their prehospital functional status, whereas those with longer delirium did not.\n**C. 1 month.** Over 50% of patients admitted with delirium still have it at this point. By then the 2-week limit for functional recovery has passed.\n**D. 6 months.** As few as 20% of patients attain complete symptom resolution at 6-month follow-up, so this figure describes how long symptoms can last. Prehospital function was regained only by patients whose delirium cleared within 2 weeks of admission.\n\nTrap: 1 month is tempting because delirium symptoms generally persist for a month or more, so slow clearing looks like the expected course. Expected is not harmless, because persistence of delirium beyond 2 weeks after admission prevented functional recovery.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 890 and NICE CG103, recommendation 1.7.4.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 884, 890 and NICE CG103, recommendation 1.7.4",
+    "explanation": "**Delirium has to clear within 2 weeks of postacute admission for the patient to regain prehospital function.**\n\n**A. 1 month.** Over 50% of patients admitted with delirium still have it at this point. By then the 2-week limit for functional recovery has passed.\n**B. 6 months.** As few as 20% of patients attain complete symptom resolution at 6-month follow-up, so this figure describes how long symptoms can last. Prehospital function was regained only by patients whose delirium cleared within 2 weeks of admission.\n**C. 1 year.** Cognitive function is impacted for up to a year following delirium. That reflects prolonged cognitive impact rather than the duration compatible with recovering prehospital function.\n**D. 2 weeks.** Patients whose delirium cleared within 2 weeks of admission returned to their prehospital functional status, whereas those with longer delirium did not.\n\nTrap: 1 month is tempting because delirium symptoms generally persist for a month or more, so slow clearing looks like the expected course. Expected is not harmless, because persistence of delirium beyond 2 weeks after admission prevented functional recovery.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 890.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 884, 890",
     "images": [],
     "topic": 5,
     "law": false,
@@ -790551,38 +790554,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 884, 890 and NICE CG103, recommendation 1.7.4",
+      "locator": "Hazzard 8e, Ch. 58, pp. 884, 890",
       "outcome": "VERIFIED",
-      "release": "blocks2412",
-      "changedAt": "2026-12-24T20:21:51+02:00"
+      "release": "v1005",
+      "changedAt": "2026-12-25T02:38:00+00:00",
+      "route": "leftq-agy-2512"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1 week.** Clearing this early is compatible with recovery, but it is not the longest such duration, because patients whose delirium cleared within 2 weeks of admission also recovered. A limit of 1 week or less is the usual one for short-term haloperidol in a distressed patient with delirium when de-escalation is ineffective or inappropriate."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". 2 weeks.** Patients whose delirium cleared within 2 weeks of admission returned to their prehospital functional status, whereas those with longer delirium did not."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". 1 month.** Over 50% of patients admitted with delirium still have it at this point. By then the 2-week limit for functional recovery has passed."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "B",
           "body": ". 6 months.** As few as 20% of patients attain complete symptom resolution at 6-month follow-up, so this figure describes how long symptoms can last. Prehospital function was regained only by patients whose delirium cleared within 2 weeks of admission."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 1 year.** Cognitive function is impacted for up to a year following delirium. That reflects prolonged cognitive impact rather than the duration compatible with recovering prehospital function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 2 weeks.** Patients whose delirium cleared within 2 weeks of admission returned to their prehospital functional status, whereas those with longer delirium did not."
         }
       ]
     ],
@@ -790611,7 +790615,7 @@
         ]
       },
       {
-        "text": "\nTrap: 1 month is tempting because delirium symptoms generally persist for a month or more, so slow clearing looks like the expected course. Expected is not harmless, because persistence of delirium beyond 2 weeks after admission prevented functional recovery.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 890 and NICE CG103, recommendation 1.7.4."
+        "text": "\nTrap: 1 month is tempting because delirium symptoms generally persist for a month or more, so slow clearing looks like the expected course. Expected is not harmless, because persistence of delirium beyond 2 weeks after admission prevented functional recovery.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 890."
       }
     ],
     "examForm": "fact",
@@ -793153,15 +793157,15 @@
     "o": [
       "2 weeks",
       "4 weeks",
-      "4 months",
-      "12 months"
+      "3 months",
+      "4 months"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**When an antipsychotic is withdrawn in dementia, symptoms are assessed at least every month during the taper and for at least 4 months after the drug is discontinued.**\n\n**A. 2 weeks.** This is a time for tolerating an antidepressant, not for follow-up after an antipsychotic: the common side effects of selective serotonin reuptake inhibitors usually improve after 1 to 2 weeks.\n**B. 4 weeks.** A 4-week period is the time allowed for a significant response before the drug is tapered, not the follow-up after it is discontinued.\n**C. 4 months.** Symptoms should be assessed for at least 4 months after the medication is discontinued, beyond the monthly assessments during tapering.\n**D. 12 months.** This figure comes from a trial comparing antipsychotics with placebo in outpatients with Alzheimer disease, not from follow-up after withdrawal. In that trial, use of atypical antipsychotics over 36 weeks was associated with cognitive worsening of a size consistent with 1 year's deterioration on placebo.\n\nTrap: 4 weeks is tempting because symptoms are assessed at least every month during tapering, but once the drug is discontinued the assessments continue for at least 4 months.\n\nReference · Hazzard 8e, Ch. 60, pp. 927–928, 930.",
+    "explanation": "**When an antipsychotic is withdrawn in dementia, symptoms are assessed at least every month during the taper and for at least 4 months after the drug is discontinued.**\n\n**A. 2 weeks.** One to 2 weeks is the time after which common side effects of selective serotonin reuptake inhibitors usually improve. It is not the period for assessing symptoms after stopping an antipsychotic.\n**B. 4 weeks.** Four weeks is the minimum duration of a trial to judge whether an antipsychotic is working for behavioral symptoms. Assessment after discontinuation must continue for at least 4 months.\n**C. 3 months.** Within the first 3 months of nursing home admission, only 12% of newly admitted residents received nonpharmacologic interventions. That describes initial care delivery rather than follow-up after antipsychotic withdrawal.\n**D. 4 months.** Symptoms should be assessed for at least 4 months after discontinuation because behavioral symptoms can recur weeks or months later.\n\nTrap: 4 weeks is tempting because antipsychotic trials are evaluated over at least 4 weeks, but after discontinuation symptoms must be assessed for at least 4 months.\n\nReference · Hazzard 8e, Ch. 60, pp. 927–928, 930.",
     "ref": "Hazzard 8e, Ch. 60, pp. 927–928, 930",
     "images": [],
     "topic": 49,
@@ -793171,37 +793175,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 60, p. 927",
+      "locator": "Hazzard 8e, Ch. 60, pp. 927–928, 930",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 2 weeks.** This is a time for tolerating an antidepressant, not for follow-up after an antipsychotic: the common side effects of selective serotonin reuptake inhibitors usually improve after 1 to 2 weeks."
+          "body": ". 2 weeks.** One to 2 weeks is the time after which common side effects of selective serotonin reuptake inhibitors usually improve. It is not the period for assessing symptoms after stopping an antipsychotic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 4 weeks.** A 4-week period is the time allowed for a significant response before the drug is tapered, not the follow-up after it is discontinued."
+          "body": ". 4 weeks.** Four weeks is the minimum duration of a trial to judge whether an antipsychotic is working for behavioral symptoms. Assessment after discontinuation must continue for at least 4 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 4 months.** Symptoms should be assessed for at least 4 months after the medication is discontinued, beyond the monthly assessments during tapering."
+          "body": ". 3 months.** Within the first 3 months of nursing home admission, only 12% of newly admitted residents received nonpharmacologic interventions. That describes initial care delivery rather than follow-up after antipsychotic withdrawal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 12 months.** This figure comes from a trial comparing antipsychotics with placebo in outpatients with Alzheimer disease, not from follow-up after withdrawal. In that trial, use of atypical antipsychotics over 36 weeks was associated with cognitive worsening of a size consistent with 1 year's deterioration on placebo."
+          "body": ". 4 months.** Symptoms should be assessed for at least 4 months after discontinuation because behavioral symptoms can recur weeks or months later."
         }
       ]
     ],
@@ -793230,10 +793236,11 @@
         ]
       },
       {
-        "text": "\nTrap: 4 weeks is tempting because symptoms are assessed at least every month during tapering, but once the drug is discontinued the assessments continue for at least 4 months.\n\nReference · Hazzard 8e, Ch. 60, pp. 927–928, 930."
+        "text": "\nTrap: 4 weeks is tempting because antipsychotic trials are evaluated over at least 4 weeks, but after discontinuation symptoms must be assessed for at least 4 months.\n\nReference · Hazzard 8e, Ch. 60, pp. 927–928, 930."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-e4587ab9729faa2ef8b69667",
@@ -796219,17 +796226,17 @@
     "kind": "practice",
     "q": "On the Patient Health Questionnaire-9 (PHQ-9), at what total score does severe major depression begin?",
     "o": [
-      "10",
-      "15",
       "20",
-      "25"
+      "5",
+      "10",
+      "15"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**On the nine-item Patient Health Questionnaire, major depression is graded severe from a total score of 20.**\n\n**A. 10.** A score of 10 is where clinical depression becomes likely and further evaluation is warranted, which is a diagnostic threshold and not the severe grade.\n**B. 15.** A score of 15 opens the moderate band of major depression, which runs up to 19. There the patient may choose an antidepressant, psychotherapy or both, whereas the severe grade calls for an antidepressant.\n**C. 20.** A score of 20 is the first above the moderate band, and treatment is then an antidepressant alone or combined with psychotherapy.\n**D. 25.** A score of 25 is already a severe result, within a grade that runs from 20 to 27. At that score the proposed action is immediate drug treatment, with expedited referral to a mental health specialist if impairment is severe or the response to therapy is poor.\n\nTrap: 15 is tempting because the questionnaire's scoring table names 15 to 19 moderately severe, but the severe grade begins at 20.\n\nReference · Hazzard 8e, Ch. 65, pp. 1011-1012 and Patient Health Questionnaire Instruction Manual, Table 4, PDF p. 7.",
+    "explanation": "**On the nine-item Patient Health Questionnaire, major depression is graded severe from a total score of 20.**\n\n**A. 20.** A score of 20 is the first above the moderate band, and treatment is then an antidepressant alone or combined with psychotherapy.\n**B. 5.** A score of 5 opens the mild depression band, running from 5 to 9, which is generally subsyndromal rather than severe.\n**C. 10.** A score of 10 is where clinical depression becomes likely and further evaluation is warranted, which is a diagnostic threshold and not the severe grade.\n**D. 15.** A score of 15 opens the moderate band of major depression, which runs up to 19. There the patient may choose an antidepressant, psychotherapy or both, whereas the severe grade calls for an antidepressant.\n\nTrap: 15 is tempting because the questionnaire's scoring table names 15 to 19 moderately severe, but the severe grade begins at 20.\n\nReference · Hazzard 8e, Ch. 65, pp. 1011-1012 and Patient Health Questionnaire Instruction Manual, Table 4, PDF p. 7.",
     "ref": "Hazzard 8e, Ch. 65, pp. 1011-1012 and Patient Health Questionnaire Instruction Manual, Table 4, PDF p. 7",
     "images": [],
     "topic": 7,
@@ -796239,37 +796246,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 65, pp. 1011-1012",
+      "locator": "Hazzard 8e, Ch. 65, pp. 1011-1012 and Patient Health Questionnaire Instruction Manual, Table 4, PDF p. 7",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 10.** A score of 10 is where clinical depression becomes likely and further evaluation is warranted, which is a diagnostic threshold and not the severe grade."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". 15.** A score of 15 opens the moderate band of major depression, which runs up to 19. There the patient may choose an antidepressant, psychotherapy or both, whereas the severe grade calls for an antidepressant."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". 20.** A score of 20 is the first above the moderate band, and treatment is then an antidepressant alone or combined with psychotherapy."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 5.** A score of 5 opens the mild depression band, running from 5 to 9, which is generally subsyndromal rather than severe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 10.** A score of 10 is where clinical depression becomes likely and further evaluation is warranted, which is a diagnostic threshold and not the severe grade."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 25.** A score of 25 is already a severe result, within a grade that runs from 20 to 27. At that score the proposed action is immediate drug treatment, with expedited referral to a mental health specialist if impairment is severe or the response to therapy is poor."
+          "body": ". 15.** A score of 15 opens the moderate band of major depression, which runs up to 19. There the patient may choose an antidepressant, psychotherapy or both, whereas the severe grade calls for an antidepressant."
         }
       ]
     ],
@@ -796301,7 +796310,8 @@
         "text": "\nTrap: 15 is tempting because the questionnaire's scoring table names 15 to 19 moderately severe, but the severe grade begins at 20.\n\nReference · Hazzard 8e, Ch. 65, pp. 1011-1012 and Patient Health Questionnaire Instruction Manual, Table 4, PDF p. 7."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-8aac14cd350b773a34114a49",
@@ -803079,17 +803089,17 @@
     "kind": "practice",
     "q": "Beyond what duration should older adults avoid continuous metoclopramide, to limit the risk of tardive dyskinesia?",
     "o": [
+      "5 days",
+      "12 weeks",
       "2 weeks",
-      "4 weeks",
-      "8 weeks",
-      "12 weeks"
+      "8 weeks"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults should avoid continuous metoclopramide for longer than 12 weeks, because their risk of tardive dyskinesia is increased.**\n\n**A. 2 weeks.** This is the length of the drug holiday that is encouraged to lower the risk, not the limit on continuous treatment.\n**B. 4 weeks.** This lies within the 2 to 8 weeks for which the drug is given in diabetic gastroparesis, depending on the response. It is the length of an ordinary course, not the limit on continuous treatment.\n**C. 8 weeks.** This is the limit for scheduled use of a proton pump inhibitor in older adults, unless there is a reason such as erosive esophagitis or chronic use of a nonsteroidal anti-inflammatory drug. For metoclopramide the advice to older adults is to avoid continuous treatment for longer than 12 weeks.\n**D. 12 weeks.** Tardive dyskinesia is a known adverse reaction of metoclopramide, and its risk is increased in older people. To decrease that risk, they are advised to avoid continuous treatment for longer than 12 weeks.\n\nTrap: 8 weeks is tempting because it is another duration limit set for older adults, but it belongs to scheduled use of a proton pump inhibitor. The risks behind that limit are Clostridioides difficile infection, pneumonia, gastrointestinal malignancies, bone loss and fractures, not tardive dyskinesia.\n\nCurrent practice: The Israeli prescribing information for the injection is dated August 2024. It gives a maximum recommended treatment period of usually 5 days in adults. In diabetic gastroparesis the maximum recommended period is usually 3 months, and longer treatment should be avoided in all but rare cases because of the risk of tardive dyskinesia. The book's advice to older adults is to avoid continuous treatment for longer than 12 weeks.\n\nReference · Hazzard 8e, Ch. 87, p. 1361; AGS Beers Criteria 2023, Table 2; Pramin (metoclopramide) injection, Israeli prescribing information, August 2024, section 4.2.",
+    "explanation": "**Older adults should avoid continuous metoclopramide for longer than 12 weeks, because their risk of tardive dyskinesia is increased.**\n\n**A. 5 days.** This is the usual maximum recommended treatment period for metoclopramide injection in adults for routine indications other than diabetic gastroparesis. The limit advised in older adults to reduce tardive dyskinesia risk with continuous therapy is 12 weeks.\n**B. 12 weeks.** Tardive dyskinesia is a known adverse reaction of metoclopramide, and its risk is increased in older people. To decrease that risk, they are advised to avoid continuous treatment for longer than 12 weeks.\n**C. 2 weeks.** This is the length of the drug holiday that is encouraged to lower the risk, not the limit on continuous treatment.\n**D. 8 weeks.** This is the limit for scheduled use of a proton pump inhibitor in older adults, unless there is a reason such as erosive esophagitis or chronic use of a nonsteroidal anti-inflammatory drug. For metoclopramide the advice to older adults is to avoid continuous treatment for longer than 12 weeks.\n\nTrap: 8 weeks is tempting because it is another duration limit set for older adults, but it belongs to scheduled use of a proton pump inhibitor. The risks behind that limit are Clostridioides difficile infection, pneumonia, gastrointestinal malignancies, bone loss and fractures, not tardive dyskinesia.\n\nCurrent practice: The Israeli prescribing information for the injection is dated August 2024. It gives a maximum recommended treatment period of usually 5 days in adults. In diabetic gastroparesis the maximum recommended period is usually 3 months, and longer treatment should be avoided in all but rare cases because of the risk of tardive dyskinesia. The book's advice to older adults is to avoid continuous treatment for longer than 12 weeks.\n\nReference · Hazzard 8e, Ch. 87, p. 1361; AGS Beers Criteria 2023, Table 2; Pramin (metoclopramide) injection, Israeli prescribing information, August 2024, section 4.2.",
     "ref": "Hazzard 8e, Ch. 87, p. 1361; AGS Beers Criteria 2023, Table 2; Pramin (metoclopramide) injection, Israeli prescribing information, August 2024, section 4.2",
     "images": [],
     "topic": 12,
@@ -803099,37 +803109,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 87, p. 1361",
+      "locator": "Hazzard 8e, Ch. 87, p. 1361; AGS Beers Criteria 2023, Table 2; Pramin (metoclopramide) injection, Israeli prescribing information, August 2024, section 4.2",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 2 weeks.** This is the length of the drug holiday that is encouraged to lower the risk, not the limit on continuous treatment."
+          "body": ". 5 days.** This is the usual maximum recommended treatment period for metoclopramide injection in adults for routine indications other than diabetic gastroparesis. The limit advised in older adults to reduce tardive dyskinesia risk with continuous therapy is 12 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 4 weeks.** This lies within the 2 to 8 weeks for which the drug is given in diabetic gastroparesis, depending on the response. It is the length of an ordinary course, not the limit on continuous treatment."
+          "body": ". 12 weeks.** Tardive dyskinesia is a known adverse reaction of metoclopramide, and its risk is increased in older people. To decrease that risk, they are advised to avoid continuous treatment for longer than 12 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 8 weeks.** This is the limit for scheduled use of a proton pump inhibitor in older adults, unless there is a reason such as erosive esophagitis or chronic use of a nonsteroidal anti-inflammatory drug. For metoclopramide the advice to older adults is to avoid continuous treatment for longer than 12 weeks."
+          "body": ". 2 weeks.** This is the length of the drug holiday that is encouraged to lower the risk, not the limit on continuous treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 12 weeks.** Tardive dyskinesia is a known adverse reaction of metoclopramide, and its risk is increased in older people. To decrease that risk, they are advised to avoid continuous treatment for longer than 12 weeks."
+          "body": ". 8 weeks.** This is the limit for scheduled use of a proton pump inhibitor in older adults, unless there is a reason such as erosive esophagitis or chronic use of a nonsteroidal anti-inflammatory drug. For metoclopramide the advice to older adults is to avoid continuous treatment for longer than 12 weeks."
         }
       ]
     ],
@@ -803161,7 +803173,8 @@
         "text": "\nTrap: 8 weeks is tempting because it is another duration limit set for older adults, but it belongs to scheduled use of a proton pump inhibitor. The risks behind that limit are Clostridioides difficile infection, pneumonia, gastrointestinal malignancies, bone loss and fractures, not tardive dyskinesia.\n\nCurrent practice: The Israeli prescribing information for the injection is dated August 2024. It gives a maximum recommended treatment period of usually 5 days in adults. In diabetic gastroparesis the maximum recommended period is usually 3 months, and longer treatment should be avoided in all but rare cases because of the risk of tardive dyskinesia. The book's advice to older adults is to avoid continuous treatment for longer than 12 weeks.\n\nReference · Hazzard 8e, Ch. 87, p. 1361; AGS Beers Criteria 2023, Table 2; Pramin (metoclopramide) injection, Israeli prescribing information, August 2024, section 4.2."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-d671fb5cc9cd33610b8bfed6",
@@ -805425,17 +805438,17 @@
     "kind": "practice",
     "q": "How long does remission of Paget disease last in most patients after one zoledronic acid infusion?",
     "o": [
-      "1 to 2 years",
-      "3 to 4 years",
       "5 to 6 years",
-      "8 to 10 years"
+      "1 year",
+      "3 years",
+      "1 to 2 years"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**In most patients with Paget disease, one infusion of zoledronic acid gives a clinical remission of 5 to 6 years.**\n\n**A. 1 to 2 years.** This is how long a single infusion given at the time of a missed denosumab dose seems to maintain bone mineral density, although it may need to be repeated after 3 months, or more often, if bone turnover markers remain elevated. In Paget disease a single infusion keeps most patients in remission for 5 to 6 years.\n**B. 3 to 4 years.** This is nearer to the figure for women who had received zoledronic acid infusions for 6 years, whose risk of nonvertebral fractures remained low for up to 3.5 years after the last dose but increased after that time. That is residual fracture protection, whereas remission of Paget disease lasts 5 to 6 years in most patients.\n**C. 5 to 6 years.** Clinical remission after a single infusion is sustained for this long in most patients. Zoledronic acid is more potent than other bisphosphonates and results in a longer duration of response.\n**D. 8 to 10 years.** Remission sometimes lasts longer than 5 to 6 years, but that is not the course in most patients. In osteoporosis with persistently high fracture risk, continued treatment with an oral bisphosphonate should be considered for up to 10 years.\n\nTrap: 1 to 2 years tempts anyone who expects zoledronic acid to need yearly repetition, but in Paget disease one infusion usually holds for 5 to 6 years.\n\nReference · Hazzard 8e, Ch. 97, p. 1542; Harrison 22e, Ch. 423, pp. 3304, 3307; LeBoff et al., Clinician's guide to prevention and treatment of osteoporosis, Osteoporos Int 2022, PDF p. 29.",
+    "explanation": "**In most patients with Paget disease, one infusion of zoledronic acid gives a clinical remission of 5 to 6 years.**\n\n**A. 5 to 6 years.** Clinical remission after a single infusion is sustained for this long in most patients. Zoledronic acid is more potent than other bisphosphonates and results in a longer duration of response.\n**B. 1 year.** Zoledronic acid is administered at most annually in osteoporosis, not for Paget disease remission. In Paget disease a single infusion keeps most patients in remission for 5 to 6 years.\n**C. 3 years.** Three years is the duration of intravenous bisphosphonate therapy in osteoporosis after which a temporary drug holiday can be considered for patients at modest fracture risk. It is a treatment-course length in osteoporosis rather than the remission length in Paget disease.\n**D. 1 to 2 years.** This is how long a single infusion given at the time of a missed denosumab dose seems to maintain bone mineral density, although it may need to be repeated after 3 months, or more often, if bone turnover markers remain elevated. In Paget disease a single infusion keeps most patients in remission for 5 to 6 years.\n\nTrap: 1 year tempts anyone who expects zoledronic acid to need annual dosing as in osteoporosis, but in Paget disease one infusion usually holds remission for 5 to 6 years.\n\nReference · Hazzard 8e, Ch. 97, p. 1542; Harrison 22e, Ch. 423, pp. 3304, 3307; LeBoff et al., Clinician's guide to prevention and treatment of osteoporosis, Osteoporos Int 2022, PDF p. 29.",
     "ref": "Hazzard 8e, Ch. 97, p. 1542; Harrison 22e, Ch. 423, pp. 3304, 3307; LeBoff et al., Clinician's guide to prevention and treatment of osteoporosis, Osteoporos Int 2022, PDF p. 29",
     "images": [],
     "topic": 71,
@@ -805445,37 +805458,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 97, p. 1542",
+      "locator": "Hazzard 8e, Ch. 97, p. 1542; Harrison 22e, Ch. 423, pp. 3304, 3307; LeBoff et al., Clinician's guide to prevention and treatment of osteoporosis, Osteoporos Int 2022, PDF p. 29",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1 to 2 years.** This is how long a single infusion given at the time of a missed denosumab dose seems to maintain bone mineral density, although it may need to be repeated after 3 months, or more often, if bone turnover markers remain elevated. In Paget disease a single infusion keeps most patients in remission for 5 to 6 years."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". 3 to 4 years.** This is nearer to the figure for women who had received zoledronic acid infusions for 6 years, whose risk of nonvertebral fractures remained low for up to 3.5 years after the last dose but increased after that time. That is residual fracture protection, whereas remission of Paget disease lasts 5 to 6 years in most patients."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". 5 to 6 years.** Clinical remission after a single infusion is sustained for this long in most patients. Zoledronic acid is more potent than other bisphosphonates and results in a longer duration of response."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 1 year.** Zoledronic acid is administered at most annually in osteoporosis, not for Paget disease remission. In Paget disease a single infusion keeps most patients in remission for 5 to 6 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 3 years.** Three years is the duration of intravenous bisphosphonate therapy in osteoporosis after which a temporary drug holiday can be considered for patients at modest fracture risk. It is a treatment-course length in osteoporosis rather than the remission length in Paget disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 8 to 10 years.** Remission sometimes lasts longer than 5 to 6 years, but that is not the course in most patients. In osteoporosis with persistently high fracture risk, continued treatment with an oral bisphosphonate should be considered for up to 10 years."
+          "body": ". 1 to 2 years.** This is how long a single infusion given at the time of a missed denosumab dose seems to maintain bone mineral density, although it may need to be repeated after 3 months, or more often, if bone turnover markers remain elevated. In Paget disease a single infusion keeps most patients in remission for 5 to 6 years."
         }
       ]
     ],
@@ -805504,10 +805519,11 @@
         ]
       },
       {
-        "text": "\nTrap: 1 to 2 years tempts anyone who expects zoledronic acid to need yearly repetition, but in Paget disease one infusion usually holds for 5 to 6 years.\n\nReference · Hazzard 8e, Ch. 97, p. 1542; Harrison 22e, Ch. 423, pp. 3304, 3307; LeBoff et al., Clinician's guide to prevention and treatment of osteoporosis, Osteoporos Int 2022, PDF p. 29."
+        "text": "\nTrap: 1 year tempts anyone who expects zoledronic acid to need annual dosing as in osteoporosis, but in Paget disease one infusion usually holds remission for 5 to 6 years.\n\nReference · Hazzard 8e, Ch. 97, p. 1542; Harrison 22e, Ch. 423, pp. 3304, 3307; LeBoff et al., Clinician's guide to prevention and treatment of osteoporosis, Osteoporos Int 2022, PDF p. 29."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-164037a2ca823de152a041a8",
@@ -806959,17 +806975,17 @@
     "kind": "practice",
     "q": "Which glycated hemoglobin range is linked to better survival in long-term care residents with diabetes?",
     "o": [
-      "6% to 7%",
-      "7% to 8%",
+      "Below 6%",
+      "7.0% to 7.5%",
       "8% to 9%",
-      "9% to 10%"
+      "Above 9%"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In observational studies, long-term care residents with diabetes survived better when glycated hemoglobin was between 8% and 9%, so tight control is not the aim.**\n\n**A. 6% to 7%.** This is tight control, which is not recommended for most residents, and better survival was seen at higher values. Such a value fits an older adult in good health who takes no drug that may cause hypoglycemia, where the goal is below 7.5%.\n**B. 7% to 8%.** This is a stricter range than the one linked to better survival, which lies between 8% and 9%. For patients on insulin or a sulfonylurea it spans the goals of healthier groups: 7.0% to below 7.5% in good health, and 7.5% to below 8.0% in intermediate health.\n**C. 8% to 9%.** Residents with values in this range survived better, which fits the relaxed goal set for older adults in poor health.\n**D. 9% to 10%.** Among older patients with diabetes, the risk of death or other complications is higher when the value is above 9%. Goals this high may also result in glycosuria, dehydration, hyperglycemic crisis and poor wound healing.\n\nTrap: 7% to 8% looks like a sensible compromise for a frail resident, but the survival advantage was found between 8% and 9%. Residence in a long-term nursing facility is enough to place a patient in the poor health group, whose goal on insulin or a sulfonylurea is 8.0% to below 8.5%.\n\nReference · Hazzard 8e, Ch. 99, pp. 1571, 1574, 1585.",
+    "explanation": "**In observational studies, long-term care residents with diabetes survived better when glycated hemoglobin was between 8% and 9%, so tight control is not the aim.**\n\n**A. Below 6%.** Among older patients with diabetes, values below 6% carry a higher risk of death or other complications than values between 6% and 9%. Tight glycemic control this low is avoided in long-term care residents.\n**B. 7.0% to 7.5%.** A target from 7.0% to below 7.5% applies to older adults in good health who take drugs that may cause hypoglycemia. Long-term care residents fall into the poor health group, where better survival was linked to 8% to 9%.\n**C. 8% to 9%.** Residents with values in this range survived better, which fits the relaxed goal set for older adults in poor health.\n**D. Above 9%.** Among older patients with diabetes, values above 9% carry a higher risk of death or other complications than values between 6% and 9%. Goals this high may also result in glycosuria, dehydration, hyperglycemic crisis and poor wound healing.\n\nTrap: Above 9% is tempting when relaxing glycemic goals in frail long-term care residents to avoid hypoglycemia, but values above 9% raise the risk of death, glycosuria, dehydration and hyperglycemic crisis, whereas survival was better between 8% and 9%.\n\nReference · Hazzard 8e, Ch. 99, pp. 1571, 1574, 1585.",
     "ref": "Hazzard 8e, Ch. 99, pp. 1571, 1574, 1585",
     "images": [],
     "topic": 22,
@@ -806979,23 +806995,25 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, p. 1585",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1571, 1574, 1585",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 6% to 7%.** This is tight control, which is not recommended for most residents, and better survival was seen at higher values. Such a value fits an older adult in good health who takes no drug that may cause hypoglycemia, where the goal is below 7.5%."
+          "body": ". Below 6%.** Among older patients with diabetes, values below 6% carry a higher risk of death or other complications than values between 6% and 9%. Tight glycemic control this low is avoided in long-term care residents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 7% to 8%.** This is a stricter range than the one linked to better survival, which lies between 8% and 9%. For patients on insulin or a sulfonylurea it spans the goals of healthier groups: 7.0% to below 7.5% in good health, and 7.5% to below 8.0% in intermediate health."
+          "body": ". 7.0% to 7.5%.** A target from 7.0% to below 7.5% applies to older adults in good health who take drugs that may cause hypoglycemia. Long-term care residents fall into the poor health group, where better survival was linked to 8% to 9%."
         }
       ],
       [
@@ -807009,7 +807027,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 9% to 10%.** Among older patients with diabetes, the risk of death or other complications is higher when the value is above 9%. Goals this high may also result in glycosuria, dehydration, hyperglycemic crisis and poor wound healing."
+          "body": ". Above 9%.** Among older patients with diabetes, values above 9% carry a higher risk of death or other complications than values between 6% and 9%. Goals this high may also result in glycosuria, dehydration, hyperglycemic crisis and poor wound healing."
         }
       ]
     ],
@@ -807038,10 +807056,11 @@
         ]
       },
       {
-        "text": "\nTrap: 7% to 8% looks like a sensible compromise for a frail resident, but the survival advantage was found between 8% and 9%. Residence in a long-term nursing facility is enough to place a patient in the poor health group, whose goal on insulin or a sulfonylurea is 8.0% to below 8.5%.\n\nReference · Hazzard 8e, Ch. 99, pp. 1571, 1574, 1585."
+        "text": "\nTrap: Above 9% is tempting when relaxing glycemic goals in frail long-term care residents to avoid hypoglycemia, but values above 9% raise the risk of death, glycosuria, dehydration and hyperglycemic crisis, whereas survival was better between 8% and 9%.\n\nReference · Hazzard 8e, Ch. 99, pp. 1571, 1574, 1585."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-ff7b83115dce7c458d1f0ba0",
@@ -813556,15 +813575,15 @@
     "o": [
       "41.3%",
       "5.9%",
-      "2.0%",
-      "1.7%"
+      "7.4%",
+      "37.3%"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**בסוף שנת 2023 שהו במוסד לטיפול ממושך 5.9% מבני 85 ומעלה, אחוז גבוה מזה של כלל האוכלוסייה הזקנה.**\n\n**א. 41.3%.** זהו חלקם של בני 85 ומעלה מכלל דיירי המוסדות בגיל 65 ומעלה, ולא אחוז השוהים במוסד מתוך בני 85 ומעלה.\n**ב. 5.9%.** זהו אחוז השוהים במוסד מתוך בני 85 ומעלה, ולכן הרוב המכריע בגיל הזה חי מחוץ למוסד.\n**ג. 2.0%.** זהו אחוז השוהות במוסד בקרב הנשים, לעומת 1.3% בקרב הגברים, ולא הנתון של בני 85 ומעלה.\n**ד. 1.7%.** זהו אחוז השוהים במוסד בקרב כלל בני 65 ומעלה. בקרב בני 85 ומעלה האחוז גבוה יותר ומגיע ל־5.9%.\n\nמלכודת: 41.3% מפתה כי בני 85 ומעלה הם קבוצת הגיל הגדולה ביותר בין דיירי המוסדות, אבל שיעור המיסוד בתוך קבוצת הגיל עצמה הוא 5.9% בלבד.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 268, 314.",
+    "explanation": "**בסוף שנת 2023 שהו במוסד לטיפול ממושך 5.9% מבני 85 ומעלה, אחוז גבוה מזה של כלל האוכלוסייה הזקנה.**\n\n**א. 41.3%.** 41.3% הוא חלקם של בני 85 ומעלה מתוך כלל הדיירים בני 65 ומעלה במוסדות, ולא שיעורם מתוך כלל בני 85 ומעלה באוכלוסייה.\n**ב. 5.9%.** בקרב בני 85 ומעלה שיעור השוהים במוסד לטיפול ממושך הגיע ל־5.9%. שיעור זה גבוה בהרבה משיעור 1.7% בקרב כלל בני 65 ומעלה.\n**ג. 7.4%.** 7.4% הוא שיעור השוהות במוסד לטיפול ממושך בקרב נשים בנות 85 ומעלה בלבד, לעומת 3.6% בקרב גברים בני 85 ומעלה.\n**ד. 37.3%.** 37.3% הוא חלקם של בני 75 עד 84 מתוך כלל הדיירים בני 65 ומעלה במוסדות לטיפול ממושך, ולא שיעור השוהים במוסד בקרב בני 85 ומעלה.\n\nמלכודת: 41.3% מפתה כי הוא מתאר את גיל 85 ומעלה במוסדות, אך הוא מודד את חלקם מתוך כלל הדיירים ולא את שיעורם מתוך כלל בני 85 ומעלה באוכלוסייה.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 268, 314.",
     "ref": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 268, 314",
     "images": [],
     "topic": 1,
@@ -813574,37 +813593,39 @@
     "sourceType": "Yearbook",
     "sourceChecked": {
       "source": "הלשכה המרכזית לסטטיסטיקה",
-      "locator": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 268",
+      "locator": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 268, 314",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". 41.3%.** זהו חלקם של בני 85 ומעלה מכלל דיירי המוסדות בגיל 65 ומעלה, ולא אחוז השוהים במוסד מתוך בני 85 ומעלה."
+          "body": ". 41.3%.** 41.3% הוא חלקם של בני 85 ומעלה מתוך כלל הדיירים בני 65 ומעלה במוסדות, ולא שיעורם מתוך כלל בני 85 ומעלה באוכלוסייה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". 5.9%.** זהו אחוז השוהים במוסד מתוך בני 85 ומעלה, ולכן הרוב המכריע בגיל הזה חי מחוץ למוסד."
+          "body": ". 5.9%.** בקרב בני 85 ומעלה שיעור השוהים במוסד לטיפול ממושך הגיע ל־5.9%. שיעור זה גבוה בהרבה משיעור 1.7% בקרב כלל בני 65 ומעלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". 2.0%.** זהו אחוז השוהות במוסד בקרב הנשים, לעומת 1.3% בקרב הגברים, ולא הנתון של בני 85 ומעלה."
+          "body": ". 7.4%.** 7.4% הוא שיעור השוהות במוסד לטיפול ממושך בקרב נשים בנות 85 ומעלה בלבד, לעומת 3.6% בקרב גברים בני 85 ומעלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". 1.7%.** זהו אחוז השוהים במוסד בקרב כלל בני 65 ומעלה. בקרב בני 85 ומעלה האחוז גבוה יותר ומגיע ל־5.9%."
+          "body": ". 37.3%.** 37.3% הוא חלקם של בני 75 עד 84 מתוך כלל הדיירים בני 65 ומעלה במוסדות לטיפול ממושך, ולא שיעור השוהים במוסד בקרב בני 85 ומעלה."
         }
       ]
     ],
@@ -813633,11 +813654,12 @@
         ]
       },
       {
-        "text": "\nמלכודת: 41.3% מפתה כי בני 85 ומעלה הם קבוצת הגיל הגדולה ביותר בין דיירי המוסדות, אבל שיעור המיסוד בתוך קבוצת הגיל עצמה הוא 5.9% בלבד.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 268, 314."
+        "text": "\nמלכודת: 41.3% מפתה כי הוא מתאר את גיל 85 ומעלה במוסדות, אך הוא מודד את חלקם מתוך כלל הדיירים ולא את שיעורם מתוך כלל בני 85 ומעלה באוכלוסייה.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 268, 314."
       }
     ],
     "examForm": "fact",
-    "studyChapter": "13"
+    "studyChapter": "13",
+    "content_changed": true
   },
   {
     "id": "mcq-5634f8416cf7c70005636c68",
@@ -817093,7 +817115,7 @@
     "o": [
       "כ־24%",
       "כ־7%",
-      "כ־32%",
+      "כ־18%",
       "כ־14%"
     ],
     "c": 0,
@@ -817101,7 +817123,7 @@
       0
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**בשנת 2025 גרו בגפם במשק הבית כ־24% מבני 65 ומעלה, כ־292 אלף איש, לעומת כ־7% בקרב בני 18–64.**\n\n**א. כ־24%.** כ־24% הוא השיעור בקרב כלל בני 65 ומעלה, ולכן הוא נמצא בין השיעור בקרב הנשים, כ־32%, לבין השיעור בקרב הגברים, כ־14%.\n**ב. כ־7%.** כ־7% הוא שיעור הגרים בגפם בקרב בני 18–64, ולא בקרב בני 65 ומעלה.\n**ג. כ־32%.** כ־32% הוא שיעור הגרות בגפן בקרב הנשים בנות 65 ומעלה, ולא בקרב כלל בני 65 ומעלה.\n**ד. כ־14%.** כ־14% הוא שיעור הגרים בגפם בקרב הגברים בני 65 ומעלה בלבד. רוב הגברים בגיל זה, כ־80%, גרו במשק הבית עם בת זוג, לעומת כ־51% בלבד מהנשים שגרו עם בן זוג.\n\nמלכודת: כ־32% מפתה כי נשים הן רוב האזרחים הוותיקים, כ־730 אלף לעומת כ־587 אלף גברים. אבל השאלה היא על כלל בני 65 ומעלה, ובהם גם הגברים, שרק כ־14% מהם גרו בגפם.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 1, 2.",
+    "explanation": "**בשנת 2025 גרו בגפם במשק הבית כ־24% מבני 65 ומעלה, כ־292 אלף איש, לעומת כ־7% בקרב בני 18–64.**\n\n**א. כ־24%.** כ־24% הוא השיעור בקרב כלל בני 65 ומעלה, ולכן הוא נמצא בין השיעור בקרב הנשים, כ־32%, לבין השיעור בקרב הגברים, כ־14%.\n**ב. כ־7%.** כ־7% הוא שיעור הגרים בגפם בקרב בני 18–64, ולא בקרב בני 65 ומעלה.\n**ג. כ־18%.** כ־18% הוא שיעור הגרים בגפם בקרב האזרחים הוותיקים הערבים בני 65 ומעלה, לעומת כ־24% בקרב היהודים ובקרב כלל בני 65 ומעלה.\n**ד. כ־14%.** כ־14% הוא שיעור הגרים בגפם בקרב הגברים בני 65 ומעלה בלבד. רוב הגברים בגיל זה, כ־80%, גרו במשק הבית עם בת זוג, לעומת כ־51% בלבד מהנשים שגרו עם בן זוג.\n\nמלכודת: כ־18% מפתה כי זהו שיעור המגורים בגפם בקרב ערבים בני 65 ומעלה, אבל בקרב כלל בני 65 ומעלה בישראל השיעור היה כ־24%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 1, 2.",
     "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 1, 2",
     "images": [],
     "topic": 1,
@@ -817111,11 +817133,11 @@
     "sourceType": "Yearbook",
     "sourceChecked": {
       "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
-      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 1, 2",
       "outcome": "VERIFIED",
-      "release": "v970",
-      "route": "short-2412",
-      "changedAt": "2026-12-24T01:11:32+00:00"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
@@ -817136,7 +817158,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". כ־32%.** כ־32% הוא שיעור הגרות בגפן בקרב הנשים בנות 65 ומעלה, ולא בקרב כלל בני 65 ומעלה."
+          "body": ". כ־18%.** כ־18% הוא שיעור הגרים בגפם בקרב האזרחים הוותיקים הערבים בני 65 ומעלה, לעומת כ־24% בקרב היהודים ובקרב כלל בני 65 ומעלה."
         }
       ],
       [
@@ -817172,10 +817194,11 @@
         ]
       },
       {
-        "text": "\nמלכודת: כ־32% מפתה כי נשים הן רוב האזרחים הוותיקים, כ־730 אלף לעומת כ־587 אלף גברים. אבל השאלה היא על כלל בני 65 ומעלה, ובהם גם הגברים, שרק כ־14% מהם גרו בגפם.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 1, 2."
+        "text": "\nמלכודת: כ־18% מפתה כי זהו שיעור המגורים בגפם בקרב ערבים בני 65 ומעלה, אבל בקרב כלל בני 65 ומעלה בישראל השיעור היה כ־24%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 1, 2."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-2b7f62383effeb37f964020a",
@@ -819115,17 +819138,17 @@
     "kind": "practice",
     "q": "איזה אחוז מאוכלוסיית היעד של חוק ביטוח סיעוד היה זכאי לגמלת סיעוד בסוף 2023, בשנתון ברוקדייל 2025?",
     "o": [
-      "11.3%",
       "28.9%",
+      "32.2%",
       "75.2%",
       "83.8%"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**בסוף שנת 2023 היו 362,119 זכאים לגמלת סיעוד, 28.9% מאוכלוסיית היעד של חוק ביטוח סיעוד: גברים בני 67 ומעלה ונשים בנות 62 ומעלה.**\n\n**א. 11.3%.** 11.3% הוא אחוז הזכאים שקיבלו מוצרי ספיגה במסגרת תכנית הטיפול, ולא אחוז הזכאים מאוכלוסיית היעד.\n**ב. 28.9%.** 28.9% הוא אחוז הזכאים בכלל אוכלוסיית היעד, נשים וגברים יחד: 32.2% מהנשים לעומת 26.0% מהגברים.\n**ג. 75.2%.** 75.2% הוא אחוז הזכאים בקרב בני 85 ומעלה בלבד, ולא בכלל אוכלוסיית היעד, כי אחוז הזכאים עולה עם הגיל.\n**ד. 83.8%.** 83.8% הוא אחוז הזכאים שקיבלו טיפול אישי בביתם, כלומר רוב הזכאים, ולא אחוז הזכאים מאוכלוסיית היעד.\n\nמלכודת: 75.2% מפתה כי רוב בני 85 ומעלה זכאים לגמלה, אבל אוכלוסיית היעד כוללת גם גילים צעירים יותר, ובגילי 65 עד 69 זכאים רק 7.4%.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 265, 286.",
+    "explanation": "**בסוף שנת 2023 היו 362,119 זכאים לגמלת סיעוד, 28.9% מאוכלוסיית היעד של חוק ביטוח סיעוד: גברים בני 67 ומעלה ונשים בנות 62 ומעלה.**\n\n**א. 28.9%.** 28.9% הוא אחוז הזכאים בכלל אוכלוסיית היעד, נשים וגברים יחד: 32.2% מהנשים לעומת 26.0% מהגברים.\n**ב. 32.2%.** 32.2% הוא אחוז הזכאיות בקרב הנשים בלבד באוכלוסיית היעד, גבוה מ־26.0% בקרב הגברים, ולא האחוז בכלל אוכלוסיית היעד.\n**ג. 75.2%.** 75.2% הוא אחוז הזכאים בקרב בני 85 ומעלה בלבד, ולא בכלל אוכלוסיית היעד, כי אחוז הזכאים עולה עם הגיל.\n**ד. 83.8%.** 83.8% הוא אחוז הזכאים שקיבלו טיפול אישי בביתם, כלומר רוב הזכאים, ולא אחוז הזכאים מאוכלוסיית היעד.\n\nמלכודת: 32.2% מפתה כי נשים הן רוב הזכאים לגמלת סיעוד, אבל בכלל אוכלוסיית היעד, נשים וגברים יחד, שיעור הזכאות היה 28.9%.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 265, 286.",
     "ref": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 265, 286",
     "images": [],
     "topic": 1,
@@ -819135,25 +819158,25 @@
     "sourceType": "Yearbook",
     "sourceChecked": {
       "source": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 265",
-      "locator": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 265",
+      "locator": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 265, 286",
       "outcome": "VERIFIED",
-      "release": "v972",
-      "route": "short2-2412",
-      "changedAt": "2026-12-24T02:28:20+00:00"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". 11.3%.** 11.3% הוא אחוז הזכאים שקיבלו מוצרי ספיגה במסגרת תכנית הטיפול, ולא אחוז הזכאים מאוכלוסיית היעד."
+          "body": ". 28.9%.** 28.9% הוא אחוז הזכאים בכלל אוכלוסיית היעד, נשים וגברים יחד: 32.2% מהנשים לעומת 26.0% מהגברים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". 28.9%.** 28.9% הוא אחוז הזכאים בכלל אוכלוסיית היעד, נשים וגברים יחד: 32.2% מהנשים לעומת 26.0% מהגברים."
+          "body": ". 32.2%.** 32.2% הוא אחוז הזכאיות בקרב הנשים בלבד באוכלוסיית היעד, גבוה מ־26.0% בקרב הגברים, ולא האחוז בכלל אוכלוסיית היעד."
         }
       ],
       [
@@ -819196,10 +819219,11 @@
         ]
       },
       {
-        "text": "\nמלכודת: 75.2% מפתה כי רוב בני 85 ומעלה זכאים לגמלה, אבל אוכלוסיית היעד כוללת גם גילים צעירים יותר, ובגילי 65 עד 69 זכאים רק 7.4%.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 265, 286."
+        "text": "\nמלכודת: 32.2% מפתה כי נשים הן רוב הזכאים לגמלת סיעוד, אבל בכלל אוכלוסיית היעד, נשים וגברים יחד, שיעור הזכאות היה 28.9%.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 265, 286."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "pq-7ed134b0ed7031bc",
@@ -826945,17 +826969,17 @@
     "kind": "practice",
     "q": "About what share of patients develop dementia after a recurrent stroke?",
     "o": [
-      "10%",
-      "18%",
+      "8.1%",
       "33%",
-      "66%"
+      "10%",
+      "29.5%"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
-    "explanation": "**Approximately one-third of patients experience dementia after a recurrent stroke, against 10% after a first one.**\n\n**A. 10%.** Ten percent is the share after a first-ever stroke, and also the share who already have dementia when the stroke occurs.\n**B. 18%.** Approximately 16% to 20% is the share of patients with cognitive impairment after stroke who improve.\n**C. 33%.** This jump is one more reason to prevent a second stroke.\n**D. 66%.** As many as two-thirds have some cognitive impairment or decline after stroke, but most of it falls short of dementia.\n\nTrap: The figure of 66% is true of any cognitive impairment or decline after stroke, but most of these patients do not have dementia.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7.",
+    "explanation": "**Approximately one-third of patients experience dementia after a recurrent stroke, against 10% after a first one.**\n\n**A. 8.1%.** This is the prevalence of perceptual skill impairment at 3 months after stroke, down from 29.5% in the acute stage. It tracks perceptual recovery rather than dementia after a recurrent stroke.\n**B. 33%.** Approximately one-third of patients develop dementia after a recurrent stroke, three times the 10% share after a first-ever stroke.\n**C. 10%.** Ten percent is the share after a first-ever stroke, and also the share who already have dementia when the stroke occurs.\n**D. 29.5%.** This is the prevalence of perceptual skill impairment in the acute stage after stroke, not the share who develop dementia after a recurrent stroke.\n\nTrap: 10% is tempting because it is the share who develop dementia after a first-ever stroke and also the share with pre-existing dementia at stroke onset, but after a recurrent stroke the share rises to about one-third, or 33%.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7.",
     "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7",
     "images": [],
     "topic": 6,
@@ -826967,37 +826991,37 @@
       "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7",
       "outcome": "VERIFIED",
-      "release": "v991",
-      "route": "gaps2-2412",
-      "changedAt": "2026-12-24T20:47:33+00:00"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 10%.** Ten percent is the share after a first-ever stroke, and also the share who already have dementia when the stroke occurs."
+          "body": ". 8.1%.** This is the prevalence of perceptual skill impairment at 3 months after stroke, down from 29.5% in the acute stage. It tracks perceptual recovery rather than dementia after a recurrent stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 18%.** Approximately 16% to 20% is the share of patients with cognitive impairment after stroke who improve."
+          "body": ". 33%.** Approximately one-third of patients develop dementia after a recurrent stroke, three times the 10% share after a first-ever stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 33%.** This jump is one more reason to prevent a second stroke."
+          "body": ". 10%.** Ten percent is the share after a first-ever stroke, and also the share who already have dementia when the stroke occurs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 66%.** As many as two-thirds have some cognitive impairment or decline after stroke, but most of it falls short of dementia."
+          "body": ". 29.5%.** This is the prevalence of perceptual skill impairment in the acute stage after stroke, not the share who develop dementia after a recurrent stroke."
         }
       ]
     ],
@@ -827026,10 +827050,11 @@
         ]
       },
       {
-        "text": "\nTrap: The figure of 66% is true of any cognitive impairment or decline after stroke, but most of these patients do not have dementia.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7."
+        "text": "\nTrap: 10% is tempting because it is the share who develop dementia after a first-ever stroke and also the share with pre-existing dementia at stroke onset, but after a recurrent stroke the share rises to about one-third, or 33%.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-2f065ad1b64332daa43c4d42",
@@ -828418,16 +828443,16 @@
     "q": "Below which Berg Balance Scale score is balance considered impaired, with a risk of falling?",
     "o": [
       "14",
+      "30",
       "45",
-      "50",
       "56"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
-    "explanation": "**A Berg Balance Scale score of less than 45 out of 56 indicates balance impairment or a risk of falling.**\n\n**A. 14.** Fourteen is the number of items in the scale, covering balance in sitting and standing.\n**B. 45.** The patient keeps balance during tasks of increasing difficulty, each scored from 0 to 4.\n**C. 50.** A score of 50 lies above the limit of 45, so it does not by itself indicate impaired balance.\n**D. 56.** Fifty-six is the maximum, reached with a full score of 4 on every item.\n\nTrap: A score of 50 leaves several points lost and looks abnormal, but the limit is 45.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10.",
+    "explanation": "**A Berg Balance Scale score of less than 45 out of 56 indicates balance impairment or a risk of falling.**\n\n**A. 14.** Fourteen is the number of items in the scale, covering balance in sitting and standing.\n**B. 30.** The 6-minute walk test requires walking at the fastest speed over 6 minutes. Thirty is the length in meters of its walking course, not a Berg Balance Scale cutoff.\n**C. 45.** A score below 45 out of 56 is the threshold indicating balance impairment and a risk of falling across the 14 balance tasks scored 0 to 4 each.\n**D. 56.** Fifty-six is the maximum, reached with a full score of 4 on every item.\n\nTrap: 14 is tempting because the Berg Balance Scale has 14 items, but each item scores 0 to 4 up to 56, and balance impairment with fall risk begins below 45.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10.",
     "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10",
     "images": [],
     "topic": 36,
@@ -828439,9 +828464,9 @@
       "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10",
       "outcome": "VERIFIED",
-      "release": "v991",
-      "route": "gaps2-2412",
-      "changedAt": "2026-12-24T21:05:16+00:00"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
@@ -828455,14 +828480,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 45.** The patient keeps balance during tasks of increasing difficulty, each scored from 0 to 4."
+          "body": ". 30.** The 6-minute walk test requires walking at the fastest speed over 6 minutes. Thirty is the length in meters of its walking course, not a Berg Balance Scale cutoff."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 50.** A score of 50 lies above the limit of 45, so it does not by itself indicate impaired balance."
+          "body": ". 45.** A score below 45 out of 56 is the threshold indicating balance impairment and a risk of falling across the 14 balance tasks scored 0 to 4 each."
         }
       ],
       [
@@ -828498,10 +828523,11 @@
         ]
       },
       {
-        "text": "\nTrap: A score of 50 leaves several points lost and looks abnormal, but the limit is 45.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10."
+        "text": "\nTrap: 14 is tempting because the Berg Balance Scale has 14 items, but each item scores 0 to 4 up to 56, and balance impairment with fall risk begins below 45.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-c05bf99712ce2c5b11971abe",
@@ -828694,17 +828720,17 @@
     "q": "By when have 95% of stroke survivors reached their best daily function?",
     "o": [
       "4.5 weeks",
-      "6 weeks",
-      "12.5 weeks",
-      "26 weeks"
+      "16 weeks",
+      "17 weeks",
+      "12.5 weeks"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
-    "explanation": "**Best function in activities of daily living (ADL) was reached within 12.5 weeks by 95% of stroke survivors, so most recovery falls in the first three months.**\n\n**A. 4.5 weeks.** Within 4.5 weeks 80% of patients had their best neurological recovery, which comes before function.\n**B. 6 weeks.** By 6 weeks only 80% had reached their best daily function.\n**C. 12.5 weeks.** Function lags slightly behind neurological recovery, which peaked by 11 weeks in the same share of patients.\n**D. 26 weeks.** Recovery may continue at a slower pace for 6 months, but few patients gain much after the first three.\n\nTrap: The figure of 6 weeks belongs to the same study, but it marks the point reached by 80% of patients, not 95%.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6.",
-    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6",
+    "explanation": "**Best function in activities of daily living (ADL) was reached within 12.5 weeks by 95% of stroke survivors, so most recovery falls in the first three months.**\n\n**A. 4.5 weeks.** Within 4.5 weeks 80% of patients had their best neurological recovery, which comes before daily functional recovery.\n**B. 16 weeks.** Sixteen weeks is the time to 95% of best functional recovery specifically in patients with severe initial disability, longer than the 12.5-week figure for all survivors combined.\n**C. 17 weeks.** Seventeen weeks is the time to 95% of best functional recovery specifically in patients with very severe initial disability, longer than the 12.5-week overall figure.\n**D. 12.5 weeks.** Function lags slightly behind neurological recovery, which peaked by 11 weeks in 95% of survivors, reaching best daily function within 12.5 weeks overall.\n\nTrap: 16 weeks is tempting because severe initial disability delays 95% functional recovery to 16 weeks, but across all stroke survivors combined 95% reach their best daily function within 12.5 weeks.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6, 7.",
+    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6, 7",
     "images": [],
     "topic": 36,
     "law": false,
@@ -828713,39 +828739,39 @@
     "sourceType": "Article",
     "sourceChecked": {
       "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
-      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6",
+      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6, 7",
       "outcome": "VERIFIED",
-      "release": "v991",
-      "route": "gaps2-2412",
-      "changedAt": "2026-12-24T21:05:16+00:00"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 4.5 weeks.** Within 4.5 weeks 80% of patients had their best neurological recovery, which comes before function."
+          "body": ". 4.5 weeks.** Within 4.5 weeks 80% of patients had their best neurological recovery, which comes before daily functional recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 6 weeks.** By 6 weeks only 80% had reached their best daily function."
+          "body": ". 16 weeks.** Sixteen weeks is the time to 95% of best functional recovery specifically in patients with severe initial disability, longer than the 12.5-week figure for all survivors combined."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 12.5 weeks.** Function lags slightly behind neurological recovery, which peaked by 11 weeks in the same share of patients."
+          "body": ". 17 weeks.** Seventeen weeks is the time to 95% of best functional recovery specifically in patients with very severe initial disability, longer than the 12.5-week overall figure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 26 weeks.** Recovery may continue at a slower pace for 6 months, but few patients gain much after the first three."
+          "body": ". 12.5 weeks.** Function lags slightly behind neurological recovery, which peaked by 11 weeks in 95% of survivors, reaching best daily function within 12.5 weeks overall."
         }
       ]
     ],
@@ -828774,10 +828800,11 @@
         ]
       },
       {
-        "text": "\nTrap: The figure of 6 weeks belongs to the same study, but it marks the point reached by 80% of patients, not 95%.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6."
+        "text": "\nTrap: 16 weeks is tempting because severe initial disability delays 95% functional recovery to 16 weeks, but across all stroke survivors combined 95% reach their best daily function within 12.5 weeks.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6, 7."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-19e4766fc6661fd34f9e98fe",
@@ -828969,18 +828996,18 @@
     "kind": "practice",
     "q": "When after the onset of anaphylaxis is a serum tryptase sample most informative?",
     "o": [
-      "Within 10 minutes",
+      "Within 20 minutes",
       "At 1 to 2 hours",
-      "At 12 to 24 hours",
-      "At 1 to 2 weeks"
+      "At 3 to 6 hours",
+      "After 48 hours"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Harrison",
-    "explanation": "**Serum tryptase peaks 60 to 90 minutes after the onset of anaphylaxis, so a sample at 1 to 2 hours best supports the diagnosis.**\n\n**A. Within 10 minutes.** So early a sample would suit histamine, whose level is measurable only within the first hour.\n**B. At 1 to 2 hours.** The level stays measurable for as long as 5 h, so a patient seen late in the afternoon of a reaction at noon can still be tested.\n**C. At 12 to 24 hours.** Tryptase can be measured only up to 5 h after the onset, so by then a normal level excludes nothing.\n**D. At 1 to 2 weeks.** A sample taken when the patient is stable is a second test: it gives the baseline with which the acute level is compared.\n\nTrap: Within 10 minutes the enzyme has not yet reached its peak, although an immediate sample seems the natural choice.\n\nReference · Harrison 22e, Ch. 364, p. 2813.",
-    "ref": "Harrison 22e, Ch. 364, p. 2813",
+    "explanation": "**Serum tryptase peaks 60 to 90 minutes after the onset of anaphylaxis, so a sample at 1 to 2 hours best supports the diagnosis.**\n\n**A. Within 20 minutes.** Twenty minutes is the critical window for giving epinephrine because failure to use it within the first 20 minutes of symptoms is linked to worse outcomes. Serum tryptase peaks later at 60 to 90 minutes.\n**B. At 1 to 2 hours.** The level peaks at 60 to 90 minutes and stays measurable for as long as 5 hours, so a sample at 1 to 2 hours best captures the rise.\n**C. At 3 to 6 hours.** Three to 6 hours is the typical delay before anaphylaxis develops after eating mammalian meat in galactose-alpha-1,3-galactose syndrome. Serum tryptase peaks earlier at 60 to 90 minutes and stays measurable for up to 5 hours.\n**D. After 48 hours.** Forty-eight hours is the limit beyond which urticarial plaques of anaphylaxis seldom persist, well past the 5-hour window in which serum tryptase remains measurable.\n\nTrap: Within 20 minutes is tempting because immediate action is vital for giving epinephrine in anaphylaxis, but serum tryptase peaks later at 60 to 90 minutes and is most informative at 1 to 2 hours.\n\nReference · Harrison 22e, Ch. 364, pp. 2812–2813.",
+    "ref": "Harrison 22e, Ch. 364, pp. 2812–2813",
     "images": [],
     "topic": 51,
     "law": false,
@@ -828989,39 +829016,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 364, p. 2813",
+      "locator": "Harrison 22e, Ch. 364, pp. 2812–2813",
       "outcome": "VERIFIED",
-      "release": "v991",
-      "route": "gaps2-2412",
-      "changedAt": "2026-12-24T21:14:12+00:00"
+      "release": "v1005",
+      "route": "leftq-agy-2512",
+      "changedAt": "2026-12-25T02:38:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Within 10 minutes.** So early a sample would suit histamine, whose level is measurable only within the first hour."
+          "body": ". Within 20 minutes.** Twenty minutes is the critical window for giving epinephrine because failure to use it within the first 20 minutes of symptoms is linked to worse outcomes. Serum tryptase peaks later at 60 to 90 minutes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At 1 to 2 hours.** The level stays measurable for as long as 5 h, so a patient seen late in the afternoon of a reaction at noon can still be tested."
+          "body": ". At 1 to 2 hours.** The level peaks at 60 to 90 minutes and stays measurable for as long as 5 hours, so a sample at 1 to 2 hours best captures the rise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". At 12 to 24 hours.** Tryptase can be measured only up to 5 h after the onset, so by then a normal level excludes nothing."
+          "body": ". At 3 to 6 hours.** Three to 6 hours is the typical delay before anaphylaxis develops after eating mammalian meat in galactose-alpha-1,3-galactose syndrome. Serum tryptase peaks earlier at 60 to 90 minutes and stays measurable for up to 5 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At 1 to 2 weeks.** A sample taken when the patient is stable is a second test: it gives the baseline with which the acute level is compared."
+          "body": ". After 48 hours.** Forty-eight hours is the limit beyond which urticarial plaques of anaphylaxis seldom persist, well past the 5-hour window in which serum tryptase remains measurable."
         }
       ]
     ],
@@ -829050,10 +829077,11 @@
         ]
       },
       {
-        "text": "\nTrap: Within 10 minutes the enzyme has not yet reached its peak, although an immediate sample seems the natural choice.\n\nReference · Harrison 22e, Ch. 364, p. 2813."
+        "text": "\nTrap: Within 20 minutes is tempting because immediate action is vital for giving epinephrine in anaphylaxis, but serum tryptase peaks later at 60 to 90 minutes and is most informative at 1 to 2 hours.\n\nReference · Harrison 22e, Ch. 364, pp. 2812–2813."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-22b0b987640dd5dab830fba7",

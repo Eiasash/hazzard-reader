@@ -496,6 +496,44 @@ Polypharmacy and iatrogenic diseases are important geriatric issues. Medications
 
 **Table 101-10 — Drugs implicated in drug-induced lupus**
 
+| | | |
+|---|---|---|
+| Acebutolol | Interferon (α, γ) | Phenylacetylurea |
+| Aminoglutethimide | Interleukin-2 | *Phenytoin* |
+| Amiodarone | *Isoniazid* | Practolol |
+| Amoproxan | Labetalol | Prazosin |
+| Anthiomaline | Lamotrigine | Primidone |
+| Atenolol | Leuprolide acetate | Prinolol |
+| Benoxaprofen | Levodopa | *Procainamide* |
+| Canavanine (L-) | Levomeprazone | Promethazine |
+| Captopril | Lithium carbonate | Propylthiouracil |
+| *Carbamazepine* | Lovastatin | Psoralen |
+| *Chlorpromazine* | Mephenytoin | Pyrathiazine |
+| Chlorprothixene | Mesalazine | Pyrithoxine |
+| Cimetidine | Methimazole | *Quinidine* |
+| Cinnarizine | *Methyldopa* | Quinine |
+| Clonidine | Methysergide | Rifamycin |
+| Clozapine | Methylthiouracil | *Sulfasalazine* |
+| COL-3 | Metrizamide | (5-Amino) salicylic acid |
+| Danazol | *Minocycline* | Simvastatin |
+| Diclofenac | Minoxidil | Spironolactone |
+| 1,2-Dimethyl-3-hydroxypyride-4-1 (Ll) | Nalidixic acid | Streptomycin |
+| Disopyramide | Nitrofurantoin | Sulindac |
+| Estrogens | Nomifensine | Sulfadimethoxine |
+| Etanercept | Oral contraceptives | Sulfamethoxypyridazine |
+| Ethosuximide | Olsalazine | Terbinafine |
+| Flutamide | Oxyphenisatin | Tetracycline |
+| Fluvastatin | Para-aminosalicylic acid | Tetrazine |
+| Gold salts | *Penicillamine* | Thioamide |
+| Griseofulvin | Penicillin | Thioridazine |
+| Guanoxan | Perazine | Timolol eye drops |
+| *Hydralazine* | Perphenazine | Tolazamide |
+| Hydrazine | Phenelzine | Tolmetin |
+| Ibuprofen | Phenopyrazone | Trimethadione |
+| Infliximab | Phenylbutazone | Zafirlukast |
+
+*Data from Yung RL, Richardson BC. Drug-induced rheumatic syndromes. Bull Rheum Dis. 2002;51(4):1.*
+
 Drugs with the strongest associations are in italic.
 
 More than 100 drugs have now been implicated in DIL ( **Table 101-10** ), although a much smaller number have a strong association. The average age of onset is between 50 and 70 years. However, specific criteria for the diagnosis of DIL have not been established. Compared to the idiopathic

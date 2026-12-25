@@ -88,6 +88,14 @@ For palpable or mammographically detected lesions, core needle biopsy is prefera
 
 ![Table 89-1](hazzard8e_ch89_table-89-1_p1398.webp)
 
+**Table 89-1 - Screening guidelines for breast cancer in women older than 70 years**
+
+| | FREQUENCY | COMMENT |
+|---|---|---|
+| Breast self-examination | Monthly | Value uncertain, but many breast cancers are still detected by the patient |
+| Physical examination | Yearly | By physician or other health professional; detects 15% of cancers *not* discovered on screening mammogram |
+| Mammography | Every 1–2 y | Value in improving survival in women older than 75 y is unproven. We suggest screening in those with life expectancy of at least 10 y and discussion with patients about the pros and cons if life expectancy is 5–10 y |
+
 only atypical hyperplasia may also contain in situ or invasive cancer when excised.
 
 The diagnosis of breast cancer is defined by the presence of malignant epithelial cells (carcinoma) on biopsy. When biopsy is diagnostic of malignancy, preoperative evaluation typically includes a complete history and physical examination, a complete blood count and chemistry profile, and a chest x-ray. Magnetic resonance imaging (MRI) of the breasts may also be helpful in the management of older women in specific settings but is not recommended for routine screening or diagnostic purposes. However, bilateral mammography should be performed on all patients during their diagnostic work-up to evaluate both the ipsilateral breast and the contralateral breast for other nonpalpable lesions.
@@ -166,6 +174,19 @@ Additionally, we recommend that patients older than 70 years and/or with multipl
 
 ![Table 89-2](hazzard8e_ch89_table-89-2_p1402.webp)
 
+**Table 89-2 - Key websites and resources for help in caring for older patients with cancer**
+
+| ORGANIZATIONS | DESCRIPTION | URL/LINK |
+|---|---|---|
+| American Society of Clinical Oncology (ASCO) | ASCO University modules explore treatment options for older patients with cancer. Also has Maintenance of Certification (MOC) Course on Geriatric Oncology. | https://education.asco.org/ |
+| International Society of Geriatric Oncology (SIOG) | Website has links to geriatric oncology guidelines and other educational materials. | http://www.siog.org/ |
+| Portal of Geriatrics Online Education (POGOe) | Comprehensive site with free access to expert-contributed geriatrics materials. | http://www.pogoe.org/about |
+| Cancer and Aging Research Group (CARG) | A group of researchers with major interest in geriatric oncology research. Opportunities for mentoring. Also online chemotherapy toxicity calculator and geriatric assessment tools. | http://www.mycarg.org/ |
+| Lineberger Comprehensive Cancer Center Geriatric Oncology | Free core lectures, resources, links in geriatrics. | http://unclineberger.org/geriatric |
+| **ONLINE TOOLS AND CALCULATORS** | **DESCRIPTION** | **URL/LINK** |
+| ePrognosis | A series of calculators based on systematic review of literature that allows for estimation of life expectancy in older adults (not specific to cancer). | http://eprognosis.ucsf.edu/default.php |
+| Moffitt Cancer Center Senior Adult Oncology Program Tools | Online tools for estimating chemotherapy toxicity (“CRASH” score) and other geriatric calculators. | https://moffitt.org/ |
+
 brief geriatric screening tool, such as VES-13 or G8. <span id="ch89-geriatric-assessment" data-reader-metadata="exam"></span>Based on the results of the screening, a comprehensive geriatric assessment (GA)—which includes evaluations of functional status, comorbid medical conditions, cognitive status, psychological state, social support, nutritional status, and a review of the medication list—may help to uncover age-related deficits that are not routinely obtained in a history and physical examination. This cancer-specific, comprehensive GA, developed by Dr. Arti Hurria and colleagues, was shown to identify older adults who have diminished life expectancy and/or are at risk for hospitalization and functional decline. Findings from the GA may guide interventions that can improve the ability to undergo cancer treatment, with emerging evidence showing that these GA-driven interventions can reduce chemotherapy toxicity and improve the quality of life of older patients with cancer. Several national and international organizations now recommend incorporating data from a GA for optimizing treatment in older patients who are planned to receive systemic therapy.
 
 > Current practice (not the book): European guidance recommends geriatric assessment and management for patients aged ≥70 years (and ≥65 years when possible) considered for cancer-directed treatments, especially systemic therapy (ESMO/SIOG Cancer in the Elderly Working Group, 2024); US guidance recommends geriatric assessment for all patients older than 65 with cancer and geriatric assessment-guided management for those with deficits receiving systemic therapy (ASCO geriatric oncology guideline update, 2023).
@@ -183,6 +204,35 @@ Endocrine therapy as initial (or primary) treatment Although surgical resection 
 <a id="p1403"></a>**[p. 1403]**
 
 ![Table 89-3](hazzard8e_ch89_table-89-3_p1403.webp)
+
+**Table 89-3 - Cancer and Aging Research Group-Breast Cancer (CARG-BC) score calculator**
+
+| RISK PREDICTOR | RESPONSE | SCORE |
+|---|---|---|
+| Breast cancer stage | II or III | 3 |
+| Breast cancer stage | I | 0 |
+| Planned use of anthracyclines | Yes | 1 |
+| Planned use of anthracyclines | No | 0 |
+| Planned treatment duration | > 3 months (12 weeks) | 4 |
+| Planned treatment duration | ≤ 3 months (12 weeks) | 0 |
+| Hemoglobin | ≤ 12 g/dL (female) | 3 |
+| Hemoglobin | ≤ 13 g/dL (male) | 3 |
+| Hemoglobin | > 12 g/dL (female) | 0 |
+| Hemoglobin | > 13 g/dL (male) | 0 |
+| Liver function | Abnormal LFTs, outside reference range | 3 |
+| Liver function | Normal LFTs, within reference range | 0 |
+| How many times have you fallen in the last 6 months? | ≥ 1 | 4 |
+| How many times have you fallen in the last 6 months? | 0 | 0 |
+| Does your health limit you in walking more than 1 mile? | Somewhat or very limited | 3 |
+| Does your health limit you in walking more than 1 mile? | Not limited at all | 0 |
+| How often is someone available to give you good advice about a crisis? | None, little, or some of the time | 3 |
+| How often is someone available to give you good advice about a crisis? | Most or all of the time | 0 |
+
+LFTs, liver function tests.
+
+**Scoring.** The total CARG-BC risk score is the sum of each point(s) derived from the eight independent clinical and geriatric assessment predictors of grade 3–5 chemotherapy toxicity in patients age 65 and older with early stage breast cancer. Each patient’s total CARG-BC score can then be classified into three risk groups: low (0–5 points), intermediate (6–11 points), or high (≥ 12 points).
+
+*Repropduced with permission from Magnuson A, Sedrak MS, Gross CP, et al. Development and validation of a risk tool for predicting severe toxicity in older adults receiving chemotherapy for early-stage breast cancer. J Clin Oncol. 2021; 39(6):608–618.*
 
 *[Units: the questionnaire's 1 mile is 1.6 km; hemoglobin 12 g/dL is 120 g/L and 13 g/dL is 130 g/L]*
 
@@ -209,6 +259,50 @@ Once breast cancer is deemed refractory to endocrine therapy or in the setting o
 > Current practice (not the book): With the oncology dose of denosumab, correct hypocalcemia before starting, monitor calcium during therapy (especially in the first weeks), and supplement calcium and vitamin D; severe, sometimes fatal hypocalcemia occurs particularly when CrCl/eGFR is below 30 mL/min or on dialysis — Xgeva prescribing information, 2026.
 
 ![Table 89-4](hazzard8e_ch89_table-89-4_p1404.webp)
+
+**Table 89-4 - Endocrine and cytotoxic agents used in the treatment of breast cancer**
+
+| CLASS | COMMON AND MAJOR TOXICITIES |
+|---|---|
+| **ENDOCRINE THERAPY** | |
+| Selective estrogen receptor modulators (SERMs) | |
+| Tamoxifen<br>Toremifene | Hot flashes; vaginal effects; rare: thrombosis, endometrial hyperplasia/carcinoma |
+| Aromatase inhibitors | |
+| Anastrozole | Hot flashes, arthralgias, bone mineral density loss |
+| Letrozole | |
+| Exemestane | |
+| Pure antiestrogen | |
+| Fulvestrant | Injection site pain, hot flashes, malaise, nausea |
+| Progestin | |
+| Megace | Weight gain, gastrointestinal side effects |
+| **CYTOTOXIC AGENTS** | |
+| Alkylating agents | |
+| Cyclophosphamide | Myelosuppression (M), N + V, cystitis |
+| Carboplatin or cisplatin | M, N + V (mild) |
+| Antitumor antibiotics | |
+| Doxorubicin, epirubicin, liposomal doxorubicin | M, N + V, mucositis (MS), alopecia, cardiomyopathy, vesication |
+| Antimetabolites | |
+| Methotrexate | M (uncommon), nephrotoxicity, MS |
+| Fluorouracil | M (uncommon), N + V (uncommon), rash (rare) |
+| Capecitabine | Diarrhea, “hand-foot” syndrome |
+| Gemcitabine | M, N + V (mild) |
+| Taxanes and antimicrotubule agents | |
+| Paclitaxel | M, hypersensitivity reactions (HR), neuropathy, MS, arthralgia/myalgia, alopecia, MS (rare) |
+| Docetaxel | M, HR (rare), neuropathy, fluid retention, rash, alopecia |
+| Nanoparticle albumin-bound paclitaxel | M, neuropathy, arthralgia/myalgia, alopecia |
+| Ixabepilone | M, neuropathy, arthralgia/myalgia, alopecia |
+| Eribulin | M, fatigue, neuropathy |
+| Vincas | |
+| Vinorelbine | Peripheral neuropathy, alopecia, M (rare), vesication |
+| **HER2 TARGETED** | |
+| Trastuzumab | Cardiomyopathy, infusion reactions |
+| Lapatinib | Diarrhea, rash, decrease in left ventricular function |
+| Pertuzumab | Diarrhea, rash, decrease in left ventricular function |
+| Ado-trastuzumab emtansine | Transaminitis, thrombocytopenia, fatigue |
+| Fam-trastuzumab deruxtecan | Alopecia, fatigue, interstitial lung disease |
+| Tucatinib | Hepatoxicity, “hand-foot” syndrome, fatigue |
+
+M, myelosuppression; N + V, nausea and vomiting.
 
 *[sic — Table 89-4 lists "N + V (mild)" for carboplatin or cisplatin; cisplatin causes substantial nausea and vomiting (Harrison 22e, p508)]*
 
@@ -239,6 +333,21 @@ Because a history of breast cancer is a risk factor for another breast cancer, f
 Male breast cancer accounts for less than 1% of all breast cancer incidence and has a similar natural history as female breast cancer. Males usually present at a later stage, probably because of a delay in diagnosis. Almost all cases are sporadic, except for males with Klinefelter syndrome (sex chromosomes XXY)—in which the prevalence of breast cancer ranges from 3% to 6%—or men with the BRCA2 gene, which is associated with a 5% to 10% risk. Men with a BRCA2 are also at higher risk for prostate and other cancers. A careful family history is mandatory in all males with breast cancer. Mastectomy with axillary dissection is the standard approach to treatment but breast-conserving surgery and irradiation are appropriate for males with small tumors. Histologically, most lesions are infiltrating ductal carcinomas, and the frequency of ER-positive lesions is 70% to 80%. *[sic — Harrison 22e, p639, gives about 90% of male breast cancers as ER-positive]* Because of the rarity of male breast cancer, there are few data on the role of adjuvant systemic therapy, and it is unlikely that large randomized trials will be undertaken. We suggest using the same guidelines for adjuvant therapy in men that are used in women with a similar stage and receptor status. Uncontrolled trials suggest that such treatment is similar in
 
 ![Table 89-5](hazzard8e_ch89_table-89-5_p1405.webp)
+
+**Table 89-5 - Follow-up of early breast cancer after diagnosis and initial treatment**
+
+| | FREQUENCY OF EXAMINATION<br>1–3 Y | FREQUENCY OF EXAMINATION<br>3–5 Y | FREQUENCY OF EXAMINATION<br>5+ Y |
+|---|---|---|---|
+| History and physical examination | Every 3–6 mo | Every 6–12 mo | Yearly |
+| Breast self-examination | Monthly | Monthly | Monthly |
+| Mammogram<sup>a</sup> | Yearly | Yearly | Yearly |
+| Gynecologic examination<sup>b</sup> | PRN | PRN | PRN |
+| Other<sup>c</sup> | PRN | PRN | PRN |
+
+<sup>a</sup>Breast MRI is not currently recommended as part of routine screening unless jn the setting of a known genetic predisposition or other higher-risk condition.
+<sup>b</sup>Yearly gynecologic examinations are recommended, for older women on tamoxifen who have an intact uterus.
+<sup>c</sup>Tumor marker studies, complete blood count, automated chemistry studies, chest and skeletal x-rays, ultrasound, and radionuclide, computed tomographic, and positron emission tomographic scans are not recommended in asymptomatic patients. Appropriate studies should be obtained for patients with signs or symptoms of recurrence only.
+*Data from Recommended Breast Cancer Surveillance Guidelines. American Society of Clinical Oncology; 2013.*
 
 <a id="p1406"></a>**[p. 1406]**
 

@@ -295,6 +295,21 @@ Clinical diagnosis of neurodegenerative disorders can be difficult and requires 
 
 ![Table 63-5](hazzard8e_ch63_table63-5_p993.webp)
 
+**Table 63-5 - Neurodegenerative disorders**
+
+| SYNDROME | HISTORY “BUZZ” WORDS | UNDERLYING PATHOLOGY AND MORPHOLOGY | TYPICAL IMAGING FINDINGS |
+|---|---|---|---|
+| **Alzheimer disease** | Progressive episodic short-term memory loss | Amyloid β and tau | Hippocampal and precuneus atrophy |
+| **Dementia with Lewy bodies** | Fluctuations, visual hallucinations, REM sleep disorder, parkinsonism | Alpha-synuclein | Minimal atrophy. ↓ parieto-occipital metabolism on FDG-PET with spared posterior cingulate |
+| **Parkinson disease dementia** | Parkinsonism years/decades before cognitive changes | Alpha-synuclein | Decreased putamenal signal on DaTscan |
+| **Multiple system atrophy** | Autonomic changes, cerebellar symptoms, postural tremor | Alpha-synuclein | T2 pontomedullary hyperintensity—“hot cross bun” sign |
+| **Behavioral variant frontotemporal dementia** | Personality changes, loss of empathy/sympathy, stereotyped behaviors, hyperorality | Tau, TDP-43, less commonly | Frontal and/or anterior temporal lobe atrophy |
+| **Nonfluent variant primary progressive aphasia** | Apraxic speech, agrammatism | Tau | Left inferior frontal gyrus atrophy |
+| **Semantic variant primary progressive aphasia** | Loss of word meaning, multimodal agnosia, surface dyslexia | TDP-43 | Left anterior temporal lobe atrophy |
+| **Logogenic variant primary progressive aphasia** | Impaired word retrieval and repetition, phonologic errors, poor comprehension | Amyloid β and tau | Atrophy of left posterior superior temporal gyrus, middle temporal gyrus, inferior parietal lobule |
+| **Corticobasal syndrome (CBD)** | Asymmetric parkinsonism, rigidity and dystonia, alien limb | Tau (CBD and PSP) | Perirolandic atrophy |
+| **Progressive supranuclear palsy (PSP)** | Early falls, impaired vertical gaze, axial rigidity | Tau (PSP and CBD) | Dorsal midbrain atrophy with dilated third ventricle—“hummingbird sign” |
+
 > *[Book misprint in bvFTD Underlying Pathology cell: "Tau, TDP-43, less commonly" omits "FUS" — see text, p. 987.] [Row "Logogenic variant": the book's own text, p987, gives logopenic.] [lvPPA "poor comprehension": the book's own text, p987, specifies impaired syntactic comprehension.] [MSA "T2 pontomedullary hyperintensity": the book's own text, p986, and Harrison 22e, p3549, place the hot cross bun sign in the pons.]*
 
 ## Epilepsy

@@ -247,6 +247,7 @@ window.HazzardMistakeCards = (() => {
           (passages?'<ul>'+passages+'</ul>':'')+questions+'</details>':'')+'</footer>'+
       '</article>' +
     '</div>';
+    window.HazzardDebug?.study?.opened(card.chapter,'concept card',card.title);
     cardQuestions(host.querySelector('.mistake-foot'), card, bank);
     const rule = host.querySelector('.mistake-rule');
     // Keep the existing table ID, title and saved destinations. Use a separate

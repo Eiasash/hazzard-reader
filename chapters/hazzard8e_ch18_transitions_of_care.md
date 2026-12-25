@@ -70,6 +70,18 @@ More recently, policy changes from the Improving Medicare Post-Acute Care Transf
 
 *TABLE 18-1 ■ POSTACUTE CARE CONTINUUM OF SERVICES*
 
+| DOMAIN | CHARACTERISTICS OF SETTING | AVERAGE LOS | MANDATED PROVIDER AVAILABILITY | QUALIFYING FEATURES FOR MEDICARE COVERAGE |
+|---|---|---|---|---|
+| Long-term care hospital (LTCH) | • Extended multidisciplinary care for patients with clinically complex problems<br>• RN, OT, PT, ST, SW available | 27 d | Daily physician visits | • Transfer directly from acute care hospital or admit within 60 d of discharge from inpatient hospitalization<br>• Require care with mean LOS of 25+ d<br>• Higher reimbursement for those with 3+ d in ICU prior to transfer and those requiring 96+ h of respiratory ventilation services in LTCH |
+| Inpatient rehabilitation facility (IRF) | • Intense rehabilitation therapy, typically for acute orthopedic or neurologically injured patients<br>• RN, OT, PT, ST, SW available | 12 d | Physician visits at least 3 d/wk | • Patient must require intensive rehabilitation at least 3 h/d, 5 d/wk |
+| Skilled nursing facility (SNF) | • Constant nursing care for patients with significant deficiencies with ADLs<br>• RN, OT, PT, ST, SW available (limited), RN ratios much higher than in acute care settings | < 100 d; highly variable depending on patient needs and their primary insurance. In many SNFs average LOS now is 14–25 d | Physician visits at least once every 30 d for the first 90 d and at least once every 60 d after | • Medicare Part A provides partial coverage if patient had prior inpatient hospital stay of at least 3 d and admitted to SNF within 30 d of hospital stay<br>• Requires skilled nursing care<br>• Medicare fee-for-service pays fully for the first 20 d after which there is a daily copayment close to $200. The maximum benefit period for an episode is 100 d |
+| Institutional long-term care (nursing home) | • Provides health care and services (above the level of room and board) not available in the community and needed regularly due to mental or physical impairment<br>• RN/CNA provide daily supportive nursing cares | 26 mo | Physician visit requirements vary by state | • Most long-term care facilities perform custodial care and thus are not covered by Medicare<br>• Medicare Part B may cover therapy services in the facility even when Part A does not cover room and board |
+| Home health agency (HHA) | • In-home care services for homebound individuals<br>• RN, PT, OT, ST, SW, CNA available<br>• Disciplines visit once daily or less | N/A | Physician or NPP visit no more than 90 d prior to or 30 d after home health start of care date | • Must be homebound<br>• Requires intermittent skilled nursing care or other health services such as PT, OT, ST, SW<br>• Short term coverage (60-d episodes of care; can be renewed if continues to meet criteria) |
+| Assisted living | • Communities of group living arrangements with minimal professional nursing staff; wide spectrum of care<br>• Staffed by resident assistants (no formal training); RN often not present on-site | 28 mo | No physician on staff or requirement for physician involvement | • Medicare does not pay for assisted living facilities |
+| Hospice | • Palliative care for terminally ill;<br>• Care occurs in home or inpatient unit (IPU)<br>• Does not provide custodial care outside IPU | 72 d | Nursing and/or physician services available or on call on 24-h/d, 7 d/wk | • Must be terminally ill, life expectancy < 6 mo<br>• Generally not available to those pursuing rehabilitation services (LTCH, IRF, SNF, HHA)<br>• Medicare does not pay for the room and board fee when a person is on the Medicare Part A Hospice benefit while in the SNF. |
+
+LOS, length of stay; NPP, nonphysician practitioner; OT, occupational therapy; PT, physical therapy; RN, registered nurse; ST, speech therapy; SW, social work; CNA, certified nursing assistant; ADLs, activities of daily living.
+
 <a id="p252"></a>**[p. 252]**
 
 ### Other Factors That Contribute to Gaps in Care
@@ -94,6 +106,19 @@ Older adults experience a variety of transitions of care. Hospital discharge is 
 
 *TABLE 18-2 ■ HOSPITAL DISCHARGE INFORMATION THAT SKILLED NURSING FACILITY NURSES NEED TO DEVELOP AND IMPLEMENT A SAFE PLAN OF CARE*
 
+| |
+|---|
+| **Contact information**<br>Discharging unit and telephone number<br>Attending doctor and telephone number<br>Other providers who will manage specific conditions (eg, infectious disease, anticoagulation) and contact information<br>Registered nurse who cared for individual and telephone number<br>Spouse or partner and telephone number<br>Family member(s) involved in care and telephone number<br>Power of attorney, if activated, and telephone number |
+| **Past medical history and hospital stay**<br>Remarkable medical history<br>Remarkable events during hospital stay<br>Comorbidities<br>Code status |
+| **Medications**<br>Discharge medication list<br>Drug name<br>Dose<br>Diagnosis and rationale for every medication<br>Start and stop dates and last dose administered<br>Opioid prescriptions (signed hard copy)<br>Significant medication changes<br>Change in psychiatric medications during stay<br>Change in opioid medication at discharge<br>Withdrawal of medication because of side effects |
+| **Allergies and intolerances**<br>Medications<br>Food<br>Latex |
+| **Functional status**<br>Ability to perform and assistance required for activities of daily living<br>Sensory aids (dentures, glasses, hearing aids)<br>Mobility status<br>Level of assistance needed<br>Equipment requirements<br>Fall risk |
+| **Psychosocial and behavioral concerns**<br>Personal interests/communication preferences<br>Cognitive status<br>Behavioral symptoms related to dementia<br>Type and severity<br>Need for personal safety attendant during stay<br>Effective comforting and reorientation strategies |
+| **Treatments**<br>Wound care<br>Dressing type<br>Dressing schedule<br>Peripherally inserted central catheter line care<br>Dressing type<br>Dressing schedule<br>Flushing schedule |
+| **Elimination status**<br>Bladder or bowel incontinence and use of absorbent pads<br>Perineal skin concerns<br>Last bowel movement<br>Type and amount of medication administered for bowel-related problems before discharge<br>Use of indwelling urinary catheter and if and when discontinued |
+| **Nutritional status**<br>Swallowing or feeding concerns<br>Special eating devices<br>Appetite<br>Weight<br>Dentures |
+| **Follow-up care**<br>Scheduled appointments<br>Who<br>When<br>Where<br>Telephone number<br>Laboratory results<br>Pending results<br>Follow-up laboratory tests that need to be done<br>Name and number of insurance policy |
+
 with approximately 25% of older adults being discharged to a different institution and 12% being discharged to their homes with home health care services. Table 18-3 includes examples of different types of transitions in the level of care or setting that older adults may experience. Older adults who may be at increased risk for rehospitalization include those with difficulty with activities of daily living (ADLs), socioeconomic disadvantage, depression, substance abuse disorders, a history of previous hospitalization, difficulty with treatment adherence or medication compliance, or cognitive impairment.
 
 While patients do not always transition between institutional settings, transitions to community settings may still include a range of other care provider teams who may manage medical needs following hospitalization, including home health teams and primary care providers.
@@ -112,6 +137,29 @@ High levels of stress and dissatisfaction often characterize experiences of tran
 
 *TABLE 18-3 ■ TYPES OF TRANSITIONS IN LEVEL OF CARE OR CARE SETTING COMMONLY EXPERIENCED BY OLDER ADULTS*
 
+| |
+|---|
+| **TRANSITIONS WITHIN ACUTE CARE SETTING** |
+| Emergency department to intensive care unit |
+| Intensive care unit to medical unit |
+| **TRANSITIONS OUT OF ACUTE CARE SETTING** |
+| Medical/surgical unit to skilled nursing facility |
+| Medical/surgical unit to community setting<sup>a</sup> |
+| Medical/surgical unit to community setting<sup>a</sup> with home health services |
+| Medical/surgical unit to inpatient hospice |
+| Acute rehabilitation hospital, long-term acute hospital, or psychiatric hospital to any of the above referenced settings |
+| Emergency room to community setting<sup>a</sup> |
+| **TRANSITIONS FROM NURSING FACILITIES** |
+| Skilled nursing facility to community setting<sup>a</sup> |
+| Nursing facility<sup>b</sup> to emergency room |
+| Nursing facility<sup>b</sup> to medical/surgical unit |
+| Nursing facility<sup>b</sup> to urgent care office |
+| Nursing facility<sup>b</sup> to primary care office |
+| Nursing facility<sup>b</sup> to inpatient hospice |
+
+<sup>a</sup>Examples of community settings are home or assisted living facilities.
+<sup>b</sup>Examples of nursing facilities are nursing homes or skilled nursing facilities.
+
 postacute providers, and primary care physicians (PCPs), ineffective physician-patient communication likely contributes to patients’ underpreparation for managing their care following transitions, particularly after hospitalization. Various communication failures involving and surrounding patients during transitions also lead to the lack of appropriate follow-up care (eg, visit with PCP following hospitalization), which likely increases risk for rehospitalization. Failure to receive follow-up care and the resulting subsequent negative sequelae may incorrectly be attributed to the patient’s noncompliance rather than other factors, such as inadequate preparation or education prior to discharge, leading patients and their caregivers to feel frustrated and unsupported.
 
 Little research has examined patients’ and caregivers’ preferences surrounding transitional care. Some qualitative research has found that patients and caregivers struggle with hospital discharges. Patients report feeling anxious and reluctant to ask clarifying questions about posthospital care needs when hospital discharge occurs quickly or with little notice, leading to patients discharging without a clear understanding of their posthospital care needs. Patients and caregivers also expressed insecurities about their ability to ask questions of the care team. Table 18-4 includes quotations provided by patients and caregivers in research studies that illustrate their experiences surrounding transitions of care.
@@ -121,6 +169,21 @@ Little research has examined patients’ and caregivers’ preferences surroundi
 ![Table 18-4](hazzard8e_ch18_table-18-4_p255.webp)
 
 *TABLE 18-4 ■ THE EXPERIENCE OF CARE TRANSITIONS FROM THE PERSPECTIVE OF PATIENTS AND THEIR CAREGIVERS*
+
+| | |
+|---|---|
+| **PATIENT EXPERIENCE** | |
+| “They put it in their technical words and then they [primary care physicians] will understand what happened to me … I can’t express what is written in this paper.”<sup>a</sup> | Difficulty understanding discharge documentation, which is written for the primary care provider |
+| “I needed some serious education about some things…I didn’t know if they were not explaining things to me because I was not going to live much longer and it was just not worth it…how do I know?”<sup>b</sup> | Sense of underpreparation and inadequate education prior to discharge |
+| “…to ask a question would be right but I have no clue what to ask…It’s like you don’t know what you don’t know.”<sup>b</sup> | Uncertainty regarding how to ask questions prior to discharge |
+| **CAREGIVER EXPERIENCE** | |
+| “They prescribed her over $1000 in medicines…The discharge paper was blank…They didn’t give her what she needed. They changed what was working to other medicines. It seemed like we had never spoken to those people at all…”<sup>c</sup> | Medication changes made during hospitalization that were poorly communicated with caregiver<br>Lack of medication reconciliation |
+| “Several times we didn’t know what was out there to help us…She wanted to come home and we wanted to provide care for her at home…But we didn’t know what other type of care there was…We finally got some of that information but…We had to struggle to search it out, and answers weren’t readily available.”<sup>c</sup> | Lack of involvement of caregiver in decision making surrounding transition |
+| “The medical system, if you are not part of it, is a pretty foreign thing…If you find a person that will work with you, whether it be a doctor, a nurse…the scheduler…They are there to help guide you through the system. But finding them and really cultivating that relationship makes a huge difference.”<sup>c</sup> | Difficulty connecting with clinical team to ask questions regarding transition |
+
+<sup>a</sup>Groene RO, Orrego C, Suñol R, Barach P, Groene O. It’s like two worlds apart: an analysis of vulnerable patient handover practices at discharge from hospital. *BMJ Qual Saf.* 2012;21(suppl 1): i67–i75.
+<sup>b</sup>Fuji KT, Abbott AA, Norris JF. Exploring care transitions from patient, caregiver and health-care provider perspectives. *Clin Nurs Res.* 2013;22(3):258–274.
+<sup>c</sup>Benzar E, Hansen L, Kneitel AW, Fromme EK. Discharge planning for palliative care patients: a qualitative analysis. *J Palliat Med.* 2011;14(1):65–69.
 
 ## HIGH-QUALITY TRANSITIONAL CARE
 
@@ -137,6 +200,14 @@ Involving patients and their caregivers in decisions about care plans prior to t
 ![Table 18-5](hazzard8e_ch18_table-18-5_p256.webp)
 
 *TABLE 18-5 ■ HIGH-QUALITY TRANSITIONAL CARE AS COMPARED TO LESS-OPTIMAL TYPICAL CARE*
+
+Transitional care is defined as a set of actions designed to ensure the coordination and continuity of health care as patients transfer between different locations or different levels of care in the same location. The following list is not comprehensive, but is meant to provide examples of the intensity of activity necessary to support high-quality transitional care.
+
+| EXAMPLE OF LESS-OPTIMAL TYPICAL CARE ACTIVITIES | EXAMPLE OF HIGH-QUALITY TRANSITIONAL CARE ACTIVITIES |
+|---|---|
+| Example of less-optimal discharge planning activity:<br>• Identify at least one nursing home that will accept the patient prior to hospital discharge to ensure a short hospital length of stay. | More optimal:<br>• Involve patient/caregiver in ongoing discharge planning throughout hospitalization to ensure that the posthospital plan for a site of care is acceptable, feasible, and optimal for the patient and caregiver. |
+| Example of less-optimal discharge education:<br>• On the day of discharge, provide the patient with an extensive and comprehensive paper binder that includes their medication list, recommended posthospital care, and information on all acute and chronic conditions. No limit to the number of pages offered. | *More optimal:*<br>• Provide patient-tailored, reinforced, consistent, simple, goal-directed, education-based messaging over time (within and posthospitalization) for key care principles including medication management, follow-up care, and when/whom to contact with questions/problems. Actively engage the patient in care activities and observe performance over time (within and posthospital) to ensure understanding. Engage caregivers in all teaching. |
+| Example of less-optimal postdischarge support/contact:<br>• Routine 1–5 min postdischarge phone calls made to all hospital patients that ask a few general yes/no questions about satisfaction or concerns, with little tailoring to the patient’s condition or needs or to their ability to recognize disease worsening. | *More optimal:*<br>• Intensive postdischarge contacts that follow structured, evidence-based protocols and assess for medication discrepancies, signs of worsening condition, and presence of /adherence with follow-up care, typically with in-depth discussions and in-depth medication reconciliation. Depending on the program and patient, these contacts could be made via phone and/or home visit. |
 
 ### Patient/Caregiver Empowerment, Preparation, and Support
 
@@ -164,9 +235,31 @@ Medication reconciliation is an essential component of transitional care program
 
 *TABLE 18-6 ■ PRIMARY COMPONENTS OF A MEDICATION RECONCILIATION*
 
+| |
+|---|
+| 1. Develop a list of current medications (also known as the medication history). |
+| 2. Develop a list of medications to be prescribed. |
+| 3. Compare the medications on the two lists. |
+| 4. Make clinical decisions based on the comparison. |
+| 5. Communicate the new list to appropriate caregivers and to the patient. |
+
 ![Table 18-7](hazzard8e_ch18_table-18-7_p257.webp)
 
 *TABLE 18-7 ■ INFORMATION FOR THE PREADMISSION MEDICATION HISTORY*
+
+| |
+|---|
+| • Which medications taken at which times |
+| • Identities of prescribing providers |
+| • Identities of pharmacies dispensing medications |
+| • Nonoral medications used (eye drops, suppositories, patches, inhalers, creams, etc) |
+| • Assessment of patient’s (or caregiver’s) understanding of drug indications |
+| • OTCs<sup>a</sup> and herbals/vitamins/supplements |
+| • Allergies and adverse drug reaction history |
+| • Assessment of adherence (eg, number of doses missed per week) |
+| • How patient (or caregiver) manages the regimen at home (eg, use of pill box) |
+
+<sup>a</sup>OTCs, over-the-counter medications.
 
 The medication reconciliation process starts by obtaining the patient’s medication history. Often, a physician, pharmacist, or nurse will obtain the patient’s medication history by (1) interviewing the patient and their caregivers, (2) accessing the patient’s past medical records, and (3) contacting other providers involved in the patient’s care and the patient’s community pharmacy for recently dispensed medications (Table 18-7). When creating the patient’s list of current medications, it is important to identify all medications the patient is taking, including prescription drugs, over-the-counter medications, herbal remedies, and supplements. The patient’s medication histories are then reconciled with medications to be ordered to ensure that the new medications and doses are appropriate for the patient. Changes to the patient’s medication regimen are documented in their medical chart, and a complete medication list is communicated to the patient, caregiver, and next provider/team. Reconciling medications applies to all health care settings, including ambulatory care, inpatient services, emergency and urgent care, long-term care, and home care.
 
@@ -220,6 +313,14 @@ While most people with dementia spend most of their life in community settings, 
 
 *TABLE 18-8 ■ EDUCATIONAL RESOURCES FOR PATIENTS AND FAMILIES DURING TRANSITIONS OF CARE*
 
+| RESOURCE | DESCRIPTION |
+|---|---|
+| Family Caregiver Alliance, Hospital Discharge Planning: A Guide for Families and Caregivers<br>(https://caregiver.org/hospital-discharge-planning-guide-families-and-caregivers) | Includes explanations of important transition elements and suggestions for improving the process, and provides checklists/questions to ask to ensure caregivers provide the best care for their loved ones in the transition process. |
+| Centers for Medicare and Medicaid Services, Your Guide to Choosing a Nursing Home or Other Long-Term Care<br>(http://www.medicare.gov/pubs/pdf/02174.pdf) | Includes resources on the following: how to find and compare nursing homes and other long-term care options, how to pay for nursing home care, your rights as a nursing home resident, and alternatives to nursing home care. |
+| The National Consumer Voice for Quality Long-Term Care<br>(http://theconsumervoice.org/uploads/files/general/Consumer-Voice-brochure.pdf) | A platform of resources to advocate for public policies that support quality care and quality of life in all long-term care settings. The Consumer Voice advocates for a strong, sufficient direct-care workforce and promotes best practices in delivering quality care. |
+| Center for Advancing Health, Be a Prepared Patient<br>(http://www.cfah.org/prepared-patient/plan-for-your-end-of-life-care/choosing-a-nursing-home) | A collection of trusted resources, tips, and stories from patients, caregivers, and health care experts about finding good care and making the most of it. |
+| American Geriatrics Society’s Health in Aging Foundation<br>(http://www.healthinaging.org/) | Provides consumers and caregivers with up-to-date information on health and aging. Highlighted resources include easy-to-understand tip sheets on managing health and a series that provides practical questions to help direct conversations with health care providers. |
+
 environment can guide surrogates’ choices in later stages of dementia. Dementia-specific advance directives have been suggested as one means of conveying these wishes.
 
 Transitions near the end of life are common in those with and without dementia. Such end-of-life transitions may not improve quality of life, instead adding to suffering and burden, and may be preventable. More than 80% of individuals experience at least one transition between health care settings in the past 6 months of life, with about one-third experiencing four or more transitions. Despite the substantial burden associated with transitions for persons with dementia, they experience more transitions within the past 3 months of life than those without dementia. Advance care planning may reduce the likelihood of burdensome transitions, particularly when completed earlier in the course of illness.
@@ -229,6 +330,11 @@ Patients with dementia also benefit from inclusion in transitional care interven
 ![Table 18-9](hazzard8e_ch18_table-18-9_p260.webp)
 
 *TABLE 18-9 ■ CASE EXAMPLE OF A POOR-QUALITY TRANSITION FROM HOSPITAL–TO–NURSING HOME FOR A PERSON WITH DEMENTIA*
+
+| |
+|---|
+| Genevieve is an 87-year-old woman with a history of Alzheimer disease who was recently hospitalized for pneumonia. According to family who accompanied Genevieve to the hospital, she has been struggling with managing at home alone ever since her husband of 60 y passed away 2 mo ago. Genevieve has had four hospital admissions for exacerbations of congestive heart failure and pneumonia in the past 2 y. During her hospital stay, she had dysphagia and she was placed on a thickened liquid diet to avoid further aspiration, which likely contributed to her recurrent pneumonia. She had experienced functional decline during her hospital stay and was discharged to a skilled nursing facility for rehabilitation. The physician writing the hospital discharge orders did not include any information for her diet, and dietary information was also omitted from her discharge summary. Genevieve had a score of 23/30 on a global cognitive test (mild impairment). However, because she had a diagnosis of Alzheimer disease in her medical record, the discharging nurse decided that it was not necessary to review changes in her care plan with her prior to discharge as she thought it was unlikely that Genevieve would understand. Although he did discuss her antibiotics with her in detail, the physician did not review dietary changes with Genevieve under the assumption that others on the care team would perform that activity. |
+| When sent to the nursing facility, Genevieve told the nurses there that her hospital doctors and nurses did not give her any special instructions regarding her diet, and that she was eating normally while at home. The nursing facility nurses did not have a diet order and could not reach any of Genevieve’s hospital providers when they tried to call to clarify her diet, as the hospital providers had all rotated off-shift for the evening. When called, Genevieve’s outpatient physician was surprised to hear that she had been in the hospital and had not yet received any information regarding Genevieve’s hospital stay. Therefore, Genevieve was started on a regular diet at the nursing facility. While in the nursing facility, Genevieve seemed to tolerate her regular diet well; however, 5 d later she was noted to have a persistent cough, a low-grade fever, and to be short of breath. Genevieve was transported to the emergency department and ultimately was readmitted for recurrent aspiration pneumonia. |
 
 <a id="p261"></a>**[p. 261]**
 

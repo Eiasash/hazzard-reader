@@ -63,6 +63,14 @@ The traditional method to detect influenza has been viral culture, which is limi
 
 ![Table 108-1](hazzard8e_ch108_table108-1_p1735.webp)
 
+**Table 108-1 - Summary of test characteristics of different diagnostic tests for various respiratory viral pathogens in older adults**
+
+| | CULTURE | RAPID EIA | DFA/IFA | PCR | SEROLOGY |
+|---|---|---|---|---|---|
+| Influenza A | ++ | + | + | +++ | ++<sup>a</sup> |
+| Influenza B | ++ | + | + | +++ | ++<sup>a</sup> |
+| RSV | + | +/– | +/– | +++ | +++ |
+
 +/–, available but poor sensitivity; +, fair sensitivity; ++, good sensitivity; +++, optimal sensitivity.
 
 <sup>a</sup>Interpretation complicated by vaccination.

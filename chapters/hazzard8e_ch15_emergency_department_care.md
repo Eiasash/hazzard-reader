@@ -58,6 +58,17 @@ A range of 6% to 38% of ED adults over age 65 present with (prevalent delirium) 
 
 ![Table 15-1](hazzard8e_ch15_table-15-1_p209.webp)
 
+**Table 15-1 - Geriatric emergency department infrastructure**
+
+| MODIFICATION | OBJECTIVE |
+|---|---|
+| Soundproof curtains | Diminish delirium risk by minimizing ambient noise |
+| Hearing assist devices | Improve communication if hearing impaired |
+| Reclining chairs or padded stretchers | Enhance comfort, reduce pressure ulcers and incident delirium |
+| Large faced clocks and signage, boards with hospital staff names | Optimize patient orientation to reduce anxiety and delirium |
+| Non-skid floors, hallway handrails, aisle lighting, commode | Reduce risk of falls |
+| Sky light or diurnal lighting changes | Facilitate sleep cycles and reduce delirium risk |
+
 ED nurse or physician judgment alone is inadequate to identify delirium accurately, so over 20 delirium screening instruments have been evaluated in this setting. Although the Confusion Assessment Method has been studied more frequently, the brief Confusion Assessment Method (bCAM), Richmond Agitation Sedation Scale, and the 4AT more favorably balance brevity, accuracy, and emergency provider acceptability (Figure 15-2). Since delirium is a symptom of an underlying physiological stressor, geriatric emergency care should try to identify the precipitant(s) of delirium (Table 15-3).
 
 ![Table 15-2](hazzard8e_ch15_table-15-2_p209.webp)
@@ -65,6 +76,27 @@ ED nurse or physician judgment alone is inadequate to identify delirium accurate
 <a id="p210"></a>**[p. 210]**
 
 ![Table 15-3](hazzard8e_ch15_table-15-3_p210.webp)
+
+**Table 15-3 - Risk factors for delirium**
+
+| |
+|---|
+| **PATIENT VULNERABILITY** |
+| Demographic (advanced age, education attained, male) |
+| Comorbid illness (dementia, depression, renal insufficiency, cirrhosis, terminal illness) |
+| Functional issues (restricted ADLs, immobility) |
+| Pharmacological (alcohol or substance abuse, polypharmacy, psychoactive medication use) |
+| Sensory (hearing or visual impairment) |
+| Dietary (dehydration, malnutrition) |
+| **PHYSIOLOGICAL STRESSORS** |
+| Systematic (infection, oligoanalgesia, hypo- or hyperthermia) |
+| Central nervous system (cerebrovascular accident, intracranial hemorrhage, meningitis or encephalitis, seizure, mass) |
+| Medication changes, drug use or withdrawal |
+| Metabolic (sodium or calcium disorders, thyroid dysfunction, acute hepatic or renal failure) |
+| Cardiopulmonary (acute coronary syndrome, congestive heart failure, hypoxia, hypercarbia, hypertensive encephalopathy, shock) |
+| Other (serotonergic syndrome, paraneoplastic, anti-*N*-methyl-D-aspartate (NMDA) encephalitis |
+
+*Data from Han JH, Suyama J. Delirium and dementia. Clin Geriatr Med. 2018;34(3):327–354.*
 
 *[sic — under Physiological Stressors, Table 15-3 prints 'Systematic' for 'Systemic' (infection, oligoanalgesia, hypo- or hyperthermia)]*
 
@@ -158,6 +190,21 @@ As the proportion of older adults presenting to EDs increases in coming decades,
 <a id="p217"></a>**[p. 217]**
 
 ![Table 15-4](hazzard8e_ch15_table-15-4_p217.webp)
+
+**Table 15-4 - Current state of geriatric ED “vulnerability” instruments**
+
+| INSTRUMENT | YEAR DERIVED | LANGUAGES EVALUATED | PUBLISHED ACCURACY STUDIES | OUTCOMES PREDICTED | LR+ RANGE |
+|---|---|---|---|---|---|
+| Pro-Age | 2020 | English | 1 | Hospitalization, prolonged length of stay, in-hospital mortality | 2.4 |
+| Clinical Frailty Scale | 2020 | English, German | 1 | **30-day** mortality, ICU admission, hospitalization | NR |
+| APOP | 2018 | Dutch | 1 | **90-day** functional decline or mortality | 3.3 |
+| interRAI | 2017 | English, French Flemish, German, Icelandic, Portuguese | 1 | **30-day** readmission<br>**90-day** readmission | 1.1<br>1.1 |
+| ISAR | 1999 | English, Spanish, Flemish | 20 | **30-day**<br>ED returns<br>Decline<br>Readmission<br>**90-day**<br>ED returns<br>Decline<br>Readmission | 0.67–1.52<br>1.09–1.45<br>0.86–1.18<br>0.84–1.34<br>1.15–1.30<br>1.04–1.30 |
+| Rowland | 1990 | English | 1 | **6-month**<br>ED returns<br>Readmission | 1.28<br>1.35 |
+| Runciman | 1996 | English | 1 | **6-month**<br>ED returns<br>Readmission | 0.97<br>0.96 |
+| Silver Code | 2010 | English | 1 | **6-month**<br>ED returns<br>Readmission | 1.15<br>1.19 |
+| TRST | 2003 | English | 14 | **30-day**<br>ED returns<br>Decline<br>Readmission<br>**90-day**<br>ED returns<br>Decline<br>Readmission | 1.25–1.51<br>1.11–1.58<br>0.94–1.57<br>1.01–1.23<br>0.94–1.58<br>1.16–1.22 |
+| Variables Indicative of Placement | 2008 | English | 4 | **30-day**<br>Decline<br>Readmission | 1.11–3.55<br>0.93–1.12 |
 
 *[sic — Table 15-4 lists Clinical Frailty Scale as 'Year Derived: 2020'; the CFS was originally derived by Rockwood et al. in 2005 (CMAJ; 7-point, later 9-point, updated to CFS 2.0 in 2020), while '2020' and 'English, German' reflect the Swiss ED validation study by Kaeppeli et al., Ann Emerg Med 2020 (N = 2,393; frailty ≥ 5; AUC 0.81 for 30-day mortality, 0.72 for hospitalization, 0.69 for ICU admission)]*
 

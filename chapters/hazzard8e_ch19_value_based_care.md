@@ -58,6 +58,21 @@ While models of value-based care are variable and there are no one-size-fits-all
 
 *TABLE 19-1 ■ AMERICAN GERIATRICS SOCIETY CHOOSING WISELY GUIDELINES* *[sic — the book prints item 1 (no percutaneous feeding tubes in advanced dementia; offer oral assisted feeding) again as item 2.]*
 
+| |
+|---|
+| 1. Don’t recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding. |
+| 2. Don’t recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding. |
+| 3. Avoid using medications other than metformin to achieve hemoglobin A1c < 7.5% in most older adults; moderate control is generally better. |
+| 4. Don’t use benzodiazepines or other sedative-hypnotics in older adults as first choice for insomnia, agitation or delirium. |
+| 5. Don’t use antimicrobials to treat bacteriuria in older adults unless specific urinary tract symptoms are present. |
+| 6. Don’t prescribe cholinesterase inhibitors for dementia without periodic assessment for perceived cognitive benefits and adverse gastrointestinal effects. |
+| 7. Don’t recommend screening for breast, colorectal, prostate or lung cancer without considering life expectancy and the risks of testing, overdiagnosis and overtreatment. |
+| 8. Avoid using prescription appetite stimulants or high-calorie supplements for treatment of anorexia or cachexia in older adults; instead, optimize social supports, discontinue medications that may interfere with eating, provide appealing food and feeding assistance, and clarify patient goals and expectations. |
+| 9. Don’t prescribe a medication without conducting a drug regimen review. |
+| 10. Don’t use physical restraints to manage behavioral symptoms of hospitalized older adults with delirium. |
+
+Data from https://www.choosingwisely.org/societies/american-geriatrics-society/.
+
 First, they tend to feature some type of financial risk sharing between the payer (eg, a health plan) and the provider (eg, a hospital). Second, there is almost always effort devoted to quality measurement. Third, there is often increased care coordination than might be traditionally included in a fee-for-service model. Fourth, many models also embrace concepts of population health management.
 
 ### Financial Risk Sharing
@@ -93,6 +108,13 @@ Care coordination is defined by the Agency for Healthcare Research and Quality a
 ![Table 19-2](hazzard8e_ch19_table-19-2_p266.webp)
 
 *TABLE 19-2 ■ EXAMPLES OF CARE COORDINATION ACTIVITIES*
+
+| |
+|---|
+| **Examples of broad care coordination approaches include:**<br>• Teamwork<br>• Care management<br>• Medication management<br>• Health information technology<br>• Patient-centered medical home |
+| **Examples of specific care coordination activities include:**<br>• Establishing accountability and agreeing on responsibility<br>• Communicating/sharing knowledge<br>• Helping with transitions of care<br>• Assessing patient needs and goals<br>• Creating a proactive care plan<br>• Monitoring and follow-up, including responding to changes in patients’ needs<br>• Supporting patients’ self-management goals<br>• Linking to community resources<br>• Working to align resources with patient and population needs |
+
+Data from the Agency for Healthcare Research and Quality https://www.ahrq.gov/ncepcr/care/coordination.html#:~:text=Care%20coordination%20involves%20deliberately%20organizing,safer%20and%20more%20effective%20care.
 
 and improved patient outcomes, care coordination has the potential to address both.
 
@@ -150,6 +172,19 @@ The PACE model serves nursing home eligible seniors’ chronic care needs and th
 ![Table 19-3 (continued)](hazzard8e_ch19_table-19-3-continued_p269.webp)
 
 *TABLE 19-3 ■ MODELS OF CARE (CONTINUED)*
+
+| MODEL NAME | CARE SETTING | KEY FEATURES | TYPE OF RISK | EVIDENCE OF SUCCESS |
+|---|---|---|---|---|
+| Medicare Advantage | Health insurance | • Private plans are responsible for covering all enrollee needs.<br>• Can offer supplemental benefits not available in traditional Medicare.<br>• Can enforce provider networks and prior authorization requirements for patients.<br>• Most plans include patient care coordinators.<br>• Plans are rated using a 5-star rating system and can be paid bonuses if they are high performing. | Full capitation | • Plans may lead to a reduction in hospital admissions and readmissions and postacute care use.<br>• Plans are associated with some improvements in patient reported outcomes and quality screenings, however, enrollees at the end-of-life report worse quality care.<br>• Patients with complex care needs disenroll at higher rates and evidence of success in complex patients is mixed.<br>• Cost savings are ambiguous. |
+| Institutional Special Needs Plans (I-SNPs) | Nursing homes | • Medicare Advantage plans that restrict enrollment to individuals who, for 90 d or longer, have had or are expected to need the level of services provided in an institutional environment.<br>• I-SNPs are paid under full capitation to care for their enrollees.<br>• Many I-SNPs have special supplemental benefits beyond traditional Medicare to support the unique needs of the special population. These typically include routine eye examinations, glasses, hearing examinations, hearing aids, transportation, and/or music therapy. | Full capitation | • Early evidence finds I-SNPs may be associated with lower costly utilization and an increase in hospice use.<br>• More evidence is needed to understand the long-term outcomes of these programs. |
+| Program of All-Inclusive Care for the Elderly (PACE) | Community | • PACE serves individuals who are age 55 or older, certified by their state to need nursing home care, able to live safely in the community at the time of enrollment, and live in a PACE service area.<br>• PACE can provide a wide range of services including adult day care, medical care, home health care, social services, respite care, hospital, and nursing home care. | Full capitation | • May be associated with some reductions in hospitalizations and readmissions. |
+| Hospice | Hospitals, facilities, and community | • Medicare hospice is a program where the hospice provider is paid a per member per day premium to provide all hospice-related care and services.<br>• Medicare hospice covers items and services needed for symptom relief, social services, drugs for pain management, durable medical equipment for pain relief, aid and homemaker services, spiritual and grief counseling.<br>• Hospice does not cover curative treatments, custodial room and board, or other nonterminal illness-related medical costs.<br>• CMS has recently launched a value-based insurance design model for hospice through Medicare Advantage | Partial capitation-per day payments | • Medicare hospice use is often associated with reductions in spending at the end of life. |
+| Patient-Centered Medical Homes (PCMH) | Outpatient clinics | • Primary care practices are oriented around patient-centered care, which typically includes comprehensive team-based care, care coordination, and a focus on patient quality outcomes.<br>• In many cases PCMHs receive per-beneficiary per-month payments to incentivize coordination of care.<br>• Prominent examples of PCMHs for older adults include Medicare's Comprehensive Primary Care and Comprehensive Primary Care Plus programs (CPC+). | Upside/one-sided risk | • PCMHs have been linked to modest improvements in cancer screenings and reductions in unnecessary emergency department care.<br>• Effects on cost savings are still ambiguous.<br>• Evaluations of the CPC+ program are still ongoing. |
+| Accountable Care Organizations (ACOs) | Hospitals and outpatient providers | • Patients are attributed either at the beginning or the end of the year to ACOs, which are accountable to their care.<br>• Depending on the track selected, ACOs in the Medicare Shared Savings Program may opt into one-sided or two-sided risk.<br>• ACOs are also evaluated on a set of quality indicators that must be met in order to be eligible for savings. | Either one-sided or two-sided risk | • ACOs in the MSSP have been associated with modest reductions in Medicare spending and minimal effects on quality outcomes.<br>• ACOs that are based in physician organizations tend to perform better than ACOs based out of hospitals.<br>• ACOs have been associated with large reductions in the use of postacute care. |
+| Hospital Value-Based Purchasing and the Remissions Reduction Program | Hospitals | • In the HBP, hospitals are rewarded or penalized on the basis of 20 measures of mortality, hospital-acquired infection, spending, and patient satisfaction.<br>• In the HRRP, hospitals are penalized for poor performance on several metrics of hospital readmissions.<br>• Neither program includes other value-based care features such as care coordination; however, many hospitals embrace value-based care practices to improve outcomes on these metrics.<br>• Both programs are mandatory for most acute care hospitals nationally. | Two-sided risk | • The HRRP has been linked to a reduction in readmissions since its implementation.<br>• The HBP has been linked to modest improvements in patient experience.<br>• There are concerns that both programs disproportionately penalize safety-net hospitals and those that treat more complex patients.<br>• There is ambiguous evidence that the HRRP may be associated to increased mortality. |
+| Merit-Based Incentive Program (MIPS) | Outpatient providers | • Individual or group practices may select 6 quality measures to be evaluated on. Practices are also assessed on interoperability standards and spending benchmarks.<br>• Providers that perform poorly under the program may be penalized up to 9% of their payments, while high-performing providers may receive a payment boost.<br>• Participation is mandatory for all providers that meet a minimum number of patients and that are not participating in other value-based models. | Two-sided risk | • Given the recent introduction of the program, evidence is limited on if it improves patient outcomes or reduces spending.<br>• Early evidence suggests that providers with more complex patient panels may face steeper penalties. |
+| Skilled Nursing Facility Value-Based Purchasing | Skilled nursing facilities | • SNFs that receive Medicare payments are evaluated on their readmission rates.<br>• If SNFs have a readmission rate above a certain threshold, they are liable to be penalized up to 2% of their Medicare payments. SNFs that perform exceptionally well have the potential to receive a payment bonus. | Two-sided risk | • Given the recent introduction of the program, evidence is limited on if it improves patient outcomes or reduces spending.<br>• Early findings indicate that as many as 72% of SNFs nationally were penalized in the first year of the program. |
+| Bundled Payment Programs (Bundled Payments for Care Improvement, Comprehensive Care for Joint Replacements) | Hospitals and postacute care | • In bundled payment models, providers are given a set payment to cover all the care needs of an enrollee during an episode of care.<br>• In the BPCI program, hospitals could voluntarily participate for up to 48 different clinical conditions.<br>• In the CJR program, all hospitals within specific markers were required to bundle their care for hip and knee replacement surgeries. | Episode-based payment-partial capitation | • Both the CJR and BPCI have been found to lead to significant reductions in spending for joint replacements without impacts to quality.<br>• Evidence on other clinical conditions is mixed.<br>• Most savings under bundling appear to come from large reductions in SNF use and substitution for less costly PAC care. |
 
 <a id="p270"></a>**[p. 270]**
 
@@ -273,6 +308,16 @@ One potential concern that has arisen in value-based payment models is the numbe
 
 *TABLE 19-4 ■ CONSOLIDATED FRAMEWORK FOR IMPLEMENTATION RESEARCH*
 
+| |
+|---|
+| **Intervention characteristics**<br>• Intervention source<br>• Evidence strength and quality<br>• Relative advantage<br>• Adaptability<br>• Trialability<br>• Complexity<br>• Design quality and packaging<br>• Cost |
+| **Outer setting**<br>• Patient needs and resources<br>• Cosmopolitanism<br>• Peer pressure<br>• External policies and incentives |
+| **Inner setting**<br>• Structural characteristics<br>• Networks and communications<br>• Culture<br>• Implementation climate |
+| **Characteristics of individuals**<br>• Knowledge and beliefs about the intervention<br>• Self-efficacy<br>• Individual stage of change<br>• Individual identification with organization<br>• Other personal attributes |
+| **Process**<br>• Planning<br>• Engaging<br>• Executing<br>• Reflecting and evaluating |
+
+Data from Damschroder LJ, Aron DC, Keith RE, Kirsh SR, Alexander JA, Lowery JC. Fostering implementation of health services research findings into practice: a consolidated framework for advancing implementation science. Implement Sci. 2009;4:50.
+
 #### Risk adjustment
 
 The issue of risk adjustment is central to the success of value-based care. Risk adjustment is a statistical process that considers the underlying health status and spending of enrollees when setting quality and spending benchmarks. In a value-based model that takes quality and spending into consideration, without risk adjustment there may be an incentive not to provide care for patients with more complex care needs. Under capitation for instance, a patient with advanced needs will almost definitely cost more money to take care of than a healthy patient, so a health plan or a hospital would have a strong incentive to
@@ -282,6 +327,28 @@ The issue of risk adjustment is central to the success of value-based care. Risk
 ![Table 19-5](hazzard8e_ch19_table-19-5_p275.webp)
 
 *TABLE 19-5 ■ COMMON HIERARCHICAL CONDITION CATEGORY CONDITIONS*
+
+| HCC | DESCRIPTION | ADJUSTMENT WEIGHT |
+|---|---|---|
+| HCC17 | Diabetes with acute complications | 0.37 |
+| HCC18 | Diabetes with chronic complications | 0.37 |
+| HCC19 | Diabetes without complication | 0.12 |
+| HCC84 | Cardiorespiratory failure and shock | 0.33 |
+| HCC85 | Congestive heart failure | 0.37 |
+| HCC106 | Atherosclerosis of the extremities with ulceration or gangrene | 1.0 |
+| HCC107 | Vascular disease with complications | 0.41 |
+| HCC108 | Vascular disease | 0.30 |
+| HCC134 | Dialysis | 0.48 |
+| HCC135 | Acute renal failure hematological disorders | 0.48 |
+| HCC136 | Chronic kidney disease stage 5 | 0.22 |
+| HCC137 | Chronic kidney disease stage 4 | 0.22 |
+| HCC111 | Chronic obstructive pulmonary disorder | 0.35 |
+| HCC114 | Aspiration and specified bacterial pneumonias | 0.67 |
+| HCC115 | Pneumococcal pneumonia, empyema, lung abscess | 0.2 |
+| HCC58 | Major depressive, bipolar, and paranoid disorders | 0.33 |
+| HCC22 | Morbid obesity | 0.37 |
+
+High adjustment weights lead to higher payments during risk adjustment.
 
 “cherry-pick” healthier patients who will save them money. Risk adjustment takes account of a patient’s underlying risk of adverse outcomes and high spending, and will lead to higher payments for their care than a healthier patient. One example of risk adjustment that the Medicare program uses is Hierarchical Condition Categories, which assign risk scores to patients on the basis of specific chronic conditions and are used to adjust payments in MA. A list of common HCC codes and the adjustment factor attributed to each is in Table 19-5.
 

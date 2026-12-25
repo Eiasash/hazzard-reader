@@ -148,7 +148,7 @@ def _teaching(root):
 
 # Inspect the real DOM after routing and font layout. HTML tables have a
 # measurable row count. A printed image has a title but no machine-readable rows.
-_INSPECT = r"""([view, retiredLabels]) => {
+_INSPECT = r"""([view, retiredLabels, shortTables]) => {
   const retired = new RegExp("^(?:" + retiredLabels + "|Unsure|Practice settings|More|Less|…|[.]{3})$", "i");
   const all = selector => [...document.querySelectorAll(selector)];
   const visible = e => e.checkVisibility({visibilityProperty: true}) && e.offsetWidth && e.offsetHeight;
@@ -242,13 +242,27 @@ _INSPECT = r"""([view, retiredLabels]) => {
   if (['Revision','Summary','Book','Articles','Harrison','Law'].includes(view)) {
     const tables = all('#copy table, #copy img[alt]').filter(t => t.tagName === 'TABLE' || /^Table\b/i.test(t.alt));
     check(tables.length > 0, 'TABLES expected a real reading table');
-    check(!all('#copy details:not(.reading-table):not([open])').length, 'TABLES non-table folds start open');
+    for (const fold of all('#copy details:not(.reading-table)')) {
+      const guide = shortTables && fold.matches('.reading-guide');
+      check(fold.open === !guide, 'TABLES only How to read starts closed outside tables');
+    }
+    if (shortTables) {
+      for (const title of all('#copy [data-content-block="how-to-read"]')) {
+        check(title.closest('details.reading-guide > summary') && text(title),
+              'TABLES How to read has a named disclosure');
+      }
+    }
     for (const table of tables) {
       const fold = table.closest('details.reading-table'), box = fold?.closest('.reading-table-frame');
       const title = fold?.querySelector(':scope > summary .reading-table-subject');
-      check(box && !fold.open && title && text(title) && box.querySelector('.open-table,.open-printed-table'),
-            'TABLES closed frame, title and full-screen action');
+      check(box && title && text(title) && box.querySelector('.open-table,.open-printed-table'),
+            'TABLES frame, title and full-screen action');
       if (!box) continue;
+      // A plate and its transcription share the transcription's row count.
+      const grid = fold.querySelector('table');
+      const rows = grid ? [...grid.tBodies].reduce((n, body) => n + body.rows.length, 0) : 0;
+      check(fold.open === (shortTables && rows > 0 && rows <= 6),
+            'TABLES start by body row count, image alone closed');
       if (visible(box)) {
         check(visible(title) && parseFloat(getComputedStyle(box).borderTopWidth) > 0,
               'TABLES visible title and frame');
@@ -291,7 +305,7 @@ class _LocalReader(SimpleHTTPRequestHandler):
         pass
 
 
-def _views(page, size):
+def _views(page, size, short_tables):
     faults = []
 
     def visit(view, url=None, ready=None):
@@ -304,7 +318,7 @@ def _views(page, size):
             }""", url)
         if ready:
             page.locator(ready).first.wait_for(state="visible")
-        faults.extend(f"{message} ({size})" for message in page.evaluate(_INSPECT, [view, RETIRED_LABELS]))
+        faults.extend(f"{message} ({size})" for message in page.evaluate(_INSPECT, [view, RETIRED_LABELS, short_tables]))
 
     visit("Settings", "?tab=settings", "#sizeChoices")
     page.locator(f'#sizeChoices [data-size="{size}"]').click()
@@ -471,6 +485,11 @@ def check_rendered_headings(root=ROOT):
     return _browser(Path(root).resolve(), headings=True, headings_only=True)
 
 
+class _Server(ThreadingHTTPServer):
+    # The default queue of 5 lets Windows refuse a script of a busy page load.
+    request_queue_size = 128
+
+
 def _browser(root, *, headings=False, headings_only=False):
     from playwright.sync_api import sync_playwright
 
@@ -478,7 +497,7 @@ def _browser(root, *, headings=False, headings_only=False):
     fixture = Path(__file__).with_name("site_rules_fixture.js").read_text(encoding="utf-8")
     # Bind only to loopback. Each page gets a fresh, non-persistent profile.
     handler = partial(_LocalReader, directory=str(root))
-    with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server, sync_playwright() as pw:
+    with _Server(("127.0.0.1", 0), handler) as server, sync_playwright() as pw:
         Thread(target=server.serve_forever, daemon=True).start()
         try:
             browser = pw.chromium.launch(channel="chrome", headless=True)
@@ -490,6 +509,8 @@ def _browser(root, *, headings=False, headings_only=False):
                                         is_mobile=True, has_touch=True, color_scheme="light", service_workers="block")
                 page.set_default_timeout(10000)
                 page.on("pageerror", lambda e: faults.append(f"RUNTIME {e}"))
+                lost = []
+                page.on("requestfailed", lambda r, lost=lost: lost.append(f"{r.url.rsplit('/', 1)[-1]} {r.failure}"))
                 try:
                     page.goto(f"http://127.0.0.1:{server.server_port}/?stats=1")
                     page.locator("#stats-overview").wait_for()
@@ -498,9 +519,12 @@ def _browser(root, *, headings=False, headings_only=False):
                     elif case == "counts":
                         faults.extend(page.evaluate(fixture))
                     else:
-                        faults.extend(_views(page, case))
+                        # The trusted checker lands before the reader. Honour the old
+                        # specification only while main still carries that exact rule.
+                        old_rule = "Every reading table starts collapsed in the same"
+                        faults.extend(_views(page, case, old_rule not in (root / "CLAUDE.md").read_text(encoding="utf-8")))
                 except Exception as exc:
-                    faults.append(f"RUNTIME {case} {exc}")
+                    faults.append(f"RUNTIME {case} {exc}" + (f" Not loaded: {lost[:4]}" if lost else ""))
                 finally:
                     page.close()
             browser.close()

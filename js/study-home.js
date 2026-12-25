@@ -113,6 +113,9 @@ window.HazzardStudyHome = (() => {
         for(const key of ['topics','source','mockEligible','studyChapter'])if(cols[key][i]!=null)item[key]=cols[key][i];
         if(Object.hasOwn(data.legacy,i))item.wording=data.legacy[i];
       }
+      // Preserve these memberships when a paper reference maps to a clinical chapter.
+      for(const i of data.law)catalog[i].israeliSystem=true;
+      for(const i of data.articles||[])catalog[i].suppliedArticle=true;
       const ids=indexes=>indexes.map(i=>catalog[i].id);
       const currentChapters=Object.fromEntries(Object.entries(data.chapters).map(([key,indexes])=>[key,ids(indexes)]));
       const questions=Object.fromEntries(Object.entries(data.sittings).map(([i,sitting])=>[catalog[i].id,{sitting,number:catalog[i].examNumber}]));

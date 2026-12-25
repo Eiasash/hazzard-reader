@@ -33,11 +33,11 @@ Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and
 - Sensation of blockage
 - Manual maneuvers
 
-> Current practice (not the book): Unlike the book's table, Rome IV and V look at the last 3 months, with onset at least 6 months earlier, and count fewer than 3 spontaneous bowel movements weekly as one of the two or more features needed. For irritable bowel syndrome the book asks for pain on at least 1 day a week; Rome V now asks for pain or discomfort on at least 3 days a month. <span class="study-source-link">— Rome Foundation, Rome V criteria, 2026; Krause et al., United European Gastroenterol J, 2026</span>
+> Current practice (not the book): Exam: symptoms for at least 12 weeks in the last 12 months. Now: symptoms in the last 3 months that began at least 6 months before diagnosis. <span class="study-source-link">— Rome Foundation, Rome V criteria, 2026</span>
 
 **Clinical constipation** captures noncommunicative patients. It means a large hard or soft rectal fecal mass on exam, or colonic loading on radiograph.
 
-Constipation-predominant irritable bowel syndrome (IBS-C) requires recurrent abdominal pain at least 1 day weekly for 3 months, associated with two or more of pain related to defecation, frequency change, or form change. It also needs over 25% Bristol types 1–2 and under 25% types 6–7. In older adults, IBS-C is a diagnosis of exclusion needing a many-year history.
+Constipation-predominant irritable bowel syndrome (IBS-C) requires recurrent abdominal pain at least 1 day weekly for 3 months (now pain or discomfort on at least 3 days a month<span class="study-source-link">; Rome Foundation, Rome V criteria, 2026</span>), associated with two or more of pain related to defecation, frequency change, or form change. It also needs over 25% Bristol types 1–2 and under 25% types 6–7. In older adults, IBS-C is a diagnosis of exclusion needing a many-year history.
 
 ### Epidemiology and screening triggers
 
@@ -145,11 +145,9 @@ Most risk factors carry one of three evidence levels, shown in the table. Reduce
 
 ### Anticholinergics, opioids, and iron
 
-**Anticholinergic drugs** are the only Level 1 constipating medication class. Chronic neuroleptics can also cause megacolon. Quetiapine generates norquetiapine with strong antimuscarinic activity linked to intestinal obstruction.
+**Anticholinergic drugs** are the only Level 1 constipating medication class. Avoid strongly anticholinergic drugs in older adults<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>; chronic neuroleptics can also cause megacolon. Quetiapine generates norquetiapine with strong antimuscarinic activity linked to intestinal obstruction.
 
 In a 6-month study of nursing-home residents with persistent nonmalignant pain, chronic opioid users had no excess constipation, and their function and social engagement improved. Diet and laxative or suppository co-prescription managed their constipation.
-
-> Current practice (not the book): Avoid strongly anticholinergic drugs in older adults. Avoid antipsychotics for dementia behaviors unless nonpharmacologic measures fail and substantial harm threatens — AGS Beers Criteria.
 
 Oral iron salts constipate in proportion to absorbed elemental iron. Slow-release forms have less impact on the large bowel only because they carry iron past the proximal duodenum where absorption is poorer. Intravenous (IV) iron avoids constipation entirely.
 
@@ -171,9 +169,9 @@ Spinal cord injury causes acquired megacolon in over half of cases. Degenerative
 
 ### Diabetes, metabolic disorders, and structural causes
 
-In one study, 56% of outpatients with type 2 diabetes reported constipation versus 30% of controls, and one-third of constipated diabetic patients lack neuropathic symptoms. Acute hyperglycemia blunts the gastrocolic reflex, and immobile diabetic transit reaches 200 ± 144 hours (shortened by acarbose). Glycemic control may matter. Hazzard limits continuous **metoclopramide** to 12 weeks with a 2-week holiday to curb tardive dyskinesia.
+In one study, 56% of outpatients with type 2 diabetes reported constipation versus 30% of controls, and one-third of constipated diabetic patients lack neuropathic symptoms. Acute hyperglycemia blunts the gastrocolic reflex, and immobile diabetic transit reaches 200 ± 144 hours (shortened by acarbose). Glycemic control may matter, and a 2-week holiday from **metoclopramide** or a lower dose is encouraged where possible to curb tardive dyskinesia.
 
-> Current practice (not the book): Avoid metoclopramide in older adults except for gastroparesis and limit the course to 12 weeks for tardive dyskinesia risk (check the Israeli Pramin label) — AGS Beers Criteria.
+> Current practice (not the book): Exam: avoid continuous metoclopramide for longer than 12 weeks. Now: avoid it in older adults except for gastroparesis; in Israel the limit for other uses is usually 5 days. <span class="study-source-link">— AGS Beers Criteria, 2023; Ministry of Health, Pramin label, 2024</span>
 
 **Hypokalemia** blunts neuronal acetylcholine stimulation of smooth muscle. Exclude hypokalemia in pseudo-obstruction or volvulus. Hypercalcemia slows neural conduction, myxedema causes gut-wall edema, and 63% of hemodialysis patients reported constipation in one survey. Posterior vaginal wall prolapse (rectocele), not anterior prolapse, raises outlet-delay risk, presumably by mechanical obstruction.
 
@@ -194,7 +192,7 @@ Stroke rehabilitation patients | 60% | p. 1360
 Hemodialysis patients | 63% | p. 1361
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a> · Rao 1998; Rome IV (2016) and Rome V chronic constipation criteria; AGS Beers Criteria, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a> · Rao 1998; Rome IV (2016) and Rome V chronic constipation criteria; AGS Beers Criteria, 2023; Israeli Pramin label, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c35e64bb9f1ba0dc91fc878d,mcq-da57058ee45d9336a52750e4,mcq-e4acb3e9acd387f3ab55774a">Asked 3x · 2025, 2024, 2023</a></p>
 
 ## Complications and acute colonic emergencies
@@ -260,13 +258,13 @@ Second, give neostigmine (1–2 mg intravenously or subcutaneously) after exclud
 - Bradycardia or beta-blockers
 - Active peptic ulcer
 
-Third, perform endoscopic decompression if medical therapy fails. Follow decompression with polyethylene glycol (PEG) to prevent recurrence.
+Move to neostigmine after at most 72 hours of failed conservative care, and give 2 mg intravenously over 3 to 5 minutes with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>. Refer to surgery for a cecum above 12 cm, ischemia, peritonitis, or perforation<span class="study-source-link"> (ASGE, 2020)</span>.
 
-> Current practice (not the book): Trial conservative care 48–72 hours. Then give neostigmine 2 mg intravenously over 3–5 minutes with monitoring and atropine. Refer surgically for cecum >12 cm, ischemia, peritonitis, or perforation — ASGE guideline.
+Third, perform endoscopic decompression if medical therapy fails, and follow it with polyethylene glycol (PEG) to prevent recurrence.
 
 Sigmoid volvulus stems from chronic constipation, Parkinson disease, neuropathic colon, and hypokalemia. **Stercoral perforation** causes sudden pain from pressure necrosis requiring immediate surgery. In 700 colon ischemia cases, constipating drugs were the leading risk factor. They appeared in one in three cases versus one in nine controls.
 
-> Current practice (not the book): Perform elective sigmoid colectomy during index admission or soon after detorsion — ASGE guideline; WSES consensus. Recurrence reaches 86% with high mortality.
+> Current practice (not the book): Exam: sigmoid volvulus goes to surgery, usually partial colectomy, when deflation fails. Now: also after successful deflation, sigmoid colectomy in the same admission or soon after, if fit for surgery. <span class="study-source-link">— ASGE, 2020; WSES, 2023</span>
 
 ### Exam traps
 
@@ -337,9 +335,9 @@ Order a plain abdominal radiograph when findings conflict or therapy fails. It e
 
 ### Anorectal physiology and transit studies
 
-Trial fiber with or without laxatives before specialized physiology testing. For refractory outlet delay or post-disimpaction formed-stool incontinence, order **anorectal manometry and balloon expulsion** first. Endoanal ultrasound checks sphincter integrity. Hazzard lists normal balloon expulsion as 1 to 5 minutes; abnormal results indicate a defecatory disorder suited to biofeedback.
+Trial fiber with or without laxatives before specialized physiology testing. For refractory outlet delay or post-disimpaction formed-stool incontinence, order **anorectal manometry and balloon expulsion** first. Endoanal ultrasound checks sphincter integrity. Abnormal results indicate a defecatory disorder suited to biofeedback.
 
-> Current practice (not the book): Unaided balloon expulsion normally finishes within 1 minute. Expulsion over 60 seconds plus an abnormal rectoanal pressure difference best identifies an evacuation disorder — Harrison's Principles of Internal Medicine.
+> Current practice (not the book): Exam: a rectal balloon is normally expelled in 1 to 5 minutes. Now: within 1 minute; longer suggests an evacuation disorder. <span class="study-source-link">— Harrison 22e, p. 313, 2025</span>
 
 Order barium, scintigraphic, or magnetic resonance (MR) defecography for inconclusive manometry or suspected structural disease. It detects prolapse, rectocele, intussusception, or solitary rectal ulcer. If manometry is normal, measure transit via 48-hour scintigraphy, wireless capsule, or the **Hinton radiopaque-marker study**. Normal marker transit leaves ≤5 of 24 markers on day 5, and delayed transit never excludes an evacuation disorder.
 
@@ -364,9 +362,7 @@ Nonpharmacologic care works both first-line and alongside laxatives. Stop chroni
 
 Written booklets improved stroke bowel function at 6 months. A community whole-grain campaign cut laxative sales by 49%.
 
-Gradually raise **dietary fiber** to 20 to 35 g/day. Start at 3 to 4 g/day across meals to limit bloating. In a review of 6 RCTs (4 of soluble, 2 of insoluble fiber), soluble fiber improved global symptoms. Mixed fiber matched psyllium with less gas.
-
-> Current practice (not the book): Fiber supplementation carries a conditional recommendation. Psyllium is the only clearly effective supplement when taken with adequate fluid — AGA/ACG chronic idiopathic constipation guideline.
+Gradually raise **dietary fiber** to 20 to 35 g/day. Start at 3 to 4 g/day across meals to limit bloating. In a review of 6 RCTs (4 of soluble, 2 of insoluble fiber), soluble fiber improved global symptoms. Mixed fiber matched psyllium with less gas; for a single supplement choose psyllium, taken with enough fluid<span class="study-source-link"> (AGA/ACG, 2023)</span>.
 
 ### Food choices, fluids, and physical stimulation
 
@@ -435,7 +431,7 @@ In adult meta-analyses, **polyethylene glycol (PEG)** holds Level 1 (good) evide
 
 **Senna** increases luminal fluid and stimulates the myenteric plexus; mouse studies show no myenteric nerve damage. It proved safe at 20 mg daily for 6 months over age 80. Senna works well alone in weak sphincters and causes melanosis coli, while cascara adds 2.6 stools weekly.
 
-Bisacodyl (brush-border activation) and sodium picosulfate (bacterial activation) share the same active metabolite. Avoid phenolphthalein and castor oil. Bulk laxatives (psyllium, less-bloating methylcellulose, calcium polycarbophil) ease irritable bowel syndrome abdominal pain, limit diverticulitis flare-ups, and ease painful defecation with hemorrhoids. Bran tablets risk iron and calcium malabsorption, and all bulk agents risk impaction when fluids are low.
+Bisacodyl (brush-border activation) and sodium picosulfate (bacterial activation) share the same active metabolite; use them daily for 4 weeks or less, or as rescue<span class="study-source-link"> (AGA/ACG, 2023)</span>. Avoid phenolphthalein and castor oil. Bulk laxatives (psyllium, less-bloating methylcellulose, calcium polycarbophil) ease irritable bowel syndrome abdominal pain, limit diverticulitis flare-ups, and ease painful defecation with hemorrhoids. Bran tablets risk iron and calcium malabsorption, and all bulk agents risk impaction when fluids are low.
 
 **Discourage docusate sodium**, which lacks colonic motility effects even at 300 mg daily. Combined with danthron, it also increased incontinence.
 
@@ -445,9 +441,9 @@ Bisacodyl (brush-border activation) and sodium picosulfate (bacterial activation
 
 Polyethylene glycol needs no bacterial activation. It resolved impaction in 89% using 1 L (8 sachets) daily for 3 days. Magnesium salts have no clear chronic role, and magnesium citrate risks pseudo-obstruction. Monitor serum magnesium even with normal creatinine, and contraindicate long-term magnesium hydroxide in chronic kidney disease.
 
-Oral mineral oil lubricates stool. However, it risks **lipoid pneumonia** on aspiration and fat-soluble vitamin loss.
+Oral mineral oil lubricates stool. However, it risks **lipoid pneumonia** on aspiration and fat-soluble vitamin loss, so avoid it in older adults<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
-> Current practice (not the book): Use polyethylene glycol early with or after fiber. Use bisacodyl or sodium picosulfate short term (≤4 weeks) or as rescue therapy — AGA/ACG chronic idiopathic constipation guideline. Avoid oral mineral oil in older adults — AGS Beers Criteria.
+> Current practice (not the book): Exam: for regular use, polyethylene glycol only in high-risk people whose constipation resists milder, cheaper laxatives. Now: use it early, after a trial of fiber or together with fiber. <span class="study-source-link">— AGA/ACG, 2023</span>
 
 ### Rectal disimpaction and enemas
 
@@ -477,7 +473,7 @@ Recommended options include naldemedine (52% vs 35%, RR 1.51), naloxegol (42% vs
 | Naldemedine / naloxegol | PAMORAs for opioid constipation | RR 1.51 (52% vs 35%) / RR 1.43 (42% vs 29%) |
 | Methylnaltrexone | PAMORA for opioid constipation | Option for refractory opioid-induced constipation |
 
-> Current practice (not the book): For laxative-refractory opioid-induced constipation, recommend naldemedine or naloxegol and suggest methylnaltrexone — AGA opioid-induced constipation guideline.
+> Current practice (not the book): Exam: for opioid constipation that resists laxatives, naldemedine, naloxegol, alvimopan or methylnaltrexone; now: naldemedine or naloxegol, then methylnaltrexone; alvimopan is for ileus after abdominal surgery. <span class="study-source-link">— AGA, 2019; Harrison 22e, p. 98, 2025</span>
 
 ### Stepwise treatment regimens
 
@@ -617,7 +613,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-1"><summary>How do Hazzard's printed functional constipation criteria differ from Rome IV and Rome V?</summary>
 
-<strong>Rome IV/V (chronic constipation) require 3 months (onset ≥6 months, <3 spontaneous/week)</strong>, vs ≥12 weeks in 12 months (≤2/week); both need ≥2/6 features (>25%). (<a href="?chapter=87#p1354">p. 1354</a>)
+<strong>Hazzard's table requires ≥12 weeks in the last 12 months</strong>; Rome IV and V look at the last three months, with onset at least six months earlier; both need two or more of six features on >25% of occasions. (<a href="?chapter=87#p1354">p. 1354</a>)
 
 </details>
 
@@ -665,7 +661,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-9"><summary>Why must metoclopramide be time-limited in older adults, and how does Hazzard compare with current boxed-warning guidance?</summary>
 
-<strong>Irreversible tardive dyskinesia limits total use to ≤12 weeks</strong> (boxed warning); Hazzard allowed a 2-week holiday/dose reduction, which fails to reset cumulative exposure. (<a href="?chapter=87#p1361">p. 1361</a>)
+<strong>Hazzard avoids continuous use beyond 12 weeks because of tardive dyskinesia</strong>, with drug holidays or a lower dose where possible; the boxed warning now limits total use to 12 weeks, and a holiday does not reset it. (<a href="?chapter=87#p1361">p. 1361</a>)
 
 </details>
 

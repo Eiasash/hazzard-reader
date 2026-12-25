@@ -78,9 +78,9 @@ Hazzard lists **seven cardiac conditions** in which exercise training may be con
 - Acute pericarditis
 - Decompensated HF
 
-> Current practice (not the book): After acute myocardial infarction, start cardiac rehabilitation in hospital and continue it after discharge — Harrison 22e, p. 2126, 2025.
+In severe AS, evaluate the valve before any training: symptoms call for valve intervention, not an exercise test; when the patient reports none, a supervised exercise test can unmask them<span class="study-source-link"> (ESC/EACTS, 2025)</span>.
 
-> Current practice (not the book): Symptomatic severe aortic stenosis (gradient ≥40 mm Hg, velocity ≥4.0 m/s) calls for valve intervention, not exercise testing. If asymptomatic, exercise testing is recommended, because it can unmask symptoms or a fall in BP >20 mm Hg — European Society of Cardiology/European Association for Cardio-Thoracic Surgery (ESC/EACTS) valvular heart disease guideline, 2025.
+> Current practice (not the book): Exam: a recent myocardial infarction may be a contraindication to exercise training; now: start cardiac rehabilitation in hospital and continue it after discharge. <span class="study-source-link">— Harrison 22e, p. 2126, 2025</span>
 
 ### Hypertension and blood pressure response
 
@@ -88,9 +88,7 @@ Over 80% of hypertensive adults ≥60 take antihypertensives, and >30% aged ≥8
 
 Limited data suggest low-to-moderate activity may lower BP more than vigorous exercise; even light Tai chi or more daily walking can lower BP. Combining weight loss with exercise lowers BP even more than exercise alone.
 
-In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall. However, reductions were smaller and not significant for systolic BP in adults >50 years and for both in hypertension. Use low-to-moderate resistance loads and **avoid the Valsalva maneuver** to prevent excessive BP spikes.
-
-> Current practice (not the book): In Israel, drug treatment at ages 65–79 starts at an office BP of 140/90 mm Hg or more and aims below 130/80 mm Hg if tolerated. Physical activity adapted to ability is part of treatment at every age — Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026.
+In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall. However, reductions were smaller and not significant for systolic BP in adults >50 years and for both in hypertension. Use low-to-moderate resistance loads and **avoid the Valsalva maneuver** to prevent excessive BP spikes. In Israel, drug treatment at ages 65–79 starts at an office BP of 140/90 mm Hg or more<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>. The target is below 130/80 mm Hg if tolerated, and activity adapted to ability is part of treatment at every age<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a>; O'Connor et al. (HF-ACTION), <em>JAMA</em>, 2009; European Society of Cardiology peripheral arterial guideline, 2024</p>
 
@@ -120,7 +118,7 @@ Youth exercise may raise peak bone mass (~30% thicker dominant-arm humeral corte
 
 Prospective cohorts suggest ~50% lower hip fracture risk in the top activity quintile. Walking and standing both show dose–response reductions in fracture risk. An 11-trial pooled analysis found ~50% fewer total and ~40% fewer vertebral fractures, though the authors urged caution because publication bias was likely. The 12-year Erlangen study of 137 osteopenic women found fewer fractures without statistical significance.
 
-> Current practice (not the book): For osteoporosis, prescribe a multicomponent program with progressive resistance, balance, back-extensor strengthening, and impact or ground-reaction forces (BHOF Clinician's Guide). High-impact activities such as jumping are not recommended for people with vertebral osteoporosis (ICFSR consensus). Avoid extreme, end-range spinal flexion or rotation, especially when loaded; slow, controlled twisting with the spine supported is acceptable (BHOF Clinician's Guide).
+In osteoporosis, combine progressive resistance, balance, and back-extensor exercises with impact loading<span class="study-source-link"> (BHOF, 2022)</span>. With vertebral osteoporosis, avoid jumping<span class="study-source-link"> (ICFSR, 2025)</span> and extreme bending or twisting of the spine, especially under load<span class="study-source-link"> (BHOF, 2022)</span>.
 
 ### Cancer risk and survivorship
 
@@ -130,9 +128,7 @@ Prospective cohorts suggest ~50% lower hip fracture risk in the top activity qui
 | Colon cancer | Relative risk 0.4–0.9 | Prediagnosis activity: −25% colon-cancer, −26% all-cause mortality; postdiagnosis: −24% to −39% all-cause mortality |
 | Breast cancer | **15%–20%** overall reduction. Postmenopausal risk drops 20%–80%. | Exercise is associated with better physical function and fewer treatment side effects |
 
-After cancer diagnosis, exercise is associated with better surgical outcomes, fewer treatment side effects, and better function and psychological health.
-
-> Current practice (not the book): With primary or metastatic bone involvement, **avoid high-impact and high-intensity loading** because of fracture risk — International Conference on Frailty and Sarcopenia Research (ICFSR) consensus (Izquierdo et al.), 2025.
+After cancer diagnosis, exercise is associated with better surgical outcomes, fewer treatment side effects, and better function and psychological health. With primary or metastatic bone cancer, **avoid high-impact and high-intensity exercise** because of the fracture risk<span class="study-source-link"> (ICFSR, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=54#p810">Hazzard pp. 810–811</a>; Bone Health and Osteoporosis Foundation (BHOF) Clinician's Guide, 2022; ICFSR consensus (Izquierdo et al.), 2025</p>
 
@@ -172,9 +168,7 @@ Vigorous exertion transiently increases sudden cardiac death during exercise, es
 
 ### Diabetes precautions
 
-In diabetes, insulin sensitivity stays improved for **24–48 hours** after vigorous exercise, causing delayed hypoglycemia risk (mainly with insulin or secretagogues).
-
-> Current practice (not the book): In type 1 diabetes, delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones. Take carbohydrate before exercising if glucose is below 5.0 mmol/L (90 mg/dL). [Harrison 22e, p. 3206]
+In diabetes, insulin sensitivity stays improved for **24–48 hours** after vigorous exercise, causing delayed hypoglycemia risk (mainly with insulin or secretagogues). In type 1 diabetes, delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones, and give carbohydrate first if it is below 5.0 mmol/L (90 mg/dL)<span class="study-source-link"> (Harrison 22e, p. 3206, 2025)</span>.
 
 Ensure meticulous foot care and supportive, well-fitted footwear. Patients with **proliferative retinopathy** should avoid anaerobic (isometric) exercise such as power lifting, because the Valsalva maneuver raises ocular and systemic pressure.
 
@@ -182,11 +176,9 @@ Ensure meticulous foot care and supportive, well-fitted footwear. Patients with 
 
 Routine pre-exercise stress testing for all adults >60 is costly and unsupported. Asymptomatic individuals starting moderate exercise do not require routine stress testing. Follow **"start low and go slow"** and review medications beforehand.
 
-Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it.
+Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it. Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>.
 
-> Current practice (not the book): Antihypertensives, insulin, sulfonylureas, and diuretics may need dose adjustment. Because beta-blockers blunt heart rate, judge intensity by perceived exertion (Borg scale), not by heart rate — ICFSR consensus (Izquierdo et al.).
-
-> Current practice (not the book): Screening uses activity level, symptoms, and cardiovascular, metabolic, or renal disease, not risk-factor counts. Inactive patients with these conditions or symptoms need medical clearance first. Chronic kidney disease (CKD) targets ≥150 minutes/week as tolerated — Kidney Disease: Improving Global Outcomes (KDIGO) CKD guideline, 2024.
+> Current practice (not the book): Exam: no screening for an asymptomatic person starting moderate exercise. Now: medical clearance first for an inactive person with cardiovascular, metabolic or kidney disease, even without symptoms. <span class="study-source-link">— ACSM, 2015; ICFSR, 2025</span>
 
 **Algorithm — pre-exercise safety screening and diabetes precautions (p. 809, 813–814)**
 
@@ -201,7 +193,7 @@ no: Asymptomatic adults starting moderate exercise need no routine stress test; 
 
 ## Exercise Prescription, Progression, and Adherence
 
-Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) span four complementary domains. For frequent fallers or mobility-limited patients, balance exercises include progressively narrower stances, dynamic movements (tandem walk, circle turns), heel and toe stands, and standing with eyes closed.
+Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) span four complementary domains. For frequent fallers or mobility-limited patients, aerobic exercise alone is not enough: combine strength training with balance exercises<span class="study-source-link"> (World Falls Guidelines, 2022)</span>, such as progressively narrower stances, dynamic movements (tandem walk, circle turns), heel and toe stands, and standing with eyes closed.
 
 **Older adult exercise prescription targets by domain**
 
@@ -212,7 +204,7 @@ Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a
 | Flexibility | Sustained static stretches, ≥2 days/week | Cover major muscle groups at moderate intensity |
 | Balance | Progressive stance, gait, and sensory challenges | Narrowing base; tandem walk or circle turns; heel or toe stands; eyes closed |
 
-> Current practice (not the book): Bouts of any duration now count. Adults ≥65 need multicomponent balance-strength training ≥3 days/week. Use Borg Rating of Perceived Exertion (6–20 scale: 12–14 aerobic, 15–18 resistance) when heart rate is blunted — WHO guidelines (Bull et al.), 2020; ICFSR consensus (Izquierdo et al.), 2025.
+> Current practice (not the book): Exam: moderate activity in bouts of at least 10 minutes; balance exercises for frequent fallers. Now: bouts of any length count; balance and strength training on 3 or more days a week for everyone from 65. <span class="study-source-link">— WHO, 2020</span>
 
 ### Modifications for frailty and adherence
 
@@ -276,8 +268,8 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 | 7% weight loss | Diabetes Prevention Program lifestyle target with exercise (ages 60–85) | — |
 | 1%–3% (up to 5%) | Average (maximum) bone mineral density (BMD) gain with exercise in postmenopausal women versus controls | — |
 | 24–48 hours | Raised insulin sensitivity after vigorous exercise: delayed hypoglycemia window in diabetes | — |
-| >14 mmol/L (250 mg/dL) | Delay exercise in diabetes if glucose is this high with ketones | — |
-| <5.0 mmol/L (90 mg/dL) | Take carbohydrate before exercise if on insulin or a secretagogue | — |
+| >14 mmol/L (250 mg/dL) | Delay exercise in type 1 diabetes if glucose is this high with ketones | — |
+| <5.0 mmol/L (90 mg/dL) | Take carbohydrate before exercise in type 1 diabetes | — |
 | RPE 12–14; 15–18 | Borg rating of perceived exertion (RPE, 6–20 scale) for aerobic / resistance work when beta-blockers blunt heart rate | — |
 | 30% of sedentary | Overall sudden-death risk of active men relative to sedentary men | — |
 

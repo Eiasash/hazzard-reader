@@ -142,9 +142,7 @@ no: Practice deprescribing or avoid adding low-value supplements to prevent harm
 
 Vitamin D is a fat-soluble vitamin. It supports bone health, serum calcium and phosphate balance, and inflammation modulation. Older adults face deficiency from indoor living, lower skin synthesis, and reduced intake.
 
-Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in Chapter 43. Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
-
-> Current practice (not the book): From age 65, the Israeli Ministry of Health advises getting enough vitamin D from food or supplements, and adding a supplement when it is deficient. UK advice is 10 micrograms (400 international units [IU]) daily all year for people who are frail, housebound, or in a care home. From age 75, empiric daily vitamin D may lower mortality (trial average about 900 IU, or 23 micrograms), without routine 25-hydroxyvitamin D testing<span class="study-source-link"> (Endocrine Society, US guideline, 2024)</span>. For osteoarthritis (OA), evidence of benefit is mostly low quality — Israeli Ministry of Health, 2023; UK Department of Health and Social Care advice (NHS), 2020.
+Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in Chapter 43. Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency. Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient<span class="study-source-link"> (Israeli Ministry of Health, 2023)</span>. From age 75, daily vitamin D may lower mortality and needs no blood test first<span class="study-source-link"> (Endocrine Society, 2024)</span>.
 
 Magnesium is an enzymatic cofactor sold as citrate, oxide, or chloride. Older adults face deficiency from poor intake and reduced intestinal absorption. **Serum magnesium poorly reflects intracellular or bone stores**, where most body magnesium resides. Status is therefore hard to assess.
 
@@ -159,7 +157,7 @@ Eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) are marine omega-3 fa
 - Dose, duration, and endpoints
 - Placebo type (olive versus mineral oil)
 
-Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit. Fish oil is inexpensive with few interactions. Doses to consider are 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
+Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit. Fish oil is inexpensive with few interactions, but high doses may raise the risk of atrial fibrillation<span class="study-source-link"> (MHRA, 2024)</span>. Doses to consider are 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
 
 **Omega-3 trials, regimens, and key clinical findings**
 
@@ -172,7 +170,7 @@ Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular
 
 For depression, formulations with at least 60% EPA relative to DHA appear most effective. However, debate continues, and monotherapy trials remain inconclusive against antidepressants. In rheumatoid arthritis, fish oil eases tender joints and morning stiffness. It also reduces **nonsteroidal anti-inflammatory drug (NSAID)** use.
 
-> Current practice (not the book): The UK National Institute for Health and Care Excellence (NICE) advises against omega-3 products to prevent cardiovascular disease, except icosapent ethyl added to a statin when triglycerides are raised. High-dose fish oil is associated with a higher risk of atrial fibrillation than placebo. In people with cardiovascular disease or its risk factors, the risk was highest at 4 g/day. For OA, pooled trials found only small gains in pain and function — NICE guideline NG238, 2023; UK Medicines and Healthcare products Regulatory Agency (MHRA), 2024.
+> Current practice (not the book): Exam: consider fish oil, 1000 to 2000 mg/day of EPA plus DHA, to prevent cardiovascular disease. Now: do not; only icosapent ethyl, added to a statin when triglycerides stay raised, lowers the risk. <span class="study-source-link">— NICE, 2023; Harrison 22e, p. 2100, 2025</span>
 
 ### Coenzyme Q10
 
@@ -184,7 +182,7 @@ The 2014 Q-SYMBIO RCT studied moderate-to-severe **heart failure with reduced ej
 
 CoQ10 has also been studied in hypertension, diabetes, obesity, migraine, Parkinson disease, and kidney disease. Available data across these conditions remain limited and heterogeneous.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p332">Hazzard p. 332, 334</a>; Harrison 22e, pp. 3926, 3934; vitamin D from age 75: Demay et al. 2024; osteoarthritis: Zhang et al. 2025 (vitamin D), Deng et al. 2023 (omega-3)</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p332">Hazzard p. 332, 334</a>; Harrison 22e, pp. 3926, 3934; vitamin D from age 75: Demay et al. 2024</p>
 
 ## Memory, joint, and mood supplements
 
@@ -212,7 +210,7 @@ The guideline-supported use is **biopsy-proven, nondiabetic NASH**. Here, 2018 h
 
 Glucosamine and chondroitin are naturally occurring proteoglycan substrates with low toxicity. However, OA trials conflict due to study design, bias, and sulfate versus hydrochloride forms. The 2019 American College of Rheumatology (ACR)/Arthritis Foundation guideline recommended against both for hand, hip, and knee OA. It made **one conditional exception for chondroitin sulfate in hand OA** (800 mg/day trial).
 
-> Current practice (not the book): NICE advises against glucosamine for OA. European hand-OA guidance lists chondroitin sulfate for symptom relief. The American College of Rheumatology<span class="study-source-link"> (2026 update of its 2019 ACR/Arthritis Foundation guideline)</span> reversed its own hand-OA exception and now strongly recommends against glucosamine, chondroitin and their combination for knee, hip and hand OA<span class="study-source-link"> (separate from NICE NG226, 2022, and the European Alliance of Associations for Rheumatology hand-OA recommendations, 2018)</span>.
+> Current practice (not the book): Exam: no glucosamine or chondroitin for osteoarthritis, except chondroitin for the hand, a conditional recommendation. Now: strongly against both, for the hand as well as the knee and hip. <span class="study-source-link">— ACR, 2026</span>
 
 ### S-adenosylmethionine
 
@@ -236,9 +234,9 @@ Two trials enrolled adults aged 55 and older. Taking 2 mg nightly (1 to 2 hours 
 
 ### Melatonin dosing and safety
 
-For older adults, **starting immediate-release melatonin at 0.3 to 2 mg** 1 hour before bedtime is suggested. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target. Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting.
+For older adults, **starting immediate-release melatonin at 0.3 to 2 mg** 1 hour before bedtime is suggested. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target. Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting. Avoid melatonin with fluvoxamine, which raises melatonin exposure 17-fold, and in hepatic impairment<span class="study-source-link"> (Circadin label, European Medicines Agency)</span>.
 
-> Current practice (not the book): Cognitive behavioral therapy for insomnia (CBT-I) is first-line for chronic insomnia at any age. Fast-release melatonin and ramelteon are not recommended; prolonged-release melatonin (2 mg) can be used for up to 3 months from age 55. Avoid melatonin with fluvoxamine (raises melatonin exposure 17-fold) and in hepatic impairment. Most melatonin gummies tested were mislabeled — European Insomnia Guideline, 2023; Circadin product information, European Medicines Agency.
+> Current practice (not the book): Exam: immediate-release melatonin, 0.3 to 2 mg, 1 hour before bedtime. Now: cognitive behavioral therapy for insomnia first; then prolonged-release melatonin from age 55, for up to 3 months, not the immediate-release form. <span class="study-source-link">— European Insomnia Guideline, 2023</span>
 
 ### Valerian
 
@@ -248,7 +246,7 @@ A 2020 systematic review analyzed 60 studies, with a 10-RCT subgroup meta-analys
 
 Typical dosing is 300 to 900 mg extract (0.8% valerenic acid) or 2 to 3 g dried root tea. Take it 30 minutes to 2 hours before bed. **Valerian requires several weeks for full effect** and is non-habit forming without withdrawal or psychomotor impairment. Use caution in severe liver disease.
 
-> Current practice (not the book): Plant-based remedies such as valerian are not recommended for insomnia — European Insomnia Guideline, 2023.
+> Current practice (not the book): Exam: valerian could be a safe and effective herb for sleep; now: herbal remedies, valerian included, are not recommended for insomnia. <span class="study-source-link">— European Insomnia Guideline, 2023</span>
 
 ### Black cohosh
 
@@ -296,9 +294,7 @@ Older-adult RCTs spanned community and long-term care settings, typically 1 to 3
 
 A 12-study meta-analysis evaluated 912 older adults, roughly 70% cognitively impaired. Yoga improved memory, executive function, attention, and processing speed. Neuroimaging also shows thicker gray matter in long-term practitioners.
 
-For chronic low back pain, a 2017 Cochrane review showed small-to-moderate functional gains at 3 and 6 months. Accordingly, the 2017 **American College of Physicians (ACP) guideline** strongly recommended yoga as an initial nonpharmacologic treatment.
-
-> Current practice (not the book): Yoga is also one of the exercise options for knee OA, where trials show small to moderate gains in pain and function — EULAR, 2023.
+For chronic low back pain, a 2017 Cochrane review showed small-to-moderate functional gains at 3 and 6 months. Accordingly, the 2017 **American College of Physicians (ACP) guideline** strongly recommended yoga as an initial nonpharmacologic treatment. Yoga is also a conditionally recommended option for knee OA<span class="study-source-link"> (ACR, 2026)</span>.
 
 ### Yoga safety and referral
 
@@ -317,8 +313,6 @@ Stroke-prevention data remain mixed. However, growing evidence supports tai chi 
 - Cognition (normal and MCI)
 - Knee OA and chronic neck or back pain
 
-> Current practice (not the book): Tai chi is one of the exercise options for knee and hip OA; trials in knee OA show small to moderate gains in pain and function — EULAR, 2023.
-
 Systematic reviews (153 RCTs in 2014; 256 RCTs in 2019) confirm safety even for frail older adults. Inactive heart-failure controls experienced more serious adverse events than tai chi participants.
 
 Community programs, often Yang style, typically meet twice weekly for 3 to 6 months. Medically complex adults should observe a class first and choose clinically trained instructors. Tai chi thus serves as a safe **"gateway exercise"** for sedentary older adults.
@@ -330,8 +324,6 @@ Community programs, often Yang style, typically meet twice weekly for 3 to 6 mon
 Clinical programs include **mindfulness-based stress reduction (MBSR)**, an 8-week secular program. Another program is mindfulness-based cognitive therapy (MBCT) for recurrent major depression. Meditation-based interventions (MBIs) are safe adjuncts for anxiety, depression, and cancer-related symptoms. A 2020 meta-analysis showed cancer anxiety reductions lasting at least 6 months.
 
 Meta-analyses in hypertension show blood-pressure reductions of 7 mm Hg systolic and 4 mm Hg diastolic. These drops are striking over age 70. However, trials often have small samples and variable adherence.
-
-> Current practice (not the book): The World Health Organization (WHO) made no recommendation on MBSR for chronic primary low back pain. Benefits and harms were equivocal — WHO, 2023.
 
 **Algorithm — selecting a safe mind-body modality for an older adult (p. 338)**
 
@@ -363,9 +355,7 @@ Nonserious musculoskeletal soreness was common and warrants upfront discussion. 
 
 Its strongest evidence is for chronic pain. A 2018 individual participant data meta-analysis evaluated 39 trials (N = 20,827). Benefits exceeded placebo and persisted over time in chronic musculoskeletal, headache, and OA pain. A typical course is 12 to 15 treatments over 6 to 8 weeks.
 
-Non-pain trials face sham-control challenges. Still, adding acupuncture to **stroke rehabilitation** may improve balance, spasticity, strength, and well-being. Internal medicine guidance also notes possible adjunctive value for chemotherapy-induced nausea and vomiting, cancer pain, and allergic rhinitis.
-
-> Current practice (not the book): For chronic primary low back pain, WHO conditionally recommends acupuncture, SMT, massage, structured exercise, and cognitive behavioral therapy, and conditionally recommends against routine opioids, traction, transcutaneous electrical nerve stimulation, and lumbar braces. For OA, NICE advises against acupuncture, because trials, mostly in knee OA, showed a lack of benefit — WHO, 2023; NICE NG226, 2022.
+Non-pain trials face sham-control challenges. Still, adding acupuncture to **stroke rehabilitation** may improve balance, spasticity, strength, and well-being. Internal medicine guidance also notes possible adjunctive value for chemotherapy-induced nausea and vomiting, cancer pain, and allergic rhinitis. For chronic low back pain, acupuncture may be offered beside exercise, spinal manipulation, massage, and cognitive behavioral therapy<span class="study-source-link"> (WHO, 2023)</span>. For OA guidelines disagree: NICE advises against acupuncture<span class="study-source-link"> (NICE, 2022)</span>, while the American College of Rheumatology conditionally recommends it<span class="study-source-link"> (ACR, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=24#p340">Hazzard p. 340–341</a>; Harrison 22e, p. 3927</p>
 

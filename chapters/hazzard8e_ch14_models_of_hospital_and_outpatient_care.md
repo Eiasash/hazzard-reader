@@ -54,6 +54,10 @@ Geriatrics models of care are standard approaches to the care of older adults. T
 
 *TABLE 14-1 ■ KEY COMPONENTS TO SUCCESSFUL GERIATRIC BEST PRACTICE MODELS*
 
+| |
+|---|
+| 1. Enable older adults to remain safely at home<br>2. Prevent functional disability<br>3. Preserve patient quality of life<br>4. Respect patient values, preferences and goals<br>5. Consider patient safety<br>6. Address the needs of family caregivers<br>7. Appreciate and address patient’s psychosocial needs |
+
 address the needs of populations of vulnerable older adults. Many were developed in response to common challenges of older patients (eg, functional decline or new onset of delirium during an acute illness). Most models are set within a single context of care (eg, the hospital or the clinic setting). Some models continue care beyond a single setting. Most models provide key screens and assessments for patients, as well as appropriate interventions in response to the unique needs of each individual. Models of care require interdisciplinary team members who work together as opposed to health professionals who work independently. Models are commonly targeted to address a vulnerable patient population during a specific context of care.
 
 We will highlight a few important aspects to choosing a geriatrics model. First is to clearly define the local problem or challenge which you are trying to solve. This will require you to tell the story of the challenge in care and the implications for individuals. You likewise will need to describe the scope of the problem and implications for older adults and the costs. Second is to get support from key leaders and stakeholders because they are critical in efforts to improve care. Third in choosing a model is finding one that has good evidence that it will work. We will describe the outcomes of various models later in this chapter. Next is knowing if the model is feasible in your setting. This means that you have the team and the resources to implement and sustain the program. Fourth is getting input from older adults and their family caregivers to guide choosing the model. Lastly is the ability to measure if the model will make a difference.
@@ -73,6 +77,14 @@ Quality improvement projects and geriatrics practice models each identify a clin
 ![Table 14-2](hazzard8e_ch14_table-14-2_p192.webp)
 
 *TABLE 14-2 ■ KEY FEATURES OF STRATEGIES TO IMPROVE CARE FOR OLDER PATIENTS*
+
+| | PRIMARY GOAL | FUNDING REQUIRED | IRB REVIEW | OUTCOMES |
+|---|---|---|---|---|
+| **Quality improvement** | Change performance | Hospital or health system quality department or patient safety department | Protection of participants is essential; IRB exemption is required | How the relevant outcomes change over time |
+| **Geriatrics models** | Change performance for a unique population in the context of their care | Grants or philanthropy support initially, then incorporated in yearly budgets | Protection of participants is essential; IRB exemption is required to record and share outcomes | Predetermined outcomes change over time and unique lessons learned |
+| **Research** | Discovery of new knowledge | Grant support or organizational support | Systematic investigations require IRB review | Predetermined clinical outcomes compared to nontreatment group |
+
+IRB, institutional review board.
 
 <a id="p193"></a>**[p. 193]**
 
@@ -97,6 +109,11 @@ Trying to deploy a model that could save money in a fee for service payment syst
 ![Table 14-3](hazzard8e_ch14_table-14-3_p193.webp)
 
 *TABLE 14-3 ■ EXAMPLES OF GERIATRIC MODELS OF CARE IN THE SETTING OF DIFFERENT PAYMENT SYSTEMS*
+
+| GERIATRIC MODEL | MEDICARE FEE FOR SERVICE | MEDICARE VALUE-BASED PURCHASING (EG, ACCOUNTABLE CARE ORGANIZATION—ACO) | MEDICARE HMO |
+|---|---|---|---|
+| **Acute Care for Elders** | Payment to the hospital is based on the diagnosis-related group (DRG). | Payment to the hospital will be based on the DRG; however, if overall costs for a group of patients are lower than predicted, savings may be shared with the ACO based on quality measures achieved. | Payment to hospital within a network based on DRG and reviewed by HMO. |
+| **GRACE model** | Beneficiaries will not have access to this model and may hence use more acute-care (hospital and emergency department) services. | Beneficiaries may use more prevention/care coordination services to avoid hospitalization and decrease costs. Savings are shared between Medicare and the ACO. | Beneficiaries may use more prevention/care coordination services to avoid hospitalization and decrease costs to the HMO. |
 
 <a id="p194"></a>**[p. 194]**
 
@@ -135,6 +152,28 @@ The Mobile Acute Care of the Elderly (MACE) model consists of a mobile interdisc
 ![Table 14-4](hazzard8e_ch14_table-14-4_p196.webp)
 
 *TABLE 14-4 ■ GERIATRIC MODELS OF CARE (CONTINUED)*
+
+| MODEL OF CARE | GOAL | KEY COMPONENTS | FINDINGS THAT SUPPORT THIS INTERVENTION |
+|---|---|---|---|
+| **HOSPITAL-BASED MODELS** | | | |
+| Acute Care for Elders (ACE) | Lessen the chance of functional decline for hospitalized older adults | • Interdisciplinary team assessment and care<br>• Prepared environment<br>• Early planning to go home<br>• Medical care review (using ACE Tracker report) | • Less disability<br>• Decreased falls<br>• Shorter hospital length of stay<br>• Reduction in total hospital costs<br>• Reduced mortality |
+| NICHE<br>https://nicheprogram.org | Prepare nursing staff in care of older adults<br>Train a cohort of geriatric resource nurses to become experts for other nursing staff | • Nursing skills and competencies<br>• Promotes geriatric quality of care<br>• Patient safety across the care continuum<br>• Benchmarking service | • Improved clinical quality at multiple NICHE sites:<br>◦ Improved patient satisfaction<br>◦ Decreased falls<br>◦ Decreased use of high-risk medications<br>◦ Improved use of senior friendly protocols<br>◦ Improved cultural competency<br>◦ Improved care for older patients who developed delirium during hospital care |
+| AGS CoCare:<br>Hospital Elder Life Program<br>https://help.agscocare.org | Lessen the chance of new development of delirium in hospital | • Screening of vulnerable older patients at risk for delirium<br>• Trained and supervised volunteers deploying protocols | • Decreased delirium<br>• Decreased readmissions to hospital<br>• Decreased rate of hospital falls<br>• Decreased hospital length of stay<br>• Decreased sitter use |
+| VA-Based STRIDE Program<br>https://www.research.va.gov/research_in_action/STRIDE-program-to-keep-hospitalized-Veterans-mobile.cfm | Maintain musculoskeletal strength and mobility of hospitalized older adults | • Early gait and balance assessment<br>• Supervised ambulation | • Participants are less likely to be discharged to a skilled nursing facility<br>• Safe and feasible intervention |
+| AGS CoCare: Ortho<br>https://ortho.agscocare.org | Improved the perioperative care of older adults with hip fractures | • Trained physicians and advanced practitioners to co-manage hospitalized older adults with the orthopedic team during the perioperative period | • Shorter time to surgery<br>• Reduced length of stay<br>• Decreased re-hospitalization<br>• Lower complication rates<br>• Lower mortality<br>• Institutional cost savings |
+| ACS Geriatric Surgery Verification Program<br>https://www.facs.org/quality-programs/geriatric-surgery | This program sets standards to improve geriatric surgical care | • Evidence-based principles of geriatric care to optimize perioperative care for older adults | • Better management of medications<br>• Geriatric friendly rooms<br>• Establishing goals of care<br>• Discharge planning coordination<br>• Effective transitions of care |
+| Duke Perioperative Optimization of Senior Health (POSH)<br>https://medicine.duke.edu/divisions/geriatrics/patient-care/duke-perioperative-optimization-senior-health | Interdisciplinary approach for preoperative assessment | • Coordinate the expertise of geriatrics, general surgery, and anesthesia teams | • Management of multimorbidity<br>• Reduction of polypharmacy<br>• Encourage mobility<br>• Emphasis on nutrition<br>• Delirium prevention |
+| **COMMUNITY-BASED MODELS** | | | |
+| Program of All-Inclusive Care for the Elderly (PACE)<br>https://www.medicaid.gov/medicaid/long-term-services-supports/pace/programs-all-inclusive-care-elderly-benefits/index.html | Comprehensive primary care for individuals age 55 and older | • Day health center<br>• Medical care<br>• Nursing services<br>• Therapy<br>• Meals<br>• Personal care<br>• Social worker | • Lower rates of hospital use<br>• Lower rates of nursing home use<br>• Higher use of adult day care services<br>• Better reported health status<br>• Lower rates of emergency department use |
+| Stopping Elderly Accidents, Death and Injuries (STEADI)<br>https://www.cdc.gov/steadi/index.html | Fall prevention initiative | • Coordinated care plan<br>• Screen patients at risk for falls<br>• Assess modifiable risk factors for falls<br>• Reduce risk factors | • Reduced falls<br>• Improve health outcomes<br>• Reducing health care expenditures |
+| Strategies to Reduce Injuries and Develop Confidence in Elders (STRIDE) Program<br>https://www.stride-study.org | Multifactorial intervention risk assessment and individualized plans administered by trained nurses | • Assesses risk factors for falls<br>• Deploys standardized protocols | • Significantly lower rate of a first adjudicated serious fall injury |
+| GRACE Program<br>http://graceteamcare.indiana.edu/home.html. | Improve quality of care for low-income seniors in the community | • Medical and psychosocial evaluation<br>• Medication review<br>• Functional assessment<br>• Advance directives | • Reduced acute care utilization.<br>• Fewer ED visits |
+| UCLA Dementia Care Program<br>https://www.uclahealth.org/dementia/about-us | Health system–based comanagement model for patients with Alzheimer disease and related dementias (ADRDs) | • Maximize patient function<br>• Minimize caregiver burnout<br>• Reduce unnecessary costs through improved care | • Improved quality care<br>• Lower-cost expenditures<br>• Better clinical outcomes |
+| Gerofit<br>https://www.va.gov/GERIATRICS/pages/gerofit_Home.asp | Exercise and health-promotion program for older veterans | • Targets older adults at risk for functional decline with chronic medical problems | • Improved health and mental and physical function<br>• Delayed need for institutional care<br>• Lower mortality |
+| **HOME CARE MODELS OF CARE** | | | |
+| Home-Based Primary Care (HBPC)<br>https://www.va.gov/GERIATRICS/pages/Home_Based_Primary_Care.asp | Primary care and care coordination at home | • Geriatrician, nurse practitioner (NP), and social worker working together<br>• Periodic follow-up | • Studies demonstrate improved quality of life without added cost |
+| Independence at Home<br>https://innovation.cms.gov/innovation-models/independence-at-home | Primary care and care coordination at home for frail older adults | • Assessment 24–72 hours of hospital discharge<br>• NP<br>• Home health agency | • Decrease in the use of hospital resources |
+| Community Aging in Place Advancing Better Living for Elders (CAPABLE)<br>https://nursing.jhu.edu/faculty_research/research/projects/capable/index.html | Help older adults remain in their homes longer | • Nursing care assessment<br>• Occupational therapy assessment<br>• Handyman for home repairs based on above | • Improve ADLs and IADLs<br>• Improved quality of life<br>• Lower hospitalization rates<br>• Reduction in fall rates |
 
 *[Editorial note: In Table 14-4 (p. 196), the outpatient STRIDE row lists "Significantly lower rate of a first adjudicated serious fall injury"; however, the chapter text on p. 202 states that the cluster-randomized trial "did not show a significant lower rate of a first adjudicated serious fall injury."]*
 

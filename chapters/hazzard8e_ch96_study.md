@@ -194,7 +194,7 @@ Factor V Leiden (3- to 5-fold, up to) | 5 | p. 1516
 Malignancy (4- to 7-fold, up to) | 7 | p. 1516
 ```
 
-> Current practice (not the book): For most patients with thrombotic APS, warfarin (INR 2–3) is preferred over DOACs, and DOACs are not used after arterial thrombosis — Harrison 22e p. 2446, 2025. The 2023 classification criteria score weighted clinical domains (including a hematologic domain) plus laboratory domains — ACR/EULAR (Barbhaiya et al.), 2023.
+In thrombotic APS, warfarin (INR 2–3) is preferred over a DOAC for most patients<span class="study-source-link"> (Harrison 22e, p. 2446, 2025)</span>. Do not use a DOAC after an arterial thrombosis<span class="study-source-link"> (Harrison 22e, p. 2446, 2025)</span>.
 
 ### Clinical presentation and chronic sequelae
 
@@ -234,7 +234,7 @@ yes: Perform compression US first, if negative check D-dimer and repeat US in 1 
 no: Measure D-dimer first, negative excludes DVT, positive requires compression US (p. 1517)
 ```
 
-> Current practice (not the book): ADJUST-DVT (2026) paired the Wells score with age-adjusted D-dimer (age × 10 µg/L at ≥50 years, 500 µg/L assay). It excluded DVT with 0% 3-month failures and tripled negative results at ≥75 years — Righini et al., JAMA, 2026.
+> Current practice (not the book): Exam: in suspected DVT, the age-adjusted D-dimer cutoff is still being validated and not yet in clinical use. Now: the same cutoff as in PE also rules out DVT when the Wells score says DVT is unlikely. <span class="study-source-link">— JAMA, 2026</span>
 
 ### Diagnosis of pulmonary embolism
 
@@ -267,9 +267,7 @@ Uncomplicated DVT is usually treated safely at home unless comorbidities, bleedi
 
 Fixed-dose SC UFH (333 U/kg load, then 250 U/kg every 12 hours) is a less common alternative. **LMWH** provides weight-based SC dosing without routine monitoring. Compared with UFH, LMWH reduces thrombotic complications, major bleeding, and mortality, though it is renally cleared.
 
-**Warfarin** requires parenteral UFH or LMWH overlap to reach a target international normalized ratio (INR) of 2.0–3.0. Continue overlap for at least 5 days AND until INR remains `>2.0` for at least 24 hours.
-
-> Current practice (not the book): Routine warfarin loading doses are not recommended because they may increase bleeding without faster clot protection. Consider lower starting and maintenance doses in older or debilitated adults — Coumadin (warfarin) prescribing information, Bristol-Myers Squibb, 2011.
+**Warfarin** requires parenteral UFH or LMWH overlap to reach a target international normalized ratio (INR) of 2.0–3.0. Continue overlap for at least 5 days AND until INR remains `>2.0` for at least 24 hours. Do not give a loading dose: it can increase bleeding and does not protect faster<span class="study-source-link"> (warfarin label, 2026)</span>. Consider a lower starting and maintenance dose in elderly or debilitated patients<span class="study-source-link"> (warfarin label, 2026)</span>.
 
 Across VTE trials, **DOACs** outperform warfarin in adults aged ≥75 years. They reduced VTE recurrence (relative risk [RR] 0.55, 95% confidence interval [CI] 0.38–0.82). Major bleeding also fell (RR 0.39, 95% CI 0.17–0.90).
 
@@ -282,9 +280,9 @@ Across VTE trials, **DOACs** outperform warfarin in adults aged ≥75 years. The
 | Dabigatran (thrombin inhibitor) | 150 mg twice daily after 5 d parenteral therapy | Avoid if CrCl `<30 mL/min` |
 | Edoxaban (FXa inhibitor) | 60 mg daily after 5 d parenteral therapy | Reduce to 30 mg daily if CrCl 15–50 mL/min; avoid if `<15 mL/min`. The Savaysa label also reduces the dose to 30 mg once daily at body weight of 60 kg or less |
 
-> Current practice (not the book): After ≥6 months of VTE therapy, reduced-dose apixaban (2.5 mg twice daily) or rivaroxaban (10 mg daily) prevents recurrence — Eliquis and Xarelto prescribing information, 2026. Prefer DOACs or LMWH in cancer VTE — ASH (Lyman et al.), 2021; hold DOACs perioperatively without routine bridging — PAUSE (Douketis et al.), 2019.
+After 6 months of full-dose treatment, the dose for long-term prevention can be lowered to apixaban 2.5 mg twice daily or rivaroxaban 10 mg once daily<span class="study-source-link"> (Harrison 22e, p. 953, 2025)</span>. In cancer-associated VTE, use a DOAC or LMWH<span class="study-source-link"> (ASH, 2021)</span>. When a DOAC is stopped for elective surgery, do not bridge with heparin<span class="study-source-link"> (JAMA Intern Med, 2019)</span>.
 
-Systemic thrombolysis is reserved for acute PE with hemodynamic compromise. Criteria are **systolic blood pressure (SBP) `<90 mm Hg`** or a drop `≥40 mm Hg`. In submassive PE (PEITHO), thrombolysis reduced decompensation without lowering mortality. It increased major bleeding and hemorrhagic stroke, with more major bleeding at age `>75 years` (itself a relative contraindication).
+Systemic thrombolysis is reserved for acute PE with hemodynamic compromise: **systolic blood pressure (SBP) `<90 mm Hg`** or a drop `≥40 mm Hg`. In submassive PE (PEITHO), thrombolysis reduced decompensation without lowering mortality. It increased major bleeding and hemorrhagic stroke, with more major bleeding at age `>75 years` (itself a relative contraindication).
 
 Catheter-directed thrombolysis (CDT) is not routinely recommended for proximal DVT. In ATTRACT, CDT gave no overall PTS reduction (RR 0.96) and raised **10-day major bleeding** (1.7% vs 0.3%). Moreover, both ATTRACT and CaVenT excluded adults aged `>75 years`.
 
@@ -322,9 +320,9 @@ Use bleeding scores to **correct modifiable risks rather than withhold anticoagu
 | UFH / LMWH | Protamine sulfate | Fully reverses UFH; partially reverses LMWH |
 | Warfarin | Vitamin K + four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K reverses over ~24 h. In vitamin K deficiency, 10 mg of parenteral vitamin K restores clotting-factor levels within 8–10 h, as in Harrison [p. 935]. Treatment with vitamin K is supplemented with 4F-PCC. Serious bleeding needs 5–10 mg of vitamin K by slow IV infusion, as in Harrison [p. 952] |
 | Dabigatran | Idarucizumab | Humanized monoclonal antibody fragment for rapid neutralization in emergency bleeding or surgery |
-| Factor Xa inhibitors | Andexanet alfa (or four-factor PCC if unavailable). US commercial sales ended December 22, 2025 (EU-authorized) | See current practice update below |
+| Factor Xa inhibitors | Andexanet alfa (or four-factor PCC if unavailable) | For life-threatening or uncontrolled bleeding on rivaroxaban or apixaban; see the line below |
 
-> Current practice (not the book): In ANNEXA-I, andexanet alfa improved hematoma control in factor Xa inhibitor intracerebral hemorrhage versus usual care (mostly 4F-PCC). However, it increased thrombosis without improving 30-day mortality or functional outcomes — Connolly et al., N Engl J Med, 2024. Give four-factor PCC (25–50 units/kg) for a life-threatening or critical-site bleed on a factor Xa inhibitor when andexanet alfa is unavailable (US commercial sales ended for thromboembolic risk while European Union authorization continues) <span class="study-source-link">— Harrison 22e, p. 954; EMA Ondexxya SmPC</span>.
+> Current practice (not the book): Exam: in life-threatening bleeding on rivaroxaban or apixaban, reverse with andexanet alfa, though few hospitals stock it. Now: give four-factor PCC 25–50 units/kg; andexanet causes more thrombosis and has left the American market. <span class="study-source-link">— Harrison 22e, p. 954, 2025; FDA, December 2025</span>
 
 ### Primary VTE prophylaxis
 
@@ -440,7 +438,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 <details class="study-self-check" data-check-key="96s:recall-6"><summary>How is life-threatening bleeding reversed for each anticoagulant class after the December 2025 withdrawal of andexanet alfa?</summary>
 
-<strong>Protamine (UFH), 4F-PCC plus IV vitamin K 5–10 mg (warfarin), idarucizumab (dabigatran), and 4F-PCC (apixaban, rivaroxaban)</strong>; andexanet alfa caused excess thrombosis (14.6% vs 6.9%). (<a href="?chapter=96#p1522">p. 1522</a>)
+<strong>Protamine (UFH), four-factor PCC plus IV vitamin K (warfarin), idarucizumab (dabigatran)</strong>; for apixaban and rivaroxaban the book gives andexanet alfa, today four-factor PCC, because andexanet caused excess thrombosis. (<a href="?chapter=96#p1522">p. 1522</a>)
 
 </details>
 

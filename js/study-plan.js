@@ -145,7 +145,7 @@ window.HazzardPlan = (() => {
     showPace(note, left);
   }
   // Whether the present rate reaches every question before the exam. Counted: past-exam and practice questions never
-  // answered (the two bars on Home), new questions answered per study day in the last 14 days, and the days left.
+  // graded on this wording that the daily draws can serve, and new grades per study day in the last 14 days.
   const PACE_DAYS = 14;
   let paceTurn = 0;
   async function showPace(note, left) {
@@ -155,13 +155,13 @@ window.HazzardPlan = (() => {
     line.id = 'examPace'; line.textContent = 'Working out your pace…'; note.append(line);
     let text = '';
     try {
-      const {past, practice} = await HazzardStudyHome.counts(), today = day(), number = n => n.toLocaleString('en-GB');
-      const unanswered = past.total - past.answered + practice.total - practice.answered;
+      const [catalog] = await Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]), today = day(), number = n => n.toLocaleString('en-GB');
+      const unanswered = HazzardMCQ.unseenPool(catalog).length;
       const studied = Array.from({length: PACE_DAYS}, (_, i) => HazzardMCQ.answeredToday(HazzardReview.plus(today, -i))).filter(d => d.answered);
       const rate = studied.reduce((sum, d) => sum + d.new, 0) / studied.length || 0, need = Math.ceil(unanswered / rate);
-      text = !unanswered ? 'Every question has been answered at least once.' :
+      text = !unanswered ? 'No new past-exam or practice questions available.' :
         !rate ? 'No new questions answered in the last two weeks, so there is no pace yet.' :
-        (need <= left ? 'On pace: ' : 'Behind: ') + number(unanswered) + ' questions never answered take ' + number(need) + (need === 1 ? ' study day' : ' study days') +
+        (need <= left ? 'On pace: ' : 'Behind: ') + number(unanswered) + ' new questions take ' + number(need) + (need === 1 ? ' study day' : ' study days') +
           ' at your ' + number(Math.max(1, Math.round(rate))) + ' new a day.' + (need <= left ? '' : ' It takes ' + number(Math.ceil(unanswered / left)) + ' a day.');
     } catch { /* The days left still show. */ }
     if (turn === paceTurn) line.textContent = text;
@@ -178,6 +178,9 @@ window.HazzardPlan = (() => {
       if(message) {
         input.setAttribute('aria-invalid','true');note.setAttribute('role','alert');note.textContent=message;
         return false;
+      }
+      if(value===null&&examDate()&&!window.confirm('Clear the exam date? Today and Next will use an even mix until you set another date.')){
+        syncSettings(true);return false;
       }
       try { setExamDate(value); } catch (err) {
         if (!HazzardHealth.isQuota(err)) HazzardHealth.error('exam date save', err);

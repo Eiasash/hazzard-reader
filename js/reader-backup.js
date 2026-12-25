@@ -371,7 +371,7 @@ async function restoreFile(event){
     if(reader.mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Save them before restoring a backup.');
     await HazzardMCQ.loadAliases();
     HazzardStorage.invalidateStudyValues();
-    const unreadableInFile=new Set();
+    const unreadableInFile=new Set(),damaged=new Map();
     if(backup.pendingNotes!=null&&(!Array.isArray(backup.pendingNotes)||!backup.pendingNotes.every(validDraft)))throw Error('The pending notes could not be read. Keep the backup file.');
     const drafts=practiceDrafts(backup.unsaved);
     // Parse the file once, before either merge plan. Skipped records must also
@@ -387,7 +387,16 @@ async function restoreFile(event){
           const value=notebookValue(key,raw);validateNotebookValue(key,value);
           if(key.startsWith('stage-a-highlights-v1:')&&!bookNoteKey(key)&&!['home','bank','mock','drugs','cram'].includes(value.chapterId))throw Error();
           incomingValues.set(key,value);continue;
-        }catch{/* Keep every readable store, even when this one is damaged. */}
+        }catch{
+          // Share local recovery's record validation. Never install the
+          // unreadable bytes over a good entry already on this phone.
+          const fixed=HazzardStorage.salvage(key,raw);
+          if(fixed&&(!key.startsWith('stage-a-highlights-v1:')||bookNoteKey(key)||['home','bank','mock','drugs','cram'].includes(fixed.value.chapterId))){
+            damaged.set(key,{raw,count:fixed.damaged});
+            incomingValues.set(key,fixed.value);backup.storage[key]=JSON.stringify(fixed.value);
+            continue;
+          }
+        }
       }
       unreadableInFile.add(key);delete backup.storage[key];
     }
@@ -441,12 +450,21 @@ async function restoreFile(event){
           if(!equalNotebookStorage({[key]:raw},{[key]:next}))mergedStorage[key]=next;
         }
       }
+      // Allocate the usual side-copy names within the same rollback plan.
+      for(const [key,{raw}] of damaged)mergedStorage[HazzardStorage.unreadableKey(key,raw,mergedStorage)]=raw;
       const keptNotes=restorePendingNotes(backup.pendingNotes,mergedStorage);
       for(const [key,next]of Object.entries(mergedStorage)){const previous=previousNotebookValue(key);if(next!==previous)changes.push({key,previous,next});}
       return {changes,invalid,keptNotes};
     };
     const {changes,invalid,keptNotes}=await HazzardStorage.withWriteLock(async()=>{
       let result=plan();
+      // A first restore only adds work. Ask once if existing work, including
+      // removals or a changed grade, could be replaced by the merge.
+      if(result.changes.some(({key,previous,next})=>previous!==null&&isNotebookKey(key)&&
+        ![CHAPTER_SORT_KEY,'stage-a-display-v4',HazzardMCQ.PLACE_KEY,HazzardMCQ.VIEW_KEY].includes(key)&&
+        !equalNotebookStorage({[key]:previous},{[key]:next}))&&
+        !confirm('Merge this file with your notebook? Newer changes in the file, including removals, can replace work on this phone.'))
+        throw Error('Restore cancelled. Nothing was changed.');
       if(result.changes.length||result.invalid.length){
         await HazzardStorage.snapshot({preserveInvalid:true});
         if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.snapshotError);
@@ -465,6 +483,7 @@ async function restoreFile(event){
     });
     restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
     showRestored(changes.map(change=>change.key));
+    const damagedCount=[...damaged.values()].reduce((sum,item)=>sum+item.count,0);
     const skipped=[...new Set([...unreadableInFile].map(key=>{
       if(deviceFileKeys.has(key)||recoveryFileKey(key))return 'Device settings';
       if(key==='stage-a-display-v4')return 'Appearance';
@@ -473,7 +492,8 @@ async function restoreFile(event){
       if(/^hazzard-timer-v[12]$/.test(key))return 'Timer';
       return HazzardStorage.storeLabel(key);
     }))];
-    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(skipped.length?' Skipped unreadable data from the file: '+skipped.join(', ')+'. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
+    notebookStatus((changes.length?'Backup merged.':keptNotes.length||unreadableInFile.size||damagedCount?'Saved items checked.':'Everything in this backup is already saved.')+
+      (damagedCount?' Kept '+damagedCount+(damagedCount===1?' damaged entry':' damaged entries')+' aside. Keep the original file.':'')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(skipped.length?' Skipped unreadable data from the file: '+skipped.join(', ')+'. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
   finally{setButtonUnavailable(restoreButton);event.target.value=''}
