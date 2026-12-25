@@ -43,9 +43,9 @@ Across cohorts and instruments, frail patients have higher in-hospital, 30-day, 
 
 | Cohort | Study size and design | Key frailty-associated risks |
 | :--- | :--- | :--- |
-| Gastric cancer surgery (2014) | 180 patients | Postoperative mortality 23% in frail vs 5% in fit patients |
+| Gastric cancer surgery (2014) | 180 patients | Postoperative mortality was 23% in frail patients and 5% in fit patients. |
 | Multidisciplinary systematic review (2016) | 23 studies, mean age 75–87 years, 21 tools | Mortality odds ratio (OR) 1.4–8.33 at 30 days, 1.1–4.97 at 1 year, 4.01 at 2 years, and 3.6 at 5 years |
-| Mixed inpatient and outpatient cohort | Over 14,000 operations | Higher inpatient major morbidity, readmission, mortality, and facility discharge; higher outpatient unplanned admission |
+| Mixed inpatient and outpatient cohort | Over 14,000 operations | In inpatients, more major morbidity, readmission, mortality, and discharge to a facility. In outpatients, more unplanned admissions. |
 
 Because frailty tools and cohorts differ, effect sizes are not interchangeable across instruments. Frailty informs setting-specific risks across operative environments. Examples include failed same-day discharge after ambulatory surgery and institutional care after inpatient operations.
 
@@ -109,13 +109,15 @@ The Precipitating Events Project (PEP) followed 754 community-dwelling adults ag
 
 Basic and complex tasks recover at different speeds. **Ward ambulation does not ensure independent medication management or shopping at home.**
 
-Among 350 major surgery admissions in PEP, 69 showed no worsening or improved disability at initial follow-up. In 266 surgeries (216 participants) with initial worsening, **65.4% (174) recovered to baseline at 6 months**. Another 28.6% (76) survived below baseline, and 6% (16) died. Elective surgery (hazard ratio [HR] 1.72) and nonfrail status (HR 1.60) were significantly associated with a higher likelihood of recovery.
+Among 350 major surgery admissions in PEP, 69 had no change in disability, or an improvement, at the first follow-up.
+
+In 266 surgeries (216 participants) with initial worsening, **65.4% (174) recovered to baseline at 6 months**. Another 28.6% (76) survived below baseline, and 6% (16) died. Elective surgery (hazard ratio [HR] 1.72) and nonfrail status (HR 1.60) were significantly associated with a higher likelihood of recovery.
 
 ### Intercurrent illness and readmissions
 
 Intervening illnesses or injuries requiring hospitalization, emergency department (ED) visits, or restricted activity strongly threatened 1-year recovery. These events predicted decline more strongly than baseline chronic conditions, obesity, depression, or hearing impairment. **Ultimately, 25% of patients did not regain premorbid function within 1 year.** Most patients experienced at least one decline episode.
 
-The Successful Aging after Elective Surgery (SAGES) cohort followed 566 adults aged 70 years or older. All underwent major noncardiac surgery, where readmissions delayed recovery. Over 18 months, 45% had 503 readmissions (up to 12 per patient).
+The Successful Aging after Elective Surgery (SAGES) cohort followed 566 adults aged 70 years or older. All underwent major noncardiac surgery, and readmissions delayed their recovery. Over 18 months, 45% had 503 readmissions (up to 12 per patient).
 
 Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions). **Functional impairment worsened with each additional readmission.** Possible drivers are delirium, immobilization, sleep loss, malnutrition, and stress during each admission. Follow-up visits should screen for intercurrent illness, ED visits, and new care needs.
 
@@ -125,7 +127,7 @@ Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions)
 
 - ADL decline
 - New mobility-aid need
-- New home or nonhome care
+- New home-care services, or discharge somewhere other than home
 
 One patient may meet multiple LOI criteria simultaneously. Composite LOI therefore cannot be summed from individual components and does not equal permanent nursing-home placement. The practical impact depends on baseline function, dependents relying on the patient, and temporary caregiver support.
 
@@ -228,10 +230,10 @@ These factors forecast four postoperative outcomes to guide shared decision-maki
 **Algorithm — personalized geriatric surgical care pathway (p. 403–404)**
 
 ```flow
-Profile patient vulnerabilities including frailty, cognition, multimorbidity, polypharmacy, sensory loss, and isolation (p. 403) -> Perform initial 5Ms evaluation with frailty, geriatric risk calculation, caregivers, quality of life, and goals (p. 403)
-Proceed with surgery based on what matters most to the patient (p. 403–404)?
-yes: Preoperative interdisciplinary optimization, surgery, inpatient and outpatient geriatric co-management, and longitudinal functional recovery follow-up (p. 401, 403)
-no: Pursue nonoperative care, symptom relief, or palliative care aligned with patient priorities (p. 404)
+Look at frailty, cognition, multimorbidity, polypharmacy, vision and hearing, and isolation -> Go through the 5Ms, with frailty, a geriatric risk calculation, the caregivers, quality of life and goals
+Does surgery serve what matters most to the patient?
+yes: Prepare the patient with a team before the operation. The geriatrician shares the care in the hospital and after it, and follows the recovery of function over time
+no: Choose care without an operation, relief of symptoms or palliative care, as the patient wishes
 ```
 
 ### Aligning surgery with what matters most
@@ -249,21 +251,21 @@ Older adults vary widely in health status and priorities, making surgical qualit
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| 6–12 months | Most patients recover close to presurgery function after an initial dip; success is judged over ≥1 year | — |
-| 3–6 months | Quality of life (QOL) back to baseline or better after cancer surgery at ≥75 years (by 6 months after pancreatic resection) | — |
-| 50% / 67% / 84% | Loss of independence at discharge at age 65–74 / 75–84 / 85 or older | — |
+| 6–12 months | Most patients decline at first, then recover close to their function before surgery within this time. Success is judged over a year or more. |
+| 3–6 months | After cancer surgery, quality of life (QOL) is back to baseline or better within this time. These patients were 75 or older. After pancreatic resection, it returns to baseline by 6 months. |
+| 50% / 67% / 84% | Loss of independence at discharge at ages 65 to 74, 75 to 84, and 85 or older. |
 | Up to 50% | Older surgical patients who develop postoperative delirium | — |
 | Up to 40% | Delirium preventable with relatively simple changes in perioperative care | — |
-| >1% | Inpatient mortality that defines high-risk geriatric surgery (age ≥65); in >500,000 such patients 4.6% died, median stay 5.4 days, 28.8% went to a nursing facility | — |
-| 4.3% vs 8.9% | 90-day mortality after elective cancer surgery at ≥75 years: geriatric co-management vs surgical team alone (one retrospective study) | — |
-| 23% vs 5% | Mortality after gastric cancer surgery, frail vs fit (n = 180) | — |
-| OR 1.4–8.33 / 1.1–4.97 | Frailty odds ratios (OR) for death at 30 days / 1 year (23-study review, 21 tools) | — |
+| Over 1% | The inpatient mortality that defines high-risk surgery at age 65 or older. Among more than 500,000 such patients, 4.6% died. The median stay was 5.4 days, and 28.8% went to a nursing facility. |
+| 4.3% and 8.9% | 90-day mortality with geriatric co-management, and with the surgical team alone. This is from one retrospective study of elective cancer surgery at age 75 or older. |
+| 23% and 5% | Mortality after gastric cancer surgery in frail and in fit patients, in a study of 180. |
+| OR 1.4–8.33 / 1.1–4.97 | The odds ratios (OR) for death with frailty, at 30 days and at 1 year. They come from a review of 23 studies that used 21 frailty tools. |
 | 65.4% / 25% | Recovered by 6 months after major surgery with initial decline / still not recovered at 1 year (cohort aged ≥70) | — |
-| 45% / 36% | Readmitted within 18 months / readmitted for unrelated reasons, after major elective noncardiac surgery at ≥70 | — |
-| RR 1.9 / 1.5 / 2.3 | Delirium without a major complication: relative risk (RR) of prolonged stay / institutional discharge / 30-day readmission | — |
-| RR 1.8 / 3.0 | Delirium plus a major complication: institutional discharge / 30-day readmission | — |
+| 45% / 36% | Readmitted within 18 months, and readmitted for unrelated reasons. This was after major elective noncardiac surgery at age 70 or older. |
+| RR 1.9 / 1.5 / 2.3 | Delirium without a major complication raises the relative risk (RR) of a longer stay, discharge to an institution, and 30-day readmission. |
+| RR 1.8 / 3.0 | With both delirium and a major complication, these are the risks of discharge to an institution and of 30-day readmission. |
 | 12% / 18% / 37% | Cognitive decline 3 months after cancer surgery at ≥65: all / age >75 or anesthesia >210 minutes / plus a lower Mini-Mental State Examination (MMSE) score | — |
-| >98% | Share of 5 years spent at home after cancer surgery; most survivors have ≤14 institution days a year in years 1–4 | — |
+| Over 98% | The share of the 5 years after cancer surgery that older adults spent at home. Most survivors had 14 or fewer institution days a year in years 1 to 4. |
 
 <p class="section-sources">Sources: <a href="?chapter=29#p399">Hazzard pp. 399–404</a></p>
 
@@ -271,8 +273,8 @@ Older adults vary widely in health status and priorities, making surgical qualit
 
 <div lang="he" dir="rtl">
 <p><strong>הנחיות קליניות ישראליות להערכה והכנה של המטופל המבוגר לקראת ניתוח (דצמבר 2024).</strong> המכון לאיכות ברפואה של ההסתדרות הרפואית בישראל (הר״י) פרסם בדצמבר 2024 קווים מנחים משותפים בשם החברה הישראלית לכירורגיה גריאטרית, איגוד הכירורגים בישראל, האיגוד הישראלי לרפואה גריאטרית ואיגוד הרופאים המרדימים בישראל (בהשתתפות אגף הגריאטריה במשרד הבריאות) להערכה והכנה של מבוגרים לקראת ניתוח אלקטיבי.</p>
-<p><strong>אוכלוסיית היעד לאיתור סיכון והפניה להערכה גריאטרית טרום-ניתוחית.</strong> ההנחיה מגדירה מטופלים בסיכון בגיל <strong>75 ומעלה</strong> עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית קודמת או דמנציה (כולל מבחן סקר כגון Mini-Cog), ירידה תפקודית משמעותית או ירידה משמעותית בניידות, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח נרחב (major surgery), או לפי שיקול דעת הרופא המפנה. לאיתור שבריריות ממליצה ההנחיה להיעזר בכלים כגון FRAIL Scale, Clinical Frailty Scale (CFS), G8, fTRST, Pictorial Fit-Frail Scale, Frailty Index או Frailty Phenotype.</p>
-<p><strong>רכיבי ההערכה, חישוב הסיכון וההכנה הרב-צוותית.</strong> ההערכה הגריאטרית הטרום-ניתוחית כוללת סקירת תחלואה, ריבוי תרופות ותרופות ברות-סיכון (בעיקר מעלות סיכון לדליריום), הערכה קוגניטיבית וסיכון לדליריום, איתור חרדה ודיכאון, תפקוד וניידות, תזונה (כולל עירוב מוקדם של דיאטנית ובחינת השהיית ניתוח לטיוב תזונתי בניתוחי ושט, קיבה, לבלב וראש-צוואר), תמיכה סוציאלית (עירוב מוקדם של עו״ס למיצוי זכויות וחוק סיעוד ותכנון שיקום או שיקום בית), ודיון מתועד על מה חשוב למטופל (what matters most), כולל הפניה לשקילת <strong>ייפוי כוח מתמשך</strong> ו<strong>הנחיות מקדימות</strong>. בסיום ההערכה מומלץ דיון רב-צוותי (כירורגיה, גריאטריה, הרדמה ואונקולוגיה), ובנספח ב׳ ממליצה ההנחיה להיעזר בכלי הערכת סיכון כירורגי וב-<strong>ePrognosis</strong>.</p>
+<p><strong>אוכלוסיית היעד לאיתור סיכון והפניה להערכה גריאטרית טרום-ניתוחית.</strong><br><br>ההנחיה מגדירה מטופלים בסיכון בגיל <strong>75 ומעלה</strong> עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית קודמת או דמנציה (כולל מבחן סקר כגון Mini-Cog), ירידה תפקודית משמעותית או ירידה משמעותית בניידות, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח נרחב (major surgery), או לפי שיקול דעת הרופא המפנה.<br><br>לאיתור שבריריות ממליצה ההנחיה להיעזר בכלים כגון FRAIL Scale, Clinical Frailty Scale (CFS), G8, fTRST, Pictorial Fit-Frail Scale, Frailty Index או Frailty Phenotype.</p>
+<p><strong>רכיבי ההערכה, חישוב הסיכון וההכנה הרב-צוותית.</strong> ההערכה הגריאטרית הטרום-ניתוחית כוללת סקירת תחלואה, ריבוי תרופות ותרופות ברות-סיכון (בעיקר מעלות סיכון לדליריום), הערכה קוגניטיבית וסיכון לדליריום, איתור חרדה ודיכאון, תפקוד וניידות, תזונה (כולל עירוב מוקדם של דיאטנית ובחינת השהיית ניתוח לטיוב תזונתי בניתוחי ושט, קיבה, לבלב וראש-צוואר), תמיכה סוציאלית (עירוב מוקדם של עו״ס למיצוי זכויות וחוק סיעוד ותכנון שיקום או שיקום בית), ודיון מתועד על מה חשוב למטופל (what matters most), כולל הפניה לשקילת <strong>ייפוי כוח מתמשך</strong> ו<strong>הנחיות מקדימות</strong>.<br><br>בסיום ההערכה מומלץ דיון רב-צוותי (כירורגיה, גריאטריה, הרדמה ואונקולוגיה), ובנספח ב׳ ממליצה ההנחיה להיעזר בכלי הערכת סיכון כירורגי וב-<strong>ePrognosis</strong>.</p>
 <p><strong>זכאות בסל הבריאות.</strong> לפי משרד הבריאות (דצמבר 2023), ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית כלולים בסל הבריאות ונמצאים באחריות קופות החולים בהפניית רופא המשפחה.</p>
 </div>
 

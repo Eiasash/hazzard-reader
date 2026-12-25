@@ -5165,14 +5165,14 @@
     "28s": [
       {
         "title": "Anesthetic depth and blood pressure",
-        "mnemonic": "Not too deep, not too low—watch brain depth and hold pressure near baseline.",
+        "mnemonic": "Keep the anesthesia light enough, and the blood pressure near the patient's own.",
         "page": "383–385, 388",
         "groups": [
           {
             "title": "",
             "items": [
-              "Four modalities—general anesthesia, regional or neuraxial blocks, combined techniques, or conscious sedation—show no conclusive superiority for survival or delirium.",
-              "Age heightens drug sensitivity; processed electroencephalography (pEEG) or bispectral index (BIS) monitoring often helps guide depth to reduce awareness, neurotoxicity, and ischemic risk."
+              "General anesthesia, regional or neuraxial blocks, a combination of these, and conscious sedation are the choices. None is clearly better for survival or delirium.",
+              "Older patients are more sensitive to the drugs. Processed electroencephalography (pEEG) or the bispectral index (BIS) often helps to guide the depth, so that there is less awareness, neurotoxicity and ischemia."
             ]
           }
         ],
@@ -5182,14 +5182,14 @@
       },
       {
         "title": "Intravenous hypnotics and blockers",
-        "mnemonic": "Slow drip, half sip, clean cisatracurium—test four twitches before the tube slips.",
+        "mnemonic": "Dose slowly and halve the opioids. Check the twitches before extubation.",
         "page": "385–387",
         "groups": [
           {
             "title": "",
             "items": [
-              "Give reduced hypnotic doses slowly in increments; propofol causes hypotension, etomidate inhibits cortisol (not ideal in sepsis), and midazolam contributes to delirium.",
-              "Halve opioid doses at 80 years or older; morphine-6-glucuronide accumulates in kidney failure, causing prolonged respiratory depression, while remifentanil clears rapidly.",
+              "Give a lower dose of the hypnotic, slowly and in steps. Propofol causes hypotension, etomidate inhibits cortisol and is not ideal in sepsis, and midazolam adds to delirium.",
+              "At 80 years or older, give half the opioid dose. In kidney failure, a metabolite of morphine accumulates and depresses breathing for a long time, while remifentanil clears rapidly.",
               "Favor organ-independent cisatracurium (avoid pancuronium in kidney disease); confirm a quantitative train-of-four ratio of at least 0.9 at the adductor pollicis before extubation, because even slight residual block invites silent aspiration."
             ]
           }
@@ -5200,15 +5200,15 @@
       },
       {
         "title": "Regional anesthesia and anticoagulation",
-        "mnemonic": "Regional ties general; check the clot clock and watch the breath wave.",
+        "mnemonic": "Regional is no better than general. Plan the anticoagulant before a spinal or epidural.",
         "page": "384, 388–389",
         "groups": [
           {
             "title": "",
             "items": [
-              "Regional blocks can last eight to twelve hours and spare opioids, yet hip-fracture trials (REGAIN, RAGA) show no delirium, walking, or survival edge over general anesthesia.",
-              "Antithrombotics risk epidural hematoma in neuraxial or deep noncompressible blocks; time the stop, bridge, catheter removal and restart by half-life and kidney function.",
-              "During monitored anesthesia care (MAC), avoid benzodiazepines, reduce sedative doses, and monitor respiratory rate plus end-tidal carbon dioxide waveforms alongside pulse oximetry."
+              "Regional blocks can last eight to twelve hours and spare opioids. Yet in the hip fracture trials (REGAIN, RAGA) they were no better than general anesthesia for delirium, walking or survival.",
+              "Antithrombotic drugs raise the risk of an epidural hematoma with neuraxial blocks. Take the same care with deep blocks, where you cannot press on the bleeding. Time the stop, the bridging, the removal of the catheter and the restart, by the half-life of the drug and the kidney function.",
+              "In monitored anesthesia care (MAC), avoid benzodiazepines and lower the sedative doses. Besides pulse oximetry, watch the respiratory rate and the end-tidal carbon dioxide wave."
             ]
           }
         ],
@@ -5218,15 +5218,15 @@
       },
       {
         "title": "Perioperative neurocognitive disorders",
-        "mnemonic": "Thirty days delays, twelve months disorders—and delirium tops every surgical risk.",
+        "mnemonic": "Cognitive decline up to 30 days is delayed recovery. Up to 12 months it is a disorder.",
         "page": "389",
         "groups": [
           {
             "title": "",
             "items": [
-              "Perioperative neurocognitive disorders include preexisting disorders, postoperative delirium (POD), delayed neurocognitive recovery (to 30 days), and postoperative neurocognitive disorder (up to 12 months).",
+              "The perioperative neurocognitive disorders are a disorder from before the operation, postoperative delirium (POD), delayed neurocognitive recovery (to 30 days), and postoperative neurocognitive disorder (up to 12 months).",
               "Cognitive morbidity exceeds physical complications: delirium occurs in 12%–24% and cognitive dysfunction 10%–16%, versus 2%–5% mortality and 0.6%–6% heart failure.",
-              "Key POD risks are older age, comorbidities, emergency surgery, cognitive impairment, and frailty; screen preoperatively to guide prevention and caregiver education, not cancellation."
+              "The main risks for POD are older age, other diseases, emergency surgery, cognitive impairment and frailty. Screen before the operation to plan prevention and to prepare the caregiver, not to cancel."
             ]
           }
         ],
@@ -5236,7 +5236,7 @@
       },
       {
         "title": "Processed electroencephalography and dexmedetomidine",
-        "mnemonic": "Not the gas, the cut's size—and dexmedetomidine trims noncardiac delirium.",
+        "mnemonic": "The extent of the surgery, not the anesthetic, goes with later dementia.",
         "page": "390–391",
         "groups": [
           {
@@ -5254,13 +5254,13 @@
       },
       {
         "title": "Delirium prevention bundles",
-        "mnemonic": "No pill prevents delirium—bundle the bedside and ban deliriogenic drugs.",
+        "mnemonic": "No drug prevents delirium. Good bedside care does.",
         "page": "390–392",
         "groups": [
           {
             "title": "",
             "items": [
-              "No drug is recommended to prevent delirium; all five panels screen cognition, and four endorse bedside bundles (orientation, sensory aids, sleep, mobility, hydration) plus drug caution.",
+              "No drug is recommended to prevent delirium. The expert panels all screen cognition. Nearly all of them support care at the bedside (orientation, glasses and hearing aids, sleep, mobility, fluids) together with care about drugs.",
               "For nausea: intravenous ondansetron 4 mg or haloperidol (monitor the electrocardiogram if given intravenously, for QT risk); avoid dexamethasone (especially over 4 mg), scopolamine, diphenhydramine.",
               "Avoid benzodiazepines, anticholinergics, ketorolac, meperidine; reduce gabapentin if glomerular filtration rate under 60 mL/min (avoid in end-stage renal disease); watch nonsteroidal anti-inflammatory bleeding."
             ]
@@ -5272,15 +5272,15 @@
       },
       {
         "title": "Cardiac monitoring and revascularization",
-        "mnemonic": "Arterial line before sleep, echo after—and tiny thoracotomy hurts more on one lung!",
+        "mnemonic": "Put in the arterial line before induction, and do the echo after intubation.",
         "page": "384, 392–393",
         "groups": [
           {
             "title": "",
             "items": [
-              "For reduced ventricular function or severe valve disease, consider a preinduction radial arterial line, postintubation transesophageal echocardiography (TEE), and right internal jugular line.",
-              "An estimated 30% over age 75 have significant coronary disease (versus 8% under 65); off-pump bypass avoids cardiopulmonary bypass and aortic manipulation.",
-              "Left-thoracotomy off-pump bypass often hurts more than sternotomy and requires one-lung ventilation; hybrid care pairs left anterior descending grafting with percutaneous intervention."
+              "With a weak ventricle or severe valve disease, consider a radial arterial line before induction, transesophageal echocardiography (TEE) after intubation, and a line in the right internal jugular vein.",
+              "About 30% of people over age 75 have significant coronary disease, against 8% under 65. Off-pump bypass avoids the heart-lung machine and work on the aorta.",
+              "Off-pump bypass through the left chest often hurts more than sternotomy, and it needs one-lung ventilation. Hybrid care joins a graft to the left anterior descending artery with percutaneous intervention."
             ]
           }
         ],
@@ -5290,15 +5290,15 @@
       },
       {
         "title": "Valvular and rhythm procedures",
-        "mnemonic": "Transcatheter valves may sedate; clips and ablations intubate—watch mitral afterload jump!",
+        "mnemonic": "A valve through a catheter may need only sedation. After mitral repair the heart works against more pressure.",
         "page": "384, 393–395",
         "groups": [
           {
             "title": "",
             "items": [
-              "Aortic stenosis hits 2% to 10% over 75; transcatheter replacement (sedation or general anesthesia) risks up to 20% complications (2% stroke, 6% major bleeding).",
-              "Mitral correction can spike afterload; MitraClip and atrial fibrillation ablation (activated clotting time 250 seconds) use general anesthesia, arterial line, transesophageal echocardiography (possible in ablation), and supine recovery.",
-              "Catheter ablation lowers atrial fibrillation recurrence under 50% (versus 80% on antiarrhythmics); pacemakers can use sedation if able to stay still, or may require general anesthesia (e.g., for sleep apnea)."
+              "Aortic stenosis affects 2% to 10% of people over 75. Transcatheter replacement is done under general anesthesia or sedation. Complications reach 20%, including stroke in 2% and major bleeding in 6%.",
+              "Correcting mitral regurgitation can raise afterload sharply. The mitral clip needs general anesthesia, an arterial line, and transesophageal echocardiography (TEE). Ablation uses general anesthesia and arterial access, with TEE possible. Patients lie flat for hours afterward. During ablation, keep the activated clotting time at 250 seconds.",
+              "After catheter ablation, atrial fibrillation recurs in less than 50%, against 80% on antiarrhythmic drugs. Pacemakers can be placed under sedation if the patient can lie still. General anesthesia may be needed, for example with sleep apnea."
             ]
           }
         ],
@@ -5308,15 +5308,15 @@
       },
       {
         "title": "Allow Natural Death orders and defibrillators",
-        "mnemonic": "Allow Natural Death isn't Do Not Treat—time the pause, and keep cautery bipolar.",
+        "mnemonic": "Allow Natural Death does not mean do not treat. With a defibrillator, use bipolar cautery.",
         "page": "384, 395–396",
         "groups": [
           {
             "title": "",
             "items": [
-              "Never auto-suspend Allow Natural Death (AND)—that betrays autonomy alongside beneficence, nonmaleficence, and justice; AND still provides routine postoperative complication care.",
-              "Rediscuss AND immediately preoperatively across three categories (full resuscitation, procedure-limited, or goal-limited) and document the exact time window the modification stays active.",
-              "For implantable cardioverter-defibrillators, ease anxiety, ready external defibrillation, use bipolar cautery away from leads; 100% biventricular pacing is normal, not necessarily dependency."
+              "Never suspend an Allow Natural Death (AND) order automatically, because that betrays autonomy. Autonomy, beneficence, nonmaleficence, and justice all apply. Patients with the order still get routine treatment for complications after surgery.",
+              "Discuss the AND order again just before surgery. There are three options: full resuscitation, a limit on specific procedures, or a limit set by the patient's goals. If the order is changed, document for how long.",
+              "With an implantable cardioverter-defibrillator (ICD), ease the patient's anxiety. Keep external defibrillation ready. Use bipolar cautery, and keep its current away from the generator and leads. With a biventricular pacemaker, 100% ventricular pacing shows normal function, not necessarily dependency."
             ]
           }
         ],
@@ -5346,13 +5346,13 @@
     "29s": [
       {
         "title": "Redefining surgical success in older adults",
-        "mnemonic": "Success is a year-long story, not a discharge-day snapshot.",
+        "mnemonic": "Judge the success of surgery over a year, not on the day of discharge.",
         "page": "399",
         "groups": [
           {
             "title": "",
             "items": [
-              "Traditional yardsticks (short stay, few complications, no 30-day readmission) can all look good while independence is lost.",
+              "A short stay, few complications and no readmission within 30 days can all look good while the patient has lost independence.",
               "Judge recovery over a year or more in six domains: physical, cognitive, psychological, emotional, social and economic.",
               "Many older patients weigh independence and quality of life as much as, or more than, length of life."
             ]
@@ -5363,15 +5363,15 @@
       },
       {
         "title": "Traditional outcomes and frailty risk prediction",
-        "mnemonic": "Count frailty, not candles: the birthday cake does not predict the operation.",
+        "mnemonic": "Frailty predicts the risk of surgery better than age.",
         "page": "399–400",
         "groups": [
           {
             "title": "",
             "items": [
-              "Age alone neither predicts risk nor rules out surgery; well-selected older adults can do well even after very high-risk operations.",
+              "Age alone does not predict the risk and does not rule out surgery. Well-chosen older adults can do well even after operations of very high risk.",
               "Frailty predicts morbidity and mortality better than age and may not match the American Society of Anesthesiologists (ASA) physical status score.",
-              "Trap: the odds ratios come from 21 different frailty tools and are not interchangeable; after outpatient surgery, frailty predicts unplanned admission."
+              "The odds ratios come from 21 different frailty tools, so do not compare them with each other. After outpatient surgery, frailty predicts an unplanned admission."
             ]
           }
         ],
@@ -5380,13 +5380,13 @@
       },
       {
         "title": "Perioperative geriatric events and hospital volume",
-        "mnemonic": "Dry, Delirious, Falling, Failing, Pressed: five events the surgical checklist misses.",
+        "mnemonic": "After surgery, look also for dehydration, delirium, falls, failure to thrive and pressure ulcers.",
         "page": "399–400",
         "groups": [
           {
             "title": "",
             "items": [
-              "Five geriatric events beyond surgical complications: dehydration, delirium, falls or fractures, failure to thrive, pressure ulcers; rates rise with age.",
+              "Besides surgical complications, look for the geriatric ones: dehydration, delirium, falls or fractures, failure to thrive, and pressure ulcers. They become more common with age.",
               "Hospitals doing a higher share of high-risk operations on older patients had lower mortality and shorter stays, perhaps because they are better equipped."
             ]
           }
@@ -5396,16 +5396,16 @@
       },
       {
         "title": "Geriatric systems, co-management, and tailored enhanced recovery",
-        "mnemonic": "Consult, Ward, Share: three doors for the orthogeriatrician.",
+        "mnemonic": "The geriatrician can advise, lead the ward or share the care.",
         "page": "400–401, 403",
         "groups": [
           {
             "title": "",
             "items": [
-              "4Ms: What Matters Most, Medication, Mentation, Mobility; Multicomplexity is the implied fifth M, drawn in Figure 29-1.",
-              "Orthogeriatric models: routine geriatric consultation on the orthopedic ward (commonest), a geriatric ward with orthopedic consultation, or shared care.",
-              "Co-management is associated with shorter stays and fewer complications and deaths; in elective cancer surgery the lower 90-day mortality came with similar surgical complications and more therapy and nutrition input.",
-              "Tailored enhanced recovery after surgery (ERAS): automated physical therapy and nutrition consults triggered by screening."
+              "The 4Ms are What Matters Most, Medication, Mentation and Mobility. Figure 29-1 also draws a fifth, Multicomplexity.",
+              "There are three ways of working together: regular geriatric consultation on the orthopedic ward, which is the most common, a geriatric ward with orthopedic consultation, or shared care.",
+              "Shared care goes with shorter stays and fewer complications and deaths. In elective cancer surgery, 90-day mortality was lower with similar surgical complications, and patients had more therapy and nutrition care.",
+              "Enhanced recovery after surgery (ERAS) can be adapted to older adults: the screening itself orders physical therapy and nutrition consults."
             ]
           }
         ],
@@ -5414,15 +5414,15 @@
       },
       {
         "title": "Functional recovery and intercurrent readmissions",
-        "mnemonic": "Disabled scares more than dead: ask about function before consent.",
+        "mnemonic": "Many fear disability more than death. Ask about function before consent.",
         "page": "401",
         "groups": [
           {
             "title": "",
             "items": [
               "In a 2002 study, seriously ill older adults accepted a risk of death more readily than one of severe cognitive or functional impairment.",
-              "Recovery is likelier after elective surgery and in nonfrail patients; walking on the ward does not mean shopping or managing medications at home.",
-              "Trap: a new illness, injury or readmission in the following year predicts decline more than baseline chronic disease, and each readmission adds impairment."
+              "Recovery is more likely after elective surgery and in patients who are not frail. A patient who walks on the ward may still not be able to shop or manage the drugs at home.",
+              "A new illness, injury or readmission in the next year predicts decline better than the chronic diseases from before, and each readmission adds impairment."
             ]
           }
         ],
@@ -5431,14 +5431,14 @@
       },
       {
         "title": "Loss of independence at hospital discharge",
-        "mnemonic": "Self-care, Stride, Support: lose any one and independence is lost.",
+        "mnemonic": "Independence means self-care, walking and living without more help.",
         "page": "401–402",
         "groups": [
           {
             "title": "",
             "items": [
-              "Loss of independence (LOI): decline in activities of daily living, a new mobility aid, or more care (home services or nonhome discharge); more common at older ages.",
-              "Trap: the three overlap, so their rates cannot be summed, and LOI at discharge is not permanent nursing-home placement."
+              "Loss of independence (LOI) means a decline in activities of daily living, a new walking aid, or more care, at home or in an institution. It is more common at older ages.",
+              "The three overlap, so their rates cannot be added up. LOI at discharge does not mean a nursing home for life."
             ]
           }
         ],
@@ -5447,16 +5447,16 @@
       },
       {
         "title": "Postoperative delirium and neurocognitive disorders",
-        "mnemonic": "A long PICNIC spoils an old memory: age over 75 or anesthesia over 210 minutes.",
+        "mnemonic": "Memory may suffer after surgery over age 75, or after more than 210 minutes of anesthesia.",
         "page": "402",
         "groups": [
           {
             "title": "",
             "items": [
-              "Delirium is the commonest surgical complication of older adults and is underrecognized; even without a surgical complication it lengthens stay and raises institutional discharge and readmission.",
-              "Screen for delirium and for surgical complications separately, from a baseline cognitive check.",
-              "Delirium raised postoperative cognitive dysfunction at 1 month but not at 2 or 6 months; after cancer surgery more patients improved (53%) than declined (12%) at 3 months.",
-              "Check for postoperative delirium with a validated tool; no drug is suggested for routine prevention (European Society of Anaesthesiology and Intensive Care guideline)."
+              "Delirium is the most common surgical complication of older adults, and it is often missed. Even without a surgical complication, it lengthens the stay, and more patients go to an institution or are readmitted.",
+              "Look for delirium and for surgical complications separately, and start with a check of cognition before the operation.",
+              "After delirium, postoperative cognitive dysfunction was more common at 1 month, but not at 2 or 6 months. After cancer surgery, more patients had improved (53%) than declined (12%) at 3 months.",
+              "Look for postoperative delirium with a validated tool. The European Society of Anaesthesiology and Intensive Care suggests no drug for routine prevention."
             ]
           }
         ],
@@ -5465,14 +5465,14 @@
       },
       {
         "title": "Quality of life, time at home, and approach",
-        "mnemonic": "Safety beats scopes: the complication, not the incision, steals quality of life.",
+        "mnemonic": "Complications, not the type of incision, lower the quality of life.",
         "page": "402–403",
         "groups": [
           {
             "title": "",
             "items": [
               "Quality of life can return to or exceed baseline after a temporary decline or complication; after cancer surgery at ≥75 years, decline in activities of daily living fell from 24% at 1 month to 3% at 6 months.",
-              "Least time at home: older, frail, poorer and rural patients, high-intensity operations, and gastrointestinal, gynecologic or oropharyngeal cancers.",
+              "The fewest days at home go to older, frail, poorer and rural patients, to operations of high intensity, and to gastrointestinal, gynecologic or oropharyngeal cancers.",
               "Laparoscopic and open pancreatic resection recovered equally by 6 months."
             ]
           }
@@ -5482,13 +5482,13 @@
       },
       {
         "title": "Geriatric risk prediction and personalized care",
-        "mnemonic": "What matters most comes before what can be done.",
+        "mnemonic": "Ask what matters most before you ask what can be done.",
         "page": "403–404",
         "groups": [
           {
             "title": "",
             "items": [
-              "Six geriatric risk predictors (living situation, fall history, mobility aid, cognitive impairment, surrogate-signed consent, palliative care on admission) forecast pressure ulcer, delirium, new mobility aid and functional decline.",
+              "Six things predict pressure ulcer, delirium, a new walking aid and functional decline: the living situation, earlier falls, a walking aid, cognitive impairment, a consent that a surrogate signed, and palliative care on admission.",
               "5Ms evaluation: Matters most, Mobility, Medication, Multicomplexity, Mind.",
               "Israel (Israeli Medical Association, 2024): elective candidates aged 75 or older with a risk factor get a geriatric assessment and a multidisciplinary discussion; the guideline lists a surgical risk calculator and ePrognosis."
             ]
@@ -6144,14 +6144,14 @@
     "32s": [
       {
         "title": "Oral function in aging",
-        "mnemonic": "Spit stays, smell strays—until complex illness dims all six.",
+        "mnemonic": "In healthy aging, saliva and taste stay, and smell declines.",
         "page": "453–454",
         "groups": [
           {
             "title": "",
             "items": [
               "Healthy aging keeps salivary output, taste, and food enjoyment; smell declines, and chewing and swallowing slow slightly.",
-              "Medically complex older adults decline in all six oral-pharyngeal processes: think disease or drugs, not age."
+              "Older adults with complex illness decline in all the functions of the mouth and throat. Think of disease or drugs, not of age."
             ]
           }
         ],
@@ -6161,14 +6161,14 @@
       },
       {
         "title": "Oral candidiasis patterns",
-        "mnemonic": "Wipe-off thrush, stuck-on plaque, bald tongue, cracked corners",
+        "mnemonic": "Thrush can be white and wiped off, stuck on, a red bald tongue, or cracked corners of the mouth.",
         "page": "454",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pseudomembranous thrush wipes off to red mucosa; hyperplastic resists scraping; erythematous leaves a bald tongue; angular cheilitis fissures the lip corners.",
-              "Mild thrush: topical clotrimazole or miconazole for 7–14 days; moderate-to-severe: oral fluconazole; disinfect the denture too (Infectious Diseases Society of America, 2016)."
+              "Pseudomembranous thrush wipes off to red mucosa. The hyperplastic form cannot be scraped off. The erythematous form leaves a bald tongue. Angular cheilitis cracks the lip corners.",
+              "Treat mild thrush with topical clotrimazole or miconazole for 7–14 days. For moderate-to-severe disease, use oral fluconazole. Disinfect the denture too."
             ]
           }
         ],
@@ -6178,14 +6178,14 @@
       },
       {
         "title": "Tooth anatomy and caries",
-        "mnemonic": "Enamel armor, cementum soft spot: gum recession invites root rot.",
+        "mnemonic": "When the gum goes back, the soft root is open to caries.",
         "page": "454–456",
         "groups": [
           {
             "title": "",
             "items": [
-              "Dental disease, not aging, causes tooth loss; gum recession exposes root cementum, the least mineralized layer, to plaque acid.",
-              "Trap: even fluoride-hardened teeth decay when hygiene fails and the mouth is dry."
+              "Disease of the teeth, not aging, causes tooth loss. When the gum recedes, the acid of plaque reaches the cementum of the root, the layer with the least mineral.",
+              "Even teeth hardened by fluoride decay when hygiene fails and the mouth is dry."
             ]
           }
         ],
@@ -6195,14 +6195,14 @@
       },
       {
         "title": "Periodontal disease links",
-        "mnemonic": "Puffy gums? Suspect NPC—treat health, not age",
+        "mnemonic": "Swollen gums can come from nifedipine, phenytoin or cyclosporine.",
         "page": "456–457",
         "groups": [
           {
             "title": "",
             "items": [
-              "Gingivitis inflames gums alone; periodontitis destroys attachment and bone. Nifedipine (and other calcium channel blockers), phenytoin, and cyclosporine (NPC) cause gingival overgrowth.",
-              "Untreated periodontitis may upset diabetic glucose control and, with dentures worn overnight, raises aspiration pneumonia risk.",
+              "Gingivitis inflames only the gums. Periodontitis destroys the attachment and the bone. Nifedipine and other calcium channel blockers, phenytoin and cyclosporine make the gums overgrow.",
+              "Untreated periodontitis may upset the glucose control in diabetes. Together with dentures worn overnight, it raises the risk of aspiration pneumonia.",
               "Health and function, rather than age, decide how much periodontal treatment to give."
             ]
           }
@@ -6213,14 +6213,14 @@
       },
       {
         "title": "Salivary hypofunction and xerostomia",
-        "mnemonic": "Dry mouth isn't age—cut the culprits, test the juice, match what's left.",
+        "mnemonic": "A dry mouth is not from age. Look for the drug.",
         "page": "457–458",
         "groups": [
           {
             "title": "",
             "items": [
-              "Glands lose about 30% of their tissue yet keep output; dry mouth means drugs, radiation, or disease such as Sjögren syndrome.",
-              "First stop, lower, switch, or split xerogenic drugs; then secretagogues only if gland tissue still responds, otherwise saliva substitutes."
+              "The salivary glands lose about 30% of their tissue, yet they make as much saliva as before. A dry mouth means drugs, radiation, or a disease such as Sjögren syndrome.",
+              "First stop, lower, switch, or split drugs that dry the mouth. Use salivary stimulants only if gland function remains. Otherwise use saliva substitutes."
             ]
           }
         ],
@@ -6230,14 +6230,14 @@
       },
       {
         "title": "Taste and smell changes",
-        "mnemonic": "Tongue stays true, nose knows less—and pills triple the complaints.",
+        "mnemonic": "Taste holds with age, and smell declines. Many complaints come from drugs.",
         "page": "458–459",
         "groups": [
           {
             "title": "",
             "items": [
-              "Taste bud counts do not fall with age; salt detection dips slightly, sweet does not.",
-              "Trap: sudden loss of smell or taste may mean brain tumor or COVID-19; gradual loss suggests drugs, dry mouth, thrush, or loose dentures."
+              "The number of taste buds does not fall with age. The sense for salt declines slightly, and the sense for sweet does not.",
+              "A sudden loss of smell or taste may mean a brain tumor or COVID-19. A gradual loss suggests drugs, a dry mouth, thrush or loose dentures."
             ]
           }
         ],
@@ -6247,13 +6247,13 @@
       },
       {
         "title": "Denture trauma and jaw osteonecrosis",
-        "mnemonic": "Pull plates to peek: biopsy at three weeks, bare bone at eight",
+        "mnemonic": "Take the dentures out before you look. Biopsy a sore that has not healed in three weeks.",
         "page": "459–461",
         "groups": [
           {
             "title": "",
             "items": [
-              "Always remove dentures before examining; relieve the denture or stop the suspect drug, then biopsy any lesion unhealed at 2–3 weeks.",
+              "Always take out the dentures before you examine. Relieve the denture or stop the suspect drug, and then biopsy any lesion that has not healed after 2–3 weeks.",
               "Medication-related osteonecrosis of the jaw (MRONJ): bare jawbone for more than 8 weeks, without jaw radiation; very low risk with osteoporosis doses, highest with high cancer doses plus a tooth extraction. Check the teeth before any bone-modifying therapy."
             ]
           }
@@ -6264,14 +6264,14 @@
       },
       {
         "title": "Autoimmune oral blistering",
-        "mnemonic": "Three ulcer tracks, three-week clock: biopsy plus glow to unlock.",
+        "mnemonic": "Is the sore mouth new, coming back, or chronic? Biopsy after three weeks.",
         "page": "460–461",
         "groups": [
           {
             "title": "",
             "items": [
-              "Three tracks: acute multiple lesions, recurring ulcers, chronic multiple lesions; add perilesional direct immunofluorescence when pemphigus, pemphigoid, or lichen planus is suspected.",
-              "Treat proven autoimmune disease with steroid gels, steroid rinses, or prednisone plus azathioprine, and watch for secondary candidiasis."
+              "Ask which pattern it is: many acute lesions, ulcers that come back, or many chronic lesions. When you suspect pemphigus, pemphigoid or lichen planus, add direct immunofluorescence from the tissue beside the lesion.",
+              "Treat a proven autoimmune disease with steroid gels, steroid rinses, or prednisone plus azathioprine, and watch for candidiasis that follows."
             ]
           }
         ],
@@ -6281,14 +6281,14 @@
       },
       {
         "title": "Oral cancer screening",
-        "mnemonic": "Hidden floor, three-week sore: biopsy fast, clear teeth first",
+        "mnemonic": "Look under the tongue. Biopsy a three-week sore.",
         "page": "460–461",
         "groups": [
           {
             "title": "",
             "items": [
-              "Risks: age, tobacco, heavy alcohol, human papillomavirus; men more than twice as often.",
-              "Look where cancer hides (floor of mouth, soft palate, retromolar pad); clear dental infection before cancer therapy and warn about mucositis, dry mouth, and osteoradionecrosis."
+              "The risks are age, tobacco, heavy alcohol and human papillomavirus. Men have it more than twice as often as women.",
+              "Look where cancer hides: the floor of the mouth, the soft palate and the retromolar pad. Treat dental infection before cancer therapy, and warn about mucositis, dry mouth and osteoradionecrosis."
             ]
           }
         ],
@@ -6298,14 +6298,14 @@
       },
       {
         "title": "Oral motor function and temporomandibular disorders",
-        "mnemonic": "Teeth chew, weak lips drool, under forty hurts the jaw",
+        "mnemonic": "The number of teeth decides how one chews. Drooling comes from weak lips.",
         "page": "461–462",
         "groups": [
           {
             "title": "",
             "items": [
-              "Tooth count, not age, drives chewing; drooling usually means weak lip closure, not excess saliva; phenothiazines can cause oral tardive dyskinesia.",
-              "Jaw or facial pain affects 3%–6% at 65 or older; opening under 40 mm with painful movement suggests temporomandibular disorder."
+              "The number of teeth, not age, decides how one chews. Drooling usually means that the lips close weakly, not that there is too much saliva. Phenothiazines can cause tardive dyskinesia of the mouth.",
+              "At 65 or older, 3%–6% have pain in the jaw or face. When the mouth opens less than 40 mm and moving it hurts, think of a temporomandibular disorder."
             ]
           }
         ],
@@ -6315,14 +6315,14 @@
       },
       {
         "title": "Functional dentition and barriers",
-        "mnemonic": "Twenty teeth to thrive; Cost, Need, Access, and Skill block the chair.",
+        "mnemonic": "Twenty teeth are enough to chew.",
         "page": "453, 462–463",
         "groups": [
           {
             "title": "",
             "items": [
-              "Twenty teeth are the minimum functional dentition; poor general health goes with fewer teeth, oral pain, and food avoidance.",
-              "Four barriers to dental care: cost, perceived need, physical access, and clinicians unprepared for geriatric complexity."
+              "Twenty teeth are the least that work well. Poor general health goes with fewer teeth, pain in the mouth and food that is avoided.",
+              "Older adults stay away from the dentist because of the cost, because they feel no need, because it is hard to get there, and because of clinicians who are not prepared for complex geriatric patients."
             ]
           }
         ],
@@ -6332,7 +6332,7 @@
       },
       {
         "title": "Oral screening and prophylaxis",
-        "mnemonic": "Pain or chew? Pull the tongue to view—two grams for top-risk hearts, skip joints.",
+        "mnemonic": "Ask about pain and chewing. Lift the tongue with gauze to look under it.",
         "page": "463–465",
         "groups": [
           {
@@ -6350,14 +6350,14 @@
       },
       {
         "title": "Adaptive oral hygiene in long-term care",
-        "mnemonic": "Sponge, ball, bike, or buzz—brush twice daily, visit quarterly to yearly.",
+        "mnemonic": "Brush at least twice a day, also in the nursing home.",
         "page": "465–466",
         "groups": [
           {
             "title": "",
             "items": [
-              "Near the end of life: comfort, dignity, pain relief, and no aspiration of teeth or dentures.",
-              "Brush on waking, after meals, and at bedtime, at least twice daily; widen grips with sponge, ball, or bicycle handle, or use an electric brush; dental visits every 3–6 months, yearly if edentulous."
+              "Near the end of life, aim for comfort, dignity and relief of pain, and see that no tooth or denture is aspirated.",
+              "Brush on waking, after meals and at bedtime, at least twice daily. A sponge, a ball or a bicycle handle makes the grip wider, or use an electric brush. Go to the dentist every quarter to half year, or yearly without teeth."
             ]
           }
         ],
@@ -6843,14 +6843,14 @@
     "36s": [
       {
         "title": "Gynecologic exam challenges",
-        "mnemonic": "Difficult exam? Check for stool; diethylstilbestrol daughters keep the annual rule.",
+        "mnemonic": "Difficult exam? Check for stool. DES daughters keep their annual exam.",
         "page": "527–529",
         "groups": [
           {
             "title": "",
             "items": [
-              "Every new visit: ask at least about vaginal bleeding and pelvic or vulvovaginal pain, the symptoms most likely to signal an urgent problem.",
-              "Trap: a difficult vaginal exam, or new urinary symptoms with abdominal discomfort, may be fecal impaction pressing on the urethra and bladder."
+              "At every new visit, ask at least about vaginal bleeding and about pelvic or vulvovaginal pain. These symptoms most often signal an urgent problem.",
+              "When the vaginal examination is difficult, or there are new urinary symptoms with discomfort in the abdomen, think of stool. Impacted stool can press on the urethra and bladder."
             ]
           }
         ],
@@ -6859,14 +6859,14 @@
       },
       {
         "title": "Benign breast symptoms",
-        "mnemonic": "One-duct drip is a malignancy tip; breast pain alone leaves the scan behind.",
+        "mnemonic": "Discharge from a single duct is a worry. Breast pain alone needs no mammogram.",
         "page": "529–530",
         "groups": [
           {
             "title": "",
             "items": [
-              "Examination cannot tell benign from malignant or solid from cystic, so every discrete lump goes to a breast specialist.",
-              "Breast pain alone is no indication for diagnostic mammography; look for chest-wall, nerve, zoster, cardiac or gallbladder sources first."
+              "The examination cannot tell a benign lump from a malignant lump, or a solid lump from a cyst. So send every discrete lump to a breast specialist.",
+              "Breast pain alone is no reason for a diagnostic mammography. First look for a source in the chest wall, a nerve, zoster, the heart or the gallbladder."
             ]
           }
         ],
@@ -6875,13 +6875,13 @@
       },
       {
         "title": "Pelvic pain differential",
-        "mnemonic": "Almond ovaries rarely ache: suspect bowel, bladder, bone, or Carnett's abdominal wall.",
+        "mnemonic": "After menopause the ovary rarely hurts. Think of bowel, bladder, bone or the abdominal wall.",
         "page": "527, 530–531",
         "groups": [
           {
             "title": "",
             "items": [
-              "Almond-sized postmenopausal ovaries rarely form painful cysts or twist; gynecologic cancer more often causes fullness than pain.",
+              "After menopause the ovaries are the size of an almond, and they rarely form painful cysts or twist. Gynecologic cancer causes fullness more often than pain.",
               "Carnett test: tenderness that worsens on a partial sit-up points to the abdominal wall (myofascial pain, found in 30% of patients with chronic abdominal pain) but does not exclude internal disease."
             ]
           }
@@ -6891,14 +6891,14 @@
       },
       {
         "title": "Vulvar dermatoses",
-        "mnemonic": "Porcelain figure-eight? Biopsy and steroids—not estrogen.",
+        "mnemonic": "White, porcelain-like skin of the vulva needs a biopsy and a steroid, not estrogen.",
         "page": "531–533",
         "groups": [
           {
             "title": "",
             "items": [
-              "Lichen sclerosus: porcelain-white plaques and a perianal figure-of-eight; confirm by biopsy and inspect at least yearly, since cancer can follow.",
-              "Trap: \"atrophy\" that does not respond to estrogen is often a vulvar dermatosis; genital psoriasis is red without silver scale."
+              "Lichen sclerosus makes porcelain-white plaques and a figure-of-eight around the anus. Confirm it by biopsy and look at it at least yearly, since cancer can follow.",
+              "\"Atrophy\" that does not respond to estrogen is often a skin disease of the vulva. Psoriasis of the genitals is red, without the silver scale."
             ]
           }
         ],
@@ -6907,7 +6907,7 @@
       },
       {
         "title": "Vulvar ulcers and neoplasia",
-        "mnemonic": "Young viral lesions creep; old lichen lesions sprint—and lymph nodes rule survival.",
+        "mnemonic": "The viral lesion of younger women grows slowly. The one from lichen in older women is fast.",
         "page": "532–533",
         "groups": [
           {
@@ -6923,14 +6923,14 @@
       },
       {
         "title": "Vulvodynia and dyspareunia",
-        "mnemonic": "Swab the ring, exclude everything: three-month vulvodynia takes a team.",
+        "mnemonic": "Vulvodynia is pain for three months with no cause found. Treat it with a team.",
         "page": "533",
         "groups": [
           {
             "title": "",
             "items": [
-              "Vulvodynia means vulvar pain for at least 3 months without an identifiable cause; map tenderness with a cotton swab, not a finger.",
-              "Treat it as a team (pelvic floor physical therapy, cognitive behavioral or sexual therapy, neuropathic drugs, estrogen if atrophy contributes); isolated vaginal pain without intercourse points to pelvic floor, bladder or bowel."
+              "Vulvodynia is pain of the vulva for at least 3 months, with no cause that can be found. Map the tender places with a cotton swab, not a finger.",
+              "Treat it as a team: physical therapy of the pelvic floor, cognitive behavioral or sexual therapy, drugs for neuropathic pain, and estrogen if atrophy plays a part. Vaginal pain without intercourse points to the pelvic floor, bladder or bowel."
             ]
           }
         ],
@@ -6939,14 +6939,14 @@
       },
       {
         "title": "Vaginal discharge workup",
-        "mnemonic": "Gray drops a Clue; Trich treats two; brown or red checks the uterus too.",
+        "mnemonic": "In Trichomonas treat the partner too. Brown or red discharge needs a look at the endometrium.",
         "page": "533–534",
         "groups": [
           {
             "title": "",
             "items": [
-              "Candida: thick, odorless white discharge with pseudohyphae; bacterial vaginosis: thin, gray, malodorous discharge with clue cells, treated only if bothersome or before vaginal surgery.",
-              "Trichomonas: treat partners and screen for other sexually transmitted infections; brown or red discharge always means endometrial evaluation."
+              "Candida gives a thick, white, odorless discharge with pseudohyphae. Bacterial vaginosis gives a thin, gray discharge with a bad smell and clue cells. Treat it only if it bothers the woman or before vaginal surgery.",
+              "In Trichomonas, treat the partners too and screen for other sexually transmitted infections. Brown or red discharge always means that the endometrium must be examined."
             ]
           }
         ],
@@ -6955,14 +6955,14 @@
       },
       {
         "title": "Genitourinary syndrome of menopause: local estrogen",
-        "mnemonic": "Two weeks to build, twice weekly to keep; Estring stays local, Femring runs deep.",
+        "mnemonic": "Vaginal estrogen: daily for two weeks, then twice a week. Estring acts locally, and Femring in the whole body.",
         "page": "534–536",
         "groups": [
           {
             "title": "",
             "items": [
-              "Creams are cheap and soothing but dose less exactly: about a pea-size 1/4 to 1/2 g twice weekly is enough.",
-              "Low-dose vaginal estrogen needs no progestin or routine endometrial surveillance; after breast cancer try nonhormonal measures first, and women on aromatase inhibitors need oncology input."
+              "Creams are cheap and soothing, but the dose is less exact. About the size of a pea, 1/4 to 1/2 g, twice weekly is enough.",
+              "Low-dose vaginal estrogen needs no progestin and no routine check of the endometrium. After breast cancer, first try measures without hormones. A woman on an aromatase inhibitor needs the advice of her oncologist."
             ]
           }
         ],
@@ -6971,14 +6971,14 @@
       },
       {
         "title": "Stopping cervical screening",
-        "mnemonic": "Stop screening only when three keys lock: age, low risk, and ten clean years.",
+        "mnemonic": "Stop cervical screening when the woman is old enough, at low risk, and had clean tests in the past ten years.",
         "page": "536–537",
         "groups": [
           {
             "title": "",
             "items": [
               "Low risk excludes cervical intraepithelial neoplasia grade 2–3 within 25 years, HIV or other immunosuppression, prior genital tract cancer and in-utero diethylstilbestrol; a new partner after 65 does not restart screening.",
-              "No screening after total hysterectomy for benign disease, but confirm the cervix is really gone; a visible lesion needs biopsy, not cytology."
+              "After a total hysterectomy for benign disease no screening is needed, but make sure that the cervix is really gone. A visible lesion needs a biopsy, not cytology."
             ]
           }
         ],
@@ -6987,14 +6987,14 @@
       },
       {
         "title": "Postmenopausal bleeding workup",
-        "mnemonic": "Every bleed checks the womb: thin scans can miss the meanest type.",
+        "mnemonic": "Look into every bleeding after menopause. A thin lining does not rule out the worst type.",
         "page": "537–539",
         "groups": [
           {
             "title": "",
             "items": [
               "Hazzard favors biopsy in older women or recurrent bleeding even with a thin lining. Now most women have both ultrasound and biopsy at the first evaluation.",
-              "Papillary serous carcinoma is 10% of uterine cancers but 40% of uterine cancer deaths; screen every endometrial cancer for Lynch syndrome."
+              "Papillary serous carcinoma is 10% of uterine cancers but 40% of the deaths from uterine cancer. Screen every endometrial cancer for Lynch syndrome."
             ]
           }
         ],
@@ -7003,14 +7003,14 @@
       },
       {
         "title": "Adnexal mass triage",
-        "mnemonic": "Simple below ten? Scan again; complex or bloated? Refer right then.",
+        "mnemonic": "A simple cyst under 10 cm can wait for another scan. Refer a complex one.",
         "page": "527, 539–540",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most postmenopausal adnexal masses are benign, and half of simple cysts under 10 cm resolve, so repeat ultrasound and cancer antigen 125 (CA-125) before operating.",
-              "Ultrasound and CA-125 fail as screening in low-risk women but help when bloating, pelvic, bowel or urinary symptoms persist; first surgery by a gynecologic oncologist gives better outcomes on average."
+              "After menopause, most adnexal masses are benign, and half of the simple cysts under 10 cm go away. So before an operation, repeat the ultrasound and the CA-125 blood test.",
+              "Ultrasound and CA-125 fail as screening in women at low risk. They help when bloating or pelvic, bowel or urinary symptoms go on. On average, outcomes are better when a gynecologic oncologist does the first operation."
             ]
           }
         ],
@@ -7019,14 +7019,14 @@
       },
       {
         "title": "Systemic hormone therapy",
-        "mnemonic": "Start too late, vessels pay; stop too fast, flushes stay.",
+        "mnemonic": "Do not start systemic hormones after 65. Do not stop them suddenly.",
         "page": "540",
         "groups": [
           {
             "title": "",
             "items": [
               "Hazzard: starting systemic hormone therapy after 65 is contraindicated; continuing is individualized at the lowest dose and never for disease prevention; taper unless stopping is urgent.",
-              "New flushes years after menopause are not hormonal until proven: check medications, supplements and thyroid; if still unsure, try transdermal estrogen for 1 to 3 months."
+              "New flushes years after menopause are not hormonal until proven. Check drugs, supplements and the thyroid. If you are still unsure, try transdermal estrogen for 1 to 3 months."
             ]
           }
         ],
@@ -7035,14 +7035,14 @@
       },
       {
         "title": "Urethral and bladder disorders",
-        "mnemonic": "Soft at six takes estrogen, three Ds take a scan, voiding takes away bladder pain.",
+        "mnemonic": "A soft red mass at the opening of the urethra shrinks with estrogen. A hard mass suggests cancer.",
         "page": "541",
         "groups": [
           {
             "title": "",
             "items": [
-              "Caruncle: a soft red 6 o'clock mass that shrinks with topical estrogen; a firm or hard urethral mass suggests cancer.",
-              "Diverticulum: the 3 Ds (dysuria, dyspareunia, dribbling) and magnetic resonance imaging before excision; interstitial cystitis pain worsens as the bladder fills and eases on voiding."
+              "A caruncle is a soft red mass at 6 o'clock that shrinks with topical estrogen. A firm or hard mass of the urethra suggests cancer.",
+              "A diverticulum gives the 3 Ds: dysuria, dyspareunia and dribbling. It needs magnetic resonance imaging before excision. The pain of interstitial cystitis grows as the bladder fills, and eases on voiding."
             ]
           }
         ],
@@ -7051,14 +7051,14 @@
       },
       {
         "title": "Pelvic organ prolapse",
-        "mnemonic": "Ring holds middle stages, Gellhorn fills stage four; colpocleisis closes the door.",
+        "mnemonic": "A ring pessary holds a moderate prolapse, and a Gellhorn holds a severe prolapse. Colpocleisis closes the vagina.",
         "page": "541–545",
         "groups": [
           {
             "title": "",
             "items": [
-              "Refer for nonhealing ulcers, bleeding, raised postvoid residual with recurrent urinary infections, or hydronephrosis; otherwise observe and add estrogen cream once or twice weekly.",
-              "Enterocele is the only true hernia; colpocleisis suits frail women who forgo intercourse; reducing prolapse can unmask stress incontinence."
+              "Refer for ulcers that do not heal, bleeding, hydronephrosis, or a raised postvoid residual with recurrent urinary infections. Otherwise observe, and add estrogen cream once or twice weekly.",
+              "Enterocele is the only true hernia. Colpocleisis suits frail women who forgo intercourse. Reducing prolapse can unmask stress incontinence."
             ]
           }
         ],
@@ -7069,15 +7069,15 @@
     "37s": [
       {
         "title": "Male sexual aging and inclusive history",
-        "mnemonic": "Slowed, not stopped: age stretches every phase, and the patient waits for you to ask.",
+        "mnemonic": "With age, sex slows but does not stop, so bring it up yourself.",
         "page": "547–549",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most adults think sex is a fit topic for their doctor, yet it is rarely charted (70% versus under 2%): raise it yourself.",
-              "Testosterone trap: only four changes may be somewhat testosterone-sensitive (less rigidity, vaguer sense of impending orgasm, shorter orgasm, resolution without ejaculation); the rest is normal slowing.",
-              "Gay, bisexual or transgender men: take an inclusive history, test for sexually transmitted infections, check for anal cancer after anal sex, and encourage a named health-care proxy."
+              "70% of adults think that sex is a fit subject for their doctor, yet it stands in fewer than 2% of the notes, so bring it up yourself.",
+              "Only four changes may depend somewhat on testosterone: less rigidity, a weaker feeling that orgasm is near, a shorter orgasm, and an erection that passes without ejaculation. The rest is normal slowing.",
+              "In gay, bisexual or transgender men, take an open history and test for sexually transmitted infections. Check for anal cancer after anal sex, and advise the patient to name a health-care proxy."
             ]
           }
         ],
@@ -7086,15 +7086,15 @@
       },
       {
         "title": "Long-term care consent and dementia sexuality",
-        "mnemonic": "No proxy in the bedroom: only the resident's own knowledge, capacity and voluntariness can consent.",
+        "mnemonic": "Only the resident can consent to sex, and no proxy can.",
         "page": "548–549",
         "groups": [
           {
             "title": "",
             "items": [
-              "When cognition is impaired, assess capacity for this decision; a formal psychological evaluation may be needed.",
-              "Dementia does not end sexuality: most partnered men with dementia living at home stay active; ask the spouse, frame conflicts as part of dementia, suggest touch, holding hands, massage.",
-              "Inappropriate sexual behavior (7%–25%; more in men, nursing homes, severe dementia) has no established protocol or controlled drug trial: try redirection, distraction, clothing changes, single rooms, family support."
+              "When cognition is impaired, check whether the resident has the capacity for this decision. A formal psychological evaluation may be needed.",
+              "Dementia does not end sexuality. Most men with dementia who live at home with a partner stay active. Ask the spouse, explain conflicts as part of dementia, and suggest touch, holding hands and massage.",
+              "Inappropriate sexual behavior affects 7% to 25% of people with dementia, more often men, nursing-home residents, and those with severe impairment. There is no established treatment protocol. There is no controlled trial of drugs either. Redirection, distraction, clothing changes, single rooms, and family support have been tried."
             ]
           }
         ],
@@ -7103,15 +7103,15 @@
       },
       {
         "title": "Erectile dysfunction as a vascular sentinel",
-        "mnemonic": "ED = Endothelial Distress: under 70, look for the heart disease and diabetes behind the erection.",
+        "mnemonic": "Erectile dysfunction can be the first sign of heart disease or diabetes.",
         "page": "549–550",
         "groups": [
           {
             "title": "",
             "items": [
-              "Erectile dysfunction (ED) is the commonest male sexual disorder; the others are low libido, performance anxiety (including widower's syndrome) and inability to climax. Age alone is a major risk factor.",
-              "Vascular disease is the commonest cause and diabetes the commonest single disease: test every new case for diabetes, and screen men under 70 for occult cardiovascular disease.",
-              "Shared risks (diabetes, hypertension, hyperlipidemia, smoking) mean the penis, a high-flow organ, may show atherosclerosis before the heart does."
+              "Erectile dysfunction (ED) is the most common sexual disorder of men. The others are low libido, performance anxiety (including widower's syndrome) and no orgasm. Age alone is a major risk factor.",
+              "Vascular disease is the most common cause, and diabetes the most common single disease. Test every new case for diabetes, and screen men under 70 for hidden cardiovascular disease.",
+              "Diabetes, hypertension, hyperlipidemia and smoking harm both the heart and the penis. The penis needs a high flow, so atherosclerosis may show there before it shows in the heart."
             ]
           }
         ],
@@ -7120,15 +7120,15 @@
       },
       {
         "title": "Neurologic, systemic, endocrine, and urologic causes",
-        "mnemonic": "Multiple sclerosis comes and goes, oxygen may help the lungs, dialysis won't fix the kidneys, thyroid takes six months.",
+        "mnemonic": "Dialysis does not improve ED. After thyroid correction, recovery may take up to 6 months.",
         "page": "550–551",
         "groups": [
           {
             "title": "",
             "items": [
-              "About half of men who develop multiple sclerosis first present with ED, which can come and go with relapses.",
-              "Stroke-related ED often brings ejaculatory problems; hypothyroidism delays ejaculation, hyperthyroidism hastens it.",
-              "Prostate: transurethral resection seldom causes ED; radical prostatectomy causes some ED in about 60% (nerve-sparing helps); pelvic radiation in up to 36%."
+              "About half of the men who develop multiple sclerosis first come with ED, which can come and go with the relapses.",
+              "ED after a stroke often comes with problems of ejaculation. Hypothyroidism delays ejaculation, and hyperthyroidism hastens it.",
+              "After transurethral resection of the prostate, ED is rare. Radical prostatectomy causes some ED in about 60%, and nerve-sparing helps. Pelvic radiation causes it in up to 36%."
             ]
           }
         ],
@@ -7137,14 +7137,14 @@
       },
       {
         "title": "Lifestyle risks and medication-induced dysfunction",
-        "mnemonic": "Drugs unmask, they rarely create: a fully potent man seldom loses erections to a pill.",
+        "mnemonic": "A drug seldom causes erectile dysfunction by itself. It uncovers a problem that was there.",
         "page": "551",
         "groups": [
           {
             "title": "",
             "items": [
-              "Offenders by class: beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (selective serotonin reuptake inhibitors, venlafaxine, tricyclics).",
-              "Obesity alone adds 20% risk and exercise protects whatever the weight; smoking and heavy alcohol also harm. Fix lifestyle, drugs and reversible causes before direct therapy."
+              "The usual drugs are beta-blockers, diuretics, antiandrogens, long-term opioids, and antidepressants (selective serotonin reuptake inhibitors, venlafaxine and tricyclics).",
+              "Obesity alone adds 20% to the risk, and exercise protects at any weight. Smoking and heavy alcohol also harm. Correct the lifestyle, the drugs and reversible causes before you treat the ED itself."
             ]
           }
         ],
@@ -7153,15 +7153,15 @@
       },
       {
         "title": "Evaluation and oral phosphodiesterase-5 inhibitors",
-        "mnemonic": "Phosphodiesterase-5 (PDE-5) pills need a spark and never meet nitrates; sildenafil and vardenafil want an empty stomach and can tint the world blue.",
+        "mnemonic": "Never give a PDE-5 inhibitor with a nitrate. Take sildenafil and vardenafil on an empty stomach.",
         "page": "551–552",
         "groups": [
           {
             "title": "",
             "items": [
-              "Open with a normalizing question (\"Are you satisfied with your sexual activity?\"), then history from patient and partner, vascular and diabetes screen, depression and drug review.",
-              "Tadalafil lasts longest and avanafil may act fastest, with little food effect; diabetes or prostatectomy blunts the response; caution with alpha-blockers for urinary symptoms.",
-              "Common side effects: headache, flushing, rhinitis, dyspepsia, myalgia, dizziness, back pain, lower blood pressure."
+              "Begin with a question that sounds normal: \"Are you satisfied with your sexual activity?\" Then take the history from the patient and the partner, screen for vascular disease, diabetes and depression, and review the drugs.",
+              "Tadalafil lasts longest, and avanafil may act fastest. Food does not interfere much with either. Diabetes or prostatectomy blunts the response. Men taking alpha-blockers for urinary symptoms need caution.",
+              "The common side effects are headache, flushing, rhinitis, dyspepsia, muscle and back pain, dizziness and a lower blood pressure."
             ]
           }
         ],
@@ -7170,14 +7170,14 @@
       },
       {
         "title": "Local therapy, vacuum devices, and implants",
-        "mnemonic": "When pills can't be used, go local: needle, urethra, vacuum, then implant.",
+        "mnemonic": "When pills cannot be used, treat locally: injection, urethral drug or vacuum device. An implant comes last.",
         "page": "552",
         "groups": [
           {
             "title": "",
             "items": [
-              "Intracavernous alprostadil (prostaglandin E1) works without the nitrate interaction; the costs are mild pain, fibrosis and prolonged erections. Transurethral alprostadil needs vigorous penile massage after insertion.",
-              "Vacuum device: ring off by 30 minutes, care with anticoagulants; only about 12% of men choose it first. Implants come last, with infection the main risk; oral yohimbine or phentolamine is weak and rarely used."
+              "Alprostadil (prostaglandin E1) injected into the penis does not interact with nitrates. It can cause mild pain, fibrosis and long erections. When it is put into the urethra, the penis must be massaged vigorously afterward.",
+              "With a vacuum device, the ring must not stay on for more than 30 minutes. Take care with anticoagulants. Only about 12% of men choose it first. Implants come last, with infection the main risk. Oral yohimbine and phentolamine work poorly and are rarely used."
             ]
           }
         ],
@@ -7186,13 +7186,13 @@
       },
       {
         "title": "Androgen physiology and diagnosing hypogonadism",
-        "mnemonic": "Two dawn lows plus symptoms: no hypogonadism without both.",
+        "mnemonic": "Hypogonadism needs symptoms and low testosterone on two mornings.",
         "page": "551–552",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: sexual function needs surprisingly little testosterone; libido tracks the level more consistently than erections do. Castration-range androgen deprivation for prostate cancer does cut libido, activity and erections.",
+              "Sexual function needs surprisingly little testosterone. Libido follows the level more closely than erections do. Treatment of prostate cancer that lowers testosterone to the castration range does cut libido, activity and erections.",
               "Before treatment, check for active prostate or breast cancer, severe untreated sleep apnea, heart failure and high hematocrit. Assess a baseline of 48–50% carefully and defer at 54% or more."
             ]
           }
@@ -7202,14 +7202,14 @@
       },
       {
         "title": "Testosterone therapy evidence and TRAVERSE safety",
-        "mnemonic": "Testosterone fuels desire more than erections, and only when the level is truly low.",
+        "mnemonic": "Testosterone helps desire more than erections, and only when the level is truly low.",
         "page": "553",
         "groups": [
           {
             "title": "",
             "items": [
-              "In hypogonadal men (Testosterone Trials, meta-analysis) gains in libido, activity and erections are modest to moderate; the erection gain is smaller than with a PDE-5 inhibitor.",
-              "Eugonadal men gain nothing; for a PDE-5 inhibitor nonresponder, add testosterone only in severe hypogonadism.",
+              "In men with hypogonadism (Testosterone Trials and a meta-analysis), libido, activity and erections improve modestly to moderately. Erections improve less than with a PDE-5 inhibitor.",
+              "Men with a normal level gain nothing. When a PDE-5 inhibitor has failed, add testosterone only in severe hypogonadism.",
               "In TRAVERSE, testosterone and placebo had similar rates of major cardiovascular events. Atrial fibrillation, acute kidney injury, pulmonary embolism and clinical fractures were more frequent with testosterone."
             ]
           }
@@ -7745,15 +7745,15 @@
     "40s": [
       {
         "title": "Geroscience hypothesis and eight aging pillars",
-        "mnemonic": "EPIC MASS pillars age the mass: Epigenetics, Proteostasis, Inflammation, Cellular senescence, Macromolecular damage, Altered metabolism, Stress adaptation, Stem cells.",
+        "mnemonic": "Aging has a shared biology, so slowing it could delay many diseases at once.",
         "page": "593–595",
         "groups": [
           {
             "title": "",
             "items": [
-              "Hypothesis: shared aging biology drives many chronic diseases at once, which is why age is the biggest shared risk factor for death from most of them (Figure 40-2).",
-              "Trap: healthspan is healthy, active life before functional limitation and dependence; lifespan (usually the median) can include years with disability.",
-              "Trap: Hazzard's biological-aging diagram already includes inflammation; the canonical update expanded the prior hallmark list to 12 by adding disabled macroautophagy, chronic inflammation, and dysbiosis (López-Otín, Cell)."
+              "The hypothesis is that the biology of aging drives many chronic diseases at once. This is why age is the biggest shared risk factor for death from most of them.",
+              "Healthspan is the time of healthy, active life, before limits in function and dependence. Lifespan, usually given as the median, can include years with disability.",
+              "The book's diagram of biological aging already includes inflammation. The later list has 12 hallmarks, because it added disabled macroautophagy, chronic inflammation and dysbiosis (López-Otín, Cell)."
             ]
           }
         ],
@@ -7762,14 +7762,14 @@
       },
       {
         "title": "Caloric restriction and malleable aging biology",
-        "mnemonic": "Forty from the Thirties: 1930s rodents eating less, without malnutrition, lived up to 40% longer.",
+        "mnemonic": "Rodents that ate less, without malnutrition, lived up to 40% longer.",
         "page": "593–595",
         "groups": [
           {
             "title": "",
             "items": [
-              "Hook: the restriction works only without malnutrition, and it has been repeated in many species, including non-human primates.",
-              "Link: many of its effects run through signaling pathways such as mechanistic target of rapamycin (mTOR), the pathway rapamycin blocks."
+              "The restriction works only without malnutrition. The effect has been repeated in many species, including non-human primates.",
+              "Many of its effects run through signaling pathways such as mechanistic target of rapamycin (mTOR), the pathway rapamycin blocks."
             ]
           }
         ],
@@ -7778,15 +7778,15 @@
       },
       {
         "title": "Multifactorial geriatric syndromes and upstream targeting",
-        "mnemonic": "Four Shared S-Signals sink syndromes: Slow chair stands, Strength-weak arms, Sensory loss, Sad or anxious mood — pull upstream roots, not one leaf.",
+        "mnemonic": "Slow chair stands, weak arms, poor senses and low mood lead to several syndromes at once.",
         "page": "595–597",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam link: the four shared factors predict three different outcomes (urinary incontinence, falls, functional dependence), so one intervention such as exercise can help all three.",
-              "Trap: a single-gene disease such as phenylketonuria fits the linear model; geriatric syndromes do not (many small chronic predisposing factors, then an acute precipitant).",
-              "Upstream beats downstream: targeting senescence reaches inflammation and other pathways, whereas downstream anti-inflammatory approaches have at times shown less clinical benefit."
+              "The same four factors predict urinary incontinence, falls and dependence. So a single measure such as exercise can help against all of them.",
+              "A single-gene disease such as phenylketonuria fits the linear model. Geriatric syndromes do not. Many small chronic predisposing factors raise the risk, and then an acute factor precipitates the syndrome.",
+              "It is better to treat near the root. Targeting senescence reaches inflammation and other pathways, whereas anti-inflammatory treatment further down has at times shown less clinical benefit."
             ]
           }
         ],
@@ -7795,14 +7795,14 @@
       },
       {
         "title": "Preclinical aging drugs and sex-specific findings",
-        "mnemonic": "Outbred mice test true: Rapamycin and Glycine help Both sexes; Acarbose, Protandim and Estradiol help mainly Males; Metformin alone misses.",
+        "mnemonic": "In mice, rapamycin lengthens life in both sexes. Metformin alone does not.",
         "page": "597–598",
         "groups": [
           {
             "title": "",
             "items": [
               "Acarbose, protandim and 17-α-estradiol work mainly in males; nordihydroguaiaretic acid and aspirin also helped only males, and aspirin did not replicate in 2019.",
-              "Trap: Table 40-3 lists metformin and exercise under healthspan plus lifespan, yet metformin alone did not extend lifespan in the Interventions Testing Program; only rapamycin plus metformin did.",
+              "Table 40-3 lists metformin and exercise under both healthspan and lifespan. Yet in the Interventions Testing Program, metformin alone did not lengthen life, and only rapamycin with metformin did.",
               "Later cohorts (2020, 2024): male-only gains with canagliflozin (+14% median), astaxanthin (+12%) and meclizine (+8%); fisetin did not extend lifespan."
             ]
           }
@@ -7812,14 +7812,14 @@
       },
       {
         "title": "Senotherapeutics and early human translational trials",
-        "mnemonic": "Senolytics Snap anti-apoptotic shields; Senomorphics Silence inflammatory signals — human pilots test safety and target engagement, not lifespan.",
+        "mnemonic": "Senolytics kill senescent cells, and senomorphics only quiet them.",
         "page": "598–599, 602",
         "groups": [
           {
             "title": "",
             "items": [
-              "Senolytics kill senescent cells by blocking their anti-apoptotic defences; senomorphics only quiet the senescence-associated secretory phenotype.",
-              "Book's human examples: a rapamycin analogue improved influenza vaccine response and cut reported infections; dasatinib plus quercetin was safe in idiopathic pulmonary fibrosis; Targeting Aging with Metformin (TAME) aims to make aging a regulatory drug target.",
+              "Senolytics block the defenses that keep senescent cells alive, and so kill them. Senomorphics only quiet the signals that these cells send out, the senescence-associated secretory phenotype.",
+              "Among the book's human examples, a rapamycin analogue improved the influenza vaccine response and cut reported infections. Dasatinib plus quercetin was safe in idiopathic pulmonary fibrosis. The Targeting Aging with Metformin (TAME) trial aims to make aging a target for drug development.",
               "Later trials: phase 3 RTB101 missed its endpoint (26% vs 25%), CALERIE achieved only 11.7% restriction, and dasatinib plus quercetin missed its bone endpoint in 60 women."
             ]
           }
@@ -7829,15 +7829,15 @@
       },
       {
         "title": "Healthspan versus resilience trial designs and enrollment",
-        "mnemonic": "Healthspan Halts the slow slope; Resilience Rebounds from acute shock — Diverse Diseases Primary, Function Secondary, Biomarkers Tertiary.",
+        "mnemonic": "Healthspan trials follow the slow decline. Resilience trials test rebound from acute shock.",
         "page": "598–601",
         "groups": [
           {
             "title": "",
             "items": [
-              "Healthspan trial: slows gradual decline; high impact on multimorbidity, but hard to separate a single-disease effect from an aging effect.",
-              "Resilience trial: rebound after surgery, trauma or myocardial infarction; short-term endpoints (30-day survival, length of stay after elective surgery), but heterogeneous stressors and more risk of harm.",
-              "Primary endpoint: time to a new chronic disease from unrelated disease families. Enrol very old and multimorbid people, avoiding both the near-futile and the ultra-healthy (too few events)."
+              "A healthspan trial slows a gradual decline. It can do much against multimorbidity, but it is hard to tell the effect on a single disease from the effect on aging.",
+              "A resilience trial looks at recovery after surgery, trauma or myocardial infarction. Its endpoints are short, such as 30-day survival or the length of stay after elective surgery. But the stressors differ, and the risk of harm is higher.",
+              "The main endpoint is the time to a new chronic disease from another disease family. Take in very old and multimorbid people. Leave out those near the end of life, and also the very healthy, who have too few events."
             ]
           }
         ],
@@ -7846,15 +7846,15 @@
       },
       {
         "title": "Aging biomarkers: six validation steps and classes",
-        "mnemonic": "Six steps climb from Age to Mediation: Age, Mortality, Multi-disease, Moves with time, Risk shift, Mediation — telomeres too noisy, methylation clocks calibration-bound.",
+        "mnemonic": "No blood test measures aging. A marker must show that changing it changes the outcome.",
         "page": "601–602",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: low-density lipoprotein cholesterol can stand in for heart disease because it is causal; aging has no single causal pathway, so no single biomarker can stand in for it.",
-              "Anti-cytokine drugs (anakinra, canakinumab, tocilizumab) treat inflammatory disease but show little evidence of slowing aging itself in the absence of underlying disease; inflammation still works as a response marker.",
-              "Classes: blood index, physiologic composites (Klemera-Doubal age slowed by 2 years of CALERIE restriction), telomere length (too variable), deoxyribonucleic acid (DNA) methylation clocks (each tied to its calibration)."
+              "Low-density lipoprotein cholesterol can stand in for heart disease because it causes it. Aging has no single causal pathway, so no single biomarker can stand in for it.",
+              "Drugs against cytokines (anakinra, canakinumab, tocilizumab) treat inflammatory disease, but there is little evidence that they slow aging in people without disease. Inflammation is still useful as a marker of response.",
+              "The classes are a blood index, physiologic composites, telomere length, and deoxyribonucleic acid (DNA) methylation clocks. In CALERIE, 2 years of restriction slowed the rise in Klemera-Doubal physiologic age. Telomere length is too variable. Each clock is tied to its calibration."
             ]
           }
         ],
@@ -7863,15 +7863,15 @@
       },
       {
         "title": "Counseling on anti-aging therapies and field barriers",
-        "mnemonic": "Plausible is not Proven, Clinics are not Trials, Adaptive is not Broken — zero approved anti-aging drugs.",
+        "mnemonic": "No drug is approved against aging, and a good theory is not proof.",
         "page": "593, 602–603",
         "groups": [
           {
             "title": "",
             "items": [
-              "Answer pattern: common-sense clinical judgment ahead of rigorous trials and regulatory approval; a plausible mechanism or a mouse survival curve is not enough.",
-              "Why caution: most investigational drugs fail, and older adults are at greater risk of harm from misused medications or procedures.",
-              "Barrier: few investigators combine geriatric medicine, aging biology, research methods and trials in older adults, so geriatricians need geroscience knowledge."
+              "When you are asked about these substances ahead of rigorous trials and approval, let common-sense clinical judgment prevail. A plausible mechanism or a mouse survival curve is not enough.",
+              "Be careful, because most investigational drugs fail, and older adults are at greater risk of harm from drugs or procedures that are misused.",
+              "Few investigators know geriatric medicine, the biology of aging, research methods and trials in older adults all together. So geriatricians need to know geroscience."
             ]
           }
         ],
@@ -7882,15 +7882,15 @@
     "41s": [
       {
         "title": "Multiple chronic conditions versus comorbidity",
-        "mnemonic": "Co-morbidity orbits one Core index; Multiple conditions (≥2 lasting ≥1 year) act as coupled pairs without one master.",
+        "mnemonic": "Comorbidity belongs to a main disease. Multiple chronic conditions have no main disease.",
         "page": "605–606",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: comorbidity is always relative to one index disease; multiple chronic conditions (MCC) have no index disease, and the patient's main problem shifts from week to week.",
+              "In comorbidity there is always a main (index) disease. In multiple chronic conditions (MCC) there is none, and the patient's main problem changes from week to week.",
               "MCC (National Quality Forum): two or more concurrent chronic conditions that together harm health, function or quality of life and need complex management.",
-              "Counting misleads: heart failure with chronic kidney disease are coupled (treating one changes the other), unlike osteoarthritis with hypothyroidism."
+              "Counting diseases can mislead. Heart failure and chronic kidney disease are linked, so treating the one changes the other. Osteoarthritis and hypothyroidism are not."
             ]
           }
         ],
@@ -7899,16 +7899,16 @@
       },
       {
         "title": "Global prevalence, mood gradients, and socioeconomic patterns",
-        "mnemonic": "One in Three globally; Poorer pays 10–15 years sooner; each added physical illness deepens the blues (14→21→30→37%).",
+        "mnemonic": "One in three adults has more than one chronic condition.",
         "page": "605–608",
         "groups": [
           {
             "title": "",
             "items": [
-              "Estimates swing with which conditions are counted, so check the denominator before comparing two figures.",
-              "Chronic kidney disease is the condition most often accompanied by another (usually diabetes or heart failure).",
-              "Scotland 2012: the poorest areas start multimorbidity 10–15 years earlier, with more mental illness; the gap opens in the second decade and closes in the eighth (perhaps survival bias).",
-              "Trap: globally the link with socioeconomic status is weak, possibly because risk behaviours cluster in the poor in rich countries but in the better-off in low- and middle-income countries."
+              "The figures depend on which conditions are counted, so check this before you compare studies.",
+              "Chronic kidney disease is the condition that most often comes with another, usually diabetes or heart failure.",
+              "In Scotland (2012), multimorbidity starts 10–15 years earlier in the poorest areas, with more mental illness. The gap opens in the second decade of life and closes in the eighth, perhaps because the sickest have died.",
+              "In the whole world, the link with poverty is weak. In rich countries the unhealthy habits are more common in the poor, but in low- and middle-income countries in those who are better off."
             ]
           }
         ],
@@ -7917,13 +7917,13 @@
       },
       {
         "title": "Utilization, care quality gaps, disability, and quality of life",
-        "mnemonic": "More visits yet More gaps — Mood (depression, anxiety) and Stroke hit older function hardest, Hypertension least.",
+        "mnemonic": "More visits do not mean better care. Depression, anxiety and stroke hurt function most.",
         "page": "607–609",
         "groups": [
           {
             "title": "",
             "items": [
-              "More care, worse care: more adverse drug events and interactions; psychosis plus arthritis means less arthritis treatment, yet a somatic illness such as diabetes makes psychiatric treatment more likely.",
+              "More care can be worse care, with more adverse drug events and interactions. With psychosis, arthritis is treated less. Yet with a somatic illness such as diabetes, psychiatric treatment is more likely.",
               "Spain 2014 (over 50): women had worse disability than men (9.9 vs 7.3 with two conditions); chronic obstructive pulmonary disease plus asthma was no worse than either alone.",
               "Israel: of people 65 and over who needed care, 8.0% forwent medical care and 5.7% forwent medicines for economic reasons (Central Bureau of Statistics social survey 2022–2024; Brookdale yearbook 2025, Table 3.24)."
             ]
@@ -7934,7 +7934,7 @@
       },
       {
         "title": "Single-disease guideline clashes and cumulative workload",
-        "mnemonic": "Five single-disease rules spawn Twelve pills in Nineteen daily doses — reconcile guidelines instead of stacking checklists.",
+        "mnemonic": "Guidelines for single diseases gave one woman 12 medicines in 19 daily doses.",
         "page": "609–610",
         "groups": [
           {
@@ -7950,7 +7950,7 @@
       },
       {
         "title": "Polypharmacy, explicit versus implicit tools, and deprescribing",
-        "mnemonic": "Over Four, Watch the Floor; Explicit lists (Beers, STOPP/START) Flag fast, Implicit Medication Appropriateness Index asks Ten.",
+        "mnemonic": "With more than four drugs, watch for falls.",
         "page": "610–611",
         "groups": [
           {
@@ -7967,15 +7967,15 @@
       },
       {
         "title": "Appraising limited trial evidence: absolute risk and time to benefit",
-        "mnemonic": "Trials hold Half the illnesses; Relative inflates, Absolute anchors; Benefit must beat life's clock.",
+        "mnemonic": "Trial patients have half as many illnesses as yours. The benefit must come within the patient's life.",
         "page": "611–612",
         "groups": [
           {
             "title": "",
             "items": [
-              "Ask: were people with multiple conditions in the trial, and did a condition such as chronic kidney disease change benefit or harm?",
-              "Prefer outcomes patients feel (stroke needing admission, walking limited by breathlessness) over markers (low-density lipoprotein, forced expiratory volume in 1 second).",
-              "Relative risk reduction inflates benefit, and multiple conditions shift baseline risk; if time to benefit (for example 5 years) exceeds likely survival, starting may not help."
+              "Were people with multiple conditions in the trial? Did a condition such as chronic kidney disease change the benefit or the harm?",
+              "Prefer outcomes that the patient feels, such as a stroke that needs admission or walking limited by breathlessness. Markers such as low-density lipoprotein or forced expiratory volume in 1 second say less.",
+              "The relative risk reduction makes the benefit look larger, and multiple conditions change the baseline risk. If the benefit needs 5 years, for example, and the patient will probably not live so long, the drug may not help."
             ]
           }
         ],
@@ -7984,15 +7984,15 @@
       },
       {
         "title": "Care coordination and partnering with informal care partners",
-        "mnemonic": "Caregivers are Care Partners — Identify, Assess, Support the unasked half while guarding privacy and autonomy.",
+        "mnemonic": "The caregiver is a partner. Ask whether the caregiver needs help.",
         "page": "612",
         "groups": [
           {
             "title": "",
             "items": [
-              "Scattered, episodic care brings unnecessary tests and procedures, harm and family burden; care or case managers (usually nurses or social workers) have mixed evidence.",
-              "Having a caregiver is associated with better adherence, healthier behaviour and fewer emergency visits; caregiving is associated with more burden and worse quality of life for the caregiver.",
-              "Almost half of caregivers help with health tasks, and almost half were not asked whether they needed help (National Academies: identify, assess, support)."
+              "Care from many places, visit by visit, brings unnecessary tests and procedures, harm and a burden on the family. The evidence on care or case managers, who are usually nurses or social workers, is mixed.",
+              "Patients with a caregiver keep better to the treatment, live more healthily and have fewer emergency visits. The caregivers themselves have more burden and a worse quality of life.",
+              "Almost half of the caregivers help with health tasks, and almost half were not asked whether they needed help. The National Academies advise: identify, assess and support them."
             ]
           }
         ],
@@ -8001,15 +8001,15 @@
       },
       {
         "title": "Priorities, health trajectory, and treatment burden",
-        "mnemonic": "Matters Most comes first: Ask permission, then Horizon and Lag (screening 10 years, blood pressure 2–3), then Trim the 2-hour daily burden.",
+        "mnemonic": "Screening helps after about 10 years, and blood pressure treatment after 2 to 3.",
         "page": "612–613",
         "groups": [
           {
             "title": "",
             "items": [
-              "Step 1 is always goals and priorities in concrete terms (stay at home, walk to the shop): Patient Priorities Identification for everyone, VITALtalk or Prepare for your Care in advanced illness; revisit after decline or widowhood.",
-              "Ask permission and how much detail is wanted ('big picture', 'lots of details', or not at all) before discussing trajectory; frame it in year bands (ePrognosis).",
-              "Burden cycle: heavy workload, then nonadherence, then poor control (for example blood pressure), then more treatment. Walk through a real day with the patient and caregiver."
+              "Always start with goals and priorities in concrete terms, such as staying at home or walking to the shop. Use Patient Priorities Identification for everyone. Use VITALtalk or Prepare for your Care in advanced illness. Revisit after a decline or the loss of a spouse.",
+              "Before you talk about what lies ahead, ask for permission and how much the patient wants to know: the big picture, many details, or nothing. Then speak in ranges of years (ePrognosis).",
+              "A heavy load of treatment leads to nonadherence, then to poor control, for example of blood pressure, and then to more treatment. Go through a real day with the patient and the caregiver."
             ]
           }
         ],
@@ -8018,14 +8018,14 @@
       },
       {
         "title": "Refining plans, resolving conflicts, and intervention evidence",
-        "mnemonic": "Align the Plan, Negotiate Conflicts around Goals — Cochrane's 17 trials lift mood modestly without automatic cost drops.",
+        "mnemonic": "Build the plan around the patient's goals. When clinicians disagree, the goals decide.",
         "page": "613–614",
         "groups": [
           {
             "title": "",
             "items": [
-              "Patient disagrees: look for a gap between goals and what the patient is willing to do; if it persists, accept the choice and revisit. Clinicians disagree: negotiate around the patient's priorities.",
-              "Cochrane 2015 (17 studies, 12 with care managers): modest mental-health gain, no clear effect on clinical outcomes, service use, adherence or costs.",
+              "When the patient disagrees, look for a gap between the goals and what the patient is willing to do. If it stays, accept the choice and come back to it later. When clinicians disagree, settle it by the patient's priorities.",
+              "A Cochrane review of 2015 looked at 17 programs. In 12 of the 17, a care or case manager helped. Mental health improved modestly. There was no clear effect on clinical outcomes, use of services, adherence or costs.",
               "Israel: health funds cover geriatric consultation and comprehensive geriatric assessment on family-physician referral, especially for people taking six or more regular drugs, with repeated admissions or seeing many specialists (Ministry of Health, 2023)."
             ]
           }
@@ -9348,15 +9348,15 @@
     "48s": [
       {
         "title": "Elder mistreatment forms",
-        "mnemonic": "Abuse acts, Neglect lacks, Abandonment walks—all break trust.",
+        "mnemonic": "Abuse harms, neglect withholds, abandonment leaves. All of them break trust.",
         "page": "719–720",
         "groups": [
           {
             "title": "",
             "items": [
-              "Six forms cover physical, sexual, psychological abuse, financial exploitation, neglect, and abandonment in any setting expecting trust or targeting age or disability.",
-              "Multiple types often coexist, and violation of a trusting relationship counts through omission or commission regardless of intent.",
-              "Neglect is the most contentious form because unmet needs for care, aids, or safety must be judged in the older adult's environment."
+              "The forms are physical, sexual, and psychological abuse, financial exploitation, neglect, and abandonment. They count where there is a relationship of trust, or when age or disability is the target.",
+              "Several forms often occur together. It counts when a relationship of trust is broken, by doing or by not doing something, whether it was meant or not.",
+              "Neglect is the most disputed form, because the clinician must judge, in the older adult's own surroundings, whether needs for care, aids or safety are not met."
             ]
           }
         ],
@@ -9366,15 +9366,15 @@
       },
       {
         "title": "Prevalence and underdetection",
-        "mnemonic": "Hurt at home, hushed from help.",
+        "mnemonic": "Mistreatment happens at home, and most of it is never reported.",
         "page": "720",
         "groups": [
           {
             "title": "",
             "items": [
-              "As many as ten percent of community-dwelling older adults experience mistreatment yearly, and nearly fifty percent with dementia in multiple smaller studies.",
-              "Most commonly reported: psychological (4.6%–13%), neglect (5.1%–5.4%), and financial (3.5%–6.6%); less frequently reported: physical (0.2%–2.1%) and sexual (0.3%–0.6%).",
-              "As few as one in twenty-four cases reaches authorities because isolation, dementia, guilt, or fear of reprisal or institutionalization keeps victims silent."
+              "Up to 10% of community-dwelling older adults experience mistreatment each year. Several smaller studies found rates near 50% in people with dementia.",
+              "Psychological abuse (4.6%–13%), neglect (5.1%–5.4%) and financial abuse (3.5%–6.6%) are reported most. Physical (0.2%–2.1%) and sexual abuse (0.3%–0.6%) are reported less often.",
+              "As few as one in twenty-four cases reaches the authorities. Isolation, dementia, guilt, and fear of revenge or of an institution keep the victims silent."
             ]
           }
         ],
@@ -9384,15 +9384,15 @@
       },
       {
         "title": "Perpetrators and abuse theories",
-        "mnemonic": "The taker leans on the elder: violence is Learned, Stressed, or Sick.",
+        "mnemonic": "The abuser often depends on the older person for housing and money.",
         "page": "720–722",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most studies name spouses and adult children as commonest perpetrators and suggest two-thirds of victims are women; shared living and isolation raise risk.",
-              "Victim functional disability relates inconsistently to mistreatment; more consistently, the perpetrator often depends on the older victim for housing and money.",
-              "Three theories guide intervention: transgenerational learned violence, dependency or stressed caregiver overload, and abuser psychopathology such as substance misuse or mental illness."
+              "Most studies name spouses and adult children as the most common abusers, and suggest that two-thirds of the victims are women. Living together and isolation raise the risk.",
+              "Whether a disability of the victim raises the risk is not consistent. More consistently, the abuser depends on the older victim for housing and money.",
+              "Three theories guide the help: violence that was learned in the family, dependence or a caregiver under too much stress, and illness of the abuser, such as substance misuse or mental illness."
             ]
           }
         ],
@@ -9402,15 +9402,15 @@
       },
       {
         "title": "Abuse injury patterns",
-        "mnemonic": "Falls find limbs; abuse aims high with wide, odd bruises.",
+        "mnemonic": "Falls injure the limbs. Abuse injures the face, the neck and the ears, with large bruises.",
         "page": "722",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mistreatment hides behind chronic disease mimics, hurried emergency visits with the caregiver present, and unfamiliar reporting duties.",
-              "Suspect it when chronic disease repeatedly decompensates; in one study, bruises over 5 cm more often hit face, lateral right arm, or posterior torso.",
-              "Compared with falls, physical abuse victims more often have left cheek, neck, or ear injuries, and maxillofacial, dental, or neck injuries without limb injuries."
+              "Mistreatment is missed because chronic disease can look the same, because emergency visits are hurried and the caregiver is in the room, and because clinicians do not know the duty to report.",
+              "Suspect it when a chronic disease gets worse again and again. In one study, bruises over 5 cm were more often on the face, the side of the right arm or the back of the trunk.",
+              "Compared with falls, victims of physical abuse more often have injuries of the left cheek, neck or ear, and injuries of the jaw, teeth or neck without injuries of the limbs."
             ]
           }
         ],
@@ -9420,15 +9420,15 @@
       },
       {
         "title": "EASI screening and interview",
-        "mnemonic": "EASI misses half—separate first, avoid confrontation.",
+        "mnemonic": "The EASI misses half of the cases. Talk to the patient alone.",
         "page": "722–724",
         "groups": [
           {
             "title": "",
             "items": [
-              "The Elder Abuse Suspicion Index (EASI) has sensitivity 0.47 and specificity 0.75, validated in cognitively intact primary care patients.",
-              "Over 12 months, it pairs five patient questions with one physician item; yes on questions 2–6 flags concern, while question 1 checks dependence.",
-              "Interview patient and suspect separately and alone without confrontation, checking shaped bruises, varied-stage lesions, traumatic alopecia, restraint marks, or stocking-glove burns."
+              "The Elder Abuse Suspicion Index (EASI) has a sensitivity of 0.47 and a specificity of 0.75. It was validated in primary care patients with intact cognition.",
+              "It asks about the last 12 months. The patient answers questions 1 to 5, and the physician answers question 6. A yes to any of questions 2–6 raises concern, while question 1 asks about dependence.",
+              "Talk to the patient and to the suspect separately, each alone, and do not accuse. Look for bruises with a shape, lesions of different ages, hair that was pulled out, marks of restraints, and burns like a stocking or a glove."
             ]
           }
         ],
@@ -9444,15 +9444,15 @@
       },
       {
         "title": "Safety and capacity management",
-        "mnemonic": "Safety first, capacity steers: guard the incapable, plan with the capable.",
+        "mnemonic": "First make the patient safe. Then ask whether the patient has capacity.",
         "page": "723–725",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mistreatment carries a threefold risk of death; ensure immediate safety first, then tailor management like a multifactorial geriatric syndrome without rigid algorithms.",
-              "Without capacity, document incapacity for guardianship and help ensure the suspect is not appointed guardian; with capacity, warn of escalation, review a safety plan, and remain available.",
-              "Home services and adult day care add eyes and ears; practice trauma-informed care by asking permission before touching and avoiding jarring abuse labels."
+              "Mistreatment triples the risk of death. First make the patient safe now. Then fit the care to the person, as in a geriatric syndrome with many causes, without a rigid algorithm.",
+              "Without capacity, document this for the guardianship, and help to make sure that the suspect does not become the guardian. With capacity, warn that violence gets worse, go over a safety plan, and stay available.",
+              "Home services and adult day care bring more people who see and hear. Work in a trauma-informed way: ask before you touch, and avoid hard words such as abuse."
             ]
           }
         ],
@@ -9462,15 +9462,15 @@
       },
       {
         "title": "Long-term care mistreatment",
-        "mnemonic": "Peer-on-peer outpaces staff; light rules meet heavy illness.",
+        "mnemonic": "In a nursing home, residents harm residents more often than staff do.",
         "page": "725–726",
         "groups": [
           {
             "title": "",
             "items": [
-              "Background checks, complaint review, and restraint minimization probably curbed staff abuse; failing to create or follow a care plan may count as mistreatment.",
-              "Resident-to-resident verbal, physical, or sexual mistreatment is far more common; over 50% of long-term care nursing aides report being hit by a resident yearly.",
-              "Assisted-living and board-and-care facilities combine sicker residents with less regulation and lower staffing, so stay vigilant in facilities and emergency departments."
+              "Background checks, a review of complaints and fewer restraints have probably lowered abuse by staff. Not making or not following a care plan may count as mistreatment.",
+              "Verbal, physical or sexual mistreatment between residents is far more common. Over 50% of nursing aides in long-term care say that a resident hits them every year.",
+              "Assisted-living and board-and-care facilities have sicker residents, less regulation and fewer staff. So stay alert in facilities and in emergency departments."
             ]
           }
         ],
