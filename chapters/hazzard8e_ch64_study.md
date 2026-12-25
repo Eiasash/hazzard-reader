@@ -22,9 +22,7 @@ Large cohort studies show that TBI raises all-cause dementia risk across **all s
 
 Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large autopsy cohorts find no link between TBI with LOC and clinical AD dementia. They also show no link with Consortium to Establish a Registry for Alzheimer's Disease (CERAD) neuritic plaques. Braak tangle stage, hippocampal sclerosis, infarcts, and amyloid angiopathy likewise show no association.
 
-Always distinguish three separate endpoints: clinical dementia diagnosis, AD neuropathology, and all-cause dementia. A cohort link with all-cause dementia does not prove AD pathology in an individual. TBI of any severity links to all-cause dementia, whereas repetitive mild TBI and head impacts link to **chronic traumatic encephalopathy (CTE)**.
-
-> Current practice (not the book): TBI is among 14 modifiable factors accounting for about 45% of dementia. A meta-analysis cited by the Lancet Commission estimated a dementia relative risk of 1.66 after TBI. The Lancet Commission panel advises head protection in contact sports and cycling, limiting high-impact collisions, and avoiding immediate return to play.
+Always distinguish three separate endpoints: clinical dementia diagnosis, AD neuropathology, and all-cause dementia. A cohort link with all-cause dementia does not prove AD pathology in an individual. TBI of any severity links to all-cause dementia, whereas repetitive mild TBI and head impacts link to **chronic traumatic encephalopathy (CTE)**. TBI is a modifiable risk factor for dementia: advise head protection in contact sports and on bikes, and no return to play straight after an injury<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 ### Neuropathology after remote moderate or severe injury
 
@@ -104,9 +102,9 @@ yes: Consider amyloid or tau PET, or CSF amyloid and tau assays, noting no test 
 no: Manage observable symptoms and coexisting disorders while counseling family that CTE requires postmortem diagnosis (p. 997, p. 1000, p. 1005)
 ```
 
-> Current practice (not the book): Alzheimer-type tau PET tracers have limited utility and specificity for CTE p-tau. Conventional blood biomarkers also perform poorly, unlike Hazzard's PET suggestion.
+> Current practice (not the book): Exam: amyloid and tau PET could be considered to confirm tau deposition, though only autopsy proves CTE. Now: tau PET tracers made for Alzheimer disease are of limited use for CTE tau. <span class="study-source-link">— Harrison 22e, pp. 3477, 3577, 2025</span>
 
-> Current practice (not the book): Traumatic encephalopathy syndrome (TES) criteria require substantial repetitive head impacts, not single TBI. Patients need progressive cognitive or behavioral symptoms without another cause. These criteria are research-only, not a CTE diagnosis.
+Traumatic encephalopathy syndrome (TES) is the research name for the clinical picture: substantial repetitive head impacts, progressive cognitive or behavioral decline, and no other disorder that fully explains it<span class="study-source-link"> (NINDS, 2021)</span>. A single moderate or severe TBI does not qualify, and a diagnosis of TES is not a diagnosis of CTE<span class="study-source-link"> (NINDS, 2021)</span>.
 
 ### Explaining the result to a family
 
@@ -231,8 +229,6 @@ The GCS scores eye opening (1–4), verbal response (1–5), and best motor resp
 
 After minor head injury with full alertness, observe the patient for several hours. Discharge with a companion and written return precautions is then reasonable. Persistent severe headache or repeated vomiting warrants computed tomography (CT) and longer observation.
 
-> Current practice (not the book): NICE advises head CT within 1 hour for high-risk signs. After amnesia or unconsciousness at age 65 or older, scan within 8 hours (1 hour if delayed).
-
 **NICE head CT timing criteria in head injury**
 
 | NICE head CT timing | Clinical indications |
@@ -249,19 +245,13 @@ After minor head injury with full alertness, observe the patient for several hou
 
 Acute subdural hemorrhage can follow minor trauma or acceleration without direct impact, especially in older or anticoagulated patients. Dabigatran is reversed with an **intravenous (IV) 5-g bolus of idarucizumab**. For life-threatening bleeding on factor Xa inhibitors (rivaroxaban and apixaban), Harrison lists andexanet alfa, or four-factor prothrombin complex concentrate (PCC) at 25–50 units/kg when andexanet alfa is unavailable.
 
-> Current practice (not the book): Consider head CT for any injured patient taking anticoagulants or non-aspirin antiplatelets. Even without other indications, NICE advises scanning within 8 hours, or 1 hour if delayed.
-
-> Current practice (not the book): US commercial sales of andexanet alfa ended on December 22, 2025 after the FDA judged risks to outweigh benefits and AstraZeneca requested US BLA withdrawal for commercial reasons, though Ondexxya remains authorised in the European Union. Thrombosis hit 14.6% vs 6.9% at day 30; many local protocols therefore use four-factor PCC.
+> Current practice (not the book): Exam: in life-threatening bleeding on apixaban or rivaroxaban, andexanet alfa, PCC if it is unavailable. Now: four-factor PCC; the risks of andexanet are judged to outweigh its benefits, and it has left the American market. <span class="study-source-link">— FDA, 2025; Harrison 22e, p. 954, 2025</span>
 
 ### Chronic subdural hematoma
 
 Chronic subdural hematoma presents days to weeks after minor or unnoticed trauma. Symptoms include drowsiness, headache, confusion, or mild hemiparesis. Risk is highest in older patients with cerebral atrophy or clotting disorders.
 
-Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can be missed. Small collections without mass effect or major symptoms can be monitored serially. Symptomatic hematomas are usually evacuated via burr holes.
-
-> Current practice (not the book): Avoid dexamethasone for chronic subdural hematoma. In the Dex-CSDH trial, a 2-week taper lowered 6-month favorable outcomes (83.9% vs 90.3% placebo). It increased adverse events despite fewer reoperations (1.7% vs 7.1%).
-
-> Current practice (not the book): Middle meningeal artery embolization reduced reoperation in the EMBOLISE trial (4.1% vs 11.3%). It cut treatment failure in the STEM trial (16% vs 36%), though the MAGIC-MT trial was nonsignificant (6.7% vs 9.9%). Long-term safety still needs study.
+Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can be missed. Small collections without mass effect or major symptoms can be monitored serially. Symptomatic hematomas are usually evacuated via burr holes. Do not give dexamethasone: at 6 months it leaves fewer patients with a good outcome and causes more adverse events, despite fewer repeat operations<span class="study-source-link"> (Hutchinson et al., 2020)</span>. Middle meningeal artery embolization added to surgery lowers the need for reoperation, but its safety needs more study<span class="study-source-link"> (Davies et al., 2024)</span>.
 
 ### Seizures after head injury
 
