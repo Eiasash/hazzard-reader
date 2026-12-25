@@ -284,6 +284,21 @@ The healing of a PI is routinely assessed, usually weekly, by measuring the size
 
 > *FIGURE 46-2. Tissue types in pressure injuries.*
 
+<!-- reading-only-table -->
+<!-- typed-figure: hazzard8e_ch46_figure46-2.webp -->
+**Figure 46-2 — Tissue types in pressure injuries**<a id="book-figure-46-2"></a>
+
+| TISSUE TYPE | DESCRIPTION | PHOTOGRAPH |
+|---|---|---|
+| **Epithelialization** | Darkly pigmented skin does not regain its color initially. | ![Epithelialization](hazzard8e_ch46_tissue-epithelialization.webp) |
+| **Granulation Tissue** |  | ![Granulation Tissue](hazzard8e_ch46_tissue-granulation.webp) |
+| **Thin Yellow Slough** | The yellow material in the wound bed should be debrided. | ![Thin Yellow Slough](hazzard8e_ch46_tissue-thin-yellow-slough.webp) |
+| **Adherent Slough** | The dark yellow material will need aggressive debridement. | ![Adherent Slough](hazzard8e_ch46_tissue-adherent-slough.webp) |
+| **Stable Eschar in an Ischemic Limb** | Eschar is dry and not boggy. This eschar should not be debrided. | ![Stable Eschar in an Ischemic Limb](hazzard8e_ch46_tissue-stable-eschar.webp) |
+| **Unstable Eschar** | Wet tissue that is boggy to palpate; this eschar needs surgical debridement due to wound sepsis. | ![Unstable Eschar](hazzard8e_ch46_tissue-unstable-eschar.webp) |
+
+<!-- /reading-only-table -->
+
 <p data-content-block="how-to-read"><strong>How to read the tissue types in pressure injuries</strong></p>
 
 - **What it is for:** names the tissue in a pressure injury wound bed, because the tissue type tells whether the wound is healing and whether it needs debridement.

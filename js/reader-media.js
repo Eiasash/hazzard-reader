@@ -596,7 +596,7 @@ function layoutGrid(table){
       const heading=cell.querySelector(':scope > strong:only-child');
       if(single&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
         cell.classList.add('row-band');
-      }else if(col===0&&columns>1){
+      }else if(col===0&&columns>1&&!cell.querySelector('br,p,ul,ol')){
         cell.classList.add('row-name');
       }else if(fields[col]){
         cell.dataset.column=fields[col];
