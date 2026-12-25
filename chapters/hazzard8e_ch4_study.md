@@ -1,10 +1,12 @@
-Study summary of Chapter 4; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 4 Study: Psychosocial Aspects of Aging
+# Psychosocial Aspects of Aging
 
 > Excluded from the IMA (Israeli Medical Association) required reading list (P005-2026); not cited in the 2020-2026 past papers.
 
-## Summary
+Study summary of Chapter 4; the book and the full chapter are the reference.
+
+## Life course, stress, and patient-defined goals
 
 **Life course, relationships and resilience**
 - Chronological age does not define a uniform psychosocial stage. Culture, prior experience, biology, and resources shape aging and responses to loss.
@@ -28,7 +30,7 @@ Study summary of Chapter 4; the book and the full chapter are the reference.
 - Advance planning clarifies future preferences. Dignity therapy supports meaning and legacy near the end of life.
 - Comprehensive geriatric assessment covers mood, social support, finances, and home safety. It also addresses caregiver burden, spirituality, and decision-making arrangements.
 
-### Interpreting a smaller social network
+## Interpreting a smaller social network
 
 Socioemotional selectivity theory starts from a person's perception of remaining time. When time feels limited, emotionally meaningful ties and present-oriented goals take priority over new contacts. A smaller network can reflect deliberate selection rather than distressing loss. Ask whether the person has the relationships they want and someone to turn to for help.
 
@@ -36,7 +38,7 @@ Socioemotional selectivity theory starts from a person's perception of remaining
 
 **Dignity therapy** lets a person with life-limiting illness recount meaningful accomplishments and experiences. The resulting narrative is edited with the person and shared as they wish. It fosters meaning near the end of life. That goal differs from selecting medical treatments in advance care planning.
 
-### Chronological age, social time and resilience
+## Chronological age, social time and resilience
 
 No single biological threshold defines old age, although pension systems fix one: in Israel, **67** for men and 62 rising to 65 for women by birth year (National Insurance Institute, 2026). Same-age adults vary widely in aging biomarkers. Accelerated aging can reflect social determinants like adverse childhood events and poverty.
 
@@ -46,7 +48,7 @@ Cultural frameworks and life-course trajectories shape how old age is experience
 
 Education, work, migration, and hardship shape late-life resources. A finite lifespan, typically under 80 to 90 years, also shapes priorities. Cross-sectional studies compare distinct birth cohorts raised under different conditions. Observed age differences therefore do not automatically predict how younger adults will age.
 
-### Biological resources and resilience
+## Biological resources and resilience
 
 Biological resources across the lifespan follow an inverted U-function, plateauing in adulthood before declining. Fluid cognitive capacities decline in old age even without dementia. Falling nocturnal pineal melatonin secretion can also disturb sleep. Poor sleep hygiene links to irritability, poor mood, and higher dementia risk.
 
@@ -56,13 +58,13 @@ Cultural expectations vary around interdependence versus independent living. Ask
 
 **Resilience** means recovering, adapting, or growing after adversity through coping skills, stressor control, and external support. A patient who handled bereavement while mobile may struggle later if illness removes routines and transport. Framing distress as personal weakness misses chances to restore practical support or meaningful activity.
 
-### Biopsychosocial pathways
+## Biopsychosocial pathways
 
 Figure 4-2 links socioeconomic status, race, ethnicity, and gender with social resources and psychological factors. These shape health and quality of life through health behaviors and central nervous system and endocrine pathways.
 
 No directional arrows appear in Figure 4-2 because causal pathways remain debated and reciprocal. Chronic stress alters neuroendocrine and immune regulation, while worsening health reduces social contact. Low social activity predicts later illness, though adding contacts alone may not reverse established disease.
 
-### Network structure, emotional connection and giving as well as receiving
+## Network structure, emotional connection and giving as well as receiving
 
 Social integration describes participation in relationships and roles. By contrast, **loneliness** is the subjective feeling that desired connection is missing. A person living alone can have dependable ties, while someone living with relatives still feels isolated. In Israel, 26.6% of people aged 65+ feel lonely sometimes or often (women 32.2%, men 19.9%; Brookdale 2025, social survey 2022–2024).
 
@@ -82,7 +84,7 @@ yes: Address sensory or mobility barriers, expand social support, and consider c
 no: Recognize adaptive socioemotional selectivity prioritizing close familiar ties (p. 68)
 ```
 
-### Network size and family support
+## Network size and family support
 
 Perceived time remaining also shapes network size. When time feels limited, people prioritize close companions over new contacts. Ask whether a smaller network reflects deliberate choice or barriers like lost transport or illness. A patient blocked by inaccessible transport needs very different help from someone choosing quiet time with a spouse.
 
@@ -101,7 +103,7 @@ Assess reciprocity as well as unmet needs. Older adults receiving help often sti
 
 Caregiving relationships can be both protective and exhausting. Spouses or adult children may sacrifice sleep, work, or health. Ask about task intensity, duration, choice, and backup help without assuming affection replaces outside support.
 
-### Stress, mood and age-group comparisons
+## Stress, mood and age-group comparisons
 
 Distinguish a discrete event from ongoing strain. Losing a spouse is an event, whereas financial insecurity, nighttime caregiving, or social exclusion sustains chronic stress.
 
@@ -115,7 +117,7 @@ Chronic caregiving stress measurably impairs immune and cardiovascular health. O
 
 Five-factor personality traits (openness, conscientiousness, extraversion, agreeableness, and neuroticism) stay relatively stable into old age. Still, functional decline can erode mastery or optimism. Enduring negative affect increases morbidity and mortality. Positive affect links to lower morbidity, less pain, and greater longevity.
 
-### Late-life depression and emotional trajectories
+## Late-life depression and emotional trajectories
 
 Late-life depression can involve inflammatory and hormonal abnormalities. Compared with younger adults, it is often associated with higher chronicity, relapse, treatment resistance, and suicide risk. Evaluate cognitive status because late-life depression may coexist with dementia.
 
@@ -156,7 +158,7 @@ ADL difficulty with personal assistance | 29% | p. 73
 
 These findings guide clinical conversations without assuming a patient's inner state from a disability score. A patient with fewer chances to help others may still feel satisfied with support received. Under selection, optimization, and compensation, someone unable to walk to a site can mentor using adapted transport. The valued goal persists even when the method changes.
 
-### Aging in place and environments that make participation possible
+## Aging in place and environments that make participation possible
 
 **Aging in place** describes a preference or outcome rather than a specific service. Remaining at home depends on both dwelling accessibility and neighborhood supports. An interior handrail makes a bathroom usable, yet an unsafe street still blocks shopping and social contact. Assess both the home and the surrounding community before assuming a patient's preference is feasible.
 
@@ -166,13 +168,13 @@ Figure 4-7 separates home skilled nursing from homemaking, personal care, meal d
 
 Villages and naturally occurring retirement communities illustrate two models of coordinated support. Villages organize members across a neighborhood, whereas naturally occurring retirement communities form as residents age together in place. Neither label guarantees affordability, accessible transport, or comfort asking for help. Evaluate actual local supports and connect patients to community aging services as needed.
 
-### Engagement and transitions in family or work roles
+## Engagement and transitions in family or work roles
 
 Volunteering offers purpose, social contact, cognitive stimulation, and physical activity. Figure 4-8 outlines pathways through which volunteering may support physical, psychological, and cognitive health. Because participation requires baseline mobility and stamina, observational comparisons may reflect healthier volunteers at baseline. Match patients with valued roles they can realistically sustain without excessive travel or fatigue.
 
 Lifelong learning supports identity and social contact outside paid work. Ask whether the patient wants new knowledge, peer contact, teaching roles, or a reason to leave home. Sensory access, cost, transport, and disability accommodations determine whether a class is truly accessible. Judge engagement by personal fulfillment rather than the number of scheduled activities.
 
-### Life transitions and caregiving strain
+## Life transitions and caregiving strain
 
 Retirement alters income, daily structure, identity, and relationships. Outcomes depend on choice, good health, and adequate income. Voluntary exit from a strenuous job brings relief, whereas illness-forced retirement removes income, routine, and competence at once.
 
@@ -180,7 +182,7 @@ Widowhood similarly involves losing a companion, driver, shared income, and soci
 
 Raising grandchildren or caring for an ill spouse can restore purpose while adding financial, legal, and physical strain. Ask which caregiving tasks feel rewarding, which are unsustainable, and whether the caregiver's own health is being deferred. Never treat family devotion as an unlimited resource. Revisit support plans after every major transition, such as when one partner loses the ability to drive.
 
-### Decisions, valuation of life and the comprehensive assessment
+## Decisions, valuation of life and the comprehensive assessment
 
 Communication barriers, not apathy, often limit participation in medical decisions. Hearing loss, inaccessible handouts, fatigue, cognitive impairment, or relatives speaking for the patient can silence their voice. Ask what the patient understands, how involved they wish to be, and whether they have adequate information. Involving family can reflect patient preference, yet clinicians must still hear the patient's own goals.
 
@@ -203,7 +205,7 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 
 <p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard p. 65–80</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025 (chapter 3)</a>; <a href="https://www.btl.gov.il/benefits/old_age/Conditions_of_eligibility/gilMezake/Pages/gilPrisha.aspx">National Insurance Institute (pension age)</a></p>
 
-## Exam traps
+## Psychosocial assessment pitfalls
 
 - Living alone, having few contacts, and feeling lonely are distinct clinical observations.
 - Age-group differences in emotional reports can reflect birth cohort differences as well as developmental aging.
@@ -233,62 +235,94 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 ## Test yourself
 
-**1. Why does the life-course view avoid a fixed psychosocial threshold for old age?**
+<details class="study-self-check" data-check-key="4s:1"><summary>Why does the life-course view avoid a fixed psychosocial threshold for old age?</summary>
 
-<details><summary>Answer</summary>Biology, culture, personal history and resources lead to different transitions at different times. (pp. 65–67)</details>
+Biology, culture, personal history and resources lead to different transitions at different times. (pp. 65–67)
 
-**2. What does socioemotional selectivity predict as the perceived time horizon shortens?**
+</details>
 
-<details><summary>Answer</summary>Present-oriented and emotionally meaningful goals gain importance, often favoring close familiar relationships. (pp. 68, 72)</details>
+<details class="study-self-check" data-check-key="4s:2"><summary>What does socioemotional selectivity predict as the perceived time horizon shortens?</summary>
 
-**3. A patient's social network has become smaller. What would establish whether this is a problem?**
+Present-oriented and emotionally meaningful goals gain importance, often favoring close familiar relationships. (pp. 68, 72)
 
-<details><summary>Answer</summary>Ask whether the person feels lonely, has the relationships they want and can obtain practical or emotional support when needed. (pp. 68–69)</details>
+</details>
 
-**4. How can selection, optimization and compensation preserve valued activities?**
+<details class="study-self-check" data-check-key="4s:3"><summary>A patient's social network has become smaller. What would establish whether this is a problem?</summary>
 
-<details><summary>Answer</summary>Choose a priority, invest available time and effort in it and adapt the way it is carried out when earlier abilities decline. (p. 73)</details>
+Ask whether the person feels lonely, has the relationships they want and can obtain practical or emotional support when needed. (pp. 68–69)
 
-**5. What shapes how much help an older parent receives?**
+</details>
 
-<details><summary>Answer</summary>The parent's needs, the family's resources and relationships, formal services and the wider cultural and policy context. (pp. 69–70)</details>
+<details class="study-self-check" data-check-key="4s:4"><summary>How can selection, optimization and compensation preserve valued activities?</summary>
 
-**6. What is resilience in the chapter's account of stress?**
+Choose a priority, invest available time and effort in it and adapt the way it is carried out when earlier abilities decline. (p. 73)
 
-<details><summary>Answer</summary>The ability to recover from or benefit from adversity, drawing on personal coping resources and available support. (pp. 70–71)</details>
+</details>
 
-**7. Why ask about repeated small losses as well as major life events?**
+<details class="study-self-check" data-check-key="4s:5"><summary>What shapes how much help an older parent receives?</summary>
 
-<details><summary>Answer</summary>Persistent strain and accumulated losses can exceed coping or regulatory capacity even without one dramatic precipitant. (pp. 70–71)</details>
+The parent's needs, the family's resources and relationships, formal services and the wider cultural and policy context. (pp. 69–70)
 
-**8. What did the women's disability study add to interpretation of age and mood?**
+</details>
 
-<details><summary>Answer</summary>Depressed mood was more common with greater functional limitation. Age alone cannot explain the pattern of emotional well-being. (pp. 72–73)</details>
+<details class="study-self-check" data-check-key="4s:6"><summary>What is resilience in the chapter's account of stress?</summary>
 
-**9. What needs assessment when someone wants to stay in their own home?**
+The ability to recover from or benefit from adversity, drawing on personal coping resources and available support. (pp. 70–71)
 
-<details><summary>Answer</summary>How the built environment, available help and community services fit changing functional needs and the person's preferences. (pp. 73–76)</details>
+</details>
 
-**10. How might a village or community program support aging in place?**
+<details class="study-self-check" data-check-key="4s:7"><summary>Why ask about repeated small losses as well as major life events?</summary>
 
-<details><summary>Answer</summary>By connecting people with practical assistance, social participation and local services that make daily life at home feasible. (pp. 75–76)</details>
+Persistent strain and accumulated losses can exceed coping or regulatory capacity even without one dramatic precipitant. (pp. 70–71)
 
-**11. Which circumstances make adjustment to retirement easier?**
+</details>
 
-<details><summary>Answer</summary>More control over the decision, together with good health and adequate income. (p. 78)</details>
+<details class="study-self-check" data-check-key="4s:8"><summary>What did the women's disability study add to interpretation of age and mood?</summary>
 
-**12. Why ask a surviving spouse about events before the death?**
+Depressed mood was more common with greater functional limitation. Age alone cannot explain the pattern of emotional well-being. (pp. 72–73)
 
-<details><summary>Answer</summary>Strain, caregiving demands and the experience of end-of-life care can influence bereavement and the support the survivor needs. (pp. 78–80)</details>
+</details>
 
-**13. What should be checked when a patient appears disengaged from a decision?**
+<details class="study-self-check" data-check-key="4s:9"><summary>What needs assessment when someone wants to stay in their own home?</summary>
 
-<details><summary>Answer</summary>Whether information was understandable and accessible despite sensory, physical or cognitive barriers, and how the patient wishes to take part. (pp. 78–79)</details>
+How the built environment, available help and community services fit changing functional needs and the person's preferences. (pp. 73–76)
 
-**14. How does valuation of life differ from a health-status score?**
+</details>
 
-<details><summary>Answer</summary>It addresses what makes continuing life worthwhile to that person. Health limitations alone do not disclose meaning or quality of life. (p. 79)</details>
+<details class="study-self-check" data-check-key="4s:10"><summary>How might a village or community program support aging in place?</summary>
 
-**15. What is the purpose of the narrative produced in dignity therapy?**
+By connecting people with practical assistance, social participation and local services that make daily life at home feasible. (pp. 75–76)
 
-<details><summary>Answer</summary>To help a person with life-limiting illness reflect on what matters in their life and leave a personal account to share if they choose. (p. 80)</details>
+</details>
+
+<details class="study-self-check" data-check-key="4s:11"><summary>Which circumstances make adjustment to retirement easier?</summary>
+
+More control over the decision, together with good health and adequate income. (p. 78)
+
+</details>
+
+<details class="study-self-check" data-check-key="4s:12"><summary>Why ask a surviving spouse about events before the death?</summary>
+
+Strain, caregiving demands and the experience of end-of-life care can influence bereavement and the support the survivor needs. (pp. 78–80)
+
+</details>
+
+<details class="study-self-check" data-check-key="4s:13"><summary>What should be checked when a patient appears disengaged from a decision?</summary>
+
+Whether information was understandable and accessible despite sensory, physical or cognitive barriers, and how the patient wishes to take part. (pp. 78–79)
+
+</details>
+
+<details class="study-self-check" data-check-key="4s:14"><summary>How does valuation of life differ from a health-status score?</summary>
+
+It addresses what makes continuing life worthwhile to that person. Health limitations alone do not disclose meaning or quality of life. (p. 79)
+
+</details>
+
+<details class="study-self-check" data-check-key="4s:15"><summary>What is the purpose of the narrative produced in dignity therapy?</summary>
+
+To help a person with life-limiting illness reflect on what matters in their life and leave a personal account to share if they choose. (p. 80)
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

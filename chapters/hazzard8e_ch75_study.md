@@ -384,6 +384,24 @@ Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis
 
 For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g** 1 hour beforehand. Alternative oral or parenteral regimens cover penicillin allergy or patients unable to swallow.
 
+Table 75-13 (p. 1161): which valve conditions the book lists as needing endocarditis prophylaxis and which it does not.
+
+**Indications for endocarditis prophylaxis**
+
+| Endocarditis prophylaxis | Condition |
+| --- | --- |
+| Recommended | Patients with any prosthetic valve—either mechanical or bioprosthetic |
+| Recommended | Patients who have had valve repair procedures |
+| Recommended | Patients with abnormal native valves—eg, bicuspid aortic valve |
+| Recommended | Mitral valve prolapse with clinical findings of regurgitation or leaflet abnormalities by echocardiogram |
+| Not required | Mitral valve prolapse without regurgitation or abnormal leaflets |
+| Not required | Aortic valve sclerosis if jet velocity < 2 m/s |
+| Not required | Physiologic mitral regurgitation with normal valve leaflets |
+| Not required | Physiologic tricuspid regurgitation with normal valvular apparatus |
+| Not required | Physiologic pulmonary valve regurgitation with normal valvular apparatus |
+
+> Current practice (not the book): Exam: the table gives prophylaxis for a bicuspid aortic valve and for mitral prolapse with regurgitation; now: native valve disease does not qualify, and a repaired valve only if prosthetic material was used. <span class="study-source-link">— AHA, 2026; ESC, 2023</span>
+
 **Endocarditis antibiotic prophylaxis regimens by route and allergy**
 
 | Route / allergy status | Timing before procedure | Book regimen (Table 75-14) | Current practice (ESC 2023) |
@@ -446,24 +464,6 @@ Specialized surgical and transcatheter valve options fit selected older patients
 - **Transcutaneous aortic valves:** balloon-expandable or self-expanding platforms
 - **Sutureless aortic valves:** speed implantation with larger orifices, yet still require open cardiopulmonary bypass
 - **Aortic valve repair:** suits normal leaflets (85% 10-year freedom from reoperation) rather than calcific disease
-
-Table 75-13 (p. 1161): which valve conditions the book lists as needing endocarditis prophylaxis and which it does not.
-
-**Indications for endocarditis prophylaxis**
-
-| Endocarditis prophylaxis | Condition |
-| --- | --- |
-| Recommended | Patients with any prosthetic valve—either mechanical or bioprosthetic |
-| Recommended | Patients who have had valve repair procedures |
-| Recommended | Patients with abnormal native valves—eg, bicuspid aortic valve |
-| Recommended | Mitral valve prolapse with clinical findings of regurgitation or leaflet abnormalities by echocardiogram |
-| Not required | Mitral valve prolapse without regurgitation or abnormal leaflets |
-| Not required | Aortic valve sclerosis if jet velocity < 2 m/s |
-| Not required | Physiologic mitral regurgitation with normal valve leaflets |
-| Not required | Physiologic tricuspid regurgitation with normal valvular apparatus |
-| Not required | Physiologic pulmonary valve regurgitation with normal valvular apparatus |
-
-> Current practice (not the book): Exam: the table gives prophylaxis for a bicuspid aortic valve and for mitral prolapse with regurgitation; now: native valve disease does not qualify, and a repaired valve only if prosthetic material was used. <span class="study-source-link">— AHA, 2026; ESC, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; 2025 ESC/EACTS valvular heart disease guideline; 2026 AHA prevention of infective endocarditis wallet card, pp. 1–2; Harrison 22e, p. 952; <a href="https://doi.org/10.1093/eurheartj/ehad193">2023 European Society of Cardiology (ESC) endocarditis guideline</a>, Recommendation Table 1 and Table 6 (PDF p. 14); 2017 FRAILTY-AVR cohort.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-c1702190897fa5c2a444d31c">Asked 3x · 2025, 2021</a></p>

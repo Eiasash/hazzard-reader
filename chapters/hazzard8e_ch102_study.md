@@ -180,7 +180,7 @@ Limited **hip internal rotation**, groin pain, and a limp separate hip disease f
 | External rotation | 50° to 60° | Heel rotated toward midline |
 | Internal rotation | 20° | Heel rotated away from midline |
 
-Test lower-extremity strength systematically by nerve root level. Disc disease and spinal stenosis usually produce lumbar findings or L4–S1 weakness, and sciatica almost always shows weakness.
+Test lower-extremity strength systematically by nerve root level. Disc disease and spinal stenosis usually produce lumbar findings or L4–S1 weakness (remembering that sciatica need not show motor weakness in newer series).
 
 - **L4–L5 roots:** Test hip abduction (gluteus medius, resisted at lateral upper thigh) and ankle dorsiflexion (tibialis anterior). Also test great toe extension (extensor hallucis longus).
 - **L5–S1 roots:** Test hip extension (gluteus maximus, resisting leg lift off the table). Also test foot eversion (peroneus longus and brevis).
@@ -287,7 +287,7 @@ Sacral insufficiency fracture pain resolves within 4 to 6 weeks; analgesics shou
 
 Begin stenosis management with PT targeting **abdominal stabilization** and posture correction to reduce lumbar lordosis. Pair physical therapy with stretching, strengthening, aerobic exercise, and cautious analgesics. Epidural steroid injections (ESIs) have been used over 50 years, yet stenosis trial results vary. In 400 older adults, epidural steroid plus lidocaine gave minimal or no short-term gain over lidocaine alone.
 
-Consider **surgical decompression** for moderate-to-severe neurogenic claudication failing maximal conservative care. In the Spine Patient Outcomes Research Trial (SPORT; younger patients, average age in the 40s), surgery beat nonoperative care from 3 months to 2 years, and it is unclear how this applies to older adults. However, 52% crossed over by 8 years, and Maine Lumbar Spine study gains faded after 10 years. Cochrane spondylosis evidence is insufficient, and one multicenter randomized trial found an interspinous process decompression device improved neurogenic claudication versus controls.
+Consider **surgical decompression** for moderate-to-severe neurogenic claudication failing maximal conservative care: in the Spine Patient Outcomes Research Trial (SPORT; Hazzard prints average age in the 40s), surgery beat nonoperative care from 3 months to 2 years. In fact, the SPORT lumbar spinal stenosis cohorts averaged 65.5 years (randomized) and 63.9 years (observational; see Book quirks). However, 52% crossed over by 8 years, and Maine Lumbar Spine study gains faded after 10 years. Cochrane spondylosis evidence is insufficient, and one multicenter randomized trial found an interspinous process decompression device improved neurogenic claudication versus controls.
 
 Good preoperative self-reported health and **low cardiovascular comorbidity** were the strongest predictors of surgical success in one observational study. Obtain static and flexion-extension radiographs, MRI, and CT before surgery to exclude instability; without it, adding fusion to decompression brings more complications and no greater benefit<span class="study-source-link"> (Harrison 22e, p. 128, 2025)</span>. Procedures include decompressive laminectomy with or without fusion, laminotomy, or interspinous devices, mostly done as outpatient surgery. Reported surgical complication rates range from 1.8% to 18%.
 

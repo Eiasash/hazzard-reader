@@ -115,7 +115,7 @@ Conversely, intact self-care, transfers, and cognition with walking and stairs a
 
 - **Safety policies:** Mandatory nighttime fall or no-lift supervision drops an independent patient to level 5.
 - **Distance and stair cutoffs:** Exceeding level 2 requires walking 46 m or climbing 12 to 14 stairs. Walking 30 m supervised stays at level 2, and climbing fewer than 4 stairs scores 1.
-- **Household exception at level 5:** For walking and stairs, level 5 allows household independence (at least 15 m or 4 to 6 stairs). Full-distance supervision also scores 5.
+- **Household exception at level 5:** For walking and stairs, level 5 allows household independence (at least 15 m or 4 to 6 stairs). Full-distance supervision also scores 5, and the required article (Cournan) prints 6 to 8 steps for the household stair exception.
 - **Bladder management** uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night. Assistance scores **1** if the patient performs under **25%** of bladder tasks over 3 days. Inconsistent training impairs cross-facility comparisons.
 
 ### Determining rehabilitation potential
@@ -544,7 +544,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 | **Poststroke silent aspiration** | May be silent in up to a third of patients with dysphagia. | [<a href="?chapter=55#p831">p. 831</a>] · 2020 |
 | **Hemiplegic shoulder pain** | Affects 34%–84% poststroke; some evidence electric stimulation may ease pain up to 6 mo | [p. 831](?chapter=55#p831) · 2020 |
 | **Barthel Index** | 10 items scored 0, 5, 10, or 15; total 0–100 (100 = independent) | [Ch. 50, p. 743](?chapter=50#p743) |
-| **FIM locomotion cutoffs** | Score >2 requires ≈46 m walking or 12–14 stairs; level 5 household exception ≥15 m or 4–6 stairs | Cournan (2011); FIM manual (2012) |
+| **FIM locomotion cutoffs** | Score >2 requires 50 m (150 ft) walking. Stairs >2 requires 12–14 stairs. Level 5 household walking requires ≥15 m (50 ft). Level 5 household stairs: 4–6 stairs in the scoring manual. The required article (Cournan) prints 6–8 steps for the household stair exception | <span class="study-source-link">Cournan (2011); FIM manual (2012)</span> |
 | **Ministry of Health (MoH) Circular 4/2009 inpatient & stay** | Inpatient if poststroke/neuro FIM <75 or Barthel <16/20, non-weight-bearing, or lacking home support; minimum ≥14 d orthopedic, ≥25 d neurological | [MoH Circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) |
 | **MoH Circular 4/2009 timelines** | Hospital notice ≥2 working days before discharge; health-fund reply ≤2 working days from notice; community assessment ≤2 working days after discharge; rehab plan ≤5 working days from referral; weekly follow-up if declining inpatient; primary-care review 6 mo post-rehab | [MoH Circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) |
 | **Office screens** | Short Physical Performance Battery = 3 tests; Life-Space tracks prior 4 wk (1 mo) mobility | [p. 820](?chapter=55#p820) |

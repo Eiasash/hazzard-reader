@@ -397,7 +397,7 @@ Evacuate cerebellar hematomas **larger than 3 cm** early when there is neurologi
 
 > Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, with no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours. <span class="study-source-link">— AHA/ASA, 2026</span>
 
-> Current practice (not the book): Exam: for apixaban or rivaroxaban, andexanet alfa is the specific reversal agent, PCC when it is unavailable; now: four-factor PCC or activated PCC, because andexanet has left the American market. <span class="study-source-link">— AHA/ASA, 2026</span>
+> Current practice (not the book): Exam: for apixaban or rivaroxaban, andexanet alfa is the specific reversal agent, PCC when it is unavailable; now: four-factor PCC or activated PCC is used for factor Xa inhibitor reversal. <span class="study-source-link">— AHA/ASA, 2026</span>
 
 ### Seizures after stroke
 

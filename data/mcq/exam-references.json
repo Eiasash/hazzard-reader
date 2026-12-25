@@ -3862,12 +3862,12 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "46",
+      "bankChapter": "83",
       "relatedTeaching": [
         {
-          "chapter": "46s",
+          "chapter": "83s",
           "anchor": "ch46s-asteatotic-eczema",
-          "label": "Asteatotic eczema, DermNet"
+          "label": "Dry, itchy skin and local care, Hazzard p. 1296"
         }
       ]
     },
@@ -25397,7 +25397,6 @@
         "mcq-f43f24aa5483c1c8750901a0",
         "mcq-f0cf190da9e686f97d19c9b9",
         "mcq-c2f3239eca775e444df39c25",
-        "mcq-afc82d0e912ff00e3c80ab3e",
         "mcq-45749d681803996f9d8c2392",
         "mcq-fd9d0f637d71d1ae1ad4cae6",
         "mcq-d62027de720f4bc81315d771",
@@ -25420,9 +25419,9 @@
         "mcq-57e9758f76f4b86d937420c0"
       ],
       "before": 26,
-      "past": 28,
+      "past": 27,
       "resolved": 18,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 102,
       "chapterLinked": 9
     },
@@ -26207,6 +26206,7 @@
         "mcq-8d91e921a4f3e6b38cc30ba0",
         "mcq-9534df35cf56acbc6bcb3f35",
         "mcq-7e475d72d1c6b9b8c726614b",
+        "mcq-afc82d0e912ff00e3c80ab3e",
         "mcq-7bd5c333fb742a1192c41f33",
         "mcq-7f71419177e54d446b41de5d",
         "mcq-eb4176cd70d5d177aafe8cc6",
@@ -26216,9 +26216,9 @@
         "mcq-56a930970c2bcf04fdd39deb"
       ],
       "before": 19,
-      "past": 10,
+      "past": 11,
       "resolved": 8,
-      "fallback": 1,
+      "fallback": 2,
       "practice": 39,
       "chapterLinked": 1
     },
