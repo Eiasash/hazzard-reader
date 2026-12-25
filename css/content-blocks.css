@@ -456,3 +456,19 @@ body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact]::before {content:attr(data-shown);font-size:var(--column-size)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-band {font-weight:700!important}
 body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
+
+#copy .bidi-clinical, .bidi-clinical code {font:inherit;unicode-bidi:isolate;direction:ltr}
+
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-shared-head] > thead {display:block!important}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-shared-head] > thead tr:first-child > :first-child {grid-column:1/-1}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-shared-head] > thead tr:not(:first-child) {display:none}
+:is(#copy,#tableViewer) table.visual-grid .table-shared-text,:is(#copy,#tableViewer) table.visual-grid[data-shared-overview] tr[data-group-band] > :is(td,th) {font-weight:400;background:var(--surface)}
+:is(#copy,#tableViewer) table.visual-grid .table-shared-text > strong {display:block;margin-block-end:5px}
+
+:is(#copy,#tableViewer) table.visual-grid .table-shared-text.row-band,
+:is(#copy,#tableViewer) table.visual-grid[data-shared-overview] tr[data-group-band] > :is(td,th).row-band {font:400 var(--table-size)/var(--table-line) var(--reading)!important;background:var(--surface);color:var(--text)}
+.reading-paragraph-break[data-reading-break=point] {height:5px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .row-band .table-case-word[data-case=exact]::before {font-size:var(--row-title-size)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) .table-field-note-label {display:none}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name))::before {content:none}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name)) > .table-field-note-label {display:block;color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);margin-block-end:6px}

@@ -222,60 +222,6 @@ function groupBookBullets(root){
   }
 }
 const wordCount=text=>[...text.matchAll(/[\p{L}\p{N}]+(?:['’.-][\p{L}\p{N}]+)*/gu)].length;
-const sentenceAbbreviation=/(?:\b(?:vs|e\.g|i\.e|dr|mr|mrs|prof|fig|pp?|et al|cf|approx|no|ref|vol|dept|st|incl)\.|\b\p{Lu}\.)["”’)\]]*$/iu;
-const linkedStart=/^(?:(?:however|this|these|it|those|they|therefore|similarly|consequently|thus|for example|for instance|in contrast|in addition)\b|(?:עם זאת|לדוגמה|בניגוד לכך|לכן|זאת|אלו)\s)/iu;
-const lastResort=/^(?:however|this)\b/iu;
-function quotationRanges(text){
-  const closing={'“':'”','‘':'’','«':'»','‹':'›','"':'"',"'":"'"};
-  const open=[],ranges=[];
-  let first=0;
-  for(let i=0;i<text.length;i++){
-    const mark=text[i],before=text[i-1]||'',after=text[i+1]||'';
-    const inWord=/[\p{L}\p{N}]/u.test(before)&&/[\p{L}\p{N}]/u.test(after);
-    // Apostrophes and internal straight quotes (for example Hebrew acronyms)
-    // do not open or close a quoted passage.
-    if(inWord&&/['’‘"]/u.test(mark))continue;
-    if(open.length&&open.at(-1)===mark){
-      open.pop();
-      if(!open.length)ranges.push([first,i+1]);
-    }else if(Object.hasOwn(closing,mark)){
-      if(/['"]/u.test(mark)&&/[\p{L}\p{N}]/u.test(before))continue;
-      if(!open.length)first=i;
-      open.push(closing[mark]);
-    }
-  }
-  if(open.length)ranges.push([first,text.length]);
-  return ranges;
-}
-function sentenceBreaks(text,insideQuote){
-  const cuts=[];
-  function split(block,offset){
-    const total=wordCount(block);
-    if(total<=65)return;
-    const sentences=HazzardHighlighter.sentences(block),choices=[];
-    let words=0;
-    for(let i=0;i<sentences.length-1;i++){
-      const {text:sentence}=sentences[i],next=sentences[i+1],start=next.text.search(/\S/);
-      words+=wordCount(sentence);
-      const at=next.start+start;
-      if(words<18||total-words<18||start<0||sentenceAbbreviation.test(sentence.trimEnd())||insideQuote(offset+at))continue;
-      const lead=next.text.slice(start).replace(/^[“"‘'(\[]+/u,'');
-      choices.push({at,words,dependent:linkedStart.test(lead),lastResort:lastResort.test(lead)});
-    }
-    let options=choices.filter(choice=>!choice.dependent);
-    if(!options.length&&total>90)options=choices.filter(choice=>choice.lastResort);
-    if(!options.length)return;
-    const target=Math.min(50,total-18);
-    const choice=options.reduce((best,item)=>Math.abs(item.words-target)<Math.abs(best.words-target)?item:best);
-    cuts.push(offset+choice.at);
-    // Re-evaluate each displayed block on its own terms. The sentence segmenter
-    // can read punctuation differently at a fresh start.
-    split(block.slice(0,choice.at),offset);
-    split(block.slice(choice.at),offset+choice.at);
-  }
-  split(text,0);
-  return cuts;
-}
 function ordinalGroups(text){
   const groups=[];
   let sequence=[];
@@ -294,18 +240,7 @@ function ordinalGroups(text){
 }
 
 function insertParagraphBreak(p,pieces,offset,kind){
-  const piece=pieces.findLast(item=>item.start<=offset);
-  if(!piece||offset-piece.start>=piece.node.length)return;
-  const {node,start}=piece;
-  let edge=offset===start?node:node.splitText(offset-start);
-  // Put the break outside an inline span that starts at exactly this point.
-  while(edge.parentNode!==p&&!edge.previousSibling)edge=edge.parentNode;
-  const gap=document.createElement('span');
-  gap.className='reading-paragraph-break';
-  gap.dataset.readingBreak=kind;
-  gap.dataset.readerMetadata='paragraph-break';
-  gap.setAttribute('aria-hidden','true');
-  edge.before(gap);
+  HazzardChapterContent.insertReadableBreak(p,pieces,offset,kind);
 }
 const bookParagraph='p:not([hidden],.eyebrow,.reading-source-former,.reading-tested-former,.section-sources,.study-sources,.read-opening-page-source,[data-reader-metadata])';
 const bookMediaFrame='figure,.reading-table-frame,table,.table-wrap:has(>table)';
@@ -433,29 +368,7 @@ function layOutOrdinalPoints(root){
   for(const unit of touched)unit.parts.sort((a,b)=>a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1);
 }
 function layOutParagraphs(root){
-  for(const p of readingParagraphs(root)){
-    if(p.textContent.length<35)continue;
-    const {text,pieces}=paragraphText(p);
-    const edges=new Set([0,text.length]);
-    if(p.querySelector('.reading-ordinal-point,.reading-paragraph-break,br')){
-      let last=null;
-      for(const {node,start} of pieces){
-        const point=node.parentElement.closest('.reading-ordinal-point');
-        if(point!==last){edges.add(start);last=point;}
-      }
-      for(const gap of p.querySelectorAll('.reading-paragraph-break,br')){
-        const following=pieces.find(({node})=>gap.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING);
-        if(following)edges.add(following.start);
-      }
-    }
-    const bounds=[...edges].sort((a,b)=>a-b),cuts=[],quotes=quotationRanges(text);
-    for(let i=1;i<bounds.length;i++){
-      const start=bounds[i-1];
-      const insideQuote=at=>quotes.some(([first,last])=>start+at>first&&start+at<last);
-      for(const at of sentenceBreaks(text.slice(start,bounds[i]),insideQuote))cuts.push(start+at);
-    }
-    for(const at of cuts.sort((a,b)=>b-a))insertParagraphBreak(p,pieces,at,'paragraph');
-  }
+  HazzardChapterContent.layOutReadableBlocks(root,{book:/^\d+$/.test(root.dataset.chapterId)});
 }
 
 

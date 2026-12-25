@@ -447,6 +447,7 @@ window.HazzardStudyPage = (() => {
           if(last?.nodeType===3)last.data=last.data.replace(/\.{2}$/,'.');
         }
         tipEl.append(copy);
+        HazzardChapterContent.layOutReadableBlocks(copy);
       }
       dismiss.focus({preventScroll:true});
     }
@@ -874,6 +875,18 @@ window.HazzardStudyPage = (() => {
             continue;
           }
           if(m[6]){
+            // An undotted compact locator needs citation context. In prose
+            // p16, p53 and related protein names are ordinary clinical text.
+            if(/^p\d/i.test(m[0])){
+              const end=fullStart+m[0].length,after=fullBlockText.slice(end);
+              if(/^[\p{L}\d/]/u.test(after))continue;
+              const before=fullBlockText.slice(0,fullStart);
+              const open=Math.max(before.lastIndexOf('('),before.lastIndexOf('['));
+              const close=after.search(/[)\]]/);
+              const bracket=open>=0&&close>=0&&!/[)\]]/.test(before.slice(open+1))&&
+                HazzardChapterContent.isCitationAside(fullBlockText.slice(open,end+close+1));
+              if(!bracket&&!explicitHaz&&!/^(?:sources?|references?|printed)\b/i.test(fullBlockText.trim()))continue;
+            }
             // Page mention / list
             const sentBefore=fullText.slice(sentenceStartBefore(fullText,fullStart),fullStart);
             const qualMatches=[...sentBefore.matchAll(/\bCh(?:apter)?\.?\s*(\d{1,3})\b/gi)];

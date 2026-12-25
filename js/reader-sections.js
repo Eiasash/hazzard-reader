@@ -144,6 +144,10 @@ window.HazzardSections = (() => {
       heading.addEventListener('blur', () => heading.removeAttribute('tabindex'), {once: true});
     }
     heading.focus({preventScroll: true});
+    for(const old of document.querySelectorAll('.section-jump-flash'))old.classList.remove('section-jump-flash');
+    heading.classList.add('section-jump-flash');
+    clearTimeout(heading._sectionJumpTimer);
+    heading._sectionJumpTimer=setTimeout(()=>heading.classList.remove('section-jump-flash'),1800);
     return true;
   }
 
@@ -167,14 +171,7 @@ window.HazzardSections = (() => {
       index=Math.max(0,index);
       if(rows[index])HazzardScreenResume.keep({revisionSection:rows[index].row.heading.id});
     }
-    const link=document.createElement('button');
-    link.type='button';link.className='revision-return';link.dataset.readerMetadata='navigation';
-    link.textContent='Back to Revision';link.onclick=back;
-    // A heading inside the next disclosure starts that whole disclosure.
-    let next=rows[index+1]?.row.heading;
-    if(!next){copy.append(link);return;}
-    while(next.parentElement!==copy&&!next.parentElement.contains(rows[index].row.heading))next=next.parentElement;
-    next.before(link);
+
   }
 
   function sectionNodes(copy) {
@@ -244,8 +241,8 @@ window.HazzardSections = (() => {
       const key = group.dataset.groupKey;
       // Reveal the actual reading row on entry, without changing the saved
       // fold choice for when the reader moves out of this group.
-      const current = key === activeGroupKey &&
-        (!groupClosed.has(key) || !!group.querySelector('.section-group-children .reader-section-link.is-active'));
+      const current = key === activeGroupKey;
+      group.classList.toggle('is-current-group',current);
       setGroupOpen(group, groupOpen.has(key) || current);
     }
   }
@@ -269,7 +266,7 @@ window.HazzardSections = (() => {
     return !!parent.scope&&parent.heading.parentElement===parent.scope&&
       (parent.heading.matches('summary')||parent.scope.firstElementChild===parent.heading)&&parent.scope.contains(child.heading);
   }
-  function makeList(rows, copyLang) {
+  function makeList(rows, copyLang, numbered=false) {
     const flat = document.createDocumentFragment();
     const items = [];
     for (const row of rows) {
@@ -330,6 +327,18 @@ window.HazzardSections = (() => {
       item.replaceChildren(head, nested);
       flat.append(item);
       setGroupOpen(item, false);
+    }
+    if(numbered){
+      let index=0,extras=false;
+      for(const item of flat.children){
+        const button=item.querySelector(':scope > .reader-section-link,:scope > .section-group-head > .reader-section-link');
+        const extra=/^(Test yourself|Ham.s|Israeli context|Book quirks|Misprints|Sources|References|Memory hooks|Flashcards)/i.test(button?.textContent||'');
+        if(extra&&!extras)item.classList.add('section-extra-start');
+        if(extra){extras=true;item.classList.add('section-extra');}
+        const number=document.createElement('span');number.className='section-number';number.setAttribute('aria-hidden','true');
+        number.textContent=extra?'':String(++index);
+        button?.prepend(number);
+      }
     }
     return flat;
   }
@@ -461,7 +470,8 @@ window.HazzardSections = (() => {
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
     const copyLang=/^laws?$/.test(chapter)?'he':copy.lang;
-    picker.append(makeList(rows,copyLang));
+    picker.dir=copyLang==='he'?'rtl':'ltr';
+    picker.append(makeList(rows,copyLang,true));
     picker.addEventListener('click', toggleGroup);
     list.before(picker);
 
@@ -492,6 +502,7 @@ window.HazzardSections = (() => {
       }
       const groupChanged = groupNow !== activeGroupKey;
       activeGroupKey = groupNow;
+      for(const group of picker.querySelectorAll('.section-group'))group.classList.toggle('is-current-group',group.dataset.groupKey===activeGroupKey);
       if (outline) {
         let activeOutlineBtn = null;
         for (const btn of outline.querySelectorAll('.reader-section-link')) {
@@ -577,7 +588,12 @@ window.HazzardSections = (() => {
           if(!captured){invalidate();update();}
           captured=false;
           applyGroups(picker);
-          HazzardControls.reveal(panelEl,picker.querySelector('[aria-current=location]'));
+          requestAnimationFrame(()=>{
+            const row=picker.querySelector('[aria-current=location]'),head=row?.closest('.section-group')?.querySelector(':scope > .section-group-head')||row;
+            if(!row||!head)return;
+            const p=pane.getBoundingClientRect(),r=row.getBoundingClientRect(),h=head.getBoundingClientRect();
+            if(h.top<p.top||r.bottom>p.bottom)pane.scrollTop+=r.top-p.top-Math.min(120,p.height/3);
+          });
         }
         wasContentsOpen = openNow;
       };

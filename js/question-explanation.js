@@ -1347,6 +1347,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       question?.querySelector(':scope > .mcq-result')?.remove();
     }
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
+    HazzardChapterContent.layOutReadableBlocks(section);
     mountExplanationFlag(section,q);
     const remove=question?.querySelector('.mcq-review-remove');
     if(remove)section.querySelector('.explanation-flag')?.append(remove);

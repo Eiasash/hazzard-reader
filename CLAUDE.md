@@ -79,6 +79,8 @@ Update rules and measurable checks in the same change. Keep one supported tool p
 
 ## Reading and layout
 
+- Keep text readable on a phone (Eias, 26.12.2026). Give each idea its own paragraph. Keep our own paragraphs, bullets, table fields, option explanations and boxes to about eight phone lines, and break longer ones at a sentence end or into a list. Put more than three parallel items in a list. Keep one text size per kind of text, titles plainly larger than their text, and even gaps between paragraphs.
+
 - Use one shared column for all screens and bottom tabs. Fill the width below 1,200 CSS px. Above that, align prose, cards, tab strips, progress and question actions to the selected text measure and keep Sections level with the text. Keep the chapter title and tabs together. Give every text to read one line length, `--text-measure` in `css/reader-design.css`: chapters, questions, flashcards, What’s new, Medicines and Notebook. Desktop panels resize or hide, with keyboard-operable handles exposing their current values. Sections follows the active heading. Keep layout stable while content loads.
 - Keep open Exam trap, Current practice and Key point blocks in red, amber and pale blue. Put Exam and Now on separate lines. Use the bottom panel for abbreviations, How to read, In words and print notes.
 - Every chapter row opens with one tap. Show the number and current row clearly. Use `HazzardChapterLabel` consistently. Omit a separate Read action. Sort chapter numbers numerically and put the seven electives last. Numbered chapters and law use one row of Revision, Summary, Book and Questions with Revision selected first. Required articles has Summary and Questions. Harrison has its assigned Summary. Use one active underline and no second switch.

@@ -145,7 +145,7 @@ window.HazzardMistakeCards = (() => {
       if(!host.isConnected)return;
       const S=HazzardStats,opened=new Set(HazzardScreenResume.get('weak-spots')?.opened||[]);
       const results=document.createElement('div'),more=document.createElement('details');
-      more.className='stats-more';more.innerHTML='<summary class="all-topics">All topics</summary>';
+      more.className='stats-more';more.innerHTML='<summary class="all-topics">All topics · Priority</summary>';
       function remember(){HazzardScreenResume.set('weak-spots',{opened:[...opened]});}
       function concepts(ids){
         const missed=new Set(ids),groups=new Map();

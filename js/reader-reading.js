@@ -108,7 +108,6 @@ const shortChapterHeaders={
 function chapterNavigation(mcq){
   const {cid,copy,currentMode}=host;
   $('#reader .chapter-nav.endcap')?.remove();
-  copy.querySelector('.revision-return')?.remove();
   for(const fold of copy.querySelectorAll('details[open]:is('+examFolds+')'))setReadingFold(fold,false);
   for(const button of copy.querySelectorAll('.study-self-check > button[aria-expanded=true]'))button.click();
   const base=cid==='laws'?'law':cid==='articles'?'articles':cid.replace(/s$/,''),chapter=orderedChapters.find(c=>String(c.number)===base);

@@ -391,3 +391,7 @@ body.statistics-open #readerViewport #statsViewport.bars-hidden{padding-top:0}
 
 .sim-row-mark[data-outcome=Correct] {color:var(--right)}
 .sim-row-mark[data-outcome=Missed] {color:var(--wrong)}
+
+#mcqViewport .mcq-last-time {margin-block-start:6px}
+#mcqViewport .mcq-explanation .mcq-explanation-title {font-size:var(--small-size);line-height:var(--small-line)}
+#mcqViewport .mcq-option-rationale {display:block;margin-block-start:6px}

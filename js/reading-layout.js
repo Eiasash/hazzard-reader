@@ -1123,12 +1123,14 @@ window.HazzardReading = (() => {
   }
   function sicNotes(copy){
     for(const old of copy.querySelectorAll('.book-sic:not(.sic-note)'))old.classList.remove('book-sic');
-    const blocks=[...copy.querySelectorAll('p,li,td,th,figcaption')].filter(el=>
-      !el.querySelector('p,li,td,th,figcaption')&&!el.closest('[hidden],[data-reader-metadata],.read-inline-question'));
+    const generatedFigure=el=>el.matches('.reading-table-subject,figcaption[data-reader-metadata="legend"]')&&!!el.closest('figure.reading-table-frame');
+    const blocks=[...copy.querySelectorAll('p,li,td,th,figcaption,.reading-table-subject')].filter(el=>
+      !el.querySelector('p,li,td,th,figcaption')&&!el.closest('[hidden],.read-inline-question')&&
+      (!el.closest('[data-reader-metadata]')||generatedFigure(el)));
     for(const block of blocks){
       const walker=HazzardChapterContent.proseWalker(block),parts=[];let text='';
       while(walker.nextNode()){
-        const node=walker.currentNode;if(node.parentElement.closest('[data-reader-metadata],.sic-note,[hidden]'))continue;
+        const node=walker.currentNode;if(node.parentElement.closest('.sic-note,[hidden]')||!generatedFigure(block)&&node.parentElement.closest('[data-reader-metadata]'))continue;
         parts.push([node,text.length]);text+=node.data;
       }
       const at=pos=>{const part=parts.findLast(([,start])=>start<=pos);return part?[part[0],pos-part[1]]:null;};
@@ -1526,8 +1528,16 @@ window.HazzardReading = (() => {
       last=node;
     }
     flush();
-    if(chapter?.size){
-      const practice=makeLink('Practice this chapter',HazzardMCQ.setURL([...chapter.keys()]),'reading-practice-chapter');
+    let practiceIds=[...chapter?.keys()||[]];
+    if(!practiceIds.length&&/^\d+s?$/.test(ch)){
+      const base=String(ch).replace(/s$/,'');
+      const context=await HazzardStudyHome.reviewContext();
+      const members=HazzardMCQ.chapterMembership(context.catalog,context.evidence,context.law,context.articles).get(base)||new Set();
+      const eligible=HazzardMCQ.servable();
+      practiceIds=context.catalog.filter(q=>q.kind==='practice'&&members.has(q.id)&&eligible(q)).map(q=>q.id);
+    }
+    if(practiceIds.length){
+      const practice=makeLink('Practice this chapter',HazzardMCQ.setURL(practiceIds),'reading-practice-chapter');
       practice.dataset.standaloneLink='';
       practice.insertAdjacentHTML('afterbegin',HazzardIcon('play'));
       practice.insertAdjacentHTML('beforeend',HazzardIcon('forward'));

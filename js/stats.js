@@ -158,9 +158,9 @@ window.HazzardStats=(()=>{
     reading.append(document.getElementById('progressDetails').content.cloneNode(true));
     const {subspecialty,basic}=HazzardStudyHome.showProgress(host,m);
     const detail=document.createElement('small');
-    detail.className='meta';
+    detail.className='meta progress-track-detail';
     detail.textContent='Subspecialty '+ratio(subspecialty.answered,subspecialty.total)+' · Basic track '+ratio(basic.answered,basic.total);
-    reading.append(detail);
+    host.querySelector('#progressCard').append(reading.querySelector('#homeAnsweredToday'),detail);
     groupFigures(host);groupFigures(reading);
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting

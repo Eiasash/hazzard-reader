@@ -177,6 +177,7 @@ window.HazzardStudyHome = (() => {
   function placeCard(host){
     card ||= element('progressCard');
     if(card.parentNode!==host){
+      card.querySelectorAll('#homeAnsweredToday,.progress-track-detail').forEach(node=>node.remove());
       if(host.id==='homeScore')host.replaceChildren(card);
       else host.prepend(card);
     }
