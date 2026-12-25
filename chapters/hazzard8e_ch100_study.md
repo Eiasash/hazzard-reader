@@ -77,7 +77,9 @@ Classic **dermatomyositis (DM)** causes subacute symmetric proximal weakness, el
 | Anti-NXP-2 (anti-nuclear matrix protein NXP-2 / anti-MJ) | <5% of IIMs; 25% of juvenile DM | Juvenile DM with calcinosis |
 | Anti-small ubiquitin-like modifier activating enzyme (anti-SAE) | 5% | Adult DM; may present with CADM first |
 
-**Biopsy and malignancy in DM.** Capillary injury with membrane attack complex (MAC) deposition around small vessels is the earliest biopsy finding. Biopsy also shows perifascicular atrophy and perimysial or perivascular CD4+ T-cell inflammation. Hazzard calls increased major histocompatibility complex (MHC) class I expression pathognomonic for polymyositis (PM) and DM. About 15% of adult DM patients, especially past age 40, have or later develop a cancer, notably ovarian, lung, pancreatic, stomach, or colorectal; complete sex-specific routine screening and investigate any abnormal sign or symptom.
+**Biopsy and malignancy in DM.** Capillary injury with membrane attack complex (MAC) deposition around small vessels is the earliest biopsy finding. Biopsy also shows perifascicular atrophy and perimysial or perivascular CD4+ T-cell inflammation. Hazzard calls increased major histocompatibility complex (MHC) class I expression pathognomonic for polymyositis (PM) and DM.
+
+About 15% of adult DM patients, especially past age 40, have or later develop a cancer, notably ovarian, lung, pancreatic, stomach, or colorectal; complete sex-specific routine screening and investigate any abnormal sign or symptom.
 
 > Current practice (not the book): Exam: raised MHC class I on the muscle fibers is pathognomonic for PM and DM. Now: it is not specific; it also appears in necrotizing myopathy, antisynthetase syndrome and inclusion body myositis. <span class="study-source-link">— Harrison 22e, pp. 2911–2914, 2025</span>
 
@@ -401,6 +403,45 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 <p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard pp. 1589–1606</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a914458cacf7c8f2fe7390b,mcq-0aa5f686e3b59340f14db1f7,mcq-1fcd40e8291a57c865060963,mcq-b278a02fd7eb7f2e75f74912,mcq-186034b9ada01a15d0310a5d,mcq-d9237aba5608ead24fbab02e,mcq-775eea0fe2be25460871ab1d,mcq-12c69c59f425d3c5e2eb601a">Asked 8x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Polymyalgia rheumatica
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Initial prednisone dose** | **12.5–25 mg/day** (lowest effective dose) | **15–20 mg/day** (or equivalent), tailored to relapse risk and comorbidities |
+| **Taper monitoring** | Guide by clinical symptoms rather than ESR alone | Individualize taper using symptoms, **ESR/CRP levels**, and steroid adverse effects |
+| **Biologic steroid-sparing therapy** | Discusses unapproved **tocilizumab** (IL-6 inhibitor) only case by case as second-line immunosuppression [<a href="?chapter=100#p1602">p. 1602</a>]; sarilumab not covered | **Sarilumab** (IL-6 blocker) approved for relapsing/refractory PMR or patients unsuitable for steroids |
+
+- **Imaging confirmation and prognosis:** Plain radiographs are normal in PMR, but **ultrasound and/or MRI** are increasingly used to support the diagnosis, most characteristically demonstrating **bilateral subacromial-subdeltoid bursitis** and **bilateral biceps tenosynovitis**. Overall life expectancy in PMR is essentially identical to the general population.
+- **Relapse predictors:** Higher relapse risk is associated with **female sex**, **elevated ESR (>40 mm/h)**, and **peripheral inflammatory arthritis**.
+- **Bone protection and steroid-sparing options:** Consider osteoporosis prophylaxis whenever prednisone is expected to be **≥7.5 mg/day for ≥3 months**. Before **sarilumab** was approved for refractory or relapsing PMR, **methotrexate** was the main steroid-sparing option, though efficacy data are heterogeneous.
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1602">Hazzard p. 1602</a>; Ham's 8e, pp. 422–425, 427</p>
+
+### Giant cell arteritis
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Primary diagnostic test** | **Temporal artery biopsy (TAB)** is the gold standard | Increasing use of **temporal and axillary artery ultrasound** ("halo sign", compression sign) and large-vessel **CT/MRA** or **FDG-PET-CT** alongside or in place of TAB |
+| **IV glucocorticoid indications** | Active visual symptoms | Consider for **transient or permanent vision loss, diplopia, TIA, or stroke** |
+| **Tocilizumab timing** | Early for relapse, prolonged therapy, or high steroid-toxicity risk | Recommended with oral glucocorticoids in **newly diagnosed GCA** to lower cumulative steroid dose and relapse risk |
+| **Glucocorticoid duration** | Averages **~2 years** | Typically **1–3 years** (initial 1 mg/kg PO maintained for 4–8 weeks or until symptom relief and ESR/CRP normalization) |
+
+- **Phenotypic subtypes:** Ham's distinguishes **cranial GCA (c-GCA)** (involving cranial arteries, where ophthalmic artery ischemia causes sudden painless vision loss) from **large-vessel GCA (LV-GCA)** (involving the aorta and its major branches).
+- **Biologic therapy cautions and preventive care:** The **optimal duration of tocilizumab** remains unknown, especially given the long-term risk of **aortic aneurysm formation, rupture, or dissection**; **methotrexate** is also used to reduce cumulative steroid exposure (holding it for **2 weeks** after seasonal influenza vaccination improved immunogenicity in a randomized trial). <br><br>Before initiating any biologic (such as tocilizumab: 162 mg SC weekly or every other week; Ham's rheumatoid arthritis table also lists 4–8 mg/kg IV every 4 weeks; adverse effects include infection, myelosuppression, hepatotoxicity, and hyperlipidemia), screen for **tuberculosis, hepatitis B, and hepatitis C**, and update **pneumococcal, influenza, and varicella** vaccinations. <br><br>Pair glucocorticoid therapy with osteoporosis prophylaxis, *Pneumocystis* pneumonia prophylaxis consideration, and active **cardiovascular risk management**, as older adults with inflammatory rheumatic diseases more often die from cardiovascular events than from their rheumatic condition.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 420, 422–424, 426–427</p>
+
+</div>
+
 ## Israeli context
 
 במכון הראומטולוגי באיכילוב פועל מסלול מהיר לאבחון דלקת עורקים של תאי ענק (GCA). בביקור ראומטולוג בודק את המטופל ומתבצע אולטרסאונד של עורקי הרקה ושל עורקי בית השחי. לפי הצורך מתאמים ביופסיה ונותנים המלצות לטיפול. זהו תיאור השירות באיכילוב. [המרכז הרפואי תל אביב, מרפאה לאבחון מהיר של GCA, סעיף ״הביקור במרפאה״](https://www.tasmc.org.il/unit-index-page/internalmed/rheumatology/gsa-clinic/)
@@ -514,42 +555,3 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Polymyalgia rheumatica
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Initial prednisone dose** | **12.5–25 mg/day** (lowest effective dose) | **15–20 mg/day** (or equivalent), tailored to relapse risk and comorbidities |
-| **Taper monitoring** | Guide by clinical symptoms rather than ESR alone | Individualize taper using symptoms, **ESR/CRP levels**, and steroid adverse effects |
-| **Biologic steroid-sparing therapy** | Discusses unapproved **tocilizumab** (IL-6 inhibitor) only case by case as second-line immunosuppression [<a href="?chapter=100#p1602">p. 1602</a>]; sarilumab not covered | **Sarilumab** (IL-6 blocker) approved for relapsing/refractory PMR or patients unsuitable for steroids |
-
-- **Imaging confirmation and prognosis:** Plain radiographs are normal in PMR, but **ultrasound and/or MRI** are increasingly used to support the diagnosis, most characteristically demonstrating **bilateral subacromial-subdeltoid bursitis** and **bilateral biceps tenosynovitis**. Overall life expectancy in PMR is essentially identical to the general population.
-- **Relapse predictors:** Higher relapse risk is associated with **female sex**, **elevated ESR (>40 mm/h)**, and **peripheral inflammatory arthritis**.
-- **Bone protection and steroid-sparing options:** Consider osteoporosis prophylaxis whenever prednisone is expected to be **≥7.5 mg/day for ≥3 months**. Before **sarilumab** was approved for refractory or relapsing PMR, **methotrexate** was the main steroid-sparing option, though efficacy data are heterogeneous.
-
-<p class="section-sources">Sources: <a href="?chapter=100#p1602">Hazzard p. 1602</a>; Ham's 8e, pp. 422–425, 427</p>
-
-### Giant cell arteritis
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Primary diagnostic test** | **Temporal artery biopsy (TAB)** is the gold standard | Increasing use of **temporal and axillary artery ultrasound** ("halo sign", compression sign) and large-vessel **CT/MRA** or **FDG-PET-CT** alongside or in place of TAB |
-| **IV glucocorticoid indications** | Active visual symptoms | Consider for **transient or permanent vision loss, diplopia, TIA, or stroke** |
-| **Tocilizumab timing** | Early for relapse, prolonged therapy, or high steroid-toxicity risk | Recommended with oral glucocorticoids in **newly diagnosed GCA** to lower cumulative steroid dose and relapse risk |
-| **Glucocorticoid duration** | Averages **~2 years** | Typically **1–3 years** (initial 1 mg/kg PO maintained for 4–8 weeks or until symptom relief and ESR/CRP normalization) |
-
-- **Phenotypic subtypes:** Ham's distinguishes **cranial GCA (c-GCA)** (involving cranial arteries, where ophthalmic artery ischemia causes sudden painless vision loss) from **large-vessel GCA (LV-GCA)** (involving the aorta and its major branches).
-- **Biologic therapy cautions and preventive care:** The **optimal duration of tocilizumab** remains unknown, especially given the long-term risk of **aortic aneurysm formation, rupture, or dissection**; **methotrexate** is also used to reduce cumulative steroid exposure (holding it for **2 weeks** after seasonal influenza vaccination improved immunogenicity in a randomized trial). Before initiating any biologic (such as tocilizumab: 162 mg SC weekly or every other week; Ham's rheumatoid arthritis table also lists 4–8 mg/kg IV every 4 weeks; adverse effects include infection, myelosuppression, hepatotoxicity, and hyperlipidemia), screen for **tuberculosis, hepatitis B, and hepatitis C**, and update **pneumococcal, influenza, and varicella** vaccinations. Pair glucocorticoid therapy with osteoporosis prophylaxis, *Pneumocystis* pneumonia prophylaxis consideration, and active **cardiovascular risk management**, as older adults with inflammatory rheumatic diseases more often die from cardiovascular events than from their rheumatic condition.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 420, 422–424, 426–427</p>
-
-</div>

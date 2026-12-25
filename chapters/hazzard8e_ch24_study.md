@@ -2,7 +2,9 @@
 
 # Integrative Medicine and Health
 
-Integrative geriatrics brings conventional medical care and complementary health approaches together in a safe, coordinated way around whole-person health and resilience (p329). Because older adults frequently use herbal and dietary supplements alongside prescription drugs—and often do not volunteer that use unless asked directly—clinicians must routinely uncover every product and practice a patient uses (p329, p331–332). Moving from the integrative geriatric assessment through dietary supplements, mind-body practices, manual therapies, and traditional medical systems, one practical rule governs every decision: match the exact preparation, dose, population, and functional goal to what matters most to the patient, recognizing that deprescribing a low-value supplement can be just as integrative as starting a movement program (p331–332, p342–343).
+Integrative geriatrics brings conventional medical care and complementary health approaches together in a safe, coordinated way around whole-person health and resilience (p329). Because older adults frequently use herbal and dietary supplements alongside prescription drugs—and often do not volunteer that use unless asked directly—clinicians must routinely uncover every product and practice a patient uses (p329, p331–332).
+
+Moving from the integrative geriatric assessment through dietary supplements, mind-body practices, manual therapies, and traditional medical systems, one practical rule governs every decision: match the exact preparation, dose, population, and functional goal to what matters most to the patient, recognizing that deprescribing a low-value supplement can be just as integrative as starting a movement program (p331–332, p342–343).
 
 ## Whole-person framework and patterns of use
 
@@ -142,7 +144,9 @@ no: Practice deprescribing or avoid adding low-value supplements to prevent harm
 
 Vitamin D is a fat-soluble vitamin. It supports bone health, serum calcium and phosphate balance, and inflammation modulation. Older adults face deficiency from indoor living, lower skin synthesis, and reduced intake.
 
-Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in Chapter 43. Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency. Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient<span class="study-source-link"> (Israeli Ministry of Health, 2023)</span>. From age 75, daily vitamin D may lower mortality and needs no blood test first<span class="study-source-link"> (Endocrine Society, 2024)</span>.
+Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in Chapter 43. Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
+
+Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient<span class="study-source-link"> (Israeli Ministry of Health, 2023)</span>. From age 75, daily vitamin D may lower mortality and needs no blood test first<span class="study-source-link"> (Endocrine Society, 2024)</span>.
 
 Magnesium is an enzymatic cofactor sold as citrate, oxide, or chloride. Older adults face deficiency from poor intake and reduced intestinal absorption. **Serum magnesium poorly reflects intracellular or bone stores**, where most body magnesium resides. Status is therefore hard to assess.
 
@@ -355,7 +359,9 @@ Nonserious musculoskeletal soreness was common and warrants upfront discussion. 
 
 Its strongest evidence is for chronic pain. A 2018 individual participant data meta-analysis evaluated 39 trials (N = 20,827). Benefits exceeded placebo and persisted over time in chronic musculoskeletal, headache, and OA pain. A typical course is 12 to 15 treatments over 6 to 8 weeks.
 
-Non-pain trials face sham-control challenges. Still, adding acupuncture to **stroke rehabilitation** may improve balance, spasticity, strength, and well-being. Internal medicine guidance also notes possible adjunctive value for chemotherapy-induced nausea and vomiting, cancer pain, and allergic rhinitis. For chronic low back pain, acupuncture may be offered beside exercise, spinal manipulation, massage, and cognitive behavioral therapy<span class="study-source-link"> (WHO, 2023)</span>. For OA guidelines disagree: NICE advises against acupuncture<span class="study-source-link"> (NICE, 2022)</span>, while the American College of Rheumatology conditionally recommends it<span class="study-source-link"> (ACR, 2026)</span>.
+Non-pain trials face sham-control challenges. Still, adding acupuncture to **stroke rehabilitation** may improve balance, spasticity, strength, and well-being. Internal medicine guidance also notes possible adjunctive value for chemotherapy-induced nausea and vomiting, cancer pain, and allergic rhinitis.
+
+For chronic low back pain, acupuncture may be offered beside exercise, spinal manipulation, massage, and cognitive behavioral therapy<span class="study-source-link"> (WHO, 2023)</span>. For OA guidelines disagree: NICE advises against acupuncture<span class="study-source-link"> (NICE, 2022)</span>, while the American College of Rheumatology conditionally recommends it<span class="study-source-link"> (ACR, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=24#p340">Hazzard p. 340–341</a>; Harrison 22e, p. 3927</p>
 

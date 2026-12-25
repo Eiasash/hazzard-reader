@@ -280,12 +280,6 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–500</a></p>
 
-## Past exam questions
-
-- [June 2026 Q39](?chapter=bank&q=mcq-4c92ab23f4ca6e471480cf69) — Related bank item. It tests a related topic without a chapter-specific page.
-- [June 2025 Q26](?chapter=bank&q=mcq-ca570710752bad38efb708ba) — Printed page 495.
-- [September 2024 Q30](?chapter=bank&q=mcq-db9b505b636e803c1bb580ce) — Chapter citation without a printed page.
-
 ## Book quirks
 
 - Hazzard Table 34-2 (p. 494) assigns /p/ to 1000–2000 Hz, whereas the running text on p. 495 lists /p/ with the high-frequency consonants (3000–8000 Hz).
@@ -317,6 +311,12 @@ Improved hearing supports immediate communication, safety, and participation reg
 **בירור ושיקום.** קושי לעקוב אחר כמה דוברים, בקשות חוזרות לחזור על מילים או הגברת הטלוויזיה מצדיקים פנייה לרופא המשפחה. רופא אף־אוזן־גרון יכול לזהות ולטפל בשעווה חוסמת ולהפנות למכון שמיעה. קלינאי תקשורת בודק בכל אוזן את סוג הירידה וחומרתה ומתאים אמצעי שיקום לפי התוצאות. [משרד הבריאות, ירידה בשמיעה: אבחון ושיקום, ״שלבים באבחון ירידה בשמיעה״, שלבים 1–4](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/hearing-loss/).
 
 **מימון והתנסות.** לפי דף משרד הבריאות מ־24.11.2026, הקופה משתתפת במימון מכשירים מגיל 18. לאחר בדיקת אף־אוזן־גרון ובדיקת שמיעה במכון שבהסדר, תהליך ההתאמה מתחיל בתוך 60 יום מבדיקת הרופא. אפשר להתנסות במכשיר לפחות חודש. הזכאות הרגילה מתחדשת אחת לשלוש וחצי שנים. שינוי משמעותי בשמיעה שמצריך החלפה מאפשר השתתפות גם קודם לכן. ברכישה פרטית יש לברר מראש אם הקופה מציעה החזר. [משרד הבריאות, מימון מכשירי שמיעה, ״שלבי התאמת מכשירי שמיעה״, ״התנסות במכשיר לפני הקנייה״ ו״החלפת מכשיר שמיעה״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/hearing-aids/).
+
+## Past exam questions
+
+- [June 2026 Q39](?chapter=bank&q=mcq-4c92ab23f4ca6e471480cf69) — Related bank item. It tests a related topic without a chapter-specific page.
+- [June 2025 Q26](?chapter=bank&q=mcq-ca570710752bad38efb708ba) — Printed page 495.
+- [September 2024 Q30](?chapter=bank&q=mcq-db9b505b636e803c1bb580ce) — Chapter citation without a printed page.
 
 ## Test yourself
 

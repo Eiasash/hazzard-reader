@@ -385,7 +385,11 @@ Sudden onset cannot distinguish ischemia from bleeding, so urgent brain imaging 
 
 #### Emergency reversal, blood pressure, and surgery
 
-Stop antithrombotics immediately and avoid empiric platelet transfusion unless neurosurgery is planned. Empiric platelet transfusion worsened death or dependence, and a stable repeat scan never reverses warfarin. For warfarin-associated ICH, Hazzard lists **IV vitamin K plus fresh frozen plasma or cryoprecipitate, or PCC**; choose four-factor PCC over plasma<span class="study-source-link"> (AHA/ASA, 2026)</span>. Give 30 to 50 IU/kg for an INR of 2.0 or more and 10 IU/kg for 1.3 to 1.9, with IV vitamin K 10 mg<span class="study-source-link"> (ESO/EANS, 2025)</span>. For dabigatran-associated ICH, give idarucizumab<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+Stop antithrombotics immediately and avoid empiric platelet transfusion unless neurosurgery is planned. Empiric platelet transfusion worsened death or dependence, and a stable repeat scan never reverses warfarin.
+
+For warfarin-associated ICH, Hazzard lists **IV vitamin K plus fresh frozen plasma or cryoprecipitate, or PCC**; choose four-factor PCC over plasma<span class="study-source-link"> (AHA/ASA, 2026)</span>. Give 30 to 50 IU/kg for an INR of 2.0 or more and 10 IU/kg for 1.3 to 1.9, with IV vitamin K 10 mg<span class="study-source-link"> (ESO/EANS, 2025)</span>.
+
+For dabigatran-associated ICH, give idarucizumab<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 > Current practice (not the book): Exam: lower systolic pressure to about 140 mm Hg, or to 140 to 160 mm Hg if above 220 mm Hg. Now: 130 to 140 mm Hg within 30 to 60 minutes, more slowly if above 220 mm Hg. <span class="study-source-link">— AHA/ASA, 2026</span>
 
@@ -611,6 +615,177 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 <p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Harrison 22e, p. 3414; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, p. 6; Johnston et al., Lancet, 2007</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-e093e5a4b6fbeef11a52e246,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-452a5972839367e2dbab3541,mcq-1c216c76c7ca78a420618afe,mcq-c659381a9b8442881efcb5a1,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64,mcq-e6b1e9f6cadbead54a532673,mcq-fd265aa00a76f0d393b73d2a">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Ischemic stroke and transient ischemic attack
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **ABCD² score cutoffs** | Age **>60 years** and blood pressure **>140/90 mm Hg**; score **≥4** indicates elevated risk | Age **≥60 years** and blood pressure **≥140/90 mm Hg**; 2-day stroke risk is **1.0%** (score 0–3), **4.1%** (score 4–5), and **8.1%** (score 6–7) |
+
+- **Global distribution and age scaling:** In Western nations, ischemic stroke accounts for ~**80%–85%**, hemorrhagic stroke **15%–20%**, and SAH **0%–5%**; in Asia, hemorrhagic stroke is more frequent (**16%–40%**, with ischemic **65%–70%** and SAH **1%–8%**). Worldwide stroke prevalence in adults >65 is estimated at **7.4%**, roughly **17%** of all stroke patients are **>85 years**, and incidence **doubles each decade after age 55**.
+- **ESUS and ASCOD classification:** **ESUS** accounts for about **one-third** of cryptogenic strokes (nonlacunar cortical infarct without a clear cardioembolic source, large-artery atherosclerosis, or other embolic mechanism). Compared with TOAST, the **ASCOD** system (**A**therosclerosis, **S**mall-vessel disease, **C**ardiac sources, **O**ther, **D**issection) grades every phenotype **0–3** by causal likelihood (or **9** for insufficient workup), capturing overlapping diseases and leaving far fewer strokes unclassified.
+
+**TOAST classification of acute ischemic stroke subtypes**
+
+| TOAST subtype | Notes / subcategories |
+| --- | --- |
+| **1. Large-artery atherosclerosis** | Stenosis or occlusion of a major brain or branch cortical artery presumed due to atherosclerosis |
+| **2. Cardioembolism** | Arterial occlusion presumed due to a cardiac embolus |
+| **3. Small-vessel occlusion** | Deep hemispheric white-matter or brainstem penetrating branch occlusion (usually **<1.5 cm**) |
+| **4. Stroke of other determined etiology** | Rare causes (nonatherosclerotic vasculopathies, hypercoagulable states, hematologic disorders) |
+| **5a. Undetermined etiology — two or more causes** | Two or more competing potential etiologies identified |
+| **5b. Undetermined etiology — negative evaluation** | No cause found despite extensive workup |
+| **5c. Undetermined etiology — incomplete evaluation** | Diagnostic workup insufficient to assign a cause |
+
+- **Risk-factor magnitude:** Ten modifiable risk factors account for ~**90%** of global stroke risk. Strokes attributable to **atrial fibrillation** rise steeply from **1.5%** at ages 50–59 to **23.5%** at ages 80–89, and cumulative AF incidence in cryptogenic stroke reaches ~**30% by 3 years**. **Left atrial enlargement** independently predicts stroke, death, and recurrent cardioembolic or cryptogenic stroke. Prior **OSA** carries a **5-fold** higher risk of worse functional outcomes and death within 1 month of acute ischemic stroke.
+- **COVID-19 and stroke:** Early-pandemic SARS-CoV-2 infection carried a **1.4%** pooled stroke incidence (via hypercoagulability, DIC, vasculitis, and vascular plaque inflammation). In COVID-19–infected stroke patients, both IV thrombolysis and mechanical thrombectomy carried higher ICH risk and worse outcomes regardless of symptomatic status.
+- **TIA workup and cardiac risk:** Most TIAs last **15–20 minutes** with complete recovery. Obtain neuroimaging (ideally **MRI with DWI**) within **24 hours**, plus cervical/intracranial vessel imaging and baseline **ECG** (with echocardiography and long-term rhythm monitoring if etiology remains unclear). In one large study, **2.6%** of TIA patients were hospitalized with cardiovascular events within 3 months.
+
+**Modifiable stroke risk factors in rank order**
+
+| Rank | Modifiable risk factor |
+| --- | --- |
+| **1** | Hypertension |
+| **2** | Diabetes mellitus |
+| **3** | Hyperlipidemia |
+| **4** | Atrial fibrillation |
+| **5** | Obstructive sleep apnea |
+| **6** | Tobacco use |
+| **7** | Alcohol use |
+| **8** | Physical inactivity |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 615–617, 621</p>
+
+### Localizing a stroke
+
+- **Age-related presentation patterns:** Older adults frequently present with severe anterior-circulation strokes (high NIHSS), largely reflecting higher cardioembolic prevalence. Posterior circulation strokes are more elusive—maintain high suspicion with sudden vertigo, dizziness, imbalance, dysphagia, or oculomotor abnormalities.
+
+**Stroke syndromes by vascular territory**
+
+| Territory | Key clinical features |
+| --- | --- |
+| **Middle cerebral artery (MCA)** | Gaze deviation (printed as "contralateral" in Ham's Table 56.1; Hazzard and Ham's own case note gaze prefers the injured hemisphere), contralateral homonymous hemianopia, contralateral face/arm/leg hemiparesis (arm > leg), left-hemisphere aphasia, right-hemisphere dyspraxia and hemineglect |
+| **Anterior cerebral artery (ACA)** | Cognitive changes (confusion, disorientation, memory loss), abulia or apathy, euphoria or disinhibition, contralateral hemiparesis (leg > arm), impaired bladder control |
+| **Posterior circulation (PCA, basilar, vertebral)** | Dizziness and vertigo, nausea and vomiting, diplopia/nystagmus/dysconjugate gaze, dysarthria/dysphagia/hoarseness, limb and truncal ataxia, crossed face-and-body signs, altered consciousness, amnesia, and behavioral changes |
+| **Lacunar syndromes** | Pure sensory stroke, pure motor stroke, sensorimotor stroke, dysarthria–clumsy hand syndrome, ataxic hemiparesis |
+
+<p class="section-sources">Sources: Ham's 8e, p. 617</p>
+
+### Evaluation and reperfusion
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Alteplase dose cap and NINDS outcome** | Prints **0.9 mg/kg** (90 mg cap noted in current-practice callout); cites **12%** absolute good-outcome gain within 3 hours and **6%** symptomatic ICH | Caps at **90 mg** (10% bolus over 1 min, remainder over 60 min); cites **30%** increase in probable minimal/no symptoms at 90 days and **6.4%** symptomatic ICH |
+
+- **Emergency workflow, NIHSS, and labs:** Guidelines target **brain imaging within 20 minutes** and complete evaluation and treatment within **60 minutes** of ER arrival—every untreated minute loses ~**1.9 million neurons**, 14 billion synapses, and 12 km of myelinated fibers. **Only finger-stick glucose** is required before IV alteplase (plus **INR** in warfarin users); CBC, electrolytes, renal function, troponins, and MRI must not delay treatment. The **NIHSS** (11 items, 0–42 points, 6–7 minutes) is weighted toward dominant-hemisphere strokes and **underestimates posterior-circulation severity**.
+- **Cerebral microhemorrhages:** Prevalence is **4.7%–6.4%** in healthy adults (~age 60) and up to **56%** in hypertension; in older adults they associate with CAA. An individual-patient-data meta-analysis linked microhemorrhages independently to post-thrombolysis ICH and worse 3- and 6-month outcomes, with highest risk when **>10 microhemorrhages** appear on pretreatment MRI.
+
+**Eligibility criteria and contraindications for IV alteplase in acute ischemic stroke**
+
+| Category | Criterion or cutoff |
+| --- | --- |
+| **Eligibility (0–3 h)** | Age ≥18 years with acute ischemic stroke symptoms; severe symptoms are not a contraindication; treat mild but *disabling* symptoms |
+| **Eligibility (0–4.5 h)** | Age ≥18 years with acute ischemic stroke symptoms and no 3–4.5-hour contraindications |
+| **Contraindication — severity/time** | Mild nondisabling symptoms (**NIHSS <5**) or last known well **>3 or >4.5 hours** |
+| **Contraindication — CT findings** | Intracranial hemorrhage or extensive cerebral infarction on CT |
+| **Contraindication — recent neuro events** | Prior ischemic stroke, head trauma, or intracranial/spinal surgery within **3 months** |
+| **Contraindication — hemorrhage history** | Any prior history of intracranial hemorrhage or current symptoms of subarachnoid hemorrhage |
+| **Contraindication — GI bleeding** | GI malignancy or recent hemorrhage within **21 days** |
+| **Contraindication — coagulopathy** | Platelets **<100,000/mm³**, **INR >1.7**, **aPTT >40 s**, or **PT >15 s** |
+| **Contraindication — LMWH** | Treatment-dose low-molecular-weight heparin within the last **24 hours** |
+| **Contraindication — DOACs** | Direct thrombin or factor Xa inhibitor (may consider alteplase if appropriate tests—aPTT, INR, platelets, ecarin clotting time, direct factor Xa activity—are normal, or no dose for **>48 hours**) |
+| **Contraindication — other** | Infective endocarditis, aortic arch dissection, or intra-axial intracranial neoplasm |
+| **3–4.5-h consideration — age >80** | IV alteplase can be as effective as in younger patients |
+| **3–4.5-h consideration — prior stroke + DM** | IV alteplase may be a reasonable option |
+| **3–4.5-h consideration — warfarin** | With **INR ≤1.7**, IV alteplase appears safe and may be beneficial |
+| **3–4.5-h consideration — NIHSS >25** | Benefit of IV alteplase in very severe stroke (**NIHSS >25**) is uncertain |
+
+- **Extended-window thrombolysis and tenecteplase (TNK):** Although ECASS III excluded patients **>80 years**, prior stroke plus diabetes, and warfarin users regardless of INR, observational data show no excess ICH or worse outcomes in patients >80 treated at 3–4.5 h (consider case-by-case). <br><br>Beyond 4.5 h, **TRISP** observational data showed similar sICH and mortality vs standard window; **TRACE-III** (imaging-selected TNK at 4.5–24 h) reduced disability with similar survival despite higher sICH, whereas **TIMELESS** (4.5–24 h) found similar outcomes without excess ICH. Interpret **WAKE-UP** cautiously given higher hemorrhagic complications and smaller gains than historical controls. <br><br>In a 5-RCT meta-analysis, single-bolus **TNK 0.25 mg/kg** yielded better clinical outcomes and fewer symptomatic hemorrhages than alteplase; in a pooled analysis of **age >80 with LVO**, **TNK 0.25 mg/kg** improved 90-day mRS and lowered mortality vs TNK 0.4 mg/kg and alteplase 0.9 mg/kg.
+- **Thrombectomy in the oldest old and large-core infarcts:** IV thrombolysis alone recanalizes only **13%–50%** of terminal ICA or M1 occlusions. In a **HERMES** subanalysis of adults **>85 years**, thrombectomy reduced mortality and improved 3-month function vs untreated peers. A 6-RCT meta-analysis confirmed thrombectomy efficacy within **6 hours** for large-core terminal ICA or M1 occlusions with **ASPECTS 3–5**.
+
+**Acute ischemic stroke reperfusion options by time window**
+
+| Time window | Reperfusion options and selection criteria |
+| --- | --- |
+| **0–3 hours** | IV thrombolysis (alteplase or tenecteplase) and/or mechanical thrombectomy (terminal ICA or M1 occlusion) |
+| **3–4.5 hours** | IV thrombolysis with alteplase (weigh relative contraindications) and/or mechanical thrombectomy (terminal ICA or M1 occlusion) |
+| **4.5–6 hours** | Mechanical thrombectomy (terminal ICA or M1 occlusion; normal premorbid function) |
+| **6–16 hours (DEFUSE 3)** | Mechanical thrombectomy for terminal ICA or M1 occlusion with core volume **<70 mL**, mismatch volume **>15 mL**, and penumbra/core ratio **>1.8** |
+| **16–24 hours (DAWN)** | Mechanical thrombectomy for terminal ICA or M1 occlusion with mismatch: **≥80 y** (NIHSS ≥10 + core **<21 mL**), **<80 y** (NIHSS ≥10 + core **<31 mL**), or **<80 y** (NIHSS ≥20 + core **<51 mL**) |
+| **Wake-up / unknown onset** | Age **18–80 years**; eligible for IV thrombolysis if MRI shows **abnormal DWI** with **no FLAIR signal change** (plus hemorrhage-sensitive sequence and TOF-MRA of circle of Willis) |
+
+**Blood pressure goals in acute ischemic stroke**
+
+| Clinical scenario | Blood pressure target |
+| --- | --- |
+| **Not a candidate for thrombolysis** | **<220/120 mm Hg** |
+| **Candidate for thrombolysis** | **<185/110 mm Hg** |
+| **After thrombolysis** | **<180/105 mm Hg** |
+| **After revascularization** | **SBP 140–180 mm Hg** |
+
+**IV antihypertensive options for acute reperfusion candidates with BP >185/110 mm Hg**
+
+| Agent | Dosing and titration |
+| --- | --- |
+| **Labetalol** | **10–20 mg IV** over 1–2 minutes; may repeat once |
+| **Nicardipine** | **5 mg/h IV**; titrate up by **2.5 mg/h** every 5–15 minutes (maximum **15 mg/h**) |
+| **Clevidipine** | **1–2 mg/h IV**; titrate by doubling the dose every 2–5 minutes |
+| **Other agents** | Hydralazine or enalaprilat may also be considered |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 616, 618–621</p>
+
+### Preventing another stroke
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Single antiplatelet options** | Aspirin **50–325 mg/day** or clopidogrel; aspirin–dipyridamole limited by side effects | Lists aspirin **50–100 mg/day**, clopidogrel **75 mg/day**, or aspirin–extended-release dipyridamole **25/200 mg twice daily** as monotherapy options |
+
+- **Blood pressure control:** AHA/ASA guidelines recommend initiating antihypertensive therapy after stroke/TIA at **≥130/80 mm Hg** (resuming prior treatment a few days post-stroke) to a reasonable target of **<130/80 mm Hg**, supported by recent trial/meta-analysis data—while closely monitoring older adults for **orthostatic hypotension, falls, and acute kidney injury**.
+- **Antiplatelet timing nuance (INSPIRES):** Across CHANCE and POINT, DAPT started within 12–24 h reduced recurrence by **28%–33%** (do not extend beyond **3 months**). The **INSPIRES** trial (21-day DAPT vs aspirin started within **72 hours** in atherosclerotic stroke) showed DAPT benefit is **most pronounced during week 1** and diminishes over subsequent weeks.
+- **Statins in frail older adults:** When starting a moderate-intensity statin due to side-effect or polypharmacy concerns, consider **uptitrating to high-intensity within 3 months** if tolerated. In frail older adults with **life expectancy <5 years**, stroke-prevention benefit is uncertain and calls for shared decision-making. **Fibrates and diet** alone do not significantly reduce stroke incidence.
+- **AF alternatives, LAA occlusion, bridging, and falls:** For AF patients unable to take oral anticoagulants, guidelines advise **aspirin 325 mg/day** (or aspirin plus clopidogrel), although **ACTIVE W** stopped early because warfarin was clearly superior with *lower* bleeding than aspirin plus clopidogrel. <br><br>**Left atrial appendage (LAA) occlusion** (**Watchman** and **Amplatzer Amulet**) matched warfarin for stroke, systemic embolism, and cardiovascular death in a PROTECT AF/PREVAIL meta-analysis (with less non-periprocedural bleeding), and **Amulet IDE** showed noninferiority of Amulet vs Watchman. <br><br>For temporary anticoagulation interruption in high-risk AF (**CHADS₂ 5–6**, stroke/TIA within **3 months**, or **rheumatic valve disease**), subcutaneous **LMWH bridging** is reasonable. Despite fall-related subdural/ICH risk, Ham's recommends **continuing oral anticoagulation in most older AF patients at risk of falling** after individualized risk-benefit review.
+- **Smoking cessation timeline:** Observational studies show stroke risk declines steadily after quitting and reaches **nonsmoker levels 5 years after cessation**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 621–622</p>
+
+### Intracranial hemorrhage and complications
+
+- **Acute ICH blood pressure stability:** Ham's lowers SBP to **140 mm Hg** and keeps it close to that; the target is now **130–140 mm Hg** for a presenting SBP up to **220 mm Hg**, and **avoiding large BP fluctuations** can improve outcomes.
+- **Post-stroke seizures — timing and AED choice:** About **45%** of epilepsy above age 65 occurs in patients with prior stroke. Ham's distinguishes **early seizures (≤2 weeks)** (acute excitotoxicity and blood-brain barrier disruption) from **late seizures (>2 weeks)** (chronic hyperexcitability and synaptic plasticity). Routine AED prophylaxis is not recommended, but documented post-stroke seizures carry high recurrence risk and require treatment: limited RCTs show similar efficacy for **lamotrigine, levetiracetam, and gabapentin**, with **fewer side effects on lamotrigine** and **~80% seizure control** in two small **levetiracetam** trials.
+
+<p class="section-sources">Sources: Ham's 8e, p. 623</p>
+
+### Recovery and goals of care
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Post-stroke pain pharmacotherapy** | Prefers **nortriptyline** over amitriptyline in older adults | Lists **gabapentin, pregabalin, carbamazepine, lamotrigine** as most used, plus **amitriptyline, fluvoxamine, venlafaxine, desvenlafaxine, duloxetine** |
+| **SSRIs for post-stroke motor recovery** | Discourages routine **fluoxetine** (3 trials showed no functional benefit and more fractures) | States **SSRIs (fluoxetine, citalopram)** have been associated with improved motor recovery and cognition, while cautioning about **bleeding and falls** |
+
+- **Hemi-osteoporosis and fractures:** **Hip fractures** represent nearly **half** of all fractures after stroke; disuse bone resorption ("hemi-osteoporosis") plus impaired protective arm-extension reflexes explain why most fractures occur on the **paretic side**.
+- **Dysphagia rehabilitation maneuvers:** Alongside modified diet, hydration/tube feeding, and intensive oral hygiene, speech-language therapy uses targeted swallowing maneuvers—**chin-tuck against resistance, Shaker exercises, and expiratory muscle strength training**.
+- **Post-stroke fatigue (MIDAS trial):** Often misdiagnosed as depression. In the **MIDAS** trial, **modafinil 200 mg daily** reduced debilitating post-stroke fatigue and improved quality of life; also emphasize exercise, avoiding alcohol and sedative-hypnotics, and treating pain and mood disorders.
+- **Post-stroke pain timing:** Onset most often occurs **1–3 months** after stroke (ranging from dull/burning limb pain to complex regional pain syndrome) and associates with stroke severity, younger age, smoking, and prior depression.
+- **Post-stroke sleep-disordered breathing:** Roughly **53%** of stroke patients have an **AHI >10/h** at 1 month. Central sleep apnea and Cheyne–Stokes breathing tend to improve with recovery, whereas **OSA** (associated with wake-up and brainstem strokes) worsens BP control and recovery—treating OSA with **CPAP** improves neurologic recovery, sleepiness, depression, and recurrent vascular events.
+- **Cognitive impairment (PSCID) and depression:** PSCID develops **3–6 months** after any cerebrovascular event (including TIA, notably above age 75 in the Oxford Vascular Study). A meta-analysis of **acetylcholinesterase inhibitors** showed MMSE gains at **4 weeks** only, with **no significant benefit at 8, 12, 18, or 24 weeks**. Post-stroke depressive symptoms occur in **31%–52%** over 5 years, and recent studies find no consistent link with left frontal lesion location.
+- **Post-stroke spasticity:** Affects ~**25%** of survivors within the first **6 weeks**. When stretching, therapy, and splinting are insufficient, **baclofen** (a GABA-B agonist) is the most common first-line oral agent (alternatives—benzodiazepines, gabapentin, tizanidine, dantrolene—carry substantial AEs in older adults), and **botulinum toxin (BoNT)** offers a safer, more selective option for persistent spasticity that improves mobility and autonomy.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 623–624</p>
+
+</div>
+
 ## Israeli context
 
 **זיהוי ופינוי.** הופעה חדשה של קושי בדיבור, חולשה בצד אחד או בלבול מצדיקה פנייה דחופה להערכה רפואית. גם אם ההפרעה חלפה, משרד הבריאות מפנה לבירור במיון בחשד לאירוע מוחי חולף. בחשד לשבץ יש לפעול לפינוי מהיר באמבולנס. [משרד הבריאות, ״שבץ מוחי״, 09.10.2024, ״אירוע מוחי חולף״, ״סימנים קריטיים שמעידים על שבץ מוחי״ ו״טיפול ראשוני בשבץ מוחי״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/stroke/).
@@ -746,174 +921,3 @@ Crossed signs localize to <strong>brainstem</strong> (CN III midbrain); Wallenbe
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Ischemic stroke and transient ischemic attack
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **ABCD² score cutoffs** | Age **>60 years** and blood pressure **>140/90 mm Hg**; score **≥4** indicates elevated risk | Age **≥60 years** and blood pressure **≥140/90 mm Hg**; 2-day stroke risk is **1.0%** (score 0–3), **4.1%** (score 4–5), and **8.1%** (score 6–7) |
-
-- **Global distribution and age scaling:** In Western nations, ischemic stroke accounts for ~**80%–85%**, hemorrhagic stroke **15%–20%**, and SAH **0%–5%**; in Asia, hemorrhagic stroke is more frequent (**16%–40%**, with ischemic **65%–70%** and SAH **1%–8%**). Worldwide stroke prevalence in adults >65 is estimated at **7.4%**, roughly **17%** of all stroke patients are **>85 years**, and incidence **doubles each decade after age 55**.
-- **ESUS and ASCOD classification:** **ESUS** accounts for about **one-third** of cryptogenic strokes (nonlacunar cortical infarct without a clear cardioembolic source, large-artery atherosclerosis, or other embolic mechanism). Compared with TOAST, the **ASCOD** system (**A**therosclerosis, **S**mall-vessel disease, **C**ardiac sources, **O**ther, **D**issection) grades every phenotype **0–3** by causal likelihood (or **9** for insufficient workup), capturing overlapping diseases and leaving far fewer strokes unclassified.
-
-**TOAST classification of acute ischemic stroke subtypes**
-
-| TOAST subtype | Notes / subcategories |
-| --- | --- |
-| **1. Large-artery atherosclerosis** | Stenosis or occlusion of a major brain or branch cortical artery presumed due to atherosclerosis |
-| **2. Cardioembolism** | Arterial occlusion presumed due to a cardiac embolus |
-| **3. Small-vessel occlusion** | Deep hemispheric white-matter or brainstem penetrating branch occlusion (usually **<1.5 cm**) |
-| **4. Stroke of other determined etiology** | Rare causes (nonatherosclerotic vasculopathies, hypercoagulable states, hematologic disorders) |
-| **5a. Undetermined etiology — two or more causes** | Two or more competing potential etiologies identified |
-| **5b. Undetermined etiology — negative evaluation** | No cause found despite extensive workup |
-| **5c. Undetermined etiology — incomplete evaluation** | Diagnostic workup insufficient to assign a cause |
-
-- **Risk-factor magnitude:** Ten modifiable risk factors account for ~**90%** of global stroke risk. Strokes attributable to **atrial fibrillation** rise steeply from **1.5%** at ages 50–59 to **23.5%** at ages 80–89, and cumulative AF incidence in cryptogenic stroke reaches ~**30% by 3 years**. **Left atrial enlargement** independently predicts stroke, death, and recurrent cardioembolic or cryptogenic stroke. Prior **OSA** carries a **5-fold** higher risk of worse functional outcomes and death within 1 month of acute ischemic stroke.
-- **COVID-19 and stroke:** Early-pandemic SARS-CoV-2 infection carried a **1.4%** pooled stroke incidence (via hypercoagulability, DIC, vasculitis, and vascular plaque inflammation). In COVID-19–infected stroke patients, both IV thrombolysis and mechanical thrombectomy carried higher ICH risk and worse outcomes regardless of symptomatic status.
-- **TIA workup and cardiac risk:** Most TIAs last **15–20 minutes** with complete recovery. Obtain neuroimaging (ideally **MRI with DWI**) within **24 hours**, plus cervical/intracranial vessel imaging and baseline **ECG** (with echocardiography and long-term rhythm monitoring if etiology remains unclear). In one large study, **2.6%** of TIA patients were hospitalized with cardiovascular events within 3 months.
-
-**Modifiable stroke risk factors in rank order**
-
-| Rank | Modifiable risk factor |
-| --- | --- |
-| **1** | Hypertension |
-| **2** | Diabetes mellitus |
-| **3** | Hyperlipidemia |
-| **4** | Atrial fibrillation |
-| **5** | Obstructive sleep apnea |
-| **6** | Tobacco use |
-| **7** | Alcohol use |
-| **8** | Physical inactivity |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 615–617, 621</p>
-
-### Localizing a stroke
-
-- **Age-related presentation patterns:** Older adults frequently present with severe anterior-circulation strokes (high NIHSS), largely reflecting higher cardioembolic prevalence. Posterior circulation strokes are more elusive—maintain high suspicion with sudden vertigo, dizziness, imbalance, dysphagia, or oculomotor abnormalities.
-
-**Stroke syndromes by vascular territory**
-
-| Territory | Key clinical features |
-| --- | --- |
-| **Middle cerebral artery (MCA)** | Gaze deviation (printed as "contralateral" in Ham's Table 56.1; Hazzard and Ham's own case note gaze prefers the injured hemisphere), contralateral homonymous hemianopia, contralateral face/arm/leg hemiparesis (arm > leg), left-hemisphere aphasia, right-hemisphere dyspraxia and hemineglect |
-| **Anterior cerebral artery (ACA)** | Cognitive changes (confusion, disorientation, memory loss), abulia or apathy, euphoria or disinhibition, contralateral hemiparesis (leg > arm), impaired bladder control |
-| **Posterior circulation (PCA, basilar, vertebral)** | Dizziness and vertigo, nausea and vomiting, diplopia/nystagmus/dysconjugate gaze, dysarthria/dysphagia/hoarseness, limb and truncal ataxia, crossed face-and-body signs, altered consciousness, amnesia, and behavioral changes |
-| **Lacunar syndromes** | Pure sensory stroke, pure motor stroke, sensorimotor stroke, dysarthria–clumsy hand syndrome, ataxic hemiparesis |
-
-<p class="section-sources">Sources: Ham's 8e, p. 617</p>
-
-### Evaluation and reperfusion
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Alteplase dose cap and NINDS outcome** | Prints **0.9 mg/kg** (90 mg cap noted in current-practice callout); cites **12%** absolute good-outcome gain within 3 hours and **6%** symptomatic ICH | Caps at **90 mg** (10% bolus over 1 min, remainder over 60 min); cites **30%** increase in probable minimal/no symptoms at 90 days and **6.4%** symptomatic ICH |
-
-- **Emergency workflow, NIHSS, and labs:** Guidelines target **brain imaging within 20 minutes** and complete evaluation and treatment within **60 minutes** of ER arrival—every untreated minute loses ~**1.9 million neurons**, 14 billion synapses, and 12 km of myelinated fibers. **Only finger-stick glucose** is required before IV alteplase (plus **INR** in warfarin users); CBC, electrolytes, renal function, troponins, and MRI must not delay treatment. The **NIHSS** (11 items, 0–42 points, 6–7 minutes) is weighted toward dominant-hemisphere strokes and **underestimates posterior-circulation severity**.
-- **Cerebral microhemorrhages:** Prevalence is **4.7%–6.4%** in healthy adults (~age 60) and up to **56%** in hypertension; in older adults they associate with CAA. An individual-patient-data meta-analysis linked microhemorrhages independently to post-thrombolysis ICH and worse 3- and 6-month outcomes, with highest risk when **>10 microhemorrhages** appear on pretreatment MRI.
-
-**Eligibility criteria and contraindications for IV alteplase in acute ischemic stroke**
-
-| Category | Criterion or cutoff |
-| --- | --- |
-| **Eligibility (0–3 h)** | Age ≥18 years with acute ischemic stroke symptoms; severe symptoms are not a contraindication; treat mild but *disabling* symptoms |
-| **Eligibility (0–4.5 h)** | Age ≥18 years with acute ischemic stroke symptoms and no 3–4.5-hour contraindications |
-| **Contraindication — severity/time** | Mild nondisabling symptoms (**NIHSS <5**) or last known well **>3 or >4.5 hours** |
-| **Contraindication — CT findings** | Intracranial hemorrhage or extensive cerebral infarction on CT |
-| **Contraindication — recent neuro events** | Prior ischemic stroke, head trauma, or intracranial/spinal surgery within **3 months** |
-| **Contraindication — hemorrhage history** | Any prior history of intracranial hemorrhage or current symptoms of subarachnoid hemorrhage |
-| **Contraindication — GI bleeding** | GI malignancy or recent hemorrhage within **21 days** |
-| **Contraindication — coagulopathy** | Platelets **<100,000/mm³**, **INR >1.7**, **aPTT >40 s**, or **PT >15 s** |
-| **Contraindication — LMWH** | Treatment-dose low-molecular-weight heparin within the last **24 hours** |
-| **Contraindication — DOACs** | Direct thrombin or factor Xa inhibitor (may consider alteplase if appropriate tests—aPTT, INR, platelets, ecarin clotting time, direct factor Xa activity—are normal, or no dose for **>48 hours**) |
-| **Contraindication — other** | Infective endocarditis, aortic arch dissection, or intra-axial intracranial neoplasm |
-| **3–4.5-h consideration — age >80** | IV alteplase can be as effective as in younger patients |
-| **3–4.5-h consideration — prior stroke + DM** | IV alteplase may be a reasonable option |
-| **3–4.5-h consideration — warfarin** | With **INR ≤1.7**, IV alteplase appears safe and may be beneficial |
-| **3–4.5-h consideration — NIHSS >25** | Benefit of IV alteplase in very severe stroke (**NIHSS >25**) is uncertain |
-
-- **Extended-window thrombolysis and tenecteplase (TNK):** Although ECASS III excluded patients **>80 years**, prior stroke plus diabetes, and warfarin users regardless of INR, observational data show no excess ICH or worse outcomes in patients >80 treated at 3–4.5 h (consider case-by-case). Beyond 4.5 h, **TRISP** observational data showed similar sICH and mortality vs standard window; **TRACE-III** (imaging-selected TNK at 4.5–24 h) reduced disability with similar survival despite higher sICH, whereas **TIMELESS** (4.5–24 h) found similar outcomes without excess ICH. Interpret **WAKE-UP** cautiously given higher hemorrhagic complications and smaller gains than historical controls. In a 5-RCT meta-analysis, single-bolus **TNK 0.25 mg/kg** yielded better clinical outcomes and fewer symptomatic hemorrhages than alteplase; in a pooled analysis of **age >80 with LVO**, **TNK 0.25 mg/kg** improved 90-day mRS and lowered mortality vs TNK 0.4 mg/kg and alteplase 0.9 mg/kg.
-- **Thrombectomy in the oldest old and large-core infarcts:** IV thrombolysis alone recanalizes only **13%–50%** of terminal ICA or M1 occlusions. In a **HERMES** subanalysis of adults **>85 years**, thrombectomy reduced mortality and improved 3-month function vs untreated peers. A 6-RCT meta-analysis confirmed thrombectomy efficacy within **6 hours** for large-core terminal ICA or M1 occlusions with **ASPECTS 3–5**.
-
-**Acute ischemic stroke reperfusion options by time window**
-
-| Time window | Reperfusion options and selection criteria |
-| --- | --- |
-| **0–3 hours** | IV thrombolysis (alteplase or tenecteplase) and/or mechanical thrombectomy (terminal ICA or M1 occlusion) |
-| **3–4.5 hours** | IV thrombolysis with alteplase (weigh relative contraindications) and/or mechanical thrombectomy (terminal ICA or M1 occlusion) |
-| **4.5–6 hours** | Mechanical thrombectomy (terminal ICA or M1 occlusion; normal premorbid function) |
-| **6–16 hours (DEFUSE 3)** | Mechanical thrombectomy for terminal ICA or M1 occlusion with core volume **<70 mL**, mismatch volume **>15 mL**, and penumbra/core ratio **>1.8** |
-| **16–24 hours (DAWN)** | Mechanical thrombectomy for terminal ICA or M1 occlusion with mismatch: **≥80 y** (NIHSS ≥10 + core **<21 mL**), **<80 y** (NIHSS ≥10 + core **<31 mL**), or **<80 y** (NIHSS ≥20 + core **<51 mL**) |
-| **Wake-up / unknown onset** | Age **18–80 years**; eligible for IV thrombolysis if MRI shows **abnormal DWI** with **no FLAIR signal change** (plus hemorrhage-sensitive sequence and TOF-MRA of circle of Willis) |
-
-**Blood pressure goals in acute ischemic stroke**
-
-| Clinical scenario | Blood pressure target |
-| --- | --- |
-| **Not a candidate for thrombolysis** | **<220/120 mm Hg** |
-| **Candidate for thrombolysis** | **<185/110 mm Hg** |
-| **After thrombolysis** | **<180/105 mm Hg** |
-| **After revascularization** | **SBP 140–180 mm Hg** |
-
-**IV antihypertensive options for acute reperfusion candidates with BP >185/110 mm Hg**
-
-| Agent | Dosing and titration |
-| --- | --- |
-| **Labetalol** | **10–20 mg IV** over 1–2 minutes; may repeat once |
-| **Nicardipine** | **5 mg/h IV**; titrate up by **2.5 mg/h** every 5–15 minutes (maximum **15 mg/h**) |
-| **Clevidipine** | **1–2 mg/h IV**; titrate by doubling the dose every 2–5 minutes |
-| **Other agents** | Hydralazine or enalaprilat may also be considered |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 616, 618–621</p>
-
-### Preventing another stroke
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Single antiplatelet options** | Aspirin **50–325 mg/day** or clopidogrel; aspirin–dipyridamole limited by side effects | Lists aspirin **50–100 mg/day**, clopidogrel **75 mg/day**, or aspirin–extended-release dipyridamole **25/200 mg twice daily** as monotherapy options |
-
-- **Blood pressure control:** AHA/ASA guidelines recommend initiating antihypertensive therapy after stroke/TIA at **≥130/80 mm Hg** (resuming prior treatment a few days post-stroke) to a reasonable target of **<130/80 mm Hg**, supported by recent trial/meta-analysis data—while closely monitoring older adults for **orthostatic hypotension, falls, and acute kidney injury**.
-- **Antiplatelet timing nuance (INSPIRES):** Across CHANCE and POINT, DAPT started within 12–24 h reduced recurrence by **28%–33%** (do not extend beyond **3 months**). The **INSPIRES** trial (21-day DAPT vs aspirin started within **72 hours** in atherosclerotic stroke) showed DAPT benefit is **most pronounced during week 1** and diminishes over subsequent weeks.
-- **Statins in frail older adults:** When starting a moderate-intensity statin due to side-effect or polypharmacy concerns, consider **uptitrating to high-intensity within 3 months** if tolerated. In frail older adults with **life expectancy <5 years**, stroke-prevention benefit is uncertain and calls for shared decision-making. **Fibrates and diet** alone do not significantly reduce stroke incidence.
-- **AF alternatives, LAA occlusion, bridging, and falls:** For AF patients unable to take oral anticoagulants, guidelines advise **aspirin 325 mg/day** (or aspirin plus clopidogrel), although **ACTIVE W** stopped early because warfarin was clearly superior with *lower* bleeding than aspirin plus clopidogrel. **Left atrial appendage (LAA) occlusion** (**Watchman** and **Amplatzer Amulet**) matched warfarin for stroke, systemic embolism, and cardiovascular death in a PROTECT AF/PREVAIL meta-analysis (with less non-periprocedural bleeding), and **Amulet IDE** showed noninferiority of Amulet vs Watchman. For temporary anticoagulation interruption in high-risk AF (**CHADS₂ 5–6**, stroke/TIA within **3 months**, or **rheumatic valve disease**), subcutaneous **LMWH bridging** is reasonable. Despite fall-related subdural/ICH risk, Ham's recommends **continuing oral anticoagulation in most older AF patients at risk of falling** after individualized risk-benefit review.
-- **Smoking cessation timeline:** Observational studies show stroke risk declines steadily after quitting and reaches **nonsmoker levels 5 years after cessation**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 621–622</p>
-
-### Intracranial hemorrhage and complications
-
-- **Acute ICH blood pressure stability:** Ham's lowers SBP to **140 mm Hg** and keeps it close to that; the target is now **130–140 mm Hg** for a presenting SBP up to **220 mm Hg**, and **avoiding large BP fluctuations** can improve outcomes.
-- **Post-stroke seizures — timing and AED choice:** About **45%** of epilepsy above age 65 occurs in patients with prior stroke. Ham's distinguishes **early seizures (≤2 weeks)** (acute excitotoxicity and blood-brain barrier disruption) from **late seizures (>2 weeks)** (chronic hyperexcitability and synaptic plasticity). Routine AED prophylaxis is not recommended, but documented post-stroke seizures carry high recurrence risk and require treatment: limited RCTs show similar efficacy for **lamotrigine, levetiracetam, and gabapentin**, with **fewer side effects on lamotrigine** and **~80% seizure control** in two small **levetiracetam** trials.
-
-<p class="section-sources">Sources: Ham's 8e, p. 623</p>
-
-### Recovery and goals of care
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Post-stroke pain pharmacotherapy** | Prefers **nortriptyline** over amitriptyline in older adults | Lists **gabapentin, pregabalin, carbamazepine, lamotrigine** as most used, plus **amitriptyline, fluvoxamine, venlafaxine, desvenlafaxine, duloxetine** |
-| **SSRIs for post-stroke motor recovery** | Discourages routine **fluoxetine** (3 trials showed no functional benefit and more fractures) | States **SSRIs (fluoxetine, citalopram)** have been associated with improved motor recovery and cognition, while cautioning about **bleeding and falls** |
-
-- **Hemi-osteoporosis and fractures:** **Hip fractures** represent nearly **half** of all fractures after stroke; disuse bone resorption ("hemi-osteoporosis") plus impaired protective arm-extension reflexes explain why most fractures occur on the **paretic side**.
-- **Dysphagia rehabilitation maneuvers:** Alongside modified diet, hydration/tube feeding, and intensive oral hygiene, speech-language therapy uses targeted swallowing maneuvers—**chin-tuck against resistance, Shaker exercises, and expiratory muscle strength training**.
-- **Post-stroke fatigue (MIDAS trial):** Often misdiagnosed as depression. In the **MIDAS** trial, **modafinil 200 mg daily** reduced debilitating post-stroke fatigue and improved quality of life; also emphasize exercise, avoiding alcohol and sedative-hypnotics, and treating pain and mood disorders.
-- **Post-stroke pain timing:** Onset most often occurs **1–3 months** after stroke (ranging from dull/burning limb pain to complex regional pain syndrome) and associates with stroke severity, younger age, smoking, and prior depression.
-- **Post-stroke sleep-disordered breathing:** Roughly **53%** of stroke patients have an **AHI >10/h** at 1 month. Central sleep apnea and Cheyne–Stokes breathing tend to improve with recovery, whereas **OSA** (associated with wake-up and brainstem strokes) worsens BP control and recovery—treating OSA with **CPAP** improves neurologic recovery, sleepiness, depression, and recurrent vascular events.
-- **Cognitive impairment (PSCID) and depression:** PSCID develops **3–6 months** after any cerebrovascular event (including TIA, notably above age 75 in the Oxford Vascular Study). A meta-analysis of **acetylcholinesterase inhibitors** showed MMSE gains at **4 weeks** only, with **no significant benefit at 8, 12, 18, or 24 weeks**. Post-stroke depressive symptoms occur in **31%–52%** over 5 years, and recent studies find no consistent link with left frontal lesion location.
-- **Post-stroke spasticity:** Affects ~**25%** of survivors within the first **6 weeks**. When stretching, therapy, and splinting are insufficient, **baclofen** (a GABA-B agonist) is the most common first-line oral agent (alternatives—benzodiazepines, gabapentin, tizanidine, dantrolene—carry substantial AEs in older adults), and **botulinum toxin (BoNT)** offers a safer, more selective option for persistent spasticity that improves mobility and autonomy.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 623–624</p>
-
-</div>

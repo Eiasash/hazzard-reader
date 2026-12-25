@@ -517,6 +517,75 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 <p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51, p. 774</a>; <a href="?chapter=99#p1577">Ch. 99, p. 1577</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-8d91e921a4f3e6b38cc30ba0,mcq-eb4176cd70d5d177aafe8cc6,mcq-7f71419177e54d446b41de5d,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Chronic kidney disease
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Blood pressure target in CKD** | Target **120–130/<90 mm Hg** (<130/80 in diabetes) | Cites KDIGO 2021 standardized office **SBP <120 mm Hg** if tolerated (stricter than ACC/AHA <130/80), noting uncertain evidence in diabetes, stages 4–5 CKD, significant proteinuria, baseline SBP 120–129, ages <50 or >90, and white-coat or severe hypertension |
+| **Dietary protein restriction** | Notes 0.5–0.6 g/kg/day (or 0.3–0.4) may slow progression in stages 4–5 | Notes optimal intake is undetermined (human observational data inconsistent) and emphasizes prioritizing **calorie adequacy and quality of life** over strict restriction in frail, sarcopenic, or deconditioned older adults |
+
+- **Normal kidney senescence and sarcopenia pitfalls:** Kidney volume and nephron number decline after age **30** (accelerating after **45–50**); GFR drops **~1 mL/min/1.73 m²/year** from the third decade, may accelerate after age **65–70**, and loses **>40 mL/min/1.73 m²** by age **70**, while single-nephron GFR stays stable and urinalysis remains bland without albuminuria. In **sarcopenia**, low muscle mass can both falsely reassure creatinine-based eGFR and slightly **falsely elevate spot urine ACR** (due to low urinary creatinine excretion). Consider **cystatin C** (especially in older age, muscle loss, or eGFR **60–90 mL/min/1.73 m²**) or confirmatory creatinine clearance / measured GFR when eGFR is **45–59 mL/min/1.73 m²**.
+- **Geriatric differential diagnosis and hematuria evaluation:** Always evaluate worsening kidney function for **obstructive nephropathy** (postvoid residual and/or renal ultrasound), **ANCA-associated vasculitis** (most common over age **65**), and **monoclonal gammopathies** (such as multiple myeloma, which can injure kidneys even without systemic symptoms or high paraprotein burden). <br><br>For non-glomerular **hematuria**, initial workup includes **CT with IV contrast and cystoscopy**—especially over age **35** or with urinary-tract cancer risk factors (long-standing smoking; heavy exposure to aromatic amines, benzenes, nonnarcotic analgesics, aristolochic acid, or cyclophosphamide; pelvic irradiation; gross hematuria; prior urologic disease; irritative voiding; chronic indwelling foreign body; or chronic UTI).
+
+**Structured workup for chronic kidney disease (Ham's 8e, p. 557)**
+
+| Workup domain | Recommended tests and clinical role |
+| --- | --- |
+| **Kidney function** | Comprehensive metabolic panel with creatinine-based eGFR; add **cystatin C eGFR** when creatinine is inaccurate (older age, muscle loss, eGFR 60–90 mL/min/1.73 m²) |
+| **Urine studies** | Urinalysis, urine microscopy, and urine protein-to-creatinine or albumin-to-creatinine ratio |
+| **Anemia of CKD** | CBC, iron, TIBC, ferritin, TSH, vitamin B12, folate, reticulocyte count, and peripheral smear |
+| **Proteinuria serologies** | Hepatitis B, hepatitis C, HIV, ANA, C3, C4, HbA1c, rheumatoid factor, and SPEP / immunofixation / free light chain ratio |
+| **Glomerular hematuria (dysmorphic RBCs / RBC casts + proteinuria)** | Above panel plus **ANCA** and **anti-GBM** antibodies |
+| **Imaging and biopsy** | Renal ultrasound (kidney size, obstruction, stones, masses, hydronephrosis; small echogenic kidneys suggest chronicity); **kidney biopsy** is the gold standard for pathology and fibrosis degree |
+
+- **Blood pressure, diuretics, polypharmacy, and lifestyle:** **Hypertension** affects **80%–85%** of CKD patients. Titrate ACEIs or ARBs to the **highest tolerated dose** in proteinuric CKD without causing hypotension; refractory edema in advanced CKD often requires higher loop-diuretic doses or adding a **thiazide diuretic**. **Polypharmacy** raises all-cause mortality and cardiovascular events—deprescribe unnecessary drugs and adjust renal doses recognizing creatinine-based eGFR overestimation. **Moderate-intensity exercise** may slow eGFR decline in sedentary older adults (note muscle-mass changes shift creatinine without changing true GFR), and **smoking cessation** slows progression.
+- **Kidney-protective pharmacotherapy (SGLT2 inhibitors, MRAs, GLP-1 RAs):**
+  - **SGLT2 inhibitors** (empagliflozin, dapagliflozin): Recommended at **eGFR ≥20 mL/min/1.73 m²** (typically on background RAAS blockade) and continued until kidney replacement therapy, transplant, or recurrent side effects (yeast vaginitis, UTIs, **euglycemic ketoacidosis**). Expect an **initial hemodynamic eGFR dip of 3–6 mL/min** in the first weeks; added benefits include **HbA1c reduction 0.5%–1%** (at higher eGFR), **BP drop 3–4 / 1–2 mm Hg**, **weight loss 3–4 kg**, lower **hyperkalemia** risk on RAAS blockers, slight hemoglobin rise, higher plasma magnesium, and lower **uric acid** (reduced gout risk).
+  - **Mineralocorticoid receptor antagonists (MRAs):** Counteract aldosterone escape on RAAS blockade to cut hyperfiltration, proteinuria, and fibrosis (monitor potassium). **Finerenone** (nonsteroidal MRA) has RCT support in diabetic kidney disease (**FIDELIO-DKD**), whereas spironolactone CKD data are mainly observational.
+  - **GLP-1 receptor agonists:** Lower albuminuria, stabilize eGFR, reduce blood pressure and weight (preventing adaptive FSGS), and cut cardiovascular risk; the **2024 FLOW trial** showed **semaglutide** significantly reduced CKD progression in diabetes with CKD (echoing post hoc renal benefits in LEADER, AWARD-7, REWIND, and AMPLITUDE-O).
+  - **Risk of stopping therapy:** A 2024 cohort study (mostly adults aged **≥70** with stage 3a CKD) found that stopping SGLT2 inhibitors or GLP-1 RAs for **≥180 days** was associated with higher mortality, heart-failure hospitalization, and cardiovascular events—continue unless a compelling reason requires stopping.
+- **Metabolic acidosis, chronic hyperkalemia, and pre-dialysis CKD-MBD:**
+  - **Metabolic acidosis:** Alkali therapy (bicarbonate or citrate) slows CKD progression; **KDIGO** suggests considering treatment to prevent acidosis such as serum bicarbonate **<18 mmol/L** without exceeding the upper limit of normal (Ham's words this as a target; balance sodium bicarbonate's sodium load against BP, volume, prognosis, and pill burden).
+  - **Chronic hyperkalemia:** Avoid chronic **sodium polystyrene sulfonate (SPS / Kayexalate)** due to **intestinal necrosis** risk. Prefer **patiromer** or **sodium zirconium cyclosilicate** (which allow continuing RAAS blockers and MRAs), alongside SGLT2 inhibitors and loop diuretics. **Low-potassium diets** are **not universally recommended**—reserve for frequent or severe hyperkalemia because potassium-rich foods may slow CKD and cardiovascular progression.
+  - **CKD-MBD cutoffs:** Monitor calcium, phosphate, PTH, and vitamin D regularly below **eGFR 60 mL/min/1.73 m²**. Add phosphate binders only if serum phosphate stays persistently **>5.5 mg/dL** despite diet (calcium-based binders raise vascular/coronary calcification scores vs sevelamer without proven mortality benefit; weigh pill burden in older nondialysis patients). Reserve calcitriol/vitamin D analogs for persistent/progressive **PTH >2.3–3× upper limit of normal** (never after a single elevated PTH; hypercalcemia risk). **Avoid cinacalcet** in nondialysis CKD due to hypocalcemia and side effects.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 555–562; KDIGO 2024 CKD guideline, Practice Points 3.10.1–3.10.2</p>
+
+### Glomerular and diabetic disease
+
+- **Diabetic kidney disease screening and presentation:** Screen with **yearly urine ACR** starting **5 years after diagnosis** in type 1 diabetes and **at diagnosis** in type 2 diabetes. Because DKD can injure non-glomerular compartments, it does not always present with albuminuria.
+- **Glycemic targets and HbA1c limits in advanced CKD:** Target **HbA1c <7%–7.5%**, relaxing to **<8%** with significant cognitive or functional impairment, frailty, severe comorbidities, or high hypoglycemia risk. **HbA1c becomes unreliable below GFR 30 mL/min** (anemia, shortened RBC lifespan, iron/EPO deficiency, and inability to show glycemic swings). Because the kidneys perform **~10% of gluconeogenesis** and clear insulin, advanced CKD prolongs **long-acting insulin half-life** and increases **hypoglycemia** risk.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 556, 558</p>
+
+### Dialysis, complications and goals of care
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Erythropoietin (EPO) hemoglobin target** | Conservative target near **11.5 g/dL** | Start EPO at **Hb <10 g/dL**, maintain **10–12 g/dL**, and stop **>12 g/dL** due to VTE, stroke, and MI risk |
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Erythropoietin hemoglobin thresholds in CKD (From Ham's 8e, p. 560)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">CKD anemia: hemoglobin below 10 g/dL?
+yes: begin erythropoietin and keep between 10 and 12 g/dL
+no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
+
+- **Anemia and bone disease nuances:** Treat CKD anemia with oral or IV iron targeting **transferrin saturation 30%–50%** and **ferritin near 500** to minimize transfusions; **EPO** remains appropriate for symptom relief even in older adults choosing **conservative kidney management (CKM)**. **Adynamic bone disease** (low bone turnover from excessive PTH suppression) is the **most common CKD-related bone lesion** among dialysis patients.
+- **Kidney Failure Risk Equation (KFRE) and dialysis indications:** Estimate **2- and 5-year** risk of kidney failure using the online **KFRE** (eGFR, albuminuria, age, demographics)—for example, at eGFR 20, 2-year kidney failure risk can range from **~5%** with minimal albuminuria to **~30%** with heavy albuminuria. Clinical indications to initiate dialysis in CKD include **uremic pericarditis**, **progressive uremic encephalopathy**, **uremic platelet dysfunction/bleeding**, diuretic-refractory **fluid overload**, medically refractory **hyperkalemia** or **metabolic acidosis**, and persistent uremic symptoms (nausea/vomiting, malnutrition, decreased attention, depression, persistent pruritus, or restless legs syndrome).
+- **Dialysis vs conservative kidney management (CKM) and transplant:** Thirty-day mortality after starting dialysis approaches **30%** after **age 85**. A large 2024 target-trial study (mean age **78**) found similar **3-year mortality (~44%)** between dialysis initiation and CKM (though **49%** of CKM patients eventually started dialysis, and survival favored dialysis in those closer to overt kidney failure). CKM provides active symptom relief (diuretics, alkali therapy, EPO) and **never precludes switching to dialysis** if goals change. No strict age cut-off excludes **kidney transplantation**; primary barriers in older adults are atherosclerotic disease, heart failure, and poor functional status.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 560–562</p>
+
+</div>
+
 ## Israeli context
 
 בקבלת מטופל למכון דיאליזה בקהילה בוחנים גם ניידות, סיכון לנפילות, כאב ותמיכה משפחתית. כלי הבקרה של משרד הבריאות בודק אם המטופל ומשפחתו קיבלו הסבר על החלופות, לרבות טיפול פליאטיבי, ואם בוצעה **הערכה תזונתית מלאה תוך 45 יום** מהקבלה.
@@ -670,72 +739,3 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Chronic kidney disease
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Blood pressure target in CKD** | Target **120–130/<90 mm Hg** (<130/80 in diabetes) | Cites KDIGO 2021 standardized office **SBP <120 mm Hg** if tolerated (stricter than ACC/AHA <130/80), noting uncertain evidence in diabetes, stages 4–5 CKD, significant proteinuria, baseline SBP 120–129, ages <50 or >90, and white-coat or severe hypertension |
-| **Dietary protein restriction** | Notes 0.5–0.6 g/kg/day (or 0.3–0.4) may slow progression in stages 4–5 | Notes optimal intake is undetermined (human observational data inconsistent) and emphasizes prioritizing **calorie adequacy and quality of life** over strict restriction in frail, sarcopenic, or deconditioned older adults |
-
-- **Normal kidney senescence and sarcopenia pitfalls:** Kidney volume and nephron number decline after age **30** (accelerating after **45–50**); GFR drops **~1 mL/min/1.73 m²/year** from the third decade, may accelerate after age **65–70**, and loses **>40 mL/min/1.73 m²** by age **70**, while single-nephron GFR stays stable and urinalysis remains bland without albuminuria. In **sarcopenia**, low muscle mass can both falsely reassure creatinine-based eGFR and slightly **falsely elevate spot urine ACR** (due to low urinary creatinine excretion). Consider **cystatin C** (especially in older age, muscle loss, or eGFR **60–90 mL/min/1.73 m²**) or confirmatory creatinine clearance / measured GFR when eGFR is **45–59 mL/min/1.73 m²**.
-- **Geriatric differential diagnosis and hematuria evaluation:** Always evaluate worsening kidney function for **obstructive nephropathy** (postvoid residual and/or renal ultrasound), **ANCA-associated vasculitis** (most common over age **65**), and **monoclonal gammopathies** (such as multiple myeloma, which can injure kidneys even without systemic symptoms or high paraprotein burden). For non-glomerular **hematuria**, initial workup includes **CT with IV contrast and cystoscopy**—especially over age **35** or with urinary-tract cancer risk factors (long-standing smoking; heavy exposure to aromatic amines, benzenes, nonnarcotic analgesics, aristolochic acid, or cyclophosphamide; pelvic irradiation; gross hematuria; prior urologic disease; irritative voiding; chronic indwelling foreign body; or chronic UTI).
-
-**Structured workup for chronic kidney disease (Ham's 8e, p. 557)**
-
-| Workup domain | Recommended tests and clinical role |
-| --- | --- |
-| **Kidney function** | Comprehensive metabolic panel with creatinine-based eGFR; add **cystatin C eGFR** when creatinine is inaccurate (older age, muscle loss, eGFR 60–90 mL/min/1.73 m²) |
-| **Urine studies** | Urinalysis, urine microscopy, and urine protein-to-creatinine or albumin-to-creatinine ratio |
-| **Anemia of CKD** | CBC, iron, TIBC, ferritin, TSH, vitamin B12, folate, reticulocyte count, and peripheral smear |
-| **Proteinuria serologies** | Hepatitis B, hepatitis C, HIV, ANA, C3, C4, HbA1c, rheumatoid factor, and SPEP / immunofixation / free light chain ratio |
-| **Glomerular hematuria (dysmorphic RBCs / RBC casts + proteinuria)** | Above panel plus **ANCA** and **anti-GBM** antibodies |
-| **Imaging and biopsy** | Renal ultrasound (kidney size, obstruction, stones, masses, hydronephrosis; small echogenic kidneys suggest chronicity); **kidney biopsy** is the gold standard for pathology and fibrosis degree |
-
-- **Blood pressure, diuretics, polypharmacy, and lifestyle:** **Hypertension** affects **80%–85%** of CKD patients. Titrate ACEIs or ARBs to the **highest tolerated dose** in proteinuric CKD without causing hypotension; refractory edema in advanced CKD often requires higher loop-diuretic doses or adding a **thiazide diuretic**. **Polypharmacy** raises all-cause mortality and cardiovascular events—deprescribe unnecessary drugs and adjust renal doses recognizing creatinine-based eGFR overestimation. **Moderate-intensity exercise** may slow eGFR decline in sedentary older adults (note muscle-mass changes shift creatinine without changing true GFR), and **smoking cessation** slows progression.
-- **Kidney-protective pharmacotherapy (SGLT2 inhibitors, MRAs, GLP-1 RAs):**
-  - **SGLT2 inhibitors** (empagliflozin, dapagliflozin): Recommended at **eGFR ≥20 mL/min/1.73 m²** (typically on background RAAS blockade) and continued until kidney replacement therapy, transplant, or recurrent side effects (yeast vaginitis, UTIs, **euglycemic ketoacidosis**). Expect an **initial hemodynamic eGFR dip of 3–6 mL/min** in the first weeks; added benefits include **HbA1c reduction 0.5%–1%** (at higher eGFR), **BP drop 3–4 / 1–2 mm Hg**, **weight loss 3–4 kg**, lower **hyperkalemia** risk on RAAS blockers, slight hemoglobin rise, higher plasma magnesium, and lower **uric acid** (reduced gout risk).
-  - **Mineralocorticoid receptor antagonists (MRAs):** Counteract aldosterone escape on RAAS blockade to cut hyperfiltration, proteinuria, and fibrosis (monitor potassium). **Finerenone** (nonsteroidal MRA) has RCT support in diabetic kidney disease (**FIDELIO-DKD**), whereas spironolactone CKD data are mainly observational.
-  - **GLP-1 receptor agonists:** Lower albuminuria, stabilize eGFR, reduce blood pressure and weight (preventing adaptive FSGS), and cut cardiovascular risk; the **2024 FLOW trial** showed **semaglutide** significantly reduced CKD progression in diabetes with CKD (echoing post hoc renal benefits in LEADER, AWARD-7, REWIND, and AMPLITUDE-O).
-  - **Risk of stopping therapy:** A 2024 cohort study (mostly adults aged **≥70** with stage 3a CKD) found that stopping SGLT2 inhibitors or GLP-1 RAs for **≥180 days** was associated with higher mortality, heart-failure hospitalization, and cardiovascular events—continue unless a compelling reason requires stopping.
-- **Metabolic acidosis, chronic hyperkalemia, and pre-dialysis CKD-MBD:**
-  - **Metabolic acidosis:** Alkali therapy (bicarbonate or citrate) slows CKD progression; **KDIGO** suggests considering treatment to prevent acidosis such as serum bicarbonate **<18 mmol/L** without exceeding the upper limit of normal (Ham's words this as a target; balance sodium bicarbonate's sodium load against BP, volume, prognosis, and pill burden).
-  - **Chronic hyperkalemia:** Avoid chronic **sodium polystyrene sulfonate (SPS / Kayexalate)** due to **intestinal necrosis** risk. Prefer **patiromer** or **sodium zirconium cyclosilicate** (which allow continuing RAAS blockers and MRAs), alongside SGLT2 inhibitors and loop diuretics. **Low-potassium diets** are **not universally recommended**—reserve for frequent or severe hyperkalemia because potassium-rich foods may slow CKD and cardiovascular progression.
-  - **CKD-MBD cutoffs:** Monitor calcium, phosphate, PTH, and vitamin D regularly below **eGFR 60 mL/min/1.73 m²**. Add phosphate binders only if serum phosphate stays persistently **>5.5 mg/dL** despite diet (calcium-based binders raise vascular/coronary calcification scores vs sevelamer without proven mortality benefit; weigh pill burden in older nondialysis patients). Reserve calcitriol/vitamin D analogs for persistent/progressive **PTH >2.3–3× upper limit of normal** (never after a single elevated PTH; hypercalcemia risk). **Avoid cinacalcet** in nondialysis CKD due to hypocalcemia and side effects.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 555–562; KDIGO 2024 CKD guideline, Practice Points 3.10.1–3.10.2</p>
-
-### Glomerular and diabetic disease
-
-- **Diabetic kidney disease screening and presentation:** Screen with **yearly urine ACR** starting **5 years after diagnosis** in type 1 diabetes and **at diagnosis** in type 2 diabetes. Because DKD can injure non-glomerular compartments, it does not always present with albuminuria.
-- **Glycemic targets and HbA1c limits in advanced CKD:** Target **HbA1c <7%–7.5%**, relaxing to **<8%** with significant cognitive or functional impairment, frailty, severe comorbidities, or high hypoglycemia risk. **HbA1c becomes unreliable below GFR 30 mL/min** (anemia, shortened RBC lifespan, iron/EPO deficiency, and inability to show glycemic swings). Because the kidneys perform **~10% of gluconeogenesis** and clear insulin, advanced CKD prolongs **long-acting insulin half-life** and increases **hypoglycemia** risk.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 556, 558</p>
-
-### Dialysis, complications and goals of care
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Erythropoietin (EPO) hemoglobin target** | Conservative target near **11.5 g/dL** | Start EPO at **Hb <10 g/dL**, maintain **10–12 g/dL**, and stop **>12 g/dL** due to VTE, stroke, and MI risk |
-
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Erythropoietin hemoglobin thresholds in CKD (From Ham's 8e, p. 560)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">CKD anemia: hemoglobin below 10 g/dL?
-yes: begin erythropoietin and keep between 10 and 12 g/dL
-no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
-
-- **Anemia and bone disease nuances:** Treat CKD anemia with oral or IV iron targeting **transferrin saturation 30%–50%** and **ferritin near 500** to minimize transfusions; **EPO** remains appropriate for symptom relief even in older adults choosing **conservative kidney management (CKM)**. **Adynamic bone disease** (low bone turnover from excessive PTH suppression) is the **most common CKD-related bone lesion** among dialysis patients.
-- **Kidney Failure Risk Equation (KFRE) and dialysis indications:** Estimate **2- and 5-year** risk of kidney failure using the online **KFRE** (eGFR, albuminuria, age, demographics)—for example, at eGFR 20, 2-year kidney failure risk can range from **~5%** with minimal albuminuria to **~30%** with heavy albuminuria. Clinical indications to initiate dialysis in CKD include **uremic pericarditis**, **progressive uremic encephalopathy**, **uremic platelet dysfunction/bleeding**, diuretic-refractory **fluid overload**, medically refractory **hyperkalemia** or **metabolic acidosis**, and persistent uremic symptoms (nausea/vomiting, malnutrition, decreased attention, depression, persistent pruritus, or restless legs syndrome).
-- **Dialysis vs conservative kidney management (CKM) and transplant:** Thirty-day mortality after starting dialysis approaches **30%** after **age 85**. A large 2024 target-trial study (mean age **78**) found similar **3-year mortality (~44%)** between dialysis initiation and CKM (though **49%** of CKM patients eventually started dialysis, and survival favored dialysis in those closer to overt kidney failure). CKM provides active symptom relief (diuretics, alkali therapy, EPO) and **never precludes switching to dialysis** if goals change. No strict age cut-off excludes **kidney transplantation**; primary barriers in older adults are atherosclerotic disease, heart failure, and poor functional status.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 560–562</p>
-
-</div>

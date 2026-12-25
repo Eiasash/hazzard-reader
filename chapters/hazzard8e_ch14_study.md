@@ -353,12 +353,109 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 
 <p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a>; Inouye et al. 1999</p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Framework for geriatric care models
+
+- **Social drivers of health (SDOH) and preventable readmissions:** SDOH account for an estimated **30%–55%** of health outcomes—often matching or exceeding medical care and lifestyle. Food insecurity and unstable housing reduce medication adherence, and higher SDOH burden increases postoperative complications and mortality. Up to **25%** of hospital readmissions are preventable through interprofessional communication, standardized discharge workflows, caregiver education, accurate medication reconciliation, prompt primary-care follow-up, and SDOH-informed planning (economic stability, transportation, health literacy, language, and community infrastructure).
+- **Broad care-partner engagement:** Define "family" broadly as anyone providing emotional, physical, or financial support, and minimize hospital barriers to caregiver participation throughout admission and discharge.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 69–70</p>
+
+### Hospital-based models
+
+- **Hazards of hospitalization and functional decline:** Over **50%** of older adults experience at least one hospital complication. At least **30%** develop a new ADL disability during hospitalization (accounting for roughly **half** of all new late-life disabilities), **35%** of inpatients aged ≥70 leave with ADL decline from baseline, and **fewer than half** recover prehospital function at 1 year. In adults aged >60, **10 days of bed rest** causes muscle loss comparable to a **decade** of normal aging. Document baseline ADLs and IADLs on admission, remove unnecessary tethers and activity restrictions early, and pair early mobilization (especially resistance training) with nutritional support and vitamin D when indicated.
+- **Admission review and sensory aids:** Use admission to reconcile prescription and OTC drugs, check vaccination status (pneumococcal, COVID-19, influenza, zoster), update advance directives/surrogates, screen for **elder abuse** (estimated prevalence nearly **10%**, higher in dementia), and screen for alcohol use. Have family bring eyeglasses, hearing aids, and mobility aids promptly—visual deficits impair balance more severely in older adults, and sensory deprivation drives delirium, falls, medication errors, and readmission.
+- **Perioperative risk stratification and optimization:**
+  - *Goals and surgical calculators:* Assess capacity and goals of care (including palliative alternatives) even before emergent surgery. Use validated risk tools (**RCRI**, **ACS NSQIP Surgical Risk Calculator**—which estimates geriatric outcomes such as postoperative delirium, functional decline, and new mobility aids—and **MICA**). Functional capacity **<4 METs** (e.g., via **DASI**) identifies higher perioperative cardiac risk.
+  - *Cardiovascular drugs and stent delays:* Continue chronic **β-blockers** and **statins** perioperatively, but **do not** start prophylactic β-blockers immediately preoperatively (higher stroke/mortality risk; starting well in advance may be reasonable if RCRI ≥3 or intermediate/high perioperative cardiac ischemia risk). <br><br>Continue **DAPT** at least **4–6 weeks** post-stent when thrombosis risk peaks; delay elective noncardiac surgery **14 days** after balloon angioplasty, **30 days** after bare-metal stents, and **12 months** after drug-eluting stents for ACS (may consider **6 months** for chronic coronary disease). Continue aspirin for prior PCI; POISE-2 showed no overall benefit from routine perioperative aspirin use without stent history.
+  - *Pulmonary risk and transfusion thresholds:* Adults aged **>80** have **5×** higher odds of postoperative pulmonary complications (PPCs); preoperative **SpO₂ <95%** doubles PPC risk and **<90%** increases it **10-fold**. Prefer regional anesthesia when possible; use incentive spirometry, deep breathing, head-of-bed elevation, oral hygiene, opioid reduction, and aerobic/inspiratory muscle training in COPD or asthma. Per 2023 AABB guidelines (and the FOCUS trial), transfuse at **Hb <7 g/dL** generally, **<7.5 g/dL** for cardiac surgery, and **<8 g/dL** for orthopedic surgery or preexisting cardiovascular disease.
+- **Delirium and inpatient fall prevention:** Delirium affects **8%–30%** of hospitalized older adults, and **30%–40%** of cases are preventable; enlist family or visitors for reorientation and cognitive stimulation. Up to **2%** of hospitalized adults fall during a stay (up to **10%** with serious injury), and only about **20%** of hospital falls are preventable. **Alarms and physical restraints do not reduce falls**—staff education does—and overly restrictive fall precautions cause harm by blocking safe mobility.
+- **Venous thromboembolism (VTE) prophylaxis:** Over half of hospitalized adults are at risk for VTE. Assess every admission balancing thrombosis against bleeding risk; **LMWH** prevents DVT more effectively than UFH in hospitalized patients. Mechanical prophylaxis is an alternative or adjunct when bleeding risk is high, though it may limit mobility and raise fall and skin-injury risk.
+
+**Risk factors for venous thromboembolism**
+
+| Mechanism | Risk factors |
+| --- | --- |
+| **Stasis** | Age >40, immobility >3 days, congestive heart failure, stroke, paralysis, spinal cord injury, hyperviscosity, polycythemia, severe COPD, anesthesia, obesity, varicose veins |
+| **Hypercoagulable state** | Cancer and cancer therapy, high-estrogen states (including hormone replacement therapy), inflammatory bowel disease, nephrotic syndrome, sepsis, smoking, pregnancy and postpartum period, inherited or acquired thrombophilia |
+| **Endothelial damage** | Surgery, prior VTE, central venous catheterization, trauma |
+| **Venous compression** | Tumor, hematoma, arterial abnormalities |
+
+**Venous thromboembolism prophylaxis by patient category**
+
+| Patient category | Risk tier | Recommended VTE prophylaxis | Duration |
+| --- | --- | --- | --- |
+| **Hospitalized medical patients** | High VTE risk (Padua score ≥4) | LMWH, UFH, or fondaparinux | Duration of hospitalization |
+| **Hospitalized medical patients** | High VTE risk + bleeding or high major-bleed risk | Mechanical prophylaxis with graduated compression stockings (GCS) | Duration of hospitalization |
+| **Hospitalized medical patients** | Low risk (Padua score <4) | No pharmacologic or mechanical prophylaxis | — |
+| **Critically ill patients** | Standard bleeding risk | Routine LMWH or UFH | Duration of hospitalization |
+| **Critically ill patients** | Bleeding or high major-bleed risk | Mechanical prophylaxis with GCS | Duration of hospitalization |
+| **Major orthopedic surgery** (elective hip/knee replacement, hip fracture repair) | All eligible | LMWH first-line (alternatives: UFH, fondaparinux, rivaroxaban, apixaban, adjusted-dose VKA, aspirin) plus intermittent pneumatic compression (IPC) | **10–35 days** (aim for 35 days when possible) |
+| **Knee arthroscopy** | No additional risk factors | Early and frequent ambulation | Until ambulatory |
+| **Knee arthroscopy** | Additional risk factors | LMWH | Until ambulatory |
+| **Elective spine surgery** | No risk factors | IPC plus early and frequent ambulation | Until ambulatory |
+| **Elective spine surgery** | High-risk VTE or cancer | UFH, LMWH once hemostasis established, or IPC with GCS | Until ambulatory |
+| **Major gynecologic surgery** (nonlaparoscopic, benign) | Very low risk (<0.5%; Rogers <7; Caprini 0) | Ambulation | Until hospital discharge |
+| **Major gynecologic surgery** (nonlaparoscopic, benign) | Low risk (1.5%; Rogers 7–10; Caprini 1–2) | IPC | Until hospital discharge |
+| **Major gynecologic surgery** (nonlaparoscopic, benign) | Moderate risk (3.0%; Rogers >10; Caprini 2–4), low bleed risk | LMWH, UFH, or IPC | Until hospital discharge |
+| **Major gynecologic surgery** (nonlaparoscopic, benign) | High risk (6.0%; Caprini ≥5) | LMWH or UFH with IPC | Until hospital discharge |
+| **Major gynecologic surgery** (malignancy) | Cancer surgery or prior VTE | LMWH or UFH TID plus IPC | **28 days** post-discharge for high-risk cancer or prior VTE |
+| **Minor or laparoscopic gynecologic surgery** | Low risk | Early ambulation | Until hospital discharge |
+| **Minor or laparoscopic gynecologic surgery** | High risk | LMWH, UFH, or IPC with GCS | Until hospital discharge |
+| **General abdominal-pelvic surgery** | Very low risk (Rogers <7; Caprini 0) | Ambulation only | Duration of hospitalization |
+| **General abdominal-pelvic surgery** | Low risk (Rogers 7–10; Caprini 1–2) | Mechanical prophylaxis with IPC | Duration of hospitalization |
+| **General abdominal-pelvic surgery** | Moderate risk (Rogers >10; Caprini 3–4), low bleed risk | LMWH, UFH, or IPC (if heparin contraindicated: low-dose aspirin, fondaparinux, or IPC) | Duration of hospitalization |
+| **General abdominal-pelvic surgery** | Moderate risk (Rogers >10; Caprini 3–4), high bleed risk | Mechanical prophylaxis with IPC | Duration of hospitalization |
+| **General abdominal-pelvic surgery** | High risk (Caprini ≥5), low bleed risk | LMWH or UFH plus IPC | Hospitalization; **4 weeks** LMWH for high-VTE-risk cancer surgery |
+| **General abdominal-pelvic surgery** | High risk (Caprini ≥5), high bleed risk | Mechanical prophylaxis with IPC | Duration of hospitalization |
+
+- **Skin care, aspiration, and infection prevention:**
+  - *Pressure injuries:* In darker-pigmented skin, pair **palpation with visualization** rather than relying on visual inspection alone. Reposition immobile patients at least **every 2 hours while awake** and **every 4 hours while sleeping**, and cushion bony prominences with pressure-reducing surfaces.
+  - *Aspiration:* Seat patients upright in a chair for meals, monitor for cough or frequent throat-clearing, encourage mobility, avoid psychoactive drugs and unnecessary acid-blockers, maintain oral hygiene, and remove nasogastric tubes promptly.
+  - *Healthcare-associated infections:* Roughly **1 in 31** hospitalized patients contracts an iatrogenic infection on any given day, disproportionately affecting older adults, who often lack fever or leukocytosis (watch for subtle alertness, mood, or behavior changes). Alcohol hand rubs do not reliably kill ***C. difficile*** spores—use **soap and water**; a 2017 Cochrane review found moderate-certainty evidence that **probiotics** help prevent *C. difficile* infection. Because **65%** of patients hospitalized with severe pneumococcal disease had been hospitalized within the prior 3–5 years without vaccination, vaccinate high-risk older adults (pneumococcal, RSV for age ≥60, influenza, COVID-19) before discharge.
+
+**Types of isolation precautions**
+
+| Precaution type | Transmission route | Example pathogens |
+| --- | --- | --- |
+| **Contact** | Direct or indirect contact with patient or patient's environment | MRSA, VRE, *C. difficile*, noroviruses |
+| **Droplet** | Respiratory route, droplet nuclei **>5 μm** | Respiratory viruses |
+| **Airborne** | Respiratory route, droplet nuclei **<5 μm** | *Mycobacterium tuberculosis* complex, measles, SARS-CoV-2 (COVID-19) |
+
+- **Preventing and treating inpatient alcohol withdrawal:** Reported prevalence of alcohol-related problems in older adults spans **2%–22%** depending on definition, and at least one-third of hospitalized older adults exhibit high-risk drinking. Screen with **AUDIT/AUDIT-C** (or AUDIT-PC), evaluate withdrawal risk with **PAWSS**, and quantify severity with **CIWA-Ar**. <br><br>For **mild withdrawal (CIWA-Ar <10)** at low risk of severe withdrawal, **carbamazepine** or **gabapentin** with supportive care is appropriate. <br><br>For **moderate withdrawal (CIWA-Ar 10–18)**, **symptom-triggered benzodiazepines** (often longer-acting agents for a smoother course) are preferred over fixed schedules; monitor **every 1–4 hours** during the first 24 hours, spacing out once CIWA-Ar remains **<10 for 24 hours**.
+  - *Risk factors for moderate-to-severe alcohol withdrawal:* History of delirium tremens or severe alcohol withdrawal; age >30; concurrent illness; heavy, sustained drinking (**>60 g ethanol, >1 pint liquor, or >96 oz beer/day**); withdrawal symptoms presenting **>2 days** since last drink; and history of seizures.
+- **Inpatient nutrition and taste/smell-impairing drugs:** History and physical exam identify most malnourished patients (serum albumin is heavily confounded by inflammation). Avoid restrictive diets and drugs impairing taste/smell, offer between-meal supplements, and avoid **megestrol acetate** (Beers Criteria: minimal weight gain, thrombosis, adrenal insufficiency, mortality risk) and **dronabinol/medical marijuana** (psychoactive AEs). **Mirtazapine** has mixed weight-gain evidence when co-treating depression (one Alzheimer cohort gained 1.9 kg / 3.9% over 3 months).
+
+**Medicines impairing taste and smell**
+
+| Drug class | Implicated agents |
+| --- | --- |
+| **Cardiovascular & diuretic** | ACE inhibitors, β-adrenergic blockers, calcium channel blockers (except diltiazem), nifedipine, losartan, nitroglycerin, hydrochlorothiazide, spironolactone, lovastatin |
+| **Antimicrobial** | β-Lactam antibiotics, metronidazole, terbinafine, tetracycline |
+| **Analgesic, neurologic & antineoplastic** | NSAIDs, opiates, levodopa, chemotherapeutic drugs |
+| **Other & substances** | Allopurinol, alcohol, nicotine skin patches |
+
+- **Inpatient glycemic control:** Hyperglycemia affects **>70%** of critically ill or cardiac-surgery inpatients aged >65 and roughly **one-third** of general medical-surgical older inpatients. Tight inpatient control yields minimal benefit and high **hypoglycemia** risk (age >65 is high risk), increasing falls, delirium, cognitive decline, length of stay, and hospital mortality. <br><br>Target **140–180 mg/dL** (ADA; Endocrine Society allows **100–180 mg/dL**) for noncritical illness with scheduled **basal-bolus** plus correctional insulin; for new hyperglycemia or non-insulin-treated diabetes, start correctional insulin alone and add scheduled insulin if glucose remains **>180 mg/dL**. Real-time **CGM** is recommended when available for high-hypoglycemia-risk insulin-treated inpatients. <br><br>Generally hold **metformin, secretagogues, and thiazolidinediones** in hospital; **SGLT2 inhibitors** are used for heart failure but not solely for inpatient diabetes, while **DPP-4 inhibitors** may suit selected patients.
+- **Care transition programs and ideal geriatric discharge:** Age **>80**, depression, multimorbidity, longer initial stay, and poor discharge education predict unplanned 30-day readmission (linked in one cohort to **39% vs. 12%** 1-year mortality).
+  - **Project BOOST:** Mentorship program using the **8P Screening Tool** to flag post-discharge risk and improve hospitalist–PCP information flow.
+  - **Naylor Transitional Care Model:** Master's-prepared advanced practice nurses (APNs) initiate discharge planning in hospital and deliver weekly home visits plus phone support for up to **12 weeks**, improving physical function and QOL while reducing rehospitalizations.
+  - **Coleman Care Transitions Intervention:** A trained transition coach (nurse, social worker, or community health worker) conducts one hospital visit and one home visit emphasizing medication self-management, follow-up, disease "red flags," and personal health records.
+  - **Ideal discharge essentials:** Written medication schedule (new, modified, unchanged, stopped) with clinical pharmacist review if cognitively impaired or **>3 medication changes**; **6th-grade-level** instructions with a **24/7 callback number** and **teach-back**; follow-up within **≤2 weeks** for fragile patients or high-risk drugs (warfarin, diuretics, corticosteroids, hypoglycemics, opioids, cardiovascular agents); documented mentation, code status, pending labs, and direct receiving-provider communication.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 69–82</p>
+
+</div>
+
 ## Israeli context
 
 Israel's universal National Health Insurance Law (1994) organizes geriatric hospital, rehabilitation, outpatient, and home care models through a defined division of responsibility between the four health maintenance organizations (HMOs; קופות החולים) and the Ministry of Health (MoH):
 - **Community geriatric consultation and comprehensive geriatric assessment (CGA)**: Both medical geriatric consultation (ייעוץ רפואי גריאטרי) and multidisciplinary CGA (הערכה גריאטרית כוללנית) are included in the National Health Basket (סל הבריאות) under HMO responsibility, accessed via referral from the family physician, with HMOs also offering virtual/telemedicine geriatric consultations (*MoH clinical guide on geriatric medical consultation, December 2023*).
 - **Home medical care, home hospitalization, and geriatric rehabilitation**: Under the Second Addendum to the National Health Insurance Law and MoH Medical Administration Circular 04/2009 (*Criteria for Providing Rehabilitative Care for Older Adults*), HMOs bear responsibility for functional geriatric rehabilitation across licensed geriatric rehabilitation wards (מחלקות גריאטריה שיקומית), community rehabilitation day hospitals (אשפוז יום שיקומי), dedicated institutes, and physician-led multidisciplinary home continuing-care teams (יחידות המשך טיפול) that deliver both home care (טיפול בית) and home hospitalization (אשפוז בית).
-- **Inpatient geriatric ward taxonomy and HMO–MoH interface**: MoH Geriatrics Division Procedures (0.2.1, 0.4.4, and 3.4.2) and circulars (Medical Administration Circular 04/2010; Director-General Circular 08/2018) divide geriatric hospitalization into **HMO-covered active medical-geriatric wards**—subacute (תת-אקוטית), rehabilitation (שיקומית), prolonged mechanical ventilation (הנשמה ממושכת), and complex nursing (סיעוד מורכב, for permanently nursing-dependent patients with active high-acuity needs such as stage 3–4 pressure injuries, prolonged intravenous therapy, tracheostomy/bilevel positive airway pressure (BiPAP), chronic dialysis, or active oncologic/palliative care, staffed with 24-hour house physician presence and 24-hour geriatrician on-call coverage)—versus **MoH means-tested chronic nursing hospitalization** ("קוד") under the Third Addendum for non-complex nursing (סיעודי) and mentally frail (תשוש נפש) residents. Continuity between chronic nursing facilities and HMOs is maintained through designated HMO coordinating clinics (מרפאות מתאמות) with escalation to the district health bureau geriatrician (גריאטר המחוז).
+- **Inpatient geriatric ward taxonomy and HMO–MoH interface**: MoH Geriatrics Division Procedures (0.2.1, 0.4.4, and 3.4.2) and circulars (Medical Administration Circular 04/2010; Director-General Circular 08/2018) divide geriatric hospitalization into **HMO-covered active medical-geriatric wards**—subacute (תת-אקוטית), rehabilitation (שיקומית), prolonged mechanical ventilation (הנשמה ממושכת), and complex nursing (סיעוד מורכב, for permanently nursing-dependent patients with active high-acuity needs such as stage 3–4 pressure injuries, prolonged intravenous therapy, tracheostomy/bilevel positive airway pressure (BiPAP), chronic dialysis, or active oncologic/palliative care, staffed with 24-hour house physician presence and 24-hour geriatrician on-call coverage)—versus **MoH means-tested chronic nursing hospitalization** ("קוד") under the Third Addendum for non-complex nursing (סיעודי) and mentally frail (תשוש נפש) residents. <br><br>Continuity between chronic nursing facilities and HMOs is maintained through designated HMO coordinating clinics (מרפאות מתאמות) with escalation to the district health bureau geriatrician (גריאטר המחוז).
 
 ## Test yourself
 
@@ -451,100 +548,3 @@ Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</str
 <strong>What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity</strong>; together they provide a structured framework for whole-person geriatric care across settings. (<a href="?chapter=14#p192">p. 192</a>)
 
 </details>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Framework for geriatric care models
-
-- **Social drivers of health (SDOH) and preventable readmissions:** SDOH account for an estimated **30%–55%** of health outcomes—often matching or exceeding medical care and lifestyle. Food insecurity and unstable housing reduce medication adherence, and higher SDOH burden increases postoperative complications and mortality. Up to **25%** of hospital readmissions are preventable through interprofessional communication, standardized discharge workflows, caregiver education, accurate medication reconciliation, prompt primary-care follow-up, and SDOH-informed planning (economic stability, transportation, health literacy, language, and community infrastructure).
-- **Broad care-partner engagement:** Define "family" broadly as anyone providing emotional, physical, or financial support, and minimize hospital barriers to caregiver participation throughout admission and discharge.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 69–70</p>
-
-### Hospital-based models
-
-- **Hazards of hospitalization and functional decline:** Over **50%** of older adults experience at least one hospital complication. At least **30%** develop a new ADL disability during hospitalization (accounting for roughly **half** of all new late-life disabilities), **35%** of inpatients aged ≥70 leave with ADL decline from baseline, and **fewer than half** recover prehospital function at 1 year. In adults aged >60, **10 days of bed rest** causes muscle loss comparable to a **decade** of normal aging. Document baseline ADLs and IADLs on admission, remove unnecessary tethers and activity restrictions early, and pair early mobilization (especially resistance training) with nutritional support and vitamin D when indicated.
-- **Admission review and sensory aids:** Use admission to reconcile prescription and OTC drugs, check vaccination status (pneumococcal, COVID-19, influenza, zoster), update advance directives/surrogates, screen for **elder abuse** (estimated prevalence nearly **10%**, higher in dementia), and screen for alcohol use. Have family bring eyeglasses, hearing aids, and mobility aids promptly—visual deficits impair balance more severely in older adults, and sensory deprivation drives delirium, falls, medication errors, and readmission.
-- **Perioperative risk stratification and optimization:**
-  - *Goals and surgical calculators:* Assess capacity and goals of care (including palliative alternatives) even before emergent surgery. Use validated risk tools (**RCRI**, **ACS NSQIP Surgical Risk Calculator**—which estimates geriatric outcomes such as postoperative delirium, functional decline, and new mobility aids—and **MICA**). Functional capacity **<4 METs** (e.g., via **DASI**) identifies higher perioperative cardiac risk.
-  - *Cardiovascular drugs and stent delays:* Continue chronic **β-blockers** and **statins** perioperatively, but **do not** start prophylactic β-blockers immediately preoperatively (higher stroke/mortality risk; starting well in advance may be reasonable if RCRI ≥3 or intermediate/high perioperative cardiac ischemia risk). Continue **DAPT** at least **4–6 weeks** post-stent when thrombosis risk peaks; delay elective noncardiac surgery **14 days** after balloon angioplasty, **30 days** after bare-metal stents, and **12 months** after drug-eluting stents for ACS (may consider **6 months** for chronic coronary disease). Continue aspirin for prior PCI; POISE-2 showed no overall benefit from routine perioperative aspirin use without stent history.
-  - *Pulmonary risk and transfusion thresholds:* Adults aged **>80** have **5×** higher odds of postoperative pulmonary complications (PPCs); preoperative **SpO₂ <95%** doubles PPC risk and **<90%** increases it **10-fold**. Prefer regional anesthesia when possible; use incentive spirometry, deep breathing, head-of-bed elevation, oral hygiene, opioid reduction, and aerobic/inspiratory muscle training in COPD or asthma. Per 2023 AABB guidelines (and the FOCUS trial), transfuse at **Hb <7 g/dL** generally, **<7.5 g/dL** for cardiac surgery, and **<8 g/dL** for orthopedic surgery or preexisting cardiovascular disease.
-- **Delirium and inpatient fall prevention:** Delirium affects **8%–30%** of hospitalized older adults, and **30%–40%** of cases are preventable; enlist family or visitors for reorientation and cognitive stimulation. Up to **2%** of hospitalized adults fall during a stay (up to **10%** with serious injury), and only about **20%** of hospital falls are preventable. **Alarms and physical restraints do not reduce falls**—staff education does—and overly restrictive fall precautions cause harm by blocking safe mobility.
-- **Venous thromboembolism (VTE) prophylaxis:** Over half of hospitalized adults are at risk for VTE. Assess every admission balancing thrombosis against bleeding risk; **LMWH** prevents DVT more effectively than UFH in hospitalized patients. Mechanical prophylaxis is an alternative or adjunct when bleeding risk is high, though it may limit mobility and raise fall and skin-injury risk.
-
-**Risk factors for venous thromboembolism**
-
-| Mechanism | Risk factors |
-| --- | --- |
-| **Stasis** | Age >40, immobility >3 days, congestive heart failure, stroke, paralysis, spinal cord injury, hyperviscosity, polycythemia, severe COPD, anesthesia, obesity, varicose veins |
-| **Hypercoagulable state** | Cancer and cancer therapy, high-estrogen states (including hormone replacement therapy), inflammatory bowel disease, nephrotic syndrome, sepsis, smoking, pregnancy and postpartum period, inherited or acquired thrombophilia |
-| **Endothelial damage** | Surgery, prior VTE, central venous catheterization, trauma |
-| **Venous compression** | Tumor, hematoma, arterial abnormalities |
-
-**Venous thromboembolism prophylaxis by patient category**
-
-| Patient category | Risk tier | Recommended VTE prophylaxis | Duration |
-| --- | --- | --- | --- |
-| **Hospitalized medical patients** | High VTE risk (Padua score ≥4) | LMWH, UFH, or fondaparinux | Duration of hospitalization |
-| **Hospitalized medical patients** | High VTE risk + bleeding or high major-bleed risk | Mechanical prophylaxis with graduated compression stockings (GCS) | Duration of hospitalization |
-| **Hospitalized medical patients** | Low risk (Padua score <4) | No pharmacologic or mechanical prophylaxis | — |
-| **Critically ill patients** | Standard bleeding risk | Routine LMWH or UFH | Duration of hospitalization |
-| **Critically ill patients** | Bleeding or high major-bleed risk | Mechanical prophylaxis with GCS | Duration of hospitalization |
-| **Major orthopedic surgery** (elective hip/knee replacement, hip fracture repair) | All eligible | LMWH first-line (alternatives: UFH, fondaparinux, rivaroxaban, apixaban, adjusted-dose VKA, aspirin) plus intermittent pneumatic compression (IPC) | **10–35 days** (aim for 35 days when possible) |
-| **Knee arthroscopy** | No additional risk factors | Early and frequent ambulation | Until ambulatory |
-| **Knee arthroscopy** | Additional risk factors | LMWH | Until ambulatory |
-| **Elective spine surgery** | No risk factors | IPC plus early and frequent ambulation | Until ambulatory |
-| **Elective spine surgery** | High-risk VTE or cancer | UFH, LMWH once hemostasis established, or IPC with GCS | Until ambulatory |
-| **Major gynecologic surgery** (nonlaparoscopic, benign) | Very low risk (<0.5%; Rogers <7; Caprini 0) | Ambulation | Until hospital discharge |
-| **Major gynecologic surgery** (nonlaparoscopic, benign) | Low risk (1.5%; Rogers 7–10; Caprini 1–2) | IPC | Until hospital discharge |
-| **Major gynecologic surgery** (nonlaparoscopic, benign) | Moderate risk (3.0%; Rogers >10; Caprini 2–4), low bleed risk | LMWH, UFH, or IPC | Until hospital discharge |
-| **Major gynecologic surgery** (nonlaparoscopic, benign) | High risk (6.0%; Caprini ≥5) | LMWH or UFH with IPC | Until hospital discharge |
-| **Major gynecologic surgery** (malignancy) | Cancer surgery or prior VTE | LMWH or UFH TID plus IPC | **28 days** post-discharge for high-risk cancer or prior VTE |
-| **Minor or laparoscopic gynecologic surgery** | Low risk | Early ambulation | Until hospital discharge |
-| **Minor or laparoscopic gynecologic surgery** | High risk | LMWH, UFH, or IPC with GCS | Until hospital discharge |
-| **General abdominal-pelvic surgery** | Very low risk (Rogers <7; Caprini 0) | Ambulation only | Duration of hospitalization |
-| **General abdominal-pelvic surgery** | Low risk (Rogers 7–10; Caprini 1–2) | Mechanical prophylaxis with IPC | Duration of hospitalization |
-| **General abdominal-pelvic surgery** | Moderate risk (Rogers >10; Caprini 3–4), low bleed risk | LMWH, UFH, or IPC (if heparin contraindicated: low-dose aspirin, fondaparinux, or IPC) | Duration of hospitalization |
-| **General abdominal-pelvic surgery** | Moderate risk (Rogers >10; Caprini 3–4), high bleed risk | Mechanical prophylaxis with IPC | Duration of hospitalization |
-| **General abdominal-pelvic surgery** | High risk (Caprini ≥5), low bleed risk | LMWH or UFH plus IPC | Hospitalization; **4 weeks** LMWH for high-VTE-risk cancer surgery |
-| **General abdominal-pelvic surgery** | High risk (Caprini ≥5), high bleed risk | Mechanical prophylaxis with IPC | Duration of hospitalization |
-
-- **Skin care, aspiration, and infection prevention:**
-  - *Pressure injuries:* In darker-pigmented skin, pair **palpation with visualization** rather than relying on visual inspection alone. Reposition immobile patients at least **every 2 hours while awake** and **every 4 hours while sleeping**, and cushion bony prominences with pressure-reducing surfaces.
-  - *Aspiration:* Seat patients upright in a chair for meals, monitor for cough or frequent throat-clearing, encourage mobility, avoid psychoactive drugs and unnecessary acid-blockers, maintain oral hygiene, and remove nasogastric tubes promptly.
-  - *Healthcare-associated infections:* Roughly **1 in 31** hospitalized patients contracts an iatrogenic infection on any given day, disproportionately affecting older adults, who often lack fever or leukocytosis (watch for subtle alertness, mood, or behavior changes). Alcohol hand rubs do not reliably kill ***C. difficile*** spores—use **soap and water**; a 2017 Cochrane review found moderate-certainty evidence that **probiotics** help prevent *C. difficile* infection. Because **65%** of patients hospitalized with severe pneumococcal disease had been hospitalized within the prior 3–5 years without vaccination, vaccinate high-risk older adults (pneumococcal, RSV for age ≥60, influenza, COVID-19) before discharge.
-
-**Types of isolation precautions**
-
-| Precaution type | Transmission route | Example pathogens |
-| --- | --- | --- |
-| **Contact** | Direct or indirect contact with patient or patient's environment | MRSA, VRE, *C. difficile*, noroviruses |
-| **Droplet** | Respiratory route, droplet nuclei **>5 μm** | Respiratory viruses |
-| **Airborne** | Respiratory route, droplet nuclei **<5 μm** | *Mycobacterium tuberculosis* complex, measles, SARS-CoV-2 (COVID-19) |
-
-- **Preventing and treating inpatient alcohol withdrawal:** Reported prevalence of alcohol-related problems in older adults spans **2%–22%** depending on definition, and at least one-third of hospitalized older adults exhibit high-risk drinking. Screen with **AUDIT/AUDIT-C** (or AUDIT-PC), evaluate withdrawal risk with **PAWSS**, and quantify severity with **CIWA-Ar**. For **mild withdrawal (CIWA-Ar <10)** at low risk of severe withdrawal, **carbamazepine** or **gabapentin** with supportive care is appropriate. For **moderate withdrawal (CIWA-Ar 10–18)**, **symptom-triggered benzodiazepines** (often longer-acting agents for a smoother course) are preferred over fixed schedules; monitor **every 1–4 hours** during the first 24 hours, spacing out once CIWA-Ar remains **<10 for 24 hours**.
-  - *Risk factors for moderate-to-severe alcohol withdrawal:* History of delirium tremens or severe alcohol withdrawal; age >30; concurrent illness; heavy, sustained drinking (**>60 g ethanol, >1 pint liquor, or >96 oz beer/day**); withdrawal symptoms presenting **>2 days** since last drink; and history of seizures.
-- **Inpatient nutrition and taste/smell-impairing drugs:** History and physical exam identify most malnourished patients (serum albumin is heavily confounded by inflammation). Avoid restrictive diets and drugs impairing taste/smell, offer between-meal supplements, and avoid **megestrol acetate** (Beers Criteria: minimal weight gain, thrombosis, adrenal insufficiency, mortality risk) and **dronabinol/medical marijuana** (psychoactive AEs). **Mirtazapine** has mixed weight-gain evidence when co-treating depression (one Alzheimer cohort gained 1.9 kg / 3.9% over 3 months).
-
-**Medicines impairing taste and smell**
-
-| Drug class | Implicated agents |
-| --- | --- |
-| **Cardiovascular & diuretic** | ACE inhibitors, β-adrenergic blockers, calcium channel blockers (except diltiazem), nifedipine, losartan, nitroglycerin, hydrochlorothiazide, spironolactone, lovastatin |
-| **Antimicrobial** | β-Lactam antibiotics, metronidazole, terbinafine, tetracycline |
-| **Analgesic, neurologic & antineoplastic** | NSAIDs, opiates, levodopa, chemotherapeutic drugs |
-| **Other & substances** | Allopurinol, alcohol, nicotine skin patches |
-
-- **Inpatient glycemic control:** Hyperglycemia affects **>70%** of critically ill or cardiac-surgery inpatients aged >65 and roughly **one-third** of general medical-surgical older inpatients. Tight inpatient control yields minimal benefit and high **hypoglycemia** risk (age >65 is high risk), increasing falls, delirium, cognitive decline, length of stay, and hospital mortality. Target **140–180 mg/dL** (ADA; Endocrine Society allows **100–180 mg/dL**) for noncritical illness with scheduled **basal-bolus** plus correctional insulin; for new hyperglycemia or non-insulin-treated diabetes, start correctional insulin alone and add scheduled insulin if glucose remains **>180 mg/dL**. Real-time **CGM** is recommended when available for high-hypoglycemia-risk insulin-treated inpatients. Generally hold **metformin, secretagogues, and thiazolidinediones** in hospital; **SGLT2 inhibitors** are used for heart failure but not solely for inpatient diabetes, while **DPP-4 inhibitors** may suit selected patients.
-- **Care transition programs and ideal geriatric discharge:** Age **>80**, depression, multimorbidity, longer initial stay, and poor discharge education predict unplanned 30-day readmission (linked in one cohort to **39% vs. 12%** 1-year mortality).
-  - **Project BOOST:** Mentorship program using the **8P Screening Tool** to flag post-discharge risk and improve hospitalist–PCP information flow.
-  - **Naylor Transitional Care Model:** Master's-prepared advanced practice nurses (APNs) initiate discharge planning in hospital and deliver weekly home visits plus phone support for up to **12 weeks**, improving physical function and QOL while reducing rehospitalizations.
-  - **Coleman Care Transitions Intervention:** A trained transition coach (nurse, social worker, or community health worker) conducts one hospital visit and one home visit emphasizing medication self-management, follow-up, disease "red flags," and personal health records.
-  - **Ideal discharge essentials:** Written medication schedule (new, modified, unchanged, stopped) with clinical pharmacist review if cognitively impaired or **>3 medication changes**; **6th-grade-level** instructions with a **24/7 callback number** and **teach-back**; follow-up within **≤2 weeks** for fragile patients or high-risk drugs (warfarin, diuretics, corticosteroids, hypoglycemics, opioids, cardiovascular agents); documented mentation, code status, pending labs, and direct receiving-provider communication.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 69–82</p>
-
-</div>

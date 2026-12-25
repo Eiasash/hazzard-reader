@@ -2,7 +2,9 @@
 
 # The Role of Social Workers
 
-Clinical plans for older adults often fail not because the medical regimen is wrong, but because social, financial, cultural, cognitive, or safety barriers keep the plan from working at home. Although most social workers in health care settings encounter older patients, specialist geriatric training is not universal; care from gerontologically trained professionals, including social workers, can improve psychosocial outcomes, reduce mortality, and cut the cost of care by 10% a year across hospitals, nursing homes, and patients' homes (p277). Geriatric social work spans the continuum from community living to end-of-life care: core roles, practice settings, vulnerable populations, and the evaluation of elder mistreatment, cognitive impairment, mental illness, and substance misuse.
+Clinical plans for older adults often fail not because the medical regimen is wrong, but because social, financial, cultural, cognitive, or safety barriers keep the plan from working at home. Although most social workers in health care settings encounter older patients, specialist geriatric training is not universal; care from gerontologically trained professionals, including social workers, can improve psychosocial outcomes, reduce mortality, and cut the cost of care by 10% a year across hospitals, nursing homes, and patients' homes (p277).
+
+Geriatric social work spans the continuum from community living to end-of-life care: core roles, practice settings, vulnerable populations, and the evaluation of elder mistreatment, cognitive impairment, mental illness, and substance misuse.
 
 ## Key roles for geriatric social workers
 

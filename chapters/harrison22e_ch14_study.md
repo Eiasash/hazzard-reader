@@ -59,7 +59,9 @@ Ideal management treats the underlying cause immediately alongside effective ana
 
 ## Chronic and neuropathic pain management in older adults
 
-Chronic pain can persist as a disease unto itself via central sensitization even without identifiable organic pathology (e.g., fibromyalgia, chronic headache) (p. 99). Evaluate **somatic and psychological factors together from the outset**—**depression** is the **most common emotional disturbance** in chronic pain (screen with e.g. Beck Depression Inventory)—examine for **myofascial trigger points** (relieved by local anesthetic injection), and set **realistic functional goals** (sleep, walking, shopping, work). Reserve invasive procedures (epidural glucocorticoids for acute radicular pain, facet radiofrequency, spinal cord stimulation) for conservative-therapy failures after multidisciplinary pain-clinic evaluation (p. 99).
+Chronic pain can persist as a disease unto itself via central sensitization even without identifiable organic pathology (e.g., fibromyalgia, chronic headache) (p. 99). Evaluate **somatic and psychological factors together from the outset**—**depression** is the **most common emotional disturbance** in chronic pain (screen with e.g. Beck Depression Inventory)—examine for **myofascial trigger points** (relieved by local anesthetic injection), and set **realistic functional goals** (sleep, walking, shopping, work).
+
+Reserve invasive procedures (epidural glucocorticoids for acute radicular pain, facet radiofrequency, spinal cord stimulation) for conservative-therapy failures after multidisciplinary pain-clinic evaluation (p. 99).
 
 | Drug class & examples (Table 14-1, p. 97; pp. 99–101) | Typical dosing | Key efficacy | Geriatric & safety profile |
 | :--- | :--- | :--- | :--- |

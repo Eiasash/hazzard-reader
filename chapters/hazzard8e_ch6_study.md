@@ -183,10 +183,6 @@ Only afterward did the team meet his male partner and learn Marshall always iden
 
 <p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a></p>
 
-## Past exam questions
-
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.
-
 ## Key numbers
 
 | Number | What it means | Asked? |
@@ -197,6 +193,10 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | 14.8%; 19.9% | Israel 2023: poor families headed by someone aged 65+ after transfers and taxes; 65+ living alone (Myers-JDC-Brookdale Institute yearbook 2025) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29</p>
+
+## Past exam questions
+
+No past exam questions are mapped to this chapter in the 2020–2026 reference list.
 
 ## Test yourself
 

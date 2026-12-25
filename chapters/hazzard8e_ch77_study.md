@@ -433,6 +433,89 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 <p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard pp. 1193–1207</a> · <a href="?chapter=77#book-table-77-1">Tables 77-1</a>–<a href="?chapter=77#book-table-77-10">77-10</a> · <a href="?chapter=75#p1161">Ch. 75, p. 1161 (Table 75-15)</a> · apixaban (Eliquis) FDA label, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2f108a771e027a49d0986f2e,mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-cdc9bd78706bb7538460a9ec,mcq-f2071d46927ab12d9f43632b,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-80487577b314a49f9eb9ccb2,mcq-eea29e0984ea5088b834d159,mcq-85190c8c8b3e355b84d145cd">Asked 12x · 2026, 2025, 2024, 2023, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Atrial fibrillation: rate, rhythm, and ablation
+
+- **Epidemiology and geriatric impact:** AF affects nearly **10%** of adults aged **≥65** and approximately **12%** of those aged **>75**, accounting for **15%–20%** of strokes. Individuals with AF are **twice as likely** as age- and sex-matched controls to be hospitalized annually, and AF is linked to **cognitive decline, physical disability, and falls**—often presenting in older adults as falls, delirium, or syncope. Commercial wearables and smartwatches increasingly detect clinically silent AF, though validated cost-effective screening strategies for asymptomatic patients are not yet established.
+- **Progressive AF staging:** Beyond duration categories (paroxysmal, persistent, long-standing persistent, permanent), Ham's highlights a **3-stage progression model**: (1) at risk for AF, (2) atrial-specific risk factors, and (3) diagnosed AF.
+
+**Risk factors for the development of atrial fibrillation**
+
+| Category | Risk factor |
+| --- | --- |
+| **Demographics** | Age |
+| **Demographics** | Male sex |
+| **Demographics** | European ancestry |
+| **Diseases** | Hypertension |
+| **Diseases** | Type 2 diabetes |
+| **Diseases** | History of myocardial infarction |
+| **Diseases** | Valvular heart disease |
+| **Diseases** | Obstructive sleep apnea |
+| **Diseases** | Obesity |
+| **Diseases** | Heart failure |
+| **Diseases** | Diastolic dysfunction |
+| **Diseases** | Coronary artery disease |
+| **Diseases** | Parenchymal lung disease |
+| **Lifestyle factors** | Alcohol use |
+| **Lifestyle factors** | Tobacco use |
+| **Lifestyle factors** | Long-term endurance exercise |
+| **Transient factors** | Postoperative state |
+| **Transient factors** | Cardiothoracic surgery |
+| **Transient factors** | Pulmonary embolism |
+| **Transient factors** | Hyperthyroidism |
+
+**Diagnostic testing for new-onset atrial fibrillation**
+
+| Category | Tests |
+| --- | --- |
+| **Laboratory testing** | CBC, liver function, electrolytes, renal function, TSH, ± troponin |
+| **Radiography** | Chest plain film |
+| **Cardiac studies** | ECG, echocardiogram (structural heart disease and/or thrombus), stress testing, event monitor, electrophysiology studies |
+| **Non-cardiac studies** | Overnight oximetry, sleep study |
+
+- **Rate vs rhythm nuances:** AF with **slow ventricular response** in an older adult may indicate a need to reduce rate-controlling medications or evaluate for a permanent pacemaker. Rate control is generally favored with low symptom burden, longer AF duration, and advanced age (given antiarrhythmic side effects, lower efficacy as AF burden rises, and increased hospitalizations/resource use with antiarrhythmic drugs). <br><br>Conversely, **early rhythm control** (within the first year of diagnosis) may improve cardiovascular mortality and HF hospitalizations and is indicated when reduced quality of life persists or LV function is reduced (to evaluate AF-induced cardiomyopathy). Pulmonary vein isolation (radiofrequency or cryoballoon ablation) remains less established in older patients.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 185, 446–448</p>
+
+### Atrial fibrillation: stroke prevention and anticoagulation
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **CHA₂DS₂-VASc annual stroke rates** | Score 0: **0%**, 1: **1.3%**, 4: **4.0%**, 5: **6.7%**, 6: **9.8%**, 7: **9.6%**, 8: **6.7%**, 9: **15.2%** | Score 0: **0.2%**, 1: **0.6%**, 4: **4.8%**, 5: **7.2%**, 6: **9.7%**, 7: **11.2%**, 8: **10.8%**, 9: **12.2%** (scores 2 and 3 match: 2.2% and 3.2%) |
+| **Warfarin target INR in older adults** | Target INR **2–3** [[p. 1203](?chapter=77#p1203)]. Target **2.5–3.5** for mechanical mitral valves and mechanical aortic valves with AF [[p. 1161](?chapter=75#p1161)]. | States older adults typically require **2–5 mg daily** and lists **2–2.5** as the recommended target INR for patients over 65 |
+| **Warfarin efficacy vs placebo** | States anticoagulant therapy reduces AF stroke risk and mortality without percentages [[p. 1202](?chapter=77#p1202)]. Harrison reports **64%** lower annual stroke risk vs placebo and **37%** vs antiplatelet therapy [p. 1950]. | Cites RCTs showing warfarin lowers stroke and systemic embolism by **67%**, ischemic stroke by **65%**, and all-cause mortality by **26%** vs placebo/control |
+
+**CHA₂DS₂-VASc annual stroke risk: Hazzard vs Ham's (Box 42.7)**
+
+| CHA₂DS₂-VASc score | Hazzard annual stroke risk | Ham's annual stroke risk |
+| --- | --- | --- |
+| **0** | 0% | 0.2% |
+| **1** | 1.3% | 0.6% |
+| **2** | 2.2% | 2.2% |
+| **3** | 3.2% | 3.2% |
+| **4** | 4.0% | 4.8% |
+| **5** | 6.7% | 7.2% |
+| **6** | 9.8% | 9.7% |
+| **7** | 9.6% | 11.2% |
+| **8** | 6.7% | 10.8% |
+| **9** | 15.2% | 12.2% |
+
+- **Anticoagulation cutoffs and non-score risk factors:** Recommend OAC when estimated annual stroke risk is **≥2%/year** (CHA₂DS₂-VASc ≥2 in men, ≥3 in women) and consider OAC at **1% to <2%/year** (score 1 in men, 2 in women) (**LOE A**). Independent stroke risk factors **outside** CHA₂DS₂-VASc include **higher AF burden**, **obesity**, **hypertrophic cardiomyopathy**, **cardiac amyloid**, **poorly controlled hypertension**, and **eGFR <45**.
+- **Evidence in oldest adults (BAFTA and age ≥90):** In the **BAFTA** trial (973 primary-care AF patients aged **≥75**), warfarin reduced thromboembolism by **>50%** compared with aspirin 75 mg. In a 2018 cohort study of adults aged **≥90**, anticoagulation averted **15 strokes per 1,000** patients (**NNT = 67**), with lower ischemic stroke risk, positive net clinical benefit for warfarin, and lower intracranial hemorrhage risk with OACs.
+- **Short device-detected subclinical AF (6–24 hours):** In older adults with **6–24 hours** of asymptomatic AF detected on implanted pacemakers or defibrillators, a recent trial showed OAC lowered stroke risk while increasing bleeding; in a subanalysis, OAC showed the **greatest benefit** in patients with **CHA₂DS₂-VASc >4**.
+- **Bleeding tools, falls, and deprescribing:** **HAS-BLED** and **HEMORR₂HAGES** have modest predictive power and share variables with stroke scores; factors more independently tied to bleeding include **prior bleeding**, **anemia**, and concomitant **NSAIDs** or bleeding-prone medications. Hemorrhage risk is frequently overstated relative to ischemic stroke in frail or fall-prone elders—yet in one study of older adults with **frequent falls**, anticoagulated patients had similar bleeding rates overall but **higher mortality if bleeding occurred (NNH = 7)**. Reassess risks and benefits regularly and consider **deprescribing** in severe frailty, limited life expectancy, or elevated bleeding risk.
+- **DOACs vs stable warfarin and LAA occlusion:** DOACs lower mortality from major bleeding compared with warfarin, though there is no demonstrated clinical benefit to routinely switching older adults who are **stable with therapeutic INRs** on long-term warfarin. **Left atrial appendage occlusion** (e.g., Watchman; **LOE B**) is an option when both stroke and bleeding risks are high.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 185–187, 447–448; <a href="?chapter=77#p1202">Hazzard pp. 1202–1203</a>; <a href="?chapter=75#p1161">Ch. 75, p. 1161 (Table 75-15)</a>; Harrison 22e, p. 1950</p>
+
+</div>
+
 ## Israeli context
 
 **אפיקסבן בפרפור פרוזדורים שאינו מסתמי.** לפי המדריך לרופא של אפיקסבן תרו, מינון המניעה הרגיל הוא 5 מ״ג פעמיים ביום. מפחיתים ל־2.5 מ״ג פעמיים ביום כשמתקיימים לפחות שניים משלושה תנאים: גיל 80 ומעלה, משקל 60 ק״ג ומטה וקריאטינין בסרום 1.5 מ״ג לד״ל ומעלה. באותה התוויה, פינוי קריאטינין של 15–29 מ״ל לדקה מצדיק את המינון המופחת גם בלי שני תנאים. התכשיר אינו מומלץ בפינוי נמוך מ־15 או בדיאליזה. בשחרור יש להסביר למטופל או למטפל כיצד לזהות דימום, מתי לפנות לעזרה ולמה חשוב להציג את כרטיס הבטיחות לפני פעולה פולשנית.
@@ -558,86 +641,3 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Atrial fibrillation: rate, rhythm, and ablation
-
-- **Epidemiology and geriatric impact:** AF affects nearly **10%** of adults aged **≥65** and approximately **12%** of those aged **>75**, accounting for **15%–20%** of strokes. Individuals with AF are **twice as likely** as age- and sex-matched controls to be hospitalized annually, and AF is linked to **cognitive decline, physical disability, and falls**—often presenting in older adults as falls, delirium, or syncope. Commercial wearables and smartwatches increasingly detect clinically silent AF, though validated cost-effective screening strategies for asymptomatic patients are not yet established.
-- **Progressive AF staging:** Beyond duration categories (paroxysmal, persistent, long-standing persistent, permanent), Ham's highlights a **3-stage progression model**: (1) at risk for AF, (2) atrial-specific risk factors, and (3) diagnosed AF.
-
-**Risk factors for the development of atrial fibrillation**
-
-| Category | Risk factor |
-| --- | --- |
-| **Demographics** | Age |
-| **Demographics** | Male sex |
-| **Demographics** | European ancestry |
-| **Diseases** | Hypertension |
-| **Diseases** | Type 2 diabetes |
-| **Diseases** | History of myocardial infarction |
-| **Diseases** | Valvular heart disease |
-| **Diseases** | Obstructive sleep apnea |
-| **Diseases** | Obesity |
-| **Diseases** | Heart failure |
-| **Diseases** | Diastolic dysfunction |
-| **Diseases** | Coronary artery disease |
-| **Diseases** | Parenchymal lung disease |
-| **Lifestyle factors** | Alcohol use |
-| **Lifestyle factors** | Tobacco use |
-| **Lifestyle factors** | Long-term endurance exercise |
-| **Transient factors** | Postoperative state |
-| **Transient factors** | Cardiothoracic surgery |
-| **Transient factors** | Pulmonary embolism |
-| **Transient factors** | Hyperthyroidism |
-
-**Diagnostic testing for new-onset atrial fibrillation**
-
-| Category | Tests |
-| --- | --- |
-| **Laboratory testing** | CBC, liver function, electrolytes, renal function, TSH, ± troponin |
-| **Radiography** | Chest plain film |
-| **Cardiac studies** | ECG, echocardiogram (structural heart disease and/or thrombus), stress testing, event monitor, electrophysiology studies |
-| **Non-cardiac studies** | Overnight oximetry, sleep study |
-
-- **Rate vs rhythm nuances:** AF with **slow ventricular response** in an older adult may indicate a need to reduce rate-controlling medications or evaluate for a permanent pacemaker. Rate control is generally favored with low symptom burden, longer AF duration, and advanced age (given antiarrhythmic side effects, lower efficacy as AF burden rises, and increased hospitalizations/resource use with antiarrhythmic drugs). Conversely, **early rhythm control** (within the first year of diagnosis) may improve cardiovascular mortality and HF hospitalizations and is indicated when reduced quality of life persists or LV function is reduced (to evaluate AF-induced cardiomyopathy). Pulmonary vein isolation (radiofrequency or cryoballoon ablation) remains less established in older patients.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 185, 446–448</p>
-
-### Atrial fibrillation: stroke prevention and anticoagulation
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **CHA₂DS₂-VASc annual stroke rates** | Score 0: **0%**, 1: **1.3%**, 4: **4.0%**, 5: **6.7%**, 6: **9.8%**, 7: **9.6%**, 8: **6.7%**, 9: **15.2%** | Score 0: **0.2%**, 1: **0.6%**, 4: **4.8%**, 5: **7.2%**, 6: **9.7%**, 7: **11.2%**, 8: **10.8%**, 9: **12.2%** (scores 2 and 3 match: 2.2% and 3.2%) |
-| **Warfarin target INR in older adults** | Target INR **2–3** [[p. 1203](?chapter=77#p1203)]. Target **2.5–3.5** for mechanical mitral valves and mechanical aortic valves with AF [[p. 1161](?chapter=75#p1161)]. | States older adults typically require **2–5 mg daily** and lists **2–2.5** as the recommended target INR for patients over 65 |
-| **Warfarin efficacy vs placebo** | States anticoagulant therapy reduces AF stroke risk and mortality without percentages [[p. 1202](?chapter=77#p1202)]. Harrison reports **64%** lower annual stroke risk vs placebo and **37%** vs antiplatelet therapy [p. 1950]. | Cites RCTs showing warfarin lowers stroke and systemic embolism by **67%**, ischemic stroke by **65%**, and all-cause mortality by **26%** vs placebo/control |
-
-**CHA₂DS₂-VASc annual stroke risk: Hazzard vs Ham's (Box 42.7)**
-
-| CHA₂DS₂-VASc score | Hazzard annual stroke risk | Ham's annual stroke risk |
-| --- | --- | --- |
-| **0** | 0% | 0.2% |
-| **1** | 1.3% | 0.6% |
-| **2** | 2.2% | 2.2% |
-| **3** | 3.2% | 3.2% |
-| **4** | 4.0% | 4.8% |
-| **5** | 6.7% | 7.2% |
-| **6** | 9.8% | 9.7% |
-| **7** | 9.6% | 11.2% |
-| **8** | 6.7% | 10.8% |
-| **9** | 15.2% | 12.2% |
-
-- **Anticoagulation cutoffs and non-score risk factors:** Recommend OAC when estimated annual stroke risk is **≥2%/year** (CHA₂DS₂-VASc ≥2 in men, ≥3 in women) and consider OAC at **1% to <2%/year** (score 1 in men, 2 in women) (**LOE A**). Independent stroke risk factors **outside** CHA₂DS₂-VASc include **higher AF burden**, **obesity**, **hypertrophic cardiomyopathy**, **cardiac amyloid**, **poorly controlled hypertension**, and **eGFR <45**.
-- **Evidence in oldest adults (BAFTA and age ≥90):** In the **BAFTA** trial (973 primary-care AF patients aged **≥75**), warfarin reduced thromboembolism by **>50%** compared with aspirin 75 mg. In a 2018 cohort study of adults aged **≥90**, anticoagulation averted **15 strokes per 1,000** patients (**NNT = 67**), with lower ischemic stroke risk, positive net clinical benefit for warfarin, and lower intracranial hemorrhage risk with OACs.
-- **Short device-detected subclinical AF (6–24 hours):** In older adults with **6–24 hours** of asymptomatic AF detected on implanted pacemakers or defibrillators, a recent trial showed OAC lowered stroke risk while increasing bleeding; in a subanalysis, OAC showed the **greatest benefit** in patients with **CHA₂DS₂-VASc >4**.
-- **Bleeding tools, falls, and deprescribing:** **HAS-BLED** and **HEMORR₂HAGES** have modest predictive power and share variables with stroke scores; factors more independently tied to bleeding include **prior bleeding**, **anemia**, and concomitant **NSAIDs** or bleeding-prone medications. Hemorrhage risk is frequently overstated relative to ischemic stroke in frail or fall-prone elders—yet in one study of older adults with **frequent falls**, anticoagulated patients had similar bleeding rates overall but **higher mortality if bleeding occurred (NNH = 7)**. Reassess risks and benefits regularly and consider **deprescribing** in severe frailty, limited life expectancy, or elevated bleeding risk.
-- **DOACs vs stable warfarin and LAA occlusion:** DOACs lower mortality from major bleeding compared with warfarin, though there is no demonstrated clinical benefit to routinely switching older adults who are **stable with therapeutic INRs** on long-term warfarin. **Left atrial appendage occlusion** (e.g., Watchman; **LOE B**) is an option when both stroke and bleeding risks are high.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 185–187, 447–448; <a href="?chapter=77#p1202">Hazzard pp. 1202–1203</a>; <a href="?chapter=75#p1161">Ch. 75, p. 1161 (Table 75-15)</a>; Harrison 22e, p. 1950</p>
-
-</div>

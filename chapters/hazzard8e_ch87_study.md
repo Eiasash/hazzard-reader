@@ -579,136 +579,6 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 <p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84, pp. 1310–1311</a> · ASGE 2020 (neostigmine dosing in the Test yourself card on Ogilvie syndrome).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a106c2e93b7ced5d12e16004,mcq-811bbe2e4f19b983c1f44c2d,mcq-c35e64bb9f1ba0dc91fc878d,mcq-98debcd301b2d91929e937da,mcq-6830feff40ac5bbc0903e834,mcq-4e388b7f6e0adb26bcb83894,mcq-da57058ee45d9336a52750e4,mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-e4acb3e9acd387f3ab55774a,mcq-4aa2c99dfcccf398fd3aa8c9,mcq-a7ce378a3066d828eaecb394,mcq-9569f2b9b5070fcbd3eb7175">Asked 14x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
-## Israeli context
-
-**מניעה בבית.** משרד הבריאות ממליץ לשלב בתפריט דגנים מלאים, קטניות, ירקות ופירות, לשתות מים לאורך היום, לקבוע שגרה של ביקור בשירותים ולהתאים את הפעילות הגופנית ליכולת, בהתייעצות עם רופא. ההמלצה על שתייה מתחשבת בין השאר במזג האוויר ובפעילות. מומלץ להפחית משקאות המכילים קפאין ואלכוהול. אם העצירות נמשכת למרות הצעדים האלה, יש לפנות לרופא המשפחה.
-
-**נאוסטיגמין לעומת מסטינון.** החומר הפעיל בטבליות מסטינון 60 מ״ג הוא פירידוסטיגמין ברומיד, מעכב כולינאסטרז שההתוויה שלו היא מיאסתניה גרביס. התרופה הנזכרת בפרק לטיפול בחסימת מעי גס מדומה שאינה משתפרת בטיפול תומך היא נאוסטיגמין.
-
-<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/digestive-issues/">משרד הבריאות, ״עצירות בגיל השלישי״ (31.12.2023)</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a851795e-b7a8-40c3-9922-5e79d3eb4d92">עלון מסטינון, תיאור והתוויה</a></p>
-
-## Test yourself
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9569f2b9b5070fcbd3eb7175"><span>2020 Q13</span> Overflow diarrhea in dementia: first bedside examination</a> <a class="study-source-link" href="?chapter=87#p1364" aria-label="8e teaching passage, p1364">p1364</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a7ce378a3066d828eaecb394"><span>December 2021 Q41</span> Laxative mechanisms: lactulose vs bisacodyl, senna, and PEG</a> <a class="study-source-link" href="?chapter=87#p1373" aria-label="8e teaching passage, p1373">p1373</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4aa2c99dfcccf398fd3aa8c9"><span>June 2022 Q26</span> Stepwise treatment sequence for acute colonic pseudo-obstruction</a> <a class="study-source-link" href="?chapter=87#p1362" aria-label="8e teaching passage, p1362">p1362</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e4acb3e9acd387f3ab55774a"><span>June 2023 Q30</span> Electrolyte disturbance in postoperative colonic dilatation</a> <a class="study-source-link" href="?chapter=87#p1361" aria-label="exam reference, p1361">p1361</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0b0784b75b4373eb612a632d"><span>June 2023 Q34</span> Oral mineral oil and lipoid pneumonia</a> <a class="study-source-link" href="?chapter=87#p1374" aria-label="exam reference, p1374">p1374</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0b3a1e91eb40ee076419243b"><span>May 2024 Q9</span> Laxative evidence quality: PEG vs psyllium, lactulose, and bisacodyl</a> <a class="study-source-link" href="?chapter=87#p1372" aria-label="exam reference, p1372">p1372</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9ae66d685bd288df1e1dae42"><span>May 2024 Q53</span> Senna and melanosis coli vs other laxative harms</a> <a class="study-source-link" href="?chapter=87#p1374" aria-label="exam reference, p1374">p1374</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-da57058ee45d9336a52750e4"><span>September 2024 Q16</span> Black coffee motility vs constipating medications</a> <a class="study-source-link" href="?chapter=87#p1360" aria-label="exam reference, p1360">p1360</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4e388b7f6e0adb26bcb83894"><span>September 2024 Q52</span> Age-related colonic collagen deposition and pathophysiology</a> <a class="study-source-link" href="?chapter=87#p1356" aria-label="exam reference, p1356">p1356</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6830feff40ac5bbc0903e834"><span>September 2024 Q79</span> Enteric acetylcholine neuron loss and colonic propulsion</a> <a class="study-source-link" href="?chapter=87#p1356" aria-label="exam reference, p1356">p1356</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-98debcd301b2d91929e937da"><span>September 2024 Q93</span> Recognizing postoperative acute colonic pseudo-obstruction</a> <a class="study-source-link" href="?chapter=87#p1362" aria-label="exam reference, p1362">p1362</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c35e64bb9f1ba0dc91fc878d"><span>June 2025 Q20</span> Deprescribing quetiapine in a bedbound patient with fecal loading</a> <a class="study-source-link" href="?chapter=87#p1359" aria-label="exam reference, p1359">p1359</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-811bbe2e4f19b983c1f44c2d"><span>June 2025 Q45</span> Neostigmine (not Mestinon) for persistent acute colonic pseudo-obstruction</a> <a class="study-source-link" href="?chapter=87#p1362" aria-label="exam reference, p1362">p1362</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a106c2e93b7ced5d12e16004"><span>June 2026 Q3</span> Rectal dysmotility vs pelvic floor dyssynergia in prolonged straining</a> <a class="study-source-link" href="?chapter=87#p1358" aria-label="exam reference, p1358">p1358</a></p>
-
-<details class="study-self-check" data-check-key="87s:recall-1"><summary>How do Hazzard's printed functional constipation criteria differ from Rome IV and Rome V?</summary>
-
-<strong>Hazzard's table requires ≥12 weeks in the last 12 months</strong>; Rome IV and V look at the last three months, with onset at least six months earlier; both need two or more of six features on >25% of occasions. (<a href="?chapter=87#p1354">p. 1354</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-2"><summary>How does self-reported constipation prevalence change with age, and does weekly stool frequency fall with normal aging?</summary>
-
-<strong>Constipation prevalence rises in adults ≥65 years [<a href="?chapter=87#p1354">p. 1354</a>].</strong> Community rates reach 26% (women) and 16% (men), rising to 34% and 26% at age 84+ [<a href="?chapter=87#p1354">p. 1354</a>]. Prevalence tends to equalize after age 80 [<a href="?chapter=87#p1355">p. 1355</a>]. Weekly bowel-movement frequency does not change with age, and only 1%–7% report two or fewer bowel movements weekly [<a href="?chapter=87#p1355">p. 1355</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-3"><summary>Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?</summary>
-
-<strong>Left-colonic collagen increases and inhibitory nerve input to the circular smooth muscle declines with age [<a href="?chapter=87#p1356">pp. 1356–1357</a>].</strong> Individuals over age 60 have higher beta-endorphin binding in the gut wall [<a href="?chapter=87#p1357">p. 1357</a>]. This decline in inhibitory junction potentials occurs earlier in women than in men [<a href="?chapter=87#p1357">p. 1357</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-4"><summary>How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?</summary>
-
-<strong>Rectal dysmotility reduces contractions (elicited in only 14% with a history of rectal impaction) with higher compliance and blunted urge, while dyssynergia causes paradoxical contraction or failure to relax the pelvic floor and external anal sphincter [<a href="?chapter=87#p1357">p. 1357</a>].</strong> Anorectal manometry shows &lt;20% relaxation of resting anal sphincter pressure [<a href="?chapter=87#p1358">p. 1358</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-5"><summary>How prolonged is total gut transit time in bedridden or institutionalized older adults with constipation, versus normal?</summary>
-
-<strong>6 to >14 days (bedridden/institutionalized) vs <72 hours normally</strong> (4–9 days in constipated older adults), because severe immobility slows colonic propulsion. (<a href="?chapter=87#p1356">p. 1356</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-6"><summary>Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?</summary>
-
-<strong>Anticholinergics have sole Level 1 evidence [<a href="?chapter=87#p1358">p. 1358</a>].</strong> In young healthy volunteers, black coffee boosts motility within 4 minutes unlike hot water [<a href="?chapter=87#p1360">p. 1360</a>] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [<a href="?chapter=87#p1359">p. 1359</a>]. Iron sulfate above 325 mg daily does not substantially increase absorption in older adults and may increase GI side effects [<a href="?chapter=87#p1359">p. 1359</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-7"><summary>What is the first bedside examination for watery leakage in dementia, and what if the rectum is empty?</summary>
-
-<strong>Perform a digital rectal exam first to detect rectal impaction [<a href="?chapter=87#p1364">p. 1364</a>].</strong> If the rectum is empty with suspected constipation, obtain a plain abdominal radiograph [<a href="?chapter=87#p1365">p. 1365</a>]. Overflow explained 52% of long-standing nursing-home fecal incontinence [<a href="?chapter=87#p1361">p. 1361</a>]. Adherent enema and lactulose regimens resolved overflow in 94% of residents [<a href="?chapter=87#p1361">p. 1361</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-8"><summary>What percentage of Parkinson disease patients meet Rome criteria for constipation, versus age-matched controls?</summary>
-
-<strong>59% versus 21% of controls</strong>, because pelvic dyssynergia affects 60% and prodromal constipation may precede motor signs by 10–20 years. (<a href="?chapter=87#p1360">p. 1360</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-9"><summary>Why must metoclopramide be time-limited in older adults, and how does Hazzard compare with current boxed-warning guidance?</summary>
-
-<strong>Hazzard avoids continuous use beyond 12 weeks because of tardive dyskinesia</strong>, with drug holidays or a lower dose where possible; the boxed warning now limits total use to 12 weeks, and a holiday does not reset it. (<a href="?chapter=87#p1361">p. 1361</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-10"><summary>How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?</summary>
-
-<strong>Diagnose at cecal ≥10 cm</strong> [<a href="?chapter=87#p1362">p. 1362</a>]. Megacolon in mechanical obstruction is ≥12 cm [<a href="?chapter=84#p1310">p. 1310</a>]. Chronic dilatation is >6.5 cm [<a href="?chapter=87#p1365">p. 1365</a>]. Treat with NPO/flatus/K+/Mg2+, <strong>neostigmine 1–2 mg IV or SC</strong> [<a href="?chapter=84#p1311">p. 1311</a>], endoscopy, PEG. ASGE: neostigmine 2 mg over 3–5 min with cardiovascular monitoring. Keep atropine immediately available for bradycardia. Mestinon is pyridostigmine.
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-11"><summary>What postvoid residual (PVR) cutoff and relative risk link constipation to urinary retention in hospitalized older women?</summary>
-
-<strong>PVR >100 mL and 4-fold retention risk</strong> in hospitalized women ≥65; 4 months of constipation therapy lowered mean PVR from 85 to 30 mL. (<a href="?chapter=87#p1362">p. 1362</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-12"><summary>What are the normal transit and balloon expulsion cutoffs, and when is colonoscopy indicated in constipation?</summary>
-
-<strong>≤5/24 markers day 5 (scintigraphy 48 h), balloon 1–5 min; colonoscopy for alarms</strong> (2% vs 12% bleeding cancer ≥80; avoid sodium phosphate in CKD). [<a href="?chapter=87#p1368">p. 1368</a>, <a href="?chapter=87#p1365">1365</a>]
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-13"><summary>Which laxative has the highest evidence grade, and what signature harms match senna, mineral oil, and bisacodyl?</summary>
-
-<strong>Polyethylene glycol (PEG) has Level 1 evidence [<a href="?chapter=87#p1372">p. 1372</a>].</strong> Lactulose and psyllium have Level 2 evidence [<a href="?chapter=87#p1372">p. 1372</a>]. Bisacodyl causes abdominal cramps, incontinence, and rectal burning with daily suppository use [<a href="?chapter=87#p1373">p. 1373</a>]. Senna causes melanosis coli, and oral mineral oil risks lipid pneumonia [<a href="?chapter=87#p1374">p. 1374</a>]. Avoid oral mineral oil in older adults because of aspiration risk (American Geriatrics Society Beers Criteria).
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-14"><summary>What daily fiber intake does Hazzard recommend, and what fluid volume enhanced fiber in trials?</summary>
-
-<strong>Target 20–35 g/day fiber (start 3–4 g/day) and 1.5–2 L/day fluid</strong> in 18–50-year RCTs; two 240-mL drinks/day for 5 weeks helped frail nursing-home residents. (<a href="?chapter=87#p1370">p. 1370</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="87s:recall-15"><summary>Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?</summary>
-
-<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: Hazzard lists naldemedine, naloxegol, alvimopan, and methylnaltrexone) [<a href="?chapter=87#p1378">p. 1378</a>]. Alvimopan is not a treatment for chronic opioid-induced constipation.
-
-</details>
-
-<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 
@@ -856,3 +726,133 @@ no: Trial bulk fiber (titrate weekly, drink 30 mL/kg/day, and space 1 h before o
 <p class="section-sources">Sources: Ham's 8e, pp. 204–206, 477</p>
 
 </div>
+
+## Israeli context
+
+**מניעה בבית.** משרד הבריאות ממליץ לשלב בתפריט דגנים מלאים, קטניות, ירקות ופירות, לשתות מים לאורך היום, לקבוע שגרה של ביקור בשירותים ולהתאים את הפעילות הגופנית ליכולת, בהתייעצות עם רופא. ההמלצה על שתייה מתחשבת בין השאר במזג האוויר ובפעילות. מומלץ להפחית משקאות המכילים קפאין ואלכוהול. אם העצירות נמשכת למרות הצעדים האלה, יש לפנות לרופא המשפחה.
+
+**נאוסטיגמין לעומת מסטינון.** החומר הפעיל בטבליות מסטינון 60 מ״ג הוא פירידוסטיגמין ברומיד, מעכב כולינאסטרז שההתוויה שלו היא מיאסתניה גרביס. התרופה הנזכרת בפרק לטיפול בחסימת מעי גס מדומה שאינה משתפרת בטיפול תומך היא נאוסטיגמין.
+
+<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/digestive-issues/">משרד הבריאות, ״עצירות בגיל השלישי״ (31.12.2023)</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a851795e-b7a8-40c3-9922-5e79d3eb4d92">עלון מסטינון, תיאור והתוויה</a></p>
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9569f2b9b5070fcbd3eb7175"><span>2020 Q13</span> Overflow diarrhea in dementia: first bedside examination</a> <a class="study-source-link" href="?chapter=87#p1364" aria-label="8e teaching passage, p1364">p1364</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a7ce378a3066d828eaecb394"><span>December 2021 Q41</span> Laxative mechanisms: lactulose vs bisacodyl, senna, and PEG</a> <a class="study-source-link" href="?chapter=87#p1373" aria-label="8e teaching passage, p1373">p1373</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4aa2c99dfcccf398fd3aa8c9"><span>June 2022 Q26</span> Stepwise treatment sequence for acute colonic pseudo-obstruction</a> <a class="study-source-link" href="?chapter=87#p1362" aria-label="8e teaching passage, p1362">p1362</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e4acb3e9acd387f3ab55774a"><span>June 2023 Q30</span> Electrolyte disturbance in postoperative colonic dilatation</a> <a class="study-source-link" href="?chapter=87#p1361" aria-label="exam reference, p1361">p1361</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0b0784b75b4373eb612a632d"><span>June 2023 Q34</span> Oral mineral oil and lipoid pneumonia</a> <a class="study-source-link" href="?chapter=87#p1374" aria-label="exam reference, p1374">p1374</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0b3a1e91eb40ee076419243b"><span>May 2024 Q9</span> Laxative evidence quality: PEG vs psyllium, lactulose, and bisacodyl</a> <a class="study-source-link" href="?chapter=87#p1372" aria-label="exam reference, p1372">p1372</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9ae66d685bd288df1e1dae42"><span>May 2024 Q53</span> Senna and melanosis coli vs other laxative harms</a> <a class="study-source-link" href="?chapter=87#p1374" aria-label="exam reference, p1374">p1374</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-da57058ee45d9336a52750e4"><span>September 2024 Q16</span> Black coffee motility vs constipating medications</a> <a class="study-source-link" href="?chapter=87#p1360" aria-label="exam reference, p1360">p1360</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4e388b7f6e0adb26bcb83894"><span>September 2024 Q52</span> Age-related colonic collagen deposition and pathophysiology</a> <a class="study-source-link" href="?chapter=87#p1356" aria-label="exam reference, p1356">p1356</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6830feff40ac5bbc0903e834"><span>September 2024 Q79</span> Enteric acetylcholine neuron loss and colonic propulsion</a> <a class="study-source-link" href="?chapter=87#p1356" aria-label="exam reference, p1356">p1356</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-98debcd301b2d91929e937da"><span>September 2024 Q93</span> Recognizing postoperative acute colonic pseudo-obstruction</a> <a class="study-source-link" href="?chapter=87#p1362" aria-label="exam reference, p1362">p1362</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c35e64bb9f1ba0dc91fc878d"><span>June 2025 Q20</span> Deprescribing quetiapine in a bedbound patient with fecal loading</a> <a class="study-source-link" href="?chapter=87#p1359" aria-label="exam reference, p1359">p1359</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-811bbe2e4f19b983c1f44c2d"><span>June 2025 Q45</span> Neostigmine (not Mestinon) for persistent acute colonic pseudo-obstruction</a> <a class="study-source-link" href="?chapter=87#p1362" aria-label="exam reference, p1362">p1362</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a106c2e93b7ced5d12e16004"><span>June 2026 Q3</span> Rectal dysmotility vs pelvic floor dyssynergia in prolonged straining</a> <a class="study-source-link" href="?chapter=87#p1358" aria-label="exam reference, p1358">p1358</a></p>
+
+<details class="study-self-check" data-check-key="87s:recall-1"><summary>How do Hazzard's printed functional constipation criteria differ from Rome IV and Rome V?</summary>
+
+<strong>Hazzard's table requires ≥12 weeks in the last 12 months</strong>; Rome IV and V look at the last three months, with onset at least six months earlier; both need two or more of six features on >25% of occasions. (<a href="?chapter=87#p1354">p. 1354</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-2"><summary>How does self-reported constipation prevalence change with age, and does weekly stool frequency fall with normal aging?</summary>
+
+<strong>Constipation prevalence rises in adults ≥65 years [<a href="?chapter=87#p1354">p. 1354</a>].</strong> Community rates reach 26% (women) and 16% (men), rising to 34% and 26% at age 84+ [<a href="?chapter=87#p1354">p. 1354</a>]. Prevalence tends to equalize after age 80 [<a href="?chapter=87#p1355">p. 1355</a>]. Weekly bowel-movement frequency does not change with age, and only 1%–7% report two or fewer bowel movements weekly [<a href="?chapter=87#p1355">p. 1355</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-3"><summary>Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?</summary>
+
+<strong>Left-colonic collagen increases and inhibitory nerve input to the circular smooth muscle declines with age [<a href="?chapter=87#p1356">pp. 1356–1357</a>].</strong> Individuals over age 60 have higher beta-endorphin binding in the gut wall [<a href="?chapter=87#p1357">p. 1357</a>]. This decline in inhibitory junction potentials occurs earlier in women than in men [<a href="?chapter=87#p1357">p. 1357</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-4"><summary>How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?</summary>
+
+<strong>Rectal dysmotility reduces contractions (elicited in only 14% with a history of rectal impaction) with higher compliance and blunted urge, while dyssynergia causes paradoxical contraction or failure to relax the pelvic floor and external anal sphincter [<a href="?chapter=87#p1357">p. 1357</a>].</strong> Anorectal manometry shows &lt;20% relaxation of resting anal sphincter pressure [<a href="?chapter=87#p1358">p. 1358</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-5"><summary>How prolonged is total gut transit time in bedridden or institutionalized older adults with constipation, versus normal?</summary>
+
+<strong>6 to >14 days (bedridden/institutionalized) vs <72 hours normally</strong> (4–9 days in constipated older adults), because severe immobility slows colonic propulsion. (<a href="?chapter=87#p1356">p. 1356</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-6"><summary>Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?</summary>
+
+<strong>Anticholinergics have sole Level 1 evidence [<a href="?chapter=87#p1358">p. 1358</a>].</strong> In young healthy volunteers, black coffee boosts motility within 4 minutes unlike hot water [<a href="?chapter=87#p1360">p. 1360</a>] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [<a href="?chapter=87#p1359">p. 1359</a>]. Iron sulfate above 325 mg daily does not substantially increase absorption in older adults and may increase GI side effects [<a href="?chapter=87#p1359">p. 1359</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-7"><summary>What is the first bedside examination for watery leakage in dementia, and what if the rectum is empty?</summary>
+
+<strong>Perform a digital rectal exam first to detect rectal impaction [<a href="?chapter=87#p1364">p. 1364</a>].</strong> If the rectum is empty with suspected constipation, obtain a plain abdominal radiograph [<a href="?chapter=87#p1365">p. 1365</a>]. Overflow explained 52% of long-standing nursing-home fecal incontinence [<a href="?chapter=87#p1361">p. 1361</a>]. Adherent enema and lactulose regimens resolved overflow in 94% of residents [<a href="?chapter=87#p1361">p. 1361</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-8"><summary>What percentage of Parkinson disease patients meet Rome criteria for constipation, versus age-matched controls?</summary>
+
+<strong>59% versus 21% of controls</strong>, because pelvic dyssynergia affects 60% and prodromal constipation may precede motor signs by 10–20 years. (<a href="?chapter=87#p1360">p. 1360</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-9"><summary>Why must metoclopramide be time-limited in older adults, and how does Hazzard compare with current boxed-warning guidance?</summary>
+
+<strong>Hazzard avoids continuous use beyond 12 weeks because of tardive dyskinesia</strong>, with drug holidays or a lower dose where possible; the boxed warning now limits total use to 12 weeks, and a holiday does not reset it. (<a href="?chapter=87#p1361">p. 1361</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-10"><summary>How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?</summary>
+
+<strong>Diagnose at cecal ≥10 cm</strong> [<a href="?chapter=87#p1362">p. 1362</a>]. Megacolon in mechanical obstruction is ≥12 cm [<a href="?chapter=84#p1310">p. 1310</a>]. Chronic dilatation is >6.5 cm [<a href="?chapter=87#p1365">p. 1365</a>]. Treat with NPO/flatus/K+/Mg2+, <strong>neostigmine 1–2 mg IV or SC</strong> [<a href="?chapter=84#p1311">p. 1311</a>], endoscopy, PEG. ASGE: neostigmine 2 mg over 3–5 min with cardiovascular monitoring. Keep atropine immediately available for bradycardia. Mestinon is pyridostigmine.
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-11"><summary>What postvoid residual (PVR) cutoff and relative risk link constipation to urinary retention in hospitalized older women?</summary>
+
+<strong>PVR >100 mL and 4-fold retention risk</strong> in hospitalized women ≥65; 4 months of constipation therapy lowered mean PVR from 85 to 30 mL. (<a href="?chapter=87#p1362">p. 1362</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-12"><summary>What are the normal transit and balloon expulsion cutoffs, and when is colonoscopy indicated in constipation?</summary>
+
+<strong>≤5/24 markers day 5 (scintigraphy 48 h), balloon 1–5 min; colonoscopy for alarms</strong> (2% vs 12% bleeding cancer ≥80; avoid sodium phosphate in CKD). [<a href="?chapter=87#p1368">p. 1368</a>, <a href="?chapter=87#p1365">1365</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-13"><summary>Which laxative has the highest evidence grade, and what signature harms match senna, mineral oil, and bisacodyl?</summary>
+
+<strong>Polyethylene glycol (PEG) has Level 1 evidence [<a href="?chapter=87#p1372">p. 1372</a>].</strong> Lactulose and psyllium have Level 2 evidence [<a href="?chapter=87#p1372">p. 1372</a>]. Bisacodyl causes abdominal cramps, incontinence, and rectal burning with daily suppository use [<a href="?chapter=87#p1373">p. 1373</a>]. Senna causes melanosis coli, and oral mineral oil risks lipid pneumonia [<a href="?chapter=87#p1374">p. 1374</a>]. Avoid oral mineral oil in older adults because of aspiration risk (American Geriatrics Society Beers Criteria).
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-14"><summary>What daily fiber intake does Hazzard recommend, and what fluid volume enhanced fiber in trials?</summary>
+
+<strong>Target 20–35 g/day fiber (start 3–4 g/day) and 1.5–2 L/day fluid</strong> in 18–50-year RCTs; two 240-mL drinks/day for 5 weeks helped frail nursing-home residents. (<a href="?chapter=87#p1370">p. 1370</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="87s:recall-15"><summary>Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?</summary>
+
+<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: Hazzard lists naldemedine, naloxegol, alvimopan, and methylnaltrexone) [<a href="?chapter=87#p1378">p. 1378</a>]. Alvimopan is not a treatment for chronic opioid-induced constipation.
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

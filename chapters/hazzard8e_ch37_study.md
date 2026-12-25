@@ -2,7 +2,7 @@
 
 # Sexuality, Sexual Function, and the Aging Man
 
-Sexuality remains a core component of quality of life into late life, yet clinical communication lags far behind patient interest: in a large sample study, 70% of adults viewed sexual matters as an appropriate topic for a general clinician or geriatrician, whereas sexual problems appeared in fewer than 2% of primary care notes (<a href="?chapter=37#p547">p. 547</a>). Evaluating an older man's sexual health starts by separating expected age-related slowing from treatable dysfunction, recognizing new erectile dysfunction (ED) under age 70 as a vascular warning sign, checking reversible systemic and medication causes before prescribing direct therapy, and restricting testosterone replacement strictly to men with confirmed symptomatic hypogonadism.
+Sexuality remains a core component of quality of life into late life, yet clinical communication lags far behind patient interest: in a large sample study, 70% of adults viewed sexual matters as an appropriate topic for a general clinician or geriatrician, whereas sexual problems appeared in fewer than 2% of primary care notes (<a href="?chapter=37#p547">p. 547</a>). <br><br>Evaluating an older man's sexual health starts by separating expected age-related slowing from treatable dysfunction, recognizing new erectile dysfunction (ED) under age 70 as a vascular warning sign, checking reversible systemic and medication causes before prescribing direct therapy, and restricting testosterone replacement strictly to men with confirmed symptomatic hypogonadism.
 
 ## Sexuality, sexual physiology, and aging men
 
@@ -243,6 +243,74 @@ In a later, larger trial in men with cardiovascular disease or high risk, testos
 
 <p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a>; TRAVERSE trial (Lincoff et al., 2023); <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (Snyder et al., 2024)</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Sexuality, sexual physiology, and aging men
+
+- **Longitudinal cohort patterns (ELSA):** In the English Longitudinal Study of Ageing (>6,200 adults aged 50–90), **39%** of sexually active men reported erectile dysfunction (ED), and unlike women, men became more concerned about sexual health as they aged. Erectile problems increase **10-fold** as men enter their sixties, yet erectile failure reflects age-associated disease or treatment rather than healthy aging itself.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 286–287</p>
+
+### Categories and etiologies of erectile dysfunction
+
+- **Primary care prevalence and IIEF-5 grading:** In a convenience sample of male primary care patients, ED affected **40%–60%** by age 70, most of whom had never discussed it with their clinician. The **IIEF-5** grades severity across five domains (erectile function, orgasmic function, sexual desire, intercourse satisfaction, overall satisfaction): **1–7** severe ED, **8–11** moderate ED, **12–16** mild–moderate ED, **17–21** mild ED, and **22–25** no ED.
+- **Medication burden and antihypertensive hierarchy:** Medication adverse effects may account for up to **25%** of all ED cases. Among antihypertensives, **clonidine** and **spironolactone** carry higher ED incidence, whereas **ACE inhibitors** and **ARBs** carry lower rates. Additional culprits beyond Hazzard's list include **antipsychotics** (typical and atypical), **fibrates** (and possibly statins), **acid-suppressing drugs** (**cimetidine**, **omeprazole**), and over-the-counter **antihistamines**.
+- **Endocrine share and psychogenic terminology:** Fewer than **5%** of ED cases are caused by endocrine disorders (hypogonadism, hypothyroidism, hyperprolactinemia). Psychogenic ED correlates inversely with age, and what was formerly termed widower syndrome is now framed under **prolonged grief disorder (PGD)**.
+
+<p class="section-sources">Sources: Ham's 8e, p. 287</p>
+
+### Evaluation and treatments for erectile dysfunction
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **PDE-5 inhibitor efficacy** | All four oral PDE-5 inhibitors have similar **45%–90%** efficacy | **67%–89%** achieve sufficient rigidity overall; a 2021 network meta-analysis found **avanafil less effective** than sildenafil or tadalafil |
+
+- **Bedside history and physical clues to ED etiology:**
+  - **Sudden onset + preserved sleep-associated or masturbation erections:** points to a **psychogenic** cause.
+  - **Sudden onset + absent sleep and masturbation erections:** investigate a temporal link to a **new medication**.
+  - **Gradual onset + loss of libido:** suggests **hypogonadism** (look for small testes or gynecomastia).
+  - **Gradual onset + intact libido (most common):** suggests **vascular** (femoral bruit, diminished/absent pedal pulses; penile plaques in Peyronie disease for venous leak) or **neurogenic** disease (orthostatic hypotension, absent **bulbocavernosus reflex**).
+- **At-home PDE-5 trial and dosing strategy:** An at-home trial of low-dose sildenafil (**25–50 mg**) or vardenafil (**5–10 mg**) serves as both first-line evaluation and therapy in suspected neurogenic ED; inadequate response suggests vasculogenic ED, which may respond to escalating to sildenafil **100 mg** or vardenafil **20 mg**. Because daily regimens cost more and as-needed dosing acts quickly, **as-needed dosing** is preferable for most patients. Penile Doppler ultrasound, dynamic cavernosometry, and arteriography are rarely needed in older men.
+- **PDE-5 class interactions and ocular adverse effects:** In addition to nitrate contraindication and additive α-blocker hypotension, **potent CYP3A4 inhibitors** slow PDE-5 inhibitor metabolism and raise toxicity risk. Beyond blue haze/photophobia, reported ocular adverse effects include ocular surface abnormalities, elevated intraocular pressure/glaucoma, uveitis, non-arteritic anterior ischemic optic neuropathy (NAION), chorioretinopathy, retinal occlusion, and visual field changes.
+
+**Treatment options for erectile dysfunction**
+
+| Intervention | Route | Onset | Duration | Typical dose | Adverse effects / comments |
+| --- | --- | --- | --- | --- | --- |
+| **Sildenafil** (empty stomach; LOE A) | Oral | 60 min | 4 h | 25–100 mg | Photophobia, blurred vision |
+| **Vardenafil** (empty stomach; LOE A) | Oral | 45 min | 4 h | 5–20 mg | Avoid with QT prolongation and class IA/III antiarrhythmics |
+| **Tadalafil** (LOE A) | Oral | 45–60 min | 24–36 h | 5–20 mg | More effective in complete ED; myalgia, limb pain |
+| **Avanafil** (LOE A) | Oral | 30 min | 5 h | 100 mg | Avoid in severe renal or hepatic impairment; less effective |
+| **Alprostadil** (LOE B) | Intracavernosal | 10 min | 40–60 min | 5–20 mcg | Prolonged erection, pain, fibrosis; only approved single agent |
+| **Combination therapy** (LOE B) | Intracavernosal | 10 min | 30–60 min | Various | Alprostadil, papaverine, phentolamine, and/or atropine; prolonged erection, fibrosis, ecchymosis |
+| **Alprostadil** (LOE B) | Intraurethral | 10–15 min | 60–80 min | 250–1000 mcg | Penile pain or burning, perineal throbbing, partner burning, hypotension |
+| **Vacuum device** (LOE B) | External | <5 min | 30 min | — | Petechiae, bruising, painful ejaculation; requires substantial manual dexterity |
+| **Penile prosthesis** (LOE B) | Surgical | — | Median 20 yrs | — | Infection, erosion, mechanical failure |
+| **Sex therapy** (LOE B) | Counseling | Weeks | Years | Weekly | Anxiety; cognitive-behavioral therapy with partner involvement |
+
+- **Non-oral therapy nuances:** Both intraurethral and intracavernosal therapies require careful instruction and **in-office titration**. Vacuum devices are effective across psychogenic, neurogenic, arteriogenic, and venogenic ED but require substantial manual dexterity. Penile prostheses come in three types with **≥74%** satisfaction overall: malleable (**74%** satisfaction), two-piece inflatable (e.g., Ambicor; **90%** satisfaction and more frequent use than malleable), and three-piece inflatable (fluid reservoir, intrascrotal pump, intracavernosal cylinders; **90%–95%** satisfaction).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 288–289, 292</p>
+
+### Testosterone, hypogonadism, and male sexual function
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Morning total testosterone cutoff** | Cites trial cutoffs of **≤300 ng/dL** (meta-analysis), **<275 ng/dL** (Testosterone Trials), and **<10.5 nmol/L** (EMAS) | Morning fasting total testosterone **<264 ng/dL** remaining <264 ng/dL on **1–2 repeat tests** suggests hypogonadism |
+
+- **Androgen role, target level, and monitoring:** Even men with castrate testosterone levels can attain erections from vigorous direct penile stimulation, whereas fantasy-driven erections and **libido** are more androgen-dependent—so measure testosterone primarily when low libido is present. Replacement formulations include intramuscular injections (testosterone enanthate or cypionate) and transdermal patches or gels, dosed to a mid-normal serum level of about **450 ng/dL**. <br><br>Obtain a **baseline PSA** before therapy; because elevations in **PSA or hematocrit** typically appear within the **first 6 months**, monitor both **every 3 months during the first year** while watching for polycythemia, prostate enlargement, and fluid retention.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 287, 289</p>
+
+</div>
+
 ## Israeli context
 
 משרד הבריאות מדגיש כי מיניות ואינטימיות נמשכות לאורך כל החיים ואינן נפסקות בגיל השלישי, וכי את הקשיים בתפקוד המיני ניתן לחלק לשלוש קבוצות עיקריות: שינויים פיזיים, קשיים רגשיים, וקשיים הקשורים למחלות רקע (כגון טרשת עורקים, יתר לחץ דם ודיכאון) או לתופעות לוואי של תרופות קבועות. מומלץ לברר את הנושא עם רופא או רופאת המשפחה, ולפני נטילת תרופות מרשם לזקפה להיוועץ ברופא המכיר את מחלות הרקע והטיפול הקבוע ([משרד הבריאות, מיניות בגיל השלישי, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/)).
@@ -340,71 +408,3 @@ In a later, larger trial in men with cardiovascular disease or high risk, testos
 <strong>Symptoms plus low morning testosterone on at least two occasions</strong> (<a href="?chapter=37#p552">p. 552</a>). Check cancer history, prostate findings, hematocrit, severe untreated sleep apnea, heart failure, recent vascular events, thrombophilia and fertility plans. A baseline hematocrit of 48–50% needs assessment. Do not start at 54% or higher (Maccabi and EAU, 2026).
 
 </details>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Sexuality, sexual physiology, and aging men
-
-- **Longitudinal cohort patterns (ELSA):** In the English Longitudinal Study of Ageing (>6,200 adults aged 50–90), **39%** of sexually active men reported erectile dysfunction (ED), and unlike women, men became more concerned about sexual health as they aged. Erectile problems increase **10-fold** as men enter their sixties, yet erectile failure reflects age-associated disease or treatment rather than healthy aging itself.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 286–287</p>
-
-### Categories and etiologies of erectile dysfunction
-
-- **Primary care prevalence and IIEF-5 grading:** In a convenience sample of male primary care patients, ED affected **40%–60%** by age 70, most of whom had never discussed it with their clinician. The **IIEF-5** grades severity across five domains (erectile function, orgasmic function, sexual desire, intercourse satisfaction, overall satisfaction): **1–7** severe ED, **8–11** moderate ED, **12–16** mild–moderate ED, **17–21** mild ED, and **22–25** no ED.
-- **Medication burden and antihypertensive hierarchy:** Medication adverse effects may account for up to **25%** of all ED cases. Among antihypertensives, **clonidine** and **spironolactone** carry higher ED incidence, whereas **ACE inhibitors** and **ARBs** carry lower rates. Additional culprits beyond Hazzard's list include **antipsychotics** (typical and atypical), **fibrates** (and possibly statins), **acid-suppressing drugs** (**cimetidine**, **omeprazole**), and over-the-counter **antihistamines**.
-- **Endocrine share and psychogenic terminology:** Fewer than **5%** of ED cases are caused by endocrine disorders (hypogonadism, hypothyroidism, hyperprolactinemia). Psychogenic ED correlates inversely with age, and what was formerly termed widower syndrome is now framed under **prolonged grief disorder (PGD)**.
-
-<p class="section-sources">Sources: Ham's 8e, p. 287</p>
-
-### Evaluation and treatments for erectile dysfunction
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **PDE-5 inhibitor efficacy** | All four oral PDE-5 inhibitors have similar **45%–90%** efficacy | **67%–89%** achieve sufficient rigidity overall; a 2021 network meta-analysis found **avanafil less effective** than sildenafil or tadalafil |
-
-- **Bedside history and physical clues to ED etiology:**
-  - **Sudden onset + preserved sleep-associated or masturbation erections:** points to a **psychogenic** cause.
-  - **Sudden onset + absent sleep and masturbation erections:** investigate a temporal link to a **new medication**.
-  - **Gradual onset + loss of libido:** suggests **hypogonadism** (look for small testes or gynecomastia).
-  - **Gradual onset + intact libido (most common):** suggests **vascular** (femoral bruit, diminished/absent pedal pulses; penile plaques in Peyronie disease for venous leak) or **neurogenic** disease (orthostatic hypotension, absent **bulbocavernosus reflex**).
-- **At-home PDE-5 trial and dosing strategy:** An at-home trial of low-dose sildenafil (**25–50 mg**) or vardenafil (**5–10 mg**) serves as both first-line evaluation and therapy in suspected neurogenic ED; inadequate response suggests vasculogenic ED, which may respond to escalating to sildenafil **100 mg** or vardenafil **20 mg**. Because daily regimens cost more and as-needed dosing acts quickly, **as-needed dosing** is preferable for most patients. Penile Doppler ultrasound, dynamic cavernosometry, and arteriography are rarely needed in older men.
-- **PDE-5 class interactions and ocular adverse effects:** In addition to nitrate contraindication and additive α-blocker hypotension, **potent CYP3A4 inhibitors** slow PDE-5 inhibitor metabolism and raise toxicity risk. Beyond blue haze/photophobia, reported ocular adverse effects include ocular surface abnormalities, elevated intraocular pressure/glaucoma, uveitis, non-arteritic anterior ischemic optic neuropathy (NAION), chorioretinopathy, retinal occlusion, and visual field changes.
-
-**Treatment options for erectile dysfunction**
-
-| Intervention | Route | Onset | Duration | Typical dose | Adverse effects / comments |
-| --- | --- | --- | --- | --- | --- |
-| **Sildenafil** (empty stomach; LOE A) | Oral | 60 min | 4 h | 25–100 mg | Photophobia, blurred vision |
-| **Vardenafil** (empty stomach; LOE A) | Oral | 45 min | 4 h | 5–20 mg | Avoid with QT prolongation and class IA/III antiarrhythmics |
-| **Tadalafil** (LOE A) | Oral | 45–60 min | 24–36 h | 5–20 mg | More effective in complete ED; myalgia, limb pain |
-| **Avanafil** (LOE A) | Oral | 30 min | 5 h | 100 mg | Avoid in severe renal or hepatic impairment; less effective |
-| **Alprostadil** (LOE B) | Intracavernosal | 10 min | 40–60 min | 5–20 mcg | Prolonged erection, pain, fibrosis; only approved single agent |
-| **Combination therapy** (LOE B) | Intracavernosal | 10 min | 30–60 min | Various | Alprostadil, papaverine, phentolamine, and/or atropine; prolonged erection, fibrosis, ecchymosis |
-| **Alprostadil** (LOE B) | Intraurethral | 10–15 min | 60–80 min | 250–1000 mcg | Penile pain or burning, perineal throbbing, partner burning, hypotension |
-| **Vacuum device** (LOE B) | External | <5 min | 30 min | — | Petechiae, bruising, painful ejaculation; requires substantial manual dexterity |
-| **Penile prosthesis** (LOE B) | Surgical | — | Median 20 yrs | — | Infection, erosion, mechanical failure |
-| **Sex therapy** (LOE B) | Counseling | Weeks | Years | Weekly | Anxiety; cognitive-behavioral therapy with partner involvement |
-
-- **Non-oral therapy nuances:** Both intraurethral and intracavernosal therapies require careful instruction and **in-office titration**. Vacuum devices are effective across psychogenic, neurogenic, arteriogenic, and venogenic ED but require substantial manual dexterity. Penile prostheses come in three types with **≥74%** satisfaction overall: malleable (**74%** satisfaction), two-piece inflatable (e.g., Ambicor; **90%** satisfaction and more frequent use than malleable), and three-piece inflatable (fluid reservoir, intrascrotal pump, intracavernosal cylinders; **90%–95%** satisfaction).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 288–289, 292</p>
-
-### Testosterone, hypogonadism, and male sexual function
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Morning total testosterone cutoff** | Cites trial cutoffs of **≤300 ng/dL** (meta-analysis), **<275 ng/dL** (Testosterone Trials), and **<10.5 nmol/L** (EMAS) | Morning fasting total testosterone **<264 ng/dL** remaining <264 ng/dL on **1–2 repeat tests** suggests hypogonadism |
-
-- **Androgen role, target level, and monitoring:** Even men with castrate testosterone levels can attain erections from vigorous direct penile stimulation, whereas fantasy-driven erections and **libido** are more androgen-dependent—so measure testosterone primarily when low libido is present. Replacement formulations include intramuscular injections (testosterone enanthate or cypionate) and transdermal patches or gels, dosed to a mid-normal serum level of about **450 ng/dL**. Obtain a **baseline PSA** before therapy; because elevations in **PSA or hematocrit** typically appear within the **first 6 months**, monitor both **every 3 months during the first year** while watching for polycythemia, prostate enlargement, and fluid retention.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 287, 289</p>
-
-</div>

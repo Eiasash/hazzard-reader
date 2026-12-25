@@ -444,122 +444,6 @@ Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids,
 <p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–676</a> · <a href="?chapter=45#p667">Table 45-1</a> · <a href="?chapter=45#p674">Figure 45-1</a> · <a href="?chapter=45#p676">Figure 45-2</a> · Harrison 22e, p. 164 · AAO-HNS BPPV guideline, 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-b83da14732e3306ed9970cce,mcq-66fec28ab46cb543ad7d9cf3,mcq-10be7c951b2f4755be8289f0,mcq-7e29198920ca95a14795d359,mcq-34ff8f5428c6552af1c3341b,mcq-96ca17572f1dc65de0f78ebe,mcq-1dfbf73e2dc873a06712d01b">Asked 9x · 2026, 2024, 2023, 2022, 2021</a></p>
 
-## Israeli context
-
-**קימה מהמיטה ומניעת נפילות.** משרד הבריאות ממליץ לעבור תחילה לישיבה על שפת המיטה ורק אחר כך לעמוד. אם מופיעה סחרחורת, ממתינים עד שתחלוף לפני שמתחילים ללכת. מומלץ להימנע ממקלחת חמה מאוד ולהתאים את השתייה להנחיות הרפואיות האישיות.
-
-**סקירת תרופות אחרי נפילה.** עוברים עם הרופא המטפל או הרוקח על הרשימה המלאה, כולל תוספים ותרופות ללא מרשם. בודקים במיוחד השפעה על לחץ הדם בעמידה, על הערנות ועל שיווי המשקל. הרופא יכול להפחית מינון, להחליף תרופה או להפסיקה בהתאם לממצאים.
-
-**נהיגה אחרי עילפון.** בישראל 59.2% מבני 65 ומעלה מחזיקים ברישיון נהיגה נכון לשנת 2025. חוזר מנכ״ל משרד הבריאות מונה עילפון ואזו־וגאלי טיפוסי אצל נהג רכב פרטי בעל רישיון B בלבד כדוגמה למצב זמני שבדרך כלל אינו מצריך דיווח למכון הרפואי לבטיחות בדרכים (מרב״ד). לאחר אירוע חד המחייב טיפול במחלקה לרפואה דחופה (מלר״ד) או באשפוז, מנחים להימנע מנהיגה עד להתייצבות ומתעדים את ההמלצה במכתב הסיכום. כשמחלה יוצרת סיכון מתמשך בנהיגה, הרופא שוקל את חומרתה ואת דרגת הרישיון בהתאם לחובת הדיווח. אם החליט לדווח, עליו להזהיר את הנהג ולהמליץ על הפסקת נהיגה עד לבדיקה במרב״ד. הטופס שבנספח א׳ הוחלף בטופס שבפורטל המרב״ד.
-
-<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/medical-factors/postural-hypotension/">משרד הבריאות, לחץ דם נמוך בשינוי תנוחה כגורם לנפילות (9.1.2024)</a> · <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/medical-factors/medications/">משרד הבריאות, תרופות המגבירות סיכון לנפילות (30.11.2023)</a> · הלשכה המרכזית לסטטיסטיקה (הלמ״ס), הודעה לתקשורת 344/2026 · <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf">חוזר מנכ״ל משרד הבריאות 6/2023, עמ׳ 1, 3–4</a> · <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk-275558923.pdf">עדכון המנהל הכללי מיום 24.8.2023</a>.</p>
-
-## Test yourself
-
-Past-exam questions linked to this chapter (9):
-
-- [June 2026 Q68](?chapter=bank&q=mcq-6391efa1061274125cfe4d1b) — which autonomic physiologic change characterizes normal aging (decreased baroreflex sensitivity, rather than an exaggerated postural sympathetic response); printed page 666.
-- [June 2026 Q1](?chapter=bank&q=mcq-4c5e3d0b0dc72c3a12baa7a7) — an 82-year-old nursing-home resident with hypertension, diabetes, and Parkinson disease whose systolic BP drops 24 mm Hg 90 minutes after lunch: primary physiologic mechanism of postprandial hypotension (splanchnic pooling with failure to raise vascular resistance); printed page 668.
-- [September 2024 Q9](?chapter=bank&q=mcq-b83da14732e3306ed9970cce) — an 82-year-old with postural symptoms and a 15 mm Hg diastolic BP drop alone (130/80 to 125/65 mm Hg): which nonpharmacologic measure helps orthostatic hypotension (head-up sleeping 30–45°); printed page 675.
-- [May 2024 Q59](?chapter=bank&q=mcq-66fec28ab46cb543ad7d9cf3) — an 83-year-old with dizziness 1 hour after lunch: which physiologic phenomenon causes postprandial hypotension (splanchnic blood pooling, not insulin vasoconstriction); printed page 668.
-- [May 2024 Q38](?chapter=bank&q=mcq-10be7c951b2f4755be8289f0) — a 78-year-old with hypertension and atrial fibrillation who fell getting up to the toilet with a 25/10 mm Hg postural drop: highest-priority next step (review and adjust regular medications); printed page 675.
-- [June 2023 Q28](?chapter=bank&q=mcq-7e29198920ca95a14795d359) — which clinical feature distinguishes a generalized seizure from syncope (postevent muscle soreness, versus rapid recovery, blurred-vision prodrome, or <10 s motor activity); printed page 669 (and Harrison 22e Table 436-7).
-- [June 2022 Q24](?chapter=bank&q=mcq-34ff8f5428c6552af1c3341b) — a 76-year-old taking ibuprofen who fainted in the shower with tachycardia, hypotension, hemoglobin 10.2 g/dL, and BUN 42 mg/dL with creatinine 0.9 mg/dL: next step in evaluation (digital rectal examination for gastrointestinal bleeding); printed pages 667–668 and 673.
-- [December 2021 Q90](?chapter=bank&q=mcq-96ca17572f1dc65de0f78ebe) — a 78-year-old with chronic dizziness and falls: matching BPPV, Ménière disease, acoustic neuroma, and recurrent vestibulopathy to their true clinical patterns; printed pages 670 and 673–674.
-- [December 2021 Q77](?chapter=bank&q=mcq-1dfbf73e2dc873a06712d01b) — an 85-year-old on amiodarone, escitalopram 30 mg, levofloxacin, and rivaroxaban who develops torsades de pointes: which drug does not prolong the QT interval (rivaroxaban); printed pages 667 and 673.
-
-<details class="study-self-check" data-check-key="45s:recall-1"><summary>What share of syncope in older adults is cardiac, what proportion remains unexplained, and what are the 1-year outcomes after an ED syncope visit?</summary>
-
-<strong>About one-third of older-adult syncope is cardiac</strong> [<a href="?chapter=45#p667">p. 667</a>]. Up to 40% of cases remain unexplained despite extensive workup [<a href="?chapter=45#p666">p. 666</a>]. 1-year ED outcomes are 7% mortality, 16% recurrence requiring hospitalization, and 6.0% device insertion [<a href="?chapter=45#p665">p. 665</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-2"><summary>How much blood pools on standing, and why can older adults be prone to low blood volume?</summary>
-
-<strong>Standing shifts 500–1,000 mL</strong> into the legs and splanchnic circulation, reducing venous return [<a href="?chapter=45#p666">p. 666</a>]. Older kidneys waste more salt as renin and aldosterone fall and atrial natriuretic peptide rises. Thirst in response to hyperosmolality is blunted, and diuretics can compound the volume loss.
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-3"><summary>What blood pressure criteria define classical orthostatic hypotension, how should it be measured, and what threshold applies in supine hypertension?</summary>
-
-<strong>≥20 mm Hg SBP and/or ≥10 mm Hg DBP drop</strong> measured immediately and at 1 and 3 min standing [<a href="?chapter=45#p667">p. 667</a>]. Average 2 supine readings over 5 min, then recheck at 1 and 3 min standing [<a href="?chapter=45#p672">p. 672</a>]. A sustained drop after >3 min upright is delayed OH [<a href="?chapter=77#p1194">p. 1194</a>]. In supine hypertension (not in the book; AHA statement), a higher systolic drop threshold of 30 mm Hg has been recommended.
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-4"><summary>Why are alpha-1 blockers particularly hazardous in older adults, and how does chronic hypertension affect cerebral autoregulation?</summary>
-
-<strong>Baroreflex impairment mimics partial beta-blockade</strong>, so alpha-1 blockers (especially with beta-blockers) cause OH/syncope; chronic hypertension shifts cerebral autoregulation upward, risking ischemia during BP falls. (<a href="?chapter=45#p668">p. 668</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-5"><summary>What defines postprandial hypotension, what is its primary physiologic mechanism, and how common is it in nursing homes and unexplained syncope?</summary>
-
-<strong>≥20 mmHg SBP drop within 2h post-meal</strong> from splanchnic pooling and blunted sympathetic compensation; affects 24%–36% of nursing-home residents and 50% with unexplained syncope. (<a href="?chapter=45#p668">p. 668</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-6"><summary>How is multiple system atrophy (MSA) distinguished clinically and biochemically from Parkinson disease and Lewy body dementia?</summary>
-
-<strong>Normal resting norepinephrine fails to rise on standing</strong>; poor levodopa response, no hallucinations/early dementia, and laryngeal stridor reflect central autonomic degeneration sparing cortex. (<a href="?chapter=45#p668">p. 668</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-7"><summary>How long should carotid sinus massage be performed, and when does the maximal heart-rate fall occur?</summary>
-
-<strong>Massage 5 to 10 seconds</strong> per side sequentially under continuous HR/BP monitoring; maximal heart-rate fall occurs within 5 seconds because vagal slowing peaks rapidly. (<a href="?chapter=45#p669">p. 669</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-8"><summary>How often do other hypotensive disorders coexist with carotid sinus hypersensitivity, and how often does carotid sinus syndrome cause injury?</summary>
-
-<strong>One-third of patients with carotid sinus hypersensitivity</strong> also have orthostatic hypotension or vasovagal syncope [<a href="?chapter=45#p669">p. 669</a>]. About half of patients with carotid sinus syndrome sustain an injury, sometimes a fracture, during a symptomatic episode.
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-9"><summary>Which clinical features distinguish a generalized tonic-clonic seizure from convulsive syncope?</summary>
-
-<strong>Seizures cause 30–60 s tonic-clonic movements and minutes to hours of postictal disorientation</strong>, whereas syncope jerks are never >15 s with <5 min disorientation, plus seizures often cause aching muscles and sometimes tongue biting (Harrison [p. 3419]). Hazzard notes brief myoclonic jerks and usually rapid recovery without giving time cutoffs [<a href="?chapter=45#p669">pp. 669–670</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-10"><summary>Which diagnostic test had the highest yield in hospitalized older adults with syncope, and what cardiac biomarker thresholds predict MACE after an ED syncope visit?</summary>
-
-<strong>Postural BP measurement</strong> had the highest diagnostic yield despite being performed in only 38% of episodes in one inpatient review [<a href="?chapter=45#p672">p. 672</a>]. Abnormal troponin, BNP ≥300 pg/mL and NT-proBNP >156 pg/mL were independently associated with MACE after the emergency visit [<a href="?chapter=45#p671">p. 671</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-11"><summary>What proportion of ED syncope patients suffer a serious outcome within 7 to 30 days, and what key ECG and clinical findings favor hospital admission?</summary>
-
-<strong>About 10%</strong> have a serious outcome within 7 to 30 days [<a href="?chapter=45#p673">p. 673</a>]. Consider admission for persistently abnormal vital signs, acute coronary syndrome, heart failure or an acute fall in hematocrit to &lt;30%. High-risk ECG findings include prolonged QT, persistent bradycardia or slow AF &lt;40 beats/min, ventricular arrhythmias and a Brugada pattern. Syncope during exertion or while supine also warrants admission.
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-12"><summary>What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?</summary>
-
-<strong>Only 1%–2% in unselected patients.</strong> A recording without symptoms cannot exclude a causal arrhythmia. Consider an implantable loop recorder early in unexplained syncope, especially in older adults [<a href="?chapter=45#p672">p. 672</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-13"><summary>Which bedside findings suggest acoustic neuroma or central vertigo, and why favor MRI when a brainstem lesion is suspected?</summary>
-
-<strong>An absent corneal reflex</strong> suggests acoustic neuroma, especially with unilateral hearing loss, tinnitus and cerebellar signs [<a href="?chapter=45#p673">p. 673</a>]. Vertical nystagmus that visual fixation cannot suppress suggests a central lesion. MRI is more sensitive than CT for brainstem lesions [<a href="?chapter=45#p674">p. 674</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-14"><summary>What head-turn angle and four criteria establish posterior-canal BPPV on the Dix-Hallpike maneuver, and when should HINTS be used instead?</summary>
-
-<strong>45° head turn</strong> hanging below the table edge [<a href="?chapter=45#p673">p. 673</a>]. Current guidance adds ~20° neck extension (AAO-HNS BPPV guideline, not the book). Diagnostic criteria: rotatory nystagmus, 1–5 s latency, 10–20 s paroxysmal duration, and fatigability [<a href="?chapter=45#p673">pp. 673–674</a>]. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke.
-
-</details>
-
-<details class="study-self-check" data-check-key="45s:recall-15"><summary>What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?</summary>
-
-<strong>Withdraw culprit OH drugs first</strong>; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [<a href="?chapter=45#p675">p. 675</a>]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. The American Heart Association lists droxidopa and midodrine as short-acting vasoactive options. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [<a href="?chapter=45#p675">p. 675</a>]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.
-
-</details>
-
-<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 
@@ -868,3 +752,121 @@ Past-exam questions linked to this chapter (9):
 <p class="section-sources">Sources: Ham's 8e, pp. 237–238, 240–242</p>
 
 </div>
+
+## Israeli context
+
+**קימה מהמיטה ומניעת נפילות.** משרד הבריאות ממליץ לעבור תחילה לישיבה על שפת המיטה ורק אחר כך לעמוד. אם מופיעה סחרחורת, ממתינים עד שתחלוף לפני שמתחילים ללכת. מומלץ להימנע ממקלחת חמה מאוד ולהתאים את השתייה להנחיות הרפואיות האישיות.
+
+**סקירת תרופות אחרי נפילה.** עוברים עם הרופא המטפל או הרוקח על הרשימה המלאה, כולל תוספים ותרופות ללא מרשם. בודקים במיוחד השפעה על לחץ הדם בעמידה, על הערנות ועל שיווי המשקל. הרופא יכול להפחית מינון, להחליף תרופה או להפסיקה בהתאם לממצאים.
+
+**נהיגה אחרי עילפון.** בישראל 59.2% מבני 65 ומעלה מחזיקים ברישיון נהיגה נכון לשנת 2025. חוזר מנכ״ל משרד הבריאות מונה עילפון ואזו־וגאלי טיפוסי אצל נהג רכב פרטי בעל רישיון B בלבד כדוגמה למצב זמני שבדרך כלל אינו מצריך דיווח למכון הרפואי לבטיחות בדרכים (מרב״ד).
+
+לאחר אירוע חד המחייב טיפול במחלקה לרפואה דחופה (מלר״ד) או באשפוז, מנחים להימנע מנהיגה עד להתייצבות ומתעדים את ההמלצה במכתב הסיכום. כשמחלה יוצרת סיכון מתמשך בנהיגה, הרופא שוקל את חומרתה ואת דרגת הרישיון בהתאם לחובת הדיווח. אם החליט לדווח, עליו להזהיר את הנהג ולהמליץ על הפסקת נהיגה עד לבדיקה במרב״ד. הטופס שבנספח א׳ הוחלף בטופס שבפורטל המרב״ד.
+
+<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/medical-factors/postural-hypotension/">משרד הבריאות, לחץ דם נמוך בשינוי תנוחה כגורם לנפילות (9.1.2024)</a> · <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/medical-factors/medications/">משרד הבריאות, תרופות המגבירות סיכון לנפילות (30.11.2023)</a> · הלשכה המרכזית לסטטיסטיקה (הלמ״ס), הודעה לתקשורת 344/2026 · <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf">חוזר מנכ״ל משרד הבריאות 6/2023, עמ׳ 1, 3–4</a> · <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk-275558923.pdf">עדכון המנהל הכללי מיום 24.8.2023</a>.</p>
+
+## Test yourself
+
+Past-exam questions linked to this chapter (9):
+
+- [June 2026 Q68](?chapter=bank&q=mcq-6391efa1061274125cfe4d1b) — which autonomic physiologic change characterizes normal aging (decreased baroreflex sensitivity, rather than an exaggerated postural sympathetic response); printed page 666.
+- [June 2026 Q1](?chapter=bank&q=mcq-4c5e3d0b0dc72c3a12baa7a7) — an 82-year-old nursing-home resident with hypertension, diabetes, and Parkinson disease whose systolic BP drops 24 mm Hg 90 minutes after lunch: primary physiologic mechanism of postprandial hypotension (splanchnic pooling with failure to raise vascular resistance); printed page 668.
+- [September 2024 Q9](?chapter=bank&q=mcq-b83da14732e3306ed9970cce) — an 82-year-old with postural symptoms and a 15 mm Hg diastolic BP drop alone (130/80 to 125/65 mm Hg): which nonpharmacologic measure helps orthostatic hypotension (head-up sleeping 30–45°); printed page 675.
+- [May 2024 Q59](?chapter=bank&q=mcq-66fec28ab46cb543ad7d9cf3) — an 83-year-old with dizziness 1 hour after lunch: which physiologic phenomenon causes postprandial hypotension (splanchnic blood pooling, not insulin vasoconstriction); printed page 668.
+- [May 2024 Q38](?chapter=bank&q=mcq-10be7c951b2f4755be8289f0) — a 78-year-old with hypertension and atrial fibrillation who fell getting up to the toilet with a 25/10 mm Hg postural drop: highest-priority next step (review and adjust regular medications); printed page 675.
+- [June 2023 Q28](?chapter=bank&q=mcq-7e29198920ca95a14795d359) — which clinical feature distinguishes a generalized seizure from syncope (postevent muscle soreness, versus rapid recovery, blurred-vision prodrome, or <10 s motor activity); printed page 669 (and Harrison 22e Table 436-7).
+- [June 2022 Q24](?chapter=bank&q=mcq-34ff8f5428c6552af1c3341b) — a 76-year-old taking ibuprofen who fainted in the shower with tachycardia, hypotension, hemoglobin 10.2 g/dL, and BUN 42 mg/dL with creatinine 0.9 mg/dL: next step in evaluation (digital rectal examination for gastrointestinal bleeding); printed pages 667–668 and 673.
+- [December 2021 Q90](?chapter=bank&q=mcq-96ca17572f1dc65de0f78ebe) — a 78-year-old with chronic dizziness and falls: matching BPPV, Ménière disease, acoustic neuroma, and recurrent vestibulopathy to their true clinical patterns; printed pages 670 and 673–674.
+- [December 2021 Q77](?chapter=bank&q=mcq-1dfbf73e2dc873a06712d01b) — an 85-year-old on amiodarone, escitalopram 30 mg, levofloxacin, and rivaroxaban who develops torsades de pointes: which drug does not prolong the QT interval (rivaroxaban); printed pages 667 and 673.
+
+<details class="study-self-check" data-check-key="45s:recall-1"><summary>What share of syncope in older adults is cardiac, what proportion remains unexplained, and what are the 1-year outcomes after an ED syncope visit?</summary>
+
+<strong>About one-third of older-adult syncope is cardiac</strong> [<a href="?chapter=45#p667">p. 667</a>]. Up to 40% of cases remain unexplained despite extensive workup [<a href="?chapter=45#p666">p. 666</a>]. 1-year ED outcomes are 7% mortality, 16% recurrence requiring hospitalization, and 6.0% device insertion [<a href="?chapter=45#p665">p. 665</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-2"><summary>How much blood pools on standing, and why can older adults be prone to low blood volume?</summary>
+
+<strong>Standing shifts 500–1,000 mL</strong> into the legs and splanchnic circulation, reducing venous return [<a href="?chapter=45#p666">p. 666</a>]. Older kidneys waste more salt as renin and aldosterone fall and atrial natriuretic peptide rises. Thirst in response to hyperosmolality is blunted, and diuretics can compound the volume loss.
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-3"><summary>What blood pressure criteria define classical orthostatic hypotension, how should it be measured, and what threshold applies in supine hypertension?</summary>
+
+<strong>≥20 mm Hg SBP and/or ≥10 mm Hg DBP drop</strong> measured immediately and at 1 and 3 min standing [<a href="?chapter=45#p667">p. 667</a>]. Average 2 supine readings over 5 min, then recheck at 1 and 3 min standing [<a href="?chapter=45#p672">p. 672</a>]. A sustained drop after >3 min upright is delayed OH [<a href="?chapter=77#p1194">p. 1194</a>]. In supine hypertension (not in the book; AHA statement), a higher systolic drop threshold of 30 mm Hg has been recommended.
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-4"><summary>Why are alpha-1 blockers particularly hazardous in older adults, and how does chronic hypertension affect cerebral autoregulation?</summary>
+
+<strong>Baroreflex impairment mimics partial beta-blockade</strong>, so alpha-1 blockers (especially with beta-blockers) cause OH/syncope; chronic hypertension shifts cerebral autoregulation upward, risking ischemia during BP falls. (<a href="?chapter=45#p668">p. 668</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-5"><summary>What defines postprandial hypotension, what is its primary physiologic mechanism, and how common is it in nursing homes and unexplained syncope?</summary>
+
+<strong>≥20 mmHg SBP drop within 2h post-meal</strong> from splanchnic pooling and blunted sympathetic compensation; affects 24%–36% of nursing-home residents and 50% with unexplained syncope. (<a href="?chapter=45#p668">p. 668</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-6"><summary>How is multiple system atrophy (MSA) distinguished clinically and biochemically from Parkinson disease and Lewy body dementia?</summary>
+
+<strong>Normal resting norepinephrine fails to rise on standing</strong>; poor levodopa response, no hallucinations/early dementia, and laryngeal stridor reflect central autonomic degeneration sparing cortex. (<a href="?chapter=45#p668">p. 668</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-7"><summary>How long should carotid sinus massage be performed, and when does the maximal heart-rate fall occur?</summary>
+
+<strong>Massage 5 to 10 seconds</strong> per side sequentially under continuous HR/BP monitoring; maximal heart-rate fall occurs within 5 seconds because vagal slowing peaks rapidly. (<a href="?chapter=45#p669">p. 669</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-8"><summary>How often do other hypotensive disorders coexist with carotid sinus hypersensitivity, and how often does carotid sinus syndrome cause injury?</summary>
+
+<strong>One-third of patients with carotid sinus hypersensitivity</strong> also have orthostatic hypotension or vasovagal syncope [<a href="?chapter=45#p669">p. 669</a>]. About half of patients with carotid sinus syndrome sustain an injury, sometimes a fracture, during a symptomatic episode.
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-9"><summary>Which clinical features distinguish a generalized tonic-clonic seizure from convulsive syncope?</summary>
+
+<strong>Seizures cause 30–60 s tonic-clonic movements and minutes to hours of postictal disorientation</strong>, whereas syncope jerks are never >15 s with <5 min disorientation, plus seizures often cause aching muscles and sometimes tongue biting (Harrison [p. 3419]). Hazzard notes brief myoclonic jerks and usually rapid recovery without giving time cutoffs [<a href="?chapter=45#p669">pp. 669–670</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-10"><summary>Which diagnostic test had the highest yield in hospitalized older adults with syncope, and what cardiac biomarker thresholds predict MACE after an ED syncope visit?</summary>
+
+<strong>Postural BP measurement</strong> had the highest diagnostic yield despite being performed in only 38% of episodes in one inpatient review [<a href="?chapter=45#p672">p. 672</a>]. Abnormal troponin, BNP ≥300 pg/mL and NT-proBNP >156 pg/mL were independently associated with MACE after the emergency visit [<a href="?chapter=45#p671">p. 671</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-11"><summary>What proportion of ED syncope patients suffer a serious outcome within 7 to 30 days, and what key ECG and clinical findings favor hospital admission?</summary>
+
+<strong>About 10%</strong> have a serious outcome within 7 to 30 days [<a href="?chapter=45#p673">p. 673</a>]. Consider admission for persistently abnormal vital signs, acute coronary syndrome, heart failure or an acute fall in hematocrit to &lt;30%. High-risk ECG findings include prolonged QT, persistent bradycardia or slow AF &lt;40 beats/min, ventricular arrhythmias and a Brugada pattern. Syncope during exertion or while supine also warrants admission.
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-12"><summary>What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?</summary>
+
+<strong>Only 1%–2% in unselected patients.</strong> A recording without symptoms cannot exclude a causal arrhythmia. Consider an implantable loop recorder early in unexplained syncope, especially in older adults [<a href="?chapter=45#p672">p. 672</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-13"><summary>Which bedside findings suggest acoustic neuroma or central vertigo, and why favor MRI when a brainstem lesion is suspected?</summary>
+
+<strong>An absent corneal reflex</strong> suggests acoustic neuroma, especially with unilateral hearing loss, tinnitus and cerebellar signs [<a href="?chapter=45#p673">p. 673</a>]. Vertical nystagmus that visual fixation cannot suppress suggests a central lesion. MRI is more sensitive than CT for brainstem lesions [<a href="?chapter=45#p674">p. 674</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-14"><summary>What head-turn angle and four criteria establish posterior-canal BPPV on the Dix-Hallpike maneuver, and when should HINTS be used instead?</summary>
+
+<strong>45° head turn</strong> hanging below the table edge [<a href="?chapter=45#p673">p. 673</a>]. Current guidance adds ~20° neck extension (AAO-HNS BPPV guideline, not the book). Diagnostic criteria: rotatory nystagmus, 1–5 s latency, 10–20 s paroxysmal duration, and fatigability [<a href="?chapter=45#p673">pp. 673–674</a>]. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke.
+
+</details>
+
+<details class="study-self-check" data-check-key="45s:recall-15"><summary>What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?</summary>
+
+<strong>Withdraw culprit OH drugs first</strong>; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [<a href="?chapter=45#p675">p. 675</a>]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. The American Heart Association lists droxidopa and midodrine as short-acting vasoactive options. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [<a href="?chapter=45#p675">p. 675</a>]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

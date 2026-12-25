@@ -425,6 +425,82 @@ Individualized HbA1c targets reflect health status and life expectancy. The curr
 <p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–315</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>, <a href="?chapter=61#p946">Ch. 61 p. 946</a>, <a href="?chapter=71#p1094">Ch. 71 p. 1094</a>, <a href="?chapter=85#p1323">Ch. 85 p. 1323</a>, <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; AGS Beers Criteria, 2023; AGS Choosing Wisely, revised 2015; Clozaril (clozapine) FDA prescribing information, 2025 (ANC neutropenia cutoffs); ADA Standards of Care in Diabetes, 2027 (Section 13)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6394b74a1a69f2de3bcda7b2,mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-6e143cb30a2a136307230c2d,mcq-95f642a729895dc17239d748,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-9ede49a4be37835024268ced,mcq-d9dad11b70ff02c71e9f53e4,mcq-89fe56c9f8817bf5df610ee7,mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1,mcq-96e73d093ad671f5ad7ae40e,mcq-6dd18e86c2b0884c947a0130">Asked 16x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Burden of adverse drug events and undisclosed supplements
+
+- **Appropriate vs inappropriate polypharmacy:** Polypharmacy is often defined numerically as **≥5 medications**, but clinically means using more drugs than indicated—distinguish **inappropriate polypharmacy** (irrational excess prescribing) from **appropriate polypharmacy** (evidence-based multiple drugs tailored to individual context).
+- **Nonadherence outcomes and primary nonadherence:** In adults aged **≥55 years**, medication nonadherence is associated with a **17%** increase in all-cause hospitalization, while good adherence is linked to a **21%** reduction in long-term mortality risk. Unlike *persistence* (duration a started drug is continued), **primary nonadherence** captures unfilled prescriptions: an estimated **17%** of new primary-care prescriptions are never filled (higher in age **>65 years** and in patients taking **≥7 medications**). In a large cohort aged ≥50 years, chronic-disease adherence (atrial fibrillation, COPD, diabetes, hyperlipidemia) ranged from **13% to 53%**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 15.e4, 15.e7, 15.e10</p>
+
+### Pharmacokinetics and pharmacodynamics
+
+- **Absorption and first-pass nuances:** Drugs requiring an acidic gastric environment (**calcium carbonate**, **ketoconazole**) have reduced absorption with hypochlorhydria (physiologic or acid-suppressant induced), although passive diffusion remains largely unchanged. Topical and transdermal absorption can fluctuate with skin atrophy and reduced dermal blood flow (e.g., **fentanyl patches** produce higher serum levels in older vs younger adults due to increased absorption and/or reduced clearance). For low-bioavailability drugs (**propranolol**, **morphine**), even a small decrease in **first-pass metabolism** can sharply raise serum levels.
+- **Distribution and protein binding:** Lipophilic drugs with enlarged volumes of distribution and prolonged elimination include **phenytoin, valproic acid, diazepam, olanzapine, amiodarone** (half-life of weeks to months), and **lidocaine**. Water-soluble drugs (**gentamicin, digoxin, lithium, theophylline**) have smaller volumes of distribution and higher serum concentrations, requiring **reduced digoxin loading doses**. Chronic illness (rather than aging itself) lowers serum **albumin**, raising the free active fraction of highly bound acidic drugs (**naproxen, phenytoin, warfarin**); monitor free alongside total concentrations because the free fraction may be toxic while total levels appear therapeutic.
+- **Hepatic metabolism (Phase I vs Phase II):** Aging shrinks liver size and perfusion with minimal histologic change, and interindividual variability and confounders (smoking, genetics) outweigh age alone. Studies suggest reduced clearance of **CYP1A2** and **CYP2C19** substrates, decreased or unchanged clearance of **CYP3A4** and **CYP2C9**, and unchanged clearance of **CYP2D6**. Dose reductions may be warranted for drugs with high hepatic extraction ratios (**lidocaine, morphine, labetalol, propranolol, verapamil, imipramine**). **Phase II** reactions (glucuronidation, acetylation, sulfation—e.g., **lorazepam, oxazepam**) appear unaffected by aging.
+- **Renal elimination and CrCl estimation:** Roughly **two-thirds** of older adults experience declining creatinine clearance (CrCl). Standard EHR **eGFR equations (MDRD, CKD-EPI)** tend to **overestimate CrCl** in older adults, whereas **cystatin C**-based equations improve accuracy across age, sex, and race. <br><br>When cystatin C is unavailable, prefer **Cockcroft-Gault** (`CrCl [mL/min] = [(140 − age) × weight] / [72 × serum creatinine]`, multiplied by `0.85` for females; use lean body weight in marked obesity). Because low muscle mass lowers serum creatinine, calculated CrCl may appear falsely high, while rounding creatinine up to `1 mg/dL` may conversely underestimate CrCl. Renal dosing adjustments are generally based on estimated CrCl; consult drug monographs when CrCl approaches **30 mL/min**.
+- **Pharmacodynamic contrasts and key interactions:** Older adults show heightened sensitivity to benzodiazepines (e.g., greater CNS depression at lower **midazolam** doses), opioids, warfarin, and heparin, but **reduced responsiveness to β-agonists and β-antagonists**. **Amiodarone** inhibits CYP3A4, CYP2D6, CYP2C9, CYP1A2, and P-glycoprotein: combining it with **metoprolol** (CYP2D6 inhibition plus intrinsic β-blockade) can cause bradycardia, and combining **simvastatin** with amiodarone or amlodipine requires limiting simvastatin to **≤20 mg/day** to minimize myopathy risk.
+
+**Examples of pharmacokinetic and pharmacodynamic changes in older adults**
+
+| Change with age and disease | Pharmacokinetic or pharmacodynamic effect | Examples of drugs affected |
+| --- | --- | --- |
+| **↓ First-pass metabolism** | ↑ Drug serum concentration | Oral nitrates, beta-blockers, calcium channel blockers, estrogens |
+| **↓ Rate of absorption** | ↓ Clinical effect | Furosemide |
+| **↓ Total body water** | ↓ Volume of distribution | Digoxin, lithium |
+| **↑ Fat content** | ↑ Volume of distribution | Diazepam, chlordiazepoxide, alprazolam |
+| **↓ Food intake / catabolic disease states** | ↓ Serum protein concentration with ↓ binding | Warfarin, phenytoin |
+| **↓ Roughly half of CYP450 pathways (phase I reactions)** | ↓ Reduction, oxidation, hydroxylation, demethylation → ↑ half-life | Diazepam, chlordiazepoxide, alprazolam |
+| **↓ Renal elimination** | ↓ Clearance → ↑ half-life | Aminoglycosides, vancomycin, digoxin, salicylates |
+| **↓ Number and function of β-adrenergic receptors** | ↓ Clinical effect | Metoprolol, propranolol |
+| **↓ Number of cholinergic receptors in the brain** | ↑ Sensitivity to anticholinergics | Oxybutynin, amitriptyline |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 15.e5–15.e7</p>
+
+### Measuring prescribing quality and high-risk drug classes
+
+- **PIM meta-analysis outcomes:** A meta-analysis of **33 studies** using AGS Beers Criteria or STOPP found that PIM use in adults aged **>60 years** was significantly associated with **ADEs and hospitalizations**, but **not with mortality**; adverse outcome risk increased further for patients taking **≥2 PIMs**.
+- **Anticholinergic burden scales and DBI:** Combining **≥2 medications with even subtle anticholinergic effects** can trigger major toxicity. At least **seven** anticholinergic rating scales have been developed (generally scoring drugs from **0** [none] to **3** [strong]). A meta-analysis linked higher **Drug Burden Index (DBI)** scores to increased falls and reduced physical function and cognition.
+- **Regimen-simplification trade-offs:** **SGLT2 inhibitors** treat type 2 diabetes with low hypoglycemia risk and reduce heart failure hospitalizations, though glycemic efficacy decreases when **eGFR <45 mL/min**. In heart failure, switching twice-daily metoprolol tartrate to once-daily **metoprolol succinate** simplifies dosing and has stronger efficacy evidence. Although once-daily **rivaroxaban** is simpler than twice-daily apixaban, rivaroxaban carries higher ischemic and hemorrhagic event risk.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 15.e9–15.e11</p>
+
+### Prescribing cascades
+
+- **Additional cascade example:** Alongside calcium channel blocker–induced edema leading to diuretic prescribing, Ham's notes **amiodarone-induced hypothyroidism** triggering thyroid replacement, and emphasizes that cascade risk increases directly with total medication count.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 15.e7–15.e8</p>
+
+### Practical barriers, medication reconciliation, nonpharmacologic care, and deprescribing
+
+- **Cost-related nonadherence:** Highest among older adults in fair or poor health, those with disabilities, and those facing food insecurity, who often trade off medications against food or housing.
+- **Tips for assessing medication adherence (Ham's Box 2.1):**
+  - Ask about prescription, OTC, and supplement use in different ways throughout an encounter.
+  - Request that patients bring all actual medications (preferred) or at least a medication list to every appointment.
+  - Have patients demonstrate inhaler, eyedrop, and topical medication technique.
+  - Explicitly inquire about missed doses and adherence barriers using **open-ended, nonjudgmental questions** (e.g., *"How many doses have you missed over the past week?"* rather than *"Have you missed any doses?"*).
+- **Adherence aids and administration barriers:** Useful tools include multi-compartment pillboxes (2–4 daily slots), electronic reminder alarms (helpful in cognitive impairment), eyedrop bottle guides for limited dexterity, **non–child-resistant caps** (ask proactively), and **spacers** (recommended for all older adults using metered-dose inhalers). Screen for **dysphagia** and educate patients and caregivers on drugs that **must not be crushed** (such as many extended-release tablets); also assess whether poor vision or dexterity impairs transdermal patch application.
+- **Pharmacist-led interventions and single-pharmacy rule:** A meta-analysis found **pharmacist-led interventions reduced ADRs by 35%** compared with **21%** for nonpharmacist-led interventions. Encourage patients to use **one single pharmacy** so all medications stay on one computer profile for interaction, duplication, and refill-adherence monitoring.
+- **Deprescribing execution:** When multiple PIMs are identified, best practice is to **discontinue one medication at a time** (with tapering when needed) to monitor for withdrawal symptoms or disease rebound, and **notify the patient's pharmacy** so discontinued drugs are not automatically refilled and inadvertently restarted. The Canadian Deprescribing Network provides deprescribing algorithms for nine medication classes.
+
+<figure><img src="hams8e_ch02_figure-2-2_10894e10.webp" alt="Figure 2.2"><figcaption>Five-step deprescribing process and clinical triggers to deprescribe (Ham's 8e, Fig. 2.2, p. 15.e9)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 15.e4, 15.e8–15.e12</p>
+
+### Practical approach to optimizing medications: the DRUGS guide
+
+- **Age-Friendly 4Ms framework:** Complements Hazzard's 5Ms by aligning every prescribing decision with **What Matters**, **Medication**, **Mentation**, and **Mobility**—ensuring necessary medications do not impair mentation, mobility, or the older adult's core health outcome goals.
+
+<figure><img src="hams8e_ch02_figure-2-1_28c08528.webp" alt="Figure 2.1"><figcaption>The 4Ms framework of Age-Friendly Health Systems (Ham's 8e, Fig. 2.1, p. 15.e8)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 15.e7–15.e8</p>
+
+</div>
+
 ## Israeli context
 
 <div lang="he" dir="rtl">
@@ -557,79 +633,3 @@ Individualized HbA1c targets reflect health status and life expectancy. The curr
 Past-exam questions linked to this chapter (14): [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [June 2026 Q76](?chapter=bank&q=mcq-1003c2e78dcf195a31c9d5a2) · [June 2026 Q80](?chapter=bank&q=mcq-6394b74a1a69f2de3bcda7b2) · [June 2025 Q84](?chapter=bank&q=mcq-2d928ababba95770cc9cd5c7) · [June 2023 Q79](?chapter=bank&q=mcq-95f642a729895dc17239d748) · [June 2023 Q98](?chapter=bank&q=mcq-6e143cb30a2a136307230c2d) · [June 2022 Q20](?chapter=bank&q=mcq-9ede49a4be37835024268ced) · [June 2022 Q21](?chapter=bank&q=mcq-13327a29535d18ffb684c32a) · [June 2022 Q37](?chapter=bank&q=mcq-55806966640834d88ff96fbd) · [June 2022 Q81](?chapter=bank&q=mcq-5148c45e20a14edc6b3c205b) · [December 2021 Q50](?chapter=bank&q=mcq-89fe56c9f8817bf5df610ee7) · [December 2021 Q83](?chapter=bank&q=mcq-d9dad11b70ff02c71e9f53e4) · [2020 Q18](?chapter=bank&q=mcq-6dd18e86c2b0884c947a0130) · [2020 Q19](?chapter=bank&q=mcq-96e73d093ad671f5ad7ae40e)
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Burden of adverse drug events and undisclosed supplements
-
-- **Appropriate vs inappropriate polypharmacy:** Polypharmacy is often defined numerically as **≥5 medications**, but clinically means using more drugs than indicated—distinguish **inappropriate polypharmacy** (irrational excess prescribing) from **appropriate polypharmacy** (evidence-based multiple drugs tailored to individual context).
-- **Nonadherence outcomes and primary nonadherence:** In adults aged **≥55 years**, medication nonadherence is associated with a **17%** increase in all-cause hospitalization, while good adherence is linked to a **21%** reduction in long-term mortality risk. Unlike *persistence* (duration a started drug is continued), **primary nonadherence** captures unfilled prescriptions: an estimated **17%** of new primary-care prescriptions are never filled (higher in age **>65 years** and in patients taking **≥7 medications**). In a large cohort aged ≥50 years, chronic-disease adherence (atrial fibrillation, COPD, diabetes, hyperlipidemia) ranged from **13% to 53%**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 15.e4, 15.e7, 15.e10</p>
-
-### Pharmacokinetics and pharmacodynamics
-
-- **Absorption and first-pass nuances:** Drugs requiring an acidic gastric environment (**calcium carbonate**, **ketoconazole**) have reduced absorption with hypochlorhydria (physiologic or acid-suppressant induced), although passive diffusion remains largely unchanged. Topical and transdermal absorption can fluctuate with skin atrophy and reduced dermal blood flow (e.g., **fentanyl patches** produce higher serum levels in older vs younger adults due to increased absorption and/or reduced clearance). For low-bioavailability drugs (**propranolol**, **morphine**), even a small decrease in **first-pass metabolism** can sharply raise serum levels.
-- **Distribution and protein binding:** Lipophilic drugs with enlarged volumes of distribution and prolonged elimination include **phenytoin, valproic acid, diazepam, olanzapine, amiodarone** (half-life of weeks to months), and **lidocaine**. Water-soluble drugs (**gentamicin, digoxin, lithium, theophylline**) have smaller volumes of distribution and higher serum concentrations, requiring **reduced digoxin loading doses**. Chronic illness (rather than aging itself) lowers serum **albumin**, raising the free active fraction of highly bound acidic drugs (**naproxen, phenytoin, warfarin**); monitor free alongside total concentrations because the free fraction may be toxic while total levels appear therapeutic.
-- **Hepatic metabolism (Phase I vs Phase II):** Aging shrinks liver size and perfusion with minimal histologic change, and interindividual variability and confounders (smoking, genetics) outweigh age alone. Studies suggest reduced clearance of **CYP1A2** and **CYP2C19** substrates, decreased or unchanged clearance of **CYP3A4** and **CYP2C9**, and unchanged clearance of **CYP2D6**. Dose reductions may be warranted for drugs with high hepatic extraction ratios (**lidocaine, morphine, labetalol, propranolol, verapamil, imipramine**). **Phase II** reactions (glucuronidation, acetylation, sulfation—e.g., **lorazepam, oxazepam**) appear unaffected by aging.
-- **Renal elimination and CrCl estimation:** Roughly **two-thirds** of older adults experience declining creatinine clearance (CrCl). Standard EHR **eGFR equations (MDRD, CKD-EPI)** tend to **overestimate CrCl** in older adults, whereas **cystatin C**-based equations improve accuracy across age, sex, and race. When cystatin C is unavailable, prefer **Cockcroft-Gault** (`CrCl [mL/min] = [(140 − age) × weight] / [72 × serum creatinine]`, multiplied by `0.85` for females; use lean body weight in marked obesity). Because low muscle mass lowers serum creatinine, calculated CrCl may appear falsely high, while rounding creatinine up to `1 mg/dL` may conversely underestimate CrCl. Renal dosing adjustments are generally based on estimated CrCl; consult drug monographs when CrCl approaches **30 mL/min**.
-- **Pharmacodynamic contrasts and key interactions:** Older adults show heightened sensitivity to benzodiazepines (e.g., greater CNS depression at lower **midazolam** doses), opioids, warfarin, and heparin, but **reduced responsiveness to β-agonists and β-antagonists**. **Amiodarone** inhibits CYP3A4, CYP2D6, CYP2C9, CYP1A2, and P-glycoprotein: combining it with **metoprolol** (CYP2D6 inhibition plus intrinsic β-blockade) can cause bradycardia, and combining **simvastatin** with amiodarone or amlodipine requires limiting simvastatin to **≤20 mg/day** to minimize myopathy risk.
-
-**Examples of pharmacokinetic and pharmacodynamic changes in older adults**
-
-| Change with age and disease | Pharmacokinetic or pharmacodynamic effect | Examples of drugs affected |
-| --- | --- | --- |
-| **↓ First-pass metabolism** | ↑ Drug serum concentration | Oral nitrates, beta-blockers, calcium channel blockers, estrogens |
-| **↓ Rate of absorption** | ↓ Clinical effect | Furosemide |
-| **↓ Total body water** | ↓ Volume of distribution | Digoxin, lithium |
-| **↑ Fat content** | ↑ Volume of distribution | Diazepam, chlordiazepoxide, alprazolam |
-| **↓ Food intake / catabolic disease states** | ↓ Serum protein concentration with ↓ binding | Warfarin, phenytoin |
-| **↓ Roughly half of CYP450 pathways (phase I reactions)** | ↓ Reduction, oxidation, hydroxylation, demethylation → ↑ half-life | Diazepam, chlordiazepoxide, alprazolam |
-| **↓ Renal elimination** | ↓ Clearance → ↑ half-life | Aminoglycosides, vancomycin, digoxin, salicylates |
-| **↓ Number and function of β-adrenergic receptors** | ↓ Clinical effect | Metoprolol, propranolol |
-| **↓ Number of cholinergic receptors in the brain** | ↑ Sensitivity to anticholinergics | Oxybutynin, amitriptyline |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 15.e5–15.e7</p>
-
-### Measuring prescribing quality and high-risk drug classes
-
-- **PIM meta-analysis outcomes:** A meta-analysis of **33 studies** using AGS Beers Criteria or STOPP found that PIM use in adults aged **>60 years** was significantly associated with **ADEs and hospitalizations**, but **not with mortality**; adverse outcome risk increased further for patients taking **≥2 PIMs**.
-- **Anticholinergic burden scales and DBI:** Combining **≥2 medications with even subtle anticholinergic effects** can trigger major toxicity. At least **seven** anticholinergic rating scales have been developed (generally scoring drugs from **0** [none] to **3** [strong]). A meta-analysis linked higher **Drug Burden Index (DBI)** scores to increased falls and reduced physical function and cognition.
-- **Regimen-simplification trade-offs:** **SGLT2 inhibitors** treat type 2 diabetes with low hypoglycemia risk and reduce heart failure hospitalizations, though glycemic efficacy decreases when **eGFR <45 mL/min**. In heart failure, switching twice-daily metoprolol tartrate to once-daily **metoprolol succinate** simplifies dosing and has stronger efficacy evidence. Although once-daily **rivaroxaban** is simpler than twice-daily apixaban, rivaroxaban carries higher ischemic and hemorrhagic event risk.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 15.e9–15.e11</p>
-
-### Prescribing cascades
-
-- **Additional cascade example:** Alongside calcium channel blocker–induced edema leading to diuretic prescribing, Ham's notes **amiodarone-induced hypothyroidism** triggering thyroid replacement, and emphasizes that cascade risk increases directly with total medication count.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 15.e7–15.e8</p>
-
-### Practical barriers, medication reconciliation, nonpharmacologic care, and deprescribing
-
-- **Cost-related nonadherence:** Highest among older adults in fair or poor health, those with disabilities, and those facing food insecurity, who often trade off medications against food or housing.
-- **Tips for assessing medication adherence (Ham's Box 2.1):**
-  - Ask about prescription, OTC, and supplement use in different ways throughout an encounter.
-  - Request that patients bring all actual medications (preferred) or at least a medication list to every appointment.
-  - Have patients demonstrate inhaler, eyedrop, and topical medication technique.
-  - Explicitly inquire about missed doses and adherence barriers using **open-ended, nonjudgmental questions** (e.g., *"How many doses have you missed over the past week?"* rather than *"Have you missed any doses?"*).
-- **Adherence aids and administration barriers:** Useful tools include multi-compartment pillboxes (2–4 daily slots), electronic reminder alarms (helpful in cognitive impairment), eyedrop bottle guides for limited dexterity, **non–child-resistant caps** (ask proactively), and **spacers** (recommended for all older adults using metered-dose inhalers). Screen for **dysphagia** and educate patients and caregivers on drugs that **must not be crushed** (such as many extended-release tablets); also assess whether poor vision or dexterity impairs transdermal patch application.
-- **Pharmacist-led interventions and single-pharmacy rule:** A meta-analysis found **pharmacist-led interventions reduced ADRs by 35%** compared with **21%** for nonpharmacist-led interventions. Encourage patients to use **one single pharmacy** so all medications stay on one computer profile for interaction, duplication, and refill-adherence monitoring.
-- **Deprescribing execution:** When multiple PIMs are identified, best practice is to **discontinue one medication at a time** (with tapering when needed) to monitor for withdrawal symptoms or disease rebound, and **notify the patient's pharmacy** so discontinued drugs are not automatically refilled and inadvertently restarted. The Canadian Deprescribing Network provides deprescribing algorithms for nine medication classes.
-
-<figure><img src="hams8e_ch02_figure-2-2_10894e10.webp" alt="Figure 2.2"><figcaption>Five-step deprescribing process and clinical triggers to deprescribe (Ham's 8e, Fig. 2.2, p. 15.e9)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 15.e4, 15.e8–15.e12</p>
-
-### Practical approach to optimizing medications: the DRUGS guide
-
-- **Age-Friendly 4Ms framework:** Complements Hazzard's 5Ms by aligning every prescribing decision with **What Matters**, **Medication**, **Mentation**, and **Mobility**—ensuring necessary medications do not impair mentation, mobility, or the older adult's core health outcome goals.
-
-<figure><img src="hams8e_ch02_figure-2-1_28c08528.webp" alt="Figure 2.1"><figcaption>The 4Ms framework of Age-Friendly Health Systems (Ham's 8e, Fig. 2.1, p. 15.e8)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 15.e7–15.e8</p>
-
-</div>

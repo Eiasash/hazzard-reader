@@ -211,10 +211,6 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 
 <p class="section-sources">Sources: <a href="?chapter=4#p68">Hazzard p. 68</a>, <a href="?chapter=4#p71">p. 71–73</a>, <a href="?chapter=4#p79">p. 79</a></p>
 
-## Past exam questions
-
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.
-
 ## Key numbers
 
 | Number | What it means | Asked? |
@@ -230,6 +226,10 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | 24-hour | Continuous care or advanced medical technology level where skilled nursing may be cost-effective vs home care | — |
 
 <p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025 (chapter 3)</a>; <a href="https://www.btl.gov.il/benefits/old_age/Conditions_of_eligibility/gilMezake/Pages/gilPrisha.aspx">National Insurance Institute (pension age)</a></p>
+
+## Past exam questions
+
+No past exam questions are mapped to this chapter in the 2020–2026 reference list.
 
 ## Test yourself
 

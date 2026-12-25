@@ -2,7 +2,11 @@
 
 # The Aging Brain
 
-Rising global life expectancy has made cognitive decline and dementia an urgent medical priority: within the next decade, the disability caused by cognitive decline and dementia combined is expected to become the most expensive in health care (p835). Brain aging shares core cellular processes with other organs—defective autophagy, declining protein homeostasis (proteostasis), intracellular and extracellular protein aggregation, oxidative damage to proteins, nucleic acids, and membrane lipids, and impaired energy metabolism—yet neural cells express approximately **50 to 100 times** more genes than cells in other tissues, creating nervous-system-specific vulnerabilities in synaptic plasticity, excitability, and network connectivity (p835). This chapter moves from normal cognitive aging and resilience through structural, cellular, metabolic, ionic, neurotransmitter, endocrine, immune, neurotrophic, proteostatic, genetic, and emerging clearance mechanisms, concluding with modifiable preventive measures and biomarkers of aging and Alzheimer disease.
+Rising global life expectancy has made cognitive decline and dementia an urgent medical priority: within the next decade, the disability caused by cognitive decline and dementia combined is expected to become the most expensive in health care (p835).
+
+Brain aging shares core cellular processes with other organs—defective autophagy, declining protein homeostasis (proteostasis), intracellular and extracellular protein aggregation, oxidative damage to proteins, nucleic acids, and membrane lipids, and impaired energy metabolism—yet neural cells express approximately **50 to 100 times** more genes than cells in other tissues, creating nervous-system-specific vulnerabilities in synaptic plasticity, excitability, and network connectivity (p835).
+
+This chapter moves from normal cognitive aging and resilience through structural, cellular, metabolic, ionic, neurotransmitter, endocrine, immune, neurotrophic, proteostatic, genetic, and emerging clearance mechanisms, concluding with modifiable preventive measures and biomarkers of aging and Alzheimer disease.
 
 ## Aging and cognition
 

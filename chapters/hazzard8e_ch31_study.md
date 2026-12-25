@@ -384,12 +384,57 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a>; <a href="?chapter=27#p376">Ch. 27 p. 376</a>; <a href="?chapter=55#p831">Ch. 55 p. 831</a>; NICE NG128 2022 (stroke swallowing assessment); 2020 subspecialty exam, question 42, and Israel Ministry of Health aspiration-prevention letter (advanced dementia); Harrison 22e, pp. 2508, 3626–3628 (achalasia, myasthenia gravis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-caa086c8705cdeb3606c5536,mcq-5ca3f594502cdce2347b4070,mcq-1fc7887b9f88109afaaaf18b,mcq-0763892c4fe5cc16609cece1,mcq-bcae0dab35a2e9279066d221">Asked 8x · 2026, 2025, 2023, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Dysphagia, presbyphagia, and aspiration
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Dysphagia prevalence** | Near **15%** in independent community-dwelling older adults; above **40%** in institutions | Affects **7%–13%** of adults over age **65** |
+
+<p class="section-sources">Sources: Ham's 8e, p. 312</p>
+
+### Etiologies, neuromuscular mimics, and dysphagia-inducing medications
+
+- **Parkinson disease:** Impaired swallowing affects **almost 90%** of patients with Parkinson disease, substantially increasing aspiration risk.
+- **Edentulism and swallow initiation:** Roughly **20%** of older adults are edentulous. Because interaction between the tongue and teeth helps trigger the swallow response, tooth loss can produce reduced tongue propulsive force, prolonged submental muscle response time, delayed laryngeal vestibule closure, and delayed opening of the upper esophageal sphincter.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 312, 473–474</p>
+
+### Treatment: compensation, diet modification, and rehabilitation
+
+- **Texture-modified diets and safe-swallow strategies (LOE C–D):** Match diet texture (soft and bite-sized, minced and moist, pureed, or liquidized; LOE D) and commercially thickened drinks (LOE D) to the degree of chewing and swallowing impairment (LOE C). Present pureed or chopped foods in a **visually appealing** way (LOE C) to encourage intake, and consult a speech therapist for targeted strategies including **effortful swallow**, chin tuck, pacing, and controlled bolus size (LOE D).
+- **Managing dry mouth (LOE D):** Avoid caffeine, alcohol, tobacco, and dry, bulky, spicy, salty, or highly acidic foods; keep lips moist with petroleum jelly and take frequent sips of water. Sugarless hard candy or chewing gum can stimulate saliva **only** in patients without **dementia or dysphagia**.
+- **Mealtime strategies in dementia (LOE C):** Simplify meal presentation by serving **one food at a time**, arrange plates for self-feeding, reduce noise and visual clutter (plain tablecloth or placemat), use verbal cueing and **demonstrate eating motions** for imitation, watch for signs of rushing or swallowing difficulty, check for food pocketing, and offer **finger foods** once utensils can no longer be used.
+- **Baseline nutrition targets and mealtime support (LOE C–D):** Healthy older adults generally need **30 kcal/kg/day** and **1.0 g/kg/day** of protein (adjusted for malnutrition or stress; LOE C). Avoid restrictive diets in adults aged **≥75** (LOE C), fortify foods (eggs, oils, creams, protein powders, maltodextrin; LOE C), perform mouth care and place dentures **before** serving meals (LOE D), and give oral nutrition supplements **between meals** (not within 1 hour before a meal) or at bedtime so they do not displace meals (LOE D).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 315–316</p>
+
+### Oral versus nonoral intake and feeding tubes in advanced dementia
+
+- **PEG tube complications and gastroparesis caveat:** Beyond local infection and bacteremia, PEG complications include **peritonitis**, bleeding, **tumor seeding**, esophageal perforation, leaks, **buried bumper syndrome**, and tube dislodgement. Because a gastric PEG tube does not bypass the stomach, severe refractory gastroparesis requiring direct enteral feeding needs **jejunal access** (direct jejunostomy or PEG-J).
+- **Refeeding syndrome monitoring (LOE D):** During the **first week** of aggressive enteral or parenteral nutritional repletion, monitor closely for **hypophosphatemia, hypokalemia, hypomagnesemia**, hyperglycemia or hypoglycemia, fluid overload (daily weights and strict intake/output), and heart failure.
+- **Minimizing NPO duration (LOE C–D):** Schedule procedures and diagnostic tests **early in the day** to limit fasting time; if late-day testing is unavoidable, order an early breakfast.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 316, 473–474</p>
+
+</div>
+
 ## Israeli context
 
 <div lang="he" dir="rtl">
 <p><strong>איך מעבירים הנחיית מרקם?</strong> משרד הבריאות אימץ מינוח אחיד של IDDSI (International Dysphagia Diet Standardisation Initiative). קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור. המדרג כולל שמונה רמות, מ־0 עד 7: משקאות ברמות 0 עד 4 ומזונות ברמות 3 עד 7. לדוגמה, רמה 0 מציינת משקה דליל, רמה 4 סמיכות כבדה, רמה 6 מזון רך וחתוך ורמה 7 מזון רגיל. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. <a href="https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf">משרד הבריאות, 09.05.2021</a>.</p>
 <p><strong>מה בודקים ליד המיטה?</strong> אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה. בסוף הארוחה בודקים אם נותר מזון בפה, ומומלץ לא להשכיב את המטופל כ־20 דקות לאחר האכילה. רצוי לא להתקדם במרקם המזון או הנוזל ללא הערכה חוזרת. <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf">משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9</a>.</p>
-<p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית; הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א). הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג). הדרך המועדפת היא דרך הפה: דיאטנית מעריכה את הצרכים, קלינאית תקשורת מעריכה את הבליעה, וההאכלה זהירה, איטית וסבלנית (החלטה ו). אם אי אפשר להאכיל ולהשקות דרך הפה במידה הראויה מבחינה רפואית־תזונתית, יש לספק מזון ונוזלים בעירוי, בזונדה או ב־PEG; ככל שהדבר אפשרי מבחינה רפואית יש עדיפות ל־PEG, וזונדה משמשת רק באופן זמני ולא כתחליף קבוע (החלטה ח). מומלץ לשקול PEG בשלבים מוקדמים של הירידה התפקודית כשצפויים קשיים בהאכלה דרך הפה, למשל בחולה ערירי או בחולה עם אספירציות חוזרות; עם זאת, אין להתקין PEG בחולה עם קיהיון הנוטה למות בזמן מחלה חריפה או בחולה בשלב סופי כהגדרתו בחוק (החלטה ט). לעניין חולה בשלב סופי שאינו בעל כשרות יש להתחשב גם בתנאי סעיף 17 לחוק, ובכלל זה בהוראה הנפרדת בדבר נוזלים. <a href="https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf">המלצות המותב הארצי, החלטות א–ט, עמ׳ 5–6</a> · חוק החולה הנוטה למות, התשס״ו–2005, סעיף 17.</p>
+<p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית; הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א). הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג).</p>
+
+<p>הדרך המועדפת היא דרך הפה: דיאטנית מעריכה את הצרכים, קלינאית תקשורת מעריכה את הבליעה, וההאכלה זהירה, איטית וסבלנית (החלטה ו). אם אי אפשר להאכיל ולהשקות דרך הפה במידה הראויה מבחינה רפואית־תזונתית, יש לספק מזון ונוזלים בעירוי, בזונדה או ב־PEG; ככל שהדבר אפשרי מבחינה רפואית יש עדיפות ל־PEG, וזונדה משמשת רק באופן זמני ולא כתחליף קבוע (החלטה ח).</p>
+
+<p>מומלץ לשקול PEG בשלבים מוקדמים של הירידה התפקודית כשצפויים קשיים בהאכלה דרך הפה, למשל בחולה ערירי או בחולה עם אספירציות חוזרות; עם זאת, אין להתקין PEG בחולה עם קיהיון הנוטה למות בזמן מחלה חריפה או בחולה בשלב סופי כהגדרתו בחוק (החלטה ט). לעניין חולה בשלב סופי שאינו בעל כשרות יש להתחשב גם בתנאי סעיף 17 לחוק, ובכלל זה בהוראה הנפרדת בדבר נוזלים. <a href="https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf">המלצות המותב הארצי, החלטות א–ט, עמ׳ 5–6</a> · חוק החולה הנוטה למות, התשס״ו–2005, סעיף 17.</p>
 <p><strong>שתי עמדות נפרדות.</strong> המותב הארצי מחייב לספק מזון ונוזלים לחולה עם קיהיון הנוטה למות, גם באמצעים מלאכותיים, אלא אם יש הוריית נגד רפואית. האיגוד האמריקני לגריאטריה (AGS) אינו ממליץ על צינורות הזנה בדמנציה מתקדמת וממליץ להציע האכלה ידנית זהירה. אלה עמדות של שני גופים שונים, שאינן זהות זו לזו.</p>
 </div>
 
@@ -491,44 +536,3 @@ Past-exam questions linked to this chapter (2):
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Dysphagia, presbyphagia, and aspiration
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Dysphagia prevalence** | Near **15%** in independent community-dwelling older adults; above **40%** in institutions | Affects **7%–13%** of adults over age **65** |
-
-<p class="section-sources">Sources: Ham's 8e, p. 312</p>
-
-### Etiologies, neuromuscular mimics, and dysphagia-inducing medications
-
-- **Parkinson disease:** Impaired swallowing affects **almost 90%** of patients with Parkinson disease, substantially increasing aspiration risk.
-- **Edentulism and swallow initiation:** Roughly **20%** of older adults are edentulous. Because interaction between the tongue and teeth helps trigger the swallow response, tooth loss can produce reduced tongue propulsive force, prolonged submental muscle response time, delayed laryngeal vestibule closure, and delayed opening of the upper esophageal sphincter.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 312, 473–474</p>
-
-### Treatment: compensation, diet modification, and rehabilitation
-
-- **Texture-modified diets and safe-swallow strategies (LOE C–D):** Match diet texture (soft and bite-sized, minced and moist, pureed, or liquidized; LOE D) and commercially thickened drinks (LOE D) to the degree of chewing and swallowing impairment (LOE C). Present pureed or chopped foods in a **visually appealing** way (LOE C) to encourage intake, and consult a speech therapist for targeted strategies including **effortful swallow**, chin tuck, pacing, and controlled bolus size (LOE D).
-- **Managing dry mouth (LOE D):** Avoid caffeine, alcohol, tobacco, and dry, bulky, spicy, salty, or highly acidic foods; keep lips moist with petroleum jelly and take frequent sips of water. Sugarless hard candy or chewing gum can stimulate saliva **only** in patients without **dementia or dysphagia**.
-- **Mealtime strategies in dementia (LOE C):** Simplify meal presentation by serving **one food at a time**, arrange plates for self-feeding, reduce noise and visual clutter (plain tablecloth or placemat), use verbal cueing and **demonstrate eating motions** for imitation, watch for signs of rushing or swallowing difficulty, check for food pocketing, and offer **finger foods** once utensils can no longer be used.
-- **Baseline nutrition targets and mealtime support (LOE C–D):** Healthy older adults generally need **30 kcal/kg/day** and **1.0 g/kg/day** of protein (adjusted for malnutrition or stress; LOE C). Avoid restrictive diets in adults aged **≥75** (LOE C), fortify foods (eggs, oils, creams, protein powders, maltodextrin; LOE C), perform mouth care and place dentures **before** serving meals (LOE D), and give oral nutrition supplements **between meals** (not within 1 hour before a meal) or at bedtime so they do not displace meals (LOE D).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 315–316</p>
-
-### Oral versus nonoral intake and feeding tubes in advanced dementia
-
-- **PEG tube complications and gastroparesis caveat:** Beyond local infection and bacteremia, PEG complications include **peritonitis**, bleeding, **tumor seeding**, esophageal perforation, leaks, **buried bumper syndrome**, and tube dislodgement. Because a gastric PEG tube does not bypass the stomach, severe refractory gastroparesis requiring direct enteral feeding needs **jejunal access** (direct jejunostomy or PEG-J).
-- **Refeeding syndrome monitoring (LOE D):** During the **first week** of aggressive enteral or parenteral nutritional repletion, monitor closely for **hypophosphatemia, hypokalemia, hypomagnesemia**, hyperglycemia or hypoglycemia, fluid overload (daily weights and strict intake/output), and heart failure.
-- **Minimizing NPO duration (LOE C–D):** Schedule procedures and diagnostic tests **early in the day** to limit fasting time; if late-day testing is unavoidable, order an early breakfast.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 316, 473–474</p>
-
-</div>

@@ -57,7 +57,11 @@ Table 58-1 (p. 882): which factors predispose to delirium and which precipitate 
 
 Core features are **acute onset (hours to days) with 24-hour fluctuation** (confirm baseline from an informant; lucid intervals can deceive) and **inattention** (cannot repeat **5 digits forward or 3 backward**, fails months backward, loses thread). **Hypoactive delirium** is the more common subtype in older adults and carries a **poorer overall prognosis** (often missed as depression/fatigue). Perceptual disturbances (illusions or hallucinations) occur in about 15%; symptoms typically last ≥1 month, with as few as 20% resolving by 6 months.
 
-**Confusion Assessment Method (CAM)** (94%–100% sensitivity, 90%–95% specificity) requires **(1) acute onset + fluctuation AND (2) inattention**, PLUS **(3) disorganized thinking OR (4) altered consciousness** (normal alertness does not exclude CAM, while missing onset history prevents finalizing it). **Ultra-Brief CAM (UB-CAM)** starts with the **Ultra-Brief 2-item screener (UB-2)** (weekday + months backward from December; ≥1 error triggers the 3-minute diagnostic CAM, 3D-CAM). **4 A's Test (4AT)** (0–12 scale, 1–2 min): alertness (0 or 4) + abbreviated mental test 4 (AMT4: age, date of birth, place, year; 0–2) + attention months backward (0–2) + acute change/fluctuation (0 or 4); **≥4** suggests possible delirium, **1–3** possible cognitive impairment.
+**Confusion Assessment Method (CAM)** (94%–100% sensitivity, 90%–95% specificity) requires **(1) acute onset + fluctuation AND (2) inattention**, PLUS **(3) disorganized thinking OR (4) altered consciousness** (normal alertness does not exclude CAM, while missing onset history prevents finalizing it).
+
+**Ultra-Brief CAM (UB-CAM)** starts with the **Ultra-Brief 2-item screener (UB-2)** (weekday + months backward from December; ≥1 error triggers the 3-minute diagnostic CAM, 3D-CAM).
+
+**4 A's Test (4AT)** (0–12 scale, 1–2 min): alertness (0 or 4) + abbreviated mental test 4 (AMT4: age, date of birth, place, year; 0–2) + attention months backward (0–2) + acute change/fluctuation (0 or 4); **≥4** suggests possible delirium, **1–3** possible cognitive impairment.
 
 **Exam trap (CAM vs 4AT):** In a lucid interval with intact attention, CAM is negative while overnight fluctuation alone keeps 4AT ≥4; with acute change + inattention alone, 4AT reaches 4 while CAM still requires feature 3 or 4.
 
@@ -172,176 +176,6 @@ Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting
 
 <p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a> · <a href="?chapter=58#p882">pp. 882–886</a> · <a href="?chapter=58#p887">pp. 887–890</a> · <a href="?chapter=15#p211">Ch. 15, p. 211</a> · <a href="?chapter=60#p928">Ch. 60, p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-eccca84830066af8dba63fda,mcq-b14f606286b7110d9c822ade,mcq-951c823a478f4026c20d4bad,mcq-535b7272267f485ef68e8cac,mcq-dfc6865b46f8f70ea32d00cb,mcq-72a9aa156cbc5b8eae1840a9,mcq-6b6488b782c2b2fe03cb2ac8,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-6b8ad9219ef01f065f26f949,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-8c8695c6e0e9292f086c2501,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15,mcq-af7e2902ab0c68c1979a7e51,mcq-44875ac01536e75940855557,mcq-2300745d4729a76c5c6eaf36,mcq-194c7693fedb20234ecb92da,mcq-ac5dbf93b93126b7b23d4967,mcq-d764e07a9fdb51c47a768144,mcq-48b3e914fdc09c76a0914ec8,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-1ad50c81f4e5e743efca813b,mcq-64427e17545bbfb4d2df9118,mcq-ac16b91fc581bb67ba82ac50">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
-
-## Israeli context
-
-<p dir="rtl"><strong>במחלקה:</strong> משרד הבריאות ממליץ על CAM ובירור חמצון, כאב, עצירות ואצירת שתן; בדמנציה מתקדמת כאב מתבטא בצעקות, מיעוט אכילה או אפתיה, ואנטיפסיכוטי נשקל רק בסכנה, הפרעה לטיפול או הזיות הגורמות סבל.</p>
-
-<p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/delirium/">משרד הבריאות, דליריום (9.10.2024)</a> · <a href="https://www.gov.il/BlobFolder/generalpage/delirium-guide/he/Delirium.pdf">עלון וולפסון</a> · <a href="https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2706">הר״י, טיפול פליאטיבי בדמנציה (2026)</a></p>
-
-## Test yourself
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-951c823a478f4026c20d4bad"><span>June 2026 Q34</span> Delirium without a clear cause</a> <a class="study-source-link" href="?chapter=58#p879" aria-label="exam reference, p879">p879</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5f192d8d33ffd433758e1fc3"><span>May 2024 Q83</span> Characteristic EEG slowing</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-729fbafd5c19ea7d160566e7"><span>September 2024 Q6</span> Global EEG slowing</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8"><span>June 2025 Q33</span> Dopaminergic activity</a> <a class="study-source-link" href="?chapter=58#p881" aria-label="exam reference, p881">p881</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b14f606286b7110d9c822ade"><span>June 2026 Q40</span> Subsequent cognitive decline</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
-
-<details class="study-self-check" data-check-key="58s:recall-1"><summary>What are the characteristic EEG finding and neurotransmitter changes in delirium?</summary>
-
-<strong>Generalized slowing of cortical background (alpha) activity</strong> occurs on EEG [<a href="?chapter=58#p880">p. 880</a>]. Neurotransmitter abnormalities involve elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin [<a href="?chapter=58#p881">p. 881</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-2"><summary>What mortality multipliers are associated with delirium in the ICU and emergency department, and what fraction of cases do clinicians miss?</summary>
-
-<strong>ICU: 4-fold in-hospital and 6-fold 6-month mortality; ED: 7-fold 6-month</strong>. Clinicians miss up to 70%–85% across settings, making structured screening essential. (<a href="?chapter=58#p880">p. 880</a>)
-
-</details>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04351e8011b5f96dae499b8d"><span>December 2021 Q80</span> Reviewing deliriogenic drugs</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ac5dbf93b93126b7b23d4967"><span>June 2022 Q90</span> Metabolic precipitants</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2300745d4729a76c5c6eaf36"><span>June 2023 Q71</span> Precipitating factors</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="exam reference, p882">p882</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d764e07a9fdb51c47a768144"><span>June 2022 Q57</span> One-year prognosis</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="8e teaching passage, p880">p880</a></p>
-
-<details class="study-self-check" data-check-key="58s:recall-3"><summary>What are the CAM (Confusion Assessment Method)&#x27;s sensitivity and specificity?</summary>
-
-<strong>Sensitivity is 94%–100% and specificity is 90%–95%</strong>, making the Confusion Assessment Method highly accurate for bedside delirium detection. (<a href="?chapter=58#p880">p. 880</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-4"><summary>What are the five validated in-hospital precipitating factors for delirium, and what risk does each confer?</summary>
-
-<strong>Physical restraints, malnutrition, >3 medications added previous day (>70% psychoactive), indwelling bladder catheter, and any iatrogenic event</strong>; each confers 2–4-fold independent cumulative risk. (<a href="?chapter=58#p882">p. 882</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-5"><summary>In what share of delirium cases do medications contribute, and what are the risk multipliers by drug class?</summary>
-
-<strong>≥30% of cases</strong>: any psychoactive 4-fold, ≥2 psychoactives 5-fold, sedative-hypnotics 3–12-fold, narcotics 3-fold, anticholinergics 5–12-fold, making medication review essential. (<a href="?chapter=58#p882">p. 882</a>)
-
-</details>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-13dba157a8b968526f8555b0"><span>2020 Q88</span> Inattention at the bedside</a> <a class="study-source-link" href="?chapter=58#p883" aria-label="8e teaching passage, p883">p883</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-179fc62f1a0fa33f6358d88b"><span>December 2021 Q29</span> The cognitive examination</a> <a class="study-source-link" href="?chapter=58#p883" aria-label="8e teaching passage, p883">p883</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-af7e2902ab0c68c1979a7e51"><span>June 2023 Q77</span> Hypnotics and delirium</a> <a class="study-source-link" href="?chapter=58#p883" aria-label="exam reference, p883">p883</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8c8695c6e0e9292f086c2501"><span>May 2024 Q75</span> Incomplete CAM data</a> <a class="study-source-link" href="?chapter=58#p884" aria-label="exam reference, p884">p884</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-db4fae1b49abb4c1cb9d0127"><span>September 2024 Q25</span> Applying the CAM algorithm</a> <a class="study-source-link" href="?chapter=58#p884" aria-label="exam reference, p884">p884</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-36c1dda6663cb9192906f6ae"><span>June 2026 Q74</span> CAM versus 4AT</a> <a class="study-source-link" href="?chapter=58#p884" aria-label="exam reference, p884">p884</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dbb934b7ace8c448489dcf01"><span>June 2025 Q8</span> Delirium versus psychosis</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="exam reference, p886">p886</a></p>
-
-<details class="study-self-check" data-check-key="58s:recall-6"><summary>Which medication classes appear on the 2019 AGS Beers delirium list in Hazzard, and how did the 2023 Beers update modify opioids?</summary>
-
-<strong>Anticholinergics, antipsychotics, benzodiazepines, corticosteroids, H2-receptor antagonists, meperidine, nonbenzodiazepine hypnotics, tricyclic antidepressants</strong>; 2023 expands meperidine to opioids (balanced multimodal analgesia) and removes ranitidine. (<a href="?chapter=58#p883">p. 883</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-7"><summary>How strongly does dementia predispose to delirium, and what are the 6-month resolution and 1-year cognitive outcomes after delirium?</summary>
-
-<strong>Dementia confers a two- to fivefold risk of delirium</strong> [<a href="?chapter=58#p881">p. 881</a>]. <strong>Up to two-thirds of delirious patients have underlying dementia</strong> [<a href="?chapter=58#p881">p. 881</a>]. Symptoms typically last a month or more, with as few as 20% attaining complete resolution at 6 months [<a href="?chapter=58#p884">p. 884</a>]. Cognition can remain affected for up to a year, with increased risk of incident dementia [<a href="?chapter=58#p884">p. 884</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-8"><summary>Which motor subtype of delirium is most common in older adults and carries the poorer prognosis?</summary>
-
-<strong>Hypoactive delirium</strong> (lethargy, reduced psychomotor function) predominates in older adults and carries poorer prognosis because it is misattributed to low mood or fatigue. (<a href="?chapter=58#p883">p. 883</a>)
-
-</details>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1ad50c81f4e5e743efca813b"><span>2020 Q51</span> Anticholinergic medicines</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-392a084da2a4b39dd0a1eaed"><span>December 2021 Q98</span> Medicines causing sedation</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e0b0fade0816cdb5edd41071"><span>September 2024 Q89</span> Screening a fluctuating patient</a> <a class="study-source-link" href="?chapter=58#p884" aria-label="exam reference, p884">p884</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-64427e17545bbfb4d2df9118"><span>2020 Q38</span> When to perform lumbar puncture</a> <a class="study-source-link" href="?chapter=58#p885" aria-label="8e teaching passage, p885">p885</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ac16b91fc581bb67ba82ac50"><span>2020 Q6</span> Tethers and environmental care</a> <a class="study-source-link" href="?chapter=58#p888" aria-label="8e teaching passage, p888">p888</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-816b58388ce467ec350c72c3"><span>December 2021 Q85</span> Restraints as a precipitant</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ce0328117dbe2b4d9dd6b779"><span>2020 Q52</span> Memory across competing diagnoses</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="8e teaching passage, p886">p886</a></p>
-
-<details class="study-self-check" data-check-key="58s:recall-9"><summary>What are the two questions of the UB-2 screen, and what score on the 4AT suggests possible delirium?</summary>
-
-<strong>Day of week and months backward from December (UB-2)</strong>; ≥1 wrong triggers 3D-CAM. A 4AT score ≥4 (0–12 scale) suggests possible delirium. (<a href="?chapter=58#p884">p. 884</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-10"><summary>What digit-span results indicate inattention, and when are lumbar puncture, brain imaging, and EEG indicated in delirium?</summary>
-
-<strong>Cannot repeat 5 forward or 3 backward digits</strong>. Probably indicated in <5%–10% of delirium cases: LP (febrile with suspected meningitis/encephalitis), CT/MRI (new focal signs, head trauma, or no other identifiable cause), EEG (ordered for subclinical seizures or nonorganic psychiatric mimics; 17% false-negative and 22% false-positive rates for distinguishing delirious from nondelirious patients). (<a href="?chapter=58#p885">p. 885</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-11"><summary>Which clinical feature best separates delirium from acute psychosis, and how do hallucinations differ between them?</summary>
-
-<strong>Level of consciousness</strong> (altered vs normal; attention overlaps) separates them; hallucinations are usually visual in delirium (~15% perceptual disturbances) versus complex auditory in psychosis. (<a href="?chapter=58#p886">p. 886</a>)
-
-</details>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-44875ac01536e75940855557"><span>June 2023 Q73</span> Early mobilization after fracture</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="exam reference, p886">p886</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dc0464bd4d984c0b0a739fe8"><span>September 2024 Q40</span> New fluctuations in dementia</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="exam reference, p886">p886</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dfc6865b46f8f70ea32d00cb"><span>June 2026 Q14</span> Fluctuating arousal</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="exam reference, p886">p886</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6b8ad9219ef01f065f26f949"><span>September 2024 Q62</span> When to use antipsychotics</a> <a class="study-source-link" href="?chapter=58#p887" aria-label="exam reference, p887">p887</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-194c7693fedb20234ecb92da"><span>June 2023 Q11</span> Family-guided environmental care</a> <a class="study-source-link" href="?chapter=58#p888" aria-label="exam reference, p888">p888</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-598f048abb98dabbd6c59fd5"><span>December 2021 Q10</span> Analgesia during delirium</a> <a class="study-source-link" href="?chapter=58#p888" aria-label="8e teaching passage, p888">p888</a></p>
-
-<details class="study-self-check" data-check-key="58s:recall-12"><summary>What are the three components of Hazzard&#x27;s nonpharmacologic sleep protocol, and how much did it reduce hospital sleeping-medication use?</summary>
-
-<strong>Warm milk or herbal tea, relaxation music/tapes, and back massage</strong> reduced hospital sleeping-medication use from 54% to 31%, avoiding sedative exposure. (<a href="?chapter=58#p889">p. 889</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-13"><summary>What are Hazzard&#x27;s haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?</summary>
-
-<strong>Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable</strong> (IV monitored; most naive ≤2.5 mg total load), then ½ load divided over 24 h, taper over 48 h as agitation resolves. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (<a href="?chapter=58#p889">p. 889</a>)
-
-</details>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-48b3e914fdc09c76a0914ec8"><span>June 2022 Q53</span> Consent with fluctuating capacity</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="8e teaching passage, p889">p889</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-274382e2c38144a8f8c22a15"><span>May 2024 Q10</span> Antipsychotic adverse effects</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="exam reference, p889">p889</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f50f078f4e52cacdf4dd1730"><span>May 2024 Q13</span> Withdrawal delirium</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="exam reference, p889">p889</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-535b7272267f485ef68e8cac"><span>June 2026 Q27</span> Titration for severe agitation</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="exam reference, p889">p889</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eccca84830066af8dba63fda"><span>June 2026 Q58</span> Adjuncts for extreme agitation</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="exam reference, p889">p889</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-72a9aa156cbc5b8eae1840a9"><span>June 2025 Q90</span> Benzodiazepines in terminal agitation</a> <a class="study-source-link" href="?chapter=58#p890" aria-label="exam reference, p890">p890</a></p>
-
-<details class="study-self-check" data-check-key="58s:recall-14"><summary>In prior studies of postacute care admissions, what fraction of patients met full CAM criteria for delirium at admission, and what fraction of those admitted with delirium were still delirious a month later?</summary>
-
-<strong>16% met full CAM criteria at admission</strong> (another 50% subsyndromal), and >50% of delirious admissions remained delirious at 1 month, reflecting protracted postacute delirium. (<a href="?chapter=58#p890">p. 890</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="58s:recall-15"><summary>When are benzodiazepines the treatment of choice in delirium, and what dose of lorazepam does Hazzard recommend for severe agitated delirium at the end of life?</summary>
-
-<strong>Seizures and alcohol- or medication-related withdrawal syndromes</strong> [<a href="?chapter=58#p889">p. 889</a>]. At the end of life, delirium affects >80% of patients [<a href="?chapter=58#p890">p. 890</a>]. Estimates reach up to 83% at the end of life [<a href="?chapter=58#p880">p. 880</a>]. When sedation is needed for severe agitated delirium, choose a short-acting agent titrated to effect [<a href="?chapter=58#p890">p. 890</a>]. Lorazepam (starting dose 0.5–1.0 mg PO, IV, or SQ) is the agent of choice [<a href="?chapter=58#p890">p. 890</a>].
-
-</details>
-
-<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -521,3 +355,173 @@ CAM-ICU specificity | 95.9% | Ham's 8e (p. 212)</code></pre>
 <p class="section-sources">Sources: Ham's 8e, pp. 210, 212, 216</p>
 
 </div>
+
+## Israeli context
+
+<p dir="rtl"><strong>במחלקה:</strong> משרד הבריאות ממליץ על CAM ובירור חמצון, כאב, עצירות ואצירת שתן; בדמנציה מתקדמת כאב מתבטא בצעקות, מיעוט אכילה או אפתיה, ואנטיפסיכוטי נשקל רק בסכנה, הפרעה לטיפול או הזיות הגורמות סבל.</p>
+
+<p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/delirium/">משרד הבריאות, דליריום (9.10.2024)</a> · <a href="https://www.gov.il/BlobFolder/generalpage/delirium-guide/he/Delirium.pdf">עלון וולפסון</a> · <a href="https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2706">הר״י, טיפול פליאטיבי בדמנציה (2026)</a></p>
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-951c823a478f4026c20d4bad"><span>June 2026 Q34</span> Delirium without a clear cause</a> <a class="study-source-link" href="?chapter=58#p879" aria-label="exam reference, p879">p879</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5f192d8d33ffd433758e1fc3"><span>May 2024 Q83</span> Characteristic EEG slowing</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-729fbafd5c19ea7d160566e7"><span>September 2024 Q6</span> Global EEG slowing</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8"><span>June 2025 Q33</span> Dopaminergic activity</a> <a class="study-source-link" href="?chapter=58#p881" aria-label="exam reference, p881">p881</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b14f606286b7110d9c822ade"><span>June 2026 Q40</span> Subsequent cognitive decline</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
+
+<details class="study-self-check" data-check-key="58s:recall-1"><summary>What are the characteristic EEG finding and neurotransmitter changes in delirium?</summary>
+
+<strong>Generalized slowing of cortical background (alpha) activity</strong> occurs on EEG [<a href="?chapter=58#p880">p. 880</a>]. Neurotransmitter abnormalities involve elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin [<a href="?chapter=58#p881">p. 881</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-2"><summary>What mortality multipliers are associated with delirium in the ICU and emergency department, and what fraction of cases do clinicians miss?</summary>
+
+<strong>ICU: 4-fold in-hospital and 6-fold 6-month mortality; ED: 7-fold 6-month</strong>. Clinicians miss up to 70%–85% across settings, making structured screening essential. (<a href="?chapter=58#p880">p. 880</a>)
+
+</details>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04351e8011b5f96dae499b8d"><span>December 2021 Q80</span> Reviewing deliriogenic drugs</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ac5dbf93b93126b7b23d4967"><span>June 2022 Q90</span> Metabolic precipitants</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2300745d4729a76c5c6eaf36"><span>June 2023 Q71</span> Precipitating factors</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="exam reference, p882">p882</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d764e07a9fdb51c47a768144"><span>June 2022 Q57</span> One-year prognosis</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="8e teaching passage, p880">p880</a></p>
+
+<details class="study-self-check" data-check-key="58s:recall-3"><summary>What are the CAM (Confusion Assessment Method)&#x27;s sensitivity and specificity?</summary>
+
+<strong>Sensitivity is 94%–100% and specificity is 90%–95%</strong>, making the Confusion Assessment Method highly accurate for bedside delirium detection. (<a href="?chapter=58#p880">p. 880</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-4"><summary>What are the five validated in-hospital precipitating factors for delirium, and what risk does each confer?</summary>
+
+<strong>Physical restraints, malnutrition, >3 medications added previous day (>70% psychoactive), indwelling bladder catheter, and any iatrogenic event</strong>; each confers 2–4-fold independent cumulative risk. (<a href="?chapter=58#p882">p. 882</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-5"><summary>In what share of delirium cases do medications contribute, and what are the risk multipliers by drug class?</summary>
+
+<strong>≥30% of cases</strong>: any psychoactive 4-fold, ≥2 psychoactives 5-fold, sedative-hypnotics 3–12-fold, narcotics 3-fold, anticholinergics 5–12-fold, making medication review essential. (<a href="?chapter=58#p882">p. 882</a>)
+
+</details>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-13dba157a8b968526f8555b0"><span>2020 Q88</span> Inattention at the bedside</a> <a class="study-source-link" href="?chapter=58#p883" aria-label="8e teaching passage, p883">p883</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-179fc62f1a0fa33f6358d88b"><span>December 2021 Q29</span> The cognitive examination</a> <a class="study-source-link" href="?chapter=58#p883" aria-label="8e teaching passage, p883">p883</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-af7e2902ab0c68c1979a7e51"><span>June 2023 Q77</span> Hypnotics and delirium</a> <a class="study-source-link" href="?chapter=58#p883" aria-label="exam reference, p883">p883</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8c8695c6e0e9292f086c2501"><span>May 2024 Q75</span> Incomplete CAM data</a> <a class="study-source-link" href="?chapter=58#p884" aria-label="exam reference, p884">p884</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-db4fae1b49abb4c1cb9d0127"><span>September 2024 Q25</span> Applying the CAM algorithm</a> <a class="study-source-link" href="?chapter=58#p884" aria-label="exam reference, p884">p884</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-36c1dda6663cb9192906f6ae"><span>June 2026 Q74</span> CAM versus 4AT</a> <a class="study-source-link" href="?chapter=58#p884" aria-label="exam reference, p884">p884</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dbb934b7ace8c448489dcf01"><span>June 2025 Q8</span> Delirium versus psychosis</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="exam reference, p886">p886</a></p>
+
+<details class="study-self-check" data-check-key="58s:recall-6"><summary>Which medication classes appear on the 2019 AGS Beers delirium list in Hazzard, and how did the 2023 Beers update modify opioids?</summary>
+
+<strong>Anticholinergics, antipsychotics, benzodiazepines, corticosteroids, H2-receptor antagonists, meperidine, nonbenzodiazepine hypnotics, tricyclic antidepressants</strong>; 2023 expands meperidine to opioids (balanced multimodal analgesia) and removes ranitidine. (<a href="?chapter=58#p883">p. 883</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-7"><summary>How strongly does dementia predispose to delirium, and what are the 6-month resolution and 1-year cognitive outcomes after delirium?</summary>
+
+<strong>Dementia confers a two- to fivefold risk of delirium</strong> [<a href="?chapter=58#p881">p. 881</a>]. <strong>Up to two-thirds of delirious patients have underlying dementia</strong> [<a href="?chapter=58#p881">p. 881</a>]. Symptoms typically last a month or more, with as few as 20% attaining complete resolution at 6 months [<a href="?chapter=58#p884">p. 884</a>]. Cognition can remain affected for up to a year, with increased risk of incident dementia [<a href="?chapter=58#p884">p. 884</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-8"><summary>Which motor subtype of delirium is most common in older adults and carries the poorer prognosis?</summary>
+
+<strong>Hypoactive delirium</strong> (lethargy, reduced psychomotor function) predominates in older adults and carries poorer prognosis because it is misattributed to low mood or fatigue. (<a href="?chapter=58#p883">p. 883</a>)
+
+</details>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1ad50c81f4e5e743efca813b"><span>2020 Q51</span> Anticholinergic medicines</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-392a084da2a4b39dd0a1eaed"><span>December 2021 Q98</span> Medicines causing sedation</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e0b0fade0816cdb5edd41071"><span>September 2024 Q89</span> Screening a fluctuating patient</a> <a class="study-source-link" href="?chapter=58#p884" aria-label="exam reference, p884">p884</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-64427e17545bbfb4d2df9118"><span>2020 Q38</span> When to perform lumbar puncture</a> <a class="study-source-link" href="?chapter=58#p885" aria-label="8e teaching passage, p885">p885</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ac16b91fc581bb67ba82ac50"><span>2020 Q6</span> Tethers and environmental care</a> <a class="study-source-link" href="?chapter=58#p888" aria-label="8e teaching passage, p888">p888</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-816b58388ce467ec350c72c3"><span>December 2021 Q85</span> Restraints as a precipitant</a> <a class="study-source-link" href="?chapter=58#p882" aria-label="8e teaching passage, p882">p882</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ce0328117dbe2b4d9dd6b779"><span>2020 Q52</span> Memory across competing diagnoses</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="8e teaching passage, p886">p886</a></p>
+
+<details class="study-self-check" data-check-key="58s:recall-9"><summary>What are the two questions of the UB-2 screen, and what score on the 4AT suggests possible delirium?</summary>
+
+<strong>Day of week and months backward from December (UB-2)</strong>; ≥1 wrong triggers 3D-CAM. A 4AT score ≥4 (0–12 scale) suggests possible delirium. (<a href="?chapter=58#p884">p. 884</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-10"><summary>What digit-span results indicate inattention, and when are lumbar puncture, brain imaging, and EEG indicated in delirium?</summary>
+
+<strong>Cannot repeat 5 forward or 3 backward digits</strong>. Probably indicated in <5%–10% of delirium cases: LP (febrile with suspected meningitis/encephalitis), CT/MRI (new focal signs, head trauma, or no other identifiable cause), EEG (ordered for subclinical seizures or nonorganic psychiatric mimics; 17% false-negative and 22% false-positive rates for distinguishing delirious from nondelirious patients). (<a href="?chapter=58#p885">p. 885</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-11"><summary>Which clinical feature best separates delirium from acute psychosis, and how do hallucinations differ between them?</summary>
+
+<strong>Level of consciousness</strong> (altered vs normal; attention overlaps) separates them; hallucinations are usually visual in delirium (~15% perceptual disturbances) versus complex auditory in psychosis. (<a href="?chapter=58#p886">p. 886</a>)
+
+</details>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-44875ac01536e75940855557"><span>June 2023 Q73</span> Early mobilization after fracture</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="exam reference, p886">p886</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dc0464bd4d984c0b0a739fe8"><span>September 2024 Q40</span> New fluctuations in dementia</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="exam reference, p886">p886</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dfc6865b46f8f70ea32d00cb"><span>June 2026 Q14</span> Fluctuating arousal</a> <a class="study-source-link" href="?chapter=58#p886" aria-label="exam reference, p886">p886</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6b8ad9219ef01f065f26f949"><span>September 2024 Q62</span> When to use antipsychotics</a> <a class="study-source-link" href="?chapter=58#p887" aria-label="exam reference, p887">p887</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-194c7693fedb20234ecb92da"><span>June 2023 Q11</span> Family-guided environmental care</a> <a class="study-source-link" href="?chapter=58#p888" aria-label="exam reference, p888">p888</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-598f048abb98dabbd6c59fd5"><span>December 2021 Q10</span> Analgesia during delirium</a> <a class="study-source-link" href="?chapter=58#p888" aria-label="8e teaching passage, p888">p888</a></p>
+
+<details class="study-self-check" data-check-key="58s:recall-12"><summary>What are the three components of Hazzard&#x27;s nonpharmacologic sleep protocol, and how much did it reduce hospital sleeping-medication use?</summary>
+
+<strong>Warm milk or herbal tea, relaxation music/tapes, and back massage</strong> reduced hospital sleeping-medication use from 54% to 31%, avoiding sedative exposure. (<a href="?chapter=58#p889">p. 889</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-13"><summary>What are Hazzard&#x27;s haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?</summary>
+
+<strong>Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable</strong> (IV monitored; most naive ≤2.5 mg total load), then ½ load divided over 24 h, taper over 48 h as agitation resolves. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (<a href="?chapter=58#p889">p. 889</a>)
+
+</details>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-48b3e914fdc09c76a0914ec8"><span>June 2022 Q53</span> Consent with fluctuating capacity</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="8e teaching passage, p889">p889</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-274382e2c38144a8f8c22a15"><span>May 2024 Q10</span> Antipsychotic adverse effects</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="exam reference, p889">p889</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f50f078f4e52cacdf4dd1730"><span>May 2024 Q13</span> Withdrawal delirium</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="exam reference, p889">p889</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-535b7272267f485ef68e8cac"><span>June 2026 Q27</span> Titration for severe agitation</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="exam reference, p889">p889</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eccca84830066af8dba63fda"><span>June 2026 Q58</span> Adjuncts for extreme agitation</a> <a class="study-source-link" href="?chapter=58#p889" aria-label="exam reference, p889">p889</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-72a9aa156cbc5b8eae1840a9"><span>June 2025 Q90</span> Benzodiazepines in terminal agitation</a> <a class="study-source-link" href="?chapter=58#p890" aria-label="exam reference, p890">p890</a></p>
+
+<details class="study-self-check" data-check-key="58s:recall-14"><summary>In prior studies of postacute care admissions, what fraction of patients met full CAM criteria for delirium at admission, and what fraction of those admitted with delirium were still delirious a month later?</summary>
+
+<strong>16% met full CAM criteria at admission</strong> (another 50% subsyndromal), and >50% of delirious admissions remained delirious at 1 month, reflecting protracted postacute delirium. (<a href="?chapter=58#p890">p. 890</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="58s:recall-15"><summary>When are benzodiazepines the treatment of choice in delirium, and what dose of lorazepam does Hazzard recommend for severe agitated delirium at the end of life?</summary>
+
+<strong>Seizures and alcohol- or medication-related withdrawal syndromes</strong> [<a href="?chapter=58#p889">p. 889</a>]. At the end of life, delirium affects >80% of patients [<a href="?chapter=58#p890">p. 890</a>]. Estimates reach up to 83% at the end of life [<a href="?chapter=58#p880">p. 880</a>]. When sedation is needed for severe agitated delirium, choose a short-acting agent titrated to effect [<a href="?chapter=58#p890">p. 890</a>]. Lorazepam (starting dose 0.5–1.0 mg PO, IV, or SQ) is the agent of choice [<a href="?chapter=58#p890">p. 890</a>].
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

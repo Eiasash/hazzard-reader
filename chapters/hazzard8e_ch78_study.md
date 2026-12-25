@@ -329,6 +329,60 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 <p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1217</a>; <a href="?chapter=74#p1141">Hazzard ch. 74, p. 1141</a> (statins &gt;75 yr); ADA Standards of Care Section 10, 2027 (diabetes statin age 40–75 yr); 2024 American PAD guideline (ABI/TBI); Harrison 22e, p. 2181 (venous compression)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ee6477061bffbce186548a21,mcq-2cae81434ec4479d828221ef,mcq-0248cf414c0e282383f0c986,mcq-8c6249eede6e862a64792745,mcq-8c2e249d7c54762ff2a08ac6,mcq-f2e44734c8fb8cb63c290f7f">Asked 6x · 2026, 2024, 2023, 2022, 2021</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Peripheral arterial disease
+
+- **Bedside pulse localization:** Pulse palpation localizes the level of arterial disease—absent femoral pulses indicate **aortoiliac** disease, preserved femoral with absent popliteal pulses indicate **superficial femoral artery** disease, and preserved popliteal with absent tibial pulses indicate **tibial** arterial disease.
+- **Occult CAD and targeted screening:** Angiographic studies find **CAD in up to 90%** of patients with PAD—often asymptomatic because claudication limits exertion—making thorough cardiac assessment essential at diagnosis. Although population screening is not cost-effective, targeted ABI screening may benefit selected groups: age **>70 years**, current or former smokers, diabetes, abnormal pulse exam, or other established cardiovascular disease.
+- **ABI technique, diabetic caveat, and imaging limits:** Measure resting ABI using a **10–12 cm cuff** just above the ankle over the posterior tibial and dorsalis pedis arteries (Fig. 33.7). Nonvascular exertional leg pain shows normal ankle pressures at rest and after exercise; in asymptomatic or atypical PAD, a reduced ABI predicts shorter 6-minute walk distance, slower gait speed, and future cardiovascular events. <br><br>In diabetes, stiff vessels can yield a falsely normal ABI (**≥0.90 and <1.3**), so assess great-toe **TBI** (threshold **<0.70**, limited evidence). <br><br>Duplex ultrasound evaluates only femoral and distal vessels (not the iliac system), heavy plaque calcium in diabetic tibial vessels can obscure CTA contrast, and **CO₂ angiography** can reduce or eliminate iodinated contrast in CKD or contrast allergy.
+- **Arterial ulcers and strict contraindication to debridement:** Arterial ulcers typically form on the toes and anterior, dorsal, or lateral foot as "punched-out," well-demarcated lesions with a pale necrotic base, cool hairless shiny skin, and thickened opaque toenails (Fig. 33.6). **5-year mortality** after an arterial ulcer diagnosis reaches **up to 55%**, and in octogenarians CLTI frequently represents a terminal event regardless of intervention. <br><br>Avoid **all nicotine products** (potent vasoconstrictors). **Any debridement of an arterial ulcer is contraindicated** because ischemic tissue cannot heal and debridement worsens ischemia and enlarges the ulcer; prompt revascularization is the only effective path to healing, while evidence for topical dressings, pentoxifylline, cilostazol, or prostaglandins for arterial ulcer healing is limited or insufficient.
+- **Exercise benchmark and BEST-CLI trial:** Never revascularize claudication solely to prevent limb loss, as procedural complications can precipitate amputation. Consistent walking (**30 min 3×/week**) can double or triple maximal walking distance with outcomes comparable to iliac angioplasty and stenting. <br><br>In the **BEST-CLI trial** of critical limb ischemia with wounds, **surgical bypass** reduced major adverse limb events or death compared with an endovascular-first strategy when an **adequate single-segment great saphenous vein** was available; outcomes were similar when adequate vein conduit was lacking. Complex disease may also be treated with **hybrid** open-plus-endovascular procedures to reduce physiologic stress.
+
+<figure><img src="hams8e_ch33_figure-33-6_1baafe03.webp" alt="Figure 33.6"><figcaption>Arterial toenails with ischemic changes (Ham's 8e, Fig. 33.6, p. 346)</figcaption></figure>
+
+<figure><img src="hams8e_ch33_figure-33-7_4aa8e33a.webp" alt="Figure 33.7"><figcaption>Ankle-brachial index (ABI) measurement with ankle cuff and handheld Doppler probe (Ham's 8e, Fig. 33.7, p. 346)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 345–347, 592, 596–598</p>
+
+### Carotid artery stenosis
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **CEA vs stenting age threshold** | Prefers CEA over transfemoral CAS above age **80 years** | Prefers CEA over stenting above age **75 years** due to lower stroke risk, while listing **TCAR** as a high-risk option above age 75 |
+| **Asymptomatic carotid stenting (CREST-2)** | Does not establish routine asymptomatic stenting over medical therapy | Incorporates **CREST-2**, showing carotid stenting outperformed medical therapy alone for asymptomatic stenosis **≥70%**, with age alone no longer an exclusion criterion |
+| **Asymptomatic repair threshold** | Considers asymptomatic CEA above **70%–80%** stenosis if 30-day risk **<3%** and life expectancy **>5 years** | States surgical correction for **70%–99%** asymptomatic stenosis and accepts 30-day stroke/death risk **≤3%** for **>60%** stenosis with life expectancy **>5 years** |
+
+- **Exam, imaging caveats, and surveillance:** Up to **90%** of patients with cerebrovascular disease have concurrent cardiovascular disease, and absence of a carotid bruit does **not** exclude significant stenosis. **MRA** tends to **overestimate** stenosis severity and is limited by cost, availability, and ferrous implants (though many centers now use MRI protocols for pacemakers and ICDs), so reserve it for suspected stroke with intracranial imaging or severe iodinated contrast allergy. <br><br>While the **USPSTF** advises against population screening, Ham's notes selected adults **>60 years** with risk factors (hypertension and CAD, current smoking, first-degree relative with stroke, or planned CABG) may be considered. After revascularization, obtain **postoperative duplex ultrasound within 30 days** (plus contralateral monitoring if >50% stenosis), followed typically by yearly duplex surveillance.
+- **CEA, TCAR, and medical therapy details:** In symptomatic **>70%** stenosis, CEA lowers 5-year stroke risk from **28% to 13%** compared with medical therapy alone. <br><br>**TCAR** (hybrid neck exposure with flow reversal) is indicated for high-risk anatomy or physiology—age **>75 years**, severe COPD or CAD, prior neck dissection or irradiation, restenosis after CEA/CAS, high inaccessible lesions, contralateral occlusion, or cervical spine immobility—and achieved **~1.4%** 30-day stroke rates (**~0.6%** per-protocol) in the **ROADSTER** trials, with the lowest myocardial infarction rates in observational registry comparisons. <br><br>Give all patients with documented carotid disease a **high-potency statin regardless of cholesterol levels**; use **dual antiplatelet therapy** (aspirin plus clopidogrel) for symptomatic noncardioembolic carotid stroke/TIA, whereas combination therapy showed **no benefit** in asymptomatic carotid stenosis.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 592–595</p>
+
+### Abdominal aortic aneurysm
+
+- **Preoperative cardiac risk and ultrasound accuracy:** **CAD is the leading cause of mortality after AAA repair**, making functional reserve estimation (METs) and cardiac optimization critical before surgery. Abdominal ultrasound has sensitivity and specificity **close to 100%** for AAA detection, though CT gives more reproducible measurements and 3D anatomic mapping for operative planning.
+- **Screening guidance nuance:** The **USPSTF** recommends one-time ultrasound screening for ever-smoking men aged **65–75 years**; although the USPSTF gives no recommendation for ever-smoking women, most professional societies advise screening women in the same age range.
+- **EVAR vs open durability and ruptured AAA:** Despite lower perioperative morbidity, long-term survival and quality of life are similar—in a prospective trial, **6-year survival** was **68.9%** with EVAR vs **69.9%** with open repair, while **6-year reintervention** was higher after EVAR (**29.6%** vs **18.1%**). EVAR can also stabilize **ruptured AAAs** rapidly without a laparotomy that might decompress retroperitoneal tamponade.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 595–596</p>
+
+### Chronic venous insufficiency
+
+- **Venous leg ulcer features and mimics:** Venous leg ulcers (VLUs) typically occur on the **distal one-third** of the lower leg (mid-calf to just below the ankle) with irregular shapes and well-defined borders. Associated signs include **telangiectasias**, **corona phlebectatica** (dilated ankle/foot veins), **atrophie blanche** (atrophic white scarring), lipodermatosclerosis, and **inverted champagne-bottle leg deformity** (Fig. 33.5). Evaluate for coexisting arterial disease (mixed ulcers) and nonvenous mimics: **malignancy, pyoderma gangrenosum, vasculitis, sickle cell disease, and calciphylaxis**.
+- **Compression cutoffs and adherence:** Arterial disease is often cited as contraindicating compression below an **ABI of 0.8**, though many RCTs use a stricter cutoff of **0.9**. Compression grades span light (**14–17 mm Hg**), moderate (**18–24 mm Hg**), high (**23–35 mm Hg**), and extra-high (**up to 60 mm Hg**); because higher pressure lowers ulcer recurrence at the cost of reduced adherence, prescribe the **highest pressure acceptable to the patient** as **lifelong** therapy.
+- **Wound cleansing, dressings, and disposition:** Cleanse and debride VLUs with a nontoxic agent—**hypochlorous acid** (applied via moistened sterile gauze) is preferred for its antimicrobial action without damaging viable tissue. A **Cochrane review** found **sucralfate** and **silver dressings** increased VLU healing probability. Manage mild-to-moderate VLUs outpatient with wound specialists, and admit patients with limb-threatening disease or severe infection who cannot perform self-care.
+
+<figure><img src="hams8e_ch33_figure-33-5_b212f9cb.webp" alt="Figure 33.5"><figcaption>Inverted champagne-bottle leg deformity with venous disease (Ham's 8e, Fig. 33.5, p. 345)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 344–345</p>
+
+</div>
+
 ## Israeli context
 
 **צליעה לסירוגין לעומת איסכמיה במנוחה.** האיגוד הישראלי לכירורגיה של כלי הדם מציע לברר אחרי כמה מטרים המטופל נאלץ לעצור והאם הסיבה היא כאב ברגל, קוצר נשימה או מגבלה אחרת. כאב בכף הרגל בשכיבה שמוקל בהורדת הרגל, או פצע שאינו מחלים, מחייבים הערכת אספקת הדם. כאשר הסתיידות מקשה לפרש את מדד הקרסול–זרוע, אפשר להיעזר במדד בוהן–זרוע או ברישום גלי נפח. [הר״י, מחלות כלי דם פריפריים בגפיים, סעיפי התסמינים והערכת כלי הדם](https://israelivascular.ima.org.il/ViewContent.aspx?CategoryId=11877).
@@ -440,57 +494,3 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Peripheral arterial disease
-
-- **Bedside pulse localization:** Pulse palpation localizes the level of arterial disease—absent femoral pulses indicate **aortoiliac** disease, preserved femoral with absent popliteal pulses indicate **superficial femoral artery** disease, and preserved popliteal with absent tibial pulses indicate **tibial** arterial disease.
-- **Occult CAD and targeted screening:** Angiographic studies find **CAD in up to 90%** of patients with PAD—often asymptomatic because claudication limits exertion—making thorough cardiac assessment essential at diagnosis. Although population screening is not cost-effective, targeted ABI screening may benefit selected groups: age **>70 years**, current or former smokers, diabetes, abnormal pulse exam, or other established cardiovascular disease.
-- **ABI technique, diabetic caveat, and imaging limits:** Measure resting ABI using a **10–12 cm cuff** just above the ankle over the posterior tibial and dorsalis pedis arteries (Fig. 33.7). Nonvascular exertional leg pain shows normal ankle pressures at rest and after exercise; in asymptomatic or atypical PAD, a reduced ABI predicts shorter 6-minute walk distance, slower gait speed, and future cardiovascular events. In diabetes, stiff vessels can yield a falsely normal ABI (**≥0.90 and <1.3**), so assess great-toe **TBI** (threshold **<0.70**, limited evidence). Duplex ultrasound evaluates only femoral and distal vessels (not the iliac system), heavy plaque calcium in diabetic tibial vessels can obscure CTA contrast, and **CO₂ angiography** can reduce or eliminate iodinated contrast in CKD or contrast allergy.
-- **Arterial ulcers and strict contraindication to debridement:** Arterial ulcers typically form on the toes and anterior, dorsal, or lateral foot as "punched-out," well-demarcated lesions with a pale necrotic base, cool hairless shiny skin, and thickened opaque toenails (Fig. 33.6). **5-year mortality** after an arterial ulcer diagnosis reaches **up to 55%**, and in octogenarians CLTI frequently represents a terminal event regardless of intervention. Avoid **all nicotine products** (potent vasoconstrictors). **Any debridement of an arterial ulcer is contraindicated** because ischemic tissue cannot heal and debridement worsens ischemia and enlarges the ulcer; prompt revascularization is the only effective path to healing, while evidence for topical dressings, pentoxifylline, cilostazol, or prostaglandins for arterial ulcer healing is limited or insufficient.
-- **Exercise benchmark and BEST-CLI trial:** Never revascularize claudication solely to prevent limb loss, as procedural complications can precipitate amputation. Consistent walking (**30 min 3×/week**) can double or triple maximal walking distance with outcomes comparable to iliac angioplasty and stenting. In the **BEST-CLI trial** of critical limb ischemia with wounds, **surgical bypass** reduced major adverse limb events or death compared with an endovascular-first strategy when an **adequate single-segment great saphenous vein** was available; outcomes were similar when adequate vein conduit was lacking. Complex disease may also be treated with **hybrid** open-plus-endovascular procedures to reduce physiologic stress.
-
-<figure><img src="hams8e_ch33_figure-33-6_1baafe03.webp" alt="Figure 33.6"><figcaption>Arterial toenails with ischemic changes (Ham's 8e, Fig. 33.6, p. 346)</figcaption></figure>
-
-<figure><img src="hams8e_ch33_figure-33-7_4aa8e33a.webp" alt="Figure 33.7"><figcaption>Ankle-brachial index (ABI) measurement with ankle cuff and handheld Doppler probe (Ham's 8e, Fig. 33.7, p. 346)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 345–347, 592, 596–598</p>
-
-### Carotid artery stenosis
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **CEA vs stenting age threshold** | Prefers CEA over transfemoral CAS above age **80 years** | Prefers CEA over stenting above age **75 years** due to lower stroke risk, while listing **TCAR** as a high-risk option above age 75 |
-| **Asymptomatic carotid stenting (CREST-2)** | Does not establish routine asymptomatic stenting over medical therapy | Incorporates **CREST-2**, showing carotid stenting outperformed medical therapy alone for asymptomatic stenosis **≥70%**, with age alone no longer an exclusion criterion |
-| **Asymptomatic repair threshold** | Considers asymptomatic CEA above **70%–80%** stenosis if 30-day risk **<3%** and life expectancy **>5 years** | States surgical correction for **70%–99%** asymptomatic stenosis and accepts 30-day stroke/death risk **≤3%** for **>60%** stenosis with life expectancy **>5 years** |
-
-- **Exam, imaging caveats, and surveillance:** Up to **90%** of patients with cerebrovascular disease have concurrent cardiovascular disease, and absence of a carotid bruit does **not** exclude significant stenosis. **MRA** tends to **overestimate** stenosis severity and is limited by cost, availability, and ferrous implants (though many centers now use MRI protocols for pacemakers and ICDs), so reserve it for suspected stroke with intracranial imaging or severe iodinated contrast allergy. While the **USPSTF** advises against population screening, Ham's notes selected adults **>60 years** with risk factors (hypertension and CAD, current smoking, first-degree relative with stroke, or planned CABG) may be considered. After revascularization, obtain **postoperative duplex ultrasound within 30 days** (plus contralateral monitoring if >50% stenosis), followed typically by yearly duplex surveillance.
-- **CEA, TCAR, and medical therapy details:** In symptomatic **>70%** stenosis, CEA lowers 5-year stroke risk from **28% to 13%** compared with medical therapy alone. **TCAR** (hybrid neck exposure with flow reversal) is indicated for high-risk anatomy or physiology—age **>75 years**, severe COPD or CAD, prior neck dissection or irradiation, restenosis after CEA/CAS, high inaccessible lesions, contralateral occlusion, or cervical spine immobility—and achieved **~1.4%** 30-day stroke rates (**~0.6%** per-protocol) in the **ROADSTER** trials, with the lowest myocardial infarction rates in observational registry comparisons. Give all patients with documented carotid disease a **high-potency statin regardless of cholesterol levels**; use **dual antiplatelet therapy** (aspirin plus clopidogrel) for symptomatic noncardioembolic carotid stroke/TIA, whereas combination therapy showed **no benefit** in asymptomatic carotid stenosis.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 592–595</p>
-
-### Abdominal aortic aneurysm
-
-- **Preoperative cardiac risk and ultrasound accuracy:** **CAD is the leading cause of mortality after AAA repair**, making functional reserve estimation (METs) and cardiac optimization critical before surgery. Abdominal ultrasound has sensitivity and specificity **close to 100%** for AAA detection, though CT gives more reproducible measurements and 3D anatomic mapping for operative planning.
-- **Screening guidance nuance:** The **USPSTF** recommends one-time ultrasound screening for ever-smoking men aged **65–75 years**; although the USPSTF gives no recommendation for ever-smoking women, most professional societies advise screening women in the same age range.
-- **EVAR vs open durability and ruptured AAA:** Despite lower perioperative morbidity, long-term survival and quality of life are similar—in a prospective trial, **6-year survival** was **68.9%** with EVAR vs **69.9%** with open repair, while **6-year reintervention** was higher after EVAR (**29.6%** vs **18.1%**). EVAR can also stabilize **ruptured AAAs** rapidly without a laparotomy that might decompress retroperitoneal tamponade.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 595–596</p>
-
-### Chronic venous insufficiency
-
-- **Venous leg ulcer features and mimics:** Venous leg ulcers (VLUs) typically occur on the **distal one-third** of the lower leg (mid-calf to just below the ankle) with irregular shapes and well-defined borders. Associated signs include **telangiectasias**, **corona phlebectatica** (dilated ankle/foot veins), **atrophie blanche** (atrophic white scarring), lipodermatosclerosis, and **inverted champagne-bottle leg deformity** (Fig. 33.5). Evaluate for coexisting arterial disease (mixed ulcers) and nonvenous mimics: **malignancy, pyoderma gangrenosum, vasculitis, sickle cell disease, and calciphylaxis**.
-- **Compression cutoffs and adherence:** Arterial disease is often cited as contraindicating compression below an **ABI of 0.8**, though many RCTs use a stricter cutoff of **0.9**. Compression grades span light (**14–17 mm Hg**), moderate (**18–24 mm Hg**), high (**23–35 mm Hg**), and extra-high (**up to 60 mm Hg**); because higher pressure lowers ulcer recurrence at the cost of reduced adherence, prescribe the **highest pressure acceptable to the patient** as **lifelong** therapy.
-- **Wound cleansing, dressings, and disposition:** Cleanse and debride VLUs with a nontoxic agent—**hypochlorous acid** (applied via moistened sterile gauze) is preferred for its antimicrobial action without damaging viable tissue. A **Cochrane review** found **sucralfate** and **silver dressings** increased VLU healing probability. Manage mild-to-moderate VLUs outpatient with wound specialists, and admit patients with limb-threatening disease or severe infection who cannot perform self-care.
-
-<figure><img src="hams8e_ch33_figure-33-5_b212f9cb.webp" alt="Figure 33.5"><figcaption>Inverted champagne-bottle leg deformity with venous disease (Ham's 8e, Fig. 33.5, p. 345)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 344–345</p>
-
-</div>

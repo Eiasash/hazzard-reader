@@ -484,6 +484,93 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 <p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a> · <a href="?chapter=42#p619">pp. 619–621</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-10f0de0773043fed8129feaf,mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-14024c36301bd94117cfdcb6,mcq-368d1c6ff706583ac2c3f156,mcq-0bc3f87851eec6c1dbe14f6a,mcq-7b6cc300fca7b2feb736490d,mcq-79233eb27b6824ea7b609f8d,mcq-77f06f1660813e299868c240,mcq-15cb6cf6f024d61f71bb1c94,mcq-c69b8e39936a3e480b518b24">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Baseline reserve, age, and frailty
+
+- **Surgical volume in older adults:** Adults older than **65** account for the highest share of surgical procedures (some studies estimate **over half** of all operations), and age **>80** carries elevated mortality, readmission, and complication rates.
+- **ACS NSQIP Surgical Risk Calculator:** Uses patient and procedure variables to estimate sepsis, nursing-facility discharge, renal failure, and hospital length of stay, and incorporates geriatric-specific event rates including **postoperative delirium**, **functional decline**, and **use of new mobility aids**.
+- **Bed-rest deconditioning:** In adults older than **60**, **10 days of bed rest** causes muscle loss comparable to a **decade of normal aging**. Counter cumulative hospital stressors (sleep and sensory deprivation, NPO caloric deficits, drug side effects) with resistance training, nutritional consultation/supplementation, and vitamin D when appropriate.
+
+<p class="section-sources">Sources: Ham's 8e, p. 71</p>
+
+### Cardiac physiology, risk stratification, and organ-system aging
+
+- **Active cardiac conditions:** Before nonurgent noncardiac surgery, screen for conditions requiring urgent treatment—unstable coronary syndromes, decompensated heart failure, uncontrolled arrhythmias, or severe symptomatic valvular disease.
+- **Surgical risk calculators and functional capacity:** Low-risk ambulatory surgeries do not increase cardiac event risk and need no further cardiac workup. For intermediate- or high-risk surgery, estimate MACE using the **RCRI**, **ACS NSQIP Surgical Risk Calculator**, or **ACS NSQIP MICA** calculator (**≥1 point on RCRI** may warrant further cardiac assessment). Gauge the **4 METs** threshold using standardized ADL questions such as the **Duke Activity Status Index (DASI)**; inability to achieve 4 METs indicates poor functional status and warrants additional testing and cardiology consultation.
+- **Perioperative beta-blockers and statins:** Do **not** initiate prophylactic beta-blockers solely for surgery (higher stroke and mortality risk). Continue chronic beta-blockers; starting one well in advance to assess safety and tolerability may be reasonable only for **RCRI ≥3** or intermediate/high perioperative ischemia risk. Perioperative **statins** reduce mortality—continue chronic therapy, and initiating a statin perioperatively is reasonable in patients meeting clinical risk criteria, especially for high-risk procedures.
+
+<figure><img src="hams8e_ch09_figure-9-2_3d150fbf.webp" alt="Figure 9.2"><figcaption>Preoperative cardiac evaluation algorithm; note updated DES delays in text—12 months for ACS and 6 months for chronic CAD (Ham's 8e, Fig. 9.2, p. 73)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 72–74</p>
+
+### Pulmonary, renal, infectious, aspiration, glucose, pressure-injury, and emergency-surgery risks
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Regional vs general anesthesia** | After adjusting for baseline risk, spinal vs general anesthesia did not predict overall outcomes (Harrison: less pneumonia and respiratory failure with spinal or epidural) | States **regional anesthesia is preferred when possible** to reduce postoperative pulmonary complications (PPCs) |
+
+- **PPC epidemiology and age gradient:** PPCs occur at rates similar to cardiac complications, with higher mortality above age **70**. Surgical pulmonary risk rises above age **50**, and patients aged **>80** have **5-fold** higher odds of a PPC. Additional chronic risk factors include **interstitial lung disease**, **obesity**, and **obstructive sleep apnea**.
+- **Preoperative pulmonary testing cutoffs:** Recommend **spirometry** before **lung resection** (and selectively to assess underlying lung disease); baseline arterial blood gas can establish reference values if postoperative ventilation may be needed. On **pulse oximetry**, resting oxygen saturation **<95%** **doubles** PPC risk and **<90%** increases PPC risk **10-fold**.
+- **Prehabilitation and aspiration prevention:** Preoperative **aerobic exercise** and **inspiratory muscle training** reduce PPCs and hospital length of stay (especially in COPD or asthma undergoing cardiac or abdominal surgery). Reduce aspiration and pneumonia by getting patients **up to a chair for meals**, maintaining **oral hygiene**, avoiding **unnecessary acid-blocking medications** and psychoactive drugs, removing **nasogastric tubes** promptly, elevating the head of bed, avoiding hypervolemia, and minimizing opioids.
+- **Emergency surgery goals check:** Even in surgical emergencies, pause for a brief review of **preoperative functional reserve and goals of care**, because older adults with low baseline function face high morbidity and loss of independence and may decline surgery if expected outcomes conflict with their goals.
+
+**Pulmonary risk factors**
+
+| Category | Risk factor |
+| --- | --- |
+| **Patient** | Age >60 years |
+| **Patient** | COPD |
+| **Patient** | Restrictive lung disease |
+| **Patient** | Pulmonary arterial hypertension |
+| **Patient** | Smoking |
+| **Patient** | Congestive heart failure |
+| **Patient** | Poor functional status |
+| **Patient** | ASA classification ≥2 |
+| **Patient** | Perioperative delirium |
+| **Laboratory** | Albumin <3.5 g/dL |
+| **Procedure / anesthesia** | Surgery longer than 3 hours |
+| **Procedure / anesthesia** | Abdominal, thoracic, neurosurgery, head and neck, vascular, aortic aneurysm repair, or emergency surgery |
+| **Procedure / anesthesia** | General anesthesia |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 72, 74–75</p>
+
+### Discussing surgery, anesthesia, and preoperative planning
+
+- **Goals of care and palliative option first:** Begin preoperative evaluation by assessing **cognitive capacity** to understand the procedure and clarifying priorities (function and independence vs survival), explicitly reviewing nonoperative and **palliative care** options and updating end-of-life directives before major high-risk surgery.
+- **Standardized co-management programs:** Structured surgical–medical models include **AGS CoCare: Ortho** (standardized role delegation and communication protocols for orthopedic co-management) and the **Geriatric Surgery Verification (GSV)** Quality Improvement Program.
+
+<figure><img src="hams8e_ch09_figure-9-1_102dab26.webp" alt="Figure 9.1"><figcaption>Stepwise preoperative evaluation starting with goals of care (Ham's 8e, Fig. 9.1, p. 72)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 71–72</p>
+
+### Postoperative care, delirium, and complications
+
+- **Postoperative anemia and the FOCUS trial:** Citing the **2023 AABB guidelines** (transfuse at Hb **<7 g/dL**, **<7.5 g/dL** in cardiac surgery, and **<8 g/dL** in orthopedic surgery or preexisting cardiovascular disease; also noting a general perioperative Hb goal **>7 g/dL**, or **>8 g/dL** in CAD), Ham's highlights the **FOCUS trial**, which showed **no difference** in mortality, functional status, cardiac events, infection, VTE, stroke, or heart failure between liberal and restrictive transfusion thresholds.
+- **Preventable delirium:** **30%–40%** of hospital delirium is preventable; **AGS CoCare: HELP** (formerly the Hospital Elder Life Program) reduces delirium, functional decline, hospital falls, length of stay, nursing-home placement, and readmissions.
+
+<p class="section-sources">Sources: Ham's 8e, p. 75</p>
+
+### Perioperative anticoagulants, antiplatelets, diabetes drugs, and thromboprophylaxis
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Major orthopedic VTE prophylaxis duration** | **21 to 31 days** after hip fracture surgery [p. 801]; no duration given for elective hip or knee replacement. Harrison [p. 953]: **30 days** after elective hip replacement and **10–14 days** after knee replacement. | **10–35 days** (aiming for **35 days** when possible) using **LMWH** first-line plus **intermittent pneumatic compression (IPC)** for elective hip/knee replacement and hip fracture repair |
+
+- **Perioperative aspirin and POISE-2:** In the **POISE-2** trial, stopping aspirin perioperatively did not reduce mortality or nonfatal MI, whereas patients with **prior PCI** may benefit from continuing aspirin (lower mortality and nonfatal MI). Patients with CAD without prior stenting may continue aspirin when ischemic risk outweighs bleeding risk, though aspirin is more commonly held for **spinal or ophthalmologic** surgery; do **not** start aspirin preoperatively de novo unless ischemic risk outweighs bleeding risk.
+- **Surgical VTE prophylaxis nuances:** **LMWH** is more effective than UFH for preventing DVT in hospitalized patients. For **major abdominal, pelvic, or gynecologic cancer surgery** without high bleeding risk, combine daily LMWH (or low-dose UFH TID) with IPC and extend LMWH for **4 weeks (28 days)** post-discharge; mechanical prophylaxis should **not** be used as monotherapy in surgical cancer patients.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 72–73, 75–77</p>
+
+</div>
+
 ## Israeli context
 
 בישראל חיו בסוף 2025 כ־1,316,700 תושבים בני 65 ומעלה (13.3% מהאוכלוסייה), ומהם כ־46% בני 75 ומעלה וכ־13% בני 85 ומעלה. באותה שנה נרשמו במרשם המוגבלויות כ־583,700 בני 65 ומעלה (42.2% מכלל הרשומים), נתון המדגיש את חשיבות הסינון הגריאטרי הטרום־ניתוחי.
@@ -609,90 +696,3 @@ Hazzard defers cardiac evaluation to ACC/AHA guidelines [<a href="?chapter=27#p3
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Baseline reserve, age, and frailty
-
-- **Surgical volume in older adults:** Adults older than **65** account for the highest share of surgical procedures (some studies estimate **over half** of all operations), and age **>80** carries elevated mortality, readmission, and complication rates.
-- **ACS NSQIP Surgical Risk Calculator:** Uses patient and procedure variables to estimate sepsis, nursing-facility discharge, renal failure, and hospital length of stay, and incorporates geriatric-specific event rates including **postoperative delirium**, **functional decline**, and **use of new mobility aids**.
-- **Bed-rest deconditioning:** In adults older than **60**, **10 days of bed rest** causes muscle loss comparable to a **decade of normal aging**. Counter cumulative hospital stressors (sleep and sensory deprivation, NPO caloric deficits, drug side effects) with resistance training, nutritional consultation/supplementation, and vitamin D when appropriate.
-
-<p class="section-sources">Sources: Ham's 8e, p. 71</p>
-
-### Cardiac physiology, risk stratification, and organ-system aging
-
-- **Active cardiac conditions:** Before nonurgent noncardiac surgery, screen for conditions requiring urgent treatment—unstable coronary syndromes, decompensated heart failure, uncontrolled arrhythmias, or severe symptomatic valvular disease.
-- **Surgical risk calculators and functional capacity:** Low-risk ambulatory surgeries do not increase cardiac event risk and need no further cardiac workup. For intermediate- or high-risk surgery, estimate MACE using the **RCRI**, **ACS NSQIP Surgical Risk Calculator**, or **ACS NSQIP MICA** calculator (**≥1 point on RCRI** may warrant further cardiac assessment). Gauge the **4 METs** threshold using standardized ADL questions such as the **Duke Activity Status Index (DASI)**; inability to achieve 4 METs indicates poor functional status and warrants additional testing and cardiology consultation.
-- **Perioperative beta-blockers and statins:** Do **not** initiate prophylactic beta-blockers solely for surgery (higher stroke and mortality risk). Continue chronic beta-blockers; starting one well in advance to assess safety and tolerability may be reasonable only for **RCRI ≥3** or intermediate/high perioperative ischemia risk. Perioperative **statins** reduce mortality—continue chronic therapy, and initiating a statin perioperatively is reasonable in patients meeting clinical risk criteria, especially for high-risk procedures.
-
-<figure><img src="hams8e_ch09_figure-9-2_3d150fbf.webp" alt="Figure 9.2"><figcaption>Preoperative cardiac evaluation algorithm; note updated DES delays in text—12 months for ACS and 6 months for chronic CAD (Ham's 8e, Fig. 9.2, p. 73)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 72–74</p>
-
-### Pulmonary, renal, infectious, aspiration, glucose, pressure-injury, and emergency-surgery risks
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Regional vs general anesthesia** | After adjusting for baseline risk, spinal vs general anesthesia did not predict overall outcomes (Harrison: less pneumonia and respiratory failure with spinal or epidural) | States **regional anesthesia is preferred when possible** to reduce postoperative pulmonary complications (PPCs) |
-
-- **PPC epidemiology and age gradient:** PPCs occur at rates similar to cardiac complications, with higher mortality above age **70**. Surgical pulmonary risk rises above age **50**, and patients aged **>80** have **5-fold** higher odds of a PPC. Additional chronic risk factors include **interstitial lung disease**, **obesity**, and **obstructive sleep apnea**.
-- **Preoperative pulmonary testing cutoffs:** Recommend **spirometry** before **lung resection** (and selectively to assess underlying lung disease); baseline arterial blood gas can establish reference values if postoperative ventilation may be needed. On **pulse oximetry**, resting oxygen saturation **<95%** **doubles** PPC risk and **<90%** increases PPC risk **10-fold**.
-- **Prehabilitation and aspiration prevention:** Preoperative **aerobic exercise** and **inspiratory muscle training** reduce PPCs and hospital length of stay (especially in COPD or asthma undergoing cardiac or abdominal surgery). Reduce aspiration and pneumonia by getting patients **up to a chair for meals**, maintaining **oral hygiene**, avoiding **unnecessary acid-blocking medications** and psychoactive drugs, removing **nasogastric tubes** promptly, elevating the head of bed, avoiding hypervolemia, and minimizing opioids.
-- **Emergency surgery goals check:** Even in surgical emergencies, pause for a brief review of **preoperative functional reserve and goals of care**, because older adults with low baseline function face high morbidity and loss of independence and may decline surgery if expected outcomes conflict with their goals.
-
-**Pulmonary risk factors**
-
-| Category | Risk factor |
-| --- | --- |
-| **Patient** | Age >60 years |
-| **Patient** | COPD |
-| **Patient** | Restrictive lung disease |
-| **Patient** | Pulmonary arterial hypertension |
-| **Patient** | Smoking |
-| **Patient** | Congestive heart failure |
-| **Patient** | Poor functional status |
-| **Patient** | ASA classification ≥2 |
-| **Patient** | Perioperative delirium |
-| **Laboratory** | Albumin <3.5 g/dL |
-| **Procedure / anesthesia** | Surgery longer than 3 hours |
-| **Procedure / anesthesia** | Abdominal, thoracic, neurosurgery, head and neck, vascular, aortic aneurysm repair, or emergency surgery |
-| **Procedure / anesthesia** | General anesthesia |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 72, 74–75</p>
-
-### Discussing surgery, anesthesia, and preoperative planning
-
-- **Goals of care and palliative option first:** Begin preoperative evaluation by assessing **cognitive capacity** to understand the procedure and clarifying priorities (function and independence vs survival), explicitly reviewing nonoperative and **palliative care** options and updating end-of-life directives before major high-risk surgery.
-- **Standardized co-management programs:** Structured surgical–medical models include **AGS CoCare: Ortho** (standardized role delegation and communication protocols for orthopedic co-management) and the **Geriatric Surgery Verification (GSV)** Quality Improvement Program.
-
-<figure><img src="hams8e_ch09_figure-9-1_102dab26.webp" alt="Figure 9.1"><figcaption>Stepwise preoperative evaluation starting with goals of care (Ham's 8e, Fig. 9.1, p. 72)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 71–72</p>
-
-### Postoperative care, delirium, and complications
-
-- **Postoperative anemia and the FOCUS trial:** Citing the **2023 AABB guidelines** (transfuse at Hb **<7 g/dL**, **<7.5 g/dL** in cardiac surgery, and **<8 g/dL** in orthopedic surgery or preexisting cardiovascular disease; also noting a general perioperative Hb goal **>7 g/dL**, or **>8 g/dL** in CAD), Ham's highlights the **FOCUS trial**, which showed **no difference** in mortality, functional status, cardiac events, infection, VTE, stroke, or heart failure between liberal and restrictive transfusion thresholds.
-- **Preventable delirium:** **30%–40%** of hospital delirium is preventable; **AGS CoCare: HELP** (formerly the Hospital Elder Life Program) reduces delirium, functional decline, hospital falls, length of stay, nursing-home placement, and readmissions.
-
-<p class="section-sources">Sources: Ham's 8e, p. 75</p>
-
-### Perioperative anticoagulants, antiplatelets, diabetes drugs, and thromboprophylaxis
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Major orthopedic VTE prophylaxis duration** | **21 to 31 days** after hip fracture surgery [p. 801]; no duration given for elective hip or knee replacement. Harrison [p. 953]: **30 days** after elective hip replacement and **10–14 days** after knee replacement. | **10–35 days** (aiming for **35 days** when possible) using **LMWH** first-line plus **intermittent pneumatic compression (IPC)** for elective hip/knee replacement and hip fracture repair |
-
-- **Perioperative aspirin and POISE-2:** In the **POISE-2** trial, stopping aspirin perioperatively did not reduce mortality or nonfatal MI, whereas patients with **prior PCI** may benefit from continuing aspirin (lower mortality and nonfatal MI). Patients with CAD without prior stenting may continue aspirin when ischemic risk outweighs bleeding risk, though aspirin is more commonly held for **spinal or ophthalmologic** surgery; do **not** start aspirin preoperatively de novo unless ischemic risk outweighs bleeding risk.
-- **Surgical VTE prophylaxis nuances:** **LMWH** is more effective than UFH for preventing DVT in hospitalized patients. For **major abdominal, pelvic, or gynecologic cancer surgery** without high bleeding risk, combine daily LMWH (or low-dose UFH TID) with IPC and extend LMWH for **4 weeks (28 days)** post-discharge; mechanical prophylaxis should **not** be used as monotherapy in surgical cancer patients.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 72–73, 75–77</p>
-
-</div>

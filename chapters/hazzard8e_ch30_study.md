@@ -65,7 +65,9 @@ After age 65, overweight or mild obesity may lower fracture risk and improve sur
 
 Use moderate energy restriction (e.g., 1100–1300 kcal/day) with at least 1.0 g/kg/day of high-quality protein. Add tailored endurance and resistance exercise to lose 0.45–0.9 kg/week or less, targeting a modest 10% reduction.
 
-Surgical and pharmacologic data in older adults remain limited. Semaglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, and dual GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists promote weight loss. Whether they preserve lean mass, bone, and function in older subgroups remains undetermined. In overweight or obesity with cardiovascular disease and no diabetes, semaglutide lowers cardiovascular death, infarction, and stroke<span class="study-source-link"> (SELECT, 2023)</span>. In obesity with heart failure with preserved ejection fraction (HFpEF), it eases symptoms and improves exercise capacity<span class="study-source-link"> (STEP-HFpEF, 2023)</span>.
+Surgical and pharmacologic data in older adults remain limited. Semaglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, and dual GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists promote weight loss. Whether they preserve lean mass, bone, and function in older subgroups remains undetermined.
+
+In overweight or obesity with cardiovascular disease and no diabetes, semaglutide lowers cardiovascular death, infarction, and stroke<span class="study-source-link"> (SELECT, 2023)</span>. In obesity with heart failure with preserved ejection fraction (HFpEF), it eases symptoms and improves exercise capacity<span class="study-source-link"> (STEP-HFpEF, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=30#ch30-obesity">Hazzard Table 30-4, pp. 411, 413</a> · <a href="?chapter=30#p413">p. 413</a> · <a href="?chapter=30#p414">pp. 413–415</a></p>
 
@@ -439,122 +441,6 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 <p class="section-sources">Sources: <a href="?chapter=30#p405">Hazzard pp. 405–435</a> (<a href="?chapter=30#p410">Table 30-2, p. 410</a>; <a href="?chapter=30#p422">p. 422</a>); AGS Choosing Wisely (revised 2015, items 8–9); FDA Keppra (levetiracetam) label (2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7b26cdc007e22b5187d35b3b,mcq-9133456e88257f8d41edd4d4,mcq-5e8b2616064c7017b1a9e357,mcq-5a499e769081989f66f37ce2,mcq-5f5bd52885b3e44f366df72b,mcq-a7176a5f42d0f58dc5e4419b">Asked 6x · 2024, 2023, 2022, 2021, 2020</a></p>
 
-## Israeli context
-
-**הזנה לאחר אירוע מוחי.** חוזר מינהל הרפואה 41/2014 קושר את ההחלטה להזין בצינור לסיקור סיכון, הערכה תזונתית והערכת בליעה לפי הצורך. הדיאטנית קובעת תוכנית אישית הכוללת גם נוזלים וקצב הזנה, תוך התייחסות מפורשת למניעת תסמונת חידוש הזנה. כשמטופל עובר עם זונדה חדשה מאשפוז כללי להמשך טיפול, חוות דעת קלינאית תקשורת על הבליעה ועל פוטנציאל השיקום נדרשת לפני ההעברה או בתוך שבוע בקהילה. [חוזר 41/2014, סעיפים 5.1–5.6, 6.2, 8.2 ו־9.3](https://www.gov.il/BlobFolder/policy/mr41-2014/he/files_circulars_mr_mr41_2014.pdf).
-
-**האכלה בדמנציה מתקדמת.** משרד הבריאות ממליץ להתאים את המרקם לטעם וליכולת הבליעה, להושיב כשהמטופל ערני, לאפשר זמן בין כפות ולשים לב לכאב או למצוקה. אין לכפות פתיחת פה. שיעול בזמן הארוחה מצדיק פנייה לצוות המטפל והערכת בליעה לפי הצורך. [משרד הבריאות, לפני הארוחה, בזמן הארוחה ולאחריה, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/dementia-nutrition/advanced-nutrition/).
-
-**הנחיות האיגודים בישראל.** ההנחיה הקלינית הישראלית ממליצה על אכילה דרך הפה בכל שלבי הדמנציה ועל דיון מוקדם עם המטופל כשהוא כשיר. בקשיי בליעה מתקדמים דנים עם המשפחה וצוות רב־מקצועי בתועלת, בסבל הכרוך בכל דרך וברצון המטופל ובערכיו. [טיפול בדמנציה ומניעתה, הר״י, פברואר 2023, עמ׳ 20](https://www.gov.il/BlobFolder/generalpage/dementia-registry/he/units_malbam_clinical_117_DementiaTreatment_israel2023.pdf).
-
-**ההקשר המשפטי בישראל.** המלצות מותב הוועדה הארצית מ־11.08.2016 עוסקות במטופל עם דמנציה שהוגדר כחולה הנוטה למות לפי החוק. דמנציה כשלעצמה אינה קובעת את השלב. המותב מעדיף האכלה פומית מותאמת ומבחין בין חובת אספקת מזון ונוזלים לבין בחירת דרך המתן. לפי החלטות המותב, לחולה הנוטה למות יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם קיימת הוריית נגד רפואית ברורה וספציפית. בשלב הסופי ההוראה המקבילה נוגעת לנוזלים. הרופא האחראי מתעד את החלטתו ואת נימוקיה. ההחלטה פרטנית, בשיתוף צוות רב־מקצועי ובתיעוד הנימוקים והוריות הנגד. כשהזנה פומית אינה מספקת, המותב מתאר נסיבות לשקילת חלופה ואף PEG. אין להתקין PEG בחולה עם דמנציה הנוטה למות בעת מחלה חריפה. בחולה עם דמנציה בשלב סופי כהגדרתו בחוק, ההנחיה להימנע מהתקנת PEG חלה גם בהיעדר מחלה חריפה. אין להחיל את הניסוח האמריקאי ככלל משפטי גורף בישראל. [המלצות המותב, עמ׳ 1–2 ו־5–6, החלטות א–י](https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf).
-
-**תזונה ומניעה.** משרד הבריאות ממליץ על דפוס אכילה ים־תיכוני המבוסס בעיקר על מזון צמחי, עם דגים ופחות בשר מעובד. במחקר הישראלי DIRECT PLUS נבדקו במשך 18 חודשים מדדי MRI של ניוון מוחי. בניתוח המשתתפים מגיל 50 נמצא הבדל בחלק מהמדדים לטובת ההתערבות הים־תיכונית, והבדלים בולטים יותר בקבוצת התזונה הירוקה. אוכלוסיית המחקר הייתה ברובה גברים עם השמנה בטנית או הפרעת שומנים. אלה מדדי הדמיה, והמחקר לא בחן הפחתה באבחנות חדשות של דמנציה. [משרד הבריאות, תזונה למניעת דמנציה](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/prevention/preventive-diet/) · [DIRECT PLUS, Results, Figures 3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9071484/).
-
-## Test yourself
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7b26cdc007e22b5187d35b3b"><span>September 2024 Q91</span> Weight history beside a single BMI</a> <a class="study-source-link" href="?chapter=30#p424" aria-label="8e teaching passage, p424">p424</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9133456e88257f8d41edd4d4"><span>June 2023 Q41</span> Refeeding hypophosphatemia</a> <a class="study-source-link" href="?chapter=30#p432" aria-label="8e teaching passage, p432">p432</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a7176a5f42d0f58dc5e4419b"><span>2020 Q17</span> Metabolic changes when tube feeding starts</a> <a class="study-source-link" href="?chapter=30#p432" aria-label="8e teaching passage, p432">p432</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5f5bd52885b3e44f366df72b"><span>2020 Q92</span> Anorexia without depression: review the drugs first</a> <a class="study-source-link" href="?chapter=30#p410" aria-label="8e teaching passage, p410">p410</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e8b2616064c7017b1a9e357"><span>June 2022 Q79</span> Drugs that reduce appetite</a> <a class="study-source-link" href="?chapter=30#p410" aria-label="8e teaching passage, p410">p410</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5a499e769081989f66f37ce2"><span>December 2021 Q48</span> Morbidity linked to obesity</a> <a class="study-source-link" href="?chapter=30#p413" aria-label="8e teaching passage, p413">p413</a></p>
-
-<details class="study-self-check" data-check-key="30s:1"><summary>What degree of weight loss should prompt clinical investigation in an older adult?</summary>
-
-<strong>5% or more weight loss over 6–12 months</strong> warrants investigation because it predicts higher morbidity and mortality. [<a href="?chapter=30#p406">p. 406</a>]
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:2"><summary>What do serum albumin and prealbumin mainly indicate?</summary>
-
-They reflect <strong>inflammatory status, disease severity, and morbidity risk</strong>, making them unreliable markers of nutritional status. [<a href="?chapter=30#p406">p. 406</a>]
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:3"><summary>How many of the six clinical characteristics in the adult malnutrition criteria are recommended for the diagnosis, and what are they?</summary>
-
-<strong>Two or more</strong> of: insufficient energy intake, weight loss, muscle loss, subcutaneous fat loss, fluid accumulation, and reduced functional status (handgrip strength). (<a href="?chapter=30#p424">p. 424</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:4"><summary>What waist circumference and waist-to-hip ratio define abdominal or central obesity?</summary>
-
-<strong>Waist circumference 89 cm or more (women) or 102 cm or more (men)</strong> defines abdominal obesity. A waist-to-hip ratio greater than 1.0 in men and 0.8 in women is another indicator of central obesity. (<a href="?chapter=30#p411">p. 411</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:5"><summary>What is the protein Recommended Dietary Allowance (RDA), and how much protein do acutely ill hospitalized older patients warrant?</summary>
-
-RDA is <strong>0.8 g/kg/day; acutely ill older patients warrant ≥1.5 g/kg/day</strong> (1.0–1.25 possibly needed generally) unless renal or hepatic insufficiency requires restriction. (<a href="?chapter=30#p415">p. 415</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:6"><summary>Why are megestrol acetate and cyproheptadine poor choices for weight loss in older adults?</summary>
-
-<strong>They lack efficacy and fail to improve function or survival</strong>; weight gain is mostly fat, and megestrol increases thrombosis, fluid retention, and mortality. (<a href="?chapter=30#p428">p. 428</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:7"><summary>When is a nasal feeding tube appropriate, and when is a percutaneous tube indicated?</summary>
-
-<strong>Nasal tubes suit <30 days; percutaneous gastrostomy, gastrojejunostomy, or jejunostomy suits >4 weeks</strong> when prolonged enteral feeding is anticipated. (<a href="?chapter=30#p430">p. 430</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:8"><summary>At what gastric residual volume (GRV) should you look for remediable causes, and at what volume should tube feeds be held?</summary>
-
-<strong>Assess causes if GRV >250 mL; hold feeds if >500 mL</strong>; avoid routine checks without symptoms or status change. (<a href="?chapter=30#p431">p. 431</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:9"><summary>Which electrolyte requirements rise in the first few days of tube feeding a very malnourished patient, and why?</summary>
-
-<strong>Potassium and phosphorus</strong> requirements rise because nutrient utilization drives intracellular electrolyte shifts (refeeding syndrome); monitor glucose and electrolytes daily until stable. (<a href="?chapter=30#p432">p. 432</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:10"><summary>What is the maximum glucose infusion rate in parenteral nutrition, and what does overfeeding glucose cause?</summary>
-
-<strong>Do not exceed 5 mg/kg/min</strong> (~500 g/day for 70 kg); overfeeding causes hyperglycemia, increased CO₂ production, and fatty liver changes. (<a href="?chapter=30#p433">p. 433</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:11"><summary>What causes most vitamin B12 deficiency in older adults, and why must B12 deficiency be excluded before giving folate alone?</summary>
-
-<strong>Food-cobalamin malabsorption</strong> (atrophic gastritis; crystalline B12 absorbs) causes most cases; folate alone corrects macrocytic anemia while neuropathy and dorsal-column injury progress. (<a href="?chapter=30#p419">p. 419</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:12"><summary>How do calcium carbonate and calcium citrate differ, and why should calcium-oxalate stone formers avoid drastic dietary calcium restriction?</summary>
-
-<strong>Calcium carbonate requires acid (take with food); citrate absorbs without acid</strong>; dietary calcium binds gut oxalate, lowering stone risk. (<a href="?chapter=30#p421">p. 421</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:13"><summary>What is the maximum dextrose concentration for peripheral parenteral nutrition, and what safety step is mandatory before starting central TPN?</summary>
-
-Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiographic confirmation of catheter tip placement</strong> before starting. (<a href="?chapter=30#p432">pp. 432–433</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:14"><summary>When should parenteral nutrition be tapered and stopped, and what serum glucose ceiling may lower line-infection risk?</summary>
-
-<strong>Taper and stop when oral/enteral intake exceeds 60% of energy needs</strong>; avoiding glucose >200 mg/dL (11.1 mmol/L) may reduce infection risk. (<a href="?chapter=30#p434">pp. 434–435</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="30s:15"><summary>How do tube feeds compare with assisted oral feeding in advanced dementia?</summary>
-
-<strong>Assisted oral feeding is preferred</strong> because tube feeds fail to improve survival, aspiration, or pressure injuries and may increase agitation and restraints. (<a href="?chapter=30#p435">p. 435</a>)
-
-</details>
-
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 
@@ -563,7 +449,7 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 ### Aging body composition and risks to intake
 
 - **Muscle decline and anorexia of aging:** After age 50, skeletal muscle falls by roughly **1%–2% per year** (sarcopenia affects ~**7%** of men and **11%** of women over age 80; frailty affects ~**25%** over age 85). Roughly **15%–30%** of older adults experience **anorexia of aging**, driven by blunted smell and taste, gut hormone shifts, and altered **ghrelin** secretion causing early satiation.
-- **Oral health, dysphagia, and GI physiology:** About **20%** of older adults are edentulous, and **xerostomia** (most often medication-induced) impairs chewing and swallowing. **Dysphagia** affects **7%–13%** of adults over 65 (and nearly **90%** of patients with Parkinson disease); clinical clues include coughing or choking, food pocketing, wet or hoarse voice, persistent throat clearing, and altered breathing. Screen with the **Sydney Swallow Questionnaire** or the **10-item Eating Assessment Tool (EAT-10)**. Slower gastric emptying (linked to enteric neuron loss) promotes early satiety and constipation, while lower total body water raises concentrations of water-soluble drugs and prolongs half-lives of fat-soluble drugs.
+- **Oral health, dysphagia, and GI physiology:** About **20%** of older adults are edentulous, and **xerostomia** (most often medication-induced) impairs chewing and swallowing. **Dysphagia** affects **7%–13%** of adults over 65 (and nearly **90%** of patients with Parkinson disease); clinical clues include coughing or choking, food pocketing, wet or hoarse voice, persistent throat clearing, and altered breathing. Screen with the **Sydney Swallow Questionnaire** or the **10-item Eating Assessment Tool (EAT-10)**. <br><br>Slower gastric emptying (linked to enteric neuron loss) promotes early satiety and constipation, while lower total body water raises concentrations of water-soluble drugs and prolongs half-lives of fat-soluble drugs.
 - **Anthropometry and environmental access:** Spinal shortening and changes in skin thickness, turgor, and elasticity distort standard anthropometric measures. Living alone, poverty, food insecurity, lack of elevators or ramps, and limited public transit restrict grocery access and lead to fewer, less nutritious meals.
 
 <figure><img src="hams8e_ch31_figure-31-1_e5e7e559.webp" alt="Figure 31.1"><figcaption>Risk factors for undernutrition illustrated by clinical approach (Ham's 8e, Fig. 31.1, p. 311)</figcaption></figure>
@@ -711,3 +597,123 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 <p class="section-sources">Sources: Ham's 8e, p. 316</p>
 
 </div>
+
+## Israeli context
+
+**הזנה לאחר אירוע מוחי.** חוזר מינהל הרפואה 41/2014 קושר את ההחלטה להזין בצינור לסיקור סיכון, הערכה תזונתית והערכת בליעה לפי הצורך. הדיאטנית קובעת תוכנית אישית הכוללת גם נוזלים וקצב הזנה, תוך התייחסות מפורשת למניעת תסמונת חידוש הזנה. כשמטופל עובר עם זונדה חדשה מאשפוז כללי להמשך טיפול, חוות דעת קלינאית תקשורת על הבליעה ועל פוטנציאל השיקום נדרשת לפני ההעברה או בתוך שבוע בקהילה. [חוזר 41/2014, סעיפים 5.1–5.6, 6.2, 8.2 ו־9.3](https://www.gov.il/BlobFolder/policy/mr41-2014/he/files_circulars_mr_mr41_2014.pdf).
+
+**האכלה בדמנציה מתקדמת.** משרד הבריאות ממליץ להתאים את המרקם לטעם וליכולת הבליעה, להושיב כשהמטופל ערני, לאפשר זמן בין כפות ולשים לב לכאב או למצוקה. אין לכפות פתיחת פה. שיעול בזמן הארוחה מצדיק פנייה לצוות המטפל והערכת בליעה לפי הצורך. [משרד הבריאות, לפני הארוחה, בזמן הארוחה ולאחריה, 20.11.2025](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/dementia-nutrition/advanced-nutrition/).
+
+**הנחיות האיגודים בישראל.** ההנחיה הקלינית הישראלית ממליצה על אכילה דרך הפה בכל שלבי הדמנציה ועל דיון מוקדם עם המטופל כשהוא כשיר. בקשיי בליעה מתקדמים דנים עם המשפחה וצוות רב־מקצועי בתועלת, בסבל הכרוך בכל דרך וברצון המטופל ובערכיו. [טיפול בדמנציה ומניעתה, הר״י, פברואר 2023, עמ׳ 20](https://www.gov.il/BlobFolder/generalpage/dementia-registry/he/units_malbam_clinical_117_DementiaTreatment_israel2023.pdf).
+
+**ההקשר המשפטי בישראל.** המלצות מותב הוועדה הארצית מ־11.08.2016 עוסקות במטופל עם דמנציה שהוגדר כחולה הנוטה למות לפי החוק. דמנציה כשלעצמה אינה קובעת את השלב. המותב מעדיף האכלה פומית מותאמת ומבחין בין חובת אספקת מזון ונוזלים לבין בחירת דרך המתן.
+
+לפי החלטות המותב, לחולה הנוטה למות יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם קיימת הוריית נגד רפואית ברורה וספציפית. בשלב הסופי ההוראה המקבילה נוגעת לנוזלים. הרופא האחראי מתעד את החלטתו ואת נימוקיה. ההחלטה פרטנית, בשיתוף צוות רב־מקצועי ובתיעוד הנימוקים והוריות הנגד.
+
+כשהזנה פומית אינה מספקת, המותב מתאר נסיבות לשקילת חלופה ואף PEG. אין להתקין PEG בחולה עם דמנציה הנוטה למות בעת מחלה חריפה. בחולה עם דמנציה בשלב סופי כהגדרתו בחוק, ההנחיה להימנע מהתקנת PEG חלה גם בהיעדר מחלה חריפה. אין להחיל את הניסוח האמריקאי ככלל משפטי גורף בישראל. [המלצות המותב, עמ׳ 1–2 ו־5–6, החלטות א–י](https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf).
+
+**תזונה ומניעה.** משרד הבריאות ממליץ על דפוס אכילה ים־תיכוני המבוסס בעיקר על מזון צמחי, עם דגים ופחות בשר מעובד. במחקר הישראלי DIRECT PLUS נבדקו במשך 18 חודשים מדדי MRI של ניוון מוחי. בניתוח המשתתפים מגיל 50 נמצא הבדל בחלק מהמדדים לטובת ההתערבות הים־תיכונית, והבדלים בולטים יותר בקבוצת התזונה הירוקה. אוכלוסיית המחקר הייתה ברובה גברים עם השמנה בטנית או הפרעת שומנים. אלה מדדי הדמיה, והמחקר לא בחן הפחתה באבחנות חדשות של דמנציה. [משרד הבריאות, תזונה למניעת דמנציה](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/prevention/preventive-diet/) · [DIRECT PLUS, Results, Figures 3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9071484/).
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7b26cdc007e22b5187d35b3b"><span>September 2024 Q91</span> Weight history beside a single BMI</a> <a class="study-source-link" href="?chapter=30#p424" aria-label="8e teaching passage, p424">p424</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9133456e88257f8d41edd4d4"><span>June 2023 Q41</span> Refeeding hypophosphatemia</a> <a class="study-source-link" href="?chapter=30#p432" aria-label="8e teaching passage, p432">p432</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a7176a5f42d0f58dc5e4419b"><span>2020 Q17</span> Metabolic changes when tube feeding starts</a> <a class="study-source-link" href="?chapter=30#p432" aria-label="8e teaching passage, p432">p432</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5f5bd52885b3e44f366df72b"><span>2020 Q92</span> Anorexia without depression: review the drugs first</a> <a class="study-source-link" href="?chapter=30#p410" aria-label="8e teaching passage, p410">p410</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e8b2616064c7017b1a9e357"><span>June 2022 Q79</span> Drugs that reduce appetite</a> <a class="study-source-link" href="?chapter=30#p410" aria-label="8e teaching passage, p410">p410</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5a499e769081989f66f37ce2"><span>December 2021 Q48</span> Morbidity linked to obesity</a> <a class="study-source-link" href="?chapter=30#p413" aria-label="8e teaching passage, p413">p413</a></p>
+
+<details class="study-self-check" data-check-key="30s:1"><summary>What degree of weight loss should prompt clinical investigation in an older adult?</summary>
+
+<strong>5% or more weight loss over 6–12 months</strong> warrants investigation because it predicts higher morbidity and mortality. [<a href="?chapter=30#p406">p. 406</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:2"><summary>What do serum albumin and prealbumin mainly indicate?</summary>
+
+They reflect <strong>inflammatory status, disease severity, and morbidity risk</strong>, making them unreliable markers of nutritional status. [<a href="?chapter=30#p406">p. 406</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:3"><summary>How many of the six clinical characteristics in the adult malnutrition criteria are recommended for the diagnosis, and what are they?</summary>
+
+<strong>Two or more</strong> of: insufficient energy intake, weight loss, muscle loss, subcutaneous fat loss, fluid accumulation, and reduced functional status (handgrip strength). (<a href="?chapter=30#p424">p. 424</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:4"><summary>What waist circumference and waist-to-hip ratio define abdominal or central obesity?</summary>
+
+<strong>Waist circumference 89 cm or more (women) or 102 cm or more (men)</strong> defines abdominal obesity. A waist-to-hip ratio greater than 1.0 in men and 0.8 in women is another indicator of central obesity. (<a href="?chapter=30#p411">p. 411</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:5"><summary>What is the protein Recommended Dietary Allowance (RDA), and how much protein do acutely ill hospitalized older patients warrant?</summary>
+
+RDA is <strong>0.8 g/kg/day; acutely ill older patients warrant ≥1.5 g/kg/day</strong> (1.0–1.25 possibly needed generally) unless renal or hepatic insufficiency requires restriction. (<a href="?chapter=30#p415">p. 415</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:6"><summary>Why are megestrol acetate and cyproheptadine poor choices for weight loss in older adults?</summary>
+
+<strong>They lack efficacy and fail to improve function or survival</strong>; weight gain is mostly fat, and megestrol increases thrombosis, fluid retention, and mortality. (<a href="?chapter=30#p428">p. 428</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:7"><summary>When is a nasal feeding tube appropriate, and when is a percutaneous tube indicated?</summary>
+
+<strong>Nasal tubes suit <30 days; percutaneous gastrostomy, gastrojejunostomy, or jejunostomy suits >4 weeks</strong> when prolonged enteral feeding is anticipated. (<a href="?chapter=30#p430">p. 430</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:8"><summary>At what gastric residual volume (GRV) should you look for remediable causes, and at what volume should tube feeds be held?</summary>
+
+<strong>Assess causes if GRV >250 mL; hold feeds if >500 mL</strong>; avoid routine checks without symptoms or status change. (<a href="?chapter=30#p431">p. 431</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:9"><summary>Which electrolyte requirements rise in the first few days of tube feeding a very malnourished patient, and why?</summary>
+
+<strong>Potassium and phosphorus</strong> requirements rise because nutrient utilization drives intracellular electrolyte shifts (refeeding syndrome); monitor glucose and electrolytes daily until stable. (<a href="?chapter=30#p432">p. 432</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:10"><summary>What is the maximum glucose infusion rate in parenteral nutrition, and what does overfeeding glucose cause?</summary>
+
+<strong>Do not exceed 5 mg/kg/min</strong> (~500 g/day for 70 kg); overfeeding causes hyperglycemia, increased CO₂ production, and fatty liver changes. (<a href="?chapter=30#p433">p. 433</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:11"><summary>What causes most vitamin B12 deficiency in older adults, and why must B12 deficiency be excluded before giving folate alone?</summary>
+
+<strong>Food-cobalamin malabsorption</strong> (atrophic gastritis; crystalline B12 absorbs) causes most cases; folate alone corrects macrocytic anemia while neuropathy and dorsal-column injury progress. (<a href="?chapter=30#p419">p. 419</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:12"><summary>How do calcium carbonate and calcium citrate differ, and why should calcium-oxalate stone formers avoid drastic dietary calcium restriction?</summary>
+
+<strong>Calcium carbonate requires acid (take with food); citrate absorbs without acid</strong>; dietary calcium binds gut oxalate, lowering stone risk. (<a href="?chapter=30#p421">p. 421</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:13"><summary>What is the maximum dextrose concentration for peripheral parenteral nutrition, and what safety step is mandatory before starting central TPN?</summary>
+
+Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiographic confirmation of catheter tip placement</strong> before starting. (<a href="?chapter=30#p432">pp. 432–433</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:14"><summary>When should parenteral nutrition be tapered and stopped, and what serum glucose ceiling may lower line-infection risk?</summary>
+
+<strong>Taper and stop when oral/enteral intake exceeds 60% of energy needs</strong>; avoiding glucose >200 mg/dL (11.1 mmol/L) may reduce infection risk. (<a href="?chapter=30#p434">pp. 434–435</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="30s:15"><summary>How do tube feeds compare with assisted oral feeding in advanced dementia?</summary>
+
+<strong>Assisted oral feeding is preferred</strong> because tube feeds fail to improve survival, aspiration, or pressure injuries and may increase agitation and restraints. (<a href="?chapter=30#p435">p. 435</a>)
+
+</details>

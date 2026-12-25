@@ -2,7 +2,9 @@
 
 # Disorders of Granulocytes and Monocytes
 
-**In older adults on polypharmacy and antimicrobials, iatrogenic drug-induced neutropenia—caused either by marrow suppression (e.g., carbamazepine, clozapine, trimethoprim-sulfamethoxazole, chloramphenicol, antithyroid drugs) or by immune hapten-mediated destruction (penicillins, cephalosporins, sulfonamides)—is the most frequent and clinically urgent leukocyte disorder, and distinguishing neutropenia-causing drugs from neutrophilia-inducing agents (lithium, glucocorticoids, G-CSF, NSAIDs) is repeatedly tested on the Stage A exam** (pp. 456–458; Tables 67-1, 67-2). Recognizing critical absolute neutrophil count (ANC) infection thresholds, bedside smear clues, inherited phagocyte syndromes, and why acute bacterial infection produces eosinopenia rather than eosinophilia rounds out the high-yield core of this chapter.
+**In older adults on polypharmacy and antimicrobials, iatrogenic drug-induced neutropenia—caused either by marrow suppression (e.g., carbamazepine, clozapine, trimethoprim-sulfamethoxazole, chloramphenicol, antithyroid drugs) or by immune hapten-mediated destruction (penicillins, cephalosporins, sulfonamides)—is the most frequent and clinically urgent leukocyte disorder, and distinguishing neutropenia-causing drugs from neutrophilia-inducing agents (lithium, glucocorticoids, G-CSF, NSAIDs) is repeatedly tested on the Stage A exam** (pp. 456–458; Tables 67-1, 67-2).
+
+Recognizing critical absolute neutrophil count (ANC) infection thresholds, bedside smear clues, inherited phagocyte syndromes, and why acute bacterial infection produces eosinopenia rather than eosinophilia rounds out the high-yield core of this chapter.
 
 ## Neutrophil biology, normal counts, and peripheral smear clues
 

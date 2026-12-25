@@ -292,108 +292,6 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 <p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a>; Harrison 22e, pp. 3679–3680; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 5</a>; US varenicline product label (FDA); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline) leaflet, 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
-## Israeli context
-
-**גמילה מעישון במסגרת סל הבריאות (משרד הבריאות וקופות החולים).** שירותי הגמילה מעישון כלולים בסל שירותי הבריאות **ללא עלות**: סדנאות גמילה קבוצתיות בקופות החולים וכן **המוקד הטלפוני הלאומי לגמילה מעישון של משרד הבריאות (`*6800`)**, המעניק ליווי וייעוץ אישי טלפוני ללא צורך בהפניה. משתתפים בתוכניות גמילה מוסדרות זכאים ל**הנחה של 85%** על תרופות מרשם ותחליפי ניקוטין לגמילה מעישון במסגרת הסל, בתיאום עם רופא המשפחה.
-
-**מסגרות טיפול בהתמכרויות (המחלקה לטיפול בהתמכרויות, משרד הבריאות).** טיפול תרופתי אחזקתי לנפגעי אופיאטים מנוהל בפיקוח משרד הבריאות: **מתדון (אדולן)** ניתן בלעדית במרכזי טיפול ציבוריים מפוקחים, בעוד **בופרנורפין/נלוקסון תת-לשוני** וכן **בופרנורפין בזריקה תת-עורית מושהית** (בופרנורפין בלבד, ללא נלוקסון) ניתנים במסגרות הציבוריות או במרפאות אמבולטוריות מורשות בליווי רפואי ופסיכוסוציאלי. לגמילה גופנית ראשונית בפיקוח רפואי פועלות **אשפוזיות** באחריות משרד הבריאות (בדרך כלל למשך שבועיים עד שלושה שבועות, בסל הבריאות בכפוף להשתתפות עצמית חד-פעמית), וכן **מרפאות ציבוריות לטיפול בהתמכרות לאלכוהול** המספקות הערכה רפואית, תרופות תומכות וליווי פסיכוסוציאלי.
-
-## Test yourself
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Prioritizing deprescribing of scheduled clonazepam over venlafaxine, mirtazapine, and quetiapine in an alert 90-year-old under Beers Criteria</a> <a class="study-source-link" href="?chapter=23#p319" aria-label="exam reference, p319">p319</a></p>
-
-<details class="study-self-check" data-check-key="23s:1"><summary>How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?</summary>
-
-<strong>14 g (~18 mL) ethanol</strong>; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, with none at all given interacting drugs or certain illnesses; Israel now advises older adults to avoid alcohol. (<a href="?chapter=23#p317">p. 317</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:2"><summary>Why do DSM-5 SUD criteria often underestimate substance problems in older adults?</summary>
-
-<strong>Lowered tolerance, masked role impairment, and subtle withdrawal</strong> obscure use; aging misattribution leaves many as diagnostic orphans meeting only 1 criterion. [pp. <a href="?chapter=23#p318">318</a>, <a href="?chapter=23#p322">322</a>]
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:3"><summary>What forms of unintentional prescription misuse occur in older adults?</summary>
-
-<strong>Accidental overdosing, drug mix-ups, borrowing, and stockpiling</strong> often reflect unclear indications, OTC/supplement combinations, overprescription, misdiagnosis, or inappropriate prescribing. (<a href="?chapter=23#p319">p. 319</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:4"><summary>In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?</summary>
-
-<strong>Scheduled clonazepam</strong> adds to the risk of falls even when cognition is intact. Physical dependence can occur without a substance use disorder (<a href="?chapter=23#p318">p. 318</a>). Taper gradually with smaller reductions at lower doses (NICE NG215, 2022).
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:5"><summary>How do age-related body composition changes and concurrent alcohol plus benzodiazepines raise harm?</summary>
-
-<strong>Lower body water concentrates alcohol; higher fat prolongs benzodiazepines</strong>, and combining both further magnifies injury and cognitive impairment risks. (<a href="?chapter=23#p320">p. 320</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:6"><summary>Which alcohol screens are suited to older adults, and what are their key cutoffs?</summary>
-
-<strong>AUDIT (≥5 older; ≥8 AUD), AUDIT-C (≥3), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET</strong>; CARET flags comorbidities, interacting drugs, and risky behaviors. (<a href="?chapter=23#p322">p. 322</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:7"><summary>What clinical steps follow a positive substance use screen?</summary>
-
-<strong>Assess DSM-5 SUD criteria, use context, comorbidities, medication reconciliation, and exam</strong> (cognitive, fall-risk) to clarify self-treated symptoms (pain, insomnia, mood), function, and supports. (<a href="?chapter=23#p323">p. 323</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:8"><summary>How do brief interventions and CBT adapt to older adults?</summary>
-
-<strong>Nonjudgmental motivational brief interventions (15 min–four 1-h sessions); paced, note-assisted CBT</strong> link harms to independence, counter low self-efficacy, and reinforce learning via summarizing. (<a href="?chapter=23#p323">p. 323</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:9"><summary>Which acute withdrawal syndromes require inpatient or closely monitored specialty care in older adults?</summary>
-
-<strong>Alcohol and benzodiazepine withdrawal</strong> require inpatient or closely monitored specialty care because older adults face heightened risk of seizures and delirium tremens. (<a href="?chapter=23#p324">p. 324</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:10"><summary>Which AUD medication precipitates opioid withdrawal, and what opioid-free interval is required?</summary>
-
-<strong>Naltrexone; requires ≥7–10 opioid-free days</strong> because opioid antagonism precipitates withdrawal; avoid in acute hepatitis or decompensated cirrhosis. (<a href="?chapter=23#p324">p. 324</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:11"><summary>What two formulations of naltrexone are used, and why is naltrexone often first-line for AUD in older adults?</summary>
-
-<strong>Oral 50–100 mg/day (50 mg standard) or monthly 380 mg IM</strong>; only AUD drug with older-adult RCTs, well tolerated; oral can start while drinking. (<a href="?chapter=23#p324">p. 324</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:12"><summary>Which organ function guides acamprosate dosing, and what are the exact renal cutoffs?</summary>
-
-<strong>Renal function (CrCl)</strong>: 666 mg TID, 333 mg TID at 30–50 mL/min, avoid below 30 mL/min; safe in liver disease/opioids, but TID challenges adherence. (<a href="?chapter=23#p325">p. 325</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:13"><summary>Why is disulfiram generally discouraged in older adults?</summary>
-
-<strong>Acetaldehyde reactions endanger cardiovascular and hepatic comorbidities</strong> (tachycardia, chest pain, hypotension/hypertension); requires ≥12 h abstinence and never covert or intoxicated dosing. (<a href="?chapter=23#p324">p. 324</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:14"><summary>How do methadone, buprenorphine–naloxone, and naltrexone differ for OUD, and why may buprenorphine be safer in older adults?</summary>
-
-<strong>Methadone full agonist, buprenorphine–naloxone (4:1) partial agonist, naltrexone antagonist</strong>; buprenorphine has a respiratory-depression ceiling, lower arrhythmia/QTc risk, and no renal adjustment. (<a href="?chapter=23#p326">p. 326</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="23s:15"><summary>Who should receive take-home intranasal naloxone, and why is ongoing follow-up essential after any SUD intervention?</summary>
-
-<strong>Opioids ≥50 MME/day, concurrent benzodiazepines, COPD/OSA, or SUD/mental disorders</strong>; ongoing nonjudgmental follow-up is essential because return to use prompts re-engagement, not discharge. (<a href="?chapter=23#p326">p. 326</a>)
-
-</details>
-
-<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 
@@ -559,3 +457,105 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 <p class="section-sources">Sources: Ham's 8e, pp. 373, 376</p>
 
 </div>
+
+## Israeli context
+
+**גמילה מעישון במסגרת סל הבריאות (משרד הבריאות וקופות החולים).** שירותי הגמילה מעישון כלולים בסל שירותי הבריאות **ללא עלות**: סדנאות גמילה קבוצתיות בקופות החולים וכן **המוקד הטלפוני הלאומי לגמילה מעישון של משרד הבריאות (`*6800`)**, המעניק ליווי וייעוץ אישי טלפוני ללא צורך בהפניה. משתתפים בתוכניות גמילה מוסדרות זכאים ל**הנחה של 85%** על תרופות מרשם ותחליפי ניקוטין לגמילה מעישון במסגרת הסל, בתיאום עם רופא המשפחה.
+
+**מסגרות טיפול בהתמכרויות (המחלקה לטיפול בהתמכרויות, משרד הבריאות).** טיפול תרופתי אחזקתי לנפגעי אופיאטים מנוהל בפיקוח משרד הבריאות: **מתדון (אדולן)** ניתן בלעדית במרכזי טיפול ציבוריים מפוקחים, בעוד **בופרנורפין/נלוקסון תת-לשוני** וכן **בופרנורפין בזריקה תת-עורית מושהית** (בופרנורפין בלבד, ללא נלוקסון) ניתנים במסגרות הציבוריות או במרפאות אמבולטוריות מורשות בליווי רפואי ופסיכוסוציאלי. לגמילה גופנית ראשונית בפיקוח רפואי פועלות **אשפוזיות** באחריות משרד הבריאות (בדרך כלל למשך שבועיים עד שלושה שבועות, בסל הבריאות בכפוף להשתתפות עצמית חד-פעמית), וכן **מרפאות ציבוריות לטיפול בהתמכרות לאלכוהול** המספקות הערכה רפואית, תרופות תומכות וליווי פסיכוסוציאלי.
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Prioritizing deprescribing of scheduled clonazepam over venlafaxine, mirtazapine, and quetiapine in an alert 90-year-old under Beers Criteria</a> <a class="study-source-link" href="?chapter=23#p319" aria-label="exam reference, p319">p319</a></p>
+
+<details class="study-self-check" data-check-key="23s:1"><summary>How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?</summary>
+
+<strong>14 g (~18 mL) ethanol</strong>; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, with none at all given interacting drugs or certain illnesses; Israel now advises older adults to avoid alcohol. (<a href="?chapter=23#p317">p. 317</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:2"><summary>Why do DSM-5 SUD criteria often underestimate substance problems in older adults?</summary>
+
+<strong>Lowered tolerance, masked role impairment, and subtle withdrawal</strong> obscure use; aging misattribution leaves many as diagnostic orphans meeting only 1 criterion. [pp. <a href="?chapter=23#p318">318</a>, <a href="?chapter=23#p322">322</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:3"><summary>What forms of unintentional prescription misuse occur in older adults?</summary>
+
+<strong>Accidental overdosing, drug mix-ups, borrowing, and stockpiling</strong> often reflect unclear indications, OTC/supplement combinations, overprescription, misdiagnosis, or inappropriate prescribing. (<a href="?chapter=23#p319">p. 319</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:4"><summary>In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?</summary>
+
+<strong>Scheduled clonazepam</strong> adds to the risk of falls even when cognition is intact. Physical dependence can occur without a substance use disorder (<a href="?chapter=23#p318">p. 318</a>). Taper gradually with smaller reductions at lower doses (NICE NG215, 2022).
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:5"><summary>How do age-related body composition changes and concurrent alcohol plus benzodiazepines raise harm?</summary>
+
+<strong>Lower body water concentrates alcohol; higher fat prolongs benzodiazepines</strong>, and combining both further magnifies injury and cognitive impairment risks. (<a href="?chapter=23#p320">p. 320</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:6"><summary>Which alcohol screens are suited to older adults, and what are their key cutoffs?</summary>
+
+<strong>AUDIT (≥5 older; ≥8 AUD), AUDIT-C (≥3), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET</strong>; CARET flags comorbidities, interacting drugs, and risky behaviors. (<a href="?chapter=23#p322">p. 322</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:7"><summary>What clinical steps follow a positive substance use screen?</summary>
+
+<strong>Assess DSM-5 SUD criteria, use context, comorbidities, medication reconciliation, and exam</strong> (cognitive, fall-risk) to clarify self-treated symptoms (pain, insomnia, mood), function, and supports. (<a href="?chapter=23#p323">p. 323</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:8"><summary>How do brief interventions and CBT adapt to older adults?</summary>
+
+<strong>Nonjudgmental motivational brief interventions (15 min–four 1-h sessions); paced, note-assisted CBT</strong> link harms to independence, counter low self-efficacy, and reinforce learning via summarizing. (<a href="?chapter=23#p323">p. 323</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:9"><summary>Which acute withdrawal syndromes require inpatient or closely monitored specialty care in older adults?</summary>
+
+<strong>Alcohol and benzodiazepine withdrawal</strong> require inpatient or closely monitored specialty care because older adults face heightened risk of seizures and delirium tremens. (<a href="?chapter=23#p324">p. 324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:10"><summary>Which AUD medication precipitates opioid withdrawal, and what opioid-free interval is required?</summary>
+
+<strong>Naltrexone; requires ≥7–10 opioid-free days</strong> because opioid antagonism precipitates withdrawal; avoid in acute hepatitis or decompensated cirrhosis. (<a href="?chapter=23#p324">p. 324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:11"><summary>What two formulations of naltrexone are used, and why is naltrexone often first-line for AUD in older adults?</summary>
+
+<strong>Oral 50–100 mg/day (50 mg standard) or monthly 380 mg IM</strong>; only AUD drug with older-adult RCTs, well tolerated; oral can start while drinking. (<a href="?chapter=23#p324">p. 324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:12"><summary>Which organ function guides acamprosate dosing, and what are the exact renal cutoffs?</summary>
+
+<strong>Renal function (CrCl)</strong>: 666 mg TID, 333 mg TID at 30–50 mL/min, avoid below 30 mL/min; safe in liver disease/opioids, but TID challenges adherence. (<a href="?chapter=23#p325">p. 325</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:13"><summary>Why is disulfiram generally discouraged in older adults?</summary>
+
+<strong>Acetaldehyde reactions endanger cardiovascular and hepatic comorbidities</strong> (tachycardia, chest pain, hypotension/hypertension); requires ≥12 h abstinence and never covert or intoxicated dosing. (<a href="?chapter=23#p324">p. 324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:14"><summary>How do methadone, buprenorphine–naloxone, and naltrexone differ for OUD, and why may buprenorphine be safer in older adults?</summary>
+
+<strong>Methadone full agonist, buprenorphine–naloxone (4:1) partial agonist, naltrexone antagonist</strong>; buprenorphine has a respiratory-depression ceiling, lower arrhythmia/QTc risk, and no renal adjustment. (<a href="?chapter=23#p326">p. 326</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:15"><summary>Who should receive take-home intranasal naloxone, and why is ongoing follow-up essential after any SUD intervention?</summary>
+
+<strong>Opioids ≥50 MME/day, concurrent benzodiazepines, COPD/OSA, or SUD/mental disorders</strong>; ongoing nonjudgmental follow-up is essential because return to use prompts re-engagement, not discharge. (<a href="?chapter=23#p326">p. 326</a>)
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

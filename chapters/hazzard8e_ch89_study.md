@@ -36,7 +36,9 @@ Most risk factors carry relative risks from 1.1 to over 4. One affected first-de
 
 **Estimating risk and inherited predisposition.** The breast cancer risk assessment tool based on the Gail model calculates 5-year and lifetime risk. A family history suggesting an inherited defect appears in 5% to 20% of cases, especially before age 50. Known susceptibility genes account for 5% to 10% of cases.
 
-The commonest hereditary mutations affect breast cancer genes 1 and 2 (BRCA1 and BRCA2) and PALB2. Rarer mutations involve ATM, TP53, PTEN, and CHEK2. Genetic, hormonal, and environmental modifiers influence penetrance. Offer germline BRCA testing to every patient with breast cancer diagnosed at 65 or younger<span class="study-source-link"> (ASCO–SSO, 2024; Harrison 22e, p. 633, 2025)</span>. In older patients, offer it for Ashkenazi Jewish ancestry, multiple or triple-negative breast cancers, or a close relative with early-onset, male, ovarian, pancreatic, or metastatic prostate cancer<span class="study-source-link"> (Harrison 22e, pp. 633–634, 2025)</span>.
+The commonest hereditary mutations affect breast cancer genes 1 and 2 (BRCA1 and BRCA2) and PALB2. Rarer mutations involve ATM, TP53, PTEN, and CHEK2. Genetic, hormonal, and environmental modifiers influence penetrance.
+
+Offer germline BRCA testing to every patient with breast cancer diagnosed at 65 or younger<span class="study-source-link"> (ASCO–SSO, 2024; Harrison 22e, p. 633, 2025)</span>. In older patients, offer it for Ashkenazi Jewish ancestry, multiple or triple-negative breast cancers, or a close relative with early-onset, male, ovarian, pancreatic, or metastatic prostate cancer<span class="study-source-link"> (Harrison 22e, pp. 633–634, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1396</a>; Harrison 22e, pp. 633–634 (relative risks, gene share, germline testing), p. 3145 (hormone therapy); Bedrosian et al., <em>J Clin Oncol</em> 2024 (germline testing age).</p>
 
@@ -64,7 +66,9 @@ Detecting a cancer is immediate, yet preventing one breast cancer death per 1,00
 
 ### Decisions after age 75 and physical exams
 
-**Base screening decisions after age 75 on life expectancy and preferences.** Consider annual or biennial mammography if life expectancy is at least 10 years and the patient wants treatment. With 5 to 10 years, mortality benefit is unlikely, so use shared decision-making and decision aids. Those aids should outline risk, benefits, harms, and values. Walter and Schonberg (2014) add that advice to stop below 10 years should stress the added harms. In Israel, routine screening is a mammogram every 2 years for average-risk women aged 50–74<span class="study-source-link"> (Ministry of Health, 2026)</span>.
+**Base screening decisions after age 75 on life expectancy and preferences.** Consider annual or biennial mammography if life expectancy is at least 10 years and the patient wants treatment. With 5 to 10 years, mortality benefit is unlikely, so use shared decision-making and decision aids. Those aids should outline risk, benefits, harms, and values. Walter and Schonberg (2014) add that advice to stop below 10 years should stress the added harms.
+
+In Israel, routine screening is a mammogram every 2 years for average-risk women aged 50–74<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
 In women over 70, a yearly clinical breast exam finds about 15% of cancers missed by mammography. It helps most when mammography is declined or unlikely to benefit. Monthly breast self-examination has uncertain value and no proven survival benefit. Still, many breast cancers are first noticed by patients themselves.
 
@@ -196,7 +200,9 @@ Oncotype Dx estimates chemotherapy benefit in hormone receptor-positive tumors, 
 
 ### Geriatric assessment and the CARG-BC score
 
-A geriatric assessment (GA) evaluates function, falls, cognition, mood, nutrition, comorbidities, medications, and social support. Hazzard screens adults over 70 or with multiple comorbidities using Geriatric-8 (G8) or Vulnerable Elders Survey-13 (VES-13) first. GA uncovers deficits missed on routine exams and flags limited life expectancy or hospitalization risk. Emerging evidence shows that GA-guided interventions can lower chemotherapy toxicity and improve quality of life. Today every patient over 65 with cancer should have a GA, not only those who screen positive<span class="study-source-link"> (ASCO, 2023)</span>.
+A geriatric assessment (GA) evaluates function, falls, cognition, mood, nutrition, comorbidities, medications, and social support. Hazzard screens adults over 70 or with multiple comorbidities using Geriatric-8 (G8) or Vulnerable Elders Survey-13 (VES-13) first. GA uncovers deficits missed on routine exams and flags limited life expectancy or hospitalization risk.
+
+Emerging evidence shows that GA-guided interventions can lower chemotherapy toxicity and improve quality of life. Today every patient over 65 with cancer should have a GA, not only those who screen positive<span class="study-source-link"> (ASCO, 2023)</span>.
 
 The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts grade 3–5 chemotherapy toxicity. It applies to adults aged 65 or older receiving neoadjuvant or adjuvant chemotherapy for stage I–III disease:
 
@@ -226,7 +232,9 @@ Total scores classify toxicity risk as low (0–5), intermediate (6–11), or hi
 
 ## Adjuvant and primary endocrine therapy
 
-**Offer adjuvant endocrine therapy regardless of age.** Almost all patients with hormone receptor-positive breast cancer should receive an offer of adjuvant endocrine therapy. Recurrence and mortality reductions match those seen in younger women. Coordinate care with primary or geriatric clinicians to weigh thrombosis, stroke, osteoporosis, or fractures. After chemotherapy for high-risk or node-positive, HER2-negative disease, consider adding a cyclin-dependent kinase 4/6 (CDK4/6) inhibitor: abemaciclib for 2 years or ribociclib for 3 years<span class="study-source-link"> (Harrison 22e, p. 638, 2025)</span>.
+**Offer adjuvant endocrine therapy regardless of age.** Almost all patients with hormone receptor-positive breast cancer should receive an offer of adjuvant endocrine therapy. Recurrence and mortality reductions match those seen in younger women.
+
+Coordinate care with primary or geriatric clinicians to weigh thrombosis, stroke, osteoporosis, or fractures. After chemotherapy for high-risk or node-positive, HER2-negative disease, consider adding a cyclin-dependent kinase 4/6 (CDK4/6) inhibitor: abemaciclib for 2 years or ribociclib for 3 years<span class="study-source-link"> (Harrison 22e, p. 638, 2025)</span>.
 
 **Surgery remains preferred when operable and life expectancy allows.** Primary endocrine therapy suits hormone receptor-positive locally advanced tumors (T3–T4) or patients unfit for anesthesia. It shrinks tumors in 40% to 70% of patients and controls disease for 18 to 24 months.
 
@@ -279,7 +287,9 @@ Carboplatin and cisplatin both cause myelosuppression. Cisplatin also causes sub
 
 <span data-exam-ids="mcq-550fdfd2885a7718c788d9b9" data-exam-read-page="1404" data-reader-metadata="exam"></span>
 
-**Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction. Check the ejection fraction before trastuzumab and every 3 months during it<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>. If it falls by at least 10 points to below 50%, suspend trastuzumab and repeat the test in about 3 weeks<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>.
+**Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
+
+Check the ejection fraction before trastuzumab and every 3 months during it<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>. If it falls by at least 10 points to below 50%, suspend trastuzumab and repeat the test in about 3 weeks<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>.
 
 Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity profiles:
 
@@ -344,7 +354,13 @@ Symptoms should direct any further testing. Routine distant imaging, tumor marke
 
 **A persistent breast mass in a man warrants prompt evaluation.** Male breast cancer represents under 1% of all breast cancers and often presents late due to delayed diagnosis. Nearly all cases are sporadic, except in Klinefelter syndrome (XXY karyotype; breast cancer prevalence 3%–6%) or BRCA2 mutations. BRCA2 carries a 5%–10% risk plus elevated prostate cancer risk, making family history essential.
 
-Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage and receptor status guide adjuvant therapy as in women, with tamoxifen as the preferred endocrine agent. Hazzard calls mastectomy plus axillary dissection the standard approach, while breast conservation with radiation suits small tumors. Metastatic hormone-sensitive cancer responds to tamoxifen, luteinizing hormone-releasing hormone (LHRH) agonists, aromatase inhibitors, or chemotherapy. Offer genetic counseling and germline testing to every man with breast cancer<span class="study-source-link"> (ASCO, 2020; Harrison 22e, p. 639, 2025)</span>. Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase inhibitor together with a gonadotropin-releasing hormone (GnRH) agonist or antagonist<span class="study-source-link"> (ASCO, 2020)</span>. Offer five more years of tamoxifen if it is tolerated and the risk of recurrence is still high<span class="study-source-link"> (ASCO, 2020)</span>.
+Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage and receptor status guide adjuvant therapy as in women, with tamoxifen as the preferred endocrine agent. Hazzard calls mastectomy plus axillary dissection the standard approach, while breast conservation with radiation suits small tumors.
+
+Metastatic hormone-sensitive cancer responds to tamoxifen, luteinizing hormone-releasing hormone (LHRH) agonists, aromatase inhibitors, or chemotherapy.
+
+Offer genetic counseling and germline testing to every man with breast cancer<span class="study-source-link"> (ASCO, 2020; Harrison 22e, p. 639, 2025)</span>.
+
+Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase inhibitor together with a gonadotropin-releasing hormone (GnRH) agonist or antagonist<span class="study-source-link"> (ASCO, 2020)</span>. Offer five more years of tamoxifen if it is tolerated and the risk of recurrence is still high<span class="study-source-link"> (ASCO, 2020)</span>.
 
 > Current practice (not the book): Exam: mastectomy with axillary dissection is the standard in men; now: sentinel node biopsy may be offered to men, as to women. <span class="study-source-link">— ASCO, 2025</span>
 
@@ -398,9 +414,13 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 ## Israeli context
 
-בישראל, אישה בת 50 עד 74 בסיכון ממוצע זכאית לממוגרפיית סקר אחת לשנתיים במסגרת סל הבריאות דרך קופת החולים, בהשתתפות עצמית בהתאם לזכאות לביקור במכונים. דף הסרטן בגיל המבוגר של משרד הבריאות מנסח את ההמלצה כבדיקת סקר אחת לשנתיים החל מגיל 50 ועד גיל 75. בדוח התוכנית הלאומית מתואר גם מסלול שנתי מגיל 40 לנשים בסיכון מוגבר בשל מחלת שד שפירה או קרובת משפחה מדרגה ראשונה שחלתה בסרטן השד. נשאיות של שינוי פתוגני בגנים BRCA1/2 ושל תסמונות תורשתיות ידועות אחרות הוחרגו מהגדרת המסלול הזה. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, 23.9.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [משרד הבריאות, סרטן בגיל המבוגר, בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/) · [המרכז הלאומי לבקרת מחלות, פרסום 437, עמ׳ 10–11](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=10).
+בישראל, אישה בת 50 עד 74 בסיכון ממוצע זכאית לממוגרפיית סקר אחת לשנתיים במסגרת סל הבריאות דרך קופת החולים, בהשתתפות עצמית בהתאם לזכאות לביקור במכונים. דף הסרטן בגיל המבוגר של משרד הבריאות מנסח את ההמלצה כבדיקת סקר אחת לשנתיים החל מגיל 50 ועד גיל 75.
 
-בגיל 84 אפשר להסביר מהי קבוצת הגיל שאליה מופנה הסקר השגרתי, ולברר בנפרד את התועלת האפשרית לאישה שמבקשת להמשיך להיבדק. אם היא מתארת גוש חדש או ממצא חריג בשד, יש לפנות לבירור גם כאשר טרם הגיע מועד בדיקת הסקר. משרד הבריאות מציין במפורש את הצורך לפנות לרופא במקרה של ממצא חריג, וממליץ גם על בדיקה עצמית בבית אחת לחודש. אנשים שיש להם סיפור משפחתי של סרטן אצל קרובי משפחה מדרגה ראשונה ושנייה צריכים לקבל ייעוץ גנטי והמלצות פרטניות לבדיקות סקר ומעקב. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, ״מתי בודקים״ ו״מי מממן״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [משרד הבריאות, סרטן בגיל המבוגר](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/).
+בדוח התוכנית הלאומית מתואר גם מסלול שנתי מגיל 40 לנשים בסיכון מוגבר בשל מחלת שד שפירה או קרובת משפחה מדרגה ראשונה שחלתה בסרטן השד. נשאיות של שינוי פתוגני בגנים BRCA1/2 ושל תסמונות תורשתיות ידועות אחרות הוחרגו מהגדרת המסלול הזה. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, 23.9.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [משרד הבריאות, סרטן בגיל המבוגר, בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/) · [המרכז הלאומי לבקרת מחלות, פרסום 437, עמ׳ 10–11](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=10).
+
+בגיל 84 אפשר להסביר מהי קבוצת הגיל שאליה מופנה הסקר השגרתי, ולברר בנפרד את התועלת האפשרית לאישה שמבקשת להמשיך להיבדק. אם היא מתארת גוש חדש או ממצא חריג בשד, יש לפנות לבירור גם כאשר טרם הגיע מועד בדיקת הסקר. משרד הבריאות מציין במפורש את הצורך לפנות לרופא במקרה של ממצא חריג, וממליץ גם על בדיקה עצמית בבית אחת לחודש.
+
+אנשים שיש להם סיפור משפחתי של סרטן אצל קרובי משפחה מדרגה ראשונה ושנייה צריכים לקבל ייעוץ גנטי והמלצות פרטניות לבדיקות סקר ומעקב. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, ״מתי בודקים״ ו״מי מממן״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [משרד הבריאות, סרטן בגיל המבוגר](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/).
 
 הדוח הישראלי מדגים את החשיבות של מעקב אחר ההפניה אחרי ממצא חשוד. בשנים 2020–2021, בקרב בנות 50 עד 74 שנכללו במדד, רק 42.1% התחילו בירור בתוך שבועיים, לעומת יעד של 90% לפחות. הממצא מתאר את הזמן עד תחילת הבירור באותן שנים, והנתונים לשנים אלה חלקיים. [המרכז הלאומי לבקרת מחלות, פרסום 437, מדד 6א, עמ׳ 27–28](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=27).
 
