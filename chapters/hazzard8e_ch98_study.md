@@ -247,7 +247,7 @@ Atypia of undetermined significance (AUS) warrants repeat FNA or messenger RNA (
 | Nondiagnostic cytology | Inadequate specimen | Repeat ultrasound-guided FNA |
 | Malignant or suspicious | Confirmed or suspected cancer | Proceed to surgery |
 | AUS or FLUS | Indeterminate cytology | Repeat FNA or molecular testing |
-| FN or suspicious for FN | Indeterminate follicular pattern | Scan the thyroid if TSH is low or borderline low. A functioning nodule is benign; for a nonfunctioning one, repeat FNA, molecular testing, or both. Lobectomy or thyroidectomy if suspicious for malignancy. |
+| FN or suspicious for FN | Indeterminate follicular pattern | Do a radionuclide scan of the thyroid if TSH is low or borderline low. A functioning nodule is benign; for a nonfunctioning one, repeat FNA, molecular testing, or both. Lobectomy or thyroidectomy if suspicious for malignancy. |
 
 **How to read thyroid nodule FNA size cutoffs and cytology (Table 98-8)**
 

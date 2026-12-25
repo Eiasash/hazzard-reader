@@ -8234,7 +8234,7 @@
       },
       {
         "title": "Cognitive frailty, surgery, and oncology",
-        "mnemonic": "Cognitive frailty is a frail body with mild memory loss, but no dementia.",
+        "mnemonic": "Cognitive frailty is a frail body with mild cognitive impairment, but no dementia.",
         "page": "627",
         "groups": [
           {
@@ -8501,7 +8501,7 @@
       },
       {
         "title": "Sleep apnea mechanisms",
-        "mnemonic": "Effort goes on in obstructive apnea and stops in central. Obstructive plateaus at 70.",
+        "mnemonic": "Effort goes on in obstructive apnea and stops in central. Obstructive plateaus at 70. Central keeps climbing.",
         "page": "644–646",
         "groups": [
           {
@@ -10123,7 +10123,7 @@
       },
       {
         "title": "Secondary osteoporosis screen",
-        "mnemonic": "A Z-score below minus 2 means seek a secondary cause. Steroids strip bone within 6 months.",
+        "mnemonic": "Look for a secondary cause in men, and when the Z-score is below minus 2. Steroids strip bone within 6 months.",
         "page": "768–769",
         "groups": [
           {
@@ -11588,7 +11588,7 @@
       },
       {
         "title": "Lewy body and PDD",
-        "mnemonic": "Movement first by a year means Parkinson dementia. Mind first means Lewy body.",
+        "mnemonic": "Movement first by more than a year means Parkinson dementia. Mind first, or within a year of the movement signs, means Lewy body.",
         "page": "863, 870–872",
         "groups": [
           {
@@ -13162,7 +13162,7 @@
           {
             "title": "",
             "items": [
-              "Give 21 days of dual antiplatelet therapy (DAPT) after a high-risk TIA or minor stroke. Avoid DAPT in lacunar stroke. Avoid routine anticoagulation for undetermined source.",
+              "Give 21 days of dual antiplatelet therapy (DAPT) after a high-risk TIA or minor stroke. Avoid long-term DAPT in lacunar stroke. Avoid routine anticoagulation for undetermined source.",
               "Symptomatic 70%–99% carotid stenosis favors endarterectomy past age 70; severe (>70%) symptomatic intracranial stenosis avoids stenting, targeting low-density lipoprotein under 70 milligrams per deciliter.",
               "Control hypertension first; skip routine fluoxetine for motor recovery; prefer nortriptyline over amitriptyline for pain, and trial nasogastric feeding up to 2–3 weeks."
             ]
@@ -14094,7 +14094,7 @@
       },
       {
         "title": "Early palliative care outcomes",
-        "mnemonic": "Early palliative care adds months. Hospice works best past 30 days.",
+        "mnemonic": "In cancer, early palliative care adds months. Hospice works best past 30 days.",
         "page": "1047",
         "groups": [
           {
@@ -14744,7 +14744,7 @@
       },
       {
         "title": "Oxygen and NIV",
-        "mnemonic": "Hypoxia wants oxygen. Without it, air does as well.",
+        "mnemonic": "Hypoxia wants oxygen. Without hypoxia, air does as well.",
         "page": "1074",
         "groups": [
           {
@@ -17403,7 +17403,7 @@
       },
       {
         "title": "Inhaled steroids in COPD",
-        "mnemonic": "300 eosinophils invites a steroid, never alone. Under 100 invites pneumonia.",
+        "mnemonic": "At 300 eosinophils think of an inhaled steroid, never alone. Under 100 it invites pneumonia.",
         "page": "1251, 1253–1254",
         "groups": [
           {
@@ -17430,7 +17430,7 @@
       },
       {
         "title": "COPD add-on therapies",
-        "mnemonic": "In chronic bronchitis roflumilast trims weight, and azithromycin risks ears and QT. Theophylline sparks seizures.",
+        "mnemonic": "Roflumilast is for chronic bronchitis and trims weight. Azithromycin risks ears and QT. Theophylline sparks seizures.",
         "page": "1252, 1254–1255",
         "groups": [
           {
@@ -17501,7 +17501,7 @@
       },
       {
         "title": "Pulmonary rehab and surgery",
-        "mnemonic": "Rehab works past 70. Diffuse emphysema under 20%: no surgery.",
+        "mnemonic": "Rehab works past 70. In diffuse emphysema under 20%, do no lung volume reduction surgery.",
         "page": "1257–1259",
         "groups": [
           {
@@ -22055,7 +22055,7 @@
       },
       {
         "title": "Giant cell arteritis urgent therapy and tapering",
-        "mnemonic": "Start steroids without delay. Tocilizumab then masks the labs.",
+        "mnemonic": "Start steroids without delay. Tocilizumab, when it is added, hides a raised ESR and CRP.",
         "page": "1605–1606",
         "groups": [
           {

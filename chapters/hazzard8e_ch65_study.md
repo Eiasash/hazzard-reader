@@ -15,7 +15,7 @@ Address unmet **Maslow basic needs** (food, housing, safety, pain, medication ac
 
 ## Clinical presentation, screening, and diagnosis
 
-Start with the **PHQ-2**: a score of **3 or more** should prompt the full **PHQ-9**. The 15-item Geriatric Depression Scale (GDS) leaves out physical symptoms. In cognitive impairment, ask the caregiver to complete the **Cornell Scale for Depression in Dementia**. A score of **6 or more** has a sensitivity of 93% and a specificity of 97%.
+Screen with the **PHQ-2**: a score of **3 or more** should prompt the full **PHQ-9**. Another choice is the 15-item Geriatric Depression Scale (GDS), which leaves out physical symptoms. In cognitive impairment, ask the caregiver to complete the **Cornell Scale for Depression in Dementia**. A score of **6 or more** has a sensitivity of 93% and a specificity of 97%.
 
 - **PHQ-9 severity bands:** 0–4 minimal (none or clinically insignificant), 5–9 mild (generally subsyndromal), 10–14 moderate, 15–19 moderately severe, 20–27 severe. **≥10** is the screening cutoff (88% sensitivity and specificity for major depression) that warrants further evaluation; the diagnosis rests on the symptom count below.
 - **Counting symptoms on the PHQ-9:** items 1 to 8 count when present on **more than half the days**. Item 9 (self-harm) counts if present at all, and function must be impaired (item 10). **Five symptoms or more**, including item 1 or 2, mean **major depression**. **Two to four**, including item 1 or 2, mean **minor depression**: watch, and give supportive counseling. Antidepressants have no proven benefit there. **Three to four** including low mood, for 2 years, mean probable **dysthymia**.

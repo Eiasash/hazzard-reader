@@ -508,9 +508,9 @@ Hazzard's treatment algorithm clears impaction first, stops culprit drugs, and o
 **Impaction and outlet-delay stepwise flow**
 
 ```flow
-Suspect impaction or rectal outlet delay? Examine the rectum first. If the colon is blocked, give a daily oil retention enema until there are no signs of obstruction.
+Suspect impaction or rectal outlet delay? Examine the rectum first. If the colon is blocked, first give a daily oil retention enema until there are no signs of obstruction. Only then give a laxative by mouth.
 Is it outlet delay, without hard stool?
-yes: Give a glycerin suppository first. If it does not work, change to bisacodyl suppositories.
+yes: Give a glycerin suppository first, at best after breakfast. If it does not work, change to bisacodyl suppositories.
 no: Clear a hard rectal impaction by hand before any enema or suppository. Tap water enemas are the safest for regular use. Never give soapsuds. An impaction higher up is cleared with PEG, 0.5 to 2 L a day, if the toilet is easy to reach. Senna plus an osmotic laxative then keeps the bowel open.
 ```
 
@@ -550,7 +550,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 | Neostigmine (Ogilvie syndrome) | 1 to 2 mg intravenously or subcutaneously, once mechanical obstruction is excluded. | <span class="study-source-link"><a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2022</span> |
 | Polyethylene glycol (PEG) evidence | Level 1 in adults. Lactulose and psyllium are Level 2. Evidence for senna and bisacodyl is poor. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a></span> · <span class="exam-chip">2024</span> |
 | Black coffee motility effect | It raises rectosigmoid motility within 4 minutes in young healthy volunteers. | <span class="study-source-link"><a href="?chapter=87#p1360">p. 1360</a></span> · <span class="exam-chip">2024</span> |
-| Ogilvie cecal diameter | 10 cm or more on x-ray. Note any air in the rectum too. In-hospital mortality approaches 30%. Perforation occurred in 3% in one series. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2024</span> |
+| Ogilvie cecal diameter | 10 cm or more on x-ray. Air in the rectum means that there is no mechanical obstruction. In-hospital mortality approaches 30%. Perforation occurred in 3% in one series. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2024</span> |
 | Constipation criteria (Table 87-1) | At least 2 of 6 features, on more than 25% of occasions, for at least 12 weeks in the last 12 months. Hard stools mean Bristol types 1 to 2. | <span class="study-source-link"><a href="?chapter=87#p1354">p. 1354</a></span> |
 | Community prevalence | One community study asked people aged 65 and older. Constipation was self-reported by 26% of women and 16% of men. From age 84, it was 34% and 26%. The gap between women and men tends to even out after 80. | <span class="study-source-link"><a href="?chapter=87#p1354">p. 1354</a>, <a href="?chapter=87#p1355">p. 1355</a></span> |
 | Weekly bowel frequency | It does not change with age. Only 1% to 7% of community adults pass two or fewer a week. Of older people complaining of constipation, under 10% do. | <span class="study-source-link"><a href="?chapter=87#p1355">p. 1355</a></span> |

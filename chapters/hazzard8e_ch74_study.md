@@ -322,7 +322,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 | LVEF 45% | After non-ST-elevation myocardial infarction (MI; NSTEMI) with left ventricular ejection fraction (LVEF) 45% and pulse 58: add ramipril, not a beta-blocker | 2020 |
 | 26% | In the HOPE trial, ramipril cut coronary death by this much after 5 years. The dose was 10 mg a day. The benefit was greater from age 65. | <span class="exam-chip">2020</span> |
 | >99th percentile | Abnormal troponin: above the 99th percentile upper reference limit | — |
-| 20% to 70% | Intermediate pretest probability, where stress testing helps most. At 20% or less it is low, and the patient can often just be followed. | — |
+| 20% to 70% | Intermediate pretest probability, where stress testing helps most. At 20% or less it is low, and the patient can often just be followed. Above this range it is high, and catheterization can come first if revascularization is an option. | — |
 | 80% before, over 60% after | After a negative stress test, a woman at this high risk still has more than a 60% chance of coronary disease. | — |
 | 81 mg daily | Aspirin when indicated for secondary prevention. Doses above 150 mg/day increase bleeding without apparent added efficacy. | — |
 | At least 2.5 years | Time on a statin before 1 major cardiovascular event is prevented in 100 treated adults, in primary prevention at ages 50 to 75. | — |
