@@ -1,8 +1,13 @@
-"""Fetch and verify every published reader asset against one trusted release.
+"""Check the published reader against one trusted release.
+
+Read whole, with exact length and SHA-256: sw.js, asset-list.json, every file and pack whose entry differs from the
+list that was live before the deploy (--before), and a tenth of the rest in turn by version number, so each file is
+read whole once in ten versions. Every other file is asked for its first byte: the answer must hold that byte and
+name the right total size. Without a usable earlier list, or with --all, everything is read whole.
 
 A file that comes back with HTTP 429 or 503, or whose connection drops, is not yet checked: it is retried
 4 at a time with growing waits (honouring Retry-After) for up to --budget seconds. Only a size or SHA-256
-mismatch, a missing file or another HTTP error fails. Files still refused when the budget runs out end the
+mismatch, an empty or missing file or another HTTP error fails. Files still refused when the budget runs out end the
 run UNFINISHED (exit 0), with the counts, so a Pages throttle does not mark a good deployment as failed."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -19,6 +24,11 @@ import time
 from urllib.parse import urlsplit
 
 THROTTLED = {429, 503}
+
+
+def entries(manifest):
+    """{address: whole entry} of every file and pack a list names."""
+    return {row['url'].removeprefix('./'): row for group in ('files', 'packs') for row in manifest[group]}
 
 
 def release_files(root):
@@ -44,6 +54,29 @@ def release_files(root):
     return version, files
 
 
+def read_whole(manifest, before):
+    """(addresses to read whole, why). before: the bytes of the list that was live before this deploy, or None."""
+    now = entries(manifest)
+    everything = {'sw.js', 'asset-list.json', *now}
+    version = int(manifest['version'][1:])
+    if before is None:
+        return everything, 'everything is read whole'
+    try:
+        earlier = json.loads(before)
+        previous, then = int(re.fullmatch(r'v(\d+)', earlier['version'])[1]), entries(earlier)
+    except (ValueError, TypeError, KeyError, AttributeError):
+        return everything, 'the list of the version before cannot be read: everything is read whole'
+    if previous >= version or not then:
+        # The site already served this version when the list was taken, so it cannot show what this deploy changed.
+        return everything, f'the list taken before the deploy is v{previous}, not an earlier version: everything is read whole'
+    # A skipped version number still gets its turn.
+    turns = {number % 10 for number in range(max(previous, version - 10) + 1, version + 1)}
+    changed = {path for path, row in now.items() if then.get(path) != row}
+    in_turn = {path for path in now if int(hashlib.sha256(path.encode()).hexdigest()[:8], 16) % 10 in turns} - changed
+    return ({'sw.js', 'asset-list.json'} | changed | in_turn,
+            f'{len(changed)} changed since v{previous}, {len(in_turn)} in turn')
+
+
 def retry_after(value):
     """Seconds asked for by a Retry-After header (seconds or an HTTP date), or 0."""
     if not value:
@@ -57,9 +90,27 @@ def retry_after(value):
         return 0
 
 
-def verify(root, base_url, budget=600):
-    """Return (version, total, checked, failures, unchecked)."""
+def judge(path, size, digest, whole, status, content_range, body):
+    """None when the answer proves the file, otherwise what is wrong with it."""
+    if not whole and status == 206:
+        # A HEAD answer has hidden an empty file before. Only a byte that arrived counts, beside the size of the whole file.
+        if len(body) == 1 and content_range == f'bytes 0-0/{size}':
+            return None
+        return f'{path}: asked for the first byte, got {len(body)} bytes of {content_range!r}, expected a file of {size}'
+    if not whole and status == 416:
+        return f'{path}: the published file is empty, expected {size} bytes'
+    if status != 200:
+        return f'{path}: HTTP {status}'
+    if len(body) != size:
+        return f'{path}: {len(body)} bytes received, expected {size}'
+    actual = hashlib.sha256(body).hexdigest()
+    return None if actual == digest else f'{path}: SHA-256 {actual}, expected {digest}'
+
+
+def verify(root, base_url, budget=600, before=None):
+    """Return (version, files read whole, all files, checked, failures, unchecked, bytes received)."""
     version, files = release_files(root)
+    whole, why = read_whole(json.loads((root / 'asset-list.json').read_bytes()), before)
     url = urlsplit(base_url)
     if url.scheme not in ('https', 'http') or not url.hostname or url.query or url.fragment:
         raise ValueError('expected the Pages site URL')
@@ -70,10 +121,10 @@ def verify(root, base_url, budget=600):
     rounds = 0
 
     def fetch(path):
-        """('ok'|'fail'|'later', message, seconds the server asked to wait)."""
+        """('ok'|'fail'|'later', message, seconds the server asked to wait, bytes received)."""
         size, expected = files[path]
         if rounds > 1 and time.monotonic() > deadline:
-            return 'later', f'{path}: not reached before the time limit', 0
+            return 'later', f'{path}: not reached before the time limit', 0, 0
         conn = getattr(local, 'conn', None)
         wait = 0
         try:
@@ -83,41 +134,40 @@ def verify(root, base_url, budget=600):
                 else:
                     conn = http.client.HTTPConnection(url.hostname, url.port, timeout=20)
                 local.conn = conn
-            conn.request('GET', prefix + path, headers={'Accept-Encoding': 'identity', 'Cache-Control': 'no-cache'})
+            headers = {'Accept-Encoding': 'identity', 'Cache-Control': 'no-cache'}
+            if path not in whole:
+                headers['Range'] = 'bytes=0-0'
+            conn.request('GET', prefix + path, headers=headers)
             response = conn.getresponse()
             if response.status in THROTTLED:
                 wait = retry_after(response.getheader('Retry-After'))
                 response.read()
-                return 'later', f'{path}: HTTP {response.status}', wait
-            if response.status != 200:
-                response.read()
-                return 'fail', f'{path}: HTTP {response.status}', 0
+                return 'later', f'{path}: HTTP {response.status}', wait, 0
+            # A server that ignores the range sends the whole file with status 200: it is then judged as a whole file.
             body = response.read(size + 1)
-            if len(body) != size:
-                outcome = 'fail', f'{path}: {len(body)} bytes received, expected {size}', 0
-            else:
-                actual = hashlib.sha256(body).hexdigest()
-                outcome = ('ok', '', 0) if actual == expected else ('fail', f'{path}: SHA-256 {actual}, expected {expected}', 0)
-            if len(body) > size:  # unread bytes remain on the connection
+            if response.read(1):  # unread bytes remain on the connection
                 conn.close()
                 local.conn = None
-            return outcome
+            fault = judge(path, size, expected, path in whole, response.status, response.getheader('Content-Range'), body)
+            return 'fail' if fault else 'ok', fault, 0, len(body)
         except (OSError, http.client.HTTPException) as exc:
             if conn is not None:
                 conn.close()
                 local.conn = None
-            return 'later', f'{path}: {exc}', 0
+            return 'later', f'{path}: {exc}', 0, 0
 
-    # A successful HEAD request can accompany a zero-byte GET. Trust neither
-    # Content-Length nor a downloaded manifest for the expected bytes.
-    failures, pending, checked = [], list(files), 0
-    print(f'Checking {len(files)} GET bodies for {version}', flush=True)
+    # Trust neither Content-Length nor a downloaded manifest for the expected bytes.
+    failures, pending, checked, received = [], list(files), 0, 0
+    megabytes = sum(files[path][0] for path in whole) / 1e6
+    print(f'Checking {len(files)} files for {version}: {len(whole)} whole ({megabytes:.0f} MB; {why}), '
+          f'{len(files) - len(whole)} by their first byte', flush=True)
     workers, pause = 16, 0
     while pending:
         rounds += 1
         later, asked = [], 0
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            for path, (state, message, wait) in zip(pending, pool.map(fetch, pending)):
+            for path, (state, message, wait, size) in zip(pending, pool.map(fetch, pending)):
+                received += size
                 if state == 'ok':
                     checked += 1
                 elif state == 'fail':
@@ -139,23 +189,30 @@ def verify(root, base_url, budget=600):
         print(f'round {rounds}: {len(pending)} not yet checked (throttled); retrying 4 at a time in {wait:.0f} s', flush=True)
         time.sleep(wait)
         workers = 4
-    return version, len(files), checked, failures, pending
+    return version, len(whole), len(files), checked, failures, pending, received
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('url')
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument('--budget', type=int, default=600, help='seconds to keep retrying throttled files')
+    parser.add_argument('--before', type=Path, help='the asset-list.json that was live before this deploy')
+    parser.add_argument('--all', action='store_true', help='read every file whole')
     args = parser.parse_args()
     try:
-        version, total, checked, failures, pending = verify(args.root, args.url, args.budget)
+        before = None if args.all or not args.before or not args.before.is_file() else args.before.read_bytes()
+        version, whole, total, checked, failures, pending, received = verify(args.root, args.url, args.budget, before)
     except Exception as exc:
         print(f'Verification failed: {exc}', file=sys.stderr)
         print('VERDICT FAIL')
         return 1
     assert checked + len(failures) + len(pending) == total
-    print(f'{version}: {checked}/{total} exact lengths and SHA-256 matches')
+    if whole == total:
+        print(f'{version}: {checked}/{total} exact lengths and SHA-256 matches')
+    else:
+        print(f'{version}: {checked}/{total} files right, {whole} read whole and {total - whole} by first byte and size')
+    print(f'Received {received / 1e6:.1f} MB')
     if failures:
         print(f'{version}: {len(failures)} mismatched or missing')
         print('VERDICT FAIL')

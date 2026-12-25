@@ -28,6 +28,6 @@ Conventions on the pages:
 
 - The static shell in `index.html` routes between Summary, Book text and Questions in one document. Every chapter is loaded from its canonical `chapters/*.md` file listed in `manifest.json`. The reader and the search builder use the same Markdown renderer in `js/chapter-content.js` and the vendored marked library.
 - Adding a chapter or study page = drop the `.md` (and images) into `chapters/` and add one entry to `manifest.json`.
-- `sw.js` installs the files listed in `asset-list.json` from content-addressed packs, verifies every file by hash and serves one complete release from the cache, online as well as offline. A new release activates on the reader's Update tap. It only ever deletes its own `hazzard-*` caches (the eiasash.github.io origin is shared with other apps). The cache version is bumped on every deploy.
+- `sw.js` installs the files listed in `asset-list.json` from content-addressed packs (generated at release, kept as files of a GitHub release and not in git), verifies every file by hash and serves one complete release from the cache, online as well as offline. A new release activates on the reader's Update tap. It only ever deletes its own `hazzard-*` caches (the eiasash.github.io origin is shared with other apps). The cache version is bumped on every deploy.
 
 Working notes for Claude: `CLAUDE.md`.
