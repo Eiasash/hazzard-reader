@@ -240,6 +240,46 @@ Social, cognitive, and functional risk factors matter, and a significant share o
 <p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard pp. 238–245</a>; Ministry of Health, procedure 0.2.1 (2019) and circular 4/2010; Brookdale, 2018 and 2025; Edgar et al. 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-ab246d8a80dcfd2a5a047994,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-265a3f4cda33cedc748cb1e7,mcq-9af80dd50d3021366172470f,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Scope and spectrum of home- and community-based care
+
+**Types of care at home**
+
+| Care category | Included services |
+| --- | --- |
+| **Skilled home health** | Nursing; physical, occupational, and speech therapy; medical social work |
+| **Medical and other house calls** | Primary care home visits, podiatry, dentistry, optometry, Hospital at Home, home hospice |
+| **Personal care** | Bathing, dressing, feeding, toileting |
+
+<figure><img src="hams8e_ch08_figure-8-1_9356839e.webp" alt="Figure 8.1"><figcaption>Types of medical home care showing overlap among primary care, skilled care, medical house calls, Hospital at Home, and acute care (Ham's 8e, Fig. 8.1, p. 63)</figcaption></figure>
+
+- **Targeted house calls beyond homebound patients:** Even for medically complex or treatment-refractory patients who do not meet strict homebound criteria, a targeted house call by a physician or nurse practitioner to evaluate adherence, functional barriers, and caregiver–patient dynamics provides crucial clinical context. In one study comparing office-based medical and psychiatric evaluations with in-home assessments, a substantial minority had important problems identified only at home, and nearly all had home-discovered risks for morbidity or significant functional decline.
+- **Hospital at Home qualifying acute diagnoses:** Early Hospital at Home programs demonstrated safe, effective home-based inpatient-level management for uncomplicated acute illnesses including community-acquired pneumonia, COPD or heart failure exacerbations, cellulitis, deep venous thrombosis, pulmonary embolism, volume depletion or dehydration, urinary tract infection, and urosepsis.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 62–63, 65–66</p>
+
+### Who receives home- and community-based care
+
+- **Skilled home health clinical profile and boundaries:** Intermittent skilled home health generally targets homebound patients whose medical or functional conditions are expected to improve over a short horizon (**1–2 months**) and who have difficulty reaching an office. Typical skilled needs include wound care (surgical, venous stasis, or pressure), physical and occupational therapy after hip fracture, speech therapy after stroke, or blood pressure and renal function monitoring during medication titration for uncontrolled diabetes, hypertension, or heart failure.
+- **What does not qualify as a standalone skilled visit:** A service that patients or nonmedical caregivers can perform safely without nursing or therapist supervision is not skilled care; likewise, nursing visits solely for **venipuncture** do not qualify as a skilled need and must be paired with a visit requiring another clinical skill.
+- **Longer-term exceptions to short-term skilled care:** Three clinical situations warrant ongoing skilled care rather than brief recovery-focused episodes: **chronic urinary catheter** management, **vitamin B12 injections** for pernicious anemia, and **maintenance therapy** designed to preserve current function or prevent clinical deterioration.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 63–64</p>
+
+### Effectiveness of home-based care models
+
+- **Updated home-based primary care (HBPC) synthesis:** A **2010–2020 systematic review** of HBPC confirmed reductions in hospital admissions, emergency department visits, hospital length of stay, and long-term care admissions (lowering overall costs), while also demonstrating **reduced caregiver burden** alongside better quality of life and care satisfaction.
+- **Visit intensity near the end of life:** In a longitudinal HBPC demonstration study (Independence at Home, pre-pandemic evaluation through 2019), total spending did not drop significantly overall compared with controls, but organizational delivery changes reduced costs in the **last 3 months of life**, and patients receiving the **highest frequency of primary care home visits** had the lowest expenditures in both the **last 3 and 6 months of life** through avoided emergency visits and hospitalizations.
+- **Hospital at Home mortality and satisfaction:** In a **2009 meta-analysis** cited by Ham's, Hospital at Home lowered **6-month mortality risk by 38%** compared with usual inpatient care while improving patient satisfaction and reducing costs.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 65–66</p>
+
+</div>
+
 ## Israeli context
 
 ### Key Israeli community and long-term care benchmarks
@@ -287,11 +327,13 @@ All 16 official board-exam questions linked to this chapter test Israeli Ministr
 - **תת־אקוטי:** **כל רופא מטפל** (רצוי ומומלץ להיעזר במומחה בגריאטריה, §3 הבהרה 2; ההפניה טעונה אישור מראש של קופת החולים, §5.2).
 - **מונשם כרוני (הנשמה ממושכת):** חורג מסמכות הגריאטר ונקבע בידי **רופא מומחה בטיפול נמרץ נשימתי ו/או מומחה במחלות ריאה** בלבד.
 
-**יישוב מחלוקות וכללי שחרור:** במחלוקת בין נציג הקופה המבטחת לבין קביעת בית החולים (או עם המטופל ומשפחתו) בכל סטטוס **למעט שיקומי**, פונה בית החולים לגריאטר המחוזי, המכריע **תוך 2 ימי עבודה**; בהיעדר פתרון, ההכרעה עוברת ל**ראש האגף לגריאטריה** או להנהלת המשרד (חוזר **26/2010**, §4.8; חוזר **4/2010**, §6.1–6.2). במחלוקת על **מטופל שיקומי** פועלים באחת משתי דרכים מתועדות: **(א)** הפניה להערכה שיקומית במסגרת שיקומית אשפוזית, או **(ב)** חוות דעת נוספת של מומחה בגריאטריה או בשיקום המוסכם על הקופה (חוזר **26/2010**, §4.9; חוזר **4/2009**, §6.8). מטופל סיעודי המשתחרר ונזקק להמשך **טיפול תוך־ורידי** רשאי לשוב למוסד הסיעודי שממנו הגיע **רק אם למוסד ישנה הרשאה למתן טיפול במחלות חריפות (טיפול תוך־ורידי)** ובתיאום עמו (§5.4). אין להחזיר מטופל ממלר״ד למוסד ללא רישוי או למוסד שמתקיים בו חשד להתעללות — בחשד להתעללות מאשפזים ומדווחים כחוק לפקיד סעד או למשטרה (§5.1.1, §5.1.4).
+**יישוב מחלוקות וכללי שחרור:** במחלוקת בין נציג הקופה המבטחת לבין קביעת בית החולים (או עם המטופל ומשפחתו) בכל סטטוס **למעט שיקומי**, פונה בית החולים לגריאטר המחוזי, המכריע **תוך 2 ימי עבודה**; בהיעדר פתרון, ההכרעה עוברת ל**ראש האגף לגריאטריה** או להנהלת המשרד (חוזר **26/2010**, §4.8; חוזר **4/2010**, §6.1–6.2). במחלוקת על **מטופל שיקומי** פועלים באחת משתי דרכים מתועדות: **(א)** הפניה להערכה שיקומית במסגרת שיקומית אשפוזית, או **(ב)** חוות דעת נוספת של מומחה בגריאטריה או בשיקום המוסכם על הקופה (חוזר **26/2010**, §4.9; חוזר **4/2009**, §6.8).
+
+מטופל סיעודי המשתחרר ונזקק להמשך **טיפול תוך־ורידי** רשאי לשוב למוסד הסיעודי שממנו הגיע **רק אם למוסד ישנה הרשאה למתן טיפול במחלות חריפות (טיפול תוך־ורידי)** ובתיאום עמו (§5.4). אין להחזיר מטופל ממלר״ד למוסד ללא רישוי או למוסד שמתקיים בו חשד להתעללות — בחשד להתעללות מאשפזים ומדווחים כחוק לפקיד סעד או למשטרה (§5.1.1, §5.1.4).
 
 ### מסלולי המימון, השתתפות משפחה ב״קוד״ ולוחות הזמנים לשיקום (חוזר 8/2018; חוזר 20/2009; חוזר 4/2009)
 
-- **אשפוז סיעודי או תשושי נפש ב״קוד״ משרד הבריאות** (חוזר מנכ״ל **8/2018** מיום 21.03.2018; חוזר **20/2009** מיום 17.06.2009): מבוסס על התוספת השלישית לחוק ביטוח בריאות ממלכתי (תשנ״ד־1994). **הסיווג הרפואי־תפקודי בוועדת הסיווג בראשות הגריאטר המחוזי קודם למבחן ההכנסות.** משרד הבריאות משלם למוסד וגובה השתתפות עצמית מהמטופל ומבני משפחתו — **לא פחות מ־37% מקצבת זקנה ליחיד** ועד למלוא עלות האשפוז בפועל — לפי ארבעה מקורות מדורגים: **(1)** הכנסות שוטפות של המטופל ובן/בת זוגו (כולל קצבאות, תוך השארת דמי כיס והחרגת גמלאות ייעודיות כגון ביטוח סיעודי, הטבות ניצולי שואה, נפגעי גזזת/פוליו וסיוע בשכר דירה), **(2)** הכנסות מנכסי מקרקעין שלהם, **(3)** נכסים כספיים שלהם, ורק לאחר מכן **(4)** הכנסות שוטפות של **ילדים בגירים מגיל 21 ומעלה** המתגוררים בישראל (המשתתפים רק אם השתתפות המטופל ובן/בת הזוג אינה מכסה את מלוא עלות האשפוז). עדכון **2018** ביטל את **דמי הכניסה** ואת **דרישת הערבות**. לפי חוזר **20/2009** (§5), ועדת הסיווג מתכנסת לפחות **אחת לשבועיים** ודנה בתיק **בתוך 10 ימי עבודה** מהשלמתו (ערעור נדון תוך **14 ימי עבודה**), חישוב ההשתתפות מושלם בתוך **10 ימי עבודה** מקבלת כל המסמכים (בחוברת משרד הבריאות 2024: עד 13 ימי עבודה), ובמקרה של **״הכרח אשפוז״** (סכנה עצמית או לסביבה, חשד להתעללות או מוסד ללא רישוי) ניתן לאשפז מיידית גם לפני תום התהליך (§3.5).
+- **אשפוז סיעודי או תשושי נפש ב״קוד״ משרד הבריאות** (חוזר מנכ״ל **8/2018** מיום 21.03.2018; חוזר **20/2009** מיום 17.06.2009): מבוסס על התוספת השלישית לחוק ביטוח בריאות ממלכתי (תשנ״ד־1994). **הסיווג הרפואי־תפקודי בוועדת הסיווג בראשות הגריאטר המחוזי קודם למבחן ההכנסות.** <br><br>משרד הבריאות משלם למוסד וגובה השתתפות עצמית מהמטופל ומבני משפחתו — **לא פחות מ־37% מקצבת זקנה ליחיד** ועד למלוא עלות האשפוז בפועל — לפי ארבעה מקורות מדורגים: **(1)** הכנסות שוטפות של המטופל ובן/בת זוגו (כולל קצבאות, תוך השארת דמי כיס והחרגת גמלאות ייעודיות כגון ביטוח סיעודי, הטבות ניצולי שואה, נפגעי גזזת/פוליו וסיוע בשכר דירה), **(2)** הכנסות מנכסי מקרקעין שלהם, **(3)** נכסים כספיים שלהם, ורק לאחר מכן **(4)** הכנסות שוטפות של **ילדים בגירים מגיל 21 ומעלה** המתגוררים בישראל (המשתתפים רק אם השתתפות המטופל ובן/בת הזוג אינה מכסה את מלוא עלות האשפוז). עדכון **2018** ביטל את **דמי הכניסה** ואת **דרישת הערבות**. <br><br>לפי חוזר **20/2009** (§5), ועדת הסיווג מתכנסת לפחות **אחת לשבועיים** ודנה בתיק **בתוך 10 ימי עבודה** מהשלמתו (ערעור נדון תוך **14 ימי עבודה**), חישוב ההשתתפות מושלם בתוך **10 ימי עבודה** מקבלת כל המסמכים (בחוברת משרד הבריאות 2024: עד 13 ימי עבודה), ובמקרה של **״הכרח אשפוז״** (סכנה עצמית או לסביבה, חשד להתעללות או מוסד ללא רישוי) ניתן לאשפז מיידית גם לפני תום התהליך (§3.5).
 - **אשפוז שיקומי** (חוזר **4/2009**, §4.1, §6.5–6.6, §7, §9.2): באחריות **קופת החולים** לפי התוספת השנייה לחוק ביטוח בריאות ממלכתי, **ללא השתתפות** של המטופל או המשפחה. בית החולים מודיע לקופה **לפחות 2 ימי עבודה לפני השחרור**, והקופה משיבה **בתוך 2 ימי עבודה**. התוויות מחייבות לשיקום באשפוז כוללות ציון תפקודי לאחר אירוע מוחי מתחת ל־**Functional Independence Measure (FIM) 75** או **Barthel 16**, **עיכוב דריכה** (אלא אם ניתנה הסכמה לשיקום קהילתי אופטימלי) או היעדר תמיכה מתאימה בבית; משך השיקום האשפוזי המזערי הוא **14 יום לפחות** בשיקום אורתופדי ו־**25 ימים לפחות** בשיקום נוירולוגי (אלא אם קוצר בנימוק מתועד).
 - **מחלקה לסיעוד מורכב:** באחריות **קופת החולים**, עם השתתפות המאושפז או משפחתו כקבוע בחוק (טבלת משרד הבריאות; נוהל 0.4.4, §4.2.4) — **ולא** במימון משרד הבריאות.
 - **מחלקה תת־אקוטית ומחלקה להנשמה ממושכת:** באחריות **קופת החולים**, **ללא השתתפות** המאושפז או משפחתו (טבלת משרד הבריאות).
@@ -299,9 +341,17 @@ All 16 official board-exam questions linked to this chapter test Israeli Ministr
 
 ### זכויות המבוטח בקופת החולים במוסד, גמלת סיעוד ונתוני אוכלוסייה ושירותים בישראל (נוהל 0.4.4; למ״ס 344/2026; מבקר המדינה 2026)
 
-**שמירת זכויות סל הבריאות במוסד סיעודי (נוהל 0.4.4, מהדורה 3, 01.08.2019; חוזר 8/2011):** אשפוז ממושך בבית חולים גריאטרי סיעודי או במחלקה לתשושי נפש **אינו מבטל את חברות הדייר בקופת החולים**, ורופאי המוסד ממלאים מול הקופה את תפקיד רופא המשפחה (§1). סעיף **4.2** מפרט את השירותים הנותרים **באחריות המימונית של קופת החולים**: **(4.2.1)** **תרופות** (כגון Duodart באצירת שתן), **(4.2.2)** **בדיקות מעבדה, רנטגן והדמיה**, **(4.2.3)** **ייעוץ מומחים ושירותי מרפאה** (כגון ייעוץ אורולוג), **(4.2.4)** אשפוז במחלקות מוגדרות (תת־אקוטית, שיקומית, הנשמה ממושכת וסיעודית מורכבת), ו־**(4.2.5)** **ציוד רפואי שהמטופל זכאי לו לפי סל הבריאות העדכני**, ובכלל זה **מכשור שמיעה** ו״CVPAP (מכשיר ביפאפ)״ *(כך בנוהל)*. ציוד מתכלה שבסל הוא באחריות הקופה ללא השתתפות עצמית אלא אם נקבעה במפורש בחוק או בתוכנית הגבייה (חוזר **8/2011**, §1; בשאלת הבחינה על צנתר שתן הקופה מממנת את התרופה, את שקיות השתן ואת הביקור אצל האורולוג) — ולא על חשבון המוסד, משרד הבריאות או המשפחה. הקופה מכבדת מרשמים והפניות של רופאי המוסד ללא דרישת אישור מוקדם מקום שרופא ראשוני בקהילה פטור ממנו (§5.1), השירות הסוציאלי במוסד מחויב לפעול אקטיבית למיצוי זכויות המבוטח בקופה (§6), ובמחלוקת מול המרפאה המתאמת ניתן לפנות בכתב לאגף לגריאטריה או לגריאטר המחוז (§5.3).
+**שמירת זכויות סל הבריאות במוסד סיעודי (נוהל 0.4.4, מהדורה 3, 01.08.2019; חוזר 8/2011):** אשפוז ממושך בבית חולים גריאטרי סיעודי או במחלקה לתשושי נפש **אינו מבטל את חברות הדייר בקופת החולים**, ורופאי המוסד ממלאים מול הקופה את תפקיד רופא המשפחה (§1).
 
-**גמלת סיעוד בקהילה (ביטוח לאומי) וביטוח סיעודי בקופות החולים:** תושב בגיל הפרישה המתגורר בביתו, בדיור מוגן או במחלקה לעצמאיים/תשושים ברישיון משרד הרווחה, הנזקק לעזרה בפעולות יומיום או להשגחה ועומד בתנאי המגורים וההכנסה, זכאי ל**גמלת סיעוד** בשירותים, בכסף או בשילוב מותר (אינה מממנת שהייה במחלקות סיעודיות או תשושי נפש). לפי **דוח מבקר המדינה (יוני 2026)**, בסוף **2025** קיבלו את הגמלה כ־**392,000** איש — כ־**30%** מבני גיל הפרישה (לעומת ממוצע OECD של כ־**12%**), עלייה של **118%** מכ־**180,000** בדצמבר **2018** (ערב הרפורמה). מאז 2018 קיימות **6 רמות זכאות** (רמה 1 מתחילה ב־**2.5 נקודות** בסולם **0–10.5**; רמות **1–3** מהוות כ־**59%** מהזכאים), ההוצאה השנתית הגיעה ל־**21.1 מיליארד ש״ח** ב־**2025** (מכ־7 מיליארד ש״ח לפני הרפורמה), וב־**2024** **97%** מהערכות התלות נערכו על סמך מסמכים רפואיים ולא בביקור בית (שיעור אישור גבוה בכ־16 נקודות אחוז). לשם השוואה היסטורית: בסוף **2023** היו **362,119** זכאים (**28.9%** מאוכלוסיית היעד — גברים 67+, נשים 62+; מגיע ל־75.2% בבני 85+, שנתון ברוקדייל 2025, עמ׳ 265), ובנתוני **2015** (״בני 65+ בישראל 2018״, בסיס שאלת הבחינה) היו **160,900** זכאים (**16.2%** בלבד, לא 42%). בנוסף, **הביטוח הסיעודי הקבוצתי בקופות החולים** מכסה כ־**5 מיליון** מבוטחים (תגמול של **5,000 ש״ח/חודש** בבית או **10,000 ש״ח/חודש** במוסד למשך **60 חודשים**; מבקר המדינה, יוני 2026).
+סעיף **4.2** מפרט את השירותים הנותרים **באחריות המימונית של קופת החולים**: **(4.2.1)** **תרופות** (כגון Duodart באצירת שתן), **(4.2.2)** **בדיקות מעבדה, רנטגן והדמיה**, **(4.2.3)** **ייעוץ מומחים ושירותי מרפאה** (כגון ייעוץ אורולוג), **(4.2.4)** אשפוז במחלקות מוגדרות (תת־אקוטית, שיקומית, הנשמה ממושכת וסיעודית מורכבת), ו־**(4.2.5)** **ציוד רפואי שהמטופל זכאי לו לפי סל הבריאות העדכני**, ובכלל זה **מכשור שמיעה** ו״CVPAP (מכשיר ביפאפ)״ *(כך בנוהל)*. ציוד מתכלה שבסל הוא באחריות הקופה ללא השתתפות עצמית אלא אם נקבעה במפורש בחוק או בתוכנית הגבייה (חוזר **8/2011**, §1; בשאלת הבחינה על צנתר שתן הקופה מממנת את התרופה, את שקיות השתן ואת הביקור אצל האורולוג) — ולא על חשבון המוסד, משרד הבריאות או המשפחה.
+
+הקופה מכבדת מרשמים והפניות של רופאי המוסד ללא דרישת אישור מוקדם מקום שרופא ראשוני בקהילה פטור ממנו (§5.1), השירות הסוציאלי במוסד מחויב לפעול אקטיבית למיצוי זכויות המבוטח בקופה (§6), ובמחלוקת מול המרפאה המתאמת ניתן לפנות בכתב לאגף לגריאטריה או לגריאטר המחוז (§5.3).
+
+**גמלת סיעוד בקהילה (ביטוח לאומי) וביטוח סיעודי בקופות החולים:** תושב בגיל הפרישה המתגורר בביתו, בדיור מוגן או במחלקה לעצמאיים/תשושים ברישיון משרד הרווחה, הנזקק לעזרה בפעולות יומיום או להשגחה ועומד בתנאי המגורים וההכנסה, זכאי ל**גמלת סיעוד** בשירותים, בכסף או בשילוב מותר (אינה מממנת שהייה במחלקות סיעודיות או תשושי נפש). לפי **דוח מבקר המדינה (יוני 2026)**, בסוף **2025** קיבלו את הגמלה כ־**392,000** איש — כ־**30%** מבני גיל הפרישה (לעומת ממוצע OECD של כ־**12%**), עלייה של **118%** מכ־**180,000** בדצמבר **2018** (ערב הרפורמה).
+
+מאז 2018 קיימות **6 רמות זכאות** (רמה 1 מתחילה ב־**2.5 נקודות** בסולם **0–10.5**; רמות **1–3** מהוות כ־**59%** מהזכאים), ההוצאה השנתית הגיעה ל־**21.1 מיליארד ש״ח** ב־**2025** (מכ־7 מיליארד ש״ח לפני הרפורמה), וב־**2024** **97%** מהערכות התלות נערכו על סמך מסמכים רפואיים ולא בביקור בית (שיעור אישור גבוה בכ־16 נקודות אחוז). לשם השוואה היסטורית: בסוף **2023** היו **362,119** זכאים (**28.9%** מאוכלוסיית היעד — גברים 67+, נשים 62+; מגיע ל־75.2% בבני 85+, שנתון ברוקדייל 2025, עמ׳ 265), ובנתוני **2015** (״בני 65+ בישראל 2018״, בסיס שאלת הבחינה) היו **160,900** זכאים (**16.2%** בלבד, לא 42%).
+
+בנוסף, **הביטוח הסיעודי הקבוצתי בקופות החולים** מכסה כ־**5 מיליון** מבוטחים (תגמול של **5,000 ש״ח/חודש** בבית או **10,000 ש״ח/חודש** במוסד למשך **60 חודשים**; מבקר המדינה, יוני 2026).
 
 **אוכלוסייה, מוסדות ורישום ברווחה (נתוני 2025 העדכניים לצד 2023 ו־2015):**
 
@@ -438,43 +488,3 @@ Tested: [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?
 Past-exam questions linked to this chapter (16): [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?chapter=bank&q=mcq-64017e896e68192670a11fe2) · [2020 Q85](?chapter=bank&q=mcq-9af80dd50d3021366172470f) · [2020 Q89](?chapter=bank&q=mcq-265a3f4cda33cedc748cb1e7) · [December 2021 Q42](?chapter=bank&q=mcq-914ae4da60a23fa3609f9656) · [June 2022 Q8](?chapter=bank&q=mcq-e67fa2aa6374604736fbf3dd) · [June 2022 Q58](?chapter=bank&q=mcq-f5025ceee46f239e675bf3b4) · [June 2022 Q96](?chapter=bank&q=mcq-ddef9cf1f78256b78075c984) · [June 2023 Q14](?chapter=bank&q=mcq-693f1143542d4d4e9cf87a06) · [June 2023 Q86](?chapter=bank&q=mcq-971cda5e21170c33b0d0b53a) · [June 2023 Q90](?chapter=bank&q=mcq-4b44b39c5b0c8af6453401f9) · [May 2024 Q76](?chapter=bank&q=mcq-ab246d8a80dcfd2a5a047994) · [September 2024 Q47](?chapter=bank&q=mcq-3743629a1b555477421d2cd9) · [September 2024 Q58](?chapter=bank&q=mcq-a02930b506592f438ff8cb02) · [June 2025 Q13](?chapter=bank&q=mcq-ff5dff1131122d86e4378271) · [June 2026 Q96](?chapter=bank&q=mcq-f236daa600ddb2c31e2d699f)
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Scope and spectrum of home- and community-based care
-
-**Types of care at home**
-
-| Care category | Included services |
-| --- | --- |
-| **Skilled home health** | Nursing; physical, occupational, and speech therapy; medical social work |
-| **Medical and other house calls** | Primary care home visits, podiatry, dentistry, optometry, Hospital at Home, home hospice |
-| **Personal care** | Bathing, dressing, feeding, toileting |
-
-<figure><img src="hams8e_ch08_figure-8-1_9356839e.webp" alt="Figure 8.1"><figcaption>Types of medical home care showing overlap among primary care, skilled care, medical house calls, Hospital at Home, and acute care (Ham's 8e, Fig. 8.1, p. 63)</figcaption></figure>
-
-- **Targeted house calls beyond homebound patients:** Even for medically complex or treatment-refractory patients who do not meet strict homebound criteria, a targeted house call by a physician or nurse practitioner to evaluate adherence, functional barriers, and caregiver–patient dynamics provides crucial clinical context. In one study comparing office-based medical and psychiatric evaluations with in-home assessments, a substantial minority had important problems identified only at home, and nearly all had home-discovered risks for morbidity or significant functional decline.
-- **Hospital at Home qualifying acute diagnoses:** Early Hospital at Home programs demonstrated safe, effective home-based inpatient-level management for uncomplicated acute illnesses including community-acquired pneumonia, COPD or heart failure exacerbations, cellulitis, deep venous thrombosis, pulmonary embolism, volume depletion or dehydration, urinary tract infection, and urosepsis.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 62–63, 65–66</p>
-
-### Who receives home- and community-based care
-
-- **Skilled home health clinical profile and boundaries:** Intermittent skilled home health generally targets homebound patients whose medical or functional conditions are expected to improve over a short horizon (**1–2 months**) and who have difficulty reaching an office. Typical skilled needs include wound care (surgical, venous stasis, or pressure), physical and occupational therapy after hip fracture, speech therapy after stroke, or blood pressure and renal function monitoring during medication titration for uncontrolled diabetes, hypertension, or heart failure.
-- **What does not qualify as a standalone skilled visit:** A service that patients or nonmedical caregivers can perform safely without nursing or therapist supervision is not skilled care; likewise, nursing visits solely for **venipuncture** do not qualify as a skilled need and must be paired with a visit requiring another clinical skill.
-- **Longer-term exceptions to short-term skilled care:** Three clinical situations warrant ongoing skilled care rather than brief recovery-focused episodes: **chronic urinary catheter** management, **vitamin B12 injections** for pernicious anemia, and **maintenance therapy** designed to preserve current function or prevent clinical deterioration.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 63–64</p>
-
-### Effectiveness of home-based care models
-
-- **Updated home-based primary care (HBPC) synthesis:** A **2010–2020 systematic review** of HBPC confirmed reductions in hospital admissions, emergency department visits, hospital length of stay, and long-term care admissions (lowering overall costs), while also demonstrating **reduced caregiver burden** alongside better quality of life and care satisfaction.
-- **Visit intensity near the end of life:** In a longitudinal HBPC demonstration study (Independence at Home, pre-pandemic evaluation through 2019), total spending did not drop significantly overall compared with controls, but organizational delivery changes reduced costs in the **last 3 months of life**, and patients receiving the **highest frequency of primary care home visits** had the lowest expenditures in both the **last 3 and 6 months of life** through avoided emergency visits and hospitalizations.
-- **Hospital at Home mortality and satisfaction:** In a **2009 meta-analysis** cited by Ham's, Hospital at Home lowered **6-month mortality risk by 38%** compared with usual inpatient care while improving patient satisfaction and reducing costs.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 65–66</p>
-
-</div>

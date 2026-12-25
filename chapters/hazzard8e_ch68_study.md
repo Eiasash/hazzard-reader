@@ -506,144 +506,6 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 <p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1068</a> · <a href="?chapter=67#p1048">Ch. 67, p. 1048</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd8d86a52ab0a199b770a4f2,mcq-1a35ec921b0a54fb337bf6ae,mcq-dd85189b9b4331793e4d5fdc,mcq-17e66840ae11bd49e4b668cf,mcq-8b2cfa55422f88f802142d29,mcq-372ee0c239b0866b869ae17a,mcq-caa086c8705cdeb3606c5536,mcq-899b765d3570c519f87c4cd6,mcq-c6d5d418c0657e5ffa7923f3,mcq-7e4990226f4077abd0308485,mcq-3e123a9bd8bb77dc77805cf5,mcq-34619531f641d311ae985624,mcq-d4597da4db93e15793da0f6a,mcq-795f2687afa4d5918ddb65de,mcq-77c63ac1cd72982a0e62f19f,mcq-d705e101701ec10430730317,mcq-e37ba64de1c10f62779e63e7">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>
 
-## Israeli context
-
-בבית חולים גריאטרי, **אומדן כאב מבוצע על ידי אחות מוסמכת בלבד** בכלי מובנה ותקף המותאם למצבו של המטופל וליכולת התקשורת עמו, לרבות מטופלים שאינם מתקשרים מילולית. מנהלת הסיעוד אחראית להדרכת הצוות, לביצוע אומדן יומיומי ולהתערבות לפי הצורך, וכן למינוי נאמנת כאב מוסמכת לבקרה ולפיקוח במחלקות.
-
-חוזר מינהל הסיעוד 155/19 מנובמבר 2019 מעדכן את חוזר 44 שאליו מפנה הנוהל הגריאטרי. האומדן מותאם לגיל, למצב הקוגניטיבי ולביטויים מילוליים ובלתי מילוליים. הוא מבוצע עד **12 שעות** מהקבלה לאשפוז ולפחות אחת ליממה, אחת למשמרת במטופל הסובל מכאב או בסיכון לכאב, ולפחות אחת לשבוע באשפוז ממושך.
-
-בכאב בינוני ומעלה מעריכים לפחות מיקום ועוצמה, ומבצעים אומדן חוזר לפי מצב המטופל, הטיפול וקריטריוני הנהלת הסיעוד. האומדן, הטיפול, יעילותו וההדרכה מתועדים ברשומה ובמכתב השחרור או ההעברה הסיעודי, לרבות הנחיות להפחתה הדרגתית של אופיואידים בעת הצורך.
-
-<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-15/he/files_circulars_ng_2_3_15.pdf">נוהל אגף הגריאטריה 2.3.15 (מהדורה 2, 11.2019)</a> · <a href="https://www.gov.il/BlobFolder/policy/nd155-2019/he/files_circulars_nd_ND155_2019.pdf">חוזר מינהל הסיעוד 155/19 (11.2019, יישום 03.2020)</a></p>
-
-## Test yourself
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-caa086c8705cdeb3606c5536"><span>June 2025 Q38</span> Tube feeding and pressure injury</a> <a class="study-source-link" href="?chapter=67#p1048" aria-label="exam reference, p1048">p1048</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8b2cfa55422f88f802142d29"><span>June 2025 Q63</span> Pneumonia and comfort</a> <a class="study-source-link" href="?chapter=67#p1048" aria-label="exam reference, p1048">p1048</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dd85189b9b4331793e4d5fdc"><span>June 2026 Q26</span> Classifying anginal pain</a> <a class="study-source-link" href="?chapter=68#p1056" aria-label="exam reference, p1056">p1056</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-795f2687afa4d5918ddb65de"><span>June 2023 Q23</span> PAINAD in advanced dementia</a> <a class="study-source-link" href="?chapter=68#p1059" aria-label="exam reference, p1059">p1059</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dd8d86a52ab0a199b770a4f2"><span>June 2026 Q91</span> Pain in dementia</a> <a class="study-source-link" href="?chapter=68#p1059" aria-label="exam reference, p1059">p1059</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-372ee0c239b0866b869ae17a"><span>June 2025 Q50</span> Total acetaminophen exposure</a> <a class="study-source-link" href="?chapter=68#p1062" aria-label="exam reference, p1062">p1062</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e37ba64de1c10f62779e63e7"><span>2020 Q11</span> Opioid withdrawal</a> <a class="study-source-link" href="?chapter=68#p1060" aria-label="8e teaching passage, p1060">p1060</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-77c63ac1cd72982a0e62f19f"><span>June 2022 Q78</span> Counseling when starting opioids</a> <a class="study-source-link" href="?chapter=68#p1060" aria-label="8e teaching passage, p1060">p1060</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-34619531f641d311ae985624"><span>May 2024 Q23</span> Bursitis versus arthritis</a> <a class="study-source-link" href="?chapter=68#p1058" aria-label="Related teaching, p1058">p1058</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d4597da4db93e15793da0f6a"><span>June 2023 Q38</span> Escalating cancer analgesia</a> <a class="study-source-link" href="?chapter=68#p1061" aria-label="exam reference, p1061">p1061</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-899b765d3570c519f87c4cd6"><span>June 2025 Q14</span> Opioid-induced hyperalgesia</a> <a class="study-source-link" href="?chapter=68#p1061" aria-label="exam reference, p1061">p1061</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d705e101701ec10430730317"><span>2020 Q100</span> Neuropathic pain in renal impairment</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="8e teaching passage, p1063">p1063</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3e123a9bd8bb77dc77805cf5"><span>September 2024 Q13</span> Duloxetine for chronic low-back pain</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c6d5d418c0657e5ffa7923f3"><span>June 2025 Q4</span> Tricyclic anticholinergic effects</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-17e66840ae11bd49e4b668cf"><span>June 2025 Q79</span> Anticholinergic effects</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7e4990226f4077abd0308485"><span>September 2024 Q17</span> Carbamazepine and sodium</a> <a class="study-source-link" href="?chapter=68#p1065" aria-label="exam reference, p1065">p1065</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1a35ec921b0a54fb337bf6ae"><span>June 2026 Q55</span> Monitoring duloxetine</a> <a class="study-source-link" href="?chapter=68#p1064" aria-label="exam reference, p1064">p1064</a></p>
-
-<details class="study-self-check" data-check-key="68s:recall-1"><summary>How does ICD-11 classify chronic pain, and how is high-impact chronic pain defined?</summary>
-
-<strong>Chronic primary versus six secondary categories</strong> (&gt;3 months); high-impact pain limits life or work most or every day in the past 6 months. (<a href="?chapter=68#p1055">p. 1055</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-2"><summary>Distinguish nociceptive pain from neuropathic pain with clinical examples.</summary>
-
-<strong>Nociceptive reflects tissue injury; neuropathic reflects somatosensory lesions</strong> (7%–10% prevalence); arthritis responds to analgesics, whereas diabetic neuropathy is harder to treat. (<a href="?chapter=68#p1056">p. 1056</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-3"><summary>How does normal aging affect pain thresholds and pain tolerance?</summary>
-
-<strong>Sensitivity to low-intensity pain may fall (especially heat), with no strong effect on tolerance</strong>; these subtle shifts matter little clinically compared with sensory or cognitive impairment. (<a href="?chapter=68#p1057">p. 1057</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-4"><summary>Distinguish peripheral sensitization from central sensitization in chronic pain pathophysiology.</summary>
-
-<strong>Peripheral lowers nociceptor thresholds; central amplifies CNS transmission</strong>: inflammatory mediators cause hyperalgesia, whereas weakened central inhibition causes allodynia from nonpainful stimuli. (<a href="?chapter=68#p1056">p. 1056</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-5"><summary>Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?</summary>
-
-<strong>Avoid the Visual Analog Scale; use the Iowa Pain Thermometer (IPT) or Colored Analog Scale (CAS), both requiring visual acuity [<a href="?chapter=68#p1059">p. 1059</a>].</strong> When patients cannot answer pain questions, use a nonverbal observational pain scale [<a href="?chapter=68#p1058">p. 1058</a>]. The Pain Assessment in Advanced Dementia (PAINAD) scale is useful in severe dementia [<a href="?chapter=67#p1048">p. 1048</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-6"><summary>How do physical exam findings differentiate periarticular bursitis from intra-articular arthritis?</summary>
-
-<strong>Bursitis spares passive motion; arthritis restricts active and passive</strong>. Periarticular disease causes focal tenderness, whereas intra-articular disease causes effusion and diffuse pain. (Harrison 22e, p. 2938; Hazzard's examination steps: <a href="?chapter=68#p1058">p. 1058</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-7"><summary>What starting dose, formulation, and follow-up schedule apply when initiating opioids in older adults?</summary>
-
-<strong>Start immediate-release at 25%–50% younger dose</strong>; avoid extended-release/fentanyl if naive, give laxatives, reassess 1–4 weeks then every 3 months, weighing risks above 50 and avoiding above 90 MME/day. (<a href="?chapter=68#p1060">p. 1060</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-8"><summary>How is opioid-induced hyperalgesia distinguished from opioid tolerance, and how is it managed?</summary>
-
-<strong>Dose increases worsen pain and spread diffuse allodynia</strong> (unlike tolerance); gradually taper or stop opioids while adding nonopioids, buprenorphine, or NMDA antagonists. (<a href="?chapter=68#p1061">p. 1061</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-9"><summary>Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?</summary>
-
-Hazzard notes patients with either HLA-B*1502 or HLA-A*3101 (most common in South Asian ancestry) are at risk for severe skin reactions, so genotype screening may be indicated [<a href="?chapter=68#p1065">p. 1065</a>]. Per CPIC, HLA-B*15:02 is strongly associated with greater SJS/TEN risk in patients treated with carbamazepine or oxcarbazepine. HLA-A*31:01 is associated with greater risk of maculopapular exanthema, DRESS, and SJS/TEN with carbamazepine.
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-10"><summary>Which perioperative patients need continuous end-tidal CO2 monitoring on opioids, and why is pulse oximetry insufficient?</summary>
-
-<strong>Patients with sleep apnea, obesity, COPD, sedatives, or opioid-naive/tolerant status</strong> (first 24 hours), because supplemental oxygen masks hypoventilation on pulse oximetry. (<a href="?chapter=68#p1062">p. 1062</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-11"><summary>What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?</summary>
-
-<strong>Acetaminophen maximum daily dose is 4,000 mg, counting every product that contains it.</strong> For osteoarthritis the limit is 3 g/day. Lower the daily maximum to <strong>2,000–3,000 mg</strong> in hepatic impairment or alcohol use, and <strong>avoid indomethacin and ketorolac</strong>. Per AGS Beers Criteria, avoid systemic and COX-2 NSAIDs if CrCl &lt;30 mL/min. [pp. <a href="?chapter=68#p1062">1062</a>, <a href="?chapter=68#p1063">1063</a>]
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-12"><summary>What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?</summary>
-
-<strong>Hazzard contraindicates gabapentinoids in renal impairment. Per AGS Beers Criteria, avoid duloxetine if CrCl &lt;30, reduce gabapentinoids if CrCl &lt;60 mL/min, and avoid baclofen if eGFR &lt;60 mL/min due to encephalopathy.</strong> Monitor BP and avoid concurrent opioids. [<a href="?chapter=68#p1063">p. 1063</a>]
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-13"><summary>What baseline and follow-up laboratory tests are recommended when starting carbamazepine or oxcarbazepine?</summary>
-
-<strong>Check sodium, CBC with differential, drug levels, and liver/renal function</strong> to detect hyponatremia or marrow suppression; monitor early sedation and warfarin/lithium interactions. (<a href="?chapter=68#p1065">p. 1065</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-14"><summary>What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?</summary>
-
-<strong>80% diagnostic-block pain relief supports denervation</strong> [<a href="?chapter=68#p1066">p. 1066</a>]. Vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or &gt;66% height loss [<a href="?chapter=68#p1066">p. 1066</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="68s:recall-15"><summary>How do Hazzard and current osteoarthritis guidelines compare on knee and hip intra-articular injections?</summary>
-
-<strong>Both support glucocorticoids (40–80 mg, &lt;3 months; hip ultrasound)</strong>, whereas current guidelines oppose hyaluronic acid (conditionally) and PRP/stem cells (strongly) despite earlier studies. (<a href="?chapter=68#p1067">p. 1067</a>)
-
-</details>
-
-<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 
@@ -796,3 +658,141 @@ With all opioids: start a daily stimulant or osmotic laxative (skip docusate) an
 <p class="section-sources">Sources: Ham's 8e, pp. 326–327</p>
 
 </div>
+
+## Israeli context
+
+בבית חולים גריאטרי, **אומדן כאב מבוצע על ידי אחות מוסמכת בלבד** בכלי מובנה ותקף המותאם למצבו של המטופל וליכולת התקשורת עמו, לרבות מטופלים שאינם מתקשרים מילולית. מנהלת הסיעוד אחראית להדרכת הצוות, לביצוע אומדן יומיומי ולהתערבות לפי הצורך, וכן למינוי נאמנת כאב מוסמכת לבקרה ולפיקוח במחלקות.
+
+חוזר מינהל הסיעוד 155/19 מנובמבר 2019 מעדכן את חוזר 44 שאליו מפנה הנוהל הגריאטרי. האומדן מותאם לגיל, למצב הקוגניטיבי ולביטויים מילוליים ובלתי מילוליים. הוא מבוצע עד **12 שעות** מהקבלה לאשפוז ולפחות אחת ליממה, אחת למשמרת במטופל הסובל מכאב או בסיכון לכאב, ולפחות אחת לשבוע באשפוז ממושך.
+
+בכאב בינוני ומעלה מעריכים לפחות מיקום ועוצמה, ומבצעים אומדן חוזר לפי מצב המטופל, הטיפול וקריטריוני הנהלת הסיעוד. האומדן, הטיפול, יעילותו וההדרכה מתועדים ברשומה ובמכתב השחרור או ההעברה הסיעודי, לרבות הנחיות להפחתה הדרגתית של אופיואידים בעת הצורך.
+
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-15/he/files_circulars_ng_2_3_15.pdf">נוהל אגף הגריאטריה 2.3.15 (מהדורה 2, 11.2019)</a> · <a href="https://www.gov.il/BlobFolder/policy/nd155-2019/he/files_circulars_nd_ND155_2019.pdf">חוזר מינהל הסיעוד 155/19 (11.2019, יישום 03.2020)</a></p>
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-caa086c8705cdeb3606c5536"><span>June 2025 Q38</span> Tube feeding and pressure injury</a> <a class="study-source-link" href="?chapter=67#p1048" aria-label="exam reference, p1048">p1048</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8b2cfa55422f88f802142d29"><span>June 2025 Q63</span> Pneumonia and comfort</a> <a class="study-source-link" href="?chapter=67#p1048" aria-label="exam reference, p1048">p1048</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dd85189b9b4331793e4d5fdc"><span>June 2026 Q26</span> Classifying anginal pain</a> <a class="study-source-link" href="?chapter=68#p1056" aria-label="exam reference, p1056">p1056</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-795f2687afa4d5918ddb65de"><span>June 2023 Q23</span> PAINAD in advanced dementia</a> <a class="study-source-link" href="?chapter=68#p1059" aria-label="exam reference, p1059">p1059</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dd8d86a52ab0a199b770a4f2"><span>June 2026 Q91</span> Pain in dementia</a> <a class="study-source-link" href="?chapter=68#p1059" aria-label="exam reference, p1059">p1059</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-372ee0c239b0866b869ae17a"><span>June 2025 Q50</span> Total acetaminophen exposure</a> <a class="study-source-link" href="?chapter=68#p1062" aria-label="exam reference, p1062">p1062</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e37ba64de1c10f62779e63e7"><span>2020 Q11</span> Opioid withdrawal</a> <a class="study-source-link" href="?chapter=68#p1060" aria-label="8e teaching passage, p1060">p1060</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-77c63ac1cd72982a0e62f19f"><span>June 2022 Q78</span> Counseling when starting opioids</a> <a class="study-source-link" href="?chapter=68#p1060" aria-label="8e teaching passage, p1060">p1060</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-34619531f641d311ae985624"><span>May 2024 Q23</span> Bursitis versus arthritis</a> <a class="study-source-link" href="?chapter=68#p1058" aria-label="Related teaching, p1058">p1058</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d4597da4db93e15793da0f6a"><span>June 2023 Q38</span> Escalating cancer analgesia</a> <a class="study-source-link" href="?chapter=68#p1061" aria-label="exam reference, p1061">p1061</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-899b765d3570c519f87c4cd6"><span>June 2025 Q14</span> Opioid-induced hyperalgesia</a> <a class="study-source-link" href="?chapter=68#p1061" aria-label="exam reference, p1061">p1061</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d705e101701ec10430730317"><span>2020 Q100</span> Neuropathic pain in renal impairment</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="8e teaching passage, p1063">p1063</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3e123a9bd8bb77dc77805cf5"><span>September 2024 Q13</span> Duloxetine for chronic low-back pain</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c6d5d418c0657e5ffa7923f3"><span>June 2025 Q4</span> Tricyclic anticholinergic effects</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-17e66840ae11bd49e4b668cf"><span>June 2025 Q79</span> Anticholinergic effects</a> <a class="study-source-link" href="?chapter=68#p1063" aria-label="exam reference, p1063">p1063</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7e4990226f4077abd0308485"><span>September 2024 Q17</span> Carbamazepine and sodium</a> <a class="study-source-link" href="?chapter=68#p1065" aria-label="exam reference, p1065">p1065</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1a35ec921b0a54fb337bf6ae"><span>June 2026 Q55</span> Monitoring duloxetine</a> <a class="study-source-link" href="?chapter=68#p1064" aria-label="exam reference, p1064">p1064</a></p>
+
+<details class="study-self-check" data-check-key="68s:recall-1"><summary>How does ICD-11 classify chronic pain, and how is high-impact chronic pain defined?</summary>
+
+<strong>Chronic primary versus six secondary categories</strong> (&gt;3 months); high-impact pain limits life or work most or every day in the past 6 months. (<a href="?chapter=68#p1055">p. 1055</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-2"><summary>Distinguish nociceptive pain from neuropathic pain with clinical examples.</summary>
+
+<strong>Nociceptive reflects tissue injury; neuropathic reflects somatosensory lesions</strong> (7%–10% prevalence); arthritis responds to analgesics, whereas diabetic neuropathy is harder to treat. (<a href="?chapter=68#p1056">p. 1056</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-3"><summary>How does normal aging affect pain thresholds and pain tolerance?</summary>
+
+<strong>Sensitivity to low-intensity pain may fall (especially heat), with no strong effect on tolerance</strong>; these subtle shifts matter little clinically compared with sensory or cognitive impairment. (<a href="?chapter=68#p1057">p. 1057</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-4"><summary>Distinguish peripheral sensitization from central sensitization in chronic pain pathophysiology.</summary>
+
+<strong>Peripheral lowers nociceptor thresholds; central amplifies CNS transmission</strong>: inflammatory mediators cause hyperalgesia, whereas weakened central inhibition causes allodynia from nonpainful stimuli. (<a href="?chapter=68#p1056">p. 1056</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-5"><summary>Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?</summary>
+
+<strong>Avoid the Visual Analog Scale; use the Iowa Pain Thermometer (IPT) or Colored Analog Scale (CAS), both requiring visual acuity [<a href="?chapter=68#p1059">p. 1059</a>].</strong> When patients cannot answer pain questions, use a nonverbal observational pain scale [<a href="?chapter=68#p1058">p. 1058</a>]. The Pain Assessment in Advanced Dementia (PAINAD) scale is useful in severe dementia [<a href="?chapter=67#p1048">p. 1048</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-6"><summary>How do physical exam findings differentiate periarticular bursitis from intra-articular arthritis?</summary>
+
+<strong>Bursitis spares passive motion; arthritis restricts active and passive</strong>. Periarticular disease causes focal tenderness, whereas intra-articular disease causes effusion and diffuse pain. (Harrison 22e, p. 2938; Hazzard's examination steps: <a href="?chapter=68#p1058">p. 1058</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-7"><summary>What starting dose, formulation, and follow-up schedule apply when initiating opioids in older adults?</summary>
+
+<strong>Start immediate-release at 25%–50% younger dose</strong>; avoid extended-release/fentanyl if naive, give laxatives, reassess 1–4 weeks then every 3 months, weighing risks above 50 and avoiding above 90 MME/day. (<a href="?chapter=68#p1060">p. 1060</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-8"><summary>How is opioid-induced hyperalgesia distinguished from opioid tolerance, and how is it managed?</summary>
+
+<strong>Dose increases worsen pain and spread diffuse allodynia</strong> (unlike tolerance); gradually taper or stop opioids while adding nonopioids, buprenorphine, or NMDA antagonists. (<a href="?chapter=68#p1061">p. 1061</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-9"><summary>Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?</summary>
+
+Hazzard notes patients with either HLA-B*1502 or HLA-A*3101 (most common in South Asian ancestry) are at risk for severe skin reactions, so genotype screening may be indicated [<a href="?chapter=68#p1065">p. 1065</a>]. Per CPIC, HLA-B*15:02 is strongly associated with greater SJS/TEN risk in patients treated with carbamazepine or oxcarbazepine. HLA-A*31:01 is associated with greater risk of maculopapular exanthema, DRESS, and SJS/TEN with carbamazepine.
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-10"><summary>Which perioperative patients need continuous end-tidal CO2 monitoring on opioids, and why is pulse oximetry insufficient?</summary>
+
+<strong>Patients with sleep apnea, obesity, COPD, sedatives, or opioid-naive/tolerant status</strong> (first 24 hours), because supplemental oxygen masks hypoventilation on pulse oximetry. (<a href="?chapter=68#p1062">p. 1062</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-11"><summary>What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?</summary>
+
+<strong>Acetaminophen maximum daily dose is 4,000 mg, counting every product that contains it.</strong> For osteoarthritis the limit is 3 g/day. Lower the daily maximum to <strong>2,000–3,000 mg</strong> in hepatic impairment or alcohol use, and <strong>avoid indomethacin and ketorolac</strong>. Per AGS Beers Criteria, avoid systemic and COX-2 NSAIDs if CrCl &lt;30 mL/min. [pp. <a href="?chapter=68#p1062">1062</a>, <a href="?chapter=68#p1063">1063</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-12"><summary>What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?</summary>
+
+<strong>Hazzard contraindicates gabapentinoids in renal impairment. Per AGS Beers Criteria, avoid duloxetine if CrCl &lt;30, reduce gabapentinoids if CrCl &lt;60 mL/min, and avoid baclofen if eGFR &lt;60 mL/min due to encephalopathy.</strong> Monitor BP and avoid concurrent opioids. [<a href="?chapter=68#p1063">p. 1063</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-13"><summary>What baseline and follow-up laboratory tests are recommended when starting carbamazepine or oxcarbazepine?</summary>
+
+<strong>Check sodium, CBC with differential, drug levels, and liver/renal function</strong> to detect hyponatremia or marrow suppression; monitor early sedation and warfarin/lithium interactions. (<a href="?chapter=68#p1065">p. 1065</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-14"><summary>What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?</summary>
+
+<strong>80% diagnostic-block pain relief supports denervation</strong> [<a href="?chapter=68#p1066">p. 1066</a>]. Vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or &gt;66% height loss [<a href="?chapter=68#p1066">p. 1066</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="68s:recall-15"><summary>How do Hazzard and current osteoarthritis guidelines compare on knee and hip intra-articular injections?</summary>
+
+<strong>Both support glucocorticoids (40–80 mg, &lt;3 months; hip ultrasound)</strong>, whereas current guidelines oppose hyaluronic acid (conditionally) and PRP/stem cells (strongly) despite earlier studies. (<a href="?chapter=68#p1067">p. 1067</a>)
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

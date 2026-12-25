@@ -183,18 +183,6 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a></p>
 
-## Exam questions
-
-Past-paper questions linked to this chapter appear in the Exam questions tab.
-
-## Israeli context — חיסונים בגיל המבוגר
-
-<div dir="rtl" lang="he">
-<p><strong>שפעת.</strong> משרד הבריאות ממליץ להתחסן מדי שנה. הרכב החיסון מותאם לעונה וההגנה דועכת עם הזמן. ההגנה מתפתחת בתוך כשבועיים, ולכן רצוי להתחסן בתחילת המבצע בקופה, בדרך כלל בספטמבר או באוקטובר. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/flu-vaccine/">משרד הבריאות, חיסון נגד שפעת, 05.11.2026, הסעיף ״המלצות לגבי חיסון נגד מחלת השפעת״</a>.</p>
-<p><strong>שלבקת חוגרת.</strong> שינגריקס ניתן בשתי מנות ומתאים גם למדוכאי חיסון. ההמלצה חלה מעל גיל 50. בסל הבריאות החיסון זמין בהשתתפות עצמית מגיל 65, וכן מגיל 18 למדוכאי חיסון בקבוצות הסיכון. אפשר להתחסן גם לאחר אירוע קודם, לאחר שהנגעים הגלידו. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/shingles-vaccine/">משרד הבריאות, חיסון נגד שלבקת חוגרת, 19.11.2025, הסעיפים ״למה כדאי להתחסן״ ו״חיסון Shingrix נגד שלבקת חוגרת״</a>.</p>
-<p><strong>פנאומוקוקוס.</strong> החיסון המצומד המוצג בהנחיה מגן מפני 20 זנים. הוא מומלץ מגיל 65, וכן למבוגרים צעירים יותר עם גורמי סיכון כגון דיכוי חיסוני או מחלת ריאות כרונית. אפשר לקבלו בקופת החולים לאורך השנה ללא השתתפות עצמית. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">משרד הבריאות, חיסון נגד דלקת ריאות, 19.11.2025, התקציר והסעיף ״למה כדאי להתחסן נגד פנאומוקוקוס״</a>.</p>
-</div>
-
 ## Book quirks
 
 - Hazzard prints "increased mitochondrial function" on p. 50 when listing mitochondrial dysfunction as a contributor to inflammaging.
@@ -212,6 +200,18 @@ Past-paper questions linked to this chapter appear in the Exam questions tab.
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard pp. 47–62</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-464ec512c4048c136965e84e">Asked 1x · 2021</a></p>
+
+## Israeli context — חיסונים בגיל המבוגר
+
+<div dir="rtl" lang="he">
+<p><strong>שפעת.</strong> משרד הבריאות ממליץ להתחסן מדי שנה. הרכב החיסון מותאם לעונה וההגנה דועכת עם הזמן. ההגנה מתפתחת בתוך כשבועיים, ולכן רצוי להתחסן בתחילת המבצע בקופה, בדרך כלל בספטמבר או באוקטובר. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/flu-vaccine/">משרד הבריאות, חיסון נגד שפעת, 05.11.2026, הסעיף ״המלצות לגבי חיסון נגד מחלת השפעת״</a>.</p>
+<p><strong>שלבקת חוגרת.</strong> שינגריקס ניתן בשתי מנות ומתאים גם למדוכאי חיסון. ההמלצה חלה מעל גיל 50. בסל הבריאות החיסון זמין בהשתתפות עצמית מגיל 65, וכן מגיל 18 למדוכאי חיסון בקבוצות הסיכון. אפשר להתחסן גם לאחר אירוע קודם, לאחר שהנגעים הגלידו. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/shingles-vaccine/">משרד הבריאות, חיסון נגד שלבקת חוגרת, 19.11.2025, הסעיפים ״למה כדאי להתחסן״ ו״חיסון Shingrix נגד שלבקת חוגרת״</a>.</p>
+<p><strong>פנאומוקוקוס.</strong> החיסון המצומד המוצג בהנחיה מגן מפני 20 זנים. הוא מומלץ מגיל 65, וכן למבוגרים צעירים יותר עם גורמי סיכון כגון דיכוי חיסוני או מחלת ריאות כרונית. אפשר לקבלו בקופת החולים לאורך השנה ללא השתתפות עצמית. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">משרד הבריאות, חיסון נגד דלקת ריאות, 19.11.2025, התקציר והסעיף ״למה כדאי להתחסן נגד פנאומוקוקוס״</a>.</p>
+</div>
+
+## Exam questions
+
+Past-paper questions linked to this chapter appear in the Exam questions tab.
 
 ## Test yourself
 

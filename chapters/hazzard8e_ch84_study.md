@@ -100,7 +100,9 @@ Diverticulitis occurs when stool obstructs a diverticular neck, causing microper
 
 > Current practice (not the book): Exam: colonoscopy in older patients after diverticulitis, once inflammation has improved. Now: after complicated disease; after uncomplicated disease only with alarm symptoms or overdue colorectal cancer screening. <span class="study-source-link">— ACG, 2026</span>
 
-**Admission thresholds should be low** because older adults face high dehydration and complication risks. Patients with severe pain, nausea, or vomiting often need hospitalization. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours. Do give antibiotics in uncomplicated disease with frailty, comorbidities, immunosuppression, vomiting, refractory symptoms, C-reactive protein above 140 mg/L or white blood cells above 15 × 10⁹/L<span class="study-source-link"> (AGA, 2021)</span>. To prevent recurrence, advise a healthy diet, normal weight, exercise and no smoking; avoid regular nonsteroidal anti-inflammatory drugs (except aspirin for secondary cardiovascular prevention), and do not forbid nuts or popcorn<span class="study-source-link"> (AGA, 2021; ACG, 2026)</span>.
+**Admission thresholds should be low** because older adults face high dehydration and complication risks. Patients with severe pain, nausea, or vomiting often need hospitalization. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours.
+
+Do give antibiotics in uncomplicated disease with frailty, comorbidities, immunosuppression, vomiting, refractory symptoms, C-reactive protein above 140 mg/L or white blood cells above 15 × 10⁹/L<span class="study-source-link"> (AGA, 2021)</span>. To prevent recurrence, advise a healthy diet, normal weight, exercise and no smoking; avoid regular nonsteroidal anti-inflammatory drugs (except aspirin for secondary cardiovascular prevention), and do not forbid nuts or popcorn<span class="study-source-link"> (AGA, 2021; ACG, 2026)</span>.
 
 **Surgery.** Interventional radiology or surgical drainage treats abscesses. Surgery is indicated when medical therapy fails within 72 hours, or for refractory abscess, obstruction, or bladder involvement. Elective segmental resection is individualized by disease severity, surgical risk, and patient preference rather than episode count.
 
@@ -426,6 +428,48 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 <p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard pp. 1299–1313</a>; <a href="?chapter=87#p1362">Ch. 87, p. 1362</a> (Ogilvie cecal dilation)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-93ccedd90799481334f485da,mcq-e4acb3e9acd387f3ab55774a">Asked 2x · 2024, 2023</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Investigating lower GI symptoms in older adults
+
+- **Individualizing colorectal cancer screening and surveillance:** Multisociety guidelines recommend individualizing colorectal cancer screening between ages **75 and 85**, while USPSTF and ACS advise against screening over age **85**. The **UCSF ePrognosis Colorectal Cancer Screening Tool** estimates all-cause 10-year mortality in community-dwelling adults aged ≥50 using age, BMI, chronic illnesses, and functional status—but it does **not** incorporate prior screening or polyp history, which clinicians must factor in separately (for example, continuing surveillance colonoscopy in a healthy older adult with prior tubulovillous and multiple tubular adenomas).
+- **Non-colonoscopic modality limits:** **Barium enema** is unacceptable for colorectal cancer screening. **Stool-based DNA testing** is reasonable for average-risk screening, but its role in polyp surveillance is not well established. **CT colonography** still requires full bowel preparation and does not permit polypectomy.
+- **Bowel-preparation complications to review upfront:** Beyond electrolyte and renal risks from osmotic agents, shared decision-making should address practical prep hazards in older adults—specifically **dehydration**, **electrolyte derangements** that can precipitate **arrhythmias**, **weakness**, and **falls** triggered by bowel urgency.
+
+<p class="section-sources">Sources: Ham's 8e, p. 475</p>
+
+### Diarrhea
+
+- **Epidemiology and unprompted fecal incontinence:** Diarrhea affects **5%–15%** of community-dwelling older adults and up to **30%–50%** of residents in nursing homes or other institutional settings. Ask directly about **fecal incontinence**, because patients rarely volunteer it—even to gastroenterologists—unless specifically prompted.
+- **Workup and rehydration:** Alongside infectious stool testing, consider stool inflammatory markers (**fecal calprotectin**, **lactoferrin**) and **stool electrolytes** according to the differential diagnosis, plus plain abdominal radiography when evaluating colonic stool burden or obstruction. Assess rehydration needs early in primary care, **avoid sugary drinks for rehydration**, and avoid **empiric antibiotics** as first-line therapy for chronic diarrhea.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 477–478</p>
+
+### Microscopic colitis
+
+- **Diagnostic trigger and PPI-deprescribing sequence:** New, sudden **explosive** watery diarrhea in an older adult should raise concern for microscopic colitis and prompt **gastroenterology referral for colonoscopy with biopsy** rather than empiric antibiotics or antidiarrheals. When an implicated **PPI** was started for gastroprotection (such as alongside NSAID use), avoid simply stopping the PPI without ruling out other causes first; once confirmed histologically, treat with an **enteral corticosteroid** and deprescribe implicated NSAIDs and PPIs if feasible.
+
+<p class="section-sources">Sources: Ham's 8e, p. 478</p>
+
+### Inflammatory bowel disease late in life
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Late-onset IBD proportion** | Late-onset disease accounts for ~**12%** of ulcerative colitis and **16%** of Crohn disease | **25%–30%** of new IBD diagnoses occur in adults over age **60** |
+| **Crohn disease first-line therapy** | Lists aminosalicylates (sulfasalazine, mesalamine), corticosteroids, metronidazole, and ciprofloxacin as core therapies | Recommends **biologics** first-line; notes mesalamine is inadequate for Crohn disease, and corticosteroids and antibiotics should no longer be mainstays |
+| **Refractory ulcerative colitis escalation** | Lists azathioprine or 6-mercaptopurine when unresponsive to aminosalicylates | Uses mesalamine first-line for mild-to-moderate UC (adding short-term systemic or enteral corticosteroids for induction if needed), escalates inadequate responders to **advanced therapies**, and limits **thiopurines and methotrexate** to adjunctive roles in severe disease |
+
+- **Epidemiology, triggers, and diagnostic markers:** Older-adult IBD prevalence estimates reach **10%–15%** in Western countries (lower elsewhere), driven by age-related immune changes plus environmental triggers—notably prior **antibiotic use**. Initial laboratory evaluation includes CBC (leukocytosis, anemia, **thrombocytosis**), liver function tests (screening for coexisting liver inflammation), **CRP and ESR**, and **fecal calprotectin** to gauge intestinal inflammation; formal diagnosis requires endoscopic histology showing features of **chronicity**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 478–479</p>
+
+</div>
+
 ## Israeli context
 
 **מניעת התפשטות *Clostridioides difficile* במוסדות רפואיים (חוזר מינהל רפואה 15/2022, נספח 2.4, עדכון 08.03.2022).** הנוהל הארצי של היחידה הארצית למניעת זיהומים (המבטל את חוזר 23/2014) מגדיר את כללי האבחון, הבידוד והניקוי במוסדות אשפוז:
@@ -436,7 +480,7 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 **מעקב לאחר דם סמוי חיובי בצואה (התוכנית הלאומית למדדי איכות ברפואת הקהילה, QICH, נתוני 2025).** שיעור המבוטחים בעלי בדיקת דם סמוי חיובית שעברו קולונוסקופיה בתוך **180 יום** עמד בישראל ב־2025 על **65.6%** ארצית (שקף 95).
 
 **Israeli clinical cohorts in lower GI disease (elderly-onset IBD and fecal microbiota transplantation for C. difficile infection).**
-- **Elderly-onset IBD (epi-IIRN, the epidemiology group of the Israeli IBD Research Nucleus, nationwide cohort, 2005–2020):** Across all four Israeli health funds (HMOs) (**2,826** patients diagnosed with IBD at age **≥65** matched to non-IBD older controls and 11,304 adult-onset IBD patients), overall mortality (`292.3` vs `291.2` per 1,000 person-years) and age-related complications (pneumonia, fractures, bacteremia, venous thromboembolism) did **not** differ from non-IBD peers. Compared with adult-onset IBD, older-onset patients had lower exposure to thiopurines (adjusted hazard ratio, `aHR 0.44`) and anti-TNF agents (`aHR 0.37`), **higher abdominal surgery risk** in both Crohn disease (`aHR 1.23`) and ulcerative colitis (`aHR 1.51`), and lower perianal surgery risk in Crohn disease (hazard ratio, `HR 0.27`) ([Clin Gastroenterol Hepatol, 2025](https://pubmed.ncbi.nlm.nih.gov/40089251/)).
+- **Elderly-onset IBD (epi-IIRN, the epidemiology group of the Israeli IBD Research Nucleus, nationwide cohort, 2005–2020):** Across all four Israeli health funds (HMOs) (**2,826** patients diagnosed with IBD at age **≥65** matched to non-IBD older controls and 11,304 adult-onset IBD patients), overall mortality (`292.3` vs `291.2` per 1,000 person-years) and age-related complications (pneumonia, fractures, bacteremia, venous thromboembolism) did **not** differ from non-IBD peers. <br><br>Compared with adult-onset IBD, older-onset patients had lower exposure to thiopurines (adjusted hazard ratio, `aHR 0.44`) and anti-TNF agents (`aHR 0.37`), **higher abdominal surgery risk** in both Crohn disease (`aHR 1.23`) and ulcerative colitis (`aHR 1.51`), and lower perianal surgery risk in Crohn disease (hazard ratio, `HR 0.27`) ([Clin Gastroenterol Hepatol, 2025](https://pubmed.ncbi.nlm.nih.gov/40089251/)).
 - **Fecal microbiota transplantation (FMT) for recurrent/refractory C. difficile infection (CDI):** In Israel's national five-center cohort (**111** FMTs, median age **70 years**, interquartile range 53–82), overall 2-month cure was **87.4%** with similar efficacy across colonoscopy (45%), capsules (33%), and upper-GI routes (22%); severe CDI (odds ratio, `OR 0.14`) and inpatient FMT (`OR 0.19`) predicted lower success ([World J Gastroenterol, 2018](https://pubmed.ncbi.nlm.nih.gov/30598584/)).
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr15-2022/he/files_regulation_National_Center_for_Infection_Control_mr15-2022-n2.4.pdf">משרד הבריאות, נספח 2.4 לחוזר מינהל רפואה 15/2022 (08.03.2022), סעיפים 2–7</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקף 95</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40089251/">Clin Gastroenterol Hepatol 2025 (PMID:40089251)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30598584/">World J Gastroenterol 2018 (PMID:30598584)</a></p>
@@ -569,45 +613,3 @@ Past-exam questions linked to this chapter (2):
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Investigating lower GI symptoms in older adults
-
-- **Individualizing colorectal cancer screening and surveillance:** Multisociety guidelines recommend individualizing colorectal cancer screening between ages **75 and 85**, while USPSTF and ACS advise against screening over age **85**. The **UCSF ePrognosis Colorectal Cancer Screening Tool** estimates all-cause 10-year mortality in community-dwelling adults aged ≥50 using age, BMI, chronic illnesses, and functional status—but it does **not** incorporate prior screening or polyp history, which clinicians must factor in separately (for example, continuing surveillance colonoscopy in a healthy older adult with prior tubulovillous and multiple tubular adenomas).
-- **Non-colonoscopic modality limits:** **Barium enema** is unacceptable for colorectal cancer screening. **Stool-based DNA testing** is reasonable for average-risk screening, but its role in polyp surveillance is not well established. **CT colonography** still requires full bowel preparation and does not permit polypectomy.
-- **Bowel-preparation complications to review upfront:** Beyond electrolyte and renal risks from osmotic agents, shared decision-making should address practical prep hazards in older adults—specifically **dehydration**, **electrolyte derangements** that can precipitate **arrhythmias**, **weakness**, and **falls** triggered by bowel urgency.
-
-<p class="section-sources">Sources: Ham's 8e, p. 475</p>
-
-### Diarrhea
-
-- **Epidemiology and unprompted fecal incontinence:** Diarrhea affects **5%–15%** of community-dwelling older adults and up to **30%–50%** of residents in nursing homes or other institutional settings. Ask directly about **fecal incontinence**, because patients rarely volunteer it—even to gastroenterologists—unless specifically prompted.
-- **Workup and rehydration:** Alongside infectious stool testing, consider stool inflammatory markers (**fecal calprotectin**, **lactoferrin**) and **stool electrolytes** according to the differential diagnosis, plus plain abdominal radiography when evaluating colonic stool burden or obstruction. Assess rehydration needs early in primary care, **avoid sugary drinks for rehydration**, and avoid **empiric antibiotics** as first-line therapy for chronic diarrhea.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 477–478</p>
-
-### Microscopic colitis
-
-- **Diagnostic trigger and PPI-deprescribing sequence:** New, sudden **explosive** watery diarrhea in an older adult should raise concern for microscopic colitis and prompt **gastroenterology referral for colonoscopy with biopsy** rather than empiric antibiotics or antidiarrheals. When an implicated **PPI** was started for gastroprotection (such as alongside NSAID use), avoid simply stopping the PPI without ruling out other causes first; once confirmed histologically, treat with an **enteral corticosteroid** and deprescribe implicated NSAIDs and PPIs if feasible.
-
-<p class="section-sources">Sources: Ham's 8e, p. 478</p>
-
-### Inflammatory bowel disease late in life
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Late-onset IBD proportion** | Late-onset disease accounts for ~**12%** of ulcerative colitis and **16%** of Crohn disease | **25%–30%** of new IBD diagnoses occur in adults over age **60** |
-| **Crohn disease first-line therapy** | Lists aminosalicylates (sulfasalazine, mesalamine), corticosteroids, metronidazole, and ciprofloxacin as core therapies | Recommends **biologics** first-line; notes mesalamine is inadequate for Crohn disease, and corticosteroids and antibiotics should no longer be mainstays |
-| **Refractory ulcerative colitis escalation** | Lists azathioprine or 6-mercaptopurine when unresponsive to aminosalicylates | Uses mesalamine first-line for mild-to-moderate UC (adding short-term systemic or enteral corticosteroids for induction if needed), escalates inadequate responders to **advanced therapies**, and limits **thiopurines and methotrexate** to adjunctive roles in severe disease |
-
-- **Epidemiology, triggers, and diagnostic markers:** Older-adult IBD prevalence estimates reach **10%–15%** in Western countries (lower elsewhere), driven by age-related immune changes plus environmental triggers—notably prior **antibiotic use**. Initial laboratory evaluation includes CBC (leukocytosis, anemia, **thrombocytosis**), liver function tests (screening for coexisting liver inflammation), **CRP and ESR**, and **fecal calprotectin** to gauge intestinal inflammation; formal diagnosis requires endoscopic histology showing features of **chronicity**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 478–479</p>
-
-</div>

@@ -182,7 +182,9 @@ Tumors with chest wall invasion (T3) and limited or no nodal disease warrant sur
 
 In unresectable stage IIIA/IIIB NSCLC, fitter patients are offered **concurrent chemoradiation**; in subset analyses its modest gain over sequential therapy was still seen in select adults aged `≥70` years. Acute esophagitis and neutropenia occur more often with concurrent therapy. Consolidation cytotoxic chemotherapy may not benefit older adults.
 
-In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 12 months) followed concurrent chemoradiation. Durvalumab prolonged median progression-free survival (PFS; 16.8 vs 5.6 months, HR 0.52). Three-year median OS improved (not reached vs 29.1 months, HR 0.69), with similar grade 3–4 toxicity (29.9% vs 26.1%). Geriatric assessment helps select older adults for intensive stage III multimodality treatment, since no prospective data guide this choice. If the unresectable tumor is *EGFR*-mutated, consolidate with osimertinib until progression<span class="study-source-link"> (LAURA, <em>NEJM</em>, 2024)</span>.
+In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 12 months) followed concurrent chemoradiation. Durvalumab prolonged median progression-free survival (PFS; 16.8 vs 5.6 months, HR 0.52). Three-year median OS improved (not reached vs 29.1 months, HR 0.69), with similar grade 3–4 toxicity (29.9% vs 26.1%).
+
+Geriatric assessment helps select older adults for intensive stage III multimodality treatment, since no prospective data guide this choice. If the unresectable tumor is *EGFR*-mutated, consolidate with osimertinib until progression<span class="study-source-link"> (LAURA, <em>NEJM</em>, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE; p. 625, Table 83-10, ADAURA DFS); Lung ART (<em>Lancet Oncol</em>, 2022); sources named in the text.</p>
 
@@ -319,7 +321,11 @@ Chronological age, Eastern Cooperative Oncology Group (ECOG) PS, and physician g
 - Comorbidity, polypharmacy, and nutrition
 - Cognition, physical function, and psychosocial support
 
-The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) studied stage IV NSCLC at age `≥70` years. CGA-directed allocation (carboplatin doublet, docetaxel, or supportive care) matched standard OS with lower toxicity. In a prospective Cancer and Leukemia Group B (CALGB) study (`>500` adults `>65` years), self-administered CGA predicted toxicity. It outperformed physician-rated PS for predicting chemotherapy toxicity. Do a geriatric assessment in every patient over 65 with cancer, and treat the deficits it finds when systemic therapy is given<span class="study-source-link"> (ASCO, 2023)</span>.
+The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) studied stage IV NSCLC at age `≥70` years. CGA-directed allocation (carboplatin doublet, docetaxel, or supportive care) matched standard OS with lower toxicity.
+
+In a prospective Cancer and Leukemia Group B (CALGB) study (`>500` adults `>65` years), self-administered CGA predicted toxicity. It outperformed physician-rated PS for predicting chemotherapy toxicity.
+
+Do a geriatric assessment in every patient over 65 with cancer, and treat the deficits it finds when systemic therapy is given<span class="study-source-link"> (ASCO, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1432">Hazzard pp. 1432–1433</a></p>
 
@@ -362,7 +368,9 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 ## Israeli context
 
-**תכנית תיג"ר (TIGAR) והכנסת בדיקת סקר LDCT לסל הבריאות בישראל.** בשנים **2021–2024** הוביל משרד הבריאות בישראל, בשיתוף כל ארבע קופות החולים, את פיילוט **תיג"ר (TIGAR)** הארצי לגילוי מוקדם של סרטן הריאה באמצעות CT חזה במינון קרינה נמוך (LDCT) בפענוח לפי **Lung-RADS**. בקרב **5,395** נבדקים בסיכון גבוה (שיעור היענות **50.5%** מבין הזכאים) אותרו **63 מקרי סרטן ריאה (1.2%)**, מהם **57.9% בשלבים מוקדמים (שלב I–II)** הניתנים לטיפול קורטיבי, עם שיעור תוצאות חיוביות־כוזבות של 8.4% (בקטגוריות 3 ומעלה) ו־0.7% (בקטגוריות חשד גבוה) וללא סיבוכים פולשניים חמורים מיידיים. בעקבות ממצאי הפיילוט אושרה הכנסת סקר LDCT ל**סל שירותי הבריאות בישראל** עבור אוכלוסייה בסיכון גבוה בגילאי **65–74** החל מ**ספטמבר 2025**, עם הרחבה לגילאי **60–74 בשנת 2026** ([Maya et al. *Lung Cancer* 2026](https://pubmed.ncbi.nlm.nih.gov/42456639/)).
+**תכנית תיג"ר (TIGAR) והכנסת בדיקת סקר LDCT לסל הבריאות בישראל.** בשנים **2021–2024** הוביל משרד הבריאות בישראל, בשיתוף כל ארבע קופות החולים, את פיילוט **תיג"ר (TIGAR)** הארצי לגילוי מוקדם של סרטן הריאה באמצעות CT חזה במינון קרינה נמוך (LDCT) בפענוח לפי **Lung-RADS**. בקרב **5,395** נבדקים בסיכון גבוה (שיעור היענות **50.5%** מבין הזכאים) אותרו **63 מקרי סרטן ריאה (1.2%)**, מהם **57.9% בשלבים מוקדמים (שלב I–II)** הניתנים לטיפול קורטיבי, עם שיעור תוצאות חיוביות־כוזבות של 8.4% (בקטגוריות 3 ומעלה) ו־0.7% (בקטגוריות חשד גבוה) וללא סיבוכים פולשניים חמורים מיידיים.
+
+בעקבות ממצאי הפיילוט אושרה הכנסת סקר LDCT ל**סל שירותי הבריאות בישראל** עבור אוכלוסייה בסיכון גבוה בגילאי **65–74** החל מ**ספטמבר 2025**, עם הרחבה לגילאי **60–74 בשנת 2026** ([Maya et al. *Lung Cancer* 2026](https://pubmed.ncbi.nlm.nih.gov/42456639/)).
 
 ## Test yourself
 

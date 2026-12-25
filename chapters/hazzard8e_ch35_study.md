@@ -269,11 +269,72 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 <p class="section-sources">Sources: <a href="?chapter=35#p507">Hazzard pp. 507–523</a>; <a href="?chapter=36#p536">Ch 36 p. 536</a>; Kamp et al. 2022; FDA labels</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Sexual partnership, activity, problems, STIs, and violence
+
+- **Symptom prevalence and distress:** Approximately **40%** of women (including older women) report some sexual dissatisfaction, with nearly **15%** experiencing personal or interpersonal distress. In the English Longitudinal Study of Aging (ELSA; >6,200 adults aged 50–90), sexually active women reported difficulty with arousal (**32%**) and orgasm (**27%**), and unlike men were less likely to be concerned about sexual health as they aged. Postmenopausal urogenital problem rates cited include lubrication difficulty (**44%**), inability to climax (**38%**), lack of pleasure (**25%**), and dyspareunia (**12%**).
+- **Psychosocial predictors:** Among sexually active women aged 40–73, relationship satisfaction, emotional support, self-esteem, optimism, and life satisfaction each significantly predicted overall sexual functioning across arousal, contentment, orgasm, and pain (`P < 0.029`).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 286, 290–291</p>
+
+### Female sexual response models, menopause, and systemic physiology
+
+- **Medical comorbidity burdens:**
+  - **Insulin-treated diabetes:** In a cross-sectional study of >2,000 women, those with insulin-treated diabetes (`n = 486`) were **twice as likely** to report difficulty with lubrication and orgasm.
+  - **Rheumatic diseases:** Increase sexual dysfunction risk, with the highest rates in **Sjögren syndrome (74%)** and **systemic sclerosis (69%)**.
+  - **Breast cancer survivors:** Reported dysfunction rates include decreased libido (**23%–64%**), arousal or lubrication concerns (**20%–48%**), orgasmic concerns (**16%–36%**), and dyspareunia (**35%–38%**), with highest risk after chemotherapy or aromatase inhibitors.
+- **Pain–arousal cycle in GSM:** Repeated painful intercourse triggers anticipatory pain, further blunting arousal and lubrication; persistent arousal or pain problems typically require restoring the premenopausal vaginal hormonal milieu.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 290–291</p>
+
+### Clinical evaluation and tailored management
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Ospemifene and vaginal DHEA in breast cancer survivors** | Hazzard notes ospemifene carries estrogen-like contraindications despite no clinically significant estrogenic breast effect. Hazzard states dehydroepiandrosterone is not yet sufficiently studied. The FDA ospemifene label warns against use with known, suspected, or history of breast cancer. The FDA prasterone label notes it is unstudied in women with a history of breast cancer. | States ospemifene does not affect breast cancer risk and describes both vaginal DHEA and ospemifene as **safe in breast cancer survivors** (lubricants remain first-line) |
+| **Testosterone for postmenopausal HSDD** | Hazzard cites a meta-analysis confirming efficacy for low libido and notes the 2019 Global Consensus found physiologic dosing had no severe side effects while long-term safety and efficacy are unestablished. The Davis Global Consensus supports postmenopausal HSDD treatment at physiologic premenopausal doses using an approved formulation while advising against compounded testosterone. | States the Global Consensus recommended **against** testosterone due to adverse effects (acne, increased hair growth, weight gain). If prescribed off-label, advises a fractionated approved male product (e.g., **1% cream 0.5–1 mL once daily**) |
+| **Vaginal estrogen cream dosing** | Lists **0.5 g** conjugated equine estrogen cream (plus 4 µg or 10 µg estradiol inserts) | Describes applying a **dime-size (1–2 g)** cream dose to the lower one-third of the vagina daily for **2 weeks**, then **2–3×/week** |
+
+- **Focused dyspareunia exam and biopsy rule:** Distinguish **superficial (introital)** from **deep (pelvic)** dyspareunia by gently testing pressure from the inner thighs across the external genitalia and vulvar vestibule, then assessing pelvic floor muscle tenderness, vaginal elasticity, and pelvic organs. **Biopsy vulvar dermatoses** generally to distinguish benign lesions from premalignant or malignant disease.
+
+**Evaluation and management of dyspareunia**
+
+| Pain depth | Etiology | Management (LOE) | Clinical note |
+| --- | --- | --- | --- |
+| **Superficial (introital)** | **Localized vulvar** (provoked vestibular pain) | Estrogen (LOE C) or estrogen + testosterone creams; topical precoital lidocaine; pelvic floor PT | Testosterone is off-label (also improves desire, arousal, and orgasm in most studies) |
+| **Superficial (introital)** | **Regional neuropathic** | Pelvic floor PT; neuropathic pain therapy | Pain follows nerve pathways |
+| **Superficial (introital)** | **Contact dermatitis** (vulvar dermatosis) | Printed as "topical antifungal" in Ham's | Verify diagnosis; biopsy suspicious dermatoses |
+| **Superficial (introital)** | **Lichen sclerosus** (vulvar dermatosis) | Topical superpotency steroid (LOE A) | Premalignant potential; biopsy to confirm |
+| **Superficial (introital)** | **Lichen planus** (vulvar dermatosis) | Topical superpotency steroid (LOE A) | Biopsy to confirm |
+| **Superficial (introital)** | **Psoriasis** (vulvar dermatosis) | Various topical therapies | Manage per dermatology |
+| **Superficial (introital)** | **Vulvovaginal infection** | Antifungals, antibiotics, or antivirals | Targeted to pathogen |
+| **Superficial (introital)** | **Genitourinary syndrome of menopause (GSM)** | Lubricants first-line for mild GSM (LOE B) and as supplement to vaginal estrogen (LOE A), vaginal DHEA (LOE A), ospemifene (LOE B), or topical precoital lidocaine | Longer foreplay aids lubrication |
+| **Deep (pelvic)** | **Myofascial pain** (muscle spasm, trigger points) | Pelvic floor PT (LOE A) | Refer to specialist pelvic floor PT |
+| **Deep (pelvic)** | **Chronic pelvic pain disorders** (bladder-filling pain, IBS) | Urology or gastroenterology evaluation | Address visceral driver |
+| **Deep (pelvic)** | **Chronic systemic pain disorders** | Systemic analgesics, CBT-pain | Pain clinic referral |
+
+- **Local estrogen nuances:** The 90-day low-dose estradiol ring produces **lower systemic absorption and lower adverse-event risk** than conjugated estrogen cream and may be easier to use. Topical vaginal estrogens also **reduce recurrent UTIs**—counsel patients that full benefit for dyspareunia and UTI prevention can take **a few months**—but have **little direct effect on libido or sexual satisfaction**.
+- **Medication contributors and unproven agents:** Overactive bladder antimuscarinics (e.g., **solifenacin**) can worsen vaginal dryness (consider switching to a β3-agonist if bothersome), and Ham's also flags **fibrates** and **some statins** among drugs affecting sexual function. **Herbal supplements**, like PDE5 inhibitors, have no proven benefit for arousal disorders in older women.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 290–293; <a href="?chapter=35#p513">Hazzard p. 513</a>, <a href="?chapter=36#p534">Ch 36 pp. 534–535</a>; FDA Osphena &amp; Intrarosa prescribing information; Davis et al. 2019 Global Consensus (PMC6821450).</p>
+
+</div>
+
 ## Israeli context
 
 בסוף 2024, **31%** מהנשים בנות 65 ומעלה בישראל היו אלמנות לעומת **9%** מהגברים. בשיחה על מיניות יש לברר אילו שינויים בזוגיות ובבריאות חשובים למטופלת. [למ״ס, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=1)
 
-**הנחיות משרד הבריאות למיניות בגיל השלישי (עודכן נובמבר 2025, בסיוע אשל־ג'וינט).** משרד הבריאות מדגיש כי מיניות ואינטימיות הן חלק טבעי ונורמלי מהחיים גם בגיל המבוגר, וכי הקשיים בתפקוד המיני מתחלקים לשלוש קבוצות—**קשיים פיזיים**, **קשיים רגשיים** (ובכללם דיכאון ותפקיד המטפל הזוגי), ו**קשיים הקשורים למחלות כרוניות ולתופעות לוואי של תרופות**—שלרובם קיימים פתרונות בהתייעצות עם רופא/ת המשפחה, גינקולוג/ית, אורולוג/ית או רופא/ת עור ומין בקופת החולים. ההנחיות מדגישות במפורש **מין בטוח בגיל המבוגר**: היעדר סיכון להיריון אינו מייתר שימוש ב**קונדום** למניעת הדבקה במחלות מין (הרפס גניטלי, צהבת B, זיבה, עגבת וכלמידיה), וקוטלי זרע או חומרי סיכה אינם מונעים הדבקה. בנוסף מצוינים יובש ודיספראוניה לאחר הפסקת הווסת, עם הפניה להתאמת חומרי סיכה (על בסיס מים) או טיפול הורמונלי בהתייעצות גינקולוגית.
+**הנחיות משרד הבריאות למיניות בגיל השלישי (עודכן נובמבר 2025, בסיוע אשל־ג'וינט).** משרד הבריאות מדגיש כי מיניות ואינטימיות הן חלק טבעי ונורמלי מהחיים גם בגיל המבוגר, וכי הקשיים בתפקוד המיני מתחלקים לשלוש קבוצות—**קשיים פיזיים**, **קשיים רגשיים** (ובכללם דיכאון ותפקיד המטפל הזוגי), ו**קשיים הקשורים למחלות כרוניות ולתופעות לוואי של תרופות**—שלרובם קיימים פתרונות בהתייעצות עם רופא/ת המשפחה, גינקולוג/ית, אורולוג/ית או רופא/ת עור ומין בקופת החולים.
+
+ההנחיות מדגישות במפורש **מין בטוח בגיל המבוגר**: היעדר סיכון להיריון אינו מייתר שימוש ב**קונדום** למניעת הדבקה במחלות מין (הרפס גניטלי, צהבת B, זיבה, עגבת וכלמידיה), וקוטלי זרע או חומרי סיכה אינם מונעים הדבקה.
+
+בנוסף מצוינים יובש ודיספראוניה לאחר הפסקת הווסת, עם הפניה להתאמת חומרי סיכה (על בסיס מים) או טיפול הורמונלי בהתייעצות גינקולוגית.
 
 **חובת דיווח בחוק הישראלי על עבירות מין והתעללות בחסר ישע ובדיירי מוסדות (חוק העונשין, תשל"ז-1977, סעיף 368ד).** בעת בירור מיני או חשד לניצול מיני, תקיפה או הזנחה של מטופלת קשישה חסרת ישע—למשל עקב ירידה קוגניטיבית או תלות תפקודית—חלה על **רופא, אחות, עובד סוציאלי, פסיכולוג, איש מקצוע פרה-רפואי וכן מנהל או איש צוות במעון או במוסד** **חובת דיווח** (סעיפים **368ד(ב)** ו-**368ד(ד)**, ובכלל זה עבירות מין לפי סעיפים 345 עד 348 ו-351 המנויות בסעיף **368ד(ח)(3)**) **בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה** (אי-דיווח הוא עבירה שעונשה עד 6 חודשי מאסר). יש להסביר למטופלת מראש את גבולות הסודיות הרפואית ואת חובת הדיווח החוקית במסגרת שיחה פרטית ומכבדת.
 
@@ -372,60 +433,3 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Sexual partnership, activity, problems, STIs, and violence
-
-- **Symptom prevalence and distress:** Approximately **40%** of women (including older women) report some sexual dissatisfaction, with nearly **15%** experiencing personal or interpersonal distress. In the English Longitudinal Study of Aging (ELSA; >6,200 adults aged 50–90), sexually active women reported difficulty with arousal (**32%**) and orgasm (**27%**), and unlike men were less likely to be concerned about sexual health as they aged. Postmenopausal urogenital problem rates cited include lubrication difficulty (**44%**), inability to climax (**38%**), lack of pleasure (**25%**), and dyspareunia (**12%**).
-- **Psychosocial predictors:** Among sexually active women aged 40–73, relationship satisfaction, emotional support, self-esteem, optimism, and life satisfaction each significantly predicted overall sexual functioning across arousal, contentment, orgasm, and pain (`P < 0.029`).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 286, 290–291</p>
-
-### Female sexual response models, menopause, and systemic physiology
-
-- **Medical comorbidity burdens:**
-  - **Insulin-treated diabetes:** In a cross-sectional study of >2,000 women, those with insulin-treated diabetes (`n = 486`) were **twice as likely** to report difficulty with lubrication and orgasm.
-  - **Rheumatic diseases:** Increase sexual dysfunction risk, with the highest rates in **Sjögren syndrome (74%)** and **systemic sclerosis (69%)**.
-  - **Breast cancer survivors:** Reported dysfunction rates include decreased libido (**23%–64%**), arousal or lubrication concerns (**20%–48%**), orgasmic concerns (**16%–36%**), and dyspareunia (**35%–38%**), with highest risk after chemotherapy or aromatase inhibitors.
-- **Pain–arousal cycle in GSM:** Repeated painful intercourse triggers anticipatory pain, further blunting arousal and lubrication; persistent arousal or pain problems typically require restoring the premenopausal vaginal hormonal milieu.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 290–291</p>
-
-### Clinical evaluation and tailored management
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Ospemifene and vaginal DHEA in breast cancer survivors** | Hazzard notes ospemifene carries estrogen-like contraindications despite no clinically significant estrogenic breast effect. Hazzard states dehydroepiandrosterone is not yet sufficiently studied. The FDA ospemifene label warns against use with known, suspected, or history of breast cancer. The FDA prasterone label notes it is unstudied in women with a history of breast cancer. | States ospemifene does not affect breast cancer risk and describes both vaginal DHEA and ospemifene as **safe in breast cancer survivors** (lubricants remain first-line) |
-| **Testosterone for postmenopausal HSDD** | Hazzard cites a meta-analysis confirming efficacy for low libido and notes the 2019 Global Consensus found physiologic dosing had no severe side effects while long-term safety and efficacy are unestablished. The Davis Global Consensus supports postmenopausal HSDD treatment at physiologic premenopausal doses using an approved formulation while advising against compounded testosterone. | States the Global Consensus recommended **against** testosterone due to adverse effects (acne, increased hair growth, weight gain). If prescribed off-label, advises a fractionated approved male product (e.g., **1% cream 0.5–1 mL once daily**) |
-| **Vaginal estrogen cream dosing** | Lists **0.5 g** conjugated equine estrogen cream (plus 4 µg or 10 µg estradiol inserts) | Describes applying a **dime-size (1–2 g)** cream dose to the lower one-third of the vagina daily for **2 weeks**, then **2–3×/week** |
-
-- **Focused dyspareunia exam and biopsy rule:** Distinguish **superficial (introital)** from **deep (pelvic)** dyspareunia by gently testing pressure from the inner thighs across the external genitalia and vulvar vestibule, then assessing pelvic floor muscle tenderness, vaginal elasticity, and pelvic organs. **Biopsy vulvar dermatoses** generally to distinguish benign lesions from premalignant or malignant disease.
-
-**Evaluation and management of dyspareunia**
-
-| Pain depth | Etiology | Management (LOE) | Clinical note |
-| --- | --- | --- | --- |
-| **Superficial (introital)** | **Localized vulvar** (provoked vestibular pain) | Estrogen (LOE C) or estrogen + testosterone creams; topical precoital lidocaine; pelvic floor PT | Testosterone is off-label (also improves desire, arousal, and orgasm in most studies) |
-| **Superficial (introital)** | **Regional neuropathic** | Pelvic floor PT; neuropathic pain therapy | Pain follows nerve pathways |
-| **Superficial (introital)** | **Contact dermatitis** (vulvar dermatosis) | Printed as "topical antifungal" in Ham's | Verify diagnosis; biopsy suspicious dermatoses |
-| **Superficial (introital)** | **Lichen sclerosus** (vulvar dermatosis) | Topical superpotency steroid (LOE A) | Premalignant potential; biopsy to confirm |
-| **Superficial (introital)** | **Lichen planus** (vulvar dermatosis) | Topical superpotency steroid (LOE A) | Biopsy to confirm |
-| **Superficial (introital)** | **Psoriasis** (vulvar dermatosis) | Various topical therapies | Manage per dermatology |
-| **Superficial (introital)** | **Vulvovaginal infection** | Antifungals, antibiotics, or antivirals | Targeted to pathogen |
-| **Superficial (introital)** | **Genitourinary syndrome of menopause (GSM)** | Lubricants first-line for mild GSM (LOE B) and as supplement to vaginal estrogen (LOE A), vaginal DHEA (LOE A), ospemifene (LOE B), or topical precoital lidocaine | Longer foreplay aids lubrication |
-| **Deep (pelvic)** | **Myofascial pain** (muscle spasm, trigger points) | Pelvic floor PT (LOE A) | Refer to specialist pelvic floor PT |
-| **Deep (pelvic)** | **Chronic pelvic pain disorders** (bladder-filling pain, IBS) | Urology or gastroenterology evaluation | Address visceral driver |
-| **Deep (pelvic)** | **Chronic systemic pain disorders** | Systemic analgesics, CBT-pain | Pain clinic referral |
-
-- **Local estrogen nuances:** The 90-day low-dose estradiol ring produces **lower systemic absorption and lower adverse-event risk** than conjugated estrogen cream and may be easier to use. Topical vaginal estrogens also **reduce recurrent UTIs**—counsel patients that full benefit for dyspareunia and UTI prevention can take **a few months**—but have **little direct effect on libido or sexual satisfaction**.
-- **Medication contributors and unproven agents:** Overactive bladder antimuscarinics (e.g., **solifenacin**) can worsen vaginal dryness (consider switching to a β3-agonist if bothersome), and Ham's also flags **fibrates** and **some statins** among drugs affecting sexual function. **Herbal supplements**, like PDE5 inhibitors, have no proven benefit for arousal disorders in older women.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 290–293; <a href="?chapter=35#p513">Hazzard p. 513</a>, <a href="?chapter=36#p534">Ch 36 pp. 534–535</a>; FDA Osphena &amp; Intrarosa prescribing information; Davis et al. 2019 Global Consensus (PMC6821450).</p>
-
-</div>

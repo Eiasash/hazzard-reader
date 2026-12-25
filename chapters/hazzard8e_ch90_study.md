@@ -367,7 +367,9 @@ Radioactive lutetium (vipivotide tetraxetan), aimed at PSMA, prolongs survival i
 
 ## Bone-targeting agents: zoledronic acid and denosumab
 
-**Of the bisphosphonates tested in advanced prostate cancer, only zoledronic acid is proven effective against bone metastases.** In the head-to-head trial in mCRPC, denosumab was superior to zoledronic acid in delaying the first skeletal-related event (20.7 vs 17.1 months; hazard ratio 0.82); Hazzard reports it only as noninferior. Neither agent prolongs survival: overall survival was similar in that trial, and both act on bone rather than on the tumor. Skeletal-related events include pathologic fracture, spinal cord compression, and bone radiation or surgery. Pamidronate lacks this evidence, so it is not a preferred substitute in renal failure.
+**Of the bisphosphonates tested in advanced prostate cancer, only zoledronic acid is proven effective against bone metastases.** In the head-to-head trial in mCRPC, denosumab was superior to zoledronic acid in delaying the first skeletal-related event (20.7 vs 17.1 months; hazard ratio 0.82); Hazzard reports it only as noninferior.
+
+Neither agent prolongs survival: overall survival was similar in that trial, and both act on bone rather than on the tumor. Skeletal-related events include pathologic fracture, spinal cord compression, and bone radiation or surgery. Pamidronate lacks this evidence, so it is not a preferred substitute in renal failure.
 
 In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid failed in castration-sensitive disease (Smith, J Clin Oncol 2014). It did not delay the first skeletal-related event. Separate four goals clearly:
 

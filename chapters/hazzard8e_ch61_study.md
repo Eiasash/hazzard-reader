@@ -8,7 +8,11 @@ Parkinsonism is defined by **bradykinesia** plus rest tremor, rigidity, or postu
 
 Parkinsonism comprises six motor features — **bradykinesia (central)**, rest tremor, rigidity, loss of postural reflexes, flexed posture, and freezing of gait — whereas PD is its commonest neurodegenerative cause. Prevalence is about **1%–2% after age 60** (incidence 27.2–107.2/100,000 person-years; male-to-female ratio **1.5:1**), rising steeply with age.
 
-Over **90% of PD is sporadic**. Suggested risk factors include aging, **manganese** and other heavy metals, pesticides (paraquat, rotenone), MPTP (1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine), industrial solvents, rural well water, and **head trauma** (cumulative concussion/boxing; Chapter 64), whereas cigarette smoking, caffeinated coffee, higher uric acid, and endogenous estrogen exposure show inverse associations. Monogenic PD (<10%) includes autosomal dominant *SNCA* (α-synuclein) and *LRRK2* (common in Ashkenazi Jews and North Africans), recessive young-onset *PRKN*/*PINK1*/*DJ-1*, and the strong susceptibility gene ***GBA1*** (frequent in Ashkenazi Jews; higher dementia risk). Motor progression slows slightly in tremor-dominant disease; dementia raises mortality, the life-expectancy gap versus age-matched peers is largest in early-onset disease, and neurologist follow-up is linked to lower mortality.
+Over **90% of PD is sporadic**. Suggested risk factors include aging, **manganese** and other heavy metals, pesticides (paraquat, rotenone), MPTP (1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine), industrial solvents, rural well water, and **head trauma** (cumulative concussion/boxing; Chapter 64), whereas cigarette smoking, caffeinated coffee, higher uric acid, and endogenous estrogen exposure show inverse associations.
+
+Monogenic PD (<10%) includes autosomal dominant *SNCA* (α-synuclein) and *LRRK2* (common in Ashkenazi Jews and North Africans), recessive young-onset *PRKN*/*PINK1*/*DJ-1*, and the strong susceptibility gene ***GBA1*** (frequent in Ashkenazi Jews; higher dementia risk).
+
+Motor progression slows slightly in tremor-dominant disease; dementia raises mortality, the life-expectancy gap versus age-matched peers is largest in early-onset disease, and neurologist follow-up is linked to lower mortality.
 
 Table 61-1 (p. 936): the causes of parkinsonism sorted into primary, secondary, parkinsonism-plus and other degenerative disorders.
 
@@ -32,7 +36,9 @@ Motor PD emerges only after **>60%–80% loss of posterior-dorsal putamen dopami
 
 ## Presentation, diagnosis, and look-alikes
 
-Classic PD begins with **asymmetric rest tremor** (4–6 Hz, pill-rolling, **lessened by action**), bradykinesia (decrement in finger tapping), and lead-pipe/cogwheel limb rigidity. **Bradykinesia and limb rigidity respond best to levodopa**, whereas **axial signs** (postural instability, freezing, dysarthria, dysphagia) respond poorly. UK Brain Bank criteria require **bradykinesia** plus ≥1 of rigidity, 4–6 Hz rest tremor, or postural instability; **MDS 2015** (Movement Disorder Society) clinically established PD requires bradykinesia plus rest tremor and/or rigidity, **zero absolute exclusions**, zero red flags, and **≥2 of 4 supportive criteria** (clear dopaminergic response, levodopa-induced dyskinesia, limb rest tremor, or olfactory loss/cardiac metaiodobenzylguanidine [MIBG] denervation).
+Classic PD begins with **asymmetric rest tremor** (4–6 Hz, pill-rolling, **lessened by action**), bradykinesia (decrement in finger tapping), and lead-pipe/cogwheel limb rigidity. **Bradykinesia and limb rigidity respond best to levodopa**, whereas **axial signs** (postural instability, freezing, dysarthria, dysphagia) respond poorly.
+
+UK Brain Bank criteria require **bradykinesia** plus ≥1 of rigidity, 4–6 Hz rest tremor, or postural instability; **MDS 2015** (Movement Disorder Society) clinically established PD requires bradykinesia plus rest tremor and/or rigidity, **zero absolute exclusions**, zero red flags, and **≥2 of 4 supportive criteria** (clear dopaminergic response, levodopa-induced dyskinesia, limb rest tremor, or olfactory loss/cardiac metaiodobenzylguanidine [MIBG] denervation).
 
 <div hidden data-study-aid="MDS Parkinson criteria" data-reader-metadata="study-aid"></div>
 
@@ -98,9 +104,13 @@ Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A)
 
 ## Motor pharmacotherapy and surgical treatment
 
-**Initial therapy:** In patients **>70 years** (or with cognitive impairment), start **carbidopa-levodopa** first — it is the most potent motor agent with the fewest neuropsychiatric effects. Avoid **antimuscarinics** (trihexyphenidyl, benztropine) at >70 years (delirium, retention, glaucoma). **Dopamine agonists** (pramipexole, ropinirole, rotigotine patch) delay motor fluctuations in younger patients but cause **hallucinations, orthostasis, leg edema, sudden sleep attacks, and impulse-control disorders (ICDs: gambling, hypersexuality, shopping)**; ergot agonists (bromocriptine, pergolide, cabergoline) cause **pleuropulmonary/cardiac valvular fibrosis**. **Monoamine oxidase type B (MAO-B) inhibitors** (rasagiline, selegiline, safinamide) offer mild early relief or adjunct smoothing.
+**Initial therapy:** In patients **>70 years** (or with cognitive impairment), start **carbidopa-levodopa** first — it is the most potent motor agent with the fewest neuropsychiatric effects. Avoid **antimuscarinics** (trihexyphenidyl, benztropine) at >70 years (delirium, retention, glaucoma).
 
-**Motor fluctuations and dyskinesias:** Over **50%** develop fluctuations or dyskinesias after 5 years of levodopa. **End-of-dose wearing-off** (adequate dose lasts **<6 h**) is treated by **shortening dosing intervals** (smaller, more frequent doses), switching to extended-release formulations, or adding a **catechol-O-methyltransferase (COMT) inhibitor** (entacapone 200 mg with each dose, opicapone once daily; tolcapone requires liver monitoring), an **MAO-B inhibitor**, or istradefylline. Dietary protein competes with levodopa for absorption, so when responses fluctuate take levodopa **before, not with, protein-rich meals**. **Peak-dose dyskinesias** are treated by **lowering each individual levodopa dose** (keeping daily total similar via shorter intervals), reducing/stopping agonists or COMT/MAO-B inhibitors, or adding **amantadine** (100–200 mg twice daily; 300–400 mg/d antidyskinetic; watch livedo reticularis, edema, confusion).
+**Dopamine agonists** (pramipexole, ropinirole, rotigotine patch) delay motor fluctuations in younger patients but cause **hallucinations, orthostasis, leg edema, sudden sleep attacks, and impulse-control disorders (ICDs: gambling, hypersexuality, shopping)**; ergot agonists (bromocriptine, pergolide, cabergoline) cause **pleuropulmonary/cardiac valvular fibrosis**. **Monoamine oxidase type B (MAO-B) inhibitors** (rasagiline, selegiline, safinamide) offer mild early relief or adjunct smoothing.
+
+**Motor fluctuations and dyskinesias:** Over **50%** develop fluctuations or dyskinesias after 5 years of levodopa. **End-of-dose wearing-off** (adequate dose lasts **<6 h**) is treated by **shortening dosing intervals** (smaller, more frequent doses), switching to extended-release formulations, or adding a **catechol-O-methyltransferase (COMT) inhibitor** (entacapone 200 mg with each dose, opicapone once daily; tolcapone requires liver monitoring), an **MAO-B inhibitor**, or istradefylline. Dietary protein competes with levodopa for absorption, so when responses fluctuate take levodopa **before, not with, protein-rich meals**.
+
+**Peak-dose dyskinesias** are treated by **lowering each individual levodopa dose** (keeping daily total similar via shorter intervals), reducing/stopping agonists or COMT/MAO-B inhibitors, or adding **amantadine** (100–200 mg twice daily; 300–400 mg/d antidyskinetic; watch livedo reticularis, edema, confusion).
 
 | Drug class | Key agents | Main role | Key exam caution |
 |---|---|---|---|
@@ -111,7 +121,9 @@ Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A)
 | N-methyl-D-aspartate (NMDA) antagonist | Amantadine (100–200 mg twice daily) | **Peak-dose dyskinesia**; mild tremor | Confusion, hallucinations, livedo reticularis, renal dosing |
 | Antimuscarinics | Trihexyphenidyl, benztropine | Tremor in younger patients (limited efficacy) | **Avoid >70 yr** (delirium, cognitive decline, retention) |
 
-**Device-assisted and surgical therapy:** Consider when **≥6 levodopa doses/day** fail to control disabling off-time or dyskinesias. **Deep brain stimulation (DBS)** of the subthalamic nucleus (STN) or GPi treats **levodopa-responsive motor fluctuations and medication-refractory tremor**, best in patients with **intact cognition**, no significant speech or gait difficulty, no depression with suicidal ideation, and no atypical parkinsonism (features that resist levodopa, except tremor, also resist DBS). **Continuous levodopa-carbidopa intestinal gel** (via percutaneous gastrojejunostomy) or subcutaneous foslevodopa/apomorphine infusion bypasses gastric emptying for severe fluctuations when DBS is unsuitable; in Israel subcutaneous apomorphine is registered for disabling "off" periods that oral drugs do not control<span class="study-source-link"> (Ministry of Health, APO-go label)</span>.
+**Device-assisted and surgical therapy:** Consider when **≥6 levodopa doses/day** fail to control disabling off-time or dyskinesias. **Deep brain stimulation (DBS)** of the subthalamic nucleus (STN) or GPi treats **levodopa-responsive motor fluctuations and medication-refractory tremor**, best in patients with **intact cognition**, no significant speech or gait difficulty, no depression with suicidal ideation, and no atypical parkinsonism (features that resist levodopa, except tremor, also resist DBS).
+
+**Continuous levodopa-carbidopa intestinal gel** (via percutaneous gastrojejunostomy) or subcutaneous foslevodopa/apomorphine infusion bypasses gastric emptying for severe fluctuations when DBS is unsuitable; in Israel subcutaneous apomorphine is registered for disabling "off" periods that oral drugs do not control<span class="study-source-link"> (Ministry of Health, APO-go label)</span>.
 
 Table 61-6 (p. 945): the dyskinesias, on-off fluctuations, sleepiness and mental changes that develop in Parkinson disease.
 
@@ -148,6 +160,116 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 
 <p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a> (<a href="?chapter=61#book-figure-61-2">Figure 61-2</a>); Rehab - Gait, falls and Parkinson 2020 (pp. 7, 11–13).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7a1406b4b7eebfa0139f33f4">Asked 1x · 2021</a></p>
+
+## Book quirks
+
+- Key Clinical Point 4 says atypical parkinsonisms generally do not respond to dopaminergic drugs, whereas the narrative notes milder benefit in many MSA and DLB cases.
+- One diagnostic table prints RBD as supportive for DLB, whereas the narrative lists it among the 4 core 2017 criteria.
+- One medication table lists trihexyphenidyl/benztropine for tremor without age restriction, whereas the text warns to avoid antimuscarinics >70 years; pimavanserin is printed as 17 mg once/twice daily vs approved 34 mg daily.
+
+## Key numbers
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Initial levodopa & antimuscarinics | Prefer levodopa and avoid antimuscarinics (trihexyphenidyl/benztropine) at >70 yr | [p. 944](?chapter=61#p944), [p. 947](?chapter=61#p947) · 2024 |
+| Wearing-off & fluctuations | Wearing-off: adequate dose <6 h; >50% develop fluctuations/dyskinesias after 5 yr | [p. 943](?chapter=61#p943), [p. 944](?chapter=61#p944) · 2026, 2025 |
+| Antiparkinsonian drug withdrawal taper (severe psychosis) | 3 days | [<a href="?chapter=61#p946">p. 946</a>] · <span class="exam-chip">2026</span> |
+| Lewy dementias (1-year rule) | Dementia before or ≤1 yr of motor onset = dementia with Lewy bodies (DLB); >1 yr after = Parkinson disease dementia (PDD; ~50% by 10 yr) | [p. 939](?chapter=61#p939), [p. 942](?chapter=61#p942) · 2026 |
+| Early falls / atypical parkinsonism | Freezing of gait within 3 years of motor onset argues against Parkinson disease (PD). Tendency to fall in the first year of motor symptoms favors progressive supranuclear palsy (PSP). Recurrent balance falls within 3 years of onset are a red flag <span class="study-source-link">(MDS, 2015)</span>. PSP, multiple system atrophy, and corticobasal syndrome together have ~5%–10% of PD prevalence. | [<a href="?chapter=61#p938">pp. 938, 941</a>] · 2026. 2024 |
+| MDS established PD | Parkinsonism (bradykinesia + rest tremor and/or rigidity), zero absolute exclusions, zero red flags, and ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940); MDS 2015 · 2024, 2023 |
+| Duodenal infusion / deep brain stimulation | Consider when ≥6 levodopa doses/day fail | [p. 945](?chapter=61#p945) · 2022 |
+| Psychosis & clozapine | Start quetiapine 25 mg at bedtime (after dose cut); clozapine ~1%–2% agranulocytosis (weekly blood counts) | [p. 946](?chapter=61#p946) · 2021 |
+| Nigral loss & sporadic PD | >60%–80% loss of posterior putamen dopaminergic terminals at motor onset; >90% sporadic | [p. 937](?chapter=61#p937), [p. 938](?chapter=61#p938) |
+| Wearing-off & dyskinesia drugs | Entacapone 200 mg/dose; amantadine 100–200 mg twice daily (300–400 mg/d antidyskinetic); REM sleep behavior disorder: clonazepam 0.5–2 mg at bedtime or melatonin | [p. 944](?chapter=61#p944), [p. 946](?chapter=61#p946), [p. 947](?chapter=61#p947) |
+
+Table 61-4 (p. 941): features for and against Parkinson disease and its atypical look-alikes; REM sleep behavior disorder is now a core feature of dementia with Lewy bodies.
+
+![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
+
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64, p. 999</a>; Postuma et al., MDS clinical diagnostic criteria for PD, 2015.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-c422e711b9b76e815a130a7a,mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-7c399ddd1ed048f9ccb52dbf,mcq-592ed9671a2804086a3079b9,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-dac49a0a832949e5496bfde8,mcq-16cdb9d2de9f736383dda397,mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a,mcq-639704ca0a2e07b231f57fca,mcq-d1250479506c48ee2bf3b920,mcq-991b3e62e78d2629cd03bad6,mcq-a107f1d68006598cfe6fe356,mcq-66ccc4806be30db38956eb5f,mcq-13fabc9f0d6f8fd34d20852e,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-fb38ffdddc5df94e127de7f1,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4,mcq-b722617aa8858adb7209c45d,mcq-5fc8a91de7d78511b9bbba72">Asked 26x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Definition, epidemiology, and causes
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Monogenic vs sporadic PD** | **>90%** of PD is sporadic (<10% monogenic) | Monogenic PD now accounts for **up to 15%** of all PD |
+
+- **Global burden, age curve, and survival:** PD affects **>8 million** people worldwide, with claims-based prevalence rising from **~41/100,000** (ages 40–49) to **~428/100,000** (ages 60–69) and **1,903/100,000** over age 80; community screening studies detect **36%–50%** prevalence in octogenarians and nonagenarians. Earlier diagnosis and multimodal care have nearly doubled mean survival from diagnosis—from **9.4 years** in the mid-1960s to **17.5 years** today. In one hormone-therapy cohort, higher cumulative lifetime estrogen was linked to substantially lower PD risk.
+- **Genetic proportions:** A single *LRRK2* point mutation explains **~40%** of PD in North Africa and **10%–15%** in Ashkenazi Jewish populations. *GBA1* variants affect at least **5%** of all people with PD (up to **20%** in Ashkenazi Jewish cohorts) and strongly predict both **dementia and dysautonomia**; targeted genetic trials are underway.
+- **Modifiable and environmental risks:** Tobacco use (smoking or chewing) is associated with up to a **75%** lower PD risk (proposed explanations include blunted prodromal nicotine responsiveness, personality/reward differences, or a neuroprotective nicotine effect seen in animal models). <br><br>In the Agricultural Health Study (>50,000 pesticide applicators and spouses), top-quartile pesticide exposure carried **>2-fold** odds of PD without apparent mitigation by PPE or handwashing; notable agents include **rotenone** (mitochondrial toxin), **paraquat** (free radicals), and **Agent Orange** (dioxin). **Chemical solvents**—notably **trichloroethylene and perchloroethylene**—can leach into groundwater and enter indoor air through vapor intrusion, creating non-occupational exposure risk. <br><br>Physical activity (proposed lower oxidative stress and higher BDNF/GDNF signaling) and a whole-grain, plant-based diet with limited dairy are linked to lower PD risk and slower progression.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 584–585</p>
+
+### Presentation, diagnosis, and look-alikes
+
+- **Motor nuances:** Among motor subtypes (tremor-dominant, akinetic-rigid, PIGD), **tremor-dominant PD** carries the least neuropsychiatric impairment in addition to slower progression. Rest tremor may also involve the **lips, jaw, or legs**, and although suppressed by action, it can **reemerge** during sustained posture, distraction, or walking (complicating distinction from essential tremor). **Dystonia** (pain, spasm, or curling of hands/toes) is frequently the **sentinel symptom of young-onset PD (<50 years)**. **Apraxia of eyelid opening** (difficulty reopening closed eyes) is an additional freezing phenomenon, and retropulsion testing elicits multiple recovery steps or complete loss of postural reflexes.
+- **Essential tremor (ET) specifics:** Affects roughly **1%** of the global population, shows a family history in **~50%**, has a higher frequency (**6–10 Hz** vs PD's 4–6 Hz), and commonly involves the **head and voice** as well as the hands.
+- **Atypical and secondary parkinsonism additions:**
+  - **MSA (2022 criteria and prognosis):** Core dysautonomia requires ≥1 of neurogenic orthostatic hypotension, urinary urge incontinence, or idiopathic voiding dysfunction; distinguishing features include **pseudobulbar affect** and respiratory sighing/stridor. Progression is rapid—most require a **wheelchair within 5 years**, with death **within 10 years**.
+  - **PSP (domains and prognosis):** Involves four domains (oculomotor, postural instability, akinesia/parkinsonism, and cognition), with typical **loss of independence within 4 years** and **median survival ~8 years**.
+  - **CBS:** Cognitive profile pairs behavioral disinhibition, agrammatic speech, and impaired visuospatial function with **intact episodic memory**; MRI highlights asymmetric **superior parietal lobule** atrophy.
+  - **Vascular parkinsonism:** Lower-body bradykinesia without rest tremor linked to midbrain infarcts or deep white-matter microvascular disease (also termed "multi-infarct parkinsonism" or "PD with leukoaraiosis"), often alongside vascular dementia, pseudobulbar affect, and urinary frequency. **Preserved olfaction** helps separate vascular parkinsonism, PSP, and CBS from idiopathic PD.
+  - **Drug-induced and other secondary causes:** Also linked to **tetrabenazine** and metabolic basal ganglia injury (such as **hypoparathyroidism**), as well as primary disorders including Huntington disease, Wilson disease, and FTDP-17. Stopping the offending D2-blocker resolves drug-induced parkinsonism **within 6 months**.
+- **Emerging diagnostic testing:** **Skin biopsy** for cutaneous phosphorylated **α-synuclein** offers high sensitivity when clinical uncertainty remains (e.g., PD vs ET), though it cannot distinguish among synucleinopathies (PD, MSA, DLB, pure autonomic failure); CSF and serum α-synuclein assays are also emerging.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 585–587</p>
+
+### Motor pharmacotherapy and surgical treatment
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>PD initial therapy discontinuation rates (%) (From Ham's 8e, p. 587)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
+title: PD initial therapy discontinuation rates (%) (From Ham's 8e, p. 587)
+Levodopa | 2%
+MAO-B inhibitor | 23%
+Dopamine agonist | 28%</code></pre>
+
+- **Starting and titrating levodopa:** In a large pragmatic comparative trial, a levodopa-first strategy gave small, sustained mobility gains with far lower discontinuation (**2%**) than MAO-B inhibitors (**23%**) or dopamine agonists (**28%**), and nearly all PD patients require levodopa **within 2 years** of diagnosis regardless of initial drug. <br><br>Provide at least **25 mg carbidopa per 100 mg levodopa** (lower ratios trigger nausea), start gradually (**½ tablet once or twice daily**), and titrate in ½-tablet increments to at least **1 tablet TID**; early doses last **6–8 hours**. Taking levodopa with a non-protein meal eases nausea, but avoid **protein, calcium, and iron** around doses because all three impair absorption. Motor brittleness depends on **disease duration and body weight**, not duration of levodopa therapy—do not delay levodopa out of fear of fluctuations.
+- **Adjuncts and on-demand rescue:** **Rasagiline** cannot be combined with **dextromethorphan** (in addition to theoretical SSRI/SNRI serotonin-syndrome caution with MAO-B inhibitors). Fractionating doses (e.g., 2 tabs TID → **1.5 tabs QID**) smooths fluctuations, and **COMT inhibitors** (entacapone, opicapone) extend each levodopa dose by **30–45 minutes**. **On-demand rescue** options for off periods include subcutaneous or sublingual apomorphine (injection-site reactions) and **inhaled carbidopa-levodopa** (respiratory side effects; self-administration can be difficult).
+- **Withdrawal emergencies (PHS and DAWS):** Abruptly stopping or altering levodopa, dopamine agonists, or amantadine can precipitate **parkinsonism-hyperpyrexia syndrome (PHS)**—severe rigidity, hyperthermia, delirium, and dysautonomia requiring urgent (often ICU) care, with coma and death reported. Stopping dopamine agonists specifically risks **Dopamine Agonist Withdrawal Syndrome (DAWS)**, mimicking cocaine withdrawal (anxiety, panic, dysphoria, diaphoresis, drug craving). Treat both by **resuming the pre-syndrome dopaminergic regimen**; when dysphagia precludes pills, use **orally disintegrating or liquid levodopa** (oral or NG tube), **transdermal rotigotine**, or **subcutaneous apomorphine**.
+- **DBS, HIFU, and infusion therapies:**
+  - **Deep brain stimulation (DBS):** Candidate off/on levodopa testing uses **>50% improvement on UPDRS-Part III** as the gold standard; awake and asleep surgeries achieve comparable outcomes. Electrodes target STN, GPi, or the **ventral intermediate nucleus (VIM) of the thalamus**, with medication reduction greatest after **STN** stimulation.
+  - **High-intensity focused ultrasound (HIFU):** Single-session thalamic thermoablation providing immediate relief for tremor-dominant PD without implanted hardware (unlike DBS, which allows ongoing programming as disease progresses); side effects (gait/limb ataxia, dysarthria, paresthesias) are usually transient.
+  - **Continuous infusions:** Intestinal gel (**LCIG** or **LECIG** with entacapone) reduces off-time and dyskinesia via jejunostomy pump, but patients must be counseled on **peripheral neuropathy** risk in addition to pump complications. **Continuous subcutaneous apomorphine infusion (CSAI)** delivers continuous dopaminergic therapy via a thin subcutaneous needle (far less invasive than LCIG); main adverse events are **injection-site skin nodules** and **hypotension**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 587–589</p>
+
+### Nonmotor features and complications
+
+- **Prevalence and dosing-linked fluctuations:** Nonmotor features are often more disabling than motor symptoms, can **fluctuate across dopaminergic dosing intervals**, and may be worsened by motor medications. Reported rates include **hyposmia in ≥95%**, **constipation in ~80%**, and **mood disorders (depression, anxiety, apathy) in ~60%**; **~43%** of people with RBD reportedly convert to PD.
+- **Psychosis timing nuance:** **Pimavanserin** treats hallucinations but **not acute psychosis**, because it requires **4–6 weeks** to take effect.
+- **Nutrition and communication burden:** Dysphagia, hyposmia, apathy, and poor appetite reduce intake while dyskinesias increase caloric demand, driving high rates of **undernutrition and dehydration**. Hypophonia and hypomimia contribute to social withdrawal and heighten caregiver strain.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 586, 588</p>
+
+### Rehabilitation, gait, and continuing care
+
+- **Exercise and diet as disease-modifying care:** Because current PD medications treat symptoms without slowing progression, counsel patients that **20–30 minutes/day** (or **150 minutes/week**) of moderate-to-vigorous aerobic activity plus **≥2 days/week** of strength and flexibility training—alongside mind–body exercise (**tai chi, qigong, yoga, Pilates**)—reduce both symptom burden and disease progression. A **Mediterranean / plant-forward diet** (with moderate caffeine and red wine) is also commonly advised.
+- **Education, psychotherapy, social prescribing, and team roles:** Early education about living well with PD improves mood and psychosocial functioning; **CBT** and **mindfulness** help depression, anxiety, and post-diagnosis adjustment reactions; and **social prescribing** (PD support groups, buddy systems, PD exercise classes) reduces stigma and isolation. Beyond PT/OT/SLP, involve a **neuropsychologist** (cognitive tracking, work/driving accommodations), a **clinical social worker** (illness adjustment, future planning), and **palliative care** as essential symptom management in advanced PD—not only end-of-life care.
+- **Care partners ("the hidden patient"):** Caregiver burden carries major health risks (depression, anxiety, sleep deprivation, injury, neglected self-care), and one study reported a **63% higher mortality risk** among PD care partners. Care partners identify **uncertainty** as the hardest aspect of caregiving, and unprovoked psychosis causes deep emotional distress; proactively acknowledging the care partner, educating them, and connecting them with respite and support improves patient care and can **delay nursing-home placement**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 585, 587, 589–590</p>
+
+</div>
+
+## Israeli context
+
+<div dir="rtl" lang="he">
+
+<p><strong>גמלת סיעוד ותנודות מוטוריות:</strong> רעד או ברדיקינזיה אינם מזכים כשלעצמם — נבדקת תלות באדם אחר בפעולות היום־יום (ADL) או צורך בהשגחה צמודה עקב סכנה מיידית. בתנודות מוטוריות (on/off) תעדו שעות ופעולות שבהן נדרשת עזרה וצרפו רשימת תרופות עדכנית; בבדיקה ביתית עם ירידה קוגניטיבית נדרשת נוכחות בן משפחה או אפוטרופוס.</p>
+
+<p><strong>שיקום גריאטרי (חוזר 4/2009):</strong> משווים למצב שלפני האירוע החריף; קופת החולים אחראית לשיקום (בית/מכון/יום/אשפוז). אשפוז שיקומי מיועד כשנדרשת השגחה רפואית־סיעודית ממושכת או כשאין מענה מתאים בקהילה, וההמלצה נרשמת במכתב השחרור.</p>
+
+<p class="section-sources">מקורות: <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/zakaut.aspx">הביטוח הלאומי — גמלת סיעוד</a>; <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/adltest.aspx">בדיקת יכולת תפקוד</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf">חוזר מינהל רפואה 4/2009</a>; <a href="?chapter=61#p944">Hazzard עמ׳ 944–945</a>.</p>
+
+</div>
 
 ## Past exam questions
 
@@ -202,46 +324,6 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7c399ddd1ed048f9ccb52dbf"><span>June 2025 Q82</span> Medication-refractory tremor</a> <a class="study-source-link" href="?chapter=61#p949" aria-label="exam reference, p949">p949</a></p>
 
 <p class="section-sources">Sources: <a href="?chapter=61#p937">Hazzard pp. 937–949</a>, <a href="?chapter=64#p999">Chapter 64 p. 999</a>.</p>
-
-## Book quirks
-
-- Key Clinical Point 4 says atypical parkinsonisms generally do not respond to dopaminergic drugs, whereas the narrative notes milder benefit in many MSA and DLB cases.
-- One diagnostic table prints RBD as supportive for DLB, whereas the narrative lists it among the 4 core 2017 criteria.
-- One medication table lists trihexyphenidyl/benztropine for tremor without age restriction, whereas the text warns to avoid antimuscarinics >70 years; pimavanserin is printed as 17 mg once/twice daily vs approved 34 mg daily.
-
-## Key numbers
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Initial levodopa & antimuscarinics | Prefer levodopa and avoid antimuscarinics (trihexyphenidyl/benztropine) at >70 yr | [p. 944](?chapter=61#p944), [p. 947](?chapter=61#p947) · 2024 |
-| Wearing-off & fluctuations | Wearing-off: adequate dose <6 h; >50% develop fluctuations/dyskinesias after 5 yr | [p. 943](?chapter=61#p943), [p. 944](?chapter=61#p944) · 2026, 2025 |
-| Antiparkinsonian drug withdrawal taper (severe psychosis) | 3 days | [<a href="?chapter=61#p946">p. 946</a>] · <span class="exam-chip">2026</span> |
-| Lewy dementias (1-year rule) | Dementia before or ≤1 yr of motor onset = dementia with Lewy bodies (DLB); >1 yr after = Parkinson disease dementia (PDD; ~50% by 10 yr) | [p. 939](?chapter=61#p939), [p. 942](?chapter=61#p942) · 2026 |
-| Early falls / atypical parkinsonism | Freezing of gait within 3 years of motor onset argues against Parkinson disease (PD). Tendency to fall in the first year of motor symptoms favors progressive supranuclear palsy (PSP). Recurrent balance falls within 3 years of onset are a red flag <span class="study-source-link">(MDS, 2015)</span>. PSP, multiple system atrophy, and corticobasal syndrome together have ~5%–10% of PD prevalence. | [<a href="?chapter=61#p938">pp. 938, 941</a>] · 2026. 2024 |
-| MDS established PD | Parkinsonism (bradykinesia + rest tremor and/or rigidity), zero absolute exclusions, zero red flags, and ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940); MDS 2015 · 2024, 2023 |
-| Duodenal infusion / deep brain stimulation | Consider when ≥6 levodopa doses/day fail | [p. 945](?chapter=61#p945) · 2022 |
-| Psychosis & clozapine | Start quetiapine 25 mg at bedtime (after dose cut); clozapine ~1%–2% agranulocytosis (weekly blood counts) | [p. 946](?chapter=61#p946) · 2021 |
-| Nigral loss & sporadic PD | >60%–80% loss of posterior putamen dopaminergic terminals at motor onset; >90% sporadic | [p. 937](?chapter=61#p937), [p. 938](?chapter=61#p938) |
-| Wearing-off & dyskinesia drugs | Entacapone 200 mg/dose; amantadine 100–200 mg twice daily (300–400 mg/d antidyskinetic); REM sleep behavior disorder: clonazepam 0.5–2 mg at bedtime or melatonin | [p. 944](?chapter=61#p944), [p. 946](?chapter=61#p946), [p. 947](?chapter=61#p947) |
-
-Table 61-4 (p. 941): features for and against Parkinson disease and its atypical look-alikes; REM sleep behavior disorder is now a core feature of dementia with Lewy bodies.
-
-![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
-
-<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64, p. 999</a>; Postuma et al., MDS clinical diagnostic criteria for PD, 2015.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-c422e711b9b76e815a130a7a,mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-7c399ddd1ed048f9ccb52dbf,mcq-592ed9671a2804086a3079b9,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-dac49a0a832949e5496bfde8,mcq-16cdb9d2de9f736383dda397,mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a,mcq-639704ca0a2e07b231f57fca,mcq-d1250479506c48ee2bf3b920,mcq-991b3e62e78d2629cd03bad6,mcq-a107f1d68006598cfe6fe356,mcq-66ccc4806be30db38956eb5f,mcq-13fabc9f0d6f8fd34d20852e,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-fb38ffdddc5df94e127de7f1,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4,mcq-b722617aa8858adb7209c45d,mcq-5fc8a91de7d78511b9bbba72">Asked 26x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
-
-## Israeli context
-
-<div dir="rtl" lang="he">
-
-<p><strong>גמלת סיעוד ותנודות מוטוריות:</strong> רעד או ברדיקינזיה אינם מזכים כשלעצמם — נבדקת תלות באדם אחר בפעולות היום־יום (ADL) או צורך בהשגחה צמודה עקב סכנה מיידית. בתנודות מוטוריות (on/off) תעדו שעות ופעולות שבהן נדרשת עזרה וצרפו רשימת תרופות עדכנית; בבדיקה ביתית עם ירידה קוגניטיבית נדרשת נוכחות בן משפחה או אפוטרופוס.</p>
-
-<p><strong>שיקום גריאטרי (חוזר 4/2009):</strong> משווים למצב שלפני האירוע החריף; קופת החולים אחראית לשיקום (בית/מכון/יום/אשפוז). אשפוז שיקומי מיועד כשנדרשת השגחה רפואית־סיעודית ממושכת או כשאין מענה מתאים בקהילה, וההמלצה נרשמת במכתב השחרור.</p>
-
-<p class="section-sources">מקורות: <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/zakaut.aspx">הביטוח הלאומי — גמלת סיעוד</a>; <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/adltest.aspx">בדיקת יכולת תפקוד</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf">חוזר מינהל רפואה 4/2009</a>; <a href="?chapter=61#p944">Hazzard עמ׳ 944–945</a>.</p>
-
-</div>
 
 ## Test yourself
 
@@ -332,73 +414,3 @@ Reduce dopaminergic therapy as tolerated. <strong>If severe psychosis requires t
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Definition, epidemiology, and causes
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Monogenic vs sporadic PD** | **>90%** of PD is sporadic (<10% monogenic) | Monogenic PD now accounts for **up to 15%** of all PD |
-
-- **Global burden, age curve, and survival:** PD affects **>8 million** people worldwide, with claims-based prevalence rising from **~41/100,000** (ages 40–49) to **~428/100,000** (ages 60–69) and **1,903/100,000** over age 80; community screening studies detect **36%–50%** prevalence in octogenarians and nonagenarians. Earlier diagnosis and multimodal care have nearly doubled mean survival from diagnosis—from **9.4 years** in the mid-1960s to **17.5 years** today. In one hormone-therapy cohort, higher cumulative lifetime estrogen was linked to substantially lower PD risk.
-- **Genetic proportions:** A single *LRRK2* point mutation explains **~40%** of PD in North Africa and **10%–15%** in Ashkenazi Jewish populations. *GBA1* variants affect at least **5%** of all people with PD (up to **20%** in Ashkenazi Jewish cohorts) and strongly predict both **dementia and dysautonomia**; targeted genetic trials are underway.
-- **Modifiable and environmental risks:** Tobacco use (smoking or chewing) is associated with up to a **75%** lower PD risk (proposed explanations include blunted prodromal nicotine responsiveness, personality/reward differences, or a neuroprotective nicotine effect seen in animal models). In the Agricultural Health Study (>50,000 pesticide applicators and spouses), top-quartile pesticide exposure carried **>2-fold** odds of PD without apparent mitigation by PPE or handwashing; notable agents include **rotenone** (mitochondrial toxin), **paraquat** (free radicals), and **Agent Orange** (dioxin). **Chemical solvents**—notably **trichloroethylene and perchloroethylene**—can leach into groundwater and enter indoor air through vapor intrusion, creating non-occupational exposure risk. Physical activity (proposed lower oxidative stress and higher BDNF/GDNF signaling) and a whole-grain, plant-based diet with limited dairy are linked to lower PD risk and slower progression.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 584–585</p>
-
-### Presentation, diagnosis, and look-alikes
-
-- **Motor nuances:** Among motor subtypes (tremor-dominant, akinetic-rigid, PIGD), **tremor-dominant PD** carries the least neuropsychiatric impairment in addition to slower progression. Rest tremor may also involve the **lips, jaw, or legs**, and although suppressed by action, it can **reemerge** during sustained posture, distraction, or walking (complicating distinction from essential tremor). **Dystonia** (pain, spasm, or curling of hands/toes) is frequently the **sentinel symptom of young-onset PD (<50 years)**. **Apraxia of eyelid opening** (difficulty reopening closed eyes) is an additional freezing phenomenon, and retropulsion testing elicits multiple recovery steps or complete loss of postural reflexes.
-- **Essential tremor (ET) specifics:** Affects roughly **1%** of the global population, shows a family history in **~50%**, has a higher frequency (**6–10 Hz** vs PD's 4–6 Hz), and commonly involves the **head and voice** as well as the hands.
-- **Atypical and secondary parkinsonism additions:**
-  - **MSA (2022 criteria and prognosis):** Core dysautonomia requires ≥1 of neurogenic orthostatic hypotension, urinary urge incontinence, or idiopathic voiding dysfunction; distinguishing features include **pseudobulbar affect** and respiratory sighing/stridor. Progression is rapid—most require a **wheelchair within 5 years**, with death **within 10 years**.
-  - **PSP (domains and prognosis):** Involves four domains (oculomotor, postural instability, akinesia/parkinsonism, and cognition), with typical **loss of independence within 4 years** and **median survival ~8 years**.
-  - **CBS:** Cognitive profile pairs behavioral disinhibition, agrammatic speech, and impaired visuospatial function with **intact episodic memory**; MRI highlights asymmetric **superior parietal lobule** atrophy.
-  - **Vascular parkinsonism:** Lower-body bradykinesia without rest tremor linked to midbrain infarcts or deep white-matter microvascular disease (also termed "multi-infarct parkinsonism" or "PD with leukoaraiosis"), often alongside vascular dementia, pseudobulbar affect, and urinary frequency. **Preserved olfaction** helps separate vascular parkinsonism, PSP, and CBS from idiopathic PD.
-  - **Drug-induced and other secondary causes:** Also linked to **tetrabenazine** and metabolic basal ganglia injury (such as **hypoparathyroidism**), as well as primary disorders including Huntington disease, Wilson disease, and FTDP-17. Stopping the offending D2-blocker resolves drug-induced parkinsonism **within 6 months**.
-- **Emerging diagnostic testing:** **Skin biopsy** for cutaneous phosphorylated **α-synuclein** offers high sensitivity when clinical uncertainty remains (e.g., PD vs ET), though it cannot distinguish among synucleinopathies (PD, MSA, DLB, pure autonomic failure); CSF and serum α-synuclein assays are also emerging.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 585–587</p>
-
-### Motor pharmacotherapy and surgical treatment
-
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>PD initial therapy discontinuation rates (%) (From Ham's 8e, p. 587)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
-title: PD initial therapy discontinuation rates (%) (From Ham's 8e, p. 587)
-Levodopa | 2%
-MAO-B inhibitor | 23%
-Dopamine agonist | 28%</code></pre>
-
-- **Starting and titrating levodopa:** In a large pragmatic comparative trial, a levodopa-first strategy gave small, sustained mobility gains with far lower discontinuation (**2%**) than MAO-B inhibitors (**23%**) or dopamine agonists (**28%**), and nearly all PD patients require levodopa **within 2 years** of diagnosis regardless of initial drug. Provide at least **25 mg carbidopa per 100 mg levodopa** (lower ratios trigger nausea), start gradually (**½ tablet once or twice daily**), and titrate in ½-tablet increments to at least **1 tablet TID**; early doses last **6–8 hours**. Taking levodopa with a non-protein meal eases nausea, but avoid **protein, calcium, and iron** around doses because all three impair absorption. Motor brittleness depends on **disease duration and body weight**, not duration of levodopa therapy—do not delay levodopa out of fear of fluctuations.
-- **Adjuncts and on-demand rescue:** **Rasagiline** cannot be combined with **dextromethorphan** (in addition to theoretical SSRI/SNRI serotonin-syndrome caution with MAO-B inhibitors). Fractionating doses (e.g., 2 tabs TID → **1.5 tabs QID**) smooths fluctuations, and **COMT inhibitors** (entacapone, opicapone) extend each levodopa dose by **30–45 minutes**. **On-demand rescue** options for off periods include subcutaneous or sublingual apomorphine (injection-site reactions) and **inhaled carbidopa-levodopa** (respiratory side effects; self-administration can be difficult).
-- **Withdrawal emergencies (PHS and DAWS):** Abruptly stopping or altering levodopa, dopamine agonists, or amantadine can precipitate **parkinsonism-hyperpyrexia syndrome (PHS)**—severe rigidity, hyperthermia, delirium, and dysautonomia requiring urgent (often ICU) care, with coma and death reported. Stopping dopamine agonists specifically risks **Dopamine Agonist Withdrawal Syndrome (DAWS)**, mimicking cocaine withdrawal (anxiety, panic, dysphoria, diaphoresis, drug craving). Treat both by **resuming the pre-syndrome dopaminergic regimen**; when dysphagia precludes pills, use **orally disintegrating or liquid levodopa** (oral or NG tube), **transdermal rotigotine**, or **subcutaneous apomorphine**.
-- **DBS, HIFU, and infusion therapies:**
-  - **Deep brain stimulation (DBS):** Candidate off/on levodopa testing uses **>50% improvement on UPDRS-Part III** as the gold standard; awake and asleep surgeries achieve comparable outcomes. Electrodes target STN, GPi, or the **ventral intermediate nucleus (VIM) of the thalamus**, with medication reduction greatest after **STN** stimulation.
-  - **High-intensity focused ultrasound (HIFU):** Single-session thalamic thermoablation providing immediate relief for tremor-dominant PD without implanted hardware (unlike DBS, which allows ongoing programming as disease progresses); side effects (gait/limb ataxia, dysarthria, paresthesias) are usually transient.
-  - **Continuous infusions:** Intestinal gel (**LCIG** or **LECIG** with entacapone) reduces off-time and dyskinesia via jejunostomy pump, but patients must be counseled on **peripheral neuropathy** risk in addition to pump complications. **Continuous subcutaneous apomorphine infusion (CSAI)** delivers continuous dopaminergic therapy via a thin subcutaneous needle (far less invasive than LCIG); main adverse events are **injection-site skin nodules** and **hypotension**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 587–589</p>
-
-### Nonmotor features and complications
-
-- **Prevalence and dosing-linked fluctuations:** Nonmotor features are often more disabling than motor symptoms, can **fluctuate across dopaminergic dosing intervals**, and may be worsened by motor medications. Reported rates include **hyposmia in ≥95%**, **constipation in ~80%**, and **mood disorders (depression, anxiety, apathy) in ~60%**; **~43%** of people with RBD reportedly convert to PD.
-- **Psychosis timing nuance:** **Pimavanserin** treats hallucinations but **not acute psychosis**, because it requires **4–6 weeks** to take effect.
-- **Nutrition and communication burden:** Dysphagia, hyposmia, apathy, and poor appetite reduce intake while dyskinesias increase caloric demand, driving high rates of **undernutrition and dehydration**. Hypophonia and hypomimia contribute to social withdrawal and heighten caregiver strain.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 586, 588</p>
-
-### Rehabilitation, gait, and continuing care
-
-- **Exercise and diet as disease-modifying care:** Because current PD medications treat symptoms without slowing progression, counsel patients that **20–30 minutes/day** (or **150 minutes/week**) of moderate-to-vigorous aerobic activity plus **≥2 days/week** of strength and flexibility training—alongside mind–body exercise (**tai chi, qigong, yoga, Pilates**)—reduce both symptom burden and disease progression. A **Mediterranean / plant-forward diet** (with moderate caffeine and red wine) is also commonly advised.
-- **Education, psychotherapy, social prescribing, and team roles:** Early education about living well with PD improves mood and psychosocial functioning; **CBT** and **mindfulness** help depression, anxiety, and post-diagnosis adjustment reactions; and **social prescribing** (PD support groups, buddy systems, PD exercise classes) reduces stigma and isolation. Beyond PT/OT/SLP, involve a **neuropsychologist** (cognitive tracking, work/driving accommodations), a **clinical social worker** (illness adjustment, future planning), and **palliative care** as essential symptom management in advanced PD—not only end-of-life care.
-- **Care partners ("the hidden patient"):** Caregiver burden carries major health risks (depression, anxiety, sleep deprivation, injury, neglected self-care), and one study reported a **63% higher mortality risk** among PD care partners. Care partners identify **uncertainty** as the hardest aspect of caregiving, and unprovoked psychosis causes deep emotional distress; proactively acknowledging the care partner, educating them, and connecting them with respite and support improves patient care and can **delay nursing-home placement**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 585, 587, 589–590</p>
-
-</div>

@@ -88,7 +88,9 @@ Over 80% of hypertensive adults ≥60 take antihypertensives, and >30% aged ≥8
 
 Limited data suggest low-to-moderate activity may lower BP more than vigorous exercise; even light Tai chi or more daily walking can lower BP. Combining weight loss with exercise lowers BP even more than exercise alone.
 
-In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall. However, reductions were smaller and not significant for systolic BP in adults >50 years and for both in hypertension. Use low-to-moderate resistance loads and **avoid the Valsalva maneuver** to prevent excessive BP spikes. In Israel, drug treatment at ages 65–79 starts at an office BP of 140/90 mm Hg or more<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>. The target is below 130/80 mm Hg if tolerated, and activity adapted to ability is part of treatment at every age<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>.
+In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall. However, reductions were smaller and not significant for systolic BP in adults >50 years and for both in hypertension. Use low-to-moderate resistance loads and **avoid the Valsalva maneuver** to prevent excessive BP spikes.
+
+In Israel, drug treatment at ages 65–79 starts at an office BP of 140/90 mm Hg or more<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>. The target is below 130/80 mm Hg if tolerated, and activity adapted to ability is part of treatment at every age<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a>; O'Connor et al. (HF-ACTION), <em>JAMA</em>, 2009; European Society of Cardiology peripheral arterial guideline, 2024</p>
 

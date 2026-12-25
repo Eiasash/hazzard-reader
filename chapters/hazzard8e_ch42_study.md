@@ -6,7 +6,9 @@ Frailty is a **multisystem loss of physiologic reserve and stress resilience** t
 
 ## Defining frailty
 
-**Primary frailty** arises from intrinsic multisystem aging without a single explanatory disease, whereas **secondary frailty** may reflect chronic disease (cardiovascular, kidney, rheumatologic); **exam boundary:** frailty is **not defined by sarcopenia or multimorbidity**, and its definition **should not overlap with disability**. Observational studies link a Mediterranean-style diet and physical activity to lower risk, but **no randomized controlled trial (RCT) has shown that frailty can be reversed**; still, offer frail adults multicomponent exercise that includes resistance training, add protein or calories only for weight loss or undernutrition, and give no drug for frailty itself<span class="study-source-link"> (International Conference on Frailty and Sarcopenia Research, 2019)</span>.
+**Primary frailty** arises from intrinsic multisystem aging without a single explanatory disease, whereas **secondary frailty** may reflect chronic disease (cardiovascular, kidney, rheumatologic); **exam boundary:** frailty is **not defined by sarcopenia or multimorbidity**, and its definition **should not overlap with disability**.
+
+Observational studies link a Mediterranean-style diet and physical activity to lower risk, but **no randomized controlled trial (RCT) has shown that frailty can be reversed**; still, offer frail adults multicomponent exercise that includes resistance training, add protein or calories only for weight loss or undernutrition, and give no drug for frailty itself<span class="study-source-link"> (International Conference on Frailty and Sarcopenia Research, 2019)</span>.
 
 > Current practice (not the book): Exam: screen everyone aged 70 or older for frailty. Now: screen all older adults, with a short validated tool that suits the setting. <span class="study-source-link">— International Conference on Frailty and Sarcopenia Research, 2019</span>
 
@@ -129,6 +131,100 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 <p class="section-sources">Sources: <a href="?chapter=42#p616">Hazzard pp. 616–630</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#book-table-42-4">Table 42-4</a>; <a href="?chapter=8#p124">Ch. 8, p. 124</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bbf366bf4045abbb79de704d,mcq-e1593b4c91f0875d66348128,mcq-9f480bcc831187d54db7aa64,mcq-0e6d84b15f6cc59dec2289b4,mcq-c248e85aeb9a0ac89190125f,mcq-5243aa556e0d2320e60b280e,mcq-427dd5d1617e80e5e1500067,mcq-2f9b0a4a271f750ea9bfb769,mcq-7444d692ff82667f2d542ca2,mcq-441ff6c6aea9f3c3b5d0348a,mcq-d50163430af0b0650aca37fe,mcq-7269ecbc837c5195db734120,mcq-04ea2ac93db30b1025979f93,mcq-709d9ab5d0c401eb1452d6ac,mcq-6df632c6cbeac8fa6876ac5f,mcq-29b5d2cb0031081c25ada235,mcq-672a2233d40478f8ffec6636">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Defining frailty
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Routine primary-care screening** | International consensus conference supported screening adults **≥70 yr**, though Hazzard notes the rationale was less than robust (no follow-up recommendations or proven reversal) | Despite clear utility in preoperative surgical care, current research does **not** show routine screening in primary care benefits older adults |
+| **Reversibility of frailty** | No RCT proves reversal of established frailty | Describes frailty as somewhat reversible and responsive to interventions that alter or slow its trajectory, with **prefrailty** carrying the highest likelihood of reversibility |
+
+- **Intrinsic capacity and physical resilience:** Because standard frailty scores are static and do not capture response to stressors, Ham's highlights **intrinsic capacity** (total physical and mental capacities reflecting healthy aging) and **physical resilience** (the actualized ability to resist functional decline and recover after an acute stressor such as illness or surgery). <br><br>Proposed dynamic resilience tools include **pre-/post-stressor testing** (e.g., ADL or depression scores before and after elective surgery), **stimulus-response testing** (e.g., heart-rate response around exercise testing), and **microrecoveries** (day-to-day self-rated health variance, with lower variance suggesting greater resilience), though no whole-body resilience test exists yet.
+- **Socioeconomic lifecourse and COVID-19:** Lower education, lower income, and poorer health increase frailty risk. Childhood socioeconomic disadvantage raises odds of prefrailty and frailty, but improved adult education, occupation, and income mitigate this risk. During COVID-19, lockdowns, inactivity, and isolation drove higher frailty rates, and frailty increased mortality after viral exposure.
+- **Interventions and prehabilitation:** In the 12-month **LIFE-P** pilot trial of older adults at risk for disability, **150 min/wk** of physical activity plus balance training improved walking speed, though long-term maintenance of gains remains unproven. Across literature reviews, the most successful interventions combined physical activity (with or without nutrition and memory training) and **prehabilitation** (physical therapy plus exercise plus home modifications); however, several trials reduced frailty scores without improving ADLs or fall rates. Using **Comprehensive Geriatric Assessment (CGA)** as an intervention tool may reduce hospitalizations in frail older adults.
+
+<figure><img src="hams8e_ch26_figure-26-1_b71ee071.webp" alt="Figure 26.1"><figcaption>Accumulated health burdens and diminished physiologic reserve ("the straw that broke the camel's back") illustrating vulnerability to minor stressors (Ham's 8e, Fig. 26.1, p. 261)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 260–261, 263, 265–266</p>
+
+### Measuring the physical phenotype
+
+- **Single-component predictive value:** Among the five Fried phenotype components, **gait speed** shows the strongest association with disability and survival. By contrast, isolated **handgrip strength** has not reliably predicted 2-year mortality in available studies and showed a suspected correlation with frailty only in **women**.
+- **Low overlap with deficit accumulation:** Although >70 frailty scales exist, the physical phenotype and deficit-accumulation models identify mostly different patients. In a comparison study of **730** older adults, the phenotype classified **7%** as frail and the Frailty Index **8.3%**, yet agreement on which individuals were frail was only **12%**—showing the two paradigms are complementary rather than interchangeable.
+
+<figure><img src="hams8e_ch26_figure-26-2_890eea8a.webp" alt="Figure 26.2"><figcaption>Venn diagram comparing the Frailty Index (cumulative deficits) and Physical Frailty (outward manifestations) paradigms and their shared vulnerability outcomes (Ham's 8e, Fig. 26.2, p. 262)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 261–262</p>
+
+### Deficit accumulation and clinical scales
+
+- **Six core domains of Rockwood's 70-item model:** Activities of daily living, physical performance or sarcopenia, cognitive function, neurologic signs, cardiopulmonary function, and severity of present comorbidities.
+- **FRAIL and Edmonton details:** Ham's specifies the FRAIL illness criterion as **>5 illnesses** (alongside fatigue, resistance, ambulation, and 5% weight loss) and lists the **9 Edmonton Frail Scale domains** (cognition, general health status, functional independence, social support, medication usage, nutrition, mood, continence, and functional performance).
+- **Trauma-Specific Frailty Index (TSFI):** In a multicenter trauma study, the TSFI independently predicted mortality, complications, readmission, and falls in geriatric trauma patients.
+
+<p class="section-sources">Sources: Ham's 8e, p. 262</p>
+
+### Biology, energetics and epidemiology
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Frailty prevalence by age** | Community ≥65 yr averages **11%** (**16%** at age 80–84; **26%** at ≥85) | About **10%** over age 65 and **25%–50%** over age 85 |
+
+- **Adverse clinical outcomes of frailty:** Compared with robust peers, frail older adults have **7×** the rate of disability 1 month after hospitalization, an **8×** risk of hospitalization, and **2×** overall mortality, alongside higher inpatient mortality, ADL loss, physical limitation, falls, fractures, nursing home placement, and speculated impairment of wound healing.
+- **Prefrailty as a distinct high-risk stage:** Prefrailty independently predicts cardiovascular disease, cardiovascular mortality, overall mortality, and nursing home placement. When paired with cognitive impairment, prefrailty carries **2×** the prevalence of functional disability, lower quality of life, and higher mortality. In a transition cohort, **78.4%** of participants starting prefrail either remained prefrail or returned to robust over **36 months**, with higher mortality among those remaining prefrail at **54 months**—supporting early recognition and intervention.
+- **Transition dynamics and progression modifiers:** In a 54-month cohort, **57.6%** experienced at least one transition (**43.3%** toward greater frailty vs **23%** toward less frailty); transitions from frail back to robust were negligible, and longer time spent frail increased persistence and mortality. <br><br>In a 4.4-year cohort (up to one-third transitioning), faster progression was associated with older age, female sex, obesity, cardiovascular disease, osteoarthritis, smoking history, vision impairment, ADL dependence, reduced physical performance, polypharmacy, and **hyperuricemia**; in the same study, moderate alcohol intake, living alone, higher education, and being **overweight** were associated with lower progression rates.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 260, 262–263, 265</p>
+
+### Cognition and specific medical conditions
+
+- **Delirium, dementia, and cognitive frailty:** Frail inpatients have nearly a **3×** risk of **delirium**, and a meta-analysis links preoperative frailty to postoperative delirium in elective surgery patients aged ≥65 yr (favoring proactive hydration, nutrition, early mobilization, and orientation over antipsychotics). <br><br>Frailty significantly predicts Alzheimer disease, vascular dementia, and all-cause dementia in community-dwelling older adults, and a meta-analysis showed a linear decline in **MMSE** scores with frailty progression. In one study, slow gait speed or low handgrip strength predicted **10-year cognitive decline**. <br><br>Ham's notes that **cognitive frailty** (physical frailty plus cognitive impairment without dementia) has not yet reached full international consensus, yet carries steep adverse risks (chart below).
+- **Depression and anxiety:** Depression shows a likely bidirectional relationship with frailty, and anxiety rises along the frailty spectrum. Coexisting depression or anxiety with frailty accelerates cognitive impairment—particularly in **speech and executive function**—and worsens well-being and physical performance.
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Cognitive frailty outcome risks (fold) (From Ham's 8e, p. 263)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
+title: Cognitive frailty outcome risks (fold) (From Ham's 8e, p. 263)
+Disability risk (13x) | 13 | Ham's 8e (p. 263)
+Poor quality of life (27x) | 27 | Ham's 8e (p. 263)
+Mortality risk (5x) | 5 | Ham's 8e (p. 263)</code></pre>
+
+- **Preoperative surgical risk beyond ASA:** Unlike the ASA Physical Status score, the **Surgical Stress Score** demonstrates that frail and severely frail older adults face higher mortality even after **low- or moderate-stress** operations. In a systematic review of **TAVI**, frailty assessment identified patients at highest risk for poor outcomes beyond standard surgical risk tools.
+
+**Known associations of organ-system disease states with frailty (Table 26.1)**
+
+| Organ system | Disease state / factor | Specific association with frailty |
+| --- | --- | --- |
+| **Hematology / Oncology** | AML, myelodysplasia, lymphoma, myeloma | Poorer response, increased drug toxicity, and worse survival; combining frailty with ISS stage (I/II vs III) improves prognostic accuracy; CGA is the gold standard before starting chemotherapy |
+| **Nephrology** | Chronic kidney disease (CKD) | Risk increases as CKD progresses (highest in ESRD); coexisting CKD and frailty increase falls, fractures, hospitalization, and all-cause mortality beyond either alone; in hemodialysis, worsening frailty correlates with higher inflammation and hospitalization |
+| **Pulmonology** | COPD | Respiratory impairment confers a **58%** higher risk of prefrailty or frailty; frailty worsens symptom burden, all-cause hospitalization, functional decline, and all-cause mortality |
+| **Pulmonology** | Lung transplant | Associated with worse exercise capacity in lung transplant patients |
+| **Pulmonology** | Interstitial lung disease (ILD) | Around **50%** are frail by CFS, with higher comorbidities and hospital complications; dyspnea severity relates more closely to concurrent frailty than to PFT severity |
+| **Critical illness** | ICU / critical illness | Higher risk of severe disability, longer hospital stays, higher discharge and 1-year mortality, highest need for palliative care assessment, ICU delirium prediction, and more decisions to limit life-support treatments |
+| **Liver disease** | Chronic liver failure / cirrhosis | Higher complication rates (ascites, encephalopathy, esophageal varices); frailty and sarcopenia worsen pre- and post-transplant outcomes |
+| **Cardiology** | Coronary artery disease | Expedites CVD onset and raises cardiovascular mortality **2–3×**; low energy expenditure, exhaustion, and slow gait speed predict new CV events; CABG still reduces mortality in both frail and nonfrail older adults |
+| **Cardiology** | Rhythm disorders | Higher association with atrioventricular rhythm disorders (association with AF alone remains unknown); in AF with HFrEF, frailty raises inpatient mortality, adverse CV events, and length of stay |
+| **Cardiology** | Congestive heart failure | Present in **50%** of patients across all age groups (not unique to older adults); frailty scales are encouraged in cardiac rehabilitation planning and evaluation |
+| **Endocrinology** | Cortisol | Elevated diurnal cortisol concentrations, likely reflecting failure of homeostatic control |
+| **Endocrinology** | Testosterone | Treatment may raise lean mass in frail and nonfrail men (risk-benefit unknown), but testosterone plus high-calorie supplementation did not reduce frailty in undernourished older adults, and supplementation did not alter liver-disease outcomes despite low levels correlating with sarcopenia, frailty, decompensation, and mortality |
+| **Endocrinology** | Growth hormone / IGF-1 | Associated with lower IGF-1 levels |
+| **Endocrinology** | Thyroid disease | Overall association with thyroid disease remains unknown; higher TSH in men and lower TSH in women appear to correlate with increased frailty risk |
+| **Endocrinology** | Obesity and underweight | Both obesity and underweight raise community frailty risk, whereas metabolic syndrome has not been shown to be associated with frailty; frail obese adults have lower serum albumin and lower vitamin D levels (raising osteoporosis and fracture risk) |
+| **General surgery** | Noncardiac surgery | Preoperative frailty assessment consistently predicts postoperative outcomes |
+| **Urology** | Urinary incontinence | Associated with urinary incontinence and higher post-discharge mortality |
+| **Urology** | Prostate and urologic surgery | Higher mortality, ICU complications, and length of stay after radical cystectomy, TURP, and other urologic procedures; predicts major 30-day postoperative complications; association with BPH remains unknown |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 263–266</p>
+
+</div>
+
 ## Israeli context
 
 במחקר **מאוחדת** (מדד שבריריות אלקטרוני מתיק רפואי לבני 65+), שיעור האשפוז השנתי עלה מ־**8%** באיתנים ל־**19%**, **34%** ו־**48%** בדרגות השבריריות. במעקב 6 שנים של **מכון ברוקדייל** (שאלון VES), שבריריות ניבאה אשפוז וטיפול בית. משרד הבריאות ממליץ על פעילות גופנית הדרגתית ומותאמת לתפקוד להפחתת סיכון ולשיפור שבריריות.
@@ -240,97 +336,3 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Defining frailty
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Routine primary-care screening** | International consensus conference supported screening adults **≥70 yr**, though Hazzard notes the rationale was less than robust (no follow-up recommendations or proven reversal) | Despite clear utility in preoperative surgical care, current research does **not** show routine screening in primary care benefits older adults |
-| **Reversibility of frailty** | No RCT proves reversal of established frailty | Describes frailty as somewhat reversible and responsive to interventions that alter or slow its trajectory, with **prefrailty** carrying the highest likelihood of reversibility |
-
-- **Intrinsic capacity and physical resilience:** Because standard frailty scores are static and do not capture response to stressors, Ham's highlights **intrinsic capacity** (total physical and mental capacities reflecting healthy aging) and **physical resilience** (the actualized ability to resist functional decline and recover after an acute stressor such as illness or surgery). Proposed dynamic resilience tools include **pre-/post-stressor testing** (e.g., ADL or depression scores before and after elective surgery), **stimulus-response testing** (e.g., heart-rate response around exercise testing), and **microrecoveries** (day-to-day self-rated health variance, with lower variance suggesting greater resilience), though no whole-body resilience test exists yet.
-- **Socioeconomic lifecourse and COVID-19:** Lower education, lower income, and poorer health increase frailty risk. Childhood socioeconomic disadvantage raises odds of prefrailty and frailty, but improved adult education, occupation, and income mitigate this risk. During COVID-19, lockdowns, inactivity, and isolation drove higher frailty rates, and frailty increased mortality after viral exposure.
-- **Interventions and prehabilitation:** In the 12-month **LIFE-P** pilot trial of older adults at risk for disability, **150 min/wk** of physical activity plus balance training improved walking speed, though long-term maintenance of gains remains unproven. Across literature reviews, the most successful interventions combined physical activity (with or without nutrition and memory training) and **prehabilitation** (physical therapy plus exercise plus home modifications); however, several trials reduced frailty scores without improving ADLs or fall rates. Using **Comprehensive Geriatric Assessment (CGA)** as an intervention tool may reduce hospitalizations in frail older adults.
-
-<figure><img src="hams8e_ch26_figure-26-1_b71ee071.webp" alt="Figure 26.1"><figcaption>Accumulated health burdens and diminished physiologic reserve ("the straw that broke the camel's back") illustrating vulnerability to minor stressors (Ham's 8e, Fig. 26.1, p. 261)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 260–261, 263, 265–266</p>
-
-### Measuring the physical phenotype
-
-- **Single-component predictive value:** Among the five Fried phenotype components, **gait speed** shows the strongest association with disability and survival. By contrast, isolated **handgrip strength** has not reliably predicted 2-year mortality in available studies and showed a suspected correlation with frailty only in **women**.
-- **Low overlap with deficit accumulation:** Although >70 frailty scales exist, the physical phenotype and deficit-accumulation models identify mostly different patients. In a comparison study of **730** older adults, the phenotype classified **7%** as frail and the Frailty Index **8.3%**, yet agreement on which individuals were frail was only **12%**—showing the two paradigms are complementary rather than interchangeable.
-
-<figure><img src="hams8e_ch26_figure-26-2_890eea8a.webp" alt="Figure 26.2"><figcaption>Venn diagram comparing the Frailty Index (cumulative deficits) and Physical Frailty (outward manifestations) paradigms and their shared vulnerability outcomes (Ham's 8e, Fig. 26.2, p. 262)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 261–262</p>
-
-### Deficit accumulation and clinical scales
-
-- **Six core domains of Rockwood's 70-item model:** Activities of daily living, physical performance or sarcopenia, cognitive function, neurologic signs, cardiopulmonary function, and severity of present comorbidities.
-- **FRAIL and Edmonton details:** Ham's specifies the FRAIL illness criterion as **>5 illnesses** (alongside fatigue, resistance, ambulation, and 5% weight loss) and lists the **9 Edmonton Frail Scale domains** (cognition, general health status, functional independence, social support, medication usage, nutrition, mood, continence, and functional performance).
-- **Trauma-Specific Frailty Index (TSFI):** In a multicenter trauma study, the TSFI independently predicted mortality, complications, readmission, and falls in geriatric trauma patients.
-
-<p class="section-sources">Sources: Ham's 8e, p. 262</p>
-
-### Biology, energetics and epidemiology
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Frailty prevalence by age** | Community ≥65 yr averages **11%** (**16%** at age 80–84; **26%** at ≥85) | About **10%** over age 65 and **25%–50%** over age 85 |
-
-- **Adverse clinical outcomes of frailty:** Compared with robust peers, frail older adults have **7×** the rate of disability 1 month after hospitalization, an **8×** risk of hospitalization, and **2×** overall mortality, alongside higher inpatient mortality, ADL loss, physical limitation, falls, fractures, nursing home placement, and speculated impairment of wound healing.
-- **Prefrailty as a distinct high-risk stage:** Prefrailty independently predicts cardiovascular disease, cardiovascular mortality, overall mortality, and nursing home placement. When paired with cognitive impairment, prefrailty carries **2×** the prevalence of functional disability, lower quality of life, and higher mortality. In a transition cohort, **78.4%** of participants starting prefrail either remained prefrail or returned to robust over **36 months**, with higher mortality among those remaining prefrail at **54 months**—supporting early recognition and intervention.
-- **Transition dynamics and progression modifiers:** In a 54-month cohort, **57.6%** experienced at least one transition (**43.3%** toward greater frailty vs **23%** toward less frailty); transitions from frail back to robust were negligible, and longer time spent frail increased persistence and mortality. In a 4.4-year cohort (up to one-third transitioning), faster progression was associated with older age, female sex, obesity, cardiovascular disease, osteoarthritis, smoking history, vision impairment, ADL dependence, reduced physical performance, polypharmacy, and **hyperuricemia**; in the same study, moderate alcohol intake, living alone, higher education, and being **overweight** were associated with lower progression rates.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 260, 262–263, 265</p>
-
-### Cognition and specific medical conditions
-
-- **Delirium, dementia, and cognitive frailty:** Frail inpatients have nearly a **3×** risk of **delirium**, and a meta-analysis links preoperative frailty to postoperative delirium in elective surgery patients aged ≥65 yr (favoring proactive hydration, nutrition, early mobilization, and orientation over antipsychotics). Frailty significantly predicts Alzheimer disease, vascular dementia, and all-cause dementia in community-dwelling older adults, and a meta-analysis showed a linear decline in **MMSE** scores with frailty progression. In one study, slow gait speed or low handgrip strength predicted **10-year cognitive decline**. Ham's notes that **cognitive frailty** (physical frailty plus cognitive impairment without dementia) has not yet reached full international consensus, yet carries steep adverse risks (chart below).
-- **Depression and anxiety:** Depression shows a likely bidirectional relationship with frailty, and anxiety rises along the frailty spectrum. Coexisting depression or anxiety with frailty accelerates cognitive impairment—particularly in **speech and executive function**—and worsens well-being and physical performance.
-
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Cognitive frailty outcome risks (fold) (From Ham's 8e, p. 263)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
-title: Cognitive frailty outcome risks (fold) (From Ham's 8e, p. 263)
-Disability risk (13x) | 13 | Ham's 8e (p. 263)
-Poor quality of life (27x) | 27 | Ham's 8e (p. 263)
-Mortality risk (5x) | 5 | Ham's 8e (p. 263)</code></pre>
-
-- **Preoperative surgical risk beyond ASA:** Unlike the ASA Physical Status score, the **Surgical Stress Score** demonstrates that frail and severely frail older adults face higher mortality even after **low- or moderate-stress** operations. In a systematic review of **TAVI**, frailty assessment identified patients at highest risk for poor outcomes beyond standard surgical risk tools.
-
-**Known associations of organ-system disease states with frailty (Table 26.1)**
-
-| Organ system | Disease state / factor | Specific association with frailty |
-| --- | --- | --- |
-| **Hematology / Oncology** | AML, myelodysplasia, lymphoma, myeloma | Poorer response, increased drug toxicity, and worse survival; combining frailty with ISS stage (I/II vs III) improves prognostic accuracy; CGA is the gold standard before starting chemotherapy |
-| **Nephrology** | Chronic kidney disease (CKD) | Risk increases as CKD progresses (highest in ESRD); coexisting CKD and frailty increase falls, fractures, hospitalization, and all-cause mortality beyond either alone; in hemodialysis, worsening frailty correlates with higher inflammation and hospitalization |
-| **Pulmonology** | COPD | Respiratory impairment confers a **58%** higher risk of prefrailty or frailty; frailty worsens symptom burden, all-cause hospitalization, functional decline, and all-cause mortality |
-| **Pulmonology** | Lung transplant | Associated with worse exercise capacity in lung transplant patients |
-| **Pulmonology** | Interstitial lung disease (ILD) | Around **50%** are frail by CFS, with higher comorbidities and hospital complications; dyspnea severity relates more closely to concurrent frailty than to PFT severity |
-| **Critical illness** | ICU / critical illness | Higher risk of severe disability, longer hospital stays, higher discharge and 1-year mortality, highest need for palliative care assessment, ICU delirium prediction, and more decisions to limit life-support treatments |
-| **Liver disease** | Chronic liver failure / cirrhosis | Higher complication rates (ascites, encephalopathy, esophageal varices); frailty and sarcopenia worsen pre- and post-transplant outcomes |
-| **Cardiology** | Coronary artery disease | Expedites CVD onset and raises cardiovascular mortality **2–3×**; low energy expenditure, exhaustion, and slow gait speed predict new CV events; CABG still reduces mortality in both frail and nonfrail older adults |
-| **Cardiology** | Rhythm disorders | Higher association with atrioventricular rhythm disorders (association with AF alone remains unknown); in AF with HFrEF, frailty raises inpatient mortality, adverse CV events, and length of stay |
-| **Cardiology** | Congestive heart failure | Present in **50%** of patients across all age groups (not unique to older adults); frailty scales are encouraged in cardiac rehabilitation planning and evaluation |
-| **Endocrinology** | Cortisol | Elevated diurnal cortisol concentrations, likely reflecting failure of homeostatic control |
-| **Endocrinology** | Testosterone | Treatment may raise lean mass in frail and nonfrail men (risk-benefit unknown), but testosterone plus high-calorie supplementation did not reduce frailty in undernourished older adults, and supplementation did not alter liver-disease outcomes despite low levels correlating with sarcopenia, frailty, decompensation, and mortality |
-| **Endocrinology** | Growth hormone / IGF-1 | Associated with lower IGF-1 levels |
-| **Endocrinology** | Thyroid disease | Overall association with thyroid disease remains unknown; higher TSH in men and lower TSH in women appear to correlate with increased frailty risk |
-| **Endocrinology** | Obesity and underweight | Both obesity and underweight raise community frailty risk, whereas metabolic syndrome has not been shown to be associated with frailty; frail obese adults have lower serum albumin and lower vitamin D levels (raising osteoporosis and fracture risk) |
-| **General surgery** | Noncardiac surgery | Preoperative frailty assessment consistently predicts postoperative outcomes |
-| **Urology** | Urinary incontinence | Associated with urinary incontinence and higher post-discharge mortality |
-| **Urology** | Prostate and urologic surgery | Higher mortality, ICU complications, and length of stay after radical cystectomy, TURP, and other urologic procedures; predicts major 30-day postoperative complications; association with BPH remains unknown |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 263–266</p>
-
-</div>

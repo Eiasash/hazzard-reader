@@ -126,7 +126,9 @@ People with HIV face nearly a **fivefold higher risk of cognitive impairment** i
 
 The **Montreal Cognitive Assessment (MoCA)** is more sensitive than the Mini-Mental State Examination (MMSE) for the executive deficits typical of HIV-associated neurocognitive disorder (HAND). Still, formal neuropsychological testing is generally recommended. Screen carefully for depression (present in over 50% in some cohorts), hazardous substance use, loneliness, and stigma.
 
-**Cardiovascular and metabolic clusters** accumulate earlier from chronic inflammation, weight gain, and prior ART toxicity. These clusters include diabetes, hypertension, hyperlipidemia, and fatty liver disease. Kidney disease, bone loss, hepatitis B or C coinfection, and viral or smoking-related cancers are also more common. Stigma may still make older patients reluctant to see new specialists. At ages 40 to 75, give a statin for primary prevention even at low-to-moderate cardiovascular risk, such as pitavastatin 4 mg daily, after checking interactions with ART<span class="study-source-link"> (ESC/EAS, 2025)</span>.
+**Cardiovascular and metabolic clusters** accumulate earlier from chronic inflammation, weight gain, and prior ART toxicity. These clusters include diabetes, hypertension, hyperlipidemia, and fatty liver disease. Kidney disease, bone loss, hepatitis B or C coinfection, and viral or smoking-related cancers are also more common. Stigma may still make older patients reluctant to see new specialists.
+
+At ages 40 to 75, give a statin for primary prevention even at low-to-moderate cardiovascular risk, such as pitavastatin 4 mg daily, after checking interactions with ART<span class="study-source-link"> (ESC/EAS, 2025)</span>.
 
 ### Medications and Mobility
 
@@ -410,6 +412,116 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 <p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard pp. 1719–1730</a>; CDC Adult Immunization Schedule (2025, risk-based adult meningococcal MenACWY vaccination)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-20ec42c28a8afefb8a0ba9b1,mcq-ac1abd6998b64fa59be16762,mcq-c6b00b5d138b700320dd560b,mcq-b12477251a8488577c30c601,mcq-e2f476b23df1d76c68961d12,mcq-d99b606239fb4820b0b484db">Asked 6x · 2026, 2023, 2022, 2021, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### HIV in older adults: who is affected and why
+
+- **Higher progression after late diagnosis:** Because HIV is diagnosed later in older adults, more progress to AIDS or death (**53%**) compared with younger patients (**39%**).
+- **PrEP efficacy, regimens, and monitoring:** PrEP is **99% effective** in sexually active adults with multiple partners and inconsistent condom use, and **74% effective** in people who inject drugs and share equipment. Options include daily **tenofovir-based oral regimens** (emtricitabine/tenofovir disoproxil fumarate or emtricitabine/tenofovir alafenamide) or **every-other-month injectable cabotegravir**. Screen patients taking PrEP for **HIV, other sexually transmitted infections, and renal function every 3 months**.
+
+<p class="section-sources">Sources: Ham's 8e, p. 552</p>
+
+### Starting and monitoring antiretroviral therapy
+
+- **Stopping opportunistic-infection prophylaxis:** Once CD4+ counts exceed **200 cells/mm³** for approximately **12 months** on ART, the risk of opportunistic infections (*Pneumocystis jirovecii* pneumonia, candidiasis, *Mycobacterium avium* complex, toxoplasmosis) declines substantially and preventive medications can be stopped.
+- **Medication-change coordination:** Because polypharmacy amplifies drug-interaction risk in older adults, consult the HIV specialist whenever any change in co-medications is planned.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 552–553</p>
+
+### Aging with HIV: accelerated and accentuated comorbidity
+
+- **Bone and joint complications:** ART has been associated with **aseptic necrosis of the hip**; routine screening for **osteopenia** is recommended, and vitamin D deficiency frequently coexists with frailty and bone loss.
+- **Metabolic and HPV-related risks:** Viral suppression improves hyperlipidemia control and slows coronary artery disease progression. Alongside anal and colon screening, human papillomavirus (HPV)–associated condylomata are linked to **rectal** and **head-and-neck squamous cell carcinoma**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 552–553</p>
+
+### Herpes zoster: what it is and who gets it
+
+- **Risk in HIV and after starting ART:** People with HIV have a **3-fold higher risk** of herpes zoster than the general population. Although zoster can occur at any CD4 count, risk rises markedly at **CD4 <200 cells/mm³**, during **HIV viremia**, and within the **first 6 months of starting ART** (potentially reflecting immune reconstitution inflammatory syndrome).
+- **Definition of disseminated zoster:** Defined as **>20 cutaneous lesions** outside the primary dermatome and its **adjacent dermatomes** (both superior and inferior dermatomes on the same side plus the corresponding dermatome level on the opposite side—e.g., outside left T3–T5 and right T4 for a left T4 rash).
+- **Infection-control precautions:** For localized zoster in an immunocompetent patient, use standard precautions and keep lesions **completely covered**. For **disseminated zoster**—and for **immunocompromised patients with zoster until dissemination is excluded**—maintain **airborne and contact precautions** until all lesions have dried and crusted over.
+- **Post-exposure prophylaxis (VARIZIG):** For high-risk VZV-nonimmune contacts (e.g., unvaccinated immunocompromised patients) exposed to varicella or shingles, passive immunization with **varicella-zoster immune globulin (VARIZIG)** can be considered ideally within **96 hours** (and possibly up to **10 days**) to prevent *primary varicella*—it is **not** indicated to prevent reactivation (shingles) (LOE D). Given its high cost, check **VZV serology** first when prior chickenpox, shingles, or varicella vaccination is undocumented.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 503–504</p>
+
+### Presentation: prodrome, rash and pain
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Postherpetic neuralgia (PHN) definition** | Pain persisting **≥90 days** after rash **onset** | Pain persisting **≥3 months** after rash **resolution** |
+
+- **Additional PHN risk factors:** Beyond advanced age and severe initial rash or acute pain, chronic comorbidities such as **diabetes** or **pulmonary disease** and immunosuppressed states increase PHN risk.
+- **PHN prevention limits:** Zoster vaccination is first-line prevention (and some data suggest vaccinated women who still develop zoster may have less severe PHN pain). A **Cochrane review** did not support antivirals, systemic corticosteroids, or vaccination for preventing PHN *after* rash resolution, and current data do not support off-label **gabapentinoids** to prevent PHN.
+
+<p class="section-sources">Sources: Ham's 8e, p. 504</p>
+
+### Complications outside the skin
+
+- **Expanded ophthalmic signs and sequelae:** **Hutchinson sign** encompasses zoster involving either the **nasal tip or nasal sidewall**, and together with eye redness strongly suggests herpes zoster ophthalmicus (LOE C). Beyond uveitis and glaucoma, ocular sequelae include **blepharitis, conjunctivitis, keratitis, corneal scarring, neurotrophic keratopathy** (predisposing to corneal abrasions, ulcers, and persistent epithelial defects), and **necrotizing retinitis**.
+
+<p class="section-sources">Sources: Ham's 8e, p. 504</p>
+
+### Diagnosis
+
+- **Laboratory options beyond vesicle-fluid PCR:** **Tzanck smear** detects multinucleated giant cells (confirming herpesvirus infection) but is operator-dependent and less sensitive and specific than **direct fluorescent antibody (DFA)** or **PCR**. **VZV-specific IgM** is detectable in blood during active infection (not dormancy). **DFA** can test vesicular or corneal fluid, and **PCR** can test **corneal lesions** (ocular disease) or **blood** (disseminated disease).
+- **Additional skin mimics:** Besides HSV, zoster lesions may be confused with **impetigo** or **bacterial folliculitis**.
+
+<p class="section-sources">Sources: Ham's 8e, p. 503</p>
+
+### Antiviral treatment
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Ophthalmic zoster antiviral route** | Systemic **oral** antivirals for uncomplicated ophthalmic zoster; IV acyclovir reserved for severe immune compromise or disseminated disease | Consider **IV antivirals** for all patients with **ocular involvement**, as well as immunosuppression, suspected meningitis, or sepsis (LOE D) |
+
+- **Complications overriding the 72-hour window:** Start systemic antivirals without delay regardless of rash duration when **neurologic complications** (e.g., Ramsay Hunt syndrome, meningoencephalitis) or **viral hepatitis** occur (LOE D).
+
+**Antiviral treatment options for acute uncomplicated zoster in immunocompetent patients**
+
+| Regimen | Level of evidence | Notes |
+| --- | --- | --- |
+| **Acyclovir** 800 mg PO 5×/day × 1 week (adjust for renal insufficiency) | A | Inexpensive generic, but 5×/day dosing can be cumbersome; some evidence suggests famciclovir and valacyclovir may be superior |
+| **Famciclovir** 500 mg PO TID × 1 week | A | Prodrug of penciclovir; available as generic |
+| **Valacyclovir** 1000 mg PO TID × 1 week | A | Prodrug of acyclovir; available as generic |
+
+<p class="section-sources">Sources: Ham's 8e, p. 504</p>
+
+### Pain: analgesics, corticosteroids and adjuvants
+
+- **Refractory PHN procedures:** In severe, refractory PHN, consider referral to a pain or neurosurgery clinic to evaluate **sympathetic nerve block**, **spinal cord stimulators**, or other interventional options (LOE C).
+
+**Selected treatment options for postherpetic neuralgia (PHN)**
+
+| Route | Regimen | Level of evidence | 2015 NeuPSIG line | Key cautions and notes |
+| --- | --- | --- | --- | --- |
+| **Oral** | **Gabapentin, pregabalin** | A | First line | Side effects: dizziness, peripheral edema, sedation, weight gain; adjust dose in renal insufficiency; taper gradually over **7 days** when discontinuing |
+| **Oral** | **TCAs** (e.g., amitriptyline, desipramine, nortriptyline) | A | First line | Anticholinergic side effects (blurred vision, constipation, dry mouth, sedation, urinary retention, weight gain, fall risk); taper gradually; avoid in cardiac arrhythmias, glaucoma, seizure disorder, or suicidal risk; avoid concomitant tramadol, SSRIs, or SNRIs (serotonin syndrome risk) |
+| **Oral** | **SNRIs** (e.g., duloxetine, venlafaxine) | D | First line | Not studied specifically in PHN (efficacy extrapolated from other neuropathic pain); avoid concomitant TCAs (serotonin syndrome risk) |
+| **Oral** | **Opioids** | C | Third line | Controversial, mixed evidence; uncertain benefit-to-risk balance; long-term risks include potential diversion or abuse |
+| **Oral** | **Acetaminophen** | X | — | Generally considered ineffective for neuropathic pain (not comprehensively evaluated in RCTs) |
+| **Oral** | **NSAIDs** | X | — | Generally considered ineffective for neuropathic pain (not comprehensively evaluated in RCTs) |
+| **Oral** | **Antiviral therapy** | X | — | Not indicated for established PHN |
+| **Topical** | **Capsaicin** | A | Second line | Side effects: erythema, pain on application, rash; avoid eyes and mucous membranes; **8% patch** applied by trained clinicians **every 3 months**; OTC strengths (**0.025%–0.25%**) are unreviewed/unapproved |
+| **Topical** | **Lidocaine 5% patch** (up to 3 patches/day) | A | First line (low AE profile) or second line | Side effects: blisters, local erythema, rash; avoid in patients allergic to amide local anesthetics |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 504–505</p>
+
+### Recombinant zoster vaccine
+
+- **Timing after prior live zoster vaccine (Zostavax):** Wait at least **8 weeks** after Zostavax before administering RZV (Shingrix), taking into account patient age and time elapsed since the prior dose.
+- **Immunocompromised eligibility:** Ham's explicitly includes **adults aged ≥18 years** with immunodeficiency or immunosuppression (including **HIV-positive patients**) for the two-dose RZV series.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 503–504</p>
+
+</div>
+
 ## Israeli context
 
 <p dir="rtl"><strong>חיסון שינגריקס בישראל.</strong> החל מ־1 ביולי 2023 נכנס לשימוש בישראל חיסון חדש נגד שלבקת חוגרת, שינגריקס, שניתן בשתי מנות; הוא מקנה חיסוניות טובה יותר מהחיסון הקודם ומתאים גם למי שסובלים מדיכוי חיסוני.</p>
@@ -546,113 +658,3 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### HIV in older adults: who is affected and why
-
-- **Higher progression after late diagnosis:** Because HIV is diagnosed later in older adults, more progress to AIDS or death (**53%**) compared with younger patients (**39%**).
-- **PrEP efficacy, regimens, and monitoring:** PrEP is **99% effective** in sexually active adults with multiple partners and inconsistent condom use, and **74% effective** in people who inject drugs and share equipment. Options include daily **tenofovir-based oral regimens** (emtricitabine/tenofovir disoproxil fumarate or emtricitabine/tenofovir alafenamide) or **every-other-month injectable cabotegravir**. Screen patients taking PrEP for **HIV, other sexually transmitted infections, and renal function every 3 months**.
-
-<p class="section-sources">Sources: Ham's 8e, p. 552</p>
-
-### Starting and monitoring antiretroviral therapy
-
-- **Stopping opportunistic-infection prophylaxis:** Once CD4+ counts exceed **200 cells/mm³** for approximately **12 months** on ART, the risk of opportunistic infections (*Pneumocystis jirovecii* pneumonia, candidiasis, *Mycobacterium avium* complex, toxoplasmosis) declines substantially and preventive medications can be stopped.
-- **Medication-change coordination:** Because polypharmacy amplifies drug-interaction risk in older adults, consult the HIV specialist whenever any change in co-medications is planned.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 552–553</p>
-
-### Aging with HIV: accelerated and accentuated comorbidity
-
-- **Bone and joint complications:** ART has been associated with **aseptic necrosis of the hip**; routine screening for **osteopenia** is recommended, and vitamin D deficiency frequently coexists with frailty and bone loss.
-- **Metabolic and HPV-related risks:** Viral suppression improves hyperlipidemia control and slows coronary artery disease progression. Alongside anal and colon screening, human papillomavirus (HPV)–associated condylomata are linked to **rectal** and **head-and-neck squamous cell carcinoma**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 552–553</p>
-
-### Herpes zoster: what it is and who gets it
-
-- **Risk in HIV and after starting ART:** People with HIV have a **3-fold higher risk** of herpes zoster than the general population. Although zoster can occur at any CD4 count, risk rises markedly at **CD4 <200 cells/mm³**, during **HIV viremia**, and within the **first 6 months of starting ART** (potentially reflecting immune reconstitution inflammatory syndrome).
-- **Definition of disseminated zoster:** Defined as **>20 cutaneous lesions** outside the primary dermatome and its **adjacent dermatomes** (both superior and inferior dermatomes on the same side plus the corresponding dermatome level on the opposite side—e.g., outside left T3–T5 and right T4 for a left T4 rash).
-- **Infection-control precautions:** For localized zoster in an immunocompetent patient, use standard precautions and keep lesions **completely covered**. For **disseminated zoster**—and for **immunocompromised patients with zoster until dissemination is excluded**—maintain **airborne and contact precautions** until all lesions have dried and crusted over.
-- **Post-exposure prophylaxis (VARIZIG):** For high-risk VZV-nonimmune contacts (e.g., unvaccinated immunocompromised patients) exposed to varicella or shingles, passive immunization with **varicella-zoster immune globulin (VARIZIG)** can be considered ideally within **96 hours** (and possibly up to **10 days**) to prevent *primary varicella*—it is **not** indicated to prevent reactivation (shingles) (LOE D). Given its high cost, check **VZV serology** first when prior chickenpox, shingles, or varicella vaccination is undocumented.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 503–504</p>
-
-### Presentation: prodrome, rash and pain
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Postherpetic neuralgia (PHN) definition** | Pain persisting **≥90 days** after rash **onset** | Pain persisting **≥3 months** after rash **resolution** |
-
-- **Additional PHN risk factors:** Beyond advanced age and severe initial rash or acute pain, chronic comorbidities such as **diabetes** or **pulmonary disease** and immunosuppressed states increase PHN risk.
-- **PHN prevention limits:** Zoster vaccination is first-line prevention (and some data suggest vaccinated women who still develop zoster may have less severe PHN pain). A **Cochrane review** did not support antivirals, systemic corticosteroids, or vaccination for preventing PHN *after* rash resolution, and current data do not support off-label **gabapentinoids** to prevent PHN.
-
-<p class="section-sources">Sources: Ham's 8e, p. 504</p>
-
-### Complications outside the skin
-
-- **Expanded ophthalmic signs and sequelae:** **Hutchinson sign** encompasses zoster involving either the **nasal tip or nasal sidewall**, and together with eye redness strongly suggests herpes zoster ophthalmicus (LOE C). Beyond uveitis and glaucoma, ocular sequelae include **blepharitis, conjunctivitis, keratitis, corneal scarring, neurotrophic keratopathy** (predisposing to corneal abrasions, ulcers, and persistent epithelial defects), and **necrotizing retinitis**.
-
-<p class="section-sources">Sources: Ham's 8e, p. 504</p>
-
-### Diagnosis
-
-- **Laboratory options beyond vesicle-fluid PCR:** **Tzanck smear** detects multinucleated giant cells (confirming herpesvirus infection) but is operator-dependent and less sensitive and specific than **direct fluorescent antibody (DFA)** or **PCR**. **VZV-specific IgM** is detectable in blood during active infection (not dormancy). **DFA** can test vesicular or corneal fluid, and **PCR** can test **corneal lesions** (ocular disease) or **blood** (disseminated disease).
-- **Additional skin mimics:** Besides HSV, zoster lesions may be confused with **impetigo** or **bacterial folliculitis**.
-
-<p class="section-sources">Sources: Ham's 8e, p. 503</p>
-
-### Antiviral treatment
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Ophthalmic zoster antiviral route** | Systemic **oral** antivirals for uncomplicated ophthalmic zoster; IV acyclovir reserved for severe immune compromise or disseminated disease | Consider **IV antivirals** for all patients with **ocular involvement**, as well as immunosuppression, suspected meningitis, or sepsis (LOE D) |
-
-- **Complications overriding the 72-hour window:** Start systemic antivirals without delay regardless of rash duration when **neurologic complications** (e.g., Ramsay Hunt syndrome, meningoencephalitis) or **viral hepatitis** occur (LOE D).
-
-**Antiviral treatment options for acute uncomplicated zoster in immunocompetent patients**
-
-| Regimen | Level of evidence | Notes |
-| --- | --- | --- |
-| **Acyclovir** 800 mg PO 5×/day × 1 week (adjust for renal insufficiency) | A | Inexpensive generic, but 5×/day dosing can be cumbersome; some evidence suggests famciclovir and valacyclovir may be superior |
-| **Famciclovir** 500 mg PO TID × 1 week | A | Prodrug of penciclovir; available as generic |
-| **Valacyclovir** 1000 mg PO TID × 1 week | A | Prodrug of acyclovir; available as generic |
-
-<p class="section-sources">Sources: Ham's 8e, p. 504</p>
-
-### Pain: analgesics, corticosteroids and adjuvants
-
-- **Refractory PHN procedures:** In severe, refractory PHN, consider referral to a pain or neurosurgery clinic to evaluate **sympathetic nerve block**, **spinal cord stimulators**, or other interventional options (LOE C).
-
-**Selected treatment options for postherpetic neuralgia (PHN)**
-
-| Route | Regimen | Level of evidence | 2015 NeuPSIG line | Key cautions and notes |
-| --- | --- | --- | --- | --- |
-| **Oral** | **Gabapentin, pregabalin** | A | First line | Side effects: dizziness, peripheral edema, sedation, weight gain; adjust dose in renal insufficiency; taper gradually over **7 days** when discontinuing |
-| **Oral** | **TCAs** (e.g., amitriptyline, desipramine, nortriptyline) | A | First line | Anticholinergic side effects (blurred vision, constipation, dry mouth, sedation, urinary retention, weight gain, fall risk); taper gradually; avoid in cardiac arrhythmias, glaucoma, seizure disorder, or suicidal risk; avoid concomitant tramadol, SSRIs, or SNRIs (serotonin syndrome risk) |
-| **Oral** | **SNRIs** (e.g., duloxetine, venlafaxine) | D | First line | Not studied specifically in PHN (efficacy extrapolated from other neuropathic pain); avoid concomitant TCAs (serotonin syndrome risk) |
-| **Oral** | **Opioids** | C | Third line | Controversial, mixed evidence; uncertain benefit-to-risk balance; long-term risks include potential diversion or abuse |
-| **Oral** | **Acetaminophen** | X | — | Generally considered ineffective for neuropathic pain (not comprehensively evaluated in RCTs) |
-| **Oral** | **NSAIDs** | X | — | Generally considered ineffective for neuropathic pain (not comprehensively evaluated in RCTs) |
-| **Oral** | **Antiviral therapy** | X | — | Not indicated for established PHN |
-| **Topical** | **Capsaicin** | A | Second line | Side effects: erythema, pain on application, rash; avoid eyes and mucous membranes; **8% patch** applied by trained clinicians **every 3 months**; OTC strengths (**0.025%–0.25%**) are unreviewed/unapproved |
-| **Topical** | **Lidocaine 5% patch** (up to 3 patches/day) | A | First line (low AE profile) or second line | Side effects: blisters, local erythema, rash; avoid in patients allergic to amide local anesthetics |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 504–505</p>
-
-### Recombinant zoster vaccine
-
-- **Timing after prior live zoster vaccine (Zostavax):** Wait at least **8 weeks** after Zostavax before administering RZV (Shingrix), taking into account patient age and time elapsed since the prior dose.
-- **Immunocompromised eligibility:** Ham's explicitly includes **adults aged ≥18 years** with immunodeficiency or immunosuppression (including **HIV-positive patients**) for the two-dose RZV series.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 503–504</p>
-
-</div>

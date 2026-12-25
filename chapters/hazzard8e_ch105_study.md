@@ -543,6 +543,165 @@ Figure 105-2 (p. 1686): Pneumonia Severity Index points, risk classes and mortal
 <p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1696</a> · <a href="?chapter=105#p1681">Pathogens p. 1681</a> · <a href="?chapter=105#p1685">Severity p. 1685</a> · <a href="?chapter=105#p1688">Regimens p. 1688</a> · <a href="?chapter=105#p1691">Tuberculosis p. 1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-227a6daa38612e9f01223419,mcq-4c3fda6b97055d09bfccf60c,mcq-cb2418301a941a2746f83dca,mcq-d9bbf859bdecffecf6be2702,mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec,mcq-ffcc81375b777601f194e52e,mcq-0bb518af51e4c54d65f5c097,mcq-5d2910508d3a03b9779ece99,mcq-1fc7887b9f88109afaaaf18b,mcq-c982624ebb3a0cc1c5b9af74">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Definition, epidemiology, and host risk factors
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **CAP incidence by age** | Overall **2–10** per 1,000/year, rising to **25–40** per 1,000/year above age 65 | Roughly **2** per 1,000 at age ≤65, rising to **16** per 1,000 at age ≥80; about **one-third** require hospitalization, and CAP is the **second most common** nursing-home infection |
+| **Facility-acquired infection window** | Defines HAP as onset **>48 hours** after admission (or 10–14 days post-discharge) | Generally defines hospital- or nursing-home-acquired infection after at least **72 hours** in the facility |
+
+- **Additional host-defense shifts with aging:** Beyond declining elastic recoil and muscle strength, **kyphosis** weakens cough reflexes, age-related **achlorhydria** occurs even without acid-suppressing drugs, and normal oropharyngeal flora shifts from predominantly gram-positive cocci to **gram-negative bacilli**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 537, 542–543</p>
+
+### Etiology, hospital-acquired and health care–associated pneumonia, and resistant-organism risk
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **HCAP category** | Retains **HCAP** (≥1 of 6 criteria) alongside individual MDR risk scores | **Retires HCAP**—nursing-home and outpatient diagnostic and empiric choices are generally the same, guided instead by comorbidities, severity, and specific resistant-pathogen history |
+
+- **Pathogen patterns by setting:** In healthy community-dwelling older adults, *S. pneumoniae*, *H. influenzae*, and ***Moraxella* spp.** predominate. Gram-negative bacilli remain rare in outpatients and less common in nursing homes than hospitals (with ***Klebsiella*** among the most common when present), whereas *P. aeruginosa* and *S. aureus* are more likely in comorbid outpatients with prior HAP or ventilator-associated pneumonia.
+- **Outbreak clue for atypical pathogens:** Suspect atypical bacteria or respiratory viruses when **multiple nearby residents, healthcare staff, or visitors** develop acute fever and respiratory symptoms within days of exposure—unlike typical bacterial pneumonia, which arises from the patient's own flora without a common source.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 544–545</p>
+
+### Clinical presentation, microbiologic diagnosis, and severity stratification
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Chest radiograph yield** | Initial chest film may miss signs in up to **30%** (especially with dehydration or neutropenia) | Chest radiographs—regardless of film quality, technical difficulty, or lack of prior films—confirm LRTI in **>90%** of nursing-home residents |
+| **CURB-65 admission and ICU cutoffs** | Admit at **CURB-65 ≥2** (score 1 = outpatient; score 3 = admit, 15% mortality; 4–5 = >40%, admit/consider ICU) | Text advises referring any older adult with **CURB-65 ≥1** (including age >65 alone) or **SpO₂ ≤90%** for possible admission, whereas Table 49.3 lists scores 0–1 as outpatient, 2 as ward, and **3–5 as ICU** (30-day mortality 14.5%, 40.0%, and 57.0%) |
+| **Outpatient cultures and *Legionella* antigen** | Favors blood cultures for all older pneumonia patients; cites *Legionella* urine antigen **>90%** sensitivity (serogroup I) | Advises **against routine sputum, blood, or atypical testing in outpatients** (frequent contamination; rarely alters therapy), reserving testing for hospitalized patients or outbreaks; notes *Legionella* urine antigen detects **~80%** of *L. pneumophila* infections |
+
+- **Nursing-home symptom rates and early vital-sign triggers:** Only **56%** of nursing-home residents with pneumonia present with the triad of cough, dyspnea, and fever (**60%** have isolated cough, **40%** dyspnea alone), and **45%** lack rales on examination. New or worsening **dyspnea** is a key clinical clue, and **tachypnea with tachycardia** occurs in **66%** as one of the earliest signs. A respiratory rate **≥25 breaths/min** strongly associates with pneumonia in older adults, and combining **RR ≥25/min with pulse oximetry <90%** accurately predicts impending respiratory failure.
+- **Additional high-risk flags:** Although more evidence supports PSI for safety and effectiveness, CURB-65 is simpler to apply at the bedside; also flag **age ≥85 years** or neoplasm, cardiovascular, cerebrovascular, liver, or renal disease for formal severe-pneumonia assessment.
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia feature rates (%) (From Ham's 8e, p. 543)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
+title: Pneumonia feature rates (%) (From Ham's 8e, p. 543)
+Tachypnea + tachycardia | 66% | Older adults
+Isolated cough | 60% | Nursing-home residents
+Fever-cough-dyspnea triad | 56% | Nursing-home residents
+Absent rales on exam | 45% | Nursing-home residents
+Dyspnea alone | 40% | Nursing-home residents</code></pre>
+
+**CURB-65 criteria in Ham's 8e**
+
+| Factor | Criterion |
+| --- | --- |
+| **C**onfusion | Disoriented to person, place, or time |
+| **U**remia | BUN ≥20 mg/dL |
+| **R**espiratory rate | >30 breaths/minute |
+| **B**lood pressure (low) | Systolic/diastolic 90/60 mm Hg |
+| **Age ≥65 years** | Increased age |
+
+**CURB-65 30-day mortality and recommended treatment site**
+
+| Number of factors | 30-day mortality (%) | Recommended treatment site |
+| --- | --- | --- |
+| **0** | 0.7% | Outpatient |
+| **1** | 2.1% | Outpatient |
+| **2** | 9.2% | Inpatient ward |
+| **3** | 14.5% | ICU |
+| **4** | 40.0% | ICU |
+| **5** | 57.0% | ICU |
+
+**Definitions for severe pneumonia (≥3 minor criteria or 1 major criterion)**
+
+| Criterion class | Definition |
+| --- | --- |
+| **Minor** | Severe tachypnea ≥30 breaths/minute |
+| **Minor** | Hypoxemia with PaO₂/FiO₂ ratio ≤250 |
+| **Minor** | Multilobar infiltrates |
+| **Minor** | Confusion or disorientation |
+| **Minor** | Hypotension requiring aggressive fluid resuscitation |
+| **Minor** | Leukopenia <4,000 WBC/mL |
+| **Minor** | Thrombocytopenia <100,000 platelets/mL |
+| **Minor** | Uremia with BUN >20 mg/dL |
+| **Minor** | Hypothermia with temperature <36 °C |
+| **Major** | Septic shock requiring vasopressors |
+| **Major** | Respiratory failure requiring mechanical ventilation |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 543–544</p>
+
+### Antimicrobial management, duration, treatment failure, and discharge readiness
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Healthy outpatient CAP regimen and macrolide cutoff** | Non-frail outpatient CAP receives **amoxicillin-clavulanate or 2nd-gen cephalosporin plus azithromycin or fluoroquinolone** | Stable older outpatients without comorbidities or severe-pneumonia risks may receive **single-agent oral therapy** (amoxicillin, doxycycline, or a macrolide if local macrolide resistance is **<20%**) |
+
+- **Nursing-home transfer and MRSA/Pseudomonas stewardship:** For comorbid outpatients needing closer monitoring who do not meet hospital admission criteria, consider **nursing-home transfer** with oral or IV coverage against gram-negative bacilli and atypical bacteria. For non-ICU inpatients, add empiric MRSA or *Pseudomonas* coverage **only** with a prior respiratory isolate; if hospitalized with IV antibiotics within 90 days plus local risk factors, collect nasal **MRSA PCR** and respiratory cultures first and **withhold** broad coverage until organisms are confirmed.
+- **Respiratory viral outbreaks (influenza and COVID-19):** When rapid testing confirms influenza, add **oseltamivir** to antibacterials if pneumonia is present and offer post-exposure prophylaxis to high-risk older contacts. <br><br>For year-round **COVID-19**, rapid antigen or molecular tests **48 hours apart** confirm most cases; give **nirmatrelvir/ritonavir** (reduces hospitalization and death; check ritonavir drug interactions) within **5 days** of symptom onset (molnupiravir may only shorten time to recovery). **IV remdesivir** over 3 days within **7 days** of diagnosis (minimal or no oxygen requirement) may be considered in nursing-home residents. Once COVID-19 is diagnosed, **stop empiric antibacterials** (minimal benefit, drives resistance). <br><br>Consider single-dose IV **pemivibart** every 3 months for pre-exposure prophylaxis in moderate-to-severe immunocompromise.
+
+**Common etiologies and empiric treatment of community-acquired pneumonia**
+
+| Patient stratum | Common etiologies | Empiric treatment |
+| --- | --- | --- |
+| **Outpatient — no comorbidities** | *S. pneumoniae*, *M. pneumoniae*, *H. influenzae*, *C. pneumoniae*, respiratory viruses | Amoxicillin, doxycycline, or a macrolide (if local macrolide resistance <20%) |
+| **Outpatient — with comorbidities** (chronic heart, lung, liver, or renal disease; diabetes; alcoholism; malignancy; asplenia) | *S. pneumoniae*, *M. pneumoniae*, *H. influenzae*, *C. pneumoniae*, respiratory viruses | Combination: amoxicillin-clavulanate or cephalosporin plus macrolide or doxycycline; or monotherapy with a respiratory fluoroquinolone (levofloxacin or moxifloxacin) |
+| **Inpatient (non-ICU) — standard** | *S. pneumoniae*, *M. pneumoniae*, *H. influenzae*, *Legionella* spp., aspiration, respiratory viruses | β-lactam plus macrolide, or respiratory fluoroquinolone |
+| **Inpatient (non-ICU) — prior respiratory MRSA or *Pseudomonas* isolate** | Above plus MRSA or *P. aeruginosa* | Obtain nasal MRSA PCR and respiratory culture; add MRSA or antipseudomonal coverage until confirmed |
+| **Inpatient (non-ICU) — hospitalization and IV antibiotics ≤90 d plus local MRSA/*Pseudomonas* risk** | Above plus potential MRSA or *P. aeruginosa* | Obtain nasal MRSA PCR and cultures for MRSA or *Pseudomonas*, but do not treat until organisms are confirmed |
+
+**Loeb minimum criteria to initiate antibiotics for respiratory tract infection in long-term care**
+
+| Clinical presentation | Minimum criteria for starting antibiotics |
+| --- | --- |
+| **High fever** (>38.9 °C / >102 °F) | Respiratory rate >25 breaths/min or productive cough |
+| **Fever** (≤38.9 °C / ≤102 °F, defined as >37.9 °C / >100 °F or >1.5 °C / >2.4 °F over baseline) | Cough plus ≥1 of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
+| **Afebrile with COPD** | New or increased cough and purulent sputum production |
+| **Afebrile without COPD** | New cough with purulent sputum plus respiratory rate >25 breaths/min or delirium |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 539, 544–545</p>
+
+### Prevention of pneumonia and aspiration
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Pneumococcal vaccination** | Sequential **PCV13** followed ≥8 weeks later by **PPSV23** | Single dose of **PCV15, PCV20, or PCV21** for all older adults regardless of prior older vaccines; if only **PCV15** was ever received, give **PPSV23 at least 1 year later** |
+
+- **RSV vaccination:** Three approved **RSV vaccines** are recommended as a single dose for all adults aged **≥75 years** and for adults aged **60–74 years** with risk factors for severe RSV (including nursing-home residents).
+- **COVID-19 vaccination:** Because vaccine protection wanes with immunosenescence and viral antigenic drift, older adults and nursing-home residents should receive a primary series (mRNA or adjuvanted protein vaccine) followed by updated booster doses.
+
+<p class="section-sources">Sources: Ham's 8e, p. 546</p>
+
+### Tuberculosis epidemiology and pathophysiology
+
+- **Community vs nursing-home burden:** Most older-adult TB disease occurs in community-dwelling older adults through reactivation of latent infection acquired earlier in life as cell-mediated immunity wanes; nursing-home residents represent a small proportion (almost **2%** in surveillance data) yet carry the **greatest risk for poor outcomes**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 542–543</p>
+
+### Tuberculosis clinical presentation, diagnosis, and treatment
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Pulmonary vs extrapulmonary TB** | Highlights elevated rates of extrapulmonary, disseminated, miliary, and meningeal TB in older adults | Notes **pulmonary TB** is found most often in older adults, whereas extrapulmonary disease may be seen more often in younger persons |
+| **LTBI screening and prophylaxis regimens** | Reserves geriatric prophylaxis mainly for **≥15 mm TST rise** over negative baseline or high-risk groups; lists 9 mo INH, 4 mo RIF, or 12 wk INH+rifapentine | Recommends considering **LTBI screening and treatment for all older adults**, adding **3 months of daily INH + RIF** alongside weekly INH + rifamycin for 3 mo, daily RIF for 4 mo, or INH alone for **6–9 months** |
+
+- **Diagnostic pitfalls in older adults:** Among older patients with **active TB**, **25%** have a negative TST; a negative TST or IGRA (QuantiFERON-TB Gold Plus or T-SPOT) never excludes active TB in a symptomatic patient. Alongside typical upper-lobe reactivation, chest films may show **lower-lobe infiltrates**, **adenopathy**, and **pleural effusions** that are frequently misinterpreted when suspicion is low.
+- **Specialist consultation:** Consult a TB expert when treating active disease, especially if the patient has prior TB treatment or resided in a region with multidrug-resistant or extensively drug-resistant strains.
+
+<p class="section-sources">Sources: Ham's 8e, p. 546</p>
+
+</div>
+
 ## Israeli context
 
 ### חיסון פנאומוקוקלי ומניעת אספירציה בישראל
@@ -678,162 +837,3 @@ If initial TST is <strong>&lt;10 mm, repeat at 2 weeks (positive: ≥10 mm and �
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Definition, epidemiology, and host risk factors
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **CAP incidence by age** | Overall **2–10** per 1,000/year, rising to **25–40** per 1,000/year above age 65 | Roughly **2** per 1,000 at age ≤65, rising to **16** per 1,000 at age ≥80; about **one-third** require hospitalization, and CAP is the **second most common** nursing-home infection |
-| **Facility-acquired infection window** | Defines HAP as onset **>48 hours** after admission (or 10–14 days post-discharge) | Generally defines hospital- or nursing-home-acquired infection after at least **72 hours** in the facility |
-
-- **Additional host-defense shifts with aging:** Beyond declining elastic recoil and muscle strength, **kyphosis** weakens cough reflexes, age-related **achlorhydria** occurs even without acid-suppressing drugs, and normal oropharyngeal flora shifts from predominantly gram-positive cocci to **gram-negative bacilli**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 537, 542–543</p>
-
-### Etiology, hospital-acquired and health care–associated pneumonia, and resistant-organism risk
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **HCAP category** | Retains **HCAP** (≥1 of 6 criteria) alongside individual MDR risk scores | **Retires HCAP**—nursing-home and outpatient diagnostic and empiric choices are generally the same, guided instead by comorbidities, severity, and specific resistant-pathogen history |
-
-- **Pathogen patterns by setting:** In healthy community-dwelling older adults, *S. pneumoniae*, *H. influenzae*, and ***Moraxella* spp.** predominate. Gram-negative bacilli remain rare in outpatients and less common in nursing homes than hospitals (with ***Klebsiella*** among the most common when present), whereas *P. aeruginosa* and *S. aureus* are more likely in comorbid outpatients with prior HAP or ventilator-associated pneumonia.
-- **Outbreak clue for atypical pathogens:** Suspect atypical bacteria or respiratory viruses when **multiple nearby residents, healthcare staff, or visitors** develop acute fever and respiratory symptoms within days of exposure—unlike typical bacterial pneumonia, which arises from the patient's own flora without a common source.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 544–545</p>
-
-### Clinical presentation, microbiologic diagnosis, and severity stratification
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Chest radiograph yield** | Initial chest film may miss signs in up to **30%** (especially with dehydration or neutropenia) | Chest radiographs—regardless of film quality, technical difficulty, or lack of prior films—confirm LRTI in **>90%** of nursing-home residents |
-| **CURB-65 admission and ICU cutoffs** | Admit at **CURB-65 ≥2** (score 1 = outpatient; score 3 = admit, 15% mortality; 4–5 = >40%, admit/consider ICU) | Text advises referring any older adult with **CURB-65 ≥1** (including age >65 alone) or **SpO₂ ≤90%** for possible admission, whereas Table 49.3 lists scores 0–1 as outpatient, 2 as ward, and **3–5 as ICU** (30-day mortality 14.5%, 40.0%, and 57.0%) |
-| **Outpatient cultures and *Legionella* antigen** | Favors blood cultures for all older pneumonia patients; cites *Legionella* urine antigen **>90%** sensitivity (serogroup I) | Advises **against routine sputum, blood, or atypical testing in outpatients** (frequent contamination; rarely alters therapy), reserving testing for hospitalized patients or outbreaks; notes *Legionella* urine antigen detects **~80%** of *L. pneumophila* infections |
-
-- **Nursing-home symptom rates and early vital-sign triggers:** Only **56%** of nursing-home residents with pneumonia present with the triad of cough, dyspnea, and fever (**60%** have isolated cough, **40%** dyspnea alone), and **45%** lack rales on examination. New or worsening **dyspnea** is a key clinical clue, and **tachypnea with tachycardia** occurs in **66%** as one of the earliest signs. A respiratory rate **≥25 breaths/min** strongly associates with pneumonia in older adults, and combining **RR ≥25/min with pulse oximetry <90%** accurately predicts impending respiratory failure.
-- **Additional high-risk flags:** Although more evidence supports PSI for safety and effectiveness, CURB-65 is simpler to apply at the bedside; also flag **age ≥85 years** or neoplasm, cardiovascular, cerebrovascular, liver, or renal disease for formal severe-pneumonia assessment.
-
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia feature rates (%) (From Ham's 8e, p. 543)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
-title: Pneumonia feature rates (%) (From Ham's 8e, p. 543)
-Tachypnea + tachycardia | 66% | Older adults
-Isolated cough | 60% | Nursing-home residents
-Fever-cough-dyspnea triad | 56% | Nursing-home residents
-Absent rales on exam | 45% | Nursing-home residents
-Dyspnea alone | 40% | Nursing-home residents</code></pre>
-
-**CURB-65 criteria in Ham's 8e**
-
-| Factor | Criterion |
-| --- | --- |
-| **C**onfusion | Disoriented to person, place, or time |
-| **U**remia | BUN ≥20 mg/dL |
-| **R**espiratory rate | >30 breaths/minute |
-| **B**lood pressure (low) | Systolic/diastolic 90/60 mm Hg |
-| **Age ≥65 years** | Increased age |
-
-**CURB-65 30-day mortality and recommended treatment site**
-
-| Number of factors | 30-day mortality (%) | Recommended treatment site |
-| --- | --- | --- |
-| **0** | 0.7% | Outpatient |
-| **1** | 2.1% | Outpatient |
-| **2** | 9.2% | Inpatient ward |
-| **3** | 14.5% | ICU |
-| **4** | 40.0% | ICU |
-| **5** | 57.0% | ICU |
-
-**Definitions for severe pneumonia (≥3 minor criteria or 1 major criterion)**
-
-| Criterion class | Definition |
-| --- | --- |
-| **Minor** | Severe tachypnea ≥30 breaths/minute |
-| **Minor** | Hypoxemia with PaO₂/FiO₂ ratio ≤250 |
-| **Minor** | Multilobar infiltrates |
-| **Minor** | Confusion or disorientation |
-| **Minor** | Hypotension requiring aggressive fluid resuscitation |
-| **Minor** | Leukopenia <4,000 WBC/mL |
-| **Minor** | Thrombocytopenia <100,000 platelets/mL |
-| **Minor** | Uremia with BUN >20 mg/dL |
-| **Minor** | Hypothermia with temperature <36 °C |
-| **Major** | Septic shock requiring vasopressors |
-| **Major** | Respiratory failure requiring mechanical ventilation |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 543–544</p>
-
-### Antimicrobial management, duration, treatment failure, and discharge readiness
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Healthy outpatient CAP regimen and macrolide cutoff** | Non-frail outpatient CAP receives **amoxicillin-clavulanate or 2nd-gen cephalosporin plus azithromycin or fluoroquinolone** | Stable older outpatients without comorbidities or severe-pneumonia risks may receive **single-agent oral therapy** (amoxicillin, doxycycline, or a macrolide if local macrolide resistance is **<20%**) |
-
-- **Nursing-home transfer and MRSA/Pseudomonas stewardship:** For comorbid outpatients needing closer monitoring who do not meet hospital admission criteria, consider **nursing-home transfer** with oral or IV coverage against gram-negative bacilli and atypical bacteria. For non-ICU inpatients, add empiric MRSA or *Pseudomonas* coverage **only** with a prior respiratory isolate; if hospitalized with IV antibiotics within 90 days plus local risk factors, collect nasal **MRSA PCR** and respiratory cultures first and **withhold** broad coverage until organisms are confirmed.
-- **Respiratory viral outbreaks (influenza and COVID-19):** When rapid testing confirms influenza, add **oseltamivir** to antibacterials if pneumonia is present and offer post-exposure prophylaxis to high-risk older contacts. For year-round **COVID-19**, rapid antigen or molecular tests **48 hours apart** confirm most cases; give **nirmatrelvir/ritonavir** (reduces hospitalization and death; check ritonavir drug interactions) within **5 days** of symptom onset (molnupiravir may only shorten time to recovery). **IV remdesivir** over 3 days within **7 days** of diagnosis (minimal or no oxygen requirement) may be considered in nursing-home residents. Once COVID-19 is diagnosed, **stop empiric antibacterials** (minimal benefit, drives resistance). Consider single-dose IV **pemivibart** every 3 months for pre-exposure prophylaxis in moderate-to-severe immunocompromise.
-
-**Common etiologies and empiric treatment of community-acquired pneumonia**
-
-| Patient stratum | Common etiologies | Empiric treatment |
-| --- | --- | --- |
-| **Outpatient — no comorbidities** | *S. pneumoniae*, *M. pneumoniae*, *H. influenzae*, *C. pneumoniae*, respiratory viruses | Amoxicillin, doxycycline, or a macrolide (if local macrolide resistance <20%) |
-| **Outpatient — with comorbidities** (chronic heart, lung, liver, or renal disease; diabetes; alcoholism; malignancy; asplenia) | *S. pneumoniae*, *M. pneumoniae*, *H. influenzae*, *C. pneumoniae*, respiratory viruses | Combination: amoxicillin-clavulanate or cephalosporin plus macrolide or doxycycline; or monotherapy with a respiratory fluoroquinolone (levofloxacin or moxifloxacin) |
-| **Inpatient (non-ICU) — standard** | *S. pneumoniae*, *M. pneumoniae*, *H. influenzae*, *Legionella* spp., aspiration, respiratory viruses | β-lactam plus macrolide, or respiratory fluoroquinolone |
-| **Inpatient (non-ICU) — prior respiratory MRSA or *Pseudomonas* isolate** | Above plus MRSA or *P. aeruginosa* | Obtain nasal MRSA PCR and respiratory culture; add MRSA or antipseudomonal coverage until confirmed |
-| **Inpatient (non-ICU) — hospitalization and IV antibiotics ≤90 d plus local MRSA/*Pseudomonas* risk** | Above plus potential MRSA or *P. aeruginosa* | Obtain nasal MRSA PCR and cultures for MRSA or *Pseudomonas*, but do not treat until organisms are confirmed |
-
-**Loeb minimum criteria to initiate antibiotics for respiratory tract infection in long-term care**
-
-| Clinical presentation | Minimum criteria for starting antibiotics |
-| --- | --- |
-| **High fever** (>38.9 °C / >102 °F) | Respiratory rate >25 breaths/min or productive cough |
-| **Fever** (≤38.9 °C / ≤102 °F, defined as >37.9 °C / >100 °F or >1.5 °C / >2.4 °F over baseline) | Cough plus ≥1 of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
-| **Afebrile with COPD** | New or increased cough and purulent sputum production |
-| **Afebrile without COPD** | New cough with purulent sputum plus respiratory rate >25 breaths/min or delirium |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 539, 544–545</p>
-
-### Prevention of pneumonia and aspiration
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Pneumococcal vaccination** | Sequential **PCV13** followed ≥8 weeks later by **PPSV23** | Single dose of **PCV15, PCV20, or PCV21** for all older adults regardless of prior older vaccines; if only **PCV15** was ever received, give **PPSV23 at least 1 year later** |
-
-- **RSV vaccination:** Three approved **RSV vaccines** are recommended as a single dose for all adults aged **≥75 years** and for adults aged **60–74 years** with risk factors for severe RSV (including nursing-home residents).
-- **COVID-19 vaccination:** Because vaccine protection wanes with immunosenescence and viral antigenic drift, older adults and nursing-home residents should receive a primary series (mRNA or adjuvanted protein vaccine) followed by updated booster doses.
-
-<p class="section-sources">Sources: Ham's 8e, p. 546</p>
-
-### Tuberculosis epidemiology and pathophysiology
-
-- **Community vs nursing-home burden:** Most older-adult TB disease occurs in community-dwelling older adults through reactivation of latent infection acquired earlier in life as cell-mediated immunity wanes; nursing-home residents represent a small proportion (almost **2%** in surveillance data) yet carry the **greatest risk for poor outcomes**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 542–543</p>
-
-### Tuberculosis clinical presentation, diagnosis, and treatment
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Pulmonary vs extrapulmonary TB** | Highlights elevated rates of extrapulmonary, disseminated, miliary, and meningeal TB in older adults | Notes **pulmonary TB** is found most often in older adults, whereas extrapulmonary disease may be seen more often in younger persons |
-| **LTBI screening and prophylaxis regimens** | Reserves geriatric prophylaxis mainly for **≥15 mm TST rise** over negative baseline or high-risk groups; lists 9 mo INH, 4 mo RIF, or 12 wk INH+rifapentine | Recommends considering **LTBI screening and treatment for all older adults**, adding **3 months of daily INH + RIF** alongside weekly INH + rifamycin for 3 mo, daily RIF for 4 mo, or INH alone for **6–9 months** |
-
-- **Diagnostic pitfalls in older adults:** Among older patients with **active TB**, **25%** have a negative TST; a negative TST or IGRA (QuantiFERON-TB Gold Plus or T-SPOT) never excludes active TB in a symptomatic patient. Alongside typical upper-lobe reactivation, chest films may show **lower-lobe infiltrates**, **adenopathy**, and **pleural effusions** that are frequently misinterpreted when suspicion is low.
-- **Specialist consultation:** Consult a TB expert when treating active disease, especially if the patient has prior TB treatment or resided in a region with multidrug-resistant or extensively drug-resistant strains.
-
-<p class="section-sources">Sources: Ham's 8e, p. 546</p>
-
-</div>

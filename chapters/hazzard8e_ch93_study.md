@@ -320,6 +320,379 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 <p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard pp. 1455–1471</a>; dosing: FDA labels (fluorouracil 5% cream, imiquimod 5% cream, Erivedge, Odomzo); melanoma staging and SLNB: Harrison 22e, pp. 603–606, AJCC 8th edition (Gershenwald et al., 2017), MSLT-II (Faries et al., 2017).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-02207f011b9ce911fa8d7efa,mcq-03212a29c6c5136df49162da,mcq-18c32735090147ca21409515">Asked 3x · 2025, 2024, 2023</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Epidemiology and etiology
+
+- **Primary care burden and screening yield:** Over **one-third** of primary care patients present with at least one skin complaint, yet older adults frequently underestimate their skin cancer risk. Dermatologist-initiated **total body skin examination (TBSE)** detects thinner melanomas than patient- or referring-provider-detected lesions and increases detection of both melanoma and squamous cell carcinoma (SCC); one cost-effectiveness study supported screening at least once in adults aged **>50 years**.
+- **TBSE screening recommendations:** The **USPSTF (2023)** found insufficient evidence to judge the net benefit of routine visual skin cancer screening in asymptomatic adults. By contrast, data-driven screening guidelines advise **annual TBSE** for adults aged **35–75 years** with at least one melanoma risk factor (below), as well as patients with prior skin cancers or precancers, organ transplantation or immunosuppressant use, carcinogen exposure (indoor tanning, arsenic), or numerous nevi.
+- **Practical TBSE technique and missed sites:** Inspect overlying skin opportunistically during routine palpation and auscultation under bright natural light or a portable tangential light (penlight or otoscope) to accentuate subtle wrinkling, fluid, and borders, after removing accessories (watches, glasses, hearing aids, toupees) and makeup. <br><br>Always inspect low-exposure areas where delayed diagnosis is devastating: **mucous membranes, anogenital skin, interdigital webs, scalp and hair, nails, and retroauricular neck**. Anogenital examination is especially important in **postmenopausal women** to detect clinically silent **lichen sclerosus** (carries malignant transformation risk) and **vulvovaginal melanoma** (poor prognosis).
+
+**Melanoma risk factors requiring annual total body skin examination (TBSE)**
+
+| Category | Risk factor |
+| --- | --- |
+| **Personal history** | History of melanoma, actinic keratosis, or keratinocytic carcinoma |
+| **Personal history** | *CDKN2A* (or other high-penetrance gene) mutation carrier |
+| **Personal history** | Immunocompromised |
+| **Family history** | Melanoma in one or more family members |
+| **Family history** | Family history suggestive of a hereditary predisposition to melanoma |
+| **Physical features** | Light skin (Fitzpatrick skin types I–III) |
+| **Physical features** | Blond or red hair |
+| **Physical features** | >40 total nevi |
+| **Physical features** | Two or more atypical nevi |
+| **Physical features** | Many freckles |
+| **Physical features** | Severely sun-damaged skin |
+| **UV exposure** | History of blistering or peeling sunburns |
+| **UV exposure** | History of indoor tanning |
+
+*High-penetrance melanoma genes listed in Ham's Table 46.1:* *CDKN2A, CDK4, MITF, BAP1, p14ARF, TERT, POT1, ACD, TERF2IP, BRCA2,* and *PTEN*.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 483–485</p>
+
+### Nonmelanoma skin cancer (keratinocyte carcinoma)
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **High-risk cSCC criteria** | Site-specific size cutoffs: **>5 mm** (mask face, genitalia, hands, feet), **>9 mm** (cheeks, forehead, scalp, neck), **>19 mm** (trunk/limbs except pretibial, ankles) | Per 2024 NCCN guidelines, **any size** on head, neck, hands, feet, pretibial, or anogenital skin is high risk, plus size **>2 cm**, immunosuppression, prior radiotherapy, chronic inflammation, or perineural invasion |
+| **Standard cSCC excision margins** | General **4–10 mm** lateral margins for keratinocyte carcinoma | At least **4 mm** for low-risk and **6 mm** for high-risk cSCC (LOE C); Brodland et al. advise **≥4, ≥6, and ≥9 mm** for high-risk tumors **<1, 1–1.9, and ≥2 cm**; European guidelines advise **6–10 mm** for high- to very-high-risk cSCC |
+| **Late BCC recurrence (>5 years)** | **56%** of BCC recurrences occur ≥5 years after definitive treatment | Quotes a **15.4%** >5-year recurrence rate for BCC vs **5.9%** for SCC (both agree BCC warrants prolonged surveillance beyond 5 years) |
+
+- **Actinic keratosis (AK) epidemiology and high-risk variants:** Global AK prevalence is **14%** (incidence **1.9 per 1,000 person-years**), reaching **≥25%** in fair-skinned adults (higher in men); historical lesion-year progression to cSCC was **0.03%–15%**. **Actinic cheilitis** (grayish-white rough patches on the sun-exposed vermilion lip, usually the lower lip) carries a markedly higher transformation rate to cSCC (**10%–30%**); biopsy or excise if erosions, ulceration, nodularity, or bleeding develop.
+- **Clinical clues favoring cSCC over AK:** Apply the **IDRBEU** mnemonic (**I**nflammation/induration, **D**iameter **>1 cm**, **R**apidly enlarging, **B**leeding, **E**rythema, **U**lceration). Long-standing AKs, confluent/merging AKs **>1 cm²**, and lesions recurring after **>1–2 treatments** (LOE D) also favor biopsy.
+- **AK field therapy and chemoprevention:** **Field-directed therapy** (topical 5-FU, imiquimod, diclofenac, tirbanibulin, or ALA/methyl-5-aminolevulinate photodynamic therapy; all LOE A) is increasingly preferred over isolated cryotherapy to treat subclinical **field cancerization** and reduce recurrence and cSCC progression (LOE B). Pairing cryotherapy with topical field therapy helps hypertrophic AKs (LOE B); enlist caregiver assistance if an older adult cannot see or reach the area to apply creams consistently. <br><br>In an RCT, **5-FU 5%** outperformed imiquimod, methyl-5-aminolevulinate PDT, and ingenol mebutate; **tirbanibulin** improved convenience and quality of life in a prospective face/scalp cohort (head-to-head trial vs 5-FU lacking). **Avoid topical tretinoin monotherapy** (LOE X: failed to prevent skin cancer and was associated with higher all-cause mortality in an RCT). <br><br>**Nicotinamide** and **acitretin** are chemoprevention options, though optimal selection for immunocompetent versus immunosuppressed patients remains uncertain. Weigh life expectancy and care goals before aggressively treating a few AKs in patients without prior skin cancer.
+
+<figure><img src="hams8e_ch46_figure-46-17_7e5137e0.webp" alt="Figure 46.17"><figcaption>Actinic keratoses presenting as pink, gritty, scaly papules on sun-exposed skin (Ham's 8e, Fig. 46.17, p. 497)</figcaption></figure>
+
+- **cSCC drug triggers, mimics, and staging:** Beyond UV and immunosuppression, Ham's notes cSCC associations with long-term **voriconazole** in transplant recipients, **vemurafenib**, **TNF antagonists**, **hydrochlorothiazide**, and chronic inflammatory dermatoses (**lichen planus, lichen sclerosus**). <br><br>Key mimics include **chondrodermatitis nodularis helicis** (tender pressure-related nodule/ulcer on sun-damaged helical/antihelical ear rim), pyoderma gangrenosum, nummular eczema, lichen planus, and benign lichenoid keratosis. <br><br>Among cSCC staging systems, the **Brigham and Women's Hospital (BWH)** system outperformed AJCC (whose 2018 update applies only to head and neck cSCC) and UICC in predicting nodal metastasis and disease-specific death while limiting overstaging of low-risk tumors.
+
+<figure><img src="hams8e_ch46_figure-46-20_88422662.webp" alt="Figure 46.20"><figcaption>Chondrodermatitis nodularis helicis: tender nodule/ulcer on the helical rim of the ear mimicking squamous cell carcinoma (Ham's 8e, Fig. 46.20, p. 500)</figcaption></figure>
+
+**Cutaneous squamous cell carcinoma tumor (T) staging systems (AJCC, UICC, and BWH)**
+
+| Staging system | Stage | Definition |
+| --- | --- | --- |
+| **AJCC** | **T1** | Tumor ≤2 cm in greatest dimension with <2 AJCC high-risk factors |
+| **AJCC** | **T2** | Tumor >2 cm in greatest dimension or with ≥2 AJCC high-risk factors |
+| **AJCC** | **T3** | Tumor with invasion of orbit, maxilla, mandible, or temporal bones |
+| **AJCC** | **T4** | Tumor with invasion of other bones or direct perineural invasion of skull base |
+| **UICC** | **T1** | Tumor ≤2 cm in greatest dimension |
+| **UICC** | **T2** | Tumor >2 cm in greatest dimension |
+| **UICC** | **T3** | Tumor with invasion of deep structures (muscle, cartilage, non-axial bone, orbit) |
+| **UICC** | **T4** | Tumor with invasion of axial skeleton or direct perineural invasion of skull base |
+| **BWH** | **T1** | 0 BWH high-risk factors |
+| **BWH** | **T2a** | 1 BWH high-risk factor |
+| **BWH** | **T2b** | 2–3 BWH high-risk factors |
+| **BWH** | **T3** | ≥4 BWH high-risk factors or bone invasion |
+
+*High-risk factor definitions (Ham's Table 46.5):* **AJCC** factors are Breslow thickness >2 mm, Clark level ≥IV, perineural invasion, primary site ear, primary site non-hair-bearing lip, or poor differentiation. **BWH** factors are diameter ≥2 cm, poor differentiation, perineural invasion ≥0.1 mm, and invasion beyond subcutaneous fat (bone invasion automatically upgrades to T3).
+
+- **cSCC and keratoacanthoma therapy nuances:** For epidermally limited **SCC in situ (Bowen disease)**, off-label nonsurgical options—aggressive cryotherapy, topical imiquimod, or topical 5-FU (all LOE C)—yield cure rates **≤70%** and should be used selectively. <br><br>Per 2024 NCCN guidelines, consider **neoadjuvant cemiplimab** for cSCC with rapid growth, in-transit metastasis, lymphovascular invasion, marginal resectability, or when surgery alone is unlikely to cure or would cause severe functional impairment. <br><br>**Multiple or eruptive keratoacanthomas** can occur as a cutaneous adverse event of **PD-1/PD-L1 inhibitors** (pembrolizumab, nivolumab) and are usually managed with topical/intralesional steroids, excision, or cryotherapy **without discontinuing** immunotherapy.
+- **BCC risk patterns and treatment details:** Lifetime BCC risk nears **40%** in fair-skinned adults; some studies suggest **intermittent sun exposure** (similar to melanoma) poses a greater BCC risk than chronic regular sun exposure (more closely tied to cSCC). <br><br>For low-risk superficial BCC, **topical imiquimod** is the preferred nonsurgical option (LOE A), alongside topical 5-FU, PDT (LOE B), and cryotherapy (LOE B). Reserve **curettage and electrodesiccation (C&E)** (LOE D) strictly for low-risk BCC in **areas lacking terminal hair** (avoid scalp, pubic, axillary, and beard skin where tumor tracks along follicles), without subcutaneous involvement during the procedure, and without high-risk histology. <br><br>**Radiotherapy** (LOE C) is **contraindicated** in BCC-predisposing genetic syndromes (e.g., **basal cell nevus syndrome**) and connective tissue diseases (e.g., **scleroderma**). **Cemiplimab** (LOE B) is approved for locally advanced or metastatic BCC after Hedgehog inhibitor progression, **no objective response after 9 months**, or HHI intolerance.
+
+<figure><img src="hams8e_ch46_figure-46-22_6c7abbbe.webp" alt="Figure 46.22"><figcaption>Basal cell carcinoma showing a pearly nodule with prominently dilated vessels (Ham's 8e, Fig. 46.22, p. 503)</figcaption></figure>
+
+**Mohs micrographic surgery overview**
+
+| Aspect | Clinical details |
+| --- | --- |
+| **Role** | In-office surgical technique achieving low recurrence rates while sparing normal tissue (preferred for high-risk, poorly demarcated, recurrent, or critical-site tumors; LOE D for cSCC, LOE B for BCC) |
+| **Technique** | Sequential removal of tissue discs with specialized frozen histologic sectioning allowing complete margin examination, repeated until tumor-free |
+| **Wound closure** | Secondary intention, intermediate closure, skin flap, or skin graft |
+| **Patient selection** | Guided by American Academy of Dermatology appropriate use criteria |
+
+**Prevention and surveillance of nonmelanoma skin cancers**
+
+| Domain | Recommendation and evidence |
+| --- | --- |
+| **Sun protection** | Primary and secondary prevention with protective clothing, hats, or broad-spectrum (UVA + UVB) sunscreen **SPF ≥30** (LOE D) |
+| **Sunscreen reapplication & SPF** | Reapply every **2 hours** (especially after swimming or sweating; LOE D); split-face beach and high-altitude skiing studies showed **SPF 100** outperformed **SPF 50** against real-world sunburn |
+| **General NMSC surveillance** | NCCN guidelines recommend skin exams at least every **6–12 months** after treated NMSC to detect recurrences and new primaries |
+| **Localized cSCC surveillance** | Every **3–12 months** for the first **2 years** (**3–6 months** if high risk), then every **6–12 months** for **3 years**, then **annually for life** |
+| **Recurrence timing** | **70%–80%** of cSCC recurrences occur in the first **2 years** and ~**95%** within **5 years**; BCC shows higher recurrence beyond 5 years (**15.4%** vs **5.9%** for cSCC), justifying prolonged monitoring |
+| **Oral chemoprevention** | In patients with **≥2 prior BCCs**, oral **nicotinamide (niacinamide) 500 mg twice daily** lowers subsequent NMSC risk (LOE B; distinct from niacin) |
+| **Topical chemoprevention** | In patients with prior AKs and NMSCs, **topical 5-fluorouracil** reduced subsequent NMSC risk in a clinical study |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 489–493, 497, 500, 503</p>
+
+### Melanoma
+
+- **ABCDEF ("ugly duckling") accuracy and limits:** In a general-population comparison with the ABCDE rule, the **ugly duckling (UD)** sign showed similar sensitivity but **significantly higher specificity and accuracy** for melanoma. Teaching them together as the **ABCDEF rule** (**F = "funny looking"**) strengthens patient education, though both approaches can miss **amelanotic melanoma**, misclassify **seborrheic keratoses**, and do not apply to nonpigmented skin cancers.
+- **Noninvasive diagnostic and monitoring tools:** **Dermoscopy** (polarized magnifying lens) extends visual accuracy but is operator-dependent; **confocal microscopy** remains limited by cost and technology. Consensus guidelines recommend **total body photography (TBP)** for patients with **FAMMM (dysplastic nevus) syndrome** or **>50 nevi** combined with multiple melanomas, amelanotic melanoma, multiple pink/atypical nevi, or hereditary melanoma predisposition. **Serial digital dermoscopic imaging (SDDI)** requires specialized training and helps monitor pigmented lesions and diagnose keratinocytic cancers.
+- **Disparities in skin of color:** Melanoma incidence is rising among Hispanic adults, and men with skin of color experience lower overall melanoma survival than White men, highlighting a preventive education and screening gap across darker phototypes.
+
+<figure><img src="hams8e_ch46_figure-46-2_3a054a5e.webp" alt="Figure 46.2"><figcaption>Melanoma demonstrating features applicable to the ABCDE rule (Ham's 8e, Fig. 46.2, p. 485)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 484–485</p>
+
+### Four-point dermatologic description
+
+- **Structured skin exam framework:** Describe every rash or lesion across four equally weighted points to build a differential diagnosis, triage urgency, and communicate with dermatology: **(1) anatomic location(s)** (including spared zones—e.g., photosensitizing drug eruptions sparing palms and soles), **(2) configuration**, **(3) primary lesion and color**, and **(4) secondary change** (when present). Always search for an **intact, unmanipulated primary lesion**; biopsying excoriated, self-medicated, friable, or fleeting lesions has low diagnostic yield.
+
+**Examples of lesion configurations**
+
+| Configuration | Description | Clinical examples |
+| --- | --- | --- |
+| **Annular** | Ringlike | Tinea corporis, granuloma annulare, porokeratosis, erythema migrans (Lyme disease: expanding red spot forming circular/oval rash with central clearing) |
+| **Dermatomal (zosteriform)** | Confined to a dermatome, stopping abruptly at the midline | Herpes zoster |
+| **Grouped** | Clustered lesions | Herpes simplex, cutaneous candidiasis (clustered pustules with peripheral satellite lesions) |
+| **Linear** | Arranged in a line, suggesting an external cause | Contact dermatitis, scabies burrows, molluscum contagiosum (linear viral spread along damaged skin), Koebnerization (isomorphic response) of lichen planus after trauma |
+| **Reticular** | Netlike or meshlike, suggesting cutaneous vascular involvement | Livedo reticularis, livedoid vasculopathy, erythema ab igne (red-brown patch from heating pad exposure) |
+
+<figure><img src="hams8e_ch46_figure-46-3_a59a0cb3.webp" alt="Figure 46.3"><figcaption>Granuloma annulare with a ring-like (annular) plaque (Ham's 8e, Fig. 46.3, p. 485)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-32_34e30863.webp" alt="Figure 46.32"><figcaption>Herpes zoster showing dermatomal papules, vesicles, and erosions stopping abruptly at the facial midline (Ham's 8e, Fig. 46.32, p. 508)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-6_51ddf867.webp" alt="Figure 46.6"><figcaption>Livedo reticularis displaying a meshlike (reticular) configuration of purpura over the cutaneous vascular network (Ham's 8e, Fig. 46.6, p. 489)</figcaption></figure>
+
+**Examples of primary lesions**
+
+| Primary lesion | Description | Clinical examples |
+| --- | --- | --- |
+| **Macule (<1 cm) or patch (>1 cm)** | Flat (nonpalpable), circumscribed, differing in color from surrounding skin | Idiopathic guttate hypomelanosis, lentigo |
+| **Nodule / tumor** | Deep-seated, indurated lesion in dermis and/or subcutis (subsurface or exophytic) | Epidermal cyst, lipoma, squamous cell carcinoma, basal cell carcinoma |
+| **Papule (<1 cm) or plaque (>1 cm)** | Elevated lesion from epidermal thickening and/or dermal cells or deposits | Nevus, cherry angioma, seborrheic keratosis, lichen planus, psoriasis, sebaceous hyperplasia |
+| **Petechiae (<4 mm), purpura (4–10 mm), or ecchymosis (>1 cm)** | Nonblanchable red-purple lesions indicating extravasated erythrocytes | Vasculitis, solar purpura from chronic sun damage, systemic amyloidosis |
+| **Pustule (usually <1 cm)** | Elevated, circumscribed lesion filled with purulent fluid | Folliculitis, rosacea, candidiasis, generalized pustular psoriasis, impetigo herpetiformis, acute generalized exanthematous pustulosis (AGEP) |
+| **Telangiectasia** | Prominent, dilated superficial arteriole, venule, or capillary (often spidery) | Spider telangiectasia, rosacea, basal cell carcinoma, skin atrophy, poikiloderma, necrobiosis lipoidica |
+| **Vesicle (<1 cm) or bulla (>1 cm)** | Elevated, circumscribed lesion filled with clear, serous, or hemorrhagic fluid | Bullous pemphigoid, herpes zoster, herpes simplex, bullous tinea pedis, acute allergic contact dermatitis, bullous arthropod bite |
+| **Wheal / urticaria** | Pink-white (pale center, erythematous rim), blanchable, pruritic, transient dermal edema | Acute/chronic urticaria, urticarial vasculitis, arthropod bite, Schnitzler syndrome (IgM monoclonal gammopathy), serum sickness |
+
+<figure><img src="hams8e_ch46_figure-46-7_bed31e24.webp" alt="Figure 46.7"><figcaption>Idiopathic guttate hypomelanosis: multiple small, white, circular macules symmetrically distributed on sun-exposed limbs (Ham's 8e, Fig. 46.7, p. 490)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-11_feb478e9.webp" alt="Figure 46.11"><figcaption>Serum sickness with multiple annular, edematous coalescing urticarial plaques (Ham's 8e, Fig. 46.11, p. 493)</figcaption></figure>
+
+**Examples of secondary changes**
+
+| Secondary change | Description | Clinical examples |
+| --- | --- | --- |
+| **Crust** | Dried serum, blood, or pus on the skin surface | Impetigo, late phase of herpes zoster or herpes simplex |
+| **Scale** | Accumulated stratum corneum from increased proliferation and/or delayed desquamation | Eczema, psoriasis |
+| **Fissure** | Linear, often painful cleft from marked dryness and skin thickening | Angular cheilitis, hand dermatitis |
+| **Excoriation** | Linear or punctate abraded skin from external injury (e.g., scratching) | Scabies, uremic pruritus, prurigo nodularis |
+| **Erosion / ulcer** | Partial-thickness (erosion) or full-thickness (ulcer) epidermal loss (deeper ulcers involve dermis/subcutis) | Venous stasis ulcer, pemphigus foliaceus, pressure ulcer, Behçet disease |
+| **Infarct** | Tissue ischemia appearing gray-white, purple, or black | Dry gangrene (e.g., peripheral artery disease) |
+| **Atrophy** | Epidermal thinning (wrinkled, shiny skin) or dermal collagen/elastin loss (depressed skin) | Striae distensae, lichen sclerosus et atrophicus |
+| **Lichenification** | Accentuated skin markings from chronic rubbing or scratching | Lichen simplex chronicus |
+| **Necrosis** | Dead cutaneous tissue | Eschar, dry gangrene |
+
+<figure><img src="hams8e_ch46_figure-46-14_4ea8c701.webp" alt="Figure 46.14"><figcaption>Eschar illustrating cutaneous necrosis as a secondary change (Ham's 8e, Fig. 46.14, p. 496)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 485–487, 489–490, 493, 496, 508</p>
+
+### Benign cutaneous lesions
+
+- **Seborrheic keratoses (SKs):** Common, benign epidermal hyperplasias linked to *FGFR3* mutations and sun exposure (not premalignant) that appear from the third decade onward as yellow, brown, or black waxy, "stuck-on" plaques (sometimes warty). Distinctive variants include **dermatosis papulosa nigra** (small flat-wart-like papules on bilateral cheeks in skin of color) and **stucco keratoses** (white, warty, scaly papules on ankles and legs). Reassurance suffices for asymptomatic lesions; irritated lesions can be treated with **liquid nitrogen cryotherapy** or **shave removal** (LOE D).
+- **Sign of Leser–Trélat and pseudo–Leser–Trélat:** Sudden eruptive SKs have been associated with colon, breast, and gastric adenocarcinomas as well as renal, hepatic, and pancreatic cancers; treating the underlying malignancy resolves roughly **50%** of associated SKs. However, **three case-control studies** suggest most eruptive SKs are not linked to occult malignancy and do not justify aggressive testing without other concerning review-of-systems findings. **Pseudo–Leser–Trélat sign** (inflammation of preexisting SKs) can be triggered by chemotherapy (**cytarabine, docetaxel, gemcitabine**) or **PD-1 inhibitors** (**nivolumab**).
+
+<figure><img src="hams8e_ch46_figure-46-15_a8c41f9d.webp" alt="Figure 46.15"><figcaption>Seborrheic keratosis: uniform, hyperkeratotic pigmented plaque with a clear border and classic stuck-on appearance (Ham's 8e, Fig. 46.15, p. 497)</figcaption></figure>
+
+- **Sebaceous hyperplasia:** Idiopathic benign sebaceous gland overgrowth presenting as yellow-to-flesh-colored facial papules with central umbilication (**cyclosporine** can induce diffuse lesions). Normal anatomic counterparts include **Fordyce spots** (vermilion lips/buccal mucosa), **meibomian glands** (eyelids), **Montgomery tubercles** (areola), and **Tyson glands** (glans penis/clitoris). Differentiate from nodular BCC (pearlier/pink with arborizing vessels), fibrous papule/angiofibroma, sebaceous adenoma/carcinoma (much larger), and milium (whiter, dome-shaped). Usually no treatment is needed; options include electrodesiccation, serial liquid nitrogen, or topical retinoids (LOE C).
+
+<figure><img src="hams8e_ch46_figure-46-9_3c0f9e07.webp" alt="Figure 46.9"><figcaption>Sebaceous hyperplasia: small yellow-to-flesh-colored papules with central dells on the forehead that can mimic basal cell carcinoma when pink (Ham's 8e, Fig. 46.9, p. 492)</figcaption></figure>
+
+- **Dermatofibroma (benign fibrohistiocytoma):** Firm, pink-brown dome papules—most often on the lower extremities—showing a characteristic **"dimple sign"** on lateral squeezing; histology resembles scar, suggesting prior minor trauma. Differentiate from irritated nevus, melanoma, and **dermatofibrosarcoma protuberans** (uncommon dermal neoplasm with high local recurrence but low metastatic risk). <br><br>Symptomatic lesions can be excised, injected with intralesional triamcinolone acetonide, treated with ultrapotent topical steroids (LOE D), or frozen with liquid nitrogen (LOE C), though deep dermal spread allows recurrence. <br><br>**Multiple eruptive dermatofibromas (MEDF)** are associated with immune dysfunction (**SLE, HIV**, other autoimmune disorders) and can precede their diagnosis.
+
+<figure><img src="hams8e_ch46_figure-46-16_a3a91b75.webp" alt="Figure 46.16"><figcaption>Dermatofibroma: brown papule showing a classic dimple sign upon lateral squeezing (Ham's 8e, Fig. 46.16, p. 497)</figcaption></figure>
+
+**Liquid nitrogen (cryotherapy) clinical pearls**
+
+| Aspect | Practical guidance |
+| --- | --- |
+| **Indications** | Benign irritated lesions (e.g., SKs) and potentially premalignant nonpigmented lesions (e.g., AKs) |
+| **Patient expectations** | Warn about immediate stinging, redness, and swelling; scabbing or sore formation over days to weeks before shedding; possible need for repeat treatment |
+| **Post-procedure care** | Apply unscented petrolatum jelly until healed; avoid scratching, shaving, or scrubbing the site |
+| **Freezing endpoint** | Freeze until a **1- to 2-mm white rim** surrounds the lesion (freeze time varies with thickness, size, and site) |
+| **Safety shielding** | Shield adjacent critical structures (especially eyes) |
+| **Cycles and delivery** | Apply safely via canister spray gun or cotton-tipped applicator; allow white discoloration to fade, then perform a **second freeze cycle** to reduce recurrence |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 486, 488, 492, 497</p>
+
+### Pruritus in older adults
+
+- **Bedside framework:** Divide chronic pruritus into **itch with rash** (intact primary lesions—urticaria, dermatitis, folliculitis, bullous pemphigoid, scabies) versus **itch without rash** (most commonly **xerosis**, or systemic, neuropathic, drug-induced, or psychiatric causes). **Subacute-to-chronic generalized severe pruritus without rash that awakens the patient** warrants evaluation for occult **lymphoma or hematologic malignancy**.
+- **Antihistamines and Beers Criteria:** Oral H1 antihistamines are widely tried first-line for safety and cost, but RCTs have **not** proven efficacy outside **urticaria**; they rarely help **uremic, cholestatic, or paraneoplastic itch**. Avoid first-generation sedating antihistamines (chlorpheniramine, dimenhydrinate, doxylamine, hydroxyzine) and **doxepin** in older adults (Beers Criteria: cognitive impairment, delirium, falls); among listed antihistamines, **loratadine** is the least sedating.
+- **Targeted systemic, topical, and light therapies:**
+  - **Gabapentin and pregabalin:** Effective for severe chronic **uremic** and **neuropathic** itch refractory to conservative care (monitor for drowsiness, weight gain, ataxia, peripheral edema, blurred vision, and constipation).
+  - **SSRIs (LOE A for paraneoplastic itch):** In one RCT, **paroxetine 20 mg daily for 7 days** reduced paraneoplastic itch severity by **50%**.
+  - **Naltrexone:** Relieves **cholestatic pruritus** by dampening elevated central opioidergic tone.
+  - **Topical cautions:** **Avoid topical corticosteroids when no visible inflammatory rash is present** (LOE D; prolonged potent steroids degrade the skin barrier and cause telangiectasia and senile purpura). **Topical 5% doxepin cream** is costly, frequently induces contact dermatitis, and risks systemic adverse effects over large areas.
+  - **Narrowband UVB phototherapy:** Recommended for generalized pruritus in older adults when systemic medications are contraindicated (LOE D).
+
+<figure><img src="hams8e_ch46_figure-46-5_913fb538.webp" alt="Figure 46.5"><figcaption>Scabies burrows presenting as intensely pruritic linear scaly papules (Ham's 8e, Fig. 46.5, p. 488)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-10_8e1f4573.webp" alt="Figure 46.10"><figcaption>Bullous pemphigoid with pruritic tense bullae on the torso and extremities (Ham's 8e, Fig. 46.10, p. 492)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-24_8b027bc6.webp" alt="Figure 46.24"><figcaption>Suggested diagnostic work-up and treatment algorithm for chronic pruritus in older adults (Ham's 8e, Fig. 46.24, p. 506)</figcaption></figure>
+
+**Causes of pruritus in older adults and management options**
+
+| Causative factor | Primary lesions usually present | Key clinical features and management |
+| --- | --- | --- |
+| **Cutaneous diseases** (atopic/seborrheic/contact dermatitis, psoriasis, urticaria, bullous pemphigoid) | Yes | Avoid sensitizers (Balsam of Peru, lanolin, topical antibiotics); use topical steroids for active inflammation (avoid prolonged use on postinflammatory hyperpigmentation); refer for patch testing if contact dermatitis suspected; bullous pemphigoid may be linked to drugs (biologics, cancer immunotherapies) or neurologic disease (e.g., stroke) and requires dermatology biopsy plus tissue-bound/circulating autoantibodies |
+| **Xerosis (dry skin)** | Visible or accentuated skin lines | Driven by reduced sebum and impaired barrier (increased transepidermal water loss); follow dry skin care regimen below |
+| **Infection (tinea) or infestations (scabies, pediculosis)** | Yes | Ask about clustering (e.g., nursing home); inspect folds for scabies burrows or genital nodules and hair for lice/nits; confirm via KOH prep (tinea) or mineral oil scraping (scabies); treat close contacts for scabies/lice |
+| **Chronic kidney disease** | No | Check renal function; may not respond to dialysis; emollients first-line (LOE C), **gabapentin 100–300 mg post-dialysis** (LOE B), and kidney transplantation most effective when eligible (LOE D) |
+| **Hepatobiliary disease** | No | Cholestatic itch often starts on palms/soles (may generalize) and is more common in intrahepatic than extrahepatic cholestasis; stepwise therapy starts with **cholestyramine**, then **naltrexone, rifampicin, sertraline, or bezafibrate** (LOE D); emerging options include IBAT inhibitors and PPAR agonists; intractable itch may justify liver transplant evaluation |
+| **Thyroid disorders** | No (or Yes if with chronic urticaria) | Both hyper- and hypothyroidism cause pruritus; **Hashimoto thyroiditis** is reported in up to **30%** of chronic urticaria cases |
+| **Polycythemia vera** | No | **Aquagenic pruritus** triggered by water at any temperature or sudden temperature shifts (itching, tingling, burning, pricking); options include phlebotomy, antidepressants, antihistamines, phototherapy, interferon-α, myelosuppression, and targeted pathway agents |
+| **Iron-deficiency anemia** | No | Alters skin barrier/biophysics, nerve irritation, and itch mediators (serotonin, opioids, neurotrophins); check **CBC and iron studies** in chronic generalized pruritus without primary lesions |
+| **Paraneoplastic itch** (e.g., Hodgkin lymphoma, solid tumors) | No or Yes (e.g., erythroderma, acanthosis nigricans, dermatomyositis) | Lymphoma itch can precede other symptoms by weeks to months; differentiate from cancer-drug pruritus; options include **SSRIs, mirtazapine, gabapentin, thalidomide, aprepitant**, intranasal **butorphanol** (off-label in non-Hodgkin lymphoma; LOE C), and **dupilumab** (safe/effective in selected malignancy-associated intractable itch) |
+| **Drug-induced pruritus** (statins, CCBs, HCTZ, ACEIs, opioids, macrolides, penicillins, chemotherapy) | No | Review medication history and stop culprit if possible; localized or generalized, acute (<6 weeks) or chronic (>6 weeks); may resolve quickly or persist months to years after withdrawal |
+| **Postherpetic neuralgia** | Yes (prior rash) | Burning neuropathic pain with possible itch, anesthesia, hyperesthesia, or allodynia; first-line therapies include **TCAs** (amitriptyline, nortriptyline, desipramine; LOE A—caution for anticholinergic, cardiac, cognitive AEs), **gabapentin/pregabalin** (LOE A), **lidocaine 5% patch** (LOE D), or **capsaicin cream** (LOE A) |
+| **Brachioradial pruritus** | No | Proximal forearm in **C5–C6** distribution over brachioradialis (unilateral, bilateral, or spreading to shoulders/back/chest), often **UV-triggered**; treat with **gabapentin or pregabalin** (topical steroids and antihistamines usually fail) |
+| **Notalgia paresthetica** | No | Interscapular/back **T2–T6** dermatomal itch with postinflammatory hyperpigmentation or lichenification from chronic rubbing, ± pain/paresthesia/numbness; **topical capsaicin** (LOE C) is the most effective option |
+| **Psychiatric disorders** (somatoform, dissociative, schizophrenia, adjustment disorder, delusional parasitosis, dermatitis artefacta) | No (secondary self-inflicted lesions only) | Diagnosis of exclusion; delusional parasitosis presents with crawling sensations and collected "evidence" particles; distinguish somatized depression from chronic itch causing depression; arrange psychiatric or combined care |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 488, 492–496, 506</p>
+
+### Eczematous dermatoses and topical steroids
+
+- **Morphology and pathophysiology:** Eczema reflects epidermal spongiosis (edema) rather than dermal inflammation. Acute flares produce oozing seropapules or lateral-finger vesicles often misdiagnosed as infection or warts; chronic disease presents as dry scaly patches, **lichenification**, and painful **fissures**.
+- **Stasis dermatitis and lipodermatosclerosis:** Venous insufficiency (incompetence, prior DVT, saphenous vein harvest) causes stasis dermatitis and chronic subcutaneous panniculitis (**lipodermatosclerosis**). Acute lipodermatosclerosis causes pain, warmth, redness, and tenderness that frequently mimic **bilateral leg cellulitis**, leading to unnecessary antibiotics and hospitalization. <br><br>Combine leg elevation, compression stockings, weight loss, and smoking cessation with acute-phase options such as NSAIDs, anabolic steroid derivatives (**danazol, oxandrolone**), intralesional triamcinolone, or **capsaicin transdermal patches** for neuropathic pain (LOE D; pentoxifylline, hydroxychloroquine [LOE C], and colchicine have uncertain efficacy).
+- **Nummular, contact, and autosensitization dermatitis:**
+  - **Nummular (discoid) eczema:** Coin-shaped red scaly plaques on extremities lacking psoriasis's silvery scale and extensor bias; distinguish from "refractory" tinea corporis with a **KOH scraping**. Ask about metal contact (**nickel, cobalt, chromates**—belt buckles, jean studs).
+  - **Contact dermatitis:** Well-demarcated geometric or linear rashes (irritant or type IV allergic). Older adults and stasis-dermatitis patients self-medicating show high allergic sensitization to **neomycin** and **fragrance mixes**; eyelid dermatitis stems from eye drops, nail cosmetics, shaving cream, and hair products, while airborne allergens mimic photodistributed rashes. Complete allergen avoidance is essential because **a single exposure can sustain a flare >1 month**; refer for **skin patch testing** (not prick/scratch testing).
+  - **Autoeczematization ("id" reaction):** Symmetric eczematous papules/plaques on upper extremities or torso distant from chronic primary inflammation (classically chronic tinea pedis, severe contact dermatitis, or stasis dermatitis).
+- **Red-flag eczema mimics requiring biopsy:** Exclude **cutaneous T-cell lymphoma** (especially on sun-protected buttocks/torso with negative KOH), **scabies**, early **SCC/BCC**, **tinea**, eczematous drug eruptions (**calcium channel blockers, thiazides**), and **extramammary Paget disease (EMPD)**. **EMPD** is a recurrent, potentially metastatic malignancy on genital/perianal skin presenting as slowly expanding, sharply bordered plaques with erosions and white scale (**"strawberries and cream"** appearance); misdiagnosis as eczema, psoriasis, or candidiasis averages a **~2-year delay**. **Biopsy** any persistent genital or perianal eczema-like lesion failing a **4–6-week** topical trial.
+- **Core treatment principles:** Pair dry skin care (below) with short courses of **topical corticosteroids** (LOE D) or **calcineurin inhibitors** (tacrolimus, pimecrolimus; LOE D). For acute, severe, widespread dermatitis, a short course of **systemic corticosteroids (0.5–1 mg/kg/day for 3–4 weeks)** may be considered when benefits outweigh risks (LOE D; not sustainable for chronic eczema). Unproven dietary restrictions and water softeners have uncertain value.
+
+<figure><img src="hams8e_ch46_figure-46-25_24665f02.webp" alt="Figure 46.25"><figcaption>Acute allergic contact dermatitis to povidone iodine with oozing papules and vesicles that can mimic infection (Ham's 8e, Fig. 46.25, p. 507)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-4_f74b92dd.webp" alt="Figure 46.4"><figcaption>Contact dermatitis from poison oak showing linearly arranged succulent papules and vesicles (Ham's 8e, Fig. 46.4, p. 488)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-26_f9702b47.webp" alt="Figure 46.26"><figcaption>Hand eczema presenting with vesicles along the lateral fingers, which can mimic infection or warts (Ham's 8e, Fig. 46.26, p. 507)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-27_e6491ad4.webp" alt="Figure 46.27"><figcaption>Chronic eczema with dry scaly patches evolving into thickened lichenified plaques (Ham's 8e, Fig. 46.27, p. 507)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-12_5c64128e.webp" alt="Figure 46.12"><figcaption>Honey-crusted impetiginized eczema (Ham's 8e, Fig. 46.12, p. 493)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-28_23e9995a.webp" alt="Figure 46.28"><figcaption>Stasis dermatitis with ill-defined lower-extremity erythema and relative hair loss mimicking bilateral leg cellulitis (Ham's 8e, Fig. 46.28, p. 507)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-19_6a555800.webp" alt="Figure 46.19"><figcaption>Nummular eczema: scaly, red, coin-shaped plaque favoring lower extremities without silvery scale or extensor bias (Ham's 8e, Fig. 46.19, p. 499)</figcaption></figure>
+
+<figure><img src="hams8e_ch46_figure-46-13_2aebba0d.webp" alt="Figure 46.13"><figcaption>Topical steroid-induced skin atrophy and ulceration from a commonly prescribed antifungal/steroid combination (Ham's 8e, Fig. 46.13, p. 496)</figcaption></figure>
+
+**Dry skin care recommendations (LOE = D)**
+
+| Measure | Practical recommendation |
+| --- | --- |
+| **Soaps and fragrances** | Avoid non-sensitive-skin soaps and bubble baths; choose **unfragranced** products rather than "unscented" ones (unscented products often contain neutralizing fragrances that trigger contact dermatitis) |
+| **Chemical irritants** | Wear protective gloves when doing household chores |
+| **Emollient timing & vehicle** | Apply **cream or ointment** emollients before the skin dries (**within 3 minutes** of bathing); lotions are less effective |
+| **Bathing technique** | Avoid abrasive scrubbing, hot water, long baths, and excessive bathing; cleanse mainly hair-bearing or visibly soiled areas rather than lathering the entire body |
+| **Indoor humidity** | Consider a humidifier set to approximately **50%** humidity in dry climates |
+
+**Choosing potency and vehicle of topical anti-inflammatory medications**
+
+| Factor | Prescribing pearl |
+| --- | --- |
+| **Anatomic site: acral** | Palms/soles absorb poorly and tolerate **mid- to high-potency** steroids |
+| **Anatomic site: face & folds** | Facial and intertriginous skin carry high atrophy risk; use **low-potency** steroids |
+| **Anatomic site: hair-bearing** | Prefer gels, lotions, shampoos, oils, or foams over ointments and creams |
+| **Patient preference** | Adherence guides vehicle selection (e.g., avoid greasy ointments if the patient will not apply them) |
+| **Thickened, scaly skin** | Poor penetration requires a **high-potency** steroid molecule |
+| **Severely inflamed, lichenified, or eroded skin** | Consider occluding the steroid under moistened dressings or plastic wrap for up to several hours as tolerated to boost penetration |
+| **Alcohol-based vehicles** | Solutions tend to sting and irritate open or inflamed skin |
+| **Ointment vehicles** | More potent than other vehicles containing the same steroid molecule |
+| **Propylene glycol** | Common excipient in topical agents that can trigger irritant contact dermatitis |
+
+*Steroid potency examples (Ham's Table 46.7):* **High-potency:** clobetasol 0.05%, halobetasol 0.05%, betamethasone dipropionate 0.05%, fluocinonide 0.05%. **Mid-potency:** triamcinolone 0.1%, betamethasone valerate 0.1%, fluocinolone propionate 0.05%. **Low-potency:** hydrocortisone butyrate 0.1%, hydrocortisone 2.5%, desonide 0.05%.
+
+**Estimating topical medication quantity (fingertip units)**
+
+| Body site to cover | Fingertip units (FTU) | Grams needed for BID application × 2 weeks |
+| --- | --- | --- |
+| **One entire hand** | 1 | 14 g |
+| **One entire foot** | 2 | 28 g |
+| **Neck and face** | 2.5 | 35 g |
+| **One entire arm** | 3 | 42 g |
+| **One entire leg** | 6 | 84 g |
+| **Torso (anterior or posterior only)** | 7 | 98 g |
+
+*Definition:* Assuming an ~0.1-mm layer, **1 fingertip unit (FTU)** is a strip of medication dispensed along the volar index finger from the distal interphalangeal joint to the fingertip.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 488, 493, 496–499, 507</p>
+
+### Grover disease, seborrheic dermatitis, and rosacea
+
+- **Grover disease (transient acantholytic dermatosis):** Recrudescent, pruritic, pink-to-brown papulovesicular torso eruption classically affecting middle-aged or older men and worsening with warmth (though it also occurs in women and cool settings). Predispositions include malignancy, chemotherapy (**docetaxel**), febrile illness, prolonged bed rest, **BRAF inhibitors** (vemurafenib, dabrafenib), and **immune checkpoint inhibitors** (ipilimumab, nivolumab). Differentiate from folliculitis and truncal seborrheic dermatitis. <br><br>Advise avoiding excess heat and sweating (LOE D); OTC **menthol-containing lotions** are the safest first-line option (author opinion), escalating to **medium-potency topical steroids**, or **low-dose oral isotretinoin** for recalcitrant cases (LOE C).
+
+<figure><img src="hams8e_ch46_figure-46-29_fa859daa.webp" alt="Figure 46.29"><figcaption>Grover disease presenting as pruritic red papules on the back that worsen with heat (Ham's 8e, Fig. 46.29, p. 507)</figcaption></figure>
+
+- **Seborrheic dermatitis:** Relapsing, pruritic, greasy, scaly, poorly demarcated patches on scalp, eyebrows, glabella, nasolabial folds, external auditory canal, retroauricular neck, central chest, and axilla (~**10%** general prevalence; elevated in **neurologic disorders** and present in **85%–95%** of advanced **HIV**, often emerging when **CD4 <450–550 cells/μL**). Linked to an exuberant inflammatory response to *Malassezia* and altered surface lipids. <br><br>Differentiate from psoriasis (sharper borders, family history, nail pits/oil spots, extensor/umbilical/gluteal plaques), eczema (drier scale, spares central face/chest), dermatophytosis (KOH/culture), and SLE malar rash. <br><br>**Topical antifungals** are first-line, followed by **calcineurin inhibitors** or short low-potency topical steroids; daily **topical roflumilast foam** (nonsteroidal PDE-4 inhibitor for face, scalp, and trunk) reduces redness, inflammation, and scaling while preserving the skin barrier (LOE A).
+
+<figure><img src="hams8e_ch46_figure-46-30_4857c3e0.webp" alt="Figure 46.30"><figcaption>Seborrheic dermatitis involving the glabella, eyebrows, and nasolabial folds (Ham's 8e, Fig. 46.30, p. 507)</figcaption></figure>
+
+**Treatment options for seborrheic dermatitis**
+
+| Topical regimen | LOE | Examples and clinical notes |
+| --- | --- | --- |
+| **Antifungals** | A | **Ketoconazole 2%** (LOE A) and **ciclopirox 1%** (LOE A) have stronger evidence than miconazole or clotrimazole; **ketoconazole 2% shampoo once weekly for 6 months** prevents relapse |
+| **Calcineurin inhibitors** (tacrolimus, pimecrolimus) | A (off-label) | Steroid-sparing option for the **face** without atrophy risk; counsel on black-box warning (topical use has not been shown to raise cancer risk) |
+| **Metronidazole** | B (1% gel; mixed for 0.75%) | More side effects (burning, prickling, itching, edema) and lower efficacy for erythema/pruritus than pimecrolimus |
+| **Selenium sulfide 2.5% shampoo** | C | Limited clinical evidence; **ketoconazole 2% shampoo** showed statistically superior response |
+| **Zinc pyrithione 1% shampoo** | B | OTC option, though possibly less effective than ketoconazole; restricted in the EU as reproductive toxic category 1B |
+| **Corticosteroids — scalp** | A | **Betamethasone valerate 0.12% foam** BID × 4 weeks, or **clobetasol propionate 0.05% shampoo** twice weekly up to 2 weeks (≥10-minute dwell time; also lotion/solution/foam) |
+| **Corticosteroids — face** | A | **Mometasone furoate 0.1% cream** (superior to hydrocortisone), **desonide 0.05% cream** BID, or **hydrocortisone 1% cream** BID; counsel on long-term adverse effects and periodic breaks |
+| **Botanic ingredients** | B | Tea tree oil, aloe vera, and *Quassia amara* |
+
+- **Rosacea epidemiology, comorbidities, and triggers:** Affects ~**2%** of the general population, rising sharply after age **50** (peaking at **75–80 years** in men and **60–65 years** in women) and associating with **inflammatory bowel disease, depression, and migraine**. Inflammation (potentially driven by excess ***Demodex*** mites) is aggravated by vasodilatory triggers (UV light, exercise, heat, emotional stress, spicy foods, alcohol); notably, an observational cohort of 83,000 women linked **higher coffee intake to lower rosacea risk**. Up to **60%** develop **ocular rosacea**, with ~**40%** of those showing **corneal involvement**—treat with eyelid hygiene scrubs, warm compresses, and eye specialist referral.
+- **Rosacea differential diagnosis:** Unlike acne vulgaris, papulopustular rosacea lacks **comedones**. Unlike **acute SLE malar rash**, erythematotelangiectatic rosacea features individual blanching telangiectasias, papules/pustules, absence of systemic symptoms, and involvement of the **nasolabial folds** (generally spared in SLE). Avoid triggers (LOE D) and tailor therapy to dominant features.
+
+<figure><img src="hams8e_ch46_figure-46-31_38440391.webp" alt="Figure 46.31"><figcaption>Rosacea manifesting with pustules and telangiectasias (Ham's 8e, Fig. 46.31, p. 508)</figcaption></figure>
+
+**Clinical subtypes of rosacea**
+
+| Clinical subtype | Description |
+| --- | --- |
+| **Erythematotelangiectatic** | Flushing and persistent central facial erythema with or without telangiectasia |
+| **Papulopustular** | Persistent central facial erythema with transient central facial papules, pustules, or both |
+| **Phymatous** | Skin thickening, irregular surface nodularities, and enlargement of the nose, chin, forehead, cheeks, or ears |
+| **Ocular** | Foreign-body sensation, burning/stinging, dryness, itching, photophobia, blurred vision, scleral/ocular telangiectasia, or periorbital edema |
+| **Other variants** | Granulomatous: noninflammatory, hard brown, yellow, or red cutaneous papules or nodules |
+
+**Rosacea features and 2019 National Rosacea Society (NRS) diagnostic criteria**
+
+| Feature tier | Clinical manifestation |
+| --- | --- |
+| **Diagnostic (≥1 confirms rosacea)** | Fixed centrofacial erythema in a characteristic pattern that may periodically intensify |
+| **Diagnostic (≥1 confirms rosacea)** | Phymatous changes |
+| **Major (≥2 confirm rosacea)** | Flushing |
+| **Major (≥2 confirm rosacea)** | Papules and pustules |
+| **Major (≥2 confirm rosacea)** | Ocular: lid-margin telangiectasia, interpalpebral conjunctival injection, spade-shaped corneal infiltrates, scleritis, or sclerokeratitis |
+| **Secondary (minor)** | Burning sensation |
+| **Secondary (minor)** | Stinging sensation |
+| **Secondary (minor)** | Edema |
+| **Secondary (minor)** | Dryness |
+| **Secondary (minor)** | Ocular: "honey crust" and lash-base collarettes, lid-margin irregularity, or evaporative tear dysfunction (rapid tear breakup time) |
+
+**Treatment options for cutaneous rosacea**
+
+| Route and regimen | Target rosacea feature | LOE | Key evidence and clinical notes |
+| --- | --- | --- | --- |
+| **Oral doxycycline** | Erythema, papules/pustules, ocular, active inflamed phymas (combination only) | A | Modified-release **40 mg** capsule (30 mg IR + 10 mg DR beads) causes fewer AEs without bacterial resistance; modest ocular benefit (LOE B); avoid in liver disease; generic immediate-release often used off-label if cost-prohibitive (LOE D) |
+| **Oral minocycline** | Erythema, papules/pustules, ocular, active inflamed phymas (combination only) | B | **100 mg** noninferior to doxycycline 40 mg over 16 weeks for papulopustular rosacea; risk of **hyperpigmentation after >1 year** |
+| **Oral isotretinoin** | Papules/pustules, active inflamed phymas (combination only) | B | Low-dose **0.25 mg/kg/day** effective for difficult papulopustular rosacea in an RCT; **0.3 mg/kg/day** noninferior to doxycycline for papulopustular/phymatous disease; requires pregnancy prevention protocols where applicable |
+| **Oral carvedilol** | Erythema | C | Used for facial flushing and persistent erythema |
+| **Topical azelaic acid 15%–20%** | Erythema, papules/pustules | A | Generic available (lower strengths OTC); **15%** more effective than metronidazole 0.75% for papulopustular lesions and erythema but causes more irritation/stinging; once-daily as effective as BID |
+| **Topical brimonidine 0.33%** | Erythema | A | Approved for persistent erythema (no generic noted); use caution in cardiovascular disease |
+| **Topical ivermectin 1%** | Erythema, papules/pustules | A | Anti-*Demodex* (and other) effects; superior to metronidazole for papulopustular lesions; effective alone or with carvedilol for persistent erythema (~**10%** have transient week-1 flare from killed mites, manageable with short-term topical steroids); **1% cream on eyelashes 15 min once weekly** improves *Demodex* blepharitis |
+| **Topical metronidazole 0.75% / 1%** | Papules/pustules | A | Generic available; effective for active disease and maintenance to cut flares; no efficacy difference between 0.75% and 1% |
+| **Topical oxymetazoline 1%** | Erythema / telangiectasia | A | Approved 1% cream for persistent facial erythema (much higher concentration than OTC nasal decongestant spray, which has mixed anecdotal results) |
+| **Topical permethrin 5%** | Papules/pustules | B | Cream BID × 2 months matched metronidazole in an RCT for papulopustular rosacea; once/twice daily treats demodicosis; combined with oral isotretinoin in ivermectin-refractory demodicosis |
+| **Topical sodium sulfacetamide 10%** | Erythema | B | Also improves seborrhea; sulfur-containing formulations may add theoretical benefit |
+| **Topical pimecrolimus 1%** | Papules/pustules | C | Very limited, weak data for mild-to-moderate inflammatory rosacea; rare reports of rosacea exacerbation |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 498–503, 507–508</p>
+
+</div>
+
 ## Israeli context
 
 **הגנה מהשמש בגיל השלישי.** בהנחיות משרד הבריאות לגיל השלישי, ביציאה החוצה יש להקפיד על כובע רחב שוליים, משקפי שמש, בגדים בהירים, קלים ונוחים, וקרם הגנה מפני השמש עם מקדם הגנה של **SPF 50 לפחות**, וכן להימנע מחשיפה ישירה ומאמץ בשעות שיא החום ולהעדיף שהייה במקום מוצל או ממוזג. [משרד הבריאות, הגיל השלישי — הגנה מפני נזקי החום](https://me.health.gov.il/older-adult/specialist-advice/managing-extreme-weather/heat-protection/).
@@ -425,376 +798,3 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Epidemiology and etiology
-
-- **Primary care burden and screening yield:** Over **one-third** of primary care patients present with at least one skin complaint, yet older adults frequently underestimate their skin cancer risk. Dermatologist-initiated **total body skin examination (TBSE)** detects thinner melanomas than patient- or referring-provider-detected lesions and increases detection of both melanoma and squamous cell carcinoma (SCC); one cost-effectiveness study supported screening at least once in adults aged **>50 years**.
-- **TBSE screening recommendations:** The **USPSTF (2023)** found insufficient evidence to judge the net benefit of routine visual skin cancer screening in asymptomatic adults. By contrast, data-driven screening guidelines advise **annual TBSE** for adults aged **35–75 years** with at least one melanoma risk factor (below), as well as patients with prior skin cancers or precancers, organ transplantation or immunosuppressant use, carcinogen exposure (indoor tanning, arsenic), or numerous nevi.
-- **Practical TBSE technique and missed sites:** Inspect overlying skin opportunistically during routine palpation and auscultation under bright natural light or a portable tangential light (penlight or otoscope) to accentuate subtle wrinkling, fluid, and borders, after removing accessories (watches, glasses, hearing aids, toupees) and makeup. Always inspect low-exposure areas where delayed diagnosis is devastating: **mucous membranes, anogenital skin, interdigital webs, scalp and hair, nails, and retroauricular neck**. Anogenital examination is especially important in **postmenopausal women** to detect clinically silent **lichen sclerosus** (carries malignant transformation risk) and **vulvovaginal melanoma** (poor prognosis).
-
-**Melanoma risk factors requiring annual total body skin examination (TBSE)**
-
-| Category | Risk factor |
-| --- | --- |
-| **Personal history** | History of melanoma, actinic keratosis, or keratinocytic carcinoma |
-| **Personal history** | *CDKN2A* (or other high-penetrance gene) mutation carrier |
-| **Personal history** | Immunocompromised |
-| **Family history** | Melanoma in one or more family members |
-| **Family history** | Family history suggestive of a hereditary predisposition to melanoma |
-| **Physical features** | Light skin (Fitzpatrick skin types I–III) |
-| **Physical features** | Blond or red hair |
-| **Physical features** | >40 total nevi |
-| **Physical features** | Two or more atypical nevi |
-| **Physical features** | Many freckles |
-| **Physical features** | Severely sun-damaged skin |
-| **UV exposure** | History of blistering or peeling sunburns |
-| **UV exposure** | History of indoor tanning |
-
-*High-penetrance melanoma genes listed in Ham's Table 46.1:* *CDKN2A, CDK4, MITF, BAP1, p14ARF, TERT, POT1, ACD, TERF2IP, BRCA2,* and *PTEN*.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 483–485</p>
-
-### Nonmelanoma skin cancer (keratinocyte carcinoma)
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **High-risk cSCC criteria** | Site-specific size cutoffs: **>5 mm** (mask face, genitalia, hands, feet), **>9 mm** (cheeks, forehead, scalp, neck), **>19 mm** (trunk/limbs except pretibial, ankles) | Per 2024 NCCN guidelines, **any size** on head, neck, hands, feet, pretibial, or anogenital skin is high risk, plus size **>2 cm**, immunosuppression, prior radiotherapy, chronic inflammation, or perineural invasion |
-| **Standard cSCC excision margins** | General **4–10 mm** lateral margins for keratinocyte carcinoma | At least **4 mm** for low-risk and **6 mm** for high-risk cSCC (LOE C); Brodland et al. advise **≥4, ≥6, and ≥9 mm** for high-risk tumors **<1, 1–1.9, and ≥2 cm**; European guidelines advise **6–10 mm** for high- to very-high-risk cSCC |
-| **Late BCC recurrence (>5 years)** | **56%** of BCC recurrences occur ≥5 years after definitive treatment | Quotes a **15.4%** >5-year recurrence rate for BCC vs **5.9%** for SCC (both agree BCC warrants prolonged surveillance beyond 5 years) |
-
-- **Actinic keratosis (AK) epidemiology and high-risk variants:** Global AK prevalence is **14%** (incidence **1.9 per 1,000 person-years**), reaching **≥25%** in fair-skinned adults (higher in men); historical lesion-year progression to cSCC was **0.03%–15%**. **Actinic cheilitis** (grayish-white rough patches on the sun-exposed vermilion lip, usually the lower lip) carries a markedly higher transformation rate to cSCC (**10%–30%**); biopsy or excise if erosions, ulceration, nodularity, or bleeding develop.
-- **Clinical clues favoring cSCC over AK:** Apply the **IDRBEU** mnemonic (**I**nflammation/induration, **D**iameter **>1 cm**, **R**apidly enlarging, **B**leeding, **E**rythema, **U**lceration). Long-standing AKs, confluent/merging AKs **>1 cm²**, and lesions recurring after **>1–2 treatments** (LOE D) also favor biopsy.
-- **AK field therapy and chemoprevention:** **Field-directed therapy** (topical 5-FU, imiquimod, diclofenac, tirbanibulin, or ALA/methyl-5-aminolevulinate photodynamic therapy; all LOE A) is increasingly preferred over isolated cryotherapy to treat subclinical **field cancerization** and reduce recurrence and cSCC progression (LOE B). Pairing cryotherapy with topical field therapy helps hypertrophic AKs (LOE B); enlist caregiver assistance if an older adult cannot see or reach the area to apply creams consistently. In an RCT, **5-FU 5%** outperformed imiquimod, methyl-5-aminolevulinate PDT, and ingenol mebutate; **tirbanibulin** improved convenience and quality of life in a prospective face/scalp cohort (head-to-head trial vs 5-FU lacking). **Avoid topical tretinoin monotherapy** (LOE X: failed to prevent skin cancer and was associated with higher all-cause mortality in an RCT). **Nicotinamide** and **acitretin** are chemoprevention options, though optimal selection for immunocompetent versus immunosuppressed patients remains uncertain. Weigh life expectancy and care goals before aggressively treating a few AKs in patients without prior skin cancer.
-
-<figure><img src="hams8e_ch46_figure-46-17_7e5137e0.webp" alt="Figure 46.17"><figcaption>Actinic keratoses presenting as pink, gritty, scaly papules on sun-exposed skin (Ham's 8e, Fig. 46.17, p. 497)</figcaption></figure>
-
-- **cSCC drug triggers, mimics, and staging:** Beyond UV and immunosuppression, Ham's notes cSCC associations with long-term **voriconazole** in transplant recipients, **vemurafenib**, **TNF antagonists**, **hydrochlorothiazide**, and chronic inflammatory dermatoses (**lichen planus, lichen sclerosus**). Key mimics include **chondrodermatitis nodularis helicis** (tender pressure-related nodule/ulcer on sun-damaged helical/antihelical ear rim), pyoderma gangrenosum, nummular eczema, lichen planus, and benign lichenoid keratosis. Among cSCC staging systems, the **Brigham and Women's Hospital (BWH)** system outperformed AJCC (whose 2018 update applies only to head and neck cSCC) and UICC in predicting nodal metastasis and disease-specific death while limiting overstaging of low-risk tumors.
-
-<figure><img src="hams8e_ch46_figure-46-20_88422662.webp" alt="Figure 46.20"><figcaption>Chondrodermatitis nodularis helicis: tender nodule/ulcer on the helical rim of the ear mimicking squamous cell carcinoma (Ham's 8e, Fig. 46.20, p. 500)</figcaption></figure>
-
-**Cutaneous squamous cell carcinoma tumor (T) staging systems (AJCC, UICC, and BWH)**
-
-| Staging system | Stage | Definition |
-| --- | --- | --- |
-| **AJCC** | **T1** | Tumor ≤2 cm in greatest dimension with <2 AJCC high-risk factors |
-| **AJCC** | **T2** | Tumor >2 cm in greatest dimension or with ≥2 AJCC high-risk factors |
-| **AJCC** | **T3** | Tumor with invasion of orbit, maxilla, mandible, or temporal bones |
-| **AJCC** | **T4** | Tumor with invasion of other bones or direct perineural invasion of skull base |
-| **UICC** | **T1** | Tumor ≤2 cm in greatest dimension |
-| **UICC** | **T2** | Tumor >2 cm in greatest dimension |
-| **UICC** | **T3** | Tumor with invasion of deep structures (muscle, cartilage, non-axial bone, orbit) |
-| **UICC** | **T4** | Tumor with invasion of axial skeleton or direct perineural invasion of skull base |
-| **BWH** | **T1** | 0 BWH high-risk factors |
-| **BWH** | **T2a** | 1 BWH high-risk factor |
-| **BWH** | **T2b** | 2–3 BWH high-risk factors |
-| **BWH** | **T3** | ≥4 BWH high-risk factors or bone invasion |
-
-*High-risk factor definitions (Ham's Table 46.5):* **AJCC** factors are Breslow thickness >2 mm, Clark level ≥IV, perineural invasion, primary site ear, primary site non-hair-bearing lip, or poor differentiation. **BWH** factors are diameter ≥2 cm, poor differentiation, perineural invasion ≥0.1 mm, and invasion beyond subcutaneous fat (bone invasion automatically upgrades to T3).
-
-- **cSCC and keratoacanthoma therapy nuances:** For epidermally limited **SCC in situ (Bowen disease)**, off-label nonsurgical options—aggressive cryotherapy, topical imiquimod, or topical 5-FU (all LOE C)—yield cure rates **≤70%** and should be used selectively. Per 2024 NCCN guidelines, consider **neoadjuvant cemiplimab** for cSCC with rapid growth, in-transit metastasis, lymphovascular invasion, marginal resectability, or when surgery alone is unlikely to cure or would cause severe functional impairment. **Multiple or eruptive keratoacanthomas** can occur as a cutaneous adverse event of **PD-1/PD-L1 inhibitors** (pembrolizumab, nivolumab) and are usually managed with topical/intralesional steroids, excision, or cryotherapy **without discontinuing** immunotherapy.
-- **BCC risk patterns and treatment details:** Lifetime BCC risk nears **40%** in fair-skinned adults; some studies suggest **intermittent sun exposure** (similar to melanoma) poses a greater BCC risk than chronic regular sun exposure (more closely tied to cSCC). For low-risk superficial BCC, **topical imiquimod** is the preferred nonsurgical option (LOE A), alongside topical 5-FU, PDT (LOE B), and cryotherapy (LOE B). Reserve **curettage and electrodesiccation (C&E)** (LOE D) strictly for low-risk BCC in **areas lacking terminal hair** (avoid scalp, pubic, axillary, and beard skin where tumor tracks along follicles), without subcutaneous involvement during the procedure, and without high-risk histology. **Radiotherapy** (LOE C) is **contraindicated** in BCC-predisposing genetic syndromes (e.g., **basal cell nevus syndrome**) and connective tissue diseases (e.g., **scleroderma**). **Cemiplimab** (LOE B) is approved for locally advanced or metastatic BCC after Hedgehog inhibitor progression, **no objective response after 9 months**, or HHI intolerance.
-
-<figure><img src="hams8e_ch46_figure-46-22_6c7abbbe.webp" alt="Figure 46.22"><figcaption>Basal cell carcinoma showing a pearly nodule with prominently dilated vessels (Ham's 8e, Fig. 46.22, p. 503)</figcaption></figure>
-
-**Mohs micrographic surgery overview**
-
-| Aspect | Clinical details |
-| --- | --- |
-| **Role** | In-office surgical technique achieving low recurrence rates while sparing normal tissue (preferred for high-risk, poorly demarcated, recurrent, or critical-site tumors; LOE D for cSCC, LOE B for BCC) |
-| **Technique** | Sequential removal of tissue discs with specialized frozen histologic sectioning allowing complete margin examination, repeated until tumor-free |
-| **Wound closure** | Secondary intention, intermediate closure, skin flap, or skin graft |
-| **Patient selection** | Guided by American Academy of Dermatology appropriate use criteria |
-
-**Prevention and surveillance of nonmelanoma skin cancers**
-
-| Domain | Recommendation and evidence |
-| --- | --- |
-| **Sun protection** | Primary and secondary prevention with protective clothing, hats, or broad-spectrum (UVA + UVB) sunscreen **SPF ≥30** (LOE D) |
-| **Sunscreen reapplication & SPF** | Reapply every **2 hours** (especially after swimming or sweating; LOE D); split-face beach and high-altitude skiing studies showed **SPF 100** outperformed **SPF 50** against real-world sunburn |
-| **General NMSC surveillance** | NCCN guidelines recommend skin exams at least every **6–12 months** after treated NMSC to detect recurrences and new primaries |
-| **Localized cSCC surveillance** | Every **3–12 months** for the first **2 years** (**3–6 months** if high risk), then every **6–12 months** for **3 years**, then **annually for life** |
-| **Recurrence timing** | **70%–80%** of cSCC recurrences occur in the first **2 years** and ~**95%** within **5 years**; BCC shows higher recurrence beyond 5 years (**15.4%** vs **5.9%** for cSCC), justifying prolonged monitoring |
-| **Oral chemoprevention** | In patients with **≥2 prior BCCs**, oral **nicotinamide (niacinamide) 500 mg twice daily** lowers subsequent NMSC risk (LOE B; distinct from niacin) |
-| **Topical chemoprevention** | In patients with prior AKs and NMSCs, **topical 5-fluorouracil** reduced subsequent NMSC risk in a clinical study |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 489–493, 497, 500, 503</p>
-
-### Melanoma
-
-- **ABCDEF ("ugly duckling") accuracy and limits:** In a general-population comparison with the ABCDE rule, the **ugly duckling (UD)** sign showed similar sensitivity but **significantly higher specificity and accuracy** for melanoma. Teaching them together as the **ABCDEF rule** (**F = "funny looking"**) strengthens patient education, though both approaches can miss **amelanotic melanoma**, misclassify **seborrheic keratoses**, and do not apply to nonpigmented skin cancers.
-- **Noninvasive diagnostic and monitoring tools:** **Dermoscopy** (polarized magnifying lens) extends visual accuracy but is operator-dependent; **confocal microscopy** remains limited by cost and technology. Consensus guidelines recommend **total body photography (TBP)** for patients with **FAMMM (dysplastic nevus) syndrome** or **>50 nevi** combined with multiple melanomas, amelanotic melanoma, multiple pink/atypical nevi, or hereditary melanoma predisposition. **Serial digital dermoscopic imaging (SDDI)** requires specialized training and helps monitor pigmented lesions and diagnose keratinocytic cancers.
-- **Disparities in skin of color:** Melanoma incidence is rising among Hispanic adults, and men with skin of color experience lower overall melanoma survival than White men, highlighting a preventive education and screening gap across darker phototypes.
-
-<figure><img src="hams8e_ch46_figure-46-2_3a054a5e.webp" alt="Figure 46.2"><figcaption>Melanoma demonstrating features applicable to the ABCDE rule (Ham's 8e, Fig. 46.2, p. 485)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 484–485</p>
-
-### Four-point dermatologic description
-
-- **Structured skin exam framework:** Describe every rash or lesion across four equally weighted points to build a differential diagnosis, triage urgency, and communicate with dermatology: **(1) anatomic location(s)** (including spared zones—e.g., photosensitizing drug eruptions sparing palms and soles), **(2) configuration**, **(3) primary lesion and color**, and **(4) secondary change** (when present). Always search for an **intact, unmanipulated primary lesion**; biopsying excoriated, self-medicated, friable, or fleeting lesions has low diagnostic yield.
-
-**Examples of lesion configurations**
-
-| Configuration | Description | Clinical examples |
-| --- | --- | --- |
-| **Annular** | Ringlike | Tinea corporis, granuloma annulare, porokeratosis, erythema migrans (Lyme disease: expanding red spot forming circular/oval rash with central clearing) |
-| **Dermatomal (zosteriform)** | Confined to a dermatome, stopping abruptly at the midline | Herpes zoster |
-| **Grouped** | Clustered lesions | Herpes simplex, cutaneous candidiasis (clustered pustules with peripheral satellite lesions) |
-| **Linear** | Arranged in a line, suggesting an external cause | Contact dermatitis, scabies burrows, molluscum contagiosum (linear viral spread along damaged skin), Koebnerization (isomorphic response) of lichen planus after trauma |
-| **Reticular** | Netlike or meshlike, suggesting cutaneous vascular involvement | Livedo reticularis, livedoid vasculopathy, erythema ab igne (red-brown patch from heating pad exposure) |
-
-<figure><img src="hams8e_ch46_figure-46-3_a59a0cb3.webp" alt="Figure 46.3"><figcaption>Granuloma annulare with a ring-like (annular) plaque (Ham's 8e, Fig. 46.3, p. 485)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-32_34e30863.webp" alt="Figure 46.32"><figcaption>Herpes zoster showing dermatomal papules, vesicles, and erosions stopping abruptly at the facial midline (Ham's 8e, Fig. 46.32, p. 508)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-6_51ddf867.webp" alt="Figure 46.6"><figcaption>Livedo reticularis displaying a meshlike (reticular) configuration of purpura over the cutaneous vascular network (Ham's 8e, Fig. 46.6, p. 489)</figcaption></figure>
-
-**Examples of primary lesions**
-
-| Primary lesion | Description | Clinical examples |
-| --- | --- | --- |
-| **Macule (<1 cm) or patch (>1 cm)** | Flat (nonpalpable), circumscribed, differing in color from surrounding skin | Idiopathic guttate hypomelanosis, lentigo |
-| **Nodule / tumor** | Deep-seated, indurated lesion in dermis and/or subcutis (subsurface or exophytic) | Epidermal cyst, lipoma, squamous cell carcinoma, basal cell carcinoma |
-| **Papule (<1 cm) or plaque (>1 cm)** | Elevated lesion from epidermal thickening and/or dermal cells or deposits | Nevus, cherry angioma, seborrheic keratosis, lichen planus, psoriasis, sebaceous hyperplasia |
-| **Petechiae (<4 mm), purpura (4–10 mm), or ecchymosis (>1 cm)** | Nonblanchable red-purple lesions indicating extravasated erythrocytes | Vasculitis, solar purpura from chronic sun damage, systemic amyloidosis |
-| **Pustule (usually <1 cm)** | Elevated, circumscribed lesion filled with purulent fluid | Folliculitis, rosacea, candidiasis, generalized pustular psoriasis, impetigo herpetiformis, acute generalized exanthematous pustulosis (AGEP) |
-| **Telangiectasia** | Prominent, dilated superficial arteriole, venule, or capillary (often spidery) | Spider telangiectasia, rosacea, basal cell carcinoma, skin atrophy, poikiloderma, necrobiosis lipoidica |
-| **Vesicle (<1 cm) or bulla (>1 cm)** | Elevated, circumscribed lesion filled with clear, serous, or hemorrhagic fluid | Bullous pemphigoid, herpes zoster, herpes simplex, bullous tinea pedis, acute allergic contact dermatitis, bullous arthropod bite |
-| **Wheal / urticaria** | Pink-white (pale center, erythematous rim), blanchable, pruritic, transient dermal edema | Acute/chronic urticaria, urticarial vasculitis, arthropod bite, Schnitzler syndrome (IgM monoclonal gammopathy), serum sickness |
-
-<figure><img src="hams8e_ch46_figure-46-7_bed31e24.webp" alt="Figure 46.7"><figcaption>Idiopathic guttate hypomelanosis: multiple small, white, circular macules symmetrically distributed on sun-exposed limbs (Ham's 8e, Fig. 46.7, p. 490)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-11_feb478e9.webp" alt="Figure 46.11"><figcaption>Serum sickness with multiple annular, edematous coalescing urticarial plaques (Ham's 8e, Fig. 46.11, p. 493)</figcaption></figure>
-
-**Examples of secondary changes**
-
-| Secondary change | Description | Clinical examples |
-| --- | --- | --- |
-| **Crust** | Dried serum, blood, or pus on the skin surface | Impetigo, late phase of herpes zoster or herpes simplex |
-| **Scale** | Accumulated stratum corneum from increased proliferation and/or delayed desquamation | Eczema, psoriasis |
-| **Fissure** | Linear, often painful cleft from marked dryness and skin thickening | Angular cheilitis, hand dermatitis |
-| **Excoriation** | Linear or punctate abraded skin from external injury (e.g., scratching) | Scabies, uremic pruritus, prurigo nodularis |
-| **Erosion / ulcer** | Partial-thickness (erosion) or full-thickness (ulcer) epidermal loss (deeper ulcers involve dermis/subcutis) | Venous stasis ulcer, pemphigus foliaceus, pressure ulcer, Behçet disease |
-| **Infarct** | Tissue ischemia appearing gray-white, purple, or black | Dry gangrene (e.g., peripheral artery disease) |
-| **Atrophy** | Epidermal thinning (wrinkled, shiny skin) or dermal collagen/elastin loss (depressed skin) | Striae distensae, lichen sclerosus et atrophicus |
-| **Lichenification** | Accentuated skin markings from chronic rubbing or scratching | Lichen simplex chronicus |
-| **Necrosis** | Dead cutaneous tissue | Eschar, dry gangrene |
-
-<figure><img src="hams8e_ch46_figure-46-14_4ea8c701.webp" alt="Figure 46.14"><figcaption>Eschar illustrating cutaneous necrosis as a secondary change (Ham's 8e, Fig. 46.14, p. 496)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 485–487, 489–490, 493, 496, 508</p>
-
-### Benign cutaneous lesions
-
-- **Seborrheic keratoses (SKs):** Common, benign epidermal hyperplasias linked to *FGFR3* mutations and sun exposure (not premalignant) that appear from the third decade onward as yellow, brown, or black waxy, "stuck-on" plaques (sometimes warty). Distinctive variants include **dermatosis papulosa nigra** (small flat-wart-like papules on bilateral cheeks in skin of color) and **stucco keratoses** (white, warty, scaly papules on ankles and legs). Reassurance suffices for asymptomatic lesions; irritated lesions can be treated with **liquid nitrogen cryotherapy** or **shave removal** (LOE D).
-- **Sign of Leser–Trélat and pseudo–Leser–Trélat:** Sudden eruptive SKs have been associated with colon, breast, and gastric adenocarcinomas as well as renal, hepatic, and pancreatic cancers; treating the underlying malignancy resolves roughly **50%** of associated SKs. However, **three case-control studies** suggest most eruptive SKs are not linked to occult malignancy and do not justify aggressive testing without other concerning review-of-systems findings. **Pseudo–Leser–Trélat sign** (inflammation of preexisting SKs) can be triggered by chemotherapy (**cytarabine, docetaxel, gemcitabine**) or **PD-1 inhibitors** (**nivolumab**).
-
-<figure><img src="hams8e_ch46_figure-46-15_a8c41f9d.webp" alt="Figure 46.15"><figcaption>Seborrheic keratosis: uniform, hyperkeratotic pigmented plaque with a clear border and classic stuck-on appearance (Ham's 8e, Fig. 46.15, p. 497)</figcaption></figure>
-
-- **Sebaceous hyperplasia:** Idiopathic benign sebaceous gland overgrowth presenting as yellow-to-flesh-colored facial papules with central umbilication (**cyclosporine** can induce diffuse lesions). Normal anatomic counterparts include **Fordyce spots** (vermilion lips/buccal mucosa), **meibomian glands** (eyelids), **Montgomery tubercles** (areola), and **Tyson glands** (glans penis/clitoris). Differentiate from nodular BCC (pearlier/pink with arborizing vessels), fibrous papule/angiofibroma, sebaceous adenoma/carcinoma (much larger), and milium (whiter, dome-shaped). Usually no treatment is needed; options include electrodesiccation, serial liquid nitrogen, or topical retinoids (LOE C).
-
-<figure><img src="hams8e_ch46_figure-46-9_3c0f9e07.webp" alt="Figure 46.9"><figcaption>Sebaceous hyperplasia: small yellow-to-flesh-colored papules with central dells on the forehead that can mimic basal cell carcinoma when pink (Ham's 8e, Fig. 46.9, p. 492)</figcaption></figure>
-
-- **Dermatofibroma (benign fibrohistiocytoma):** Firm, pink-brown dome papules—most often on the lower extremities—showing a characteristic **"dimple sign"** on lateral squeezing; histology resembles scar, suggesting prior minor trauma. Differentiate from irritated nevus, melanoma, and **dermatofibrosarcoma protuberans** (uncommon dermal neoplasm with high local recurrence but low metastatic risk). Symptomatic lesions can be excised, injected with intralesional triamcinolone acetonide, treated with ultrapotent topical steroids (LOE D), or frozen with liquid nitrogen (LOE C), though deep dermal spread allows recurrence. **Multiple eruptive dermatofibromas (MEDF)** are associated with immune dysfunction (**SLE, HIV**, other autoimmune disorders) and can precede their diagnosis.
-
-<figure><img src="hams8e_ch46_figure-46-16_a3a91b75.webp" alt="Figure 46.16"><figcaption>Dermatofibroma: brown papule showing a classic dimple sign upon lateral squeezing (Ham's 8e, Fig. 46.16, p. 497)</figcaption></figure>
-
-**Liquid nitrogen (cryotherapy) clinical pearls**
-
-| Aspect | Practical guidance |
-| --- | --- |
-| **Indications** | Benign irritated lesions (e.g., SKs) and potentially premalignant nonpigmented lesions (e.g., AKs) |
-| **Patient expectations** | Warn about immediate stinging, redness, and swelling; scabbing or sore formation over days to weeks before shedding; possible need for repeat treatment |
-| **Post-procedure care** | Apply unscented petrolatum jelly until healed; avoid scratching, shaving, or scrubbing the site |
-| **Freezing endpoint** | Freeze until a **1- to 2-mm white rim** surrounds the lesion (freeze time varies with thickness, size, and site) |
-| **Safety shielding** | Shield adjacent critical structures (especially eyes) |
-| **Cycles and delivery** | Apply safely via canister spray gun or cotton-tipped applicator; allow white discoloration to fade, then perform a **second freeze cycle** to reduce recurrence |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 486, 488, 492, 497</p>
-
-### Pruritus in older adults
-
-- **Bedside framework:** Divide chronic pruritus into **itch with rash** (intact primary lesions—urticaria, dermatitis, folliculitis, bullous pemphigoid, scabies) versus **itch without rash** (most commonly **xerosis**, or systemic, neuropathic, drug-induced, or psychiatric causes). **Subacute-to-chronic generalized severe pruritus without rash that awakens the patient** warrants evaluation for occult **lymphoma or hematologic malignancy**.
-- **Antihistamines and Beers Criteria:** Oral H1 antihistamines are widely tried first-line for safety and cost, but RCTs have **not** proven efficacy outside **urticaria**; they rarely help **uremic, cholestatic, or paraneoplastic itch**. Avoid first-generation sedating antihistamines (chlorpheniramine, dimenhydrinate, doxylamine, hydroxyzine) and **doxepin** in older adults (Beers Criteria: cognitive impairment, delirium, falls); among listed antihistamines, **loratadine** is the least sedating.
-- **Targeted systemic, topical, and light therapies:**
-  - **Gabapentin and pregabalin:** Effective for severe chronic **uremic** and **neuropathic** itch refractory to conservative care (monitor for drowsiness, weight gain, ataxia, peripheral edema, blurred vision, and constipation).
-  - **SSRIs (LOE A for paraneoplastic itch):** In one RCT, **paroxetine 20 mg daily for 7 days** reduced paraneoplastic itch severity by **50%**.
-  - **Naltrexone:** Relieves **cholestatic pruritus** by dampening elevated central opioidergic tone.
-  - **Topical cautions:** **Avoid topical corticosteroids when no visible inflammatory rash is present** (LOE D; prolonged potent steroids degrade the skin barrier and cause telangiectasia and senile purpura). **Topical 5% doxepin cream** is costly, frequently induces contact dermatitis, and risks systemic adverse effects over large areas.
-  - **Narrowband UVB phototherapy:** Recommended for generalized pruritus in older adults when systemic medications are contraindicated (LOE D).
-
-<figure><img src="hams8e_ch46_figure-46-5_913fb538.webp" alt="Figure 46.5"><figcaption>Scabies burrows presenting as intensely pruritic linear scaly papules (Ham's 8e, Fig. 46.5, p. 488)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-10_8e1f4573.webp" alt="Figure 46.10"><figcaption>Bullous pemphigoid with pruritic tense bullae on the torso and extremities (Ham's 8e, Fig. 46.10, p. 492)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-24_8b027bc6.webp" alt="Figure 46.24"><figcaption>Suggested diagnostic work-up and treatment algorithm for chronic pruritus in older adults (Ham's 8e, Fig. 46.24, p. 506)</figcaption></figure>
-
-**Causes of pruritus in older adults and management options**
-
-| Causative factor | Primary lesions usually present | Key clinical features and management |
-| --- | --- | --- |
-| **Cutaneous diseases** (atopic/seborrheic/contact dermatitis, psoriasis, urticaria, bullous pemphigoid) | Yes | Avoid sensitizers (Balsam of Peru, lanolin, topical antibiotics); use topical steroids for active inflammation (avoid prolonged use on postinflammatory hyperpigmentation); refer for patch testing if contact dermatitis suspected; bullous pemphigoid may be linked to drugs (biologics, cancer immunotherapies) or neurologic disease (e.g., stroke) and requires dermatology biopsy plus tissue-bound/circulating autoantibodies |
-| **Xerosis (dry skin)** | Visible or accentuated skin lines | Driven by reduced sebum and impaired barrier (increased transepidermal water loss); follow dry skin care regimen below |
-| **Infection (tinea) or infestations (scabies, pediculosis)** | Yes | Ask about clustering (e.g., nursing home); inspect folds for scabies burrows or genital nodules and hair for lice/nits; confirm via KOH prep (tinea) or mineral oil scraping (scabies); treat close contacts for scabies/lice |
-| **Chronic kidney disease** | No | Check renal function; may not respond to dialysis; emollients first-line (LOE C), **gabapentin 100–300 mg post-dialysis** (LOE B), and kidney transplantation most effective when eligible (LOE D) |
-| **Hepatobiliary disease** | No | Cholestatic itch often starts on palms/soles (may generalize) and is more common in intrahepatic than extrahepatic cholestasis; stepwise therapy starts with **cholestyramine**, then **naltrexone, rifampicin, sertraline, or bezafibrate** (LOE D); emerging options include IBAT inhibitors and PPAR agonists; intractable itch may justify liver transplant evaluation |
-| **Thyroid disorders** | No (or Yes if with chronic urticaria) | Both hyper- and hypothyroidism cause pruritus; **Hashimoto thyroiditis** is reported in up to **30%** of chronic urticaria cases |
-| **Polycythemia vera** | No | **Aquagenic pruritus** triggered by water at any temperature or sudden temperature shifts (itching, tingling, burning, pricking); options include phlebotomy, antidepressants, antihistamines, phototherapy, interferon-α, myelosuppression, and targeted pathway agents |
-| **Iron-deficiency anemia** | No | Alters skin barrier/biophysics, nerve irritation, and itch mediators (serotonin, opioids, neurotrophins); check **CBC and iron studies** in chronic generalized pruritus without primary lesions |
-| **Paraneoplastic itch** (e.g., Hodgkin lymphoma, solid tumors) | No or Yes (e.g., erythroderma, acanthosis nigricans, dermatomyositis) | Lymphoma itch can precede other symptoms by weeks to months; differentiate from cancer-drug pruritus; options include **SSRIs, mirtazapine, gabapentin, thalidomide, aprepitant**, intranasal **butorphanol** (off-label in non-Hodgkin lymphoma; LOE C), and **dupilumab** (safe/effective in selected malignancy-associated intractable itch) |
-| **Drug-induced pruritus** (statins, CCBs, HCTZ, ACEIs, opioids, macrolides, penicillins, chemotherapy) | No | Review medication history and stop culprit if possible; localized or generalized, acute (<6 weeks) or chronic (>6 weeks); may resolve quickly or persist months to years after withdrawal |
-| **Postherpetic neuralgia** | Yes (prior rash) | Burning neuropathic pain with possible itch, anesthesia, hyperesthesia, or allodynia; first-line therapies include **TCAs** (amitriptyline, nortriptyline, desipramine; LOE A—caution for anticholinergic, cardiac, cognitive AEs), **gabapentin/pregabalin** (LOE A), **lidocaine 5% patch** (LOE D), or **capsaicin cream** (LOE A) |
-| **Brachioradial pruritus** | No | Proximal forearm in **C5–C6** distribution over brachioradialis (unilateral, bilateral, or spreading to shoulders/back/chest), often **UV-triggered**; treat with **gabapentin or pregabalin** (topical steroids and antihistamines usually fail) |
-| **Notalgia paresthetica** | No | Interscapular/back **T2–T6** dermatomal itch with postinflammatory hyperpigmentation or lichenification from chronic rubbing, ± pain/paresthesia/numbness; **topical capsaicin** (LOE C) is the most effective option |
-| **Psychiatric disorders** (somatoform, dissociative, schizophrenia, adjustment disorder, delusional parasitosis, dermatitis artefacta) | No (secondary self-inflicted lesions only) | Diagnosis of exclusion; delusional parasitosis presents with crawling sensations and collected "evidence" particles; distinguish somatized depression from chronic itch causing depression; arrange psychiatric or combined care |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 488, 492–496, 506</p>
-
-### Eczematous dermatoses and topical steroids
-
-- **Morphology and pathophysiology:** Eczema reflects epidermal spongiosis (edema) rather than dermal inflammation. Acute flares produce oozing seropapules or lateral-finger vesicles often misdiagnosed as infection or warts; chronic disease presents as dry scaly patches, **lichenification**, and painful **fissures**.
-- **Stasis dermatitis and lipodermatosclerosis:** Venous insufficiency (incompetence, prior DVT, saphenous vein harvest) causes stasis dermatitis and chronic subcutaneous panniculitis (**lipodermatosclerosis**). Acute lipodermatosclerosis causes pain, warmth, redness, and tenderness that frequently mimic **bilateral leg cellulitis**, leading to unnecessary antibiotics and hospitalization. Combine leg elevation, compression stockings, weight loss, and smoking cessation with acute-phase options such as NSAIDs, anabolic steroid derivatives (**danazol, oxandrolone**), intralesional triamcinolone, or **capsaicin transdermal patches** for neuropathic pain (LOE D; pentoxifylline, hydroxychloroquine [LOE C], and colchicine have uncertain efficacy).
-- **Nummular, contact, and autosensitization dermatitis:**
-  - **Nummular (discoid) eczema:** Coin-shaped red scaly plaques on extremities lacking psoriasis's silvery scale and extensor bias; distinguish from "refractory" tinea corporis with a **KOH scraping**. Ask about metal contact (**nickel, cobalt, chromates**—belt buckles, jean studs).
-  - **Contact dermatitis:** Well-demarcated geometric or linear rashes (irritant or type IV allergic). Older adults and stasis-dermatitis patients self-medicating show high allergic sensitization to **neomycin** and **fragrance mixes**; eyelid dermatitis stems from eye drops, nail cosmetics, shaving cream, and hair products, while airborne allergens mimic photodistributed rashes. Complete allergen avoidance is essential because **a single exposure can sustain a flare >1 month**; refer for **skin patch testing** (not prick/scratch testing).
-  - **Autoeczematization ("id" reaction):** Symmetric eczematous papules/plaques on upper extremities or torso distant from chronic primary inflammation (classically chronic tinea pedis, severe contact dermatitis, or stasis dermatitis).
-- **Red-flag eczema mimics requiring biopsy:** Exclude **cutaneous T-cell lymphoma** (especially on sun-protected buttocks/torso with negative KOH), **scabies**, early **SCC/BCC**, **tinea**, eczematous drug eruptions (**calcium channel blockers, thiazides**), and **extramammary Paget disease (EMPD)**. **EMPD** is a recurrent, potentially metastatic malignancy on genital/perianal skin presenting as slowly expanding, sharply bordered plaques with erosions and white scale (**"strawberries and cream"** appearance); misdiagnosis as eczema, psoriasis, or candidiasis averages a **~2-year delay**. **Biopsy** any persistent genital or perianal eczema-like lesion failing a **4–6-week** topical trial.
-- **Core treatment principles:** Pair dry skin care (below) with short courses of **topical corticosteroids** (LOE D) or **calcineurin inhibitors** (tacrolimus, pimecrolimus; LOE D). For acute, severe, widespread dermatitis, a short course of **systemic corticosteroids (0.5–1 mg/kg/day for 3–4 weeks)** may be considered when benefits outweigh risks (LOE D; not sustainable for chronic eczema). Unproven dietary restrictions and water softeners have uncertain value.
-
-<figure><img src="hams8e_ch46_figure-46-25_24665f02.webp" alt="Figure 46.25"><figcaption>Acute allergic contact dermatitis to povidone iodine with oozing papules and vesicles that can mimic infection (Ham's 8e, Fig. 46.25, p. 507)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-4_f74b92dd.webp" alt="Figure 46.4"><figcaption>Contact dermatitis from poison oak showing linearly arranged succulent papules and vesicles (Ham's 8e, Fig. 46.4, p. 488)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-26_f9702b47.webp" alt="Figure 46.26"><figcaption>Hand eczema presenting with vesicles along the lateral fingers, which can mimic infection or warts (Ham's 8e, Fig. 46.26, p. 507)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-27_e6491ad4.webp" alt="Figure 46.27"><figcaption>Chronic eczema with dry scaly patches evolving into thickened lichenified plaques (Ham's 8e, Fig. 46.27, p. 507)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-12_5c64128e.webp" alt="Figure 46.12"><figcaption>Honey-crusted impetiginized eczema (Ham's 8e, Fig. 46.12, p. 493)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-28_23e9995a.webp" alt="Figure 46.28"><figcaption>Stasis dermatitis with ill-defined lower-extremity erythema and relative hair loss mimicking bilateral leg cellulitis (Ham's 8e, Fig. 46.28, p. 507)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-19_6a555800.webp" alt="Figure 46.19"><figcaption>Nummular eczema: scaly, red, coin-shaped plaque favoring lower extremities without silvery scale or extensor bias (Ham's 8e, Fig. 46.19, p. 499)</figcaption></figure>
-
-<figure><img src="hams8e_ch46_figure-46-13_2aebba0d.webp" alt="Figure 46.13"><figcaption>Topical steroid-induced skin atrophy and ulceration from a commonly prescribed antifungal/steroid combination (Ham's 8e, Fig. 46.13, p. 496)</figcaption></figure>
-
-**Dry skin care recommendations (LOE = D)**
-
-| Measure | Practical recommendation |
-| --- | --- |
-| **Soaps and fragrances** | Avoid non-sensitive-skin soaps and bubble baths; choose **unfragranced** products rather than "unscented" ones (unscented products often contain neutralizing fragrances that trigger contact dermatitis) |
-| **Chemical irritants** | Wear protective gloves when doing household chores |
-| **Emollient timing & vehicle** | Apply **cream or ointment** emollients before the skin dries (**within 3 minutes** of bathing); lotions are less effective |
-| **Bathing technique** | Avoid abrasive scrubbing, hot water, long baths, and excessive bathing; cleanse mainly hair-bearing or visibly soiled areas rather than lathering the entire body |
-| **Indoor humidity** | Consider a humidifier set to approximately **50%** humidity in dry climates |
-
-**Choosing potency and vehicle of topical anti-inflammatory medications**
-
-| Factor | Prescribing pearl |
-| --- | --- |
-| **Anatomic site: acral** | Palms/soles absorb poorly and tolerate **mid- to high-potency** steroids |
-| **Anatomic site: face & folds** | Facial and intertriginous skin carry high atrophy risk; use **low-potency** steroids |
-| **Anatomic site: hair-bearing** | Prefer gels, lotions, shampoos, oils, or foams over ointments and creams |
-| **Patient preference** | Adherence guides vehicle selection (e.g., avoid greasy ointments if the patient will not apply them) |
-| **Thickened, scaly skin** | Poor penetration requires a **high-potency** steroid molecule |
-| **Severely inflamed, lichenified, or eroded skin** | Consider occluding the steroid under moistened dressings or plastic wrap for up to several hours as tolerated to boost penetration |
-| **Alcohol-based vehicles** | Solutions tend to sting and irritate open or inflamed skin |
-| **Ointment vehicles** | More potent than other vehicles containing the same steroid molecule |
-| **Propylene glycol** | Common excipient in topical agents that can trigger irritant contact dermatitis |
-
-*Steroid potency examples (Ham's Table 46.7):* **High-potency:** clobetasol 0.05%, halobetasol 0.05%, betamethasone dipropionate 0.05%, fluocinonide 0.05%. **Mid-potency:** triamcinolone 0.1%, betamethasone valerate 0.1%, fluocinolone propionate 0.05%. **Low-potency:** hydrocortisone butyrate 0.1%, hydrocortisone 2.5%, desonide 0.05%.
-
-**Estimating topical medication quantity (fingertip units)**
-
-| Body site to cover | Fingertip units (FTU) | Grams needed for BID application × 2 weeks |
-| --- | --- | --- |
-| **One entire hand** | 1 | 14 g |
-| **One entire foot** | 2 | 28 g |
-| **Neck and face** | 2.5 | 35 g |
-| **One entire arm** | 3 | 42 g |
-| **One entire leg** | 6 | 84 g |
-| **Torso (anterior or posterior only)** | 7 | 98 g |
-
-*Definition:* Assuming an ~0.1-mm layer, **1 fingertip unit (FTU)** is a strip of medication dispensed along the volar index finger from the distal interphalangeal joint to the fingertip.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 488, 493, 496–499, 507</p>
-
-### Grover disease, seborrheic dermatitis, and rosacea
-
-- **Grover disease (transient acantholytic dermatosis):** Recrudescent, pruritic, pink-to-brown papulovesicular torso eruption classically affecting middle-aged or older men and worsening with warmth (though it also occurs in women and cool settings). Predispositions include malignancy, chemotherapy (**docetaxel**), febrile illness, prolonged bed rest, **BRAF inhibitors** (vemurafenib, dabrafenib), and **immune checkpoint inhibitors** (ipilimumab, nivolumab). Differentiate from folliculitis and truncal seborrheic dermatitis. Advise avoiding excess heat and sweating (LOE D); OTC **menthol-containing lotions** are the safest first-line option (author opinion), escalating to **medium-potency topical steroids**, or **low-dose oral isotretinoin** for recalcitrant cases (LOE C).
-
-<figure><img src="hams8e_ch46_figure-46-29_fa859daa.webp" alt="Figure 46.29"><figcaption>Grover disease presenting as pruritic red papules on the back that worsen with heat (Ham's 8e, Fig. 46.29, p. 507)</figcaption></figure>
-
-- **Seborrheic dermatitis:** Relapsing, pruritic, greasy, scaly, poorly demarcated patches on scalp, eyebrows, glabella, nasolabial folds, external auditory canal, retroauricular neck, central chest, and axilla (~**10%** general prevalence; elevated in **neurologic disorders** and present in **85%–95%** of advanced **HIV**, often emerging when **CD4 <450–550 cells/μL**). Linked to an exuberant inflammatory response to *Malassezia* and altered surface lipids. Differentiate from psoriasis (sharper borders, family history, nail pits/oil spots, extensor/umbilical/gluteal plaques), eczema (drier scale, spares central face/chest), dermatophytosis (KOH/culture), and SLE malar rash. **Topical antifungals** are first-line, followed by **calcineurin inhibitors** or short low-potency topical steroids; daily **topical roflumilast foam** (nonsteroidal PDE-4 inhibitor for face, scalp, and trunk) reduces redness, inflammation, and scaling while preserving the skin barrier (LOE A).
-
-<figure><img src="hams8e_ch46_figure-46-30_4857c3e0.webp" alt="Figure 46.30"><figcaption>Seborrheic dermatitis involving the glabella, eyebrows, and nasolabial folds (Ham's 8e, Fig. 46.30, p. 507)</figcaption></figure>
-
-**Treatment options for seborrheic dermatitis**
-
-| Topical regimen | LOE | Examples and clinical notes |
-| --- | --- | --- |
-| **Antifungals** | A | **Ketoconazole 2%** (LOE A) and **ciclopirox 1%** (LOE A) have stronger evidence than miconazole or clotrimazole; **ketoconazole 2% shampoo once weekly for 6 months** prevents relapse |
-| **Calcineurin inhibitors** (tacrolimus, pimecrolimus) | A (off-label) | Steroid-sparing option for the **face** without atrophy risk; counsel on black-box warning (topical use has not been shown to raise cancer risk) |
-| **Metronidazole** | B (1% gel; mixed for 0.75%) | More side effects (burning, prickling, itching, edema) and lower efficacy for erythema/pruritus than pimecrolimus |
-| **Selenium sulfide 2.5% shampoo** | C | Limited clinical evidence; **ketoconazole 2% shampoo** showed statistically superior response |
-| **Zinc pyrithione 1% shampoo** | B | OTC option, though possibly less effective than ketoconazole; restricted in the EU as reproductive toxic category 1B |
-| **Corticosteroids — scalp** | A | **Betamethasone valerate 0.12% foam** BID × 4 weeks, or **clobetasol propionate 0.05% shampoo** twice weekly up to 2 weeks (≥10-minute dwell time; also lotion/solution/foam) |
-| **Corticosteroids — face** | A | **Mometasone furoate 0.1% cream** (superior to hydrocortisone), **desonide 0.05% cream** BID, or **hydrocortisone 1% cream** BID; counsel on long-term adverse effects and periodic breaks |
-| **Botanic ingredients** | B | Tea tree oil, aloe vera, and *Quassia amara* |
-
-- **Rosacea epidemiology, comorbidities, and triggers:** Affects ~**2%** of the general population, rising sharply after age **50** (peaking at **75–80 years** in men and **60–65 years** in women) and associating with **inflammatory bowel disease, depression, and migraine**. Inflammation (potentially driven by excess ***Demodex*** mites) is aggravated by vasodilatory triggers (UV light, exercise, heat, emotional stress, spicy foods, alcohol); notably, an observational cohort of 83,000 women linked **higher coffee intake to lower rosacea risk**. Up to **60%** develop **ocular rosacea**, with ~**40%** of those showing **corneal involvement**—treat with eyelid hygiene scrubs, warm compresses, and eye specialist referral.
-- **Rosacea differential diagnosis:** Unlike acne vulgaris, papulopustular rosacea lacks **comedones**. Unlike **acute SLE malar rash**, erythematotelangiectatic rosacea features individual blanching telangiectasias, papules/pustules, absence of systemic symptoms, and involvement of the **nasolabial folds** (generally spared in SLE). Avoid triggers (LOE D) and tailor therapy to dominant features.
-
-<figure><img src="hams8e_ch46_figure-46-31_38440391.webp" alt="Figure 46.31"><figcaption>Rosacea manifesting with pustules and telangiectasias (Ham's 8e, Fig. 46.31, p. 508)</figcaption></figure>
-
-**Clinical subtypes of rosacea**
-
-| Clinical subtype | Description |
-| --- | --- |
-| **Erythematotelangiectatic** | Flushing and persistent central facial erythema with or without telangiectasia |
-| **Papulopustular** | Persistent central facial erythema with transient central facial papules, pustules, or both |
-| **Phymatous** | Skin thickening, irregular surface nodularities, and enlargement of the nose, chin, forehead, cheeks, or ears |
-| **Ocular** | Foreign-body sensation, burning/stinging, dryness, itching, photophobia, blurred vision, scleral/ocular telangiectasia, or periorbital edema |
-| **Other variants** | Granulomatous: noninflammatory, hard brown, yellow, or red cutaneous papules or nodules |
-
-**Rosacea features and 2019 National Rosacea Society (NRS) diagnostic criteria**
-
-| Feature tier | Clinical manifestation |
-| --- | --- |
-| **Diagnostic (≥1 confirms rosacea)** | Fixed centrofacial erythema in a characteristic pattern that may periodically intensify |
-| **Diagnostic (≥1 confirms rosacea)** | Phymatous changes |
-| **Major (≥2 confirm rosacea)** | Flushing |
-| **Major (≥2 confirm rosacea)** | Papules and pustules |
-| **Major (≥2 confirm rosacea)** | Ocular: lid-margin telangiectasia, interpalpebral conjunctival injection, spade-shaped corneal infiltrates, scleritis, or sclerokeratitis |
-| **Secondary (minor)** | Burning sensation |
-| **Secondary (minor)** | Stinging sensation |
-| **Secondary (minor)** | Edema |
-| **Secondary (minor)** | Dryness |
-| **Secondary (minor)** | Ocular: "honey crust" and lash-base collarettes, lid-margin irregularity, or evaporative tear dysfunction (rapid tear breakup time) |
-
-**Treatment options for cutaneous rosacea**
-
-| Route and regimen | Target rosacea feature | LOE | Key evidence and clinical notes |
-| --- | --- | --- | --- |
-| **Oral doxycycline** | Erythema, papules/pustules, ocular, active inflamed phymas (combination only) | A | Modified-release **40 mg** capsule (30 mg IR + 10 mg DR beads) causes fewer AEs without bacterial resistance; modest ocular benefit (LOE B); avoid in liver disease; generic immediate-release often used off-label if cost-prohibitive (LOE D) |
-| **Oral minocycline** | Erythema, papules/pustules, ocular, active inflamed phymas (combination only) | B | **100 mg** noninferior to doxycycline 40 mg over 16 weeks for papulopustular rosacea; risk of **hyperpigmentation after >1 year** |
-| **Oral isotretinoin** | Papules/pustules, active inflamed phymas (combination only) | B | Low-dose **0.25 mg/kg/day** effective for difficult papulopustular rosacea in an RCT; **0.3 mg/kg/day** noninferior to doxycycline for papulopustular/phymatous disease; requires pregnancy prevention protocols where applicable |
-| **Oral carvedilol** | Erythema | C | Used for facial flushing and persistent erythema |
-| **Topical azelaic acid 15%–20%** | Erythema, papules/pustules | A | Generic available (lower strengths OTC); **15%** more effective than metronidazole 0.75% for papulopustular lesions and erythema but causes more irritation/stinging; once-daily as effective as BID |
-| **Topical brimonidine 0.33%** | Erythema | A | Approved for persistent erythema (no generic noted); use caution in cardiovascular disease |
-| **Topical ivermectin 1%** | Erythema, papules/pustules | A | Anti-*Demodex* (and other) effects; superior to metronidazole for papulopustular lesions; effective alone or with carvedilol for persistent erythema (~**10%** have transient week-1 flare from killed mites, manageable with short-term topical steroids); **1% cream on eyelashes 15 min once weekly** improves *Demodex* blepharitis |
-| **Topical metronidazole 0.75% / 1%** | Papules/pustules | A | Generic available; effective for active disease and maintenance to cut flares; no efficacy difference between 0.75% and 1% |
-| **Topical oxymetazoline 1%** | Erythema / telangiectasia | A | Approved 1% cream for persistent facial erythema (much higher concentration than OTC nasal decongestant spray, which has mixed anecdotal results) |
-| **Topical permethrin 5%** | Papules/pustules | B | Cream BID × 2 months matched metronidazole in an RCT for papulopustular rosacea; once/twice daily treats demodicosis; combined with oral isotretinoin in ivermectin-refractory demodicosis |
-| **Topical sodium sulfacetamide 10%** | Erythema | B | Also improves seborrhea; sulfur-containing formulations may add theoretical benefit |
-| **Topical pimecrolimus 1%** | Papules/pustules | C | Very limited, weak data for mild-to-moderate inflammatory rosacea; rare reports of rosacea exacerbation |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 498–503, 507–508</p>
-
-</div>

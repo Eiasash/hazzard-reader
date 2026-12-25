@@ -288,112 +288,6 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 <p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard pp. 1473–1480</a>; Harrison 22e, pp. 765–769, 807; Halm et al. (2004); IMA (2025); KDIGO (2026); AABB (2023, 2025)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5967f5970f29d909cde6fe19,mcq-e3641c7ad953ca3a3d403746,mcq-b64b2a93425c5569d9a155e6,mcq-e8b485ecde3675dc9786a734">Asked 4x · 2024, 2022, 2020</a></p>
 
-## Israeli context
-
-**פענוח בדיקות ברזל במחלות כרוניות ודלקת.** בהנחיה הקלינית של ההסתדרות הרפואית בישראל (הר״י) מיוני 2025 לאבחון, מניעה וטיפול בחסר ברזל במבוגרים (מעל גיל 18, ללא נשים בהיריון), אנמיה מוגדרת כהמוגלובין מתחת ל־**13 גרם/ד״ל** בגברים ומתחת ל־**12 גרם/ד״ל** בנשים, ויש לפרש את ספירת הדם יחד עם **פריטין** ו**רוויית טרנספרין (TSAT)**. במצבי דלקת או מחלה כרונית (אי־ספיקת לב, אי־ספיקת כליות), **פריטין מתחת ל־100 נ״ג/מ״ל** (או מתחת ל־200 נ״ג/מ״ל בדיאליזה) עם `TSAT < 20%` מגדיר חסר ברזל אבסולוטי, ואילו **פריטין מעל 100 נ״ג/מ״ל** עם `TSAT < 20%` משקף **חסר ברזל פונקציונלי** (כליאת ברזל עקב עליית הפסידין). גם בחולה עם מחלת כליות כרונית יש לשלול דימום, דלקת, המוליזה ומחלת מח עצם לפני שמייחסים את האנמיה לחסר אריתרופואיטין. [הנחיית הר״י לחסר ברזל במבוגרים, יוני 2025, עמ׳ 6–7 ו־12](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
-
-**בחירת טיפול בברזל ובאריתרופואיטין בישראל.** ברזל פומי מתאים לרוב המטופלים (מינון יומי של לפחות **30 מ״ג** ועד **80 מ״ג** ברזל אלמנטלי): ההנחיה מבחינה בין **מלחי ברזל** (שניתן ליטול **אחת ליומיים לסירוגין**) לבין **ברזל סוכרוזומאלי** (שיש ליטול **פעם ביום**). ברזל תוך־ורידי מומלץ באי־סבילות גסטרואינטסטינלית, תת־ספיגה (כולל לאחר ניתוח בריאטרי), מחלות דלקתיות או תגובה לא מספקת, ו**יש להימנע ממתן ברזל תוך־ורידי במהלך זיהום פעיל**. במחלת כליות כרונית ההנחיה ממליצה ככלל **לא להתחיל טיפול באריתרופואיטין כאשר ההמוגלובין מעל 10.0 גרם/ד״ל**, תוך התאמה אינדיבידואלית לתסמינים ולסיכוני שבץ, יתר לחץ דם וממאירות. [הנחיית הר״י, עמ׳ 8–10 ו־12–13](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
-
-**בירור אנמיה חדשה בגיל המבוגר.** המערך ההמטולוגי במרכז הרפואי ת״א (איכילוב) מדגיש כי אנמיה חדשה בגיל מבוגר עשויה להיות ביטוי למחלה דלקתית או ממאירה, ובהתאם להקשר הקליני נעזרים בבדיקות הפטוגלובין וקומבס בחשד להמוליזה או בגסטרוסקופיה וקולונוסקופיה בחשד לאיבוד דם ממערכת העיכול. [איכילוב, אנמיה בגיל המבוגר – אבחון וטיפול](https://www.tasmc.org.il/health/hematology/anemia/).
-
-## Test yourself
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5967f5970f29d909cde6fe19"><span>May 2024 Q36</span> Normocytic anemia in pneumonia with elevated creatinine, normal LDH, and high ferritin: renal anemia vs prosthetic-valve hemolysis trap</a> <a class="study-source-link" href="?chapter=94#p1480" aria-label="exam reference, p1480">p1480</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b64b2a93425c5569d9a155e6"><span>June 2022 Q59</span> Stable nondialysis CKD with hemoglobin 11.1 g/dL and ferritin 354 ng/mL: when observation beats starting an ESA or IV iron</a> <a class="study-source-link" href="?chapter=94#p1480" aria-label="8e teaching passage, p1480">p1480</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e3641c7ad953ca3a3d403746"><span>June 2022 Q68</span> Isolated normocytic anemia (Hb 8.5 g/dL) with normal ferritin and iron indices after hip fracture fixation</a> <a class="study-source-link" href="?chapter=94#p1474" aria-label="8e teaching passage, p1474">p1474</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e8b485ecde3675dc9786a734"><span>2020 Q41</span> MRSA sepsis and pressure injuries with low iron, low transferrin, elevated ferritin, and CRP 158 mg/L</a> <a class="study-source-link" href="?chapter=94#p1480" aria-label="8e teaching passage, p1480">p1480</a></p>
-
-<details class="study-self-check" data-check-key="94s:recall-1"><summary>What are the three hallmarks of the aged hematopoietic system and their respective clinical manifestations?</summary>
-
-<strong>HSC decline, CHIP, and myeloid skewing</strong> impair stress hematopoiesis (4 divisions), raise myeloid malignancy 10-fold, and cause immunodeficiency (~25% lymphopenia, raising mortality). [<a href="?chapter=94#p1473">pp. 1473–1476</a>]
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-2"><summary>How do CHIP and CCUS differ under WHO 2022 criteria, and what are CHIP's age prevalence and top driver genes?</summary>
-
-<strong>CCUS adds persistent unexplained cytopenia to CHIP</strong> without meeting criteria for defined myeloid neoplasms (WHO 5th edition). WHO defines CHIP by myeloid-associated mutations at VAF ≥2% (≥4% for X-linked mutations in males). CHIP prevalence reaches 15% in the 70s and 20% in the 90s [<a href="?chapter=94#p1475">p. 1475</a>]. Common CHIP mutations involve DNMT3A, TET2, and ASXL1 [<a href="?chapter=94#p1475">p. 1475</a>]. Most CHIP does not evolve into MDS or AML [<a href="?chapter=94#p1476">p. 1476</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-3"><summary>Which intrinsic and bone marrow niche shifts drive HSC aging and myeloid skewing?</summary>
-
-<strong>CpG C→T transitions, ROS accumulation, and Wnt5a–Cdc42 activation (loss of polarity)</strong> drive intrinsic HSC aging [<a href="?chapter=94#p1477">p. 1477</a>]. Aged HSCs shift to the sinusoidal niche alongside marrow adipogenesis and sympathetic adrenergic myeloid skewing [<a href="?chapter=94#p1479">p. 1479</a>]. Interleukin-1 induces myeloid skewing and IL-6 promotes thrombopoiesis during inflammaging [<a href="?chapter=94#p1479">p. 1479</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-4"><summary>Does normal aging lower hemoglobin, and how is unexplained anemia of the elderly (UAE) defined?</summary>
-
-<strong>No; aging spares hemoglobin</strong> (&lt;13 g/dL men, &lt;12 g/dL women) [<a href="?chapter=94#p1479">p. 1479</a>]. UAE (34%–44%) is a diagnosis of exclusion often linked to insufficient EPO [<a href="?chapter=94#p1480">p. 1480</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-5"><summary>Which tests belong in Tier 1 versus Tier 2 of the anemia evaluation, and when is bone marrow biopsy mandatory?</summary>
-
-<strong>Tier 1: CBC/diff, retics, ferritin/iron, creatinine, B12/RBC folate, TFTs/LFTs</strong>; Tier 2: EPO, copper, zinc, CRP, LDH, haptoglobin, SPEP; mandatory biopsy if malignancy suspected. (<a href="?chapter=94#p1480">p. 1480</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-6"><summary>Why is alternate-day oral iron preferred, when is IV iron chosen, and what are the KDIGO 2026 CKD ESA thresholds?</summary>
-
-<strong>Oral iron raises hepcidin ≤24h</strong>, blocking next-day absorption; give IV if oral fails, and start CKD ESA (post-iron) at Hb 8.5–10.0 g/dL (target <11.5). (<a href="?chapter=94#p1480">p. 1480</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-7"><summary>How do Hazzard's transfusion thresholds compare with AABB 2023/2025 guidelines and adapted chronic hemolysis?</summary>
-
-<strong>Hazzard uses <7 g/dL generally and <8 g/dL for end-organ ischemia</strong> [<a href="?chapter=94#p1480">p. 1480</a>]. Per AABB guidelines (Carson et al., JAMA), clinicians may choose 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or preexisting CVD. In acute MI, AABB (Pagano et al., Ann Intern Med) conditionally suggests <10 g/dL. Do not transfuse an asymptomatic chronic hemolytic baseline of 6 g/dL up to 7 g/dL [<a href="?chapter=94#p1480">p. 1480</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-8"><summary>How many self-renewal divisions does a hematopoietic stem cell undergo before losing regenerative potential, and what cells supply daily blood?</summary>
-
-<strong>HSCs undergo 4 self-renewal divisions</strong> before dormancy, losing regenerative potential on the 5th; downstream multipotent repopulating progenitors (MultiRPs) supply daily blood. (<a href="?chapter=94#p1474">p. 1474</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-9"><summary>How common is baseline lymphopenia in older adults, and what is its prognostic significance?</summary>
-
-<strong>About 25% of older adults</strong> have baseline lymphopenia, which serves as an independent risk factor for mortality. (<a href="?chapter=94#p1476">p. 1476</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-10"><summary>What are the WHO hemoglobin cutoffs defining anemia, and how does community anemia prevalence change from age ≥65 to ≥85?</summary>
-
-<strong>Hb <13 g/dL (<130 g/L) men and <12 g/dL (<120 g/L) nonpregnant women</strong>; prevalence rises from >10% at ≥65 to >20% at ≥85. (<a href="?chapter=94#p1479">p. 1479</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-11"><summary>What are the approximate shares of major anemia etiologies in older adults?</summary>
-
-<strong>UAE leads (34%–44%)</strong>, followed by iron deficiency (12%–20%), chronic inflammation (6%–20%), MDS (9%–16%), CKD (4%–8%), B12/folate (0%–14%), and hematologic malignancy (0%–2%). (<a href="?chapter=94#p1480">p. 1480</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-12"><summary>How large was the perioperative hemoglobin drop after hip-fracture surgery in the Halm et al. (2004) cohort, and why does recovery lag in older adults?</summary>
-
-<strong>Mean hemoglobin dropped 2.8 ± 1.6 g/dL</strong> (n = 550; 93.0% anemic at nadir) because aged HSCs mount blunted stress-induced hematopoiesis. (<a href="?chapter=94#p1474">p. 1474</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-13"><summary>Which single-nucleotide mutation predominates in aging HSCs, and how does marrow niche localization shift with age?</summary>
-
-<strong>C→T transitions at CpG dinucleotides predominate</strong> as single-nucleotide mutations in aging HSCs [<a href="?chapter=94#p1477">p. 1477</a>]. Aged HSCs migrate from the periendosteal arteriolar niche to the sinusoidal niche [<a href="?chapter=94#p1479">p. 1479</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="94s:recall-14"><summary>When should intravenous iron be avoided despite documented iron deficiency?</summary>  Avoid intravenous iron <strong>during active infection</strong>, as the Israeli Medical Association guideline notes ongoing debate over infection risk with intravenous iron. Intravenous iron is used when oral iron fails or is not tolerated [<a href="?chapter=94#p1480">p. 1480</a>].  </details>
-
-<details class="study-self-check" data-check-key="94s:recall-15"><summary>What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?</summary>
-
-<strong>Ferritin <30 ng/mL</strong> diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD uses <100 ng/mL with TSAT <20% (Israeli Medical Association guideline, 2025). Hazzard lists ferritin in the first-tier anemia work-up but gives no cut-off (<a href="?chapter=94#p1480">p. 1480</a>).
-
-</details>
-
-<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 
@@ -504,3 +398,113 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 <p class="section-sources">Sources: Ham's 8e, p. 418</p>
 
 </div>
+
+## Israeli context
+
+**פענוח בדיקות ברזל במחלות כרוניות ודלקת.** בהנחיה הקלינית של ההסתדרות הרפואית בישראל (הר״י) מיוני 2025 לאבחון, מניעה וטיפול בחסר ברזל במבוגרים (מעל גיל 18, ללא נשים בהיריון), אנמיה מוגדרת כהמוגלובין מתחת ל־**13 גרם/ד״ל** בגברים ומתחת ל־**12 גרם/ד״ל** בנשים, ויש לפרש את ספירת הדם יחד עם **פריטין** ו**רוויית טרנספרין (TSAT)**.
+
+במצבי דלקת או מחלה כרונית (אי־ספיקת לב, אי־ספיקת כליות), **פריטין מתחת ל־100 נ״ג/מ״ל** (או מתחת ל־200 נ״ג/מ״ל בדיאליזה) עם `TSAT < 20%` מגדיר חסר ברזל אבסולוטי, ואילו **פריטין מעל 100 נ״ג/מ״ל** עם `TSAT < 20%` משקף **חסר ברזל פונקציונלי** (כליאת ברזל עקב עליית הפסידין). גם בחולה עם מחלת כליות כרונית יש לשלול דימום, דלקת, המוליזה ומחלת מח עצם לפני שמייחסים את האנמיה לחסר אריתרופואיטין. [הנחיית הר״י לחסר ברזל במבוגרים, יוני 2025, עמ׳ 6–7 ו־12](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
+
+**בחירת טיפול בברזל ובאריתרופואיטין בישראל.** ברזל פומי מתאים לרוב המטופלים (מינון יומי של לפחות **30 מ״ג** ועד **80 מ״ג** ברזל אלמנטלי): ההנחיה מבחינה בין **מלחי ברזל** (שניתן ליטול **אחת ליומיים לסירוגין**) לבין **ברזל סוכרוזומאלי** (שיש ליטול **פעם ביום**). ברזל תוך־ורידי מומלץ באי־סבילות גסטרואינטסטינלית, תת־ספיגה (כולל לאחר ניתוח בריאטרי), מחלות דלקתיות או תגובה לא מספקת, ו**יש להימנע ממתן ברזל תוך־ורידי במהלך זיהום פעיל**.
+
+במחלת כליות כרונית ההנחיה ממליצה ככלל **לא להתחיל טיפול באריתרופואיטין כאשר ההמוגלובין מעל 10.0 גרם/ד״ל**, תוך התאמה אינדיבידואלית לתסמינים ולסיכוני שבץ, יתר לחץ דם וממאירות. [הנחיית הר״י, עמ׳ 8–10 ו־12–13](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
+
+**בירור אנמיה חדשה בגיל המבוגר.** המערך ההמטולוגי במרכז הרפואי ת״א (איכילוב) מדגיש כי אנמיה חדשה בגיל מבוגר עשויה להיות ביטוי למחלה דלקתית או ממאירה, ובהתאם להקשר הקליני נעזרים בבדיקות הפטוגלובין וקומבס בחשד להמוליזה או בגסטרוסקופיה וקולונוסקופיה בחשד לאיבוד דם ממערכת העיכול. [איכילוב, אנמיה בגיל המבוגר – אבחון וטיפול](https://www.tasmc.org.il/health/hematology/anemia/).
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5967f5970f29d909cde6fe19"><span>May 2024 Q36</span> Normocytic anemia in pneumonia with elevated creatinine, normal LDH, and high ferritin: renal anemia vs prosthetic-valve hemolysis trap</a> <a class="study-source-link" href="?chapter=94#p1480" aria-label="exam reference, p1480">p1480</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b64b2a93425c5569d9a155e6"><span>June 2022 Q59</span> Stable nondialysis CKD with hemoglobin 11.1 g/dL and ferritin 354 ng/mL: when observation beats starting an ESA or IV iron</a> <a class="study-source-link" href="?chapter=94#p1480" aria-label="8e teaching passage, p1480">p1480</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e3641c7ad953ca3a3d403746"><span>June 2022 Q68</span> Isolated normocytic anemia (Hb 8.5 g/dL) with normal ferritin and iron indices after hip fracture fixation</a> <a class="study-source-link" href="?chapter=94#p1474" aria-label="8e teaching passage, p1474">p1474</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e8b485ecde3675dc9786a734"><span>2020 Q41</span> MRSA sepsis and pressure injuries with low iron, low transferrin, elevated ferritin, and CRP 158 mg/L</a> <a class="study-source-link" href="?chapter=94#p1480" aria-label="8e teaching passage, p1480">p1480</a></p>
+
+<details class="study-self-check" data-check-key="94s:recall-1"><summary>What are the three hallmarks of the aged hematopoietic system and their respective clinical manifestations?</summary>
+
+<strong>HSC decline, CHIP, and myeloid skewing</strong> impair stress hematopoiesis (4 divisions), raise myeloid malignancy 10-fold, and cause immunodeficiency (~25% lymphopenia, raising mortality). [<a href="?chapter=94#p1473">pp. 1473–1476</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-2"><summary>How do CHIP and CCUS differ under WHO 2022 criteria, and what are CHIP's age prevalence and top driver genes?</summary>
+
+<strong>CCUS adds persistent unexplained cytopenia to CHIP</strong> without meeting criteria for defined myeloid neoplasms (WHO 5th edition). WHO defines CHIP by myeloid-associated mutations at VAF ≥2% (≥4% for X-linked mutations in males). CHIP prevalence reaches 15% in the 70s and 20% in the 90s [<a href="?chapter=94#p1475">p. 1475</a>]. Common CHIP mutations involve DNMT3A, TET2, and ASXL1 [<a href="?chapter=94#p1475">p. 1475</a>]. Most CHIP does not evolve into MDS or AML [<a href="?chapter=94#p1476">p. 1476</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-3"><summary>Which intrinsic and bone marrow niche shifts drive HSC aging and myeloid skewing?</summary>
+
+<strong>CpG C→T transitions, ROS accumulation, and Wnt5a–Cdc42 activation (loss of polarity)</strong> drive intrinsic HSC aging [<a href="?chapter=94#p1477">p. 1477</a>]. Aged HSCs shift to the sinusoidal niche alongside marrow adipogenesis and sympathetic adrenergic myeloid skewing [<a href="?chapter=94#p1479">p. 1479</a>]. Interleukin-1 induces myeloid skewing and IL-6 promotes thrombopoiesis during inflammaging [<a href="?chapter=94#p1479">p. 1479</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-4"><summary>Does normal aging lower hemoglobin, and how is unexplained anemia of the elderly (UAE) defined?</summary>
+
+<strong>No; aging spares hemoglobin</strong> (&lt;13 g/dL men, &lt;12 g/dL women) [<a href="?chapter=94#p1479">p. 1479</a>]. UAE (34%–44%) is a diagnosis of exclusion often linked to insufficient EPO [<a href="?chapter=94#p1480">p. 1480</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-5"><summary>Which tests belong in Tier 1 versus Tier 2 of the anemia evaluation, and when is bone marrow biopsy mandatory?</summary>
+
+<strong>Tier 1: CBC/diff, retics, ferritin/iron, creatinine, B12/RBC folate, TFTs/LFTs</strong>; Tier 2: EPO, copper, zinc, CRP, LDH, haptoglobin, SPEP; mandatory biopsy if malignancy suspected. (<a href="?chapter=94#p1480">p. 1480</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-6"><summary>Why is alternate-day oral iron preferred, when is IV iron chosen, and what are the KDIGO 2026 CKD ESA thresholds?</summary>
+
+<strong>Oral iron raises hepcidin ≤24h</strong>, blocking next-day absorption; give IV if oral fails, and start CKD ESA (post-iron) at Hb 8.5–10.0 g/dL (target <11.5). (<a href="?chapter=94#p1480">p. 1480</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-7"><summary>How do Hazzard's transfusion thresholds compare with AABB 2023/2025 guidelines and adapted chronic hemolysis?</summary>
+
+<strong>Hazzard uses <7 g/dL generally and <8 g/dL for end-organ ischemia</strong> [<a href="?chapter=94#p1480">p. 1480</a>]. Per AABB guidelines (Carson et al., JAMA), clinicians may choose 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or preexisting CVD. In acute MI, AABB (Pagano et al., Ann Intern Med) conditionally suggests <10 g/dL. Do not transfuse an asymptomatic chronic hemolytic baseline of 6 g/dL up to 7 g/dL [<a href="?chapter=94#p1480">p. 1480</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-8"><summary>How many self-renewal divisions does a hematopoietic stem cell undergo before losing regenerative potential, and what cells supply daily blood?</summary>
+
+<strong>HSCs undergo 4 self-renewal divisions</strong> before dormancy, losing regenerative potential on the 5th; downstream multipotent repopulating progenitors (MultiRPs) supply daily blood. (<a href="?chapter=94#p1474">p. 1474</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-9"><summary>How common is baseline lymphopenia in older adults, and what is its prognostic significance?</summary>
+
+<strong>About 25% of older adults</strong> have baseline lymphopenia, which serves as an independent risk factor for mortality. (<a href="?chapter=94#p1476">p. 1476</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-10"><summary>What are the WHO hemoglobin cutoffs defining anemia, and how does community anemia prevalence change from age ≥65 to ≥85?</summary>
+
+<strong>Hb <13 g/dL (<130 g/L) men and <12 g/dL (<120 g/L) nonpregnant women</strong>; prevalence rises from >10% at ≥65 to >20% at ≥85. (<a href="?chapter=94#p1479">p. 1479</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-11"><summary>What are the approximate shares of major anemia etiologies in older adults?</summary>
+
+<strong>UAE leads (34%–44%)</strong>, followed by iron deficiency (12%–20%), chronic inflammation (6%–20%), MDS (9%–16%), CKD (4%–8%), B12/folate (0%–14%), and hematologic malignancy (0%–2%). (<a href="?chapter=94#p1480">p. 1480</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-12"><summary>How large was the perioperative hemoglobin drop after hip-fracture surgery in the Halm et al. (2004) cohort, and why does recovery lag in older adults?</summary>
+
+<strong>Mean hemoglobin dropped 2.8 ± 1.6 g/dL</strong> (n = 550; 93.0% anemic at nadir) because aged HSCs mount blunted stress-induced hematopoiesis. (<a href="?chapter=94#p1474">p. 1474</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-13"><summary>Which single-nucleotide mutation predominates in aging HSCs, and how does marrow niche localization shift with age?</summary>
+
+<strong>C→T transitions at CpG dinucleotides predominate</strong> as single-nucleotide mutations in aging HSCs [<a href="?chapter=94#p1477">p. 1477</a>]. Aged HSCs migrate from the periendosteal arteriolar niche to the sinusoidal niche [<a href="?chapter=94#p1479">p. 1479</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="94s:recall-14"><summary>When should intravenous iron be avoided despite documented iron deficiency?</summary>  Avoid intravenous iron <strong>during active infection</strong>, as the Israeli Medical Association guideline notes ongoing debate over infection risk with intravenous iron. Intravenous iron is used when oral iron fails or is not tolerated [<a href="?chapter=94#p1480">p. 1480</a>].  </details>
+
+<details class="study-self-check" data-check-key="94s:recall-15"><summary>What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?</summary>
+
+<strong>Ferritin <30 ng/mL</strong> diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD uses <100 ng/mL with TSAT <20% (Israeli Medical Association guideline, 2025). Hazzard lists ferritin in the first-tier anemia work-up but gives no cut-off (<a href="?chapter=94#p1480">p. 1480</a>).
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

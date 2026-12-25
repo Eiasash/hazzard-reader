@@ -354,7 +354,9 @@ Low doses targeting 0.5 to 0.9 ng/mL may be associated with better survival and 
 
 Ivabradine inhibits the sinoatrial *I*f current to cut HF admissions when sinus HR stays ≥70/min (EF ≤35%). Always optimize beta blockers first. Avoid nondihydropyridine CCBs (diltiazem, verapamil) because of negative inotropy. Long-acting dihydropyridines (amlodipine, felodipine) are neutral in HFrEF and may treat refractory angina.
 
-Routine warfarin is not recommended without AF, prior embolus, LV/LA thrombus, or rheumatic mitral disease, and aspirin's value is unestablished in older HF patients without established vascular disease or diabetes. In WARCEF, patients over 60 gained no benefit from warfarin over aspirin, and warfarin caused more major bleeding. In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk. Iron deficiency in HF now means a transferrin saturation below 20%<span class="study-source-link"> (ESC, 2026)</span>.
+Routine warfarin is not recommended without AF, prior embolus, LV/LA thrombus, or rheumatic mitral disease, and aspirin's value is unestablished in older HF patients without established vascular disease or diabetes. In WARCEF, patients over 60 gained no benefit from warfarin over aspirin, and warfarin caused more major bleeding.
+
+In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk. Iron deficiency in HF now means a transferrin saturation below 20%<span class="study-source-link"> (ESC, 2026)</span>.
 
 **Alternative, symptom-relief, and rate-control HFrEF drug limits**
 
@@ -573,158 +575,6 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 <p class="section-sources">Sources: <a href="?chapter=76#p1166">Hazzard pp. 1166–1191</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-78efef2ee60d19f031350bbc,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-3b316d09c1a5d91bc326475c,mcq-551b3101ea16a79edb40dc20,mcq-61c1dacfc6182349c975f40d,mcq-edd8a3bd4e1d30138e1e61de,mcq-38f357fdf35289d175b07a3e,mcq-6109da3d3d42107aafeb13c6,mcq-cb7d90148e8999fdf9097145,mcq-1464838102c98ff3a34184c7,mcq-d034cd9715f2f2dd845cca98,mcq-0081f896ab2a7645732697e6,mcq-e21515dd83a262fc0568e173,mcq-df621afa3901e0520fadaaf0,mcq-ad8f9b04acffdb6278c04c33,mcq-84d3d5742962924755e8f0b3,mcq-df5594e108f43358e8380f42,mcq-81577a261d274597c2f04b65,mcq-eb45fa8e6fd33a1b05b2b1d4,mcq-b2813530d13478a3f7078dae">Asked 23x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
-## Israeli context
-
-### שיקום לב בישראל
-
-באי־ספיקת לב יציבה, התוויה לשיקום לב במסגרת הסל היא **דרגה תפקודית II–III או מקטע פליטה הנמוך מ־35%**. רופא המשפחה או הקרדיולוג מפנה למכון שיקום לב מוכר להערכה רפואית, מבחן מאמץ ובניית תוכנית אישית. יש לבדוק בקופה את משך הזכאות ואת ההשתתפות העצמית לפי המסלול, כגון זכאות של תשעה חודשים בהשתתפות רבעונית במכבי לשיקום מרחוק.
-
-ההערכה וההדרכה מתחילות כבר באשפוז לקראת השחרור, ולאחר האימון בפיקוח במכון נמשך שלב התחזוקה בקהילה. כאשר קיים קושי להגיע למכון, ניתן להפנות לשיקום מרחוק דרך מכון הערוך לכל רמות הסיכון. מסלול השיקום מרחוק כולל אימון אירובי והתנגדות, משוב מקוון אחת לשבועיים ומפגשים תקופתיים עם הצוות המטפל.
-
-<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr54-2006/he/files_circulars_mr_mr54_2006.pdf">חוזר מינהל רפואה 54/2006 (סעיף 1.1.3)</a> · <a href="https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/cardiac-rehabilitation/">משרד הבריאות – שיקום לב</a> · <a href="https://www.maccabi4u.co.il/eligibilites/20593/?id=1473">מכבי – שיקום לב בבית</a></p>
-
-## Test yourself
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b2813530d13478a3f7078dae"><span>2020 Q68</span> Typical physical finding in HFpEF (S4 gallop)</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eb45fa8e6fd33a1b05b2b1d4"><span>2020 Q72</span> Destination LVAD therapy in refractory HFrEF at age 73</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-81577a261d274597c2f04b65"><span>December 2021 Q5</span> Supratherapeutic digoxin exposure (1.4 ng/mL) in CKD after HF discharge</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-df5594e108f43358e8380f42"><span>December 2021 Q59</span> Favorable prognostic factor after HF hospitalization (female sex)</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-84d3d5742962924755e8f0b3"><span>June 2022 Q1</span> Pharmacologic efficacy in HFpEF (digoxin vs beta blockers, loop diuretics, SGLT2 inhibitors)</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ad8f9b04acffdb6278c04c33"><span>June 2022 Q55</span> Carpal tunnel syndrome as extracardiac clue to cardiac amyloidosis</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-df621afa3901e0520fadaaf0"><span>June 2022 Q66</span> Post-pulmonary-edema HFrEF therapy (spironolactone, carvedilol, fluid limit)</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e21515dd83a262fc0568e173"><span>June 2022 Q80</span> Thiamine (vitamin B1) supplementation in HF patients on diuretics</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0081f896ab2a7645732697e6"><span>June 2023 Q37</span> Most common precipitant of HF exacerbation in old age (nonadherence)</a> <a class="study-source-link" href="?chapter=76#p1172" aria-label="exam reference, p1172">p1172</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d034cd9715f2f2dd845cca98"><span>June 2023 Q74</span> Treatment efficacy in older adults with HFrEF (influenza vaccination vs drugs)</a> <a class="study-source-link" href="?chapter=76#p1179" aria-label="exam reference, p1179">p1179</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1464838102c98ff3a34184c7"><span>June 2023 Q88</span> Noncardiac cause of elevated BNP in an older adult (renal failure)</a> <a class="study-source-link" href="?chapter=76#p1174" aria-label="exam reference, p1174">p1174</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-cb7d90148e8999fdf9097145"><span>June 2023 Q96</span> Drug lacking proven HF hospitalization reduction in HFrEF (atenolol)</a> <a class="study-source-link" href="?chapter=76#p1179" aria-label="exam reference, p1179">p1179</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6109da3d3d42107aafeb13c6"><span>June 2023 Basic Q110</span> Acute pulmonary congestion after IV fluids in diastolic HF</a> <a class="study-source-link" href="?chapter=76#p1172" aria-label="exam reference, p1172">p1172</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-38f357fdf35289d175b07a3e"><span>May 2024 Q14</span> NSAID adverse effects and proton-pump inhibitor gastric protection vs renal/HF harm</a> <a class="study-source-link" href="?chapter=76#p1173" aria-label="exam reference, p1173">p1173</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-edd8a3bd4e1d30138e1e61de"><span>May 2024 Q45</span> HFpEF trial endpoints (empagliflozin vs candesartan, beta blockers, digoxin)</a> <a class="study-source-link" href="?chapter=76#p1187" aria-label="exam reference, p1187">p1187</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-61c1dacfc6182349c975f40d"><span>May 2024 Q51</span> Criteria for cardiac resynchronization therapy (CRT) implantation</a> <a class="study-source-link" href="?chapter=76#p1184" aria-label="exam reference, p1184">p1184</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-551b3101ea16a79edb40dc20"><span>May 2024 Q56</span> Pathophysiology of hypertensive HFpEF with apical S4 (impaired relaxation)</a> <a class="study-source-link" href="?chapter=76#p1175" aria-label="exam reference, p1175">p1175</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3b316d09c1a5d91bc326475c"><span>September 2024 Q49</span> Cause of high-output heart failure (vitamin B1 / thiamine deficiency)</a> <a class="study-source-link" href="?chapter=76#p1172" aria-label="exam reference, p1172">p1172</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d6f42ab8d1be3a2ddc5790b8"><span>September 2024 Q60</span> Hydralazine plus nitrates for ACE-inhibitor intolerance in HFrEF</a> <a class="study-source-link" href="?chapter=76#p1181" aria-label="exam reference, p1181">p1181</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-65f1b2348078e99a77093d23"><span>September 2024 Q85</span> Sacubitril/valsartan versus ACE inhibitor (less creatinine elevation)</a> <a class="study-source-link" href="?chapter=76#p1180" aria-label="exam reference, p1180">p1180</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-78efef2ee60d19f031350bbc"><span>June 2025 Q92</span> LVAD versus CRT or MitraClip in refractory HFrEF with narrow QRS</a> <a class="study-source-link" href="?chapter=76#p1189" aria-label="exam reference, p1189">p1189</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-777d91eb7840ca302219d066"><span>June 2025 Basic Q149</span> HFrEF drug that does not slow heart rate (eplerenone)</a> <a class="study-source-link" href="?chapter=76#p1181" aria-label="exam reference, p1181">p1181</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-538cb2dab0c6ea72540a81e9"><span>June 2026 Basic Q147</span> Finding that is NOT an SGLT2-inhibitor adverse effect (hypomagnesemia)</a> <a class="study-source-link" href="?chapter=76#p1181" aria-label="exam reference, p1181">p1181</a></p>
-
-<details class="study-self-check" data-check-key="76s:recall-16"><summary>How does heart failure prevalence change with age after 40? How does the sex distribution shift after age 65?</summary>
-
-<strong>Prevalence doubles each decade after 40</strong> (>10% in both sexes >80). Most HF patients under 65 are men, whereas women make up over half of HF hospitalizations after 65. [<a href="?chapter=76#p1166">p. 1166</a>]
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-17"><summary>Why are heart failure incidence and prevalence rising despite falling coronary and stroke mortality, and what Doppler filling pattern signals advanced disease rather than normal aging?</summary>
-
-<strong>Improved survival (60% lower stroke mortality)</strong> and aging expand HF; restrictive Doppler (tall narrow E, rapid deceleration, A <50% E) marks high diastolic pressure. (<a href="?chapter=76#p1165">pp. 1165–1170</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-3"><summary>What are the four principal age-related cardiovascular changes that predispose older adults to heart failure?</summary>
-
-<strong>Beta-receptor desensitization, arterial stiffness, impaired relaxation, mitochondrial ATP deficit</strong> raise HF risk as afterload rises and atrial contraction supplies up to 30%–40% of end-diastolic volume. (<a href="?chapter=76#p1167">pp. 1167–1170</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-4"><summary>What are the five often-overlooked causes of high-output heart failure, and what is the single most common precipitant of exacerbations in established heart failure?</summary>
-
-<strong>Chronic anemia, hyperthyroidism, thiamine deficiency, AV shunting, morbid obesity</strong> cause high-output HF; medication or diet nonadherence drives up to two-thirds of exacerbations. (<a href="?chapter=76#p1171">pp. 1171–1172</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-5"><summary>How common is wild-type transthyretin cardiac amyloidosis in hospitalized older adults with thickened-wall HFpEF, what classic extracardiac clue points to it, and what did tafamidis achieve in ATTR-ACT?</summary>
-
-<strong>13% prevalence</strong> in hospitalized HFpEF with wall thickness >12 mm [<a href="?chapter=76#p1171">p. 1171</a>]. Bilateral carpal tunnel syndrome is an extracardiac clue to transthyretin amyloidosis (Harrison [p. 2021]). In ATTR-ACT, tafamidis lowered all-cause mortality (29.5% vs 42.9%) and reduced cardiovascular hospitalizations by 32% [<a href="?chapter=76#p1188">p. 1188</a>]. Its bioequivalent daily doses are 80 mg tafamidis meglumine or 61 mg tafamidis free acid [<a href="?chapter=76#p1188">p. 1188</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-6"><summary>Which physical examination findings are highly specific for heart failure in older adults, and which bedside findings favor HFpEF over HFrEF?</summary>
-
-<strong>Pulsus alternans, S3, and JVD</strong> (abdominojugular reflux) are specific; HFpEF favors age >70, female, hypertension, preserved PMI, S4, LVH, absent JVD and edema. (<a href="?chapter=76#p1173">pp. 1173–1175</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-7"><summary>What BNP cutoffs make heart failure highly likely versus much less likely in a nonobese older adult, and why does specificity decline with age?</summary>
-
-<strong>BNP >500 pg/mL supports HF; <100 pg/mL makes it unlikely</strong> (nonobese), as specificity drops when aging, female sex, renal decline, and anemia raise BNP. (<a href="?chapter=76#p1174">p. 1174</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-8"><summary>What general ejection fraction range and narrower working cutoff does Hazzard use to separate HFrEF from HFpEF, and how do current guidelines classify LVEF?</summary>
-
-<strong>Hazzard separates HFrEF (<45%) and HFpEF (≥45%)</strong> (general <40%–50%); AHA/ACC 2022 uses ≤40%, 41%–49% (HFmrEF), ≥50%, while ESC 2026 uses <50% and ≥50%. (<a href="?chapter=76#p1175">p. 1175</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-9"><summary>Which three beta blockers are the guideline-recommended evidence-based agents for HFrEF, what are their target maintenance doses, and what did SENIORS show?</summary>
-
-<strong>Carvedilol 25–50 mg BID, metoprolol succinate 100–200 mg daily, bisoprolol 10 mg daily</strong>; in SENIORS (n=2,128, ≥70 years), nebivolol cut death or CV hospitalization. (<a href="?chapter=76#p1179">p. 1179</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-10"><summary>How did sacubitril/valsartan compare with enalapril in PARADIGM-HF, what washout is required after an ACE inhibitor, and what alternative is used for ACE-inhibitor or ARB intolerance?</summary>
-
-<strong>Cut CV death or HF hospitalization 20% vs enalapril</strong> (more hypotension, angioedema; less renal, K+ harm); ≥36h ACEi washout; hydralazine plus nitrates if intolerant. (<a href="?chapter=76#p1180">pp. 1180–1182</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-11"><summary>What renal and potassium contraindications does Hazzard list for MRAs in HFrEF, what is the spironolactone dose range, and what cutoffs do current guidelines use?</summary>
-
-<strong>Hazzard contraindicates Cr ≥2.5 mg/dL or hyperkalemia</strong>; spironolactone 12.5–50 mg daily (check 3–14 days). AHA/ACC 2022 requires eGFR >30, K+ <5.0 (1w, 4w, q6mo). (<a href="?chapter=76#p1181">p. 1181</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-12"><summary>What serum digoxin target range may be associated with better survival in HFrEF, and what did the overall DIG trial show for mortality and hospitalizations?</summary>
-
-<strong>0.5–0.9 ng/mL may be associated with better survival</strong>; DIG cut HF hospitalizations 28% with neutral mortality (34.8% vs 35.1%), and toxicity occurs at therapeutic levels. (<a href="?chapter=76#p1182">pp. 1182–1183</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-13"><summary>What are the core criteria for cardiac resynchronization therapy (CRT), and how does its benefit differ from an implantable cardioverter-defibrillator (ICD)?</summary>
-
-<strong>NYHA II–IV, LVEF ≤35%, QRS ≥150 ms</strong> (LBBB best; moderate 120–149 ms); unlike ICDs preventing sudden death only, CRT improves symptoms, QoL, and survival. (<a href="?chapter=76#p1184">p. 1184</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-14"><summary>What did EMPEROR-Preserved show for empagliflozin in HFpEF, and which two foundational drug classes now carry Class I recommendations across all symptomatic HF in the 2026 ESC guideline?</summary>
-
-<strong>Empagliflozin cut CV death/hospitalization (HR 0.79</strong>, 0.69–0.90; EF >40%) via fewer HF admissions regardless of diabetes; ESC 2026 gives Class I to SGLT2i, MRA. (<a href="?chapter=76#p1185">pp. 1185, 1188</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="76s:recall-15"><summary>What is 5-year survival in older adults with established heart failure and in hospitalized patients aged 80 or older, and how do sex and etiology affect prognosis?</summary>
-
-<strong>Five-year survival is <50% in established HF</strong> and <25% if hospitalized at ≥80 years; prognosis is worse in men and ischemic (vs nonischemic) etiology. (<a href="?chapter=76#p1190">p. 1190</a>)
-
-</details>
-
-Past-exam questions linked to this chapter (23): [2020 Q68](?chapter=bank&q=mcq-b2813530d13478a3f7078dae) · [2020 Q72](?chapter=bank&q=mcq-eb45fa8e6fd33a1b05b2b1d4) · [December 2021 Q5](?chapter=bank&q=mcq-81577a261d274597c2f04b65) · [December 2021 Q59](?chapter=bank&q=mcq-df5594e108f43358e8380f42) · [June 2022 Q1](?chapter=bank&q=mcq-84d3d5742962924755e8f0b3) · [June 2022 Q55](?chapter=bank&q=mcq-ad8f9b04acffdb6278c04c33) · [June 2022 Q66](?chapter=bank&q=mcq-df621afa3901e0520fadaaf0) · [June 2022 Q80](?chapter=bank&q=mcq-e21515dd83a262fc0568e173) · [June 2023 Q37](?chapter=bank&q=mcq-0081f896ab2a7645732697e6) · [June 2023 Q74](?chapter=bank&q=mcq-d034cd9715f2f2dd845cca98) · [June 2023 Q88](?chapter=bank&q=mcq-1464838102c98ff3a34184c7) · [June 2023 Q96](?chapter=bank&q=mcq-cb7d90148e8999fdf9097145) · [June 2023 Basic Q110](?chapter=bank&q=mcq-6109da3d3d42107aafeb13c6) · [May 2024 Q14](?chapter=bank&q=mcq-38f357fdf35289d175b07a3e) · [May 2024 Q45](?chapter=bank&q=mcq-edd8a3bd4e1d30138e1e61de) · [May 2024 Q51](?chapter=bank&q=mcq-61c1dacfc6182349c975f40d) · [May 2024 Q56](?chapter=bank&q=mcq-551b3101ea16a79edb40dc20) · [September 2024 Q49](?chapter=bank&q=mcq-3b316d09c1a5d91bc326475c) · [September 2024 Q60](?chapter=bank&q=mcq-d6f42ab8d1be3a2ddc5790b8) · [September 2024 Q85](?chapter=bank&q=mcq-65f1b2348078e99a77093d23) · [June 2025 Q92](?chapter=bank&q=mcq-78efef2ee60d19f031350bbc) · [June 2025 Basic Q149](?chapter=bank&q=mcq-777d91eb7840ca302219d066) · [June 2026 Basic Q147](?chapter=bank&q=mcq-538cb2dab0c6ea72540a81e9)
-
-<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 
@@ -921,3 +771,155 @@ no: Eligible to reduce HF hospitalization and CV death (benefit seen &gt;69 y; d
 <p class="section-sources">Sources: Ham's 8e, pp. 512, 515, 518–519</p>
 
 </div>
+
+## Israeli context
+
+### שיקום לב בישראל
+
+באי־ספיקת לב יציבה, התוויה לשיקום לב במסגרת הסל היא **דרגה תפקודית II–III או מקטע פליטה הנמוך מ־35%**. רופא המשפחה או הקרדיולוג מפנה למכון שיקום לב מוכר להערכה רפואית, מבחן מאמץ ובניית תוכנית אישית. יש לבדוק בקופה את משך הזכאות ואת ההשתתפות העצמית לפי המסלול, כגון זכאות של תשעה חודשים בהשתתפות רבעונית במכבי לשיקום מרחוק.
+
+ההערכה וההדרכה מתחילות כבר באשפוז לקראת השחרור, ולאחר האימון בפיקוח במכון נמשך שלב התחזוקה בקהילה. כאשר קיים קושי להגיע למכון, ניתן להפנות לשיקום מרחוק דרך מכון הערוך לכל רמות הסיכון. מסלול השיקום מרחוק כולל אימון אירובי והתנגדות, משוב מקוון אחת לשבועיים ומפגשים תקופתיים עם הצוות המטפל.
+
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr54-2006/he/files_circulars_mr_mr54_2006.pdf">חוזר מינהל רפואה 54/2006 (סעיף 1.1.3)</a> · <a href="https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/cardiac-rehabilitation/">משרד הבריאות – שיקום לב</a> · <a href="https://www.maccabi4u.co.il/eligibilites/20593/?id=1473">מכבי – שיקום לב בבית</a></p>
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b2813530d13478a3f7078dae"><span>2020 Q68</span> Typical physical finding in HFpEF (S4 gallop)</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eb45fa8e6fd33a1b05b2b1d4"><span>2020 Q72</span> Destination LVAD therapy in refractory HFrEF at age 73</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-81577a261d274597c2f04b65"><span>December 2021 Q5</span> Supratherapeutic digoxin exposure (1.4 ng/mL) in CKD after HF discharge</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-df5594e108f43358e8380f42"><span>December 2021 Q59</span> Favorable prognostic factor after HF hospitalization (female sex)</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-84d3d5742962924755e8f0b3"><span>June 2022 Q1</span> Pharmacologic efficacy in HFpEF (digoxin vs beta blockers, loop diuretics, SGLT2 inhibitors)</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ad8f9b04acffdb6278c04c33"><span>June 2022 Q55</span> Carpal tunnel syndrome as extracardiac clue to cardiac amyloidosis</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-df621afa3901e0520fadaaf0"><span>June 2022 Q66</span> Post-pulmonary-edema HFrEF therapy (spironolactone, carvedilol, fluid limit)</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e21515dd83a262fc0568e173"><span>June 2022 Q80</span> Thiamine (vitamin B1) supplementation in HF patients on diuretics</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0081f896ab2a7645732697e6"><span>June 2023 Q37</span> Most common precipitant of HF exacerbation in old age (nonadherence)</a> <a class="study-source-link" href="?chapter=76#p1172" aria-label="exam reference, p1172">p1172</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d034cd9715f2f2dd845cca98"><span>June 2023 Q74</span> Treatment efficacy in older adults with HFrEF (influenza vaccination vs drugs)</a> <a class="study-source-link" href="?chapter=76#p1179" aria-label="exam reference, p1179">p1179</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1464838102c98ff3a34184c7"><span>June 2023 Q88</span> Noncardiac cause of elevated BNP in an older adult (renal failure)</a> <a class="study-source-link" href="?chapter=76#p1174" aria-label="exam reference, p1174">p1174</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-cb7d90148e8999fdf9097145"><span>June 2023 Q96</span> Drug lacking proven HF hospitalization reduction in HFrEF (atenolol)</a> <a class="study-source-link" href="?chapter=76#p1179" aria-label="exam reference, p1179">p1179</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6109da3d3d42107aafeb13c6"><span>June 2023 Basic Q110</span> Acute pulmonary congestion after IV fluids in diastolic HF</a> <a class="study-source-link" href="?chapter=76#p1172" aria-label="exam reference, p1172">p1172</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-38f357fdf35289d175b07a3e"><span>May 2024 Q14</span> NSAID adverse effects and proton-pump inhibitor gastric protection vs renal/HF harm</a> <a class="study-source-link" href="?chapter=76#p1173" aria-label="exam reference, p1173">p1173</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-edd8a3bd4e1d30138e1e61de"><span>May 2024 Q45</span> HFpEF trial endpoints (empagliflozin vs candesartan, beta blockers, digoxin)</a> <a class="study-source-link" href="?chapter=76#p1187" aria-label="exam reference, p1187">p1187</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-61c1dacfc6182349c975f40d"><span>May 2024 Q51</span> Criteria for cardiac resynchronization therapy (CRT) implantation</a> <a class="study-source-link" href="?chapter=76#p1184" aria-label="exam reference, p1184">p1184</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-551b3101ea16a79edb40dc20"><span>May 2024 Q56</span> Pathophysiology of hypertensive HFpEF with apical S4 (impaired relaxation)</a> <a class="study-source-link" href="?chapter=76#p1175" aria-label="exam reference, p1175">p1175</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3b316d09c1a5d91bc326475c"><span>September 2024 Q49</span> Cause of high-output heart failure (vitamin B1 / thiamine deficiency)</a> <a class="study-source-link" href="?chapter=76#p1172" aria-label="exam reference, p1172">p1172</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d6f42ab8d1be3a2ddc5790b8"><span>September 2024 Q60</span> Hydralazine plus nitrates for ACE-inhibitor intolerance in HFrEF</a> <a class="study-source-link" href="?chapter=76#p1181" aria-label="exam reference, p1181">p1181</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-65f1b2348078e99a77093d23"><span>September 2024 Q85</span> Sacubitril/valsartan versus ACE inhibitor (less creatinine elevation)</a> <a class="study-source-link" href="?chapter=76#p1180" aria-label="exam reference, p1180">p1180</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-78efef2ee60d19f031350bbc"><span>June 2025 Q92</span> LVAD versus CRT or MitraClip in refractory HFrEF with narrow QRS</a> <a class="study-source-link" href="?chapter=76#p1189" aria-label="exam reference, p1189">p1189</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-777d91eb7840ca302219d066"><span>June 2025 Basic Q149</span> HFrEF drug that does not slow heart rate (eplerenone)</a> <a class="study-source-link" href="?chapter=76#p1181" aria-label="exam reference, p1181">p1181</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-538cb2dab0c6ea72540a81e9"><span>June 2026 Basic Q147</span> Finding that is NOT an SGLT2-inhibitor adverse effect (hypomagnesemia)</a> <a class="study-source-link" href="?chapter=76#p1181" aria-label="exam reference, p1181">p1181</a></p>
+
+<details class="study-self-check" data-check-key="76s:recall-16"><summary>How does heart failure prevalence change with age after 40? How does the sex distribution shift after age 65?</summary>
+
+<strong>Prevalence doubles each decade after 40</strong> (>10% in both sexes >80). Most HF patients under 65 are men, whereas women make up over half of HF hospitalizations after 65. [<a href="?chapter=76#p1166">p. 1166</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-17"><summary>Why are heart failure incidence and prevalence rising despite falling coronary and stroke mortality, and what Doppler filling pattern signals advanced disease rather than normal aging?</summary>
+
+<strong>Improved survival (60% lower stroke mortality)</strong> and aging expand HF; restrictive Doppler (tall narrow E, rapid deceleration, A <50% E) marks high diastolic pressure. (<a href="?chapter=76#p1165">pp. 1165–1170</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-3"><summary>What are the four principal age-related cardiovascular changes that predispose older adults to heart failure?</summary>
+
+<strong>Beta-receptor desensitization, arterial stiffness, impaired relaxation, mitochondrial ATP deficit</strong> raise HF risk as afterload rises and atrial contraction supplies up to 30%–40% of end-diastolic volume. (<a href="?chapter=76#p1167">pp. 1167–1170</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-4"><summary>What are the five often-overlooked causes of high-output heart failure, and what is the single most common precipitant of exacerbations in established heart failure?</summary>
+
+<strong>Chronic anemia, hyperthyroidism, thiamine deficiency, AV shunting, morbid obesity</strong> cause high-output HF; medication or diet nonadherence drives up to two-thirds of exacerbations. (<a href="?chapter=76#p1171">pp. 1171–1172</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-5"><summary>How common is wild-type transthyretin cardiac amyloidosis in hospitalized older adults with thickened-wall HFpEF, what classic extracardiac clue points to it, and what did tafamidis achieve in ATTR-ACT?</summary>
+
+<strong>13% prevalence</strong> in hospitalized HFpEF with wall thickness >12 mm [<a href="?chapter=76#p1171">p. 1171</a>]. Bilateral carpal tunnel syndrome is an extracardiac clue to transthyretin amyloidosis (Harrison [p. 2021]). In ATTR-ACT, tafamidis lowered all-cause mortality (29.5% vs 42.9%) and reduced cardiovascular hospitalizations by 32% [<a href="?chapter=76#p1188">p. 1188</a>]. Its bioequivalent daily doses are 80 mg tafamidis meglumine or 61 mg tafamidis free acid [<a href="?chapter=76#p1188">p. 1188</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-6"><summary>Which physical examination findings are highly specific for heart failure in older adults, and which bedside findings favor HFpEF over HFrEF?</summary>
+
+<strong>Pulsus alternans, S3, and JVD</strong> (abdominojugular reflux) are specific; HFpEF favors age >70, female, hypertension, preserved PMI, S4, LVH, absent JVD and edema. (<a href="?chapter=76#p1173">pp. 1173–1175</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-7"><summary>What BNP cutoffs make heart failure highly likely versus much less likely in a nonobese older adult, and why does specificity decline with age?</summary>
+
+<strong>BNP >500 pg/mL supports HF; <100 pg/mL makes it unlikely</strong> (nonobese), as specificity drops when aging, female sex, renal decline, and anemia raise BNP. (<a href="?chapter=76#p1174">p. 1174</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-8"><summary>What general ejection fraction range and narrower working cutoff does Hazzard use to separate HFrEF from HFpEF, and how do current guidelines classify LVEF?</summary>
+
+<strong>Hazzard separates HFrEF (<45%) and HFpEF (≥45%)</strong> (general <40%–50%); AHA/ACC 2022 uses ≤40%, 41%–49% (HFmrEF), ≥50%, while ESC 2026 uses <50% and ≥50%. (<a href="?chapter=76#p1175">p. 1175</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-9"><summary>Which three beta blockers are the guideline-recommended evidence-based agents for HFrEF, what are their target maintenance doses, and what did SENIORS show?</summary>
+
+<strong>Carvedilol 25–50 mg BID, metoprolol succinate 100–200 mg daily, bisoprolol 10 mg daily</strong>; in SENIORS (n=2,128, ≥70 years), nebivolol cut death or CV hospitalization. (<a href="?chapter=76#p1179">p. 1179</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-10"><summary>How did sacubitril/valsartan compare with enalapril in PARADIGM-HF, what washout is required after an ACE inhibitor, and what alternative is used for ACE-inhibitor or ARB intolerance?</summary>
+
+<strong>Cut CV death or HF hospitalization 20% vs enalapril</strong> (more hypotension, angioedema; less renal, K+ harm); ≥36h ACEi washout; hydralazine plus nitrates if intolerant. (<a href="?chapter=76#p1180">pp. 1180–1182</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-11"><summary>What renal and potassium contraindications does Hazzard list for MRAs in HFrEF, what is the spironolactone dose range, and what cutoffs do current guidelines use?</summary>
+
+<strong>Hazzard contraindicates Cr ≥2.5 mg/dL or hyperkalemia</strong>; spironolactone 12.5–50 mg daily (check 3–14 days). AHA/ACC 2022 requires eGFR >30, K+ <5.0 (1w, 4w, q6mo). (<a href="?chapter=76#p1181">p. 1181</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-12"><summary>What serum digoxin target range may be associated with better survival in HFrEF, and what did the overall DIG trial show for mortality and hospitalizations?</summary>
+
+<strong>0.5–0.9 ng/mL may be associated with better survival</strong>; DIG cut HF hospitalizations 28% with neutral mortality (34.8% vs 35.1%), and toxicity occurs at therapeutic levels. (<a href="?chapter=76#p1182">pp. 1182–1183</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-13"><summary>What are the core criteria for cardiac resynchronization therapy (CRT), and how does its benefit differ from an implantable cardioverter-defibrillator (ICD)?</summary>
+
+<strong>NYHA II–IV, LVEF ≤35%, QRS ≥150 ms</strong> (LBBB best; moderate 120–149 ms); unlike ICDs preventing sudden death only, CRT improves symptoms, QoL, and survival. (<a href="?chapter=76#p1184">p. 1184</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-14"><summary>What did EMPEROR-Preserved show for empagliflozin in HFpEF, and which two foundational drug classes now carry Class I recommendations across all symptomatic HF in the 2026 ESC guideline?</summary>
+
+<strong>Empagliflozin cut CV death/hospitalization (HR 0.79</strong>, 0.69–0.90; EF >40%) via fewer HF admissions regardless of diabetes; ESC 2026 gives Class I to SGLT2i, MRA. (<a href="?chapter=76#p1185">pp. 1185, 1188</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="76s:recall-15"><summary>What is 5-year survival in older adults with established heart failure and in hospitalized patients aged 80 or older, and how do sex and etiology affect prognosis?</summary>
+
+<strong>Five-year survival is <50% in established HF</strong> and <25% if hospitalized at ≥80 years; prognosis is worse in men and ischemic (vs nonischemic) etiology. (<a href="?chapter=76#p1190">p. 1190</a>)
+
+</details>
+
+Past-exam questions linked to this chapter (23): [2020 Q68](?chapter=bank&q=mcq-b2813530d13478a3f7078dae) · [2020 Q72](?chapter=bank&q=mcq-eb45fa8e6fd33a1b05b2b1d4) · [December 2021 Q5](?chapter=bank&q=mcq-81577a261d274597c2f04b65) · [December 2021 Q59](?chapter=bank&q=mcq-df5594e108f43358e8380f42) · [June 2022 Q1](?chapter=bank&q=mcq-84d3d5742962924755e8f0b3) · [June 2022 Q55](?chapter=bank&q=mcq-ad8f9b04acffdb6278c04c33) · [June 2022 Q66](?chapter=bank&q=mcq-df621afa3901e0520fadaaf0) · [June 2022 Q80](?chapter=bank&q=mcq-e21515dd83a262fc0568e173) · [June 2023 Q37](?chapter=bank&q=mcq-0081f896ab2a7645732697e6) · [June 2023 Q74](?chapter=bank&q=mcq-d034cd9715f2f2dd845cca98) · [June 2023 Q88](?chapter=bank&q=mcq-1464838102c98ff3a34184c7) · [June 2023 Q96](?chapter=bank&q=mcq-cb7d90148e8999fdf9097145) · [June 2023 Basic Q110](?chapter=bank&q=mcq-6109da3d3d42107aafeb13c6) · [May 2024 Q14](?chapter=bank&q=mcq-38f357fdf35289d175b07a3e) · [May 2024 Q45](?chapter=bank&q=mcq-edd8a3bd4e1d30138e1e61de) · [May 2024 Q51](?chapter=bank&q=mcq-61c1dacfc6182349c975f40d) · [May 2024 Q56](?chapter=bank&q=mcq-551b3101ea16a79edb40dc20) · [September 2024 Q49](?chapter=bank&q=mcq-3b316d09c1a5d91bc326475c) · [September 2024 Q60](?chapter=bank&q=mcq-d6f42ab8d1be3a2ddc5790b8) · [September 2024 Q85](?chapter=bank&q=mcq-65f1b2348078e99a77093d23) · [June 2025 Q92](?chapter=bank&q=mcq-78efef2ee60d19f031350bbc) · [June 2025 Basic Q149](?chapter=bank&q=mcq-777d91eb7840ca302219d066) · [June 2026 Basic Q147](?chapter=bank&q=mcq-538cb2dab0c6ea72540a81e9)
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

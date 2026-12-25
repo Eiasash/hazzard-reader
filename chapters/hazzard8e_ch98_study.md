@@ -272,7 +272,11 @@ Thyroid cancer incidence rises with age, peaking at ages 65 to 69. Tumors arise 
 
 **Prognosis** is excellent and improving, though 5-year survival falls somewhat from age 75 (p. 1556).
 
-**Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm tumors without extrathyroidal extension and without lymph node involvement. High-risk cases receive high-dose levothyroxine to suppress TSH (with β-blockers and bisphosphonates mitigating cardiac and bone adverse effects), while low-risk disease targets the lower half of the normal TSH range; do not keep TSH suppressed after an excellent response to treatment<span class="study-source-link"> (ATA, 2025)</span>. Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
+**Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm tumors without extrathyroidal extension and without lymph node involvement.
+
+High-risk cases receive high-dose levothyroxine to suppress TSH (with β-blockers and bisphosphonates mitigating cardiac and bone adverse effects), while low-risk disease targets the lower half of the normal TSH range; do not keep TSH suppressed after an excellent response to treatment<span class="study-source-link"> (ATA, 2025)</span>.
+
+Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
 
 > Current practice (not the book): Exam: surgery at any age; at 1 to 4 cm lobectomy may replace total thyroidectomy. Now: up to 2 cm lobectomy is the first choice, and the smallest papillary cancers may be watched without surgery. <span class="study-source-link">— American Thyroid Association (ATA), 2025</span>
 
@@ -351,6 +355,92 @@ Figure 98-5 (p. 1555): what to do after each fine-needle aspiration result of a 
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard pp. 1545–1556</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7400870fc10d03a49c2e9070,mcq-804b6ad2cccaa569c0b6acaf,mcq-614440aa6ac525d6d42ed6f2,mcq-cb89f90016ad0e9c97dcff99,mcq-b2542a05496f3c5c65789a5f,mcq-9bddccff96cb66a3829e208c,mcq-6593d3a8fd894eded1a95488,mcq-a9564119e3f03b2dcc342926,mcq-af57ecd77b2b3894df010e23,mcq-02bd4d5ac321fb03ca1d5e62,mcq-73208d3bcb5312abed0b44aa,mcq-7f4a3ed0b5c9a81e1780006a,mcq-453eb1451ecfa285a10933de,mcq-b9a15ea73b528886155ee992,mcq-efb2165a67b659aa508edeff,mcq-766aecb1c1359ae07b51af4b">Asked 16x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Changes in thyroid function with age
+
+- **Aging gland histology:** Beyond increased fibrosis and lymphocytic infiltration, normal thyroid aging includes degradation of follicle morphology and **micronodular growth**.
+- **Nonthyroidal illness syndrome (NTIS) frequency and recovery:** Abnormal TSH values occur in up to **40%** of acutely ill older patients, usually reflecting dynamic HPT-axis adaptation rather than intrinsic thyroid disease. Thyroid function tests typically normalize within **4–6 weeks** after recovery from severe illness (in a post-stroke/acute-illness case example, Ham's recommends rechecking TSH **2–4 weeks** after resolution of the acute illness).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 626–627, 629–630</p>
+
+### Thyroid dysfunction
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Hypothyroidism prevalence (older adults)** | Overt **1%–2%**; subclinical **~10%** at age ≥65 | Overt **0.2%–5.7%**; subclinical **1.5%–12.5%**; combined hypothyroidism (including subclinical) approaches **24%** at age ≥65 (3× higher in women) |
+| **Levothyroxine starting and IV dosing** | Start **25–50 μg/day** in older/cardiac patients; IV dose **75%** of oral | Start **12.5–25 μg/day** (maintenance rarely exceeds **75–125 μg/day**); postoperative IV dose **60%–80%** of oral if unable to take oral therapy >5 days |
+| **Subclinical hyperthyroidism thresholds** | Recommends treating older adults to euthyroidism | Treat all adults with **TSH <0.1**; strongly consider treatment at age **>65** even with mildly low TSH (**0.1** to lower reference limit) given cardiovascular and overall mortality risks |
+
+- **Lipids and mental illness:** Check **lipid levels** (such as LDL cholesterol) in all patients with thyroid hypofunction, and evaluate thyroid function in all patients with **elevated cholesterol** or **late-life mental illness** (especially depression).
+- **Pre-treatment CAD evaluation and T4+T3 caution:** In patients with **high risk for coronary artery disease** and potentially long-standing hypothyroidism, consider a **cardiac stress test** or CAD evaluation before restoring a normal metabolic rate with levothyroxine. No clear recommendation supports combined **T4 + T3** therapy in older or frail patients.
+- **Spontaneous TSH normalization in subclinical hypothyroidism:** A 2023 study cited by Ham's found that a **majority of older adults** normalized TSH within **12 months** without replacement, reinforcing repeat testing before treating. Consider replacement at persistent **TSH ≥10 mIU/L** (especially with cardiovascular risk, **TPO antibody positivity**, or hypothyroid symptoms) or a trial at **7.0–10 mIU/L** if symptomatic or for cardiovascular risk reduction; do not treat **TSH <7.0 mIU/L**.
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Subclinical and coronary-risk levothyroxine approach (From Ham's 8e, p. 628)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Untreated subclinical hypothyroidism (rather than overt chronic hypothyroidism)?
+yes: Recheck TSH first; most older adults normalize within 12 months
+no: In high coronary risk, consider stress testing before starting levothyroxine 12.5–25 mcg/day; maintenance rarely exceeds 75–125 mcg/day</code></pre>
+
+**Hypothyroid symptoms less common in older than younger adults (Box 57.1)**
+
+| Frequency in older vs younger adults | Symptom |
+| --- | --- |
+| **Less common** | Globus sensation |
+| **Less common** | Constipation |
+| **Significantly less common** | Labile mood |
+| **Significantly less common** | Dry skin |
+| **Significantly less common** | Fatigue |
+| **Significantly less common** | Hair loss |
+| **Significantly less common** | Dysphagia |
+
+- **Hyperthyroidism nuances:** Overt hyperthyroidism prevalence is **0.2%–2%** (overall up to **1%–3%**). Very rarely, a **TSH-secreting pituitary adenoma** causes hyperthyroidism with an inappropriately normal or elevated TSH. Although **thyroid storm** is less common in older than younger adults, hospitalization for thyroid storm carries **higher mortality** in older adults (most commonly triggered by nonadherence to antithyroid drugs, or by neck surgery or radiation).
+- **Hyperthyroidism therapy details:** Among β-blockers used before euthyroidism is restored, **propranolol** also inhibits peripheral conversion of T4 to active T3. Severe inflammatory **thyroiditis** may be followed by a transient **hypothyroid phase** requiring temporary levothyroxine. Refer for **surgery** when patients cannot tolerate antithyroid drugs or radioactive iodine, or have large toxic nodules.
+- **Targeted screening (case finding):** Because USPSTF and AAFP find insufficient evidence for routine population screening, **AACE/ATA** favor targeted TSH case finding in specific asymptomatic older-adult risk groups (avoid screening during acute illness because of NTIS).
+
+**Indications to consider thyroid dysfunction screening in asymptomatic older adults (AACE/ATA, Box 57.3)**
+
+- Adrenal insufficiency
+- History of autoimmune disease
+- History of radiation therapy to the thyroid or neck
+- History of psychiatric or cognitive disorders such as depression or dementia
+- First-degree relative with autoimmune disease
+- Use of amiodarone or lithium
+- Dyslipidemia
+- Prolonged QT interval on ECG
+- Hypertension
+- Congestive heart failure
+- Cardiac arrhythmia
+
+- **Perioperative management of thyroid dysfunction:**
+  - Do **not** routinely screen asymptomatic surgical patients without prior thyroid disease; in patients with known thyroid disease, check a **preoperative TSH** and consider postponing elective surgery until euthyroid.
+  - **Hypothyroidism:** Optimal preparation before elective surgery is **2–4 weeks**. Missing levothyroxine on the day of surgery rarely causes clinical harm given its long half-life; if oral intake is not possible for **>5 days** postoperatively, give **IV levothyroxine at 60%–80%** of the oral dose.
+  - **Hyperthyroidism (non-thyroidectomy surgery):** Continue antithyroid drugs pre- and postoperatively and continue β-blockers with close cardiac monitoring.
+  - **Thyroidectomy:** Stop thionamides at surgery, resume/continue β-blockers until clinical and biochemical euthyroidism, and start levothyroxine once **free T4** falls to normal or below.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 626–630</p>
+
+### Nodular thyroid disease and thyroid cancer
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Thyroid nodule cancer risks** | Multiple nodules carry equal malignancy risk to solitary nodules; risk is higher in men | Lists **solitary nodule** and **female gender** as risk factors alongside childhood head/neck or whole-body radiation, hoarseness, rapid growth, **MEN 2**, and **PTEN hamartoma tumor syndrome** |
+| **Thyroid cancer 5-year survival** | **98%** (ages 50–64), **97%** (65–74), and **88%** (≥75) | Overall 5-year relative survival **>98%**; **AJCC** assigns higher stage above **age 55**, and mortality over age 65 is driven by competing comorbidities, non-papillary histology, tumor size **>4 cm**, and nodal or distant metastases |
+
+- **Age-stratified nodule prevalence:** At least **50%** of adults aged **≥60** and **>70%** of centenarians (**>100 years**) have at least one thyroid nodule, with CT and modern imaging greatly increasing incidental detection.
+- **Anaplastic thyroid cancer:** Accounts for **<2%** of thyroid cancers and is diagnosed most frequently after age **60**.
+- **No asymptomatic cancer screening:** The **USPSTF** recommends **against** screening asymptomatic adults for thyroid cancer by neck palpation or imaging to avoid overdiagnosis and overtreatment of indolent tumors (uncertain balance in high-risk groups such as prior high-dose head/neck radiation).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 627, 629</p>
+
+</div>
 
 ## Israeli context
 
@@ -485,89 +575,3 @@ Figure 98-5 (p. 1555): what to do after each fine-needle aspiration result of a 
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Changes in thyroid function with age
-
-- **Aging gland histology:** Beyond increased fibrosis and lymphocytic infiltration, normal thyroid aging includes degradation of follicle morphology and **micronodular growth**.
-- **Nonthyroidal illness syndrome (NTIS) frequency and recovery:** Abnormal TSH values occur in up to **40%** of acutely ill older patients, usually reflecting dynamic HPT-axis adaptation rather than intrinsic thyroid disease. Thyroid function tests typically normalize within **4–6 weeks** after recovery from severe illness (in a post-stroke/acute-illness case example, Ham's recommends rechecking TSH **2–4 weeks** after resolution of the acute illness).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 626–627, 629–630</p>
-
-### Thyroid dysfunction
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Hypothyroidism prevalence (older adults)** | Overt **1%–2%**; subclinical **~10%** at age ≥65 | Overt **0.2%–5.7%**; subclinical **1.5%–12.5%**; combined hypothyroidism (including subclinical) approaches **24%** at age ≥65 (3× higher in women) |
-| **Levothyroxine starting and IV dosing** | Start **25–50 μg/day** in older/cardiac patients; IV dose **75%** of oral | Start **12.5–25 μg/day** (maintenance rarely exceeds **75–125 μg/day**); postoperative IV dose **60%–80%** of oral if unable to take oral therapy >5 days |
-| **Subclinical hyperthyroidism thresholds** | Recommends treating older adults to euthyroidism | Treat all adults with **TSH <0.1**; strongly consider treatment at age **>65** even with mildly low TSH (**0.1** to lower reference limit) given cardiovascular and overall mortality risks |
-
-- **Lipids and mental illness:** Check **lipid levels** (such as LDL cholesterol) in all patients with thyroid hypofunction, and evaluate thyroid function in all patients with **elevated cholesterol** or **late-life mental illness** (especially depression).
-- **Pre-treatment CAD evaluation and T4+T3 caution:** In patients with **high risk for coronary artery disease** and potentially long-standing hypothyroidism, consider a **cardiac stress test** or CAD evaluation before restoring a normal metabolic rate with levothyroxine. No clear recommendation supports combined **T4 + T3** therapy in older or frail patients.
-- **Spontaneous TSH normalization in subclinical hypothyroidism:** A 2023 study cited by Ham's found that a **majority of older adults** normalized TSH within **12 months** without replacement, reinforcing repeat testing before treating. Consider replacement at persistent **TSH ≥10 mIU/L** (especially with cardiovascular risk, **TPO antibody positivity**, or hypothyroid symptoms) or a trial at **7.0–10 mIU/L** if symptomatic or for cardiovascular risk reduction; do not treat **TSH <7.0 mIU/L**.
-
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Subclinical and coronary-risk levothyroxine approach (From Ham's 8e, p. 628)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Untreated subclinical hypothyroidism (rather than overt chronic hypothyroidism)?
-yes: Recheck TSH first; most older adults normalize within 12 months
-no: In high coronary risk, consider stress testing before starting levothyroxine 12.5–25 mcg/day; maintenance rarely exceeds 75–125 mcg/day</code></pre>
-
-**Hypothyroid symptoms less common in older than younger adults (Box 57.1)**
-
-| Frequency in older vs younger adults | Symptom |
-| --- | --- |
-| **Less common** | Globus sensation |
-| **Less common** | Constipation |
-| **Significantly less common** | Labile mood |
-| **Significantly less common** | Dry skin |
-| **Significantly less common** | Fatigue |
-| **Significantly less common** | Hair loss |
-| **Significantly less common** | Dysphagia |
-
-- **Hyperthyroidism nuances:** Overt hyperthyroidism prevalence is **0.2%–2%** (overall up to **1%–3%**). Very rarely, a **TSH-secreting pituitary adenoma** causes hyperthyroidism with an inappropriately normal or elevated TSH. Although **thyroid storm** is less common in older than younger adults, hospitalization for thyroid storm carries **higher mortality** in older adults (most commonly triggered by nonadherence to antithyroid drugs, or by neck surgery or radiation).
-- **Hyperthyroidism therapy details:** Among β-blockers used before euthyroidism is restored, **propranolol** also inhibits peripheral conversion of T4 to active T3. Severe inflammatory **thyroiditis** may be followed by a transient **hypothyroid phase** requiring temporary levothyroxine. Refer for **surgery** when patients cannot tolerate antithyroid drugs or radioactive iodine, or have large toxic nodules.
-- **Targeted screening (case finding):** Because USPSTF and AAFP find insufficient evidence for routine population screening, **AACE/ATA** favor targeted TSH case finding in specific asymptomatic older-adult risk groups (avoid screening during acute illness because of NTIS).
-
-**Indications to consider thyroid dysfunction screening in asymptomatic older adults (AACE/ATA, Box 57.3)**
-
-- Adrenal insufficiency
-- History of autoimmune disease
-- History of radiation therapy to the thyroid or neck
-- History of psychiatric or cognitive disorders such as depression or dementia
-- First-degree relative with autoimmune disease
-- Use of amiodarone or lithium
-- Dyslipidemia
-- Prolonged QT interval on ECG
-- Hypertension
-- Congestive heart failure
-- Cardiac arrhythmia
-
-- **Perioperative management of thyroid dysfunction:**
-  - Do **not** routinely screen asymptomatic surgical patients without prior thyroid disease; in patients with known thyroid disease, check a **preoperative TSH** and consider postponing elective surgery until euthyroid.
-  - **Hypothyroidism:** Optimal preparation before elective surgery is **2–4 weeks**. Missing levothyroxine on the day of surgery rarely causes clinical harm given its long half-life; if oral intake is not possible for **>5 days** postoperatively, give **IV levothyroxine at 60%–80%** of the oral dose.
-  - **Hyperthyroidism (non-thyroidectomy surgery):** Continue antithyroid drugs pre- and postoperatively and continue β-blockers with close cardiac monitoring.
-  - **Thyroidectomy:** Stop thionamides at surgery, resume/continue β-blockers until clinical and biochemical euthyroidism, and start levothyroxine once **free T4** falls to normal or below.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 626–630</p>
-
-### Nodular thyroid disease and thyroid cancer
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Thyroid nodule cancer risks** | Multiple nodules carry equal malignancy risk to solitary nodules; risk is higher in men | Lists **solitary nodule** and **female gender** as risk factors alongside childhood head/neck or whole-body radiation, hoarseness, rapid growth, **MEN 2**, and **PTEN hamartoma tumor syndrome** |
-| **Thyroid cancer 5-year survival** | **98%** (ages 50–64), **97%** (65–74), and **88%** (≥75) | Overall 5-year relative survival **>98%**; **AJCC** assigns higher stage above **age 55**, and mortality over age 65 is driven by competing comorbidities, non-papillary histology, tumor size **>4 cm**, and nodal or distant metastases |
-
-- **Age-stratified nodule prevalence:** At least **50%** of adults aged **≥60** and **>70%** of centenarians (**>100 years**) have at least one thyroid nodule, with CT and modern imaging greatly increasing incidental detection.
-- **Anaplastic thyroid cancer:** Accounts for **<2%** of thyroid cancers and is diagnosed most frequently after age **60**.
-- **No asymptomatic cancer screening:** The **USPSTF** recommends **against** screening asymptomatic adults for thyroid cancer by neck palpation or imaging to avoid overdiagnosis and overtreatment of indolent tumors (uncertain balance in high-risk groups such as prior high-dose head/neck radiation).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 627, 629</p>
-
-</div>

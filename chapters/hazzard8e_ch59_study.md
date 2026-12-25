@@ -19,7 +19,11 @@ Younger-onset AD (<65 yr) includes autosomal dominant familial AD (**1%–5%** o
 | **PSEN2** (presenilin 2) | Chr 1 | ~**4%** of familial cases |
 | **APOE** | Chr 19 | Only established late-onset susceptibility gene (ε4 raises risk 4×/12×; ε2 protective; neither necessary nor sufficient—avoid routine testing) |
 
-Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide might be attributable to potentially modifiable risk factors (p. 896). For **all-cause dementia** (population-attributable fraction — a population-level estimate, not an individual treatment effect), the **2024 Lancet Commission** estimates **45%** across **14 modifiable factors** (up from ~40% across 12 factors in 2020), with midlife **hearing loss (7%)** and **high low-density lipoprotein (LDL) cholesterol (7%)** tied for the largest 2024 share (2020 led by hearing loss at 8.2%). <span id="ch59s-lee-2020" data-practice-ids="mcq-41b2b9e9aed4c3e21ea1a031" data-reader-metadata="exam"></span>In a cohort of patients with AD (Lee), having >3 baseline vascular risks (coronary heart disease, cardiac arrhythmia, hypertension, cerebrovascular disease, diabetes, obesity, smoking, physical inactivity) accelerated decline, mainly in *APOE* ε4 carriers. In World War II veterans, moderate traumatic brain injury (TBI) doubled AD risk and severe TBI with loss of consciousness quadrupled it; >30% of AD patients develop depression. Across life: early-life low education; midlife hearing loss, high LDL, depression, TBI, inactivity, diabetes, smoking, hypertension, obesity, alcohol >21 units/wk; late-life social isolation, air pollution, uncorrected vision loss. Risk stays modifiable across *APOE* ε4 genotypes (including late-life smoking cessation).
+Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide might be attributable to potentially modifiable risk factors (p. 896). For **all-cause dementia** (population-attributable fraction — a population-level estimate, not an individual treatment effect), the **2024 Lancet Commission** estimates **45%** across **14 modifiable factors** (up from ~40% across 12 factors in 2020), with midlife **hearing loss (7%)** and **high low-density lipoprotein (LDL) cholesterol (7%)** tied for the largest 2024 share (2020 led by hearing loss at 8.2%).
+
+<span id="ch59s-lee-2020" data-practice-ids="mcq-41b2b9e9aed4c3e21ea1a031" data-reader-metadata="exam"></span>In a cohort of patients with AD (Lee), having >3 baseline vascular risks (coronary heart disease, cardiac arrhythmia, hypertension, cerebrovascular disease, diabetes, obesity, smoking, physical inactivity) accelerated decline, mainly in *APOE* ε4 carriers. In World War II veterans, moderate traumatic brain injury (TBI) doubled AD risk and severe TBI with loss of consciousness quadrupled it; >30% of AD patients develop depression.
+
+Across life: early-life low education; midlife hearing loss, high LDL, depression, TBI, inactivity, diabetes, smoking, hypertension, obesity, alcohol >21 units/wk; late-life social isolation, air pollution, uncorrected vision loss. Risk stays modifiable across *APOE* ε4 genotypes (including late-life smoking cessation).
 
 **Neuropathology:** Direct neuronal and synaptic loss causes dementia (heaviest in hippocampus, posterior cingulate, corpus callosum), while 10%–30% of clinically diagnosed patients lack AD pathology. Hallmarks are extracellular **amyloid-β (Aβ) plaques**, intraneuronal **tau neurofibrillary tangles**, and coexisting **cerebral amyloid angiopathy (80%–90%** of AD brains; lobar hemorrhage/microbleeds). Toxic Aβ generation requires **β-secretase (BACE1, rate-limiting)** then γ-secretase, whereas α-secretase cleavage prevents Aβ formation.
 
@@ -58,7 +62,9 @@ Table 59-2 (p. 896): the four criteria for mild cognitive impairment, including 
 
 ## Assessment, differential diagnosis and biomarkers
 
-Routine screening of asymptomatic older adults remains controversial (insufficient outcome evidence). When concern arises, conduct **separate patient and informant interviews**, interpret scores against **age- and education-adjusted norms** (refer high-baseline adults with normal screens but functional loss for formal neuropsychology), and remember that **Montreal Cognitive Assessment (MoCA) abstraction** tests similarities (e.g., apple and orange). Brief screens (<5 min): Mini-Cog, Memory Impairment Screen (MIS), General Practitioner Assessment of Cognition (GPCOG); broader tools (5–10 min): Mini-Mental State Examination (MMSE), MoCA, Saint Louis University Mental Status (SLUMS); informant: GPCOG informant questionnaire, Eight-Item Interview to Differentiate Aging and Dementia (AD8), Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE); mood: Geriatric Depression Scale–Short Form (GDS-SF).
+Routine screening of asymptomatic older adults remains controversial (insufficient outcome evidence). When concern arises, conduct **separate patient and informant interviews**, interpret scores against **age- and education-adjusted norms** (refer high-baseline adults with normal screens but functional loss for formal neuropsychology), and remember that **Montreal Cognitive Assessment (MoCA) abstraction** tests similarities (e.g., apple and orange).
+
+Brief screens (<5 min): Mini-Cog, Memory Impairment Screen (MIS), General Practitioner Assessment of Cognition (GPCOG); broader tools (5–10 min): Mini-Mental State Examination (MMSE), MoCA, Saint Louis University Mental Status (SLUMS); informant: GPCOG informant questionnaire, Eight-Item Interview to Differentiate Aging and Dementia (AD8), Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE); mood: Geriatric Depression Scale–Short Form (GDS-SF).
 
 Screen reversible causes (anticholinergic/sedating drugs, depression, hearing loss/cerumen, alcohol, obstructive sleep apnea (OSA) and continuous positive airway pressure (CPAP) use, vascular disease, delirium).
 - **Routine labs:** B12, folate, thyroid-stimulating hormone, 25-OH vitamin D, complete blood count, metabolic panel, liver enzymes (add HIV, syphilis, thiamine selectively).
@@ -121,7 +127,9 @@ Disclose the diagnosis honestly using the term "Alzheimer disease." **Acetylchol
 
 > Current practice (not the book): Exam and now: lecanemab and donanemab slow decline slightly in early, amyloid-confirmed Alzheimer disease, in Europe only with one or no *APOE* ε4 copy; the book's aducanumab was discontinued. <span class="study-source-link">— European Medicines Agency, 2026</span>
 
-**Behavior, safety & prevention:** Use activities tailored to **intact domains** and **DICE** (Describe, Investigate, Create, Evaluate) before drugs unless agitation threatens safety (avoid benzodiazepines, Z-drugs, valproate, carbamazepine, trazodone; risperidone leads antipsychotic evidence while quetiapine lacks efficacy). Arrange **24-hour supervision** once emergency judgment fails; report to the Medical Institute for Road Safety (Marvad) only when cognition impairs actual driving. SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI (probable dementia non-significant; SPRINT-MIND: Systolic Blood Pressure Intervention Trial–Memory and Cognition in Decreased Hypertension). Treating **hypertension** (systolic ≤130 from age 40) is the only trial-backed preventive drug strategy; midlife hearing aids, smoking cessation, and helmets are recommended, whereas late-life statins, aspirin, calorie restriction, and intensive glycemic control lack dementia-prevention proof.
+**Behavior, safety & prevention:** Use activities tailored to **intact domains** and **DICE** (Describe, Investigate, Create, Evaluate) before drugs unless agitation threatens safety (avoid benzodiazepines, Z-drugs, valproate, carbamazepine, trazodone; risperidone leads antipsychotic evidence while quetiapine lacks efficacy). Arrange **24-hour supervision** once emergency judgment fails; report to the Medical Institute for Road Safety (Marvad) only when cognition impairs actual driving.
+
+SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI (probable dementia non-significant; SPRINT-MIND: Systolic Blood Pressure Intervention Trial–Memory and Cognition in Decreased Hypertension). Treating **hypertension** (systolic ≤130 from age 40) is the only trial-backed preventive drug strategy; midlife hearing aids, smoking cessation, and helmets are recommended, whereas late-life statins, aspirin, calorie restriction, and intensive glycemic control lack dementia-prevention proof.
 
 Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of donepezil, galantamine, rivastigmine, memantine and the combination capsule; aducanumab, in the last row, was discontinued in 2024.
 
@@ -171,8 +179,8 @@ Hazzard gives a median survival of **7–10 years** from the diagnosis of Alzhei
 - **Stages 6a–6e:** basic ADLs are lost in order — **dress** (6a) → **bathe** (6b) → **toilet** mechanics (6c) → **urine** (6d) → **stool** (6e).
 - **Stages 7a–7f:** **few words** (7a, ≤6/day) → **one word** (7b) → **walk** (7c, **hospice line**) → **sit** (7d) → **smile** (7e) → **head** (7f).
 
-- **Feeding:** Use modified textures and one-on-one hand feeding as swallowing becomes difficult [<a href="?chapter=59#p916">p. 916</a>]. Feeding tubes have no established survival, aspiration or pressure-ulcer benefit at the end of life [<a href="?chapter=59#p916">p. 916</a>]. Israeli guidance for dying patients with dementia **prohibits percutaneous endoscopic gastrostomy (PEG) placement during acute illness or in the terminal stage**. The terminal stage requires failure of several vital systems and life expectancy of at most two weeks despite treatment. Before that stage, if oral intake is medically impossible, food and fluids must still be provided by an appropriate route<span class="study-source-link"> — Israeli Dying Patient Law committee recommendations, pp. 1, 6, and Dying Patient Law, sections 8 and 16</span>.
-- **Pneumonia in advanced dementia (Mitchell, outside Hazzard).** In CASCADE, residents given antibiotics lived **273 days longer on average** than untreated residents but had **more discomfort**, with similar mortality across oral, intramuscular and intravenous routes. In SPREAD, **67%** of nursing home residents with advanced dementia carried multidrug-resistant organisms. Asymptomatic bacteriuria alone does not justify antibiotics. **Consider stopping AChEIs and memantine** once meaningful interaction or self-care ends, and use do-not-hospitalize orders when aligned with comfort goals.
+- **Feeding:** Use modified textures and one-on-one hand feeding as swallowing becomes difficult [<a href="?chapter=59#p916">p. 916</a>]. Feeding tubes have no established survival, aspiration or pressure-ulcer benefit at the end of life [<a href="?chapter=59#p916">p. 916</a>]. <br><br>Israeli guidance for dying patients with dementia **prohibits percutaneous endoscopic gastrostomy (PEG) placement during acute illness or in the terminal stage**. The terminal stage requires failure of several vital systems and life expectancy of at most two weeks despite treatment. Before that stage, if oral intake is medically impossible, food and fluids must still be provided by an appropriate route<span class="study-source-link"> — Israeli Dying Patient Law committee recommendations, pp. 1, 6, and Dying Patient Law, sections 8 and 16</span>.
+- **Pneumonia in advanced dementia (Mitchell, outside Hazzard).** In CASCADE, residents given antibiotics lived **273 days longer on average** than untreated residents but had **more discomfort**, with similar mortality across oral, intramuscular and intravenous routes. In SPREAD, **67%** of nursing home residents with advanced dementia carried multidrug-resistant organisms. Asymptomatic bacteriuria alone does not justify antibiotics. <br><br>**Consider stopping AChEIs and memantine** once meaningful interaction or self-care ends, and use do-not-hospitalize orders when aligned with comfort goals.
 
 <p class="section-sources">Sources: <a href="?chapter=59#p901">Hazzard p. 901</a>, <a href="?chapter=59#p916">pp. 916–917</a>; <a href="?chapter=articles#law-card-cited-mitchell-advanced-dementia-2015">Mitchell, NEJM 2015</a>; <a href="?chapter=laws#law-card-ima-2026-05">Israel Dying Patient Law PEG guidance</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7f8661f001992e760b345025,mcq-99b3495842400fac1e566ca7,mcq-22ad374d60860dc3b36fced5,mcq-afc59f4904977cff5ceae519,mcq-14495b2b993ed80a455dcf47">Asked 5x · 2024, 2022, 2021, 2020</a></p>
@@ -208,6 +216,204 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 <p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–916</a> (<a href="?chapter=59#p895">pp. 895–898</a>, <a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p911">pp. 911–916</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-969d468917902ea022b54f50,mcq-a1dae018a6c6f55cc5b317e8,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-892f3ac99385c931f627310d,mcq-6512e0a92fe1fe2be71f47ee,mcq-50913261c9d08f2875dc46ce,mcq-26ba0a6e4969ec4edfbd0987,mcq-333c6cc4d497b022ec3bf4c1,mcq-4bec111cf773419535c13cb7,mcq-be30faa89f4f223edef3ac59,mcq-f7dd1def9d494cc738077131,mcq-7f8661f001992e760b345025,mcq-e571d83442c0d0404eb7e495,mcq-68133d1fcd7810143b5b5659,mcq-dfce84d3a202c484afe8b6bc,mcq-6983d574baa602f3d7b1fc45,mcq-99b3495842400fac1e566ca7,mcq-d867a75a5001c634eaea9903,mcq-4de2f99d12c0f96618a8056a,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-432e69e7294ba1333bbb87f6,mcq-4dff765078655193f686e847,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-22ad374d60860dc3b36fced5,mcq-dcd1c4f9584716e2e478c212,mcq-910c7b9e34f0328d4580d477,mcq-f1b068fb860ad775dde65af8,mcq-08e57c41fba38974834cfcc7,mcq-1c4533a4cd0e8662d06d60b3,mcq-a68f3e9d6b27e3350372761f,mcq-141fb224311d4c71ea10eacd,mcq-afc59f4904977cff5ceae519,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-a0fa9b557074f9332ce13a1b,mcq-b779bb4d9377055ce33a959e,mcq-98ec853f03c4ddcd93ba163a,mcq-aa26bdef996a98dd1c649114,mcq-41b2b9e9aed4c3e21ea1a031,mcq-825df84a1ac736a4d39649d1,mcq-6d95836c1f971f2123c4f768,mcq-14495b2b993ed80a455dcf47,mcq-0971fea2ad0a50b32c98cc69">Asked 47x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Epidemiology, risk factors and biology
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Dementia prevalence and survival** | Global prevalence **5%–9%** above age 60. Median survival **7–10 years**. | Diagnosed dementia ~**4%** over age 65 (likely underestimated). Life expectancy **3–10 years** |
+| **Early-onset familial AD share** | **1%–5%** of AD cases (onset <65 yr; typical onset late 40s–early 50s) | **<1%** of all AD cases (symptoms typically before age **60**) |
+| **APOE ε4 Alzheimer disease risk** | *APOE* ε4 heterozygotes **4-fold**, homozygotes **12-fold** risk | *APOE* ε4 heterozygotes **double**, homozygotes **8-fold** risk (Rotterdam Study) |
+
+- **Incidence trends and sex:** Global dementia incidence appears to be declining in high-income countries—possibly reflecting better preventive care and higher educational attainment—though absolute case counts continue rising with population aging; overall rates are similar in males and females.
+- **Pathophysiology and therapeutic timing:** Aβ peptides are natural by-products of cerebral metabolism (with Aβ42 most prone to aggregation), while hyperphosphorylated tau disrupts axonal microtubule stabilization. Because anti-amyloid antibodies slow decline only modestly and tau-targeting agents have not advanced past early trials, plaques and tangles appear necessary for AD yet insufficient as sole targets once symptoms emerge, suggesting earlier-stage intervention may prove more effective.
+
+<figure><img src="hams8e_ch17_figure-17-1_e2313d75.webp" alt="Figure 17.1"><figcaption>Hypothetical model of Alzheimer's disease pathogenesis over time (Ham's 8e, Fig. 17.1, p. 164)</figcaption></figure>
+
+- **Family history, Down syndrome, and *APOE* frequencies:** Having a first-degree relative with AD raises risk by **10%–30%**, attenuated if the relative developed AD after age **85**. Roughly **half** of adults with trisomy 21 (Down syndrome) who live to age **60** develop AD. In the general population, **<2%** are *APOE* ε2 homozygotes (protective), ε3 is neutral, and **15%–25%** carry ≥1 ε4 allele (varying substantially across ethnicities). In one study, only **half** of ε4 homozygotes developed symptomatic AD by age **80**, while at least **one-third** of patients with AD carry no ε4 alleles.
+- **Balancing risk-factor treatment in older adults:** Many modifiable risk associations stem from observational data (moderate-quality evidence). Treating mid- to late-life hypertension reduces cognitive impairment risk, yet arterial stiffening and autonomic neuropathy raise orthostatic hypotension and fall risk—just as diabetes treatment must avoid hypoglycemia caused by age-related reductions in renal clearance of insulin and hypoglycemic drugs.
+
+<figure><img src="hams8e_ch17_figure-17-2_61784293.webp" alt="Figure 17.2"><figcaption>Potentially modifiable risk factors for the development of dementia (Ham's 8e, Fig. 17.2, p. 166)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 164–166</p>
+
+### Clinical features and mild cognitive impairment
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Amnestic MCI progression** | **12%–15% per year** (all MCI; amnestic MCI is more likely to progress to AD). | ~**15% over 2 years** in text. Table cites **50%** overall progression |
+
+- **Normal cognitive aging vs MCI:** Normal aging preserves or even improves vocabulary and general knowledge while slowing neural processing speed, selective attention, and **prospective memory** (remembering to perform intended actions, such as keeping appointments); relying on calendars or lists without functional loss warrants reassurance. Some patients with MCI remain stable or improve once culprit medications are stopped or contributing medical conditions are treated.
+- **Stage progression and retained capacities:** Although no universal staging scale exists, tracking severity with **CDR** or **MoCA** helps anticipate stage-specific symptoms and leverage preserved abilities. <br><br>In **mild dementia**, **anosognosia** often causes defensiveness or indifference, yet basic ADLs and capacity for simple medical consent, powers of attorney, and advance care planning are frequently preserved. <br><br>In **moderate dementia**, multistep ADLs (dressing, bathing) break down despite intact individual motor skills, while verbal communication, family recognition, and reminiscing often persist. <br><br>**Severe dementia** may last ≥1 year, marked by loss of hunger and thirst drives, dysmobility, functional incontinence, circadian dysregulation with increased sleep, and nonverbal communication.
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Staging dementia by Clinical Dementia Rating or MoCA (From Ham's 8e, p. 172)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Mild dementia: CDR <1 (per text) or MoCA 18–25
+Moderate dementia: CDR 2 or MoCA 10–17
+Severe dementia: CDR 3 or MoCA <10</code></pre>
+
+**Alzheimer's dementia: symptoms and preserved abilities by disease stage**
+
+| Domain | Aspect | Mild | Moderate | Severe |
+| --- | --- | --- | --- | --- |
+| **Memory** | **Symptoms** | Short-term memory loss (may recall parts of key events); may lose enjoyment in reading (difficulty following storyline) | Forgets entire events (some long-term memories remain); repetitive questioning becomes troublesome for caregivers | Complete short-term memory loss; may not recognize familiar people; gradual loss of long-term memories |
+| **Memory** | **Preserved abilities** | Benefits from simple reminders, routines, and habits; still enjoys reminiscing | May still enjoy reminiscing with visual or verbal stimulation | Implicit memory may remain preserved; familiar environments and people may be comforting |
+| **Executive function** | **Symptoms** | Difficulty acting on desired goals (irritation); poor judgment; may struggle with social/behavioral norms; anhedonia or apathy | Very limited problem-solving; angry outbursts; impulsivity; difficulty in new situations; needs reminders or physical support for ADLs | Requires help with all ADLs; cannot independently set or act on goals; gradual loss of motor abilities including dysphagia |
+| **Executive function** | **Preserved abilities** | Decision-making capacity likely intact; comprehension may improve if information presentation is adapted | Capacity for simple everyday decisions may remain even after complex decision-making capacity is lost | — |
+| **Language and communication** | **Symptoms** | Some word-finding difficulties | Pronounced difficulty understanding written or spoken language; trouble making needs known | Gradual loss of speech |
+| **Language and communication** | **Preserved abilities** | Can engage in conversation (may need environmental supports, e.g., SLP recommendations) | Can engage in conversation (may need environmental supports, e.g., SLP recommendations) | Communicates needs nonverbally via emotional expression (e.g., grimacing for pain) |
+| **Sensory / perceptual** | **Symptoms** | Difficulty interpreting complex visual figures or displays | May develop hallucinations or delusions | May react poorly to noxious environmental stimulation |
+| **Sensory / perceptual** | **Preserved abilities** | Can follow and enjoy simplified visual displays | Can follow and enjoy simplified visual displays | May enjoy individually enhanced sensory environments; tactile stimulation may be preferred over auditory or visual; may respond positively to personalized music |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 164, 170, 172–173</p>
+
+### Assessment, differential diagnosis and biomarkers
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Brain imaging indications** | Noncontrast head CT or MRI for **all** documented cognitive impairment | Selective CT/MRI for neurologic deficits, falls/trauma, anticoagulants, age **<65**, or rapid progression; insidious memory loss without deficits, bleed risk, or anti-amyloid candidacy may not require imaging |
+| **Routine laboratory tests** | B12, folate, TSH, 25-OH vitamin D, CBC, metabolic panel, LFTs | **Vitamin B12** and **thyroid function** in all adults with cognitive impairment (AAN); routine CBC/BMP/LFTs reasonable if none recent |
+
+- **Warning signs warranting cognitive workup:**
+  - **Memory and orientation:** Short-term memory impairment, frequently repeating oneself, misplacing important items, confusion about date and time, spatial disorientation, and getting lost in familiar settings.
+  - **Language, visuospatial, and daily tasks:** Word-finding difficulty, trouble understanding visuospatial relationships, difficulty with or inability to perform familiar tasks, improper medication management, and compromised personal hygiene.
+  - **Behavior and social cues:** Abrupt personality changes, hallucinations, paranoia, withdrawing from social engagements, and allowing family members to speak for them.
+- **History anchors, physical clues, and elder abuse:** Anchor insidious onset to concrete milestones (e.g., stopping driving or a past holiday), review education, literacy, and prior traumatic brain injury, and examine for parkinsonism, frontal release signs, carotid bruits, or peripheral arterial disease. Inspect skin, hygiene, and grooming carefully for neglect or injury—some studies estimate **half** of patients with dementia experience **elder abuse** in their lifetime.
+- **Neuropsychological testing (NPT) and specialty referrals:** Refer for NPT when brief cognitive scores sharply diverge from clinical function (e.g., ceiling effects in highly educated adults or low baseline scores in low-literacy adults), when mood disorders may confound testing, or when rare etiologies are suspected. Refer to **neurology** for onset **<65 years** or rapid progression over weeks to months, to **geriatric psychiatry** for major mood or behavioral problems, and to specialty clinics for early-AD anti-amyloid therapy evaluation.
+
+**Brief cognitive assessment tools**
+
+| Tool | Availability | Administration time | Sensitivity and specificity | Key comments |
+| --- | --- | --- | --- | --- |
+| **AD8** (Eight-Item Interview to Differentiate Aging and Dementia) | Free (Alzheimer's Association) | <5 min | Sens 73%–97%; spec 17%–90% | Completed by informant |
+| **MMSE** (Folstein Mini-Mental State Exam) | Permission and payment required | 10–15 min | Sens 81%; spec 89% | Much lower sensitivity/specificity for MCI; ceiling effect in highly educated adults |
+| **Mini-Cog** | Free for clinical use | <5 min | Sens 76%–100%; spec 54%–84% | Clock-draw + 3-item recall yield a dichotomous result rather than a numeric score |
+| **MoCA** (Montreal Cognitive Assessment) | Requires training (variable fee; free for students, faculty, researchers, public healthcare) | 10–20 min | Sens 91%; spec 81% | Available in >50 languages (including visually impaired version); most sensitive tool for MCI |
+| **SLUMS** (St. Louis University Mental Status Exam) | Free for clinicians (training video recommended) | 10–15 min | Sens 84%–100%; spec 87%–100% | Primarily validated in male veterans |
+
+- **Expanded differential diagnosis and LATE:** **Limbic-predominant age-related TDP-43 encephalopathy (LATE)** typically presents at age **≥80 years**, mimics AD clinically, and lacks positive AD biomarkers unless AD coexists; prevalence and specific treatment remain poorly defined. Other mimics and etiologies include depression, obstructive sleep apnea, normal pressure hydrocephalus, subclinical seizures, mass lesions, subdural hematoma, progressive supranuclear palsy, corticobasal degeneration, alcohol-related cognitive disorders, chronic traumatic encephalopathy (CTE), and rapidly progressive infectious encephalitis or prion disorders (expedite neurology referral and consider LP).
+
+**Normal cognitive aging, mild cognitive impairment, and dementia subtypes**
+
+| Diagnosis (% of dementias) | History | Physical examination findings | Possible imaging findings | Key comments |
+| --- | --- | --- | --- | --- |
+| **Normal aging changes** (n/a) | Delayed retrieval (forgetting names, dates), slower processing (takes longer to learn); no functional limitations | None | Mild generalized cortical atrophy and mild ventricular enlargement | Incidental imaging changes (e.g., white matter changes) may not correlate with cognition or function |
+| **Mild cognitive impairment (MCI)** (n/a) | Cognitive deficits beyond age expectations across ≥1 domain | None | Variable by etiology; most closely tied to medial temporal lobe atrophy (pre-AD) | Course depends on etiology; amnestic MCI most likely to progress to dementia (50%); NPT may clarify diagnosis |
+| **Alzheimer's disease** (60%) | Progressive memory loss typically first, followed by other cognitive deficits | Essentially normal in early–moderate stages; late pyramidal/extrapyramidal signs or myoclonus | Medial temporal, parietal, and/or hippocampal atrophy on MRI; positive amyloid PET | Occasional atypical variants: dysexecutive (fixed delusions/behavior), posterior cortical atrophy (prominent visual symptoms), or primary progressive aphasia (also linked to FTD) |
+| **Vascular dementia** (25%, includes mixed) | Prominent vascular risks, possible stroke/TIA, possible stepwise decline; early executive dysfunction may predominate | Variable depending on vascular distribution | Cortical and subcortical infarcts and white matter disease (location/severity must match clinical picture) | Often coexists with AD as mixed dementia |
+| **DLB and Parkinson's disease dementia (PDD)** (10%) | Fluctuating cognition, well-formed visual hallucinations, REM sleep behavior disorder, parkinsonism (bradykinesia, rest tremor, rigidity) | Supportive: orthostatic hypotension, postural instability, hyposmia, bradykinesia, rest tremor, rigidity, dopamine-antagonist intolerance | No specific MRI findings; reduced basal ganglia uptake on dopamine transporter SPECT or PET | PDD occurs after preexisting PD (typically >1 yr before cognitive deficits); in DLB cognitive deficits come first with faster progression and worse prognosis |
+| **Frontotemporal dementia (FTD)** | Behavioral variant (progressive personality/behavior change) or primary progressive aphasia (progressive language loss with relatively preserved memory) | Frontal release signs | Frontal and temporal lobe atrophy may be present | Typical onset around the 6th decade, though earlier or later onset occurs |
+| **Rapidly progressive dementia** (3%) | Memory symptoms progressing over weeks to months | Variable; myoclonus or exaggerated startle reflex may suggest prion disease | Variable by etiology | Rare and merits **urgent neurology referral** with expedited risk-directed testing |
+
+- **Blood biomarkers (2025) and advanced neuroimaging:** Two blood biomarker assays cleared in 2025 measure plasma **p-tau217 / Aβ1-42 ratio** and **p-tau181**, but do **not** replace amyloid PET or CSF sampling, are not approved in asymptomatic adults, and require interpretation alongside comorbidities that alter biomarker levels; widespread clinical-use guidelines are not yet established. Advanced volumetric MRI assesses hippocampal/cortical atrophy, and FDG-PET or SPECT can show localized hypometabolism.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 167–171</p>
+
+### Treatment and risk reduction
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Memantine + AChEI combination** | Combination therapy not shown superior to monotherapy | Adding memantine to established AChEI therapy **may confer some benefit** |
+| **Donepezil 23 mg daily** | Listed for moderate-to-severe AD after 3 months on 10 mg. | Higher adverse-effect rates **without additional clinical benefit** at 23 mg per day |
+| **AChEI titration and vascular dementia** | Titrate every **2–6 weeks**; first-line in AD and DLB (rivastigmine in PDD) | Titrate every **4–6 weeks**; states an AChEI trial is also appropriate in **vascular dementia** (memantine data in non-AD mixed, trial reasonable with monitoring) |
+| **Hearing loss and depression in prevention** | Notes hearing loss may mimic cognitive dysfunction and advises asking about hearing symptoms and hearing aid use and fit. | Emphasizes no high-quality evidence yet proves treating hearing loss or late-life depression changes cognitive trajectory, though treating both improves quality of life and function |
+
+- **Disclosing the diagnosis:** On average, dementia diagnosis is delayed **≥2 years** after initial presentation, and clinicians often avoid disclosure even though surveys show most adults want to know (AD ranks second only to cancer among health fears). Include a trusted family member or friend for emotional support and information retention, frame where the patient lies on the impairment spectrum, schedule close follow-up visits, and follow a structured approach:
+  - Assess patient and caregiver baseline knowledge and address misconceptions.
+  - Assure the patient that multiple treatment options exist, focusing on the big picture rather than treatment minutiae at the initial visit.
+  - Focus on preserving independence, preventing rapid decline, and reassuring continuity of care over the longitudinal course.
+  - Anticipate emotions, respond empathetically, and name emotions to validate them.
+- **Prevention evidence and nonpharmacologic care:** No medication or supplement (fish oil, omega-3s, B-complex, vitamin E) has high-quality evidence for dementia prevention; warn patients against pseudoscientific products. Structured cognitive training and speech-language cognitive rehabilitation yield modest gains in global cognition, attention, memory, and learning, particularly in patients with insight into their deficits.
+
+**Strategies for prevention of dementia (Ham's table, from the 2019 WHO guideline; the second edition<span class="study-source-link"> of 2026</span> is quoted where it differs)**
+
+| Recommendation | Quality of evidence |
+| --- | --- |
+| Engage in physical activity (upgraded from moderate by authors based on newer evidence) | High |
+| Treatment of hypertension | High |
+| Do not exceed recommended alcohol limits (≤14 units/wk men; ≤7 units/wk women). The World Health Organization now recommends no amount of alcohol for health<span class="study-source-link"> (2026)</span> | Moderate |
+| Follow a Mediterranean diet | Moderate |
+| Treatment of diabetes | Moderate |
+| Treatment of dyslipidemia | Low |
+| Engage in cognitively stimulating activities | Low |
+| Maintain a healthy weight | Low |
+| Tobacco cessation | Low |
+
+- **Person-centered and collaborative care:** Collaborative dementia care management (CDCM) programs improve clinical outcomes, quality of life, and caregiver support cost-effectively.
+
+**Person-centered care approach across dementia stages**
+
+| Key component | Early stage | Middle stage | Late stage |
+| --- | --- | --- | --- |
+| **Personalized, goal-oriented care plan** | Functional, sensory, and language assessment; stage-appropriate meaningful goals; advance care planning and surrogate naming; weigh cognitive/behavioral pharmacotherapy and monitor adverse effects | Continue weighing cognitive/behavioral pharmacotherapy pros/cons and monitoring adverse effects | Engage family and surrogates to interpret nonverbal communication; consider discontinuing AChEI |
+| **Periodic goal and care-plan review** | Community resources for meaningful activity; assess/address caregiver stress; senior centers, adult day programs, or in-home care | Continue community engagement, caregiver stress support, day programs, and in-home care | Personalized music programs; hospice consultation when indicated |
+| **Interprofessional team — care managers and SLP** | Care managers connect to community resources; SLP teaches caregivers supported communication | Care managers assist with symptom management and respite; SLP supports communication and feeding techniques | Care managers assist with symptoms and respite; palliative care or hospice consultation for symptoms and end-of-life care |
+| **Interprofessional team — PT / OT** | PT/OT in-home safety evaluation and activity customization | OT consultation to maximize functional independence | OT sensory stimulation approaches to promote well-being |
+| **Interprofessional team — pharmacy and specialty** | Pharmacy assists with deprescribing and regimen simplification; psychiatry or dementia clinics for BPSD | — | — |
+| **Specified team leader for continuity** | Primary care clinician or specialty-trained care manager (nurse specialist or social worker) | Primary care clinician or specialty-trained care manager | Primary care clinician or hospice team |
+
+- **Anti-amyloid and symptomatic pharmacotherapy nuances:** In meta-analyses of phase III anti-amyloid antibody trials (**lecanemab**, **donanemab**), *APOE* ε4 carriers—especially homozygotes—carry significantly higher ARIA risk, while optimal treatment duration and redosing remain unknown. <br><br>A 12–26 week meta-analysis of **donepezil** found small improvements in cognition, function, and clinician global ratings across all stages without significant benefit in behavior, quality of life, or healthcare utilization (titrating 5 → 10 mg added small benefit with more adverse effects). <br><br>**Memantine** meta-analyses showed small gains in global impression, cognition, function, and behavior in moderate–severe dementia regardless of AChEI use; adverse effects include dizziness, possible hallucinations, and increased agitation. <br><br>**Galantamine** is contraindicated in severe hepatic impairment (**Child-Pugh >10**) and dose-reduced in mild–moderate impairment (**Child-Pugh 5–9**). Neither AChEIs nor memantine should be used in **FTD** (may worsen symptoms).
+
+**Acetylcholinesterase inhibitor dosing and contraindications**
+
+| Drug | Initial dose | Recommended dose | Minimum therapeutic dose | Formulations | Contraindications and key adjustments |
+| --- | --- | --- | --- | --- | --- |
+| **Donepezil** | 5 mg daily | 10 mg daily | 5 mg daily | 5, 10, 23 mg tablet, ODT, patch | Bradycardia, cardiac conduction disease |
+| **Galantamine IR** | 4 mg BID | 12 mg BID | 8 mg BID | 4, 8, 12 mg tablet, oral solution | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
+| **Galantamine ER** (preferred) | 8 mg daily | 24 mg daily | 16 mg daily | 8, 12, 24 mg tablet | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
+| **Rivastigmine oral** | 1.5 mg BID | 6 mg BID | 3 mg BID | 1.5, 3, 4.5, 6 mg tablet | Bradycardia, cardiac conduction disease |
+| **Rivastigmine patch** (preferred) | 4.6 mg daily | 9.5 mg daily | 9.5 mg daily | 4.6, 9.5, 13.3 mg patch | Bradycardia, cardiac conduction disease; adjust for hepatic impairment and low body weight |
+
+- **Depression and BPSD management:** Major depression affects **>10%** of AD patients and up to **half** of vascular dementia patients. In mild dementia, use PHQ-9, GDS, or the Koenig Depression Scale; as cognition worsens, use the **Cornell Scale for Depression in Dementia** (integrating patient and caregiver input). Exercise improves depressive symptoms, CBT may help in mild dementia, and **SSRIs (excluding paroxetine)** are first-line for distressing moderate–severe symptoms. <br><br>Before labeling BPSD, exclude delirium, drug side effects, constipation, urinary retention, and **untreated pain**—systematic pain treatment reduced agitation in nursing home residents with moderate–severe dementia, and observational scales like **PAINAD** reliably detect pain when verbal self-report fails. Reserve low-dose, slowly titrated atypical antipsychotics for refractory symptoms posing genuine safety risk, after counseling on all-cause and stroke mortality.
+
+**Antipsychotics used for BPSD and prescribing considerations**
+
+| Medication | Initial / target / max dose | Key adverse effects | Clinical considerations |
+| --- | --- | --- | --- |
+| **Brexpiprazole** | 0.5 mg / 2 mg / max 3 mg daily | Sedation, weight gain, EPS | Approved for agitation in AD dementia; taper/stop if inadequate response at **4 weeks**; caution in PD/related dementias and renal impairment; NMS risk |
+| **Aripiprazole** | 2 mg / no target / max 10 mg daily | Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
+| **Olanzapine** | 2.5 mg / no target / max 10 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
+| **Risperidone** | 0.25–0.5 mg / no target / max 1 mg daily | Sedation, weight gain, orthostatic hypotension, EPS, QT prolongation | Caution in PD/related dementias and renal or hepatic disease; NMS risk |
+| **Quetiapine** | 12.5–25 mg / no target / max 200 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, lower EPS risk, QT prolongation | NMS risk |
+| **Pimavanserin** | 34 mg / 34 mg / max 34 mg daily | Peripheral edema, confusion, hallucinations, nausea, constipation, QT prolongation | Approved for Parkinson's disease psychosis |
+
+**Illustrative DICE approach for post-fall sitting-triggered mealtime agitation**
+
+| DICE step | Application example |
+| --- | --- |
+| **Describe** | Relaxed while lying or walking, but immediately restless and grimacing when sitting; no inattention or cognitive fluctuation |
+| **Investigate** | Exam shows coccygeal bruising and tenderness on palpation without deformity; eats and drinks independently and more willingly while standing |
+| **Create** | Start scheduled acetaminophen, refer to physical therapy for seating cushion, add ice/heat, and offer finger foods and drinks while standing |
+| **Evaluate** | Track grimacing, agitation, and intake response; if agitation persists, consider behavioral specialist evaluation |
+
+- **Caregiver support, medication safety, finances, and firearms:** Screen caregiver stress with the **Zarit Burden Interview** (or short forms); evidence-based supports include disease/symptom education, support groups, care consultations, adult day respite, and in-home primary care (though no single intervention consistently delays nursing home placement). <br><br>Use **Medicog** to assess pillbox self-management capacity, simplify regimens to once daily, use pharmacy-prepackaged or locked automated dispensers, and engage clinical pharmacists to deprescribe narrow-therapeutic-index or high-risk drugs (anticoagulants, benzodiazepines, anticholinergics, opioids, hypoglycemics, hypotensives). <br><br>Protect finances via trusted account monitoring, removing cards/checkbooks if money is misplaced or given away, deleting browser-saved payment details, and early financial power of attorney. Ask about household **firearms** (primary risk is suicide, plus harm to family) and counsel on removal, locked storage, or disabling devices.
+- **Driving evaluation in cognitive impairment:** In AD, event memory fails early while procedural memory declines later, so **MMSE** does not consistently predict crashes. Unadjusted (actual-performance) visuospatial, attention, and executive tests predict on-road performance best: **Clock Drawing + Trail-Making Test Part B (TMT-B)** detect **92%** of behind-the-wheel failures (sensitivity 92%, specificity 50%), alongside **Porteus Maze**, **Snellgrove Maze**, **UFOV**, and **MoCA** (each **1-point MoCA drop** raises road-test failure odds **1.36-fold**, and **MoCA ≤18** may predict impaired driving safety). <br><br>In pooled longitudinal data (n = 134), **88%** of drivers with very mild dementia (**CDR 0.5**; median time to cessation **2 years**) and **69%** with mild dementia (**CDR 1.0**; mean cessation **1 year**) still passed formal road tests—supporting reassessment **at least every 6 months** while recognizing moderately severe dementia precludes driving. Crash risk increases **1.87-fold** with ≥3 driving-impairing drugs (**7.99-fold** with ≥2 active CNS drugs in a trauma cohort). <br><br>Because driving cessation increases depression, cognitive decline, and long-term care entry, start transition planning early, provide a written "do not drive" prescription when unsafe, and enlist caregivers if insight is lost.
+- **Medication classes to avoid or minimize in older drivers:** Anticholinergics, anticonvulsants, antidepressants, antiemetics, antihistamines, antiparkinsonian agents, antipsychotics, benzodiazepines and nonbenzodiazepine hypnotics, muscle relaxants, and narcotic analgesics.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 167, 170–172, 174–181, 246–250</p>
+
+### Advanced dementia and goals of care
+
+- **Nutrition and oral health:** Oral nutritional supplements can promote weight gain, but have **not** been shown to improve functional status or survival; maintaining good oral health improves intake and reduces aspiration risk. Reassure families that late-stage loss of hunger and thirst drives—even refusing hand-feeding—reflects natural disease progression rather than "starvation" or discomfort.
+- **Comorbid preventive care and cancer screening:** Evidence is insufficient to define tight blood pressure or glycemic targets once dementia is established; individualize care around safety, quality of life, and patient/caregiver priorities while maintaining age-appropriate vaccinations and standard acute/chronic care in mild dementia. Guide **cancer screening** using four factors: **prognosis**, **behavioral constraints**, **cognitive capacity**, and **goals of care**.
+- **Palliative care, hospice prognosis limits, and quality of life:** A 2019 systematic review found a trend toward benefit from palliative care across four themes: eliciting goals of care and end-of-life conversations, symptom management (especially pain and agitation), reducing emergency visits, and deprescribing non-beneficial medications—supporting earlier referral rather than waiting for end stage. <br><br>Nursing home proxy reports link late-stage quality of life to mealtime/social engagement, activities reflecting life history, personalized music, staff relationships, hygiene, and pain control. <br><br>Because FAST does not reliably predict 6-month mortality and non-AD dementias lack dedicated prognostic criteria, clinicians often extrapolate from AD when judging hospice timing.
+- **Capacity, ethics, and deprescribing:** Correct sensory impairments and language barriers before performing validated objective capacity assessments; global legal incapacity is a court determination whereas clinicians assess decision-specific capacity. Gradually taper and deprescribe AChEIs, memantine, and non-indicated medications in late-stage dementia, and consult an ethics committee when end-of-life conflicts remain unresolved.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 177–180</p>
+
+</div>
 
 ## Israeli context
 
@@ -386,201 +592,3 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 <details class="study-self-check" data-check-key="59s:recall-15"><summary>What did SPRINT-MIND show for intensive blood pressure control, and what are the clinical triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?</summary>  <strong>SBP &lt;120 vs &lt;140 mm Hg cut incident MCI by 19%.</strong> Arrange 24-hour supervision once patients cannot recognize what to do in emergencies. Consider stopping AChEIs or memantine when patients lose meaningful social interaction or self-care. Avoid feeding tubes (no survival, comfort, ulcer, infection, or aspiration benefit). [<a href="?chapter=59#p915">p. 915</a>, <a href="?chapter=59#p916">916</a>]  </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Epidemiology, risk factors and biology
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Dementia prevalence and survival** | Global prevalence **5%–9%** above age 60. Median survival **7–10 years**. | Diagnosed dementia ~**4%** over age 65 (likely underestimated). Life expectancy **3–10 years** |
-| **Early-onset familial AD share** | **1%–5%** of AD cases (onset <65 yr; typical onset late 40s–early 50s) | **<1%** of all AD cases (symptoms typically before age **60**) |
-| **APOE ε4 Alzheimer disease risk** | *APOE* ε4 heterozygotes **4-fold**, homozygotes **12-fold** risk | *APOE* ε4 heterozygotes **double**, homozygotes **8-fold** risk (Rotterdam Study) |
-
-- **Incidence trends and sex:** Global dementia incidence appears to be declining in high-income countries—possibly reflecting better preventive care and higher educational attainment—though absolute case counts continue rising with population aging; overall rates are similar in males and females.
-- **Pathophysiology and therapeutic timing:** Aβ peptides are natural by-products of cerebral metabolism (with Aβ42 most prone to aggregation), while hyperphosphorylated tau disrupts axonal microtubule stabilization. Because anti-amyloid antibodies slow decline only modestly and tau-targeting agents have not advanced past early trials, plaques and tangles appear necessary for AD yet insufficient as sole targets once symptoms emerge, suggesting earlier-stage intervention may prove more effective.
-
-<figure><img src="hams8e_ch17_figure-17-1_e2313d75.webp" alt="Figure 17.1"><figcaption>Hypothetical model of Alzheimer's disease pathogenesis over time (Ham's 8e, Fig. 17.1, p. 164)</figcaption></figure>
-
-- **Family history, Down syndrome, and *APOE* frequencies:** Having a first-degree relative with AD raises risk by **10%–30%**, attenuated if the relative developed AD after age **85**. Roughly **half** of adults with trisomy 21 (Down syndrome) who live to age **60** develop AD. In the general population, **<2%** are *APOE* ε2 homozygotes (protective), ε3 is neutral, and **15%–25%** carry ≥1 ε4 allele (varying substantially across ethnicities). In one study, only **half** of ε4 homozygotes developed symptomatic AD by age **80**, while at least **one-third** of patients with AD carry no ε4 alleles.
-- **Balancing risk-factor treatment in older adults:** Many modifiable risk associations stem from observational data (moderate-quality evidence). Treating mid- to late-life hypertension reduces cognitive impairment risk, yet arterial stiffening and autonomic neuropathy raise orthostatic hypotension and fall risk—just as diabetes treatment must avoid hypoglycemia caused by age-related reductions in renal clearance of insulin and hypoglycemic drugs.
-
-<figure><img src="hams8e_ch17_figure-17-2_61784293.webp" alt="Figure 17.2"><figcaption>Potentially modifiable risk factors for the development of dementia (Ham's 8e, Fig. 17.2, p. 166)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 164–166</p>
-
-### Clinical features and mild cognitive impairment
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Amnestic MCI progression** | **12%–15% per year** (all MCI; amnestic MCI is more likely to progress to AD). | ~**15% over 2 years** in text. Table cites **50%** overall progression |
-
-- **Normal cognitive aging vs MCI:** Normal aging preserves or even improves vocabulary and general knowledge while slowing neural processing speed, selective attention, and **prospective memory** (remembering to perform intended actions, such as keeping appointments); relying on calendars or lists without functional loss warrants reassurance. Some patients with MCI remain stable or improve once culprit medications are stopped or contributing medical conditions are treated.
-- **Stage progression and retained capacities:** Although no universal staging scale exists, tracking severity with **CDR** or **MoCA** helps anticipate stage-specific symptoms and leverage preserved abilities. In **mild dementia**, **anosognosia** often causes defensiveness or indifference, yet basic ADLs and capacity for simple medical consent, powers of attorney, and advance care planning are frequently preserved. In **moderate dementia**, multistep ADLs (dressing, bathing) break down despite intact individual motor skills, while verbal communication, family recognition, and reminiscing often persist. **Severe dementia** may last ≥1 year, marked by loss of hunger and thirst drives, dysmobility, functional incontinence, circadian dysregulation with increased sleep, and nonverbal communication.
-
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Staging dementia by Clinical Dementia Rating or MoCA (From Ham's 8e, p. 172)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Mild dementia: CDR <1 (per text) or MoCA 18–25
-Moderate dementia: CDR 2 or MoCA 10–17
-Severe dementia: CDR 3 or MoCA <10</code></pre>
-
-**Alzheimer's dementia: symptoms and preserved abilities by disease stage**
-
-| Domain | Aspect | Mild | Moderate | Severe |
-| --- | --- | --- | --- | --- |
-| **Memory** | **Symptoms** | Short-term memory loss (may recall parts of key events); may lose enjoyment in reading (difficulty following storyline) | Forgets entire events (some long-term memories remain); repetitive questioning becomes troublesome for caregivers | Complete short-term memory loss; may not recognize familiar people; gradual loss of long-term memories |
-| **Memory** | **Preserved abilities** | Benefits from simple reminders, routines, and habits; still enjoys reminiscing | May still enjoy reminiscing with visual or verbal stimulation | Implicit memory may remain preserved; familiar environments and people may be comforting |
-| **Executive function** | **Symptoms** | Difficulty acting on desired goals (irritation); poor judgment; may struggle with social/behavioral norms; anhedonia or apathy | Very limited problem-solving; angry outbursts; impulsivity; difficulty in new situations; needs reminders or physical support for ADLs | Requires help with all ADLs; cannot independently set or act on goals; gradual loss of motor abilities including dysphagia |
-| **Executive function** | **Preserved abilities** | Decision-making capacity likely intact; comprehension may improve if information presentation is adapted | Capacity for simple everyday decisions may remain even after complex decision-making capacity is lost | — |
-| **Language and communication** | **Symptoms** | Some word-finding difficulties | Pronounced difficulty understanding written or spoken language; trouble making needs known | Gradual loss of speech |
-| **Language and communication** | **Preserved abilities** | Can engage in conversation (may need environmental supports, e.g., SLP recommendations) | Can engage in conversation (may need environmental supports, e.g., SLP recommendations) | Communicates needs nonverbally via emotional expression (e.g., grimacing for pain) |
-| **Sensory / perceptual** | **Symptoms** | Difficulty interpreting complex visual figures or displays | May develop hallucinations or delusions | May react poorly to noxious environmental stimulation |
-| **Sensory / perceptual** | **Preserved abilities** | Can follow and enjoy simplified visual displays | Can follow and enjoy simplified visual displays | May enjoy individually enhanced sensory environments; tactile stimulation may be preferred over auditory or visual; may respond positively to personalized music |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 164, 170, 172–173</p>
-
-### Assessment, differential diagnosis and biomarkers
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Brain imaging indications** | Noncontrast head CT or MRI for **all** documented cognitive impairment | Selective CT/MRI for neurologic deficits, falls/trauma, anticoagulants, age **<65**, or rapid progression; insidious memory loss without deficits, bleed risk, or anti-amyloid candidacy may not require imaging |
-| **Routine laboratory tests** | B12, folate, TSH, 25-OH vitamin D, CBC, metabolic panel, LFTs | **Vitamin B12** and **thyroid function** in all adults with cognitive impairment (AAN); routine CBC/BMP/LFTs reasonable if none recent |
-
-- **Warning signs warranting cognitive workup:**
-  - **Memory and orientation:** Short-term memory impairment, frequently repeating oneself, misplacing important items, confusion about date and time, spatial disorientation, and getting lost in familiar settings.
-  - **Language, visuospatial, and daily tasks:** Word-finding difficulty, trouble understanding visuospatial relationships, difficulty with or inability to perform familiar tasks, improper medication management, and compromised personal hygiene.
-  - **Behavior and social cues:** Abrupt personality changes, hallucinations, paranoia, withdrawing from social engagements, and allowing family members to speak for them.
-- **History anchors, physical clues, and elder abuse:** Anchor insidious onset to concrete milestones (e.g., stopping driving or a past holiday), review education, literacy, and prior traumatic brain injury, and examine for parkinsonism, frontal release signs, carotid bruits, or peripheral arterial disease. Inspect skin, hygiene, and grooming carefully for neglect or injury—some studies estimate **half** of patients with dementia experience **elder abuse** in their lifetime.
-- **Neuropsychological testing (NPT) and specialty referrals:** Refer for NPT when brief cognitive scores sharply diverge from clinical function (e.g., ceiling effects in highly educated adults or low baseline scores in low-literacy adults), when mood disorders may confound testing, or when rare etiologies are suspected. Refer to **neurology** for onset **<65 years** or rapid progression over weeks to months, to **geriatric psychiatry** for major mood or behavioral problems, and to specialty clinics for early-AD anti-amyloid therapy evaluation.
-
-**Brief cognitive assessment tools**
-
-| Tool | Availability | Administration time | Sensitivity and specificity | Key comments |
-| --- | --- | --- | --- | --- |
-| **AD8** (Eight-Item Interview to Differentiate Aging and Dementia) | Free (Alzheimer's Association) | <5 min | Sens 73%–97%; spec 17%–90% | Completed by informant |
-| **MMSE** (Folstein Mini-Mental State Exam) | Permission and payment required | 10–15 min | Sens 81%; spec 89% | Much lower sensitivity/specificity for MCI; ceiling effect in highly educated adults |
-| **Mini-Cog** | Free for clinical use | <5 min | Sens 76%–100%; spec 54%–84% | Clock-draw + 3-item recall yield a dichotomous result rather than a numeric score |
-| **MoCA** (Montreal Cognitive Assessment) | Requires training (variable fee; free for students, faculty, researchers, public healthcare) | 10–20 min | Sens 91%; spec 81% | Available in >50 languages (including visually impaired version); most sensitive tool for MCI |
-| **SLUMS** (St. Louis University Mental Status Exam) | Free for clinicians (training video recommended) | 10–15 min | Sens 84%–100%; spec 87%–100% | Primarily validated in male veterans |
-
-- **Expanded differential diagnosis and LATE:** **Limbic-predominant age-related TDP-43 encephalopathy (LATE)** typically presents at age **≥80 years**, mimics AD clinically, and lacks positive AD biomarkers unless AD coexists; prevalence and specific treatment remain poorly defined. Other mimics and etiologies include depression, obstructive sleep apnea, normal pressure hydrocephalus, subclinical seizures, mass lesions, subdural hematoma, progressive supranuclear palsy, corticobasal degeneration, alcohol-related cognitive disorders, chronic traumatic encephalopathy (CTE), and rapidly progressive infectious encephalitis or prion disorders (expedite neurology referral and consider LP).
-
-**Normal cognitive aging, mild cognitive impairment, and dementia subtypes**
-
-| Diagnosis (% of dementias) | History | Physical examination findings | Possible imaging findings | Key comments |
-| --- | --- | --- | --- | --- |
-| **Normal aging changes** (n/a) | Delayed retrieval (forgetting names, dates), slower processing (takes longer to learn); no functional limitations | None | Mild generalized cortical atrophy and mild ventricular enlargement | Incidental imaging changes (e.g., white matter changes) may not correlate with cognition or function |
-| **Mild cognitive impairment (MCI)** (n/a) | Cognitive deficits beyond age expectations across ≥1 domain | None | Variable by etiology; most closely tied to medial temporal lobe atrophy (pre-AD) | Course depends on etiology; amnestic MCI most likely to progress to dementia (50%); NPT may clarify diagnosis |
-| **Alzheimer's disease** (60%) | Progressive memory loss typically first, followed by other cognitive deficits | Essentially normal in early–moderate stages; late pyramidal/extrapyramidal signs or myoclonus | Medial temporal, parietal, and/or hippocampal atrophy on MRI; positive amyloid PET | Occasional atypical variants: dysexecutive (fixed delusions/behavior), posterior cortical atrophy (prominent visual symptoms), or primary progressive aphasia (also linked to FTD) |
-| **Vascular dementia** (25%, includes mixed) | Prominent vascular risks, possible stroke/TIA, possible stepwise decline; early executive dysfunction may predominate | Variable depending on vascular distribution | Cortical and subcortical infarcts and white matter disease (location/severity must match clinical picture) | Often coexists with AD as mixed dementia |
-| **DLB and Parkinson's disease dementia (PDD)** (10%) | Fluctuating cognition, well-formed visual hallucinations, REM sleep behavior disorder, parkinsonism (bradykinesia, rest tremor, rigidity) | Supportive: orthostatic hypotension, postural instability, hyposmia, bradykinesia, rest tremor, rigidity, dopamine-antagonist intolerance | No specific MRI findings; reduced basal ganglia uptake on dopamine transporter SPECT or PET | PDD occurs after preexisting PD (typically >1 yr before cognitive deficits); in DLB cognitive deficits come first with faster progression and worse prognosis |
-| **Frontotemporal dementia (FTD)** | Behavioral variant (progressive personality/behavior change) or primary progressive aphasia (progressive language loss with relatively preserved memory) | Frontal release signs | Frontal and temporal lobe atrophy may be present | Typical onset around the 6th decade, though earlier or later onset occurs |
-| **Rapidly progressive dementia** (3%) | Memory symptoms progressing over weeks to months | Variable; myoclonus or exaggerated startle reflex may suggest prion disease | Variable by etiology | Rare and merits **urgent neurology referral** with expedited risk-directed testing |
-
-- **Blood biomarkers (2025) and advanced neuroimaging:** Two blood biomarker assays cleared in 2025 measure plasma **p-tau217 / Aβ1-42 ratio** and **p-tau181**, but do **not** replace amyloid PET or CSF sampling, are not approved in asymptomatic adults, and require interpretation alongside comorbidities that alter biomarker levels; widespread clinical-use guidelines are not yet established. Advanced volumetric MRI assesses hippocampal/cortical atrophy, and FDG-PET or SPECT can show localized hypometabolism.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 167–171</p>
-
-### Treatment and risk reduction
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Memantine + AChEI combination** | Combination therapy not shown superior to monotherapy | Adding memantine to established AChEI therapy **may confer some benefit** |
-| **Donepezil 23 mg daily** | Listed for moderate-to-severe AD after 3 months on 10 mg. | Higher adverse-effect rates **without additional clinical benefit** at 23 mg per day |
-| **AChEI titration and vascular dementia** | Titrate every **2–6 weeks**; first-line in AD and DLB (rivastigmine in PDD) | Titrate every **4–6 weeks**; states an AChEI trial is also appropriate in **vascular dementia** (memantine data in non-AD mixed, trial reasonable with monitoring) |
-| **Hearing loss and depression in prevention** | Notes hearing loss may mimic cognitive dysfunction and advises asking about hearing symptoms and hearing aid use and fit. | Emphasizes no high-quality evidence yet proves treating hearing loss or late-life depression changes cognitive trajectory, though treating both improves quality of life and function |
-
-- **Disclosing the diagnosis:** On average, dementia diagnosis is delayed **≥2 years** after initial presentation, and clinicians often avoid disclosure even though surveys show most adults want to know (AD ranks second only to cancer among health fears). Include a trusted family member or friend for emotional support and information retention, frame where the patient lies on the impairment spectrum, schedule close follow-up visits, and follow a structured approach:
-  - Assess patient and caregiver baseline knowledge and address misconceptions.
-  - Assure the patient that multiple treatment options exist, focusing on the big picture rather than treatment minutiae at the initial visit.
-  - Focus on preserving independence, preventing rapid decline, and reassuring continuity of care over the longitudinal course.
-  - Anticipate emotions, respond empathetically, and name emotions to validate them.
-- **Prevention evidence and nonpharmacologic care:** No medication or supplement (fish oil, omega-3s, B-complex, vitamin E) has high-quality evidence for dementia prevention; warn patients against pseudoscientific products. Structured cognitive training and speech-language cognitive rehabilitation yield modest gains in global cognition, attention, memory, and learning, particularly in patients with insight into their deficits.
-
-**Strategies for prevention of dementia (Ham's table, from the 2019 WHO guideline; the second edition<span class="study-source-link"> of 2026</span> is quoted where it differs)**
-
-| Recommendation | Quality of evidence |
-| --- | --- |
-| Engage in physical activity (upgraded from moderate by authors based on newer evidence) | High |
-| Treatment of hypertension | High |
-| Do not exceed recommended alcohol limits (≤14 units/wk men; ≤7 units/wk women). The World Health Organization now recommends no amount of alcohol for health<span class="study-source-link"> (2026)</span> | Moderate |
-| Follow a Mediterranean diet | Moderate |
-| Treatment of diabetes | Moderate |
-| Treatment of dyslipidemia | Low |
-| Engage in cognitively stimulating activities | Low |
-| Maintain a healthy weight | Low |
-| Tobacco cessation | Low |
-
-- **Person-centered and collaborative care:** Collaborative dementia care management (CDCM) programs improve clinical outcomes, quality of life, and caregiver support cost-effectively.
-
-**Person-centered care approach across dementia stages**
-
-| Key component | Early stage | Middle stage | Late stage |
-| --- | --- | --- | --- |
-| **Personalized, goal-oriented care plan** | Functional, sensory, and language assessment; stage-appropriate meaningful goals; advance care planning and surrogate naming; weigh cognitive/behavioral pharmacotherapy and monitor adverse effects | Continue weighing cognitive/behavioral pharmacotherapy pros/cons and monitoring adverse effects | Engage family and surrogates to interpret nonverbal communication; consider discontinuing AChEI |
-| **Periodic goal and care-plan review** | Community resources for meaningful activity; assess/address caregiver stress; senior centers, adult day programs, or in-home care | Continue community engagement, caregiver stress support, day programs, and in-home care | Personalized music programs; hospice consultation when indicated |
-| **Interprofessional team — care managers and SLP** | Care managers connect to community resources; SLP teaches caregivers supported communication | Care managers assist with symptom management and respite; SLP supports communication and feeding techniques | Care managers assist with symptoms and respite; palliative care or hospice consultation for symptoms and end-of-life care |
-| **Interprofessional team — PT / OT** | PT/OT in-home safety evaluation and activity customization | OT consultation to maximize functional independence | OT sensory stimulation approaches to promote well-being |
-| **Interprofessional team — pharmacy and specialty** | Pharmacy assists with deprescribing and regimen simplification; psychiatry or dementia clinics for BPSD | — | — |
-| **Specified team leader for continuity** | Primary care clinician or specialty-trained care manager (nurse specialist or social worker) | Primary care clinician or specialty-trained care manager | Primary care clinician or hospice team |
-
-- **Anti-amyloid and symptomatic pharmacotherapy nuances:** In meta-analyses of phase III anti-amyloid antibody trials (**lecanemab**, **donanemab**), *APOE* ε4 carriers—especially homozygotes—carry significantly higher ARIA risk, while optimal treatment duration and redosing remain unknown. A 12–26 week meta-analysis of **donepezil** found small improvements in cognition, function, and clinician global ratings across all stages without significant benefit in behavior, quality of life, or healthcare utilization (titrating 5 → 10 mg added small benefit with more adverse effects). **Memantine** meta-analyses showed small gains in global impression, cognition, function, and behavior in moderate–severe dementia regardless of AChEI use; adverse effects include dizziness, possible hallucinations, and increased agitation. **Galantamine** is contraindicated in severe hepatic impairment (**Child-Pugh >10**) and dose-reduced in mild–moderate impairment (**Child-Pugh 5–9**). Neither AChEIs nor memantine should be used in **FTD** (may worsen symptoms).
-
-**Acetylcholinesterase inhibitor dosing and contraindications**
-
-| Drug | Initial dose | Recommended dose | Minimum therapeutic dose | Formulations | Contraindications and key adjustments |
-| --- | --- | --- | --- | --- | --- |
-| **Donepezil** | 5 mg daily | 10 mg daily | 5 mg daily | 5, 10, 23 mg tablet, ODT, patch | Bradycardia, cardiac conduction disease |
-| **Galantamine IR** | 4 mg BID | 12 mg BID | 8 mg BID | 4, 8, 12 mg tablet, oral solution | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
-| **Galantamine ER** (preferred) | 8 mg daily | 24 mg daily | 16 mg daily | 8, 12, 24 mg tablet | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
-| **Rivastigmine oral** | 1.5 mg BID | 6 mg BID | 3 mg BID | 1.5, 3, 4.5, 6 mg tablet | Bradycardia, cardiac conduction disease |
-| **Rivastigmine patch** (preferred) | 4.6 mg daily | 9.5 mg daily | 9.5 mg daily | 4.6, 9.5, 13.3 mg patch | Bradycardia, cardiac conduction disease; adjust for hepatic impairment and low body weight |
-
-- **Depression and BPSD management:** Major depression affects **>10%** of AD patients and up to **half** of vascular dementia patients. In mild dementia, use PHQ-9, GDS, or the Koenig Depression Scale; as cognition worsens, use the **Cornell Scale for Depression in Dementia** (integrating patient and caregiver input). Exercise improves depressive symptoms, CBT may help in mild dementia, and **SSRIs (excluding paroxetine)** are first-line for distressing moderate–severe symptoms. Before labeling BPSD, exclude delirium, drug side effects, constipation, urinary retention, and **untreated pain**—systematic pain treatment reduced agitation in nursing home residents with moderate–severe dementia, and observational scales like **PAINAD** reliably detect pain when verbal self-report fails. Reserve low-dose, slowly titrated atypical antipsychotics for refractory symptoms posing genuine safety risk, after counseling on all-cause and stroke mortality.
-
-**Antipsychotics used for BPSD and prescribing considerations**
-
-| Medication | Initial / target / max dose | Key adverse effects | Clinical considerations |
-| --- | --- | --- | --- |
-| **Brexpiprazole** | 0.5 mg / 2 mg / max 3 mg daily | Sedation, weight gain, EPS | Approved for agitation in AD dementia; taper/stop if inadequate response at **4 weeks**; caution in PD/related dementias and renal impairment; NMS risk |
-| **Aripiprazole** | 2 mg / no target / max 10 mg daily | Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
-| **Olanzapine** | 2.5 mg / no target / max 10 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
-| **Risperidone** | 0.25–0.5 mg / no target / max 1 mg daily | Sedation, weight gain, orthostatic hypotension, EPS, QT prolongation | Caution in PD/related dementias and renal or hepatic disease; NMS risk |
-| **Quetiapine** | 12.5–25 mg / no target / max 200 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, lower EPS risk, QT prolongation | NMS risk |
-| **Pimavanserin** | 34 mg / 34 mg / max 34 mg daily | Peripheral edema, confusion, hallucinations, nausea, constipation, QT prolongation | Approved for Parkinson's disease psychosis |
-
-**Illustrative DICE approach for post-fall sitting-triggered mealtime agitation**
-
-| DICE step | Application example |
-| --- | --- |
-| **Describe** | Relaxed while lying or walking, but immediately restless and grimacing when sitting; no inattention or cognitive fluctuation |
-| **Investigate** | Exam shows coccygeal bruising and tenderness on palpation without deformity; eats and drinks independently and more willingly while standing |
-| **Create** | Start scheduled acetaminophen, refer to physical therapy for seating cushion, add ice/heat, and offer finger foods and drinks while standing |
-| **Evaluate** | Track grimacing, agitation, and intake response; if agitation persists, consider behavioral specialist evaluation |
-
-- **Caregiver support, medication safety, finances, and firearms:** Screen caregiver stress with the **Zarit Burden Interview** (or short forms); evidence-based supports include disease/symptom education, support groups, care consultations, adult day respite, and in-home primary care (though no single intervention consistently delays nursing home placement). Use **Medicog** to assess pillbox self-management capacity, simplify regimens to once daily, use pharmacy-prepackaged or locked automated dispensers, and engage clinical pharmacists to deprescribe narrow-therapeutic-index or high-risk drugs (anticoagulants, benzodiazepines, anticholinergics, opioids, hypoglycemics, hypotensives). Protect finances via trusted account monitoring, removing cards/checkbooks if money is misplaced or given away, deleting browser-saved payment details, and early financial power of attorney. Ask about household **firearms** (primary risk is suicide, plus harm to family) and counsel on removal, locked storage, or disabling devices.
-- **Driving evaluation in cognitive impairment:** In AD, event memory fails early while procedural memory declines later, so **MMSE** does not consistently predict crashes. Unadjusted (actual-performance) visuospatial, attention, and executive tests predict on-road performance best: **Clock Drawing + Trail-Making Test Part B (TMT-B)** detect **92%** of behind-the-wheel failures (sensitivity 92%, specificity 50%), alongside **Porteus Maze**, **Snellgrove Maze**, **UFOV**, and **MoCA** (each **1-point MoCA drop** raises road-test failure odds **1.36-fold**, and **MoCA ≤18** may predict impaired driving safety). In pooled longitudinal data (n = 134), **88%** of drivers with very mild dementia (**CDR 0.5**; median time to cessation **2 years**) and **69%** with mild dementia (**CDR 1.0**; mean cessation **1 year**) still passed formal road tests—supporting reassessment **at least every 6 months** while recognizing moderately severe dementia precludes driving. Crash risk increases **1.87-fold** with ≥3 driving-impairing drugs (**7.99-fold** with ≥2 active CNS drugs in a trauma cohort). Because driving cessation increases depression, cognitive decline, and long-term care entry, start transition planning early, provide a written "do not drive" prescription when unsafe, and enlist caregivers if insight is lost.
-- **Medication classes to avoid or minimize in older drivers:** Anticholinergics, anticonvulsants, antidepressants, antiemetics, antihistamines, antiparkinsonian agents, antipsychotics, benzodiazepines and nonbenzodiazepine hypnotics, muscle relaxants, and narcotic analgesics.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 167, 170–172, 174–181, 246–250</p>
-
-### Advanced dementia and goals of care
-
-- **Nutrition and oral health:** Oral nutritional supplements can promote weight gain, but have **not** been shown to improve functional status or survival; maintaining good oral health improves intake and reduces aspiration risk. Reassure families that late-stage loss of hunger and thirst drives—even refusing hand-feeding—reflects natural disease progression rather than "starvation" or discomfort.
-- **Comorbid preventive care and cancer screening:** Evidence is insufficient to define tight blood pressure or glycemic targets once dementia is established; individualize care around safety, quality of life, and patient/caregiver priorities while maintaining age-appropriate vaccinations and standard acute/chronic care in mild dementia. Guide **cancer screening** using four factors: **prognosis**, **behavioral constraints**, **cognitive capacity**, and **goals of care**.
-- **Palliative care, hospice prognosis limits, and quality of life:** A 2019 systematic review found a trend toward benefit from palliative care across four themes: eliciting goals of care and end-of-life conversations, symptom management (especially pain and agitation), reducing emergency visits, and deprescribing non-beneficial medications—supporting earlier referral rather than waiting for end stage. Nursing home proxy reports link late-stage quality of life to mealtime/social engagement, activities reflecting life history, personalized music, staff relationships, hygiene, and pain control. Because FAST does not reliably predict 6-month mortality and non-AD dementias lack dedicated prognostic criteria, clinicians often extrapolate from AD when judging hospice timing.
-- **Capacity, ethics, and deprescribing:** Correct sensory impairments and language barriers before performing validated objective capacity assessments; global legal incapacity is a court determination whereas clinicians assess decision-specific capacity. Gradually taper and deprescribe AChEIs, memantine, and non-indicated medications in late-stage dementia, and consult an ethics committee when end-of-life conflicts remain unresolved.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 177–180</p>
-
-</div>

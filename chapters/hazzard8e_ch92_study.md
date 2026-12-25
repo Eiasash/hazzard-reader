@@ -16,7 +16,11 @@ Barriers extend beyond formal trial eligibility. A Cancer and Aging Research Gro
 - social determinants of health
 - caregiver burden
 
-An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5-fluorouracil (5-FU) or capecitabine plus bevacizumab. It closed early from poor accrual. When age-specific data are lacking, weigh toxicity against comorbidity, function, and support, and **refer early to oncology**. Ask which trial patients resembled yours, what outcomes mattered, and what support enabled completion. In every patient aged 65 or older who receives systemic treatment, do a geriatric assessment and let the deficits found guide care<span class="study-source-link"> (ASCO, 2023)</span>. Cover function, comorbidity, falls, depression, cognition and nutrition, and estimate chemotherapy toxicity with the CARG score or the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH)<span class="study-source-link"> (ASCO, 2018)</span>.
+An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5-fluorouracil (5-FU) or capecitabine plus bevacizumab. It closed early from poor accrual.
+
+When age-specific data are lacking, weigh toxicity against comorbidity, function, and support, and **refer early to oncology**. Ask which trial patients resembled yours, what outcomes mattered, and what support enabled completion.
+
+In every patient aged 65 or older who receives systemic treatment, do a geriatric assessment and let the deficits found guide care<span class="study-source-link"> (ASCO, 2023)</span>. Cover function, comorbidity, falls, depression, cognition and nutrition, and estimate chemotherapy toxicity with the CARG score or the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH)<span class="study-source-link"> (ASCO, 2018)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a>; ASCO geriatric oncology guideline (Mohile et al., JCO 2018; updated Dale et al., JCO 2023); CARG (Hurria et al., JCO 2011); CRASH (Extermann et al., Cancer 2012)</p>
 
@@ -107,7 +111,9 @@ The International Duration Evaluation of Adjuvant therapy (IDEA) compared 3 vers
 
 ### Rectal cancer and post-resection surveillance
 
-Rectal cancer carries higher pelvic recurrence risk, which perioperative chemoradiation reduces. In PRODIGE23, total neoadjuvant chemotherapy improved disease-free survival (hazard ratio 0.69) and metastasis-free survival (hazard ratio 0.64), and raised pathologic complete response to **27.5%** versus 11.7%. After a complete clinical response to total preoperative therapy, close surveillance without surgery can be considered<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>. In RAPIDO, short-course 5 × 5 gray (Gy) radiation before chemotherapy reduced distant metastases, though older adults remain underrepresented. In average-risk stage II or III disease, preoperative fluoropyrimidine with oxaliplatin can replace chemoradiation<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>.
+Rectal cancer carries higher pelvic recurrence risk, which perioperative chemoradiation reduces. In PRODIGE23, total neoadjuvant chemotherapy improved disease-free survival (hazard ratio 0.69) and metastasis-free survival (hazard ratio 0.64), and raised pathologic complete response to **27.5%** versus 11.7%. After a complete clinical response to total preoperative therapy, close surveillance without surgery can be considered<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>.
+
+In RAPIDO, short-course 5 × 5 gray (Gy) radiation before chemotherapy reduced distant metastases, though older adults remain underrepresented. In average-risk stage II or III disease, preoperative fluoropyrimidine with oxaliplatin can replace chemoradiation<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>.
 
 > Current practice (not the book): Exam: resect rectal cancer, with chemoradiation before or after surgery if T3–T4 or node-positive. Now: treat before surgery; a mismatch-repair-deficient (MSI-high) tumor can be cured by a programmed death-1 (PD-1) inhibitor without surgery. <span class="study-source-link">— Harrison 22e, pp. 657–658, 2025</span>
 

@@ -98,7 +98,9 @@ Hip fracture data, now including large randomized trials, show no clear mortalit
 
 Anticoagulants and antiplatelets raise **epidural hematoma** risk during neuraxial blocks. This risk also applies to paravertebral, deep plexus, and noncompressible peripheral nerve blocks. Safe planning coordinates drug cessation, warfarin bridging when indicated, catheter timing, half-lives, and organ clearance.
 
-Hazzard cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) fourth edition guidelines. These hold apixaban for 72 hours and clopidogrel for 5 to 7 days. Clopidogrel is a prodrug activated by hepatic cytochrome P450 enzymes. Among the direct oral anticoagulants, kidney function matters most for dabigatran (at least 80% renal clearance) and much less for apixaban (27%)<span class="study-source-link"> — ASRA, fifth edition, 2026</span>. Low-dose apixaban for prophylaxis needs only a 36-hour stop; any dose given for atrial fibrillation counts as high and keeps the full interval<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>.
+Hazzard cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) fourth edition guidelines. These hold apixaban for 72 hours and clopidogrel for 5 to 7 days. Clopidogrel is a prodrug activated by hepatic cytochrome P450 enzymes.
+
+Among the direct oral anticoagulants, kidney function matters most for dabigatran (at least 80% renal clearance) and much less for apixaban (27%)<span class="study-source-link"> — ASRA, fifth edition, 2026</span>. Low-dose apixaban for prophylaxis needs only a 36-hour stop; any dose given for atrial fibrillation counts as high and keeps the full interval<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>.
 
 ### Monitored anesthesia care
 
@@ -334,7 +336,9 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 
 מטופלים שאותרו בסיכון מוגבר לדליריום בתר-ניתוחי, שבריריות או ירידה תפקודית מופנים להערכה גריאטרית בת **7 תחומים**: מחלות רקע וריבוי תרופות/תרופות ברות-סיכון (potentially inappropriate medications), הערכה קוגניטיבית וסיכון לדליריום (בדגש על מודעות, תובנה ושיפוט), איתור חרדה ודיכאון, תפקוד/ניידות ונפילות, תזונה, תמיכה סוציאלית, ודיון במטרות הטיפול כולל הסבר על **הנחיות מקדימות והמלצה למילוי ייפוי כוח מתמשך**. בסיום ההערכה מומלץ **דיון רב-צוותי** בהשתתפות מומחים מכירורגיה, גריאטריה, **הרדמה**, אונקולוגיה ותחומים נוספים לפי הצורך.
 
-תכנית ההכנה לניתוח כוללת צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן, השלמת בדיקות מעבדה ותיקון חסרים (אנמיה מחסר ברזל, TSH וויטמין B12), שיחה מוקדמת עם המטופל והמשפחה על הסיכון לדליריום, ותיאום פרוטוקול מניעת דליריום עם הצוות המטפל (הוצאת קטטר שתן, נקזים ועירויים ברגע שאינם נחוצים, הורדה מוקדמת מהמיטה, איזון כאב, שמירה על מעגל ערות-שינה, אוריינטציה תדירה, מניעת עצירות ואצירת שתן, איזון מלחים, והקפדה על שימוש במכשירי שמיעה, שיניים תותבות ומשקפיים). לצד זאת מומלצים פיזיותרפיה טרום-ניתוחית כולל נשימתית ("טריפלואו"), עירוב דיאטנית מוקדם בתת-תזונה או בניתוחי ושט/קיבה/לבלב/ראש-צוואר, עירוב עובדת סוציאלית מוקדם (חוק סיעוד ומיצוי זכויות), ותיעוד "מה חשוב למטופל" (what matters most) עם הפניה לעו"ס למילוי ייפוי כוח מתמשך והנחיות מקדימות.
+תכנית ההכנה לניתוח כוללת צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן, השלמת בדיקות מעבדה ותיקון חסרים (אנמיה מחסר ברזל, TSH וויטמין B12), שיחה מוקדמת עם המטופל והמשפחה על הסיכון לדליריום, ותיאום פרוטוקול מניעת דליריום עם הצוות המטפל (הוצאת קטטר שתן, נקזים ועירויים ברגע שאינם נחוצים, הורדה מוקדמת מהמיטה, איזון כאב, שמירה על מעגל ערות-שינה, אוריינטציה תדירה, מניעת עצירות ואצירת שתן, איזון מלחים, והקפדה על שימוש במכשירי שמיעה, שיניים תותבות ומשקפיים).
+
+לצד זאת מומלצים פיזיותרפיה טרום-ניתוחית כולל נשימתית ("טריפלואו"), עירוב דיאטנית מוקדם בתת-תזונה או בניתוחי ושט/קיבה/לבלב/ראש-צוואר, עירוב עובדת סוציאלית מוקדם (חוק סיעוד ומיצוי זכויות), ותיעוד "מה חשוב למטופל" (what matters most) עם הפניה לעו"ס למילוי ייפוי כוח מתמשך והנחיות מקדימות.
 
 מקור: ההסתדרות הרפואית בישראל — המכון לאיכות ברפואה, הנחיות קליניות: המלצות להערכה והכנה של המטופל המבוגר לקראת ניתוח (דצמבר 2024), עמ׳ 1–8.
 

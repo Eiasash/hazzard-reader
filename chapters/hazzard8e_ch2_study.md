@@ -199,6 +199,35 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 <p class="section-sources">Sources: <a href="?chapter=2#p25">Hazzard p. 25–26</a>, <a href="?chapter=2#p36">36–37</a></p>
 
+## Book quirks
+
+- Figure 2-7 plots cancer mortality per 100,000, whereas the chapter text misprints the unit for the same peak in men aged 75 and older as per million (p. 29–30).
+
+## Key numbers
+
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| 22.0 yr (to age 87) | Remaining life expectancy, Israeli women at age 65, 2018–2022 (men 19.4 yr); 23.0 and 20.2 yr in 2025 | 2026 |
+| ~2.5x | Emergency department (ED) visit rate at 85+ vs 65–74 (2022); 22.2% are repeat visits within a month of discharge | 2026 |
+| 23.3% | Share of all Israeli ED visits by adults aged 65+ | 2026 |
+| 86.4 yr vs 82.4 yr | Life expectancy at birth: Monaco (#1) vs Israel (#29) | 2025 |
+| 38.2% (>1/3) | General hospital admissions aged 65+ in 2022, triple their 12.4% population share (38.8% in 2023) | 2024 |
+| 27.0% → 19.7% → 17.3% | Income-supplement receipt (2005, 2018, 2024; men 67+, women 62+) | 2024, 2021 |
+| ~4 yr (84.8 vs 80.7 yr) | Female-over-male life expectancy gap at birth in Israel, 2022 (85.9 vs 81.4 yr in 2025) | 2023 |
+| >30% (37%) | Adults aged 75+ with severe difficulty walking or climbing stairs, 2020–2022 (37.4% in 2022–2024) | 2023 |
+| 75.2% (79.4% women, 68.4% men) | Adults aged 85+ eligible for the National Insurance long-term care (LTC) benefit (end of 2023; over half of 85+) | <span class="exam-chip">2022</span> |
+| 5.9% | Adults aged 85+ living in long-term care institutions. Among all 65+, 1.7% lived in long-term care institutions at the end of 2023 | <span class="exam-chip">2022</span> |
+| 21% deaths / 19% severe | 65+ share of traffic casualties vs ~12.8% population share | 2021 |
+| 30% (30.2%) | Older adults (65+) registered in municipal social services, 2015 | 2020 |
+| 26% (2015) → 34% (2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |
+| 12% couple / 5% single | 65+ living with children (48.9% couple only, 23.1% alone) | 2020 |
+| <0.6 m/s (or unable to walk 400 m) | Proposed dismobility cutoff (some experts); the Short Physical Performance Battery (SPPB) uses a 4 m walk | — |
+| ~20% reduction (2.6 yr) | Major mobility disability risk cut by structured exercise in at-risk older adults (Lifestyle Interventions and Independence for Elders (LIFE) trial) | — |
+| 21.8% (rising) | Labor force participation at 65+ in 2025, rising as income-supplement receipt fell | 2021 |
+
+<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; Myers-JDC-Brookdale Statistical Yearbooks (2024, 2025); Brookdale 2018 Elderly 65+ in Israel Facts &amp; Figures; Israel Central Bureau of Statistics (CBS 344/2026)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
+
 ## בני 65 ומעלה בישראל
 
 השאלות בבחינה מפנות לשנתון מכון ברוקדייל 2024. נתוני השנים המאוחרות מסומנים לפי שנת המדידה.
@@ -256,35 +285,6 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | קופת חולים לאומית | 12.3% | 7.1% מבני 65+ |
 
 <p class="section-sources">Sources: <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל 2025 (פרק 2, לוחות 2.8, 2.16, 2.21–2.35, עמ׳ 133–135)</a>; <a href="https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/">ברוקדייל 2025 (לוחות 1.4, 4.5–4.7, 4.27; עמ׳ 49, 268)</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">ברוקדייל 2024 (לוחות 2.21–2.35, עמ׳ 135–137)</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">למ״ס 2026 (עמ׳ 1–5)</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">מבקר המדינה 2026 (גמלת סיעוד)</a></p>
-
-## Book quirks
-
-- Figure 2-7 plots cancer mortality per 100,000, whereas the chapter text misprints the unit for the same peak in men aged 75 and older as per million (p. 29–30).
-
-## Key numbers
-
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 22.0 yr (to age 87) | Remaining life expectancy, Israeli women at age 65, 2018–2022 (men 19.4 yr); 23.0 and 20.2 yr in 2025 | 2026 |
-| ~2.5x | Emergency department (ED) visit rate at 85+ vs 65–74 (2022); 22.2% are repeat visits within a month of discharge | 2026 |
-| 23.3% | Share of all Israeli ED visits by adults aged 65+ | 2026 |
-| 86.4 yr vs 82.4 yr | Life expectancy at birth: Monaco (#1) vs Israel (#29) | 2025 |
-| 38.2% (>1/3) | General hospital admissions aged 65+ in 2022, triple their 12.4% population share (38.8% in 2023) | 2024 |
-| 27.0% → 19.7% → 17.3% | Income-supplement receipt (2005, 2018, 2024; men 67+, women 62+) | 2024, 2021 |
-| ~4 yr (84.8 vs 80.7 yr) | Female-over-male life expectancy gap at birth in Israel, 2022 (85.9 vs 81.4 yr in 2025) | 2023 |
-| >30% (37%) | Adults aged 75+ with severe difficulty walking or climbing stairs, 2020–2022 (37.4% in 2022–2024) | 2023 |
-| 75.2% (79.4% women, 68.4% men) | Adults aged 85+ eligible for the National Insurance long-term care (LTC) benefit (end of 2023; over half of 85+) | <span class="exam-chip">2022</span> |
-| 5.9% | Adults aged 85+ living in long-term care institutions. Among all 65+, 1.7% lived in long-term care institutions at the end of 2023 | <span class="exam-chip">2022</span> |
-| 21% deaths / 19% severe | 65+ share of traffic casualties vs ~12.8% population share | 2021 |
-| 30% (30.2%) | Older adults (65+) registered in municipal social services, 2015 | 2020 |
-| 26% (2015) → 34% (2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |
-| 12% couple / 5% single | 65+ living with children (48.9% couple only, 23.1% alone) | 2020 |
-| <0.6 m/s (or unable to walk 400 m) | Proposed dismobility cutoff (some experts); the Short Physical Performance Battery (SPPB) uses a 4 m walk | — |
-| ~20% reduction (2.6 yr) | Major mobility disability risk cut by structured exercise in at-risk older adults (Lifestyle Interventions and Independence for Elders (LIFE) trial) | — |
-| 21.8% (rising) | Labor force participation at 65+ in 2025, rising as income-supplement receipt fell | 2021 |
-
-<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; Myers-JDC-Brookdale Statistical Yearbooks (2024, 2025); Brookdale 2018 Elderly 65+ in Israel Facts &amp; Figures; Israel Central Bureau of Statistics (CBS 344/2026)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Test yourself
 

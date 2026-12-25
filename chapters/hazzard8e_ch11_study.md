@@ -102,7 +102,11 @@ Guidelines cited by Hazzard advise annual low-dose CT for smokers with ≥30 pac
 
 ### Prostate cancer
 
-Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction. Hazzard’s text describes individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years and advises against screening over age 70 [p. 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening. In Israel, decide on PSA together with the man, from his medical and family history<span class="study-source-link"> (Ministry of Health, 2024)</span>.
+Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction.
+
+Hazzard’s text describes individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years and advises against screening over age 70 [p. 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
+
+In Israel, decide on PSA together with the man, from his medical and family history<span class="study-source-link"> (Ministry of Health, 2024)</span>.
 
 ```chart
 type: bar
@@ -231,7 +235,11 @@ Dietary quality still matters in older age. A traditional **Mediterranean diet**
 
 Exercise benefits nearly all older adults, including those at high fall risk. Yet by age 75, one in three men and one in two women are inactive. Hazzard cites guidelines of at least **30 minutes** of moderate activity on 5 or more days weekly. Vigorous activity for 20 minutes on 3 or more days is an alternative, accumulable in 10- to 15-minute bouts.
 
-Deconditioned patients or those fearing falls can start with 5 to 10 minutes of low-impact activity. Programs should combine endurance, strength, balance, and flexibility. **Self-efficacy** strongly predicts adherence and grows through readiness assessment, motivational interviewing, weekly action planning, and problem-solving. Treat mood symptoms and arrange social support, because depression and anxiety reduce activity. The weekly target, in the book and in Israel, is at least 150 minutes of moderate or 75 minutes of vigorous aerobic activity<span class="study-source-link"> (Hazzard p. 790; Ministry of Health)</span>.
+Deconditioned patients or those fearing falls can start with 5 to 10 minutes of low-impact activity. Programs should combine endurance, strength, balance, and flexibility.
+
+**Self-efficacy** strongly predicts adherence and grows through readiness assessment, motivational interviewing, weekly action planning, and problem-solving. Treat mood symptoms and arrange social support, because depression and anxiety reduce activity.
+
+The weekly target, in the book and in Israel, is at least 150 minutes of moderate or 75 minutes of vigorous aerobic activity<span class="study-source-link"> (Hazzard p. 790; Ministry of Health)</span>.
 
 ### Social connection and depression
 
@@ -337,11 +345,186 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 <p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a>; <a href="?chapter=3#p61">pp. 61</a>, <a href="?chapter=8#p119">119</a>, <a href="?chapter=30#p406">406</a>, <a href="?chapter=65#p1014">1014</a>, <a href="?chapter=81#p1256">1256</a>, <a href="?chapter=99#p1561">1561</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1729">1729</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-e8ffe5e4732e7d63293662ad,mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-96c14291d2e808ba8a7b3d45">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Individualizing prevention
+
+- **Engaging older adults and motivational interviewing:** Perceived personal benefit and **self-efficacy** are the strongest determinants of adopting preventive behaviors, and older adults often prioritize **function and quality of life** over extending lifespan. Support self-efficacy through achievable goals, tailored health-literacy education, supportive community programs, and **motivational interviewing** using the **OARS** framework, reinforcing progress at follow-up visits.
+- **Cognitive screening nuance:** USPSTF concludes there is **insufficient evidence** to recommend for or against routine cognitive screening in all asymptomatic older adults. When screening is performed or concerns arise, brief tools such as the **Mini-Cog** (3-item recall and clock drawing, ~3 minutes) or **AD-8** help triage; an abnormal brief screen or patient/caregiver concern warrants longer instruments (**MoCA**, **MMSE**, **SLUMS**) or formal neurocognitive testing, especially as early detection now informs planning, supports, and eligibility for newer **Alzheimer disease monoclonal antibody** therapies.
+
+**OARS technique for motivational interviewing (Box 16.4)**
+
+| Technique | Clinical application |
+| --- | --- |
+| **Open-ended questions** | Ask probing questions that invite self-reflection and build momentum for behavior change |
+| **Affirmation** | Reinforce the patient's strengths and accomplishments to sustain motivation |
+| **Reflective listening** | Actively listen and reflect responses so patients hear their own thoughts and elaborate |
+| **Summarize** | Pause to summarize the conversation and confirm shared understanding |
+
+**Recommended geriatric preventive and health-promotion screening tools (Table 16.4)**
+
+| Domain | Recommended tool |
+| --- | --- |
+| **Alcohol use** | CAGE questionnaire |
+| **Alcohol use** | Short Michigan Alcoholism Screening Test—Geriatric Version (SMAST-G) |
+| **Depression** | Geriatric Depression Scale (GDS) |
+| **Depression** | Patient Health Questionnaire-2 or -9 (PHQ-2 / PHQ-9) |
+| **Depression** | Cornell Scale for Depression in Dementia |
+| **Functional ability** | Barthel Index for Activities of Daily Living |
+| **Functional ability** | Katz Index of Activities of Daily Living |
+| **Functional ability** | Lawton–Brody Instrumental Activities of Daily Living Scale |
+| **Nutrition** | Mini Nutritional Assessment (MNA) for Older Adults |
+| **Prognostication** | ePrognosis |
+| **Smoking** | 5 As to Intervention |
+| **Safety / falls** | National Institute on Aging Home Safety Checklist |
+| **Safety / falls** | Stay Independent fall-risk questionnaire |
+| **End-of-life / care directives** | Health in Aging Advance Directives |
+| **End-of-life / care directives** | Physician Orders for Life-Sustaining Treatment (POLST) |
+| **Cognition** | Mini-Cog |
+| **Cognition** | AD-8 |
+| **Physical activity** | CHAMPS Physical Activity Questionnaire |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 150–151, 157–158, 161–162</p>
+
+### Cancer screening
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Breast cancer mammography** | Cites USPSTF biennial mammography at ages 50–74 with insufficient evidence ≥75. Cites ACS annual screening at ages **45–54** and biennial ≥55 while life expectancy >10 yr. Authors advise against screening if life expectancy <10 yr. | Cites **USPSTF** biennial mammography for ages **40–74** (grade B). Insufficient evidence over age **75**. AGS considers screening reasonable if life expectancy >10 yr |
+| **Lung cancer low-dose CT** | Annual LDCT starting at age **55** (to 74–80) with **≥30 pack-years** (current smoker or quit ≤15 yr) | Cites **USPSTF** annual LDCT for ages **50–80** with **≥20 pack-years** (current smoker or quit ≤15 yr) |
+| **Prostate cancer PSA** | Authors advise against routine PSA screening. Cites USPSTF/ACS: individualized decision at ages 55–69 if life expectancy >10–15 yr, no screening over 70 [pp. 162, 164]. | Cites USPSTF/ACP individualized discussion at ages **50–69**. USPSTF recommends **against** screening at age **≥70** even for higher-risk men. Screening is discouraged if life expectancy <10 yr |
+
+- **Colorectal cancer progression and additional modalities:** Adenomatous polyps typically evolve to cancer over **5–10 years**, so screening colonoscopy is not beneficial when expected survival is under **5 years**. Alongside annual FOBT/FIT, flexible sigmoidoscopy every 5 years, and colonoscopy every 10 years, USPSTF lists **FIT-DNA every 1–3 years** and **CT colonography every 5 years** for ages 50–74.
+- **Cervical cancer exceptions past age 65:** Continue screening beyond age 65 in women who were **never screened**, have an **unknown** screening history, or carry high risk (prior precancerous lesions, immunosuppression, HIV, or known HPV infection); women after **total hysterectomy** with cervix removal do not need cervical screening.
+- **Prostate and lung screening counseling:** Higher prostate cancer risk includes first-degree relatives diagnosed before age **65** (highest with multiple affected relatives) and African American men; **digital rectal examination (DRE)** can improve specificity as an adjunct to an elevated PSA, though accuracy is examiner-dependent. For lung cancer LDCT, pair screening with concurrent **tobacco cessation counseling** and discuss radiation exposure, incidental findings, nodule anxiety, and overdiagnosis.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 151, 158, 160</p>
+
+### Treating asymptomatic chronic conditions
+
+- **Primary-prevention aspirin de-escalation:** The 2018 **ASCEND, ARRIVE, and ASPREE** trials showed bleeding harms outweighed modest primary cardiovascular benefit. USPSTF recommends **against initiating aspirin** for primary prevention at age **≥60**, and clinicians should consider **stopping** primary-prevention aspirin in older adults without prior cardiovascular events, particularly at age **≥75**.
+- **PPI gastroprotection with secondary-prevention aspirin:** ACC/ACG/AHA guidelines suggest adding a **proton pump inhibitor (PPI)** for patients on aspirin who have at least one additional GI bleeding risk factor (such as concurrent corticosteroid therapy, dyspepsia, or GERD).
+- **Osteoporosis (DEXA) screening and monitoring:** USPSTF recommends at least one **DEXA** scan in women **>65** (and younger postmenopausal women with fracture risks such as fragility fracture, hyperparathyroidism, or prolonged steroid use); NOF and Endocrine Society recommend screening men **>70** (and ages 50–70 with risk factors). The **femoral neck** is preferred for screening and **FRAX** calculation, though diagnosis uses the lowest T-score across lumbar spine, radius, or femur. A **fragility fracture** establishes osteoporosis clinically without requiring DEXA, whereas repeat DEXA every **2–3 years** (ideally on the same machine) monitors treatment efficacy.
+- **Calcium and vitamin D for bone health:** Target **1,200–1,500 mg/day** total calcium (dietary plus supplemental, best absorbed from food across the day). When supplementing, prefer **calcium citrate** over calcium carbonate—it absorbs better without food and is preferred in patients taking **PPIs**. International Osteoporosis Foundation recommends **800–1,000 IU/day** of vitamin D for optimal bone health.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 155, 157</p>
+
+### Immunization
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Pneumococcal schedule (unvaccinated ≥65)** | Single **PCV13** followed by **PPSV23** in 6–12 months. | Single **PCV20** or **PCV21** (see Fig. 16.1). **PCV21** (Capvaxive) was approved in 2024. Or **PCV15** followed ≥1 year later by **PPSV23** |
+| **COVID-19 and RSV vaccines** | Not covered in Chapter 11 | Recommends updated **COVID-19** vaccine (mRNA primary series 2 doses >8 weeks apart) and a single **RSV** vaccine dose (approved 2023; ~**3 years** protection) via shared decision-making |
+
+**Recommended immunizations for older adults (Table 16.1)**
+
+| Vaccine | Recommendation |
+| --- | --- |
+| **Influenza** | Annually; high-dose, recombinant, or adjuvanted formulations preferred |
+| **COVID-19** | For mRNA vaccines, two primary-series doses given >8 weeks apart; follow updated guidance |
+| **Tetanus, diphtheria, and pertussis (Tdap)** | One dose after age 65, then Td every 10 years |
+| **Herpes zoster recombinant (Shingrix)** | Two doses given 2–6 months apart |
+| **Pneumococcal** | Single dose of PCV20 or PCV21 for unvaccinated adults (see Fig. 16.1 for prior-vaccine catch-up) |
+| **Respiratory syncytial virus (RSV)** | One-time dose |
+| **Hepatitis A / hepatitis B** | Only if high risk |
+
+<figure><img src="hams8e_ch16_figure-16-1_b59d500c.webp" alt="Figure 16.1"><figcaption>Pneumococcal vaccination recommendations and intervals by prior vaccine history (Ham's 8e, Fig. 16.1, p. 152)</figcaption></figure>
+
+- **Immunosenescence and opportunistic vaccination:** Aging slows immune activation, blunts primary and secondary antibody responses, and accelerates memory-cell loss, raising vulnerability to severe infection and viral reactivation. Review vaccination gaps at every clinic visit, hospital discharge, and long-term care stay.
+- **Practical vaccine pearls:** **Influenza** and **COVID-19** vaccines can be administered concurrently. **RSV** vaccination (three vaccines available since 2023) is ideally given in **late summer or early fall** and prioritized for adults **>75** or with chronic cardiopulmonary, neurologic/neuromuscular, renal, liver, hematologic, diabetic, or immunocompromising conditions. Give **recombinant zoster vaccine (RZV)** even when patients do not recall prior chicken pox (non-live formulation does not cause shingles). **Tdap** is especially important for older adults in close contact with **infants <1 year old**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 151–153</p>
+
+### Activity, nutrition and social health
+
+- **Calorie, protein, fiber, and hydration targets:** Recommended daily energy intake for adults >60 ranges from **1,600–2,000 kcal** (sedentary to active women) and **2,000–2,600 kcal** (men). Target **1–1.6 g/kg/day of protein** (higher in acute illness or muscle building), as up to **50%** of older women and **30%** of older men fall short. Aim for **14 g of fiber per 1,000 kcal** (soluble plus insoluble) paired with adequate fluids. <br><br>For hydration—critical because thirst sensation blunts with age—use a practical water target of **one-third of body weight in ounces** (e.g., ≥50 oz or ~6 cups for a 150-lb adult) and total daily fluid intake from all sources of ~**13 cups for men** and **9 cups for women**, favoring noncaffeinated, nonalcoholic beverages.
+- **Micronutrients and multivitamins:** Food is preferred over supplements for better absorption; routine multivitamin evidence for immunity is weak, though more recent studies note a possible benefit for **memory and cognition** (mechanism unclear).
+
+**Recommended daily micronutrient intake in older adults (Table 16.2)**
+
+| Micronutrient | Men | Women |
+| --- | --- | --- |
+| **Vitamin B12** | 2.4 mcg | 2.4 mcg |
+| **Vitamin B6 (pyridoxine)** | 1.7 mg | 1.5 mg |
+| **Vitamin B1 (thiamine)** | 1.2 mg | 1.1 mg |
+| **Vitamin D** | 600 IU (age ≤70; 800 IU at >70) | 600 IU (age ≤70; 800 IU at >70) |
+| **Calcium** | 1,000–1,200 mg | 1,200 mg |
+| **Iron** | 8 mg | 8 mg |
+
+- **Unintended weight loss prevalence:** Involuntary weight loss affects ~**15%** of community-dwelling older adults and up to **50%** of hospitalized older adults; emphasize root-cause nonpharmacologic interventions.
+
+**Causes of unintended weight loss in older adults (Box 16.3)**
+
+| Category | Key examples |
+| --- | --- |
+| **Malignant conditions** | Bladder, breast, GI (colon, esophageal, gastric, liver, pancreatic), hematologic (leukemia, lymphoma), lung, ovarian, prostate |
+| **Cardiopulmonary & organ failure** | COPD, heart failure, end-stage renal disease, end-stage liver disease |
+| **Neurologic, endocrine & autoimmune** | Dementia, Parkinson disease, stroke; hyperthyroidism, diabetes mellitus, primary hyperparathyroidism; autoimmune disorders (rheumatoid arthritis, polymyalgia rheumatica) |
+| **GI, oral & infectious** | GI disorders (motility/swallowing dysfunction, mesenteric ischemia, peptic ulcers, gallstones, pancreatic disease, small-bowel malabsorption such as celiac disease); oral/dental problems (ill-fitting dentures, gum ulcers); HIV, tuberculosis |
+| **Social factors** | Inability to shop or cook, inability to feed oneself, lack of ethnic food variety, poverty, social isolation |
+| **Psychological factors** | Alcohol use disorder, anxiety, bereavement, depression, loneliness, paranoia |
+| **Medications (cardiovascular & renal)** | ACE inhibitors, calcium channel blockers, digoxin, loop diuretics, spironolactone |
+| **Medications (CNS & anticholinergic)** | Anticholinergics, antihistamines, amantadine, antiparkinsonian drugs (levodopa, selegiline), benzodiazepines, cholinesterase inhibitors, dopamine agonists, opiates, SSRIs (e.g., sertraline), tricyclic antidepressants |
+| **Medications (other)** | Allopurinol, antibiotics (e.g., erythromycin), bisphosphonates, iron, metformin |
+
+- **Exercise prescription details:** Pair aerobic exercise with muscle-strengthening activities (weights, resistance bands) at least **2 days/week** and balance work. **Multicomponent activities** (dancing, water aerobics, **Tai Chi**, which reduces fall risk) are most efficient; for osteoporosis, specifically target posture, balance, gait, coordination, and hip and trunk stabilization.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 155–157</p>
+
+### Tobacco, alcohol, obesity and drug use
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Alcohol limits and binge drinking** | Excessive if **>7 drinks/week** or binge drinking | General daily ceiling up to **2 drinks/day** (men) and **1 drink/day** (women); defines binge drinking as BAC >0.08%—typically **≥4 drinks** (women) or **≥5 drinks** (men) within **2 hours** |
+| **CAGE screening cutoff** | Cutoff **≥1** for older adults and women (Hazzard Ch. 23) | Cutoff **≥2** positive responses (classification accuracy and consistency **92.5%–94.3%** at cutoffs of 2 and 3) |
+| **BMI and mortality** | Overweight (25–<30) does not raise mortality; after age 70, **BMI <19** carries higher mortality than BMI >35 | Notes slightly higher BMI (**25–27**) may protect against nutritional deficiency and osteoporosis, while one study found higher mortality at **BMI <23 or >33** |
+
+- **Alcohol physiology and interactions:** Nearly **50%** of adults >65 report past-year alcohol intake and ~**12%** report binge drinking. Reduced total body water with aging lowers volume of distribution, producing higher blood alcohol levels per drink, while alcohol interacts with antibiotics, antidepressants, benzodiazepines, muscle relaxants, nonnarcotic analgesics, opioids, and warfarin.
+
+**CAGE screening questions for alcohol misuse (Box 16.1)**
+
+| Domain | Screening question |
+| --- | --- |
+| **C — Cut down** | Have you ever felt you needed to cut down on your drinking? |
+| **A — Annoyed** | Have people annoyed you by criticizing your drinking? |
+| **G — Guilty** | Have you ever felt bad or guilty about your drinking? |
+| **E — Eye-opener** | Have you ever had a drink first thing in the morning to steady your nerves or get rid of a hangover? |
+
+- **Smoking cessation past age 80:** One meta-analysis demonstrated **mortality benefits of smoking cessation at all ages, including over age 80**. Structure counseling with the **Five As** (Box 16.2; note Ham's Box 16.2 prints "Assess" twice instead of "Ask" for step 1, while the chapter prose lists Assess, Advise, Agree, Assist, Arrange).
+
+**The Five As for smoking cessation (Box 16.2)**
+
+| Step | Clinical action |
+| --- | --- |
+| **Ask** *(printed "Assess" in Box 16.2)* | Ask about and document tobacco use status for every patient at every visit |
+| **Advise** | Deliver clear, targeted, personalized advice on tobacco risks and cessation benefits |
+| **Assess** *(text: Agree)* | Explore readiness to quit and collaborate on appropriate, achievable goals and methods |
+| **Assist** | Provide counseling and pharmacotherapy; identify social and environmental barriers and supports |
+| **Arrange** | Schedule in-person or telephone follow-up, ideally within the **first week** after quit date, and adjust plan as needed |
+
+- **Cannabis and problematic opioid use:** Older adults commonly use cannabis for chronic pain or insomnia, yet only ~**40%** disclose use to clinicians. Because cannabis is **fat-soluble** and older adults have altered body composition and CNS sensitivity, common adverse effects include **dizziness and sleepiness** (increasing **fall risk**) and drug interactions; no formal geriatric dosing guidelines exist. <br><br>For opioids, **problematic use** (adverse consequences not meeting DSM-5 opioid use disorder criteria) is more prevalent than diagnosed disorder—in one study, **35%** of patients prescribed opioids for chronic pain reported taking them differently than prescribed. Screen medication misuse and dependence with the validated 5-item **Severity of Dependence Scale (SDS)** (~1 minute).
+- **Obesity paradox, sarcopenic obesity, and polypharmacy:** Weight loss in older adults can deplete **skeletal muscle and bone mass** rather than fat ("obesity paradox"), and **sarcopenic obesity** combines low muscle mass/function with elevated BMI. For obesity refractory to lifestyle modification, preliminary studies suggest **GLP-1 receptor agonists** (semaglutide, liraglutide) are safe and effective in older adults, though evidence remains limited. During routine preventive review, reconcile all prescriptions, OTC drugs, and supplements (almost **90%** of older adults take ≥1 prescription drug, ~**80%** take ≥2, and **>1/3** regularly take ≥5).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 153–156</p>
+
+</div>
+
 ## Israeli context
 
 **בדיקות סקר בקהילה.** בבדיקה לאיתור סרטן המעי הגס באוכלוסייה בסיכון רגיל, משרד הבריאות מתאר בדיקת דם סמוי בצואה אחת לשנה מגיל 50 ועד 75, במסגרת הסל דרך קופות החולים. תוצאה חיובית מובילה להפניה לקולונוסקופיה. סיפור משפחתי מצריך התאמה פרטנית של המעקב. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, סעיף דם סמוי בצואה](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [סרטן בגיל המבוגר, סעיף בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/)
 
-**ממוגרפיה ושמיעה.** סל הבריאות כולל ממוגרפיה אחת לשנתיים לנשים בגילים 50–74, דרך קופת החולים (בדף הסרטן בגיל המבוגר של משרד הבריאות כתוב מגיל 50 ועד 75). משרד הבריאות מציין שהחיוב תלוי בזכאות לביקור במכון; מכבי מפרסמת בדיקת סקר ללא השתתפות עצמית במסלולים מסוימים. [מכבי, זכאות לממוגרפיית סקר](https://www.maccabi4u.co.il/eligibilites/1806/?id=1401). מישוש גוש חדש מצריך בירור רפואי מיידי. בבירור ירידה בשמיעה מתוארת תחילה בדיקה אצל רופא המשפחה. לפי הממצאים אפשר להפנות לאף־אוזן־גרון ובהמשך למכון שמיעה, שבו קלינאי תקשורת מבצע את בדיקת השמיעה האבחנתית. בדיקות שמיעה אבחנתיות כלולות בסל. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, סעיפי ממוגרפיה ובדיקת שמיעה, 23.09.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [סרטן בגיל המבוגר, סעיף בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/)
+**ממוגרפיה ושמיעה.** סל הבריאות כולל ממוגרפיה אחת לשנתיים לנשים בגילים 50–74, דרך קופת החולים (בדף הסרטן בגיל המבוגר של משרד הבריאות כתוב מגיל 50 ועד 75). משרד הבריאות מציין שהחיוב תלוי בזכאות לביקור במכון; מכבי מפרסמת בדיקת סקר ללא השתתפות עצמית במסלולים מסוימים. [מכבי, זכאות לממוגרפיית סקר](https://www.maccabi4u.co.il/eligibilites/1806/?id=1401). מישוש גוש חדש מצריך בירור רפואי מיידי.
+
+בבירור ירידה בשמיעה מתוארת תחילה בדיקה אצל רופא המשפחה. לפי הממצאים אפשר להפנות לאף־אוזן־גרון ובהמשך למכון שמיעה, שבו קלינאי תקשורת מבצע את בדיקת השמיעה האבחנתית. בדיקות שמיעה אבחנתיות כלולות בסל. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, סעיפי ממוגרפיה ובדיקת שמיעה, 23.09.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [סרטן בגיל המבוגר, סעיף בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/)
 
 **פנאומוקוק.** מפברואר 2025 משתמשים בישראל ב־PCV20 לחיסון מבוגרים. הוא מומלץ מגיל 65 ומגיל 18 בקבוצות סיכון, ובהן מחלת ריאה כרונית. לרוב מספיקה מנה אחת. לאחר PCV13 או PPV23 נותנים אותה לפחות שנה אחרי המנה האחרונה. אחרי השתלת מח עצם יש לוח נפרד. [משרד הבריאות, תדריך החיסונים, עדכון מאי 2025, סעיפים 7.3–8](https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_330_Pneumo.pdf#page=7) · [המעבר ל־PCV20, ינואר 2025](https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_epi-08700425.pdf).
 
@@ -444,176 +627,3 @@ At age ≥70, <strong>RZV prevented 91% of zoster</strong> [<a href="?chapter=11
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Individualizing prevention
-
-- **Engaging older adults and motivational interviewing:** Perceived personal benefit and **self-efficacy** are the strongest determinants of adopting preventive behaviors, and older adults often prioritize **function and quality of life** over extending lifespan. Support self-efficacy through achievable goals, tailored health-literacy education, supportive community programs, and **motivational interviewing** using the **OARS** framework, reinforcing progress at follow-up visits.
-- **Cognitive screening nuance:** USPSTF concludes there is **insufficient evidence** to recommend for or against routine cognitive screening in all asymptomatic older adults. When screening is performed or concerns arise, brief tools such as the **Mini-Cog** (3-item recall and clock drawing, ~3 minutes) or **AD-8** help triage; an abnormal brief screen or patient/caregiver concern warrants longer instruments (**MoCA**, **MMSE**, **SLUMS**) or formal neurocognitive testing, especially as early detection now informs planning, supports, and eligibility for newer **Alzheimer disease monoclonal antibody** therapies.
-
-**OARS technique for motivational interviewing (Box 16.4)**
-
-| Technique | Clinical application |
-| --- | --- |
-| **Open-ended questions** | Ask probing questions that invite self-reflection and build momentum for behavior change |
-| **Affirmation** | Reinforce the patient's strengths and accomplishments to sustain motivation |
-| **Reflective listening** | Actively listen and reflect responses so patients hear their own thoughts and elaborate |
-| **Summarize** | Pause to summarize the conversation and confirm shared understanding |
-
-**Recommended geriatric preventive and health-promotion screening tools (Table 16.4)**
-
-| Domain | Recommended tool |
-| --- | --- |
-| **Alcohol use** | CAGE questionnaire |
-| **Alcohol use** | Short Michigan Alcoholism Screening Test—Geriatric Version (SMAST-G) |
-| **Depression** | Geriatric Depression Scale (GDS) |
-| **Depression** | Patient Health Questionnaire-2 or -9 (PHQ-2 / PHQ-9) |
-| **Depression** | Cornell Scale for Depression in Dementia |
-| **Functional ability** | Barthel Index for Activities of Daily Living |
-| **Functional ability** | Katz Index of Activities of Daily Living |
-| **Functional ability** | Lawton–Brody Instrumental Activities of Daily Living Scale |
-| **Nutrition** | Mini Nutritional Assessment (MNA) for Older Adults |
-| **Prognostication** | ePrognosis |
-| **Smoking** | 5 As to Intervention |
-| **Safety / falls** | National Institute on Aging Home Safety Checklist |
-| **Safety / falls** | Stay Independent fall-risk questionnaire |
-| **End-of-life / care directives** | Health in Aging Advance Directives |
-| **End-of-life / care directives** | Physician Orders for Life-Sustaining Treatment (POLST) |
-| **Cognition** | Mini-Cog |
-| **Cognition** | AD-8 |
-| **Physical activity** | CHAMPS Physical Activity Questionnaire |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 150–151, 157–158, 161–162</p>
-
-### Cancer screening
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Breast cancer mammography** | Cites USPSTF biennial mammography at ages 50–74 with insufficient evidence ≥75. Cites ACS annual screening at ages **45–54** and biennial ≥55 while life expectancy >10 yr. Authors advise against screening if life expectancy <10 yr. | Cites **USPSTF** biennial mammography for ages **40–74** (grade B). Insufficient evidence over age **75**. AGS considers screening reasonable if life expectancy >10 yr |
-| **Lung cancer low-dose CT** | Annual LDCT starting at age **55** (to 74–80) with **≥30 pack-years** (current smoker or quit ≤15 yr) | Cites **USPSTF** annual LDCT for ages **50–80** with **≥20 pack-years** (current smoker or quit ≤15 yr) |
-| **Prostate cancer PSA** | Authors advise against routine PSA screening. Cites USPSTF/ACS: individualized decision at ages 55–69 if life expectancy >10–15 yr, no screening over 70 [pp. 162, 164]. | Cites USPSTF/ACP individualized discussion at ages **50–69**. USPSTF recommends **against** screening at age **≥70** even for higher-risk men. Screening is discouraged if life expectancy <10 yr |
-
-- **Colorectal cancer progression and additional modalities:** Adenomatous polyps typically evolve to cancer over **5–10 years**, so screening colonoscopy is not beneficial when expected survival is under **5 years**. Alongside annual FOBT/FIT, flexible sigmoidoscopy every 5 years, and colonoscopy every 10 years, USPSTF lists **FIT-DNA every 1–3 years** and **CT colonography every 5 years** for ages 50–74.
-- **Cervical cancer exceptions past age 65:** Continue screening beyond age 65 in women who were **never screened**, have an **unknown** screening history, or carry high risk (prior precancerous lesions, immunosuppression, HIV, or known HPV infection); women after **total hysterectomy** with cervix removal do not need cervical screening.
-- **Prostate and lung screening counseling:** Higher prostate cancer risk includes first-degree relatives diagnosed before age **65** (highest with multiple affected relatives) and African American men; **digital rectal examination (DRE)** can improve specificity as an adjunct to an elevated PSA, though accuracy is examiner-dependent. For lung cancer LDCT, pair screening with concurrent **tobacco cessation counseling** and discuss radiation exposure, incidental findings, nodule anxiety, and overdiagnosis.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 151, 158, 160</p>
-
-### Treating asymptomatic chronic conditions
-
-- **Primary-prevention aspirin de-escalation:** The 2018 **ASCEND, ARRIVE, and ASPREE** trials showed bleeding harms outweighed modest primary cardiovascular benefit. USPSTF recommends **against initiating aspirin** for primary prevention at age **≥60**, and clinicians should consider **stopping** primary-prevention aspirin in older adults without prior cardiovascular events, particularly at age **≥75**.
-- **PPI gastroprotection with secondary-prevention aspirin:** ACC/ACG/AHA guidelines suggest adding a **proton pump inhibitor (PPI)** for patients on aspirin who have at least one additional GI bleeding risk factor (such as concurrent corticosteroid therapy, dyspepsia, or GERD).
-- **Osteoporosis (DEXA) screening and monitoring:** USPSTF recommends at least one **DEXA** scan in women **>65** (and younger postmenopausal women with fracture risks such as fragility fracture, hyperparathyroidism, or prolonged steroid use); NOF and Endocrine Society recommend screening men **>70** (and ages 50–70 with risk factors). The **femoral neck** is preferred for screening and **FRAX** calculation, though diagnosis uses the lowest T-score across lumbar spine, radius, or femur. A **fragility fracture** establishes osteoporosis clinically without requiring DEXA, whereas repeat DEXA every **2–3 years** (ideally on the same machine) monitors treatment efficacy.
-- **Calcium and vitamin D for bone health:** Target **1,200–1,500 mg/day** total calcium (dietary plus supplemental, best absorbed from food across the day). When supplementing, prefer **calcium citrate** over calcium carbonate—it absorbs better without food and is preferred in patients taking **PPIs**. International Osteoporosis Foundation recommends **800–1,000 IU/day** of vitamin D for optimal bone health.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 155, 157</p>
-
-### Immunization
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Pneumococcal schedule (unvaccinated ≥65)** | Single **PCV13** followed by **PPSV23** in 6–12 months. | Single **PCV20** or **PCV21** (see Fig. 16.1). **PCV21** (Capvaxive) was approved in 2024. Or **PCV15** followed ≥1 year later by **PPSV23** |
-| **COVID-19 and RSV vaccines** | Not covered in Chapter 11 | Recommends updated **COVID-19** vaccine (mRNA primary series 2 doses >8 weeks apart) and a single **RSV** vaccine dose (approved 2023; ~**3 years** protection) via shared decision-making |
-
-**Recommended immunizations for older adults (Table 16.1)**
-
-| Vaccine | Recommendation |
-| --- | --- |
-| **Influenza** | Annually; high-dose, recombinant, or adjuvanted formulations preferred |
-| **COVID-19** | For mRNA vaccines, two primary-series doses given >8 weeks apart; follow updated guidance |
-| **Tetanus, diphtheria, and pertussis (Tdap)** | One dose after age 65, then Td every 10 years |
-| **Herpes zoster recombinant (Shingrix)** | Two doses given 2–6 months apart |
-| **Pneumococcal** | Single dose of PCV20 or PCV21 for unvaccinated adults (see Fig. 16.1 for prior-vaccine catch-up) |
-| **Respiratory syncytial virus (RSV)** | One-time dose |
-| **Hepatitis A / hepatitis B** | Only if high risk |
-
-<figure><img src="hams8e_ch16_figure-16-1_b59d500c.webp" alt="Figure 16.1"><figcaption>Pneumococcal vaccination recommendations and intervals by prior vaccine history (Ham's 8e, Fig. 16.1, p. 152)</figcaption></figure>
-
-- **Immunosenescence and opportunistic vaccination:** Aging slows immune activation, blunts primary and secondary antibody responses, and accelerates memory-cell loss, raising vulnerability to severe infection and viral reactivation. Review vaccination gaps at every clinic visit, hospital discharge, and long-term care stay.
-- **Practical vaccine pearls:** **Influenza** and **COVID-19** vaccines can be administered concurrently. **RSV** vaccination (three vaccines available since 2023) is ideally given in **late summer or early fall** and prioritized for adults **>75** or with chronic cardiopulmonary, neurologic/neuromuscular, renal, liver, hematologic, diabetic, or immunocompromising conditions. Give **recombinant zoster vaccine (RZV)** even when patients do not recall prior chicken pox (non-live formulation does not cause shingles). **Tdap** is especially important for older adults in close contact with **infants <1 year old**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 151–153</p>
-
-### Activity, nutrition and social health
-
-- **Calorie, protein, fiber, and hydration targets:** Recommended daily energy intake for adults >60 ranges from **1,600–2,000 kcal** (sedentary to active women) and **2,000–2,600 kcal** (men). Target **1–1.6 g/kg/day of protein** (higher in acute illness or muscle building), as up to **50%** of older women and **30%** of older men fall short. Aim for **14 g of fiber per 1,000 kcal** (soluble plus insoluble) paired with adequate fluids. For hydration—critical because thirst sensation blunts with age—use a practical water target of **one-third of body weight in ounces** (e.g., ≥50 oz or ~6 cups for a 150-lb adult) and total daily fluid intake from all sources of ~**13 cups for men** and **9 cups for women**, favoring noncaffeinated, nonalcoholic beverages.
-- **Micronutrients and multivitamins:** Food is preferred over supplements for better absorption; routine multivitamin evidence for immunity is weak, though more recent studies note a possible benefit for **memory and cognition** (mechanism unclear).
-
-**Recommended daily micronutrient intake in older adults (Table 16.2)**
-
-| Micronutrient | Men | Women |
-| --- | --- | --- |
-| **Vitamin B12** | 2.4 mcg | 2.4 mcg |
-| **Vitamin B6 (pyridoxine)** | 1.7 mg | 1.5 mg |
-| **Vitamin B1 (thiamine)** | 1.2 mg | 1.1 mg |
-| **Vitamin D** | 600 IU (age ≤70; 800 IU at >70) | 600 IU (age ≤70; 800 IU at >70) |
-| **Calcium** | 1,000–1,200 mg | 1,200 mg |
-| **Iron** | 8 mg | 8 mg |
-
-- **Unintended weight loss prevalence:** Involuntary weight loss affects ~**15%** of community-dwelling older adults and up to **50%** of hospitalized older adults; emphasize root-cause nonpharmacologic interventions.
-
-**Causes of unintended weight loss in older adults (Box 16.3)**
-
-| Category | Key examples |
-| --- | --- |
-| **Malignant conditions** | Bladder, breast, GI (colon, esophageal, gastric, liver, pancreatic), hematologic (leukemia, lymphoma), lung, ovarian, prostate |
-| **Cardiopulmonary & organ failure** | COPD, heart failure, end-stage renal disease, end-stage liver disease |
-| **Neurologic, endocrine & autoimmune** | Dementia, Parkinson disease, stroke; hyperthyroidism, diabetes mellitus, primary hyperparathyroidism; autoimmune disorders (rheumatoid arthritis, polymyalgia rheumatica) |
-| **GI, oral & infectious** | GI disorders (motility/swallowing dysfunction, mesenteric ischemia, peptic ulcers, gallstones, pancreatic disease, small-bowel malabsorption such as celiac disease); oral/dental problems (ill-fitting dentures, gum ulcers); HIV, tuberculosis |
-| **Social factors** | Inability to shop or cook, inability to feed oneself, lack of ethnic food variety, poverty, social isolation |
-| **Psychological factors** | Alcohol use disorder, anxiety, bereavement, depression, loneliness, paranoia |
-| **Medications (cardiovascular & renal)** | ACE inhibitors, calcium channel blockers, digoxin, loop diuretics, spironolactone |
-| **Medications (CNS & anticholinergic)** | Anticholinergics, antihistamines, amantadine, antiparkinsonian drugs (levodopa, selegiline), benzodiazepines, cholinesterase inhibitors, dopamine agonists, opiates, SSRIs (e.g., sertraline), tricyclic antidepressants |
-| **Medications (other)** | Allopurinol, antibiotics (e.g., erythromycin), bisphosphonates, iron, metformin |
-
-- **Exercise prescription details:** Pair aerobic exercise with muscle-strengthening activities (weights, resistance bands) at least **2 days/week** and balance work. **Multicomponent activities** (dancing, water aerobics, **Tai Chi**, which reduces fall risk) are most efficient; for osteoporosis, specifically target posture, balance, gait, coordination, and hip and trunk stabilization.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 155–157</p>
-
-### Tobacco, alcohol, obesity and drug use
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Alcohol limits and binge drinking** | Excessive if **>7 drinks/week** or binge drinking | General daily ceiling up to **2 drinks/day** (men) and **1 drink/day** (women); defines binge drinking as BAC >0.08%—typically **≥4 drinks** (women) or **≥5 drinks** (men) within **2 hours** |
-| **CAGE screening cutoff** | Cutoff **≥1** for older adults and women (Hazzard Ch. 23) | Cutoff **≥2** positive responses (classification accuracy and consistency **92.5%–94.3%** at cutoffs of 2 and 3) |
-| **BMI and mortality** | Overweight (25–<30) does not raise mortality; after age 70, **BMI <19** carries higher mortality than BMI >35 | Notes slightly higher BMI (**25–27**) may protect against nutritional deficiency and osteoporosis, while one study found higher mortality at **BMI <23 or >33** |
-
-- **Alcohol physiology and interactions:** Nearly **50%** of adults >65 report past-year alcohol intake and ~**12%** report binge drinking. Reduced total body water with aging lowers volume of distribution, producing higher blood alcohol levels per drink, while alcohol interacts with antibiotics, antidepressants, benzodiazepines, muscle relaxants, nonnarcotic analgesics, opioids, and warfarin.
-
-**CAGE screening questions for alcohol misuse (Box 16.1)**
-
-| Domain | Screening question |
-| --- | --- |
-| **C — Cut down** | Have you ever felt you needed to cut down on your drinking? |
-| **A — Annoyed** | Have people annoyed you by criticizing your drinking? |
-| **G — Guilty** | Have you ever felt bad or guilty about your drinking? |
-| **E — Eye-opener** | Have you ever had a drink first thing in the morning to steady your nerves or get rid of a hangover? |
-
-- **Smoking cessation past age 80:** One meta-analysis demonstrated **mortality benefits of smoking cessation at all ages, including over age 80**. Structure counseling with the **Five As** (Box 16.2; note Ham's Box 16.2 prints "Assess" twice instead of "Ask" for step 1, while the chapter prose lists Assess, Advise, Agree, Assist, Arrange).
-
-**The Five As for smoking cessation (Box 16.2)**
-
-| Step | Clinical action |
-| --- | --- |
-| **Ask** *(printed "Assess" in Box 16.2)* | Ask about and document tobacco use status for every patient at every visit |
-| **Advise** | Deliver clear, targeted, personalized advice on tobacco risks and cessation benefits |
-| **Assess** *(text: Agree)* | Explore readiness to quit and collaborate on appropriate, achievable goals and methods |
-| **Assist** | Provide counseling and pharmacotherapy; identify social and environmental barriers and supports |
-| **Arrange** | Schedule in-person or telephone follow-up, ideally within the **first week** after quit date, and adjust plan as needed |
-
-- **Cannabis and problematic opioid use:** Older adults commonly use cannabis for chronic pain or insomnia, yet only ~**40%** disclose use to clinicians. Because cannabis is **fat-soluble** and older adults have altered body composition and CNS sensitivity, common adverse effects include **dizziness and sleepiness** (increasing **fall risk**) and drug interactions; no formal geriatric dosing guidelines exist. For opioids, **problematic use** (adverse consequences not meeting DSM-5 opioid use disorder criteria) is more prevalent than diagnosed disorder—in one study, **35%** of patients prescribed opioids for chronic pain reported taking them differently than prescribed. Screen medication misuse and dependence with the validated 5-item **Severity of Dependence Scale (SDS)** (~1 minute).
-- **Obesity paradox, sarcopenic obesity, and polypharmacy:** Weight loss in older adults can deplete **skeletal muscle and bone mass** rather than fat ("obesity paradox"), and **sarcopenic obesity** combines low muscle mass/function with elevated BMI. For obesity refractory to lifestyle modification, preliminary studies suggest **GLP-1 receptor agonists** (semaglutide, liraglutide) are safe and effective in older adults, though evidence remains limited. During routine preventive review, reconcile all prescriptions, OTC drugs, and supplements (almost **90%** of older adults take ≥1 prescription drug, ~**80%** take ≥2, and **>1/3** regularly take ≥5).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 153–156</p>
-
-</div>

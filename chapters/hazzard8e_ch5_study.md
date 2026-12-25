@@ -164,10 +164,6 @@ no: Account for earlier fatal disease onset in men (first myocardial infarction 
 
 <p class="section-sources">Sources: <a href="?chapter=5#p84">Hazzard p. 84–93</a></p>
 
-## Past exam questions
-
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.
-
 ## Book quirks
 
 - On p. 84, the text reverses the Swedish birth sex ratio as 105 women per 100 men instead of approximately 105 boys per 100 girls.
@@ -191,6 +187,10 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | 81.4 vs 85.9 years | Israel, life expectancy at birth, men vs women, 2025 (Central Bureau of Statistics (CBS) release 344/2026): a 4.5-year gap | — |
 
 <p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard pp. 83–93</a>; Central Bureau of Statistics press release 344/2026</p>
+
+## Past exam questions
+
+No past exam questions are mapped to this chapter in the 2020–2026 reference list.
 
 ## Test yourself
 

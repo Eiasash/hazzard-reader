@@ -289,6 +289,65 @@ Clear goals guide both starting and stopping burdensome care. Evaluate at regula
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1256">Hazzard p. 1256</a>; <a href="?chapter=81#p1264">p. 1264</a>; Harrison 22e, p. 82 (bowel-habit history; neither book gives an inquiry frequency); Nava et al., Lancet Oncol, 2013; December 2021 exam, Q46 (palliative constipation inquiry: accepted answer is daily inquiry) and Q47 (noninvasive ventilation in a patient with metastatic lung cancer and COPD, SpO2 92%: accepted answer is that it can relieve symptoms)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Symptom burden in older adults
+
+- **Pharmacologic quick reference across serious-illness symptoms:** Alongside nonpharmacologic care and treating underlying causes, Ham's summarizes first- and second-line pharmacologic options for common pain and nonpain symptoms (including cough, nausea, delirium, anxiety, pruritus, anorexia, fatigue, and hiccups).
+
+**Pharmacologic management of common symptoms in serious illness (Ham's 8e, Table 14.1)**
+
+| Symptom | First-line agent | Second-line agent |
+| --- | --- | --- |
+| **Mild pain** | Acetaminophen | Low-potency opioids, adjuvants |
+| **Moderate pain** | Low-potency opioids | Higher doses of low-potency opioids, high-potency opioids, adjuvants |
+| **Severe pain** | High-potency opioids | Higher doses of high-potency opioids, adjuvants |
+| **Dyspnea** | Moderate-potency opioids | High-potency opioids |
+| **Cough** | Moderate-potency opioids | High-potency opioids |
+| **Nausea/vomiting** | Promethazine, prochlorperazine, ondansetron | Benzodiazepines, typical antipsychotics |
+| **Delirium** | Trazodone | Typical and atypical antipsychotics |
+| **Fear/anxiety** | Lorazepam, SSRIs | Atypical antipsychotics |
+| **Itching** | Antihistamines | Steroids |
+| **Anorexia** | Mirtazapine | Steroids |
+| **Fatigue** | Methylphenidate | Steroids |
+| **Hiccups** | Chlorpromazine, metoclopramide | Typical antipsychotics |
+
+- **Nausea and vomiting (mechanism-targeted therapy):** Nausea originates from three main sites—the **chemoreceptor trigger zone**, the **vomiting center**, and the **gastrointestinal tract**. Core antiemetic classes include dopaminergic antagonists, anticholinergics, antihistamines, and serotonin (5-HT3) antagonists:
+  - **Serotonin antagonists** (ondansetron, granisetron): particularly effective for chemotherapy-induced nausea and typically **non-sedating**.
+  - **Anticholinergics** (e.g., scopolamine): act on the vestibular system and vomiting center, but require caution in older adults due to frequent adverse effects.
+  - **Additional targeted options:** **steroids** (reduce bowel-wall and cerebral edema), **octreotide** (lowers GI secretions by reducing blood flow), and **benzodiazepines or antipsychotics** (reduce vomiting-center stimulation).
+- **Depression in serious illness:** Somatic symptoms such as insomnia, weight loss, anorexia, and fatigue often reflect underlying medical disease rather than depression; asking **"How are your spirits?"** is frequently the most useful screening question. Pair multifocal nonpharmacologic support (counseling, spiritual care, exercise, meaningful activity) with pharmacotherapy matched to prognosis: **SSRIs** are effective but generally take **4–6 weeks** to act, whereas when life expectancy is shorter, a stimulant such as **methylphenidate** can improve mood within **days**, though with a higher adverse-effect risk than SSRIs.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 129–130</p>
+
+### Managing fatigue
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Fatigue pharmacotherapy** | Emphasizes multicomponent nonpharmacologic therapy; notes mixed evidence and cardiovascular restrictions for methylphenidate/modafinil (steroids for fatigue are not discussed in Hazzard) | Lists **methylphenidate** first-line and **steroids** second-line for fatigue in serious illness (Table 14.1), alongside nonpharmacologic care and treating underlying causes |
+
+<p class="section-sources">Sources: Ham's 8e, p. 129</p>
+
+### Managing breathlessness
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Opioid starting regimen** | Reports no efficacy advantage of one opioid over another [<a href="?chapter=81#p1264">p. 1264</a>]. Early studies in opioid-naive advanced COPD used oral sustained-release morphine 10–30 mg. Titrate carefully to reported dyspnea [<a href="?chapter=81#p1264">p. 1264</a>]. | Lists moderate-potency opioids first-line and specifies **oral morphine 2–4 mg** in an opioid-naive patient |
+| **Benzodiazepines and oxygen** | Warns against combining opioids with benzodiazepines; notes nonhypoxic patients gain no extra relief from nasal oxygen over room air | Notes benzodiazepines can relieve breathlessness-related anxiety (cautioning with opioids for oversedation and apnea) and lists supplemental oxygen among low-risk supportive measures regardless of cause |
+
+- **Additional low-risk environmental measures and reversible triggers:** Beyond a bedside fan and repositioning, Ham's includes **lowering room temperature** and **introducing humidity** as low-risk comfort measures. In the reversible differential, Ham's also highlights **inability to clear airway secretions** alongside pulmonary edema, anemia, bronchospasm, bronchial obstruction, anxiety, pulmonary embolism, and pneumonia.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 129–131</p>
+
+</div>
+
 ## Israeli context
 
 **שירותים פליאטיביים והוספיס בית בסל הבריאות (חוזר מנכ״ל משרד הבריאות 30/2009).** השירות הפליאטיבי מעוגן ב**תוספת השנייה לחוק ביטוח בריאות ממלכתי** באחריות ארבע קופות החולים, ומיועד לא רק לאיזון כאב אלא גם להקלת **תסמינים מטרידים אחרים** (פיזיים, נפשיים ורוחניים) בחולים עם מחלה חשוכת מרפא מתקדמת (סעיפים 1, 4–5):
@@ -405,62 +464,3 @@ Clear goals guide both starting and stopping burdensome care. Evaluate at regula
 <strong>Patients often revise priorities after experiencing benefits or burdens</strong>, requiring ongoing reassessment to align care with what matters most now. (<a href="?chapter=69#p1075">p. 1075</a>)
 
 </details>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Symptom burden in older adults
-
-- **Pharmacologic quick reference across serious-illness symptoms:** Alongside nonpharmacologic care and treating underlying causes, Ham's summarizes first- and second-line pharmacologic options for common pain and nonpain symptoms (including cough, nausea, delirium, anxiety, pruritus, anorexia, fatigue, and hiccups).
-
-**Pharmacologic management of common symptoms in serious illness (Ham's 8e, Table 14.1)**
-
-| Symptom | First-line agent | Second-line agent |
-| --- | --- | --- |
-| **Mild pain** | Acetaminophen | Low-potency opioids, adjuvants |
-| **Moderate pain** | Low-potency opioids | Higher doses of low-potency opioids, high-potency opioids, adjuvants |
-| **Severe pain** | High-potency opioids | Higher doses of high-potency opioids, adjuvants |
-| **Dyspnea** | Moderate-potency opioids | High-potency opioids |
-| **Cough** | Moderate-potency opioids | High-potency opioids |
-| **Nausea/vomiting** | Promethazine, prochlorperazine, ondansetron | Benzodiazepines, typical antipsychotics |
-| **Delirium** | Trazodone | Typical and atypical antipsychotics |
-| **Fear/anxiety** | Lorazepam, SSRIs | Atypical antipsychotics |
-| **Itching** | Antihistamines | Steroids |
-| **Anorexia** | Mirtazapine | Steroids |
-| **Fatigue** | Methylphenidate | Steroids |
-| **Hiccups** | Chlorpromazine, metoclopramide | Typical antipsychotics |
-
-- **Nausea and vomiting (mechanism-targeted therapy):** Nausea originates from three main sites—the **chemoreceptor trigger zone**, the **vomiting center**, and the **gastrointestinal tract**. Core antiemetic classes include dopaminergic antagonists, anticholinergics, antihistamines, and serotonin (5-HT3) antagonists:
-  - **Serotonin antagonists** (ondansetron, granisetron): particularly effective for chemotherapy-induced nausea and typically **non-sedating**.
-  - **Anticholinergics** (e.g., scopolamine): act on the vestibular system and vomiting center, but require caution in older adults due to frequent adverse effects.
-  - **Additional targeted options:** **steroids** (reduce bowel-wall and cerebral edema), **octreotide** (lowers GI secretions by reducing blood flow), and **benzodiazepines or antipsychotics** (reduce vomiting-center stimulation).
-- **Depression in serious illness:** Somatic symptoms such as insomnia, weight loss, anorexia, and fatigue often reflect underlying medical disease rather than depression; asking **"How are your spirits?"** is frequently the most useful screening question. Pair multifocal nonpharmacologic support (counseling, spiritual care, exercise, meaningful activity) with pharmacotherapy matched to prognosis: **SSRIs** are effective but generally take **4–6 weeks** to act, whereas when life expectancy is shorter, a stimulant such as **methylphenidate** can improve mood within **days**, though with a higher adverse-effect risk than SSRIs.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 129–130</p>
-
-### Managing fatigue
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Fatigue pharmacotherapy** | Emphasizes multicomponent nonpharmacologic therapy; notes mixed evidence and cardiovascular restrictions for methylphenidate/modafinil (steroids for fatigue are not discussed in Hazzard) | Lists **methylphenidate** first-line and **steroids** second-line for fatigue in serious illness (Table 14.1), alongside nonpharmacologic care and treating underlying causes |
-
-<p class="section-sources">Sources: Ham's 8e, p. 129</p>
-
-### Managing breathlessness
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Opioid starting regimen** | Reports no efficacy advantage of one opioid over another [<a href="?chapter=81#p1264">p. 1264</a>]. Early studies in opioid-naive advanced COPD used oral sustained-release morphine 10–30 mg. Titrate carefully to reported dyspnea [<a href="?chapter=81#p1264">p. 1264</a>]. | Lists moderate-potency opioids first-line and specifies **oral morphine 2–4 mg** in an opioid-naive patient |
-| **Benzodiazepines and oxygen** | Warns against combining opioids with benzodiazepines; notes nonhypoxic patients gain no extra relief from nasal oxygen over room air | Notes benzodiazepines can relieve breathlessness-related anxiety (cautioning with opioids for oversedation and apnea) and lists supplemental oxygen among low-risk supportive measures regardless of cause |
-
-- **Additional low-risk environmental measures and reversible triggers:** Beyond a bedside fan and repositioning, Ham's includes **lowering room temperature** and **introducing humidity** as low-risk comfort measures. In the reversible differential, Ham's also highlights **inability to clear airway secretions** alongside pulmonary edema, anemia, bronchospasm, bronchial obstruction, anxiety, pulmonary embolism, and pneumonia.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 129–131</p>
-
-</div>

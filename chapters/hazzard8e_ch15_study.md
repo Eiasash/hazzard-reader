@@ -370,6 +370,81 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 <p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a>; <a href="?chapter=58#p884">Hazzard Ch 58 p. 884</a> (CAM); Brookdale 2024 (p. 135; Table 2.21, p. 164); Ministry of Health Director-General circular 22/03; Han et al. 2013 (DTS, bCAM); Han et al. 2015 (RASS); Platts-Mills et al. 2020 (Senior Aid); McCusker et al. 1999 (ISAR); Meldon et al. 2003 (TRST); Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Kaeppeli et al. 2020 (CFS).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be0342d1614ce894a9a67d87,mcq-632ba530eb4611e16d60adfe,mcq-c67df43fb4f95364375f911d,mcq-e3a98b6ee3b58c73a12e6ed4,mcq-8c8695c6e0e9292f086c2501,mcq-b345342fb42d42167d25ca2b,mcq-c040b7a76725684cad927088,mcq-65c8bffe42c22e000a778db8">Asked 8x · 2026, 2024, 2023, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### The geriatric emergency setting
+
+- **Utilization, complexity, and boarding mortality:** Compared with younger adults, older ED patients have **20%** longer lengths of stay, undergo up to **50%** more diagnostic studies, and are **400%** more likely to require social services; one study reported **34%** 1-year mortality after an initial ED visit. **Overnight boarding** in the ED is associated with increased in-hospital mortality, making ED avoidance preferable whenever safe outpatient alternatives exist.
+- **Goals of care before emergencies:** In one cohort, **75%** of older adults visited an ED in the last 6 months of life and **>50%** in the last month. Although **>90%** of emergency physicians view goals-of-care discussions as within their scope, **66%** report difficulty initiating them (citing insufficient time, lack of an established relationship, and patient expectations)—highlighting the need for primary care clinicians to hold these discussions early and communicate preferences verbally or via written life-sustaining treatment orders.
+- **Primary care vs emergency medicine approach:** Emergency clinicians rely on rapid **heuristic decision-making** (e.g., PERC, HEART score, qSOFA) that prioritizes high sensitivity over specificity to rule out time-sensitive threats amid constant interruptions, whereas primary care uses longitudinal, deductive evaluation aimed at a definitive diagnosis.
+
+**Common avoidable emergency department referrals**
+
+| Reason for visit | Associated problems in the ED | Alternative considerations |
+| --- | --- | --- |
+| **Asymptomatic anemic patient presenting for transfusion** | Unfamiliar ED clinicians may pursue unnecessary workup when the cause is known, and many EDs mandate hospitalization for transfused patients | Outpatient infusion center appointments or hematology clinics capable of outpatient transfusion |
+| **Social determinants of health challenges** | Immediate safety threats (active elder abuse, absent support, inability to perform ADLs) may require ED referral, but ED care teams often have limited resources for chronic food insecurity, housing/transportation instability, or limited medical literacy | Provide comprehensive, prepared social-service resource lists developed jointly by hospital and ambulatory care management teams |
+| **Refills for controlled substances** | Covering clinicians or office staff may send patients to the ED when the primary clinician is unavailable, yet heightened scrutiny and prescribing restrictions make emergency clinicians reluctant to refill controlled substances | Maintain a coverage protocol for refill requests and consider prewriting scheduled prescriptions with office staff when the primary clinician is away |
+| **Nonemergent advanced imaging** | Even in 24/7 EDs, CT, MRI, or ultrasound may not be available at all hours (or at all in smaller/freestanding EDs), risking discharge without the scan or admission solely for an outpatient study | Arrange outpatient imaging whenever possible; if unavoidable, confirm modality availability with the emergency clinician before referring |
+| **Asymptomatic hypertension** | Acute aggressive blood pressure lowering is generally reserved for end-organ dysfunction, so asymptomatic patients rarely receive acute ED interventions | Titrate home antihypertensives in clinic, by phone, or via home visit, and educate patients on managing isolated elevated readings |
+| **Dental complaints without systemic infection** | Emergency clinicians are no better equipped than primary care for routine dental problems; when the airway is protected and systemic infection is absent, EDs typically give analgesia and refer to dentistry | Refer well-appearing older adults without systemic infectious signs directly to dental services |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 295–297</p>
+
+### Safeguarding and falls
+
+- **Geriatric trauma mortality and deceptive vital signs:** Trauma mortality in older adults is **twice** that of younger patients; falls are the leading cause of trauma death, with **traumatic brain injury** the most common direct cause. Presenting vital signs may be falsely reassuring—even subtle abnormalities in heart rate, blood pressure, or mental status predict higher mortality and warrant ED or trauma-center evaluation.
+- **Rib fractures:** Frequently underappreciated in older adults, each additional rib fracture increases mortality by **19%** and pneumonia risk by **27%** (and up to **90%** of patients with rib fractures may have other concomitant injuries). Suspected or confirmed rib fractures warrant full ED/trauma evaluation—even with normal oxygen saturation—and **multimodal analgesia** (acetaminophen, NSAIDs, topical agents, and opioids as needed).
+- **Occult hip fractures and anticoagulated head injury:** New difficulty bearing weight after a fall despite negative plain radiographs warrants **CT or MRI** (and ED/trauma referral) to detect occult hip fracture. Even **minor head trauma** in anticoagulated older adults substantially raises intracranial hemorrhage (ICH) risk, with some estimates of mortality in fall-related ICH approaching **15%**, justifying a liberal threshold for ED/trauma referral.
+- **Post-trauma functional check:** Even when fractures or major injuries are ruled out, assess gait, ADL ability, home resources, and potential PT/OT needs before discharge.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 300–301, 301.e1</p>
+
+### Functional vulnerability, frailty, and medication safety
+
+- **ED–long-term care transition gaps:** Up to **25%** of long-term care (LTC) residents are transferred to the ED annually, yet essential information—symptoms, medication lists, baseline cognitive status, code status, and goals of care—is missing on transfer in up to **90%** of patients.
+- **Medication harm across transitions:** In one study of medication regimen changes between acute hospitals and LTC facilities, **adverse drug events occurred 20% of the time**. Similarly, hospitalized older adults frequently undergo unnecessary or hazardous regimen changes; for mildly decompensated heart failure (e.g., missed doses without hypoxia, hypotension, or ADL impairment), attempting to resume the outpatient regimen or using an **outpatient diuresis infusion center** can help avoid hospitalization and medication-transition harm.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 297–299</p>
+
+### Geriatric emergency care alternatives
+
+- **Transition tools and Hospital at Home:** Effective transition practices include direct EMR messaging between ED and outpatient clinicians, standardized handoff tools, clear advance-directive transfer, and geriatric nurse coordinators or discharge planners. Good evidence shows **Hospital at Home (HaH)** programs can reduce costs, adverse events, and functional decline while improving satisfaction in appropriately selected patients.
+- **Chest pain triage (ACS, aortic dissection, PE, zoster):** Over half of myocardial infarctions occur in adults >65; while atypical symptoms (weakness, malaise, back pain) are more frequent than in younger adults, pain radiating to both arms, resembling prior ischemia, or changing over 24 hours strongly suggests ischemia. The **HEART score** stratifies risk: patients scoring **0–3** generally do not require urgent hospital testing, and when symptoms have lasted **≥3–6 hours**, a single undetectable **high-sensitivity troponin** in a low-risk (HEART ≤3) pathway reasonably excludes ACS. <br><br>Maintain high suspicion for **acute aortic dissection** (mortality nearly **60%** in some subtypes)—nearly **40%** lack a widened mediastinum and **>12%** have a normal chest radiograph. Inspect the skin for **herpes zoster**, and treat GERD as a diagnosis of exclusion for new chest pain.
+
+**HEART score for acute chest pain risk stratification**
+
+| Domain | 0 points | 1 point | 2 points |
+| --- | --- | --- | --- |
+| **History** | Slightly or nonsuspicious | Moderately suspicious | Highly suspicious |
+| **ECG** | Normal | Nonspecific repolarization disturbances | Significant ST deviation |
+| **Age (years)** | <45 | 45–65 | ≥65 |
+| **Risk factors** | 0 risk factors | 1–2 risk factors | ≥3 risk factors |
+| **Troponin** | <Normal limit | 1–3× normal limit | >3× normal limit |
+
+- **HEART score disposition:** **0–3 points** (low) — outpatient follow-up likely appropriate; **4–6 points** (moderate) — close outpatient follow-up or ED/hospital observation; **7–10 points** (high) — hospitalization appropriate.
+- **Shortness of breath triage (pneumonia, COPD, PE):** Pneumonia occurs at **4×** the general-population rate in older adults; use **CURB-65** or the **PORT score** to identify low-risk candidates for outpatient care. <br><br>In **COPD exacerbations**, tachypnea, pursed-lip breathing, or accessory muscle use indicate advancing severity, and **altered mental status** strongly suggests hypoxia or hypercarbia (true emergency); **venous blood gas** pH and CO₂ correlate closely with arterial measurements, with significant hypercapnia or acidosis prompting ED referral. <br><br>Dyspnea with a **normal lung exam or normal oxygenation** should raise suspicion for ACS, PE, or metabolic derangement. Older adults with **PE** present more often with syncope, hypoxia, and cyanosis than younger adults (Westermark sign and Hampton hump are specific but insensitive); use an **age-adjusted D-dimer** (**age × 10 µg/L**, lower limit **500 µg/L**) to improve specificity in low-risk patients, while higher pretest probability warrants timely CT angiography or V/Q imaging (typically via ED; select stable PE patients may safely initiate outpatient anticoagulation).
+- **Acute abdominal pain triage and mimics:** Keep a low threshold for ED referral or advanced imaging because classic signs are frequently absent: fever response is blunted in **20%–30%** of older adults, the appendicitis triad (anorexia, fever, RLQ pain) appears in just **20%**, the ruptured AAA triad (abdominal/back pain, hypotension, pulsatile mass) in **<50%**, and **Charcot triad** in cholangitis in as few as **30%**. Contemporary data indicate **contrast-induced nephropathy (CIN)** risk has been overestimated, so clinically indicated IV contrast for abdominal CT should still be considered. Always evaluate for **extra-abdominal mimics**.
+
+**Extra-abdominal mimics of acute abdominal pain**
+
+| Organ system | Nonabdominal causes of pain |
+| --- | --- |
+| **Cardiac** | Angina or myocardial ischemia, pericarditis or myocarditis, CHF |
+| **Pulmonary** | Lower lobe pneumonia, pneumothorax, PE |
+| **Neurologic** | Peripheral nerve tumor |
+| **Metabolic** | Diabetic or alcoholic ketoacidosis, adrenal insufficiency, hypercalcemia, uremia |
+| **Hematologic** | Acute leukemia, rectus sheath hematoma |
+| **Infectious** | Herpes zoster, cellulitis, uterine or bladder prolapse, urinary retention |
+| **Toxicologic** | Iron or heavy metal overdose, opioid withdrawal, antibiotic side effects |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 297–300, 301.e1</p>
+
+</div>
+
 ## Israeli context
 
 **שימוש במיון לפי גיל.** בשנת 2022 שיעור הביקורים לאלף נפש היה 419.0 בגילי 65–74, 712.3 בגילי 75–84 ו־1,046.8 בגיל 85 ומעלה. הפער בין הקבוצות הקיצוניות הוא פי 2.5 בקירוב. לוח 2.21 מתייחס לביקורים במלר״דים של בתי חולים כלליים, ללא ביקורי מיון עקב לידה. אדם שביקר פעמיים נספר פעמיים. בקרב בני 65 ומעלה 22.2% מהביקורים היו ביקורים חוזרים בתוך חודש מהשחרור ממיון. שיעור האשפוז הכללי לאלף נפש עלה אף הוא עם הגיל. השנתון מבחין בין שיעור הביקורים, מספר האשפוזים והתפלגותם בין המחלקות. [שנתון ברוקדייל 2024, עמ׳ 135–136 ולוח 2.21](?chapter=15#ch15-il-yearbook).
@@ -386,7 +461,9 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 שיעור הביקורים ל־**1,000** נפש בקרב בני **65** ומעלה עמד על **559.5** (לעומת **300.0** בכלל האוכלוסייה), ועלה בחדות עם הגיל — פי **2.5** בקירוב בין קבוצת הגיל הצעירה למבוגרת ביותר: **419.0** בגילי **65–74** (**461.5** בגברים ו־**382.0** בנשים), **712.3** בגילי **75–84** (**764.2** בגברים ו־**671.9** בנשים), ו־**1,046.8** בגיל **85** ומעלה (**1,140.6** בגברים ו־**989.1** בנשים) (שנתון 2025, עמ׳ 133, 162). שיעור **הביקורים החוזרים בתוך 30 ימים** (ביקור חוזר במלר״ד של אחד מבתי החולים בתוך חודש ממועד השחרור ממלר״ד) עמד על **22.2%** בקרב בני **65** ומעלה לעומת **17.5%** בכלל האוכלוסייה, ועלה במתינות עם הגיל: **21.1%** בגילי **65–74**, **22.9%** בגילי **75–84**, ו־**23.1%** בגיל **85** ומעלה (שנתון 2025, עמ׳ 133, 162).
 
 #### שיעורי אשפוז כללי וחלקם של בני 65+
-נתוני האשפוז הכללי מתייחסים לשחרורים ממחלקות האשפוז הכללי בכל בתי החולים ללא יולדות וללא העברות בין מחלקות בתוך אותו בית חולים. בשנת **2023** (שנתון 2025, עמ׳ 133, 163, לוח **2.22**) עמד שיעור האשפוז של בני **65** ומעלה על **369** אשפוזים ל־**1,000** נפש (לעומת **126** בכלל האוכלוסייה), ועלה בחדות עם הגיל — ולא נותר יציב — מ־**283** בגילי **65–74**, ל־**433** בגילי **75–84**, ועד **588** בגיל **85** ומעלה (**479** בקרב כלל בני **75** ומעלה). בשנת **2022** (שנתון 2024, עמ׳ 135, ולוח **2.22** בשנתון 2025) היו השיעורים **377** לכלל בני **65** ומעלה (**282** בגילי **65–74**, **449** בגילי **75–84** ו־**660** בגיל **85** ומעלה). במגמה ארוכת הטווח מאז שנת **2000** (**494** אשפוזים ל־**1,000** בני 65+) שיעורי האשפוז נמצאים במגמת ירידה, עם ירידה חריגה בשנת **2020** (**349** ל־**1,000**) ועלייה חלקית בשנים **2021–2022** שנותרה נמוכה מרמת **2019** (שנתון 2025, עמ׳ 133, 163).
+נתוני האשפוז הכללי מתייחסים לשחרורים ממחלקות האשפוז הכללי בכל בתי החולים ללא יולדות וללא העברות בין מחלקות בתוך אותו בית חולים. בשנת **2023** (שנתון 2025, עמ׳ 133, 163, לוח **2.22**) עמד שיעור האשפוז של בני **65** ומעלה על **369** אשפוזים ל־**1,000** נפש (לעומת **126** בכלל האוכלוסייה), ועלה בחדות עם הגיל — ולא נותר יציב — מ־**283** בגילי **65–74**, ל־**433** בגילי **75–84**, ועד **588** בגיל **85** ומעלה (**479** בקרב כלל בני **75** ומעלה). בשנת **2022** (שנתון 2024, עמ׳ 135, ולוח **2.22** בשנתון 2025) היו השיעורים **377** לכלל בני **65** ומעלה (**282** בגילי **65–74**, **449** בגילי **75–84** ו־**660** בגיל **85** ומעלה).
+
+במגמה ארוכת הטווח מאז שנת **2000** (**494** אשפוזים ל־**1,000** בני 65+) שיעורי האשפוז נמצאים במגמת ירידה, עם ירידה חריגה בשנת **2020** (**349** ל־**1,000**) ועלייה חלקית בשנים **2021–2022** שנותרה נמוכה מרמת **2019** (שנתון 2025, עמ׳ 133, 163).
 
 בשנת 2023 היו בני 65 ומעלה **12.7%** מהאוכלוסייה ו־**38.8%** מהאשפוזים במחלקות הכלליות בישראל. [ברוקדייל, 2025, לוח 2.23](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)
 
@@ -506,78 +583,3 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### The geriatric emergency setting
-
-- **Utilization, complexity, and boarding mortality:** Compared with younger adults, older ED patients have **20%** longer lengths of stay, undergo up to **50%** more diagnostic studies, and are **400%** more likely to require social services; one study reported **34%** 1-year mortality after an initial ED visit. **Overnight boarding** in the ED is associated with increased in-hospital mortality, making ED avoidance preferable whenever safe outpatient alternatives exist.
-- **Goals of care before emergencies:** In one cohort, **75%** of older adults visited an ED in the last 6 months of life and **>50%** in the last month. Although **>90%** of emergency physicians view goals-of-care discussions as within their scope, **66%** report difficulty initiating them (citing insufficient time, lack of an established relationship, and patient expectations)—highlighting the need for primary care clinicians to hold these discussions early and communicate preferences verbally or via written life-sustaining treatment orders.
-- **Primary care vs emergency medicine approach:** Emergency clinicians rely on rapid **heuristic decision-making** (e.g., PERC, HEART score, qSOFA) that prioritizes high sensitivity over specificity to rule out time-sensitive threats amid constant interruptions, whereas primary care uses longitudinal, deductive evaluation aimed at a definitive diagnosis.
-
-**Common avoidable emergency department referrals**
-
-| Reason for visit | Associated problems in the ED | Alternative considerations |
-| --- | --- | --- |
-| **Asymptomatic anemic patient presenting for transfusion** | Unfamiliar ED clinicians may pursue unnecessary workup when the cause is known, and many EDs mandate hospitalization for transfused patients | Outpatient infusion center appointments or hematology clinics capable of outpatient transfusion |
-| **Social determinants of health challenges** | Immediate safety threats (active elder abuse, absent support, inability to perform ADLs) may require ED referral, but ED care teams often have limited resources for chronic food insecurity, housing/transportation instability, or limited medical literacy | Provide comprehensive, prepared social-service resource lists developed jointly by hospital and ambulatory care management teams |
-| **Refills for controlled substances** | Covering clinicians or office staff may send patients to the ED when the primary clinician is unavailable, yet heightened scrutiny and prescribing restrictions make emergency clinicians reluctant to refill controlled substances | Maintain a coverage protocol for refill requests and consider prewriting scheduled prescriptions with office staff when the primary clinician is away |
-| **Nonemergent advanced imaging** | Even in 24/7 EDs, CT, MRI, or ultrasound may not be available at all hours (or at all in smaller/freestanding EDs), risking discharge without the scan or admission solely for an outpatient study | Arrange outpatient imaging whenever possible; if unavoidable, confirm modality availability with the emergency clinician before referring |
-| **Asymptomatic hypertension** | Acute aggressive blood pressure lowering is generally reserved for end-organ dysfunction, so asymptomatic patients rarely receive acute ED interventions | Titrate home antihypertensives in clinic, by phone, or via home visit, and educate patients on managing isolated elevated readings |
-| **Dental complaints without systemic infection** | Emergency clinicians are no better equipped than primary care for routine dental problems; when the airway is protected and systemic infection is absent, EDs typically give analgesia and refer to dentistry | Refer well-appearing older adults without systemic infectious signs directly to dental services |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 295–297</p>
-
-### Safeguarding and falls
-
-- **Geriatric trauma mortality and deceptive vital signs:** Trauma mortality in older adults is **twice** that of younger patients; falls are the leading cause of trauma death, with **traumatic brain injury** the most common direct cause. Presenting vital signs may be falsely reassuring—even subtle abnormalities in heart rate, blood pressure, or mental status predict higher mortality and warrant ED or trauma-center evaluation.
-- **Rib fractures:** Frequently underappreciated in older adults, each additional rib fracture increases mortality by **19%** and pneumonia risk by **27%** (and up to **90%** of patients with rib fractures may have other concomitant injuries). Suspected or confirmed rib fractures warrant full ED/trauma evaluation—even with normal oxygen saturation—and **multimodal analgesia** (acetaminophen, NSAIDs, topical agents, and opioids as needed).
-- **Occult hip fractures and anticoagulated head injury:** New difficulty bearing weight after a fall despite negative plain radiographs warrants **CT or MRI** (and ED/trauma referral) to detect occult hip fracture. Even **minor head trauma** in anticoagulated older adults substantially raises intracranial hemorrhage (ICH) risk, with some estimates of mortality in fall-related ICH approaching **15%**, justifying a liberal threshold for ED/trauma referral.
-- **Post-trauma functional check:** Even when fractures or major injuries are ruled out, assess gait, ADL ability, home resources, and potential PT/OT needs before discharge.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 300–301, 301.e1</p>
-
-### Functional vulnerability, frailty, and medication safety
-
-- **ED–long-term care transition gaps:** Up to **25%** of long-term care (LTC) residents are transferred to the ED annually, yet essential information—symptoms, medication lists, baseline cognitive status, code status, and goals of care—is missing on transfer in up to **90%** of patients.
-- **Medication harm across transitions:** In one study of medication regimen changes between acute hospitals and LTC facilities, **adverse drug events occurred 20% of the time**. Similarly, hospitalized older adults frequently undergo unnecessary or hazardous regimen changes; for mildly decompensated heart failure (e.g., missed doses without hypoxia, hypotension, or ADL impairment), attempting to resume the outpatient regimen or using an **outpatient diuresis infusion center** can help avoid hospitalization and medication-transition harm.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 297–299</p>
-
-### Geriatric emergency care alternatives
-
-- **Transition tools and Hospital at Home:** Effective transition practices include direct EMR messaging between ED and outpatient clinicians, standardized handoff tools, clear advance-directive transfer, and geriatric nurse coordinators or discharge planners. Good evidence shows **Hospital at Home (HaH)** programs can reduce costs, adverse events, and functional decline while improving satisfaction in appropriately selected patients.
-- **Chest pain triage (ACS, aortic dissection, PE, zoster):** Over half of myocardial infarctions occur in adults >65; while atypical symptoms (weakness, malaise, back pain) are more frequent than in younger adults, pain radiating to both arms, resembling prior ischemia, or changing over 24 hours strongly suggests ischemia. The **HEART score** stratifies risk: patients scoring **0–3** generally do not require urgent hospital testing, and when symptoms have lasted **≥3–6 hours**, a single undetectable **high-sensitivity troponin** in a low-risk (HEART ≤3) pathway reasonably excludes ACS. Maintain high suspicion for **acute aortic dissection** (mortality nearly **60%** in some subtypes)—nearly **40%** lack a widened mediastinum and **>12%** have a normal chest radiograph. Inspect the skin for **herpes zoster**, and treat GERD as a diagnosis of exclusion for new chest pain.
-
-**HEART score for acute chest pain risk stratification**
-
-| Domain | 0 points | 1 point | 2 points |
-| --- | --- | --- | --- |
-| **History** | Slightly or nonsuspicious | Moderately suspicious | Highly suspicious |
-| **ECG** | Normal | Nonspecific repolarization disturbances | Significant ST deviation |
-| **Age (years)** | <45 | 45–65 | ≥65 |
-| **Risk factors** | 0 risk factors | 1–2 risk factors | ≥3 risk factors |
-| **Troponin** | <Normal limit | 1–3× normal limit | >3× normal limit |
-
-- **HEART score disposition:** **0–3 points** (low) — outpatient follow-up likely appropriate; **4–6 points** (moderate) — close outpatient follow-up or ED/hospital observation; **7–10 points** (high) — hospitalization appropriate.
-- **Shortness of breath triage (pneumonia, COPD, PE):** Pneumonia occurs at **4×** the general-population rate in older adults; use **CURB-65** or the **PORT score** to identify low-risk candidates for outpatient care. In **COPD exacerbations**, tachypnea, pursed-lip breathing, or accessory muscle use indicate advancing severity, and **altered mental status** strongly suggests hypoxia or hypercarbia (true emergency); **venous blood gas** pH and CO₂ correlate closely with arterial measurements, with significant hypercapnia or acidosis prompting ED referral. Dyspnea with a **normal lung exam or normal oxygenation** should raise suspicion for ACS, PE, or metabolic derangement. Older adults with **PE** present more often with syncope, hypoxia, and cyanosis than younger adults (Westermark sign and Hampton hump are specific but insensitive); use an **age-adjusted D-dimer** (**age × 10 µg/L**, lower limit **500 µg/L**) to improve specificity in low-risk patients, while higher pretest probability warrants timely CT angiography or V/Q imaging (typically via ED; select stable PE patients may safely initiate outpatient anticoagulation).
-- **Acute abdominal pain triage and mimics:** Keep a low threshold for ED referral or advanced imaging because classic signs are frequently absent: fever response is blunted in **20%–30%** of older adults, the appendicitis triad (anorexia, fever, RLQ pain) appears in just **20%**, the ruptured AAA triad (abdominal/back pain, hypotension, pulsatile mass) in **<50%**, and **Charcot triad** in cholangitis in as few as **30%**. Contemporary data indicate **contrast-induced nephropathy (CIN)** risk has been overestimated, so clinically indicated IV contrast for abdominal CT should still be considered. Always evaluate for **extra-abdominal mimics**.
-
-**Extra-abdominal mimics of acute abdominal pain**
-
-| Organ system | Nonabdominal causes of pain |
-| --- | --- |
-| **Cardiac** | Angina or myocardial ischemia, pericarditis or myocarditis, CHF |
-| **Pulmonary** | Lower lobe pneumonia, pneumothorax, PE |
-| **Neurologic** | Peripheral nerve tumor |
-| **Metabolic** | Diabetic or alcoholic ketoacidosis, adrenal insufficiency, hypercalcemia, uremia |
-| **Hematologic** | Acute leukemia, rectus sheath hematoma |
-| **Infectious** | Herpes zoster, cellulitis, uterine or bladder prolapse, urinary retention |
-| **Toxicologic** | Iron or heavy metal overdose, opioid withdrawal, antibiotic side effects |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 297–300, 301.e1</p>
-
-</div>

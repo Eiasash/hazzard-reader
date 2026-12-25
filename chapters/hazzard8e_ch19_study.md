@@ -2,7 +2,9 @@
 
 # Value-Based Care
 
-Value-based care aligns health system payment and clinical delivery around patient health outcomes achieved relative to cost, countering the volume incentives of traditional fee-for-service medicine (p263). Older adults with multiple chronic conditions are especially vulnerable to excess diagnostic testing, unnecessary interventions, and downstream complications, and geriatricians are well positioned to lead value-based models through interprofessional teamwork, care coordination across settings, critical appraisal of evidence, and person-centered care (p263). There is no single silver bullet: each model has strengths and drawbacks, and measurement burden and risk adjustment remain unresolved challenges (p263, p274–275).
+Value-based care aligns health system payment and clinical delivery around patient health outcomes achieved relative to cost, countering the volume incentives of traditional fee-for-service medicine (p263).
+
+Older adults with multiple chronic conditions are especially vulnerable to excess diagnostic testing, unnecessary interventions, and downstream complications, and geriatricians are well positioned to lead value-based models through interprofessional teamwork, care coordination across settings, critical appraisal of evidence, and person-centered care (p263). There is no single silver bullet: each model has strengths and drawbacks, and measurement burden and risk adjustment remain unresolved challenges (p263, p274–275).
 
 ## Defining value-based care and low-value care
 
@@ -54,7 +56,9 @@ Choosing Wisely unites **over 90** medical societies to identify low-value pract
 | Prescribing | Adding a medication without review | Conduct a drug regimen review before prescribing. |
 | Hospitalized delirium | Physical restraints for behavioral symptoms | Identify triggers and provide safe supportive care. |
 
-Set the glucose target by health and function, not age alone. Aim for **HbA1c below 7.5%** (<58 mmol/mol) in good health, below 8.0% (<64 mmol/mol) in intermediate health, and below 8.5% (<69 mmol/mol) in poor health (<a href="?chapter=99#p1571">Chapter 99, p. 1571</a>). Israel's National Diabetes Council likewise sets targets by the risk of functional decline rather than by age, and Israel's national community quality indicator accepts up to 8% at ages 75–84. In poor health, prevent hypoglycemia and symptomatic hyperglycemia. Across all recommendations, avoiding low-value care requires active reassessment to address distress, weight loss, or poor sleep.
+Set the glucose target by health and function, not age alone. Aim for **HbA1c below 7.5%** (<58 mmol/mol) in good health, below 8.0% (<64 mmol/mol) in intermediate health, and below 8.5% (<69 mmol/mol) in poor health (<a href="?chapter=99#p1571">Chapter 99, p. 1571</a>).
+
+Israel's National Diabetes Council likewise sets targets by the risk of functional decline rather than by age, and Israel's national community quality indicator accepts up to 8% at ages 75–84. In poor health, prevent hypoglycemia and symptomatic hyperglycemia. Across all recommendations, avoiding low-value care requires active reassessment to address distress, weight loss, or poor sleep.
 
 **Algorithm — avoiding low-value care in multimorbid older adults (p. 264)**
 
@@ -356,7 +360,9 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 | חיסון פנאומוקוקלי מצומד | בני 65 ומעלה | **47.7%**, עלייה מ־**33.1%** ב־2024 (שקף 112) |
 | טיפול תרופתי באוסטאופורוזיס לאחר שבר ירך | בני 65–85 | נשים **41.2%**, גברים **29.8%** (שקף 114) |
 
-**הפער בין הנמדד ללא־נמדד והיעדר מדד שבריריות אחיד (מבקר המדינה, יוני 2026).** דוח מבקר המדינה על היערכות מערכת הבריאות להזדקנות האוכלוסייה מצא כי פעולות מניעה גריאטריות שאינן נכללות במדדי QICH כמעט אינן מבוצעות או מתועדות: בשנים 2022–2024 כ־**77%** בממוצע מפעולות המניעה בבני 65+ (הערכה קוגניטיבית, ירידה תפקודית, סיכון לנפילות, אי־נקיטת שתן ופעילות גופנית) לא תועדו ברשומה — ועד **89%** חוסר בהערכות קוגניטיביות. ב־2024 בוצעו בדיקות מובנות לריבוי תרופות רק לכ־**4%** מהמבוטחים בני 65+, אף שבאחת הקופות ל־**27%** מהזקנים נרשמו מעל 7 תרופות. בישראל טרם הוטמע מדד שבריריות לאומי אחיד: מאוחדת מפעילה מ־2024 מדד של **36 ליקויים** (במתכונת ה־eFI ‏(electronic Frailty Index) הבריטי) ומכבי מפעילה מ־2019 מדד שונה בסולם **0–32** הכולל גם עלות שנתית.
+**הפער בין הנמדד ללא־נמדד והיעדר מדד שבריריות אחיד (מבקר המדינה, יוני 2026).** דוח מבקר המדינה על היערכות מערכת הבריאות להזדקנות האוכלוסייה מצא כי פעולות מניעה גריאטריות שאינן נכללות במדדי QICH כמעט אינן מבוצעות או מתועדות: בשנים 2022–2024 כ־**77%** בממוצע מפעולות המניעה בבני 65+ (הערכה קוגניטיבית, ירידה תפקודית, סיכון לנפילות, אי־נקיטת שתן ופעילות גופנית) לא תועדו ברשומה — ועד **89%** חוסר בהערכות קוגניטיביות. ב־2024 בוצעו בדיקות מובנות לריבוי תרופות רק לכ־**4%** מהמבוטחים בני 65+, אף שבאחת הקופות ל־**27%** מהזקנים נרשמו מעל 7 תרופות.
+
+בישראל טרם הוטמע מדד שבריריות לאומי אחיד: מאוחדת מפעילה מ־2024 מדד של **36 ליקויים** (במתכונת ה־eFI ‏(electronic Frailty Index) הבריטי) ומכבי מפעילה מ־2019 מדד שונה בסולם **0–32** הכולל גם עלות שנתית.
 
 **International comparison of QICH.** A 2025 comparative analysis of Israeli QICH alongside international primary-care measure sets found that QICH heavily emphasizes clinical process measures and family-physician activity, while under-representing outcomes, care coordination, efficiency, and patient-centeredness ([JGIM, 2025](https://pubmed.ncbi.nlm.nih.gov/39873824/)). Earlier Israeli policy analysis noted that binary glycemic targets without comorbidity exclusions or shared-decision-making indicators risk overtreatment and hypoglycemia in frail older adults ([IJHPR, 2018](https://pubmed.ncbi.nlm.nih.gov/29724239/)).
 

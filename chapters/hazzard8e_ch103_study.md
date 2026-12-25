@@ -232,7 +232,11 @@ Selective serotonin reuptake inhibitors (SSRIs) may be less effective than SNRIs
 
 Pregabalin binds the alpha-2-delta subunit of voltage-gated calcium channels. First approved at **300 to 450 mg** daily, it yields mild gains in pain, sleep, and fatigue. Gabapentin lacks conclusive trial evidence. Still, low doses (100–600 mg/day) may help reduce pain and improve sleep in the authors' experience.
 
-Sedation and dizziness are common with both agents, so start low at bedtime and titrate slowly. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists gabapentin 100–600 mg/day (max 1800 mg). It lists pregabalin 150–300 mg/day (max 450 mg) with renal adjustment. <a href="?chapter=103#book-table-103-7">Table 103-7</a> gives pregabalin higher grades for pain, sleep, fatigue, and HRQOL than mood. Reduce both drugs below CrCl 60 mL/min: halve pregabalin at 30 to 60 mL/min, and start it at 25 to 50 mg daily at 15 to 30 mL/min<span class="study-source-link"> (AGS Beers Criteria, 2023; Lyrica label, 2025)</span>. At CrCl above 30 to 59 mL/min, give gabapentin 400 to 1,400 mg/day<span class="study-source-link"> (Neurontin label, 2022)</span>. Do not combine either drug with an opioid, except while replacing or reducing the opioid<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+Sedation and dizziness are common with both agents, so start low at bedtime and titrate slowly. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists gabapentin 100–600 mg/day (max 1800 mg). It lists pregabalin 150–300 mg/day (max 450 mg) with renal adjustment. <a href="?chapter=103#book-table-103-7">Table 103-7</a> gives pregabalin higher grades for pain, sleep, fatigue, and HRQOL than mood.
+
+Reduce both drugs below CrCl 60 mL/min: halve pregabalin at 30 to 60 mL/min, and start it at 25 to 50 mg daily at 15 to 30 mL/min<span class="study-source-link"> (AGS Beers Criteria, 2023; Lyrica label, 2025)</span>. At CrCl above 30 to 59 mL/min, give gabapentin 400 to 1,400 mg/day<span class="study-source-link"> (Neurontin label, 2022)</span>.
+
+Do not combine either drug with an opioid, except while replacing or reducing the opioid<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 If a patient cannot walk safely after a dose increase, review the drug before treating fall risk. Combining partly effective drugs is particularly hazardous when several impair balance.
 
@@ -242,7 +246,9 @@ If a patient cannot walk safely after a dose increase, review the drug before tr
 
 Aside from tramadol, no evidence supports analgesics in fibromyalgia. Tramadol is a weak mu-receptor agonist with serotonin and norepinephrine reuptake inhibition. Three randomized trials showed efficacy. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists **50–100 mg every 6 hours** as needed.
 
-Table 103-6 warns against seizure disorders, serotonin syndrome with antidepressants, sedation, confusion, and renal impairment. Review the entire drug list before adding tramadol to an antidepressant. Harrison's textbook advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects. Over age 75, limit immediate-release tramadol to 300 mg/day<span class="study-source-link"> (FDA tramadol label, 2025)</span>. Below CrCl 30 mL/min, give it every 12 hours, with a daily maximum of 200 mg<span class="study-source-link"> (FDA tramadol label, 2025)</span>. Avoid the extended-release form below CrCl 30 mL/min, and check sodium when starting or changing the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+Table 103-6 warns against seizure disorders, serotonin syndrome with antidepressants, sedation, confusion, and renal impairment. Review the entire drug list before adding tramadol to an antidepressant. Harrison's textbook advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects.
+
+Over age 75, limit immediate-release tramadol to 300 mg/day<span class="study-source-link"> (FDA tramadol label, 2025)</span>. Below CrCl 30 mL/min, give it every 12 hours, with a daily maximum of 200 mg<span class="study-source-link"> (FDA tramadol label, 2025)</span>. Avoid the extended-release form below CrCl 30 mL/min, and check sodium when starting or changing the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 ### Hormones, supplements, vitamin D and cannabis
 

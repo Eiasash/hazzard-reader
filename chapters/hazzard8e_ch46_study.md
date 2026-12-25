@@ -8,7 +8,11 @@ Identify pressure damage early and **relieve mechanical load first**. Stage, art
 
 A pressure injury is localized skin/soft-tissue damage over a bony prominence or under a medical device from pressure and shear (commonest sites: **sacrum and heels**, then ischial tuberosities, trochanters, lateral malleoli; ~70% occur >65 yr; 9%–22% nursing homes, 5%–32% hospitals). Pain affects 87% during dressing changes and 84% at rest, yet only **6%** receive analgesia. **Septicemia** is the deadliest complication: pressure-injury bacteremia carries **48%** mortality (septicemia in 40% of deaths; transient bacteremia follows debridement in ≤50%). Nursing-home 6-month mortality is **64%** unhealed vs **11%** healed (hospital-acquired in-hospital mortality 11%).
 
-Ischemic muscle is more deformation-sensitive than skin, so irreversible deep damage may occur under intact skin (**>2 hours above 50% strain** irreversibly damages whole muscle; preclinical edema starts 2–7 days before breakdown). Posture determines load: semi-reclined (occiput, sacrum, heels), sitting (ischial tuberosities), side-lying (trochanters). **Shear** stretches and kinks vessels; superficial friction and moisture-associated skin damage (MASD) weaken tolerance but are NOT pressure injuries. Scar tissue retains only **40%** tensile strength. Intrinsic tolerance multipliers: poor perfusion, vasopressors, diabetic neuropathy, spinal cord injury, very low or very high body mass index, prior scarring.
+Ischemic muscle is more deformation-sensitive than skin, so irreversible deep damage may occur under intact skin (**>2 hours above 50% strain** irreversibly damages whole muscle; preclinical edema starts 2–7 days before breakdown). Posture determines load: semi-reclined (occiput, sacrum, heels), sitting (ischial tuberosities), side-lying (trochanters).
+
+**Shear** stretches and kinks vessels; superficial friction and moisture-associated skin damage (MASD) weaken tolerance but are NOT pressure injuries. Scar tissue retains only **40%** tensile strength.
+
+Intrinsic tolerance multipliers: poor perfusion, vasopressors, diabetic neuropathy, spinal cord injury, very low or very high body mass index, prior scarring.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard p. 679–682</a>.</p>
 
@@ -19,7 +23,11 @@ Ischemic muscle is more deformation-sensitive than skin, so irreversible deep da
 - **Norton** (5–20, **≤14** at risk): physical condition, mental condition, activity, mobility, incontinence (no laboratory value).
 - Reassess every shift in acute care, weekly ×4 wk then every other week at home or quarterly in nursing homes, and whenever mobility/intake drops.
 
-**Repositioning & surfaces:** Turn dependent patients every **2–3 hours** with a **30° side tilt** (pillow between legs; lowest safe head of bed; lift with draw sheets, never drag). **Float heels completely off the bed** (heel protectors reduce friction only, not pressure). Seated: reposition hourly (teach able sitters to shift every **15 minutes**), maintain **90° hips** with footrests. Reactive surfaces (e.g., viscoelastic foam) redistribute load by immersion; **active powered alternating-air mattresses** are recommended when frequent turning is not feasible. In the operating room (>3 h, prone, American Society of Anesthesiologists [ASA] score ≥3), use padded tables/dressings. In the ICU, prophylactic silicone foam cut heel (12%→3%) and sacral (5%→1%) injuries (number needed to treat, **NNT 10**) and reduces device injuries under tracheostomies/nasal continuous positive airway pressure (CPAP). In obesity the side tilt may need to be 40°; limit sitting out of bed for patients who cannot shift their own weight, on a pressure-redistributing cushion, never a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026; Wound Healing Society, 2023)</span>.
+**Repositioning & surfaces:** Turn dependent patients every **2–3 hours** with a **30° side tilt** (pillow between legs; lowest safe head of bed; lift with draw sheets, never drag). **Float heels completely off the bed** (heel protectors reduce friction only, not pressure). Seated: reposition hourly (teach able sitters to shift every **15 minutes**), maintain **90° hips** with footrests.
+
+Reactive surfaces (e.g., viscoelastic foam) redistribute load by immersion; **active powered alternating-air mattresses** are recommended when frequent turning is not feasible. In the operating room (>3 h, prone, American Society of Anesthesiologists [ASA] score ≥3), use padded tables/dressings. In the ICU, prophylactic silicone foam cut heel (12%→3%) and sacral (5%→1%) injuries (number needed to treat, **NNT 10**) and reduces device injuries under tracheostomies/nasal continuous positive airway pressure (CPAP).
+
+In obesity the side tilt may need to be 40°; limit sitting out of bed for patients who cannot shift their own weight, on a pressure-redistributing cushion, never a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026; Wound Healing Society, 2023)</span>.
 
 **Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. <span id="ch46s-asteatotic-eczema" data-practice-ids="mcq-afc82d0e912ff00e3c80ab3e" data-reader-metadata="exam"></span>Dry winter itchy fissured shins = **asteatotic eczema** (stop harsh soaps and over-bathing, apply thick emollients, and use a low-potency topical steroid briefly on red skin). Malnutrition carries **4×** risk; oral supplements may cut incidence ~25% (modest evidence); **never diagnose malnutrition from albumin/prealbumin alone** (reflect inflammation).
 
@@ -67,7 +75,9 @@ Figure 46-1 (p. 687): definition and photograph of stages 1 to 4, unstageable in
 
 ## Wound assessment, offloading, and nutrition in treatment
 
-Track wounds weekly (Pressure Ulcer Scale for Healing [PUSH] Tool 3.0 scores 0–17; Bates-Jensen Wound Assessment Tool [BWAT] 13–65). **Reconsider the plan if no healing signs appear within 2 weeks** (revise immediately if worsening). By 60 days, **75%** of stage 2 heal vs **17%** of stage 3–4. Keep patients off wounds: side-to-side for sacrum, high-immersion cushion + brief sits for ischium, **dedicated heel off-loading device (HOLD)** for heels (never pillows—they collapse), side-lying <90° with wedges for trochanters. Stage 1–2: reactive or low-air-loss (LAL) beds; full-thickness: air-fluidized (5.2 vs 1.8 cm²/wk on LAL), LAL, or alternating-air beds.
+Track wounds weekly (Pressure Ulcer Scale for Healing [PUSH] Tool 3.0 scores 0–17; Bates-Jensen Wound Assessment Tool [BWAT] 13–65). **Reconsider the plan if no healing signs appear within 2 weeks** (revise immediately if worsening). By 60 days, **75%** of stage 2 heal vs **17%** of stage 3–4.
+
+Keep patients off wounds: side-to-side for sacrum, high-immersion cushion + brief sits for ischium, **dedicated heel off-loading device (HOLD)** for heels (never pillows—they collapse), side-lying <90° with wedges for trochanters. Stage 1–2: reactive or low-air-loss (LAL) beds; full-thickness: air-fluidized (5.2 vs 1.8 cm²/wk on LAL), LAL, or alternating-air beds.
 
 **Healing nutrition:** **30–35 kcal/kg/day** and **1.3–1.5 g/kg/day protein** orally. Combined oral formulas (arginine, zinc, antioxidants, micronutrients) for **>4 weeks** aid healing; isolated vitamins A/E/C/iron lack benefit without deficiency; **exam traps:** megestrol fails and adds steroid harms, and **enteral tube feeding (gastrostomy or nasogastric) has not consistently improved pressure-injury healing** and often increases aspiration, diarrhea, tube problems, and mortality.
 
@@ -88,7 +98,7 @@ Figure 46-3 (p. 690): how to score a wound by surface area, exudate and tissue t
 
 ## Local wound care: cleansing and moisture-retentive dressings
 
-Cleanse clean granulating beds with **normal saline** (0.9% sodium chloride; low-pressure lavage 28–103 kPa for loose slough; avoid fibroblast-toxic hydrogen peroxide, povidone-iodine, hypochlorite, acetic acid on viable granulation tissue). For dirty/colonized beds, apply hypochlorous acid, 0.25% Dakin's, dilute povidone-iodine, polyhexamethylene biguanide (PHMB), or octenidine for 10–15 min. Randomized controlled trials and comparative studies support moist wound-healing dressings over any form of dry gauze (avoid regular gauze when changes are frequent); moist wound healing allows wounds to re-epithelialize up to **40% faster than wounds left open to air** (p. 693). Semi-occlusive **hydrocolloid and foam dressings** improve Stage 2 pressure-injury healing and are changed every **3–5 days** to let wound fluid gather and support epithelial migration; upgrade absorption if periwound skin macerates.
+Cleanse clean granulating beds with **normal saline** (0.9% sodium chloride; low-pressure lavage 28–103 kPa for loose slough; avoid fibroblast-toxic hydrogen peroxide, povidone-iodine, hypochlorite, acetic acid on viable granulation tissue). For dirty/colonized beds, apply hypochlorous acid, 0.25% Dakin's, dilute povidone-iodine, polyhexamethylene biguanide (PHMB), or octenidine for 10–15 min. <br><br>Randomized controlled trials and comparative studies support moist wound-healing dressings over any form of dry gauze (avoid regular gauze when changes are frequent); moist wound healing allows wounds to re-epithelialize up to **40% faster than wounds left open to air** (p. 693). Semi-occlusive **hydrocolloid and foam dressings** improve Stage 2 pressure-injury healing and are changed every **3–5 days** to let wound fluid gather and support epithelial migration; upgrade absorption if periwound skin macerates.
 
 | Exudate | Dressing class | Role & trap |
 |---|---|---|
@@ -115,7 +125,11 @@ Table 46-2 (p. 693): uses and limits of each dressing type, from films to hydrof
 
 Chronic wounds commonly harbor ≥10⁵ organisms/mL without infection; **biofilms** occupy **60%** of chronic wounds and require initial + maintenance debridement plus topical antimicrobials (cadexomer iodine, honey, silver, PHMB; mupirocin for methicillin-resistant *Staphylococcus aureus* [MRSA]; ground metronidazole for anaerobic odor). Diagnose stage 3/4 infection via **tissue biopsy** (gold standard) or Levine's quantitative swab after cleansing—**never superficial surface swabs**.
 
-**Osteomyelitis** complicates **32%** of stage 4 wounds (polymicrobial: *S. aureus*, Enterobacteriaceae, anaerobes); palpable/visible bone is the strongest clue (check magnetic resonance imaging [MRI] + **bone biopsy** even without fever if new pain, warmth, or high C-reactive protein; treat with surgical debridement + culture-guided antibiotics). Start **systemic antibiotics** for systemic infection such as **sepsis** or **cellulitis** with fever and a raised white-cell count, for **spreading (advancing) cellulitis** even without fever (older adults may not mount one; it also calls for surgical debridement), for **osteomyelitis**, or for endocarditis prophylaxis during debridement in valvular disease. **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover. Oral for methicillin-sensitive staphylococci/streptococci: cephalexin/cefadroxil/dicloxacillin/clindamycin; oral MRSA: clindamycin, amoxicillin with doxycycline, or trimethoprim-sulfamethoxazole (amoxicillin alone misses MRSA); suspected bacteremia: **broad-spectrum** cover of gram-negative rods, gram-positive cocci and anaerobes pending cultures; parenteral empiric: cefazolin, ceftriaxone or clindamycin (vancomycin for MRSA; metronidazole, a carbapenem or a β-lactamase inhibitor for anaerobes).
+**Osteomyelitis** complicates **32%** of stage 4 wounds (polymicrobial: *S. aureus*, Enterobacteriaceae, anaerobes); palpable/visible bone is the strongest clue (check magnetic resonance imaging [MRI] + **bone biopsy** even without fever if new pain, warmth, or high C-reactive protein; treat with surgical debridement + culture-guided antibiotics).
+
+Start **systemic antibiotics** for systemic infection such as **sepsis** or **cellulitis** with fever and a raised white-cell count, for **spreading (advancing) cellulitis** even without fever (older adults may not mount one; it also calls for surgical debridement), for **osteomyelitis**, or for endocarditis prophylaxis during debridement in valvular disease. **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
+
+Oral for methicillin-sensitive staphylococci/streptococci: cephalexin/cefadroxil/dicloxacillin/clindamycin; oral MRSA: clindamycin, amoxicillin with doxycycline, or trimethoprim-sulfamethoxazole (amoxicillin alone misses MRSA); suspected bacteremia: **broad-spectrum** cover of gram-negative rods, gram-positive cocci and anaerobes pending cultures; parenteral empiric: cefazolin, ceftriaxone or clindamycin (vancomycin for MRSA; metronidazole, a carbapenem or a β-lactamase inhibitor for anaerobes).
 
 <p class="section-sources">Sources: <a href="?chapter=46#p693">Hazzard p. 693–695</a>, <a href="?chapter=46#p697">p. 697</a>; <a href="?chapter=46#p696">p. 696</a>; Harrison 22e, pp. 1038, 1054</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3e85381471c86c4427c12e34,mcq-eb47440c5f32121d9311f418,mcq-f43f24aa5483c1c8750901a0">Asked 3x · 2024, 2021, 2020</a></p>
@@ -171,162 +185,6 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–698</a>; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-afc82d0e912ff00e3c80ab3e,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 29x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
-
-## Israeli context
-
-**אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**. **סיעודי־מורכב** <span class="study-source-link">(חוזר 4/2010)</span>: סיעודי/תשוש־נפש קבוע + **לפחות אחד משבעה**: חוסר יציבות רפואית, **פצע דרגה 3–4**, עירוי IV ממושך, בעיה נשימתית מורכבת (טרכאוסטומיה/BiPAP/סקשן יותר מפעם ביום/ניטור חמצון מדי משמרת), דיאליזה קבועה, ממאירות בטיפול אקטיבי, או עירויי דם יותר מפעם בחודש (PEG/קטטר יציב אינם מזכים; שיקום והנשמה ממושכת מוחרגים). ראו [סיווגי אשפוז](?chapter=laws#law-card-placement).
-
-<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/nd153-2019/he/files_circulars_nd_ND153_2019.pdf">חוזר 153/2019</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-13/he/files_circulars_ng_2_3_13.pdf">נוהל 2.3.13</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf">חוזר 4/2010</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf">נוהל 0.2.1</a>.</p>
-
-## Test yourself
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-985fc997b31032490b29395b"><span>2020 Q80</span> Norton risk assessment</a> <a class="study-source-link" href="?chapter=46#p683" aria-label="8e teaching passage, p683">p683</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fd9d0f637d71d1ae1ad4cae6"><span>June 2022 Q92</span> Pressure redistribution</a> <a class="study-source-link" href="?chapter=46#p684" aria-label="8e teaching passage, p684">p684</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dc7ff82449b55e43a32f82c6"><span>September 2024 Q46</span> Offloading the heels</a> <a class="study-source-link" href="?chapter=46#p684" aria-label="exam reference, p684">p684</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fd5c824187f1c0a2dd0dfcf3"><span>2020 Q14</span> Deep tissue injury</a> <a class="study-source-link" href="?chapter=46#p686" aria-label="8e teaching passage, p686">p686</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fb612354b8ab97a21a687655"><span>June 2022 Q98</span> Complex nursing eligibility</a> <a class="study-source-link" href="?chapter=46#p687" aria-label="8e teaching passage, p687">p687</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ea02383bbc4243f1efda6af0"><span>September 2024 Q80</span> Purulent stage 3 wound</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="exam reference, p695">p695</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4b4070c930367032e194dba4"><span>2020 Q67</span> Protein and energy intake</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="8e teaching passage, p692">p692</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f0cf190da9e686f97d19c9b9"><span>December 2021 Q40</span> Wound cleansing</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="8e teaching passage, p693">p693</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-45749d681803996f9d8c2392"><span>June 2022 Q61</span> Protein requirement</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="8e teaching passage, p692">p692</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-06bc1c4a093014e7bcb4f943"><span>May 2024 Q90</span> Calculating protein intake</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="exam reference, p692">p692</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-62e56f371adcced9c24300a2"><span>June 2025 Q75</span> Zinc supplementation</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="exam reference, p692">p692</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eb47440c5f32121d9311f418"><span>December 2021 Q82</span> Infection versus colonization</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="8e teaching passage, p695">p695</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3e85381471c86c4427c12e34"><span>May 2024 Q8</span> Suspected osteomyelitis</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="exam reference, p695">p695</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4bd44c1b63181235607f0841"><span>June 2026 Q7</span> Urgent debridement</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="exam reference, p695">p695</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-db33e5272b5446975d8f55e1"><span>June 2023 Q63</span> Autolytic debridement</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-57e9758f76f4b86d937420c0"><span>June 2025 Q97</span> Tube-feeding complications</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="exam reference, p692">p692</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c2f3239eca775e444df39c25"><span>June 2022 Q25</span> Dressings for a wound with scant exudate</a> <a class="study-source-link" href="?chapter=46#p694">Foam · p694</a> <a class="study-source-link" href="?chapter=46#p696">Enzymatic debridement · p696</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d62027de720f4bc81315d771"><span>June 2023 Q32</span> Macerated wound margins</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="exam reference, p693">p693</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-86d32add6a699a7f5fa6ff43"><span>May 2024 Q21</span> Packing an exudative cavity</a> <a class="study-source-link" href="?chapter=46#p694" aria-label="exam reference, p694">p694</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-38a0f8377b35636e2cfe5319"><span>September 2024 Q53</span> Hydrocolloid selection</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="exam reference, p693">p693</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c42934955cd7ee9c0f7b5a69"><span>June 2025 Q47</span> Hydrofiber selection</a> <a class="study-source-link" href="?chapter=46#p694" aria-label="exam reference, p694">p694</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f43f24aa5483c1c8750901a0"><span>2020 Q4</span> Sepsis from a pressure wound</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="8e teaching passage, p697">p697</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e44f7b9b75a76f17420c999"><span>May 2024 Q97</span> Stable ischemic heel eschar</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-92095288eae48f2eb7420b46"><span>September 2024 Q31</span> When to debride surgically</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-90d840a5077cb2840fbdba04"><span>September 2024 Q67</span> Silver alginate</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="8e teaching passage, p697">p697</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f2767b550997768d287f7738"><span>June 2026 Q67</span> A dressing for wound pain</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="exam reference, p697">p697</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-beb6eeb9a6b97998b481179e"><span>May 2024 Q42</span> Controlling wound odor</a> <a class="study-source-link" href="?chapter=46#p698" aria-label="exam reference, p698">p698</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-bda874582d05d3ff86418724"><span>June 2025 Q21</span> Support surfaces and healing</a> <a class="study-source-link" href="?chapter=46#p698" aria-label="exam reference, p698">p698</a></p>
-
-<details class="study-self-check" data-check-key="46s:recall-1"><summary>What are the overall mortality rates for pressure-injury bacteremia and for nursing home residents whose pressure injury fails to heal within 6 months?</summary>
-
-<strong>48% for bacteremia and 64% if unhealed at 6 months</strong> (vs 11% healed), as septicemia occurs in 40% of injury deaths. (<a href="?chapter=46#p680">p. 680</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-2"><summary>Why can irreversible deep muscle damage occur before the overlying skin breaks down, and how long before breakdown can preclinical edema begin?</summary>
-
-<strong>Muscle is more deformation-sensitive; edema precedes by 2–7 days</strong>, as ischemic muscle irreversibly fails after 2 hours >50% strain (>80% cell rupture). (<a href="?chapter=46#p681">p. 681</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-3"><summary>How much tensile strength does healed full-thickness scar tissue retain compared with native tissue?</summary>
-
-<strong>Only 40% of native tensile strength</strong>, leaving previously healed sites (e.g. prior stage 4 injuries) at persistently increased risk for recurrence. (<a href="?chapter=46#p682">p. 682</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-4"><summary>What is the single most important risk factor for pressure injury, and what nocturnal movement thresholds separated risk in the monitored geriatric study?</summary>
-
-<strong>Severely restricted mobility; 0% (>50 nocturnal movements) vs 90% (≤20/night)</strong>, as immobility is a necessary condition preventing spontaneous pressure offloading. (<a href="?chapter=46#p682">p. 682</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-5"><summary>What were the turning-schedule results in the 942-resident nursing home randomized trial, and what side-lying angle and chair intervals does Hazzard teach?</summary>
-
-<strong>2h (2.5%), 3h (0.6%), 4h (3.1%) were similar; 30° side-lying, hourly chair</strong> (15-min shifts, 90° hip flexion) on high-density foam. (<a href="?chapter=46#p683">p. 683</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-6"><summary>How do reactive and active support surfaces differ, and how should heels be protected for prevention versus an established heel wound?</summary>
-
-<strong>Reactive adapts to load; active cycles air; float vs HOLD</strong> (wounds, not pillows), as protectors cut friction, not pressure. (<a href="?chapter=46#p684">p. 684</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-7"><summary>How do you distinguish Deep Tissue Pressure Injury (DTPI) from Stage 1 and Unstageable pressure injuries, and what precedes DTPI?</summary>
-
-<strong>DTPI is maroon/purple or blood-blistered (48–72h post-pressure)</strong>; Stage 1 excludes purple/maroon, and unstageable is obscured by slough or eschar. (<a href="?chapter=46#p685">p. 685</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-8"><summary>When should you reconsider a pressure-injury treatment plan, and what are the daily calorie and protein targets for healing in Hazzard?</summary>
-
-<strong>Reassess at 2 weeks (immediately if deteriorating)</strong> [<a href="?chapter=46#p689">p. 689</a>]. Give <strong>30–35 kcal/kg and 1.3–1.5 g/kg protein</strong> daily orally [<a href="?chapter=46#p692">p. 692</a>]. Combined arginine, zinc, antioxidant, and micronutrient supplements for >4 weeks aid healing [<a href="?chapter=46#p692">p. 692</a>].
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-9"><summary>What are the major complications of enteral tube feeding in patients with pressure injuries, and what is the role of isolated vitamin or mineral supplements?</summary>
-
-<strong>Weight loss, aspiration, displacement, diarrhea, death; no isolated micronutrients</strong> without deficiency, as tube feeding lacks healing benefit and contaminates wounds. (<a href="?chapter=46#p692">p. 692</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-10"><summary>How should you match moisture-retentive dressings to exudate level and macerated margins, and how fast do moist wounds re-epithelialize?</summary>
-
-<strong>Hydrogels (dry–low), films (minimal), hydrocolloids (low–moderate), alginates/foams/hydrofibers (heavy/macerated); 40% faster</strong> re-epithelialization than open air; avoid alginates on low exudate. (<a href="?chapter=46#p693">p. 693</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-11"><summary>How is infection diagnosed in Stage 3, Stage 4, and unstageable pressure injuries, and how common is osteomyelitis in Stage 4 wounds?</summary>
-
-<strong>Tissue biopsy or Levine quantitative swab; 32% osteomyelitis</strong> in stage 4 wounds; avoid surface swabs, and confirm bone involvement with MRI/bone biopsy. (<a href="?chapter=46#p695">p. 695</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-12"><summary>What percentage of Stage 2 pressure injuries heal within 60 days, compared to Stage 3/4?</summary>
-
-<strong>75% of stage 2 vs only 17% of stage 3/4</strong> heal within 60 days, because full-thickness tissue loss heals far more slowly. (<a href="?chapter=46#p689">p. 689</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-13"><summary>When is surgical or sharp debridement indicated, when is autolytic debridement contraindicated, and what is the rule for stable ischemic heel eschar?</summary>
-
-<strong>Sharp for sepsis, cellulitis, necrosis, undermining; never debride ischemic heel eschar</strong> without inflow; avoid autolytic in infection, tracts, malnutrition, or immunosuppression. (<a href="?chapter=46#p696">p. 696</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-14"><summary>Which topical agents inhibit collagenase during enzymatic debridement, and which topical antiseptics are preferred for full-thickness wounds versus avoided on clean healing wounds?</summary>
-
-<strong>Iodine and silver inhibit collagenase; prefer cadexomer iodine, silver, honey, PHMB</strong>; avoid povidone-iodine, hypochlorite, peroxide, acetic acid (fibroblast toxicity). (<a href="?chapter=46#p696">p. 696</a>)
-
-</details>
-
-<details class="study-self-check" data-check-key="46s:recall-15"><summary>How are pain and offensive odor managed in procedural and palliative pressure-injury care?</summary>
-
-<strong>Moist nonadherent dressings</strong> reduce pain on removal [<a href="?chapter=46#p697">p. 697</a>]. Give <strong>opioids or NSAIDs 30 min before and after painful procedures</strong> (or topical anesthetics/opioids such as EMLA or diamorphine gel) [<a href="?chapter=46#p697">p. 697</a>]. In palliative care, give pain medication 30–40 min before repositioning [<a href="?chapter=46#p698">p. 698</a>]. Treat foul odor with topical metronidazole [<a href="?chapter=46#p698">p. 698</a>]. Use highly absorptive dressings to reduce dressing changes [<a href="?chapter=46#p698">p. 698</a>].
-
-</details>
-
-<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -508,7 +366,7 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | **Selective sharp** | Scalpel, scissors, or curette under local anesthesia, largely sparing viable tissue | Usable on all wound types, including necrotic tissue, suspected biofilm, or delayed healing |
 | **Surgical** | Scalpel, scissors, or curette in the operating room (requires anesthesia clearance) | Extensive necrotic tissue, septic wounds or septic patients, or failure of other debridement methods |
 
-- **Surgical flap reconstruction requirements and outcomes:** Musculocutaneous flaps (such as the **tensor fascia lata flap** for trochanteric PIs) fill deep cavities with vascularized tissue, but available flaps are finite. Preoperative prerequisites include achieving **positive nitrogen balance** when malnutrition drives nonhealing, controlling UTIs/infections and spinal cord **spasticity**, **complete smoking cessation** (nicotine vasoconstriction causes flap necrosis/failure), strong social support, and patient agreement to **2–4 weeks of postoperative bed rest**. Postoperative care uses air-fluidized or low-air-loss beds, strict avoidance of suture-line tension, and occasionally a low-residue/constipating regimen or diverting colostomy for fecal incontinence. In one series (Lee et al.), overall complications were **58.7%** (wound dehiscence commonest at **31.2%**), and PI recurrence was **28.6%**—highest with **high BMI, active smoking, or ischial PIs**.
+- **Surgical flap reconstruction requirements and outcomes:** Musculocutaneous flaps (such as the **tensor fascia lata flap** for trochanteric PIs) fill deep cavities with vascularized tissue, but available flaps are finite. Preoperative prerequisites include achieving **positive nitrogen balance** when malnutrition drives nonhealing, controlling UTIs/infections and spinal cord **spasticity**, **complete smoking cessation** (nicotine vasoconstriction causes flap necrosis/failure), strong social support, and patient agreement to **2–4 weeks of postoperative bed rest**. <br><br>Postoperative care uses air-fluidized or low-air-loss beds, strict avoidance of suture-line tension, and occasionally a low-residue/constipating regimen or diverting colostomy for fecal incontinence. In one series (Lee et al.), overall complications were **58.7%** (wound dehiscence commonest at **31.2%**), and PI recurrence was **28.6%**—highest with **high BMI, active smoking, or ischial PIs**.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 338–339, 341</p>
 
@@ -523,3 +381,159 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 <p class="section-sources">Sources: Ham's 8e, pp. 339, 349, 351</p>
 
 </div>
+
+## Israeli context
+
+**אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**. **סיעודי־מורכב** <span class="study-source-link">(חוזר 4/2010)</span>: סיעודי/תשוש־נפש קבוע + **לפחות אחד משבעה**: חוסר יציבות רפואית, **פצע דרגה 3–4**, עירוי IV ממושך, בעיה נשימתית מורכבת (טרכאוסטומיה/BiPAP/סקשן יותר מפעם ביום/ניטור חמצון מדי משמרת), דיאליזה קבועה, ממאירות בטיפול אקטיבי, או עירויי דם יותר מפעם בחודש (PEG/קטטר יציב אינם מזכים; שיקום והנשמה ממושכת מוחרגים). ראו [סיווגי אשפוז](?chapter=laws#law-card-placement).
+
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/nd153-2019/he/files_circulars_nd_ND153_2019.pdf">חוזר 153/2019</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-13/he/files_circulars_ng_2_3_13.pdf">נוהל 2.3.13</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf">חוזר 4/2010</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf">נוהל 0.2.1</a>.</p>
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-985fc997b31032490b29395b"><span>2020 Q80</span> Norton risk assessment</a> <a class="study-source-link" href="?chapter=46#p683" aria-label="8e teaching passage, p683">p683</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fd9d0f637d71d1ae1ad4cae6"><span>June 2022 Q92</span> Pressure redistribution</a> <a class="study-source-link" href="?chapter=46#p684" aria-label="8e teaching passage, p684">p684</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dc7ff82449b55e43a32f82c6"><span>September 2024 Q46</span> Offloading the heels</a> <a class="study-source-link" href="?chapter=46#p684" aria-label="exam reference, p684">p684</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fd5c824187f1c0a2dd0dfcf3"><span>2020 Q14</span> Deep tissue injury</a> <a class="study-source-link" href="?chapter=46#p686" aria-label="8e teaching passage, p686">p686</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fb612354b8ab97a21a687655"><span>June 2022 Q98</span> Complex nursing eligibility</a> <a class="study-source-link" href="?chapter=46#p687" aria-label="8e teaching passage, p687">p687</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ea02383bbc4243f1efda6af0"><span>September 2024 Q80</span> Purulent stage 3 wound</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="exam reference, p695">p695</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4b4070c930367032e194dba4"><span>2020 Q67</span> Protein and energy intake</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="8e teaching passage, p692">p692</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f0cf190da9e686f97d19c9b9"><span>December 2021 Q40</span> Wound cleansing</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="8e teaching passage, p693">p693</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-45749d681803996f9d8c2392"><span>June 2022 Q61</span> Protein requirement</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="8e teaching passage, p692">p692</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-06bc1c4a093014e7bcb4f943"><span>May 2024 Q90</span> Calculating protein intake</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="exam reference, p692">p692</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-62e56f371adcced9c24300a2"><span>June 2025 Q75</span> Zinc supplementation</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="exam reference, p692">p692</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eb47440c5f32121d9311f418"><span>December 2021 Q82</span> Infection versus colonization</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="8e teaching passage, p695">p695</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3e85381471c86c4427c12e34"><span>May 2024 Q8</span> Suspected osteomyelitis</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="exam reference, p695">p695</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4bd44c1b63181235607f0841"><span>June 2026 Q7</span> Urgent debridement</a> <a class="study-source-link" href="?chapter=46#p695" aria-label="exam reference, p695">p695</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-db33e5272b5446975d8f55e1"><span>June 2023 Q63</span> Autolytic debridement</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-57e9758f76f4b86d937420c0"><span>June 2025 Q97</span> Tube-feeding complications</a> <a class="study-source-link" href="?chapter=46#p692" aria-label="exam reference, p692">p692</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c2f3239eca775e444df39c25"><span>June 2022 Q25</span> Dressings for a wound with scant exudate</a> <a class="study-source-link" href="?chapter=46#p694">Foam · p694</a> <a class="study-source-link" href="?chapter=46#p696">Enzymatic debridement · p696</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d62027de720f4bc81315d771"><span>June 2023 Q32</span> Macerated wound margins</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="exam reference, p693">p693</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-86d32add6a699a7f5fa6ff43"><span>May 2024 Q21</span> Packing an exudative cavity</a> <a class="study-source-link" href="?chapter=46#p694" aria-label="exam reference, p694">p694</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-38a0f8377b35636e2cfe5319"><span>September 2024 Q53</span> Hydrocolloid selection</a> <a class="study-source-link" href="?chapter=46#p693" aria-label="exam reference, p693">p693</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c42934955cd7ee9c0f7b5a69"><span>June 2025 Q47</span> Hydrofiber selection</a> <a class="study-source-link" href="?chapter=46#p694" aria-label="exam reference, p694">p694</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f43f24aa5483c1c8750901a0"><span>2020 Q4</span> Sepsis from a pressure wound</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="8e teaching passage, p697">p697</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e44f7b9b75a76f17420c999"><span>May 2024 Q97</span> Stable ischemic heel eschar</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-92095288eae48f2eb7420b46"><span>September 2024 Q31</span> When to debride surgically</a> <a class="study-source-link" href="?chapter=46#p696" aria-label="exam reference, p696">p696</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-90d840a5077cb2840fbdba04"><span>September 2024 Q67</span> Silver alginate</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="8e teaching passage, p697">p697</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f2767b550997768d287f7738"><span>June 2026 Q67</span> A dressing for wound pain</a> <a class="study-source-link" href="?chapter=46#p697" aria-label="exam reference, p697">p697</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-beb6eeb9a6b97998b481179e"><span>May 2024 Q42</span> Controlling wound odor</a> <a class="study-source-link" href="?chapter=46#p698" aria-label="exam reference, p698">p698</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-bda874582d05d3ff86418724"><span>June 2025 Q21</span> Support surfaces and healing</a> <a class="study-source-link" href="?chapter=46#p698" aria-label="exam reference, p698">p698</a></p>
+
+<details class="study-self-check" data-check-key="46s:recall-1"><summary>What are the overall mortality rates for pressure-injury bacteremia and for nursing home residents whose pressure injury fails to heal within 6 months?</summary>
+
+<strong>48% for bacteremia and 64% if unhealed at 6 months</strong> (vs 11% healed), as septicemia occurs in 40% of injury deaths. (<a href="?chapter=46#p680">p. 680</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-2"><summary>Why can irreversible deep muscle damage occur before the overlying skin breaks down, and how long before breakdown can preclinical edema begin?</summary>
+
+<strong>Muscle is more deformation-sensitive; edema precedes by 2–7 days</strong>, as ischemic muscle irreversibly fails after 2 hours >50% strain (>80% cell rupture). (<a href="?chapter=46#p681">p. 681</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-3"><summary>How much tensile strength does healed full-thickness scar tissue retain compared with native tissue?</summary>
+
+<strong>Only 40% of native tensile strength</strong>, leaving previously healed sites (e.g. prior stage 4 injuries) at persistently increased risk for recurrence. (<a href="?chapter=46#p682">p. 682</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-4"><summary>What is the single most important risk factor for pressure injury, and what nocturnal movement thresholds separated risk in the monitored geriatric study?</summary>
+
+<strong>Severely restricted mobility; 0% (>50 nocturnal movements) vs 90% (≤20/night)</strong>, as immobility is a necessary condition preventing spontaneous pressure offloading. (<a href="?chapter=46#p682">p. 682</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-5"><summary>What were the turning-schedule results in the 942-resident nursing home randomized trial, and what side-lying angle and chair intervals does Hazzard teach?</summary>
+
+<strong>2h (2.5%), 3h (0.6%), 4h (3.1%) were similar; 30° side-lying, hourly chair</strong> (15-min shifts, 90° hip flexion) on high-density foam. (<a href="?chapter=46#p683">p. 683</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-6"><summary>How do reactive and active support surfaces differ, and how should heels be protected for prevention versus an established heel wound?</summary>
+
+<strong>Reactive adapts to load; active cycles air; float vs HOLD</strong> (wounds, not pillows), as protectors cut friction, not pressure. (<a href="?chapter=46#p684">p. 684</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-7"><summary>How do you distinguish Deep Tissue Pressure Injury (DTPI) from Stage 1 and Unstageable pressure injuries, and what precedes DTPI?</summary>
+
+<strong>DTPI is maroon/purple or blood-blistered (48–72h post-pressure)</strong>; Stage 1 excludes purple/maroon, and unstageable is obscured by slough or eschar. (<a href="?chapter=46#p685">p. 685</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-8"><summary>When should you reconsider a pressure-injury treatment plan, and what are the daily calorie and protein targets for healing in Hazzard?</summary>
+
+<strong>Reassess at 2 weeks (immediately if deteriorating)</strong> [<a href="?chapter=46#p689">p. 689</a>]. Give <strong>30–35 kcal/kg and 1.3–1.5 g/kg protein</strong> daily orally [<a href="?chapter=46#p692">p. 692</a>]. Combined arginine, zinc, antioxidant, and micronutrient supplements for >4 weeks aid healing [<a href="?chapter=46#p692">p. 692</a>].
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-9"><summary>What are the major complications of enteral tube feeding in patients with pressure injuries, and what is the role of isolated vitamin or mineral supplements?</summary>
+
+<strong>Weight loss, aspiration, displacement, diarrhea, death; no isolated micronutrients</strong> without deficiency, as tube feeding lacks healing benefit and contaminates wounds. (<a href="?chapter=46#p692">p. 692</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-10"><summary>How should you match moisture-retentive dressings to exudate level and macerated margins, and how fast do moist wounds re-epithelialize?</summary>
+
+<strong>Hydrogels (dry–low), films (minimal), hydrocolloids (low–moderate), alginates/foams/hydrofibers (heavy/macerated); 40% faster</strong> re-epithelialization than open air; avoid alginates on low exudate. (<a href="?chapter=46#p693">p. 693</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-11"><summary>How is infection diagnosed in Stage 3, Stage 4, and unstageable pressure injuries, and how common is osteomyelitis in Stage 4 wounds?</summary>
+
+<strong>Tissue biopsy or Levine quantitative swab; 32% osteomyelitis</strong> in stage 4 wounds; avoid surface swabs, and confirm bone involvement with MRI/bone biopsy. (<a href="?chapter=46#p695">p. 695</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-12"><summary>What percentage of Stage 2 pressure injuries heal within 60 days, compared to Stage 3/4?</summary>
+
+<strong>75% of stage 2 vs only 17% of stage 3/4</strong> heal within 60 days, because full-thickness tissue loss heals far more slowly. (<a href="?chapter=46#p689">p. 689</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-13"><summary>When is surgical or sharp debridement indicated, when is autolytic debridement contraindicated, and what is the rule for stable ischemic heel eschar?</summary>
+
+<strong>Sharp for sepsis, cellulitis, necrosis, undermining; never debride ischemic heel eschar</strong> without inflow; avoid autolytic in infection, tracts, malnutrition, or immunosuppression. (<a href="?chapter=46#p696">p. 696</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-14"><summary>Which topical agents inhibit collagenase during enzymatic debridement, and which topical antiseptics are preferred for full-thickness wounds versus avoided on clean healing wounds?</summary>
+
+<strong>Iodine and silver inhibit collagenase; prefer cadexomer iodine, silver, honey, PHMB</strong>; avoid povidone-iodine, hypochlorite, peroxide, acetic acid (fibroblast toxicity). (<a href="?chapter=46#p696">p. 696</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="46s:recall-15"><summary>How are pain and offensive odor managed in procedural and palliative pressure-injury care?</summary>
+
+<strong>Moist nonadherent dressings</strong> reduce pain on removal [<a href="?chapter=46#p697">p. 697</a>]. Give <strong>opioids or NSAIDs 30 min before and after painful procedures</strong> (or topical anesthetics/opioids such as EMLA or diamorphine gel) [<a href="?chapter=46#p697">p. 697</a>]. In palliative care, give pain medication 30–40 min before repositioning [<a href="?chapter=46#p698">p. 698</a>]. Treat foul odor with topical metronidazole [<a href="?chapter=46#p698">p. 698</a>]. Use highly absorptive dressings to reduce dressing changes [<a href="?chapter=46#p698">p. 698</a>].
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

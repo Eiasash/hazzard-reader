@@ -263,11 +263,60 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a>; Dying Patient Act 2005 (sections 8, 34, 39)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Geriatrics and palliative care integration
+
+<figure><img src="hams8e_ch14_figure-14-1_8c5afe77.webp" alt="Figure 14.1"><figcaption>Domains of specialty palliative care across care settings (Ham's 8e, Fig. 14.1, p. 125)</figcaption></figure>
+
+- **Cross-setting specialty referral triggers:** Beyond hospital-based admission screens, Ham's lists broader triggers for specialty palliative care consultation when existing team resources fall short: refractory symptoms, difficult medical decision-making, patient or family distress, **healthcare team moral distress or burnout**, maladaptive coping (pessimism, high regret, passivity, blaming), family or marital conflict affecting care, severe psychiatric illness in patient or family, limited social supports, death anxiety, spiritual distress (e.g., *"God is punishing me"*), and lack of trust in clinicians.
+- **Framing an early palliative referral:** Introduce specialty palliative care early so it is viewed as an *addition* to the care team rather than "giving up." Anchor the referral to the patient's expressed needs in four steps: (1) name their specific challenges and align the referral as extra support; (2) anticipate and address resistance upfront (*"Some people worry palliative care is only for the end of life or is the same as hospice..."*); (3) clarify its purpose (comfort, stress reduction, quality of life); and (4) outline concrete services (symptom control, psychosocial/spiritual support, decision-making, care coordination).
+- **Scheduled goal reviews and prognostic tools across settings:** Revisit serious-illness values, priorities, and written statements at four key trajectory points—**at diagnosis**, **after major hospitalizations or significant complications**, **at transition to long-term residential care**, and **every 4–5 years**—because what patients consider acceptable independence shifts with age. <br><br>When selecting vulnerable patients for portable life-sustaining treatment orders (POLST/MOLST), Ham's cites a **2-year** surprise-question horizon (vs. Hazzard's 12-month inpatient trigger). Pair the speed of prior functional decline with formal tools when estimating prognosis (**Palliative Performance Index**, **Karnofsky Performance Scale**, **Palliative Prognostic Index**, **ePrognosis**, **GO-FAR**).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 124–126, 128, 132</p>
+
+### Long-term care facilities and hospice
+
+- **Hospice settings, comfort supplies, and escalation to general inpatient (GIP) care:** Hospice can be delivered wherever the patient resides (home, assisted living, nursing home, or inpatient hospice) and supplies needed comfort interventions, including nursing care, medications, oxygen, and durable medical equipment (hospital beds, commodes). If comfort cannot be achieved in the patient's residence (for example, severe refractory pain with loss of oral medication route and caregiver exhaustion), hospice provides escalation to **general inpatient (GIP)** care in a hospital, nursing facility, or inpatient hospice for **intravenous medications and continuous nursing care**.
+- **Introducing a hospice recommendation:** Begin by summarizing the patient's own stated needs and values that fit a comfort-focused plan, then name the service explicitly (*"There's a service that can help with what you have said is important to you—it's called hospice"*). Ask what they have heard about hospice, proactively name common resistance (*"Some people worry that hospice is just for patients who are imminently dying"*), and correct misconceptions.
+
+**Hospice referral checklist (Box 14.5)**
+
+| Care domain | Recommended transition action |
+| --- | --- |
+| **Routine monitoring** | Consider stopping routine laboratory tests, vital signs, and weights |
+| **Medication complexity** | Simplify the overall medical regimen |
+| **Life-prolonging drugs** | Consider discontinuing life-prolonging medications |
+| **Preventive drugs** | Consider discontinuing preventive medications |
+| **Clinic visits & clinicians** | Discontinue unnecessary follow-up appointments and limit the number of involved clinicians |
+| **Tests & procedures** | Discontinue procedures or diagnostic tests that will not increase patient comfort |
+| **Crisis symptom plan** | Start PRN crisis medications, anticipating potential loss of the oral route |
+| **Comfort equipment** | Order a Foley catheter and hospital bed PRN |
+| **Psychosocial & spiritual care** | Consider spiritual care and/or social work referral |
+| **Family support** | Anticipate bereavement challenges |
+
+<p class="section-sources">Sources: Ham's 8e, p. 134</p>
+
+</div>
+
 ## Israeli context
 
-**חוק החולה הנוטה למות, תשס"ו-2005.** החוק הישראלי מגדיר **חולה הנוטה למות** (סעיף 8(א)) כמטופל הסובל מבעיה רפואית חשוכת מרפא שתוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על שישה חודשים**, ו**חולה בשלב סופי** (סעיף 8(ב)) כמי שכשלו בו כמה מערכות חיוניות ותוחלת חייו אינה עולה על **שבועיים**. סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו. החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה. בפרק ה' לחוק, כל אדם **בעל כשרות** (מגיל **17**, המסוגל להביע רצונו ולא הוכרז פסול דין) רשאי לתת **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** לאחר קבלת מידע רפואי. ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** (תוקף, הארכה ורישום במאגר משרד הבריאות — ראו בטבלה לעיל וכן [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
+**חוק החולה הנוטה למות, תשס"ו-2005.** החוק הישראלי מגדיר **חולה הנוטה למות** (סעיף 8(א)) כמטופל הסובל מבעיה רפואית חשוכת מרפא שתוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על שישה חודשים**, ו**חולה בשלב סופי** (סעיף 8(ב)) כמי שכשלו בו כמה מערכות חיוניות ותוחלת חייו אינה עולה על **שבועיים**.
 
-**חוזר מנכ"ל משרד הבריאות 30/2009 ("הפעלת שירות פליאטיבי (הוספיס) בקהילה, בבית חולים כללי ובמוסד סיעודי", 12.7.2009).** החוזר מאמץ רשמית את הגדרת ארגון הבריאות העולמי (WHO) לטיפול פליאטיבי — גישה שניתנת ליישום מוקדם לצד טיפולים מאריכי חיים, ואינה מכוונת להחיש או לדחות מוות. השירות הפליאטיבי מעוגן ב**סל השירותים** (התוספת השנייה לחוק ביטוח בריאות ממלכתי) באחריות **קופות החולים**, המחויבות להפעיל **מערך פליאטיבי ייעודי לבית המטופל הזמין 24 שעות ביממה** (הוספיס בית) ושירותי ייעוץ פליאטיבי בכל מחוז. בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, שירות אמבולטורי (אשפוז יום ומרפאות חוץ) וייעוץ פליאטיבי, עם **צוות ייעודי רב-מקצועי** הכולל לפחות **רופא, אחות, פסיכולוג ועובדת סוציאלית**. גם **מוסדות סיעודיים ושיקומיים** מחויבים להערכת כאב, מענה פיזי ופסיכולוגי, אספקת משככי כאבים כולל אופיואידים ושימוש בשירותי ייעוץ, ובמחלקות לסיעוד מורכב נדרשת הכשרת הצוות בטיפול פליאטיבי. אוכלוסיית היעד (סעיף 6) אינה מוגבלת לחולי סרטן (בכל שלב עם מצוקה גופנית או נפשית ניכרת), אלא כוללת גם אי-ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת, וחולים מחוסרי הכרה.
+סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו. החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה.
+
+בפרק ה' לחוק, כל אדם **בעל כשרות** (מגיל **17**, המסוגל להביע רצונו ולא הוכרז פסול דין) רשאי לתת **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** לאחר קבלת מידע רפואי. ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** (תוקף, הארכה ורישום במאגר משרד הבריאות — ראו בטבלה לעיל וכן [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
+
+**חוזר מנכ"ל משרד הבריאות 30/2009 ("הפעלת שירות פליאטיבי (הוספיס) בקהילה, בבית חולים כללי ובמוסד סיעודי", 12.7.2009).** החוזר מאמץ רשמית את הגדרת ארגון הבריאות העולמי (WHO) לטיפול פליאטיבי — גישה שניתנת ליישום מוקדם לצד טיפולים מאריכי חיים, ואינה מכוונת להחיש או לדחות מוות.
+
+השירות הפליאטיבי מעוגן ב**סל השירותים** (התוספת השנייה לחוק ביטוח בריאות ממלכתי) באחריות **קופות החולים**, המחויבות להפעיל **מערך פליאטיבי ייעודי לבית המטופל הזמין 24 שעות ביממה** (הוספיס בית) ושירותי ייעוץ פליאטיבי בכל מחוז.
+
+בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, שירות אמבולטורי (אשפוז יום ומרפאות חוץ) וייעוץ פליאטיבי, עם **צוות ייעודי רב-מקצועי** הכולל לפחות **רופא, אחות, פסיכולוג ועובדת סוציאלית**. גם **מוסדות סיעודיים ושיקומיים** מחויבים להערכת כאב, מענה פיזי ופסיכולוגי, אספקת משככי כאבים כולל אופיואידים ושימוש בשירותי ייעוץ, ובמחלקות לסיעוד מורכב נדרשת הכשרת הצוות בטיפול פליאטיבי.
+
+אוכלוסיית היעד (סעיף 6) אינה מוגבלת לחולי סרטן (בכל שלב עם מצוקה גופנית או נפשית ניכרת), אלא כוללת גם אי-ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת, וחולים מחוסרי הכרה.
 
 ## Test yourself
 
@@ -364,42 +413,3 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Geriatrics and palliative care integration
-
-<figure><img src="hams8e_ch14_figure-14-1_8c5afe77.webp" alt="Figure 14.1"><figcaption>Domains of specialty palliative care across care settings (Ham's 8e, Fig. 14.1, p. 125)</figcaption></figure>
-
-- **Cross-setting specialty referral triggers:** Beyond hospital-based admission screens, Ham's lists broader triggers for specialty palliative care consultation when existing team resources fall short: refractory symptoms, difficult medical decision-making, patient or family distress, **healthcare team moral distress or burnout**, maladaptive coping (pessimism, high regret, passivity, blaming), family or marital conflict affecting care, severe psychiatric illness in patient or family, limited social supports, death anxiety, spiritual distress (e.g., *"God is punishing me"*), and lack of trust in clinicians.
-- **Framing an early palliative referral:** Introduce specialty palliative care early so it is viewed as an *addition* to the care team rather than "giving up." Anchor the referral to the patient's expressed needs in four steps: (1) name their specific challenges and align the referral as extra support; (2) anticipate and address resistance upfront (*"Some people worry palliative care is only for the end of life or is the same as hospice..."*); (3) clarify its purpose (comfort, stress reduction, quality of life); and (4) outline concrete services (symptom control, psychosocial/spiritual support, decision-making, care coordination).
-- **Scheduled goal reviews and prognostic tools across settings:** Revisit serious-illness values, priorities, and written statements at four key trajectory points—**at diagnosis**, **after major hospitalizations or significant complications**, **at transition to long-term residential care**, and **every 4–5 years**—because what patients consider acceptable independence shifts with age. When selecting vulnerable patients for portable life-sustaining treatment orders (POLST/MOLST), Ham's cites a **2-year** surprise-question horizon (vs. Hazzard's 12-month inpatient trigger). Pair the speed of prior functional decline with formal tools when estimating prognosis (**Palliative Performance Index**, **Karnofsky Performance Scale**, **Palliative Prognostic Index**, **ePrognosis**, **GO-FAR**).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 124–126, 128, 132</p>
-
-### Long-term care facilities and hospice
-
-- **Hospice settings, comfort supplies, and escalation to general inpatient (GIP) care:** Hospice can be delivered wherever the patient resides (home, assisted living, nursing home, or inpatient hospice) and supplies needed comfort interventions, including nursing care, medications, oxygen, and durable medical equipment (hospital beds, commodes). If comfort cannot be achieved in the patient's residence (for example, severe refractory pain with loss of oral medication route and caregiver exhaustion), hospice provides escalation to **general inpatient (GIP)** care in a hospital, nursing facility, or inpatient hospice for **intravenous medications and continuous nursing care**.
-- **Introducing a hospice recommendation:** Begin by summarizing the patient's own stated needs and values that fit a comfort-focused plan, then name the service explicitly (*"There's a service that can help with what you have said is important to you—it's called hospice"*). Ask what they have heard about hospice, proactively name common resistance (*"Some people worry that hospice is just for patients who are imminently dying"*), and correct misconceptions.
-
-**Hospice referral checklist (Box 14.5)**
-
-| Care domain | Recommended transition action |
-| --- | --- |
-| **Routine monitoring** | Consider stopping routine laboratory tests, vital signs, and weights |
-| **Medication complexity** | Simplify the overall medical regimen |
-| **Life-prolonging drugs** | Consider discontinuing life-prolonging medications |
-| **Preventive drugs** | Consider discontinuing preventive medications |
-| **Clinic visits & clinicians** | Discontinue unnecessary follow-up appointments and limit the number of involved clinicians |
-| **Tests & procedures** | Discontinue procedures or diagnostic tests that will not increase patient comfort |
-| **Crisis symptom plan** | Start PRN crisis medications, anticipating potential loss of the oral route |
-| **Comfort equipment** | Order a Foley catheter and hospital bed PRN |
-| **Psychosocial & spiritual care** | Consider spiritual care and/or social work referral |
-| **Family support** | Anticipate bereavement challenges |
-
-<p class="section-sources">Sources: Ham's 8e, p. 134</p>
-
-</div>

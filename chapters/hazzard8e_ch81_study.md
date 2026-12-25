@@ -564,6 +564,117 @@ Figure 81-2 (p. 1248): choosing an inhaler by cognition, teach-back, help at hom
 <p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1264</a>, <a href="?chapter=81#book-table-81-5">Tables 81-5</a>, <a href="?chapter=81#book-table-81-7">81-7</a>, <a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-table-81-11">81-11</a>, <a href="?chapter=81#book-table-81-13">81-13</a>, <a href="?chapter=81#book-table-81-14">81-14</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e53fe32921107e7f9d4490f5,mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc,mcq-d70f2a703a025f91d3f9a0c2,mcq-f94957c688e051f74a5dd7d3,mcq-765f7737231c2578f2a85a38,mcq-8a61d27740b818d564cb66db,mcq-6a3a4989b7a53b19593f44a7,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-26e8f15baa3a145e21c8d533,mcq-ad9a121e09ed2474df94ccb9,mcq-9e6331f91eab9337062372ca,mcq-1d7675d40164e88332093c6a">Asked 14x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Burden, definition, and risk factors
+
+- **Global mortality:** Worldwide, COPD is the **third leading cause of death**, causing **>3 million deaths** in 2019.
+- **Asthma and asthma–COPD overlap in older adults:** Self-reported asthma affects **7.2%** of adults aged >65 years (lifetime prevalence **13.5%**), and older adults have the highest asthma-related mortality—driven by greater airway hyperreactivity, blunted symptom perception, reduced β-agonist responsiveness, improper inhaler technique, and underdiagnosis or misdiagnosis. Older-adult asthma splits into **long-standing childhood-onset atopic asthma (~60%)** and **late-onset asthma (~40%, typically starting after age 40)** linked to obesity, tobacco, and occupational or environmental exposures rather than atopy; overlap with COPD or pulmonary fibrosis often yields a more severe, irreversible phenotype.
+
+**Clinical factors for considering a COPD diagnosis**
+
+| Clinical feature | Key characteristics |
+| --- | --- |
+| **Dyspnea** | Progressive over time, worse with exercise, persistent (daily); described as "increased effort to breathe," "heaviness," "air hunger," or "gasping" |
+| **Chronic cough** | May be intermittent and nonproductive |
+| **Sputum production** | Any pattern of chronic sputum production can indicate COPD |
+| **Risk factors** | Tobacco smoke, occupational dusts and chemicals, home cooking and heating fuel smoke, family history or genetic variant (α1-antitrypsin deficiency) |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 604, 606–607</p>
+
+### Aging physiology, histopathology, and pathogenesis
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Age-related annual lung function decline** | Healthy FEV₁ falls approximately **30 mL/year** | Alveolar lung function declines from the fourth decade at roughly **35–50 mL/year** |
+
+- **Blunted hypercapnic response:** Aging alters airway reactivity and reduces **sensitivity to hypercapnia**, impairing exercise tolerance and delaying patient recognition of obstructive exacerbations.
+- **Normal chest x-ray pitfall:** Because of respiratory muscle weakness and reduced lung compliance, normal older adults without COPD often show **increased lucency and diaphragmatic flattening** on chest radiography—do not overcall emphysema from plain films alone.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 599–600, 602</p>
+
+### Diagnosis, spirometry, and clinical assessment
+
+- **Spirometry feasibility and bronchodilator response:** **10%–20%** of older adults cannot perform valid spirometry (requiring a tight mouthpiece seal and at least a **6-second** forced exhalation) due to cognitive or physical impairment. Ham's defines a significant bronchodilator response as a **≥10%** post-bronchodilator increase in FEV₁ or FVC (normalization of FEV₁/FVC differentiates asthma from COPD). Standard PFTs take **15–30 minutes**; respiratory muscle strength can be evaluated with **MVV, MIP, and MEP**.
+- **Asthma testing nuances:** Because airway hyperresponsiveness rises with age, **methacholine challenge** has **lower specificity** in older adults. **Fractional exhaled nitric oxide (FeNO)** is elevated in atopic asthma and helps monitor therapy—it **decreases with corticosteroids** but is **unchanged by bronchodilators** (published data specifically in adults >65 remain lacking).
+- **COPD–ILD pseudonormalization:** Overlapping COPD and interstitial lung disease (e.g., IPF) can **pseudonormalize lung volumes** on PFT as hyperinflation masks restriction, warranting chest CT when suspected.
+
+**Pulmonary function test differential diagnosis in older adults**
+
+| Condition | Pulmonary evaluation findings |
+| --- | --- |
+| **Asthma** | Obstruction on PFT with bronchodilator response |
+| **COPD** | Obstruction on PFT, diffusion impairment, hyperinflation |
+| **Upper-airway mechanical obstruction** (mass or lymph node) | Obstruction with blunted inspiratory limb of the flow-volume loop |
+| **Vocal cord dysfunction** | Blunted inspiratory limb of the flow-volume loop |
+| **Interstitial lung diseases** | Restriction on PFT, diffusion impairment |
+| **Lung cancer** | Can be normal, or show obstruction, restriction, or diffusion impairment |
+
+**GOLD spirometric severity grades in COPD (FEV₁/FVC <70%)**
+
+| Severity grade | Spirometric threshold |
+| --- | --- |
+| **Mild** | FEV₁ ≥80% predicted |
+| **Moderate** | 50% ≤ FEV₁ <80% predicted |
+| **Severe** | 30% ≤ FEV₁ <50% predicted |
+| **Very severe** | FEV₁ <30% predicted, or FEV₁ <50% predicted with chronic respiratory failure (requiring chronic invasive or noninvasive ventilatory support) |
+
+- *Interpretation note:* Fixed FEV₁/FVC <70% may overdiagnose COPD in older nonsmokers; experts and the Global Lung Initiative favor the age-specific **5th-percentile LLN**, combined with symptom burden and exacerbation history.
+
+<figure><img src="hams8e_ch55_figure-55-4_693bb9be.webp" alt="Figure 55.4"><figcaption>Classification of asthma severity in adolescents and adults, including age-stratified normal FEV1/FVC (Ham's 8e, Fig. 55.4, p. 605)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 600, 602, 604–605, 607, 609</p>
+
+### Stable COPD: inhaler selection and pharmacotherapy
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Handheld device preference for low flow / poor coordination** | Favors **soft-mist inhalers (SMIs)** (40%–60% lung delivery with gentle breath) and notes weak grip impairs pMDIs | Views **MDI with spacer** as a practical first choice over DPIs (which require sufficient respiratory muscle strength) and cautions that combining spacers with SMIs has unestablished orientation and leak risk |
+
+- **Nebulizer practical barrier:** Although nebulizers deliver every inhaled medication class, routine assembly, disassembly, and cleaning between uses can limit independent use in older adults with dementia or impaired fine motor skills.
+- **Additional agents and adverse effects noted in Ham's:** Lists **oxitropium** (SAMA, 7–9 h), **fenoterol** and **terbutaline** (SABAs), and **erdosteine** and **carbocysteine** (mucolytics alongside N-acetylcysteine), and notes **hypercalcemia** among methylxanthine toxicities and **sleep disturbance and headache** with roflumilast.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 605, 608–609</p>
+
+### Vaccination, smoking cessation, oxygen, and ventilation
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Daily LTOT duration** | **≥16 hours/day** (Table 81-11; prose >16 h/day) | Cites NOTT, MRC, and LOTT showing survival benefit requires **≥15 hours/day** in resting hypoxemia (SpO₂ ≤88%) |
+| **Chronic home NIV PaCO₂ cutoff** | **>53 mm Hg** within 4 weeks post-flare, or **≥50 mm Hg** stable daytime | Defines chronic hypercarbic respiratory failure for nocturnal NIV (BPAP-ST, ASV, VAPS) as **PaCO₂ ≥55 mm Hg** |
+| **Pneumococcal and adult vaccines** | **PCV13 followed in 6 to 12 months by PPSV23** after age 65 (no repeat interval stated). | Prints **PCV20 or PCV15** and PPSV23 for age ≥65. Prints PCV20 first, then PPSV23 1 year later if immunocompetent or **8 weeks** if immunocompromised. Notes a second PPSV23 at 5 years if ≥65 and ≥1 year after PCV13. (*Outdated error — in Israel, **PCV20** is recommended for adult pneumococcal vaccination without a routine polysaccharide follow-up dose* <span class="study-source-link">[Ministry of Health Guide 330, May 2025]</span>.) Also adds **RSV** (≥75 yr, and 60–74 at high risk). Recommends **two COVID-19 doses ~4 months apart** at ≥65 yr |
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Home oxygen reassessment and nocturnal O2 timeline (From Ham's 8e, pp. 611–612)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Home oxygen started during an acute hospitalization?
+yes: Reassess continuing oxygen need and patient willingness within 90 days
+no: Review chronic home oxygen or ventilation every 6–12 months for goal alignment; isolated nocturnal O2 shows no 3-year survival or hospitalization benefit</code></pre>
+
+- **Nocturnal and exertional oxygen:** Treating isolated nocturnal desaturation with nocturnal oxygen therapy (NOT) does **not** improve 3-year survival, slow disease progression, or reduce hospitalizations (and adds no long-term outcome gain in OSA/CSA when hypoxia persists despite PAP/NIV, though sleep quality may improve). Isolated exertional oxygen may improve physical activity and quality of life without reducing mortality.
+- **Portable oxygen delivery systems:** **Compressed cylinders** provide reliable flow up to **6 L/min** but are heavy and deplete rapidly above **3 L/min**; **liquid oxygen** is lighter and sustains 3 L/min longer but is expensive and harder to obtain; **portable oxygen concentrators (POCs)** are light but have limited batteries, lower flow, and variable pulse settings (setting "1" does **not** necessarily deliver 1 L/min and varies by device).
+- **Home high-flow oxygen and chronic NIV:** Post-discharge home **high-flow oxygen therapy (HFOT)**, though costly and limited in availability, reduces hospitalizations and improves quality of life in bronchiectasis and hypoxic COPD (likely with greater benefit when hypercapnia coexists). Nocturnal **NIV** (BPAP-ST, ASV, or VAPS) reduces mortality and improves quality of life in chronic hypercarbic respiratory failure from COPD, obesity hypoventilation syndrome, and neuromuscular disease; coordinate with pulmonary/sleep specialists and consider palliative medicine input.
+- **Smoking cessation and vaping:** Uses a **three-step model** (Ask, Advise and offer pharmacotherapy/behavioral support, Connect to post-visit support). **"Cold turkey"** quitting may outperform gradual reduction, yet 6-month abstinence is only **22%**; even multimodal therapy succeeds in roughly **1 in 4** quit attempts, making repeated offers essential. Although older adults may view **vaping** as safer or less stigmatizing, robust older-adult trials are lacking and reports of **acute lung injury** mean clinicians should **not recommend** vaping for smoking cessation.
+- **Influenza vaccine nuance:** Annual influenza vaccination lowers influenza infection by roughly **50%**; patients with prior severe allergic reactions may still be able to receive vaccination in supervised settings after clinician review.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 607, 611–613 · <a href="?chapter=11#p165">Hazzard p. 165</a> · June 2023 exam Q85 (official answer: one-time PCV13 and Pneumovax, no 5-year repeat; Hazzard gives no repeat interval)</p>
+
+### Acute COPD exacerbations
+
+- **Post-exacerbation cardiovascular risk:** Hospitalization for an acute COPD exacerbation is associated with increased **cardiovascular events for up to 1 year** afterward.
+- **Escalation and acute oxygen target:** Outpatient nonresponders developing **respiratory rate ≥25/min** or increased work of breathing and fatigue need emergency department or inpatient evaluation. Target acute supplemental oxygen to **SpO₂ 88%–92%**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 606–607</p>
+
+</div>
+
 ## Israeli context
 
 <div lang="he" dir="rtl">
@@ -682,114 +793,3 @@ Past-exam questions linked to this chapter (14):
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Burden, definition, and risk factors
-
-- **Global mortality:** Worldwide, COPD is the **third leading cause of death**, causing **>3 million deaths** in 2019.
-- **Asthma and asthma–COPD overlap in older adults:** Self-reported asthma affects **7.2%** of adults aged >65 years (lifetime prevalence **13.5%**), and older adults have the highest asthma-related mortality—driven by greater airway hyperreactivity, blunted symptom perception, reduced β-agonist responsiveness, improper inhaler technique, and underdiagnosis or misdiagnosis. Older-adult asthma splits into **long-standing childhood-onset atopic asthma (~60%)** and **late-onset asthma (~40%, typically starting after age 40)** linked to obesity, tobacco, and occupational or environmental exposures rather than atopy; overlap with COPD or pulmonary fibrosis often yields a more severe, irreversible phenotype.
-
-**Clinical factors for considering a COPD diagnosis**
-
-| Clinical feature | Key characteristics |
-| --- | --- |
-| **Dyspnea** | Progressive over time, worse with exercise, persistent (daily); described as "increased effort to breathe," "heaviness," "air hunger," or "gasping" |
-| **Chronic cough** | May be intermittent and nonproductive |
-| **Sputum production** | Any pattern of chronic sputum production can indicate COPD |
-| **Risk factors** | Tobacco smoke, occupational dusts and chemicals, home cooking and heating fuel smoke, family history or genetic variant (α1-antitrypsin deficiency) |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 604, 606–607</p>
-
-### Aging physiology, histopathology, and pathogenesis
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Age-related annual lung function decline** | Healthy FEV₁ falls approximately **30 mL/year** | Alveolar lung function declines from the fourth decade at roughly **35–50 mL/year** |
-
-- **Blunted hypercapnic response:** Aging alters airway reactivity and reduces **sensitivity to hypercapnia**, impairing exercise tolerance and delaying patient recognition of obstructive exacerbations.
-- **Normal chest x-ray pitfall:** Because of respiratory muscle weakness and reduced lung compliance, normal older adults without COPD often show **increased lucency and diaphragmatic flattening** on chest radiography—do not overcall emphysema from plain films alone.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 599–600, 602</p>
-
-### Diagnosis, spirometry, and clinical assessment
-
-- **Spirometry feasibility and bronchodilator response:** **10%–20%** of older adults cannot perform valid spirometry (requiring a tight mouthpiece seal and at least a **6-second** forced exhalation) due to cognitive or physical impairment. Ham's defines a significant bronchodilator response as a **≥10%** post-bronchodilator increase in FEV₁ or FVC (normalization of FEV₁/FVC differentiates asthma from COPD). Standard PFTs take **15–30 minutes**; respiratory muscle strength can be evaluated with **MVV, MIP, and MEP**.
-- **Asthma testing nuances:** Because airway hyperresponsiveness rises with age, **methacholine challenge** has **lower specificity** in older adults. **Fractional exhaled nitric oxide (FeNO)** is elevated in atopic asthma and helps monitor therapy—it **decreases with corticosteroids** but is **unchanged by bronchodilators** (published data specifically in adults >65 remain lacking).
-- **COPD–ILD pseudonormalization:** Overlapping COPD and interstitial lung disease (e.g., IPF) can **pseudonormalize lung volumes** on PFT as hyperinflation masks restriction, warranting chest CT when suspected.
-
-**Pulmonary function test differential diagnosis in older adults**
-
-| Condition | Pulmonary evaluation findings |
-| --- | --- |
-| **Asthma** | Obstruction on PFT with bronchodilator response |
-| **COPD** | Obstruction on PFT, diffusion impairment, hyperinflation |
-| **Upper-airway mechanical obstruction** (mass or lymph node) | Obstruction with blunted inspiratory limb of the flow-volume loop |
-| **Vocal cord dysfunction** | Blunted inspiratory limb of the flow-volume loop |
-| **Interstitial lung diseases** | Restriction on PFT, diffusion impairment |
-| **Lung cancer** | Can be normal, or show obstruction, restriction, or diffusion impairment |
-
-**GOLD spirometric severity grades in COPD (FEV₁/FVC <70%)**
-
-| Severity grade | Spirometric threshold |
-| --- | --- |
-| **Mild** | FEV₁ ≥80% predicted |
-| **Moderate** | 50% ≤ FEV₁ <80% predicted |
-| **Severe** | 30% ≤ FEV₁ <50% predicted |
-| **Very severe** | FEV₁ <30% predicted, or FEV₁ <50% predicted with chronic respiratory failure (requiring chronic invasive or noninvasive ventilatory support) |
-
-- *Interpretation note:* Fixed FEV₁/FVC <70% may overdiagnose COPD in older nonsmokers; experts and the Global Lung Initiative favor the age-specific **5th-percentile LLN**, combined with symptom burden and exacerbation history.
-
-<figure><img src="hams8e_ch55_figure-55-4_693bb9be.webp" alt="Figure 55.4"><figcaption>Classification of asthma severity in adolescents and adults, including age-stratified normal FEV1/FVC (Ham's 8e, Fig. 55.4, p. 605)</figcaption></figure>
-
-<p class="section-sources">Sources: Ham's 8e, pp. 600, 602, 604–605, 607, 609</p>
-
-### Stable COPD: inhaler selection and pharmacotherapy
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Handheld device preference for low flow / poor coordination** | Favors **soft-mist inhalers (SMIs)** (40%–60% lung delivery with gentle breath) and notes weak grip impairs pMDIs | Views **MDI with spacer** as a practical first choice over DPIs (which require sufficient respiratory muscle strength) and cautions that combining spacers with SMIs has unestablished orientation and leak risk |
-
-- **Nebulizer practical barrier:** Although nebulizers deliver every inhaled medication class, routine assembly, disassembly, and cleaning between uses can limit independent use in older adults with dementia or impaired fine motor skills.
-- **Additional agents and adverse effects noted in Ham's:** Lists **oxitropium** (SAMA, 7–9 h), **fenoterol** and **terbutaline** (SABAs), and **erdosteine** and **carbocysteine** (mucolytics alongside N-acetylcysteine), and notes **hypercalcemia** among methylxanthine toxicities and **sleep disturbance and headache** with roflumilast.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 605, 608–609</p>
-
-### Vaccination, smoking cessation, oxygen, and ventilation
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Daily LTOT duration** | **≥16 hours/day** (Table 81-11; prose >16 h/day) | Cites NOTT, MRC, and LOTT showing survival benefit requires **≥15 hours/day** in resting hypoxemia (SpO₂ ≤88%) |
-| **Chronic home NIV PaCO₂ cutoff** | **>53 mm Hg** within 4 weeks post-flare, or **≥50 mm Hg** stable daytime | Defines chronic hypercarbic respiratory failure for nocturnal NIV (BPAP-ST, ASV, VAPS) as **PaCO₂ ≥55 mm Hg** |
-| **Pneumococcal and adult vaccines** | **PCV13 followed in 6 to 12 months by PPSV23** after age 65 (no repeat interval stated). | Prints **PCV20 or PCV15** and PPSV23 for age ≥65. Prints PCV20 first, then PPSV23 1 year later if immunocompetent or **8 weeks** if immunocompromised. Notes a second PPSV23 at 5 years if ≥65 and ≥1 year after PCV13. (*Outdated error — in Israel, **PCV20** is recommended for adult pneumococcal vaccination without a routine polysaccharide follow-up dose* <span class="study-source-link">[Ministry of Health Guide 330, May 2025]</span>.) Also adds **RSV** (≥75 yr, and 60–74 at high risk). Recommends **two COVID-19 doses ~4 months apart** at ≥65 yr |
-
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Home oxygen reassessment and nocturnal O2 timeline (From Ham's 8e, pp. 611–612)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Home oxygen started during an acute hospitalization?
-yes: Reassess continuing oxygen need and patient willingness within 90 days
-no: Review chronic home oxygen or ventilation every 6–12 months for goal alignment; isolated nocturnal O2 shows no 3-year survival or hospitalization benefit</code></pre>
-
-- **Nocturnal and exertional oxygen:** Treating isolated nocturnal desaturation with nocturnal oxygen therapy (NOT) does **not** improve 3-year survival, slow disease progression, or reduce hospitalizations (and adds no long-term outcome gain in OSA/CSA when hypoxia persists despite PAP/NIV, though sleep quality may improve). Isolated exertional oxygen may improve physical activity and quality of life without reducing mortality.
-- **Portable oxygen delivery systems:** **Compressed cylinders** provide reliable flow up to **6 L/min** but are heavy and deplete rapidly above **3 L/min**; **liquid oxygen** is lighter and sustains 3 L/min longer but is expensive and harder to obtain; **portable oxygen concentrators (POCs)** are light but have limited batteries, lower flow, and variable pulse settings (setting "1" does **not** necessarily deliver 1 L/min and varies by device).
-- **Home high-flow oxygen and chronic NIV:** Post-discharge home **high-flow oxygen therapy (HFOT)**, though costly and limited in availability, reduces hospitalizations and improves quality of life in bronchiectasis and hypoxic COPD (likely with greater benefit when hypercapnia coexists). Nocturnal **NIV** (BPAP-ST, ASV, or VAPS) reduces mortality and improves quality of life in chronic hypercarbic respiratory failure from COPD, obesity hypoventilation syndrome, and neuromuscular disease; coordinate with pulmonary/sleep specialists and consider palliative medicine input.
-- **Smoking cessation and vaping:** Uses a **three-step model** (Ask, Advise and offer pharmacotherapy/behavioral support, Connect to post-visit support). **"Cold turkey"** quitting may outperform gradual reduction, yet 6-month abstinence is only **22%**; even multimodal therapy succeeds in roughly **1 in 4** quit attempts, making repeated offers essential. Although older adults may view **vaping** as safer or less stigmatizing, robust older-adult trials are lacking and reports of **acute lung injury** mean clinicians should **not recommend** vaping for smoking cessation.
-- **Influenza vaccine nuance:** Annual influenza vaccination lowers influenza infection by roughly **50%**; patients with prior severe allergic reactions may still be able to receive vaccination in supervised settings after clinician review.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 607, 611–613 · <a href="?chapter=11#p165">Hazzard p. 165</a> · June 2023 exam Q85 (official answer: one-time PCV13 and Pneumovax, no 5-year repeat; Hazzard gives no repeat interval)</p>
-
-### Acute COPD exacerbations
-
-- **Post-exacerbation cardiovascular risk:** Hospitalization for an acute COPD exacerbation is associated with increased **cardiovascular events for up to 1 year** afterward.
-- **Escalation and acute oxygen target:** Outpatient nonresponders developing **respiratory rate ≥25/min** or increased work of breathing and fatigue need emergency department or inpatient evaluation. Target acute supplemental oxygen to **SpO₂ 88%–92%**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 606–607</p>
-
-</div>

@@ -292,6 +292,85 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a>; <a href="?chapter=10#p151">Ch. 10 pp. 151–152</a>; <a href="?chapter=83#p1296">Ch. 83 p. 1296</a>; Dying Patient Act 2005, ss. 3, 8, 34, 39; Traffic Ordinance s. 12B / MoH Circular 6/2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c96af8d727732c9078673e23,mcq-3cb7ddba4d5a84d56620fbae,mcq-48a5d49ae2033ae5ac32e7a1,mcq-b548e0a478043a7ca7d21e89,mcq-77439aa8a979ace4bbc4db8e,mcq-7bd5c333fb742a1192c41f33,mcq-da1e76694d63f5b833729f75,mcq-494727bd6d0b833fa37bea32">Asked 8x · 2025, 2024, 2023, 2022, 2020</a></p>
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Ethical dilemmas, decisional capacity, and frameworks
+
+- **Complementary ethical lenses and geriatric principles:** Beyond principlism (autonomy, beneficence, nonmaleficence, justice), Ham's highlights **narrative ethics** (centering on the patient's life story, asking whose voices are heard or missing, and pairing well with cultural humility), **ethics of care** (emphasizing caring relationships and responsibilities rather than abstract rights, including how a surrogate's relationship shapes decision-making), and **casuistry** (justifying action by systematically comparing case details to a paradigm case). <br><br>Geriatric care also invokes **respect for persons** (honoring dignity and known values even when capacity is lost), **authenticity** (choosing a lifestyle consistent with one's values, beliefs, and habits), and **community** (balancing individual and communal needs in assisted living and nursing homes).
+
+<figure><img src="hams8e_ch05_figure-5-1_8b27f0fb.webp" alt="Figure 5.1"><figcaption>Jonsen four-topics grid for clinical ethical analysis (Ham's 8e, Fig. 5.1, p. 35)</figcaption></figure>
+
+- **Conflict resolution, root-cause analysis, and institutional ethics committees:** An ethical conflict may have **more than one ethically justifiable solution**. After resolving a case, perform a **root-cause analysis** to improve communication, protocols, and workflows so similar conflicts are prevented. Institutional ethics committees serve three core functions—**ethics consultation** (accessible to anyone involved in the patient's care), **education**, and **policy development and review**—and benefit from geriatrician input on prognosis, functional outcomes, and family dynamics.
+- **Informed consent — disclosure and voluntariness:** Informed consent requires **information exchange**, **voluntariness**, and **decisional capacity**. Beyond legal disclosure benchmarks (reasonable-clinician vs. reasonable-patient standards), the ethical goal is sharing what the *individual patient* needs to align choices with their values, including alternatives and the status quo. Protect **voluntariness** from both subtle family coercion and patient fear of **clinician abandonment** if they decline recommended treatment; make it a **routine practice** to speak with older adults alone so privacy does not trigger case-by-case family conflict.
+- **Sliding-scale capacity and assessment nuances:** Capacity is held to a **sliding scale**—higher-risk or more complex decisions require a higher threshold (for example, a patient with dementia lacking capacity for a lower-extremity vascular procedure may still retain capacity to appoint a healthcare agent). Expressing a choice alone is insufficient, and declining to choose when understanding, appreciation, and reasoning are intact may simply reflect endorsing the status quo. Neither dementia nor depression alone establishes incapacity; involve **psychiatry** when psychiatric illness or intellectual disability impairs capacity.
+
+**Model questions for assessing decision-making capacity (Box 5.1)**
+
+| Capacity element | Model assessment question |
+| --- | --- |
+| **Ability to choose** | 1. Have you decided on the treatment options we discussed? |
+| **Ability to understand** | 2. Please tell me in your own words what I have told you about your condition, the recommended test/treatment, its benefits and risks, alternative options (with their benefits and risks), and no treatment at all. |
+| **Ability to understand** | 3. In your own words, how likely do you think it is that [X] will happen with this treatment? |
+| **Ability to understand** | 4. What do you think will happen if you decide not to have treatment? |
+| **Ability to appreciate** | 5. What do you believe is wrong with your health now? |
+| **Ability to appreciate** | 6. Do you believe it is possible that this treatment or diagnostic test could benefit you? |
+| **Ability to appreciate** | 7. Do you believe it is possible that this treatment or diagnostic test could harm you? |
+| **Ability to appreciate** | 8. We talked about other possible treatments for you—can you tell me, in your own words, what they are? |
+| **Ability to appreciate** | 9. What do you believe would happen to you if you decided not to have this treatment or diagnostic test? |
+| **Ability to reason** | 10. Tell me how you reached the decision to have (or not have) the treatment or diagnostic test? |
+| **Ability to reason** | 11. What things were important to you in making the decision you did? |
+| **Ability to reason** | 12. How would you balance those things? |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 32–37, 41</p>
+
+### Moral distress and moral residue
+
+- **Virtue ethics lens:** **Virtue ethics**—evaluating action through clinician virtues such as compassion, integrity, trustworthiness, competence, and humility—is particularly useful for exploring clinician **moral distress** when institutional or clinical barriers prevent acting according to professional virtues.
+- **Staff distress over withholding food and fluids:** In institutional settings, withholding nutrition or hydration (for example, under a VSED advance directive) can provoke strong **moral distress or moral injury** among caregiving staff, warranting structured ethical deliberation.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 33, 41</p>
+
+### Truthful disclosure and breaking bad news
+
+- **Historical shift in diagnostic disclosure:** Physician willingness to disclose a cancer diagnosis shifted dramatically from 10% in 1961 (90% nondisclosure) to **97%** in 1979, mirroring the modern shift toward truthful dementia disclosure.
+- **Ethical duty to disclose medical errors:** Preventable errors (errors of execution or planning, whether or not they cause an adverse event) occur more often in older adults—especially in nursing homes—due to complexity and polypharmacy. Open disclosure is an ethical obligation supporting respect, autonomy, and trust (with some evidence that transparent disclosure may also reduce liability payments). <br><br>Under AMA guidance, clinicians involved in an error should: (1) disclose the error, explain actual or potential harm, and share information needed for future care decisions; (2) acknowledge the error and express compassionate professional concern; (3) explain actions taken to prevent recurrence (without speculating on unproven causes); and (4) ensure continuity of care, including facilitating care transfer if trust is lost.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 32, 40</p>
+
+### Decision-making in chronic and advanced illness
+
+- **Proxy directives versus treatment directives (living wills):** Distinguish **proxy directives** (appointing a healthcare agent) from **treatment directives (living wills)**, which only cover specified states (e.g., permanent unconsciousness, terminal illness) and always require interpretation under current clinical circumstances. Mounting evidence indicates that **treatment directives alone may not increase goal-concordant care**; prioritize ongoing shared decision-making initiated during **stable health** (such as during a comprehensive geriatric assessment) rather than waiting for acute illness.
+- **Supporting surrogate decision-makers:** Many surrogates feel unsure of their role and want clearer guidance on role expectations, patient values, and prognosis. Support them by coaching them on their role, exploring their experience, and **designating one skilled clinician communicator** to lead shared decision-making and synthesize clinical updates.
+- **Potentially inappropriate treatment and futility categories:** Prefer **"potentially inappropriate treatment"** over "futile" (which can be misheard as dismissing the patient). Traditional categories separate **physiologic futility** (cannot achieve the physiologic goal—should not be offered), **quantitative/probabilistic futility** (very unlikely to work; one proposed benchmark is failing in the past **100 cases**, though clinicians lack consensus on numeric cutoffs), and **qualitative/goal-oriented futility** (achieves a physiologic goal, but stakeholders disagree whether the outcome is worthwhile). <br><br>Always clarify *"Futile to accomplish what goal?"*—for instance, hip fracture repair in a bedridden patient with advanced dementia may be futile for ambulation yet worthwhile for **pain control**.
+- **DNAR, DNI, and POLST orders:** Because resuscitation defaults to "attempt" without an order, discuss preferences proactively—ideally *after* clarifying broader care goals. Distinguish **DNAR** (cardiac arrest) from **DNI** (intubation for non-arrest respiratory distress), reassure patients and surrogates that DNAR does **not** restrict other treatments, and individualize survival estimates based on overall prognosis and likely arrest cause. <br><br>**Portable Orders for Life-Sustaining Treatment (POLST)** translate goals into actionable orders across all settings (CPR, ventilation, antibiotics, fluids, nutrition) solely for patients with **serious or life-limiting illness** (consented by patient or surrogate); a clinician familiar with the patient's condition and prognosis should complete the form and **review it periodically and whenever clinical status changes**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 37–40</p>
+
+### Managing refractory suffering near the end of life
+
+- **VSED by advance directive and sliding-scale capacity:** When a patient with a VSED advance directive loses capacity and later requests food or water, applying **sliding-scale capacity** implies a **low threshold**—simply demonstrating willingness to eat and drink again—which supports honoring the contemporaneous choice to accept nutrition and fluids despite the earlier directive.
+- **Palliative care prerequisite in aid-in-dying debates:** Regardless of legal rules or individual views on medical aid in dying (MAID), a central ethical concern is that inadequate access to palliative care may leave patients perceiving aid in dying as their only relief—making high-quality symptom and suffering management universally indispensable.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 40–41</p>
+
+### Balancing autonomy with safety: driving, firearms, and long-term care
+
+- **Limits of self-report and clinical screening in driving:** In suspected dementia, patient **self-report is unreliable** due to denial and impaired insight (calling autonomous safety judgment into question), yet evidence also suggests that **routine clinical assessment alone may be inadequate** to accurately identify hazardous drivers—making family engagement and formal assessment or reporting essential to protect both patient and public.
+- **Emerging ethical frontiers (genetics, telehealth, wearables, and AI):** Geriatric ethics increasingly confronts (1) **genetic testing** (diagnostic, risk prediction, pharmacogenomics—including debates over disclosing Alzheimer genetic risk without effective prevention and returning research risks), (2) **wearables and telehealth** (balancing expanded access for impaired older adults against third-party data privacy, confidentiality, consent, fidelity, and commercial conflicts of interest), and (3) **artificial intelligence and machine learning** (requiring rigorous validation for safety and effectiveness, data-privacy protections, and vigilance against training-dataset bias that could exclude disadvantaged groups under respect for persons and justice).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 41–42</p>
+
+### Resource allocation and ageism
+
+- **Dimensions of distributive justice and role of age:** Distributive justice encompasses both **access** (whether entitled individuals can obtain resources) and **allocation** (how scarce, costly, or labor-intensive resources are distributed), requiring consistent policies so similar cases are treated similarly. While **chronological age alone** rarely justifies deeming an intervention potentially inappropriate, age may legitimately be factored into individualized estimates of **risk and longevity**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 33, 39</p>
+
+</div>
+
 ## Israeli context
 
 ### Israel Ad Hoc COVID-19 Committee Guidelines for Older Persons (2020) — not from Hazzard
@@ -316,21 +395,51 @@ An arm's-length **hospital triage team**—ideally an intensivist, geriatrician,
 - Dying Patient Law (2005): dying patient **6 months or less** (section 8(א)); final stage = failure of several vital systems + **2 weeks or less** (section 8(ב)); capable age **17 years and older** (section 3); directives and POA valid **5 years** (sections 34, 39); continuous treatment withdrawal prohibited, cyclic non-renewal and ICD shock deactivation permitted (section 21; IMA 2020). *Asked June 2022, June 2023, June 2025.*
 - Temporary decision-maker (Amendment 16, 2024): valid **6 months** for urgent non-emergency care with capacity re-checked before every treatment; **excluded** from Dying Patient Law matters (section 57).
 
-<p dir="rtl"><strong>חוק החולה הנוטה למות, התשס״ו–2005 — הגדרות וסמכות הרופא האחראי (סעיפים 2–3, 6–8).</strong> בקביעת הטיפול הרפואי בחולה הנוטה למות, מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים (סעיף 2). <strong>חולה הנוטה למות</strong> (סעיף 8(א)) הוא מי שסובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול רפואי, אינה עולה על <strong>שישה חודשים</strong>. <strong>חולה בשלב סופי</strong> (סעיף 8(ב)) הוא חולה הנוטה למות שכשלו כמה מערכות חיוניות בגופו ותוחלת חייו, אף עם טיפול, אינה עולה על <strong>שבועיים</strong>. הסמכות לקבוע מעמד זה נתונה ל<strong>רופא האחראי</strong> (סעיף 3): באשפוז — <strong>מנהל המחלקה או היחידה</strong> האחראית לטיפול, או <strong>רופא מומחה שמינה</strong> מנהל המוסד, המחלקה או היחידה; בקהילה — <strong>הרופא המחוזי</strong> של קופת החולים או רופא שמינה. הקביעה נעשית לאחר התייעצות עם המומחים המטפלים ובמידת האפשר עם הרופא האישי (סעיף 8(ג)). <strong>בעל כשרות</strong> לפי החוק (סעיפים 3, 6–7) הוא מי שמלאו לו <strong>17 שנים</strong>, מסוגל להביע רצונו, לא הוכרז פסול דין, ולא הוצא מחזקת הכשרות בהחלטה רפואית מנומקת ומתועדת של הרופא האחראי לאחר התייעצות. <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 2–3, 6–8</a>.</p>
+<p dir="rtl"><strong>חוק החולה הנוטה למות, התשס״ו–2005 — הגדרות וסמכות הרופא האחראי (סעיפים 2–3, 6–8).</strong> בקביעת הטיפול הרפואי בחולה הנוטה למות, מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים (סעיף 2). <strong>חולה הנוטה למות</strong> (סעיף 8(א)) הוא מי שסובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול רפואי, אינה עולה על <strong>שישה חודשים</strong>. <strong>חולה בשלב סופי</strong> (סעיף 8(ב)) הוא חולה הנוטה למות שכשלו כמה מערכות חיוניות בגופו ותוחלת חייו, אף עם טיפול, אינה עולה על <strong>שבועיים</strong>.</p>
 
-<p dir="rtl"><strong>חזקת הרצון לחיות ובירור רצון חסר כשרות (סעיפים 4–5, 9, 34–36, 39, 42, 57).</strong> חזקה שאדם רוצה להוסיף לחיות אלא אם הוכח אחרת מעבר לכל ספק סביר (סעיף 4). בחולה הנוטה למות שאינו בעל כשרות שמלאו לו 17, חובה לבדוק במאגר המידע אם הופקדו הנחיות או ייפוי כוח (סעיף 9), ורצונו נקבע בסדר מדרגי מחייב (סעיף 5(ב)–(ג)): (1) <strong>הנחיות רפואיות מקדימות בתוקף</strong> (תוקף <strong>5 שנים</strong>, ניתנות להארכה לתקופות נוספות של עד 5 שנים, סעיף 34(א); הנחיות פגות תוקף אינן מחייבות אך הרופא האחראי חייב לעיין בהן ורשאי להתחשב בהן, סעיף 34(ב); אי־מתן הנחיות אינו מעיד על רצון לכאן או לכאן, סעיף 36); (2) <strong>החלטת מיופה כוח</strong> לפי החוק (תוקף עד 5 שנים, סעיף 39; בסתירה מול הנחיות ללא הוראה אחרת, ההנחיה עדיפה אלא אם ייפוי הכוח ניתן תקופה משמעותית אחריה ואז הוועדה המוסדית מכריעה, סעיף 42(ג)); (3) <strong>החלטת ועדה מוסדית או ארצית</strong>; (4) בהיעדר כל אלה — <strong>החלטת הרופא האחראי</strong> בהתחשב תחילה ב<strong>הצהרה מפורשת של ״אדם קרוב״</strong> (קרבה משפחתית או רגשית ומסירות, והיכרות טובה על יסוד קשר רצוף ומתמשך, סעיף 3) שהחולה אינו רוצה להוסיף לחיות, ובהיעדר הצהרה — בעמדת <strong>אפוטרופוס שהוא אדם קרוב</strong>. כשאין עדות ברורה מכריעה הוועדה המוסדית (סעיף 35). סעיף <strong>57</strong> קובע כי <strong>אפוטרופוס ממונה או מקבל החלטות זמני לפי חוק זכויות החולה אינם מוסמכים לייצג</strong> בענייני חוק החולה הנוטה למות (למעט הסייגים המנויים בחוק). <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 3–5, 9, 34–36, 39, 42, 57</a>.</p>
+<p dir="rtl">הסמכות לקבוע מעמד זה נתונה ל<strong>רופא האחראי</strong> (סעיף 3): באשפוז — <strong>מנהל המחלקה או היחידה</strong> האחראית לטיפול, או <strong>רופא מומחה שמינה</strong> מנהל המוסד, המחלקה או היחידה; בקהילה — <strong>הרופא המחוזי</strong> של קופת החולים או רופא שמינה. הקביעה נעשית לאחר התייעצות עם המומחים המטפלים ובמידת האפשר עם הרופא האישי (סעיף 8(ג)).</p>
 
-<p dir="rtl"><strong>הימנעות מטיפול, מצבי חירום, טיפול רציף מול מחזורי וטיפול מקל (סעיפים 15–23; הר״י 2020).</strong> <strong>בעל כשרות</strong> שאינו רוצה בהארכת חיים (סעיף 15): מכבדים רצונו להימנע מטיפול, אך עושים מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (אף מלאכותית), טיפולים שגרתיים וטיפול מקל. <strong>חסר כשרות נוטה למות</strong> עם סבל משמעותי (סעיף 16): נמנעים מטיפול הקשור לבעיה חשוכת המרפא (כולל החייאה, הנשמה, דיאליזה, כימותרפיה והקרנות), אך <strong>אין להימנע מ״טיפול נלווה״</strong> (טיפולים שגרתיים למחלות רקע, טיפול מקל, מזון ונוזלים אף מלאכותית). <strong>חסר כשרות בשלב סופי</strong> עם סבל משמעותי (סעיף 17): נמנעים מכל טיפול לרבות טיפול נלווה ומזון, אך ממשיכים ב<strong>מתן נוזלים</strong> (אף מלאכותית) אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק. <strong>מצב חירום רפואי (סעיף 18):</strong> בחולה הנוטה למות חל סעיף 15(3) לחוק זכויות החולה (מותר לטפל ללא הסכמה; פעולה בתוספת הראשונה בחתימת שלושה רופאים כשאפשר) אלא אם ידוע שנקבע כדין רצונו להימנע; <strong>בשלב הסופי הכלל מתהפך</strong> — מותר להימנע מטיפול מציל חיים בחירום (כגון תיקון היפרקלמיה מסכנת חיים), אלא אם ידוע שנקבע כדין רצונו לקבלו. <strong>פעולות אסורות ומותרות (סעיפים 19–21, 23):</strong> אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה <strong>הפסקת טיפול רציף</strong> העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21). לעומת זאת מותר להימנע מחידוש <strong>טיפול מחזורי</strong> (כגון דיאליזה, או טיפול שתוכנן מראש להינתן במחזורים) או מטיפול רציף שנפסק שלא במכוון, ומותר <strong>לנטרל שוקים עתידיים של דפיברילטור מושתל (ICD)</strong> לפי רצון החולה תוך השארת הקיצוב פעיל (הר״י, יולי 2020: הליך לא כואב והפיך; במעבדה אלקטרופיזיולוגית או זמנית במגנט ייעודי). סעיף 23(א) מחייב לתת <strong>טיפול מקל</strong> לכאב ולסבל אף בסיכון סביר לחיים, אך מינון חורג שנועד להמית אסור (סעיף 19). <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 15–23</a> · <a href="https://www.ima.org.il/userfiles/image/Ne158_Defibrillator.pdf">נייר עמדה של הר״י, כיבוי דפיברילטור מושתל, יולי 2020</a>.</p>
+<p dir="rtl"><strong>בעל כשרות</strong> לפי החוק (סעיפים 3, 6–7) הוא מי שמלאו לו <strong>17 שנים</strong>, מסוגל להביע רצונו, לא הוכרז פסול דין, ולא הוצא מחזקת הכשרות בהחלטה רפואית מנומקת ומתועדת של הרופא האחראי לאחר התייעצות. <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 2–3, 6–8</a>.</p>
+
+<p dir="rtl"><strong>חזקת הרצון לחיות ובירור רצון חסר כשרות (סעיפים 4–5, 9, 34–36, 39, 42, 57).</strong> חזקה שאדם רוצה להוסיף לחיות אלא אם הוכח אחרת מעבר לכל ספק סביר (סעיף 4).</p>
+
+<p dir="rtl">בחולה הנוטה למות שאינו בעל כשרות שמלאו לו 17, חובה לבדוק במאגר המידע אם הופקדו הנחיות או ייפוי כוח (סעיף 9), ורצונו נקבע בסדר מדרגי מחייב (סעיף 5(ב)–(ג)): (1) <strong>הנחיות רפואיות מקדימות בתוקף</strong> (תוקף <strong>5 שנים</strong>, ניתנות להארכה לתקופות נוספות של עד 5 שנים, סעיף 34(א); הנחיות פגות תוקף אינן מחייבות אך הרופא האחראי חייב לעיין בהן ורשאי להתחשב בהן, סעיף 34(ב); אי־מתן הנחיות אינו מעיד על רצון לכאן או לכאן, סעיף 36); (2) <strong>החלטת מיופה כוח</strong> לפי החוק (תוקף עד 5 שנים, סעיף 39; בסתירה מול הנחיות ללא הוראה אחרת, ההנחיה עדיפה אלא אם ייפוי הכוח ניתן תקופה משמעותית אחריה ואז הוועדה המוסדית מכריעה, סעיף 42(ג)); (3) <strong>החלטת ועדה מוסדית או ארצית</strong>; (4) בהיעדר כל אלה — <strong>החלטת הרופא האחראי</strong> בהתחשב תחילה ב<strong>הצהרה מפורשת של ״אדם קרוב״</strong> (קרבה משפחתית או רגשית ומסירות, והיכרות טובה על יסוד קשר רצוף ומתמשך, סעיף 3) שהחולה אינו רוצה להוסיף לחיות, ובהיעדר הצהרה — בעמדת <strong>אפוטרופוס שהוא אדם קרוב</strong>. כשאין עדות ברורה מכריעה הוועדה המוסדית (סעיף 35).</p>
+
+<p dir="rtl">סעיף <strong>57</strong> קובע כי <strong>אפוטרופוס ממונה או מקבל החלטות זמני לפי חוק זכויות החולה אינם מוסמכים לייצג</strong> בענייני חוק החולה הנוטה למות (למעט הסייגים המנויים בחוק). <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 3–5, 9, 34–36, 39, 42, 57</a>.</p>
+
+<p dir="rtl"><strong>הימנעות מטיפול, מצבי חירום, טיפול רציף מול מחזורי וטיפול מקל (סעיפים 15–23; הר״י 2020).</strong> <strong>בעל כשרות</strong> שאינו רוצה בהארכת חיים (סעיף 15): מכבדים רצונו להימנע מטיפול, אך עושים מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (אף מלאכותית), טיפולים שגרתיים וטיפול מקל.</p>
+
+<p dir="rtl"><strong>חסר כשרות נוטה למות</strong> עם סבל משמעותי (סעיף 16): נמנעים מטיפול הקשור לבעיה חשוכת המרפא (כולל החייאה, הנשמה, דיאליזה, כימותרפיה והקרנות), אך <strong>אין להימנע מ״טיפול נלווה״</strong> (טיפולים שגרתיים למחלות רקע, טיפול מקל, מזון ונוזלים אף מלאכותית).</p>
+
+<p dir="rtl"><strong>חסר כשרות בשלב סופי</strong> עם סבל משמעותי (סעיף 17): נמנעים מכל טיפול לרבות טיפול נלווה ומזון, אך ממשיכים ב<strong>מתן נוזלים</strong> (אף מלאכותית) אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.</p>
+
+<p dir="rtl"><strong>מצב חירום רפואי (סעיף 18):</strong> בחולה הנוטה למות חל סעיף 15(3) לחוק זכויות החולה (מותר לטפל ללא הסכמה; פעולה בתוספת הראשונה בחתימת שלושה רופאים כשאפשר) אלא אם ידוע שנקבע כדין רצונו להימנע; <strong>בשלב הסופי הכלל מתהפך</strong> — מותר להימנע מטיפול מציל חיים בחירום (כגון תיקון היפרקלמיה מסכנת חיים), אלא אם ידוע שנקבע כדין רצונו לקבלו.</p>
+
+<p dir="rtl"><strong>פעולות אסורות ומותרות (סעיפים 19–21, 23):</strong> אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה <strong>הפסקת טיפול רציף</strong> העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21). לעומת זאת מותר להימנע מחידוש <strong>טיפול מחזורי</strong> (כגון דיאליזה, או טיפול שתוכנן מראש להינתן במחזורים) או מטיפול רציף שנפסק שלא במכוון, ומותר <strong>לנטרל שוקים עתידיים של דפיברילטור מושתל (ICD)</strong> לפי רצון החולה תוך השארת הקיצוב פעיל (הר״י, יולי 2020: הליך לא כואב והפיך; במעבדה אלקטרופיזיולוגית או זמנית במגנט ייעודי).</p>
+
+<p dir="rtl">סעיף 23(א) מחייב לתת <strong>טיפול מקל</strong> לכאב ולסבל אף בסיכון סביר לחיים, אך מינון חורג שנועד להמית אסור (סעיף 19). <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 15–23</a> · <a href="https://www.ima.org.il/userfiles/image/Ne158_Defibrillator.pdf">נייר עמדה של הר״י, כיבוי דפיברילטור מושתל, יולי 2020</a>.</p>
 
 <div hidden data-study-aid="Israeli Dying Patient Act" data-reader-metadata="study-aid"></div>
 
-<p dir="rtl"><strong>הסכמה מדעת, כשרות משפטית, תומך החלטות וייפוי כוח מתמשך.</strong> סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת מידע רפואי מלא — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות. לפי סעיף <strong>2</strong> לחוק הכשרות המשפטית והאפוטרופסות (התשכ״ב–1962), כל אדם כשר לפעולות משפטיות אלא אם הוגבל בחוק או בפסק דין (בגיר מגיל <strong>18</strong>, סעיף 3). תיקון 18 עיגן מדרג חלופות המגבילות פחות את העצמאות: <strong>תומך בקבלת החלטות (סעיף 67ב)</strong> מסייע לבגיר המסוגל להחליט בעצמו בקבלת מידע, בהבנת חלופות ובמימוש החלטות אך <strong>אינו מחליט בשמו</strong>; <strong>אפוטרופוס (סעיף 33א)</strong> הוא מוצא אחרון המצומצם לעניין ולתקופה הנדרשים, ולא ימונה אם הופקד ייפוי כוח מתמשך או שניתן להסתפק בחלופה מגבילה פחות. <strong>ייפוי כוח מתמשך (סעיפים 32א–32כא)</strong> נחתם בפני עורך דין שעבר הכשרה ומופקד אצל האפוטרופוס הכללי כתנאי לכניסתו לתוקף (שאינה שוללת כשלעצמה כשרות משפטית, סעיף 32כ). <strong>ייפוי כוח רפואי בלבד</strong> (טופס ד׳; סעיפים 32טו, 32יז(ב)) נחתם בפני עורך דין, רופא מורשה, עובד סוציאלי, פסיכולוג או אח/ות מוסמכים; ללא הפקדה תוקפו <strong>שנה אחת</strong> (ונמשך אם נכנס לתוקף במהלכה). לפי <strong>ההנחיה המשותפת של משרד הבריאות והאפוטרופוס הכללי (7.8.2023)</strong>, במקרים דחופים וחריגים כשהצוות מתרשם שהממנה אינו יכול להסכים והטיפול נחוץ בהקדם, ניתן להסתמך זמנית על הצגת ייפוי הכוח והתחייבות מיופה הכוח (או כולם יחד אם מונו יחדיו) לפעול להפעלתו; אישור מתקבל לרוב בתוך <strong>3 ימי עסקים</strong>, ולאחר <strong>5 ימים</strong> יש לצרף אישור או לתעד הסבר לעיכוב. <a href="https://www.gov.il/he/pages/zchuyot01">חוק זכויות החולה, סעיף 13</a> · <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000326">חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2–3, 32א–32כא, 33א, 67ב</a>.</p>
+<p dir="rtl"><strong>הסכמה מדעת, כשרות משפטית, תומך החלטות וייפוי כוח מתמשך.</strong> סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת מידע רפואי מלא — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות. לפי סעיף <strong>2</strong> לחוק הכשרות המשפטית והאפוטרופסות (התשכ״ב–1962), כל אדם כשר לפעולות משפטיות אלא אם הוגבל בחוק או בפסק דין (בגיר מגיל <strong>18</strong>, סעיף 3).</p>
 
-<p dir="rtl"><strong>מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006).</strong> תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>; אושר 15.1.2024; חוזר חטיבת הרפואה 15.2.2024) יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו מסוגל לתת הסכמה מדעת גם לאחר התאמות הנגשה וכאשר לא ידוע על אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד: (1) <strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר); (2) <strong>עובד סוציאלי של המוסד</strong> מוודא היעדר ייפוי כוח או הנחיות לפי סעיף 35א ומברר הסכמה משפחתית לפי מדרג החוק (<strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם) ומחתים על הצהרה (נספח א׳); (3) <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳). האישור תקף ל־<strong>6 חודשים</strong> לרבות בקהילה, בתנאי ש<strong>לפני כל טיפול בודקים מחדש את כשירות המטופל</strong> (וכן לפני שחרור), ואינו חל על חוק החולה הנוטה למות (סעיף 57). במקרים <strong>שאינם דחופים</strong> באשפוז ממושך (חוזר מינהל רפואה 10/2006, סעיף 9.3), העובד הסוציאלי מרכז תעודת רופא מומחה (גריאטריה, פסיכיאטריה, נוירולוגיה, משפחה או פנימית, כולל אבחנה בעברית ובאנגלית), דו״ח סוציאלי והסכמות בכתב לפנייה לבית המשפט לענייני משפחה (בעדיפות לקרוב משפחה מסור לפני תאגיד).</p>
+<p dir="rtl">תיקון 18 עיגן מדרג חלופות המגבילות פחות את העצמאות: <strong>תומך בקבלת החלטות (סעיף 67ב)</strong> מסייע לבגיר המסוגל להחליט בעצמו בקבלת מידע, בהבנת חלופות ובמימוש החלטות אך <strong>אינו מחליט בשמו</strong>; <strong>אפוטרופוס (סעיף 33א)</strong> הוא מוצא אחרון המצומצם לעניין ולתקופה הנדרשים, ולא ימונה אם הופקד ייפוי כוח מתמשך או שניתן להסתפק בחלופה מגבילה פחות.</p>
+
+<p dir="rtl"><strong>ייפוי כוח מתמשך (סעיפים 32א–32כא)</strong> נחתם בפני עורך דין שעבר הכשרה ומופקד אצל האפוטרופוס הכללי כתנאי לכניסתו לתוקף (שאינה שוללת כשלעצמה כשרות משפטית, סעיף 32כ). <strong>ייפוי כוח רפואי בלבד</strong> (טופס ד׳; סעיפים 32טו, 32יז(ב)) נחתם בפני עורך דין, רופא מורשה, עובד סוציאלי, פסיכולוג או אח/ות מוסמכים; ללא הפקדה תוקפו <strong>שנה אחת</strong> (ונמשך אם נכנס לתוקף במהלכה).</p>
+
+<p dir="rtl">לפי <strong>ההנחיה המשותפת של משרד הבריאות והאפוטרופוס הכללי (7.8.2023)</strong>, במקרים דחופים וחריגים כשהצוות מתרשם שהממנה אינו יכול להסכים והטיפול נחוץ בהקדם, ניתן להסתמך זמנית על הצגת ייפוי הכוח והתחייבות מיופה הכוח (או כולם יחד אם מונו יחדיו) לפעול להפעלתו; אישור מתקבל לרוב בתוך <strong>3 ימי עסקים</strong>, ולאחר <strong>5 ימים</strong> יש לצרף אישור או לתעד הסבר לעיכוב. <a href="https://www.gov.il/he/pages/zchuyot01">חוק זכויות החולה, סעיף 13</a> · <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000326">חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2–3, 32א–32כא, 33א, 67ב</a>.</p>
+
+<p dir="rtl"><strong>מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006).</strong> תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>; אושר 15.1.2024; חוזר חטיבת הרפואה 15.2.2024) יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו מסוגל לתת הסכמה מדעת גם לאחר התאמות הנגשה וכאשר לא ידוע על אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד: (1) <strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר); (2) <strong>עובד סוציאלי של המוסד</strong> מוודא היעדר ייפוי כוח או הנחיות לפי סעיף 35א ומברר הסכמה משפחתית לפי מדרג החוק (<strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם) ומחתים על הצהרה (נספח א׳); (3) <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳).</p>
+
+<p dir="rtl">האישור תקף ל־<strong>6 חודשים</strong> לרבות בקהילה, בתנאי ש<strong>לפני כל טיפול בודקים מחדש את כשירות המטופל</strong> (וכן לפני שחרור), ואינו חל על חוק החולה הנוטה למות (סעיף 57).</p>
+
+<p dir="rtl">במקרים <strong>שאינם דחופים</strong> באשפוז ממושך (חוזר מינהל רפואה 10/2006, סעיף 9.3), העובד הסוציאלי מרכז תעודת רופא מומחה (גריאטריה, פסיכיאטריה, נוירולוגיה, משפחה או פנימית, כולל אבחנה בעברית ובאנגלית), דו״ח סוציאלי והסכמות בכתב לפנייה לבית המשפט לענייני משפחה (בעדיפות לקרוב משפחה מסור לפני תאגיד).</p>
 
 <div hidden data-study-aid="Legal capacity and guardianship" data-reader-metadata="study-aid"></div>
 
-<p dir="rtl"><strong>בטיחות בנהיגה וחובת הדיווח למרב״ד בישראל.</strong> לפי סעיף <strong>12ב</strong> לפקודת התעבורה וחוזר מנכ״ל משרד הבריאות <strong>6/2023</strong> (הגוברים על סודיות רפואית לפי סעיף 20(א)(2) לחוק זכויות החולה; חוזר 6/2023 מציין בטעות סעיף 20(6)), רופא המאבחן באדם שמלאו לו <strong>16 שנים</strong> מחלה העלולה לסכן בנהיגה (פגיעה מתמשכת בתפקוד הנדרש לנהיגה או סיכון ממשי לאירוע פתאומי של אובדן שליטה) חייב לדווח למכון הרפואי לבטיחות בדרכים (מרב״ד). מזהירים את הנהג, ממליצים להפסיק לנהוג עד הבדיקה ומתעדים ברשומה; הדיווח עצמו אינו פוסל מיד את הרישיון, ובמגבלה זמנית מספיקה לרוב הנחיה מתועדת להימנע מנהיגה עד התייצבות. טופס הדיווח עודכן באוגוסט 2023. <a href="?chapter=laws&amp;lawCard=ima-2026-13#law-card-ima-2026-13">חוזר מנכ״ל 6/2023 ודיווח למרב״ד</a>.</p>
+<p dir="rtl"><strong>בטיחות בנהיגה וחובת הדיווח למרב״ד בישראל.</strong> לפי סעיף <strong>12ב</strong> לפקודת התעבורה וחוזר מנכ״ל משרד הבריאות <strong>6/2023</strong> (הגוברים על סודיות רפואית לפי סעיף 20(א)(2) לחוק זכויות החולה; חוזר 6/2023 מציין בטעות סעיף 20(6)), רופא המאבחן באדם שמלאו לו <strong>16 שנים</strong> מחלה העלולה לסכן בנהיגה (פגיעה מתמשכת בתפקוד הנדרש לנהיגה או סיכון ממשי לאירוע פתאומי של אובדן שליטה) חייב לדווח למכון הרפואי לבטיחות בדרכים (מרב״ד).</p>
+
+<p dir="rtl">מזהירים את הנהג, ממליצים להפסיק לנהוג עד הבדיקה ומתעדים ברשומה; הדיווח עצמו אינו פוסל מיד את הרישיון, ובמגבלה זמנית מספיקה לרוב הנחיה מתועדת להימנע מנהיגה עד התייצבות. טופס הדיווח עודכן באוגוסט 2023. <a href="?chapter=laws&amp;lawCard=ima-2026-13#law-card-ima-2026-13">חוזר מנכ״ל 6/2023 ודיווח למרב״ד</a>.</p>
 
 ## Test yourself
 
@@ -441,82 +550,3 @@ An arm's-length **hospital triage team**—ideally an intensivist, geriatrician,
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Ethical dilemmas, decisional capacity, and frameworks
-
-- **Complementary ethical lenses and geriatric principles:** Beyond principlism (autonomy, beneficence, nonmaleficence, justice), Ham's highlights **narrative ethics** (centering on the patient's life story, asking whose voices are heard or missing, and pairing well with cultural humility), **ethics of care** (emphasizing caring relationships and responsibilities rather than abstract rights, including how a surrogate's relationship shapes decision-making), and **casuistry** (justifying action by systematically comparing case details to a paradigm case). Geriatric care also invokes **respect for persons** (honoring dignity and known values even when capacity is lost), **authenticity** (choosing a lifestyle consistent with one's values, beliefs, and habits), and **community** (balancing individual and communal needs in assisted living and nursing homes).
-
-<figure><img src="hams8e_ch05_figure-5-1_8b27f0fb.webp" alt="Figure 5.1"><figcaption>Jonsen four-topics grid for clinical ethical analysis (Ham's 8e, Fig. 5.1, p. 35)</figcaption></figure>
-
-- **Conflict resolution, root-cause analysis, and institutional ethics committees:** An ethical conflict may have **more than one ethically justifiable solution**. After resolving a case, perform a **root-cause analysis** to improve communication, protocols, and workflows so similar conflicts are prevented. Institutional ethics committees serve three core functions—**ethics consultation** (accessible to anyone involved in the patient's care), **education**, and **policy development and review**—and benefit from geriatrician input on prognosis, functional outcomes, and family dynamics.
-- **Informed consent — disclosure and voluntariness:** Informed consent requires **information exchange**, **voluntariness**, and **decisional capacity**. Beyond legal disclosure benchmarks (reasonable-clinician vs. reasonable-patient standards), the ethical goal is sharing what the *individual patient* needs to align choices with their values, including alternatives and the status quo. Protect **voluntariness** from both subtle family coercion and patient fear of **clinician abandonment** if they decline recommended treatment; make it a **routine practice** to speak with older adults alone so privacy does not trigger case-by-case family conflict.
-- **Sliding-scale capacity and assessment nuances:** Capacity is held to a **sliding scale**—higher-risk or more complex decisions require a higher threshold (for example, a patient with dementia lacking capacity for a lower-extremity vascular procedure may still retain capacity to appoint a healthcare agent). Expressing a choice alone is insufficient, and declining to choose when understanding, appreciation, and reasoning are intact may simply reflect endorsing the status quo. Neither dementia nor depression alone establishes incapacity; involve **psychiatry** when psychiatric illness or intellectual disability impairs capacity.
-
-**Model questions for assessing decision-making capacity (Box 5.1)**
-
-| Capacity element | Model assessment question |
-| --- | --- |
-| **Ability to choose** | 1. Have you decided on the treatment options we discussed? |
-| **Ability to understand** | 2. Please tell me in your own words what I have told you about your condition, the recommended test/treatment, its benefits and risks, alternative options (with their benefits and risks), and no treatment at all. |
-| **Ability to understand** | 3. In your own words, how likely do you think it is that [X] will happen with this treatment? |
-| **Ability to understand** | 4. What do you think will happen if you decide not to have treatment? |
-| **Ability to appreciate** | 5. What do you believe is wrong with your health now? |
-| **Ability to appreciate** | 6. Do you believe it is possible that this treatment or diagnostic test could benefit you? |
-| **Ability to appreciate** | 7. Do you believe it is possible that this treatment or diagnostic test could harm you? |
-| **Ability to appreciate** | 8. We talked about other possible treatments for you—can you tell me, in your own words, what they are? |
-| **Ability to appreciate** | 9. What do you believe would happen to you if you decided not to have this treatment or diagnostic test? |
-| **Ability to reason** | 10. Tell me how you reached the decision to have (or not have) the treatment or diagnostic test? |
-| **Ability to reason** | 11. What things were important to you in making the decision you did? |
-| **Ability to reason** | 12. How would you balance those things? |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 32–37, 41</p>
-
-### Moral distress and moral residue
-
-- **Virtue ethics lens:** **Virtue ethics**—evaluating action through clinician virtues such as compassion, integrity, trustworthiness, competence, and humility—is particularly useful for exploring clinician **moral distress** when institutional or clinical barriers prevent acting according to professional virtues.
-- **Staff distress over withholding food and fluids:** In institutional settings, withholding nutrition or hydration (for example, under a VSED advance directive) can provoke strong **moral distress or moral injury** among caregiving staff, warranting structured ethical deliberation.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 33, 41</p>
-
-### Truthful disclosure and breaking bad news
-
-- **Historical shift in diagnostic disclosure:** Physician willingness to disclose a cancer diagnosis shifted dramatically from 10% in 1961 (90% nondisclosure) to **97%** in 1979, mirroring the modern shift toward truthful dementia disclosure.
-- **Ethical duty to disclose medical errors:** Preventable errors (errors of execution or planning, whether or not they cause an adverse event) occur more often in older adults—especially in nursing homes—due to complexity and polypharmacy. Open disclosure is an ethical obligation supporting respect, autonomy, and trust (with some evidence that transparent disclosure may also reduce liability payments). Under AMA guidance, clinicians involved in an error should: (1) disclose the error, explain actual or potential harm, and share information needed for future care decisions; (2) acknowledge the error and express compassionate professional concern; (3) explain actions taken to prevent recurrence (without speculating on unproven causes); and (4) ensure continuity of care, including facilitating care transfer if trust is lost.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 32, 40</p>
-
-### Decision-making in chronic and advanced illness
-
-- **Proxy directives versus treatment directives (living wills):** Distinguish **proxy directives** (appointing a healthcare agent) from **treatment directives (living wills)**, which only cover specified states (e.g., permanent unconsciousness, terminal illness) and always require interpretation under current clinical circumstances. Mounting evidence indicates that **treatment directives alone may not increase goal-concordant care**; prioritize ongoing shared decision-making initiated during **stable health** (such as during a comprehensive geriatric assessment) rather than waiting for acute illness.
-- **Supporting surrogate decision-makers:** Many surrogates feel unsure of their role and want clearer guidance on role expectations, patient values, and prognosis. Support them by coaching them on their role, exploring their experience, and **designating one skilled clinician communicator** to lead shared decision-making and synthesize clinical updates.
-- **Potentially inappropriate treatment and futility categories:** Prefer **"potentially inappropriate treatment"** over "futile" (which can be misheard as dismissing the patient). Traditional categories separate **physiologic futility** (cannot achieve the physiologic goal—should not be offered), **quantitative/probabilistic futility** (very unlikely to work; one proposed benchmark is failing in the past **100 cases**, though clinicians lack consensus on numeric cutoffs), and **qualitative/goal-oriented futility** (achieves a physiologic goal, but stakeholders disagree whether the outcome is worthwhile). Always clarify *"Futile to accomplish what goal?"*—for instance, hip fracture repair in a bedridden patient with advanced dementia may be futile for ambulation yet worthwhile for **pain control**.
-- **DNAR, DNI, and POLST orders:** Because resuscitation defaults to "attempt" without an order, discuss preferences proactively—ideally *after* clarifying broader care goals. Distinguish **DNAR** (cardiac arrest) from **DNI** (intubation for non-arrest respiratory distress), reassure patients and surrogates that DNAR does **not** restrict other treatments, and individualize survival estimates based on overall prognosis and likely arrest cause. **Portable Orders for Life-Sustaining Treatment (POLST)** translate goals into actionable orders across all settings (CPR, ventilation, antibiotics, fluids, nutrition) solely for patients with **serious or life-limiting illness** (consented by patient or surrogate); a clinician familiar with the patient's condition and prognosis should complete the form and **review it periodically and whenever clinical status changes**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 37–40</p>
-
-### Managing refractory suffering near the end of life
-
-- **VSED by advance directive and sliding-scale capacity:** When a patient with a VSED advance directive loses capacity and later requests food or water, applying **sliding-scale capacity** implies a **low threshold**—simply demonstrating willingness to eat and drink again—which supports honoring the contemporaneous choice to accept nutrition and fluids despite the earlier directive.
-- **Palliative care prerequisite in aid-in-dying debates:** Regardless of legal rules or individual views on medical aid in dying (MAID), a central ethical concern is that inadequate access to palliative care may leave patients perceiving aid in dying as their only relief—making high-quality symptom and suffering management universally indispensable.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 40–41</p>
-
-### Balancing autonomy with safety: driving, firearms, and long-term care
-
-- **Limits of self-report and clinical screening in driving:** In suspected dementia, patient **self-report is unreliable** due to denial and impaired insight (calling autonomous safety judgment into question), yet evidence also suggests that **routine clinical assessment alone may be inadequate** to accurately identify hazardous drivers—making family engagement and formal assessment or reporting essential to protect both patient and public.
-- **Emerging ethical frontiers (genetics, telehealth, wearables, and AI):** Geriatric ethics increasingly confronts (1) **genetic testing** (diagnostic, risk prediction, pharmacogenomics—including debates over disclosing Alzheimer genetic risk without effective prevention and returning research risks), (2) **wearables and telehealth** (balancing expanded access for impaired older adults against third-party data privacy, confidentiality, consent, fidelity, and commercial conflicts of interest), and (3) **artificial intelligence and machine learning** (requiring rigorous validation for safety and effectiveness, data-privacy protections, and vigilance against training-dataset bias that could exclude disadvantaged groups under respect for persons and justice).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 41–42</p>
-
-### Resource allocation and ageism
-
-- **Dimensions of distributive justice and role of age:** Distributive justice encompasses both **access** (whether entitled individuals can obtain resources) and **allocation** (how scarce, costly, or labor-intensive resources are distributed), requiring consistent policies so similar cases are treated similarly. While **chronological age alone** rarely justifies deeming an intervention potentially inappropriate, age may legitimately be factored into individualized estimates of **risk and longevity**.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 33, 39</p>
-
-</div>

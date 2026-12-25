@@ -141,7 +141,11 @@ title: Loss of independence at hospital discharge by age group (%)
 
 **Delirium is the most common surgical complication in older adults, affecting up to 50% postoperatively.** Despite its frequency, delirium remains underrecognized and undertreated. Delirium carries a two- to fivefold higher risk of major complications and a threefold higher risk of institutional discharge.
 
-Affected patients also experience longer hospital stays, more readmissions, and higher mortality. Up to 40% of cases are preventable with simple perioperative care adjustments. Confirming baseline cognition with an informant is therefore essential. Before surgery look for the risk factors: older age, comorbidity, and a Mini-Mental State Examination score below 25<span class="study-source-link"> (ESAIC, 2023)</span>. Give multicomponent nondrug prevention to every patient at risk, and no drug for routine prevention<span class="study-source-link"> (ESAIC, 2023)</span>. If nondrug measures fail to control delirium, use low-dose haloperidol for a short time; avoid benzodiazepines except in alcohol withdrawal<span class="study-source-link"> (ESAIC, 2023)</span>.
+Affected patients also experience longer hospital stays, more readmissions, and higher mortality. Up to 40% of cases are preventable with simple perioperative care adjustments. Confirming baseline cognition with an informant is therefore essential.
+
+Before surgery look for the risk factors: older age, comorbidity, and a Mini-Mental State Examination score below 25<span class="study-source-link"> (ESAIC, 2023)</span>. Give multicomponent nondrug prevention to every patient at risk, and no drug for routine prevention<span class="study-source-link"> (ESAIC, 2023)</span>.
+
+If nondrug measures fail to control delirium, use low-dose haloperidol for a short time; avoid benzodiazepines except in alcohol withdrawal<span class="study-source-link"> (ESAIC, 2023)</span>.
 
 Delirium worsens outcomes as severely as major surgical complications. One cohort studied patients aged 70 years or older undergoing major orthopedic, vascular, or abdominal surgery. Overall, 8.3% developed a major complication and 24% developed delirium:
 

@@ -38,7 +38,11 @@ Only **~10%** receive adequate depression treatment in routine primary care; **c
 
 **ECT** is **by far the most effective** treatment, safe with few side effects, and an early option for severe or psychotic depression or limited medication response (**>80% response, >60% remission** in most studies; older patients respond even better; usual course 2–3 treatments a week, 6–12 sessions in total); **transient short-term memory loss almost always resolves within weeks**, but benefit decays and maintenance ECT is sometimes needed.
 
-**Antidepressant prescribing:** Allow **6–8 weeks** for a measurable effect. A large placebo response can obscure the drug benefit in mild depression, where group exercise is today among the first-line options<span class="study-source-link"> (NICE, 2022)</span>. Avoid starting an antidepressant for stress that may resolve on its own, and in dementia, where antidepressants generally do not work, continue treatment only if the benefit is measurable. Start low and titrate over several visits to improve adherence. No fixed minimum effective dose or narrow therapeutic window applies to each drug, so individualize the dose for tolerability and interactions. Ask directly about sexual and other adverse effects. For treatment-resistant late-life depression, **OPTIMUM** showed **aripiprazole augmentation** improved psychological well-being more than switching to bupropion, with only numerically higher remission.
+**Antidepressant prescribing:** Allow **6–8 weeks** for a measurable effect. A large placebo response can obscure the drug benefit in mild depression, where group exercise is today among the first-line options<span class="study-source-link"> (NICE, 2022)</span>. Avoid starting an antidepressant for stress that may resolve on its own, and in dementia, where antidepressants generally do not work, continue treatment only if the benefit is measurable.
+
+Start low and titrate over several visits to improve adherence. No fixed minimum effective dose or narrow therapeutic window applies to each drug, so individualize the dose for tolerability and interactions. Ask directly about sexual and other adverse effects.
+
+For treatment-resistant late-life depression, **OPTIMUM** showed **aripiprazole augmentation** improved psychological well-being more than switching to bupropion, with only numerically higher remission.
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; Lenze et al., N Engl J Med 2023;388:1067</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-80f153dd89506d38a83cdd6b,mcq-e7a9b86ecadd6d67e6f524b1,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-efa1a6064be7ba2a539f8ad4,mcq-a699e7fd3c5f532783da5870">Asked 7x · 2026, 2025, 2024, 2022, 2020</a></p>
@@ -51,7 +55,9 @@ Only **~10%** receive adequate depression treatment in routine primary care; **c
 - **Monitor sodium (syndrome of inappropriate antidiuretic hormone secretion, SIADH)** on selective serotonin reuptake inhibitors (SSRIs) and serotonin-norepinephrine reuptake inhibitors (SNRIs), and watch for falls/fractures and gastrointestinal bleeding (especially with nonsteroidal anti-inflammatory drugs or anticoagulants).
 - **Avoid tramadol with an SSRI or venlafaxine** → **serotonin syndrome**.
 
-Roughly **half** of nursing-home residents receive antidepressants (frequent overuse without diagnosis). Continue the antidepressant for at least **6 months** after remission, reassessing benefit at every visit; continue **indefinitely** only for **multiple prior episodes** or depression that returned after stopping (not mere withdrawal). Where an antidepressant was started without a clear diagnosis or brings no benefit (common in nursing homes), taper it. **Tapering:** taper SSRIs/SNRIs/mirtazapine over **2–4 weeks** (TCAs over months; **fluoxetine** needs no taper and 20 mg can rescue withdrawal). Today the dose is cut step by step, for example by half, over weeks or months as symptoms allow, and fluoxetine 40 to 60 mg a day is tapered too<span class="study-source-link"> (NICE, 2022)</span>; withdrawal after stopping SSRIs and SNRIs (sweating, chills, dizziness, flu-like and gastrointestinal symptoms, insomnia, vivid dreams, numbness, shock-like sensations) must be told apart from relapse, and **paroxetine** (short half-life) and **venlafaxine** carry the worst discontinuation syndrome.
+Roughly **half** of nursing-home residents receive antidepressants (frequent overuse without diagnosis). Continue the antidepressant for at least **6 months** after remission, reassessing benefit at every visit; continue **indefinitely** only for **multiple prior episodes** or depression that returned after stopping (not mere withdrawal). Where an antidepressant was started without a clear diagnosis or brings no benefit (common in nursing homes), taper it.
+
+**Tapering:** taper SSRIs/SNRIs/mirtazapine over **2–4 weeks** (TCAs over months; **fluoxetine** needs no taper and 20 mg can rescue withdrawal). Today the dose is cut step by step, for example by half, over weeks or months as symptoms allow, and fluoxetine 40 to 60 mg a day is tapered too<span class="study-source-link"> (NICE, 2022)</span>; withdrawal after stopping SSRIs and SNRIs (sweating, chills, dizziness, flu-like and gastrointestinal symptoms, insomnia, vivid dreams, numbness, shock-like sensations) must be told apart from relapse, and **paroxetine** (short half-life) and **venlafaxine** carry the worst discontinuation syndrome.
 
 <div hidden data-study-aid="Antidepressant discontinuation symptoms" data-reader-metadata="study-aid"></div>
 
@@ -60,7 +66,11 @@ Roughly **half** of nursing-home residents receive antidepressants (frequent ove
 
 ## Approach to the patient, suicide risk, long-term care, and specialty referral
 
-**Assess every depressed older patient for suicide risk** and ask directly (asking does not plant the idea) — at minimum thoughts, intent, plans and access to lethal means; use the suicide risk checklist whenever **PHQ-9 item 9 ≥1**, Montgomery-Asberg Depression Rating Scale (**MADRS**) **item 10 ≥3**, or Quick Inventory of Depressive Symptomatology–Self Scale (**QIDS-SR**) **item 12 ≥1**. High-risk geriatric factors: **older male sex**, **uncontrolled pain (especially in men)**, **insomnia**, hopelessness, caregiving strain, isolation, alcohol use (Alcohol Use Disorders Identification Test-Consumption, **AUDIT-C**), command hallucinations, and **access to firearms/lethal medications**. **Exam trap:** a rehearsed plan or one close to action (especially with a firearm at hand) means especially high risk, and it is the **quality** of social support, not its amount, that decides whether others can help.
+**Assess every depressed older patient for suicide risk** and ask directly (asking does not plant the idea) — at minimum thoughts, intent, plans and access to lethal means; use the suicide risk checklist whenever **PHQ-9 item 9 ≥1**, Montgomery-Asberg Depression Rating Scale (**MADRS**) **item 10 ≥3**, or Quick Inventory of Depressive Symptomatology–Self Scale (**QIDS-SR**) **item 12 ≥1**.
+
+High-risk geriatric factors: **older male sex**, **uncontrolled pain (especially in men)**, **insomnia**, hopelessness, caregiving strain, isolation, alcohol use (Alcohol Use Disorders Identification Test-Consumption, **AUDIT-C**), command hallucinations, and **access to firearms/lethal medications**.
+
+**Exam trap:** a rehearsed plan or one close to action (especially with a firearm at hand) means especially high risk, and it is the **quality** of social support, not its amount, that decides whether others can help.
 
 In long-term care, offer choices, meaningful activity and social contact, manage noise, and use reminiscence therapy (good benefit there) over reflexive prescribing. Refer to **psychiatry/geriatric psychiatry** for active suicidality, psychotic or bipolar depression, refractory depression, ECT evaluation, or complex multimorbidity.
 
@@ -89,6 +99,135 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; PHQ-9 and PHQ-2 instruction manual (Pfizer): severity bands from cutpoints 5, 10, 15, 20 (Figure 65-2, p. 1011, prints 15–19 as moderate); American Psychiatric Association (2026), What Is Electroconvulsive Therapy (ECT)? (typical course 2–3 times/wk, 6–12 treatments; Hazzard p. 1014 prints "three to six treatments per week for 2 to 4 weeks")</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-8d11851067332e73d676c0a9,mcq-e7a9b86ecadd6d67e6f524b1,mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-92a6c079601ca0714a4342c5,mcq-8ba7d7954ed6189c4c1f69cc,mcq-241d17b10ca8797e300714dc,mcq-efa1a6064be7ba2a539f8ad4,mcq-5b7cd8474f47b3387f03b012,mcq-77b00818873a0ab6f67a6a08,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5,mcq-a699e7fd3c5f532783da5870,mcq-05456f388b60d0b72b35923e,mcq-d999fc66e84432d68688a775">Asked 20x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+
+### Epidemiology, pathophysiology, and distinctive geriatric features
+
+- **Prevalence across settings and subtypes:** Major depression affects **1%–5%** of community-dwelling older adults, **11.5%** of older hospital inpatients, **13.5%–14%** of those receiving home healthcare, and **14%–20%** of nursing-home residents; late-life depression (LLD) goes undiagnosed **more than half the time** in primary care. <br><br>**Subsyndromal (minor) depression** is **2–3× more common** than MDD (~**9.8%** community; up to **35%** in geriatric primary care), increases with age, and carries disability and mortality risks similar to MDD (vision loss was the most strongly associated medical condition in one study). Globally, pandemic-era reviews found a pooled LLD prevalence of **25%**, lifting depression to the second leading cause of years lived with disability worldwide.
+- **Mortality and comorbidity burden:** Longitudinal cohorts show baseline depressive symptoms raise mortality roughly **1.5-fold**—even independent of cardiovascular events—and elevate postoperative mortality after cardiac procedures. Major depression affects **20%–40%** of older patients with heart failure or acute MI, and SSRI use in ischemic heart disease is associated with reduced MI risk.
+- **Neurobiology and risk factors (Box 22.1):** Compared with early-onset depression, family history and genetics play a less consistent role in late-onset depression, whereas **frontolimbic circuit disruption** explains the strong link with stroke, cerebrovascular disease, Parkinson's disease, and Alzheimer's disease. Key risk factors include chronic medical illness, widowed/divorced/single status, bereavement, genetics, relocation, physical inactivity, functional disability, social isolation, insomnia, cognitive impairment, lower socioeconomic status, and substance or alcohol use disorders.
+- **Distinctive geriatric symptoms:** Compared with younger adults, older depressed patients report more **somatic complaints (especially gastrointestinal)**, **illness anxiety**, and **irritability**, and less guilt or low self-esteem; they also have higher rates of **psychotic** and **severe melancholic** depression with prominent appetite and weight loss (up to failure to thrive).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 218–220, 223</p>
+
+### Clinical presentation, screening, and diagnosis
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Prolonged grief duration cutoff** | **6 or 12 months** after the death (DSM-V complex bereavement disorder) [[p. 80](?chapter=4#p80)]. | Notes persistent complex bereavement disorder (**≥12 months**). Also ICD-11 prolonged grief disorder (**≥6 months**) |
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pre-drug mania check (From Ham's 8e, p. 224)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">GDS-15 ≥5 (or suspected depression): screen mood history for prior mania
+Past manic episode ≥7 days with ≥3 features?
+yes: Treat bipolar depression with lithium or lamotrigine; avoid antidepressants
+no: Unipolar depression therapy appropriate</code></pre>
+
+- **Persistent depressive disorder (dysthymia):** DSM-5 defines duration **>2 years** with **≥2** symptoms (appetite change, sleep disturbance, low energy/fatigue, poor concentration, indecisiveness, hopelessness, low self-esteem). Unlikely to begin de novo in late life, though it can persist from midlife.
+- **Bipolar screening (Box 22.2):** Bipolar depression looks identical to unipolar depression; screen directly for prior mania (≥7 days of persistently elevated, expansive, or irritable mood plus ≥3 features below) before prescribing antidepressants, as mood stabilizers (**lithium or lamotrigine**) are first-line. Confirm that symptoms occurred **persistently together as an episode** (not isolated inter-episode anxiety), exclude illicit substance use, and gather collateral history when uncertain.
+
+**Abbreviated criteria for identifying a manic episode (≥7 days + ≥3 features)**
+
+| Criterion | Clinical clue / screening note |
+| --- | --- |
+| **Inflated self-esteem / grandiosity** | Challenging authority or suspiciousness that others are plotting against them |
+| **Decreased need for sleep** | Sleeping ~3 hours without daytime fatigue (ask about daytime naps to exclude sleep disorders) |
+| **Increased distractibility** | Difficulty focusing on one task at a time |
+| **Increased goal-directed activity** | Taking on multiple projects simultaneously |
+| **Impulsivity** | Risky behavior without considering consequences |
+| **Rapid or racing thoughts** | Multiple unrelated thoughts at once; trouble expressing them |
+| **Talkativity** | Rapid speech forcing others to interrupt |
+
+- **Normal vs complicated grief:** Normal bereavement usually causes minimal functional impairment, involves passive thoughts of "joining" the deceased rather than active suicidal intent, and may include brief sensory illusions (glimpsing or hearing the deceased)—whereas florid prolonged hallucinations or delusions signal another psychiatric disorder. Recovery generally begins within 1 year (culturally variable). <br><br>Complicated grief affects **7%–20%** overall and up to **25%** of older adults (higher after sudden pandemic-related deaths), responds inconsistently to standard MDD drugs or psychotherapy, and responds better to **complicated grief therapy (CGT)** (combining CBT and IPT) than to standard IPT in older adults.
+- **Depression, dementia, and cognitive clues:** One cohort linked midlife depression to a **20%** higher dementia risk, late-life-only symptoms to **70%** (and **2× AD risk**, often an AD prodrome), and both midlife + late-life symptoms to **80%** (**>3× vascular dementia risk**), though a 28-year cohort (>10,000 adults) linked only late-life symptoms to dementia. First-episode LLD showed **entorhinal** (rather than hippocampal) volume loss in one study, while an autopsy study (n = 145) found no excess AD or vascular pathology. <br><br>On exam, depressed patients often show poor effort, inconsistent memory scores, intact **recognition memory**, and strong response to **semantic prompts** during recall; refer unclear cases for neuropsychological testing and refer depressed older adults with new cognitive changes for cognitive evaluation.
+- **Poststroke depression, vascular depression, delirium, and drugs:** Meta-analysis of 61 studies (>25,000 patients) found **31%** pooled **poststroke depression (PSD)** prevalence (**25%** at 1–5 years), tied to larger infarcts, worse ADL/cognitive recovery, and higher mortality; preventive **escitalopram** reduced 1-year PSD vs placebo (5× risk) and PST (2× risk), though depression rose 6 months after stopping escitalopram. <br><br>**Vascular depression** features psychomotor retardation, apathy, disability, MRI white-matter hyperintensities/lacunes, poor drug response, unstable remission, and higher dementia risk. <br><br>**Hypoactive delirium is misdiagnosed as depression up to 40% of the time** (often in inpatients refusing care); antidepressants have no role. <br><br>**Medication-induced depression** (benzodiazepines, opioids, steroids; **beta-blocker link is inconsistent**) should be suspected whenever mood symptoms start **within 1 month** of a new drug, especially without prior depression history.
+- **Screening tools, telecare, labs (Table 22.1), and neuroimaging:** **GDS-15 ≥5** flags need for further evaluation; **PHQ-2** has **83% sensitivity and 92% specificity**; **Mini-Cog** matches MMSE screening utility. A meta-analysis of 12 RCTs (1,663 older adults) showed **telecare** significantly reduced LLD symptoms vs usual care, peaking within **3 months** (especially in chronic illness). Per APA guidance, neuroimaging is **not routine** but is recommended **pre-ECT** and may be considered for late-onset first episodes without an obvious psychosocial stressor, focal neurologic signs, or treatment-resistant depression.
+
+**Medical conditions mimicking depression and corresponding lab tests**
+
+| Medical condition | Lab test |
+| --- | --- |
+| **Hypo- / hyperthyroidism** | TSH, free T4 |
+| **Vitamin deficiency** | Serum B12, methylmalonic acid (MMA), 25-OH vitamin D, folate |
+| **Anemia, infection** | Complete blood count with differential |
+| **Urinary tract infection** | Urinalysis |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 220–226</p>
+
+### Treatment selection, nonpharmacologic care, electroconvulsive therapy, and pharmacotherapy principles
+
+- **Antidepressant efficacy, STAR\*D, and moderators:** Overall efficacy is modest (**NNT 13** for response, **20** for remission). In **STAR\*D**, initial citalopram achieved ~**30% remission** and **45%–50% response**, rising to **>50% remission** after switching or augmenting (buspirone or bupropion), with **no difference** by age (>55 vs younger) or setting (primary care vs psychiatry); augmentation appeared slightly more effective than switching. <br><br>A patient-level meta-analysis (Nelson et al., 10 RCTs) found greatest drug–placebo separation in **longer illness duration (>10 years)** and moderate-to-severe depression (no benefit over placebo in shorter illness). Later onset, high baseline anxiety, and executive dysfunction predict poorer response.
+- **Prescribing strategy and stepwise algorithm (Box 22.5):** Choose agents by safety (including in frailty), side-effect profile, ease of discontinuation, dosing simplicity, titration steps, and low drug-interaction risk. Follow **"start low, go slow—but go!"**: start at ~**50% of target dose**, titrate after **4–7 days** to blunt transient GI/activation effects, and advance to the maximum tolerable dose before declaring failure; once stabilized on a tolerable dose, continuation matches younger adults. A stepwise LLD algorithm (Lenze et al.) sequences **SSRI → SNRI → aripiprazole augmentation**, reserving **rTMS, ketamine, or ECT** if traditional drugs are not tolerated (psychotherapy combinable at every step).
+
+**Patient and family education (Box 22.7)**
+
+| Education goal | Practical counseling tip |
+| --- | --- |
+| **Frame as medical illness** | Explain MDD like diabetes or hypertension and review symptoms/treatment; reinforce it is not merely treating "sadness" |
+| **Encourage active stance** | Ask "How long have you been fighting/struggling with depression?" rather than "How long have you been depressed?" |
+| **Reinforce daily dosing** | Clarify antidepressants are never PRN—do not double up on "bad days" or skip on "good days" |
+| **Set realistic scope** | Explain medications do not solve life problems; pair with psychosocial planning (social work, psychotherapy) |
+| **Anticipate early side effects** | Preemptively counsel on transient initial jitteriness and GI upset and dosing strategies to limit them |
+
+- **Class-specific pearls:**
+  - **SNRIs:** Comparable overall efficacy to SSRIs but add chronic pain benefits; **venlafaxine** is predominantly serotonergic below **150 mg/day**, whereas **duloxetine** gives balanced serotonin–norepinephrine action across diabetic neuropathy, fibromyalgia, chronic musculoskeletal pain, and poststroke neuropathy with depression.
+  - **Bupropion:** Unique mechanism with **smoking-cessation** indication, no sexual side effects, minimal weight gain, and negligible GI bleeding risk; can be overly activating, less effective for anxiety, and moderately inhibits **CYP2D6**.
+  - **Mirtazapine:** H1-mediated sedation is **greatest at lower doses (<15 mg/day)** and offset at higher doses by noradrenergic activity; immediate sleep benefit improves adherence and drove faster early rating-scale gains vs paroxetine in one RCT.
+  - **TCAs:** Secondary amines (**nortriptyline** and **desipramine**) are safest in older adults; obtain **baseline and follow-up ECGs** and **mandatory orthostatic BP**, using blood levels (therapeutic window for nortriptyline) to guide dosing.
+  - **Psychostimulants:** Work within **days** (useful in rehabilitation or end-of-life care for apathy, fatigue, executive dysfunction, or gait, though long-term efficacy is unknown). A 16-week RCT (n = 143) showed **citalopram + methylphenidate** outperformed either alone for mood and remission; take a thorough cardiac history and monitor BP and heart rate.
+- **Treatment-resistant depression (TRD) and novel therapies:** Affecting ~**one-third** of LLD patients (failure of 2 adequate antidepressant trials or relapse during treatment). In **OPTIMUM** Step 2, **lithium augmentation** and **switching to nortriptyline** yielded similar well-being and remission; preplanned moderation analysis showed augmentation beat switching **only in patients with <3 prior adequate trials**—after **≥3 failed trials**, consider **neuromodulation or ketamine**. <br><br>Geriatric lithium augmentation studies report **28%–71% response** (limited by monitoring burden); among SGAs, **aripiprazole** (watch akathisia) and **quetiapine** (watch somnolence) have the best evidence, though dropout from sedation/orthostasis and dementia mortality warnings apply. <br><br>**Intranasal esketamine** missed significance in TRANSFORM-3 (≥65 yr) but showed sustained gains in the SUSTAIN-2 open-label extension; preliminary IV ketamine data suggest rapid mood and executive-function gains, while psychedelic data in adults ≥65 remain minimal (only 19 of 1,400 participants across 36 studies).
+- **Psychotherapy and novel behavioral approaches:** A meta-analysis of 86 RCTs (10,165 participants) showed **CBT, behavioral activation, problem-solving therapy (PST), and life review therapy** have comparable efficacy (**SMD 0.52–0.99** vs usual care), with **CBT and life review therapy** showing the **lowest dropout rates**. **PST** is especially helpful in patients with **cognitive impairment**; **treatment initiation and participation therapy** targets health and medication adherence. <br><br>Novel modalities include **neuroplasticity-based computerized cognitive remediation (nCCR-GD)** (matched escitalopram with faster response—**4 vs 12 weeks**—and better executive function in one study) and **Engage therapy** ("reward exposure," noninferior to PST in preliminary data).
+- **ECT, rTMS, VNS, and exercise (Box 22.8):**
+  - **ECT:** **No absolute contraindications**; lowest mortality among general-anesthesia procedures; **60%–80% remission** and more effective in LLD than in younger adults; ideal for frail drug-intolerant patients or urgent response (failure to thrive, severe/psychotic depression, active SI). **Relapse reaches 85% within 6 months without maintenance pharmacotherapy**; watch short-term memory loss and **falls** (notably in nursing homes). Five-year **MODECT** outcomes (≥55 yr): two-thirds relapsed, 39% had cognitive impairment, and 28% died (comparable to other acute severe-LLD therapies).
+  - **rTMS:** Outpatient, no anesthesia, **30–40 min daily for 4–6 weeks**; only absolute contraindication is **head/nearby ferromagnetic implants**; rare seizure risk (**<1 in 10,000**); may need higher stimulation doses in older adults due to brain atrophy/white-matter disease. Pooled analysis of 7 RCTs (n = 275) found higher remission with **ECT (53%) vs rTMS (32%)**.
+  - **Vagus nerve stimulation (VNS):** Left vagal implant for chronic depression; preliminary tolerability/efficacy data, limited older-adult trials.
+  - **Exercise:** Standalone trials in LLD are inconsistent and low quality, though **exercise combined with antidepressants** shows promise in treatment-resistant LLD.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 227–232</p>
+
+### Adverse effects, treatment duration, overuse, and discontinuation
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Maintenance duration after first episode** | **No fixed period:** reassess benefit at every visit; a single episode needs little perpetual maintenance medication; continue indefinitely only after multiple past episodes or when depression returned in relation to stopping [[p. 1016](?chapter=65#p1016)]. | Approximately **1 year** after first episode. Extend or lifelong after a second or third episode; one 2-year maintenance trial showed **2.4× higher recurrence** on placebo vs paroxetine |
+| **Citalopram 20 mg/day age cutoff** | **>60 years** (≤20 mg/day) [[p. 929](?chapter=60#p929)] | **>65 years** (FDA guidance: max 40 mg/day ≤65 yr, max 20 mg/day >65 yr; notes directive does not formally extend to escitalopram and most real-world data show rare QTc prolongation) |
+
+- **SSRI adverse effects and monitoring (Box 22.6):**
+  - **CYP450 and GI effects:** **Paroxetine and fluoxetine** strongly inhibit **CYP2D6**, whereas **escitalopram, citalopram, and sertraline** have minimal P450 impact. Late GI effects include **constipation (paroxetine)** and **delayed, persistent diarrhea (sertraline)**; initial activation (insomnia, jitteriness) usually responds to dose or timing adjustments.
+  - **SIADH / hyponatremia:** Case-control and retrospective studies estimate **10%–40%** incidence (risk factors: older age, female sex, low weight, diuretics, low baseline sodium). Most cases develop **within 2 weeks** with nonspecific fatigue, anorexia, or confusion; consider checking **serum sodium at 2 weeks** in at-risk patients or those taking thiazides or NSAIDs.
+  - **Upper GI bleeding and anticoagulants:** Annual **NNH is 411** for SSRIs alone vs **106** combined with NSAIDs (median onset 25 weeks in spontaneous reports, though possible within month 1); **PPIs** reduce bleeding risk. Monitor **INR more frequently** on warfarin when starting or adjusting SSRI dose.
+  - **QTc and bradycardia:** Monitor ECGs closely in heart failure, bradyarrhythmias (including patients on **acetylcholinesterase inhibitors**), or concurrent QT-prolonging drugs.
+  - **Extrapyramidal symptoms:** SSRIs occasionally cause parkinsonism, dyskinesias, akathisia, or bruxism (~**3%** risk of EPS worsening, mainly tremor, in Parkinson's disease—though SSRIs/SNRIs remain generally well tolerated in PD; manage via dose reduction, discontinuation, or adding a β-blocker or benzodiazepine).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 227–230; citalopram (Celexa) FDA label, 2023, section 2.3: maximum 20 mg once daily above age 60, as in Hazzard Ch 60 Table 60-9 (p. 929)</p>
+
+### Approach to the patient, suicide risk, long-term care, and specialty referral
+
+- **Lethality, "silent suicide," and missed detection:** Older adults complete suicide at a **1 in 4** attempt-to-death ratio vs **1 in 200** in younger adults (greater planning, higher lethality, frailty, and isolation limiting rescue); **voluntarily stopping eating and drinking (VSED)** can represent unrecognized "silent suicide." Psychiatric illness is present in **71%–97%** of older-adult suicides; while **94%** of older suicide attempters saw a health professional in the prior 12 months, only **4%** were diagnosed with a mood disorder beforehand (**51%** afterward).
+- **Protective factors and collaborative prevention:** Unlike in young adults, **antidepressants significantly decrease suicidal ideation and gestures in older adults**. Physical comorbidity raises suicide risk **3- to 9-fold** depending on condition count; **social connectedness** cuts mortality roughly in half. **IMPACT** significantly reduced depressive symptoms and **PROSPECT** reduced suicidal ideation via care managers and house calls; **telephone follow-up** can effectively substitute for face-to-face mental health visits.
+- **Additional suicide risk factors (Box 22.3):** Beyond Hazzard's core list, Ham's highlights prior suicide attempts, end-of-life issues, financial restriction, unresolved relationship conflicts or bereavement, trauma (violence, abuse, neglect), dislocation/disaster/conflict, healthcare barriers, stigma (including help-seeking stigma), and harmful use of alcohol, caffeine, tobacco, or prescribed/non-prescribed drugs.
+
+**Approaching a patient about suicide — four-step dialogue (Box 22.4)**
+
+| Step | Dialogue approach |
+| --- | --- |
+| **1. Break the ice** | Normalize passive thoughts ("life is not worth living" or not wanting to be around) and ask if the patient experiences them |
+| **2. Identify presence or absence of a plan** | Ask whether those thoughts ever include wanting to end their life |
+| **3. Expand in detail** | Ask whether they have thought of a specific method (giving examples such as overdosing is not harmful and may help elicit details) |
+| **4. Establish intent** | Ask about any past self-harm attempts and whether they have thoughts of acting now |
+
+- **Urgent and specialty referral:** Refer patients with **chronic suicidal ideation or previous suicide attempts** to a psychiatric provider, and refer acutely unsafe patients promptly to the **emergency department** for psychiatric evaluation and possible hospitalization.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 225–226</p>
+
+</div>
 
 ## Israeli context
 
@@ -229,132 +368,3 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-
-### Epidemiology, pathophysiology, and distinctive geriatric features
-
-- **Prevalence across settings and subtypes:** Major depression affects **1%–5%** of community-dwelling older adults, **11.5%** of older hospital inpatients, **13.5%–14%** of those receiving home healthcare, and **14%–20%** of nursing-home residents; late-life depression (LLD) goes undiagnosed **more than half the time** in primary care. **Subsyndromal (minor) depression** is **2–3× more common** than MDD (~**9.8%** community; up to **35%** in geriatric primary care), increases with age, and carries disability and mortality risks similar to MDD (vision loss was the most strongly associated medical condition in one study). Globally, pandemic-era reviews found a pooled LLD prevalence of **25%**, lifting depression to the second leading cause of years lived with disability worldwide.
-- **Mortality and comorbidity burden:** Longitudinal cohorts show baseline depressive symptoms raise mortality roughly **1.5-fold**—even independent of cardiovascular events—and elevate postoperative mortality after cardiac procedures. Major depression affects **20%–40%** of older patients with heart failure or acute MI, and SSRI use in ischemic heart disease is associated with reduced MI risk.
-- **Neurobiology and risk factors (Box 22.1):** Compared with early-onset depression, family history and genetics play a less consistent role in late-onset depression, whereas **frontolimbic circuit disruption** explains the strong link with stroke, cerebrovascular disease, Parkinson's disease, and Alzheimer's disease. Key risk factors include chronic medical illness, widowed/divorced/single status, bereavement, genetics, relocation, physical inactivity, functional disability, social isolation, insomnia, cognitive impairment, lower socioeconomic status, and substance or alcohol use disorders.
-- **Distinctive geriatric symptoms:** Compared with younger adults, older depressed patients report more **somatic complaints (especially gastrointestinal)**, **illness anxiety**, and **irritability**, and less guilt or low self-esteem; they also have higher rates of **psychotic** and **severe melancholic** depression with prominent appetite and weight loss (up to failure to thrive).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 218–220, 223</p>
-
-### Clinical presentation, screening, and diagnosis
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Prolonged grief duration cutoff** | **6 or 12 months** after the death (DSM-V complex bereavement disorder) [[p. 80](?chapter=4#p80)]. | Notes persistent complex bereavement disorder (**≥12 months**). Also ICD-11 prolonged grief disorder (**≥6 months**) |
-
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pre-drug mania check (From Ham's 8e, p. 224)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">GDS-15 ≥5 (or suspected depression): screen mood history for prior mania
-Past manic episode ≥7 days with ≥3 features?
-yes: Treat bipolar depression with lithium or lamotrigine; avoid antidepressants
-no: Unipolar depression therapy appropriate</code></pre>
-
-- **Persistent depressive disorder (dysthymia):** DSM-5 defines duration **>2 years** with **≥2** symptoms (appetite change, sleep disturbance, low energy/fatigue, poor concentration, indecisiveness, hopelessness, low self-esteem). Unlikely to begin de novo in late life, though it can persist from midlife.
-- **Bipolar screening (Box 22.2):** Bipolar depression looks identical to unipolar depression; screen directly for prior mania (≥7 days of persistently elevated, expansive, or irritable mood plus ≥3 features below) before prescribing antidepressants, as mood stabilizers (**lithium or lamotrigine**) are first-line. Confirm that symptoms occurred **persistently together as an episode** (not isolated inter-episode anxiety), exclude illicit substance use, and gather collateral history when uncertain.
-
-**Abbreviated criteria for identifying a manic episode (≥7 days + ≥3 features)**
-
-| Criterion | Clinical clue / screening note |
-| --- | --- |
-| **Inflated self-esteem / grandiosity** | Challenging authority or suspiciousness that others are plotting against them |
-| **Decreased need for sleep** | Sleeping ~3 hours without daytime fatigue (ask about daytime naps to exclude sleep disorders) |
-| **Increased distractibility** | Difficulty focusing on one task at a time |
-| **Increased goal-directed activity** | Taking on multiple projects simultaneously |
-| **Impulsivity** | Risky behavior without considering consequences |
-| **Rapid or racing thoughts** | Multiple unrelated thoughts at once; trouble expressing them |
-| **Talkativity** | Rapid speech forcing others to interrupt |
-
-- **Normal vs complicated grief:** Normal bereavement usually causes minimal functional impairment, involves passive thoughts of "joining" the deceased rather than active suicidal intent, and may include brief sensory illusions (glimpsing or hearing the deceased)—whereas florid prolonged hallucinations or delusions signal another psychiatric disorder. Recovery generally begins within 1 year (culturally variable). Complicated grief affects **7%–20%** overall and up to **25%** of older adults (higher after sudden pandemic-related deaths), responds inconsistently to standard MDD drugs or psychotherapy, and responds better to **complicated grief therapy (CGT)** (combining CBT and IPT) than to standard IPT in older adults.
-- **Depression, dementia, and cognitive clues:** One cohort linked midlife depression to a **20%** higher dementia risk, late-life-only symptoms to **70%** (and **2× AD risk**, often an AD prodrome), and both midlife + late-life symptoms to **80%** (**>3× vascular dementia risk**), though a 28-year cohort (>10,000 adults) linked only late-life symptoms to dementia. First-episode LLD showed **entorhinal** (rather than hippocampal) volume loss in one study, while an autopsy study (n = 145) found no excess AD or vascular pathology. On exam, depressed patients often show poor effort, inconsistent memory scores, intact **recognition memory**, and strong response to **semantic prompts** during recall; refer unclear cases for neuropsychological testing and refer depressed older adults with new cognitive changes for cognitive evaluation.
-- **Poststroke depression, vascular depression, delirium, and drugs:** Meta-analysis of 61 studies (>25,000 patients) found **31%** pooled **poststroke depression (PSD)** prevalence (**25%** at 1–5 years), tied to larger infarcts, worse ADL/cognitive recovery, and higher mortality; preventive **escitalopram** reduced 1-year PSD vs placebo (5× risk) and PST (2× risk), though depression rose 6 months after stopping escitalopram. **Vascular depression** features psychomotor retardation, apathy, disability, MRI white-matter hyperintensities/lacunes, poor drug response, unstable remission, and higher dementia risk. **Hypoactive delirium is misdiagnosed as depression up to 40% of the time** (often in inpatients refusing care); antidepressants have no role. **Medication-induced depression** (benzodiazepines, opioids, steroids; **beta-blocker link is inconsistent**) should be suspected whenever mood symptoms start **within 1 month** of a new drug, especially without prior depression history.
-- **Screening tools, telecare, labs (Table 22.1), and neuroimaging:** **GDS-15 ≥5** flags need for further evaluation; **PHQ-2** has **83% sensitivity and 92% specificity**; **Mini-Cog** matches MMSE screening utility. A meta-analysis of 12 RCTs (1,663 older adults) showed **telecare** significantly reduced LLD symptoms vs usual care, peaking within **3 months** (especially in chronic illness). Per APA guidance, neuroimaging is **not routine** but is recommended **pre-ECT** and may be considered for late-onset first episodes without an obvious psychosocial stressor, focal neurologic signs, or treatment-resistant depression.
-
-**Medical conditions mimicking depression and corresponding lab tests**
-
-| Medical condition | Lab test |
-| --- | --- |
-| **Hypo- / hyperthyroidism** | TSH, free T4 |
-| **Vitamin deficiency** | Serum B12, methylmalonic acid (MMA), 25-OH vitamin D, folate |
-| **Anemia, infection** | Complete blood count with differential |
-| **Urinary tract infection** | Urinalysis |
-
-<p class="section-sources">Sources: Ham's 8e, pp. 220–226</p>
-
-### Treatment selection, nonpharmacologic care, electroconvulsive therapy, and pharmacotherapy principles
-
-- **Antidepressant efficacy, STAR\*D, and moderators:** Overall efficacy is modest (**NNT 13** for response, **20** for remission). In **STAR\*D**, initial citalopram achieved ~**30% remission** and **45%–50% response**, rising to **>50% remission** after switching or augmenting (buspirone or bupropion), with **no difference** by age (>55 vs younger) or setting (primary care vs psychiatry); augmentation appeared slightly more effective than switching. A patient-level meta-analysis (Nelson et al., 10 RCTs) found greatest drug–placebo separation in **longer illness duration (>10 years)** and moderate-to-severe depression (no benefit over placebo in shorter illness). Later onset, high baseline anxiety, and executive dysfunction predict poorer response.
-- **Prescribing strategy and stepwise algorithm (Box 22.5):** Choose agents by safety (including in frailty), side-effect profile, ease of discontinuation, dosing simplicity, titration steps, and low drug-interaction risk. Follow **"start low, go slow—but go!"**: start at ~**50% of target dose**, titrate after **4–7 days** to blunt transient GI/activation effects, and advance to the maximum tolerable dose before declaring failure; once stabilized on a tolerable dose, continuation matches younger adults. A stepwise LLD algorithm (Lenze et al.) sequences **SSRI → SNRI → aripiprazole augmentation**, reserving **rTMS, ketamine, or ECT** if traditional drugs are not tolerated (psychotherapy combinable at every step).
-
-**Patient and family education (Box 22.7)**
-
-| Education goal | Practical counseling tip |
-| --- | --- |
-| **Frame as medical illness** | Explain MDD like diabetes or hypertension and review symptoms/treatment; reinforce it is not merely treating "sadness" |
-| **Encourage active stance** | Ask "How long have you been fighting/struggling with depression?" rather than "How long have you been depressed?" |
-| **Reinforce daily dosing** | Clarify antidepressants are never PRN—do not double up on "bad days" or skip on "good days" |
-| **Set realistic scope** | Explain medications do not solve life problems; pair with psychosocial planning (social work, psychotherapy) |
-| **Anticipate early side effects** | Preemptively counsel on transient initial jitteriness and GI upset and dosing strategies to limit them |
-
-- **Class-specific pearls:**
-  - **SNRIs:** Comparable overall efficacy to SSRIs but add chronic pain benefits; **venlafaxine** is predominantly serotonergic below **150 mg/day**, whereas **duloxetine** gives balanced serotonin–norepinephrine action across diabetic neuropathy, fibromyalgia, chronic musculoskeletal pain, and poststroke neuropathy with depression.
-  - **Bupropion:** Unique mechanism with **smoking-cessation** indication, no sexual side effects, minimal weight gain, and negligible GI bleeding risk; can be overly activating, less effective for anxiety, and moderately inhibits **CYP2D6**.
-  - **Mirtazapine:** H1-mediated sedation is **greatest at lower doses (<15 mg/day)** and offset at higher doses by noradrenergic activity; immediate sleep benefit improves adherence and drove faster early rating-scale gains vs paroxetine in one RCT.
-  - **TCAs:** Secondary amines (**nortriptyline** and **desipramine**) are safest in older adults; obtain **baseline and follow-up ECGs** and **mandatory orthostatic BP**, using blood levels (therapeutic window for nortriptyline) to guide dosing.
-  - **Psychostimulants:** Work within **days** (useful in rehabilitation or end-of-life care for apathy, fatigue, executive dysfunction, or gait, though long-term efficacy is unknown). A 16-week RCT (n = 143) showed **citalopram + methylphenidate** outperformed either alone for mood and remission; take a thorough cardiac history and monitor BP and heart rate.
-- **Treatment-resistant depression (TRD) and novel therapies:** Affecting ~**one-third** of LLD patients (failure of 2 adequate antidepressant trials or relapse during treatment). In **OPTIMUM** Step 2, **lithium augmentation** and **switching to nortriptyline** yielded similar well-being and remission; preplanned moderation analysis showed augmentation beat switching **only in patients with <3 prior adequate trials**—after **≥3 failed trials**, consider **neuromodulation or ketamine**. Geriatric lithium augmentation studies report **28%–71% response** (limited by monitoring burden); among SGAs, **aripiprazole** (watch akathisia) and **quetiapine** (watch somnolence) have the best evidence, though dropout from sedation/orthostasis and dementia mortality warnings apply. **Intranasal esketamine** missed significance in TRANSFORM-3 (≥65 yr) but showed sustained gains in the SUSTAIN-2 open-label extension; preliminary IV ketamine data suggest rapid mood and executive-function gains, while psychedelic data in adults ≥65 remain minimal (only 19 of 1,400 participants across 36 studies).
-- **Psychotherapy and novel behavioral approaches:** A meta-analysis of 86 RCTs (10,165 participants) showed **CBT, behavioral activation, problem-solving therapy (PST), and life review therapy** have comparable efficacy (**SMD 0.52–0.99** vs usual care), with **CBT and life review therapy** showing the **lowest dropout rates**. **PST** is especially helpful in patients with **cognitive impairment**; **treatment initiation and participation therapy** targets health and medication adherence. Novel modalities include **neuroplasticity-based computerized cognitive remediation (nCCR-GD)** (matched escitalopram with faster response—**4 vs 12 weeks**—and better executive function in one study) and **Engage therapy** ("reward exposure," noninferior to PST in preliminary data).
-- **ECT, rTMS, VNS, and exercise (Box 22.8):**
-  - **ECT:** **No absolute contraindications**; lowest mortality among general-anesthesia procedures; **60%–80% remission** and more effective in LLD than in younger adults; ideal for frail drug-intolerant patients or urgent response (failure to thrive, severe/psychotic depression, active SI). **Relapse reaches 85% within 6 months without maintenance pharmacotherapy**; watch short-term memory loss and **falls** (notably in nursing homes). Five-year **MODECT** outcomes (≥55 yr): two-thirds relapsed, 39% had cognitive impairment, and 28% died (comparable to other acute severe-LLD therapies).
-  - **rTMS:** Outpatient, no anesthesia, **30–40 min daily for 4–6 weeks**; only absolute contraindication is **head/nearby ferromagnetic implants**; rare seizure risk (**<1 in 10,000**); may need higher stimulation doses in older adults due to brain atrophy/white-matter disease. Pooled analysis of 7 RCTs (n = 275) found higher remission with **ECT (53%) vs rTMS (32%)**.
-  - **Vagus nerve stimulation (VNS):** Left vagal implant for chronic depression; preliminary tolerability/efficacy data, limited older-adult trials.
-  - **Exercise:** Standalone trials in LLD are inconsistent and low quality, though **exercise combined with antidepressants** shows promise in treatment-resistant LLD.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 227–232</p>
-
-### Adverse effects, treatment duration, overuse, and discontinuation
-
-**Where Hazzard and Ham's differ**
-
-| Topic | Hazzard | Ham's |
-| --- | --- | --- |
-| **Maintenance duration after first episode** | **No fixed period:** reassess benefit at every visit; a single episode needs little perpetual maintenance medication; continue indefinitely only after multiple past episodes or when depression returned in relation to stopping [[p. 1016](?chapter=65#p1016)]. | Approximately **1 year** after first episode. Extend or lifelong after a second or third episode; one 2-year maintenance trial showed **2.4× higher recurrence** on placebo vs paroxetine |
-| **Citalopram 20 mg/day age cutoff** | **>60 years** (≤20 mg/day) [[p. 929](?chapter=60#p929)] | **>65 years** (FDA guidance: max 40 mg/day ≤65 yr, max 20 mg/day >65 yr; notes directive does not formally extend to escitalopram and most real-world data show rare QTc prolongation) |
-
-- **SSRI adverse effects and monitoring (Box 22.6):**
-  - **CYP450 and GI effects:** **Paroxetine and fluoxetine** strongly inhibit **CYP2D6**, whereas **escitalopram, citalopram, and sertraline** have minimal P450 impact. Late GI effects include **constipation (paroxetine)** and **delayed, persistent diarrhea (sertraline)**; initial activation (insomnia, jitteriness) usually responds to dose or timing adjustments.
-  - **SIADH / hyponatremia:** Case-control and retrospective studies estimate **10%–40%** incidence (risk factors: older age, female sex, low weight, diuretics, low baseline sodium). Most cases develop **within 2 weeks** with nonspecific fatigue, anorexia, or confusion; consider checking **serum sodium at 2 weeks** in at-risk patients or those taking thiazides or NSAIDs.
-  - **Upper GI bleeding and anticoagulants:** Annual **NNH is 411** for SSRIs alone vs **106** combined with NSAIDs (median onset 25 weeks in spontaneous reports, though possible within month 1); **PPIs** reduce bleeding risk. Monitor **INR more frequently** on warfarin when starting or adjusting SSRI dose.
-  - **QTc and bradycardia:** Monitor ECGs closely in heart failure, bradyarrhythmias (including patients on **acetylcholinesterase inhibitors**), or concurrent QT-prolonging drugs.
-  - **Extrapyramidal symptoms:** SSRIs occasionally cause parkinsonism, dyskinesias, akathisia, or bruxism (~**3%** risk of EPS worsening, mainly tremor, in Parkinson's disease—though SSRIs/SNRIs remain generally well tolerated in PD; manage via dose reduction, discontinuation, or adding a β-blocker or benzodiazepine).
-
-<p class="section-sources">Sources: Ham's 8e, pp. 227–230; citalopram (Celexa) FDA label, 2023, section 2.3: maximum 20 mg once daily above age 60, as in Hazzard Ch 60 Table 60-9 (p. 929)</p>
-
-### Approach to the patient, suicide risk, long-term care, and specialty referral
-
-- **Lethality, "silent suicide," and missed detection:** Older adults complete suicide at a **1 in 4** attempt-to-death ratio vs **1 in 200** in younger adults (greater planning, higher lethality, frailty, and isolation limiting rescue); **voluntarily stopping eating and drinking (VSED)** can represent unrecognized "silent suicide." Psychiatric illness is present in **71%–97%** of older-adult suicides; while **94%** of older suicide attempters saw a health professional in the prior 12 months, only **4%** were diagnosed with a mood disorder beforehand (**51%** afterward).
-- **Protective factors and collaborative prevention:** Unlike in young adults, **antidepressants significantly decrease suicidal ideation and gestures in older adults**. Physical comorbidity raises suicide risk **3- to 9-fold** depending on condition count; **social connectedness** cuts mortality roughly in half. **IMPACT** significantly reduced depressive symptoms and **PROSPECT** reduced suicidal ideation via care managers and house calls; **telephone follow-up** can effectively substitute for face-to-face mental health visits.
-- **Additional suicide risk factors (Box 22.3):** Beyond Hazzard's core list, Ham's highlights prior suicide attempts, end-of-life issues, financial restriction, unresolved relationship conflicts or bereavement, trauma (violence, abuse, neglect), dislocation/disaster/conflict, healthcare barriers, stigma (including help-seeking stigma), and harmful use of alcohol, caffeine, tobacco, or prescribed/non-prescribed drugs.
-
-**Approaching a patient about suicide — four-step dialogue (Box 22.4)**
-
-| Step | Dialogue approach |
-| --- | --- |
-| **1. Break the ice** | Normalize passive thoughts ("life is not worth living" or not wanting to be around) and ask if the patient experiences them |
-| **2. Identify presence or absence of a plan** | Ask whether those thoughts ever include wanting to end their life |
-| **3. Expand in detail** | Ask whether they have thought of a specific method (giving examples such as overdosing is not harmful and may help elicit details) |
-| **4. Establish intent** | Ask about any past self-harm attempts and whether they have thoughts of acting now |
-
-- **Urgent and specialty referral:** Refer patients with **chronic suicidal ideation or previous suicide attempts** to a psychiatric provider, and refer acutely unsafe patients promptly to the **emergency department** for psychiatric evaluation and possible hospitalization.
-
-<p class="section-sources">Sources: Ham's 8e, pp. 225–226</p>
-
-</div>

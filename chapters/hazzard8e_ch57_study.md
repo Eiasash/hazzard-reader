@@ -378,7 +378,9 @@ Dementias from alcohol, prions, hydrocephalus, or chronic infection require prom
 
 ### Alcohol-related dementias
 
-Persistent alcohol dementia leaves executive, visuospatial, and sustained-attention deficits after abstinence, sparing language with proportionate amnesia. **Wernicke–Korsakoff syndrome** begins acutely with confusion, nystagmus, and ataxia demanding immediate thiamine. Its chronic phase causes disproportionate episodic amnesia, confabulation, spared semantic memory, and a remote-memory gradient. Wernicke–Korsakoff uniquely impairs both recognition and remote memory, whereas persistent alcohol dementia often spares recognition. Alcohol dementias may stabilize with abstinence, nutrition, and daily routine.
+Persistent alcohol dementia leaves executive, visuospatial, and sustained-attention deficits after abstinence, sparing language with proportionate amnesia.
+
+**Wernicke–Korsakoff syndrome** begins acutely with confusion, nystagmus, and ataxia demanding immediate thiamine. Its chronic phase causes disproportionate episodic amnesia, confabulation, spared semantic memory, and a remote-memory gradient. Wernicke–Korsakoff uniquely impairs both recognition and remote memory, whereas persistent alcohol dementia often spares recognition. Alcohol dementias may stabilize with abstinence, nutrition, and daily routine.
 
 ### Prion diseases
 
