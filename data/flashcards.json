@@ -5185,7 +5185,7 @@
     "id": "ch44-parkinson-nightmares",
     "chapter": "44",
     "front": "Parkinson disease, hyposmia and nightmares prompt questions about witnessed dream enactment. Which offered drug addresses RBD (REM sleep behavior disorder)?",
-    "back": "Melatonin (specifically immediate-release). Prolonged-release formulations like Circadin have uncertain efficacy for RBD, and environmental safety must also be addressed.",
+    "back": "Melatonin; the exam key names Circadin. Today's guideline suggests immediate-release melatonin, since prolonged-release formulations like Circadin have uncertain efficacy for RBD, and environmental safety must also be addressed.",
     "page": 655,
     "anchor": "exam-p655-mcq-4c92bbd3cca86626e195a256",
     "questionIds": [
@@ -5218,7 +5218,7 @@
     "id": "ch44-injurious-rbd",
     "chapter": "44",
     "front": "A man with Parkinson disease taking bupropion falls from bed during a dream and fractures his hip. What intervention targets the sleep disorder?",
-    "back": "Improve bedroom safety and consider immediate-release melatonin for RBD. Prolonged-release formulations have weaker evidence, and bupropion is not a typical RBD precipitant.",
+    "back": "Improve bedroom safety and give melatonin for RBD; the exam key names Circadin. Today's guideline suggests the immediate-release form, prolonged-release melatonin has weaker evidence, and bupropion is not a typical RBD precipitant.",
     "page": 655,
     "anchor": "exam-p655-mcq-0e047bf953f0e6f426a35fb0",
     "questionIds": [
@@ -10923,7 +10923,7 @@
   {
     "id": "ch44-study-recall-4",
     "chapter": "44",
-    "front": "What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is 1-year adherence, and what pharmacotherapy is now approved for OSA with obesity?",
+    "front": "What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is adherence after a year, and which drug, not yet in Hazzard, is now approved for OSA with obesity?",
     "back": "CPAP (5–20 cm H2O), 50%–70% 1-year adherence, and weekly tirzepatide; CPAP is well tolerated in mild-moderate dementia, and tirzepatide reduces obesity-driven moderate-severe OSA. (p. 649)",
     "questionIds": [],
     "recallKeys": [
@@ -14683,7 +14683,7 @@
     "id": "ch101-study-recall-12",
     "chapter": "101",
     "front": "What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?",
-    "back": "Schirmer ≤5 mm/5 min and biopsy ≥1 focus/4 mm² (≥50 lymphocytes) per 2016 ACR/EULAR criteria, confirming objective lacrimal hypofunction and focal sialadenitis. (p. 1622)",
+    "back": "Schirmer less than 5 mm in 5 minutes and biopsy with more than 1 focus per 4 mm²; the ACR/EULAR criteria also count exactly 5 mm and exactly 1 focus. (p. 1622)",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-12"
@@ -21931,8 +21931,8 @@
   {
     "id": "ch84-study-20",
     "chapter": "84",
-    "front": "When is fecal microbiota therapy offered for C. difficile infection in current practice?",
-    "back": "Current practice: offer fecal microbiota-based therapy after antibiotics for a second recurrence (third episode), or earlier if at high risk for further recurrence (AGA Clinical Practice Update). Avoid fecal microbiota-based therapies in severely immunocompromised adults (AGA guideline). Hazzard's indication is 3 or more mild-to-moderate episodes and failure of a 6- to 8-week vancomycin taper [p. 1305].",
+    "front": "When is fecal microbiota therapy offered for C. difficile infection?",
+    "back": "Exam: after 3 or more mild-to-moderate episodes and failure of a 6- to 8-week vancomycin taper [p. 1305]. Now: offer it after antibiotics for a second recurrence (third episode), or earlier if at high risk for further recurrence (AGA Clinical Practice Update). Avoid fecal microbiota-based therapies in severely immunocompromised adults (AGA guideline).",
     "questionIds": [],
     "recallKeys": [
       "84s:20"
@@ -22425,15 +22425,15 @@
   {
     "id": "ch11-study-4",
     "chapter": "11",
-    "front": "How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?",
-    "back": "Israel offers eligible adults annual FOBT from age 50 (Ministry of Health). Refer a positive result for colonoscopy [p. 161]. Hazzard advises discussing willingness to undergo colonoscopy before testing [p. 163].",
+    "front": "From what age is an average-risk adult screened for colorectal cancer in the book and in Israel, and what follows a positive test?",
+    "back": "The book starts at age 45 [p. 163]. Israel offers annual FOBT from age 50 (Ministry of Health). Refer a positive result for colonoscopy [p. 161], and ask before testing whether the patient would accept one [p. 163].",
     "questionIds": [],
     "recallKeys": [
       "11s:4"
     ],
     "fromRecall": true,
-    "anchor": "p161",
-    "page": 161
+    "anchor": "p163",
+    "page": 163
   },
   {
     "id": "ch11-study-5",
@@ -22451,8 +22451,8 @@
   {
     "id": "ch11-study-6",
     "chapter": "11",
-    "front": "When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?",
-    "back": "Low-dose CT reduced lung cancer mortality after 6 years [p. 163]. Israel screens adults aged 60–74 with ≥20 pack-years who smoke or quit within 15 years (Ministry of Health). Repeat screening biennially after a Lung-RADS 1 result.",
+    "front": "When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in the book and in Israel?",
+    "back": "Low-dose CT reduced lung cancer mortality after 6 years [p. 163]. Book: annual scans at ages 55–74 (up to 80) with ≥30 pack-years, smoking now or quit within 15 years [p. 164]. Israel: ages 60–74 with ≥20 pack-years, repeated biennially after a normal scan (Ministry of Health).",
     "questionIds": [],
     "recallKeys": [
       "11s:6"
@@ -24754,7 +24754,7 @@
   {
     "id": "ch91-study-1",
     "chapter": "91",
-    "front": "What did NLST and NELSON show, and who qualifies for low-dose CT screening in Israel?",
+    "front": "Hazzard screens yearly with low-dose CT at ages 55–80 with 30 pack-years: what did NLST and NELSON show, and who qualifies in Israel?",
     "back": "LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men); Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years. (p. 1422)",
     "questionIds": [],
     "recallKeys": [

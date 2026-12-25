@@ -48,15 +48,13 @@ Survival meta-analysis estimates **11 years** (10.7 years) to prevent 1 breast c
 
 **Overdiagnosis** rises with age, affecting 12% to 29% when biennial screening stops at 74. It reaches 17% to 41% at age 80 and 32% to 48% at age 90. In one study of frail community-dwelling women, 17% experienced burdens from false positives, overdiagnosis, or refused work-ups. Biopsies can also distress cognitively impaired women.
 
-The US Preventive Services Task Force (USPSTF), as cited in Hazzard, recommends mammography every 2 years at ages 50 to 74, with insufficient evidence at age 75 and older. The American Cancer Society (ACS) advises annual screening at ages 45 to 54, and biennial screening from age 55 while life expectancy exceeds **10 years**. Hazzard's authors advise against screening below 10 years of life expectancy.
-
-> Current practice (not the book): Israel’s Ministry of Health recommends biennial screening mammography for average-risk women aged 50–74.
+The US Preventive Services Task Force (USPSTF), as cited in Hazzard, recommends mammography every 2 years at ages 50 to 74, with insufficient evidence at age 75 and older. The American Cancer Society (ACS) advises annual screening at ages 45 to 54, and biennial screening from age 55 while life expectancy exceeds **10 years**. Hazzard's authors advise against screening below 10 years of life expectancy. Israel's health basket covers biennial mammography at ages 50 to 74<span class="study-source-link"> (Ministry of Health, September 2026)</span>.
 
 ### Colorectal cancer
 
 Guaiac-based FOBT reduced colorectal cancer mortality by 11% to 16% in three European trials. Another large trial showed a 22% to 32% overall reduction and 53% at ages 70 to 80. Meta-analysis indicates FOBT takes about **10 years** (10.3 years) to prevent 1 death per 1,000 screened. Flexible sigmoidoscopy every 3 to 5 years shows a similar interval, and colonoscopy also permits polypectomy to prevent cancer.
 
-Guidelines offer annual FOBT or fecal immunochemical testing (FIT), flexible sigmoidoscopy every **5 years**, or colonoscopy every 10 years. No trial proves one option superior. The guidelines Hazzard cites screen from age 45 to 75 and offer screening selectively at 76 to 85.
+Guidelines offer annual FOBT or fecal immunochemical testing (FIT), flexible sigmoidoscopy every **5 years**, or colonoscopy every 10 years. No trial proves one option superior; in a trial of younger adults, biennial FIT was noninferior to colonoscopy for colorectal cancer deaths at 10 years<span class="study-source-link"> (COLONPREV, 2025)</span>. The guidelines Hazzard cites screen from age 45 to 75 and offer screening selectively at 76 to 85.
 
 Selective screening at ages 76 to 85 depends on overall health and prior screening. Discourage screening after age 85 or when life expectancy is under **10 years**. Never-screened healthy older adults may gain the most.
 
@@ -67,9 +65,7 @@ Selective screening at ages 76 to 85 depends on overall health and prior screeni
 - Cardiorespiratory events: 12 per 1,000
 - Death: 1 per 1,000
 
-> Current practice (not the book): Israel offers average-risk adults annual fecal occult blood testing at ages 50–75, referring positive tests for colonoscopy.
-
-> Current practice (not the book): In COLONPREV, biennial fecal immunochemical testing was noninferior to colonoscopy for colorectal cancer mortality at 10 years<span class="study-source-link"> — COLONPREV, 2025</span>. At ages 50–69, participation was 39.9% versus 31.8%.
+> Current practice (not the book): Exam: screen from age 45 to 75, by stool test, sigmoidoscopy or colonoscopy. Now: Israel screens from age 50 to 75, by annual fecal occult blood test. <span class="study-source-link">— Ministry of Health, September 2026</span>
 
 ### Hearing and diabetes screening
 
@@ -102,13 +98,11 @@ False positives and harms are common. In NLST, 39% of screened participants had 
 
 Guidelines cited by Hazzard advise annual low-dose CT for smokers with ≥30 pack-years who still smoke or quit within **15 years**. Screening starts at age 55 and continues to ages 74 to 80, depending on the society. Stop after 15 smoke-free years, when comorbidities preclude curative treatment, or when life expectancy is under 10 years. Always discuss false-positive nodules, repeat scans, and invasive follow-up beforehand.
 
-> Current practice (not the book): Israel offers low-dose chest computed tomography at ages 60–74 with at least 20 pack-years. Eligible adults smoke or quit within 15 years, repeating negative scans every two years<span class="study-source-link"> — Israel Ministry of Health, circular 01/2026</span>.
+> Current practice (not the book): Exam: annual low-dose CT at ages 55 to 74 (up to 80) with 30 or more pack-years. Now: in Israel, ages 60 to 74 with 20 or more pack-years, biennial after a normal scan. <span class="study-source-link">— Ministry of Health, circular 1/2026</span>
 
 ### Prostate cancer
 
-Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction. Hazzard’s text describes individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years and advises against screening over age 70 [p. 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
-
-> Current practice (not the book): The Israeli Ministry of Health prostate cancer report notes professional bodies advised against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history<span class="study-source-link"> — ICDC, 2024</span>.
+Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction. Hazzard’s text describes individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years and advises against screening over age 70 [p. 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening. In Israel, decide on PSA together with the man, from his medical and family history<span class="study-source-link"> (Ministry of Health, 2024)</span>.
 
 ```chart
 type: bar
@@ -146,9 +140,7 @@ Treating depression differs because most antidepressants act within **6 to 8 wee
 
 Randomized primary-prevention statin evidence after age 75 is sparse. The American College of Cardiology/American Heart Association (ACC/AHA) guideline recommends clinical risk assessment. Moderate-intensity statins are reasonable for low-density lipoprotein cholesterol (LDL-C) of **70 to 189 mg/dL** (1.8 to 4.9 mmol/L).
 
-Stopping statins may be reasonable with frailty, multimorbidity, functional decline, or limited life expectancy. The **Pooled Cohort Equations** risk calculator was derived only up to age 79. It performs suboptimally in older adults.
-
-> Current practice (not the book): Israeli guidelines allow low- or moderate-intensity statins for primary prevention after age 75. Consider them when cardiovascular risk is high and functional status permits.
+Stopping statins may be reasonable with frailty, multimorbidity, functional decline, or limited life expectancy. The **Pooled Cohort Equations** risk calculator was derived only up to age 79. It performs suboptimally in older adults. For primary prevention after age 75, Israel also accepts a low-intensity statin when cardiovascular risk is high and function is good<span class="study-source-link"> (Israeli dyslipidemia guideline, 2021)</span>.
 
 **Time to benefit and harms of chronic treatments**
 
@@ -182,21 +174,17 @@ In Hazzard's schedule, unvaccinated adults aged 65 or older receive one **PCV13*
 
 Vaccination is also advised below age 65 for risk factors such as smoking, diabetes, and chronic lung disease. Local pain and erythema are common. Serious adverse reactions are rare.
 
-> Current practice (not the book): Israel recommends one 20-valent pneumococcal conjugate vaccine (PCV20) dose from age 65. Give it from age 18 for risk conditions including chronic lung disease.
+> Current practice (not the book): Exam: PCV13 once, then PPSV23 once, 6 to 12 months later. Now: in Israel, one dose of the 20-valent vaccine (PCV20) instead of both. <span class="study-source-link">— Ministry of Health, May 2025</span>
 
 ### Influenza vaccination
 
-Annual influenza vaccination protects older adults against winter epidemics, lowering morbidity and mortality. It is recommended from age 6 months. In a trial of 31,989 adults aged 65 or older, high-dose vaccine cut laboratory-confirmed influenza by **24.2%** versus standard dose. Local soreness is common, whereas Guillain–Barré syndrome is rare (1 to 2 excess cases per 1 million vaccinated).
-
-> Current practice (not the book): Israel recommends annual influenza vaccination from 6 months with an age-appropriate vaccine. From age 65, high-dose vaccine shows clinical benefit over standard dose.
+Annual influenza vaccination protects older adults against winter epidemics, lowering morbidity and mortality. It is recommended from age 6 months. In a trial of 31,989 adults aged 65 or older, high-dose vaccine cut laboratory-confirmed influenza by **24.2%** versus standard dose. Local soreness is common, whereas Guillain–Barré syndrome is rare (1 to 2 excess cases per 1 million vaccinated). From age 65, Israel gives the standard-dose or the high-dose vaccine, whichever is available<span class="study-source-link"> (Ministry of Health, August 2026)</span>.
 
 ### Tetanus, diphtheria and pertussis
 
 Waning immunity leaves many tetanus cases in adults older than **60**. Serosurveys show that many adults in their sixties lack protective diphtheria antitoxin. Acellular pertussis vaccine works as well in older as in younger adults.
 
-Hazzard describes tetanus and diphtheria (Td) or tetanus, diphtheria, and acellular pertussis (Tdap) boosters every 10 years. Substitute one **Tdap** dose after age 65 if none was received after age 19.
-
-> Current practice (not the book): Israel’s Ministry of Health recommends one Tdap dose for unvaccinated adults. Follow with a Td or Tdap booster every 10 years.
+Hazzard describes tetanus and diphtheria (Td) or tetanus, diphtheria, and acellular pertussis (Tdap) boosters every 10 years. Substitute one **Tdap** dose after age 65 if none was received after age 19. In Israel, give a single Tdap dose at any adult age to someone who never had it<span class="study-source-link"> (Ministry of Health; CDC, 2025)</span>.
 
 ### Zoster vaccination
 
@@ -204,13 +192,13 @@ Herpes zoster carries a **30%** lifetime risk and can cause complications such a
 
 At ages 50 to 69, RZV efficacy is about 97%. At age 70 or older, one-dose live zoster vaccine (ZVL) prevented only **38%** of zoster and 67% of PHN (0.1% versus 0.4% PHN). Severe (grade 3) injection-site reactions occurred in 9% with RZV versus 1% with ZVL.
 
-With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%, while serious reactions were rare. Two RZV doses spaced **2 to 6 months** apart are recommended even after prior ZVL.
+With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%, while serious reactions were rare. Two RZV doses spaced **2 to 6 months** apart are recommended even after prior ZVL. Before planned immunosuppression, vaccinate at least a month ahead; the second dose can follow from **4 weeks** after the first, never sooner<span class="study-source-link"> (Ministry of Health, April 2026)</span>.
 
-> Current practice (not the book): Even on a shortened RZV schedule, the second dose is invalid if given less than **4 weeks after the first**. If immunosuppressive treatment is planned, aim to vaccinate at least **a month before treatment**<span class="study-source-link"> — Israel Ministry of Health, guide 290, April 2026, §§5.3–5.4 and 7.2.4</span>.
+> Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
 ### Respiratory syncytial virus vaccine (not in the book)
 
-> Current practice (not the book): Israel advises shared decision-making for one respiratory syncytial virus (RSV) dose from age 60. Prioritize chronic heart or lung disease, and include high-risk adults aged 18–59 — Ministry of Health immunization guide: RSV vaccines, August 2026.
+> Current practice (not the book): Exam: no RSV vaccine is licensed. Now: Israel offers one dose from age 60 by shared decision, and from age 18 at high risk, such as chronic heart or lung disease. <span class="study-source-link">— Ministry of Health, August 2026</span>
 
 **Adult immunization schedules: Hazzard vs Israeli guidelines**
 
@@ -220,7 +208,7 @@ With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%,
 | Influenza | Annual ≥6 months; high-dose **24.2%** more effective ≥65 | Annual ≥6 months; high-dose beneficial ≥65 |
 | Tetanus / Pertussis | 1 Tdap ≥65 if none since 19, then Td every 10 years | 1 Tdap anytime if unvaccinated, then Td/Tdap every 10 years |
 | Herpes zoster | 2 RZV doses (2–6 months apart); ZVL listed ≥60 | 2 RZV doses ≥50 (covered ≥65) or ≥18 high-risk |
-| RSV | Not in book | Shared decision ≥60; eligible 18–59 if high-risk |
+| RSV | No licensed vaccine | Shared decision ≥60, or ≥18 if high-risk |
 | Meningococcal | Not in book; risk-based in adults (asplenia, complement, HIV, exposure) | Not among the Ministry's routine vaccines for adults 65+ |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; Dooling et al., MMWR 2018 (zoster); meningococcal indications: Harrison 22e, pp. 482, 595, 1002, 1005, 1015–1017, 1253, 1594; Mbaeyi et al., MMWR 2020 (meningococcal vaccination). DiazGranados et al., N Engl J Med 2014 (high-dose influenza vaccine). Israel Ministry of Health, recommended vaccines for older adults, 2024, and immunization guides for pneumococcus (330, May 2025), zoster (290, April 2026), influenza (360, August 2026) and RSV (380, August 2026).</p>
@@ -243,9 +231,7 @@ Dietary quality still matters in older age. A traditional **Mediterranean diet**
 
 Exercise benefits nearly all older adults, including those at high fall risk. Yet by age 75, one in three men and one in two women are inactive. Hazzard cites guidelines of at least **30 minutes** of moderate activity on 5 or more days weekly. Vigorous activity for 20 minutes on 3 or more days is an alternative, accumulable in 10- to 15-minute bouts.
 
-Deconditioned patients or those fearing falls can start with 5 to 10 minutes of low-impact activity. Programs should combine endurance, strength, balance, and flexibility. **Self-efficacy** strongly predicts adherence and grows through readiness assessment, motivational interviewing, weekly action planning, and problem-solving. Treat mood symptoms and arrange social support, because depression and anxiety reduce activity.
-
-> Current practice (not the book): Israel advises 150 minutes of moderate or 75 minutes of vigorous aerobic activity weekly. Add strength and balance exercises.
+Deconditioned patients or those fearing falls can start with 5 to 10 minutes of low-impact activity. Programs should combine endurance, strength, balance, and flexibility. **Self-efficacy** strongly predicts adherence and grows through readiness assessment, motivational interviewing, weekly action planning, and problem-solving. Treat mood symptoms and arrange social support, because depression and anxiety reduce activity. The weekly target, in the book and in Israel, is at least 150 minutes of moderate or 75 minutes of vigorous aerobic activity<span class="study-source-link"> (Hazzard p. 790; Ministry of Health)</span>.
 
 ### Social connection and depression
 
@@ -393,9 +379,9 @@ Consider cancer screening mainly when life expectancy is <strong>over 10 years</
 
 </details>
 
-<details class="study-self-check" data-check-key="11s:4"><summary>How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?</summary>
+<details class="study-self-check" data-check-key="11s:4"><summary>From what age is an average-risk adult screened for colorectal cancer in the book and in Israel, and what follows a positive test?</summary>
 
-Israel offers eligible adults <strong>annual FOBT from age 50</strong> (Ministry of Health). Refer a <strong>positive result for colonoscopy</strong> [<a href="?chapter=11#p161">p. 161</a>]. Hazzard advises discussing willingness to undergo colonoscopy before testing [<a href="?chapter=11#p163">p. 163</a>].
+The book starts at <strong>age 45</strong> [<a href="?chapter=11#p163">p. 163</a>]. Israel offers <strong>annual FOBT from age 50</strong> (Ministry of Health). Refer a <strong>positive result for colonoscopy</strong> [<a href="?chapter=11#p161">p. 161</a>], and ask before testing whether the patient would accept one [<a href="?chapter=11#p163">p. 163</a>].
 
 </details>
 
@@ -405,9 +391,9 @@ Israel offers eligible adults <strong>annual FOBT from age 50</strong> (Ministry
 
 </details>
 
-<details class="study-self-check" data-check-key="11s:6"><summary>When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?</summary>
+<details class="study-self-check" data-check-key="11s:6"><summary>When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in the book and in Israel?</summary>
 
-Low-dose CT reduced lung cancer mortality after <strong>6 years</strong> [<a href="?chapter=11#p163">p. 163</a>]. Israel screens adults aged <strong>60–74 with ≥20 pack-years</strong> who smoke or quit within 15 years (Ministry of Health). Repeat screening biennially after a Lung-RADS 1 result.
+Low-dose CT reduced lung cancer mortality after <strong>6 years</strong> [<a href="?chapter=11#p163">p. 163</a>]. Book: annual scans at ages <strong>55–74 (up to 80) with ≥30 pack-years</strong>, smoking now or quit within 15 years [<a href="?chapter=11#p164">p. 164</a>]. Israel: ages <strong>60–74 with ≥20 pack-years</strong>, repeated biennially after a normal scan (Ministry of Health).
 
 </details>
 
