@@ -1021,13 +1021,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       return true;
     }
-    const answerActions=(nextDisabled,paperReview,last,first=position===0)=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(first?'disabled':'')+'>Prev</button><button class="mcq-pill" data-mcq="next" '+(nextDisabled?'disabled':'')+'>'+((mockMode||weakTopic)&&last?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next')+'</button></div>';
+    const answerActions=(nextDisabled,paperReview,last,first=position===0)=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(first?'disabled':'')+'>'+HazzardIcon('back')+'Previous</button><button class="mcq-pill" data-mcq="next" '+(nextDisabled?'disabled':'')+'><span>'+((mockMode||weakTopic)&&last?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next question')+'</span>'+HazzardIcon('arrow-right')+'</button></div>';
     const listButton=label=>'<button type="button" class="question-counter" data-mcq="navigate">'+label+'</button>';
     // The direct link exposes the same buttons, notes and stem before the index arrives.
     function questionBody(q,script,navigator,topicLabel,options,actions,feedback=''){
       const flip=q.he?'<button type="button" class="mcq-pill" data-mcq="language" dir="auto">'+
         (HazzardMCQ.displayQuestion(q).inHebrew?'English':'עברית')+'</button>':'';
-      return navigator+'<p class="meta mcq-topic-label">'+flip+'<span class="mcq-topic-text" dir="auto" title="'+escape(chapterLabel(q,chapterTitles)||topicLabel)+'">'+escape(topicLabel)+'</span></p><div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
+      return '<div class="mcq-question-toolbar">'+navigator+flip+'</div>'+(topicLabel?'<p class="mcq-topic-label"><span dir="auto">'+escape(topicLabel)+'</span></p>':'')+
+        '<div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         '<div class="mcq-confidence">'+revisionButtons(q)+'</div>'+revisionStatus()+
         questionImagesHTML(q)+
           options+actions+feedback+(todayMode?HazzardMCQ.reviewRemoveLine(q,items):'')+(!timedRun()?notes.html(q,atErrorNote(q)):'');
@@ -1248,15 +1249,13 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const showExplanation=shown||savedArrival&&!arrivalMark.prompt;
       syncCompanionMetadata(shown?q:null);
       const resultClass=mockUnscored||!state.checked?'':correct?'correct':'wrong';
-      const acceptedLabels=HazzardMCQ.answerLabels(q,order,accepted);
-      const chosen=letters[order.indexOf(state.selected)];
-      const resultMessage=(mockUnscored?'Not scored':!state.checked?'Unanswered':state.selected==null&&typeof state.right==='boolean'?(state.right?'First try correct':'First try incorrect'):'You chose '+(chosen||'—'))+' · '+(accepted.length===1?'Correct answer: ':'Accepted answers: ')+acceptedLabels;
+      const resultMessage=mockUnscored?'Not scored':!state.checked?'Unanswered':correct?'Correct':'Incorrect';
        const fixedSession=mockMode||directoryRun||sessionIds!==null||!!sitting||savedOnly||params.has('weakDrill');
        const numerator=(position+1).toLocaleString('en-GB'),denominator=list.length.toLocaleString('en-GB');
        const navigatorLabel=HazzardIcon('list')+'List'+(fixedSession?' · '+numerator+' / '+denominator:'');
        const meter=savedOnly?'<progress class="question-position" max="'+list.length+'" value="'+(position+1)+'" aria-label="Question position"></progress>':'';
         const navigator=todayMode?'':meter+listButton(navigatorLabel);
-        const name=questionTopic(q),topicLabel=name===collectionName()||name===chapterTitles[chapter]?'':name;
+        const topicLabel=questionTopic(q)||chapterLabel(q,chapterTitles);
         const soleBlank=fixedPractice&&!directoryPick&&!state.checked&&list.every((item,i)=>i===position||doneInSet(item));
         const nextDisabled=soleBlank||(!state.checked&&(bonusMode||weakTopic&&position===list.length-1))||
           (!fixedPractice&&!mockMode&&nextPosition(list)<0);
@@ -1264,9 +1263,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const last=shown&&state.checked?lastTimes.get(q.id):null;
       const lastLine=last?'<p class="meta mcq-last-time" dir="ltr" lang="en">Last time: <bdi>'+(letters[order.indexOf(last.selected)]||'\u2014')+'</bdi> '+(accepted.includes(last.selected)?'\u2713':'\u2717')+' \u00b7 '+lastDay.format(last.at).replaceAll('/','.')+'</p>':'';
       // A list view shows the saved answer; Try again clears it for a new attempt.
-      const tryAgain=shown&&state.checked&&!mockMode&&!todayMode&&!freshSitting()&&!weakTopic?'<button type="button" class="mcq-pill" data-mcq="try-again">Try again</button>':'';
+      const tryAgain=shown&&state.checked&&!mockMode&&!todayMode&&!freshSitting()&&!weakTopic?'<button type="button" class="mcq-pill" data-mcq="try-again">'+HazzardIcon('retry')+'Try again</button>':'';
       const answerFeedback=(state.checked&&!fixedPractice&&!host.classList.contains('mcq-bank')&&!mockMode&&!todayMode?'<button class="mcq-pill" data-mcq="next-unanswered" '+(!list.some((other,i)=>i!==position&&!doneInSet(other))?'disabled':'')+'>Next unanswered</button>':'')+
-        (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="ltr" lang="en" role="status">'+resultMessage+'</p>'+lastLine+tryAgain+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="auto">'+(questionScript({q:q.explanation}).lang==='he'?'האפשרויות עורבבו. התשובה לפי הסדר המקורי: ':'Options shuffled. Official paper order: answer ')+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" data-answer-citation role="note">'+sourceHTML(sourceTitle(q.label),questionScript({q:q.explanation}).lang==='he')+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+(showExplanation?explanationSection(q,order)+citationHTML(q):'');
+        (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="ltr" lang="en" role="status">'+resultMessage+'</p>'+lastLine+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="auto">'+(questionScript({q:q.explanation}).lang==='he'?'האפשרויות עורבבו. התשובה לפי הסדר המקורי: ':'Options shuffled. Official paper order: answer ')+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" data-answer-citation role="note">'+sourceHTML(sourceTitle(q.label),questionScript({q:q.explanation}).lang==='he')+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+(showExplanation?explanationSection(q,order)+citationHTML(q):'');
       if(keepQuestion){
         if(todayMode){
           const update=document.createElement('template');
@@ -1284,7 +1283,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         actions.querySelector('[data-mcq="next"]').disabled=nextDisabled;
         // Leave the stem, images, notes and navigation in place when the
         // selected option and its feedback are the only changed content.
-        for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time,:scope > [data-mcq="try-again"]'))node.remove();
+        for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time'))node.remove();
         content.querySelector('.mcq-options').insertAdjacentHTML('afterend',answerFeedback);
       }else{
         content.innerHTML=questionBody(q,script,navigator,topicLabel,answerOptions(),
@@ -1303,7 +1302,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       for(const image of content.querySelectorAll(keepQuestion?'.mcq-explanation img':'img'))image.onerror=()=>{image.parentElement.replaceWith(Object.assign(document.createElement('p'),{textContent:HazzardHealth.trouble.questionImage}));for(const b of content.querySelectorAll('[data-option]'))b.disabled=true;};
       sourceLine(content,targets);
       content.toggleAttribute('data-mark-prompt',!!q.he);
-      if(showExplanation)finishExplanation(content.querySelector('.mcq-explanation'),q,order,{accepted,summary:targets?.studyHref,highlights:true});
+      if(showExplanation)finishExplanation(content.querySelector('.mcq-explanation'),q,order,{accepted,summary:targets?.studyHref,highlights:true,actions:tryAgain});
       else if(q.he)window.HazzardAnswerHighlights?.attach(content,q,order);
        window.HazzardTables?.question(content,q);
         restoreSourceLink(content,q);
@@ -2155,7 +2154,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         todayResetConfirm=false;
         const old=host.querySelector('.review-session'),next=host.querySelector('.mcq-actions [data-mcq=next]');
         if(old)old.outerHTML=header(visible());
-        if(next)next.textContent='Start today';
+        if(next)next.querySelector('span').textContent='Start today';
       }else if(!bonusMode)sync();
     });
     sync();listen(window,'storage',event=>{

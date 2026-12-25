@@ -12,6 +12,8 @@ from generate_question_data import generate, review_titles
 question_files = generate()
 from build_drug_index import build as build_drug_index
 build_drug_index()
+from generate_reading_material import reading_material
+reading_material()
 from build_styles import build as build_styles
 core_styles, core_sources = build_styles()
 # CACHE_VERSION is the release source; refresh release labels before hashing.
@@ -145,7 +147,7 @@ manifest['examShareOrder'] = exam_share_order
 manifest['examYieldOrder'] = exam_yield_order
 paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/reader-markdown.js', 'js/mcq.js', 'js/mistake-cards.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
 paths.add('js/reader-debug-export.js')
-paths.add('data/book-table-rows.json')
+paths.update({'data/book-table-rows.json','data/reading-material.json'})
 paths.update(dimensions_paths)
 if has_syllabus:
     paths.add(syllabus_path)

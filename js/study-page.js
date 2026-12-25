@@ -506,7 +506,7 @@ window.HazzardStudyPage = (() => {
       document.addEventListener('click', event => {
         const abbr = event.target?.closest?.(ABBR_SEL);
         if (!abbr) {
-          if (!event.target?.closest?.('#abbrTip')) hideAbbrTip();
+          if (!event.target?.closest?.('#abbrTip')&&!activeAbbr?.contains(event.target)) hideAbbrTip();
           return;
         }
         if (abbr.tagName === 'A'||abbr.closest('.reading-table-subject')) event.preventDefault();

@@ -7,19 +7,12 @@
 :root[data-theme=dark] {
   --focus:#efb969;
   --note-bg:#28231c; --note-edge:#e3b675;
-  --type-small:calc(var(--type-body)*.8);
-  --type-label:calc(var(--type-body)*.875);
 }
 body {letter-spacing:normal}
 :is(input,textarea)::placeholder {color:var(--muted);opacity:1}
 :focus-visible {outline:2px solid var(--accent);outline-offset:2px}
-#chapterHeader {border-color:var(--rule);min-block-size:46px;padding-inline:4px;gap:2px}
-body #chapterHeader button.nav-trail-btn:not([hidden]) {display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;min-height:44px;height:44px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--accent);font:600 var(--type-heading)/1 var(--ui)}
-body #chapterHeader .nav-trail-btn:disabled {color:var(--muted);cursor:default}
 #chapterHeader[data-question-search="hidden"] #findToggle {display:none!important}
 body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none!important}
-#bottomSlot #appTabs {padding-inline:max(4px,calc((var(--vv-width,100vw) - 760px)/2));}
-#bottomSlot #appTabs button {border:0;border-radius:0;background:transparent;box-shadow:none;font-weight:600}
 #settingsVersion {margin-top:2px}
 #settingsOfflineStatus {padding-inline:var(--row-pad-inline);color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
 #panel[data-current-pane=tools][open] .settings-group>summary {list-style:none;display:flex;align-items:center;gap:.55em;min-height:var(--row-min)}
@@ -52,12 +45,3 @@ input[type="search"]::-webkit-search-cancel-button{opacity:1;pointer-events:auto
 #findText::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
 /* Desktop Sections outline: the first entry is never cut under the "Sections" heading. */
 #readerSectionOutline ul{scroll-padding-block-start:8px;padding-block-start:4px}
-
-/* Compact icons and type keep their independent hit areas. */
-@media(max-width:899px){
-  :root{--nav-bar-height:calc(48px + env(safe-area-inset-bottom,0px));--tabs-height:var(--nav-bar-height)}
-  #bottomSlot #appTabs{height:var(--nav-bar-height)!important;block-size:var(--nav-bar-height)!important;max-block-size:var(--nav-bar-height)!important;padding-block:1px max(1px,env(safe-area-inset-bottom,0px))!important}
-  #bottomSlot #appTabs button{padding-block:1px 2px;gap:1px;line-height:1.2}
-  #bottomSlot #appTabs svg{width:20px;height:20px}
-  :root[data-text-size="small"] #bottomSlot #appTabs svg{width:18px;height:18px}
-}

@@ -507,9 +507,8 @@ window.HazzardCreateNotebook=reader=>{
     const href=destination(r);
     link.href=href;
     link.onclick=e=>openRow(e,body,r,href);
-    if(order==='recent'){
-      const source=r.qid&&r.heading!=='Practice question'?r.heading:r.group.title+' · '+(r.qid?r.heading:typeOf(r));
-      const label=el('small','nb-source',source);label.dir='auto';link.append(label);
+    if(order==='recent'&&r.qid){
+      const label=el('small','nb-source',r.heading);label.dir='auto';link.append(label);
     }
     if(r.unplaced){
       link.classList.add('nb-original-place');
@@ -609,12 +608,17 @@ window.HazzardCreateNotebook=reader=>{
     const {groups,older}=chapterSections(records),list=el('ul','nb-list');
     const append=r=>{
       const li=row(r);
-      li.style.order=ranks.get(r.item.at)||0;
+      const {position,chapterHeading}=ranks.get(r);
+      li.style.order=position;
       if(r.unplaced){
         const archive=el('details','nb-originals');
         archive.open=true;
         archive.append(groupHeading(HazzardAnswerHighlights.EARLIER_TEXT,1),li.firstElementChild);
         li.append(archive);
+      }
+      if(chapterHeading){
+        const heading=el('h3','nb-recent-source',r.group.title);
+        heading.dir='auto';li.prepend(heading);
       }
       list.append(li);
     };
@@ -647,7 +651,7 @@ window.HazzardCreateNotebook=reader=>{
       // The newest saved words and their source are already in the index.
       // Show a screenful while the reader resolves places and earlier text.
       if(!searching&&!model.placed){
-        const first=records.filter(r=>ranks.get(r.item.at)<12-ranks.size);
+        const first=records.filter(r=>ranks.get(r).position<12);
         if(first.length)recentRows(box,first,ranks);
       }
     }
@@ -693,9 +697,15 @@ window.HazzardCreateNotebook=reader=>{
   }
   function recentOrder(views){
     // Use creation time, never a later change of colour, number or note.
-    const dates=new Set();
-    for(const {records} of views)for(const {item} of records)if(Number.isFinite(item.at)&&item.at>0)dates.add(item.at);
-    return new Map([...dates].sort((a,b)=>a-b).map((at,i)=>[at,-i-1]));
+    const records=views.flatMap(view=>{
+      const {groups,older}=chapterSections(view.records);
+      return [...groups.flatMap(({sections})=>sections.flatMap(section=>section.items)),...older];
+    });
+    const date=({item})=>Number.isFinite(item.at)&&item.at>0?item.at:0;
+    records.sort((a,b)=>date(b)-date(a));
+    return new Map(records.map((record,position)=>[record,{
+      position,chapterHeading:position===0||record.group!==records[position-1].group
+    }]));
   }
   async function draw(snap=null){
     const data=model;if(!data)return;

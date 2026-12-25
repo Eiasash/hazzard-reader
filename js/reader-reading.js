@@ -100,7 +100,7 @@ function chapterNavigation(mcq){
     const tab=document.createElement('a');
     tab.href='?chapter='+encodeURIComponent(id)+(focus?'&focus='+focus:'')+(viaPractice?'&via=practice':'');
     if(focus)tab.dataset.summaryMode=focus==='revision'?'quick':'full';
-    tab.innerHTML=HazzardIcon(label==='Book'?'book':label==='Revision'?'cards':'page');
+    tab.innerHTML=HazzardIcon(label.toLowerCase());
     tab.append(label);
     if(currentMode!=='questions'&&cid===id&&(!focus||HazzardRevisionFocus.on()===(focus==='revision')))tab.setAttribute('aria-current','page');
     modes.append(tab);
@@ -1551,6 +1551,7 @@ async function loadArticle(id,force,isCurrent,superseded){
         if(id==='law'){await HazzardLoadScript('js/law-cards.js');if(stale())return;HazzardLawCards.isolateLocators(host.copy);}
      const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(host.cid));
          if(chEntry)HazzardChapterContent.presentChapter(host.copy,host.cid,chEntry.title,{hamsNotes:chEntry.hamsNotes===true});
+         if(harrisonLesson(id))host.copy.querySelector(':scope > h1')?.classList.add('chapter-canonical-title');
          HazzardReading.finishSources(host.copy,host.cid,chEntry?.title);
          await HazzardReading.compose(host.copy,host.cid);
          if(stale())return;

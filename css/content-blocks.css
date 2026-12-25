@@ -2,7 +2,7 @@
 :is(#copy,.mcq-explanation) :is([data-marked],.hl-range) {cursor:pointer}
 :root {
   --reading-inset:5px;--note-bar:3px;
-  --citation-size:max(10.5px,calc(var(--type-body) * .65));
+  --citation-size:13px;
   --figure-citation-size:max(calc(var(--citation-size) + 1px),calc(var(--type-body) * .8));
 }
 :is(#reader #copy, #cramBody, .mcq-explanation, #syllabusContent) {
@@ -11,7 +11,7 @@
 }
 :is(#reader #copy, #cramBody, .mcq-explanation, #syllabusContent)
   :is(p,li):not(.meta,.reading-sources,.eyebrow,.directory-source,.mcq-source-row,.memory-aid-source) {
-  line-height:1.5;
+  line-height:var(--page-line);
 }
 :is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent) li {
   overflow-wrap:break-word;
@@ -34,7 +34,7 @@
    The floor keeps a 13 px paragraph's citations above 10 px. Source lists keep caption type. */
 html body :is(#reader #copy,#panel #cramBody,#tableViewer,
   #mcqViewport .mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) {
-  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.study-source-cite,.book-sic):not(.reading-source-former) {
+  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.study-source-cite,.book-sic):not(.reading-source-former,thead th *) {
     font-size:var(--citation-size)!important;vertical-align:baseline;
     & :is(a,bdi,small,sup,span) {font-size:inherit!important;vertical-align:baseline}
   }
@@ -51,7 +51,7 @@ html body :is(#reader #copy,#panel #cramBody,#tableViewer,
 }
 /* Shared captions and source lists. */
 body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusContent)
-  :is(figcaption,.book-media-caption,.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
+  :is(figcaption:not(.reading-table-subject),.book-media-caption:not(.reading-table-subject),.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
       .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
   font:var(--content-caption)!important;
   color:var(--muted);
@@ -89,35 +89,6 @@ body #reader #copy details>summary :is(h2,h3) {
 .memory-hook .memory-aid-label[hidden] {display:none}
 .memory-hook-body {padding-block:.4em}
 
-/* A single inset for each block. Inner paragraphs, lists and cells reuse it.
-   A boxed block keeps the full line: its bar, tint and padding lie outside the text, in the gutter or
-   the indent beside it, so the first and last letters stay on the line of the text around the box at
-   every width: its start margin takes back the bar and the inset, its end margin the inset. */
-body :is(#reader #copy,#mcqViewport,#flashcardView,#panel #cramBody)
-  :is(.content-note,.reader-guidance:not(details),.mistake-trap,details.study-current-practice[open],
-      .study-group[data-study-group="traps"] > :is(p,ul,ol)) {
-  background:var(--note-bg);color:var(--ink);border:0;
-  border-inline-start:3px solid var(--note-edge);padding:.55em var(--reading-inset);
-  margin-inline:calc(-1 * var(--reading-inset) - 3px) calc(-1 * var(--reading-inset));
-  font:var(--content-text,400 var(--type-body)/1.5 var(--reading));
-  &:is(details) {
-    padding-block:0 .35em;
-    & > :not(summary) {background:none;border:0;padding:0;margin:0 0 .35em}
-  }
-}
-body #mcqViewport .mistake-trap p {margin:0;font:inherit}
-body #reader #copy :is(.content-note,.study-group[data-study-group="traps"]) .mistake-trap {
-  background:none;border:0;padding:0;margin-inline:0;
-}
-/* The question set into a Book page has a hairline on its end side as well. */
-body #reader #copy .read-inline-question {
-  margin-inline:calc(-1 * var(--reading-inset) - 3px) calc(-1 * var(--reading-inset) - 1px);
-}
-body #reader #copy.reading-copy .reading-guide {margin-block:.55em 1em;padding-block:0}
-body #reader #copy.reading-copy .reading-guide[open] {padding-block-end:.5em}
-body #reader #copy.reading-copy .reading-guide > summary > p {display:inline;margin:0;font:inherit}
-body #reader #copy details.study-current-practice[open] > :last-child,
-body #reader #copy details.study-current-practice[open] > .note > p:last-child {margin-block-end:0}
 body :is(#reader #copy,#panel #cramBody,#tableViewer)
   a.reading-related-exams {
   display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
@@ -138,8 +109,7 @@ body #panel[open][data-primary=true][data-current-pane=tools] [data-pane=tools]
   > :is(.settings-appearance,.settings-exam-date,.settings-group):not(.settings-active-section) {
   margin:0;padding:8px var(--row-pad-inline);
 }
-body #panel .settings-row:is(a,button),
-body #reader .reading-finished .reading-end-link {
+body #panel .settings-row:is(a,button) {
   display:flex;align-items:center;min-block-size:44px;margin:0;padding:0;
   border:0;border-radius:0;background:none;box-shadow:none;color:var(--accent);
   font:500 var(--type-control)/1.35 var(--ui);text-align:start;text-decoration:underline;
@@ -150,7 +120,7 @@ body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel) sel
   cursor:pointer;
   appearance:none!important;-webkit-appearance:none!important;box-sizing:border-box;min-block-size:var(--tap-min,44px);
   max-inline-size:100%;padding:0 1.7em 0 2px!important;border:0!important;border-block-end:1px solid var(--rule)!important;
-  border-radius:0!important;color:var(--ink);font:400 var(--type-control)/1.3 var(--ui);background-color:transparent!important;
+  border-radius:0!important;color:var(--ink);font:400 max(16px,var(--type-control))/1.3 var(--ui);background-color:transparent!important;
   background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%)!important;
   background-position:calc(100% - 11px) 55%,calc(100% - 6px) 55%!important;background-size:5px 5px!important;background-repeat:no-repeat!important;
 }
@@ -158,200 +128,197 @@ body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel) sel
   padding:0 2px 0 1.7em!important;background-position:6px 55%,11px 55%!important;
 }
 
-/* The same reading column and visual vocabulary at every text setting. */
-:root {
-  --frame:#0b4f78;--frame-edge:#0b4f78;--frame-line:#6f9ab3;--fine-line:#b9d3e1;
-  --row-bg:#e1eef6;--row-ink:#0b3f60;--field:#52616e;--heading-ink:#0b4f78;
-  --visual-bg:#fff;--visual-action:#f4f8fb;--exam-edge:#c3ced6;--exam-ink:#46606f;
-  --practice-fill:#fdf2d9;--practice-title:#7a5205;--practice-edge:#b07a14;
-  --trap-fill:#fdecec;--trap-title:#94201a;--trap-edge:#b3261e;
-}
-:root[data-theme=dark] {
-  --frame:#104c70;--frame-edge:#629dc1;--frame-line:#638ca5;--fine-line:#406479;
-  --row-bg:#183748;--row-ink:#c5eaff;--field:#adc4d4;--heading-ink:#9bd5ff;
-  --visual-bg:#11191f;--visual-action:#152630;--exam-edge:#597486;--exam-ink:#bcd5e5;
-  --practice-fill:#342812;--practice-title:#ffda89;--practice-edge:#d7a247;
-  --trap-fill:#381b1f;--trap-title:#ffb8b5;--trap-edge:#ef6962;
-}
-body #reader #copy.reading-copy {
-  --section-title:700 max(18px,1.24em)/1.25 var(--reading);
-  --subsection-title:700 max(15px,1.08em)/1.35 var(--reading);
-  --minor-title:700 max(14px,1em)/1.4 var(--reading);
-  & h1.chapter-canonical-title {margin:0 0 6px;line-height:1.25}
-  & :is(h2,h3,h4,h5,h6):not(summary *) {
-    padding:0;margin:18px 0 5px;color:var(--ink);background:none;border:0;
-    text-align:start;overflow-wrap:anywhere;font:var(--minor-title)!important;
-  }
-  & h2:not(summary *,.sr-only) {
-    font:var(--section-title)!important;margin:26px 0 10px;padding-bottom:5px;
-    color:var(--heading-ink);border-block-end:2px solid var(--heading-ink);
-  }
-  & h3:not(summary *) {font:var(--subsection-title)!important}
-  & .book-lead {display:block;color:var(--heading-ink);font:var(--minor-title);margin:14px 0 2px}
-  & p:not([hidden],.meta,.eyebrow) {margin-block:0 9px}
-  & :is(ul,ol):not([hidden],.rows,.exam-links,.law-source-list,[data-reader-metadata]) {
-    margin-block:0 10px;padding-inline-start:1.34em;list-style-position:outside;
-    &>li {margin:3px 0;padding:0;line-height:1.45}
-    &>li::marker {color:var(--accent);font-weight:600}
-    & :is(ol,ul) {margin-block:2px}
-  }
-  & .study-numbers,& .study-cram,& .memory-aid,& .memory-hook {background:none;border:0;padding:0;margin:0}
-  & .memory-aid {margin-block-end:20px}
-  & .memory-hook-body {padding:0}
-  & .memory-hook-body li.mistake-trap {margin-inline-start:-1.34em}
-  & .study-numbers .reading-table-frame {margin-top:18px;margin-bottom:0}
-  & .memory-hook .hook-heading>strong {display:block;color:var(--row-ink);font:var(--subsection-title);margin:2px 0 4px}
-  & .memory-hook .memory-aid-label:not([hidden]) {display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 max(12.5px,.88em)/1.35 var(--ui);color:var(--field)}
-  & :is(.reading-section-footer,.revision-exams) {margin:4px 0;min-height:0;padding:0;border:0}
-  & :is(.reading-section-footer,[data-table-heading-copy],.reading-table-frame)[hidden] {display:none!important}
-  & [data-table-heading-copy]:not([data-mark-key],:has([data-mark-key],[data-marked]),.reading-revealed-target) {display:none!important}
-  & .reading-section-footer[hidden] {display:none!important}
-  & .study-flashcards {display:none}
-  & :is(.chapter-sources,.chapter-misprints,[data-reading-extra=hams]):not([hidden]) {
-    display:block;margin:0;padding:0;border:0;border-top:1px solid var(--rule);background:none;
-    & >summary:not([hidden]) {display:flex;align-items:center;justify-content:space-between;padding:0 2px;min-height:44px;
-      font:600 var(--type-body)/1.3 var(--ui)!important;color:var(--accent);margin:0;border:0}
-    & >summary::before,& >summary>.ic {display:none}
-    & >summary::after {content:"+";display:block}
-    &[open]>summary::after {content:"−"}
-  }
-  & .chapter-sources {border-block-end:1px solid var(--rule)!important}
-  & .chapter-sources:not([hidden]) :is(span,a) {font-size:max(12px,var(--type-label))}
-  & :is(.print-note,.reading-table-frame .print-note) {
-    display:inline-block;position:relative;vertical-align:super;
-    font:700 9px/1 var(--ui)!important;background:none;border:0;color:var(--accent);
-    min-height:0!important;min-width:0!important;min-block-size:0!important;min-inline-size:0!important;
-    padding:0 2px;cursor:pointer;
-    &::after {content:"";position:absolute;inset:-8px}
-  }
-}
-body #reader .reading-finished.chapter-nav {
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0;padding:0;border:0;
-  & :is(.reading-toggle,.reading-end-link) {
-    box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:6px;
-    min-height:44px;margin:0;padding:9px 2px;text-decoration:none;border:1.5px solid var(--accent);
-    border-radius:9px;color:var(--accent);font:700 var(--type-body)/1.3 var(--ui);background:transparent;
-    &::before {display:none}
-  }
-  & .reading-toggle {
-    position:relative;
-    & input {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-    &::after {content:'✓';order:-1}
-    &:has(input:focus-visible) {outline:2px solid var(--accent)}
-  }
-  & .reading-toggle:has(input:checked) {background:var(--accent-soft);color:var(--accent)}
-  & .reading-end-link {background:var(--primary-blue);border-color:var(--primary-blue);color:var(--primary-text)}
-}
 
-body :is(#reader #copy.reading-copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-frame:not([hidden]) {
-  display:block;position:relative;box-sizing:border-box;min-inline-size:0;max-inline-size:100%;width:100%;
-  padding:0;margin:22px 0;background:var(--visual-bg);border:2px solid var(--frame-edge);border-radius:9px;
-  overflow:clip;box-shadow:none;line-height:1.45;
-  &>.reading-table-title {
-    display:block;box-sizing:border-box;margin:0;border:0;background:var(--frame);padding:8px 11px 0;
-    text-align:start;color:white;
+/* Reading text, chapter actions and shared media. */
+body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
+  --app-gutter:max(var(--gutter),var(--safe-side));
+  padding-block:17px 24px;
+}
+#copy.reading-copy:not(.drug-index) {
+  color:var(--text);font:400 var(--page-size)/var(--page-line) var(--reading);
+}
+#copy.reading-copy :is(p,li,dd,blockquote) {font:inherit}
+#copy.reading-copy:not(.drug-index) :is(h2,h3,h4,h5,h6):not(summary *, .sr-only) {
+  padding:0;margin:24px 0 var(--heading-gap);color:var(--title);background:none;border:0;
+  font:700 var(--small-size)/var(--small-line) var(--reading);
+  text-align:start;text-wrap:wrap;
+}
+#copy.reading-copy:not(.drug-index) :is(h2,h3[data-section-heading]):not(summary *, .sr-only) {
+  font-size:var(--section-size);line-height:var(--section-line);
+}
+#copy.reading-copy:not(.drug-index) > :is(h2,h3):first-of-type {margin-block-start:0}
+#copy > h1.chapter-canonical-title:not(:has([data-marked])) {
+  position:absolute;inline-size:1px;block-size:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);
+}
+#copy.reading-copy p:not([hidden],.meta,.eyebrow) {margin-block:0 var(--prose-gap)}
+#copy.reading-copy :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata]) {
+  margin-block:12px var(--prose-gap);padding-inline-start:22px;list-style-position:outside;
+}
+#copy.reading-copy li+li {margin-block-start:5px}
+#copy.reading-copy li::marker {color:var(--blue)}
+#copy .book-lead {display:block;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--reading);margin-block:0 var(--heading-gap)}
+.reading-paragraph-break {display:block;height:var(--prose-gap)}
+.reading-paragraph-break[data-reading-break=line] {height:0}
+#copy :is(.study-numbers,.study-cram,.memory-aid,.memory-hook,.memory-hook-body) {
+  background:none;border:0;padding:0;margin:0;
+}
+#copy .memory-hook {margin-block:24px}
+#copy .memory-hook .memory-aid-label {display:block;font:700 var(--small-size)/var(--small-line) var(--reading);color:var(--title)}
+#copy .memory-hook .hook-heading {margin-block:var(--heading-gap) 0;padding:0;border:0;background:transparent}
+#copy .memory-hook .hook-heading strong {font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
+#copy .reading-section-footer {margin:0 0 24px;padding:0;border:0}
+#copy a.reading-asked {
+  position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:4px;min-height:44px;
+  margin-top:2px;padding:5px 9px;color:var(--blue);background:none;
+  border:0;border-radius:var(--radius);box-shadow:none;text-decoration:none;
+  font:600 13px/16px var(--ui);
+}
+#copy a.reading-asked::before {content:"";position:absolute;inset:6px 0;z-index:-1;border-radius:var(--radius);background:var(--next)}
+#copy a.reading-asked .ic {width:14px;height:14px}
+#copy [data-table-heading-copy]:not([data-mark-key],:has([data-mark-key],[data-marked]),.reading-revealed-target) {display:none!important}
+#copy :is(.chapter-sources,.chapter-misprints,[data-reading-extra=hams]):not([hidden]) {
+  display:block;margin:0;padding:0;border:0;border-block-start:1px solid var(--line);background:none;
+  & > summary:not([hidden]) {
+    display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0 0;min-height:44px;
+    font:700 13px/19px var(--ui)!important;color:var(--blue);margin:0;border:0;list-style:none;
   }
-  & .reading-table-subject {display:block;overflow-wrap:anywhere;margin:0!important;padding:0;text-align:start;
-    color:white!important;font:700 max(14.5px,1.04em)/1.3 var(--ui)!important;
-    & :is(strong,em,b,i,a,p,span):not([data-marked]) {font:inherit!important;color:inherit!important}
+  & > summary::-webkit-details-marker,& > summary > .ic {display:none}
+  & > summary::after {content:"+"}
+  &[open] > summary::after {content:"−"}
+}
+#copy .print-note {
+  display:inline-block;position:relative;vertical-align:super;
+  font:700 9px/1 var(--ui);background:none;border:0;color:var(--blue);
+  min-height:0;min-width:0;padding:0 2px;cursor:pointer;
+}
+#copy .print-note::after {content:"";position:absolute;inset:-8px}
+#copy .reading-practice-chapter {
+  display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;margin:34px 0 14px;
+  border-radius:var(--radius);background:var(--next);font:700 13px/19px var(--ui);color:var(--title);
+}
+#copy .reading-practice-chapter .ic {width:15px;height:15px}
+#reader .reading-finished.chapter-nav {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0 0;padding:0;border:0;
+}
+#reader .reading-finished :is(.reading-toggle,.reading-end-link) {
+  display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;margin:0;padding:8px 6px;
+  background:var(--next);border:0;border-radius:var(--radius);color:var(--title);
+  font:700 13px/18px var(--ui);text-decoration:none;
+}
+#reader .reading-finished .reading-toggle {position:relative;background:var(--pale)}
+#reader .reading-finished .reading-toggle::after {content:'✓';order:-1}
+#reader .reading-finished .reading-toggle:has(input:checked) {background:var(--next)}
+#reader .reading-finished .reading-toggle input {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+#reader .reading-finished .reading-toggle:has(input:focus-visible) {outline:2px solid var(--blue)}
+:is(#copy,#mcqViewport,#flashcardView) :is(.study-current-practice,.mistake-trap,.study-key-point):not([hidden],details) {
+  margin:24px 0 0;padding:12px;border:0;border-radius:var(--radius);font:inherit;color:var(--text);
+  background:var(--amber-bg);
+}
+:is(#copy,#mcqViewport,#flashcardView) .mistake-trap:not([hidden],details) {background:var(--wrong-bg)}
+:is(#copy,#mcqViewport,#flashcardView) .study-key-point:not([hidden],details) {background:var(--pale)}
+:is(#copy,#mcqViewport,#flashcardView) :is(.study-current-practice,.mistake-trap) :is(.trap-label,.hook-heading) {
+  display:flex;align-items:center;gap:7px;margin:0 0 8px;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--reading);
+}
+#copy.reading-copy p + .study-current-practice:not([hidden]) {margin-top:10px}
+#copy .study-current-practice .hook-heading {margin-bottom:var(--heading-gap)}
+#copy .study-current-practice .hook-heading .ic {color:var(--amber)}
+#copy .mistake-trap .trap-label .ic {color:var(--wrong)}
+#copy.reading-copy :is(.study-current-practice,.mistake-trap) :is(.note.reader-guidance,p:last-child:not([hidden])) {margin:0;padding:0;border:0;background:none;font:inherit}
+
+
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-frame:not([hidden]) {
+  display:block;min-inline-size:0;max-inline-size:none;width:auto;
+  margin:30px 0 var(--heading-gap);padding:0;border:0;overflow:visible;background:transparent;box-shadow:none;
+  & > .reading-table-title {display:flow-root;margin:0 0 var(--heading-gap);text-align:start}
+  & .reading-table-subject {
+    display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--title);
+    font:700 var(--small-size)/var(--small-line) var(--reading);
+    & :is(strong,b,em,a,p,span):not([data-marked]) {font:inherit;color:inherit}
   }
-  & .table-actions {
-    position:static;display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:0 12px;
-    padding:0;margin:0;box-shadow:none;border:0;background:var(--frame);color:#cfe5f2;
-    &>button {
-      display:inline-flex;align-items:center;justify-content:center;white-space:normal;
-      box-sizing:border-box;padding:0;margin:0;min-height:44px;min-width:44px;max-width:100%;
-      font:600 max(12px,var(--type-label))/1.2 var(--ui);color:#d8efff;
-      border:0;border-radius:0;background:none;box-shadow:none;cursor:pointer;
-      &:hover {text-decoration:underline}
-      &:focus-visible {outline-color:white;outline-offset:-2px}
-      &.table-bookmark {margin-inline-start:auto;margin-inline-end:-10px}
-      &[aria-pressed=true] {color:#ffdc80}
-    }
-    & svg {width:18px;height:18px}
+  & .table-actions {float:inline-end;display:flex;margin:-4px 0 -10px;margin-inline-start:8px;gap:0}
+  & .table-actions button {
+    display:grid;place-items:center;width:27px;min-height:36px;margin:0;padding:0;
+    color:var(--blue);border:0;background:none;box-shadow:none;
   }
-  & > img:not([hidden]),& > svg {display:block;width:100%;max-width:100%;height:auto;margin:0;padding:6px;box-sizing:border-box}
-  & > figcaption:not([hidden]) {display:block;background:none;text-align:start;padding:6px 11px 10px;
-    font:400 max(13px,var(--type-label))/1.45 var(--reading);color:var(--field);border:0}
-  &>.reading-more-rows,&>.reading-book-table {
-    width:100%;box-sizing:border-box;text-align:center;display:block;padding:10px 6px;min-height:44px;
-    color:var(--accent);background:var(--visual-action);font:700 var(--type-body)/1.35 var(--ui);
-    border:0;border-top:2px solid var(--frame-line);border-radius:0;cursor:pointer;
+  & .table-actions svg {width:16px;height:16px}
+  & .table-actions [aria-pressed=true] svg {fill:var(--next)}
+  & > :is(img,svg):not([hidden]) {display:block;max-width:100%;height:auto;margin:0 auto;border-radius:var(--radius)}
+  & > figcaption {display:block;margin:12px 0 0;text-align:start;font:400 13px/19px var(--reading);color:var(--muted)}
+  & .reading-media-footer {display:flex;flex-wrap:wrap;gap:0 16px;margin-top:4px}
+  & :is(.reading-more-rows,.reading-book-table,.reading-media-footer button) {
+    display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0 2px;
+    color:var(--blue);background:none;border:0;
+    text-align:start;font:600 13px/19px var(--ui);
   }
   &:not([data-expanded]) [data-extra-row] {display:none!important}
 }
-body :is(#reader #copy.reading-copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid {
-  width:100%;inline-size:100%;margin:0;padding:0;border-spacing:0;border:0;border-collapse:separate;
-  color:var(--ink);background:var(--visual-bg);font:400 var(--type-body)/1.45 var(--reading)!important;
-  table-layout:auto;
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid {
+  --table-bleed:var(--safe-table-bleed,6px);
+  inline-size:calc(100% + 2 * var(--table-bleed));max-inline-size:none;margin:0 calc(-1 * var(--table-bleed));padding:0;box-sizing:border-box;
+  border:1px solid var(--grid-line);border-radius:var(--radius);
+  border-collapse:separate;border-spacing:0;overflow:hidden;
+  background:var(--surface);color:var(--text);font:400 var(--table-size)/var(--table-line) var(--reading);
   & :is(td,th) {
-    margin:0;min-inline-size:0;vertical-align:top;border:0;border-block-start:2px solid var(--frame-line);
-    font:inherit!important;color:var(--ink);text-align:start;white-space:normal;word-break:normal;
-    overflow-wrap:anywhere;background:var(--visual-bg);padding:7px 10px;box-shadow:none;
+    min-inline-size:0;padding:8px;border:0;border-block-end:1px solid var(--grid-line);
+    background:transparent;color:var(--text);text-align:start;vertical-align:top;box-shadow:none;
+    font:inherit;overflow-wrap:break-word;white-space:normal;
   }
-  & :is(td,th)+:is(td,th) {border-inline-start:1px solid var(--fine-line)}
-  & :is(.row-name,.row-band,thead th) {
-    background:var(--row-bg);color:var(--row-ink);font-weight:700!important;
+  & :is(td,th) + :is(td,th) {border-inline-start:1px solid var(--grid-line)}
+  & :is(tbody,tfoot):last-child tr:last-child > * {border-block-end:0}
+  & tbody tr:nth-child(even) {background:var(--stripe)}
+  & :is(thead th,.row-band) {
+    background:var(--table-head);color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);vertical-align:middle;
   }
-  & :is(.row-name,.row-band) :is(strong,b) {font-weight:700}
-  &[data-columns="2"] .row-name {width:35%;hyphens:auto;overflow-wrap:break-word}
-  & [hidden],&[data-omit-head] thead {display:none!important}
-  & :is(td,th) :is(ul,ol) {padding-inline-start:1.25em;margin:0}
-  & :is(td,th) :is(p,li) {font:inherit;margin:0 0 3px;line-height:1.45}
-  & :is(td,th)>.row-band {display:block;margin:-7px -10px 6px;padding:5px 10px;border-bottom:1px solid var(--fine-line)}
-  & [data-row-name]::before {text-align:start}
+  & .row-name {font-weight:700}
+  & :is(.reading-heading-piece,.reading-quantity) {white-space:nowrap}
+  & [data-table-heading-copy],&[data-omit-head] thead {display:none!important}
+  & :is(td,th) :is(p,li,span,a,bdi,small) {font:inherit}
+  & :is(td,th) :is(ul,ol) {padding-inline-start:18px;margin:0}
+  & :is(td,th) li+li {margin-block-start:5px}
+  & :is(td,th) > .row-band {display:block;margin:-8px -8px 8px;padding:7px 8px;border-bottom:1px solid var(--grid-line)}
+}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-columns="1"] {table-layout:fixed}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.measure-grid :is(td,th) {overflow-wrap:normal}
+:is(#copy,#mcqViewport,#flashcardView) table.visual-grid:not([data-fit-geometry],.visual-cards) {table-layout:fixed}
+#copy table.visual-grid.reading-definition-grid {--table-bleed:var(--safe-table-bleed,12px)}
+@media(orientation:landscape) and (max-height:460px) and (pointer:coarse) {
+  :root {--safe-table-bleed:0px}
+}
+#copy table.reading-definition-grid:not(.visual-cards) :is(td,th) {letter-spacing:-.02em}
+#copy table.reading-definition-grid:not(.visual-cards) thead th:nth-child(1) {width:28.03%}
+#copy table.reading-definition-grid:not(.visual-cards) thead th:nth-child(2) {width:24.86%}
+#copy table.reading-definition-grid:not(.visual-cards) thead th:nth-child(3) {width:27.17%}
+#copy table.reading-definition-grid:not(.visual-cards) thead th:nth-child(4) {width:19.94%}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards {
+  display:block;
+  & :is(tbody,tfoot,thead):not([hidden]) {display:block}
+  & tr {display:grid;grid-template-columns:repeat(var(--detail-columns,2),minmax(0,1fr))}
+  & tr > [colspan]:not([colspan='1']),& :is(.row-name,.row-band),& tr[data-row-name]::before {grid-column:1/-1}
+  & tr > :is(td,th) {border-block-end:0}
+  & tr > [data-empty-detail] {display:none}
+  & :is(.row-name,.row-band),& tr[data-row-name]::before {
+    border-inline:0;border-block-end:1px solid var(--grid-line);padding:7px 8px;
+    background:var(--table-head);color:var(--title);font:700 var(--row-title-size)/var(--row-title-line) var(--reading);
+  }
+  & :is(.row-name,.row-band) + :is(td,th),& .reading-row-continuation > :first-child {border-inline-start:0}
+  & tr[data-row-name]::before {content:attr(data-row-name)}
+  & tr {border-block-end:1px solid var(--grid-line)}
+  & :is(tbody,tfoot):last-child tr:last-child {border-block-end:0}
+  & colgroup,&[data-local-table-head] thead {display:none}
+  & thead :is(th,td):first-child {display:none}
+  &[data-local-table-head] tr > [data-column]::before {
+    display:block;content:attr(data-column);margin-bottom:6px;
+    color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);overflow-wrap:break-word;
+  }
 }
 @media (width < 700px) {
-  :root[data-text-size=large] #reader #copy .reading-table-frame table.visual-grid[data-columns="2"] {
-    table-layout:fixed;
-    & tr>:first-child {width:39%;overflow-wrap:anywhere}
-    & tr>:last-child {overflow-wrap:anywhere}
+  :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not(.reading-definition-grid) tr {
+    grid-template-columns:repeat(var(--phone-detail-columns,2),minmax(0,1fr));
   }
 }
-body #tableViewer {
-  border:2px solid var(--frame-edge);
-  & > header {background:var(--frame);color:white}
-  & #tableViewerTitle {color:white;font-weight:700}
-  & .table-toolbar button:not([aria-pressed=true]) {color:#d8efff}
-}
-body :is(#reader #copy.reading-copy,#mcqViewport,#flashcardView,#tableViewer)
- table.visual-grid.visual-cards:not([data-columns="1"],[data-columns="2"]) {
-  display:block;
-  & :is(colgroup,thead) {display:none!important}
-  & :is(tbody,tfoot,tr,td,th):not([hidden],.reading-source-former) {display:block;box-sizing:border-box;width:100%}
-  & tr {border-block-start:2px solid var(--frame-line);padding:0 0 5px}
-  & tr>:is(td,th) {border:0;padding:3px 11px 0;font-weight:400!important}
-  & tr>:is(.row-name,.row-band),& tr[data-row-name]::before {
-    display:block;border-bottom:1px solid var(--fine-line);padding:5px 11px;margin-bottom:2px;
-    background:var(--row-bg);color:var(--row-ink);font-weight:700!important
-  }
-  & tr[data-row-name]::before {content:attr(data-row-name)}
-  & tr>[data-column]:not([hidden],.reading-source-former) {
-    display:grid;grid-template-columns:minmax(0,29%) minmax(0,1fr);gap:8px;
-    &::before {content:attr(data-column);color:var(--field);padding-top:2px;
-      font:600 max(12px,var(--type-label))/1.35 var(--ui);overflow-wrap:anywhere}
-    & .cell-value {min-width:0;overflow-wrap:anywhere}
-  }
-}
-body :is(#reader #copy.reading-copy,#mcqViewport,#flashcardView) :is(.study-current-practice,.mistake-trap):not([hidden],details) {
-  --box-fill:var(--practice-fill);--box-edge:var(--practice-edge);--box-label:var(--practice-title);
-  display:block;box-sizing:border-box;margin:22px 0;padding:8px 11px;line-height:1.45;
-  border:0;border-inline-start:4px solid var(--box-edge);border-radius:0 7px 7px 0;
-  background:var(--box-fill);color:var(--ink);font-size:inherit;
-  &:dir(rtl){border-radius:7px 0 0 7px}
-  &.mistake-trap {--box-fill:var(--trap-fill);--box-edge:var(--trap-edge);--box-label:var(--trap-title)}
-  & :is(.trap-label,.hook-heading) {display:block;font-weight:700;color:var(--box-label)}
-  & >.note.reader-guidance,& p:last-child {background:none;border:0;padding:0;margin:0;font:inherit}
-}
-body #reader #copy.reading-copy :is(.note,.content-note):not(.reader-guidance,[hidden],details) {
-  background:transparent;border:0;border-inline-start:2px solid var(--frame-line);margin:22px 0;padding:3px 0 3px 11px;
-}
-body #reader #copy.reading-copy :is(.note,.content-note,.reader-guidance,.reading-table-frame,.book-sic)[hidden] {display:none!important}
-body #reader #copy.reading-copy a.reading-asked:not([hidden]) {
-  --toggle-face:28px;--face-inset:8px;--toggle-border:var(--exam-edge);--toggle-fill:transparent;
-  display:inline-flex!important;align-items:center;justify-content:center;gap:0;
-  font:600 max(12.5px,var(--type-label))/1.25 var(--ui)!important;
-  color:var(--exam-ink);border:0;box-shadow:none;text-decoration:none;
-  padding:8px 11px;min-height:44px;margin:0;
-  &.hook-exams {margin-block:-10px;padding-inline:0;color:var(--accent);--toggle-border:transparent}
+#tableViewer table.visual-grid {margin:0;inline-size:100%}
+#tableViewer .table-scroll {padding-inline:12px}
+#copy .reading-guidance-link {
+  min-height:44px;width:fit-content;padding:0 2px;border:0;background:none;
+  color:var(--blue);font:600 13px/19px var(--ui);
 }

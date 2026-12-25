@@ -319,21 +319,20 @@ window.HazzardLawCards = (() => {
     return section;
   }
   function sourceIndex(chapters){
-    const details=document.createElement('details'),heading=document.createElement('summary');
-    details.dataset.chapters=chapters.map(ch=>ch.number).join(' ');
-    details.dataset.readerMetadata='source-index';details.className='law-source-index';heading.textContent='Harrison chapters (P005)';details.append(heading);
-    details.addEventListener('toggle',()=>{
-      if(!details.open||details.childElementCount>1)return;
-      const list=document.createElement('ul');list.className='law-source-list';
-      for(const {number,title} of [...chapters].sort((a,b)=>a.number.localeCompare(b.number,'en',{numeric:true}))){
-        const li=document.createElement('li'),a=document.createElement('a');
-        a.href='?chapter='+encodeURIComponent(number);
-        a.textContent=HazzardChapterLabel(number,title);
-        li.append(a);list.append(li);
-      }
-      details.append(list);
-    });
-    return details;
+    const section=document.createElement('section'),heading=document.createElement('h2');
+    section.dataset.chapters=chapters.map(ch=>ch.number).join(' ');
+    section.dataset.readerMetadata='source-index';
+    section.className='law-source-index';
+    heading.textContent='Harrison chapters (P005)';
+    const list=document.createElement('ul');list.className='law-source-list';
+    for(const {number,title} of [...chapters].sort((a,b)=>a.number.localeCompare(b.number,'en',{numeric:true}))){
+      const li=document.createElement('li'),a=document.createElement('a');
+      a.href='?chapter='+encodeURIComponent(number);
+      a.textContent=HazzardChapterLabel(number,title);
+      li.append(a);list.append(li);
+    }
+    section.append(heading,list);
+    return section;
   }
   let cachedArticleCorpus=null;
   async function matchesClinicalText(quote){

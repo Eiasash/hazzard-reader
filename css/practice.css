@@ -4,11 +4,6 @@
 }
 #panel [data-pane="practice"] {padding-block-end:var(--s4)}
 #panel [data-pane="practice"]>h3{margin:1em 0 .3em;font:600 var(--type-control)/1.35 var(--ui);color:var(--muted)}
-#panel [data-pane="practice"] .practice-due {
-  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.2em 1em;border-radius:8px;background:var(--action-fill,var(--accent));color:var(--on-accent);
-  text-decoration:none;border:0;margin-inline:1px;
-  font-size:var(--type-control);row-gap:var(--row-gap);
-}
 .practice-due [data-practice-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
 :where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title{font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
 .practice-directory {--filter-type:calc(14px * var(--fs,1))}
@@ -19,8 +14,6 @@
 .directory-count{font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}.directory-more{display:inline-flex;align-items:center;}
 .directory-more {width:100%;justify-content:center;margin:.6em 0;border-radius:8px}
-#mcqViewport .mcq-stem,.sim-page .mcq-stem {font:600 var(--type-body)/1.6 var(--ui);color:var(--ink);margin:.6em 0}
-#mcqViewport .mcq-explanation,.sim-page .mcq-explanation {background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.55 var(--ui)}
 .review-session {margin-bottom:.6em}
 .review-progress {display:flex;gap:.65em;align-items:center;margin:.35em 0 .2em;font:400 var(--type-label)/1.35 var(--ui)}
 .review-progress > span {flex:none;font-variant-numeric:tabular-nums;color:var(--ink)}
@@ -48,15 +41,12 @@ body #mcqViewport .today-reset button {
 [data-mcq="end-paper"] {margin-inline-end:8px}
 .sim-confirm button+button {margin-inline-start:8px}
 .mcq-page:has([data-mcq="start"]) h2 {margin:1em 0 .4em;font:600 var(--type-control)/1.4 var(--ui)}
-#flashcardView #flashcardFront {font:600 var(--type-body)/1.45 var(--ui);margin:.2em 0 .8em}
 #flashcardView #flashcardToday {
   align-self:flex-start;flex:none;min-height:44px;padding:0;border:0;background:none;
   font:500 var(--type-label)/1.4 var(--ui);color:var(--accent);text-align:start;
 }
 #flashcardView #flashcardToday:disabled {color:var(--muted);opacity:1}
-#flashcardView #flashcardCount {margin-block:.6em;color:var(--muted);font:400 var(--type-label)/1.45 var(--ui)}
-#flashcardView #flashcardAnswer {border-top:1px solid var(--rule);padding-top:.15em}
-#flashcardView [data-flash-grade=know]:enabled,.sim-page button[type=submit]:not(.sitting-row),.mcq-page [data-mcq=start] {color:var(--on-accent);background:var(--action-fill,var(--accent));border-color:var(--accent);text-align:center}
+.sim-page button[type=submit]:not(.sitting-row),.mcq-page [data-mcq=start] {color:var(--title);background:var(--next);border-color:var(--line);text-align:center}
 /* A list of questions has one width, on its own screen and in a chapter. */
 @media(min-width:720px){.practice-directory,.stats-page,.sim-page,body #mcqViewport .practice-directory>:not(.directory-tools) {max-width:46rem;margin-inline:auto}
 body #mcqViewport .practice-directory>:not(.directory-tools) {box-sizing:border-box;inline-size:100%}}
@@ -64,7 +54,6 @@ body #mcqViewport .practice-directory>:not(.directory-tools) {box-sizing:border-
   font-family:var(--ui);letter-spacing:-.025em;
 }
 .mcq-page [data-mcq=start],.mcq-page [data-mcq=resume] {margin-top:16px}
-#flashcardView #flashcardAnswer[hidden]~.flashcard-actions {display:none}
 
 /* Phone row rhythm shared with Chapters, Notebook and Settings. */
 body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!important}
@@ -72,16 +61,9 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 
 /* Keep labels and values intact while leaving room for the surrounding text to wrap. */
 .stats-figure {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
-#mcqViewport.question-run :is(.mcq-actions,.sim-actions),
-#flashcardView .flashcard-actions {
+#mcqViewport.question-run :is(.mcq-actions,.sim-actions) {
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:var(--s2) 0 var(--s3);
 }
-/* Flashcards: the card takes the height; Show answer and the grades sit at the bottom, full width, in thumb reach. */
-#flashcardView:not([hidden]) {display:flex;flex-direction:column}
-#flashcardView #flashcardArticle:not([hidden]) {flex:1 0 auto;display:flex;flex-direction:column}
-#flashcardView #flashcardReveal {order:2;margin-block-start:auto;inline-size:100%;min-block-size:48px;text-align:center}
-#flashcardView #flashcardArticle .flashcard-actions {order:3}
-#flashcardView :is(#flashcardReveal,#flashcardArticle .flashcard-actions) {position:sticky;bottom:0;z-index:1;background:var(--surface)}
 /* The Practice destinations and their detail pages use the same cards. */
 .practice-card {
   padding:.75em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);
@@ -156,7 +138,6 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 .timed-paused h1 {margin:0;font:600 var(--type-title,1.3em)/1.3 var(--ui)}
 .timed-paused p {margin:0}
 .timed-paused .primary {min-height:44px;padding:0 1.5em;background:var(--action-fill,var(--accent));color:var(--on-accent);border:1px solid var(--accent);border-radius:8px;font:600 var(--type-control)/1 var(--ui)}
-#flashcardView .flashcard-actions button {min-width:0;white-space:normal;overflow-wrap:normal}
 
 #panel [data-pane="practice"] .practice-due.nothing-due {background:var(--surface);color:var(--ink);border:1px solid var(--rule)}
 .practice-due.nothing-due [data-practice-due] {color:var(--muted)}
@@ -174,7 +155,7 @@ body.flashcards-open :is(#desk,#library,#readerViewport) {display:none!important
 @media(max-width:999px),(pointer:coarse){
   html body :is(button,select,summary,textarea,a[href]:not(.study-abbr),input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:var(--control-hit-width,36px)!important;min-block-size:var(--control-hit-height,36px)!important;box-sizing:border-box}
   html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
-  #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
+  #copy:not(.drug-index) a[href]:not(.study-abbr,.reading-practice-chapter,.reading-asked),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]){align-content:center}
 }
@@ -205,7 +186,6 @@ body #copy .tested-repeat {display:none}
   font-size:var(--citation-size);line-height:1.4;
   display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;margin:0;
 }
-#flashcardReveal {min-height:44px;min-width:44px;text-align:start}
 @media(pointer:coarse) and (max-height:460px){
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #chapterHeader:not(.study-header) {min-block-size:48px;height:48px!important;padding-block:2px!important}
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #mcqViewport .mcq-page {padding-block-start:8px}

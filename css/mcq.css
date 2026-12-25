@@ -15,22 +15,13 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 :where(#readerViewport)>#mcqViewport{position:absolute;inset:var(--active-header-height,48px) 0 0;overflow:auto;z-index:4;background:var(--page);font:var(--type-control)/1.5 var(--ui);overscroll-behavior:contain}
 .mcq-page{max-width:740px;margin:0 auto;padding:18px var(--gutter,16px) 24px}
 
-.mcq-question{border-top:1px solid var(--rule);padding-top:13px}.mcq-stem{font:600 var(--type-body)/1.55 var(--ui);margin:12px 0}.mcq-stem p{margin:0}.mcq-mixed{unicode-bidi:plaintext;overflow-wrap:anywhere}.mcq-mixed bdi{display:inline-block;max-width:100%;text-align:left;unicode-bidi:isolate;vertical-align:baseline}.mcq-mixed .mcq-gap-before{margin-right:.15em}.mcq-mixed .mcq-gap-after{margin-left:.15em}
-.mcq-actions{display:flex;align-items:center;gap:4px;margin-top:10px}.mcq-actions .meta{font:var(--type-small)/1.4 var(--ui);margin-left:auto}.mcq-pill{position:relative;isolation:isolate;min-height:40px;border:0;background:transparent;padding:5px 12px;font:600 var(--type-label)/1.3 var(--ui)}.mcq-pill::before{content:'';position:absolute;inset:3px 0;border:1px solid var(--control);border-radius:12px;background:var(--surface);z-index:-1}.mcq-pill:disabled{color:var(--muted);cursor:default}.mcq-result.correct{color:var(--mcq-right)}
-.mcq-explanation{background:var(--soft);padding:10px 12px;border-radius:8px;font:var(--type-control)/1.65 var(--ui)}.mcq-explanation h3{font:600 var(--type-control)/1.5 var(--ui);margin:0 0 6px}.mcq-explanation p{margin:0 0 10px}.mcq-explanation p:last-child{margin-bottom:0}.mcq-source{font:var(--type-label)/1.6 var(--ui);color:var(--muted);border-top:1px solid var(--rule);padding-top:9px;margin:12px 0 0}.mcq-image{display:block;padding:0;border:0;max-width:100%;margin:10px auto}.mcq-image img{display:block;max-width:100%;max-height:320px;object-fit:contain}.mcq-page>h1{font:600 var(--type-title)/1.2 var(--ui)}.mcq-page>h2{font:600 var(--type-control) var(--ui);margin:20px 0 10px}.mcq-score-value{font:600 var(--type-title) var(--ui)}.mcq-actions{flex-wrap:nowrap}.mcq-actions .mcq-pill{padding-inline:11px}
+.mcq-question{border-top:1px solid var(--rule);padding-top:13px}.mcq-stem p{margin:0}.mcq-mixed{unicode-bidi:plaintext;overflow-wrap:anywhere}.mcq-mixed bdi{display:inline-block;max-width:100%;text-align:left;unicode-bidi:isolate;vertical-align:baseline}.mcq-mixed .mcq-gap-before{margin-right:.15em}.mcq-mixed .mcq-gap-after{margin-left:.15em}
+.mcq-actions{display:flex;align-items:center;gap:4px;margin-top:10px}.mcq-actions .meta{font:var(--type-small)/1.4 var(--ui);margin-left:auto}.mcq-pill{position:relative;isolation:isolate;min-height:40px;border:0;background:transparent;padding:5px 12px;font:600 var(--type-label)/1.3 var(--ui)}.mcq-pill::before{content:'';position:absolute;inset:3px 0;border:1px solid var(--control);border-radius:12px;background:var(--surface);z-index:-1}.mcq-pill:disabled{color:var(--muted);cursor:default}
+.mcq-explanation p{margin:0 0 10px}.mcq-explanation p:last-child{margin-bottom:0}.mcq-source{font:var(--type-label)/1.6 var(--ui);color:var(--muted);border-top:1px solid var(--rule);padding-top:9px;margin:12px 0 0}.mcq-image{display:block;padding:0;border:0;max-width:100%;margin:10px auto}.mcq-image img{display:block;max-width:100%;max-height:320px;object-fit:contain}.mcq-page>h1{font:600 var(--type-title)/1.2 var(--ui)}.mcq-page>h2{font:600 var(--type-control) var(--ui);margin:20px 0 10px}.mcq-score-value{font:600 var(--type-title) var(--ui)}.mcq-actions{flex-wrap:nowrap}.mcq-actions .mcq-pill{padding-inline:11px}
 
-/* Respect the existing Small/Medium/Large preference for question copy. */
-.mcq-explanation{font-size:calc(var(--body) * 1.25)}.mcq-explanation h3,.mcq-result{font-size:calc(var(--body) * 1.1666667)}
-
-.mcq-result{display:flex;align-items:center;gap:8px}.mcq-law-note{border-inline-start:2px solid var(--exam);padding-inline-start:8px}
-
-.mcq-source-note{font:600 var(--type-label)/1.5 var(--ui);color:var(--exam);background:var(--exam-soft);padding:7px 9px;border-radius:8px}.mcq-source{overflow-wrap:anywhere}
-
-/* Explanations flow in the question page; Prev/Next remain above them. */
-.mcq-explanation{padding:8px 10px}
-.mcq-explanation h3{font:600 var(--type-label)/1.4 var(--ui)}
-
-/* v53: all bank controls and answer copy share the app scale. */
+.mcq-law-note{border-inline-start:2px solid var(--exam);padding-inline-start:8px}
+.mcq-source-note{font:600 var(--type-label)/1.5 var(--ui);color:var(--exam);background:var(--exam-soft);padding:7px 9px;border-radius:8px}
+.mcq-source{overflow-wrap:anywhere}
 .mcq-actions>*,.mcq-question{min-width:0}
 
 /* Confidence is always between the stem and answer options. */
@@ -49,6 +40,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-lab-table[dir="rtl"]{text-align:right}
 .mcq-lab-number{white-space:nowrap}
 .mcq-lab-result{display:inline-block;inline-size:max-content;max-inline-size:100%;vertical-align:baseline}
+#mcqViewport table.mcq-lab-table[data-lab-results] thead th:first-child{inline-size:32%}
 /* In a lab row the test, result and units can fit beside one another.
    Let longer field labels and reference ranges wrap as whole fields. */
 @media(width < 700px){
@@ -117,8 +109,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 
 /* Per-option rationale uses the existing answer palette and unchanged type size. */
 .mcq-explanation-icon{flex:0 0 1.1em;font-weight:600;text-align:center}
-.mcq-option-explanation.correct .mcq-explanation-icon{color:var(--mcq-right)}
-.mcq-option-explanation.wrong .mcq-explanation-icon{color:var(--mcq-wrong)}
 .mcq-option-reason{min-width:0;flex:1}.mcq-option-reason>ul{list-style:none;margin:0;padding:0}
 
 .mcq-explanation .mcq-page-range,.mcq-explanation .mcq-quote-cite{white-space:nowrap}
@@ -166,11 +156,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:var(--active-hea
 
 .mcq-citations .meta > a:only-child { display: inline-flex; align-items: center; min-block-size: 44px; }
 
-.mcq-result { margin-block: 6px 3px; }
-.mcq-explanation { padding: 6px 8px; font-size:var(--type-label); line-height: 1.55; }
-.mcq-explanation > h3:first-child { margin-block: 0 3px; }
-.mcq-explanation p { margin-block-end: .45em; }
-
 .read-exam-key-reveal { margin:8px 0 4px; }
 .read-exam-key-reveal>summary { display:inline-flex; align-items:center; min-height:44px; padding:4px 10px; border:1px solid var(--control); border-radius:8px; background:var(--surface); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); cursor:pointer; }
 .read-exam-attempt-link { display:inline-flex; align-items:center; min-height:44px; margin-inline-start:8px; padding:4px 10px; border:1px solid var(--accent); border-radius:8px; background:var(--accent-soft); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); text-decoration:none; }
@@ -185,21 +170,55 @@ body.statistics-open #readerViewport #statsViewport{padding-top:var(--active-hea
   #mcqViewport .mcq-page .mock-builder-actions > button { flex:0 1 auto; min-width:calc(140px * var(--fs,1)); }
 }
 
-/* Questions share one reading column and keep a 48px action target in both themes. */
-#mcqViewport.question-run :is(.mcq-actions>button,.sim-actions>button){min-block-size:48px!important}
+#mcqViewport.question-run{--question-gutter:12px;--long-stem-size:18px;--long-stem-line:24px}
+[data-text-size=medium] #mcqViewport.question-run{--long-stem-size:19.5px;--long-stem-line:26px}
+[data-text-size=large] #mcqViewport.question-run{--long-stem-size:21.5px;--long-stem-line:28px}
+#mcqViewport.question-run .mcq-page{padding:3px max(var(--question-gutter),var(--safe-side,0px)) 24px}
+#mcqViewport.question-run .mcq-stem{margin:0 0 16px;color:var(--text);font:700 var(--section-size)/var(--section-line) var(--reading);text-align:start}
+#mcqViewport.question-run .mcq-stem.mcq-long-stem{font-size:var(--long-stem-size);line-height:var(--long-stem-line)}
+#mcqViewport .mcq-question-toolbar{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px}
+#mcqViewport .mcq-question-toolbar:empty{display:none}
+#mcqViewport .mcq-question-tools{gap:18px;margin-inline-start:auto}
+body #mcqViewport :is(.mcq-question-toolbar,.mcq-explanation-head) button{
+  display:inline-flex;align-items:center;gap:5px;min-height:44px;margin:0;padding:0;
+  border:0;box-shadow:none;background:none;color:var(--blue);font:600 13px/18px var(--ui);white-space:nowrap
+}
+#mcqViewport .mcq-question-toolbar .mcq-question-tools>button{justify-content:end}
+#mcqViewport :is(.mcq-question-toolbar,.mcq-explanation-head) .mcq-pill::before{content:none}
+#mcqViewport :is(.mcq-question-toolbar,.mcq-explanation-head,.mcq-actions,.sim-actions) button>.ic{inline-size:15px;block-size:15px;flex:none}
+#mcqViewport .mcq-question .mcq-topic-label{margin:0 0 8px;color:var(--muted);font:700 13px/19px var(--ui)}
+#mcqViewport .mcq-result:is(.correct,.wrong){
+  position:absolute;inline-size:1px;block-size:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;
+  margin:0;padding:0;border:0
+}
+
+#mcqViewport.question-run:not([hidden]){--question-actions-height:59px}
+#mcqViewport.question-run>:is(.mcq-actions,.sim-actions){
+  gap:8px;padding-block:7px;background:var(--surface);
+  padding-inline:max(var(--question-gutter),var(--safe-side,0px),calc((100% - 740px) / 2 + var(--question-gutter)));
+  border-color:var(--line)
+}
+#mcqViewport.question-run>:is(.mcq-actions,.sim-actions)>button:is([data-mcq],[data-sim]){
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  margin:0;min-block-size:44px;padding:8px 6px;border:0;border-radius:var(--radius);
+  background:var(--next);color:var(--title);font:700 13px/18px var(--ui)
+}
+#mcqViewport.question-run>:is(.mcq-actions,.sim-actions)>button:is([data-mcq=prev],[data-sim=prev]){background:var(--pale)}
+#mcqViewport .mcq-actions>button.mcq-pill::before{content:none}
+#mcqViewport.question-run>:is(.mcq-actions,.sim-actions)>button:disabled{color:var(--muted)}
 @media (hover:hover) and (pointer:fine) {
-  #mcqViewport.question-run :is(.mcq-actions>button,.sim-actions>button):disabled {pointer-events:none}
+  #mcqViewport.question-run :is(.mcq-actions,.sim-actions)>button:disabled {pointer-events:none}
 }
-/* Dark mode sets the stem, the choices and the explanation apart as three panels. A panel keeps the full line, as every
-   boxed block does (css/content-blocks.css): its edge and padding lie in the gutter, so the lines inside are as wide as
-   in light mode at every width and text size, and its padding holds the bar and inset of a box inside it. */
-:root[data-theme=dark] body #mcqViewport.question-run :is(.mcq-stem,.mcq-options,.mcq-explanation) {
-  border:1px solid #626a72;border-radius:10px;color:#f5f7f9;
-  padding:12px calc(var(--reading-inset) + 3px);margin:12px calc(-1 * var(--reading-inset) - 4px)
+@media (min-width:560px) and (max-height:460px) and (orientation:landscape) {
+  #readerViewport #mcqViewport.question-run:not([hidden]) {
+    --question-actions-height:calc(44px + env(safe-area-inset-bottom,0px))
+  }
+  #readerViewport #mcqViewport.question-run>:is(.mcq-actions,.sim-actions) {
+    padding-block:0 env(safe-area-inset-bottom,0px);
+    padding-inline:calc(50% + 4px) max(4px,var(--safe-side,0px))
+  }
 }
-:root[data-theme=dark] body #mcqViewport.question-run .mcq-stem {background:#191f25}
-:root[data-theme=dark] body #mcqViewport.question-run .mcq-explanation {background:#222b33}
-:root[data-theme=dark] body #mcqViewport.question-run .mcq-result {color:#f5f7f9;padding-block:8px}
+
 #mcqViewport .mcq-image img{max-height:none}
 #mcqViewport .mcq-stem .mcq-stem-points{padding-inline-start:1.45em}
 #mcqViewport .mcq-stem-points li{margin-block:.35em}.mock-builder details>summary{min-block-size:44px;align-content:center;cursor:pointer}
@@ -216,12 +235,28 @@ body.statistics-open #readerViewport #statsViewport{padding-top:var(--active-hea
 #mcqViewport .question-topline>button.quiet{flex:none;min-block-size:44px;padding:0 6px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.2 var(--ui)}
 #mcqViewport [data-review-later][aria-pressed=true] .ic{fill:currentColor}
 
-/* Explanations read as one column. Only source and key-note text use the caption size. */
-#mcqViewport .mcq-question .mcq-explanation,
-#mcqViewport .sim-page .mcq-explanation{
-  padding:0;margin:.9em 0;border:0;border-radius:0;background:transparent;box-shadow:none;
-  color:var(--ink);font:400 var(--type-body)/1.5 var(--reading)
+/* The explanation follows its own language, even when the question is in Hebrew. */
+#mcqViewport :is(.mcq-question,.sim-page) .mcq-explanation{
+  padding:0;margin:19px 0 0;border:0;background:transparent;
+  color:var(--text);font:400 var(--page-size)/var(--page-line) var(--reading);text-align:start
 }
+#mcqViewport .mcq-explanation-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+#mcqViewport .mcq-explanation :is(.mcq-explanation-title,.mcq-breakdown-title){
+  margin:0;color:var(--title);font:700 var(--section-size)/var(--section-line) var(--reading)
+}
+#mcqViewport .mcq-explanation .mcq-breakdown-title{margin:22px 0 6px;font-size:var(--small-size);line-height:var(--small-line)}
+#mcqViewport .mcq-key-point{padding:12px;border-radius:var(--radius);background:var(--pale)}
+#mcqViewport .mcq-key-point h3{
+  display:flex;align-items:center;gap:7px;margin:0 0 8px;
+  color:var(--title);font:700 var(--small-size)/var(--small-line) var(--reading)
+}
+#mcqViewport .mcq-key-point h3 .ic{inline-size:17px;block-size:17px;flex:none}
+#mcqViewport .mcq-key-point .answer-brief:last-child{margin:0}
+#mcqViewport .mcq-explanation .study-current-practice .hook-heading{font:700 var(--small-size)/var(--small-line) var(--reading)}
+#mcqViewport .mcq-explanation .study-current-practice .hook-heading .ic{color:var(--amber)}
+#mcqViewport .mcq-explanation .study-current-practice>.reader-guidance{margin:0;padding:0;border:0;background:none}
+
+#mcqViewport .mcq-answer-declaration[data-answer-generated]:not(:has([data-answer-highlight])){display:none}
 #mcqViewport .explanation-flag{margin-block-start:var(--s1)}
 #mcqViewport .explanation-flag input{
   flex:1 1 8em;min-inline-size:0;min-block-size:var(--tap-min);box-sizing:border-box;
@@ -230,35 +265,26 @@ body.statistics-open #readerViewport #statsViewport{padding-top:var(--active-hea
 }
 #mcqViewport .explanation-flag [aria-pressed=true] .ic{fill:currentColor}
 #mcqViewport .explanation-flag [role=alert]{flex-basis:100%;font-size:var(--type-label)}
-#mcqViewport .mcq-explanation .mcq-mixed>p{margin:0 0 .75em;line-height:1.5}
-#mcqViewport .mcq-explanation :is(b,strong){font-weight:500}
+#mcqViewport .mcq-explanation .mcq-mixed>p:not(.mistake-trap){margin:0 0 .75em}
 #mcqViewport .mcq-explanation .answer-lead{font-weight:700}
 #mcqViewport .answer-inline-option{font-weight:700;white-space:nowrap}
 #mcqViewport .answer-inline-option.correct::before{content:"\2713\00a0";color:var(--mcq-right)}
 #mcqViewport .answer-inline-option.wrong::before{content:"\2717\00a0";color:var(--mcq-wrong)}
 #mcqViewport .mcq-explanation .mcq-answer-declaration > strong[style] :is(b,strong){font-weight:inherit}
-/* Each option's explanation is its own block: a bold header line (tick or cross, letter, option text) a step above the
-   body text, the tick or cross and the letter larger again, its reasons below at body size. A thin bar marks the right
-   option (green) and the option he picked, if wrong (red). The bar and its inset lie in the gutter, as every boxed
-   block's do (css/content-blocks.css), so each block's lines are as wide as the lines above the blocks. */
 #mcqViewport .mcq-explanation .mcq-option-explanation{
-  display:block;padding:0;padding-inline-start:var(--reading-inset);margin:0 0 1.15em;
-  margin-inline-start:calc(-1 * var(--reading-inset) - 3px);background:transparent;
-  border:0;border-inline-start:3px solid transparent;border-radius:0;box-shadow:none;
-  color:var(--ink);font:inherit;text-align:start
+  display:grid;grid-template-columns:25px minmax(0,1fr);gap:10px;align-items:start;
+  margin:0;padding-block:8px;color:var(--text);text-align:start
 }
-#mcqViewport .mcq-explanation .mcq-option-explanation.correct{border-inline-start-color:var(--mcq-right)}
-#mcqViewport .mcq-explanation .mcq-option-explanation.picked{border-inline-start-color:var(--mcq-wrong)}
-#mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0;line-height:1.5}
-#mcqViewport .mcq-explanation .mcq-option-lead{
-  display:block;unicode-bidi:isolate;text-align:start;
-  padding:0;margin:0 0 .3em;line-height:1.4;font-size:1.1em;font-weight:700
+#mcqViewport .mcq-explanation .mcq-option-explanation+.mcq-option-explanation{border-block-start:1px solid var(--line)}
+#mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0}
+#mcqViewport .mcq-explanation :is(.mcq-option-lead,[data-reader-metadata="option-punctuation"]){font-weight:700}
+#mcqViewport .mcq-explanation .mcq-option-letter:not(:has([data-answer-highlight])){font-size:0;line-height:0}
+#mcqViewport .mcq-explanation .mcq-explanation-icon{
+  display:grid;place-items:center;inline-size:25px;block-size:25px;border-radius:50%;
+  background:var(--status-bg,var(--stripe));color:var(--status,var(--muted));font:700 12px/1 var(--ui)
 }
-#mcqViewport .mcq-explanation .mcq-option-letter{white-space:nowrap;margin-inline:.2em;font-size:1.15em}
-#mcqViewport .mcq-explanation .mcq-option-explanation .mcq-explanation-icon{
-  display:inline-block;position:static;flex:none;width:1em;padding:0;margin:0;border:0;background:none;line-height:inherit;font-size:1.15em;font-weight:700
-}
-#mcqViewport .mcq-explanation .mcq-option-rationale{display:block;margin:0;padding:0;line-height:inherit}
+#mcqViewport .mcq-option-explanation.correct{--status-bg:var(--right-bg);--status:var(--right)}
+#mcqViewport .mcq-option-explanation.picked{--status-bg:var(--wrong-bg);--status:var(--wrong)}
 #mcqViewport .mcq-explanation .answer-source-original{display:none!important}
 #mcqViewport .mcq-explanation .show-saved-reference{display:inline!important}
 #mcqViewport .mcq-explanation .answer-sources,
@@ -284,25 +310,33 @@ body.statistics-open #readerViewport #statsViewport{padding-top:var(--active-hea
 .sim-result-chapter li :is(a,button){display:inline-flex;align-items:center;min-height:44px}
 .sim-result-chapter li button{background:transparent;border:none;color:var(--accent)}
 
-/* Answer options: the one row piece (HazzardMCQ.optionRowsHTML) on every question screen — question bank, Today, sets,
-   timed tests, full past papers and their reviews. Each row: the letter in a circle, the option at reading size, the
-   cross-out control at the row's end; quiet dividers between rows. After answering, the right row and a wrong pick keep
-   their fill, a tick or cross takes the place of the cross-out control so the words never move, the picked letter is
-   filled, every other row stays neutral.
-   A crossed-out row is struck through and dimmed as a whole. Sizes in em so Small and Medium scale; taps stay 44 px+. */
-#mcqViewport .mcq-options{display:grid;gap:0;min-inline-size:0}
-#mcqViewport .mcq-option-row{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:stretch;min-inline-size:0;border-block-end:1px solid var(--rule);background:none}
-#mcqViewport .mcq-option-row:has(>.mcq-cross[hidden]){grid-template-columns:minmax(0,1fr)}
-#mcqViewport .mcq-options .mcq-option{display:grid;grid-template-columns:2em minmax(0,1fr);align-items:start;column-gap:.65em;inline-size:100%;min-inline-size:0;min-block-size:48px;margin:0;padding:.7em .5em;border:0;border-radius:0;background:none;box-shadow:none;color:var(--ink);direction:inherit;text-align:start;font:400 var(--type-body)/1.55 var(--reading);cursor:pointer}
-#mcqViewport .mcq-options .mcq-option:has(>.mcq-answer-mark){grid-template-columns:2em minmax(0,1fr) calc(44px - .65em)}
+/* The option itself has one layout for both question directions and every answer state. */
+#mcqViewport .mcq-options{display:grid;gap:6px;min-inline-size:0}
+#mcqViewport .mcq-option-row{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;min-inline-size:0;
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)
+}
+#mcqViewport .mcq-options .mcq-option{
+  display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:8px;align-items:center;
+  inline-size:100%;min-inline-size:0;min-block-size:44px;margin:-1px 0;padding:8px 10px;
+  border:0;border-radius:var(--radius);background:transparent;box-shadow:none;
+  color:var(--text);direction:inherit;text-align:start;font:400 var(--page-size)/var(--page-line) var(--reading);cursor:pointer
+}
 #mcqViewport .mcq-options .mcq-option:disabled{opacity:1;cursor:default}
-@media (hover:hover) and (pointer:fine){#mcqViewport .mcq-options .mcq-option:disabled{pointer-events:none}
-#mcqViewport [data-mark-prompt] .mcq-option:disabled .mcq-mixed{pointer-events:auto}}
-#mcqViewport .mcq-letter{display:grid;place-items:center;box-sizing:border-box;inline-size:2.2em;block-size:2.2em;margin-block:-.24em;border:1px solid var(--control);border-radius:50%;background:none;color:var(--ink);font:700 .9em/1 var(--ui)}
-#mcqViewport .mcq-answer-mark{grid-area:1/3;align-self:start;margin-block-start:.05em;text-align:center;font:700 1.25em/1 var(--ui);white-space:nowrap}
-#mcqViewport .mcq-option.correct .mcq-answer-mark{color:var(--mcq-right)}
-#mcqViewport .mcq-option.wrong .mcq-answer-mark{color:var(--mcq-wrong)}
-#mcqViewport .mcq-option .mcq-mixed{grid-area:1/2;min-inline-size:0;color:var(--ink)}
+@media (hover:hover) and (pointer:fine){
+  #mcqViewport .mcq-options .mcq-option:disabled{pointer-events:none}
+  #mcqViewport [data-mark-prompt] .mcq-option:disabled .mcq-mixed{pointer-events:auto}
+}
+#mcqViewport .mcq-letter{
+  grid-area:1/1;display:grid;place-items:center;box-sizing:border-box;inline-size:26px;block-size:26px;
+  border:1px solid var(--outline);border-radius:50%;color:var(--text);font:700 12px/1 var(--ui)
+}
+#mcqViewport .mcq-answer-mark{
+  grid-area:1/3;display:flex;align-items:center;gap:4px;color:var(--status);
+  font:700 12px/16px var(--ui);white-space:nowrap;direction:ltr
+}
+#mcqViewport .mcq-answer-mark>.ic{inline-size:14px;block-size:14px;flex:none;stroke-width:2}
+#mcqViewport .mcq-option .mcq-mixed{grid-area:1/2;min-inline-size:0;color:var(--text)}
 .mcq-option p{margin:0}
 /* A word breaks only when it is longer than the whole line, such as two drug names joined by a slash. */
 .mcq-option :is(.mcq-mixed,bdi.mcq-latin-run){overflow-wrap:break-word;word-break:normal;hyphens:none}
@@ -310,35 +344,29 @@ body.statistics-open #readerViewport #statsViewport{padding-top:var(--active-hea
 .mcq-option .mcq-mixed[lang=en]{text-align:left}
 .mcq-option .mcq-mixed[lang=he],.mcq-options[dir=rtl] .mcq-option .mcq-mixed{text-align:right}
 /* A paired choice stays a single tappable option. The two column headings share the answer grid. */
-#mcqViewport .mcq-tabular{border:1px solid var(--rule)}
-#mcqViewport .mcq-column-heads{padding-inline:3.15em calc(44px + .5em);font-weight:700;background:var(--soft);border-block-end:1px solid var(--rule)}
+#mcqViewport .mcq-column-heads{padding-inline:44px 54px;font-weight:700;background:var(--stripe)}
 #mcqViewport .mcq-tabular :is(.mcq-column-heads>span,.mcq-option>.mcq-mixed){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;text-align:center}
-#mcqViewport .mcq-tabular :is(.mcq-column-heads,.mcq-option) bdi{padding-block:.3em;text-align:center;white-space:nowrap}
-#mcqViewport .mcq-tabular bdi+bdi{border-right:1px solid var(--rule)}
-#mcqViewport .mcq-tabular .mcq-column-heads{font-size:var(--type-body)}
-#mcqViewport .mcq-tabular .mcq-option{align-items:center;padding-block:.3em}
+#mcqViewport .mcq-tabular :is(.mcq-column-heads,.mcq-option) bdi{padding-block:.3em;text-align:center;white-space:normal}
+#mcqViewport .mcq-tabular bdi+bdi{border-inline-start:1px solid var(--line)}
+#mcqViewport .mcq-tabular .mcq-column-heads{font-size:var(--page-size)}
 #mcqViewport .mcq-lab-table th[scope=rowgroup]{vertical-align:top;background:var(--soft)}
 #mcqViewport .mcq-lab-table:has(th[scope=rowgroup]) tbody tr:last-child>*{font-weight:700;background:var(--soft)}
-/* Picked: the letter filled; while answers are hidden the row is tinted too. */
-#mcqViewport .mcq-option.selected .mcq-letter{border-color:var(--primary-blue);background:var(--primary-blue);color:#fff}
-#mcqViewport .mcq-option-row:has(>.mcq-option.selected:not(.correct,.wrong)){background:var(--accent-soft)}
-/* Revealed: the right row green, a wrong pick red; the letter of the pick filled in its row's colour. */
-#mcqViewport .mcq-option-row:has(>.mcq-option.correct){background:color-mix(in srgb,#22995f 16%,var(--surface))}
-#mcqViewport .mcq-option-row:has(>.mcq-option.wrong){background:color-mix(in srgb,#d95454 16%,var(--surface))}
-#mcqViewport .mcq-option.correct .mcq-letter{border-color:var(--mcq-right);color:var(--mcq-right)}
-#mcqViewport .mcq-option.selected.correct .mcq-letter{background:var(--mcq-right);color:var(--surface)}
-#mcqViewport .mcq-option.selected.wrong .mcq-letter{border-color:var(--mcq-wrong);background:var(--mcq-wrong);color:var(--surface)}
-/* Crossed out: the whole option struck through and dimmed. */
+#mcqViewport .mcq-option-row:has(>.mcq-option.selected){--status-bg:var(--next);--status:var(--title)}
+#mcqViewport .mcq-option-row:has(>.mcq-option.correct){--status-bg:var(--right-bg);--status:var(--right)}
+#mcqViewport .mcq-option-row:has(>.mcq-option.wrong){--status-bg:var(--wrong-bg);--status:var(--wrong)}
+#mcqViewport .mcq-option-row:has(>.mcq-option:is(.selected,.correct,.wrong)){background:var(--status-bg);border-color:transparent}
+#mcqViewport .mcq-options .mcq-option:is(.correct,.wrong){font-weight:700}
+#mcqViewport .mcq-option:is(.selected,.correct,.wrong) .mcq-letter{border-color:transparent;background:var(--status);color:var(--on-status)}
 #mcqViewport .mcq-option-row.is-crossed .mcq-option>:is(.mcq-letter,.mcq-mixed){opacity:.45}
 #mcqViewport .mcq-option-row.is-crossed .mcq-option :is(.mcq-letter,.mcq-mixed,.mcq-mixed *){text-decoration:line-through;text-decoration-thickness:1px}
-/* Cross-out control: a slim icon in a 44 px column at the row's end. */
-#mcqViewport .mcq-cross{display:grid;place-items:center;box-sizing:border-box;inline-size:44px;min-inline-size:44px;min-block-size:44px;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:var(--muted);font-size:var(--type-body)}
+#mcqViewport .mcq-cross{
+  display:grid;place-items:center;inline-size:44px;min-block-size:44px;margin-block:-1px;margin-inline-end:-1px;padding:0;
+  border:0;border-radius:var(--radius);background:transparent;color:var(--muted)
+}
 #mcqViewport .mcq-cross[hidden]{display:none}
-#mcqViewport .mcq-cross svg{inline-size:1.35em;block-size:1.35em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-#mcqViewport .mcq-cross[aria-pressed=true]{color:var(--accent)}
-#mcqViewport .mcq-cross[aria-pressed=true] svg{border-radius:3px;background:var(--accent-soft)}
-:root[data-theme=dark] body #mcqViewport.question-run .mcq-options{padding-block:6px;background:#11171c}
-:root[data-theme=dark] #mcqViewport .mcq-option-row:last-child{border-block-end:0}
+#mcqViewport .mcq-cross svg{inline-size:17px;block-size:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#mcqViewport .mcq-cross[aria-pressed=true]{color:var(--blue)}
+#mcqViewport .mcq-cross[aria-pressed=true] svg{border-radius:3px;background:var(--pale)}
 
 body #mcqViewport table.mcq-lab-table:has(th[scope=rowgroup]){table-layout:auto}
 body #mcqViewport .mcq-lab-table:has(th[scope=rowgroup]) :is(th,td){overflow-wrap:normal;word-break:normal}

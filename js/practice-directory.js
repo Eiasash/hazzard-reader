@@ -318,10 +318,9 @@ window.HazzardPracticeDirectory = (() => {
       const rows=Array.from(ids,id=>byId.get(id));
       function update(){
         const available=m.pick('setRows',{rows,answers});
-        const n=number(available.length),total=number(rows.length);
+        const n=number(available.length);
         count.textContent=n;
-        if(n!==total)count.append('\u00a0now',document.createElement('br'),total+'\u00a0total');
-        link.setAttribute('aria-label',title+' · '+(n!==total?n+' now · '+total+' total':total+(rows.length===1?' question':' questions')));
+        link.setAttribute('aria-label',title+' · '+n+(available.length===1?' question':' questions'));
       }
       update();counts.push(update);
       return link;

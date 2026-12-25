@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1019",
+      "date": "2026-12-25",
+      "changes": [
+        "The reader now uses one design across chapters, questions and study tools, in light and dark and at all three text sizes.",
+        "Tables stay open, with a full-screen view and Show all rows for longer lists. How to read and notes about the print open in the bottom panel.",
+        "Long passages have more breaks between sentences. The original text, highlights, notes and saved places stay in place.",
+        "The colours are visible when you edit a highlight. Undo stays next to Search for seven seconds."
+      ]
+    },
+    {
       "version": "v1018",
       "date": "2026-12-25",
       "changes": [

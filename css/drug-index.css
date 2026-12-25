@@ -1,7 +1,7 @@
 .drug-index h1{font-size:var(--type-title);margin-bottom:12px}
 .drug-index label,.drug-index input,.drug-index select,.drug-index button,.drug-index p,.drug-index li{font-family:var(--ui);font-size:var(--type-label)}
 .drug-index label{display:block;font-weight:600;margin:10px 0 5px}
-.drug-index input,.drug-index select{box-sizing:border-box;min-height:44px;max-width:100%;background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:8px;padding:8px 10px}
+.drug-index input,.drug-index select{box-sizing:border-box;min-height:44px;max-width:100%;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);padding:8px 10px}
 .drug-index #drugStatus{font-size:var(--type-label);color:var(--muted);margin:10px 0}
 .drug-index details{border:0;border-bottom:1px solid var(--rule);margin:0;padding:0;background:transparent}
 .drug-entry>summary::-webkit-details-marker{display:none}
@@ -12,11 +12,12 @@
 .drug-sources q{display:block;font-size:var(--type-label);overflow-wrap:anywhere}
 .drug-index summary:focus-visible,.drug-index a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 
+ #copy.drug-index {--letter-width:30px}
  .drug-directory-content {min-inline-size:0}
-  #copy.drug-index .drug-directory-layout:has(.drug-letter-rail:not([hidden])) {padding-right:calc(var(--letter-columns,1) * var(--tap-min,44px))}
+ #copy.drug-index .drug-directory-layout:has(.drug-letter-rail:not([hidden])) {padding-right:var(--letter-width)}
   #copy.drug-index .drug-letter-rail:not([hidden]) {
-    position:fixed;z-index:2;right:0;top:calc(var(--active-header-height,48px) + 8px);
-    bottom:calc(var(--bottom-slot-height,64px) + 8px);display:flex;align-items:center;pointer-events:none
+    position:fixed;z-index:2;right:env(safe-area-inset-right,0px);top:calc(var(--active-header-height,48px) + 8px);
+    bottom:calc(var(--bottom-slot-height,64px) + 8px);display:flex;align-items:flex-start;pointer-events:none
   }
  @media(min-width:900px){
    #copy.drug-index .drug-letter-rail:not([hidden]) {
@@ -31,31 +32,26 @@
  #copy.drug-index .drug-resume-notice {margin-block:4px;color:var(--muted)}
  body #reader #copy.drug-index .drug-more-passages {display:block;width:100%;text-align:start;min-block-size:44px!important}
  #copy.drug-index #drugLetters {
-    display:grid;grid-auto-flow:column;grid-auto-columns:var(--tap-min,44px);
-    grid-template-rows:repeat(var(--letter-rows,1),var(--tap-min,44px));
+    display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:var(--tap-min);
+    inline-size:var(--letter-width);
     direction:ltr;max-height:100%;overflow-y:auto;scrollbar-width:none;
     touch-action:none;overscroll-behavior:contain;pointer-events:auto;background:transparent;
  }
  #copy.drug-index #drugLetters button {
-    width:100%;height:100%;padding:0;border:0;background:transparent;
-    color:var(--muted);font:500 var(--type-small)/1 var(--ui);touch-action:none
+    width:100%;height:100%;min-inline-size:0;margin:0;padding:0;border:0;background:none;
+    color:var(--title);font:600 var(--type-small)/1 var(--ui);touch-action:none
  }
  #copy.drug-index .drug-letter-bubble {
     position:absolute;right:calc(100% + 4px);translate:0 -50%;min-width:44px;padding:8px;text-align:center;
-   color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:8px;font-weight:700
+   color:var(--title);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);font-weight:600
  }
  .drug-brand-match {color:var(--muted);font-size:var(--type-label)}
-.drug-index .drug-letter-heading {font:600 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
+#copy.drug-index .drug-letter-heading {font:600 var(--row-title-size)/var(--row-title-line) var(--ui);color:var(--title);background:var(--pale);border-block-end:1px solid var(--line);margin:10px 0 0;padding-block:6px}
 #copy.drug-index details.drug-entry {padding:0;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry>summary {display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:.3em 1.35em .3em 0;}
 #copy.drug-index .drug-body a{align-items:center;overflow-wrap:anywhere;font-size:var(--type-label);line-height:1.4;box-sizing:border-box}
 #copy.drug-index .drug-body li>small{display:block;color:var(--muted);font-size:var(--type-small);line-height:1.4;margin:2px 0 4px}
 #copy.drug-index .drug-body .drug-loading,.drug-body .drug-loading{min-height:72px;display:flex;align-items:center;margin:0;padding:8px 0;color:var(--muted)}
-#chapterHeader .library-header #drugSearch{font-size:var(--type-control)}
-@media(max-width:380px){
-  #chapterHeader .library-header{gap:6px}
-  #chapterHeader .library-header #drugSearch{padding-inline:6px;font-size:var(--type-control)}
-}
 #copy.drug-index details.drug-links{margin:0;padding:0}
 #reader #copy.drug-index .drug-body .drug-links>h3{margin:0 0 2px;font:600 var(--type-control)/1.3 var(--ui)}
 .drug-body details[data-drug-section="chapter"]:has(.drug-more-passages[aria-expanded="false"]) .drug-excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:calc(4px * var(--fs,1))}
@@ -68,6 +64,8 @@
 /* Reserve the height of closed entries until their stretch of the list
    approaches the viewport. Wrapped names then take their natural height. */
 #copy.drug-index .drug-batch {margin-block:.55em}
+#copy.drug-index .drug-letter-heading + .drug-batch {margin-block-start:0}
+#copy.drug-index #drugResults .drug-letter-heading + .drug-batch>.drug-entry:first-child {border-block-start:0}
 #copy.drug-index .drug-batch:empty {
   content-visibility:auto;
   block-size:calc(var(--batch-rows) * (22px + var(--type-body)*1.3 + var(--type-small)*1.3 + .55em) - .55em);

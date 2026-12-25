@@ -221,6 +221,14 @@ window.HazzardFlashcards = (() => {
     if(!session||!isShowing())return;
     setRevealed(!session.revealed);saveSession();onResize();
   }
+  function showCount(label,position){
+    const count=element('flashcardCount'),article=element('flashcardArticle');
+    count.textContent=label;
+    if(!position){article.before(count);return;}
+    const index=document.createElement('span');
+    index.className='flashcard-position';index.textContent=position;
+    count.append(' ',index);article.prepend(count);
+  }
   function render(focus = false, missingCard = false) {
     if (!session || !catalog) return;
     const card = lookup.get(session.ids[session.position]), records = gradesFor(catalog);
@@ -228,11 +236,11 @@ window.HazzardFlashcards = (() => {
       const active=session,position=session.position;
       const current=()=>active===session&&position===active.position&&isShowing();
       element('flashcardArticle').hidden=true;
-      element('flashcardCount').textContent='Opening card…';
+      showCount('Opening card…');
       cardText(card).then(()=>{if(current())render(focus,missingCard);})
         .catch(error=>{
           if(!current())return;
-          element('flashcardCount').textContent='';
+          showCount('');
           showError(HazzardHealth.plain(error,HazzardHealth.trouble.deck));
         });
       return;
@@ -272,7 +280,8 @@ window.HazzardFlashcards = (() => {
       pane.querySelector('[data-flash-grade="know"]').textContent='Got it · '+(knowDays===0?'done today':knowDays===1?'tomorrow':knowDays+' days');
       pane.querySelector('[data-flash-grade="again"]').textContent='Again · '+(knowDays===0?'done today':'tomorrow');
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
-       element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1).toLocaleString('en-GB') + '\u00a0of\u00a0' + session.ids.length.toLocaleString('en-GB');
+      const position=(session.position+1).toLocaleString('en-GB')+'\u00a0of\u00a0'+session.ids.length.toLocaleString('en-GB');
+      showCount(modeLabel+chapterName(card.chapter)+elective,position);
       question.textContent = card.front;
       const practiceSplit=new RegExp('(?:^|\\s+)(?:>\\s*)?(?:'+HazzardChapterContent.PRACTICE_LABEL+')\\s*:\\s*','iu');
       const [printed,...practice]=isPersonal(card.id)?[card.back]:card.back.split(practiceSplit);
@@ -335,7 +344,7 @@ window.HazzardFlashcards = (() => {
       const unseen=noneDue?inScope.filter(item=>!records[item.id]).slice(0,10).map(item=>item.id):[];
       const nextDue=noneDue?graded.map(r=>dueDay(r,today)).filter(day=>day>today).sort()[0]||'':'';
       const again=session.ids.filter(id=>records[id]?.grade==='again'),know=session.ids.filter(id=>records[id]?.grade==='know').length;
-      element('flashcardCount').textContent = modeLabel + chapterName(session.scope);
+      showCount(modeLabel + chapterName(session.scope));
       const choose=(label,order,ids)=>({label,attrs:'data-flash-next="'+order+'"',order,ids});
       const {back,practice,origin}=HazzardSetComplete,base=String(session.scope).replace(/s$/,'');
       // Today's own step (the memory hook with Finish today) follows below, and leads to the Today end screen.
@@ -384,7 +393,7 @@ window.HazzardFlashcards = (() => {
     if (isRequested || saved&&!keepDeck(saved)) lastUndo = null;
     session = null;
     element('flashcardToday').hidden=true;
-    element('flashcardCount').textContent = 'Opening flashcards…';
+    showCount('Opening flashcards…');
     element('flashcardArticle').hidden = element('flashcardCompletion').hidden = element('dailyMemoryHook').hidden = true;
     const undoBar = element('flashcardUndo');
     if (undoBar) undoBar.hidden = true;
@@ -448,7 +457,7 @@ window.HazzardFlashcards = (() => {
       });
     } catch (error) {
       if (request !== currentRequest || !isShowing()) return;
-      element('flashcardCount').textContent = '';
+      showCount('');
       showError(HazzardHealth.plain(error,HazzardHealth.trouble.deck));
     }
   }
@@ -553,9 +562,9 @@ window.HazzardFlashcards = (() => {
       '<button type="button" id="flashcardToday" hidden></button><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button></div>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
-      '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
-       '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
-       '<button type="button" class="primary" data-flash-grade="know" disabled>Got it</button></div><p class="meta flash-schedule-cue">Grading sets the next review date.</p></article>' +
+      '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><div id="flashcardAnswer" hidden>' +
+       '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><p class="meta flash-schedule-cue">Grading sets the next review date.</p><div class="flashcard-footer"><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
+       '<button type="button" class="primary" data-flash-grade="know" disabled>Got it</button></div></div></article>' +
       '<div id="flashcardCompletion" hidden></div>' +
        '<section id="dailyMemoryHook" hidden></section><p role="alert" id="flashcardError" hidden></p>';
     document.querySelector('main').append(pane);

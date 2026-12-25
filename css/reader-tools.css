@@ -5,9 +5,9 @@
 #panel[data-current-pane="tools"] .settings-controls { grid-column:1 / -1; }
 [data-pane="whatsNew"] { overflow-wrap:anywhere; }
 .release-entry { border-block-end:1px solid var(--rule); padding-block:8px 12px; }
-.release-entry h2,.release-entry h3 { margin-block:4px 8px; font-size:var(--type-subhead); }
+.release-entry h2,.release-entry h3 {margin-block:4px 8px;color:var(--title);font:600 var(--small-size)/var(--small-line) var(--ui)}
 .release-entry ul { padding-inline-start:22px; }
-.release-entry li { margin-block:8px; line-height:1.5; }
+.release-entry li {margin-block:8px;font:400 var(--page-size)/var(--page-line) var(--ui)}
 #readerDebug { min-inline-size:0; }
 #readerDebug .debug-actions {display:flex;flex-wrap:wrap;gap:8px;margin-block:6px}
 #readerDebug button { min-height:44px; min-width:44px!important; padding:8px 12px; background:var(--soft,#eeece3); color:inherit; border:1px solid var(--control,#768779); border-radius:8px; font:inherit; cursor:pointer; }
@@ -50,7 +50,7 @@ body:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])):not(:has(
 .table-actions { display:flex; align-items:center; justify-content:flex-end; gap:4px; }
 .table-wrap > .table-actions { position:sticky; inset-inline-start:0; }
 .table-content-scroll { max-inline-size:100%; overflow:auto; }
-body :is(.table-actions,#tableViewer header) :is(.open-table,.table-bookmark) {
+body :is(.table-actions:not(.reading-table-title > .table-actions),#tableViewer header) :is(.open-table,.table-bookmark) {
   display:inline-flex; align-items:center; justify-content:center; flex:none; min-inline-size:44px!important; min-block-size:44px!important;
   margin:0; padding:4px 6px; border:0; border-radius:6px; background:transparent; color:var(--accent);
   font:600 var(--type-label)/1.3 var(--ui);
@@ -58,7 +58,7 @@ body :is(.table-actions,#tableViewer header) :is(.open-table,.table-bookmark) {
 .table-bookmark .ic { width:18px; height:18px; }
 .table-bookmark[aria-pressed=true] .ic path { fill:currentColor; }
 @media (max-width: 700px) {
-  #copy table :is(td,th):not(:first-child) { min-inline-size:9em; }
+  #copy table:not(.visual-grid) :is(td,th):not(:first-child) { min-inline-size:9em; }
 }
 #tableViewer { position:fixed; inset:0; margin:0; padding:0; width:100%; max-width:none; height:100dvh; max-height:none; border:0; background:var(--page); color:var(--ink); }
 #tableViewer[open] { display:flex; flex-direction:column; }
@@ -83,7 +83,7 @@ body:has(#panel[open]) #bottomSlot #appTabs:not([hidden]) {display:grid}
 .reader-selection-hint button,.mcq-explanation :is(h3,h2) [data-select-reader-text],[data-pane="contents"]>[data-select-reader-text] {min-height:44px;padding:4px 8px;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
 .mcq-explanation :is(h3,h2) [data-select-reader-text] {margin-inline-start:8px}
 
-#highlightEditor textarea {display:block;box-sizing:border-box;width:100%;min-height:44px;resize:vertical;font:var(--type-body)/1.35 var(--ui);background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:8px;padding:6px 8px}
+#highlightEditor textarea {display:block;box-sizing:border-box;width:100%;min-height:44px;resize:vertical;font:max(16px,var(--type-body))/1.35 var(--ui);background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:8px;padding:6px 8px}
 @media(max-height:460px){
   #markBar:not([hidden]){padding:2px 6px max(2px,env(safe-area-inset-bottom))}
   #highlightEditor{max-block-size:calc(var(--vv-height,100dvh) * .45);overflow-y:auto;overscroll-behavior:contain}
@@ -134,30 +134,18 @@ body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:no
 :root::highlight(reader-purple){background-color:var(--hl-purple);color:var(--hl-ink)}
 :root::highlight(reader-green){text-decoration:underline 2px var(--underline-red)}#bottomSlot #markNote:focus{outline:1px solid var(--accent);outline-offset:0;border-color:var(--accent)}
 
-#chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"]){display:flex!important;height:46px!important;padding:1px 4px!important;gap:2px}
-#chapterHeader[data-library="drugs"]{height:52px!important;padding:4px 4px!important}
 #chapterHeader:is([data-library="home"],[data-library="drugs"])>:not(#navBack,#navForward,.library-header,#headerNotebook){display:none!important}
 #chapterHeader[data-library="chapters"]>:not(#navBack,#navForward,.library-header,#findToggle,#headerNotebook){display:none!important}
-.library-header:not([hidden]){display:flex;gap:6px;flex:1;min-inline-size:0;width:auto;align-items:center}
-.library-header input:focus-visible{outline-offset:-2px}
-.library-header input{flex:1;min-inline-size:0;min-height:44px;margin:0;padding:7px 10px;border:1px solid var(--control);border-radius:8px;background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.2 var(--ui)}
 #library>.eyebrow,#library>h1,.drug-index>h1{display:none}
 #library .library-search{position:static;}
 
-#chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){display:flex!important;height:52px!important;gap:4px;padding-inline:8px!important}
-#chapterHeader.study-header .chapter-heading{flex:1;min-inline-size:0}
-#chapterHeader.study-header .chapter-switch:not([hidden]){flex:0 0 auto!important;width:auto;}
 body:has(dialog:modal,.question-search:not([hidden])) #chapterHeader .chapter-switch{display:none}
-@media(max-width:375px){
-  #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){padding-inline:0!important;gap:0}
-}
+
 #chapterHeader .flash-header{display:none}
 body.flashcards-open #chapterHeader>:not(#navBack,#navForward,.flash-header,#headerNotebook){display:none!important}
-body.flashcards-open #chapterHeader{display:flex!important;height:46px!important;gap:2px}
-body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-items:center;gap:8px;flex:1;min-inline-size:0;width:auto}
+body.flashcards-open #chapterHeader .flash-header{display:block}
 #flashcardView:not([hidden]){position:fixed;inset:0 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height)) 0;z-index:5;overflow:auto;scrollbar-width:thin;background:var(--page);color:var(--ink);padding:calc(var(--vv-top,0px) + 52px) var(--gutter) 20px}
-#flashcardView #flashcardArticle,#flashcardView #flashcardCompletion{padding:var(--s4)}
-#flashcardView .flashcard-actions button{min-height:44px;border:1px solid var(--control);border-radius:8px}
+#flashcardView :is(#flashcardArticle,#flashcardCompletion){padding:var(--heading-gap)}
 #flashcardView .flashcard-actions button:disabled{opacity:.55}
 #flashcardView #flashcardAnswer summary{min-height:44px;align-content:center;cursor:pointer}
 .study-page{display:flex;flex-direction:column}
@@ -179,9 +167,8 @@ body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-i
 #panel[data-primary=true] .settings-group{display:block;border:0;border-block-end:1px solid var(--rule);margin:5px 0;background:transparent}
 .settings-group>summary{min-height:44px;align-content:center;color:var(--accent);font:600 var(--type-control)/1.4 var(--ui);cursor:pointer}
 #chapterHeader>.nav-page-title{display:none}
-body.nav-page-open #chapterHeader{display:flex!important;height:46px!important;padding-inline:4px!important;gap:2px}
 body.nav-page-open #chapterHeader>:not(#navBack,#navForward,.nav-page-title,#headerNotebook){display:none!important}
-body.nav-page-open #chapterHeader>.nav-page-title{display:block!important}
+body.nav-page-open #chapterHeader>.nav-page-title{display:block}
 body.nav-page-open #bottomSlot{z-index:10}
 body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px)}
 #resumeNotice{flex:1 1 auto;min-inline-size:0;padding-inline:8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;color:var(--muted);font:500 var(--type-small)/1.3 var(--ui)}
@@ -194,7 +181,7 @@ body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(-
 }
 #readerViewport>#readerScroll{margin-block-start:0;padding-block-start:var(--reading-top-clearance,var(--active-header-height,var(--header-fallback-height,46px)));padding-block-end:var(--tabs-height,52px)}
 body.finding{--find-clearance:var(--find-bar-height,106px);--reading-top-clearance:calc(var(--active-header-height,48px) + var(--find-clearance,0px))}
-#readerScroll>#reader{padding-top:var(--s4)}
+#readerScroll>#reader{padding-top:17px}
 
 #panel[open][data-primary=true][data-current-pane=tools]>[data-pane=tools]{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px}
 #panel[open][data-primary=true][data-current-pane=tools]>[data-pane=tools]>*{flex:0 0 auto;max-inline-size:100%;min-inline-size:0}
@@ -210,13 +197,6 @@ body #panel[open][data-primary=true]>[data-pane]:not([hidden]){padding-block-end
 button:disabled[data-unavailable]::after{content:attr(data-unavailable);display:block;font:400 var(--type-small)/1.35 var(--ui);white-space:normal}
 #panel button:disabled[data-unavailable]{height:auto;white-space:normal}
 
-#markUndoToast:not([hidden]){display:flex;min-block-size:44px;align-items:center;justify-content:center;gap:8px;color:var(--ink);font:400 var(--type-label)/1.25 var(--ui)}
-body>#markUndoToast:not([hidden]){position:fixed;z-index:11;inset:auto;left:50%;transform:translateX(-50%);width:max-content;max-inline-size:calc(var(--vv-width,100vw) - 24px);padding:0 8px 0 14px;background:var(--surface);border:1px solid var(--control);border-radius:999px;box-shadow:0 3px 12px rgb(0 0 0 / .16)}
-body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
-body>#markUndoToast[data-place="bottom"]:not([hidden]){top:auto;bottom:calc(var(--undo-floor) + 6px)}
-#highlightEditor:has(>#markUndoToast:not([hidden])){display:flex;flex-direction:column}
-#highlightEditor>#markUndoToast{order:-1;color:var(--muted)}
-#markUndoToast button{min-block-size:44px;min-inline-size:44px;padding:2px 8px;font:600 var(--type-label)/1.25 var(--ui);color:var(--accent)}
 
 @media(max-width:450px){
   #bottomSlot #appTabs button,#bottomSlot #appTabs [data-tab="tools"]{font-size:var(--type-label);min-inline-size:0;padding-inline:0}
@@ -243,7 +223,6 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .reading-copy :is(p,li,h1,h2,h3,h4,h5,h6)[dir=rtl][lang=he]{direction:rtl;text-align:right}
 
 #copy.study-v2>h1+p{margin:.2em 0 .65em}
-#copy.study-v2>h3{margin:.8em 0 .2em}
 #copy.study-v2>p{margin:.25em 0 .6em}
 .study-v2 .study-memory{border-inline-start:2px solid var(--accent);padding-inline-start:.65em}
 .study-numbers{margin:1em 0 .2em;padding:.1em .9em;background:var(--surface);border-inline-start:3px solid var(--accent)}
@@ -281,6 +260,10 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 }
 @media (prefers-reduced-motion: reduce) {
   #fastScroll { transition: none; }
+}
+/* The drag gutter shares the safe reading edge in short landscape views. */
+@media(orientation:landscape) and (max-height:460px) and (pointer:coarse) {
+  #fastScroll {display:none}
 }
 #fastScroll.bars-hidden {top:calc(var(--vv-top,0px) + 8px)}
 #fastScroll.scroll-inactive, body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastScroll { display: none; }
@@ -372,7 +355,6 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 }
 
 /* Keep front-of-chapter opening compact so first book paragraph appears on arrival. */
-#copy h1.chapter-canonical-title { margin-block-end: .4em; }
 
 .read-references { margin-block: .6em; border-block-start:1px solid var(--rule); }
 .read-references > summary { cursor:pointer; min-block-size:44px; align-content:center; color:var(--muted); font:600 var(--type-label)/1.3 var(--ui); }

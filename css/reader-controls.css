@@ -11,14 +11,13 @@
   min-inline-size:0;max-inline-size:100%;padding:0;border:0;background:none;
 }
 body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswered],button[data-picture],
-  .directory-topic-line,.reading-toggle,
-  a.reading-asked,.exam-count-toggle,.asked-question-links a,#companionReopen,
+  .directory-topic-line,.exam-count-toggle,.asked-question-links a,#companionReopen,
   #tableViewer .table-views button):not([hidden]) {
   --control-hit-height:var(--toggle-hit);
   --control-hit-width:var(--tap-min,44px);
   --face-inset:calc((var(--toggle-hit) - var(--toggle-face)) / 2);
-  --toggle-fill:transparent;
-  --toggle-border:var(--sheet-edge);
+  --toggle-fill:var(--surface);
+  --toggle-border:var(--outline);
   box-sizing:border-box;position:relative;isolation:isolate;
   display:inline-flex;gap:.35em;align-items:center;justify-content:center;
   flex:0 0 auto;min-inline-size:var(--control-hit-width);min-block-size:var(--toggle-hit);
@@ -29,7 +28,7 @@ body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswe
   text-decoration:none;white-space:nowrap;vertical-align:middle;
   &::before {
     content:"";position:absolute;box-sizing:border-box;inset-inline:0;inset-block:var(--face-inset);z-index:-1;
-    border:1px solid var(--toggle-border);border-radius:var(--toggle-face);
+    border:1px solid var(--toggle-border);border-radius:var(--radius);
     /* Let Android count the visible face as part of its button when
        choosing between neighbouring touch targets. */
     background:var(--toggle-fill);pointer-events:auto;
@@ -44,10 +43,10 @@ body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswe
   &>svg.ic {width:1.15em;height:1.15em}
 
 }
-body :is(#copy,#tableViewer) :is(.reading-asked,.exam-count-toggle,.asked-question-links a) {
+body :is(#copy,#tableViewer) :is(.exam-count-toggle,.asked-question-links a) {
   font:500 var(--toggle-type)/1.25 var(--ui)!important;
 }
-body :is(#reader #copy,#tableViewer,#cramBody) :is(a.reading-asked,.exam-count-toggle):not([hidden]) {
+body :is(#reader #copy,#tableViewer,#cramBody) .exam-count-toggle:not([hidden]) {
   display:flex!important;inline-size:fit-content;margin:0;white-space:normal;
 }
 body :is(#copy,#tableViewer) .asked-question-links a:not([hidden]) {margin-inline-start:.5em}
@@ -100,6 +99,7 @@ dialog::backdrop {bottom:var(--sheet-floor)}
       border-block-end:0;border-inline-start:1px solid var(--rule);
     }
     & :is(.zoom-bar,.table-zoom-controls).action-bar {flex-flow:column nowrap;gap:2px}
+    & .zoom-title {flex:none;inline-size:100%}
     & .zoom-close {order:-1}
   }
 }
@@ -259,11 +259,9 @@ body :is(#tableViewer,#imageZoom) .table-zoom-controls.action-bar:not([hidden]) 
 body :is(#imageZoom,#tableViewer) .action-bar>button:is(.zoom-in,.zoom-out,[data-zoom]) {font-size:1.1em}
 body #tableViewer .table-toolbar.action-bar {gap:3px}
 body #imageZoom[open] {z-index:25}
-body :is(#tableViewer>header,#imageZoom .zoom-bar) {
-  --accent:#d9eeff;--ink:white;--muted:#dbedfa;--primary-blue:#e1eef6;--primary-text:#0b3f60;
-  --sheet-edge:#a3c5df;--accent-soft:#276288;
-  color:white;background:var(--frame);
-  & .table-scroll-cue {color:#e0f2ff}
+#tableViewer > header,#imageZoom .zoom-bar {
+  color:var(--title);background:var(--surface);border-bottom:1px solid var(--line);
+  padding-inline:max(12px,var(--safe-side));
 }
 body #tableViewer[data-layout=grid] table.visual-grid {
   & .row-name {width:31%;min-inline-size:8.6em!important}
@@ -271,10 +269,11 @@ body #tableViewer[data-layout=grid] table.visual-grid {
   & :is(td,th) {min-inline-size:6.5em!important;overflow-wrap:break-word!important}
   &[data-columns="2"] .row-name {width:36%}
 }
-body #imageZoom .zoom-bar.action-bar {background:var(--frame);color:white}
-body #imageZoom .zoom-title {color:white}
+#imageZoom .zoom-title {color:var(--title)}
 #markBar .mark-more {margin-block-start:2px;border-top:1px solid var(--sheet-edge)}
 #markBar #inkStyle {display:flex;align-items:center;justify-content:center;gap:1px}
+#highlightEditor .mark-row {flex-wrap:wrap;justify-content:center}
+#highlightEditor .mark-row > #inkStyle {flex:1 0 100%}
 #markBar #inkStyle button[data-ink=green] svg {width:16px;height:16px}
 body #markBar .mark-more.action-bar {gap:1px 3px}
 #markBar #inkStyle button[data-ink=green] {display:flex;align-items:center;gap:4px;padding-inline:5px}

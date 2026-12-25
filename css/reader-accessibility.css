@@ -13,8 +13,6 @@
   #tableViewer :is(button,[role="button"],a[href]) {min-inline-size:var(--control-hit-height,44px)!important}
   :where(#chapterHeader button,nav>header button,#findBar button,#markBar button,.zoom-bar button,
          .settings-exam-date button,.today-reset button,.question-topline>button) {min-inline-size:var(--control-hit-width,44px)!important}
-  :where(#chapterHeader) {min-block-size:calc(46px + env(safe-area-inset-top,0px))!important}
-  :where(.chapter-heading:has(>button:not([hidden])),#bottomSlot #appTabs) {min-block-size:46px!important}
 }
 /* Painting a saved passage must preserve the original line boxes. */
 :is(.reading-copy,.mcq-explanation) span[data-mark-key] {
@@ -90,9 +88,6 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 
 }
 
-#chapterHeader #headerNotebook { display:inline-flex; align-items:center; justify-content:center; flex:0 0 44px; width:44px; padding:0; }
-#chapterHeader .library-header, #chapterHeader .nav-page-title { flex:1; width:auto; min-inline-size:0; }
-#chapterHeader:has(.library-header:not([hidden])), body.nav-page-open #chapterHeader { display:flex; align-items:center; }
 
 /* Printed passages stay quiet until the reader requests their exam links. */
 #studyPane :is(.exam-links,.section-practice,.exam-missed):not([data-exam-destination]) { display:none !important; }
@@ -140,7 +135,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy h1, .mcq-page h1, #desk h1, #panelTitle{ font-size:var(--type-title); }
 #copy h2, #copy.study-v2>h2, #chapterCompanion h2, .mcq-page h2 { font-size:var(--type-heading); }
 #copy h3, #copy.study-v2>h3, #copy h4, .law-lesson>h2 { font-size:var(--type-subhead); }
-.mcq-stem, #flashcardFront { font-size:var(--type-body); }
+.mcq-stem { font-size:var(--type-body); }
 
 /* Only explicit Home can paint before the full controller has attached.
    These are ordinary working links; numeric counts populate from the notebook. */

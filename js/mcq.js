@@ -180,13 +180,12 @@ window.HazzardMCQ = (() => {
   }
   function mountQuestionTools(page){
     const mark=page.querySelector('[data-review-later]'),note=page.querySelector('[data-question-note-toggle]');
-    const header=page.querySelector('.mcq-topic-label,.sim-tools');
+    const header=page.querySelector('.mcq-question-toolbar,.sim-tools');
     if(!header||(!mark&&!note))return;
     const group=document.createElement('span');group.className='mcq-question-tools action-bar';
     if(mark)group.append(mark);
     if(note)group.append(note);
-    // Beside a topic the tools come first, so that a long name can wrap around them.
-    if(header.matches('.mcq-topic-label'))header.prepend(group);else header.append(group);
+    header.append(group);
     const emptied=page.querySelector('.mcq-confidence');
     if(emptied&&!emptied.childElementCount)emptied.remove();
   }
@@ -196,9 +195,10 @@ window.HazzardMCQ = (() => {
     document.dispatchEvent(new Event('reader-question-navigation'));
     if(!bar)return;
     const stem=page.querySelector('.mcq-stem');
+    if(stem)stem.classList.toggle('mcq-long-stem',stem.textContent.trim().length>160);
     if(stem&&!page.querySelector('h1')){stem.setAttribute('role','heading');stem.setAttribute('aria-level','1');}
     mountQuestionTools(page);
-     const heading=page.querySelector('.mcq-topic-label,.sim-tools');
+     const heading=page.querySelector('.mcq-question-toolbar,.sim-tools');
     if(heading){
       heading.after(...page.querySelectorAll('.mcq-revision-status'));
       const question=heading.closest('[data-bank-id]');
@@ -207,7 +207,7 @@ window.HazzardMCQ = (() => {
         const counter=question.querySelector(':scope > .question-counter');
         const meter=question.querySelector(':scope > .question-position');
         const controls=[clock,meter,counter].filter(Boolean);
-        // The list control alone shares the source line; a clock or meter keeps the row above.
+        // A clock or saved-question meter keeps the controls on their own row.
         if(controls.length===1&&counter)heading.prepend(counter);
         else if(controls.length){
           const strip=document.createElement('div');strip.className='question-topline';
@@ -491,7 +491,8 @@ window.HazzardMCQ = (() => {
     return '<div class="mcq-options'+(table?' mcq-tabular':'')+'" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+heading+order.map((i,display)=>{
       const letter=letters[display]||String(display+1),picked=pick===i,right=shown&&accepted.includes(i),wrong=shown&&picked&&!right,out=!!crossed(i),note='mcq-option-note-'+q.id+'-'+i;
       return '<div class="mcq-option-row'+(out?' is-crossed':'')+'"><button type="button" class="mcq-option'+(picked?' selected':'')+(right?' correct':'')+(wrong?' wrong':'')+'" data-'+attr+'="'+i+'" aria-pressed="'+picked+'" aria-describedby="'+note+'"'+(locked?' disabled':'')+'>'+
-        '<span class="mcq-letter" aria-hidden="true">'+letter+'</span>'+(shown?'<span class="mcq-answer-mark" aria-hidden="true">'+(right?'✓':wrong?'✕':'')+'</span>':'')+
+        '<span class="mcq-letter" aria-hidden="true">'+letter+'</span>'+
+        (right||wrong?'<span class="mcq-answer-mark" aria-hidden="true">'+(right?HazzardIcon('check')+'Correct':HazzardIcon('close')+'Your answer')+'</span>':'')+
         '<span class="mcq-option-note" id="'+note+'" hidden>Option '+letter+(out?', crossed out':'')+(right?(picked?', your choice, the answer':', the answer'):wrong?', your choice, wrong':'')+'</span>'+
         (table?'<span class="mcq-mixed" dir="'+script.dir+'">'+cells(table.rows[i])+'</span>':
           '<span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+optionHTML(q,i)+'</span>')+'</button>'+
