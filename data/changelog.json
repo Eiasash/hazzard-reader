@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1025",
+      "date": "2026-12-26",
+      "changes": [
+        "Sections opens at your current heading with clearer navigation.",
+        "Read tables with clearer column labels and one Summary/Book full-screen control.",
+        "Find marked questions in timed tests, and study long explanations and summaries in shorter paragraphs."
+      ]
+    },
+    {
       "version": "v1024",
       "date": "2026-12-25",
       "changes": [

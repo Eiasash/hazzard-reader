@@ -1389,7 +1389,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            renderRow:q=>directory.row(q,{
              open:()=>jumpTo(indices.get(q.id)),
              answer:completeList&&params.get("counted")!== "1"&&!retryAnswers.has(q.id)?HazzardChanged.priorAnswer(q,answers.get(q.id)):stateFor(q),
-             timed:timedRun(),current:indices.get(q.id)===position
+             timed:timedRun(),current:indices.get(q.id)===position,marked:timedRun()&&!!history.state?.timedTestMarks?.includes(q.id)
            })}).then(()=>{if(turn===serial)HazzardControls.reveal(dialog);});
        }
        if(!reviewBatch?.next&&!completeList)menu.before(HazzardMCQ.unansweredToggle(filters,showRows));
@@ -1547,8 +1547,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            [context]=await Promise.all([HazzardStudyHome.reviewContext(linked),(lawChapter||articleChapter)?loadAliases():null]);
            ({toc,topics,collections}=context);
            directoryMembers=HazzardPracticeDirectory.chapterMembership(context);
-           const assigned=directoryMembers.get(chapter);
-           items=crossChapter||!assigned?context.catalog:context.catalog.filter(q=>assigned.has(q.id));
+           const assigned=directoryMembers.get(chapter)||new Set();
+           if(chapterData&&/^\d+$/.test(chapter))for(const id of Object.keys(chapterData.questions||{}))assigned.add(currentId(id));
+           if(chapterData&&/^\d+$/.test(chapter))directoryMembers.set(chapter,assigned);
+           items=crossChapter||!directoryMembers.has(chapter)?context.catalog:context.catalog.filter(q=>assigned.has(q.id));
           // Each hydrated official item carries the same bibliography as the full reference map.
           evidence={study:context.evidence.study,studyPassages:context.evidence.studyPassages||{},questions:{...chapterData?.questions}};
         }else{

@@ -315,6 +315,9 @@ def reading_material():
         layouts = {number:layout for number,layout in parallel.items() if number in section.get('tables', {})}
         if layouts:
             section['parallelTables'] = layouts
+    for entry in parallel.get('named', []):
+        chapter = entry['chapter'].removesuffix('s') if entry['chapter'] != 'articles' else 'articles'
+        sections.setdefault(chapter, {}).setdefault('namedParallelTables', []).append(entry)
     target.write_text(json.dumps(sections,ensure_ascii=False,separators=(',',':'))+'\n',
                       encoding='utf-8',newline='\n')
     return target

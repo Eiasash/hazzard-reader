@@ -65,7 +65,7 @@ body :is(.table-actions:not(.reading-table-title > .table-actions),#tableViewer 
 #tableViewer header { display:grid; gap:3px; padding:6px 8px; background:var(--surface); }
 #tableViewer header strong {
   min-inline-size:0;overflow-wrap:anywhere;font:600 var(--type-control)/1.3 var(--ui);
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden
+  display:block;white-space:normal;overflow:visible
 }
 #tableViewer button { min-width:44px; min-height:44px; }
 #tableViewer .table-scroll { flex:1; overflow:auto; overscroll-behavior:contain; }
@@ -405,3 +405,5 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 .backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
 
 :is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,#flashcardUndo){touch-action:pan-y pinch-zoom}
+
+#tableViewer .table-versions:not([hidden]) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}

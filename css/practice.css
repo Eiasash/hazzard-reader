@@ -287,3 +287,8 @@ body .directory-filter-sheet .directory-narrow .directory-topic-selection {color
 .directory-year-sheet .sheet-row[data-selected] {background:var(--next)}
 
 body #readerViewport .directory-filter-sheet .directory-narrow .directory-topic-line::before {display:none!important;content:none!important}
+
+body #statsViewport .topic-performance-row > span {font-weight:400;color:var(--ink)}
+body #statsViewport .question-tests {margin-block-start:0}
+#statsViewport .progress-track-detail,#statsViewport #homeAnsweredToday {display:block;margin-block-start:8px}
+body .directory-filter-sheet h3:has(+.directory-narrow) {margin-block-end:10px}

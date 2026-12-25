@@ -116,7 +116,7 @@ window.HazzardPracticeDirectory = (() => {
     mark.append(element('span','sr-only',status[1]));
     return mark;
   }
-  function row(q,{href,open,answer,saved,note,grouped=false,timed=false,current=false}={}){
+  function row(q,{href,open,answer,saved,note,grouped=false,timed=false,current=false,marked=false}={}){
     const li=element('li','question-list-entry'),control=element(href?'a':'button','directory-question');
     const stem=clean(HazzardMCQ.displayQuestion(q).q).replace(/\s*\|\s*/g,' ').replace(/[.,:;]*\.{2,}$/,'…'),script=HazzardMCQ.questionScript({q:stem});
     control.dir='ltr';control.lang=script.lang;control.dataset.questionId=q.id;
@@ -131,7 +131,12 @@ window.HazzardPracticeDirectory = (() => {
     const label=q.kind==='past'&&grouped&&q.examNumber?'Q'+q.examNumber:
       q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):HazzardMCQ.sourceLabel(q);
     const source=element('span','directory-source',label);source.dir='ltr';source.title=label;meta.append(source);
-    meta.append(statusMark(q,{answer,saved,timed}));
+    const marks=element('span','directory-marks');
+    if(marked){
+      const flag=element('span','directory-flag');flag.title='Marked';flag.innerHTML=HazzardIcon('flag');
+      flag.append(element('span','sr-only','Marked'));marks.append(flag);
+    }
+    marks.append(statusMark(q,{answer,saved,timed}));meta.append(marks);
     if(note)meta.append(element('span','directory-source',note));
     control.append(text,meta);
     li.append(control);

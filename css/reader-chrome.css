@@ -258,3 +258,10 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 body .question-navigator .directory-question[dir] .directory-meta {display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center}
 body .question-navigator .directory-question[lang="he"] .directory-meta {text-align:right}
 body .question-navigator .question-list-entry {padding-inline:8px}
+
+body .directory-meta {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px}
+body .directory-meta .directory-source {min-width:0;overflow-wrap:normal}
+.directory-marks {display:inline-flex;align-items:center;gap:5px;justify-self:end}
+.directory-flag {color:var(--accent);display:grid;place-items:center;inline-size:18px;block-size:18px}
+.directory-flag .ic {width:100%;height:100%}
+body #copy :is(p,li,td,th) code:not([class]) {font:inherit;color:inherit;background:none}

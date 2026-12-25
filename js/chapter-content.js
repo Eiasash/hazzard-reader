@@ -82,11 +82,43 @@ function smoothPageMarkers(copy){
 }
 
  const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
- const mixedRuns=/(?:\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*|(?:[<>≤≥±≈][ \t]*)?\d+(?:[.,/]\d+)*[%‰+]?)(?:(?:[ \t]*[–—−:&/’'<>≤≥±≈→←↑↓↔+-][ \t]*|[ \t]+(?=\p{Script=Latin})|,[ \t]+(?=\p{Script=Latin}))[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*[%‰+]?)*/gu;
+ const mixedRuns=/(?:\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*|(?:[<>≤≥±≈][ \t]*)?\d+(?:[.,/]\d+)*[%‰+]?)(?:(?:[ \t]*[–—−:&/’'<>≤≥±≈=→←↑↓↔+-][ \t]*|[ \t]+(?=\p{Script=Latin})|,[ \t]+(?=\p{Script=Latin}))[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*[%‰+]?)*/gu;
  // Display only: no space just inside a bracket ("( Rheumatoid arthritis )" shows "(Rheumatoid arthritis)"); the stored
  // text is unchanged. The one rule for question text (rich in js/mcq.js) and Hebrew blocks (isolateMixedText).
  const tidyBrackets=text=>String(text).replace(/\([ \t ]*([^()\n]*?\S)[ \t ]*\)/g,'($1)');
+ // Clinical measurements, addresses and abbreviations must remain LTR
+ // even when an abbreviation link or inline code splits the authored run.
+ const clinicalRun=/(?:https?:\/\/[^\s<>()]+|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
+ function isolateClinicalRuns(root){
+   const leaves=[root,...root.querySelectorAll('p,li,td,th,h1,h2,h3,h4,h5,h6')].filter(b=>
+     !b.querySelector('p,li,td,th,h1,h2,h3,h4,h5,h6')&&(b.closest?.('[dir=rtl]')||textDir(b.textContent)==='rtl'));
+   for(const block of leaves){
+     const walker=proseWalker(block),pieces=[];let text='';
+     while(walker.nextNode()){
+       const n=walker.currentNode;
+       if(n.parentElement.closest('[hidden],button,[data-reader-metadata],.reading-source-former')){text+='\u0000';continue;}
+       pieces.push([n,text.length]);text+=n.data;
+     }
+     for(const m of [...text.matchAll(clinicalRun)].reverse()){
+       const a=pieces.findLast(([,offset])=>offset<=m.index),end=m.index+m[0].length,b=pieces.findLast(([,offset])=>offset<end);
+       if(!a||!b||!a[0].isConnected&&!block.contains(a[0]))continue;
+       if(a[0].parentElement.closest('.bidi-clinical')||b[0].parentElement.closest('.bidi-clinical'))continue;
+       const start=m.index-a[1],stop=end-b[1];
+       if(start<0||stop>b[0].length)continue;
+       const range=document.createRange();range.setStart(a[0],start);range.setEnd(b[0],stop);
+       for(const [edge,piece,offset] of [['start',a,start],['end',b,stop]]){
+         let n=piece[0];if(edge==='start'?offset!==0:offset!==n.length)continue;
+         while(n.parentNode!==block&&n.parentNode&&n===(edge==='start'?n.parentNode.firstChild:n.parentNode.lastChild))n=n.parentNode;
+         if(n.parentNode){if(edge==='start')range.setStartBefore(n);else range.setEndAfter(n);}
+       }
+       if(!isProseRange(range))continue;
+       const run=document.createElement('bdi');run.dir='ltr';run.className='bidi-clinical';
+       run.append(range.extractContents());range.insertNode(run);
+     }
+   }
+ }
  function isolateMixedText(root,{stem=false}={}){
+   isolateClinicalRuns(root);
    const walker=proseWalker(root),nodes=[];
    while(walker.nextNode()){
      const node=walker.currentNode;
@@ -138,6 +170,88 @@ function smoothPageMarkers(copy){
      }
    }
  }
+// Visual paragraph boundaries preserve the original prose and mark offsets.
+function insertReadableBreak(block,pieces,offset,kind='paragraph'){
+  const piece=pieces.findLast(item=>item.start<=offset);
+  if(!piece||offset-piece.start>=piece.node.length)return;
+  const {node,start}=piece;
+  let edge=offset===start?node:node.splitText(offset-start);
+  while(edge.parentNode!==block&&!edge.previousSibling)edge=edge.parentNode;
+  const gap=document.createElement('span');
+  gap.className='reading-paragraph-break';gap.dataset.readingBreak=kind;
+  gap.dataset.readerMetadata='paragraph-break';gap.setAttribute('aria-hidden','true');edge.before(gap);
+}
+const proseAbbreviation=/(?:\b(?:vs|e\.g|i\.e|dr|mr|mrs|prof|fig|pp?|et al|cf|approx|no|ref|vol|dept|st|incl)\.|\b\p{Lu}\.)["”’)\]]*$/iu;
+let readableCanvas;
+function readableLineCount(block){
+  const style=getComputedStyle(block),table=!!block.closest('table');
+  const scale=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--fs'))||1;
+  const size=table?13:(parseFloat(style.fontSize)||16)/scale;
+  const width=Math.min(328,block.clientWidth||328);
+  const context=(readableCanvas||=document.createElement('canvas')).getContext('2d');
+  context.font=(style.fontWeight||400)+' '+size+'px '+(style.fontFamily||'sans-serif');
+  return text=>{
+    let lines=1,line=0;
+    for(const word of text.trim().split(/\s+/u)){
+      const w=context.measureText((line?' ':'')+word).width;
+      if(line&&line+w>width){lines++;line=context.measureText(word).width;}
+      else line+=w;
+    }
+    return lines;
+  };
+}
+function readableCuts(text,lines,limit,book){
+  const cuts=[];
+  const sentences=window.HazzardHighlighter?.sentences;
+  function split(part,offset){
+    const total=lines(part);if(total<=limit)return;
+    const ranges=sentences?.(part)||[...new Intl.Segmenter(undefined,{granularity:'sentence'}).segment(part)].map(s=>({text:s.segment,start:s.index}));
+    let candidates=[];
+    for(let i=0;i<ranges.length-1;i++){
+      const sentence=ranges[i],next=ranges[i+1],start=next.text.search(/\S/u);
+      if(start<0||proseAbbreviation.test(sentence.text.trimEnd()))continue;
+      candidates.push(next.start+start);
+    }
+    if(book&&!candidates.some(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2)){
+      candidates=[...part.matchAll(/;\s+(?=\S)/gu)].map(m=>m.index+m[0].length);
+    }
+    candidates=candidates.filter(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2);
+    if(!candidates.length)return;
+    const at=candidates.reduce((best,n)=>Math.abs(lines(part.slice(0,n))-total/2)<Math.abs(lines(part.slice(0,best))-total/2)?n:best);
+    cuts.push(offset+at);split(part.slice(0,at),offset);split(part.slice(at),offset+at);
+  }
+  split(text,0);return cuts;
+}
+function layOutReadableBlocks(root,{book=false}={}){
+  if(!root)return;
+  const selector='p,li,.cell-value,.cell-line,.mcq-option-rationale,.study-current-practice,.mistake-trap,.reader-guidance,.table-shared-text';
+  const excluded='[hidden],[data-reader-metadata],.reading-source-former,.reading-tested-former,.source-aside,.mcq-stem,.mcq-options,.chapter-sources,.reading-sources,.read-exam-source,summary,figure,.study-source-note,.meta';
+  for(const block of root.querySelectorAll(selector)){
+    if(block.closest(excluded)||block.textContent.length<35||block.querySelector('img,svg'))continue;
+    const pieces=[],walker=proseWalker(block);let text='';
+    while(walker.nextNode()){
+      const node=walker.currentNode;if(node.parentElement.closest('[data-reader-metadata],[hidden],.reading-source-former,.reading-tested-former,.source-aside'))continue;
+      pieces.push({node,start:text.length});text+=node.data;
+    }
+    const edges=new Set([0,text.length]);
+    for(const gap of block.querySelectorAll('.reading-paragraph-break,br')){
+      const following=pieces.find(({node})=>gap.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING);
+      if(following)edges.add(following.start);
+    }
+    for(let i=1;i<pieces.length;i++)if(pieces[i].node.parentElement.closest('.reading-ordinal-point')!==pieces[i-1].node.parentElement.closest('.reading-ordinal-point'))edges.add(pieces[i].start);
+    const points=[...text.matchAll(/(?:^|\s)\(([1-9]\d?)\)\s*(?=\S)/g)];
+    const cuts=new Map();
+    if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
+      for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)){edges.add(at);cuts.set(at,'point');}}
+    }
+    const bounds=[...edges].sort((a,b)=>a-b),lines=readableLineCount(block);
+    for(let i=1;i<bounds.length;i++){
+      const start=bounds[i-1],end=bounds[i];
+      for(const at of readableCuts(text.slice(start,end),lines,book?12:8,book))if(!cuts.has(start+at))cuts.set(start+at,'paragraph');
+    }
+    for(const [at,kind] of [...cuts].sort((a,b)=>b[0]-a[0]))insertReadableBreak(block,pieces,at,kind);
+  }
+}
 const COMP_STOP_WORDS=new Set([
   'the','and','for','with','that','this','from','are','was','were','have','has','had','not','but','can','may','will','been','being',
   'into','than','then','when','where','which','who','whom','whose','what','why','how','all','any','both','each','more','most','other',
@@ -298,6 +412,17 @@ function prepareChapterText(article,id,layout){
   applyLayout(article,layout);
   if(/s$/.test(id)||id==='law')for(const block of article.querySelectorAll('p[dir=rtl],li[dir=rtl]'))formatHebrewReferences(block);
   if(article.querySelector('[dir=rtl]'))isolateMixedText(article);
+  const walker=proseWalker(article),nodes=[];
+  while(walker.nextNode())if(!walker.currentNode.parentElement.closest('[dir=rtl],bdi,[data-reader-metadata]'))nodes.push(walker.currentNode);
+  for(const node of nodes){
+    const matches=[...node.data.matchAll(/\([^()\n]*[\u0590-\u05ff][^()\n]*\)/gu)];
+    for(const m of matches.reverse()){
+      let tail=node;
+      if(m.index+m[0].length<node.length)node.splitText(m.index+m[0].length);
+      if(m.index)tail=node.splitText(m.index);
+      const isolate=document.createElement('bdi');isolate.dir='rtl';tail.before(isolate);isolate.append(tail);
+    }
+  }
 }
 function applyLayout(article,layout){
   if(!layout)return;
@@ -320,6 +445,7 @@ function applyLayout(article,layout){
 // Isolate the Hebrew label with its number, including when a link supplies the number.
 function formatHebrewReferences(block,sourceLine=false){
   if(!isProseNode(block))return;
+  isolateClinicalRuns(block);
   const number=String.raw`(?:(?<![A-Za-z\u05d0-\u05ea\d])[+−])?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[–—־-]\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?`;
   const label=String.raw`(?:סעיפ(?:ים|י)?|סעיף|נוהל|חוזר|עמוד(?:ים)?|עמ[׳']|מיום|פרק)`;
   const subclause=String.raw`\((?:\d+|[א-ת]{1,3})\)`;
@@ -539,9 +665,15 @@ const printedHeadingCase=new Map([
 ]);
 function headingLabel(text,chapter){
   if(!/^\d+$/.test(chapter))return text;
+  const printNote=text.match(/^(.*?)\s*\[sic\b/i);
+  if(printNote?.[1]&&!/[a-z]/.test(printNote[1])){
+    const lead=printNote[1];return headingLabel(lead,chapter)+text.slice(lead.length);
+  }
   if(/[A-Z]{2}/.test(text)&&!/[a-z]/.test(text)){
-    const acronyms=new Set('AD ADL ADLs AIDS AKI ALS AMD ARDS BPH CAD CAM CGA CHF CKD CNS COPD CPR CRC CT DLB DNA DSM ECG ECT ED EHR FDA GFR GI HAART HIV HPV ICU IL IMA IOM LDL LTC MCI MRI MRSA NSAID NSAIDs OSA PAD PCR PD PDD PET PHQ PTSD RA RNA SNF SSRI TIA TNF TSH US USA UTI VEGF WHO'.toUpperCase().split(' '));
+    const acronyms=new Set('AD ADL ADLs AIDS AKI ALS AMD ARDS BPH CAD CAM CGA CHF CKD CNS COPD CPR CRC CT DLB DNA DSM ECG ECT ED EHR FDA GFR GI HAART HIV HPV ICU IL IMA IOM LDL LTC MCI MRI MRSA NSAID NSAIDs OSA PAD PCR PD PDD PET PHQ PTSD RA RNA SNF SSRI TIA TNF TSH US USA UTI VEGF WHO PLISSIT LUTS CHD NGS FLIPI MIPI PIT IPS'.toUpperCase().split(' '));
     return text.replace(/[A-Z]+/g,(word,offset)=>{
+      if(word==='WHO'&&/\b(?:ARE|HAVE|WERE|NEED|REQUIRE)\b/.test(text.slice(offset+word.length).trimStart().split(' ').slice(0,1).join(' ')))return 'who';
+      if(['ALZHEIMER','HODGKIN','BAYES'].includes(word))return word[0]+word.slice(1).toLowerCase();
       if(acronyms.has(word)||/^(?:I|II|III|IV|V|VI|VII|VIII|IX|X)$/.test(word))return word;
       const lower=word.toLowerCase();
       return !text.slice(0,offset).trim()||/:\s*$/.test(text.slice(0,offset))?word[0]+lower.slice(1):lower;
@@ -550,6 +682,7 @@ function headingLabel(text,chapter){
   if(!/[a-z]/.test(text))return text;
   const printed=printedHeadingCase.get(chapter+'|'+text.trim().replace(/\s+/g,' '));
   if(printed){const words=printed.match(/[A-Za-z]+/g);let i=0;return text.replace(/[A-Za-z]+/g,()=>words[i++]);}
+  text=text.replace(/\b(?:plissit|luts|alzheimer)\b/gi,w=>w.toLowerCase()==='alzheimer'?'Alzheimer':w.toUpperCase()).replace(/\bWHO(?=\s+(?:are|have|were|need|require)\b)/gi,'who');
   return text.replace(/\b(?:A|An|And|As|At|By|For|In|Of|On|Or|The|To)\b/g,(word,i)=>{
     const before=text.slice(0,i);
     if(!before.trim()||/:\s*$/.test(before)||(text[i+word.length]==='-'&&text[i-1]!=='-'))return word;
@@ -1095,10 +1228,11 @@ function sourceText(node){
 function capitalizeBoxStart(root){
   const walker=proseWalker(root);
   for(let node;node=walker.nextNode();){
-    if(node.parentElement.closest('[hidden],.sr-only,.hook-heading,.trap-label,.mcq-trap-prefix,[data-reader-metadata]'))continue;
-    const start=node.data.search(/\S/u);
+    const skip=node.parentElement.closest('[hidden],.sr-only,.hook-heading,.trap-label,.mcq-trap-prefix,[data-reader-metadata],.reading-source-former,[aria-hidden=true]');
+    if(skip&&skip!==root&&root.contains(skip))continue;
+    const start=node.data.search(/[\p{L}\p{N}]/u);
     if(start<0)continue;
-    if(!/^[a-z]/.test(node.data.slice(start)))return;
+    if(node.parentElement.closest('.box-initial')||!/^[a-z]/.test(node.data.slice(start)))return;
     const letter=start?node.splitText(start):node;
     if(letter.length>1)letter.splitText(1);
     const span=document.createElement('span');span.className='box-initial';
@@ -1231,6 +1365,6 @@ function decorateBlocks(root){
 }
 // What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
 const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
-  return {editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     capitalizeBoxStart,BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

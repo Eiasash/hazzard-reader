@@ -310,6 +310,8 @@ function renderLibraryHits(rows,host,groups){
             if(!row.titleMatch&&!row.tableCaption&&sentence&&at-(sentence.index+sentence[0].length)<70)start=sentence.index+sentence[0].length;
             snippet.append((start?'…':'')+text.slice(start,at),notebookElement('mark','',text.slice(at,at+length)),text.slice(at+length,end)+(end<text.length?'…':''));
           }
+          snippet.dir=HazzardChapterContent.textDir(snippet.textContent);
+          HazzardChapterContent.isolateMixedText(snippet);
           link.append(tag,snippet);item.append(link);batch.append(item);
         }
         list.append(batch);
