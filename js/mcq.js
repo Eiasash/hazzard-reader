@@ -180,7 +180,7 @@ window.HazzardMCQ = (() => {
   }
   function mountQuestionTools(page){
     const mark=page.querySelector('[data-review-later]'),note=page.querySelector('[data-question-note-toggle]');
-    const header=page.querySelector('.mcq-question-toolbar,.sim-tools');
+    const header=page.querySelector('.review-session .review-progress,.mcq-question-toolbar,.sim-tools');
     if(!header||(!mark&&!note))return;
     const group=document.createElement('span');group.className='mcq-question-tools action-bar';
     if(mark)group.append(mark);
@@ -195,7 +195,6 @@ window.HazzardMCQ = (() => {
     document.dispatchEvent(new Event('reader-question-navigation'));
     if(!bar)return;
     const stem=page.querySelector('.mcq-stem');
-    if(stem)stem.classList.toggle('mcq-long-stem',stem.textContent.trim().length>160);
     if(stem&&!page.querySelector('h1')){stem.setAttribute('role','heading');stem.setAttribute('aria-level','1');}
     mountQuestionTools(page);
      const heading=page.querySelector('.mcq-question-toolbar,.sim-tools');

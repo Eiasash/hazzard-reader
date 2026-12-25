@@ -54,7 +54,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   & .nb-list>li {margin:0;padding:0;list-style:none}
   & .nb-list>li+li {border-top:var(--nb-rule)}
   & .nb-item {display:grid;grid-template-columns:minmax(0,1fr) var(--tap-min);align-items:start;gap:2px;padding:9px 0}
-  & .nb-highlight {border-left:4px solid var(--nb-colour,var(--rule));padding-left:10px;padding-block:0;margin-block:10px}
+  & .nb-highlight {padding-left:14px;padding-block:0;margin-block:10px}
   & .nb-item .nb-link {
     box-sizing:border-box;display:block;min-inline-size:0;min-block-size:36px;
     align-content:center;color:var(--ink);text-align:start;text-decoration:none;

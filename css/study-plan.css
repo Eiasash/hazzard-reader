@@ -1,7 +1,7 @@
 /* Exam date (js/study-plan.js), the only rules for it: the title above the calendar button, typed date and Clear; what it is for, the days left and Save below. The card and the text roles are those of every settings group. */
 body #panel [data-pane=tools] .settings-exam-date {display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
 .settings-exam-date .exam-date-calendar {position:relative;flex:none;inline-size:44px;block-size:44px;margin-inline:calc(-1*var(--row-pad-inline)) calc(var(--row-pad-inline) - 28px)}
-body #panel [data-pane=tools] .settings-exam-date>label {flex:0 0 100%;order:-1;margin:0 0 6px;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui)}
+body #panel [data-pane=tools] .settings-exam-date>label {flex:0 0 100%;order:-1;margin:0 0 6px;color:var(--title);font:600 var(--menu-title-size)/var(--menu-title-line) var(--ui)}
 #examDatePicker {position:absolute;inset:0;inline-size:100%;block-size:100%;margin:0;padding:0;border:0;opacity:0;pointer-events:none}
 body #panel #examDatePick {display:flex;align-items:center;inline-size:44px;block-size:44px;padding:0 0 0 var(--row-pad-inline)}
 body #panel #examDateInput {

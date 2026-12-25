@@ -33,7 +33,7 @@ body {background:var(--page);color:var(--ink)}
 #library #chapterRows .library-row>.chapter-name{
   display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;align-self:stretch;gap:10px;
   box-sizing:border-box;min-inline-size:0;inline-size:100%;padding:14px 8px;border:0;background:transparent;
-  font:600 var(--type-body)/1.35 var(--ui);color:var(--ink);text-align:start;text-decoration:none;
+  font:500 var(--page-size)/var(--menu-row-line) var(--ui);color:var(--ink);text-align:start;text-decoration:none;
   white-space:normal;overflow:visible;box-shadow:none
 }
 @media(max-width:999px),(pointer:coarse){
@@ -46,7 +46,7 @@ body {background:var(--page);color:var(--ink)}
 #library #chapterRows .chapter-row-body{display:grid;gap:5px}
 #library #chapterRows .chapter-row-title{
   display:block;white-space:normal;overflow-wrap:break-word;word-break:normal;
-  color:var(--title);font:700 var(--row-title-size)/var(--row-title-line) var(--ui)
+  color:var(--title);font:500 var(--page-size)/var(--menu-row-line) var(--ui)
 }
 #library #chapterRows .library-status{display:block;margin:0;color:var(--muted);font:400 var(--table-size)/var(--table-line) var(--ui)}
 #library #chapterRows .library-status:empty{display:none}
@@ -89,8 +89,8 @@ body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!im
 #panel [data-pane=tools]>:is(.settings-appearance,.settings-exam-date){
   display:block;color:var(--ink);font:400 var(--page-size)/var(--page-line) var(--ui)
 }
-#panel [data-pane=tools] .settings-label{color:var(--ink);font:700 var(--type-body)/1.5 var(--ui);white-space:nowrap}
-#panel [data-pane=tools] h2{color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui)}
+#panel [data-pane=tools] .settings-label{color:var(--ink);font:500 var(--page-size)/var(--menu-row-line) var(--ui);white-space:nowrap}
+#panel [data-pane=tools] h2{color:var(--title);font:600 var(--menu-title-size)/var(--menu-title-line) var(--ui)}
 #panel [data-pane=tools] :is(.settings-controls,.settings-exam-date) :is(small,p[role=status],.meta){font:400 var(--type-small)/1.5 var(--ui)}
 #panel [data-pane=tools] :is(.exam-date-purpose,.backup-explainer){font:400 var(--type-small)/1.5 var(--ui)!important}
 
@@ -111,7 +111,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #panel [data-pane=practice] .practice-due[hidden] {display:none!important}
 #panel [data-pane=practice] #practicePaused {margin-block-end:8px}
 #panel [data-pane=practice] #practiceHarrison {width:100%;margin-block-end:8px;text-align:start}
-:is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:700 var(--small-size)/var(--small-line) var(--ui)}
+:is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:500 var(--page-size)/var(--menu-row-line) var(--ui)}
 :is(#panel [data-pane=practice],#desk) .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due strong [data-practice-due]{font:400 var(--type-small)/1.35 var(--ui);color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due>span:last-child {grid-column:2;grid-row:1;align-self:center;color:inherit;font-size:0}
@@ -134,7 +134,7 @@ body .today-overdue button {margin:0;padding-block:0;border:0;border-radius:0;ba
 body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {color:inherit;font-weight:600}
 #panel [data-pane=practice] .practice-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-block:0 8px}
 #panel [data-pane=practice] .practice-grid>.practice-due {grid-template-columns:minmax(0,1fr);margin:0}
-#panel [data-pane=practice] .practice-grid>.practice-due {justify-items:center;min-height:62px!important;padding:4px 8px!important;text-align:center}
+#panel [data-pane=practice] .practice-grid>.practice-due {justify-items:center;min-height:52px!important;padding:4px 8px!important;text-align:center}
 #panel [data-pane=practice] .practice-grid>.practice-due strong {display:block}
 #panel [data-pane=practice] .practice-grid>.practice-due strong>.ic {display:block;margin:0 auto 2px}
 #panel [data-pane=practice] .practice-due:is(a,button) {text-decoration:none}
@@ -143,7 +143,7 @@ body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {c
 #mcqViewport [data-question-note-toggle] svg {width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6}
 #mcqViewport .question-note:not([hidden]) {margin:.7em 0 1em}
 #mcqViewport .question-note textarea {width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
-#mcqViewport .question-note [data-note-preview] {margin:0;padding-inline-start:10px;border-inline-start:2px solid var(--rule)}
+#mcqViewport .question-note [data-note-preview] {margin:0;padding-inline-start:12px}
 #mcqViewport .question-note small {font:500 var(--type-small)/1.4 var(--ui);color:var(--muted)}
 #mcqViewport .paper-progress:has(~ .mcq-question),#mcqViewport .paper-progress {display:none}
 #mcqViewport .mock-paper-tools:empty {display:none}

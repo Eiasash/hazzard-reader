@@ -177,6 +177,66 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
   & .directory-question {min-block-size:var(--toggle-hit);padding:6px 0;text-align:start}
   & .directory-stem {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
   &>button[data-filter-unanswered] {margin-inline-start:10px}
+  /* Sections uses the shared sheet frame, with its own heading and outline rows. */
+  &[data-current-pane="contents"] {
+    & > .sheet-head {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);
+      gap:0;
+      padding-inline:8px;
+    }
+    & > .sheet-head #panelTitle {
+      justify-self:start;
+      grid-column:1;
+    }
+    & > .sheet-head #panelExpand {
+      grid-column:2;
+      grid-row:1;
+    }
+    & > .sheet-head #closePanel {
+      justify-self:end;
+      grid-column:3;
+    }
+    & .section-picker-list {
+      padding-block:4px;
+    }
+    & .section-picker-list li {
+      border-block-end:0;
+    }
+    & .section-picker-list > li:not(:last-child) {
+      border-block-end:1px solid var(--sheet-edge);
+    }
+    & .section-picker-list .reader-section-link {
+      min-block-size:44px;
+      padding:5px 6px;
+      font:400 calc(15px * var(--fs,1))/1.32 var(--ui);
+      border-radius:8px;
+    }
+    & .section-picker-list .section-group-head {
+      border-radius:8px;
+    }
+    & .section-picker-list .section-group-children {
+      margin:0;
+      padding-inline-start:16px;
+    }
+    & .section-picker-list .section-group-children .reader-section-link {
+      font-size:calc(14px * var(--fs,1));
+    }
+    & .section-picker-list .section-group-children .reader-section-link > bdi {
+      margin-inline-start:0;
+    }
+    & .section-picker-list li[dir="rtl"] .reader-section-link > bdi {
+      text-align:right;
+    }
+    & .section-picker-list .reader-section-link[aria-current="location"] {
+      background:var(--accent-soft);
+      color:var(--accent);
+      font-weight:600;
+    }
+    & .section-picker-list .section-group-head > .reader-section-link[aria-current="location"] {
+      background:transparent;
+    }
+  }
 }
 body #panel.list-sheet[data-current-pane=contents][open] {
   block-size:auto;translate:none;
@@ -257,16 +317,19 @@ body :is(#markBar,#mcqViewport,#tableViewer,#imageZoom) .action-bar:not([hidden]
 #highlightEditor .action-bar {justify-content:center}
 body :is(#tableViewer,#imageZoom) .table-zoom-controls.action-bar:not([hidden]) {gap:2px}
 body :is(#imageZoom,#tableViewer) .action-bar>button:is(.zoom-in,.zoom-out,[data-zoom]) {font-size:1.1em}
-body #tableViewer .table-toolbar.action-bar {gap:3px}
+body #tableViewer .table-toolbar.action-bar {
+  --toggle-type:14px;--toggle-face:28px;--toggle-hit:44px;
+  display:flex;flex-wrap:nowrap;align-items:center;gap:2px;
+  & :is(.table-views,.table-zoom-controls):not([hidden]) {flex:0 0 auto;flex-wrap:nowrap;gap:2px}
+  & > button,& .table-zoom-controls > button {
+    box-sizing:border-box;flex:0 0 44px;inline-size:44px;
+    padding-inline:0;font:600 14px/1.25 var(--ui);
+  }
+}
 body #imageZoom[open] {z-index:25}
 #tableViewer > header,#imageZoom .zoom-bar {
   color:var(--title);background:var(--surface);border-bottom:1px solid var(--line);
   padding-inline:max(12px,var(--safe-side));
-}
-body #tableViewer[data-layout=grid] table.visual-grid {
-  & .row-name {width:31%;min-inline-size:8.6em!important}
-  & :is(td,th) {min-inline-size:6.5em}
-  &[data-columns="2"] .row-name {width:36%}
 }
 #imageZoom .zoom-title {color:var(--title)}
 #markBar .mark-more {margin-block-start:2px;border-top:1px solid var(--sheet-edge)}

@@ -514,10 +514,7 @@ window.HazzardCreateNotebook=reader=>{
     if(highlight){
       body.classList.add('nb-highlight');
       body.dataset.colour=m.colour;
-      if(markColours.includes(m.colour)){
-        body.style.setProperty('--nb-colour',m.colour==='green'?'var(--underline-red)':'var(--hl-'+m.colour+')');
-        body.title=colourLabel(m.colour);
-      }
+      if(markColours.includes(m.colour))body.title=colourLabel(m.colour);
     }
     const href=destination(r);
     link.href=href;

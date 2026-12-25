@@ -3,14 +3,15 @@
   :where(button,select,textarea,input:not([type="checkbox"],[type="radio"],[type="hidden"]),
          summary,a[href],[role="button"],[role="tab"]) {min-block-size:var(--control-hit-height,44px)!important}
   /* Links and terms inside a sentence wrap with the sentence. Standalone controls keep their hit area. */
-  :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody) .study-abbr,
+  .study-abbr,
   :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody) :is(p,li,td,th,dd,blockquote,figcaption) a[href]:not([data-standalone-link],[role=button],.reading-source-former,.answer-sources a,.reading-asked,.source-page-choice),
   :where(.reading-sources,.section-sources) :is(a[href],summary,.reading-page-trigger):not(.chapter-sources>summary,.reader-long>summary,.reading-table>summary,.source-page-choice) {
     display:inline!important;min-block-size:0!important;min-inline-size:0!important;
     padding:0!important;margin:0!important;vertical-align:baseline!important
   }
-  #abbrTip a {display:inline-block!important;min-block-size:var(--control-hit-height,44px)!important;vertical-align:middle;align-content:center;max-inline-size:100%}
-  #tableViewer :is(button,[role="button"],a[href]) {min-inline-size:var(--control-hit-height,44px)!important}
+  .study-abbr {font:inherit!important}
+  #abbrTip a:not(.study-abbr) {display:inline-block!important;min-block-size:var(--control-hit-height,44px)!important;vertical-align:middle;align-content:center;max-inline-size:100%}
+  #tableViewer :is(button,[role="button"],a[href]):not(.study-abbr) {min-inline-size:var(--control-hit-height,44px)!important}
   :where(#chapterHeader button,nav>header button,#findBar button,#markBar button,.zoom-bar button,
          .settings-exam-date button,.today-reset button,.question-topline>button) {min-inline-size:var(--control-hit-width,44px)!important}
 }
@@ -134,7 +135,9 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy h1, .mcq-page h1, #desk h1, #panelTitle{ font-size:var(--type-title); }
 #copy h2, #copy.study-v2>h2, #chapterCompanion h2, .mcq-page h2 { font-size:var(--type-heading); }
 #copy h3, #copy.study-v2>h3, #copy h4, .law-lesson>h2 { font-size:var(--type-subhead); }
-.mcq-stem { font-size:var(--type-body); }
+/* The same question reading size in the bank, papers, and original Book questions. */
+:root {--question-stem:600 var(--page-size)/1.45 var(--reading)}
+.mcq-page .mcq-stem,#reader #copy .read-inline-question .read-exam-stem {font:var(--question-stem)}
 
 /* Only explicit Home can paint before the full controller has attached.
    These are ordinary working links; numeric counts populate from the notebook. */

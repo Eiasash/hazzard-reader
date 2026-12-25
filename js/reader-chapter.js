@@ -194,11 +194,60 @@ function paragraphText(p){
   }
   return {text,pieces};
 }
+function groupBookBullets(root){
+  let list;
+  for(const p of root.querySelectorAll('p:not([hidden])')){
+    if(p.closest('ul,ol,table,figure,[data-reader-metadata]'))continue;
+    const {text,pieces}=paragraphText(p);
+    const bullet=/^\s*[•◦▪●][ \t\u00a0]+/u.exec(text);
+    if(!bullet)continue;
+    if(list?.nextElementSibling!==p){
+      list=document.createElement('ul');
+      list.className='book-bullets';
+      p.before(list);
+    }
+    // Keep the original marker text available to the saved-range index.
+    for(const {node,start} of pieces){
+      const length=bullet[0].length-start;
+      if(length<=0)break;
+      if(length<node.length)node.splitText(length);
+      const marker=document.createElement('span');
+      marker.hidden=true;
+      node.before(marker);
+      marker.append(node);
+    }
+    const item=document.createElement('li');
+    item.append(p);
+    list.append(item);
+  }
+}
 const wordCount=text=>[...text.matchAll(/[\p{L}\p{N}]+(?:['’.-][\p{L}\p{N}]+)*/gu)].length;
 const sentenceAbbreviation=/(?:\b(?:vs|e\.g|i\.e|dr|mr|mrs|prof|fig|pp?|et al|cf|approx|no|ref|vol|dept|st|incl)\.|\b\p{Lu}\.)["”’)\]]*$/iu;
 const linkedStart=/^(?:(?:however|this|these|it|those|they|therefore|similarly|consequently|thus|for example|for instance|in contrast|in addition)\b|(?:עם זאת|לדוגמה|בניגוד לכך|לכן|זאת|אלו)\s)/iu;
 const lastResort=/^(?:however|this)\b/iu;
-function sentenceBreaks(text){
+function quotationRanges(text){
+  const closing={'“':'”','‘':'’','«':'»','‹':'›','"':'"',"'":"'"};
+  const open=[],ranges=[];
+  let first=0;
+  for(let i=0;i<text.length;i++){
+    const mark=text[i],before=text[i-1]||'',after=text[i+1]||'';
+    const inWord=/[\p{L}\p{N}]/u.test(before)&&/[\p{L}\p{N}]/u.test(after);
+    // Apostrophes and internal straight quotes (for example Hebrew acronyms)
+    // do not open or close a quoted passage.
+    if(inWord&&/['’‘"]/u.test(mark))continue;
+    if(open.length&&open.at(-1)===mark){
+      open.pop();
+      if(!open.length)ranges.push([first,i+1]);
+    }else if(Object.hasOwn(closing,mark)){
+      if(/['"]/u.test(mark)&&/[\p{L}\p{N}]/u.test(before))continue;
+      if(!open.length)first=i;
+      open.push(closing[mark]);
+    }
+  }
+  if(open.length)ranges.push([first,text.length]);
+  return ranges;
+}
+function sentenceBreaks(text,insideQuote){
   const cuts=[];
   function split(block,offset){
     const total=wordCount(block);
@@ -208,9 +257,10 @@ function sentenceBreaks(text){
     for(let i=0;i<sentences.length-1;i++){
       const {text:sentence}=sentences[i],next=sentences[i+1],start=next.text.search(/\S/);
       words+=wordCount(sentence);
-      if(words<18||total-words<18||start<0||sentenceAbbreviation.test(sentence.trimEnd()))continue;
+      const at=next.start+start;
+      if(words<18||total-words<18||start<0||sentenceAbbreviation.test(sentence.trimEnd())||insideQuote(offset+at))continue;
       const lead=next.text.slice(start).replace(/^[“"‘'(\[]+/u,'');
-      choices.push({at:next.start+start,words,dependent:linkedStart.test(lead),lastResort:lastResort.test(lead)});
+      choices.push({at,words,dependent:linkedStart.test(lead),lastResort:lastResort.test(lead)});
     }
     let options=choices.filter(choice=>!choice.dependent);
     if(!options.length&&total>90)options=choices.filter(choice=>choice.lastResort);
@@ -398,10 +448,11 @@ function layOutParagraphs(root){
         if(following)edges.add(following.start);
       }
     }
-    const bounds=[...edges].sort((a,b)=>a-b),cuts=[];
+    const bounds=[...edges].sort((a,b)=>a-b),cuts=[],quotes=quotationRanges(text);
     for(let i=1;i<bounds.length;i++){
       const start=bounds[i-1];
-      for(const at of sentenceBreaks(text.slice(start,bounds[i])))cuts.push(start+at);
+      const insideQuote=at=>quotes.some(([first,last])=>start+at>first&&start+at<last);
+      for(const at of sentenceBreaks(text.slice(start,bounds[i]),insideQuote))cuts.push(start+at);
     }
     for(const at of cuts.sort((a,b)=>b-a))insertParagraphBreak(p,pieces,at,'paragraph');
   }
@@ -678,7 +729,10 @@ await installTableViewer();
 if(stale())return;
 // A printed table can now stand behind the Summary's own table, which leaves one place for its words.
 recoverSavedText();
-if(/^\d+$/.test(reader.cid))mergeBookContinuations(reader.copy);
+if(/^\d+$/.test(reader.cid)){
+  mergeBookContinuations(reader.copy);
+  groupBookBullets(reader.copy);
+}
 if(reader.copy.querySelector('[data-point]'))syncPointBadges(reader.copy);
 }
 function revealKeptPassage(card){

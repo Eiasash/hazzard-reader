@@ -111,3 +111,11 @@
   #readerSectionOutline .section-group-children { overflow: visible; padding: 0; min-height: auto; }
   #readerSectionOutline .section-group-toggle { inline-size: 44px; padding: 0; }
 }
+#bottomSlot #appTabs > #edgeSections[aria-expanded="true"] {
+  color:var(--blue);
+  font-weight:700;
+}
+#bottomSlot #appTabs > #edgeSections[aria-expanded="true"] .bottom-tab-icon {
+  color:var(--pill-text);
+  background:var(--pill);
+}

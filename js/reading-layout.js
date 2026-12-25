@@ -939,8 +939,14 @@ window.HazzardReading = (() => {
     const section=document.createElement('section'),summary=fold.firstElementChild;
     for(const attr of fold.attributes)if(attr.name!=='open')section.setAttribute(attr.name,attr.value);
     if(heading){
-      const head=document.createElement(heading);
-      head.className='hook-heading';head.append(...summary.childNodes);
+      // The disclosure can already hold the authored heading. Keep that
+      // heading, its anchor and its registered words as one navigation target.
+      const head=summary.querySelector(':scope > :is(h1,h2,h3,h4,h5,h6)')||document.createElement(heading);
+      head.classList.add('hook-heading');
+      if(summary.contains(head)){
+        const parts=[...summary.childNodes],at=parts.indexOf(head);
+        head.prepend(...parts.slice(0,at));head.append(...parts.slice(at+1));
+      }else head.append(...summary.childNodes);
       section.append(head);
     }else section.append(...summary.childNodes);
     summary.remove();section.append(...fold.childNodes);fold.replaceWith(section);
@@ -948,10 +954,15 @@ window.HazzardReading = (() => {
   }
   function labelEnd(fold,label){
     const head=fold.firstElementChild;
+    const original=head.querySelector('#hams-8e');
+    if(original&&!head.id){head.id=original.id;original.removeAttribute('id');}
     const old=document.createElement('span');old.hidden=true;old.append(...head.childNodes);
     head.append(old,meta('span','end-label',label));
   }
   function noteAt(note,target){
+    const tableTitle=target?.matches('.reading-table-frame')?
+      target.querySelector(':scope > .reading-table-title .reading-table-subject'):null;
+    if(tableTitle)target=tableTitle;
     if(target?.matches('ul,ol')){
       target=target.lastElementChild;
       while(target?.lastElementChild?.matches('p,ul,ol')){
@@ -967,6 +978,20 @@ window.HazzardReading = (() => {
     if(target===note){
       if(/\s$/u.test(note.previousSibling?.textContent||''))mark.classList.add('print-note-inline');
       note.before(mark);
+    }else if(tableTitle){
+      // Keep the dot beside the last visible title word, including when the
+      // title wraps. Move the registered text node rather than copying it.
+      const walker=document.createTreeWalker(tableTitle,NodeFilter.SHOW_TEXT);
+      let tail;
+      while(walker.nextNode()){
+        const node=walker.currentNode;
+        if(/\S/u.test(node.data)&&!node.parentElement.closest('[hidden],.sr-only'))tail=node;
+      }
+      if(tail){
+        const word=tail.splitText(tail.data.search(/\S+\s*$/u));
+        const ending=document.createElement('span');ending.className='print-note-tail';
+        word.before(ending);ending.append(word,mark);
+      }else tableTitle.append(mark);
     }else target.append(mark);
   }
   function bookNotes(copy){
@@ -979,7 +1004,6 @@ window.HazzardReading = (() => {
       const block=line.closest('.note')||line;
       let prev=block.previousElementSibling;
       while(prev?.matches('[data-reader-metadata],[hidden],.reading-section-footer,.read-inline-question,.reading-source-former'))prev=prev.previousElementSibling;
-      if(prev?.classList.contains('reading-table-frame'))prev=prev.querySelector('.reading-table-subject');
       noteAt(block,prev);
     }
     for(const note of copy.querySelectorAll('.edition-note')){
