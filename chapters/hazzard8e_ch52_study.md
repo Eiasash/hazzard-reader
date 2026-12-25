@@ -8,7 +8,11 @@ Osteoarthritis (OA) is the most common joint disease of older age—a failed rep
 
 Symptomatic **osteoarthritis (OA)** affects roughly 240 million people worldwide and leads mobility limitation in older adults. Lifetime risk of symptomatic knee OA is 1 in 2. Hip or knee OA carries 20% excess mortality, partly from inactivity. OA also tracks with cardiovascular disease, diabetes mellitus, and depression.
 
-**Age** is the strongest overall OA risk factor, and radiographic changes far outpace symptoms. Women develop hand, hip, and knee OA more often than men, particularly after menopause. Hip OA is more common in people of European descent than in Asian or African populations. In one study, symptomatic foot OA affected 17% of adults over age 50 and caused disability in 9.5%.
+**Age** is the strongest overall OA risk factor, and radiographic changes far outpace symptoms.
+
+Women develop hand, hip, and knee OA more often than men, particularly after menopause. Hip OA is more common in people of European descent than in Asian or African populations.
+
+In one study, symptomatic foot OA affected 17% of adults over age 50 and caused disability in 9.5%.
 
 **Osteoarthritis prevalence and radiographic patterns by joint site**
 
@@ -58,7 +62,7 @@ OA is divided into **primary (idiopathic)** and secondary forms (<a href="?chapt
 
 **Nodal generalized OA** usually occurs in middle-aged women with a family history. It pairs DIP, PIP, and first carpometacarpal (CMC) finger involvement with a predisposition to knee, hip, and spine OA.
 
-**Secondary OA** arises from structural, metabolic, crystal, inflammatory, traumatic, or neurovascular joint insults (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Both primary hyperparathyroidism and hyperthyroidism can cause secondary osteoporosis <a class="study-source-link" href="?chapter=51#p769">(Ch. 51, Table 51-3, p. 769)</a>, but only hyperparathyroidism appears in the OA table below. Smoking does not cause secondary OA.
+**Secondary OA** arises from structural, metabolic, crystal, inflammatory, traumatic, or neurovascular joint insults (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Both primary hyperparathyroidism and hyperthyroidism can cause secondary osteoporosis <a class="study-source-link" href="?chapter=51#p769">(Ch. 51, Table 51-3, p. 769)</a>, but only hyperparathyroidism can cause secondary OA. Smoking does not cause secondary OA.
 
 **Causes of secondary osteoarthritis by disease category**
 
@@ -93,7 +97,9 @@ The **American College of Rheumatology (ACR)** classification criteria are desig
 
 ## Clinical presentation
 
-Symptomatic OA causes **joint pain that worsens with activity** or weight-bearing and eases with rest. Early pain is sharp and intermittent, later becoming constant and aching, and eventually occurring at rest or night. Morning stiffness clears within 30 minutes, whereas inactivity causes brief "gelling" plus occasional locking or instability. Morning stiffness over 1 hour, pain easing with activity, or persistent swelling instead suggests inflammatory arthritis like RA.
+Symptomatic OA causes **joint pain that worsens with activity** or weight-bearing and eases with rest. Early pain is sharp and intermittent, later becoming constant and aching, and eventually occurring at rest or night.
+
+Morning stiffness clears within 30 minutes, whereas inactivity causes brief "gelling" plus occasional locking or instability. Morning stiffness over 1 hour, pain easing with activity, or persistent swelling instead suggests inflammatory arthritis like RA.
 
 Physical examination may be **completely normal**. Classic findings include joint-line tenderness, bony enlargement, and intermittent cool effusions without warmth. Crepitus feels like a crackling or grating sensation on motion.
 
@@ -114,7 +120,11 @@ Loss of range of motion (ROM), contractures, deformity, and laxity emerge later.
 
 ## Evaluation
 
-OA is diagnosed **clinically** from history and examination, for example activity-related joint pain from age 45 with no morning stiffness or at most 30 minutes of it<span class="study-source-link"> (NICE, 2022)</span>; radiographs are unnecessary unless assessing severity or clarifying atypical presentations. First exclude referred pain, inflammatory or crystal arthritis, and periarticular bursitis such as trochanteric or pes anserine bursitis. Radiographic OA is common in asymptomatic older adults and correlates poorly with symptoms. Classic radiographic signs are joint-space narrowing, osteophytes, subchondral sclerosis, subchondral cysts, and altered bone contours.
+OA is diagnosed **clinically** from history and examination, for example activity-related joint pain from age 45 with no morning stiffness or at most 30 minutes of it<span class="study-source-link"> (NICE, 2022)</span>; radiographs are unnecessary unless assessing severity or clarifying atypical presentations.
+
+First exclude referred pain, inflammatory or crystal arthritis, and periarticular bursitis such as trochanteric or pes anserine bursitis. Radiographic OA is common in asymptomatic older adults and correlates poorly with symptoms.
+
+Classic radiographic signs are joint-space narrowing, osteophytes, subchondral sclerosis, subchondral cysts, and altered bone contours.
 
 **Characteristic osteoarthritis radiographic findings by joint**
 
@@ -207,14 +217,14 @@ Figure 52-5<span class="study-source-link"> (p. 786; ACR/AF, 2019)</span>: treat
 
 ![Figure 52-5: Treatment options recommended against for the management of OA of the hand, knee, and hip (p. 786)](hazzard8e_ch52_figure52-5.webp)
 
-*[sic — Figure 52-5B lists chondroitin as conditionally recommended against for hand OA; the book's own Figure 52-4 (p. 785) lists it as conditionally recommended for hand OA, as does the 2019 ACR/AF guideline text]*
-
 <p class="section-sources">Sources: <a href="?chapter=52#p784">Hazzard p. 784–787</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-06ed2999f88c1ab0c78b66e4">Asked 2x · 2025, 2022</a></p>
 
 ## Management: topical, oral, and intra-articular therapies
 
-**Topical nonsteroidal anti-inflammatory drugs (NSAIDs)**, like over-the-counter diclofenac 1% gel, are first-line for hand, knee, and foot OA. Plasma exposure is roughly one-tenth of oral dosing, limiting gastrointestinal (GI) and renal risk. However, deep hip joints limit topical NSAID efficacy, and the diclofenac gel label allows no more than 2 body areas at once and still warns of stomach bleeding, heart attack, and stroke<span class="study-source-link"> (FDA label, 2025)</span>.
+**Topical nonsteroidal anti-inflammatory drugs (NSAIDs)**, like over-the-counter diclofenac 1% gel, are first-line for hand, knee, and foot OA. Plasma exposure is roughly one-tenth of oral dosing, limiting gastrointestinal (GI) and renal risk.
+
+However, deep hip joints limit topical NSAID efficacy, and the diclofenac gel label allows no more than 2 body areas at once and still warns of stomach bleeding, heart attack, and stroke<span class="study-source-link"> (FDA label, 2025)</span>.
 
 Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better tolerated. Capsaicin also helps foot OA, whereas hand efficacy is not well demonstrated (with high eye-contamination risk) and hip benefit is lacking. Salicylate rubefacients have scant data and can cause local burning, stinging, or erythema.
 
@@ -222,7 +232,9 @@ Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better to
 
 The general adult ceiling is **4 g in 24 hours** across all products (Table 68-6, p. 1061; Israeli Acamol leaflet, 2025). Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism. NICE reserves paracetamol for occasional short-term use when other drugs are unsuitable or ineffective.
 
-**Oral NSAIDs** inhibit cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2) for moderate-to-severe or multi-joint OA. They provide roughly 30% greater pain relief than high-dose acetaminophen, with similar efficacy across agents. Start a low-cost short-acting drug like ibuprofen at the lowest dose, titrate slowly up to the maximum dose after a few weeks if needed, or switch to another agent (such as meloxicam or naproxen for dosing convenience).
+**Oral NSAIDs** inhibit cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2) for moderate-to-severe or multi-joint OA. They provide roughly 30% greater pain relief than high-dose acetaminophen, with similar efficacy across agents.
+
+Start a low-cost short-acting drug like ibuprofen at the lowest dose, titrate slowly up to the maximum dose after a few weeks if needed, or switch to another agent (such as meloxicam or naproxen for dosing convenience).
 
 **NSAID organ risks, drug distinctions, and mitigation strategies**
 
@@ -235,7 +247,11 @@ The general adult ceiling is **4 g in 24 hours** across all products (Table 68-6
 The kidney and heart failure limits also cover celecoxib and the sulindac, nabumetone, and nonacetylated salicylates that the book calls possibly less nephrotoxic<span class="study-source-link"> (AGS Beers, 2023)</span>.
 
 ### Opioids, duloxetine, and intra-articular therapies
-**Tramadol** is a weak μ-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake. Hazzard reserves it for NSAID contraindications, failure of other treatments, or poor surgical candidates, noting nausea, dizziness, dependence, mortality risk, and less constipation than stronger opioids. Stronger opioids (oxycodone, hydrocodone, morphine) are last-resort options causing confusion, falls, and urinary retention. Tramadol also risks seizures at therapeutic doses, serotonin syndrome, and syndrome of inappropriate antidiuretic hormone secretion (SIADH); below a creatinine clearance of 30 mL/min, reduce the immediate-release dose and avoid extended release<span class="study-source-link"> (AGS Beers, 2023)</span>.
+**Tramadol** is a weak μ-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake. Hazzard reserves it for NSAID contraindications, failure of other treatments, or poor surgical candidates, noting nausea, dizziness, dependence, mortality risk, and less constipation than stronger opioids.
+
+Stronger opioids (oxycodone, hydrocodone, morphine) are last-resort options causing confusion, falls, and urinary retention.
+
+Tramadol also risks seizures at therapeutic doses, serotonin syndrome, and syndrome of inappropriate antidiuretic hormone secretion (SIADH); below a creatinine clearance of 30 mL/min, reduce the immediate-release dose and avoid extended release<span class="study-source-link"> (AGS Beers, 2023)</span>.
 
 > Current practice (not the book): Exam: tramadol when NSAIDs are contraindicated or other treatments fail, stronger opioids last. Now: opioids are advised against; a weak one only infrequently and short term, when all other drugs are unsuitable or fail. <span class="study-source-link">— ACR, 2026; NICE, 2022</span>
 
@@ -248,7 +264,9 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 ### Intra-articular injections
 **Intra-articular glucocorticoids** (methylprednisolone, triamcinolone) treat one or a few knee or hip joints that stay painful despite oral drugs. Knee injections are clinic-based, whereas hip injections are often ultrasound- or fluoroscopy-guided, preferably by ultrasound<span class="study-source-link"> (ACR, 2026)</span>. Relief typically lasts up to 2 months, and Hazzard limits injections to 3 per 6 months.
 
-**Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort, and current guidelines advise against it for knee, hip, and hand<span class="study-source-link"> (ACR, 2026; NICE, 2022)</span>. Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. The 2019 ACR/AF guideline (Figure 52-5) advises against PRP, MSCs, botulinum toxin, and prolotherapy.
+**Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort, and current guidelines advise against it for knee, hip, and hand<span class="study-source-link"> (ACR, 2026; NICE, 2022)</span>.
+
+Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. The 2019 ACR/AF guideline (Figure 52-5) advises against PRP, MSCs, botulinum toxin, and prolotherapy.
 
 > Current practice (not the book): Exam: no more than 3 glucocorticoid injections within 6 months. Now: usually no more than 3–4 a year in the same joint. <span class="study-source-link">— EULAR, 2021</span>
 
@@ -257,8 +275,8 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 ```flow
 Combine core exercise, weight loss, and assistive devices with topical NSAIDs first-line for hand, knee, or foot OA (p. 787)
 Are symptoms persistent, polyarticular, or involving the hip without CKD stage IV-V (eGFR under 30) or major GI or cardiovascular contraindications (p. 788)?
-yes: Trial lowest-dose oral NSAID (add PPI or use COX-2 inhibitor for GI risk) with renal and cardiovascular monitoring (p. 788)
-no: Use intra-articular glucocorticoid injection (at most 3 per 6 months) for a single or a few painful knees or hips [p. 789]. Or use short-term acetaminophen (max 3 g/day) [p. 787]. Or use duloxetine [p. 788]
+yes: Try an oral NSAID at the lowest dose, and watch the kidneys, the blood pressure and the heart. If the stomach is at risk, add a PPI or use a COX-2 inhibitor
+no: For one or a few painful knees or hips, inject a glucocorticoid into the joint, at most 3 times in 6 months. Other options are a short course of acetaminophen, up to 3 g/day, or duloxetine
 Consider surgical referral if severe pain and disability persist despite maximal conservative therapy (p. 789)
 ```
 
@@ -299,22 +317,22 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ≤20 min | Maximum duration per local heat or cold application | 2025 |
-| ≤30 min | Morning stiffness duration in osteoarthritis (OA) (>1 h suggests inflammatory arthritis) | 2024 |
-| Up to 2 months | Pain relief duration after intra-articular knee glucocorticoid injection | 2024 |
+| At most 20 minutes | Limit each use of ice or cold packs to this time. | <span class="exam-chip">2025</span> |
+| Up to 30 minutes | Morning stiffness in osteoarthritis (OA) typically clears within this time. More than an hour suggests inflammatory arthritis. | <span class="exam-chip">2024</span> |
+| Up to 2 months | Pain relief after a glucocorticoid injection into the joint typically lasts this long. | <span class="exam-chip">2024</span> |
 | eGFR <30 mL/min/1.73 m² | Estimated glomerular filtration rate (eGFR) in stages IV–V of chronic kidney disease (CKD). Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs). This includes oral and parenteral forms. | <span class="exam-chip">2024</span> |
-| <2,000 WBC/mm³ | Synovial fluid white blood cell (WBC) limit for OA (≈ <2.0 × 10⁹/L, calculated), with no crystals | — |
-| >2 MCP joints | Metacarpophalangeal (MCP) involvement suggesting a type of arthritis other than OA | — |
-| >5% weight loss | Realistic goal within 20 weeks for overweight knee/hip OA | — |
-| ≥150 / ≥75 min/wk | Weekly moderate or vigorous activity for OA prevention | — |
-| 15°–20° | Elbow flexion for opposite-hand cane at greater trochanter height | — |
+| Under 2000 cells/mm3 | The synovial fluid in OA often has a white cell count this low. More suggests inflammation or infection. | — |
+| More than two metacarpophalangeal joints | When so many are involved, think of another kind of arthritis. | — |
+| More than 5% | A realistic goal of weight loss within 20 weeks, for overweight patients with OA of the hip or knee. | — |
+| 150 or 75 minutes a week | Moderate activity for at least 150 minutes, or vigorous activity for 75 minutes. | — |
+| 15 to 20 degrees | The elbow bends this much when the cane has the right height, at the level of the greater trochanter. | — |
 | 3 g/day | Acetaminophen ceiling for osteoarthritis. The general adult limit is 4 g daily across all products. For hepatic impairment or a history of alcohol use, the daily limit is 2,000 to 3,000 mg. | <a class="study-source-link" href="?chapter=52#p787">p. 787</a>, <a class="study-source-link" href="?chapter=68#p1062">Ch. 68 p. 1062</a> |
 | ~1/10 | Systemic plasma exposure of topical vs oral NSAIDs (Harrison 22e) | — |
-| 0.03% | Topical capsaicin concentration better tolerated than 0.08% (knee OA) | — |
+| 0.03% | Capsaicin of this strength is better tolerated than 0.08%, and both relieve the pain of knee OA. | — |
 | ~30% | Greater pain relief from oral NSAIDs than high-dose acetaminophen (Harrison 22e) | — |
-| ≤3 per 6 months | Maximum intra-articular glucocorticoid injections | — |
-| 3–6 / 9–12 months | Peak gain / plateau timing after total joint replacement | — |
-| ≥15 years | Expected lifespan of a total joint replacement prosthesis | — |
+| Three in 6 months | Do not inject a joint with a glucocorticoid more often than this. | — |
+| 3 to 6 months | Most of the gain after a joint replacement comes in this time. It levels off after 9 to 12 months. | — |
+| 15 years or more | An artificial joint typically lasts this long. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–790</a>; Harrison 22e p. 2955</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-08422871dc127dcc0309a5da,mcq-21da5c61dfcebe5d355fab8f,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e,mcq-06ed2999f88c1ab0c78b66e4,mcq-7de65b6035bfccb52beb4ddb">Asked 7x · 2025, 2024, 2022, 2020</a></p>
@@ -375,13 +393,17 @@ Consider surgery when **significant pain and disability persist** despite maxima
 - **Crystal arthritis mimics (gout and CPPD):**
   - **Synovial crystal microscopy:** Monosodium urate (MSU) crystals are needle-shaped and bright yellow parallel to the axis (**negatively birefringent**), often inside neutrophils during active gout; calcium pyrophosphate (CPP) crystals are rod- or rhomboid-shaped and blue parallel to the axis (**positively birefringent**).
   - **CPPD and "crowned dens" syndrome:** Pseudogout frequently coexists with OA and shows radiographic chondrocalcinosis in the hands, wrists, pelvis, and knees; it can also present with acute neck pain, stiffness, fever, elevated inflammatory markers, and crown-like calcifications around the odontoid process (**crowned dens**) on cervical spine imaging.
-  - **Gout treatment pearls:** Start urate-lowering therapy (target serum uric acid **≤6 mg/dL**) after 2–3 acute attacks, renal complications, tophi, or erosive disease. **Allopurinol** is first-line and can be safely titrated up despite renal insufficiency (febuxostat second-line); continue urate-lowering therapy during acute flares and give flare prophylaxis (**colchicine 0.6 mg PO daily** or low-dose steroids) during initiation (>3–6 months). Treat acute flares with intra-articular steroids (1–2 joints) or colchicine/short-course steroids (>2 joints); **indomethacin** is not recommended in older adults, and the IL-1 inhibitor **anakinra** can be used for severe flares when other drugs are contraindicated.
+  - **Gout treatment pearls:** Start urate-lowering therapy (target serum uric acid **≤6 mg/dL**) after 2–3 acute attacks, renal complications, tophi, or erosive disease.
+  - **Allopurinol** is first-line and can be safely titrated up despite renal insufficiency (febuxostat second-line); continue urate-lowering therapy during acute flares and give flare prophylaxis (**colchicine 0.6 mg PO daily** or low-dose steroids) during initiation (>3–6 months).
+  - Treat acute flares with intra-articular steroids (1–2 joints) or colchicine/short-course steroids (>2 joints); **indomethacin** is not recommended in older adults, and the IL-1 inhibitor **anakinra** can be used for severe flares when other drugs are contraindicated.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 421–424, 427</p>
 
 ### Management: physical, psychosocial, and mind-body approaches
 
-- **Goals and behavioral modalities:** First-line management for all arthritis begins with education, counseling, and realistic shared goals prioritizing basic and instrumental ADL independence over complete pain elimination. Alongside CBT for chronic pain, Ham's notes **acceptance and commitment therapy (ACT)**. Because land-based exercise benefits depend on sustainability, transition from supervised physical therapy to a **home exercise program** addressing fall prevention, balance training, and graduated activity safety.
+- **Goals and behavioral modalities:** First-line management for all arthritis begins with education, counseling, and realistic shared goals prioritizing basic and instrumental ADL independence over complete pain elimination.
+- Alongside CBT for chronic pain, Ham's notes **acceptance and commitment therapy (ACT)**.
+- Because land-based exercise benefits depend on sustainability, transition from supervised physical therapy to a **home exercise program** addressing fall prevention, balance training, and graduated activity safety.
 - **Interprofessional team roles:** Social workers connect older adults to transportation (clinic/PT visits) and home-based care, while pharmacists assist with medication reconciliation, drug interactions, and medication cost reduction.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 424–425</p>
@@ -396,7 +418,10 @@ Consider surgery when **significant pain and disability persist** despite maxima
 | **Opioids including tramadol** | Reserves **tramadol** if NSAIDs fail; stronger opioids as last resort | Opioids, **including tramadol**, have not shown efficacy for symptoms or function and are best avoided due to falls, mental status changes, constipation, respiratory depression, and sometimes death |
 | **Intra-articular corticosteroids** | Pain relief typically lasts up to **2 months** | Moderate short-term knee pain relief lasts **1–2 weeks** (sustained benefit beyond 1–2 weeks is inconsistent); injections every **3 months** over **2 years** caused slightly greater cartilage loss than placebo in an RCT; efficacy in **hand OA** is not convincing |
 
-- **Additional pharmacologic nuances:** Non-NSAID topicals including **menthol** and **lidocaine** creams/gels (alongside capsaicin) have few adverse events due to limited systemic absorption, though efficacy is questionable. Evidence is also insufficient for **fish oil / omega-3 fatty acids**. Intra-articular **viscosupplementation** offers small, clinically non-meaningful benefit and carries a risk of **post-injection reactions (usually effusion)** leading to ED visits. In anticoagulated patients (e.g., on warfarin), oral NSAIDs are contraindicated while topical NSAIDs remain a safe, moderately effective alternative.
+- **Additional pharmacologic nuances:** Non-NSAID topicals including **menthol** and **lidocaine** creams/gels (alongside capsaicin) have few adverse events due to limited systemic absorption, though efficacy is questionable.
+- Evidence is also insufficient for **fish oil / omega-3 fatty acids**.
+- Intra-articular **viscosupplementation** offers small, clinically non-meaningful benefit and carries a risk of **post-injection reactions (usually effusion)** leading to ED visits.
+- In anticoagulated patients (e.g., on warfarin), oral NSAIDs are contraindicated while topical NSAIDs remain a safe, moderately effective alternative.
 
 **Treatment of osteoarthritis (based on 2019 OARSI non-surgical guideline)**
 
