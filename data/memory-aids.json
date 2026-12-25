@@ -8501,7 +8501,7 @@
       },
       {
         "title": "Sleep apnea mechanisms",
-        "mnemonic": "Effort stays = Obstructive; Effort stops = Central — Obstructive plateaus at seventy, Central climbs in old age.",
+        "mnemonic": "Effort goes on in obstructive apnea and stops in central. Obstructive plateaus at 70.",
         "page": "644–646",
         "groups": [
           {
@@ -8539,7 +8539,7 @@
       },
       {
         "title": "Sleep apnea treatment",
-        "mnemonic": "Mild dementia takes the mask; Weak hearts pass on servo.",
+        "mnemonic": "Mild dementia can wear the mask. A weak heart gets no servo-ventilation.",
         "page": "649–650",
         "groups": [
           {
@@ -8554,7 +8554,7 @@
       },
       {
         "title": "RLS and PLMD",
-        "mnemonic": "Restless wakes and walks it off; Periodic sleeps, kicks, and excludes the rest.",
+        "mnemonic": "Restless legs hit while awake and ease with movement. Periodic limb movements: asleep, and diagnosed by exclusion.",
         "page": "651–652",
         "groups": [
           {
@@ -8569,7 +8569,7 @@
       },
       {
         "title": "RLS treatment",
-        "mnemonic": "Check iron, Grab gabapentinoids, Dodge dopamine augmentation — Magnesium is a myth.",
+        "mnemonic": "Check iron first. Gabapentinoids beat dopamine drugs, which augment.",
         "page": "652–653",
         "groups": [
           {
@@ -8591,7 +8591,7 @@
       },
       {
         "title": "REM behavior disorder",
-        "mnemonic": "Rapid-eye-movement behavior disorder: Rowdy Before Dawn — late-night dream enactment heralding synucleinopathy.",
+        "mnemonic": "Rapid-eye-movement behavior disorder is rowdy before dawn. Dream enactment can herald a synucleinopathy.",
         "page": "653–655",
         "groups": [
           {
@@ -8623,7 +8623,7 @@
       },
       {
         "title": "Parasomnias and circadian",
-        "mnemonic": "Nonrapid parasomnias: No recall, Night's start; Morning light pulls early, Evening pushes late.",
+        "mnemonic": "Nonrapid parasomnias: early night, no recall. Morning light pulls the clock earlier, evening light later.",
         "page": "655–657",
         "groups": [
           {
@@ -8638,7 +8638,7 @@
       },
       {
         "title": "Insomnia evaluation",
-        "mnemonic": "Diary beats sleep lab: Three Ps feed insomnia while Beta-blockers keep you wired.",
+        "mnemonic": "Diary beats sleep lab. Beta-blockers keep you wired.",
         "page": "657–658",
         "groups": [
           {
@@ -8660,13 +8660,13 @@
       },
       {
         "title": "Behavioral insomnia therapy",
-        "mnemonic": "Hygiene alone flops; Behavioral therapy tops — Train the bed for sleep, not staring.",
+        "mnemonic": "Hygiene alone flops; behavioral therapy tops. Train the bed for sleep, not staring.",
         "page": "659, 661–662",
         "groups": [
           {
             "title": "",
             "items": [
-              "Stimulus control leaves bed after about 20 awake minutes, while sleep restriction sets bed time to average sleep plus about 15 minutes and advances 15 minutes at 80% to 85% efficiency until roughly 8 hours.",
+              "Stimulus control: leave the bed after about 20 minutes awake. Sleep restriction: set time in bed to average sleep plus about 15 minutes. Add 15 minutes once sleep efficiency reaches 80% to 85%. Repeat until sleep reaches about 8 hours.",
               "Never abruptly stop or merely switch long-term benzodiazepines in patients with falls: use an individualized gradual taper supported by CBT-I (cognitive behavioral therapy for insomnia)."
             ]
           }
@@ -8683,7 +8683,7 @@
       },
       {
         "title": "Insomnia pharmacotherapy",
-        "mnemonic": "Low doxepin, ramelteon, or orexin blockers stay safer — Ditch benzodiazepines, Z-drugs, and antihistamines fast.",
+        "mnemonic": "Low-dose doxepin, ramelteon or orexin blockers are safer. Avoid benzodiazepines, Z-drugs and antihistamines.",
         "page": "659–661",
         "groups": [
           {
@@ -8711,7 +8711,7 @@
       },
       {
         "title": "Dementia sleep care",
-        "mnemonic": "Bright days, Dark nights, Brief early nap — Light, melatonin, and acupressure lead where hypnotics harm.",
+        "mnemonic": "Bright days, dark nights, a brief early nap. Light, melatonin and acupressure lead where hypnotics harm.",
         "page": "662–663",
         "groups": [
           {
@@ -10019,7 +10019,7 @@
     "51s": [
       {
         "title": "WHO bone density criteria",
-        "mnemonic": "Penia = Partial dip; Porosis = Plunges to −2.5 or below; Plus fracture = Severe",
+        "mnemonic": "Penia dips, porosis plunges to −2.5 or below. Add a fragility fracture: severe.",
         "page": "759–760, 768",
         "groups": [
           {
@@ -10041,7 +10041,7 @@
       },
       {
         "title": "Fracture risk by sex",
-        "mnemonic": "Women Break twice the hips by 90, but Men Bear higher death",
+        "mnemonic": "Women break twice as many hips by 90. Men die more often afterwards.",
         "page": "760",
         "groups": [
           {
@@ -10056,13 +10056,13 @@
       },
       {
         "title": "Bone remodeling cells",
-        "mnemonic": "Clasts Carve, Blasts Build, Cytes Sense — Decoy checks Clasts, Exercise unbrakes Blasts",
+        "mnemonic": "Clasts carve, blasts build, cytes sense. The decoy checks clasts, and exercise unbrakes blasts.",
         "page": "762–764",
         "groups": [
           {
             "title": "",
             "items": [
-              "Decoy = osteoprotegerin (OPG) soaking up receptor activator of nuclear factor kappa-B ligand (RANKL); the brakes are osteocyte sclerostin and Dickkopf-1, which loading suppresses."
+              "The decoy is osteoprotegerin (OPG), which soaks up receptor activator of nuclear factor kappa-B ligand (RANKL). The brakes are sclerostin and DKK1 from osteocytes, which loading suppresses."
             ]
           }
         ],
@@ -10071,7 +10071,7 @@
       },
       {
         "title": "Peak bone and menopause",
-        "mnemonic": "Puberty Packs 95% peak bone; Menopause Melts 3% to 5% yearly",
+        "mnemonic": "Puberty packs 95% of peak bone. Menopause melts 3% to 5% a year.",
         "page": "764–765",
         "groups": [
           {
@@ -10086,13 +10086,13 @@
       },
       {
         "title": "Osteosarcopenia and male bone",
-        "mnemonic": "Marrow fills 90% Fat; Men's Bones still Run on Estrogen",
+        "mnemonic": "Old marrow can be 90% fat. Men's bones still run on estrogen.",
         "page": "766–768",
         "groups": [
           {
             "title": "",
             "items": [
-              "Osteosarcopenia = low bone density plus sarcopenia in the same person, compounding falls and fractures."
+              "Osteosarcopenia is low bone density plus sarcopenia in the same person. It compounds falls and fractures."
             ]
           }
         ],
@@ -10101,7 +10101,7 @@
       },
       {
         "title": "Clinical fragility fractures",
-        "mnemonic": "Fragility Break at Wrist, Spine, or Hip: Treat First, Scan Second",
+        "mnemonic": "Fragility break at wrist, spine or hip: treat first, scan second.",
         "page": "768",
         "groups": [
           {
@@ -10123,7 +10123,7 @@
       },
       {
         "title": "Secondary osteoporosis screen",
-        "mnemonic": "Men, Z minus 2 = Seek Secondary; Steroids Strip bone in 6 months",
+        "mnemonic": "A Z-score below minus 2 means seek a secondary cause. Steroids strip bone within 6 months.",
         "page": "768–769",
         "groups": [
           {
@@ -10150,13 +10150,13 @@
       },
       {
         "title": "FRAX vs Garvan",
-        "mnemonic": "Age beats Bone Density; FRAX Forgets Falls, Garvan Gets them",
+        "mnemonic": "Age beats bone density. FRAX forgets falls; Garvan gets them.",
         "page": "769–771",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: FRAX may underestimate risk in frequent fallers; current FRAXplus can adjust for prior-year falls. Osteopenia, exam: follow for further bone loss; now: treat at a 10-year risk ≥20% major or ≥3% hip."
+              "Trap: FRAX may underestimate risk in frequent fallers; current FRAXplus can adjust for prior-year falls. For osteopenia, the exam answer is to follow for further bone loss. Now treatment starts at a 10-year risk of 20% or more for major fracture, or 3% or more for hip fracture."
             ]
           }
         ],
@@ -10172,7 +10172,7 @@
       },
       {
         "title": "DXA and turnover markers",
-        "mnemonic": "DXA Delays 2 years; Markers Monitor by 6 weeks — Not for Diagnosis",
+        "mnemonic": "Repeat DXA waits 2 years. Markers check treatment from 6 weeks, not diagnosis.",
         "page": "771–772",
         "groups": [
           {
@@ -10187,7 +10187,7 @@
       },
       {
         "title": "Osteoporosis lifestyle prevention",
-        "mnemonic": "Daily Vitamin D Beats Bolus, Resistance Beats Walking, and Supplements Do Not Replace Drugs",
+        "mnemonic": "Daily vitamin D beats boluses. Resistance training beats walking.",
         "page": "772–773",
         "groups": [
           {
@@ -10215,7 +10215,7 @@
       },
       {
         "title": "Bisphosphonates and SERMs",
-        "mnemonic": "Bisphosphonates Bow out below 35; Yearly Zoledronate cuts Post-hip Death",
+        "mnemonic": "No bisphosphonate below an eGFR of 35. Yearly zoledronate cuts death after hip fracture.",
         "page": "773–775",
         "groups": [
           {
@@ -10242,7 +10242,7 @@
       },
       {
         "title": "Denosumab and anabolics",
-        "mnemonic": "Denosumab = Don't Delay; Anabolics Always Lock in with an Antiresorptive",
+        "mnemonic": "Never delay denosumab. Lock in anabolic gains with an antiresorptive.",
         "page": "776–777",
         "groups": [
           {
@@ -10274,7 +10274,7 @@
       },
       {
         "title": "ONJ AFF and holidays",
-        "mnemonic": "Exposed Jaw 8 weeks; Thigh pain films Both legs; Holidays Hold Bisphosphonates only",
+        "mnemonic": "Thigh pain on antiresorptives means film both legs. Only bisphosphonates get a holiday.",
         "page": "776–777",
         "groups": [
           {
@@ -10306,7 +10306,7 @@
       },
       {
         "title": "Nursing home osteoporosis",
-        "mnemonic": "Nursing Homes: Test Vitamin D First; Bisphosphonates Lead, Anabolics Last",
+        "mnemonic": "In nursing homes, test vitamin D first. Bisphosphonates lead, anabolics come last.",
         "page": "778",
         "groups": [
           {
@@ -15722,14 +15722,14 @@
     "75s": [
       {
         "title": "Aortic stenosis grading",
-        "mnemonic": "Sclerosis spares flow; Stenosis squeezes under 1 — Angina 5, Syncope 3, Failure 2.",
+        "mnemonic": "Sclerosis spares flow, stenosis squeezes below 1.0. Angina 5, syncope 3, failure 2.",
         "page": "1149–1151",
         "groups": [
           {
             "title": "",
             "items": [
               "Sclerosis: thickened or calcified leaflets without meaningful obstruction; stenosis: outflow obstruction, severe below 1.0 cm².",
-              "Angina 5, Syncope 3, Failure 2: years until about half have died without valve replacement.",
+              "Angina 5, syncope 3, failure 2: years until about half have died without valve replacement.",
               "Trap: the bleeding of severe stenosis (impaired platelets, von Willebrand factor loss, Heyde colonic angiodysplasia) resolves after valve replacement; no left ventricular hypertrophy on the electrocardiogram does not exclude severe stenosis."
             ]
           }
@@ -15790,7 +15790,7 @@
       },
       {
         "title": "SAVR vs TAVR",
-        "mnemonic": "Catheter valves trade Stroke and Bleed for Leak and Lead; under-one-year life goes Palliative.",
+        "mnemonic": "Catheter valves bring less stroke and bleeding. The price is more leak and more pacemakers.",
         "page": "1151–1153",
         "groups": [
           {
@@ -15828,7 +15828,7 @@
       },
       {
         "title": "Aortic insufficiency",
-        "mnemonic": "Water-hammer backflow: Ban Balloon pumps, Ban Isometrics — Replace at 50% ejection or 50 millimeters.",
+        "mnemonic": "Water-hammer backflow bans the balloon pump. Replace at 50% ejection or 50 millimeters.",
         "page": "1149, 1153–1155",
         "groups": [
           {
@@ -15857,14 +15857,14 @@
       },
       {
         "title": "Mitral stenosis",
-        "mnemonic": "Ortner goes Hoarse; Low Wilkins wins the Balloon — Clot or Leak locks it out.",
+        "mnemonic": "Ortner goes hoarse. Low Wilkins wins the balloon, while clot or leak locks it out.",
         "page": "1149, 1155–1158",
         "groups": [
           {
             "title": "",
             "items": [
               "Ortner syndrome: an enlarged left atrium compresses the left recurrent laryngeal nerve, causing hoarseness.",
-              "Balloon valvuloplasty favors a low Wilkins score (mobile, thin leaflets, little calcium or subvalvular thickening); left atrial clot or moderate-to-severe regurgitation excludes it; patients over 65 have lower success.",
+              "Balloon valvuloplasty favors a low Wilkins score (mobile, thin leaflets, little calcium or subvalvular thickening). Left atrial clot or moderate-to-severe regurgitation excludes it. Patients over 65 have lower success.",
               "Atrial fibrillation beyond 24–48 hours: anticoagulate promptly and exclude left atrial thrombus by transesophageal echocardiography before cardioversion."
             ]
           }
@@ -15881,7 +15881,7 @@
       },
       {
         "title": "Mitral regurgitation repair",
-        "mnemonic": "Mend the Mitral, don't swap it — repair at 60% ejection or 40 millimeters.",
+        "mnemonic": "Mend the mitral, don't swap it. Repair at 60% ejection or 40 millimeters.",
         "page": "1149, 1158–1160, 1163",
         "groups": [
           {
@@ -15897,14 +15897,14 @@
       },
       {
         "title": "Prosthetic valve anticoagulation",
-        "mnemonic": "Metal marries Warfarin (never direct pills); Mitral runs higher than Aortic; Prophylaxis stays Dental.",
+        "mnemonic": "Metal marries warfarin, never direct pills. Mitral runs higher than aortic.",
         "page": "1160–1162",
         "groups": [
           {
             "title": "",
             "items": [
               "Book: mechanical aortic INR 2–3 (2.5–3.5 with risk factors), mitral 2.5–3.5, plus aspirin. Current practice: INR 2.5 aortic or 3.0 mitral without routine aspirin; never direct oral anticoagulants for mechanical valves.",
-              "Book reversal: nonbleeding INR 5–10, hold warfarin and give oral vitamin K 1–2.5 mg; active bleeding, fresh frozen plasma (current practice prefers prothrombin complex concentrate)."
+              "In the book, for INR 5 to 10 without bleeding, hold warfarin and give oral vitamin K at 1 to 2.5 mg. For active bleeding, give fresh frozen plasma (current practice prefers prothrombin complex concentrate)."
             ]
           }
         ],
@@ -17269,7 +17269,7 @@
       },
       {
         "title": "COPD pathology and biology",
-        "mnemonic": "Three-by-two bronchitis clogs cough, yet tiny two-millimeter airways create the main block.",
+        "mnemonic": "Bronchitis: 3 months of cough, 2 years running. The block sits below 2 mm.",
         "page": "1239–1240",
         "groups": [
           {
@@ -17285,7 +17285,7 @@
       },
       {
         "title": "COPD comorbidities and polypharmacy",
-        "mnemonic": "Thirty-five scripts, twofold frailty — heart failure kills more often than lungs at autopsy.",
+        "mnemonic": "In COPD, watch the heart: heart failure is the leading cause of death at autopsy.",
         "page": "1241–1242, 1247",
         "groups": [
           {
@@ -17329,7 +17329,7 @@
       },
       {
         "title": "GOLD COPD grades (1–4) & ABE",
-        "mnemonic": "GOLD FEV₁ steps 80–50–30: 1 ≥80%, 2 50–79%, 3 30–49%, 4 <30%; Group E = ≥1 moderate/severe flare last year (else A or B).",
+        "mnemonic": "GOLD steps are 80, 50 and 30. One moderate or severe flare means Group E.",
         "page": "1244",
         "groups": [
           {
@@ -17403,13 +17403,13 @@
       },
       {
         "title": "Inhaled steroids in COPD",
-        "mnemonic": "Not alone: 300 invites inhaled steroids, under 100 invites pneumonia — rinse, gargle, and spit.",
+        "mnemonic": "300 eosinophils invites a steroid, never alone. Under 100 invites pneumonia.",
         "page": "1251, 1253–1254",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap: bone loss, cataract, bruising, thrush, and pneumonia count; upper gastrointestinal bleeding does not."
+              "Exam trap: inhaled steroids bring bone loss, cataract, bruising, thrush and pneumonia, but upper gastrointestinal bleeding is not on the list."
             ]
           }
         ],
@@ -17430,7 +17430,7 @@
       },
       {
         "title": "COPD add-on therapies",
-        "mnemonic": "Roflumilast trims weight in chronic bronchitis; Azithromycin risks ears and QT; Theophylline sparks seizures.",
+        "mnemonic": "In chronic bronchitis roflumilast trims weight, and azithromycin risks ears and QT. Theophylline sparks seizures.",
         "page": "1252, 1254–1255",
         "groups": [
           {
@@ -17480,7 +17480,7 @@
           {
             "title": "",
             "items": [
-              "Exertional desaturation alone brings no survival gain and isolated nocturnal oxygen is of unclear value; acute hypercapnic acidosis gets bilevel ventilation, persistent post-flare hypercapnia home ventilation."
+              "Oxygen for exertional desaturation alone brings no survival gain. Its value for night-time hypoxemia alone is unclear. Acute hypercapnic acidosis gets bilevel ventilation. Hypercapnia that persists after a flare gets home ventilation."
             ]
           }
         ],
@@ -17501,7 +17501,7 @@
       },
       {
         "title": "Pulmonary rehab and surgery",
-        "mnemonic": "Rehab works past 70; trim upper-lobe traps unless 20-percent diffuse; transplant knocks below 25 percent.",
+        "mnemonic": "Rehab works past 70. Diffuse emphysema under 20%: no surgery.",
         "page": "1257–1259",
         "groups": [
           {
@@ -17545,13 +17545,13 @@
       },
       {
         "title": "COPD exacerbation treatment",
-        "mnemonic": "Forty for Five spares the mind above Sixty; purulent phlegm buys antibiotics; reconcile on the way out.",
+        "mnemonic": "40 mg/day for 5 days. Above 60, fear delirium.",
         "page": "1236, 1260–1261",
         "groups": [
           {
             "title": "",
             "items": [
-              "Antibiotics follow sputum purulence or volume; cover resistant organisms after nursing-home or recent facility stays; discharge with pharmacist reconciliation and a rehabilitation referral."
+              "Give antibiotics when sputum purulence or volume has increased. Cover resistant organisms after a nursing-home or recent facility stay. At discharge, have a pharmacist reconcile the medicines and refer to rehabilitation."
             ]
           }
         ],
@@ -18885,7 +18885,7 @@
           {
             "title": "",
             "items": [
-              "Trap: Hazzard's table prints 2 or fewer stools weekly over 12 weeks in 12 months, whereas Rome IV and V use under 3 spontaneous stools weekly over 3 months, with onset at least 6 months earlier."
+              "The exam follows the book: 2 or fewer stools a week, for at least 12 weeks in the last 12 months. Rome V counts fewer than three spontaneous stools a week over the last 3 months, with onset at least 6 months before the diagnosis."
             ]
           }
         ],
@@ -18920,7 +18920,7 @@
             ]
           }
         ],
-        "mnemonic": "Dysmotility means Dilated and Dulled; Dyssynergia means Door clamped shut."
+        "mnemonic": "Dysmotility means dilated and dulled. Dyssynergia means the door is clamped shut."
       },
       {
         "title": "Constipation drugs and diseases",
@@ -18972,7 +18972,7 @@
             ]
           }
         ],
-        "mnemonic": "Overflow means Overfull: watery leakage in dementia hides impaction—examine rectally first."
+        "mnemonic": "Overflow means overfull. Watery leakage in dementia? Check the rectum first."
       },
       {
         "title": "Ogilvie and colonic emergencies",
@@ -19004,13 +19004,13 @@
           {
             "title": "",
             "items": [
-              "Sequence: nothing by mouth, flatus tube and potassium plus magnesium correction, then neostigmine after excluding mechanical obstruction if no relative contraindication (recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer, beta-blockers) applies, then endoscopic decompression, then polyethylene glycol against recurrence.",
+              "Start with nothing by mouth, a flatus tube, and correction of potassium and magnesium. Next comes neostigmine if there is no mechanical obstruction and no relative contraindication: recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer or beta-blockers. Endoscopic decompression follows. Polyethylene glycol then reduces recurrence.",
               "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension.",
-              "Trap: air in the rectum implies that nothing blocks the colon, so think pseudo-obstruction and correct potassium and magnesium first; stool on the film suggests impaction, a bent inner tube volvulus."
+              "Trap: air in the rectum implies that nothing blocks the colon. Think pseudo-obstruction, and correct potassium and magnesium first. Stool on the film suggests impaction. A bent inner tube suggests volvulus."
             ]
           }
         ],
-        "mnemonic": "Ten is Tension, Twelve is Tear: give neostigmine for Ogilvie, never Mestinon."
+        "mnemonic": "Ten is tension, twelve is tear. For Ogilvie give neostigmine, never Mestinon."
       },
       {
         "title": "Constipation bedside workup",
@@ -19092,11 +19092,11 @@
           {
             "title": "",
             "items": [
-              "Ambulant: psyllium, then bedtime senna, then lactulose or sorbitol 15 milliliters; high-risk (bedridden, neurologic disease, prior impaction): senna plus 30 milliliters from the start, adding polyethylene glycol (PEG) if needed."
+              "Ambulant patients get psyllium, then bedtime senna, then lactulose or sorbitol 15 milliliters. High-risk patients (bedridden, neurologic disease, prior impaction) get senna plus 30 milliliters of either from the start, adding polyethylene glycol (PEG) if needed."
             ]
           }
         ],
-        "mnemonic": "Oil before oral when blocked; close toilet clears fast, stairs go slow, outlet gets suppositories."
+        "mnemonic": "Blocked colon? Oil enemas first. Stairs to the toilet? Clear out slowly."
       }
     ],
     "88s": [
@@ -21369,7 +21369,7 @@
       },
       {
         "title": "Amiodarone and thyroid drugs",
-        "mnemonic": "Amiodarone Burns (steroids) or Builds (methimazole), while critical illness drops triiodothyronine first.",
+        "mnemonic": "Amiodarone burns (steroids) or builds (methimazole). Critical illness drops T3 first.",
         "page": "1547–1548",
         "groups": [
           {
@@ -21475,13 +21475,13 @@
       },
       {
         "title": "Myxedema coma and subclinical hypothyroidism",
-        "mnemonic": "Myxedema needs no coma: Steroids first, Skip sedatives — and mild subclinical hypothyroidism waits.",
+        "mnemonic": "Myxedema needs no coma: steroids first, no sedatives. Mild subclinical hypothyroidism waits.",
         "page": "1552–1554",
         "groups": [
           {
             "title": "",
             "items": [
-              "Myxedema coma causes hypothermia, bradycardia, and hypoventilation (altered mental status is common; coma is not required), and may also present with hyponatremia, hypoglycemia, and high creatine kinase, so especially avoid sedatives.",
+              "Myxedema coma causes hypothermia, bradycardia, and hypoventilation (altered mental status is common; coma is not required), and may also present with hyponatremia, hypoglycemia, and high creatine kinase. Drug metabolism is slowed, so avoid sedatives in particular.",
               "Draw serum cortisol first and give intravenous hydrocortisone before levothyroxine; generally discourage triiodothyronine (T3).",
               "In subclinical hypothyroidism past age 65, confirm persistence, then treat at TSH 10 mU/L or higher (25 to 50 micrograms daily), consider at 7.0 to 9.9, and monitor annually below 7."
             ]
@@ -21504,7 +21504,7 @@
       },
       {
         "title": "Thyroid nodules and cancer",
-        "mnemonic": "Hot skips the needle; Medullary misses iodine, Anaplastic races the clock, Lymphoma skips the knife.",
+        "mnemonic": "Hot skips the needle. Medullary misses iodine, anaplastic races the clock, lymphoma skips the knife.",
         "page": "1555–1556",
         "groups": [
           {
@@ -22299,7 +22299,7 @@
     "102s": [
       {
         "title": "Low back pain burden and duration classes",
-        "mnemonic": "Four weeks Acute, Twelve Subacute, Three months Chronic — Nonspecific only after Serious is Excluded.",
+        "mnemonic": "Acute under 4 weeks, chronic over 3 months. Call it nonspecific only after excluding serious causes.",
         "page": "1629–1630",
         "groups": [
           {
@@ -22314,7 +22314,7 @@
       },
       {
         "title": "Visceral mimics, spinal tumors, and infections",
-        "mnemonic": "Night = Neoplasm (>4 wk); No-rest = Infection (Whole-Spine MRI + 2 Cultures); Normal Spine = Look Visceral.",
+        "mnemonic": "Worse at night: think tumor. Rest does not help: think infection.",
         "page": "1630–1631",
         "groups": [
           {
@@ -22337,7 +22337,7 @@
       },
       {
         "title": "Vertebral and sacral fragility fractures",
-        "mnemonic": "Four-to-Six weeks Fades both Fractures; New Weakness or Clonus = Retropulsed Emergency.",
+        "mnemonic": "Both fractures fade in 4 to 6 weeks. New weakness or clonus is an emergency.",
         "page": "1631, 1635",
         "groups": [
           {
@@ -22352,7 +22352,7 @@
       },
       {
         "title": "Lumbar spinal stenosis and claudication",
-        "mnemonic": "Stenosis: Extend Squeezes, Flex Frees — Bicycle eases Back, Stand-Still eases Vessels.",
+        "mnemonic": "Stenosis hurts on extension and eases on flexion. Vascular pain eases on standing still.",
         "page": "1632, 1636",
         "groups": [
           {
@@ -22394,7 +22394,7 @@
       },
       {
         "title": "Mechanical back pain and hyperostosis",
-        "mnemonic": "Lie-to-Sit = Lumbar Mechanical; DISH Flows across Four contiguous bodies and Spares the Discs.",
+        "mnemonic": "Pain from lying to sitting is mechanical. DISH flows over four vertebrae, sparing discs.",
         "page": "1633, 1639",
         "groups": [
           {
@@ -22409,7 +22409,7 @@
       },
       {
         "title": "History, hip versus spine exam, and nerve roots",
-        "mnemonic": "Groin-Limp-Internal Rotation = Hip (20° In, 40° Abduct, 60° Out, >100° Flex); Normal Exam + Severe Pain = Hunt Tumor.",
+        "mnemonic": "Groin pain, limp, stiff internal rotation: hip. Severe pain, normal exam: hunt for tumor.",
         "page": "1633–1635",
         "groups": [
           {
@@ -22431,7 +22431,7 @@
       },
       {
         "title": "Red flags and spine imaging pitfalls",
-        "mnemonic": "Six Weeks and Steroids earn the Scan — Pain-Free Spines still Flunk MRI (93% over 60, 100% over 65).",
+        "mnemonic": "Over 6 weeks or steroid use earns a scan. Pain-free old spines still flunk MRI.",
         "page": "1631, 1635–1637",
         "groups": [
           {
@@ -22463,13 +22463,13 @@
       },
       {
         "title": "Rehabilitation, fracture care, and drug cautions",
-        "mnemonic": "Move, Don't Bed-Rest or Brace — Skip Routine Cement, Opioids, and Relaxants.",
+        "mnemonic": "Keep moving, with no bed rest or long bracing. Skip routine cement.",
         "page": "1637–1638, 1640",
         "groups": [
           {
             "title": "",
             "items": [
-              "Avoid complete bed rest and long-term bracing; the book allows opioids, a tricyclic or an anticonvulsant with caution, whereas the World Health Organization now advises against them, and against muscle relaxants, as routine care for chronic primary low back pain; routine vertebroplasty brings little pain relief."
+              "Avoid complete bed rest and long-term bracing. The book allows opioids, a tricyclic or an anticonvulsant with caution. The World Health Organization now advises against them, and against muscle relaxants, as routine care for chronic primary low back pain. Routine vertebroplasty brings little pain relief."
             ]
           }
         ],
@@ -22478,7 +22478,7 @@
       },
       {
         "title": "Stenosis surgery and therapeutic alliance",
-        "mnemonic": "Steroid Shots Stall; Surgery Shines 3 mo–2 yr (Good Health + Low Heart Risk); Five Pillars seal Alliance.",
+        "mnemonic": "Epidural steroids add little. Surgery helps most when health is good.",
         "page": "1638–1641",
         "groups": [
           {
@@ -23226,13 +23226,13 @@
     "106s": [
       {
         "title": "UTI syndrome definitions",
-        "mnemonic": "Simple stays, Complicated climbs — ASB: Voided 10⁵, Catheter 10².",
+        "mnemonic": "Simple cystitis stays in the bladder. Complicated infection climbs.",
         "page": "1699–1701, 1707",
         "groups": [
           {
             "title": "",
             "items": [
-              "Simple stays: acute simple cystitis stays in the bladder. Complicated climbs: fever, rigors, flank pain or pyelonephritis mean infection beyond the bladder, sometimes without cystitis symptoms."
+              "Acute simple cystitis stays in the bladder. Fever, rigors, flank pain or pyelonephritis mean that the infection has gone beyond it. Sometimes there are no cystitis symptoms at all."
             ]
           }
         ],
@@ -23253,7 +23253,7 @@
       },
       {
         "title": "UTI epidemiology",
-        "mnemonic": "Bacteriuria Balloons with Age and Tubes, yet 30% Clears clean.",
+        "mnemonic": "Bacteriuria grows with age and tubes, yet almost 30% clears by itself.",
         "page": "1700–1701",
         "groups": [
           {
@@ -23268,14 +23268,14 @@
       },
       {
         "title": "UTI risk factors",
-        "mnemonic": "Flush defends, Staphylococcus hints Blood — Prior quadruples, Residual fails.",
+        "mnemonic": "Flushing defends the bladder. Staphylococcus in the urine hints at the blood.",
         "page": "1701–1702",
         "groups": [
           {
             "title": "",
             "items": [
-              "Flush defends: voiding is the main defense; Staphylococcus hints blood: the rare hematogenous route.",
-              "Prior quadruples: a premenopausal UTI raised postmenopausal risk about fourfold (odds ratio 4.20); diabetes is the strongest comorbidity (odds ratio 2.78). Residual fails: postvoid residual does not consistently predict UTI."
+              "Emptying the bladder is the main defense, because it flushes germs out. Staphylococcus aureus without a catheter suggests the rare spread from the blood.",
+              "One infection before menopause raised the risk afterward about fourfold (odds ratio 4.20). Diabetes is the strongest comorbidity (odds ratio 2.78). A high postvoid residual does not consistently predict infection."
             ]
           }
         ],
@@ -23291,7 +23291,7 @@
       },
       {
         "title": "Asymptomatic bacteriuria",
-        "mnemonic": "Screen none, treat none — unless a urologic scope breaks mucosa.",
+        "mnemonic": "Screen none and treat none, unless a scope will injure the mucosa.",
         "page": "1702–1703, 1707–1708",
         "groups": [
           {
@@ -23329,14 +23329,14 @@
       },
       {
         "title": "Community UTI assessment",
-        "mnemonic": "Local signs = Prompt treat, Vague decline = Hydrate and Wait a week.",
+        "mnemonic": "Local signs: treat now. Vague decline: give fluids, and wait up to a week.",
         "page": "1703–1705",
         "groups": [
           {
             "title": "",
             "items": [
-              "Local signs, prompt treat: new urinary symptoms in a cognitively intact patient get urinalysis, culture and antibiotics.",
-              "Vague decline, hydrate and wait: without warning signs (fever, rigors, acute delirium, unstable vitals), give fluids and review drugs before any urine test."
+              "New urinary symptoms in a cognitively intact patient call for urinalysis, culture and antibiotics.",
+              "With vague decline and no warning signs (fever, rigors, acute delirium, unstable vitals), give fluids and review the drugs before any urine test."
             ]
           }
         ],
@@ -23352,7 +23352,7 @@
       },
       {
         "title": "LTC UTI criteria",
-        "mnemonic": "McGeer Monitors, Loeb Launches — Behavior, Falls, or Smelly urine don't test.",
+        "mnemonic": "McGeer monitors, Loeb launches. Falls and smelly urine need no test.",
         "page": "1705–1707",
         "groups": [
           {
@@ -23379,13 +23379,13 @@
       },
       {
         "title": "CAUTI diagnosis thresholds",
-        "mnemonic": "Cloudy colonizes — Catheter infection clocks 48 hours, swaps past 2 weeks.",
+        "mnemonic": "Cloudy urine proves nothing. The catheter still counts for 48 hours after it is out.",
         "page": "1700, 1704, 1707–1708",
         "groups": [
           {
             "title": "",
             "items": [
-              "Cloudy colonizes: odor or cloudiness cannot separate colonization from infection; catheterized patients often present only with fever (33%) or mental-status change (13%). A surgical drain is not a catheter."
+              "Odor or cloudiness cannot separate colonization from infection. Older patients with a catheter often present only with fever (33%) or a change in mental status (13%). A surgical drain does not count as a catheter."
             ]
           }
         ],
@@ -23401,14 +23401,14 @@
       },
       {
         "title": "UTI microbiology",
-        "mnemonic": "Escherichia coli crowns all — Mixed means Mess, Urinary Staphylococcus hints Blood.",
+        "mnemonic": "Escherichia coli rules. Mixed growth means a contaminated sample.",
         "page": "1702, 1707",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mixed means mess: over 95% of uncomplicated UTIs grow one organism, so mixed skin flora suggests contamination.",
-              "Urinary Staphylococcus hints blood: Staphylococcus aureus, including methicillin-resistant strains (MRSA), in urine suggests staphylococcal bacteremia."
+              "Over 95% of uncomplicated infections are due to a single organism. Skin flora, especially several species together, usually means contamination.",
+              "Staphylococcus aureus in the urine should make you think of bacteremia, also when it is methicillin-resistant (MRSA)."
             ]
           }
         ],
@@ -23424,13 +23424,13 @@
       },
       {
         "title": "Simple cystitis treatment",
-        "mnemonic": "30 bars Nitrofurantoin, 20% bars Sulfa — Fluoroquinolones stay benched.",
+        "mnemonic": "Clearance under 30: no nitrofurantoin. Resistance over 20%: no sulfa.",
         "page": "1708–1711",
         "groups": [
           {
             "title": "",
             "items": [
-              "30 bars nitrofurantoin (creatinine clearance below 30 mL/min); 20% bars sulfa (local resistance above 20%); fluoroquinolones stay benched as second-line.",
+              "Avoid nitrofurantoin when creatinine clearance is below 30 mL/min. Avoid trimethoprim-sulfamethoxazole as a first guess where local resistance exceeds 20%. Fluoroquinolones stay second-line.",
               "Under 7 days suffices for simple cystitis; complicating factors or older men need 7 days if improving within 72 hours, 10–14 days if delayed."
             ]
           }
@@ -23457,13 +23457,13 @@
       },
       {
         "title": "Pyelonephritis and complicated UTI",
-        "mnemonic": "Bladder drugs stay Below — Past 10%, Parenteral precedes pills.",
+        "mnemonic": "Bladder drugs do not reach the kidney. Over 10% resistance, inject first.",
         "page": "1709–1712",
         "groups": [
           {
             "title": "",
             "items": [
-              "Bladder drugs stay below: nitrofurantoin and fosfomycin do not reach the kidney. Past 10%, parenteral precedes pills: one long-acting parenteral dose (ceftriaxone or ertapenem) first where fluoroquinolone resistance exceeds 10%, and before any other empirical oral drug.",
+              "Nitrofurantoin and fosfomycin do not penetrate the kidney well enough for complicated infection. Where fluoroquinolone resistance exceeds 10%, first give a long-acting parenteral dose (ceftriaxone or ertapenem). Do the same before any other empirical oral drug.",
               "Admit for persistent vomiting, suspected sepsis, uncertain diagnosis, obstruction or significant frailty."
             ]
           }
@@ -23480,13 +23480,13 @@
       },
       {
         "title": "LTC UTI treatment",
-        "mnemonic": "Warning signs work up, Falls watch — Sulfa halves Warfarin.",
+        "mnemonic": "Falls alone: watch. Sulfa halves the warfarin dose.",
         "page": "1711–1712",
         "groups": [
           {
             "title": "",
             "items": [
-              "Warning signs work up: fever, hypothermia, hypotension, hyperglycemia or clear-cut delirium. Falls watch: falls, anorexia or functional decline without urinary criteria get active monitoring, not antibiotics.",
+              "Look for infection with fever, hypothermia, hypotension, hyperglycemia or clear-cut delirium. Falls, anorexia or functional decline without urinary signs get active monitoring, not antibiotics.",
               "Sulfa halves warfarin: trimethoprim-sulfamethoxazole usually needs at least a 50% warfarin cut for the whole course."
             ]
           }
@@ -23503,13 +23503,13 @@
       },
       {
         "title": "Recurrent UTI prevention",
-        "mnemonic": "Local estrogen shields, Long antibiotics backfire — Methenamine matches, D-mannose misses.",
+        "mnemonic": "Vaginal estrogen protects, and long antibiotics backfire.",
         "page": "1713–1714",
         "groups": [
           {
             "title": "",
             "items": [
-              "Local estrogen shields: topical vaginal estrogen reduces recurrences after menopause.",
+              "Topical vaginal estrogen reduces recurrences after menopause.",
               "Long antibiotics backfire: 30 days or more of prophylaxis brought more admissions, resistance and Clostridioides difficile in one cohort. Exam: too little evidence for methenamine or D-mannose; now: methenamine matched low-dose antibiotics in women and D-mannose missed."
             ]
           }
@@ -23519,13 +23519,13 @@
       },
       {
         "title": "CAUTI prevention",
-        "mnemonic": "Best catheter is None — Small, Closed, Low, Never swap by the Calendar.",
+        "mnemonic": "The best catheter is none. The next best is small, closed and low.",
         "page": "1714",
         "groups": [
           {
             "title": "",
             "items": [
-              "Best catheter is none: avoid it and remove it early. Small, closed, low: smallest catheter, closed system, bag below the bladder. Never swap by the calendar: change only for infection, obstruction or a breached system."
+              "Avoid the catheter, and take it out as soon as you can. Use the smallest catheter, keep the system closed, and hang the bag below the bladder. Change it for infection, obstruction or a broken system, not by the calendar."
             ]
           }
         ],
@@ -23534,14 +23534,14 @@
       },
       {
         "title": "UTI stewardship and hospice",
-        "mnemonic": "Fourfold Resistance for a Year — Seven-Four Stewards, Goals guide Hospice.",
+        "mnemonic": "An antibiotic today breeds resistance for up to a year.",
         "page": "1715–1717",
         "groups": [
           {
             "title": "",
             "items": [
-              "Fourfold resistance for a year: a UTI antibiotic makes a resistant organism over four times more likely at 1 month, lasting up to 12 months.",
-              "Seven-four stewards: 7 core elements for hospitals and nursing homes, 4 for outpatients. Goals guide hospice: hospice alone does not bar work-up."
+              "Someone treated for a urinary infection is over four times more likely to develop a resistant organism within 1 month. The resistance lasts up to 12 months in many patients.",
+              "Antibiotic stewardship has seven core elements for hospitals and nursing homes. Outpatient care has four. Hospice alone is no reason to refuse a work-up. If the goal is comfort, treating the symptoms may be enough."
             ]
           }
         ],
