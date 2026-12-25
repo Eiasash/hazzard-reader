@@ -181,7 +181,7 @@ In the right ventricle, myocyte loss lowers mass, while stiffer pulmonary arteri
 Evaluate echocardiography, ECG, and exercise responses against age-expected norms (p. 1120–1124)
 Is there a regional wall-motion abnormality, pseudonormal or restrictive filling, or a thin, very mobile atrial septum?
 yes: Treat it as disease, and look for coronary disease, for heart failure, or for an atrial septal aneurysm and a PFO with agitated saline
-no: It can be normal aging: delayed relaxation, an S4 past age 75, trivial or mild central regurgitation, benign APBs, or PVCs only on exercise. In exercise the LVEF stays flat in men and falls slightly in women
+no: It can be normal aging: delayed relaxation, an S4 past age 75, trivial or mild central regurgitation, benign APBs, or isolated PVCs during exercise. In exercise the LVEF stays flat in men and falls slightly in women
 ```
 
 ### Homeostenosis and clinical vulnerability

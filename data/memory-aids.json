@@ -2669,7 +2669,7 @@
       },
       {
         "title": "ED delirium screening",
-        "mnemonic": "In the 4AT, clearly abnormal alertness alone scores 4. Drowsy means eye contact for over 10 seconds.",
+        "mnemonic": "In the 4AT, clearly abnormal alertness alone scores 4. On the RASS, drowsy means eye contact for over 10 seconds.",
         "page": "210–211",
         "groups": [
           {
@@ -2706,7 +2706,7 @@
             "items": [
               "Abbreviated Mental Test-4 (AMT4) asks age, birthday, place, and year—never name; used in 4AT, dementia, and abuse screens, not depression.",
               "When delirium is excluded, about 31% of ED patients over 65 still give concern for dementia. On the caregiver's questionnaire, a score of 2 or more means a high risk of dementia. This questionnaire, the caregiver Alzheimer's Disease-8 (cAD8), works at every level of education, while the AMT4 and the Ottawa 3DY often miss dementia in highly educated people.",
-              "A positive screen is not a diagnosis, and it probably does not call for an automatic admission. Check that the patient understands the discharge instructions, the drugs and the follow-up."
+              "A positive screen is not a diagnosis, and it probably does not call for an automatic admission. Adapt the discharge to a patient who may have cognitive trouble. Check that the patient understands the discharge instructions, the drugs and the follow-up."
             ]
           }
         ],
@@ -8741,8 +8741,8 @@
           {
             "title": "",
             "items": [
-              "Syncope is a brief loss of consciousness from low brain blood flow, with full, spontaneous recovery. Older adults often have no warning and no memory of it. Standing pools 500 to 1,000 milliliters of blood in the legs and gut. The older heart answers sympathetic drive less, because beta-receptor signaling is faulty. A postural rise in heart rate therefore does not reliably show low volume.",
-              "In long-standing hypertension the autoregulation of the brain is set to a higher pressure, so even a modest fall can cause ischemic symptoms. Even so, long-term treatment of hypertension may lower the risk of orthostatic hypotension."
+              "Syncope is a brief loss of consciousness from low brain blood flow, with full, spontaneous recovery. Older adults often have no warning and no memory of it. Standing pools 500 to 1,000 milliliters of blood in the legs and gut. The older heart answers sympathetic drive less, because beta-receptor signaling is faulty. The baroreflex is weaker too. A postural rise in heart rate therefore does not reliably show low volume.",
+              "In long-standing hypertension the autoregulation of the brain is set to a higher pressure, so a sudden fall can cause ischemic symptoms even when the pressure is still normal. Even so, long-term treatment of hypertension may lower the risk of orthostatic hypotension."
             ]
           }
         ],
@@ -8855,7 +8855,7 @@
           {
             "title": "",
             "items": [
-              "First review the drugs and stop the culprit. Sleeping with the head raised by 30 to 45 degrees helps in orthostatic hypotension. Be careful with it in frail patients. Keep drugs for severe orthostatic or postprandial hypotension.",
+              "First review the drugs, and stop the culprit, change it or lower its dose. Sleeping with the head raised by 30 to 45 degrees helps in orthostatic hypotension. Be careful with it in frail patients. Keep drugs for severe orthostatic or postprandial hypotension.",
               "Replace walking bifocals with separate glasses, avoid prolonged vestibular suppressants, and use supervised vestibular rehabilitation and Epley repositioning (no postural restriction afterwards in current practice)."
             ]
           }
@@ -15409,7 +15409,7 @@
       },
       {
         "title": "Chamber geometry, left atrium, and sigmoid septum",
-        "mnemonic": "The heart's cavity shrinks while its mass stays. A sigmoid septum can mimic hypertrophic cardiomyopathy.",
+        "mnemonic": "The left ventricular cavity shrinks while its mass stays. A sigmoid septum can mimic hypertrophic cardiomyopathy.",
         "page": "1118–1119, 1121",
         "groups": [
           {
@@ -16314,7 +16314,7 @@
           {
             "title": "",
             "items": [
-              "Beta-blockers and calcium channel blockers slow the AV node, so they can cause conduction disturbances, above all at higher doses.",
+              "Beta-blockers and non-dihydropyridine calcium channel blockers slow the AV node. So they can cause conduction disturbances, above all at higher doses.",
               "In heart failure or with a low ejection fraction, choose amiodarone or dofetilide for rhythm control. Dronedarone and the class Ic drugs are contraindicated there.",
               "Digoxin leaves the body mainly through the kidney. If kidney function worsens, for example after a heart failure admission, stop it for now and restart it at a lower dose.",
               "Trap: neither AV-node ablation nor catheter ablation changes the anticoagulation decision."
@@ -22653,7 +22653,7 @@
       },
       {
         "title": "Gabapentinoids and tramadol",
-        "mnemonic": "Start gabapentinoids low. Reduce gabapentin below a creatinine clearance of 60.",
+        "mnemonic": "Start gabapentinoids low. Lower the dose of both below a creatinine clearance of 60.",
         "page": "1649, 1653",
         "groups": [
           {
@@ -22670,7 +22670,7 @@
       },
       {
         "title": "Fibromyalgia nonpharmacologic management",
-        "mnemonic": "Keep moving through flares. Aim for at least 30% less pain.",
+        "mnemonic": "In a flare, do less, but do not stop. Aim for at least 30% less pain.",
         "page": "1649, 1652–1655",
         "groups": [
           {
@@ -22712,7 +22712,7 @@
           {
             "title": "",
             "items": [
-              "Examine the side without pain first, and check how the skin glides. Then sweep across the fibers for taut bands and tender nodules.",
+              "Examine the side without pain first, and check whether the skin glides less over the painful part. Then sweep across the fibers for taut bands and tender nodules.",
               "The diagnosis needs a taut band, a tender nodule and pain that the patient recognizes, with a painful limit to stretching. A jump sign or a local twitch supports it.",
               "An active trigger point hurts by itself, and a latent trigger point hurts only when it is pressed. Ultrasound and electromyography are not used routinely for the diagnosis."
             ]
@@ -22731,7 +22731,7 @@
             "title": "",
             "items": [
               "Trigger points in the piriformis or gluteus minimus mimic sciatica without a true radiculopathy. The tensor fasciae latae causes lateral thigh pain that mimics trochanteric bursitis.",
-              "Cervicogenic headache is usually unilateral and does not pulsate. It runs from the neck to the head, and neck extension triggers it. The trapezius and the levator scapulae send pain to the neck and shoulder.",
+              "Cervicogenic headache is usually unilateral and does not pulsate. It runs from the neck to the head, and neck extension triggers it. The trapezius and the levator scapulae send pain to the neck and shoulder. The upper trapezius can send it up the neck to the mastoid.",
               "Paraspinal myofascial pain often goes with spondylosis, and a vertebral compression fracture can start it. After zoster, taut muscle bands can trap a spinal nerve, and the pain then keeps itself going. Latent trigger points have been associated with dizziness or tinnitus."
             ]
           }
