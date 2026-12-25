@@ -21539,8 +21539,7 @@
           {
             "title": "",
             "items": [
-              "Discordant tests: repeat the one above the cutoff (2021 exam: A1C 6.2% with nonfasting glucose 184 mg/dL = prediabetes; order a fasting glucose or glucose tolerance test).",
-              "A1C finds the fewest older diabetics and reads falsely low when red cells die early (blood loss, hemolysis, hemoglobinopathy, severe liver or kidney disease): test glucose instead.",
+              "A1C finds the fewest older people with diabetes. It reads falsely low when red cells die early, as with blood loss, hemolysis, hemoglobinopathy or severe liver or kidney disease; test glucose instead.",
               "Fasting glucose misses isolated post-load hyperglycemia: add a 2-hour test in prediabetes."
             ]
           }
@@ -21568,8 +21567,8 @@
           {
             "title": "",
             "items": [
-              "Aging trap (2024, 2026 exams): fasting glucose rises only slightly; the hallmark is slow return after a glucose load. Insulin stays at young-adult levels instead of rising, and fat plus inactivity explain most of the resistance.",
-              "Prevention (2024, 2025 exams): lifestyle beat metformin after 60; metformin worked better in younger adults."
+              "Exam trap: fasting glucose rises only slightly with age. The hallmark is a slow return to normal after a glucose load. Insulin stays at the level of young adults instead of rising against the resistance. Central body fat explains much of that resistance.",
+              "Metformin worked better in younger adults."
             ]
           }
         ],
@@ -21607,8 +21606,8 @@
             "title": "",
             "items": [
               "Onset is unknown, so look for complications at diagnosis: ophthalmologist dilated exam, 128-Hz tuning fork and 10-g monofilament, supine and upright blood pressure, urine albumin.",
-              "Albuminuria is prognostic and tracks treatment response; confirm it in 2 of 3 samples over 3–6 months (2024 exam).",
-              "Executive (frontal) dysfunction is the typical cognitive hit (2024 exam); Hazzard screens cognition at diagnosis, yearly if borderline, every 2–3 years if normal (2026 exam).",
+              "Albuminuria shows the prognosis and the response to treatment. Confirm it in two of three samples over 3 to 6 months.",
+              "Executive (frontal) dysfunction is the typical cognitive damage.",
               "Atypical presentations: falls, incontinence, fatigue, confusion."
             ]
           }
@@ -21646,10 +21645,9 @@
           {
             "title": "",
             "items": [
-              "Good = 0–2 other illnesses, no ADL and at most 1 instrumental ADL impairment; Intermediate = 3+ illnesses, mild cognitive impairment or early dementia, or 2+ instrumental ADL impairments; Poor = any one criterion is enough.",
-              "The floor applies only with insulin, a sulfonylurea or a glinide (2026 exam: nursing-home resident at A1C 8.1% on empagliflozin = continue).",
-              "Above A1C 8.5% (average glucose about 200 mg/dL): glycosuria, dehydration, crisis, poor wound healing.",
-              "Exam editions (ADA 2020–2022): healthy older adults A1C under 7.5%, blood pressure under 140/90."
+              "Good health allows up to 2 other illnesses, no impaired activity of daily living and at most 1 impaired instrumental activity. Intermediate health means 3 or more illnesses, mild cognitive impairment or early dementia, or 2 or more impaired instrumental activities. For poor health any one criterion is enough.",
+              "The floor applies only with insulin, a sulfonylurea or a glinide. A nursing-home resident on empagliflozin has no floor.",
+              "An A1C of 8.5% is an average glucose of about 200 mg/dL. Above it come glycosuria, dehydration, hyperglycemic crisis and poor wound healing."
             ]
           }
         ],
@@ -21696,11 +21694,11 @@
           {
             "title": "",
             "items": [
-              "Aspirin 75–162 mg for secondary prevention after weighing bleeding; for primary prevention it is controversial.",
-              "Nephropathy: angiotensin-converting enzyme inhibitor or receptor blocker first for hypertension.",
-              "Neuropathy: third-nerve palsy with diplopia and ptosis (2025 exam); autonomic signs are resting tachycardia, silent ischemia and bladder dysfunction with incontinence (2026 exam).",
-              "Macular edema: intravitreal anti-vascular endothelial growth factor injections have largely replaced laser.",
-              "Neuropathic pain, Hazzard first line: pregabalin, gabapentin, duloxetine."
+              "Aspirin 75–162 mg is for secondary prevention, after weighing the bleeding risk. For primary prevention it is controversial.",
+              "In nephropathy, the first drug for hypertension is an angiotensin-converting enzyme (ACE) inhibitor or an angiotensin receptor blocker.",
+              "Focal neuropathy often hits the third nerve, with diplopia and ptosis. Autonomic neuropathy shows as resting tachycardia, silent ischemia or bladder dysfunction with incontinence.",
+              "In macular edema, anti-VEGF injections into the eye have largely replaced laser.",
+              "For neuropathic pain, start with pregabalin, gabapentin or duloxetine."
             ]
           }
         ],
@@ -21732,10 +21730,10 @@
           {
             "title": "",
             "items": [
-              "A1C and mortality form a U: lowest risk between 6% and 9%; check A1C at least twice yearly at goal.",
+              "The risk of death is lowest with an A1C between 6% and 9%, and higher on both sides. At goal, check A1C at least two times a year.",
               "Before home glucose testing, check hand arthritis, vision and cognition.",
-              "No calorie restriction in frail, catabolic or poor-health adults, nor at normal weight without central fat; vitamins, zinc and chromium show no convincing benefit.",
-              "Longer low-intensity exercise may still improve glucose tolerance; stress-test before vigorous programs."
+              "Do not restrict calories in a frail, catabolic or ill older patient, or one of normal weight without central fat. Vitamins, zinc and chromium bring no convincing benefit.",
+              "Light exercise helps too, when it is longer or more frequent. Do a stress test before a demanding program."
             ]
           }
         ],
@@ -21758,9 +21756,9 @@
             "title": "",
             "items": [
               "Lows come from insulin, sulfonylureas and glinides; the other classes rarely cause them alone.",
-              "Avoid glyburide (long half-life); no sulfonylurea in kidney or liver failure; thiazide plus sulfonylurea risks hyponatremia; never repaglinide with gemfibrozil; no thiazolidinedione in heart failure.",
-              "Linagliptin is the dipeptidyl peptidase-4 inhibitor with no renal dose change; glucagon-like peptide-1 agonists and SGLT-2 inhibitors carry heart and kidney benefit (2023, 2024 exams).",
-              "Postoperative confusion on an SGLT-2 inhibitor: think drug-related ketoacidosis (2020 exam).",
+              "Avoid glyburide, because its long half-life brings more lows. No sulfonylurea is safe in renal or liver failure, because the liver and the kidney clear it. With a thiazide it can cause hyponatremia. Never combine repaglinide with gemfibrozil. Give no thiazolidinedione in heart failure.",
+              "Of the gliptins, linagliptin needs no dose change in kidney disease. SGLT-2 inhibitors and three GLP-1 agonists (liraglutide, semaglutide, dulaglutide) prevent cardiovascular events. The first group also slows kidney disease.",
+              "Surgery can bring on ketoacidosis in a patient on empagliflozin or dapagliflozin, so think of it in postoperative confusion.",
               "Symptomatic hyperglycemia in dementia: start once-daily basal insulin; age or dementia is no reason to withhold it (2023 exam).",
               "Simplifying mealtime insulin in older patients with type 2 diabetes: at 10 units a dose or less, stop it and add a noninsulin agent. Above 10 units a dose, cut the dose by 50% and add a noninsulin agent."
             ]
@@ -21808,17 +21806,17 @@
         ]
       },
       {
-        "title": "Hyperglycemic crises and hospice",
+        "title": "Glucose emergencies and the end of life",
         "mnemonic": "Hyperosmolar coma is high and dry, without ketones. Salt and water come first.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Aging raises hypoglycemia risk: blunted beta-adrenergic, glucagon and growth-hormone responses, slower renal insulin clearance, poor vision, cognition and dexterity (2021, 2023, 2025 exams).",
-              "Threshold shift: chronic highs make lows felt at 80–100 mg/dL; repeated lows cause unawareness.",
-              "Hyperosmolar state (2023, 2026 exams): severe dehydration and kidney injury, no ketoacidosis; fluids and sodium first, then insulin and the precipitant.",
-              "Nursing home: A1C 8% to 9% linked to better survival; give short-acting insulin right after meals.",
-              "Trap (2025 exam): stopping drugs and glucose checks belongs to the final days, not to months of life."
+              "Older patients are prone to hypoglycemia because of autonomic impairment, less glucagon, kidney failure, and poor vision, cognition or dexterity. The kidney clears part of the insulin, so in renal insufficiency the dose often comes down.",
+              "After long hyperglycemia, symptoms of a low may start already at 80 to 100 mg/dL. Repeated lows do the opposite, and the patient no longer feels them.",
+              "The hyperosmolar state brings severe dehydration and renal insufficiency without ketoacidosis. Give fluids and sodium first, with insulin, and treat the cause.",
+              "In long-term care, residents with an A1C between 8% and 9% survive better. When intake is irregular, give short-acting insulin right after the meal.",
+              "Exam trap: stop the pills and the glucose checks only in the last days of life. With months to live, simplify the drugs and relax the diet."
             ]
           }
         ],
@@ -21865,7 +21863,7 @@
           {
             "title": "",
             "items": [
-              "Below 70 mg/dL, awake and swallowing safely: 15 g fast carbohydrate, recheck after 15 minutes, repeat if still low; impaired consciousness or swallowing: nothing by mouth, call emergency care.",
+              "A patient below 70 mg/dL who is awake and swallows safely gets 15 g of fast carbohydrate. Check again after 15 minutes. Repeat if it is still low. With impaired consciousness or swallowing, give nothing by mouth and call emergency care.",
               "Community follow-up: the nurse checks the feet and teaches foot care, the ophthalmologist examines the fundus, the dietitian spreads protein through the day and watches for muscle loss."
             ]
           }
