@@ -18,7 +18,7 @@ Barriers extend beyond formal trial eligibility. A Cancer and Aging Research Gro
 
 An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5-fluorouracil (5-FU) or capecitabine plus bevacizumab. It closed early from poor accrual. When age-specific data are lacking, weigh toxicity against comorbidity, function, and support, and **refer early to oncology**. Ask which trial patients resembled yours, what outcomes mattered, and what support enabled completion.
 
-> Current practice (not the book): perform geriatric assessment before chemotherapy at age 65 or older — ASCO geriatric oncology guideline. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
+> Current practice (not the book): the book weighs comorbidity, function and support; current guidance asks for a formal geriatric assessment at age 65 or older before any systemic cancer treatment, with care guided by the deficits found — ASCO geriatric oncology guideline. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a>; ASCO geriatric oncology guideline (Mohile et al., JCO 2018; updated Dale et al., JCO 2023); CARG (Hurria et al., JCO 2011); CRASH (Extermann et al., Cancer 2012)</p>
 

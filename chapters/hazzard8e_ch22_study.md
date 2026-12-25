@@ -391,7 +391,7 @@ Individualized HbA1c targets reflect health status and life expectancy. The curr
 - **Pre-prescribing regimen review:** Never add a drug without reviewing the full list for interactions, expired indications, and underuse. Perform annual reviews in vulnerable older adults.
 - **Physical restraints in delirium:** Avoid restraints, which risk injury, death, and worse agitation. Treat discomfort, reorient once only, hide unnecessary lines, involve family, and use continuous observation.
 
-<p class="section-sources">Sources: <a href="?chapter=22#p313">Hazzard pp. 313–315</a> (Figure 22-3), ADA Standards of Care in Diabetes (2027), Section 13, Table 13.2, AGS Choosing Wisely (2013–2014)</p>
+<p class="section-sources">Sources: <a href="?chapter=22#p313">Hazzard pp. 313–315</a> (Figure 22-3), ADA Standards of Care in Diabetes (2027), Section 13, Table 13.2, AGS Choosing Wisely (revised 2015)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2020</a></p>
 
 ## Book quirks
@@ -426,7 +426,7 @@ Individualized HbA1c targets reflect health status and life expectancy. The curr
 | ≥9 medications/day | Daily drug burden in nearly half of long-term care residents | — |
 | Weight loss | Stop appetite-suppressing drugs first; avoid megestrol and prefer hand feeding in advanced dementia | 2020 |
 
-<p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–315</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>, <a href="?chapter=61#p946">Ch. 61 p. 946</a>, <a href="?chapter=71#p1094">Ch. 71 p. 1094</a>, <a href="?chapter=85#p1323">Ch. 85 p. 1323</a>, <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; AGS Beers Criteria, 2023; AGS Choosing Wisely, 2014; Clozaril (clozapine) FDA prescribing information, 2025 (ANC neutropenia cutoffs); ADA Standards of Care in Diabetes, 2027 (Section 13)</p>
+<p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–315</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>, <a href="?chapter=61#p946">Ch. 61 p. 946</a>, <a href="?chapter=71#p1094">Ch. 71 p. 1094</a>, <a href="?chapter=85#p1323">Ch. 85 p. 1323</a>, <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; AGS Beers Criteria, 2023; AGS Choosing Wisely, revised 2015; Clozaril (clozapine) FDA prescribing information, 2025 (ANC neutropenia cutoffs); ADA Standards of Care in Diabetes, 2027 (Section 13)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6394b74a1a69f2de3bcda7b2,mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-6e143cb30a2a136307230c2d,mcq-95f642a729895dc17239d748,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-9ede49a4be37835024268ced,mcq-d9dad11b70ff02c71e9f53e4,mcq-89fe56c9f8817bf5df610ee7,mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1,mcq-96e73d093ad671f5ad7ae40e,mcq-6dd18e86c2b0884c947a0130">Asked 16x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context

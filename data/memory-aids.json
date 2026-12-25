@@ -4026,7 +4026,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp301, 312–315; Scott et al. 2015; Lee et al. 2021; ADA 2027; AGS Choosing Wisely 2013–2014",
+        "source": "Hazzard 8e, pp301, 312–315; Scott et al. 2015; Lee et al. 2021; ADA 2027; AGS Choosing Wisely, revised 2015",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -4957,7 +4957,7 @@
             "items": []
           }
         ],
-        "source": "Hazzard 8e, Table 27-4, p377, 380–381; Harrison 22e, pp. 3905–3908; Lee 1999; ESC noncardiac surgery guideline 2022; AHA/ACC 2024",
+        "source": "Hazzard 8e, Table 27-4, p377, 380–381; Harrison 22e, pp. 3905–3908; Lee 1999; ESC noncardiac surgery guideline 2022; AHA/ACC 2026",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -5146,7 +5146,7 @@
             "items": []
           }
         ],
-        "source": "Harrison 22e, pp. 944, 953, 3908; Hazzard 8e, p. 1522; Columbo 2018; AHA/ACC 2024; Jardiance label; Lavon 2022",
+        "source": "Harrison 22e, pp. 944, 953, 3908; Hazzard 8e, p. 1522; Columbo 2018; AHA/ACC 2026; Jardiance label; Lavon 2022",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -5212,7 +5212,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp384, 388–389; REGAIN 2021/2024; RAGA 2022; ASRA guidelines, 4th ed (2018) and 5th ed (2025).",
+        "source": "Hazzard 8e, pp384, 388–389; REGAIN 2021/2024; RAGA 2022; ASRA guidelines, 4th ed (2018) and 5th ed (2026).",
         "tested": [],
         "revisionGroup": "Choose and monitor anesthesia"
       },
@@ -5738,7 +5738,7 @@
             ]
           }
         ],
-        "source": "American Geriatrics Society (AGS), Choosing Wisely: Ten Things Physicians and Patients Should Question (Items 1–5 released Feb 21, 2013; Items 6–10 released Feb 27, 2014) — not from Hazzard",
+        "source": "American Geriatrics Society (AGS), Choosing Wisely: Ten Things Physicians and Patients Should Question (Items 1–5 released Feb 21, 2013; Items 6–10 released Feb 27, 2014; revised Apr 23, 2015) — not from Hazzard",
         "tested": [
           {
             "sitting": "2020",
@@ -6130,7 +6130,7 @@
             ]
           }
         ],
-        "source": "American Geriatrics Society (AGS) Choosing Wisely items 1 (2013) & 8 (2014); AGS Feeding Tubes in Advanced Dementia Position Statement (J Am Geriatr Soc 2014;62:1590–1593); Mitchell, N Engl J Med 2015; Davies 2021 Cochrane; ESPEN 2022. Israel Ministry of Health national panel on PEG in dying patients with dementia (decisions a–i).",
+        "source": "American Geriatrics Society (AGS) Choosing Wisely items 1 & 8 (revised 2015); AGS Feeding Tubes in Advanced Dementia Position Statement (J Am Geriatr Soc 2014;62:1590–1593); Mitchell, N Engl J Med 2015; Davies 2021 Cochrane; ESPEN 2022. Israel Ministry of Health national panel on PEG in dying patients with dementia (decisions a–i).",
         "tested": [
           {
             "sitting": "2020",
@@ -10661,7 +10661,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p796–797; Grigoryan 2014; REGAIN 2021/2024; RAGA 2022; ASRA 2018; AAOS 2021",
+        "source": "Hazzard 8e, p796–797; Grigoryan 2014; REGAIN 2021/2024; RAGA 2022; ASRA 2026 (fifth edition); AAOS 2021",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -18620,11 +18620,11 @@
             "items": [
               "Octreotide or terlipressin on suspicion; band, do not inject.",
               "Early transjugular intrahepatic portosystemic shunt (TIPS) within 72 hours for selected patients; older adults may fare worse.",
-              "Rebleeding: Hazzard bands alone; guidelines add a nonselective beta-blocker."
+              "Rebleeding: Hazzard bands alone; guidelines add a nonselective beta-blocker, preferably carvedilol."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1332–1335; Baveno VII consensus 2022; Harrison 22e, pp. 317, 319, 2714",
+        "source": "Hazzard 8e, p1332–1335; Baveno VIII consensus 2026; Harrison 22e, pp. 317, 319, 2714",
         "revisionGroup": "Varices"
       },
       {

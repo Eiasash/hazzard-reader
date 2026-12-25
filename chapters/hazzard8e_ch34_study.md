@@ -94,7 +94,7 @@ Multiple demographic and vascular exposures accelerate cochlear hair-cell injury
 - Noise exposure and smoking
 - Diabetes and hypertension
 
-The 2020 Lancet Commission on Dementia named mid- and late-life hearing loss the largest potentially modifiable dementia risk factor. It accounts for **8% of cases**. Proposed pathways include greater cognitive load, brain atrophy, and social isolation.
+The Lancet Commission on Dementia <span class="study-source-link">(2020)</span> named mid- and late-life hearing loss the largest potentially modifiable dementia risk factor, at **8% of cases**. Its newest report puts hearing loss at 7%, level with high low-density lipoprotein (LDL) cholesterol<span class="study-source-link"> (2024)</span>. Proposed pathways include greater cognitive load, brain atrophy, and social isolation.
 
 **Speech perception components and common causes of impairment**
 

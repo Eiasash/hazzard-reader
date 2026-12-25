@@ -498,17 +498,17 @@ Manage suspected variceal hemorrhage on its own pathway. Start vasoactive drugs 
 
 Selected high-risk patients may qualify for early (within 72 hours) transjugular intrahepatic portosystemic shunt (TIPS). However, older adults face higher mortality and hospitalization, so obtain gastroenterology consultation.
 
-> Current practice (not the book): Give cirrhotic patients presenting with UGIB prophylactic antibiotics (such as ceftriaxone) and IV vasoactive therapy immediately; transfuse below hemoglobin 7 g/dL (70 g/L) targeting 7–9 g/dL (70–90 g/L). <span class="study-source-link">— Harrison 22e, pp. 319, 2714 (Baveno VII consensus, 2022 targets 7–8 g/dL)</span>
+> Current practice (not the book): Give cirrhotic patients presenting with UGIB prophylactic antibiotics (such as ceftriaxone) and IV vasoactive therapy immediately; transfuse below hemoglobin 7 g/dL (70 g/L) targeting 7–9 g/dL (70–90 g/L). <span class="study-source-link">— Harrison 22e, pp. 319, 2714 (Baveno VIII consensus, 2026, targets 7–8 g/dL)</span>
 
 ### Primary and secondary prophylaxis
 
 **Primary prophylaxis.** Nonselective beta-blockers prevent first variceal bleeding effectively, though older adults need monitoring for orthostasis, fatigue, and mood changes. Portal hypertensive gastropathy usually bleeds chronically and occultly; nonselective beta-blockers may help, though geriatric data are limited.
 
-> Current practice (not the book): Carvedilol is preferred in compensated cirrhosis because it lowers portal pressure more than propranolol or nadolol and improves survival in clinically significant portal hypertension. <span class="study-source-link">— Baveno VII consensus, 2022; Harrison 22e, p. 2714</span>
+> Current practice (not the book): Carvedilol is preferred in compensated cirrhosis because it lowers portal pressure more than propranolol or nadolol and improves survival in clinically significant portal hypertension. <span class="study-source-link">— Baveno VIII consensus, 2026; Harrison 22e, p. 2714</span>
 
 **Preventing variceal rebleeding.** The book regards nonselective beta-blockers as unestablished for secondary prophylaxis. It designates repeated endoscopic band ligation as the treatment of choice.
 
-> Current practice (not the book): Combine a nonselective beta-blocker with endoscopic band ligation to prevent variceal rebleeding, reserving TIPS for failure; reduce or stop beta-blockers in ascites if systolic pressure falls below 90 mm Hg or hepatorenal injury occurs. <span class="study-source-link">— Baveno VII consensus, 2022</span>
+> Current practice (not the book): Combine a nonselective beta-blocker with endoscopic band ligation to prevent variceal rebleeding, reserving TIPS for failure; reduce or stop beta-blockers in ascites if systolic pressure falls below 90 mm Hg or hepatorenal injury occurs. <span class="study-source-link">— Baveno VIII consensus, 2026</span>
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1335</a></p>
 
@@ -711,7 +711,7 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 
 <details class="study-self-check" data-check-key="85s:18"><summary>How is variceal rebleeding prevented?</summary>
 
-<strong>Current: nonselective beta-blocker (propranolol, nadolol, carvedilol) plus band ligation</strong> (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (pp. 1334–1335)
+<strong>Current: nonselective beta-blocker, preferably carvedilol, plus band ligation</strong> (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (pp. 1334–1335)
 
 </details>
 

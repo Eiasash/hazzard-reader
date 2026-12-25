@@ -402,6 +402,10 @@
         [
           "2018",
           "19.7% (ירידה רצופה מדי שנה בין 2005 ל־2018)"
+        ],
+        [
+          "2023",
+          "18.1%"
         ]
       ],
       "trap": "למרות הירידה הרצופה בשנים 2005–2021, המגמה לא הייתה חד־כיוונית בכל שנה לאורך כל התקופה: נרשמו עליות בין 1990 ל־1995 ובשנת 2022.",
@@ -1643,7 +1647,7 @@
         "Cardiac rehabilitation reduces hospital readmissions, with dose-dependent mortality benefit across sessions attended.",
         "Home-based and center-based cardiac rehabilitation programs achieve comparable clinical outcomes."
       ],
-      "trap": "Assuming center-based programs outperform home-based rehabilitation contradicts evidence of equal effectiveness. Lower mortality with higher session attendance reflects a dose-response comparison by sessions attended. In a Cochrane meta-regression of randomized trials, cardiac rehabilitation outcome benefits did not depend on exercise dose or program setting.",
+      "trap": "Assuming center-based programs outperform home-based rehabilitation contradicts evidence of equal effectiveness. Lower mortality with higher session attendance reflects a dose-response comparison by sessions attended. In the current Cochrane review, most features of the trials did not explain differences in benefit, though program setting and trial size explained some.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 55, p. 830",
