@@ -216,7 +216,7 @@
       "mcq-1bbe7663ed422d20fc60e429"
     ],
     "studyReference": {
-      "anchor": "hl-u164",
+      "anchor": "hl-u1542",
       "label": "Israeli rehabilitation circular 4/2009"
     },
     "sourceLabel": "חוזר מינהל רפואה · שיקום קשישים בישראל",
@@ -300,7 +300,7 @@
       "mcq-a1dae018a6c6f55cc5b317e8"
     ],
     "studyReference": {
-      "anchor": "hl-u136",
+      "anchor": "hl-u737",
       "label": "Jack clinical staging, Table 6"
     },
     "sourceLabel": "Jack revised criteria · clinical staging"
@@ -420,7 +420,7 @@
       "mcq-a27bfbe9359d6d1da40dbdc6"
     ],
     "studyReference": {
-      "anchor": "hl-u286",
+      "anchor": "hl-u100020",
       "label": "Jack revised biomarker criteria"
     }
   },
@@ -435,7 +435,7 @@
       "mcq-892f3ac99385c931f627310d"
     ],
     "studyReference": {
-      "anchor": "hl-u410",
+      "anchor": "hl-u740",
       "label": "IWG presymptomatic criteria"
     }
   },
@@ -550,7 +550,7 @@
       "mcq-26ba0a6e4969ec4edfbd0987"
     ],
     "studyReference": {
-      "anchor": "hl-u296",
+      "anchor": "hl-u100059",
       "label": "Lancet Commission, 2020"
     }
   },
@@ -588,7 +588,7 @@
       "mcq-be30faa89f4f223edef3ac59"
     ],
     "studyReference": {
-      "anchor": "hl-u201",
+      "anchor": "hl-u100078",
       "label": "Lecanemab trial, Table 2"
     }
   },
@@ -607,7 +607,7 @@
     ],
     "readChapter": "67",
     "studyReference": {
-      "anchor": "hl-u206",
+      "anchor": "hl-u100093",
       "label": "Mitchell hospice criteria, Table 1"
     },
     "sourceLabel": "Mitchell hospice criteria (NEJM) · advanced dementia"
@@ -679,7 +679,7 @@
       "mcq-fe0fe26539d3780822b8f018"
     ],
     "studyReference": {
-      "anchor": "hl-u494",
+      "anchor": "hl-u100005",
       "label": "AAN essential tremor guideline"
     },
     "sourceLabel": "Hazzard & Harrison · tremor differentiation"
@@ -1035,7 +1035,7 @@
       "mcq-89fe56c9f8817bf5df610ee7"
     ],
     "studyReference": {
-      "anchor": "hl-u155",
+      "anchor": "hl-u869",
       "label": "Beers benzodiazepine cautions"
     }
   },
@@ -1051,7 +1051,7 @@
     ],
     "readChapter": "77",
     "studyReference": {
-      "anchor": "hl-u89",
+      "anchor": "hl-u549",
       "label": "Beers 2023, Table 2"
     }
   },
@@ -1067,7 +1067,7 @@
     ],
     "readChapter": "79",
     "studyReference": {
-      "anchor": "hl-u95",
+      "anchor": "hl-u900001",
       "label": "Beers 2023, Table 2"
     }
   },
@@ -1083,7 +1083,7 @@
     ],
     "readChapter": "66",
     "studyReference": {
-      "anchor": "hl-u105",
+      "anchor": "hl-u561",
       "label": "Beers 2023, Table 2"
     }
   },
@@ -1099,7 +1099,7 @@
     ],
     "readChapter": "85",
     "studyReference": {
-      "anchor": "hl-u114",
+      "anchor": "hl-u100004",
       "label": "Beers 2023, Table 2"
     }
   },
@@ -4011,7 +4011,7 @@
     "id": "ch42-grip-and-vignettes",
     "chapter": "42",
     "front": "A 94-year-old has fatigue, slow gait and two falls. Which office measurement addresses Fried weakness? Does trouble carrying a bag meet that measurement?",
-    "back": "Grip strength against sex- and BMI-specific thresholds; no. Carrying difficulty is only a clue, and falls do not replace measured weakness.",
+    "back": "Measure grip strength and compare it with the cutoff for sex and body mass index. Difficulty carrying a bag cannot substitute for the measurement.",
     "page": 620,
     "anchor": "exam-p620-mcq-5243aa556e0d2320e60b280e",
     "questionIds": [
@@ -4035,8 +4035,8 @@
     "id": "ch42-index-before-tavi",
     "chapter": "42",
     "front": "Which frailty measure can you derive after a comprehensive geriatric assessment before TAVI? Which screen can be answered by telephone?",
-    "back": "Frailty Index (deficits present divided by considered); FRAIL questionnaire. FRAIL needs only interview, whereas Fried phenotype requires grip strength and timed walking.",
-    "page": 621,
+    "back": "Use the assessment to calculate the Frailty Index from the proportion of deficits present. You can administer the FRAIL questionnaire by telephone. The Fried phenotype requires measurements of grip strength and walking speed.",
+    "page": 622,
     "anchor": "exam-p622-mcq-427dd5d1617e80e5e1500067",
     "questionIds": [
       "mcq-427dd5d1617e80e5e1500067"
@@ -5899,7 +5899,7 @@
     ],
     "sourceLabel": "Read the practice topic · Ch. 37, p. 552",
     "studyReference": {
-      "anchor": "low-desire-and-low-testosterone",
+      "anchor": "diagnosing-hypogonadism-and-addressing-reversible-functional-causes",
       "label": "sleep evaluation and reversible causes"
     }
   },
@@ -7720,7 +7720,7 @@
     ],
     "sourceLabel": "Assigned article · Lin, NEJM 2024, pp. 1509–1511",
     "studyReference": {
-      "anchor": "ch34-study-implant",
+      "anchor": "hl-u793",
       "label": "PTA4 and aided sentence scores"
     }
   },
@@ -9767,14 +9767,18 @@
     "id": "ch42-rockwood-frailty-index",
     "chapter": "42",
     "front": "How is the Rockwood Frailty Index calculated?",
-    "back": "Divide deficits present by those considered (0 to 1). Using 30–40+ deficits (originally 70; 10/40 = 0.25), unweighted proportion, not specific items, expresses frailty.",
-    "page": 620,
-    "anchor": "p620",
+    "back": "Divide the number of deficits present by the number assessed to get a score from 0 to 1. Use at least 30–40 deficits across several body systems. The proportion present tells you more about the severity of frailty than the particular deficits a person has.",
+    "page": 623,
+    "anchor": "ch42-frailty-index-calculation",
     "questionIds": [],
     "recallKeys": [
       "42s:5"
     ],
-    "sourceLabel": "Hazzard & Searle · Frailty Index"
+    "sourceLabel": "Hazzard · Frailty Index",
+    "answerSource": {
+      "label": "Searle et al. · Choosing deficits",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2573877/#:~:text=Deficits%20should%20be%20added%20until%20there%20are%20at%20least%2030%E2%80%9340%20total%20deficits"
+    }
   },
   {
     "id": "ch73-study-recall-2",
@@ -10492,20 +10496,19 @@
     "id": "ch42-study-recall-1",
     "chapter": "42",
     "front": "How did the December 2012 international consensus define frailty, what boundaries did it set, and at what age did it support screening?",
-    "back": "Medical syndrome of diminished strength, endurance, and physiologic function; screen adults ≥70 years (distinct from disability, sarcopenia, multimorbidity) given vulnerability to dependency or death. (p. 617)",
+    "back": "Frailty is a syndrome of reduced strength, endurance and physiological function that increases the risk of dependence or death. It is distinct from disability, and sarcopenia or multiple chronic diseases alone cannot define it. The panel supported screening everyone aged 70 or older. (p. 617)",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-1"
     ],
-    "fromRecall": true,
-    "anchor": "p617",
+    "anchor": "ch42-consensus-definition",
     "page": 617
   },
   {
     "id": "ch42-study-recall-2",
     "chapter": "42",
     "front": "What are the five criteria of the Fried Physical Frailty Phenotype, and how many define frailty versus prefrailty?",
-    "back": "Unintentional weight loss, weakness, exhaustion, slowness, and low physical activity; ≥3 criteria define frailty, 1–2 prefrailty, 0 robust, marking multisystem reserve loss. [pp. 619, 621]",
+    "back": "The criteria are unintentional weight loss, weakness, exhaustion, slow walking and low physical activity. One or two criteria indicate prefrailty, and three or more indicate frailty. Someone who meets none is robust. [pp. 619, 621]",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-2"
@@ -10518,7 +10521,7 @@
     "id": "ch42-study-recall-3",
     "chapter": "42",
     "front": "What thresholds define the Fried unintentional weight-loss and weakness criteria?",
-    "back": ">4.5 kg prior-year loss and lowest-20% grip strength (stratified by sex and BMI), signaling catabolic wasting and neuromuscular decline. (p. 620)",
+    "back": "The weight-loss criterion is an unintentional loss of more than 4.5 kg in the past year. Grip strength in the lowest 20% for sex and body mass index counts as weakness. (p. 620)",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-3"
@@ -10531,7 +10534,7 @@
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
-    "back": "Timed 4.6-m walk in the slowest 20% (stratified by sex and height), because slowed gait speed reflects impaired neuromuscular reserve. (p. 620)",
+    "back": "Time the patient walking about 4.6 m. A time in the slowest 20% for the patient’s sex and height meets the criterion. (p. 620)",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-4"
@@ -10544,7 +10547,7 @@
     "id": "ch42-study-recall-5",
     "chapter": "42",
     "front": "What weekly energy-expenditure cutoffs define the Fried low-activity criterion in men and women?",
-    "back": "Below 383 kcal/week in men and 270 kcal/week in women (lowest 20%), capturing sedentary behavior that accelerates deconditioning and muscle loss. (p. 620)",
+    "back": "Low activity means expending less than 383 kcal per week in men or less than 270 kcal per week in women. These cutoffs identify the least active 20% in each group. (p. 620)",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-5"
@@ -10570,7 +10573,7 @@
     "id": "ch42-study-recall-7",
     "chapter": "42",
     "front": "How is Rockwood's Frailty Index calculated, how many deficits did the original index use, and what is its universal upper limit?",
-    "back": "Unweighted ratio of deficits present to total considered (70 originally; ceiling near 0.7), rising nonlinearly with age as accumulated deficits overwhelm physiologic reserve. [pp. 620, 623]",
+    "back": "Divide the number of deficits present by the total number assessed. The original index used 70 deficits. The observed upper limit is about 0.7. [pp. 620, 623]",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-7"
@@ -10583,7 +10586,7 @@
     "id": "ch42-study-recall-8",
     "chapter": "42",
     "front": "On the original seven-category Clinical Frailty Scale, how do grades 4, 5, 6, and 7 differ?",
-    "back": "4 vulnerable (not dependent), 5 mild (limited IADLs), 6 moderate (IADLs and ADLs), 7 severe (complete ADL dependence or terminal), staging functional decline. (p. 621)",
+    "back": "At grade 4, the person is vulnerable but remains independent. People at grade 5 need some help with instrumental activities of daily living. At grade 6 they also need help with basic daily activities. Grade 7 means complete dependence for daily care or terminal illness. (p. 621)",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-8"
@@ -10596,7 +10599,7 @@
     "id": "ch42-study-recall-9",
     "chapter": "42",
     "front": "What are the frailty cutoffs and structures of the Edmonton Frail Scale, FRAIL Scale, and VES-13?",
-    "back": "Edmonton: 9 CGA domains (0–17); FRAIL: 5 self-report items (≥3 frail); VES-13: 0–10 (≥3 frail), enabling rapid vulnerability screening. (p. 621)",
+    "back": "The Edmonton Frail Scale covers 9 domains and gives a total score from 0 to 17. Higher scores indicate greater frailty. The FRAIL scale counts 5 items and classifies a person as frail at 3 or more. The Vulnerable Elders Survey runs from 0 to 10 and uses a cutoff of 3. [pp. 621, 622]",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-9"
@@ -10635,7 +10638,7 @@
     "id": "ch42-study-recall-12",
     "chapter": "42",
     "front": "What is the community prevalence of frailty by age, and how often do older adults change Fried frailty states over 4.5 years?",
-    "back": "11% at ≥65 (4.0%–59%), 16% at 80–84, 26% at ≥85; nearly 60% (>70) shift states over 4.5 years, usually progressing as reversal is unlikely. (p. 626)",
+    "back": "Among community-dwelling adults aged 65 or older, frailty prevalence averages 11% and ranges from 4% to 59% across studies. Prevalence reaches 16% at ages 80 to 84 and 26% at age 85 or older. Over 4.5 years, nearly 60% of people over 70 changed frailty states at least once. Progression was more common than improvement. (p. 626)",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-12"
@@ -10648,7 +10651,7 @@
     "id": "ch42-study-recall-13",
     "chapter": "42",
     "front": "What three operational criteria define cognitive frailty, and how does frailty modify dementia risk?",
-    "back": "Physical frailty, mild cognitive impairment (CDR 0.5), and dementia excluded; frailty heightens dementia risk for equal brain pathology, acting as an effect modifier. (p. 627)",
+    "back": "Cognitive frailty requires physical frailty and mild cognitive impairment with a Clinical Dementia Rating of 0.5, after excluding Alzheimer disease and other dementias. At a similar level of brain pathology, people with frailty have a higher risk of dementia. (p. 627)",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-13"
