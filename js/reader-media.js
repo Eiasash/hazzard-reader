@@ -522,6 +522,11 @@ function tableFromText(md,beforeRows,afterRows,number){
       cell.colSpan=Math.max(1,table.rows[0].cells.length);
       cell.innerHTML=marked.parse(afterRows);
     }
+    for(const image of table.querySelectorAll('img')){
+      const size=HazzardChapterContent.pictureInfo(image);
+      if(size){image.width=size[0];image.height=size[1];}
+      image.loading='lazy';image.decoding='async';
+    }
     return table;
   }
   const list=host.querySelector('ul,ol');
@@ -618,6 +623,35 @@ function separateCardField(value,line){
       breaks.push(last.node);start=last.top;
     }
     last=boundary;
+  }
+  const edges=[area.top,...breaks.map(node=>node.getBoundingClientRect().top),area.bottom];
+  const overflow=edges.slice(1).flatMap((end,index)=>end-edges[index]>limit+line?[{top:edges[index],end}]:[]);
+  const missingBreaks=[];
+  if(overflow.length){
+    const walker=document.createTreeWalker(value,NodeFilter.SHOW_TEXT);
+    const range=document.createRange();
+    let band=0;
+    for(let node;band<overflow.length&&(node=walker.nextNode());){
+      if(node.parentElement.closest('a,abbr,button,[data-reader-metadata]'))continue;
+      for(const word of node.data.matchAll(/\S+/gu)){
+        range.setStart(node,word.index);range.setEnd(node,word.index+word[0].length);
+        const rect=range.getClientRects()[0];
+        if(!rect?.width)continue;
+        while(band<overflow.length&&rect.top>=overflow[band].end)band++;
+        if(band===overflow.length)break;
+        const segment=overflow[band];
+        if(rect.top>=segment.top+limit){
+          missingBreaks.push({node,at:word.index});segment.top=rect.top;
+        }
+      }
+    }
+  }
+  // Place a visual break at the next whole word when the source is one long text node.
+  for(const {node,at} of missingBreaks.reverse()){
+    const tail=at?node.splitText(at):node;
+    const separator=document.createElement('span');
+    separator.dataset.fieldBreak='';separator.dataset.readerMetadata='table';
+    separator.setAttribute('aria-hidden','true');tail.before(separator);
   }
   for(const node of breaks){
     if(node.matches('br')){
