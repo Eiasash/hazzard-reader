@@ -291,7 +291,7 @@ window.HazzardCreateNotebook=reader=>{
         const id=HazzardMCQ.currentId(qid),q=byId.get(id);
         const [ch,title]=notebookQuestionGroup(q,articles,sources);
         const heading=description(q);
-        add(ch,{kind,ch,item,id:item.id,qid:id,heading,unplaced:!!q?.retired,
+        add(ch,{kind,ch,item,id:item.id,qid:id,heading,topic:q?.topic,unplaced:!!q?.retired,
           title:kind==='note'?item.rule:''},title);
       }
       for(const item of answers)question(item.questionId,item,'answer');
@@ -483,7 +483,7 @@ window.HazzardCreateNotebook=reader=>{
       remove.innerHTML=HazzardIcon('trash');remove.append('Remove '+label.toLowerCase());
       remove.onclick=async()=>{
         menu.close();
-        try{const restore=await HazzardStorage.withWriteLock(()=>removeEntry(r));refresh();allowUndo(label,restore);}
+        try{const restore=await HazzardStorage.withWriteLock(()=>removeEntry(r));window.HazzardDebug?.study?.removed(r);refresh();allowUndo(label,restore);}
         catch(error){notebookStatus(error.message);}
       };
       list.append(remove);menu.append(list);HazzardControls.show(menu);
@@ -740,6 +740,7 @@ window.HazzardCreateNotebook=reader=>{
     status.textContent=query?HazzardSearchTerms.resultLine(total?total+(total===1?' match':' matches'):''):'';
     status.hidden=!status.textContent;
     empty.hidden=!!total;
+    if(query)window.HazzardDebug?.study?.matches(search,total);
     if(!total)empty.firstElementChild.textContent=query||(!colours.hidden&&colours.value)?'No matching entries.':
       ({highlights:'Highlight a passage while reading to find it here.',notes:'Notes on highlights and questions appear here.',
         places:'Bookmark a reading spot to find it here.',tables:'Tap the bookmark on a table to save it here.'})[mode];

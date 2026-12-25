@@ -1268,7 +1268,7 @@ window.HazzardMCQ = (() => {
   }
   // Publish only after the answer, attempt and schedule have all committed. A restarted set
   // keeps its own answers, including a matching grade from another screen after the restart.
-  function gradesSaved(grades){
+  function gradesSaved(grades,detail){
     const session=todaySession(null);
     if(session){
       let changed=false;
@@ -1280,7 +1280,9 @@ window.HazzardMCQ = (() => {
       }
       if(changed)writeCursor('today',session);
     }
-    dispatchEvent(new Event('hazzard-answers-saved'));
+    // Optional diagnostics must never turn a committed submission into a save failure.
+    if(typeof detail==='function'){window.HazzardDebug?.study?.batch(detail);detail=null;}
+    dispatchEvent(new CustomEvent('hazzard-answers-saved',{detail}));
   }
   let todayCatalog,todayProgressStamp,todayProgressValue;
   function publishTodayProgress(items=todayCatalog){
@@ -1357,6 +1359,7 @@ window.HazzardMCQ = (() => {
       const id=box.dataset.errorLog,he=box.lang==='he',status=box.querySelector('.mcq-error-saved');
       try{
         HazzardPlan.setError(id,input.value);
+        if(input.value.trim()&&!box.querySelector('[data-note-text]')?.hasChildNodes())window.HazzardDebug?.study?.mark('note');
         clearFailedErrorNote(id);dirty=null;
         box.querySelector('[data-note-text]').textContent=input.value.trim();
         status.setAttribute('role','status');status.textContent=he?'נשמר':'Saved';return true;

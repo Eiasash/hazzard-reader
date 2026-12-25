@@ -369,6 +369,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
   }
   function undoAnswerChange(before,value){
     const keys=Object.keys(value.items).filter(key=>JSON.stringify(before[key])!==JSON.stringify(value.items[key]));
+    window.HazzardDebug?.study?.changed(before,value.items,keys);
 
     return ()=>{
       const latest=read();
@@ -377,6 +378,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
         latest.items[key]={...(before[key]||{...latest.items[key],removed:true}),updatedAt:Math.max(Date.now(),latest.items[key].updatedAt+1)};
       }
       write(latest);
+      window.HazzardDebug?.study?.changed(value.items,latest.items,keys);
     };
   }
   return {available, regions, selection, saveSelection, eraseRange, attach, notebookItems, edit, restartAtOne};

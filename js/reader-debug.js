@@ -12,6 +12,317 @@
   const events=[], opens=[], stalls=[], restores=[], timing={};
   const keep=(list,item,max=30)=>{list.push(item);if(list.length>max)list.shift();return item};
   const stamp=()=>new Date().toISOString();
+  function usageObserver(u){
+    // These observers may fail independently of the study action. A render supplies
+    // a live question reference. Neither that nor its token enters a day row.
+    const safe=fn=>(...args)=>{try{return fn(...args)}catch{}};
+    const one=selector=>document.querySelector(selector);
+    const byId=id=>document.getElementById(id);
+    const frames=new WeakMap();
+    const kinds={today:'Today',quick:'Quick 4',next:'Next',reviews:'Reviews',weak:'Weak spots',saved:'Saved',chapter:'Chapter set',
+      topic:'Topic set',harrison:'Harrison review',test:'Timed test',paper:'Full paper',linked:'Linked questions',
+      mistakes:'Review mistakes',sitting:'Past exam practice',questions:'Question set',cards:'Flashcards'};
+    const routes={home:'Home',practice:'Practice',progress:'Questions and progress',directory:'Question directory',
+      chapters:'Chapters',notebook:'Notebook',settings:'Settings',tools:'Settings',diagnostics:'Diagnostics',
+      backup:'Backup',guide:'Guide',whatsNew:'What’s new',cram:'Key numbers',syllabus:'Syllabus',
+      medicines:'Medicines',flashcards:'Flashcards','weak-spots':'Weak spots',saved:'Saved',exam:'Full past papers',
+      bank:'Questions',mock:'Create a test'};
+    const notes={highlights:'Highlights',notes:'Notes',places:'Saved places',tables:'Tables'};
+    const source=(type,harrison)=>harrison?'harrison':type==='past'?'past':type==='practice'?'practice':'unknown';
+    const chapter=id=>/^(?:H?\d{1,3}s?|laws?|articles)$/.test(id)?id.replace(/(\d|law)s$/,'$1'):'';
+    function kind(p){
+      if(p.has('simulation'))return 'paper';
+      if(p.get('chapter')==='mock')return 'test';
+      if(p.has('overdue'))return 'reviews';
+      if(p.has('bonus'))return 'next';
+      if(p.get('quick4')==='1')return 'quick';
+      if(p.has('review')||p.has('today'))return 'today';
+      if(['weakTopic','weakDrill','weakConcept','onlyWeak'].some(k=>p.has(k)))return 'weak';
+      if(p.has('saved')||p.has('onlySaved'))return 'saved';
+      if(p.has('sitting')||p.get('from')==='past-exam')return 'sitting';
+      if(p.has('retry'))return 'mistakes';
+      if(/^ch:(review-|rq-)/.test(p.get('topics')))return 'harrison';
+      if(chapter(p.get('chapter'))||p.has('asked')||p.has('sectionPractice'))return 'chapter';
+      if(p.get('topics'))return 'topic';
+      return p.has('set')?'questions':'linked';
+    }
+    let view={},painting,depthTimer;
+    const depth=safe(()=>{
+      if(document.hidden||!view.read&&view.phase!=='explanation')return;
+      if(view.read)u.sections();
+      const list=view.read?.endsWith('/Questions');
+      const host=byId(view.read&&!list?'readerScroll':'mcqViewport');
+      const target=list?host?.querySelector('.practice-directory'):view.read?byId('copy'):host?.querySelector('.mcq-explanation');
+      if(!target||host?.closest('[hidden]'))return;
+      const r=target.getBoundingClientRect();
+      const bottom=Math.min(innerHeight,host.getBoundingClientRect().bottom,
+        one('#appTabs')?.getBoundingClientRect().top||innerHeight,
+        view.read?innerHeight:host.querySelector(':scope>.mcq-actions')?.getBoundingClientRect().top||innerHeight);
+      if(r.height>0&&r.top<bottom&&r.bottom>0)u.quarter(Math.min(4,Math.ceil(4*(bottom-r.top)/r.height)));
+    });
+    // Read geometry only once a scroll settles, never inside the scroll event.
+    function scroll(){
+      if(!view.read&&view.phase!=='explanation')return;
+      clearTimeout(depthTimer);depthTimer=setTimeout(depth,120);
+    }
+    function screen(name,meta={}){
+      view=meta;u.screen(name,meta);
+      scroll();
+    }
+    const inspect=safe(()=>{
+      const url=new URL(location.href),p=url.searchParams,{route,tab}=destination(url);
+      const ch=chapter(route),panel=one('#panel[open]')?.dataset.currentPane;
+      const k=kind(p),host=byId('mcqViewport'),frame=frames.get(host);
+      if(one('.harrison-review-sheet[open]'))return screen('Harrison review menu');
+      if(one('.question-navigator[open],#sim-question-list[open]')){
+        const meter=host?.querySelector('.review-progress progress');
+        return screen('Question list',{kind:k,left:meter?meter.max-meter.value:frame?.left});
+      }
+      if(one('.question-search:not([hidden])'))return screen('Question search');
+      if(panel==='contents')return screen('Sections');
+      if(panel==='notebook'||route==='notebook'){
+        const mode=one('#notebookFilters [aria-pressed=true]')?.dataset.notebookMode;
+        return screen(Object.hasOwn(notes,mode)?'Notebook · '+notes[mode]:'Notebook');
+      }
+      if(panel==='tools'&&['diagnostics','backup','exam-date'].includes(p.get('panel')))
+        return screen(p.get('panel')==='exam-date'?'Exam date':routes[p.get('panel')]);
+      if(panel&&Object.hasOwn(routes,panel))return screen(routes[panel]);
+      if(route==='medicines')return screen('Medicines',{read:'Medicines/Book'});
+      if(route==='flashcards'){
+        if(one('#flashcardCompletion:not([hidden]) .set-complete'))return screen('Flashcards complete',{kind:'cards',phase:'finished',left:0});
+        return screen('Flashcards');
+      }
+      if(route==='chapters')return screen(byId('library')?.hasAttribute('data-searching')?'Chapters search':'Chapters');
+      if(route==='progress'||route==='weak-spots'||route==='directory'||ch&&tab==='questions'&&host?.classList.contains('is-directory')){
+        const directory=one('#statsViewport .practice-directory,#mcqViewport .practice-directory');
+        const mode=directory?.querySelector('[data-mode][aria-pressed=true]')?.dataset.mode;
+        if(directory?.querySelector('[data-chapter-question-search]')?.value.length)return screen('Question search');
+        if(mode==='saved'||mode==='weak')return screen(mode==='saved'?'Saved':'Weak spots');
+        if(!ch)return screen(directory?'Questions and progress':routes[route]);
+      }
+      if((tab==='questions'||route==='weak-spots')&&host&&!host.closest('[hidden],[inert]')){
+        const name=k==='chapter'&&ch?ch+' Chapter set':kinds[k];
+        if(host.querySelector('.set-complete'))return screen(name+' complete',{kind:k,phase:'finished',left:0});
+        if(host.querySelector('.mock-builder'))return screen('Create a test');
+        if(host.querySelector('.timed-paused'))return screen('Test paused');
+        const question=host.querySelector('.mcq-question[data-bank-id]');
+        // Do not count an asynchronous question-body load as a visit to the test builder or directory.
+        if(!question&&host.querySelector('.mcq-question [role=status]'))return;
+        if(frame&&question){
+          const phase=question.querySelector('.mcq-explanation')?'explanation':frame.chosen?'chosen':'question';
+          if(phase==='chosen'&&view.token===frame.token&&view.phase==='question')u.chosen();
+          const meter=host.querySelector('.review-progress progress');
+          return screen(name,{kind:k,q:frame.q,position:frame.position,total:frame.total,review:frame.review,source:frame.source,left:meter?meter.max-meter.value:frame.left,phase,token:frame.token});
+        }
+      }
+      if(ch){
+        const reading=tab==='questions'?'Questions':tab==='book'?'Book':window.HazzardRevisionFocus?.on()?'Revision':'Summary';
+        return screen(ch+' '+reading,{read:ch+'/'+reading});
+      }
+      screen(routes[route]||kinds[k]||'Unknown');
+    });
+    function refresh(){
+      if(painting)return;
+      painting=requestAnimationFrame(()=>{painting=0;inspect()});
+    }
+    function shown(host,q,position,total,chosen,review,left){
+      const old=frames.get(host),token=old?.position===position?old.token:{};
+      frames.set(host,{q,review,total,source:source(q.kind,q.source==='harrison-rq'),position,token,chosen,left:typeof left==='function'?left():left});
+      refresh();
+    }
+    function batch(make){
+      const detail=make();
+      if(detail.kind==='paper'||detail.kind==='test'){
+        const totals=new Map();
+        for(const [q,first,result] of detail.grades){
+          const key=source(q?.kind||'past',q?.source==='harrison-rq'),t=totals.get(key)||[0,0,0];
+          if(q)u.gradedTopic(q,!first?null:result==='c'?'right':result==='w'?'wrong':null);
+          t[0]++;
+          if(first&&result==='c')t[1]++;
+          if(first&&result==='w')t[2]++;
+          totals.set(key,t);
+        }
+        for(const [key,t] of totals)u.grades(detail.kind,key,...t);
+      }
+    }
+
+    // A burst of typing is one search. A result click commits even a fast
+    // search. An interrupted search never masquerades as a zero-result search.
+    const boxes=[['#chapterSearch','Chapters','#chapterResults a'],['#drugSearch','Medicines','.drug-entry>summary'],
+      ['#notebookSearch','Notebook','.nb-link'],['#findText','Page','#findNext,#findPrevious'],
+      ['.harrison-review-sheet input','Harrison','.harrison-review-sheet a'],
+      ['.directory-topic-sheet input[type=search]','Topics','.directory-topic-list input'],
+      ['[data-chapter-question-search]','Directory','.practice-directory .directory-question,.directory-start'],
+      ['.question-search input','Find questions','.question-search-results .directory-question']];
+    let search;
+    function commit(empty=search?.empty??null){
+      if(!search)return;
+      clearTimeout(search.timer);
+      u.search(search.box,search.length,empty);
+      search=null;
+    }
+    function hit(el){
+      const box=boxes.find(b=>el.matches(b[2]))?.[1];
+      if(!box)return;
+      if(search?.box===box)commit(false);
+      u.hit(box);
+    }
+    function matches(input,count){
+      if(!search||search.input!==input)return;
+      search.empty=count===null?null:count===0;
+      if(search.waited)commit();
+    }
+    function typed({target:input,isTrusted}){
+      if(!isTrusted||input.type!=='search')return;
+      const box=boxes.find(b=>input.matches(b[0]))?.[1];
+      if(!box)return;
+      if(search&&search.input!==input)commit();
+      if(search)clearTimeout(search.timer);
+      const length=input.value.length;
+      if(!length){if(search)commit();refresh();return;}
+      if(!search){u.startSearch(box);refresh();}
+      search={input,box,length};
+      search.timer=setTimeout(safe(()=>{
+        search.waited=true;
+        if(box==='Topics')matches(input,input.closest('dialog')?.querySelector('.directory-topic-list label:not([hidden])')?1:0);
+        else if(box==='Harrison')matches(input,input.closest('dialog')?.querySelector('.review-chapter')?1:0);
+        else if(box==='Medicines')matches(input,one('.drug-entry')?1:0);
+        else if(box==='Page')matches(input,window.CSS?.highlights?.get('page-find')?.size??null);
+        else if(search.empty!==undefined)commit();
+      }),500);
+    }
+    // Only printed titles supplied by the rendering owners and counts of words
+    // may be retained. Never use a question, personal card front or selected text as a title.
+    const printed=value=>{
+      if(typeof value!=='string'||/(?:https?:|www\.|mcq-|pq-|[?#]&?\w+=)/i.test(value))return null;
+      return value.replace(/\s+/g,' ').trim().slice(0,150)||null;
+    };
+    const section=node=>printed(u.headingFor(node));
+    const book=id=>id==='drugs'?'Medicines':chapter(String(id))||null;
+    const tab=(id,layout)=>layout==='revision'||layout==='quick'?'Revision':
+      /^(?:H?\d+s|laws|articles)$/.test(id)?'Summary':/^(?:\d+|law|drugs)$/.test(id)?'Book':null;
+    function mark(action,item,node,place={}){
+      if(action==='add')u.count('mark');
+      if(action==='note'&&view.read)u.count('note');
+      if(action==='bookmark'&&view.read)u.count('bookmark');
+      const words=action==='add'?item?.text?.match(/\S+/gu)?.length:null;
+      u.mark({h:section(node),...place,c:item?.colour,words,[action]:1});
+    }
+    // Undo, an erase stroke and a merge report after the old DOM ranges have
+    // disappeared. Remember only their printed location in this page, never
+    // passing a mark key or a quotation to the counters.
+    const places=new Map();
+    function placeOf(id,ch,tab,readDOM=true){
+      if(!ch||!id)return {};
+      const key=ch+'/'+id;
+      if(readDOM){
+        const h=section(one('#copy [data-mark-key="'+CSS.escape(id)+'"]'));
+        if(h){
+          places.delete(key);
+          places.set(key,{ch,tab,h});
+          if(places.size>256)places.delete(places.keys().next().value);
+        }
+      }
+      return places.get(key)||{ch,tab};
+    }
+    function markPlace(id){
+      return view.read?placeOf(id,...view.read.split('/')):{};
+    }
+    // The existing undo records are constructed only after successful writes.
+    // A single stroke may span several regions or replace an earlier range.
+    function changed(before,after,keys){
+      for(const id of keys||new Set([...Object.keys(before),...Object.keys(after)])){
+        const a=before[id],b=after[id];
+        if(a&&!a.removed&&(!b||b.removed))mark('remove',a,null,markPlace(id));
+        else if(b&&!b.removed&&(!a||a.removed||a.text!==b.text))mark('add',b,null,markPlace(id));
+      }
+    }
+    function bookChanges(changes){
+      for(const {before,after} of changes)for(const group of ['marks','ranges'])changed(before[group]||{},after[group]||{});
+    }
+    function removed(r){
+      if(r.kind==='reading'){
+        const t=r.displaySource==='Revision'?'Revision':tab(r.ch,r.item.view);
+        const place=placeOf(r.id,book(r.ch),t,false);
+        mark('remove',r.item,null,{...place,h:place.h||(r.unplaced?null:printed(r.heading))});
+      }
+      if(r.kind==='answer')mark('remove',r.item,null,{ch:book(r.ch),tab:'Questions',topic:Number.isInteger(r.topic)?String(r.topic):null});
+    }
+    function bookmark(place){
+      const ch=book(place.chapter),node=place.unit?one('#copy [data-unit="'+CSS.escape(place.unit)+'"]'):null;
+      mark('bookmark',null,node,{ch,tab:tab(place.chapter,place.readingLayout)});
+    }
+    function opened(id,type,title){
+      u.opened(book(id),type,printed(title));
+    }
+    function media(type,node,title){
+      const inChapter=node.closest('#copy');
+      const chapterId=inChapter?.dataset.chapterId;
+      if(type==='figure'){
+        u.count('picture');
+        // Question images have no printed title. Even their captions can reveal a question.
+        title=inChapter?(window.HazzardChapterContent?.pictureInfo(node)?.[2]||node.alt||node.querySelector(':scope>title')?.textContent):null;
+      }else if(type==='table'){
+        u.count('table');
+        if(!inChapter&&!node.closest('.mistake-rule'))title=null;
+      }
+      opened(chapterId,type,title);
+    }
+    function card(id,page,personal){
+      opened(id,'card',personal?null:/^\d{1,4}(?:[-–]\d{1,4})?$/.test(page)?'p. '+page:null);
+    }
+    function note(item,id){mark('note',item,null,markPlace(id))}
+    function tap(el,name){
+      if(!el)return;
+      // Capture pre-existing marks too, before the reader deletes or edits one.
+      if(view.read&&el.id==='markDelete')markPlace(one('#highlightEditor select')?.value);
+      if(el.matches('summary')&&!el.parentElement.open){
+        if(name==='toggle table'){
+          const label=el.querySelector('.reading-table-subject')?.cloneNode(true);
+          label?.querySelectorAll('button,.point-badge,.exam-count').forEach(b=>b.remove());
+          media('table',el,label?.textContent);
+        }else if(el.matches('.memory-hook>summary')){
+          const id=el.closest('[data-chapter-id]')?.dataset.chapterId||el.closest('#dailyMemoryHook')?.dataset.aidChapter;
+          opened(id,'memory aid',el.querySelector('.memory-aid-label')?.textContent||el.querySelector('strong')?.textContent);
+        }
+      }
+      if(view.phase==='finished'&&(el.closest('.finish-actions,.set-complete,.result-details,.sim-result-breakdown,#appTabs,.chapter-switch')||el.id==='navBack'||el.matches('[data-mcq=prev],#dailyMemoryHook button'))){
+        if(el.matches('[data-set-back]')){
+          const {route}=destination(new URL(el.href));
+          u.end('back to '+(routes[route]||kinds[route]||'chapter'));
+        }else u.end(name);
+      }
+      if(view.kind&&view.phase!=='finished'){
+        const counter={'question list':'list','previous question':'prev','cross out':'cross','save question':'save',
+          'question note':'note','flag explanation':'flag','try again':'retry','mark for review':'flag'};
+        if(name==='answer sources'&&!el.parentElement.open)u.count('sources');
+        else if(Object.hasOwn(counter,name))u.count(counter[name]);
+        else if(el.matches('a[href]')&&el.closest('.mcq-question,.sim-page')){
+          if(el.origin!==location.origin)u.count('outside');
+          else if(chapter(new URL(el.href).searchParams.get('chapter')))u.count('chapter');
+        }
+      }else if(view.read){
+        if(el.matches('summary')&&!el.parentElement.open&&name!=='toggle table')u.count('fold');
+        else if(el.matches('a[href]')&&el.closest('#copy,#tableViewer'))u.count('link');
+      }
+      hit(el);
+      if(el.matches('[data-notebook-mode],[data-mode],#findToggle,.sheet-close,[data-flash-grade],[data-flash-next],#flashcardUndoBtn'))refresh();
+    }
+    document.addEventListener('reader-route-ready',safe(()=>{if(search&&(!search.input.isConnected||search.input.closest('[hidden],[inert]')))commit();inspect()}));
+    document.addEventListener('reader-question-navigation',refresh);
+    document.addEventListener('hazzard-question-change',refresh);
+    document.addEventListener('input',safe(typed),true);
+    document.addEventListener('toggle',e=>{if(e.target.matches('dialog:not(#panel)'))refresh()},true);
+    document.addEventListener('close',e=>{if(e.target.matches('dialog:not(#panel)'))refresh()},true);
+    document.addEventListener('visibilitychange',safe(()=>{if(document.hidden)commit();else refresh()}));
+    addEventListener('popstate',refresh);
+    addEventListener('hazzard-answers-saved',safe(({detail})=>{if(detail&&Object.hasOwn(detail,'first'))u.answer(detail.first)}));
+    addEventListener('hazzard-flashcards-change',refresh);
+    addEventListener('hazzard-today-progress',()=>{if(view.kind==='today'||view.kind==='quick')refresh()});
+    return {tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
+      note:safe(note),changed:safe(changed),bookChanges:safe(bookChanges),removed:safe(removed),bookmark:safe(bookmark),
+      opened:safe(opened),media:safe(media),card:safe(card)};
+  }
   function destination(url){
     const p=url.searchParams,id=p.get('chapter'),panel=p.get('panel'),tab=p.get('tab');
     const modal=['backup','diagnostics','notebook','tools','practice','guide','whatsNew','syllabus','cram'].includes(panel)?panel:null;
@@ -38,28 +349,579 @@
     const fields=['done','left','total','answered','new','reviews','overdue'];
     progress=Object.fromEntries(fields.filter(k=>Number.isSafeInteger(e.detail[k])).map(k=>[k,e.detail[k]]));
   });
+  // This is also the export's zero-use inventory. Only these names may leave the page.
+  const byControl=(field,choices)=>Object.entries(choices).map(([value,name])=>['[data-'+field+'="'+value+'"]',name]);
   const controls=[
-    ['[data-debug]','diagnostics'],['#readerUpdateButton','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
-    ['.open-table,.open-printed-table','table viewer'],['.reading-table-title','toggle table'],['.table-bookmark','bookmark'],
-    ['[data-option]','answer'],['[data-mcq=next]','next question'],['[data-mcq=prev]','previous question'],
-    ['[data-mcq=navigate]','question list'],['[data-mcq]','question control'],['[data-review-link]','today'],
-    ['.chapter-switch a','chapter tab'],['[data-tab]','tab'],['[data-panel]','panel'],['[data-size]','font size'],
-    ['[data-theme-choice]','theme'],['#restoreNotebook','restore backup'],['[data-mark-key]','highlight'],
-    ['summary','section'],['a[href]','link'],['button','button']
+    ['[data-option],[data-choice]','answer'],['[data-cross]','cross out'],
+    ['[data-mcq=next],[data-sim=next]','next question'],['[data-mcq=prev],[data-sim=prev]','previous question'],
+    ['[data-mcq=navigate],[data-sim=grid]','question list'],['[data-review-later]','save question'],
+    ['[data-question-note-toggle]','question note'],['[data-note-done]','finish note'],['.explanation-flag button','flag explanation'],
+    ['.answer-sources>summary','answer sources'],['[data-image]','question picture'],
+    ['.mcq-question a:not(.set-complete *)[href*="chapter="]','chapter from answer'],['.mcq-question a:not(.set-complete *)[target=_blank]','outside reference'],
+    ['.mcq-question a:not(.set-complete *)','answer link'],['#homeQuick','Quick 4'],['[data-review-link]','today'],['.today-overdue a','overdue reviews'],
+    ['[data-overdue-clear]','clear overdue'],['[data-overdue-undo]','undo clear overdue'],
+    ['[data-revision=review]','remove from reviews'],['[data-revision=undo]','undo review removal'],
+    ...byControl('mcq',{'try-again':'try again','next-unanswered':'next unanswered','today-reset':'start today again',
+      'today-reset-confirm':'confirm restart','today-reset-cancel':'cancel restart','clear-filters':'clear filters',
+      'quick-more':'four more',language:'practice language','next-questions':'next questions','review-todays-mistakes':'review mistakes','practice-result-question':'missed question',
+      'redo-set':'redo set',builder:'new test',start:'start test','end-paper':'submit test','finish-paper':'confirm test',
+      'leave-ask':'pause test','leave-paper':'pause and leave test','keep-paper':'continue test','resume-timed':'resume test',
+      'paper-score':'test result','retry-missed':'retry missed',review:'review test',resume:'previous test',
+      load:'reload questions','retry-body':'reload question','retry-finish':'retry submission',save:'retry save'}),
+    ...byControl('sim',{submit:'finish exam',confirm:'confirm exam',cancel:'continue exam',flag:'mark for review',
+      exit:'pause exam','discard-exit':'discard exam','keep-exit':'leave exam','leave-blank':'leave blank exam',
+      resume:'resume exam',review:'review answers',papers:'back to papers',retry:'retry exam save',load:'reload exam',
+      'next-flagged':'next flagged','next-wrong':'next missed','practice-missed':'practise missed',result:'exam result',
+      'remove-result':'remove result'}),
+    ['[data-slot]','go to question'],['[data-result-slot]','exam answer'],['[data-sim-grid-filter]','filter exam list'],
+    ['.set-complete [data-exam-sitting]','sit again'],['[data-exam-sitting]','exam sitting'],['[data-open-result],[data-past-score]','past result'],
+    ['[data-sim-start] button','start exam'],['[data-timed-test]','create test'],['.test-config-link[href*="simulation="]','full past papers'],
+    ['.test-config-link[href*="stats="]','choose questions'],['.test-config-link','clear test search'],
+    ['.show-all','show all'],['.saved-reading a','saved reading'],['[data-set-back]','return from result'],
+    ['.today-flashcards','daily flashcards'],['.finish-actions a[href*="weakTopic"]','next weak spot'],
+    ['.finish-actions a[href*="view=questions"]','next chapter questions'],['.finish-actions a[href*="chapter="]','read summary'],
+    ['.finish-actions a','result link'],['.result-details a,.sim-result-chapter a','review chapter'],
+    ['.question-navigator .directory-question','select from list'],['.directory-question','open question'],
+    ['.directory-start','start questions'],['[data-directory-back]','return to questions'],['.directory-topic-line','topics'],
+    ['.directory-topic-actions button:first-child','all topics'],['.directory-topic-actions button:last-child','accept topics'],
+    ['.directory-topic-actions button','no topics'],['.directory-topic-list input','select topic'],['.directory-control','sitting filter'],
+    ['.topic-performance-row','topic performance'],['.all-topics','all topics list'],['[data-card-passage]','card passage'],
+    ...byControl('kind',{past:'past exams',practice:'practice questions',drug:'medicine filter',class:'medicine classes'}),
+    ...byControl('track',{Subspec:'subspecialty',Basic:'basic'}),
+    ...byControl('mode',{all:'all questions',unanswered:'not answered',saved:'saved questions',weak:'weak spots'}),
+    ['[data-filter-unanswered]','not answered only'],['.question-search select','find scope'],
+    ['.harrison-review-sheet .choice-chips button:first-child','Harrison by section'],
+    ['.harrison-review-sheet .choice-chips button:last-child','Harrison by chapter'],['.harrison-review-sheet a','Harrison set'],
+    ['.chapter-switch [data-summary-mode=quick]','revision tab'],['.chapter-switch a[href*="view=questions"]','questions tab'],
+    ['.chapter-switch [data-summary-mode=full],.chapter-switch a[href*="articles"]','summary tab'],['.chapter-switch a','book tab'],
+    ['[data-tab=home],#appTabs a[href*="home="]','home tab'],['[data-tab=chapters],#appTabs a[href*="tab=chapters"]','chapters tab'],
+    ['[data-tab=practice],#appTabs a[href*="practice="]','practice tab'],['[data-tab=tools],#appTabs a[href*="tab=settings"]','settings tab'],
+    ['#headerNotebook','notebook'],['#navBack','back'],['#navForward','forward'],['#skipToContent','skip to text'],
+    ['#resume','resume'],['#homeKeyNumbers','key numbers'],['#homeScore','progress'],['#homeRecent a','recent chapter'],
+    ['#homeBackup button','home backup'],['#homeGuide','guide'],['#whatsNewButton','what’s new'],['#whatsNewList summary','earlier releases'],
+    ['#practicePaused','resume paused'],['#practiceHarrison','Harrison review'],['#openStatistics','questions and progress'],
+    ['#practiceSyllabus','syllabus'],['#practiceNewCards','learn new cards'],['.practice-grid a[href*="flashcards"]','flashcards'],
+    ['.practice-grid a[href*="drugs"]','medicines'],['[data-letter]','medicine letter'],['.drug-entry>summary','open medicine'],
+    ['[data-drug-page-art]','medicine picture'],['.drug-entry a','medicine reference'],
+    ...byControl('order',{recent:'recent order',chapter:'group by chapter',number:'chapter order',yield:'exam yield',
+      weak:'most marks lost',all:'all cards',due:'due cards'}),
+    ['[data-flash-grade=again]','card again'],['[data-flash-grade=know]','card known'],['[data-flash-next=new]','more new cards'],
+    ['[data-flash-next]','repeat cards'],['#flashcardReveal','reveal card'],['#flashcardUndoBtn','undo card'],
+    ['#flashcardContext','card context'],['.flashcard-sources a','card source'],['#dailyMemoryHook button','finish today'],
+    ...byControl('notebook-mode',{highlights:'notebook highlights',notes:'notebook notes',places:'saved places',tables:'saved tables'}),
+    ['#notebookColour','filter colour'],['.nb-link','open notebook entry'],['.nb-row-actions','notebook actions'],
+    ['#notebookRowMenu [data-remove]','remove entry'],['#notebookUndo button','undo removal'],['#bookmark','bookmark place'],
+    ['#markMore','more highlight actions'],['#markNoteToggle','highlight note'],['#markDelete','remove highlight'],
+    ['#markErase','eraser'],['#pointChip','number highlight'],['#pointRestart','restart numbering'],['[data-ink]','highlight colour'],
+    ['#markUndoToast button','undo mark'],['#keepFlashcards [value=keep]','keep card'],['#keepFlashcards [value=remove]','remove card'],
+    ['[data-mark-key],[data-answer-highlight],[data-range],[data-marked]','highlight'],
+    ['#fastScrollTop','jump to top'],['#fastScrollBottom','jump to end'],['#fastScrollTrack','fast scroll'],
+    ['#guideSectionsButton','guide sections'],['#guideSectionsList a','guide section'],['[data-panel=contents]','sections'],
+    ['.section-group-toggle,[data-group-toggle]','section group'],['.reader-section-link,[data-jump]','jump to section'],
+    ['#readerSectionOutline button','outline'],['#panelExpand','expand panel'],['#closePanel','close panel'],
+    ['.companion-collapse,[data-companion-toggle]','toggle companion'],['.companion-open','open companion'],
+    ['[data-read-toggle]','mark as read'],['.reading-toggle~a','next chapter'],['.exam-count-toggle','asked questions'],
+    ['#chapterRows .chapter-name','open chapter'],['#chapterRows a','chapter questions'],['[data-retry]','retry chapters'],
+    ['#chapterResults a','open chapter result'],['[data-search-group]>summary','search group'],
+    ...byControl('search-in',{summary:'search summaries',book:'search book',table:'search tables',question:'search questions'}),
+    ['#findToggle','find'],['#findClose','close find'],['#findPrevious','previous match'],['#findNext','next match'],
+    ['#chapterSearch','chapters search'],['#notebookSearch','notebook search'],['#drugSearch','medicines search'],
+    ['#findText','page search'],['[data-chapter-question-search]','question search'],['.question-search input','find questions'],
+    ['.harrison-review-sheet input','Harrison search'],['.directory-topic-sheet input[type=search]','topic search'],
+    ['.reading-table-title','toggle table'],['.open-table,.open-printed-table','table viewer'],['.table-bookmark','bookmark'],
+    ['[data-layout=grid]','table grid'],['[data-layout=cards]','table cards'],['.table-close','close table'],['.table-fit','fit table'],
+    ['.zoom-actual','actual size'],['.zoom-fit','fit image'],['.zoom-close','close image'],['.zoom-in,[data-zoom=in]','zoom in'],
+    ['.zoom-out,[data-zoom=out]','zoom out'],['img[role=button]','open picture'],['a.pg','page link'],
+    ['#copy a[href*="chapter=bank"]','reading question'],['#copy a[href*="chapter="]','reading chapter'],['a[target=_blank]','external link'],
+    ['#copy a','reading link'],['[data-size]','font size'],['[data-theme-choice]','theme'],['[data-font]','font'],
+    ['#examDatePick','calendar'],['#examDateClear','clear exam date'],['#examDateSave','save exam date'],
+    ['#readerUpdateButton','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
+    ['#settingsAdvanced a','diagnostics'],['#keepOnPhone','keep offline'],['#goBackNotebook','earlier copies'],
+    ['#backupNotebook','save backup'],['#sendNotebook','send backup'],['#confirmBackupSent','confirm backup'],
+    ['#backupNoteProceed','continue backup'],['#backupNoteWarning button','cancel backup'],['#restoreNotebook','restore backup'],
+    ['#backupKeptItems summary','backup details'],['[data-panel=backup]','backup settings'],['[data-storage-fresh]','start fresh'],
+    ['[data-storage-snapshot]','restore snapshot'],['[data-storage-file]','restore from file'],['#dismissRecovery','dismiss recovery'],
+    ...byControl('debug',{copy:'copy log',save:'save log',clear:'clear log',errors:'clear errors',all:'clear errors and usage',cancel:'cancel clear'}),
+    ['.tip','help'],['.sheet-close','close sheet'],['.sheet-row','sheet choice'],['[data-panel]','panel'],
+    ['.memory-hook>summary','memory aid'],['.cram-card>summary','key numbers chapter'],['summary','section'],['a[href],[role=link]','link'],['textarea','edit note'],['input','field'],['select','select'],
+    ['button,[role=button]','button']
   ];
+  function controlFor(target){
+    const el=target?.closest?.('button,a[href],summary,[role=button],[role=link],select,input,textarea,[data-mark-key],[data-answer-highlight],[data-range],[data-marked],#fastScrollTrack');
+    if(!el||el.disabled)return [];
+    return [el,controls.find(([selector])=>el.matches(selector))?.[1]||'button'];
+  }
+  // The clock is monotonic. Only the calendar and the gap across a restart use wall time.
+  // A running visit needs no timer. On the next event, charge at most the first idle minute.
+  function usageClock(){
+    const clock=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'});
+    const date=ms=>{
+      const p=Object.fromEntries(clock.formatToParts(ms).map(x=>[x.type,x.value]));
+      return {d:p.year+'-'+p.month+'-'+p.day,hour:+p.hour};
+    };
+    const minute=60000,gap=10*minute,day=86400000;
+    const seconds=ms=>Math.round(ms/100)/10;
+    const inc=(o,key,n=1)=>{o[key]=(o[key]||0)+n};
+    const bump=(o,k,ms)=>inc(o[k]||={},Math.round(ms/1000));
+    function bucket(o,k,name){
+      const map=o[k]||=Object.create(null);
+      if(!Object.hasOwn(map,name))map[name]=Object.create(null);
+      return map[name];
+    }
+    const local=()=>({days:{},sits:[]});
+    let data=local(),visit,part,name,meta={},from,active=!document.hidden&&document.hasFocus();
+    let at=performance.now(),wall=Date.now(),last=at,writeAt=at,studyTime=0;
+    let cal=date(wall),phaseTime=0,depth=0,chosen=false,offer,channel;
+    const searches=new Map();
+    const row=(d=cal.d)=>data.days[d]||={d};
+    const screenRow=()=>bucket(row(),'s',name);
+    const questions=(kind=meta.kind,source=meta.source)=>bucket(row(),'q',kind+'/'+(source||'unknown'));
+    const reading=()=>bucket(row(),'r',meta.read);
+    function start(){
+      if(!active||!name)return;
+      if(!part){
+        part={d:cal.d,start:wall,stop:wall,i:[cal.hour,0,0,[],name,null,'other']};
+        data.sits.push(part);
+      }
+      const i=part.i;
+      if(!i[3].includes(name))i[3].push(name);
+      i[4]=name;
+      i[5]=Number.isInteger(meta.left)&&meta.left>=0?meta.left:null;
+      i[6]=meta.phase==='finished'||i[5]===0?'finished':meta.kind?'set':meta.read?'reading':'other';
+      if(!visit){
+        visit={ms:0};
+        const o=screenRow();
+        inc(o,'n');
+        if(meta.read)inc(reading(),'n');
+        if(from)inc(o.f||={},from);
+      }
+    }
+    function leave(){
+      if(!visit)return;
+      const o=screenRow();
+      bump(o,'v',visit.ms);
+      if(visit.ms<=3000)inc(o,'b');
+      from=name;visit=null;
+    }
+    function endPhase(){
+      if(meta.phase==='explanation'&&meta.kind&&phaseTime>0){
+        const q=questions();
+        bump(q,'e',phaseTime);
+        if(depth)inc(q.p||={},depth);
+      }
+      phaseTime=depth=0;chosen=false;
+    }
+    function charge(ms){
+      if(ms<=0||!visit||!part)return;
+      inc(screenRow(),'t',ms);
+      if(meta.read){
+        inc(reading(),'t',ms);
+        for(const {title,share} of focus)inc(bucket(reading(),'h',title),'t',ms*share);
+      }else if(meta.q){
+        inc(questionTab(meta.q),'t',ms);
+        inc(subject(meta.q),meta.phase==='explanation'?'e':'t',ms);
+      }
+      visit.ms+=ms;studyTime+=ms;phaseTime+=ms;part.i[1]+=ms;
+    }
+    function tick(input=false){
+      const now=performance.now(),stamp=Date.now(),elapsed=now-at;
+      const ms=active?Math.max(0,Math.min(elapsed,last+minute-at)):0;
+      // A changed clock must never extend a visit. Split real activity at Israel midnight.
+      if(Math.floor(stamp/minute)!==Math.floor(wall/minute)){
+        const next=date(stamp);
+        if(next.d!==cal.d&&ms&&Math.abs(stamp-wall-elapsed)<2000){
+          const split=Math.max(0,Math.min(ms,Math.floor(stamp/minute)*minute-wall));
+          charge(split);cal=next;charge(ms-split);
+        }else{charge(ms);cal=next}
+      }else charge(ms);
+      if(now-last>=gap){leave();endPhase();part=null;searches.clear()}
+      wall=stamp;at=now;
+      if(input)last=now;
+      if(active&&now-last<minute){
+        start();
+        if(part)part.stop=stamp;
+      }
+    }
+    function screen(next,info={}){
+      tick();
+      if(name!==next)leave();
+      if(meta.read!==info.read)resetSections();
+      if(info.q&&info.token!==meta.token&&active){
+        inc(subject(info.q),'n');
+        const tab=questionTab(info.q);inc(tab,'n');
+        if(info.total>0)tab.p=Math.max(tab.p||0,Math.ceil(4*(info.position+1)/info.total));
+      }
+      if(meta.phase!==info.phase||meta.token!==info.token||meta.kind!==info.kind)endPhase();
+      name=next;meta=info;
+      if(at-last<minute)start();
+    }
+    function chosenNow(){
+      tick();
+      if(!chosen&&meta.kind&&meta.phase==='question'){
+        bump(questions(),'a',phaseTime);chosen=true;
+      }
+    }
+    function grades(kind,source,n,right,wrong){
+      tick();
+      if(!kind||!n)return;
+      const q=questions(kind,source);
+      if(part)part.i[2]+=n;
+      inc(q,'n',n);
+      if(right)inc(q,'right',right);
+      if(wrong)inc(q,'wrong',wrong);
+    }
+    function fault(reason){
+      if(active&&name)inc(bucket(row(),'f',name),reason);
+    }
+    // Only a chapter number and numeric topic leave the transient question view.
+    // The exporter resolves both against the published titles, never question text.
+    function chapter(q){
+      const raw=String(q?.chapter||'').replace(/^ima-harrison-\d+e-ch/,'H');
+      return /^(?:H?\d{1,3}|law|articles)$/.test(raw)?raw:null;
+    }
+    const topic=q=>Number.isInteger(q?.topic)?String(q.topic):null;
+    const subject=q=>bucket(row(),'topics',topic(q)||'unknown');
+    const questionTab=q=>bucket(row(),'r',(chapter(q)||'unknown')+'/Questions');
+    function gradedTopic(q,result,review=false){
+      if(!q)return;
+      const o=subject(q);inc(o,'answers');inc(questionTab(q),'answers');
+      if(result==='right'||result==='wrong')inc(o,result);
+      if(review)inc(o,'reviews');
+    }
+    let focus=[],lastVisible;
+    function resetSections(){focus=[];lastVisible=null}
+    function sections(){
+      if(!meta.read||!active)return;
+      const view=window.HazzardSections?.visible();
+      if(!view||!view.rows.length)return;
+      const {rows,top,bottom}=view;
+      tick();
+      const first=Math.max(0,rows.findLastIndex(r=>r.top<=top));
+      let end=first;
+      const visible=[];
+      // Rows skipped in one swipe have zero dwell, not an invented read.
+      if(lastVisible?.rows===rows&&first>lastVisible.end){
+        for(let j=lastVisible.end;j<first;j++){
+          const h=rows[j].row.title;
+          if(h)inc(bucket(reading(),'h',h),'skip');
+        }
+      }
+      while(end<rows.length&&rows[end].top<bottom){
+        const {row:{title},top:y}=rows[end++];
+        const height=Math.min(rows[end]?.top??bottom,bottom)-Math.max(y,top);
+        if(!title||height<=0)continue;
+        visible.push({title,height});
+        if(!focus.some(f=>f.title===title))inc(bucket(reading(),'h',title),'n');
+      }
+      const height=visible.reduce((s,r)=>s+r.height,0);
+      focus=visible.map(r=>({title:r.title,share:r.height/height}));
+      lastVisible={rows,first,end};
+    }
+    function mark({ch,tab,h,topic:tag,c,add,remove,words,note,bookmark}){
+      const [id,mode]=meta.read?.split('/')||[];
+      const place={ch:ch||id||chapter(meta.q),tab:tab||mode||(meta.q?'Questions':null),
+        h:h||focus[0]?.title||null,topic:tag??topic(meta.q),
+        c:['yellow','blue','pink','green','purple'].includes(c)?c:null};
+      const values={add,remove,words,note,bookmark};
+      const list=row().marks||=[];
+      let entry=list.find(r=>Object.keys(place).every(k=>place[k]===r[k]));
+      if(!entry){entry=place;list.push(entry)}
+      for(const [k,n] of Object.entries(values))if(Number.isSafeInteger(n)&&n>0)inc(entry,k,n);
+    }
+    function opened(ch,type,title){
+      const list=row().opened||=[];
+      ch=ch||meta.read?.split('/')[0]||chapter(meta.q);
+      title=title||null;
+      const entry=list.find(r=>r.ch===ch&&r.title===title&&r.type===type);
+      if(entry)entry.n++;else list.push({ch,type,title,n:1});
+    }
+    document.addEventListener('change',event=>{
+      const el=event.target;
+      if(meta.read&&el.matches?.('[data-read-toggle]')&&el.checked)inc(reading(),'read');
+    });
+    const track={
+      mark,opened,sections,gradedTopic,chapter,headingFor:node=>window.HazzardSections?.headingFor(node),
+      screen,chosen:chosenNow,grades,
+      answer(outcome){
+        chosenNow();
+        gradedTopic(meta.q,outcome,meta.review);
+        grades(meta.kind,meta.source,1,Number(outcome==='right'),Number(outcome==='wrong'));
+      },
+      count(key,n=1){
+        if(meta.kind)inc(questions(),key,n);
+        else if(meta.read)inc(reading(),key,n);
+      },
+      quarter(n){
+        if(meta.phase==='explanation')depth=Math.max(depth,n);
+        if(meta.read){const r=reading();r.p=Math.max(r.p||0,n)}
+      },
+      startSearch(box){
+        tick();
+        if(searches.get(box)?.done||!searches.has(box))searches.set(box,{start:studyTime});
+      },
+      search(box,letters,empty){
+        tick();
+        const s=searches.get(box)||{start:studyTime};
+        if(s.done)return;
+        const x=bucket(row(),'x',box);
+        inc(x,'n');inc(x,'l',letters);
+        if(empty===true)inc(x,'miss');
+        if(empty===null)inc(x,'unknown');
+        s.done=true;searches.set(box,s);
+      },
+      hit(box){
+        tick();
+        const s=searches.get(box);if(!s?.done||s.hit)return;
+        const x=bucket(row(),'x',box);
+        inc(x,'hit');inc(x,'t',studyTime-s.start);s.hit=true;
+      },
+      end(step){if(name)inc(bucket(row(),'end',name),step)}
+    };
+
+    // Rows contain counters, duration histograms and high-water marks. A transaction
+    // adds this window's delta to the latest row, never a previously read snapshot.
+    function merge(to,delta,group){
+      for(const [k,v] of Object.entries(delta)){
+        if(!group&&k==='d')continue;
+        if(!group&&(k==='marks'||k==='opened')){
+          const list=to[k]||=[];
+          const fields=k==='marks'?['ch','tab','h','topic','c']:['ch','type','title'];
+          for(const entry of v){
+            const match=list.find(x=>fields.every(f=>x[f]===entry[f]));
+            if(match){for(const [key,n] of Object.entries(entry))if(!fields.includes(key))inc(match,key,n)}
+            else list.push({...entry});
+          }
+          continue;
+        }
+        if(k==='i'&&Array.isArray(v))(to.i||=[]).push(...v);
+        else if(typeof v==='object')merge(Object.hasOwn(to,k)?to[k]:(to[k]=Object.create(null)),v,group||k);
+        else if(group==='r'&&k==='p')to[k]=Math.max(to[k]||0,v);
+        else inc(to,k,v);
+      }
+    }
+    function add(saved,batch,today){
+      const db=saved||{days:{},omitted:0};
+      const get=d=>db.days[d]||={d};
+      for(const r of Object.values(batch.days))merge(get(r.d),r);
+      for(const {d,start,stop,i} of batch.sits){
+        const prev=db.tail,prior=prev&&db.days[prev.d]?.i?.at(-1);
+        if(prior&&start-prev.stop<gap&&stop-prev.start>=0){
+          prior[1]+=i[1];prior[2]+=i[2];
+          prior[3]=[...new Set([...prior[3],...i[3]])];
+          if(stop>=prev.stop)prior.splice(4,3,...i.slice(4));
+          prev.start=Math.min(prev.start,start);prev.stop=Math.max(prev.stop,stop);
+        }else{
+          (get(d).i||=[]).push(i.slice());
+          db.tail={d,start,stop};
+        }
+      }
+      if(batch.update)db.update=batch.update;
+      if(db.update&&batch.returned&&batch.returned.version!==db.update.version){
+        const dt=batch.returned.at-db.update.at;
+        if(dt>=0&&dt<gap&&db.update.screen===batch.returned.screen)
+          bump(get(today).u||={},'back',dt);
+        delete db.update;
+      }
+      // Keep 90 local dates. Fold older dates into Monday weeks. Do not expire
+      // a notebook year's diagnostics just because one boot claims a far future date.
+      const now=Date.parse(today),dates=Object.keys(db.days).sort();
+      for(const d of dates){
+        const ms=Date.parse(d.replace(/^W/,'')),age=(now-ms)/day;
+        if(age>3660||!Number.isFinite(age))continue;
+        if(age>=(d.startsWith('W')?371:365))delete db.days[d];
+        else if(age>=90&&!d.startsWith('W')){
+          const monday=ms-((new Date(ms).getUTCDay()+6)%7)*day;
+          merge(get('W'+new Date(monday).toISOString().slice(0,10)),db.days[d]);
+          delete db.days[d];
+        }
+      }
+      const keys=Object.keys(db.days).sort((a,b)=>a.replace(/^W/,'').localeCompare(b.replace(/^W/,'')));
+      // The local hard bound covers even a clock that repeatedly jumps to the future.
+      while(keys.length>144){delete db.days[keys.shift()];db.omitted++}
+      return db;
+    }
+    function fold(rows){
+      let saved=rows.find(r=>!r.sits);
+      for(const batch of rows)if(batch.sits)saved=add(saved,batch,cal.d);
+      return saved;
+    }
+    H.usage('fold',fold).catch(()=>{});
+
+    function flush(){
+      if(!data.sits.length&&!Object.keys(data.days).length)return;
+      const batch=data;
+      data=local();part=null;writeAt=at;
+      if(active)H.usage('merge',rows=>add(fold(rows),batch,cal.d)).catch(()=>{});
+      else H.usage('append',batch).catch(()=>{});
+      if(active)start();
+    }
+    function activity(scroll=false){
+      if(document.hidden)return;
+      if(!active&&!scroll&&document.hasFocus())resume();
+      if(!active)return;
+      tick(true);
+      if(at-writeAt>=minute)flush();
+    }
+    function pause(){
+      if(!active)return;
+      tick();active=false;
+    }
+    function hide(){
+      pause();leave();endPhase();flush();
+    }
+    function resume(){
+      if(document.hidden||active||!document.hasFocus())return;
+      tick(true);active=true;start();channel?.postMessage('active');
+    }
+    addEventListener('blur',pause);
+    addEventListener('focus',resume);
+    addEventListener('pagehide',hide);
+    addEventListener('pageshow',resume);
+    document.addEventListener('visibilitychange',()=>document.hidden?hide():resume());
+    function reset(){
+      data=local();part=visit=from=null;phaseTime=depth=studyTime=0;chosen=false;searches.clear();
+      at=last=writeAt=performance.now();wall=Date.now();cal=date(wall);
+    }
+    try{
+      channel=new BroadcastChannel('hazzard-diagnostics');
+      channel.onmessage=e=>{
+        if(e.data==='clear')reset();
+        if(e.data==='active')pause();
+      };
+      if(active)channel.postMessage('active');
+    }catch{}
+    async function clear(){
+      try{
+        await H.usage('clear');
+        reset();channel?.postMessage('clear');return true;
+      }catch{return false}
+    }
+    function describe(r){
+      for(const o of Object.values(r.s||{})){
+        o.t=seconds(o.t||0);
+        if(o.z)o.z=seconds(o.z);
+        if(o.f)o.f=Object.fromEntries(Object.entries(o.f).sort((a,b)=>b[1]-a[1]).slice(0,5));
+        const values=Object.keys(o.v||{}).map(Number).sort((a,b)=>a-b);
+        const count=Object.values(o.v||{}).reduce((a,b)=>a+b,0);
+        const middle=k=>{let n=0;return values.find(v=>(n+=o.v[v])>=k)};
+        o.m=count?(middle(Math.floor((count+1)/2))+middle(Math.ceil((count+1)/2)))/2:null;
+        o.h=values.at(-1)??null;
+        delete o.v;
+      }
+      for(const group of [r.r,r.x,r.topics])for(const o of Object.values(group||{})){
+        if(o.t!=null)o.t=seconds(o.t);
+        if(o.e!=null)o.e=seconds(o.e);
+        for(const h of Object.values(o.h||{}))h.t=seconds(h.t||0);
+      }
+      for(const i of r.i||[])i[1]=seconds(i[1]);
+      return r;
+    }
+    async function report(){
+      try{
+        tick();
+        const snapshot=structuredClone(data);
+        const db=add(fold(await H.usage('read')),snapshot,cal.d);
+        const latest=db.tail&&db.days[db.tail.d]?.i?.at(-1);
+        if(latest&&wall-db.tail.stop>=0&&wall-db.tail.stop<gap)latest[6]='open';
+        const days=Object.values(db.days).sort((a,b)=>a.d.replace(/^W/,'').localeCompare(b.d.replace(/^W/,''))).map(describe);
+        return {today:cal.d,known:[...new Set(controls.map(c=>c[1]))],days,omitted:db.omitted};
+      }catch{return null}
+    }
+    // Only fixed selectors can name a missed target. Never derive a name from HTML,
+    // a user-edited note, the contents of a link, or the ID of a question.
+    const owners=['.mcq-choice','.mcq-stem','.mcq-explanation','.mcq-feedback','.mcq-question','.mcq-topic',
+      '.mcq-toolbar','.mcq-page','.reading-table-title','.reading-table-frame','.reading-table','.study-block',
+      '.memory-hook','.key-numbers','.chapter-switch','.notebook-row','.chapter-row','.card-actions',
+      '.practice-card','.settings-row','.flashcard','.drug-row','#readerNotice','#chapterHeader','#appTabs',
+      '#mcqViewport','#markBar','#readerScroll','#panel','#desk','#library'];
+    const target=owners.join(',');
+    let clicked,clickedAt=-Infinity,backAt=-Infinity,headerAt=-Infinity,tapAt,waiting;
+    function back(now){
+      if(now-backAt<=3000)fault('back twice');
+      backAt=now;
+    }
+    addEventListener('popstate',e=>{
+      const now=performance.now(),idx=e.state?.hazzardTrail?.index;
+      if(now-headerAt>600&&idx<window.HazzardRouter?.trail?.().cursor)back(now);
+    },true);
+    function tap(el,label,node){
+      activity();if(!active)return;
+      if(!el){
+        const owner=node.closest?.(target);
+        fault('miss '+(owners.find(s=>owner?.matches(s))||'other'));
+        return;
+      }
+      inc(row().c||={},label);
+      if(clicked===el&&at-clickedAt<=600)fault('repeat '+label);
+      clicked=el;clickedAt=tapAt=at;
+      if(el.id==='navBack')back(headerAt=at);
+      if(el.id==='readerUpdateButton'){
+        inc(row().u||={},'take');
+        data.update={at:wall,screen:name,version:window.HazzardRelease?.version};
+      }
+    }
+    function route(r){
+      waiting={r,start:r.start-tapAt<=1000?tapAt:null,logged:0};
+      tapAt=null;clicked=null;
+    }
+    function settled(r){
+      if(!active||!name||waiting?.r!==r)return;
+      if(!data.returned&&r.cold)data.returned={at:Date.now(),screen:name,version:window.HazzardRelease?.version};
+      if(waiting.start==null)return;
+      const ms=r.start+r.settledMs-waiting.start;
+      if(ms<=1000||ms>=minute)return;
+      const o=screenRow();
+      if(!waiting.logged)inc(o,'w');
+      inc(o,'z',ms-waiting.logged);waiting.logged=ms;
+    }
+    function offered(version){
+      if(!version||offer===version||!active)return;
+      if(document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])'))return;
+      offer=version;inc(row().u||={},'offer');
+    }
+    // Count visible trouble panels by role only. A hidden placeholder is not a failure.
+    const alerts='[role=alert],#readerNotice,#highlightStorageStatus',shown=new WeakSet();
+    function notice(el){
+      if(!el.isConnected||el.closest('[hidden]')||!el.hasChildNodes()){shown.delete(el);return}
+      if(shown.has(el))return;
+      shown.add(el);
+      fault(el.matches('.mcq-recovery')?'recovery':el.matches('#readerNotice')?'notice':el.matches('#highlightStorageStatus')?'storage':'alert');
+    }
+    new MutationObserver(changes=>{
+      for(const m of changes){
+        if(m.target.matches?.(alerts))notice(m.target);
+        for(const el of m.addedNodes)if(el.nodeType===1){
+          if(el.matches(alerts))notice(el);
+          else if(el.childElementCount)el.querySelectorAll(alerts).forEach(notice);
+        }
+      }
+    }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
+    return {track,report,clear,tap,activity,fault,route,settled,offered};
+  }
+  const usage=usageClock();
   const remember=type=>keep(events,{at:stamp(),type,...context()});
   document.addEventListener('click',e=>{
-    const el=e.target.closest?.('a,button,summary,[data-mark-key]');if(!el)return;
-    action=controls.find(([selector])=>el.matches(selector))?.[1]||'control';
+    const [el,label]=controlFor(e.target);
+    if(e.isTrusted){
+      usage.tap(el,label,e.target);
+      window.HazzardDebug?.study?.tap(el,label);
+    }
+    if(!el)return;
+    action=label;
     remember('tap');
   },true);
-  for(const type of ['pointerdown','wheel','keydown'])addEventListener(type,()=>{input++},{capture:true,passive:true});
+  for(const type of ['pointerdown','wheel','keydown'])addEventListener(type,e=>{
+    input++;if(e.isTrusted)usage.activity();
+  },{capture:true,passive:true});
+  addEventListener('scroll',()=>{
+    usage.activity(true);window.HazzardDebug?.study?.scroll();
+  },{capture:true,passive:true});
   addEventListener('popstate',()=>{action='back or forward';remember('history')},true);
   function begin(url){
     where=destination(url);
     current=keep(opens,{at:stamp(),...where,cold:first,start:first?0:performance.now(),firstRenderMs:null,settledMs:null,
       shifts:0,shiftScore:0,largestShift:0},20);
-    first=false;remember('open');
+    usage.route(current);first=false;remember('open');
   }
   function ready(){
     const row=current;if(!row)return;
@@ -69,7 +931,7 @@
       // Wait for a quiet interval. Count the last changed frame, excluding the wait itself.
       row.settledMs=row.firstRenderMs;
       row.lastPaint=performance.now();
-      row.input=input;
+      row.input=input;usage.settled(row);
     }));
   }
   document.addEventListener('reader-route-ready',ready);
@@ -79,7 +941,7 @@
     r.shifts++;r.largestShift=Math.max(r.largestShift,round(e.value*10000)/10000);
     if(!e.hadRecentInput)r.shiftScore=round((r.shiftScore+e.value)*10000)/10000;
     if(r.input===input&&e.startTime>r.lastPaint&&e.startTime-r.lastPaint<=1000){
-      r.lastPaint=e.startTime;r.settledMs=round(e.startTime-r.start);
+      r.lastPaint=e.startTime;r.settledMs=round(e.startTime-r.start);usage.settled(r);
     }
   });
   const pending=new WeakMap();
@@ -90,7 +952,10 @@
     pending.set(el,setTimeout(()=>{
       if(row!==current||before!==input||!el.isConnected)return;
       const landed=round(el.scrollTop);
-      if(Math.abs(landed-wanted)>3)keep(restores,{at:stamp(),...where,place,wanted:round(wanted),landed},12);
+      if(Math.abs(landed-wanted)>3){
+        usage.fault('scroll did not land');
+        keep(restores,{at:stamp(),...where,place,wanted:round(wanted),landed},12);
+      }
     },400));
   }
   for(const kind of ['longtask','long-animation-frame']){
@@ -136,7 +1001,8 @@
   addEventListener('unhandledrejection',e=>H.error('unhandled rejection',e.reason));
   // Preparing an export needs the storage and cache readers only when Settings opens it.
   window.HazzardDebug={
-    begin,expectScroll,recent,
+    begin,expectScroll,recent,usage:usage.report,clearUsage:usage.clear,offer:usage.offered,
+    failure:type=>usage.fault('error '+type),
     report:()=>({progress,performance:{...timing,...recent(),failedFetches:failed.slice()}}),
     clearSamples(){
       for(const a of [failed,events,opens,stalls,restores])a.length=0;
@@ -144,4 +1010,6 @@
       current=null;action='clear';
     }
   };
+  if(location.pathname.endsWith('/guide.html'))usage.track.screen('Guide');
+  else window.HazzardDebug.study=usageObserver(usage.track);
 })();

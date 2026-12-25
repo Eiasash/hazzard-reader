@@ -969,7 +969,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           draft.finished=true;draft.position=position;draft.finishedAt=draft.at=Date.now();
           write(PAPER_KEY,{version:1,settings,paper:draft,at:draft.at});
           for(const [id,state] of Object.entries(grades))answers.set(id,state);
-          if(Object.keys(grades).length)HazzardMCQ.gradesSaved(grades);
+          if(Object.keys(grades).length)HazzardMCQ.gradesSaved(grades,()=>({kind:'test',grades:Object.entries(attempts.items).map(([id,[entry]])=>{
+            const q=byId.get(id);
+            return [q,entry[2],entry[1]];
+          })}));
           dispatchEvent(new Event('hazzard-review-change'));
         }
         paper=draft;paperPending=false;finishError='';storageError='';
@@ -1333,6 +1336,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         else window.HazzardLoadScript?.('js/law-cards.js').then(runLawLinks).catch(()=>{});
 
       }
+      // The displayed question has no source or remaining count in its markup.
+      window.HazzardDebug?.study?.shown(host,q,position,list.length,state.checked,todayMode&&!reviewBatch?.next&&inReviewBatch(q),
+        ()=>todayMode?null:mockMode?paper.ids.length-testAnswerCount(paper):
+          fixedPractice?list.reduce((n,row)=>n+Number(freshSitting()&&!retryAnswers.has(row.id)||!doneInSet(row)),0):null);
       if(!keepQuestion)mountQuestionControls(host);
       saveView();
     }
@@ -2116,7 +2123,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(isCorrect)todayMisses.delete(q.id);else todayMisses.set(q.id,at);
           persistTodaySession();
         }
-        HazzardMCQ.gradesSaved({[q.id]:nextState});
+        HazzardMCQ.gradesSaved({[q.id]:nextState},{first:log?.entry[2]?(isCorrect?'right':'wrong'):null});
         const y=host.scrollTop;render('answer');host.scrollTop=y;
         host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});
         revealExplanationOnAnswer();
