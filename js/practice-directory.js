@@ -661,6 +661,7 @@ window.HazzardPracticeDirectory = (() => {
       status.hidden=false;
       status.classList.toggle('weak-empty',selection.mode==='weak'&&!matches.length);
       shown=matches;
+      window.HazzardDebug?.study?.matches(filters.input,matches.length);
       if(timed)timed.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
       count();
       results.classList.remove('question-sittings');

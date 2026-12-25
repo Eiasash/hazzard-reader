@@ -536,6 +536,7 @@ function writeBookChanges(changes){
   if(localStorage.getItem(HazzardFlashcardStore.KEY))HazzardFlashcardReading.askKeep(removedCards);
 }
 function undoBookChanges(changes){
+  window.HazzardDebug?.study?.bookChanges(changes);
   return ()=>{
     const writes=[];
     for(const {key,before,after} of changes){
@@ -551,6 +552,7 @@ function undoBookChanges(changes){
       writes.push({key,before:current,after:before});
     }
     writeBookChanges(writes);
+    window.HazzardDebug?.study?.bookChanges(writes);
   };
 }
 function undoBookChange(before,after){

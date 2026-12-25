@@ -169,11 +169,11 @@ self.HazzardHealth = (() => {
     });
   }
   async function timeline(){
-    const saved=state((await rows('last'))[0]);
+    const saved=state(await database.run('last','readonly',tx=>tx.objectStore('last').get('updateError')));
     return saved.timeline.filter(e=>label(e?.phase)).map(e=>({at:date(e.at),phase:e.phase,...details(e)}));
   }
   async function lastUpdateError(){
-    const saved=state((await rows('last'))[0]);
+    const saved=state(await database.run('last','readonly',tx=>tx.objectStore('last').get('updateError')));
     return saved.failure?cleanError(saved.failure):null;
   }
   async function storage(row){
@@ -197,6 +197,7 @@ self.HazzardHealth = (() => {
     const reason=reasons.find(code=>message.startsWith(code));
     const row=cleanError({at:now(),source,message,type:errorType(e),version:self.HazzardRelease?.version,online:navigator.onLine,
       hidden:self.document?.hidden,...current(),reason,frames:frames(e?.stack),...extra});
+    self.HazzardDebug?.failure?.(row.type);
     await storage(row);
     const log=write('errors',s=>{
       s.add(row);
@@ -274,6 +275,28 @@ self.HazzardHealth = (() => {
     if(!message||(e?.name&&e.name!=='Error')||/\b(?:undefined|null|is not a function|is not defined|Unexpected token|JSON\.parse|not valid JSON|properties of)\b/.test(message))return fallback;
     return message;
   }
-  return {errorType,pathOnly,frames,error,release,totals,rows,trace,timeline,lastUpdateError,context:current,setContext:get=>{context=get;},
-    isQuota,isNetwork,plain,NOTEBOOK_FULL,clear:()=>Promise.all(['errors','last'].map(k=>write(k,s=>s.clear())))};
+  // At pagehide Chrome can discard the document before even one read callback.
+  // Enqueue the complete delta synchronously on the warm connection and commit it.
+  // Fold pending deltas under one transaction on reopen, including both windows.
+  function usage(mode,work){
+    return database.run('last',mode==='read'?'readonly':'readwrite',tx=>{
+      const store=tx.objectStore('last'),range=IDBKeyRange.bound('usage','usage~');
+      if(mode==='clear')return store.delete(range);
+      if(mode==='append'){
+        store.put(work,'usage-'+Date.now()+'-'+crypto.randomUUID());
+        tx.commit?.();return;
+      }
+      const get=store.getAll(range);
+      if(mode!=='read')get.onsuccess=()=>{
+        if(mode==='fold'&&!get.result.some(r=>r.sits))return;
+        try{
+          const merged=work(get.result);
+          store.delete(range);store.put(merged,'usage');
+        }catch{tx.abort()}
+      };
+      return get;
+    });
+  }
+  return {usage,errorType,pathOnly,frames,error,release,totals,rows,trace,timeline,lastUpdateError,context:current,setContext:get=>{context=get;},
+    isQuota,isNetwork,plain,NOTEBOOK_FULL,clear:()=>Promise.all([write('errors',s=>s.clear()),write('last',s=>s.delete('updateError'))])};
 })();

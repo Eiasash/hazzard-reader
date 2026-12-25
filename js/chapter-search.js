@@ -621,6 +621,7 @@ async function searchChapters(groups){
     (!guessed.length?'':guessed.length===whole.length?' '+how:' · '+number(guessed.length)+' '+how);
   const result=whole.length?count:rows.length?'No exact matches - showing partial matches':'No matches.';
   status.textContent=chapterOnly?result:HazzardSearchTerms.resultLine(result,problems);
+  window.HazzardDebug?.study?.matches(input,rows.length|| (problems.length?null:0));
 }
 // The reader is about to type: the shared search terms and the medicines' names are read beside the first letters.
 $('#chapterSearch').addEventListener('focus',()=>{

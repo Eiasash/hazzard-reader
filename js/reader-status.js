@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v1001', RELEASED = '25.12.2026';
+  const VERSION = 'v1002', RELEASED = '25.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;
@@ -163,6 +163,7 @@
       if (detail.dataset.status !== state) detail.dataset.status = state;
       setFlag(updateProgress, 'hidden', !pending);
       if(pending && updateProgress.textContent!==text)updateProgress.textContent=text;
+      if(!applying&&(next||reload))window.HazzardDebug?.offer?.(incoming||versions.get(sw.controller));
       setFlag(updateButton, 'hidden', state !== 'waiting');
       if (updateButton.textContent !== text) updateButton.textContent = text;
       setFlag(updateButton, 'disabled', applying);

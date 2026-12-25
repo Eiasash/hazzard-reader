@@ -60,7 +60,7 @@ window.HazzardFlashcards = (() => {
     if(plan.done){host.replaceChildren();host.hidden=true;return;}
     const hook=await dailyHook();
     if(!host.isConnected||host.hidden||!dailyRoute()||dailyState()!==plan)return;
-    if(hook)host.append(HazzardMemoryAids.render(hook.chapter,[hook.aid],false));
+    if(hook){host.dataset.aidChapter=hook.chapter;host.append(HazzardMemoryAids.render(hook.chapter,[hook.aid],false));}
     const finish=document.createElement('button');finish.type='button';finish.className='primary';finish.textContent='Finish today';
     // The day ends on the one Today finish screen: score, missed questions and the next step.
     finish.onclick=()=>{plan.done=true;saveDaily();HazzardRouter.go('?chapter=bank&review=1&today=1');};
@@ -246,6 +246,7 @@ window.HazzardFlashcards = (() => {
     if(missingCard)showError('This flashcard could not be found in the deck.');
     const modeLabel = session.order === 'new' ? 'Learning new · ' : '';
     if (card) {
+      if(article.dataset.cardId!==card.id)window.HazzardDebug?.study?.card(card.chapter,card.page,isPersonal(card.id));
       article.dataset.cardId = card.id;
       const previous=records[card.id];
       const knownStep=HazzardReview.advance(previous?.step??0,true,!previous);
