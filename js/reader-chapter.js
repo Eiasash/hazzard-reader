@@ -244,7 +244,7 @@ function insertParagraphBreak(p,pieces,offset,kind){
 }
 const bookParagraph='p:not([hidden],.eyebrow,.reading-source-former,.reading-tested-former,.section-sources,.study-sources,.read-opening-page-source,[data-reader-metadata])';
 const bookMediaFrame='figure,.reading-table-frame,table,.table-wrap:has(>table)';
-const bookMediaAccessory='.reading-guidance-link,.reading-source-former,.book-section-notes,p:has(>a[data-standalone-link]:only-child),.reading-section-footer,.reading-asked,.book-table-footnote,.reading-tested-former,.reading-media-footer,.book-reference-target,[data-printed-object],.exam-missed[data-reader-metadata=exam],.caption-in-image,.book-media-caption,[data-table-heading-copy]';
+const bookMediaAccessory='.dose-note-open,.study-current-practice,.note.reader-guidance[hidden],.reading-empty-anchor,.reading-guidance-link,.reading-source-former,.book-section-notes,p:has(>a[data-standalone-link]:only-child),.reading-section-footer,.reading-asked,.book-table-footnote,.reading-tested-former,.reading-media-footer,.book-reference-target,[data-printed-object],.exam-missed[data-reader-metadata=exam],.caption-in-image,.book-media-caption,[data-table-heading-copy]';
 function bookTableTranscripts(root){
   const members=new Set();
   let group=null;
@@ -270,7 +270,7 @@ function joinsWithBookMedia(node,frame){
   const id=label.match(printedObject)?.[0].toLowerCase().replace(/[–—.]/g,'-');
   return !!id&&node.textContent.match(printedObject)?.[0].toLowerCase().replace(/[–—.]/g,'-')===id;
 }
-const bookPageBreak=node=>node.matches?.('p')&&/^[.\s]*$/.test(paragraphText(node).text.trim())&&
+const bookPageBreak=node=>node.matches?.('p')&&/^(?:[.\s]*|\(Continued\)\s*)$/i.test(paragraphText(node).text.trim())&&
   !node.matches('.read-opening-page-source');
 function mergeBookContinuations(root){
   const transcripts=bookTableTranscripts(root);
@@ -294,9 +294,11 @@ function mergeBookContinuations(root){
       if(!next?.matches?.(bookParagraph)||p.querySelector('img,svg')||next.querySelector('img,svg'))break;
       const before=paragraphText(p).text.trimEnd(),after=paragraphText(next).text.trimStart();
       const atPage=p.querySelector('.pg')||between.some(bookPageBreak)||next.querySelector('.pg');
-      const lower=/^\p{Ll}/u.test(after);
+      const moved=p._mediaContinuation===next;
       const incomplete=before&&!/[.!?]["”’)\]]*$/.test(before);
-      if(!lower||!incomplete||!frame&&mediaEnd<0&&!atPage&&(before.length<24||after.length<8)||!atPage&&/[;:]$/.test(before))break;
+      const continuation=/^\p{Ll}/u.test(after)||
+        (moved||frame||atPage)&&(/\b(?:among|about|to|the|that|of|in|with|and|or)\s*$/i.test(before)&&/^[\p{Lu}\d]/u.test(after));
+      if(!continuation||!incomplete||!moved&&!frame&&mediaEnd<0&&!atPage&&(before.length<24||after.length<8)||!atPage&&/[;:]$/.test(before))break;
       const media=between.slice(0,mediaEnd+1),inline=between.slice(mediaEnd+1);
       // A frame and its labels can be moved whole. Do not replace a paragraph
       // element that owns a highlight unit directly.
@@ -361,6 +363,11 @@ function layOutOrdinalPoints(root){
         }
       }
       if(leadStart>0&&leadStart<first)gaps.add(leadStart);
+    }
+    for(const item of p.querySelectorAll('.reading-ordinal-point')){
+      let next=item.nextSibling;
+      while(next?.nodeType===3&&!next.data.trim())next=next.nextSibling;
+      if(next&&/^\s*[.!?]\s*$/.test(next.textContent))item.append(next);
     }
     const {pieces}=paragraphText(p);
     for(const at of [...gaps].sort((a,b)=>b-a))insertParagraphBreak(p,pieces,at,'paragraph');
@@ -605,7 +612,7 @@ for(const block of reader.copy.querySelectorAll(':is(li,p,td,th,dd):has(a[href])
   const href=parts[0].getAttribute('href');
   if(parts.every(a=>a.getAttribute('href')===href)&&parts.map(a=>a.textContent).join('').replace(/\s+/g,'')===block.textContent.replace(/\s+/g,''))for(const a of parts){a.dataset.standaloneLink='';a.dataset.splitLink='';}
 }
- HazzardChapterContent.wrapInlineCitations(reader.copy,{studySources:/^(?:\d+s|laws|articles)$/.test(reader.cid)});
+ HazzardChapterContent.wrapInlineCitations(reader.copy,{studySources:/^(?:H?\d+s|laws|articles)$/.test(reader.cid)});
  if(/^laws?$/.test(reader.cid))HazzardReading.prepareLawSources(reader.copy,registerLayoutPart);
  HazzardReading.arrange(reader.copy,reader.cid,registerLayoutPart);
  if(/^\d+$/.test(reader.cid))HazzardReading.prepareBook(reader.copy,reader.cid);
@@ -675,5 +682,5 @@ function revealKeptPassage(card){
   landOnMatch(range,range.startContainer.parentElement);
   return true;
 }
-return {foldFrontEditorialNotes, decorateArticle, layOutParagraphs, revealKeptPassage};
+return {foldFrontEditorialNotes, decorateArticle, mergeBookContinuations, layOutParagraphs, revealKeptPassage};
 };

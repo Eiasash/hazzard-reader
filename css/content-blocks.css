@@ -484,3 +484,18 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 :is(#copy,#tableViewer) .parallel-pair-heading {color:var(--title);font-weight:700}
 :is(#copy,#tableViewer) .parallel-pair-row {border-block-start:1px solid var(--grid-line)}
 :is(#copy,#tableViewer) .parallel-pair-row > :first-child {font-weight:600}
+:is(#copy,#tableViewer) .parallel-pair-list[data-pair-columns="1"] :is(.parallel-pair-heading,.parallel-pair-row) {grid-template-columns:minmax(0,1fr)}
+#copy .blank-grid-scroll {overflow-x:auto;max-inline-size:100%}
+:is(#copy,#tableViewer) table.visual-grid[data-blank-grid] {min-inline-size:calc(820px * var(--fs,1));table-layout:fixed;margin:0}
+:is(#copy,#tableViewer) table.visual-grid[data-blank-grid] :is(td,th):first-child {inline-size:calc(180px * var(--fs,1))}
+:is(#copy,#tableViewer) .push-area-scale {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}
+:is(#copy,#tableViewer) .push-area-scale > div {padding:6px;border-block-end:1px solid var(--grid-line)}
+:is(#copy,#tableViewer,#mcqViewport) table.visual-grid .table-hierarchy-parent {font-weight:700}
+:is(#copy,#tableViewer,#mcqViewport) table.visual-grid :is(div,span)[data-table-level="1"] {padding-inline-start:14px}
+:is(#copy,#tableViewer,#mcqViewport) table.visual-grid :is(div,span)[data-table-level="2"] {padding-inline-start:28px}
+:is(#copy,#tableViewer,#mcqViewport) table.visual-grid tr[data-table-level="1"] > :first-child {padding-inline-start:22px;font-weight:400}
+:is(#copy,#tableViewer) table.visual-grid .table-scale-caption {font-weight:400;color:var(--text);padding-block-start:6px}
+:is(#copy,#tableViewer) table.visual-grid.visual-cards[data-uniform-fields] tbody td[data-column] {grid-column:1/-1}
+.reader-symbol::before {content:attr(data-shown)}
+.reader-symbol-original {font-size:0;line-height:0}
+#copy span.reading-empty-anchor {display:inline!important;position:relative;max-block-size:0;white-space:normal}

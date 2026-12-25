@@ -1656,6 +1656,7 @@ async function loadArticle(id,force,isCurrent,superseded){
          HazzardReading.finishSources(host.copy,host.cid,chEntry?.title);
          await HazzardReading.compose(host.copy,host.cid);
          if(stale())return;
+         if(/^\d+$/.test(host.cid))host.chapterReader.mergeBookContinuations(host.copy);
          host.chapterReader.layOutParagraphs(host.copy);
         disableTextDrag(host.copy);
        }else if(id==='drugs'){await HazzardLoadScript('js/drug-index.js');if(stale())return;await HazzardDrugs.mount(host.copy);if(stale())return;}

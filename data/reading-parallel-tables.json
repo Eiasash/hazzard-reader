@@ -77,6 +77,39 @@
           "title": "Stroke rate by total ABCD² score"
         }
       ]
+    },
+    {
+      "chapter": "H285s",
+      "name": "TIMI Risk Score",
+      "headers": [
+        "TIMI Risk Score markers",
+        "No. of markers",
+        "14-day adverse cardiac event risk"
+      ],
+      "groups": [
+        {
+          "columns": [
+            0
+          ],
+          "titleColumn": 0,
+          "firstLabel": "Marker"
+        },
+        {
+          "columns": [
+            1,
+            2
+          ],
+          "title": "14-day risk by marker count"
+        }
+      ]
     }
-  ]
+  ],
+  "30-11": true,
+  "3-2": {
+    "groupByFirst": true
+  },
+  "95-11": true,
+  "105-5": {
+    "deduplicate": true
+  }
 }
