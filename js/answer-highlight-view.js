@@ -28,12 +28,12 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     // A forced English Notebook visit must stay English when the device
     // defaults to Hebrew. Do not apply the preference to this projection again.
     const row=q.he&&!q.inHebrew?{...q,he:null,heStem:null}:q;
-    root.innerHTML=HazzardMCQ.explanationHTML(row,order);
-    if(!q.he)return root;
+    root.innerHTML=HazzardMCQ.explanationSection(row,order);
+    if(!q.he)return root.firstElementChild.firstElementChild;
     const wrapper=document.createElement('div');
     wrapper.dataset.markPrompt='';
     wrapper.innerHTML='<div class="mcq-stem">'+HazzardMCQ.stemHTML(row)+'</div>'+HazzardMCQ.optionRowsHTML({q:row,order});
-    root.className='mcq-explanation';wrapper.append(root);
+    wrapper.append(root.firstElementChild);
     return wrapper;
   }
   function findAnchor(text,m){
