@@ -289,10 +289,12 @@ window.HazzardCreateNotebook=reader=>{
         if(!context)throw Error('Missing question index');
         byId=new Map(context.catalog.map(q=>[q.id,q]));
         articles=new Set(context.collections.suppliedArticles.ids);
-        const translated=ids.filter(id=>byId.get(id)?.heStem&&!HazzardMCQ.displayQuestion(byId.get(id)).inHebrew);
-        if(translated.length){
-          const sources=await loadNotebookChunks(translated);
-          for(const [id,entry] of sources)if(entry.q)byId.set(id,{...byId.get(id),q:entry.q});
+        const missingStems=ids.filter(id=>{
+          const q=byId.get(id);return q&&!HazzardMCQ.displayQuestion(q)?.q;
+        });
+        if(missingStems.length){
+          const stems=await loadNotebookChunks(missingStems);
+          for(const [id,entry] of stems)if(entry.q)byId.set(id,{...byId.get(id),q:entry.q});
         }
         const special=ids.filter(id=>articles.has(id));
         if(special.length){

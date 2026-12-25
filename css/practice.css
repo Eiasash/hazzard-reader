@@ -276,7 +276,7 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 .directory-filter-trigger::after {content:"›";position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);font-size:23px}
 
 body #readerViewport .question-modes:not([hidden]) {display:flex;flex-wrap:nowrap;gap:4px;justify-content:flex-start}
-body #readerViewport .question-modes>button {font:500 13px/1.35 var(--ui);padding-inline:6px;white-space:nowrap;min-inline-size:0;flex:0 1 auto}
+body #readerViewport .question-modes>button:not([hidden]) {font:500 13px/1.35 var(--ui)!important;padding-inline:6px!important;white-space:nowrap;min-inline-size:0!important;flex:0 1 auto!important}
 body #readerViewport .question-tests a {font:500 var(--type-control)/1.35 var(--ui);min-inline-size:0}
 
 body #readerViewport .question-tests {margin-block:10px}
