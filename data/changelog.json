@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1025",
+      "date": "2026-12-26",
+      "changes": [
+        "56 chapters read in plain sentences, in Revision and in Summary. The key numbers and the memory hooks changed most.",
+        "Back in place after the last update left them out: cholinesterase inhibitors for the cognitive symptoms of Parkinson disease; checking that a patient can self-catheterize before botulinum toxin for an overactive bladder; the six complications in the hospice criteria for advanced dementia.",
+        "Two explanations corrected: chlorthalidone does lower albuminuria, although an ACE inhibitor still comes first; symptoms that fluctuate point to Lewy body dementia, not to vascular dementia."
+      ]
+    },
+    {
       "version": "v1024",
       "date": "2026-12-25",
       "changes": [

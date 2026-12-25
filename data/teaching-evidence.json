@@ -43874,12 +43874,6 @@
       "firstSix": "There are several reasons why thiazide-type",
       "sha256": "eb8150d8e6088637337f895a79d3454dd36e1d95d5ad89e3b6cbe5c74f505d3a"
     },
-    "question/mcq-1f51c78057115b1cc454bb4c/option/2@9723c3029e1f782423cf817d33bdf737d3901894d628c1e31516ee946e75785a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Decrease proteinuria",
-      "sha256": "a1b8e22dcb0deaa4a5ae83535620dfa8a01adcf6e4a2d9c921e71981c7675c63"
-    },
     "question/mcq-1f51c78057115b1cc454bb4c/option/3@46b79062d47996b2600a4536f6cd6b60916092104ea8477004ba9e0bf696058e": {
       "source": "Hazzard 8e",
       "locator": "p. 1226",
@@ -43891,12 +43885,6 @@
       "locator": "p. 1226",
       "firstSix": "Adrenergic receptor antagonists As discussed previously",
       "sha256": "cd2b4d3d1f2396263c8fbb0182ef0d8259943db0ccd5c6624f6d13dcdcb39d68"
-    },
-    "question/mcq-1f51c78057115b1cc454bb4c/trap@ee619602bf10a3d200f6cae0e365f01daf6216fb4de1164b74ceafd3d7735ad5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "If target blood pressure is not",
-      "sha256": "8bab672bef3c524598048f500eb9d12da5227839b834a4134c73aefe64b9499d"
     },
     "question/mcq-1f53e6eb14734df353a79cd6/opening@cd788d9457165fde7801519c96d136e1357c68341cc4a7280902a8a1950b3c8b": {
       "source": "Hazzard 8e",
@@ -97338,18 +97326,6 @@
       "source": "Hazzard 8e"
     },
     "question/mcq-4dff765078655193f686e847/option/3@d04847b5e89737479a1d0d5cabdf957254efc9d732a4b8337b562ebf49f21a1d": {
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "locator": "p. 908",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4dff765078655193f686e847/trap@5692546394b892808b8074e62ee43e0d882999ec5a5539aa070ee1dd1c7e28c7": {
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "locator": "p. 908",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4dff765078655193f686e847/trap@86d1c658537c0fa7b470afb41844090561b539f1e967f8f7e0ed27aa3e496bbd": {
       "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
       "locator": "p. 908",
       "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
@@ -346728,6 +346704,36 @@
       "locator": "section: The Clinical Problem",
       "firstSix": "The clinical course of advanced dementia",
       "sha256": "068e7b7dea983148f7d39f0f4f80b5492413019a1297fde5b90786b7aa93d6bc"
+    },
+    "question/mcq-1f51c78057115b1cc454bb4c/option/2@e352de2c77c04809beb03b4b12f249ad5c9efde22305550babf60d1ad3e4123d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Decrease proteinuria",
+      "sha256": "a1b8e22dcb0deaa4a5ae83535620dfa8a01adcf6e4a2d9c921e71981c7675c63"
+    },
+    "question/mcq-1f51c78057115b1cc454bb4c/trap@7dd2ff1b20dc39f45438eb99df50567630f202ad8d40f48c399c6d14149445e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Decrease proteinuria",
+      "sha256": "a1b8e22dcb0deaa4a5ae83535620dfa8a01adcf6e4a2d9c921e71981c7675c63"
+    },
+    "question/mcq-4dff765078655193f686e847/trap@c6e1a2b24203b8842d6dcb635030110c1079501f3e65c8f04bb2c530b7515dac": {
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "locator": "p. 908",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4dff765078655193f686e847/trap@56b7109a215d30e28eecb52c5a310234c228bc92aa4419cd720c81a93cbe9db8": {
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "locator": "p. 908",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4dff765078655193f686e847/trap@c33c5b4127045fba7fc3286d5bd86a6b70efcaccbc57ce01855c2f3c898751f0": {
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "locator": "p. 908",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -352165,7 +352171,7 @@
     },
     "question/mcq-1f51c78057115b1cc454bb4c": {
       "issue": "meaning-meaning-b14-mcq-1f51c78057115b1cc454bb4c",
-      "change": "fea2ea1f966f2f9b6409b23a4bb1ba547de8a058438b73c0cdc146e17cbd00d7"
+      "change": "7368d4770e143131731d7dc90c0f463d56fa89092f7abeff89924eaf9fb344af"
     },
     "question/mcq-1f53e6eb14734df353a79cd6": {
       "change": "5325c50636c23c8d0d67b3043f024a351d19f4b0bc69341750ae42332ea54b9a",
@@ -356412,7 +356418,7 @@
       "change": "efd77aa84294d6e6eb0fb3f9ca332437e70b00eab4c5bd7e05455531e16c9892"
     },
     "question/mcq-4dff765078655193f686e847": {
-      "change": "5b205b68d2859aa21c61dd255b154eb11dc1f60b38cda488a3303b403403232c",
+      "change": "4eb3603fced118419c2f249ea70f7a731c7a4b20f3cee0a833a78b2af29e1a77",
       "issue": "blocks-2412/mcq-4dff765078655193f686e847"
     },
     "question/mcq-4dffaadc94909e1fad5d4e2c": {
