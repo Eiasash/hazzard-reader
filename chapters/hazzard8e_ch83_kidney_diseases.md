@@ -48,11 +48,7 @@ and geriatricians. The presentation of patients with CKD can vary and is related
 
 The criteria for CKD include an estimated GFR less than 60 mL/min/1.73 m<sup>2</sup> (normal GFR in young adults is about 125 mL/min/1.73 m<sup>2</sup> ; GFR < 15 mL/min/1.73 m<sup>2</sup> is defined as kidney failure), albuminuria (urinary albumin-to-creatinine ratio > 30 mg/g), hematuria (any degree on urine dipstick), presence of urinary casts in the urine sediment (seen by microscopy of urinary sediment), and abnormalities on kidney imaging for a duration of more than 3 months.
 
-> Current practice (not the book): KDIGO 2024 (Table 1) sets the albuminuria marker at ACR 30 mg/g or more (3 mg/mmol or more) — KDIGO CKD guideline, 2024.
-
 It should be mentioned that some in the field have raised concerns that this classification overestimates the CKD burden in the older adult population when considering clinical outcomes. The equations estimating GFR have relied on creatinine, sex, age, and race as factors to predict kidney function. It has been determined that low estimated GFR (eGFR) and high albuminuria are independently associated with increased mortality and risk to develop end-stage kidney disease (ESKD) regardless of age across a wide range of populations. In addition, even smaller decreases in eGFR (such as < 30% reduction over 2 years) were strongly and consistently associated with increased mortality and risk of ESKD. Thus, CKD contributes significantly to increased morbidity and mortality. However, patients with CKD are a very heterogeneous group and eGFR and albuminuria alone may not be sufficient to predict outcomes, especially in the older adult population. Therefore, care should be provided in context of the individual situation and needs.
-
-> Current practice (not the book): use a validated GFR estimating equation rather than creatinine alone; the 2021 CKD-EPI creatinine equation was refitted without race (creatinine, age, sex) — KDIGO CKD guideline, 2024 (recommendation 1.2.4.1).
 
 ### Epidemiology
 
@@ -94,7 +90,7 @@ Significant progress has been made in establishing approaches that target underl
 
 Attention should be given to cardiovascular disease, which is not only a risk factor for CKD, but also for progression of CKD. Blood pressure control has been shown to limit the progression of CKD. There are a number of guidelines that address target blood pressure goals in CKD with the recommendations aiming for systolic blood pressures between 120 and 130 mm Hg and diastolic under 90. Given the complexity of the geriatric patient, numerous factors need to be considered such as tolerance, cost, side-effect profile, polypharmacy, competing chronic conditions, and goals of care.
 
-> Current practice (not the book): systolic below 120 mm Hg when tolerated, using standardized office measurement; less intensive targets with frailty, symptomatic orthostasis or limited life expectancy — KDIGO CKD guideline, 2024 (recommendation 3.4.1).
+> Current practice (not the book): Exam: systolic 120 to 130 mm Hg and diastolic under 90. Now: systolic below 120 mm Hg if tolerated, by standardized measurement; less strict with frailty, falls, postural hypotension or very limited life expectancy — KDIGO CKD guideline, 2024 (recommendation 3.4.1).
 
 **Pharmacologic** Choice of antihypertensive medications should be guided not only for blood pressure control, but also for benefits related to delaying CKD progression and controlling proteinuria, with an acceptable side-effect profile.
 
@@ -104,7 +100,7 @@ Attention should be given to cardiovascular disease, which is not only a risk fa
 
 Medications from these classes should be considered for patients with type 2 diabetes and CKD and the indications for use of SGLT2 may be expanding to other etiologies of kidney disease such as IgA nephropathy. They may also be of benefit in nondiabetics with CKD—but the data to support this is still emerging. In addition, management of hyperlipidemia with statins or statins plus ezetimibe is recommended for older adults with eGFR less than 60 mL/min/1.73 m<sup>2</sup> .
 
-> Current practice (not the book): SGLT2 inhibitor for T2D with CKD and eGFR 20 or more, and for CKD with eGFR 20 or more and ACR 200 mg/g or more or heart failure; continue below 20 if tolerated — KDIGO CKD guideline, 2024 (recommendations 3.7.1–3.7.2).
+> Current practice (not the book): Exam: SGLT2 inhibitors for type 2 diabetes with CKD; without diabetes the data are still emerging. Now: also without diabetes, at eGFR 20 or more with ACR 200 mg/g or more, or with heart failure — KDIGO CKD guideline, 2024 (recommendation 3.7.2).
 
 **Nonpharmacologic** Patients with CKD are more likely to experience AKI, and AKI is a risk factor for progression to ESKD. Thus, preventing AKI is important to delay CKD progression. Avoidance of nephrotoxins is a mainstay of CKD management. In particular, nonsteroidal anti-inflammatory drugs (NSAIDs) can have detrimental effects especially if the patient is also taking ACEIs or ARBs, by decreasing glomerular perfusion and filtration rate. Contrast dye can cause tubular cell damage and AKI possibly leading to CKD. Many antibiotics can have nephrotoxic effects and cause AKI.
 
@@ -120,15 +116,13 @@ In nondiabetic patients with CKD with less advanced disease (CKD stage 3 or lowe
 
 There is some evidence that low-protein diets (0.5–0.6 g per kg per day) or very low-protein diets (0.3–0.4 g per kg per day) may reduce the number of patients with advanced kidney disease (CKD stage 4 or 5) who progress to ESKD. This should be done with regular monitoring to prevent malnourishment.
 
-> Current practice (not the book): protein 0.8 g/kg/day in CKD G3–G5; very-low-protein diets only supplemented and under close supervision; higher protein and calorie targets in frailty or sarcopenia — KDIGO CKD guideline, 2024 (recommendation 3.3.1.1, practice points 3.3.1.2–3.3.1.5).
+> Current practice (not the book): Exam: in stages 4 to 5, 0.5 to 0.6 or even 0.3 to 0.4 g/kg/day may slow progression. Now: 0.8 g/kg/day in stages G3 to G5, and consider more with frailty or sarcopenia — KDIGO CKD guideline, 2024 (recommendation 3.3.1.1, practice point 3.3.1.5).
 
 ### Special Issues
 
 **Patient preference** Once the eGFR falls below approximately 20 mL/min/1.73 m<sup>2</sup> , the risk to develop ESKD requiring dialysis support increases significantly and a discussion about patient preferences regarding dialysis should be initiated. In this context, the comorbidities and functional status of the patient should be considered, because quality of life and functional status may not improve or could be worsened after initiation of dialysis in patients with high comorbidity burden and low functional status.
 
 **Comorbidity** Management of comorbidities is important in the care of patients with CKD. One of the most important comorbidities is hypertension. With worsening kidney function secondary hyperparathyroidism can develop due to retention of phosphate and decreased activation of vitamin D causing parathyroid hormone (PTH) to increase. Therefore, serum phosphate, 25-OH-vitamin D, and PTH levels should be monitored. Hyperphosphatemia can be managed by low-phosphate diet. <span id="ch83-phosphate-binders" data-reader-metadata="exam"></span>Oral phosphate binders, such as calcium acetate, sevelamer, or lanthanum carbonate, may have to be given if diet is not successful in maintaining normal phosphate levels. Decreased 25-OH-vitamin D levels should be treated with supplementation of cholecalciferol or ergocalciferol. Significantly, elevated PTH levels unresponsive to vitamin D supplementation may require treatment with active vitamin D analogs, including calcitriol, but have to be used with great care due to the risk of hypercalcemia and hyperphosphatemia. Patients with PTH levels unresponsive to vitamin D supplementation may be evaluated for tertiary hyperparathyroidism.
-
-> Current practice (not the book): in CKD G3a–G5 not on dialysis, calcitriol and vitamin D analogs are not used routinely (reserve for G4–G5 with severe, progressive hyperparathyroidism); restrict calcium-based binders — KDIGO CKD–MBD guideline, 2017 (recommendations 4.2.2, 4.1.6).
 
 **Care settings** CKD is primarily managed in an outpatient setting.
 
@@ -137,8 +131,6 @@ There is some evidence that low-protein diets (0.5–0.6 g per kg per day) or ve
 ### Definition
 
 AKI is defined by an increase in creatinine (decrease in eGFR) within a few days or even hours, but it is important to understand that rising creatinine levels are likely not very sensitive. AKI is further classified as nonoliguric (> 400 mL/day), oliguric (100–400 mL/day), and anuric (< 100 mL/day). This has prognostic implications as nonoliguric AKI is associated with better outcomes. AKI can be further distinguished by etiology such as prerenal, intrarenal, and postrenal.
-
-> Current practice (not the book): AKI is a creatinine rise of 0.3 mg/dL (26.5 µmol/L) or more within 48 hours, a rise to 1.5 times baseline or more within 7 days, or urine output below 0.5 mL/kg/h for 6 hours; oliguria is below 400 mL/24 h — KDIGO AKI guideline, 2012 (recommendation 2.1.1); Harrison 22e, p. 2380.
 
 ### Epidemiology
 
@@ -173,7 +165,7 @@ Postrenal etiologies for AKI include bladder outflow or ureteral obstruction. Ob
 
 Intrarenal causes of AKI can be caused by acute glomerular nephritis (GN) or tubule-interstitial nephropathies. Acute GN can be caused by rapidly progressive GN due to systemic vasculitis or autoimmune complex deposition in the kidney (see below). Tubulointerstitial nephropathies can be secondary to nephrotoxins, which cause acute tubular necrosis (ATN), intratubular obstruction, interstitial infiltration, or inflammation. ATN can be caused by a large number of nephrotoxins, including IV contrast dye, chemotherapeutic agents, and antibiotics, which are taken up by tubular epithelial cells leading to acute tubular cell damage. In the setting of trauma or hemolysis, free hemoglobin and myoglobin can cause ATN (pigment nephropathy). Tumor lysis syndrome is seen during treatment of cancer, in particular lymphomas and leukemias and is characterized by hyperkalemia, hyperphosphatemia, and hyperuricemia. Contrast-induced acute kidney injury (CI-AKI) represents a common form of iatrogenic AKI. Major risk factors for CI-AKI include old age, presence of CKD, diabetes, heart failure, volume depletion, and concomitant exposure to other nephrotoxins. There has been research into the best strategies to mitigate the risk for CI-AKI when administering IV contrast. The primary approach is to avoid the exposure if possible and confirm that a study with iodinated contrast generates adequate benefit to assume the risk. In higher-risk patients, approaches to attenuate the risk of CI-AKI include stopping any nephrotoxins, use of intravenous isotonic saline for volume expansion, and use of a low or iso-osmolar contrast agent.
 
-> Current practice (not the book): intravenous normal saline prophylaxis is indicated for AKI or eGFR below 30 mL/min/1.73 m² not on maintenance dialysis, and may be considered at 30–44 in high-risk cases — ACR–NKF consensus, 2020.
+> Current practice (not the book): Exam: isotonic saline before contrast in higher-risk patients, which includes old age, diabetes and any CKD; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and case by case slightly above 30 — ACR–NKF consensus, 2020.
 
 <span id="ch83-aki-nephrotoxins" data-reader-metadata="exam"></span>Polypharmacy and drug toxicity exacerbate the susceptibility of older adults to AKI. Drugs commonly associated with AKI include NSAIDs, diuretics, ACEIs, ARBs, and antibiotics. Moreover, NSAID use doubles the risk for AKI in adults older than age 65. Older adults are also at increased risk for renal injury in particular due to hypovolemia, sepsis, and iatrogenic complications related to drug toxicity.
 
@@ -374,7 +366,7 @@ The main goals in patients with DN are optimization of blood glucose levels, blo
 
 **Pharmacologic** The development of agents to protect kidney function among those with DN has been a dramatic success in the prevention of ESKD. Blockade of the RAS and tight glycemic control have been shown to improve outcomes in patients with DN. The medications used to achieve these goals should be tailored specifically toward an individual patient’s comorbidities. ACEI, ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists delay progression of CKD to ESKD and should be started in all patients with diabetes mellitus and any stage of CKD and/or hypertension if tolerated. If sodium retention and edema are present, diuretics may be used. The blood pressure goal for patient with diabetes and CKD is generally agreed by various organizations to be kept below 130/80 mm Hg.
 
-> Current practice (not the book): For people with diabetes and CKD, the on-treatment blood pressure goal is <130/80 mm Hg if it can be safely attained, and a systolic goal <120 mm Hg should be encouraged; SGLT2 inhibitors are started at an eGFR of 20 mL/min/1.73 m² or more and can be continued below 20 until dialysis — ADA Standards of Care (Chronic Kidney Disease), 2027 (recommendations 11.9, 11.11, 11.16).
+> Current practice (not the book): Exam: in diabetes, start an SGLT2 inhibitor at any stage of CKD if tolerated. Now: start at eGFR 20 mL/min/1.73 m² or more, then continue until dialysis or transplant — ADA Standards of Care (Chronic Kidney Disease), 2027 (recommendations 11.11, 11.16).
 
 ### Special Issues
 
@@ -626,7 +618,7 @@ Correction of anemia has been associated with improved quality of life, reduced 
 
 The optimal hemoglobin target for patients with anemia caused by CKD remains somewhat unclear. The current conservative target is a hemoglobin level near 11.5 mg/dL [sic - g/dL]. In addition to close attention to erythropoietin dosing and hemoglobin levels, adequate anemia management requires routine analysis and treatment of iron deficiency. <span id="ch83-iron-stores" data-reader-metadata="exam"></span>Iron levels tend to drop in patients on erythropoietin therapy because of increased iron utilization. Iron-deficient ESKD patients usually receive intravenous replacement iron at the end of their dialysis treatments. Because they absorb oral iron poorly, ESKD patients have “functional” iron deficiency when their ferritin falls below 500 ng/mL or their iron saturation is less than 30%.
 
-> Current practice (not the book): in anemic hemodialysis patients, start iron when ferritin is 500 ng/mL or less and TSAT 30% or less; with an ESA, target hemoglobin below 11.5 g/dL (115 g/L) — KDIGO anemia guideline, 2026 (recommendations 2.1, 3.3.1).
+> Current practice (not the book): Exam: iron deficiency on dialysis is ferritin below 500 ng/mL or TSAT below 30%. Now: start iron on hemodialysis only when both hold: ferritin 500 ng/mL or less and TSAT 30% or less — KDIGO anemia guideline, 2026 (recommendation 2.1).
 
 ### Cardiovascular Disease
 
