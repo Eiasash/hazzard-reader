@@ -10943,7 +10943,7 @@
           {
             "title": "",
             "items": [
-              "Exam link (2020): the Barthel Index cannot show the supervision a patient needs; the Functional Independence Measure (FIM) scores it.",
+              "Trap: Barthel scores what the patient can do; the Functional Independence Measure (FIM) scores the help another person gives, so only the FIM shows the supervision a patient needs.",
               "A transfer score of 6 with problem solving at 2 still calls for supervision.",
               "Night supervision can cap walking at 5. Fewer than 4 stairs scores 1.",
               "For bladder management, use the lower of the assistance and accident scores. One spill in 7 days scores 5 for frequency. Doing less than 25% of bladder tasks over 3 days scores 1 for assistance."
@@ -13032,7 +13032,7 @@
             "title": "",
             "items": [
               "Middle cerebral artery causes hemiplegia (face-arm in branches), dominant aphasia, or nondominant neglect; anterior cerebral artery causes contralateral leg weakness, abulia, and urinary incontinence.",
-              "Brainstem stroke crosses ipsilateral cranial nerves with contralateral limbs; posterior inferior cerebellar artery causes Wallenberg vertigo and dysphagia, while posterior cerebral artery cuts vision.",
+              "Trap: basilar artery occlusion strikes both sides (locked-in syndrome or coma); posterior inferior cerebellar artery occlusion crosses (Wallenberg syndrome: numb face on the lesion side, numb arm and leg on the opposite side, vertigo, dysphagia); posterior cerebral artery occlusion cuts vision.",
               "Five classic deep lacunes include pure motor (most common), pure sensory (thalamus), sensorimotor, ataxic hemiparesis, and dysarthria with clumsy hand."
             ]
           }
@@ -15952,7 +15952,8 @@
             "items": [
               "Pressure and plaque build it: hypertension and coronary disease. Skipped pills break it: nonadherence is the commonest trigger.",
               "Hot-blooded high output burns it: HOT-AS (Hyperthyroidism, morbid Obesity, Thiamine deficiency, chronic Anemia, arteriovenous Shunt).",
-              "Carpal tunnel syndrome (often bilateral) flags transthyretin amyloid; nonsteroidal anti-inflammatory drugs retain sodium and blunt ACE inhibitors, which proton-pump inhibitors do not prevent."
+              "Carpal tunnel syndrome (often bilateral) flags transthyretin amyloid; nonsteroidal anti-inflammatory drugs retain sodium and blunt ACE inhibitors, which proton-pump inhibitors do not prevent.",
+              "Trap: thiamine (vitamin B1) deficiency causes high-output failure; cachexia is a late result of long-standing, severe failure."
             ]
           }
         ],
@@ -18994,7 +18995,8 @@
             "title": "",
             "items": [
               "Sequence: nothing by mouth, flatus tube and potassium plus magnesium correction, then neostigmine after excluding mechanical obstruction if no relative contraindication (recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer, beta-blockers) applies, then endoscopic decompression, then polyethylene glycol against recurrence.",
-              "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension."
+              "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension.",
+              "Trap: air in the rectum implies that nothing blocks the colon, so think pseudo-obstruction and correct potassium and magnesium first; stool on the film suggests impaction, a bent inner tube volvulus."
             ]
           }
         ],
@@ -20890,9 +20892,10 @@
           {
             "title": "",
             "items": [
-              "Drug-induced thrombocytopenia is the commonest cause in older adults, usually in week 1. Onset tells the mechanism; exam: platelets crash on day 5 of trimethoprim–sulfamethoxazole = anamnestic immune recall.",
+              "Drug-induced thrombocytopenia is the commonest cause in older adults, usually in week 1.",
               "Before anything else, exclude clumping in the tube (about 0.1% of samples): look at the smear and redraw in citrate.",
-              "Primary immune thrombocytopenia is a diagnosis of exclusion; a marrow test is needed only when another cell line is unexplained."
+              "Primary immune thrombocytopenia is a diagnosis of exclusion; a marrow test is needed only when another cell line is unexplained.",
+              "Trap: platelets that crash on day 5 of trimethoprim–sulfamethoxazole mean anamnestic immune recall, not marrow suppression, which starts after 2 weeks."
             ]
           }
         ],
@@ -22308,7 +22311,8 @@
           {
             "title": "",
             "items": [
-              "Night pain beyond 4 weeks suggests tumor; unremitting pain not relieved by rest suggests infection even without fever; a normal spine and hip exam points to a visceral source."
+              "Night pain beyond 4 weeks suggests tumor; unremitting pain not relieved by rest suggests infection even without fever; a normal spine and hip exam points to a visceral source.",
+              "Trap: pain on movement that eases with rest is mechanical; pain at night or at rest is a red flag; pain that exercise eases is inflammatory."
             ]
           }
         ],
@@ -24131,7 +24135,8 @@
               "מלכודת: ירידה תפקודית זמנית אינה סיווג סיעודי קבוע; במחלוקת על סיווג (למעט שיקומי) מכריע הגריאטר המחוזי.",
               "מלכודת: פצע לחץ, עיכוב דריכה זמני, זונדה או PEG וירידה קוגניטיבית עם יכולת לשתף פעולה אינם שוללים שיקום.",
               "גמלת סיעוד (ביטוח לאומי): שש רמות; כ־392,000 מקבלים בסוף 2025, 95% מהסיעודיים מטופלים בבית, והקרן צפויה להתרוקן ב־2035 (מבקר המדינה, 2026).",
-              "לסיעוד מורכב נדרש מטופל המוגדר סיעודי או תשוש נפש באופן קבוע. פצע לחץ בדרגה 3 או 4 הוא מצב מזכה. מזכים גם: עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך, בעיות נשימתיות הדורשות, למשל, טיפול קבוע בטרכאוסטומיה או הנשמה במכשיר (BIPAP) ללא טרכאוסטומיה, דיאליזה קבועה, ממאירות הדורשת טיפול אקטיבי ועירויי דם חוזרים לתקופה ממושכת בתדירות העולה על פעם בחודש. מזכה גם מצב בלתי יציב הדורש טיפול וניטור רפואי רצוף, כשלא נדרש אשפוז בבית חולים כללי. מטופל הזקוק להנשמה ממושכת במכשיר אינו מתאים."
+              "לסיעוד מורכב נדרש מטופל המוגדר סיעודי או תשוש נפש באופן קבוע. פצע לחץ בדרגה 3 או 4 הוא מצב מזכה. מזכים גם: עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך, בעיות נשימתיות הדורשות, למשל, טיפול קבוע בטרכאוסטומיה או הנשמה במכשיר (BIPAP) ללא טרכאוסטומיה, דיאליזה קבועה, ממאירות הדורשת טיפול אקטיבי ועירויי דם חוזרים לתקופה ממושכת בתדירות העולה על פעם בחודש. מזכה גם מצב בלתי יציב הדורש טיפול וניטור רפואי רצוף, כשלא נדרש אשפוז בבית חולים כללי. מטופל הזקוק להנשמה ממושכת במכשיר אינו מתאים.",
+              "מלכודת: תשוש נפש מתהלך עם ירידה קוגניטיבית וזקוק לעזרה מלאה; נכה נפש מוגבל בתפקוד היומיומי על רקע מחלת נפש."
             ]
           }
         ]

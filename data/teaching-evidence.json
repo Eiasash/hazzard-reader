@@ -135414,12 +135414,6 @@
       "firstSix": "1 Total Assistance Patient performs less",
       "sha256": "fca1a219065696ce58aca214a669dfc5dbbd702e527b1acddb89d1e6ebd04e00"
     },
-    "study/55s/sentence/62a6c864373c9296ff22@62a6c864373c9296ff22c90d20df610dc62c54e37637c5dc9e7aa0f196030db9": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "The Barthel Index Mahoney Barthel 1965",
-      "sha256": "f161b6b8af5893dd142e744d196cf8fce76e42ee7b1b1a8b0ea337cf89210321"
-    },
     "study/55s/sentence/64b1f02ee9228ec0ecbc@64b1f02ee9228ec0ecbc68b89dbeb2a0da86cfeafd55437e115b233ceed4c3a4": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
       "locator": "PDF p. 2",
@@ -140589,30 +140583,6 @@
       "locator": "PDF p. 12",
       "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
       "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
-    },
-    "study/laws/row/7cf6e71a9c9da76b088e@851411589aa27622dcd7e649dc83c9ae0f8cecd08a1c60f5333ea5fa659fbc22": {
-      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
-      "locator": "PDF p. 4",
-      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175",
-      "source": "law/ng-0-2-1.pdf"
-    },
-    "study/laws/row/7cf6e71a9c9da76b088e@bcee165f705db2b1f55621c5d14203bcc2d783c42eacedf1563236f0b29a3f68": {
-      "firstSix": "11 מטופל נכה נפש אדם עם",
-      "locator": "PDF p. 4",
-      "sha256": "2d650d8f994cb870e69e3dbe50734e5ea49d484c5a2f57d11f78d6e22cb99d0d",
-      "source": "law/ng-0-2-1.pdf"
-    },
-    "study/laws/row/89ee90e1bdfe6229aca4@37c82e724e55b6506ae380f22fd489b8e93ec1006e09bb32c255629e195f7971": {
-      "source": "law/ng-0-2-1.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "3 הוא מתהלך בקושי רק עקב",
-      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
-    },
-    "study/laws/row/89ee90e1bdfe6229aca4@d877d6e561f52d61cfc21826e488f9ef28a9cd7795276bc2508be714a6dfcbbf": {
-      "source": "law/ng-0-2-1.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
-      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
     },
     "study/laws/sentence/2fb8d24bee507e378bed@2fb8d24bee507e378bed594a7bec21cb2b604e60843f274bf7afb8534e79bb7f": {
       "continues": true,
@@ -310895,6 +310865,636 @@
       "sha256": "5fa953d0a8e94fab7007d1c6a20f4f72a49de5cc9a66b723715f98ec01188776",
       "source": "law/shnaton-2025.pdf"
     },
+    "study/102s/row/4632fdbfaa76c047fa59@4632fdbfaa76c047fa5946016dbdf3bf4ee288b73a6458c75782c38a784b4cfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "TABLE 102-5 HISTORY ITEMS THAT HELP",
+      "sha256": "bce92dd69579c412889338503b6a931bab6ad2f2c8d0aad4658d0202df709c26"
+    },
+    "study/102s/row/beddf67a223b2a2ab1bf@beddf67a223b2a2ab1bf7609e959b65d945c5dba3649ddaa9cf0994d40ca2b01": {
+      "source": "Harrison 22e",
+      "locator": "p. 2883",
+      "firstSix": "The typical characteristics of this back",
+      "sha256": "5fc60e723fb2b3a6f54d7a756a41c6c0c1f3bf1a23443f2e91776e34c4c0f535"
+    },
+    "study/102s/row/c341a9a459fff9c605d0@c341a9a459fff9c605d0694efc7b853d06bb14ea04e70ae00476b2353a511329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Positions that extend the spine standing",
+      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
+    },
+    "study/102s/row/f29beacd42f77676366b@f29beacd42f77676366b8e18859ad51b30984f819888390a3300c1ec2f6c7629": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
+    },
+    "study/102s/sentence/26f52aeed2786f94449d@26f52aeed2786f94449d190d982d836472f4772075f06ff406e256b354e2698b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2883",
+      "firstSix": "TABLE 374-4 Clinical Features of Inflammatory",
+      "sha256": "03ae33d678cc857a05366b078f5ef7be9266b6d21fcb1d7426fa394985dea3e0"
+    },
+    "study/102s/sentence/c991d728f9c1659c111c@c991d728f9c1659c111c9bb38bad9b3fd33556a8f210d230c3421d78b332141d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "Tumors usually present with a gradual",
+      "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95"
+    },
+    "study/102s/sentence/e93db6d13c3c00bee1cb@e93db6d13c3c00bee1cb07a9de8fb48cc86e23ab6354363993d9726741f3214d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2883",
+      "firstSix": "TABLE 374-4 Clinical Features of Inflammatory",
+      "sha256": "03ae33d678cc857a05366b078f5ef7be9266b6d21fcb1d7426fa394985dea3e0"
+    },
+    "study/102s/sentence/fea18663d3770c461d31@fea18663d3770c461d31f0cffa57f65620aeb2e8f531e2499574b2fc8f548af4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2883",
+      "firstSix": "TABLE 374-4 Clinical Features of Inflammatory",
+      "sha256": "03ae33d678cc857a05366b078f5ef7be9266b6d21fcb1d7426fa394985dea3e0"
+    },
+    "study/42s/row/26704759bf216abac318@26704759bf216abac3189b02713456096169ac8320ec4e3612330eb37eecbfa0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "study/42s/row/42a132cbeae34440adc0@42a132cbeae34440adc09477307362abfbaea8f84e274055a2049e87ccab7707": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The clinical version of the FI",
+      "sha256": "635c74ac72b1f86f406ad7d5e02094c6d333b913b6d264c54102858003e63ed6"
+    },
+    "study/42s/row/4485b9ae043dfa82ffc3@4485b9ae043dfa82ffc3a9a53cbf6cd73e8e66e14a091cda2901c41276182146": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The CFS mixes items such as",
+      "sha256": "ece539e4f7da205201259ecc36821877a648f9310707761185610238801471d9"
+    },
+    "study/42s/sentence/36b3a5d51a9fabd8a291@36b3a5d51a9fabd8a2917364b609c241be5c0238ef3927216b3a9dd49ecb44b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The clinical version of the FI",
+      "sha256": "635c74ac72b1f86f406ad7d5e02094c6d333b913b6d264c54102858003e63ed6"
+    },
+    "study/42s/sentence/38f41d324dce34ecd007@38f41d324dce34ecd007bbd3a3d294738e7d7b49a2892eeb1f55f39fb94c5c9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The CFS mixes items such as",
+      "sha256": "ece539e4f7da205201259ecc36821877a648f9310707761185610238801471d9"
+    },
+    "study/42s/sentence/8abecdafefa61ac45ef9@8abecdafefa61ac45ef93514cd3d3bebf3c4ffe653ef6c76e05dc1613cd423f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The most relevant operational definitions are",
+      "sha256": "2224dcd98ac09b07246c8a231bc59bb00bccf45253b36eb12fbcd2294706270f"
+    },
+    "study/42s/sentence/abc7c5bba983f8d78533@abc7c5bba983f8d7853358bfbf96ae3679260282a300b873b69b52ed4413cbb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "Therefore Rockwood and collaborators developed a",
+      "sha256": "f7fa6986a9fd54cf15ea3b61a795bc3fe1459130e1e26777051fee92b833b6f1"
+    },
+    "study/47s/row/abceca45a92695cd594d@abceca45a92695cd594d5b13f223841d443febfb2a09a7675dc045242a780e67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
+      "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6"
+    },
+    "study/47s/row/bb023473381049b40d58@bb023473381049b40d58fc8a05919c9a3a3d2d07236c6c7d0822d01a788b745c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
+      "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6"
+    },
+    "study/47s/row/ea96e3ee251264e4c8d2@ea96e3ee251264e4c8d27f8cb355b54d866a9a414308be5114dbd399f95c6529": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "For bladder emptying sympathetic and somatic",
+      "sha256": "f3bd46e7606e28f496b14ec203d9148beb35026612bf025f178a07d6fbdfca46"
+    },
+    "study/47s/sentence/3278934974c2e12003ad@3278934974c2e12003adf756771a0618dbed250d80c1f8e3e0abcc1fb95c77ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "For bladder emptying sympathetic and somatic",
+      "sha256": "f3bd46e7606e28f496b14ec203d9148beb35026612bf025f178a07d6fbdfca46"
+    },
+    "study/47s/sentence/4d8d2792ba1a7b13fc5a@4d8d2792ba1a7b13fc5a259846374065b530754932e2e645daa00cee09e15fc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "For bladder emptying sympathetic and somatic",
+      "sha256": "f3bd46e7606e28f496b14ec203d9148beb35026612bf025f178a07d6fbdfca46"
+    },
+    "study/49s/row/37f8dd5994cfc2d92aa7@37f8dd5994cfc2d92aa7a40bd750e592a24592ae2a6317f6fad514e8cce86f49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "There is no agreement yet on",
+      "sha256": "dd5b0cbb463f5aaf3ed20fb4df07e2b0491c16a2283c3e578a1e42d95e41589e"
+    },
+    "study/49s/row/5ad577669e6408f9d772@5ad577669e6408f9d772430ff6b0594c59582bd31c738afd62b31e86dc9fa5e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most widely used methods to",
+      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1"
+    },
+    "study/49s/row/c59397530d03a46c26f8@e5fa99d669a02d0303bf76e3e596d98db0f48d3849fecadd0256ea91e4b0c514": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "study/49s/sentence/89f681e966c134525f5c@89f681e966c134525f5ce880b8ed6eada5e2f8b73e3b39cc5634f2652cd35bb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "The recommended first parameter to be",
+      "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee"
+    },
+    "study/49s/sentence/ae86d8ca1a2ececf5ca2@ae86d8ca1a2ececf5ca2a164e6914d025fedb47ce542ce72edaa80bf6a360756": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most widely used methods to",
+      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1"
+    },
+    "study/49s/sentence/aec0fb68115723c204e4@aec0fb68115723c204e42f8753a6f22205b35691d4d47ec4e9795911b1588fff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "The diagnosis of sarcopenia using any",
+      "sha256": "e2d86c45784553befc326598ae9ca7f149e8aa342def85ac234af51bd1f5a8c8"
+    },
+    "study/49s/sentence/bb225bb3caf4d2aaaadb@bb225bb3caf4d2aaaadb2cd1d5ef5b279a324432fdb17f9383b3ec33452a24ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most commonly used test in",
+      "sha256": "181e4ad5add9168940a98018389915eb966f5290bbcea312e004f62a7435a4f7"
+    },
+    "study/55s/row/57650b577efbcd5bae21@1f3bc958fb70c47b51efe5d6eff14255a3aeb5e04f0ba90a44f12f59904f1e94": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+    },
+    "study/55s/row/57650b577efbcd5bae21@34a5bf20e29df6b41a546d91cd2f4bd4175428f7d3e1d0bd3c2dc4f6954a8cdb": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The Barthel Index is designed to",
+      "sha256": "f41738f0e417139aa51d3171314aaa17cb32684c204099c309bc6871799ebe0d"
+    },
+    "study/55s/row/c27b16dd35a9dfe9cee5@5c7e5d0ecf8c05206405ec94732e22cdfbfa4afcf4a21c072d4a9d317d0d20a4": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/55s/row/c27b16dd35a9dfe9cee5@da75c5f160bdc1f8be51c68e3aaa7ec7d930e127fdd0bed1e93e5a564cd7c00f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/55s/row/dce8fd44d45b1a34b709@04e5ef85f04e444957b5259b3d9ba002c26e4cdcc890373d6188cf79767c710c": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "When compared to the Barthel Index",
+      "sha256": "20c448c54bfbe235f865b7f39eed2653b6bd7ff9f6c8a85483b2390dde5eb352"
+    },
+    "study/55s/row/dce8fd44d45b1a34b709@49996817a04f0d891b9f238ef87df293b6f378e42b058154fb0c451e45e84b67": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This tool has been considered by",
+      "sha256": "19af31c10fc687778340771c28a9c9693f2f90273380ac95754afab58b94aadc"
+    },
+    "study/55s/row/e8a2a79e6d93b41bef0a@01928abdd9a389e996144af8154c3a5e5d463ef9aacd8337b23309811a07c3e9": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The FIM was created to develop",
+      "sha256": "9899e2dbb5fb21f9269faee7fba12bd2de4755fb7ada4d226072215268f82f6e"
+    },
+    "study/55s/row/e8a2a79e6d93b41bef0a@230dac85805bca7216b54fa36cfd7b8e49aab2be82c8e201aefa93f22ed2234b": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The FIM was created to develop",
+      "sha256": "9899e2dbb5fb21f9269faee7fba12bd2de4755fb7ada4d226072215268f82f6e"
+    },
+    "study/55s/sentence/07cbad59e48f966ae12f@07cbad59e48f966ae12fba7489b8bee7ce0a64e0a4c4ca50317a7dd2d95855a1": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The Barthel Index is designed to",
+      "sha256": "f41738f0e417139aa51d3171314aaa17cb32684c204099c309bc6871799ebe0d"
+    },
+    "study/55s/sentence/273ccafeeb2bff8c6f74@273ccafeeb2bff8c6f7427fa74dff2406f88341d2518c2cb82d5dfc0ddcbdc09": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+    },
+    "study/55s/sentence/5854587bbf6ce2e58b0e@5854587bbf6ce2e58b0e4740ae663835e9fd8f539749ab92830761722fc4add7": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "When compared to the Barthel Index",
+      "sha256": "20c448c54bfbe235f865b7f39eed2653b6bd7ff9f6c8a85483b2390dde5eb352"
+    },
+    "study/55s/sentence/5b526721711fe93009c7@5b526721711fe93009c7b8800305bb2b74e445847056fbf1b8f7447d5d051a90": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 162",
+      "firstSix": "H 2 the patient's admission cognitive",
+      "sha256": "96521e1ddd39a5c37ca26f16ad33317de2a9624f359d0d52a1fed1c5b908f5fa"
+    },
+    "study/55s/sentence/812e66106599e1098ed2@812e66106599e1098ed2a3d27b0fd54affb5bb53610e6ca279330581bf256e29": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+    },
+    "study/55s/sentence/b97c4e7faf676a153f3a@b97c4e7faf676a153f3ad99a6b778178410b83a6155a06e47e407c68c6dfdb21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+    },
+    "study/55s/sentence/d2715fbb847fb6aec1b4@d2715fbb847fb6aec1b44ef30727c8014921d331bfabe370efed5ce06d1ed5c9": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In a 1996 study by Pollak",
+      "sha256": "da8db5b16ba4c21c40cbbcf4bb54d1c95b4610679ffaa5ee103135796b48045b"
+    },
+    "study/62s/row/0552601fb893d86fff99@0552601fb893d86fff999a23fc9382896fc21c9da39e4e2a357233b35ce3b23e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3434",
+      "firstSix": "A locked-in state of preserved consciousness",
+      "sha256": "c38e0a06c25f7a331b4e6c1f7a9dad493bfbe92754788613b3b52a0ea236ca47"
+    },
+    "study/62s/row/1f66284cd74f7f537f36@1f66284cd74f7f537f36458393cc2ab2797ac108bd581bbf03822fd55f8a0856": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/62s/row/272a4202fd1c19a334d1@272a4202fd1c19a334d104d16c41e33643d77c56fe38765be2639a7fb5ce9170": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "P2 segment Syndromes result from involvement",
+      "sha256": "f7d730c89af8ce81586595592ea3b50aee1b53ea42e8a3bebb892bd5723cac95"
+    },
+    "study/62s/row/2f3ece425d97d1ce5ecc@2f3ece425d97d1ce5ecc94511c593cb325c940d24b65ebdcf987b9f236ca60fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 958",
+      "firstSix": "Other symptoms of ACA infarcts include",
+      "sha256": "e02b7e76037e263df0f0498dbaa604b1561f14ff3c7e7b61443819b69aeff556"
+    },
+    "study/62s/row/498af30357afbc187701@498af30357afbc187701b114477f393cf9b0c9bf73d1902e1f0d7830af446c2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 959",
+      "firstSix": "The symptoms and signs vary but",
+      "sha256": "eec4f04b5495c32c0a8e245f2de43fc4cbf2bfa605977edaf1b4063d4649eb87"
+    },
+    "study/62s/row/7b4d720ec2d6e5746b96@7b4d720ec2d6e5746b9605a917823cf8eb7e4d0e29f50fec37acb5292bdce183": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/62s/row/957ebabcbaf29507f465@957ebabcbaf29507f4656b522dc2d873b3a91720934f51b77dd8555118467073": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/62s/row/dd4e5c3f3423447085f6@dd4e5c3f3423447085f6ff77ad07ef97bab2ff631b33ac56e72fb24690dffcca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 958",
+      "firstSix": "Ischemia in the dominant hemisphere causes",
+      "sha256": "89e6826084ba508592cd10af8368880d8cc2d7031e7809853d92a2d536135983"
+    },
+    "study/62s/row/f1e60d41d6e2c15fa3cc@f1e60d41d6e2c15fa3cc366aa4369ab8fcded49e0f967d0afec928fcb6e6b900": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/62s/sentence/0e79c09d714948c4d979@0e79c09d714948c4d97924c8ef6f1892f31f885ffb368400c00a10af305e4334": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/62s/sentence/3e0dbe2eca9bcee43e28@3e0dbe2eca9bcee43e289c389f1b49be3f04b14fbac4670b8702e3b7d5983732": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "Top of the basilar artery occlusion",
+      "sha256": "ee6db0640757fe67940af5613c2d0e666a8aa391b731ef12acffec7c7e50c378"
+    },
+    "study/62s/sentence/4de15cd28a2b47da45b7@4de15cd28a2b47da45b7083e0992ba37f2d3cebb99a6cef12a4f1fc1ef17b791": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/62s/sentence/52f2dfd27020aaef3c53@52f2dfd27020aaef3c5366659b9ddfc43fa85c8446fe72bb9df04cf101609122": {
+      "source": "Hazzard 8e",
+      "locator": "p. 959",
+      "firstSix": "Disease of a basilar branch produces",
+      "sha256": "367b0b9874547b370e9a07a470e2ba3c529f16527b133f3276ca3bc32b1f41ce"
+    },
+    "study/62s/sentence/7e650b6986dfeae41672@7e650b6986dfeae41672ac76f6b2561861a5ab1bcd06ef2328f1240978cce9a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Repetition is impaired in Wernicke Broca",
+      "sha256": "c95bca506562e2538a6e6694d6707220d8a18ec4b780b710b16bb97cedaa72a5"
+    },
+    "study/62s/sentence/cbeb0fa542d8cb08bf3c@cbeb0fa542d8cb08bf3c1a91bddf52b3af106ca5715bca4ba863f7b3648fe8c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/62s/sentence/e36be4d1c73ac61d687f@e36be4d1c73ac61d687f0fe04467ac8c367b46cdf66ce6bdd005beadb0d94bdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 959",
+      "firstSix": "Disease of a basilar branch produces",
+      "sha256": "367b0b9874547b370e9a07a470e2ba3c529f16527b133f3276ca3bc32b1f41ce"
+    },
+    "study/76s/row/0731d6b6ef23045bc6cb@0731d6b6ef23045bc6cb9c31b2be5dd903a7932088c86b3841da2b5d44b3b426": {
+      "source": "Harrison 22e",
+      "locator": "p. 1982",
+      "firstSix": "E HIGH-OUTPUT STATES Although most patients",
+      "sha256": "ff5bebee6e538f6d4b124329a3f732e030ea93b996a88091d97886b6b1cd162e"
+    },
+    "study/76s/row/88b02e51df290e9472d6@88b02e51df290e9472d6cd4df67ad1efb0b26e336cefeb939cda1231b0eddf60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "TABLE 76-4 COMMON PRECIPITANTS OF HEART",
+      "sha256": "6ffe74e7e67cbbec80b755396664e66c85479ee2c1bbf33ec2eb2e0fc838e06b"
+    },
+    "study/76s/row/9699d02b1ab09b68fc03@9699d02b1ab09b68fc03d78349c2c6b25acd5716f3499c01ce6de0a0c6ed62aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Potential causes of high-output failure include",
+      "sha256": "40f533c024dcd68a8ad8a396b6884017192b2322c70f5efe9c2af198e44278af"
+    },
+    "study/76s/row/a9f282e6976eaef8e56f@a9f282e6976eaef8e56f7b3bec491288d5de61105c9f5576accb6cc054bb2ce7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2018",
+      "firstSix": "This disease is initially a vasodilated",
+      "sha256": "4facb57e26f44cb9badbd2db7421be18b2769393cce44bd31e3e98b15baeaa0f"
+    },
+    "study/76s/row/c4d9d5ab924c892f8641@c4d9d5ab924c892f8641c98ca7a4bcb34070b2d8ed93bca9ae5dfa0e54943500": {
+      "source": "Harrison 22e",
+      "locator": "p. 1983",
+      "firstSix": "Cardiac cachexia Table 264-6 defined partially",
+      "sha256": "933df1c6ad0b5a006ed7ba9bb571ea8b5effe8cd72a0b508c8dc194ff0a523d1"
+    },
+    "study/76s/sentence/0e36cc39f5f6e2614e31@0e36cc39f5f6e2614e31ceb7fbb33baf54d9e3d6860b96616749e4a210aa2961": {
+      "source": "Harrison 22e",
+      "locator": "p. 1982",
+      "firstSix": "E HIGH-OUTPUT STATES Although most patients",
+      "sha256": "ff5bebee6e538f6d4b124329a3f732e030ea93b996a88091d97886b6b1cd162e"
+    },
+    "study/76s/sentence/aa822c9ed452ae3907b1@aa822c9ed452ae3907b1c7edd6ba88587fbab55db5eafeb6fb078edfec5a1815": {
+      "source": "Harrison 22e",
+      "locator": "p. 1977",
+      "firstSix": "TABLE 264-2 Selected Causes of Heart",
+      "sha256": "7554cbb47ed309c5342e61b196dd6f707885b2980407d87aedeb41cc3c68e606"
+    },
+    "study/76s/sentence/c1919b0650841679fc5d@c1919b0650841679fc5d76735b926e22201941d25af618aff0296d2580b67224": {
+      "source": "Harrison 22e",
+      "locator": "p. 1982",
+      "firstSix": "E HIGH-OUTPUT STATES Although most patients",
+      "sha256": "ff5bebee6e538f6d4b124329a3f732e030ea93b996a88091d97886b6b1cd162e"
+    },
+    "study/76s/sentence/f5da32ce19f59c4ff213@f5da32ce19f59c4ff2134273920063da8b41930f072ad15b8947d2d2ba7f29c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1983",
+      "firstSix": "Cardiac cachexia Table 264-6 defined partially",
+      "sha256": "933df1c6ad0b5a006ed7ba9bb571ea8b5effe8cd72a0b508c8dc194ff0a523d1"
+    },
+    "study/87s/row/2e277bddac2d7f8c42ef@2e277bddac2d7f8c42ef2b823e2c5a98af7d12cd16c376831e24323cb235b738": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1362",
+      "firstSix": "More likely in constipated patients with",
+      "sha256": "45940b3b6ee9580ee13a55b36c29ea91e72b066fecf9e951af5d95e4cad912d3"
+    },
+    "study/87s/row/6e0b125ca56ad14ff0e8@6e0b125ca56ad14ff0e80f8b646a8d52773bbb4e7a6752310256d4f88b9d8a4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1362",
+      "firstSix": "Nothing by mouth flatus tube and",
+      "sha256": "f49dd8dc1d509f03dce932c3c138852670dbd38bec57e261af7516d633f708f7"
+    },
+    "study/87s/row/79e4dc8b9d03dd2cef2f@79e4dc8b9d03dd2cef2f0e80e6a0cf9a0ca9a01c00a1633ae59edc21341caf89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "Hypokalemia should be excluded in cases",
+      "sha256": "00ac31092f68fe8f11bbd1fc06c4c179a7b0aa7a95e3ce551e67f02b1fb41604"
+    },
+    "study/87s/row/a26e22e04f8cf66801ab@a26e22e04f8cf66801ab4962e9b344ebd5fc498c4d8077604e38de1cc0bebb7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "The majority of colonic obstructions are",
+      "sha256": "9664407506382bfb92eeb37395b13f25b5de58abe3f56e58105737083d1039bf"
+    },
+    "study/87s/row/c9f953ae9a574190cb36@d758de549302df1da4c22bf0ae1fc520bea24a4d79e35cc44b69af16d510ac62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1362",
+      "firstSix": "It presents with abdominal distension and",
+      "sha256": "67d6e78d7c3fbef5cd27d56282d1ce42f89a60e593e1cbf07c043e7bf0326b8c"
+    },
+    "study/87s/sentence/2e40219f39ed9eabd202@2e40219f39ed9eabd2025f005f43562630ff833f62e73d918cef1c6c39ec3181": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "The majority of colonic obstructions are",
+      "sha256": "9664407506382bfb92eeb37395b13f25b5de58abe3f56e58105737083d1039bf"
+    },
+    "study/87s/sentence/7c2c5de3910324d6f070@7c2c5de3910324d6f0701446e2209751f9f6c44de06e45875385a536e4a8fed5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1362",
+      "firstSix": "Stercoral perforation can also occur in",
+      "sha256": "396191f2c4f32b9d2a1846a6239ac8c0c4a0da24f9371e9621bbaecb2f4bdd97"
+    },
+    "study/87s/sentence/85677ed90c40721819d3@85677ed90c40721819d38ffb8e0b765b89b8d8d233d885a0d5c8e98e8df5bb6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "The presence of air in the",
+      "sha256": "13dad02b40ee4eda1c04c1bd39e69654c45c7ed486de381b24c3f90c4f3e8dfb"
+    },
+    "study/87s/sentence/ed1d8635e724d99106ae@ed1d8635e724d99106ae8021df984c16e42c38bfd35efca0df0506ab0e5ff2e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "The presence of air in the",
+      "sha256": "13dad02b40ee4eda1c04c1bd39e69654c45c7ed486de381b24c3f90c4f3e8dfb"
+    },
+    "study/96s/row/2bda2a306773829a9918@2bda2a306773829a9918180aa9db1756f7f47fbd0859fd8ce49801c1b6e6a7f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/96s/row/91f910063684fb126ced@91f910063684fb126ced73890c954d9f59881908c3934e2d74d14b3e0095d443": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/96s/row/f3b4d2dc123136bf8720@f3b4d2dc123136bf8720303b863b05c3675a632e96160585e265a48a1c2c18ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/96s/sentence/3c973292f1153ce7067b@3c973292f1153ce7067be28085bfb60857b3f6d1a6ccf13919a4226a09adb9dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/96s/sentence/45f76cc64840baaab8b2@45f76cc64840baaab8b27dc9d24a0622d5ed325a3892f8b7e9e25833501f5f26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/96s/sentence/4c1f6282983b46178697@4c1f6282983b46178697f2b422ede9ca0b7a980d2d13fdefaa4a69082e7ebbbe": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "The thrombocytope nia typically occurs after",
+      "sha256": "78266a0603c16e93d3cb6c8ec8b2bab7e203e63fb6c694680138447d5225caa8"
+    },
+    "study/96s/sentence/5d5fae3b73161968c2a8@5d5fae3b73161968c2a8aeb27e9e1937f212130fd05d5f95b9d1b5edb29beabd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/96s/sentence/d7371509646479ed7e49@d7371509646479ed7e49d6660e7d7fd4ad38230b2f16b90634b8e3ee927baa5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/H458s/row/2b2a43690690c9e65e28@2b2a43690690c9e65e2881f313c9a3132f1402adcc9a8da1742bced70c673ff4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3620",
+      "firstSix": "Either high-dose intravenous immune globulin IVIg",
+      "sha256": "e844f8e141c1d7914f06b2cf48c752e53d86aecbff4914f7839e59f3085e6fea"
+    },
+    "study/H458s/row/47f128d9159bb62fdc24@47f128d9159bb62fdc24c358608b4e9521548d4b3f0304e03601aee9d55bbecd": {
+      "source": "Harrison 22e",
+      "locator": "p. 3617",
+      "firstSix": "Once clini cal worsening stops and",
+      "sha256": "88d6974910813c67a9dec1493eb291b8a6f9646dcdbe9ac86fccabc57b9ac4e7"
+    },
+    "study/H458s/row/766f94b4c8c39c105e1a@766f94b4c8c39c105e1aad1af1ecd84f36dc75521933739929e06892e771b7f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3620",
+      "firstSix": "Either high-dose intravenous immune globulin IVIg",
+      "sha256": "e844f8e141c1d7914f06b2cf48c752e53d86aecbff4914f7839e59f3085e6fea"
+    },
+    "study/H458s/row/dad9c546f80eaadd85ce@dad9c546f80eaadd85ceb248519a847bcdbc76284261983d9174a69c11a63d74": {
+      "source": "Harrison 22e",
+      "locator": "p. 3621",
+      "firstSix": "Gluco corticoids have not been found",
+      "sha256": "61531b3515463cea5c59482710b2170c200a95bd73a845af0394edef6cd69d4d"
+    },
+    "study/H458s/sentence/0f1e588f73c2e410b1e4@0f1e588f73c2e410b1e4d6541f9b7c7948951b0a112e27017b104282b9df2114": {
+      "source": "Harrison 22e",
+      "locator": "p. 3623",
+      "firstSix": "Importantly as these nodopathies and paranodopathies",
+      "sha256": "371a329731e1cbde41981785938011022f28bf5f5aab851143ba08f5bfcc0fa7"
+    },
+    "study/H458s/sentence/149d1f7333df64e2ad9a@149d1f7333df64e2ad9acef77978c735c4677436edeea913e9c21d9a53b39602": {
+      "source": "Harrison 22e",
+      "locator": "p. 3621",
+      "firstSix": "Gluco corticoids have not been found",
+      "sha256": "61531b3515463cea5c59482710b2170c200a95bd73a845af0394edef6cd69d4d"
+    },
+    "study/H458s/sentence/a86dcca0cde62a8e77f5@a86dcca0cde62a8e77f559c747eace287f87a143065200804c3c9934da10b2d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3622",
+      "firstSix": "Controlled studies have shown that high-dose",
+      "sha256": "ba125bdfb40426707e42dc93eb787bfc781de160331199099f518a280260d4b3"
+    },
+    "study/H458s/sentence/acf9d9b93c135d7361b7@acf9d9b93c135d7361b726b6b7f4446b427a3e8118fe4907f12a18ec8baa0d97": {
+      "source": "Harrison 22e",
+      "locator": "p. 3622",
+      "firstSix": "Controlled studies have shown that high-dose",
+      "sha256": "ba125bdfb40426707e42dc93eb787bfc781de160331199099f518a280260d4b3"
+    },
+    "study/laws/row/37a890a923f9f5c746f6@37a890a923f9f5c746f662174de9998fb0fb622dafc293c552436869cbfaedab": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "11 מטופל נכה נפש אדם עם",
+      "sha256": "2d650d8f994cb870e69e3dbe50734e5ea49d484c5a2f57d11f78d6e22cb99d0d"
+    },
+    "study/laws/row/628f4313bb5528e4f4a3@628f4313bb5528e4f4a362849f23e54ce9862dada5eaef2d89da181c337d2439": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "study/laws/row/772453b496de83e15e0c@772453b496de83e15e0ceedb5781be5e6a98547a72eb1a2bfb06b9ea96a53201": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "study/laws/row/9114c89b4756cb768bdb@9114c89b4756cb768bdb5a0b3b9dc489fb1fd2c070180535f16691ae4816057d": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "study/laws/row/d5a699d84e104459c992@d5a699d84e104459c992406a625758b986b630ced8206d2bafaee1baf9b142eb": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "study/laws/row/fdccb2ca17adca122084@fdccb2ca17adca122084bd6ba3b7b253080031ec526fef290c2e253b6448197e": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
+      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
+    },
+    "study/laws/sentence/467c215700a8599fc749@467c215700a8599fc7495411605ccfecf8a534783ce84aebb8e3851d94e306ba": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "study/laws/sentence/64fab14ba0b0be5f8388@64fab14ba0b0be5f8388203979431610481d1700f4c1844987e551b8fe1bc402": {
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "לדוגמא פצע לחץ עמוק בעיות נשימתיות",
+      "sha256": "4a5f697c0704df0876aead435fc3fa0f8d82f20526279b08d97bfee7ae5dc650"
+    },
+    "study/laws/sentence/6f5930bd27dfefebe59e@6f5930bd27dfefebe59ebf5bdeee0100d6da9d7ad704616f47cf9aedcdf7a439": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "study/laws/sentence/a61f7be304df523b3ced@a61f7be304df523b3ceda67ff02ef0f68c8a85000c36cfce883b9bff28c91e86": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב מתקיים בו אחד או יותר",
+      "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83"
+    },
+    "study/laws/sentence/ae9e8c0f8b5247de4749@ae9e8c0f8b5247de4749257ce589d5f0a937bb42c1fb4be8854a1009378cb3b5": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "11 מטופל נכה נפש אדם עם",
+      "sha256": "2d650d8f994cb870e69e3dbe50734e5ea49d484c5a2f57d11f78d6e22cb99d0d"
+    },
+    "study/laws/sentence/b0bf6446f36d06c85906@b0bf6446f36d06c859065ebb91a1cf9292682988326c6751393aed59e93cb48c": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "study/laws/sentence/e67a1d9e827da922fac4@e67a1d9e827da922fac4a9289577c3c255eb6a3b159d99865bfc59220fa530f7": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
     "flashcard/ch63-study-recall-12@b3a2c2f936075d8853c9767d661b614883208ec5b4bcdb5729d4dce55b3ac393": {
       "source": "Harrison 22e",
       "locator": "p. 3524",
@@ -317238,16 +317838,12 @@
       "issue": "caveats-2512/s9/46s"
     },
     "study/49s": {
-      "change": "53ed9640847de97f32fc942a72bc5bada80c93928437c68d3b5ab43cf2f02fe4",
-      "issue": "caveats-2512/s4/49s"
+      "issue": "hazzard-pairs-2512",
+      "change": "5d429b9dc6e98739dc22ee3444bf21759e7557e4e1096dea7c2322cd15cbc40e"
     },
     "study/52s": {
       "change": "d43f8f5cc51efc65e04e55c18c936e08f9eea1976c547295229f0f38f7455f36",
       "issue": "caveats-2512/s3/52s"
-    },
-    "study/55s": {
-      "change": "d80e3e45c394becd1dee92dbad6cec3fc0c86cd8245b93b14358390b62b06e74",
-      "issue": "caveats-2512/s7/55s"
     },
     "study/58s": {
       "change": "2c31aa060b9e5b01cca7ec93480b2d05c57b0e9aef7a278455511b4c006dad7d",
@@ -317354,8 +317950,8 @@
       "issue": "numbers-n1#11/12/92/159/160"
     },
     "study/laws": {
-      "change": "9ddcb96bb0ffb4e815795fa01bd75b7e1115329ed09930b50661e55f0ab0408a",
-      "issue": "fix-agy-2412/laws"
+      "issue": "hazzard-pairs-2512",
+      "change": "3e45833ba6d1716c75ef8f2df938085a6f7fedc4adc602dab10fdb3a1498bf50"
     },
     "flashcard/ch101-study-recall-7": {
       "change": "b601b26148e204e4d81f97d07322d924b7e8b3d380b708844f1e2934429b8c03",
@@ -317573,10 +318169,6 @@
       "change": "b8385f9fe39c2d5278d11869b03b5444432de860227755140f5a78235c73e670",
       "issue": "caveats-2512/s2/44s"
     },
-    "study/47s": {
-      "change": "4233c190e7d71546c1de08d339649fa5440c5a83309714f490c773bea88b6ed6",
-      "issue": "caveats-2512/s8/47s"
-    },
     "study/50s": {
       "change": "89977082805abbee46d9975bb20b6e7d00eb1a60f8c27edf3f8fd4ae235d8897",
       "issue": "caveats-2512/s9/50s"
@@ -317590,8 +318182,8 @@
       "issue": "caveats-2512/s7/59s"
     },
     "study/62s": {
-      "change": "92c8b67e42fce715e9474d4f0b1d4ff813a326dc15bdde2ed76c6e5eba5c743b",
-      "issue": "caveats-2512/s3/62s"
+      "issue": "hazzard-pairs-2512",
+      "change": "cd73c0629d085250276a2f2620f82683d44d3c24743fa25e903d8af29b417884"
     },
     "study/65s": {
       "change": "5c076251f6bbe74495a9fe95df7ade7808c5cc4c0547882039cc6f4eb9c013d5",
@@ -317918,8 +318510,8 @@
       "issue": "numbers-n3#149/150/151/152/153/154/155/156"
     },
     "study/102s": {
-      "change": "fd82b3ea3db55cf7a2511fc31eab084806f98d320b86d8c0a28b11d3a827325b",
-      "issue": "caveats-2512/s3/102s"
+      "issue": "hazzard-pairs-2512",
+      "change": "b4a582eb11c1469dd216960627cf5f72e240fc3e44400634b383239860b71065"
     },
     "study/105s": {
       "change": "271cbad725e6aa05e395d8d1ca89943ed6c67b22747cf5aa5ac1795a76688e2c",
@@ -317960,10 +318552,6 @@
     "study/36s": {
       "change": "6083dc2ba56383909c2e4c09971d4a8b03b1ae7e1b415dbdba6be0cecf6de713",
       "issue": "caveats-2512/s1/36s"
-    },
-    "study/42s": {
-      "change": "1ddd5bcf2bb4361543f3d6ad73283119999dfa781e8b74cbddccd4b083c849fe",
-      "issue": "caveats-2512/s7/42s"
     },
     "study/45s": {
       "change": "7c0a7b28a1dcdef60d9b694baf06c587533a9b44bca19d098a1582d1f58ca11d",
@@ -318006,8 +318594,8 @@
       "issue": "caveats-2512/s2/84s"
     },
     "study/87s": {
-      "change": "f609aaa93e3bde4df80d90935771088cd23437762cb3519b0d8070f297c854bd",
-      "issue": "caveats-2512/s3/87s"
+      "issue": "hazzard-pairs-2512",
+      "change": "8a59dd1fdfcac7b2fe232525995335be6ab93ea4103a46c10d7efa554d627d4a"
     },
     "study/90s": {
       "change": "934c607b38411d0c869a352397927e44e7b8a186c7db3c5519ff6baa533ab098",
@@ -318018,8 +318606,8 @@
       "issue": "caveats-2512/s5/93s"
     },
     "study/96s": {
-      "change": "b693e4a57835495d7279f0c9a18e143cd6627f229fcfc6cd35035366ad9f21cd",
-      "issue": "caveats-2512/s5/96s"
+      "issue": "hazzard-pairs-2512",
+      "change": "efcee70b78330524999daef4a9aa179395e37df9908b247eb4708fe6c098ebe0"
     },
     "study/99s": {
       "change": "7432086d7545d8329380d6fbb92c68efadba724b612c1e9aef634e560258b289",
@@ -318070,8 +318658,8 @@
       "issue": "numbers-n3#198/199/200/201"
     },
     "study/H458s": {
-      "change": "5fcfee480bcb37d5d8304715a0691e7a091ec113f84ec17aabbcfb53e5860796",
-      "issue": "fix-agy-2412/H458s"
+      "issue": "hazzard-pairs-2512",
+      "change": "26ffc15f681bc30f1c8111233a7a763e9affce5b52d8b63349a7cc9a820b7e1f"
     },
     "study/H49s": {
       "issue": "r2-pg1#87/88",
@@ -345780,6 +346368,18 @@
     "flashcard/ch78-study-recall-2": {
       "change": "e6112a4a52eca80cca2b437f109c979e4e5f2107172ba83f9e6e05d5d3fb5730",
       "issue": "caveats-2512/s7/ch78-study-recall-2"
+    },
+    "study/55s": {
+      "issue": "hazzard-pairs-2512",
+      "change": "7d977b5e36788bdf634af170804e8a7262c3f961690ab6e9305c6d35f147371d"
+    },
+    "study/47s": {
+      "issue": "hazzard-pairs-2512",
+      "change": "6aeb5441c53838e37225dcfbf5a1cc8200022e2a828d59fa936ec1679bb557a4"
+    },
+    "study/42s": {
+      "issue": "hazzard-pairs-2512",
+      "change": "33694ece729e17d868d204e13a43da971f6187fc08dd04088506b72712c70592"
     }
   }
 }

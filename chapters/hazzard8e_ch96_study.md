@@ -121,13 +121,19 @@ Secondary ITP arises from infections, autoimmune conditions, or immunodeficiency
 
 **DITP** is the most common cause of thrombocytopenia in older adults. It usually emerges within the first week after starting a culprit drug.
 
-**Drug-induced thrombocytopenia onset timing, mechanisms, and culprits**
+<span data-exam-ids="mcq-3906ed2ba944bc31f884ba0c" data-reader-metadata="exam"></span>Count the days from the first dose. Platelets that crash within **10 days** point to an immune reaction; a fall that starts only after **2 weeks** suggests marrow suppression.
 
-| Time from drug start | Mechanism | Classic culprits |
+**Easily confused: immune or marrow drug thrombocytopenia**
+
+| Mechanism | Platelets fall | Classic culprits |
 | :--- | :--- | :--- |
-| `<24 hours` | Immune-mediated via preexisting alloantibodies or autoantibodies | GP IIb/IIIa inhibitors (abciximab, eptifibatide, tirofiban) |
-| `3 to 10 days` | Immune-mediated anamnestic recall in prior sensitization | Trimethoprim–sulfamethoxazole (TMP–SMX), quinine, vancomycin, piperacillin, meropenem, gentamicin, phenytoin, furosemide, clopidogrel |
-| `>2 weeks` | Nonimmune myelosuppression or primary immune alloimmunization (median ~21 days) | Chemotherapy, prolonged linezolid, folate antagonists |
+| **Immune, allo- or autoantibodies already present** | Within 24 hours | GP IIb/IIIa inhibitors (abciximab, eptifibatide, tirofiban) |
+| **Immune, recall (anamnestic) response** | Day 3 to 10 | **Trimethoprim–sulfamethoxazole (TMP–SMX)**, quinine, vancomycin, piperacillin, meropenem, gentamicin, phenytoin, furosemide, clopidogrel |
+| **Marrow suppression, not immune** | After 2 weeks | Chemotherapy, prolonged linezolid, folate antagonists |
+
+<p class="section-sources">Sources: <a href="?chapter=96#p1514">Hazzard p. 1514</a>, <a href="?chapter=96#book-table-96-4">Table 96-4</a>, Figure 96-3; Harrison 22e, pp. 922–923, 1219</p>
+
+A first immune reaction to a drug (primary alloimmunization) is also late, at a median of 21 days.
 
 ### Heparin-induced thrombocytopenia (HIT)
 

@@ -159,7 +159,19 @@ Osteoporosis and sarcopenia frequently coexist as **osteosarcopenia**. Together 
 
 ## Clinical diagnosis: screening, strength, mass, performance, and causes
 
-Modern definitions combine at least two domains among muscle mass, strength, and physical performance. Clinical diagnosis follows **EWGSOP2** stepwise without swapping these three domains. DXA and bioelectrical impedance analysis (BIA) estimate mass, while handgrip dynamometry measures strength. Gait speed or the Short Physical Performance Battery (SPPB) measures composite performance.
+Modern definitions combine at least two domains among muscle mass, strength, and physical performance. Clinical diagnosis follows **EWGSOP2** stepwise without swapping these three domains.
+
+<span data-exam-ids="mcq-a476927383fb7c173d729ef2" data-reader-metadata="exam"></span>Handgrip measures **strength**. DXA and bioelectrical impedance analysis (BIA) estimate **mass**. Gait speed and the Short Physical Performance Battery (SPPB) test **performance**.
+
+**Easily confused: muscle strength, mass or physical performance**
+
+| Deciding feature | Strength | Mass | Performance |
+|---|---|---|---|
+| **Test** | Handgrip; sit-to-stand if there is no dynamometer | DXA, BIA | Gait speed, SPPB, Timed Up and Go (TUG) |
+| **Place in EWGSOP2** | First step | Optional second step | Shows how severe it is |
+| **Low in EWGSOP2** | Below 27 kg in men, 16 kg in women | Limb muscle below 7.0 kg/m² in men, 5.5 kg/m² in women | 0.8 m/s or slower |
+
+<p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard pp. 734–736</a>; EWGSOP2, Age Ageing 2019, Table 3</p>
 
 ### Screening and case finding
 

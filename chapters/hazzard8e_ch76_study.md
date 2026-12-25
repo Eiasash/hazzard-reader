@@ -102,6 +102,20 @@ High-output heart failure is frequently missed in older adults. Five classic con
 
 Thiamine (vitamin B1) deficiency is an uncommon high-output cause and precipitant of HF. Multivitamin or routine thiamine supplementation has not demonstrated benefit for HF outcomes and is not recommended beyond suspected deficiency <span class="study-source-link">(AHA/ACC/HFSA 2022)</span>.
 
+<span data-exam-ids="mcq-3b316d09c1a5d91bc326475c" data-reader-metadata="exam"></span>High-output failure is **high flow through low-resistance vessels**, and thiamine deficiency is one of its causes. Cachexia is a late result of long-standing, severe failure.
+
+**Easily confused: high-output or low-output heart failure**
+
+| Deciding feature | High output | Low or normal output |
+|---|---|---|
+| **Vessel resistance** | Low resistance | High resistance |
+| **Causes** | Chronic anemia, hyperthyroidism, thiamine deficiency, arteriovenous shunting, morbid obesity | Hypertension, coronary disease, valve disease, amyloidosis |
+| **Thiamine deficiency** | Starts here (wet beriberi) | Can progress to it later |
+| **Thyroid** | Hyperthyroidism causes it | Hypothyroidism can precipitate an episode |
+| **Cardiac cachexia** | Not among the causes | Seen in long-standing, severe failure |
+
+<p class="section-sources">Sources: <a href="?chapter=76#p1170">Hazzard pp. 1170–1173</a>; Harrison 22e, pp. 1977 (Table 264-2), 1982–1983, 2018, 2607</p>
+
 ### Precipitating factors and offending medications
 
 Before escalating maintenance drugs in chronic HF, search for what triggered the flare. **Medication or dietary nonadherence** is the top precipitant, contributing to up to two-thirds of exacerbations. Cognitive impairment, depression, or poor support often drives nonadherence. Cardiac triggers also precipitate decompensation:
