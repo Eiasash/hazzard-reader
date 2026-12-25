@@ -1186,10 +1186,14 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     async function save(enabled,note){
       const turn=++pending;
       try{
-        await flags.change(id,enabled,note);
+        const restore=await flags.change(id,enabled,note);
         if(turn!==pending)return;
         error.hidden=true;
         refresh();
+        if(restore)HazzardControls.offerUndo(async()=>{
+          try{await restore();refreshFlags()}
+          catch{error.textContent='Could not restore the flag. Check the latest change.';error.hidden=false}
+        },'Flag removed');
       }catch{
         error.textContent='Flag change not saved. Check Backup in Settings and try again.';
         error.hidden=false;

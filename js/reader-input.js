@@ -153,7 +153,9 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   });
   main.addEventListener('dblclick',event=>{
     if(browserSelectsReaderText()||isReaderControl(event.target)||event.button!==0)return;
-    if(event.target.closest?.('[data-marked],[data-mark-key]'))return;
+    // Two quick taps on a disclosure can also produce a compatibility double-click.
+    // Keep both toggles. Holding and dragging its title still marks it.
+    if(event.target.closest?.('summary,[data-marked],[data-mark-key]'))return;
     const stroke=begin({target:event.target,button:0,clientX:event.clientX,clientY:event.clientY,pointerId:0,preventDefault:()=>{}});
     if(!stroke?.word)return;
     stroke.type='mouse';stroke.selecting=true;stroke.range=stroke.word;commit(stroke);

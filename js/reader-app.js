@@ -112,14 +112,15 @@ HazzardStorage.persistence.then(refreshStorageProtection);
 addEventListener('hazzard-storage-status',refreshStorageProtection);
 let dismissedRecovery='';
 function readerRecovery(){
-  const blocked=HazzardStorage.blockedKeys(),keys=blocked.join('|'),html=HazzardStorage.recoveryHTML(true,blocked);
+  const blocked=HazzardStorage.blockedKeys(),notice=HazzardStorage.repairNotice||'',keys=blocked.join('|')+notice;
+  const html=(notice?'<p class="meta" role="status">'+HazzardMCQ.escape(notice)+'</p>':'')+HazzardStorage.recoveryHTML(true,blocked);
   const host=$('#readerRecovery'),warning=$('#notebookBackupWarning');
   setStatusHidden(warning,!blocked.length);
   const issue=blocked.length?HazzardStorage.storeLabel(blocked[0]):'';
   setStatusText(warning.querySelector('span'),issue?issue+' needs recovery.':'');
   setStatusText(warning.querySelector('button'),issue?'Recover '+issue:'Open backup settings');
-  setStatusText($('#backupOverview'),issue?issue+' needs recovery.':HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone');
-  setStatusHidden($('#backupOverview'),!issue&&!HazzardStorage.status.error);
+  setStatusText($('#backupOverview'),issue?issue+' needs recovery.':notice||(HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone'));
+  setStatusHidden($('#backupOverview'),!issue&&!notice&&!HazzardStorage.status.error);
   if(!keys)dismissedRecovery='';
   setStatusHidden(host,!html||keys===dismissedRecovery);
   if(!host.hidden&&host.dataset.content!==html){
@@ -330,6 +331,7 @@ function offerMarkUndo(action,message,insideEditor=false){
   syncMarkingUI();if(insideEditor&&!markBar.hidden)readingTools.positionMarkBar();
   HazzardTransient.arm('#markUndoToast',clearMarkUndo);
 }
+HazzardControls.offerUndo=offerMarkUndo;
 undoToast.querySelector('button').onclick=()=>{const action=undoAction;clearMarkUndo();try{action?.();if(readingTools?.activeMark)readingTools.closeMark();}catch(error){flash(error.message);}};
 document.addEventListener('pointerdown',event=>{if(undoAction&&!undoToast.contains(event.target)&&!event.target.closest('#highlightEditor'))clearMarkUndo();},true);
 document.addEventListener('keydown',e=>{

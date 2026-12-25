@@ -87,7 +87,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const weakAlready=[...seen].filter(id=>topics.weakIds.has(id)).length;
         const weakSlots=Math.max(0,Math.round((daily.quota+daily.ownedNew.size)/2)-weakAlready);
         const candidates=daily.candidates.filter(q=>!seen.has(currentId(q.id)));
-        for(const id of pick('todayNew',{candidates,count:daily.quota-pending.length,day:reviewBatch.day,run:todayRun?.run,topics,weakSlots})){
+        for(const id of pick('todayNew',{candidates,count:daily.quota-pending.length,day:reviewBatch.day,run:todayRun?.run,topics,weakSlots,prior:[...seen].map(id=>daily.byId.get(id)).filter(Boolean)})){
           pending.push(id);seen.add(id);
         }
       }
@@ -713,7 +713,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const q=byId.get(currentId(id));
           if(q&&!seen.has(q.id)&&allowed(q)){seen.add(q.id);newQs.push(q);}
         }
-        return [...dueQs,...newQs];
+        return HazzardMCQ.todayOrder(dueQs,newQs);
       }
       if(mockMode){const byId=new Map(items.map(q=>[q.id,q]));return paper?paper.ids.map(id=>byId.get(currentId(id))).filter(q=>allowed(q)&&testEligible(q,paper.track)):[];}
       if(sessionIds!==null){
@@ -1098,7 +1098,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          // nextSteps; the saved-topic rows and the Missed list follow.
          const savedToday=todayMode?savedOn():[];
          const next=todayMode?nextSetSize():null;
-         const leftNote=next&&!next.open&&next.count<NEXT_SIZE?'<p class="meta">'+(next.count?'Only '+next.count+' new '+(next.count===1?'question':'questions')+' left.':'No new questions left.')+'</p>':'';
+         const leftNote=next&&!next.open&&next.count<NEXT_SIZE?'<p class="meta">'+(next.count?'Only '+next.count+' new '+(next.count===1?'question':'questions')+' left.':'No new past-exam or practice questions available.')+'</p>':'';
          let nextNote='';
         if(todayMode&&!(list.length&&HazzardReview.catalogDue(items).length)){
           const nextDue=HazzardReview.nextDueDate(items);
@@ -1392,6 +1392,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
     function startPaper(chosen,track,retry){
       if(!chosen.length)return;
+      // The device keeps one timed paper. Starting another removes access to the old one.
+      const previous=readPaper()?.paper;
+      if(previous&&(previous.finished||testAnswerCount(previous)||Object.keys(previous.crossed||{}).length)&&!window.confirm(previous.finished?
+        'Replace the last test result? Your graded answers will stay in Progress.':
+        'Discard the unfinished test and start a new one? Its answers and remaining time will be lost.'))return;
       settings.length=chosen.length;
       settings.timing='timed';
       reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;
@@ -1620,7 +1625,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         }
         const samePlace=!todayMode&&!specialScope()&&!freshCollection&&!explicitBuilder&&!target&&resumePlace&&resumePlace.screen===practiceScreen();
         if(history.state?.hazzardFreshAttempt&&!weakTopic){
-          crossed.clear();
+          crossed.clear(visible().map(q=>q.id));
           HazzardScreenResume.keep({hazzardFreshAttempt:false});
         }
         if(samePlace){
@@ -1675,12 +1680,16 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           else if(!weakTopic&&!todayMode&&!askedSet&&!directoryRun&&!directoryPick&&(!explicitBuilder||tabVisit?.building)&&!(mockMode&&params.get('run')==='1'&&tabVisit?.building))restoreTabView(tabVisit);
          // A completed mistakes run keeps its result on history and tab restores.
          reconcilePractice();
-         // A deliberate return continues the work. A restored screen keeps the open explanation.
+         // A fresh start goes to the first unanswered slot. Back and a tab return
+         // keep the open explanation if this sitting still has that question.
          const resumeBatch=!restoringScreen&&((todayMode&&!bonusMode)||savedOnly||(directoryRun&&params.get('onlySaved')==='1'));
          const resumedFrom=position;
-         if(resumeBatch&&position<visible().length){
-           const list=visible(),next=list.findIndex(q=>!doneInSet(q));
-           position=next<0?list.length:next;
+         if(resumeBatch){
+           const list=visible();
+           if(position<list.length&&(!tabVisit?.id||list[position].id!==currentId(tabVisit.id))){
+             const next=list.findIndex(q=>!doneInSet(q));
+             position=next<0?list.length:next;
+           }
          }
          const changedSlot=position!==resumedFrom;
          if(retrySession&&!weakTopic&&visible().every(doneInSet)&&!sessionViewState?.id)position=visible().length;
@@ -1813,6 +1822,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       if(action==='navigate'){showNavigator(visible());return;}
       if(action==='redo-set'&&practiceSetRun){
+        if(!window.confirm('Start this set again? Your grades stay saved, but this attempt will be replaced.'))return;
         const built={ids:pick('set',{rows:setPool,answers,weakDrill:params.has('weakDrill'),redo:true,size:Number(params.get('setSize'))||0}).ids};
         const url=new URL(location.href);url.searchParams.set('redoSet','1');
         HazzardScreenResume.keep({practiceSet:built,sessionView:null},url);
@@ -1831,7 +1841,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         return;
       }
        if(action==='next-questions'&&todayMode){
-         flushErrorRule();pinnedQuestionId=null;crossed.clear();
+         flushErrorRule();pinnedQuestionId=null;
          // Next questions from Today or Overdue reviews: the set still open continues, else a new one opens.
          if(!bonusMode||overdueMode){HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
          try{reviewBatch=pick('next',{items,topics:todayTopicData});}
@@ -1851,10 +1861,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         }
         saveView();
         window.HazzardRouter?.saveCurrentSnapshot?.(location.href);
-        pinnedQuestionId=null;crossed.clear();
+        pinnedQuestionId=null;
         const mistakeIds=remainingMisses(setScore(visible()).misses).map(q=>q.id);
         // again: missing every question a second time gives the same set, which needs an address of its own to open.
         const again=retrySession&&!weakTopic?(Number(params.get('again'))||1)+1:0;
+        crossed.clear(mistakeIds);
         if(mistakeIds.length)HazzardRouter.go(sessionURL(mistakeIds)+'&retry=1&from='+(todayMode||again&&params.get('from')==='today'?'today':'set')+(again?'&again='+again:''),
           {state:{mistakesParent:history.state?.mistakesParent||history.state?.hazzardTrail}});
         return;

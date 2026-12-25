@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1003",
+      "date": "2026-12-25",
+      "changes": [
+        "Today and Next now mix past papers with practice, including more Israeli law and required articles. New questions appear during short visits too.",
+        "Back from a source returns to your explanation. Tapping a heading no longer leaves a highlight.",
+        "A damaged notebook entry can be set aside while the other records remain available."
+      ]
+    },
+    {
       "version": "v1002",
       "date": "2026-12-25",
       "changes": [
