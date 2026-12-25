@@ -43,7 +43,7 @@ Living environment priorities shift across these trajectories. Short-stay recove
 On admission, clarify the resident's course and the goals of care with the resident or the surrogate
 Is this a short stay for rehabilitation or recovery, with a plan to go home?
 yes: Focus on active treatment and rehabilitation toward going home. Put off the yearly screening of long-stay residents
-no: This is long-stay care. If the benefit of screening would come too late, give flexible, homelike comfort care, palliative care or hospice, without routine screening. Otherwise give active primary care in a homelike place, with prevention that fits the resident
+no: This is long-stay care. If an illness limits the life of the resident, give flexible, homelike comfort care, palliative care or hospice, and leave out routine screening whose benefit would come too late. Otherwise give active primary care in a homelike place, with prevention that fits the resident
 ```
 
 ### Israeli long-term care scale and functional classification
