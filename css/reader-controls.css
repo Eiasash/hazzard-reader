@@ -11,7 +11,7 @@
   min-inline-size:0;max-inline-size:100%;padding:0;border:0;background:none;
 }
 body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswered],
-  .directory-topic-line,.directory-topic-list label,.reading-toggle,
+  .directory-topic-line,.reading-toggle,
   a.reading-asked,.exam-count-toggle,.asked-question-links a,#companionReopen,
   #tableViewer .table-views button):not([hidden]) {
   --control-hit-height:var(--toggle-hit);
@@ -41,19 +41,8 @@ body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswe
   &:disabled {opacity:.5;cursor:default}
   &:is(a) {text-align:center}
   &.directory-topic-line {inline-size:100%;text-align:start;gap:.6em}
-  &:is(.directory-topic-list label) {
-    inline-size:100%;justify-content:flex-start;white-space:normal;
-    & bdi {flex:1;min-width:0}
-    & .sheet-detail:not([hidden]) {display:block;font-weight:400;margin-block-start:2px}
-    & small {font:inherit;font-variant-numeric:tabular-nums}
-    &:has(>input:checked) {--toggle-fill:var(--accent-soft);color:var(--ink);font-weight:600}
-    &::before {border-radius:10px}
-  }
   &>svg.ic {width:1.15em;height:1.15em}
-  &:has(input:focus-visible) {outline:2px solid var(--accent);outline-offset:0}
-  &>input[type=checkbox] {
-    position:absolute;inline-size:100%;block-size:100%;inset:0;opacity:0;cursor:pointer;margin:0;
-  }
+
 }
 body :is(#copy,#tableViewer) :is(.reading-asked,.exam-count-toggle,.asked-question-links a) {
   font:500 var(--toggle-type)/1.25 var(--ui)!important;
@@ -75,8 +64,8 @@ body button[data-filter-unanswered] {justify-self:start;align-self:center}
   background:var(--primary-blue);border-color:var(--primary-blue);
   & svg.ic {visibility:visible}
 }
-.directory-topic-selection {flex:1;text-align:end}
-body :is(.directory-topic-actions.choice-chips>button:last-child,.note-sheet-title>button) {margin-inline-start:auto;border-color:transparent;background:none;color:var(--accent);font-weight:600}
+.directory-topic-selection {flex:1;text-align:end;min-width:0;white-space:normal;overflow-wrap:anywhere}
+body .note-sheet-title>button {margin-inline-start:auto;border-color:transparent;background:none;color:var(--accent);font-weight:600}
 body #statsViewport div.topic-performance-row>span {font-weight:400;color:var(--muted)}
 
 /* iOS WebKit zooms in on small fields when the keyboard opens. Keep native pinch zoom. */
@@ -163,6 +152,12 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
     box-shadow:none;text-align:start;text-decoration:none;
     color:var(--ink);font:500 calc(15px * var(--fs,1))/1.32 var(--ui);
   }
+  &.directory-topic-sheet {
+    block-size:calc(var(--vv-height,100dvh) - var(--nav-bar-height,52px) - var(--active-header-height,48px) - 4px);
+    & .sheet-head {padding-block:5px}
+    & .sheet-head strong {flex:none}
+    & .sheet-head input {min-width:0;flex:1;margin-inline-start:6px}
+  }
   &.harrison-review-sheet {
     &[data-expanded=true] {block-size:var(--sheet-height)}
     & .directory-topic-header {padding-top:0;border-bottom:1px solid var(--sheet-edge)}
@@ -190,7 +185,60 @@ body #panel.list-sheet[data-current-pane=contents][open] {
 .sheet-close {cursor:pointer}
 .sheet-list .reader-section-link bdi {flex:1;min-inline-size:0}
 .directory-topic-header {flex:none;display:grid;gap:2px;padding:6px 10px 0}
-.directory-topic-list label[hidden] {display:none}
+body dialog.directory-topic-sheet[open] {
+  & .directory-topic-header {padding-top:0;border-bottom:1px solid var(--sheet-edge)}
+  & :is(button,label) {font:500 var(--toggle-type)/1.25 var(--ui)}
+  & :is(.topic-head,.topic-row,.directory-topic-actions,.topic-chosen) {
+    display:flex;align-items:center;min-width:0;
+  }
+  & :is(.topic-chosen,.directory-topic-actions) button,.topic-fold {
+    margin:0;padding:0 6px;min-inline-size:44px;min-block-size:44px;
+    background:none;border:0;color:var(--accent);box-shadow:none;
+  }
+  & .directory-topic-actions {
+    gap:2px;
+    & span {flex:1;color:var(--muted);font:500 var(--toggle-type)/1.25 var(--ui)}
+    & button:last-child {
+      color:var(--primary-text);background:var(--primary-blue);border-radius:10px;
+      font-weight:600;padding-inline:14px;
+    }
+    padding-block:3px;
+  }
+  & .topic-chosen {
+    gap:4px;overflow:auto;
+    & button {flex:none;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+  }
+  & :is(.topic-head,.topic-row) {
+    box-sizing:border-box;min-block-size:44px;border-bottom:1px solid var(--sheet-edge);
+  }
+  & label {position:relative;cursor:pointer;margin:0}
+  & label:has(input:focus-visible) {outline:2px solid var(--accent);outline-offset:-2px}
+  & input[type=checkbox] {position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+  & input:indeterminate + .sheet-check {
+    border-color:var(--primary-blue);background:var(--primary-blue);
+    & svg {display:none}
+    &::after {content:"";width:.75em;border-top:2px solid currentColor}
+  }
+  & .topic-head label {align-self:stretch;display:grid;place-items:center;flex:none;width:44px}
+  & .topic-fold {
+    display:flex;align-items:center;flex:1;text-align:start;
+    gap:8px;min-width:0;padding:5px 2px 5px 0;color:var(--ink);font-weight:650;
+    &::before {
+      content:"";width:.45em;height:.45em;flex:none;border:solid var(--muted);
+      border-width:0 2px 2px 0;transform:rotate(-45deg);margin-right:2px;
+    }
+    &[aria-expanded=true]::before {transform:rotate(45deg)}
+  }
+  & small {margin-inline-start:auto;flex:none;white-space:nowrap;font:500 var(--toggle-type)/1.25 var(--ui);color:var(--muted);font-variant-numeric:tabular-nums}
+  & .topic-row {
+    gap:8px;padding:2px 2px 2px 13px;white-space:normal;
+    & .sheet-check {margin-inline-end:4px}
+    & bdi {min-width:0;overflow-wrap:anywhere}
+    & .topic-number {flex:none;width:2em;color:var(--accent);font-variant-numeric:tabular-nums}
+  }
+  & .topic-row[hidden] {display:none}
+}
+
 .directory-topic-empty {margin:var(--s2);color:var(--muted)}
 /* Text tools share one bar. Colour swatches retain their own accessible names. */
 body :is(#markBar,#mcqViewport,#tableViewer,#imageZoom) .action-bar:not([hidden]) {

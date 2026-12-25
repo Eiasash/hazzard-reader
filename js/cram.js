@@ -195,7 +195,7 @@ window.HazzardCram = (() => {
     try { order = await HazzardStats.cramOrder(ids); }
     catch { order = ids.map(id => ({id})); }
     if (mine !== ticket) return;
-    // Chapters off the 2026 syllabus come last, as in Chapters' Most marks lost.
+    // Chapters off the 2026 syllabus come last.
     const offSyllabus = r => Number(!!window.HazzardElectiveChapters?.has(r.id));
     const rows = new Map([...order].sort((a, b) => offSyllabus(a) - offSyllabus(b))
       .map(r => { const study = r.id === 'law' ? 'laws' : r.id + 's'; return [r.id, {...r, study, row: numbers.get(r.id), aids: aids[study] || []}]; }));

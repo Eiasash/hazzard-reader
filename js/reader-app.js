@@ -201,7 +201,7 @@ function nextChapterQuestions(chapter){
 }
 const CHAPTER_SORT_KEY='hazzard-chapters-sort-v1';
 let preferredChapterSort='number';
-try{const saved=localStorage.getItem(CHAPTER_SORT_KEY);if(['yield','weak'].includes(saved))preferredChapterSort=saved;}catch{}
+try{const saved=localStorage.getItem(CHAPTER_SORT_KEY);if(saved==='yield'||saved==='weak')preferredChapterSort='yield';}catch{}
 function chapterNumberOrder(x,y){
   const syllabus=Number(excludedSyllabusChapters.has(x))-Number(excludedSyllabusChapters.has(y));
   if(syllabus)return syllabus;
@@ -1310,7 +1310,7 @@ const searchWord=/[\p{L}\p{N}\p{M}_]/u;
 let chapterSearch;
 function loadChapterSearch(){
   return chapterSearch||HazzardLoadScript('js/chapter-search.js').then(()=>chapterSearch ||= HazzardCreateChapterSearch({
-    $,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,
+    $,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,
     get preferredChapterSort(){return preferredChapterSort;},set preferredChapterSort(v){preferredChapterSort=v;},
     chapterMeasure:(...args)=>HazzardStats.chapterMeasure(...args),
     get currentView(){return currentView;},
@@ -2710,7 +2710,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   }
   if(pane==='notebook')modules.push(scripts(['exam-evidence','search-terms']),loadNotebook());
   if(tab==='chapters')modules.push(loadChapterSearch());
-  if(tab==='chapters'&&(preferredChapterSort!=='number'||launchParams.get('chapterSort')==='weak')){
+  if(tab==='chapters'&&preferredChapterSort==='yield'){
     // A ranked list needs its order up front. Number order can show the
     // chapter names immediately, with room reserved for the counts.
     modules.push(HazzardLoadScript('js/stats.js'),HazzardStudyHome.libraryStats().catch(()=>{}));

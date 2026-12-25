@@ -41,6 +41,7 @@ window.HazzardRouter=(()=>{
       if(url.searchParams.get('queue')==='today')url.searchParams.delete('queue');
     }
     const params=url.searchParams;
+    params.delete('chapterSort');
     const chapter=params.get('chapter');
     if(summaryOnly.has(chapter))params.set('chapter',chapter+'s');
     // Old bookmarks used an intermediate chapter stop before the viewer.
@@ -253,6 +254,12 @@ window.HazzardRouter=(()=>{
   // Header and browser Back step to the previous question and keep the set's own entry;
   // from a question opened from a list row it returns to the list (HazzardMCQ.openedFromList).
   function stepBackInsideSet(url){
+    // Android Back can traverse history before a non-modal sheet gets a close request.
+    const topics=document.querySelector('.directory-topic-sheet[open]');
+    if(topics){
+      if(url)keepSetEntry(url,()=>topics.close());else topics.close();
+      return true;
+    }
     const outgoing=trail.entries[trail.cursor],host=document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden])');
     if(!host||finishedSet()||!outgoing?.url||new URL(outgoing.url,location.href).searchParams.has('weakTopic')||window.HazzardMCQ?.openedFromList(outgoing.url))return false;
     const prev=host.querySelector('.mcq-actions [data-mcq=prev]:not(:disabled)');
