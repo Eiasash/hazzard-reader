@@ -31712,7 +31712,7 @@
     "id": "mcq-46644f55b2fbd697efeaa5d0",
     "sourceIndex": 485,
     "kind": "practice",
-    "q": "An 84-year-old woman with dementia remains delirious two days after zolpidem withdrawal. She eats well and moves freely. A urethral drainage tube has no current indication; four drugs started yesterday treat active problems. What is the best next step?",
+    "q": "An 84-year-old woman with dementia remains delirious two days after zolpidem withdrawal. She eats well and moves freely. A urinary catheter has no current indication; four drugs started yesterday treat active problems. What is the best next step?",
     "o": [
       "Release the physical wrist restraints",
       "Remove the indwelling bladder catheter",
@@ -31736,9 +31736,9 @@
       "source": "Hazzard 8e and Tables 58-1 and 58-2 and NICE CG103",
       "locator": "Hazzard 8e, Ch. 58, pp. 880, 882, 884",
       "outcome": "VERIFIED",
-      "release": "unpark-v828",
+      "release": "v1012",
       "route": "unpark",
-      "changedAt": "2026-12-16T18:02:46+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -31800,7 +31800,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בת 84 עם דמנציה, עדיין בדליריום יומיים לאחר הפסקת Zolpidem. אוכלת היטב ונעה בחופשיות. לצנתר בשופכה אין כעת התוויה; ארבע תרופות שהוחלו אתמול ניתנות לבעיות פעילות. מה השלב הבא המתאים ביותר?",
+      "q": "בת 84 עם דמנציה, עדיין בדליריום יומיים לאחר הפסקת Zolpidem. אוכלת היטב ונעה בחופשיות. לקתטר השתן אין כעת התוויה; ארבע תרופות שהוחלו אתמול ניתנות לבעיות פעילות. מה השלב הבא המתאים ביותר?",
       "o": [
         "שחרור הקשירה הפיזית בידיים",
         "הוצאת קתטר השתן הקבוע",
@@ -45763,7 +45763,7 @@
     "id": "mcq-fb5c75da7fe144119f7eff71",
     "sourceIndex": 636,
     "kind": "practice",
-    "q": "An 83-year-old woman is seen in the clinic for stumbling and carries sunglasses in her handbag. On examination, on leaving her dim hallway for the sunlit courtyard she stumbles for a few seconds, then continues normally. What is the most appropriate next step for this patient?",
+    "q": "An 83-year-old woman is seen in the clinic for stumbling and carries sunglasses in her handbag. She reports that on leaving her dim hallway for the sunlit courtyard she stumbles for a few seconds, then continues normally. What is the most appropriate next step for this patient?",
     "o": [
       "Take her sunglasses off on coming back indoors",
       "Wear tinted lenses prescribed for use indoors",
@@ -45784,12 +45784,13 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v852",
+      "release": "v1012",
       "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "Hazzard 8e, ch. 33, p. 471",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:12:11+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
@@ -45851,7 +45852,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בת 83 מגיעה למרפאה בשל מעידות, ובתיקה משקפי שמש. בבדיקה, ביציאה מהמסדרון האפלולי שלה לחצר שטופת השמש היא מועדת במשך מספר שניות, ולאחר מכן ממשיכה כרגיל. מה השלב הבא המתאים ביותר עבורה?",
+      "q": "בת 83 מגיעה למרפאה בשל מעידות, ובתיקה משקפי שמש. היא מדווחת כי ביציאה מהמסדרון האפלולי שלה לחצר שטופת השמש היא מועדת במשך מספר שניות, ולאחר מכן ממשיכה כרגיל. מה השלב הבא המתאים ביותר עבורה?",
       "o": [
         "הסרת משקפי השמש בחזרה אל תוך הבית",
         "הרכבת עדשות צבועות במרשם לשימוש בתוך הבית",
@@ -52784,7 +52785,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A residual of 600 mL exceeds the 500 mL intervention threshold even without symptoms. Drain the bladder now and plan reassessment of spontaneous voiding.**\n\n**A. Repeat the bladder scan in eight hours.** Serial scans assist monitoring. At 600 mL the threshold of 500 mL for an asymptomatic patient has already been exceeded.\n**B. Start an antimuscarinic drug.** An antimuscarinic may be considered when residuals are low. A residual of 600 mL calls for drainage because it exceeds the asymptomatic threshold of 500 mL.\n**C. Catheterize her bladder now.** At 600 mL either intermittent or indwelling drainage is appropriate. If a Foley is used, plan another voiding trial in a few days.\n**D. Arrange a long-term indwelling catheter.** Long-term drainage is for retention that cannot be corrected or managed by intermittent catheterization. One failed voiding trial does not show that.\n\nTrap: Repeat the bladder scan in eight hours is tempting because she has no discomfort, but the residual is already above 500 mL.\n\nReference · Hazzard 8e, Ch. 47, p. 711 and Chrouser et al., JAMA Network Open 2024, Bladder Scanner Volumes to Catheterize, PMC11252892.",
+    "explanation": "**After indwelling catheter removal, a postvoid residual above 300 to 400 mL calls for catheterization and another voiding trial in a few days. Even with the newer 500 mL threshold without symptoms, 600 mL requires drainage now.**\n\n**A. Repeat the bladder scan in eight hours.** Serial scans every 6 to 8 hours monitor recovery until residual volumes fall to 200 mL or below. Her 600 mL residual already exceeds the 300 to 400 mL post-removal threshold.\n**B. Start an antimuscarinic drug.** An antimuscarinic bladder relaxant may be considered only when postvoid residuals are low. A 600 mL residual exceeds the 300 to 400 mL post-removal threshold and requires drainage.\n**C. Catheterize her bladder now.** A postvoid residual above 300 to 400 mL after catheter removal warrants catheterization, with another voiding trial planned in a few days. Newer guidance reserves catheterization without symptoms for volumes of 500 mL or more, which 600 mL also exceeds.\n**D. Arrange a long-term indwelling catheter.** Long-term indwelling drainage is reserved for persistent retention that cannot be corrected or managed by intermittent catheterization. One residual above 300 to 400 mL after catheter removal calls for temporary drainage and another voiding trial in a few days.\n\nTrap: Repeat the bladder scan in eight hours is tempting because she denies pain, but her 600 mL residual exceeds the 300 to 400 mL post-removal limit. Even under the newer 500 mL threshold for asymptomatic retention, immediate catheterization is indicated.\n\nReference · Hazzard 8e, Ch. 47, p. 711 and Chrouser et al., JAMA Network Open 2024, Bladder Scanner Volumes to Catheterize, PMC11252892.",
     "ref": "Hazzard 8e, Ch. 47, p. 711 and Chrouser et al., JAMA Network Open 2024, Bladder Scanner Volumes to Catheterize, PMC11252892",
     "images": [],
     "topic": 11,
@@ -52796,9 +52797,9 @@
       "source": "Hazzard 8e and Chrouser et al.",
       "locator": "Hazzard 8e, Ch. 47, p. 711 and Chrouser et al., JAMA Network Open 2024, Bladder Scanner Volumes to Catheterize, PMC11252892",
       "outcome": "VERIFIED",
-      "release": "v935",
+      "release": "v1012",
       "route": "meaning",
-      "changedAt": "2026-12-20T13:03:22+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -52806,34 +52807,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat the bladder scan in eight hours.** Serial scans assist monitoring. At 600 mL the threshold of 500 mL for an asymptomatic patient has already been exceeded."
+          "body": ". Repeat the bladder scan in eight hours.** Serial scans every 6 to 8 hours monitor recovery until residual volumes fall to 200 mL or below. Her 600 mL residual already exceeds the 300 to 400 mL post-removal threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start an antimuscarinic drug.** An antimuscarinic may be considered when residuals are low. A residual of 600 mL calls for drainage because it exceeds the asymptomatic threshold of 500 mL."
+          "body": ". Start an antimuscarinic drug.** An antimuscarinic bladder relaxant may be considered only when postvoid residuals are low. A 600 mL residual exceeds the 300 to 400 mL post-removal threshold and requires drainage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Catheterize her bladder now.** At 600 mL either intermittent or indwelling drainage is appropriate. If a Foley is used, plan another voiding trial in a few days."
+          "body": ". Catheterize her bladder now.** A postvoid residual above 300 to 400 mL after catheter removal warrants catheterization, with another voiding trial planned in a few days. Newer guidance reserves catheterization without symptoms for volumes of 500 mL or more, which 600 mL also exceeds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arrange a long-term indwelling catheter.** Long-term drainage is for retention that cannot be corrected or managed by intermittent catheterization. One failed voiding trial does not show that."
+          "body": ". Arrange a long-term indwelling catheter.** Long-term indwelling drainage is reserved for persistent retention that cannot be corrected or managed by intermittent catheterization. One residual above 300 to 400 mL after catheter removal calls for temporary drainage and another voiding trial in a few days."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A residual of 600 mL exceeds the 500 mL intervention threshold even without symptoms. Drain the bladder now and plan reassessment of spontaneous voiding.**\n"
+        "text": "**After indwelling catheter removal, a postvoid residual above 300 to 400 mL calls for catheterization and another voiding trial in a few days. Even with the newer 500 mL threshold without symptoms, 600 mL requires drainage now.**\n"
       },
       {
         "options": [
@@ -52856,7 +52857,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeat the bladder scan in eight hours is tempting because she has no discomfort, but the residual is already above 500 mL.\n\nReference · Hazzard 8e, Ch. 47, p. 711 and Chrouser et al., JAMA Network Open 2024, Bladder Scanner Volumes to Catheterize, PMC11252892."
+        "text": "\nTrap: Repeat the bladder scan in eight hours is tempting because she denies pain, but her 600 mL residual exceeds the 300 to 400 mL post-removal limit. Even under the newer 500 mL threshold for asymptomatic retention, immediate catheterization is indicated.\n\nReference · Hazzard 8e, Ch. 47, p. 711 and Chrouser et al., JAMA Network Open 2024, Bladder Scanner Volumes to Catheterize, PMC11252892."
       }
     ],
     "content_changed": true
@@ -65207,7 +65208,7 @@
     "q": "A 78-year-old with relapsed leukemia is due to start chemotherapy in 5 weeks. He received his first recombinant zoster vaccine dose 5 weeks ago. He has mild coryza and temperature 37.6 °C. When should he receive dose two?",
     "o": [
       "At the current visit",
-      "At the two-month mark",
+      "Two months after the first dose",
       "After the cold resolves",
       "During chemotherapy"
     ],
@@ -65216,7 +65217,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Impending immunosuppression permits dose two from 4 weeks after the first. Giving it today preserves the preferred month before chemotherapy.**\n\n**A. At the current visit.** The 5-week interval exceeds the minimum of 4 weeks. Completing vaccination now allows a full month before treatment.\n**B. At the two-month mark.** The usual interval is 2 to 6 months. Waiting for that interval here would leave less than the preferred month before immunosuppression.\n**C. After the cold resolves.** Acute illness with fever at or above 38 °C warrants deferral. Mild coryza at 37.6 °C does not require waiting.\n**D. During chemotherapy.** Vaccination during therapy is an option when advance vaccination is impractical. He has enough time to complete the series beforehand.\n\nTrap: Waiting for the two-month mark overlooks the accelerated schedule available before immunosuppressive treatment.\n\nKey note: Hazzard describes a routine interval of 2 to 6 months. Israeli guidance also permits an accelerated schedule for people about to begin immunosuppressive treatment.\n\nReference · Hazzard 8e, ch. 107, p. 1729. Israeli Ministry of Health, Herpes Zoster Vaccine, April 2026, pp. 2–3, sections 5, 7.2.4 and 8.",
+    "explanation": "**Impending immunosuppression permits dose two from 4 weeks after the first. Giving it today preserves the preferred month before chemotherapy.**\n\n**A. At the current visit.** The 5-week interval exceeds the minimum of 4 weeks. Completing vaccination now allows a full month before treatment.\n**B. Two months after the first dose.** The usual interval is 2 to 6 months. Waiting for that interval here would leave less than the preferred month before immunosuppression.\n**C. After the cold resolves.** Acute illness with fever at or above 38 °C warrants deferral. Mild coryza at 37.6 °C does not require waiting.\n**D. During chemotherapy.** Vaccination during therapy is an option when advance vaccination is impractical. He has enough time to complete the series beforehand.\n\nTrap: Waiting until two months after the first dose overlooks the accelerated schedule available before immunosuppressive treatment.\n\nKey note: Hazzard describes a routine interval of 2 to 6 months. Israeli guidance also permits an accelerated schedule for people about to begin immunosuppressive treatment.\n\nReference · Hazzard 8e, ch. 107, p. 1729. Israeli Ministry of Health, Herpes Zoster Vaccine, April 2026, pp. 2–3, sections 5, 7.2.4 and 8.",
     "ref": "Hazzard 8e, ch. 107, p. 1729. Israeli Ministry of Health, Herpes Zoster Vaccine, April 2026, pp. 2–3, sections 5, 7.2.4 and 8",
     "images": [],
     "topic": 27,
@@ -65226,12 +65227,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-25-fix",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 107",
       "locator": "Hazzard 8e, ch. 107, p. 1729. Israeli Ministry of Health, Herpes Zoster Vaccine, April 2026, pp. 2–3, sections 5, 7.2.4 and 8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T03:22:22+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -65245,7 +65246,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At the two-month mark.** The usual interval is 2 to 6 months. Waiting for that interval here would leave less than the preferred month before immunosuppression."
+          "body": ". Two months after the first dose.** The usual interval is 2 to 6 months. Waiting for that interval here would leave less than the preferred month before immunosuppression."
         }
       ],
       [
@@ -65288,7 +65289,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting for the two-month mark overlooks the accelerated schedule available before immunosuppressive treatment.\n\nKey note: Hazzard describes a routine interval of 2 to 6 months. Israeli guidance also permits an accelerated schedule for people about to begin immunosuppressive treatment.\n\nReference · Hazzard 8e, ch. 107, p. 1729. Israeli Ministry of Health, Herpes Zoster Vaccine, April 2026, pp. 2–3, sections 5, 7.2.4 and 8."
+        "text": "\nTrap: Waiting until two months after the first dose overlooks the accelerated schedule available before immunosuppressive treatment.\n\nKey note: Hazzard describes a routine interval of 2 to 6 months. Israeli guidance also permits an accelerated schedule for people about to begin immunosuppressive treatment.\n\nReference · Hazzard 8e, ch. 107, p. 1729. Israeli Ministry of Health, Herpes Zoster Vaccine, April 2026, pp. 2–3, sections 5, 7.2.4 and 8."
       }
     ],
     "content_changed": true,
@@ -65296,7 +65297,7 @@
       "q": "בן 78 עם הישנות של לוקמיה, אמור להתחיל טיפול כימותרפי בעוד 5 שבועות. לפני 5 שבועות קיבל את המנה הראשונה של החיסון הרקומביננטי נגד שלבקת חוגרת. יש לו נזלת קלה וחום 37.6. מתי יש לתת לו את המנה השנייה?",
       "o": [
         "בביקור הנוכחי",
-        "במלאת חודשיים",
+        "חודשיים לאחר המנה הראשונה",
         "לאחר חלוף הצינון",
         "במהלך הטיפול הכימותרפי"
       ]
@@ -110395,7 +110396,7 @@
     "id": "mcq-a0f0930ec8107ebe4ba2ebf6",
     "sourceIndex": 1324,
     "kind": "practice",
-    "q": "A 79-year-old man fell while stepping down from a curb. He wants to train at home with a therapist's plan. He rises from a chair five times in 12 seconds. He is a little tired after 400 meters, and his calves are slightly tight. When asked to place his feet on successive targets, he is slow and catches his toes. Which exercise should come first?",
+    "q": "A 79-year-old man fell while stepping down from a curb. He wants to train at home with a physical therapist's plan. He rises from a chair five times in 12 seconds. He is a little tired after 400 meters, and his calves are slightly tight. When asked to place his feet on successive targets, he is slow and catches his toes. Which exercise should come first?",
     "o": [
       "Loaded chair rises",
       "Rapid stepping practice",
@@ -110419,9 +110420,9 @@
       "source": "Hazzard 8e and NICE NG249",
       "locator": "Hazzard 8e, Ch. 43, pp. 637, 638",
       "outcome": "VERIFIED",
-      "release": "v943",
+      "release": "v1012",
       "route": "meaning",
-      "changedAt": "2026-12-20T19:08:31+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -115588,11 +115589,11 @@
     "id": "mcq-36061d9d2de2511f5802afe2",
     "sourceIndex": 1379,
     "kind": "practice",
-    "q": "An 80-year-old with stable emphysema tires walking uphill after 4 months of persistent atrial fibrillation. On metoprolol, resting rate is 74 and exertional rate 104; ejection fraction is 58%. After 6 weeks of apixaban, no attempt has yet been made to restore sinus rhythm. Which next step is most appropriate?",
+    "q": "An 80-year-old with stable emphysema tires walking uphill after 4 months of persistent atrial fibrillation. On metoprolol, resting heart rate is 74 beats/min and exertional rate 104 beats/min; ejection fraction is 58%. After 6 weeks of apixaban, no attempt has yet been made to restore sinus rhythm. Which next step is most appropriate?",
     "o": [
       "Higher metoprolol dose",
       "Atrioventricular node ablation",
-      "Elective cardioversion",
+      "Elective electrical cardioversion",
       "Pulmonary vein isolation"
     ],
     "c": 2,
@@ -115600,7 +115601,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**With a controlled rate and no previous attempt at sinus rhythm, elective cardioversion comes next: improvement after it shows that the arrhythmia, not his emphysema, limits him.**\n\n**A. Higher metoprolol dose.** Up-titration fits a resting rate above 110 beats/min, whereas his resting rate of 74 and exertional rate of 104 are already controlled.\n**B. Atrioventricular node ablation.** Ablation with pacing suits rapid rates that drugs fail to control, whereas metoprolol already holds his rate at 74 at rest.\n**C. Elective cardioversion.** After at least 3 weeks of anticoagulation, restoring sinus rhythm tests whether his exercise tolerance improves without the arrhythmia. Clear benefit followed by relapse would then justify catheter ablation.\n**D. Pulmonary vein isolation.** Catheter ablation suits atrial fibrillation already shown to cause symptoms, as after relapse following a cardioversion that helped, whereas sinus rhythm has not yet been tried in him.\n\nTrap: Pulmonary vein isolation is tempting for symptomatic persistent atrial fibrillation, but no attempt at sinus rhythm has yet shown that the arrhythmia causes his limitation.\n\nReference · Hazzard 8e, ch. 77, pp. 1200–1201. Joglar et al., Circulation 2024, sections 7.1, 8.1 and 8.2.",
+    "explanation": "**With a controlled rate and no previous attempt at sinus rhythm, elective cardioversion comes next: improvement after it shows that the arrhythmia, not his emphysema, limits him.**\n\n**A. Higher metoprolol dose.** Up-titration fits a resting rate above 110 beats/min, whereas his resting rate of 74 and exertional rate of 104 are already controlled.\n**B. Atrioventricular node ablation.** Ablation with pacing suits rapid rates that drugs fail to control, whereas metoprolol already holds his rate at 74 at rest.\n**C. Elective electrical cardioversion.** After at least 3 weeks of anticoagulation, restoring sinus rhythm tests whether his exercise tolerance improves without the arrhythmia. Clear benefit followed by relapse would then justify catheter ablation.\n**D. Pulmonary vein isolation.** Catheter ablation suits atrial fibrillation already shown to cause symptoms, as after relapse following a cardioversion that helped, whereas sinus rhythm has not yet been tried in him.\n\nTrap: Pulmonary vein isolation is tempting for symptomatic persistent atrial fibrillation, but no attempt at sinus rhythm has yet shown that the arrhythmia causes his limitation.\n\nReference · Hazzard 8e, ch. 77, pp. 1200–1201. Joglar et al., Circulation 2024, sections 7.1, 8.1 and 8.2.",
     "ref": "Hazzard 8e, ch. 77, pp. 1200–1201. Joglar et al., Circulation 2024, sections 7.1, 8.1 and 8.2",
     "images": [],
     "topic": 41,
@@ -115609,12 +115610,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-A7",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "Hazzard 8e, ch. 77, pp. 1200–1201. Joglar et al., Circulation 2024, sections 7.1, 8.1 and 8.2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:16:56+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -115635,7 +115636,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Elective cardioversion.** After at least 3 weeks of anticoagulation, restoring sinus rhythm tests whether his exercise tolerance improves without the arrhythmia. Clear benefit followed by relapse would then justify catheter ablation."
+          "body": ". Elective electrical cardioversion.** After at least 3 weeks of anticoagulation, restoring sinus rhythm tests whether his exercise tolerance improves without the arrhythmia. Clear benefit followed by relapse would then justify catheter ablation."
         }
       ],
       [
@@ -115676,11 +115677,11 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בן 80 עם אמפיזמה יציבה, מתעייף בהליכה בעלייה, לאחר 4 חודשים של פרפור עליות מתמשך (Persistent). תחת טיפול ב-Metoprolol הדופק במנוחה 74 ובמאמץ 104; מקטע הפליטה 58%. לאחר 6 שבועות של טיפול ב-Apixaban טרם נעשה ניסיון להחזרת קצב סינוס. מה השלב הבא המתאים ביותר?",
+      "q": "בן 80 עם אמפיזמה יציבה, מתעייף בהליכה בעלייה, לאחר 4 חודשים של פרפור עליות מתמשך (Persistent). תחת טיפול ב-Metoprolol הדופק במנוחה 74 לדקה ובמאמץ 104 לדקה; מקטע הפליטה 58%. לאחר 6 שבועות של טיפול ב-Apixaban טרם נעשה ניסיון להחזרת קצב סינוס. מה השלב הבא המתאים ביותר?",
       "o": [
         "העלאת מינון Metoprolol",
         "אבלציה של ה-AV Node",
-        "היפוך קצב אלקטיבי",
+        "היפוך קצב חשמלי אלקטיבי",
         "בידוד ורידי הריאה"
       ]
     }
@@ -123702,7 +123703,7 @@
     "id": "mcq-403f5b8bf1af1eb1f1eaba6c",
     "sourceIndex": 1465,
     "kind": "practice",
-    "q": "A 77-year-old taking sustained-release morphine for metastatic bone pain reports new flares once or twice weekly. His diary shows effective control throughout most days. He eats regular meals. Episodes occur at unrelated times despite reliable dosing. Which prescription change best fits this pattern?",
+    "q": "A 77-year-old taking sustained-release morphine for metastatic bone pain reports new flares once or twice weekly. His diary shows effective control throughout most days. He eats regular meals. Episodes are unrelated to dose timing despite reliable dosing. Which prescription change best fits this pattern?",
     "o": [
       "Raise the background dose",
       "Provide oral rescue doses",
@@ -123723,12 +123724,12 @@
     "chapterTitle": "Pain Management",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-20",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 68",
       "locator": "Hazzard 8e, ch. 68, pp. 1060–1061, Table 68-6. NICE CG140, recommendations 1.1.4–1.1.6, 1.1.11, 1.1.14 and 1.1.25",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T01:36:29+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -123790,7 +123791,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בן 77, נוטל Morphine בשחרור מושהה בשל כאב מגרורות בעצמות, מדווח על התלקחויות חדשות פעם או פעמיים בשבוע. לפי היומן שלו, הכאב נשלט היטב לאורך רוב הימים. הוא אוכל ארוחות סדירות. האירועים מופיעים בזמנים שאינם קשורים זה לזה, למרות נטילה סדירה. איזה שינוי במרשם מתאים ביותר לדפוס זה?",
+      "q": "בן 77, נוטל Morphine בשחרור מושהה בשל כאב מגרורות בעצמות, מדווח על התלקחויות חדשות פעם או פעמיים בשבוע. לפי היומן שלו, הכאב נשלט היטב לאורך רוב הימים. הוא אוכל ארוחות סדירות. האירועים מופיעים ללא קשר לזמני המנות, למרות נטילה סדירה. איזה שינוי במרשם מתאים ביותר לדפוס זה?",
       "o": [
         "העלאת מינון הבסיס",
         "מתן מנות הצלה פומיות",
@@ -126066,7 +126067,7 @@
     "kind": "practice",
     "q": "A 76-year-old in stroke rehabilitation cannot remember urge suppression instructions or signal a need to void. She transfers safely with assistance. Residual urine is 40 mL, infection is excluded and her leakage occurs at irregular times. What should nurses initiate?",
     "o": [
-      "Toilet after a positive request",
+      "Prompt regularly and toilet on request",
       "Use fixed daytime toilet visits",
       "Lengthen her intervals progressively",
       "Base visits on predictable accidents"
@@ -126076,7 +126077,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Staff-led toileting at regular daytime intervals can prevent leakage when cognition limits participation. A usual interval is 2 to 3 hours.**\n\n**A. Toilet after a positive request.** She cannot reliably signal the need, so waiting for her response may miss opportunities to prevent leakage.\n**B. Use fixed daytime toilet visits.** Routine assistance fits her transfer ability and does not depend on her recognizing the need or requesting help.\n**C. Lengthen her intervals progressively.** Retraining after stroke requires enough cognition and motivation to participate, which she currently lacks.\n**D. Base visits on predictable accidents.** Habit training depends on a recognizable pattern, which the diary has not identified.\n\nTrap: Progressively lengthening intervals may suit stroke recovery, but this patient cannot retain instructions for retraining.\n\nReference · Hazzard 8e, Ch. 47, pp. 710, 711 and NICE CG148, recommendation 1.3.1.",
+    "explanation": "**Staff-led toileting at regular daytime intervals can prevent leakage when cognition limits participation. A usual interval is 2 to 3 hours.**\n\n**A. Prompt regularly and toilet on request.** She cannot reliably signal the need, so waiting for her response may miss opportunities to prevent leakage.\n**B. Use fixed daytime toilet visits.** Routine assistance fits her transfer ability and does not depend on her recognizing the need or requesting help.\n**C. Lengthen her intervals progressively.** Retraining after stroke requires enough cognition and motivation to participate, which she currently lacks.\n**D. Base visits on predictable accidents.** Habit training depends on a recognizable pattern, which the diary has not identified.\n\nTrap: Progressively lengthening intervals may suit stroke recovery, but this patient cannot retain instructions for retraining.\n\nReference · Hazzard 8e, Ch. 47, pp. 710, 711 and NICE CG148, recommendation 1.3.1.",
     "ref": "Hazzard 8e, Ch. 47, pp. 710, 711 and NICE CG148, recommendation 1.3.1",
     "images": [],
     "topic": 11,
@@ -126088,16 +126089,16 @@
       "source": "Hazzard 8e and NICE CG148",
       "locator": "Ch. 47, pp. 710, 711 and NICE CG148, recommendation 1.3.1",
       "outcome": "VERIFIED",
-      "release": "practice-cover-12",
+      "release": "v1012",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:59:10+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Toilet after a positive request.** She cannot reliably signal the need, so waiting for her response may miss opportunities to prevent leakage."
+          "body": ". Prompt regularly and toilet on request.** She cannot reliably signal the need, so waiting for her response may miss opportunities to prevent leakage."
         }
       ],
       [
@@ -126154,7 +126155,7 @@
     "he": {
       "q": "בת 76 בשיקום לאחר אירוע מוחי, אינה זוכרת הנחיות לדיכוי הדחיפות ואינה מסוגלת לאותת שהיא צריכה להטיל שתן. מבצעת מעברים בבטחה בעזרה. נפח השארית 40 מ\"ל, זיהום נשלל, ודליפת השתן מתרחשת בזמנים לא סדירים. מה על הצוות הסיעודי להתחיל?",
       "o": [
-        "הליכה יזומה לשירותים לאחר מענה חיובי שלה",
+        "פנייה יזומה וליווי לשירותים לפי בקשתה",
         "הליכה יזומה לשירותים בשעות קבועות ביום",
         "הארכה הדרגתית של המרווחים",
         "הליכה יזומה לשירותים לפי דליפות צפויות"
@@ -150947,7 +150948,7 @@
     "id": "mcq-29ddbdfbb41d50ebe63ba773",
     "sourceIndex": 1755,
     "kind": "practice",
-    "q": "An 80-year-old outpatient with stable heart failure has exertional pressure from documented coronary disease. She is euvolemic, in sinus rhythm at 89/min, with blood pressure 148/84 mm Hg and ejection fraction 32%. Which antianginal should she start first?",
+    "q": "An 80-year-old outpatient with stable heart failure has exertional chest pressure from documented coronary disease. She is euvolemic, in sinus rhythm at 89/min, with blood pressure 148/84 mm Hg and ejection fraction 32%. Which antianginal should she start first?",
     "o": [
       "Start diltiazem",
       "Start bisoprolol",
@@ -150968,12 +150969,12 @@
     "chapterTitle": "CORONARY HEART DISEASE AND DYSLIPIDEMIA",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-26",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 74",
       "locator": "Hazzard 8e, ch. 74, p. 1140. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 45–47, 65",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T03:00:13+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -162376,7 +162377,7 @@
     "id": "mcq-264a1c8fb49bc98c4c0a2673",
     "sourceIndex": 1878,
     "kind": "practice",
-    "q": "An 84-year-old man with dementia takes laxatives but rarely senses an urge to defecate. Examination finds retained soft stool. Imaging shows a 4.8 cm rectal diameter and a maximum colonic diameter of 5.9 cm, without acute obstruction. Which mechanism best accounts for his constipation?",
+    "q": "An 84-year-old man with dementia takes laxatives but rarely senses an urge to defecate. Digital rectal examination finds retained soft stool. Imaging shows a 4.8 cm rectal diameter and a maximum colonic diameter of 5.9 cm, without acute obstruction. Which mechanism best accounts for his constipation?",
     "o": [
       "Slow-transit constipation",
       "Acquired megacolon",
@@ -162397,12 +162398,12 @@
     "chapterTitle": "Constipation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v937",
+      "release": "v1012",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
       "locator": "Hazzard 8e, ch. 87, pp. 1357 and 1364–1365",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-20T14:25:33+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -162465,7 +162466,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בן 84 עם דמנציה, נוטל משלשלים אך רק לעיתים רחוקות חש צורך ביציאה. בבדיקה נמצאה צואה רכה שלא התרוקנה. בהדמיה קוטר הרקטום 4.8 ס\"מ והקוטר המרבי של המעי הגס 5.9 ס\"מ, ללא חסימה חריפה. איזה מנגנון מסביר בצורה הטובה ביותר את העצירות?",
+      "q": "בן 84 עם דמנציה, נוטל משלשלים אך רק לעיתים רחוקות חש צורך ביציאה. בבדיקה רקטלית נמצאה צואה רכה שלא התרוקנה. בהדמיה קוטר הרקטום 4.8 ס\"מ והקוטר המרבי של המעי הגס 5.9 ס\"מ, ללא חסימה חריפה. איזה מנגנון מסביר בצורה הטובה ביותר את העצירות?",
       "o": [
         "Slow-Transit Constipation",
         "Acquired Megacolon",
@@ -500387,7 +500388,7 @@
     "id": "mcq-92ed4d36f9d5fbed41f3d901",
     "sourceIndex": 6932,
     "kind": "practice",
-    "q": "A 68-year-old considers respiratory syncytial virus vaccination. He attends a day center, has isolated hypertension and a body mass index of 37 kg/m². He eats a modified diet because liquids enter his airway after a stroke. Which feature places him in a recognized high-risk group?",
+    "q": "A 68-year-old considers respiratory syncytial virus vaccination. He attends a day center, has hypertension without heart disease, and has a body mass index of 37 kg/m². He eats a modified diet because liquids enter his airway after a stroke. Which feature places him in a recognized high-risk group?",
     "o": [
       "His swallowing dysfunction",
       "His blood pressure history",
@@ -500408,12 +500409,12 @@
     "chapterTitle": "Influenza, COVID-19, and Other Respiratory Viruses",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-25",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 108",
       "locator": "Hazzard 8e, ch. 108, p. 1737. Israeli Ministry of Health, Respiratory Syncytial Virus Vaccines, August 2026, p. 8, section 6.2. Respiratory Syncytial Virus Vaccine Guidance for Adults, 2026, Conditions That Increase Risk of Severe Illness",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T02:39:59+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -500475,7 +500476,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בן 68 שוקל להתחסן נגד RSV. מבקר במועדון יום, ברקע יתר לחץ דם מבודד ו-BMI 37 ק\"ג/מ². אוכל כלכלה מותאמת כי מאז אירוע מוחי נוזלים חודרים לדרכי הנשימה. איזה מאפיין מכניס אותו לקבוצת סיכון גבוה מוכרת?",
+      "q": "בן 68 שוקל להתחסן נגד RSV. מבקר במועדון יום, ברקע יתר לחץ דם ללא מחלת לב ו-BMI 37 ק\"ג/מ². אוכל כלכלה מותאמת כי מאז אירוע מוחי נוזלים חודרים לדרכי הנשימה. איזה מאפיין מכניס אותו לקבוצת סיכון גבוה מוכרת?",
       "o": [
         "הפרעת הבליעה",
         "יתר לחץ הדם",
@@ -507289,7 +507290,7 @@
     "id": "mcq-b75876f6594beb483f5f5e32",
     "sourceIndex": 7006,
     "kind": "practice",
-    "q": "A 66-year-old chef developed reckless spending and apathy 14 months ago. He now coughs during meals and has sudden crying spells without persistent sadness. Examination reveals tongue wasting, brisk knees and arm fasciculations. Which diagnosis should guide prognosis?",
+    "q": "A 66-year-old chef developed reckless spending and apathy 14 months ago. He now coughs during meals and has sudden crying spells without persistent sadness. Examination reveals tongue wasting, brisk knee reflexes and arm fasciculations. Which diagnosis should guide prognosis?",
     "o": [
       "Corticobasal syndrome with focal atrophy",
       "Frontotemporal dementia with motor neuron disease",
@@ -507310,12 +507311,12 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-5",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 57",
       "locator": "Hazzard 8e, ch. 57, pp. 873–874 and ch. 63, p. 991",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -512164,7 +512165,7 @@
     "id": "mcq-d8f17719b6f86881747faa74",
     "sourceIndex": 7057,
     "kind": "practice",
-    "q": "A 72-year-old man with preserved independence and normal testing on two annual visits brings a commercial blood result suggesting cerebral amyloid. Imaging confirms amyloid deposition, with a normal tau scan. How do the biological and clinical-biological definitions classify him, respectively?",
+    "q": "A 72-year-old man with preserved independence and normal cognitive testing on two annual visits brings a commercial blood result suggesting cerebral amyloid. Imaging confirms amyloid deposition, with a normal tau scan. How do the biological and clinical-biological definitions classify him, respectively?",
     "o": [
       "Prodromal disease in both approaches",
       "Biological disease, asymptomatic risk",
@@ -512187,12 +512188,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-5",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "International Working Group",
       "locator": "International Working Group, Alzheimer disease as a clinical-biological construct, JAMA Neurology 2024, Table and The Societal Impact, PDF pp. 3, 4 and Hazzard 8e, p. 909",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -512254,7 +512255,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בן 72, עצמאי בתפקודו, עם מבחנים תקינים בשני ביקורים שנתיים, מביא תוצאה של בדיקת דם מסחרית המרמזת על עמילואיד במוח. הדמיה מאשרת שקיעת עמילואיד, ו-PET טאו תקין. כיצד מסווגות אותו ההגדרה הביולוגית וההגדרה הקלינית-ביולוגית, בהתאמה?",
+      "q": "בן 72, עצמאי בתפקודו, עם מבחנים קוגניטיביים תקינים בשני ביקורים שנתיים, מביא תוצאה של בדיקת דם מסחרית המרמזת על עמילואיד במוח. הדמיה מאשרת שקיעת עמילואיד, ו-PET טאו תקין. כיצד מסווגות אותו ההגדרה הביולוגית וההגדרה הקלינית-ביולוגית, בהתאמה?",
       "o": [
         "Prodromal Disease בשתי הגישות",
         "מחלה ביולוגית, Asymptomatic at Risk",
@@ -512776,7 +512777,7 @@
     "id": "mcq-394baac7227a7624ff7f86cf",
     "sourceIndex": 7063,
     "kind": "practice",
-    "q": "An untreated 82-year-old man reports worsening memory. Delayed recall is at the 8th percentile. Repeated amyloid scans are far below the positivity threshold, and spinal fluid amyloid measures are normal. Tau imaging consistently shows medial temporal uptake. Which interpretation fits?",
+    "q": "An 82-year-old man with no prior anti-amyloid therapy reports worsening memory. Delayed recall is at the 8th percentile. Repeated amyloid scans are far below the positivity threshold, and spinal fluid amyloid measures are normal. Tau imaging consistently shows medial temporal uptake. Which interpretation fits?",
     "o": [
       "Initial Alzheimer disease",
       "Borderline assay discordance",
@@ -512799,12 +512800,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "v950",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Alzheimer’s Association",
       "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Sections 3 and 4.3, pp. 5143–5169",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-21T14:00:20+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -512867,7 +512868,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בן 82, ללא טיפול, מדווח על החמרה בזיכרון. הזיכרון המושהה באחוזון ה-8. סריקות PET עמילואיד חוזרות נמצאות הרבה מתחת לסף החיוביות, ומדדי העמילואיד בנוזל השדרה תקינים. PET טאו מראה בעקביות קליטה באזור הטמפורלי המדיאלי. איזו פרשנות מתאימה?",
+      "q": "בן 82, ללא טיפול נוגד עמילואיד בעברו, מדווח על החמרה בזיכרון. הזיכרון המושהה באחוזון ה-8. סריקות PET עמילואיד חוזרות נמצאות הרבה מתחת לסף החיוביות, ומדדי העמילואיד בנוזל השדרה תקינים. PET טאו מראה בעקביות קליטה באזור הטמפורלי המדיאלי. איזו פרשנות מתאימה?",
       "o": [
         "מחלת אלצהיימר בשלב Initial",
         "Borderline Assay Discordance",
@@ -513288,7 +513289,7 @@
     "id": "mcq-b4e8015cb31d042fb248d48f",
     "sourceIndex": 7068,
     "kind": "practice",
-    "q": "A 76-year-old woman with impaired recall has a plasma phosphorylated tau value of 1.04 four days after head trauma. The laboratory reports results below 0.90 as negative and above 1.10 as positive. A more precise assay is available. What is the next step?",
+    "q": "A 76-year-old woman with impaired recall has a plasma phosphorylated tau value of 1.04 pg/mL four days after head trauma. The laboratory reports results below 0.90 pg/mL as negative and above 1.10 pg/mL as positive. A more precise assay is available. What is the next step?",
     "o": [
       "Repeat the plasma test later",
       "Report the result as positive",
@@ -513311,12 +513312,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "v961",
+      "release": "v1012",
       "route": "giveaway",
       "source": "Alzheimer’s Association",
       "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Sections 3.5 and 3.6, pp. 5143–5169",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-22T19:35:24+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -513379,7 +513380,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בת 76 עם פגיעה בשליפה מהזיכרון. ערך ה-p-tau בפלזמה הוא 1.04, ארבעה ימים לאחר חבלת ראש. המעבדה מגדירה תוצאה מתחת ל-0.90 כשלילית ותוצאה מעל 1.10 כחיובית. קיימת שיטת בדיקה מדויקת יותר. מה השלב הבא?",
+      "q": "בת 76 עם פגיעה בשליפה מהזיכרון. ערך ה-p-tau בפלזמה הוא 1.04 pg/mL, ארבעה ימים לאחר חבלת ראש. המעבדה מגדירה תוצאה מתחת ל-0.90 pg/mL כשלילית ותוצאה מעל 1.10 pg/mL כחיובית. קיימת שיטת בדיקה מדויקת יותר. מה השלב הבא?",
       "o": [
         "בדיקת פלזמה חוזרת במועד מאוחר יותר",
         "דיווח על התוצאה כחיובית",
@@ -513808,7 +513809,7 @@
     "id": "mcq-4892f6efb4ed6af0a6b2d356",
     "sourceIndex": 7073,
     "kind": "practice",
-    "q": "An 82-year-old man with mild dementia and diabetes is seen before elective knee arthroplasty. His daughter recalls the days after his hernia repair two years ago. He was a different man, clear in the morning and lost by evening. Today he follows the conversation well. What should be planned?",
+    "q": "An 82-year-old man with mild dementia and diabetes is seen before elective knee arthroplasty. His daughter recalls that in the days after his hernia repair two years ago he seemed like a different man, clear in the morning and lost by evening. Today he follows the conversation well. What should be planned?",
     "o": [
       "Tight glucose control after surgery",
       "Reorientation, sleep protocol and early mobilization after surgery",
@@ -513831,12 +513832,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "v963",
+      "release": "v1012",
       "route": "closeout",
       "source": "Reuben et al.",
       "locator": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Table 2 and Delirium Prevention, PDF pp. 3–4 and Hazzard 8e, pp. 883, 887–889",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-22T21:52:01+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -513899,7 +513900,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בן 82 עם דמנציה קלה וסוכרת, נבדק לפני ניתוח אלקטיבי להחלפת ברך. בתו נזכרת בימים שלאחר ניתוח הבקע שעבר לפני שנתיים. הוא היה אדם אחר, צלול בבוקר ואבוד לעת ערב. היום הוא עוקב היטב אחר השיחה. מה יש לתכנן?",
+      "q": "בן 82 עם דמנציה קלה וסוכרת, נבדק לפני ניתוח אלקטיבי להחלפת ברך. לדברי בתו, בימים שלאחר ניתוח הבקע שעבר לפני שנתיים הוא היה אדם אחר, צלול בבוקר ואבוד לעת ערב. היום הוא עוקב היטב אחר השיחה. מה יש לתכנן?",
       "o": [
         "איזון הדוק של הגלוקוז לאחר הניתוח",
         "סיוע בהתמצאות, פרוטוקול שינה וניוד מוקדם לאחר הניתוח",
@@ -514006,17 +514007,17 @@
     "kind": "practice",
     "q": "An 83-year-old woman takes donepezil and memantine for Alzheimer dementia and sertraline for recurrent depression in remission. Aggression persists after a trial of gabapentin. She becomes unusually sleepy when fracture pain requires oxycodone. Which maintenance therapy should be tapered first?",
     "o": [
-      "Taper the antidepressant",
-      "Taper the cholinesterase inhibitor",
-      "Taper the glutamate antagonist",
-      "Taper the anticonvulsant"
+      "The antidepressant",
+      "The cholinesterase inhibitor",
+      "The glutamate antagonist",
+      "The anticonvulsant"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024",
-    "explanation": "**An ineffective drug prescribed specifically for aggression deserves priority over effective treatment for a preexisting disorder. Combining gabapentin with an opioid adds a risk of respiratory depression.**\n\n**A. Taper the antidepressant.** New hyponatremia after sertraline initiation would favor changing it. Here it treats a separate disorder in sustained remission.\n**B. Taper the cholinesterase inhibitor.** Syncope with bradycardia would implicate donepezil. The new problem is sedation following the addition of an opioid.\n**C. Taper the glutamate antagonist.** Severe renal impairment would prompt reconsideration of memantine exposure. The ineffective behavioral treatment carries the more immediate interaction risk.\n**D. Taper the anticonvulsant.** Gabapentin has not controlled the aggression and now adds to opioid sedation, making it the first target for withdrawal.\n\nTrap: Tapering the antidepressant might seem attractive when depression is in remission, but it treats a recurrent disorder. The unsuccessful treatment for aggression adds to opioid toxicity.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Treatment of Behavioral and Psychological Complications, PDF p. 6, AGS Beers Criteria 2023, Tables 3 to 5, and FDA memantine labeling, sections 2 and 12.",
+    "explanation": "**An ineffective drug prescribed specifically for aggression deserves priority over effective treatment for a preexisting disorder. Combining gabapentin with an opioid adds a risk of respiratory depression.**\n\n**A. The antidepressant.** New hyponatremia after sertraline initiation would favor changing it. Here it treats a separate disorder in sustained remission.\n**B. The cholinesterase inhibitor.** Syncope with bradycardia would implicate donepezil. The new problem is sedation following the addition of an opioid.\n**C. The glutamate antagonist.** Severe renal impairment would prompt reconsideration of memantine exposure. The ineffective behavioral treatment carries the more immediate interaction risk.\n**D. The anticonvulsant.** Gabapentin has not controlled the aggression and now adds to opioid sedation, making it the first target for withdrawal.\n\nTrap: Tapering the antidepressant might seem attractive when depression is in remission, but it treats a recurrent disorder. The unsuccessful treatment for aggression adds to opioid toxicity.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Treatment of Behavioral and Psychological Complications, PDF p. 6, AGS Beers Criteria 2023, Tables 3 to 5, and FDA memantine labeling, sections 2 and 12.",
     "ref": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Treatment of Behavioral and Psychological Complications, PDF p. 6, AGS Beers Criteria 2023, Tables 3 to 5, and FDA memantine labeling, sections 2 and 12",
     "images": [],
     "topic": 8,
@@ -514030,37 +514031,37 @@
       "source": "Reuben et al.",
       "locator": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Treatment of Behavioral and Psychological Complications, PDF p. 6, AGS Beers Criteria 2023, Tables 3 to 5, and FDA memantine labeling, sections 2 and 12",
       "outcome": "VERIFIED",
-      "release": "practice-cover-24",
+      "release": "v1012",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T03:54:44+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Taper the antidepressant.** New hyponatremia after sertraline initiation would favor changing it. Here it treats a separate disorder in sustained remission."
+          "body": ". The antidepressant.** New hyponatremia after sertraline initiation would favor changing it. Here it treats a separate disorder in sustained remission."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Taper the cholinesterase inhibitor.** Syncope with bradycardia would implicate donepezil. The new problem is sedation following the addition of an opioid."
+          "body": ". The cholinesterase inhibitor.** Syncope with bradycardia would implicate donepezil. The new problem is sedation following the addition of an opioid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Taper the glutamate antagonist.** Severe renal impairment would prompt reconsideration of memantine exposure. The ineffective behavioral treatment carries the more immediate interaction risk."
+          "body": ". The glutamate antagonist.** Severe renal impairment would prompt reconsideration of memantine exposure. The ineffective behavioral treatment carries the more immediate interaction risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Taper the anticonvulsant.** Gabapentin has not controlled the aggression and now adds to opioid sedation, making it the first target for withdrawal."
+          "body": ". The anticonvulsant.** Gabapentin has not controlled the aggression and now adds to opioid sedation, making it the first target for withdrawal."
         }
       ]
     ],
@@ -514096,10 +514097,10 @@
     "he": {
       "q": "בת 83, נוטלת Donepezil ו-Memantine לדמנציה מסוג אלצהיימר ו-Sertraline לדיכאון חוזר ברמיסיה. התוקפנות נמשכת לאחר ניסיון טיפולי ב-Gabapentin. היא נעשית ישנונית באופן חריג כאשר כאב משבר מצריך מתן Oxycodone. איזה טיפול קבוע יש להפסיק ראשון באופן הדרגתי?",
       "o": [
-        "הפסקה הדרגתית של נוגד הדיכאון",
-        "הפסקה הדרגתית של מעכב הכולין אסטרז",
-        "הפסקה הדרגתית של האנטגוניסט לגלוטמט",
-        "הפסקה הדרגתית של נוגד הפרכוסים"
+        "נוגד הדיכאון",
+        "מעכב הכולין אסטרז",
+        "האנטגוניסט לגלוטמט",
+        "נוגד הפרכוסים"
       ]
     }
   },
@@ -518296,7 +518297,7 @@
     "id": "mcq-1b29582500d4ee1182853621",
     "sourceIndex": 7118,
     "kind": "practice",
-    "q": "A 91-year-old man with advanced dementia has a nonhealing sacral pressure injury. He takes a few spoonfuls of purée with pleasure, then turns his head away. His proxy prioritizes comfort and asks about tube feeding for the wound. What should be recommended?",
+    "q": "A 91-year-old man with advanced dementia has a nonhealing sacral pressure injury. He takes a few spoonfuls of purée with pleasure, then turns his head away. His health care proxy prioritizes comfort and asks about tube feeding for the wound. What should be recommended?",
     "o": [
       "A gastrostomy",
       "Continued hand feeding",
@@ -518319,12 +518320,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "v963",
+      "release": "v1012",
       "route": "closeout",
       "source": "Mitchell",
       "locator": "Mitchell, Advanced Dementia, N Engl J Med 2015, Eating Problems, pp. 2533–2540. Hazzard 8e, pp. 692, 916 and 1048. Wound Healing Society 2023 update, guideline 8.7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-22T21:52:01+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -520433,7 +520434,7 @@
     "id": "mcq-f327b9019a14d9c877dd0600",
     "sourceIndex": 7139,
     "kind": "practice",
-    "q": "A 76-year-old with generalized anxiety remains housebound despite adequate psychotherapy and medication trials. He talks in his sleep. Six years ago his final drink was followed by withdrawal and a single provoked seizure. Which problem supports exceptional consideration of benzodiazepine treatment now?",
+    "q": "A 76-year-old with generalized anxiety remains housebound despite adequate psychotherapy and medication trials. He talks in his sleep. Six years ago his last alcoholic drink was followed by withdrawal and a single provoked seizure. Which problem supports exceptional consideration of benzodiazepine treatment now?",
     "o": [
       "Nocturnal vocalizations",
       "Past alcohol withdrawal",
@@ -520459,9 +520460,9 @@
       "source": "American Geriatrics Society",
       "locator": "American Geriatrics Society, Choosing Wisely 2014, Item 4, PDF p. 1, and AGS Beers Criteria 2023, Table 2, exceptions for sleep behavior and seizure disorders",
       "outcome": "VERIFIED",
-      "release": "practice-cover-24",
+      "release": "v1012",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T03:54:44+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -520639,7 +520640,7 @@
     "id": "mcq-4fb36c33b42037afed189eea",
     "sourceIndex": 7141,
     "kind": "practice",
-    "q": "An 83-year-old woman with Alzheimer dementia repeatedly strikes residents she believes are stealing her belongings despite reassurance and environmental changes. She accepts tablets. A surveillance culture grows susceptible Escherichia coli without urinary symptoms or fever. Which initial prescription best targets the ongoing threat?",
+    "q": "An 83-year-old woman with Alzheimer dementia repeatedly strikes residents she believes are stealing her belongings despite reassurance and environmental changes. She accepts tablets. A surveillance urine culture grows susceptible Escherichia coli without urinary symptoms or fever. Which initial prescription best targets the ongoing threat?",
     "o": [
       "Nitrofurantoin 100 mg",
       "Lorazepam 0.5 mg",
@@ -520662,12 +520663,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "exam-2412",
+      "release": "v1012",
       "route": "exam-2412",
       "source": "American Geriatrics Society, Choosing Wisely 2014",
       "locator": "American Geriatrics Society, Choosing Wisely 2014, items 2, 4 and 5, PDF p. 1 and Hazzard 8e, pp. 925–928, 1037, 1048, 1062, 1708, Table 60-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-24T09:07:54+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -520729,7 +520730,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בת 83 עם דמנציה מסוג אלצהיימר, מכה שוב ושוב דיירים שלדעתה גונבים את חפציה, למרות הסבר מרגיע ושינויים בסביבה. היא מסכימה ליטול כדורים. בתרבית מעקב צמח E.Coli רגיש, ללא תסמינים בדרכי השתן וללא חום. איזה מרשם ראשוני נותן את המענה הטוב ביותר לסכנה המתמשכת?",
+      "q": "בת 83 עם דמנציה מסוג אלצהיימר, מכה שוב ושוב דיירים שלדעתה גונבים את חפציה, למרות הסבר מרגיע ושינויים בסביבה. היא מסכימה ליטול כדורים. בתרבית שתן למעקב צמח E.Coli רגיש, ללא תסמינים בדרכי השתן וללא חום. איזה מרשם ראשוני נותן את המענה הטוב ביותר לסכנה המתמשכת?",
       "o": [
         "Nitrofurantoin במינון 100 מ\"ג",
         "Lorazepam במינון 0.5 מ\"ג",
@@ -522585,14 +522586,14 @@
       "Reconsider dosing once the spots clear",
       "Consider resuming treatment at this visit",
       "Consider stopping for severe bleeding",
-      "Reassess eligibility by the entry limit"
+      "Reassess eligibility using the pre-treatment limit"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-    "explanation": "**Six new microhemorrhages represent moderate hemorrhagic imaging abnormalities. Clinical recovery and stability on repeat imaging allow individualized consideration of restarting treatment.**\n\n**A. Reconsider dosing once the spots clear.** Complete radiographic resolution is required for edema, whereas hemorrhagic abnormalities need to stabilize.\n**B. Consider resuming treatment at this visit.** The symptoms have cleared and bleeding has stabilized, meeting the conditions for a clinical decision about restarting.\n**C. Consider stopping for severe bleeding.** Severe involvement by microhemorrhage count requires at least 10 new lesions, and the repeat scan shows the original six.\n**D. Reassess eligibility by the entry limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy.\n\nTrap: Waiting until the spots disappear applies the edema rule to a hemorrhagic event for which imaging stability is sufficient to reconsider dosing.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1.",
+    "explanation": "**Six new microhemorrhages represent moderate hemorrhagic imaging abnormalities. Clinical recovery and stability on repeat imaging allow individualized consideration of restarting treatment.**\n\n**A. Reconsider dosing once the spots clear.** Complete radiographic resolution is required for edema, whereas hemorrhagic abnormalities need to stabilize.\n**B. Consider resuming treatment at this visit.** The symptoms have cleared and bleeding has stabilized, meeting the conditions for a clinical decision about restarting.\n**C. Consider stopping for severe bleeding.** Severe involvement by microhemorrhage count requires at least 10 new lesions, and the repeat scan shows the original six.\n**D. Reassess eligibility using the pre-treatment limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy.\n\nTrap: Waiting until the spots disappear applies the edema rule to a hemorrhagic event for which imaging stability is sufficient to reconsider dosing.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1.",
     "ref": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1",
     "images": [],
     "topic": 6,
@@ -522603,12 +522604,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "v864",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Van Dyck et al.",
       "locator": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-19T18:20:15+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -522637,7 +522638,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassess eligibility by the entry limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy."
+          "body": ". Reassess eligibility using the pre-treatment limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy."
         }
       ]
     ],
@@ -522676,7 +522677,7 @@
         "לשקול מתן מחודש לאחר שהמוקדים ייעלמו",
         "לשקול את חידוש הטיפול בביקור זה",
         "לשקול את הפסקת הטיפול בשל דימום קשה",
-        "לבחון מחדש את ההתאמה לטיפול לפי סף הכניסה"
+        "לבחון מחדש את ההתאמה לפי הסף להתחלת טיפול"
       ]
     }
   },
@@ -530636,7 +530637,7 @@
     "kind": "practice",
     "q": "A 77-year-old with frailty and prior gastrointestinal bleeding completed 3 months of aspirin and clopidogrel after uncomplicated elective coronary stenting. His cardiologist documents high bleeding risk and low ischemic risk. The stent is his sole indication for antithrombotic treatment. Which prescription best balances these concerns?",
     "o": [
-      "Continue both agents for 6 months",
+      "Complete 6 months of both agents",
       "Combine aspirin and rivaroxaban",
       "Use single antiplatelet therapy",
       "Substitute oral anticoagulation"
@@ -530646,7 +530647,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Frailty adds concern about bleeding on prolonged dual antiplatelet therapy. With high bleeding risk and low ischemic risk, move to one antiplatelet after 1 to 3 months.**\n\n**A. Continue both agents for 6 months.** Six months is the usual duration after elective stenting, but his bleeding profile supports earlier simplification.\n**B. Combine aspirin and rivaroxaban.** This approach adds bleeding risk. Intensification suits high ischemic risk with low bleeding risk, the opposite of his profile.\n**C. Use single antiplatelet therapy.** He has completed 3 months after elective stenting and meets the clinical conditions for shortening combined therapy.\n**D. Substitute oral anticoagulation.** Coronary disease without an independent indication for anticoagulation does not support this substitution.\n\nTrap: Continuing both agents for 6 months follows the usual schedule but overlooks the exception for high bleeding risk.\n\nReference · Hazzard 8e, ch. 42, p. 628 and ch. 74, pp. 1139–1140, James et al., Journal of the American Heart Association 2024, Cardiovascular Management, and European Society of Cardiology chronic coronary syndromes guideline 2024, PDF pp. 47, 53 and 88.",
+    "explanation": "**Frailty adds concern about bleeding on prolonged dual antiplatelet therapy. With high bleeding risk and low ischemic risk, move to one antiplatelet after 1 to 3 months.**\n\n**A. Complete 6 months of both agents.** Six months is the usual duration after elective stenting, but his bleeding profile supports earlier simplification.\n**B. Combine aspirin and rivaroxaban.** This approach adds bleeding risk. Intensification suits high ischemic risk with low bleeding risk, the opposite of his profile.\n**C. Use single antiplatelet therapy.** He has completed 3 months after elective stenting and meets the clinical conditions for shortening combined therapy.\n**D. Substitute oral anticoagulation.** Coronary disease without an independent indication for anticoagulation does not support this substitution.\n\nTrap: Continuing both agents for 6 months follows the usual schedule but overlooks the exception for high bleeding risk.\n\nReference · Hazzard 8e, ch. 42, p. 628 and ch. 74, pp. 1139–1140, James et al., Journal of the American Heart Association 2024, Cardiovascular Management, and European Society of Cardiology chronic coronary syndromes guideline 2024, PDF pp. 47, 53 and 88.",
     "ref": "Hazzard 8e, ch. 42, p. 628 and ch. 74, pp. 1139–1140, James et al., Journal of the American Heart Association 2024, Cardiovascular Management, and European Society of Cardiology chronic coronary syndromes guideline 2024, PDF pp. 47, 53 and 88",
     "images": [],
     "topic": 3,
@@ -530655,19 +530656,19 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-17",
+      "release": "v1012",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
       "locator": "Hazzard 8e, ch. 42, p. 628 and ch. 74, pp. 1139–1140, James et al., Journal of the American Heart Association 2024, Cardiovascular Management, and European Society of Cardiology chronic coronary syndromes guideline 2024, PDF pp. 47, 53 and 88",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:36:31+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue both agents for 6 months.** Six months is the usual duration after elective stenting, but his bleeding profile supports earlier simplification."
+          "body": ". Complete 6 months of both agents.** Six months is the usual duration after elective stenting, but his bleeding profile supports earlier simplification."
         }
       ],
       [
@@ -530724,7 +530725,7 @@
     "he": {
       "q": "בן 77, שברירי, עם דימום ממערכת העיכול בעברו, השלים 3 חודשי טיפול ב-Aspirin וב-Clopidogrel לאחר השתלה אלקטיבית של סטנט קורונרי ללא סיבוכים. הקרדיולוג שלו מתעד סיכון גבוה לדימום וסיכון איסכמי נמוך. הסטנט הוא ההתוויה היחידה שלו לטיפול אנטי-תרומבוטי. איזה מרשם מאזן בצורה הטובה ביותר בין שיקולים אלה?",
       "o": [
-        "המשך שתי התרופות למשך 6 חודשים",
+        "השלמת 6 חודשי טיפול בשתי התרופות",
         "שילוב של Aspirin ו-Rivaroxaban",
         "טיפול בנוגד טסיות יחיד",
         "מעבר לנוגד קרישה פומי"
@@ -537910,14 +537911,14 @@
       "Probable Alzheimer disease",
       "Definite Alzheimer disease",
       "Possible Alzheimer disease",
-      "Unlikely Alzheimer's disease"
+      "Unlikely Alzheimer disease"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Clinical confidence in Alzheimer disease runs from possible to probable, depending on typical symptoms and on the absence of alternative causes of decline. A stroke linked in time to worsening is an alternative cause, so he stays at possible.**\n\n**A. Probable Alzheimer disease.** Probable needs typical symptoms with no alternative cause of cognitive decline, and his memory worsened abruptly with the infarct. It would be right if he had had no stroke.\n**B. Definite Alzheimer disease.** The only definitive diagnosis is biological, resting on autopsy findings of amyloid plaques and tau neurofibrillary tangles, so clinical assessment cannot reach it. It would be right if autopsy showed both lesions.\n**C. Possible Alzheimer disease.** His gradual memory-led course is typical and corroborated by his wife, but an alternative cause is present. That keeps clinical confidence at the possible level.\n**D. Unlikely Alzheimer's disease.** Memory is the most commonly affected domain in Alzheimer disease, so his course keeps it on the table. It would be right if the picture were fluctuating cognition with recurrent well-formed visual hallucinations and parkinsonism, which point to dementia with Lewy bodies.\n\nTrap: Probable Alzheimer disease is tempting because gradual forgetfulness confirmed by his wife is typical, but an infarct followed by abrupt worsening is an alternative cause.\n\nReference · Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy).",
+    "explanation": "**Clinical confidence in Alzheimer disease runs from possible to probable, depending on typical symptoms and on the absence of alternative causes of decline. A stroke linked in time to worsening is an alternative cause, so he stays at possible.**\n\n**A. Probable Alzheimer disease.** Probable needs typical symptoms with no alternative cause of cognitive decline, and his memory worsened abruptly with the infarct. It would be right if he had had no stroke.\n**B. Definite Alzheimer disease.** The only definitive diagnosis is biological, resting on autopsy findings of amyloid plaques and tau neurofibrillary tangles, so clinical assessment cannot reach it. It would be right if autopsy showed both lesions.\n**C. Possible Alzheimer disease.** His gradual memory-led course is typical and corroborated by his wife, but an alternative cause is present. That keeps clinical confidence at the possible level.\n**D. Unlikely Alzheimer disease.** Memory is the most commonly affected domain in Alzheimer disease, so his course keeps it on the table. It would be right if the picture were fluctuating cognition with recurrent well-formed visual hallucinations and parkinsonism, which point to dementia with Lewy bodies.\n\nTrap: Probable Alzheimer disease is tempting because gradual forgetfulness confirmed by his wife is typical, but an infarct followed by abrupt worsening is an alternative cause.\n\nReference · Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy).",
     "ref": "Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)",
     "images": [],
     "topic": 6,
@@ -537926,12 +537927,12 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v935",
+      "release": "v1012",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-20T13:00:53+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -537960,7 +537961,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unlikely Alzheimer's disease.** Memory is the most commonly affected domain in Alzheimer disease, so his course keeps it on the table. It would be right if the picture were fluctuating cognition with recurrent well-formed visual hallucinations and parkinsonism, which point to dementia with Lewy bodies."
+          "body": ". Unlikely Alzheimer disease.** Memory is the most commonly affected domain in Alzheimer disease, so his course keeps it on the table. It would be right if the picture were fluctuating cognition with recurrent well-formed visual hallucinations and parkinsonism, which point to dementia with Lewy bodies."
         }
       ]
     ],
@@ -599246,7 +599247,7 @@
     "id": "mcq-2c32261ed5835ce2063a472a",
     "sourceIndex": 12316,
     "kind": "practice",
-    "q": "An 81-year-old woman has an incidental nodule on carotid imaging. Dedicated ultrasound shows a solid isoechoic 2.4 cm nodule. Thyrotropin is 0.04 mIU/L on repeat testing. Which step should come next?",
+    "q": "An 81-year-old woman has an incidental thyroid nodule on carotid imaging. Dedicated ultrasound shows a solid isoechoic 2.4 cm nodule. Thyrotropin is 0.04 mIU/L on repeat testing. Which step should come next?",
     "o": [
       "Ultrasound-guided needle aspiration",
       "Molecular analysis of the aspirate",
@@ -599328,13 +599329,13 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 98",
       "locator": "Hazzard 8e, ch. 98, p. 1555, Table 98-8",
       "outcome": "VERIFIED",
-      "release": "v843",
+      "release": "v1012",
       "route": "unpark",
-      "changedAt": "2026-12-17T18:15:02+00:00"
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "content_changed": true,
     "he": {
-      "q": "בת 81, בהדמיית קרוטידים התגלתה קשרית כממצא מקרי. באולטרסאונד ייעודי קשרית סולידית איזואקואית בגודל 2.4 ס\"מ. ערך ה-TSH הוא 0.04 mIU/L בבדיקה חוזרת. מה השלב הבא?",
+      "q": "בת 81, בהדמיית קרוטידים התגלתה קשרית בבלוטת התריס כממצא מקרי. באולטרסאונד ייעודי קשרית סולידית איזואקואית בגודל 2.4 ס\"מ. ערך ה-TSH הוא 0.04 mIU/L בבדיקה חוזרת. מה השלב הבא?",
       "o": [
         "שאיבה במחט בהנחיית אולטרסאונד",
         "אנליזה מולקולרית של החומר הנשאב",
@@ -636521,10 +636522,10 @@
     "id": "mcq-89fd00845ab6bb2bf4850dca",
     "sourceIndex": 41004,
     "kind": "practice",
-    "q": "A 78-year-old with obstructive lung disease and heart failure has dyspnea despite treatment of both. On exercise testing, oxygen pulse falls at peak exercise. Which system limits her exercise?",
+    "q": "A 78-year-old with obstructive lung disease and heart failure has dyspnea despite treatment of both. On exercise testing, oxygen pulse falls at peak exercise. What limits her exercise?",
     "o": [
-      "Respiratory system",
-      "Cardiovascular system",
+      "Respiratory abnormality",
+      "Cardiovascular abnormality",
       "Peripheral extraction deficit",
       "Neuromuscular disease"
     ],
@@ -636533,7 +636534,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**If oxygen pulse, an indicator of stroke volume, falls during exercise testing, an abnormality of the cardiovascular system is likely the explanation for the breathing discomfort.** Here the falling oxygen pulse places the limit in the heart and circulation.\n\n**A. Respiratory system.** Her known obstructive lung disease does not decide the question, because the respiratory system is the likely cause only if she reaches predicted maximal ventilation, shows increased dead space or hypoxemia, or develops bronchospasm at peak exercise.\n**B. Cardiovascular system.** Oxygen pulse is oxygen consumption divided by heart rate and indicates stroke volume, so its fall at peak exercise makes a cardiovascular abnormality the likely explanation for her breathing discomfort.\n**C. Peripheral extraction deficit.** Exercise testing may also point toward a peripheral extraction deficit, but this patient's falling oxygen pulse indicates a stroke volume problem instead. It would be considered if the cardiovascular and respiratory findings did not explain the limitation.\n**D. Neuromuscular disease.** Exercise testing may also help point toward neuromuscular disease, but a falling oxygen pulse points to the cardiovascular system. It would be considered if the cardiovascular and respiratory findings did not explain the limitation.\n\nTrap: Respiratory system is tempting because obstructive lung disease is known, but a falling oxygen pulse at peak exercise shows that stroke volume is the limit.\n\nReference · Harrison 22e, Ch. 39, p. 271.",
+    "explanation": "**If oxygen pulse, an indicator of stroke volume, falls during exercise testing, an abnormality of the cardiovascular system is likely the explanation for the breathing discomfort.** Here the falling oxygen pulse places the limit in the heart and circulation.\n\n**A. Respiratory abnormality.** Her known obstructive lung disease does not decide the question, because the respiratory system is the likely cause only if she reaches predicted maximal ventilation, shows increased dead space or hypoxemia, or develops bronchospasm at peak exercise.\n**B. Cardiovascular abnormality.** Oxygen pulse is oxygen consumption divided by heart rate and indicates stroke volume, so its fall at peak exercise makes a cardiovascular abnormality the likely explanation for her breathing discomfort.\n**C. Peripheral extraction deficit.** Exercise testing may also point toward a peripheral extraction deficit, but this patient's falling oxygen pulse indicates a stroke volume problem instead. It would be considered if the cardiovascular and respiratory findings did not explain the limitation.\n**D. Neuromuscular disease.** Exercise testing may also help point toward neuromuscular disease, but a falling oxygen pulse points to the cardiovascular system. It would be considered if the cardiovascular and respiratory findings did not explain the limitation.\n\nTrap: Respiratory system is tempting because obstructive lung disease is known, but a falling oxygen pulse at peak exercise shows that stroke volume is the limit.\n\nReference · Harrison 22e, Ch. 39, p. 271.",
     "ref": "Harrison 22e, Ch. 39, p. 271",
     "images": [],
     "topic": 63,
@@ -636545,9 +636546,9 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 39, p. 271",
       "outcome": "VERIFIED",
-      "release": "gaps1912-1",
+      "release": "v1012",
       "route": "gaps1912",
-      "changedAt": "2026-12-19T20:18:07+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -636555,14 +636556,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Respiratory system.** Her known obstructive lung disease does not decide the question, because the respiratory system is the likely cause only if she reaches predicted maximal ventilation, shows increased dead space or hypoxemia, or develops bronchospasm at peak exercise."
+          "body": ". Respiratory abnormality.** Her known obstructive lung disease does not decide the question, because the respiratory system is the likely cause only if she reaches predicted maximal ventilation, shows increased dead space or hypoxemia, or develops bronchospasm at peak exercise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cardiovascular system.** Oxygen pulse is oxygen consumption divided by heart rate and indicates stroke volume, so its fall at peak exercise makes a cardiovascular abnormality the likely explanation for her breathing discomfort."
+          "body": ". Cardiovascular abnormality.** Oxygen pulse is oxygen consumption divided by heart rate and indicates stroke volume, so its fall at peak exercise makes a cardiovascular abnormality the likely explanation for her breathing discomfort."
         }
       ],
       [
@@ -636608,11 +636609,12 @@
         "text": "\nTrap: Respiratory system is tempting because obstructive lung disease is known, but a falling oxygen pulse at peak exercise shows that stroke volume is the limit.\n\nReference · Harrison 22e, Ch. 39, p. 271."
       }
     ],
+    "content_changed": true,
     "he": {
-      "q": "בת 78 עם מחלת ריאות חסימתית ואי ספיקת לב, סובלת מקוצר נשימה למרות טיפול בשתיהן. במבחן מאמץ ה-Oxygen Pulse יורד בשיא המאמץ. איזו מערכת מגבילה את יכולת המאמץ שלה?",
+      "q": "בת 78 עם מחלת ריאות חסימתית ואי ספיקת לב, סובלת מקוצר נשימה למרות טיפול בשתיהן. במבחן מאמץ ה-Oxygen Pulse יורד בשיא המאמץ. מה מגביל את יכולת המאמץ שלה?",
       "o": [
-        "מערכת הנשימה",
-        "המערכת הקרדיו-וסקולרית",
+        "הפרעה במערכת הנשימה",
+        "הפרעה במערכת הקרדיו-וסקולרית",
         "ליקוי במיצוי החמצן בפריפריה",
         "מחלה נוירומוסקולרית"
       ]
@@ -672284,7 +672286,7 @@
     "id": "mcq-05c7aa437d98b3f95dab4db0",
     "sourceIndex": 41691,
     "kind": "practice",
-    "q": "A 76-year-old man has had recurrent fever, dry cough and dyspnea for 2 months, easing within days at his daughter's house. At home he runs a humidifier nightly. High-resolution computed tomography shows ground-glass opacities and centrilobular nodules. What is the best next step?",
+    "q": "A 76-year-old man has had recurrent fever, dry cough and dyspnea for 2 months, easing within days at his daughter's house. At home he runs a humidifier nightly. High-resolution computed tomography of the chest shows ground-glass opacities and centrilobular nodules. What is the best next step?",
     "o": [
       "Remove the humidifier",
       "Order a serum precipitin panel",
@@ -672308,9 +672310,9 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 299, pp. 2228–2229",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v1012",
       "route": "meaning2",
-      "changedAt": "2026-12-20T13:37:00+00:00",
+      "changedAt": "2026-12-25T04:14:45+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -691558,7 +691560,7 @@
     "o": [
       "The cholinesterase inhibitor",
       "The serotonergic antidepressant",
-      "The anticonvulsant stabilizer",
+      "The mood-stabilizing anticonvulsant",
       "The N-methylaspartate antagonist"
     ],
     "c": 2,
@@ -691566,7 +691568,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Valproic acid is poorly tolerated in older adults with dementia and classically causes sedation, diarrhea, ataxia, and thrombocytopenia.**\n\n**A. The cholinesterase inhibitor.** Donepezil commonly causes vomiting, diarrhea, weight loss, insomnia and bradycardia. It could explain the diarrhea but would not be expected to cause ataxia or a low platelet count.\n**B. The serotonergic antidepressant.** Mirtazapine can cause increased daytime sleepiness, limiting its use in dementia. It does not explain combined diarrhea, gait ataxia, and thrombocytopenia.\n**C. The anticonvulsant stabilizer.** Valproic acid causes numerous adverse effects including sedation, diarrhea, ataxia, and thrombocytopenia, and is also ineffective when used solely for agitation in dementia. This constellation directly identifies valproic acid as the culprit.\n**D. The N-methylaspartate antagonist.** Memantine is generally well tolerated, and its common effects are dizziness, headache, confusion, constipation and fatigue. This combination, above all the low platelets, is not its usual pattern.\n\nTrap: The cholinesterase inhibitor frequently causes diarrhea in older adults, but the combination of sedation, gait ataxia, and thrombocytopenia specifically points to valproic acid.\n\nReference · Hazzard 8e, Ch. 60, pp. 930–931.",
+    "explanation": "**Valproic acid is poorly tolerated in older adults with dementia and classically causes sedation, diarrhea, ataxia, and thrombocytopenia.**\n\n**A. The cholinesterase inhibitor.** Donepezil commonly causes vomiting, diarrhea, weight loss, insomnia and bradycardia. It could explain the diarrhea but would not be expected to cause ataxia or a low platelet count.\n**B. The serotonergic antidepressant.** Mirtazapine can cause increased daytime sleepiness, limiting its use in dementia. It does not explain combined diarrhea, gait ataxia, and thrombocytopenia.\n**C. The mood-stabilizing anticonvulsant.** Valproic acid causes numerous adverse effects including sedation, diarrhea, ataxia, and thrombocytopenia, and is also ineffective when used solely for agitation in dementia. This constellation directly identifies valproic acid as the culprit.\n**D. The N-methylaspartate antagonist.** Memantine is generally well tolerated, and its common effects are dizziness, headache, confusion, constipation and fatigue. This combination, above all the low platelets, is not its usual pattern.\n\nTrap: The cholinesterase inhibitor frequently causes diarrhea in older adults, but the combination of sedation, gait ataxia, and thrombocytopenia specifically points to valproic acid.\n\nReference · Hazzard 8e, Ch. 60, pp. 930–931.",
     "explanationParts": [
       {
         "text": "**Valproic acid is poorly tolerated in older adults with dementia and classically causes sedation, diarrhea, ataxia, and thrombocytopenia.**\n"
@@ -691614,7 +691616,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The anticonvulsant stabilizer.** Valproic acid causes numerous adverse effects including sedation, diarrhea, ataxia, and thrombocytopenia, and is also ineffective when used solely for agitation in dementia. This constellation directly identifies valproic acid as the culprit."
+          "body": ". The mood-stabilizing anticonvulsant.** Valproic acid causes numerous adverse effects including sedation, diarrhea, ataxia, and thrombocytopenia, and is also ineffective when used solely for agitation in dementia. This constellation directly identifies valproic acid as the culprit."
         }
       ],
       [
@@ -691636,14 +691638,17 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 60, pp. 930–931",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-25T04:14:45+00:00",
+      "release": "v1012"
     },
+    "content_changed": true,
     "he": {
       "q": "בת 84 עם דמנציה מסוג אלצהיימר בדרגה בינונית והפרעה ביפולרית בעבר הרחוק, נוטלת Donepezil, Mirtazapine, Valproic Acid ו-Memantine. בחודש האחרון הופיעו אצלה תופעות לוואי חדשות של תרופות, כולל סדציה, שלשול, אטקסיה בהליכה וטרומבוציטופניה. איזו תרופה מסבירה זאת בסבירות הגבוהה ביותר?",
       "o": [
         "מעכב הכולין אסטרז",
         "נוגד הדיכאון הסרוטונרגי",
-        "המייצב נוגד הפרכוסים",
+        "נוגד הפרכוסים מייצב מצב הרוח",
         "האנטגוניסט ל-N-Methylaspartate"
       ]
     }
@@ -757824,7 +757829,7 @@
     "id": "mcq-551f738cee587301d097cc9f",
     "sourceIndex": 45044,
     "kind": "practice",
-    "q": "An 82-year-old woman with heart failure had sudden abdominal pain yesterday, then bloody stools. An abdominal scan shows thickening of the sigmoid colon wall. Her pain is now severe, blood pressure is 86/50 mm Hg, and creatinine has doubled. Which investigation should be done next?",
+    "q": "An 82-year-old woman with heart failure had sudden abdominal pain yesterday, then bloody stools. Abdominal computed tomography shows thickening of the sigmoid colon wall. Her pain is now severe, blood pressure is 86/50 mm Hg, and creatinine has doubled. Which investigation should be done next?",
     "o": [
       "Multiphase computed tomography angiography",
       "Catheter angiography of the mesenteric arteries",
@@ -757848,7 +757853,8 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 84, p. 1310",
       "outcome": "VERIFIED",
-      "release": "v930"
+      "release": "v1012",
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -757908,8 +757914,9 @@
         "text": "\nTrap: Full colonoscopy with mucosal biopsies is tempting for suspected colon ischemia, but her unstable circulation calls for rapid arterial imaging first.\n\nReference · Hazzard 8e, Ch. 84, p. 1310."
       }
     ],
+    "content_changed": true,
     "he": {
-      "q": "בת 82 עם אי ספיקת לב, אתמול הופיע כאב בטן פתאומי ולאחריו יציאות דמיות. בהדמיית בטן עיבוי של דופן הסיגמואיד. כעת הכאב עז, לחץ דם 86/50 מ\"מ כספית, וערך הקריאטינין הוכפל. איזו בדיקה יש לבצע בשלב הבא?",
+      "q": "בת 82 עם אי ספיקת לב, אתמול הופיע כאב בטן פתאומי ולאחריו יציאות דמיות. ב-CT בטן עיבוי של דופן הסיגמואיד. כעת הכאב עז, לחץ דם 86/50 מ\"מ כספית, וערך הקריאטינין הוכפל. איזו בדיקה יש לבצע בשלב הבא?",
       "o": [
         "CT אנגיוגרפיה רב-פאזית",
         "אנגיוגרפיה מזנטרית בצנתור",
@@ -767716,7 +767723,7 @@
     "id": "mcq-2c1b837a6bbb6ce877a2d81d",
     "sourceIndex": 45071,
     "kind": "practice",
-    "q": "An 88-year-old woman has had a painful hip replacement for two months. Aspirated joint fluid grew a Staphylococcus susceptible to several oral antibiotics, and radiography shows loosening. She is afebrile and stable. She has advanced heart failure and dementia and has not walked for a year. Which plan is most appropriate?",
+    "q": "An 88-year-old woman has had pain in a prosthetic hip for two months. Aspirated joint fluid grew a Staphylococcus susceptible to several oral antibiotics, and radiography shows loosening. She is afebrile and stable. She has advanced heart failure and dementia and has not walked for a year. Which plan is most appropriate?",
     "o": [
       "Removal of the prosthesis with later reimplantation",
       "Surgical debridement with the prosthesis left in place",
@@ -767740,7 +767747,8 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 104, p. 1674",
       "outcome": "VERIFIED",
-      "release": "v934"
+      "release": "v1012",
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -767800,6 +767808,7 @@
         "text": "\nTrap: Removal of the prosthesis with later reimplantation is tempting because it cures most often, but she has not walked for a year and has advanced heart failure.\n\nReference · Hazzard 8e, Ch. 104, p. 1674."
       }
     ],
+    "content_changed": true,
     "he": {
       "q": "בת 88, מזה חודשיים סובלת מכאב במפרק ירך מלאכותי. בתרבית מנוזל המפרק צמח Staphylococcus הרגיש לכמה סוגי אנטיביוטיקה פומית, ובצילום נראית התרופפות. היא יציבה וללא חום. ברקע אי ספיקת לב מתקדמת ודמנציה, והיא אינה הולכת מזה שנה. איזו תוכנית מתאימה ביותר?",
       "o": [
@@ -782961,7 +782970,7 @@
     "id": "mcq-faf7d94416a42976519cfe84",
     "sourceIndex": 45154,
     "kind": "practice",
-    "q": "A 77-year-old woman with fever, confusion and seizures receives intravenous acyclovir. Serum West Nile IgM is positive. MRI shows left temporal inflammation. CSF West Nile IgM and herpes simplex PCR at 18 hours are negative. Which statement best guides care?",
+    "q": "A 77-year-old woman with fever, confusion and seizures receives intravenous acyclovir. Serum West Nile IgM is positive. MRI shows left temporal inflammation. CSF West Nile IgM and herpes simplex PCR 18 hours after symptom onset are negative. Which statement best guides care?",
     "o": [
       "A repeat CSF herpes simplex PCR is indicated",
       "Intrathecal herpes simplex antibody testing is preferable now",
@@ -782985,8 +782994,9 @@
       "source": "Harrison 22e",
       "locator": "Ch. 142, pp. 1113, 1114, 1115",
       "outcome": "VERIFIED",
-      "release": "v950",
-      "blindTest": "two-step decision"
+      "release": "v1012",
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-25T04:14:45+00:00"
     },
     "optionRationales": [
       [
@@ -783046,8 +783056,9 @@
         "text": "\nTrap: Stopping acyclovir on the strength of serum West Nile IgM overlooks that this antibody can persist long after infection.\n\nReference · Harrison 22e, Ch. 142, pp. 1113, 1114, 1115."
       }
     ],
+    "content_changed": true,
     "he": {
-      "q": "בת 77 עם חום, בלבול ופרכוסים, מטופלת ב-Acyclovir תוך ורידי. נוגדני IgM לקדחת הנילוס המערבי בדם חיוביים. ב-MRI דלקת באונה הטמפורלית השמאלית. בנוזל השדרה לאחר 18 שעות, IgM לקדחת הנילוס המערבי ו-PCR ל-Herpes Simplex שליליים. איזו קביעה מנחה בצורה הטובה ביותר את הטיפול?",
+      "q": "בת 77 עם חום, בלבול ופרכוסים, מטופלת ב-Acyclovir תוך ורידי. נוגדני IgM לקדחת הנילוס המערבי בדם חיוביים. ב-MRI דלקת באונה הטמפורלית השמאלית. בנוזל השדרה 18 שעות מתחילת התסמינים, IgM לקדחת הנילוס המערבי ו-PCR ל-Herpes Simplex שליליים. איזו קביעה מנחה בצורה הטובה ביותר את הטיפול?",
       "o": [
         "יש התוויה ל-PCR חוזר ל-Herpes Simplex בנוזל השדרה",
         "בדיקת נוגדנים תוך-שדרתיים ל-Herpes Simplex עדיפה כעת",

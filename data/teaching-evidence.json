@@ -11071,48 +11071,6 @@
       "firstSix": "Administration of exogenous AVP typically its",
       "sha256": "7efda3b83005bc2c0fa6b78f5a500600f2311c1ef21bd4244796ed21b23395aa"
     },
-    "question/mcq-0981df60817848c93ee89b8b/opening@6d4bbe5fd6dbb240dd520c548fae21c369181a9d3eb88598455dacb87b26da14": {
-      "firstSix": "In asymptomatic patients with bladder volumes",
-      "locator": "section: Bladder Scanner Volumes to Catheterize",
-      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9",
-      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/opening@baa887357bac298d417b2f560c43bd1670a0471e4f5529b76e60480d56565d27": {
-      "firstSix": "If the postvoid residual is 300",
-      "locator": "p. 711",
-      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/option/0@2aba30011b37627c1af317d43faf60136f6e36aa722ffbf4905001acee33dc28": {
-      "firstSix": "catheterization recording volume obtained every 6",
-      "locator": "p. 711",
-      "sha256": "1cb4c906cb9998ee83165c5d05d2f0babcfd67656028c9cc84e9e124b4e9cd0e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/option/0@3c2944d3050a81f852e3b615b54e2672655cbecfc950809f7db21a5963930d36": {
-      "firstSix": "In asymptomatic patients with bladder volumes",
-      "locator": "section: Bladder Scanner Volumes to Catheterize",
-      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9",
-      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/option/1@b1d6bcbafc8b2b0fda3f8139687b565a7d551bd06fdebc52f14b81f03febb5c8": {
-      "firstSix": "In asymptomatic patients with bladder volumes",
-      "locator": "section: Bladder Scanner Volumes to Catheterize",
-      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9",
-      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/option/2@2ad8693371b88d14787f12b7d9f0f7b30edf1c7a31f9f2c67334115b0bef3468": {
-      "firstSix": "In asymptomatic patients with bladder volumes",
-      "locator": "section: Bladder Scanner Volumes to Catheterize",
-      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9",
-      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/option/2@2dc23d1cbd44cd32410e521d05feb69f240f68db428149adb24f88a4e1e30a22": {
-      "firstSix": "If the postvoid residual is 300",
-      "locator": "p. 711",
-      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-09aaade3391850ab9801e2ad/opening@d171441197b05e132e95946f97c53d674561faebd9727fed7434a621f40d0b00": {
       "source": "Hazzard 8e",
       "locator": "p. 1064",
@@ -42456,12 +42414,6 @@
       "locator": "PDF p. 3",
       "firstSix": "במידה ולא ניתן מומלץ לחסן6-12 חודשים",
       "sha256": "c492626b9f685edbcf1787ca3f81bf609c3416da733525c76fb8cdfe1283b504"
-    },
-    "question/mcq-47b95e29816066a5b20b173d/trap@39f14f3e4c66b7bc819ac23417c48ef3ddbc3ab12a62ab1db8e2f9cbf30b93cf": {
-      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "עבור מטופלים הצפויים לפתח דיכוי חיסוני",
-      "sha256": "43c9b38cc90490fe2b832d81af829a7d2c550fd30fb826fec7f033e06dfc4a93"
     },
     "question/mcq-47cb073e7ec63afa3fecf5b9/opening@0b834d9c7ef2c7d4124c6639ed6b520619624147e0ed205dc3d9af5b83ca6559": {
       "source": "Hazzard 8e",
@@ -191663,30 +191615,6 @@
       "sha256": "ba12e5c1476ae2fe94128f3a8fb40e377ca785cab5096bc051b57f25b398af60",
       "source": "Hazzard 8e"
     },
-    "question/mcq-0981df60817848c93ee89b8b/option/1@4bfeb5ffb7912ef34a97073ea40a82ae8ec6f9e73420ab20760b6fe9bd3cd2b7": {
-      "firstSix": "2 Consider trial of bladder relaxant",
-      "locator": "p. 711",
-      "sha256": "7d204b22ae23e16476901c30bc84066f2c1f37609931475414853107adf89f12",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/option/3@37cb4d61fe9c9e5e02ae51fa911b6c5960d0dbc57b1e027fb8103955358cf4bd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 711",
-      "firstSix": "A patient who continues to have",
-      "sha256": "b005abb8227010deebf682add1bbeca306be8c91a0abd1c5ccf7ec711a831f83"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/option/3@8f99342c12be508a3d2b8d48544980e7add0f7a11b0f61e60a16255568917f03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 711",
-      "firstSix": "If the postvoid residual is 300",
-      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354"
-    },
-    "question/mcq-0981df60817848c93ee89b8b/trap@b8a7952461bd6099378d454d21ee1588e8ab2d11b6a56aefdd8239ff53217f06": {
-      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
-      "locator": "section: Bladder Scanner Volumes to Catheterize",
-      "firstSix": "In asymptomatic patients with bladder volumes",
-      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9"
-    },
     "question/mcq-0c21cb887eaa95959d71cf1d/trap@17b47995bf8f9690be116ea4f497e049c4615d26cb0794ba087696a9c85cff93": {
       "source": "Hazzard 8e",
       "locator": "p. 948",
@@ -315124,6 +315052,84 @@
       "locator": "p. 826",
       "firstSix": "Cold therapy should be avoided in",
       "sha256": "0051b6cbbbdb3c85e54cd33b0d9f8e16c98d125b1326093f2fe640ba904673c1"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/opening@5fc1a9748fcba45306d1a2c745b9d60a993ede430fa7d4099eb1ff36afb08154": {
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "firstSix": "In asymptomatic patients with bladder volumes",
+      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/opening@e83678339e992afc113cbc3873aec03b89eb860d8d73e02d0460c6d4cc1f3cfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "If the postvoid residual is 300",
+      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/option/0@0b6401e8265c85d03f9e31fa72d755338b8eac0f7658e5e5b65760591fbd3ec9": {
+      "firstSix": "catheterization recording volume obtained every 6",
+      "locator": "p. 711",
+      "sha256": "1cb4c906cb9998ee83165c5d05d2f0babcfd67656028c9cc84e9e124b4e9cd0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/option/0@f7791c70c2831c7339f2d73fa824a414c695be393f5943990bdea120af5b6f01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "If the postvoid residual is 300",
+      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/option/1@8d2a61dc5ed364472dda216c4daaf725ba6ee5af387fc4419e340dadd0d5462b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "If the postvoid residual is 300",
+      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/option/1@a2b3d7ce27ebeee9c9ff58ae363306f3cc0a2ceb7598765b899bc0cef0ff373c": {
+      "firstSix": "2 Consider trial of bladder relaxant",
+      "locator": "p. 711",
+      "sha256": "7d204b22ae23e16476901c30bc84066f2c1f37609931475414853107adf89f12",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/option/2@5d3035e2ceb1f0ca9ac6096caccbe85afc1c929cf638b45044adca99e9dbdc93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "If the postvoid residual is 300",
+      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/option/2@cafc737ba759628f9cda75fa0780db048b9205b7735681297a9de990bda8a9b1": {
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "firstSix": "In asymptomatic patients with bladder volumes",
+      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/option/3@68635ca487b0f1fdf44e7f4ecd2b9b10e83eb9f3b565d935bec7d41e9fc318db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "A patient who continues to have",
+      "sha256": "b005abb8227010deebf682add1bbeca306be8c91a0abd1c5ccf7ec711a831f83"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/option/3@b5c934a464692f0ae8f5861fbcd5bfa80e5de70380560a2e7d0c8a37a2330e5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "If the postvoid residual is 300",
+      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/trap@13096daf76302329020cb24188805800319c76f7e4057a4beee549d351ccbc52": {
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "firstSix": "In asymptomatic patients with bladder volumes",
+      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9"
+    },
+    "question/mcq-0981df60817848c93ee89b8b/trap@d82f102f892e98eb242a7541f649d8530705f2c63b594e8470cc7e31fbb26c3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "If the postvoid residual is 300",
+      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354"
+    },
+    "question/mcq-47b95e29816066a5b20b173d/trap@024b7d6d67179785559af52d114802821546fcb5696de4db7d38b3597433be21": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "עבור מטופלים הצפויים לפתח דיכוי חיסוני",
+      "sha256": "43c9b38cc90490fe2b832d81af829a7d2c550fd30fb826fec7f033e06dfc4a93"
     }
   },
   "corrections": {
@@ -315540,8 +315546,8 @@
       "issue": "blocks-2412/mcq-08b6d64961a7ebdcb044735a"
     },
     "question/mcq-0981df60817848c93ee89b8b": {
-      "issue": "meaning-meaning-b07-mcq-0981df60817848c93ee89b8b",
-      "change": "03fa1ba755bda97c3e6f54ddba74e8ce141f388f2a2a9558ab4188a48ae33df3"
+      "change": "13838cfa32bfbf07867350c8dcf621ae6209a0299d9482049776339327dd6dbc",
+      "issue": "leftq-agy-2512-b03-mcq-0981df60817848c93ee89b8b"
     },
     "question/mcq-09ecca0e1748ff46c7421680": {
       "change": "c443bf9084c02500214c60a4d89a2360ee91d967caf5add0ab202458fa95cc53",
@@ -316364,8 +316370,8 @@
       "change": "0e4ac2c90d94caded56e464614dd674883d04910e0e4debfeb685d7adef4aa5c"
     },
     "question/mcq-264a1c8fb49bc98c4c0a2673": {
-      "issue": "meaning-meaning-b16-mcq-264a1c8fb49bc98c4c0a2673",
-      "change": "3dc459ba652a28b1ce558e444db62f2badb2815a64822f9e5346304267d359ab"
+      "change": "85a04be0619a014efa19751bd18f69a7ba115e8fab8eb6716a85b24e0422ff5d",
+      "issue": "leftq-agy-2512-b03-mcq-264a1c8fb49bc98c4c0a2673"
     },
     "question/mcq-273e3161b622c7fe9ba93bab": {
       "issue": "agy-v806-section-1-row-31",
@@ -316448,8 +316454,8 @@
       "change": "b579442432ae1b1e2eca55957dfae94ab140017dd921a05dcf99f4c37379f505"
     },
     "question/mcq-403f5b8bf1af1eb1f1eaba6c": {
-      "issue": "rewrite-20/breakthrough-plan",
-      "change": "695fdff6cfa8ff6453300b4fcde99c88e65a63aaeadbc255e1a54dffa8e51810"
+      "change": "0a6755ed8d31a1646473bf39721c3a100911814c250dcdae7ac97e2ee0e36bdf",
+      "issue": "leftq-agy-2512-b03-mcq-403f5b8bf1af1eb1f1eaba6c"
     },
     "question/mcq-4062961e61fb6205290592dd": {
       "issue": "exam-2412/mcq-4062961e61fb6205290592dd",
@@ -316472,8 +316478,8 @@
       "change": "0a124183a98012c7934a18fee11e5314c4bf67d8b03f78b991a592c103bd0180"
     },
     "question/mcq-46644f55b2fbd697efeaa5d0": {
-      "issue": "agy-audit-must-16.12.2026/mcq-46644f55b2fbd697efeaa5d0",
-      "change": "6c0a6d3e793c9bd9f858c3a6b6aac69d2b4776647e5424646482e908710278dc"
+      "change": "e4ebe16af2d538df45044db14bda0a2658f728bc9b18b1627bde315f9d75b30d",
+      "issue": "leftq-agy-2512-b03-mcq-46644f55b2fbd697efeaa5d0"
     },
     "question/mcq-482ed7152689655c9f5342fb": {
       "issue": "polypharmacy-over-coverage-mcq-482ed7152689655c9f5342fb",
@@ -317304,8 +317310,8 @@
       "change": "243267d755372858c0da362b856dbd7699035f9bbbecb88bdeb1bbbc27a49ff3"
     },
     "question/mcq-47b95e29816066a5b20b173d": {
-      "issue": "A5-b25/fix-immunization-before-relapse-treatment",
-      "change": "df96372f5e194dfa27fb6ec7cba1079c20d1d296a22deed05d1d1041f74a4740"
+      "change": "b747cbfca9ce795a6a399b67d2b3ca6a8300e8f2b8c1d07940a40000e80db522",
+      "issue": "leftq-agy-2512-b03-mcq-47b95e29816066a5b20b173d"
     },
     "question/mcq-47cdedc63539ff9d8d2a3bc2": {
       "issue": "weakfix-batch02-mcq-47cdedc63539ff9d8d2a3bc2",
@@ -322740,8 +322746,8 @@
       "issue": "blocks-2412/mcq-34619531f641d311ae985624"
     },
     "question/mcq-36061d9d2de2511f5802afe2": {
-      "issue": "coordinator-A7/1",
-      "change": "8e35d2759a9e260b1015e76c481486e74fb60313028760d6ec5919a3516e4d29"
+      "change": "4b9489d269f6764e07c7a3a2f7d2b25d274f58227abd7d8105a0387b80999e97",
+      "issue": "leftq-agy-2512-b03-mcq-36061d9d2de2511f5802afe2"
     },
     "question/mcq-392a084da2a4b39dd0a1eaed": {
       "change": "52b0985dbcf032dbef6f6271a566cea4e1bafc750f8f6d0b42ea81cc1f6f0a6f",
@@ -323848,8 +323854,8 @@
       "issue": "blocks-2412/mcq-235a744b6fd4b73d0c43befc"
     },
     "question/mcq-29ddbdfbb41d50ebe63ba773": {
-      "issue": "rewrite-26/angina-with-systolic-dysfunction",
-      "change": "0cea18acdab9dda0bc15ec232d3d59e248f4de9f21a901b23c64ad19cfd5f28b"
+      "change": "14da8e68efcbdd3249b433c3552cbaa0ba0217247416c6eb35ef717dfdfb26db",
+      "issue": "leftq-agy-2512-b03-mcq-29ddbdfbb41d50ebe63ba773"
     },
     "question/mcq-2d928ababba95770cc9cd5c7": {
       "change": "f31f1996401810b468cf374113c6c39dc0e1d5c0ef8d987c56a711050ee48928",
@@ -324480,8 +324486,8 @@
       "change": "77c2884239881e88d8a8beee9abd1c29da591d0b3841484b4e361e6eebec3e77"
     },
     "question/mcq-afa8d1441e5d09c65dac0f44": {
-      "issue": "cover-12/clinical-decision-mcq-afa8d1441e5d09c65dac0f44",
-      "change": "54334e7ce633c4d8470ee6bdfc8beb86aefad15ffb9764609b840f66db3b026e"
+      "change": "2fd1da83778024d2ea782aca4bc63effa82100f55af8a0c72d5c18b317a8fe7a",
+      "issue": "leftq-agy-2512-b03-mcq-afa8d1441e5d09c65dac0f44"
     },
     "question/mcq-b0740146fcdf0c6f2819b90b": {
       "issue": "rewrite-7/orthostasis-pressure-tradeoff",
@@ -325108,8 +325114,8 @@
       "change": "1f3126d26c05e58bfd773974de4a532d8dec873a40cecf63bba9c9d7201802c9"
     },
     "question/mcq-906dd2b6568804b1e8cc6b83": {
-      "issue": "meaning-meaning-b05-mcq-906dd2b6568804b1e8cc6b83",
-      "change": "5636ca661e667a8013aaa1999d364edb62381359237556744ce433067981bbf8"
+      "change": "51b5af339d582bcf6459a483e8896be2b55e8ae291fa769d11c04afb008258a1",
+      "issue": "leftq-agy-2512-b03-mcq-906dd2b6568804b1e8cc6b83"
     },
     "question/mcq-923d2ebf3ddbd5998c170229": {
       "issue": "parked-unchecked-16.12.2026",
@@ -325268,8 +325274,8 @@
       "change": "2aaf447039b871188b4d3acfbd3820562c526aa4deab8caa7fc2b6def8c26c14"
     },
     "question/mcq-394baac7227a7624ff7f86cf": {
-      "change": "32db6256fc1039cc5ea71989b375fd727e9a7e3e13b94a21e639b4cf86bc77ae",
-      "issue": "oldest150#16"
+      "change": "3dafcea7d7c50fb0b04b64592dfe48eeffa1e5967c43adcebed3c3c5f76847cd",
+      "issue": "leftq-agy-2512-b03-mcq-394baac7227a7624ff7f86cf"
     },
     "question/mcq-39f1922a636abdbff1124e6e": {
       "issue": "parked-unchecked-16.12.2026",
@@ -325460,16 +325466,16 @@
       "change": "5dfbb37bdd7cf8b37da7c5229b1f61d3076580e9ed1828cc8e99ba27c6964e97"
     },
     "question/mcq-b4e8015cb31d042fb248d48f": {
-      "issue": "givefix/mcq-b4e8015cb31d042fb248d48f",
-      "change": "4befa876eddd7d3752d0c959785ae6242035d097aac4d9c81c81ead9e7d21a14"
+      "change": "5c32956593ef0196635dcef7abcc0977c752d7e00bf25e245cd3d6653207493a",
+      "issue": "leftq-agy-2512-b03-mcq-b4e8015cb31d042fb248d48f"
     },
     "question/mcq-b6f19b0f1419e117adf922d8": {
       "change": "dcd864355153b2f16c248ebc8df0f32c049cb9bd68a9a9e831e1dfa4e9cca7f5",
       "issue": "blocks-2412/mcq-b6f19b0f1419e117adf922d8"
     },
     "question/mcq-b75876f6594beb483f5f5e32": {
-      "issue": "rewrite-5/survival-interval-recall",
-      "change": "63894bf5a3b34ca60b5d803a6a0f113ffce1ad688e4c08449442f21fe387cfd0"
+      "change": "7e24b8c7d9f80d6e830d52c1105bc6e039e49bc2bc92564cd8900115c0ab13d9",
+      "issue": "leftq-agy-2512-b03-mcq-b75876f6594beb483f5f5e32"
     },
     "question/mcq-ba641966004d4a2428a8feea": {
       "change": "086f4ada2deec6f5a0620ddcc65410e14db2ca4e5d1eebc47fc043dfded55dde",
@@ -325520,8 +325526,8 @@
       "change": "05feaab078d34a3e9bc38c7513e94a487f11bcb6b6ad65b371401c4769e5abc7"
     },
     "question/mcq-d8f17719b6f86881747faa74": {
-      "change": "71cf0278e0a3784a8be8b6594a52bb8f4ed677458a7bf5b1444bca18c7225042",
-      "issue": "oldest150#57"
+      "change": "cb072b41c49dafe4755c9b9dfd4ac7804874248f51908be67633c288ed71d1bc",
+      "issue": "leftq-agy-2512-b03-mcq-d8f17719b6f86881747faa74"
     },
     "question/mcq-dc2493ff6fb55cbf9a4036c6": {
       "change": "380be5d574b1f9bf302d22cf16ded9d3c5b02a1e2865035d15c5da2f123f8002",
@@ -325556,8 +325562,8 @@
       "change": "bb38ddffafacc236249948ad4dad8c5ad9a8a33f5113d8dc2f0feaaf81e759ca"
     },
     "question/mcq-eec1bed6f3ff84098e32d95e": {
-      "issue": "agyaudit-v862-part1-8",
-      "change": "701de4ea5998cf423aaeede710d9064eebdc91289d329612a69eea1c8e8d4ed2"
+      "change": "fec7e3d7fdc7ed984b7bbc86c1f67dc93cfe101e710e835cca0ead4c3d0bd74d",
+      "issue": "leftq-agy-2512-b03-mcq-eec1bed6f3ff84098e32d95e"
     },
     "question/mcq-f1cc13450fbfa60b3cef2c3c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -325860,8 +325866,8 @@
       "change": "a8d23aa0b3b07145719a0358ebac1340f6778ab6fd04b14bb540900c17ce8c7b"
     },
     "question/mcq-1b29582500d4ee1182853621": {
-      "issue": "closeout2212/mcq-1b29582500d4ee1182853621",
-      "change": "903c9ec893831e7623bec1c8ea513f0eaba1848cbc42dc7081405d9e504f7046"
+      "change": "6a5fa3794ca6425e57f775986174d27ddec33100525f48afcebcb3602c8ab211",
+      "issue": "leftq-agy-2512-b03-mcq-1b29582500d4ee1182853621"
     },
     "question/mcq-1bb1df26244ae4e52b12d615": {
       "change": "a8d3a43273e3ff4ed75e23d338141702e29ee61fd7d09cfb06b8d85f1d92643c",
@@ -325956,8 +325962,8 @@
       "change": "0f63844b5436bdcf7c10cd3fd58fe8e21262827557009e72eda5efc6c1218492"
     },
     "question/mcq-4892f6efb4ed6af0a6b2d356": {
-      "issue": "closeout2212/mcq-4892f6efb4ed6af0a6b2d356",
-      "change": "76ea032c2c6bbb95aec2a8d59005fc1c7a158f842872c0ed5864d8a1473380e0"
+      "change": "870ae3c5654af47454b92cefb39004d438d3e4da8a5770e134e8f1173c735fb8",
+      "issue": "leftq-agy-2512-b03-mcq-4892f6efb4ed6af0a6b2d356"
     },
     "question/mcq-4afd6b8f60fe26bb0103733a": {
       "issue": "closeout2212/mcq-4afd6b8f60fe26bb0103733a",
@@ -326320,8 +326326,8 @@
       "change": "a6433f2cdfc5460c66adc548bcdf256cea5d84512032156cfea9d09344eb17c1"
     },
     "question/mcq-f3471ea6d2d26289577dac81": {
-      "issue": "rewrite-17/competing-vascular-risks",
-      "change": "4c0f8e218dad3af0ae6d291635104147b646a767024e783f179df8ff1da24d01"
+      "change": "1fc7bb6fd28461409db17e66a3c6c4ec2545bbef87374349033236c5af0a3cb5",
+      "issue": "leftq-agy-2512-b03-mcq-f3471ea6d2d26289577dac81"
     },
     "question/mcq-f64dabba6322ececa983c15f": {
       "issue": "editions-2512/mcq-f64dabba6322ececa983c15f",
@@ -326528,8 +326534,8 @@
       "change": "8f55ba6bf2e8435e4f5854ddc57dbd12ee55be3a4d36fcf43a6870dcd3a13a61"
     },
     "question/mcq-a0f0930ec8107ebe4ba2ebf6": {
-      "issue": "final-az-87",
-      "change": "1cc815150b243a2749a95ac4371ccfffbd51063eddbb182082ed1bd03a33874d"
+      "change": "df60358659063237ff280ee545e775cacee123ba35e2eece474359ff99761d7f",
+      "issue": "leftq-agy-2512-b03-mcq-a0f0930ec8107ebe4ba2ebf6"
     },
     "question/mcq-bf2d0132ed3e486603bae1b6": {
       "issue": "audit-everything/giveaway#5",
@@ -327328,12 +327334,12 @@
       "change": "b52ba660215afcadd67d6e75f0b7d180456cddfc051be00edfdbd3e693833855"
     },
     "question/mcq-74628953771900ca63df669a": {
-      "issue": "review-B7-mcq-74628953771900ca63df669a",
-      "change": "dfac3dcaf74b902d8d820f18c9533fc5b82b28e10055f700cc49606a669ed7a5"
+      "change": "7929f39c288f99d2ffc95ed60e4ee295b4ca182f3fd9010d2b95b31acdccfe7e",
+      "issue": "leftq-agy-2512-b03-mcq-74628953771900ca63df669a"
     },
     "question/mcq-f327b9019a14d9c877dd0600": {
-      "issue": "editions-2512/mcq-f327b9019a14d9c877dd0600",
-      "change": "cf77643755b835221c8e00cbf91246fc2b3af5bad9f9d94f28d010c11f4ad71e"
+      "change": "5ed80090515e747f7995a97fde3539348d91d4871d336e61e047b9483a841d2a",
+      "issue": "leftq-agy-2512-b03-mcq-f327b9019a14d9c877dd0600"
     },
     "question/mcq-12ca30e551ce7a1a86471d9c": {
       "issue": "review-B7-mcq-12ca30e551ce7a1a86471d9c",
@@ -327764,8 +327770,8 @@
       "change": "c6bf91f0d5342b5c6ac42211437c8a3bdc3ab24a8cb65392ead34fff612e5a43"
     },
     "question/mcq-4fb36c33b42037afed189eea": {
-      "issue": "editions-2512/mcq-4fb36c33b42037afed189eea",
-      "change": "bd7b44a6cc90835b5d3a224f2ab142dc8f8ee17ec06b04bc3a8dcfd4671507af"
+      "change": "cae4de202b46af3915cab14dc31f07ee68e3695b236a02d84e62c9759559b679",
+      "issue": "leftq-agy-2512-b03-mcq-4fb36c33b42037afed189eea"
     },
     "question/mcq-537012a2425e85f25bf6f282": {
       "issue": "A5-b22/fix-deterioration-despite-responsiveness",
@@ -327884,8 +327890,8 @@
       "issue": "blocks-2412/mcq-89dc5c13e0a5fb18930c9001"
     },
     "question/mcq-92ed4d36f9d5fbed41f3d901": {
-      "issue": "rewrite-25/poststroke-vaccine-risk",
-      "change": "46597eb36b546297f12192b8058dc5df9776e2a47832df0baec03581253a2de8"
+      "change": "7c01234468a034b3cc84d456955ed37e7a3437fb07f94357529d48170139c213",
+      "issue": "leftq-agy-2512-b03-mcq-92ed4d36f9d5fbed41f3d901"
     },
     "question/mcq-93db3fccbf249702c5d70219": {
       "change": "ce52e23d4ebcc45665d797598e71ae5a581f3c6e69fccfbd6ca1dce51321080e",
@@ -332828,8 +332834,8 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/mcq-2c32261ed5835ce2063a472a": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "836a5d2bcd8c693e130b8ebaa35eeaa06ea3cfd3a5b8d042244d061548386f88"
+      "change": "153e8be0ac163eefcc6380e860a2a6e88cc0d8781c235c78fb4d79a60caa1caf",
+      "issue": "leftq-agy-2512-b03-mcq-2c32261ed5835ce2063a472a"
     },
     "question/mcq-f834266bdafd4971a15c4aa2": {
       "issue": "parked-unchecked-16.12.2026",
@@ -333204,8 +333210,8 @@
       "change": "334fd554396131c4e0303eabd905d33ad41267728ed86874fedc950f7c021d3f"
     },
     "question/mcq-fb5c75da7fe144119f7eff71": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "01573dd96253fb4b22732d4bf49dd6209c68ff1de488d3d4aa9e82de8f3674ad"
+      "change": "3c6d2aeeb1629dfc718b7473b113f5fab132ae6529af65199b407b74bfd44868",
+      "issue": "leftq-agy-2512-b03-mcq-fb5c75da7fe144119f7eff71"
     },
     "question/pq-fb01c5575274a9f8": {
       "change": "5f16f5ccfb6031a8b22d053027a18b52c73bc0f78f8d68bb382c470a94fa1e83",
@@ -340948,8 +340954,8 @@
       "change": "c74ad046ee1be1626eea6a61c5cb5845492f3b4dfe9010e07548cb2ba02bfa35"
     },
     "question/mcq-05c7aa437d98b3f95dab4db0": {
-      "issue": "meaning2-meaning2-b03-mcq-05c7aa437d98b3f95dab4db0",
-      "change": "08da55a4b790a386afa91a75b6569582af68198751a66177b1fe2a417fb16ab0"
+      "change": "b188c56b724e31c4eaaacbcaa27e1b4ec14d651e5160b8cb16599a61877e4883",
+      "issue": "leftq-agy-2512-b03-mcq-05c7aa437d98b3f95dab4db0"
     },
     "question/mcq-0c890b7e97a583ffd9a6e701": {
       "issue": "meaning2-meaning2-b03-mcq-0c890b7e97a583ffd9a6e701",
@@ -341788,8 +341794,8 @@
       "change": "73e8d5b700b8a87d4d5925db4f735e9da4e661b4f498c76f3ffd680a20b9f9d5"
     },
     "question/mcq-1aec7b08a623c4373e5060e3": {
-      "issue": "meaning-meaning-b15-mcq-1aec7b08a623c4373e5060e3",
-      "change": "4b7d2912af39f333ef5b549087fbd6d8037427bd36ded83c8816a47613852e3f"
+      "change": "41e4da7b7305e7f9ca8311e7510daf192378f22914b2e6a0e478155d044f7573",
+      "issue": "leftq-agy-2512-b03-mcq-1aec7b08a623c4373e5060e3"
     },
     "question/mcq-2e0747ce1c73cdab323b5e6a": {
       "issue": "meaning-meaning-b15-mcq-2e0747ce1c73cdab323b5e6a",
@@ -342552,8 +342558,8 @@
       "change": "aa8375f8b56f83fe4122e471504cb08e57c15f485f68c9d975f6b73c3b7e0c24"
     },
     "question/mcq-89fd00845ab6bb2bf4850dca": {
-      "issue": "meaning-meaning-b25-mcq-89fd00845ab6bb2bf4850dca",
-      "change": "c813c7f73cf2010923b569d4004ff7a5c7884be0666bc4d95665099af5f8a469"
+      "change": "9bf1208ece4195066c52c96542a08215431eaf156b87cb164b53292893378970",
+      "issue": "leftq-agy-2512-b03-mcq-89fd00845ab6bb2bf4850dca"
     },
     "question/mcq-9397f494e81edef59d01df26": {
       "issue": "meaning-meaning-b25-mcq-9397f494e81edef59d01df26",
@@ -347330,6 +347336,18 @@
     "question/mcq-0c93fb04b0ff1d9c1bcd761a": {
       "issue": "retired-twin/mcq-0c93fb04b0ff1d9c1bcd761a",
       "change": "089d65db3df09872c95c15bfe7efed53792f08eb129583ba19d511f450e833f3"
+    },
+    "question/mcq-2c1b837a6bbb6ce877a2d81d": {
+      "change": "e937818d440787fc3dada14274d5ede21c038095f035b489a48549ec1fc771e7",
+      "issue": "leftq-agy-2512-b03-mcq-2c1b837a6bbb6ce877a2d81d"
+    },
+    "question/mcq-551f738cee587301d097cc9f": {
+      "change": "f46c7a6578e5a4180265e50eb2e81526af567cedb33fd96f70a7828364ff9e82",
+      "issue": "leftq-agy-2512-b03-mcq-551f738cee587301d097cc9f"
+    },
+    "question/mcq-faf7d94416a42976519cfe84": {
+      "change": "42aaca464342bad98c1fab681708c814fd05b339f783efee0438c1d4613f2406",
+      "issue": "leftq-agy-2512-b03-mcq-faf7d94416a42976519cfe84"
     }
   }
 }
