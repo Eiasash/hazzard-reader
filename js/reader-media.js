@@ -604,6 +604,21 @@ function cellList(cell){
     lists[depth].append(li);
   }
 }
+const rowLocatorToken='(?:pp?\\.\\s*\\d+(?:\\s*[-–—]\\s*\\d+)?|(?:table|fig(?:ure)?\\.?)\\s+\\d+(?:[-.–—]\\d+[a-z]?)?)';
+const rowLocatorOnly=new RegExp('^\\(\\s*'+rowLocatorToken+'(?:\\s*[,;]\\s*'+rowLocatorToken+')*\\s*\\)$','iu');
+function separateRowLocator(label){
+  const parts=[...label.childNodes].filter(node=>tableText(node)&&
+    !node.matches?.('[hidden],[data-reader-metadata],.reading-source-former'));
+  const tail=parts.at(-1);
+  if(parts.length<2||!rowLocatorOnly.test(tableText(tail))||tail.matches?.('em,i')||tail.querySelector?.('em,i'))return null;
+  // Keep the registered citation span and its quote in the original cell.
+  if(tail.nodeType===Node.ELEMENT_NODE)tail.classList.add('reading-row-locator');
+  else{
+    const note=document.createElement('span');note.className='reading-row-locator';
+    tail.before(note);note.append(tail);
+  }
+  return parts.slice(0,-1).map(tableText).join(' ');
+}
 function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
   table.classList.add('visual-grid');
@@ -636,7 +651,7 @@ function layoutGrid(table){
       if(col>0&&!text&&!cell.id&&!cell.querySelector('img,svg,button,a,[id],[data-unit],[data-marked]')){
         cell.dataset.emptyDetail='';
       }
-      if(col===0&&cell.rowSpan>1){carry=text;span=cell.rowSpan-1;}
+      cellList(cell);
       const heading=cell.querySelector(':scope > strong:only-child');
       if(single&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
         cell.classList.add('row-band');
@@ -645,8 +660,10 @@ function layoutGrid(table){
       }else if(fields[col]){
         cell.dataset.column=fields[col];
       }
-      cellList(cell);
       if(single&&cell.querySelector(':scope>strong:first-child + ul'))cell.firstElementChild.classList.add('row-band');
+      const title=cell.matches('.row-name,.row-band')&&separateRowLocator(cell);
+      for(const band of cell.querySelectorAll('.row-band'))separateRowLocator(band);
+      if(col===0&&cell.rowSpan>1){carry=title||text;span=cell.rowSpan-1;}
       if(!cell.matches('.row-name,.row-band')){
         const value=document.createElement('div');value.className='cell-value';value.append(...cell.childNodes);cell.append(value);
       }
@@ -988,7 +1005,7 @@ function aliasTableImage(photo,grid,wrap){
   marker.className='reading-table-image-alias';
   marker.dataset.tableImageAlias=key;
   if(grid)typedForPhoto.set(marker,grid);
-  for(const attr of ['id','data-unit','data-mark-key','data-marked']){
+  for(const attr of ['id','data-unit','data-saved-unit','data-mark-key','data-marked']){
     if(photo.hasAttribute(attr))marker.setAttribute(attr,photo.getAttribute(attr));
   }
   const colour=photo.style.getPropertyValue('--mark-colour');
@@ -999,6 +1016,26 @@ function aliasTableImage(photo,grid,wrap){
   }
   if(title)title.prepend(marker);else wrap.prepend(marker);
   photo.remove();
+}
+function formatWoundFigure(table){
+  table.dataset.woundFigure='';
+  for(const body of table.tBodies)for(const row of body.rows){
+    const [stage,,photo]=row.cells;
+    const site=stage?.querySelector('em');
+    if(!site||!photo)continue;
+    const caption=document.createElement('div');
+    caption.className='wound-photo-caption';
+    caption.append(site);photo.append(caption);
+    // Keep the printed separator available at its original source position.
+    for(const node of [...stage.childNodes]){
+      if(node.textContent.trim()!==':')continue;
+      if(node.nodeType===Node.ELEMENT_NODE)node.hidden=true;
+      else{
+        const separator=document.createElement('span');
+        separator.hidden=true;node.before(separator);separator.append(node);
+      }
+    }
+  }
 }
 function mountReadingTable(parts,order){
   const first=parts[0],{table,wrap,record,he,scan,number}=first;
@@ -1060,6 +1097,7 @@ function mountReadingTable(parts,order){
     if(photos.length&&/^\d+$/.test(reader.cid))printedNotes(grid,wrap,number);
     if(number==='46-2')for(const row of grid.rows)
       if(/^\(table continues on p\. 694\)$/i.test(tableText(row)))row.dataset.tableHeadingCopy='';
+    if(number==='figure-46-1'||number==='figure-46-2')formatWoundFigure(grid);
     installGrid(wrap,grid);hideDuplicateTableLines(wrap,grid);
   }
   attachGuidance(wrap);

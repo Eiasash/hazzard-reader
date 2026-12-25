@@ -952,12 +952,22 @@ window.HazzardReading = (() => {
     head.append(old,meta('span','end-label',label));
   }
   function noteAt(note,target){
+    if(target?.matches('ul,ol')){
+      target=target.lastElementChild;
+      while(target?.lastElementChild?.matches('p,ul,ol')){
+        target=target.lastElementChild;
+        if(target.matches('ul,ol'))target=target.lastElementChild;
+      }
+    }
     if(!target||note.matches('[data-marked]')||note.querySelector('[data-marked]'))return;
     const mark=meta('button','print-note','●');mark.type='button';
     mark.setAttribute('aria-label','Note about the print');
     mark.onclick=()=>HazzardStudyPage.showReadingNote(mark,[note]);
     note.hidden=true;note._noteButton=mark;
-    if(target===note)note.before(mark);else target.append(mark);
+    if(target===note){
+      if(/\s$/u.test(note.previousSibling?.textContent||''))mark.classList.add('print-note-inline');
+      note.before(mark);
+    }else target.append(mark);
   }
   function bookNotes(copy){
     const intro=copy.querySelector('.read-editorial-notes');
@@ -995,12 +1005,34 @@ window.HazzardReading = (() => {
       }
     }
     const words=HazzardChapterContent.proseWalker(copy);
-    const tagged=[];
-    while(words.nextNode())if(words.currentNode.data.includes('*')&&!words.currentNode.parentElement.closest('[data-marked],[data-reader-metadata]'))tagged.push(words.currentNode);
-    for(const node of tagged)for(const match of [...node.data.matchAll(/\*([^*\n]{1,80})\*/g)].reverse()){
-      const tail=node.splitText(match.index);
-      tail.splitText(match[0].length);
-      const strong=document.createElement('strong');strong.textContent=match[1];tail.replaceWith(strong);
+    const tagged=[],excluded='[data-marked],[data-reader-metadata],tfoot,.printed-notes,.book-table-footnote';
+    while(words.nextNode()){
+      const node=words.currentNode;
+      if(node.data.includes('*')&&!node.parentElement.closest(excluded))tagged.push(node);
+    }
+    const scope=document.createRange();
+    const lineText=()=>{
+      const fragment=scope.cloneContents();
+      for(const line of fragment.querySelectorAll('br'))line.replaceWith('\n');
+      return fragment.textContent;
+    };
+    for(const node of tagged){
+      const data=node.data,edge=[...data.matchAll(/(?<!\*)\*([^\s*](?:[^*\r\n]*[^\s*])?)\*(?!\*)/gu)];
+      if(!edge.length)continue;
+      const block=node.parentElement.closest('p,li,td,th,figcaption,h2,h3,h4')||node.parentElement;
+      scope.selectNodeContents(block);scope.setEndBefore(node);
+      const before=lineText();
+      scope.selectNodeContents(block);scope.setStartAfter(node);
+      const after=lineText();
+      for(const match of edge.reverse()){
+        const end=match.index+match[0].length;
+        const left=(before+data.slice(0,match.index)).split(/\r?\n/).at(-1);
+        if(!left.trim()||left.trimStart().startsWith('*')||left.endsWith('*')||
+           end===data.length&&after.startsWith('*'))continue;
+        const tail=node.splitText(match.index);
+        tail.splitText(match[0].length);
+        const strong=document.createElement('strong');strong.textContent=match[1];tail.replaceWith(strong);
+      }
     }
     for(const heading of copy.querySelectorAll(':scope > :is(h2,h3,h4)')){
       const media=heading.nextElementSibling;

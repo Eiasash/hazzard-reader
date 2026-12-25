@@ -258,31 +258,72 @@ function insertParagraphBreak(p,pieces,offset,kind){
   edge.before(gap);
 }
 const bookParagraph='p:not([hidden],.eyebrow,.reading-source-former,.reading-tested-former,.section-sources,.study-sources,.read-opening-page-source,[data-reader-metadata])';
-function mergeBookContinuations(root){
-  const paras=root.querySelectorAll(':scope > '+bookParagraph);
-  for(const p of paras){
-    if(!p.isConnected&&!root.contains(p))continue;
-    let next=p.nextElementSibling;
-    const between=[];
-    while(next?.matches('p:has(.pg),p:empty')&&!paragraphText(next).text.trim()&&!next.matches('.read-opening-page-source')){
-      between.push(next);next=next.nextElementSibling;
+const bookMediaFrame='figure,.reading-table-frame,table,.table-wrap:has(>table)';
+const bookMediaAccessory='.book-reference-target,[data-printed-object],.exam-missed[data-reader-metadata=exam],.caption-in-image,.book-media-caption,[data-table-heading-copy]';
+function bookTableTranscripts(root){
+  const members=new Set();
+  let group=null;
+  for(const node of root.childNodes){
+    const comment=node.nodeType===Node.COMMENT_NODE?node.data.trim():'';
+    if(comment==='reading-only-table')group=[node];
+    else if(group){
+      group.push(node);
+      if(comment==='/reading-only-table'){
+        if(group.some(part=>part.matches?.(bookMediaFrame)))for(const part of group)members.add(part);
+        group=null;
+      }
     }
-    if(!next?.matches(bookParagraph)||p.querySelector('img,svg,br')||next.querySelector('img,svg,br'))continue;
-    const before=paragraphText(p).text.trimEnd();
-    const after=paragraphText(next).text.trimStart();
-    const atPage=p.querySelector('.pg')||between.length||next.querySelector('.pg');
-    const lower=/^\p{Ll}/u.test(after);
-    const incomplete=before&&!/[.!?]["”’)\]]*$/.test(before);
-    if(!lower||!incomplete||before.length<24||after.length<8||!atPage&&/[;:]$/.test(before))continue;
-    // Keep a paragraph that owns a mark directly. In the registered Book
-    // markup its authored passage normally sits in unit spans inside the p.
-    if([next,...between].some(node=>node.matches('[data-unit],[data-marked],[data-mark-key]')))continue;
-    for(const part of [...between,next]){
-      p.append(' ');
-      const inline=document.createElement('span');
-      for(const attr of part.attributes)inline.setAttribute(attr.name,attr.value);
-      inline.append(...part.childNodes);part.remove();
-      p.append(inline);
+  }
+  return members;
+}
+function joinsWithBookMedia(node,frame){
+  if(!frame)return false;
+  if(node.matches('details.content-note.reading-guide:has(>summary [data-content-block="how-to-read"])'))return true;
+  if(!node.matches('.note,blockquote,.reader-guidance'))return false;
+  const printedObject=/\b(?:figure|table)\s+\d+[-–—.]\d+[a-z]?\b/i;
+  const label=frame.querySelector('.reading-table-subject,figcaption,caption')?.textContent||'';
+  const id=label.match(printedObject)?.[0].toLowerCase().replace(/[–—.]/g,'-');
+  return !!id&&node.textContent.match(printedObject)?.[0].toLowerCase().replace(/[–—.]/g,'-')===id;
+}
+const bookPageBreak=node=>node.matches?.('p:has(.pg),p:empty')&&!paragraphText(node).text.trim()&&
+  !node.matches('.read-opening-page-source');
+function mergeBookContinuations(root){
+  const transcripts=bookTableTranscripts(root);
+  for(const p of root.querySelectorAll(':scope > '+bookParagraph)){
+    if(!root.contains(p)||transcripts.has(p)||p.matches(bookMediaAccessory))continue;
+    let tail=p;
+    while(true){
+      let next=tail.nextSibling,frame=null,mediaEnd=-1;
+      const between=[];
+      for(;next;next=next.nextSibling){
+        const plate=next.matches?.(bookMediaFrame);
+        if(plate)frame=next;
+        if(transcripts.has(next)||plate||next.matches?.(bookMediaAccessory)||
+           next.nodeType===Node.ELEMENT_NODE&&joinsWithBookMedia(next,frame)){
+          between.push(next);mediaEnd=between.length-1;continue;
+        }
+        if(bookPageBreak(next)){between.push(next);continue;}
+        if(next.nodeType===Node.COMMENT_NODE||next.nodeType===Node.TEXT_NODE&&!next.data.trim())continue;
+        break;
+      }
+      if(mediaEnd>=0&&!frame||!next?.matches?.(bookParagraph)||p.querySelector('img,svg,br')||next.querySelector('img,svg,br'))break;
+      const before=paragraphText(p).text.trimEnd(),after=paragraphText(next).text.trimStart();
+      const atPage=p.querySelector('.pg')||between.some(bookPageBreak)||next.querySelector('.pg');
+      const lower=/^\p{Ll}/u.test(after);
+      const incomplete=before&&!/[.!?]["”’)\]]*$/.test(before);
+      if(!lower||!incomplete||!frame&&(before.length<24||after.length<8)||!atPage&&/[;:]$/.test(before))break;
+      const media=between.slice(0,mediaEnd+1),inline=between.slice(mediaEnd+1);
+      // A frame and its labels can be moved whole. Do not replace a paragraph
+      // element that owns a highlight unit directly.
+      if([...inline,next].some(node=>node.matches('[data-unit],[data-marked],[data-mark-key]')))break;
+      for(const part of [...inline,next]){
+        p.append(' ');
+        const span=document.createElement('span');
+        for(const attr of part.attributes)span.setAttribute(attr.name,attr.value);
+        span.append(...part.childNodes);part.remove();
+        p.append(span);
+      }
+      if(media.length){tail.after(...media);tail=media.at(-1);}
     }
   }
   for(const p of root.querySelectorAll(':scope > '+bookParagraph)){

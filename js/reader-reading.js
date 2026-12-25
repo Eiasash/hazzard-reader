@@ -1101,6 +1101,12 @@ function showResumeNotice(){
 }
 let notebookArrivalTimer,arrivalParts=[];
 function showNotebookArrival(parts,snippet=''){
+  const alias=parts.find(node=>node?.isConnected&&node.hasAttribute('data-table-image-alias'));
+  const typed=window.HazzardTables?.replacementFor(alias);
+  if(typed){
+    landOnMatch(typed.closest('.reading-table-frame')?.querySelector('.reading-table-title')||typed);
+    return true;
+  }
   const source=parts.filter(n=>n?.isConnected&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])'));
   const nodes=source.filter(n=>!n.closest('.exam-page-badge'));if(!nodes.length)return false;
   const lesson=nodes[0].closest('.law-lesson[hidden]');
@@ -1589,6 +1595,13 @@ async function loadArticle(id,force,isCurrent,superseded){
         if(host.unitMap.size>250){await macroYield();if(stale())return;}
         await host.chapterReader.decorateArticle(stale);
         if(stale())return;
+        // The typed frame replaces the image after its legacy unit is registered.
+        for(const alias of host.copy.querySelectorAll('[data-table-image-alias][data-unit]')){
+          const unit=host.unitMap.get(alias.dataset.unit);
+          if(!unit)continue;
+          const index=unit.parts.findIndex(part=>part.matches('img')&&part.dataset.unit===unit.id);
+          if(index>=0)unit.parts[index]=alias;
+        }
         // Section citations such as (§15(א)) read left-to-right inside Hebrew law text; isolated inside their units.
         if(id==='law'){await HazzardLoadScript('js/law-cards.js');if(stale())return;HazzardLawCards.isolateLocators(host.copy);}
      const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(host.cid));

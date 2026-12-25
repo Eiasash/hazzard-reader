@@ -190,13 +190,14 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   &[open] > summary::after {content:"−"}
 }
 #copy .print-note {
-  --control-hit-height:0px;
+  --control-hit-height:0px;--control-hit-width:0px;
   display:inline-block;position:relative;vertical-align:baseline;
-  inline-size:9px;block-size:1px;padding:0;border:0;background:none;
+  inline-size:7px;block-size:1px;padding:0;border:0;background:none;
   font:0/0 var(--ui);overflow:visible;cursor:pointer;
 }
+#copy .print-note-inline {margin-inline-start:-4px}
 #copy .print-note::before {
-  content:"";position:absolute;inset-inline-start:2.5px;inset-block-end:7px;
+  content:"";position:absolute;inset-inline-start:1.5px;inset-block-end:7px;
   inline-size:4px;block-size:4px;border-radius:50%;background:var(--blue);
 }
 #copy .print-note::after {content:"";position:absolute;inset:-16px -7px -4px}
@@ -319,10 +320,38 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & tr {border-block-end:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child {border-block-end:0}
   & :is(colgroup,thead):not([hidden]) {display:none}
-  &[data-key-number-grid] tr > [data-column]::before {content:none!important}
+  &[data-columns="2"] > thead:not([hidden]) {display:block}
+  &[data-columns="2"] tbody tr > [data-column]::before {content:none}
   & tr > [data-column]::before {
     display:block;content:attr(data-column);margin-bottom:6px;
     color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);overflow-wrap:normal;
+  }
+}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .reading-row-locator {
+  display:block;margin-block-start:4px;
+  font:400 var(--type-small)/1.45 var(--reading);color:var(--muted);
+}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards :is(.row-name,.row-band) > .reading-row-locator {
+  margin:5px -8px -7px;padding:4px 8px;background:var(--surface);
+  border-block-start:1px solid var(--grid-line);
+}
+/* Each wound photograph follows its description at the full field width. */
+:is(#copy,#tableViewer) table.visual-grid[data-wound-figure] {
+  display:block;inline-size:100%;
+  & :is(thead,colgroup):not([hidden]) {display:none}
+  & :is(tbody,tr) {display:block}
+  & tbody tr > :is(td,th) {
+    box-sizing:border-box;display:block;inline-size:100%;border-inline:0;
+  }
+  & tbody tr > :first-child {
+    padding:7px 8px;border-block-end:0;background:var(--table-head);color:var(--title);
+    font:700 var(--row-title-size)/var(--row-title-line) var(--reading);
+  }
+  & tbody tr > [data-empty-detail] {display:none}
+  & tbody tr > [data-column]::before {content:none}
+  & img {display:block;inline-size:100%;max-inline-size:100%;block-size:auto}
+  & .wound-photo-caption {
+    margin-block-start:5px;color:var(--muted);font:400 var(--type-small)/19px var(--reading);
   }
 }
 :is(#copy,#tableViewer,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
