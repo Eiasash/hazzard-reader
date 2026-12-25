@@ -1844,12 +1844,6 @@
       "firstSix": "The 5-item FRAIL scale fatigue resistance",
       "sha256": "07354255b62783796f72b67521414b35506a617f79212bf984d70738ab37b760"
     },
-    "flashcard/ch42-rockwood-frailty-index@58b95e67568617d95b675099eb8982b6f14572f8aed8f5f01b76916bb94d704f": {
-      "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
-      "locator": "section: Selecting candidate deficits for the Frailty Index",
-      "firstSix": "Deficits should be added until there",
-      "sha256": "e6bdaafdcd3eea952ce6abbedc645d84aa4f039e19ea06729e3de3c2a2826e61"
-    },
     "flashcard/ch42-study-recall-15@600cab493293dbf803281afb401dcbc62d4125b29dab1aec6f8842a6f1d3573a": {
       "source": "Hazzard 8e",
       "locator": "p. 627",
@@ -304810,6 +304804,240 @@
       "locator": "PDF p. 1",
       "sha256": "85af97e816ea6b0035379d87be7ab22b18b0e4a0f94ff248139d5375f5db0adf",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "flashcard/ch42-grip-and-vignettes@586fe67dd429493f87c68e83783936c80265869e3f146d04219eb1908a3b974c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Weakness Grip strength lowest 20 by",
+      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+    },
+    "flashcard/ch42-grip-and-vignettes@a7af3d11bd87f6b0982b705ee55108aa6ef4b16b33bc3a86594efe2e761cd092": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Weakness Grip strength lowest 20 by",
+      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+    },
+    "flashcard/ch42-index-before-tavi@a97f4d4ea74c56367e42ff2514c8d7da24ea108a083d0b52f6edf405382ed6f2": {
+      "source": "guidelines/PMC4515112-2012-Morley-FRAIL-scale-fulltext.json",
+      "locator": "section: Discussion",
+      "firstSix": "It is also easy to perform",
+      "sha256": "e23ac4b7cd8cdb6d19e49c7d25348bc9a062fa25b8a32681c4ac5b6fedaa8584"
+    },
+    "flashcard/ch42-index-before-tavi@d87f58890cf7eab65a6c50e6237f233a9a01340dfedc3d99970907e435ad289e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "flashcard/ch42-index-before-tavi@f5a3c990fab34b1748c592901c38f27254359a71bf36efd1e3bf76d97cd6588d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "wood et al J Am Geriatr",
+      "sha256": "a0af37d62a19b9a78e919a233fb8ea373d33b2a993b9ce7aac266e0397398155"
+    },
+    "flashcard/ch42-rockwood-frailty-index@62a569da286e0ef09b798e4217697f1387db8de126bdafcc16927459499ff177": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI in particular is the",
+      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
+    },
+    "flashcard/ch42-rockwood-frailty-index@645da52a697de72ad1ababc2b458e72f5c87a06431bfa71f782069dd70f84f44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "Therefore according to this definition it",
+      "sha256": "d0dad219ad9f94dae42d357496069e706c985f2cb90479adca7f73cc970963f3"
+    },
+    "flashcard/ch42-rockwood-frailty-index@668d2ed97be6350f866685d82004414b01cd2ddfa8e830959befb8f6c01f6cf7": {
+      "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
+      "locator": "section: Selecting candidate deficits for the Frailty Index",
+      "firstSix": "Deficits should be added until there",
+      "sha256": "e6bdaafdcd3eea952ce6abbedc645d84aa4f039e19ea06729e3de3c2a2826e61"
+    },
+    "flashcard/ch42-rockwood-frailty-index@d4ba7adbf5150d8ba72017e428477caafc0ded466038aca0ed3f3e3bdd9a52ae": {
+      "source": "guidelines/PubMed-18826625-Searle-2008-standard-procedure-frailty-index-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "These individual deficit scores were combined",
+      "sha256": "58b17d8c34838f8680cb49ea3cf89782293807dde6083b9235c92a590b5337ed"
+    },
+    "flashcard/ch42-rockwood-frailty-index@e3430a78bbfb6deba26165f4efe4209be8d196effcc107cc83e53dc4d78b7729": {
+      "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
+      "locator": "section: Selecting candidate deficits for the Frailty Index",
+      "firstSix": "Deficits should be added until there",
+      "sha256": "e6bdaafdcd3eea952ce6abbedc645d84aa4f039e19ea06729e3de3c2a2826e61"
+    },
+    "flashcard/ch42-study-recall-12@9484c1506c4d1be3a14fe10996590831408890291e32e439697d57a2d40f5f32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Finally using the Fried definition nearly",
+      "sha256": "b7df378e708fe437c9bc2f11cca4a649b3551e83d65f986486099ed4c524dfeb"
+    },
+    "flashcard/ch42-study-recall-12@954e9e4b1ab9b4066787eca5ed0f0eae0850223855071c7e8482a6002d37f446": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Among community-dwelling adults aged 65 and",
+      "sha256": "140229afd87d1a78d68cfbb561e7b113e0f7dff2e1380c279d89080a6fac76d3"
+    },
+    "flashcard/ch42-study-recall-12@a5ee1608dfc6c9ecd97c6cde79aa11ae64faf800e4badb1620283523d3764a6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Moreover prevalence of frailty increases with",
+      "sha256": "bddce93184d8d0e5ee18c8121cf0b6183323edf03ef923685fb1119f32bb16b3"
+    },
+    "flashcard/ch42-study-recall-12@e6594820567abc336905887c92784b0fee7fba3fc022d6356f386bbfefb85971": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Transitions to states of greater frailty",
+      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
+    },
+    "flashcard/ch42-study-recall-13@25c7521084691388078fc1b23ca3be6f814de5281a370fc2b9db496982de11bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01"
+    },
+    "flashcard/ch42-study-recall-13@9fb783f6817747ae6709c8568ce3f0c54c7b238d6a28565de10a45dd717cfedd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the risk of dementia",
+      "sha256": "1fc97930901aa4f6a8e40949c2e1362498b36928147e03e919fb155c59b984cf"
+    },
+    "flashcard/ch42-study-recall-1@18e16b11b23df149246bdabac7e67be9b4c934f702b6bd87d3eb5e91c82179c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Consistent with the previous experience a",
+      "sha256": "da6d6bd97e93471d4acc23074a21b7c2e296691485b591d7ed514b9afec824b3"
+    },
+    "flashcard/ch42-study-recall-1@27ba6afd8f0f9ea6a6d12d4653bb2394c861a1d7799f846a2d896d3e726407e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The published report from the conference",
+      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
+    },
+    "flashcard/ch42-study-recall-1@957ff00f3afc4240dde491227567c66cdd2bbf4cb1e87d5db53bf667556c2b3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "There was consensus that because frailty",
+      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
+    },
+    "flashcard/ch42-study-recall-2@05aa5ea84c3f12a83512cad92234781001d9324fa8cc1a09278a617cddcb5a88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "flashcard/ch42-study-recall-2@3831b9262b64287f7348afd9fa3aec3f9fc28790c2c34e09e3744ecdf3012c89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "flashcard/ch42-study-recall-2@ad828556f9ab3864a24c519a67ce5ca9c228f66d4e613346b80f217c14ff9017": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "flashcard/ch42-study-recall-3@edbd28337731eccf6b7495ac58783ed0fa5de0734b227108fa7ec196db5c5d55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Weakness Grip strength lowest 20 by",
+      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+    },
+    "flashcard/ch42-study-recall-3@f3755b76b3e0b714d238773d7d428b5895b67d4cbf079c250b097a927c77b7c0": {
+      "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
+      "locator": "section: Geriatric syndromes",
+      "firstSix": "Elderly participants who scored on 3",
+      "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f"
+    },
+    "flashcard/ch42-study-recall-4@b2edc7514b023f0444d5c7e2f81b96f433b823dc8050fde60cb63b6e5b4bd5c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Walking time/15 ft slowest 20 by",
+      "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918"
+    },
+    "flashcard/ch42-study-recall-4@f59998586f9ce3d72a381d4ad79b40db73baeb6a988063bb5854cac649c98794": {
+      "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
+      "locator": "section: Geriatric syndromes",
+      "firstSix": "Elderly participants who scored on 3",
+      "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f"
+    },
+    "flashcard/ch42-study-recall-5@56e9e32e6585937fab13d57c6a56e40228e9985d7220df6ac5e8fc8e93f0049a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Low activity kcal/wk lowest 20 males",
+      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
+    },
+    "flashcard/ch42-study-recall-5@f26d4784ddfecf6eea549c4c3b9e8397454beb909025355c0531497b8652420d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Low activity kcal/wk lowest 20 males",
+      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
+    },
+    "flashcard/ch42-study-recall-7@15ffdc6f96aef6740dbbe9b9ade5a53887a48e61dae2566447997cf8704ce245": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Using data from two population-based Canadian",
+      "sha256": "172bc0febd5aca10d5157571b76c5b90a7c150400c0a6c2fb1bec90312f95ee7"
+    },
+    "flashcard/ch42-study-recall-7@2d7f7cc5f0857fdb399822bad7355ebf965230a895aefcc3c8c6b612e353ff0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI has a strong face",
+      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
+    },
+    "flashcard/ch42-study-recall-7@451fb46cd61d034256a4116b3fb443c3b306ee8695a8a3380366bff9afa680ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI in particular is the",
+      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
+    },
+    "flashcard/ch42-study-recall-8@0160794605aff1bb9a709824168a5be51985d8371688f7557ed15187f0d9a52f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "flashcard/ch42-study-recall-8@bae263b57c22f2c8615de8cb198f88c7f5338bb15a7d2cf2ffd296324e675f1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "flashcard/ch42-study-recall-8@e5b981ff20d0f7b79bb49440e7d7dab720cc0ef3e924e3d57615e49050177cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "flashcard/ch42-study-recall-8@f1b88a51cb208f41a4336b29d31d3f5cec688beb930d10a26543262ce0d41a23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "flashcard/ch42-study-recall-9@003e783e2a80bf4162263fb3bbe2debe8cd88c3a2a01316731510e0ff14048a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 622",
+      "firstSix": "Saliba et al J Am Geriatr",
+      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
+    },
+    "flashcard/ch42-study-recall-9@72e06d9ba489a43b7910c0396809ffd29cd43b1a738f8638fda76b1dcfe5cce1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 622",
+      "firstSix": "Saliba et al J Am Geriatr",
+      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
+    },
+    "flashcard/ch42-study-recall-9@a259358d3726839e488875560db7a99f3803c8983e983f23671d228566c23d65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "flashcard/ch42-study-recall-9@b35ada29761f2e3924c467f5763b2f6dfc3a96a3d385a7ab51c310122cb8dbb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
     }
   },
   "corrections": {
@@ -308974,12 +309202,12 @@
       "issue": "numbers-n3#31/32/33/34"
     },
     "flashcard/ch42-study-recall-2": {
-      "change": "8e06e33d28019fbb290f13aaf64db29fffd35578a0326406e5c6f9f39c09f5e4",
-      "issue": "numbers-n3#35/36/37"
+      "issue": "frailty-2412/answer/ch42-study-recall-2",
+      "change": "724ae431fba1cbd38dc2718bd7ff50b2dbeee0727107713c5388720512ef7b05"
     },
     "flashcard/ch42-study-recall-7": {
-      "change": "ac55f027a9925058727cd7be73db233ecbd2b7e0117dfdd26cbc8fd1f82239c2",
-      "issue": "numbers-n3#35/36/37"
+      "issue": "frailty-2412/answer/ch42-study-recall-7",
+      "change": "2b9ff670eaeebc8e499cd90faefb535e48485923fb4955c0b85d27d6d3058fbe"
     },
     "flashcard/ch45-study-recall-1": {
       "change": "28f946eb71f177c0729ca9f287000c3698867cf128676b5bd87a50dbc50deb29",
@@ -309414,16 +309642,16 @@
       "change": "1ac69b4c19fc154f9411da44c49e84bee57a261f16726b24ce35ccf39099ba6e"
     },
     "flashcard/ch42-index-before-tavi": {
-      "issue": "r2-fc#54",
-      "change": "431db2d0701e31c9ded9a5d7dae5b05ef295c7e7d2a57a3d7da59b1ec9ac8d3f"
+      "issue": "frailty-2412/answer/ch42-index-before-tavi",
+      "change": "98b508d1c722f6d85b133113dfa51b42556a5e9f97543514c7a613e99fd63815"
     },
     "flashcard/ch42-resting-energy": {
       "issue": "r2-fc#55",
       "change": "bac0c79a0ba646836d2522bb23b366f8581d3dddb1e288731eb59210abb9127e"
     },
     "flashcard/ch42-rockwood-frailty-index": {
-      "issue": "r2-fc#139",
-      "change": "6a2087a131e6e232f4728e4cb891882e5c65d5ab1df3869a414ae5105190787b"
+      "issue": "frailty-2412/answer/ch42-rockwood-frailty-index",
+      "change": "0d5b96a1497aa171f8ecb6231c5cdbbcc48c7a844e1b358f5e8f651698b40021"
     },
     "flashcard/ch43-age-and-position-sense": {
       "issue": "r2-fc#41",
@@ -309558,8 +309786,8 @@
       "change": "2b57169548e68478ddaedda440af800502ee6cf4769301e6b9deef360f78a67e"
     },
     "flashcard/ch55-rehab-referral": {
-      "issue": "r2-fc#3/r2fix3",
-      "change": "a5b41bf75f99b8bcf3071ef8556a0a0e6c047df6f2174138c51e4d8793d282b1"
+      "issue": "frailty-2412/source/ch55-rehab-referral",
+      "change": "3614d46b52c1d3db120a38de2c058317ad4431e35ba12068c2594c0aea37cf86"
     },
     "flashcard/ch58-cam-pattern": {
       "issue": "r2-fc#13",
@@ -309594,8 +309822,8 @@
       "change": "0172515f079ff0a584671253fe888c43e94b0fc1d43a1ebd1d006345d9ab7fef"
     },
     "flashcard/ch59-clinical-staging": {
-      "issue": "r2-fc#7",
-      "change": "1e6d3583f9284d6929c1bdbfab99861b7ceff5487750d0fd7ff9d0e16c605453"
+      "issue": "frailty-2412/source/ch59-clinical-staging",
+      "change": "d6473632d47daa47a4240d2ef0333c0aaf82875b6fbc0df9e886b7fab8220237"
     },
     "flashcard/ch59-collateral-history": {
       "issue": "r2-fc#6",
@@ -309610,8 +309838,8 @@
       "change": "345f898e373ae28263af599741be46c9ebb511cce955ed6e1fbb671bcf049060"
     },
     "flashcard/ch59-hospice-criteria": {
-      "change": "d6677fe968b9cfec652e3808343524962d470a46d60ac00351e3011692525b09",
-      "issue": "fix-agy-2412/ch59-hospice-criteria"
+      "issue": "frailty-2412/source/ch59-hospice-criteria",
+      "change": "522ea702e507dd3b5b8081f8fea6251a078fe4e42854a19e1e652fb5d0d555dd"
     },
     "flashcard/ch60-lithium-thiazide": {
       "issue": "r2-fc#92",
@@ -309626,8 +309854,8 @@
       "change": "a7e77c340113d176b11955f24476091455625ad616e9a09259405977560bba73"
     },
     "flashcard/ch61-action-tremor": {
-      "issue": "r2-fc#11/r2fix3",
-      "change": "0cbb86c2a6200f1064d32e9e2bad0cf6da8b58ee996c7f59e9acbc47e5575d44"
+      "issue": "frailty-2412/source/ch61-action-tremor",
+      "change": "d6c4eaa7c5fdf90d9b44c5c54c8a361cf5bcc242e6b21431ca991c08a858c4b8"
     },
     "flashcard/ch62-acute-seizures": {
       "issue": "r2-fc#50/51",
@@ -336764,6 +336992,86 @@
     "question/pq-f6b9af67b02c2d05": {
       "change": "7f353e9af77919779f17aedd25ff57412fe6c4d0b53620e449204c79bdf27ff3",
       "issue": "Harrison-review-originals-2412"
+    },
+    "flashcard/ch22-anticoagulant-initiation": {
+      "issue": "frailty-2412/source/ch22-anticoagulant-initiation",
+      "change": "3b6d10895efa763008c23becbedd16fbaeb03aac16d32aa9c7528b2253df230a"
+    },
+    "flashcard/ch22-antipsychotic-indication": {
+      "issue": "frailty-2412/source/ch22-antipsychotic-indication",
+      "change": "4800253e066497a01af78e79c96a303cab8d7230ce919ff95e19813d9abddf58"
+    },
+    "flashcard/ch22-clonazepam-review": {
+      "issue": "frailty-2412/source/ch22-clonazepam-review",
+      "change": "a286c1e6bdabd3afaf9562b2ca70e0f20ce8aa04241f6e606a55664ea4d7ffcd"
+    },
+    "flashcard/ch22-clonidine": {
+      "issue": "frailty-2412/source/ch22-clonidine",
+      "change": "976f74364a855acbd576f3aeec593de7e795c1882e52136cc11349428e1d0635"
+    },
+    "flashcard/ch22-ppi-maintenance": {
+      "issue": "frailty-2412/source/ch22-ppi-maintenance",
+      "change": "3490fde7366bc4a5d74da32f7cbbb093d6861ae2d8594c41652235bdc31a7a58"
+    },
+    "flashcard/ch34-implant": {
+      "issue": "frailty-2412/source/ch34-implant",
+      "change": "b9ec17501f907da6a24947d4c6395db5e9596dba0dfb63f40bcd2542fc830128"
+    },
+    "flashcard/ch37-sleep-and-low-testosterone": {
+      "issue": "frailty-2412/source/ch37-sleep-and-low-testosterone",
+      "change": "79161d0a853f3ede5802fa91ad0f764f35066fc55bbf944009214a00490396e0"
+    },
+    "flashcard/ch42-grip-and-vignettes": {
+      "issue": "frailty-2412/answer/ch42-grip-and-vignettes",
+      "change": "c66f38949f131e49659f5aaf08d81dcf8de1a243700123a21e946e428959cde9"
+    },
+    "flashcard/ch42-study-recall-1": {
+      "issue": "frailty-2412/answer/ch42-study-recall-1",
+      "change": "d32cb2096a3c7dde1c7f1deb217254db4a50a93901c7a4993c3e65306637fc5f"
+    },
+    "flashcard/ch42-study-recall-12": {
+      "issue": "frailty-2412/answer/ch42-study-recall-12",
+      "change": "19dafaab511f03dd406a7a1e15d6dcc4938d55b692a42e74b507d86aa4130063"
+    },
+    "flashcard/ch42-study-recall-13": {
+      "issue": "frailty-2412/answer/ch42-study-recall-13",
+      "change": "9b68fe9104d5afb09f3584474799c8eba1ae158955f879b332f4a29780d1ed5b"
+    },
+    "flashcard/ch42-study-recall-3": {
+      "issue": "frailty-2412/answer/ch42-study-recall-3",
+      "change": "4b10f2eb8473f5f81d1e38d231fcad4e911a3a7eab2cd6fe82f7076bd47b6294"
+    },
+    "flashcard/ch42-study-recall-4": {
+      "issue": "frailty-2412/answer/ch42-study-recall-4",
+      "change": "8b929733714751324951f6bd6211e98cb6cf96529377d85753e2d8828c3df5b0"
+    },
+    "flashcard/ch42-study-recall-5": {
+      "issue": "frailty-2412/answer/ch42-study-recall-5",
+      "change": "31c86e0df283a8bcff3a1871a98487ad7687f3f907b4e85b38d3f2b6bc1cb090"
+    },
+    "flashcard/ch42-study-recall-8": {
+      "issue": "frailty-2412/answer/ch42-study-recall-8",
+      "change": "3f67367a83b05bb51b5fbe24667436fca7b7245e8a6ef05567191eec3506fd29"
+    },
+    "flashcard/ch42-study-recall-9": {
+      "issue": "frailty-2412/answer/ch42-study-recall-9",
+      "change": "bfb48798df2ea90db78fb741c711ae8a7c445e2d34584d9826fd0f8b13df7b31"
+    },
+    "flashcard/ch59-anti-amyloid-outcome": {
+      "issue": "frailty-2412/source/ch59-anti-amyloid-outcome",
+      "change": "0b5e50640c5a83dd7a21e8f6c98fbbe65912f9220af7eb3a415ca6a461cf1115"
+    },
+    "flashcard/ch59-core-markers": {
+      "issue": "frailty-2412/source/ch59-core-markers",
+      "change": "e2e9714e5e713c7fbddbfbd5da666737d12410a6a3eb374e60e393e95c860b6d"
+    },
+    "flashcard/ch59-hearing-loss": {
+      "issue": "frailty-2412/source/ch59-hearing-loss",
+      "change": "39227b7e5e92f7877f13759fd91504198a33560cfab1c866a06d5a793167ac66"
+    },
+    "flashcard/ch59-presymptomatic": {
+      "issue": "frailty-2412/source/ch59-presymptomatic",
+      "change": "fef52d187565c2c64489d56d2e4dd60714b9f4188d534fd0a70cb0ab5e0a9092"
     }
   }
 }
