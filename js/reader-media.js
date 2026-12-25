@@ -593,6 +593,17 @@ function fitCardFields(table){
   const wide=fields.filter(value=>value.offsetWidth&&
     value.parentElement.scrollWidth>value.parentElement.clientWidth+1);
   for(const value of wide)value.parentElement.dataset.wideDetail='';
+  // A field with no partner beside it takes the whole line.
+  for(const row of table.rows){
+    let open=null;
+    for(const cell of row.cells){
+      if(!cell.offsetWidth)continue;
+      const full=cell.matches('[data-wide-detail],.row-name,.row-band')||cell.colSpan>1;
+      if(full){if(open)open.dataset.wideDetail='';open=null;}
+      else open=open?null:cell;
+    }
+    if(open)open.dataset.wideDetail='';
+  }
 }
 // Measure the complete grid with ordinary word breaks before choosing the long form.
 function fitReadingGrid(table){
