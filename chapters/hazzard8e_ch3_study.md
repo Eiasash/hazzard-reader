@@ -1,14 +1,35 @@
-Study summary of Chapter 3; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 3 Study: Immunology and Inflammation
+# Immunology and Inflammation
 
 > Excluded from the IMA (Israeli Medical Association) required reading list (P005-2026). Cited in the 2020-22 past papers (Hazzard 7e, linked by chapter).
 
-## What the exams asked
+Study summary of Chapter 3; the book and the full chapter are the reference.
 
-- Which immune function declines with age? Neutrophil chemotaxis, phagocytosis, and intracellular killing decline with age, whereas baseline inflammatory cytokines and memory T-cell proportions rise ([December 2021 Q20](?chapter=3#asked-chapter)).
+## Overview of immune aging
 
-<p class="section-sources">Sources: <a href="?chapter=3#p50">Hazzard p. 50–52, 56</a></p>
+**Immune aging is not uniform suppression**
+
+- Immunosenescence combines low-grade resting inflammation with weaker responses to acute stimuli, especially new antigens rather than recall memory.
+- Hematopoietic stem-cell numbers can rise while differentiation deteriorates, shifting output toward myeloid lineages over lymphoid progenitors.
+- Aging alters neutrophils, monocytes, dendritic cells, and natural killer cells, impairing acute clearance while allowing persistent inflammation.
+- Inflammaging associates with mortality and age-related disease, though observational links do not prove causality for every mediator.
+
+**Adaptive immunity**
+
+- Antigen-receptor recombination builds diverse B-cell and T-cell repertoires, and antigen selection shapes specificity and memory.
+- Thymic involution cuts new T-cell output, leaving fewer naïve cells, repertoire contraction, and accumulated memory clones.
+- Human marrow B-cell production stays relatively preserved compared with mice, yet circulating B cells, repertoire diversity, and antibody responses decline.
+
+**Vaccines and investigational approaches**
+
+- High-dose and adjuvanted influenza vaccines boost older adults' responses; high-dose vaccine showed **24% relative efficacy** against influenza-like illness versus standard dose.
+- Recombinant zoster vaccine reduced shingles by 97% in adults aged 50 or older and by 90% in those aged 70 or older, also lowering postherpetic neuralgia.
+- Conjugating pneumococcal polysaccharide to protein enables T-cell help and memory; Dutch CAPiTA results precede widespread childhood conjugate vaccination, which reduces circulating vaccine serotypes where established.
+- Coronavirus disease 2019 disproportionately affected older adults, with heterogeneous clinical studies examining immune and inflammatory shifts.
+- Low-dose rapamycin, in the trial its analogue everolimus (RAD001)<span class="study-source-link"> (Mannick et al., 2014)</span>, enhanced older adults' influenza vaccine antibody response by **about 20%**, whereas the cited mouse experiments measured lifespan rather than vaccine response.
+
+<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a></p>
 
 ## Neutrophil recruitment and clearance
 
@@ -158,31 +179,6 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 
 <p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a></p>
 
-## Summary
-
-**Immune aging is not uniform suppression**
-
-- Immunosenescence combines low-grade resting inflammation with weaker responses to acute stimuli, especially new antigens rather than recall memory.
-- Hematopoietic stem-cell numbers can rise while differentiation deteriorates, shifting output toward myeloid lineages over lymphoid progenitors.
-- Aging alters neutrophils, monocytes, dendritic cells, and natural killer cells, impairing acute clearance while allowing persistent inflammation.
-- Inflammaging associates with mortality and age-related disease, though observational links do not prove causality for every mediator.
-
-**Adaptive immunity**
-
-- Antigen-receptor recombination builds diverse B-cell and T-cell repertoires, and antigen selection shapes specificity and memory.
-- Thymic involution cuts new T-cell output, leaving fewer naïve cells, repertoire contraction, and accumulated memory clones.
-- Human marrow B-cell production stays relatively preserved compared with mice, yet circulating B cells, repertoire diversity, and antibody responses decline.
-
-**Vaccines and investigational approaches**
-
-- High-dose and adjuvanted influenza vaccines boost older adults' responses; high-dose vaccine showed **24% relative efficacy** against influenza-like illness versus standard dose.
-- Recombinant zoster vaccine reduced shingles by 97% in adults aged 50 or older and by 90% in those aged 70 or older, also lowering postherpetic neuralgia.
-- Conjugating pneumococcal polysaccharide to protein enables T-cell help and memory; Dutch CAPiTA results precede widespread childhood conjugate vaccination, which reduces circulating vaccine serotypes where established.
-- Coronavirus disease 2019 disproportionately affected older adults, with heterogeneous clinical studies examining immune and inflammatory shifts.
-- Low-dose rapamycin, in the trial its analogue everolimus (RAD001)<span class="study-source-link"> (Mannick et al., 2014)</span>, enhanced older adults' influenza vaccine antibody response by **about 20%**, whereas the cited mouse experiments measured lifespan rather than vaccine response.
-
-<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a></p>
-
 ## Book quirks
 
 - Hazzard prints "increased mitochondrial function" on p. 50 when listing mitochondrial dysfunction as a contributor to inflammaging.
@@ -201,7 +197,7 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard pp. 47–62</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-464ec512c4048c136965e84e">Asked 1x · 2021</a></p>
 
-## Israeli context — חיסונים בגיל המבוגר
+## Israeli context
 
 <div dir="rtl" lang="he">
 <p><strong>שפעת.</strong> משרד הבריאות ממליץ להתחסן מדי שנה. הרכב החיסון מותאם לעונה וההגנה דועכת עם הזמן. ההגנה מתפתחת בתוך כשבועיים, ולכן רצוי להתחסן בתחילת המבצע בקופה, בדרך כלל בספטמבר או באוקטובר. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/flu-vaccine/">משרד הבריאות, חיסון נגד שפעת, 05.11.2026, הסעיף ״המלצות לגבי חיסון נגד מחלת השפעת״</a>.</p>
@@ -209,7 +205,11 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 <p><strong>פנאומוקוקוס.</strong> החיסון המצומד המוצג בהנחיה מגן מפני 20 זנים. הוא מומלץ מגיל 65, וכן למבוגרים צעירים יותר עם גורמי סיכון כגון דיכוי חיסוני או מחלת ריאות כרונית. אפשר לקבלו בקופת החולים לאורך השנה ללא השתתפות עצמית. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">משרד הבריאות, חיסון נגד דלקת ריאות, 19.11.2025, התקציר והסעיף ״למה כדאי להתחסן נגד פנאומוקוקוס״</a>.</p>
 </div>
 
-## Exam questions
+## Past exam questions
+
+- Which immune function declines with age? Neutrophil chemotaxis, phagocytosis, and intracellular killing decline with age, whereas baseline inflammatory cytokines and memory T-cell proportions rise ([December 2021 Q20](?chapter=3#asked-chapter)).
+
+<p class="section-sources">Sources: <a href="?chapter=3#p50">Hazzard p. 50–52, 56</a></p>
 
 Past-paper questions linked to this chapter appear in the Exam questions tab.
 
@@ -234,3 +234,5 @@ Past-paper questions linked to this chapter appear in the Exam questions tab.
 <details class="study-self-check"><summary>In a placebo-controlled trial, by how much did low-dose rapamycin enhance the antibody response to influenza vaccination in older adults?</summary>Low doses of rapamycin enhanced the antibody response by <strong>about 20%</strong>, implicating the mTOR (mechanistic target of rapamycin) pathway in vaccine response (<a href="?chapter=3#p60">p. 60</a>).</details>
 
 <details class="study-self-check"><summary>Why is the pneumococcal polysaccharide vaccine called T-independent, and what does conjugation add?</summary>The polysaccharides stimulate <strong>B cells directly</strong>, raising concern about weak T cell dependent memory. Conjugating the polysaccharide to a <strong>carrier protein</strong> (CRM197) allows presentation to T cells and a <strong>full memory response</strong> (<a href="?chapter=3#p61">p. 61</a>).</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

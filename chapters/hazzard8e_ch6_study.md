@@ -1,12 +1,12 @@
-Study summary of Chapter 6; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 6 Study: Social Determinants of Health, Health Disparities, and Health Equity
+# Social Determinants of Health, Health Disparities, and Health Equity
 
 > Excluded from the IMA (Israeli Medical Association) required reading list (P005-2026); not cited in the 2020-2026 past papers.
 
-## Summary
+Study summary of Chapter 6; the book and the full chapter are the reference.
 
-### Separate the concepts
+## Separate the concepts
 
 - Social determinants of health (SDOH) are daily life conditions across five domains. They play a role in an estimated 80% of health outcomes.
 - The five domains are economic stability, education, and health-care access and quality. They also cover neighborhood and built environment plus social and community context.
@@ -14,13 +14,13 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 - Race is a social construct, not a biological category. Structural forces and discrimination shape exposure and opportunity.
 - Intersectionality addresses overlapping identities and systems of disadvantage. Avoid treating any group as homogeneous.
 
-### History and the life course
+## History and the life course
 
 - Colonialism, slavery, segregation, and discriminatory lending create lasting health effects. View medical mistrust as trust that institutions have not earned.
 - The developmental life-course perspective emphasizes critical developmental windows. The structural view emphasizes cumulative exposures and weathering.
 - Older Indigenous, incarcerated, immigrant, and rural adults face intersecting barriers. Lesbian, gay, bisexual, and transgender plus (LGBT+) older adults do too. Assess each person individually.
 
-### Translate assessment into action
+## Translate assessment into action
 
 - Use open life-story prompts to explore daily life. Ask about education, work, income, housing, transport, food, safety, social support, and health-care access.
 - Invite discussion of discrimination and prior care. Also recognize coping strategies, strengths, and health-promoting behaviors.
@@ -30,7 +30,7 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 - Check local availability, waiting lists, and transport before referring. Confirm capacity before sending patients to community-based supports and services (CBSS).
 - Never rely on marital status alone for sensitive decisions like driving cessation. Ask whom the patient wants involved and arrange practical transport.
 
-### Applying the social ecological model to a fall
+## Applying the social ecological model to a fall
 
 A single fall can involve causes across the **five** nested levels of the Social Ecological Model. These levels span from personal habits to broad laws.
 
@@ -41,7 +41,7 @@ A single fall can involve causes across the **five** nested levels of the Social
 
 Population-level socioeconomic gaps show where structural barriers cluster. They never tell you what one person earns or wants. Ask about the patient's childhood neighborhood, past work, and current helpers. Clinics screening for transport or food needs must partner with CBOs, document referrals, and verify whether help arrived.
 
-### Name the determinant, the unequal outcome and the aim of intervention
+## Name the determinant, the unequal outcome and the aim of intervention
 
 Social determinants of health influence an estimated **80%** of health outcomes. They act directly when air pollution triggers asthma exacerbations. They also act indirectly when chronic social and environmental stressors are linked to higher rates of respiratory and cardiovascular disease. A neighbor clearing snow protects mobility, whereas a landlord refusing step repairs creates risk.
 
@@ -55,7 +55,7 @@ Figure 6-1 groups social determinants into five distinct domains. Any domain can
 - Neighborhood and built environment
 - Social and community context
 
-### Follow a plausible pathway rather than using identity as an explanation
+## Follow a plausible pathway rather than using identity as an explanation
 
 Figure 6-2 outlines a life-course framework linking external exposures to clinical disease. Group labels at the top mark where experiences differ, not personal biology. Repeated relocation can disrupt care continuity, social ties, medications, and exercise, altering blood pressure or mood.
 
@@ -72,7 +72,7 @@ Racism operates at systemic or institutional, interpersonal, and **internalized*
 
 Among older adults of color, racism often compounds ageism. Figure 6-3 illustrates intersectionality through an older Black woman's experience. Her risk reflects interacting ageism, racism, and gender discrimination, which are not always simply additive. Ask how each patient identifies and which experiences matter most to their care.
 
-### Why history belongs in a present-day assessment
+## Why history belongs in a present-day assessment
 
 Historical policies shape present-day housing, environmental hazards, and family wealth. In one historical example, slavery, segregation, and state-sponsored lending bias blocked inherited wealth for African-American families across generations. Home equity is often the main source of family wealth. Redlining denied credit by neighborhood, while later reverse redlining steered high-cost loans to Black and Latinx neighborhoods.
 
@@ -85,7 +85,7 @@ Some patients hesitate to share sensitive history. Explain why you ask, who sees
 
 Late-life poverty remains common in Israel. In 2023, 14.8% of families headed by someone aged 65 or older were poor after transfers and taxes, rising to 19.9% among older people living alone versus 8.5% among those living with a spouse or children (Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28-3.29). Population gaps justify removing barriers and funding resources, never assuming an individual patient's income or wishes.
 
-### Developmental timing, cumulative exposure and resilience
+## Developmental timing, cumulative exposure and resilience
 
 Figure 6-4 maps exposures across infancy, childhood, early and middle adulthood, and late life. It tracks outcomes from fetal health to life expectancy. Arrows show that onset and duration vary rather than following a rigid timetable. The developmental perspective highlights **critical windows** when early adversity leaves lasting effects.
 
@@ -97,7 +97,7 @@ The structural perspective asks why housing insecurity, dangerous work, and rest
 Fetal and infant critical developmental windows: early adversity can leave lasting health effects (p. 100–101) -> Childhood and adulthood: cumulative structural exposures across environmental, sociocultural, behavioral, and biological domains (p. 97, 100–101) -> Weathering and chronic stress accumulation: disproportionate chronic disease burden across groups (p. 100) -> Late-life care: assess both cumulative barriers and protective coping strengths without treating race as biology (p. 98, 101–102)
 ```
 
-### Population-specific barriers require individual questions
+## Population-specific barriers require individual questions
 
 Indigenous older adults face displacement and uneven care alongside strong cultural resources. Immigrant subpopulations are highly diverse, so avoid broad Latinx or Asian generalizations. Clarify each patient's preferred language, disrupted support networks, and legal eligibility.
 
@@ -109,7 +109,7 @@ LGBT+ older adults more often live single, childless, and economically vulnerabl
 
 Among incarcerated people, **age 50** often marks older age. Imprisonment can accelerate aging by 10 to 15 years. After release, patients may need mental health care, accessible housing, or nursing-home support despite major benefit and admission barriers. Transition plans must confirm actual placement rather than counting an eligible referral as success.
 
-### Use a life story to choose one useful action
+## Use a life story to choose one useful action
 
 Table 6-1 pairs open life-story questions with social domains. Asking about a usual day or stopped activities may reveal practical barriers better than a structured screening template. Common barriers include a cancelled bus route, steep stairs, caregiver fatigue, and unaffordable medications. Separate a positive screen from what the patient prioritizes and accepts, using more than one visit when needed.
 
@@ -123,7 +123,7 @@ A brief chart note like "lives with family" hides real caregiving roles. The pat
 | Do not withhold treatment | Never skip standard therapy due to SDOH complexity; discuss preferences and arrange tailored support |
 | Do not commit attribution error | Never blame symptoms solely on identity or background, which drives invasive questioning or inappropriate escalation |
 
-### What changes at the level of a team or an organization
+## What changes at the level of a team or an organization
 
 Clinicians can immediately adapt communication, arrange interpreters, and ask permission before involving relatives. Durable system change requires broader organizational investment.
 
@@ -144,7 +144,7 @@ yes: Match patient priorities with vetted community-based services or integrated
 no: Document protective coping strengths and revisit social context as health or support needs change (p. 102)
 ```
 
-### Community-based services: match the service to the actual bottleneck
+## Community-based services: match the service to the actual bottleneck
 
 In Israel, about 201,200 people aged 65 or older were registered with social welfare services in 2025 (Central Bureau of Statistics (CBS) release 344/2026). Community-based supports and services address educational, wellness, nutrition, counseling, financial, safety, and housing needs.
 
@@ -161,7 +161,7 @@ Effective CBSS use reduces skipped meals, improves nutrition and social contact,
 
 Match the service to the household's real constraint, such as work-hour respite versus home repair. A directory listing confirms that a program exists, not that a slot is open or affordable.
 
-### The driving case: address safety and preserve the relationship needed to make it possible
+## The driving case: address safety and preserve the relationship needed to make it possible
 
 A **75-year-old** African-American veteran named Marshall visits a memory clinic. He has visuospatial and short-term memory impairment plus recent minor collisions. Seeing "married" in the chart, the clinician assumed his wife should be called.
 
@@ -171,7 +171,7 @@ Only afterward did the team meet his male partner and learn Marshall always iden
 
 <p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29; Central Bureau of Statistics press release 344/2026</p>
 
-## Exam traps
+## Social-determinants assessment pitfalls
 
 - A population difference requires investigating social, environmental, and structural pathways before assuming causation.
 - Never assume social identity from appearance or chart entries, withhold treatment due to SDOH barriers, or commit attribution error by blaming illness on identity.
@@ -200,62 +200,94 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 ## Test yourself
 
-**1. Which domains belong to the social-determinants framework?**
+<details class="study-self-check" data-check-key="6s:1"><summary>Which domains belong to the social-determinants framework?</summary>
 
-<details><summary>Answer</summary>Economic stability, education, health care, neighborhood and built environment, and the social or community context. (pp. 95–96)</details>
+Economic stability, education, health care, neighborhood and built environment, and the social or community context. (pp. 95–96)
 
-**2. What is a health disparity?**
+</details>
 
-<details><summary>Answer</summary>A difference in health outcomes arising from unjust or inequitable conditions, particularly those affecting disadvantaged populations. (pp. 97–98)</details>
+<details class="study-self-check" data-check-key="6s:2"><summary>What is a health disparity?</summary>
 
-**3. What does pursuing health equity require beyond describing a difference?**
+A difference in health outcomes arising from unjust or inequitable conditions, particularly those affecting disadvantaged populations. (pp. 97–98)
 
-<details><summary>Answer</summary>Identifying and addressing barriers to optimal health, with attention to people historically excluded from opportunities and resources. (p. 98)</details>
+</details>
 
-**4. How can a housing hazard involve more than one level of influence?**
+<details class="study-self-check" data-check-key="6s:3"><summary>What does pursuing health equity require beyond describing a difference?</summary>
 
-<details><summary>Answer</summary>An individual may see the risk while a lease limits modifications, local affordable options are scarce and public policy shapes housing access. (pp. 96–97)</details>
+Identifying and addressing barriers to optimal health, with attention to people historically excluded from opportunities and resources. (p. 98)
 
-**5. Why should race not be used as the biological mechanism for a disparity?**
+</details>
 
-<details><summary>Answer</summary>It is a social construct. Racism and unequal exposure to resources, hazards or treatment can affect health through identifiable pathways. (pp. 97–99)</details>
+<details class="study-self-check" data-check-key="6s:4"><summary>How can a housing hazard involve more than one level of influence?</summary>
 
-**6. What does intersectionality add to an assessment?**
+An individual may see the risk while a lease limits modifications, local affordable options are scarce and public policy shapes housing access. (pp. 96–97)
 
-<details><summary>Answer</summary>It asks how interacting identities and systems of disadvantage shape this individual's experience, beyond any one group label. (pp. 98, 100)</details>
+</details>
 
-**7. How could historical mortgage discrimination affect health decades later?**
+<details class="study-self-check" data-check-key="6s:5"><summary>Why should race not be used as the biological mechanism for a disparity?</summary>
 
-<details><summary>Answer</summary>Restrictions on credit and homeownership shaped where people could live, accumulated household wealth and access to neighborhood opportunities. (p. 99)</details>
+It is a social construct. Racism and unequal exposure to resources, hazards or treatment can affect health through identifiable pathways. (pp. 97–99)
 
-**8. How does the weathering hypothesis complement a critical-period explanation?**
+</details>
 
-<details><summary>Answer</summary>Weathering emphasizes chronic, accumulated exposure to structural disadvantage. The developmental view emphasizes timing during critical periods or developmental windows (such as fetal and infant stages). (p. 100)</details>
+<details class="study-self-check" data-check-key="6s:6"><summary>What does intersectionality add to an assessment?</summary>
 
-**9. How can an open-ended life story reveal a current health barrier?**
+It asks how interacting identities and systems of disadvantage shape this individual's experience, beyond any one group label. (pp. 98, 100)
 
-<details><summary>Answer</summary>Asking about past work, home, community and relationships can reveal financial constraints, unsafe conditions or sources of support that a checklist misses. (pp. 101–103)</details>
+</details>
 
-**10. Why might assessment reasonably take several visits?**
+<details class="study-self-check" data-check-key="6s:7"><summary>How could historical mortgage discrimination affect health decades later?</summary>
 
-<details><summary>Answer</summary>Sensitive experiences may need trust and time. Spreading the discussion can reduce burden and allow the person to choose what to disclose. (p. 102)</details>
+Restrictions on credit and homeownership shaped where people could live, accumulated household wealth and access to neighborhood opportunities. (p. 99)
 
-**11. What else should be elicited alongside discrimination and health risks?**
+</details>
 
-<details><summary>Answer</summary>Coping strategies, health-promoting behavior, strengths and the people or communities that support the patient. (p. 102)</details>
+<details class="study-self-check" data-check-key="6s:8"><summary>How does the weathering hypothesis complement a critical-period explanation?</summary>
 
-**12. How should the clinician establish who belongs in a conversation about care?**
+Weathering emphasizes chronic, accumulated exposure to structural disadvantage. The developmental view emphasizes timing during critical periods or developmental windows (such as fetal and infant stages). (p. 100)
 
-<details><summary>Answer</summary>Ask whom the patient wants included and how they describe those relationships, using the patient's language and chosen form of address. (pp. 102–103)</details>
+</details>
 
-**13. Why is a positive social-needs screen only the beginning of a referral?**
+<details class="study-self-check" data-check-key="6s:9"><summary>How can an open-ended life story reveal a current health barrier?</summary>
 
-<details><summary>Answer</summary>The service must exist, be accessible and fit the need. Establish a contact, document the plan and follow up on what happened. (pp. 103–104)</details>
+Asking about past work, home, community and relationships can reveal financial constraints, unsafe conditions or sources of support that a checklist misses. (pp. 101–103)
 
-**14. When advising someone to stop driving, what communication and practical steps matter most?**
+</details>
 
-<details><summary>Answer</summary>Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (pp. 104–105)</details>
+<details class="study-self-check" data-check-key="6s:10"><summary>Why might assessment reasonably take several visits?</summary>
 
-**15. Give an organizational intervention that a single bedside referral cannot accomplish.**
+Sensitive experiences may need trust and time. Spreading the discussion can reduce burden and allow the person to choose what to disclose. (p. 102)
 
-<details><summary>Answer</summary>Build partnerships between clinical and community services, set up a system for follow-up, or change workforce and funding practices that affect access across a population. (pp. 102–103)</details>
+</details>
+
+<details class="study-self-check" data-check-key="6s:11"><summary>What else should be elicited alongside discrimination and health risks?</summary>
+
+Coping strategies, health-promoting behavior, strengths and the people or communities that support the patient. (p. 102)
+
+</details>
+
+<details class="study-self-check" data-check-key="6s:12"><summary>How should the clinician establish who belongs in a conversation about care?</summary>
+
+Ask whom the patient wants included and how they describe those relationships, using the patient's language and chosen form of address. (pp. 102–103)
+
+</details>
+
+<details class="study-self-check" data-check-key="6s:13"><summary>Why is a positive social-needs screen only the beginning of a referral?</summary>
+
+The service must exist, be accessible and fit the need. Establish a contact, document the plan and follow up on what happened. (pp. 103–104)
+
+</details>
+
+<details class="study-self-check" data-check-key="6s:14"><summary>When advising someone to stop driving, what communication and practical steps matter most?</summary>
+
+Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (pp. 104–105)
+
+</details>
+
+<details class="study-self-check" data-check-key="6s:15"><summary>Give an organizational intervention that a single bedside referral cannot accomplish.</summary>
+
+Build partnerships between clinical and community services, set up a system for follow-up, or change workforce and funding practices that affect access across a population. (pp. 102–103)
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

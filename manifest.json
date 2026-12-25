@@ -1666,7 +1666,8 @@
       "file": "hazzard8e_ch54_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/54s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/54s.json"
     },
     {
       "number": "41",

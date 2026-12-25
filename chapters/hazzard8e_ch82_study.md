@@ -472,11 +472,11 @@ Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains 
 | ניטור והגנה כלייתית בסוכרת (2025) | תיעוד eGFR ב־**90.3%**, חלבון בשתן **74.3%**, פגיעה כלייתית **33.0%** | **75.4%** מהסוכרתיים (18–84) עם פגיעה כלייתית מטופלים ב־SGLT-2i ו/או GLP-1RA (QICH 2026, שקפים 37–39) |
 | איזון LDL במחלת כליות כרונית (2025) | **43.1%** | מדד חדש בחולי CKD בני 35–74 בקהילה (QICH 2026, שקף 103) |
 
-**Older-adult dialysis demographics and vascular access in Israel.** More than half of Israel's maintenance hemodialysis population is older than **68 years**.
+**דמוגרפיה של מטופלי דיאליזה מבוגרים וגישה וסקולרית בישראל.** למעלה ממחצית מאוכלוסיית מטופלי ההמודיאליזה הכרונית בישראל מבוגרים מגיל **68 שנים**.
 
 In an Israeli single-center analysis of **612** vascular accesses (196 in patients >75 years, mean age 80.5 ± 4.3), advanced age did **not** independently increase primary access failure (`OR 1.5`, `p = 0.648`), whereas a radiocephalic arteriovenous fistula site carried a higher primary failure risk (`OR 3.5`), and **8%** of patients aged >75 died before their access was used — underscoring individualized access planning ([J Vasc Access, 2024](https://pubmed.ncbi.nlm.nih.gov/35791072/)).
 
-For Israeli dialysis facility nutrition audits and end-of-life cyclic-treatment rules under the Dying Patient Law, see [Ch 83 Israeli context](?chapter=83s#israeli-context).
+לסקרי תזונה במכוני הדיאליזה בישראל ולכללי אי־חידוש טיפול מחזורי בסוף החיים לפי חוק החולה הנוטה למות, ראו <span class="study-source-link">[פרק 83 — הקשר ישראלי](?chapter=83s#israeli-context)</span>.
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/reports/dialysis-in-israel-2024/he/files_publications_units_ICDC_dialysisinisrael2024.pdf">משרד הבריאות (מלב״ם), דו״ח מטופלי דיאליזה והשתלות כליה בישראל 2024 (2025), עמ׳ 5–6, 15</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקפים 37–39, 103</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access 2024 (PMID:35791072)</a></p>
 

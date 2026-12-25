@@ -315778,6 +315778,186 @@
       "locator": "PDF p. 136",
       "firstSix": "134 בני65 בישר אל 2025 בבחינת",
       "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "study/14s/sentence/537c43c785b869233f72@537c43c785b869233f725100db1ba3035a763b5a04abf284a3409ffd3c132996": {
+      "source": "guidelines/MoH-me-health-2026-geriatric-consultation-comprehensive-geriatric-assessment-triggers-page-18.12.2023-Hebrew.html",
+      "locator": "section: הערכה גריאטרית מקיפה",
+      "firstSix": "שירות זה ניתן במרפאה להערכה גריאטרית",
+      "sha256": "1c35881820465b2200177d1fb59410406482ae664f745df81742ed44b845e6ea"
+    },
+    "study/14s/sentence/8c15ae8e2d1f3946c9c1@8c15ae8e2d1f3946c9c1b7891ab9f13e92aa80cc1f4483e58090f9abf36e462d": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.3.2 פ צעJלחץJ פצעיםJבדרגהJ3-4 J",
+      "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4"
+    },
+    "study/14s/sentence/ab0bf2b37b650c0fbbab@ab0bf2b37b650c0fbbab58293f1c4cb223a378a0e57e619589482e181358d2c4": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JכלJמטופלJעםJפוטנציאלJשיקום J כפיJשנקבעJבחוזריJמינהלJרפואה",
+      "sha256": "a98b8fc00750e09463db7687a041cb3f73323703bc979824d9787809a1257633"
+    },
+    "study/14s/sentence/cbd3ee77dfe86f836db8@cbd3ee77dfe86f836db8acb50b890ba15d3f3b413896d20030a046bc6d87d8e6": {
+      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "על המוסדות להיערך לאספקת השירותים על",
+      "sha256": "c47f4f89fffa2ee1adc8d7b2c5de4afdb7751f7545558bd1a472d614249ae23d"
+    },
+    "study/14s/sentence/e870a215a8ed2c761978@e870a215a8ed2c761978ec52372a18b9ccb07ca2401f6a358ac58f7f94add146": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ 7.4 שירותיםJרפואייםJבמחלקהJלסיעודJמורכב 7.4.1 נוכחותJשלJרופאJביתJJכלJJשעותJהיממה כוללJתורנותJערבJולילה",
+      "sha256": "db448cbc3090a45060f2c8622b60a09d34d3dd5490a46cc7c84bb4289b0336fb"
+    },
+    "study/19s/sentence/872a95347e5ca42a0dfe@872a95347e5ca42a0dfec5951f6c0bac0a1ee51ecdae41486e8a59cb8766058d": {
+      "source": "guidelines/PubMed-39873824-abstract.xml",
+      "locator": "section: OBJECTIVE",
+      "firstSix": "Compare the content coverage of major",
+      "sha256": "6259cccda78d8e98fc403146861e7f889bdce9ddee457451324b2c898b3fd709"
+    },
+    "study/19s/sentence/b0b0eea7642857858b3f@b0b0eea7642857858b3f613dadb6334fe8c6deb733624a625639e1a58a05d398": {
+      "source": "guidelines/PubMed-39873824-abstract.xml",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "All three measure sets under-emphasize certain",
+      "sha256": "b2afb8c999a70cd7d36020721a9dba864b357586cccfae43f8a318999b69a323"
+    },
+    "study/19s/sentence/bc0e0227580710cf55c5@bc0e0227580710cf55c584054d123f606e31d1a652734380ce2b5206e0faf203": {
+      "source": "guidelines/PubMed-29724239-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Specifically most guidelines now recommend individualized",
+      "sha256": "cfd3cab5d147331fd6edd4e5a7fd22aabbeb4ed5202f4feb5e959204f0e89943"
+    },
+    "study/54s/sentence/39e30d91fecc3ba9faa2@39e30d91fecc3ba9faa207120090f47f7ef03a792cbf1fecc71ffb7c058d96c5": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
+      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
+    },
+    "study/54s/sentence/86527b5c9b533ec9582a@86527b5c9b533ec9582a4c197229d392af801af7dd7968853fed7e1961f7b295": {
+      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
+      "locator": "section: טיפים לשילוב פעילות גופנית בשגרה היומית",
+      "firstSix": "פעילות גופנית סדירה היא אחד הדברים",
+      "sha256": "5231ca293de366e584367875d423ab99b0b2584ebece75178fedb502153fb9b9"
+    },
+    "study/54s/sentence/c2e723ba4246ea2a05d8@c2e723ba4246ea2a05d8bf8d21facd4125ca2627c5f48c2dea8446af75c0880c": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
+      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
+    },
+    "study/54s/sentence/eaae6f5cb42a40732515@eaae6f5cb42a40732515c284376b1f1429aa6deb52e472e29ef93026edd389f6": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שכיחות יתר לחץ 100 היו מעל",
+      "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
+    },
+    "study/72s/sentence/28ecbc4a9a9b9b1f5b27@28ecbc4a9a9b9b1f5b271ad61851225964b4d92d6dc60714006484e1b6e0382e": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "We offer three criteria functional ability",
+      "sha256": "bd9f38e724010963db2e25b7110aed028137c6b68bc7badb069adb06968f4614"
+    },
+    "study/72s/sentence/2b125748a18c3b78ee40@2b125748a18c3b78ee404c1c3d9c1bfc5217ac40425a54dc583cabd99cc7b831": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In the committee's view however in",
+      "sha256": "dcd026e3ab6190cf6b6c4a258bfe943fda71baaf968dc7b03b6773d8188806b2"
+    },
+    "study/72s/sentence/33026d4df194631c67e0@33026d4df194631c67e0083c692f8b2530c610a2c6814ef73c90b889157cc4eb": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "4",
+      "sha256": "23f663630e2f28250c09d7a0c370f55eebf635772f9ce27e46797ab8ef297f4b"
+    },
+    "study/72s/sentence/390ce7053714ecfb44d9@390ce7053714ecfb44d994f0adeb0370ca5a3e1c332f62a843ab22082557cfc5": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "General triage principles soft utilitarianism include",
+      "sha256": "b128d441d1f1aa694a3d42a5f7643efd4270e3f85c59e890a87bd3f27a51af17"
+    },
+    "study/72s/sentence/3c31d7a5cd8fd0327e95@3c31d7a5cd8fd0327e95eeaae8ecad65548ba9f93486d13eaecab431cc7e6a55": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Whenever possible this triage group should",
+      "sha256": "4d057e907e584eae90eeb0782c5ddce96722b309b616e40a4c4ffd1b86845b47"
+    },
+    "study/72s/sentence/3ca3467af02662cb4ed4@3ca3467af02662cb4ed4dcdab1331f7476e19aa50e19777520cb52873713602d": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This due to the fact that",
+      "sha256": "548654d60ff4a3548f01eb56e8cc1e02106ab4e2584028fd5d567842df5a4b0d"
+    },
+    "study/72s/sentence/4d1f6483c71d0c6f2f8f@4d1f6483c71d0c6f2f8ff9ad62e6406b75f482f2a7ba5ce040dcf061c46d1ecf": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Of interest is the fact that",
+      "sha256": "35452c7bae25b6151f63d6de62d8bb7c52b624a1fce0af1b9c72e60a1e0b1cf2"
+    },
+    "study/72s/sentence/6904afc74c452ffc78ab@6904afc74c452ffc78aba7d3c72ca47942362ab3f1070f79b3b612a5102d40ae": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "2",
+      "sha256": "6bc54f13bea593dc5e1c8e6b16249e669d1ce99cbeac65f2a10f36e1d86f1fd4"
+    },
+    "study/72s/sentence/6cab375ad117a1e17a3e@6cab375ad117a1e17a3ea5f1fce1d25fda01fd75b5211703a2bc0517b4ff2658": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3",
+      "sha256": "267c23695b6e8fc29bd88b9f5d1962d3d208fa9c2fafd974614e6ab3b84fa55c"
+    },
+    "study/72s/sentence/7770a1084aad8318ad2c@7770a1084aad8318ad2c758537c3b323211601c42ac704fc1ff9fcde33f8a4b9": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "study/72s/sentence/af2ff5585ed03b4fa048@af2ff5585ed03b4fa048fbda4d374b3d7b0943154ced4e89ca6bf198b60ce7cf": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "study/72s/sentence/bda1eaa996eeacc0f65f@bda1eaa996eeacc0f65f0c8fff9379303427abee016ada6df5b354519b2ce603": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אפוטרופוס אפוטרופוס לגוף בעל כשרות מי",
+      "sha256": "c991fb017d40cabe32956b43829eae359ba9d1037b81a06b83b4dd9cf8ec4a75"
+    },
+    "study/72s/sentence/c4a1b10bc1ceba1aa540@c4a1b10bc1ceba1aa5400d8d027f8483dddea3735caa1fd2b0f8a0c1e07e0b7b": {
+      "source": "law-sources-2026/amend16.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "אישור מקבל החלטות זמני יעמוד בתוקפו",
+      "sha256": "f861e7cca82b3a9fac42dbebdf59672db47e12fa1245e4b853891a5ce2078bee"
+    },
+    "study/72s/sentence/d7936ed1f3d3a355dc65@d7936ed1f3d3a355dc65d1a35514fe8b938298e2e1d259a2976c436ded857b44": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "study/72s/sentence/fea6873991a8e6f8ddf3@fea6873991a8e6f8ddf39cd97ec672fbc690c32d304e31ef68a7126f77952d46": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "If oxygen saturation measurement is not",
+      "sha256": "a16d64d60705df42cdc4ee28c563c9e078711ab2a7e7d0e23fd3f35604947169"
+    },
+    "study/82s/sentence/26d4c341ce1689a25280@26d4c341ce1689a25280170febf2276af1cfa824dad4f18609fa6323c6e3e788": {
+      "source": "guidelines/PubMed-35791072-abstract.xml",
+      "locator": "section: INTRODUCTION",
+      "firstSix": "In Israel more than half of",
+      "sha256": "a3db9449e9d10bc3cdad6721b99f3c01b76210329b58e797879d45672b7de5a4"
+    },
+    "study/82s/sentence/9465cf73cac015ed1172@9465cf73cac015ed117291ebef98fba24d23f947771e6113ae51cb16738a6b09": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+    },
+    "study/82s/sentence/b255167db74f31e33229@b255167db74f31e33229c3a0cbe20cdaf090733c642148231a5dd7732cab8205": {
+      "source": "guidelines/PubMed-35791072-abstract.xml",
+      "locator": "section: INTRODUCTION",
+      "firstSix": "The hemodialysis population is aging worldwide",
+      "sha256": "d364e91453708293665dad7d03d6b41b2fcb954214cf218c1f0413154cc0a5d5"
     }
   },
   "corrections": {
@@ -319722,8 +319902,8 @@
       "issue": "caveats-2512/s2/11s"
     },
     "study/14s": {
-      "change": "2038871bde9ded3cf1f461192f5888ff3451c06db1becd74407888853613625d",
-      "issue": "caveats-2512/s9/14s"
+      "issue": "hazzard-lastwalk-agy-2512/W03-07",
+      "change": "da69f6633c00ab10c3f5de65e76c98ddce5f1e98a933bc9e0b2c483212a18591"
     },
     "study/17s": {
       "change": "4398b4ecc7315749cd732adad9867d6d896d89baf374cb751233f500db8b4db5",
@@ -319742,8 +319922,8 @@
       "change": "99a5ea7c7c3beab22e2da9ab6f748bca9106558b0b45bf11ebc25b167220c9c0"
     },
     "study/2s": {
-      "issue": "hazzard-study#ch2",
-      "change": "80fb8ce815901ed5801847ee5b39eb976bf5fe1e03dcf759c270d433d9309975"
+      "issue": "hazzard-lastwalk-agy-2512/W03-05",
+      "change": "9b186c422234703aa25cdff608610b94b7ea99fb9703ac19704d669fe668e0f3"
     },
     "study/32s": {
       "change": "258681e37d989a9ee9f3b279009ebeeed65c33230b2992957465dc691f8c1912",
@@ -320158,8 +320338,8 @@
       "issue": "caveats-2512/s2/51s"
     },
     "study/54s": {
-      "change": "e4c8bf4fc6e55d73abf463bfc6073bbe635c36d66e51729fbd90069bab1e8644",
-      "issue": "caveats-2512/s5/54s"
+      "issue": "hazzard-lastwalk-agy-2512/W03-07",
+      "change": "4ac921fb616e26537d2aae5e47ae99a73143faf96e652537356b33382d939247"
     },
     "study/57s": {
       "change": "0b6c8c0f5456ae0a4fac860e5107e71ae6ef4a188621816466ce04adb1321644",
@@ -321086,8 +321266,8 @@
       "issue": "r2-pg4#64"
     },
     "study/19s": {
-      "issue": "hazzard-study#ch19",
-      "change": "4f0d16f664fbe3c58bea1878ffcd009586ed9ddab4b783a958fe9e327fa39148"
+      "issue": "hazzard-lastwalk-agy-2512/W03-07",
+      "change": "6fc57509fe7c2fd04c8631801c78ccb4b98c74d10494346c9c65db776a250aad"
     },
     "study/64s": {
       "change": "0fca3311c7a1416d3288553dc44a6ffa8a59514cf6d87524eb027b5a5caea226",
@@ -322202,8 +322382,8 @@
       "change": "3479ba971b2318577fdab65febe2e1dd894ccd560548842796247e11f5f12c3a"
     },
     "study/3s": {
-      "change": "fb5b04819b6b88a777841c705208362fa558e0ea5c870b69925be7bf4af97797",
-      "issue": "caveats-2512/s9/3s"
+      "issue": "hazzard-lastwalk-agy-2512/W03-05",
+      "change": "e6c26544ccf5a1f62765560556551a23a8f726caf3efaf1d2a017e4bfdc2c284"
     },
     "study/29s": {
       "change": "796f3d930d69ad44897c7ae66b8bb3662a92a9b59e4f12da8be9d915042fad92",
@@ -322214,8 +322394,8 @@
       "issue": "caveats-2512/s8/9s"
     },
     "study/72s": {
-      "change": "9789e4b07046e3503f106365e3f66d8463a5d43f25a5c1aef59a888f48bc6693",
-      "issue": "caveats-2512/s8/72s"
+      "issue": "hazzard-lastwalk-agy-2512/W03-07",
+      "change": "cac818e66f60a26aee1c0ca150c61b4d2b70b6390f6b7f4c956b44bd4bae6e59"
     },
     "question/mcq-0798a3cfc1e1166c2c6e7d8a": {
       "issue": "meaning-meaning-b14-mcq-0798a3cfc1e1166c2c6e7d8a",
@@ -341446,8 +341626,8 @@
       "change": "88e97287ae58c5383d4d83b707bd9fe7fa16b70cdde5fe9b1ddbb81ace682068"
     },
     "study/82s": {
-      "issue": "hazzard-lastwalk-agy-2512/W04-02",
-      "change": "356782641e952280b892ad267bf5cf898ee8a4aa18df0ab72005d7b39014e4bb"
+      "issue": "hazzard-lastwalk-agy-2512/W04-02-W03-07",
+      "change": "c492047cb928f459ca0bac48c281c9dfafdb4612d657401e4444b4fb0f117976"
     },
     "concept/prolonged-acetaminophen-cap-in-osteoarthritis": {
       "issue": "agystudy/concept/prolonged-acetaminophen-cap-in-osteoarthritis",
@@ -341498,8 +341678,8 @@
       "change": "a0d98d5ca13717848fa4f59ddd1d0ebc1b981af4b3e7cca3077975218463f2ee"
     },
     "study/6s": {
-      "issue": "hazzard-study#ch6",
-      "change": "77476cdfd1dbbcae91feefdafac9095426b7170884393bd3f5a832d8e8e5c2e0"
+      "issue": "hazzard-lastwalk-agy-2512/W03-05",
+      "change": "58c1c12c45164bbe74d5882d283b52ca016ee5a538a329c98478860497dac566"
     },
     "question/mcq-0005ddfe9a1a1b6a089152bb": {
       "issue": "meaning-meaning-b03-mcq-0005ddfe9a1a1b6a089152bb",
@@ -347846,8 +348026,8 @@
       "issue": "caveats-2512/s1/ch85-study-18"
     },
     "study/34s": {
-      "change": "377a9734df0d7e9cc4287a5b59008a516ffc4c695f18ad120a48b624a22da556",
-      "issue": "caveats-2512/s8/34s"
+      "issue": "hazzard-lastwalk-agy-2512/W03-05",
+      "change": "5699e6a9719684425dec1ac7cc0767c957baa6c24aa1449dff50d54c6517f12e"
     },
     "study/31s": {
       "change": "b062998159c4cd2b65b2d8ea4978ac1de0f37142ece0cc9b968d3afdb6a6b946",
@@ -347996,6 +348176,14 @@
     "question/mcq-faf7d94416a42976519cfe84": {
       "change": "42aaca464342bad98c1fab681708c814fd05b339f783efee0438c1d4613f2406",
       "issue": "leftq-agy-2512-b03-mcq-faf7d94416a42976519cfe84"
+    },
+    "study/4s": {
+      "issue": "hazzard-lastwalk-agy-2512/W03-05",
+      "change": "230cd3549389335f8189298d7b4686a3f8cd74f3afd63a14e98aae16d876d789"
+    },
+    "study/5s": {
+      "issue": "hazzard-lastwalk-agy-2512/W03-05",
+      "change": "b95d6a361eed977bd1686ae9b245928646ab52f69194a817263000d0fb750538"
     }
   }
 }
