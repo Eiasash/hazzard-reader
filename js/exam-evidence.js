@@ -1017,8 +1017,13 @@ window.HazzardEvidence = (() => {
   // passages: studyPassages by chapter ({q,p} sets); harrison: summaryPages()'s set.
   function summaryTarget(q,{chapters=[],pages=[],readPage=0,passages={},harrison=new Set(),ref=q.officialReference}={}){
     const mapped=ref?.harrisonChapters?.map(n=>'H'+n+'s').find(n=>harrison.has(n));
-    if(mapped)return '?chapter='+mapped+'&examBack=1';
     const id=window.HazzardMCQ?.currentId?.(q.id)||q.id;
+    if(mapped){
+      // The summary is Harrison 22e. Older paper page numbers and Hazzard
+      // references cannot locate a passage in it. chapterTop is the fallback.
+      const page=ref.reference?.match(/\bHarrison\s+22(?:e|nd ed\.?)\b[^;\n]*?\bpp?\.?\s*(\d+)/i)?.[1];
+      return '?chapter='+mapped+'&examBack=1&chapterTop=1&studyQ='+encodeURIComponent(id)+(page?'&studyP='+page:'')+'#study-target';
+    }
     const cites=c=>{
       const sp=passages[c];if(!sp)return false;
       if(sp.q?.has(q.id)||sp.q?.has(id))return true;

@@ -180,7 +180,7 @@ def steps(page, url):
     page.locator('.directory-start:visible').wait_for()
     assert only.get_attribute('aria-pressed')=='true'
     yield ('Find questions you haven’t answered',
-           'In Practice, tap Questions & progress. The question list is open under your score. Choose past exams, practice questions or both. You can narrow the list by topic, track or exam sitting. Tap Not answered, then Start questions. Saved and Weak spots each show a separate list.',
+           'In Practice, tap Questions & progress. The question list is open under your score. Choose past exams, practice questions or both. Open Topics to choose whole groups or individual chapters. Tap Done. You can also filter by track or exam sitting. Tap Not answered, then Start questions. Saved and Weak spots each show a separate list.',
            HEIGHT, [only, control('.directory-start')])
 
     go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
@@ -273,7 +273,7 @@ def steps(page, url):
     page.locator('#chapterResults .search-source').first.wait_for()
     page.wait_for_function("()=>{const s=document.querySelector('#chapterSearchStatus');return !s.hidden&&s.textContent.includes('matches')&&!s.textContent.includes('Searching')}")
     yield ('Search the reader',
-           'Open Chapters and enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open its passage in the tab shown. Use the filters to search in the book, summaries, questions or tables.',
+           'Chapters lists chapters by number or by Exam yield. Exam yield counts past questions in your track, even with Practice on. To search, enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open its passage in the tab shown. Use the filters to search in the book, summaries, questions or tables.',
            420, [control('#chapterSearch')])
 
     go('?chapter=43s&focus=revision')

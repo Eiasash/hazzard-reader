@@ -184,7 +184,7 @@
       search={input,box,length};
       search.timer=setTimeout(safe(()=>{
         search.waited=true;
-        if(box==='Topics')matches(input,input.closest('dialog')?.querySelector('.directory-topic-list label:not([hidden])')?1:0);
+        if(box==='Topics')matches(input,input.closest('dialog')?.querySelector('.directory-topic-list .topic-row:not([hidden])')?1:0);
         else if(box==='Harrison')matches(input,input.closest('dialog')?.querySelector('.review-chapter')?1:0);
         else if(box==='Medicines')matches(input,one('.drug-entry')?1:0);
         else if(box==='Page')matches(input,window.CSS?.highlights?.get('page-find')?.size??null);
@@ -383,7 +383,7 @@
     ['.finish-actions a','result link'],['.result-details a,.sim-result-chapter a','review chapter'],
     ['.question-navigator .directory-question','select from list'],['.directory-question','open question'],
     ['.directory-start','start questions'],['[data-directory-back]','return to questions'],['.directory-topic-line','topics'],
-    ['.directory-topic-actions button:first-child','all topics'],['.directory-topic-actions button:last-child','accept topics'],
+    ['.directory-topic-actions [data-all]','all topics'],['.directory-topic-actions button:last-child','accept topics'],
     ['.directory-topic-actions button','no topics'],['.directory-topic-list input','select topic'],['.directory-control','sitting filter'],
     ['.topic-performance-row','topic performance'],['.all-topics','all topics list'],['[data-card-passage]','card passage'],
     ...byControl('kind',{past:'past exams',practice:'practice questions',drug:'medicine filter',class:'medicine classes'}),
@@ -404,7 +404,7 @@
     ['.practice-grid a[href*="drugs"]','medicines'],['[data-letter]','medicine letter'],['.drug-entry>summary','open medicine'],
     ['[data-drug-page-art]','medicine picture'],['.drug-entry a','medicine reference'],
     ...byControl('order',{recent:'recent order',chapter:'group by chapter',number:'chapter order',yield:'exam yield',
-      weak:'most marks lost',all:'all cards',due:'due cards'}),
+      all:'all cards',due:'due cards'}),
     ['[data-flash-grade=again]','card again'],['[data-flash-grade=know]','card known'],['[data-flash-next=new]','more new cards'],
     ['[data-flash-next]','repeat cards'],['#flashcardReveal','reveal card'],['#flashcardUndoBtn','undo card'],
     ['#flashcardContext','card context'],['.flashcard-sources a','card source'],['#dailyMemoryHook button','finish today'],

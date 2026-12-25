@@ -943,6 +943,13 @@ window.HazzardStudyPage = (() => {
         if(el.matches('.reading-asked')){
           const title=el.closest('.reading-table-frame')?.querySelector('details.reading-table > summary');
           if(title)return title;
+          // Harrison places its Asked link after the section it teaches.
+          // Start at that section, not at the link below its last paragraph.
+          if(/^H\d+s$/.test(copy.dataset.chapterId)){
+            let block=el.closest('p');
+            while(block&&!block.matches('h2,h3'))block=block.previousElementSibling;
+            if(block)return block;
+          }
         }
         // Authored stand-alone markers prefix their teaching block. Markdown
         // wraps the marker in an empty paragraph, which has no visible line.

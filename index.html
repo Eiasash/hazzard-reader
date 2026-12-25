@@ -254,7 +254,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1015" integrity="sha256-zGe8PxGZcNMc1KpWnSf9dX2PRt8QTDu+lPUbBQlfSo4= sha256-SDkiCBj+zwXPt0b1U0i6irRmM1RxZr51JZbx8UKJZqw="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1016" integrity="sha256-WFkHyGE51HPWsVX7zerQZYTvT1s4I/25EY8RpnAtjkE= sha256-5IlOpw+eLz54cG9kc2ywMt+J3WsJhny4ewwFE4QYQG4="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -649,7 +649,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #appTabs{--fs:inherit;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding-inline:2px}
 #appTabs button,#appTabs [data-tab="tools"]{position:relative;gap:2px;padding:2px 0;font:600 var(--type-label)/1.2 var(--ui);white-space:nowrap;letter-spacing:0}
 #appTabs button>span{overflow:visible;text-overflow:clip}
-#library[data-searching] :is(#chapterRows,.chapter-sort-field,#chapterPool,#chapterSortStatus){display:none!important}
+#library[data-searching] :is(#chapterRows,.chapter-sort-field,#chapterPool){display:none!important}
 
 
 .reading-copy h2.callout-heading{font-family:inherit;font-size:1em;font-weight:600;line-height:inherit;margin:1.33em 0;text-wrap:wrap}
@@ -752,8 +752,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
       <button type="button" data-search-in="question" aria-pressed="false">Questions</button>
       <button type="button" data-search-in="table" aria-pressed="false">Tables</button>
     </div>
-    <div class="chapter-sort-field choice-chips" id="chapterSortChoices" role="group" aria-label="Chapter order"><button type="button" data-order="number" aria-pressed="true">Chapter number</button><button type="button" data-order="yield" aria-pressed="false">Exam yield</button><button type="button" data-order="weak" aria-pressed="false">Most marks lost</button></div>
-    <p id="chapterSortStatus" role="status" hidden></p>
+    <div class="chapter-sort-field choice-chips" id="chapterSortChoices" role="group" aria-label="Chapter order"><button type="button" data-order="number" aria-pressed="true">Chapter number</button><button type="button" data-order="yield" aria-pressed="false">Exam yield</button></div>
   </div>
   <p id="chapterSearchStatus" class="meta" role="status" hidden></p>
   <div id="chapterResults"></div>
@@ -803,7 +802,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <form class="settings-exam-date" novalidate><span class="exam-date-calendar"><input id="examDatePicker" type="date" tabindex="-1" aria-hidden="true"><button type="button" id="examDatePick" aria-label="Choose the exam date on a calendar" title="Choose on a calendar"></button></span><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1015</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1016</small></section>
 
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section class="sheet-list" data-pane="contents" data-title="Sections" hidden><ul class="rows"></ul></section><section data-pane="practice" data-title="Practice" hidden>

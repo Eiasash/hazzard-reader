@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1016",
+      "date": "2026-12-25",
+      "changes": [
+        "Choose a whole part of Hazzard, required Harrison chapters or individual topics in Questions & progress.",
+        "Exam yield ranks chapters by past questions in your track, even when you include practice.",
+        "From a past question, open the section of the Harrison summary where it was asked."
+      ]
+    },
+    {
       "version": "v1015",
       "date": "2026-12-25",
       "changes": [

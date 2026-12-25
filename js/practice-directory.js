@@ -269,6 +269,10 @@ window.HazzardPracticeDirectory = (() => {
       context.collections.israeliLawEthics?.ids,context.collections.suppliedArticles?.ids);
     for(const q of context.catalog){
       if(!harrisonFiled(q)||q.retired||HazzardMCQ.retired(q.id))continue;
+      if(requiredHarrison.has(q.chapter)){
+        if(!map.has(q.chapter))map.set(q.chapter,new Set());
+        map.get(q.chapter).add(q.id);
+      }
       // A section of the review book is an exact set. A text search for
       // Cardiovascular also finds cases from the other six sections.
       if(q.source==='harrison-rq'){
@@ -379,111 +383,189 @@ window.HazzardPracticeDirectory = (() => {
     byChapter.onclick=()=>switchTo(true);
     switchTo(false);
   }
+  // First chapters of the five printed parts (8e, pp. 1, 107, 573, 1043, 1113).
+  const parts=[
+    [1,'I · Principles of Gerontology'],[7,'II · Principles of Geriatrics'],
+    [39,'III · Geriatric Conditions'],[67,'IV · Principles of Palliative Medicine and Ethics'],
+    [73,'V · Organ Systems and Diseases']
+  ];
+  // The assignment is a chapter, independent of the broader Harrison topic tags.
+  const requiredHarrison=new Set([26,382,387,433,436,437,438,439,458,459].map(n=>'ima-harrison-22e-ch'+n));
   function topicOptions(toc,members){
-    const reviews=reviewSections(members).map(([key,ids])=>['ch:'+key,ids.title]);
-    const harrison=[...members||[]].filter(([key])=>/^h\d+$/.test(key)).map(([key,ids])=>['ch:'+key,ids.title])
-      .sort((a,b)=>a[1].localeCompare(b[1]));
+    const row=(key,name,number='')=>({id:'ch:'+key,name,number});
+    const book=parts.map(([,name])=>({name:'Hazzard '+name,rows:[]}));
+    const outside=[],titles=new Map();
+    for(const {chapter,title} of toc){
+      const item=row(chapter,title,chapter);
+      titles.set(HazzardSearchTerms.normalize(title),members.get(chapter));
+      if(HazzardElectiveChapters.has(chapter))outside.push(item);
+      else book[parts.findLastIndex(([start])=>Number(chapter)>=start)].rows.push(item);
+    }
+    const required=[...requiredHarrison].map(key=>{
+      const {name,number}=HazzardChapterLabel.harrison(key);
+      return row(key,name,number);
+    });
+    const other=[];
+    for(const [key,ids] of members){
+      if(!/^h\d+$/.test(key))continue;
+      const name=ids.title.replace(/^Harrison · /,''),chapter=titles.get(HazzardSearchTerms.normalize(name));
+      // Keep the old membership for a saved filter even when its row is redundant.
+      if(chapter&&[...ids].every(id=>chapter.has(id)))continue;
+      other.push(row(key,name));
+    }
+    const reviews=reviewSections(members).filter(([,ids])=>ids.section!=='All questions');
     return [
-      ...toc.map(c=>['ch:'+c.chapter,HazzardChapterLabel(c.chapter,c.title)]),
-      ['ch:law','Israeli law'],['ch:articles','Required articles'],...reviews,...harrison
+      {name:'Law and articles',rows:[row('law','Israeli law'),row('articles','Required articles')]},
+      ...book,
+      {name:'Harrison · Required for everyone',rows:required},
+      {name:'Harrison · Basic track',rows:other.sort((a,b)=>a.name.localeCompare(b.name))},
+      {name:'Harrison review',all:'ch:review-all-questions',rows:reviews.map(([key,ids])=>row(key,ids.section))},
+      {name:'Not in the 2026 syllabus',rows:outside}
     ];
   }
-  // Chapter study sets can also include Harrison reviews, official questions
-  // taught in a second chapter, or required reading filed under another source.
-  function topicBreakdown(chapter,rows){
-    let own=0,harrison=0;
-    for(const q of rows){
-      if(String(q.chapter)===chapter)own++;
-      else if(harrisonFiled(q))harrison++;
-    }
-    if(own===rows.length||chapter.startsWith('review-')||/^h\d+$/.test(chapter))return '';
-    const related=rows.length-own-harrison;
-    const source=chapter==='law'?'in law':chapter==='articles'?'in articles':'in chapter';
-    return [own&&own+' '+source,harrison&&harrison+' Harrison',related&&related+' related'].filter(Boolean).join(' · ');
-  }
   function topicPicker(topics,state,onChange,members){
-    const picker=element('div','directory-topics');
-    const trigger=element('button','directory-topic-line','Topics');trigger.type='button';
+    const button=(name,cls='')=>{
+      const b=element('button',cls,name);b.type='button';return b;
+    };
+    const picker=element('div','directory-topics'),trigger=button('Topics','directory-topic-line');
     trigger.setAttribute('aria-haspopup','dialog');
     const selection=element('span','directory-topic-selection');
     trigger.append(selection);
     const sheet=HazzardControls.sheet('Topics','directory-topic-sheet');
-    const header=element('div','directory-topic-header');
-    const find=element('input','directory-search');
-    find.type='search';find.placeholder='Find a chapter';HazzardControls.field(find);
+    sheet.dataset.expanded=true;
+    const header=element('div','directory-topic-header'),find=element('input','directory-search');
+    find.type='search';find.placeholder='Find a chapter or topic';HazzardControls.field(find);
     find.setAttribute('aria-label',find.placeholder);
-    const actions=element('div','directory-topic-actions choice-chips');
-    const all=element('button','','All'),none=element('button','','None'),done=element('button','','Done');
-    for(const button of [all,none,done])button.type='button';
-    actions.append(all,none,done);header.append(find,actions);
-    const list=element('div','directory-topic-list sheet-list');
-    const empty=element('p','directory-topic-empty','No matching topics.');empty.hidden=true;
-    const choices=topics.map(([id,name])=>{
-      const label=element('label'),checkbox=element('input'),text=element('bdi','',name),total=element('small');
-      checkbox.type='checkbox';checkbox.value=id;text.dir='auto';
-      const breakdown=element('span','sheet-detail');
-      breakdown.hidden=true;text.append(breakdown);
+    const actions=element('div','directory-topic-actions'),count=element('span');
+    count.setAttribute('role','status');
+    const all=button('All'),none=button('None'),done=button('Done');
+    all.dataset.all='';actions.append(count,all,none,done);
+    const list=element('div','directory-topic-list sheet-list'),chosen=element('div','topic-chosen');
+    const empty=element('p','directory-topic-empty','No matching topics.');
+    const close=sheet.querySelector('.sheet-close');
+    close.autofocus=true;close.before(find);
+    header.append(actions);list.append(chosen);
+    const byId=new Map();
+    function check(parent,name){
+      const input=element('input');input.type='checkbox';input.setAttribute('aria-label',name);
       const mark=element('span','sheet-check');mark.innerHTML=HazzardIcon('check');
-      label.append(checkbox,mark,text,total);
-      list.append(label);
-      // From All topics one tap chooses that topic; later taps add or remove.
-      checkbox.onchange=()=>{
-        if(!state.topics.length)return change([id]);
-        const next=checkbox.checked?[...state.topics.filter(key=>key!==NO_TOPICS),id]:state.topics.filter(key=>key!==id);
-        change(next);
-      };
-      return {label,checkbox,id,name,total,breakdown};
-    });
-    let pool,weakScope;
-    function showCounts(){
-      if(!pool)return;
-      const available=new Map(pool.map(q=>[q.id,q]));
-      for(const choice of choices){
-        const {id,total,breakdown}=choice,chapter=id.slice(3);
-        const ids=members.get(chapter)||new Set();
-        const matches=weakScope?weakScope(ids):Array.from(ids,key=>available.get(key)).filter(Boolean);
-        choice.count=matches.length;
-        total.textContent=String(choice.count);
-        breakdown.textContent=topicBreakdown(chapter,matches);
-        breakdown.hidden=!breakdown.textContent;
-      }
-      findTopics();
+      parent.append(input,mark);return input;
     }
+    const groups=topics.map(({name,rows,all})=>{
+      const section=element('div','topic-group'),head=element('div','topic-head'),tick=element('label');
+      const box=check(tick,name),fold=button(name,'topic-fold'),total=element('small'),body=element('div');
+      fold.append(total);head.append(tick,fold);section.append(head,body);list.append(section);
+      const ids=rows.map(row=>row.id),union=new Set();
+      const choices=rows.map(({id,name,number})=>{
+        const label=element('label','topic-row'),total=element('small');
+        const title=number?(id.startsWith('ch:ima-')?'Harrison ch. ':'Ch. ')+number+' · '+name:name;
+        const input=check(label,title);input.value=id;
+        if(number)label.append(element('span','topic-number',number));
+        label.append(element('bdi','',name),total);body.append(label);
+        const scope=members.get(id.slice(3))||new Set();
+        for(const key of scope)union.add(key);
+        input.onchange=()=>toggle([id],input.checked);
+        const search=HazzardSearchTerms.normalize(title);
+        const choice={id,title,number,search,label,input,total,scope};
+        byId.set(id,choice);return choice;
+      });
+      const group={name,section,box,fold,body,total,choices,ids,union,all,open:false};
+      box.onchange=()=>toggle(ids,box.checked);
+      fold.onclick=()=>{
+        group.open=body.hidden;
+        expand(group,group.open);
+        if(group.open)list.scrollTop+=head.getBoundingClientRect().top-list.getBoundingClientRect().top;
+      };
+      return group;
+    });
+    function expand(group,open){
+      group.body.hidden=!open;group.fold.setAttribute('aria-expanded',String(open));
+    }
+    // Stored whole-book review links stay compact. Expand only when editing a section.
+    function selectedIds(){
+      const ids=new Set(state.topics);ids.delete(NO_TOPICS);
+      for(const group of groups)if(group.all&&ids.delete(group.all))for(const id of group.ids)ids.add(id);
+      return ids;
+    }
+    function toggle(keys,add){
+      const ids=selectedIds();
+      for(const key of keys){
+        if(add||!state.topics.length)ids.add(key);
+        else ids.delete(key);
+      }
+      for(const group of groups)if(group.all&&group.ids.length&&group.ids.every(id=>ids.has(id))){
+        for(const id of group.ids)ids.delete(id);
+        ids.add(group.all);
+      }
+      state.topics=ids.size?[...ids]:[NO_TOPICS];
+      refresh();onChange();
+    }
+    let pool,weakScope;
     function showPool(rows,preview){
       pool=rows;weakScope=preview;
       if(sheet.open)showCounts();
     }
-    function refresh(){
-      const allSelected=!state.topics.length;
-      const count=state.topics.length;
-      const only=topics.find(([id])=>count===1&&id===state.topics[0]);
-      const chapters=state.topics.every(id=>/^ch:\d+$/.test(id));
-      selection.textContent=allSelected?'All topics':state.topics.includes(NO_TOPICS)?'No topics':
-        only&&chapters?'Ch. '+only[0].slice(3):only?only[1]:
-        count+(chapters?' chapters':count===1?' topic':' topics');
-      for(const {checkbox,id} of choices)checkbox.checked=allSelected||state.topics.includes(id);
+    function showCounts(){
+      if(!pool)return;
+      const available=new Set(pool.map(q=>q.id));
+      const size=scope=>weakScope?weakScope(scope).length:[...scope].filter(id=>available.has(id)).length;
+      for(const group of groups){
+        group.total.textContent=size(group.union);
+        for(const row of group.choices){
+          row.count=size(row.scope);row.total.textContent=row.count;
+        }
+      }
+      const n=topicRows(pool,state.topics,members).length;
+      count.textContent=n.toLocaleString('en-GB')+(n===1?' question chosen':' questions chosen');
+      findTopics();
     }
-    function change(next){
-      state.topics=next.length===topics.length&&topics.every(([id])=>next.includes(id))?[]:next.length?next:[NO_TOPICS];
-      refresh();onChange();
+    function refresh(opening=false){
+      const implicit=!state.topics.length,ids=selectedIds(),remaining=new Set(ids);
+      const only=state.topics.length===1&&state.topics[0];
+      const title=id=>byId.get(id)?.title||members.get(id.slice(3))?.title||'Topic '+id;
+      selection.textContent=implicit?'All topics':!ids.size?'No topics':
+        only?(/^ch:\d+$/.test(only)?'Ch. '+only.slice(3):title(only)):ids.size+' topics';
+      chosen.replaceChildren();
+      function remove(name,keys){
+        const b=button(name+' ×');b.setAttribute('aria-label','Remove '+name);
+        b.onclick=()=>toggle(keys,false);chosen.append(b);
+      }
+      for(const group of groups){
+        const n=group.ids.filter(id=>ids.has(id)).length;
+        group.box.checked=implicit||n===group.ids.length;
+        group.box.indeterminate=n>0&&n<group.ids.length;
+        for(const row of group.choices)row.input.checked=implicit||ids.has(row.id);
+        if(opening)group.open=n>0;
+        if(n&&n===group.ids.length){
+          remove(group.name,group.ids);
+          for(const id of group.ids)remaining.delete(id);
+        }
+      }
+      for(const id of remaining)remove(title(id),[id]);
     }
     function findTopics(){
-      const term=HazzardSearchTerms.normalize(find.value);
-      let matches=0;
-      for(const {label,name,count,breakdown} of choices){
-        label.hidden=!count||Boolean(term)&&!HazzardSearchTerms.normalize(name+' '+breakdown.textContent).includes(term);
-        if(!label.hidden)matches++;
+      const words=HazzardSearchTerms.prepare(find.value).words;
+      let hits=0;
+      for(const group of groups){
+        const heading=HazzardSearchTerms.normalize(group.name);
+        let visible=0;
+        for(const row of group.choices){
+          row.label.hidden=!row.count||!words.every(word=>/^\d+$/.test(word)?row.number===word:
+            row.search.includes(word)||heading.includes(word));
+          if(!row.label.hidden)visible++;
+        }
+        group.section.hidden=!visible;
+        expand(group,words.length?!!visible:group.open);
+        hits+=visible;
       }
-      empty.hidden=matches>0;
+      empty.hidden=hits>0;
     }
     find.oninput=()=>{findTopics();list.scrollTop=0;};
     all.onclick=()=>{state.topics=[];refresh();onChange();};
-    none.onclick=()=>change([]);
+    none.onclick=()=>{state.topics=[NO_TOPICS];refresh();onChange();};
     done.onclick=()=>sheet.close();
     trigger.onclick=()=>{
-      find.value='';showCounts();list.scrollTop=0;
-      const first=choices.find(c=>!c.label.hidden&&c.checkbox.checked);
-      HazzardControls.show(sheet,first?.label);
+      find.value='';refresh(true);showCounts();HazzardControls.show(sheet);list.scrollTop=0;
     };
     list.append(empty);sheet.append(header,list);picker.append(trigger,sheet);
     refresh();

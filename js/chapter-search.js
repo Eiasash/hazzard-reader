@@ -1,5 +1,5 @@
 window.HazzardCreateChapterSearch=reader=>{
-  const {$,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts}=reader;
+  const {$,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts}=reader;
 let chapterSort=reader.preferredChapterSort;
 let chapterRowsBuilt=false;
 function ensureChapterRows(){
@@ -38,54 +38,46 @@ function ensureChapterRows(){
 }
 function placeChapterRows(rows){
    const normal=$('#chapterRows'),off=$('#offSyllabusRows'),group=$('#offSyllabusGroup');
-   const unrated=$('#unratedChapterRows');
    for(const row of rows){
-     row.hidden=chapterSort==='weak'&&!rankedChapterId(row.dataset.chapterRow);
      if(excludedSyllabusChapters.has(row.dataset.chapterRow))off.append(row);
      else normal.insertBefore(row,group);
    }
-   unrated?.remove();
 }
 function routeChapterSort(){
-  chapterSort=new URL(location.href).searchParams.get('chapterSort')==='weak'?'weak':reader.preferredChapterSort;
+  chapterSort=reader.preferredChapterSort;
   paintChapterSort();
 }
 function paintChapterSort(){for(const button of $$('#chapterSortChoices button'))button.setAttribute('aria-pressed',String(button.dataset.order===chapterSort));}
 async function sortChapterRows(){
   ensureChapterRows();
-  const mode=chapterSort,rows=$$('#chapterRows [data-chapter-row]');
-  // Exam yield and Most marks lost are ordered in refreshLibraryMarks.
-  if(mode!=='number')return;
+  if(chapterSort!=='number')return;
+  const rows=$$('#chapterRows [data-chapter-row]');
   rows.sort((a,b)=>chapterNumberOrder(a.dataset.chapterRow,b.dataset.chapterRow));
   placeChapterRows(rows);
-  $('#chapterSortStatus').hidden=true;
 }
 $('#chapterSortChoices').onclick=async event=>{
   const order=event.target.closest('button')?.dataset.order;
   if(!order||order===chapterSort)return;
-  chapterSort=reader.preferredChapterSort=order;const url=new URL(location.href);
+  chapterSort=reader.preferredChapterSort=order;
   paintChapterSort();
-  if(chapterSort==='weak')url.searchParams.set('chapterSort','weak');else url.searchParams.delete('chapterSort');
   try{const raw=localStorage.getItem(CHAPTER_SORT_KEY);if(raw!==null&&!['number','title','yield','recent','weak'].includes(raw))HazzardStorage.preserveUnreadable(CHAPTER_SORT_KEY,raw);HazzardStorage.setItem(CHAPTER_SORT_KEY,chapterSort);}catch{}
-  HazzardScreenResume.keep({},url);await sortChapterRows();refreshLibraryMarks();syncLibraryHeader();searchChapters();
+  await sortChapterRows();refreshLibraryMarks();syncLibraryHeader();searchChapters();
 };
 async function refreshLibraryMarks(){
   if(reader.currentView!=='library')return;
   ensureChapterRows();
   const rows=$$('#chapterRows [data-chapter-row]');
   try{
-    const [,{stats,evidence,law,articles,examShares,examShareOrder}]=await Promise.all([
+    const [,{stats,evidence,law,articles}]=await Promise.all([
       HazzardLoadScript('js/stats.js'),HazzardStudyHome.libraryStats()
     ]);
     if(reader.currentView!=='library')return;
-    const model=HazzardStats.model(stats),weak=chapterSort==='weak',ranked=chapterSort!=='number',weakItems=[],choice=HazzardStats.poolChoice();
-    $('#library').toggleAttribute('data-weakest',weak);
-    // The shared question pool's control shows with the rankings (Exam yield, Most marks lost); every count follows it.
+    const model=HazzardStats.model(stats),choice=HazzardStats.poolChoice();
     $('#chapterPool')?.remove();
-    if(ranked){const pool=HazzardStats.poolControl(stats.all,()=>refreshLibraryMarks());pool.id='chapterPool';$('#chapterSortStatus').before(pool);}
-    // Most marks lost says what it ranks, so it is not read as Progress's or Weak spots' lowest % first.
-    $('#chapterSortStatus').hidden=!weak;
-    $('#chapterSortStatus').textContent=!weak?'':model.ready?'Expected exam questions lost: exam share × your chance of a miss.':HazzardHealth.trouble.history;
+    if(chapterSort==='yield'){
+      const pool=HazzardStats.poolControl(stats.all,()=>refreshLibraryMarks());
+      pool.id='chapterPool';$('#chapterSortChoices').after(pool);
+    }
     const counted=[];
     for(const row of rows){
       const key=row.dataset.chapterRow;
@@ -93,37 +85,17 @@ async function refreshLibraryMarks(){
       const firstTry=HazzardStats.firstTry(measured);
       const status=row.querySelector('.library-status');
       const n=measured.total;
-      const accuracy=model.ready&&firstTry.enough?' · '+firstTry.label:'';
-      status.textContent=weak
-        ? measured.answered+' / '+measured.total+' answered'+accuracy
-        : [n?n+HazzardStats.poolNoun(n,choice):'',model.ready&&firstTry.enough?firstTry.label:''].filter(Boolean).join(' · ');
-      counted.push({row,id:key,total:n});
+      const counts=choice.kind==='all'?[measured.past+' past',(n-measured.past)+' practice']:[n?n+HazzardStats.poolNoun(n,choice):''];
+      status.textContent=[...counts,model.ready&&firstTry.enough?firstTry.label:''].filter(Boolean).join(' · ');
+      counted.push({row,id:key,past:measured.past});
       const ring=row.querySelector('.chapter-row-context');
       ring.style.setProperty('--chapter-progress',String(measured.total?100*measured.answered/measured.total:0));
       ring.title=measured.answered+' of '+measured.total+HazzardStats.poolNoun(2,choice)+' answered';
       const weakHere=model.ready&&firstTry.enough&&firstTry.percent<80;
       row.toggleAttribute('data-weak',weakHere);
       row.querySelector('.chapter-name').ariaDescription=weakHere?'Below 80% right first time':null;
-      row.hidden=weak&&!rankedChapterId(key);
-      if(weak&&!row.hidden)weakItems.push({row,id:key,answered:measured.answered,clean:measured.clean});
     }
-    // Exam yield: the count on each row, highest first; ties by chapter number.
-    if(chapterSort==='yield')placeChapterRows(counted.sort((a,b)=>b.total-a.total||chapterNumberOrder(a.id,b.id)).map(x=>x.row));
-    if(weak&&model.ready){
-      const shares=examShares&&Object.keys(examShares).length?examShares:manifestData.examShares;
-      const shareOrder=examShareOrder?.length?examShareOrder:manifestData.shareOrder;
-       const ordered=HazzardStats.rankChapters(weakItems,shares,shareOrder);
-       placeChapterRows(ordered.map(x=>x.row));
-       const pending=ordered.filter(x=>!x.scored&&!excludedSyllabusChapters.has(x.id));
-       if(pending.length){
-         const group=document.createElement('li'),list=document.createElement('ul'),title=document.createElement('h2');
-         group.id='unratedChapterRows';list.className='rows';
-         group.append(title,list);list.append(...pending.map(x=>x.row));
-         const count=list.childElementCount;
-         title.textContent='Fewer than '+HazzardStats.MIN_FIRST_TRY+' answers · '+count+(count===1?' chapter':' chapters');
-         $('#offSyllabusGroup').before(group);
-       }
-    }
+    if(chapterSort==='yield')placeChapterRows(counted.sort((a,b)=>b.past-a.past||chapterNumberOrder(a.id,b.id)).map(x=>x.row));
   }catch{for(const row of rows)row.querySelector('.library-status').textContent=HazzardHealth.trouble.history;}
 }
 let searchTicket=0,searchTimer,previewGroups;

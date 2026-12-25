@@ -65,8 +65,11 @@ window.HazzardStats=(()=>{
   const poolNoun=(n,choice=poolChoice())=>(choice.kind==='past'?' exam question':' question')+(n===1?'':'s');
   function chapterMeasure(ch,evidence,m,lawIds=null,articleIds=null,choice=poolChoice()){
     const chKey=/^(?:\d+|law)s$/.test(String(ch))?String(ch).slice(0,-1):String(ch);
-    const available=chapterQuestions(rankingPool(m,choice),chKey,evidence,m,lawIds,articleIds);
-    return {...m.measure(available),ids:available.map(q=>q.id)};
+    // Count the chosen track even when only practice progress is displayed.
+    const rows=chapterQuestions(rankingPool(m,{...choice,kind:choice.kind==='past'?'past':'all'}),chKey,evidence,m,lawIds,articleIds);
+    const past=rows.filter(q=>q.kind==='past').length;
+    const available=choice.kind==='practice'?rows.filter(q=>q.kind!=='past'):rows;
+    return {...m.measure(available),past,ids:available.map(q=>q.id)};
   }
   function model(data,s=snapshot()){
     const changes=new Map();for(const c of data.changes){const id=M().currentId(c.id),at=Date.parse(c.changedAt);changes.set(id,Math.max(changes.get(id)||0,at));}
@@ -275,7 +278,7 @@ window.HazzardStats=(()=>{
   }
   const rankedWeak=(data,m)=>m.ready?missedTopicRows(data,m).filter(isWeak)
     .map(row=>({...row,list:row.list.filter(M().inSyllabusMix)})).filter(row=>row.list.length):[];
-  // One rule across Chapters' Most marks lost and Cram: off-syllabus chapters last; chapters with enough answers
+  // Cram order: off-syllabus chapters last; chapters with enough answers
   // first by expected exam share lost (65% Bayesian prior); the others follow strictly
   // by their share of past exam questions (2023-26 cited pages, 2020-22 chapter label), highest first.
   function rankChapters(rows,examShares,examShareOrder){
