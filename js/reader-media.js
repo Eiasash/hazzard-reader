@@ -55,7 +55,7 @@ function tableRoute(url,key,value,state){
   if(url.searchParams.has('savedTable'))return;
   if(url.searchParams.get(key)===value){
     const parent=new URL(url);
-    parent.searchParams.delete(key);
+    parent.searchParams.delete(key);if(key==='table')parent.searchParams.delete('tableSide');
     router.ensureParent(parent);
     return;
   }
@@ -446,7 +446,7 @@ tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
 tableCaptionNames.set('HFREF','HFrEF');
 tableCaptionNames.set('PYLORI','pylori');
-for(const word of 'FLIPI MIPI PIT IPS CHD NGS HRQOL PT APTT CTE PLISSIT LUTS AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF'.split(' '))tableCaptionInitials.add(word);
+for(const word of 'AMI FLIPI MIPI PIT IPS CHD NGS HRQOL PT APTT CTE PLISSIT LUTS AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF'.split(' '))tableCaptionInitials.add(word);
 for(const word of 'Bilbao-Garay Blatchford Bosch Broca Crohn Glasgow Hispanic Huerta Lankisch Levine Lewy Marton Metalidis Rabinovitz Rockall Thompson Wernicke Bayes Hodgkin McKee'.split(' '))tableCaptionNames.set(word.toUpperCase(),word);
 for(const [old,display] of Object.entries({'APTT':'aPTT','HEP-2':'HEp-2','METS':'METs','MPH':'mph','IIA':'IIa','IIX':'IIx'}))tableCaptionNames.set(old,display);
 
@@ -780,7 +780,50 @@ function tableNumber(table){
   return printedNumber(frame?.dataset.printedObject||tableHeadings.get(table)?.caption||'');
 }
 function parallelTableLayout(table){
-  return reader.copy?._readingMaterial?.parallelTables?.[tableNumber(table)];
+  const material=reader.copy?._readingMaterial;
+  const numbered=material?.parallelTables?.[tableNumber(table)];
+  if(numbered)return numbered;
+  const headings=[...table.tHead?.rows?.[0]?.cells||[]].map(tableText);
+  return material?.namedParallelTables?.find(layout=>layout.headers.length===headings.length&&
+    layout.headers.every((label,i)=>headings[i].toLowerCase().startsWith(label.toLowerCase())));
+}
+function pairedParallelLists(table,heads,rows,layout){
+  const header=[...heads.at(-1).cells],body=table.createTBody();
+  table.dataset.parallelLists='';
+  function move(source,target){
+    for(const attr of source.attributes)if(attr.name.startsWith('data-')||attr.name==='id')target.setAttribute(attr.name,attr.value);
+    source.removeAttribute('id');target.append(...source.childNodes);
+  }
+  for(const group of layout.groups){
+    const strip=body.insertRow();strip.dataset.groupBand='';
+    const title=document.createElement('th');title.className='row-band';
+    if(group.titleColumn!==undefined)move(header[group.titleColumn],title);else{
+      title.dataset.readerMetadata='table';title.textContent=group.title;
+    }
+    renderColumnCase(title);strip.append(title);
+    const cell=body.insertRow().insertCell(),list=document.createElement('div');
+    list.className='parallel-pair-list';list.dataset.pairColumns=group.columns.length;cell.append(list);
+    const heading=document.createElement('div');heading.className='parallel-pair-heading';
+    for(const [i,column] of group.columns.entries()){
+      const label=document.createElement('strong');
+      if(group.titleColumn===column){label.dataset.readerMetadata='table';label.textContent=group.firstLabel;}
+      else move(header[column],label);
+      renderColumnCase(label);heading.append(label);
+    }
+    list.append(heading);
+    for(const original of rows){
+      const fields=group.columns.map(i=>original.cells[i]);
+      if(fields.every(c=>!tableText(c)))continue;
+      const row=document.createElement('div');row.className='parallel-pair-row';
+      for(const source of fields){
+        const field=document.createElement('div');move(source,field);row.append(field);
+      }
+      list.append(row);
+    }
+  }
+  const originals=table.tFoot||table.createTFoot();
+  for(const row of rows){row.hidden=true;originals.append(row);}
+  for(const head of heads)head.hidden=true;
 }
 function parallelColumns(table,layout){
   if(table.closest('#mcqViewport,#flashcardView,.study-numbers')||table.querySelector('[data-paired-fields]'))return;
@@ -788,6 +831,7 @@ function parallelColumns(table,layout){
   if(!bottom||bottom.cells.length<2)return;
   const allRows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
   if(!allRows.length||allRows.length>1&&!layout)return;
+  if(layout?.groups){pairedParallelLists(table,heads,allRows,layout);return;}
   const same=(a,b)=>a.toLowerCase()===b.toLowerCase();
   const boundary=layout?.before&&allRows.find(row=>same(tableText(row.cells[0]),layout.before));
   if(layout?.before&&!boundary&&!same(tableText(bottom.cells[0]),layout.firstHeading))return;
@@ -1326,6 +1370,7 @@ function mountFigure(figure){
   if(!image)return;
   const caption=figure.querySelector('figcaption');
   let title=titleOf(caption||image)||image.alt||image.getAttribute('aria-label')||'Figure';
+  title=title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2');
   const before=figure.previousElementSibling;
   const bold=before?.matches('p')&&before.querySelector(':scope > strong:only-child');
   const lead=bold&&titleOf(bold);
@@ -1342,12 +1387,13 @@ function mountFigure(figure){
       title=/^figure\s+\d/i.test(descriptive)?descriptive:bare.replace(/\.$/,'')+': '+descriptive;
     }
   }
+  title=title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2');
   const id=/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0];
   const figureNumber=(figure.id||'').match(/^book-figure-(\d+-\d+[a-z]?)/i)?.[1]||
     diagramNumber(image.alt||'')||imageBasename(image).match(/(?:figure-?)(\d+-\d+[a-z]?)(?=[_.-])/i)?.[1]||diagramNumber(title);
   if(figureNumber)figure.dataset.printedObject='figure '+figureNumber.toLowerCase();
 
-  const label=title.replace(/^(Figure\s+[\d–.-]+[a-z]?)\s*[:.—-]\s*/i,'$1: ');
+  const label=title.replace(/^(Figure\s+\d+[-–.—]\s*\d+[a-z]?)(?:\s*[:.—-]\s*|\s+(?=\S))/i,'$1: ');
   const start=id?label.indexOf(': ')+2:0;
   const split=flowTitle?-1:label.slice(start).search(/\.\s+(?=[A-Z(])/);
   const heading=(split<0?label:label.slice(0,start+split+1)).replace(/\.$/,'');
@@ -1834,28 +1880,38 @@ function syncTableScrollCue(){
   const header=tableDialog.dataset.layout==='grid'?stage.querySelector('thead'):null;
   stage.style.scrollPaddingBlockStart=(header?.getBoundingClientRect().height||0)+'px';
 }
-const tableResumeKey=url=>'table:'+url.searchParams.get('chapter')+':'+(reader.copy.dataset.summaryMode||'book')+
-  ':'+(url.searchParams.get('savedTable')||url.searchParams.get('table'));
+const tableResumeKey=(url,side=url.searchParams.get('tableSide'))=>'table:'+url.searchParams.get('chapter')+':'+(reader.copy.dataset.summaryMode||'book')+
+  ':'+(url.searchParams.get('savedTable')||url.searchParams.get('table'))+(side==='book'?':book':'');
 function rememberTable(){
   if(!tableDialog?.open||location.href!==tableDialogURL)return;
   const url=new URL(tableDialogURL);
   if(!url.searchParams.has('table')&&!url.searchParams.has('savedTable'))return;
   const stage=tableDialog.lastElementChild;
-  const visit={url:url.href,layout:tableDialog.dataset.layout,scale:tableScale,top:stage.scrollTop,left:stage.scrollLeft,
+  const side=tableDialog.dataset.tableSide||undefined;
+  const visit={url:url.href,side,layout:tableDialog.dataset.layout,scale:tableScale,top:stage.scrollTop,left:stage.scrollLeft,
     expanded:[...stage.querySelectorAll('.exam-count-toggle')].map(b=>b.getAttribute('aria-expanded')==='true')};
   HazzardScreenResume.keep({tableVisit:visit});
-  HazzardScreenResume.set(tableResumeKey(url),visit);
+  HazzardScreenResume.set(tableResumeKey(url,side),visit);
 }
 function showTable(table,markId,switching=false){
    window.HazzardDebug?.study?.media('table',table,tableHeadings.get(table)?.caption);
-   const url=new URL(location.href),position=readingTables(reader.copy).indexOf(table);
+   const originalTable=table,url=new URL(location.href),position=readingTables(reader.copy).indexOf(originalTable);
+   const pair=tableVersions.get(table);
+   if(switching&&pair){
+     rememberTable();
+     url.searchParams.set('tableSide',table===pair.book?'book':'summary');
+     const {hazzardSnapshot,tableVisit,...state}=history.state||{};
+     router.commitUI(url,{...state,tableVisit:null},true);
+   }else if(pair&&['summary','book'].includes(url.searchParams.get('tableSide'))){
+     table=pair[url.searchParams.get('tableSide')];
+   }
    if(!switching&&position>=0&&url.searchParams.has('printedTable')){
      url.searchParams.delete('printedTable');url.searchParams.set('table',String(position));
      const {hazzardSnapshot,printedZoom,hazzardZoom,...state}=history.state||{};
      router.commitUI(url,{...state,tableVisit:null},true);
    }
    if(!switching&&position>=0)tableRoute(url,'table',String(position),{tableVisit:null});
-   if(!switching)tablePlace=captureViewerPlace(table);
+   if(!switching)tablePlace=captureViewerPlace(originalTable);
   if(!tableDialog){
      tableDialog=document.createElement('dialog');tableDialog.id='tableViewer';
      tableDialog.innerHTML='<header><strong dir="auto" id="tableViewerTitle">Table</strong><div class="table-versions choice-chips" role="group" aria-label="Table source" hidden><button type="button" data-source="summary">Summary</button><button type="button" data-source="book">Book</button></div><div class="table-toolbar action-bar" dir="ltr"><div class="table-views choice-chips" role="group" aria-label="Table layout"><button type="button" data-layout="cards">Cards</button><button type="button" data-layout="grid">Grid</button></div><span class="table-zoom-controls action-bar"><button type="button" class="table-fit">Fit</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button></span><button type="button" class="table-close">Close</button></div><small id="tableScrollCue" class="table-scroll-cue" hidden>Scroll sideways for more columns</small></header><div class="table-scroll" tabindex="0" aria-describedby="tableScrollCue"></div>';
@@ -1888,6 +1944,8 @@ function showTable(table,markId,switching=false){
     document.body.append(tableDialog);
   }
    const versions=tableVersions.get(table);
+   const side=versions?(table===versions.book?'book':'summary'):'';
+   tableDialog.dataset.tableSide=side;
    const choices=tableDialog.querySelector('.table-versions');
    choices.hidden=!versions;
    if(versions)for(const button of choices.querySelectorAll('button')){
@@ -1919,8 +1977,11 @@ function showTable(table,markId,switching=false){
   stage.replaceChildren(enlarged);if(!tableDialog.open)HazzardControls.viewer(tableDialog);
   HazzardChapterContent.layOutReadableBlocks(enlarged,{book:versions?.book===table||/^\d+$/.test(reader.cid)});
    const activeTableURL=new URL(location.href);
-   const visit=switching?null:history.state?.tableVisit?.url===activeTableURL.href?history.state.tableVisit:
-     activeTableURL.searchParams.has('table')||activeTableURL.searchParams.has('savedTable')?HazzardScreenResume.get(tableResumeKey(activeTableURL)):null;
+   const last=history.state?.tableVisit;
+   const visit=last?.url===activeTableURL.href&&(!last.side||last.side===side)?last:
+     activeTableURL.searchParams.has('table')||activeTableURL.searchParams.has('savedTable')?
+       HazzardScreenResume.get(tableResumeKey(activeTableURL,side))||
+       (!activeTableURL.searchParams.has('tableSide')?HazzardScreenResume.get(tableResumeKey(activeTableURL)):null):null;
    tableDialog.dataset.layout='grid';
    enlarged.classList.remove('visual-cards');
    const padding=getComputedStyle(stage);
@@ -1966,7 +2027,7 @@ document.addEventListener('keydown',ev=>{
 let readingMaterial;
 async function readingMaterialFor(chapter){
   const data=await (readingMaterial||=fetch('data/reading-material.json').then(r=>r.json()).catch(()=>{readingMaterial=null;return {};}));
-  return data[chapter.replace(/s$/,'')];
+  return data[chapter==='articles'?chapter:chapter.replace(/s$/,'')];
 }
 async function pairedSummaryText(copy,chapter){
   const material=await readingMaterialFor(chapter);
@@ -1987,7 +2048,7 @@ async function pairedSummaryText(copy,chapter){
 }
 async function installTableViewer(){
   const copy=reader.copy;
-  if(/^\d+s?$/.test(reader.cid)){
+  if(/^(?:\d+s?|H\d+s|laws?|articles)$/.test(reader.cid)){
     const material=await readingMaterialFor(reader.cid);
     if(reader.copy!==copy)return;
     copy._readingMaterial=material;

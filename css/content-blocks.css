@@ -472,3 +472,15 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .table-field-note-label {display:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name))::before {content:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name)) > .table-field-note-label {display:block;color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);margin-block-end:6px}
+
+.bidi-clinical [data-bidi-edge],.bidi-clinical bdi[dir=ltr] {unicode-bidi:normal}
+.bidi-clinical [data-bidi-edge=start]::before,.bidi-clinical [data-bidi-edge=end]::after {content:none}
+:is(#copy,#mcqViewport,#flashcardView) li.mistake-trap,
+:is(#copy,#mcqViewport,#flashcardView) li:has(> .mistake-trap) {list-style:none;margin-inline-start:-22px}
+/* Two independent paired-column lists in one printed table. */
+:is(#copy,#tableViewer) .parallel-pair-list {display:grid;gap:0}
+:is(#copy,#tableViewer) .parallel-pair-list :is(.parallel-pair-heading,.parallel-pair-row) {display:grid;grid-template-columns:minmax(0,1fr) minmax(54px,27%);gap:8px;align-items:start;padding-block:7px}
+:is(#copy,#tableViewer) .parallel-pair-list[data-pair-columns="3"] :is(.parallel-pair-heading,.parallel-pair-row) {grid-template-columns:minmax(0,1fr) minmax(0,1.85fr) minmax(42px,.6fr)}
+:is(#copy,#tableViewer) .parallel-pair-heading {color:var(--title);font-weight:700}
+:is(#copy,#tableViewer) .parallel-pair-row {border-block-start:1px solid var(--grid-line)}
+:is(#copy,#tableViewer) .parallel-pair-row > :first-child {font-weight:600}

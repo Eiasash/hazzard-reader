@@ -1124,7 +1124,7 @@ window.HazzardReading = (() => {
   function sicNotes(copy){
     for(const old of copy.querySelectorAll('.book-sic:not(.sic-note)'))old.classList.remove('book-sic');
     const generatedFigure=el=>el.matches('.reading-table-subject,figcaption[data-reader-metadata="legend"]')&&!!el.closest('figure.reading-table-frame');
-    const blocks=[...copy.querySelectorAll('p,li,td,th,figcaption,.reading-table-subject')].filter(el=>
+    const blocks=[...copy.querySelectorAll('p,li,td,th,figcaption,h2,h3,h4,h5,h6,.reading-table-subject')].filter(el=>
       !el.querySelector('p,li,td,th,figcaption')&&!el.closest('[hidden],.read-inline-question')&&
       (!el.closest('[data-reader-metadata]')||generatedFigure(el)));
     for(const block of blocks){
@@ -1187,6 +1187,10 @@ window.HazzardReading = (() => {
         const original=document.createElement('span');original.hidden=true;original.append(noteRange.extractContents());note.append(original,explanation);
         noteRange.insertNode(note);
         if(wordRange&&HazzardChapterContent.isProseRange(wordRange)){
+          if(block.matches('h2,h3,h4,h5,h6')&&/^[A-Z-]+$/.test(shown)){
+            const chapter=copy.dataset.chapterId.replace(/s$/,'');
+            shown=HazzardChapterContent.headingLabel('X '+shown,chapter).slice(2);
+          }
           const replacement=document.createElement('span');replacement.className='sic-replacement';
           replacement.dataset.printed=printed;replacement.dataset.shown=shown;
           const content=document.createElement('span');content.className='sic-printed-original';
@@ -1372,6 +1376,7 @@ window.HazzardReading = (() => {
         box.className='mistake-trap';el.before(box);el.classList.remove('mistake-trap');box.append(el,list);
       }
     }
+    for(const box of root.querySelectorAll('.mistake-trap'))HazzardChapterContent.capitalizeBoxStart(box);
   }
 
   function openReadingSections(copy){

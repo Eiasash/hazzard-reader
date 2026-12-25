@@ -462,7 +462,12 @@ window.HazzardSections = (() => {
       const name = heading.cloneNode(true);
       name.querySelectorAll('[data-reader-metadata]').forEach(node => node.remove());
       const level = heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
-      const title = heading.id==='hams-8e'?"Ham's":HazzardChapterContent.headingLabel(name.textContent.trim(),chapter);
+      let title = heading.id==='hams-8e'?"Ham's":HazzardChapterContent.headingLabel(name.textContent.trim(),chapter);
+      for(const correction of heading.querySelectorAll('.sic-replacement')){
+        const printed=correction.dataset.printed||'',at=title.toLowerCase().indexOf(printed.toLowerCase());
+        if(printed&&at>=0)title=title.slice(0,at)+correction.dataset.shown+title.slice(at+printed.length);
+      }
+      title=title.replace(/\s*\[sic\b[^\]]*\]/gi,'').trim();
       return {heading,level,title,scope:heading.closest('details,section')};
     });
     const list = pane.querySelector('.rows');

@@ -20,5 +20,63 @@
   "9-5": {
     "before": "Site of lesion",
     "firstHeading": "Miosis (pupillary constriction)"
-  }
+  },
+  "named": [
+    {
+      "chapter": "H15s",
+      "name": "History likelihood ratios (Figure 15-2) and physical examination",
+      "headers": [
+        "Increases AMI likelihood",
+        "Approx. LR",
+        "Decreases AMI likelihood",
+        "Approx. LR"
+      ],
+      "groups": [
+        {
+          "columns": [
+            0,
+            1
+          ],
+          "titleColumn": 0,
+          "firstLabel": "Finding"
+        },
+        {
+          "columns": [
+            2,
+            3
+          ],
+          "titleColumn": 2,
+          "firstLabel": "Finding"
+        }
+      ]
+    },
+    {
+      "chapter": "H438s",
+      "name": "ABCD² score for 3-month stroke risk after TIA",
+      "headers": [
+        "Component",
+        "Criteria",
+        "Points",
+        "Total ABCD² Score",
+        "3-Month Stroke Rate"
+      ],
+      "groups": [
+        {
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "title": "ABCD² score components"
+        },
+        {
+          "columns": [
+            3,
+            4
+          ],
+          "title": "Stroke rate by total ABCD² score"
+        }
+      ]
+    }
+  ]
 }
