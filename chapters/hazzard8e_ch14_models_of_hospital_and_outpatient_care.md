@@ -183,6 +183,16 @@ The Mobile Acute Care of the Elderly (MACE) model consists of a mobile interdisc
 
 *FIGURE 14-1. Acute Care for Elders (ACE).*
 
+**In words (Figure 14-1)**
+
+1. Functional older person, then Acute illness / Possible impairment.
+2. From Acute illness / Possible impairment: then Hospitalization; also (dashed arrow) then Depressed mood / Negative expectations.
+3. From Hospitalization: then ACE unit — Unit for Acute Care for Elders; also (dashed arrow) then Depressed mood / Negative expectations.
+4. From Depressed mood / Negative expectations, then ACE unit — Unit for Acute Care for Elders.
+5. From ACE unit — Unit for Acute Care for Elders, then Prehab program for patient-centered care: Prepared environment; Interdisciplinary collaborative care; Multidimensional assessment and nonpharmacologic prescription; Medical review; Home planning/informal network; Transitional care.
+6. From Prehab program for patient-centered care, three arrows then: Improved mood / Positive expectations; Reduced impairment; and Decreased iatrogenic risk factors.
+7. From Improved mood / Positive expectations, Reduced impairment, and Decreased iatrogenic risk factors, then Functional older person.
+
 improvement approach is the e-geriatrician consultation and an automated electronic medical record spreadsheet of relevant items, called the ACE Tracker (Figure 14-2). Consultation can be offered off campus and the ACE Tracker provides a spreadsheet of quality measures, geriatric conditions, and risk factors for adverse outcomes, such as falls and pressure ulcers. The ACE Tracker is a tool that can guide the development of the care plan and has been helpful in disseminating the principles of geriatrics to remote and rural hospitals.
 
 ![Figure 14-2](hazzard8e_ch14_figure-14-2_p197.webp)
@@ -199,6 +209,13 @@ In the ACE consult service, the consultation model applies the same core princip
 
 *FIGURE 14-3. Acute Care for Elders (ACE) principles.*
 
+**In words (Figure 14-3)**
+
+1. Three overlapping circles: ACE Program, ACE Consult, and Mobile ACE.
+2. ACE Program (arrow pointing to circle): Unique environmental adaptations of a specific nursing unit; Review medical care and functional assessment; Interdisciplinary Team Rounds; Early planning to go home.
+3. ACE Consult (arrow pointing to circle): Medical and functional evaluation; Prompt identification of Geriatric Syndromes; Coordinated care; Collaboration with team from each nursing unit.
+4. Mobile ACE (arrow pointing to circle): Expertise of a mobile interdisciplinary team; Facilitate Transitions of Care; Patient and family education.
+
 geriatric consultations provide recommendations to the primary team. Geriatric consultation can be performed in multiple clinical settings in the hospital (Figure 14-3). Geriatricians and nurse practitioners who see patients in this model bill Medicare Part B for their services. In some sites, the consultation is performed by nurse practitioners under the supervision of a geriatrician.
 
 ### AGS CoCare: HELP
@@ -212,6 +229,17 @@ The effectiveness of HELP was demonstrated in a prospective, individual-matching
 ![Figure 14-4](hazzard8e_ch14_figure-14-4_p198.webp)
 
 *FIGURE 14-4. Hospital Elder Life Program (HELP).*
+
+**In words (Figure 14-4)**
+
+1. HELP Unit Structure: Elder life nurse specialist; Elder life specialist; Trained volunteers; Interdisciplinary team; then Patients age ≥ 70, Risk factor (≥ 1) for delirium.
+2. From the central HELP Unit Structure / Patients age ≥ 70 panel, arrows point to six Risk Factor–Based Protocols:
+3. Then Cognitive: Orientation; Cognitive stimulation; Socialization.
+4. Then Sleep Deprivation: Warm drink; Relaxation; Music; Unit noise reduction; Back massage.
+5. Then Immobility: Early mobilization; Minimal tethers; Exercises.
+6. Then Visual Impairment: Visual aids; Adaptive equipment; Large print.
+7. Then Hearing Impairment: Amplifying devices; Earwax removal; Communication techniques.
+8. Then Dehydration: Volume repletion; Encourage oral intake of fluids.
 
 <a id="p199"></a>**[p. 199]**
 

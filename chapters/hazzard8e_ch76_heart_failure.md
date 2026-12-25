@@ -115,6 +115,30 @@ mitral valve and corresponding to active ventricular relaxation ( **Figure 76-5A
 
 > *FIGURE 76-4. Age-related changes in central conduit arteries lead to numerous physiologic changes. (Reproduced with permission from Lakatta EG. Cardiovascular regulatory mechanisms in advanced age. _Physiol Rev_. 1993;73[2]:413–467.)*
 
+**In words (Figure 76-4)**
+
+1. ↑Arterial stiffening, then:
+   - ↑Arterial systolic and pulse pressure.
+   - ↑Pulse wave velocity; Early reflected waves; Late peak in systolic pressure.
+   - ↑Aortic root size; ↑Aortic wall thickness.
+2. ↑Pulse wave velocity; Early reflected waves; Late peak in systolic pressure, then ↑Aortic impedance and LV loading, then ↑LV wall tension.
+3. ↑LV wall tension, then:
+   - ↑LV wall thickness.
+   - Prolonged myocardial contraction.
+4. ↑LV wall thickness, then:
+   - ↑L atrial size; ↑Atrial filling, then Slightly increased end diastolic volume.
+   - Normalization of LV wall tension, then Preserved end systolic volume and ejection fraction.
+   - Prolonged myocardial contraction.
+   - ↓Myocardial contraction velocity.
+5. ↓Myocardial contraction velocity, then:
+   - ↑Energetic efficiency.
+   - Maintenance of ejection time.
+6. Prolonged myocardial contraction, then:
+   - Preserved end systolic volume and ejection fraction.
+   - ↓End diastolic filling rate.
+7. Prolonged force bearing capacity, then Maintenance of ejection time.
+8. Maintenance of ejection time, then Preserved end systolic volume and ejection fraction.
+
 ![Figure 76-5](hazzard8e_ch76_figure76-5.webp)
 
 > *FIGURE 76-5. Schematic diagram of Doppler echocardiographic mitral valve inflow patterns. **A.** Normal pattern. **B.** Impaired filling pattern. **C.** Restrictive pattern. AT, acceleration time; DT, deceleration time; IR, isovolumic relaxation; S2, aortic valve closure. (Adapted with permission from Feigenbaum H. _Echocardiography_, 5th ed. Philadelphia, PA: Lea & Febiger; 1994.)*

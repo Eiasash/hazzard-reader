@@ -174,6 +174,11 @@ In an effort to improve adherence, patient satisfaction, and outcomes, astute cl
 
 > *FIGURE 65-4. Antidepressant dosing flowchart.*
 
+**In words (Figure 65-4)**
+
+1. Antidepressant Dosing Flowchart: Is it major depression? If No, then Recognize lack of evidence for antidepressants in other conditions; if Yes, then Does the patient want an antidepressant?
+2. Does the patient want an antidepressant? If Yes, then Start low, plan to titrate up the dose; if No, then Reconsider and discuss options.
+
 ### Optimal Duration Of Antidepressant Treatment
 
 DSM-5 defines major depression as an "episode" for good reason: the symptoms typically will improve over time, even without treatment. Persistent depressive disorder (dysthymia) involves long-term, but less intense, symptoms, and is less common. This introduces a problem about ongoing medication use. If the depression remits, should the patient keep taking the medication to protect against future episodes? And if the depression does not improve, should the medication be kept simply because there is still a problem? Either case entails a sort of logical trap, which requires reasoning about what the condition would have been like, in an alternative world, if the antidepressant had not been started. This situation is impossible to resolve.

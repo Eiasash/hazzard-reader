@@ -39,6 +39,15 @@ Falls are associated with increased age and female gender in community-living ol
 
 > *FIGURE 43-1. Risk factors for falls in older people.*
 
+**In words (Figure 43-1)**
+
+1. **Medical Conditions** (Stroke; Incontinence; Parkinson disease; Dementia): then **Sensorimotor & Balance**; then **Falls**; and two-way arrow with **Medications** (Medical Conditions, then Medications; Medications, then Medical Conditions).
+2. **Medications** (Psychoactives; Four or more medications): then **Sensorimotor & Balance**.
+3. **Psychosocial & Demographic** (History of falls; Depression; Advanced age; Living alone; ADL limitations; Female gender; Inactivity): then **Sensorimotor & Balance**; then **Environmental**; and then **Falls**.
+4. **Sensorimotor & Balance** (Muscle weakness; Impaired vision; Reduced peripheral sensation; Poor reaction time; Impaired balance): then **Falls**; and two-way arrow with **Environmental** (Sensorimotor & Balance, then Environmental; Environmental, then Sensorimotor & Balance).
+5. **Environmental** (Poor footwear; Home hazards; External hazards; Inappropriate spectacles): then **Falls**.
+6. **Falls**.
+
 However, in hospitals and institutions, fall incidence is similar for men and women, or even, higher in men. The finding that living alone is a risk factor for falls is most likely confounded by gender and increased age, in that women comprise most of the very old population.
 
 As outlined in the intervention section later, physical activity can improve strength, balance, and functional abilities in older people. However, being more physically active does not always prevent falls, which likely reflects more physically active older people take part in activities which increase exposure to fall-risk situations. In addition, frail older adults taking up physical exercise training are likely to overestimate their balance abilities early in the program. Clearly, the risk related to increased exposure to falls should be balanced against other benefits of exercise including increased physical functioning and independence.

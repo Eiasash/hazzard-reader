@@ -133,6 +133,19 @@ PSA, prostate-specific antigen; T, tumor size based on the standard TNM classifi
 
 *Figure 90-1. Prostate cancer evaluation and management flowchart. ADT, androgen deprivation therapy; PSA, prostate-specific antigen; RP, radical prostatectomy; RT, radiation therapy.*
 
+**In words (Figure 90-1)**
+
+1. Undiagnosed patients, then (PSA screen) Patients with a positive PSA test, then Biopsy.
+2. Biopsy: if Negative, then (dashed arrow) back to Undiagnosed patients; if Positive, then Very low/Low risk, Intermediate risk, or High/Very high risk.
+3. Very low/Low risk: then Active surveillance, or then RP or RT.
+4. Active surveillance: then Stable, or then RP or RT.
+5. Intermediate risk: then RP or RT.
+6. High/Very high risk: then RP or RT with ADT.
+7. RP or RT: then Cure, or then Biochemical recurrence.
+8. RP or RT with ADT: then Cure, or then Biochemical recurrence.
+9. Biochemical recurrence: then Salvage treatment (RT with/without ADT).
+10. Salvage treatment (RT with/without ADT): then Cure, or then Metastatic prostate cancer (Incurable).
+
 <a id="p1414"></a>**[p. 1414]**
 
 Watchful Waiting The concept of observation or watchful waiting involves deferring treatment until patients develop symptomatic disease. It was first proposed in the 1970s when research suggested that delaying therapy until the onset of symptoms did not increase prostate cancer–specific mortality in patients with locally advanced or metastatic disease. However, a subsequent study found that overall survival was longer in patients treated immediately, and the rate of complications, such as bone pain, pathologic fractures, spinal cord compression, and ureteral obstruction was higher in the deferred group. Because PSA testing allows detection of cancers some 5 to 15 years earlier than DRE, men with T1c (PSA detected) tumors treated with watchful waiting may have better than 20-year disease-specific survival. Among a prospective cohort of 300 men (mean age 72) with localized disease, an equivalent 15-year overall survival was observed in those who deferred therapy versus those who received initial treatment. Watchful waiting, either at the time of initial diagnosis or at the time of progression, may be applicable in older men without metastatic disease. In the AUA guideline, watchful waiting is recommended for men with a life expectancy greater than or equal to 5 years with low- or intermediate-risk localized prostate cancer. In patients with high-risk disease, watchful waiting should only be considered in asymptomatic men with limited life expectancy (≤ 5 years).

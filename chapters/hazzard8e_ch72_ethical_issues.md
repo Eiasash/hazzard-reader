@@ -145,6 +145,14 @@ Reproduced with permission from Hamric AB, Borchers CT, Epstein EG. Development 
 
 *FIGURE 72-1. Impacts of moral distress on the patient, clinician, and organization. (Adapted with permission from Corley MC. Nurse moral distress: a proposed theory and research agenda. Nurs Ethics. 2002;9[6]:636–650.)*
 
+**In words (Figure 72-1)**
+
+1. Moral distress; Moral suffering; Moral residue, then Impact on patient, then Lack of advocacy; Avoids patient, then Increased patient discomfort/suffering.
+2. Moral distress; Moral suffering; Moral residue, then Impact on clinician, then Suffering, then Resignation; Burnout; Leave professional practice.
+3. Moral distress; Moral suffering; Moral residue, then Impact on organization, then High clinician turnover, then Difficulty recruiting.
+4. From Impact on organization, then Decreased quality of care, then Reputation accreditation.
+5. From Impact on organization, then Low patient satisfaction, then Reputation accreditation.
+
 ## TRUTHFUL DISCLOSURE
 
 ### Case

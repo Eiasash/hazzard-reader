@@ -384,6 +384,15 @@ The goals of care for stable COPD are to relieve and minimize symptoms, optimize
 
 > *FIGURE 81-2. Algorithm for inhaler selection. DPI, dry powder inhaler; EXIT-25, a 25-item cognitive test (executive interview) that evaluates executive function (the higher the score, the worse the cognitive impairment); MMSE, Mini-Mental Status Examination (the lower the score, the worse the cognitive impairment); PIF, peak inspiratory flow; pMDI, pressurized metered-dose inhaler; SMI, soft-mist inhaler.*
 
+**In words (Figure 81-2)**
+
+1. Is the patient cognitively impaired? (MMSE < 24; unable to draw intersecting pentagons; EXIT-25 ≥15): if No or Uncertain, then go to step 2; if Yes, then go to step 4.
+2. Can the patient teach-back multistep commands?: if Yes, then go to step 3; if No, then go to step 4.
+3. Does the patient have sufficient PIF?: if Yes, then Consider DPI; if No, then Consider SMIs before pMDI with spacer, or if functionally limited a nebulizer.
+4. Will someone help administer medications?: if Yes, then go to step 5; if No, then Carefully consider risk of improper medication use to potential benefit.
+5. Can patient follow commands?: if Yes, then go to step 6; if No, then Consider nebulizer.
+6. Does the patient have sufficient PIF?: if Yes, then Consider DPI or SMI; if No, then Consider nebulizer.
+
 **_Short-Acting Bronchodilators_** Bronchodilators are a mainstay of the treatment of stable COPD, irrespective of clinical phenotype, as they achieve improvements in symptoms, exercise capacity, and airflow obstruction. Inhaled bronchodilators are preferred over oral agents, based on efficacy and side effects, and aging itself does not reduce the bronchodilator response. Notably, bronchodilators are effective in spite of patients’ fixed, irreversible airflow obstruction; they reduce dynamic hyperinflation and end-expiratory lung volume and improve inspiratory capacity and patients’ breathing pattern.
 
 Albuterol is an inhaled short-acting β2-agonist (SABA) with a fast onset of action. It is usually the first bronchodilator used, serving primarily as _rescue therapy_ (as needed, rather than regularly scheduled), and is commonly prescribed as a handheld pressurized metered-dose inhaler (pMDI). Albuterol is also available as a nebulizer, an alternative for older patients who have difficulties using handheld inhalers and/or who may benefit from the mucus-mobilizing properties of this therapy. Patients/caregivers should be advised to always have albuterol readily available in the event of acute worsening of symptoms (dyspnea) that does not improve with rest and use of slow, pursed lips breathing. Individuals with visual impairment should mark albuterol pMDIs to avoid confusion with other inhalers. Common side effects of SABAs are listed in **Table 81-10** , with concerns especially raised in people with COPD and concurrent cardiovascular disease (especially hypertension or tachyarrhythmias), coexisting asthma (mortality), and excessive dosing.

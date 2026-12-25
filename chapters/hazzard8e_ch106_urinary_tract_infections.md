@@ -130,6 +130,41 @@ A study evaluated five different management strategies for evaluation and treatm
 
 ![Figure 106-1](hazzard8e_ch106_figure-106-1_p1704.webp)
 
+**In words (Figure 106-1)**
+
+1. **Provider considers UTI as a cause for change in clinical status**, then branch by presentation:
+   - If **Nonspecific presentation without any evidence of systemic infection/warning signsᵃ** (eg, change in behavioral or mental status [other than clear-cut delirium], functional decline, anorexia and/or falls), then go to step 2.
+   - If **Urinary tract infection (UTI)-specific presentation** (eg, acute dysuria alone; OR at least two of the following new or worsening symptoms: urgency, frequency, suprapubic pain, gross hematuria or incontinence; OR feverᵇ or leukocytosisᶜ plus new or worsening urgency, frequency, urinary incontinence, gross hematuria, suprapubic pain, and/or costovertebral angle pain/tenderness; OR at least one of the following in patients with an indwelling catheter: fever, rigors/chills, hypotension, clear-cut delirium without alternate diagnosis, suprapubic or costovertebral angle tenderness, or pelvic or perineal discomfort/pain)ᵈ, then go directly to step 5.
+2. Initial management for nonspecific presentation without warning signs:
+   - No need to perform dipstick, urinalysis (UA) or urine culture yet. Antibiotic treatment can be deferred for up to 1 week in patients who are not seriously ill (while continuing further evaluation and management to decide whether it is indicated or not):
+     - Initiate oral or intravenous hydration
+     - Evaluate for potential medications interactions or adverse events. Consider adjusting medication regimen (eg, discontinue diuretic or psychotropic medications if possible)
+     - Consider work-up for other etiologies
+   - If UTI-specific signs and symptoms do not develop, unlikely due to UTI
+   - Then branch by follow-up course:
+     - If nonspecific clinical changes persist and no other etiology has been identified, then go to step 3.
+     - If UTI-specific signs and symptoms develop, then go to step 4.
+3. **If nonspecific clinical changes persist and no other etiology has been identified, perform urine dipstick to evaluate for presence of leukocyte esterase and nitrites**, then:
+   - If dipstick is negative (negative to LE and nitrites), **STOP** (UTI unlikely).
+   - If dipstick is positive (positive to LE or nitrites), send UA and urine culture and await results:
+     - If symptoms have not resolved by the time UA and urine culture results are reported as positive, consider short course of antibiotic therapy, then go to step 6.
+     - If symptoms have resolved without antibiotic therapy, **would not treat**.
+4. **If UTI-specific signs and symptoms develop, initiate evaluation for UTI**, then go to step 5.
+5. **Send UA and urine culture and consider empiric antibiotic treatmentᵉ**:
+   - If UA and urine culture negative, stop therapy
+   - If UA positive for pyuria (> 10 WBC/hpf) and urine culture with significant bacteriuriaᶠ, continue antibiotic treatment
+   - Then go to step 6.
+6. End-of-therapy and follow-up:
+   - “Test of Cure” by performing UA or urine culture at the end of antibiotic therapy is NOT recommended. Clinical resolution of symptoms should be evaluated
+   - If appropriate antibiotic therapy did not change presenting symptoms, do not pursue UTI investigations for these symptoms repeatedly
+7. Footnotes:
+   - ᵃPresence of warning signs (eg, fever, rigors/chills, unstable vitals, or new-onset clear-cut delirium) suggests a possible systemic infection and will need to be managed accordingly
+   - ᵇSingle oral temperature > 37.8°C or repeated temperatures > 37.2°C or rectal temperatures > 37.5°C or single temperature > 1.1°C over baseline from any site
+   - ᶜNeutrophilia (> 14,000 leukocytes/mm³) or left shift (> 6% bands or > 1,500 bands/ mm³)
+   - ᵈPelvic or perineal discomfort/pain in men can suggest accompanying prostatitis
+   - ᵉIn patients with urinary catheters present for over 2 wk, the catheter should be replaced or discontinued altogether if no longer needed, prior to collecting a urine specimen.
+   - ᶠFor patients with UTI without indwelling catheter: ≥ 10⁵ colony-forming units (cfu)/mL of ≤ 2 species of bacteria or ≥ 10² cfu/mL of ≥ 1 species of bacteria in a specimen collected by in-and-out catheter; for patients with CAUTI ≥ 10³ cfu/mL of ≥ 1 species of bacteria (although in some cases, CAUTI can present with lower colony, ie, ≥ 10² cfu/mL)
+
 Based on above-mentioned evidence, it is reasonable to delay empiric antibiotics in women whose diagnosis of UTI is unclear while continuing further evaluation. On the other hand, it is recommended to initiate empiric antibiotics in patients with UTI-specific presentation without further delay after obtaining urine specimens for urinalysis and culture. When UTI is suspected in older adults due to nonspecific clinical presentation without evidence of systemic infection, routine urinary testing should not be performed. Instead, providers should encourage hydration, review medications for potential side effects (eg, diuretics, antipsychotics), and consider other etiologies. If nonspecific clinical symptoms persist, a urinary dipstick can then be performed. If urinary dipstick is positive, and further testing with a urinalysis and urine culture reveals bacteriuria plus pyuria, treatment with antimicrobials for symptomatic UTI may be indicated (Figure 106-1). In all cases, a clean catch voided urine specimen collected to minimize <a id="p1705"></a>**[p. 1705]** contamination is preferred. Women should use an antiseptic cloth to first clean the inner folds of the labia, wiping from front to back. A second wipe should then be used to clean the opening of the urethra. Attempts should be made to collect a midstream urine sample, if possible. Although uncommon, symptomatic sexually active women who present with dysuria without pyuria and/or bacteriuria should be evaluated for a sexually transmitted infection (STI). If history is suggestive of a possible STI, screening for chlamydia, gonorrhea, trichomoniasis, HSV, and HIV is warranted.
 
 ### Postacute and Long-Term Care Residents
@@ -303,6 +338,29 @@ Shorter length of therapy, similar to what is described for community-dwelling o
 
 ![Figure 106-2](hazzard8e_ch106_figure-106-2_p1712.webp)
 
+**In words (Figure 106-2)**
+
+1. **Resident suspected of urinary tract infection (UTI)**, then ask: **Are there any warning signs and symptoms (fever, rigors, acute delirium, or unstable vital signs)?**
+2. If **Yes**, then:
+   - If clinical presentation consistent with UTI, initiate empiric treatment with broad-spectrum antibiotics after sending urinalysis and urine cultures.
+     - Adjust treatment when urinary testing results come back
+     - If not suggestive for UTI, consider alternative diagnosis and treat accordingly
+   - If clinical presentation not consistent with UTI, then alternative infectious and noninfectious etiologies should also be considered and initiate management accordingly
+3. If **No, but meeting criteriaᵃ for UTI**, then:
+   - Send urinalysis and urine cultures
+   - Start empiric antibiotics based on previously identified organisms and their susceptibilities
+   - In the absence of prior culture data, use facility or local resistance rates (ie, antibiograms)
+   - Adjust treatment when urine culture results are back
+     - If not suggestive for UTI, consider alternative diagnosis and treat accordingly (including considering to stop antibiotics)
+4. If **No, and criteriaᵃ for UTI also not met**, then:
+   - Start active monitoring protocol
+   - If symptoms resolved or alternative cause identified, **no need for UTI treatment**
+   - If symptoms persist and no other identifiable cause is found, urinary testing can be performed
+     - If urinary testing results NOT suggestive of UTI, unlikely to be UTI; **do NOT start antibiotics**
+     - If urinary testing results suggestive of UTI, then initiate short course of antibiotics; if symptoms do not resolve, UTI is unlikely
+5. Footnote:
+   - ᵃSeveral consensus-based criteria have been published to assist with diagnosis and treatment of suspected UTI (see text). Postacute and long-term care settings may choose a consensus-based criteria that seem most closely aligned with their current practices to facilitate the implementation.
+
 <a id="p1713"></a>**[p. 1713]**
 
 ## PREVENTION
@@ -350,6 +408,29 @@ Antibiotic resistance is a large problem in all health care settings including o
 UTIs are major driver of antibiotic use and inappropriate antibiotic prescribing related to UTI is common in various health care (including acute-care, outpatient, and PALTC) settings. ASPs are designed to promote appropriate antibiotic prescribing while reducing the adverse events associated with antibiotic use. CDC has published core elements of antibiotic stewardship programs for different health care settings. For hospitals and nursing homes, there are seven recommended core elements including (1) leadership commitment, (2) accountability, (3) pharmacy expertise (for hospitals)/drug expertise (for nursing homes), (4) action, (5) tracking, (6) reporting, and (7) education. For outpatient antibiotic stewardship, they outlined four core elements including (1) commitment, (2) action for policy and practice, (3) tracking and reporting, and (4) education and expertise. CDC’s core elements of antibiotic stewardship provide a framework that clinicians and health care facilities can use to put in place comprehensive set of interventions that involves reviewing antimicrobial stewardship related data (eg, antibiotic use and outcome data), <a id="p1716"></a>**[p. 1716]** identifying opportunities for improvement, implementing action plan for improvement in antibiotic prescribing practices, and providing periodic updates and feedback to health care workers on the progress. If the initial evaluation of the data points toward UTI as the major driver of the inappropriate antibiotic prescribing in the facility, then ASP should consider focusing its attention on interventions that can promote appropriate antibiotic use for UTIs. The exact intervention needed may depend on underlying reason for inappropriate prescribing. For example, if antibiotics are being initiated for UTI in scenarios where the patients are not meeting the clinical criteria for the diagnosis of UTI, then introducing an assessment or decision-aid tool prompting clinicians to look for those criteria during initial evaluation will be a good intervention. If the reason for inappropriateness is unnecessary use of broad-spectrum antibiotics or use for longer than recommended duration, then introducing facility-specific guidance for clinicians outlining the preferred empiric regimen and duration will be helpful. Figure 106-3 highlights some examples of UTI-focused interventions that can be implemented in various health care settings. Depending on the identified challenges, a combination of interventions might be necessary for reducing inappropriate antibiotic prescribing and improving patient outcomes. One of the recent studies conducted in 25 nursing homes (12 intervention and 13 control) implemented a multifaceted antimicrobial stewardship program focused on reducing unnecessary antibiotic use for uncomplicated cystitis. Intervention nursing homes were randomized to receive a 1-hour introductory webinar, posters and pocket-sized educational cards with the diagnostic and treatment guidelines, tools for system change (eg, standardized physician order set forms; and an active monitoring sheet), and educational clinical vignettes addressing the diagnosis and treatment of suspected uncomplicated cystitis. Monthly web-based coaching calls were held for staff of intervention nursing homes and the facilities received quarterly feedback reports regarding management of uncomplicated cystitis. Overall antibiotic use was lower and fewer unlikely cystitis cases were treated in the intervention group without any increase in all-cause hospitalizations or death. Furthermore C difficile infection rates were also lower in the intervention as compared to the control nursing homes.
 
 ![Figure 106-3](hazzard8e_ch106_figure-106-3_p1716.webp)
+
+**In words (Figure 106-3)**
+
+1. **Outpatient**:
+   - Implement strategies (eg, pocket cards, educational posters, etc) to promote use of established diagnostic criteria and evidence-based treatment recommendations
+   - Communications skills training for clinicians to better prepare them for discussions with patients and families on appropriate antibiotic use
+   - Incorporate evidence-based guidelines into electronic health record order sets
+   - Establish urine culture follow-up program
+   - Provider feedback reports
+2. **Hospital**:
+   - Facility-specific diagnosis and/or treatment guidelines
+   - Prospective audit and feedback
+   - Requiring prior authorization for certain class of antibiotics (eg, fluoroquinolones)
+   - Antibiotic time-out
+   - Implementing intravenous to oral conversion protocols
+   - Pharmacy-driven dose adjustment and optimization
+3. **Long-term care facility**:
+   - Implement SBAR (situation – background – assessment – recommendation) tool for effective communication and management
+   - Establish standing orders for active monitoring for nonspecific signs and symptoms
+   - Facility-specific diagnosis and/or treatment guidelines
+   - Implement mandatory review of necessity by medical directors for all outside antibiotic orders
+   - Antibiotic time-out
+   - Provider feedback reports
 
 ### Evaluation and Management of UTI Near End of Life
 

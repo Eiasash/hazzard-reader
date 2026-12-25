@@ -54,6 +54,14 @@ Geriatric assessment (Figure 8-1) by the individual clinician extends beyond the
 
 ![Figure 8-1](hazzard8e_ch8_figure-8-1_p118.webp)
 
+**In words (Figure 8-1)**
+
+1. Components of geriatric assessment: center is Functional Status/Frailty.
+2. Functional Status/Frailty connects both ways to Cognitive, Medical, Affective, Social Support, Spirituality, Economic, and Environmental.
+3. Top row connects both ways: Cognitive to Medical, and Medical to Affective.
+4. Left side connects both ways: Cognitive to Environmental, and Environmental to Economic.
+5. Right side connects both ways: Affective to Social Support, and Social Support to Spirituality.
+
 Geriatric assessment differs according to the setting where the patient is being evaluated. In the hospital setting, the initial assessment is usually directed at the acute medical problem that precipitated the hospitalization and change from baseline. As the patient begins to recover and plans are initiated for discharge, other components (eg, social support, environment) assume increasing importance in the assessment. The inpatient setting can be problematic for geriatric assessment because of the rapidly changing status of several key dimensions. For example, a patient may temporarily become “dependent” on all measures of functional status when acutely ill and gradually improve prior to discharge. Because patients may overestimate their functional status based on their previous level of functioning, direct observational methods (eg, by nurses or rehabilitation therapists) provide a more accurate assessment. The patient’s full potential to participate in rehabilitation may not be known until near the time of discharge.
 
 Nursing home geriatric assessment requires that attention be directed to selected aspects of assessment such as nutritional status and self-care activities. Other components such as functional status at the instrumental activities of daily living level (eg, shopping, meal preparation) are less relevant in this setting. Geriatric assessment conducted in the patient’s home provides an opportunity for assessment of environmental factors (eg, home safety) and may yield different insights into functional status (eg, cleanliness of the home).

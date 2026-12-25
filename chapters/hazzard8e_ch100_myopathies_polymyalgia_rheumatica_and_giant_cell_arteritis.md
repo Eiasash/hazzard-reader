@@ -42,6 +42,16 @@ Documenting the severity of initial and serial assessments of muscle strength sh
 
 *FIGURE 100-1. Approach to evaluation of myopathy in older adults.*
 
+**In words (Figure 100-1)**
+
+1. Muscle weakness in an older adult: if Generalized, then Broad DDx: 1. Nutritional; 2. Metabolic; 3. Electrolyte imbalance; 4. Cardiovascular; 5. Infection; 6. Medication induced; 7. Rheumatologic (Consider GCA, large vessel vasculitis).
+2. Muscle weakness in an older adult: if Focal, then Rule out cerebrovascular event; and then Symmetric proximal myopathy or Asymmetric myopathy.
+3. If Symmetric proximal myopathy, then Consider IIM: DM; PM / IMNM; ASyS.
+4. If Asymmetric myopathy: if Only distal or distal + proximal, then Consider IBM; if With neuropathic features, then Consider neurologic etiologies: Motor neuron disease; Inherited myopathies; Myasthenia gravis.
+5. Work-up to help with diagnosis: Muscle enzymes (serum CK, aldolase, AST, ALT, LDH); Serological studies if IIM is suspected; EMG^; Skeletal muscle imaging (MRI)\*; Muscle biopsy; End organ evaluation (if IIM is suspected)#.
+6. Myalgia and / or muscle tenderness are unlikely from primary myopathies. Consider chronic widespread pain, periarticular pain, or polymyalgia rheumatica (rare).
+7. ALT, alanine aminotransferase; AST, aspartate aminotransferase; ASyS, anti-synthetase syndrome; CK, creatine kinase; DDx, differential diagnosis; DM, dermatomyositis; EMG, electromyography; GCA, giant cell arteritis; IBM, inclusion body myositis; IIM, idiopathic inflammatory myopathy; IMNM, immune-mediated necrotizing myopathy; LDH, lactate dehydrogenase; MRI, magnetic resonance imaging; PM, polymyositis. ^EMG and skeletal muscle MRI can help in localizing a site for muscle biopsy. \*MRI can demonstrate areas of muscle inflammation, edema with active myositis, fibrosis, and calcification. #IIM can be associated with skin, lung, joint, and can sometimes overlap with other systemic rheumatic diseases.
+
 muscle contraction against full resistance for 2 to 4 seconds, usually allotted to test individual muscles. More physiologically complex yet standard functional assessments, such as arising from a chair without the use of the arms, measuring the time necessary to perform this maneuver 5 to 10 times, or squatting from the standing position then arising without assistance, should be accomplished without difficulty by normal younger adults but may be difficult even for the healthy older person. The distribution of weakness may provide clues as to broad categorical etiologies: symmetric proximal extremity weakness with a normal neurologic exam suggests a myopathy, whereas distal weakness, distal and proximal weakness, or asymmetric weakness, suggests an underlying neuropathic problem or inclusion body myositis (IBM). Compared with objective muscle weakness, muscle tenderness is a less common finding in most primary myopathies. Muscle tenderness in older people, without demonstrated significant weakness, may be seen with fibromyalgia (chronic widespread pain), regional musculoskeletal disorders (focal findings), and rarely in some patients with PMR (symmetric proximal extremities).
 
 ### <span id="ch100-muscle-enzymes" data-reader-metadata="exam"></span>Laboratory Markers

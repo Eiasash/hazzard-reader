@@ -98,6 +98,25 @@ The association between SDB and these comorbidities is likely multifactorial. SD
 
 > *FIGURE 44-5. Model explaining why obstructive sleep apnea (OSA) might be associated with increased cardiovascular risk. NOx, nitrogen oxides; NO, nitrous oxide [sic - nitric oxide]. (Reproduced with permission from Jullian-Desayes I, Joyeux-Faure M, et al. Impact of obstructive sleep apnea treatment by continuous positive airway pressure on cardiometabolic biomarkers: a systematic review from sham CPAP randomized controlled trials. _Sleep Med Rev._ 2015;21:23–38.)*
 
+**In words (Figure 44-5)**
+
+1. **Obstructive sleep apnea (OSA)** then **Intrathoracic pressure swings**, **Recurrent arousals**, and **Intermittent hypoxia**.
+2. **Intrathoracic pressure swings** then **Increased transmural gradients** (then **Excessive vessel shear stress**) and **Sympathetic activation**.
+3. **Recurrent arousals** then **Sympathetic activation**.
+4. **Intermittent hypoxia** then **Oxidative stress (↑ 8-isoprostanes, ↓NOx)**.
+5. **Oxidative stress (↑ 8-isoprostanes, ↓NOx)** then:
+   - **NO↓**, then **Hypertension**;
+   - **Sympathetic activation**;
+   - **Inflammation: Proinflammatory cytokines, endothelial cells, ↑ CRP, adhesion molecules, activated leukocytes, coagulation disorders (↑ fibrinogen, activated platelets)** (and **Inflammation** then back to **Oxidative stress**);
+   - **Endothelial dysfunction** (and **Endothelial dysfunction** then back to **Oxidative stress**).
+6. **Sympathetic activation** then **Hypertension**, **Insulin resistance / Dyslipidemia / Metabolic syndrome**, and **Inflammation**.
+7. **Insulin resistance / Dyslipidemia / Metabolic syndrome** then **Hypertension** (and **Hypertension** then back to **Insulin resistance / Dyslipidemia / Metabolic syndrome**), **Inflammation**, and **Endothelial dysfunction**.
+8. **Inflammation** then **Endothelial dysfunction** (and back to **Oxidative stress**).
+9. **Hypertension** then **Excessive vessel shear stress** and **Endothelial dysfunction** (and back to **Insulin resistance / Dyslipidemia / Metabolic syndrome**).
+10. **Excessive vessel shear stress** then **Endothelial dysfunction**.
+11. **Endothelial dysfunction** then **Atherosclerosis** (and back to **Oxidative stress**).
+12. **Atherosclerosis** then **Cardiovascular morbidity** (and back to **Oxidative stress**).
+
 ### Clinical Presentation
 
 <span id="ch44-nocturia-apnea" data-reader-metadata="exam"></span>The major symptoms of SDB include excessive daytime sleepiness and nocturnal snoring. The patient may present to the clinic complaining of sleepiness or at the request of a loved one with the complaint of snoring. The paradigmatic patient with SDB is an obese male with nocturnal snoring, witnessed apneas, frequent nocturnal awakenings, and excessive daytime sleepiness. However, these associations are less predictive in an older population. Other important symptoms of SDB include nocturia, insomnia, morning headaches, nocturnal confusion, and daytime impairments in mood and cognition. Sleepiness can be assessed with a standardized measure such as the Epworth Sleepiness Scale. It is often helpful to obtain corroborating information from a bed partner regarding snoring, witnessed apneas as well <a id="p647"></a>**[p. 647]** as additional features that may point to a comorbid sleep disorder. Snoring is indicative of a partially collapsed airway and is a useful predictor of the presence of OSA or future development of the condition. The lack of classic symptoms and findings of OSA should not preclude further evaluation for SDB, particularly in older patients.

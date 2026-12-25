@@ -40,6 +40,19 @@ Given that HSCs are at the apex of the hematopoietic differentiation, changes of
 
 *FIGURE 94-1. Model of hematopoietic stem cell (HSC) self-renewal and lineage differentiation. HSCs constitute only a small number of hematopoietic cells and undergo limited cycles of self-renewal during the whole life. The multipotent repopulating progenitors (MultiRP) derived from HSC can also self-renew and are the main source of daily hematopoiesis. Multipotent progenitors (MPP) lose self-renewal ability, but can differentiate into myeloid and lymphoid progenitor cells, which further differentiate into various blood cells residing in peripheral blood, lymph nodes, and tissues. Aging is associated impaired HSC function, leading to reduced differentiation and repopulation capabilities.*
 
+**In words (Figure 94-1)**
+
+1. Bone marrow: HSC then HSC; HSC then MultiRP.
+2. Bone marrow: MultiRP then MultiRP; MultiRP then MPP.
+3. Bone marrow: MPP then Lymphoid progenitor cell; MPP then Myeloid progenitor cell.
+4. Bone marrow to Blood: Lymphoid progenitor cell then T cell, B cell, and NK cell.
+5. Bone marrow: Myeloid progenitor cell then Erythroblast.
+6. Bone marrow to Blood: Myeloid progenitor cell then Neutrophil, Dendritic cell, Eosinophil, Monocyte, and Basophil.
+7. Bone marrow to Blood: Erythroblast then Erythrocytes.
+8. Bone marrow to Blood: Megakaryocyte then Platelet.
+9. Blood to Lymph node: T cell then T cell; B cell then B cell; NK cell then NK cell; Dendritic cell then Dendritic cell.
+10. Blood to Tissue: Dendritic cell then Dendritic cell; Eosinophil then Eosinophil; Monocyte then Macrophage; Basophil then Mast cell.
+
 encountering bone marrow stress. Furthermore, as a type of stem cells, HSCs have the capacity to propagate themselves through symmetrical divisions. However, if somatic mutations of leukemia-associated driver genes occur during the process, a genetically identical, hematological malignancy precursor clone would expand predominantly and indefinitely. This phenomenon, known as the clonal hematopoiesis of indeterminate potential (CHIP), is associated with an increased risk of myeloid malignancy in the older adult. Lastly, recent advances in single-cell sequencing revealed that the population of HSCs are heterogeneous with various differentiation potentials. Aging is associated with preferentially increased myelopoiesis and decreased lymphopoiesis, which would impair innate and adaptive immunity, leading to high infection rate in older adults (Figure 94-2).
 
 ### Hematopoietic Stem Cell Functional Decline
@@ -55,6 +68,12 @@ Aging is associated with the accumulation of somatic mutations in HSCs. However,
 ![Figure 94-2](hazzard8e_ch94_figure-94-2_p1475.webp)
 
 *FIGURE 94-2. Hallmarks of aged hematopoietic system. The aged hematopoietic system is characterized by three key changes: functional decline, clonal hematopoiesis, and myeloid skewing. These changes lead to deficiency in stress-induced hematopoiesis, myeloproliferative disease, and impaired immunity.* *[sic — body text on pp. 1473 and 1475 specifies myeloid malignancies (such as AML and MDS), not myeloproliferative disease specifically.]*
+
+**In words (Figure 94-2)**
+
+1. Aged HSC, then 1. Functional decline, then Deficiency in stress-induced hematopoiesis.
+2. Aged HSC, then 2. Clonal hematopoiesis, then Myeloproliferative disease.
+3. Aged HSC, then 3. Myeloid skewing (Lymphoid cell, Myeloid cell), then Impaired immunity.
 
 mutations are silent and have no effect on the phenotype. Rarely, mutations occur at the loci of the leukemia-associated driver genes, conferring a selective growth advantage to the mutated cell. As a result, a substantial proportion of mature blood cells harboring the same mutation are produced—a process known as clonal hematopoiesis. Once the clonal outgrowth reaches a certain threshold, the process is then termed CHIP. Contradictory to its name, CHIP is generally regarded as the “first hit” for malignant transformation, and the presence of CHIP is associated with a 10-fold increased relative risk of myeloid malignancies. In addition, emerging evidence also associates CHIP with nonhematologic conditions, such as cardiovascular disease, chronic obstructive lung disease (COPD), autoimmune disorders, and death.
 
@@ -117,6 +136,12 @@ Tse’s group found a small acidic protein AF1q, originally discovered in patien
 ![Figure 94-4](hazzard8e_ch94_figure-94-4_p1478.webp)
 
 *FIGURE 94-4. Illustration of the bidirectional promoter. A bidirectional promoter regulates AF1q and SPEC1, which are actively involved in Wnt and Cdc42 signaling pathways for the hematopoietic stem cell aging process.*
+
+**In words (Figure 94-4)**
+
+1. Promoter, then two opposite branches: SPEC1 (ATG to STOP) and AF1q (ATG to STOP).
+2. Left branch: Promoter, then SPEC1 (ATG to STOP); GTP with Cdc42, then SPEC1; SPEC1 inhibits JNK.
+3. Right branch: Promoter, then AF1q (ATG to STOP), then Notch signaling and Wnt signaling.
 
 ## EXTRINSIC MECHANISMS OF HSC AGING
 

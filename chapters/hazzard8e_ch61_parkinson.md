@@ -463,6 +463,13 @@ Recent data suggest that specialist care through a neurologist specifically is a
 
 > *FIGURE 61-2. Schematic diagram depicting the natural history of progressive changes in Parkinson disease (PD) attributable to both dopaminergic and nondopaminergic (“extranigral”) pathologies. With advancing disease duration, medical comorbidities and other neuropathologies exert additive/synergistic effects on overall motor and nonmotor disease burden in PD.*
 
+**In words (Figure 61-2)**
+
+1. Pathologic stages of Parkinson disease.
+2. Left to right across Time: PD as a predominant dopaminergic denervation disease ("nigropathy"), then Advancing PD as a multisystem degeneration syndrome.
+3. Three widening wedges across Time, stacked top to bottom toward Severity of disease burden: first α-Syn, Nigral ↓ DA; then Extranigral neurodegenerations; then Aging/medical comorbidities.
+4. Downward arrow on the right: then Severity of disease burden.
+
 ## Conclusion
 
 Parkinsonian conditions including PD are common sources of disability in older individuals and are typically responsive to a wide variety of treatments. Longitudinal care with skilled geriatric and neurology providers is perhaps the most important step to ensure an individualized medical approach that prioritizes quality of life.

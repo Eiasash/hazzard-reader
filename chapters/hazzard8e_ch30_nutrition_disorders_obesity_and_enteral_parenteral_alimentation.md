@@ -643,6 +643,15 @@ Initial management of patients with PEM and/or weight loss should include a thor
 
 ![Figure 30-8](hazzard8e_ch30_figure-30-8_p427.webp)
 
+**In words (Figure 30-8)**
+
+1. Reported Weight Loss ≥5%, then Document/Confirm Weight Loss, then Adequate Caloric Intake? (Dietitian referral as needed to assess).
+2. Adequate Caloric Intake? (Dietitian referral as needed to assess) — if No, then Adequate access to food?; if Yes, then Malabsorption.
+3. Adequate access to food? — if No, then Social factors; Assistance needs?; Meals on wheels; Daycare; if Yes, then Oral or swallowing problems?
+4. Oral or swallowing problems? — if Yes, then Dental/denture care; Other evaluation as indicated; if No, then Anorexia.
+5. Anorexia, then Depression? (if Yes, then Counseling; Antidepressants); Drugs? (if Yes, then Review/reduce alcohol use?); Disease? (if Yes, then Treat condition; Nutritional support?); Dysgeusia? (if Yes, then Poor oral health, drugs?; Zinc deficiency?).
+6. Malabsorption — if Yes, then Treat specific cause; if No, then Altered metabolism/catabolism: Endocrinopathy? (thyroid, diabetes); Malignancy?; Infection? (endocarditis, TB); Advanced heart failure; Hypoxemic lung disease? (May also be associated with anorexia: Malignancy?; Infection? (endocarditis, TB); Advanced heart failure; Hypoxemic lung disease?).
+
 ### Management
 
 **General considerations** Older persons who are not meeting their protein and caloric requirements through oral intake should be considered for nutritional support. Table 30-11 outlines approaches to nutritional support and factors to consider in deciding whether to pursue specific interventions. The urgency for nutritional interventions relates to the degree of protein-calorie depletion at the time of diagnosis coupled with the expected magnitude and duration of inadequate nutrition. In the hospital setting, clinicians must consider that patients may have been suffering from PEM for some time prior to admission. Therefore, delay in instituting nutritional support while waiting for improved intake should be avoided. One approach is to intervene if a patient has a 5- to 7-day period of severely limited intake or for weight loss more than 10% of preillness weight in a hospitalized patient. However, attempts should be made to prevent PEM rather than wait for this degree of PEM to develop because weight loss and undernutrition are associated with worse clinical outcomes, and recovery of lost LBM is often difficult. This is particularly important in severe stress states (eg, sepsis, major injury) where protein catabolism can lead to LBM losses that approach 0.6 kg/day. In support of early intervention when the development of PEM is likely, a trial of enteral nutrition among patients with major injury found that early (within 24 hours) enteral feeding had clinical benefits over tube feeding started later in the course of hospitalization.
@@ -702,6 +711,13 @@ Determination of the care preferences of the patient is a critical component of 
 ![Figure 30-9](hazzard8e_ch30_figure-30-9_p428.webp)
 
 *FIGURE 30-9. An algorithmic approach to nutritional support.*
+
+**In words (Figure 30-9)**
+
+1. Nutrition assessment, then Presence of, or high risk for, protein-energy malnutrition (PEM).
+2. Then Would prevention or treatment of PEM improve prognosis or quality of life? — if No, then Supportive Care; if Yes, or possibly, then Can requirements be met with oral foods and supplements?
+3. Can requirements be met with oral foods and supplements? — if Yes (or possibly), then Frequent small meals, snacks; Assess/meet diet preferences; Protein-energy supplements; Physical activity; Appetite stimulants?; Monitor, reassess; if No, decision to initiate specialized nutrition support, then Functional GI Tract?
+4. Functional GI Tract? — if Yes, then Enteral nutrition; if No, then Parenteral nutrition.
 
 <span id="ch30-supplement" data-reader-metadata="exam"></span>The role for high-protein, high-calorie oral nutritional supplements is not clear. While meaningful clinical benefits may occur in malnourished older adults, the effects are less clear in persons with dementia or other progressive illnesses, particularly in the outpatient setting. A Cochrane Library review concluded that oral nutritional supplements produce modest (2% on average) weight gain, may reduce mortality in undernourished individuals, and may reduce hospital complications, but evidence for functional benefits or reduced length of hospital stay is lacking. As the greatest mortality impact was found in hospitalized malnourished patients age 75 or older who received high-calorie supplements, it seems reasonable to recommend such supplements in older hospitalized patients with, or at high risk for, PEM. Higher-calorie “plus” variety nutritional supplements (1.5–2.0 kcal/mL) are preferred over standard (1 kcal/mL) formulas, as costs are only slightly higher. Furthermore, because they deliver higher calorie content per milliliter ingested, patients do not need to drink as much volume to improve caloric intake. Supplements should be provided between, rather than with, meals as this appears to result in less compensatory decreases in food intake at mealtime, thereby more effectively increasing total daily caloric intake. However, even if total caloric intake is only marginally improved, the provision of energy from nutritionally dense supplement sources may be beneficial due to improved protein and micronutrient intake.
 

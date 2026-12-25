@@ -112,6 +112,13 @@ The ICU is another location in the inpatient setting with the most opportunities
 
 *FIGURE 70-3 A. Inpatient criteria: guide for primary teams to prompt palliative care consultation on day of admission. B. Inpatient criteria: guide for primary teams to prompt palliative care consultation on subsequent days of hospital admission.*
 
+**In words (Figure 70-3)**
+
+1. A: Patient with life-threatening or life-limiting condition, then Hospital admission day 1.
+2. From Hospital admission day 1, then: Would you be surprised if the patient passed away in 12 mo?; Difficult to control physical or psychological symptoms; > 1 admission for same reason in last several months; Complex home environment, transition across care settings; Failure to thrive: functional decline, anorexia, weight loss.
+3. B: Patient with life-threatening or life-limiting condition, then Subsequent hospital days.
+4. From Subsequent hospital days, then: Would you be surprised if the patient passed away in 12 mo?; Difficult to control physical or psychological symptoms; ICU length of stay > 7 d; Clarification of goals of care or resuscitation preference; Assistance with prognostication.
+
 <p data-content-block="how-to-read"><strong>How to read the inpatient triggers for palliative care consultation</strong></p>
 
 - **What it is for:** prompts for the hospital team to call palliative care for a patient with a life-threatening or life-limiting illness, on the day of admission (A) and on later days (B).
@@ -133,6 +140,12 @@ Many older adults with complex care needs are living and now also dying in the c
 ![Figure 70-4](hazzard8e_ch70_figure-70-4_p1083.webp)
 
 *FIGURE 70-4. Palliative care delivery models in the community.* *(Note: the outpatient-clinic box in the printed figure misprints "Embedded" as "Embeded" [sic].)*
+
+**In words (Figure 70-4)**
+
+1. Community-based palliative care, then Home: Bridge program (hospital); Bridge program (hospice); Community nursing agency.
+2. Community-based palliative care, then Skilled nursing facility/Assisted living facility: Hospital-affiliated consults; Hospice-affiliated consults; Independent consults; Palliative-trained staff.
+3. Community-based palliative care, then Outpatient clinic: Comanagement clinic; Embeded in subspecialty clinic; Free-standing clinic.
 
 ## PALLIATIVE CARE IN THE CLINIC
 

@@ -208,6 +208,14 @@ Clinical manifestations of C difficile infection range from asymptomatic carriag
 
 *FIGURE 84-2. Clinical manifestations of Clostridium difficile infection.*
 
+**In words (Figure 84-2)**
+
+1. Asymptomatic carriage.
+2. Then Mild diarrhea.
+3. Then Severe diarrhea.
+4. Then Life-threatening pseudomembranous colitis.
+5. Then Toxic megacolon.
+
 <a id="p1305"></a>**[p. 1305]**
 
 their high cost, need for specialized laboratory techniques, and length of time to make the diagnosis, but may be helpful if stool toxin assay results are equivocal.

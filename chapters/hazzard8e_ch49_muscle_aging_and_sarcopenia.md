@@ -118,6 +118,15 @@ Finally, the FNIH group, now named Sarcopenia Definition and Outcomes Consortium
 
 ![Figure 49-2](hazzard8e_ch49_figure-49-2_p733.webp)
 
+**In words (Figure 49-2)**
+
+1. **1990–2010:** No consensus definitions (Low muscle mass); then
+2. **2010:** ESPEN (Low muscle mass; Slow gait speed) and EWGSOP (Low muscle mass; Low muscle strength; Low physical performance); then
+3. **2011:** IWGS (Low muscle mass; Slow gait speed) and SSCWD (Low muscle mass; Slow gait speed); then
+4. **2014:** AWGS (Low muscle mass; Low muscle strength; Low physical performance) and FNIH (Low muscle mass; Low muscle strength); then
+5. **2019:** EWGSOP2 (Low muscle strength; Low muscle mass; [low physical performance]); then
+6. **2020:** AWGS (Low muscle mass; Low muscle strength; Low physical performance) and SDOC (Low muscle strength; Slow gait speed).
+
 ## EPIDEMIOLOGY
 
 Sarcopenia is a relatively common condition in old age with adverse effects on current as well as future health. Estimates of disease prevalence and incidence are changing with the availability of more accurate definitions. The prevalence of sarcopenia using definitions that only consider low muscle mass can be as high as 40% in community dwelling older persons. However, when muscle function is also included, estimates of the prevalence of sarcopenia in the community are around 10% to 15%. The incidence of new cases of sarcopenia in older adults may be higher than 3% per year, although this has been less studied. There are no clear

@@ -52,6 +52,21 @@ In estimating life expectancy, it is useful to have a general idea of the distri
 
 *Figure 11-1. Algorithm for decisions on preventive medical interventions in older adults.*
 
+**In words (Figure 11-1)**
+
+1. Estimate life expectancy (LE). Consider the use of life expectancy charts or validated mortality risk calculators. Several risk calculators are available at e-prognosis.org.
+2. Then determine the time-to-benefit (TTB) for a preventive intervention. Determine when the individual may experience benefits of the intervention. Example: Mammography has an expected time-to-benefit of 10 years.
+3. Then: What are the harms and benefits? Harms (Direct or Indirect): Medical testing; Psychological harms; Physical harms. Benefits: Prevention of illness; Mortality benefits; Quality of life.
+4. Then elicit the patient's values and preferences. Consider discussing prior experiences with testing and whether the individual would be open to further workup for abnormal results.
+5. Then (from steps 1 to 4): Shared decision making on preventive intervention.
+6. Balancing LE and TTB:
+   - A) If LE >> TTB, then patient is more likely to be benefit. Prevention recommended.
+   - B) If LE << TTB, then patient is more likely to be harmed. Preventive intervention NOT recommended.
+   - C) If LE ≈ TTB, then estimated benefits and harms are similar in magnitude. Patient preferences should drive decision making.
+7. Provide information on the harms, benefits, and potential downstream testing or procedures.
+8. Incorporate values and preferences into clinical recommendations.
+9. Additional considerations: Use visual displays of data to improve comprehension; Provide context for decisions in relation to competing medical priorities or risks (eg, "your other health issues should take priority"); Create a plan to regularly re-evaluate the need to continue to the preventive intervention.
+
 <a id="p159"></a>**[p. 159]**
 
 ![Figure 11-2](hazzard8e_ch11_figure-11-2_p159.webp)

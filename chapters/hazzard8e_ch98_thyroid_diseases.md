@@ -103,6 +103,13 @@ When thyroid dysfunction is suspected clinically, the first step is to measure a
 
 > *FIGURE 98-3. Classification of thyroid dysfunction based on thyroid-stimulating hormone (TSH) and free thyroxine (free T4) testing.*
 
+**In words (Figure 98-3)**
+
+1. Clinical Suspicion of Thyroid Dysfunction, then TSH.
+2. From TSH: if Low (Hyperthyroid), then Free T4; if Normal, then Euthyroid; if High (Hypothyroid), then Free T4.
+3. From Low (Hyperthyroid), then Free T4: if High, then Overt; if Normal, then Subclinical hyperthyroid.
+4. From High (Hypothyroid), then Free T4: if Normal, then Subclinical hypothyroid; if Low, then Overt.
+
 <p data-content-block="how-to-read"><strong>How to read the classification of thyroid dysfunction</strong></p>
 
 - **What it is for:** classifies suspected thyroid dysfunction in two laboratory steps.
@@ -266,6 +273,25 @@ Treatment of precipitating factors and supportive therapy for any associated met
 
 > *FIGURE 98-4. General therapeutic approach to the management of subclinical hypothyroidism in nonpregnant adults. <sup>a</sup>Recommendation is based on an association of subclinical hypothyroidism with increased rates of the outcomes listed and is not based on clinical trial evidence that treatment can reduce these outcomes. (Reproduced with permission from Biondi B, Cappola AR, Cooper DS. Subclinical hypothyroidism: a review. _JAMA_. 2019;322[2]:153–160.)*
 
+**In words (Figure 98-4)**
+
+1. Diagnosis of an elevated serum thyrotropin (TSH) level in a nonpregnant adult.
+2. Confirmation of persistent subclinical hypothyroidism:
+   - Initial thyrotropin level 4.5–14.9 mU/L, repeat measurement and document normal free thyroxine level in 1–3 months.
+   - Initial thyrotropin level ≥15 mU/L, repeat measurement and document normal free thyroxine level in 1–2 weeks.
+3. Treatment initiation considerations (by Thyrotropin level, mU/L, for Patients <65 years and Patients ≥65 years):
+   - Thyrotropin level 0.4–4.4 mU/L (Patients <65 years and Patients ≥65 years): Normal thyrotropin reference range.
+   - Subclinical hypothyroidism, Grade 1, Thyrotropin level 4.5–6.9 mU/L:
+     - Patients <65 years: Measure thyroid peroxidase (TPO) antibodies; Annual follow-up thyrotropin measurement of asymptomatic patients; Consider treatment with levothyroxine (LT4) in patients with Multiple symptoms of hypothyroidism, Positive TPO antibodies, Progressively increasing thyrotropin levels, A plan for pregnancy, or Goiter.
+     - Patients ≥65 years: Treatment is not recommended.
+   - Subclinical hypothyroidism, Grade 1, Thyrotropin level 7.0–9.9 mU/L:
+     - Patients <65 years: Treat with LT4 to reduce risk of fatal stroke and coronary heart disease (CHD) mortalityᵃ.
+     - Patients ≥65 years: Consider treatment with LT4 to reduce risk of CHD mortalityᵃ.
+   - Subclinical hypothyroidism, Grade 2, Thyrotropin level ≥10.0 mU/L (Patients <65 years and Patients ≥65 years): Treat with LT4 to reduce risk of progression to overt hypothyroidism, heart failure, CHD events, and CHD mortalityᵃ.
+4. Treatment follow-up:
+   - If treatment is initiated, measure thyrotropin level in 6 weeks and adjust LT4 dose if necessary.
+   - Once target thyrotropin level is reached, perform annual measurement to confirm that it remains within the target range.
+
 Potential effects of mild thyroid deficiency include hypercholesterolemia, decreased [sic - increased] systemic vascular resistance, and diminished cardiac contractility. There is a dose-response relationship between the degree of TSH elevation and incident risk of cardiovascular disease and heart failure in people with untreated subclinical hypothyroidism. Independently of age, a TSH concentration of 10 mIU/L or higher predicts increased cardiovascular mortality, coronary heart disease, and heart failure. A TSH concentration of 7 mIU/L or higher predicts cardiovascular mortality. However, subclinical hypothyroidism is not associated with fractures, dementia, or depression. Although skeletal muscle function is impaired in hypothyroidism, one study found older individuals with subclinical hypothyroidism to have better physical function than their euthyroid counterparts, and another showed decreased mortality in older individuals with subclinical hypothyroidism. Treatment of subclinical hypothyroidism did not improve fatigue or hypothyroid symptoms in a randomized trial of individuals aged 60 or older. However, no randomized trials with clinical endpoints have been performed.
 
 > **[sic]** TRUST enrolled adults aged 65 years or older with persistent subclinical hypothyroidism. [Stott et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28402245/).
@@ -321,6 +347,18 @@ The evaluation of a thyroid nodule does not differ by age. The main consideratio
 ![Figure 98-5](hazzard8e_ch98_figure98-5.webp)
 
 > *FIGURE 98-5. Algorithm for management of patients presenting with nodular thyroid disease, based on results of fine-needle aspiration (FNA).*
+
+**In words (Figure 98-5)**
+
+1. Thyroid Nodule Meeting Criteria for Evaluation, then Fine-Needle Aspiration.
+2. From Fine-Needle Aspiration: Benign.
+3. From Fine-Needle Aspiration: if Nondiagnostic, then Repeat with ultrasound guidance.
+4. From Fine-Needle Aspiration: if Malignant, then Thyroidectomy.
+5. From Fine-Needle Aspiration: if Suspicious for malignancy, then Thyroidectomy.
+6. From Fine-Needle Aspiration: if Atypia of undetermined significance (AUS) or follicular cells of undetermined significance (FLUS), then Repeat FNA, molecular testing, or both; then Benign, or then Lobectomy or thyroidectomy if suspicious for malignancy.
+7. From Fine-Needle Aspiration: if Follicular neoplasm (FN) or suspicious for FN, then Thyroid scan if low or borderline low TSH; then Nonfunctioning or Functioning.
+8. If Nonfunctioning, then Repeat FNA, molecular testing, or both (then Benign, or then Lobectomy or thyroidectomy if suspicious for malignancy).
+9. If Functioning, then Benign.
 
 ### Benign Nodular Disease
 

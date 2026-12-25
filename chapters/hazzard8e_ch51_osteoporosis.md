@@ -275,6 +275,27 @@ The FRAX index (http://www.shef.ac.uk/FRAX) estimates the absolute risk of suffe
 
 > *FIGURE 51-7. Clinical algorithm for the combined assessment and management of osteoporosis and sarcopenia in older persons. (Reproduced with permission from Kirk B, Zanker J, Duque G. Osteosarcopenia: epidemiology, diagnosis, and treatment-facts and numbers. J Cachexia Sarcopenia Muscle. 2020;11[3]:609–618.)*
 
+**In words (Figure 51-7)**
+
+1. Identify those at risk: Fall(s), Fracture(s), ≥ 65 years, SARC-F positive; then:
+   - Apply sarcopenia diagnostic algorithm; and
+   - DXA BMD, Request body composition (then ALM, then Apply sarcopenia diagnostic algorithm).
+2. From Apply sarcopenia diagnostic algorithm:
+   - if Sarcopenia absent, then Repeat algotihm in 2 years;
+   - if Sarcopenia present, then Sarcopenia alone (then Manage as per relevant guidelines), or Sarcopenia AND Osteoporosis OR Osteopenia.
+3. From DXA BMD, Request body composition:
+   - if Low or no trauma fracture, then Osteoporosis OR Osteopenia;
+   - if T-score < −1, then Osteoporosis OR Osteopenia;
+   - if T-score > −1 AND no low or no trauma fractures, then Osteoporosis AND Osteopenia absent, then Repeat DXA 2 years.
+4. From Osteoporosis OR Osteopenia:
+   - if Osteoporosis OR Osteopenia alone, then Manage as per relevant guidelines;
+   - if Sarcopenia AND Osteoporosis OR Osteopenia, then Osteosarcopenia.
+5. From Osteosarcopenia, then:
+   - Assessment: Investigate for secondary causes; Falls risk assessment; Optimize comorbidities.
+   - Nonpharmacological approach: Progressive resistance training; Balanced diet including protein, calcium, vit D, creatine.
+   - Pharmacological approach: Vitamin D/calcium supplementation; Protein supplementation (1–1.5 g/kg/day); Antiresorptive or anabolic therapies for osteoporotic component.
+   - Follow-up: Review treatment and progress at least yearly.
+
 Since many osteoporotic fractures result from falls (Chapter 43) or the simultaneous presence of sarcopenia (Chapter 49), it is essential to assess patients for fall risk and sarcopenia and institute preventive measures where appropriate. **Figure 51-7** proposes a practical diagnostic algorithm to identify osteoporosis and sarcopenia in clinical practice. The risk factors for osteoporosis and sarcopenia are almost identical; thus, identification of secondary causes of osteoporosis should trigger the assessment for the presence of sarcopenia. The causes of falls are often multifactorial and include medications, poor vision, impaired cognition, maladaptive devices, alcohol, orthostatic hypotension, impaired balance and gait, environmental hazards, and lower extremity weakness. Recent studies suggest that specific performance measures can help to identify those at greater risk of falling. Individuals who
 
 <a id="p771"></a>**[p. 771]**

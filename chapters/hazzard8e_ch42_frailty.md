@@ -128,6 +128,19 @@ In describing their theoretical construct of frailty, the authors of the frailty
 
 > *FIGURE 42-2. Schematic representation of the pathologic vicious cycle proposed to lead to a progressive decline in health and function according to the physical frailty model. (Reproduced with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. _J Gerontol A Biol Sci Med Sci._ 2001;56[3]:M146–M156.)*
 
+**In words (Figure 42-2)**
+
+1. Neuroendocrine Dysregulation, then Anorexia of aging, then Chronic Undernutrition (Inadequate intake of protein and energy; micronutrient deficiencies).
+2. From Chronic Undernutrition (Inadequate intake of protein and energy; micronutrient deficiencies), two arrows proceed: via Negative Energy Balance (dashed arrow), then Weight Loss, then (dashed arrow) Loss of muscle mass / Sarcopenia; and via Negative Energy Balance and Negative Nitrogen Balance (solid arrow), then Loss of muscle mass / Sarcopenia.
+3. Aging: Senescent Musculoskeletal changes, then Loss of muscle mass / Sarcopenia; Disease, then Loss of muscle mass / Sarcopenia.
+4. From Loss of muscle mass / Sarcopenia, three arrows proceed: then ↓ Resting Metabolic Rate; then ↓ Strength & Power; then ↓ V̇O₂ max.
+5. ↓ Resting Metabolic Rate, then ↓ Total Energy Expenditure.
+6. ↓ Strength & Power, then ↓ Walking Speed; ↓ V̇O₂ max, then ↓ Walking Speed.
+7. From ↓ Walking Speed, two arrows proceed: then ↓ Activity; then Disability.
+8. From Disability, two arrows proceed: then ↓ Activity; then Dependency.
+9. ↓ Activity, then ↓ Total Energy Expenditure.
+10. ↓ Total Energy Expenditure, then (crossed by a double vertical bar || linked from Anorexia of aging) Chronic Undernutrition (Inadequate intake of protein and energy; micronutrient deficiencies).
+
 Thus, the defining elements of frailty represent both the diagnostic criteria for the syndrome and the core features of its pathophysiology. In particular, the phenotype of frailty was defined by five characteristics ( **Table 42-2** ): unintentional weight loss, weakness, exhaustion, slowness, and low activity.
 
 <span id="exam-p619-mcq-e1593b4c91f0875d66348128" data-exam-ids="mcq-e1593b4c91f0875d66348128" data-exam-read-page="619" data-reader-metadata="exam"></span>Those individuals who meet at least three of the five criteria are considered frail, while those individuals who meet two criteria out of five are considered as prefrail. *[sic — One or two Fried phenotype criteria indicate the intermediate or prefrail state. Three or more indicate frailty, as Table 42-3 on p621 also states.]* [Fried et al., 2001](https://pubmed.ncbi.nlm.nih.gov/11253156/) Of note, the presence of one criterion alone may constitute a risk factor but does not represent frailty itself, because frailty is considered a multisystemic syndrome. Using this operational definition, the severity of frailty is associated with risk for disability and loss of independence, even in the absence of an acute precipitant. In addition, frailty is associated with the presence of specific chronic diseases, particularly those with an inflammatory etiology, and patients with chronic multimorbidity are likely to be frail or have high risk of developing frailty. While frailty incidence
@@ -139,6 +152,15 @@ rises with increasing age independent of chronic diseases, the association with 
 ![Figure 42-3](hazzard8e_ch42_figure42-3.webp)
 
 > *FIGURE 42-3. A model pathway of physical frailty derived from the cycle presented in **Figure 42-2** that links biology and disease to physiology and signs and symptoms of physical frailty. (Reproduced with permission from Walston J, Hadley EC, Ferrucci L, et al. Research agenda for frailty in older adults: toward a better understanding of physiology and etiology: summary from the American Geriatrics Society/National Institute on Aging Research Conference on Frailty in Older Adults. _J Am Geriatr Soc._ 2006;54[6]:991–1001.)*
+
+**In words (Figure 42-3)**
+
+1. Molecular & Disease: Gene variation, then Oxidative stress, Mitochondrial deletions, Shortened telomeres, DNA damage, Cell senescence; Gene variation, then Impaired Physiological; Gene variation, then Inflammatory diseases.
+2. Oxidative stress, Mitochondrial deletions, Shortened telomeres, DNA damage, Cell senescence, and Inflammatory diseases connect to each other with a bidirectional arrow.
+3. Oxidative stress, Mitochondrial deletions, Shortened telomeres, DNA damage, Cell senescence, then Impaired Physiological; Inflammatory diseases, then Impaired Physiological.
+4. Inside Impaired Physiological: Inflammation (• Interleukin-6) and Neuroendocrine dysregulation (• Insulin-like growth factor-1, • Dehydroepiandrosterone-sulfate, • Sex steroids) connect to each other with a bidirectional arrow.
+5. Inside Impaired Physiological: Inflammation (• Interleukin-6), then Anorexia, Sarcopenia, osteopenia, • Immune function, • Cognition, • Clotting, • Glucose metabolism; Neuroendocrine dysregulation (• Insulin-like growth factor-1, • Dehydroepiandrosterone-sulfate, • Sex steroids), then Anorexia, Sarcopenia, osteopenia, • Immune function, • Cognition, • Clotting, • Glucose metabolism.
+6. Impaired Physiological, then Clinical: Slowness, Weakness, Weight loss, Low activity, Fatigue.
 
 The phenotypic approach to frailty is appealing because it can be assessed easily and quickly using the Physical Frailty Phenotype, per **Table 42-3** , and also because it is based on a solid pathophysiologic model that highlights opportunities for interventions. However, this approach to frailty also has a few drawbacks. The first problem is the lack of a specific cognitive dimension, which is in contrast with the clinical experience that cognitive impairment often accompanies frailty. Indeed, the subgroup of older patients who experience “dual” decline of mobility and cognition appear to be at very high risk of developing functional decline and disability. A second problem is the inclusion of weight loss in the syndrome. Unexplained weight loss is a strong biomarker of health decline with aging. However, given the increasing prevalence of obesity, a sarcopenic-obesity variant of frailty is becoming more and more frequent, and this variant may be missed by the weight loss criterion. Third, the threshold selected for the definition of some of the criteria are based on distributions in the CHS population, which may not be fully representative of all clinical populations in the United States. Despite these limitations, this definition of frailty has proven to be a useful tool both for research and clinical applications, and it has been adapted for many studies and uses. Examples of the many successful applications are given later in this chapter.
 
@@ -228,6 +250,12 @@ to frailty and late-life decline: (1) signaling networks that maintain homeostas
 ![Figure 42-4](hazzard8e_ch42_figure42-4.webp)
 
 > *FIGURE 42-4. Schematic representation of the domains of the aging phenotype and their relationship with frailty and multiple downstream geriatric syndromes. (Reproduced with permission from Longo DL, Fauci AS, Kasper DL, et al. _Harrison’s Principles of Internal Medicine._ 18th ed. New York, NY: McGraw Hill; 2012.)*
+
+**In words (Figure 42-4)**
+
+1. Aging, then Aging Phenotypes (four boxes): Changes in Body Composition; Energy Imbalance Production/Utilization; Homeostatic Dysregulation; Neurodegeneration.
+2. Changes in Body Composition, Energy Imbalance Production/Utilization, Homeostatic Dysregulation, and Neurodegeneration, then Physical and Cognitive FRAILTY (accompanied by Disease Susceptibility, Reduced Functional Reserve, Reduced Healing Capacity and Stress Resistance, Unstable Health, Failure to Thrive).
+3. Physical and Cognitive FRAILTY, then Geriatric Syndromes (nine boxes): Gait Disorders; Falls; Disability; Comorbidity; Urinary Incontinence; Decubitus Ulcers; Sleep Disorders; Delirium; Cognitive Impairment.
 
 ### Signaling Networks That Maintain Homeostasis
 
@@ -350,6 +378,16 @@ The new paradigm of precision medicine provides an almost ideal entry for the fr
 ![Figure 42-5](hazzard8e_ch42_figure42-5.webp)
 
 > *FIGURE 42-5. Potential targets of frailty-focused research aimed at understanding the relationship between accelerated aging and frailty. (Reproduced with permission from Ferrucci and Fabbri, unpublished data.)*
+
+**In words (Figure 42-5)**
+
+1. **Clinical Manifestations of Frailty**: Physical Disability; Low Strength; Cognitive Impairment; Low Mobility; Weight Loss; Multi Morbidity; Polypharmacy; Depression.
+2. **Aging Biology**: Mitochondrial Dysfunction; Cell Senescence; Inflammation; Stem Cell Exhaustion; Genome Instability; Telomere Attrition; Epigenetic Alteration; Nutrient Sensing.
+3. **High-Throughput Biomarkers**: Genome; Methylation; Proteomics; Gene Expression; Metabolomics.
+4. **Environmental and Behavioral Risk Factors** (dashed circle in the center between the three domains).
+5. Two-way arrow: **Clinical Manifestations of Frailty**, then **Aging Biology**; and **Aging Biology**, then **Clinical Manifestations of Frailty**.
+6. Two-way arrow: **Clinical Manifestations of Frailty**, then **High-Throughput Biomarkers**; and **High-Throughput Biomarkers**, then **Clinical Manifestations of Frailty**.
+7. Two-way arrow: **Aging Biology**, then **High-Throughput Biomarkers**; and **High-Throughput Biomarkers**, then **Aging Biology**.
 
 <a id="p631"></a>**[p. 631]**
 ## Further Reading

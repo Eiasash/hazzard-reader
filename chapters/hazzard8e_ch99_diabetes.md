@@ -200,6 +200,14 @@ There is a decline in sensitivity to the metabolic effects of insulin with age. 
 
 > *FIGURE 99-4. Model for age-related hyperglycemia. Biological changes associated with risk factors give rise to alterations in both insulin secretion and insulin sensitivity.*
 
+**In words (Figure 99-4)**
+
+1. Risk factors (Lifestyle then Obesity; Comorbid conditions; Genetics; Aging) then Resistance to metabolic effects of insulin (Muscle cell; Fat cell) and Decreased pancreatic β-cell mass/function (Pancreas).
+2. Resistance to metabolic effects of insulin then Prediabetes, and then (?) Decreased pancreatic β-cell mass/function.
+3. Decreased pancreatic β-cell mass/function then Impaired adaptation to insulin resistance, then Prediabetes.
+4. Prediabetes then Type 2 diabetes.
+5. Type 2 diabetes then (Glucose toxicity?) Resistance to metabolic effects of insulin, and Type 2 diabetes then (Glucose toxicity?) Decreased pancreatic β-cell mass/function.
+
 <span id="diabetes-central-fat" data-reader-metadata="exam"></span>
 
 <span id="exam-mcq-f705217fdbb945bd5ee28a3c" data-exam-ids="mcq-f705217fdbb945bd5ee28a3c" data-exam-read-page="1564" data-reader-metadata="exam"></span>

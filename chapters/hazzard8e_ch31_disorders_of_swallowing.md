@@ -169,6 +169,12 @@ Age-related changes in the generation of lingual pressure also define presbyphag
 
 *FIGURE 31-6. Model for interactions of aging effects leading to clinical outcomes of dysphagia. The onset of sarcopenia along with other factors leads to presbyphagia, or age-associated changes in swallowing, in healthy older adults. When older adults experience comorbid age-related disease or conditions, such as stroke or dementia, they are at increased risk for the development of dysphagia. Dysphagia is associated with a variety of negative health outcomes, including dehydration, malnutrition, and pneumonia, that increase the risk for hospital readmissions, morbidity, and even death.*
 
+**In words (Figure 31-6)**
+
+1. Aging: Sarcopenia, Presbyphagia, Comorbidities, Dysphagia; then Pathology.
+2. Pathology: Dehydration, Malnutrition, Pneumonia; then Impact.
+3. Impact: Readmission, Morbidity, Mortality.
+
 ![Figure 31-7](hazzard8e_ch31_figure-31-7_p443.webp)
 
 *FIGURE 31-7. Healthy old swallowing documented with videofluoroscopy. A. Bolus in mouth ready for swallowing. B. Bolus pooled in vallecula and pyriform sinus during delayed onset of pharyngeal response. C. Bolus cleared of material when the swallow is completed. (Adapted with permission from Robbins J. Normal swallowing and aging. Semin Neurol. 1996;16[4]:309–317.)*

@@ -299,6 +299,14 @@ After the pathophysiologic diagnosis has been determined and the patient has bee
 
 ![Figure 62-3](hazzard8e_ch62_figure-62-3_p966.webp)
 
+**In words (Figure 62-3)**
+
+1. Acute focal neurological symptoms along with disabling neurological deficits, then Emergency evaluation in the emergency room, along with emergent head CT scan.
+2. If Intracranial hemorrhage, then: Admission to the hospital for close neurological monitoring; Blood pressure control; Consider neurosurgical evaluation; Reversal of coagulopathy; Other supportive care.
+3. If No intracranial hemorrhage or large stroke, then: if LKWT = 0–4.5 hours, consider IVT if eligible; or if WUS or LKWT 4.5–24 hours or unknown LKWT; both then go to CT angiogram head and neck or MR angiogram head and neck + CT or MR perfusion.
+4. Next, if Eligible for MT based on current guidelines, then Transfer to neuroangiosuite for intervention; if Ineligible for MT based on current guidelines, then Consider IVT in the extended window if the patient fulfills specific eligibility criteria for DWI-FLAIR mismatch or CT perfusion mismatch protocols based on availability.
+5. IVT = intravenous thrombolysis; MT = mechanical thrombectomy; WUS = wake up stroke; LKWT = last known well time.
+
 are directed at preventing common complications, such as DVT and aspiration pneumonia, and assisting with neurologic recovery through rehabilitation.
 
 #### Acute reperfusion therapies

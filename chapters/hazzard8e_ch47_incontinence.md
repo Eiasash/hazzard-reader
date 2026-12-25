@@ -243,6 +243,15 @@ A determination of PVR should be performed in patients at risk for retention, in
 
 > *FIGURE 47-2. Summary of assessment and initial management of geriatric urinary incontinence. (See referenced tables and text for details.)*
 
+**In words (Figure 47-2)**
+
+1. **Step 1: Focused history** — Assess goals of care; Targeted physical exam including mobility and cognitive assessment; then Reversible factors identified and treated (Tables 47-3 and 47-4); then go to Step 2.
+2. **Step 2: Determine need for caregiver involvement** — if Caregiver independent, then go to Step 3 (Caregiver independent); if Caregiver dependent, then go to Step 3 (Caregiver dependent).
+3. **Step 3: Multicomponent Strategy (Caregiver independent)** — Fluid management; Caffeine reduction; Constipation management; Pelvic floor muscle exercises and bladder control strategies (Table 47-10). If Treatment effective, then Reinforce as necessary; if Inadequate response, then go to Step 4.
+4. **Step 3: Multicomponent Strategy (Caregiver dependent)** — Fluid management; Caffeine reduction; Constipation management; 3-day trial of prompted voiding; Containment strategies (Table 47-10). If Treatment effective, then Reinforce as necessary; if Inadequate response, then go to Step 4.
+5. **Step 4: Medication Options** — In men: Selective α-blocker (monitor for orthostasis, avoid if frequent falls), consider 5α-reductase inhibitor; In men and women: Bladder relaxant (Table 47-12). If Treatment effective, then Continue to monitor; if Inadequate response after drug titration or intolerable side effects, then go to Step 5.
+6. **Step 5: Consider Other Treatment Options or Referral to Continence Specialist (Table 47-7)** — Percutaneous tibial nerve stimulation; Sacral neuromodulation; Cystoscopic injection of botulinum toxin; In men with BPE: Evaluation for prostate reduction procedure.
+
 <a id="p707"></a>**[p. 707]**
 
 voiding difficulty, or a history of urinary retention, and those taking medications with significant anticholinergic effects. Neither the history nor the physical examination is sensitive or specific enough for this purpose in geriatric patients. In these patients the PVR determination can be done by portable ultrasonography if equipment is available. To be accurate, the PVR determination should be done within a few minutes of a spontaneous continent or incontinent void. PVR values of less than 100 mL in the absence of straining to void generally reflect adequate bladder emptying in geriatric patients, whereas PVR values greater than 200 mL are abnormal. Values between 100 mL and 200 mL must be interpreted in the context of other patient symptoms. Noninvasive measurement of urinary flow rate in men may be helpful in identifying obstruction and/or bladder contractility problems.

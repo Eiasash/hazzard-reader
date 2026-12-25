@@ -44,6 +44,13 @@ In 2001, the WHO released the _International Classification of Functioning, Disa
 
 > *FIGURE 55-1. Schematic of the Nagi disablement model with definitions. The first disablement model was described by Nagi in the early 1960s. The initial disablement model focused on a linear progression to disability and has been replaced over time with new models such as the International Classification of Functioning, Disability, and Health (ICF). Importantly, the Nagi model was the first attempt to describe the process of disability.*
 
+**In words (Figure 55-1)**
+
+1. **Active pathology**: Normal cellular processes and homeostatic efforts to return to normal state are interrupted; then
+2. **Impairment**: Loss or abnormality at the organ or tissue level; then
+3. **Functional limitation**: Have physical or mental limitation at the individual level; then
+4. **Disability**: Have physical or mental limitation in a social context (ie, socially defined roles or tasks).
+
 Using the ICF model, we could describe an older woman, who has a history of osteoarthritis of the knees and hypertension, who presents to rehabilitation after a hip fracture. She lives alone in a second-floor apartment and has a daughter who lives at a distance 6 hours away. The patient has a large circle of friends and regularly attends social gatherings at the local senior center. **Figure 55-3** <a id="p819"></a>**[p. 819]** demonstrates how this patient’s problems might be placed in the ICF model, with the goal of generating hypotheses about the best treatment options. Important issues include not only improving the patient’s strength and walking ability but also addressing where she will live after discharge and how to keep her active in her community. Understanding the relationships between the different components and addressing them is the key to a successful rehabilitation.
 
 It is believed by many that the ICF framework has the potential to provide a standard disablement language, which could facilitate dialogue across disciplines. The ICF model attempts to reflect the interactions between different components of health and avoids the linear view of previous models. This framework also looks beyond disease and mortality to focus on how people live with their disabling conditions.
@@ -51,6 +58,15 @@ It is believed by many that the ICF framework has the potential to provide a sta
 ![Figure 55-2](hazzard8e_ch55_figure55-2.webp)
 
 > *FIGURE 55-2. International Classification of Functioning, Disability, and Health (ICF). The latest version of the ICF focuses on the interaction between various factors and the impact these factors have on health and functioning. Prior models focused on disability and portrayed the path to disability as a linear process. This model attempts to incorporate, from a biological, personal, and social perspective, a biopsychosocial view of health. (Reproduced with permission from World Health Organization. _Towards a Common Language for Functioning, Disability and Health._ Geneva, Switzerland: ICF; 2002.)*
+
+**In words (Figure 55-2)**
+
+1. **Health condition** (Diseases, disorders, injuries, or aging): two-way arrows connect to, then back from, **Body functions and structures**, **Activity**, and **Participation**.
+2. **Body functions and structures** (Physiologic functions and anatomic parts of body): two-way arrow to, then back from, **Activity**; also connected by two-way arrows to **Health condition** above and to **Environmental factors** and **Personal factors** below.
+3. **Activity** (Execution of a task or action): two-way arrows to, then back from, **Body functions and structures** and **Participation**; also connected by two-way arrows to **Health condition** above and to **Environmental factors** and **Personal factors** below.
+4. **Participation** (Application to a real-life situation): two-way arrow to, then back from, **Activity**; also connected by two-way arrows to **Health condition** above and to **Environmental factors** and **Personal factors** below.
+5. **Environmental factors** (Physical, social, and attitudinal environment in which people live): connected by two-way arrows to, then back from, **Body functions and structures**, **Activity**, and **Participation**.
+6. **Personal factors** (Characteristics of person not part of health condition or illness): connected by two-way arrows to, then back from, **Body functions and structures**, **Activity**, and **Participation**.
 
 <p data-content-block="how-to-read"><strong>How to read the International Classification of Functioning, Disability and Health (ICF)</strong></p>
 
@@ -63,6 +79,15 @@ It is believed by many that the ICF framework has the potential to provide a sta
 ![Figure 55-3](hazzard8e_ch55_figure55-3.webp)
 
 > *FIGURE 55-3. Using the ICF model to describe patient function. This figure demonstrates how a patient’s problems might be placed in the ICF model with the goal of generating hypotheses about the best treatment options. In the case of this patient with osteoarthritis and new hip fracture, the ICF model illustrates how addressing where the patient will live after discharge and how to keep the patient active in the community are as important as improving the patient’s strength and walking ability. Understanding the relationships between the different components and addressing them is the key to successful rehabilitation. (Data from WHO ICF model.)*
+
+**In words (Figure 55-3)**
+
+1. **Health condition:** New hip fracture; Osteoarthritis; Hypertension. Bidirectional arrows connect this box with **Body functions and structures**, **Activity**, and **Participation**.
+2. **Body functions and structures:** Impairment of ambulation due to hip fracture and knee pain. Bidirectional arrows connect this box with **Health condition**, **Activity**, **Environmental factors**, and **Personal factors**.
+3. **Activity:** Unable to walk long distances or climb stairs. Bidirectional arrows connect this box with **Health condition**, **Body functions and structures**, **Participation**, **Environmental factors**, and **Personal factors**.
+4. **Participation:** Missing social events/friends; Worried about remaining in apartment alone. Bidirectional arrows connect this box with **Health condition**, **Activity**, **Environmental factors**, and **Personal factors**.
+5. **Environmental factors:** Lives in second floor apartment; Lives alone, no available caregiver. Bidirectional arrows connect this box with **Body functions and structures**, **Activity**, and **Participation**.
+6. **Personal factors:** Great attitude; Large circle of friends. Bidirectional arrows connect this box with **Body functions and structures**, **Activity**, and **Participation**.
 
 <a id="p820"></a>**[p. 820]**
 

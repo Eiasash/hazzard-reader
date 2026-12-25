@@ -109,6 +109,16 @@ BPH, benign prostatic hyperplasia; BPE, benign prostatic enlargement; BOO, bladd
 
 ![Figure 38-5](hazzard8e_ch38_figure-38-5_p559.webp)
 
+**In words (Figure 38-5)**
+
+1. Recommended evaluation: Medical history; Physial exam; IPSS; Urinalysis; Consider PVR / uroflow — then branch to Complicated LUTS, Predominant/bothersome nocturia, or Standard treatment.
+2. If Complicated LUTS (Hematuria; Pain; Infection; Neurological disease; PVR > 300), then Urology referral.
+3. If Predominant/bothersome nocturia (Do Frequency-Volume Chart), then either Nocturnal polyuria (see text), or No polyuria then Standard treatment.
+4. Standard treatment (Address modifiable factors; Lifestyle discussion; Consider trial of medical therapy) — then Improvement (Continue therapy, routine follow-up), Failure then Urology referral, or First line: Alpha-blocker.
+5. First line: Alpha-blocker — then either Improvement (Continue therapy, routine follow-up), or Inadequate response / unable to tolerate.
+6. Inadequate response / unable to tolerate — then If urgency predominant, consider OAB treatment; Consider trial of PDE5; or Consider adding 5ARI if large prostate (dashed connectors between the three boxes) — then Improvement (Continue therapy, routine follow-up) (solid arrow) or Failure (dashed arrow) then Urology referral.
+7. Key: 5ARI, 5α-reductase inhibitor; OAB, overactive bladder; IPSS, International Prostate Symptom Score; LUTS, lower urinary tract symptoms; PDE5, phosphodiesterase 5; PVR, postvoiding residual volume; UTI, urinary tract infection.
+
 or physiologic measures. Older men always should be evaluated for causes of LUTS other than prostate disease. The history and review of systems should question patients about hematuria, dysuria, and pelvic pain (rare in benign prostate disease, more suggestive of infection, bladder stone, prostate or bladder cancers); episodes of urinary retention; cardiac symptoms (regarding possible congestive heart failure in patients with nocturia); bowel and sexual function; type and amount of fluid intake (in relationship to frequency and nocturia symptoms); and sleep disturbance. All medications (including nonprescription drugs) must be reviewed, with a focus on drugs that can decrease detrusor contractility (anticholinergics, calcium channel blockers), diuretics, drugs that can cause pedal edema and contribute to nocturia, and α-adrenergic agents.
 
 ### Symptom Indices

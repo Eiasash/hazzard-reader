@@ -36,6 +36,15 @@ HSCs in the bone marrow give rise to all blood cell lineages (Figure 3-1) and as
 
 *FIGURE 3-1. Schematic representation of hematopoiesis. Hematopoietic stem cells (HSCs) differentiate into lymphoid progenitors in the bone marrow that give rise to T cells (which develop in the thymus) and B cells, and myeloid progenitors that differentiate to monocytes, dendritic cells, neutrophils, basophils, eosinophils, as well as erythroid and megakaryocytic lineages. Aging is associated with impaired HSC differentiation and repopulation function and with a bias toward myeloid at the expense of lymphoid progenitors.*
 
+**In words (Figure 3-1)**
+
+1. Bone marrow: Pluripotent hematopoietic stem cell, then branches to Common lymphoid progenitor (in Bone marrow) and Common myeloid progenitor cell (in Bone marrow).
+2. Common lymphoid progenitor (in Bone marrow), then branches to B cell, T cell, and NK cell (in Blood).
+3. In Blood to Lymph nodes: B cell then to B cell (in Lymph nodes); T cell then to T cell (in Lymph nodes); NK cell then to NK cell (in Lymph nodes).
+4. Common myeloid progenitor cell (in Bone marrow), then branches to Neutrophil, Eosinophil, Dendritic cell, Monocyte, and Basophil (in Blood), and to Erythroblast and Megakaryocyte (in Bone marrow).
+5. In Blood to Lymph nodes and Tissue: Dendritic cell then branches to Dendritic cell (in Lymph nodes) and Dendritic cell (in Tissue); Monocyte then to Macrophage (in Tissue); Basophil then to Mast cell (in Tissue).
+6. In Bone marrow to Blood: Erythroblast then to Erythrocyte (in Blood); Megakaryocyte then to Platelets (in Blood).
+
 Aging is associated with impaired differentiation and repopulation of blood cell lineages upon transplantation; this has been most clearly demonstrated in model mouse systems, although the substantial effect of donor age on outcomes from HSC transplantation suggests a similar effect in humans. Notably, there appears to be a significant bias favoring development of progenitor stem cells for the myeloid lineage (which give rise to granulocytes, monocytes, macrophages, erythrocytes, and platelets) and diminished numbers of lymphoid progenitors responsible for B and T lymphocyte development. This likely contributes to the impairment in B and T cell development found in older adults, and it is attractive to speculate that increases in myeloid progenitors could contribute to age-associated myeloproliferative disorders. The mechanisms underlying these alterations in hematopoiesis remain incompletely understood, but likely involve stem cell-intrinsic changes such as the accumulation of cellular and DNA damage (with age-related chronic inflammation likely playing a contributing role) and telomere shortening in HSCs with age, as well as inefficient DNA replication and alterations in signaling pathways mediating the response to DNA damage. In addition, changes in the bone marrow microenvironment that interacts with HSCs to facilitate their maintenance, renewal, and differentiation are also likely to contribute; one example of this is the increased fat cell content of bone marrow with age, which may alter the production of cytokines, chemokines, and other factors influencing HSC function.
 
 ## OVERVIEW OF THE INNATE IMMUNE SYSTEM
@@ -73,6 +82,17 @@ The effects of age on innate immunity are complex, and reflect the diversity of 
 ![Figure 3-2](hazzard8e_ch3_figure-3-2_p50.webp)
 
 *FIGURE 3-2. Depiction of potential factors that contribute to age associated chronic inflammation. SASP, senescence-associated secretory phenotype.*
+
+**In words (Figure 3-2)**
+
+1. Cellular senescence, then to SASP.
+2. SASP, then branches to Proinflammatory cytokines (IL-6, TNFα) and to the box containing ATP, Mitochondrial DNA, nucleic acids, Urate crystals, and β-amyloid.
+3. Accumulation of dysfunctional cells, then to the box containing ATP, Mitochondrial DNA, nucleic acids, Urate crystals, and β-amyloid.
+4. Together these lead, then to PROINFLAMMATORY STATE.
+5. From the box containing ATP, Mitochondrial DNA, nucleic acids, Urate crystals, and β-amyloid, then to DAMPs inside the box containing Activate pathways in macrophages and dendritic cells, DAMPs, and TLRs, NLRP3 inflammasome, NFκB.
+6. From outside above: mTOR inhibitors, Metformin, Senolytics, Gut microbiome, then (with two arrows each labeled ?) toward the Proinflammatory cytokines (IL-6, TNFα) / SASP side and toward the PROINFLAMMATORY STATE / Activate pathways in macrophages and dendritic cells side.
+7. From the box containing Activate pathways in macrophages and dendritic cells, DAMPs, and TLRs, NLRP3 inflammasome, NFκB, then to Local/systemic inflammation.
+8. Key: SASP, senescence-associated secretory phenotype.
 
 ### Age-Associated Alterations in Innate Immune Cell Function (Table 3-2)
 
@@ -130,9 +150,22 @@ To accomplish this, the lymphocyte-specific recombinase activating genes (RAG) m
 
 *FIGURE 3-4A. Depiction of DNA rearrangement events occurring in B cells. The immunoglobulin (Ig) heavy chain locus is shown. VDJ recombination is initiated by lymphocyte-specific recombinase activating gene (RAG1 and RAG2)-induced breaks at specific sequences upstream of V, D, and J gene segments, with joining of breaks using generally expressed DNA nonhomologous end joining repair proteins. D to J gene rearrangement occurs first, followed by a V to DJ gene rearrangement to yield the complete heavy chain variable region gene recognizing antigen. IgM (expressing the μ constant region gene) is first expressed during an initial antibody response, with subsequent expression of additional Ig isotypes such as IgG subtypes, IgE, and IgA resulting from class switch recombination that deletes previously expressed constant region genes in mature B cells. Somatic hypermutation also occurs in mature B cells, a process where the Ig V region undergoes mutation to enhance affinity of antigen recognition. Both class switch recombination and somatic hypermutation require the B cell–specific protein activation-induced cytidine deaminase (AID), as well as generally expressed DNA repair proteins.*
 
+**In words (Figure 3-4A)**
+
+1. Ig heavy chain: VH, DH, JH, and CH (Cμ, Cδ, Cγ3).
+2. VDJ recombination (RAG mediated; DNA cleavage; KU 70, KU 80, ARTEMIS nuclease, DNA-PK, XRCC4, DNA ligase IV; DNA repair of RAG mediated breaks), then joined VH, DH, and JH segments with Cμ, Cδ, Cγ3.
+3. AID mediated, then two branches: Cμ, Cδ, Cγ3 (IgM); or Somatic hypermutation in germinal centers (U, U).
+4. From IgM: AID mediated and Class switch, then three branches: Cε (IgE), Cγ3 (IgG), or Cα (IgA).
+
 ![Figure 3-4B](hazzard8e_ch3_figure-3-4b_p54.webp)
 
 *FIGURE 3-4B. Depiction of T cell receptor (TCR) gene rearrangement. The TCR β chain genetic locus is shown. As in the immunoglobulin loci, RAG-1- and RAG-2-dependent cleavage at specific sequences upstream of TCR β V, D, and J segments, with D to J gene rearrangement occurring first, followed by V to DJ gene rearrangement. Joining of DNA breaks is accomplished by DNA nonhomologous end joining repair proteins.*
+
+**In words (Figure 3-4B)**
+
+1. T-cell receptor β-chain gene rearrangement starts with Vβ, Dβ1, Jβ1, Cβ1, Dβ2, Jβ2, Cβ2.
+2. RAG mediated, DNA cleavage, and DJ recombination, then Vβ, Dβ1 Jβ1, Cβ1.
+3. DNA repair of RAG mediated breaks (KU 70, KU 80, Artemis nuclease, DNA-PK, XRCC4, DNA ligase IV) and VDJ recombination, then Vβ Dβ1 Jβ1, Cβ1.
 
 In B cells, additional genetic steps are required for the evolution of a humoral immune response. Following gene rearrangement, an IgM BCR is generated (with surface IgM on B cells that can differentiate to a plasma cell secreting IgM with the same antigenic specificity), since the Cμ constant region is most proximal to the rearranged VDJ region. Following initial VDJ gene rearrangement and expression of a mature IgM BCR containing the Cμ constant region, a B cell–specific process known as heavy chain class switching results in the replacement of the C region exon with that of another isotype, and deletion of the intervening DNA (in this case, containing the previous Cμ region) while preserving the rearranged variable region gene. This process is the mechanism by which evolution of the humoral immune response occurs, from initial expression of IgM early in infection to subsequent expression of IgG and other isotypes. A B cell–specific protein, activation-induced cytidine deaminase (AID), is essential for heavy chain class switching. The mechanism of heavy chain class switching is still a subject of investigation, but is facilitated by transcription at highly repetitive regions of DNA found upstream of each C region exon, termed switch regions. Current models suggest that AID targets single-stranded regions of DNA exposed by transcription, and deaminates cytosine DNA residues to induce a mutation to uracil residues. These mutations are then subjected to generally expressed DNA excision repair proteins to generate double-stranded DNA breaks, which are then repaired by similar nonhomologous end-joining repair mechanisms utilized for VDJ recombination. The ability of AID to induce C to U mutations that are resolved by DNA repair processes also plays an essential role in another function critical to the memory B cell response—somatic hypermutation, the process by which rearranged variable region genes in mature B cells undergo additional mutation, resulting in improved affinity of the encoded immunoglobulin molecule for antigen (Figure 3-4A). Thus, mechanisms associated with maintaining the integrity of genomic DNA such as DNA repair pathways—which are likely affected by aging—play crucial roles in these fundamental processes in adaptive immunity.
 
@@ -153,6 +186,13 @@ survival of precursors with a successful β chain gene rearrangement. Subsequent
 ![Figure 3-6](hazzard8e_ch3_figure-3-6_p56.webp)
 
 *FIGURE 3-6. Overview of T cell development. T lymphopoiesis is closely linked to the state of T cell receptor gene rearrangement in the thymus, with initial β chain gene rearrangement followed by TCR α chain gene rearrangement in T cell precursors expressing both CD4 and CD8 (“double-positive” T cells). Following expression of a TCR on the cell surface (indicated in red), positive selection (+ selection), which selects for survival of T cells bearing TCRs that recognize host MHC class I or class II, and negative selection (– selection), which deletes potentially autoreactive T cells, occur in single-positive T cells (Single [+]) expressing CD4 or CD8.*
+
+**In words (Figure 3-6)**
+
+1. Bone marrow: Pluripotent HSC, then Common lymphoid progenitor.
+2. Thymus (Cortex): then Pre–T cell (β-chain gene rearrangement), then CD4+ CD8+ (α-chain gene rearrangement), then + selection.
+3. Thymus (Medulla): then Single (+) (– selection).
+4. Blood (Naïve T cells): then two branches: CD8+, or CD4+.
 
 ### Aging and T Cell Development and Function (Table 3-3)
 
@@ -200,6 +240,13 @@ Dramatic effects of aging on B cell development are found in mouse models; howev
 ![Figure 3-8](hazzard8e_ch3_figure-3-8_p59.webp)
 
 *FIGURE 3-8. Depiction of B cell development. Immunoglobulin gene rearrangement (first of the heavy chain genes, followed by light chain gene rearrangement) is crucial to B lymphopoiesis, resulting in generation of a library of mature B cells collectively expressing a highly diverse repertoire of surface immunoglobulin (the B cell antigen receptor). Encounter with a specific antigen results in expansion of a clone of B cells recognizing that antigen, and generation of memory B cells and plasma cells secreting immunoglobulin of the same specificity.*
+
+**In words (Figure 3-8)**
+
+1. Bone marrow (Antigen-independent): Pluripotent HSC, then Pro–B cell (Heavy chain gene rearrangement), then Pre–B cell (Light chain gene rearrangement).
+2. Blood (Antigen-independent): then Immature B cell (Surface Ig+), then Mature B cell.
+3. Blood (Antigen-dependent): then Activated B cell.
+4. From Activated B cell: then Memory cell; and with [Clonal expansion], then Plasma cell.
 
 ## EFFECTS OF AGE ON VACCINE RESPONSES
 

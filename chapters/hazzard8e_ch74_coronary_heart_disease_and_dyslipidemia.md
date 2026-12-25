@@ -82,6 +82,14 @@ CVD may be diagnosed following an acute cardiovascular presentation, identificat
 
 *FIGURE 74-3. Fourth universal definition of myocardial infarction: a model for interpreting myocardial injury. URL, upper reference limit.*
 
+**In words (Figure 74-3)**
+
+1. Troponin ≥ 99th percentile of the URL, then either Rise and/or fall in troponin (step 2) or Stable troponin level (step 5).
+2. If Rise and/or fall in troponin, then either With signs/symptoms of acute ischemia (step 3) or Without signs/symptoms of acute ischemia (step 4).
+3. If With signs/symptoms of acute ischemia, then Acute myocardial infarction, then: if Atherosclerosis + thrombosis, then Type 1 MI; if Oxygen supply-demand mismatch, then Type 2 MI.
+4. If Without signs/symptoms of acute ischemia, then Acute myocardial injury.
+5. If Stable troponin level, then Chronic myocardial injury.
+
 <p data-content-block="how-to-read"><strong>How to read the fourth universal definition of myocardial infarction</strong></p>
 
 - **What it is for:** sorts a raised troponin (at or above the 99th percentile of the upper reference limit) into myocardial injury or myocardial infarction (MI), and MI into its main types; troponin is often raised in older adults without infarction.
@@ -154,6 +162,17 @@ MI Evaluation Older patients with MI often have an acceleration of chest pain sy
 ![Figure 74-5](hazzard8e_ch74_figure-74-5_p1139.webp)
 
 *FIGURE 74-5. Work-up and management of suspected ischemic heart disease. CMR, cardiac magnetic resonance; IHD, ischemic heart disease; MPI, myocardial perfusion imaging; UA, unstable angina. (Reproduced with permission from Fihn SD, Gardin JM, Abrams J, et al. 2012 ACCF/AHA/ACP/AATS/PCNA/SCAI/STS guideline for the diagnosis and management of patients with stable ischemic heart disease: a report of the American College of Cardiology Foundation/American Heart Association task force on practice guidelines, and the American College of Physicians, American Association for Thoracic Surgery, Preventive Cardiovascular Nurses Association, Society for Cardiovascular Angiography and Interventions, and Society of Thoracic Surgeons. Circulation. 2012;126[25]:e354–e471.)*
+
+**In words (Figure 74-5)**
+
+1. Suspected ischemic heart disease, then Intermediate or high-risk UA?
+2. If No, then Recent exercise or cardiac imaging study.
+3. If No, then Patient able to exercise?: if No, then Pharm stress (step 7); if Yes, then Previous coronary revascularization? (step 4).
+4. Previous coronary revascularization?: if Yes, then MPI or echo w/ exercise (step 7); if No, then Resting ECG interpretable? (step 5).
+5. Resting ECG interpretable?: if No, then MPI or echo w/ exercise (step 7); if Yes, then either Low-to-intermediate likelihood IHD or Intermediate-to-high likelihood IHD (step 6).
+6. If Low-to-intermediate likelihood IHD, then Standard exercise ECG (step 7); if Intermediate-to-high likelihood IHD, then MPI or echo w/exercise or pharm CMR (step 7).
+7. After Pharm stress, MPI or echo w/ exercise, Standard exercise ECG, or MPI or echo w/exercise or pharm CMR, then Test results suggest high-risk coronary lesion(s)?: if Yes, then Initiate guideline-directed medical therapy; consider revascularization to improve survival; if No, then Initiate guideline-directed medical therapy, then Successful treatment? (step 8).
+8. Successful treatment?: if Yes, then Routine monitoring; if No, then Initiate guideline-directed medical therapy; consider revascularization to improve survival.
 
 of chronic comorbid conditions or acute medical illnesses. These type 2 MIs occur in the setting of sepsis, acute blood loss or chronic anemia, pneumonia, pulmonary embolism, chronic obstructive pulmonary disease, congestive heart failure, dysrhythmias, or hypertensive urgencies. A retrospective study demonstrated that approximately 30% of patients present with an acute noncardiac condition concomitant with an MI, contributing to increased mortality and less use of cardiac medications and interventions. These secondary events usually occur in the context of increased myocardial oxygen demand or hemodynamic stress in patients with underlying CAD and represent a substantial number of cases. The distinction between a type 1, or spontaneous, MI and a type 2, or secondary, MI is helpful to determine best approach to management. In the latter, focus on supply-demand and risk stratification
 

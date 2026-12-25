@@ -38,6 +38,16 @@ While comorbidities substantially influence the risk and outcome of infection, t
 
 > *FIGURE 104-1. Cytokines, phagocytosis, metabolic pathways, SASP, anatomical barriers, and medullary microenvironment are associated with the immunosenescence process in immune cells and tissues. DAMPs, damage-associated molecular patterns; PAMPs, pathogen-associated molecular patterns. (Reproduced with permission from Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. _Cytokine Growth Factor Rev_. 2021;59:9–21.)*
 
+**In words (Figure 104-1)**
+
+1. DIRECT EFFECT OF AGING OF THE IMMUNE CELLS and INDIRECT CONSEQUENCE OF TISSUE CELLULAR AGING, then IMUNOSENESCENCE PROCESS.
+2. Increased proinflammatory cytokines; Genomic instability and phenotypic changes.
+3. Less effective/ failure in phagocytosis; Decreased vaccine response.
+4. Changes in the metabolic pathways of cells (Krebs Cycle); DAMPs e PAMPs.
+5. Change of the medullary microenvironment.
+6. Ineffectiveness of anatomical barriers.
+7. Senescence-associated secretory phenotype (SASP).
+
 > *[sic — the reproduced figure graphic prints IMUNOSENESCENCE and DAMPs e PAMPs (Portuguese e).]*
 
 The components of innate immunity that are frequently impaired include physical barriers (skin integrity, cough/gag reflex, mucociliary clearance, and gastric acid) and polymorphonuclear neutrophil (PMN) functions—migration to the site of infection and ingestion/killing <a id="p1668"></a>**[p. 1668]** of organisms. The slower PMN response leads to more prolonged inflammatory phase in many infections, slower microbial clearance, enhanced tissue damage, and often worse disease outcomes. There are even more profound changes in adaptive immunity. Decreases in naïve T-cell subsets with accumulation of memory T cells substantially reduce the diversity of the T-cell pool and impair responses to specific antigen. These changes are linked to the risk of tuberculosis, zoster, and impaired vaccine responses in older adults.
@@ -170,6 +180,15 @@ Empirical therapy of prosthetic device infections is NOT recommended unless ther
 ![Figure 104-3](hazzard8e_ch104_figure104-3.webp)
 
 > *FIGURE 104-3. Summary of management of prosthetic joint infections based on clinical characteristics, most appropriate strategy, and intended outcome of treatment.*
+
+**In words (Figure 104-3)**
+
+1. Key and timeline: Weeks (0, 5, 10, 15, 20, 25, 30, 35, 40), starting at 0: Primary joint placement (PJP). Phases: Symptom duration to diagnosis; IV antibiotics; Antibiotic free period; Oral antibiotics.
+2. Debridement and implant retention/curative intent: Symptom duration to diagnosis: Sxs < 3 wks or < 30 d from PJP, then Debridement, then IV antibiotics: 2 weeks, then Oral antibiotics: 24 weeks for knee, 12+ weeks for other joints; best with highly susceptible organisms to oral therapies with good absorption and biofilm activity.
+3. 1-step replacement/curative intent: Symptom duration to diagnosis: Sxs > 3 wks or > 30 d from PJP, then Implant exchange, then IV antibiotics: 2–6 weeks, then Oral antibiotics: 24 weeks for knee, 12+ weeks for other joints; favored over 2-step only with highly susceptible organisms, shorter duration of immobility.
+4. 2-step replacement/curative intent: Symptom duration to diagnosis: Sxs > 3 wks and > 30 d from PJP, then Implant removal, then IV antibiotics: 4–6 weeks, then Antibiotic free period: 2+ weeks, then Implant replacement, then Oral antibiotics: Perioperative antibiotics until OR cultures negative; long duration of immobility w/out a joint but highest cure rate particularly with resistant organisms.
+5. Device retention/suppressive therapy: Symptom duration to diagnosis: Sxs > 3 wks and > 30 d from PJP, then Debridement, then IV antibiotics: 2–6 weeks, then Oral antibiotics: Prolonged/lifelong therapy—must have stable prosthesis; usually considered when life expectancy < 5 years or more aggressive options for cure contraindicated.
+6. Palliative care option: Symptom duration to diagnosis: Duration irrelevant, then Oral antibiotics: Lifelong therapy to avoid sepsis and/or provide pain relief—consider amputation.
 
 Antimicrobial prophylaxis to reduce the risk of device infection around dental, GI, and GU procedures is hotly debated. While recommended for prosthetic heart valves, and by extrapolation vascular grafts, particularly within the first 12 to 24 months after placement, supportive evidence for prophylaxis is thin even in these clinical situations. There is even weaker evidence for prophylaxis in patients with PJs, intracoronary artery stents, and many other less-commonly implanted prostheses. Despite this, the American Dental Association (ADA) recommends “considering” antibiotic prophylaxis for patients with a PJ <a id="p1675"></a>**[p. 1675]** at “high risk”—defined as PJs placed within 2 years or in immunosuppressed patients (including those with diabetes mellitus, rheumatoid arthritis, or malnourishment), or in patients with a history of prior joint infection.
 

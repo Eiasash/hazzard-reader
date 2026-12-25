@@ -147,6 +147,14 @@ The core anatomic feature of FTLD is the focal, often asymmetric cortical degene
 
 > *FIGURE 63-2. Frontotemporal lobar degeneration (FTLD) and potential associations to other neurodegenerative syndromes.*
 
+**In words (Figure 63-2)**
+
+1. Frontotemporal lobar degeneration (FTLD): if Primary behavioral presentation, then Frontal variant frontal temporal dementia (fvFTD), and if +/−, then Semantic dementia (SD); if Primary language presentation, then Fluent or Nonfluent.
+2. Under Primary language presentation: if Fluent, then Semantic dementia (SD); if Nonfluent, then Progressive nonfluent aphasia (PNFA).
+3. From Frontal variant frontal temporal dementia (fvFTD): then (\*) Progressive supranuclear palsy (PSP); then (\*) Motor neuron disease (MND).
+4. From Progressive nonfluent aphasia (PNFA): then (\*) Motor neuron disease (MND); then (\*) Corticobasilar degeneration (CBD).
+5. \* Potential associations.
+
 ![Figure 63-3](hazzard8e_ch63_figure63-3.webp)
 
 > *FIGURE 63-3. T2-weighted axial (_right_) and T1-weighted coronal (_left_) brain magnetic resonance imaging (MRI) in a 59-year-old woman with pathology-confirmed Pick disease.* *[sic — in the figure, the T2-weighted axial scan is on the left and the T1-weighted coronal scan is on the right]*

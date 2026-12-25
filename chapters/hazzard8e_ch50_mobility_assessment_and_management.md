@@ -281,6 +281,15 @@ Further assessment of the nonambulatory or for those with abnormal gait depends 
 
 ![Figure 50-4](hazzard8e_ch50_figure-50-4_p751.webp)
 
+**In words (Figure 50-4)**
+
+1. Assess mobility level, then Nonambulatory, Ambulatory, or Vigorous: if Nonambulatory, then Assess barriers to improvement (step 4); if Ambulatory, then Assess gait (step 2).
+2. Assess gait, then Abnormal gait or Normal gait: if Abnormal gait, then Assess barriers to improvement (step 4); if Normal gait, then Assess higher level abilities (step 3).
+3. Assess higher level abilities, then Unable or Able: if Unable, then Assign exercise program & further evaluation if cause is identified.
+4. Assess barriers to improvement — Time course (eg, prolonged duration); Consequences (eg, irreversible dominant physical impairment); Abilities to participate in treatment (eg, dementia); Preferences (eg, lack of patient and family goals): if Severe barriers: Little/no potential to improve mobility. Compensate for irreversible mobility impairment, then Care for a fixed mobility problem (step 5); if No severe barriers: Potential to improve mobility, then Efforts to improve mobility (step 6).
+5. Care for a fixed mobility problem: Level of care need; Caregiver training; Equipment; Environmental adaptation.
+6. Efforts to improve mobility: Assess mobility abilities in detail; Medical assessment and treatment of impairments; Biomechanical assessment and treatment (rehabilitation and exercise); Team assessment and care for psychological, social, and environmental barriers; then Improved or Not improved: if Not improved, then Care for a fixed mobility problem (step 5).
+
 <a id="p752"></a>**[p. 752]**
 
 ![Table 50-6](hazzard8e_ch50_table-50-6_p752.webp)

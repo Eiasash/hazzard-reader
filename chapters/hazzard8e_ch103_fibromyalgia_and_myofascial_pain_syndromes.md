@@ -249,6 +249,19 @@ CMC, carpometacarpal joint; CPPD, calcium pyrophosphate dehydrate; DIP, distal i
 
 ![Figure 103-2](hazzard8e_ch103_figure-103-2_p1652.webp)
 
+**In words (Figure 103-2)**
+
+1. Fibromyalgia Syndrome: Widespread pain index (WPI) ≥ 7 and symptoms severity (SS) scale score of ≥ 5 or WPI 3–6 and SS scale score ≥ 9\*; Symptoms present at a similar level for at least 3 months; Patient does not have another disorder that would sufficiently explain pain; NOTE: Above are screening criteria; diagnosis should be made by an experienced clinician; then go to step 2.
+2. Sleep or mood disorders by history? If Yes, then Treat or Refer; then go to step 3.
+3. On medication causing fatigue? If Yes, then Stop or change if feasible; then go to step 4.
+4. Educate patient about fibromyalgia; Assess/Realign Treatment Preferences and Goals; If patient prefers complementary/alternative approach, consider tai chi, yoga, acupuncture. (Patient Education Materials: 1) Up to Date: Patient Information: Fibromyalgia (the Basics); Patient Information: Fibromyalgia (Beyond the Basics); 2) http://www.niams.nih.gov/Health_Info/Fibromyalgia/default.asp.) Then go to step 5.
+5. Able/willing to participate in aerobic exercise? If Yes, then go to step 6; if No, then go to step 8; if Unsure, then go to step 7.
+6. Refer to Physical Therapy for aerobic exercise; then At least 30% less pain & significantly improved function?\*\* If Yes, then Continue exercise program indefinitely; if No, then go to step 8 (Cognitive behavioral therapy (CBT) referral +/- stepped care drugs).
+7. Refer for stress test if known Coronary Artery Disease, symptoms, or risk factors: if Test −, then Physical Therapy for aerobic exercise; if Test +, then Cardiac Rx, then Physical Therapy for aerobic exercise; then At least 30% less pain & significantly improved function?\*\* If Yes, then Continue exercise program; if No, then go to step 8 (Cognitive behavioral therapy (CBT) referral +/- stepped care drugs).
+8. Cognitive behavioral therapy (CBT) referral +/- stepped care drugs; then At least 30% less pain & significantly improved function?\*\* If Yes, then Continue CBT +/- stepped care drugs. Consider drug taper if sustained response; if No, then Refer to multi-disciplinary pain program.
+9. \*Screen for fibromyalgia with Widespread Pain Index (WPI) and Symptom Severity (SS) Scale that are part of the 2010 Revised Criteria.
+10. \*\*Assess pain and function with Fibromyalgia Impact Questionnaire
+
 <a id="p1653"></a>**[p. 1653]**
 
 ![Table 103-6](hazzard8e_ch103_table-103-6_p1653.webp)
@@ -485,6 +498,16 @@ Patients who spend prolonged periods resting in static positions (eg, sitting, r
 <a id="p1663"></a>**[p. 1663]**
 
 ![Figure 103-6](hazzard8e_ch103_figure-103-6_p1663.webp)
+
+**In words (Figure 103-6)**
+
+1. Myofascial Pain: a) palpable taut band, and b) spot tenderness of a nodule within a taut band, and c) patient recognition of current pain complaint during pressure on the tender nodule, and d) painful limit to full stretch ROM; then Identify, Treat & Educate Patient about Perpetuating Factors (eg, hip OA, kyphosis, scoliosis, leg length discrepancy, anxiety, depression—see corresponding algorithms).
+2. Then Advice on self-stretching, self-massage, assistive device (eg, a walker for those with kyphosis to help unload the spine), home exercise, home heat/ice, and safe use of OTC oral analgesics (eg, acetaminophen). May consider topical OTC preparations (menthol, capsaicin or other), and/or topical lidocaine gel or patches.
+3. Then At least 30% less pain and significantly improved function?\*: if Yes, then Reinforce importance of ongoing self-care; if No, then Refer to a skilled provider (eg, physical therapy, physiatrist, chiropractic clinics) for: Instruction in self-stretching/self-care; Appropriate manual therapy, which could include assisted stretching, spray/stretch, massage/myofascial release.
+4. Then At least 30% less pain and significantly improved function?\*: if Yes, then May continue massage/stretching trial and reinforce importance of ongoing self-care; if No, then Trigger point intervention (dry needling or anesthetic +/- corticosteroid, plus appropriate home exercise program (HEP).
+5. Then At least 30% less pain and significantly improved function?\*: if Yes, then May continue injection or dry needling trial and reinforce importance of ongoing self-care; if No, then Consider Botox if extent or duration of response to other needling methods inadequate; Consider acupuncture (may do so earlier if patient prefers) + HEP.
+6. Then At least 30% less pain and significantly improved function?\*: if Yes, then May continue Botox or acupuncture trial based on recommendation of clinical provider providing this intervention; reinforce importance of ongoing self-care; if No, then Reassess and address perpetuating factors; consider IPRP referral.
+7. Footnote and key: \* Significant functional improvement should be evaluated on a case-by-case basis, eg, increased physical capacity, improved ability to complete daily activities, return to work, and/or engagement in recreational activity. IPRP, interdisciplinary pain rehabilitation program; OA, osteoarthritis; OTC, over the counter; ROM, range of motion.
 
 <a id="p1664"></a>**[p. 1664]**
 

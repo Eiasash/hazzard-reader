@@ -44,6 +44,13 @@ The 2018 American Geriatrics Society White Paper on Healthy Aging stated: “Pro
 
 *FIGURE 24-1. Integrative geriatrics framework to promote healthy aging and prevent and manage geriatric syndromes.*
 
+**In words (Figure 24-1)**
+
+1. Center: Older adult.
+2. Inner ring (Comprehensive Geriatric Assessment) around Older adult: Function; Cognition; Medical conditions; Medications; Sleep; Mood; Resilience; Social supports; Health behaviors; Gait/balance; Frailty status.
+3. Outer ring (Integrative Medicine): Body; Mind; Community; Spirit.
+4. Comprehensive Geriatric Assessment, then Promote healthy aging; and Comprehensive Geriatric Assessment, then Prevent and manage geriatric syndromes.
+
 approach is well-suited to preventing and managing complex geriatric syndromes, which extend beyond single organ systems and a traditional disease-based approach.
 
 ## CURRENT PATTERNS OF USE
@@ -342,6 +349,29 @@ Integrative medicine utilizes both complementary and conventional health approac
 ![Figure 24-3](hazzard8e_ch24_figure-24-3_p343.webp)
 
 *FIGURE 24-3. Geriatric syndromes and clinical management for patient case.*
+
+**In words (Figure 24-3)**
+
+1. What matters to the patient: live independently in the community as long as possible.
+2. Geriatric syndromes identified by comprehensive geriatric assessment (linked by colored dots to Clinical management):
+   - Gait disorder, falls (blue, red, gold dots)
+   - IADL dependence (blue, red dots)
+   - Mild cognitive impairment (blue, green dots)
+   - Polypharmacy (orange dot)
+   - Multicomplexity (black dot)
+   - Frailty (blue, red, green, orange dots)
+   - Depression (blue, purple dots)
+   - Limited social support (blue, gray dots)
+3. Clinical management:
+   - Red dot: Physical therapy; Home safety evaluation; Vitamin D3 supplementation
+   - Blue dot: Tai chi
+   - Green dot: Increase protein intake; Recommend Mediterranean or MIND diet
+   - Orange dot: Deescalate or deprescribe sedating medications (eg, gabapentin); Deprescribe nonessential medications (eg, vitamin E)
+   - Gold dot: Screen for and manage orthostasis
+   - Purple dot: Refer for psychotherapy
+   - Gray dot: Refer to senior center or adult day health
+   - Black dot: Balance multiple health conditions, incorporating prognosis and what matters
+4. All Clinical management items then lead to Promotion of healthy aging: Serial reassessment; Align with patient goals; Build resilience; Proactively identify and manage geriatric syndromes.
 
 ## FURTHER READING
 

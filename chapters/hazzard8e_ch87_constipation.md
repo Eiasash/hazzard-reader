@@ -479,6 +479,14 @@ taking a history. Some health care providers share the generally held belief tha
 
 > *FIGURE 87-3. A practical approach to assessment of constipation in older people.<sup>\*</sup> Because anorectal manometry and rectal balloon expulsion test may not be available in all practice settings, it is acceptable in such circumstances to proceed to assessing colonic transit with the understanding that delayed colonic transit does not exclude a defecatory disorder. (Reproduced with permission from American Gastroenterological Association, Bharucha AE, Dorn SD, et al. American Gastroenterological Association medical position statement on constipation. _Gastroenterology_. 2013;144[1]:211–217.)*
 
+**In words (Figure 87-3)**
+
+1. Interview and physical examination, then Consider metabolic and structural evaluation, baseline labs.
+2. Then Therapeutic trial – fiber ± laxatives, then Inadequate response.
+3. Then Anorectal manometry balloon expulsion test\*: if Normal, then Colonic transit; if Inconclusive, then Barium or MR defecography; if Abnormal, then Defecatory disorder.
+4. From Barium or MR defecography: if Normal, then Colonic transit; if Abnormal, then Defecatory disorder.
+5. From Colonic transit: if Slow, then Slow transit constipation; if Normal, then Normal transit constipation.
+
 ### Digital Rectal Examination
 
 <span id="ch87-overflow" data-reader-metadata="exam"></span>Digital rectal examination is required in all patients who report constipation to reveal rectal impaction, rectal dilatation, hemorrhoids, anorectal disease, and perianal fecal soiling. Retained stool in rectal impaction does not have to be hard; loading with soft stool is common in older people taking laxatives who have problems with rectal outlet delay. Absence of stool on rectal examination does not exclude the diagnosis of constipation. A dilated rectum with diminished sensation and retained stool suggests rectal dysmotility. External sphincter tone is assessed by asking the patient to “squeeze and pull up” around the examining finger. Indicators of reduced internal anal tone are easy insertion of the finger into the anal canal and gaping of the anus on applying gentle traction to the anal margin. Anal sphincter weakness should prompt (1) careful prescribing to avoid causing fecal leakage though excessive laxative-induced softness of stool, and (2) instruction in exercises to strengthen the anal sphincter ( **Table 87-7** ). Absent cutaneous-anal reflex (gentle scratching of the anal margin should normally induce a visible contraction of the external sphincter) and, in particular, perianal anesthesia point to significant sacral cord dysfunction with associated rectal dysmotility. Proctoscopy is a simple, quick, and useful test for diagnosing internal hemorrhoids and abnormalities of the rectal wall.
@@ -998,6 +1006,13 @@ must be able to drink adequate amounts of fluid to avoid further constipation an
 ![Figure 87-6](hazzard8e_ch87_figure87-6.webp)
 
 > *FIGURE 87-6. Treatment algorithm for the management of chronic constipation in the older adults. (Reproduced with permission from Rao SS, Go JT. Update on the management of constipation in the elderly: new treatment options. _Clin Interv Aging_. 2010;5:163–171.)*
+
+**In words (Figure 87-6)**
+
+1. Chronic constipation, then Fecal impaction: if NO, then step 2; if YES, then Manual disimpaction; Enemas and/or suppositories; Bowel regimen to prevent recurrence, then step 2 or step 3.
+2. Remove constipating medications (if possible); Increase fluid intake; Increase activity or exercise; Increase fiber intake (20–30 g/d); Timed toilet training, then step 3.
+3. Milk of magnesia; Lactulose; Sorbitol; Senna compounds; Bisacodyl, then Effective: if YES, then Continue regimen; if NO, then Polyethylene glycol (PEG).
+4. From Polyethylene glycol (PEG), then Effective: if YES, then Continue regimen; if NO, then Lubiprostone; Biofeedback therapy (dyssynergic defection); Alvimopan methylnaltrexone (opioid-induced constipation).
 
 *[sic — the figure lists milk of magnesia among the laxatives and 20–30 g/d of fiber; the book's own text gives 20–35 g/d (p1370) and "no clear role for using magnesium salts" in older people (p1376)]*
 

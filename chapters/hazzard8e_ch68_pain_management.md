@@ -104,6 +104,14 @@ Chronic pain requires a multidimensional approach to treatment that incorporates
 
 > *FIGURE 68-1. Biopsychosocial model of pain for older adults. (Reproduced with permission from Miaskowski C, Blyth F, Nicosia F, et al. A biopsychosocial model of chronic pain for older adults. _Pain Med_. 2020;21[9]:1793–1805.)*
 
+**In words (Figure 68-1)**
+
+1. **Bio**: Sex; Biological and chronological age; Comorbidity—single versus multiple, painful and nonpainful conditions; Fatigue; Sleep disturbance; Health behaviors—tobacco, alcohol, and drug use; body mass index.
+2. **Psych**: Depression; Anxiety; Stress; Substance misuse or abuse; Pain-specific psychological factors—pain catastrophizing, pain coping, fear avoidance, self-efficacy.
+3. **Social**: Race/ethnicity; Culture; Socioeconomic status; Ageism and elder abuse; Social support and social isolation.
+4. **Bio**, **Psych**, and **Social** each connect to one another (Bio then Psych and Psych then Bio; Psych then Social and Social then Psych; Bio then Social and Social then Bio) and to **Pain**: Type; Location; Severity; Interference; Management.
+5. **Bio**, **Psych**, **Social**, and **Pain** then **Outcomes**: Physical function; Cognitive function; Quality of life.
+
 <a id="p1058"></a>**[p. 1058]**
 
 coexisting symptoms (fatigue and sleep disturbance), and a variety of health-related behaviors (smoking, alcohol use, and illicit drug use). Psychological considerations include depression, anxiety, stress, substance misuse or abuse, pain-specific psychological factors (pain catastrophizing, pain coping, fear avoidance, and self-efficacy). Social influences include race/ethnicity, culture, socioeconomic status, ageism and elder abuse, social support, and social isolation. Ultimately, it is the combination of these biopsychosocial factors that determine outcomes like physical function, cognitive function, and quality of life.

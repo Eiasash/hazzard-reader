@@ -232,6 +232,19 @@ is prolonged for a period of 1 year or longer. Additional risk factors for osteo
 
 *FIGURE 85-10. Possible mechanisms of adverse events associated with long-term use of proton pump inhibitors (PPIs).*
 
+**In words (Figure 85-10)**
+
+1. Proton-pump inhibitor, then Stomach: Parietal cell hyperplasia induced by stomach acid suppression.
+2. Proton-pump inhibitor, then Colon: Altered gut microbiota due to decreased gastric acidity; Trophic effect of hypergastrinemia on colonocytes.
+3. Proton-pump inhibitor, then Kidney: Recurrent acute interstitial nephritis.
+4. Proton-pump inhibitor, then Cardiovascular: Increased asymmetric dimethylarginine leading to reduced endothelial nitrous oxide, potentially leading to thrombosis.
+5. Proton-pump inhibitor, then Drug Interactions: Clopidogrel inhibition through interaction with cytochrome P2C19.
+6. Proton-pump inhibitor, then Infections: Altered microbiota and gut intestinal mucosal barrier.
+7. Proton-pump inhibitor, then Metabolism: Decreased gastric acidity leads to iron and vitamin B12 deficiencies.
+8. Proton-pump inhibitor, then Bone: Decreased gastric acidity leads to reduced calcium absorption; Hypergastrinemia-induced hyperparathyroidism.
+9. Proton-pump inhibitor, then Pulmonary: Risk of aspiration pneumonia associated with gastric bacterial overgrowth; Antineutrophilic effect of PPIs.
+10. Proton-pump inhibitor, then Neurological: Decreased gastric acidity leads to vitamin B12 deficiency; Beta-amyloid deposition.
+
 <a id="p1324"></a>**[p. 1324]**
 
 being explored. It is becoming clear that greater diversity of gut microbiota is associated with good health, and that the predominance of certain bacterial species over others is a hallmark of certain conditions. Among older hospitalized patients compared to healthy subjects, polypharmacy was significantly associated with gut microbiota dysbiosis, that is, reduction in species richness and significant variations in the average relative abundance of a large number of taxa, including Helicobacter. Importantly, dysbiosis also exhibited a significant association with mortality at follow-up. Healthy-active older subjects without polypharmacy did not exhibit dysbiosis. Of note, among specific drug classes, PPIs, antipsychotics, and antidepressants had the strongest associations with gut microbiota composition.
@@ -388,6 +401,19 @@ NSAID-related PUD
 ![Figure 85-17](hazzard8e_ch85_figure-85-17_p1330.webp)
 
 *FIGURE 85-17. Strategies for the prevention of NSAID- or aspirin-related gastroduodenal peptic ulcer in older patients.*
+
+**In words (Figure 85-17)**
+
+1. Identify the high-risk patient (Multidimensional Assessment), then:
+   - Comprehensive Geriatric Assessment to identify and measure multidimensional frailty
+   - History of upper GI symptoms, peptic ulcer, and/or bleeding
+   - Disability and multimorbidity severity
+   - Comedications: oral steroids, antiplatelet drugs, antithrombotic drugs, oral anticoagulants
+2. Reduce dosage and use less damaging NSAIDs, then:
+3. Use of coxib, then:
+4. Co-treatment with gastroprotective drugs, then:
+5. Eradication of \*H pylori\* infection, then:
+6. Educational programs.
 
 that H pylori eradication may be a useful strategy to prevent NSAID-related peptic ulcer. Consequently, H pylori infection should be tested for and treated in older people in whom prolonged NSAID use is anticipated.
 

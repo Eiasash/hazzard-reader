@@ -120,6 +120,16 @@ In summary, people aged 50 or older now account for a majority of PWH as a conse
 
 *FIGURE 107-1. Underlying factors influencing development of comorbidities and geriatric syndromes and considerations to the approach of care of the older adult with HIV. Numerous factors contribute to the development of comorbidities and geriatric syndromes among older adults with HIV (blue boxes) including the pillars of aging, behavioral factors, HIV, or antiretroviral therapy (ART) associated, and structural inequalities that may be more common among people with HIV (PWH). Many comorbidities (green box) and geriatric syndromes (orange box) appear to occur earlier or more common among PWH. These contributing factors, comorbidities, and geriatric syndromes may be best approached through a 6 M’s approach to care, as summarized in the purple box. HCV, hepatitis C virus.*
 
+**In words (Figure 107-1)**
+
+1. **Biobehavioral factors among PWH**: Physical inactivity; Poor nutrition; Obesity; Smoking or other substance use; Risky sexual behaviors; HCV exposure/coinfections.
+2. **HIV- or ART-associated factors**: Inflammation; Immunosenescence; Epigenetic alterations; Mitochondrial toxicity; Microbial translocation; Adipose tissue dysfunction.
+3. **Pillars of aging without HIV**: Immunosenescence & stem-cell exhaustion; Telomere shortening; Epigenetic alterations; Dysregulated nutrient sensing; Mitochondrial dysfunction; Loss of proteostasis; Altered intercellular communication.
+4. **Structural inequalities among PWH**: Race/ethnicity; Gender; Education/housing; Employment/access to insurance; Stigma; Stress/trauma.
+5. **Comorbidities in older PWH**: Cardiometabolic; Cancer; Osteoporosis; Renal and liver disease; Mood disorders.
+6. **Geriatric syndromes**: Polypharmacy; Neurocognitive impairment; Frailty; Sarcopenia; Falls.
+7. **6 M's approach to prioritizing care of older PWH**: Mind (cognition, mood); Multimorbidity (disease clusters); Medications (polypharmacy or inappropriate therapy for older adults); Mobility (gait speed, strength, balance, falls); Matters most (goals of care, advanced directives); Modifiable (physical activity, nutrition, access to services).
+
 ## HERPES ZOSTER
 
 #### Learning Objectives

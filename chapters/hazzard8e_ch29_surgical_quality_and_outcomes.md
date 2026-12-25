@@ -114,6 +114,15 @@ Additionally, older patients can benefit from a personalized care plan that inco
 
 *FIGURE 29-1. The future: personalized surgical care for older adults.*
 
+**In words (Figure 29-1)**
+
+1. Patient (Polypharmacy; Multimorbidity; Cognitive Disorder; Frailty; Impaired Functional Independence; Anxiety Depression; Visual or Hearing Impairment; Isolation), then
+2. Initial evaluation: Frailty; Risk calculation; Caregivers; Quality of life; Patient's goals/values (Matters most; Mobility; Medication; Multicomplexity; Mind), then
+3. Personalized plan: Interdisciplinary consults; preoperative optimization, then
+4. Anesthesia and surgery, then
+5. Inpatient/outpatient geriatric co-management, then
+6. Longitudinal care; functional recovery.
+
 <a id="p404"></a>**[p. 404]**
 
 ## CONCLUSIONS

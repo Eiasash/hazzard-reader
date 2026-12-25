@@ -58,6 +58,18 @@ Aging is no longer a mysterious “black box.” It used to be common for a rese
 
 *FIGURE 40-1. Hallmarks/pillars of aging.*
 
+**In words (Figure 40-1)**
+
+1. Hallmarks of Biological Aging: eight boxes arranged in a ring, with each box connected to every other box.
+2. Proteostasis (connected to all other hallmarks).
+3. Stress Adaptation (connected to all other hallmarks).
+4. Inflammation (connected to all other hallmarks).
+5. Epigenetics (connected to all other hallmarks).
+6. Macromolecular Damage (connected to all other hallmarks).
+7. Altered Metabolism (connected to all other hallmarks).
+8. Cellular Senescence (connected to all other hallmarks).
+9. Stem Cells (connected to all other hallmarks).
+
 These insightful discoveries suggest that aging processes can be modified to increase lifespan through more than one pathway intervention. Such an approach was first shown viable with laboratory-based genetic interventions that extended median lifespan, and this approach is further supported by decades of research demonstrating the aging-related benefits of dietary restriction (see Chapter 1, Biology of Aging and Longevity). It was first observed in the 1930s that restricting the food intake of laboratory rodents, without malnutrition, would extend their lifespan up to 40%. While there are important genetic and environmental variables, this basic effect has now been replicated in many species including non-human primates. Careful mechanistic studies in model organisms revealed that many of the biological effects of dietary restriction on conditions of aging are mediated by specific molecular signaling pathways that can be manipulated genetically or pharmacologically. We are now witnessing an emergence of pharmacological approaches that may extend median lifespan and healthspan in model organisms. First among these were studies conducted using worms (C. elegans), fruit flies (Drosophila), and rodents, demonstrating that targeting pathways such as mammalian target of rapamycin (mTOR) signaling with drugs or drug-like molecules could also extend lifespan and healthspan.
 
 ![Table 40-2](hazzard8e_ch40_table-40-2_p594.webp)
@@ -94,11 +106,26 @@ The observation that multifactorial risk profiles often include both predisposin
 
 *FIGURE 40-3. Shared risk factors may contribute to multiple different geriatric syndromes. (Reproduced with permission from Inouye SK, Studenski S, Tinetti ME, et al. Geriatric syndromes: clinical, research, and policy implications of a core geriatric concept. J Am Geriatr Soc. 2007;55[5]:780–791.)*
 
+**In words (Figure 40-3)**
+
+1. Shared Risk Factors; then Geriatric Syndromes (Incontinence; Falls; Pressure Ulcers; Delirium; Functional Decline); also Shared Risk Factors, then Frailty.
+2. Geriatric Syndromes (Incontinence; Falls; Pressure Ulcers; Delirium; Functional Decline); then Frailty.
+3. Frailty; then Poor Outcomes (Disability/Dependence; Nursing Home; Death).
+4. Feedback from Frailty: Frailty, then Geriatric Syndromes; and Frailty, then Shared Risk Factors.
+
 <a id="p596"></a>**[p. 596]**
 
 ![Figure 40-4](hazzard8e_ch40_figure-40-4_p596.webp)
 
 *FIGURE 40-4. The evolving view of multifactorial complexity and hallmarks of biological aging in geriatric syndromes and clinical diseases.*
+
+**In words (Figure 40-4)**
+
+1. Panel A — Traditional Linear View of Common Clinical Diseases: Single/Major Risk Factor (with Lifestyle Factors), then Disordered Physiology, then Clinical Disease. (Modified from Inouye et al JAGS 2007)
+2. Panel B — Biological Aging as a Major Risk Factor (RF) for Clinical Diseases and Geriatric Syndromes: Predisposing RF1, Predisposing RF2, Predisposing RF3, and Biological Aging (All Hallmarks); then Precipitating RF1 and Precipitating RF2 (with Lifestyle, Behavioral, Social and Economic Factors); then Declines in Function; then Clinical Disease or Geriatric Syndrome. (Modified from Inouye et al JAGS 2007)
+3. Panel C — Functional Domains as Shared Risk Factors (RF) for Common Geriatric Syndromes: Shared Risk Factors (Shared RF1; Shared RF2; Shared RF3; Shared RF4), then Geriatric Syndrome (GS) (GS1; GS2; GS3; GS4), with arrows from each Shared RF (Shared RF1, Shared RF2, Shared RF3, Shared RF4) to all four geriatric syndromes (GS1, GS2, GS3, GS4). (Based on Tinetti et al JAMA 1995)
+4. Panel D — Hallmarks of Aging as Shared and Modifiable Risk Factors for Clinical Disease and Geriatric Syndromes: Hallmarks of Biological Aging (H1; H2; H3; H4), then interconnected Hallmarks of Biological Aging (H1; H2; H3; H4, with each hallmark connecting to all four hallmarks), then Shared RFs (SRF1; SRF2; SRF3; SRF4, with hallmarks connecting across all four Shared RFs), then Clinical Diseases (CD) and Geriatric Syndromes (GS) (GS1; GS2; CD1; CD2, with Shared RFs connecting across all four outcomes).
+5. Panel E — Targeting Hallmark(s) of Aging Can Improve Functional Clinical Disease and Geriatric Syndromes: Targeting One Hallmark Reduces: Effects of That Hallmark; Effects of Other Hallmarks; Overall Severity of CDs and GSs; then arrow to H1 in Hallmarks of Biological Aging (H1 reduced; H2; H3; H4); then interconnected Hallmarks of Biological Aging (H1; H2; H3; H4 — all four reduced); then Clinical Diseases (CD) and Geriatric Syndromes (GS) (GS1; GS2; CD1; CD2 — all four reduced).
 
 Therefore, interventions such as exercise and physical activity may result in functional improvements across diverse outcomes because they target shared risk factors for different conditions or geriatric syndromes. Such approaches offer a path to treating individuals with multiple morbidities. Moreover, evidence that some combinations of risk factors may influence each other and mediate their downstream effects via common shared pathways opens the possibility of targeting such points of risk factor synergism.
 
@@ -133,6 +160,14 @@ A broad range of preclinical studies has established the feasibility of geroscie
 ![Figure 40-5](hazzard8e_ch40_figure-40-5_p598.webp)
 
 *FIGURE 40-5. Categories of geroscience-guided interventions.*
+
+**In words (Figure 40-5)**
+
+1. Mechanisms of Aging: Altered Metabolism; Macromolecular Damage; Epigenetics; Inflammation; Stress Adaptation; Proteostasis; Stem Cells; Cellular Senescence.
+2. Grouped together to Interventions: Senolytics; TOR inhibitors; Metformin; Acarbose; Stem cell therapies; ...; Novel drugs/interventions.
+3. Interventions, then Clinical Trials — Geriatric Syndrome: Frailty | Delirium | Mobility decline | Incontinence | Falls | Cognitive decline.
+4. Interventions, then Clinical Trials — Multimorbidity: Cardiovascular disease | Diabetes | Osteoarthritis | Alzheimer disease.
+5. Interventions, then Clinical Trials — Resilience: Hospitalization | Chemotherapy | Stroke | Hip fracture | Vaccination.
 
 ### Types of Geroscience Interventions Based on Preclinical Studies
 

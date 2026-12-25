@@ -42,6 +42,15 @@ Coagulation Cascade While the clotting cascade is a complex series of pathways, 
 
 *FIGURE 96-2. The clotting cascade is a complex series of pathways and key events. The coagulation cascade may be divided into the intrinsic and extrinsic pathways and, in parallel, also considered in the context of a cell-based model of coagulation that occurs on the cell surface in four sequential phases, as illustrated on the left side of this panel and described in Table 96-1: (1) initiation, (2) amplification, (3) propagation, and (4) termination. The primary event for initiation of the extrinsic pathway is the interaction between activated factor VII (FVIIa) and exposed tissue factor (TF), often at areas of endothelial or tissue injury. The intrinsic pathway begins with activation of factor XII, driving subsequent activation of factors XI, IX, and X. Both the intrinsic and extrinsic pathways result in the conversion of prothrombin (FII) to thrombin (FIIa), in the final common pathway. Thrombin then converts fibrinogen to fibrin, and overlapping fibrin strands are cross-linked and stabilized by activated factor XIII (FXIIIa), resulting in stable thrombus formation.*
 
+**In words (Figure 96-2)**
+
+1. Phases along the left bar (top to bottom): Initiation Phase, Amplification Phase, Propagation Phase, Termination Phase.
+2. Intrinsic Pathway (along Initiation Phase and Amplification Phase): XII then XIIa, then XI then XIa, then IX then IXa with VIIIa, then X then Xa with Va, then into Common pathway.
+3. Extrinsic Pathway (along Initiation Phase and Amplification Phase): VII then VIIa with (TF) Tissue factor, then into Common pathway; Subendothelial signaling then Platelet activation.
+4. Common pathway (along Propagation Phase and Termination Phase): from Xa with Va (Intrinsic Pathway) and VIIa with (TF) Tissue factor (Extrinsic Pathway), (II) Prothrombin then (IIa) Thrombin.
+5. From (IIa) Thrombin, branch 1: XIII then XIIIa, then Stable thrombus.
+6. From (IIa) Thrombin, branch 2: Fibrinogen then Fibrin, then Stable thrombus.
+
 <a id="p1510"></a>**[p. 1510]**
 
 ![Figure 96-1](hazzard8e_ch96_figure-96-1_p1510.webp)
@@ -160,6 +169,13 @@ For adults with newly diagnosed primary ITP (diagnosed within the preceding 3 mo
 ![Figure 96-3](hazzard8e_ch96_figure-96-3_p1514.webp)
 
 *FIGURE 96-3. Categorization of drug-induced thrombocytopenia by time of onset of the thrombocytopenia. (Adapted with permission from Kenney B, Stack G. Drug-induced thrombocytopenia. Arch Pathol Lab Med. 2009;133[2]:309–314.)*
+
+**In words (Figure 96-3)**
+
+1. Time of Onset of Thrombocytopenia:
+2. If < 24 h, then Immune-mediated: Preexisting alloantibodies or autoantibodies.
+3. If 3–10 d, then Immune-mediated: Anamnestic response.
+4. If > 2 wk, then Non–immune-mediated: Myelosuppression, or Immune-mediated: Primary alloimmunization.
 
 <p data-content-block="how-to-read"><strong>How to read the timing of drug-induced thrombocytopenia</strong></p>
 
@@ -292,6 +308,14 @@ probability (DVT likely) should initially undergo compression ultrasonography (C
 ![Figure 96-4](hazzard8e_ch96_figure-96-4_p1518.webp)
 
 *FIGURE 96-4. Diagnostic management of outpatients with suspected DVT using the Wells DVT Model. CUS, compression ultrasonography.*
+
+**In words (Figure 96-4)**
+
+1. Clinical assessment: Symptoms of DVT, then Wells DVT model: DVT unlikely or DVT likely.
+2. If DVT unlikely, then D-dimer test: if Negative, then Diagnosis of DVT: Excluded; if Positive, then Imaging with CUS.
+3. From DVT unlikely and Positive D-dimer test to Imaging with CUS: if Negative, then Diagnosis of DVT: Excluded; if Positive, then Diagnosis of DVT: Confirmed.
+4. If DVT likely, then Imaging with CUS: if Positive, then Diagnosis of DVT: Confirmed; if Negative (a), then Diagnosis of DVT: Excluded.
+5. Note (a): If negative, a D-dimer should be measured. If the D-dimer result is negative, then DVT is essentially ruled out, but if the D-dimer is positive, then repeat CUS in 1 week is recommended to safely exclude DVT, especially if the initial imaging was not whole-leg CUS.
 
 Imaging
 

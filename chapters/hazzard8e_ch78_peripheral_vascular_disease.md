@@ -72,6 +72,13 @@ The majority of the vascular system, including retroperitoneal vascular structur
 
 *FIGURE 78-1. The natural history of patients with intermittent claudication including fate of the limb and the relationship to cardiovascular outcome. Note the benign nature of intermittent claudication with regard to the limb yet the high incidence of cardiovascular events. (Reproduced with permission from Weitz JI, Byrne J, Clagett GP, et al. Diagnosis and treatment of chronic arterial insufficiency of the lower extremities: a critical review. Circulation. 1996;94[11]:3026–3049.)*
 
+**In words (Figure 78-1)**
+
+1. Population > 55 y, then Asymptomatic 50%; Intermittent claudication 40%; or Critical leg ischemia 10%.
+2. Intermittent claudication 40%, then (5-year outcomes), then Peripheral arterial outcomes and Cardiovascular morbidity/mortality.
+3. Peripheral arterial outcomes, then Stable claudication 73%; Worsening claudication 16%; Leg bypass surgery 7%; and Major amputation 4%.
+4. Cardiovascular morbidity/mortality, then Nonfatal CV events (MI/stroke) 20%; and Mortality 20%–30%.
+
 typically reserved for situations when an intervention is planned. Invasive procedures are not commonly used as the initial diagnostic study due to the improvements in resolution and lack of morbidity for noninvasive evaluations. The study of choice following an abnormal ABI varies based on historical use of specific modalities and is best ordered by the specialist treating the patient to avoid unnecessary tests and cost to the patient.
 
 ### Management

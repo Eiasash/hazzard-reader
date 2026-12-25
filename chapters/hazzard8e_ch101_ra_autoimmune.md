@@ -100,6 +100,16 @@ An infectious etiology for RA has been postulated for more than half a century. 
 
 > *FIGURE 101-2. The inflammatory cascade in rheumatoid arthritis.*
 
+**In words (Figure 101-2)**
+
+1. Endothelial cell, then Adhesion molecules (dashed arrow), then T cells and other cells at the Endothelial cell layer (dashed arrows).
+2. Endothelial cell, then Chemokines, then T cells and other cells at the Endothelial cell layer (dashed arrows).
+3. Proinflammatory cytokines, then Endothelial cell layer.
+4. Proinflammatory cytokines connects by two-way arrows with Macrophage, Activated T cell, Synovial lining cells, and B cells.
+5. Synovial lining cells, then Tissue metalloproteinases, Prostaglandins, Growth factors, then Panus formation, Bone erosions, Cartilage loss, Osteoporosis, Angiogenesis.
+6. Proinflammatory cytokines, then Panus formation, Bone erosions, Cartilage loss, Osteoporosis, Angiogenesis.
+7. B cells, then Autoantibodies.
+
 RA had been considered to be primarily a Th (T helper) 1-mediated disease based on the cytokine and chemokine receptor profile of T cells in synovial joints. The related
 
 <a id="p1610"></a>**[p. 1610]**

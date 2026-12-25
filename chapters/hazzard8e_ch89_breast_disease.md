@@ -98,6 +98,19 @@ The diagnosis of breast cancer is defined by the presence of malignant epithelia
 
 ![Figure 89-3](hazzard8e_ch89_figure-89-3_p1398.webp)
 
+**In words (Figure 89-3)**
+
+1. Mammographic abnormality:
+   - if Nonpalpable lesion, then Ultrasound (US).
+   - if Palpable mass, then Core biopsy or FNA (with side branch: Mammogram to evaluate for a 2nd abnormal area requiring biopsy).
+2. From Ultrasound (US):
+   - if Solid mass by US, then US-guided core biopsy, then Core biopsy or FNA.
+   - if Not visible by US, then Stereotactic or wire-localized biopsy, then Core biopsy or FNA.
+3. From Core biopsy or FNA:
+   - if Cancer, then Surgical management.
+   - if Negative or inconclusive, then Repeat biopsy or excision.
+4. Key: FNA, fine-needle aspiration.
+
 <a id="p1399"></a>**[p. 1399]**
 
 ## POSTDIAGNOSIS EVALUATION

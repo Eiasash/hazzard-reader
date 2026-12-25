@@ -80,6 +80,15 @@ Psychological influences include positive factors, such as optimism, self-esteem
 
 *FIGURE 4-2. Psychosocial factors and health and quality of life.*
 
+**In words (Figure 4-2)**
+
+1. Sociodemographic Characteristics: Age; Socioeconomic status; Education; Marital status; Occupation; Income; Adequacy of income; Household composition; Insurance coverage; Gender; Race.
+2. Environmental/Social Resources and Constraints: Neighborhood characteristics; Discrimination; Social support/conflict; Religious involvement; Social integration; Major life events/stressors; Existing health comorbidities.
+3. Psychological Influences: Perceived stress; Affect/emotionality; Personality (hostility, optimism, self-esteem, mastery).
+4. Health Behaviors: Alcohol and drug use; Diet; Exercise; Smoking; Sleep quality; Health care utilization.
+5. Biological Pathways: (eg, central nervous system and endocrine response).
+6. Quality of Life; Health.
+
 ### The Biology of Psychosocial Aging
 
 Biological changes are relevant to psychosocial aging. Late-life depression (LLD) may stem from inflammatory and hormonal abnormalities. LLD is often associated with greater chronicity, relapse, resistance to treatment, and suicide risk, <a id="p68"></a>**[p. 68]** as compared to depression in younger adults. It may also be comorbid with dementia and hence points to the need to evaluate cognitive status. In women, the perimenopausal transition, but not necessarily the postmenopausal stage, can be associated with depression, resulting from declining and fluctuating estrogen levels. Among people undergoing chronic stress, chronically elevated serum cortisol can generate a proinflammatory milieu and accelerate the aging process, a phenomenon known as inflammaging.
@@ -133,6 +142,15 @@ The extent to which support is given, received, or exchanged between adult child
 ![Figure 4-3](hazzard8e_ch4_figure-4-3_p69.webp)
 
 *FIGURE 4-3. Conceptual framework for understanding factors affecting parental support.*
+
+**In words (Figure 4-3)**
+
+1. Macrosystem: National context; Ethnicity; Policy; Religion, religiosity; Culture; Family values.
+2. Exosystem and Mesosystem (inside Macrosystem) — Adult Child: Financial resources; Employment status. Aging Parent: Formal services; Financial resources; Social networks.
+3. Microsystem (inside Exosystem and Mesosystem) — Adult Child: Filial maturity; Filial obligation/norms; Education; Marital status (married); Religious behavior; Religiosity; Gender.
+4. Microsystem — Aging Parent: Rising needs; Poor health; Widowhood; Education; Religious behavior; Religiosity; Gender.
+5. Microsystem — Interaction: Aging Parent-Adult Child: Solidarity; Socialization; Demonstration; Geographic proximity and contact; Change in lineage roles (death of both parents); Competing demands (eg, adult child caring for children); Exchange support.
+6. From Microsystem, then Parental Support.
 
 **Characteristics of the adult child** Findings regarding gender differences in filial norms toward older parents are mixed. While sons and daughters seem equally committed to provide care to aging parents, gender differences are apparent for specific types of support. Adult sons are more likely to provide financial and instrumental support, while adult daughters are more likely to provide personal care, complete household chores, and offer social support.
 
@@ -278,6 +296,12 @@ Successful aging in place relies on the availability of supportive physical, soc
 
 *FIGURE 4-5. Aging in place, characteristics of livable communities. (Reproduced with permission from Liveable Community Indicators for Sustainable Aging in Place. March, 2013. MetLife Mature Market Institute.)*
 
+**In words (Figure 4-5)**
+
+1. Liveable Community Characteristics: Variety of housing options that are accessible and affordable connects in both directions via Transportation options and walkable neighborhoods and via Safe neighborhoods with Community supports and services.
+2. Community supports and services then Elder health and well-being then Aging in place.
+3. Individual resources (eg, socioeconomic status) then Elder health and well-being; Individual resources (eg, socioeconomic status) then Aging in place.
+
 The World Health Organization (WHO) has developed a guide for age-friendly cities, which includes similar elements, as depicted in Figure 4-6. Both the MetLife and WHO models recognize that the physical, social, and economic environment is critical, but that successful aging in place also requires adequate individual resources, such as availability of supportive care, either through paid in-home services or from family or other informal caregivers.
 
 ![Figure 4-6](hazzard8e_ch4_figure-4-6_p74.webp)
@@ -293,6 +317,13 @@ The different options available to an older adult at home, in the community, and
 ![Figure 4-7](hazzard8e_ch4_figure-4-7_p75.webp)
 
 *FIGURE 4-7. Long-term care: home, community, and residential settings.*
+
+**In words (Figure 4-7)**
+
+1. Concentric rings from center outward: Needs of older adult; Needs of family caregivers; Home services and Residential services; Community services.
+2. Home Services: Emergency response system; Home-delivered meals; Home health care; Home health aide; Homemaker/companion; Telephone reassurance; Friendly visitor; Hospice; Home repair.
+3. Community Services: Adult day health care; Congregate meals; Exercise program; Information and referral; Legal; Money management; Outpatient mental health; Protective services; Public guardian; Recreation; Respite care; Senior center; Support groups; Transportation.
+4. Residential Services: Assisted living; Continuing care retirement communities; Nursing home; Residential care (board and care); Senior citizen apartments; Shared housing.
 
 The services range in intensity and frequency. Some provide a solution to a specific problem and thus support older adults who are otherwise independent. For example, home-delivered meals, or “Meals on Wheels,” cover one-third of the daily nutrition needs of older adults. Subsidized transportation services may allow otherwise independent adults to get to and from medical appointments. Other services may provide a more intensive level of services for individuals who need a more comprehensive set of supports, such as home health aides for personal care or adult day programs for people with mild to moderate dementia. Given adequate assessment and care management, individuals with nursing home-equivalent needs can be maintained in their homes. Indeed, care management services provided through Medicaid and Administration on Community Living Title IIID funds often require that these older adults be “nursing facility clinically eligible” (NFCE).
 
@@ -327,6 +358,13 @@ While less research is available on the effects of volunteering for cognitive fu
 ![Figure 4-8](hazzard8e_ch4_figure-4-8_p77.webp)
 
 *FIGURE 4-8. Causal pathways through which volunteering may support psychosocial, physical, and cognitive functioning. (Reproduced with permission from Fried LP, Carlson MC, Freedman M, et al: A social model for health promotion for an aging population: initial evidence on the Experience Corps model. J Urban Health. 2004;81(1):64–78.)*
+
+**In words (Figure 4-8)**
+
+1. Intervention: Experience Corps participation (generative role performance) then Primary Pathways: Physical activity; Social engagement; Cognitive stimulation.
+2. Primary Pathways (Physical activity; Social engagement; Cognitive stimulation) then Mechanisms: Functional parameters: + strength & balance, - falls; Physiologic parameters: - insulin resistance, - blood pressure; Psychosocial parameters: + social support, + self-efficacy; Cognitive parameters: + cognitive reserve, Changes in brain structure and function.
+3. Mechanisms then Outcomes: Physical function (mobility); Global function (IADLs); Quality of life; Cognitive function; Health care costs (hospital & O.P. costs).
+4. Unmediated effects connects Primary Pathways directly with Outcomes (drawn between Cognitive stimulation and Health care costs (hospital & O.P. costs)).
 
 Another important effort to promote volunteerism among older adults is the Senior Corps program. Senior Corps, funded by the US Corporation for National and Community Service, provides aid to senior citizens while promoting a sense of community. There are about 360,000 volunteers in the program nationwide each year. Senior Corps focuses on helping individuals aged 55+ to become mentors, coaches, or companions to people in need, and in this way contribute their job skills and expertise to the community. Senior Corps has three flagship programs, including (1) Senior Companions, in which volunteers provide assistance and friendship to adults who have difficulty with daily living tasks, as well as support to family caregivers by providing respite; (2) RSVP, which connects interested seniors to service opportunities, such as organizing neighborhood watch programs, tutoring or mentoring disadvantaged children, and teaching English to immigrants; and (3) Foster Grandparents, in which older volunteers tutor children, serve as mentors to at-risk teenagers and young mothers, help with care for premature infants and children with disabilities, and work with abused or neglected children.
 

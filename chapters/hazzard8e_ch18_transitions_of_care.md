@@ -102,6 +102,13 @@ Older adults are heavy users of a range of health care services, including acute
 
 *FIGURE 18-1. System fragmentation example.*
 
+**In words (Figure 18-1)**
+
+1. Patient's home (Patient falls at home), then Hospital (Treated for hip fracture), then Skilled nursing facility (Undergoes rehabilitation), then Primary care provider clinic (Follow-up on medication changes), then Patient's home (Receives home health therapy).
+2. From Patient's home (Receives home health therapy), bidirectional arrows connect to: Anticoagulation clinic (Blood tests to adjust coumadin); Diabetes clinic (Receives education for monitoring blood glucose levels); Heart failure clinic (Adjust pacemaker).
+3. Across the bottom row (dotted bidirectional arrows): Caregiver, Hospitalist, Nursing home staff, Primary care provider, Physical therapist, Specialists.
+4. Bottom arrow: The patient acts as the only link between fragmented systems. In these systems, high-quality, bidirectional communication between sites is frequently nonexistent.
+
 Older adults experience a variety of transitions of care. Hospital discharge is a particularly vulnerable care transition for older adults and results in an adverse event for approximately one in five adult medical patients within 3 weeks of discharge. Furthermore, nearly 20% of Medicare beneficiaries age 65 and older experience rehospitalization within 30 days of discharge, accounting for over $17 billion in health care spending annually. Patients increasingly discharge to a range of settings following hospitalization,
 
 <a id="p253"></a>**[p. 253]**

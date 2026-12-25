@@ -60,6 +60,14 @@ An AFHS means being able to reliably provide a set of four elements of evidence-
 
 *FIGURE 12-2. 4Ms interaction. (An initiative of The John A. Hartford Foundation and the Institute for Healthcare Improvement [IHI] in partnership with the American Hospital Association [AHA] and the Catholic Health Association of the United States [CHA].)*
 
+**In words (Figure 12-2)**
+
+1. Age-Friendly Health Systems — 4Ms Framework: What Matters, Medication, Mentation, and Mobility.
+2. What Matters: Know and align care with each older adult's specific health outcome goals and care preferences including, but not limited to, end-of-life care, and across settings of care.
+3. Medication: If medication is necessary, use Age-Friendly medication that does not interfere with What Matters to the older adult, Mobility, or Mentation across settings of care.
+4. Mentation: Prevent, identify, treat, and manage dementia, depression, and delirium across settings of care.
+5. Mobility: Ensure that older adults move safely every day in order to maintain function and do What Matters.
+
 This approach guides the care of older adults irrespective of the location of care, and the 4Ms approach is most impactful when the team communicates progress in the 4Ms at every handoff. There is a strong evidence base for each of the 4Ms that is leading to improvement in health systems and creating sustainable change.
 
 ### What Matters

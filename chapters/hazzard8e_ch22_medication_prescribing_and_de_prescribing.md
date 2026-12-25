@@ -138,6 +138,13 @@ There has been concern that calcium channel blockers (CCB) used for the manageme
 
 ![Figure 22-1](hazzard8e_ch22_figure-22-1_p305.webp)
 
+**In words (Figure 22-1)**
+
+1. Original: Initial drug therapy prescribed, then New medical condition.
+2. Original: From New medical condition, then Subsequent drug therapy prescribed.
+3. Expanded: From New medical condition, then Subsequent over-the-counter drug therapy.
+4. Expanded: From New medical condition, then Subsequent medical device.
+
 This association was explored in a cohort of more than 41,000 older adults with hypertension who were 66 years or older in a population-based study in Canada’s most populous province of Ontario. The population-based association between the initiation of a CCB and the initiation of a diuretic therapy was demonstrated. Those who were newly dispensed a CCB had an increased risk for being dispensed a loop diuretic compared to those who were newly dispensed other antihypertensive medications or an unrelated drug therapy. This is an important prescribing cascade given that CCBs are so widely prescribed, and it highlights the importance of raising awareness of this prescribing cascade to clinicians.
 
 ### Antipsychotics, Parkinsonism, and Anti-Parkinson Therapy Initiation
@@ -173,6 +180,18 @@ Other prescribing cascade scenarios, such as the association between the use of 
 Given the risk and harms of prescribing cascades, process maps have been identified as a practical way to unravel complex relationships and assist with identifying prescribing cascades in order to optimize prescribing. A process flow map (Figure 22-2) is a workflow diagram that shows the flow of clinical events. Its purpose is to provide insights into aspects of the patient’s care that may have gone wrong and areas where improvements can be made. These process maps have been used at the bedside and in the ambulatory setting to explore complex prescribing cascades and to improve health and well-being.
 
 ![Figure 22-2](hazzard8e_ch22_figure-22-2_p306.webp)
+
+**In words (Figure 22-2)**
+
+1. Write down the patient's new medical condition.
+2. Review the patient's medications, ensure the list is accurate, note any recent changes in dose or frequency, and identify any medications that strike you as high-risk for adverse effects.
+3. Write a list of drugs that the patient is taking which might have caused the new medical condition.
+4. Ask yourself, "Has my patient recently been prescribed a new drug?" and "Could my patient's new symptom be a drug side effect rather than a new medical condition?"
+5. Draw a line connecting the new medical condition to the drugs that may be causing the new medical condition.
+6. Evaluate whether there is still a clinical indication for the medications prescribed. Consider potential alternatives, a dose reduction, or whether the medication can be deprescribed.
+7. Example of a clinical process map: Dementia, then Initial drug therapy prescribed: Cholinesterase inhibitor, then Diarrhea (misinterpreted as a new medical condition).
+8. Sennosides, then Diarrhea (misinterpreted as a new medical condition).
+9. From Diarrhea (misinterpreted as a new medical condition): then Gastrointestinal investigations; and then Drug prescribed: Antidiarrheal.
 
 ## UNDERUSE OF POTENTIALLY BENEFICIAL THERAPY
 

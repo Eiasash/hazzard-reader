@@ -234,6 +234,12 @@ Initial studies from the BLSA in the 1980s had suggested a relatively small (~3%
 
 ![Figure 73-6](hazzard8e_ch73_figure-73-6_p1126.webp)
 
+**In words (Figure 73-6)**
+
+1. Healthy aging, then Central (↓↓ Peak HR; ↓ Peak SV; ↓↓ Peak CO; ↔ Peak PCWP), then ↓↓ Peak VO₂.
+2. Healthy aging, then Peripheral (↑ Afterload; ↔ Peak A-V O₂ diff.), then ↓↓ Peak VO₂.
+3. VO₂ = CO • A-V O₂ diff
+
 By the Fick principle for oxygen, only a limited number of factors could be responsible for a decline in VO2max. The following equations are pertinent to this discussion:
 
 VO2 = cardiac output × arteriovenous oxygen (A-VO2 diff) difference

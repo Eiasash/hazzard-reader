@@ -118,6 +118,17 @@ Physicians cannot rely on chronological age alone when making decisions related 
 
 > *FIGURE 88-3. The Comprehensive Geriatric Model. (Modified with permission from Lazlo J. _Physician’s Guide to Cancer Care Complications_. New York, NY: Dekker; 1986.)*
 
+**In words (Figure 88-3)**
+
+1. Functional Reserve (outer frame) encloses Age Compressed Functional Reserve (inner frame).
+2. Specific intervention (Surgical Rx, Chemotherapy, Radiation Rx, Hormonal Rx, Targeted Rx, Immunotherapy), then Cancer.
+3. Components of the hierarchy:
+   - Social: Society; Culture subculture; Community; Family; Two-person.
+   - Psychological: Person, Experience and behavior.
+   - Biological: Nervous system; Organs, Organ systems; Tissues; Cells; Organelles; Molecules.
+4. Bidirectional arrows link the Specific intervention arrow to and from every level above Cancer (Society, Culture subculture, Community, Family, Two-person, Person Experience and behavior, Nervous system, Organs Organ systems) and every level below Cancer (Tissues, Cells, Organelles, Molecules).
+5. Bidirectional arrows link Cancer to and from every level above Cancer (Society, Culture subculture, Community, Family, Two-person, Person Experience and behavior, Nervous system, Organs Organ systems) and every level below Cancer (Tissues, Cells, Organelles, Molecules).
+
 ### Biological Markers of Aging
 
 Attempts to characterize or measure the cellular and molecular level of change that occurs with aging and that might be usefully applied in the context of cancer have been explored. However, it has been difficult to identify biological measurements that accurately reflect individual’s physiological or functional age. Many biomarkers of aging have been studied, although no single biomarker or combination of biomarkers has been sensitive or specific enough to accurately assess the physiologic aging process.
