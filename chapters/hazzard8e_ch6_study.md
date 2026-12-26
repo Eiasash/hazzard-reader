@@ -96,7 +96,7 @@ The structural perspective asks why housing insecurity, dangerous work, and rest
 **Timeline — life-course social determinants and health disparities pathway (p. 97, 100–101)**
 
 ```flow
-Before birth and in infancy, early hardship can leave a lasting mark on health -> In childhood and adult life, unequal exposures add up: environmental, sociocultural, behavioral and biological -> Weathering: chronic stress and disadvantage wear the body down, so some groups carry more chronic disease -> Help is possible at every level: public policy, organizations, relationships and the individual patient
+Before birth and in infancy, early hardship can leave a lasting mark on health -> In childhood and adult life, unequal exposures add up: environmental, sociocultural, behavioral and biological -> Weathering: chronic stress and disadvantage wear the body down, so some groups carry more chronic disease -> Help is possible at every level: public policy, organizations, relationships and the individual patient. Weigh the risks together with the strengths and coping of the patient
 ```
 
 ## Population-specific barriers require individual questions

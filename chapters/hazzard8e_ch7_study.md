@@ -120,7 +120,7 @@ Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsi
 An older adult had a TIA, and Doppler shows a carotid stenosis above 70%. Look at the other diseases, function, and whether surgery is available
 Would the patient consider an endarterectomy, and would it help in spite of the other diseases?
 yes: Check how accurate the local imaging is. In the book, intra-arterial angiography is likely needed, because noninvasive tests alone do not justify the operation (current practice: confirm noninvasively; digital subtraction angiography [DSA] only for discordant results)
-no: Do no more imaging of the carotid. Treat with drugs, as the patient's goals allow
+no: Do no more imaging of the carotid. Treat without surgery, by the goals of the patient
 ```
 
 A systematic review of 41 studies (2,541 symptomatic patients) compared noninvasive carotid imaging against intra-arterial angiography. Table 7-2 summarizes accuracy for 70%–99% stenosis:

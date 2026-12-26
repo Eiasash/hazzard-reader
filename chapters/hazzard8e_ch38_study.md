@@ -178,7 +178,7 @@ Incontinence with a distended bladder signals overflow leakage, which storage dr
 
 ```flow
 Score the symptoms with the IPSS/AUASI, review the drugs, examine the patient and test the urine -> Treat causes outside the prostate: nocturnal polyuria, sleep apnea, edema, anticholinergics and cold remedies
-Is there retention (a residual above 250 to 300 mL), repeated infection, a bladder stone, hematuria or new kidney failure?
+Is there retention (a residual above 250 to 300 mL), repeated infection, a bladder stone, hematuria or a new decline in kidney function?
 yes: Refer to a urologist promptly
 no: Mild or moderate symptoms without complications get watchful waiting and self-management. Symptoms that bother get drug treatment that fits the patient
 ```

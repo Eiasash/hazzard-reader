@@ -697,7 +697,7 @@
           {
             "title": "",
             "items": [
-              "Retirement is not harmful for everyone. Most retirees feel about the same, and some feel worse for a while and then recover. Free choice, good health and enough income make it easier.",
+              "Retirement is not harmful as a rule. Most retirees feel about the same, and some feel worse for a while and then recover. Free choice, good health and enough income make it easier.",
               "Widowhood strain eases when the dying had little discomfort and the family gives support. Greater independence, with more flexible gender roles, aids adjustment. So does volunteering, despite fewer confidants.",
               "Spouses care first. Restricted wives, discordant marriages and dementia caregivers face worse depression. Extended-family norms may cushion grandparents who raise grandchildren on low incomes."
             ]
@@ -749,7 +749,7 @@
             "title": "",
             "items": [
               "In most high-income countries the gap rose after World War II and has narrowed since the 1980s: women took up smoking later and quit more slowly, so their smoking deaths fell later.",
-              "In Russia the gap comes from men who die early, not from women who live long. It shrank when the sale of alcohol was limited, and widened again as soon as the limits ended.",
+              "In Russia the gap comes from men who die early, not from women who live long. It shrank when the sale of alcohol was limited, and widened again as soon as the limits ended. Since new limits in 2006 it has begun to shrink again.",
               "In Japan very few women smoke, so the gap does not close. A gap of the same number of years weighs more, as a percentage, where life is short."
             ]
           }
@@ -801,7 +801,7 @@
           {
             "title": "",
             "items": [
-              "The social determinants of health (SDOH) are economic stability, education, access to good health care, the neighborhood with its buildings, and the social and community context.",
+              "The social determinants of health (SDOH) are economic stability, education, access to good health care, the neighborhood and what is built in it (housing, safety, healthy food), and the social and community context.",
               "Each of them acts at every level of the Social Ecological Model, from the individual to public policy. The framework of the National Institute on Aging sorts the causes into four domains: environmental, sociocultural, behavioral and biological.",
               "Race is a social construct, not biology. Systemic racism, overlapping identities (intersectionality) and unjust barriers drive disparities. Equity is an ongoing process."
             ]
@@ -957,7 +957,7 @@
             "items": [
               "Talk about advance care planning again and again, often for 5 minutes or less at each step. Check readiness, name a surrogate, explore values, and write the plan where others can find it.",
               "Clinicians can use the Serious Illness Conversation Guide or VitalTalk. Families can prepare with the Prepare for Your Care videos, Go Wish cards or the Stanford Letter Project.",
-              "In people of many ethnic groups, six things stand in the way: money, the behavior of doctors, poor communication, beliefs of the family, the health system and culture. Never assume, and ask without judging."
+              "In people of many ethnic groups, six things stand in the way of good care at the end of life: money, the behavior of doctors, poor communication, beliefs of the family, the health system and culture. Never assume, and ask without judging."
             ]
           }
         ],
@@ -2397,7 +2397,7 @@
       },
       {
         "title": "International survey and training pathways",
-        "mnemonic": "In nine of ten countries geriatricians need certified training, and in six of ten an exam.",
+        "mnemonic": "In the countries that answered a survey, nine of ten ask geriatricians for certified training, and six of ten for an exam.",
         "page": "181–186",
         "groups": [
           {
@@ -2445,7 +2445,7 @@
       },
       {
         "title": "Remuneration and eligibility gatekeeping",
-        "mnemonic": "Most geriatricians get a salary, and in about half of the countries also fees.",
+        "mnemonic": "In almost every country some geriatricians have a salary, and in about half of the countries they also get fees.",
         "page": "186, 188",
         "groups": [
           {
@@ -2461,7 +2461,7 @@
       },
       {
         "title": "National policies and coordinated aging initiatives",
-        "mnemonic": "The United Kingdom and Germany bring geriatricians to hip fractures. Japan pays for assessment and for stopping drugs.",
+        "mnemonic": "The United Kingdom and Germany make geriatricians part of hip fracture care. Japan pays for assessment at admission and for stopping drugs.",
         "page": "186, 189",
         "groups": [
           {
@@ -7402,7 +7402,7 @@
       },
       {
         "title": "Tadalafil and combination therapy",
-        "mnemonic": "Tadalafil goes alone. The reductase inhibitor goes in a pair.",
+        "mnemonic": "Give tadalafil alone. A reductase inhibitor works best together with an alpha-blocker.",
         "page": "564–568",
         "groups": [
           {
@@ -7450,7 +7450,7 @@
       },
       {
         "title": "Laser and simple prostatectomy",
-        "mnemonic": "Enucleation works at any size. GreenLight suits bleeders and leaves no tissue.",
+        "mnemonic": "Enucleation works at any size. GreenLight suits bleeders, but leaves no tissue for the pathologist.",
         "page": "569",
         "groups": [
           {
@@ -7468,7 +7468,7 @@
       },
       {
         "title": "Minimally invasive BPH options",
-        "mnemonic": "Lift saves sex. Stents are salvage.",
+        "mnemonic": "The lift saves sex. An incision suits a small gland. Stents are salvage.",
         "page": "569–570",
         "groups": [
           {
