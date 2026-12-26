@@ -2511,7 +2511,7 @@
       },
       {
         "title": "Hospital Elder Life Program for delirium",
-        "mnemonic": "HELP (Hospital Elder Life Program) prevents delirium. It does not make it milder.",
+        "mnemonic": "HELP (Hospital Elder Life Program) prevents delirium. It does not make it milder, or keep it from coming back.",
         "page": "195, 198–199",
         "groups": [
           {
@@ -3135,7 +3135,7 @@
             "title": "",
             "items": [
               "Broadly available paid care risks a woodwork effect: it replaces unpaid care, at least in theory. Spending on long-term support goes with fewer placements in people without much impairment in bed mobility, toileting, transferring or eating.",
-              "In studies, video consultation lowered deaths in intensive care, the time that specialist care took in the emergency department, and deaths from a heart attack before the hospital. Portable tests and remote monitoring are possible, but there are few trials.",
+              "In studies, consultation at a distance lowered deaths in intensive care, the time of patients in the emergency department, and deaths from a heart attack before the hospital. Portable tests and remote monitoring are possible, but there are few trials.",
               "The models differ so much, and so do the systems that pay, that results are hard to generalize. Value-based care tries to pay for outcomes and patient goals instead of volume."
             ]
           }
@@ -3319,7 +3319,7 @@
           {
             "title": "",
             "items": [
-              "Bring the patient and the caregiver in early, so that the plan fits their goals and can be done. In delirium or dementia, ask whether the caregiver is able to help, not only willing.",
+              "Bring the patient and the caregiver in early, so that the plan fits their goals and can be done. Ask whether the caregiver is able to help, not only willing, above all in delirium or dementia.",
               "Teach the drugs, the follow-up, the warning signs and whom to call. Let the patient show it, and repeat it over several contacts. A folder on the day of discharge, or a call of 1 to 5 minutes about satisfaction, is not enough.",
               "A clinician who knows the patient signs a standard summary with input from the team, and nurses also hand over by voice. Phone any late change of orders before the patient leaves, because many facilities have no pharmacy on site."
             ]
@@ -3346,7 +3346,7 @@
       },
       {
         "title": "Hospital-to-community transitional care models",
-        "mnemonic": "Programs with home visits reach only those who live near. The phone reaches everyone.",
+        "mnemonic": "Programs with home visits reach only those who live near. A program by phone, such as C-TraC, can reach the others.",
         "page": "258–259",
         "groups": [
           {
@@ -3436,8 +3436,8 @@
           {
             "title": "",
             "items": [
-              "Upside risk, also called one-sided, means a bonus or shared savings. There is nothing to pay back. It is the most certain, and the gain is smaller. Downside risk means paying back losses, and it may be a stronger incentive. Both together are two-sided risk.",
-              "Quality has to be measured when providers share the risk. Without quality limits, a provider under capitation gains by withholding care that the patient needs."
+              "Upside risk, also called one-sided, means a bonus or shared savings. There is nothing to pay back. So the provider is the least uncertain, and the gain is smaller. Downside risk means paying back losses, and it may be a stronger incentive. Both together are two-sided risk.",
+              "Quality has to be measured when providers share the risk. Without a minimum quality, a provider under capitation gains by withholding care that the patient needs."
             ]
           }
         ],
@@ -3517,7 +3517,7 @@
           {
             "title": "",
             "items": [
-              "Dementia, falls, urinary incontinence, hearing impairment and care at the end of life long had few measures or none. Tight glucose control helps only after years, and can cause hypoglycemia now. When the guidelines of single diseases are added up, drugs interact and the regimen becomes impractical.",
+              "Dementia, falls, urinary incontinence, hearing impairment and care at the end of life long had few measures or none. Tight glucose control helps only after years, and can cause hypoglycemia now. When the guidelines of single diseases are added up, drugs interact with drugs and with diseases, and the regimen becomes impractical.",
               "No cookbook for improvement: success depends on local context. The Consolidated Framework for Implementation Research (CFIR) has five domains: intervention, outer setting, inner setting, individuals, process."
             ]
           }
@@ -3735,7 +3735,7 @@
       },
       {
         "title": "Pill disposal and cannabis",
-        "mnemonic": "Prescribe only what is needed, and take back what is left. Ask about cannabis without judging.",
+        "mnemonic": "Prescribe only what is needed, and explain how to dispose of the rest. Ask about cannabis without judging.",
         "page": "288–290",
         "groups": [
           {
@@ -4309,7 +4309,7 @@
       },
       {
         "title": "Glucosamine, chondroitin, SAM-e",
-        "mnemonic": "Pills for cartilage do not help. Take S-adenosylmethionine on an empty stomach.",
+        "mnemonic": "Glucosamine and chondroitin do not help in general. Take S-adenosylmethionine on an empty stomach. It may set off mania.",
         "page": "335–336",
         "groups": [
           {
@@ -4517,7 +4517,7 @@
           {
             "title": "",
             "items": [
-              "A Cochrane review in multimorbidity found no effect on clinical outcomes or health care use, and mixed effects on behavior. Depression improved, and confidence in this finding was high.",
+              "A Cochrane review in multimorbidity found no effect on clinical outcomes or health care use, and mixed effects on behavior. When depression was one of the diseases, mental health improved, and confidence in this finding was high.",
               "Eight guidelines yield four principles: match burden to capacity, clarify priorities, tailor plans, review medications; cognitive impairment predicts higher reduced-ejection-fraction heart failure mortality.",
               "Structural barriers blunt the gains in underserved groups. Community support with culturally appropriate programs is needed. Family involvement, social networks, and calls from a nurse educator may also help."
             ]
@@ -4534,7 +4534,7 @@
           {
             "title": "",
             "items": [
-              "When you add up guidelines for single diseases, drugs and diseases interact. The guidelines miss outcomes such as independence, and the work burdens patients and caregivers.",
+              "When you add up guidelines for single diseases, drugs interact with drugs, drugs with diseases, and diseases with each other. The guidelines miss outcomes such as independence, and the work burdens patients and caregivers.",
               "The burden of illness is what the diseases do to the patient. The burden of treatment has four parts: daily tasks, drugs, appointments and procedures.",
               "Patients with several diseases and their caregivers spend two hours a day on care at home, and two hours more on each visit. Too much treatment is a harm in itself."
             ]
@@ -4641,7 +4641,7 @@
             "items": [
               "Capacity is a clinical judgment about a particular decision, and competence is a ruling of a court. The score of a cognitive screening test alone does not settle capacity.",
               "Assess five functions: communicating a choice, giving reasons, reasoning logically from true facts, appreciating personal consequences, and understanding practical implications.",
-              "Capacity changes with illness, place and the timing of drugs, so choose the patient's best hour before you decide. If capacity is still missing, turn to a surrogate."
+              "Capacity changes with illness, place and the timing of drugs, so first treat what can be treated, and then choose the patient's best hour. If capacity is still missing, turn to a surrogate."
             ]
           }
         ],
@@ -4760,7 +4760,7 @@
       },
       {
         "title": "ייפוי כוח מתמשך ורפואי",
-        "mnemonic": "ייפוי כוח מתמשך חותמים אצל עורך דין שעבר הכשרה, ומפקידים אותו לפני שייכנס לתוקף.",
+        "mnemonic": "ייפוי כוח מתמשך חותמים אצל עורך דין שעבר הכשרה. אם הוא רפואי בלבד, אפשר לחתום גם אצל רופא או בעל מקצוע אחר. מפקידים אותו לפני שייכנס לתוקף.",
         "groups": [
           {
             "title": "",
@@ -4811,7 +4811,7 @@
       },
       {
         "title": "חוק החולה הנוטה למות",
-        "mnemonic": "לפי חוק החולה הנוטה למות, אפוטרופוס או מקבל החלטות זמני אינם מחליטים במקום המטופל.",
+        "mnemonic": "לפי חוק החולה הנוטה למות, מחליט מיופה כוח שהחולה בחר לפי החוק הזה. אפוטרופוס או מקבל החלטות זמני אינם מחליטים במקום המטופל.",
         "groups": [
           {
             "title": "",

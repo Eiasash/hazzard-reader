@@ -177,7 +177,7 @@ No practical targeting tool is yet validated because institutional placement is 
 
 ```flow
 Look at frailty and at safety with regard to cognition. Can the patient still move in bed, use the toilet, transfer and eat?
-Is the older adult robust or only slightly impaired, without much help in these activities?
+Is the older adult robust or only slightly impaired, and still independent in these activities?
 yes: Offer preventive home visits, which lowered mortality under age 77, CAPABLE (5 months of an occupational therapist, a nurse and a handyperson), or early LTSS, to delay the nursing home
 no: Offer intensive care by a team: HBPC, combined medical and social care, MIND at Home for cognitive disorders, or palliative care at home. Support the caregiver too
 ```

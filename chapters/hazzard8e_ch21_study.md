@@ -82,7 +82,7 @@ Effective nonopioid medications and nonmedication strategies treat many painful 
 
 ```flow
 Review all the drugs: prescriptions, supplements, interactions and costs -> Prescribe the exact number of antibiotic pills, and explain how to dispose of leftovers safely
-Do you think of an opioid for the pain?
+Are you considering an opioid for the pain?
 yes: First try other drugs and measures without drugs. If you prescribe an opioid, talk about side effects, tapering, addiction, overdose and what to do with leftover pills
 no: Go on without an opioid, and ask again whether the patient can afford and does take the drugs
 ```

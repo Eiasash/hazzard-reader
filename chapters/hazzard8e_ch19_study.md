@@ -68,7 +68,7 @@ Israel's National Diabetes Council likewise sets targets by the risk of function
 Find out which outcomes matter to the patient, and review the current drugs before you prescribe
 Is the benefit of the test or drug clearly greater than the harm?
 yes: Give the care, and watch the benefit that the patient feels and the side effects
-no: Avoid care of low value: feeding tubes in dementia, benzodiazepines as the first choice, antibiotics for bacteria without symptoms, and physical restraints. Use an alternative that fits
+no: Avoid care of low value: feeding tubes in dementia, benzodiazepines as the first choice, antibiotics for bacteria in the urine without urinary symptoms, and physical restraints. Use an alternative that fits
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); <a href="?chapter=99#p1571">Chapter 99, p. 1571</a>; American Geriatrics Society feeding tubes position statement, 2014; <a href="https://pubmed.ncbi.nlm.nih.gov/34689441/">Israeli National Diabetes Council guidelines for older people, <em>Harefuah</em> 2021</a>; Israel national community quality indicators (QICH), 2025 data.</p>
@@ -147,7 +147,7 @@ A small fraction of older adults accounts for most health care spending. Program
 ```flow
 Fee-for-service: the provider carries no financial risk -> One-sided (upside) risk: bonuses or shared savings
 Upside and downside risk together: bonuses and penalties -> A bundled payment for a whole episode, up to 90 days after discharge -> Full capitation, adjusted for risk
-Are there quality limits together with the shared risk?
+Does the plan set a minimum quality together with the shared risk?
 yes: Coordinate care, reconcile drugs and find those at high risk, to prevent hospitalizations
 no: The payment rewards withholding care that the patient needs
 ```
