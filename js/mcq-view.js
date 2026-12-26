@@ -444,6 +444,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const withEvidence=href=>{
         if(!href)return href;
         const url=new URL(href,location.href);
+        if(url.hash==='#study-target'&&url.searchParams.has('focus'))return href;
         const page=Number(url.hash.match(/^#(?:exam-)?p(\d+)(?:$|-)/)?.[1]||url.searchParams.get('studyP'));
         const cue=proof?.locations.find(loc=>loc.page===page)?.cue;
         if(cue)url.searchParams.set('evidenceCue',cue.slice(0,350));

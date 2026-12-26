@@ -339,9 +339,13 @@ window.HazzardStudyPage = (() => {
     if(!cards)return;
     const headings=[...copy.querySelectorAll(':scope > h2')];
     const test=headings.find(testYourselfHeading);
-    if(!test)return;
-    for(const card of cards.querySelectorAll(':scope > .law-lesson[data-article-item]')){
-      const i=Number(card.dataset.articleItem)-1,heading=headings[i],end=headings[i+1];
+    // Named sections include the papers cited by past questions. Earlier
+    // copies have only the numbered IMA papers before the self-test.
+    const tagged=headings.some(h=>h.dataset.articleCard);
+    if(!tagged&&!test)return;
+    for(const card of cards.querySelectorAll(':scope > .law-lesson')){
+      const i=tagged?headings.findIndex(h=>card.id==='law-card-'+h.dataset.articleCard):Number(card.dataset.articleItem)-1;
+      const heading=headings[i],end=headings[i+1]||(tagged?cards:null);
       const extra=card.querySelector(':scope > h2');
       if(!heading||!end||!extra||heading===test)continue;
       // Keep both link targets and the original words for saved selections.
@@ -354,6 +358,19 @@ window.HazzardStudyPage = (() => {
       const body=document.createDocumentFragment();
       for(let n=heading;n&&n!==end;){
         const next=n.nextSibling;body.append(n);n=next;
+      }
+      // Keep the clinical takeaway with the visible teaching. The longer
+      // reference sections and exam links end the article.
+      const firstFold=body.querySelector('details.reading-extra');
+      const takeaway=card.querySelector(':scope > ul');
+      if(tagged&&firstFold&&takeaway){
+        const previous=firstFold.previousElementSibling;
+        const endOfTeaching=/^Memory hook:/i.test(previous?.textContent.trim())?previous:firstFold;
+        const list=endOfTeaching.previousElementSibling;
+        if(list?.matches('ul')){
+          list.append(...takeaway.children);
+          takeaway.remove();
+        }else endOfTeaching.before(takeaway);
       }
       card.prepend(body);
     }

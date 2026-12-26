@@ -52,7 +52,7 @@ Education, work, migration, and hardship shape late-life resources. A finite lif
 
 ## Biological resources and resilience
 
-Biological resources across the lifespan follow an inverted U-function, plateauing in adulthood before declining. Fluid cognitive capacities decline in old age even without dementia. Falling nocturnal pineal melatonin secretion can also disturb sleep. Poor sleep hygiene links to irritability, poor mood, and higher dementia risk.
+Biological resources across the lifespan follow an inverted U-function, plateauing in adulthood before declining. Four constraints govern resilience: rising-then-falling biology, social age grades, genetic limits, and a finite lifespan typically under eighty to ninety years. Fluid cognitive capacities decline in old age even without dementia. Falling nocturnal pineal melatonin secretion can also disturb sleep. Poor sleep hygiene links to irritability, poor mood, and higher dementia risk.
 
 Heart failure or vision and hearing loss can restrict socialization. Conversely, greater social engagement links to preserved brain microstructural integrity before gross atrophy appears.
 
@@ -68,7 +68,7 @@ No directional arrows appear in Figure 4-2 because causal pathways remain debate
 
 ## Network structure, emotional connection and giving as well as receiving
 
-Social integration describes participation in relationships and roles. By contrast, **loneliness** is the subjective feeling that desired connection is missing. A person living alone can have dependable ties, while someone living with relatives still feels isolated. In Israel, 26.6% of people aged 65+ feel lonely sometimes or often (women 32.2%, men 19.9%; Brookdale 2025, social survey 2022–2024).
+Social integration describes participation in relationships and roles. Social ties help directly and buffer stress. By contrast, **loneliness** is the subjective feeling that desired connection is missing. A person living alone can have dependable ties, while someone living with relatives still feels isolated. In Israel, 26.6% of people aged 65+ feel lonely sometimes or often (women 32.2%, men 19.9%; Brookdale 2025, social survey 2022–2024).
 
 Loneliness carries broad medical and psychiatric morbidity. Population studies link it to higher risk of:
 - Cardiovascular illness and coronary heart disease
@@ -90,7 +90,7 @@ no: A smaller circle of close ties is normal and healthy (socioemotional selecti
 
 Perceived time remaining also shapes network size. When time feels limited, people prioritize close companions over new contacts. Ask whether a smaller network reflects deliberate choice or barriers like lost transport or illness. A patient blocked by inaccessible transport needs very different help from someone choosing quiet time with a spouse.
 
-Figure 4-3 shows that support for an older parent depends on multiple levels beyond clinical need alone. Family size, geographic distance, earlier relationship quality, income, paid services, and cultural norms all shape care. One view holds that formal services complement families rather than replacing them. Organizations handle technical tasks while relatives provide nontechnical support.
+Figure 4-3 shows that support for an older parent depends on multiple levels beyond clinical need alone. Family size, geographic distance, earlier relationship quality, income, paid services, and cultural norms all shape care. Family ties span seven dimensions of solidarity: affective, conflict, associational, structural, normative, consensual, and functional. One view holds that formal services complement families rather than replacing them. Organizations handle technical tasks while relatives provide nontechnical support.
 
 **Predictors of family caregiving patterns for older adults**
 
@@ -127,7 +127,7 @@ In women, declining and fluctuating estrogen during the perimenopausal transitio
 
 Positive and negative emotions do not always move together across adulthood. Across 72 countries (over 500,000 respondents), life satisfaction reaches its lowest point at ages **40 to 50** (Table 4-1). Depressed mood also peaks at ages 40 to 50 (Figure 4-4).
 
-Hot emotions also decline with age. In cross-sectional surveys, fewer older than younger adults report feeling overjoyed or fearful, a contrast that mixes aging with birth-cohort effects. In Israel, 89.8% of people aged 65+ report being satisfied with their life (Brookdale 2025, social survey 2022–2024). Table 4-1 details the regional age of lowest life satisfaction.
+Hot emotions also decline with age. In cross-sectional surveys, fewer older than younger adults report feeling overjoyed or fearful, a contrast that mixes aging with birth-cohort effects. A tilt toward the positive may invite financial scams. In Israel, 89.8% of people aged 65+ report being satisfied with their life (Brookdale 2025, social survey 2022–2024). Table 4-1 details the regional age of lowest life satisfaction.
 
 **Age of lowest life satisfaction by region and sex**
 
@@ -172,7 +172,7 @@ Figure 4-7 separates home skilled nursing from homemaking, personal care, meal d
 
 Still, skilled nursing facilities can be cost-effective when 24-hour care or advanced medical technology is needed. Assess who delivers each task, its affordability, and backup plans if a caregiver becomes unavailable.
 
-Villages and naturally occurring retirement communities illustrate two models of coordinated support. Villages organize members across a neighborhood, whereas naturally occurring retirement communities form as residents age together in place. Neither label guarantees affordability, accessible transport, or comfort asking for help. Evaluate actual local supports and connect patients to community aging services as needed.
+Villages and naturally occurring retirement communities illustrate two models of coordinated support. Villages organize members across a neighborhood, whereas naturally occurring retirement communities form as residents age together in place. Villages are run and funded by their members. Neither label guarantees affordability, accessible transport, or comfort asking for help. Evaluate actual local supports and connect patients to community aging services as needed.
 
 ## Engagement and transitions in family or work roles
 
@@ -182,11 +182,11 @@ Lifelong learning supports identity and social contact outside paid work. Ask wh
 
 ## Life transitions and caregiving strain
 
-Retirement alters income, daily structure, identity, and relationships. Outcomes depend on choice, good health, and adequate income. Voluntary exit from a strenuous job brings relief, whereas illness-forced retirement removes income, routine, and competence at once.
+Retirement alters income, daily structure, identity, and relationships. Outcomes depend on choice, good health, and adequate income. Most retirees feel about the same, and some feel worse for a while and then recover. Voluntary exit from a strenuous job brings relief, whereas illness-forced retirement removes income, routine, and competence at once.
 
-Widowhood similarly involves losing a companion, driver, shared income, and social bridge. Grief does not equal depressive disorder, yet severe persistent distress or functional decline warrants specific care.
+Widowhood similarly involves losing a companion, driver, shared income, and social bridge. Grief does not equal depressive disorder, yet severe persistent distress or functional decline warrants specific care. Volunteering also aids adjustment, despite fewer confidants.
 
-Raising grandchildren or caring for an ill spouse can restore purpose while adding financial, legal, and physical strain. Ask which caregiving tasks feel rewarding, which are unsustainable, and whether the caregiver's own health is being deferred.
+Raising grandchildren or caring for an ill spouse can restore purpose while adding financial, legal, and physical strain. Ask which caregiving tasks feel rewarding, which are unsustainable, and whether the caregiver's own health is being deferred. Extended-family norms may cushion grandparents who raise grandchildren on low incomes.
 
 Never treat family devotion as an unlimited resource. Revisit support plans after every major transition, such as when one partner loses the ability to drive.
 
@@ -223,17 +223,14 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| **GDS > 13** | Geriatric Depression Scale (GDS) cutoff for high depressive symptoms in the Women's Health and Aging Study I (WHAS-I); tracks disability more than age | — |
-| 67 / 62→65 years | Israeli pension age: men / women (rising by birth year) | — |
-| 40–50 years | Global nadir of life satisfaction and peak depressed mood | — |
-| 13% → 16% → 29% | High depressive symptoms (GDS > 13) in disabled older women (WHAS-I): moderate limitation in instrumental activities of daily living (IADL) → difficulty with activities of daily living (ADL) without help → ADL with help | — |
-| 19% → 17% → 14% | High depressive symptoms (GDS > 13) in disabled women (WHAS-I) ages 65–74, 75–84, 85+ | — |
-| 76% (72% with ADL help) | Satisfaction with life meaning and purpose in disabled older women (WHAS-I) across age groups | — |
-| 89.8% | Israelis aged 65+ satisfied with their life (social survey 2022–2024) | — |
-| 26.6% (women 32.2%, men 19.9%) | Israelis aged 65+ who feel lonely sometimes or often (social survey 2022–2024) | — |
-| 24-hour | Continuous care or advanced medical technology level where skilled nursing may be cost-effective vs home care | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Depression in late life | Compared with younger adults, it often brings more chronicity, relapse, treatment resistance and suicide risk.<br>Check cognition. | <span class="study-source-link"><a href="?chapter=4#p67">p. 67</a></span> |
+| Mood and disability in older women | High scores (Geriatric Depression Scale above 13) rose with disability: 13%, 16% and 29%.<br>By age they fell: 19%, 17% and 14%. | <span class="study-source-link">p. 72, p. 73</span> |
+| Death risk in very old age | 8% to 10% a year from age 85, over 30% from 90.<br>Clarifying end-of-life preferences is a priority. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
+| Complicated grief | It develops in an estimated 9% to 25% of bereaved older people.<br>Targeted psychotherapy works better than standard therapy. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
+| Life satisfaction | It is lowest at ages 40 to 50, when depressed mood is highest. | <span class="study-source-link"><a href="?chapter=4#p72">p. 72</a></span> |
+| When a nursing facility pays off | It can be more cost-effective when 24-hour care or advanced medical technology is needed. | <span class="study-source-link"><a href="?chapter=4#p76">p. 76</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025 (chapter 3)</a>; <a href="https://www.btl.gov.il/benefits/old_age/Conditions_of_eligibility/gilMezake/Pages/gilPrisha.aspx">National Insurance Institute (pension age)</a></p>
 

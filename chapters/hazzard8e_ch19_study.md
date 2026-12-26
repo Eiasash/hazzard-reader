@@ -343,15 +343,14 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| Hemoglobin A1c (HbA1c) <7.5% (58 mmol/mol) | American Geriatrics Society (AGS) Choosing Wisely: avoid drugs other than metformin to reach this in most older adults; moderate control is generally better | — |
-| 10 AGS items | Choosing Wisely list of practices to avoid in older adults | — |
-| 4 core features | Value-based models: financial risk sharing, quality measurement, care coordination, population health management | — |
-| Up to 90 days | Episode (bundled) payment window after discharge, extending the diagnosis-related group (DRG) hospital payment | — |
-| 30 days | Readmission within 30 days of discharge: a utilization proxy for poor health | — |
-| Age 50 vs 75 | Tight glucose control pays off only after years: sensible at 50 (≥25 years' life expectancy); at 75, fewer complications in 5–10 years may be offset by immediate hypoglycemia | — |
-| 3 / 5 domains | Donabedian (structure, process, outcome); Consolidated Framework for Implementation Research (CFIR) | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Glucose target in old age | In most older adults, do not bring HbA1c below 7.5% with any drug but metformin. Moderate control is generally better.<br>At 75, hypoglycemia now may offset fewer complications later. | <span class="study-source-link">p. 264, p. 273</span> |
+| Choosing Wisely in geriatrics | The American Geriatrics Society lists 10 practices to avoid in older adults. | <span class="study-source-link"><a href="?chapter=19#p264">p. 264</a></span> |
+| Readmission as a measure | Readmission within 30 days of discharge stands for poor health. | <span class="study-source-link"><a href="?chapter=19#p273">p. 273</a></span> |
+| Bundle payment | One payment for the whole episode, up to 90 days after discharge. | <span class="study-source-link"><a href="?chapter=19#p265">p. 265</a></span> |
+| Parts of value-based models | Shared financial risk, quality measures, care coordination and population health. | <span class="study-source-link"><a href="?chapter=19#p264">p. 264</a></span> |
+| Quality frameworks | Donabedian: structure, process and outcome.<br>The Consolidated Framework for Implementation Research has 5 domains. | <span class="study-source-link"><a href="?chapter=19#p272">p. 272</a>, <a href="?chapter=19#p274">p. 274</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–275</a></p>
 

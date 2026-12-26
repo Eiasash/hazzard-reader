@@ -424,7 +424,7 @@ Pair CSF Aβ and tau with amyloid PET to track progression. Remember that total 
 | CSF amyloid-β 42/40 ratio | Mean sensitivity and specificity of 85% to 90% for Alzheimer disease.<br>It resolves the nonspecific features of Aβ42 alone. | <span class="study-source-link"><a href="?chapter=56#p850">p. 850</a></span> |
 | Blood test for Alzheimer disease | A plasma test stands alone only with at least 90% accuracy.<br>Some p-tau217 assays reach that of approved spinal fluid tests.<br>It is not a screening test. | <span class="study-source-link">NIA-AA 2024</span> |
 | Normal test despite atrophy | A healthy 80-year-old can score 30 on the Mini-Mental State Examination despite cortical atrophy on MRI. | <span class="study-source-link"><a href="?chapter=56#p837">p. 837</a></span> |
-| Down syndrome and Alzheimer disease | They have a higher propensity for Alzheimer disease, tied to the extra APP gene.<br>Mean lifespan is about 60 years. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
+| Down syndrome and Alzheimer disease | People with Down syndrome have a higher propensity for Alzheimer disease, tied to the extra APP gene.<br>Mean lifespan is about 60 years. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
 | Lifespan in progeroid syndromes | Werner 45 to 50 years, Berardinelli–Seip 40, Cockayne 20.<br>Hutchinson–Gilford progeria 10 to 15 years, trichothiodystrophy 10. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard pp. 835–850</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (+2%); Harrison 22e, p. 3479 (&gt;40 yr)</p>

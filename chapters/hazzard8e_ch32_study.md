@@ -337,22 +337,19 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 20 teeth | Minimum threshold for a functional dentition | — |
-| 2–3 weeks | Biopsy any unhealed oral mucosal lesion | — |
-| Over 8 weeks | Jawbone that stays exposed for longer than this defines medication-related osteonecrosis of the jaw. |
-| Under 40 mm | A painful mouth opening narrower than this, measured between the incisors, suggests a temporomandibular disorder. |
-| ≤ 0.1 mL/min | Unstimulated salivary flow item (1 point) in the 2016 Sjögren classification criteria | — |
-| 2 min, 2×/day | How long and how often to brush, with daily flossing. |
-| At least twice a day | The least mouth care for a long-term care resident who has help. Dentures stay out of the mouth overnight. |
-| 3–6 months | Routine dental visit interval (yearly if edentulous) | — |
-| 10 mg, 5×/day | The clotrimazole dose for mild oral candidiasis, for 7–14 days. Miconazole 50 mg once daily is the other choice. |
-| 100–200 mg/day | Fluconazole for moderate-to-severe oral candidiasis, 7–14 days | — |
-| 5 mg, 3×/day + bedtime | Pilocarpine when residual gland function remains (or cevimeline 30 mg 3×/day) | — |
-| 2 g, 30–60 min prior | Amoxicillin to prevent endocarditis, only for the highest-risk heart conditions. Clindamycin is not recommended. |
-| 500 mg / 100 mg / 2 g | With penicillin allergy: azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g. Do not use cephalexin after anaphylaxis, angioedema, or urticaria with penicillin or ampicillin. |
-| 17.1% mucosal | Bullous pemphigoid with mucosal lesions, northern Israeli cohort of 328 (oral 13.7%, laryngeal 4.9%, genital 3.0%); ocular involvement is rare | 2024, 2022 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Bullous pemphigoid and the mucosa | The mucosa of the mouth and eyes can be affected.<br>In an Israeli cohort of 328, 17.1% had mucosal lesions. | <span class="study-source-link">Kridin, JAMA Dermatology, 2019</span> · <span class="exam-chip">2024, 2022</span> |
+| Unhealed oral lesion | Biopsy a lesion that has not healed after 2 to 3 weeks. | <span class="study-source-link"><a href="?chapter=32#p460">p. 460</a>, <a href="?chapter=32#p461">p. 461</a></span> |
+| Oral candidiasis | Mild: clotrimazole 10 mg 5 times a day, or miconazole 50 mg once daily.<br>Moderate or severe: fluconazole 100 to 200 mg/day.<br>All for 7 to 14 days. | <span class="study-source-link">IDSA 2016</span> |
+| Dental antibiotic against endocarditis | Amoxicillin 2 g, 30 to 60 minutes before, only for the highest-risk heart conditions.<br>Clindamycin is not recommended. | <span class="study-source-link">ESC 2023</span> |
+| Prophylaxis with penicillin allergy | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC 2023</span> |
+| Drug treatment of a dry mouth | If gland function remains: pilocarpine 5 mg thrice daily and at bedtime.<br>Or cevimeline 30 mg thrice daily. | <span class="study-source-link"><a href="?chapter=32#p458">p. 458</a></span> |
+| Mouth care every day | Brush twice a day for 2 minutes, and floss.<br>Dentures stay out of the mouth overnight.<br>Dentist every quarter to half year, yearly without teeth. | <span class="study-source-link"><a href="?chapter=32#p457">p. 457</a>, <a href="?chapter=32#p466">p. 466</a></span> |
+| Jaw osteonecrosis | From drugs: jawbone that stays exposed for more than 8 weeks. | <span class="study-source-link">Yarom, J Clin Oncol, 2019</span> |
+| Working dentition | At least 20 teeth are needed for a functional dentition. | <span class="study-source-link"><a href="?chapter=32#p462">p. 462</a></span> |
+| Narrow mouth opening with pain | Under 40 mm between the incisors suggests a temporomandibular disorder. | <span class="study-source-link"><a href="?chapter=32#p462">p. 462</a></span> |
+| Salivary flow in Sjögren criteria | Unstimulated flow of 0.1 mL/min or less scores 1 point. | <span class="study-source-link">ACR/EULAR criteria, 2016</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a>; Yarom et al., J Clin Oncol 2019; Shiboski et al., Arthritis Rheumatol 2017; Infectious Diseases Society of America candidiasis guideline, 2016; ESC endocarditis guideline, 2023; Kridin and Bergman, JAMA Dermatol 2019; Kate et al., 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2035d983cbbeddc401646b0e,mcq-b53c26359f2994f24955cccd">Asked 2x · 2024, 2022</a></p>

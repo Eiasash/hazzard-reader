@@ -2,6 +2,33 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1039",
+      "date": "2026-12-26",
+      "changes": [
+        "After a past paper question, the study link takes you to the sentence or table row that explains the choice.",
+        "New highlights on iPhone show up as soon as you lift your finger.",
+        "Harrison review questions now flag seven places where the printed explanation can mislead. Two questions accept both supported answers."
+      ]
+    },
+    {
+      "version": "v1038",
+      "date": "2026-12-26",
+      "changes": [
+        "Flashcards: Again and Got it stay on the screen, however long the answer is.",
+        "Learning new cards no longer adds to the number of cards due today.",
+        "Clear them now says where the questions you got wrong stay: Questions & progress, under Wrong."
+      ]
+    },
+    {
+      "version": "v1037",
+      "date": "2026-12-26",
+      "changes": [
+        "Israeli law opens with what you decide at the bedside: who may consent, how to check capacity, what to do when treatment cannot wait. Each Brookdale figure has its own row, with the exam year beside the update.",
+        "The explanations of the 70 past questions on Israeli law are new. They start with why the marked answer fits this patient.",
+        "Revision is new for 16 chapters, among them Coronary Heart Disease, Palliative Care, Prevention and Screening, Influenza and COVID-19, Prostate Cancer, Skin Cancer and Peripheral Vascular Disease. In the chapters done before, each bold line now fits the lines under it."
+      ]
+    },
+    {
       "version": "v1036",
       "date": "2026-12-26",
       "changes": [

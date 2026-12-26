@@ -192,19 +192,14 @@ no: Remember that men get fatal diseases earlier (the first myocardial infarctio
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| About 3 to 4 years | Likely irreducible biological floor of the female survival advantage. | — |
-| Age 10. Then age 35. | Mortality falls to age 10. From 35 it climbs log-linearly, the Gompertz pattern. | — |
-| ~8 years | Mortality doubling interval from age 50 in both sexes | — |
-| About 8 years later | Average delay of a first myocardial infarction in women, who survive it less often, probably because they are older. | — |
-| 5% or fewer | Deaths before age 50 in most industrialized countries. | — |
-| About 150, 200 and 350 | Women per 100 men surviving to ages 80, 90 and 100 in Sweden, nearly 350 at 100. | — |
-| About 95% | Women among validated supercentenarians. These are people aged 110 or older. | — |
-| 3.5 vs ~12 years | Sweden vs Russia longevity sex gap (behavior and alcohol effect) | — |
-| ~7.5 years | Japan's sex gap, stable since the 2000s | — |
-| Age >80 | Age when Alzheimer disease prevalence diverges between sexes (European studies) | — |
-| 81.4 vs 85.9 years | Israel, life expectancy at birth, men vs women, 2025 (Central Bureau of Statistics (CBS) release 344/2026): a 4.5-year gap | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Life expectancy in Israel | At birth, in 2025: 81.4 years for men and 85.9 years for women. | <span class="study-source-link">Central Bureau of Statistics, 2026</span> |
+| First myocardial infarction in women | About 8 years later on average than in men.<br>Women survive it less often, probably because they are older. | <span class="study-source-link"><a href="?chapter=5#p89">p. 89</a></span> |
+| Alzheimer disease in women | After age 80 many more women than men have it, in European studies.<br>Women also die of it more often. | <span class="study-source-link"><a href="?chapter=5#p90">p. 90</a></span> |
+| How mortality rises with age | It drops from birth to age 10. From 35 it climbs at a constant rate.<br>From age 50 it doubles about every 8 years in both sexes. | <span class="study-source-link"><a href="?chapter=5#p84">p. 84</a></span> |
+| How big the longevity gap is | Sweden about 3.5 years, Russia nearly 12, from behavior and alcohol.<br>Japan about 7.5 years, stable since the 2000s.<br>The gap probably cannot fall below 3 to 4 years. | <span class="study-source-link"><a href="?chapter=5#p87">p. 87</a>, <a href="?chapter=5#p86">p. 86</a></span> |
+| Women among the very old | Sweden: about 150 women per 100 men at 80, and nearly 350 at 100.<br>Supercentenarians are 110 or older. About 95% of them are women. | <span class="study-source-link"><a href="?chapter=5#p84">p. 84</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard pp. 83–93</a>; Central Bureau of Statistics press release 344/2026</p>
 

@@ -277,22 +277,13 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| Threefold, then more than threefold | The older population tripled over the past 50 years. It is projected to more than triple again over the next 50. | — |
-| 171 to 327 million, and 249 to 1,175 million | Adults aged 65 or older in developed and in developing countries, from 2000 to 2050 (Figure 13-1). | — |
-| 37 to 121 million, and 34 to 305 million | Adults aged 80 or older from 2000 to 2050, about 3 times as many in developed and 9 times in developing countries. | — |
-| 63 countries; 0 of 28 | Survey respondents; low-income countries among them | — |
-| 87% (55/63) / 62% | Surveyed countries requiring certified geriatrics training / a standardized exam | — |
-| 1 to 4 years, or 4 to 5 years | Geriatrics training after internal medicine (IM) or family medicine (FM) residency. The longer figure is for combined IM and geriatrics after medical school. | — |
-| 2 per 100,000 aged 75 or older | Royal College of Physicians consultative criterion, as cited by Hazzard (see Book quirks). | — |
-| >100 / <1 per 100,000 aged ≥65 | Geriatrician density: Israel, Argentina, Belgium, Portugal / 14 of 63 countries | — |
-| 97% / 87% / 81% / 68% / 62% / 59% | Practice sites: hospital / outpatient / long-term care / home / post-acute and rehabilitation / hospice and palliative care | — |
-| 63% / 38% / 35% | Hospital collaborative teams: orthopedics / emergency / cancer | — |
-| 87% / 69% / 55% / 29% | Outpatient clinics: general geriatrics / dementia / falls / incontinence | — |
-| 98% / 53% / 45% | Countries with salaried geriatricians / fee-for-service payment / geriatrician assessment sometimes required for paid services | — |
-| Age 70 or older | Germany: geriatricians are obligatory in hip fracture care (United Kingdom: all hip fracture patients). | — |
-| Age 90 or older | Israel: Social Security (National Insurance) can pay geriatricians to assess home-service eligibility in functional impairment. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Geriatricians for the older population | Israel, Argentina, Belgium and Portugal report the most.<br>A British proposal asks for 2 per 100,000 people aged 75 or older. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
+| Long-term care in Israel | About 392,000 people received the National Insurance benefit at the end of 2025.<br>95% of care-dependent older people are cared for at home. | <span class="study-source-link">State Comptroller, 2026</span> |
+| Geriatricians in hip fracture care | Germany: obligatory from age 70.<br>United Kingdom: for all hip fracture patients. | <span class="study-source-link"><a href="?chapter=13#p189">p. 189</a></span> |
+| Growth of the older population | It tripled over the past 50 years.<br>It is projected to more than triple again over the next 50. | <span class="study-source-link"><a href="?chapter=13#p179">p. 179</a></span> |
+| Certified training in geriatrics | Required in 55 of 63 surveyed countries.<br>Often 1 to 4 years after internal or family medicine. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard pp. 179–189</a></p>
 
