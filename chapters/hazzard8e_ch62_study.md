@@ -6,533 +6,692 @@
 
 Start with the distribution and timing of the deficit. Localize the lesion, distinguish ischemia from hemorrhage, and use the mechanism to select treatment.
 
-## Ischemic stroke and transient ischemic attack
+## Which artery is it
 
-### Transient symptoms and early risk
-
-Stroke is a leading cause of death and the single most important cause of disability. Incidence and mortality rise with age. The burden therefore grows as populations age.
-
-Incidence predominates in men aged 60 to 79 years. Women are slightly more affected at age 80 or older. Aggressive reperfusion and secondary prevention improve outcomes even at age 85 or older.
-
-An abrupt focal deficit demands urgent assessment even if it resolves. Under the tissue-based definition, an acute diffusion-weighted magnetic resonance imaging (MRI) lesion means infarction. After transient ischemic attack (TIA) or minor stroke, 90-day recurrence is about **10%**. Risk peaks in the first 48 hours.
-
-In Hazzard, the **ABCD² score** assigns 1 point for age above 60 years. Presenting blood pressure above 140/90 mm Hg adds 1 point. A total score of 4 or higher indicates elevated recurrence risk.
-
-**ABCD² score criteria and points after TIA**
-
-| ABCD² feature | Points |
-| --- | --- |
-| Age above 60 years | 1 |
-| Blood pressure above 140/90 mm Hg | 1 |
-| Weakness on one side (speech disturbance alone gives 1) | 2 |
-| Lasting 60 minutes or more (10 to 59 minutes gives 1) | 2 |
-| Diabetes mellitus | 1 |
-
-**How to read the ABCD² score (0–7)**
-
-- **Decision threshold:** **≥4 points** marks elevated 90-day stroke recurrence risk (~10% overall, peaking in the first 48 hours).
-- **2-point drivers:** unilateral weakness (2 pts) and duration **≥60 min** (2 pts) carry the highest weight, while speech disturbance alone or 10–59 min score 1 pt each (plus 1 pt each for age >60, blood pressure >140/90, diabetes).
-- **Current-practice caveat:** National Institute for Health and Care Excellence (NICE) guideline NG128 advises **not** using ABCD² to delay urgent specialist referral, and an acute diffusion-weighted imaging (DWI) MRI lesion defines infarction regardless of symptom resolution.
-
-In the original score the points start at the cutoff itself: age 60 or older, blood pressure 140/90 mm Hg or higher<span class="study-source-link"> (Johnston et al., Lancet, 2007)</span>. Johnston calls 4 to 5 moderate risk and 6 to 7 high risk.
-
-### Arterial and lacunar mechanisms
-
-Ischemic stroke divides into five etiologic subtypes. Identifying the mechanism directly guides acute treatment and prevention.
-
-**Ischemic stroke subtypes, frequency, and key features**
-
-| Ischemic subtype | Share | Key features |
-| --- | --- | --- |
-| **Large-artery atherosclerosis** | 25% | Requires >50% lumen stenosis; extracranial internal carotid artery (ICA) disease predominates in White patients, whereas intracranial disease is relatively more common in Asian and Black populations |
-| **Small-vessel lacunar** | 25% | Deep noncortical infarct ≤1.5–2 cm in one perforator territory |
-| **Cardioembolic** | 20% | Atrial fibrillation alone causes up to 40% of ischemic strokes in the oldest old; deficits often peak rapidly in a large arterial territory |
-| **Cryptogenic** | 25% | Requires vessel imaging and ≥24-hour rhythm monitoring before assignment |
-| **Other causes** | 5% | Dissection, vasculitis, thrombophilia, or venous sinus thrombosis |
-
-**How to read ischemic stroke etiologic subtypes**
-
-- **Three main mechanisms (~70%):** **large-artery atherosclerosis** (25%, >50% lumen stenosis), **small-vessel lacunar** (25%, deep noncortical ≤1.5–2 cm), and **cardioembolic** (20% overall; atrial fibrillation alone causes up to **40% in the oldest old**; rapid peak deficits).
-- **Exclusion rule for cryptogenic (25%):** do not label a stroke cryptogenic until both **vessel imaging** and **≥24-hour rhythm monitoring** are completed.
-
-**Artery-to-artery embolism** occurs when thrombus forms on diseased endothelium and travels downstream. Common embolic sources include:
-
-- Internal carotid artery (ICA) origin
-- Carotid siphon
-- Middle cerebral artery (MCA) stem
-- Vertebrobasilar junction
-
-Ulcerated ICA plaque can embolize at 50% to 70% stenosis, though severe stenosis is more common. Hypoperfusion causes border-zone injury when collateral flow fails. The circle of Willis is incompetent in 70% of people.
-
-A **lacune** results from lipohyalinosis or proximal atheroma of one penetrating artery, though embolism can occur. Up to 30% of lacunar strokes show stuttering early progression. [[p. 973](?chapter=62#p973)] Five classic lacunar syndromes lack aphasia, neglect, or cortical field cuts:
-
-- Pure motor hemiparesis
-- Pure sensory stroke, rarely followed by Dejerine-Roussy central pain
-- Sensorimotor stroke
-- Ataxic hemiparesis
-- Dysarthria–clumsy hand
-
-### Cardioembolic and cryptogenic evaluation
-
-**Atrial fibrillation** is a major cardioembolic cause in older adults. It raises stroke risk 3- to 5-fold, and prevalence rises 5% per year after age 65. <a href="?chapter=62#book-table-62-1">Table 62-1</a> groups cardiac sources by whether anticoagulation is standard, relatively contraindicated, or uncertain.
-
-**Cardioembolic stroke sources and anticoagulation categories**
-
-| Source category (<a href="?chapter=62#book-table-62-1">Table 62-1</a>) | Examples |
-| --- | --- |
-| **Definite, anticoagulation standard** | Atrial fibrillation, left atrial or ventricular thrombi, rheumatic valve disease, mechanical prosthetic valves, nonbacterial thrombotic endocarditis |
-| **Definite, anticoagulation relatively contraindicated** | Infective endocarditis, left atrial myxoma |
-| **Possible sources** | Patent foramen ovale (present in 15%–35% of people), ascending aortic mobile plaque (≥4 mm) |
-
-**How to read the embolic stroke classification**
-
-- **What it is for:** sorts the cardiac and aortic sources of embolic stroke by how certain the source is and whether anticoagulation is the treatment.
-- **The groups:** Anticoagulation is standard for these definite sources: left ventricular or left atrial thrombus, rheumatic valve disease, mechanical prosthetic valve, atrial fibrillation and nonbacterial thrombotic endocarditis. Anticoagulation is hazardous in bacterial endocarditis and atrial myxoma, which are also definite sources. Possible ("cryptogenic") sources are found on transthoracic or transesophageal echocardiography. They include mitral annular calcification, left ventricular dysfunction or dilated cardiomyopathy, prior myocardial infarction, left atrial spontaneous echo contrast, patent foramen ovale, atrial septal aneurysm, valvular strands, mobile ascending aortic plaque of 4 mm or more, and truly unknown source.
-- **What it means:** the group sets the drug: anticoagulate the first group, avoid anticoagulation in endocarditis and myxoma, and look harder (vessel imaging, prolonged rhythm monitoring) when the source is only possible.
-- **Exam trap:** infective endocarditis is a definite embolic source in which anticoagulation is hazardous, so it is not the "anticoagulate" group.
-- **Memory hook:** "**Clots and AF**, anticoagulate; **Bugs and myxoma**, beware".
-
-Cryptogenic stroke warrants cervical and intracranial vessel imaging plus at least **24 hours** of rhythm monitoring. Outpatient monitoring for at least 6 months detects paroxysmal atrial fibrillation in up to 30% of patients. Acute therapy and prevention depend on five key evaluations:
-
-- Brain imaging distribution
-- Vascular imaging
-- Electrocardiogram (ECG)
-- Heart rhythm monitoring
-- Selected echocardiography
-
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–966</a>, <a href="?chapter=62#p973">p. 973</a></p>
-
-## Localizing a stroke
-
-First ask which side is hit: the opposite side (middle, anterior or posterior cerebral artery), **both sides** (basilar artery) or a **crossed** pattern (posterior inferior cerebellar artery, PICA).
+First ask which side is weak or numb. A stroke in one hemisphere shows on the opposite side of the body. Disease of the basilar artery itself usually damages **both sides**. A **crossed** picture, the face on one side and the limbs on the other, means the brainstem.
 
 **Easily confused: stroke by artery**
 
-| Artery | Side hit | What gives it away |
+| The patient has | Artery | What gives it away |
 |---|---|---|
-| **Middle cerebral (MCA)** | Opposite face, arm and leg | Aphasia or neglect; eyes turned toward the lesion |
-| **Anterior cerebral (ACA)** | Opposite side, mostly the leg | Abulia, urinary incontinence, gait apraxia |
-| **Posterior cerebral (PCA)** | Opposite visual field | Memory loss, delirium |
-| **Basilar** | Both sides | Locked-in (awake, paralyzed, mute, answers with the eyes); coma if the top is blocked |
-| **Posterior inferior cerebellar (PICA)** | Numb face on the lesion side, numb arm and leg on the opposite side | Wallenberg syndrome: vertigo, hoarseness, dysphagia; hemiparesis is not typical |
-
-<p class="section-sources">Sources: <a href="?chapter=62#p958">Hazzard pp. 958–960</a>; <a href="?chapter=9#p137">Ch. 9 p. 137</a>; Harrison 22e, pp. 3433–3434</p>
-
-### Anterior and middle cerebral territories
-
-<span data-study-phrase="aca">Start with the distribution of the deficit.</span> Anterior cerebral artery (ACA) ischemia affects the medial frontal lobe. Therefore, contralateral leg weakness exceeds arm weakness.
-
-Bilateral medial frontal injury impairs both legs, bladder control, and initiation. **Abulia** is a marked reduction in self-initiated behavior. A patent anterior communicating artery may compensate for proximal occlusion. However, one A1 segment sometimes supplies both distal territories, permitting bilateral injury.
-
-An MCA stem occlusion causes dense contralateral weakness and sensory loss. Gaze prefers the injured hemisphere (<a href="?chapter=62#book-figure-62-1">Figures 62-1</a> and <a href="?chapter=62#book-figure-62-2">62-2</a>). In smaller cortical branch infarcts, the face and arm are weaker than the leg. On the dominant side, superior division injury causes effortful speech with intact comprehension.
-
-Dominant inferior division injury causes fluent speech, poor comprehension, and little weakness. In a right-handed patient, a large right MCA stroke disrupts left attention rather than language. Homonymous hemianopia can follow MCA stroke on either side. **Neglect** is failing to attend to detectable visual or tactile input on one side.
-
-### Language and learned movement
-
-<span data-study-phrase="speech">At the bedside, elicit a spontaneous sentence, give a simple command, and test phrase repetition.</span> The full language exam outweighs a single invented word.
-
-<span data-exam-ids="mcq-1c216c76c7ca78a420618afe" data-reader-metadata="exam"></span>Broca and conduction aphasia both usually understand, and both fail to repeat. **Halting speech is Broca; fluent speech is conduction.**
-
-**Easily confused: nonfluent, fluent, conduction or global aphasia**
-
-| Aphasia | Speech | Understanding | Repetition |
-|---|---|---|---|
-| **Nonfluent (Broca)** | Halting, telegraphic | Good | Poor |
-| **Fluent (Wernicke)** | Fluent, with nonsense words | Poor | Poor |
-| **Conduction** | Fluent, normal rhythm, phonemic paraphasias ("fen" for "pen") | Variable, often good | Poor |
-| **Global** | Severely impaired or mute | Poor | Poor |
-
-<p class="section-sources">Sources: <a href="?chapter=9#p138">Hazzard Ch. 9 p. 138</a>, <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 11–13</p>
-
-A dominant-hemisphere stroke can cause **apraxia**, an inability to pantomime familiar tools despite adequate strength, coordination, comprehension, and sensation. Anosognosia is unawareness of a deficit. Astereognosis is inability to identify objects by touch despite intact elementary sensation; neither equals apraxia.
-
-### Crossed signs and visual fields
-
-A unilateral facial or cranial nerve (CN) deficit with opposite-limb weakness or sensory loss indicates a brainstem lesion. Ipsilateral abduction palsy (CN VI) with contralateral weakness localizes to the lower pons. Ipsilateral CN III palsy with contralateral weakness points to the midbrain.
-
-ICA microemboli to the **ophthalmic artery** cause transient monocular vision loss (*amaurosis fugax*, like a descending shade). They can also cause central retinal artery occlusion. Both presentations warrant urgent evaluation for carotid stenosis and giant cell arteritis.
-
-Proximal posterior cerebral artery (PCA) or top-of-the-basilar occlusion injures the midbrain and thalamus. Bilateral ptosis, upgaze paralysis, and reduced consciousness suggest Artery of Percheron occlusion. Distal occipital PCA infarction causes contralateral homonymous hemianopia, whereas medial temporal ischemia causes memory loss or delirium. A **fetal PCA** arises directly from the ICA in up to 30% of people [p. 958].
-
-### Stroke Rehabilitation Clinician Handbook (2020) — Clinical consequences and localization
-
-ACA infarcts represent **less than 3%** of strokes. Typical clinical features include:
-
-- Contralateral distal leg-predominant weakness and sensory loss
-- Abulia or mutism
-- Urinary incontinence and grasp reflex
-- Gait apraxia
-- Left transcortical motor aphasia
-
-MCA infarction is the most common territory, supplying two-thirds of the lateral hemisphere plus Broca and Wernicke areas. Superior-division stroke causes contralateral hemiparesis with left Broca aphasia or right visuoperceptual disorders. Inferior-division stroke causes visual field cuts with left Wernicke aphasia or left neglect.
-
-The right hemisphere dominates visuospatial orientation, constructional praxis, and judgment in over 90% of people. Because it attends to both visual fields, the left hemisphere cannot compensate after right stroke.
-
-**Unilateral spatial neglect** affects 23% of stroke patients, occurring in 42% of right versus 8% of left strokes. Neglect predicts slower gains, though spontaneous recovery peaks within 6 months (median 9 weeks, 90% by 20 weeks). Anosognosia occurs in up to 36% of right strokes alongside flat affect and impulsivity.
-
-#### Language, apraxia, and posterior or lacunar syndromes
-
-About **97%** of people have left-hemisphere language dominance (99% of right-handers and 70% of left-handers). Broca aphasia is the most common aphasia in left MCA stroke. Literal (phonemic) paraphasias substitute sounds ("fen" for "pen"), whereas verbal (semantic) paraphasias substitute related words ("fork" for "spoon").
-
-Apraxia patterns localize to distinct networks. Major clinical subtypes include:
-
-- Ideomotor: left hemisphere; fails on command
-- Ideational: bilateral parietal; sequencing failure
-- Constructional and dressing: either parietal lobe, right more than left
-- Verbal: accompanies Broca aphasia
-- Gait: frontal lobes
-
-**Aphasias that keep repetition, by lesion site**
-
-| Aphasia syndrome | Fluency, comprehension, repetition | Typical lesion site |
-| --- | --- | --- |
-| **Transcortical motor** | Nonfluent, good comprehension, good repetition | Anterior watershed |
-| **Transcortical sensory** | Fluent, poor comprehension, good repetition (echolalia) | Posterior watershed |
-| **Anomic** | Fluent with mild word-finding difficulty | Variable |
-
-**How to read stroke aphasia syndromes**
-
-- **Poor repetition (perisylvian):** **Broca** (nonfluent, good comp, inferior frontal), **Wernicke** (fluent jargon, poor comp, superior temporal), **conduction** (fluent, good comp, arcuate fasciculus), and **global** (all impaired, entire MCA).
-- **Good repetition (watershed/anomic):** **transcortical motor** (anterior watershed), **transcortical sensory** (posterior watershed, echolalia), and **anomic** (fluent with mild word-finding pauses).
-
-Isolated brainstem strokes typically spare cognition and language. Instead, they cause crossed cranial nerve and limb deficits, ipsilateral ataxia, and severe dysphagia.
-
-**Posterior circulation and lacunar stroke localizing features**
-
-| Posterior circulation / lacunar syndrome | Key localizing features |
-| --- | --- |
-| **Lateral medullary (Wallenberg)** | Vertebral or posterior inferior cerebellar artery (PICA): vertigo, dysphagia, hoarseness, ipsilateral facial and contralateral body pain/temperature loss, ipsilateral ataxia, Horner syndrome |
-| **Medial medullary / Jackson** | Medial medullary: ipsilateral tongue palsy, contralateral hemiparesis, dorsal column loss; Jackson: hoarseness with trapezius and sternocleidomastoid weakness |
-| **Superior & anterior inferior cerebellar** | Superior cerebellar: ipsilateral ataxia (with or without Horner syndrome) and contralateral pain/temperature loss; anterior inferior cerebellar: ipsilateral deafness, facial palsy, vertigo, ataxia, Horner syndrome |
-| **Lower pontine** | Raymond (CN VI palsy + contralateral hemiparesis), Millard-Gubler (facial palsy + crossed hemiparesis), Foville (ipsilateral gaze palsy + crossed hemiparesis) |
-| **Midbrain & tectal** | Parinaud (vertical gaze palsy);<br>Weber (CN III palsy + contralateral hemiparesis);<br>Benedikt or Claude (adds tremor and ataxia) |
-| **PCA syndromes** | Homonymous hemianopia, memory loss, alexia without agraphia (splenium), thalamic pain, or cortical blindness with intact pupillary reflexes (bilateral) |
-
-Lacunar infarcts occur most often in the lenticular nuclei and putamen (**65%**). They produce four classic syndromes: pure motor, pure sensory, dysarthria–clumsy hand, and ataxic hemiparesis.
-
-**Common lacunar infarct locations and relative frequencies**
-
-| Common lacunar location | Frequency |
-| --- | --- |
-| Lenticular nuclei and putamen | 65% |
-| Pons | 39% |
-| Thalamus | 32% |
-| Internal capsule and corona radiata | 27% |
-| Caudate | 24% |
-| Frontal white matter | 17% |
+| Weakness of the opposite side, **face and arm** more than leg | **Middle cerebral (MCA)** | Dominant hemisphere, usually the left: aphasia<br>Other hemisphere: neglect<br>Either: eyes turned toward the lesion |
+| Weakness of the opposite side, **leg** more than arm, or weakness of both legs | **Anterior cerebral (ACA)** | Abulia<br>Urinary incontinence<br>Gait apraxia |
+| Loss of the opposite **visual field** | **Posterior cerebral (PCA)** | Memory loss<br>Delirium |
+| Paralysis of **both sides** | **Basilar** | Locked-in: awake and mute, answers with the eyes<br>Top of the artery blocked: coma with paralysis of all four limbs |
+| **Numb face** on the side of the lesion, **numb arm and leg** on the opposite side | **Vertebral**, or its branch the posterior inferior cerebellar (PICA) | Wallenberg syndrome: vertigo, hoarseness, dysphagia<br>Weakness of the arm and leg is not typical |
 
 Figure 62-2 (p. 956): territories of the middle cerebral artery (lateral view) and anterior cerebral artery (medial view) over the motor, sensory, language and visual areas.
 
 ![Figure 62-2: Branches and distribution of the middle and anterior cerebral arteries with the principal regions of cerebral localization (p. 956)](hazzard8e_ch62_figure-62-2_p956.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=62#p955">Hazzard pp. 955–960</a>; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, pp. 6–24 (<a href="?chapter=62#ch62-praxis">praxis</a>, <a href="?chapter=62#ch62-aphasia">aphasia</a>, <a href="?chapter=62#ch62-crossed">crossed signs</a>)</p>
+### Middle cerebral artery, right or left
 
-## Evaluation and reperfusion
+In a right-handed patient, a large right MCA stroke usually disturbs attention to the left side and not language. His left side is paralyzed and his eyes turn to the right, toward the lesion.
 
-### Brain and vessel imaging
+An MCA stroke on either side can take away the opposite half of the visual field (homonymous hemianopia).
 
-<span data-study-phrase="vessel-img">Obtain urgent brain and vascular imaging.</span> Noncontrast computed tomography (CT) excludes acute intracerebral hemorrhage (ICH; ~100% sensitive) and subarachnoid hemorrhage (SAH; ~90% sensitive). However, acute ischemia may take 12 to 14 hours to appear. Bone artifact can also obscure posterior fossa or superficial cortical infarcts.
+When the **stem** of the MCA is blocked, the whole opposite side may be paralyzed and numb, the leg included. A smaller embolus blocks only one division:
 
-MRI diffusion imaging is more sensitive for acute infarction. CT angiography (CTA) or magnetic resonance angiography (MRA) detects large-vessel occlusion. Perfusion imaging separates irreversible core from salvageable penumbra in selected late or unknown-onset cases. Age alone does not exclude reperfusion, so quickly establish:
+- **Superior division:** The opposite side is weak and loses sensation. A left stroke can also bring expressive (Broca) aphasia, with the weakness or alone. A right stroke disturbs visual perception.
+- **Inferior division:** The limbs are not weak. A left stroke gives fluent speech with poor understanding. A right stroke gives neglect of the left side. The visual loss may be only the upper quarter of the field.
 
-- Last-known-well time
-- Remaining disability and baseline function
-- Anticoagulant exposure and bleeding risk
+### Anterior cerebral artery
 
-Normal cerebral blood flow is about **50 mL/100 g/min**. At 20 to 30 mL/100 g/min, neurons lose electrical function while remaining viable (ischemic penumbra). Below 10 to 20 mL/100 g/min, irreversible core infarction occurs. The Alberta Stroke Program Early CT Score (ASPECTS) rates 10 MCA regions; scores below 6 predict worse prognosis.
+<span data-study-phrase="aca">Start with the distribution of the deficit.</span> Anterior cerebral artery (ACA) ischemia affects the medial frontal lobe. In an ACA stroke the opposite leg is weaker than the arm, because the leg area lies in the territory of this artery.
 
-Antiphospholipid antibody testing can be part of the investigation of cryptogenic stroke in older patients, whereas routine screening is not recommended. Palpitations prompt rhythm monitoring, whereas fever and systemic signs prompt endocarditis evaluation. Less common stroke causes [[pp. 962–964](?chapter=62#p962)] are guided by accompanying symptoms and vessel imaging.
+**Abulia** is a lack of spontaneity: the patient starts little by himself, and he speaks and moves late and slowly.
 
-**Algorithm — hyperacute stroke imaging and reperfusion triage (p. 964)**
+**Both legs are weak** when a single A1 segment, the first part of the artery, feeds both sides and is blocked. Such a patient has abulia, weak legs and urinary incontinence.
 
-```flow
-Acute focal neurologic deficit: establish last-known-well time and obtain urgent noncontrast head CT plus head and neck CTA (pp. 954, 964)
-Intracranial hemorrhage excluded on noncontrast head CT (p. 964)?
-yes: Assess disabling deficit for intravenous alteplase (within 4.5 h, or selected MRI-mismatch or perfusion-mismatch cases) and CTA large-vessel occlusion for thrombectomy (0 to 8 h, or up to 16 to 24 h with salvageable penumbra) (p. 967–969)
-no: Admit to the intensive care unit for acute ICH; stop antithrombotics, reverse anticoagulation, lower systolic pressure to about 140 mm Hg (140 to 160 mm Hg if above 220), and evaluate neurosurgical indications (p. 976–977)
-```
+In the deep branches of the ACA, an embolus is a more common cause than local atheroma.
 
-**Uncommon ischemic stroke causes and clinical features**
+### Loss of vision
 
-| Uncommon cause | Key clinical features |
-| --- | --- |
-| **Cervical arterial dissection** | Most common "other" cause;<br>ICA (~2 cm above bifurcation) causes unilateral neck pain and Horner syndrome;<br>vertebral causes occipital pain and lateral medullary ischemia |
-| **Giant cell arteritis** | Transient monocular blindness, vertebrobasilar predilection; urgent erythrocyte sedimentation rate and C-reactive protein |
-| **Reversible cerebral vasoconstriction syndrome** | Recurrent thunderclap headaches; linked to selective serotonin reuptake inhibitors (SSRIs) and sympathomimetics |
-| **Other arteriopathies & thrombosis** | Primary central nervous system angiitis, cerebral venous sinus thrombosis,<br>cancer-associated thrombosis, Binswanger subcortical leukoencephalopathy,<br>and cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL, Notch3) |
+**One eye** goes dark for a short time, as if a shade came down (*amaurosis fugax*). It can come from small emboli from the internal carotid artery to the ophthalmic artery on the same side. Repeated episodes are a warning of carotid disease.
 
-### Intravenous thrombolysis
+If the loss in that eye is complete and stays, the central retinal artery is usually blocked. This is an emergency. Look at once for disease of the carotid on that side, either atherosclerosis or giant cell arteritis.
 
-Earlier alteplase yields greater functional recovery. Hazzard's printed intravenous (IV) dose is **0.9 mg/kg**: 10% as an immediate bolus, remainder over 1 hour; the maximum is 90 mg<span class="study-source-link"> (ESO, 2023)</span>. In PRISMS, alteplase showed no benefit over aspirin for nondisabling minor stroke. Tenecteplase offers higher fibrin specificity via a single bolus and is preferred for large-vessel occlusion<span class="study-source-link"> (ESO, 2023)</span>.
+**The same half of the field in both eyes** is lost when the distal PCA is blocked, on the side opposite the lesion. A PCA stroke can also cause:
 
-**Major stroke thrombolysis trials, windows, and outcomes**
+- **Alexia without agraphia:** The patient cannot read, though the rest of his language is intact. The infarct is in the dominant hemisphere and reaches the splenium of the corpus callosum.
+- **Cortical blindness:** Both PCAs are blocked. He is blind, but his pupils still react to light.
+- **Thalamic syndrome:** The opposite side loses sensation, and an intense, persistent, burning pain appears.
 
-| Thrombolysis trial | Window and selection | Outcomes and hemorrhage |
-| --- | --- | --- |
-| **NINDS** (National Institute of Neurological Disorders and Stroke) | Within 3 hours | **12%** absolute gain in good outcome; 6% symptomatic ICH |
-| **ECASS III** (European Cooperative Acute Stroke Study III) | 3 to 4.5 hours | **7.2%** gain in excellent 90-day outcome; 2.4% vs 0.3% symptomatic ICH |
-| **WAKE-UP** | MRI diffusion-weighted imaging–fluid-attenuated inversion recovery (DWI–FLAIR) mismatch (>4.5 h; median National Institutes of Health Stroke Scale [NIHSS] 6) | **53.3%** vs 41.8% excellent outcome (*p* = 0.02) |
-| **EXTEND** | 4.5 to 9 hours perfusion mismatch | **35.4%** vs 29.5% excellent 90-day outcome (*p* = 0.04); 6.2% vs 0.9% symptomatic ICH |
+When both eyelids droop, the eyes cannot look up and consciousness is reduced, think of the **artery of Percheron**, a single vessel that feeds both sides of the thalamus.
+
+### Speech: which aphasia
+
+First make sure that the patient hears you. <span data-study-phrase="speech">At the bedside, elicit a spontaneous sentence, give a simple command, and test phrase repetition.</span>
+
+**Aphasia by fluency, comprehension and repetition**
+
+| Speech and understanding | Cannot repeat | Can repeat |
+|---|---|---|
+| Not fluent, understands | **Broca** | **Transcortical motor** |
+| Not fluent, does not understand | **Global** | **Mixed transcortical** |
+| Fluent, does not understand | **Wernicke** | **Transcortical sensory** |
+| Fluent, understands | **Conduction** | **Anomic** |
+
+<span data-exam-ids="mcq-1c216c76c7ca78a420618afe" data-reader-metadata="exam"></span>Broca and conduction aphasia both usually understand, and both fail to repeat. **Halting speech is Broca; fluent speech is conduction.**
+
+Invented words are most typical of Wernicke aphasia, but they also occur in other types.
+
+**Exam:** A patient who understood, spoke with effort, invented words and could not repeat had **Broca aphasia**.
+
+A **paraphasia** is a wrong word: "fen" for "pen" is phonemic (by sound), "fork" for "spoon" is semantic (by meaning).
+
+Broca aphasia is the most common type after a left MCA stroke. The lesion sites are under [Rehabilitation](?chapter=55s&focus=full).
+
+### Apraxia, neglect and the right hemisphere
+
+**Easily confused: apraxia, neglect, anosognosia, agnosia, astereognosis or ataxia**
+
+| The patient | It is | Where the lesion usually is |
+|---|---|---|
+| Has the strength and understands, but cannot show how he uses a comb | **Apraxia** | Left hemisphere |
+| Leaves the food on one side of the plate | **Neglect** | Right hemisphere |
+| Denies that his side is paralyzed | **Anosognosia** | Right hemisphere, a large stroke that reaches the parietal lobe |
+| Sees an object but does not recognize it | **Visual agnosia** | PCA territory |
+| Cannot tell by touch what is in one hand, although simple sensation is intact | **Astereognosis** | Parietal lobe opposite that hand, right or left |
+| Is clumsy and misjudges his movements | **Ataxia** | Cerebellar pathways, on the same side |
+
+**Apraxia** is the failure to carry out a purposeful, learned action although strength, sensation, coordination and understanding are intact. A patient who cannot dress after a **left** stroke can have apraxia too, although dressing apraxia is more often right-sided. The other kinds are under [Rehabilitation](?chapter=55s&focus=full).
+
+**Neglect** is failing to attend to detectable visual or tactile input on one side.
+
+It is found in about 23% of stroke patients, and much more often with right-sided lesions (**42%**) than with left-sided ones (**8%**). The left hemisphere watches only the right field, so it cannot take over after a right stroke.
+
+Most recovery from neglect comes in the first 6 months. In one study of right hemisphere strokes the median time to recovery was 9 weeks, and about 90% had recovered by 20 weeks. Neglect goes with poorer mobility, slower improvement and a longer stay in rehabilitation.
+
+**Anosognosia** is unawareness of a deficit. It is found in up to 36% of patients with a right hemisphere stroke.
+
+The right hemisphere dominates visuospatial orientation, constructional praxis, and judgment in over 90% of people. After a right stroke the patient may also seem indifferent, act on impulse and have accidents.
+
+### Crossed signs: the brainstem
+
+A cranial nerve deficit on one side with weak or numb limbs on the other means the brainstem. Double vision points there too, because it comes from the cranial nerves.
+
+The nerve gives the level: III in the midbrain, VI (abducens) and VII in the lower pons, and IX, X and XII in the medulla.
+
+**Third nerve (oculomotor):** The eyelid droops, the pupil is wide, and the eye moves only outward.
+
+**Brainstem syndromes, from the signs**
+
+| On the side of the lesion | On the opposite side | Syndrome and site |
+|---|---|---|
+| CN III palsy | Weakness | **Weber**, midbrain |
+| CN III palsy | Ataxia and tremor, with or without weakness | **Claude** or **Benedikt**, midbrain |
+| CN VI palsy | Weakness | **Raymond**, lower pons |
+| Facial palsy | Weakness | **Millard-Gubler**, lower pons |
+| Loss of gaze toward the lesion | Weakness | **Foville**, lower pons |
+| Tongue palsy | Weakness that spares the face<br>Loss of position and vibration sense | **Medial medullary** |
+| Loss of pain and temperature in the face<br>Horner syndrome<br>Limb ataxia | Loss of pain and temperature in the arm and leg | **Wallenberg**, lateral medulla |
+
+**Parinaud** syndrome is not crossed: the patient cannot look up, and often cannot look down either.
+
+Isolated brainstem strokes typically spare cognition and language. When swallowing is affected, the patient often needs a long period of feeding by another route.
+
+**Anterior inferior cerebellar artery (AICA):** Look for deafness and facial weakness on the side of the lesion, with vertigo.
+
+<p class="section-sources">Sources: <a href="?chapter=62#p955">Hazzard pp. 955–960</a>; <a href="?chapter=9#p137">Ch. 9 pp. 137–140</a>, <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 201–203, 3429–3434; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, pp. 6–24 (<a href="?chapter=62#ch62-praxis">praxis</a>, <a href="?chapter=62#ch62-aphasia">aphasia</a>, <a href="?chapter=62#ch62-crossed">crossed signs</a>)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64">Asked 10x · 2025, 2024, 2023, 2022, 2021</a></p>
+
+## The first hours
+
+1. **When was he last well?** The clock starts when the symptoms were seen to begin, or when he was last seen as normal. If he woke up with the stroke, it starts when he went to bed.
+2. **Does the deficit disable him?** It does if it would interfere with his daily life.
+3. **What could make him bleed?** Go through the table below.
+
+### CT first
+
+<span data-study-phrase="vessel-img">Obtain urgent brain and vascular imaging.</span> Noncontrast CT comes first because it quickly excludes hemorrhage. A normal CT does not exclude an infarct, which may stay invisible for **12 to 14 hours**.
+
+CT angiography (CTA) of the head and neck shows whether a large artery is occluded.
+
+### Thrombolysis
+
+Consider thrombolysis when the deficit disables him, the drug can start within **4.5 hours**, and CT shows no hemorrhage and no large infarct, unless the table below bars it.
+
+A low or improving score changes nothing as long as what remains disables him. If nothing disables him, do not give it: alteplase was no better than aspirin.
+
+Before the drug you need only a fingerstick glucose, and the INR if he takes warfarin<span class="study-source-link"> (Ham's 8e, p. 619)</span>.
+
+The dose of alteplase is **0.9 mg/kg** intravenously, up to **90 mg**<span class="study-source-link"> (ESO, 2023)</span>. The first 10% is an immediate bolus, and the rest runs over 1 hour.
+
+Within 4.5 hours, tenecteplase is preferred when a large artery is occluded<span class="study-source-link"> (ESO, 2023)</span>.
 
 > Current practice (not the book): Exam: alteplase; tenecteplase is an alternative while more evidence is awaited. Now: within 4.5 hours either drug, tenecteplase as a single 0.25 mg/kg bolus (maximum 25 mg). <span class="study-source-link">— AHA/ASA, 2026; ESO, 2023</span>
 
-Some thrombectomy-ineligible patients show salvageable tissue on automated perfusion imaging and still benefit from IV thrombolysis within 9 hours of sleep midpoint or 4.5 to 9 hours after onset. After thrombolysis, keep blood pressure below **180/105 mm Hg** for at least 24 hours.
+Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 
-Obtain follow-up CT or MRI and withhold antithrombotics until hemorrhage is excluded. Worsening headache, reduced alertness, or a new deficit demands urgent evaluation for symptomatic hemorrhage. Stop any running infusion at once and reimage the brain (Harrison 22e, p. 3441). Give cryoprecipitate, prothrombin complex concentrate (PCC), or tranexamic acid with neurosurgical and neurocritical support.
+**When thrombolysis is barred**
 
-#### Supportive medical care
+| The patient has | It bars the drug |
+| --- | --- |
+| Hemorrhage or an extensive infarct on CT | Always |
+| Symptoms of a subarachnoid hemorrhage, or any earlier intracranial hemorrhage | Always |
+| Bleeding from the gut | Within the last **21 days**. A cancer of the gut also bars it. |
+| An earlier stroke, a head injury, or surgery on the brain or spine | Within the last **3 months** |
+| Low platelets | Below **100,000/mm³** |
+| Warfarin or a clotting disorder | INR above **1.7**<br>aPTT above 40 seconds<br>PT above 15 seconds |
+| Low-molecular-weight heparin in a treatment dose | Within the last **24 hours** |
+| A direct oral anticoagulant (DOAC) | Within the last **48 hours**, unless the appropriate clotting tests are normal |
+| Infective endocarditis, aortic arch dissection, or a tumor within the brain tissue | Always |
+| Blood pressure above **185/110 mm Hg** | Only if it stays there despite intravenous labetalol or nicardipine |
 
-Without reperfusion, allow permissive hypertension up to **220 mm Hg** systolic for 24 to 48 hours. Then gently lower systolic pressure toward 160 to 180 mm Hg within 24 to 72 hours of stroke onset.
+**Age above 80 does not bar it**, nor does an earlier stroke with diabetes. Between 3 and 4.5 hours, weigh risk and benefit.
 
-The Stroke Hyperglycemia Insulin Network Effort (SHINE) trial studied 1,151 patients. Intensive IV insulin (80 to 130 mg/dL) showed no benefit over standard subcutaneous insulin (80 to 179 mg/dL). Patients with dysarthria, aphasia, cough, or aspiration need formal swallowing evaluation before oral intake.
+#### Later than 4.5 hours, or on waking
 
-### Thrombectomy and swelling
+If thrombectomy is not possible, consider thrombolysis when imaging selects him.
+
+- **MRI:** the infarct shows on diffusion imaging (DWI) but not yet on FLAIR. The drug must start within 4.5 hours of noticing the symptoms.
+- **CT or MR perfusion:** tissue can still be saved, from 4.5 to 9 hours after onset or within 9 hours of the midpoint of his sleep.
+
+### Thrombectomy
 
 <span id="thrombectomy-window"></span>**Assess for thrombectomy immediately.** For an anterior circulation large-vessel occlusion, Harrison describes the early window as within **6 hours**. Beyond that, the trials selected patients by imaging and time since last known well.
 
-**Why does Hazzard say 8 hours?** That was the early trial window in the book. Across five trials involving 1,287 patients, 71% of the thrombectomy group achieved recanalization. The 90-day rates of independence were 46% with thrombectomy and 26.5% with medical care. The number needed to treat for less disability was 2.6. Benefit persisted in octogenarians.
+The occlusion is in the intracranial internal carotid artery or the first part of the middle cerebral artery (M1). Octogenarians benefit too.
 
-**Imaging selected the later cases.** From last known well, DAWN enrolled at 6 to 24 hours and DEFUSE 3 at 6 to 16 hours.
+- **He qualifies for both:** give both, without waiting to see whether the drug works<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+- **Thrombolysis is barred:** thrombectomy alone is an alternative<span class="study-source-link"> (Harrison 22e, p. 3441)</span>.
 
-**Hazzard trial figures:** in DAWN (207 patients), 49% regained independence with thrombectomy versus 13% with medical care. In DEFUSE 3 (182 patients), the corresponding rates were 41% and 15%. Favorable collaterals are no reason to delay treatment. Age alone does not exclude an older adult.
-
-```chart
-type: bar
-title: Mechanical thrombectomy vs control 90-day functional independence (%)
-Early 0 to 8 h meta-analysis (thrombectomy) | 46% | p. 968
-Early 0 to 8 h meta-analysis (control) | 26.5% | p. 968
-DAWN 6 to 24 h mismatch (thrombectomy) | 49% | p. 969
-DAWN 6 to 24 h mismatch (medical control) | 13% | p. 969
-DEFUSE 3 6 to 16 h mismatch (thrombectomy) | 41% | p. 969
-DEFUSE 3 6 to 16 h mismatch (medical control) | 15% | p. 969
-```
-
-For basilar artery occlusion without extensive infarction, add thrombectomy to best medical treatment at NIHSS 10 or more, and give medical treatment alone below 10<span class="study-source-link"> (ESO/ESMINT, 2024)</span>.
+At 90 days **46%** were independent after thrombectomy, against **26.5%** with medical care.
 
 > Current practice (not the book): Exam: beyond 6 hours, thrombectomy needs salvageable tissue on perfusion imaging. Now: up to 24 hours, choose by CT with CTA (or MRI with MRA); add perfusion imaging only if immediately available. <span class="study-source-link">— Gonzalez et al., 2026</span>
 
-In large hemispheric or cerebellar infarcts, cerebral edema can threaten life; for nondominant malignant MCA infarction, hemicraniectomy prevents severe dependency or death under age **60 years**. At age 61 or older, surgery increases survival without severe disability, though most survivors need bodily assistance. Decompressive posterior fossa craniectomy may be performed for cerebellar infarcts >2 to 3 cm with clinical deterioration, to avoid brainstem compression and upward herniation.
+In this late window the American guideline recommends thrombectomy with an ASPECTS of at least 6, a National Institutes of Health Stroke Scale (NIHSS) score of at least 6 and no significant disability before the stroke<span class="study-source-link"> (AHA/ASA, 2026)</span>. ASPECTS is a CT score: 10, minus 1 for each affected area of the middle cerebral territory.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–955</a>, <a href="?chapter=62#p962">962–974</a>, <a href="?chapter=62#p976">976–979</a>; <a href="?chapter=96#p1513">Ch. 96 p. 1513</a>; Harrison 22e, p. 3441, Table 438-1; ESO tenecteplase guideline (Alamowitch et al., <em>Eur Stroke J</em> 2023, PMC10069183); late-window imaging correspondence (Gonzalez et al., <em>Stroke</em> 2026, PMC13491549); ESO/ESMINT 2024 basilar guideline (Strbian et al., <em>Eur Stroke J</em> 2024, PMC11569583)</p>
+Do not delay, even when perfusion imaging looks favorable.
 
-## Preventing another stroke
+**Basilar artery occlusion**, within 24 hours and without extensive infarction: at an NIHSS of 10 or more, consider adding thrombectomy, on very weak evidence. Below 10, medical treatment alone appeared safer<span class="study-source-link"> (ESO/ESMINT, 2024)</span>.
 
-### Antithrombotic treatment
+### After the treatment
 
-For noncardioembolic stroke or TIA, **aspirin 50 to 325 mg daily** is standard, with clopidogrel a first-line alternative. Base timing and choice on bleeding history and post-thrombolysis restrictions.
+Repeat the CT or MRI at **24 hours** after thrombolysis. Until it has ruled out a hemorrhage, avoid antithrombotic drugs and pharmacological DVT prophylaxis, unless strongly indicated.
 
-Short dual antiplatelet therapy (DAPT) within 24 hours cuts early recurrence after minor stroke or high-risk TIA. In CHANCE (5,170 patients), **21 days** of aspirin plus clopidogrel lowered stroke recurrence (8.2% vs 11.7%). This yielded a 32% relative risk reduction without excess bleeding. In POINT (4,881 patients, 90 days), ischemic events fell (5% vs 6.5%), while major bleeding doubled (0.9% vs 0.4%).
+Suspect a hemorrhage when he develops severe headache, a sudden rise in blood pressure, nausea or vomiting, or gets worse neurologically<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-In POINT, benefit was greatest in the first 30 days while bleeding built up after the first week; combining both trials, guidelines limit dual therapy to 21 days. In THALES, 30 days of aspirin plus ticagrelor cut ischemic events but increased major and intracranial hemorrhage. In SPS3 (lacunar stroke), long-term aspirin 325 mg plus clopidogrel 75 mg raised bleeding and death without benefit. Anticoagulation also offers no clear benefit in lacunar stroke.
+1. Stop any running infusion at once and reimage the brain (Harrison 22e, p. 3441).
+2. For a symptomatic hemorrhage give cryoprecipitate, prothrombin complex concentrate (PCC) or tranexamic acid, alone or in combination.
+3. Call neurosurgery and hematology.
 
-#### Anticoagulation and special indications
+**Blood pressure in the first days**
 
-Atrial fibrillation requires anticoagulation once safe. Warfarin targeting an international normalized ratio (INR) of **2 to 3** cuts embolism by about 70% versus aspirin. Direct oral anticoagulants (DOACs) are noninferior to warfarin with significantly less intracranial hemorrhage.
-
-Warfarin versus Aspirin in Reduced Cardiac Ejection Fraction (WARCEF) showed no net warfarin benefit for ejection fraction below 35%. WARSS likewise showed no overall warfarin benefit in noncardioembolic stroke. For embolic stroke of undetermined source (ESUS), anticoagulation lacks benefit. Both NAVIGATE ESUS (7,213 patients; rivaroxaban 15 mg) and the dabigatran ESUS trial raised bleeding without reducing stroke.
-
-Treat cerebral venous sinus thrombosis with early unfractionated or low-molecular-weight heparin, often even when baseline hemorrhage is present. Follow initial heparin with **3 to 6 months** of oral anticoagulation.
-
-**Algorithm — secondary antithrombotic selection by ischemic stroke mechanism (p. 971)**
-
-```flow
-Establish stroke or TIA etiology via brain and vessel imaging, ECG, prolonged rhythm monitoring, and selected echocardiography (p. 965)
-Cardioembolic source such as atrial fibrillation confirmed (p. 973)?
-yes: Start oral anticoagulation (DOAC or warfarin INR 2 to 3); avoid anticoagulation in infective endocarditis or left atrial myxoma (p. 973)
-no: Noncardioembolic stroke or TIA, give aspirin 50 to 325 mg daily or clopidogrel, or 21-day aspirin plus clopidogrel within 24 h for minor stroke or high-risk TIA; avoid long-term DAPT in lacunar stroke and routine anticoagulation in ESUS (p. 971, 973–974)
-```
-
-### Vascular risk and stenosis
-
-Evaluate severe symptomatic carotid stenosis promptly for revascularization, ideally within **2 weeks** after small strokes. For moderate (50% to 69%) stenosis, withhold surgery if life expectancy is under 5 years. In NASCET (North American Symptomatic Carotid Endarterectomy Trial), carotid endarterectomy (CEA) gave high benefit for 70% to 99% stenosis. Benefit was modest for 50% to 69% stenosis (1.5% per year absolute risk reduction).
-
-In EVA-3S and SPACE (>60% symptomatic stenosis), 30-day stroke and myocardial infarction favored CEA over carotid artery stenting (CAS). By contrast, SAPPHIRE showed equivalence in high surgical risk. The Carotid Revascularization Endarterectomy versus Stent Trial (CREST) showed similar 4-year composite outcomes.
-
-In CREST, CAS had more 30-day stroke, whereas CEA had more 30-day myocardial infarction. An age crossover around **70 years** (*p* = 0.02) favored CEA over age 70. Asymptomatic stenosis means no ipsilateral stroke or TIA within 6 months. Routine revascularization is not established over intensive medical therapy and should be individualized.
-
-> Current practice (not the book): Exam: in asymptomatic carotid stenosis, no routine procedure, only case by case. Now: in severe stenosis, stenting added to intensive medical treatment lowers stroke risk; added endarterectomy showed no clear benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
-
-#### Intracranial stenosis and risk targets
-
-Stenting and Aggressive Medical Management for Preventing Recurrent Stroke in Intracranial Stenosis (SAMMPRIS) studied severe (>70%) intracranial atherosclerotic disease (ICAD). Wingspan stenting caused more stroke and death than intensive medical therapy, stopping the trial early. Medical therapy used aspirin 325 mg plus clopidogrel 75 mg for 90 days, blood pressure control, and lifestyle changes. High-dose statins targeted low-density lipoprotein cholesterol (LDL-C) below **70 mg/dL**; warfarin was no better than aspirin.
-
-High-dose statin therapy is supported by SPARCL using atorvastatin **80 mg** daily. Treat Stroke to Target confirms an LDL-C target below 70 mg/dL in atherosclerotic stroke.
-
-Hypertension control is the single most important modifiable target for stroke prevention. Lifestyle and metabolic prevention goals are summarized below.
-
-**AHA Life's Simple 7 stroke prevention targets**
-
-| Risk factor | AHA Life's Simple 7 target |
+| The patient | The pressure |
 | --- | --- |
-| **Blood pressure and fasting glucose** | Blood pressure below **120/80 mm Hg**, fasting glucose below 100 mg/dL |
-| **Total cholesterol and BMI** | Cholesterol below 200 mg/dL, body mass index (BMI) below 25 kg/m² |
-| **Smoking and physical activity** | Not smoking, or quit more than 12 months ago; at least 150 minutes a week of moderate activity or 75 of vigorous activity |
-| **Healthy diet** | More than 4.5 cups of fruit and vegetables a day, more than 3 servings of whole grains a day, and more than 2 servings of fish a week. At most about 1 L of sugary drinks a week, and 1500 mg/day of sodium. |
+| After thrombolysis | Below **180/105 mm Hg** for at least 24 hours |
+| No reperfusion, the first 24 to 48 hours | Allow up to **220 mm Hg** systolic |
+| No reperfusion, after that | Lower it gently to **160 to 180 mm Hg** systolic, within 24 to 72 hours of onset |
 
-<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard pp. 970–975</a></p>
+**Glucose.** Bring a high glucose down to 80 to 179 mg/dL with subcutaneous insulin. A lower target did not help.
 
-## Intracranial hemorrhage and complications
+**Swallowing.** With dysarthria, aphasia, cough or aspiration, a formal swallowing evaluation comes before anything by mouth.
 
-### Deep and lobar hemorrhage
+### Swelling of a large infarct
 
-Hemorrhagic stroke accounts for about **15%** of all strokes. Deep hemorrhage usually reflects hypertensive injury to small penetrating arteries in the putamen, thalamus, pons, or cerebellum. Deep hemorrhage recurs at 2% to 4% per year.
+In large hemispheric or cerebellar infarcts, edema can threaten life. Declining consciousness, brainstem compression or hydrocephalus warrants urgent reassessment and consideration of decompression in selected patients.
 
-Recurrent spontaneous lobar hemorrhage in older adults suggests **cerebral amyloid angiopathy (CAA)**. CAA causes about 70% of primary lobar ICH after age 55, with 10% to 14% annual recurrence. Susceptibility-weighted MRI typically shows 1- to 2-mm cortical microbleeds. Also consider vascular malformations or hemorrhagic metastases, especially melanoma.
+**Nondominant hemisphere.** Hemicraniectomy may be considered when edema severely compromises brain perfusion or causes herniation.
 
-Sudden onset cannot distinguish ischemia from bleeding, so urgent brain imaging is mandatory. A CTA "spot sign" predicts hematoma expansion. Four findings predict poor prognosis:
+- **Younger than 60:** it prevents severe dependency or death.
+- **61 or older:** more survive without severe disability, but most need help with most bodily needs.
+
+**Cerebellar infarct larger than 2 to 3 cm.** If he deteriorates, the posterior fossa may be decompressed.
+
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard pp. 954–955</a>, <a href="?chapter=62#p964">964–970</a>, <a href="?chapter=62#p974">p. 974</a>; Harrison 22e, pp. 3440–3441, Table 438-1; Ham's 8e, pp. 618–621; ESO tenecteplase guideline (Alamowitch et al., <em>Eur Stroke J</em> 2023, PMC10069183); AHA/ASA acute ischemic stroke guideline (Prabhakaran et al., 2026); late-window imaging correspondence (Gonzalez et al., <em>Stroke</em> 2026, PMC13491549); ESO/ESMINT 2024 basilar guideline (Strbian et al., <em>Eur Stroke J</em> 2024, PMC11569583)</p>
+
+## A deficit that has passed: TIA
+
+An abrupt focal deficit demands urgent assessment even if it resolves. After a TIA or a minor stroke, the risk of another stroke in the next 90 days is about **10%**, and it is greatest in the first **48 hours**.
+
+If MRI shows a diffusion lesion that fits the deficit, it was a stroke, even when the symptoms have passed.
+
+**ABCD² score criteria and points after TIA**
+
+| The patient has | Points |
+| --- | --- |
+| Age above 60 years | 1 |
+| Blood pressure above 140/90 mm Hg when he presents | 1 |
+| Weakness on one side | 2 |
+| Speech disturbance without weakness | 1 |
+| Symptoms that lasted 60 minutes or more | 2 |
+| Symptoms that lasted 10 to 59 minutes | 1 |
+| Diabetes mellitus | 1 |
+
+Only the pressure at presentation counts, and a high systolic or a high diastolic value is enough. A history of hypertension or of heart disease gives no point.
+
+Weakness on one side for 60 minutes or more already gives 4 points, before age, pressure and diabetes are counted.
+
+**Exam:** Add up the points. A score of 4 or more means an elevated risk of another stroke.
+
+**Now:** Do not use the score to judge the risk or the urgency. Refer everyone with a suspected TIA immediately, to be seen by a specialist within 24 hours of the onset<span class="study-source-link"> (NICE NG128, 2019)</span>.
+
+In the original score the points start at the cutoff itself: age 60 or older, blood pressure 140/90 mm Hg or higher<span class="study-source-link"> (Johnston et al., Lancet, 2007)</span>. For a stroke within 2 days, Johnston calls 4 to 5 moderate risk and 6 to 7 high risk.
+
+<p class="section-sources">Sources: <a href="?chapter=62#p957">Hazzard p. 957</a>; Johnston et al., Lancet, 2007; NICE guideline NG128 (stroke and TIA, 2019, recs 1.1.5–1.1.6)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c659381a9b8442881efcb5a1">Asked 1x · 2022</a></p>
+
+## Why it happened: the mechanism
+
+Determine ischemic mechanism: large-artery, lacunar, cardioembolic, cryptogenic or other. Etiology guides treatment and prevention.
+
+**Which mechanism fits the picture**
+
+| You find | The mechanism |
+| --- | --- |
+| Stenosis above 50% in the artery that supplies the infarct | **Large-artery atherosclerosis** |
+| A small infarct, up to 1.5 to 2 cm, outside the cortex | **Lacunar**, one small penetrating artery is blocked |
+| A sudden deficit that peaks soon after onset, in the territory of a large artery that is not narrowed | **Cardioembolic** |
+| No cause, although the work-up is complete | **Cryptogenic** |
+| Another clue, such as neck pain or a new headache | **Uncommon causes** |
+
+### Large-artery stroke
+
+**Artery-to-artery embolism** occurs when thrombus forms on an atherosclerotic plaque and a piece of the clot blocks a more distal vessel.
+
+**Exam:** It usually comes from a vessel that was already narrowed by **more than 70%**.
+
+An ulcerated carotid plaque can send emboli at 50% to 70% stenosis, but less often.
+
+The plaque usually begins at the origin of the **internal carotid**. The origin of the common carotid is less often the cause.
+
+**Low flow** from a carotid stenosis is less common and may cause a border-zone (watershed) infarct.
+
+### Lacunes
+
+Usually lipohyalinosis narrows the small artery, or a plaque blocks its origin. Less often an **embolus** blocks it, and the exam accepts this mechanism too.
+
+An infarct larger than 2 cm or reaching the cortex is **not a lacune**. Aphasia, neglect or gaze deviation show that the cortex is involved.
+
+**The common lacunar syndromes, on the side opposite the infarct**
+
+| The patient has | The syndrome | Usual site |
+| --- | --- | --- |
+| Face, arm and leg equally weak, with normal sensation | **Pure motor hemiparesis**, the most common | Posterior limb of the internal capsule, corona radiata or pons |
+| Numbness, tingling and loss of pain and temperature in the face, arm and leg | **Pure sensory stroke** | Thalamus |
+| Face, arm and leg weak, with decreased sensation | **Sensorimotor stroke** | Between the thalamus and the internal capsule |
+| Weakness and ataxia | **Ataxic hemiparesis** | Pons or internal capsule |
+| Dysarthria with a clumsy, mildly weak hand | **Dysarthria–clumsy hand** | Genu of the internal capsule, or upper pons |
+
+Without thrombolysis, up to 30% of lacunar strokes can worsen in a stuttering way.
+
+Lacunes lie in the lenticular nuclei, especially the putamen (65%), the pons (39%), the thalamus (32%), the internal capsule and corona radiata (27%), the caudate (24%) and the frontal white matter (17%), some in several sites at once.
+
+### Emboli from the heart
+
+A wedge-shaped infarct that reaches the cortex looks embolic. Search for a source in the heart, the aorta or the rhythm, even without cardiac symptoms.
+
+**A source in the heart: anticoagulate or not**
+
+| The source found | Anticoagulate? |
+| --- | --- |
+| Atrial fibrillation<br>Left atrial thrombus<br>Left ventricular thrombus<br>Rheumatic valve disease<br>Mechanical prosthetic valve<br>Nonbacterial thrombotic endocarditis | **Yes**, this is generally the standard. |
+| Infective endocarditis<br>Left atrial myxoma | **Hazardous**, relatively contraindicated. Aneurysms on the brain surface may bleed early in the disease. |
+| Patent foramen ovale<br>Mobile plaque of the ascending aorta, 4 mm or more<br>Left ventricular dysfunction<br>Previous myocardial infarction<br>The others in <a href="?chapter=62#book-table-62-1">Table 62-1</a> | The source is only possible. The table gives **no rule**. |
+
+**Memory hook:** "**Clots and AF**, anticoagulate; **Bugs and myxoma**, beware".
+
+A **patent foramen ovale** may be an innocent bystander. It matters more in a younger patient with few or no risk factors for stroke.
+
+A venous clot can cross it (paradoxical embolism), but a clot can also form **in the opening itself**. Screen for deep vein thrombosis, which would call for a period of anticoagulation.
+
+### Cryptogenic stroke
+
+Call a stroke cryptogenic only when these show no cause:
+
+- CT or MRI of the brain
+- Imaging of the neck and brain arteries
+- At least 24 hours of rhythm monitoring
+- ECG and echocardiography
+
+Most are an **embolic stroke of undetermined source (ESUS)**: the infarct looks embolic, but the arteries and the heart show no source.
+
+Look for hidden atrial fibrillation for **at least 6 months**, ideally with an implantable loop recorder. Such monitoring finds it in up to 30%.
+
+### Uncommon causes
+
+**The clue that points to an uncommon cause**
+
+| The patient has | Think of | What to know |
+| --- | --- | --- |
+| A new headache in an older patient, above all with visual complaints, a stroke, jaw claudication or weight loss | **Giant cell arteritis** | Send ESR and CRP **urgently**. Early glucocorticoids minimize disability.<br>The hallmark is transient blindness of one eye. Strokes are rare and mostly vertebrobasilar. |
+| A second stroke and a platelet count that stays low without another cause | **Antiphospholipid syndrome** | Test for antiphospholipid antibodies. They must be positive twice, 12 weeks apart.<br>A platelet count between 20 and 130 K/µL already fits. |
+| Neck pain and a Horner syndrome on the same side | **Carotid dissection** | The most common of these causes. |
+| Pain in the neck and the back of the head, with dizziness, an unsteady gait or crossed numbness | **Vertebral dissection** | Usually a lateral medullary infarct (Wallenberg syndrome). |
+| Thunderclap headaches, often recurrent, with fluctuating neurological signs | **Reversible cerebral vasoconstriction syndrome** | Linked to SSRIs and sympathomimetics. It usually resolves within a few weeks. |
+| Headache, seizures, an infarct or a hemorrhage | **Cerebral venous sinus thrombosis** | Plain CT is often normal without a hemorrhage. CT or MR venography shows the blocked sinus. |
+| An older patient without the usual risk factors for stroke | **Cancer** | It promotes clotting. |
+
+In most older patients an extensive hypercoagulable panel is usually not warranted.
+
+Palpitations may come from atrial fibrillation. Persistent fever with a prosthetic valve or a known valve lesion strongly suggests endocarditis.
+
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard pp. 954–955</a>, <a href="?chapter=62#p957">957–965</a>, <a href="?chapter=62#p973">973–974</a>, <a href="?chapter=62#book-table-62-1">Table 62-1</a>; Harrison 22e, pp. 2837–2838, 3447–3448; Stroke Rehabilitation Clinician Handbook 2020, Ch. 1, p. 24</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-fd265aa00a76f0d393b73d2a">Asked 2x · 2026, 2021</a></p>
+
+## Preventing the next stroke
+
+### Stroke that did not come from the heart
+
+Give **aspirin 50 to 325 mg/day** as soon as possible after the stroke or TIA, unless it is contraindicated or the risk of bleeding is too high. Clopidogrel is also a first-line drug.
+
+After a **minor stroke** (NIHSS 3 or less) or a **high-risk TIA** (ABCD2 score 4 or more), start aspirin and clopidogrel within 24 hours, provided he had no thrombolysis.
+
+Give both for **21 days**, then continue with one<span class="study-source-link"> (AHA/ASA, 2026)</span>. Do not give both for longer, because the risk of bleeding builds up after the first week.
+
+**Where a stronger drug does not help**
+
+| The patient has | Do not give | Because |
+|---|---|---|
+| **A lacunar stroke** | Long-term aspirin with clopidogrel<br>An anticoagulant | The two drugs caused more bleeding and more deaths. An anticoagulant has no clear benefit. |
+| **An embolic stroke with no source found** | A routine anticoagulant | It prevented no more strokes than aspirin and caused more bleeding. Give an antiplatelet drug. |
+| **An ejection fraction below 35%, in sinus rhythm** | Long-term warfarin | More major bleeding canceled the gain. |
+
+### Atrial fibrillation
+
+After a stroke or TIA from atrial fibrillation, **anticoagulate for life** unless there is a contraindication<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
+
+For an older patient with adequate kidney function, a direct oral anticoagulant (DOAC) is preferred to warfarin<span class="study-source-link"> (Ham's 8e, p. 622)</span>. Adjust its dose to his weight and kidney function. With warfarin, the INR goal is **2 to 3**.
+
+In nonvalvular atrial fibrillation, DOACs cause **less bleeding in the brain** than warfarin, but more major bleeding elsewhere, mainly from the gut.
+
+If he may fall, weigh the benefit against the risk of bleeding in the head. In most cases **continue the anticoagulant**<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
+
+### Carotid stenosis with symptoms
+
+Every patient with carotid stenosis, with or without symptoms, gets **medical treatment**:
+
+- an antiplatelet drug
+- a lipid-lowering drug
+- tight blood pressure control
+- good diabetes control
+
+| Stenosis on the side of the stroke or TIA | What you do |
+|---|---|
+| **70% to 99%** | Add endarterectomy in most patients. |
+| **50% to 69%** | Decide for each patient, because the benefit is small. Do not operate when life expectancy is under **5 years**. |
+| **Below 50%** | Generally give medical treatment only. |
+
+After a **small stroke**, operate early, within **2 weeks**. After a more extensive stroke, wait: opening the artery too soon can injure the brain by reperfusion.
+
+From about **70 years** of age, endarterectomy tended to give better results than a stent. A stent remains an option when surgery is risky:
+
+- serious illness such as heart failure
+- a difficult or irradiated neck
+- occlusion of the other carotid artery
+- renewed narrowing after an earlier endarterectomy
+
+### Carotid stenosis without symptoms
+
+Asymptomatic stenosis means no ipsilateral stroke or TIA within 6 months. A smoker should stop, but that is not the whole treatment. A statin lowers the risk of stroke even when LDL is not high.
+
+> Current practice (not the book): Exam: in asymptomatic stenosis above 70% to 80%, endarterectomy is generally advised when life expectancy is more than 5 years. Now: in severe stenosis, adding a stent to intensive medical treatment lowered the 4-year risk of a stroke on that side, or of a stroke or death around the procedure. Adding endarterectomy gave no significant benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
+
+Hazzard's chapter on stroke decides case by case.
+
+### Intracranial stenosis
+
+When a stenosis above 70% inside the skull has caused symptoms, treat it with drugs and **do not place a stent**. Stenting caused more strokes and deaths.
+
+The medical treatment in that trial was aspirin 325 mg and clopidogrel 75 mg daily for **90 days**. Add a high-dose statin and tight blood pressure control.
+
+### Blood pressure and LDL cholesterol
+
+Hypertension control is the single most important modifiable target for stroke prevention.
+
+A goal **below 130/80 mm Hg** is reasonable in the long term. If he was treated before the stroke, resume his drugs a few days after it. In an older patient watch for orthostatic hypotension, falls and kidney injury<span class="study-source-link"> (Ham's 8e, p. 621)</span>.
+
+**Exam:** after a stroke or TIA in a patient with atherosclerosis, bring LDL below **70 mg/dL**.
+
+After a large-artery or lacunar stroke with LDL above 100 mg/dL, atorvastatin **80 mg** daily prevented further strokes.
+
+In a frail patient with a life expectancy of less than 5 years the benefit is uncertain, so decide together with him<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
+
+### Cerebral venous sinus thrombosis
+
+The usual treatment is **early heparin**, unfractionated or low-molecular-weight, often even when there is already bleeding in the brain.
+
+When he is neurologically stable, change to an oral anticoagulant such as warfarin for **3 to 6 months**, or until imaging shows that the thrombosis has resolved, depending on risk and benefit.
+
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p961">p. 961</a>, <a href="?chapter=62#p969">pp. 969–975</a>; <a href="?chapter=78#p1213">Ch. 78 pp. 1213–1214</a>; Harrison 22e, p. 3449; Ham's 8e, pp. 621–622; AHA/ASA acute ischemic stroke guideline (Prabhakaran et al., 2026); CREST-2 (Brott et al., <em>N Engl J Med</em> 2026)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0248cf414c0e282383f0c986,mcq-8c2e249d7c54762ff2a08ac6">Asked 2x · 2023, 2021</a></p>
+
+## Bleeding into the brain
+
+Recurrent spontaneous lobar hemorrhage in older adults suggests **cerebral amyloid angiopathy (CAA)**. Lobar hemorrhage comes back far more often than deep hemorrhage: 10% to 14% a year against 2% to 4%.
+
+One study suggests that CAA causes about 70% of primary lobar hemorrhages after age 55.
+
+**The cause of the hemorrhage**
+
+| The patient has | Think of | What to know |
+|---|---|---|
+| Blood, or microbleeds, deep in the brain: putamen, thalamus, pons or cerebellum | **Hypertension** | It is by far the major cause of deep hemorrhage. |
+| Repeated lobar hemorrhages in old age, with lobar microbleeds of 1 to 2 mm on susceptibility-weighted MRI | **CAA** | Avoid antithrombotic drugs, and control hypertension carefully if he has it. |
+| Cognitive decline, a seizure or focal signs without a hemorrhagic stroke. MRI shows asymmetric bright areas in white and gray matter, often with microbleeds. | **Inflammatory CAA** | It frequently responds to **a pulse of steroids**, although late relapses may occur. A biopsy is usually indicated, to exclude other vasculitis. |
+| Several bleeding lesions on CT or MRI with contrast | **Metastases**, especially of melanoma | They cause lobar hemorrhage less often than CAA does. |
+| A younger patient, or a hemorrhage that looks atypical | **Vascular malformation** | He should have angiography. |
+
+A hemorrhage in the pons brings coma, paralysis of all four limbs, **pinpoint pupils**, and eyes that do not move normally to the sides. One in the cerebellum brings headache, **vertigo**, vomiting and an unsteady gait.
+
+### Signs of a poor outlook
 
 - Supratentorial hematoma larger than **5 cm**
 - Pontine hematoma larger than 3 cm (generally fatal)
 - Intraventricular extension
-- Depressed consciousness
+- Depressed consciousness at presentation
+- A "spot sign" on CTA (contrast leaking into the hematoma), which also goes with its growth
 
-#### Emergency reversal, blood pressure, and surgery
+### Stopping and reversing the drugs
 
-Stop antithrombotics immediately and avoid empiric platelet transfusion unless neurosurgery is planned. Empiric platelet transfusion worsened death or dependence, and a stable repeat scan never reverses warfarin.
+Stop every anticoagulant and antiplatelet drug immediately. Reverse the anticoagulant as soon as possible after the diagnosis<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-For warfarin-associated ICH, Hazzard lists **IV vitamin K plus fresh frozen plasma or cryoprecipitate, or PCC**; choose four-factor PCC over plasma<span class="study-source-link"> (AHA/ASA, 2026)</span>. Give 30 to 50 IU/kg for an INR of 2.0 or more and 10 IU/kg for 1.3 to 1.9, with IV vitamin K 10 mg<span class="study-source-link"> (ESO/EANS, 2025)</span>.
+Do not give platelets routinely, unless neurosurgery is planned. In a trial they brought more death or dependence at 3 months.
 
-For dabigatran-associated ICH, give idarucizumab<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+**What reverses his anticoagulant**
 
-> Current practice (not the book): Exam: lower systolic pressure to about 140 mm Hg, or to 140 to 160 mm Hg if above 220 mm Hg. Now: 130 to 140 mm Hg within 30 to 60 minutes, more slowly if above 220 mm Hg. <span class="study-source-link">— AHA/ASA, 2026</span>
+| He takes | In the book, for the exam | Now |
+|---|---|---|
+| **Warfarin** | IV vitamin K, together with plasma, cryoprecipitate or prothrombin complex concentrate (PCC) | INR 2.0 or more: four-factor PCC, 30 to 50 IU/kg<br>INR 1.3 to 1.9: four-factor PCC, 10 IU/kg<br>With either dose: IV vitamin K 10 mg<span class="study-source-link"> (ESO/EANS, 2025)</span> |
+| **Dabigatran** | Idarucizumab<br>PCC is often used, because idarucizumab is not widely available | Idarucizumab<br>If it is not available, four-factor PCC or activated PCC may be considered<span class="study-source-link"> (AHA/ASA, 2026)</span> |
+| **Apixaban or rivaroxaban** | Andexanet alfa<br>PCC is often used, because andexanet alfa is not widely available | Four-factor PCC or activated PCC may be reasonable<span class="study-source-link"> (AHA/ASA, 2026)</span> |
 
-Evacuate cerebellar hematomas **larger than 3 cm** early when there is neurologic worsening, brainstem compression, or hydrocephalus. A cerebellar volume of 15 mL or more is now reason enough to operate, even without these signs<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+On warfarin with an INR of 2.0 or more, four-factor PCC is preferred to plasma<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-> Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, with no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours. <span class="study-source-link">— AHA/ASA, 2026</span>
+### Blood pressure
 
-> Current practice (not the book): Exam: for apixaban or rivaroxaban, andexanet alfa is the specific reversal agent, PCC when it is unavailable; now: four-factor PCC or activated PCC is used for factor Xa inhibitor reversal. <span class="study-source-link">— AHA/ASA, 2026</span>
+> Current practice (not the book): Exam: lowering systolic pressure to 140 mm Hg is likely safe when presenting pressure is 150 to 220 mm Hg; above 220 mm Hg, lower it to about 140 to 160 mm Hg with a continuous IV infusion. Now: from 140 to 220 mm Hg, reach 130 to 140 mm Hg within 30 to 60 minutes of starting treatment; above 220 mm Hg, go more slowly. <span class="study-source-link">— AHA/ASA, 2026</span>
 
-### Seizures after stroke
+**Exam:** in trials, a more sudden fall to below 140 mm Hg brought more kidney complications and no clear benefit.
 
-Acute seizures within 24 hours occur in **8.4%** of hemorrhagic strokes and 2.9% of cerebral infarctions. When infarction is pooled with TIA, the rate is 2.4%. Embolic infarction is one ischemic subtype, so its seizure risk need not match the pooled rate.
+### Surgery
 
-Neurodegenerative diseases such as Alzheimer disease (AD) are another late-life seizure cause. Early post-stroke seizures and unprovoked late epilepsy follow different time courses. Treat documented seizures, whereas routine primary antiseizure prophylaxis after spontaneous ICH is generally unnecessary.
+Evacuate cerebellar hematomas **larger than 3 cm** early when there is neurologic worsening, brainstem compression, or hydrocephalus.
 
-### Aneurysmal subarachnoid hemorrhage (SAH)
+**Now:** any one of these signs, or a cerebellar volume of 15 mL or more even without them, is reason enough for urgent surgery, because it lowers mortality<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-A ruptured berry aneurysm causes sudden severe headache, vomiting, neck stiffness, or reduced consciousness. Multiple aneurysms occur in 15% to 20%; up to one-third have prodromal warnings. The classic warning is retro-orbital pain with or without CN III palsy from a posterior communicating artery aneurysm. Noncontrast CT comes first but can miss a bleed; do the lumbar puncture (LP) at least 12 hours after onset, to look for bilirubin in the cerebrospinal fluid (CSF)<span class="study-source-link"> (NICE, 2022)</span>.
+> Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, and a large trial found no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL with a moderate to severe deficit, GCS 5 to 14, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours of onset. <span class="study-source-link">— AHA/ASA, 2026</span>
 
-> Current practice (not the book): Exam: a negative CT with high suspicion always needs LP. Now: no routine LP when a CT done within 6 hours of onset is negative; consider LP only after a later negative CT. <span class="study-source-link">— NICE, 2022</span>
+The book also considers surgery for a deep hemorrhage when a growing mass effect lowers consciousness.
 
-**Subarachnoid hemorrhage complications, timing, and management**
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–977</a>; ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH guideline (Ziai et al.), 2026, sections 4.1, 4.2.1 and 5.1.1</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e6b1e9f6cadbead54a532673">Asked 1x · 2021</a></p>
 
-| SAH complication | Timing and management |
-| --- | --- |
-| **Rerupture** | Peaks in first **72 hours**; prevented by early clipping or coiling (ISAT favored coiling at 1 year) |
-| **Vasospasm** | Days **4 to 14** (30% symptomatic ischemia); reduced with oral nimodipine **60 mg every 4 hours** |
-| **Noninfectious fever** | **38 °C or higher**; common after SAH |
-| **Acute hydrocephalus** | Days **1 to 2** (worsening stupor); may require external ventricular drainage |
-| **Delayed hydrocephalus** | Days to weeks later (worsening stupor); may require ventriculoperitoneal shunting |
+## Subarachnoid hemorrhage
 
-In normal pressure hydrocephalus, patients present with gait or balance disturbance, urinary incontinence, and cognitive deficits. Radiographic evidence and intraventricular pressure measurement aid in the diagnosis. In chronic hydrocephalus after SAH, try temporary CSF drainage first when it is uncertain that a permanent shunt will help<span class="study-source-link"> (NICE, 2022)</span>.
+The most common cause of a subarachnoid hemorrhage (SAH) without trauma is a ruptured aneurysm.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; ESO anticoagulant reversal in ICH guideline (Christensen et al., <em>Eur Stroke J</em> 2019, PMID 31903428); ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH guideline (Ziai et al.), 2026, sections 4.1, 4.2.1 and 5.1.1; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11, 1.1.13, 1.3.5)</p>
+A ruptured berry aneurysm may cause a sudden severe headache, vomiting, neck stiffness or reduced consciousness. Noncontrast head CT is the initial study (about **90%** sensitive). If CT is negative and suspicion for SAH remains high, Hazzard says **lumbar puncture must be performed**.
 
-## Recovery and goals of care
+> Current practice (not the book): Exam: a negative CT with high suspicion always needs a lumbar puncture. Now: no routine lumbar puncture when a CT done within 6 hours of onset and reported by a radiologist is negative, but think of another diagnosis and ask a specialist; consider one when the negative CT was done later. <span class="study-source-link">— NICE, 2022</span>
 
-Clarify the patient's pre-stroke function, goals, and acceptable outcomes when discussing decompression, ventilation, feeding, and rehabilitation. For central poststroke pain, prefer nortriptyline over amitriptyline in older adults. For dysphagia, trial a nasogastric tube for **2 to 3 weeks** with speech therapy before percutaneous endoscopic gastrostomy (PEG).
+Do the lumbar puncture at least 12 hours after onset, and look for bilirubin (xanthochromia) in the cerebrospinal fluid (CSF)<span class="study-source-link"> (NICE, 2022)</span>.
 
-Plan recovery around meaningful tasks with physical, occupational, and speech-language assessment. Three recovery trials showed oral **fluoxetine** did not improve function and increased fractures. Routine fluoxetine for motor recovery is therefore discouraged. For deep vein thrombosis (DVT) prophylaxis, Hazzard uses subcutaneous heparin or pneumatic compression, then early ambulation; avoid high-intensity mobilization in the first 24 hours if the patient needs help to sit, stand or walk<span class="study-source-link"> (NICE, 2019)</span>.
+Up to a third of patients have warning signs before the rupture, most commonly **pinpoint pain behind the eye**, with or without a third nerve palsy. It is an emergency, and points to an aneurysm at the posterior communicating artery.
 
-### Stroke Rehabilitation Clinician Handbook (2020) — Recovery, rehabilitation, cognition, and complications
+**What can follow, and when**
 
-#### Recovery timelines, organized care, and limb rehabilitation (Chs. 2–4)
+| What happens | When, and how it shows | What you do |
+|---|---|---|
+| **Rerupture** | After aneurysmal SAH, **rerupture is most frequent in the first 72 hours**. | Early clipping or coiling prevents many reruptures. |
+| **Acute hydrocephalus** | It comes in the first day or two, with worsening stupor. | It requires ventricular drainage. |
+| **Vasospasm** | Vasospasm often develops on days **4–14** and may cause a new focal deficit. | Oral nimodipine, **60 mg every 4 hours**, lowers mortality and delayed ischemia. |
+| **Fever without infection** | A temperature of **38 °C or higher** is common. | Do not confuse it with meningitis. |
+| **Delayed hydrocephalus** | It comes several days to weeks later, with worsening stupor or with the triad described below. | He may need a ventriculoperitoneal shunt. |
 
-Peak neurological recovery occurs in the **first 1 to 3 months** and slows through 6 months. Recovery continues up to 1 year in 5% of survivors, and only 10% with moderate-to-severe stroke recover fully.
+### Delayed hydrocephalus
 
-Initial severity predicts outcome across Garraway's early Functional Independence Measure (FIM) bands. These three prognostic bands guide rehabilitation planning:
+Think of it when, days to weeks after the hemorrhage, the patient develops the triad of normal pressure hydrocephalus: **a disturbance of gait or balance, urinary incontinence and cognitive deficits**.
 
-**Stroke recovery trajectories by early FIM score**
+Compare a new CT with the earlier one, and look for enlarged ventricles.
 
-| Early FIM band | Clinical trajectory |
-| --- | --- |
-| Mild (>80) | Ceiling effect |
-| Moderate (40–80) | Largest gains; 85% community discharge |
-| Severe (<40) | Slow recovery |
+**Exam:** when the CT shows no new blood, the next step is a **lumbar puncture** that drains CSF.
 
-**How to read Garraway early FIM stroke bands**
+Removing 30 to 50 mL may improve gait or cognition for a while, but this does not reliably predict benefit from a shunt. If that is uncertain, consider a trial of temporary drainage first<span class="study-source-link"> (NICE, 2022)</span>.
 
-- **Moderate (FIM 40–80):** achieves the **largest functional gains** with **85% community discharge** — the prime group for intensive organized stroke-unit rehabilitation.
-- **Mild (>80) vs Severe (<40):** mild strokes hit a ceiling effect early; severe strokes (<40) recover slowly (only 10% of moderate-to-severe strokes achieve full recovery by 6 months).
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p977">pp. 977–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11–1.1.14, 1.3.2–1.3.5)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541">Asked 1x · 2023</a></p>
 
-Specialized **stroke units** reduce mortality, dependency, institutionalization, and length of stay. Mobile stroke teams alone do not achieve these gains. Task-specific, intensive, caregiver-supported therapy outperforms neurodevelopmental (Bobath) treatment. Outpatient or early supported discharge starts within 48 hours of acute discharge or 72 hours after inpatient rehabilitation.
+## Seizures after a stroke
 
-**Brunnstrom stages of poststroke motor recovery**
+In the first 24 hours, seizures are **more common after a hemorrhagic than after an ischemic stroke**. Late seizures typically appear months to years after the stroke. They can follow every type of stroke, so they do not point to an ischemic one.
 
-| Brunnstrom stages | Motor recovery pattern |
-| --- | --- |
-| **Stages 1–2** | Flaccid paralysis without reflexes (1); emerging spasticity and synergies without voluntary movement (2) |
-| **Stages 3–4** | Marked spasticity with voluntary movement in synergies (3); decreasing spasticity, synergies still predominate (4) |
-| **Stages 5–7** | Waning spasticity with movement outside synergies (5); near-normal coordination (6); normal movement (7) |
+**Alzheimer disease**, other degenerative brain diseases, brain tumors and trauma also cause seizures in old age.
 
-**How to read Brunnstrom motor recovery stages (1–7)**
+**Exam:** high potassium is a wrong answer here. It endangers the heart, and it can cause an ascending paralysis.
 
-- **Stages 1–2 (no voluntary movement):** flaccid areflexia (1) transitions to emerging spasticity and synergies without voluntary control (2).
-- **Stages 3–4 (synergy phase):** voluntary movement appears inside marked spastic synergies (3), then spasticity begins declining while synergies still predominate (4).
-- **Stages 5–7 (voluntary isolation):** movement breaks free of synergies (5) toward near-normal coordination (6) and normal motor control (7).
+Poststroke seizures are more common after a severe, hemorrhagic or cortical stroke, with greater disability and at a younger age. The severity may matter more than type or place.
 
-#### Mobility, upper limb, and spasticity
+The average risk is 10% within 9 to 10 years, but prospective studies found 11.5% within 5 years. In one study 39% of the seizures came in the first 24 hours, 57% within the first week and 88% within the first year.
 
-In LEAPS (408 patients), partial body-weight–supported treadmill training was not superior to standard care. Six gait interventions improve walking:
+### Treatment
 
-- Task-specific walking
-- Trunk training
-- Functional electrical stimulation
-- Rhythmic auditory stimulation
-- Virtual reality
-- Ankle-foot orthoses
+Treat a documented seizure. Routine primary antiseizure prophylaxis is not recommended after a stroke of any type. It has no proven benefit, and the side effects of the drugs can worsen the outcome.
 
-Single-point canes improve speed and endurance, whereas quad canes improve balance. Falls affect **25% to 39%** of patients during rehabilitation and 73% within 6 months of discharge. Among patients with severe admission arm paresis, 14% recover completely and 30% partially.
+A poststroke seizure has a high risk of coming back. In the few trials lamotrigine, levetiracetam and gabapentin worked about equally well, and lamotrigine had fewer side effects<span class="study-source-link"> (Ham's 8e, p. 623)</span>.
 
-Constraint-induced movement therapy (CIMT) improves chronic upper-limb function, whereas static splinting improves neither motor function nor spasticity. In VECTORS (52 patients), very high acute intensity worsened 90-day outcomes. **Botulinum toxin A** lasts 2 to 4 months and reduces upper-limb spasticity without reliably improving activities of daily living (ADLs). For hemiplegic shoulder pain, active therapy, electrical stimulation, and botulinum toxin beat static stretching.
+Before he drives again, the Handbook asks for at least 6 months without a seizure, stable treatment, and an assessment by a neurologist with an EEG. Rules differ between countries.
 
-#### Cognition, neglect, and aphasia (Ch. 5)
+<p class="section-sources">Sources: <a href="?chapter=62#p976">Hazzard p. 976</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; Harrison 22e, pp. 359, 3413–3414; Stroke Rehabilitation Clinician Handbook 2020, Ch. 6, pp. 38–41; Ham's 8e, p. 623</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e093e5a4b6fbeef11a52e246">Asked 1x · 2024</a></p>
 
-Up to two-thirds of survivors develop cognitive impairment in attention, processing speed, and executive function. Dementia affects 10% pre-stroke, **10%** after a first stroke, and over 33% after recurrent stroke. Dementia raises mortality 2- to 6-fold, though 16% to 20% improve within 3 months.
+## Recovery and late problems
 
-Neglect may respond to computer visual scanning, virtual reality, or rightward prism adaptation (≥10 degrees). Eye patching, hemispatial glasses, galvanic vestibular stimulation, and dopaminergic drugs do not help.
+[Rehabilitation](?chapter=55s&focus=full) teaches the course of recovery, bladder problems, Brunnstrom stages and depression screens.
 
-For aphasia, communication-partner training, constraint-induced aphasia therapy, inhibitory repetitive transcranial magnetic stimulation, and memantine show benefit. By contrast, piracetam, bromocriptine, and levodopa do not help aphasia. In apraxia, strategy and gesture training improve ADLs.
+### The first weeks on the ward
 
-#### Dysphagia, DVT prophylaxis, seizures, and pain (Ch. 6)
+**Goals of care.** Start early, ideally while the acute treatment is being planned. Ask which abilities matter most to the patient, for example walking or speaking.
 
-Acute dysphagia affects 19% to 65% of stroke patients (47% in rehabilitation, with 49% malnourished). Acute aspiration occurs in 16% to 52%, and silent aspiration in 8% to 27%. **Videofluoroscopic modified barium swallow (VMBS)** is the gold-standard test. In FOOD, early enteral feeding helped; nasogastric tubes were favored for ~4 weeks, reserving gastrostomy beyond 6 weeks.
+**Swallowing.** Acute dysphagia affects 19% to 65% of stroke patients (47% in rehabilitation, with 49% malnourished). Acute aspiration occurs in 16% to 52%, and silent aspiration in 8% to 27%. **Videofluoroscopic modified barium swallow (VMBS)** is the gold-standard test.
 
-Across the CLOTS trials, graduated stockings failed to prevent DVT and caused harm. CLOTS-1 (2,518 patients) found no DVT reduction and more skin breaks. CLOTS-2 (3,114 patients) favored thigh-length over below-knee stockings (6.3% vs 8.8% proximal DVT). CLOTS-3 (2,876 patients) proved intermittent pneumatic compression cut 30-day proximal DVT (**8.5%** vs 12.1%, adjusted odds ratio 0.65).
+If he cannot swallow safely, start with a nasogastric tube. When to move to a gastrostomy:
 
-Post-stroke seizures affect **10%** over 9 to 10 years (5-year cumulative incidence 11.5%). Among seizures, 39% occur within 24 hours, 57% within 1 week, and 88% within 1 year. Risk is driven by cortical location, hemorrhage, severity, and younger age. Routine prophylaxis is discouraged; driving requires ≥6 months seizure-free with neurologist and electroencephalography (EEG) review.
+- **Hazzard:** after a trial of up to **2 to 3 weeks**, with intensive speech therapy.
+- **Stroke Rehabilitation Handbook:** not before **4 weeks**. It is needed when severe dysphagia is expected to last more than 6 weeks.
 
-**Central post-stroke pain** responds to tricyclics, gabapentin, and lamotrigine first-line. Pregabalin improved sleep and anxiety in trials, though not primary pain. Post-stroke fatigue affects 30% to 74% of survivors and responds poorly to antidepressants.
+**Clots.** Prevent deep vein thrombosis (DVT) with subcutaneous heparin or pneumatic compression boots, and then with walking as soon as possible.
 
-#### Post-stroke depression and community reintegration (Ch. 7)
+- **Graduated compression stockings do not prevent DVT**, and they cause skin breaks and blisters.
+- **Intermittent pneumatic compression works** in immobile patients, but it causes skin breaks too.
 
-Post-stroke depression affects **23% to 40%** of survivors and 39% to 52% of caregivers. Unassisted clinician detection has only 33% to 48% accuracy, so routine formal screening is essential. Pharmacotherapy includes selective serotonin reuptake inhibitors (citalopram, escitalopram), nortriptyline, and faster-acting methylphenidate.
+If he needs help to sit, stand or walk, avoid high-intensity mobilization in the first 24 hours<span class="study-source-link"> (NICE, 2019)</span>.
 
-**Poststroke depression screening tools and positive cutoffs**
+### How far he will recover
 
-| Depression screening tool | Positive cutoff |
-| --- | --- |
-| Geriatric Depression Scale (GDS 30) | ≥11 (normal 0–10; 11–20 mild; 21–30 moderate to severe; handbook prints ">11") |
-| Patient Health Questionnaire-9 (PHQ-9) | ≥10 (standard major-depression cutoff). Stroke handbook prints ">10" (sensitivity 80%, specificity 73% at 6–8 weeks post-stroke) |
-| Hospital Anxiety and Depression Scale (HADS) | 8/9 or 10/11 |
-| Stroke Aphasic Depression Questionnaire (SAD-Q, aphasia) | >15 |
-| Aphasic Depression Rating Scale (ADRS, aphasia) | >9 |
+Specialized **stroke units** reduce mortality, dependency, institutionalization, and length of stay. A mobile stroke team does not give the same benefit.
 
-**How to read poststroke depression screening cutoffs**
+The severity of the stroke at the start predicts the outcome.
 
-- **Verbal patients:** positive **GDS**, **PHQ**, or **HADS** screens (cutoffs in table above) signal probable post-stroke depression.
-- **Aphasic patients:** use **SAD-Q >15** or **ADRS >9**; formal screening is mandatory because unassisted clinician detection has only 33%–48% accuracy.
+**What the Functional Independence Measure (FIM) predicts**
 
-Strong social support predicts 65% higher Barthel scores in severe stroke. Conversely, poor family functioning explains 28% of rehospitalization variance. Under 50% return to work, leisure drops up to 80%, and driving concerns require formal on-road assessment.
+| FIM in the first 5 to 7 days | The stroke | What to expect |
+|---|---|---|
+| Above 80 | Mild, with few deficits | Limited gains, because he starts near the top. |
+| 40 to 80 | Moderate: conscious, with a significant hemiparesis | Marked gains, more in a stroke rehabilitation unit than on a general ward. **85%** are discharged to the community. |
+| Below 40 | Severe: unconscious at onset with severe paresis, or other serious illness | Slower improvement. Independence is unlikely unless he is young. |
 
-### VasCog-2-WSO Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia (2025; not from Hazzard)
+Among patients with severe admission arm paresis, 14% recover completely and 30% partially.
 
-#### Terminology, Step 1 severity criteria, and the six cognitive domains
+Falls affect **25% to 39%** of patients during rehabilitation and 73% within 6 months of discharge.
 
-**Vascular dementia (VaD)** accounts for 15% to 20% of dementias, and cerebrovascular disease contributes to up to 75%. A 3-round Delphi panel (49–54 experts, ≥75% consensus) endorsed by the World Stroke Organization (WSO) created VasCog-2-WSO. It defines vascular cognitive impairment and dementia (VCID) as vascular mild cognitive impairment (vaMCI), VaD, or Preclinical/At-Risk VCID.
+### Which treatment helps
 
-**Step 1** grades decline across six Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) domains. These domains are:
+Three recovery trials showed oral **fluoxetine** did not improve function and increased fractures. So do not give it routinely, unless he has a mood disorder.
+
+**In neglect**, train the patient to move his eyes toward the neglected side and to scan it<span class="study-source-link"> (AHA/ASA, 2026)</span>. Neglect may respond to computer visual scanning and to virtual reality.
+
+**Other treatments, by problem**
+
+| The problem | May help | Probably does not help |
+|---|---|---|
+| Walking | Practicing walking itself.<br>Functional electrical stimulation, virtual reality or an ankle-foot orthosis.<br>Walking to a rhythm.<br>A single-point cane for speed and endurance, a quad cane for balance.<br>Trunk training, mainly for balance. | A treadmill with body-weight support was no better than a walking program at home. |
+| Weak arm | Constraint-induced movement therapy in the chronic phase. | Splints.<br>Very intensive constraint therapy soon after the stroke gave less gain at 90 days. |
+| Spastic arm | Botulinum toxin A for 2 to 4 months, without reliably improving daily activities. | Splints. |
+| Painful shoulder | Active therapy, or electrical stimulation into the muscle.<br>Botulinum toxin, only in higher doses. | Static stretching. |
+| Neglect | Prisms that shift the view to the right by 10 degrees or more. Their long-term effect is unclear. | Galvanic vestibular stimulation or dopaminergic drugs.<br>Eye patches or hemispatial glasses, though they may help daily activities. |
+| Aphasia | Training the people who talk with him.<br>Constraint-induced aphasia therapy, for repetition and writing.<br>Inhibitory repetitive transcranial magnetic stimulation, or memantine. | Piracetam, bromocriptine or levodopa. |
+| Apraxia | Strategy or gesture training, for daily activities. | None listed |
+
+### Memory and thinking
+
+As many as **two-thirds** of patients have cognitive impairment, mainly of attention, executive function and processing speed. Of these, 16% to 20% improve, mostly in the first 3 months.
+
+Dementia affects 10% pre-stroke, **10%** after a first stroke, and over 33% after recurrent stroke. With dementia, mortality is 2 to 6 times higher.
+
+### Central poststroke pain
+
+Think of **central poststroke pain** when a patient has burning pain, with tingling or numbness, on the side that lost sensation. Light touch, cold or movement can make it worse. The lesion is most often in the thalamus.
+
+Swelling, a change in skin color or temperature, sweating and a stiff joint point instead to complex regional pain syndrome<span class="study-source-link"> (Canadian stroke rehabilitation guideline, 2025)</span>.
+
+**Exam:** The first-line drugs are a tricyclic antidepressant, gabapentin or lamotrigine.
+
+**Now:** Duloxetine, lamotrigine or amitriptyline come first. Pregabalin or gabapentin may be considered as the second line<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+
+In older adults **nortriptyline** is often preferred, because of the side effects of amitriptyline.
+
+Most patients do not respond well to treatment. In one trial pregabalin improved sleep and anxiety, not pain.
+
+### Fatigue and depression
+
+**Fatigue** affects 30% to 74% of patients. Antidepressants may not help it.
+
+**Depression** affects 23% to 40% of patients. Escitalopram, citalopram and nortriptyline may help, but nortriptyline has many side effects.
+
+A positive screen needs a clinical assessment.
+
+### Caregivers, work and driving
+
+Outpatient or community rehabilitation, when needed, should be available within 48 hours of discharge from an acute hospital, or 72 hours after inpatient rehabilitation.
+
+Extra therapy given with the caregiver's help improves function. Strong social support predicts 65% higher Barthel scores in severe stroke.
+
+**Ask about the caregiver's mood.** In studies of self-selected caregivers 39% to 52% were depressed.
+
+Fewer than half return to work.
+
+**Driving.** He does not drive for **at least one month** after a stroke. After a TIA he waits for a medical assessment. These are Canadian rules.
+
+Assess cognition, insight, judgment and visual fields, ideally with an occupational therapist. A patient at high risk needs an on-road test with a professional instructor.
+
+<p class="section-sources">Sources: <a href="?chapter=62#p969">Hazzard pp. 969–970</a>, <a href="?chapter=62#p975">p. 975</a>, <a href="?chapter=62#p978">pp. 978–979</a>; Stroke Rehabilitation Clinician Handbook 2020, Chs. 2–7; NICE guideline NG128 (stroke, 2019, rec 1.7.3); AHA/ASA stroke rehabilitation guideline (Richards et al., 2026); Canadian stroke rehabilitation guideline, 2025; Ham's 8e, pp. 623–624</p>
+
+## Vascular cognitive impairment: the VasCog-2 criteria
+
+The exam takes vascular dementia from the VasCog-2-WSO criteria<span class="study-source-link"> (JAMA Neurology, 2025)</span>, which are not in Hazzard. Ask in this order:
+
+1. **How severe is it?**
+2. **Is it vascular?** The clinical picture **and** the imaging must both fit.
+3. **Is another disease there?**
+
+Vascular mild cognitive impairment and vascular dementia together are vascular cognitive impairment and dementia (VCID).
+
+### Mild impairment or dementia
+
+Both levels need a concern about decline (patient, informant or doctor) and a deficit on objective testing in at least one of these DSM-5 domains:
 
 - Attention and processing speed
 - Executive function
@@ -541,55 +700,77 @@ Strong social support predicts 65% higher Barthel scores in severe stroke. Conve
 - Perceptual-motor function
 - Social cognition
 
-**Vascular MCI vs dementia Step 1 criteria**
+**Which level is it**
 
-| Category | Step 1 objective deficit and functional criteria |
-| --- | --- |
-| **Vascular MCI (vaMCI)** | Concern plus modest deficit in ≥1 domain (**1–2 standard deviations** below norms, 3rd–16th percentile); instrumental ADLs preserved |
-| **Vascular dementia (VaD)** | Concern plus clear deficit in ≥1 domain (**≥2 standard deviations** below norms, <3rd percentile); cognitive deficits alone impair at least instrumental ADLs |
+| The patient | The level | Typical test result, below the norm |
+|---|---|---|
+| Manages tasks such as money and medicines alone, perhaps with more effort | **Mild cognitive impairment** | **1 to 2 standard deviations** (3rd to 16th percentile) |
+| Needs help at least with such tasks, because of his thinking and not a physical deficit | **Dementia** | At least **2 standard deviations** (below the 3rd percentile) |
 
-**How to read VasCog-2-WSO Step 1 severity criteria**
+When formal testing is not available, a clinical evaluation with valid screening tests can replace it.
 
-- **vaMCI vs VaD split:** **vaMCI** = concern + **1–2 standard deviations (SD)** deficit (3rd–16th percentile) in ≥1 of 6 domains with **instrumental ADLs (IADLs) preserved**; **VaD** = **≥2 SD** deficit (<3rd percentile) where cognitive deficits alone **impair at least IADLs**.
-- **Next required step:** Step 1 grades severity only — you must still satisfy **Step 2** (clinical + neuroimaging) to confirm a predominantly vascular etiology.
+### A vascular cause
 
-#### Step 2 predominantly vascular etiology: clinical and neuroimaging criteria
+The clinical picture must be one of these two:
 
-**Step 2** establishes a predominantly vascular etiology. It requires meeting both Criterion A (clinical) and Criterion B (neuroimaging).
+- **After a stroke.** The decline begins abruptly, is related in time to at least one stroke, and lasts **beyond 3 months** after it.
+- **No stroke or TIA in the history.** The decline begins gradually and progresses slowly. It is typically worst in **attention and processing speed, executive function**, or both.
 
-**Vascular cognitive impairment Step 2 stroke and imaging criteria**
+Without a documented stroke, focal signs without other cause, such as hemiparesis, or a silent infarct or hemorrhage on imaging also count.
 
-| Step 2 criterion | Requirements |
-| --- | --- |
-| **A.1 (Stroke-related)** | Abrupt cognitive decline linked to ≥1 stroke persisting **>3 months** (with stroke history or focal signs; covert lesions count) |
-| **A.2 (Subcortical / non-stroke)** | Gradual decline predominantly in **attention/processing speed** or **executive function**; memory shows retrieval rather than storage failure |
-| **B (Neuroimaging; ≥1 of 4)** | Multiple or strategic/extensive infarcts;<br>**≥2 non-brainstem lacunes** (1 if strategic or with extensive white matter hyperintensities [WMH]);<br>**Fazekas 2–3** confluent white matter hyperintensities (periventricular 3 or deep 2–3);<br>or **≥2 hemorrhages** (or 1 large, lobar, or strategic) |
+Memory trouble, if present, is typically in learning or retrieval. In Alzheimer disease it is in storage.
 
-**How to read VasCog-2-WSO Step 2 etiology criteria**
+**At least one of these, on MRI (preferred) or CT**
 
-- **AND rule:** establishing predominantly vascular etiology requires **both** a clinical pattern (**A.1** abrupt post-stroke decline persisting **>3 months**, OR **A.2** gradual subcortical attention/executive slowing with retrieval memory deficit) **AND** neuroimaging (**B**, ≥1 of 4).
-- **Imaging thresholds (Criterion B):** multiple/strategic infarcts, **≥2 non-brainstem lacunes** (1 if strategic/extensive WMH), **Fazekas 2–3** confluent WMH, or **≥2 hemorrhages** (or 1 large/lobar/strategic).
-- **2025 exam traps:** gait/urinary symptoms were dropped as nonspecific, **major depression no longer excludes VCID**, and microbleeds or CAA features alone do not satisfy Criterion B.
+| The scan shows | What is enough |
+|---|---|
+| Infarcts | Several.<br>One may be enough if extensive or in a strategic place, such as the thalamus. |
+| Lacunes | **Two or more outside the brainstem**.<br>One may be enough in a strategic place, or together with extensive white matter hyperintensities. |
+| White matter hyperintensities | Extensive and confluent, which may correspond to a **Fazekas score of 2 or 3**.<br>By region: 3 around the ventricles, or 2 or 3 in the deep white matter. |
+| Intracerebral hemorrhages | Two or more.<br>One may be enough if it is large, lobar or in another strategic place. |
 
-Compared with VasCog-1, gait disturbance and urinary frequency were removed as diagnostic criteria because both are too nonspecific. **Major depression** is no longer an exclusion criterion because depression and VCID frequently overlap. Microbleeds, cortical superficial siderosis, and Boston 2.0 CAA features alone are insufficient without Criterion B. The panel also advised against novel MRI, blood, or retinal biomarkers for VCID diagnosis.
+Microbleeds, cortical superficial siderosis and signs of cerebral amyloid angiopathy (Boston criteria 2.0) are not enough alone.
 
-#### Alternative or concomitant etiologies, biomarkers, mixed dementia, and certainty levels
+**Exam:** Attention problems with several lacunes were credited as vascular dementia, although the question gave no functional history. A single lacune with preserved daily function was a wrong choice.
 
-**Criterion C** flags alternative or mixed etiologies. Watch for these four features:
+**Gait disturbance and urinary frequency** left the criteria because they are too nonspecific. **Major depression** no longer excludes the diagnosis, because the symptoms overlap.
 
-- Insidious Alzheimer-like onset without focal lesions
-- Early movement disorder suggesting dementia with Lewy bodies
-- Absent vascular lesions
-- Positive neurodegenerative biomarkers
+### Mixed dementia and other causes
 
-AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phosphorylated tau-181 (p-tau181), and p-tau217. Amyloid positron emission tomography (PET) and autosomal dominant mutations also qualify. **Apolipoprotein E (APOE) ε4 homozygosity** counts, whereas one ε4 allele alone is insufficient. Dopamine transporter imaging or CSF α-synuclein seed amplification supports dementia with Lewy bodies.
+Vascular dementia makes up 15% to 20% of dementias, but vascular disease may contribute in up to 75%.
 
-**Mixed or multifactorial VCID** meets criteria for both VCID and a concomitant disorder while naming the primary etiology. Concomitant disorders include AD, dementia with Lewy bodies, tumor, traumatic brain injury, or depression. Accepted VCID subtypes are ischemic, hemorrhagic, or mixed hemorrhagic-ischemic.
+**Signs of another or added cause**
 
-**Probable VCID** pairs clinical criteria with neuroimaging or genetic cerebrovascular disease (such as CADASIL or COL4A1-related disorders). Possible VCID lacks imaging or genetic confirmation. Preclinical or At-Risk VCID captures covert Criterion B lesions without cognitive concern, mild cognitive impairment, or dementia to guide prevention.
+| The patient has | Think of |
+|---|---|
+| An insidious onset as in Alzheimer disease, without matching vascular lesions or events | Alzheimer disease |
+| An early and prominent movement disorder, such as rigidity, or recurrent visual hallucinations | Dementia with Lewy bodies.<br>Markers include dopamine transporter imaging and α-synuclein seed amplification in cerebrospinal fluid. |
+| No or minimal vascular lesions on CT or MRI | A nonvascular cause |
 
-<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard p. 970</a>, <a href="?chapter=62#p974">pp. 974–979</a>; NICE guideline NG128 (stroke, 2019, rec 1.7.3); NICE guideline NG89 (VTE prophylaxis, 2018, recs 1.4.2–1.4.3)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975">Asked 10x · 2026, 2025, 2024, 2023, 2022</a></p>
+Any of these may support Alzheimer disease, alone or in addition:
+
+- the amyloid-beta 42:40 ratio (Aβ42:40) or **phosphorylated tau** (p-tau181 or p-tau217) in cerebrospinal fluid or plasma, at levels that fit brain amyloid
+- amyloid on positron emission tomography (PET)
+- an Alzheimer mutation, or **two copies** of apolipoprotein E (APOE) ε4
+
+The dementia is **mixed** when the patient meets the criteria for VCID and for a neurodegenerative disease. A brain tumor, traumatic brain injury or depression can also contribute. State the clinically dominant cause.
+
+**Exam:** A man with cognitive decline and new focal signs had four lacunes, a positive tau in the cerebrospinal fluid and APOE4 carrier status. The answer was **mixed dementia, vascular and Alzheimer**, and not vascular dementia alone.
+
+The exam counted these markers as the Alzheimer part. The article is stricter: phosphorylated tau, or two copies of ε4.
+
+### Probable, possible or at risk
+
+- **Probable VCID:** imaging or a genetic disorder supports the clinical criteria. Examples are cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL) and COL4A1-related disorders.
+- **Possible VCID:** the clinical criteria are met, but imaging or genetic evidence is not available.
+- **Preclinical or at-risk VCID:** an incidental scan finding meets the imaging criterion, without cognitive impairment or concern. The label serves prevention and research.
+
+The subtype is ischemic, hemorrhagic or mixed hemorrhagic-ischemic.
+
+The criteria were agreed by 49 to 54 experts (75% threshold) and endorsed by the World Stroke Organization. They advise against novel imaging, blood or retinal markers for the vascular part.
+
+<p class="section-sources">Sources: Revised diagnostic criteria for vascular cognitive impairment and dementia, the VasCog-2-WSO criteria, <em>JAMA Neurology</em>, 2025, pp. 1103–1109; Hazzard p. 984</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6">Asked 2x · 2026</a></p>
 
 ## Book quirks
 
@@ -605,16 +786,16 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | Alteplase: window and dose | Within 4.5 hours of onset, for a disabling stroke.<br>0.9 mg/kg, at most 90 mg: 10% as a bolus, the rest over 1 hour.<br>Now tenecteplase 0.25 mg/kg, at most 25 mg, as a single bolus is an equal choice. | <span class="study-source-link"><a href="?chapter=62#p967">p. 967</a>, <a href="?chapter=62#p954">p. 954</a></span> |
 | Mechanical thrombectomy | **Harrison:** early treatment within 6 hours for eligible anterior circulation occlusions.<br>**Hazzard:** early trials included patients up to 8 hours.<br>**Imaging selection:** DAWN 6 to 24 hours and DEFUSE 3 6 to 16 hours from last known well. | <span class="study-source-link"><a href="?chapter=62#p968">p. 968</a>, <a href="?chapter=62#p969">p. 969</a></span> |
 | Blood pressure in ischemic stroke | After thrombolysis, keep it below 180/105 mmHg for at least 24 hours.<br>Without reperfusion, allow up to 220 mmHg systolic for the first 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=62#p969">p. 969</a>, <a href="?chapter=62#p970">p. 970</a></span> |
-| Blood pressure in a brain hemorrhage | Lower the systolic pressure to about 140 mmHg. From above 220, aim for 140 to 160.<br>Now the target is 130 to 140 mmHg. | <span class="study-source-link"><a href="?chapter=62#p977">p. 977</a></span> |
+| Blood pressure in a brain hemorrhage | From a presenting systolic pressure of 150 to 220 mmHg, lowering it to 140 mmHg is likely safe. From above 220, aim for 140 to 160.<br>Now the target is 130 to 140 mmHg. | <span class="study-source-link"><a href="?chapter=62#p977">p. 977</a></span> |
 | ABCD² score after a transient ischemic attack (TIA) | 4 or more: elevated risk of another stroke.<br>1 point each: age over 60, pressure over 140/90, diabetes, speech trouble alone, 10 to 59 minutes. In the original score 60 years and 140/90 already count.<br>2 points each: weak on one side, 60 minutes or more. | <span class="exam-chip">2022</span> |
 | Carotid surgery after a stroke | Best within 2 weeks of a small stroke. After a large stroke, wait.<br>The benefit is high at 70% to 99% stenosis, modest at 50% to 69%.<br>At 50% to 69%: no surgery if life expectancy is under 5 years. | <span class="study-source-link"><a href="?chapter=62#p972">p. 972</a></span> · <span class="exam-chip">2023</span> |
 | Carotid stenosis that sends emboli | Usually above 70%. An ulcerated plaque may send them at 50% to 70%. | <span class="exam-chip">2021</span> |
 | After a subarachnoid hemorrhage (SAH) | Rebleeding is most frequent in the first 72 hours.<br>Vasospasm usually develops on days 4 to 14.<br>Hydrocephalus comes in the first day or two, or days to weeks later. | <span class="exam-chip">2023</span> |
 | Nimodipine | After a subarachnoid hemorrhage, 60 mg by mouth every 4 hours.<br>It reduces delayed ischemia and mortality. | <span class="study-source-link"><a href="?chapter=62#p978">p. 978</a></span> |
-| Size of a brain hemorrhage | Cerebellar, larger than 3 cm and getting worse: evacuate early.<br>Supratentorial, larger than 5 cm: poor prognosis. | <span class="study-source-link"><a href="?chapter=62#p976">p. 976</a>, <a href="?chapter=62#p977">p. 977</a></span> |
-| Lacunes that prove vascular disease | Two or more outside the brainstem.<br>One is enough in a strategic place, or with extensive white matter hyperintensities. | <span class="exam-chip">2026</span> |
+| Size of a brain hemorrhage | Cerebellar, larger than 3 cm, with worsening, brainstem compression or hydrocephalus: evacuate early.<br>Supratentorial, larger than 5 cm: poor prognosis. | <span class="study-source-link"><a href="?chapter=62#p976">p. 976</a>, <a href="?chapter=62#p977">p. 977</a></span> |
+| Lacunes that count as imaging evidence of vascular disease | Two or more outside the brainstem.<br>One may be enough in a strategic place, or with extensive white matter hyperintensities. | <span class="exam-chip">2026</span> |
 | Seizures in the first day | In the first 24 hours they are more common after a hemorrhagic than after an ischemic stroke. | <span class="exam-chip">2024</span> |
-| New epilepsy after age 65 | About 50% comes from cerebrovascular disease. | <span class="exam-chip">2024</span> |
+| New epilepsy after age 65 | Cerebrovascular disease may account for about 50%. | <span class="exam-chip">2024</span> |
 | Low platelets with a second stroke | Persistent thrombocytopenia with recurrent stroke should prompt testing for antiphospholipid syndrome. | <span class="exam-chip">2026</span> |
 | Anterior cerebral artery | The opposite leg is weak, more than the arm.<br>It makes up under 3% of strokes. | <span class="exam-chip">2023</span> |
 | Aspirin after a stroke or TIA | 50 to 325 mg/day, unless the stroke came from the heart. | <span class="study-source-link"><a href="?chapter=62#p970">p. 970</a></span> |
@@ -674,15 +855,6 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 - **Age-related presentation patterns:** Older adults frequently present with severe anterior-circulation strokes (high NIHSS), largely reflecting higher cardioembolic prevalence. Posterior circulation strokes are more elusive—maintain high suspicion with sudden vertigo, dizziness, imbalance, dysphagia, or oculomotor abnormalities.
 
-**Stroke syndromes by vascular territory**
-
-| Territory | Key clinical features |
-| --- | --- |
-| **Middle cerebral artery (MCA)** | **Gaze deviation** (printed as "contralateral" in Ham's Table 56.1; Hazzard and Ham's own case note gaze prefers the injured hemisphere),<br>**contralateral homonymous hemianopia**, contralateral face/arm/leg hemiparesis (arm > leg),<br>**left-hemisphere aphasia**, **right-hemisphere dyspraxia** and hemineglect |
-| **Anterior cerebral artery (ACA)** | Cognitive changes (confusion, disorientation, memory loss), abulia or apathy, euphoria or disinhibition, contralateral hemiparesis (leg > arm), impaired bladder control |
-| **Posterior circulation (PCA, basilar, vertebral)** | Dizziness and vertigo, nausea and vomiting, diplopia/nystagmus/dysconjugate gaze, dysarthria/dysphagia/hoarseness, limb and truncal ataxia, crossed face-and-body signs, altered consciousness, amnesia, and behavioral changes |
-| **Lacunar syndromes** | Pure sensory stroke, pure motor stroke, sensorimotor stroke, dysarthria–clumsy hand syndrome, ataxic hemiparesis |
-
 <p class="section-sources">Sources: Ham's 8e, p. 617</p>
 
 ### Evaluation and reperfusion
@@ -695,26 +867,6 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 - **Emergency workflow, NIHSS, and labs:** Guidelines target **brain imaging within 20 minutes** and complete evaluation and treatment within **60 minutes** of ER arrival—every untreated minute loses ~**1.9 million neurons**, 14 billion synapses, and 12 km of myelinated fibers. **Only finger-stick glucose** is required before IV alteplase (plus **INR** in warfarin users); CBC, electrolytes, renal function, troponins, and MRI must not delay treatment. The **NIHSS** (11 items, 0–42 points, 6–7 minutes) is weighted toward dominant-hemisphere strokes and **underestimates posterior-circulation severity**.
 - **Cerebral microhemorrhages:** Prevalence is **4.7%–6.4%** in healthy adults (~age 60) and up to **56%** in hypertension; in older adults they associate with CAA. An individual-patient-data meta-analysis linked microhemorrhages independently to post-thrombolysis ICH and worse 3- and 6-month outcomes, with highest risk when **>10 microhemorrhages** appear on pretreatment MRI.
-
-**Eligibility criteria and contraindications for IV alteplase in acute ischemic stroke**
-
-| Category | Criterion or cutoff |
-| --- | --- |
-| **Eligibility (0–3 h)** | Age ≥18 years with acute ischemic stroke symptoms;<br>severe symptoms are not a contraindication;<br>treat mild but *disabling* symptoms |
-| **Eligibility (0–4.5 h)** | Age ≥18 years with acute ischemic stroke symptoms and no 3–4.5-hour contraindications |
-| **Contraindication — severity/time** | Mild nondisabling symptoms (**NIHSS <5**) or last known well **>3 or >4.5 hours** |
-| **Contraindication — CT findings** | Intracranial hemorrhage or extensive cerebral infarction on CT |
-| **Contraindication — recent neuro events** | Prior ischemic stroke, head trauma, or intracranial/spinal surgery within **3 months** |
-| **Contraindication — hemorrhage history** | Any prior history of intracranial hemorrhage or current symptoms of subarachnoid hemorrhage |
-| **Contraindication — GI bleeding** | GI malignancy or recent hemorrhage within **21 days** |
-| **Contraindication — coagulopathy** | Platelets **<100,000/mm³**, **INR >1.7**, **aPTT >40 s**, or **PT >15 s** |
-| **Contraindication — LMWH** | Treatment-dose low-molecular-weight heparin within the last **24 hours** |
-| **Contraindication — DOACs** | Direct thrombin or factor Xa inhibitor (may consider alteplase if appropriate tests—aPTT, INR, platelets, ecarin clotting time, direct factor Xa activity—are normal, or no dose for **>48 hours**) |
-| **Contraindication — other** | Infective endocarditis, aortic arch dissection, or intra-axial intracranial neoplasm |
-| **3–4.5-h consideration — age >80** | IV alteplase can be as effective as in younger patients |
-| **3–4.5-h consideration — prior stroke + DM** | IV alteplase may be a reasonable option |
-| **3–4.5-h consideration — warfarin** | With **INR ≤1.7**, IV alteplase appears safe and may be beneficial |
-| **3–4.5-h consideration — NIHSS >25** | Benefit of IV alteplase in very severe stroke (**NIHSS >25**) is uncertain |
 
 - **Extended-window thrombolysis and tenecteplase (TNK):** Although ECASS III excluded patients **>80 years**, prior stroke plus diabetes, and warfarin users regardless of INR, observational data show no excess ICH or worse outcomes in patients >80 treated at 3–4.5 h (consider case-by-case). <br><br>Beyond 4.5 h, **TRISP** observational data showed similar sICH and mortality vs standard window; **TRACE-III** (imaging-selected TNK at 4.5–24 h) reduced disability with similar survival despite higher sICH, whereas **TIMELESS** (4.5–24 h) found similar outcomes without excess ICH. Interpret **WAKE-UP** cautiously given higher hemorrhagic complications and smaller gains than historical controls. <br><br>In a 5-RCT meta-analysis, single-bolus **TNK 0.25 mg/kg** yielded better clinical outcomes and fewer symptomatic hemorrhages than alteplase; in a pooled analysis of **age >80 with LVO**, **TNK 0.25 mg/kg** improved 90-day mRS and lowered mortality vs TNK 0.4 mg/kg and alteplase 0.9 mg/kg.
 - **Thrombectomy in the oldest old and large-core infarcts:** IV thrombolysis alone recanalizes only **13%–50%** of terminal ICA or M1 occlusions. In a **HERMES** subanalysis of adults **>85 years**, thrombectomy reduced mortality and improved 3-month function vs untreated peers. A 6-RCT meta-analysis confirmed thrombectomy efficacy within **6 hours** for large-core terminal ICA or M1 occlusions with **ASPECTS 3–5**.
@@ -758,7 +910,6 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | --- | --- | --- |
 | **Single antiplatelet options** | Aspirin **50–325 mg/day** or clopidogrel; aspirin–dipyridamole limited by side effects | Lists aspirin **50–100 mg/day**, clopidogrel **75 mg/day**, or aspirin–extended-release dipyridamole **25/200 mg twice daily** as monotherapy options |
 
-- **Blood pressure control:** AHA/ASA guidelines recommend initiating antihypertensive therapy after stroke/TIA at **≥130/80 mm Hg** (resuming prior treatment a few days post-stroke) to a reasonable target of **<130/80 mm Hg**, supported by recent trial/meta-analysis data—while closely monitoring older adults for **orthostatic hypotension, falls, and acute kidney injury**.
 - **Antiplatelet timing nuance (INSPIRES):** Across CHANCE and POINT, DAPT started within 12–24 h reduced recurrence by **28%–33%** (do not extend beyond **3 months**). The **INSPIRES** trial (21-day DAPT vs aspirin started within **72 hours** in atherosclerotic stroke) showed DAPT benefit is **most pronounced during week 1** and diminishes over subsequent weeks.
 - **Statins in frail older adults:** When starting a moderate-intensity statin due to side-effect or polypharmacy concerns, consider **uptitrating to high-intensity within 3 months** if tolerated. In frail older adults with **life expectancy <5 years**, stroke-prevention benefit is uncertain and calls for shared decision-making. **Fibrates and diet** alone do not significantly reduce stroke incidence.
 - **AF alternatives, LAA occlusion, bridging, and falls:** For AF patients unable to take oral anticoagulants, guidelines advise **aspirin 325 mg/day** (or aspirin plus clopidogrel), although **ACTIVE W** stopped early because warfarin was clearly superior with *lower* bleeding than aspirin plus clopidogrel. <br><br>**Left atrial appendage (LAA) occlusion** (**Watchman** and **Amplatzer Amulet**) matched warfarin for stroke, systemic embolism, and cardiovascular death in a PROTECT AF/PREVAIL meta-analysis (with less non-periprocedural bleeding), and **Amulet IDE** showed noninferiority of Amulet vs Watchman. <br><br>For temporary anticoagulation interruption in high-risk AF (**CHADS₂ 5–6**, stroke/TIA within **3 months**, or **rheumatic valve disease**), subcutaneous **LMWH bridging** is reasonable. Despite fall-related subdural/ICH risk, Ham's recommends **continuing oral anticoagulation in most older AF patients at risk of falling** after individualized risk-benefit review.
