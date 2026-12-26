@@ -367,6 +367,16 @@ window.HazzardMCQ = (() => {
       return Object.keys(times).length?JSON.stringify({...log,times}):raw;
     }catch{return raw;}
   }
+  // Older rows have minute precision. Preserve their tie-breaker. New
+  // rows also record the offset within the minute after any Today prefix.
+  function attemptOrder(a,b){
+    if(a[0]!==b[0])return a[0]-b[0];
+    const within=e=>{
+      const suffix=e[3].slice(e[3].lastIndexOf(':')+1);
+      return /^[0-9a-z]{10}$/.test(suffix)?parseInt(suffix.slice(0,4),36):-1;
+    };
+    return within(a)-within(b)||a[3].localeCompare(b[3]);
+  }
   function mergeLog(a,b){
     const maps=new Map();
     for(const source of [b,a])for(const [id,entries] of Object.entries(source.items)){
@@ -389,7 +399,7 @@ window.HazzardMCQ = (() => {
         events.set(e[3],merged);
       }
     }
-    return {version:1,items:Object.fromEntries([...maps].sort(([a],[b])=>a.localeCompare(b)).map(([id,m])=>[id,[...m.values()].sort((a,b)=>a[0]-b[0]||a[3].localeCompare(b[3]))]))};
+    return {version:1,items:Object.fromEntries([...maps].sort(([a],[b])=>a.localeCompare(b)).map(([id,m])=>[id,[...m.values()].sort(attemptOrder)]))};
   }
   function attemptCode(at){
     // Keep retries within one minute in their actual order.
@@ -434,10 +444,14 @@ window.HazzardMCQ = (() => {
     for(const {id,entry} of Array.isArray(action)?action:[action])(incoming.items[id]||=[]).push(entry);
     // A normal tap adds one attempt to one question. Reuse the validated
     // log and replace only that list. Imports and full papers still merge.
-    const entry=!Array.isArray(action)&&action.entry,items=value.items;
-    const previous=entry&&items[action.id],last=previous?.at(-1);
-    const ordered=!last||last[0]<entry[0]||last[0]===entry[0]&&last[3]<entry[3];
-    const next=entry&&ordered&&!previous?.some(e=>e[3]===entry[3])?
+    if(Array.isArray(action)){
+      HazzardStorage.setItem(LOG_KEY,JSON.stringify(mergeLog(value,incoming)));
+      return;
+    }
+    const {entry}=action,{items}=value;
+    const previous=items[action.id],last=previous?.at(-1);
+    const ordered=!last||attemptOrder(last,entry)<0;
+    const next=ordered&&!previous?.some(e=>e[3]===entry[3])?
       {...value,items:{...items,[action.id]:[...(previous||[]),entry]}}:mergeLog(value,incoming);
     HazzardStorage.setItem(LOG_KEY,JSON.stringify(next));
   }
@@ -1396,9 +1410,12 @@ window.HazzardMCQ = (() => {
   }
   let todayCatalog,todayProgressStamp,todayProgressValue;
   function publishTodayProgress(items=todayCatalog){
+    return HazzardStorage.withGradeLog(()=>publishDay(items));
+  }
+  function publishDay(items){
     if(!items)return null;
     const keys=[CURSORS_KEY,KEY,LOG_KEY,BAD_KEY,SETTINGS_KEY,HazzardReview.KEY];
-    const stamp=[HazzardReview.day(),window.HazzardPlan?.examDate(),...keys.map(key=>localStorage.getItem(key))];
+    const stamp=[HazzardReview.day(),window.HazzardPlan?.examDate(),...keys.map(HazzardStorage.storedValue)];
     if(items!==todayCatalog||!todayProgressStamp||stamp.some((value,i)=>value!==todayProgressStamp[i])){
       // Every surface uses the device's run and the current grades, independent of its history entry.
       const session=todaySession(null,stamp[0]),batch=dailyReviewBatch(items,session);

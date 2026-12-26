@@ -221,11 +221,22 @@ self.HazzardHealth = (() => {
       cursor.continue();
     };
   }
+  // A handled error is sometimes also sent to the console. It is still
+  // one failure. A later operation with the same cause is a new occurrence.
+  const reported=new WeakSet();
   async function error(source,e,extra={}){
+    if(e&&typeof e==='object'){
+      if(source.startsWith('console ')&&reported.has(e))return;
+      reported.add(e);queueMicrotask(()=>reported.delete(e));
+    }
     const message=typeof e?.message==='string'?e.message:'';
     const reason=reasons.find(code=>message.startsWith(code));
     const row=cleanError({at:now(),source,message,type:errorType(e),version:self.HazzardRelease?.version,online:navigator.onLine,
       hidden:self.document?.hidden,...current(),reason,frames:frames(e?.stack),...extra});
+    if(!row.frames?.length&&!row.line){
+      const local=frames(new Error().stack).filter(f=>!f.path.endsWith('/reader-health.js'));
+      if(local.length){row.frames=local;row.frameSource='handler';}
+    }
     self.HazzardDebug?.failure?.(row.type);
     await storage(row);
     const log=write('errors',store=>recordFailure(store,row));

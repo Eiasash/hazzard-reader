@@ -2187,7 +2187,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});
       }
       grading=true;
-      HazzardStorage.withWriteLock(gradeChoice)
+      HazzardStorage.withWriteLock(()=>HazzardStorage.withGradeLog(gradeChoice))
         .catch(()=>refuse(HazzardHealth.trouble.saveAnswer))
         .finally(()=>{grading=false;});
     });

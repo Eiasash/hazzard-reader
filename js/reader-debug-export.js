@@ -238,12 +238,11 @@
     for(const [seconds,count] of entries(histogram).sort((a,b)=>Number(a[0])-Number(b[0]))){
       seen+=count;
       if(first===null&&seen>=n/2)first=Number(seconds);
-      if(seen>n/2)return (first+Number(seconds))/2;
+      if(seen>n/2)return tenth((first+Number(seconds))/2);
     }
     return null;
   }
   // Use the same current wording, eligibility and last grade as Progress.
-  // The screen itself needs chapter titles only. Read the catalogue on export.
   // Read the protected log only on demand. Question and event identities stay
   // in the notebook. What leaves this function is a count by topic or time.
   function attempts(m,index,today){
@@ -387,10 +386,10 @@
       markedChapters:entries(book).filter(([,c])=>c.marks).sort(order('marks')).slice(0,10).map(([id,c])=>[label(id),c.marks]),
       markedSections:sections('marks'),persistent};
   }
-  function period({today,days,known},length,index){
+  function period({today,days},length,index){
     const minutesByDay={},stop=Date.parse(today);
     for(let offset=length-1;offset>=0;offset--)minutesByDay[new Date(stop-offset*86400000).toISOString().slice(0,10)]=null;
-    const time={},controls={},quick={},wait={},left={},miss={},questions={},explanations={},duration={};
+    const time={},controls={},wait={},left={},miss={},questions={},explanations={},duration={};
     let answers=0,sittings=0,seconds=0;
     const observed=[],opened=new Set(),read=new Set();
     let checks=0,unknownSittings=0;const untilReadingSec={},tapsToStudy={};
@@ -398,14 +397,14 @@
       if(!Object.hasOwn(minutesByDay,row.d))continue;
       observed.push(row);
       for(const [name,s] of entries(row.s)){
-        if(!['Home','Backup','Settings','Diagnostics','What’s new','Chapters','Practice','Guide'].includes(name)){add(time,name,s.t);add(quick,name,s.b);add(wait,name,s.w);}
+        if(!['Home','Backup','Settings','Diagnostics','What’s new','Chapters','Practice','Guide'].includes(name)){add(time,name,s.t);add(wait,name,s.w);}
       }
       let studied=0;
       for(const [place,r] of entries(row.r)){
         const [chapter,tab]=place.split('/');
         if(tab==='Questions'||chapter==='Medicines')continue;
         if(r.n)opened.add(chapter);
-        if(r.studied||r.read||r.studied==null&&r.t>=5)read.add(chapter);
+        if(r.studied||r.read||!r.observed&&r.t>=5)read.add(chapter);
       }
       merge(controls,row.c);
       for(const [,elapsed,n,,screen,,end,reading,delay,taps] of row.i||[]){
@@ -429,8 +428,8 @@
       firstStudy:{seconds:untilReadingSec,taps:tapsToStudy},minutesByDay,activeSec:tenth(seconds),sittings,medianSittingSec:median(duration),answers,
       answersPerSitting:sittings?tenth(answers/sittings):null,
       medianQuestionSec:median(questions),medianExplanationSec:median(explanations),
-      topScreensSec:ranked(time,10),topControls:ranked(controls,10),unusedControls:known.filter(name=>!controls[name]),
-      quickExits:ranked(quick),unfinishedSets:ranked(left),noResults:ranked(miss),waitsOver1s:ranked(wait)};
+      topScreensSec:ranked(time,10),topControls:ranked(controls,10),
+      unfinishedSets:ranked(left),noResults:ranked(miss),waitsOver1s:ranked(wait)};
   }
   const legend={
     outcomes:'Last seven study days. Repeated open misses use the full current-wording log, including removed reviews. Reading means at least 5 visible seconds. Slow means at least 30 seconds before a correct answer. Unknown means no observation. Next grade may still be pending.',
@@ -448,6 +447,9 @@
     topics:'Primary topic number. n question opens, t question seconds, e explanation seconds, right and wrong first tries. openMisses at export across all live questions, null if unavailable.',
     marks:'By ch chapter, tab, h heading, topic and c colour. add or remove highlights, words approximate, note and bookmark additions.',
     opened:'By ch chapter, type and printed title. n opens.',
+    tables:'By printed title and chapter, tab and active layout. Opens, layout choices, sideways gestures and closes before 5 seconds.',
+    sizes:'New text size by screen. A visit to a reading tab lasting 5 active seconds counts as reading.',
+    waits:'Waits longer than one second by the slowest observed resource kind or display phase.',
     x:'Search by box. n searches, miss no result, unknown outcome unavailable, hit result opened, t total seconds to open, l letters typed.',
     u:'Updates. offer offered, take accepted, back seconds to resume by count.',
     omitted:'localRows dropped for local storage limits. days and weeks left out to fit this file.'
@@ -577,10 +579,10 @@
         const report=await capture();
         // The clipboard is for a support conversation. Omit usage, the backup,
         // storage keys and the sequence of controls and screens.
-        const {schema,capturedAt,pageVersion,workers,performance}=report;
+        const {schema,capturedAt,pageVersion,performance}=report;
         const errors=Array.isArray(report.errors)?report.errors.map(({before,...entry})=>entry):[];
         const {actions,events,...timings}=performance||{};
-        const json=technicalJSON({schema,capturedAt,pageVersion,workers,performance:timings,errors});
+        const json=technicalJSON({schema,capturedAt,pageVersion,performance:timings,errors});
         pre.textContent=JSON.stringify(JSON.parse(json),null,2);
         try{await navigator.clipboard.writeText(json);status.textContent='Errors and timings copied.'}
         catch{area.hidden=false;area.value=json;area.select();status.textContent='Select and copy the errors and timings below.'}

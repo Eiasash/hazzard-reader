@@ -318,7 +318,7 @@
     addEventListener('hazzard-answers-saved',safe(({detail})=>{if(detail&&Object.hasOwn(detail,'first'))u.answer(detail.first)}));
     addEventListener('hazzard-flashcards-change',refresh);
     addEventListener('hazzard-today-progress',()=>{if(view.kind==='today'||view.kind==='quick')refresh()});
-    return {answerClock:safe(u.answerClock),trackAttempt:safe(u.trackAttempt),tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
+    return {refresh,answerClock:safe(u.answerClock),trackAttempt:safe(u.trackAttempt),tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
       note:safe(note),changed:safe(changed),bookChanges:safe(bookChanges),removed:safe(removed),bookmark:safe(bookmark),
       opened:safe(opened),media:safe(media),card:safe(card)};
   }
@@ -522,7 +522,7 @@
         visit={ms:0};
         const o=screenRow();
         inc(o,'n');
-        if(meta.read)inc(reading(),'n');
+        if(meta.read){inc(reading(),'n');inc(reading(),'observed');}
         if(from)inc(o.f||={},from);
       }
     }
@@ -802,6 +802,12 @@
     }
     function add(saved,batch,today){
       const db=saved||{days:{},omitted:0};
+      if(batch.receipt){
+        // A page that vanished before commit can return through this tab
+        // after another window has already folded its pending counters.
+        if(db.receipts?.includes(batch.receipt))return db;
+        db.receipts=[...(db.receipts||[]).slice(-31),batch.receipt];
+      }
       const get=d=>db.days[d]||={d};
       for(const r of Object.values(batch.days))merge(get(r.d),r);
       for(const {d,start,stop,i} of batch.sits){
@@ -813,7 +819,7 @@
           prior[7]=(prior[7]||0)+i[7];
           prior[1]+=i[1];prior[2]+=i[2];
           prior[3]=[...new Set([...prior[3],...i[3]])];
-          if(stop>=prev.stop)prior.splice(4,3,...i.slice(4));
+          if(stop>=prev.stop)prior.splice(4,3,...i.slice(4,7));
           prev.start=Math.min(prev.start,start);prev.stop=Math.max(prev.stop,stop);
         }else{
           (get(d).i||=[]).push(i.slice());
@@ -850,14 +856,32 @@
       for(const batch of rows)if(batch.sits)saved=add(saved,batch,cal.d);
       return saved;
     }
-    H.usage('fold',fold).catch(()=>{});
+    // WebKit may cancel an IndexedDB transaction when replacing the
+    // document. Keep a tab-local copy of just the uncommitted counts until
+    // that transaction (or its replay in this tab) completes.
+    const pendingKey='hazzard-usage-pending';
+    function forgetPending(receipt){
+      try{
+        const raw=sessionStorage.getItem(pendingKey);
+        if(!receipt||raw&&JSON.parse(raw).receipt===receipt)sessionStorage.removeItem(pendingKey);
+      }catch{}
+    }
+    let pending;
+    try{pending=JSON.parse(sessionStorage.getItem(pendingKey))}catch{forgetPending()}
+    if(pending?.receipt&&Array.isArray(pending.sits)&&pending.days){
+      H.usage('merge',rows=>add(fold(rows),pending,cal.d)).then(()=>forgetPending(pending.receipt)).catch(()=>{});
+    }else H.usage('fold',fold).catch(()=>{});
 
     function flush(){
       if(!data.sits.length&&!Object.keys(data.days).length)return;
       const batch=data;
       data=local();part=null;writeAt=at;
       if(active)H.usage('merge',rows=>add(fold(rows),batch,cal.d)).catch(()=>{});
-      else H.usage('append',batch).catch(()=>{});
+      else{
+        batch.receipt=crypto.randomUUID();
+        try{sessionStorage.setItem(pendingKey,JSON.stringify(batch));}catch{}
+        H.usage('append',batch).then(()=>forgetPending(batch.receipt)).catch(()=>{});
+      }
       if(active)start();
     }
     function activity(scroll=false){
@@ -877,7 +901,7 @@
     function resume(){
       if(document.hidden||active||!document.hasFocus())return;
       tick(true);active=true;start();channel?.postMessage('active');
-      requestAnimationFrame(()=>window.HazzardDebug?.study?.scroll());
+      requestAnimationFrame(()=>{window.HazzardDebug?.study?.refresh();window.HazzardDebug?.study?.scroll();});
     }
     addEventListener('blur',pause);
     addEventListener('focus',resume);
@@ -885,6 +909,7 @@
     addEventListener('pageshow',resume);
     document.addEventListener('visibilitychange',()=>document.hidden?hide():resume());
     function reset(){
+      forgetPending();
       attempt=arrival=returnTo=null;started=watching=false;exposure=sitting=taps=0;
       data=local();part=visit=from=null;phaseTime=depth=studyTime=0;chosen=false;searches.clear();
       at=last=writeAt=performance.now();wall=Date.now();cal=date(wall);
@@ -979,7 +1004,8 @@
     function tap(el,label,node){
       activity();if(!active)return;
       taps++;
-      if(el?.matches('a[href]')&&el.closest('.mcq-question,.sim-page')&&el.origin===location.origin&&el.search.includes('chapter=')){
+      if(el?.matches('a[href]')&&el.closest('.mcq-question,.sim-page')&&el.origin===location.origin&&
+        /^(?:H?\d{1,3}s?|laws?|articles)$/.test(new URLSearchParams(el.search).get('chapter'))){
         if(attempt)attempt.opened=true;
         arrive('answer link');arrival.pending=true;
       }else if(label==='jump to section'){arrive('Sections');arrival.pending=true;}
@@ -1005,7 +1031,7 @@
       }
     }
     function route(r){
-      waiting={r,start:r.start-tapAt<=1000?tapAt:null,logged:0};
+      waiting={r,start:r.cold?0:r.start-tapAt<=1000?tapAt:null,logged:0};
       tapAt=null;clicked=null;
     }
     function settled(r){
