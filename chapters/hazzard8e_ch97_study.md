@@ -228,7 +228,7 @@ Mild, low-risk disease without symptoms needs no treatment.
 **Zoledronic acid 5 mg IV** infused over 15 to 20 minutes is the treatment of choice. In most patients, a single dose sustains remission for 5 to 6 years, sometimes longer.
 
 - **Before:** correct a low vitamin D or calcium. **Contraindicated:** low calcium, acute kidney injury, or creatinine clearance below 35 mL/min<span class="study-source-link"> (US Reclast label, 2026)</span>. Below 35, refer to a metabolic bone specialist.
-- **After:** at least 500 mg elemental calcium twice a day for at least 10 days<span class="study-source-link"> (European Aclasta label, 2026)</span>. Paracetamol before and a few days after may reduce flu-like symptoms.
+- **After:** at least 500 mg elemental calcium twice a day for at least 10 days<span class="study-source-link"> (European Aclasta label, 2026)</span>. Acetaminophen before and a few days after may reduce flu-like symptoms.
 - **Relapse:** pain returns and ALP rises: treat again. If only ALP rises, check vitamin D first: deficiency can raise it.
 - **Teriparatide** is contraindicated in Paget disease ([Osteoporosis](?chapter=51s&focus=full)).
 

@@ -521015,12 +521015,6 @@
         }
       ]
     },
-    "study/97s/sentence/926e6357ee9462c83df6@926e6357ee9462c83df6a5cd5d7f5d3300e0274917a6b1ad1ae38cb0e6c09957": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1530",
-      "firstSix": "These symptoms are much less specific",
-      "sha256": "daffc85b71942099a2ca00e7a17d4d36966e6d8862f64bd41a7eb7a50260cf38"
-    },
     "study/97s/sentence/6cd9a855cebea1797a5e@6cd9a855cebea1797a5ea4a9fce94d99becd6616383362196319c2cfffdda45f": {
       "source": "Hazzard 8e",
       "locator": "p. 1541",
@@ -522529,26 +522523,6 @@
         }
       ]
     },
-    "study/97s/sentence/834f7781d8a3ac226993@834f7781d8a3ac2269933f5bf0b255afd8c89ba5536a5c33aef0188d58a6621d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1537",
-      "firstSix": "In older patients development or worsening",
-      "sha256": "efa2e5fdae7f1646f50c739430e710879963b486d5fd5f26ecbc945624513784",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1537",
-          "firstSix": "Some older patients with mild to",
-          "sha256": "94eb4722b365749bc7c8b6516663070ec604f79a4e1a7a936bba615fd2662f5a"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1537",
-          "firstSix": "Some patients with primary hyperparathyroidism may",
-          "sha256": "6fba91a67b3913b65cbb22410a9d9de05e74ae74ede181989231216f98027fb4"
-        }
-      ]
-    },
     "study/97s/sentence/0ac5c8299e795ea7aeee@0ac5c8299e795ea7aeee505e5bb60fa09cfc8de96230a29f220086de741fd39f": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
@@ -523532,6 +523506,26 @@
           "locator": "p. 1539",
           "firstSix": "In these patients monitoring should include",
           "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+        }
+      ]
+    },
+    "study/97s/sentence/6eb4eab8c895bb3b3789@6eb4eab8c895bb3b378928d0294207dc89db63cadc9ad3fd247ceb652dc81964": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1537",
+      "firstSix": "In older patients development or worsening",
+      "sha256": "efa2e5fdae7f1646f50c739430e710879963b486d5fd5f26ecbc945624513784",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1537",
+          "firstSix": "Some older patients with mild to",
+          "sha256": "94eb4722b365749bc7c8b6516663070ec604f79a4e1a7a936bba615fd2662f5a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1537",
+          "firstSix": "Some patients with primary hyperparathyroidism may",
+          "sha256": "6fba91a67b3913b65cbb22410a9d9de05e74ae74ede181989231216f98027fb4"
         }
       ]
     }
@@ -560163,7 +560157,7 @@
     },
     "study/97s": {
       "issue": "law-2612/s97/97s",
-      "change": "9c2d10b2d983146250d7af89b24a2774848ee5b3336fb5ca733cdaacf6128a8f"
+      "change": "63b234bc25557129ccdd086d7343bf7a28496c6777f9237af992a8c3932ad526"
     },
     "study/98s": {
       "issue": "law-2612/s98/98s",
