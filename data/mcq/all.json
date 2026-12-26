@@ -990,7 +990,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**A cholinesterase inhibitor fits suspected Alzheimer dementia. Difficulty managing medications, driving and shopping suggests loss of independence beyond mild cognitive impairment.**\n\n**A. היות ומדובר ב- MCI מומלץ טיפול במעכבי כולין אסטרז שנמצאו יעילים בעיכוב התקדמות מ- MCI למחלת אלצהיימר.** Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to dementia.\n**B. מומלץ טיפול ב Memantine, אשר מאושר לשימוש למחלת אלצהיימר בדרגה קלה-בינונית ומאט את קצב הירידה במבחן MMSE.** Memantine is indicated for moderate to severe Alzheimer disease. This presentation suggests an earlier stage.\n**C. מומלץ טיפול במעכבי כולין אסטרז בחולי אלצהיימר, שכן הוא גורם להאטה של ההחמרה הקוגניטיבית ולשיפור באיכות חיים.** A cholinesterase inhibitor is a standard symptomatic treatment once Alzheimer dementia is established.\n**D. מומלץ שילוב של מעכב כולינאסטרז ו- Memantine כיוון שהוכח כי במחלת אלצהיימר בדרגה קלה השילוב יעיל יותר מכל אחת מהתרופות בנפרד בשימור תפקוד.** Adding memantine in mild disease has no established advantage for preserving function over a single agent.\n\nTrap: A score of 24 can obscure the functional decline. Ask his wife whether he is slower at familiar tasks or actually needs help to complete them.\n\nReference · Hazzard 8e, ch. 59, pp. 907, 910–911; Harrison 22e, p. 3480.",
+    "explanation": "**Growing difficulty with shopping, driving and medicines points to dementia and not to mild cognitive impairment, and three years of decline suggest Alzheimer disease. A cholinesterase inhibitor is the mainstay and may slow the decline.**\n\n**A. היות ומדובר ב- MCI מומלץ טיפול במעכבי כולין אסטרז שנמצאו יעילים בעיכוב התקדמות מ- MCI למחלת אלצהיימר.** Mild cognitive impairment would fit if he still managed these tasks himself, only less efficiently. Even then, cholinesterase inhibitors have not been shown to delay progression to Alzheimer disease.\n**B. מומלץ טיפול ב Memantine, אשר מאושר לשימוש למחלת אלצהיימר בדרגה קלה-בינונית ומאט את קצב הירידה במבחן MMSE.** Memantine is indicated for moderate to severe Alzheimer disease. This presentation suggests an earlier stage.\n**C. מומלץ טיפול במעכבי כולין אסטרז בחולי אלצהיימר, שכן הוא גורם להאטה של ההחמרה הקוגניטיבית ולשיפור באיכות חיים.** Most patients reach a plateau or decline more slowly, without noticeable improvement. This delay may improve quality of life and reduce the burden on caregivers.\n**D. מומלץ שילוב של מעכב כולינאסטרז ו- Memantine כיוון שהוכח כי במחלת אלצהיימר בדרגה קלה השילוב יעיל יותר מכל אחת מהתרופות בנפרד בשימור תפקוד.** Even in moderate to severe disease, the combination has not been shown to be superior to either drug alone. It is common to start with a cholinesterase inhibitor in mild dementia and to add memantine when the disease becomes moderate.\n\nTrap: It is tempting to call this mild cognitive impairment because a score of 24 looks almost normal. Function decides, and he now struggles with tasks that he used to do well.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 907, 910–911; Harrison 22e, p. 3480.",
     "ref": "Hazzard 7e · p. 1007",
     "images": [],
     "topic": 6,
@@ -1008,7 +1008,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". היות ומדובר ב- MCI מומלץ טיפול במעכבי כולין אסטרז שנמצאו יעילים בעיכוב התקדמות מ- MCI למחלת אלצהיימר.** Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to dementia."
+          "body": ". היות ומדובר ב- MCI מומלץ טיפול במעכבי כולין אסטרז שנמצאו יעילים בעיכוב התקדמות מ- MCI למחלת אלצהיימר.** Mild cognitive impairment would fit if he still managed these tasks himself, only less efficiently. Even then, cholinesterase inhibitors have not been shown to delay progression to Alzheimer disease."
         }
       ],
       [
@@ -1022,20 +1022,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מומלץ טיפול במעכבי כולין אסטרז בחולי אלצהיימר, שכן הוא גורם להאטה של ההחמרה הקוגניטיבית ולשיפור באיכות חיים.** A cholinesterase inhibitor is a standard symptomatic treatment once Alzheimer dementia is established."
+          "body": ". מומלץ טיפול במעכבי כולין אסטרז בחולי אלצהיימר, שכן הוא גורם להאטה של ההחמרה הקוגניטיבית ולשיפור באיכות חיים.** Most patients reach a plateau or decline more slowly, without noticeable improvement. This delay may improve quality of life and reduce the burden on caregivers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מומלץ שילוב של מעכב כולינאסטרז ו- Memantine כיוון שהוכח כי במחלת אלצהיימר בדרגה קלה השילוב יעיל יותר מכל אחת מהתרופות בנפרד בשימור תפקוד.** Adding memantine in mild disease has no established advantage for preserving function over a single agent."
+          "body": ". מומלץ שילוב של מעכב כולינאסטרז ו- Memantine כיוון שהוכח כי במחלת אלצהיימר בדרגה קלה השילוב יעיל יותר מכל אחת מהתרופות בנפרד בשימור תפקוד.** Even in moderate to severe disease, the combination has not been shown to be superior to either drug alone. It is common to start with a cholinesterase inhibitor in mild dementia and to add memantine when the disease becomes moderate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A cholinesterase inhibitor fits suspected Alzheimer dementia. Difficulty managing medications, driving and shopping suggests loss of independence beyond mild cognitive impairment.**\n"
+        "text": "**Growing difficulty with shopping, driving and medicines points to dementia and not to mild cognitive impairment, and three years of decline suggest Alzheimer disease. A cholinesterase inhibitor is the mainstay and may slow the decline.**\n"
       },
       {
         "options": [
@@ -1058,7 +1058,7 @@
         ]
       },
       {
-        "text": "\nTrap: A score of 24 can obscure the functional decline. Ask his wife whether he is slower at familiar tasks or actually needs help to complete them.\n\nReference · Hazzard 8e, ch. 59, pp. 907, 910–911; Harrison 22e, p. 3480."
+        "text": "\nTrap: It is tempting to call this mild cognitive impairment because a score of 24 looks almost normal. Function decides, and he now struggles with tasks that he used to do well.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 907, 910–911; Harrison 22e, p. 3480."
       }
     ]
   },
@@ -1995,7 +1995,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Wheelchair dependence with substantial recent weight loss best fits the functional and nutritional criteria. The weight threshold applies specifically to tube-fed patients.**\n\n**A. זקוק לעזרה ברחצה + אירוע אחד של ASPIRATION PNEUMONIA.** Aspiration pneumonia can qualify as a complication. Help with bathing alone does not establish loss of independent walking.\n**B. אומדן MMSE פחות מ- 10 + שני אירועים של מחלת חום ב- 2 חודשים.** A low cognitive score cannot replace the required functional losses. Recurrent fever must persist despite antibiotic treatment.\n**C. מרותק לכיסא גלגלים + ירידה במשקל של יותר מ- 10% ב- 6 חודשים.** In a tube-fed patient, weight loss above 10% in six months meets the nutritional threshold. Confirm all functional losses through stage 7c as well.\n**D. מדבר 5 מילים + צלוליטיס ברגל.** Limited speech alone falls short of the walking criterion. Leg cellulitis is not among the qualifying complications.\n\nTrap: An episode of aspiration pneumonia can be important without making survival predictable. Even the full criteria discriminate six-month survival poorly.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1.",
+    "explanation": "**Two conditions must be met together: loss of independent walking (FAST stage 7c) and a listed complication in the past year. Wheelchair dependence with weight loss above 10% in 6 months supplies both.**\n\n**A. זקוק לעזרה ברחצה + אירוע אחד של ASPIRATION PNEUMONIA.** Aspiration pneumonia in the past year is a listed complication, so that condition is met. Needing help with bathing is only stage 6b, well before the loss of independent walking at stage 7c.\n**B. אומדן MMSE פחות מ- 10 + שני אירועים של מחלת חום ב- 2 חודשים.** An MMSE below 10 measures cognition and cannot replace the functional stage. Fever is a listed complication when it recurs after antibiotic treatment, which two febrile illnesses alone do not show.\n**C. מרותק לכיסא גלגלים + ירידה במשקל של יותר מ- 10% ב- 6 חודשים.** A patient bound to a wheelchair cannot walk independently, which is stage 7c. Independent dressing, bathing and toileting, continence and most speech must be lost as well. Weight loss above 10% in 6 months marks intake too small to sustain life, a threshold given for tube-fed patients.\n**D. מדבר 5 מילים + צלוליטיס ברגל.** Speech of fewer than six words a day is only stage 7a, before the loss of independent walking. Cellulitis is not a listed complication, while septicemia or multiple pressure ulcers of stage 3 or 4 would be.\n\nTrap: It is tempting to think that one grave event such as aspiration pneumonia is enough. It counts only in a patient who has already reached stage 7c and cannot walk independently.\n\nKey note: The key credits the weight loss, although the article gives that threshold for tube-fed patients and the question mentions no tube. The article also warns that these criteria do not predict survival accurately, so offer palliative care by the wish for comfort care and not by the estimate.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, The Clinical Problem and Table 1.",
     "ref": "Advanced Dementia",
     "images": [],
     "topic": 6,
@@ -2021,34 +2021,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". זקוק לעזרה ברחצה + אירוע אחד של ASPIRATION PNEUMONIA.** Aspiration pneumonia can qualify as a complication. Help with bathing alone does not establish loss of independent walking."
+          "body": ". זקוק לעזרה ברחצה + אירוע אחד של ASPIRATION PNEUMONIA.** Aspiration pneumonia in the past year is a listed complication, so that condition is met. Needing help with bathing is only stage 6b, well before the loss of independent walking at stage 7c."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אומדן MMSE פחות מ- 10 + שני אירועים של מחלת חום ב- 2 חודשים.** A low cognitive score cannot replace the required functional losses. Recurrent fever must persist despite antibiotic treatment."
+          "body": ". אומדן MMSE פחות מ- 10 + שני אירועים של מחלת חום ב- 2 חודשים.** An MMSE below 10 measures cognition and cannot replace the functional stage. Fever is a listed complication when it recurs after antibiotic treatment, which two febrile illnesses alone do not show."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מרותק לכיסא גלגלים + ירידה במשקל של יותר מ- 10% ב- 6 חודשים.** In a tube-fed patient, weight loss above 10% in six months meets the nutritional threshold. Confirm all functional losses through stage 7c as well."
+          "body": ". מרותק לכיסא גלגלים + ירידה במשקל של יותר מ- 10% ב- 6 חודשים.** A patient bound to a wheelchair cannot walk independently, which is stage 7c. Independent dressing, bathing and toileting, continence and most speech must be lost as well. Weight loss above 10% in 6 months marks intake too small to sustain life, a threshold given for tube-fed patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מדבר 5 מילים + צלוליטיס ברגל.** Limited speech alone falls short of the walking criterion. Leg cellulitis is not among the qualifying complications."
+          "body": ". מדבר 5 מילים + צלוליטיס ברגל.** Speech of fewer than six words a day is only stage 7a, before the loss of independent walking. Cellulitis is not a listed complication, while septicemia or multiple pressure ulcers of stage 3 or 4 would be."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Wheelchair dependence with substantial recent weight loss best fits the functional and nutritional criteria. The weight threshold applies specifically to tube-fed patients.**\n"
+        "text": "**Two conditions must be met together: loss of independent walking (FAST stage 7c) and a listed complication in the past year. Wheelchair dependence with weight loss above 10% in 6 months supplies both.**\n"
       },
       {
         "options": [
@@ -2071,7 +2071,7 @@
         ]
       },
       {
-        "text": "\nTrap: An episode of aspiration pneumonia can be important without making survival predictable. Even the full criteria discriminate six-month survival poorly.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1."
+        "text": "\nTrap: It is tempting to think that one grave event such as aspiration pneumonia is enough. It counts only in a patient who has already reached stage 7c and cannot walk independently.\n\nKey note: The key credits the weight loss, although the article gives that threshold for tube-fed patients and the question mentions no tube. The article also warns that these criteria do not predict survival accurately, so offer palliative care by the wish for comfort care and not by the estimate.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, The Clinical Problem and Table 1."
       }
     ]
   },
@@ -3654,7 +3654,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**His daughter describes gradually worsening cognition over the past year. This slow onset and progression support Alzheimer disease more specifically than the scan or mood symptoms.**\n\n**A. אטרופיה מוחית שנמצאה ב- CT.** Brain imaging can look nearly normal or show atrophy in Alzheimer disease. It also helps detect other causes such as a subdural hematoma.\n**B. אפקט דיכאוני.** Depression can impair concentration and memory. Treating it may improve cognition as well as mood.\n**C. הפרעה בקשב.** Poor attention can also accompany depression and could contribute to his difficulty with serial subtraction.\n**D. החמרה הדרגתית במצב הקוגניטיבי.** A decline over months to years fits the characteristic onset of Alzheimer dementia.\n\nTrap: Before diagnosing dementia from atrophy and a low test score, ask which everyday activities he can no longer manage independently.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 905–906, Table 59-1.",
+    "explanation": "**Probable Alzheimer dementia requires a slow onset over months to years and a clear history of worsening cognition. His daughter describes confusion that came on gradually over the past year, which fits.**\n\n**A. אטרופיה מוחית שנמצאה ב- CT.** Brain imaging can look nearly normal or show atrophy in Alzheimer disease, so atrophy neither proves nor excludes it. CT is done to look for another cause, such as significant cerebrovascular disease, a brain tumor, a subdural hematoma or normal pressure hydrocephalus.\n**B. אפקט דיכאוני.** Low mood is a competing explanation, because depression can impair concentration and memory. Dementia is diagnosed only when a major psychiatric disorder does not explain the symptoms. Treating depression may improve cognition as well as mood, so treat it first and then test him again.\n**C. הפרעה בקשב.** Poor attention can also accompany depression and could contribute to his difficulty with serial subtraction. The deficit most common in Alzheimer disease is in learning and recalling new information, as in his poor short-term memory.\n**D. החמרה הדרגתית במצב הקוגניטיבי.** He has worsened gradually over a year, as in Alzheimer disease. A sudden change over hours or days would point to delirium instead.\n\nTrap: Before diagnosing dementia from atrophy and a low test score, ask which everyday activities he can no longer manage independently.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 904–906, Table 59-1.",
     "ref": "Hazzard 7e · p. 993,998,999,1011",
     "images": [],
     "topic": 6,
@@ -3672,34 +3672,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אטרופיה מוחית שנמצאה ב- CT.** Brain imaging can look nearly normal or show atrophy in Alzheimer disease. It also helps detect other causes such as a subdural hematoma."
+          "body": ". אטרופיה מוחית שנמצאה ב- CT.** Brain imaging can look nearly normal or show atrophy in Alzheimer disease, so atrophy neither proves nor excludes it. CT is done to look for another cause, such as significant cerebrovascular disease, a brain tumor, a subdural hematoma or normal pressure hydrocephalus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אפקט דיכאוני.** Depression can impair concentration and memory. Treating it may improve cognition as well as mood."
+          "body": ". אפקט דיכאוני.** Low mood is a competing explanation, because depression can impair concentration and memory. Dementia is diagnosed only when a major psychiatric disorder does not explain the symptoms. Treating depression may improve cognition as well as mood, so treat it first and then test him again."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפרעה בקשב.** Poor attention can also accompany depression and could contribute to his difficulty with serial subtraction."
+          "body": ". הפרעה בקשב.** Poor attention can also accompany depression and could contribute to his difficulty with serial subtraction. The deficit most common in Alzheimer disease is in learning and recalling new information, as in his poor short-term memory."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". החמרה הדרגתית במצב הקוגניטיבי.** A decline over months to years fits the characteristic onset of Alzheimer dementia."
+          "body": ". החמרה הדרגתית במצב הקוגניטיבי.** He has worsened gradually over a year, as in Alzheimer disease. A sudden change over hours or days would point to delirium instead."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**His daughter describes gradually worsening cognition over the past year. This slow onset and progression support Alzheimer disease more specifically than the scan or mood symptoms.**\n"
+        "text": "**Probable Alzheimer dementia requires a slow onset over months to years and a clear history of worsening cognition. His daughter describes confusion that came on gradually over the past year, which fits.**\n"
       },
       {
         "options": [
@@ -3722,7 +3722,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before diagnosing dementia from atrophy and a low test score, ask which everyday activities he can no longer manage independently.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 905–906, Table 59-1."
+        "text": "\nTrap: Before diagnosing dementia from atrophy and a low test score, ask which everyday activities he can no longer manage independently.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 904–906, Table 59-1."
       }
     ]
   },
@@ -7310,7 +7310,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**More than three vascular risk factors predicted faster cognitive decline in Alzheimer disease. The association was particularly evident in carriers of the apolipoprotein E ε4 variant.**\n\n**A. קיום 3 גורמי סיכון קרדיוו-ווסקולרים מעלה קצב הידרדרות קוגניטיבית בחולי אלצהיימר רק באלה ללא המוטציה APOE ε4.** The association was not significant in noncarriers, contrary to the proposed restriction to this group.\n**B. קיום גורמי סיכון קרדיוו-ווסקולרים מעלה קצב הידרדרות קוגניטיבית בחולי אלצהיימר ויותר בנשאי המוטציה APOE ε4.** Among carriers, decline was faster with more than three factors than with none.\n**C. ההשפעה של גורמי סיכון קרדיוו-ווסקולרים על קצב ההידרדרות קוגניטיבית חולי אלצהיימר ניכרת רק אחרי 3 שנות מעקב.** The study measured change over three years. It did not show that the association began only afterward.\n**D. בחולים עם 3 גורמי סיכון קרדיוו-ווסקולרים ערכי ה- MMSE ירדו ב- 3 שנים ב- 13-15 נקודות.** The estimated difference in cognitive change was much smaller than the suggested double-digit loss.\n\nTrap: Read the group boundary carefully. A patient with exactly three factors was in the lower-burden comparison group.\n\nReference · Lee et al., J Am Geriatr Soc 2020, Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, abstract, Tables 2 and 3, PDF pp. 1, 2, 5, 6.",
+    "explanation": "**More than three vascular risk factors predicted faster cognitive decline in Alzheimer disease. The association was particularly evident in carriers of the apolipoprotein E ε4 variant.**\n\n**A. קיום 3 גורמי סיכון קרדיוו-ווסקולרים מעלה קצב הידרדרות קוגניטיבית בחולי אלצהיימר רק באלה ללא המוטציה APOE ε4.** It is the reverse. The faster decline was significant in ε4 carriers, and noncarriers showed no significant association.\n**B. קיום גורמי סיכון קרדיוו-ווסקולרים מעלה קצב הידרדרות קוגניטיבית בחולי אלצהיימר ויותר בנשאי המוטציה APOE ε4.** Among carriers, decline was faster with more than three factors than with none.\n**C. ההשפעה של גורמי סיכון קרדיוו-ווסקולרים על קצב ההידרדרות קוגניטיבית חולי אלצהיימר ניכרת רק אחרי 3 שנות מעקב.** Three years was the length of the follow-up, not the time until the effect appeared. Patients with more than three factors already had lower MMSE scores than the others at the second yearly visit.\n**D. בחולים עם 3 גורמי סיכון קרדיוו-ווסקולרים ערכי ה- MMSE ירדו ב- 3 שנים ב- 13-15 נקודות.** Patients with exactly three factors lost only a few MMSE points in 3 years. The cohort's mean starting score was 18.7, so losing 13 to 15 points would have left only about 4 to 6. After adjustment, exactly three factors did not differ significantly from none (0.36 points), whereas more than three did (1.16 points).\n\nTrap: It is tempting to take three risk factors as the threshold, because two of the choices name that number. On the MMSE, decline was significantly faster only with more than three.\n\nReference · Lee et al., J Am Geriatr Soc 2020, Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, abstract, Figure 2, Tables 2 and 3, PDF pp. 1–6.",
     "ref": "Summative Effects of Vascular Risk Factors",
     "images": [],
     "topic": 6,
@@ -7327,7 +7327,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". קיום 3 גורמי סיכון קרדיוו-ווסקולרים מעלה קצב הידרדרות קוגניטיבית בחולי אלצהיימר רק באלה ללא המוטציה APOE ε4.** The association was not significant in noncarriers, contrary to the proposed restriction to this group."
+          "body": ". קיום 3 גורמי סיכון קרדיוו-ווסקולרים מעלה קצב הידרדרות קוגניטיבית בחולי אלצהיימר רק באלה ללא המוטציה APOE ε4.** It is the reverse. The faster decline was significant in ε4 carriers, and noncarriers showed no significant association."
         }
       ],
       [
@@ -7341,14 +7341,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ההשפעה של גורמי סיכון קרדיוו-ווסקולרים על קצב ההידרדרות קוגניטיבית חולי אלצהיימר ניכרת רק אחרי 3 שנות מעקב.** The study measured change over three years. It did not show that the association began only afterward."
+          "body": ". ההשפעה של גורמי סיכון קרדיוו-ווסקולרים על קצב ההידרדרות קוגניטיבית חולי אלצהיימר ניכרת רק אחרי 3 שנות מעקב.** Three years was the length of the follow-up, not the time until the effect appeared. Patients with more than three factors already had lower MMSE scores than the others at the second yearly visit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בחולים עם 3 גורמי סיכון קרדיוו-ווסקולרים ערכי ה- MMSE ירדו ב- 3 שנים ב- 13-15 נקודות.** The estimated difference in cognitive change was much smaller than the suggested double-digit loss."
+          "body": ". בחולים עם 3 גורמי סיכון קרדיוו-ווסקולרים ערכי ה- MMSE ירדו ב- 3 שנים ב- 13-15 נקודות.** Patients with exactly three factors lost only a few MMSE points in 3 years. The cohort's mean starting score was 18.7, so losing 13 to 15 points would have left only about 4 to 6. After adjustment, exactly three factors did not differ significantly from none (0.36 points), whereas more than three did (1.16 points)."
         }
       ]
     ],
@@ -7377,7 +7377,7 @@
         ]
       },
       {
-        "text": "\nTrap: Read the group boundary carefully. A patient with exactly three factors was in the lower-burden comparison group.\n\nReference · Lee et al., J Am Geriatr Soc 2020, Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, abstract, Tables 2 and 3, PDF pp. 1, 2, 5, 6."
+        "text": "\nTrap: It is tempting to take three risk factors as the threshold, because two of the choices name that number. On the MMSE, decline was significantly faster only with more than three.\n\nReference · Lee et al., J Am Geriatr Soc 2020, Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, abstract, Figure 2, Tables 2 and 3, PDF pp. 1–6."
       }
     ]
   },
@@ -7662,7 +7662,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Donepezil is the leading suspect. The prolonged pause on his tracing fits a cholinesterase inhibitor causing bradycardia and syncope.**\n\n**A. RAMIPRIL (TRITACE).** Ramipril can lower blood pressure enough to cause symptoms, but would not readily explain the pause.\n**B. LERCANIDIPINE ( VASODIP).** Lercanidipine acts mainly on blood vessels and is less likely to suppress cardiac conduction.\n**C. MEMANTIN ( MEMOX).** Memantine can be used when bradycardia prevents a patient from tolerating a cholinesterase inhibitor.\n**D. DONEPEZIL ( MEMORIT).** Recurrent syncope with a documented pause warrants reviewing whether to stop donepezil.\n\nTrap: Before blaming lercanidipine, check which calcium channel blocker he takes. Verapamil and diltiazem are the members especially associated with slow conduction.\n\nReference · Hazzard 8e, ch. 59, p. 911; Hazzard 8e, pp. 1180, 1226; Harrison 22e, pp. 2101, 2143; NHS Specialist Pharmacy Service, Managing peripheral oedema caused by calcium channel blockers, Lercanidipine and lacidipine.",
+    "explanation": "**Donepezil is the leading suspect. The prolonged pause on his tracing fits a cholinesterase inhibitor causing bradycardia and syncope.**\n\n**A. RAMIPRIL (TRITACE).** Ramipril can lower blood pressure enough to cause symptoms, but would not readily explain the pause.\n**B. LERCANIDIPINE ( VASODIP).** Lercanidipine acts mainly on blood vessels and is less likely to suppress cardiac conduction.\n**C. MEMANTIN ( MEMOX).** Memantine can be used when bradycardia prevents a patient from tolerating a cholinesterase inhibitor.\n**D. DONEPEZIL ( MEMORIT).** Through the vagus, donepezil may cause bradycardia or heart block, also in a patient without known conduction disease. Recurrent syncope with pauses on the Holter is a reason to stop donepezil.\n\nTrap: It is tempting to blame lercanidipine, because heart block is a known risk of calcium channel blockers. That risk belongs mainly to verapamil and diltiazem, which act on the heart more than lercanidipine does.\n\nReference · Hazzard 8e, ch. 59, p. 911; Hazzard 8e, pp. 1180, 1226; Harrison 22e, pp. 2101, 2143; Aricept (donepezil) label, 2021, section 5.2.",
     "ref": "Hazzard 7e · p. 1008-1010 · Table 66-6",
     "images": [
       "data/mcq/images/b0d6385e35d82f9b3b46.png"
@@ -7703,7 +7703,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". DONEPEZIL ( MEMORIT).** Recurrent syncope with a documented pause warrants reviewing whether to stop donepezil."
+          "body": ". DONEPEZIL ( MEMORIT).** Through the vagus, donepezil may cause bradycardia or heart block, also in a patient without known conduction disease. Recurrent syncope with pauses on the Holter is a reason to stop donepezil."
         }
       ]
     ],
@@ -7732,7 +7732,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before blaming lercanidipine, check which calcium channel blocker he takes. Verapamil and diltiazem are the members especially associated with slow conduction.\n\nReference · Hazzard 8e, ch. 59, p. 911; Hazzard 8e, pp. 1180, 1226; Harrison 22e, pp. 2101, 2143; NHS Specialist Pharmacy Service, Managing peripheral oedema caused by calcium channel blockers, Lercanidipine and lacidipine."
+        "text": "\nTrap: It is tempting to blame lercanidipine, because heart block is a known risk of calcium channel blockers. That risk belongs mainly to verapamil and diltiazem, which act on the heart more than lercanidipine does.\n\nReference · Hazzard 8e, ch. 59, p. 911; Hazzard 8e, pp. 1180, 1226; Harrison 22e, pp. 2101, 2143; Aricept (donepezil) label, 2021, section 5.2."
       }
     ]
   },
@@ -9610,7 +9610,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Memantine can slow cognitive decline in moderate to severe Alzheimer disease. Studies also report better outcomes in daily activities and behavior.**\n\n**א. יעיל לטיפול במחלת אלצהיימר קלה-בינונית.** Evidence for starting memantine in mild disease is insufficient. The established indication begins at the moderate stage.\n**ב. הוכח כמשפר ADL.** In moderate-to-severe Alzheimer disease, studies support that memantine is well tolerated and leads to better outcomes on measures of cognition, activities of daily living, and behavior.\n**ג. משפר תפקודי למידה וזיכרון כאשר ניתן במינונים גבוהים.** High concentrations can interfere with learning and memory mechanisms. Findings at lower concentrations in animal models do not justify high-dose treatment.\n**ד. יעילות הטיפול עולה במתן יחד עם מעכבי כולין אסטרז.** Adding memantine to a cholinesterase inhibitor has not consistently improved cognition, function or behavior over either drug alone.\n\nTrap: A better outcome than a comparison group can mean slower deterioration. It need not mean the patient has regained lost abilities.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Improvement in measures of daily function has been reported in moderate to severe disease.\n\nReference · Hazzard 8e, Ch. 59, p. 911.",
+    "explanation": "**Memantine may slow cognitive decline in moderate to severe Alzheimer disease. Studies also report better outcomes in daily activities and behavior.**\n\n**א. יעיל לטיפול במחלת אלצהיימר קלה-בינונית.** Evidence for starting memantine in mild disease is insufficient. The established indication begins at the moderate stage.\n**ב. הוכח כמשפר ADL.** In moderate-to-severe Alzheimer disease, studies support that memantine is well tolerated and leads to better outcomes on measures of cognition, activities of daily living, and behavior.\n**ג. משפר תפקודי למידה וזיכרון כאשר ניתן במינונים גבוהים.** The effect goes the other way. High concentrations can inhibit the mechanisms of learning and memory, while lower concentrations can preserve or enhance memory in animal models of Alzheimer disease.\n**ד. יעילות הטיפול עולה במתן יחד עם מעכבי כולין אסטרז.** In moderate to severe Alzheimer disease, memantine with a cholinesterase inhibitor has not been shown to be superior to either drug alone for cognition, function or behavior. It is still common to add memantine when the disease reaches the moderate stage.\n\nTrap: It is tempting to promise the family that memory will improve. Memantine works to delay the progression of symptoms and not to improve cognition significantly.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Of the four statements, the evidence supports only the benefit in daily activities, and that in moderate to severe disease. It does not support use in mild disease, high doses or superiority of the combination.\n\nReference · Hazzard 8e, Ch. 59, p. 911; Harrison 22e, ch. 442, p. 3480.",
     "ref": "Hazzard 7e · p. 1006-1007",
     "images": [],
     "topic": 6,
@@ -9645,20 +9645,20 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". משפר תפקודי למידה וזיכרון כאשר ניתן במינונים גבוהים.** High concentrations can interfere with learning and memory mechanisms. Findings at lower concentrations in animal models do not justify high-dose treatment."
+          "body": ". משפר תפקודי למידה וזיכרון כאשר ניתן במינונים גבוהים.** The effect goes the other way. High concentrations can inhibit the mechanisms of learning and memory, while lower concentrations can preserve or enhance memory in animal models of Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". יעילות הטיפול עולה במתן יחד עם מעכבי כולין אסטרז.** Adding memantine to a cholinesterase inhibitor has not consistently improved cognition, function or behavior over either drug alone."
+          "body": ". יעילות הטיפול עולה במתן יחד עם מעכבי כולין אסטרז.** In moderate to severe Alzheimer disease, memantine with a cholinesterase inhibitor has not been shown to be superior to either drug alone for cognition, function or behavior. It is still common to add memantine when the disease reaches the moderate stage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Memantine can slow cognitive decline in moderate to severe Alzheimer disease. Studies also report better outcomes in daily activities and behavior.**\n"
+        "text": "**Memantine may slow cognitive decline in moderate to severe Alzheimer disease. Studies also report better outcomes in daily activities and behavior.**\n"
       },
       {
         "options": [
@@ -9681,7 +9681,7 @@
         ]
       },
       {
-        "text": "\nTrap: A better outcome than a comparison group can mean slower deterioration. It need not mean the patient has regained lost abilities.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Improvement in measures of daily function has been reported in moderate to severe disease.\n\nReference · Hazzard 8e, Ch. 59, p. 911."
+        "text": "\nTrap: It is tempting to promise the family that memory will improve. Memantine works to delay the progression of symptoms and not to improve cognition significantly.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Of the four statements, the evidence supports only the benefit in daily activities, and that in moderate to severe disease. It does not support use in mild disease, high doses or superiority of the combination.\n\nReference · Hazzard 8e, Ch. 59, p. 911; Harrison 22e, ch. 442, p. 3480."
       }
     ]
   },
@@ -9887,7 +9887,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Encourage exercise and changes to his daily routine. He still shops independently despite needing more time, which fits mild cognitive impairment.**\n\n**A. מעכבי אצטיל כולין אסטרז.** Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to Alzheimer disease.\n**B. MEMANTINE.** Memantine is used in moderate to severe Alzheimer disease. It has no established benefit at his current stage.\n**C. נוגדי דיכאון.** Assess mood because depression can impair concentration. The history does not establish a depressive illness to treat.\n**D. פעילות גופנית ושינוי הרגלי חיים.** Help him choose physical activity and mentally engaging tasks that use his preserved abilities.\n\nTrap: Ask what has changed about his shopping. Taking longer and needing someone else to take over are different levels of impairment.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 905, 907, 911, 915–916; Harrison 22e, ch. 442, p. 3480.",
+    "explanation": "**He still shops and drives on his own, only more slowly, which is mild cognitive impairment. At this stage exercise and mental activity are advised, while cholinesterase inhibitors and memantine have no proven benefit.**\n\n**A. מעכבי אצטיל כולין אסטרז.** Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to Alzheimer disease. They are chiefly for patients who already have dementia, which he would reach if he could no longer manage tasks such as his shopping.\n**B. MEMANTINE.** Memantine is used in moderate to severe Alzheimer disease. It has no established benefit at his current stage.\n**C. נוגדי דיכאון.** Assess mood because depression can impair concentration. The history does not establish a depressive illness to treat.\n**D. פעילות גופנית ושינוי הרגלי חיים.** Exercise and mental and social activities may bring cognitive benefits, and they are advised in cognitive impairment as well as in Alzheimer disease. Choose tasks that use the abilities he has kept, and reassess him every year for progression to dementia.\n\nTrap: It is tempting to start a cholinesterase inhibitor because his memory is getting worse and his MoCA is only 25. He is slower at his shopping but still does it himself. Losing that independence would point to dementia.\n\nCurrent practice: Lecanemab is now an option in mild cognitive impairment due to Alzheimer disease, if amyloid is confirmed and the patient does not carry two copies of APOE ε4 (European Medicines Agency, 2026).\n\nReference · Hazzard 8e, ch. 59, pp. 896, 905, 907, 911, 915–916; Harrison 22e, ch. 442, p. 3480; European Medicines Agency, Leqembi (lecanemab) product information, 2026, section 4.1, PDF p. 2.",
     "ref": "Hazzard 7e · p. 918 · Table 66-1,66-2",
     "images": [],
     "topic": 6,
@@ -9905,7 +9905,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מעכבי אצטיל כולין אסטרז.** Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to Alzheimer disease."
+          "body": ". מעכבי אצטיל כולין אסטרז.** Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to Alzheimer disease. They are chiefly for patients who already have dementia, which he would reach if he could no longer manage tasks such as his shopping."
         }
       ],
       [
@@ -9926,13 +9926,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פעילות גופנית ושינוי הרגלי חיים.** Help him choose physical activity and mentally engaging tasks that use his preserved abilities."
+          "body": ". פעילות גופנית ושינוי הרגלי חיים.** Exercise and mental and social activities may bring cognitive benefits, and they are advised in cognitive impairment as well as in Alzheimer disease. Choose tasks that use the abilities he has kept, and reassess him every year for progression to dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Encourage exercise and changes to his daily routine. He still shops independently despite needing more time, which fits mild cognitive impairment.**\n"
+        "text": "**He still shops and drives on his own, only more slowly, which is mild cognitive impairment. At this stage exercise and mental activity are advised, while cholinesterase inhibitors and memantine have no proven benefit.**\n"
       },
       {
         "options": [
@@ -9955,7 +9955,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ask what has changed about his shopping. Taking longer and needing someone else to take over are different levels of impairment.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 905, 907, 911, 915–916; Harrison 22e, ch. 442, p. 3480."
+        "text": "\nTrap: It is tempting to start a cholinesterase inhibitor because his memory is getting worse and his MoCA is only 25. He is slower at his shopping but still does it himself. Losing that independence would point to dementia.\n\nCurrent practice: Lecanemab is now an option in mild cognitive impairment due to Alzheimer disease, if amyloid is confirmed and the patient does not carry two copies of APOE ε4 (European Medicines Agency, 2026).\n\nReference · Hazzard 8e, ch. 59, pp. 896, 905, 907, 911, 915–916; Harrison 22e, ch. 442, p. 3480; European Medicines Agency, Leqembi (lecanemab) product information, 2026, section 4.1, PDF p. 2."
       }
     ]
   },
@@ -10150,7 +10150,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Recommend hearing aids for his hearing loss. Use has been associated with less cognitive decline, although an observational study cannot prove dementia prevention.**\n\n**A. שימוש במכשירי שמיעה.** In a 25-year prospective study of adults aged 65 years or older, dementia incidence was increased in those with self-reported hearing problems except in those using hearing aids. Among people with hearing difficulty, hearing aid use was associated with less decline in memory.\n**B. הרכבת משקפיים ביפוקאליים.** Uncorrected vision loss is a recognized dementia risk factor. He already wears glasses, and there is no evidence here that he needs bifocals.\n**C. העלאת מינון SIMVASTATIN ל-40 מ\"ג.** Increasing simvastatin may serve a cardiovascular goal. Trials in older people at vascular risk did not establish statins as dementia prevention.\n**D. הוספת SPIRINOLACTONE לטיפול התרופתי.** No particular class of blood pressure drugs has shown a consistent advantage for dementia prevention. Spironolactone can have a separate indication in systolic heart failure.\n\nTrap: Blood pressure control can reduce risk, so adding a cardiovascular drug is tempting. No uncontrolled pressure is given to justify that choice.\n\nCurrent practice (2024): The 2024 update of the Lancet Commission on Dementia provides new evidence on dementia prevention. It adds uncorrected vision impairment and high LDL cholesterol as risk factors for dementia. Key individual interventions include preventing and treating hearing loss as well as treating vision loss.\n\nReference · Livingston et al., Lancet Commission 2020, PDF pp. 2, 6, 9; Livingston et al., Lancet 2024;404:572–628, PDF pp. 3, 59; Hazzard 8e, p. 1181; Harrison 22e, p. 3257.",
+    "explanation": "**Recommend hearing aids for his hearing loss. Use has been associated with less cognitive decline, although an observational study cannot prove dementia prevention.**\n\n**A. שימוש במכשירי שמיעה.** In a 25-year prospective study of adults aged 65 years or older, dementia incidence was increased in those with self-reported hearing problems except in those using hearing aids. Among people with hearing difficulty, hearing aid use was associated with less decline in memory.\n**B. הרכבת משקפיים ביפוקאליים.** Uncorrected vision loss is a recognized dementia risk factor. He already wears glasses, and there is no evidence here that he needs bifocals.\n**C. העלאת מינון SIMVASTATIN ל-40 מ\"ג.** Increasing simvastatin may serve a cardiovascular goal. For dementia there is good evidence that statins given to older people at vascular risk do not prevent it.\n**D. הוספת SPIRINOLACTONE לטיפול התרופתי.** No particular class of blood pressure drugs has shown a consistent advantage for dementia prevention. Spironolactone can have a separate indication in systolic heart failure.\n\nTrap: Blood pressure control can reduce risk, so adding a cardiovascular drug is tempting. No uncontrolled pressure is given to justify that choice.\n\nCurrent practice: In 2024 the Lancet Commission still advises hearing aids for hearing loss. The first randomized trial found no overall effect on cognition at three years, but a benefit in the subgroup with more risk factors for dementia. Uncorrected vision loss and high LDL cholesterol are now risk factors too, and high LDL is treated from midlife. He already has glasses, and his LDL is not given.\n\nReference · Livingston et al., Lancet Commission 2020, PDF pp. 2, 6, 9; Livingston et al., Lancet 2024;404:572–628, PDF pp. 3, 5, 16, 59; Hazzard 8e, p. 1181; Harrison 22e, p. 3257.",
     "ref": "Dementia prevention, intervention, and care",
     "images": [],
     "topic": 6,
@@ -10191,7 +10191,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". העלאת מינון SIMVASTATIN ל-40 מ\"ג.** Increasing simvastatin may serve a cardiovascular goal. Trials in older people at vascular risk did not establish statins as dementia prevention."
+          "body": ". העלאת מינון SIMVASTATIN ל-40 מ\"ג.** Increasing simvastatin may serve a cardiovascular goal. For dementia there is good evidence that statins given to older people at vascular risk do not prevent it."
         }
       ],
       [
@@ -10227,7 +10227,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blood pressure control can reduce risk, so adding a cardiovascular drug is tempting. No uncontrolled pressure is given to justify that choice.\n\nCurrent practice (2024): The 2024 update of the Lancet Commission on Dementia provides new evidence on dementia prevention. It adds uncorrected vision impairment and high LDL cholesterol as risk factors for dementia. Key individual interventions include preventing and treating hearing loss as well as treating vision loss.\n\nReference · Livingston et al., Lancet Commission 2020, PDF pp. 2, 6, 9; Livingston et al., Lancet 2024;404:572–628, PDF pp. 3, 59; Hazzard 8e, p. 1181; Harrison 22e, p. 3257."
+        "text": "\nTrap: Blood pressure control can reduce risk, so adding a cardiovascular drug is tempting. No uncontrolled pressure is given to justify that choice.\n\nCurrent practice: In 2024 the Lancet Commission still advises hearing aids for hearing loss. The first randomized trial found no overall effect on cognition at three years, but a benefit in the subgroup with more risk factors for dementia. Uncorrected vision loss and high LDL cholesterol are now risk factors too, and high LDL is treated from midlife. He already has glasses, and his LDL is not given.\n\nReference · Livingston et al., Lancet Commission 2020, PDF pp. 2, 6, 9; Livingston et al., Lancet 2024;404:572–628, PDF pp. 3, 5, 16, 59; Hazzard 8e, p. 1181; Harrison 22e, p. 3257."
       }
     ]
   },
@@ -10433,7 +10433,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Increased irritability can be an early sign of depression in Alzheimer disease, along with altered sleep or appetite, low energy and social withdrawal.**\n\n**A. רוב חולי ה- AD סובלים גם מדיכאון.** Depressive symptoms occur in more than 30% of people with Alzheimer disease. That estimate alone does not establish that most patients develop depression.\n**B. דיכאון בחולי AD מתבטא פחות בהפרעות שינה ותיאבון.** Ask about changes in appetite and sleep. Either can be an early sign of depression in this population.\n**C. סימן מוקדם לדיכאון בחולי AD יכול להיות עליה באיריטביליות.** Increased irritability, social withdrawal, low energy, and difficulty making decisions can be early manifestations of depression that clinicians should actively assess.\n**D. סימן מוקדם לדיכאון בחולי AD הינו מחשבות אובדניות.** Ask directly about suicidal thoughts when assessing depression. Earlier clues in Alzheimer disease include irritability and withdrawal.\n\nTrap: A family may attribute a change in sleep or appetite to dementia. Ask whether irritability, fatigue or withdrawal appeared at the same time.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 901, 905.",
+    "explanation": "**Increased irritability can be an early sign of depression in Alzheimer disease, along with altered sleep or appetite, low energy and social withdrawal.**\n\n**A. רוב חולי ה- AD סובלים גם מדיכאון.** Depressive symptoms occur in more than 30% of people with Alzheimer disease. That estimate alone does not establish that most patients develop depression.\n**B. דיכאון בחולי AD מתבטא פחות בהפרעות שינה ותיאבון.** Changes in sleep and appetite are themselves among the early signs of depression in Alzheimer disease. Finding them should raise the suspicion, not lower it.\n**C. סימן מוקדם לדיכאון בחולי AD יכול להיות עליה באיריטביליות.** Patients with Alzheimer disease can also become irritable when they are confronted with a memory lapse. Suspect depression when the irritability comes with low energy, social withdrawal, difficulty making decisions or a change in sleep or appetite.\n**D. סימן מוקדם לדיכאון בחולי AD הינו מחשבות אובדניות.** Ask directly about suicidal thoughts when assessing depression. Earlier clues in Alzheimer disease include irritability and withdrawal.\n\nTrap: A family may attribute a change in sleep or appetite to dementia. Ask whether irritability, fatigue or withdrawal appeared at the same time.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 901, 905.",
     "ref": "Hazzard 7e · p. 998-999",
     "images": [],
     "topic": 6,
@@ -10458,14 +10458,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דיכאון בחולי AD מתבטא פחות בהפרעות שינה ותיאבון.** Ask about changes in appetite and sleep. Either can be an early sign of depression in this population."
+          "body": ". דיכאון בחולי AD מתבטא פחות בהפרעות שינה ותיאבון.** Changes in sleep and appetite are themselves among the early signs of depression in Alzheimer disease. Finding them should raise the suspicion, not lower it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". סימן מוקדם לדיכאון בחולי AD יכול להיות עליה באיריטביליות.** Increased irritability, social withdrawal, low energy, and difficulty making decisions can be early manifestations of depression that clinicians should actively assess."
+          "body": ". סימן מוקדם לדיכאון בחולי AD יכול להיות עליה באיריטביליות.** Patients with Alzheimer disease can also become irritable when they are confronted with a memory lapse. Suspect depression when the irritability comes with low energy, social withdrawal, difficulty making decisions or a change in sleep or appetite."
         }
       ],
       [
@@ -13408,7 +13408,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**The woman with memory loss, misplaced objects and wandering is the best candidate for a cholinesterase inhibitor. These changes suggest dementia affecting daily life.**\n\n**A. בן 72, מתלונן על ירידה בזיכרון ומצב רוח ירוד. ללא הפרעה תפקודית. MOCA 27/30.** He reports memory difficulty without loss of independence. Cholinesterase inhibitors have not prevented progression from mild cognitive impairment to dementia.\n**B. בן 85, סיעודי בתפקודו, מתגורר במחלקה סיעודית, אינו מזהה את בני המשפחה, לא ניתן לבצע אבחון קוגניטיבי פורמלי.** At this degree of dependence, review whether a cognitive medicine could still offer meaningful benefit. Starting treatment is a low priority.\n**C. בת 78, המשפחה מדווחת על ירידה בזיכרון, מאבדת חפצים, שוטטות. MMSE-23/30.** Memory loss with wandering and a score of 23 fits mild Alzheimer dementia, in which cholinesterase inhibitors slow decline.\n**D. בת 84, ברקע אפילפסיה עם פרכוס לאחרונה, זקוקה לעזרה בלבוש ורחצה. MMSE 12/30.** Her recent seizure calls for caution because cholinergic medicines may provoke generalized convulsions. The cognitive score alone cannot settle treatment safety.\n\nTrap: A lower screening score does not promise a larger treatment response. Families should expect possible stabilization or slower decline rather than recovery of lost skills.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 910–911, 913, 916, Table 59-1; Hazzard 8e, p. 931; Aricept (donepezil) FDA prescribing information (2021), section 5.7.",
+    "explanation": "**A cholinesterase inhibitor is for a patient who already has dementia, can still benefit and has no warning against it, such as a recent seizure. Only the woman who loses things and wanders meets all three.**\n\n**A. בן 72, מתלונן על ירידה בזיכרון ומצב רוח ירוד. ללא הפרעה תפקודית. MOCA 27/30.** His MoCA of 27 is normal and he functions fully, so he has no dementia to treat. Check his mood first, because older people with depression often complain of forgetfulness. Even in mild cognitive impairment these drugs have not been shown to delay progression to Alzheimer disease.\n**B. בן 85, סיעודי בתפקודו, מתגורר במחלקה סיעודית, אינו מזהה את בני המשפחה, לא ניתן לבצע אבחון קוגניטיבי פורמלי.** He depends on others for his care and no longer recognizes his family. At this stage stopping the drug is considered, so there is little reason to start it. A patient with severe disease who still takes part in self-care could be offered donepezil or the rivastigmine patch.\n**C. בת 78, המשפחה מדווחת על ירידה בזיכרון, מאבדת חפצים, שוטטות. MMSE-23/30.** Memory loss with wandering and a score of 23 fits mild Alzheimer dementia, in which cholinesterase inhibitors slow decline.\n**D. בת 84, ברקע אפילפסיה עם פרכוס לאחרונה, זקוקה לעזרה בלבוש ורחצה. MMSE 12/30.** Her epilepsy with a recent seizure calls for caution, because cholinergic drugs may provoke generalized convulsions. Without the seizures she would be a candidate too: donepezil has shown efficacy in mild, moderate and severe Alzheimer disease.\n\nTrap: It is tempting to treat the woman with 12 points first, because she needs the most help. But a lower score does not promise a larger effect: most patients only plateau or decline more slowly, which does not outweigh her recent seizure.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 905, 910–911, 913, 916, Table 59-1; Hazzard 8e, p. 931; Aricept (donepezil) FDA prescribing information (2021), sections 1 and 5.7; MoCA Cognition, MoCA Test FAQ.",
     "ref": "Hazzard 7e · p. 1006-1007",
     "images": [],
     "topic": 6,
@@ -13431,14 +13431,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בן 72, מתלונן על ירידה בזיכרון ומצב רוח ירוד. ללא הפרעה תפקודית. MOCA 27/30.** He reports memory difficulty without loss of independence. Cholinesterase inhibitors have not prevented progression from mild cognitive impairment to dementia."
+          "body": ". בן 72, מתלונן על ירידה בזיכרון ומצב רוח ירוד. ללא הפרעה תפקודית. MOCA 27/30.** His MoCA of 27 is normal and he functions fully, so he has no dementia to treat. Check his mood first, because older people with depression often complain of forgetfulness. Even in mild cognitive impairment these drugs have not been shown to delay progression to Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בן 85, סיעודי בתפקודו, מתגורר במחלקה סיעודית, אינו מזהה את בני המשפחה, לא ניתן לבצע אבחון קוגניטיבי פורמלי.** At this degree of dependence, review whether a cognitive medicine could still offer meaningful benefit. Starting treatment is a low priority."
+          "body": ". בן 85, סיעודי בתפקודו, מתגורר במחלקה סיעודית, אינו מזהה את בני המשפחה, לא ניתן לבצע אבחון קוגניטיבי פורמלי.** He depends on others for his care and no longer recognizes his family. At this stage stopping the drug is considered, so there is little reason to start it. A patient with severe disease who still takes part in self-care could be offered donepezil or the rivastigmine patch."
         }
       ],
       [
@@ -13452,13 +13452,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בת 84, ברקע אפילפסיה עם פרכוס לאחרונה, זקוקה לעזרה בלבוש ורחצה. MMSE 12/30.** Her recent seizure calls for caution because cholinergic medicines may provoke generalized convulsions. The cognitive score alone cannot settle treatment safety."
+          "body": ". בת 84, ברקע אפילפסיה עם פרכוס לאחרונה, זקוקה לעזרה בלבוש ורחצה. MMSE 12/30.** Her epilepsy with a recent seizure calls for caution, because cholinergic drugs may provoke generalized convulsions. Without the seizures she would be a candidate too: donepezil has shown efficacy in mild, moderate and severe Alzheimer disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The woman with memory loss, misplaced objects and wandering is the best candidate for a cholinesterase inhibitor. These changes suggest dementia affecting daily life.**\n"
+        "text": "**A cholinesterase inhibitor is for a patient who already has dementia, can still benefit and has no warning against it, such as a recent seizure. Only the woman who loses things and wanders meets all three.**\n"
       },
       {
         "options": [
@@ -13481,7 +13481,7 @@
         ]
       },
       {
-        "text": "\nTrap: A lower screening score does not promise a larger treatment response. Families should expect possible stabilization or slower decline rather than recovery of lost skills.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 910–911, 913, 916, Table 59-1; Hazzard 8e, p. 931; Aricept (donepezil) FDA prescribing information (2021), section 5.7."
+        "text": "\nTrap: It is tempting to treat the woman with 12 points first, because she needs the most help. But a lower score does not promise a larger effect: most patients only plateau or decline more slowly, which does not outweigh her recent seizure.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 905, 910–911, 913, 916, Table 59-1; Hazzard 8e, p. 931; Aricept (donepezil) FDA prescribing information (2021), sections 1 and 5.7; MoCA Cognition, MoCA Test FAQ."
       }
     ]
   },
@@ -13501,7 +13501,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Arrange cognitive follow-up after her delirium clears. Dementia increases susceptibility to delirium, but testing during the acute episode cannot establish her usual cognitive function.**\n\n**A. יש לקחת אנמנזה קולטרלית הקשורה לדמנציה, ובמידה ועונה לקריטריונים ניתן לאבחן דמנציה במעמד היעוץ.** Ask her family now what she could do before the fracture. Their account establishes the baseline against which to reassess her after recovery.\n**B. יש לבצע בדיקת MMSE ובמידה והיא לא תקינה ניתן לאבחן דמנציה.** A low score during delirium may reflect the acute illness. Repeat testing after recovery to assess which deficits persist.\n**C. במידה ואין אנמנזה מהמשפחה של ירידה קוגניטיבית מדובר בדליריום בלבד ואין צורך בברור נוסף.** Even without previously recognized decline, delirium can reveal an underlying neurodegenerative disorder. She still needs follow-up.\n**D. דמנציה היא גורם סיכון לדליריום. מומלץ להפנותה למרפאה ייעודית להשלמת ברור לאחר יציאתה מהדליריום.** Dementia is a risk factor for delirium, so a clinic assessment after recovery tests for it without the distortion of the acute state.\n\nTrap: The family’s concern calls for a plan, not an immediate label. Explain why the distinction becomes clearer after the acute confusion resolves.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 905–906, and ch. 58, pp. 883, 885–886.",
+    "explanation": "**Arrange cognitive follow-up after her delirium clears. Dementia increases susceptibility to delirium, but testing during the acute episode cannot establish her usual cognitive function.**\n\n**A. יש לקחת אנמנזה קולטרלית הקשורה לדמנציה, ובמידה ועונה לקריטריונים ניתן לאבחן דמנציה במעמד היעוץ.** Her family's account is worth taking now, because it shows what she could do before the fracture. It cannot prove dementia today: the deficits must not be explained by delirium, and she is delirious. The same history supports the diagnosis once the delirium has cleared.\n**B. יש לבצע בדיקת MMSE ובמידה והיא לא תקינה ניתן לאבחן דמנציה.** A low score now may come from the delirium itself, so it does not prove dementia. Signs of delirium can last for weeks to months, so repeat the test after they clear.\n**C. במידה ואין אנמנזה מהמשפחה של ירידה קוגניטיבית מדובר בדליריום בלבד ואין צורך בברור נוסף.** Even without previously recognized decline, delirium can reveal an underlying neurodegenerative disorder. She still needs follow-up.\n**D. דמנציה היא גורם סיכון לדליריום. מומלץ להפנותה למרפאה ייעודית להשלמת ברור לאחר יציאתה מהדליריום.** Dementia is a risk factor for delirium, so a clinic assessment after recovery tests for it without the distortion of the acute state.\n\nTrap: It is tempting to give the worried family an answer today when their story fits dementia. But dementia should not be diagnosed while a delirium is still resolving.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 905–906, and ch. 58, pp. 883, 885.",
     "ref": "Hazzard 7e · p. 999-1000",
     "images": [],
     "topic": 5,
@@ -13524,14 +13524,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". יש לקחת אנמנזה קולטרלית הקשורה לדמנציה, ובמידה ועונה לקריטריונים ניתן לאבחן דמנציה במעמד היעוץ.** Ask her family now what she could do before the fracture. Their account establishes the baseline against which to reassess her after recovery."
+          "body": ". יש לקחת אנמנזה קולטרלית הקשורה לדמנציה, ובמידה ועונה לקריטריונים ניתן לאבחן דמנציה במעמד היעוץ.** Her family's account is worth taking now, because it shows what she could do before the fracture. It cannot prove dementia today: the deficits must not be explained by delirium, and she is delirious. The same history supports the diagnosis once the delirium has cleared."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". יש לבצע בדיקת MMSE ובמידה והיא לא תקינה ניתן לאבחן דמנציה.** A low score during delirium may reflect the acute illness. Repeat testing after recovery to assess which deficits persist."
+          "body": ". יש לבצע בדיקת MMSE ובמידה והיא לא תקינה ניתן לאבחן דמנציה.** A low score now may come from the delirium itself, so it does not prove dementia. Signs of delirium can last for weeks to months, so repeat the test after they clear."
         }
       ],
       [
@@ -13574,7 +13574,7 @@
         ]
       },
       {
-        "text": "\nTrap: The family’s concern calls for a plan, not an immediate label. Explain why the distinction becomes clearer after the acute confusion resolves.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 905–906, and ch. 58, pp. 883, 885–886."
+        "text": "\nTrap: It is tempting to give the worried family an answer today when their story fits dementia. But dementia should not be diagnosed while a delirium is still resolving.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 905–906, and ch. 58, pp. 883, 885."
       }
     ]
   },
@@ -189412,7 +189412,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Age is the single most important and validated risk factor for Alzheimer disease, ahead of genotype, depression and past head injury.**\n\n**A. גיל.** Incidence and prevalence both rise with age, which is the single most important and validated risk factor.\n**B. דיכאון.** Depression can accompany Alzheimer disease, so an association alone does not make it the leading risk factor.\n**C. חבלת ראש בעבר.** Moderate or severe brain injury can increase risk. More severe injury carries a stronger association.\n**D. Apolipoprotein E genotype.** The risk allele is neither required for Alzheimer disease nor sufficient to predict who will develop it.\n\nTrap: The apolipoprotein E genotype is especially informative about inherited susceptibility in families with late-onset disease, whereas the question asks about overall risk.\n\nReference · Hazzard 8e, ch. 59, pp. 894–896.",
+    "explanation": "**Age is the single most important and validated risk factor for Alzheimer disease, ahead of genotype, depression and past head injury.**\n\n**A. גיל.** The incidence and the prevalence both rise with age. Amyloid plaques and neurofibrillary tangles, the hallmarks of the disease, also increase in the brains of older adults.\n**B. דיכאון.** A history of late-life depression raises the risk too, with an odds ratio of 1.65, but age ranks above it. Depression also accompanies the disease: more than 30% of patients develop it, sometimes as the first sign.\n**C. חבלת ראש בעבר.** A past injury raises the risk when it was moderate or severe, and more so the worse it was. It may also bring the disease on earlier, but it concerns only those who were injured.\n**D. Apolipoprotein E genotype.** One ε4 copy raises the risk fourfold and two copies 12-fold, and in families with late-onset disease this gene is the major determinant of risk. Yet ε4 is neither necessary nor sufficient for Alzheimer disease.\n\nTrap: It is tempting to choose the genotype because two ε4 copies raise the risk 12-fold. But many people with late-onset disease have no clear genetic predisposition, and the question asks about Alzheimer disease in general.\n\nReference · Hazzard 8e, ch. 59, pp. 894–896.",
     "ref": "Hazzard 7e · p. 992-995",
     "images": [],
     "topic": 6,
@@ -189434,28 +189434,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". גיל.** Incidence and prevalence both rise with age, which is the single most important and validated risk factor."
+          "body": ". גיל.** The incidence and the prevalence both rise with age. Amyloid plaques and neurofibrillary tangles, the hallmarks of the disease, also increase in the brains of older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דיכאון.** Depression can accompany Alzheimer disease, so an association alone does not make it the leading risk factor."
+          "body": ". דיכאון.** A history of late-life depression raises the risk too, with an odds ratio of 1.65, but age ranks above it. Depression also accompanies the disease: more than 30% of patients develop it, sometimes as the first sign."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חבלת ראש בעבר.** Moderate or severe brain injury can increase risk. More severe injury carries a stronger association."
+          "body": ". חבלת ראש בעבר.** A past injury raises the risk when it was moderate or severe, and more so the worse it was. It may also bring the disease on earlier, but it concerns only those who were injured."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Apolipoprotein E genotype.** The risk allele is neither required for Alzheimer disease nor sufficient to predict who will develop it."
+          "body": ". Apolipoprotein E genotype.** One ε4 copy raises the risk fourfold and two copies 12-fold, and in families with late-onset disease this gene is the major determinant of risk. Yet ε4 is neither necessary nor sufficient for Alzheimer disease."
         }
       ]
     ],
@@ -189484,7 +189484,7 @@
         ]
       },
       {
-        "text": "\nTrap: The apolipoprotein E genotype is especially informative about inherited susceptibility in families with late-onset disease, whereas the question asks about overall risk.\n\nReference · Hazzard 8e, ch. 59, pp. 894–896."
+        "text": "\nTrap: It is tempting to choose the genotype because two ε4 copies raise the risk 12-fold. But many people with late-onset disease have no clear genetic predisposition, and the question asks about Alzheimer disease in general.\n\nReference · Hazzard 8e, ch. 59, pp. 894–896."
       }
     ]
   },
@@ -190985,7 +190985,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**His vascular risks make chronic ischemic changes on brain imaging plausible alongside Alzheimer disease. The other credited answer reverses the expected direction of spinal fluid amyloid beta 42, which typically falls.**\n\n**A. במבחן GDS יקבל תוצאה של 11.** The Geriatric Depression Scale requires an actual assessment before assigning this patient a specific score.\n**B. בנוזל ספינלי צפויה עליה באמילויד בטא וב- TAU.** This wording received credit. In Alzheimer disease the CSF amyloid beta 42 concentration typically falls, so the proposed rise in both markers reverses the amyloid finding.\n**C. בבדיקת MRI מוח צפויים שינויים איסכמיים כרוניים.** Chronic hypertension likely produces lipohyalinosis of the small penetrating arteries within the white matter, so chronic ischemic changes are expected in this hypertensive man. The resulting periventricular white matter disease is readily seen on MRI.\n**D. EMG ידגים איטיות של גלי GAMMA.** EMG identifies lower motor neuron dysfunction, not brain rhythms such as gamma waves. Slowing of brain waves is an EEG finding, characteristic of delirium as generalized slowing of cortical background alpha activity, whereas he is fully conscious with normal attention.\n\nTrap: Before predicting a high depression score, distinguish loss of initiative from a depressed patient’s loss of interest.\n\nKey note: The key accepts ב, ג. The published key gives credit for multiple answers. Chronic ischemic changes are plausible with these vascular risk factors. In Alzheimer disease, CSF amyloid beta 42 usually falls while tau rises. The choice describing an increase in both reverses the amyloid finding.\n\nReference · Hazzard 8e, Ch. 59, pp. 905–906, 909; Ch. 102, p. 1637; Hazzard 8e, p. 880; Harrison 22e, pp. 3448, 3490; Alzheimer’s & Dementia 2017, 13, p. 280, §3.5.2; McKhann et al., 2011, §6.",
+    "explanation": "**Gradual memory loss that now disrupts his daily life fits Alzheimer disease. Expect a raised tau with a low amyloid beta 42 in spinal fluid, and chronic ischemic changes on MRI from his hypertension.**\n\n**A. במבחן GDS יקבל תוצאה של 11.** He claims to have no problem, and neither low mood nor guilt is described. A high score would fit a depressed patient who has lost interest and energy, feels guilty and complains of forgetfulness.\n**B. בנוזל ספינלי צפויה עליה באמילויד בטא וב- TAU.** Spinal fluid tau does rise in Alzheimer disease. Amyloid beta 42 does the opposite: it falls, and a low level marks amyloid deposited in the brain.\n**C. בבדיקת MRI מוח צפויים שינויים איסכמיים כרוניים.** Chronic hypertension likely produces lipohyalinosis of the small penetrating arteries within the white matter, so chronic ischemic changes are expected in this hypertensive man. The resulting periventricular white matter disease is readily seen on MRI.\n**D. EMG ידגים איטיות של גלי GAMMA.** EMG identifies lower motor neuron dysfunction, not brain rhythms such as gamma waves. Slowing of brain waves is an EEG finding, characteristic of delirium as generalized slowing of cortical background alpha activity, whereas he is fully conscious with normal attention.\n\nTrap: It is tempting to read his apathy as depression and predict a high depression score. Lack of initiative can come from the dementia itself, whereas depression takes away interest.\n\nKey note: The key accepts ב, ג. The published key gives credit for multiple answers. The MRI choice is sound, because chronic hypertension likely damages the small arteries of the white matter. The spinal fluid choice is right for tau but not for amyloid, since the criteria describe a low amyloid beta 42.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 905–906, 909; Ch. 102, p. 1637; Hazzard 8e, p. 880; Harrison 22e, pp. 3448, 3490; Alzheimer’s & Dementia 2017, 13, p. 280, §3.5.2; McKhann et al., 2011, §6.",
     "ref": "Hazzard 7e · p. 1003-1004",
     "images": [],
     "topic": 6,
@@ -191009,14 +191009,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". במבחן GDS יקבל תוצאה של 11.** The Geriatric Depression Scale requires an actual assessment before assigning this patient a specific score."
+          "body": ". במבחן GDS יקבל תוצאה של 11.** He claims to have no problem, and neither low mood nor guilt is described. A high score would fit a depressed patient who has lost interest and energy, feels guilty and complains of forgetfulness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בנוזל ספינלי צפויה עליה באמילויד בטא וב- TAU.** This wording received credit. In Alzheimer disease the CSF amyloid beta 42 concentration typically falls, so the proposed rise in both markers reverses the amyloid finding."
+          "body": ". בנוזל ספינלי צפויה עליה באמילויד בטא וב- TAU.** Spinal fluid tau does rise in Alzheimer disease. Amyloid beta 42 does the opposite: it falls, and a low level marks amyloid deposited in the brain."
         }
       ],
       [
@@ -191036,7 +191036,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**His vascular risks make chronic ischemic changes on brain imaging plausible alongside Alzheimer disease. The other credited answer reverses the expected direction of spinal fluid amyloid beta 42, which typically falls.**\n"
+        "text": "**Gradual memory loss that now disrupts his daily life fits Alzheimer disease. Expect a raised tau with a low amyloid beta 42 in spinal fluid, and chronic ischemic changes on MRI from his hypertension.**\n"
       },
       {
         "options": [
@@ -191059,7 +191059,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before predicting a high depression score, distinguish loss of initiative from a depressed patient’s loss of interest.\n\nKey note: The key accepts ב, ג. The published key gives credit for multiple answers. Chronic ischemic changes are plausible with these vascular risk factors. In Alzheimer disease, CSF amyloid beta 42 usually falls while tau rises. The choice describing an increase in both reverses the amyloid finding.\n\nReference · Hazzard 8e, Ch. 59, pp. 905–906, 909; Ch. 102, p. 1637; Hazzard 8e, p. 880; Harrison 22e, pp. 3448, 3490; Alzheimer’s & Dementia 2017, 13, p. 280, §3.5.2; McKhann et al., 2011, §6."
+        "text": "\nTrap: It is tempting to read his apathy as depression and predict a high depression score. Lack of initiative can come from the dementia itself, whereas depression takes away interest.\n\nKey note: The key accepts ב, ג. The published key gives credit for multiple answers. The MRI choice is sound, because chronic hypertension likely damages the small arteries of the white matter. The spinal fluid choice is right for tau but not for amyloid, since the criteria describe a low amyloid beta 42.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 905–906, 909; Ch. 102, p. 1637; Hazzard 8e, p. 880; Harrison 22e, pp. 3448, 3490; Alzheimer’s & Dementia 2017, 13, p. 280, §3.5.2; McKhann et al., 2011, §6."
       }
     ]
   },
@@ -199655,7 +199655,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Language can deteriorate while memory is relatively preserved early in primary progressive aphasia, a form of frontotemporal dementia.**\n\n**A. דמנציה וסקולרית – תסמינים קוגניטיביים פלוקטואטיביים עם פגיעה בקשב.** Vascular cognitive decline may occur in steps as new infarcts damage different parts of the brain.\n**B. דמנציה עם גופיפי לוי (LBD) – ירידה קוגניטיבית אקוטית בעיקר בזיכרון קצר טווח.** Lewy body dementia progresses with fluctuations in alertness and attention rather than sudden isolated memory loss.\n**C. אלצהיימר – פגיעה בזיכרון ארוך טווח וחסרים נוירולוגיים פוקליים.** Alzheimer disease begins insidiously over months to years with impaired learning and recall of recent information plus another cognitive domain, whereas acute focal neurologic signs point to cerebrovascular disease.\n**D. דמנציה פרונטו-טמפורלית (FTD) – הפרעה בשפה עם זיכרון שמור יחסית.** Frontotemporal dementia may show early prominent language abnormalities, with relative sparing of memory and visuospatial skills. When isolated language symptoms exist for at least 2 years in the initial stages of the decline, the syndrome is termed primary progressive aphasia.\n\nTrap: A sudden loss of function after a stroke differs from the recurrent fluctuations in attention typical of Lewy body disease.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 908, Tables 59-1 and 59-5, and ch. 63, pp. 983, 987, 988.",
+    "explanation": "**Language can deteriorate while memory is relatively preserved early in primary progressive aphasia, a form of frontotemporal dementia.**\n\n**A. דמנציה וסקולרית – תסמינים קוגניטיביים פלוקטואטיביים עם פגיעה בקשב.** Vascular cognitive decline may occur in steps as new infarcts damage different parts of the brain. Fluctuating cognition, attention and alertness are typical of dementia with Lewy bodies.\n**B. דמנציה עם גופיפי לוי (LBD) – ירידה קוגניטיבית אקוטית בעיקר בזיכרון קצר טווח.** Lewy body dementia progresses with fluctuations in alertness and attention rather than sudden isolated memory loss. When the decline is acute, consider delirium, a stroke or a side effect of a drug. Loss of recent memory is the most common presentation of Alzheimer disease.\n**C. אלצהיימר – פגיעה בזיכרון ארוך טווח וחסרים נוירולוגיים פוקליים.** Alzheimer disease begins insidiously over months to years with impaired learning and recall of recent information plus another cognitive domain, whereas acute focal neurologic signs point to cerebrovascular disease.\n**D. דמנציה פרונטו-טמפורלית (FTD) – הפרעה בשפה עם זיכרון שמור יחסית.** Frontotemporal dementia may show early prominent language abnormalities, with relative sparing of memory and visuospatial skills. When isolated language symptoms exist for at least 2 years in the initial stages of the decline, the syndrome is termed primary progressive aphasia.\n\nTrap: It is tempting to read the steps of vascular dementia as fluctuation. Vascular dementia typically starts suddenly and then stabilizes or worsens in steps, whereas in dementia with Lewy bodies attention and alertness go up and down.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 904, 908, Tables 59-1 and 59-5, and ch. 63, pp. 983, 987, 988.",
     "ref": "Hazzard 8e · p. 908 · Table 59-5",
     "images": [],
     "topic": 6,
@@ -199673,14 +199673,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". דמנציה וסקולרית – תסמינים קוגניטיביים פלוקטואטיביים עם פגיעה בקשב.** Vascular cognitive decline may occur in steps as new infarcts damage different parts of the brain."
+          "body": ". דמנציה וסקולרית – תסמינים קוגניטיביים פלוקטואטיביים עם פגיעה בקשב.** Vascular cognitive decline may occur in steps as new infarcts damage different parts of the brain. Fluctuating cognition, attention and alertness are typical of dementia with Lewy bodies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דמנציה עם גופיפי לוי (LBD) – ירידה קוגניטיבית אקוטית בעיקר בזיכרון קצר טווח.** Lewy body dementia progresses with fluctuations in alertness and attention rather than sudden isolated memory loss."
+          "body": ". דמנציה עם גופיפי לוי (LBD) – ירידה קוגניטיבית אקוטית בעיקר בזיכרון קצר טווח.** Lewy body dementia progresses with fluctuations in alertness and attention rather than sudden isolated memory loss. When the decline is acute, consider delirium, a stroke or a side effect of a drug. Loss of recent memory is the most common presentation of Alzheimer disease."
         }
       ],
       [
@@ -199723,7 +199723,7 @@
         ]
       },
       {
-        "text": "\nTrap: A sudden loss of function after a stroke differs from the recurrent fluctuations in attention typical of Lewy body disease.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 908, Tables 59-1 and 59-5, and ch. 63, pp. 983, 987, 988."
+        "text": "\nTrap: It is tempting to read the steps of vascular dementia as fluctuation. Vascular dementia typically starts suddenly and then stabilizes or worsens in steps, whereas in dementia with Lewy bodies attention and alertness go up and down.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 904, 908, Tables 59-1 and 59-5, and ch. 63, pp. 983, 987, 988."
       }
     ]
   },
@@ -199840,7 +199840,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Memantine is an alternative when a patient cannot tolerate cholinesterase inhibitors. Confirm moderate or severe Alzheimer disease before applying that answer to this man.**\n\n**A. טיפול ב- GINGKO BILOBA יעיל במצבו אך קיימת קונטראינדיקציה עקב טיפול בנוגדי קרישה.** Data on the effect of ginkgo on cognition are conflicting, so it cannot be called effective, though it may be considered an option in mild cognitive decline. With an anticoagulant it should be used cautiously, which falls short of a contraindication.\n**B. טיפול ב- DONEPEZIL יכול לגרום לסינוס טכיקרדיה.** Bradycardia, heart block and syncope are recognized adverse effects, so tachycardia is the wrong direction.\n**C. טיפול ב- MEMANTINE יכול להינתן לאנשים עם אי סבילות למעכבי CHOLINESTERASE.** Patients who do not tolerate cholinesterase inhibitors because of gastrointestinal effects or bradycardia may take memantine first-line.\n**D. טיפול ב-ADUCANUMAB במסגרת מחקרית הראה תופעות לוואי הדמייתיות אך ללא חשיבות קלינית.** Amyloid-related imaging abnormalities, with effusion or hemorrhage, were seen in 34% to 36% of participants receiving high-dose aducanumab. About 80% of those affected had no symptoms, but the others had headache, dizziness, visual disturbances and nausea, so the changes can matter clinically.\n\nTrap: His beta blocker makes the direction of the pulse change particularly important because donepezil may slow the heart further.\n\nKey note: The key credits memantine for intolerance without specifying a stage. Hazzard states that the approved indication is moderate to severe Alzheimer disease.\n\nReference · Hazzard 8e, ch. 24, pp. 334–335, and ch. 59, pp. 911–912.",
+    "explanation": "**In moderate to severe Alzheimer disease, memantine may be the first drug when bradycardia or gastrointestinal effects rule out a cholinesterase inhibitor. He takes a beta blocker, and donepezil may slow his heart further.**\n\n**A. טיפול ב- GINGKO BILOBA יעיל במצבו אך קיימת קונטראינדיקציה עקב טיפול בנוגדי קרישה.** Data on the effect of ginkgo on cognition are conflicting, so it cannot be called effective, though it may be considered an option in mild cognitive decline. With an anticoagulant it should be used cautiously, which falls short of a contraindication.\n**B. טיפול ב- DONEPEZIL יכול לגרום לסינוס טכיקרדיה.** Bradycardia, heart block and syncope are recognized adverse effects, so tachycardia is the wrong direction.\n**C. טיפול ב- MEMANTINE יכול להינתן לאנשים עם אי סבילות למעכבי CHOLINESTERASE.** Memantine blocks the N-methyl-D-aspartate (NMDA) receptor and is not a cholinesterase inhibitor, so intolerance of that class does not rule it out.\n**D. טיפול ב-ADUCANUMAB במסגרת מחקרית הראה תופעות לוואי הדמייתיות אך ללא חשיבות קלינית.** Amyloid-related imaging abnormalities, with effusion or hemorrhage, were seen in 34% to 36% of participants receiving high-dose aducanumab. About 80% of those affected had no symptoms, but the others had headache, dizziness, visual disturbances and nausea, so the changes can matter clinically.\n\nTrap: It is tempting to accept the ginkgo statement because the bleeding warning with an anticoagulant sounds right. Its first half already fails, because the evidence that ginkgo helps cognition is conflicting.\n\nKey note: The key credits memantine for intolerance without specifying a stage. Hazzard states that the approved indication is moderate to severe Alzheimer disease. The trials behind that indication enrolled patients with an MMSE of 14 or below, whereas his is 22.\n\nCurrent practice: Aducanumab has not been available since November 2024. The newer amyloid antibodies, lecanemab and donanemab, can cause the same imaging abnormalities. Neither may be started in a patient who takes an anticoagulant, as he does (European Medicines Agency, 2026).\n\nReference · Hazzard 8e, ch. 24, pp. 334–335, and ch. 59, pp. 911–912; Memantine tablets label, 2026, section 14; Reuben et al., JAMA Intern Med 2024, Dementia Prevention and Treatment, PDF pp. 4–5; European Medicines Agency, Leqembi (lecanemab) product information, 2026, section 4.3, PDF p. 4; European Medicines Agency, Kisunla (donanemab) product information, 2026, section 4.4, PDF p. 7.",
     "ref": "Hazzard 8e · p. 910-915",
     "images": [],
     "topic": 6,
@@ -199872,7 +199872,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב- MEMANTINE יכול להינתן לאנשים עם אי סבילות למעכבי CHOLINESTERASE.** Patients who do not tolerate cholinesterase inhibitors because of gastrointestinal effects or bradycardia may take memantine first-line."
+          "body": ". טיפול ב- MEMANTINE יכול להינתן לאנשים עם אי סבילות למעכבי CHOLINESTERASE.** Memantine blocks the N-methyl-D-aspartate (NMDA) receptor and is not a cholinesterase inhibitor, so intolerance of that class does not rule it out."
         }
       ],
       [
@@ -199885,7 +199885,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Memantine is an alternative when a patient cannot tolerate cholinesterase inhibitors. Confirm moderate or severe Alzheimer disease before applying that answer to this man.**\n"
+        "text": "**In moderate to severe Alzheimer disease, memantine may be the first drug when bradycardia or gastrointestinal effects rule out a cholinesterase inhibitor. He takes a beta blocker, and donepezil may slow his heart further.**\n"
       },
       {
         "options": [
@@ -199908,7 +199908,7 @@
         ]
       },
       {
-        "text": "\nTrap: His beta blocker makes the direction of the pulse change particularly important because donepezil may slow the heart further.\n\nKey note: The key credits memantine for intolerance without specifying a stage. Hazzard states that the approved indication is moderate to severe Alzheimer disease.\n\nReference · Hazzard 8e, ch. 24, pp. 334–335, and ch. 59, pp. 911–912."
+        "text": "\nTrap: It is tempting to accept the ginkgo statement because the bleeding warning with an anticoagulant sounds right. Its first half already fails, because the evidence that ginkgo helps cognition is conflicting.\n\nKey note: The key credits memantine for intolerance without specifying a stage. Hazzard states that the approved indication is moderate to severe Alzheimer disease. The trials behind that indication enrolled patients with an MMSE of 14 or below, whereas his is 22.\n\nCurrent practice: Aducanumab has not been available since November 2024. The newer amyloid antibodies, lecanemab and donanemab, can cause the same imaging abnormalities. Neither may be started in a patient who takes an anticoagulant, as he does (European Medicines Agency, 2026).\n\nReference · Hazzard 8e, ch. 24, pp. 334–335, and ch. 59, pp. 911–912; Memantine tablets label, 2026, section 14; Reuben et al., JAMA Intern Med 2024, Dementia Prevention and Treatment, PDF pp. 4–5; European Medicines Agency, Leqembi (lecanemab) product information, 2026, section 4.3, PDF p. 4; European Medicines Agency, Kisunla (donanemab) product information, 2026, section 4.4, PDF p. 7."
       }
     ]
   },
@@ -201875,7 +201875,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**A cholinesterase inhibitor may relieve hallucinations in Lewy body dementia. Donepezil is also indicated in severe Alzheimer disease.**\n\n**A. מטופל עם תלונות על ירידה בזיכרון, MMSE 24/30, ללא שינוי בתפקודו או באורחות חייו.** Cholinesterase inhibitors have not prevented mild cognitive impairment from progressing to Alzheimer dementia.\n**B. מטופל הסובל מ- DEMENTIA WITH LEWY BODIES, בדיקת MMSE אחרונה 10/30. כעת עם החמרת הלוצינציות ראיה טורדניות.** His worsening visual hallucinations are the target, because in dementia with Lewy bodies they often respond to boosting brain acetylcholine with cholinesterase inhibitors. Compared with Alzheimer disease, patients with dementia with Lewy bodies tend to have a robust response to these drugs.\n**C. מטופל עם דמנציה על רקע מחלת אלצהיימר, MMSE 8/30.** The rivastigmine transdermal patch (Exelon) is approved across mild, moderate, and severe Alzheimer disease, so an MMSE score of 8 of 30 does not preclude therapy.\n**D. מטופל עם FRONTOTEMPORAL DEMENTIA, בדיקת MMSE 22/30, כעת עם החמרה בדיסאינהיביציות.** Cholinesterase inhibitors have no theoretical basis in frontotemporal dementia, so worsening disinhibition is not a reason to start them. SSRIs may be beneficial for its behavioral symptoms, including carbohydrate craving and compulsions.\n\nTrap: A low memory test score alone is insufficient, so in a person who remains independent, first establish whether dementia is present.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Cholinesterase inhibitors can ease hallucinations in Lewy body dementia. Severe Alzheimer disease is also compatible with donepezil treatment.\n\nReference · Hazzard 8e, ch. 59, pp. 907, 911–913, Table 59-7, and ch. 63, pp. 983, 991. Hazzard 8e, p. 984.",
+    "explanation": "**A cholinesterase inhibitor may relieve hallucinations in Lewy body dementia. Donepezil is also indicated in severe Alzheimer disease.**\n\n**A. מטופל עם תלונות על ירידה בזיכרון, MMSE 24/30, ללא שינוי בתפקודו או באורחות חייו.** His daily function has not changed, so this is at most mild cognitive impairment and not dementia. Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to Alzheimer disease. They become an option once he can no longer keep his usual function and dementia is diagnosed.\n**B. מטופל הסובל מ- DEMENTIA WITH LEWY BODIES, בדיקת MMSE אחרונה 10/30. כעת עם החמרת הלוצינציות ראיה טורדניות.** His worsening visual hallucinations are the target, because in dementia with Lewy bodies they often respond to boosting brain acetylcholine with cholinesterase inhibitors. Compared with Alzheimer disease, patients with dementia with Lewy bodies tend to have a robust response to these drugs.\n**C. מטופל עם דמנציה על רקע מחלת אלצהיימר, MMSE 8/30.** The rivastigmine transdermal patch (Exelon) is approved across mild, moderate, and severe Alzheimer disease, so an MMSE score of 8 of 30 does not preclude therapy.\n**D. מטופל עם FRONTOTEMPORAL DEMENTIA, בדיקת MMSE 22/30, כעת עם החמרה בדיסאינהיביציות.** In frontotemporal dementia cholinesterase inhibitors have no theoretical basis and can aggravate agitation, so worsening disinhibition is not a reason to start one. SSRIs may be beneficial for its behavioral symptoms, including carbohydrate craving and compulsions.\n\nTrap: It is tempting to let the MMSE score decide who gets a cholinesterase inhibitor. With unchanged daily function a score of 24 does not establish dementia, whereas a score of 8 in Alzheimer disease is not too low for treatment.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Cholinesterase inhibitors can ease hallucinations in Lewy body dementia. Severe Alzheimer disease is also compatible with donepezil treatment.\n\nReference · Hazzard 8e, ch. 59, pp. 907, 911–913, Table 59-7, and ch. 63, pp. 983, 991. Hazzard 8e, p. 984.",
     "ref": "Hazzard 8e · p. 911,991,984",
     "images": [],
     "topic": 6,
@@ -201904,7 +201904,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מטופל עם תלונות על ירידה בזיכרון, MMSE 24/30, ללא שינוי בתפקודו או באורחות חייו.** Cholinesterase inhibitors have not prevented mild cognitive impairment from progressing to Alzheimer dementia."
+          "body": ". מטופל עם תלונות על ירידה בזיכרון, MMSE 24/30, ללא שינוי בתפקודו או באורחות חייו.** His daily function has not changed, so this is at most mild cognitive impairment and not dementia. Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to Alzheimer disease. They become an option once he can no longer keep his usual function and dementia is diagnosed."
         }
       ],
       [
@@ -201925,7 +201925,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מטופל עם FRONTOTEMPORAL DEMENTIA, בדיקת MMSE 22/30, כעת עם החמרה בדיסאינהיביציות.** Cholinesterase inhibitors have no theoretical basis in frontotemporal dementia, so worsening disinhibition is not a reason to start them. SSRIs may be beneficial for its behavioral symptoms, including carbohydrate craving and compulsions."
+          "body": ". מטופל עם FRONTOTEMPORAL DEMENTIA, בדיקת MMSE 22/30, כעת עם החמרה בדיסאינהיביציות.** In frontotemporal dementia cholinesterase inhibitors have no theoretical basis and can aggravate agitation, so worsening disinhibition is not a reason to start one. SSRIs may be beneficial for its behavioral symptoms, including carbohydrate craving and compulsions."
         }
       ]
     ],
@@ -201954,7 +201954,7 @@
         ]
       },
       {
-        "text": "\nTrap: A low memory test score alone is insufficient, so in a person who remains independent, first establish whether dementia is present.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Cholinesterase inhibitors can ease hallucinations in Lewy body dementia. Severe Alzheimer disease is also compatible with donepezil treatment.\n\nReference · Hazzard 8e, ch. 59, pp. 907, 911–913, Table 59-7, and ch. 63, pp. 983, 991. Hazzard 8e, p. 984."
+        "text": "\nTrap: It is tempting to let the MMSE score decide who gets a cholinesterase inhibitor. With unchanged daily function a score of 24 does not establish dementia, whereas a score of 8 in Alzheimer disease is not too low for treatment.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Cholinesterase inhibitors can ease hallucinations in Lewy body dementia. Severe Alzheimer disease is also compatible with donepezil treatment.\n\nReference · Hazzard 8e, ch. 59, pp. 907, 911–913, Table 59-7, and ch. 63, pp. 983, 991. Hazzard 8e, p. 984."
       }
     ]
   },
@@ -208481,7 +208481,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**The dependent woman who no longer speaks and had pyelonephritis comes closest to the hospice criteria. They require Functional Assessment Staging (FAST) stage 7c or beyond and a specified complication in the past year.**\n\n**A. בן 85, לאחר שבץ, מתהלך עם הליכון, סובל מחולשה ניכרת של היד והפרעות בליעה קשות עם אספירציות וירידה במשקל.** Severe dysphagia after stroke does not establish advanced dementia. Check whether he needs another person to walk, even with the walker.\n**B. בת 89, מיני מנטל 15/30, סובלת מדלקות ריאה חוזרות.** A cognitive score of 15 does not establish loss of independent walking. The pneumonia criterion specifies aspiration pneumonia.\n**C. בת 79, סיעודית בתפקודה, לא מדברת, לאחר פיילונפריטיס.** Pyelonephritis qualifies if it occurred in the past year. Loss of speech fits advanced dementia, but confirm that she cannot walk independently and has the earlier functional losses.\n**D. בן 92, מרותק למיטה לאחר שבר בצוואר הירך, עונה ב\"כן\" ו\"לא\" באופן עקבי, סובל מפצע דרגה 4 בעקב.** His consistent yes and no exceed the earlier speech limit of one intelligible word a day. The pressure ulcer criterion requires multiple stage 3 or 4 ulcers.\n\nTrap: Being bedbound after a hip fracture does not establish dementia stage 7c. Hospice criteria predict survival poorly. Base palliative care on the patient’s comfort goals.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015, pp. 2533–2540, The Clinical Problem and Table 1.",
+    "explanation": "**The hospice criteria need Functional Assessment Staging (FAST) stage 7c, with at most one word a day and no independent walking, plus a listed complication in the past year. Only the dependent woman who does not speak fits both.**\n\n**A. בן 85, לאחר שבץ, מתהלך עם הליכון, סובל מחולשה ניכרת של היד והפרעות בליעה קשות עם אספירציות וירידה במשקל.** He still walks with a walker, so stage 7c is not reached, although his swallowing problem is severe. Aspiration pneumonia would count in a patient who can no longer walk on his own and has almost no speech left.\n**B. בת 89, מיני מנטל 15/30, סובלת מדלקות ריאה חוזרות.** With a Mini-Mental score of 15 she still answers questions, so she has not reached the loss of speech of stage 7c. Of the pneumonias, only aspiration pneumonia is on the list.\n**C. בת 79, סיעודית בתפקודה, לא מדברת, לאחר פיילונפריטיס.** She depends on others and does not speak, which fits stage 7c, and pyelonephritis is on the list. The criteria predict survival poorly, so palliative care should follow the wish for comfort and not the estimate.\n**D. בן 92, מרותק למיטה לאחר שבר בצוואר הירך, עונה ב\"כן\" ו\"לא\" באופן עקבי, סובל מפצע דרגה 4 בעקב.** His consistent yes and no exceed the earlier speech limit of one intelligible word a day. The pressure ulcer criterion requires multiple stage 3 or 4 ulcers.\n\nTrap: It is tempting to choose the bedbound man with the deep ulcer because he looks the sickest. A hip fracture put him in bed, he still answers yes and no, and a single ulcer is not on the list.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015, pp. 2533–2540, The Clinical Problem and Table 1.",
     "ref": "IMA: source unspecified (X)",
     "images": [],
     "topic": 6,
@@ -208500,21 +208500,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בן 85, לאחר שבץ, מתהלך עם הליכון, סובל מחולשה ניכרת של היד והפרעות בליעה קשות עם אספירציות וירידה במשקל.** Severe dysphagia after stroke does not establish advanced dementia. Check whether he needs another person to walk, even with the walker."
+          "body": ". בן 85, לאחר שבץ, מתהלך עם הליכון, סובל מחולשה ניכרת של היד והפרעות בליעה קשות עם אספירציות וירידה במשקל.** He still walks with a walker, so stage 7c is not reached, although his swallowing problem is severe. Aspiration pneumonia would count in a patient who can no longer walk on his own and has almost no speech left."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בת 89, מיני מנטל 15/30, סובלת מדלקות ריאה חוזרות.** A cognitive score of 15 does not establish loss of independent walking. The pneumonia criterion specifies aspiration pneumonia."
+          "body": ". בת 89, מיני מנטל 15/30, סובלת מדלקות ריאה חוזרות.** With a Mini-Mental score of 15 she still answers questions, so she has not reached the loss of speech of stage 7c. Of the pneumonias, only aspiration pneumonia is on the list."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בת 79, סיעודית בתפקודה, לא מדברת, לאחר פיילונפריטיס.** Pyelonephritis qualifies if it occurred in the past year. Loss of speech fits advanced dementia, but confirm that she cannot walk independently and has the earlier functional losses."
+          "body": ". בת 79, סיעודית בתפקודה, לא מדברת, לאחר פיילונפריטיס.** She depends on others and does not speak, which fits stage 7c, and pyelonephritis is on the list. The criteria predict survival poorly, so palliative care should follow the wish for comfort and not the estimate."
         }
       ],
       [
@@ -208527,7 +208527,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The dependent woman who no longer speaks and had pyelonephritis comes closest to the hospice criteria. They require Functional Assessment Staging (FAST) stage 7c or beyond and a specified complication in the past year.**\n"
+        "text": "**The hospice criteria need Functional Assessment Staging (FAST) stage 7c, with at most one word a day and no independent walking, plus a listed complication in the past year. Only the dependent woman who does not speak fits both.**\n"
       },
       {
         "options": [
@@ -208550,7 +208550,7 @@
         ]
       },
       {
-        "text": "\nTrap: Being bedbound after a hip fracture does not establish dementia stage 7c. Hospice criteria predict survival poorly. Base palliative care on the patient’s comfort goals.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015, pp. 2533–2540, The Clinical Problem and Table 1."
+        "text": "\nTrap: It is tempting to choose the bedbound man with the deep ulcer because he looks the sickest. A hip fracture put him in bed, he still answers yes and no, and a single ulcer is not on the list.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015, pp. 2533–2540, The Clinical Problem and Table 1."
       }
     ]
   },
@@ -211957,7 +211957,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Choose the apolipoprotein E gene for its consistent association with late-onset Alzheimer disease. The word “only” overstates the evidence because other genetic variants also influence risk.**\n\n**A. יותר מחצי מהמקרים של YOUNGER-ONSET ALZHEIMER’S DISEASE קשורים למוטציה בגן CARD11 על כרומוזום 7.** The recognized familial genes include those encoding amyloid precursor protein and the presenilins.\n**B. הגן APOE נמצא על כרומוזום 21 וקשור לסיכון לדמנציה באנשים עם תסמונת דאון.** APOE is on chromosome 19. The Down syndrome link on chromosome 21 involves the amyloid precursor protein gene.\n**C. המוטציות בגנים ל- PRESENILIN 1 ו- PRESENILIN 2 נמצאו קשורות ל-LATER ONSET ALZHEIMER’S DISEASE.** Presenilin mutations are linked to familial disease with younger onset. The option assigns them to late onset.\n**D. הגן APOE הוא היחיד שנמצא בקשר ברור עם LATER-ONSET ALZHEIMER’S DISEASE.** The apolipoprotein E risk allele increases susceptibility. It does not determine by itself whether the carrier develops Alzheimer disease.\n\nTrap: A presenilin mutation and a susceptibility allele answer different genetic questions. Ask whether the finding can cause inherited disease or changes the probability of disease.\n\nReference · Hazzard 8e, ch. 59, pp. 897–898, 900; Harrison 22e, p. 2799.",
+    "explanation": "**APOE is the only established gene consistently associated with late-onset Alzheimer disease. More than 40 other variants have been linked to a higher risk, but none has been confirmed in every population studied.**\n\n**A. יותר מחצי מהמקרים של YOUNGER-ONSET ALZHEIMER’S DISEASE קשורים למוטציה בגן CARD11 על כרומוזום 7.** The known genes of familial younger-onset disease encode amyloid precursor protein, presenilin 1 and presenilin 2, on chromosomes 21, 14 and 1. Even together they explain only about 40% of familial cases. CARD11 deficiency is an inherited T-cell immunodeficiency.\n**B. הגן APOE נמצא על כרומוזום 21 וקשור לסיכון לדמנציה באנשים עם תסמונת דאון.** APOE is on chromosome 19. The Down syndrome link on chromosome 21 involves the amyloid precursor protein gene.\n**C. המוטציות בגנים ל- PRESENILIN 1 ו- PRESENILIN 2 נמצאו קשורות ל-LATER ONSET ALZHEIMER’S DISEASE.** Presenilin mutations cause familial disease that starts young, typically in the late 40s or early 50s. Late-onset disease, after age 65, is the sporadic form.\n**D. הגן APOE הוא היחיד שנמצא בקשר ברור עם LATER-ONSET ALZHEIMER’S DISEASE.** One ε4 copy raises the risk fourfold and two copies raise it 12-fold. Unlike a familial mutation, ε4 alone is not enough to cause Alzheimer disease.\n\nTrap: It is tempting to choose the presenilins because they are true Alzheimer genes. Together with the amyloid precursor protein gene they explain only 0.5% of all cases, and these are the familial ones with young onset.\n\nReference · Hazzard 8e, ch. 59, pp. 897–898, 900; Harrison 22e, p. 2799.",
     "ref": "Hazzard 8e · p. 897-898",
     "images": [],
     "topic": 6,
@@ -211975,7 +211975,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". יותר מחצי מהמקרים של YOUNGER-ONSET ALZHEIMER’S DISEASE קשורים למוטציה בגן CARD11 על כרומוזום 7.** The recognized familial genes include those encoding amyloid precursor protein and the presenilins."
+          "body": ". יותר מחצי מהמקרים של YOUNGER-ONSET ALZHEIMER’S DISEASE קשורים למוטציה בגן CARD11 על כרומוזום 7.** The known genes of familial younger-onset disease encode amyloid precursor protein, presenilin 1 and presenilin 2, on chromosomes 21, 14 and 1. Even together they explain only about 40% of familial cases. CARD11 deficiency is an inherited T-cell immunodeficiency."
         }
       ],
       [
@@ -211989,20 +211989,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". המוטציות בגנים ל- PRESENILIN 1 ו- PRESENILIN 2 נמצאו קשורות ל-LATER ONSET ALZHEIMER’S DISEASE.** Presenilin mutations are linked to familial disease with younger onset. The option assigns them to late onset."
+          "body": ". המוטציות בגנים ל- PRESENILIN 1 ו- PRESENILIN 2 נמצאו קשורות ל-LATER ONSET ALZHEIMER’S DISEASE.** Presenilin mutations cause familial disease that starts young, typically in the late 40s or early 50s. Late-onset disease, after age 65, is the sporadic form."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הגן APOE הוא היחיד שנמצא בקשר ברור עם LATER-ONSET ALZHEIMER’S DISEASE.** The apolipoprotein E risk allele increases susceptibility. It does not determine by itself whether the carrier develops Alzheimer disease."
+          "body": ". הגן APOE הוא היחיד שנמצא בקשר ברור עם LATER-ONSET ALZHEIMER’S DISEASE.** One ε4 copy raises the risk fourfold and two copies raise it 12-fold. Unlike a familial mutation, ε4 alone is not enough to cause Alzheimer disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Choose the apolipoprotein E gene for its consistent association with late-onset Alzheimer disease. The word “only” overstates the evidence because other genetic variants also influence risk.**\n"
+        "text": "**APOE is the only established gene consistently associated with late-onset Alzheimer disease. More than 40 other variants have been linked to a higher risk, but none has been confirmed in every population studied.**\n"
       },
       {
         "options": [
@@ -212025,7 +212025,7 @@
         ]
       },
       {
-        "text": "\nTrap: A presenilin mutation and a susceptibility allele answer different genetic questions. Ask whether the finding can cause inherited disease or changes the probability of disease.\n\nReference · Hazzard 8e, ch. 59, pp. 897–898, 900; Harrison 22e, p. 2799."
+        "text": "\nTrap: It is tempting to choose the presenilins because they are true Alzheimer genes. Together with the amyloid precursor protein gene they explain only 0.5% of all cases, and these are the familial ones with young onset.\n\nReference · Hazzard 8e, ch. 59, pp. 897–898, 900; Harrison 22e, p. 2799."
       }
     ]
   },
@@ -213232,7 +213232,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Donepezil can cause insomnia. If sleep worsens after starting treatment, review the timing of the dose.**\n\n**A. הפרעות שינה.** A change in the dosing schedule may relieve sleep disturbance from a cholinesterase inhibitor.\n**B. דיספפסיה.** Dyspepsia and weakness are listed for rivastigmine, whereas donepezil's common gastrointestinal side effects are nausea, vomiting, anorexia, and diarrhea.\n**C. אצירת שתן.** Cholinesterase inhibitors such as donepezil can cause urinary frequency and urgency, not retention. Urinary retention is a potential effect of anticholinergics, narcotic analgesics, and alpha adrenergic agonists.\n**D. עצירות.** Constipation, dizziness, headache, and confusion are adverse effects of the N-methyl-D-aspartate antagonist memantine, whereas donepezil causes diarrhea.\n\nTrap: Urinary retention and constipation fit an anticholinergic pattern. Donepezil can instead cause diarrhea and disturbed sleep.\n\nReference · Hazzard 8e, ch. 59, pp. 910–913, Table 59-7; Hazzard 8e, p. 703.",
+    "explanation": "**Donepezil raises acetylcholine. Expect disturbed sleep, nausea, diarrhea or a slow pulse, not the urinary retention and constipation of an anticholinergic drug.**\n\n**A. הפרעות שינה.** Donepezil is taken once daily at bedtime, and insomnia is one of its listed side effects. Changing the time of the dose, for example to the morning, may help.\n**B. דיספפסיה.** Dyspepsia and weakness are listed for rivastigmine, whereas donepezil's common gastrointestinal side effects are nausea, vomiting, anorexia, and diarrhea.\n**C. אצירת שתן.** Cholinesterase inhibitors such as donepezil can cause urinary frequency and urgency, not retention. Urinary retention is a potential effect of anticholinergics, narcotic analgesics, and alpha adrenergic agonists.\n**D. עצירות.** Constipation, dizziness, headache, and confusion are adverse effects of the N-methyl-D-aspartate antagonist memantine, whereas donepezil causes diarrhea.\n\nTrap: It is tempting to think that all cholinesterase inhibitors share one list of side effects. Insomnia is listed for donepezil, and dyspepsia for oral rivastigmine.\n\nReference · Hazzard 8e, ch. 59, pp. 910–913, Table 59-7; Hazzard 8e, p. 703.",
     "ref": "Hazzard 8e · p. 912-913 · Table 59-7",
     "images": [],
     "topic": 6,
@@ -213250,7 +213250,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הפרעות שינה.** A change in the dosing schedule may relieve sleep disturbance from a cholinesterase inhibitor."
+          "body": ". הפרעות שינה.** Donepezil is taken once daily at bedtime, and insomnia is one of its listed side effects. Changing the time of the dose, for example to the morning, may help."
         }
       ],
       [
@@ -213277,7 +213277,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Donepezil can cause insomnia. If sleep worsens after starting treatment, review the timing of the dose.**\n"
+        "text": "**Donepezil raises acetylcholine. Expect disturbed sleep, nausea, diarrhea or a slow pulse, not the urinary retention and constipation of an anticholinergic drug.**\n"
       },
       {
         "options": [
@@ -213300,7 +213300,7 @@
         ]
       },
       {
-        "text": "\nTrap: Urinary retention and constipation fit an anticholinergic pattern. Donepezil can instead cause diarrhea and disturbed sleep.\n\nReference · Hazzard 8e, ch. 59, pp. 910–913, Table 59-7; Hazzard 8e, p. 703."
+        "text": "\nTrap: It is tempting to think that all cholinesterase inhibitors share one list of side effects. Insomnia is listed for donepezil, and dyspepsia for oral rivastigmine.\n\nReference · Hazzard 8e, ch. 59, pp. 910–913, Table 59-7; Hazzard 8e, p. 703."
       }
     ]
   },
@@ -219703,7 +219703,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Exam: Albumin of 2.2 g/dL falls below the hospice cutoff of 2.5 g/dL for tube-fed patients. Now: confirm tube feeding before applying this criterion, because the question leaves feeding history unstated.**\n\n**A. שלושה פצעי לחץ דרגה 2.** Only multiple pressure ulcers of stage 3 or 4 qualify, so three stage 2 ulcers do not.\n**B. צלוליטיס.** Cellulitis alone does not qualify. Aspiration pneumonia, upper urinary tract infection or septicemia in the past year would count.\n**C. מבחן MMSE פחות מ- 5.** The Mini-Mental State Examination measures cognition, while the patient’s functional stage is already given. The missing criterion is a specified complication in the past year.\n**D. היפואלבומינמיה 2.2 גרם לדציליטר.** In tube-fed patients, look for albumin below 2.5 g/dL or weight loss over 10% in six months. Neither finding predicts an individual survival time reliably.\n\nTrap: A very low Mini-Mental State Examination score cannot substitute for a medical complication. Check feeding history before using the albumin cutoff.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015, pp. 2533–2540, The Clinical Problem and Table 1.",
+    "explanation": "**The hospice criteria need FAST 7c plus one listed complication from the past year. In a tube-fed patient, an albumin below 2.5 g/dL (here 2.2 g/dL) counts as an eating problem, which is on the list.**\n\n**A. שלושה פצעי לחץ דרגה 2.** Only multiple pressure ulcers of stage 3 or 4 qualify, so three stage 2 ulcers do not.\n**B. צלוליטיס.** Cellulitis alone does not qualify. Aspiration pneumonia, upper urinary tract infection or septicemia in the past year would count.\n**C. מבחן MMSE פחות מ- 5.** The Mini-Mental State Examination measures cognition, while the patient’s functional stage is already given. The missing criterion is a specified complication in the past year.\n**D. היפואלבומינמיה 2.2 גרם לדציליטר.** In tube-fed patients, an albumin below 2.5 g/dL or weight loss above 10% in six months counts as food intake too low to sustain life. Even then, these hospice criteria predict survival poorly.\n\nTrap: It is tempting to choose the very low cognitive score because it sounds like the end stage. Stage 7c already shows how severe the dementia is, and only a listed complication is still missing.\n\nKey note: The criteria give the albumin limit for tube-fed patients, whereas the question mentions no feeding tube and the key accepts the low value alone.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015, pp. 2533–2540, The Clinical Problem and Table 1; Harrison 22e, p. 197.",
     "ref": "Advanced Dementia",
     "images": [],
     "topic": 6,
@@ -219742,13 +219742,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". היפואלבומינמיה 2.2 גרם לדציליטר.** In tube-fed patients, look for albumin below 2.5 g/dL or weight loss over 10% in six months. Neither finding predicts an individual survival time reliably."
+          "body": ". היפואלבומינמיה 2.2 גרם לדציליטר.** In tube-fed patients, an albumin below 2.5 g/dL or weight loss above 10% in six months counts as food intake too low to sustain life. Even then, these hospice criteria predict survival poorly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exam: Albumin of 2.2 g/dL falls below the hospice cutoff of 2.5 g/dL for tube-fed patients. Now: confirm tube feeding before applying this criterion, because the question leaves feeding history unstated.**\n"
+        "text": "**The hospice criteria need FAST 7c plus one listed complication from the past year. In a tube-fed patient, an albumin below 2.5 g/dL (here 2.2 g/dL) counts as an eating problem, which is on the list.**\n"
       },
       {
         "options": [
@@ -219771,7 +219771,7 @@
         ]
       },
       {
-        "text": "\nTrap: A very low Mini-Mental State Examination score cannot substitute for a medical complication. Check feeding history before using the albumin cutoff.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015, pp. 2533–2540, The Clinical Problem and Table 1."
+        "text": "\nTrap: It is tempting to choose the very low cognitive score because it sounds like the end stage. Stage 7c already shows how severe the dementia is, and only a listed complication is still missing.\n\nKey note: The criteria give the albumin limit for tube-fed patients, whereas the question mentions no feeding tube and the key accepts the low value alone.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015, pp. 2533–2540, The Clinical Problem and Table 1; Harrison 22e, p. 197."
       }
     ]
   },
@@ -220055,7 +220055,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Memantine can cause headache. Dizziness, confusion and constipation are other recognized adverse effects.**\n\n**A. Donepazil - טכיקרדיה.** Donepezil can slow the pulse and cause heart block or syncope. A fast pulse reverses the expected effect.\n**B. Galantamine – עליה במשקל.** Galantamine may reduce appetite and cause weight loss. Increased appetite and weight gain would fit mirtazapine.\n**C. Rivastigmine – אצירת שתן.** Nausea, vomiting and appetite loss are typical with oral rivastigmine. An anticholinergic drug would be a better suspect for urinary retention.\n**D. Memantine – כאבי ראש.** Memantine is an N-methyl-D-aspartate (NMDA) receptor antagonist indicated for moderate-to-severe Alzheimer disease. Its listed adverse effects include headache, dizziness, confusion, and constipation rather than cholinergic toxicity.\n\nTrap: If bladder symptoms appear on rivastigmine, ask whether the patient has a sudden urge to void. Urgency can be mistaken for a problem with emptying.\n\nReference · Hazzard 8e, ch. 59, pp. 910, 912–913, Table 59-7; Hazzard 8e, pp. 306, 929; Harrison 22e, p. 3659.",
+    "explanation": "**Memantine can cause headache. The other three are cholinesterase inhibitors, which can slow the pulse, lower appetite and weight and bring on urge incontinence, the opposite of the effects paired with them here.**\n\n**A. Donepazil - טכיקרדיה.** Donepezil can slow the pulse and cause heart block or syncope. A fast pulse reverses the expected effect.\n**B. Galantamine – עליה במשקל.** Galantamine may reduce appetite and cause weight loss. Increased appetite and weight gain would fit mirtazapine.\n**C. Rivastigmine – אצירת שתן.** Rivastigmine can bring on urgency and urge incontinence rather than retention. Nausea, vomiting and appetite loss are typical with oral rivastigmine. An anticholinergic drug would be a better suspect for urinary retention.\n**D. Memantine – כאבי ראש.** Memantine blocks the N-methyl-D-aspartate (NMDA) receptor and is used in moderate-to-severe Alzheimer disease. Besides headache, it can cause dizziness, confusion and constipation. It may be given to a patient who does not tolerate a cholinesterase inhibitor because of gut upset or a slow pulse.\n\nTrap: It is tempting to pair rivastigmine with retention because you remember that it acts on the bladder. What it can bring on is urge incontinence, and retention becomes a risk once an anticholinergic is added to treat it.\n\nReference · Hazzard 8e, ch. 59, pp. 910–913, Table 59-7; Hazzard 8e, pp. 306, 703, 929.",
     "ref": "Hazzard 8e · p. 912-914 · Table 59-7",
     "images": [],
     "topic": 6,
@@ -220088,20 +220088,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rivastigmine – אצירת שתן.** Nausea, vomiting and appetite loss are typical with oral rivastigmine. An anticholinergic drug would be a better suspect for urinary retention."
+          "body": ". Rivastigmine – אצירת שתן.** Rivastigmine can bring on urgency and urge incontinence rather than retention. Nausea, vomiting and appetite loss are typical with oral rivastigmine. An anticholinergic drug would be a better suspect for urinary retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Memantine – כאבי ראש.** Memantine is an N-methyl-D-aspartate (NMDA) receptor antagonist indicated for moderate-to-severe Alzheimer disease. Its listed adverse effects include headache, dizziness, confusion, and constipation rather than cholinergic toxicity."
+          "body": ". Memantine – כאבי ראש.** Memantine blocks the N-methyl-D-aspartate (NMDA) receptor and is used in moderate-to-severe Alzheimer disease. Besides headache, it can cause dizziness, confusion and constipation. It may be given to a patient who does not tolerate a cholinesterase inhibitor because of gut upset or a slow pulse."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Memantine can cause headache. Dizziness, confusion and constipation are other recognized adverse effects.**\n"
+        "text": "**Memantine can cause headache. The other three are cholinesterase inhibitors, which can slow the pulse, lower appetite and weight and bring on urge incontinence, the opposite of the effects paired with them here.**\n"
       },
       {
         "options": [
@@ -220124,7 +220124,7 @@
         ]
       },
       {
-        "text": "\nTrap: If bladder symptoms appear on rivastigmine, ask whether the patient has a sudden urge to void. Urgency can be mistaken for a problem with emptying.\n\nReference · Hazzard 8e, ch. 59, pp. 910, 912–913, Table 59-7; Hazzard 8e, pp. 306, 929; Harrison 22e, p. 3659."
+        "text": "\nTrap: It is tempting to pair rivastigmine with retention because you remember that it acts on the bladder. What it can bring on is urge incontinence, and retention becomes a risk once an anticholinergic is added to treat it.\n\nReference · Hazzard 8e, ch. 59, pp. 910–913, Table 59-7; Hazzard 8e, pp. 306, 703, 929."
       }
     ]
   },
@@ -223633,7 +223633,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Treating hypertension can reduce dementia risk. The prevention target in this question is a systolic pressure of 130 mm Hg or less from midlife.**\n\n**A. טיפול בסטטינים למטופלים מבוגרים עם סיכון למחלה וסקולרית.** Statins prevent vascular events in people with established cardiovascular disease. Trials in older adults at vascular risk did not establish dementia prevention.\n**B. טיפול באספירין (100 מ\"ג) למבוגרים בריאים מעל גיל 65.** Daily aspirin did not reduce dementia in healthy older adults. Aspirin has a different role in secondary prevention after cardiovascular disease.\n**C. טיפול ביתר לחץ דם.** Trials of blood pressure treatment suggested about a 10% reduction in risk. The pooled result was of borderline statistical significance.\n**D. טיפול במעכבי אצטילכולין אסטרז במטופלים עם mild cognitive impairment.** Cholinesterase inhibitors can treat symptoms of established dementia. They have not been shown to delay progression from mild cognitive impairment to Alzheimer disease.\n\nTrap: Treating a vascular risk factor and giving aspirin to a healthy person are different prevention strategies. Check which intervention actually reduced dementia risk.\n\nReference · Hazzard 8e, ch. 59, p. 911; Hazzard 8e, pp. 1139, 1141; Livingston et al., Lancet 2020;396, pp. 413–446, section on antihypertensive drugs, aspirin and statins.",
+    "explanation": "**In 2020 treating hypertension was the only drug treatment known to prevent dementia. The target is a systolic pressure of 130 mm Hg or less from around age 40.**\n\n**A. טיפול בסטטינים למטופלים מבוגרים עם סיכון למחלה וסקולרית.** Statins prevent vascular events in people with established cardiovascular disease. For dementia there is good evidence that statins given to older people at vascular risk do not prevent it.\n**B. טיפול באספירין (100 מ\"ג) למבוגרים בריאים מעל גיל 65.** Daily aspirin did not reduce dementia in healthy older adults. Aspirin has a different role in secondary prevention after cardiovascular disease.\n**C. טיפול ביתר לחץ דם.** Trials of blood pressure treatment suggested about a 10% reduction in risk. The pooled result was of borderline statistical significance.\n**D. טיפול במעכבי אצטילכולין אסטרז במטופלים עם mild cognitive impairment.** Cholinesterase inhibitors can treat symptoms of established dementia. They have not been shown to delay progression from mild cognitive impairment to Alzheimer disease.\n\nTrap: It is tempting to think that whatever protects the blood vessels also protects the brain. Statins in older people at vascular risk and aspirin in healthy adults did not prevent dementia, whereas treatment that lowers blood pressure reduced the risk.\n\nCurrent practice: A 2024 review in JAMA Internal Medicine finds no conclusive randomized trial evidence that changing any single risk factor prevents dementia. A systolic pressure of 130 mm Hg or less from age 40 is still advised, and so now is treating high LDL cholesterol from midlife. Statins given in late life still showed no effect on dementia risk.\n\nReference · Hazzard 8e, ch. 59, p. 911; Hazzard 8e, pp. 1139, 1141; Livingston et al., Lancet 2020;396, pp. 413–446, section on antihypertensive drugs, aspirin and statins; Livingston et al., Lancet 2024;404, pp. 572–628, PDF pp. 2, 14; Reuben et al., JAMA Intern Med 2024, Dementia Prevention and Treatment, PDF p. 2.",
     "ref": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
     "images": [],
     "topic": 6,
@@ -223651,7 +223651,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול בסטטינים למטופלים מבוגרים עם סיכון למחלה וסקולרית.** Statins prevent vascular events in people with established cardiovascular disease. Trials in older adults at vascular risk did not establish dementia prevention."
+          "body": ". טיפול בסטטינים למטופלים מבוגרים עם סיכון למחלה וסקולרית.** Statins prevent vascular events in people with established cardiovascular disease. For dementia there is good evidence that statins given to older people at vascular risk do not prevent it."
         }
       ],
       [
@@ -223678,7 +223678,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Treating hypertension can reduce dementia risk. The prevention target in this question is a systolic pressure of 130 mm Hg or less from midlife.**\n"
+        "text": "**In 2020 treating hypertension was the only drug treatment known to prevent dementia. The target is a systolic pressure of 130 mm Hg or less from around age 40.**\n"
       },
       {
         "options": [
@@ -223701,7 +223701,7 @@
         ]
       },
       {
-        "text": "\nTrap: Treating a vascular risk factor and giving aspirin to a healthy person are different prevention strategies. Check which intervention actually reduced dementia risk.\n\nReference · Hazzard 8e, ch. 59, p. 911; Hazzard 8e, pp. 1139, 1141; Livingston et al., Lancet 2020;396, pp. 413–446, section on antihypertensive drugs, aspirin and statins."
+        "text": "\nTrap: It is tempting to think that whatever protects the blood vessels also protects the brain. Statins in older people at vascular risk and aspirin in healthy adults did not prevent dementia, whereas treatment that lowers blood pressure reduced the risk.\n\nCurrent practice: A 2024 review in JAMA Internal Medicine finds no conclusive randomized trial evidence that changing any single risk factor prevents dementia. A systolic pressure of 130 mm Hg or less from age 40 is still advised, and so now is treating high LDL cholesterol from midlife. Statins given in late life still showed no effect on dementia risk.\n\nReference · Hazzard 8e, ch. 59, p. 911; Hazzard 8e, pp. 1139, 1141; Livingston et al., Lancet 2020;396, pp. 413–446, section on antihypertensive drugs, aspirin and statins; Livingston et al., Lancet 2024;404, pp. 572–628, PDF pp. 2, 14; Reuben et al., JAMA Intern Med 2024, Dementia Prevention and Treatment, PDF p. 2."
       }
     ]
   },
@@ -223721,7 +223721,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Hearing loss had the largest weighted population share of dementia risk among the midlife factors. It combined increased individual risk with high prevalence.**\n\n**A. ירידה בשמיעה.** Hearing loss had a relative risk of 1.9 and a prevalence of 31.7%, giving a weighted attributable fraction of 8.2%.\n**B. חבלת ראש.** Traumatic brain injury had a relative risk of 1.8 but a prevalence of 12.1%, giving a weighted fraction of 3.4%.\n**C. יתר לחץ דם.** Hypertension had a relative risk of 1.6 but a weighted attributable fraction of only 1.9%.\n**D. השמנה.** Obesity had a relative risk of 1.6 with a prevalence of only 3.4%, giving a weighted fraction of 0.7%.\n\nTrap: Hypertension is a familiar prevention target. To compare effects across a population, consider both how common a factor is and how strongly it is associated with dementia.\n\nReference · Livingston et al., Lancet 2020;396, pp. 413–446, population attributable fraction table.",
+    "explanation": "**Hearing loss had the largest weighted population share of dementia risk among the midlife factors. It combined increased individual risk with high prevalence.**\n\n**A. ירידה בשמיעה.** Hearing loss had a relative risk of 1.9 and a prevalence of 31.7%, giving a weighted attributable fraction of 8.2%.\n**B. חבלת ראש.** Traumatic brain injury had a relative risk of 1.8 but a prevalence of 12.1%, giving a weighted fraction of 3.4%.\n**C. יתר לחץ דם.** Hypertension had a relative risk of 1.6 but a weighted attributable fraction of only 1.9%.\n**D. השמנה.** Obesity had a relative risk of 1.6 with a prevalence of only 3.4%, giving a weighted fraction of 0.7%.\n\nTrap: It is tempting to choose hypertension, because it is the risk factor we treat with drugs to prevent dementia. The question asks for the largest share of cases: hypertension was present in only 8.9% of people, hearing loss in 31.7%.\n\nCurrent practice: In the 2024 update hearing loss shares first place in midlife with high LDL cholesterol, a newly added risk factor, at 7% each.\n\nReference · Livingston et al., Lancet 2020;396, pp. 413–446, population attributable fraction table; Livingston et al., Lancet 2024;404, pp. 572–628, Table 1 (PDF p. 23).",
     "ref": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
     "images": [],
     "topic": 6,
@@ -223789,7 +223789,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypertension is a familiar prevention target. To compare effects across a population, consider both how common a factor is and how strongly it is associated with dementia.\n\nReference · Livingston et al., Lancet 2020;396, pp. 413–446, population attributable fraction table."
+        "text": "\nTrap: It is tempting to choose hypertension, because it is the risk factor we treat with drugs to prevent dementia. The question asks for the largest share of cases: hypertension was present in only 8.9% of people, hearing loss in 31.7%.\n\nCurrent practice: In the 2024 update hearing loss shares first place in midlife with high LDL cholesterol, a newly added risk factor, at 7% each.\n\nReference · Livingston et al., Lancet 2020;396, pp. 413–446, population attributable fraction table; Livingston et al., Lancet 2024;404, pp. 572–628, Table 1 (PDF p. 23)."
       }
     ]
   },
@@ -231343,7 +231343,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The estimated share of dementia attributable to potentially modifiable factors was 39.7%. That estimate does not show that treating them prevents the same proportion of cases.**\n\n**A. איזון לחץ דם אינטנסיבי ליעד פחות מ- 120 mmHg הוכחה במחקרים אקראיים כמונעת דמנציה באופן משמעותי.** Intensive blood pressure lowering did not significantly reduce probable dementia alone. The benefit was clearer for mild cognitive impairment.\n**B. טיפול במכשירי שמיעה הוכח באופן חד-משמעי במחקרים קליניים כמפחית ירידה קוגניטיבית ב-3 שנים.** Hearing treatment has been associated with slower decline in observational studies. The randomized trial did not establish an overall cognitive benefit.\n**C. ישנם מספר גורמי סיכון הניתנים לשינוי המהווים כ-40% מסיכון הדמנציה, אם כי אין לאף התערבות בודדת ראיות חד-משמעיות ממחקרי RCT למניעת דמנציה.** An association identifies a prevention target. A trial must still establish whether changing that factor prevents dementia.\n**D. דיאטת MIND הוכחה במחקרים אקראיים כמונעת דמנציה כאשר היא מתבצעת למשך 3 שנים.** A 3-year trial of the combined Mediterranean and blood-pressure diet against a control diet showed no difference in global cognition. The support for a protective effect of this diet comes from observational studies.\n\nTrap: A lower count of dementia cases in the intensive blood pressure group can look convincing until you check statistical significance.\n\nKey note: Reuben's narrative source estimates that 12 modifiable risk factors account for 39.7% of dementia. The Lancet Commission guidance instead estimates a population-attributable fraction of 45.3% across 14 modifiable risk factors.\n\nReference · Reuben et al., JAMA Intern Med 2024, Dementia Prevention and Treatment, Observations; Livingston et al., Lancet 2020;396, pp. 413–446; Livingston et al., Lancet 2024;404:572–628, PDF p. 33.",
+    "explanation": "**Modifiable risk factors account for about 40% of dementia, but no randomized trial has conclusively shown that changing any one of them prevents it. Advise him to treat the ones he has, without promising prevention.**\n\n**A. איזון לחץ דם אינטנסיבי ליעד פחות מ- 120 mmHg הוכחה במחקרים אקראיים כמונעת דמנציה באופן משמעותי.** A target below 120 mmHg instead of 140 mmHg lowered probable dementia by 17%, but this was not statistically significant. The statement would be true for mild cognitive impairment, which fell significantly.\n**B. טיפול במכשירי שמיעה הוכח באופן חד-משמעי במחקרים קליניים כמפחית ירידה קוגניטיבית ב-3 שנים.** Hearing treatment has been associated with slower decline in observational studies. The randomized trial did not establish an overall cognitive benefit.\n**C. ישנם מספר גורמי סיכון הניתנים לשינוי המהווים כ-40% מסיכון הדמנציה, אם כי אין לאף התערבות בודדת ראיות חד-משמעיות ממחקרי RCT למניעת דמנציה.** The 40% is the share of 12 factors together, with hearing loss the largest at 8.2%. Most of the evidence is observational, so it shows what is worth treating, not what treatment prevents.\n**D. דיאטת MIND הוכחה במחקרים אקראיים כמונעת דמנציה כאשר היא מתבצעת למשך 3 שנים.** A 3-year trial of the combined Mediterranean and blood-pressure diet against a control diet showed no difference in global cognition. The support for a protective effect of this diet comes from observational studies.\n\nTrap: It is tempting to promise him a 40% lower risk. The figure is the share of dementia linked to these factors in the whole population, and no trial shows conclusively that treating any one of them will keep him from dementia.\n\nCurrent practice: The exam figure of about 40% comes from the 2020 Lancet report, with 12 factors. The 2024 Lancet report counts 14 factors, which together account for 45.3% of dementia.\n\nReference · Reuben et al., JAMA Intern Med 2024, Dementia Prevention and Treatment, Observations; Livingston et al., Lancet 2020;396, pp. 413–446; Livingston et al., Lancet 2024;404:572–628, PDF p. 33.",
     "ref": "Dementia Prevention and Treatment — A Narrative Review (supplied article 5)",
     "images": [],
     "topic": 6,
@@ -231360,7 +231360,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". איזון לחץ דם אינטנסיבי ליעד פחות מ- 120 mmHg הוכחה במחקרים אקראיים כמונעת דמנציה באופן משמעותי.** Intensive blood pressure lowering did not significantly reduce probable dementia alone. The benefit was clearer for mild cognitive impairment."
+          "body": ". איזון לחץ דם אינטנסיבי ליעד פחות מ- 120 mmHg הוכחה במחקרים אקראיים כמונעת דמנציה באופן משמעותי.** A target below 120 mmHg instead of 140 mmHg lowered probable dementia by 17%, but this was not statistically significant. The statement would be true for mild cognitive impairment, which fell significantly."
         }
       ],
       [
@@ -231374,7 +231374,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ישנם מספר גורמי סיכון הניתנים לשינוי המהווים כ-40% מסיכון הדמנציה, אם כי אין לאף התערבות בודדת ראיות חד-משמעיות ממחקרי RCT למניעת דמנציה.** An association identifies a prevention target. A trial must still establish whether changing that factor prevents dementia."
+          "body": ". ישנם מספר גורמי סיכון הניתנים לשינוי המהווים כ-40% מסיכון הדמנציה, אם כי אין לאף התערבות בודדת ראיות חד-משמעיות ממחקרי RCT למניעת דמנציה.** The 40% is the share of 12 factors together, with hearing loss the largest at 8.2%. Most of the evidence is observational, so it shows what is worth treating, not what treatment prevents."
         }
       ],
       [
@@ -231387,7 +231387,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The estimated share of dementia attributable to potentially modifiable factors was 39.7%. That estimate does not show that treating them prevents the same proportion of cases.**\n"
+        "text": "**Modifiable risk factors account for about 40% of dementia, but no randomized trial has conclusively shown that changing any one of them prevents it. Advise him to treat the ones he has, without promising prevention.**\n"
       },
       {
         "options": [
@@ -231410,7 +231410,7 @@
         ]
       },
       {
-        "text": "\nTrap: A lower count of dementia cases in the intensive blood pressure group can look convincing until you check statistical significance.\n\nKey note: Reuben's narrative source estimates that 12 modifiable risk factors account for 39.7% of dementia. The Lancet Commission guidance instead estimates a population-attributable fraction of 45.3% across 14 modifiable risk factors.\n\nReference · Reuben et al., JAMA Intern Med 2024, Dementia Prevention and Treatment, Observations; Livingston et al., Lancet 2020;396, pp. 413–446; Livingston et al., Lancet 2024;404:572–628, PDF p. 33."
+        "text": "\nTrap: It is tempting to promise him a 40% lower risk. The figure is the share of dementia linked to these factors in the whole population, and no trial shows conclusively that treating any one of them will keep him from dementia.\n\nCurrent practice: The exam figure of about 40% comes from the 2020 Lancet report, with 12 factors. The 2024 Lancet report counts 14 factors, which together account for 45.3% of dementia.\n\nReference · Reuben et al., JAMA Intern Med 2024, Dementia Prevention and Treatment, Observations; Livingston et al., Lancet 2020;396, pp. 413–446; Livingston et al., Lancet 2024;404:572–628, PDF p. 33."
       }
     ]
   },
@@ -233099,7 +233099,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**A score of 22 against an expected 27 documents cognitive impairment. Mild cognitive impairment fits because she still manages medicines, money and shopping independently, even though they take longer.**\n\n**A. Vascular Dementia.** A prior transient ischemic attack alone cannot establish dementia or show that vascular injury caused her memory loss.\n**B. Mild Cognitive Impairment.** The reported decline is supported by performance below expectations for her age and education.\n**C. Alzheimer’s Dementia.** Her family history does not establish dementia because the important distinction is whether she can still perform everyday tasks without help.\n**D. Subjective Cognitive Decline.** Subjective decline would fit a memory concern with performance still in the expected range for her age and education.\n\nTrap: Vascular dementia becomes more plausible when decline follows a stroke or progresses in steps, whereas her family describes gradual memory loss.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 908, Tables 59-2 and 59-5.",
+    "explanation": "**A score of 22 against an expected 27 documents cognitive impairment. Mild cognitive impairment fits because she still manages medicines, money and shopping independently, even though they take longer.**\n\n**A. Vascular Dementia.** A past transient ischemic attack does not show that vascular injury caused her memory loss. Vascular dementia would fit if she needed help, the decline had followed a stroke or come in steps, and brain imaging showed vascular disease.\n**B. Mild Cognitive Impairment.** Her daughter reports a change, the score is below what her age and education predict, and no delirium or psychiatric illness explains it. She is slower, but nobody has to help her.\n**C. Alzheimer’s Dementia.** Gradual memory loss fits Alzheimer disease, but dementia begins only when the symptoms interfere with work or usual activities. She would have Alzheimer's dementia if she could no longer manage her money, shopping or medicines alone.\n**D. Subjective Cognitive Decline.** Subjective decline would fit a memory concern with performance still in the expected range for her age and education.\n\nTrap: It is tempting to call an MMSE of 22 dementia, above all when her mother had Alzheimer disease. The score shows impairment, but it becomes dementia only when independence is lost.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 908, Tables 59-1, 59-2 and 59-5.",
     "ref": "Hazzard 8e · p. 896 · Table 59-2",
     "images": [],
     "topic": 6,
@@ -233117,21 +233117,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vascular Dementia.** A prior transient ischemic attack alone cannot establish dementia or show that vascular injury caused her memory loss."
+          "body": ". Vascular Dementia.** A past transient ischemic attack does not show that vascular injury caused her memory loss. Vascular dementia would fit if she needed help, the decline had followed a stroke or come in steps, and brain imaging showed vascular disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mild Cognitive Impairment.** The reported decline is supported by performance below expectations for her age and education."
+          "body": ". Mild Cognitive Impairment.** Her daughter reports a change, the score is below what her age and education predict, and no delirium or psychiatric illness explains it. She is slower, but nobody has to help her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Alzheimer’s Dementia.** Her family history does not establish dementia because the important distinction is whether she can still perform everyday tasks without help."
+          "body": ". Alzheimer’s Dementia.** Gradual memory loss fits Alzheimer disease, but dementia begins only when the symptoms interfere with work or usual activities. She would have Alzheimer's dementia if she could no longer manage her money, shopping or medicines alone."
         }
       ],
       [
@@ -233167,7 +233167,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vascular dementia becomes more plausible when decline follows a stroke or progresses in steps, whereas her family describes gradual memory loss.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 908, Tables 59-2 and 59-5."
+        "text": "\nTrap: It is tempting to call an MMSE of 22 dementia, above all when her mother had Alzheimer disease. The score shows impairment, but it becomes dementia only when independence is lost.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 908, Tables 59-1, 59-2 and 59-5."
       }
     ]
   },
@@ -233716,7 +233716,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**A cognitively normal person with Down syndrome fits the presymptomatic category. It is reserved for people with a very high lifetime likelihood of developing symptoms.**\n\n**A. בן 65 עם הפרעה קלה בזיכרון והפרעות בהתנהגות.** Memory and behavioral symptoms rule out a presymptomatic state. With objective impairment and supportive biomarkers, consider early symptomatic disease.\n**B. בן 56 עם תסמונת דאון וללא הפרעה קוגניטיבית.** Down syndrome is a listed presymptomatic profile, and he is cognitively unimpaired.\n**C. בת 72, ללא הפרעה קוגניטיבית עם טאו חיובי בנוזל שדרה.** Cognition is normal and the risk of progression remains uncertain. A positive fluid marker can put her in the asymptomatic at-risk category.\n**D. בת 74, עם ירידה קלה בזיכרון, טאו שלילי בנוזל השדרה.** Memory decline excludes a presymptomatic stage, and a negative tau result does not show Alzheimer pathology. A diagnosis of Alzheimer disease itself, the one to consider once memory has declined, needs both objective cognitive deficits and positive biomarkers.\n\nTrap: Positive spinal fluid tau alone does not establish near-certain progression. A much higher-risk profile combines amyloid positivity with neocortical tau on imaging.\n\nReference · Dubois et al., JAMA Neurol 2024;81, pp. 1304–1311, Box.",
+    "explanation": "**A cognitively normal person with Down syndrome fits the presymptomatic category. It is reserved for people with a very high lifetime likelihood of developing symptoms.**\n\n**A. בן 65 עם הפרעה קלה בזיכרון והפרעות בהתנהגות.** Memory and behavioral symptoms rule out a presymptomatic state. With positive amyloid and tau biomarkers and a recognized clinical picture, mild but definite symptoms without loss of function would be prodromal Alzheimer disease.\n**B. בן 56 עם תסמונת דאון וללא הפרעה קוגניטיבית.** In Down syndrome the abnormal production of amyloid brings Alzheimer dementia to almost everyone, and he is still cognitively normal. A cognitively normal carrier of a mutation in PSEN1, PSEN2 or the amyloid precursor protein gene (APP) would be in the same stage.\n**C. בת 72, ללא הפרעה קוגניטיבית עם טאו חיובי בנוזל שדרה.** Cognition is normal and the risk of progression remains uncertain. A positive fluid marker can put her in the asymptomatic at-risk category.\n**D. בת 74, עם ירידה קלה בזיכרון, טאו שלילי בנוזל השדרה.** Memory decline excludes a presymptomatic stage, and a negative tau result does not show Alzheimer pathology. A diagnosis of Alzheimer disease itself, the one to consider once memory has declined, needs both objective cognitive deficits and positive biomarkers.\n\nTrap: It is tempting to call the woman with positive tau presymptomatic, because the Alzheimer's Association accepts one abnormal Core 1 marker as Alzheimer disease. The International Working Group calls her only at risk. She would be presymptomatic if positron emission tomography (PET) showed amyloid together with tau in the neocortex.\n\nReference · Dubois et al., JAMA Neurol 2024;81, pp. 1304–1311, Box.",
     "ref": "Alzheimer Disease as a Clinical-Biological Construct—An International Working Group Recommendation. JAMA Neurology (supplied article 3)",
     "images": [],
     "topic": 6,
@@ -233733,14 +233733,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בן 65 עם הפרעה קלה בזיכרון והפרעות בהתנהגות.** Memory and behavioral symptoms rule out a presymptomatic state. With objective impairment and supportive biomarkers, consider early symptomatic disease."
+          "body": ". בן 65 עם הפרעה קלה בזיכרון והפרעות בהתנהגות.** Memory and behavioral symptoms rule out a presymptomatic state. With positive amyloid and tau biomarkers and a recognized clinical picture, mild but definite symptoms without loss of function would be prodromal Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בן 56 עם תסמונת דאון וללא הפרעה קוגניטיבית.** Down syndrome is a listed presymptomatic profile, and he is cognitively unimpaired."
+          "body": ". בן 56 עם תסמונת דאון וללא הפרעה קוגניטיבית.** In Down syndrome the abnormal production of amyloid brings Alzheimer dementia to almost everyone, and he is still cognitively normal. A cognitively normal carrier of a mutation in PSEN1, PSEN2 or the amyloid precursor protein gene (APP) would be in the same stage."
         }
       ],
       [
@@ -233783,7 +233783,7 @@
         ]
       },
       {
-        "text": "\nTrap: Positive spinal fluid tau alone does not establish near-certain progression. A much higher-risk profile combines amyloid positivity with neocortical tau on imaging.\n\nReference · Dubois et al., JAMA Neurol 2024;81, pp. 1304–1311, Box."
+        "text": "\nTrap: It is tempting to call the woman with positive tau presymptomatic, because the Alzheimer's Association accepts one abnormal Core 1 marker as Alzheimer disease. The International Working Group calls her only at risk. She would be presymptomatic if positron emission tomography (PET) showed amyloid together with tau in the neocortex.\n\nReference · Dubois et al., JAMA Neurol 2024;81, pp. 1304–1311, Box."
       }
     ]
   },
@@ -234885,7 +234885,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**New attention problems with multiple lacunes make a vascular cause most plausible. Before calling it dementia, confirm that cognitive decline has cost him independence.**\n\n**א. בת 68 ירידה בזיכרון לאחרונה, אוטם לקונרי בודד ב- CT, ללא הפרעה תפקודית.** Preserved daily functioning excludes dementia and fits mild cognitive impairment, in which instrumental activities of daily living are preserved. She would reach the dementia threshold if the deficits made her need help with tasks such as managing finances or medications.\n**ב. בן 71, לאחרונה קושי בריכוז, טאו חיובי בנוזל שדרה, הומוזיגוטי ל- APO-E4.** Cerebrospinal phosphorylated tau and apolipoprotein E epsilon 4 homozygosity may provide supportive evidence for Alzheimer disease as an alternative cause or as an addition to vascular disease. No cerebrovascular lesion on imaging is described to satisfy vascular neuroimaging criteria.\n**ג. בת 75, לאחרונה הדרדרות קוגניטיבית מלווה בהזיות ראיה וטונוס ריגידי בגפיים.** Visual hallucinations paired with early prominent limb rigidity suggest dementia with Lewy bodies or another synucleinopathy as the primary etiology. Vascular imaging evidence is likewise absent.\n**ד. בן 78, הפרעות בקשב בחודשים האחרונים, ממצא של מספר אוטמים לקונרים בהדמיה.** Impaired attention fits subcortical vascular disease. Two or more lacunes outside the brainstem can support that attribution.\n\nTrap: A single lacune can matter if strategically located. Preserved independence still argues against dementia.\n\nKey note: The key credits the attention deficit with multiple lacunes. The criteria also require loss of independence for dementia, whereas the case gives no functional history.\n\nReference · VasCog-2-WSO diagnostic criteria, JAMA Neurol 2025;82, pp. 1103–1112.",
+    "explanation": "**Vascular dementia needs lost independence, a fitting clinical picture and vascular lesions on imaging. Only the man of 78 has the last two: attention failing over months and several lacunes.**\n\n**א. בת 68 ירידה בזיכרון לאחרונה, אוטם לקונרי בודד ב- CT, ללא הפרעה תפקודית.** Preserved daily functioning excludes dementia and fits mild cognitive impairment, in which instrumental activities of daily living are preserved. She would reach the dementia threshold if the deficits made her need help with tasks such as managing finances or medications.\n**ב. בן 71, לאחרונה קושי בריכוז, טאו חיובי בנוזל שדרה, הומוזיגוטי ל- APO-E4.** Positive phosphorylated tau in the spinal fluid and two copies of Apo E4 may support Alzheimer disease as the cause. No vascular lesion on imaging is described, so vascular dementia is not shown. With several lacunes as well, he could have both diseases.\n**ג. בת 75, לאחרונה הדרדרות קוגניטיבית מלווה בהזיות ראיה וטונוס ריגידי בגפיים.** Visual hallucinations paired with early prominent limb rigidity suggest dementia with Lewy bodies or another synucleinopathy as the primary etiology. Vascular imaging evidence is likewise absent.\n**ד. בן 78, הפרעות בקשב בחודשים האחרונים, ממצא של מספר אוטמים לקונרים בהדמיה.** Ischemic damage under the cortex typically impairs mainly attention, processing speed or executive function, even with no stroke or transient ischemic attack in the history. Two or more lacunes outside the brainstem are enough imaging evidence.\n\nTrap: It is tempting to choose the woman of 68 because her CT shows a lacune. One lacune may be enough on imaging if it is strategically placed or comes with extensive white matter hyperintensities, but she has no functional loss, so this is not dementia.\n\nKey note: The key credits the attention deficit with multiple lacunes. The criteria also require loss of independence for dementia, whereas the case gives no functional history.\n\nReference · VasCog-2-WSO diagnostic criteria, JAMA Neurol 2025;82, pp. 1103–1112.",
     "ref": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)",
     "images": [],
     "topic": 6,
@@ -234909,7 +234909,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". בן 71, לאחרונה קושי בריכוז, טאו חיובי בנוזל שדרה, הומוזיגוטי ל- APO-E4.** Cerebrospinal phosphorylated tau and apolipoprotein E epsilon 4 homozygosity may provide supportive evidence for Alzheimer disease as an alternative cause or as an addition to vascular disease. No cerebrovascular lesion on imaging is described to satisfy vascular neuroimaging criteria."
+          "body": ". בן 71, לאחרונה קושי בריכוז, טאו חיובי בנוזל שדרה, הומוזיגוטי ל- APO-E4.** Positive phosphorylated tau in the spinal fluid and two copies of Apo E4 may support Alzheimer disease as the cause. No vascular lesion on imaging is described, so vascular dementia is not shown. With several lacunes as well, he could have both diseases."
         }
       ],
       [
@@ -234923,13 +234923,13 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". בן 78, הפרעות בקשב בחודשים האחרונים, ממצא של מספר אוטמים לקונרים בהדמיה.** Impaired attention fits subcortical vascular disease. Two or more lacunes outside the brainstem can support that attribution."
+          "body": ". בן 78, הפרעות בקשב בחודשים האחרונים, ממצא של מספר אוטמים לקונרים בהדמיה.** Ischemic damage under the cortex typically impairs mainly attention, processing speed or executive function, even with no stroke or transient ischemic attack in the history. Two or more lacunes outside the brainstem are enough imaging evidence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New attention problems with multiple lacunes make a vascular cause most plausible. Before calling it dementia, confirm that cognitive decline has cost him independence.**\n"
+        "text": "**Vascular dementia needs lost independence, a fitting clinical picture and vascular lesions on imaging. Only the man of 78 has the last two: attention failing over months and several lacunes.**\n"
       },
       {
         "options": [
@@ -234952,7 +234952,7 @@
         ]
       },
       {
-        "text": "\nTrap: A single lacune can matter if strategically located. Preserved independence still argues against dementia.\n\nKey note: The key credits the attention deficit with multiple lacunes. The criteria also require loss of independence for dementia, whereas the case gives no functional history.\n\nReference · VasCog-2-WSO diagnostic criteria, JAMA Neurol 2025;82, pp. 1103–1112."
+        "text": "\nTrap: It is tempting to choose the woman of 68 because her CT shows a lacune. One lacune may be enough on imaging if it is strategically placed or comes with extensive white matter hyperintensities, but she has no functional loss, so this is not dementia.\n\nKey note: The key credits the attention deficit with multiple lacunes. The criteria also require loss of independence for dementia, whereas the case gives no functional history.\n\nReference · VasCog-2-WSO diagnostic criteria, JAMA Neurol 2025;82, pp. 1103–1112."
       }
     ]
   },
@@ -235759,7 +235759,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The focal signs and multiple lacunes support vascular injury. The credited mixed dementia diagnosis assumes that his tau result also indicates Alzheimer disease.**\n\n**A. דמנציה מסוג אלצהיימר.** Alzheimer disease alone leaves the new focal signs and multiple lacunes unexplained. Assess how much vascular disease contributes.\n**B. דמנציה MIXED – וסקולרית ואלצהיימר.** The focal signs and multiple lacunes support a vascular contribution. Mixed disease is the closest choice if the Alzheimer component is confirmed.\n**C. דמנציה MIXED- גופיפי לואי ווסקולרית.** Lewy body disease would be suggested by fluctuating cognition or recurrent visual hallucinations. Neither feature is described.\n**D. דמנציה וסקולרית.** Vascular disease alone would overlook a possible second process. Clarify which tau marker was measured and whether it supports Alzheimer pathology.\n\nTrap: Being called an apolipoprotein E4 carrier does not tell you whether he has the two copies required for that genetic criterion.\n\nKey note: VasCog-2 criteria accept amyloid and phosphorylated tau measures at levels consistent with brain amyloid, or two apolipoprotein E4 alleles, whereas the stem gives an unspecified tau and a single E4 allele, so the credited mixed diagnosis assumes these reflect Alzheimer pathology.\n\nReference · Hazzard 8e, ch. 59, p. 895, Table 59-1, and ch. 63, p. 984; VasCog-2-WSO diagnostic criteria, JAMA Neurol 2025;82, pp. 1103–1112.",
+    "explanation": "**Two diseases have evidence here. New focal signs with four lacunes support vascular dementia, and positive spinal fluid tau in an Apo E4 carrier supports Alzheimer disease, so the dementia is mixed.**\n\n**A. דמנציה מסוג אלצהיימר.** Alzheimer disease alone develops slowly, without focal signs or lacunes to match. He has both, so the vascular part cannot be left out.\n**B. דמנציה MIXED – וסקולרית ואלצהיימר.** Two or more lacunes outside the brainstem are enough imaging evidence for the vascular part, and he has four. The tau result and the Apo E4 allele add Alzheimer disease as the second cause.\n**C. דמנציה MIXED- גופיפי לואי ווסקולרית.** Dementia with Lewy bodies would show fluctuating cognition, recurrent visual hallucinations, acting out dreams or parkinsonism. None of these is described.\n**D. דמנציה וסקולרית.** Vascular dementia alone would fit the same focal signs and lacunes if no biomarker of Alzheimer disease were positive. His tau and Apo E4 suggest that Alzheimer disease is present as well.\n\nTrap: It is tempting to stop at vascular dementia once the lacunes explain the focal signs. A positive Alzheimer biomarker may mean that Alzheimer disease is present in addition.\n\nKey note: The criteria name phosphorylated tau at levels consistent with brain amyloid, or two copies of Apo E4. The question gives only an unspecified tau and a carrier, whereas the key takes them as evidence of Alzheimer disease.\n\nReference · Hazzard 8e, ch. 59, p. 895, Table 59-1, and ch. 63, p. 984; VasCog-2-WSO diagnostic criteria, JAMA Neurol 2025;82, pp. 1103–1112.",
     "ref": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)",
     "images": [],
     "topic": 6,
@@ -235776,34 +235776,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". דמנציה מסוג אלצהיימר.** Alzheimer disease alone leaves the new focal signs and multiple lacunes unexplained. Assess how much vascular disease contributes."
+          "body": ". דמנציה מסוג אלצהיימר.** Alzheimer disease alone develops slowly, without focal signs or lacunes to match. He has both, so the vascular part cannot be left out."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דמנציה MIXED – וסקולרית ואלצהיימר.** The focal signs and multiple lacunes support a vascular contribution. Mixed disease is the closest choice if the Alzheimer component is confirmed."
+          "body": ". דמנציה MIXED – וסקולרית ואלצהיימר.** Two or more lacunes outside the brainstem are enough imaging evidence for the vascular part, and he has four. The tau result and the Apo E4 allele add Alzheimer disease as the second cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דמנציה MIXED- גופיפי לואי ווסקולרית.** Lewy body disease would be suggested by fluctuating cognition or recurrent visual hallucinations. Neither feature is described."
+          "body": ". דמנציה MIXED- גופיפי לואי ווסקולרית.** Dementia with Lewy bodies would show fluctuating cognition, recurrent visual hallucinations, acting out dreams or parkinsonism. None of these is described."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". דמנציה וסקולרית.** Vascular disease alone would overlook a possible second process. Clarify which tau marker was measured and whether it supports Alzheimer pathology."
+          "body": ". דמנציה וסקולרית.** Vascular dementia alone would fit the same focal signs and lacunes if no biomarker of Alzheimer disease were positive. His tau and Apo E4 suggest that Alzheimer disease is present as well."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The focal signs and multiple lacunes support vascular injury. The credited mixed dementia diagnosis assumes that his tau result also indicates Alzheimer disease.**\n"
+        "text": "**Two diseases have evidence here. New focal signs with four lacunes support vascular dementia, and positive spinal fluid tau in an Apo E4 carrier supports Alzheimer disease, so the dementia is mixed.**\n"
       },
       {
         "options": [
@@ -235826,7 +235826,7 @@
         ]
       },
       {
-        "text": "\nTrap: Being called an apolipoprotein E4 carrier does not tell you whether he has the two copies required for that genetic criterion.\n\nKey note: VasCog-2 criteria accept amyloid and phosphorylated tau measures at levels consistent with brain amyloid, or two apolipoprotein E4 alleles, whereas the stem gives an unspecified tau and a single E4 allele, so the credited mixed diagnosis assumes these reflect Alzheimer pathology.\n\nReference · Hazzard 8e, ch. 59, p. 895, Table 59-1, and ch. 63, p. 984; VasCog-2-WSO diagnostic criteria, JAMA Neurol 2025;82, pp. 1103–1112."
+        "text": "\nTrap: It is tempting to stop at vascular dementia once the lacunes explain the focal signs. A positive Alzheimer biomarker may mean that Alzheimer disease is present in addition.\n\nKey note: The criteria name phosphorylated tau at levels consistent with brain amyloid, or two copies of Apo E4. The question gives only an unspecified tau and a carrier, whereas the key takes them as evidence of Alzheimer disease.\n\nReference · Hazzard 8e, ch. 59, p. 895, Table 59-1, and ch. 63, p. 984; VasCog-2-WSO diagnostic criteria, JAMA Neurol 2025;82, pp. 1103–1112."
       }
     ]
   },
@@ -236465,7 +236465,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Both stages earned credit because he is still independent. Stage 2 fits if his test performance remains within the expected range, and stage 3 fits if it is impaired.**\n\n**A. שלב 1.** Stage 1 is asymptomatic with biomarker evidence only and no recent decline, whereas he reports 3 years of memory loss.\n**B. שלב 2.** Recent decline with preserved independence fits stage 2 if testing remains within the expected range for this patient.\n**C. שלב 3.** Stage 3 fits objective impairment when he can still manage complex tasks independently, even if he takes longer. On the MoCA 26 and above is normal, so his 23 favors this stage.\n**D. שלב 4.** Stage 4 is dementia with mild impairment of instrumental activities, whereas he still manages medications, driving and volunteering.\n\nTrap: Stage 4 requires loss of independence. Difficulty remembering names does not establish that he needs help managing daily tasks.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table; MoCA Cognition, MoCA Test FAQ.",
+    "explanation": "**He has symptoms but is still fully independent, which is stage 2 or stage 3. The cognitive test decides between them, and his MoCA of 23 is below the normal 26.**\n\n**A. שלב 1.** Stage 1 is asymptomatic with biomarker evidence only and no recent decline, whereas he reports 3 years of memory loss.\n**B. שלב 2.** Stage 2 is a decline that he notices himself, while the test stays in the expected range and daily life is hardly touched. His medicines, driving and volunteering fit this stage, but a score of 23 fits it only if that is his expected range.\n**C. שלב 3.** Stage 3 is an abnormal test in a person who still does everything alone, even if complex tasks take him longer. On the MoCA 26 and above is normal, so his 23 favors this stage.\n**D. שלב 4.** Stage 4 is dementia: he would no longer manage instrumental activities such as his medicines without help. He takes them alone, drives and volunteers.\n\nTrap: It is tempting to call a low MoCA with positive biomarkers dementia. The score separates stage 2 from stage 3, but only lost independence makes it stage 4.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. An abnormal test belongs to stage 3, so stage 3 fits his score better. Stage 2 holds only if 23 is within his expected range.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table; MoCA Cognition, MoCA Test FAQ.",
     "ref": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
     "images": [],
     "topic": 6,
@@ -236500,27 +236500,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". שלב 2.** Recent decline with preserved independence fits stage 2 if testing remains within the expected range for this patient."
+          "body": ". שלב 2.** Stage 2 is a decline that he notices himself, while the test stays in the expected range and daily life is hardly touched. His medicines, driving and volunteering fit this stage, but a score of 23 fits it only if that is his expected range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". שלב 3.** Stage 3 fits objective impairment when he can still manage complex tasks independently, even if he takes longer. On the MoCA 26 and above is normal, so his 23 favors this stage."
+          "body": ". שלב 3.** Stage 3 is an abnormal test in a person who still does everything alone, even if complex tasks take him longer. On the MoCA 26 and above is normal, so his 23 favors this stage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". שלב 4.** Stage 4 is dementia with mild impairment of instrumental activities, whereas he still manages medications, driving and volunteering."
+          "body": ". שלב 4.** Stage 4 is dementia: he would no longer manage instrumental activities such as his medicines without help. He takes them alone, drives and volunteers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Both stages earned credit because he is still independent. Stage 2 fits if his test performance remains within the expected range, and stage 3 fits if it is impaired.**\n"
+        "text": "**He has symptoms but is still fully independent, which is stage 2 or stage 3. The cognitive test decides between them, and his MoCA of 23 is below the normal 26.**\n"
       },
       {
         "options": [
@@ -236543,7 +236543,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stage 4 requires loss of independence. Difficulty remembering names does not establish that he needs help managing daily tasks.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table; MoCA Cognition, MoCA Test FAQ."
+        "text": "\nTrap: It is tempting to call a low MoCA with positive biomarkers dementia. The score separates stage 2 from stage 3, but only lost independence makes it stage 4.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. An abnormal test belongs to stage 3, so stage 3 fits his score better. Stage 2 holds only if 23 is within his expected range.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table; MoCA Cognition, MoCA Test FAQ."
       }
     ]
   },
@@ -244374,7 +244374,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Exam: The credited statement treats the inherited apolipoprotein E ε4 variant itself as unchangeable. Now: A carrier can still lower overall dementia risk by addressing modifiable factors.**\n\n**A. אלל ApoE4 הוא גורם סיכון משמעותי לדמנציה ואין אפשרות להפחתת סיכון זה בהתערבות חיצונית.** Healthier habits were associated with slower memory decline. The association held in carriers and noncarriers.\n**B. ישנם 14 גורמי סיכון הניתנים לשינוי, התערבות ושיפור בהם מפחית סיכון לדמנציה במעל 60%.** The 14 factors together accounted for an estimated 45.3% of cases worldwide, well short of 60%.\n**C. מעכבי כולין אסטרז לא הראו יעילות משמעותית בהאטת התקדמות דמנציה של מחלת אלצהיימר, ובשל תופעות לוואי משמעותיות עדיף שלא להשתמש בהם.** Cholinesterase inhibitors have modest short-term cognitive benefits. They do not stop disease progression, but this does not justify routinely avoiding them.\n**D. במטופלים עם דמנציה על רקע מחלת גופיפי לווי (Lewy Body), יש לבדוק ביומרקרים ב-CSF על מנת לאשר את האבחנה.** Cerebrospinal fluid alpha-synuclein testing is still being evaluated. It is not required to confirm dementia with Lewy bodies.\n\nTrap: The model estimates the share of cases attributable to risk factors across a population. It cannot tell a particular patient how much benefit to expect from treatment.\n\nKey note: The published key credits the claim that no intervention can lower a carrier’s risk. Yet the cited source states that dementia risk is modifiable regardless of apolipoprotein E genotype.\n\nReference · Livingston et al., Lancet 2024;404, p. 573 (Key messages), pp. 584, 594, 604, 607–608 (author manuscript, PDF pp. 5, 47, 52); Livingston et al., Lancet 2020;396, p. 428, Figure 7.",
+    "explanation": "**ApoE4 is a strong inherited risk factor, and no treatment removes the allele. A carrier's overall risk of dementia can still be lowered by treating modifiable factors.**\n\n**A. אלל ApoE4 הוא גורם סיכון משמעותי לדמנציה ואין אפשרות להפחתת סיכון זה בהתערבות חיצונית.** One copy of ApoE4 raises the risk of Alzheimer disease about fourfold and two copies 12-fold. The statement holds for the allele, not for the whole risk of its carrier: healthy habits went with slower memory decline in carriers too.\n**B. ישנם 14 גורמי סיכון הניתנים לשינוי, התערבות ושיפור בהם מפחית סיכון לדמנציה במעל 60%.** The 14 factors together accounted for an estimated 45.3% of cases worldwide, well short of 60%.\n**C. מעכבי כולין אסטרז לא הראו יעילות משמעותית בהאטת התקדמות דמנציה של מחלת אלצהיימר, ובשל תופעות לוואי משמעותיות עדיף שלא להשתמש בהם.** Cholinesterase inhibitors slow cognitive decline modestly, without stopping it, and have relatively few side effects. They can be offered in Alzheimer disease and in dementia with Lewy bodies. A slow pulse, atrioventricular block, syncope or unintended weight loss is a reason to stop the drug in that patient, not to avoid it in everyone.\n**D. במטופלים עם דמנציה על רקע מחלת גופיפי לווי (Lewy Body), יש לבדוק ביומרקרים ב-CSF על מנת לאשר את האבחנה.** Cerebrospinal fluid alpha-synuclein testing is still being evaluated. It is not required to confirm dementia with Lewy bodies. Cerebrospinal fluid markers do help to confirm or exclude Alzheimer disease once cognition is impaired.\n\nTrap: It is tempting to choose the 14 risk factors, because the number 14 is right. Even removing all of them would in theory prevent nearly half of dementias, not over 60%.\n\nKey note: The published key credits the claim that no intervention can lower a carrier’s risk. Yet the cited source states that dementia risk is modifiable regardless of apolipoprotein E genotype.\n\nReference · Livingston et al., Lancet 2024;404, p. 573 (Key messages), pp. 584, 594, 604, 607–608 (author manuscript, PDF pp. 3, 5, 21, 33, 47, 52); Hazzard 8e, ch. 59, pp. 895, 911.",
     "ref": "Livingston et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet 2024;404:572–628. · p. 573",
     "images": [],
     "topic": 6,
@@ -244398,7 +244398,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אלל ApoE4 הוא גורם סיכון משמעותי לדמנציה ואין אפשרות להפחתת סיכון זה בהתערבות חיצונית.** Healthier habits were associated with slower memory decline. The association held in carriers and noncarriers."
+          "body": ". אלל ApoE4 הוא גורם סיכון משמעותי לדמנציה ואין אפשרות להפחתת סיכון זה בהתערבות חיצונית.** One copy of ApoE4 raises the risk of Alzheimer disease about fourfold and two copies 12-fold. The statement holds for the allele, not for the whole risk of its carrier: healthy habits went with slower memory decline in carriers too."
         }
       ],
       [
@@ -244412,20 +244412,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מעכבי כולין אסטרז לא הראו יעילות משמעותית בהאטת התקדמות דמנציה של מחלת אלצהיימר, ובשל תופעות לוואי משמעותיות עדיף שלא להשתמש בהם.** Cholinesterase inhibitors have modest short-term cognitive benefits. They do not stop disease progression, but this does not justify routinely avoiding them."
+          "body": ". מעכבי כולין אסטרז לא הראו יעילות משמעותית בהאטת התקדמות דמנציה של מחלת אלצהיימר, ובשל תופעות לוואי משמעותיות עדיף שלא להשתמש בהם.** Cholinesterase inhibitors slow cognitive decline modestly, without stopping it, and have relatively few side effects. They can be offered in Alzheimer disease and in dementia with Lewy bodies. A slow pulse, atrioventricular block, syncope or unintended weight loss is a reason to stop the drug in that patient, not to avoid it in everyone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". במטופלים עם דמנציה על רקע מחלת גופיפי לווי (Lewy Body), יש לבדוק ביומרקרים ב-CSF על מנת לאשר את האבחנה.** Cerebrospinal fluid alpha-synuclein testing is still being evaluated. It is not required to confirm dementia with Lewy bodies."
+          "body": ". במטופלים עם דמנציה על רקע מחלת גופיפי לווי (Lewy Body), יש לבדוק ביומרקרים ב-CSF על מנת לאשר את האבחנה.** Cerebrospinal fluid alpha-synuclein testing is still being evaluated. It is not required to confirm dementia with Lewy bodies. Cerebrospinal fluid markers do help to confirm or exclude Alzheimer disease once cognition is impaired."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exam: The credited statement treats the inherited apolipoprotein E ε4 variant itself as unchangeable. Now: A carrier can still lower overall dementia risk by addressing modifiable factors.**\n"
+        "text": "**ApoE4 is a strong inherited risk factor, and no treatment removes the allele. A carrier's overall risk of dementia can still be lowered by treating modifiable factors.**\n"
       },
       {
         "options": [
@@ -244448,7 +244448,7 @@
         ]
       },
       {
-        "text": "\nTrap: The model estimates the share of cases attributable to risk factors across a population. It cannot tell a particular patient how much benefit to expect from treatment.\n\nKey note: The published key credits the claim that no intervention can lower a carrier’s risk. Yet the cited source states that dementia risk is modifiable regardless of apolipoprotein E genotype.\n\nReference · Livingston et al., Lancet 2024;404, p. 573 (Key messages), pp. 584, 594, 604, 607–608 (author manuscript, PDF pp. 5, 47, 52); Livingston et al., Lancet 2020;396, p. 428, Figure 7."
+        "text": "\nTrap: It is tempting to choose the 14 risk factors, because the number 14 is right. Even removing all of them would in theory prevent nearly half of dementias, not over 60%.\n\nKey note: The published key credits the claim that no intervention can lower a carrier’s risk. Yet the cited source states that dementia risk is modifiable regardless of apolipoprotein E genotype.\n\nReference · Livingston et al., Lancet 2024;404, p. 573 (Key messages), pp. 584, 594, 604, 607–608 (author manuscript, PDF pp. 3, 5, 21, 33, 47, 52); Hazzard 8e, ch. 59, pp. 895, 911."
       }
     ]
   },
