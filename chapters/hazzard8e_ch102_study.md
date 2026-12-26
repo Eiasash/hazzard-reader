@@ -20,7 +20,7 @@ Nine flags suggest a systemic disease and justify imaging.
 
 <span data-exam-ids="mcq-79bfe3e8ec7ff4a5fc6fbe82" data-reader-metadata="exam"></span>**Pain at night, or pain that rest does not relieve**, is a red flag too, for tumor or infection<span class="study-source-link"> (Harrison 22e, p. 126)</span>. Inflammatory pain also wakes him, usually after midnight. Pain on movement that **eases with rest** is mechanical.
 
-**Exam:** pain that is worse at night was the red flag, not pain on movement (Basic, 2023).
+**Exam:** pain that is worse at night was the red flag, not pain on movement (Basic exam, 2023).
 
 **Exam:** when diabetes and long steroid use are both offered, choose the steroids, although the book lists both (2022).
 
@@ -276,8 +276,6 @@ Before surgery, films in flexion and extension show an unstable spine, which dec
 - In the Maine study the difference was no longer significant after 10 years.
 - Complications occur in 1.8% to 18%, and older adults have more. They include infection, a torn dura, nerve or vessel injury and epidural hematoma, and later implant failure, nonunion or degeneration of the next level.
 
-The book doubts SPORT in older patients, but the average age it prints is too low (see Book quirks).
-
 ## Pills, exercise and low mood
 
 This is about **chronic** back pain, not a fresh fracture (see above).
@@ -315,7 +313,7 @@ An Israeli study found back pain in 44% of 70-year-olds and 58% of 77-year-olds.
 
 Back pain returns more often in women and with depressive symptoms, arthritis, or two or more chronic conditions. It also disables them more, and people with a weak grip or weak hips.
 
-In **diffuse idiopathic skeletal hyperostosis (DISH)** the ligaments calcify, in a band that flows along the front and side of at least 4 adjacent vertebrae. Disc height remains preserved, without apophyseal ankylosis. The book says “relatively” preserved. The spine may be stiff, but most studies find no link with back pain. It needs no treatment.
+In **diffuse idiopathic skeletal hyperostosis (DISH)** the ligaments calcify, in a band that flows along the front and side of at least 4 adjacent vertebrae. Disc height remains relatively preserved, without apophyseal ankylosis. The spine may be stiff, but most studies find no link with back pain. It needs no treatment.
 
 ## Book quirks
 
