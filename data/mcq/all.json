@@ -902,7 +902,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**The largest absolute decline in estimated clearance is from creatinine 0.8 to 1.5. Comparing stable values at a fixed age and weight, clearance varies inversely with creatinine.**\n\n**A. בעליית קריאטנין מ-0.8 ל-1.5.** She starts at her highest clearance. Losing nearly half of it here costs more filtration than a comparable fraction later.\n**B. בעליית קריאטנין מ-1.5 ל-3.** Doubling creatinine from 1.5 to 3 halves estimated clearance. That is the largest proportional fall, but it starts from a lower value.\n**C. בעליית קריאטנין מ-3 ל-5.5.** The rise from 3 to 5.5 looks largest on the laboratory sheet. By then little of her original clearance remains.\n**D. בכולם יש ירידה דומה ב-GFR.** The three changes are similar as fractions of the preceding clearance. Their absolute effects differ.\n\nTrap: A near-normal creatinine can already conceal impaired kidney function in an older person. Do not dismiss the early rise just because the numbers are small.\n\nReference · Hazzard 8e, Ch. 82, p. 1268, Figure 82-1.",
+    "explanation": "**The largest absolute decline in estimated clearance is from creatinine 0.8 to 1.5. Comparing stable values at a fixed age and weight, clearance varies inversely with creatinine.**\n\n**A. בעליית קריאטנין מ-0.8 ל-1.5.** Cockcroft-Gault multiplies (140 minus age) by the weight and divides by 72 times creatinine, so here only creatinine changes the result. Divide 1 by 0.8, by 1.5, by 3 and by 5.5, and the first step shows the biggest drop. She loses the most there because she starts at her highest clearance.\n**B. בעליית קריאטנין מ-1.5 ל-3.** Doubling creatinine from 1.5 to 3 halves estimated clearance. That is the largest proportional fall, but it starts from a lower value.\n**C. בעליית קריאטנין מ-3 ל-5.5.** The rise from 3 to 5.5 looks largest on the laboratory sheet. By then little of her original clearance remains.\n**D. בכולם יש ירידה דומה ב-GFR.** The three changes are similar as fractions of the preceding clearance. Their absolute effects differ.\n\nTrap: A near-normal creatinine can already conceal impaired kidney function in an older person. Do not dismiss the early rise just because the numbers are small.\n\nReference · Hazzard 8e, Ch. 82, p. 1268, Figure 82-1.",
     "ref": "Hazzard 7e · Figure 86-1",
     "images": [],
     "topic": 73,
@@ -920,7 +920,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בעליית קריאטנין מ-0.8 ל-1.5.** She starts at her highest clearance. Losing nearly half of it here costs more filtration than a comparable fraction later."
+          "body": ". בעליית קריאטנין מ-0.8 ל-1.5.** Cockcroft-Gault multiplies (140 minus age) by the weight and divides by 72 times creatinine, so here only creatinine changes the result. Divide 1 by 0.8, by 1.5, by 3 and by 5.5, and the first step shows the biggest drop. She loses the most there because she starts at her highest clearance."
         }
       ],
       [
@@ -2540,7 +2540,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Taper brotizolam gradually while starting cognitive behavioral therapy for insomnia. After years of nightly dosing she needs both withdrawal prevention and durable relief.**\n\n**A. הפסקה מידית של BROTIZOLAM בעקבות הנפילות, גם במחיר של הפרעה בשינה.** Her falls make continued use hazardous, but abrupt withdrawal can cause rebound insomnia.\n**B. החלפה של הטיפול מ- BROTIZOLAM ל- TRAZODIL.** She has no clear depressive symptoms, and trazodone can worsen postural hypotension in someone already falling.\n**C. הפחתה הדרגתית של הטיפול ב BROTIZOLAM ובמקביל הפניה לטיפול קוגניטיבי התנהגותי להפרעות שינה.** Tapering addresses physical dependence. Behavioral therapy can sustain the improvement in sleep longer than medication.\n**D. הערכה במעבדת שינה לקביעת דפוס השינה והתאמת טיפול תרופתי.** Reserve a sleep study for suspected coexisting disease such as sleep apnea. Longstanding insomnia alone does not require it.\n\nTrap: An early response to trazodone may mislead. In a study of people without depression the benefit faded after two weeks.\n\nReference · Hazzard 8e, ch. 44, pp. 658–661; ch. 68, p. 1065.",
+    "explanation": "**Taper brotizolam gradually while starting cognitive behavioral therapy for insomnia. After years of nightly dosing she needs both withdrawal prevention and durable relief.**\n\n**A. הפסקה מידית של BROTIZOLAM בעקבות הנפילות, גם במחיר של הפרעה בשינה.** Her falls make continued use hazardous, but abrupt withdrawal can cause rebound insomnia.\n**B. החלפה של הטיפול מ- BROTIZOLAM ל- TRAZODIL.** She has no clear depressive symptoms, and trazodone can worsen postural hypotension in someone already falling.\n**C. הפחתה הדרגתית של הטיפול ב BROTIZOLAM ובמקביל הפניה לטיפול קוגניטיבי התנהגותי להפרעות שינה.** Daily use for more than 30 days can bring physical dependence, so a benzodiazepine is tapered. Behavioral therapy can sustain the improvement in sleep longer than medication.\n**D. הערכה במעבדת שינה לקביעת דפוס השינה והתאמת טיפול תרופתי.** Reserve a sleep study for suspected coexisting disease such as sleep apnea. Longstanding insomnia alone does not require it.\n\nTrap: An early response to trazodone may mislead. In a study of people without depression the benefit faded after two weeks.\n\nReference · Hazzard 8e, ch. 44, pp. 658–661; ch. 68, p. 1065.",
     "ref": "Hazzard 7e · p. 780",
     "images": [],
     "topic": 13,
@@ -2572,7 +2572,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפחתה הדרגתית של הטיפול ב BROTIZOLAM ובמקביל הפניה לטיפול קוגניטיבי התנהגותי להפרעות שינה.** Tapering addresses physical dependence. Behavioral therapy can sustain the improvement in sleep longer than medication."
+          "body": ". הפחתה הדרגתית של הטיפול ב BROTIZOLAM ובמקביל הפניה לטיפול קוגניטיבי התנהגותי להפרעות שינה.** Daily use for more than 30 days can bring physical dependence, so a benzodiazepine is tapered. Behavioral therapy can sustain the improvement in sleep longer than medication."
         }
       ],
       [
@@ -12677,7 +12677,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A Garden I femoral neck fracture is nondisplaced and suits internal fixation. Displacement in an older adult generally favors joint replacement.**\n\n**A. בשבר nondisplaced fracture Garden type I הניתוח המתאים הוא internal fixation.** Garden I and II describe impacted or nondisplaced fractures. Fixation preserves the femoral head.\n**B. בשבר displaced femoral-neck fracture הניתוח המתאים הוא internal fixation.** With displacement at his age, joint replacement is generally preferred to internal fixation.\n**C. בשבר Intertrochanteric hip fractures הניתוח המתאים הוא arthroplasty.** A sliding hip screw commonly fixes a stable intertrochanteric fracture. An unstable or reverse-oblique pattern favors an intramedullary nail.\n**D. בשבר displaced femoral-neck fracture בחולה זה עדיף טיפול שמרני ללא ניתוח.** Nonoperative care has been associated with higher mortality. His age and chronic illnesses alone do not establish that surgery is unsuitable.\n\nTrap: Displacement can disrupt the blood supply to the femoral head. That is why preserving the head by internal fixation is a different decision after a displaced fracture.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 1–2 and 4–8.",
+    "explanation": "**A Garden I femoral neck fracture is nondisplaced and suits internal fixation. Displacement in an older adult generally favors joint replacement.**\n\n**A. בשבר nondisplaced fracture Garden type I הניתוח המתאים הוא internal fixation.** Garden I and II describe impacted or nondisplaced fractures. Fixation preserves the femoral head.\n**B. בשבר displaced femoral-neck fracture הניתוח המתאים הוא internal fixation.** With displacement, joint replacement is generally preferred to internal fixation from age 65.\n**C. בשבר Intertrochanteric hip fractures הניתוח המתאים הוא arthroplasty.** A sliding hip screw commonly fixes a stable intertrochanteric fracture. An unstable or reverse-oblique pattern favors an intramedullary nail.\n**D. בשבר displaced femoral-neck fracture בחולה זה עדיף טיפול שמרני ללא ניתוח.** Nonoperative care has been associated with higher mortality. His age and chronic illnesses alone do not establish that surgery is unsuitable.\n\nTrap: Displacement can disrupt the blood supply to the femoral head. That is why preserving the head by internal fixation is a different decision after a displaced fracture.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 1–2 and 4–8.",
     "ref": "Management of Acute Hip Fracture",
     "images": [],
     "topic": 48,
@@ -12710,7 +12710,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בשבר displaced femoral-neck fracture הניתוח המתאים הוא internal fixation.** With displacement at his age, joint replacement is generally preferred to internal fixation."
+          "body": ". בשבר displaced femoral-neck fracture הניתוח המתאים הוא internal fixation.** With displacement, joint replacement is generally preferred to internal fixation from age 65."
         }
       ],
       [
@@ -183037,7 +183037,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**After seven years of alendronate without a fracture, reassess her risk. A temporary bisphosphonate holiday can be considered after three to five years if fracture risk is low or moderate.**\n\n**A. להמשך טיפול ב- ALENDRONATE.** Continuing alendronate beyond five years can benefit patients who remain at high risk. Her history includes no prior fragility fracture.\n**B. להמשיך טיפול ב- ALENDRONATE ולהוסיף טיפול ב- TERIPARATIDE (FORTEO).** Adding teriparatide to alendronate can blunt the gain in bone density. An antiresorptive is used after a course of teriparatide to preserve that gain.\n**C. להפסיק טיפול ב- ALENDRONATE.** Alendronate retains some protection after stopping, making a monitored pause reasonable if reassessment confirms lower risk. Denosumab loses protection after withdrawal and should not be given the same holiday.\n**D. להפסיק טיפול ב- ALENDRONATE ולתת טיפול ב- TERIPARATIDE (FORTEO).** Teriparatide may be considered with a T-score below −3.5 or with existing fractures and a T-score below −2.5. Her femoral neck T-score is −2.22 and she has no fracture history.\n\nTrap: Switching to teriparatide would also stop alendronate, but reaching seven years calls for reassessing fracture risk rather than automatically starting an anabolic drug.\n\nReference · Hazzard 8e, ch. 51, pp. 776–777.",
+    "explanation": "**After seven years of alendronate without a fracture, reassess her risk. A temporary bisphosphonate holiday can be considered after three to five years if fracture risk is low or moderate.**\n\n**A. להמשך טיפול ב- ALENDRONATE.** Continuing alendronate beyond five years can benefit patients who remain at high risk. Her history includes no prior fragility fracture.\n**B. להמשיך טיפול ב- ALENDRONATE ולהוסיף טיפול ב- TERIPARATIDE (FORTEO).** Adding teriparatide to alendronate can blunt the gain in bone density. An antiresorptive is used after a course of teriparatide to preserve that gain.\n**C. להפסיק טיפול ב- ALENDRONATE.** Alendronate retains some protection after stopping, making a monitored pause reasonable if reassessment confirms lower risk. Denosumab loses protection after withdrawal and should not be given the same holiday.\n**D. להפסיק טיפול ב- ALENDRONATE ולתת טיפול ב- TERIPARATIDE (FORTEO).** Teriparatide may be considered with a T-score below −3.5, with existing fractures and a T-score below −2.5, or when fractures or bone loss go on after 2 years of a bisphosphonate. Her femoral neck T-score is −2.22 and she has no fracture history.\n\nTrap: Switching to teriparatide would also stop alendronate, but reaching seven years calls for reassessing fracture risk rather than automatically starting an anabolic drug.\n\nReference · Hazzard 8e, ch. 51, pp. 776–777.",
     "ref": "Hazzard 7e · p. 1818-1819",
     "images": [],
     "topic": 15,
@@ -183081,7 +183081,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". להפסיק טיפול ב- ALENDRONATE ולתת טיפול ב- TERIPARATIDE (FORTEO).** Teriparatide may be considered with a T-score below −3.5 or with existing fractures and a T-score below −2.5. Her femoral neck T-score is −2.22 and she has no fracture history."
+          "body": ". להפסיק טיפול ב- ALENDRONATE ולתת טיפול ב- TERIPARATIDE (FORTEO).** Teriparatide may be considered with a T-score below −3.5, with existing fractures and a T-score below −2.5, or when fractures or bone loss go on after 2 years of a bisphosphonate. Her femoral neck T-score is −2.22 and she has no fracture history."
         }
       ]
     ],
@@ -187441,7 +187441,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A change in head position can trigger sudden spinning in benign paroxysmal positional vertigo. Each spell typically lasts less than a minute.**\n\n**A. Benign Paroxysmal Positional Vertigo מופיע באופן פתאומי, לפעמים לאחר תנועה חדה עם הראש.** Moving the head shifts loose particles in a semicircular canal. Brief spinning with rotatory nystagmus during positional testing supports the diagnosis.\n**B. ב- Ménière Disease הסחרחורת היא ממושכת ויומיומית.** Ménière disease causes separate attacks rather than daily continuous vertigo. Hearing can worsen during attacks and improve between them.\n**C. ב - Acoustic Neuroma החולה מתלונן בדרך כלל על TRUE VERTIGO.** Look for gradual unilateral hearing loss, especially at high frequencies. Slow vestibular loss allows compensation, making true vertigo less typical.\n**D. ב- Recurrent Vestibulopathy ניתן למצוא ירידה ניכרת בשמיעה באוזן אחת.** Recurrent vestibulopathy causes episodes of vertigo lasting hours. Marked unilateral hearing loss should prompt evaluation for Ménière disease or a vestibular schwannoma.\n\nTrap: A vestibular schwannoma grows slowly enough for the brain to compensate. Progressive hearing loss is a better clue than sudden spinning.\n\n\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 670, 673–674, 676 (exam list cited 7th ed., pp. 753–755); Harrison's Principles of Internal Medicine, 22nd ed., Ch. 24, p. 164.",
+    "explanation": "**A change in head position can trigger sudden spinning in benign paroxysmal positional vertigo. Each spell typically lasts less than a minute.**\n\n**A. Benign Paroxysmal Positional Vertigo מופיע באופן פתאומי, לפעמים לאחר תנועה חדה עם הראש.** Moving the head shifts loose particles in a semicircular canal. Brief spinning with rotatory nystagmus during positional testing supports the diagnosis.\n**B. ב- Ménière Disease הסחרחורת היא ממושכת ויומיומית.** Ménière disease causes separate attacks of 20 minutes to 12 hours, not daily vertigo. Hearing can worsen during attacks and improve between them.\n**C. ב - Acoustic Neuroma החולה מתלונן בדרך כלל על TRUE VERTIGO.** Look for gradual unilateral hearing loss, especially at high frequencies. Slow vestibular loss allows compensation, making true vertigo less typical.\n**D. ב- Recurrent Vestibulopathy ניתן למצוא ירידה ניכרת בשמיעה באוזן אחת.** Recurrent vestibulopathy causes episodes of vertigo lasting hours. Marked unilateral hearing loss should prompt evaluation for Ménière disease or a vestibular schwannoma.\n\nTrap: A vestibular schwannoma grows slowly enough for the brain to compensate. Progressive hearing loss is a better clue than sudden spinning.\n\n\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 670, 673–674, 676 (exam list cited 7th ed., pp. 753–755); Harrison's Principles of Internal Medicine, 22nd ed., Ch. 24, p. 164; Lopez-Escamez et al., Diagnostic criteria for Ménière’s disease, Journal of Vestibular Research 2015, abstract.",
     "ref": "Hazzard 7e · p. 753-755",
     "images": [],
     "topic": 46,
@@ -187472,7 +187472,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ב- Ménière Disease הסחרחורת היא ממושכת ויומיומית.** Ménière disease causes separate attacks rather than daily continuous vertigo. Hearing can worsen during attacks and improve between them."
+          "body": ". ב- Ménière Disease הסחרחורת היא ממושכת ויומיומית.** Ménière disease causes separate attacks of 20 minutes to 12 hours, not daily vertigo. Hearing can worsen during attacks and improve between them."
         }
       ],
       [
@@ -187515,7 +187515,7 @@
         ]
       },
       {
-        "text": "\nTrap: A vestibular schwannoma grows slowly enough for the brain to compensate. Progressive hearing loss is a better clue than sudden spinning.\n\n\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 670, 673–674, 676 (exam list cited 7th ed., pp. 753–755); Harrison's Principles of Internal Medicine, 22nd ed., Ch. 24, p. 164."
+        "text": "\nTrap: A vestibular schwannoma grows slowly enough for the brain to compensate. Progressive hearing loss is a better clue than sudden spinning.\n\n\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 670, 673–674, 676 (exam list cited 7th ed., pp. 753–755); Harrison's Principles of Internal Medicine, 22nd ed., Ch. 24, p. 164; Lopez-Escamez et al., Diagnostic criteria for Ménière’s disease, Journal of Vestibular Research 2015, abstract."
       }
     ]
   },
@@ -188258,7 +188258,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The short PR interval and slurred upstroke (delta wave) indicate ventricular preexcitation. If testing is indicated, use pharmacologic stress imaging because his hip limits exercise and preexcitation makes ST changes unreliable.**\n\nLook for the delta wave in I, aVL and V4 to V6. The negative complexes in III and aVF can mimic an old inferior infarct.\n\n**א. אין צורך בבירור קרדיאלי נוסף לפני ניתוח זה.** His limited exercise capacity and cardiovascular risk factors warrant risk assessment before dismissing further testing.\n**ב. יש צורך מבחן מאמץ על הליכון חשמלי או אופני כושר.** Hip pain can stop a treadmill or bicycle test before his heart reaches an adequate workload. Even if he reaches it, preexcitation can mask ischemic changes on the tracing.\n**ג. יש צורך צנתור קורונרי לאחר הכנה כילייתית.** Angiography would be more appropriate if he had refractory angina or suspected severe coronary disease.\n**ד. יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise. First confirm elevated perioperative risk and that the result would change management.\n\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 2094, 3906–3907, Table 492-2. June 2022 subspecialty image booklet, tracing 1. Harrison 22e, pp. 1873, 2094.",
+    "explanation": "**The short PR interval and slurred upstroke (delta wave) indicate ventricular preexcitation. If testing is indicated, use pharmacologic stress imaging because his hip limits exercise and preexcitation makes ST changes unreliable.**\n\nLook for the delta wave in I, aVL and V4 to V6. The negative complexes in III and aVF can mimic an old inferior infarct.\n\n**א. אין צורך בבירור קרדיאלי נוסף לפני ניתוח זה.** His limited exercise capacity and cardiovascular risk factors warrant risk assessment before dismissing further testing.\n**ב. יש צורך מבחן מאמץ על הליכון חשמלי או אופני כושר.** Hip pain can stop a treadmill or bicycle test before his heart reaches an adequate workload. Even if he reaches it, preexcitation can mask ischemic changes on the tracing.\n**ג. יש צורך צנתור קורונרי לאחר הכנה כילייתית.** Angiography would be more appropriate if he had refractory angina or suspected severe coronary disease.\n**ד. יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise. It is for patients at elevated risk whose fitness is unknown or below 4 metabolic equivalents (less than a flight of stairs), when the result would change management.\n\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 2094, 3906–3907, Table 492-2. June 2022 subspecialty image booklet, tracing 1. Harrison 22e, pp. 1873, 2094.",
     "ref": "GRS — Perioperative Care",
     "images": [
       "data/mcq/images/6061dda9b4d47f6fb51f.png"
@@ -188298,7 +188298,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise. First confirm elevated perioperative risk and that the result would change management."
+          "body": ". יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise. It is for patients at elevated risk whose fitness is unknown or below 4 metabolic equivalents (less than a flight of stairs), when the result would change management."
         }
       ]
     ],
@@ -188871,7 +188871,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Two years after stenting, holding clopidogrel for 5 to 7 days reduces surgical bleeding risk. Continuing a single antiplatelet drug can also be reasonable if the bleeding risk is acceptable.**\n\n**A. יש להפסיק טיפול ב CLOPIDOGREL 5-7 ימים לפני הניתוח למניעת דמם.** Allow five days between the last clopidogrel dose and elective surgery if interruption is chosen. Continue aspirin if already prescribed unless bleeding could be catastrophic.\n**B. יש להפסיק טיפול ב- CLOPIDOGREL שבוע לפני הניתוח ולתת טיפול חלופי ב- ENOXAPARIN (קלקסן).** Enoxaparin bridging applies to selected patients taking warfarin and does not replace the antiplatelet effect of clopidogrel.\n**C. אין צורך להפסיק את הטיפול. מדובר בניתוח שניתן לבצע תחת נוגדי טסיות.** In noncardiac surgery, bleeding requiring another intervention was not significantly more frequent with antiplatelet treatment.\n**D. יש להפסיק CLOPIDOGREL רק אם הניתוח מבוצע בהרדמה ספינלית.** Coordinate this decision with the surgical and cardiac teams. Bleeding during a major operation matters under general anesthesia too.\n\nTrap: If clopidogrel is interrupted, agree on early postoperative resumption because a plan that ends with the last preoperative dose is incomplete.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Two years after stent placement, the decision depends on bleeding and thrombotic risk. If interruption is needed, clopidogrel is generally stopped five days before surgery. Continuation requires an acceptable bleeding risk.\n\nReference · Hazzard 8e, pp. 380, 388. Harrison 22e, pp. 944, 3907–3908. Columbo et al., Ann Surg 2018.",
+    "explanation": "**Two years after stenting, holding clopidogrel for 5 to 7 days reduces surgical bleeding risk. Continuing a single antiplatelet drug can also be reasonable if the bleeding risk is acceptable.**\n\n**A. יש להפסיק טיפול ב CLOPIDOGREL 5-7 ימים לפני הניתוח למניעת דמם.** Elective surgery waits 6 months after an elective stent and 12 months after an acute coronary syndrome, and he is past both. Allow five days between the last clopidogrel dose and elective surgery if interruption is chosen. Continue aspirin if already prescribed unless bleeding could be catastrophic.\n**B. יש להפסיק טיפול ב- CLOPIDOGREL שבוע לפני הניתוח ולתת טיפול חלופי ב- ENOXAPARIN (קלקסן).** Enoxaparin bridging applies to selected patients taking warfarin and does not replace the antiplatelet effect of clopidogrel.\n**C. אין צורך להפסיק את הטיפול. מדובר בניתוח שניתן לבצע תחת נוגדי טסיות.** In noncardiac surgery, bleeding requiring another intervention was not significantly more frequent with antiplatelet treatment.\n**D. יש להפסיק CLOPIDOGREL רק אם הניתוח מבוצע בהרדמה ספינלית.** Coordinate this decision with the surgical and cardiac teams. Bleeding during a major operation matters under general anesthesia too.\n\nTrap: If clopidogrel is interrupted, agree on early postoperative resumption because a plan that ends with the last preoperative dose is incomplete.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Two years after stent placement, the decision depends on bleeding and thrombotic risk. If interruption is needed, clopidogrel is generally stopped five days before surgery. Continuation requires an acceptable bleeding risk.\n\nReference · Hazzard 8e, pp. 380, 388. Harrison 22e, pp. 944, 3907–3908. Columbo et al., Ann Surg 2018.",
     "ref": "GRS — Preoperative Care",
     "images": [],
     "topic": 38,
@@ -188889,7 +188889,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". יש להפסיק טיפול ב CLOPIDOGREL 5-7 ימים לפני הניתוח למניעת דמם.** Allow five days between the last clopidogrel dose and elective surgery if interruption is chosen. Continue aspirin if already prescribed unless bleeding could be catastrophic."
+          "body": ". יש להפסיק טיפול ב CLOPIDOGREL 5-7 ימים לפני הניתוח למניעת דמם.** Elective surgery waits 6 months after an elective stent and 12 months after an acute coronary syndrome, and he is past both. Allow five days between the last clopidogrel dose and elective surgery if interruption is chosen. Continue aspirin if already prescribed unless bleeding could be catastrophic."
         }
       ],
       [
@@ -192080,7 +192080,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A previous vertebral fracture predicts another fracture. The risk is particularly important in the first few years after the initial event.**\n\n**A. שבר קודם בגולגולת, אך לא בעצמות האף, מהווה גורם סיכון לשבר נוסף.** Skull and facial fractures are both excluded from the usual fragility fracture definition. The proposed distinction between them is misleading.\n**B. צפיפות עצם אינה מנבאת את הסיכון לשבר בחוליה בגברים.** Bone density helps predict fracture risk in men as well as women. Consider measuring it after a low-trauma fracture in a man.\n**C. שבר קודם בחוליה מהווה גורם סיכון לשבר נוסף.** Over 20% of people who sustain a fracture have another within 5 years. A prior fracture is a reason to assess the need for osteoporosis treatment.\n**D. עודף משקל מעלה את הסיכון לשבר בחוליה.** Low body weight is a recognized fracture risk. Obesity is associated with back pain, which is a different outcome.\n\nTrap: The bone density statement is tempting because, in a study of 257 men aged 70 and older, most fractures occurred at T-scores better than −2.5, yet the men with lower T-scores still had a higher fracture rate.\n\nReference · Hazzard 8e, ch. 51, pp. 768–771, Table 51-4, and ch. 102, pp. 1631, 1640; Harrison 22e, Ch. 423, pp. 3291, 3293, 3298.",
+    "explanation": "**A previous vertebral fracture predicts another fracture. The risk is particularly important in the first few years after the initial event.**\n\n**A. שבר קודם בגולגולת, אך לא בעצמות האף, מהווה גורם סיכון לשבר נוסף.** Skull and facial fractures are both excluded from the usual fragility fracture definition. The proposed distinction between them is misleading.\n**B. צפיפות עצם אינה מנבאת את הסיכון לשבר בחוליה בגברים.** Bone density helps predict fracture risk in men as well as women. Consider measuring it after a low-trauma fracture in a man.\n**C. שבר קודם בחוליה מהווה גורם סיכון לשבר נוסף.** Over 20% of people who sustain a fracture have another within 5 years. A prior fracture is a reason to assess the need for osteoporosis treatment.\n**D. עודף משקל מעלה את הסיכון לשבר בחוליה.** A low body weight, below about 58 kg, is a recognized fracture risk. Obesity is associated with back pain, which is a different outcome.\n\nTrap: The bone density statement is tempting because, in a study of 257 men aged 70 and older, most fractures occurred at T-scores better than −2.5, yet the men with lower T-scores still had a higher fracture rate.\n\nReference · Hazzard 8e, ch. 51, pp. 768–771, Table 51-4, and ch. 102, pp. 1631, 1640; Harrison 22e, Ch. 423, pp. 3291, 3293, 3298.",
     "ref": "Harrison · p. 404",
     "images": [],
     "topic": 15,
@@ -192127,7 +192127,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עודף משקל מעלה את הסיכון לשבר בחוליה.** Low body weight is a recognized fracture risk. Obesity is associated with back pain, which is a different outcome."
+          "body": ". עודף משקל מעלה את הסיכון לשבר בחוליה.** A low body weight, below about 58 kg, is a recognized fracture risk. Obesity is associated with back pain, which is a different outcome."
         }
       ]
     ],
@@ -196508,7 +196508,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Osteonecrosis of the jaw is a rare complication of denosumab. Atypical femoral fracture is another uncommon concern with prolonged suppression of bone resorption.**\n\n**A. אוסטאונקרוזיס של הלסת.** Look for exposed necrotic jawbone that fails to heal within 8 weeks.\n**B. אי ספיקה כלייתית חדה.** Renal toxicity is a concern with bisphosphonates. In advanced kidney disease the major denosumab concern is severe hypocalcemia.\n**C. החמרה באי ספיקת לב.** Cardiovascular events are a safety concern with romosozumab. Worsening heart failure is not a characteristic denosumab reaction.\n**D. טרומבוציטוזיס.** A high platelet count prompts evaluation for iron deficiency, infection, inflammation or a marrow disorder. It is not a typical denosumab effect.\n\nTrap: Kidney impairment changes what you monitor when giving denosumab. Check serum calcium closely in advanced disease.\n\nReference · Hazzard 8e, ch. 51, pp. 774, 777, Table 51-5; Prolia (denosumab) label, 2026; Harrison 22e, Ch. 423, pp. 3304, 3307; Harrison 22e, p. 925.",
+    "explanation": "**Osteonecrosis of the jaw is a rare complication of denosumab. Atypical femoral fracture is another uncommon concern with prolonged suppression of bone resorption.**\n\n**A. אוסטאונקרוזיס של הלסת.** Look for exposed necrotic jawbone that fails to heal within 8 weeks.\n**B. אי ספיקה כלייתית חדה.** Renal toxicity is a concern with bisphosphonates. Below a GFR of 30 mL/min the major denosumab concern is severe hypocalcemia.\n**C. החמרה באי ספיקת לב.** Cardiovascular events are a safety concern with romosozumab. Worsening heart failure is not a characteristic denosumab reaction.\n**D. טרומבוציטוזיס.** A high platelet count prompts evaluation for iron deficiency, infection, inflammation or a marrow disorder. It is not a typical denosumab effect.\n\nTrap: Kidney impairment changes what you monitor when giving denosumab. Check serum calcium closely in advanced disease.\n\nReference · Hazzard 8e, ch. 51, pp. 774, 777, Table 51-5; Prolia (denosumab) label, 2026; Harrison 22e, Ch. 423, pp. 3304, 3307; Harrison 22e, p. 925.",
     "ref": "Harrison · p. 2956",
     "images": [],
     "topic": 15,
@@ -196532,7 +196532,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אי ספיקה כלייתית חדה.** Renal toxicity is a concern with bisphosphonates. In advanced kidney disease the major denosumab concern is severe hypocalcemia."
+          "body": ". אי ספיקה כלייתית חדה.** Renal toxicity is a concern with bisphosphonates. Below a GFR of 30 mL/min the major denosumab concern is severe hypocalcemia."
         }
       ],
       [
@@ -198411,7 +198411,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Bioimpedance estimates muscle mass. A handgrip test measures how much force the patient can generate.**\n\n**A. מדידת כוח שריר בשימוש ב Dual Energy X-ray Absorptiometry (DXA).** Dual-energy x-ray absorptiometry estimates lean mass in the arms and legs. You still need a strength measurement such as handgrip.\n**B. מדידת מסת שריר בשימוש בכוח לחיצה Hand Grip.** Weak grip raises suspicion of sarcopenia, but it cannot tell you how much muscle is present.\n**C. מדידת כוח שריר בשימוש ב The Short Physical Performance Battery (SPPB).** The battery combines standing balance, walking speed and chair rises. The total measures physical performance.\n**D. מדידת מסת שריר בשימוש ב Bioimpedance Absorptiometry (BIA).** Bioimpedance estimates muscle mass at the bedside. Its accuracy depends on using equations suited to the device and population.\n\nTrap: A chair rise alone can stand in for a strength test. The whole battery also tests balance and walking speed.\n\nReference · Hazzard 8e, ch. 49, pp. 734–736.",
+    "explanation": "**Bioimpedance estimates muscle mass. A handgrip test measures how much force the patient can generate.**\n\n**A. מדידת כוח שריר בשימוש ב Dual Energy X-ray Absorptiometry (DXA).** DXA estimates lean mass in the arms and legs. You still need a strength measurement such as handgrip.\n**B. מדידת מסת שריר בשימוש בכוח לחיצה Hand Grip.** Weak grip raises suspicion of sarcopenia, but it cannot tell you how much muscle is present.\n**C. מדידת כוח שריר בשימוש ב The Short Physical Performance Battery (SPPB).** The battery combines standing balance, walking speed and chair rises. The total measures physical performance.\n**D. מדידת מסת שריר בשימוש ב Bioimpedance Absorptiometry (BIA).** Bioimpedance estimates muscle mass at the bedside. Its accuracy depends on using equations suited to the device and population.\n\nTrap: A chair rise alone can stand in for a strength test. The whole battery also tests balance and walking speed.\n\nReference · Hazzard 8e, ch. 49, pp. 734–736.",
     "ref": "Hazzard 8e · p. 732",
     "images": [],
     "topic": 47,
@@ -198440,7 +198440,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מדידת כוח שריר בשימוש ב Dual Energy X-ray Absorptiometry (DXA).** Dual-energy x-ray absorptiometry estimates lean mass in the arms and legs. You still need a strength measurement such as handgrip."
+          "body": ". מדידת כוח שריר בשימוש ב Dual Energy X-ray Absorptiometry (DXA).** DXA estimates lean mass in the arms and legs. You still need a strength measurement such as handgrip."
         }
       ],
       [
@@ -198511,7 +198511,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Read the stimulated cortisol as 10 µg/dL. At one hour this is below the assay-dependent cutoff of 16 to 18 µg/dL and supports adrenal insufficiency.**\n\n**A. טיפול ב- HYDROCORTISONE 20 מ\"ג בבוקר + 10 מ\"ג בערב.** The proposed 30 mg daily exceeds the usual replacement of 15 to 20 mg. A typical divided regimen gives 15 mg on waking and 5 mg at lunch, avoiding a late dose.\n**B. טיפול משולב ב- HYDROCORTISONE ו-FLUDROCORTISONE.** Primary adrenal failure with hyperkalemia or persistent hypotension despite adequate glucocorticoids favors adding fludrocortisone. His potassium is within the stated range, and his pressure has not been reassessed on replacement.\n**C. בזמן מחלת חום יש לקחת טיפול פי 3 מהמינון הקבוע.** For a febrile illness, the sick-day plan triples the usual daily hydrocortisone dose for three days. He needs medical review if he is not significantly better then.\n**D. טיפול ב- PREDNISONE במינון 10 מ\"ג.** Prednisone 10 mg is roughly equivalent to hydrocortisone 40 mg. That exceeds his usual replacement needs even though larger doses may be needed during illness.\n\nTrap: His low blood pressure makes fludrocortisone attractive, but the stimulation test does not establish primary adrenal failure. Secondary adrenal failure does not require mineralocorticoid replacement.\n\nKey note: The question and Hazzard print cortisol in mg/dL, but the intended unit is µg/dL. The exact response threshold depends on the assay. Hazzard gives a threefold dose for fever. Harrison describes doubling the routine oral dose during an illness with fever and bed rest.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3. Harrison 22e, pp. 3068–3069.",
+    "explanation": "**Read the stimulated cortisol as 10 µg/dL. At one hour this is below the assay-dependent cutoff of 16 to 18 µg/dL and supports adrenal insufficiency.**\n\n**A. טיפול ב- HYDROCORTISONE 20 מ\"ג בבוקר + 10 מ\"ג בערב.** The proposed 30 mg daily exceeds the usual replacement of 15 to 20 mg. A typical divided regimen gives 15 mg on waking and 5 mg at lunch, avoiding a late dose.\n**B. טיפול משולב ב- HYDROCORTISONE ו-FLUDROCORTISONE.** Primary adrenal failure with hyperkalemia or persistent hypotension despite adequate glucocorticoids favors adding fludrocortisone. His potassium is within the stated range, and his pressure has not been reassessed on replacement.\n**C. בזמן מחלת חום יש לקחת טיפול פי 3 מהמינון הקבוע.** With a fever of 38.6 °C or more, the sick-day plan triples the usual daily hydrocortisone dose for three days. He needs medical review if he is not significantly better then.\n**D. טיפול ב- PREDNISONE במינון 10 מ\"ג.** Prednisone 10 mg is roughly equivalent to hydrocortisone 40 mg. That exceeds his usual replacement needs even though larger doses may be needed during illness.\n\nTrap: His low blood pressure makes fludrocortisone attractive, but the stimulation test does not establish primary adrenal failure. Secondary adrenal failure does not require mineralocorticoid replacement.\n\nKey note: The question and Hazzard print cortisol in mg/dL, but the intended unit is µg/dL. The exact response threshold depends on the assay. Hazzard gives a threefold dose for fever. Harrison describes doubling the routine oral dose during an illness with fever and bed rest.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3. Harrison 22e, pp. 3068–3069.",
     "ref": "Hazzard 8e · p. 1531-1532",
     "images": [],
     "topic": 71,
@@ -198578,7 +198578,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בזמן מחלת חום יש לקחת טיפול פי 3 מהמינון הקבוע.** For a febrile illness, the sick-day plan triples the usual daily hydrocortisone dose for three days. He needs medical review if he is not significantly better then."
+          "body": ". בזמן מחלת חום יש לקחת טיפול פי 3 מהמינון הקבוע.** With a fever of 38.6 °C or more, the sick-day plan triples the usual daily hydrocortisone dose for three days. He needs medical review if he is not significantly better then."
         }
       ],
       [
@@ -199092,7 +199092,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Fatigable weakness with ptosis, dysphagia and dysarthria suggests myasthenia gravis. Test serum for antibodies against the acetylcholine receptor.**\n\n**A. ANTI-AChR RADIOIMMUNOASSAY בדם.** A positive antibody result supports the clinical diagnosis. These antibodies are more often detected in generalized disease than in purely ocular disease.\n**B. OLIGOCLONAL ANTIBODIES בניקור מותני.** Oligoclonal bands in the cerebrospinal fluid mark central inflammatory disease such as multiple sclerosis, whereas fatigable weakness reflects a disorder of the neuromuscular junction.\n**C. CERULOPLASMIN בדם.** Ceruloplasmin is the initial screening test for Wilson disease, a movement disorder among the neurologic causes of dysphagia, whereas fatigable ptosis with proximal weakness is the pattern of myasthenia gravis.\n**D. Anti-GQ1b IgG ANTIBODIES בדם.** Anti-GQ1b antibodies mark Miller Fisher syndrome, defined by ophthalmoplegia, ataxia and areflexia, none of which is described, whereas weakness after mild exertion fits myasthenia gravis.\n\nTrap: Eye symptoms may suggest testing for anti-GQ1b antibodies in Miller Fisher syndrome, but its characteristic ataxia and absent reflexes are not described. Her proximal weakness worsens with exertion.\n\nReference · Hazzard 8e, Ch. 31, p. 445, Table 31-3; Harrison 22e, Ch. 459, p. 3627, Table 459-1; Ch. 458, pp. 3617–3618; Ch. 52, p. 324; Ch. 143, p. 1124.",
+    "explanation": "**Fatigable weakness with ptosis, dysphagia and dysarthria suggests myasthenia gravis. Test serum for antibodies against the acetylcholine receptor.**\n\n**A. ANTI-AChR RADIOIMMUNOASSAY בדם.** A positive result makes the diagnosis definite. The test is positive in about 85% of generalized disease and 50% of purely ocular disease.\n**B. OLIGOCLONAL ANTIBODIES בניקור מותני.** Oligoclonal bands in the CSF mark central inflammatory disease such as multiple sclerosis, whereas fatigable weakness reflects a disorder of the neuromuscular junction.\n**C. CERULOPLASMIN בדם.** Ceruloplasmin is the initial screening test for Wilson disease, a movement disorder among the neurologic causes of dysphagia, whereas fatigable ptosis with proximal weakness is the pattern of myasthenia gravis.\n**D. Anti-GQ1b IgG ANTIBODIES בדם.** Anti-GQ1b antibodies mark Miller Fisher syndrome, defined by ophthalmoplegia, ataxia and areflexia, none of which is described, whereas weakness after mild exertion fits myasthenia gravis.\n\nTrap: Eye symptoms may suggest testing for anti-GQ1b antibodies in Miller Fisher syndrome, but its characteristic ataxia and absent reflexes are not described. Her proximal weakness worsens with exertion.\n\nReference · Hazzard 8e, Ch. 31, p. 445, Table 31-3; Harrison 22e, Ch. 459, p. 3627, Table 459-1; Ch. 458, pp. 3617–3618; Ch. 52, p. 324; Ch. 143, p. 1124.",
     "ref": "Harrison · p. 3511",
     "images": [],
     "topic": 56,
@@ -199109,14 +199109,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ANTI-AChR RADIOIMMUNOASSAY בדם.** A positive antibody result supports the clinical diagnosis. These antibodies are more often detected in generalized disease than in purely ocular disease."
+          "body": ". ANTI-AChR RADIOIMMUNOASSAY בדם.** A positive result makes the diagnosis definite. The test is positive in about 85% of generalized disease and 50% of purely ocular disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". OLIGOCLONAL ANTIBODIES בניקור מותני.** Oligoclonal bands in the cerebrospinal fluid mark central inflammatory disease such as multiple sclerosis, whereas fatigable weakness reflects a disorder of the neuromuscular junction."
+          "body": ". OLIGOCLONAL ANTIBODIES בניקור מותני.** Oligoclonal bands in the CSF mark central inflammatory disease such as multiple sclerosis, whereas fatigable weakness reflects a disorder of the neuromuscular junction."
         }
       ],
       [
@@ -200122,7 +200122,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**For severe metastatic bone pain despite nonopioid treatment, start oral oxycodone solution so the dose can be increased in small steps.**\n\n**A. להוסיף לטיפול מדבקת FENTA.** She takes no opioid, and transdermal fentanyl should be avoided in opioid-naive patients. It is for a patient already taking opioids, with the dose set from the previous 24-hour morphine equivalent dose.\n**B. להוסיף לטיפול T. LYRICA.** Pregabalin is a first-line drug for neuropathic pain in older adults. Her pain comes from bone metastases, the classic example of somatic nociceptive pain rather than neuropathic pain.\n**C. להוסיף לטיפול T. PERCOCET.** In a combination tablet the paracetamol limit can restrict how far the opioid dose can be increased.\n**D. להוסיף לטיפול syr. OXYCOD.** When oxycodone is started, the oral solution is the preferred form because small doses can be titrated, and it also suits patients who have difficulty swallowing. As a single drug it avoids the acetaminophen ceiling that typically dictates the maximum dose of combined opioids.\n\nTrap: Before adding Percocet, count its paracetamol along with the 3 g she already takes each day.\n\nReference · Hazzard 8e, ch. 68, pp. 1060–1061, 1064–1065, Table 68-6; Harrison 22e, p. 80; Israeli Medical Association pain management position paper 2025, pp. 11, 15–16.",
+    "explanation": "**For severe metastatic bone pain despite nonopioid treatment, start oral oxycodone solution so the dose can be increased in small steps.**\n\n**A. להוסיף לטיפול מדבקת FENTA.** She takes no opioid, and transdermal fentanyl should be avoided in opioid-naive patients. It is for a patient already taking opioids, with the dose set from the previous 24-hour morphine equivalent dose.\n**B. להוסיף לטיפול T. LYRICA.** Pregabalin is a first-line drug for neuropathic pain in older adults. Her pain comes from bone metastases, the classic example of somatic nociceptive pain rather than neuropathic pain.\n**C. להוסיף לטיפול T. PERCOCET.** In a combination tablet the paracetamol limit can restrict how far the opioid dose can be increased.\n**D. להוסיף לטיפול syr. OXYCOD.** When oxycodone is started, the oral solution is the preferred form because small doses can be titrated, and it also suits patients who have difficulty swallowing. At her age start with 25% to 50% of the dose for younger patients. As a single drug it avoids the acetaminophen ceiling that typically dictates the maximum dose of combined opioids.\n\nTrap: Before adding Percocet, count its paracetamol along with the 3 g she already takes each day. The limit is 4 g a day.\n\nReference · Hazzard 8e, ch. 68, pp. 1060–1062, 1064–1065, Table 68-6; Harrison 22e, p. 80; Israeli Medical Association pain management position paper 2025, pp. 11, 15–16.",
     "ref": "Hazzard 8e · p. 1061 · Table 68-6",
     "images": [],
     "topic": 14,
@@ -200169,7 +200169,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". להוסיף לטיפול syr. OXYCOD.** When oxycodone is started, the oral solution is the preferred form because small doses can be titrated, and it also suits patients who have difficulty swallowing. As a single drug it avoids the acetaminophen ceiling that typically dictates the maximum dose of combined opioids."
+          "body": ". להוסיף לטיפול syr. OXYCOD.** When oxycodone is started, the oral solution is the preferred form because small doses can be titrated, and it also suits patients who have difficulty swallowing. At her age start with 25% to 50% of the dose for younger patients. As a single drug it avoids the acetaminophen ceiling that typically dictates the maximum dose of combined opioids."
         }
       ]
     ],
@@ -200198,7 +200198,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before adding Percocet, count its paracetamol along with the 3 g she already takes each day.\n\nReference · Hazzard 8e, ch. 68, pp. 1060–1061, 1064–1065, Table 68-6; Harrison 22e, p. 80; Israeli Medical Association pain management position paper 2025, pp. 11, 15–16."
+        "text": "\nTrap: Before adding Percocet, count its paracetamol along with the 3 g she already takes each day. The limit is 4 g a day.\n\nReference · Hazzard 8e, ch. 68, pp. 1060–1062, 1064–1065, Table 68-6; Harrison 22e, p. 80; Israeli Medical Association pain management position paper 2025, pp. 11, 15–16."
       }
     ]
   },
@@ -201185,7 +201185,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Rising with the arms crossed identifies the chair stand test. It tests leg strength without pushing on the armrests.**\n\n**A. מבחן עמידה מכיסא.** Rising with the arms crossed and without using the armrests is the chair stand test. The patient repeats the rise as many times as possible in 30 seconds.\n**B. בדיקת איזון בת ארבעה שלבים.** The four-stage balance test assesses standing on both feet, a semitandem stance, a tandem stance and standing on one foot, so it involves no rising from a chair. The test is positive if any one of these positions cannot be held for 10 seconds.\n**C. מדידת מהירות הליכה.** Gait speed times a walk, and taking more than 13 seconds to cover 10 m predicts recurrent falls, with no chair rise involved.\n**D. מבחן קום ולך.** The Timed Up and Go includes returning to the chair and sitting down again.\n\nTrap: A stopwatch alone does not identify the Timed Up and Go, so look for a walk and turn after standing.\n\nKey note: Hazzard's geriatric assessment chapter uses more than 12 seconds for further evaluation. Its falls chapter instead recommends no Timed Up and Go cut-point for community-dwelling older adults.\n\nReference · Hazzard 8e, ch. 8, p. 121, Table 8-3. James K, Schwartz AW, Orkaby AR, Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, Figures 1 and 2; Hazzard 8e, Ch. 43, p. 637.",
+    "explanation": "**Rising with the arms crossed identifies the chair stand test. It tests leg strength without pushing on the armrests.**\n\n**A. מבחן עמידה מכיסא.** Rising with the arms crossed and without using the armrests is the chair stand test. The patient repeats the rise as many times as possible in 30 seconds.\n**B. בדיקת איזון בת ארבעה שלבים.** The four-stage balance test assesses standing on both feet, a semitandem stance, a tandem stance and standing on one foot, so it involves no rising from a chair. The test is positive if any one of these positions cannot be held for 10 seconds.\n**C. מדידת מהירות הליכה.** Gait speed times a walk, and taking more than 13 seconds to cover 10 m predicts recurrent falls, with no chair rise involved.\n**D. מבחן קום ולך.** The Timed Up and Go includes a walk of 3 m, a turn, the way back and sitting down again.\n\nTrap: A stopwatch alone does not identify the Timed Up and Go, so look for a walk and turn after standing.\n\nKey note: Hazzard's geriatric assessment chapter uses more than 12 seconds for further evaluation. Its falls chapter instead recommends no Timed Up and Go cut-point for community-dwelling older adults.\n\nReference · Hazzard 8e, ch. 8, p. 121, Table 8-3. James K, Schwartz AW, Orkaby AR, Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, Figures 1 and 2; Hazzard 8e, Ch. 43, p. 637.",
     "ref": "Mobility Assessment in Older Adults",
     "images": [
       "data/mcq/images/dcd1d092b954e003e36a.png"
@@ -201225,7 +201225,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מבחן קום ולך.** The Timed Up and Go includes returning to the chair and sitting down again."
+          "body": ". מבחן קום ולך.** The Timed Up and Go includes a walk of 3 m, a turn, the way back and sitting down again."
         }
       ]
     ],
@@ -201459,7 +201459,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**A vertebral fracture after falling from standing height establishes osteoporosis despite her previous bone density. Add a bisphosphonate to reduce further fractures.**\n\n**A. המשך מתן סידן וויטמין עם הקפדה על היענות לטיפול.** Continue adequate calcium and vitamin D intake. She now also needs fracture prevention with an osteoporosis drug.\n**B. BISPHOSPHONATES.** Her vertebral fragility fracture calls for an osteoporosis drug, and her creatinine is normal. Yearly intravenous zoledronic acid would also spare her regular tablets as her cognition declines.\n**C. TERIPARATIDE (FORTEO).** Consider teriparatide if fractures or bone loss continue after two years on a bisphosphonate.\n**D. Hormone Replacement Therapy (HRT).** Estrogen is not recommended for osteoporosis 5 to 10 or more years after menopause, because better options exist, and she is 84. Postmenopausal estrogen prevents bone loss at the hip and spine when it is started within 10 years of menopause.\n\nTrap: Before moving to teriparatide for treatment failure, check what she has actually taken. She received supplements alone.\n\nReference · Hazzard 8e, ch. 51, pp. 759, 768, 772–773, 776.",
+    "explanation": "**A vertebral fracture after falling from standing height establishes osteoporosis despite her previous bone density. Add a bisphosphonate to reduce further fractures.**\n\n**A. המשך מתן סידן וויטמין עם הקפדה על היענות לטיפול.** Continue adequate calcium and vitamin D intake. She now also needs fracture prevention with an osteoporosis drug.\n**B. BISPHOSPHONATES.** Her vertebral fragility fracture calls for an osteoporosis drug, and her creatinine is normal. Yearly intravenous zoledronic acid would also spare her regular tablets as her cognition declines.\n**C. TERIPARATIDE (FORTEO).** Teriparatide is for a T-score worse than −3.5, or worse than −2.5 with fractures, and hers is −1.5. Consider it also if fractures or bone loss continue after two years on a bisphosphonate.\n**D. Hormone Replacement Therapy (HRT).** Estrogen is not recommended for osteoporosis 5 to 10 or more years after menopause, because better options exist, and she is 84. Postmenopausal estrogen prevents bone loss at the hip and spine when it is started within 10 years of menopause.\n\nTrap: Before moving to teriparatide for treatment failure, check what she has actually taken. She received supplements alone.\n\nReference · Hazzard 8e, ch. 51, pp. 759, 768, 772–773, 776.",
     "ref": "Hazzard 8e · p. 773-776",
     "images": [],
     "topic": 15,
@@ -201538,7 +201538,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". TERIPARATIDE (FORTEO).** Consider teriparatide if fractures or bone loss continue after two years on a bisphosphonate."
+          "body": ". TERIPARATIDE (FORTEO).** Teriparatide is for a T-score worse than −3.5, or worse than −2.5 with fractures, and hers is −1.5. Consider it also if fractures or bone loss continue after two years on a bisphosphonate."
         }
       ],
       [
@@ -208393,7 +208393,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Exam: Animal studies prompted a two-year limit on teriparatide because of osteosarcoma. Now: in Israel, consider up to three lifetime years of Forteo only if fracture risk remains high or becomes high again.**\n\n**A. RALOXIFEM (EVISTA) הוכח כמקטין סיכון לשברי צוואר ירך אך לא לשברי עמוד שדרה.** Raloxifene reduces vertebral fractures. A reduction in hip fractures has not been established.\n**B. DENUSOMAB (PROLIA) שוקע בעצמות והשפעתו נמשכת גם חודשים לאחר סיום הטיפול.** Denosumab is not incorporated into bone. Stopping it can lead to rapid loss of protection.\n**C. אוסטאו-נקרוזיס של הלסת היא סיבוך שכיח של טיפול ב ZOLDRNIC ACID (ACLASTA).** Osteonecrosis of the jaw is rare at osteoporosis doses of zoledronic acid. Higher and more frequent doses in cancer carry greater concern.\n**D. הטיפול ב-TERIPARATIDE (FORTEO) מוגבל לשנתיים בשל חשש מהתפתחות אוסטאוסרקומה.** The original concern came from rats. Human observational studies have not shown an increased osteosarcoma rate.\n\nTrap: Bone retention belongs to bisphosphonates. Their protection can persist after treatment stops, which is why denosumab requires a different stopping plan.\n\nReference · Hazzard 8e, Ch. 51, pp. 774–776, Table 51-5. Harrison 22e, pp. 3303, 3307–3308. Israeli Forteo physician leaflet, 2025, sections 2.3 and 5.1, pp. 1–2.",
+    "explanation": "**Exam: Animal studies prompted a two-year limit on teriparatide because of osteosarcoma. Now: in Israel, consider up to three lifetime years of Forteo only if fracture risk remains high or becomes high again.**\n\n**A. RALOXIFEM (EVISTA) הוכח כמקטין סיכון לשברי צוואר ירך אך לא לשברי עמוד שדרה.** Raloxifene reduces vertebral fractures. A reduction in hip fractures has not been established.\n**B. DENUSOMAB (PROLIA) שוקע בעצמות והשפעתו נמשכת גם חודשים לאחר סיום הטיפול.** Denosumab is not incorporated into bone. Within 12 months of stopping, its protection against fractures is gone.\n**C. אוסטאו-נקרוזיס של הלסת היא סיבוך שכיח של טיפול ב ZOLDRNIC ACID (ACLASTA).** Osteonecrosis of the jaw is rare at osteoporosis doses of zoledronic acid. Higher and more frequent doses in cancer carry greater concern.\n**D. הטיפול ב-TERIPARATIDE (FORTEO) מוגבל לשנתיים בשל חשש מהתפתחות אוסטאוסרקומה.** The original concern came from rats. Human observational studies have not shown an increased osteosarcoma rate.\n\nTrap: Bone retention belongs to bisphosphonates. Their protection can persist after treatment stops, which is why denosumab requires a different stopping plan.\n\nReference · Hazzard 8e, Ch. 51, pp. 774–776, Table 51-5. Harrison 22e, pp. 3303, 3307–3308. Israeli Forteo physician leaflet, 2025, sections 2.3 and 5.1, pp. 1–2.",
     "ref": "Hazzard 8e · p. 776",
     "images": [],
     "topic": 15,
@@ -208418,7 +208418,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". DENUSOMAB (PROLIA) שוקע בעצמות והשפעתו נמשכת גם חודשים לאחר סיום הטיפול.** Denosumab is not incorporated into bone. Stopping it can lead to rapid loss of protection."
+          "body": ". DENUSOMAB (PROLIA) שוקע בעצמות והשפעתו נמשכת גם חודשים לאחר סיום הטיפול.** Denosumab is not incorporated into bone. Within 12 months of stopping, its protection against fractures is gone."
         }
       ],
       [
@@ -208749,7 +208749,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Exam: Among the choices, normal-sized cells, high ferritin, normal lactate dehydrogenase and raised creatinine favor renal anemia, which can respond to erythropoietin. Now: repeat creatinine after pneumonia before diagnosing chronic kidney disease or starting treatment.**\n\n**A. מדובר באנמיה מחסר ברזל ומומלץ טיפול בברזל לווריד.** Inflammation can lower serum iron while raising ferritin, as seen during her pneumonia. True iron deficiency can coexist, so clarify iron status before choosing intravenous iron.\n**B. בחשד להמוליזה על המסתם התותב כדאי להשלים בדיקת HAPTOGLOBIN.** The history describes aortic stenosis without mentioning a prosthetic valve. Haptoglobin helps investigate hemolysis, but her normal lactate dehydrogenase makes brisk red cell destruction less likely.\n**C. מדובר באנמיה של אי ספיקה כלייתית ומומלץ טיפול באריתרופואטין.** Chronic kidney failure can reduce erythropoietin production. Check prior renal results and other causes of anemia before considering erythropoietin for confirmed chronic renal anemia.\n**D. בחשד ל- MYELODYSPLASTIC SYNDROME כדאי לבצע בדיקת מח עצם.** Bone marrow biopsy is appropriate if myelodysplasia is suspected. Here the acute infection and abnormal renal result warrant assessment with a reticulocyte count and iron studies first.\n\nTrap: Low serum iron can suggest intravenous iron, but inflammation also restricts iron availability. Even a high ferritin cannot exclude a coexisting deficiency.\n\nReference · Hazzard 8e, ch. 83, p. 1294, and ch. 94, p. 1480; Harrison 22e, ch. 102, p. 764, and ch. 105, p. 791, Table 105-2, and p. 801. KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.1.1.2 and 1.1.3.2.",
+    "explanation": "**Exam: Among the choices, normal-sized cells, high ferritin, normal lactate dehydrogenase and raised creatinine favor renal anemia, which can respond to erythropoietin. Now: repeat creatinine after pneumonia before diagnosing chronic kidney disease or starting treatment.**\n\n**A. מדובר באנמיה מחסר ברזל ומומלץ טיפול בברזל לווריד.** Inflammation can lower serum iron while raising ferritin, as seen during her pneumonia. True iron deficiency can coexist, so clarify iron status before choosing intravenous iron.\n**B. בחשד להמוליזה על המסתם התותב כדאי להשלים בדיקת HAPTOGLOBIN.** The history describes aortic stenosis without mentioning a prosthetic valve. Haptoglobin helps investigate hemolysis, but her normal lactate dehydrogenase makes brisk red cell destruction less likely.\n**C. מדובר באנמיה של אי ספיקה כלייתית ומומלץ טיפול באריתרופואטין.** Chronic kidney failure can reduce erythropoietin production, and anemia develops at a GFR of around 35 mL/min. Check prior renal results and other causes of anemia before considering erythropoietin for confirmed chronic renal anemia.\n**D. בחשד ל- MYELODYSPLASTIC SYNDROME כדאי לבצע בדיקת מח עצם.** Bone marrow biopsy is appropriate if myelodysplasia is suspected. Here the acute infection and abnormal renal result warrant assessment with a reticulocyte count and iron studies first.\n\nTrap: Low serum iron can suggest intravenous iron, but inflammation also restricts iron availability. Even a high ferritin cannot exclude a coexisting deficiency.\n\nReference · Hazzard 8e, ch. 83, p. 1294, and ch. 94, p. 1480; Harrison 22e, ch. 102, p. 764, and ch. 105, p. 791, Table 105-2, and p. 801. KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.1.1.2 and 1.1.3.2.",
     "ref": "Hazzard 8e · p. 1480",
     "images": [],
     "topic": 25,
@@ -208876,7 +208876,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מדובר באנמיה של אי ספיקה כלייתית ומומלץ טיפול באריתרופואטין.** Chronic kidney failure can reduce erythropoietin production. Check prior renal results and other causes of anemia before considering erythropoietin for confirmed chronic renal anemia."
+          "body": ". מדובר באנמיה של אי ספיקה כלייתית ומומלץ טיפול באריתרופואטין.** Chronic kidney failure can reduce erythropoietin production, and anemia develops at a GFR of around 35 mL/min. Check prior renal results and other causes of anemia before considering erythropoietin for confirmed chronic renal anemia."
         }
       ],
       [
@@ -209775,7 +209775,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Guillain-Barré syndrome fits progressive leg weakness beginning two weeks after diarrhea. Campylobacter is a recognized trigger.**\n\n**A. נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy. The preceding diarrheal illness is itself an important clue.\n**B. GUILLAIN-BARRE SYNDROME.** Check tendon reflexes. Rapidly progressive weakness with absent reflexes would support this diagnosis.\n**C. MYASTHENIA GRAVIS.** Myasthenia often affects the eyelids and eye movements early. Painful legs do not fit its usual pattern of weakness.\n**D. נוירופטיה על רקע סוכרת.** Typical diabetic neuropathy begins distally with gradual sensory loss. That differs from rapidly worsening weakness after infection.\n\nTrap: Diabetes can also cause painful proximal weakness. That pattern often begins in the hip or thigh on one side.\n\nReference · Harrison 22e, Ch. 458, pp. 3617–3619, 3621; Harrison 22e, pp. 1093, 3596, 3604, 3626. European Academy of Neurology and Peripheral Nerve Society guideline, 2023, PMID 37814552.",
+    "explanation": "**Guillain-Barré syndrome fits progressive leg weakness beginning two weeks after diarrhea. Campylobacter is a recognized trigger.**\n\n**A. נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy. The preceding diarrheal illness is itself an important clue.\n**B. GUILLAIN-BARRE SYNDROME.** It usually comes 1 to 3 weeks after an infection of the airways or the gut. Check tendon reflexes. Rapidly progressive weakness with absent reflexes would support this diagnosis.\n**C. MYASTHENIA GRAVIS.** Myasthenia often affects the eyelids and eye movements early. Painful legs do not fit its usual pattern of weakness.\n**D. נוירופטיה על רקע סוכרת.** Typical diabetic neuropathy begins distally with gradual sensory loss. That differs from rapidly worsening weakness after infection.\n\nTrap: Diabetes can also cause painful proximal weakness. That pattern often begins in the hip or thigh on one side.\n\nReference · Harrison 22e, Ch. 458, pp. 3617–3619, 3621; Harrison 22e, pp. 1093, 3596, 3604, 3626. European Academy of Neurology and Peripheral Nerve Society guideline, 2023, PMID 37814552.",
     "ref": "Harrison · ch. 447 · pp. 3501-3502",
     "images": [],
     "topic": 56,
@@ -209800,7 +209800,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". GUILLAIN-BARRE SYNDROME.** Check tendon reflexes. Rapidly progressive weakness with absent reflexes would support this diagnosis."
+          "body": ". GUILLAIN-BARRE SYNDROME.** It usually comes 1 to 3 weeks after an infection of the airways or the gut. Check tendon reflexes. Rapidly progressive weakness with absent reflexes would support this diagnosis."
         }
       ],
       [
@@ -213040,7 +213040,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Readmission for the same problem within a month warrants early palliative consultation. Pain requiring opioids and delirium also earned credit because difficult symptoms can require specialist help.**\n\n**A. גיל מעל 90.** Age alone does not establish a need for consultation. Consider symptoms, functional decline and care transitions.\n**B. כאב המצריך טיפול באופיואידים.** Ask whether pain remains difficult to control. Simply prescribing an opioid does not answer that question.\n**C. דליריום.** Delirium can cause severe distress for the patient and family. Difficult management strengthens the case for specialist support.\n**D. אשפוז עקב אותה הבעיה לפני חודש.** This admission and the recent one for the same problem indicate repeated hospital use.\n\nTrap: A younger patient with the same illness may also need early palliative input. Look for repeated admissions, uncontrolled symptoms or a complex home situation.\n\nKey note: The key accepts ב, ג, ד. An answer was added on appeal. Readmission for the same problem within a month is a clear trigger. Pain or delirium can also warrant specialist help when difficult to control. Opioid use alone does not establish that need.\n\nReference · Hazzard 8e, ch. 70, pp. 1081–1082, Figure 70-3.",
+    "explanation": "**Readmission for the same problem within a month warrants early palliative consultation. Pain requiring opioids and delirium also earned credit because difficult symptoms can require specialist help.**\n\n**A. גיל מעל 90.** Age alone does not establish a need for consultation. Ask instead whether death within 12 months would surprise you, and look at symptoms, functional decline and care transitions.\n**B. כאב המצריך טיפול באופיואידים.** Ask whether pain remains difficult to control. Simply prescribing an opioid does not answer that question.\n**C. דליריום.** Delirium can cause severe distress for the patient and family. Difficult management strengthens the case for specialist support.\n**D. אשפוז עקב אותה הבעיה לפני חודש.** This admission and the recent one for the same problem indicate repeated hospital use.\n\nTrap: A younger patient with the same illness may also need early palliative input. Look for repeated admissions, uncontrolled symptoms or a complex home situation.\n\nKey note: The key accepts ב, ג, ד. An answer was added on appeal. Readmission for the same problem within a month is a clear trigger. Pain or delirium can also warrant specialist help when difficult to control. Opioid use alone does not establish that need.\n\nReference · Hazzard 8e, ch. 70, pp. 1081–1082, Figure 70-3.",
     "ref": "Hazzard 8e · p. 1082",
     "images": [],
     "topic": 28,
@@ -213070,7 +213070,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". גיל מעל 90.** Age alone does not establish a need for consultation. Consider symptoms, functional decline and care transitions."
+          "body": ". גיל מעל 90.** Age alone does not establish a need for consultation. Ask instead whether death within 12 months would surprise you, and look at symptoms, functional decline and care transitions."
         }
       ],
       [
@@ -215723,7 +215723,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Rivaroxaban can generally be interrupted for surgery without heparin bridging because its half-life is short. Kidney function and bleeding risk guide timing.**\n\n**A. מומלץ להמתין חודש ימים לאחר אירוע של DVT לפני ביצוע ניתוח אלקטיבי.** After a deep vein thrombosis, delay elective surgery for at least 3 months when possible. A month leaves the initial anticoagulation course incomplete.\n**B. מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Many patients can interrupt warfarin without bridging. A recent venous thrombosis or another high-risk indication calls for individual assessment.\n**C. מטופל המקבל RIVAROXABAN יכול להפסיק טיפול ללא צורך בגישור על-ידי CLEXAN ולחדש בהמשך.** Depending on kidney function and procedural risk, the interruption may be 1 to 4 days. Routine enoxaparin bridging is unnecessary.\n**D. במטופל לאחר תסחיף ריאתי לא מומלץ לבצע ניתוח אלקטיבי עד שנה לאחר האירוע.** After pulmonary embolism the usual minimum delay for elective surgery is 3 months. A full year is not routinely required.\n\nTrap: With warfarin, the reason for anticoagulation matters when deciding whether to bridge. Rivaroxaban has a much shorter interruption period.\n\nReference · Hazzard 8e, ch. 27, p. 380; Hazzard 8e, p. 1162; Harrison 22e, pp. 2483, 3907, 3908.",
+    "explanation": "**Rivaroxaban can generally be interrupted for surgery without heparin bridging because its half-life is short. Kidney function and bleeding risk guide timing.**\n\n**A. מומלץ להמתין חודש ימים לאחר אירוע של DVT לפני ביצוע ניתוח אלקטיבי.** After a deep vein thrombosis, delay elective surgery for at least 3 months when possible. A month leaves the initial anticoagulation course incomplete.\n**B. מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Many patients can interrupt warfarin without bridging. After a clot within the last 3 months the patient needs enoxaparin before and after surgery while the INR is below 2.\n**C. מטופל המקבל RIVAROXABAN יכול להפסיק טיפול ללא צורך בגישור על-ידי CLEXAN ולחדש בהמשך.** Depending on kidney function and procedural risk, the interruption may be 1 to 4 days. Routine enoxaparin bridging is unnecessary.\n**D. במטופל לאחר תסחיף ריאתי לא מומלץ לבצע ניתוח אלקטיבי עד שנה לאחר האירוע.** After pulmonary embolism the usual minimum delay for elective surgery is 3 months. A full year is not routinely required.\n\nTrap: With warfarin, the reason for anticoagulation matters when deciding whether to bridge. Rivaroxaban has a much shorter interruption period.\n\nReference · Hazzard 8e, ch. 27, p. 380; Hazzard 8e, p. 1162; Harrison 22e, pp. 2483, 3907, 3908.",
     "ref": "Hazzard 8e · p. 380",
     "images": [],
     "topic": 38,
@@ -215748,7 +215748,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Many patients can interrupt warfarin without bridging. A recent venous thrombosis or another high-risk indication calls for individual assessment."
+          "body": ". מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Many patients can interrupt warfarin without bridging. After a clot within the last 3 months the patient needs enoxaparin before and after surgery while the INR is below 2."
         }
       ],
       [
@@ -216998,7 +216998,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**The Short Physical Performance Battery assesses performance in sarcopenia. In the European approach it helps grade severity after strength and muscle mass have been assessed.**\n\n**A. מבחן BARTHEL מיועד להעריך IADL.** The Barthel index measures basic self-care and mobility. Instrumental tasks such as managing money are a different level of function.\n**B. מבחן FIM מיועד להעריך סכנה לנפילות.** The Functional Independence Measure estimates how much help daily activities require. Its purpose is to measure the burden of care.\n**C. מבחן Short Physical Performance Battery (SPPB) מיועד להעריך סרקופניה.** This battery combines a timed 4 m walk, five chair rises and three standing balance challenges. It can help define sarcopenia or grade its severity, depending on the framework.\n**D. מבחן Time Up and Go מעריך BADL.** The Timed Up and Go measures a sequence of transfers, walking and turning. It does not rate independence across basic daily activities.\n\nTrap: A patient can complete a timed walk yet need help with daily tasks. Measuring elapsed time and scoring the amount of assistance answer different questions.\n\nReference · Hazzard 8e, pp. 637, 732, 735, 743–744, Table 50-2. Cournan, Rehabilitation Nursing 2011, PDF p. 2.",
+    "explanation": "**The SPPB assesses performance in sarcopenia. In the European approach it helps grade severity after strength and muscle mass have been assessed.**\n\n**A. מבחן BARTHEL מיועד להעריך IADL.** The Barthel index measures basic self-care and mobility. Instrumental tasks such as managing money are a different level of function.\n**B. מבחן FIM מיועד להעריך סכנה לנפילות.** The FIM estimates how much help daily activities require. Its purpose is to measure the burden of care.\n**C. מבחן Short Physical Performance Battery (SPPB) מיועד להעריך סרקופניה.** This battery combines a timed 4 m walk, five chair rises and three standing balance challenges. It can help define sarcopenia or grade its severity, depending on the framework.\n**D. מבחן Time Up and Go מעריך BADL.** The Timed Up and Go measures a sequence of transfers, walking and turning. It does not rate independence across basic daily activities.\n\nTrap: A patient can complete a timed walk yet need help with daily tasks. Measuring elapsed time and scoring the amount of assistance answer different questions.\n\nReference · Hazzard 8e, pp. 637, 732, 735, 743–744, Table 50-2. Cournan, Rehabilitation Nursing 2011, PDF p. 2.",
     "ref": "Hazzard 8e · p. 735,743-744 · Table 50-2",
     "images": [],
     "topic": 47,
@@ -217032,7 +217032,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מבחן FIM מיועד להעריך סכנה לנפילות.** The Functional Independence Measure estimates how much help daily activities require. Its purpose is to measure the burden of care."
+          "body": ". מבחן FIM מיועד להעריך סכנה לנפילות.** The FIM estimates how much help daily activities require. Its purpose is to measure the burden of care."
         }
       ],
       [
@@ -217052,7 +217052,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The Short Physical Performance Battery assesses performance in sarcopenia. In the European approach it helps grade severity after strength and muscle mass have been assessed.**\n"
+        "text": "**The SPPB assesses performance in sarcopenia. In the European approach it helps grade severity after strength and muscle mass have been assessed.**\n"
       },
       {
         "options": [
@@ -217578,7 +217578,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Shouting and hitting during sleep suggest rapid eye movement sleep behavior disorder. It can precede Parkinson disease or dementia with Lewy bodies.**\n\n**A. המצב שכיח בנשים וקשור בהזדקנות תקינה.** The disorder is more common in men and usually starts after age 50. Violent sleep behavior is not normal aging.\n**B. המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Snoring and witnessed breathing pauses would suggest sleep apnea. Treating apnea can resolve similar movements when disordered breathing is the cause.\n**C. מצב זה יכול להקדים הופעה של מחלת פרקינסון.** The brain regions that normally suppress muscle activity during dream sleep can accumulate alpha-synuclein. Loss of that suppression allows dream enactment.\n**D. מדובר בהפרעת התנהגות על רקע דמנציה ויש צורך בטיפול אנטיפסיכוטי.** Her episodes are confined to sleep, with no history suggesting dementia-related psychosis. Antipsychotics are reserved for selected severe, dangerous symptoms in dementia.\n\nTrap: Before attributing every nighttime movement to a dream, ask the partner about breathing pauses. Sleep apnea can mimic this disorder.\n\nReference · Hazzard 8e, ch. 44, pp. 646, 654–655, 658, Figure 44-8; Hazzard 8e, p. 927.",
+    "explanation": "**Shouting and hitting during sleep suggest REM sleep behavior disorder. It can precede Parkinson disease or dementia with Lewy bodies.**\n\n**A. המצב שכיח בנשים וקשור בהזדקנות תקינה.** The disorder is more common in men and usually starts after age 50. Violent sleep behavior is not normal aging.\n**B. המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Snoring and witnessed breathing pauses would suggest sleep apnea. Treating apnea can resolve similar movements when disordered breathing is the cause.\n**C. מצב זה יכול להקדים הופעה של מחלת פרקינסון.** The brain regions that normally suppress muscle activity during dream sleep can accumulate alpha-synuclein. Loss of that suppression allows dream enactment. Up to 90% of patients develop Parkinson disease or another synuclein disease over 10 to 15 years.\n**D. מדובר בהפרעת התנהגות על רקע דמנציה ויש צורך בטיפול אנטיפסיכוטי.** Her episodes are confined to sleep, with no history suggesting dementia-related psychosis. Antipsychotics are reserved for selected severe, dangerous symptoms in dementia.\n\nTrap: Before attributing every nighttime movement to a dream, ask the partner about breathing pauses. Sleep apnea can mimic this disorder.\n\nReference · Hazzard 8e, ch. 44, pp. 646, 654–655, 658, Figure 44-8; Hazzard 8e, p. 927.",
     "ref": "Hazzard 8e · p. 653-654",
     "images": [],
     "topic": 13,
@@ -217618,7 +217618,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מצב זה יכול להקדים הופעה של מחלת פרקינסון.** The brain regions that normally suppress muscle activity during dream sleep can accumulate alpha-synuclein. Loss of that suppression allows dream enactment."
+          "body": ". מצב זה יכול להקדים הופעה של מחלת פרקינסון.** The brain regions that normally suppress muscle activity during dream sleep can accumulate alpha-synuclein. Loss of that suppression allows dream enactment. Up to 90% of patients develop Parkinson disease or another synuclein disease over 10 to 15 years."
         }
       ],
       [
@@ -217631,7 +217631,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Shouting and hitting during sleep suggest rapid eye movement sleep behavior disorder. It can precede Parkinson disease or dementia with Lewy bodies.**\n"
+        "text": "**Shouting and hitting during sleep suggest REM sleep behavior disorder. It can precede Parkinson disease or dementia with Lewy bodies.**\n"
       },
       {
         "options": [
@@ -221797,7 +221797,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Melatonin can help patients with Parkinson disease who act out dreams during rapid eye movement sleep.**\n\n**A. הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** In dementia, evidence for improving sleep onset or continuity is weak. Trials suggest little or no overall benefit.\n**B. יכול לעזור בטיפול של הפרעת התנהגות שמתרחשת בעת חלום (RBD) למטופלים עם מחלת פרקינסון.** Melatonin can be tried first for dream enactment. Clonazepam can be combined with it in selected cases.\n**C. בנזודיאזפינים מעלים רמת מלטונין אנדוגני, לכן טיפול משולב מומלץ ביותר לשיפור השינה.** Benzodiazepines act on inhibitory neurotransmission. A possible combination for dream enactment does not justify routine combined therapy for insomnia.\n**D. הפסקה מהירה גורמת לתסמונת גמילה.** Stopping prolonged-release melatonin did not produce withdrawal symptoms in trials. Benzodiazepines can cause withdrawal.\n\nTrap: Insomnia in dementia and acting out dreams in Parkinson disease are different problems. The stronger reason to try melatonin here is dream enactment.\n\nReference · Hazzard 8e, pp. 659–661, 931 and 947. Circadin prolonged-release tablets, European product information, section 5.1, PDF pp. 7–8.",
+    "explanation": "**Melatonin can help patients with Parkinson disease who act out dreams during REM sleep.**\n\n**A. הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** In dementia, evidence for improving sleep onset or continuity is weak. Trials suggest little or no overall benefit.\n**B. יכול לעזור בטיפול של הפרעת התנהגות שמתרחשת בעת חלום (RBD) למטופלים עם מחלת פרקינסון.** Melatonin can be tried first for dream enactment. Clonazepam can be combined with it in selected cases.\n**C. בנזודיאזפינים מעלים רמת מלטונין אנדוגני, לכן טיפול משולב מומלץ ביותר לשיפור השינה.** Benzodiazepines act on inhibitory neurotransmission. A possible combination for dream enactment does not justify routine combined therapy for insomnia.\n**D. הפסקה מהירה גורמת לתסמונת גמילה.** Stopping prolonged-release melatonin did not produce withdrawal symptoms in trials. Benzodiazepines can cause withdrawal.\n\nTrap: Insomnia in dementia and acting out dreams in Parkinson disease are different problems. The stronger reason to try melatonin here is dream enactment.\n\nReference · Hazzard 8e, pp. 659–661, 931 and 947. Circadin prolonged-release tablets, European product information, section 5.1, PDF pp. 7–8.",
     "ref": "Hazzard 8e · p. 947",
     "images": [],
     "topic": 13,
@@ -221842,7 +221842,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Melatonin can help patients with Parkinson disease who act out dreams during rapid eye movement sleep.**\n"
+        "text": "**Melatonin can help patients with Parkinson disease who act out dreams during REM sleep.**\n"
       },
       {
         "options": [
@@ -222790,7 +222790,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Biennial mammography can be cost-effective with at least 9.5 years of remaining life. Colonoscopy is also an accepted screening option for colorectal cancer.**\n\n**A. לאחר גיל 65 לא מומלץ לעשות בדיקות סקר לסוכרת.** Diabetes screening can continue after 65 using fasting glucose or glycated hemoglobin. The interval depends on the patient’s circumstances.\n**B. בדיקת הסקר המומלצת לאיתור ירידה בשמיעה היא בדיקת שמיעה על ידי קלינאית תקשורת.** Ask about hearing difficulty during the office visit. A positive screen leads to formal testing by an audiologist.\n**C. סקר לסרטן שד מומלץ לנשים עם תוחלת חיים צפויה של מעל 9.5 שנים.** Modeling studies suggest that biennial mammography is cost-effective as long as life expectancy is at least 9.5 years. Screening may be most appropriate when life expectancy is greater than 10 years.\n**D. בדיקת הסקר המומלצת לסרטן המעי הגס היא קולונוסקופיה.** Colonoscopy every 10 years is one option at average risk. Alternatives include annual stool testing or flexible sigmoidoscopy every 5 years.\n\nTrap: Before referring everyone to an audiologist, try asking whether the patient has difficulty hearing. A single question can identify who needs testing.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. Remaining life expectancy helps guide mammography. Colonoscopy is one of several accepted colorectal screening options.\n\nReference · Hazzard 8e, ch. 8, p. 119, ch. 11, pp. 160–163, Table 11-1, and ch. 99, p. 1561.",
+    "explanation": "**Biennial mammography can be cost-effective with at least 9.5 years of remaining life. Colonoscopy is also an accepted screening option for colorectal cancer.**\n\n**A. לאחר גיל 65 לא מומלץ לעשות בדיקות סקר לסוכרת.** Diabetes screening can continue after 65 using fasting glucose or HbA1c, every 2 to 3 years depending on the patient.\n**B. בדיקת הסקר המומלצת לאיתור ירידה בשמיעה היא בדיקת שמיעה על ידי קלינאית תקשורת.** Ask about hearing difficulty during the office visit, or use the whispered voice test or a handheld audiometer at 40 dB. A positive screen leads to formal testing by an audiologist.\n**C. סקר לסרטן שד מומלץ לנשים עם תוחלת חיים צפויה של מעל 9.5 שנים.** Modeling studies suggest that biennial mammography is cost-effective as long as life expectancy is at least 9.5 years. Screening may be most appropriate when life expectancy is greater than 10 years.\n**D. בדיקת הסקר המומלצת לסרטן המעי הגס היא קולונוסקופיה.** Colonoscopy every 10 years is one option at average risk. Alternatives include annual stool testing or flexible sigmoidoscopy every 5 years.\n\nTrap: Before referring everyone to an audiologist, try asking whether the patient has difficulty hearing. A single question can identify who needs testing.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. Remaining life expectancy helps guide mammography. Colonoscopy is one of several accepted colorectal screening options.\n\nReference · Hazzard 8e, ch. 8, p. 119, ch. 11, pp. 160–163, Table 11-1, and ch. 99, p. 1561.",
     "ref": "Hazzard 8e · p. 119,161,1561",
     "images": [],
     "topic": 44,
@@ -222819,14 +222819,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". לאחר גיל 65 לא מומלץ לעשות בדיקות סקר לסוכרת.** Diabetes screening can continue after 65 using fasting glucose or glycated hemoglobin. The interval depends on the patient’s circumstances."
+          "body": ". לאחר גיל 65 לא מומלץ לעשות בדיקות סקר לסוכרת.** Diabetes screening can continue after 65 using fasting glucose or HbA1c, every 2 to 3 years depending on the patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בדיקת הסקר המומלצת לאיתור ירידה בשמיעה היא בדיקת שמיעה על ידי קלינאית תקשורת.** Ask about hearing difficulty during the office visit. A positive screen leads to formal testing by an audiologist."
+          "body": ". בדיקת הסקר המומלצת לאיתור ירידה בשמיעה היא בדיקת שמיעה על ידי קלינאית תקשורת.** Ask about hearing difficulty during the office visit, or use the whispered voice test or a handheld audiometer at 40 dB. A positive screen leads to formal testing by an audiologist."
         }
       ],
       [
@@ -222889,7 +222889,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Acute colonic pseudo-obstruction fits the marked distension after hip surgery. The radiograph shows a dilated colon.**\n\n**A. Diverticular Disease.** Diverticulitis more often causes localized lower abdominal pain. Fever and rebound tenderness would support inflammation.\n**B. Acute colonic pseudo-obstruction (Ogilvie syndrome).** Major surgery can be followed by marked colonic dilation without a physical blockage. Exclude mechanical obstruction before settling on this diagnosis.\n**C. Sigmoid Volvulus.** A twisted sigmoid typically forms a dominant loop resembling a bent inner tube. The distribution here is less typical of that pattern.\n**D. Stercoral Perforation.** A hard fecal mass can cause pressure necrosis and perforation. No impaction or peritoneal irritation is reported.\n\nTrap: Sigmoid volvulus can also distend the abdomen. The pattern on the film and recent orthopedic surgery together favor pseudo-obstruction.\n\nReference · Hazzard 8e, pp. 1303, 1310; ch. 87, pp. 1362–1363; Harrison 22e, pp. 2487, 2493.",
+    "explanation": "**Acute colonic pseudo-obstruction fits the marked distension after hip surgery. The radiograph shows a dilated colon.**\n\n**A. Diverticular Disease.** Diverticulitis more often causes localized lower abdominal pain. Fever and rebound tenderness would support inflammation.\n**B. Acute colonic pseudo-obstruction (Ogilvie syndrome).** Major surgery can be followed by marked colonic dilation without a physical blockage. On the X-ray the cecum measures 10 cm or more. Exclude mechanical obstruction before settling on this diagnosis.\n**C. Sigmoid Volvulus.** A twisted sigmoid typically forms a dominant loop resembling a bent inner tube. The distribution here is less typical of that pattern.\n**D. Stercoral Perforation.** A hard fecal mass can cause pressure necrosis and perforation. No impaction or peritoneal irritation is reported.\n\nTrap: Sigmoid volvulus can also distend the abdomen. The pattern on the film and recent orthopedic surgery together favor pseudo-obstruction.\n\nReference · Hazzard 8e, pp. 1303, 1310; ch. 87, pp. 1362–1363; Harrison 22e, pp. 2487, 2493.",
     "ref": "Hazzard 8e · p. 1361-1362",
     "images": [
       "data/mcq/images/6eaad80ca7b183b5cd24.png"
@@ -222924,7 +222924,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute colonic pseudo-obstruction (Ogilvie syndrome).** Major surgery can be followed by marked colonic dilation without a physical blockage. Exclude mechanical obstruction before settling on this diagnosis."
+          "body": ". Acute colonic pseudo-obstruction (Ogilvie syndrome).** Major surgery can be followed by marked colonic dilation without a physical blockage. On the X-ray the cecum measures 10 cm or more. Exclude mechanical obstruction before settling on this diagnosis."
         }
       ],
       [
@@ -223088,7 +223088,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Test for acetylcholine receptor antibodies first. Fatigable chewing weakness, drooping eyelids and double vision that improve with rest suggest myasthenia gravis.**\n\n**A. בדיקת נוגדנים לרצטפור של אצטיל כולין (anti-AChR).** A positive antibody result strongly supports the diagnosis. A negative result does not exclude it.\n**B. בדיקת CT מח.** Brain imaging would help if a structural lesion affecting an eye movement nerve were suspected. Fatigue also affects his chewing.\n**C. בדיקת CT חזה.** Chest imaging looks for an associated thymoma. A normal chest scan would leave myasthenia possible.\n**D. סרולוגיה ל-WEST NILE VIRUS.** West Nile infection can cause acute flaccid paralysis or encephalitis. His weakness has fluctuated with use over a month.\n\nTrap: Chest imaging is important for thymoma. Start with the antibody test that directly supports the suspected cause of his weakness.\n\nReference · Harrison 22e, p. 1114; Harrison 22e, Ch. 459, pp. 3626–3628, Table 459-1.",
+    "explanation": "**Test for acetylcholine receptor antibodies first. Fatigable chewing weakness, drooping eyelids and double vision that improve with rest suggest myasthenia gravis.**\n\n**A. בדיקת נוגדנים לרצטפור של אצטיל כולין (anti-AChR).** A positive antibody result strongly supports the diagnosis. It is positive in about 85% of all patients, but in only 50% of those with weakness of the eye muscles alone. So a negative result does not exclude it.\n**B. בדיקת CT מח.** Brain imaging would help if a structural lesion affecting an eye movement nerve were suspected. Fatigue also affects his chewing.\n**C. בדיקת CT חזה.** Chest imaging looks for an associated thymoma. A normal chest scan would leave myasthenia possible.\n**D. סרולוגיה ל-WEST NILE VIRUS.** West Nile infection can cause acute flaccid paralysis or encephalitis. His weakness has fluctuated with use over a month.\n\nTrap: Chest imaging is important for thymoma. Start with the antibody test that directly supports the suspected cause of his weakness.\n\nReference · Harrison 22e, p. 1114; Harrison 22e, Ch. 459, pp. 3626–3628, Table 459-1.",
     "ref": "Harrison · ch. 448 · p. 3511",
     "images": [],
     "topic": 56,
@@ -223112,7 +223112,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בדיקת נוגדנים לרצטפור של אצטיל כולין (anti-AChR).** A positive antibody result strongly supports the diagnosis. A negative result does not exclude it."
+          "body": ". בדיקת נוגדנים לרצטפור של אצטיל כולין (anti-AChR).** A positive antibody result strongly supports the diagnosis. It is positive in about 85% of all patients, but in only 50% of those with weakness of the eye muscles alone. So a negative result does not exclude it."
         }
       ],
       [
@@ -230720,7 +230720,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Severe agitation and delusions persist despite addressing triggers and trying behavioral care. If distress or danger justifies a drug, a brief low-dose trial of an atypical antipsychotic is reasonable.**\n\n**A. טיפול אנטיפסיכוטי א-טיפי כגון OLAZAPINE במינון נמוך למשך זמן קצר.** Reversible causes are excluded and nonpharmacologic care has failed, so a time-limited low-dose atypical drug fits, and olanzapine is among the most effective for agitation.\n**B. טיפול בבנזודיאזפינים כגון CLONEX להרגעה למשך טווח ארוך.** Clonazepam can worsen cognition and increase falls in dementia. Reserve benzodiazepines for exceptional circumstances such as immediate danger.\n**C. טיפול באנטיהיסמינים כגון PROMETHAZINE לפני השינה.** Promethazine adds anticholinergic effects and can precipitate delirium, making it a poor sedative choice in dementia.\n**D. טיפול אנטיפסיכוטי טיפי כגון HALOPERIDOL במינון נמוך באופן קבוע.** Regular haloperidol is a poor first choice. Observational studies found higher mortality with haloperidol than with several atypical drugs.\n\nTrap: Low-dose haloperidol still carries substantial risk. Even atypical antipsychotics can cause serious harm in dementia.\n\nReference · Hazzard 8e, pp. 922, 927–928, 931, Tables 60-3 and 60-8; Harrison 22e, p. 165.",
+    "explanation": "**Severe agitation and delusions persist despite addressing triggers and trying behavioral care. If distress or danger justifies a drug, a brief low-dose trial of an atypical antipsychotic is reasonable.**\n\n**A. טיפול אנטיפסיכוטי א-טיפי כגון OLAZAPINE במינון נמוך למשך זמן קצר.** Reversible causes are excluded and nonpharmacologic care has failed, so a time-limited low-dose atypical drug fits, and olanzapine is among the most effective for agitation. If it does not clearly help within 4 weeks, taper and stop it.\n**B. טיפול בבנזודיאזפינים כגון CLONEX להרגעה למשך טווח ארוך.** Clonazepam can worsen cognition and increase falls in dementia. Reserve benzodiazepines for exceptional circumstances such as immediate danger.\n**C. טיפול באנטיהיסמינים כגון PROMETHAZINE לפני השינה.** Promethazine adds anticholinergic effects and can precipitate delirium, making it a poor sedative choice in dementia.\n**D. טיפול אנטיפסיכוטי טיפי כגון HALOPERIDOL במינון נמוך באופן קבוע.** Regular haloperidol is a poor first choice. Observational studies found higher mortality with haloperidol than with several atypical drugs.\n\nTrap: Low-dose haloperidol still carries substantial risk. Even atypical antipsychotics can cause serious harm in dementia.\n\nReference · Hazzard 8e, pp. 922, 927–928, 931, Tables 60-3 and 60-8; Harrison 22e, p. 165.",
     "ref": "Hazzard 8e · p. 925",
     "images": [],
     "topic": 49,
@@ -230741,7 +230741,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול אנטיפסיכוטי א-טיפי כגון OLAZAPINE במינון נמוך למשך זמן קצר.** Reversible causes are excluded and nonpharmacologic care has failed, so a time-limited low-dose atypical drug fits, and olanzapine is among the most effective for agitation."
+          "body": ". טיפול אנטיפסיכוטי א-טיפי כגון OLAZAPINE במינון נמוך למשך זמן קצר.** Reversible causes are excluded and nonpharmacologic care has failed, so a time-limited low-dose atypical drug fits, and olanzapine is among the most effective for agitation. If it does not clearly help within 4 weeks, taper and stop it."
         }
       ],
       [
@@ -231693,7 +231693,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Prolonged daily prednisone can suppress the adrenal response. During a febrile illness, she may need more than her usual 5 mg to cover the stress.**\n\n**A. בתקופה של מחלת חום יש ליטול מינון מוגבר של ה- Prednisone.** Her maintenance dose does not provide reliable stress coverage. Give her instructions for a temporary increase during fever.\n**B. לאור מינון נמוך של Prednisone אין צורך במתן ביספוספונטים.** At 78, she exceeds the age cutoff of 70 for bone protection during prolonged glucocorticoid therapy. The low dose does not remove that indication.\n**C. יש להימנע משתיית מוצרי חלב לאור נטייה ליצירת אבני כליה.** Glucocorticoid exposure makes adequate calcium intake important, so routine avoidance of dairy products is inappropriate.\n**D. עקב חשש לפתח עצירות, חשוב ליטול במקביל תכשיר משלשל.** Constipation is not a reason for routine laxatives with prednisone. Regular opioid use would raise that concern.\n\nTrap: Even 5 mg daily can exceed normal cortisol production. Ask how long she has taken prednisone before assuming her adrenal response is intact.\n\nReference · Hazzard 8e, ch. 97, pp. 1530, 1532; ch. 51, p. 769. Hazzard 8e, p. 1075. Harrison 22e, p. 2449. Paccou et al., European Calcified Tissue Society recommendations on glucocorticoid-induced osteoporosis, European Journal of Endocrinology 2024, abstract, Results.",
+    "explanation": "**Prolonged daily prednisone can suppress the adrenal response. During a febrile illness, she may need more than her usual 5 mg to cover the stress.**\n\n**A. בתקופה של מחלת חום יש ליטול מינון מוגבר של ה- Prednisone.** Her maintenance dose does not provide reliable stress coverage. Give her instructions for a temporary increase during fever. Only a patient who takes more than 10 mg a day needs no increase.\n**B. לאור מינון נמוך של Prednisone אין צורך במתן ביספוספונטים.** At 78, she exceeds the age cutoff of 70 for bone protection during prolonged glucocorticoid therapy. The low dose does not remove that indication.\n**C. יש להימנע משתיית מוצרי חלב לאור נטייה ליצירת אבני כליה.** Glucocorticoid exposure makes adequate calcium intake important, so routine avoidance of dairy products is inappropriate.\n**D. עקב חשש לפתח עצירות, חשוב ליטול במקביל תכשיר משלשל.** Constipation is not a reason for routine laxatives with prednisone. Regular opioid use would raise that concern.\n\nTrap: Even 5 mg daily can exceed normal cortisol production. Ask how long she has taken prednisone before assuming her adrenal response is intact.\n\nReference · Hazzard 8e, ch. 97, pp. 1530, 1532; ch. 51, p. 769. Hazzard 8e, p. 1075. Harrison 22e, p. 2449. Paccou et al., European Calcified Tissue Society recommendations on glucocorticoid-induced osteoporosis, European Journal of Endocrinology 2024, abstract, Results.",
     "ref": "Hazzard 8e · p. 1532,769",
     "images": [],
     "topic": 71,
@@ -231711,7 +231711,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בתקופה של מחלת חום יש ליטול מינון מוגבר של ה- Prednisone.** Her maintenance dose does not provide reliable stress coverage. Give her instructions for a temporary increase during fever."
+          "body": ". בתקופה של מחלת חום יש ליטול מינון מוגבר של ה- Prednisone.** Her maintenance dose does not provide reliable stress coverage. Give her instructions for a temporary increase during fever. Only a patient who takes more than 10 mg a day needs no increase."
         }
       ],
       [
@@ -231781,7 +231781,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Adhesive capsulitis restricts both active and passive movement of the shoulder. Radiograph, ultrasound and magnetic resonance imaging show no diagnostic findings, but they can rule out other conditions.**\n\n**A. Rotator Cuff Tear.** A rotator cuff tear can be suggested by a painful abduction arc above 90 degrees, a positive drop-arm test or weakness in external rotation. Diagnosis relies on ultrasound or magnetic resonance imaging, whereas her scans were normal.\n**B. Subacromial Bursitis.** Subacromial bursitis most often gives pain in the anterolateral aspect of the shoulder, which does not explain her loss of passive movement. It is the most common form of bursitis and often accompanies rotator cuff tendinitis.\n**C. Adhesive Capsulitis.** Capsular thickening restricts shoulder movement even when the examiner moves her arm. This explains the passive restriction as well as the painful active movement.\n**D. Calcific Tendinitis.** Calcific tendinitis deposits hydroxyapatite crystals in tendons. Radiographs or ultrasound directly visualize the calcium deposits, unlike her normal imaging.\n\nTrap: A rotator cuff tear can make it painful to lift the arm. Ask whether the shoulder stays stiff when the examiner does the lifting.\n\nReference · Harrison 22e, pp. 2973–2974.",
+    "explanation": "**Adhesive capsulitis restricts both active and passive movement of the shoulder. Radiograph, ultrasound and MRI show no diagnostic findings, but they can rule out other conditions.**\n\n**A. Rotator Cuff Tear.** A rotator cuff tear can be suggested by a painful abduction arc above 90 degrees, a positive drop-arm test or weakness in external rotation. Diagnosis relies on ultrasound or MRI, whereas her scans were normal.\n**B. Subacromial Bursitis.** Subacromial bursitis most often gives pain in the anterolateral aspect of the shoulder, which does not explain her loss of passive movement. It is the most common form of bursitis and often accompanies rotator cuff tendinitis.\n**C. Adhesive Capsulitis.** Capsular thickening restricts shoulder movement even when the examiner moves her arm. This explains the passive restriction as well as the painful active movement.\n**D. Calcific Tendinitis.** Calcific tendinitis deposits hydroxyapatite crystals in tendons. Radiographs or ultrasound directly visualize the calcium deposits, unlike her normal imaging.\n\nTrap: A rotator cuff tear can make it painful to lift the arm. Ask whether the shoulder stays stiff when the examiner does the lifting.\n\nReference · Harrison 22e, pp. 2973–2974.",
     "ref": "Harrison · ch. 387 · pp. 2974-2975",
     "images": [],
     "topic": 77,
@@ -231798,7 +231798,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rotator Cuff Tear.** A rotator cuff tear can be suggested by a painful abduction arc above 90 degrees, a positive drop-arm test or weakness in external rotation. Diagnosis relies on ultrasound or magnetic resonance imaging, whereas her scans were normal."
+          "body": ". Rotator Cuff Tear.** A rotator cuff tear can be suggested by a painful abduction arc above 90 degrees, a positive drop-arm test or weakness in external rotation. Diagnosis relies on ultrasound or MRI, whereas her scans were normal."
         }
       ],
       [
@@ -231825,7 +231825,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Adhesive capsulitis restricts both active and passive movement of the shoulder. Radiograph, ultrasound and magnetic resonance imaging show no diagnostic findings, but they can rule out other conditions.**\n"
+        "text": "**Adhesive capsulitis restricts both active and passive movement of the shoulder. Radiograph, ultrasound and MRI show no diagnostic findings, but they can rule out other conditions.**\n"
       },
       {
         "options": [
@@ -233981,7 +233981,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**אשתו, מיופת הכוח, חותמת על ההסכמה לניקוז אם החולה אינו יכול להסכים בעצמו, ייפוי הכוח חל על הטיפול והניקוז אינו סובל דיחוי. במקביל היא פועלת להפעלת ייפוי הכוח.**\n\n**א. החתמת שלושה רופאים.** הסכמת שלושה רופאים נועדה למצב חירום רפואי שבו לא ניתן לקבל הסכמה, וכאן הניתוח מתוכנן למחר ויש מיופה כוח זמין להסכים.\n**ב. מינוי אשתו כאפוטרופוס והחתמתה.** בית המשפט לא ימנה אפוטרופוס לבגיר שהפקיד ייפוי כוח מתמשך באותם עניינים, אלא אם ייפוי הכוח בוטל או שנדרש אפוטרופוס נוסף.\n**ג. שליחת בקשה להפעלת ייפוי הכוח והחתמת אשתו.** במקרה הדחוף האישה מציגה את ייפוי הכוח ומתחייבת לפעול בהקדם לקבלת אישור הכניסה לתוקף. הצוות מתעד את ההתחייבות ושומר עותק מהמסמך ברשומה הרפואית.\n**ד. מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** אם ייפוי הכוח הופקד וטרם אושרה כניסתו לתוקף, אפשר לתת לאישה אישור לשמש מקבלת החלטות זמנית בכפוף לתנאי החוק. במסלול הזה היא קודמת לבני משפחה אחרים כי החולה כבר בחר בה.\n\nמלכודת: ניתוח שנקבע למחר אינו מחייב אוטומטית החתמת שלושה רופאים. בטיפול מהתוספת הראשונה נדרשת הסכמתם במצב חירום כשאין אפשרות לקבל הסכמה מדעת, אלא אם הנסיבות אינן מאפשרות זאת.\n\nהערת מפתח: התשובה מבוססת על המסלול שנקבע בהנחיות המשותפות מאוגוסט 2023. במקרה דחוף אפשר לקבל את הסכמת מיופת הכוח עוד לפני אישור הכניסה לתוקף. לעומת זאת, במסלול של מקבל החלטות זמני נותנים לה תחילה אישור זמני.\n\nאסמכתא · הנחיה משותפת של הלשכה המשפטית במשרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בביה״ח במקרים דחופים ללא אישור כניסה לתוקף, 7.8.2023, עמ' 1–2; חוק הכשרות המשפטית והאפוטרופסות, סעיפים 32י, 32יט, 33א(ג); חוק זכויות החולה, סעיפים 14א(ב), 14ב(ה), 15(3), 16(א); מכתב חטיבת הרפואה, מקבל החלטות זמני לעניינים רפואיים, 15.02.2024, סעיף 4ב.",
+    "explanation": "**אשתו, מיופת הכוח, חותמת על ההסכמה לניקוז אם החולה אינו יכול להסכים בעצמו, ייפוי הכוח חל על הטיפול והניקוז אינו סובל דיחוי. במקביל היא פועלת להפעלת ייפוי הכוח.**\n\n**א. החתמת שלושה רופאים.** הסכמת שלושה רופאים נועדה למצב חירום רפואי שבו לא ניתן לקבל הסכמה, וכאן הניתוח מתוכנן למחר ויש מיופה כוח זמין להסכים.\n**ב. מינוי אשתו כאפוטרופוס והחתמתה.** בית המשפט לא ימנה אפוטרופוס לבגיר שהפקיד ייפוי כוח מתמשך באותם עניינים, אלא אם ייפוי הכוח בוטל או שנדרש אפוטרופוס נוסף.\n**ג. שליחת בקשה להפעלת ייפוי הכוח והחתמת אשתו.** במקרה הדחוף האישה מציגה את ייפוי הכוח ומתחייבת לפעול בהקדם לקבלת אישור הכניסה לתוקף. האישור ניתן בדרך כלל בתוך 3 ימי עסקים, והניתוח כבר מחר. הצוות מתעד את ההתחייבות ושומר עותק מהמסמך ברשומה הרפואית.\n**ד. מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** אם ייפוי הכוח הופקד וטרם אושרה כניסתו לתוקף, אפשר לתת לאישה אישור לשמש מקבלת החלטות זמנית בכפוף לתנאי החוק. במסלול הזה היא קודמת לבני משפחה אחרים כי החולה כבר בחר בה.\n\nמלכודת: ניתוח שנקבע למחר אינו מחייב אוטומטית החתמת שלושה רופאים. בטיפול מהתוספת הראשונה נדרשת הסכמתם במצב חירום כשאין אפשרות לקבל הסכמה מדעת, אלא אם הנסיבות אינן מאפשרות זאת.\n\nהערת מפתח: התשובה מבוססת על המסלול שנקבע בהנחיות המשותפות מאוגוסט 2023. במקרה דחוף אפשר לקבל את הסכמת מיופת הכוח עוד לפני אישור הכניסה לתוקף. לעומת זאת, במסלול של מקבל החלטות זמני נותנים לה תחילה אישור זמני.\n\nאסמכתא · הנחיה משותפת של הלשכה המשפטית במשרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בביה״ח במקרים דחופים ללא אישור כניסה לתוקף, 7.8.2023, עמ' 1–2; חוק הכשרות המשפטית והאפוטרופסות, סעיפים 32י, 32יט, 33א(ג); חוק זכויות החולה, סעיפים 14א(ב), 14ב(ה), 15(3), 16(א); מכתב חטיבת הרפואה, מקבל החלטות זמני לעניינים רפואיים, 15.02.2024, סעיף 4ב.",
     "ref": "חוזר משרד הבריאות — הפעלת ייפוי כוח מתמשך",
     "images": [],
     "topic": 32,
@@ -234012,7 +234012,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". שליחת בקשה להפעלת ייפוי הכוח והחתמת אשתו.** במקרה הדחוף האישה מציגה את ייפוי הכוח ומתחייבת לפעול בהקדם לקבלת אישור הכניסה לתוקף. הצוות מתעד את ההתחייבות ושומר עותק מהמסמך ברשומה הרפואית."
+          "body": ". שליחת בקשה להפעלת ייפוי הכוח והחתמת אשתו.** במקרה הדחוף האישה מציגה את ייפוי הכוח ומתחייבת לפעול בהקדם לקבלת אישור הכניסה לתוקף. האישור ניתן בדרך כלל בתוך 3 ימי עסקים, והניתוח כבר מחר. הצוות מתעד את ההתחייבות ושומר עותק מהמסמך ברשומה הרפואית."
         }
       ],
       [
@@ -237643,7 +237643,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Duloxetine can reduce fibromyalgia pain and improve quality of life. It generally causes fewer adverse effects than a tricyclic antidepressant.**\n\n**A. אופיואידים כמו Targin ( Oxycodone+Naloxone).** Oxycodone treats selected severe pain syndromes. Duloxetine has more directly relevant evidence for fibromyalgia.\n**B. SNRI’s כמו Duloxetine ( Cymbalta).** Duloxetine improves pain, depression and quality of life in fibromyalgia. It also has fewer adverse effects than a tricyclic, which is why practitioners may favor it for a man of 75.\n**C. בנזודיאזפינים כמו Clonazepam ( Clonex).** Clonazepam adds sedation and fall risk in older people. It does not supply the established fibromyalgia pain benefit of duloxetine.\n**D. אנטי דפרסנטים טריציקלים כמו Amitriptyline ( Elatrol).** The anticholinergic effects of this class cause most of its adverse effects, including sedation, confusion, constipation and palpitations, which weighs against it at 75. When a tricyclic is chosen, a baseline electrocardiogram is needed before starting, with periodic monitoring during use.\n\nTrap: Amitriptyline can relieve fibromyalgia pain. Its anticholinergic adverse effects make it less attractive in an older adult.\n\nReference · Hazzard 8e, pp. 655, 1060, 1647, 1649.",
+    "explanation": "**Duloxetine can reduce fibromyalgia pain and improve quality of life. It generally causes fewer adverse effects than a tricyclic antidepressant.**\n\n**A. אופיואידים כמו Targin ( Oxycodone+Naloxone).** Except for tramadol, no analgesic has evidence in fibromyalgia, and that includes oxycodone.\n**B. SNRI’s כמו Duloxetine ( Cymbalta).** Duloxetine improves pain, depression and quality of life in fibromyalgia. It also has fewer adverse effects than a tricyclic, which is why practitioners may favor it for a man of 75.\n**C. בנזודיאזפינים כמו Clonazepam ( Clonex).** Clonazepam adds sedation and fall risk in older people. It does not supply the established fibromyalgia pain benefit of duloxetine.\n**D. אנטי דפרסנטים טריציקלים כמו Amitriptyline ( Elatrol).** The anticholinergic effects of this class cause most of its adverse effects, including sedation, confusion, constipation and palpitations, which weighs against it at 75. When a tricyclic is chosen, a baseline electrocardiogram is needed before starting, with periodic monitoring during use.\n\nTrap: Amitriptyline can relieve fibromyalgia pain. Its anticholinergic adverse effects make it less attractive in an older adult.\n\nReference · Hazzard 8e, pp. 655, 1060, 1647, 1649.",
     "ref": "Hazzard 8e · p. 1647-1650",
     "images": [],
     "topic": 14,
@@ -237661,7 +237661,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אופיואידים כמו Targin ( Oxycodone+Naloxone).** Oxycodone treats selected severe pain syndromes. Duloxetine has more directly relevant evidence for fibromyalgia."
+          "body": ". אופיואידים כמו Targin ( Oxycodone+Naloxone).** Except for tramadol, no analgesic has evidence in fibromyalgia, and that includes oxycodone."
         }
       ],
       [
@@ -239162,7 +239162,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Loss of muscle mass reduces creatinine production as filtration declines with age. This patient’s rising creatinine therefore deserves evaluation.**\n\n**A. יש התדרדרות טבעית בתפקוד הכלייתי עם הגיל, ולכן עליה קלה בקריאטינין אינה מצביעה על פתולוגיה כלייתית.** The creatinine rise should not be dismissed as aging. Falling muscle mass can conceal declining filtration rather than explain a rise on its own.\n**B. למרות ירידה טבעית ב-GFR עם הגיל, יש גם ירידה במסת שריר ולכן קריאטינין היה אמור להישאר יציב ולא לעלות.** Filtration usually falls with age. Creatinine production also falls, so the blood level often changes little.\n**C. ה-GFR בשאלה מחושב לפי נוסחת Cockcroft-Gault, ואילו על פי MDRD (Modification of Diet in Renal Disease ) הוא תקין ולכן לא תומך בפתולוגיה כלייתית.** Different estimates can disagree in older adults with low muscle mass. A calculated value cannot dismiss the rise in her measured creatinine.\n**D. מדובר במחלת כליה כרונית (CKD) דרגה 2 לפי KDIGO ודרוש המשך מעקב עם איסוף שתן 24 שעות לחלבון.** The filtration estimate falls in the G3a range of 45 to 59. A single low result does not establish chronic kidney disease.\n\nTrap: A creatinine of 1.1 can look reassuring in isolation, so compare it with her previous 0.8 before attributing the change to aging.\n\nCurrent practice: The 2024 kidney guideline recommends a combined creatinine and cystatin C estimate when the creatinine estimate is less accurate and filtration affects decisions, and a measured clearance when more accuracy is needed (KDIGO CKD guideline, 2024, Recommendation 1.2.2.1 and Practice Point 1.2.2.2).\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1269, Table 82-1. KDIGO 2024, Practice Point 1.1.3.2.",
+    "explanation": "**Loss of muscle mass reduces creatinine production as filtration declines with age. This patient’s rising creatinine therefore deserves evaluation.**\n\n**A. יש התדרדרות טבעית בתפקוד הכלייתי עם הגיל, ולכן עליה קלה בקריאטינין אינה מצביעה על פתולוגיה כלייתית.** The creatinine rise should not be dismissed as aging. Falling muscle mass can conceal declining filtration rather than explain a rise on its own.\n**B. למרות ירידה טבעית ב-GFR עם הגיל, יש גם ירידה במסת שריר ולכן קריאטינין היה אמור להישאר יציב ולא לעלות.** Filtration usually falls with age. Creatinine production also falls, so the blood level often changes little.\n**C. ה-GFR בשאלה מחושב לפי נוסחת Cockcroft-Gault, ואילו על פי MDRD (Modification of Diet in Renal Disease ) הוא תקין ולכן לא תומך בפתולוגיה כלייתית.** Different estimates can disagree in older adults with low muscle mass. A calculated value cannot dismiss the rise in her measured creatinine.\n**D. מדובר במחלת כליה כרונית (CKD) דרגה 2 לפי KDIGO ודרוש המשך מעקב עם איסוף שתן 24 שעות לחלבון.** Stage 2 is a filtration of 60 to 89. Hers falls in the G3a range of 45 to 59. A single low result does not establish chronic kidney disease.\n\nTrap: A creatinine of 1.1 can look reassuring in isolation, so compare it with her previous 0.8 before attributing the change to aging.\n\nCurrent practice: The 2024 kidney guideline recommends a combined creatinine and cystatin C estimate when the creatinine estimate is less accurate and filtration affects decisions, and a measured clearance when more accuracy is needed (KDIGO CKD guideline, 2024, Recommendation 1.2.2.1 and Practice Point 1.2.2.2).\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1269, Table 82-1. KDIGO 2024, Practice Point 1.1.3.2.",
     "ref": "Hazzard 8e · p. 1268-1269",
     "images": [],
     "topic": 73,
@@ -239201,7 +239201,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מדובר במחלת כליה כרונית (CKD) דרגה 2 לפי KDIGO ודרוש המשך מעקב עם איסוף שתן 24 שעות לחלבון.** The filtration estimate falls in the G3a range of 45 to 59. A single low result does not establish chronic kidney disease."
+          "body": ". מדובר במחלת כליה כרונית (CKD) דרגה 2 לפי KDIGO ודרוש המשך מעקב עם איסוף שתן 24 שעות לחלבון.** Stage 2 is a filtration of 60 to 89. Hers falls in the G3a range of 45 to 59. A single low result does not establish chronic kidney disease."
         }
       ]
     ],
@@ -240679,7 +240679,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**The abdominal scan shows heavy fecal loading. If clinically appropriate, taper quetiapine because its anticholinergic effects can slow bowel motility.**\n\n**A. הפסקה הדרגתית של טיפול ב- Quetiapine.** Immobility already increases her constipation risk. Reducing a constipating drug addresses a reversible contributor.\n**B. הורדת המינון של Levothyroxine.** Her thyroid-stimulating hormone is already well above the target for her age. Reducing levothyroxine could worsen hypothyroidism rather than relieve constipation.\n**C. הוספת טיפול ב Kayexalate.** A potassium-binding resin can worsen fecal impaction. The modest potassium elevation does not justify adding that risk.\n**D. הוספת טיפול בברזל פומי.** Oral iron would treat iron deficiency but could worsen her constipation. The immediate question is how to reduce the fecal loading.\n\nTrap: Her low ferritin does warrant attention. Oral iron can worsen constipation, so consider an alternative route if constipation limits treatment.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1358, 1359, 1361, Table 87-5; Hazzard 8e, pp. 928, 1271, 1480, 1552.",
+    "explanation": "**The abdominal scan shows heavy fecal loading. If clinically appropriate, taper quetiapine because its anticholinergic effects can slow bowel motility.**\n\n**A. הפסקה הדרגתית של טיפול ב- Quetiapine.** Immobility already increases her constipation risk. Reducing a constipating drug addresses a reversible contributor.\n**B. הורדת המינון של Levothyroxine.** Her TSH is already well above the target for her age. Reducing levothyroxine could worsen hypothyroidism rather than relieve constipation.\n**C. הוספת טיפול ב Kayexalate.** A potassium-binding resin can worsen fecal impaction. The modest potassium elevation does not justify adding that risk.\n**D. הוספת טיפול בברזל פומי.** Oral iron would treat iron deficiency but could worsen her constipation. The immediate question is how to reduce the fecal loading.\n\nTrap: Her low ferritin does warrant attention. Oral iron can worsen constipation, so consider an alternative route if constipation limits treatment.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1358, 1359, 1361, Table 87-5; Hazzard 8e, pp. 928, 1271, 1480, 1552.",
     "ref": "Hazzard 8e · p. 1359 · Table 87-5",
     "images": [
       "data/mcq/images/7234d33a920d694dac2b.png"
@@ -240741,7 +240741,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הורדת המינון של Levothyroxine.** Her thyroid-stimulating hormone is already well above the target for her age. Reducing levothyroxine could worsen hypothyroidism rather than relieve constipation."
+          "body": ". הורדת המינון של Levothyroxine.** Her TSH is already well above the target for her age. Reducing levothyroxine could worsen hypothyroidism rather than relieve constipation."
         }
       ],
       [
@@ -241428,7 +241428,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**If he is depressed, mirtazapine can help mood and appetite. Also look for treatable reasons he eats so little, including oral candidiasis, nausea, pain and constipation.**\n\n**A. טיפול פליאטיבי משפר את איכות החיים של המטופל, אבל לא את ההישרדות הכללית.** Early palliative care can improve survival as well as quality of life. In a metastatic lung cancer trial, median survival was 11.6 months with early palliative care versus 8.9 with usual care.\n**B. לתשישות המאפיינת מטופלים אונקולוגיים רבים אין טיפול פרמקולוגי.** Fatigue may have a treatable cause, such as anemia requiring iron replacement. Exercise can also reduce cancer-related fatigue.\n**C. הטיפול בבחילות ניתן רק במידה ויש סימפטומים ולא כטיפול מונע.** Give preventive antiemetics before chemotherapy likely to cause nausea. The need during radiotherapy depends on the area treated.\n**D. אם למטופל יש דיכאון סביר לתת טיפול ב- MIRTAZAPINE (MIRO).** Mirtazapine is generally a second-line antidepressant in older adults. Here its potential benefits for appetite and sleep make it a reasonable choice if depression is present.\n\nTrap: Fatigue and poor intake during chemotherapy have several possible causes. Check for depression before choosing mirtazapine for these symptoms.\n\nReference · Hazzard 8e, chapter 88, pp. 1391–1392; chapter 91, p. 1432.",
+    "explanation": "**If he is depressed, mirtazapine can help mood and appetite. Also look for treatable reasons he eats so little, including oral candidiasis, nausea, pain and constipation.**\n\n**A. טיפול פליאטיבי משפר את איכות החיים של המטופל, אבל לא את ההישרדות הכללית.** Early palliative care can improve survival as well as quality of life. In a metastatic lung cancer trial, median survival was 11.6 months with early palliative care versus 8.9 with usual care.\n**B. לתשישות המאפיינת מטופלים אונקולוגיים רבים אין טיפול פרמקולוגי.** There are drugs for it: antidepressants, corticosteroids, modafinil and methylphenidate. Fatigue may also have a treatable cause, such as anemia requiring iron replacement. Exercise can also reduce cancer-related fatigue.\n**C. הטיפול בבחילות ניתן רק במידה ויש סימפטומים ולא כטיפול מונע.** Give preventive antiemetics before chemotherapy likely to cause nausea. The need during radiotherapy depends on the area treated.\n**D. אם למטופל יש דיכאון סביר לתת טיפול ב- MIRTAZAPINE (MIRO).** Mirtazapine is generally a second-line antidepressant in older adults. Here its potential benefits for appetite and sleep make it a reasonable choice if depression is present.\n\nTrap: Fatigue and poor intake during chemotherapy have several possible causes. Check for depression before choosing mirtazapine for these symptoms.\n\nReference · Hazzard 8e, chapter 88, pp. 1391–1392; chapter 91, p. 1432.",
     "ref": "Hazzard 8e · p. 1392",
     "images": [],
     "topic": 28,
@@ -241453,7 +241453,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". לתשישות המאפיינת מטופלים אונקולוגיים רבים אין טיפול פרמקולוגי.** Fatigue may have a treatable cause, such as anemia requiring iron replacement. Exercise can also reduce cancer-related fatigue."
+          "body": ". לתשישות המאפיינת מטופלים אונקולוגיים רבים אין טיפול פרמקולוגי.** There are drugs for it: antidepressants, corticosteroids, modafinil and methylphenidate. Fatigue may also have a treatable cause, such as anemia requiring iron replacement. Exercise can also reduce cancer-related fatigue."
         }
       ],
       [
@@ -245896,7 +245896,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Difficulty chewing meat together with double vision suggests myasthenia gravis. Test for acetylcholine receptor antibodies.**\n\n**A. PET-CT.** Chest imaging looks for thymoma once myasthenia is diagnosed. A broader tumor search would fit suspected Lambert-Eaton syndrome.\n**B. EEG.** Electroencephalography evaluates seizures. Repetitive nerve stimulation tests neuromuscular transmission, with a fall in response amplitude above 10% supporting myasthenia.\n**C. בדיקת נוגדנים Anti-Acetylcholine Receptor.** Tough foods expose weakness that develops with repeated chewing. A positive antibody result strongly supports myasthenia, although a negative result does not exclude it.\n**D. בדיקת נוגדנים Anti-NMDA Receptor.** Anti-N-methyl-D-aspartate receptor antibodies diagnose autoimmune encephalitis causing behavioral changes, seizures, or movement disorders rather than fatigable bulbar weakness and diplopia.\n\nTrap: Weight loss may prompt a search for cancer with positron emission tomography and computed tomography (PET-CT). Asking why she stopped eating meat reveals a pattern of weakness that also explains her double vision.\n\nReference · Harrison 22e, Ch. 459, pp. 3626–3628, Table 459-1; Harrison 22e, pp. 744, 3417.",
+    "explanation": "**Difficulty chewing meat together with double vision suggests myasthenia gravis. Test for acetylcholine receptor antibodies.**\n\n**A. PET-CT.** Chest imaging looks for thymoma once myasthenia is diagnosed. A broader tumor search would fit suspected Lambert-Eaton syndrome.\n**B. EEG.** EEG evaluates seizures. Repetitive nerve stimulation tests neuromuscular transmission, with a fall in response amplitude above 10% supporting myasthenia.\n**C. בדיקת נוגדנים Anti-Acetylcholine Receptor.** Tough foods expose weakness that develops with repeated chewing. A positive antibody result strongly supports myasthenia, although a negative result does not exclude it.\n**D. בדיקת נוגדנים Anti-NMDA Receptor.** Anti-NMDA receptor antibodies diagnose autoimmune encephalitis causing behavioral changes, seizures, or movement disorders rather than fatigable bulbar weakness and diplopia.\n\nTrap: Weight loss may prompt a search for cancer with PET-CT. Asking why she stopped eating meat reveals a pattern of weakness that also explains her double vision.\n\nReference · Harrison 22e, Ch. 459, pp. 3626–3628, Table 459-1; Harrison 22e, pp. 744, 3417.",
     "ref": "Harrison · ch. 448 · pp. 3510-3511",
     "images": [],
     "topic": 56,
@@ -245920,7 +245920,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". EEG.** Electroencephalography evaluates seizures. Repetitive nerve stimulation tests neuromuscular transmission, with a fall in response amplitude above 10% supporting myasthenia."
+          "body": ". EEG.** EEG evaluates seizures. Repetitive nerve stimulation tests neuromuscular transmission, with a fall in response amplitude above 10% supporting myasthenia."
         }
       ],
       [
@@ -245934,7 +245934,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בדיקת נוגדנים Anti-NMDA Receptor.** Anti-N-methyl-D-aspartate receptor antibodies diagnose autoimmune encephalitis causing behavioral changes, seizures, or movement disorders rather than fatigable bulbar weakness and diplopia."
+          "body": ". בדיקת נוגדנים Anti-NMDA Receptor.** Anti-NMDA receptor antibodies diagnose autoimmune encephalitis causing behavioral changes, seizures, or movement disorders rather than fatigable bulbar weakness and diplopia."
         }
       ]
     ],
@@ -245963,7 +245963,7 @@
         ]
       },
       {
-        "text": "\nTrap: Weight loss may prompt a search for cancer with positron emission tomography and computed tomography (PET-CT). Asking why she stopped eating meat reveals a pattern of weakness that also explains her double vision.\n\nReference · Harrison 22e, Ch. 459, pp. 3626–3628, Table 459-1; Harrison 22e, pp. 744, 3417."
+        "text": "\nTrap: Weight loss may prompt a search for cancer with PET-CT. Asking why she stopped eating meat reveals a pattern of weakness that also explains her double vision.\n\nReference · Harrison 22e, Ch. 459, pp. 3626–3628, Table 459-1; Harrison 22e, pp. 744, 3417."
       }
     ]
   },
@@ -274570,13 +274570,13 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Serum erythropoietin helps distinguish polycythemia vera from secondary erythrocytosis.**\n\n**A. בדיקת JAK4.** Check the gene for Janus kinase 2 when polycythemia vera is suspected. The number in this choice is incorrect.\n**B. Erythropoietin.** Low serum erythropoietin supports autonomous marrow production. An elevated level points toward a secondary cause such as hypoxia.\n**C. Haptoglobin.** Serum haptoglobin binds free hemoglobin released during intravascular red-cell destruction and falls in hemolytic anemia. It belongs to the high-reticulocyte anemia workup rather than evaluation of elevated hemoglobin or hematocrit.\n**D. RDW.** Red cell distribution width is a clue to distinguishing iron deficiency from thalassemia in the workup of anemia. Evaluating persistent erythrocytosis instead requires checking arterial oxygen saturation, serum erythropoietin, and Janus kinase 2 mutations.\n\nTrap: The JAK4 choice names the wrong gene. The relevant mutation test is for Janus kinase 2.\n\nReference · Harrison 22e, Ch. 66, pp. 450–452; Harrison 22e, p. 2851.",
+    "explanation": "**Serum erythropoietin helps distinguish polycythemia vera from secondary erythrocytosis.**\n\n**A. בדיקת JAK4.** Check the JAK2 gene when polycythemia vera is suspected. The number in this choice is incorrect.\n**B. Erythropoietin.** Low serum erythropoietin supports autonomous marrow production. An elevated level points toward a secondary cause such as hypoxia.\n**C. Haptoglobin.** Serum haptoglobin binds free hemoglobin released during intravascular red-cell destruction and falls in hemolytic anemia. It belongs to the high-reticulocyte anemia workup rather than evaluation of elevated hemoglobin or hematocrit.\n**D. RDW.** Red cell distribution width is a clue to distinguishing iron deficiency from thalassemia in the workup of anemia. Evaluating persistent erythrocytosis instead requires checking arterial oxygen saturation, serum erythropoietin, and JAK2 mutations.\n\nTrap: The JAK4 choice names the wrong gene. The relevant mutation test is for JAK2.\n\nReference · Harrison 22e, Ch. 66, pp. 450–452; Harrison 22e, p. 2851.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בדיקת JAK4.** Check the gene for Janus kinase 2 when polycythemia vera is suspected. The number in this choice is incorrect."
+          "body": ". בדיקת JAK4.** Check the JAK2 gene when polycythemia vera is suspected. The number in this choice is incorrect."
         }
       ],
       [
@@ -274597,7 +274597,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". RDW.** Red cell distribution width is a clue to distinguishing iron deficiency from thalassemia in the workup of anemia. Evaluating persistent erythrocytosis instead requires checking arterial oxygen saturation, serum erythropoietin, and Janus kinase 2 mutations."
+          "body": ". RDW.** Red cell distribution width is a clue to distinguishing iron deficiency from thalassemia in the workup of anemia. Evaluating persistent erythrocytosis instead requires checking arterial oxygen saturation, serum erythropoietin, and JAK2 mutations."
         }
       ]
     ],
@@ -274626,7 +274626,7 @@
         ]
       },
       {
-        "text": "\nTrap: The JAK4 choice names the wrong gene. The relevant mutation test is for Janus kinase 2.\n\nReference · Harrison 22e, Ch. 66, pp. 450–452; Harrison 22e, p. 2851."
+        "text": "\nTrap: The JAK4 choice names the wrong gene. The relevant mutation test is for JAK2.\n\nReference · Harrison 22e, Ch. 66, pp. 450–452; Harrison 22e, p. 2851."
       }
     ]
   },
@@ -276994,7 +276994,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Low transferrin fits anemia of inflammation because the iron-binding capacity can fall. Transferrin accounts for most of that capacity.**\n\n**A. MCV גבוה.** The cells are usually normal in size and can become small when the disease is long-standing. Large cells suggest vitamin B12 or folate deficiency or myelodysplasia.\n**B. אחוז רטיקולוציטים גבוה.** Red cell production is suppressed, so the reticulocyte count is low. A high count would suggest hemolysis or recent bleeding.\n**C. FERRITN נמוך.** A low serum iron concentration can coexist with normal or elevated ferritin in inflammatory anemia.\n**D. TRANSFERIN נמוך.** Transferrin makes up most of the iron-binding capacity of the blood, and its level rises in iron deficiency. In anemia of inflammation that capacity is normal or low and iron saturation is low, so a low transferrin is the finding that fits.\n\nTrap: When serum iron is low, a low ferritin points more toward depleted iron stores than isolated inflammation.\n\nReference · Harrison 22e, Ch. 102, pp. 767–768, Table 102-3; Harrison 22e, Ch. 66, pp. 449–450; Harrison 22e, Ch. 345, p. 2618; Harrison 22e, Ch. 346, p. 2621; Ham's Primary Care Geriatrics 8e, p. 417; Israeli Medical Association, clinical guideline on iron deficiency in adults, June 2025, p. 6.",
+    "explanation": "**Low transferrin fits anemia of inflammation because the iron-binding capacity can fall. Transferrin accounts for most of that capacity.**\n\n**A. MCV גבוה.** The cells are usually normal in size and can become small when the disease is long-standing. Large cells suggest vitamin B12 or folate deficiency or myelodysplasia.\n**B. אחוז רטיקולוציטים גבוה.** Red cell production is suppressed, so the reticulocyte count is low. A high count would suggest hemolysis or recent bleeding.\n**C. FERRITN נמוך.** A low serum iron concentration can coexist with normal or elevated ferritin in inflammatory anemia.\n**D. TRANSFERIN נמוך.** Transferrin makes up most of the iron-binding capacity of the blood, and its level rises in iron deficiency. In anemia of inflammation that capacity is normal or low and iron saturation is low, so a low transferrin is the finding that fits.\n\nTrap: When serum iron is low, a low ferritin points more toward depleted iron stores than isolated inflammation. In heart failure, kidney disease or another chronic inflammation, below 100 micrograms per liter already counts as low.\n\nReference · Harrison 22e, Ch. 102, pp. 767–768, Table 102-3; Harrison 22e, Ch. 66, pp. 449–450; Harrison 22e, Ch. 345, p. 2618; Harrison 22e, Ch. 346, p. 2621; Ham's Primary Care Geriatrics 8e, p. 417; Israeli Medical Association, clinical guideline on iron deficiency in adults, June 2025, p. 6.",
     "optionRationales": [
       [
         {
@@ -277050,7 +277050,7 @@
         ]
       },
       {
-        "text": "\nTrap: When serum iron is low, a low ferritin points more toward depleted iron stores than isolated inflammation.\n\nReference · Harrison 22e, Ch. 102, pp. 767–768, Table 102-3; Harrison 22e, Ch. 66, pp. 449–450; Harrison 22e, Ch. 345, p. 2618; Harrison 22e, Ch. 346, p. 2621; Ham's Primary Care Geriatrics 8e, p. 417; Israeli Medical Association, clinical guideline on iron deficiency in adults, June 2025, p. 6."
+        "text": "\nTrap: When serum iron is low, a low ferritin points more toward depleted iron stores than isolated inflammation. In heart failure, kidney disease or another chronic inflammation, below 100 micrograms per liter already counts as low.\n\nReference · Harrison 22e, Ch. 102, pp. 767–768, Table 102-3; Harrison 22e, Ch. 66, pp. 449–450; Harrison 22e, Ch. 345, p. 2618; Harrison 22e, Ch. 346, p. 2621; Ham's Primary Care Geriatrics 8e, p. 417; Israeli Medical Association, clinical guideline on iron deficiency in adults, June 2025, p. 6."
       }
     ]
   },
@@ -277384,7 +277384,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Edema, hypoalbuminemia and heavy urinary protein loss form a nephrotic pattern, typical of renal amyloidosis.**\n\n**A. Amyloidosis.** Amyloid deposits in the glomeruli cause heavy proteinuria, and nephrotic syndrome is common. Light-chain amyloidosis and amyloidosis secondary to chronic inflammation behave alike in the kidney.\n**B. Postinfectious Glomerulonephritis.** Look for a nephritic illness after infection. Older patients can sometimes also have heavy proteinuria.\n**C. anti-GBM disease.** Antibodies against the glomerular basement membrane cause a rapidly progressive nephritis, often with lung bleeding. Hematuria and falling kidney function would lead the picture.\n**D. ANCA vasculitis.** Vasculitis with antineutrophil cytoplasmic antibodies affects small vessels and gives a nephritic or pulmonary-renal syndrome. Isolated heavy proteinuria with edema is not its usual picture.\n\nTrap: Before choosing postinfectious glomerulonephritis, look for a recent infection and evidence of a nephritic presentation.\n\nReference · Harrison 22e, Ch. 326, pp. 2414–2417, 2424–2425, Table 326-2.",
+    "explanation": "**Edema, hypoalbuminemia and a urinary protein loss of 3.5 g a day or more form a nephrotic pattern, typical of renal amyloidosis.**\n\n**A. Amyloidosis.** Amyloid deposits in the glomeruli cause heavy proteinuria, and nephrotic syndrome is common. Light-chain amyloidosis and amyloidosis secondary to chronic inflammation behave alike in the kidney.\n**B. Postinfectious Glomerulonephritis.** Look for a nephritic illness after infection. Older patients can sometimes also have heavy proteinuria.\n**C. anti-GBM disease.** Antibodies against the glomerular basement membrane cause a rapidly progressive nephritis, often with lung bleeding. Hematuria and falling kidney function would lead the picture.\n**D. ANCA vasculitis.** Vasculitis with antineutrophil cytoplasmic antibodies affects small vessels and gives a nephritic or pulmonary-renal syndrome. A nephritic illness loses 1 to 2 g of protein a day and brings blood in the urine. He loses 4 g.\n\nTrap: Before choosing postinfectious glomerulonephritis, look for a recent infection and evidence of a nephritic presentation.\n\nReference · Harrison 22e, Ch. 326, pp. 2414–2417, 2424–2425, Table 326-2; Harrison 22e, Ch. 43, p. 281.",
     "optionRationales": [
       [
         {
@@ -277411,13 +277411,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ANCA vasculitis.** Vasculitis with antineutrophil cytoplasmic antibodies affects small vessels and gives a nephritic or pulmonary-renal syndrome. Isolated heavy proteinuria with edema is not its usual picture."
+          "body": ". ANCA vasculitis.** Vasculitis with antineutrophil cytoplasmic antibodies affects small vessels and gives a nephritic or pulmonary-renal syndrome. A nephritic illness loses 1 to 2 g of protein a day and brings blood in the urine. He loses 4 g."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Edema, hypoalbuminemia and heavy urinary protein loss form a nephrotic pattern, typical of renal amyloidosis.**\n"
+        "text": "**Edema, hypoalbuminemia and a urinary protein loss of 3.5 g a day or more form a nephrotic pattern, typical of renal amyloidosis.**\n"
       },
       {
         "options": [
@@ -277440,7 +277440,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing postinfectious glomerulonephritis, look for a recent infection and evidence of a nephritic presentation.\n\nReference · Harrison 22e, Ch. 326, pp. 2414–2417, 2424–2425, Table 326-2."
+        "text": "\nTrap: Before choosing postinfectious glomerulonephritis, look for a recent infection and evidence of a nephritic presentation.\n\nReference · Harrison 22e, Ch. 326, pp. 2414–2417, 2424–2425, Table 326-2; Harrison 22e, Ch. 43, p. 281."
       }
     ]
   },
@@ -279068,7 +279068,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Order serum free light chains because myeloma can produce only light chains. A skewed ratio helps detect excess production by a single clone.**\n\n**A. בדיקת דם לשרשראות קלות.** A clonal plasma cell disorder takes the kappa-to-lambda ratio above or below the normal range, a change to look for now that her electrophoresis shows no peak. The normal range of the ratio is 0.26 to 1.65.\n**B. איסוף שתן לחלבון כמותי.** A total urine protein measurement alone does not identify which chains account for the excess protein.\n**C. בדיקת דם לאימונוגלובולינים כמותי.** Total immunoglobulin concentrations can miss a clone producing free light chains without an intact antibody.\n**D. היות ונשללה מיילומה יש להמשיך בירור בכיוון מחלות אחרות.** Her electrophoresis does not exclude myeloma, because the monoclonal protein may be light chain only. Turning to other diseases fits when modern serum and urine tests, light chains included, find no monoclonal protein, since nonsecretory myeloma is rare.\n\nTrap: The lack of a visible protein spike should not end the evaluation when anemia and hypercalcemia still suggest myeloma.\n\nReference · Hazzard 8e, ch. 95, pp. 1501–1502, 1504; Harrison 22e, p. 888.",
+    "explanation": "**Order serum free light chains because myeloma can produce only light chains. A skewed ratio helps detect excess production by a single clone.**\n\n**A. בדיקת דם לשרשראות קלות.** A clonal plasma cell disorder takes the kappa-to-lambda ratio above or below the normal range, a change to look for now that her electrophoresis shows no peak. The normal range of the ratio is 0.26 to 1.65.\n**B. איסוף שתן לחלבון כמותי.** A total urine protein measurement alone does not identify which chains account for the excess protein. For that the 24-hour urine needs electrophoresis and immunofixation.\n**C. בדיקת דם לאימונוגלובולינים כמותי.** Total immunoglobulin concentrations can miss a clone producing free light chains without an intact antibody.\n**D. היות ונשללה מיילומה יש להמשיך בירור בכיוון מחלות אחרות.** Her electrophoresis does not exclude myeloma, because the monoclonal protein may be light chain only. Turning to other diseases fits when modern serum and urine tests, light chains included, find no monoclonal protein, since nonsecretory myeloma is rare.\n\nTrap: The lack of a visible protein spike should not end the evaluation when anemia and hypercalcemia still suggest myeloma.\n\nReference · Hazzard 8e, ch. 95, pp. 1501–1502, 1504; Harrison 22e, p. 888.",
     "labTable": {
       "header": [
         "מדד ויחידות מידה",
@@ -279101,7 +279101,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". איסוף שתן לחלבון כמותי.** A total urine protein measurement alone does not identify which chains account for the excess protein."
+          "body": ". איסוף שתן לחלבון כמותי.** A total urine protein measurement alone does not identify which chains account for the excess protein. For that the 24-hour urine needs electrophoresis and immunofixation."
         }
       ],
       [
@@ -287984,7 +287984,7 @@
     "images": [
       "data/mcq/images/geri_2024may_basic_q129.webp"
     ],
-    "explanation": "**The photograph shows redness and swelling around the great toe joint, consistent with an acute gout flare. Of the offered drugs, low-dose colchicine treats the inflammation and works best early.**\n\n**A. COLCHICINE במינון 0.5 מ\"ג- 1 מ\"ג פעם ביום.** The once-daily schedule resembles prophylaxis. The studied early flare regimen starts with 1.2 mg followed by 0.6 mg one hour later, with subsequent dosing guided by response.\n**B. ALLORIL במינון 300 מ\"ג פעם ביום.** Allopurinol lowers urate for prevention but does not relieve the current inflammation. Starting at 300 mg in someone with impaired kidney function also raises the risk of serious skin reactions.\n**C. NAPROXEN (NAXYN) במינון 500 מ\"ג פעמיים ביום.** Naproxen can relieve a flare in a patient without major comorbidity. With reduced kidney function, impaired renal vasodilation increases his risk of acute kidney injury.\n**D. PROBENECID במינון 250 מ\"ג פעמיים ביום.** Probenecid promotes urate excretion for prevention in people with good kidney function. It does not control the acute joint inflammation.\n\nTrap: Naproxen could reduce the pain, but his creatinine clearance of 42 mL/min makes its renal effects especially concerning.\n\nKey note: The key credits colchicine, but the daily schedule resembles prophylaxis rather than the studied acute regimen. Harrison does not assign a fixed daily dose at this clearance, so review kidney function and interacting medicines before dosing.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960; Harrison 22e, Ch. 321, p. 2374.",
+    "explanation": "**The photograph shows redness and swelling around the great toe joint, consistent with an acute gout flare. Of the offered drugs, low-dose colchicine treats the inflammation and works best early.**\n\n**A. COLCHICINE במינון 0.5 מ\"ג- 1 מ\"ג פעם ביום.** The once-daily schedule resembles prophylaxis. The studied early flare regimen starts with 1.2 mg followed by 0.6 mg one hour later, with subsequent dosing guided by response.\n**B. ALLORIL במינון 300 מ\"ג פעם ביום.** Allopurinol lowers urate for prevention but does not relieve the current inflammation. With weak kidneys, a start above 100 mg a day also raises the risk of serious skin reactions.\n**C. NAPROXEN (NAXYN) במינון 500 מ\"ג פעמיים ביום.** Naproxen can relieve a flare in a patient without major comorbidity. With reduced kidney function, impaired renal vasodilation increases his risk of AKI.\n**D. PROBENECID במינון 250 מ\"ג פעמיים ביום.** Probenecid promotes urate excretion for prevention in people with good kidney function. It does not control the acute joint inflammation.\n\nTrap: Naproxen could reduce the pain, but his creatinine clearance of 42 mL/min makes its renal effects especially concerning.\n\nKey note: The key credits colchicine, but the daily schedule resembles prophylaxis rather than the studied acute regimen. Harrison does not assign a fixed daily dose at this clearance, so review kidney function and interacting medicines before dosing.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960; Harrison 22e, Ch. 321, p. 2374.",
     "optionRationales": [
       [
         {
@@ -287997,14 +287997,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ALLORIL במינון 300 מ\"ג פעם ביום.** Allopurinol lowers urate for prevention but does not relieve the current inflammation. Starting at 300 mg in someone with impaired kidney function also raises the risk of serious skin reactions."
+          "body": ". ALLORIL במינון 300 מ\"ג פעם ביום.** Allopurinol lowers urate for prevention but does not relieve the current inflammation. With weak kidneys, a start above 100 mg a day also raises the risk of serious skin reactions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". NAPROXEN (NAXYN) במינון 500 מ\"ג פעמיים ביום.** Naproxen can relieve a flare in a patient without major comorbidity. With reduced kidney function, impaired renal vasodilation increases his risk of acute kidney injury."
+          "body": ". NAPROXEN (NAXYN) במינון 500 מ\"ג פעמיים ביום.** Naproxen can relieve a flare in a patient without major comorbidity. With reduced kidney function, impaired renal vasodilation increases his risk of AKI."
         }
       ],
       [
@@ -290819,13 +290819,13 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Deficiency of factor VII (an extrinsic pathway factor) prolongs prothrombin time (PT) alone. The activated partial thromboplastin time (aPTT) stays normal because it tests the intrinsic and common pathways.**\n\n**A. חסר פקטור VII.** Prothrombin time depends on factor VII activity. The other screening test bypasses that factor.\n**B. חסר פקטור XIII.** Factor XIII (the factor that cross-links fibrin) acts after the clot has formed. Its deficiency is found by an abnormal clot solubility test, while both clotting times stay normal.\n**C. הטרוזיגוטיות ל- FACTOR V LEIDEN.** Factor V Leiden resists cleavage by activated protein C, so it causes a tendency to clot, not a deficiency that prolongs the PT.\n**D. VON WILEBRAND DISEASE.** Von Willebrand disease is a defect of platelet adhesion. When factor VIII (an intrinsic pathway factor) also falls, the test that becomes prolonged is the aPTT, not the PT.\n\nTrap: Distinguish factor V Leiden from a true factor V deficiency. Loss of factor V activity would prolong both screening times.\n\nReference · Harrison 22e, Ch. 69, pp. 471–475.",
+    "explanation": "**Deficiency of factor VII (an extrinsic pathway factor) prolongs the PT alone. The PTT stays normal because it tests the intrinsic and common pathways.**\n\n**A. חסר פקטור VII.** The PT depends on factor VII activity. The other screening test bypasses that factor.\n**B. חסר פקטור XIII.** Factor XIII (the factor that cross-links fibrin) acts after the clot has formed. Its deficiency is found by an abnormal clot solubility test, while both clotting times stay normal.\n**C. הטרוזיגוטיות ל- FACTOR V LEIDEN.** Factor V Leiden resists cleavage by activated protein C, so it causes a tendency to clot, not a deficiency that prolongs the PT.\n**D. VON WILEBRAND DISEASE.** Von Willebrand disease is a defect of platelet adhesion. When factor VIII (an intrinsic pathway factor) also falls, the test that becomes prolonged is the PTT, not the PT.\n\nTrap: Distinguish factor V Leiden from a true factor V deficiency. Loss of factor V activity would prolong both screening times.\n\nReference · Harrison 22e, Ch. 69, pp. 471–475.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". חסר פקטור VII.** Prothrombin time depends on factor VII activity. The other screening test bypasses that factor."
+          "body": ". חסר פקטור VII.** The PT depends on factor VII activity. The other screening test bypasses that factor."
         }
       ],
       [
@@ -290846,13 +290846,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". VON WILEBRAND DISEASE.** Von Willebrand disease is a defect of platelet adhesion. When factor VIII (an intrinsic pathway factor) also falls, the test that becomes prolonged is the aPTT, not the PT."
+          "body": ". VON WILEBRAND DISEASE.** Von Willebrand disease is a defect of platelet adhesion. When factor VIII (an intrinsic pathway factor) also falls, the test that becomes prolonged is the PTT, not the PT."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Deficiency of factor VII (an extrinsic pathway factor) prolongs prothrombin time (PT) alone. The activated partial thromboplastin time (aPTT) stays normal because it tests the intrinsic and common pathways.**\n"
+        "text": "**Deficiency of factor VII (an extrinsic pathway factor) prolongs the PT alone. The PTT stays normal because it tests the intrinsic and common pathways.**\n"
       },
       {
         "options": [
@@ -292682,7 +292682,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Start with exercise, salt reduction and weight loss if appropriate. Her pressure is mildly elevated and no major comorbidity is given.**\n\n**A. התחלת טיפול תרופתי ב- HYDROCHLOROTHIAZIDE 12.5 mg X1.** A thiazide is a reasonable next step if lifestyle measures fail to achieve control.\n**B. התחלת טיפול תרופתי ב- RAMIPRIL 1.25 mg X1.** No compelling indication is given to start ramipril before trying lifestyle changes in this scenario.\n**C. טיפול לא תרופתי כולל ירידה במשקל, פעילות גופנית ודיאטה דלת מלח.** Stage 1 includes systolic readings of 130 to 139 mm Hg. Her diastolic value also fits the 80 to 89 mm Hg range.\n**D. מעקב לחץ דם אחת לחודש.** Repeated readings establish the average, but monitoring alone does not address modifiable contributors.\n\nTrap: Before prescribing, confirm her usual pressure with repeated clinic readings or measurements at home.\n\nCurrent practice: The 2025 American Heart Association and American College of Cardiology guideline keeps lifestyle therapy first for lower-risk stage 1 hypertension but recommends medication if the average stays at or above 130/80 mm Hg after 3 to 6 months; the 2026 Israeli position paper starts drugs at 65 to 79 years from a clinic pressure of 140/90 mm Hg.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222, 1224–1225, Tables 79-1 and 79-3; Giacona JM, Vongpatanasin W. The 2025 AHA/ACC hypertension guidelines: key updates, historical context, and clinical implications. Curr Cardiol Rep 2026, Table 1; Israeli Medical Association, Israeli Society of Hypertension and Israeli Geriatrics Society. Position paper: treatment of hypertension in the older population, September 2026, pp. 3, 8.",
+    "explanation": "**Start with exercise, salt reduction and weight loss if appropriate. Her pressure is mildly elevated and no major comorbidity is given.**\n\n**A. התחלת טיפול תרופתי ב- HYDROCHLOROTHIAZIDE 12.5 mg X1.** A thiazide is a reasonable next step if lifestyle measures fail to achieve control.\n**B. התחלת טיפול תרופתי ב- RAMIPRIL 1.25 mg X1.** Ramipril comes first in a patient with type 2 diabetes or heart failure, and she has neither.\n**C. טיפול לא תרופתי כולל ירידה במשקל, פעילות גופנית ודיאטה דלת מלח.** Stage 1 includes systolic readings of 130 to 139 mm Hg. Her diastolic value also fits the 80 to 89 mm Hg range.\n**D. מעקב לחץ דם אחת לחודש.** Repeated readings establish the average, but monitoring alone does not address modifiable contributors.\n\nTrap: Before prescribing, confirm her usual pressure with repeated clinic readings or measurements at home.\n\nCurrent practice: The 2025 American Heart Association and American College of Cardiology guideline keeps lifestyle therapy first for lower-risk stage 1 hypertension but recommends medication if the average stays at or above 130/80 mm Hg after 3 to 6 months; the 2026 Israeli position paper starts drugs at 65 to 79 years from a clinic pressure of 140/90 mm Hg.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222, 1224–1225, Tables 79-1 and 79-3; Giacona JM, Vongpatanasin W. The 2025 AHA/ACC hypertension guidelines: key updates, historical context, and clinical implications. Curr Cardiol Rep 2026, Table 1; Israeli Medical Association, Israeli Society of Hypertension and Israeli Geriatrics Society. Position paper: treatment of hypertension in the older population, September 2026, pp. 3, 8.",
     "optionRationales": [
       [
         {
@@ -292695,7 +292695,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". התחלת טיפול תרופתי ב- RAMIPRIL 1.25 mg X1.** No compelling indication is given to start ramipril before trying lifestyle changes in this scenario."
+          "body": ". התחלת טיפול תרופתי ב- RAMIPRIL 1.25 mg X1.** Ramipril comes first in a patient with type 2 diabetes or heart failure, and she has neither."
         }
       ],
       [
@@ -293951,7 +293951,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Back pain that worsens at night warrants prompt evaluation for a serious cause. A gradually progressive course with night pain raises particular concern for a spinal tumor.**\n\n**A. כאב שמחמיר בתנועה.** Pain provoked by bending or changing position usually suggests a mechanical cause. Abrupt severe pain even when rolling over in bed can suggest a compression fracture.\n**B. גיל ‏< 70.** Age under 70 is too broad to identify a warning sign. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis.\n**C. כאב שמחמיר בלילה.** Pain persisting at rest or worsening at night raises concern for spinal infection or malignancy. Ordinary mechanical pain often eases with rest.\n**D. כאב שנמשך יותר משבועיים.** Many acute episodes resolve within six weeks. Persistence beyond six weeks is the duration warning, so two weeks alone does not qualify.\n\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4.",
+    "explanation": "**Back pain that worsens at night warrants prompt evaluation for a serious cause. A gradually progressive course with night pain raises particular concern for a spinal tumor.**\n\n**A. כאב שמחמיר בתנועה.** Pain provoked by bending or changing position usually suggests a mechanical cause. Abrupt severe pain even when rolling over in bed can suggest a compression fracture.\n**B. גיל ‏< 70.** Age above 70 is the warning sign, not below it. Above 50 even a milder trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis.\n**C. כאב שמחמיר בלילה.** Pain persisting at rest or worsening at night raises concern for spinal infection or malignancy. Ordinary mechanical pain often eases with rest.\n**D. כאב שנמשך יותר משבועיים.** Many acute episodes resolve within six weeks. Persistence beyond six weeks is the duration warning, so two weeks alone does not qualify.\n\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4.",
     "optionRationales": [
       [
         {
@@ -293964,7 +293964,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". גיל ‏< 70.** Age under 70 is too broad to identify a warning sign. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis."
+          "body": ". גיל ‏< 70.** Age above 70 is the warning sign, not below it. Above 50 even a milder trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis."
         }
       ],
       [
@@ -296685,7 +296685,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Confusion and papilledema at 210/115 mm Hg suggest hypertensive encephalopathy. She needs an immediate, monitored partial reduction with an intravenous drug.**\n\n**A. הורדת ערך לחץ הדם לערכי הבסיס של המטופלת (סביב 145/85 mm/Hg) תוך דקות עד שעתיים באמצעות תכשירים ממשפחת חוסמי תעלות סידן (Calcium Channel Blocker).** Returning to 145/85 within two hours risks reducing cerebral perfusion too quickly. Her usual pressure is a later target.\n**B. הורדת ערך לחץ הדם לטווח של 160/110 mm/Hg תוך דקות עד שעתיים באמצעות Nitroprusside תוך ורידי.** The first target of 160/110 gives a controlled partial reduction. Nitroprusside is a second-line drug to avoid with raised intracranial pressure, a concern given her papilledema.\n**C. הורדת ערך לחץ הדם ב- 30% מערכו הנוכחי תוך 4 שעות באמצעות תכשירים ממשפחת מעכבי האנזים ACE כגון Captopril.** A 30% reduction exceeds the usual initial limit of about 25% in mean arterial pressure. Oral treatment suits severe hypertension without the acute organ injury seen here.\n**D. הורדת ערך לחץ הדם הסיסטולי לטווח של מתחת ל- 185 mm/Hg תוך 4 שעות באמצעות Hydralazine.** The 185 mm Hg systolic threshold concerns eligibility for stroke thrombolysis. This patient needs treatment directed at encephalopathy, usually with intravenous labetalol or nicardipine.\n\nTrap: A calcium channel blocker can be appropriate, but trying to restore her usual 145/85 immediately risks an excessive fall in pressure.\n\nCurrent practice: The exam uses intravenous nitroprusside. For hypertensive encephalopathy, intravenous labetalol is the initial drug of choice. Nitroprusside is a second-line option and should be avoided if intracranial pressure is raised. British and Irish Hypertension Society, 2023.\n\nReference · Harrison 22e, Ch. 288, p. 2148; Harrison 22e, Ch. 438, p. 3440; British and Irish Hypertension Society position document on hypertensive crisis, J Hum Hypertens 2023, pp. 863–879.",
+    "explanation": "**Confusion and papilledema at 210/115 mm Hg suggest hypertensive encephalopathy. She needs an immediate, monitored partial reduction with an intravenous drug.**\n\n**A. הורדת ערך לחץ הדם לערכי הבסיס של המטופלת (סביב 145/85 mm/Hg) תוך דקות עד שעתיים באמצעות תכשירים ממשפחת חוסמי תעלות סידן (Calcium Channel Blocker).** Returning to 145/85 within two hours risks reducing cerebral perfusion too quickly. Her usual pressure is a later target.\n**B. הורדת ערך לחץ הדם לטווח של 160/110 mm/Hg תוך דקות עד שעתיים באמצעות Nitroprusside תוך ורידי.** The first goal is a mean pressure at most 20% to 25% lower, or a diastolic pressure of 100 to 110 mm Hg, and 160/110 fits it. Nitroprusside is a second-line drug to avoid with raised intracranial pressure, a concern given her papilledema.\n**C. הורדת ערך לחץ הדם ב- 30% מערכו הנוכחי תוך 4 שעות באמצעות תכשירים ממשפחת מעכבי האנזים ACE כגון Captopril.** A 30% reduction exceeds the usual initial limit of about 25% in mean arterial pressure. Oral treatment suits severe hypertension without the acute organ injury seen here.\n**D. הורדת ערך לחץ הדם הסיסטולי לטווח של מתחת ל- 185 mm/Hg תוך 4 שעות באמצעות Hydralazine.** The 185 mm Hg systolic threshold concerns eligibility for stroke thrombolysis. This patient needs treatment directed at encephalopathy, usually with intravenous labetalol or nicardipine.\n\nTrap: A calcium channel blocker can be appropriate, but trying to restore her usual 145/85 immediately risks an excessive fall in pressure.\n\nCurrent practice: The exam uses intravenous nitroprusside. For hypertensive encephalopathy, intravenous labetalol is the initial drug of choice. Nitroprusside is a second-line option and should be avoided if intracranial pressure is raised. British and Irish Hypertension Society, 2023.\n\nReference · Harrison 22e, Ch. 288, p. 2148; Harrison 22e, Ch. 438, p. 3440; British and Irish Hypertension Society position document on hypertensive crisis, J Hum Hypertens 2023, pp. 863–879.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -296699,7 +296699,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הורדת ערך לחץ הדם לטווח של 160/110 mm/Hg תוך דקות עד שעתיים באמצעות Nitroprusside תוך ורידי.** The first target of 160/110 gives a controlled partial reduction. Nitroprusside is a second-line drug to avoid with raised intracranial pressure, a concern given her papilledema."
+          "body": ". הורדת ערך לחץ הדם לטווח של 160/110 mm/Hg תוך דקות עד שעתיים באמצעות Nitroprusside תוך ורידי.** The first goal is a mean pressure at most 20% to 25% lower, or a diastolic pressure of 100 to 110 mm Hg, and 160/110 fits it. Nitroprusside is a second-line drug to avoid with raised intracranial pressure, a concern given her papilledema."
         }
       ],
       [
@@ -297050,7 +297050,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Parathyroid gland mass increases. As kidney filtration falls, retained phosphate stimulates hormone secretion and growth of the glands.**\n\n**A. איבוד מוגבר של Phosphate בשתן משני לפגיעה טובולרית.** The kidneys excrete less phosphate as filtration declines, leading to retention rather than excess loss.\n**B. עליה ריאקטיבית של רמות calcitriol בדם.** The diseased kidneys produce less calcitriol, contributing to a fall in ionized calcium.\n**C. עליה במסת הפראתירואיד.** Once the glands enlarge substantially, the resulting secondary hyperparathyroidism becomes more difficult to control.\n**D. שחרור סידן מדפנות כלי הדם.** Excess phosphate can promote the deposition of calcium in the walls of blood vessels.\n\nTrap: Calcitriol normally suppresses parathyroid hormone directly. Falling levels remove that restraint as well as lowering calcium.\n\nReference · Harrison 22e, Ch. 322, pp. 2390–2391; Harrison 22e, p. 372.",
+    "explanation": "**Parathyroid gland mass increases. As kidney filtration falls, retained phosphate stimulates hormone secretion and growth of the glands.**\n\n**A. איבוד מוגבר של Phosphate בשתן משני לפגיעה טובולרית.** The kidneys excrete less phosphate as filtration declines, leading to retention rather than excess loss.\n**B. עליה ריאקטיבית של רמות calcitriol בדם.** The diseased kidneys produce less calcitriol, contributing to a fall in ionized calcium.\n**C. עליה במסת הפראתירואיד.** Once the glands enlarge substantially, the resulting secondary hyperparathyroidism becomes more difficult to control.\n**D. שחרור סידן מדפנות כלי הדם.** Excess phosphate can promote the deposition of calcium in the walls of blood vessels.\n\nTrap: Calcitriol normally suppresses PTH directly. Falling levels remove that restraint as well as lowering calcium.\n\nReference · Harrison 22e, Ch. 322, pp. 2390–2391; Harrison 22e, p. 372.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -297107,7 +297107,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calcitriol normally suppresses parathyroid hormone directly. Falling levels remove that restraint as well as lowering calcium.\n\nReference · Harrison 22e, Ch. 322, pp. 2390–2391; Harrison 22e, p. 372."
+        "text": "\nTrap: Calcitriol normally suppresses PTH directly. Falling levels remove that restraint as well as lowering calcium.\n\nReference · Harrison 22e, Ch. 322, pp. 2390–2391; Harrison 22e, p. 372."
       }
     ]
   },
@@ -297599,14 +297599,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**For ventricular fibrillation or pulseless ventricular tachycardia, start compressions and defibrillate promptly. Resume compressions immediately after every shock and reassess the rhythm after two minutes.**\n\n**A. ב- PULSLESS VT: עיסוי חזה ← דפיברילציה ← המשך עיסוי חזה ← מתן IV ADRENALINE ← מתן IV AMIODARONE.** The sequence for pulseless ventricular tachycardia abbreviates the repeat shocks. If the rhythm remains shockable, give epinephrine during compressions after the second shock and amiodarone after the third.\n**B. באסיסטולה: עיסוי חזה ← דפיברילציה ← המשך עיסוי חזה ← מתן IV ADRENALINE ← המשך עיסוי חזה.** Asystole calls for compressions and ventilation without defibrillation. Give epinephrine as soon as vascular access is available and look for reversible causes.\n**C. ב- VENTRICULAR FIBRILLATION: אינטובציה ← עיסוי חזה ← דפיברילציה ← המשך עיסוי חזה ← מתן IV ADRENALINE.** Intubating first would delay compressions and defibrillation in ventricular fibrillation. Arrange an advanced airway while resuscitation continues.\n**D. בברדיקרדיה: מתן IV ATROPINE ← עיסוי חזה ← אינטובציה ← המשך עיסוי חזה ← מתן IV ADRENALINE.** Atropine can have a role in bradycardia, but giving it before compressions delays circulation in cardiac arrest. Start compressions and ventilation immediately.\n\nTrap: Securing the airway first can sound urgent in ventricular fibrillation. The immediate priorities are compressions and defibrillation with minimal interruption.\n\nReference · Harrison 22e, ch. 317, pp. 2336–2337, Figure 317-2A and B.",
+    "explanation": "**For ventricular fibrillation or pulseless VT, start compressions and defibrillate promptly. Resume compressions immediately after every shock and reassess the rhythm after two minutes.**\n\n**A. ב- PULSLESS VT: עיסוי חזה ← דפיברילציה ← המשך עיסוי חזה ← מתן IV ADRENALINE ← מתן IV AMIODARONE.** The sequence for pulseless VT abbreviates the repeat shocks. If the rhythm remains shockable, give epinephrine during compressions after the second shock and amiodarone after the third.\n**B. באסיסטולה: עיסוי חזה ← דפיברילציה ← המשך עיסוי חזה ← מתן IV ADRENALINE ← המשך עיסוי חזה.** Asystole calls for compressions and ventilation without defibrillation. Give epinephrine as soon as vascular access is available and look for reversible causes.\n**C. ב- VENTRICULAR FIBRILLATION: אינטובציה ← עיסוי חזה ← דפיברילציה ← המשך עיסוי חזה ← מתן IV ADRENALINE.** Intubating first would delay compressions and defibrillation in ventricular fibrillation. Arrange an advanced airway while resuscitation continues.\n**D. בברדיקרדיה: מתן IV ATROPINE ← עיסוי חזה ← אינטובציה ← המשך עיסוי חזה ← מתן IV ADRENALINE.** Atropine can have a role in bradycardia, but giving it before compressions delays circulation in cardiac arrest. Start compressions and ventilation immediately.\n\nTrap: Securing the airway first can sound urgent in ventricular fibrillation. The immediate priorities are compressions and defibrillation with minimal interruption.\n\nReference · Harrison 22e, ch. 317, pp. 2336–2337, Figure 317-2A and B.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ב- PULSLESS VT: עיסוי חזה ← דפיברילציה ← המשך עיסוי חזה ← מתן IV ADRENALINE ← מתן IV AMIODARONE.** The sequence for pulseless ventricular tachycardia abbreviates the repeat shocks. If the rhythm remains shockable, give epinephrine during compressions after the second shock and amiodarone after the third."
+          "body": ". ב- PULSLESS VT: עיסוי חזה ← דפיברילציה ← המשך עיסוי חזה ← מתן IV ADRENALINE ← מתן IV AMIODARONE.** The sequence for pulseless VT abbreviates the repeat shocks. If the rhythm remains shockable, give epinephrine during compressions after the second shock and amiodarone after the third."
         }
       ],
       [
@@ -297633,7 +297633,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**For ventricular fibrillation or pulseless ventricular tachycardia, start compressions and defibrillate promptly. Resume compressions immediately after every shock and reassess the rhythm after two minutes.**\n"
+        "text": "**For ventricular fibrillation or pulseless VT, start compressions and defibrillate promptly. Resume compressions immediately after every shock and reassess the rhythm after two minutes.**\n"
       },
       {
         "options": [
@@ -297967,7 +297967,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Correct the low potassium, then measure the aldosterone-to-renin ratio. Marked hypokalemia despite no diuretic and persistent hypertension suggest primary aldosteronism.**\n\n**A. אין צורך בבירור נוסף.** This degree of unexplained potassium depletion with hypertension warrants a search for a secondary cause.\n**B. בדיקת cortisol בדם.** A random serum cortisol is not a standard screening test for cortisol excess.\n**C. בדיקת Aldosterone-renin ratio.** Measure aldosterone and renin together once potassium is normal to obtain an interpretable screening result.\n**D. בדיקת אולטרסאונד כליות ודרכי השתן.** Renal ultrasound cannot determine whether excess aldosterone is driving potassium loss and sodium retention.\n\nTrap: Review treatment before interpreting the result. Atenolol can give a false positive and ramipril a false negative.\n\nReference · Harrison 22e, Ch. 288, pp. 2136, 2139; Harrison 22e, Ch. 398, pp. 3057, 3061.",
+    "explanation": "**Correct the low potassium, then measure the aldosterone-to-renin ratio. Marked hypokalemia despite no diuretic and persistent hypertension suggest primary aldosteronism.**\n\n**A. אין צורך בבירור נוסף.** This degree of unexplained potassium depletion with hypertension warrants a search for a secondary cause.\n**B. בדיקת cortisol בדם.** A random serum cortisol is not a standard screening test for cortisol excess. That needs a 24-hour urinary free cortisol, an overnight dexamethasone test or a midnight cortisol.\n**C. בדיקת Aldosterone-renin ratio.** Measure aldosterone and renin together once potassium is normal to obtain an interpretable screening result.\n**D. בדיקת אולטרסאונד כליות ודרכי השתן.** Renal ultrasound cannot determine whether excess aldosterone is driving potassium loss and sodium retention.\n\nTrap: Review treatment before interpreting the result. Atenolol can give a false positive and ramipril a false negative.\n\nReference · Harrison 22e, Ch. 288, pp. 2136, 2139; Harrison 22e, Ch. 398, pp. 3057, 3061.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "labTable": {
       "header": [
@@ -298011,7 +298011,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בדיקת cortisol בדם.** A random serum cortisol is not a standard screening test for cortisol excess."
+          "body": ". בדיקת cortisol בדם.** A random serum cortisol is not a standard screening test for cortisol excess. That needs a 24-hour urinary free cortisol, an overnight dexamethasone test or a midnight cortisol."
         }
       ],
       [
