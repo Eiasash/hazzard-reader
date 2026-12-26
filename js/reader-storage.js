@@ -1127,9 +1127,14 @@ window.HazzardStorage = (() => {
   // Opening Today materializes a dated batch before the first grade. A
   // rollback may retain yesterday's batch or regenerate today's with a
   // different timestamp. Match the actual schedule, not that derived view.
+  // The seconds on an explanation reach the log only after its grade. They
+  // are not a grade. With them, every answer would begin a new chain, and a
+  // rollback of two answers would find no fingerprint that matches.
+  const grades=log=>Object.entries(JSON.parse(log).items).map(([id,list])=>[id,list.map(e=>e.length===10?[...e.slice(0,7),e[8]]:e)]);
+  const sameGrades=(a,b)=>a===b||JSON.stringify(grades(a))===JSON.stringify(grades(b));
   function gradeBase([answers,log,review]){
     const {batch,batchAt,...schedule}=JSON.parse(review);
-    return hash([answers,log,schedule]);
+    return hash([answers,grades(log),schedule]);
   }
   let beforeGrade=null,graded=null,gradeBases=[];
   function rememberGradeBase(){
@@ -1144,7 +1149,7 @@ window.HazzardStorage = (() => {
     if(!beforeGrade)return;
     const after=gradeBytes();
     if(after[0]===beforeGrade[0]||after[1]===beforeGrade[1])return;
-    const prior=graded&&graded[0]===beforeGrade[0]&&graded[1]===beforeGrade[1]?gradeBases:[];
+    const prior=graded&&graded[0]===beforeGrade[0]&&sameGrades(graded[1],beforeGrade[1])?gradeBases:[];
     gradeBases=[...prior,gradeBase(beforeGrade).catch(()=>null)].slice(-GRADE_HISTORY);
     graded=after;
     checkpointGrade(after,gradeBases).catch(error=>setError('snapshot',snapshotFailure(error),error));
@@ -1152,7 +1157,7 @@ window.HazzardStorage = (() => {
   async function checkpointGrade(after,bases){
     const previous=(await Promise.all(bases)).filter(Boolean);
     const digest=await hash([after,previous]);
-    if(graded!==after||after[0]!==rawValue(gradeKeys[0])||after[1]!==rawValue(gradeKeys[1]))return;
+    if(graded!==after||after[0]!==rawValue(gradeKeys[0])||!sameGrades(after[1],rawValue(gradeKeys[1])))return;
     await transaction('readwrite',store=>store.put({id:gradeId,after,previous,digest}));
   }
   async function recoverInterruptedGrades(){
