@@ -1,4 +1,3 @@
-function browserSelectsReaderText(){return document.documentElement.classList.contains('browser-text-selection');}
 // Real caption text and memory hooks support a hold to mark and a tap to expand.
 const FOLD_HEADER='summary:not(.memory-hook > summary,.reading-table-title:not([data-reader-metadata]))';
 /* Finger strokes use Android's touch stream. A swipe before the hold belongs
@@ -23,7 +22,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   }
   function start(event,point,type){
     cancel();
-    if(browserSelectsReaderText()||isStandaloneControl(event.target))return;
+    if(isStandaloneControl(event.target))return;
     const stroke=begin({target:event.target,button:type==='touch'?0:event.button,
       clientX:point.clientX,clientY:point.clientY,pointerId:point.identifier??event.pointerId,
       preventDefault:()=>event.preventDefault()});
@@ -115,24 +114,28 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   }
   // Dismissal owns the whole contact, including the compatibility click.
   // Let the browser pan on touchmove; a tap must not fall through to a link,
-  // another mark, or a destination tab after the footer changes underneath it.
-  let dismissedContact=false,strokeClick=false,openerTarget=null,openedMarkAt=0;
-  const outside=target=>state.mark&&!target.closest?.('#markBar');
+  // or a destination tab after the footer changes underneath it. Two touches go on:
+  // a hold marks the next words, and a tap on another mark opens that one.
+  let dismissedContact=false,closedMark=null,strokeClick=false,openerTarget=null,openedMarkAt=0;
+  const outside=target=>state.mark&&!target.closest?.('#markBar,#markUndoToast');
   document.addEventListener('pointerdown',event=>{
     if(!event.isPrimary||event.button!==0)return;
     dismissedContact=false;strokeClick=false;openerTarget=null;
     if(event.pointerType==='mouse'&&event.timeStamp-openedMarkAt<400&&event.target.closest?.('[data-marked],[data-mark-key]'))return;
     if(!outside(event.target))return;
     if(isReaderControl(event.target)){close();return;}
-    dismissedContact=true;close();
+    dismissedContact=true;closedMark=state.mark.id;close();
     event.preventDefault();event.stopImmediatePropagation();
   },true);
   document.addEventListener('touchstart',event=>{
-    if(event.touches.length===1&&outside(event.target)){if(isReaderControl(event.target)){close();return;}dismissedContact=true;close();}
-    if(dismissedContact)event.stopImmediatePropagation();
+    if(event.touches.length===1&&outside(event.target)){if(isReaderControl(event.target)){close();return;}dismissedContact=true;closedMark=state.mark.id;close();}
+    if(dismissedContact&&event.touches.length>1)event.stopImmediatePropagation();
   },{capture:true,passive:true});
   document.addEventListener('touchend',event=>{
     if(!dismissedContact)return;
+    const s=state.stroke;
+    if(s&&(s.selecting||!s.moved&&s.hit&&s.hit[1]!==closedMark)){dismissedContact=false;return;}
+    cancel();
     if(event.cancelable)event.preventDefault();
     event.stopImmediatePropagation();
   },{capture:true,passive:false});
@@ -160,7 +163,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     if(event.pointerType!=='touch'&&event.isPrimary&&event.button===0)start(event,event,event.pointerType);
   });
   main.addEventListener('dblclick',event=>{
-    if(browserSelectsReaderText()||isReaderControl(event.target)||event.button!==0)return;
+    if(isReaderControl(event.target)||event.button!==0)return;
     // Two quick taps on a disclosure can also produce a compatibility double-click.
     // Keep both toggles. Holding and dragging its title still marks it.
     if(event.target.closest?.('summary,[data-marked],[data-mark-key]'))return;

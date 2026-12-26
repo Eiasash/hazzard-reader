@@ -9176,7 +9176,7 @@
             "items": [
               "DIAPERS: Delirium, Infection with symptoms, Atrophic vaginitis, Pharmaceuticals, Excess urine, Restricted mobility, Stool impaction.",
               "Low calcium and peripheral artery disease are not on the list. Asked in 2024. Again in 2025.",
-              "Bacteria in the urine without symptoms need no treatment. Impacted stool needs laxatives. Asked in 2025. Again in 2026."
+              "In stable leakage, bacteria without symptoms need no treatment. Impacted stool needs laxatives. Asked in 2025. Again in 2026."
             ]
           }
         ],
@@ -9362,7 +9362,7 @@
             "items": [
               "Urgency by day and night in a healthy patient: a beta-3 agonist such as mirabegron. Asked in 2021.",
               "Breast growth and sexual dysfunction on a prostate drug: it is finasteride. Asked in 2022. Again in 2024.",
-              "In a neurogenic bladder, intermittent catheterization prevents infection. Asked in 2025."
+              "Neurogenic bladder: intermittent catheterization means fewer infections. Asked in 2025."
             ]
           }
         ],
@@ -17608,7 +17608,7 @@
             "title": "",
             "items": [
               "Purulent sputum and wheeze: bronchodilators, prednisone 40 mg and an oral antibiotic. Asked in 2024.",
-              "Cover resistant organisms after a nursing-home or recent facility stay.",
+              "Think of resistant organisms after a nursing-home or recent facility stay.",
               "At discharge, have a pharmacist reconcile the medicines and refer to rehabilitation."
             ]
           }
@@ -19094,7 +19094,7 @@
             ]
           }
         ],
-        "mnemonic": "Ten is tension, twelve is tear. For Ogilvie give neostigmine, never Mestinon."
+        "mnemonic": "Ten is tension, twelve is tear. For Ogilvie give neostigmine, not Mestinon."
       },
       {
         "title": "Constipation bedside workup",
@@ -19128,7 +19128,7 @@
             "title": "",
             "items": [
               "Schedule unhurried toileting after breakfast, with a footstool on a real toilet or sani-chair. Avoid bedpans.",
-              "Trap: with significant cognitive impairment, use timed toileting, caregiver cues and drugs instead of biofeedback."
+              "Trap: with significant cognitive impairment, take the patient to the toilet after meals instead of biofeedback."
             ]
           }
         ],
@@ -23372,7 +23372,7 @@
             "title": "",
             "items": [
               "The skin test can be positive after BCG vaccination. Asked in 2025.",
-              "The Mantoux skin test is still the first choice, in Israel too. The blood test is mainly a second check after BCG.",
+              "The Mantoux skin test is still the first choice, in Israel too. The blood test is a second check, for example after BCG.",
               "Trap: a negative single skin test never excludes active tuberculosis."
             ]
           }

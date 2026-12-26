@@ -2,6 +2,51 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1081",
+      "date": "2026-12-26",
+      "changes": [
+        "Parkinson Disease: ondansetron is not given to a patient on apomorphine. The Summary now says so in both places."
+      ]
+    },
+    {
+      "version": "v1080",
+      "date": "2026-12-26",
+      "changes": [
+        "One count of the past exams now orders the whole site: all 800 subspecialty questions since 2020, each counted once. Chapters, Weak, Today, Key numbers, flashcards and search use it.",
+        "Israeli law: the page is rewritten in the order you need it, from the decision at the bedside to the numbers.",
+        "Nine Summaries are rewritten in the order you meet the patient: Incontinence, Parkinson Disease, Constipation, COPD, Pain Management, Pneumonia and Tuberculosis, Valvular Heart Disease, Perioperative Care, Aging of the Kidney.",
+        "From more practice questions, Read the Summary opens the line that answers them."
+      ]
+    },
+    {
+      "version": "v1079",
+      "date": "2026-12-26",
+      "changes": [
+        "The Undo button over the text goes away after three seconds, or as soon as you touch the page. Beside Done it stays."
+      ]
+    },
+    {
+      "version": "v1078",
+      "date": "2026-12-26",
+      "changes": [
+        "The highlight menu is one row: Number, Erase and More. More holds the colours, Underline, Note and Erase several. Select text is gone.",
+        "Undo now stands at the bottom, beside Done.",
+        "Numbers follow the page from top to bottom: a highlight added above number 1 becomes the new 1, and the others move up."
+      ]
+    },
+    {
+      "version": "v1077",
+      "date": "2026-12-26",
+      "changes": [
+        "Highlights: tap Number once, then each new highlight in that section or question takes the next number, until Done. A new list starts at 1 by itself.",
+        "The highlight menu shows Number, Erase, Select text and the bin at once. Note is under More.",
+        "With the menu open, a tap on another highlight opens that one, and a hold marks the next words at once.",
+        "Diabetes Mellitus: when to change to 0.45% saline in HHS, today's rule beside Harrison's.",
+        "Two past questions explain a wrong choice more exactly: leukemia after cancer treatment, and mixed growth with a permanent catheter.",
+        "Comparisons of Hazzard with Ham’s use the whole width of the phone in 27 chapters."
+      ]
+    },
+    {
       "version": "v1076",
       "date": "2026-12-26",
       "changes": [
