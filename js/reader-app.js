@@ -1547,7 +1547,8 @@ function captureCramOpenDisclosures(){
 }
 function savedCramPlace(){
   const p=readJSON(PLACE_KEY,{}).chapters?.cram;
-  if(!p)return null;
+  // The order follows what he misses, so a place older than a week opens the list at its start.
+  if(!p||Date.now()-(p.at||0)>7*864e5)return null;
   const open=Array.isArray(p.open)?p.open:[];
   const openChapters=open.filter(k=>k.startsWith('cram:')&&k.indexOf(':',5)<0).map(k=>k.slice(5));
   return {ratio:p.ratio||0,open,openChapters};

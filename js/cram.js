@@ -121,6 +121,8 @@ window.HazzardCram = (() => {
     HazzardStudyPage.linkifyCitations(numbers, chapter, {allowCram: true});
     HazzardChapterContent.wrapInlineCitations(numbers, {studySources: true});
     HazzardReading.limitBold(numbers); HazzardReading.sourceSections(numbers);
+    // As on the Revision page: a year's questions of the whole chapter are not questions on this row.
+    for (const badge of numbers.querySelectorAll('a.reading-row-asked,.reading-row-year')) badge.remove();
     for (const table of numbers.querySelectorAll('table')) HazzardTables.keyNumbers(table);
     return numbers;
   }
