@@ -32,7 +32,7 @@ Pain without weakness may also be fibromyalgia, rotator cuff tendinopathy, or bu
 - **Weight loss or anorexia:** 50%
 - **Jaw claudication:** 45%
 - **Fever:** 45%. It may be prolonged or the only sign: [fever that nobody explains](?chapter=104s&focus=full).
-- **Visual disturbance:** 30%, with visual loss in 10% to 15% (permanent loss: 15%)
+- **Visual disturbance:** 30%, with loss of sight in 10% to 15%
 
 The commonest ocular lesion is anterior ischemic optic neuropathy, with a chalky white, edematous disc.
 
@@ -95,6 +95,7 @@ Obtain at least a 1 cm specimen, preferably more than 2 cm, cut every 3 to 5 mm 
 
 | The question | The test |
 |---|---|
+| An inflamed temporal artery | Now the first test: ultrasound of the temporal and axillary arteries (halo sign). |
 | A narrowed large artery | CT or MR angiography of the aorta and its branches.<br>Clues: the arm aches with use, its pulse is weak, the arm pressures differ. |
 | An inflamed large artery or an imitating illness | PET-CT, for example for unexplained fever.<br>It cannot reliably tell vasculitis from atherosclerosis. |
 | A widened aorta | Chest CT, when the chest radiograph is equivocal. |
@@ -233,7 +234,7 @@ About 25% flare during the taper. Raise the prednisone, not necessarily to the f
 
 > Current practice (not the book): Exam: consider methotrexate early when the risk of relapse or of steroid side effects is high; tocilizumab only case by case, as second line. Now: in selected patients with relapsing or refractory disease, consider an interleukin-6 receptor inhibitor, preferably sarilumab, otherwise tocilizumab; methotrexate may be used instead. <span class="study-source-link">— EULAR, 2025</span>
 
-Look for signs of GCA at every visit. If present, refer for temporal artery biopsy, even on steroids.
+Look for signs of GCA at every visit. If present, give the arteritis dose the same day and refer for temporal artery biopsy, even on steroids.
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1601">Hazzard pp. 1601–1602</a>, <a href="?chapter=100#p1605">1605</a>, <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025</p>
 
@@ -366,7 +367,7 @@ In refractory disease rituximab is preferred over cyclophosphamide, because it i
 
 Supervised physical therapy is safe and recommended in all inflammatory myopathies. Steroids and immunosuppressive drugs do not stop [inclusion body myositis](#other-muscle-diseases-and-the-clue-to-each).
 
-Older patients with DM or polymyositis do worse. In one series of 79 patients, 48% of those aged 65 and older died, against 7% of the younger. Cancer and bacterial pneumonia caused most of these deaths, so examine swallowing and the lungs early.
+Older patients with DM or polymyositis do worse. In one series of 79 patients, 48% of those aged 65 and older died, against 7% of the younger. Cancer and bacterial pneumonia caused most of the deaths in the older patients, so examine swallowing and the lungs early.
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1590">Hazzard p. 1590</a>, <a href="?chapter=100#p1592">1592–1596</a>; Harrison 22e, pp. 2274, 2910–2911, 2913–2914, 2916; ACR/CHEST interstitial lung disease screening guideline, 2024; Aggarwal et al., <em>N Engl J Med</em> 2022 (intravenous immunoglobulin in dermatomyositis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b278a02fd7eb7f2e75f74912">Asked 1x · 2023</a></p>
@@ -412,6 +413,10 @@ Weakness progresses insidiously over years in a characteristic, often asymmetric
 - **Cricopharyngeal dysphagia:** rarely precedes limb weakness by years and carries high aspiration risk.
 
 Serum CK is normal in about 20% and at or below 12 times the upper limit of normal in most.
+
+**The biopsy** shows inflammation between the muscle fibers, and either rimmed vacuoles or inflammatory cells that invade living fibers. With weak finger flexors or a weak quadriceps, that makes the diagnosis.
+
+No vacuoles does not exclude it: they are missing in up to 20% to 30%<span class="study-source-link"> (Harrison 22e, p. 2914)</span>. Hydroxychloroquine can cause them too.
 
 **Rehabilitation is the mainstay**, using prescribed strength training (which does not raise CK) and knee or foot-drop bracing.
 
