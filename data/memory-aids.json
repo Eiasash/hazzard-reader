@@ -12219,19 +12219,21 @@
       },
       {
         "title": "Modifiable risk factors",
-        "mnemonic": "Ears and LDL top the list; blood pressure is the lever with trial support.",
+        "mnemonic": "Ears and LDL top the list; blood pressure is the drug treatment the exam credits.",
         "groups": [
           {
             "title": "",
             "items": [
               "Hearing loss in midlife weighs most. The exam credits hearing aids, unproven in a 3-year trial. Asked in 2021. Again in 2023.",
-              "Treating hypertension lowers the risk. Statins, aspirin or a cholinesterase inhibitor do not. Asked in 2023.",
-              "The ApoE4 allele is a major risk factor that no intervention can change. Asked in 2025."
+              "By the 2020 Lancet report, treating hypertension is the only drug treatment known to prevent dementia. Asked in 2023.",
+              "The ApoE4 allele is a major risk factor that no outside intervention can lower. By the 2024 Lancet report, a carrier's overall risk can still be lowered. Asked in 2025.",
+              "By the 2024 JAMA Internal Medicine review, no single intervention has conclusive trial proof. Asked in 2026.",
+              "Trap: statins in older people at vascular risk, aspirin in healthy people over 65 and a cholinesterase inhibitor in MCI did not prevent dementia."
             ]
           }
         ],
         "page": "896, 915",
-        "source": "Hazzard 8e, p896, 915; Lancet Commission 2024; Lee et al., JAGS 2020",
+        "source": "Hazzard 8e, p896, 911, 915; Lancet Commission 2020 and 2024; Reuben et al., JAMA Intern Med 2024; Lee et al., JAGS 2020",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -12279,13 +12281,13 @@
             "title": "",
             "items": [
               "A measurable decline with daily independence kept is MCI. Asked in 2026.",
-              "For MCI, prescribe exercise and a change of habits, not a drug. Asked in 2021.",
+              "For MCI, prescribe exercise and a change of habits, not a cholinesterase inhibitor or memantine. Now lecanemab is an option if amyloid is confirmed and he does not carry two ε4 copies. Asked in 2021.",
               "Reversible DEMENTIA: Drugs, Eyes and ears, Metabolic, Emotion, Normal pressure hydrocephalus, Tumor, Infection, Anemia. Add alcohol and sleep apnea."
             ]
           }
         ],
         "page": "895–896, 901–907, 911",
-        "source": "Hazzard 8e, p895–896, 901–907, 911; Hazzard 8e ch. 9, p140 (MoCA abstraction)",
+        "source": "Hazzard 8e, p895–896, 901–907, 911; Hazzard 8e ch. 9, p140 (MoCA abstraction); European Medicines Agency, Leqembi (lecanemab) 2026",
         "tested": [
           {
             "sitting": "2026-Jun",

@@ -74716,7 +74716,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**She has mild cognitive impairment. Her delayed recall is abnormal, yet she still manages the household accounts accurately with reminders and extra time.**\n\n**A. Normal cognitive aging.** Normal aging may slow learning, but her persistent decline and abnormal delayed recall go beyond that.\n**B. Subjective cognitive decline.** Subjective cognitive decline requires normal test performance. Her delayed recall is already objectively impaired.\n**C. Alzheimer disease dementia.** Dementia becomes more likely when memory loss prevents her from managing the accounts independently or leads to errors.\n**D. Mild cognitive impairment.** Her delayed recall is objectively impaired, while she keeps up her accounts by using more time and reminders. Compensating in this way is typical of this stage.\n\nTrap: Her husband’s confirmation of progression does not establish Alzheimer disease dementia. Ask who is actually doing the bookkeeping.\n\nReference · Hazzard 8e, ch. 59, p. 907.",
+    "explanation": "**She has mild cognitive impairment. Her delayed recall is abnormal, yet she still manages the household accounts accurately with reminders and extra time.**\n\n**A. Normal cognitive aging.** Normal aging may slow learning, but her persistent decline and abnormal delayed recall go beyond that.\n**B. Subjective cognitive decline.** Subjective cognitive decline requires normal test performance. Her delayed recall is already objectively impaired.\n**C. Alzheimer disease dementia.** She still does the accounts herself and they come out right, so she has kept her usual level of function. Alzheimer disease dementia would be considered once she could no longer do them alone, or they no longer came out right. More errors along the way still fit mild cognitive impairment, as long as she stays independent.\n**D. Mild cognitive impairment.** Extra time and written reminders are how people at this stage make up for a weaker memory. Taking longer does not count as lost independence, because nobody else has had to do the accounts for her.\n\nTrap: It is tempting to call this dementia, because her husband confirms the worsening and her recall is at the third percentile. Both show that the decline is real, but only the loss of her usual level of function would make it dementia.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907.",
     "ref": "Hazzard 8e, ch. 59, p. 907",
     "images": [],
     "topic": 6,
@@ -74751,14 +74751,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Alzheimer disease dementia.** Dementia becomes more likely when memory loss prevents her from managing the accounts independently or leads to errors."
+          "body": ". Alzheimer disease dementia.** She still does the accounts herself and they come out right, so she has kept her usual level of function. Alzheimer disease dementia would be considered once she could no longer do them alone, or they no longer came out right. More errors along the way still fit mild cognitive impairment, as long as she stays independent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mild cognitive impairment.** Her delayed recall is objectively impaired, while she keeps up her accounts by using more time and reminders. Compensating in this way is typical of this stage."
+          "body": ". Mild cognitive impairment.** Extra time and written reminders are how people at this stage make up for a weaker memory. Taking longer does not count as lost independence, because nobody else has had to do the accounts for her."
         }
       ]
     ],
@@ -74787,7 +74787,7 @@
         ]
       },
       {
-        "text": "\nTrap: Her husband’s confirmation of progression does not establish Alzheimer disease dementia. Ask who is actually doing the bookkeeping.\n\nReference · Hazzard 8e, ch. 59, p. 907."
+        "text": "\nTrap: It is tempting to call this dementia, because her husband confirms the worsening and her recall is at the third percentile. Both show that the decline is real, but only the loss of her usual level of function would make it dementia.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907."
       }
     ],
     "content_changed": true
@@ -90713,7 +90713,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Stop donepezil first because this cholinesterase inhibitor can cause both marked bradycardia and syncope.**\n\n**A. Donepezil.** Her markedly slow pulse and fainting outweigh the apparent benefit of continued treatment.\n**B. Mirtazapine.** Appetite stimulation and weight gain do not explain fainting with a markedly slow pulse.\n**C. Memantine.** Memantine can be used when bradycardia limits treatment with a cholinesterase inhibitor.\n**D. Omeprazole.** Review prolonged use if no indication remains, but it does not explain the bradycardia.\n\nTrap: When reviewing memantine, separate a decision about declining treatment benefit from an urgent review for drug-induced syncope.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely, revised 2015, PDF p. 2.",
+    "explanation": "**Stop donepezil first because this cholinesterase inhibitor can cause both marked bradycardia and syncope.**\n\n**A. Donepezil.** Her markedly slow pulse and fainting outweigh the apparent benefit of continued treatment.\n**B. Mirtazapine.** Appetite stimulation and weight gain do not explain fainting with a markedly slow pulse.\n**C. Memantine.** In moderate to severe disease memantine can be used when bradycardia rules out a cholinesterase inhibitor, so her slow pulse is not a reason to stop it. Stopping memantine is considered once she can no longer engage meaningfully in social interactions or take part in self-care.\n**D. Omeprazole.** Review prolonged use if no indication remains, but it does not explain the bradycardia.\n\nTrap: It is tempting to keep donepezil because her delusions have improved. Bradycardia and syncope on a cholinesterase inhibitor are a reason to stop it, even when it seems to help.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely, revised 2015, PDF p. 2.",
     "ref": "Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely, revised 2015, PDF p. 2",
     "images": [],
     "topic": 28,
@@ -90749,7 +90749,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Memantine.** Memantine can be used when bradycardia limits treatment with a cholinesterase inhibitor."
+          "body": ". Memantine.** In moderate to severe disease memantine can be used when bradycardia rules out a cholinesterase inhibitor, so her slow pulse is not a reason to stop it. Stopping memantine is considered once she can no longer engage meaningfully in social interactions or take part in self-care."
         }
       ],
       [
@@ -90785,7 +90785,7 @@
         ]
       },
       {
-        "text": "\nTrap: When reviewing memantine, separate a decision about declining treatment benefit from an urgent review for drug-induced syncope.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely, revised 2015, PDF p. 2."
+        "text": "\nTrap: It is tempting to keep donepezil because her delusions have improved. Bradycardia and syncope on a cholinesterase inhibitor are a reason to stop it, even when it seems to help.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely, revised 2015, PDF p. 2."
       }
     ],
     "content_changed": true,
@@ -109478,7 +109478,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Restart memantine cautiously at 5 mg once daily. After nine missed days he may need to build back up to his previous dose.**\n\n**A. 10 mg twice daily.** He tolerated this maintenance dose for a year. An uninterrupted course would support continuing it.\n**B. 5 mg twice daily.** A creatinine clearance of 5 to 29 mL/min would limit his target to 5 mg twice daily. His clearance is higher.\n**C. 5 mg once daily.** Use the initial tablet dose and leave at least a week between increases as tolerated.\n**D. 28 mg extended release daily.** The extended-release capsule allows a direct switch from 10 mg twice daily the next morning. He is no longer taking that regular dose.\n\nTrap: Before copying the twice daily dose onto a discharge prescription, check the inpatient administration record for gaps.\n\nReference · Hazzard 8e, Ch. 59, pp. 913, 914. Memantine hydrochloride tablets prescribing information 2026, section 2.",
+    "explanation": "**After several days without memantine, the dose may have to be built up again from the start. He missed nine days, so the cautious restart is the first step, 5 mg once daily.**\n\n**A. 10 mg twice daily.** This was his dose before the gap, but after nine missed days he may have to return to it by steps. Had he missed a single dose, he would take the next one as scheduled.\n**B. 5 mg twice daily.** 5 mg twice daily is the second step, taken after at least a week on 5 mg once daily. It is the final dose when creatinine clearance is 5 to 29 mL/min, and his is 68.\n**C. 5 mg once daily.** This is the starting dose of the tablets. If he tolerates it, raise it by 5 mg at a time, with at least one week between steps, back to 10 mg twice daily.\n**D. 28 mg extended release daily.** The extended-release capsule allows a direct switch from 10 mg twice daily the next morning. He is no longer taking that regular dose.\n\nTrap: Before copying the twice daily dose onto a discharge prescription, check the inpatient administration record for gaps.\n\nReference · Hazzard 8e, Ch. 59, pp. 913, 914. Memantine hydrochloride tablets prescribing information 2026, section 2.",
     "ref": "Hazzard 8e, Ch. 59, pp. 913, 914. Memantine hydrochloride tablets prescribing information 2026, section 2",
     "images": [],
     "topic": 8,
@@ -109500,21 +109500,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 10 mg twice daily.** He tolerated this maintenance dose for a year. An uninterrupted course would support continuing it."
+          "body": ". 10 mg twice daily.** This was his dose before the gap, but after nine missed days he may have to return to it by steps. Had he missed a single dose, he would take the next one as scheduled."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 5 mg twice daily.** A creatinine clearance of 5 to 29 mL/min would limit his target to 5 mg twice daily. His clearance is higher."
+          "body": ". 5 mg twice daily.** 5 mg twice daily is the second step, taken after at least a week on 5 mg once daily. It is the final dose when creatinine clearance is 5 to 29 mL/min, and his is 68."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 5 mg once daily.** Use the initial tablet dose and leave at least a week between increases as tolerated."
+          "body": ". 5 mg once daily.** This is the starting dose of the tablets. If he tolerates it, raise it by 5 mg at a time, with at least one week between steps, back to 10 mg twice daily."
         }
       ],
       [
@@ -109527,7 +109527,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Restart memantine cautiously at 5 mg once daily. After nine missed days he may need to build back up to his previous dose.**\n"
+        "text": "**After several days without memantine, the dose may have to be built up again from the start. He missed nine days, so the cautious restart is the first step, 5 mg once daily.**\n"
       },
       {
         "options": [
@@ -133853,7 +133853,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The rivastigmine dose rose too quickly. He advanced to 3 mg twice daily on day five instead of waiting at least two weeks.**\n\n**A. Dosing without food.** Taking capsules with food slows absorption and can reduce nausea. He already does this.\n**B. Peptic ulcer disease.** No pain or melena suggests ulcer disease here. The close timing after titration favors a recognized drug adverse effect.\n**C. Dose above the maximum.** The maximum is 6 mg twice daily, well above his current regimen.\n**D. Rapid dose titration.** The minimum interval applies at each upward step, including the initial move from 1.5 mg to 3 mg twice daily.\n\nTrap: Do not treat the maximum as a target every patient must reach. Tolerability matters before any further increase.\n\nReference · Hazzard 8e, Ch. 59, p. 913.",
+    "explanation": "**The rivastigmine dose rose too quickly. He advanced to 3 mg twice daily on day five instead of waiting at least two weeks.**\n\n**A. Dosing without food.** He already takes the capsules with meals, as advised. In a patient who takes rivastigmine on an empty stomach, moving the dose to mealtimes can ease the gastrointestinal effects.\n**B. Peptic ulcer disease.** An ulcer in an older adult may show itself only by vomiting and weight loss, so the lack of pain or melena does not exclude one. The timing points to rivastigmine first, because the vomiting followed the dose increase. Treatment with aspirin or another anti-inflammatory drug would raise the suspicion of an ulcer.\n**C. Dose above the maximum.** The maximum is 6 mg twice daily, well above his current regimen.\n**D. Rapid dose titration.** Vomiting is a listed effect of oral rivastigmine, and his began within days of the early increase. Each dose needs at least 2 weeks before the next step, the first dose included.\n\nTrap: It is tempting to think that rivastigmine is not to blame, because 3 mg twice daily is only half the maximum. The fault is the speed of the increase, not the size of the dose.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 913; Hazzard 8e, Ch. 85, pp. 1325–1326.",
     "ref": "Hazzard 8e, Ch. 59, p. 913",
     "images": [],
     "topic": 6,
@@ -133875,14 +133875,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dosing without food.** Taking capsules with food slows absorption and can reduce nausea. He already does this."
+          "body": ". Dosing without food.** He already takes the capsules with meals, as advised. In a patient who takes rivastigmine on an empty stomach, moving the dose to mealtimes can ease the gastrointestinal effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Peptic ulcer disease.** No pain or melena suggests ulcer disease here. The close timing after titration favors a recognized drug adverse effect."
+          "body": ". Peptic ulcer disease.** An ulcer in an older adult may show itself only by vomiting and weight loss, so the lack of pain or melena does not exclude one. The timing points to rivastigmine first, because the vomiting followed the dose increase. Treatment with aspirin or another anti-inflammatory drug would raise the suspicion of an ulcer."
         }
       ],
       [
@@ -133896,7 +133896,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rapid dose titration.** The minimum interval applies at each upward step, including the initial move from 1.5 mg to 3 mg twice daily."
+          "body": ". Rapid dose titration.** Vomiting is a listed effect of oral rivastigmine, and his began within days of the early increase. Each dose needs at least 2 weeks before the next step, the first dose included."
         }
       ]
     ],
@@ -133925,7 +133925,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not treat the maximum as a target every patient must reach. Tolerability matters before any further increase.\n\nReference · Hazzard 8e, Ch. 59, p. 913."
+        "text": "\nTrap: It is tempting to think that rivastigmine is not to blame, because 3 mg twice daily is only half the maximum. The fault is the speed of the increase, not the size of the dose.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 913; Hazzard 8e, Ch. 85, pp. 1325–1326."
       }
     ],
     "content_changed": true
@@ -271442,7 +271442,7 @@
       "data/mcq/images/geri_2026_basic_q102.webp"
     ],
     "edition": 8,
-    "explanation": "**Suspect donepezil. The slow ventricular rhythm with nonconducted atrial beats fits atrioventricular block, a recognized cause of syncope during cholinesterase inhibitor treatment.**\n\n**A. Betmiga (Mirabegron).** Mirabegron is more associated with tachycardia and increased blood pressure than with slow conduction.\n**B. Asenta (Donepezil).** Presyncope with this conduction disturbance warrants reviewing whether she should continue taking donepezil.\n**C. Theotrim (Theophylline).** Theophylline toxicity can cause a rapid arrhythmia. The ventricles here are beating slowly.\n**D. Cerbonin (Ginco Biloba).** With ginkgo, check for bleeding risk alongside anticoagulants or aspirin. That concern does not explain the tracing.\n\nTrap: Before blaming theophylline, follow the atrial activity across the long pauses. Repeated P waves without a ventricular response indicate high-grade block.\n\nReference · Hazzard 8e, ch. 24, p. 335, and ch. 47, p. 712, and ch. 59, pp. 911–912, Table 59-7, and p. 1199, and ch. 81, p. 1255.",
+    "explanation": "**Suspect donepezil. The slow ventricular rhythm with nonconducted atrial beats fits atrioventricular block, a recognized cause of syncope during cholinesterase inhibitor treatment.**\n\n**A. Betmiga (Mirabegron).** Mirabegron is more associated with tachycardia and increased blood pressure than with slow conduction.\n**B. Asenta (Donepezil).** On her tracing some P waves are not followed by a ventricular beat, at times two in a row, which is high-grade atrioventricular block. A cholinesterase inhibitor such as donepezil can cause bradycardia, atrioventricular block and syncope, each of them a reason to stop the drug.\n**C. Theotrim (Theophylline).** Theophylline toxicity can cause a rapid arrhythmia. The ventricles here are beating slowly.\n**D. Cerbonin (Ginco Biloba).** The concern with ginkgo is bleeding, not a slow heart, so it is used cautiously with aspirin or anticoagulants. Ginkgo would come to mind if she had bled.\n\nTrap: It is tempting to blame theophylline, because an arrhythmia suggests its toxicity. But theophylline causes a fast rhythm, whereas her pulse is slow because P waves do not reach the ventricles.\n\nReference · Hazzard 8e, ch. 24, p. 335, and ch. 47, p. 712, and ch. 59, pp. 911–912, Table 59-7, and p. 1199, and ch. 81, p. 1255.",
     "optionRationales": [
       [
         {
@@ -271455,7 +271455,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Asenta (Donepezil).** Presyncope with this conduction disturbance warrants reviewing whether she should continue taking donepezil."
+          "body": ". Asenta (Donepezil).** On her tracing some P waves are not followed by a ventricular beat, at times two in a row, which is high-grade atrioventricular block. A cholinesterase inhibitor such as donepezil can cause bradycardia, atrioventricular block and syncope, each of them a reason to stop the drug."
         }
       ],
       [
@@ -271469,7 +271469,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cerbonin (Ginco Biloba).** With ginkgo, check for bleeding risk alongside anticoagulants or aspirin. That concern does not explain the tracing."
+          "body": ". Cerbonin (Ginco Biloba).** The concern with ginkgo is bleeding, not a slow heart, so it is used cautiously with aspirin or anticoagulants. Ginkgo would come to mind if she had bled."
         }
       ]
     ],
@@ -271498,7 +271498,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before blaming theophylline, follow the atrial activity across the long pauses. Repeated P waves without a ventricular response indicate high-grade block.\n\nReference · Hazzard 8e, ch. 24, p. 335, and ch. 47, p. 712, and ch. 59, pp. 911–912, Table 59-7, and p. 1199, and ch. 81, p. 1255."
+        "text": "\nTrap: It is tempting to blame theophylline, because an arrhythmia suggests its toxicity. But theophylline causes a fast rhythm, whereas her pulse is slow because P waves do not reach the ventricles.\n\nReference · Hazzard 8e, ch. 24, p. 335, and ch. 47, p. 712, and ch. 59, pp. 911–912, Table 59-7, and p. 1199, and ch. 81, p. 1255."
       }
     ]
   },
@@ -536150,7 +536150,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Refer him to a clinician with dementia expertise. Losing the ability to manage bills and use the stove safely is out of proportion to his normal testing.**\n\n**A. Repeat cognitive screening testing in 6 to 12 months.** Repeating a screen later can help when concern persists without clear functional decline.\n**B. Reassessment of cognition after treating a mood disorder.** Treat an identified mood disorder before reassessing cognition. No such disorder has been established here.\n**C. Referral to a clinician with expertise in dementia.** A geriatrician, neurologist or psychiatrist with dementia expertise can investigate this discrepancy.\n**D. Review of his medicines for anticholinergic properties.** Look for sedating or anticholinergic medicines. Neither his statin nor aspirin is a likely explanation.\n\nTrap: Do not let a normal screening result outweigh his wife's account. Ask who has taken over tasks he once performed independently.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 907.",
+    "explanation": "**Refer him to a clinician with dementia expertise. Losing the ability to manage bills and use the stove safely is out of proportion to his normal testing.**\n\n**A. Repeat cognitive screening testing in 6 to 12 months.** Repeating a screen later can help when concern persists without clear functional decline.\n**B. Reassessment of cognition after treating a mood disorder.** Treating depression and then testing again would be right if he had low mood or had lost interest in his activities. He still enjoys his bridge club.\n**C. Referral to a clinician with expertise in dementia.** A geriatrician, neurologist or psychiatrist with dementia expertise can investigate this discrepancy.\n**D. Review of his medicines for anticholinergic properties.** Look for sedating or anticholinergic medicines. Neither his statin nor aspirin is a likely explanation.\n\nTrap: It is tempting to wait and test again because every domain is normal. But the stove and the unpaid bills already show lost function, and a loss out of proportion to the test results is itself the reason to refer.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 905, 907.",
     "ref": "Hazzard 8e, ch. 59, pp. 904, 907",
     "images": [],
     "topic": 6,
@@ -536179,7 +536179,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reassessment of cognition after treating a mood disorder.** Treat an identified mood disorder before reassessing cognition. No such disorder has been established here."
+          "body": ". Reassessment of cognition after treating a mood disorder.** Treating depression and then testing again would be right if he had low mood or had lost interest in his activities. He still enjoys his bridge club."
         }
       ],
       [
@@ -536222,7 +536222,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not let a normal screening result outweigh his wife's account. Ask who has taken over tasks he once performed independently.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 907."
+        "text": "\nTrap: It is tempting to wait and test again because every domain is normal. But the stove and the unpaid bills already show lost function, and a loss out of proportion to the test results is itself the reason to refer.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 905, 907."
       }
     ],
     "content_changed": true
@@ -537437,7 +537437,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Offer apolipoprotein E genotyping to assess lecanemab safety. Her spinal fluid result already supports amyloid pathology.**\n\n**A. Familial dementia gene panel.** Testing for causal mutations fits early-onset dementia across several relatives. Her mother's onset at 84 points to ordinary late-onset disease, and a panel would not inform treatment safety.\n**B. Amyloid positron emission tomography.** The low amyloid-beta ratio already addresses the treatment target. Repeating that assessment with imaging would not establish genetic risk.\n**C. Fluorodeoxyglucose positron emission tomography.** It is considered when the cause of the dementia is still in doubt. Her spinal fluid has already shown Alzheimer pathology.\n**D. Apolipoprotein E genotyping.** People with two epsilon 4 alleles had the highest risk of treatment-related brain edema.\n\nTrap: Distinguish the purpose of a familial dementia panel from treatment-risk testing. A risk allele is not a deterministic mutation.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11.",
+    "explanation": "**Offer apolipoprotein E genotyping to assess lecanemab safety. Her spinal fluid result already supports amyloid pathology.**\n\n**A. Familial dementia gene panel.** Testing for causal mutations fits early-onset dementia across several relatives. Her mother's onset at 84 points to ordinary late-onset disease, and a panel would not inform treatment safety.\n**B. Amyloid positron emission tomography.** Her low amyloid-beta ratio already shows the amyloid that lecanemab targets. Amyloid imaging would be the test if no marker had yet confirmed amyloid, which is needed before treatment.\n**C. Fluorodeoxyglucose positron emission tomography.** It is considered when the cause of the dementia is still in doubt. Her spinal fluid has already shown Alzheimer pathology.\n**D. Apolipoprotein E genotyping.** People with two epsilon 4 alleles had the highest risk of treatment-related brain edema. With lecanemab 32.6% of them had it on imaging, with placebo 3.8%. In Europe a patient with two copies is not given lecanemab (European Medicines Agency, 2026).\n\nTrap: It is tempting to order a familial gene panel, because her mother had dementia. But the panel looks for a mutation that causes the disease. The question before lecanemab is her risk of brain edema, which depends on her apolipoprotein E genotype.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11. European Medicines Agency, Leqembi (lecanemab) product information, 2026, sections 4.1, 4.2 and 4.4, PDF pp. 2, 3 and 6.",
     "ref": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11",
     "images": [],
     "topic": 6,
@@ -537466,7 +537466,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amyloid positron emission tomography.** The low amyloid-beta ratio already addresses the treatment target. Repeating that assessment with imaging would not establish genetic risk."
+          "body": ". Amyloid positron emission tomography.** Her low amyloid-beta ratio already shows the amyloid that lecanemab targets. Amyloid imaging would be the test if no marker had yet confirmed amyloid, which is needed before treatment."
         }
       ],
       [
@@ -537480,7 +537480,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Apolipoprotein E genotyping.** People with two epsilon 4 alleles had the highest risk of treatment-related brain edema."
+          "body": ". Apolipoprotein E genotyping.** People with two epsilon 4 alleles had the highest risk of treatment-related brain edema. With lecanemab 32.6% of them had it on imaging, with placebo 3.8%. In Europe a patient with two copies is not given lecanemab (European Medicines Agency, 2026)."
         }
       ]
     ],
@@ -537509,7 +537509,7 @@
         ]
       },
       {
-        "text": "\nTrap: Distinguish the purpose of a familial dementia panel from treatment-risk testing. A risk allele is not a deterministic mutation.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11."
+        "text": "\nTrap: It is tempting to order a familial gene panel, because her mother had dementia. But the panel looks for a mutation that causes the disease. The question before lecanemab is her risk of brain edema, which depends on her apolipoprotein E genotype.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11. European Medicines Agency, Leqembi (lecanemab) product information, 2026, sections 4.1, 4.2 and 4.4, PDF pp. 2, 3 and 6."
       }
     ],
     "content_changed": true
@@ -537804,7 +537804,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Consider withdrawing donepezil and memantine and focusing treatment on comfort. She has lost meaningful social engagement and no longer participates in self-care.**\n\n**A. Stop both drugs and focus the regimen on comfort.** Review which medicines still contribute to comfort in this advanced stage of dementia.\n**B. Continue both drugs and repeat cognitive testing.** Repeat testing can clarify the earlier course of treated disease. Here her daily behavior already shows profound loss of function.\n**C. Continue both drugs and add 24-hour supervision.** Supervision depends on whether she can respond to an emergency. That safety decision does not settle whether either drug still helps.\n**D. Stop both drugs and arrange nursing home placement.** Assess whether the daughter and aide can still meet increasing care needs before recommending placement.\n\nTrap: If nursing home placement later becomes necessary, ask about caregiver guilt and offer support during the move.\n\nReference · Hazzard 8e, ch. 59, p. 916.",
+    "explanation": "**Consider withdrawing donepezil and memantine and focusing treatment on comfort. She has lost meaningful social engagement and no longer participates in self-care.**\n\n**A. Stop both drugs and focus the regimen on comfort.** Her regimen can now be cut down to what keeps her comfortable. Stop the drugs by steps: lower each by half every 4 weeks down to its starting dose, and stop it after 4 weeks on that dose. Clear worsening of her cognition, function or behavior after stopping is a reason to restart.\n**B. Continue both drugs and repeat cognitive testing.** Repeat testing gives an idea of how a treated patient is declining and tells the family what to expect. She already ignores visitors and takes no part in self-care, and that decides about the drugs without a new score.\n**C. Continue both drugs and add 24-hour supervision.** Supervision depends on whether she can respond to an emergency. That safety decision does not settle whether either drug still helps.\n**D. Stop both drugs and arrange nursing home placement.** Stopping the drugs is right, but a nursing home may become necessary only when the family and helpers can no longer meet her needs. Her daughter and the aide are caring for her at home.\n\nTrap: It is tempting to keep both drugs because they slow the decline. Once she no longer engages with people or takes part in self-care, comfort becomes the aim and stopping both is considered.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916; Canadian Consensus Conference on the Diagnosis and Treatment of Dementia, 2022, deprescribing cognitive enhancers, recommendations 6 and 7.",
     "ref": "Hazzard 8e, ch. 59, p. 916",
     "images": [],
     "topic": 6,
@@ -537825,14 +537825,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop both drugs and focus the regimen on comfort.** Review which medicines still contribute to comfort in this advanced stage of dementia."
+          "body": ". Stop both drugs and focus the regimen on comfort.** Her regimen can now be cut down to what keeps her comfortable. Stop the drugs by steps: lower each by half every 4 weeks down to its starting dose, and stop it after 4 weeks on that dose. Clear worsening of her cognition, function or behavior after stopping is a reason to restart."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue both drugs and repeat cognitive testing.** Repeat testing can clarify the earlier course of treated disease. Here her daily behavior already shows profound loss of function."
+          "body": ". Continue both drugs and repeat cognitive testing.** Repeat testing gives an idea of how a treated patient is declining and tells the family what to expect. She already ignores visitors and takes no part in self-care, and that decides about the drugs without a new score."
         }
       ],
       [
@@ -537846,7 +537846,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop both drugs and arrange nursing home placement.** Assess whether the daughter and aide can still meet increasing care needs before recommending placement."
+          "body": ". Stop both drugs and arrange nursing home placement.** Stopping the drugs is right, but a nursing home may become necessary only when the family and helpers can no longer meet her needs. Her daughter and the aide are caring for her at home."
         }
       ]
     ],
@@ -537875,7 +537875,7 @@
         ]
       },
       {
-        "text": "\nTrap: If nursing home placement later becomes necessary, ask about caregiver guilt and offer support during the move.\n\nReference · Hazzard 8e, ch. 59, p. 916."
+        "text": "\nTrap: It is tempting to keep both drugs because they slow the decline. Once she no longer engages with people or takes part in self-care, comfort becomes the aim and stopping both is considered.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916; Canadian Consensus Conference on the Diagnosis and Treatment of Dementia, 2022, deprescribing cognitive enhancers, recommendations 6 and 7."
       }
     ],
     "content_changed": true,
@@ -537905,7 +537905,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Possible Alzheimer disease fits the gradual memory loss followed by sudden worsening with an infarct. The stroke provides a second plausible cause of decline.**\n\n**A. Probable Alzheimer disease.** Confidence would be higher if the clinical course were typical without a competing vascular explanation.\n**B. Definite Alzheimer disease.** Clinical history and testing alone cannot establish a definitive pathological diagnosis of Alzheimer disease.\n**C. Possible Alzheimer disease.** The label allows for Alzheimer disease contributing to cognitive decline alongside another process.\n**D. Unlikely Alzheimer disease.** His amnestic symptoms began before the stroke, keeping Alzheimer disease in the differential.\n\nTrap: Do not move straight from dependence with finances to probable Alzheimer disease. Functional loss establishes the impact of decline, not its cause.\n\nReference · Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy).",
+    "explanation": "**Possible Alzheimer disease fits the gradual memory loss followed by sudden worsening with an infarct. The stroke provides a second plausible cause of decline.**\n\n**A. Probable Alzheimer disease.** This label is not used when a stroke is tied in time to the onset or worsening of the decline, as the infarct is here. Without the stroke, three years of slow memory loss with lost independence could be called probable Alzheimer disease.\n**B. Definite Alzheimer disease.** Definite Alzheimer disease rests on amyloid plaques and tau tangles found at autopsy. His history and testing can reach only possible or probable.\n**C. Possible Alzheimer disease.** Possible Alzheimer disease is the label for the Alzheimer part when a stroke also explains the decline. The dementia as a whole is then called mixed.\n**D. Unlikely Alzheimer disease.** His memory was failing slowly before the stroke, which is the usual course of Alzheimer disease. Alzheimer disease would be unlikely if his memory had been normal until the infarct, as in vascular dementia after a single stroke.\n\nTrap: It is tempting to choose probable, because three years of gradual forgetfulness with lost independence is the typical picture. The sudden worsening with the infarct rules that label out.\n\nReference · Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy); p. 895, Table 59-1; McKhann et al., Alzheimers Dement 2011;7, pp. 263–269, section 5.2.",
     "ref": "Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)",
     "images": [],
     "topic": 6,
@@ -537927,28 +537927,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Probable Alzheimer disease.** Confidence would be higher if the clinical course were typical without a competing vascular explanation."
+          "body": ". Probable Alzheimer disease.** This label is not used when a stroke is tied in time to the onset or worsening of the decline, as the infarct is here. Without the stroke, three years of slow memory loss with lost independence could be called probable Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Definite Alzheimer disease.** Clinical history and testing alone cannot establish a definitive pathological diagnosis of Alzheimer disease."
+          "body": ". Definite Alzheimer disease.** Definite Alzheimer disease rests on amyloid plaques and tau tangles found at autopsy. His history and testing can reach only possible or probable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Possible Alzheimer disease.** The label allows for Alzheimer disease contributing to cognitive decline alongside another process."
+          "body": ". Possible Alzheimer disease.** Possible Alzheimer disease is the label for the Alzheimer part when a stroke also explains the decline. The dementia as a whole is then called mixed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unlikely Alzheimer disease.** His amnestic symptoms began before the stroke, keeping Alzheimer disease in the differential."
+          "body": ". Unlikely Alzheimer disease.** His memory was failing slowly before the stroke, which is the usual course of Alzheimer disease. Alzheimer disease would be unlikely if his memory had been normal until the infarct, as in vascular dementia after a single stroke."
         }
       ]
     ],
@@ -537977,7 +537977,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not move straight from dependence with finances to probable Alzheimer disease. Functional loss establishes the impact of decline, not its cause.\n\nReference · Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)."
+        "text": "\nTrap: It is tempting to choose probable, because three years of gradual forgetfulness with lost independence is the typical picture. The sudden worsening with the infarct rules that label out.\n\nReference · Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy); p. 895, Table 59-1; McKhann et al., Alzheimers Dement 2011;7, pp. 263–269, section 5.2."
       }
     ],
     "content_changed": true,
@@ -538565,7 +538565,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Keep galantamine at 8 mg twice daily. With creatinine clearance of 40 mL/min she is already at the recommended maximum of 16 mg daily.**\n\n**A. Raise it to 12 mg twice daily.** The usual titration schedule allows an increase after four weeks only if the higher dose is appropriate for the patient.\n**B. Stop it today.** Her clearance is above the range below 9 mL/min where galantamine should be avoided.\n**C. Halve the dose.** A reduction may help nausea, anorexia or weight loss. No such intolerance is reported.\n**D. Keep the dose as it is.** The limit applies to total daily exposure throughout the clearance range of 9 to 59 mL/min.\n\nTrap: Do not automatically raise treatment to 12 mg twice daily because her memory is worsening. The aim is to slow symptom progression.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912.",
+    "explanation": "**Keep galantamine at 8 mg twice daily. With creatinine clearance of 40 mL/min she is already at the recommended maximum of 16 mg daily.**\n\n**A. Raise it to 12 mg twice daily.** This makes 24 mg a day, above the limit of 16 mg a day for her kidney function. After at least 4 weeks on 8 mg twice daily, 12 mg twice daily is the next step for a patient who tolerates galantamine and has no moderate kidney or liver impairment.\n**B. Stop it today.** Galantamine should not be used at a creatinine clearance below 9 mL/min, and hers is 40. Syncope, a slow pulse or unintended weight loss would also be a reason to stop.\n**C. Halve the dose.** Half the dose is 8 mg a day, below the effective dose of 16 to 24 mg a day. Her kidney function allows 16 mg a day, and she has no side effects. For nausea, taking galantamine with food may help.\n**D. Keep the dose as it is.** Her 16 mg a day is an effective dose and the most she may take at a creatinine clearance of 9 to 59 mL/min.\n\nTrap: Do not automatically raise treatment to 12 mg twice daily because her memory is worsening. The aim is to slow symptom progression.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912.",
     "ref": "Hazzard 8e, Ch. 59, p. 912",
     "images": [],
     "topic": 6,
@@ -538587,28 +538587,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Raise it to 12 mg twice daily.** The usual titration schedule allows an increase after four weeks only if the higher dose is appropriate for the patient."
+          "body": ". Raise it to 12 mg twice daily.** This makes 24 mg a day, above the limit of 16 mg a day for her kidney function. After at least 4 weeks on 8 mg twice daily, 12 mg twice daily is the next step for a patient who tolerates galantamine and has no moderate kidney or liver impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop it today.** Her clearance is above the range below 9 mL/min where galantamine should be avoided."
+          "body": ". Stop it today.** Galantamine should not be used at a creatinine clearance below 9 mL/min, and hers is 40. Syncope, a slow pulse or unintended weight loss would also be a reason to stop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Halve the dose.** A reduction may help nausea, anorexia or weight loss. No such intolerance is reported."
+          "body": ". Halve the dose.** Half the dose is 8 mg a day, below the effective dose of 16 to 24 mg a day. Her kidney function allows 16 mg a day, and she has no side effects. For nausea, taking galantamine with food may help."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep the dose as it is.** The limit applies to total daily exposure throughout the clearance range of 9 to 59 mL/min."
+          "body": ". Keep the dose as it is.** Her 16 mg a day is an effective dose and the most she may take at a creatinine clearance of 9 to 59 mL/min."
         }
       ]
     ],
@@ -538658,7 +538658,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Keep the extended-release dose at 8 mg and move it to breakfast. Taking galantamine with food may relieve her nausea.**\n\n**A. Keep 8 mg and give it with breakfast.** Correct the timing with a meal before concluding that she cannot tolerate the medication.\n**B. Raise to 16 mg and give it with breakfast.** Persistent nausea argues against titrating upward even though the minimum four weeks have elapsed.\n**C. Replace it with daily memantine.** Memantine is used for more advanced disease or selected patients unable to tolerate a cholinesterase inhibitor.\n**D. Replace it with a rivastigmine patch.** Transdermal rivastigmine can also cause nausea. She has no difficulty swallowing her capsule.\n\nTrap: Before deciding whether to raise the dose later, check for weight loss or symptomatic bradycardia as well as asking about nausea.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 912, 913.",
+    "explanation": "**Keep the extended-release dose at 8 mg and move it to breakfast. Taking galantamine with food may relieve her nausea.**\n\n**A. Keep 8 mg and give it with breakfast.** Correct the timing with a meal before concluding that she cannot tolerate the medication. Weight loss, syncope or bradycardia would be reasons to stop galantamine, but her weight is steady and her pulse is 70.\n**B. Raise to 16 mg and give it with breakfast.** She is still queasy on 8 mg, and the dose is raised only as tolerated. The step to 16 mg would be right after at least 4 weeks at 8 mg without this nausea.\n**C. Replace it with daily memantine.** Memantine is for moderate to severe Alzheimer disease, and hers is mild. At the moderate or severe stage memantine may be the first drug when gastrointestinal effects or bradycardia rule out a cholinesterase inhibitor.\n**D. Replace it with a rivastigmine patch.** Transdermal rivastigmine can also cause nausea. She has no difficulty swallowing her capsule.\n\nTrap: It is tempting to raise the dose because five weeks have passed and the step needs only four. Four weeks is the minimum, and she has not yet taken galantamine in the morning with food, which may settle the nausea.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 912, 913.",
     "ref": "Hazzard 8e, Ch. 59, pp. 911, 912, 913",
     "images": [],
     "topic": 6,
@@ -538680,21 +538680,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep 8 mg and give it with breakfast.** Correct the timing with a meal before concluding that she cannot tolerate the medication."
+          "body": ". Keep 8 mg and give it with breakfast.** Correct the timing with a meal before concluding that she cannot tolerate the medication. Weight loss, syncope or bradycardia would be reasons to stop galantamine, but her weight is steady and her pulse is 70."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Raise to 16 mg and give it with breakfast.** Persistent nausea argues against titrating upward even though the minimum four weeks have elapsed."
+          "body": ". Raise to 16 mg and give it with breakfast.** She is still queasy on 8 mg, and the dose is raised only as tolerated. The step to 16 mg would be right after at least 4 weeks at 8 mg without this nausea."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replace it with daily memantine.** Memantine is used for more advanced disease or selected patients unable to tolerate a cholinesterase inhibitor."
+          "body": ". Replace it with daily memantine.** Memantine is for moderate to severe Alzheimer disease, and hers is mild. At the moderate or severe stage memantine may be the first drug when gastrointestinal effects or bradycardia rule out a cholinesterase inhibitor."
         }
       ],
       [
@@ -538730,7 +538730,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before deciding whether to raise the dose later, check for weight loss or symptomatic bradycardia as well as asking about nausea.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 912, 913."
+        "text": "\nTrap: It is tempting to raise the dose because five weeks have passed and the step needs only four. Four weeks is the minimum, and she has not yet taken galantamine in the morning with food, which may settle the nausea.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 912, 913."
       }
     ],
     "content_changed": true
@@ -538841,7 +538841,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Apply the 9.5 mg per 24 hours patch on Monday morning. Her current oral dose allows direct conversion the day after her last capsule.**\n\n**A. Patch 4.6 mg per 24 hours from Monday morning.** This lower patch strength converts an oral total below 6 mg per day.\n**B. Patch 4.6 mg per 24 hours from Monday morning, then 9.5 mg after 4 weeks.** The stepwise schedule is for starting rivastigmine in someone who has not been taking it.\n**C. Patch 9.5 mg per 24 hours from Monday morning.** Her total of 12 mg daily is at the upper end of the direct conversion range.\n**D. Patch 13.3 mg per 24 hours from Monday morning.** The higher patch strength requires at least four weeks on the 9.5 mg per 24 hours patch first.\n\nTrap: The instruction to increase strength after 4 weeks concerns titration. Regardless of strength, replace the patch every 24 hours.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7",
+    "explanation": "**Oral rivastigmine totaling 6 to 12 mg a day converts directly to the 9.5 mg per 24 hours patch. She takes 12 mg a day, and the first patch goes on the day after the last capsule.**\n\n**A. Patch 4.6 mg per 24 hours from Monday morning.** The 4.6 mg patch replaces a total below 6 mg a day by mouth. She takes 12 mg a day, which matches the stronger 9.5 mg patch.\n**B. Patch 4.6 mg per 24 hours from Monday morning, then 9.5 mg after 4 weeks.** The stepwise schedule is for starting rivastigmine in someone who has not been taking it.\n**C. Patch 9.5 mg per 24 hours from Monday morning.** Two capsules of 6 mg make 12 mg a day, the upper end of the range for this patch. The 9.5 mg patch is already an effective dose, and she goes onto it directly. She replaces it every 24 hours with a new patch on intact skin.\n**D. Patch 13.3 mg per 24 hours from Monday morning.** The higher patch strength requires at least four weeks on the 9.5 mg per 24 hours patch first.\n\nTrap: It is tempting to begin any patch at 4.6 mg and raise it after 4 weeks. That schedule is for a patient new to rivastigmine, and she already takes 12 mg a day by mouth.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7",
     "ref": "Hazzard 8e, ch. 59, p. 913, Table 59-7",
     "images": [],
     "topic": 6,
@@ -538862,7 +538862,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Patch 4.6 mg per 24 hours from Monday morning.** This lower patch strength converts an oral total below 6 mg per day."
+          "body": ". Patch 4.6 mg per 24 hours from Monday morning.** The 4.6 mg patch replaces a total below 6 mg a day by mouth. She takes 12 mg a day, which matches the stronger 9.5 mg patch."
         }
       ],
       [
@@ -538876,7 +538876,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Patch 9.5 mg per 24 hours from Monday morning.** Her total of 12 mg daily is at the upper end of the direct conversion range."
+          "body": ". Patch 9.5 mg per 24 hours from Monday morning.** Two capsules of 6 mg make 12 mg a day, the upper end of the range for this patch. The 9.5 mg patch is already an effective dose, and she goes onto it directly. She replaces it every 24 hours with a new patch on intact skin."
         }
       ],
       [
@@ -538889,7 +538889,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Apply the 9.5 mg per 24 hours patch on Monday morning. Her current oral dose allows direct conversion the day after her last capsule.**\n"
+        "text": "**Oral rivastigmine totaling 6 to 12 mg a day converts directly to the 9.5 mg per 24 hours patch. She takes 12 mg a day, and the first patch goes on the day after the last capsule.**\n"
       },
       {
         "options": [
@@ -538912,7 +538912,7 @@
         ]
       },
       {
-        "text": "\nTrap: The instruction to increase strength after 4 weeks concerns titration. Regardless of strength, replace the patch every 24 hours.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7"
+        "text": "\nTrap: It is tempting to begin any patch at 4.6 mg and raise it after 4 weeks. That schedule is for a patient new to rivastigmine, and she already takes 12 mg a day by mouth.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7"
       }
     ],
     "content_changed": true
@@ -539305,7 +539305,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Deprescribe donepezil and encourage her usual activities. Unintentional weight loss is a potentially serious adverse effect even though she still participates in daily life.**\n\n**A. Stop donepezil and encourage her usual daily activities.** The loss of 6 kg over five months warrants review for a medication contribution.\n**B. Continue donepezil but give each dose with a meal.** Giving a dose with food can relieve nausea. That alone is inadequate for substantial unexplained weight loss.\n**C. Stop donepezil and move to comfort-focused care.** She still converses and feeds herself. Loss of dressing ability alone does not mandate a change to comfort-only care.\n**D. Continue donepezil and add nutritional supplements.** Supplements may improve intake but would leave a potentially contributing medicine in place.\n\nTrap: When deciding whether to continue donepezil, distinguish loss of function from harm. The medication may slow progression without preserving independent dressing.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916.",
+    "explanation": "**Deprescribe donepezil and encourage her usual activities. Unintentional weight loss is a potentially serious adverse effect even though she still participates in daily life.**\n\n**A. Stop donepezil and encourage her usual daily activities.** Unintentional weight loss can be a serious adverse effect of donepezil, and 6 kg in 5 months is a reason to stop it. Losing the ability to dress does not by itself show that donepezil failed, because donepezil only delays decline. She still converses and feeds herself, so activities that use these abilities are worth encouraging.\n**B. Continue donepezil but give each dose with a meal.** Giving a dose with food can relieve nausea. That alone is inadequate for substantial unexplained weight loss.\n**C. Stop donepezil and move to comfort-focused care.** Stopping donepezil is right, but the change to comfort-focused care comes later. It is considered when a patient can no longer engage meaningfully with people or take part in self-care, and she still converses and feeds herself.\n**D. Continue donepezil and add nutritional supplements.** Supplements may improve intake but would leave a potentially contributing medicine in place.\n\nTrap: It is tempting to treat the weight loss as a feeding problem and to keep donepezil because it slows her decline. Unintentional weight loss on a cholinesterase inhibitor is itself a reason to stop it.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916.",
     "ref": "Hazzard 8e, ch. 59, pp. 911, 916",
     "images": [],
     "topic": 6,
@@ -539327,7 +539327,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop donepezil and encourage her usual daily activities.** The loss of 6 kg over five months warrants review for a medication contribution."
+          "body": ". Stop donepezil and encourage her usual daily activities.** Unintentional weight loss can be a serious adverse effect of donepezil, and 6 kg in 5 months is a reason to stop it. Losing the ability to dress does not by itself show that donepezil failed, because donepezil only delays decline. She still converses and feeds herself, so activities that use these abilities are worth encouraging."
         }
       ],
       [
@@ -539341,7 +539341,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop donepezil and move to comfort-focused care.** She still converses and feeds herself. Loss of dressing ability alone does not mandate a change to comfort-only care."
+          "body": ". Stop donepezil and move to comfort-focused care.** Stopping donepezil is right, but the change to comfort-focused care comes later. It is considered when a patient can no longer engage meaningfully with people or take part in self-care, and she still converses and feeds herself."
         }
       ],
       [
@@ -539377,7 +539377,7 @@
         ]
       },
       {
-        "text": "\nTrap: When deciding whether to continue donepezil, distinguish loss of function from harm. The medication may slow progression without preserving independent dressing.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916."
+        "text": "\nTrap: It is tempting to treat the weight loss as a feeding problem and to keep donepezil because it slows her decline. Unintentional weight loss on a cholinesterase inhibitor is itself a reason to stop it.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916."
       }
     ],
     "content_changed": true
@@ -539672,7 +539672,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange detailed neuropsychological testing. A brief screen can miss meaningful decline from his high baseline, as suggested by repeated financial errors.**\n\n**A. Detailed neuropsychological testing.** More sensitive assessment can investigate the discrepancy between his screening result and his loss of independence.\n**B. Informant questionnaire on cognitive decline.** An informant can clarify what has changed, but the failure to manage accounts is already documented.\n**C. Repeat the same screening test next year.** Waiting another year would leave a current problem affecting an essential daily task unexplained.\n**D. Cerebrospinal fluid amyloid and tau levels.** First characterize the deficit. CSF testing is not the usual next step for this screening discrepancy.\n\nTrap: Use a consistent screening test to follow someone over time. Repetition alone does not make a brief instrument more sensitive to subtle decline.\n\nReference · Hazzard 8e, Ch. 59, p. 906.",
+    "explanation": "**Arrange detailed neuropsychological testing. A brief screen can miss meaningful decline from his high baseline, as suggested by repeated financial errors.**\n\n**A. Detailed neuropsychological testing.** More sensitive assessment can investigate the discrepancy between his screening result and his loss of independence.\n**B. Informant questionnaire on cognitive decline.** An informant can clarify what has changed, but the failure to manage accounts is already documented.\n**C. Repeat the same screening test next year.** Waiting another year would leave unexplained why he can no longer handle his accounts. Yearly screening would be right if he still managed his accounts as before.\n**D. Cerebrospinal fluid amyloid and tau levels.** CSF amyloid and tau may support Alzheimer disease, but they are not a routine test, and his deficit has not yet been measured. Once impairment is shown, a memory clinic may use them when its cause is in doubt, or before treatment with lecanemab, because amyloid must then be confirmed.\n\nTrap: It is tempting to be reassured by a score of 29 of 30. In a man with a doctorate a brief test may stay normal although he has clearly lost function, here the household accounts.\n\nReference · Hazzard 8e, Ch. 59, pp. 906–907. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, section 2.9. European Medicines Agency, Leqembi (lecanemab) product information, 2026, section 4.4, PDF p. 5.",
     "ref": "Hazzard 8e, Ch. 59, p. 906",
     "images": [],
     "topic": 6,
@@ -539707,14 +539707,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat the same screening test next year.** Waiting another year would leave a current problem affecting an essential daily task unexplained."
+          "body": ". Repeat the same screening test next year.** Waiting another year would leave unexplained why he can no longer handle his accounts. Yearly screening would be right if he still managed his accounts as before."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cerebrospinal fluid amyloid and tau levels.** First characterize the deficit. CSF testing is not the usual next step for this screening discrepancy."
+          "body": ". Cerebrospinal fluid amyloid and tau levels.** CSF amyloid and tau may support Alzheimer disease, but they are not a routine test, and his deficit has not yet been measured. Once impairment is shown, a memory clinic may use them when its cause is in doubt, or before treatment with lecanemab, because amyloid must then be confirmed."
         }
       ]
     ],
@@ -539743,7 +539743,7 @@
         ]
       },
       {
-        "text": "\nTrap: Use a consistent screening test to follow someone over time. Repetition alone does not make a brief instrument more sensitive to subtle decline.\n\nReference · Hazzard 8e, Ch. 59, p. 906."
+        "text": "\nTrap: It is tempting to be reassured by a score of 29 of 30. In a man with a doctorate a brief test may stay normal although he has clearly lost function, here the household accounts.\n\nReference · Hazzard 8e, Ch. 59, pp. 906–907. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, section 2.9. European Medicines Agency, Leqembi (lecanemab) product information, 2026, section 4.4, PDF p. 5."
       }
     ],
     "content_changed": true,
@@ -542453,7 +542453,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In advanced Alzheimer disease with swallowing difficulty, a modified diet and one-to-one feeding help maintain nutrition. Feeding tubes are not recommended at the end of life.**\n\n**A. Modified-texture food, fed one-to-one.** Holding food and coughing point to a swallowing difficulty, which calls for a modified diet. She can no longer use a spoon, so she also needs individual feeding.\n**B. Nutrition through a gastrostomy tube.** A gastrostomy at the end of life in advanced dementia has not been shown to prolong survival or improve comfort.\n**C. Nutrition through a nasogastric tube.** Tube feeding has not been shown to prevent aspiration, infection or pressure injuries in advanced dementia.\n**D. Ordinary-texture food, fed one-to-one.** An assistant can lift the spoon, but the patient still has difficulty handling ordinary food in her mouth.\n\nTrap: A nasogastric tube can bridge a short period of poor intake. Here the swallowing difficulty accompanies advanced disease without a clear expectation of recovery.\n\nReference · Hazzard 8e, ch. 59, p. 916 and ch. 30, pp. 429, 430.",
+    "explanation": "**In advanced Alzheimer disease with swallowing difficulty, a modified diet and one-to-one feeding help maintain nutrition. Feeding tubes are not recommended at the end of life.**\n\n**A. Modified-texture food, fed one-to-one.** Holding food and coughing point to a swallowing difficulty, which calls for a modified diet. She can no longer use a spoon, so she also needs individual feeding.\n**B. Nutrition through a gastrostomy tube.** A gastrostomy at the end of life in advanced dementia has not been shown to prolong survival or improve comfort. If a dying patient with dementia needs artificial feeding in Israel, gastrostomy is preferred to a nasogastric tube when medically possible. It must not be placed during an acute illness or in the terminal stage, because it endangers life.\n**C. Nutrition through a nasogastric tube.** Tube feeding has not been shown to prevent aspiration, infection or pressure injuries in advanced dementia.\n**D. Ordinary-texture food, fed one-to-one.** An assistant can lift the spoon, but the patient still has difficulty handling ordinary food in her mouth.\n\nTrap: A nasogastric tube can bridge a short period of poor intake. Here the swallowing difficulty accompanies advanced disease without a clear expectation of recovery.\n\nKey note: Hazzard advises against end-of-life feeding tubes, but Israeli law differs. A dying patient with dementia (at most six months to live) who cannot eat enough by mouth must be given food and fluids, even by artificial means, unless a clear, specific medical contraindication is documented. In the terminal stage (several vital systems have failed, at most two weeks to live) only fluids are owed, unless they cause suffering or harm.\n\nReference · Hazzard 8e, ch. 59, p. 916 and ch. 30, pp. 429, 430; Israeli Dying Patient Law, 2005, sections 16(b)(2) and 17; Ministry of Health, National Committee for the Dying Patient Law, recommendations on PEG feeding in dementia, 2016, pp. 1, 5–6.",
     "ref": "Hazzard 8e, ch. 59, p. 916 and ch. 30, pp. 429, 430",
     "images": [],
     "topic": 6,
@@ -542473,7 +542473,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nutrition through a gastrostomy tube.** A gastrostomy at the end of life in advanced dementia has not been shown to prolong survival or improve comfort."
+          "body": ". Nutrition through a gastrostomy tube.** A gastrostomy at the end of life in advanced dementia has not been shown to prolong survival or improve comfort. If a dying patient with dementia needs artificial feeding in Israel, gastrostomy is preferred to a nasogastric tube when medically possible. It must not be placed during an acute illness or in the terminal stage, because it endangers life."
         }
       ],
       [
@@ -542516,7 +542516,7 @@
         ]
       },
       {
-        "text": "\nTrap: A nasogastric tube can bridge a short period of poor intake. Here the swallowing difficulty accompanies advanced disease without a clear expectation of recovery.\n\nReference · Hazzard 8e, ch. 59, p. 916 and ch. 30, pp. 429, 430."
+        "text": "\nTrap: A nasogastric tube can bridge a short period of poor intake. Here the swallowing difficulty accompanies advanced disease without a clear expectation of recovery.\n\nKey note: Hazzard advises against end-of-life feeding tubes, but Israeli law differs. A dying patient with dementia (at most six months to live) who cannot eat enough by mouth must be given food and fluids, even by artificial means, unless a clear, specific medical contraindication is documented. In the terminal stage (several vital systems have failed, at most two weeks to live) only fluids are owed, unless they cause suffering or harm.\n\nReference · Hazzard 8e, ch. 59, p. 916 and ch. 30, pp. 429, 430; Israeli Dying Patient Law, 2005, sections 16(b)(2) and 17; Ministry of Health, National Committee for the Dying Patient Law, recommendations on PEG feeding in dementia, 2016, pp. 1, 5–6."
       }
     ],
     "sourceChecked": {
@@ -543850,7 +543850,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Resolving delirium best explains the improving but still fluctuating attention. It can persist for weeks to months after pneumonia.**\n\n**A. Dementia.** Wait until attention stabilizes before interpreting a low screening result as evidence of persistent decline.\n**B. Depression.** Low mood, loss of interest and guilt would support this explanation for poor concentration.\n**C. Hearing loss.** Missed spoken instructions can lower her score but explain the fluctuating attention less well.\n**D. Delirium.** Her attention has been improving since discharge, linking the change to her recent illness.\n\nTrap: Dementia can predispose to acute confusion. Ask her daughter about function before the pneumonia and reassess after recovery.\n\nReference · Hazzard 8e, ch. 59, p. 905.",
+    "explanation": "**Resolving delirium best explains the improving but still fluctuating attention. It can persist for weeks to months after pneumonia.**\n\n**A. Dementia.** A low score does not prove dementia while her attention still fluctuates, because the delirium has not cleared. Dementia would fit a gradual decline that began before the pneumonia and is still there when she is tested again after recovery.\n**B. Depression.** Low mood, loss of interest and guilt would support this explanation for poor concentration. None of these is described, and attention that changes from hour to hour points to delirium.\n**C. Hearing loss.** Missed spoken instructions can lower her score but explain the fluctuating attention less well.\n**D. Delirium.** Her attention has been improving since discharge, linking the change to her recent illness.\n\nTrap: It is tempting to call the forgetfulness and the low score dementia, because she has been home for 6 weeks. But signs of delirium can last for weeks to months. The delirium may suggest an underlying dementia, so ask what she could do before the pneumonia and test her again after recovery.\n\nReference · Hazzard 8e, ch. 59, pp. 904–905.",
     "ref": "Hazzard 8e, ch. 59, p. 905",
     "images": [],
     "topic": 5,
@@ -543863,14 +543863,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dementia.** Wait until attention stabilizes before interpreting a low screening result as evidence of persistent decline."
+          "body": ". Dementia.** A low score does not prove dementia while her attention still fluctuates, because the delirium has not cleared. Dementia would fit a gradual decline that began before the pneumonia and is still there when she is tested again after recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Depression.** Low mood, loss of interest and guilt would support this explanation for poor concentration."
+          "body": ". Depression.** Low mood, loss of interest and guilt would support this explanation for poor concentration. None of these is described, and attention that changes from hour to hour points to delirium."
         }
       ],
       [
@@ -543913,7 +543913,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dementia can predispose to acute confusion. Ask her daughter about function before the pneumonia and reassess after recovery.\n\nReference · Hazzard 8e, ch. 59, p. 905."
+        "text": "\nTrap: It is tempting to call the forgetfulness and the low score dementia, because she has been home for 6 weeks. But signs of delirium can last for weeks to months. The delirium may suggest an underlying dementia, so ask what she could do before the pneumonia and test her again after recovery.\n\nReference · Hazzard 8e, ch. 59, pp. 904–905."
       }
     ],
     "sourceChecked": {
@@ -548155,7 +548155,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Obtain brain MRI to look for a small infarct. New right-sided weakness marks a sudden change superimposed on years of gradual decline.**\n\n**A. Noncontrast computed tomography of the head.** A noncontrast scan can screen for structural causes of a gradual cognitive decline.\n**B. Magnetic resonance angiography of the head.** Choose vascular imaging to investigate a suspected stenosis. The immediate question is whether brain tissue has infarcted.\n**C. Magnetic resonance imaging of the brain.** This study provides greater detail when a small deep infarct is suspected.\n**D. Fluorodeoxyglucose positron emission tomography.** Specialists use metabolic imaging to distinguish Alzheimer disease from frontotemporal dementia.\n\nTrap: Before accepting CT as routine screening, establish the time course. The abrupt decline changes the imaging question.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910.",
+    "explanation": "**Obtain brain MRI to look for a small infarct. New right-sided weakness marks a sudden change superimposed on years of gradual decline.**\n\n**A. Noncontrast computed tomography of the head.** In a gradual decline noncontrast CT is usually enough to screen for tumor, subdural hematoma, normal pressure hydrocephalus or significant cerebrovascular disease. After a sudden change MRI is preferred, because it can show more about a small deep (lacunar) infarct.\n**B. Magnetic resonance angiography of the head.** Magnetic resonance angiography can show a significant stenosis, but the first question is whether brain tissue has infarcted. After a sudden cognitive change, angiography or carotid ultrasound is added to the brain scan and does not replace it.\n**C. Magnetic resonance imaging of the brain.** This study provides greater detail when a small deep infarct is suspected.\n**D. Fluorodeoxyglucose positron emission tomography.** Specialists use metabolic imaging to distinguish Alzheimer disease from frontotemporal dementia.\n\nTrap: Before accepting CT as routine screening, establish the time course. The abrupt decline changes the imaging question.\n\nReference · Hazzard 8e, Ch. 59, pp. 905, 906, 910.",
     "ref": "Hazzard 8e, Ch. 59, pp. 906, 910",
     "images": [],
     "topic": 6,
@@ -548176,14 +548176,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Noncontrast computed tomography of the head.** A noncontrast scan can screen for structural causes of a gradual cognitive decline."
+          "body": ". Noncontrast computed tomography of the head.** In a gradual decline noncontrast CT is usually enough to screen for tumor, subdural hematoma, normal pressure hydrocephalus or significant cerebrovascular disease. After a sudden change MRI is preferred, because it can show more about a small deep (lacunar) infarct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Magnetic resonance angiography of the head.** Choose vascular imaging to investigate a suspected stenosis. The immediate question is whether brain tissue has infarcted."
+          "body": ". Magnetic resonance angiography of the head.** Magnetic resonance angiography can show a significant stenosis, but the first question is whether brain tissue has infarcted. After a sudden cognitive change, angiography or carotid ultrasound is added to the brain scan and does not replace it."
         }
       ],
       [
@@ -548226,7 +548226,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before accepting CT as routine screening, establish the time course. The abrupt decline changes the imaging question.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910."
+        "text": "\nTrap: Before accepting CT as routine screening, establish the time course. The abrupt decline changes the imaging question.\n\nReference · Hazzard 8e, Ch. 59, pp. 905, 906, 910."
       }
     ],
     "content_changed": true
@@ -548600,7 +548600,7 @@
     "q": "A 79-year-old woman with mild Alzheimer disease has had nausea since her donepezil dose was increased. Last week she fainted, and her pulse is now 44 per minute. What is the best next step?",
     "o": [
       "Continue donepezil, giving each dose with food",
-      "Stop donepezil and start memantine instead",
+      "Stop donepezil and start galantamine instead",
       "Continue donepezil, changing the hour of dosing",
       "Stop donepezil and leave dementia drugs off"
     ],
@@ -548609,7 +548609,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Withdraw donepezil because she fainted and now has marked bradycardia. Her Alzheimer disease is still too mild to substitute memantine routinely.**\n\n**A. Continue donepezil, giving each dose with food.** Taking the medicine with food may ease nausea but will not address the slow pulse.\n**B. Stop donepezil and start memantine instead.** The alternative is indicated for moderate to severe disease, beyond her current stage.\n**C. Continue donepezil, changing the hour of dosing.** Changing the timing can help sleep problems, which she has not reported.\n**D. Stop donepezil and leave dementia drugs off.** A pulse of 44 after syncope makes this a potentially serious adverse reaction.\n\nTrap: Before switching to memantine because a cholinesterase inhibitor is unsafe, check the stage of illness.\n\nReference · Hazzard 8e, Ch. 59, p. 911.",
+    "explanation": "**Withdraw donepezil because she fainted and now has marked bradycardia. The other cholinesterase inhibitors carry the same risk, and memantine cannot yet be recommended for mild Alzheimer disease.**\n\n**A. Continue donepezil, giving each dose with food.** Taking the medicine with food may ease nausea but will not address the slow pulse.\n**B. Stop donepezil and start galantamine instead.** Galantamine is a cholinesterase inhibitor like donepezil, so the slow pulse and the fainting can come back. In moderate to severe Alzheimer disease memantine may be the first drug when bradycardia rules out this class.\n**C. Continue donepezil, changing the hour of dosing.** Changing the timing can help sleep problems, which she has not reported.\n**D. Stop donepezil and leave dementia drugs off.** A pulse of 44 after syncope makes this a potentially serious adverse reaction. No dementia drug takes the place of donepezil while her disease is mild.\n\nTrap: It is tempting to replace donepezil at once, so that she is not left without treatment. Another drug of the same class can slow her heart again.\n\nReference · Hazzard 8e, Ch. 59, p. 911.",
     "ref": "Hazzard 8e, Ch. 59, p. 911",
     "images": [],
     "topic": 6,
@@ -548618,12 +548618,12 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Kisunla European product information",
+      "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 59, p. 911",
       "outcome": "VERIFIED",
-      "release": "v853",
+      "release": "topic59-2612",
       "route": "unpark",
-      "changedAt": "2026-12-18T04:00:32+00:00"
+      "changedAt": "2026-12-27T00:01:00+02:00"
     },
     "optionRationales": [
       [
@@ -548637,7 +548637,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop donepezil and start memantine instead.** The alternative is indicated for moderate to severe disease, beyond her current stage."
+          "body": ". Stop donepezil and start galantamine instead.** Galantamine is a cholinesterase inhibitor like donepezil, so the slow pulse and the fainting can come back. In moderate to severe Alzheimer disease memantine may be the first drug when bradycardia rules out this class."
         }
       ],
       [
@@ -548651,13 +548651,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop donepezil and leave dementia drugs off.** A pulse of 44 after syncope makes this a potentially serious adverse reaction."
+          "body": ". Stop donepezil and leave dementia drugs off.** A pulse of 44 after syncope makes this a potentially serious adverse reaction. No dementia drug takes the place of donepezil while her disease is mild."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Withdraw donepezil because she fainted and now has marked bradycardia. Her Alzheimer disease is still too mild to substitute memantine routinely.**\n"
+        "text": "**Withdraw donepezil because she fainted and now has marked bradycardia. The other cholinesterase inhibitors carry the same risk, and memantine cannot yet be recommended for mild Alzheimer disease.**\n"
       },
       {
         "options": [
@@ -548680,7 +548680,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before switching to memantine because a cholinesterase inhibitor is unsafe, check the stage of illness.\n\nReference · Hazzard 8e, Ch. 59, p. 911."
+        "text": "\nTrap: It is tempting to replace donepezil at once, so that she is not left without treatment. Another drug of the same class can slow her heart again.\n\nReference · Hazzard 8e, Ch. 59, p. 911."
       }
     ],
     "content_changed": true,
@@ -548688,7 +548688,7 @@
       "q": "בת 79 עם מחלת אלצהיימר קלה, סובלת מבחילות מאז העלאת מינון Donepezil. בשבוע שעבר התעלפה, וכעת הדופק 44 לדקה. מה השלב הבא המתאים ביותר?",
       "o": [
         "המשך Donepezil, תוך נטילת כל מנה עם אוכל",
-        "הפסקת Donepezil והתחלת Memantine במקומו",
+        "הפסקת Donepezil והתחלת Galantamine במקומו",
         "המשך Donepezil, תוך שינוי שעת הנטילה",
         "הפסקת Donepezil ללא תרופה אחרת לדמנציה"
       ]
@@ -549162,7 +549162,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Order FDG-PET. The pattern of metabolic dysfunction can help distinguish Alzheimer disease from frontotemporal dementia after inconclusive structural imaging.**\n\n**A. Magnetic resonance imaging of the brain.** He had this scan last month, which addresses structural causes such as stroke, tumor or normal-pressure hydrocephalus. It would be the right choice if he had not yet had structural brain imaging.\n**B. Fluorodeoxyglucose positron emission tomography.** It shows synaptic dysfunction, neuronal loss and metabolic dysfunction. It is available clinically to help differentiate Alzheimer disease from other dementias, including frontotemporal dementia.\n**C. Measurement of neurofilament light in plasma.** A high level suggests neuronal injury. It does not tell which of the two disorders caused it.\n**D. Total tau measurement in the cerebrospinal fluid.** Total tau is not specific to Alzheimer disease. It would be of use if the aim were to study disease progression rather than to separate these two diagnoses.\n\nTrap: CSF total tau can reflect progression of neuronal injury. It lacks specificity for Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, p. 910.",
+    "explanation": "**Order FDG-PET. The pattern of metabolic dysfunction can help distinguish Alzheimer disease from frontotemporal dementia after inconclusive structural imaging.**\n\n**A. Magnetic resonance imaging of the brain.** He had this scan last month, which addresses structural causes such as stroke, tumor or normal-pressure hydrocephalus. It would be the right choice if he had not yet had structural brain imaging.\n**B. Fluorodeoxyglucose positron emission tomography.** FDG-PET shows where synapses fail and neurons are lost, because metabolism falls there. Alzheimer disease lowers metabolism in the temporal and parietal cortex, often early in the posterior cingulate, and frontotemporal dementia in the frontal and anterior temporal cortex. Forgetfulness suggests Alzheimer disease and tactless behavior frontotemporal dementia, so the pattern helps to decide.\n**C. Measurement of neurofilament light in plasma.** A high level suggests neuronal injury. It does not tell which of the two disorders caused it.\n**D. Total tau measurement in the cerebrospinal fluid.** Total tau is not specific to Alzheimer disease. It would be of use if the aim were to study disease progression rather than to separate these two diagnoses.\n\nTrap: It is tempting to order CSF total tau, because tau sounds like the marker of Alzheimer disease. The tau that points to Alzheimer disease is phosphorylated tau, whereas total tau marks neurodegeneration and is not specific.\n\nReference · Hazzard 8e, Ch. 59, pp. 908–910; Harrison 22e, p. 197.",
     "ref": "Hazzard 8e, Ch. 59, p. 910",
     "images": [],
     "topic": 6,
@@ -549190,7 +549190,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fluorodeoxyglucose positron emission tomography.** It shows synaptic dysfunction, neuronal loss and metabolic dysfunction. It is available clinically to help differentiate Alzheimer disease from other dementias, including frontotemporal dementia."
+          "body": ". Fluorodeoxyglucose positron emission tomography.** FDG-PET shows where synapses fail and neurons are lost, because metabolism falls there. Alzheimer disease lowers metabolism in the temporal and parietal cortex, often early in the posterior cingulate, and frontotemporal dementia in the frontal and anterior temporal cortex. Forgetfulness suggests Alzheimer disease and tactless behavior frontotemporal dementia, so the pattern helps to decide."
         }
       ],
       [
@@ -549233,7 +549233,7 @@
         ]
       },
       {
-        "text": "\nTrap: CSF total tau can reflect progression of neuronal injury. It lacks specificity for Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, p. 910."
+        "text": "\nTrap: It is tempting to order CSF total tau, because tau sounds like the marker of Alzheimer disease. The tau that points to Alzheimer disease is phosphorylated tau, whereas total tau marks neurodegeneration and is not specific.\n\nReference · Hazzard 8e, Ch. 59, pp. 908–910; Harrison 22e, p. 197."
       }
     ],
     "content_changed": true
@@ -549529,7 +549529,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Memantine is an alternative for moderate Alzheimer dementia when bradycardia precludes cholinesterase inhibitors. The aim is to slow loss of function.**\n\n**A. Rivastigmine.** This drug shares the risk of slowing her pulse and provoking another faint.\n**B. Sertraline.** Occasional protests do not establish depression. Even for depression in dementia, larger trials found no clear benefit over placebo.\n**C. Risperidone.** Dangerous behavior despite nonpharmacologic care might justify an antipsychotic, but occasional protests fall short of that threshold.\n**D. Memantine.** Explain to her daughter that the goal is to slow loss of function, not to restore independence.\n\nTrap: Before switching to rivastigmine, ask why donepezil was stopped. A pulse of 38 beats/min with syncope argues against another drug in the class.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3.",
+    "explanation": "**Memantine is an alternative for moderate Alzheimer dementia when bradycardia precludes cholinesterase inhibitors. The aim is to slow loss of function.**\n\n**A. Rivastigmine.** Rivastigmine is a cholinesterase inhibitor like donepezil, so it could slow her pulse and make her faint again. The class is the mainstay for a patient with Alzheimer dementia who has no bradycardia or syncope.\n**B. Sertraline.** Occasional protests do not establish depression. Even for depression in dementia, larger trials found no clear benefit over placebo.\n**C. Risperidone.** Dangerous behavior despite nonpharmacologic care might justify an antipsychotic, but occasional protests fall short of that threshold.\n**D. Memantine.** In moderate to severe disease, studies of memantine found better results in daily activities as well as in cognition and behavior. Explain to her daughter that the goal is to slow loss of function, not to restore independence.\n\nTrap: Before switching to rivastigmine, ask why donepezil was stopped. A pulse of 38 beats/min with syncope argues against another drug in the class.\n\nReference · Hazzard 8e, Ch. 59, pp. 910–911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3.",
     "ref": "Hazzard 8e, Ch. 59, pp. 911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3",
     "images": [],
     "topic": 6,
@@ -549550,7 +549550,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rivastigmine.** This drug shares the risk of slowing her pulse and provoking another faint."
+          "body": ". Rivastigmine.** Rivastigmine is a cholinesterase inhibitor like donepezil, so it could slow her pulse and make her faint again. The class is the mainstay for a patient with Alzheimer dementia who has no bradycardia or syncope."
         }
       ],
       [
@@ -549571,7 +549571,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Memantine.** Explain to her daughter that the goal is to slow loss of function, not to restore independence."
+          "body": ". Memantine.** In moderate to severe disease, studies of memantine found better results in daily activities as well as in cognition and behavior. Explain to her daughter that the goal is to slow loss of function, not to restore independence."
         }
       ]
     ],
@@ -549600,7 +549600,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before switching to rivastigmine, ask why donepezil was stopped. A pulse of 38 beats/min with syncope argues against another drug in the class.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3."
+        "text": "\nTrap: Before switching to rivastigmine, ask why donepezil was stopped. A pulse of 38 beats/min with syncope argues against another drug in the class.\n\nReference · Hazzard 8e, Ch. 59, pp. 910–911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3."
       }
     ],
     "content_changed": true
@@ -550450,7 +550450,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Normal cognitive aging fits best. Interpret his score against age and schooling, then look for a change from his own usual function.**\n\n**A. Mild cognitive impairment.** A low unadjusted score with little schooling does not establish new impairment.\n**B. Subjective cognitive decline.** This would require a concern about worsening cognition despite normal objective testing. He reports no such concern.\n**C. Early-stage dementia.** His daughter has helped him for decades. There is no newly lost daily skill.\n**D. Normal cognitive aging.** Three years of schooling may lower his score, and his daughter describes no change over 30 years.\n\nTrap: Before labeling this early dementia, ask when his daughter took over and why. Recent errors would change the interpretation.\n\nReference · Hazzard 8e, Ch. 59, p. 906.",
+    "explanation": "**Normal cognitive aging fits best. Interpret his score against age and schooling, then look for a change from his own usual function.**\n\n**A. Mild cognitive impairment.** Mild cognitive impairment needs a change from his earlier level and a score below what is expected for his age and schooling. Neither is shown: his daughter sees no change, and 21 is not adjusted for his 3 years of schooling.\n**B. Subjective cognitive decline.** This would require a concern about worsening cognition despite normal objective testing. He reports no such concern.\n**C. Early-stage dementia.** His daughter has helped him for decades. There is no newly lost daily skill. Early dementia would fit if she had taken over his bills recently because he began to make errors.\n**D. Normal cognitive aging.** Three years of schooling may lower his score, and his daughter describes no change over 30 years.\n\nTrap: It is tempting to call this early dementia because he scores 21 and his daughter reads his bills. She has done so for 30 years, whereas dementia means the loss of something he used to manage himself.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 906.",
     "ref": "Hazzard 8e, Ch. 59, p. 906",
     "images": [],
     "topic": 6,
@@ -550472,7 +550472,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mild cognitive impairment.** A low unadjusted score with little schooling does not establish new impairment."
+          "body": ". Mild cognitive impairment.** Mild cognitive impairment needs a change from his earlier level and a score below what is expected for his age and schooling. Neither is shown: his daughter sees no change, and 21 is not adjusted for his 3 years of schooling."
         }
       ],
       [
@@ -550486,7 +550486,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early-stage dementia.** His daughter has helped him for decades. There is no newly lost daily skill."
+          "body": ". Early-stage dementia.** His daughter has helped him for decades. There is no newly lost daily skill. Early dementia would fit if she had taken over his bills recently because he began to make errors."
         }
       ],
       [
@@ -550522,7 +550522,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before labeling this early dementia, ask when his daughter took over and why. Recent errors would change the interpretation.\n\nReference · Hazzard 8e, Ch. 59, p. 906."
+        "text": "\nTrap: It is tempting to call this early dementia because he scores 21 and his daughter reads his bills. She has done so for 30 years, whereas dementia means the loss of something he used to manage himself.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 906."
       }
     ],
     "content_changed": true
@@ -550633,7 +550633,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Specialists reserve testing of the presenilin and amyloid precursor protein genes for suspected familial Alzheimer disease. Dementia in his mother and similar trouble in his brother raise that suspicion.**\n\n**A. Fluorodeoxyglucose positron emission tomography.** Specialty clinics may use it to differentiate frontotemporal dementia from Alzheimer disease. It would fit if that distinction were the open question and there were no family pattern.\n**B. Cerebrospinal fluid analysis by lumbar puncture.** A memory specialty clinic may use it to differentiate dementias such as Creutzfeldt-Jakob disease or normal pressure hydrocephalus. It would be right if one of these were in question.\n**C. Electroencephalography with scalp electrodes.** It may be considered when a seizure disorder or Creutzfeldt-Jakob disease is suspected. Episodes suggesting seizures would make it the choice.\n**D. Presenilin and amyloid precursor gene testing.** His relatives make familial Alzheimer disease a concern, and he is being evaluated by specialists, which is the setting for testing these genes.\n\nTrap: PET can help distinguish clinical syndromes. It cannot identify a disease-causing variant shared within a family.\n\nReference · Hazzard 8e, Ch. 59, p. 906.",
+    "explanation": "**Specialists reserve testing of the presenilin and amyloid precursor protein genes for suspected familial Alzheimer disease. Dementia in his mother and similar trouble in his brother raise that suspicion.**\n\n**A. Fluorodeoxyglucose positron emission tomography.** In specialty clinics FDG-PET helps to separate frontotemporal dementia from Alzheimer disease, and here Alzheimer disease is already the leading diagnosis. The scan would fit if that distinction were the open question and there were no family pattern.\n**B. Cerebrospinal fluid analysis by lumbar puncture.** Amyloid and tau in the CSF can support Alzheimer disease, but that is already the leading diagnosis, and they do not show whether he carries an inherited mutation. A lumbar puncture would be right if antibody treatment were planned, which nobody has raised here, or if Creutzfeldt-Jakob disease or normal pressure hydrocephalus were suspected.\n**C. Electroencephalography with scalp electrodes.** An electroencephalogram may be considered when a seizure disorder or Creutzfeldt-Jakob disease is suspected, and his history suggests neither. Episodes suggesting seizures would make it the choice.\n**D. Presenilin and amyloid precursor gene testing.** His relatives make familial Alzheimer disease a concern, and he is being evaluated by specialists, which is the setting for testing these genes.\n\nTrap: It is tempting to order a scan or a lumbar puncture to make Alzheimer disease more certain. But a mother with dementia by 57 and a brother of 55 who gets lost raise another question, an inherited mutation, and only a gene test can answer it.\n\nReference · Hazzard 8e, Ch. 59, p. 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, section 2.9.",
     "ref": "Hazzard 8e, Ch. 59, p. 906",
     "images": [],
     "topic": 6,
@@ -550654,21 +550654,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fluorodeoxyglucose positron emission tomography.** Specialty clinics may use it to differentiate frontotemporal dementia from Alzheimer disease. It would fit if that distinction were the open question and there were no family pattern."
+          "body": ". Fluorodeoxyglucose positron emission tomography.** In specialty clinics FDG-PET helps to separate frontotemporal dementia from Alzheimer disease, and here Alzheimer disease is already the leading diagnosis. The scan would fit if that distinction were the open question and there were no family pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cerebrospinal fluid analysis by lumbar puncture.** A memory specialty clinic may use it to differentiate dementias such as Creutzfeldt-Jakob disease or normal pressure hydrocephalus. It would be right if one of these were in question."
+          "body": ". Cerebrospinal fluid analysis by lumbar puncture.** Amyloid and tau in the CSF can support Alzheimer disease, but that is already the leading diagnosis, and they do not show whether he carries an inherited mutation. A lumbar puncture would be right if antibody treatment were planned, which nobody has raised here, or if Creutzfeldt-Jakob disease or normal pressure hydrocephalus were suspected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Electroencephalography with scalp electrodes.** It may be considered when a seizure disorder or Creutzfeldt-Jakob disease is suspected. Episodes suggesting seizures would make it the choice."
+          "body": ". Electroencephalography with scalp electrodes.** An electroencephalogram may be considered when a seizure disorder or Creutzfeldt-Jakob disease is suspected, and his history suggests neither. Episodes suggesting seizures would make it the choice."
         }
       ],
       [
@@ -550704,7 +550704,7 @@
         ]
       },
       {
-        "text": "\nTrap: PET can help distinguish clinical syndromes. It cannot identify a disease-causing variant shared within a family.\n\nReference · Hazzard 8e, Ch. 59, p. 906."
+        "text": "\nTrap: It is tempting to order a scan or a lumbar puncture to make Alzheimer disease more certain. But a mother with dementia by 57 and a brother of 55 who gets lost raise another question, an inherited mutation, and only a gene test can answer it.\n\nReference · Hazzard 8e, Ch. 59, p. 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, section 2.9."
       }
     ],
     "content_changed": true,
@@ -639218,10 +639218,10 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Cognitive deficits occurring exclusively during a major depressive episode are attributed to depression rather than mild cognitive impairment or dementia.**\n\n**A. Mild cognitive impairment.** Criteria for mild cognitive impairment and mild neurocognitive disorder exclude cognitive deficits occurring exclusively in the context of another mental disorder such as major depressive disorder.\n**B. Early vascular dementia.** Preserved functional independence rules out dementia, and psychiatric disorders accounting for cognitive symptoms must be excluded.\n**C. Alzheimer disease dementia.** Depression commonly mimics dementia in older adults, and preserved independence in daily functional abilities rules out dementia.\n**D. Major depressive disorder.** Depression is a common psychiatric condition in older adults that can mimic cognitive decline, and deficits occurring exclusively during major depressive disorder do not meet criteria for mild cognitive impairment.\n\nTrap: Mild cognitive impairment fits lower executive scores with preserved independence, but deficits occurring exclusively during pervasive sadness and guilt indicate major depressive disorder.\n\nReference · Hazzard 8e, Ch. 59, p. 896.",
+    "explanation": "**His low executive scores appear only during a severe depression, so major depressive disorder explains them. Mild cognitive impairment is not diagnosed while another mental disorder accounts for the deficits.**\n\n**A. Mild cognitive impairment.** Low scores with kept independence would fit mild cognitive impairment, but his deficits occur only while he is depressed. Mild cognitive impairment would be the diagnosis if the deficits were still there when he is tested again after the depression has been treated.\n**B. Early vascular dementia.** Vascular dementia needs lost independence and vascular disease on brain imaging, and he still manages alone. Vascular dementia would fit if he needed help after a decline that came suddenly or in steps with strokes.\n**C. Alzheimer disease dementia.** Dementia begins only when the symptoms interfere with work or usual activities, and he is slower but independent. Alzheimer dementia would fit a slow decline over months to years that took away his independence and that no major psychiatric disorder explained.\n**D. Major depressive disorder.** Older patients with depression often complain of poor concentration and may do badly on tests of attention, speed and memory, which can look like dementia. Treating the depression may improve his cognition as well as his mood.\n\nTrap: It is tempting to diagnose mild cognitive impairment, because his scores are low and he is still independent. But the deficits occur only during the depression, and that excludes the diagnosis for now.\n\nReference · Hazzard 8e, Ch. 59, pp. 895–896, 904–905, 908, Tables 59-1, 59-2 and 59-5.",
     "explanationParts": [
       {
-        "text": "**Cognitive deficits occurring exclusively during a major depressive episode are attributed to depression rather than mild cognitive impairment or dementia.**\n"
+        "text": "**His low executive scores appear only during a severe depression, so major depressive disorder explains them. Mild cognitive impairment is not diagnosed while another mental disorder accounts for the deficits.**\n"
       },
       {
         "options": [
@@ -639244,7 +639244,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mild cognitive impairment fits lower executive scores with preserved independence, but deficits occurring exclusively during pervasive sadness and guilt indicate major depressive disorder.\n\nReference · Hazzard 8e, Ch. 59, p. 896."
+        "text": "\nTrap: It is tempting to diagnose mild cognitive impairment, because his scores are low and he is still independent. But the deficits occur only during the depression, and that excludes the diagnosis for now.\n\nReference · Hazzard 8e, Ch. 59, pp. 895–896, 904–905, 908, Tables 59-1, 59-2 and 59-5."
       }
     ],
     "optionRationales": [
@@ -639252,28 +639252,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mild cognitive impairment.** Criteria for mild cognitive impairment and mild neurocognitive disorder exclude cognitive deficits occurring exclusively in the context of another mental disorder such as major depressive disorder."
+          "body": ". Mild cognitive impairment.** Low scores with kept independence would fit mild cognitive impairment, but his deficits occur only while he is depressed. Mild cognitive impairment would be the diagnosis if the deficits were still there when he is tested again after the depression has been treated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Early vascular dementia.** Preserved functional independence rules out dementia, and psychiatric disorders accounting for cognitive symptoms must be excluded."
+          "body": ". Early vascular dementia.** Vascular dementia needs lost independence and vascular disease on brain imaging, and he still manages alone. Vascular dementia would fit if he needed help after a decline that came suddenly or in steps with strokes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Alzheimer disease dementia.** Depression commonly mimics dementia in older adults, and preserved independence in daily functional abilities rules out dementia."
+          "body": ". Alzheimer disease dementia.** Dementia begins only when the symptoms interfere with work or usual activities, and he is slower but independent. Alzheimer dementia would fit a slow decline over months to years that took away his independence and that no major psychiatric disorder explained."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Major depressive disorder.** Depression is a common psychiatric condition in older adults that can mimic cognitive decline, and deficits occurring exclusively during major depressive disorder do not meet criteria for mild cognitive impairment."
+          "body": ". Major depressive disorder.** Older patients with depression often complain of poor concentration and may do badly on tests of attention, speed and memory, which can look like dementia. Treating the depression may improve his cognition as well as his mood."
         }
       ]
     ],
@@ -639396,7 +639396,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Discuss stopping memantine because she can no longer engage in meaningful social interaction or participate in self-care.**\n\n**A. Continue memantine at current dose.** Continuing memantine is not favored once the patient can no longer engage meaningfully in social interactions or participate in self-care, when regimens should be simplified for comfort.\n**B. Switch memantine to oral donepezil.** Both cholinesterase inhibitors and memantine should be considered for discontinuation at this stage rather than substituting another antidementia medication.\n**C. Discontinue memantine therapy.** When patients can no longer engage meaningfully in social interactions or participate in self-care, discontinuing cholinesterase inhibitors or memantine allows the regimen to focus on optimizing comfort.\n**D. Pause memantine for a brief trial.** At this late stage, simplifying the medication regimen to focus on patient comfort—alongside hospice care for symptom management—is preferred over a brief pause.\n\nTrap: Continuing memantine solely because dementia is severe overlooks whether she still engages with people or participates in care.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917.",
+    "explanation": "**Discuss stopping memantine because she can no longer engage in meaningful social interaction or participate in self-care.**\n\n**A. Continue memantine at current dose.** Memantine suits moderate to severe disease while the patient still engages with people or takes part in self-care. She can no longer do either.\n**B. Switch memantine to oral donepezil.** Donepezil can also be given in severe disease. But at her stage a cholinesterase inhibitor is considered for stopping just like memantine, so the switch replaces one drug to stop with another.\n**C. Discontinue memantine therapy.** Her regimen can now be cut down to what keeps her comfortable. Lower the dose by half every 4 weeks down to the starting dose, and stop memantine after 4 weeks on that dose. Watch for worsening of her cognition, function or behavior.\n**D. Pause memantine for a brief trial.** A brief pause plans for memantine to come back. Here the plan is to withdraw it, and it is restarted only if stopping makes her clearly worse.\n\nTrap: Continuing memantine solely because dementia is severe overlooks whether she still engages with people or participates in care.\n\nReference · Hazzard 8e, Ch. 59, pp. 911–912, 916–917; Canadian Consensus Conference on the Diagnosis and Treatment of Dementia, 2022, deprescribing cognitive enhancers, recommendations 6 and 7.",
     "explanationParts": [
       {
         "text": "**Discuss stopping memantine because she can no longer engage in meaningful social interaction or participate in self-care.**\n"
@@ -639422,7 +639422,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing memantine solely because dementia is severe overlooks whether she still engages with people or participates in care.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917."
+        "text": "\nTrap: Continuing memantine solely because dementia is severe overlooks whether she still engages with people or participates in care.\n\nReference · Hazzard 8e, Ch. 59, pp. 911–912, 916–917; Canadian Consensus Conference on the Diagnosis and Treatment of Dementia, 2022, deprescribing cognitive enhancers, recommendations 6 and 7."
       }
     ],
     "optionRationales": [
@@ -639430,28 +639430,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue memantine at current dose.** Continuing memantine is not favored once the patient can no longer engage meaningfully in social interactions or participate in self-care, when regimens should be simplified for comfort."
+          "body": ". Continue memantine at current dose.** Memantine suits moderate to severe disease while the patient still engages with people or takes part in self-care. She can no longer do either."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch memantine to oral donepezil.** Both cholinesterase inhibitors and memantine should be considered for discontinuation at this stage rather than substituting another antidementia medication."
+          "body": ". Switch memantine to oral donepezil.** Donepezil can also be given in severe disease. But at her stage a cholinesterase inhibitor is considered for stopping just like memantine, so the switch replaces one drug to stop with another."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Discontinue memantine therapy.** When patients can no longer engage meaningfully in social interactions or participate in self-care, discontinuing cholinesterase inhibitors or memantine allows the regimen to focus on optimizing comfort."
+          "body": ". Discontinue memantine therapy.** Her regimen can now be cut down to what keeps her comfortable. Lower the dose by half every 4 weeks down to the starting dose, and stop memantine after 4 weeks on that dose. Watch for worsening of her cognition, function or behavior."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pause memantine for a brief trial.** At this late stage, simplifying the medication regimen to focus on patient comfort—alongside hospice care for symptom management—is preferred over a brief pause."
+          "body": ". Pause memantine for a brief trial.** A brief pause plans for memantine to come back. Here the plan is to withdraw it, and it is restarted only if stopping makes her clearly worse."
         }
       ]
     ],
@@ -639939,10 +639939,10 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Change the timing of donepezil. Sleep disruption after bedtime dosing can improve with a schedule change.**\n\n**A. Take the medication with food.** Food can ease nausea or diarrhea. She reports trouble sleeping instead.\n**B. Alter the daily dosing schedule.** Changing when she takes the drug addresses the sleep disturbance while preserving treatment.\n**C. Switch to oral memantine therapy.** Gastrointestinal intolerance or bradycardia could favor memantine. She reports neither of these problems.\n**D. Deprescribe the cholinesterase inhibitor.** Review withdrawal for serious effects such as syncope, slow pulse or unintended weight loss.\n\nTrap: An empty stomach draws attention to food. First identify whether the adverse effect involves digestion or sleep.\n\nReference · Hazzard 8e, Ch. 59, p. 911.",
+    "explanation": "**Donepezil can disturb sleep, and changing the hour of the dose may help. She takes donepezil at bedtime, so a morning dose is worth trying.**\n\n**A. Take the medication with food.** Food can ease nausea or diarrhea. She reports trouble sleeping instead.\n**B. Alter the daily dosing schedule.** Insomnia is a listed effect of donepezil, and the usual dose is at bedtime, as hers is. Moving the dose answers the complaint while she stays on treatment.\n**C. Switch to oral memantine therapy.** Gastrointestinal intolerance or bradycardia could favor memantine. She reports neither of these problems.\n**D. Deprescribe the cholinesterase inhibitor.** Stopping is for serious effects, such as a slow pulse, heart block, fainting or unintended weight loss. Her pulse and weight are stable, so disturbed sleep is no reason to give up the drug before its timing has been changed.\n\nTrap: An empty stomach draws attention to food. First identify whether the adverse effect involves digestion or sleep.\n\nReference · Hazzard 8e, Ch. 59, pp. 911–912.",
     "explanationParts": [
       {
-        "text": "**Change the timing of donepezil. Sleep disruption after bedtime dosing can improve with a schedule change.**\n"
+        "text": "**Donepezil can disturb sleep, and changing the hour of the dose may help. She takes donepezil at bedtime, so a morning dose is worth trying.**\n"
       },
       {
         "options": [
@@ -639965,7 +639965,7 @@
         ]
       },
       {
-        "text": "\nTrap: An empty stomach draws attention to food. First identify whether the adverse effect involves digestion or sleep.\n\nReference · Hazzard 8e, Ch. 59, p. 911."
+        "text": "\nTrap: An empty stomach draws attention to food. First identify whether the adverse effect involves digestion or sleep.\n\nReference · Hazzard 8e, Ch. 59, pp. 911–912."
       }
     ],
     "optionRationales": [
@@ -639980,7 +639980,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Alter the daily dosing schedule.** Changing when she takes the drug addresses the sleep disturbance while preserving treatment."
+          "body": ". Alter the daily dosing schedule.** Insomnia is a listed effect of donepezil, and the usual dose is at bedtime, as hers is. Moving the dose answers the complaint while she stays on treatment."
         }
       ],
       [
@@ -639994,7 +639994,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Deprescribe the cholinesterase inhibitor.** Review withdrawal for serious effects such as syncope, slow pulse or unintended weight loss."
+          "body": ". Deprescribe the cholinesterase inhibitor.** Stopping is for serious effects, such as a slow pulse, heart block, fainting or unintended weight loss. Her pulse and weight are stable, so disturbed sleep is no reason to give up the drug before its timing has been changed."
         }
       ]
     ],
@@ -640215,10 +640215,10 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Obtain a noncontrast head CT scan. Her earlier scan predates the cognitive decline.**\n\n**A. Cerebrospinal fluid analysis.** Specialty clinics may use this test to distinguish between less common causes of dementia.\n**B. Scalp electroencephalography.** A seizure history or rapidly progressive course would give more reason for this test.\n**C. Brain positron emission tomography.** Reserve this test for selected diagnostic questions such as distinguishing frontotemporal from Alzheimer dementia.\n**D. Noncontrast head computed tomography.** This can detect a tumor, subdural hematoma or hydrocephalus that developed since the earlier scan.\n\nTrap: CSF analysis can clarify unusual cases, but she still needs a structural study after symptom onset.\n\nReference · Hazzard 8e, Ch. 59, p. 906.",
+    "explanation": "**Her normal scan was done before the memory loss began, so her brain should be imaged again. A noncontrast head CT is usually enough to screen for a tumor, subdural hematoma, hydrocephalus or significant vascular disease.**\n\n**A. Cerebrospinal fluid analysis.** Cerebrospinal fluid markers are not a routine test, because in most cases they do not change the management plan. Memory clinics use them when a less common cause is suspected, such as Creutzfeldt-Jakob disease or normal pressure hydrocephalus.\n**B. Scalp electroencephalography.** Electroencephalography may be considered when a seizure disorder or Creutzfeldt-Jakob disease is suspected. Nothing in her 14 months of progressive memory loss suggests either.\n**C. Brain positron emission tomography.** Positron emission tomography is kept for specialty clinics, to tell frontotemporal dementia from Alzheimer disease. Frontotemporal dementia would be suspected if early changes in behavior or language led her decline, whereas hers began with memory.\n**D. Noncontrast head computed tomography.** CT or MRI is recommended in every patient with documented cognitive impairment, and she has had neither since her memory began to fail. MRI would give more information if lacunar infarcts were suspected.\n\nTrap: It is tempting to accept the normal MRI she brings and go straight to a special test. That scan was done for headaches before her memory failed, so it cannot show what has developed since.\n\nCurrent practice: Before lecanemab is started, amyloid must be confirmed, for example by a cerebrospinal fluid test or amyloid PET, so these tests can now change management (European Medicines Agency, 2026). A recent brain MRI is required first as well.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 908; European Medicines Agency, Leqembi (lecanemab) product information, 2026, PDF pp. 3, 5, 12.",
     "explanationParts": [
       {
-        "text": "**Obtain a noncontrast head CT scan. Her earlier scan predates the cognitive decline.**\n"
+        "text": "**Her normal scan was done before the memory loss began, so her brain should be imaged again. A noncontrast head CT is usually enough to screen for a tumor, subdural hematoma, hydrocephalus or significant vascular disease.**\n"
       },
       {
         "options": [
@@ -640241,7 +640241,7 @@
         ]
       },
       {
-        "text": "\nTrap: CSF analysis can clarify unusual cases, but she still needs a structural study after symptom onset.\n\nReference · Hazzard 8e, Ch. 59, p. 906."
+        "text": "\nTrap: It is tempting to accept the normal MRI she brings and go straight to a special test. That scan was done for headaches before her memory failed, so it cannot show what has developed since.\n\nCurrent practice: Before lecanemab is started, amyloid must be confirmed, for example by a cerebrospinal fluid test or amyloid PET, so these tests can now change management (European Medicines Agency, 2026). A recent brain MRI is required first as well.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 908; European Medicines Agency, Leqembi (lecanemab) product information, 2026, PDF pp. 3, 5, 12."
       }
     ],
     "optionRationales": [
@@ -640249,28 +640249,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cerebrospinal fluid analysis.** Specialty clinics may use this test to distinguish between less common causes of dementia."
+          "body": ". Cerebrospinal fluid analysis.** Cerebrospinal fluid markers are not a routine test, because in most cases they do not change the management plan. Memory clinics use them when a less common cause is suspected, such as Creutzfeldt-Jakob disease or normal pressure hydrocephalus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Scalp electroencephalography.** A seizure history or rapidly progressive course would give more reason for this test."
+          "body": ". Scalp electroencephalography.** Electroencephalography may be considered when a seizure disorder or Creutzfeldt-Jakob disease is suspected. Nothing in her 14 months of progressive memory loss suggests either."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Brain positron emission tomography.** Reserve this test for selected diagnostic questions such as distinguishing frontotemporal from Alzheimer dementia."
+          "body": ". Brain positron emission tomography.** Positron emission tomography is kept for specialty clinics, to tell frontotemporal dementia from Alzheimer disease. Frontotemporal dementia would be suspected if early changes in behavior or language led her decline, whereas hers began with memory."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Noncontrast head computed tomography.** This can detect a tumor, subdural hematoma or hydrocephalus that developed since the earlier scan."
+          "body": ". Noncontrast head computed tomography.** CT or MRI is recommended in every patient with documented cognitive impairment, and she has had neither since her memory began to fail. MRI would give more information if lacunar infarcts were suspected."
         }
       ]
     ],
@@ -676918,7 +676918,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Memantine may be used as first-line therapy for moderate Alzheimer disease when a patient does not tolerate cholinesterase inhibitors because of bradycardia.**\n\n**A. Start first-line memantine therapy.** His earlier symptomatic bradycardia makes memantine a reasonable first treatment for the current moderate dementia.\n**B. Start low-dose donepezil therapy.** Even a low dose would reintroduce a drug class that caused symptomatic bradycardia. His pulse recovered after withdrawal.\n**C. Defer pharmacotherapy for annual follow-up.** His disease has reached the moderate stage. Intolerance of one drug class still leaves a symptomatic treatment option.\n**D. Refer for antiamyloid antibody therapy.** Antiamyloid monoclonal antibody therapy was evaluated and approved for mild cognitive impairment and early-stage Alzheimer disease rather than moderate-stage dementia. It also carries a substantial risk of amyloid-related imaging abnormalities.\n\nTrap: Before restarting donepezil because the pulse is normal, ask why it returned to normal. Recovery followed withdrawal of this drug class.\n\nReference · Hazzard 8e, Ch. 59, pp. 910–911.",
+    "explanation": "**Memantine may be used as first-line therapy for moderate Alzheimer disease when a patient does not tolerate cholinesterase inhibitors because of bradycardia.**\n\n**A. Start first-line memantine therapy.** His earlier symptomatic bradycardia makes memantine a reasonable first treatment for the current moderate dementia.\n**B. Start low-dose donepezil therapy.** Even a low dose would reintroduce a drug class that caused symptomatic bradycardia. His pulse recovered after withdrawal.\n**C. Defer pharmacotherapy for annual follow-up.** His disease is moderate, and at this stage memantine may slow cognitive decline, so there is no reason to wait a year. Yearly follow-up without a cholinesterase inhibitor suits mild cognitive impairment, in which this class has not been shown to delay progression to Alzheimer disease.\n**D. Refer for antiamyloid antibody therapy.** Antiamyloid antibodies such as lecanemab are for mild cognitive impairment or mild dementia due to Alzheimer disease, and his disease is already moderate. They also carry a substantial risk of amyloid-related imaging abnormalities, with brain effusion or hemorrhage.\n\nTrap: Before restarting donepezil because the pulse is normal, ask why it returned to normal. Recovery followed withdrawal of this drug class.\n\nReference · Hazzard 8e, Ch. 59, pp. 907, 910–911; European Medicines Agency, Leqembi (lecanemab) product information, 2026, section 4.1, PDF p. 2.",
     "explanationParts": [
       {
         "text": "**Memantine may be used as first-line therapy for moderate Alzheimer disease when a patient does not tolerate cholinesterase inhibitors because of bradycardia.**\n"
@@ -676944,7 +676944,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before restarting donepezil because the pulse is normal, ask why it returned to normal. Recovery followed withdrawal of this drug class.\n\nReference · Hazzard 8e, Ch. 59, pp. 910–911."
+        "text": "\nTrap: Before restarting donepezil because the pulse is normal, ask why it returned to normal. Recovery followed withdrawal of this drug class.\n\nReference · Hazzard 8e, Ch. 59, pp. 907, 910–911; European Medicines Agency, Leqembi (lecanemab) product information, 2026, section 4.1, PDF p. 2."
       }
     ],
     "optionRationales": [
@@ -676966,14 +676966,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer pharmacotherapy for annual follow-up.** His disease has reached the moderate stage. Intolerance of one drug class still leaves a symptomatic treatment option."
+          "body": ". Defer pharmacotherapy for annual follow-up.** His disease is moderate, and at this stage memantine may slow cognitive decline, so there is no reason to wait a year. Yearly follow-up without a cholinesterase inhibitor suits mild cognitive impairment, in which this class has not been shown to delay progression to Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Refer for antiamyloid antibody therapy.** Antiamyloid monoclonal antibody therapy was evaluated and approved for mild cognitive impairment and early-stage Alzheimer disease rather than moderate-stage dementia. It also carries a substantial risk of amyloid-related imaging abnormalities."
+          "body": ". Refer for antiamyloid antibody therapy.** Antiamyloid antibodies such as lecanemab are for mild cognitive impairment or mild dementia due to Alzheimer disease, and his disease is already moderate. They also carry a substantial risk of amyloid-related imaging abnormalities, with brain effusion or hemorrhage."
         }
       ]
     ],
@@ -677379,7 +677379,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Continue the starting rivastigmine patch. Two weeks of good tolerance is too soon to increase the dose.**\n\n**A. Continue rivastigmine 4.6 mg daily patch.** Keep the 4.6 mg per 24 hours patch for at least 4 weeks before considering an increase.\n**B. Increase to rivastigmine 9.5 mg daily patch.** This is the next dose if the starting patch is well tolerated. She has not completed the initial treatment interval.\n**C. Switch to oral rivastigmine 3 mg twice daily.** Oral rivastigmine capsules taken with meals have an effective range of 6 to 12 mg daily, escalated every 2 weeks from 1.5 mg twice daily. Switching routes is unnecessary when she tolerates the patch with intact skin.\n**D. Stop patch and start memantine 5 mg daily.** Memantine begins at 5 mg once daily for moderate-to-severe Alzheimer disease and is an alternative if cholinesterase inhibitors are not tolerated. She is tolerating rivastigmine well with a normal pulse.\n\nTrap: Before increasing to the stronger patch, check both tolerance and time on treatment. Her skin and pulse are reassuring but the timing is premature.\n\nReference · Hazzard 8e, Ch. 59, p. 913.",
+    "explanation": "**Continue the starting rivastigmine patch. Two weeks of good tolerance is too soon to increase the dose.**\n\n**A. Continue rivastigmine 4.6 mg daily patch.** Keep the 4.6 mg per 24 hours patch for at least 4 weeks before considering an increase.\n**B. Increase to rivastigmine 9.5 mg daily patch.** This is the next dose if the starting patch is well tolerated. She has not completed the initial treatment interval.\n**C. Switch to oral rivastigmine 3 mg twice daily.** Rivastigmine capsules, taken with meals, are raised from 1.5 to 3 mg twice daily after at least 2 weeks and are effective at 6 to 12 mg a day. The patch is raised only after at least 4 weeks. She tolerates the patch and her skin is intact, so there is no reason to change to capsules.\n**D. Stop patch and start memantine 5 mg daily.** Memantine begins at 5 mg once daily for moderate-to-severe Alzheimer disease and is an alternative if cholinesterase inhibitors are not tolerated. She is tolerating rivastigmine well with a normal pulse.\n\nTrap: Before increasing to the stronger patch, check both tolerance and time on treatment. Her skin and pulse are reassuring but the timing is premature.\n\nReference · Hazzard 8e, Ch. 59, p. 913.",
     "explanationParts": [
       {
         "text": "**Continue the starting rivastigmine patch. Two weeks of good tolerance is too soon to increase the dose.**\n"
@@ -677427,7 +677427,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to oral rivastigmine 3 mg twice daily.** Oral rivastigmine capsules taken with meals have an effective range of 6 to 12 mg daily, escalated every 2 weeks from 1.5 mg twice daily. Switching routes is unnecessary when she tolerates the patch with intact skin."
+          "body": ". Switch to oral rivastigmine 3 mg twice daily.** Rivastigmine capsules, taken with meals, are raised from 1.5 to 3 mg twice daily after at least 2 weeks and are effective at 6 to 12 mg a day. The patch is raised only after at least 4 weeks. She tolerates the patch and her skin is intact, so there is no reason to change to capsules."
         }
       ],
       [
@@ -678287,7 +678287,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Refer to a dementia specialist because daily function has declined far more than the memory scores suggest.**\n\n**A. Refer to a dementia specialist.** The prominent behavioral change adds a second reason to investigate an atypical presentation.\n**B. Repeat cognitive screening in 6 to 12 months.** Waiting may suit uncertain early symptoms, but substantial functional loss already warrants evaluation.\n**C. Reassure regarding normal cognitive aging.** Declining independence and new behavioral problems go beyond ordinary age-related memory lapses.\n**D. Manage Alzheimer disease in primary care.** The mismatch between testing and function argues against assuming uncomplicated Alzheimer disease.\n\nTrap: Repeat cognitive screening in 6 to 12 months fits uncertain early cognitive decline, but disproportionate functional loss and prominent behavioral changes require immediate referral to a dementia specialist.\n\nReference · Hazzard 8e, Ch. 59, p. 907.",
+    "explanation": "**Refer to a dementia specialist because daily function has declined far more than the memory scores suggest.**\n\n**A. Refer to a dementia specialist.** The prominent behavioral change adds a second reason to investigate an atypical presentation.\n**B. Repeat cognitive screening in 6 to 12 months.** Waiting may suit uncertain early symptoms, but substantial functional loss already warrants evaluation.\n**C. Reassure regarding normal cognitive aging.** Declining independence and new behavioral problems go beyond ordinary age-related memory lapses.\n**D. Manage Alzheimer disease in primary care.** The mismatch between testing and function argues against assuming uncomplicated Alzheimer disease.\n\nTrap: It is tempting to repeat the test in 6 to 12 months, because his memory is only mildly impaired. Repeating suits an unclear early picture, but his function has already fallen far more than his scores and his behavior has changed.\n\nReference · Hazzard 8e, Ch. 59, p. 907.",
     "explanationParts": [
       {
         "text": "**Refer to a dementia specialist because daily function has declined far more than the memory scores suggest.**\n"
@@ -678313,7 +678313,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeat cognitive screening in 6 to 12 months fits uncertain early cognitive decline, but disproportionate functional loss and prominent behavioral changes require immediate referral to a dementia specialist.\n\nReference · Hazzard 8e, Ch. 59, p. 907."
+        "text": "\nTrap: It is tempting to repeat the test in 6 to 12 months, because his memory is only mildly impaired. Repeating suits an unclear early picture, but his function has already fallen far more than his scores and his behavior has changed.\n\nReference · Hazzard 8e, Ch. 59, p. 907."
       }
     ],
     "optionRationales": [
@@ -678554,7 +678554,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Her progressive memory loss now interferes with managing money and medicines, favoring an oral cholinesterase inhibitor for likely Alzheimer dementia.**\n\n**A. Initiate an oral cholinesterase inhibitor.** Cholinesterase inhibitors provide symptomatic treatment once cognitive loss compromises independent daily function.\n**B. Defer pharmacotherapy and monitor clinically.** She has crossed the functional boundary between mild cognitive impairment and dementia.\n**C. Initiate oral memantine monotherapy.** Memantine is generally used in more advanced disease rather than as initial treatment here.\n**D. Combine cholinesterase inhibitor and memantine.** Adding memantine has no established advantage for her early stage of dementia.\n\nTrap: Monitoring without medication can suit mild cognitive impairment when everyday independence remains intact.\n\nReference · Hazzard 8e, Ch. 59, pp. 910–911.",
+    "explanation": "**Her progressive memory loss now interferes with managing money and medicines, favoring an oral cholinesterase inhibitor for likely Alzheimer dementia.**\n\n**A. Initiate an oral cholinesterase inhibitor.** A cholinesterase inhibitor is the mainstay once Alzheimer disease has reached the stage of dementia, and most patients reach a plateau or decline more slowly. Her normal pulse, electrocardiogram and stable weight allow the drug, because the class can cause a slow pulse, heart block and weight loss.\n**B. Defer pharmacotherapy and monitor clinically.** She can no longer manage her money or medicines alone, so this is dementia and no longer mild cognitive impairment. Monitoring without a drug would suit mild cognitive impairment, where cholinesterase inhibitors have not been shown to delay progression to Alzheimer disease.\n**C. Initiate oral memantine monotherapy.** Memantine is for moderate to severe Alzheimer disease, and she has only just lost the ability to manage money and medicines. At that later stage memantine may be the first drug when gastrointestinal effects or bradycardia rule out a cholinesterase inhibitor.\n**D. Combine cholinesterase inhibitor and memantine.** Even in moderate to severe Alzheimer disease, the combination has not been shown to be superior to either drug alone. It is common to start with a cholinesterase inhibitor in mild dementia and to add memantine when the disease becomes moderate.\n\nTrap: It is tempting to call this mild cognitive impairment and wait, because her memory has failed slowly. The last 3 months changed the diagnosis, because she can no longer handle her money or medicines on her own.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 910–911; Harrison 22e, p. 3480.",
     "explanationParts": [
       {
         "text": "**Her progressive memory loss now interferes with managing money and medicines, favoring an oral cholinesterase inhibitor for likely Alzheimer dementia.**\n"
@@ -678580,7 +678580,7 @@
         ]
       },
       {
-        "text": "\nTrap: Monitoring without medication can suit mild cognitive impairment when everyday independence remains intact.\n\nReference · Hazzard 8e, Ch. 59, pp. 910–911."
+        "text": "\nTrap: It is tempting to call this mild cognitive impairment and wait, because her memory has failed slowly. The last 3 months changed the diagnosis, because she can no longer handle her money or medicines on her own.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 910–911; Harrison 22e, p. 3480."
       }
     ],
     "optionRationales": [
@@ -678588,28 +678588,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Initiate an oral cholinesterase inhibitor.** Cholinesterase inhibitors provide symptomatic treatment once cognitive loss compromises independent daily function."
+          "body": ". Initiate an oral cholinesterase inhibitor.** A cholinesterase inhibitor is the mainstay once Alzheimer disease has reached the stage of dementia, and most patients reach a plateau or decline more slowly. Her normal pulse, electrocardiogram and stable weight allow the drug, because the class can cause a slow pulse, heart block and weight loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer pharmacotherapy and monitor clinically.** She has crossed the functional boundary between mild cognitive impairment and dementia."
+          "body": ". Defer pharmacotherapy and monitor clinically.** She can no longer manage her money or medicines alone, so this is dementia and no longer mild cognitive impairment. Monitoring without a drug would suit mild cognitive impairment, where cholinesterase inhibitors have not been shown to delay progression to Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Initiate oral memantine monotherapy.** Memantine is generally used in more advanced disease rather than as initial treatment here."
+          "body": ". Initiate oral memantine monotherapy.** Memantine is for moderate to severe Alzheimer disease, and she has only just lost the ability to manage money and medicines. At that later stage memantine may be the first drug when gastrointestinal effects or bradycardia rule out a cholinesterase inhibitor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Combine cholinesterase inhibitor and memantine.** Adding memantine has no established advantage for her early stage of dementia."
+          "body": ". Combine cholinesterase inhibitor and memantine.** Even in moderate to severe Alzheimer disease, the combination has not been shown to be superior to either drug alone. It is common to start with a cholinesterase inhibitor in mild dementia and to add memantine when the disease becomes moderate."
         }
       ]
     ],
@@ -712305,10 +712305,10 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Depression preceded the memory change, and encouragement improves her performance. Treat depression and reassess cognition because dementia can coexist.**\n\n**A. Major depression with cognitive symptoms.** Her deficits followed the depression, vary with her mood and improve with encouragement. Treat the depression and repeat cognitive testing, because depression can also be an early sign of Alzheimer disease.\n**B. Alzheimer disease dementia with depressive symptoms.** A primary dementia diagnosis requires decline that the psychiatric illness does not explain.\n**C. Mild cognitive impairment with depressive symptoms.** Mild cognitive impairment requires preserved independence, yet she is no longer paying her bills.\n**D. Vascular dementia with depressive symptoms.** No vascular lesion or stroke history is given to account for this change.\n\nTrap: Before diagnosing Alzheimer dementia, check whether her memory varies with the depressive symptoms.\n\nReference · Hazzard 8e, Ch. 59, pp. 895–896.",
+    "explanation": "**Dementia is diagnosed only when a major psychiatric disorder does not explain the deficits. Her depression came first and her memory follows her mood, so treat the depression and then test her cognition again.**\n\n**A. Major depression with cognitive symptoms.** Depression can mimic dementia, with forgetfulness, poor concentration and low scores on memory tests. Her performance improves with encouragement, and treating the depression may improve her cognition as well as her mood. The diagnosis remains a working one, because depression can also be the first sign of Alzheimer disease.\n**B. Alzheimer disease dementia with depressive symptoms.** Her sadness came before the forgetfulness and may explain it, so a dementia cannot be diagnosed yet. Alzheimer disease dementia becomes more likely if the memory loss persists after the depression has been treated.\n**C. Mild cognitive impairment with depressive symptoms.** Mild cognitive impairment requires preserved independence, yet she is no longer paying her bills. Even if she still paid them, deficits seen only during a major depression would not be called mild cognitive impairment.\n**D. Vascular dementia with depressive symptoms.** Vascular dementia should show cerebrovascular disease on brain imaging, and her imaging is normal. A stroke followed by a sudden or stepwise decline would point to vascular dementia.\n\nTrap: It is tempting to diagnose dementia because she forgets and leaves bills unpaid. The order of events speaks against it: the sadness came two months before the forgetfulness, and her memory is worse when her mood is low.\n\nReference · Hazzard 8e, Ch. 59, pp. 895–896, 904–905, 908.",
     "explanationParts": [
       {
-        "text": "**Depression preceded the memory change, and encouragement improves her performance. Treat depression and reassess cognition because dementia can coexist.**\n"
+        "text": "**Dementia is diagnosed only when a major psychiatric disorder does not explain the deficits. Her depression came first and her memory follows her mood, so treat the depression and then test her cognition again.**\n"
       },
       {
         "options": [
@@ -712331,7 +712331,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before diagnosing Alzheimer dementia, check whether her memory varies with the depressive symptoms.\n\nReference · Hazzard 8e, Ch. 59, pp. 895–896."
+        "text": "\nTrap: It is tempting to diagnose dementia because she forgets and leaves bills unpaid. The order of events speaks against it: the sadness came two months before the forgetfulness, and her memory is worse when her mood is low.\n\nReference · Hazzard 8e, Ch. 59, pp. 895–896, 904–905, 908."
       }
     ],
     "optionRationales": [
@@ -712339,28 +712339,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Major depression with cognitive symptoms.** Her deficits followed the depression, vary with her mood and improve with encouragement. Treat the depression and repeat cognitive testing, because depression can also be an early sign of Alzheimer disease."
+          "body": ". Major depression with cognitive symptoms.** Depression can mimic dementia, with forgetfulness, poor concentration and low scores on memory tests. Her performance improves with encouragement, and treating the depression may improve her cognition as well as her mood. The diagnosis remains a working one, because depression can also be the first sign of Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Alzheimer disease dementia with depressive symptoms.** A primary dementia diagnosis requires decline that the psychiatric illness does not explain."
+          "body": ". Alzheimer disease dementia with depressive symptoms.** Her sadness came before the forgetfulness and may explain it, so a dementia cannot be diagnosed yet. Alzheimer disease dementia becomes more likely if the memory loss persists after the depression has been treated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mild cognitive impairment with depressive symptoms.** Mild cognitive impairment requires preserved independence, yet she is no longer paying her bills."
+          "body": ". Mild cognitive impairment with depressive symptoms.** Mild cognitive impairment requires preserved independence, yet she is no longer paying her bills. Even if she still paid them, deficits seen only during a major depression would not be called mild cognitive impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vascular dementia with depressive symptoms.** No vascular lesion or stroke history is given to account for this change."
+          "body": ". Vascular dementia with depressive symptoms.** Vascular dementia should show cerebrovascular disease on brain imaging, and her imaging is normal. A stroke followed by a sudden or stepwise decline would point to vascular dementia."
         }
       ]
     ],
@@ -712398,7 +712398,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Untreated obstructive sleep apnea can impair attention and memory. Solve the problem with the mask, then assess cognition again.**\n\n**A. Arrange audiology review for hearing aid fit.** Poor hearing can prevent new information from registering. He hears clearly with his aids.\n**B. Contact respiratory therapy for mask options.** He stopped the device because the mask leaked and hurt, which can usually be corrected. Treat the apnea first, since it may contribute to his complaints, and test his cognition again if they persist.\n**C. Obtain brain imaging and carotid ultrasound.** Sudden cognitive change or a carotid bruit would support vascular imaging. His decline was gradual over 8 months.\n**D. Administer a structured depression screening tool.** A mood screen remains useful because depression can impair concentration. He also has a known untreated sleep disorder.\n\nTrap: Check actual use of each device before booking an audiology visit. The hearing aids work, but pain has kept him from using the mask.\n\nReference · Hazzard 8e, Ch. 59, p. 905.",
+    "explanation": "**Untreated obstructive sleep apnea can impair attention and memory. Solve the problem with the mask, then assess cognition again.**\n\n**A. Arrange audiology review for hearing aid fit.** He hears clearly with his aids, so poor hearing does not explain his forgetfulness. An audiology review would come first if the aids fitted badly, were not worn or left him missing words, because missed words can look like memory loss.\n**B. Contact respiratory therapy for mask options.** He stopped the device because the mask leaked and hurt, and another mask may fit better. Treat the apnea first, since it may contribute to his complaints, and test his cognition again if they persist.\n**C. Obtain brain imaging and carotid ultrasound.** Brain imaging is advised once cognitive impairment is documented, and no test has documented it in him yet. Carotid ultrasound joins it after a sudden cognitive change or when a carotid bruit is heard, whereas his decline was gradual over 8 months.\n**D. Administer a structured depression screening tool.** He feels cheerful, so depression is not the first suspect, while the untreated apnea is already known. A depression screen would come first if he described guilt, low energy or loss of interest, because depression also brings poor concentration and forgetfulness.\n\nTrap: It is tempting to start with his hearing, because poor hearing can pass for memory loss. The hearing aids work, and the treatment that has failed is the mask.\n\nReference · Hazzard 8e, Ch. 59, pp. 905–906.",
     "explanationParts": [
       {
         "text": "**Untreated obstructive sleep apnea can impair attention and memory. Solve the problem with the mask, then assess cognition again.**\n"
@@ -712424,7 +712424,7 @@
         ]
       },
       {
-        "text": "\nTrap: Check actual use of each device before booking an audiology visit. The hearing aids work, but pain has kept him from using the mask.\n\nReference · Hazzard 8e, Ch. 59, p. 905."
+        "text": "\nTrap: It is tempting to start with his hearing, because poor hearing can pass for memory loss. The hearing aids work, and the treatment that has failed is the mask.\n\nReference · Hazzard 8e, Ch. 59, pp. 905–906."
       }
     ],
     "optionRationales": [
@@ -712432,28 +712432,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange audiology review for hearing aid fit.** Poor hearing can prevent new information from registering. He hears clearly with his aids."
+          "body": ". Arrange audiology review for hearing aid fit.** He hears clearly with his aids, so poor hearing does not explain his forgetfulness. An audiology review would come first if the aids fitted badly, were not worn or left him missing words, because missed words can look like memory loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Contact respiratory therapy for mask options.** He stopped the device because the mask leaked and hurt, which can usually be corrected. Treat the apnea first, since it may contribute to his complaints, and test his cognition again if they persist."
+          "body": ". Contact respiratory therapy for mask options.** He stopped the device because the mask leaked and hurt, and another mask may fit better. Treat the apnea first, since it may contribute to his complaints, and test his cognition again if they persist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Obtain brain imaging and carotid ultrasound.** Sudden cognitive change or a carotid bruit would support vascular imaging. His decline was gradual over 8 months."
+          "body": ". Obtain brain imaging and carotid ultrasound.** Brain imaging is advised once cognitive impairment is documented, and no test has documented it in him yet. Carotid ultrasound joins it after a sudden cognitive change or when a carotid bruit is heard, whereas his decline was gradual over 8 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Administer a structured depression screening tool.** A mood screen remains useful because depression can impair concentration. He also has a known untreated sleep disorder."
+          "body": ". Administer a structured depression screening tool.** He feels cheerful, so depression is not the first suspect, while the untreated apnea is already known. A depression screen would come first if he described guilt, low energy or loss of interest, because depression also brings poor concentration and forgetfulness."
         }
       ]
     ],
@@ -712676,7 +712676,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Offer a home hospice assessment. His moaning with movement calls for symptom relief, and his reported preference favors comfort.**\n\n**A. Regular clinic visits.** Clinic follow-up may suffice earlier in the disease. He now needs help with symptoms at home.\n**B. Gastrostomy.** Tube feeding does not prolong life or prevent aspiration at this stage. Careful hand feeding fits his wishes.\n**C. Nursing home placement.** Placement may be necessary if the family can no longer meet his care needs at home.\n**D. Hospice care at home.** Hospice can help control pain and other symptoms while supporting the family.\n\nTrap: Before recommending gastrostomy, ask what benefit the family hopes for. In advanced dementia it does not improve survival or comfort.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917.",
+    "explanation": "**Offer a home hospice assessment. His moaning with movement calls for symptom relief, and his reported preference favors comfort.**\n\n**A. Regular clinic visits.** Clinic follow-up may suffice earlier in the disease. He now needs help with symptoms at home.\n**B. Gastrostomy.** At the end of life a feeding tube does not prolong survival or add comfort, and it has not been shown to reduce aspiration. He still eats a little, and careful hand feeding fits his wishes. A gastrostomy must not be placed in a dying patient with dementia during an acute illness or in the terminal stage.\n**C. Nursing home placement.** Placement may be necessary if the family can no longer meet his care needs at home. His wife and a full-time aide are caring for him there now.\n**D. Hospice care at home.** Hospice can help control pain and other symptoms while supporting the family.\n\nTrap: It is tempting to plan a gastrostomy because he eats little. At this stage a feeding tube neither prolongs life nor adds comfort, while his moaning on movement calls for symptom relief.\n\nKey note: Hazzard advises against end-of-life feeding tubes, but Israeli law differs. An incompetent dying patient with dementia (at most six months to live) who cannot eat enough must get food and fluids, even artificially, unless a clear, specific medical contraindication is documented. His earlier wish does not cancel this. In the terminal stage (several failed vital systems, at most two weeks) only fluids are owed, unless they cause suffering or harm.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917; Israeli Dying Patient Law, 2005, sections 16(b)(2) and 17; Ministry of Health, National Committee for the Dying Patient Law, recommendations on PEG feeding in dementia, 2016, pp. 1, 5–6.",
     "explanationParts": [
       {
         "text": "**Offer a home hospice assessment. His moaning with movement calls for symptom relief, and his reported preference favors comfort.**\n"
@@ -712702,7 +712702,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before recommending gastrostomy, ask what benefit the family hopes for. In advanced dementia it does not improve survival or comfort.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917."
+        "text": "\nTrap: It is tempting to plan a gastrostomy because he eats little. At this stage a feeding tube neither prolongs life nor adds comfort, while his moaning on movement calls for symptom relief.\n\nKey note: Hazzard advises against end-of-life feeding tubes, but Israeli law differs. An incompetent dying patient with dementia (at most six months to live) who cannot eat enough must get food and fluids, even artificially, unless a clear, specific medical contraindication is documented. His earlier wish does not cancel this. In the terminal stage (several failed vital systems, at most two weeks) only fluids are owed, unless they cause suffering or harm.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917; Israeli Dying Patient Law, 2005, sections 16(b)(2) and 17; Ministry of Health, National Committee for the Dying Patient Law, recommendations on PEG feeding in dementia, 2016, pp. 1, 5–6."
       }
     ],
     "optionRationales": [
@@ -712717,14 +712717,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gastrostomy.** Tube feeding does not prolong life or prevent aspiration at this stage. Careful hand feeding fits his wishes."
+          "body": ". Gastrostomy.** At the end of life a feeding tube does not prolong survival or add comfort, and it has not been shown to reduce aspiration. He still eats a little, and careful hand feeding fits his wishes. A gastrostomy must not be placed in a dying patient with dementia during an acute illness or in the terminal stage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nursing home placement.** Placement may be necessary if the family can no longer meet his care needs at home."
+          "body": ". Nursing home placement.** Placement may be necessary if the family can no longer meet his care needs at home. His wife and a full-time aide are caring for him there now."
         }
       ],
       [
@@ -712956,10 +712956,10 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Review diphenhydramine and oxybutynin before attributing her decline to probable Alzheimer disease. Either medicine could impair cognition.**\n\n**A. Defer probable Alzheimer diagnosis pending medication review.** Both medicines were present throughout the decline, so assess their contribution before assigning a cause.\n**B. Diagnose probable Alzheimer disease dementia from presentation.** Her worsening learning and judgment fit the cognitive pattern, but do not resolve the medication question.\n**C. Defer dementia diagnosis pending major psychiatric review.** A major psychiatric disorder could explain cognitive symptoms, but her mood is normal.\n**D. Diagnose dementia with substantial cerebrovascular disease burden.** Multiple infarcts or a severe white matter lesion burden would support a vascular cause. Imaging is unremarkable.\n\nTrap: The history supports a dementia syndrome. The harder decision is whether the presentation is specific enough to diagnose its cause.\n\nReference · Hazzard 8e, Ch. 59, p. 895.",
+    "explanation": "**Probable Alzheimer disease is not diagnosed while a drug that can substantially affect cognition is in use. Diphenhydramine and oxybutynin are both anticholinergic, and she took them throughout the decline.**\n\n**A. Defer probable Alzheimer diagnosis pending medication review.** Adjust the two medicines first, then assess her cognition again. If she is still impaired, her gradual loss of learning and judgment would fit probable Alzheimer disease.\n**B. Diagnose probable Alzheimer disease dementia from presentation.** Her worsening learning and judgment fit the cognitive pattern, but do not resolve the medication question.\n**C. Defer dementia diagnosis pending major psychiatric review.** A major psychiatric disorder could explain cognitive symptoms, but her mood is normal.\n**D. Diagnose dementia with substantial cerebrovascular disease burden.** Multiple infarcts or a severe white matter lesion burden would support a vascular cause. Imaging is unremarkable.\n\nTrap: It is tempting to diagnose Alzheimer disease because two years of failing recall and judgment look typical. The history does support a dementia syndrome, but its cause stays open while two anticholinergic drugs could explain the deficits.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 904.",
     "explanationParts": [
       {
-        "text": "**Review diphenhydramine and oxybutynin before attributing her decline to probable Alzheimer disease. Either medicine could impair cognition.**\n"
+        "text": "**Probable Alzheimer disease is not diagnosed while a drug that can substantially affect cognition is in use. Diphenhydramine and oxybutynin are both anticholinergic, and she took them throughout the decline.**\n"
       },
       {
         "options": [
@@ -712982,7 +712982,7 @@
         ]
       },
       {
-        "text": "\nTrap: The history supports a dementia syndrome. The harder decision is whether the presentation is specific enough to diagnose its cause.\n\nReference · Hazzard 8e, Ch. 59, p. 895."
+        "text": "\nTrap: It is tempting to diagnose Alzheimer disease because two years of failing recall and judgment look typical. The history does support a dementia syndrome, but its cause stays open while two anticholinergic drugs could explain the deficits.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 904."
       }
     ],
     "optionRationales": [
@@ -712990,7 +712990,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer probable Alzheimer diagnosis pending medication review.** Both medicines were present throughout the decline, so assess their contribution before assigning a cause."
+          "body": ". Defer probable Alzheimer diagnosis pending medication review.** Adjust the two medicines first, then assess her cognition again. If she is still impaired, her gradual loss of learning and judgment would fit probable Alzheimer disease."
         }
       ],
       [
@@ -713138,7 +713138,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Begin a dementia evaluation because progressive language loss now interferes with daily life despite preserved recall.**\n\n**A. Reassure regarding expected normal cognitive aging.** Substituting words and talking around them can be early signs of a progressive language disorder.\n**B. Observe for recovery after recent acute illness.** The decline began well before the admission and cannot be attributed to the recent illness.\n**C. Obtain a collateral timeline preceding recent stress.** Her husband has already supplied a history showing two years of progressive change.\n**D. Initiate formal diagnostic evaluation for dementia.** The loss of everyday function distinguishes this decline from occasional word-finding pauses.\n\nTrap: Normal cognitive aging can slow word retrieval, but it should not disrupt her usual errands.\n\nReference · Hazzard 8e, Ch. 59, p. 900.",
+    "explanation": "**Begin a dementia evaluation because progressive language loss now interferes with daily life despite preserved recall.**\n\n**A. Reassure regarding expected normal cognitive aging.** Normal aging may make a name hard to recall, but tests stay normal and daily activities stay intact. Her word loss has progressed over two years and now disrupts her errands, so reassurance would only delay the evaluation she needs.\n**B. Observe for recovery after recent acute illness.** The decline began well before the admission and cannot be attributed to the recent illness.\n**C. Obtain a collateral timeline preceding recent stress.** Her husband has already supplied a history showing two years of progressive change.\n**D. Initiate formal diagnostic evaluation for dementia.** The language form of Alzheimer disease begins with trouble finding words and goes on to wrong words and talking around them, as in her. A decline that changes everyday function needs an evaluation.\n\nTrap: It is tempting to be reassured because she remembers recent events well. Alzheimer disease can begin with language instead of memory, and the diagnosis is then often missed or delayed.\n\nReference · Hazzard 8e, Ch. 59, pp. 900, 907.",
     "explanationParts": [
       {
         "text": "**Begin a dementia evaluation because progressive language loss now interferes with daily life despite preserved recall.**\n"
@@ -713164,7 +713164,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal cognitive aging can slow word retrieval, but it should not disrupt her usual errands.\n\nReference · Hazzard 8e, Ch. 59, p. 900."
+        "text": "\nTrap: It is tempting to be reassured because she remembers recent events well. Alzheimer disease can begin with language instead of memory, and the diagnosis is then often missed or delayed.\n\nReference · Hazzard 8e, Ch. 59, pp. 900, 907."
       }
     ],
     "optionRationales": [
@@ -713172,7 +713172,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reassure regarding expected normal cognitive aging.** Substituting words and talking around them can be early signs of a progressive language disorder."
+          "body": ". Reassure regarding expected normal cognitive aging.** Normal aging may make a name hard to recall, but tests stay normal and daily activities stay intact. Her word loss has progressed over two years and now disrupts her errands, so reassurance would only delay the evaluation she needs."
         }
       ],
       [
@@ -713193,7 +713193,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Initiate formal diagnostic evaluation for dementia.** The loss of everyday function distinguishes this decline from occasional word-finding pauses."
+          "body": ". Initiate formal diagnostic evaluation for dementia.** The language form of Alzheimer disease begins with trouble finding words and goes on to wrong words and talking around them, as in her. A decline that changes everyday function needs an evaluation."
         }
       ]
     ],
@@ -760502,7 +760502,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Repeat brain imaging and add carotid ultrasound or magnetic resonance angiography because the neck bruit suggests cerebrovascular disease.**\n\n**A. Carotid ultrasound or magnetic resonance angiography should accompany fresh brain imaging.** A carotid bruit warrants a vascular assessment alongside imaging of the brain.\n**B. Fresh brain imaging should be arranged without any further test or vascular study.** The old scan predates his cognitive decline and updated imaging should also evaluate the bruit.\n**C. Electroencephalography to record cerebral activity should accompany fresh brain imaging.** This is more useful for suspected seizures or a rapidly progressive neurologic disorder.\n**D. Serologic tests for syphilis and human immunodeficiency virus should accompany fresh brain imaging.** Consider these tests with specific risk factors or an atypical course of cognitive decline.\n\nTrap: Fresh brain imaging without a vascular study would leave the significance of the neck bruit unresolved.\n\nReference · Hazzard 8e, Ch. 59, pp. 905, 906.",
+    "explanation": "**Repeat brain imaging and add carotid ultrasound or magnetic resonance angiography because the neck bruit suggests cerebrovascular disease.**\n\n**A. Carotid ultrasound or magnetic resonance angiography should accompany fresh brain imaging.** The bruit suggests that disease of the blood vessels may contribute to his decline. Magnetic resonance imaging is preferred to CT here, and the carotid study is done together with it.\n**B. Fresh brain imaging should be arranged without any further test or vascular study.** New brain imaging is right, because the old scan was done before his memory began to fail. Imaging of the brain without a vascular study would suit the same gradual decline in a man without a bruit.\n**C. Electroencephalography to record cerebral activity should accompany fresh brain imaging.** This is more useful for suspected seizures or a rapidly progressive neurologic disorder.\n**D. Serologic tests for syphilis and human immunodeficiency virus should accompany fresh brain imaging.** Consider these tests with specific risk factors or an atypical course of cognitive decline.\n\nTrap: It is tempting to stop at a new brain scan, because the old one was done three years ago. The bruit asks a second question, about the artery in his neck, and a brain scan alone leaves it open.\n\nReference · Hazzard 8e, Ch. 59, pp. 905, 906.",
     "ref": "Hazzard 8e, Ch. 59, pp. 905, 906",
     "images": [],
     "topic": 6,
@@ -760523,14 +760523,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Carotid ultrasound or magnetic resonance angiography should accompany fresh brain imaging.** A carotid bruit warrants a vascular assessment alongside imaging of the brain."
+          "body": ". Carotid ultrasound or magnetic resonance angiography should accompany fresh brain imaging.** The bruit suggests that disease of the blood vessels may contribute to his decline. Magnetic resonance imaging is preferred to CT here, and the carotid study is done together with it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fresh brain imaging should be arranged without any further test or vascular study.** The old scan predates his cognitive decline and updated imaging should also evaluate the bruit."
+          "body": ". Fresh brain imaging should be arranged without any further test or vascular study.** New brain imaging is right, because the old scan was done before his memory began to fail. Imaging of the brain without a vascular study would suit the same gradual decline in a man without a bruit."
         }
       ],
       [
@@ -760573,7 +760573,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fresh brain imaging without a vascular study would leave the significance of the neck bruit unresolved.\n\nReference · Hazzard 8e, Ch. 59, pp. 905, 906."
+        "text": "\nTrap: It is tempting to stop at a new brain scan, because the old one was done three years ago. The bruit asks a second question, about the artery in his neck, and a brain scan alone leaves it open.\n\nReference · Hazzard 8e, Ch. 59, pp. 905, 906."
       }
     ],
     "content_changed": true,
@@ -773274,7 +773274,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect hearing loss first. She recalls written information in detail, so check whether her whistling hearing aids fit and whether she uses them.**\n\n**A. Hearing loss.** Words she never heard clearly may not have entered memory in the first place.\n**B. Depression.** Assess mood after bereavement, but poor sleep alone does not explain the contrast between spoken and written information.\n**C. Sleep apnea.** Ask about snoring and daytime sleepiness. The case provides no specific evidence of disordered breathing during sleep.\n**D. Mild cognitive impairment.** Independent function is compatible with this diagnosis, but objective evidence of impairment is still needed.\n\nTrap: Before diagnosing mild cognitive impairment after eight months of forgetfulness, check that she can hear the test instructions.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 905, 906, 907.",
+    "explanation": "**Hearing loss explains her poor recall best. She retells what she reads in detail but not what is said to her, and her hearing aids stay in a drawer.**\n\n**A. Hearing loss.** Words she never heard clearly may not have entered memory in the first place. Have the fit of her whistling hearing aids checked, and her hearing evaluated further if needed, before judging her memory.\n**B. Depression.** Assess mood after bereavement, but poor sleep alone does not explain the contrast between spoken and written information.\n**C. Sleep apnea.** Ask about snoring and daytime sleepiness. The case provides no specific evidence of disordered breathing during sleep.\n**D. Mild cognitive impairment.** Independent function is compatible with this diagnosis, but objective evidence of impairment is still needed.\n\nTrap: Before diagnosing mild cognitive impairment after eight months of forgetfulness, check that she can hear the test instructions.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 905, 906, 907.",
     "ref": "Hazzard 8e, Ch. 59, pp. 895, 905, 906, 907",
     "images": [],
     "topic": 6,
@@ -773296,7 +773296,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hearing loss.** Words she never heard clearly may not have entered memory in the first place."
+          "body": ". Hearing loss.** Words she never heard clearly may not have entered memory in the first place. Have the fit of her whistling hearing aids checked, and her hearing evaluated further if needed, before judging her memory."
         }
       ],
       [
@@ -773323,7 +773323,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Suspect hearing loss first. She recalls written information in detail, so check whether her whistling hearing aids fit and whether she uses them.**\n"
+        "text": "**Hearing loss explains her poor recall best. She retells what she reads in detail but not what is said to her, and her hearing aids stay in a drawer.**\n"
       },
       {
         "options": [
@@ -796823,7 +796823,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Cleavage at the α-site between amino acids 16 and 17 cuts through the amyloid β sequence itself.**\n\n**A. The β-site.** This is the initial rate-limiting step before cleavage by the next enzyme.\n**B. The α-site.** The precursor is split within the target sequence, so the intact peptide cannot form.\n**C. The γ-site at position 40.** After initial β-cleavage this cut generates the shorter of the listed amyloid peptides.\n**D. The γ-site at position 42.** A cut at this position produces the longer peptide rather than preventing its formation.\n\nTrap: The β-site at amino acid 1 begins the pathway that produces the peptide.\n\nReference · Hazzard 8e, Ch. 59, p. 899; Harrison 22e, p. 3400.",
+    "explanation": "**Cleavage at the α-site between amino acids 16 and 17 cuts through the amyloid β sequence itself.**\n\n**A. The β-site.** The cut at the β-site is the first and the rate-limiting step in making amyloid β. It starts the pathway instead of blocking it.\n**B. The α-site.** The precursor is split within the target sequence, so the intact peptide cannot form.\n**C. The γ-site at position 40.** After the β-cut, the γ-cut at position 40 releases amyloid β40, so it completes the peptide.\n**D. The γ-site at position 42.** The γ-cut at position 42 completes the longer form, amyloid β42. Many mutations of the precursor protein that cause familial Alzheimer disease increase the production of this form.\n\nTrap: It is tempting to choose the β-site because its cut comes first and sets the pace. That cut is made at amino acid 1, where amyloid β begins, whereas the α-cut falls inside the peptide, so amyloid β cannot form.\n\nReference · Hazzard 8e, Ch. 59, p. 899; Harrison 22e, p. 3400.",
     "ref": "Hazzard 8e, Ch. 59, p. 899; Harrison 22e, p. 3400",
     "images": [],
     "topic": 6,
@@ -796842,7 +796842,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The β-site.** This is the initial rate-limiting step before cleavage by the next enzyme."
+          "body": ". The β-site.** The cut at the β-site is the first and the rate-limiting step in making amyloid β. It starts the pathway instead of blocking it."
         }
       ],
       [
@@ -796856,14 +796856,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The γ-site at position 40.** After initial β-cleavage this cut generates the shorter of the listed amyloid peptides."
+          "body": ". The γ-site at position 40.** After the β-cut, the γ-cut at position 40 releases amyloid β40, so it completes the peptide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The γ-site at position 42.** A cut at this position produces the longer peptide rather than preventing its formation."
+          "body": ". The γ-site at position 42.** The γ-cut at position 42 completes the longer form, amyloid β42. Many mutations of the precursor protein that cause familial Alzheimer disease increase the production of this form."
         }
       ]
     ],
@@ -796892,7 +796892,7 @@
         ]
       },
       {
-        "text": "\nTrap: The β-site at amino acid 1 begins the pathway that produces the peptide.\n\nReference · Hazzard 8e, Ch. 59, p. 899; Harrison 22e, p. 3400."
+        "text": "\nTrap: It is tempting to choose the β-site because its cut comes first and sets the pace. That cut is made at amino acid 1, where amyloid β begins, whereas the α-cut falls inside the peptide, so amyloid β cannot form.\n\nReference · Hazzard 8e, Ch. 59, p. 899; Harrison 22e, p. 3400."
       }
     ],
     "examForm": "fact"
@@ -796913,7 +796913,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Loss of neurons and synapses directly causes dementia in Alzheimer disease. The relative burden of plaques, tangles and vascular amyloid varies among patients.**\n\n**A. Amyloid plaque deposition.** Plaques are the extracellular lesion, made of aggregated deposits of amyloid β-peptide fragments. Together with tangles and vascular amyloid they contribute to the loss of neurons and synapses, so their part in the dementia is indirect.\n**B. Neurofibrillary tangle formation.** Tangles may predominate in some patients and plaques in others. Their relative burden is variable.\n**C. Cerebral amyloid angiopathy.** Sporadic vascular amyloid is observed in 80% to 90% of patients, not in all, and may cause lobar intracerebral hemorrhages and microbleeds. It results from deposition of amyloid β into cerebral vessels and frequently accompanies plaques.\n**D. Neuronal and synaptic loss.** These different pathologic processes converge on damage to neurons and synapses in the hippocampus and other regions.\n\nTrap: Amyloid plaque deposition is a hallmark of the disease, but its predominance varies between patients and it is not the constant feature.\n\nReference · Hazzard 8e, Ch. 59, p. 898.",
+    "explanation": "**Loss of neurons and synapses directly causes dementia in Alzheimer disease. The relative burden of plaques, tangles and vascular amyloid varies among patients.**\n\n**A. Amyloid plaque deposition.** Plaques are the extracellular lesion, made of aggregated deposits of amyloid β-peptide fragments. Together with tangles and vascular amyloid they contribute to the loss of neurons and synapses, so their part in the dementia is indirect.\n**B. Neurofibrillary tangle formation.** Tangles are the lesion found inside neurons. Plaques dominate in some patients and tangles in others, so tangles are not the constant change.\n**C. Cerebral amyloid angiopathy.** Sporadic vascular amyloid is observed in 80% to 90% of patients, not in all, and may cause lobar intracerebral hemorrhages and microbleeds. It results from deposition of amyloid β into cerebral vessels and frequently accompanies plaques.\n**D. Neuronal and synaptic loss.** These different pathologic processes converge on damage to neurons and synapses in the hippocampus and other regions.\n\nTrap: It is tempting to choose the tangles, because tau is linked to cognition more strongly than amyloid. Tangles still contribute to the dementia through the loss of neurons and synapses, which is its direct cause.\n\nReference · Hazzard 8e, Ch. 59, pp. 898, 909.",
     "ref": "Hazzard 8e, Ch. 59, p. 898",
     "images": [],
     "topic": 6,
@@ -796939,7 +796939,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neurofibrillary tangle formation.** Tangles may predominate in some patients and plaques in others. Their relative burden is variable."
+          "body": ". Neurofibrillary tangle formation.** Tangles are the lesion found inside neurons. Plaques dominate in some patients and tangles in others, so tangles are not the constant change."
         }
       ],
       [
@@ -796982,7 +796982,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amyloid plaque deposition is a hallmark of the disease, but its predominance varies between patients and it is not the constant feature.\n\nReference · Hazzard 8e, Ch. 59, p. 898."
+        "text": "\nTrap: It is tempting to choose the tangles, because tau is linked to cognition more strongly than amyloid. Tangles still contribute to the dementia through the loss of neurons and synapses, which is its direct cause.\n\nReference · Hazzard 8e, Ch. 59, pp. 898, 909."
       }
     ],
     "examForm": "fact",
@@ -797012,7 +797012,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Report cerebral amyloid angiopathy separately. The Alzheimer neuropathology score counts plaques and tangles without including vascular amyloid.**\n\n**A. Cerebral amyloid angiopathy.** It frequently accompanies parenchymal plaques but is not part of the score, so the neuropathologist comments on it separately.\n**B. Amyloid β plaques.** The distribution of amyloid deposits contributes to the score through the Thal criteria.\n**C. Neurofibrillary tangles.** The modified Braak stage reflects how widely neurofibrillary tangles have spread through the brain.\n**D. Neuritic plaques.** These plaques contribute through the modified Consortium to Establish a Registry for Alzheimer Disease score.\n\nTrap: Neuritic plaques are a subset of amyloid plaques. They still receive their own rating within the composite.\n\nReference · Hazzard 8e, Ch. 59, pp. 898-899.",
+    "explanation": "**The autopsy score of Alzheimer disease has three letters: A for amyloid plaques, B for tangles and C for neuritic plaques. Cerebral amyloid angiopathy is not part of it and is reported separately.**\n\n**A. Cerebral amyloid angiopathy.** It frequently accompanies parenchymal plaques but is not part of the score, so the neuropathologist comments on it separately.\n**B. Amyloid β plaques.** Amyloid plaques are the A of the score. The distribution of amyloid deposits contributes to the score through the Thal criteria.\n**C. Neurofibrillary tangles.** Tangles are the B of the score, for Braak. The modified Braak stage reflects how widely neurofibrillary tangles have spread through the brain.\n**D. Neuritic plaques.** Neuritic plaques are the C of the score. The letter stands for the Consortium to Establish a Registry for Alzheimer Disease (CERAD), whose modified score grades them.\n\nTrap: Neuritic plaques are a subset of amyloid plaques. They still receive their own rating within the composite.\n\nReference · Hazzard 8e, Ch. 59, pp. 898-899.",
     "ref": "Hazzard 8e, Ch. 59, pp. 898-899",
     "images": [],
     "topic": 6,
@@ -797038,27 +797038,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amyloid β plaques.** The distribution of amyloid deposits contributes to the score through the Thal criteria."
+          "body": ". Amyloid β plaques.** Amyloid plaques are the A of the score. The distribution of amyloid deposits contributes to the score through the Thal criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neurofibrillary tangles.** The modified Braak stage reflects how widely neurofibrillary tangles have spread through the brain."
+          "body": ". Neurofibrillary tangles.** Tangles are the B of the score, for Braak. The modified Braak stage reflects how widely neurofibrillary tangles have spread through the brain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neuritic plaques.** These plaques contribute through the modified Consortium to Establish a Registry for Alzheimer Disease score."
+          "body": ". Neuritic plaques.** Neuritic plaques are the C of the score. The letter stands for the Consortium to Establish a Registry for Alzheimer Disease (CERAD), whose modified score grades them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Report cerebral amyloid angiopathy separately. The Alzheimer neuropathology score counts plaques and tangles without including vascular amyloid.**\n"
+        "text": "**The autopsy score of Alzheimer disease has three letters: A for amyloid plaques, B for tangles and C for neuritic plaques. Cerebral amyloid angiopathy is not part of it and is reported separately.**\n"
       },
       {
         "options": [
@@ -797772,7 +797772,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Neurogranin in CSF is a marker of synaptic function and damage in Alzheimer disease.**\n\n**A. Neurofilament light.** This reflects neuronal and axonal injury and provides information about white matter integrity.\n**B. Total tau.** This tracks neurodegeneration and may help assess progression, but is not specific to Alzheimer disease.\n**C. S-100 protein.** This protein is grouped with inflammatory markers such as cytokines and chemokines.\n**D. Neurogranin.** The relevant process is damage to the connections through which neurons communicate.\n\nTrap: Total tau is a core disease biomarker. The question asks which marker identifies the particular structure being injured.\n\nReference · Hazzard 8e, Ch. 59, pp. 909–910.",
+    "explanation": "**Neurogranin in CSF is a marker of synaptic function and damage in Alzheimer disease.**\n\n**A. Neurofilament light.** This reflects neuronal and axonal injury and provides information about white matter integrity.\n**B. Total tau.** This tracks neurodegeneration and may help assess progression, but is not specific to Alzheimer disease.\n**C. S-100 protein.** This protein is grouped with inflammatory markers such as cytokines and chemokines.\n**D. Neurogranin.** The relevant process is damage to the connections through which neurons communicate.\n\nTrap: It is tempting to choose total tau because it rises in Alzheimer disease. It also rises in other causes of neurodegeneration, and it does not point to the synapse as neurogranin does.\n\nReference · Hazzard 8e, Ch. 59, pp. 909–910; Harrison 22e, p. 3477.",
     "ref": "Hazzard 8e, Ch. 59, pp. 909–910",
     "images": [],
     "topic": 6,
@@ -797841,7 +797841,7 @@
         ]
       },
       {
-        "text": "\nTrap: Total tau is a core disease biomarker. The question asks which marker identifies the particular structure being injured.\n\nReference · Hazzard 8e, Ch. 59, pp. 909–910."
+        "text": "\nTrap: It is tempting to choose total tau because it rises in Alzheimer disease. It also rises in other causes of neurodegeneration, and it does not point to the synapse as neurogranin does.\n\nReference · Hazzard 8e, Ch. 59, pp. 909–910; Harrison 22e, p. 3477."
       }
     ],
     "examForm": "fact",
@@ -797871,7 +797871,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Plasma neurofilament light marks neurodegeneration of many causes, so a raised level does not point specifically to Alzheimer disease.**\n\n**A. Neurofilament light.** It increases with cognitive impairment from Alzheimer disease, Parkinson disease, frontotemporal dementia and cerebral vascular disease.\n**B. Phosphorylated tau 217.** This tau form changes early in Alzheimer disease and tracks amyloid pathology.\n**C. Phosphorylated tau 231.** Higher concentrations correlate with amyloid-positive scans and with Alzheimer pathology found at autopsy.\n**D. Amyloid-beta 42.** The plasma ratio of this peptide to the shorter amyloid form falls in Alzheimer disease.\n\nTrap: Phosphorylated tau 217 predicts amyloid positivity. That is different from detecting neuronal injury shared across several diseases.\n\nReference · Hazzard 8e, Ch. 59, pp. 909–910; Harrison 22e, pp. 3477, 3889.",
+    "explanation": "**Plasma neurofilament light marks neurodegeneration of many causes, so a raised level does not point specifically to Alzheimer disease.**\n\n**A. Neurofilament light.** It increases with cognitive impairment from Alzheimer disease, Parkinson disease, frontotemporal dementia and cerebral vascular disease.\n**B. Phosphorylated tau 217.** Phosphorylated tau 217 changes early in Alzheimer disease and shows accurately whether amyloid is present. A rise therefore points to Alzheimer pathology and not to neurodegeneration in general.\n**C. Phosphorylated tau 231.** A rise in phosphorylated tau 231 goes with amyloid-positive scans and with Alzheimer pathology found at autopsy. Like phosphorylated tau 217, it would answer a question about a blood marker of Alzheimer disease, not about one shared with other diseases.\n**D. Amyloid-beta 42.** The change in Alzheimer disease goes the other way: the plasma ratio of amyloid-beta 42 to amyloid-beta 40 falls. A low ratio is a sign of amyloid in the brain, not of injured neurons.\n\nTrap: Phosphorylated tau 217 predicts amyloid positivity. That is different from detecting neuronal injury shared across several diseases.\n\nReference · Hazzard 8e, Ch. 59, pp. 908–910; Harrison 22e, pp. 3477, 3889.",
     "ref": "Hazzard 8e, Ch. 59, pp. 909–910; Harrison 22e, pp. 3477, 3889",
     "images": [],
     "topic": 6,
@@ -797897,21 +797897,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Phosphorylated tau 217.** This tau form changes early in Alzheimer disease and tracks amyloid pathology."
+          "body": ". Phosphorylated tau 217.** Phosphorylated tau 217 changes early in Alzheimer disease and shows accurately whether amyloid is present. A rise therefore points to Alzheimer pathology and not to neurodegeneration in general."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Phosphorylated tau 231.** Higher concentrations correlate with amyloid-positive scans and with Alzheimer pathology found at autopsy."
+          "body": ". Phosphorylated tau 231.** A rise in phosphorylated tau 231 goes with amyloid-positive scans and with Alzheimer pathology found at autopsy. Like phosphorylated tau 217, it would answer a question about a blood marker of Alzheimer disease, not about one shared with other diseases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Amyloid-beta 42.** The plasma ratio of this peptide to the shorter amyloid form falls in Alzheimer disease."
+          "body": ". Amyloid-beta 42.** The change in Alzheimer disease goes the other way: the plasma ratio of amyloid-beta 42 to amyloid-beta 40 falls. A low ratio is a sign of amyloid in the brain, not of injured neurons."
         }
       ]
     ],
@@ -797940,7 +797940,7 @@
         ]
       },
       {
-        "text": "\nTrap: Phosphorylated tau 217 predicts amyloid positivity. That is different from detecting neuronal injury shared across several diseases.\n\nReference · Hazzard 8e, Ch. 59, pp. 909–910; Harrison 22e, pp. 3477, 3889."
+        "text": "\nTrap: Phosphorylated tau 217 predicts amyloid positivity. That is different from detecting neuronal injury shared across several diseases.\n\nReference · Hazzard 8e, Ch. 59, pp. 908–910; Harrison 22e, pp. 3477, 3889."
       }
     ],
     "examForm": "fact",
@@ -822284,7 +822284,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Dense-core plaques in Alzheimer disease are surrounded by dystrophic neurites and activated glia, which diffuse plaques lack.**\n\n**A. Neurofibrillary tangles.** Tangles are a separate hallmark of the disease, found exclusively in the cytoplasm of neurons and not around plaques.\n**B. Dystrophic neurites.** Damaged dendrites and axons form the neuritic rim around the compact amyloid deposit.\n**C. Prefibrillary amyloid β.** This describes the state of the deposited protein rather than the damaged nerve processes surrounding it.\n**D. Amyloid-laden vessels.** Amyloid in vessel walls is cerebral amyloid angiopathy, which often accompanies plaques but is a different lesion.\n\nTrap: Neurofibrillary tangles form inside neurons, whereas the plaque core is an extracellular deposit.\n\nReference · Hazzard 8e, Ch. 59, p. 898.",
+    "explanation": "**Dense-core plaques in Alzheimer disease are surrounded by dystrophic neurites and activated glia, which diffuse plaques lack.**\n\n**A. Neurofibrillary tangles.** Tangles are a separate hallmark of the disease, found exclusively in the cytoplasm of neurons and not around plaques.\n**B. Dystrophic neurites.** Damaged dendrites and axons form the neuritic rim around the compact amyloid deposit.\n**C. Prefibrillary amyloid β.** Prefibrillary amyloid β is likely what the diffuse plaque itself is made of, and no damaged nerve processes surround it. The dense core of the neuritic plaque is fibrillar amyloid β.\n**D. Amyloid-laden vessels.** Amyloid in vessel walls is cerebral amyloid angiopathy, which often accompanies plaques but is a different lesion.\n\nTrap: It is tempting to join the two hallmarks of Alzheimer disease and picture tangles around the plaque. Tangles lie inside the neuron, whereas damaged dendrites and axons surround the dense core.\n\nReference · Hazzard 8e, Ch. 59, p. 898.",
     "ref": "Hazzard 8e, Ch. 59, p. 898",
     "images": [],
     "topic": 6,
@@ -822317,7 +822317,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prefibrillary amyloid β.** This describes the state of the deposited protein rather than the damaged nerve processes surrounding it."
+          "body": ". Prefibrillary amyloid β.** Prefibrillary amyloid β is likely what the diffuse plaque itself is made of, and no damaged nerve processes surround it. The dense core of the neuritic plaque is fibrillar amyloid β."
         }
       ],
       [
@@ -822353,7 +822353,7 @@
         ]
       },
       {
-        "text": "\nTrap: Neurofibrillary tangles form inside neurons, whereas the plaque core is an extracellular deposit.\n\nReference · Hazzard 8e, Ch. 59, p. 898."
+        "text": "\nTrap: It is tempting to join the two hallmarks of Alzheimer disease and picture tangles around the plaque. Tangles lie inside the neuron, whereas damaged dendrites and axons surround the dense core.\n\nReference · Hazzard 8e, Ch. 59, p. 898."
       }
     ],
     "examForm": "fact"
@@ -823772,7 +823772,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The amyloid precursor protein gene lies on chromosome 21. An extra copy helps explain early Alzheimer disease in Down syndrome.**\n\n**A. Presenilin 1.** This gene accounts for most familial Alzheimer mutations but does not provide the link with trisomy.\n**B. Apolipoprotein E.** Apolipoprotein E influences susceptibility to late-onset disease rather than explaining the extra gene copy here.\n**C. Amyloid precursor protein.** Early Alzheimer disease in partial trisomy can depend on whether the duplicated segment includes this gene.\n**D. Microtubule-associated protein tau.** A mutation in this gene can cause inherited frontotemporal dementia with parkinsonism.\n\nTrap: Presenilin 1 mutations commonly cause familial Alzheimer disease, but age alone does not outweigh the extra chromosome in Down syndrome.\n\nReference · Hazzard 8e, Ch. 59, pp. 897–898, 900, and Ch. 63, p. 990.",
+    "explanation": "**The amyloid precursor protein gene lies on chromosome 21. An extra copy helps explain early Alzheimer disease in Down syndrome.**\n\n**A. Presenilin 1.** The presenilin 1 gene lies on chromosome 14, so trisomy 21 adds no copy of it. Presenilin 1 would be the first suspect at 52 in a man without Down syndrome whose relatives fell ill in their late 40s or early 50s, because it accounts for 78% of the known familial mutations.\n**B. Apolipoprotein E.** The apolipoprotein E gene lies on chromosome 19, so he has no extra copy of it. Its ε4 allele raises the risk of late-onset disease, after age 65.\n**C. Amyloid precursor protein.** With trisomy 21 he carries a third copy of this gene, the source of the amyloid beta in the plaques. In partial trisomy 21, Alzheimer disease developed only when the extra segment reached this gene.\n**D. Microtubule-associated protein tau.** A tau gene mutation causes a familial frontotemporal dementia with parkinsonism. A tau mutation would fit early behavior change with parkinsonism in several relatives, whereas he has worsening memory and Down syndrome.\n\nTrap: It is tempting to choose presenilin 1, because dementia at 52 suggests a familial mutation. In Down syndrome the extra chromosome 21 already explains the early onset, and it carries the amyloid precursor protein gene, not presenilin 1.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 897–900, 908, and Ch. 63, p. 990.",
     "ref": "Hazzard 8e, Ch. 59, pp. 897–898, 900, and Ch. 63, p. 990",
     "images": [],
     "topic": 6,
@@ -823794,28 +823794,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Presenilin 1.** This gene accounts for most familial Alzheimer mutations but does not provide the link with trisomy."
+          "body": ". Presenilin 1.** The presenilin 1 gene lies on chromosome 14, so trisomy 21 adds no copy of it. Presenilin 1 would be the first suspect at 52 in a man without Down syndrome whose relatives fell ill in their late 40s or early 50s, because it accounts for 78% of the known familial mutations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Apolipoprotein E.** Apolipoprotein E influences susceptibility to late-onset disease rather than explaining the extra gene copy here."
+          "body": ". Apolipoprotein E.** The apolipoprotein E gene lies on chromosome 19, so he has no extra copy of it. Its ε4 allele raises the risk of late-onset disease, after age 65."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Amyloid precursor protein.** Early Alzheimer disease in partial trisomy can depend on whether the duplicated segment includes this gene."
+          "body": ". Amyloid precursor protein.** With trisomy 21 he carries a third copy of this gene, the source of the amyloid beta in the plaques. In partial trisomy 21, Alzheimer disease developed only when the extra segment reached this gene."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Microtubule-associated protein tau.** A mutation in this gene can cause inherited frontotemporal dementia with parkinsonism."
+          "body": ". Microtubule-associated protein tau.** A tau gene mutation causes a familial frontotemporal dementia with parkinsonism. A tau mutation would fit early behavior change with parkinsonism in several relatives, whereas he has worsening memory and Down syndrome."
         }
       ]
     ],
@@ -823844,7 +823844,7 @@
         ]
       },
       {
-        "text": "\nTrap: Presenilin 1 mutations commonly cause familial Alzheimer disease, but age alone does not outweigh the extra chromosome in Down syndrome.\n\nReference · Hazzard 8e, Ch. 59, pp. 897–898, 900, and Ch. 63, p. 990."
+        "text": "\nTrap: It is tempting to choose presenilin 1, because dementia at 52 suggests a familial mutation. In Down syndrome the extra chromosome 21 already explains the early onset, and it carries the amyloid precursor protein gene, not presenilin 1.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 897–900, 908, and Ch. 63, p. 990."
       }
     ],
     "he": {
