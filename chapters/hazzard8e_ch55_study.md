@@ -188,7 +188,7 @@ An ankle-foot orthosis (AFO) prevents foot drop when the muscles that lift the f
 
 ## After a stroke: the first days to six months
 
-Stroke rehabilitation can start as early as **24 to 48 hours** poststroke once medically stable. The first aims are a return to earlier mobility and self-care, emotional support for the patient and the family, prevention of pressure ulcers and deep vein thrombosis, and as little spasticity as possible.
+Stroke rehabilitation can start as early as **24 to 48 hours** poststroke once medically stable. Intensive walking in the first 24 hours is avoided, because it can worsen the outcome<span class="study-source-link"> (AHA/ASA, 2026)</span>. The first aims are a return to earlier mobility and self-care, emotional support for the patient and the family, prevention of pressure ulcers and deep vein thrombosis, and as little spasticity as possible.
 
 Organized interdisciplinary inpatient rehabilitation, or care in a stroke unit, improves the outcome and lowers the odds of death.
 
@@ -203,7 +203,7 @@ Organized interdisciplinary inpatient rehabilitation, or care in a stroke unit, 
 
 Functional recovery is the return of tasks, often through learned compensating movements, and training should be task-specific: in a trial it gave a shorter stay than the Bobath approach. A hemiplegic gait costs 50% to 67% more energy than normal walking at the same speed.
 
-In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. In a Cochrane review it improved arm function more than conventional treatment. At 6 months the difference was no longer significant.
+In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. In a Cochrane review it improved arm function more than conventional treatment. At 6 months the difference was no longer significant. Constraint therapy is considered for a patient who can extend the wrist by 20° and the fingers by 10°<span class="study-source-link"> (NICE, 2023)</span>.
 
 Treadmill training, with or without body-weight support, helps most those who can already walk.
 
@@ -220,6 +220,8 @@ For a subluxed shoulder a sling or another positioning device is reasonable<span
 <figure><img src="hams8e_ch15_figure-15-6_d4e40339.webp" alt="Figure 15.6"><figcaption>GivMohr supportive sling for hemiplegic shoulder subluxation without internal-rotation contracture (Ham's 8e, Fig. 15.6, p. 145)</figcaption></figure>
 
 Taping, a suprascapular nerve block, a steroid injection, or botulinum toxin in a spastic shoulder can be added<span class="study-source-link"> (AHA/ASA, 2026)</span>. Avoid overhead pulley exercises, which can harm the shoulder<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+
+When someone else moves the weak arm, stop at 90°, unless the shoulder blade turns upward and the upper arm turns outward<span class="study-source-link"> (Canadian Stroke Best Practice, 2025)</span>.
 
 ### Spasticity and the Brunnstrom stages
 
@@ -308,7 +310,7 @@ The nerve gives the level: III in the midbrain, VI (abducens) and VII in the low
 
 ### Aphasia, apraxia and neglect
 
-Communication disorders including **aphasia** affect one-third of stroke survivors. Prognosis is worse with older age or delayed treatment.
+Communication disorders including **aphasia** affect one-third of stroke survivors. Prognosis is worse with older age or delayed treatment. Besides speech therapy, train the family in supported communication<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 Language is left-dominant in 97% of adults (99% right-handers, 70% left-handers). Right-hemisphere stroke causes aphasia in 30% of left-handers and 5% of right-handers.
 
@@ -368,6 +370,8 @@ In the early stages after a hip replacement by the traditional posterolateral ap
 
 After arthroplasty for a hip fracture, Ham's keeps these precautions for 4–6 weeks. For rotation it forbids only turning the leg inward<span class="study-source-link"> (Ham's 8e, p. 141)</span>.
 
+> Current practice (not the book): Exam: after a posterior hip replacement, sitting with the legs crossed is forbidden. Now: after a hip replacement for osteoarthritis, the evidence does not support such precautions as a routine. <span class="study-source-link">— Korfitsen et al., Acta Orthopaedica, 2023</span>
+
 <div hidden data-study-aid="Posterolateral hip precautions" data-reader-metadata="study-aid"></div>
 
 After a total knee replacement the work is control of pain and swelling, range of motion, and strengthening. Unlike the hip, the knee demands hard work to gain and keep range of motion in the first few months.
@@ -393,7 +397,7 @@ Before the prosthesis the patient trains for strength and endurance. A patient w
 
 Exercise is the cornerstone of rehabilitation. Weakness is usually part disease and part deconditioning from inactivity, and the deconditioning part is reversible.
 
-Heart failure and diabetes should be stable and optimally treated first, and the first sessions supervised. Check vital signs, and glucose in a patient with diabetes, before and after exercise. As insulin resistance improves, a patient with diabetes may need less medication.
+Heart failure and diabetes should be stable and optimally treated first, and the first sessions supervised. Check vital signs, and glucose in a patient with diabetes, before and after exercise. As insulin resistance improves, a patient with diabetes may need less medication. A patient on insulin, or on a drug that releases insulin such as a sulfonylurea, may need carbohydrate first when the glucose is below 90 mg/dL<span class="study-source-link"> (ADA, 2027)</span>.
 
 Minor muscle soreness is expected. Ask a patient who starts or steps up a program how he feels 24 hours later: severe muscle soreness and general fatigue mean that the load was too much. Allow older adults longer recovery within and between sessions.
 
@@ -419,6 +423,8 @@ Minor muscle soreness is expected. Ask a patient who starts or steps up a progra
 | **Sarcopenia and deconditioning** | Resistance at 60% to 80% of one-repetition maximum (1RM), two to three times a week. Some add low-intensity, high-velocity training at least once a week, against the loss of power. | More muscle mass and strength. Sarcopenia from aging may not be reversible, but the other causes of decline improve with exercise. |
 
 > Current practice (not the book): Exam: a walking program for claudication needs at least 6 months. Now: 12 weeks of supervised sessions, 30 to 45 minutes each, at least three times a week. <span class="study-source-link">— Harrison 22e, p. 2174, 2025</span>
+
+> Current practice (not the book): Exam: exercise training in stable heart failure improves quality of life and lowers mortality. Now: trials show no evidence of fewer deaths. Hospital admissions probably fall, and quality of life may improve. <span class="study-source-link">— Cochrane review, 2024</span>
 
 In heart failure, training widens the vessels of working muscle, lowers sympathetic activity, and raises peak cardiac output, heart rate and stroke volume.
 
@@ -491,10 +497,10 @@ Consider an older woman with knee osteoarthritis and a hip fracture living alone
 | Inpatient rehabilitation for other reasons | The leg may not bear weight, unless the patient or proxy chooses community care.<br>There is no support at home. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> · <span class="exam-chip">2025, 2022</span> |
 | Which cane for whom | A straight cane helps balance and unloads a weak or painful leg. It goes in the opposite hand.<br>A four-point cane takes more weight. It suits hemiparesis after a stroke. | <span class="study-source-link"><a href="?chapter=55#p827">p. 827</a>, <a href="?chapter=55#p828">p. 828</a></span> · <span class="exam-chip">2026, 2022, 2020</span> |
 | Which walker for whom | Pick-up walker: no weight bearing, or before a prosthesis.<br>Two-wheeled walker: Parkinson disease.<br>Rollator: breathlessness from heart or lung disease. | <span class="study-source-link"><a href="?chapter=55#p828">p. 828</a></span> · <span class="exam-chip">2025, 2024, 2023</span> |
-| After a posterolateral hip replacement | At first, patients may need to avoid bending the hip beyond 90°, crossing the legs, and rolling them in or out.<br>A raised toilet seat helps during the first months. | <span class="study-source-link"><a href="?chapter=55#p832">p. 832</a></span> · <span class="exam-chip">2024</span> |
+| After a posterolateral hip replacement | At first, patients may need to avoid bending the hip beyond 90°, crossing the legs, and rolling them in or out. Now not routine after replacement for osteoarthritis.<br>A raised toilet seat helps during the first months. | <span class="study-source-link"><a href="?chapter=55#p832">p. 832</a></span> · <span class="exam-chip">2024</span> |
 | Mobilization after hip surgery | Start on the day of surgery if possible, and by day 1 after it at the latest.<br>How much weight the leg can take depends on how stable the fracture is.<br>If possible, allow weight bearing as tolerated. | <span class="study-source-link"><a href="?chapter=55#p832">p. 832</a>, <a href="?chapter=53#p797">Ch. 53, p. 797</a></span> · <span class="exam-chip">2023</span> |
 | Five timed chair rises | They test the leg strength needed for walking and stairs. Gait speed tests dynamic balance. | <span class="study-source-link"><a href="?chapter=55#p820">p. 820</a></span> · <span class="exam-chip">2026</span> |
-| Cardiac rehabilitation in heart failure | Start after at least 3 to 4 weeks of stable fluid status.<br>Quality of life can improve as early as 2 months.<br>Deaths and admissions together fall by 28%, and deaths by 29%. | <span class="study-source-link"><a href="?chapter=55#p830">p. 830</a></span> · <span class="exam-chip">2023</span> |
+| Cardiac rehabilitation in heart failure | Start after at least 3 to 4 weeks of stable fluid status.<br>Quality of life can improve as early as 2 months.<br>Deaths and admissions together fall by 28%, and deaths by 29%. Now no evidence of fewer deaths. | <span class="study-source-link"><a href="?chapter=55#p830">p. 830</a></span> · <span class="exam-chip">2023</span> |
 | Silent aspiration after a stroke | Aspiration may be silent in up to a third of patients with dysphagia. | <span class="study-source-link"><a href="?chapter=55#p831">p. 831</a></span> · <span class="exam-chip">2020</span> |
 | Hemiplegic shoulder pain | It affects 34% to 84% of patients after stroke.<br>There is some evidence that electrical stimulation eases it for up to 6 months. | <span class="study-source-link"><a href="?chapter=55#p831">p. 831</a></span> · <span class="exam-chip">2020</span> |
 | Walking again after a stroke | Cannot walk at first, but sits and moves the leg within 72 hours: 98% walk alone within 6 months.<br>Can neither sit for 30 seconds nor move the leg: 27%. | <span class="study-source-link">Stroke Rehabilitation Clinician Handbook (2020)</span> |
