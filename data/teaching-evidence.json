@@ -415381,12 +415381,6 @@
       "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
       "sha256": "50ffc0ee64a30ecd3eae2ba3785ab5f9629a26e98795295765e68f3da840fa60"
     },
-    "study/55s/row/a5878276f801690dfdac@a5878276f801690dfdac6b3198ef2b5ba811c2d433cdc2559b114836d6662334": {
-      "source": "Harrison 22e",
-      "locator": "p. 201",
-      "firstSix": "Aphasias caused by stroke start suddenly",
-      "sha256": "e51164394fcbba0b9f78f31b10a6417a59e88adfaaf2800fe63f5a4a853b7641"
-    },
     "study/55s/sentence/453e61dbfa0460c13dc4@453e61dbfa0460c13dc4456d166c31e39a20bede5c3d2cb677f6cc237ad7bb28": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 13",
@@ -415481,12 +415475,6 @@
       "firstSix": "Specific impairments resulting from brainstem syndromes",
       "sha256": "47bf69d08330510f707b873e8f49801e199f13e3d52daf1fadd2c937d5ff18eb"
     },
-    "study/55s/row/6a126b57c6a6650bebc6@6a126b57c6a6650bebc6731ce8312ba886200210cecf1bd414cc5b380694d2de": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
-    },
     "study/55s/sentence/e1b2a1e5cf52a903a801@e1b2a1e5cf52a903a8015d6d31e8dbe806f0cf7d98ff9899f2f35350a3131cc0": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 12",
@@ -415542,12 +415530,6 @@
       "locator": "p. 830",
       "firstSix": "Peripheral Arterial Disease Studies have demonstrated",
       "sha256": "bb9fe2cc5882963166624316c15ea4091b6a29db530c26d71417025cc5bddf36"
-    },
-    "study/55s/row/6f10a535e035e98f8ca0@6f10a535e035e98f8ca0fb02d2a77d355033dc6a36d4cd38ee3b0007437c2141": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
     },
     "study/55s/sentence/85fc19550001d528e5b5@85fc19550001d528e5b57b2852be0d2fefba9c85d7a69bfd398aa9d4dfa43fd8": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
@@ -415689,6 +415671,26 @@
       "firstSix": "Flaccid paralysis",
       "sha256": "ee382cdf1a2969807678f573cc4f8dfd8f2a40a5ead53aaa59dbbd8647fa0c26"
     },
+    "study/55s/row/89c8d6b47477fb12295f@89c8d6b47477fb12295f378b9ac017857c67c4a92a74fa2fcc06cca55a5dc795": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/55s/row/d7dc9fd57fb7a730a04e@d7dc9fd57fb7a730a04e67a282f444a2f4f3a980c30a6bfc4d9e94466bcb7a90": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 201",
+          "firstSix": "Aphasias caused by stroke start suddenly",
+          "sha256": "e51164394fcbba0b9f78f31b10a6417a59e88adfaaf2800fe63f5a4a853b7641"
+        }
+      ]
+    },
     "study/55s/sentence/0d8693fa0054200df26c@0d8693fa0054200df26c01142414240a8e45760e493d6814b532f6c6a305ac96": {
       "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
       "locator": "PDF p. 19",
@@ -415720,12 +415722,6 @@
       "locator": "p. 821",
       "firstSix": "The rehabilitation approach might be changed",
       "sha256": "fbba782e32506fffb2c41041af0ab9783f5bea5eac89fa1eb516707d71c26526"
-    },
-    "study/55s/row/88ffb2d4be18a9c28ca3@88ffb2d4be18a9c28ca3bf6d2e0d1f33da0e00951dd9942ecd9c3d5f8935c2f8": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
     },
     "study/55s/sentence/2c6dfdf2089ef4c93bd2@2c6dfdf2089ef4c93bd2f41d7fee8da30b21745ba8d585320571503a58135533": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
@@ -416147,12 +416143,6 @@
       "firstSix": "There is an expectation that minor",
       "sha256": "f320e4d7e9a33631147624ebbfa2847d2035760b2d279730057048b69558afc7"
     },
-    "study/55s/row/e1c958e0fb4e6052ea33@e1c958e0fb4e6052ea33a9edabc08a6a250a4c78ecf398b75fa6693ac7a1c609": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "Good Poor Yes No Yes No",
-      "sha256": "49efe590d5079ca76c5260209062f518d105252d55c3a9897338d2b130bcd954"
-    },
     "study/55s/sentence/d3dd815fc822dc16cc6e@d3dd815fc822dc16cc6efb14787feb91884c8b205c4f1eb4ee24756bfd2e8435": {
       "source": "Harrison 22e",
       "locator": "p. 202",
@@ -416246,6 +416236,26 @@
       "locator": "PDF p. 2",
       "firstSix": "Coordination and movement patterns near normal",
       "sha256": "8aefbff82813fa787139ee34d40dd6c9e0624e769ce8272bebefddc9c7e30992"
+    },
+    "study/55s/row/aec808fc41bd255f1c42@aec808fc41bd255f1c42195c2093003e2b4b754d6224b84f320b6c9d23bcc156": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Good Poor Yes No Yes No",
+          "sha256": "49efe590d5079ca76c5260209062f518d105252d55c3a9897338d2b130bcd954"
+        }
+      ]
+    },
+    "study/55s/row/8f64e6260b88d7ee1ce5@8f64e6260b88d7ee1ce5764132af698654d8e3d4cad55567a692c3ba88d8c651": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
     },
     "study/55s/sentence/f64c995907c34f9e6601@f64c995907c34f9e66015f995d20a5b155463438ef2df0ff01ecb07462554fc0": {
       "source": "Hazzard 8e",
@@ -416931,23 +416941,11 @@
       "firstSix": "The Training Big program is being",
       "sha256": "5997461dc000c669adcefd7b9384c16f95429e845b365d6a6f0d6c17eef810b2"
     },
-    "study/55s/row/7804798d4db9a7d94a05@7804798d4db9a7d94a05470d13220ea3d9bd6b766d52f50476c89fccba8c2846": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
-    },
     "study/55s/sentence/e8c8cd47d9a25ac23694@e8c8cd47d9a25ac236945148a1f8eb86b433d7d0748a18fa0a55e29354448637": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 13",
       "firstSix": "Transcortical Motor Aphasia Transcorical stroke is",
       "sha256": "c7d8d748112d60417538487b290748ac72e7abb35ee38685628e52fa871ffac8"
-    },
-    "study/55s/row/33b74d418d9ee71d4e0a@33b74d418d9ee71d4e0a664d4866837f2ac83e4d2b6071247bc75917e63df1a1": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
     },
     "study/55s/sentence/78de1eff4ba23799fffc@78de1eff4ba23799fffc5121921b567e408d08de45d1dd2b6fc15d32a6e97134": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
@@ -417066,12 +417064,6 @@
       "locator": "PDF p. 17",
       "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
       "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
-    },
-    "study/55s/row/c40ca80298241a6439e7@c40ca80298241a6439e78e927317554a5c3451e660f731da4062f08bb1905bd5": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
     },
     "study/55s/sentence/0b67e0a211cd991461da@0b67e0a211cd991461dae54b393fa6dd8b01fa28bac776b563b5ef7c4ef309cd": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
