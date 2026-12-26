@@ -487796,12 +487796,6 @@
         }
       ]
     },
-    "study/69s/row/9c4da7b1ca4145b94cd8@9bc8be5ff05575638e6e7ed907c6e15746aa71b6d9a305d556169089f304ead3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "In a study of nasal cannula",
-      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
-    },
     "study/69s/row/df932004f356bf63138f@d146974e7aaa536254414b158c758959864ced2da834eff7597a9b912a21bea2": {
       "source": "Hazzard 8e",
       "locator": "p. 1074",
@@ -487828,20 +487822,6 @@
       "firstSix": "In this randomised feasibility study we",
       "sha256": "ab7decebe398cf9b86b8cfca51ecd709b0574bcb7cfee6e5fca7fd7738dc33d1"
     },
-    "study/69s/row/d1fc2375430efe50512e@77a29838d050d1cca624f33afcf7f957b3200c6618dd7d9a23164927da38dca5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1256",
-      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
-      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1074",
-          "firstSix": "In patients with COPD and hypoxia",
-          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
-        }
-      ]
-    },
     "study/69s/sentence/245ae7c2cab00aab31f9@245ae7c2cab00aab31f9eb0ad45d1562952c7d558a10163ca0d6013f2c229e74": {
       "source": "Hazzard 8e",
       "locator": "p. 1075",
@@ -487862,26 +487842,6 @@
       "firstSix": "Anxiety disappointment financial stressors and questions",
       "sha256": "142f614e66ac4f0f19961bea13af0b60db5c3df3068997e7ee1cfe165316b96a"
     },
-    "study/69s/sentence/a2f988e8bfef3d6d0edf@a2f988e8bfef3d6d0edf9d86a451b94241f53e314c569ab9a117fe1ce41ec449": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1075",
-      "firstSix": "In the case of opioids patients",
-      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1264",
-          "firstSix": "The latter can be anticipated and",
-          "sha256": "d75c81c6413e4a42de62597dcb73c20000a34d4cdfd44e0de80a6ea87e6c830b"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 82",
-          "firstSix": "Whenever opioids and other medications known",
-          "sha256": "e5fdfcfc20d9f0320a958751ec919b33163839d2915eeb559fbe7a909e585819"
-        }
-      ]
-    },
     "study/69s/sentence/2504badf300c03cc2292@2504badf300c03cc22928fe4a0231b1c5305dc66e3c9ee5918b22cbe3855c771": {
       "source": "Hazzard 8e",
       "locator": "p. 1073",
@@ -487901,12 +487861,6 @@
           "sha256": "5d08af9236f1bd4a4ed414ad49c99c33d9075596c786e5b33973f1d3823705c1"
         }
       ]
-    },
-    "study/69s/row/d1fc2375430efe50512e@8f687c9f65cdfa794cb9f13e3565593e56e6372ecd7f35ec6c979a62f7c551f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1256",
-      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
-      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
     },
     "study/69s/row/0001955de3946fbbc635@68ce975f6d6869b218963f80a3b85784f3fda39ccb4eacc05db89137b268e443": {
       "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
@@ -487961,26 +487915,6 @@
       "locator": "p. 1073",
       "firstSix": "Dyspnea in turn serves as a",
       "sha256": "f906227f161d30bd8cd88d860ae3acdaccaa5aec28f6a639a23781e9a6aa96fe"
-    },
-    "study/69s/row/d1fc2375430efe50512e@d41c3b5a14719feacdba0e436eca23ae3c2ef992eaa338c87cd1bfaeaa21e8dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1256",
-      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
-      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1074",
-          "firstSix": "In patients with COPD and hypoxia",
-          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1256",
-          "firstSix": "LTOT worn more than 16 hours",
-          "sha256": "c1417f6af111b695530dc325b878810450c58df6cc4009b13aa2c43228055010"
-        }
-      ]
     },
     "study/69s/row/50c9cee6cab36d18b5e3@c0d06c93b3068fb3d52fd11b9efad9f6b2a069b5c9591970bf7f3c1879cd8b30": {
       "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
@@ -488137,40 +488071,6 @@
           "locator": "PDF p. 2",
           "firstSix": "47ד",
           "sha256": "e14cd42abceb36b24aa43c8ff43c4c804f9389ea162e0f84af6bd759590ed1ec"
-        }
-      ]
-    },
-    "study/69s/sentence/6dbf6eec3b19fdf5d9f1@6dbf6eec3b19fdf5d9f1deda9f1fe61f014087c1067e65fc5ccbb2a427880a48": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "טיפול תוך ורידי ב FUSID IV",
-      "sha256": "efb861df4cef8a6e346e791793e1b371a0abf8e5e00161696f0647d2764d3423",
-      "also": [
-        {
-          "source": "subspecialty/2021_key.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "46ב",
-          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
-        }
-      ]
-    },
-    "study/69s/sentence/41f9ef0716c67b35c492@41f9ef0716c67b35c4922ae04511e5eb9bc503ff80d8c324ea83428bdce4f12d": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "מעקב יומי של תפקודי כליה ואלקטרוליטים",
-      "sha256": "2cdc7079a20d3d21b3410c30be9f24f33d71ae9a4b1091128d327ca59596423c",
-      "also": [
-        {
-          "source": "subspecialty/2021_paper.pdf",
-          "locator": "PDF p. 19",
-          "firstSix": "סירבה דיאליזה ומבקשת לקבל טיפול פליאטיבי",
-          "sha256": "637ebdbd2b3e74677763a710869923dfc765a86555704879ce99c7c47ffc5ce4"
-        },
-        {
-          "source": "subspecialty/2021_key.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "46ב",
-          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
         }
       ]
     },
@@ -488457,20 +488357,6 @@
       "locator": "p. 1074",
       "firstSix": "Likewise in a subset of patients",
       "sha256": "eccb8ba4d0c6847f23e96319a47219a70be97d80a38b3e212cdeee24798281b7"
-    },
-    "study/69s/row/d1fc2375430efe50512e@51708c13b54c0595123c29127c002a270a03c0987e3e0fbee60827039e702aa9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1256",
-      "firstSix": "LTOT worn more than 16 hours",
-      "sha256": "c1417f6af111b695530dc325b878810450c58df6cc4009b13aa2c43228055010",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1074",
-          "firstSix": "In patients with COPD and hypoxia",
-          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
-        }
-      ]
     },
     "study/69s/sentence/2a5ffb00aa9ca968e7ba@2a5ffb00aa9ca968e7ba694446a4a6f64d1a5da620029839982e41470046c440": {
       "source": "Hazzard 8e",
@@ -489198,12 +489084,6 @@
         }
       ]
     },
-    "study/69s/row/9c4da7b1ca4145b94cd8@a486325384850fb8f250e0665c6362276206831214b188018c240c2806712a94": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "In a study of nasal cannula",
-      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
-    },
     "study/69s/row/8f9eac9368e71f922320@0b202e16f6a172a9694e1373057e2c46685f561f487b1a0a45e534a19af4b800": {
       "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
       "locator": "section: Guideline Recommendations and Explanations",
@@ -489247,6 +489127,158 @@
           "sha256": "835a459c42fc6a3782d16283048253b782b5e36ae1e6ac112f319acaa7d4e07c"
         }
       ]
+    },
+    "study/69s/sentence/db071a8e4d3bea765425@db071a8e4d3bea765425f0cfe7d21b722240145cfebe0126df11bc1212882619": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Etiology directed treatments such as bronchodilators",
+      "sha256": "ea6247606c0376a5dfec12c77e30d9e4cbaaa232addde321ce3f8ea26af49113",
+      "also": [
+        {
+          "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+          "locator": "section: Guideline Recommendations and Explanations",
+          "firstSix": "For dyspnea related to malignant lymphangitic",
+          "sha256": "b200b69c2a6f7da2392e824ab479b123c0e6d38c59a40934c2d650d8d81cf945"
+        }
+      ]
+    },
+    "study/69s/row/993722a8c13600a1a8a0@9bc8be5ff05575638e6e7ed907c6e15746aa71b6d9a305d556169089f304ead3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+    },
+    "study/69s/row/64a5bbd6e7a7fe02970e@fbc2acdd0d1b1d270921546caad6fe8b45c973ea3e68fce2e62168208adebf6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "LTOT worn more than 16 hours",
+      "sha256": "c1417f6af111b695530dc325b878810450c58df6cc4009b13aa2c43228055010",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+          "sha256": "ab126ec93cae442ec1aee13098aed3aaea3671009967751ae9baf83a25d3fc9f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with COPD and hypoxia",
+          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
+        }
+      ]
+    },
+    "study/69s/sentence/eb69b12a2502dadf9c16@eb69b12a2502dadf9c16168083fdcf7ce76b35f7ae51af09084c7e35ae4e91d0": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "טיפול תוך ורידי ב FUSID IV",
+      "sha256": "efb861df4cef8a6e346e791793e1b371a0abf8e5e00161696f0647d2764d3423",
+      "also": [
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ב",
+          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
+        }
+      ]
+    },
+    "study/69s/sentence/d6a1f0a2042b3eec2761@d6a1f0a2042b3eec27612b588bc209390c9ea5478c960ff7536452cf98bb69c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "In the case of opioids patients",
+      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
+      "also": [
+        {
+          "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+          "locator": "section: Guideline Recommendations and Explanations",
+          "firstSix": "Constipation is common and should be",
+          "sha256": "e79bb958ac348b2c1af5e4681156a4b2e7da90432059381b826b078a415e5b77"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1264",
+          "firstSix": "The latter can be anticipated and",
+          "sha256": "d75c81c6413e4a42de62597dcb73c20000a34d4cdfd44e0de80a6ea87e6c830b"
+        }
+      ]
+    },
+    "study/69s/row/64a5bbd6e7a7fe02970e@8f687c9f65cdfa794cb9f13e3565593e56e6372ecd7f35ec6c979a62f7c551f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
+    },
+    "study/69s/row/64a5bbd6e7a7fe02970e@d41c3b5a14719feacdba0e436eca23ae3c2ef992eaa338c87cd1bfaeaa21e8dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with COPD and hypoxia",
+          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "LTOT worn more than 16 hours",
+          "sha256": "c1417f6af111b695530dc325b878810450c58df6cc4009b13aa2c43228055010"
+        }
+      ]
+    },
+    "study/69s/sentence/6f74f3dc4187756f4161@6f74f3dc4187756f41614750527ddf0defd1e6416607e38de23a0306d194f700": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בת87 אושפזה עקב אי ספיקת לב",
+      "sha256": "756e39f34c082de3c271778e8f498b86b7eff1ccbedb7137c90cf1a91c806b4b",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "סירבה דיאליזה ומבקשת לקבל טיפול פליאטיבי",
+          "sha256": "637ebdbd2b3e74677763a710869923dfc765a86555704879ce99c7c47ffc5ce4"
+        }
+      ]
+    },
+    "study/69s/sentence/53f43b51c51028189830@53f43b51c51028189830f09f5a3b48a7cbc35a5660cb2452d0b3f8350eda108b": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "מעקב יומי של תפקודי כליה ואלקטרוליטים",
+      "sha256": "2cdc7079a20d3d21b3410c30be9f24f33d71ae9a4b1091128d327ca59596423c",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "סירבה דיאליזה ומבקשת לקבל טיפול פליאטיבי",
+          "sha256": "637ebdbd2b3e74677763a710869923dfc765a86555704879ce99c7c47ffc5ce4"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ב",
+          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
+        }
+      ]
+    },
+    "study/69s/sentence/28a7a5e26db6b273eee6@28a7a5e26db6b273eee6b7dc176b812c3c51ff99646a5414f0916f43460d97b3": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Constipation is common and should be",
+      "sha256": "e79bb958ac348b2c1af5e4681156a4b2e7da90432059381b826b078a415e5b77"
+    },
+    "study/69s/sentence/d52ed3fb5e0bf5ca397f@d52ed3fb5e0bf5ca397fca76399b7510b05d6f37bc11b17c56b795f76b1ab316": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "For dyspnea related to malignant lymphangitic",
+      "sha256": "b200b69c2a6f7da2392e824ab479b123c0e6d38c59a40934c2d650d8d81cf945"
+    },
+    "study/69s/row/993722a8c13600a1a8a0@3c3d2945a5f0a474b1ede9c79bac11b07bad2b885841c7ce471ec167a96b401d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
     }
   },
   "corrections": {
@@ -525751,8 +525783,8 @@
       "change": "eb9b0efb34049b7c07c8c9f72c6bc22143add73cc3130874caa9a60d7884e3e6"
     },
     "study/69s": {
-      "issue": "summary2-2612/s69/69s",
-      "change": "a2733b407293678800d2a54d0c2b3d481e88d47d598a68d049fd24dc376e763c"
+      "issue": "t2-2612/s69/69s",
+      "change": "04dc77e4b39b7c08c60ed61f1fb64074806c4002d255c4f3a029457192fd4174"
     },
     "study/6s": {
       "issue": "revision-2612/r12/6s",
