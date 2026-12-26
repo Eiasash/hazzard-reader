@@ -166,19 +166,16 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| About 3 business days | The usual time the Administrator General takes to handle the activation of an enduring power of attorney. |
-| No MMSE cut-off | Dementia with impaired judgment in an active driver requires a *מרב״ד* report, whatever the Mini-Mental State Examination (MMSE) score | 2023 |
-| ≥ 16 years | Minimum age for mandatory *מרב״ד* driving-safety reporting (Traffic §12B) | 2023 |
-| 5 specialties | Guardianship certificate: geriatrics, psychiatry, neurology, family, internal medicine | 2021 |
-| 4 elements | Malpractice proof (preponderance): duty, breach, damage, causation | — |
-| 5 questions | Functional capacity assessment domains (decision- and time-specific) | — |
-| 3 physicians | Approval for First Schedule emergency treatment without consent, unless urgency prevents it (Patient's Rights Law §15(3)) | — |
-| 5 exceptions | Confidentiality exceptions (third-party danger, mandatory reporting, court order) | — |
-| 8 proof sources | Sources establishing standard of care in malpractice claims | — |
-| Continuous oxygen | Respiratory failure that needs oxygen while driving is reported to the Medical Institute for Road Safety. |
-| Activation request | Enduring power of attorney activation requires filing a request and the attorney-in-fact's signature | 2026 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Driving report to the road institute | Dementia with impaired judgment in an active driver, whatever the test score.<br>Respiratory failure that needs oxygen while driving. | <span class="study-source-link">Traffic Ordinance §12B, MoH Circular 6/2023</span> · <span class="exam-chip">2026, 2023</span> |
+| Medical power of attorney | Signed before a doctor, nurse, social worker, psychologist or lawyer.<br>Urgent care: request activation and let the attorney sign.<br>Routine approval: about 3 business days. | <span class="study-source-link">Legal Capacity and Guardianship Law</span> · <span class="exam-chip">2026, 2025</span> |
+| What a decision supporter may do | Helps the person to get and understand information.<br>Never decides or consents instead of the person. | <span class="study-source-link">Legal Capacity and Guardianship Law</span> · <span class="exam-chip">2026</span> |
+| Medical certificate for a guardian | A specialist in geriatrics, psychiatry, neurology, family medicine or internal medicine. | <span class="study-source-link">MoH Circular 6/2023</span> · <span class="exam-chip">2021</span> |
+| Emergency without consent | Major surgery, dialysis or chemotherapy: three physicians approve, unless urgency prevents it. | <span class="study-source-link">Patient's Rights Law §15(3)</span> |
+| Capacity: what to assess | Communicating a choice, giving reasons, reasoning from true facts, appreciating consequences and understanding practical implications. | <span class="study-source-link"><a href="?chapter=26#p365">p. 365</a></span> |
+| When confidentiality gives way | A credible danger to others, a duty to report, and a judge's court order. | <span class="study-source-link"><a href="?chapter=26#p367">p. 367</a></span> |
+| Proving malpractice | Duty, breach, damage and causation, each as more likely than not. | <span class="study-source-link"><a href="?chapter=26#p362">p. 362</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard pp. 361–368</a>; <a href="?chapter=law#law-marvad-6-2023">Israel MoH Circular 6/2023 &amp; Traffic Ordinance §12B</a>; <a href="?chapter=law#law-mr-10-2006">MoH Circular 10/2006 §9.3.1</a>; <a href="?chapter=law#law-urgent-poa">MoH &amp; Administrator General joint letter (7 Aug 2023) &amp; Legal Capacity and Guardianship Law §32יט</a>; <a href="?chapter=law#law-informed-consent">Patient's Rights Law 1996 §15(3)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-b057a2ce63d661c48b469edf,mcq-ecd64ab60c729ac9474151bc,mcq-7425037b62dd263eb00a7790,mcq-892e75ca458f60b67b249129,mcq-2a733ae05cc2358d92d04f65">Asked 6x · 2026, 2025, 2023, 2021</a></p>

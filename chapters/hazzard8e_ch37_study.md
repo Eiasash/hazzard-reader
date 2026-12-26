@@ -226,24 +226,16 @@ In a later, larger trial in men with cardiovascular disease or high risk, testos
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| < 70 years | Screen men with erectile dysfunction (ED) under 70 for occult cardiovascular disease | — |
-| Over 3 drinks a day | Heavy drinking above this amount is linked to ED. |
-| Up to 6 months | How long ED from thyroid disease can take to improve after thyroid function returns to normal. |
-| 30 minutes or less | The longest the ring of a vacuum erection device may stay on. |
-| 45%–90% | How often oral phosphodiesterase-5 (PDE-5) inhibitors work. They are contraindicated with nitrates. Take care with alpha-blockers. |
-| 65%–90% | How often intracavernous injection works. It avoids the interaction of PDE-5 inhibitors with nitrates. About 10% to 15% have mild pain. |
-| 45%–65% | Transurethral alprostadil efficacy | — |
-| 75%–90% | Vacuum erection device erection rate (65%–70% satisfaction) | — |
-| < 1%–16% | Penile prosthesis infection rate (low 5-year failure) | — |
-| ≥ 2 morning samples | Consistently low morning (preferably fasting) testosterone plus symptoms/signs to diagnose hypogonadism | — |
-| < 10.5 nmol/L | European Male Ageing Study (EMAS) total testosterone threshold for incident hypogonadism | — |
-| ≤ 300 ng/dL (≈ ≤ 10.4 nmol/L, calculated) | Hypogonadal trial cutoff (treat ≥ 12 weeks) | — |
-| < 275 ng/dL (≈ < 9.5 nmol/L, calculated) | Testosterone Trials entry total testosterone threshold | — |
-| < 200 ng/dL (≈ < 6.9 nmol/L, calculated) | Slight drop in sexual function on suppression | — |
-| < 100 ng/dL (≈ < 3.5 nmol/L, calculated) | Significant loss of sexual function on suppression | — |
-| Hazard ratio 1.43 | The risk of fracture with testosterone in the TRAVERSE trial. Major cardiovascular events were not more frequent (7.0% and 7.3%). Atrial fibrillation, acute kidney injury, and pulmonary embolism were more frequent. |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Erectile dysfunction (ED) | Under age 70, screen for hidden cardiovascular disease. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a></span> |
+| Oral PDE-5 inhibitors | Sildenafil and its class (PDE-5 inhibitors): never with nitrates. Take care with alpha-blockers.<br>They work in 45% to 90%. | <span class="study-source-link"><a href="?chapter=37#p551">p. 551</a>, <a href="?chapter=37#p552">p. 552</a></span> |
+| Diagnosing hypogonadism | Symptoms or signs, plus consistently low testosterone on at least 2 morning samples.<br>Trial limit: below 275 ng/dL. In the European study: below 10.5 nmol/L. |  |
+| Testosterone and fracture | Hazard ratio 1.43 in the TRAVERSE trial.<br>Major cardiovascular events were not more frequent: 7.0% and 7.3%. |  |
+| When pills cannot be used | Injection into the penis: works in 65% to 90%, with no nitrate interaction.<br>Urethral alprostadil: 45% to 65%.<br>Vacuum device: 75% to 90%. The ring stays on for no more than 30 minutes. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
+| Causes that can be corrected | Over 3 drinks a day is linked to erectile dysfunction.<br>After thyroid function returns to normal, erections can take up to 6 months to improve. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a>, <a href="?chapter=37#p551">p. 551</a></span> |
+| How much testosterone sex needs | Below 200 ng/dL: a slight drop. Below 100 ng/dL: a significant loss. |  |
+| Penile implant infection | From less than 1% to 16%. Failure at 5 years is low. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a>; TRAVERSE trial (Lincoff et al., 2023); <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (Snyder et al., 2024)</a></p>
 
