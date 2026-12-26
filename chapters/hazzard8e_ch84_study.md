@@ -2,7 +2,9 @@
 
 # Aging of the Gastrointestinal System and Selected Lower GI Disorders
 
-The aging gut keeps most of its secretory and absorptive reserve, but colonic motility, gut immunity, drug metabolism and visceral sensation change, so older adults get more constipation, diverticular disease, C. difficile infection, ischemia and lower gastrointestinal (GI) bleeding, and they often present with less pain and tenderness than the disease deserves. The organizing idea of the chapter is that a mild-looking older abdomen does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging".
+The aging gut keeps most of its secretory and absorptive reserve, but colonic motility, gut immunity, drug metabolism and visceral sensation change, so older adults get more constipation, diverticular disease, C. difficile infection, ischemia and lower gastrointestinal (GI) bleeding, and they often present with less pain and tenderness than the disease deserves.
+
+The organizing idea of the chapter is that a mild-looking older abdomen does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging".
 
 ## Aging of the gastrointestinal tract
 
@@ -108,7 +110,9 @@ Do give antibiotics in uncomplicated disease with frailty, comorbidities, immuno
 
 ### Diverticular hemorrhage
 
-Hemorrhage affects 3% to 5% of diverticulosis patients, causing 30% to 40% of significant lower GI bleeds with a confirmed source. Brisk, painless bleeding usually arises in the **right colon** from vasa recta rupture over a dome. Hazzard notes 70% to 80% spontaneous cessation with 22% to 38% rebleeding. Recent series (Harrison 22e) report 90% or higher cessation and rebleeding as low as about 15% over 4 to 5 years.
+Hemorrhage affects 3% to 5% of diverticulosis patients, causing 30% to 40% of significant lower GI bleeds with a confirmed source. Brisk, painless bleeding usually arises in the **right colon** from rupture of the vasa recta where they cross the dome of a diverticulum.
+
+In Hazzard, bleeding stops on its own in 70% to 80% and recurs in 22% to 38%. Recent series (Harrison 22e) report 90% or higher cessation and rebleeding as low as about 15% over 4 to 5 years.
 
 Initial care prioritizes intravenous fluids and blood products. Once stabilized, patients undergo colonoscopy after rapid purge to diagnose and treat active bleeding. Tagged red blood cell scintigraphy or CT angiography localizes recurrent bleeding for transcatheter intervention.
 
@@ -161,7 +165,9 @@ If oral dosing is impossible, give vancomycin retention enemas (500 mg in 100 mL
 
 ### Recurrence, microbiota therapy and bezlotoxumab
 
-Relapse of the same strain usually occurs within **28 days**, though new-strain reinfection also occurs. Because drug resistance is rare, Hazzard retreats a first recurrence with the original drug. For a second relapse, Hazzard uses a vancomycin taper (<a href="?chapter=84#book-table-84-6">Table 84-6</a>). Give 125 mg four times daily, twice daily, once daily, every other day, and every 3 days for 7 days each.
+Relapse of the same strain usually occurs within **28 days**, though new-strain reinfection also occurs. Because drug resistance is rare, Hazzard retreats a first recurrence with the original drug.
+
+For a second relapse, Hazzard uses a vancomycin taper (<a href="?chapter=84#book-table-84-6">Table 84-6</a>). The taper is 125 mg four times daily, then twice daily, once daily, every other day and every 3 days, each for 7 days.
 
 > Current practice (not the book): Exam: for a first recurrence, the original antibiotic again, and a vancomycin taper for the second; now: fidaxomicin or a vancomycin taper already for the first. <span class="study-source-link">— IDSA/SHEA, 2021; AGA, 2026</span>
 
@@ -174,13 +180,13 @@ Fecal microbiota transplantation works well after a failed **6- to 8-week** vanc
 **Algorithm — treatment and recurrence management of C. difficile colitis (p. 1304–1305)**
 
 ```flow
-Stop offending antibiotics whenever possible and confirm C. difficile colitis (p. 1305)
-Severe or fulminant disease (very ill, hypotension, shock, ileus, or toxic megacolon) (p. 1304, p. 1305)?
-yes: Give oral vancomycin 500 mg four times daily plus intravenous metronidazole 500 mg every 8 hours (use vancomycin retention enema if oral route unavailable; never intravenous vancomycin) (p. 1305)
-no: Give oral vancomycin 125 mg four times daily or oral fidaxomicin 200 mg twice daily for 10 days (higher older-adult failure with metronidazole) (p. 1305)
-Recurrent colitis (relapse usually within 28 days) or refractory infection (p. 1305)?
-yes: Retreat first recurrence with initial antibiotic, use prolonged vancomycin taper for second relapse, and consider fecal microbiota transplantation if taper fails or severe disease is refractory (p. 1305)
-no: Complete 10-day course and avoid reflexive antibiotics or unproven probiotics (p. 1304, p. 1305)
+Stop the antibiotic that caused it if you can, and confirm the C. difficile colitis
+Is the disease severe or fulminant (very ill, hypotension, shock, ileus or toxic megacolon)?
+yes: Give oral vancomycin 500 mg four times daily plus intravenous metronidazole 500 mg every 8 hours. If the oral route is not available, give vancomycin as a retention enema, never intravenously
+no: Give oral vancomycin 125 mg four times daily or oral fidaxomicin 200 mg twice daily for 10 days. In older adults metronidazole fails more often
+Does the colitis come back (usually within 28 days), or does it not respond?
+yes: Treat the first recurrence with the same antibiotic again. For a second relapse, give a long vancomycin taper. Consider fecal microbiota transplantation if the taper fails or if severe disease does not respond
+no: Complete the 10-day course. Do not add other antibiotics by reflex, or probiotics, which are unproven
 ```
 
 Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refractory infection. Clinical experience in older adults remains limited.
@@ -263,7 +269,9 @@ For refractory, fulminant, steroid-dependent, or dysplastic UC, **total proctoco
 
 ### Colorectal cancer surveillance
 
-Long-standing colonic IBD raises early and missed colorectal cancer (CRC) up to threefold compared with non-IBD peers. Crohn colitis is believed to carry a risk equal to UC. In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates place colitis cancer risk at 1.5 to 2 times the general population. [Harrison 22e, p. 2570]
+Long-standing colonic IBD raises early and missed colorectal cancer (CRC) up to threefold compared with non-IBD peers. Crohn colitis is believed to carry a risk equal to UC.
+
+In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates place colitis cancer risk at 1.5 to 2 times the general population. [Harrison 22e, p. 2570]
 
 ```chart
 type: line
@@ -272,7 +280,13 @@ After 10 years of disease | 2% | p. 1309
 After 30 years of disease | 18% | p. 1309
 ```
 
-Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 years**, starting 8 to 10 years after onset. Dysplasia or carcinoma prompts consideration of proctocolectomy. A normal exam does not reset the clock; repeat surveillance within 1 to 3 years. No fixed upper age stops IBD surveillance, which continues until life expectancy falls below 10 years. With primary sclerosing cholangitis, start as soon as IBD is diagnosed and repeat every year<span class="study-source-link"> (BSG, 2025)</span>, preferably with chromoendoscopy<span class="study-source-link"> (Harrison 22e, p. 2570, 2025)</span>.
+Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 years**, starting 8 to 10 years after onset.
+
+Dysplasia or carcinoma prompts consideration of proctocolectomy. A normal exam does not reset the clock; repeat surveillance within 1 to 3 years.
+
+No fixed upper age stops IBD surveillance, which continues until life expectancy falls below 10 years.
+
+With primary sclerosing cholangitis, start as soon as IBD is diagnosed and repeat every year<span class="study-source-link"> (BSG, 2025)</span>, preferably with chromoendoscopy<span class="study-source-link"> (Harrison 22e, p. 2570, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2565, 2570; BSG IBD colorectal surveillance guideline (East et al.), 2025</p>
 
@@ -290,7 +304,7 @@ Progressive atherosclerotic narrowing produces **intestinal angina** (postprandi
 
 Colon ischemia (CI) is the commonest intestinal vascular disorder in older adults. It spans transient ischemic colitis, gangrene, and fulminant pancolitis. SMA and inferior mesenteric artery collaterals include the marginal artery of Drummond, central anastomotic artery, and arc of Riolan. Prolonged low flow induces persistent vasoconstriction.
 
-About **90%** exceed age 60 with atherosclerosis; up to 10% have colon cancer, stricture, or diverticulitis. Most cases lack identifiable vascular occlusion (<a href="?chapter=84#book-table-84-11">Table 84-11</a>). Recognized precipitants include (<a href="?chapter=84#book-table-84-12">Table 84-12</a>):
+About **90%** of patients are older than 60 and have widespread atherosclerosis. Up to 10% have colon cancer, stricture, or diverticulitis. Most cases lack identifiable vascular occlusion (<a href="?chapter=84#book-table-84-11">Table 84-11</a>). Recognized precipitants include (<a href="?chapter=84#book-table-84-12">Table 84-12</a>):
 - Cardiac arrhythmia, shock, and thromboembolism.
 - Vasculitis, hypercoagulability, and volvulus.
 - Drugs: digitalis, estrogens, vasopressin, pseudoephedrine, cocaine, NSAIDs, saline laxatives, and psychotropic agents.
@@ -341,7 +355,7 @@ Most colonic obstructions in older adults are mechanical. **Megacolon** means a 
 
 **Acute colonic pseudo-obstruction** (Ogilvie syndrome) is massive colonic ileus driven by excessive sympathetic inhibitory tone. It follows surgery or severe medical illness such as sepsis, stroke, or myocardial infarction. It occurs most often after abdominal, pelvic, hip, or knee orthopedic surgery. Frail hospitalized patients with chronic constipation are also at high risk.
 
-Severe abdominal distention with absent flatus or stool is classic. However, pain may be mild and recent bowel prep can mask absent stool. Plain radiographs show marked colonic dilation, often **10 cm or greater** at the cecum, with rectal gas. Always exclude peritoneal signs and mechanical causes like volvulus, tumor, stricture, or impaction.
+Severe abdominal distention with absent flatus or stool is classic. However, pain may be mild, and after bowel cleansing before surgery, no early passage of stool is expected. Plain radiographs show marked colonic dilation, often **10 cm or greater** at the cecum, with rectal gas. Always exclude peritoneal signs and mechanical causes like volvulus, tumor, stricture, or impaction.
 
 ### Management and prognosis
 
@@ -359,10 +373,10 @@ Patients failing medical therapy may undergo careful colonoscopic decompression 
 **Algorithm — acute colonic pseudo-obstruction (Ogilvie syndrome) management (p. 1310–1311)**
 
 ```flow
-Postoperative or severely ill older adult with marked distention and colonic dilation: exclude mechanical obstruction (volvulus, tumor, stricture, impaction; note rectal gas) and measure cecal diameter (≥12 cm defines megacolon) (p. 1310) -> Start conservative therapy: bowel rest, intravenous hydration, stop offending drugs, and correct hypoxemia, hypovolemia, and electrolyte deficits (p. 1311)
-Colonic dilation persists despite conservative therapy (p. 1311)?
-yes: Give neostigmine 1-2 mg intravenously or subcutaneously if no absolute contraindications (repeat once if needed), then careful colonoscopic decompression or surgical cecostomy if still refractory (p. 1311)
-no: Continue conservative support and treat underlying illness (most recover, though overall in-hospital mortality approaches 30%) (p. 1311)
+The colon is dilated after surgery or in severe illness. Exclude a mechanical block (volvulus, tumor, stricture, impaction), look for gas in the rectum, and measure the cecum. A diameter of 12 cm or more means megacolon -> Give bowel rest and intravenous fluids, stop the drugs that slow the bowel, and correct oxygen, volume and electrolytes
+Does the dilation persist?
+yes: Give neostigmine 1-2 mg intravenously or subcutaneously if there is no absolute contraindication, and repeat it once if needed. If this fails, decompress carefully by colonoscopy, or by a surgical cecostomy
+no: Continue the same care and treat the underlying illness. Most patients recover, but overall almost 30% die in the hospital
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a>; <a href="?chapter=87#p1361">Ch. 87, pp. 1361–1362</a>; ASGE guideline on acute colonic pseudo-obstruction (Naveed et al.), 2020</p>
@@ -389,7 +403,7 @@ Tagged red cell scintigraphy detects bleeding above **0.1 mL/min** and is positi
 
 ### Vascular ectasias
 
-Vascular ectasias are age-related degenerated submucosal veins caused by chronic wall-tension obstruction (<a href="?chapter=84#book-figure-84-5">Figure 84-5</a>). They occur typically in the cecum and proximal ascending colon. Found incidentally in up to **25%** of asymptomatic adults over 60, small (<5 mm) ectasias do not prove causality.
+Vascular ectasias are age-related degenerated submucosal veins, probably caused by repeated low-grade obstruction from tension in the colonic wall<span class="study-source-link"> (<a href="?chapter=84#book-figure-84-5">Figure 84-5</a>)</span>. They occur typically in the cecum and proximal ascending colon. They are found in up to **25%** of people over 60 without symptoms, and are typically multiple and under 5 mm, so finding one does not prove it bled.
 
 Bleeding is painless and typically chronic or only occasionally hemodynamically significant <span class="study-source-link">(Harrison 22e, p. 318)</span>. Endoscopic options include electrocoagulation, injection, heater probe, and argon plasma coagulation. Patients with bleeding ectasias and aortic stenosis (**Heyde syndrome**) appear to benefit from aortic valve replacement <span class="study-source-link">(Harrison 22e, p. 318)</span>.
 
@@ -413,14 +427,14 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 | 2% at 10 y; 18% at 30 y | Cumulative colorectal cancer risk in ulcerative colitis | 2024 |
 | ≥10 cm (≥12 cm) | Ogilvie syndrome cecal dilation (≥12 cm = megacolon); in-hospital mortality ~30% | — |
 | 1–2 mg | Neostigmine, intravenous or subcutaneous, for refractory Ogilvie syndrome | — |
-| 48–72 hours | Diverticulitis improvement window; surgery if no response by 72 hours | — |
-| >3 units / 24 h | Diverticular bleed transfusion that may call for surgery (70%–80% stop spontaneously) | — |
-| ≥0.5 vs >0.1 mL/min | Lower gastrointestinal (GI) bleed rate seen by angiography vs red-cell scan | — |
-| >20:1 | Blood urea nitrogen-to-creatinine ratio suggesting an upper source (~12% of presumed lower GI bleeds) | — |
-| 1–3 vs >3 criteria | Moderate vs severe colon ischemia (systolic pressure <90 mm Hg, pulse >100, hemoglobin <12 g/dL) | — |
-| <24 hours | Colon ischemia pain precedes bloody diarrhea (>90% spares rectum) | — |
+| 48–72 hours | Most patients with diverticulitis improve in this time. Surgery is recommended if medical therapy fails within 72 hours. | — |
+| More than 3 units in 24 h | A diverticular bleed needing this much transfusion may require surgery. Bleeding stops on its own in 70% to 80%. | — |
+| 0.5 versus 0.1 mL/min | Angiography needs a faster bleed than a red-cell scan does: 0.5 compared with 0.1 mL/min. | — |
+| Above 20:1 | A blood urea nitrogen-to-creatinine ratio that usually points to an upper source. About 12% of presumed lower GI bleeds come from there. | — |
+| 1 to 3 or more than 3 criteria | Up to 3 moderate criteria is moderate colon ischemia, and more than 3 is severe. The criteria include systolic pressure below 90 mm Hg, pulse above 100 and hemoglobin below 12 g/dL. | — |
+| Within 24 hours | In ischemia of the colon, bloody diarrhea comes with the pain, or within 24 hours after it. The rectum is involved in under 10%. | — |
 | 125 mg 4×/day, 10 days | Initial *Clostridioides difficile*: oral vancomycin (or fidaxomicin 200 mg twice daily) | — |
-| 500 mg 4×/day + 500 mg 8-hourly | Very ill *C. difficile*: oral vancomycin + intravenous metronidazole | — |
+| 500 mg 4 times a day and 500 mg every 8 hours | Very ill *C. difficile* patients get oral vancomycin and intravenous metronidazole. | — |
 | 9 mg/day | Oral budesonide first-line dose for microscopic colitis | — |
 | 4–6 g/d; ≤4.8 g/d | Inflammatory bowel disease (IBD): sulfasalazine and mesalamine; prednisone ≤60 mg/day | — |
 | 3 mg/kg; 5–10 mg/kg | IBD: azathioprine and infliximab (anti-tumor necrosis factor; not in class III–IV heart failure) | — |
@@ -435,7 +449,8 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 
 ### Investigating lower GI symptoms in older adults
 
-- **Individualizing colorectal cancer screening and surveillance:** Multisociety guidelines recommend individualizing colorectal cancer screening between ages **75 and 85**, while USPSTF and ACS advise against screening over age **85**. The **UCSF ePrognosis Colorectal Cancer Screening Tool** estimates all-cause 10-year mortality in community-dwelling adults aged ≥50 using age, BMI, chronic illnesses, and functional status—but it does **not** incorporate prior screening or polyp history, which clinicians must factor in separately (for example, continuing surveillance colonoscopy in a healthy older adult with prior tubulovillous and multiple tubular adenomas).
+- **Individualizing colorectal cancer screening and surveillance:** Multisociety guidelines recommend individualizing colorectal cancer screening between ages **75 and 85**, while USPSTF and ACS advise against screening over age **85**.
+- The **UCSF ePrognosis Colorectal Cancer Screening Tool** estimates all-cause 10-year mortality in community-dwelling adults aged ≥50 using age, BMI, chronic illnesses, and functional status—but it does **not** incorporate prior screening or polyp history, which clinicians must factor in separately (for example, continuing surveillance colonoscopy in a healthy older adult with prior tubulovillous and multiple tubular adenomas).
 - **Non-colonoscopic modality limits:** **Barium enema** is unacceptable for colorectal cancer screening. **Stool-based DNA testing** is reasonable for average-risk screening, but its role in polyp surveillance is not well established. **CT colonography** still requires full bowel preparation and does not permit polypectomy.
 - **Bowel-preparation complications to review upfront:** Beyond electrolyte and renal risks from osmotic agents, shared decision-making should address practical prep hazards in older adults—specifically **dehydration**, **electrolyte derangements** that can precipitate **arrhythmias**, **weakness**, and **falls** triggered by bowel urgency.
 
@@ -450,7 +465,8 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 
 ### Microscopic colitis
 
-- **Diagnostic trigger and PPI-deprescribing sequence:** New, sudden **explosive** watery diarrhea in an older adult should raise concern for microscopic colitis and prompt **gastroenterology referral for colonoscopy with biopsy** rather than empiric antibiotics or antidiarrheals. When an implicated **PPI** was started for gastroprotection (such as alongside NSAID use), avoid simply stopping the PPI without ruling out other causes first; once confirmed histologically, treat with an **enteral corticosteroid** and deprescribe implicated NSAIDs and PPIs if feasible.
+- **Diagnostic trigger and PPI-deprescribing sequence:** New, sudden **explosive** watery diarrhea in an older adult should raise concern for microscopic colitis and prompt **gastroenterology referral for colonoscopy with biopsy** rather than empiric antibiotics or antidiarrheals.
+- When an implicated **PPI** was started for gastroprotection (such as alongside NSAID use), avoid simply stopping the PPI without ruling out other causes first; once confirmed histologically, treat with an **enteral corticosteroid** and deprescribe implicated NSAIDs and PPIs if feasible.
 
 <p class="section-sources">Sources: Ham's 8e, p. 478</p>
 
@@ -464,7 +480,8 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 | **Crohn disease first-line therapy** | Lists aminosalicylates (sulfasalazine, mesalamine), corticosteroids, metronidazole, and ciprofloxacin as core therapies | Recommends **biologics** first-line; notes mesalamine is inadequate for Crohn disease, and corticosteroids and antibiotics should no longer be mainstays |
 | **Refractory ulcerative colitis escalation** | Lists azathioprine or 6-mercaptopurine when unresponsive to aminosalicylates | Uses mesalamine first-line for mild-to-moderate UC (adding short-term systemic or enteral corticosteroids for induction if needed), escalates inadequate responders to **advanced therapies**, and limits **thiopurines and methotrexate** to adjunctive roles in severe disease |
 
-- **Epidemiology, triggers, and diagnostic markers:** Older-adult IBD prevalence estimates reach **10%–15%** in Western countries (lower elsewhere), driven by age-related immune changes plus environmental triggers—notably prior **antibiotic use**. Initial laboratory evaluation includes CBC (leukocytosis, anemia, **thrombocytosis**), liver function tests (screening for coexisting liver inflammation), **CRP and ESR**, and **fecal calprotectin** to gauge intestinal inflammation; formal diagnosis requires endoscopic histology showing features of **chronicity**.
+- **Epidemiology, triggers, and diagnostic markers:** Older-adult IBD prevalence estimates reach **10%–15%** in Western countries (lower elsewhere), driven by age-related immune changes plus environmental triggers—notably prior **antibiotic use**.
+- Initial laboratory evaluation includes CBC (leukocytosis, anemia, **thrombocytosis**), liver function tests (screening for coexisting liver inflammation), **CRP and ESR**, and **fecal calprotectin** to gauge intestinal inflammation; formal diagnosis requires endoscopic histology showing features of **chronicity**.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 478–479</p>
 

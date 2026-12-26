@@ -62,7 +62,7 @@ By the Fourth Universal Definition, abnormal troponin is **above (>)** the 99th 
 
 **How to read myocardial injury vs acute MI types**
 
-- **Injury vs MI (two-step check):** troponin **>99th percentile URL** without rise/fall = **chronic injury** (CKD, LVH); rise/fall **without** ischemia = **acute injury** (HF, myocarditis); rise/fall **plus** acute ischemia (symptoms, ECG, imaging, thrombus) = **acute MI**.
+- **Injury vs MI (two-step check):** A troponin **above the 99th percentile URL** that does not rise or fall means **chronic injury** (CKD, LVH). A rise or fall **without** signs of ischemia means **acute injury** (HF, myocarditis). A rise or fall **with** acute ischemia (symptoms, ECG, imaging, thrombus) means **acute MI**.
 - **Type 1 vs Type 2 MI:** **Type 1** is plaque rupture/erosion (treat with antithrombotics/catheterization); **Type 2** is supply–demand mismatch (sepsis, anemia, hypotension, tachyarrhythmia — treat the underlying stressor; about 30% of MI patients arrive with an acute noncardiac illness).
 - **Memory hook:** "**Stable** is **chronic**, **moving** is **acute**, **moving plus ischemia** is **infarction**"; Type **1** is the **1** clot, Type **2** is **too** little oxygen for the demand.
 
@@ -314,25 +314,25 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ≥75 yr | Boxed warning against prasugrel, because of bleeding. If essential, give a maintenance dose of 5 mg daily<span class="study-source-link"> (ESC, 2023)</span>. | <span class="exam-chip">2024</span> |
-| 100 mg/day | ASCEND aspirin in diabetes (primary prevention): fewer cardiovascular events, major bleeding 4.1% vs 3.2% | 2024 |
+| 75 years or older | Prasugrel carries a boxed warning from this age, because of bleeding. If essential, give a maintenance dose of 5 mg daily<span class="study-source-link"> (ESC, 2023)</span>. | <span class="exam-chip">2024</span> |
+| 100 mg of aspirin a day | The ASCEND trial compared this with placebo in people with diabetes, for primary prevention. Cardiovascular events fell, but major bleeding rose from 3.2% to 4.1%. | <span class="exam-chip">2024</span> |
 | >70 yr | ASPREE primary aspirin: no disability-free survival gain, more hemorrhage; POPular AGE (≥70, non-ST-elevation acute coronary syndrome [ACS], Lancet 2020): clopidogrel bleeds less than ticagrelor or prasugrel | 2024 |
-| <2 yr PCI / <5 yr CABG | No routine repeat stress test within these if symptoms are unchanged (CABG, coronary artery bypass grafting); new symptoms 3 yr after a stent: stress imaging | 2024 |
+| 2 years after PCI, 5 after CABG | Do not repeat a stress test before this if the symptoms have not changed. A change in symptoms is a reason to test again. | <span class="exam-chip">2024</span> |
 | 3 flights / 10 min | Fit 82-year-old with angina and a normal electrocardiogram (ECG): exercise ECG first | 2023 |
 | LVEF 45% | After non-ST-elevation myocardial infarction (MI; NSTEMI) with left ventricular ejection fraction (LVEF) 45% and pulse 58: add ramipril, not a beta-blocker | 2020 |
-| 26% | HOPE: ramipril 10 mg daily cut 5-year coronary death 26% (greater at ≥65) | 2020 |
+| 26% | In the HOPE trial, ramipril cut coronary death by this much after 5 years. The dose was 10 mg a day. The benefit was greater from age 65. | <span class="exam-chip">2020</span> |
 | >99th percentile | Abnormal troponin: above the 99th percentile upper reference limit | — |
-| ≤20% / >20%–70% / >70% | Low, intermediate (stress testing most useful) and high pretest probability | — |
-| 80% → 63% | A negative treadmill at 80% pretest probability still leaves 63% | — |
+| 20% to 70% | Intermediate pretest probability, where stress testing helps most. At 20% or less it is low, and the patient can often just be followed. Above this range it is high, and catheterization can come first if revascularization is an option. | — |
+| 80% before, over 60% after | After a negative stress test, a woman at this high risk still has more than a 60% chance of coronary disease. | — |
 | 81 mg daily | Aspirin when indicated for secondary prevention. Doses above 150 mg/day increase bleeding without apparent added efficacy. | — |
-| ≥2.5 yr | Statin time to benefit: 1 major cardiovascular event prevented per 100 treated (primary prevention, trials at ages 50–75) | — |
-| 1.8–4.9 mmol/L | Low-density lipoprotein cholesterol 70–189 mg/dL: moderate-intensity statin at ≥75 "may be reasonable" (2018, Class IIb) | — |
-| ≤1 yr | REACH: beta-blocker benefit concentrated in the first year after MI | — |
-| 44% / 56% | TACTICS-TIMI 18 early invasive care (<48 h): 30-day death or MI cut at ≥65 / >75 | — |
-| LVEF <35%; FFR ≤0.80 | CABG with viable myocardium (also left main or diabetes); stable disease with ≥35% and no left main: catheterization can wait; fractional flow reserve (FFR) ≤0.80 guides PCI | — |
-| >6 h; ~8% | Over two-thirds of MI patients >65 arrive after 6 h; in-hospital MI mortality at ≥80 | — |
-| 15% vs 0.7%–2.1% | Fibrinolysis at ≥75: relative mortality reduction; absolute intracranial hemorrhage risk >70 (~3% >85) | — |
-| 10 mL/min = 10 yr | GRACE: a creatinine clearance drop equal to 10 years of age for in-hospital mortality; calculate it at ≥75 | — |
+| At least 2.5 years | Time on a statin before 1 major cardiovascular event is prevented in 100 treated adults, in primary prevention at ages 50 to 75. | — |
+| LDL cholesterol 70 to 189 mg/dL | From age 75, a moderate-intensity statin "may be reasonable" at this level (Class IIb). | — |
+| First year | A beta-blocker helps most in the first year after a myocardial infarction. | — |
+| 44% and 56% | Early invasive care cut death or MI at 30 days by 44% from age 65, and by 56% after 75 (TACTICS-TIMI 18). | — |
+| Ejection fraction under 35% | Choose CABG when it is this low and the muscle is viable, or with left main disease or diabetes. In stable disease at 35% or more, starting with medical therapy is safe. A fractional flow reserve (FFR) under 0.8 shows which lesion to treat by PCI. | — |
+| 6 hours | More than two-thirds of MI patients over 65 do not reach the hospital within this time. From age 80, about 8% die in the hospital. | — |
+| 15% | Fibrinolysis cut deaths by this much at age 75 or older. Its risk of brain bleeding after 70 is 0.7% to 2.1%, and nearly 3% after 85. | — |
+| 10 mL/min | A fall this big in creatinine clearance raises in-hospital mortality as much as 10 more years of age. Calculate the clearance in every acute coronary syndrome from age 75. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1148</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92fb4b43790e0815a2591e91,mcq-50a8d3094541c315ba9859cf,mcq-a4e3d6ba430e0534aff9d3e6,mcq-fa33b286f3d03d33e2242529,mcq-13e618f70748ac4d528540ae">Asked 5x · 2024, 2023, 2020</a></p>

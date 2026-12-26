@@ -2,7 +2,7 @@
 
 # Frailty
 
-Frailty is a **multisystem loss of physiologic reserve and stress resilience** that evolves **independently of chronic disease and disability**, predicts disability, health care use, and mortality, and is measured by either the **Fried physical phenotype** or **deficit accumulation / Clinical Frailty Scale**.
+Frailty is a **loss of reserve in many body systems**, so the patient copes badly with stress. It is **related to disease but evolves independently of it**. It predicts disability, use of health care and death. It is measured with the **Fried physical phenotype**, by **counting deficits**, or with the **Clinical Frailty Scale**.
 
 ## Defining frailty
 
@@ -17,7 +17,7 @@ Observational studies link a Mediterranean-style diet and physical activity to l
 
 ## Measuring the physical phenotype
 
-The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail** (there is **no "very frail"** tier), **1–2 = prefrail**, **0 = robust**. **Weight loss is NOT mandatory** if 3 other criteria are met; **exhaustion typically appears earliest**.
+The **Fried physical phenotype** scores **5 criteria**: **3 or more is frail**, **1 or 2 is prefrail**, and **0 is robust**. There is **no "very frail" tier**, and **weight loss is not required** when 3 other criteria are met. **Exhaustion typically appears earliest**.
 
 **Fried physical frailty phenotype criteria (Table 42-2)**
 
@@ -44,7 +44,7 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 **Frailty Index (FI / Rockwood):** proportion of accumulated deficits (**deficits present ÷ total considered**; 70 items in the original index, the number may vary, but at least 30–40 deficits are needed; spanning diseases, symptoms, signs and function); universal **ceiling ~0.7**.
 
-**Clinical Frailty Scale (CFS):** clinician judgment of **baseline dependence** (not age, living alone, or rollator use). Tiers: **1–3** fit/managing well; **4** vulnerable; **5** mildly frail (**IADL** help); **6** moderately frail (**outside, housework, bathing, minimal dressing — IADL + ADL**); **7** severely frail (complete personal-care dependence, stable); v2.0 adds **8** very severely frail and **9** terminally ill (<6 mo). If the patient cannot describe the baseline, ask someone who knows them<span class="study-source-link"> (Dalhousie University, 2020)</span>.
+**Clinical Frailty Scale (CFS):** the clinician judges how **dependent the patient was at baseline**, not the age, living alone or the walker. Levels **1 to 3** are fit or managing well, and **4** is vulnerable. Level **5** is mild frailty, with help for **instrumental activities (IADL)**. Level **6** is moderate: help **outside, with housework, with bathing and a little with dressing**. Level **7** is severe: fully dependent for personal care, but stable. Level **8** is very severe frailty: fully dependent and near the end of life. Level **9** is terminal illness. It is for someone with less than 6 months to live who is not otherwise frail. If the patient cannot describe the baseline, ask someone who knows them<span class="study-source-link"> (Dalhousie University, 2020)</span>.
 
 <span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>The **Frailty Index** can be scored from the medical record. The **Clinical Frailty Scale** needs a clinician's judgment, and the **Fried phenotype** needs a grip test and a timed walk.
 
@@ -84,11 +84,11 @@ Table 42-3 (p. 621): items and scoring of eight frailty tools, with the wording 
 
 ## Biology, energetics and epidemiology
 
-Three complementary models explain frailty: **deficit accumulation**, the **Fried cycle of frailty** (undernutrition → sarcopenia → lower resting metabolic rate/activity → weakness/slowness), and the **onion model** (molecular hallmarks → physiologic dysregulation → clinical frailty).
+The models of frailty complete each other. In **deficit accumulation**, problems simply add up. In the **Fried cycle**, undernutrition leads to sarcopenia, then to a lower metabolic rate and less activity, and so to weakness and slowness. In the **onion model**, the clinical picture is the outer layer, disturbed physiology lies under it, and the molecular hallmarks of aging are the core.
 
-- **Inflammaging & hormones:** chronic low-grade inflammation (**interleukin-6 [IL-6], tumor necrosis factor-α [TNF-α]**, the senescence-associated secretory phenotype [**SASP**] of senescent cells, the **NLRP3** inflammasome and the stimulator of interferon genes [**STING**] pathway) pairs with **anabolic hormone decline** (**dehydroepiandrosterone sulfate [DHEAS], testosterone, estrogen, growth hormone/insulin-like growth factor 1 [GH/IGF-1], vitamin D**) while **catabolic hormones stay relatively preserved (cortisol, thyroid)**. Strength falls faster than muscle mass because muscle **quality** declines (fat infiltration, denervation).
+- **Inflammation and hormones:** Low-grade inflammation is chronic, with raised **interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α)**. Senescent cells feed it by releasing the senescence-associated secretory phenotype (**SASP**). So do damaged mitochondria, through the **NLRP3** inflammasome and the stimulator of interferon genes (**STING**). **Anabolic hormones fall**: **dehydroepiandrosterone sulfate (DHEAS), testosterone, estrogen, growth hormone with insulin-like growth factor 1 (GH/IGF-1), and vitamin D**. **Cortisol and thyroid hormones are relatively preserved**. Strength falls faster than muscle mass, because muscle **quality** declines with fat infiltration and denervation.
 - **Resting metabolic rate (RMR):** accounts for **60%–70%** of daily energy expenditure; may rise initially with chronic disease/inflammation, then **declines in established frailty** as lean mass and energetic reserve fail.
-- **Epidemiology:** community prevalence ≥65 yr averages **11%** (**16%** at 80–84, **26%** at ≥85; higher in women); hospital **27%–80%**, nursing home **30%–70%**. Frailty is dynamic (**nearly 60%** of people >70 change state over 4.5 yr, mostly worsening).
+- **Epidemiology:** In the community, an average of **11%** are frail from age 65. The figure is **16%** at 80 to 84 and **26%** at 85 or older. It is higher in women. Among older hospital patients it is **27% to 80%**, and in institutions **30% to 70%**. Frailty changes with time: after age 70, **nearly 60%** of people move from one state to another within 4.5 years. Most of these moves are for the worse.
 
 Figure 42-1 (p. 617): the onion model, with the clinical, physiologic and molecular features listed in each layer.
 
@@ -107,7 +107,10 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 - **Surgery & TAVI:** frailty raises **postoperative pneumonia, delirium, urinary tract infection, length of stay, institutionalization, and mortality**; match preoperative frailty tool to available clinical data.
 - **Chronic kidney disease (CKD) & dialysis:** frailty is **~2×** more common; **exam trap:** frail CKD patients are often **started on dialysis at higher estimated glomerular filtration rate (eGFR) without proven survival or functional benefit**.
-- **Cardiovascular, human immunodeficiency virus (HIV), liver & oncology:** **~3×** frailty in cardiovascular disease; **5%–20%** even in younger adults with HIV (higher with **CD4 <350**, further with **<100**); in liver-transplant candidates the Model for End-Stage Liver Disease (**MELD**) score predicts death on the waiting list, but outcomes after transplant only at scores **>35**; in one study of 487 candidates, Fried frailty reflected quality of life better than MELD; in cancer, the physical phenotype helps estimate chemotherapy toxicity.
+- **Cardiovascular disease:** frailty is about **three times** more common.
+- **Human immunodeficiency virus (HIV):** **5% to 20%** are frail even at a younger age. The risk is higher with a **CD4 count below 350**. It is higher still **below 100**.
+- **Liver transplant:** the Model for End-Stage Liver Disease (**MELD**) score predicts death on the waiting list, but it predicts outcomes after transplant only **above 35**. In a study of 487 patients, Fried frailty reflected quality of life better than MELD did.
+- **Cancer:** the physical phenotype helps to estimate the toxicity of chemotherapy.
 
 <p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620</a>, <a href="?chapter=42#p626">p. 626–629</a>, <a href="?chapter=42#book-table-42-4">Table 42-4</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d50163430af0b0650aca37fe,mcq-709d9ab5d0c401eb1452d6ac,mcq-672a2233d40478f8ffec6636">Asked 3x · 2024, 2022, 2020</a></p>
@@ -120,13 +123,23 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Fried score & 3 history items | Frailty ≥3/5 (weight loss optional; no "very frail"; order not required). Weight loss >4.5 kg (10 lb) or ≥5% of body weight in prior year. Exhaustion: moderate 3–4 d or most of the time on either CES-D item (often earliest). Low activity <383 men / <270 women kcal/wk | [[p. 620](?chapter=42#p620)], [[p. 621](?chapter=42#p621)], [[p. 626](?chapter=42#p626)], <span class="study-source-link">Ch. 8 p. 125</span> · <span class="exam-chip">2026–2020</span> |
-| Fried 2 physical tests | Slowness: timed ≈ 4.6-m walk slowest 20% (sex/height); weakness: handgrip dynamometry lowest 20% (sex/body mass index) | [p. 620](?chapter=42#p620) · 2026–2020 |
-| Clinical Frailty Scale (CFS) tiers (1–9) | 1–3 fit/well; 4 vulnerable; 5 mild (help with instrumental activities of daily living); 6 moderate (outside, housework, bathing, ±minimal dressing); 7 severe (total personal care, stable); v2.0 adds 8 very severe, 9 terminal (<6 mo) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) · 2026, 2024 |
-| Cognitive frailty | Physical frailty + mild cognitive impairment (Clinical Dementia Rating 0.5), excluding dementia and neurologic disease | [p. 627](?chapter=42#p627) · 2024 |
-| Resting metabolic rate trajectory | 60%–70% of daily expenditure; may rise initially, declines in established frailty | [p. 619](?chapter=42#p619), [p. 626](?chapter=42#p626) · 2025 |
-| Frailty Index (FI), FRAIL & other scales | FI: deficits ÷ considered (ceiling ~0.7); FRAIL ≥3/5 self-report; Edmonton Frail Scale 9 domains (0–17); Vulnerable Elders Survey (VES-13) ≥3/10; Gill rapid walk back & forth over 3-m course >10 s or chair stand | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 622](?chapter=42#p622), [p. 623](?chapter=42#p623) · 2025 |
-| Prevalence & screening | Community ≥65 yr: 11% avg (16% at 80–84, 26% at ≥85; higher in women); hospital 27%–80%, nursing home 30%–70%; 2012 consensus ≥70 yr (no randomized trial proves reversal) | [p. 617](?chapter=42#p617), [p. 626](?chapter=42#p626) |
+| Fried phenotype | Frail means at least 3 of the 5 criteria, prefrail 1 or 2, and robust none. There is no "very frail" group, and weight loss is not required. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a></span> · <span class="exam-chip">2026–2020</span> |
+| Weight loss | An unintentional loss of 4.5 kg, or of 5% of body weight or more, in the last 12 months. | <span class="study-source-link"><a href="?chapter=42#p620">p. 620</a>, Ch. 8 p. 125</span> · <span class="exam-chip">2021</span> |
+| Exhaustion | Felt 3 to 4 days a week, or most of the time, on either of the questions asked. It is the criterion most likely to appear first. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a>, Ch. 8 p. 125</span> |
+| Low activity | Less than 383 kcal a week in men, or 270 kcal in women. | <span class="study-source-link"><a href="?chapter=42#p620">p. 620</a></span> · <span class="exam-chip">2022</span> |
+| Slow walk | The slowest 20% for sex and height, on a timed walk over 4.6 m. | <span class="study-source-link"><a href="?chapter=42#p620">p. 620</a></span> |
+| Weak grip | The lowest 20% for sex and body mass index, measured with a hand dynamometer. | <span class="study-source-link"><a href="?chapter=42#p620">p. 620</a></span> · <span class="exam-chip">2025</span> |
+| Clinical Frailty Scale (CFS), 1 to 7 | 1 to 3 are fit or doing well, and 4 is vulnerable. 5 is mild: the patient needs help with instrumental activities of daily living. 6 is moderate: help outside, with housework and with bathing, and perhaps a little with dressing. 7 is severe: others do all the personal care, but the patient is stable. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a>, <a href="?chapter=8#p124">Ch. 8, p. 124</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Clinical Frailty Scale, top levels | Level 8 is very severe frailty: fully dependent and near the end of life. Level 9 is terminal illness. It is for someone with less than 6 months to live who is not otherwise frail. | <span class="study-source-link"><a href="?chapter=8#p124">Ch. 8, p. 124</a></span> |
+| Cognitive frailty | Physical frailty with mild cognitive impairment (Clinical Dementia Rating 0.5), and no Alzheimer disease or other dementia. | <span class="study-source-link"><a href="?chapter=42#p627">p. 627</a></span> · <span class="exam-chip">2024</span> |
+| Resting metabolic rate | It makes up 60% to 70% of the energy used in a day. It may rise at first, but falls as frailty develops. | <span class="study-source-link"><a href="?chapter=42#p619">p. 619</a>, <a href="?chapter=42#p626">p. 626</a></span> · <span class="exam-chip">2025</span> |
+| Frailty Index (FI) | The deficits present divided by the deficits considered. It never goes much above 0.7. | <span class="study-source-link"><a href="?chapter=42#p623">p. 623</a></span> · <span class="exam-chip">2025</span> |
+| FRAIL scale | At least 3 of 5: fatigue, trouble with one flight of stairs, trouble walking one block, more than 5 illnesses, and weight loss over 5%. | <span class="study-source-link"><a href="?chapter=42#p622">p. 622</a></span> · <span class="exam-chip">2025</span> |
+| Edmonton Frail Scale | It covers 9 domains and is scored from 0 to 17. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a></span> |
+| Vulnerable Elders Survey | A score of 3 or more out of 10 means frail. | <span class="study-source-link"><a href="?chapter=42#p622">p. 622</a></span> |
+| Frailty in the community | About 11% of people aged 65 or older. It reaches 16% at age 80 to 84, and 26% from age 85. Women have it more often than men. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a></span> |
+| Frailty in hospital and nursing home | 27% to 80% of older hospital patients, and 30% to 70% in institutions. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a></span> |
+| Who to screen | A consensus conference advised screening everyone aged 70 or older. No randomized trial has yet shown that frailty can be reversed. | <span class="study-source-link"><a href="?chapter=42#p617">p. 617</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p616">Hazzard pp. 616–630</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#book-table-42-4">Table 42-4</a>; <a href="?chapter=8#p124">Ch. 8, p. 124</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bbf366bf4045abbb79de704d,mcq-e1593b4c91f0875d66348128,mcq-9f480bcc831187d54db7aa64,mcq-0e6d84b15f6cc59dec2289b4,mcq-c248e85aeb9a0ac89190125f,mcq-5243aa556e0d2320e60b280e,mcq-427dd5d1617e80e5e1500067,mcq-2f9b0a4a271f750ea9bfb769,mcq-7444d692ff82667f2d542ca2,mcq-441ff6c6aea9f3c3b5d0348a,mcq-d50163430af0b0650aca37fe,mcq-7269ecbc837c5195db734120,mcq-04ea2ac93db30b1025979f93,mcq-709d9ab5d0c401eb1452d6ac,mcq-6df632c6cbeac8fa6876ac5f,mcq-29b5d2cb0031081c25ada235,mcq-672a2233d40478f8ffec6636">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

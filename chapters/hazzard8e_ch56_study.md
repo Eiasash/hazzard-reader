@@ -41,10 +41,10 @@ Not every older brain with neuropathology fails clinically. At autopsy, cognitiv
 **Algorithm — separating normal cognitive aging, MCI, and dementia (p. 836)**
 
 ```flow
-Evaluate cognitive decline after age 60 (typically working, short-term, or delayed memory recall, sometimes processing speed or spatial memory) clinically alongside neuroimaging context (p. 836)
+Start with cognitive decline after age 60. It typically affects working, short-term or delayed memory recall, and sometimes processing speed or spatial memory. Evaluate it clinically, with the neuroimaging beside it
 Do cognitive deficits and structural brain changes exceed normal age-associated expectations (p. 836)?
-yes: Objective cognitive disorder: if daily independence and social function remain intact, diagnose mild cognitive impairment (10%–15% annual conversion to dementia; modify risk factors and follow closely); if daily function is impaired, diagnose dementia (increases mortality; evaluate etiology and support) (p. 836)
-no: Normal cognitive aging (terminal outcome): reassure; physical exercise, cognitive stimulation, diet, and treatment of vascular and metabolic comorbidities might help mitigate age-associated decline (p. 836)
+yes: Objective cognitive disorder. If daily independence and social function remain intact, diagnose mild cognitive impairment. It converts to dementia at 10% to 15% a year. Modify risk factors and follow closely. If daily function is impaired, diagnose dementia, which raises mortality; evaluate its cause and the support needed
+no: This is normal cognitive aging, so reassure. Physical exercise, cognitive stimulation, diet and treatment of vascular and metabolic comorbidities might help mitigate age-associated decline
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard p. 835–837</a></p>
@@ -63,8 +63,8 @@ Microscopically, all major brain cell populations remodel with age (<a href="?ch
 
 | Structural category | Hallmarks of the aging brain (Table 56-1) |
 | --- | --- |
-| Neurons & synapses | Neuronal loss; reduced dendritic branches and spines with unchanged cell bodies; fewer synapses and altered morphology |
-| Glia & organelles | Increased activated astrocytes; increased activated microglia; altered mitochondrial morphology |
+| Neurons and synapses | Neuronal loss. Dendritic branches and spines are reduced, but cell bodies are unchanged. Synapses are fewer and altered in shape. |
+| Glia and organelles | There are more activated astrocytes and microglia, and mitochondria change shape. |
 | Protein deposits | Parenchymal amyloid plaques (β-amyloid); intraneuronal NFTs (phosphorylated tau) |
 | Macroscopic & vascular | Reduced gray-matter volumes; increased atherosclerosis and arteriosclerosis |
 
@@ -101,7 +101,7 @@ The neuronal and glial cytoskeleton comprises three polymer classes that reorgan
 | Tubulin microtubules | 25 nm; stabilized by MAPs | MAP-2 localizes to dendrites; tau localizes to axons |
 | Intermediate filaments | 10 to 15 nm; cell-specific | Neurofilaments in neurons; GFAP rises in aging astrocytes |
 
-Encoded by **microtubule-associated protein tau (`MAPT`)**, tau stabilizes axonal microtubules inversely to its phosphorylation state. Hyperphosphorylated tau detaches and forms NFTs, classical lesions limited to humans and nonhuman primates. Tau disruption rescues cognitive deficits in AD mice.
+Encoded by **microtubule-associated protein tau (`MAPT`)**, tau binds and stabilizes axonal microtubules. The more it is phosphorylated, the less it binds. Hyperphosphorylated tau comes off the microtubules and forms NFTs. Only humans and nonhuman primates develop classical NFTs. Tau disruption rescues cognitive deficits in AD mice.
 
 `MAPT` mutations cause hereditary frontotemporal dementias. `MAPT` polymorphisms raise risk for sporadic progressive supranuclear palsy (PSP) and corticobasal degeneration (CBD). Distinct intraneuronal aggregates define other neurodegenerative disorders:
 
@@ -152,7 +152,7 @@ Neurodegenerative diseases display distinct mitochondrial enzyme defects that ex
 
 | Condition | Characteristic mitochondrial deficits | Experimental & nonneuronal findings |
 | --- | --- | --- |
-| Alzheimer disease | Marked declines in **cytochrome c oxidase** and **α-ketoglutarate dehydrogenase** | Deficits also occur in platelets and fibroblasts; AD platelet mitochondria raise oxidative stress in neuroblastoma cells |
+| Alzheimer disease | Marked declines in **cytochrome c oxidase** and **α-ketoglutarate dehydrogenase** | Deficits also occur in platelets and fibroblasts. Mitochondria from AD platelets raise oxidative stress when put into neuroblastoma cells. |
 | Parkinson disease | Marked declines in **complex I** and **α-ketoglutarate dehydrogenase** | 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) and Fe²⁺ injure dopaminergic mitochondria |
 
 <p class="section-sources">Sources: <a href="?chapter=56#p840">Hazzard p. 840–841</a></p>
@@ -307,8 +307,8 @@ Isolated GH deficiency (Little mice) or growth hormone receptor knockout (GHR-KO
 Epigenetic mechanisms alter gene expression without changing DNA sequence. They likely contribute to age-related shifts in brain transcription.
 
 - **DNA methylation:** Methylation at cytosine-phosphate-guanine (CpG) and non-CpG sites represses transcription. Animal findings conflict, possibly because non-CpG sites hypermethylate while CpG sites remain unchanged. The overall age effect on brain DNA methylation remains unclear.
-- **Histone PTMs:** Acetylation, methylation, phosphorylation, ubiquitination, and sumoylation act by tag type and site. No general brain-aging rules exist. Histone profiles do not separate normal from impaired older humans.
-- **MicroRNAs (miRNAs):** These 18- to 25-nucleotide noncoding RNAs inhibit messenger RNA (mRNA) translation and travel in circulating exosomes. Consistent brain-aging miRNA shifts or exosomal brain entry remain unestablished.
+- **Histone PTMs:** Acetylation, methylation, phosphorylation, ubiquitination, and sumoylation have effects that may depend on the type of tag and its site. No general brain-aging rules exist. Histone profiles do not separate normal from impaired older humans.
+- **MicroRNAs (miRNAs):** These 18- to 25-nucleotide noncoding RNAs inhibit messenger RNA (mRNA) translation and travel in circulating exosomes. No study has shown consistent miRNA changes with brain aging. It is also unclear whether exosomes can enter the brain.
 
 ### The glymphatic system
 
@@ -386,7 +386,7 @@ Clinical diagnostic criteria for AD have limited accuracy and weak autopsy corre
 | CSF Aβ42/Aβ40 ratio | High | Resolves Aβ42 nonspecificity; **85% to 90%** mean sensitivity and specificity |
 | CSF total tau | High | Tracks AD severity (released on neurodegeneration), but nonspecific |
 | CSF phosphorylated tau (phospho-tau) | High | Quite specific for AD; pairs with Aβ to detect prodromal AD |
-| CSF neurogranin & neurofilament light chain | Moderate | Cytosolic neurodegeneration markers rather than early toxicity |
+| CSF neurogranin and neurofilament light chain | Moderate | Cytosolic proteins that mark neurodegeneration rather than early toxicity. |
 | Tau PET | Uncertain | Predictive value not yet settled |
 | Blood Aβ42, Aβ42/Aβ40, tau, neurofilament light chain | Low | Outperformed by CSF |
 
@@ -401,10 +401,10 @@ Always interpret biomarkers alongside cognitive performance, everyday independen
 ```flow
 Prioritize longitudinal trajectories of CSF biomarkers, MRI, and cognitive scores over single static snapshots (p. 849)
 Prefer CSF biomarkers and amyloid PET over peripheral blood markers for higher predictive power (p. 849)
-Is CSF Aβ42 reduced alone without an Aβ42/Aβ40 ratio (p. 850)?
+Is only CSF Aβ42 low, with no Aβ42/Aβ40 ratio?
 yes: Interpret cautiously because low CSF Aβ42 also occurs in frontotemporal and Lewy body dementias (p. 850)
-no: Combine CSF Aβ42/Aβ40 ratio (85%-90% sensitivity and specificity) with phospho-tau for AD specificity even in prodromal stages (p. 850)
-Pair CSF Aβ and tau with amyloid PET to track progression while remembering total tau reflects overall neurodegeneration severity (p. 850)
+no: Use the CSF Aβ42/Aβ40 ratio, whose mean sensitivity and specificity are 85% to 90%. Combine it with phospho-tau for specificity for AD, even in prodromal stages
+Pair CSF Aβ and tau with amyloid PET to track progression. Remember that total tau reflects how severe the neurodegeneration is
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849–850</a> (also p. 835–837)</p>
@@ -418,20 +418,20 @@ Pair CSF Aβ and tau with amyloid PET to track progression while remembering tot
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| >60 yr | Age when most normal cognitive decline appears to occur (minimal/none at 20–60 yr) | — |
-| >100 million | Projected global dementia cases by 2040 (>20 million in 2000) | — |
-| 5 million/yr | Average global new dementia cases per year | — |
-| 10%–15%/yr | Annual conversion rate from mild cognitive impairment to dementia | — |
+| After age 60 | Most normal cognitive decline appears after this age. It is minimal or nonexistent from 20 to 60. | — |
+| Over 100 million | Dementia cases projected worldwide by 2040. There were over 20 million in 2000. | — |
+| 5 million a year | Average number of new dementia cases worldwide. | — |
+| 10% to 15% a year | Conversion from mild cognitive impairment to dementia. | — |
 | MMSE 30 | Mini-Mental State Examination (MMSE) score of a healthy 80-year-old despite cortical atrophy on magnetic resonance imaging (MRI) | — |
-| ~60 yr | Down syndrome (trisomy 21) mean lifespan | — |
+| About 60 years | Mean lifespan in Down syndrome (trisomy 21). | — |
 | >40 yr | Age when Alzheimer disease pathology is consistently present in Down syndrome (extra amyloid precursor protein gene, `APP`) | — |
-| ~45–50 yr | Werner syndrome typical lifespan (WRN, autosomal recessive) | — |
-| ~40 yr | Berardinelli–Seip syndrome typical lifespan (autosomal recessive) | — |
-| ~20 yr | Cockayne syndrome typical lifespan (ERCC8/ERCC6, autosomal recessive) | — |
-| ~10–15 yr | Hutchinson–Gilford progeria typical lifespan (LMNA, autosomal dominant) | — |
-| ~10 yr | Trichothiodystrophy typical lifespan (autosomal recessive) | — |
-| +2% | Exercise reduces brain volume loss: in one trial, aerobic training grew the anterior hippocampus by 2%, reversing 1–2 yr of age-related loss | 2020 |
-| ~85%–90% | Mean cerebrospinal fluid (CSF) amyloid-β (Aβ) 42/40 ratio sensitivity and specificity for Alzheimer disease | — |
+| About 45 to 50 years | Typical lifespan in Werner syndrome (WRN, autosomal recessive). | — |
+| About 40 years | Typical lifespan in Berardinelli–Seip syndrome (autosomal recessive). | — |
+| About 20 years | Typical lifespan in Cockayne syndrome, which is autosomal recessive. Its genes are ERCC8 and ERCC6. | — |
+| About 10 to 15 years | Typical lifespan in Hutchinson–Gilford progeria (LMNA, autosomal dominant). | — |
+| About 10 years | Typical lifespan in trichothiodystrophy (autosomal recessive). | — |
+| 2% growth | In one trial, aerobic training grew the anterior hippocampus by 2%. This reversed 1 to 2 years of age-related loss. Exercise reduces brain volume loss. | <span class="exam-chip">2020</span> |
+| About 85% to 90% | Mean sensitivity and specificity of the cerebrospinal fluid (CSF) amyloid-β (Aβ) 42/40 ratio for Alzheimer disease. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard pp. 835–850</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (+2%); Harrison 22e, p. 3479 (&gt;40 yr)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>

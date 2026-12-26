@@ -310,7 +310,7 @@ Table 30-12 (p. 431): complications of tube feeding and what to do for each, inc
 | Pulmonary Aspiration | Elevate head of bed ≥ 30° (ideally 45°)<br>Good oral hygiene<br>Postpyloric feeding |
 | Gastrointestinal: gastric retention | Low-fat formula, metaclopramide *[sic — metoclopramide]* |
 | Gastrointestinal: nausea/vomiting | Postpyloric feeding |
-| Gastrointestinal: diarrhea | ↓Delivery rate, ↑fiber, antidiarrheals |
+| Gastrointestinal: diarrhea | Lower the delivery rate, add fiber and give antidiarrheals. |
 | Metabolic complications: hyperglycemia | Routine monitoring glucose, electrolytes |
 | Metabolic complications: fluid and electrolytes | Monitor weight, volume status, free water |
 | Metabolic complications: refeeding syndrome | Monitor phosphate, magnesium, potassium |
@@ -318,7 +318,7 @@ Table 30-12 (p. 431): complications of tube feeding and what to do for each, inc
 | Mechanical problems: tube plugging | Warm water or pancreatic enzyme flushes |
 | Mechanical problems: G-tube, J-tube extubation | First 2–3 weeks after placement: replacement by the original specialist<br>Well-established tract: patient or caregiver gently replaces the tube; a delay of more than 6–12 hours risks closure of the tract<br>No feeding until the position is confirmed by x-ray ([p. 432](?chapter=30#p432)) |
 | Mechanical problems: nasopharyngitis, sinusitis, local pain, epistaxis | Use small-bore flexible tube and avoid prolonged nasal intubation (> 4–6 wks) |
-| Drug interaction considerations: tube feeds ↓ bioavailability (eg, ciprofloxacin, azithromycin) | Hold feedings 15 min before and after medications |
+| Drug interaction considerations: tube feeds lower bioavailability (eg, ciprofloxacin, azithromycin) | Hold feedings 15 min before and after medications. |
 | Drug interaction considerations: frequent medications interrupt nutrition | Alternate medication routes (IV, IM, rectally, transdermal) |
 
 <p class="section-sources">Sources: <a href="?chapter=30#ch30-route">Hazzard Choice of route, pp. 429–432</a> · <a href="?chapter=30#ch30-aspiration">Tubes &amp; formulas, pp. 430–431</a> · <a href="?chapter=30#ch30-delivery">Complications, pp. 431–432</a></p>
@@ -387,14 +387,14 @@ Table 30-15 (p. 434): complications of total parenteral nutrition (TPN) and how 
 
 | Condition | Prevention/management |
 |---|---|
-| Metabolic: fluid overload | Restrict fluid by ↑ macronutrient concentrations |
-| Metabolic: hyperglycemia | ↓ Carbohydrate delivery (rate, concentration), insulin IV; consider ↑ proportion energy from fat |
+| Metabolic: fluid overload | Restrict fluid by raising macronutrient concentrations. |
+| Metabolic: hyperglycemia | Lower carbohydrate delivery (rate and concentration) and give insulin IV. Consider giving more of the energy as fat. |
 | Metabolic: hypoglycemia | Avoid sudden cessation/interruption of TPN |
 | Metabolic: refeeding syndrome | Start/titrate TPN slowly, avoid overfeeding |
-| Metabolic: hypertriglyceridemia | ↓ Fat infusion rates and/or frequency of lipids |
-| Metabolic: hyperchloremic metabolic acidosis | ↑ Acetate/↓ chloride; consider renal/gastrointestinal causes |
-| Metabolic: metabolic alkalosis | Consider renal/gastrointestinal causes; replete K+; ↓ acetate |
-| Metabolic: respiratory (hypercarbia) | ↓ Total calories, ↑ proportion energy from fat |
+| Metabolic: hypertriglyceridemia | Lower the fat infusion rate, the frequency of lipids, or both. |
+| Metabolic: hyperchloremic metabolic acidosis | Raise acetate and lower chloride. Consider renal and gastrointestinal causes. |
+| Metabolic: metabolic alkalosis | Consider renal and gastrointestinal causes, replete potassium and lower acetate. |
+| Metabolic: respiratory (hypercarbia) | Lower total calories and give more of the energy as fat. |
 | Nonmetabolic: line infection | Hand hygiene and maximal barrier precautions during insertion, single-lumen catheter; dedicated TPN line; aseptic line |
 | Nonmetabolic: catheter occlusion | Regular flushes; no line blood draws; urokinase |
 | Hepatic: steatosis/↑ liver function tests | Avoid carbohydrate overfeeding; rule out other causes |

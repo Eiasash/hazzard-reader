@@ -108,9 +108,9 @@ Higher inflammatory markers associate with several adverse aging outcomes, thoug
 **Pathway — drivers and associations of inflammaging (pp. 50–51)**
 
 ```flow
-Chronic PAMPs (herpesviruses, HIV), endogenous DAMPs, defective autophagy, SASP, and lower sex hormones (p. 50) -> Activate innate pattern recognition receptors (PRRs: TLRs, NLRP3 inflammasome) and increase reactive oxygen species (p. 50)
-Persistent baseline elevation of IL-6, TNF-alpha, CRP, and clotting factors (inflammaging) (p. 50) -> Coexists with blunted acute neutrophil chemotaxis, phagocytosis, NETs, and macrophage efferocytosis (p. 51)
-Impaired acute pathogen clearance and prolonged inflammation; inflammaging associates with lower muscle mass and strength, cardiovascular disease, and mortality (pp. 50–51)
+Chronic viruses (herpesviruses, HIV), signals from damaged cells, poor autophagy, secretions of senescent cells and falling sex hormones -> They activate the innate receptors (Toll-like receptors, NLRP3 inflammasome) and raise reactive oxygen species
+IL-6, TNF-alpha, CRP and clotting factors stay high (inflammaging) -> At the same time, neutrophils move, engulf and form traps less well, and macrophages remove fewer dead cells
+Infections are cleared badly and inflammation lasts longer. Inflammaging goes with less muscle mass and strength, cardiovascular disease and mortality
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–52, Table 3-1, Table 3-2</a></p>
@@ -144,9 +144,9 @@ Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4
 **Timeline — T-cell development, thymic involution, and repertoire contraction (pp. 55–57)**
 
 ```flow
-Bone marrow progenitors enter thymic cortex and rearrange TCR beta then alpha chains (p. 55) -> Positive selection (host MHC) and negative selection (delete autoreactive clones) yield naive CD4+ and CD8+ T cells (p. 55)
-Thymic involution replaces epithelium with adipose tissue, cutting output to around 10% by young adulthood (p. 55) -> Scant TRECs in older adults: T-cell pool relies on peripheral division of preexisting cells (p. 55)
-Naive (CD45RA+) T cells drop while CMV drives oligoclonal memory expansion and CD8+ T cells lose CD28 (pp. 56–57)
+Progenitors from the bone marrow enter the cortex of the thymus and rearrange the TCR beta chain, then the alpha chain -> Positive selection keeps cells that recognize the host MHC. Negative selection deletes those that attack the body. Naive CD4+ and CD8+ T cells leave
+Fat replaces the epithelium of the thymus. By young adulthood its output is around 10% -> In older adults TRECs are scarce, so the T cells come from division of cells that already exist
+Naive (CD45RA+) T cells fall. CMV drives a few memory clones to expand, and CD8+ T cells lose CD28
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=3#p52">Hazzard p. 52–59, Table 3-3</a></p>
@@ -187,10 +187,10 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 24% | High-dose vs standard-dose influenza vaccine relative efficacy | — |
+| 24% | Relative efficacy of the high-dose over the standard-dose influenza vaccine. | — |
 | 97% (≥50 yr) | Recombinant zoster vaccine reduction in herpes zoster | — |
 | 90% (≥70 yr) | Recombinant zoster vaccine reduction in herpes zoster | — |
-| 64% → 18% | Live attenuated zoster vaccine protection, ages 60–69 vs over 80 | — |
+| 64% to 18% | Protection from the live attenuated zoster vaccine, at ages 60 to 69 and over 80. | — |
 | ~20% | Experimental low-dose rapamycin increase in flu antibody titer | — |
 | ~10% | Thymic T-cell output by young adulthood vs infancy | — |
 

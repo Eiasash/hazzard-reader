@@ -2,7 +2,11 @@
 
 # Fibromyalgia and Myofascial Pain Syndromes
 
-Fibromyalgia (widespread pain with unrefreshing sleep, fatigue and distress) and myofascial pain syndrome (regional pain from trigger points in taut muscle bands) are common in older adults, are often confused, and often coexist (<a href="?chapter=103#p1643">p1643</a>). Fibromyalgia is diagnosed clinically, with a history, examination and medication review that look for other causes of widespread pain; treatment starts with education and aerobic exercise, and drugs are chosen for the most bothersome symptom and for safety in old age (<a href="?chapter=103#p1643">p1643</a>–<a href="?chapter=103#p1644">1644</a>, <a href="?chapter=103#p1647">p1647</a>). Myofascial pain is found by palpation and treated with three prongs: perpetuating factors, trigger point deactivation and a home exercise program (<a href="?chapter=103#p1656">p1656</a>, <a href="?chapter=103#p1662">p1662</a>).
+Fibromyalgia (widespread pain with unrefreshing sleep, fatigue and distress) and myofascial pain syndrome (regional pain from trigger points in taut muscle bands) are common in older adults, are often confused, and often coexist (<a href="?chapter=103#p1643">p1643</a>).
+
+Fibromyalgia is diagnosed clinically, with a history, examination and medication review that look for other causes of widespread pain; treatment starts with education and aerobic exercise, and drugs are chosen for the most bothersome symptom and for safety in old age (<a href="?chapter=103#p1643">p1643</a>–<a href="?chapter=103#p1644">1644</a>, <a href="?chapter=103#p1647">p1647</a>).
+
+Myofascial pain is found by palpation and treated with three prongs: perpetuating factors, trigger point deactivation and a home exercise program (<a href="?chapter=103#p1656">p1656</a>, <a href="?chapter=103#p1662">p1662</a>).
 
 ## Two syndromes at opposite ends of the pain spectrum
 
@@ -24,7 +28,7 @@ For widespread pain, assess fatigue, sleep, and cognition while seeking a second
 
 **The diagnosis is clinical.** Screening criteria identify candidates, and an experienced clinician confirms the diagnosis after excluding other causes. Specialist clinical evaluation remains the gold standard. Across the 1990, 2010, and 2011 criteria, sensitivity, specificity, and concordance are good.
 
-Still, the authors advise against using screening tools to diagnose fibromyalgia. <a href="?chapter=103#book-figure-103-2">Figure 103-2</a> likewise states that its criteria are for screening. An experienced clinician should make the final diagnosis.
+Still, the authors advise against using screening tools to diagnose fibromyalgia. <a href="?chapter=103#book-figure-103-2">Figure 103-2</a> likewise states that its criteria are for screening.
 
 ### American College of Rheumatology 1990
 
@@ -38,7 +42,7 @@ In 2010, Wolfe and colleagues published criteria requiring no tender-point exami
 
 | Component | Scoring & timeframe | Diagnostic rule |
 | :--- | :--- | :--- |
-| Widespread pain index (WPI), 0–19 | Count 19 listed body areas with pain or tenderness over the past 7 days (jaws, shoulders, arms, hips/buttocks, legs, neck, back, chest, abdomen) | **WPI ≥7 with SS ≥5**, or WPI 3–6 with SS ≥9; symptoms at a similar level for ≥3 months with no other explanatory disorder |
+| Widespread pain index (WPI), 0–19 | Count 19 listed body areas with pain or tenderness over the past 7 days (jaws, shoulders, arms, hips/buttocks, legs, neck, back, chest, abdomen). | Fibromyalgia needs a **WPI of 7 or more with SS of 5 or more**, or a WPI of 3 to 6 with SS of 9 or more. Symptoms have been at a similar level for at least 3 months, and no other disorder explains them. |
 | Symptom severity (SS), 0–12 | Score fatigue, cognitive trouble, and waking unrefreshed (0–3 each, past 7 days), plus lower abdominal pain/cramps, depression, and headache (0–1 each, past 6 months) | Total score adds to 0–31; in the 2011 study, a total of ≥13 yielded 96.6% sensitivity and 91.8% specificity |
 
 **How to read fibromyalgia WPI / SS diagnostic criteria (Figure 103-1, Table 103-1)**
@@ -49,7 +53,9 @@ In 2010, Wolfe and colleagues published criteria requiring no tender-point exami
 
 ### The 2016 revision
 
-The 2016 revision requires a WPI of **7 or more** with a symptom severity score (SSS) of 5 or more (<a href="?chapter=103#book-table-103-1">Table 103-1</a>). Alternatively, it accepts a WPI of 4 to 6 with an SSS of 9 or more. It also requires generalized pain for at least 3 months in 4 of 5 regions. Those five regions are left upper, right upper, left lower, right lower, and axial.
+The 2016 revision requires a WPI of **7 or more** with a symptom severity score (SSS) of 5 or more (<a href="?chapter=103#book-table-103-1">Table 103-1</a>). Alternatively, it accepts a WPI of 4 to 6 with an SSS of 9 or more.
+
+It also requires generalized pain for at least 3 months in 4 of 5 regions. Those five regions are left upper, right upper, left lower, right lower, and axial.
 
 Jaw, chest, and abdomen are excluded from the five regions. This generalized-pain rule reduces misdiagnosis of regional pain syndromes. Dropping the "absence of another disorder" clause makes the diagnosis valid alongside other conditions. Its authors suggest the revised version suits both clinical and research use.
 
@@ -86,7 +92,9 @@ These overlapping conditions are commoner in women. They correlate with sleep di
 
 ## Pathogenesis
 
-**The cause is unknown and multifactorial; abnormal central pain regulation (central sensitization) is thought to play the central role.** Potential triggers include acute pain, trauma, infections (Epstein-Barr virus, Lyme disease, Q fever, viral hepatitis), and psychological stress. A central pain-prone phenotype includes female sex, early-life trauma, and a family history of pain or mood disorders. <a href="?chapter=103#book-table-103-3">Table 103-3</a> summarizes the supporting pathophysiologic evidence.
+**The cause is unknown and multifactorial; abnormal central pain regulation (central sensitization) is thought to play the central role.** Potential triggers include acute pain, trauma, infections (Epstein-Barr virus, Lyme disease, Q fever, viral hepatitis), and psychological stress.
+
+A central pain-prone phenotype includes female sex, early-life trauma, and a family history of pain or mood disorders. <a href="?chapter=103#book-table-103-3">Table 103-3</a> summarizes the supporting pathophysiologic evidence.
 
 **Proposed mechanisms and findings in fibromyalgia pathogenesis**
 
@@ -158,12 +166,13 @@ A targeted laboratory panel may help clarify the diagnosis. Harrison's textbook 
 
 | Condition | Morning stiffness | Key clinical & diagnostic features |
 | :--- | :--- | :--- |
-| Fibromyalgia | Short (<30 min) | Diffuse pain, often worst axially; no synovitis; coexists with other disorders; diagnosed by careful history |
-| Osteoarthritis | Short (<30 min) | Weight-bearing joints, cervical/lumbar spine, distal and proximal interphalangeal and first carpometacarpal joints (spares metacarpophalangeals/wrists); absent or mild synovitis; radiographs rule out other disease |
-| Pseudogout & gout | May be prolonged (pseudorheumatoid pattern) | Pseudogout: symmetrical knees/wrists, chondrocalcinosis, intracellular calcium pyrophosphate dihydrate crystals. Gout: asymmetrical lower limb (first metatarsophalangeal), tophi, intracellular monosodium urate crystals (serum uric acid is not diagnostic) |
+| Fibromyalgia | Short (under 30 min) | Pain is typically diffuse. The worst symptoms are often axial, but the joints themselves are not involved. Other disorders may coexist, and the diagnosis rests on a careful history. |
+| Osteoarthritis | Short (under 30 min) | It affects weight-bearing joints, the cervical and lumbar spine, the distal and proximal interphalangeal joints and the first carpometacarpal joint. It spares the metacarpophalangeals and wrists. Synovitis is absent or mild. Radiographs are used to rule out other disease. |
+| Pseudogout and gout | May be prolonged (pseudorheumatoid pattern) | Pseudogout: usually symmetrical in knees and wrists, with chondrocalcinosis and intracellular calcium pyrophosphate dihydrate crystals. Gout: asymmetrical in the lower limb (first metatarsophalangeal), with tophi and intracellular monosodium urate crystals. Serum uric acid cannot diagnose it. |
 | RA & SLE | Prolonged in RA (>30 min) | RA: synovitis in any synovial joint (spares lumbar spine), may be seronegative. SLE: arthralgias more than arthritis, rash, serositis, nephritis. Both warrant prompt referral |
 | Polymyalgia rheumatica | May last several hours | Shoulder girdle, hip girdle, and neck pain; check for temporal arteritis (headache, jaw claudication, systemic symptoms); ESR and CRP are nonspecific and occasionally normal |
-| Vitamin D deficiency & hypothyroidism | None | Vitamin D deficiency: deep bony pain, proximal pelvic-girdle weakness, bone tenderness, gait imbalance/falls, Looser-Milkman pseudofractures; check serum 25-hydroxyvitamin D. Hypothyroidism: diffuse myalgias/arthralgias, noninflammatory effusions, carpal tunnel, fatigue, mental slowing, cold intolerance |
+| Vitamin D deficiency | None | The pain is deep in the bones, and the muscles of the pelvic girdle are weak. The bones are tender to palpation. Because of this the gait can be unsteady, and the patient may fall. Radiographs may show Looser-Milkman pseudofractures, and the serum 25-hydroxyvitamin D level confirms the deficiency. |
+| Hypothyroidism | None | Muscles and joints ache diffusely, sometimes with noninflammatory effusions. Carpal tunnel syndrome, fatigue and mental slowing can come with it, and so can cold intolerance. |
 
 Review every medication for toxic myopathy. Statins (3-hydroxy-3-methylglutaryl coenzyme A [HMG-CoA] reductase inhibitors) and high-dose corticosteroids cause dose-related myopathy. High-dose here means **30 mg/day** of prednisone equivalents.
 
@@ -176,7 +185,9 @@ Symptoms typically start weeks to months after exposure and resolve after stoppi
 
 ## Fibromyalgia treatment: principles
 
-**Treatment begins with education and targets the most bothersome symptom.** Care combines nonpharmacologic and drug therapy, and overall response is usually modest; exercise has the strongest support, and drugs are added mainly for severe pain or sleep disturbance<span class="study-source-link"> (European League Against Rheumatism, EULAR, 2017)</span>. There are no first-line fibromyalgia treatments, and clinical guidelines vary. Antidepressants and certain antiseizure drugs may help, especially when sleep disruption, depression, or anxiety accompany pain.
+**Treatment begins with education and targets the most bothersome symptom.** Care combines nonpharmacologic and drug therapy, and overall response is usually modest; exercise has the strongest support, and drugs are added mainly for severe pain or sleep disturbance<span class="study-source-link"> (European League Against Rheumatism, EULAR, 2017)</span>.
+
+There are no first-line fibromyalgia treatments, and clinical guidelines vary. Antidepressants and certain antiseizure drugs may help, especially when sleep disruption, depression, or anxiety accompany pain.
 
 Set concrete functional goals, such as a morning walk or shopping trip. At follow-up, verify that pain relief came with useful function. Watch for dizziness, daytime somnolence, or falls.
 
@@ -215,12 +226,14 @@ SNRIs can raise blood pressure, so monitor vital signs. Taking doses with food a
 | SNRI | Book dosing & taper | Efficacy (<a href="?chapter=103#book-table-103-7">Table 103-7</a>) & cautions |
 | :--- | :--- | :--- |
 | Duloxetine | Authors start **20 mg/day** → 60 mg over weeks (<a href="?chapter=103#book-table-103-6">Table 103-6</a>: 30–60 mg/day); taper ≤50% every 1–2 weeks | High grade (++) for pain, sleep, mood, and health-related quality of life (HRQOL); lower grade (+) for fatigue; headache, nausea, diarrhea, hepatotoxicity |
-| Milnacipran | Start 12.5 mg/day → 50 mg twice daily (authors avoid in older adults due to limited data) | Higher grade (++) for fatigue and HRQOL; lower grade (+) for pain, sleep, and mood; headache, nausea |
+| Milnacipran | Start at 12.5 mg a day and go up to 50 mg twice daily. The authors avoid it in older adults, for lack of data. | It has the higher grade (++) for fatigue and HRQOL, and the lower grade (+) for pain, sleep and mood. It causes headache and nausea. |
 | Venlafaxine | 75–100 mg/day (<a href="?chapter=103#book-table-103-6">Table 103-6</a>) | Monitor blood pressure, hepatotoxicity, and discontinuation symptoms |
 
 > Current practice (not the book): Exam: start duloxetine at 20 mg daily and reach 60 mg slowly over at least several weeks. Now: 30 mg daily for 1 week, then 60 mg. <span class="study-source-link">— Cymbalta label, 2023</span>
 
-Below a creatinine clearance (CrCl) of 30 mL/min, avoid duloxetine and cut venlafaxine by at least half<span class="study-source-link"> (AGS Beers Criteria, 2023; Effexor XR label, 2023)</span>. At CrCl 5 to 29 mL/min, limit milnacipran to 25 mg twice daily<span class="study-source-link"> (Savella label, 2025)</span>. Favoring an SNRI over a TCA reflects tolerability, not a mandate to medicate every new patient. When severe generalized pain coexists with depression, duloxetine is a reasonable choice. Titrate slowly to detect intolerance while maintaining education and graded activity.
+Below a creatinine clearance (CrCl) of 30 mL/min, avoid duloxetine and cut venlafaxine by at least half<span class="study-source-link"> (AGS Beers Criteria, 2023; Effexor XR label, 2023)</span>. At CrCl 5 to 29 mL/min, limit milnacipran to 25 mg twice daily<span class="study-source-link"> (Savella label, 2025)</span>.
+
+Favoring an SNRI over a TCA reflects tolerability, not a mandate to medicate every new patient. When severe generalized pain coexists with depression, duloxetine is a reasonable choice. Titrate slowly to detect intolerance while maintaining education and graded activity.
 
 ### Selective serotonin reuptake inhibitors
 
@@ -234,7 +247,7 @@ Pregabalin binds the alpha-2-delta subunit of voltage-gated calcium channels. Fi
 
 Sedation and dizziness are common with both agents, so start low at bedtime and titrate slowly. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists gabapentin 100–600 mg/day (max 1800 mg). It lists pregabalin 150–300 mg/day (max 450 mg) with renal adjustment. <a href="?chapter=103#book-table-103-7">Table 103-7</a> gives pregabalin higher grades for pain, sleep, fatigue, and HRQOL than mood.
 
-Reduce both drugs below CrCl 60 mL/min: halve pregabalin at 30 to 60 mL/min, and start it at 25 to 50 mg daily at 15 to 30 mL/min<span class="study-source-link"> (AGS Beers Criteria, 2023; Lyrica label, 2025)</span>. At CrCl above 30 to 59 mL/min, give gabapentin 400 to 1,400 mg/day<span class="study-source-link"> (Neurontin label, 2022)</span>.
+Reduce both drugs below CrCl 60 mL/min: halve pregabalin at 30 to 60 mL/min, and start it at 25 to 50 mg daily at 15 to 30 mL/min<span class="study-source-link"> (AGS Beers Criteria, 2023; Lyrica label, 2025)</span>. At a CrCl of more than 30 up to 59 mL/min, give gabapentin 400 to 1,400 mg a day<span class="study-source-link"> (Neurontin label, 2022)</span>.
 
 Do not combine either drug with an opioid, except while replacing or reducing the opioid<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
@@ -246,7 +259,7 @@ If a patient cannot walk safely after a dose increase, review the drug before tr
 
 Aside from tramadol, no evidence supports analgesics in fibromyalgia. Tramadol is a weak mu-receptor agonist with serotonin and norepinephrine reuptake inhibition. Three randomized trials showed efficacy. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists **50–100 mg every 6 hours** as needed.
 
-Table 103-6 warns against seizure disorders, serotonin syndrome with antidepressants, sedation, confusion, and renal impairment. Review the entire drug list before adding tramadol to an antidepressant. Harrison's textbook advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects.
+Avoid tramadol in patients with seizures<span class="study-source-link"> (<a href="?chapter=103#book-table-103-6">Table 103-6</a>)</span>. It may cause sedation and confusion, and serotonin syndrome with SSRIs or other antidepressants. The dose is adjusted for renal failure. Review the entire drug list before adding tramadol to an antidepressant. Harrison's textbook advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects.
 
 Over age 75, limit immediate-release tramadol to 300 mg/day<span class="study-source-link"> (FDA tramadol label, 2025)</span>. Below CrCl 30 mL/min, give it every 12 hours, with a daily maximum of 200 mg<span class="study-source-link"> (FDA tramadol label, 2025)</span>. Avoid the extended-release form below CrCl 30 mL/min, and check sodium when starting or changing the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
@@ -254,7 +267,7 @@ Over age 75, limit immediate-release tramadol to 300 mg/day<span class="study-so
 
 Growth hormone trials showed modest pain and fatigue gains but do not support routine use. Thyroid hormone, dehydroepiandrosterone (DHEA), and calcitonin lack broad acceptance. Rigorous trials do not support nutritional supplements, herbal medicines, guaifenesin, or vitamins. Low-dose naltrexone improved inflammation, pain, and function in small uncontrolled studies.
 
-Repleting vitamin D deficiency may reduce pain and improve function. Check **25-hydroxyvitamin D** routinely in older adults for falls and osteoporosis. Cannabis recommendations rely on clinical experience and uncontrolled studies rather than rigorous randomized trials.
+Repleting vitamin D deficiency may reduce pain and improve function. Because of the risk of falls and osteoporosis, check **25-hydroxyvitamin D** routinely in older adults. Cannabis recommendations rely on clinical experience and uncontrolled studies rather than rigorous randomized trials.
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard p. 1647</a>, <a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a>; Harrison 22e, p. 2965</p>
 
@@ -268,7 +281,7 @@ Repleting vitamin D deficiency may reduce pain and improve function. Check **25-
 | :--- | :--- |
 | Aerobic & strength exercise | Individualize intensity and start low, advancing slowly; during post-exertional flares, modify rather than stop activity. Water aerobics may benefit those struggling with traditional physical therapy; strength training (less robust evidence than aerobic exercise) helps deconditioned patients, who may be up to **30%** weaker than controls. |
 | Cognitive-behavioral therapy (CBT) & mindfulness | CBT helps patients who catastrophize and works well via telemedicine or internet delivery. Meditation and mindfulness may improve sleep, symptom severity, and stress; cognitive methods work best within an interdisciplinary program alongside education and exercise. |
-| Complementary & physical modalities | Randomized acupuncture trials show safety and benefit (none exclusively in older adults); two tai chi trials improved pain, sleep, and function; an 8-week yoga program matched standard care. Weak evidence supports chiropractic care, massage, interferential current, and ultrasound. |
+| Complementary and physical modalities | Randomized acupuncture trials show effectiveness, though none was done exclusively in older adults. Two tai chi trials showed better pain, sleep and function. An 8-week yoga program improved symptoms about as much as standard care. Weak evidence supports chiropractic care, massage, interferential current and ultrasound. |
 
 ### Algorithm and measuring response
 
@@ -281,13 +294,13 @@ Each decision point requires **at least 30% less pain and significantly improved
 **Algorithm — stepped-care management of fibromyalgia (p. 1647, p. 1652–1654)**
 
 ```flow
-Confirm fibromyalgia clinically, treat or refer sleep and mood disorders, stop fatigue-inducing drugs, and provide tailored education (p. 1647, p. 1652)
-Cardiac risk or cardiac symptoms present before aerobic exercise (p. 1652)?
-yes: Perform cardiac stress testing, treat coronary disease, and then initiate cleared individualized aerobic exercise (p. 1652)
-no: Start individualized aerobic exercise via physical therapy (20 min, 2-3 times/wk), with optional tai chi, yoga, or acupuncture [pp. 1652–1654]
-At least 30% pain reduction and significantly improved function on FIQ (p. 1652, p. 1654)?
-yes: Maintain ongoing exercise and consider gradual drug tapering if improvement is sustained (p. 1652)
-no: Add CBT with or without stepped-care drugs (prefer SNRI over TCA, or low bedtime gabapentinoid), then multidisciplinary pain program if refractory (p. 1647, p. 1649, p. 1652)
+Confirm fibromyalgia clinically and explain it to the patient. Treat sleep and mood disorders or refer the patient, and stop drugs that cause fatigue
+Does the patient have a cardiac risk or cardiac symptoms?
+yes: Do a cardiac stress test and treat coronary disease first. Then start aerobic exercise that fits the patient
+no: Start aerobic exercise with a physical therapist, 20 minutes 2 to 3 times a week. Tai chi, yoga or acupuncture can be added
+Is the pain at least 30% less, and is function on the FIQ much better?
+yes: Keep up the exercise, and consider tapering the drugs slowly if the improvement lasts
+no: Add CBT, with or without a drug. Prefer an SNRI to a TCA, or give a low dose of a gabapentinoid at bedtime. If this fails, refer to a multidisciplinary pain program
 ```
 
 - **Function and work:** 11 daily tasks scored 0 to 3, days feeling good, and missed workdays.
@@ -322,9 +335,13 @@ Chronic MPS and fibromyalgia share central sensitization, though not all fibromy
 
 **The diagnosis rests on palpation.** Clinicians find a taut band, an exquisitely tender MTrP nodule, and reproduction of the patient's pain under sustained pressure. Pain may radiate beyond the MTrP (<a href="?chapter=103#book-figure-103-5">Figure 103-5</a>). <a href="?chapter=103#book-figure-103-6">Figure 103-6</a> also notes a painful limit to full stretch.
 
-- **History:** Onset may be abrupt from acute overload, direct trauma, or chilling a tired muscle. Gradual onset follows poor posture, stress, repetitive strain, or visceral, viral, metabolic, or arthritic disease. Overactivity, firm muscle pressure, cold, stress, and acute illness worsen pain. Gentle activity, stretching, massage, moist heat, and brief rest ease it. Weakness, paresthesias, gait change, limited motion, and autonomic signs (piloerection, sweating, temperature change) may accompany it.
+- **History:** Onset may be abrupt from acute overload, direct trauma, or chilling a tired muscle. Gradual onset follows poor posture, stress, repetitive strain, or visceral, viral, metabolic, or arthritic disease.
+- Overactivity, firm muscle pressure, cold, stress, and acute illness worsen pain. Gentle activity, stretching, massage, moist heat, and brief rest ease it.
+- Weakness, paresthesias, gait change, limited motion, and autonomic signs (piloerection, sweating, temperature change) may accompany it.
 - **Active vs. latent MTrPs:** Active MTrPs cause spontaneous symptoms, whereas latent MTrPs hurt only on compression. Latent MTrPs can develop contralaterally as compensation. Compression may trigger a "jump sign" (verbal or nonverbal pain reaction). Needling or snapping palpation can elicit a local twitch response (LTR), an involuntary brief contraction of the taut band.
-- **Examination technique (<a href="?chapter=103#book-table-103-9">Table 103-9</a>):** Perform a general musculoskeletal, neurologic, and mobility exam first. Assess strength, tone, range of motion, scoliosis, kyphosis, leg-length discrepancy, and gait. Relax both patient and examiner, then palpate the nonpainful side first. Check overlying skin mobility (reduced over chronic MPS), sweep across fibers for taut bands, and palpate perpendicular for MTrPs. Examine the abdomen or pelvis when abdominal or pelvic MPS is present.
+- **Examination technique (<a href="?chapter=103#book-table-103-9">Table 103-9</a>):** Perform a general musculoskeletal, neurologic, and mobility exam first. Assess strength, tone, range of motion, scoliosis, kyphosis, leg-length discrepancy, and gait.
+- Relax both patient and examiner, then palpate the nonpainful side first. Check overlying skin mobility (reduced over chronic MPS), sweep across fibers for taut bands, and palpate perpendicular for MTrPs.
+- Examine the abdomen or pelvis when abdominal or pelvic MPS is present.
 - **Confirming reproduction:** Ask what the patient feels and where without suggesting referral patterns. Reproducing the patient's familiar pain is a diagnostic criterion; a new tender spot alone is not. Needling, surface EMG, thermography, ultrasound, elastography, and Doppler have limitations and are not routine diagnostic tools.
 
 ### Low back and leg examination
@@ -333,7 +350,7 @@ Chronic MPS and fibromyalgia share central sensitization, though not all fibromy
 
 The FABER test is positive when pain arises in the back rather than groin, buttock, or leg. Palpate firmly (about **4 kg**) over the piriformis, tensor fasciae latae, iliotibial band, and paralumbar muscles. Examine the gluteus medius prone or side-lying.
 
-By the original ACR clinical criteria (Table 103-10 prints a shortened form; see Book quirks), hip osteoarthritis requires hip pain plus one of two clinical patterns. Either pattern establishes the diagnosis:
+By the original ACR clinical criteria, hip osteoarthritis requires hip pain plus either of the patterns below. Each pattern establishes the diagnosis:
 
 - Internal rotation ≥15 degrees with painful internal rotation, morning stiffness ≤60 minutes, and age over 50.
 - Internal rotation <15 degrees with ESR ≤45 mm/h. If no ESR is available, hip flexion ≤115 degrees qualifies.
@@ -352,10 +369,10 @@ By the original ACR clinical criteria (Table 103-10 prints a shortened form; see
 | Deep gluteal pain (piriformis & gluteus minimus) | Piriformis: intense gluteal pain, low back, buttock, and posterior thigh pain (worse sitting, standing, walking), sometimes external leg rotation. Gluteus minimus: hip pain on walking, limp, difficulty rising from a chair | Piriformis taut bands entrap the sciatic nerve; gluteus minimus MTrP palpation may provoke a thigh jerk. Pain reproduction does not exclude hip OA or lumbar disease |
 | Trapezius | Upper: posterolateral neck to mastoid ("tension neckache"), jaw angle, temple, or orbit with dizziness. Middle: burning beside C7–T3 or acromial ache. Lower: high paracervical area, mastoid, acromion, suprascapular region | Full contralateral rotation hurts and contralateral side-bending is restricted; perpetuated by whiplash and poor computer ergonomics |
 | Levator scapulae | Neck angle, medial scapular border, and posterior shoulder | Restricted neck motion with pain on contralateral bending and rotation; triggered by prolonged abnormal posture and neck rotation |
-| Upper & lower back (paraspinals) | Parathoracic pain (erector spinae, semispinalis, multifidus, rotatores) refers to scapula or lower anterior chest; paralumbar pain refers to buttocks or lower abdomen | Triggered by acute overload or vertebral compression fracture; reduced spinal motion. Axial spondylosis causes neuropathic MPS (Chan Gunn) without radiculopathy; core strengthening treats pain and lowers future fracture risk |
-| Pseudotrochanteric bursitis (tensor fasciae latae [TFL]) | Hip and lateral thigh pain, sometimes extending along the iliotibial band to the knee | Poor sitting tolerance, trouble walking fast or lying on the affected side (or opposite side without a knee pillow); limited hip extension/adduction and slight standing hip flexion; exclude L4 radiculopathy and meralgia paresthetica |
-| Postherpetic MPS | Segmental pain along affected dermatome | Axial spondylosis and varicella-zoster virus sensitize dorsal horn neurons; taut bands entrap spinal nerves while guarding creates contraction knots; treat both neuropathy and MPS |
-| Visceral & latent syndromes | Pelvic floor (chronic pelvic pain), urologic (interstitial cystitis, urgency-frequency), masticatory (toothache), abdominal wall, intercostal (post-thoracotomy), temporomandibular joint | Can persist after visceral disease resolves. Latent MTrPs cause painless dysfunction: masticatory MTrPs with tinnitus; trapezius with dizziness; cervical with dizziness, imbalance, and tinnitus |
+| Upper & lower back (paraspinals) | Parathoracic pain (erector spinae, semispinalis, multifidus, rotatores) refers to scapula or lower anterior chest; paralumbar pain refers to buttocks or lower abdomen | Sudden muscle overload or a vertebral compression fracture can set it off. Spinal range of motion is reduced. Axial spondylosis causes neuropathic MPS (Chan Gunn) without radiculopathy. Core strengthening treats the pain and lowers the risk of future vertebral compression fractures. |
+| Pseudotrochanteric bursitis (tensor fasciae latae [TFL]) | Hip and lateral thigh pain, sometimes extending along the iliotibial band to the knee | Patients sit poorly and have trouble walking fast or lying on the affected side. Lying on the other side may need a pillow between the knees. Hip extension and adduction are restricted, and patients tend to stand with the hip slightly bent. Exclude L4 radiculopathy and meralgia paresthetica. |
+| Postherpetic MPS | Segmental pain along affected dermatome | Axial spondylosis and varicella-zoster virus (VZV) sensitize dorsal horn neurons, and taut muscle bands then entrap the spinal nerves. When the patient guards the area for a long time, contraction knots may form. For the best pain relief, both the nerve pain and the muscle pain may need treatment. |
+| Visceral & latent syndromes | Pelvic floor (chronic pelvic pain), urologic (interstitial cystitis, urgency-frequency), masticatory (toothache), abdominal wall, intercostal (post-thoracotomy), temporomandibular joint | MPS can persist after the visceral disease resolves. Latent trigger points can disturb function without pain. In the masticatory muscles this has been linked with tinnitus, and in the trapezius with dizziness. Cervical MPS may cause dizziness, imbalance and tinnitus. |
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1658">Hazzard p. 1658–1661</a></p>
 
@@ -363,7 +380,9 @@ By the original ACR clinical criteria (Table 103-10 prints a shortened form; see
 
 **Treat MPS in two phases across three prongs: address perpetuating factors, deactivate MTrPs, and build a home exercise program.** Phase 1 targets pain control by deactivating trigger points, restoring circulation, and reducing nociceptive input. Phase 2 delivers deep conditioning through muscle stretching, neurodynamic and joint mobilizations, orthotics, and strengthening.
 
-- **Perpetuating factors:** Correct underlying drivers: spondylosis, scoliosis, hip or knee OA, and repetitive wheelchair or computer strain. Break prolonged static posture with light movement per the Cinderella hypothesis. Treat psychological stress with CBT, mood, and sleep care, and address hormonal imbalance. Correct vitamin B1, B6, B12, C, D, and folate deficiencies, repleting vitamin D even without MPS trials. Occupational and physical therapists teach proper body mechanics.
+- **Perpetuating factors:** Correct underlying drivers: spondylosis, scoliosis, hip or knee OA, and repetitive wheelchair or computer strain. Break prolonged static posture with light movement per the Cinderella hypothesis.
+- Treat psychological stress with CBT, mood, and sleep care, and address hormonal imbalance. Correct vitamin B1, B6, B12, C, D, and folate deficiencies, repleting vitamin D even without MPS trials.
+- Occupational and physical therapists teach proper body mechanics.
 - **Leg length & posture:** A shoe lift may be helpful for a sudden leg-length discrepancy after total hip replacement. In chronic discrepancy, it can disrupt compensation and provoke falls, so treat pelvic and lower-limb muscle dysfunction first. For severe kyphosis from vertebral compression fractures, consider a walker to unload the spine.
 - **Self-care first (<a href="?chapter=103#book-figure-103-6">Figure 103-6</a>):** Begin with self-stretching, self-massage, assistive devices, home exercise, and heat or ice. Add safe over-the-counter analgesics such as acetaminophen, plus topical menthol, capsaicin, or lidocaine. Progress to physical therapy, physiatry, or chiropractic for assisted stretching, spray-and-stretch, massage, and myofascial release.
 - **Target response:** Aim for **at least 30% less pain and significantly improved function**. Track daily tasks, mobility, work, and recreation. Pain relief without improved regional function warrants re-evaluating the diagnosis and remaining mechanical obstacles.
@@ -371,10 +390,10 @@ By the original ACR clinical criteria (Table 103-10 prints a shortened form; see
 **Algorithm — two-phase, three-pronged management of myofascial pain syndrome (p. 1662–1664)**
 
 ```flow
-Confirm MPS on palpation (taut band, tender MTrP nodule, familiar pain reproduction) and identify mechanical, postural, vitamin, or mood perpetuating factors (p. 1656, p. 1662) -> Phase 1 (pain control): start self-stretching, self-massage, heat or ice, safe over-the-counter or topical options, and physical therapy myofascial release while correcting perpetuating factors (p. 1662, p. 1663)
-At least 30% pain reduction and improved regional function achieved (p. 1663)?
-yes: Advance to Phase 2 (deep conditioning): targeted stretching, joint and neurodynamic mobilization, strengthening, and sustained home exercise program (p. 1662, p. 1664)
-no: Escalate to trigger point intervention (dry needling, or anesthetic with or without corticosteroid) plus home exercise, reassess perpetuating factors or coexisting fibromyalgia, and consider interdisciplinary pain clinic (p. 1663, p. 1664)
+Confirm MPS by palpation, and look for what keeps it going: a mechanical cause, posture, lack of vitamins or mood -> Phase 1, pain control: self-stretching, self-massage, heat or ice, safe topical or over-the-counter options, and myofascial release by a physical therapist
+Is the pain at least 30% less, and does the region work better?
+yes: Go on to phase 2, deep conditioning: stretching, joint and nerve mobilization, strengthening and a lasting home exercise program
+no: Treat the trigger point by dry needling, or with an anesthetic, with or without a corticosteroid. Continue the home exercise, look again for what keeps the pain going or for fibromyalgia, and consider an interdisciplinary pain clinic
 ```
 
 **Invasive myofascial pain interventions and supporting evidence**
@@ -407,21 +426,21 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| ≥30% | Target pain reduction alongside improved function on the 20-item Fibromyalgia Impact Questionnaire (FIQ); same target in myofascial pain | — |
-| 20 min, 2–3×/wk | Aerobic exercise regimen; exercise is the only "strong for" therapy (European League Against Rheumatism, EULAR) | — |
-| ≥3 mo | Minimum widespread pain duration required across diagnostic criteria | — |
+| At least 30% less pain | The target, together with significantly improved function. The 20-question Fibromyalgia Impact Questionnaire (FIQ) tracks it. The same target applies in myofascial pain. | — |
+| 20 minutes, 2 to 3 times a week | The aerobic exercise regimen that helped. Exercise is the only "strong for" therapy (European League Against Rheumatism, EULAR). | — |
+| At least 3 months | Minimum widespread pain duration required across diagnostic criteria. | — |
 | ≥11/18 | American College of Rheumatology (ACR) 1990 tender-point cutoff (sensitivity 88.4%, specificity 81.1%; Wolfe 1990) | — |
 | WPI ≥7 + SS ≥5 | Widespread pain index (WPI) with symptom severity (SS) score, 2011 and 2016; or WPI 3–6 + SS ≥9 (2016: 4–6); 2016 adds ≥4/5 regions | — |
-| Total ≥13 | Cutoff with 96.6% sensitivity and 91.8% specificity. From the 2011 self-report survey. Uses the WPI + SS scale (0–31) | — |
-| ≥6/9 regions | ACTTION-APS Pain Taxonomy (AAPT) 2019 pain-site cutoff plus moderate-to-severe sleep/fatigue | — |
+| Total of 13 or more | This cutoff is 96.6% sensitive and 91.8% specific. It comes from the 2011 self-report survey. The scale adds the WPI and SS scores, from 0 to 31. | — |
+| At least 6 of 9 regions | The pain sites required by the ACTTION-APS Pain Taxonomy (AAPT). It also needs moderate fatigue or sleep disturbance. The criteria date from 2019. | — |
 | 30 mg per day | High-dose prednisone equivalents linked to toxic steroid myopathy (exclude) | — |
 | 20–60 mg/day | Duloxetine: authors start 20 mg and reach 60 mg over weeks; avoid at creatinine clearance (CrCl) <30 mL/min | — |
 | 75–100 mg/day | Venlafaxine dose (reduce 25%–50% at CrCl 30–89 mL/min) | — |
 | ≤20 mg/day | Maximum citalopram dose >60 y<span class="study-source-link"> [Ch. 60]</span>. Now: applies >65 y (QT prolongation) | — |
-| 150–300 mg/day | Pregabalin target (max 450 mg/day; reduce at CrCl <60 mL/min) | — |
+| 150–300 mg/day | Pregabalin target. The maximum is 450 mg a day. Reduce the dose below a CrCl of 60 mL/min. | — |
 | 100–600 mg/day | Gabapentin dose (max 1800 mg/day; reduce at CrCl <60 mL/min) | — |
-| 50–100 mg every 6 h | Tramadol immediate-release as needed; max 300 mg/day over 75 yr; every 12 h, max 200 mg/day, at CrCl <30 mL/min | — |
-| QTc >500 ms | Corrected QT (QTc) above which a tricyclic antidepressant (TCA) is not started or continued (or a rise ≥60 ms) | — |
+| 50 to 100 mg every 6 h | Immediate-release tramadol as needed. Over age 75, give no more than 300 mg/day. Below a CrCl of 30 mL/min, give it every 12 hours, up to 200 mg a day. | — |
+| QTc over 500 ms | Do not start or continue a tricyclic antidepressant (TCA) above this corrected QT (QTc), or after a rise of 60 ms or more. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1664</a> · Wolfe et al., J Rheumatol 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a84c59a354c18de39d822ccd,mcq-70ad7b8acd5368cde6d6a062">Asked 2x · 2026, 2025</a></p>

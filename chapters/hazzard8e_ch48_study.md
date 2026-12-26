@@ -2,7 +2,9 @@
 
 # Elder Mistreatment
 
-Elder mistreatment — physical, sexual or psychological abuse, neglect, abandonment and financial exploitation — is common and underrecognized: studies suggest as many as 10% of community-dwelling older adults are affected each year, yet as few as 1 in 24 cases reach the authorities (<a href="?chapter=48#p720">p. 720</a>). With no reliable forensic marker yet, a high index of suspicion, separate interviews and a system-by-system examination are the tools for finding it (<a href="?chapter=48#p719">pp. 719</a>, <a href="?chapter=48#p722">722–724</a>); management starts with the victim's safety and turns on decision-making capacity (<a href="?chapter=48#p723">pp. 723–725</a>).
+Elder mistreatment — physical, sexual or psychological abuse, neglect, abandonment and financial exploitation — is common and underrecognized: studies suggest as many as 10% of community-dwelling older adults are affected each year, yet as few as 1 in 24 cases reach the authorities (<a href="?chapter=48#p720">p. 720</a>).
+
+With no reliable forensic marker yet, a high index of suspicion, separate interviews and a system-by-system examination are the tools for finding it (<a href="?chapter=48#p719">pp. 719</a>, <a href="?chapter=48#p722">722–724</a>); management starts with the victim's safety and turns on decision-making capacity (<a href="?chapter=48#p723">pp. 723–725</a>).
 
 In Israel, a reasonable ground to think that the person responsible for a helpless older adult has harmed or neglected him obliges the physician to report (Israeli context, below).
 
@@ -142,9 +144,13 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 
 ### Interviewing and examining
 
-**Interview the patient and the alleged perpetrator separately and alone.** Ask calmly and candidly about unexplained injuries, since shame, embarrassment, or fear of retribution often keeps victims silent. A patient who falls quiet when a companion enters, or whose companion insists on answering, requires a private interview. Reception staff and home care nurses often spot early clues such as caustic interaction, poor hygiene, or missed appointments.
+**Interview the patient and the alleged perpetrator separately and alone.** Ask calmly and candidly about unexplained injuries, since shame, embarrassment, or fear of retribution often keeps victims silent.
 
-Interviewing the suspected abuser is delicate and potentially dangerous. Given an empathetic, nonjudgmental ear, abusers sometimes describe their stresses and actions at length. Graphic confrontation may cause the abuser to isolate the victim from care. Ask the caregiver separately about recent stresses, their understanding of the patient's care needs, and their explanation for injuries; avoid confrontation and enlist experienced professionals when possible.
+A patient who falls quiet when a companion enters, or whose companion insists on answering, requires a private interview. Reception staff and home care nurses often spot early clues such as caustic interaction, poor hygiene, or missed appointments.
+
+Interviewing the suspected abuser is delicate and potentially dangerous. Given an empathetic, nonjudgmental ear, abusers sometimes describe their stresses and actions at length. Graphic confrontation may cause the abuser to isolate the victim from care.
+
+Ask the caregiver separately about recent stresses, their understanding of the patient's care needs, and their explanation for injuries; avoid confrontation and enlist experienced professionals when possible.
 
 A structured assessment covers history, behavior, physical findings, and labs (<a href="?chapter=48#ch48-assessment">Table 48-3</a>). Always ask permission before touching the patient, and avoid forcing repeated retellings.
 
@@ -162,10 +168,10 @@ A structured assessment covers history, behavior, physical findings, and labs (<
 **Algorithm — clinical evaluation of suspected elder mistreatment (p. 722–725)**
 
 ```flow
-Maintain high suspicion for unexplained trauma, recurrent chronic-disease decompensation, or caregiver interference (p. 719, p. 722) -> Interview patient and alleged perpetrator separately and alone with calm, trauma-informed questions (p. 722, p. 723, p. 725) -> Perform system-by-system exam, cognitive testing, targeted labs, and check for >5 cm bruises or cheek, neck, and ear injuries (p. 722, p. 724)
-Cognitively intact primary-care patient eligible for EASI screening (p. 722)?
-yes: Administer 6-item EASI (yes on Q2-6 raises concern, sensitivity 0.47, specificity 0.75) alongside clinical judgment (p. 722, p. 723)
-no: Rely on private history, collateral observations, multidisciplinary assessment, and physical and cognitive exam rather than EASI (p. 722, p. 724)
+Think of it when an injury is not explained, when a chronic disease gets worse again and again, or when the caregiver interferes -> Talk to the patient and to the suspect separately, each alone, calmly -> Examine every system, test cognition, order the laboratory tests that fit, and look for bruises over 5 cm and for injuries of the cheek, neck and ear
+Is this a primary care patient with intact cognition, for whom the EASI is meant?
+yes: Use the EASI together with your judgment. A yes to any of questions 2 to 6 raises concern. Its sensitivity is 0.47 and its specificity 0.75
+no: The EASI is not validated here. Rely on a private history, on what others saw, on the team, and on the physical and cognitive examination
 ```
 
 ### In the emergency department
@@ -197,7 +203,7 @@ Mistreatment is associated with more ED visits, hospitalizations, dementia, depr
 |---|---|
 | Before an episode | Recognize triggers such as alcohol use; identify helpful neighbors or relatives; save local shelter numbers; pack cash, cards, keys, and identification; practice a mock emergency call and a danger code |
 | During an episode | Activate the plan quickly and discreetly; briefly appease the abuser if safe; use self-defense tools only with extreme caution |
-| After an episode | Expect family violence, a chronic problem, usually to recur and escalate; change locks promptly; consider a protection order; inform neighbors and the landlord the abuser no longer lives there |
+| After an episode | Family violence is a chronic problem that usually recurs and escalates. Change the locks as soon as possible. Strongly consider a protection order. Tell neighbors and the landlord that the abuser no longer lives there. |
 
 ### Capacity decides the route
 
@@ -208,13 +214,13 @@ A victim with capacity who stays home should hear that family violence tends to 
 **Algorithm — safety-first and capacity-guided management of elder mistreatment (p. 723–725)**
 
 ```flow
-Assess immediate physical danger and make victim safety the first priority (p. 723)
-Acute threat of violence or immediate danger present (p. 723, p. 724)?
+Is the patient in physical danger now? The safety of the victim comes first
+Is there an acute threat of violence, or immediate danger?
 yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care (p. 724), and report to a social worker appointed by law or to the police (Israeli Penal Law 368D)
 no: Create safety plan, report under Israeli Penal Law 368D, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725)
-Does the victim retain decision-making capacity (p. 724, p. 725)?
-yes: Educate that family violence escalates, review three-phase safety plan, and remain an available resource even if services are refused (p. 725)
-no: Document objective incapacity for the guardianship proceeding and help prevent appointing the alleged abuser as guardian (p. 724, p. 725)
+Does the victim have the capacity to decide?
+yes: Explain that violence in the family gets worse, go over the safety plan for before, during and after an attack, and stay available even if the patient refuses services
+no: Document the incapacity objectively for the guardianship, and help to prevent that the suspect becomes the guardian
 ```
 
 ### Community services and trauma-informed care
@@ -247,7 +253,9 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it (below).
 
-Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent. Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
+Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent.
+
+Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
 
 Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
 
@@ -264,18 +272,18 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 |---|---|---|
 | ≥ 24 h | Minimum inpatient admission for suspected elder mistreatment needing hospitalization (or immediate alternative protection) | 2026 |
 | ≥ 18 years | Minimum age defining adult family or co-resident responsible person | 2026, 2023 |
-| Up to 10% | Yearly elder mistreatment prevalence in community older adults | — |
-| Nearly 50% | Caregiver mistreatment prevalence in dementia (multiple smaller studies) | — |
-| As few as 1 in 24 | Estimated proportion of mistreatment cases identified by authorities | — |
-| 3× | Mortality risk multiplier associated with elder mistreatment | — |
-| > 5 cm | Bruises more often large (> 5 cm) in physical abuse (face, lateral right arm, posterior torso; one study) | — |
+| Up to 10% | The share of community-dwelling older adults who are mistreated each year. |
+| Nearly 50% | How many people with dementia are mistreated by caregivers, in several smaller studies. |
+| As few as 1 in 24 | The share of elder mistreatment cases that the authorities identify. |
+| Threefold | How much higher the risk of death is in victims of mistreatment. |
+| Over 5 cm | In one study, physically abused older adults more often had bruises this large, on the face, lateral right arm, or posterior torso. |
 | 22% vs 3% | Left cheek or zygoma injury: abuse versus accidental fall | — |
 | 15% vs 0% | Neck injury frequency: abuse versus accidental fall | — |
 | 6% vs 0% | Ear injury frequency: abuse versus accidental fall | — |
 | 5 + 1 items | Elder Abuse Suspicion Index (EASI) over 12 months; "yes" on Q2–6 prompts concern | — |
-| 0.47 / 0.75 | EASI sensitivity / specificity, validated only in cognitively intact primary-care patients | — |
-| > 50% | Long-term care nursing aides hit by a resident yearly | — |
-| 20.2% | Monthly resident-to-resident mistreatment in long-term care | — |
+| 0.47 and 0.75 | EASI sensitivity and specificity, validated only in cognitively intact primary care patients. |
+| Over 50% | The share of long-term care nursing aides who are hit by a resident each year. |
+| 20.2% | The share of nursing-home residents who had a mistreatment event involving another resident within one month. |
 | Caregiver-present silence | Refusal to answer while caregiver is present signals psychological mistreatment; interview patient alone | 2022 |
 
 <p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a>; Rosen et al., Ann Emerg Med, 2020; Lachs et al., Ann Intern Med, 2016; MoH circular 22/03, s. 9 (24 h); Penal Law s. 368A (18 years)</p>
@@ -348,8 +356,10 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 | History of frequent injuries |
 | Recurrent visits for similar injuries or conditions (e.g., dehydration, pressure sores, unexplained weight loss) |
 
-- **Virtual visits, trauma-informed care, and caregiver interviews:** During **telemedicine visits**, verify that no one is off-camera within earshot and that the patient feels safe speaking openly. Extend trauma-informed principles (plain language, explaining sensitive exam steps beforehand, cultural sensitivity to age and gender norms) to **care partners** as well. Contrary to common assumptions, caregivers interviewed privately without shame are often willing to acknowledge stressors, physical inability to turn or transfer patients, or gaps in dementia-care training; also watch for **cognitive impairment in aging spousal caregivers**.
-- **Universal education versus screening:** Asking a single question ("do you feel safe at home?") is insensitive because patients may misinterpret it or fear institutionalization, and the **U.S. Preventive Services Task Force** finds insufficient evidence to recommend universal healthcare screening. A **universal education** approach—briefly normalizing healthy relationships and explaining health risks of mistreatment for all patients (as in the "Aging with Respect" resource card)—was more effective and acceptable than traditional screening in younger populations and has been adapted for older adults.
+- **Virtual visits, trauma-informed care, and caregiver interviews:** During **telemedicine visits**, verify that no one is off-camera within earshot and that the patient feels safe speaking openly. Extend trauma-informed principles (plain language, explaining sensitive exam steps beforehand, cultural sensitivity to age and gender norms) to **care partners** as well.
+- Contrary to common assumptions, caregivers interviewed privately without shame are often willing to acknowledge stressors, physical inability to turn or transfer patients, or gaps in dementia-care training; also watch for **cognitive impairment in aging spousal caregivers**.
+- **Universal education versus screening:** Asking a single question ("do you feel safe at home?") is insensitive because patients may misinterpret it or fear institutionalization, and the **U.S. Preventive Services Task Force** finds insufficient evidence to recommend universal healthcare screening.
+- A **universal education** approach—briefly normalizing healthy relationships and explaining health risks of mistreatment for all patients (as in the "Aging with Respect" resource card)—was more effective and acceptable than traditional screening in younger populations and has been adapted for older adults.
 
 **Questions and phrases for discussing safe and healthy relationships**
 
@@ -363,7 +373,8 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 | **Link to health** | "When someone in your life threatens, hurts, or harms you, it can lead to feeling sad or anxious, not talking to or seeing your friends and family, and developing health problems." |
 | **Safe-space reassurance** | "You are not alone. If you are experiencing any of these things, this is a safe place to discuss them, or you can discuss them with someone else you trust." |
 
-- **Focused primary care exam and sexual assault pathway:** Under clinic time constraints, prioritize a **full skin examination** (including **back/buttocks** and **feet/toenails**) and an **intraoral examination**. New genitourinary symptoms in a patient with dementia or in a facility should always prompt consideration of **sexual abuse**; when trauma or vaginal bleeding is found, consider ED referral for a forensic sexual assault evaluation (obtain consent from capable patients; incapacitated patients may under some circumstances assent to a passive exam with guardian consent).
+- **Focused primary care exam and sexual assault pathway:** Under clinic time constraints, prioritize a **full skin examination** (including **back/buttocks** and **feet/toenails**) and an **intraoral examination**.
+- New genitourinary symptoms in a patient with dementia or in a facility should always prompt consideration of **sexual abuse**; when trauma or vaginal bleeding is found, consider ED referral for a forensic sexual assault evaluation (obtain consent from capable patients; incapacitated patients may under some circumstances assent to a passive exam with guardian consent).
 
 **Physical signs suspicious for potential elder mistreatment**
 
@@ -403,13 +414,15 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 | Expired or unmarked medication bottles, or multiple bottles of a single medication |
 | Broken windows |
 
-- **Imaging and laboratory clues:** Unlike pediatric abuse, **no fracture or injury pattern is diagnostic** of elder mistreatment. However, fractures unlikely from ground-level falls or in bones unaffected by osteoporosis—such as **upper rib, skull, or sternal fractures**—warrant calling the reading **radiologist** to evaluate force mechanism and rule out pathologic fracture. <br><br>**Extreme hypernatremia (often >165 mEq/L)** strongly suggests caregiver neglect (after excluding causes like diabetes insipidus). **New STIs** in vulnerable or cognitively impaired older adults not known to be sexually active raise substantial concern but are **not diagnostic** (older adults are rarely screened routinely, so infections may be longstanding). On **toxicology**, watch both for **unprescribed sedating substances** (chemical restraint) and for **absence of prescribed opioids** in a patient with acute pain (**drug diversion**).
+- **Imaging and laboratory clues:** Unlike pediatric abuse, **no fracture or injury pattern is diagnostic** of elder mistreatment. However, fractures unlikely from ground-level falls or in bones unaffected by osteoporosis—such as **upper rib, skull, or sternal fractures**—warrant calling the reading **radiologist** to evaluate force mechanism and rule out pathologic fracture. <br><br>**Extreme hypernatremia (often >165 mEq/L)** strongly suggests caregiver neglect (after excluding causes like diabetes insipidus). **New STIs** in vulnerable or cognitively impaired older adults not known to be sexually active raise substantial concern but are **not diagnostic** (older adults are rarely screened routinely, so infections may be longstanding).
+- On **toxicology**, watch both for **unprescribed sedating substances** (chemical restraint) and for **absence of prescribed opioids** in a patient with acute pain (**drug diversion**).
 
 <p class="section-sources">Sources: Ham's 8e, pp. 254–257</p>
 
 ### Management: safety, capacity and support
 
-- **Immediate safety transfer and collaborative goal-setting:** When immediate safety is threatened—even **without an acute medical problem**—consider ED evaluation and hospital admission to stabilize safety, communicating concerns directly to EMS and ED staff. In non-emergent situations, assess the patient's view of the mistreatment, its impact on well-being, and readiness to act, then set **concrete, time-bound collaborative goals** (scheduled within a specific timeline).
+- **Immediate safety transfer and collaborative goal-setting:** When immediate safety is threatened—even **without an acute medical problem**—consider ED evaluation and hospital admission to stabilize safety, communicating concerns directly to EMS and ED staff.
+- In non-emergent situations, assess the patient's view of the mistreatment, its impact on well-being, and readiness to act, then set **concrete, time-bound collaborative goals** (scheduled within a specific timeline).
 
 **Examples of collaborative time-bound goals set with a patient**
 
@@ -458,21 +471,28 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 
 החוזר מציין כי לפי הערכות מומחים נפגעים בישראל להערכתם בין **20,000 ל־50,000** זקנים, **3% עד 8%** מכלל אוכלוסיית הזקנים; מרבית הפגיעות מתרחשות במסגרת יחסי אמון במשפחה או במסגרות טיפול (עמ׳ 1). הנוהל חל על **כל המסגרות האשפוזיות בפיקוח משרד הבריאות ומשרד הרווחה** (סעיף 3).
 
-הנהלת בית החולים או המוסד ממנה צוות למניעה ולאיתור, מוודאת מסירת הודעה לפקיד סעד או למשטרה במקרים המחייבים, מבטיחה סידורי אשפוז הולמים לנפגע או לחשוד כנפגע ומכשירה את הצוות (סעיף 6). כל מוסד ממנה **ועדה קבועה לטיפול בנפגעי התעמרות** – **עובד סוציאלי** (מרכז הוועדה), **רופא** ו**אחות** – שתפקידה לפקח, לנטר וללוות את הטיפול במקרים, ליישם את הנוהל לרבות דיווח, להמליץ להנהלה ולהדריך עובדים; אם קיימת ועדה לנפגעי אלימות, תוקם תת־ועדה בתוכה (סעיף 7, עמ׳ 4–5).
+הנהלת בית החולים או המוסד ממנה צוות למניעה ולאיתור, מוודאת מסירת הודעה לפקיד סעד או למשטרה במקרים המחייבים, מבטיחה סידורי אשפוז הולמים לנפגע או לחשוד כנפגע ומכשירה את הצוות (סעיף 6).
+
+כל מוסד ממנה **ועדה קבועה לטיפול בנפגעי התעמרות** – **עובד סוציאלי** (מרכז הוועדה), **רופא** ו**אחות** – שתפקידה לפקח, לנטר וללוות את הטיפול במקרים, ליישם את הנוהל לרבות דיווח, להמליץ להנהלה ולהדריך עובדים; אם קיימת ועדה לנפגעי אלימות, תוקם תת־ועדה בתוכה (סעיף 7, עמ׳ 4–5).
 
 ### הבסיס החוקי וחובת הדיווח
 
-**חסר ישע** הוא מי שמחמת גילו, מחלתו או מוגבלותו הגופנית או הנפשית, ליקויו השכלי או מכל סיבה אחרת, אינו יכול לדאוג לצורכי מחייתו, לבריאותו או לשלומו. מבררים בפועל את יכולתו של האדם לדאוג לעצמו ואת אחריות המטפל. **״אחראי״** הוא: (1) הורה או מי שעליו האחריות לצורכי מחייתו, לבריאותו, לחינוכו או לשלומו מכוח דין, החלטה שיפוטית (למשל אפוטרופוס), חוזה מפורש או מכללא, או מחמת מעשה כשר או אסור שלו; (2) בן משפחה **שמלאו לו 18 שנים** ואיננו חסר ישע – בן זוג של הורהו, סב או סבתא, צאצא, אח או אחות, גיס או גיסה, דוד או דודה; (3) מי שחסר הישע מתגורר עמו או נמצא עמו דרך קבע, **שמלאו לו 18 שנים**, ובלבד שיש ביניהם יחסי תלות או מרות (חוק העונשין, סעיף 368א; נוהל, סעיפים 1.2 ו־5.2).
+**חסר ישע** הוא מי שמחמת גילו, מחלתו או מוגבלותו הגופנית או הנפשית, ליקויו השכלי או מכל סיבה אחרת, אינו יכול לדאוג לצורכי מחייתו, לבריאותו או לשלומו. מבררים בפועל את יכולתו של האדם לדאוג לעצמו ואת אחריות המטפל. **״אחראי״** הוא:<br><br>(1) הורה או מי שעליו האחריות לצורכי מחייתו, לבריאותו, לחינוכו או לשלומו מכוח דין, החלטה שיפוטית (למשל אפוטרופוס), חוזה מפורש או מכללא, או מחמת מעשה כשר או אסור שלו;<br><br>(2) בן משפחה **שמלאו לו 18 שנים** ואיננו חסר ישע – בן זוג של הורהו, סב או סבתא, צאצא, אח או אחות, גיס או גיסה, דוד או דודה;<br><br>(3) מי שחסר הישע מתגורר עמו או נמצא עמו דרך קבע, **שמלאו לו 18 שנים**, ובלבד שיש ביניהם יחסי תלות או מרות (חוק העונשין, סעיף 368א; נוהל, סעיפים 1.2 ו־5.2).
 
-על רופא, אחות, עובד חינוך, עובד סוציאלי, עובד שירותי רווחה, שוטר, פסיכולוג, קרימינולוג, עוסק במקצוע פרה־רפואי, וכן מנהל או איש צוות במעון או במוסד שבו נמצא חסר ישע, שיש להם עקב עיסוקם או תפקידם **יסוד סביר לחשוב** שנעברה עבירה בחסר ישע בידי **אחראי עליו**, מוטלת **חובה לדווח בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק (פקיד סעד) או למשטרה**; העובר על כך דינו **מאסר שישה חודשים** (סעיף 368ד(ב)). כל אדם שיש לו יסוד סביר לחשוב שזה מקרוב נעברה עבירה כזאת חייב גם הוא לדווח (סעיף 368ד(א), מאסר שלושה חודשים).
+על רופא, אחות, עובד חינוך, עובד סוציאלי, עובד שירותי רווחה, שוטר, פסיכולוג, קרימינולוג, עוסק במקצוע פרה־רפואי, וכן מנהל או איש צוות במעון או במוסד שבו נמצא חסר ישע, שיש להם עקב עיסוקם או תפקידם **יסוד סביר לחשוב** שנעברה עבירה בחסר ישע בידי **אחראי עליו**, מוטלת **חובה לדווח בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק (פקיד סעד) או למשטרה**; העובר על כך דינו **מאסר שישה חודשים** (סעיף 368ד(ב)).
+
+כל אדם שיש לו יסוד סביר לחשוב שזה מקרוב נעברה עבירה כזאת חייב גם הוא לדווח (סעיף 368ד(א), מאסר שלושה חודשים).
 
 בין העבירות שהחובה חלה עליהן: סיכון חיים ובריאות (סעיף 337), נטישה או הזנחה (סעיפים 361 ו־362), תקיפה או התעללות בחסר ישע (סעיפים 368ב ו־368ג) ועבירות מין (סעיף 368ד(ח)); מי שמחויב לדאוג לצורכי חייו של אדם שאינו מסוגל לכך ואינו מספק לו מזון, לבוש, צורכי לינה וצורכי חיים חיוניים אחרים עובר עבירה (סעיף 362(ג)). החובה אינה מותנית בהסכמת המטופל; מסבירים לו ומשתפים אותו.
 
-אחרי הדיווח העובד הסוציאלי מעביר אותו למשטרה עם המלצתו, והמשטרה אינה פועלת לפני שתיוועץ בו אלא אם נדרשת פעולה מיידית שאינה סובלת דיחוי (סעיף 368ד(ו)–(ז)). הנוהל (2003) מצטט את נוסח 1989 (״יסוד סביר לחשוד״, ״לפקיד הסעד״); הנוסח שלמעלה הוא הנוסח שבתוקף. [חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד](?chapter=48#ch48-il-report) (עדכון: [תיקון מס׳ 152, סעיף 9, 3.4.2025](https://fs.knesset.gov.il/25/law/25_lsr_6235343.pdf#page=3), החליף בסעיף 368ד את ההפניה לסעיפים 345 עד 347 בסעיפים 345, 346 ומחק את סעיף 347 שבוטל מסעיף 368ד(ח)(3), ללא שינוי בחובת הדיווח, בעיתוי או ביעדי הדיווח).
+אחרי הדיווח העובד הסוציאלי מעביר אותו למשטרה עם המלצתו, והמשטרה אינה פועלת לפני שתיוועץ בו אלא אם נדרשת פעולה מיידית שאינה סובלת דיחוי (סעיף 368ד(ו)–(ז)). הנוהל (2003) מצטט את נוסח 1989 (״יסוד סביר לחשוד״, ״לפקיד הסעד״); הנוסח שלמעלה הוא הנוסח שבתוקף.
+
+[חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד](?chapter=48#ch48-il-report) (עדכון: [תיקון מס׳ 152, סעיף 9, 3.4.2025](https://fs.knesset.gov.il/25/law/25_lsr_6235343.pdf#page=3), החליף בסעיף 368ד את ההפניה לסעיפים 345 עד 347 בסעיפים 345, 346 ומחק את סעיף 347 שבוטל מסעיף 368ד(ח)(3), ללא שינוי בחובת הדיווח, בעיתוי או ביעדי הדיווח).
 
 חוקים נוספים שהנוהל מונה (סעיפים 1.1–1.5, עמ׳ 2–3):
 
-- **חוק ההגנה על חוסים, תשכ״ו–1966:** **חוסה** הוא מי שמפאת נכות, ליקוי בשכלו או זיקנה אינו מסוגל לדאוג לצורכי חייו (סעיף 5.3). לפי סעיף 4 לחוק, אם פקיד סעד סבור ששלומו הגופני או הנפשי של חוסה בגיר נפגע או עלול להיפגע פגיעה חמורה מהעדר טיפול ראוי, ויש צורך בהוראת בית משפט משום שהחוסה או האחראי עליו אינם מסכימים לטיפול הדרוש, הוא רשאי לפנות לבית המשפט בבקשה להוראות; הנוהל מוסיף שהחוק מאפשר הוצאה מביתו למוסד או מתן טיפול גם בניגוד לרצונם (סעיף 1.1).
+- **חוק ההגנה על חוסים, תשכ״ו–1966:** **חוסה** הוא מי שמפאת נכות, ליקוי בשכלו או זיקנה אינו מסוגל לדאוג לצורכי חייו (סעיף 5.3).
+- לפי סעיף 4 לחוק, אם פקיד סעד סבור ששלומו הגופני או הנפשי של חוסה בגיר נפגע או עלול להיפגע פגיעה חמורה מהעדר טיפול ראוי, ויש צורך בהוראת בית משפט משום שהחוסה או האחראי עליו אינם מסכימים לטיפול הדרוש, הוא רשאי לפנות לבית המשפט בבקשה להוראות; הנוהל מוסיף שהחוק מאפשר הוצאה מביתו למוסד או מתן טיפול גם בניגוד לרצונם (סעיף 1.1).
 - **חוק למניעת אלימות במשפחה, תשנ״א–1991,** כפי שהנוהל מתאר אותו: **צו הגנה** האוסר על הפוגע להיכנס לדירת הזקן, להטרידו או להימצא בקרבתו, לתקופה של עד **3 חודשים**, שבית המשפט רשאי להאריכה מפעם לפעם עד **6 חודשים** בסך הכול (סעיף 1.3; נוסח החוק העדכני לא נבדק).
 - **תקנות בריאות העם (הודעה על חשש לאלימות), תשל״ו–1975:** אם מתעורר אצל האחראי על קבלת חולים (רופא או אחות) חשש סביר שאדם פצוע, חסר הכרה או מת שהגיע לבית החולים היה מעורב במעשה אלימות, עליו להודיע מיד לתחנת המשטרה הקרובה (סעיף 1.5).
 
@@ -485,9 +505,11 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 נספח 1 (עמ׳ 8–9) מגדיר חמישה סוגי פגיעה ומפרט את הסימנים המזהים לכל אחד מהם:
 
 - **התעללות פיזית (נספח 1א, עמ׳ 8):** גרימת כאב או פגיעה גופנית בחבלות, דחיפות, סטירות, דקירות, כוויות או קשירה פיזית. סימנים מזהים: חבלות בלתי מוסברות באזורים שונים בגוף, נשיכות, שטפי דם, שריטות, שיניים שבורות, כוויות, שברים בלתי מוסברים או חוזרים באזורים שונים, סימני קשירה פיזית, **קרחות על הקרקפת**, סימנים באיברי המין ושימוש לא נכון בתרופות.
-- **התעמרות נפשית (נספח 1ב, עמ׳ 8):** גרימת סבל נפשי באמצעות התייחסות לזקן כאל ילד, הדבקת כינויים ותוויות, עלבונות והשפלה, מניעת מידע ומניפולציה, יצירת תלות רגשית לא מבוקרת או תלות מוחלטת, ענישה והפעלת סנקציות ובידוד. סימנים מזהים על הזקן: חוסר אונים, **פחד וסימנים לאי־נוחות בנוכחות המטפל העיקרי**, **סירוב לדבר ולשתף פעולה**, חוסר עניין בעצמו, קשיי שינה או שינה מוגברת, שינויים בתיאבון ואובדן משקל והפרעות התנהגות. פחד בנוכחות המטפל או סירוב לדבר מחייבים שיחה בפרטיות; רושמים מה המטופלת אמרה ומה השתנה כשהמלווה יצא, בלי להסיק מזה לבדו מי פגע בה.
+- **התעמרות נפשית (נספח 1ב, עמ׳ 8):** גרימת סבל נפשי באמצעות התייחסות לזקן כאל ילד, הדבקת כינויים ותוויות, עלבונות והשפלה, מניעת מידע ומניפולציה, יצירת תלות רגשית לא מבוקרת או תלות מוחלטת, ענישה והפעלת סנקציות ובידוד.
+- סימנים מזהים על הזקן: חוסר אונים, **פחד וסימנים לאי־נוחות בנוכחות המטפל העיקרי**, **סירוב לדבר ולשתף פעולה**, חוסר עניין בעצמו, קשיי שינה או שינה מוגברת, שינויים בתיאבון ואובדן משקל והפרעות התנהגות. פחד בנוכחות המטפל או סירוב לדבר מחייבים שיחה בפרטיות; רושמים מה המטופלת אמרה ומה השתנה כשהמלווה יצא, בלי להסיק מזה לבדו מי פגע בה.
 - **ניצול כלכלי (נספח 1ג, עמ׳ 9):** שימוש לא חוקי ולא הולם ברכוש ובמשאבי הזקן. סימנים: תנועות חריגות בחשבון הבנק ובמידע המגיע לזקן, החתמת הזקן על מסמכים או ייפוי כוח תחת איום או לחץ, תרומת כסף או רכוש פתאומית, ומכירת נכס ו/או שינוי בעלות על הדירה ״ללא שינוי על הזקן״, כלשון הנספח.
-- **הזנחה (נספח 1ד, עמ׳ 9):** כשל או סירוב למלא מחויבויות טיפוליות כגון אוכל, ביגוד וטיפול רפואי — ומבחינים בין **הזנחה פסיבית** (התעלמות ואי־אספקת צרכים בסיסיים) ל**הזנחה אקטיבית** (מניעה מכוונת של קשרים חברתיים, מזון, ביגוד, תרופות או צרכים חיוניים אחרים). סימנים: תת־תזונה, התייבשות, היגיינה לקויה, תת־חום או חום גבוה, קונטרקטורות, דיכאון, חוסר הבעה בפנים, אדישות ובלבול, ביגוד לא הולם, חוסר מצרכי מזון, אשפה וחוסר ציוד לחימום וקירור.
+- **הזנחה (נספח 1ד, עמ׳ 9):** כשל או סירוב למלא מחויבויות טיפוליות כגון אוכל, ביגוד וטיפול רפואי — ומבחינים בין **הזנחה פסיבית** (התעלמות ואי־אספקת צרכים בסיסיים) ל**הזנחה אקטיבית** (מניעה מכוונת של קשרים חברתיים, מזון, ביגוד, תרופות או צרכים חיוניים אחרים).
+- סימנים: תת־תזונה, התייבשות, היגיינה לקויה, תת־חום או חום גבוה, קונטרקטורות, דיכאון, חוסר הבעה בפנים, אדישות ובלבול, ביגוד לא הולם, חוסר מצרכי מזון, אשפה וחוסר ציוד לחימום וקירור.
 - **התעמרות המסגרת (נספח 1ה, עמ׳ 9):** חריגה מהנהלים הקיימים בידי מוסד הגורמת להתעמרות פיזית, נפשית או להזנחה — כגון צפיפות יתר בחדרים, היעדר תנאים פיזיים לשמירת פרטיות, טמפרטורה לא מתאימה והגבלה פיזית של מטופל שלא על פי הנהלים.
 
 ### בבית החולים: בדיקה, דיווח, הגנה באשפוז ושחרור
@@ -495,16 +517,19 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 סעיפים 8 עד 12 (עמ׳ 6–7) קובעים את רצף הפעולה מרגע התעוררות החשד:
 
 - **בדיקה רפואית והערכה סוציאלית מיידיות (סעיפים 8.1–8.4, עמ׳ 6):** בכל חשד להתעמרות מזמינים **מיד רופא** לבדיקה מיידית, יסודית, **ביחידות ללא נוכחות מלווים** (לפי שיקול דעת המטפל) **ובשפת דיבורו של הנפגע**, ומזמינים **מיד עובד סוציאלי** לשיחה מתועדת עם הנפגע והמלווים המתמקדת בהיבטים הפסיכוסוציאליים, באירועים דומים בעבר ובהערכת הסיכון להמשך התעמרות. [חוזר 22/03, סעיפים 8.1–8.4 ונספח 1ב](?chapter=48#ch48-il-interview).
-- **הודעה מיידית ותיעוד (סעיפים 8.5–8.8 ו־12, עמ׳ 6–7):** כאשר הפגיעה בחסר ישע נעשתה בידי המטפל העיקרי או אחראי אחר לפי החוק, נמסרת **הודעה מיידית לפקיד סעד ו/או למשטרה**. מומלץ **לצלם את הנפגע והפגיעות לאחר קבלת הסכמתו**, ובודקים אם היו פניות קודמות לבתי חולים באזור. האירוע מתועד בתיק הרפואי וב**טופס דיווח פרטני ייעודי (נספח 2)**; אחת ל**שלושה חודשים** נאספים הנתונים הפרטניים ומועברים באופן מרוכז ליו״ר ועדת האלימות במשרד הבריאות (נספח 3), ו**פעמיים בשנה** מתקיימת ישיבת הנהלה עם ועדת האלימות ונציג השירות לעבודה סוציאלית, שסיכומה מועבר למשרד הבריאות.
+- **הודעה מיידית ותיעוד (סעיפים 8.5–8.8 ו־12, עמ׳ 6–7):** כאשר הפגיעה בחסר ישע נעשתה בידי המטפל העיקרי או אחראי אחר לפי החוק, נמסרת **הודעה מיידית לפקיד סעד ו/או למשטרה**. מומלץ **לצלם את הנפגע והפגיעות לאחר קבלת הסכמתו**, ובודקים אם היו פניות קודמות לבתי חולים באזור.
+- האירוע מתועד בתיק הרפואי וב**טופס דיווח פרטני ייעודי (נספח 2)**; אחת ל**שלושה חודשים** נאספים הנתונים הפרטניים ומועברים באופן מרוכז ליו״ר ועדת האלימות במשרד הבריאות (נספח 3), ו**פעמיים בשנה** מתקיימת ישיבת הנהלה עם ועדת האלימות ונציג השירות לעבודה סוציאלית, שסיכומה מועבר למשרד הבריאות.
 
 <span data-practice-ids="mcq-632ba530eb4611e16d60adfe" data-reader-metadata="exam"></span>
 
-- **הגנה על הנפגע — כלל ה־24 שעות (סעיף 9, עמ׳ 6):** זקן שקיים לגביו חשד כי הוא נפגע התעמרות והוא זקוק לאשפוז עקב הפגיעה בו **יאושפז לפחות ל־24 שעות**, ולחלופין יינקטו **אמצעים מיידיים אחרים להגנתו** — וזאת **בנוסף** למסירת ההודעה לפקיד סעד או למשטרה. סעיף 9 וחובת הדיווח אינם מותנים בהסכמת המלווה או האפוטרופוס, ואת הצורך הרפואי באשפוז בוחנים בפני עצמו; כשיש גם הפרעות מטבוליות המצריכות טיפול באשפוז, שיפור בערנות לאחר עירוי אינו מכריע שהחזרה הביתה בטוחה. [חוזר 22/03, סעיפים 8–10](?chapter=48#ch48-il-protection).
+- **הגנה על הנפגע — כלל ה־24 שעות (סעיף 9, עמ׳ 6):** זקן שקיים לגביו חשד כי הוא נפגע התעמרות והוא זקוק לאשפוז עקב הפגיעה בו **יאושפז לפחות ל־24 שעות**, ולחלופין יינקטו **אמצעים מיידיים אחרים להגנתו** — וזאת **בנוסף** למסירת ההודעה לפקיד סעד או למשטרה.
+- סעיף 9 וחובת הדיווח אינם מותנים בהסכמת המלווה או האפוטרופוס, ואת הצורך הרפואי באשפוז בוחנים בפני עצמו; כשיש גם הפרעות מטבוליות המצריכות טיפול באשפוז, שיפור בערנות לאחר עירוי אינו מכריע שהחזרה הביתה בטוחה. [חוזר 22/03, סעיפים 8–10](?chapter=48#ch48-il-protection).
 - **חוזר מינהל רפואה 26/2010, סעיף 5.1.4:** מטופל במחלקה לרפואה דחופה שיש לגביו חשד להתעללות במסגרת שממנה בא יאושפז בבית החולים וימתין לסידור מתאים בהליך דחוף, ויש להקפיד להעביר דיווח כחוק לפקיד סעד או למשטרה.
 
 <span data-practice-ids="mcq-e8ba38432f0a33923c977eb3" data-reader-metadata="exam"></span>
 
-- **שחרור מבית החולים והמשך טיפול (סעיפים 10.1–10.2, עמ׳ 6):** **שחרור הזקן מבית החולים ייעשה בעצה אחת עם פקיד הסעד ועם הצוות המטפל.** כאשר טיפול חיוני לא ניתן בבית, בודקים מי אמור לספקו, מה החולה מסוגלת לעשות בעצמה ומי זמין לעזור; חזרה הביתה עשויה להתאים כשיש מענה לסיכון. מסירת הודעה לשירותי הרווחה להמשך מעקב נעשית בתיאום עם הזקן ובהסכמתו (או באמצעות פקיד הסעד) — הסכמה זו נבדלת מחובת הדיווח, שאינה תלויה בהסכמה. [חוזר 22/03, סעיפים 8.2–8.5 ו־10 ונספח 1ד](?chapter=48#ch48-il-discharge).
+- **שחרור מבית החולים והמשך טיפול (סעיפים 10.1–10.2, עמ׳ 6):** **שחרור הזקן מבית החולים ייעשה בעצה אחת עם פקיד הסעד ועם הצוות המטפל.** כאשר טיפול חיוני לא ניתן בבית, בודקים מי אמור לספקו, מה החולה מסוגלת לעשות בעצמה ומי זמין לעזור; חזרה הביתה עשויה להתאים כשיש מענה לסיכון.
+- מסירת הודעה לשירותי הרווחה להמשך מעקב נעשית בתיאום עם הזקן ובהסכמתו (או באמצעות פקיד הסעד) — הסכמה זו נבדלת מחובת הדיווח, שאינה תלויה בהסכמה. [חוזר 22/03, סעיפים 8.2–8.5 ו־10 ונספח 1ד](?chapter=48#ch48-il-discharge).
 
 ## Test yourself
 

@@ -87,7 +87,7 @@ Almost no abdominal emergency justifies abandoning an orderly evaluation—the *
 | :--- | :--- | :--- |
 | Prodrome of mild diffuse pain in SMA occlusion | **2–3 days** before vascular collapse or peritonitis | p. 111 |
 | Prodrome of sacral/flank/genital pain in rupturing AAA | May persist for **several days** before rupture/collapse | p. 111 |
-| Marked leukocytosis threshold (nonspecific) | **WBC >20,000/μL** (perforation, pancreatitis, cholecystitis, PID, infarction; normal WBC not rare in perforation) | pp. 112–113 |
+| Marked leukocytosis threshold (nonspecific) | A white count above 20,000/μL occurs with a perforated viscus, but also with pancreatitis, acute cholecystitis, pelvic inflammatory disease, or bowel infarction. A normal count is not rare in perforation. | <span class="study-source-link">pp. 112–113</span> |
 | Preferred imaging in unclear nontraumatic acute pain | **Low-dose CT** over plain abdominal radiographs | p. 113 |
 | Sole indication to bypass orderly workup for immediate OR | **Exsanguinating intraabdominal hemorrhage** (e.g., ruptured aneurysm) | p. 112 |
 

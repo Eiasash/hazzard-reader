@@ -2,7 +2,9 @@
 
 # Palliative Care Across Care Settings
 
-Older adults with advancing frailty, dementia, and multimorbidity spend most of their final months and years in the community, yet specialty palliative care remains concentrated in acute hospitals and late-stage hospice. Delivering high-quality geriatric palliative care requires blending geriatrics and palliative medicine concurrently from diagnosis, matching each patient to a care model they can physically reach as function declines, and transferring goals and symptom plans seamlessly across every transition.
+Older adults with advancing frailty, dementia, and multimorbidity spend most of their final months and years in the community, yet specialty palliative care remains concentrated in acute hospitals and late-stage hospice.
+
+Delivering high-quality geriatric palliative care requires blending geriatrics and palliative medicine concurrently from diagnosis, matching each patient to a care model they can physically reach as function declines, and transferring goals and symptom plans seamlessly across every transition.
 
 ## Geriatrics and palliative care integration
 
@@ -12,7 +14,11 @@ Palliative care improves **quality of life (QOL)** in serious illness by relievi
 
 ### Aging trajectories and clinical epidemiology
 
-Across older populations, **80%** have at least one chronic condition, and 50% have at least two. Among community-dwelling older adults, roughly 15% are frail and 45% are prefrail. Frailty prevalence rises steeply with age. In Israel, a man of 65 can expect 20.2 more years, about 11.7 of them healthy, and a woman of 65 can expect 23.0 more years, about 11.0 of them healthy (Central Bureau of Statistics [CBS] press release 344/2026, data 2025). Both geriatrics and palliative care target the sickest 5% at highest risk.
+Across older populations, **80%** have at least one chronic condition, and 50% have at least two. Among community-dwelling older adults, roughly 15% are frail and 45% are prefrail. Frailty prevalence rises steeply with age.
+
+In Israel, a man of 65 can expect 20.2 more years, about 11.7 of them healthy, and a woman of 65 can expect 23.0 more years, about 11.0 of them healthy (Central Bureau of Statistics [CBS] press release 344/2026, data 2025).
+
+Both geriatrics and palliative care target the sickest 5% at highest risk.
 
 ```chart
 type: bar
@@ -107,10 +113,10 @@ For inpatients with **life-threatening or life-limiting illness**, primary teams
 **Algorithm — inpatient palliative care consultation screening (p. 1082)**
 
 ```flow
-Hospitalized adult with life-threatening or life-limiting illness: screen on day 1 for 12-month surprise question, difficult-to-control symptoms, >1 recent same-reason admission, complex home or transition, or failure to thrive (p. 1082)
-Any day-1 consultation trigger present (p. 1082)?
-yes: Request inpatient palliative care consultation on day 1 alongside active medical treatment (p. 1082)
-no: Deliver primary palliative care and rescreen on subsequent days for surprise question, refractory symptoms, ICU stay >7 days, or goals and prognosis needs (p. 1082)
+Screen every inpatient with a life-threatening or life-limiting illness on day 1. Ask yourself whether you would be surprised if the patient died within 12 months, because a "no" is a trigger. Look also for symptoms that are hard to control, more than one recent admission for the same reason, a complex home or transition, and failure to thrive
+Is there any trigger on day 1?
+yes: Ask for a palliative care consult on day 1, together with the active treatment
+no: Give basic palliative care yourself, and screen again on the next days. Look for the surprise question, symptoms that do not respond, more than 7 days in the ICU, and questions about goals and prognosis
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1080">Hazzard p. 1080–1082</a>, Figure 70-3; May 2024 subspecialty exam Q84 (official key after appeal).</p>
@@ -172,13 +178,13 @@ The ideal model mirrors hospice using a **six-discipline interdisciplinary team 
 **Algorithm — matching community palliative care to mobility and trajectory (p. 1083–1085)**
 
 ```flow
-Community-dwelling older adult with serious illness, multimorbidity, or advancing frailty (p. 1079)
-Able to attend ambulatory clinic with preserved function or adequate assistance (p. 1083)?
-yes: Enroll in outpatient palliative care clinic alongside primary and specialty care (p. 1083)
-no: Link via bridge program to home-based interdisciplinary palliative care with 24/7 crisis access, or facility palliative consult in LTC (p. 1083, p. 1084, p. 1085)
-Advanced incurable illness with goals aligned with hospice care (p. 1085)?
+The patient lives in the community and has a serious illness, several diseases or advancing frailty
+Can the patient come to a clinic, alone or with enough help?
+yes: Refer to an outpatient palliative care clinic, together with primary and specialist care
+no: Use a bridge program to a palliative team at home that can be reached at any hour. In long-term care, ask for a palliative consult
+Is the illness advanced and incurable, and do the goals fit hospice?
 yes: Refer early to hospice (in Israel, the health fund's home hospice under Ministry of Health circular 30/2009) to avoid late enrollment and short stays (p. 1085)
-no: Continue concurrent geriatric and palliative care with reassessment across transitions (p. 1080, p. 1084)
+no: Continue geriatric and palliative care together, and assess again at every transition
 ```
 
 ### Outcomes and systemic barriers
@@ -198,7 +204,11 @@ Widespread adoption still faces four systemic obstacles. Funding and workforce g
 
 ### Long-term care (LTC) facilities: epidemiology, outcomes, and barriers
 
-In Israel, about **4%** of people aged 65 or older (about 54,000) live in institutions, two-thirds of them in nursing homes and sheltered housing (CBS press release 344/2026, data 2025). Israel's 65+ population is projected to grow from about 1.32 million to about 2.12 million by 2045 (same source). Residents often suffer uncontrolled symptoms, depression, existential suffering, and adjustment distress. Even so, hospice is frequently the only specialty palliative service available.
+In Israel, about **4%** of people aged 65 or older (about 54,000) live in institutions, two-thirds of them in nursing homes and sheltered housing (CBS press release 344/2026, data 2025).
+
+Israel's 65+ population is projected to grow from about 1.32 million to about 2.12 million by 2045 (same source).
+
+Residents often suffer uncontrolled symptoms, depression, existential suffering, and adjustment distress. Even so, hospice is frequently the only specialty palliative service available.
 
 Residents who receive palliative consultation have fewer end-of-life hospitalizations. Those consulted further upstream have fewer overall hospitalizations and **almost 50%** fewer burdensome late transitions. Examples include ED visits within 30 days of death or hospice admission within 3 days of death.
 
@@ -219,9 +229,15 @@ Several systemic barriers impede palliative delivery in nursing homes. Four fact
 
 ### Hospice philosophy and the late-referral problem
 
-Hospice delivers holistic physical, emotional, spiritual, and planning care for life-limiting illness. In Israel, the health funds must provide it within the health basket, including a dedicated home palliative service available **24 hours a day**, for advanced incurable cancer and noncancer illness (Ministry of Health circular 30/2009). Services vary; larger hospice organizations can offer 24-hour physician staffing, ethics committees, and standardized symptom assessment.
+Hospice delivers holistic physical, emotional, spiritual, and planning care for life-limiting illness.
 
-Treating palliative care and hospice as identical blocks upstream palliation and delays referral until death nears. Hazzard reports a **median hospice stay of 18 days**. Over half enroll for 30 days or less, and of these, 28% die within the first 7 days. Basing access on vulnerability rather than rigid survival cutoffs, alongside disease-modifying care, may allow longer holistic support.
+In Israel, the health funds must provide it within the health basket, including a dedicated home palliative service available **24 hours a day**, for advanced incurable cancer and noncancer illness (Ministry of Health circular 30/2009).
+
+Services vary; larger hospice organizations can offer 24-hour physician staffing, ethics committees, and standardized symptom assessment.
+
+Treating palliative care and hospice as the same thing blocks earlier palliative care and delays referral until death is near. Hazzard reports a **median hospice stay of 18 days**. Over half enroll for 30 days or less, and of these, 28% die within the first 7 days.
+
+Basing access on vulnerability rather than rigid survival cutoffs, alongside disease-modifying care, may allow longer holistic support.
 
 ### Israeli Dying Patient Law (2005)
 
@@ -273,15 +289,18 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 <figure><img src="hams8e_ch14_figure-14-1_8c5afe77.webp" alt="Figure 14.1"><figcaption>Domains of specialty palliative care across care settings (Ham's 8e, Fig. 14.1, p. 125)</figcaption></figure>
 
 - **Cross-setting specialty referral triggers:** Beyond hospital-based admission screens, Ham's lists broader triggers for specialty palliative care consultation when existing team resources fall short: refractory symptoms, difficult medical decision-making, patient or family distress, **healthcare team moral distress or burnout**, maladaptive coping (pessimism, high regret, passivity, blaming), family or marital conflict affecting care, severe psychiatric illness in patient or family, limited social supports, death anxiety, spiritual distress (e.g., *"God is punishing me"*), and lack of trust in clinicians.
-- **Framing an early palliative referral:** Introduce specialty palliative care early so it is viewed as an *addition* to the care team rather than "giving up." Anchor the referral to the patient's expressed needs in four steps: (1) name their specific challenges and align the referral as extra support; (2) anticipate and address resistance upfront (*"Some people worry palliative care is only for the end of life or is the same as hospice..."*); (3) clarify its purpose (comfort, stress reduction, quality of life); and (4) outline concrete services (symptom control, psychosocial/spiritual support, decision-making, care coordination).
+- **Framing an early palliative referral:** Introduce specialty palliative care early so it is viewed as an *addition* to the care team rather than "giving up."
+- Anchor the referral to the patient's expressed needs in four steps: (1) name their specific challenges and align the referral as extra support; (2) anticipate and address resistance upfront (*"Some people worry palliative care is only for the end of life or is the same as hospice..."*); (3) clarify its purpose (comfort, stress reduction, quality of life); and (4) outline concrete services (symptom control, psychosocial/spiritual support, decision-making, care coordination).
 - **Scheduled goal reviews and prognostic tools across settings:** Revisit serious-illness values, priorities, and written statements at four key trajectory points—**at diagnosis**, **after major hospitalizations or significant complications**, **at transition to long-term residential care**, and **every 4–5 years**—because what patients consider acceptable independence shifts with age. <br><br>When selecting vulnerable patients for portable life-sustaining treatment orders (POLST/MOLST), Ham's cites a **2-year** surprise-question horizon (vs. Hazzard's 12-month inpatient trigger). Pair the speed of prior functional decline with formal tools when estimating prognosis (**Palliative Performance Index**, **Karnofsky Performance Scale**, **Palliative Prognostic Index**, **ePrognosis**, **GO-FAR**).
 
 <p class="section-sources">Sources: Ham's 8e, pp. 124–126, 128, 132</p>
 
 ### Long-term care facilities and hospice
 
-- **Hospice settings, comfort supplies, and escalation to general inpatient (GIP) care:** Hospice can be delivered wherever the patient resides (home, assisted living, nursing home, or inpatient hospice) and supplies needed comfort interventions, including nursing care, medications, oxygen, and durable medical equipment (hospital beds, commodes). If comfort cannot be achieved in the patient's residence (for example, severe refractory pain with loss of oral medication route and caregiver exhaustion), hospice provides escalation to **general inpatient (GIP)** care in a hospital, nursing facility, or inpatient hospice for **intravenous medications and continuous nursing care**.
-- **Introducing a hospice recommendation:** Begin by summarizing the patient's own stated needs and values that fit a comfort-focused plan, then name the service explicitly (*"There's a service that can help with what you have said is important to you—it's called hospice"*). Ask what they have heard about hospice, proactively name common resistance (*"Some people worry that hospice is just for patients who are imminently dying"*), and correct misconceptions.
+- **Hospice settings, comfort supplies, and escalation to general inpatient (GIP) care:** Hospice can be delivered wherever the patient resides (home, assisted living, nursing home, or inpatient hospice) and supplies needed comfort interventions, including nursing care, medications, oxygen, and durable medical equipment (hospital beds, commodes).
+- If comfort cannot be achieved in the patient's residence (for example, severe refractory pain with loss of oral medication route and caregiver exhaustion), hospice provides escalation to **general inpatient (GIP)** care in a hospital, nursing facility, or inpatient hospice for **intravenous medications and continuous nursing care**.
+- **Introducing a hospice recommendation:** Begin by summarizing the patient's own stated needs and values that fit a comfort-focused plan, then name the service explicitly (*"There's a service that can help with what you have said is important to you—it's called hospice"*).
+- Ask what they have heard about hospice, proactively name common resistance (*"Some people worry that hospice is just for patients who are imminently dying"*), and correct misconceptions.
 
 **Hospice referral checklist (Box 14.5)**
 
@@ -306,7 +325,9 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 **חוק החולה הנוטה למות, תשס"ו-2005.** החוק הישראלי מגדיר **חולה הנוטה למות** (סעיף 8(א)) כמטופל הסובל מבעיה רפואית חשוכת מרפא שתוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על שישה חודשים**, ו**חולה בשלב סופי** (סעיף 8(ב)) כמי שכשלו בו כמה מערכות חיוניות ותוחלת חייו אינה עולה על **שבועיים**.
 
-סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו. החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה.
+סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו.
+
+החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה.
 
 בפרק ה' לחוק, כל אדם **בעל כשרות** (מגיל **17**, המסוגל להביע רצונו ולא הוכרז פסול דין) רשאי לתת **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** לאחר קבלת מידע רפואי. ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** (תוקף, הארכה ורישום במאגר משרד הבריאות — ראו בטבלה לעיל וכן [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
 

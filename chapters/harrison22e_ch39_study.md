@@ -38,7 +38,7 @@ The American Thoracic Society defines dyspnea as a subjective experience of brea
 
 | System (Table 39-2, p. 269) | Examples | Key physical clues | Initial diagnostic studies |
 | :--- | :--- | :--- | :--- |
-| **Pulmonary: airways** | Asthma, COPD, upper airway obstruction | Wheezing, accessory muscle use, exertional hypoxemia (especially COPD) | Peak flow (↓); spirometry (OVD); CXR (hyperinflation, parenchymal loss); chest CT/airway exam for upper airway obstruction |
+| **Pulmonary: airways** | Asthma, COPD, upper airway obstruction | Wheezing, accessory muscle use, exertional hypoxemia (especially COPD) | Peak flow (reduced); spirometry (OVD); CXR (hyperinflation, parenchymal loss); chest CT/airway exam for upper airway obstruction |
 | **Pulmonary: parenchymal** | Interstitial lung disease (IPF, CTD, drug/occupational, lymphangitic spread); alveolar processes (HP, BOOP) | Dry end-inspiratory crackles, clubbing, exertional hypoxemia | Spirometry & lung volumes (RVD); CXR and chest CT |
 | **Pulmonary: chest wall** | Kyphoscoliosis, neuromuscular weakness (e.g., ALS) | Decreased diaphragm excursion; atelectasis | Spirometry & lung volumes (RVD); **MIP and MEP** (reduced in NM weakness) |
 | **Pulmonary & cardiac vasculature** | Pulmonary hypertension, chronic thromboembolic disease | Elevated right heart pressures, exertional hypoxemia | **DLCO** (reduced); ECG, echo, RHC; **CT angiography** (thromboemboli) and **V/Q scan** (chronic thromboembolic disease) |
@@ -68,7 +68,7 @@ Because up to **two-thirds** of patients require testing beyond history and exam
 
 | CPET finding at peak exercise (p. 271) | Favors respiratory etiology | Favors cardiovascular etiology |
 | :--- | :--- | :--- |
-| **Ventilation & gas exchange** | Achieves **predicted maximal ventilation**; **↑ dead space**; **hypoxemia**; **bronchospasm** | — |
+| **Ventilation & gas exchange** | Achieves **predicted maximal ventilation**; **increased dead space**; **hypoxemia**; **bronchospasm** | — |
 | **Heart rate & hemodynamics** | — | **HR >85% predicted maximum**; **excessively high BP or hypotension** during exercise |
 | **Metabolic & cardiac markers** | — | **Early anaerobic threshold**; **falling oxygen pulse** (oxygen consumption / HR, reflecting stroke volume); **ischemic ECG changes** |
 

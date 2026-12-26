@@ -24,8 +24,8 @@ In Hazzard, the **ABCD² score** assigns 1 point for age above 60 years. Present
 | --- | --- |
 | Age above 60 years | 1 |
 | Blood pressure above 140/90 mm Hg | 1 |
-| Unilateral weakness / isolated speech disturbance | 2 / 1 |
-| Duration ≥60 minutes / 10–59 minutes | 2 / 1 |
+| Weakness on one side (speech disturbance alone gives 1) | 2 |
+| Lasting 60 minutes or more (10 to 59 minutes gives 1) | 2 |
 | Diabetes mellitus | 1 |
 
 **How to read the ABCD² score (0–7)**
@@ -87,7 +87,7 @@ A **lacune** results from lipohyalinosis or proximal atheroma of one penetrating
 **How to read the embolic stroke classification**
 
 - **What it is for:** sorts the cardiac and aortic sources of embolic stroke by how certain the source is and whether anticoagulation is the treatment.
-- **The groups:** definite source, anticoagulation standard: left ventricular or left atrial thrombus, rheumatic valve disease, mechanical prosthetic valve, atrial fibrillation, nonbacterial thrombotic endocarditis; definite source, anticoagulation hazardous: bacterial endocarditis, atrial myxoma; possible source (found on transthoracic or transesophageal echocardiography; "cryptogenic"): mitral annular calcification, left ventricular dysfunction or dilated cardiomyopathy, after myocardial infarction, left atrial spontaneous echo contrast, patent foramen ovale, atrial septal aneurysm, valvular strands; ascending aortic plaque, mobile or 4 mm or more; truly unknown source.
+- **The groups:** Anticoagulation is standard for these definite sources: left ventricular or left atrial thrombus, rheumatic valve disease, mechanical prosthetic valve, atrial fibrillation and nonbacterial thrombotic endocarditis. Anticoagulation is hazardous in bacterial endocarditis and atrial myxoma, which are also definite sources. Possible ("cryptogenic") sources are found on transthoracic or transesophageal echocardiography. They include mitral annular calcification, left ventricular dysfunction or dilated cardiomyopathy, prior myocardial infarction, left atrial spontaneous echo contrast, patent foramen ovale, atrial septal aneurysm, valvular strands, mobile ascending aortic plaque of 4 mm or more, and truly unknown source.
 - **What it means:** the group sets the drug: anticoagulate the first group, avoid anticoagulation in endocarditis and myxoma, and look harder (vessel imaging, prolonged rhythm monitoring) when the source is only possible.
 - **Exam trap:** infective endocarditis is a definite embolic source in which anticoagulation is hazardous, so it is not the "anticoagulate" group.
 - **Memory hook:** "**Clots and AF**, anticoagulate; **Bugs and myxoma**, beware".
@@ -361,10 +361,10 @@ Hypertension control is the single most important modifiable target for stroke p
 
 | Risk factor | AHA Life's Simple 7 target |
 | --- | --- |
-| **Blood pressure / fasting glucose** | Below **120/80 mm Hg** / below 100 mg/dL |
-| **Total cholesterol / BMI** | Below 200 mg/dL / body mass index (BMI) below 25 kg/m² |
-| **Smoking / physical activity** | Quit >12 months / ≥150 min/wk moderate or ≥75 min/wk vigorous |
-| **Healthy diet** | >1,065 mL/day fruits & vegetables, >2 fish/wk, >3 whole grains/day, ≤1,065 mL/wk sugary drinks, 1,500 mg/day sodium |
+| **Blood pressure and fasting glucose** | Blood pressure below **120/80 mm Hg**, fasting glucose below 100 mg/dL |
+| **Total cholesterol and BMI** | Cholesterol below 200 mg/dL, body mass index (BMI) below 25 kg/m² |
+| **Smoking and physical activity** | Not smoking, or quit more than 12 months ago; at least 150 minutes a week of moderate activity or 75 of vigorous activity |
+| **Healthy diet** | More than 4.5 cups of fruit and vegetables a day, more than 3 servings of whole grains a day, and more than 2 servings of fish a week. At most about 1 L of sugary drinks a week, and 1500 mg/day of sodium. |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard pp. 970–975</a></p>
 
@@ -599,17 +599,17 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ~100 × 10^6/mL | Exam case platelet value (not a cutoff; the books give none): persistent thrombocytopenia with recurrent stroke should prompt testing for antiphospholipid syndrome | <span class="exam-chip">2026</span> |
-| ≥2 non-brainstem lacunes | VasCog-2-WSO vascular imaging threshold (1 if strategic or with extensive white matter hyperintensities) | 2026 |
+| 2 lacunes or more | Outside the brainstem, this is enough imaging evidence of vascular disease<span class="study-source-link"> (VasCog-2-WSO)</span>. One is enough if it sits in a strategic place or comes with extensive white matter hyperintensities. | <span class="exam-chip">2026</span> |
 | <24 h (acute) | Acute poststroke seizures within the first 24 h are more common after hemorrhagic than ischemic stroke <span class="study-source-link">(Harrison 22e)</span> | <span class="exam-chip">2024</span> |
-| ~50% (age >65) | New-onset epilepsy attributed to cerebrovascular disease (Harrison) | <span class="exam-chip">2024</span> |
+| About 50% | Share of new epilepsy after age 65 that comes from cerebrovascular disease (Harrison). | <span class="exam-chip">2024</span> |
 | <3% | Proportion of all strokes affecting the anterior cerebral artery territory (Stroke Rehab Handbook) | <span class="exam-chip">2023</span> |
-| ≤72 h; days 4–14 | Subarachnoid hemorrhage (SAH) rerupture peak; vasospasm window (hydrocephalus: acute days 1–2, delayed days–weeks) | 2023 |
-| ABCD² (6–7 high) | Moderate risk 4–5, high risk 6–7 (Johnston). Score ≥4 marks elevated recurrence risk after transient ischemic attack (TIA) [[p. 957](?chapter=62#p957)]. Overall 90-day stroke risk after any TIA or minor stroke is ~10% | <span class="exam-chip">2022</span> |
-| >60 y, >140/90 mm Hg, ≥60 min | Hazzard’s ABCD² cutoffs for age (1 point), blood pressure (1 point) and duration (2 points) [p. 957]. Johnston’s cutoffs are age ≥60 and blood pressure ≥140/90. | <span class="exam-chip">2022</span> |
+| First 72 hours | When rerupture is most frequent after subarachnoid hemorrhage (SAH). Vasospasm usually develops on days 4 to 14. Acute hydrocephalus comes in the first day or two. Delayed hydrocephalus comes days to weeks later. | <span class="exam-chip">2023</span> |
+| ABCD² of 4 or more | Elevated risk of another stroke after a transient ischemic attack (TIA). Johnston calls 4 to 5 moderate risk and 6 to 7 high risk. After any TIA or minor stroke, the overall 90-day risk is about 10%. | <span class="exam-chip">2022</span> |
+| Over 60 years | In Hazzard's ABCD², this age gives 1 point. Blood pressure over 140/90 also gives 1. A duration of 60 minutes or more gives 2. Johnston's cutoffs are age ≥60 and blood pressure ≥140/90. | <span class="exam-chip">2022</span> |
 | >70% | Carotid stenosis typically causing artery-to-artery embolism (ulcerated plaque may embolize at 50%–70%) | 2021 |
 | 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
 | 50–325 mg/day | Aspirin dose for noncardioembolic stroke or TIA | — |
-| ≤2 wk | Carotid endarterectomy timing after a small stroke with symptomatic stenosis (defer after extensive stroke; for 50%–69%, withhold if life expectancy <5 y) | — |
+| Within 2 weeks | Best time for carotid surgery after a small ischemic stroke. After a more extensive stroke, wait, because the risk of reperfusion injury is high. Moderate stenosis is 50% to 69%. In that case, do not operate if life expectancy is under 5 years. | — |
 | Delayed post-SAH hydrocephalus | May require a ventriculoperitoneal shunt [<a href="?chapter=62#p978">p. 978</a>]. Acute hydrocephalus requires ventricular drainage. | <a class="exam-chip" href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541">2023</a> |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Harrison 22e, p. 3414; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, p. 6; Johnston et al., Lancet, 2007</p>

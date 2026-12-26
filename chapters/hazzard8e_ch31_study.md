@@ -2,7 +2,9 @@
 
 # Disorders of Swallowing
 
-Swallowing coordinates about 30 oral and pharyngeal muscle pairs across a shared airway and foodway, so normal aging narrows functional reserve without making an older adult's swallow inherently impaired; dysphagia emerges when acute illness, neurologic disease, or medications exhaust that reserve (p437, p442). The chapter moves from normal swallowing mechanics and presbyphagia through causes, medications, warning signs, and instrumental assessment to compensatory and rehabilitative interventions, oral hygiene, and the ethical trade-offs of feeding tubes in advanced dementia.
+Swallowing coordinates about 30 oral and pharyngeal muscle pairs across a shared airway and foodway, so normal aging narrows functional reserve without making an older adult's swallow inherently impaired; dysphagia emerges when acute illness, neurologic disease, or medications exhaust that reserve (p437, p442).
+
+The chapter moves from normal swallowing mechanics and presbyphagia through causes, medications, warning signs, and instrumental assessment to compensatory and rehabilitative interventions, oral hygiene, and the ethical trade-offs of feeding tubes in advanced dementia.
 
 ## Dysphagia, presbyphagia, and aspiration
 
@@ -57,9 +59,9 @@ The **upper esophageal sphincter (UES)** acts as a mechanical valve. In normal s
 **Timeline — normal oropharyngeal swallowing phases (pp. 438, 440–441)**
 
 ```flow
-Swallow preparatory phase: lip and buccal containment, saliva lubrication, and bolus formation (p. 438) -> Oral transport phase: tongue grooves and propels bolus posteriorly to pharynx (p. 440)
-Pharyngeal transport: velopharyngeal seal, descending constrictors, and hyolaryngeal lift (p. 440) -> Three-level airway closure: aryepiglottic, false vocal, and true vocal folds close (p. 440)
-UES relaxes and opens before bolus arrival, completing transit into esophagus within 2 seconds (p. 441)
+In the mouth the lips and cheeks hold the food, saliva wets it, and a bolus forms -> The tongue pushes the bolus back to the pharynx
+The soft palate closes the nose, the constrictors push down, and the hyoid and larynx rise -> The airway closes at three levels: the aryepiglottic folds, the false vocal folds and the true vocal folds
+The upper esophageal sphincter relaxes and opens before the bolus arrives. The bolus reaches the esophagus within 2 seconds
 ```
 
 ### Neural and muscular coordination
@@ -136,7 +138,9 @@ Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassa
 
 Stop cholinesterase inhibitors 12 to 24 hours before repetitive nerve stimulation at 2 to 3 per second. A **decrement greater than 10%** at 3 Hz makes myasthenia gravis highly probable. Single-fiber electromyography (EMG) shows blocking and jitter. It is more sensitive but less specific when repetitive stimulation is normal or symptoms are purely ocular.
 
-An ice pack over a ptotic eyelid for 2 minutes supports an NMJ defect if the lid rises 2 mm. The classic edrophonium test depends on a drug no longer marketed in some countries. Obtain head computed tomography (CT) or magnetic resonance imaging (MRI) in ocular or cranial MG to exclude an intracranial lesion. Chest imaging is required after diagnosis because **10% to 15%** of patients have a thymoma.
+An ice pack over a ptotic eyelid for 2 minutes supports an NMJ defect if the lid rises 2 mm. The classic edrophonium test depends on a drug no longer marketed in some countries.
+
+Obtain head computed tomography (CT) or magnetic resonance imaging (MRI) in ocular or cranial MG to exclude an intracranial lesion. Chest imaging is required after diagnosis because **10% to 15%** of patients have a thymoma.
 
 Several autoimmune disorders mimic MG bulbar or ocular weakness. Targeted serology and cerebrospinal fluid testing help exclude them:
 - Miller Fisher syndrome (anti-GQ1b immunoglobulin G [IgG] in >90%)
@@ -188,7 +192,9 @@ Symptom timing, location, and bolus consistency localize the **swallowing failur
 
 Two additional esophageal disorders warrant attention in older adults. **Zenker diverticulum** is a pulsion diverticulum above a stenotic cricopharyngeus at Killian dehiscence. It causes particulate food regurgitation, halitosis, and aspiration. Achalasia combines impaired LES relaxation with absent peristalsis, causing dysphagia to both solids and liquids.
 
-In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required. Sublingual nifedipine or isosorbide dinitrate before meals is least effective and causes headache, hypotension, and edema.
+In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required.
+
+Sublingual nifedipine or isosorbide dinitrate before meals is least effective and causes headache, hypotension, and edema.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p445">Hazzard pp. 445–447</a>; Harrison 22e, p. 294 (Zenker diverticulum) and p. 2508 (achalasia); American College of Gastroenterology achalasia guideline (Vaezi et al., 2020).</p>
 
@@ -242,11 +248,11 @@ The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-
 **Algorithm — bedside and instrumental dysphagia evaluation (pp. 448–449)**
 
 ```flow
-Perform 4-part bedside exam: history, voice, oropharyngeal sensorimotor exam, and trial swallows (p. 448) -> Absence of cough does not exclude silent aspiration: select instrumental study (p. 448)
-Patient medically stable and able to transfer to radiology for dynamic imaging (p. 449)?
-yes: Videofluoroscopy (MBS): full dynamic swallow, posture and texture trials, optional esophagram (p. 449)
-no: Portable FEES: suitable for long-term care, bariatric, or unstable patients using real food (p. 449)
-Target underlying biomechanics with compensatory postures, diet modification, and rehab exercises (p. 449)
+Do a bedside examination in 4 parts: history, voice, mouth and throat, and trial swallows -> No cough does not exclude silent aspiration, so choose an instrumental test
+Is the patient stable, and able to go to radiology?
+yes: Do a videofluoroscopy (MBS). It shows the whole swallow and tests postures and textures, and an esophagram can be added
+no: Do a portable FEES with real food. It suits long-term care, severe obesity and unstable patients
+Treat the mechanism that you found, with postures, a changed diet and exercises
 ```
 
 In acute stroke, screen swallowing on admission, before any food, drink or oral medicine; if the screen is abnormal, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours<span class="study-source-link"> (NICE, 2022)</span>. In Israel, nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician<span class="study-source-link"> (Ministry of Health patient-safety letter)</span>.
@@ -340,11 +346,13 @@ The [American Geriatrics Society (AGS) Choosing Wisely Recommendation 1](https:/
 
 Observational studies show **careful hand feeding** matches tube feeding for survival, aspiration pneumonia, functional status, and comfort. Conversely, percutaneous tubes are associated with agitation, more physical and chemical restraints, and worsening pressure ulcers.
 
-The [2014 AGS position statement](https://pubmed.ncbi.nlm.nih.gov/25039796/) reaffirms avoiding feeding tubes, noting agitation, restraints, hospitalizations, and new pressure ulcers. Surrogates may accept or decline tube feeding according to advance directives without institutional pressure. Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
+The American Geriatrics Society advises against feeding tubes in advanced dementia and offers feeding by hand instead<span class="study-source-link"> ([position statement, 2014](https://pubmed.ncbi.nlm.nih.gov/25039796/))</span>. Surrogates may accept or decline tube feeding according to advance directives without institutional pressure. Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
 
 AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on stopping medications that may interfere with eating, appealing food, feeding assistance, social support and patient goals.
 
-**Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. In the Choosing Wisely Cochrane meta-analysis versus placebo (mainly cancer/AIDS trials), it yielded one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); avoid it with cyproheptadine under Beers Criteria. Mirtazapine may improve appetite when treating depression, but it lacks evidence for weight gain without depression.
+**Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. In the Choosing Wisely Cochrane meta-analysis versus placebo (mainly cancer/AIDS trials), it yielded one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); avoid it with cyproheptadine under Beers Criteria.
+
+Mirtazapine may improve appetite when treating depression, but it lacks evidence for weight gain without depression.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; p. 444; Ch. 30 (pp. 430–431); <a href="https://pubmed.ncbi.nlm.nih.gov/25039796/">AGS Position Statement</a> (2014).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-caa086c8705cdeb3606c5536,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2025, 2020</a></p>
@@ -360,21 +368,21 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| Up to 1/3 | Silent aspiration in poststroke dysphagia | 2020 |
+| Up to a third | Silent aspiration in poststroke dysphagia. | <span class="exam-chip">2020</span> |
 | ~1/3 | Advanced dementia patients developing swallowing disorders (Israel Ministry of Health estimate: up to 90%) | 2020 |
-| ≤24 hours of admission (72 at most) | Specialist swallowing assessment in acute stroke when the admission screen, done before any oral intake, suggests a problem | — |
+| Within 24 hours of admission, 72 at most | Specialist swallowing assessment in acute stroke, when the admission screen suggests a problem. The screen comes before any food, fluid or medicine by mouth. | — |
 | ≈ 90 mL (calculated) | Bedside water swallow screening test volume | — |
-| ≤2 seconds | Normal swallow duration | — |
-| >65 years | Age when senescent swallow timing delays appear | — |
-| ≥70 years | Dysphagia independently predicts pneumonia readmission in patients ≥70 discharged from an acute geriatric unit | — |
-| ~15% / >40% | Dysphagia prevalence in community vs institutional older adults | — |
+| 2 seconds or less | Duration of a normal swallow. | — |
+| Over 65 years | Age when the late swallow timing of old age appears. | — |
+| 70 years or older | Dysphagia independently predicts pneumonia readmission after discharge from an acute geriatric unit at this age. | — |
+| About 15% in the community. Over 40% in institutions. | Dysphagia prevalence in older adults. | — |
 | 55%–86% | Dysphagia prevalence in older adults hospitalized for pneumonia | — |
 | 50%–75% | Eating or swallowing problems after acute stroke | — |
 | 45 degrees | Chin-tuck posture angle for oral-pharyngeal uncoupling | — |
 | Levels 0–7 | International Dysphagia Diet Standardisation Initiative (IDDSI) scale: drinks 0–4, foods 3–7 | — |
 | 5–8 weeks | Swallowing rehab (expiratory 5, head-lift 6, tongue 8) | — |
 | 12 vs 23 | Megestrol vs placebo: 1 more patient gains weight per 12 treated; 1 more death per 23 treated | — |
-| 85% / 50% | Anti-acetylcholine receptor (AChR) antibody sensitivity in generalized vs ocular myasthenia gravis (MG) | — |
+| 85% generalized, 50% ocular | Sensitivity of the anti-acetylcholine receptor (AChR) antibody in myasthenia gravis (MG). | — |
 | >10% at 3 Hz | MG repetitive stimulation decrement (stop cholinesterase inhibitors 12–24 hours before) | — |
 | 2 mm in 2 min | MG ice-pack test positive lid elevation threshold | — |
 | 10%–15% | Thymoma prevalence in myasthenia gravis | — |
@@ -408,10 +416,12 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 
 ### Treatment: compensation, diet modification, and rehabilitation
 
-- **Texture-modified diets and safe-swallow strategies (LOE C–D):** Match diet texture (soft and bite-sized, minced and moist, pureed, or liquidized; LOE D) and commercially thickened drinks (LOE D) to the degree of chewing and swallowing impairment (LOE C). Present pureed or chopped foods in a **visually appealing** way (LOE C) to encourage intake, and consult a speech therapist for targeted strategies including **effortful swallow**, chin tuck, pacing, and controlled bolus size (LOE D).
+- **Texture-modified diets and safe-swallow strategies (LOE C–D):** Match diet texture (soft and bite-sized, minced and moist, pureed, or liquidized; LOE D) and commercially thickened drinks (LOE D) to the degree of chewing and swallowing impairment (LOE C).
+- Present pureed or chopped foods in a **visually appealing** way (LOE C) to encourage intake, and consult a speech therapist for targeted strategies including **effortful swallow**, chin tuck, pacing, and controlled bolus size (LOE D).
 - **Managing dry mouth (LOE D):** Avoid caffeine, alcohol, tobacco, and dry, bulky, spicy, salty, or highly acidic foods; keep lips moist with petroleum jelly and take frequent sips of water. Sugarless hard candy or chewing gum can stimulate saliva **only** in patients without **dementia or dysphagia**.
 - **Mealtime strategies in dementia (LOE C):** Simplify meal presentation by serving **one food at a time**, arrange plates for self-feeding, reduce noise and visual clutter (plain tablecloth or placemat), use verbal cueing and **demonstrate eating motions** for imitation, watch for signs of rushing or swallowing difficulty, check for food pocketing, and offer **finger foods** once utensils can no longer be used.
-- **Baseline nutrition targets and mealtime support (LOE C–D):** Healthy older adults generally need **30 kcal/kg/day** and **1.0 g/kg/day** of protein (adjusted for malnutrition or stress; LOE C). Avoid restrictive diets in adults aged **≥75** (LOE C), fortify foods (eggs, oils, creams, protein powders, maltodextrin; LOE C), perform mouth care and place dentures **before** serving meals (LOE D), and give oral nutrition supplements **between meals** (not within 1 hour before a meal) or at bedtime so they do not displace meals (LOE D).
+- **Baseline nutrition targets and mealtime support (LOE C–D):** Healthy older adults generally need **30 kcal/kg/day** and **1.0 g/kg/day** of protein (adjusted for malnutrition or stress; LOE C).
+- Avoid restrictive diets in adults aged **≥75** (LOE C), fortify foods (eggs, oils, creams, protein powders, maltodextrin; LOE C), perform mouth care and place dentures **before** serving meals (LOE D), and give oral nutrition supplements **between meals** (not within 1 hour before a meal) or at bedtime so they do not displace meals (LOE D).
 
 <p class="section-sources">Sources: Ham's 8e, pp. 315–316</p>
 
@@ -428,13 +438,13 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 ## Israeli context
 
 <div lang="he" dir="rtl">
-<p><strong>איך מעבירים הנחיית מרקם?</strong> משרד הבריאות אימץ מינוח אחיד של IDDSI (International Dysphagia Diet Standardisation Initiative). קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור. המדרג כולל שמונה רמות, מ־0 עד 7: משקאות ברמות 0 עד 4 ומזונות ברמות 3 עד 7. לדוגמה, רמה 0 מציינת משקה דליל, רמה 4 סמיכות כבדה, רמה 6 מזון רך וחתוך ורמה 7 מזון רגיל. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. <a href="https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf">משרד הבריאות, 09.05.2021</a>.</p>
-<p><strong>מה בודקים ליד המיטה?</strong> אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה. בסוף הארוחה בודקים אם נותר מזון בפה, ומומלץ לא להשכיב את המטופל כ־20 דקות לאחר האכילה. רצוי לא להתקדם במרקם המזון או הנוזל ללא הערכה חוזרת. <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf">משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9</a>.</p>
-<p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית; הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א). הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג).</p>
+<p><strong>איך מעבירים הנחיית מרקם?</strong> משרד הבריאות אימץ מינוח אחיד של IDDSI (International Dysphagia Diet Standardisation Initiative). קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור.<br><br>המדרג כולל שמונה רמות, מ־0 עד 7: משקאות ברמות 0 עד 4 ומזונות ברמות 3 עד 7. לדוגמה, רמה 0 מציינת משקה דליל, רמה 4 סמיכות כבדה, רמה 6 מזון רך וחתוך ורמה 7 מזון רגיל. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. <a href="https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf">משרד הבריאות, 09.05.2021</a>.</p>
+<p><strong>מה בודקים ליד המיטה?</strong> אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה.<br><br>בסוף הארוחה בודקים אם נותר מזון בפה, ומומלץ לא להשכיב את המטופל כ־20 דקות לאחר האכילה. רצוי לא להתקדם במרקם המזון או הנוזל ללא הערכה חוזרת. <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf">משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9</a>.</p>
+<p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית; הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א).<br><br>הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג).</p>
 
 <p>הדרך המועדפת היא דרך הפה: דיאטנית מעריכה את הצרכים, קלינאית תקשורת מעריכה את הבליעה, וההאכלה זהירה, איטית וסבלנית (החלטה ו). אם אי אפשר להאכיל ולהשקות דרך הפה במידה הראויה מבחינה רפואית־תזונתית, יש לספק מזון ונוזלים בעירוי, בזונדה או ב־PEG; ככל שהדבר אפשרי מבחינה רפואית יש עדיפות ל־PEG, וזונדה משמשת רק באופן זמני ולא כתחליף קבוע (החלטה ח).</p>
 
-<p>מומלץ לשקול PEG בשלבים מוקדמים של הירידה התפקודית כשצפויים קשיים בהאכלה דרך הפה, למשל בחולה ערירי או בחולה עם אספירציות חוזרות; עם זאת, אין להתקין PEG בחולה עם קיהיון הנוטה למות בזמן מחלה חריפה או בחולה בשלב סופי כהגדרתו בחוק (החלטה ט). לעניין חולה בשלב סופי שאינו בעל כשרות יש להתחשב גם בתנאי סעיף 17 לחוק, ובכלל זה בהוראה הנפרדת בדבר נוזלים. <a href="https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf">המלצות המותב הארצי, החלטות א–ט, עמ׳ 5–6</a> · חוק החולה הנוטה למות, התשס״ו–2005, סעיף 17.</p>
+<p>מומלץ לשקול PEG בשלבים מוקדמים של הירידה התפקודית כשצפויים קשיים בהאכלה דרך הפה, למשל בחולה ערירי או בחולה עם אספירציות חוזרות; עם זאת, אין להתקין PEG בחולה עם קיהיון הנוטה למות בזמן מחלה חריפה או בחולה בשלב סופי כהגדרתו בחוק (החלטה ט).<br><br>לעניין חולה בשלב סופי שאינו בעל כשרות יש להתחשב גם בתנאי סעיף 17 לחוק, ובכלל זה בהוראה הנפרדת בדבר נוזלים. <a href="https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf">המלצות המותב הארצי, החלטות א–ט, עמ׳ 5–6</a> · חוק החולה הנוטה למות, התשס״ו–2005, סעיף 17.</p>
 <p><strong>שתי עמדות נפרדות.</strong> המותב הארצי מחייב לספק מזון ונוזלים לחולה עם קיהיון הנוטה למות, גם באמצעים מלאכותיים, אלא אם יש הוריית נגד רפואית. האיגוד האמריקני לגריאטריה (AGS) אינו ממליץ על צינורות הזנה בדמנציה מתקדמת וממליץ להציע האכלה ידנית זהירה. אלה עמדות של שני גופים שונים, שאינן זהות זו לזו.</p>
 </div>
 

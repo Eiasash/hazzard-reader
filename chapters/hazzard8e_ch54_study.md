@@ -6,11 +6,17 @@ Older adults retain the physiologic capacity to improve aerobic fitness, skeleta
 
 ## Aging, Mortality Benefits, and Sedentary Behavior
 
-Much of the decline attributed to aging reflects disuse, lifestyle, disease, and genetics rather than aging alone. In adults >60 years, at least **150 minutes/week** of moderate-to-vigorous physical activity (MVPA) is associated with 28% lower all-cause mortality. Even modest activity confers a mortality benefit compared with inactivity. Elite fitness (>2 standard deviations above the mean for age and sex) is associated with 80% lower mortality than the lowest fitness.
+Much of the decline attributed to aging reflects disuse, lifestyle, disease, and genetics rather than aging alone. In adults >60 years, at least **150 minutes/week** of moderate-to-vigorous physical activity (MVPA) is associated with 28% lower all-cause mortality.
 
-Older adults doing guideline-concordant strength training had 46% lower odds of all-cause mortality. In a meta-analysis of >1,400 studies, any resistance training was associated with 21% lower mortality, versus **40%** when combined with aerobic exercise. Older women doing strength training plus ≥150 minutes/week of aerobic activity had 46% lower all-cause mortality. Only 35% of adults over 60 meet exercise recommendations, and participation drops further with age.
+Even modest activity confers a mortality benefit compared with inactivity. Elite fitness (>2 standard deviations above the mean for age and sex) is associated with 80% lower mortality than the lowest fitness.
 
-**Sedentary behavior** is waking sitting, reclining, or lying at ≤1.5 metabolic equivalents (METs). Older adults are the most sedentary age group, and sedentary time is associated with sarcopenia, functional limitation and, when prolonged, poor metabolic health. More breaks in sitting are associated with better physical function independent of MVPA. In one study, reducing sedentary time over 2 years was associated with lower all-cause mortality.
+Older adults doing guideline-concordant strength training had 46% lower odds of all-cause mortality. In a meta-analysis of >1,400 studies, any resistance training was associated with 21% lower mortality, versus **40%** when combined with aerobic exercise.
+
+Older women doing strength training plus ≥150 minutes/week of aerobic activity had 46% lower all-cause mortality. Only 35% of adults over 60 meet exercise recommendations, and participation drops further with age.
+
+**Sedentary behavior** is waking sitting, reclining, or lying at ≤1.5 metabolic equivalents (METs). Older adults are the most sedentary age group, and sedentary time is associated with sarcopenia, functional limitation and, when prolonged, poor metabolic health.
+
+More breaks in sitting are associated with better physical function independent of MVPA. In one study, reducing sedentary time over 2 years was associated with lower all-cause mortality.
 
 ```chart
 type: bar
@@ -26,9 +32,13 @@ Elite cardiorespiratory fitness (>2 SD vs lowest) | 80% | p. 805
 
 ## Aging Physiology: Aerobic Reserve, Muscle Power, and the Functional Threshold
 
-Maximal or peak oxygen consumption (VO₂max or VO₂peak) declines faster with age (Figure 54-1). This drop exceeds **20% per decade** from age 70 onward. Lower maximal heart rate and impaired skeletal-muscle oxygen extraction from muscle loss appear to drive this decline. Previously sedentary healthy older adults respond like younger adults: VO₂max gains of 6%–30% have been reported, with significant gains in as little as 3 weeks.
+Maximal or peak oxygen consumption (VO₂max or VO₂peak) declines faster with age (Figure 54-1). This drop exceeds **20% per decade** from age 70 onward. Lower maximal heart rate and impaired skeletal-muscle oxygen extraction from muscle loss appear to drive this decline.
 
-Muscle strength (maximum force) drops to roughly 30%–40% of peak by age 80. In one cohort, strength fell three times faster than muscle mass over 3 years, so factors beyond muscle loss are involved. Muscle **power** (force × velocity) appears to decline even faster and is a stronger determinant of physical function than strength. Resistance training induces similar fiber hypertrophy across ages, aided by neural motor-unit and coordination adaptations.
+Previously sedentary healthy older adults respond like younger adults: VO₂max gains of 6%–30% have been reported, with significant gains in as little as 3 weeks.
+
+Muscle strength (maximum force) drops to roughly 30%–40% of peak by age 80. In one cohort, strength fell three times faster than muscle mass over 3 years, so factors beyond muscle loss are involved.
+
+Muscle **power** (force × velocity) appears to decline even faster and is a stronger determinant of physical function than strength. Resistance training induces similar fiber hypertrophy across ages, aided by neural motor-unit and coordination adaptations.
 
 ### Functional threshold and the LIFE trial
 
@@ -84,7 +94,9 @@ In severe AS, evaluate the valve before any training: symptoms call for valve in
 
 ### Hypertension and blood pressure response
 
-Over 80% of hypertensive adults ≥60 take antihypertensives, and >30% aged ≥80 take ≥3 drug classes. Under older stage 1 definitions, moderate aerobic training lowers systolic BP (SBP) by **4–10 mm Hg**. It also lowers diastolic BP (DBP) by 3–8 mm Hg across ages and sexes. Moderate aerobic training lowers 24-hour ambulatory BP in resistant hypertension as well.
+Over 80% of adults 60 or older with hypertension take antihypertensives, and more than 30% of those 80 or older take 3 or more drug classes.
+
+Under older stage 1 definitions, moderate aerobic training lowers systolic BP (SBP) by **4–10 mm Hg**. It also lowers diastolic BP (DBP) by 3–8 mm Hg across ages and sexes. Moderate aerobic training lowers 24-hour ambulatory BP in resistant hypertension as well.
 
 Limited data suggest low-to-moderate activity may lower BP more than vigorous exercise; even light Tai chi or more daily walking can lower BP. Combining weight loss with exercise lowers BP even more than exercise alone.
 
@@ -127,7 +139,7 @@ In osteoporosis, combine progressive resistance, balance, and back-extensor exer
 | Cancer outcome | Activity association | Survival and safety note |
 | --- | --- | --- |
 | Overall cancer (men) | ~30% lower risk (~20% with regular vigorous activity) | Observational cohorts consistently link activity to lower mortality |
-| Colon cancer | Relative risk 0.4–0.9 | Prediagnosis activity: −25% colon-cancer, −26% all-cause mortality; postdiagnosis: −24% to −39% all-cause mortality |
+| Colon cancer | Relative risk 0.4–0.9. | Activity before diagnosis goes with 25% lower colon cancer mortality and 26% lower all-cause mortality. Activity after diagnosis goes with 24% to 39% lower all-cause mortality. |
 | Breast cancer | **15%–20%** overall reduction. Postmenopausal risk drops 20%–80%. | Exercise is associated with better physical function and fewer treatment side effects |
 
 After cancer diagnosis, exercise is associated with better surgical outcomes, fewer treatment side effects, and better function and psychological health. With primary or metastatic bone cancer, **avoid high-impact and high-intensity exercise** because of the fracture risk<span class="study-source-link"> (ICFSR, 2025)</span>.
@@ -146,7 +158,9 @@ Higher physical activity predicts lower dementia risk in longitudinal cohorts. A
 
 ### Sleep disorders
 
-Physically fit older men have better sleep latency, wake time, and sleep efficiency than sedentary men. Ten to 16 weeks of aerobic training improved Pittsburgh Sleep Quality Index (PSQI) scores in adults >40. **Slow wave sleep (SWS)** rises on exercise days in older men, favoring near-daily activity. Mind-body, stretching, and resistance exercise also aid sleep, and better sleep predicts more next-day activity.
+Physically fit older men have better sleep latency, wake time, and sleep efficiency than sedentary men. Ten to 16 weeks of aerobic training improved Pittsburgh Sleep Quality Index (PSQI) scores in adults >40.
+
+**Slow wave sleep (SWS)** rises on exercise days in older men, favoring near-daily activity. Mind-body, stretching, and resistance exercise also aid sleep, and better sleep predicts more next-day activity.
 
 ### Parkinson disease
 
@@ -185,10 +199,10 @@ Patients should tell their clinician before starting, because medications or dos
 **Algorithm — pre-exercise safety screening and diabetes precautions (p. 809, 813–814)**
 
 ```flow
-Screen for cardiac contraindications (unstable angina, uncontrolled hypertension or arrhythmias, recent MI, severe aortic stenosis, acute pericarditis, decompensated HF) (p. 809)
-Any cardiac contraindication or unstable symptoms present (p. 809, 813–814)?
-yes: Defer exercise training and evaluate medically before initiating activity (p. 809, 813–814)
-no: Asymptomatic adults starting moderate exercise need no routine stress test; review medications, start low and go slow, and counsel diabetic patients on 24 to 48 hour delayed hypoglycemia, foot care, and avoiding Valsalva with proliferative retinopathy (p. 813–814)
+First look for a reason in the heart not to exercise: unstable angina, uncontrolled hypertension or arrhythmia, a recent MI, severe aortic stenosis, acute pericarditis or decompensated HF
+Does the patient have any of these, or unstable symptoms?
+yes: Do not start the training yet. Evaluate the patient first
+no: An adult without symptoms who starts moderate exercise needs no routine stress test. Review the drugs, start low and go slow. Warn a diabetic patient that hypoglycemia can come 24 to 48 hours later, and speak about foot care. With proliferative retinopathy, the patient must avoid the Valsalva maneuver
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; Harrison 22e, p. 3206; ICFSR consensus (Izquierdo et al.), 2025; Riebe et al., Med Sci Sports Exerc 2015 (pre-exercise screening)</p>
@@ -231,11 +245,11 @@ Specific **written exercise prescriptions** boost activity in sedentary adults b
 **Workflow — prescribing and sustaining older-adult therapeutic exercise (p. 813–814)**
 
 ```flow
-Write a specific tailored prescription across endurance, strength, flexibility, and balance domains rather than generic advice (p. 813–814)
-Able to reach 150 to 300 minutes/week of moderate aerobic activity (p. 813–814)?
-yes: Combine 150 to 300 min/wk moderate (or 75 to 150 min/wk vigorous) aerobic work with 8 to 10 strength exercises and static stretching at least 2 days/week, plus balance training if fall-prone (p. 813–814)
-no: Stay as active as chronic conditions allow, judge effort relative to personal fitness, and start with low-intensity, strength, or balance work in very frail adults (p. 813–814)
-Prevent injury and recidivism: use warm-ups, slow progression, flexible time-based goals, family support, and regular praise (pp. 813–814)
+Write a prescription that fits the patient, for endurance, strength, flexibility and balance. General advice is not enough
+Can the patient reach 150 to 300 minutes a week of moderate aerobic activity?
+yes: Combine 150 to 300 minutes a week of moderate (or 75 to 150 of vigorous) aerobic work with 8 to 10 strength exercises and static stretching at least 2 days a week. Add balance training for a patient who tends to fall
+no: The patient stays as active as the diseases allow and judges the effort by personal fitness. In a very frail adult, start with low intensity, strength or balance work
+To prevent injury and giving up, use warm-ups, slow progress, flexible goals set in time, support from the family and regular praise
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a></p>
@@ -265,11 +279,11 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 | 6%–30% (≥3 wk) | Maximal oxygen consumption (VO₂max) gain in previously sedentary healthy older adults; significant gains in as little as 3 weeks | — |
 | 4–10 mm Hg | Systolic blood pressure fall with moderate aerobic training in stage 1 hypertension (diastolic 3–8). Progressive resistance training lowers systolic and diastolic pressure by ~3 mm Hg overall, with a smaller, nonsignificant effect in hypertensives. | — |
 | 15%–25% | VO₂max gain with training in cardiovascular disease | — |
-| 35% / 28% | Supervised aerobic training in chronic heart failure: lower mortality / fewer readmissions | — |
+| 35% / 28% | Lower mortality, and fewer readmissions, with supervised aerobic training in chronic heart failure. |
 | 1–50 min/week | Strength-training dose with the lowest cardiovascular mortality (curve may be J-shaped) | — |
 | 7% weight loss | Diabetes Prevention Program lifestyle target with exercise (ages 60–85) | — |
 | 1%–3% (up to 5%) | Average (maximum) bone mineral density (BMD) gain with exercise in postmenopausal women versus controls | — |
-| 24–48 hours | Raised insulin sensitivity after vigorous exercise: delayed hypoglycemia window in diabetes | — |
+| 24–48 hours | How long insulin sensitivity stays raised after vigorous exercise. In diabetes, hypoglycemia can come late, within this window. |
 | >14 mmol/L (250 mg/dL) | Delay exercise in type 1 diabetes if glucose is this high with ketones | — |
 | <5.0 mmol/L (90 mg/dL) | Take carbohydrate before exercise in type 1 diabetes | — |
 | RPE 12–14; 15–18 | Borg rating of perceived exertion (RPE, 6–20 scale) for aerobic / resistance work when beta-blockers blunt heart rate | — |
@@ -279,8 +293,9 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 
 ## Israeli context
 
-- **משרד הבריאות — המחלקה הארצית לפיזיותרפיה <span class="study-source-link">(״פעילות גופנית מותאמת אישית בגיל המבוגר״, עדכון נובמבר 2025)</span>:** מדגישה כי כל פעילות גופנית עדיפה על היעדר פעילות וכי שבריריות אינה חלק בלתי נמנע מההזדקנות וניתנת למניעה או לשיפור באמצעות אימון מותאם אישית; ממליצה להתאים משך ועצימות לכושר ולתפקוד האישי, להתקדם בהדרגה, לשלב תנועה בשגרת היומיום (מדרגות במקום מעלית, סידורים בהליכה, נשיאת קניות, גינון והפסקות תנועה מתוכננות), להקפיד על הנעלה נוחה ושתייה, להתאמן במסגרת חברתית עם חברים או בקבוצה ולהיעזר בתרגול ביתי בישיבה על כיסא כאשר אימון מחוץ לבית אינו אפשרי.
-- **נייר עמדה של החברה הישראלית ליתר לחץ דם והאיגוד הישראלי לרפואה גריאטרית <span class="study-source-link">(הר״י, 2026)</span>:** ממליץ על פעילות גופנית סדירה המותאמת ליכולת האישית במבוגרים בגילי 65–79. בבני 80 ומעלה מומלצת פעילות גופנית מתונה לפי היכולת, תוך הדגשת **פעילות גופנית קבוצתית** בגיל ≥80 להפחתת בדידות ודיכאון. נייר העמדה ממליץ **שלא** לכוון לירידה שגרתית במשקל ברוב בני ≥80 (למעט קשישים במצב מצוין או השמנה חולנית) בשל סיכון לסרקופניה, ומנחה למדוד לחץ דם בישיבה ובעמידה לשלילת תת־לחץ דם אורתוסטטי תוך זהירות בשימוש בחוסמי beta-blockers ובחוסמי alpha-blockers במטופלים מבוגרים.
+- **משרד הבריאות — המחלקה הארצית לפיזיותרפיה <span class="study-source-link">(״פעילות גופנית מותאמת אישית בגיל המבוגר״, עדכון נובמבר 2025)</span>:** גם פעילות מועטה עדיפה על היעדר פעילות. מומלץ להתאים את משך האימון ואת העצימות לכושר, לתפקוד וליכולת האישית. מתחילים לאט ומתקדמים בהדרגה. <br><br>כדאי להכניס תנועה לשגרת היום: ללכת למכולת ברגל, לשאת את הקניות הביתה, לעבוד בגינה, ולקחת הפסקות תנועה יזומות. <br><br>חשובות גם נעליים מתאימות ושתייה מספקת. עדיף להתאמן עם חברים. מי שלא יוצא מהבית יכול לתרגל בבית, גם בישיבה על כיסא יציב.
+- **נייר עמדה של החברה הישראלית ליתר לחץ דם והאיגוד הישראלי לרפואה גריאטרית <span class="study-source-link">(הר״י, 2026)</span>:** ממליץ על פעילות גופנית סדירה המותאמת ליכולת האישית במבוגרים בגילי 65–79. בבני 80 ומעלה מומלצת פעילות גופנית מתונה לפי היכולת, תוך הדגשת **פעילות גופנית קבוצתית** בגיל ≥80 להפחתת בדידות ודיכאון.
+- נייר העמדה ממליץ בגיל הזה **שלא** לרדת במשקל, בגלל החשש לאיבוד מסת שריר, למעט קשישים במצב מצוין או עם השמנה חולנית. את לחץ הדם מודדים בישיבה ובעמידה, כדי לא להחמיץ תת־לחץ דם אורתוסטטי. חוסמי בטא וחוסמי אלפא אינם קו ראשון, כי במבוגרים תופעות הלוואי שלהם שכיחות יותר.
 
 ## Test yourself
 

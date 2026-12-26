@@ -90,7 +90,7 @@ Muscle-mass estimates lacked uniform cutoffs and correlated weakly with clinical
 
 Prevalence depends heavily on diagnostic criteria and care setting. With functional criteria, community prevalence is around **10% to 15%**, versus up to 40% by mass alone. New-case incidence may exceed 3% per year, though less studied; prevalence shows no clear sex difference.
 
-Rates rise sharply in hospitals, nursing homes, and rehabilitation units. The table below compares reported prevalence across settings.
+Rates rise sharply in hospitals, nursing homes, and rehabilitation units. 
 
 **Sarcopenia prevalence by care setting and diagnostic criteria**
 
@@ -276,12 +276,12 @@ Confirmed sarcopenia warrants a **comprehensive geriatric assessment (CGA)** acr
 **Algorithm — stepwise diagnosis and cause workup of sarcopenia (p. 734)**
 
 ```flow
-Case finding via clinical symptoms or SARC-F questionnaire (p. 734) -> Test muscle strength first via handgrip dynamometry (p. 734)
-Optional muscle mass estimate by DXA or BIA (p. 735) -> Grade severity by gait speed or SPPB (p. 735)
-Perform comprehensive geriatric assessment for underlying causes (p. 736)
-Underlying disease, inactivity, nutritional gap, or iatrogenic cause found (p. 736)?
-yes: Secondary sarcopenia, target modifiable causes alongside resistance exercise (p. 736)
-no: Primary age-associated sarcopenia, review long-term habits and start resistance exercise (p. 736)
+Suspect sarcopenia from the symptoms or the SARC-F. -> Test grip strength first.
+Muscle mass by DXA or BIA is optional. -> Grade the severity by gait speed or the SPPB.
+Look for underlying causes with a comprehensive geriatric assessment.
+Is there a disease, inactivity, poor nutrition or a treatment behind it?
+yes: This is secondary sarcopenia. Treat the cause, and start resistance exercise too.
+no: This is primary, age-associated sarcopenia. Go over long-term habits, and start resistance exercise.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard p. 734–736</a>; <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a>; EWGSOP2 (Cruz-Jentoft et al., Age Ageing, 2019)</p>
@@ -318,10 +318,10 @@ Fried physical frailty shares weight loss, low grip strength, and slow gait with
 **Algorithm — separating malnutrition from sarcopenia when low muscle mass is found (p. 736)**
 
 ```flow
-Low muscle mass identified (p. 736) -> Check remaining GLIM phenotypic and etiologic criteria (p. 736)
-Is muscle function (handgrip strength or gait speed) also reduced (p. 736)?
-yes: Likely secondary sarcopenia if malnourished, evaluate for cachexia in cancer, HIV, or end-stage organ failure (p. 736)
-no: Malnutrition is probably the main diagnosis rather than sarcopenia (p. 736)
+Muscle mass is low. Check the other four GLIM criteria.
+Is muscle function low too, by grip strength or gait speed?
+yes: In a malnourished patient, malnutrition has most likely caused sarcopenia. In cancer, HIV or end-stage organ failure, think of cachexia.
+no: Malnutrition is probably the main diagnosis.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a></p>
@@ -410,24 +410,27 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Global Leadership Initiative on Malnutrition (GLIM) criteria | 5 criteria (3 phenotypic, 2 etiologic); low mass with normal strength/gait favors malnutrition | [p. 736](?chapter=49#p736) · 2026 |
-| Protein target, healthy older adults | 1–1.2 g/kg/day (up from 0.8 g/kg/day; ≈ 70–84 g/day for 70 kg, calculated) | [p. 737](?chapter=49#p737) · 2024 |
-| Resistance exercise prescription | Upper and lower limbs ≥2×/week (weights or elastic bands); ~3 mo minimum for objective gain (aerobic alone fails) | [p. 737](?chapter=49#p737) · 2024, 2020 |
-| SARC-F screen (Strength, Assistance, Rise, Climb, Falls; 0–10) | ≥4 positive (~95% specificity; >1 for high sensitivity); ≈ 4.5 kg lift (calculated), 10 steps up, 1–3 falls = 1 | [p. 734](?chapter=49#p734), [Ch. 51, p. 771](?chapter=51#p771) · 2024 |
+| Global Leadership Initiative on Malnutrition (GLIM) criteria | There are five criteria, three phenotypic and two etiologic. Low muscle mass with normal muscle function points to malnutrition. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a></span> · <span class="exam-chip">2026</span> |
+| Protein for a healthy older adult | 1–1.2 g per kg a day, up from the former 0.8 g. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024</span> |
+| Resistance exercise | Train arms and legs at least twice a week. Use weights or elastic bands. Expect an objective gain after close to 3 months. Aerobic exercise alone has no effect on sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024, 2020</span> |
+| SARC-F questionnaire | It asks about strength, assistance in walking, rising from a chair, climbing stairs and falls. A score of 4 or more is positive. Its specificity is about 95%. A cutoff of more than 1 point is very sensitive. The items ask about lifting 10 pounds, crossing a room, rising from a chair or bed, and climbing a flight of 10 steps. In the falls item, 1 to 3 falls score 1. | <span class="study-source-link"><a href="?chapter=49#p734">p. 734</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2024</span> |
 | Short Physical Performance Battery (SPPB) score & disability cutoff | 0–12 (4-m walk, 5 chair rises, 3 balance stands); <10 indicates disability risk | [p. 735](?chapter=49#p735), [Ch. 50, p. 743](?chapter=50#p743) · 2024, 2023 |
-| Revised European Working Group on Sarcopenia in Older People (EWGSOP2) low grip / gait cutoffs | Grip <27 kg (men), <16 kg (women); gait speed ≤0.8 m/s (gait grades severity) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) · 2023, 2021 |
-| Asian Working Group for Sarcopenia (AWGS) cutoffs | Grip <28 kg (men), <18 kg (women); gait speed <1.0 m/s | [p. 735](?chapter=49#p735) |
-| Sarcopenia Definition and Outcomes Consortium (SDOC) cutoffs | Grip <35.5 kg (men), <20 kg (women); gait ≤0.8 m/s* (*2014 Foundation of the National Institutes of Health [FNIH] proxy; excludes dual-energy X-ray absorptiometry [DXA] mass) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) |
-| Gait speed (4–6 m track). | Sarcopenia cutoffs: EWGSOP2 ≤0.8 m/s, AWGS <1.0 m/s, SDOC ≤0.8 m/s (2014 FNIH proxy) [<a href="?chapter=49#p735">p. 735</a>]. General mobility: desired >1.2 m/s, <1.0 m/s disability risk, <0.6 m/s slow, <0.4 m/s very slow [<a href="?chapter=50#p744">p. 744</a>]. Even 0.1 m/s loss predicts worse outcomes. | [<a href="?chapter=49#p735">p. 735</a>], [<a href="?chapter=50#p744">p. 744</a>] |
+| Low grip and slow gait, by EWGSOP2 | Grip below 27 kg in men and 16 kg in women, and a gait speed of 0.8 m/s or less. EWGSOP2 is the revised European definition; there gait speed grades the severity. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> · <span class="exam-chip">2023, 2021</span> |
+| Low grip and slow gait, by AWGS | Grip below 28 kg in men and 18 kg in women, and a gait speed below 1.0 m/s. AWGS is the Asian Working Group for Sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> |
+| Low grip and slow gait, by SDOC | Grip below 35.5 kg in men and 20 kg in women, and a gait speed of 0.8 m/s or less. This gait limit is borrowed from the 2014 FNIH consensus. SDOC, the Sarcopenia Definition and Outcomes Consortium, leaves out the muscle mass measured by DXA. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> |
+| Gait speed in general | Above 1.2 m/s is desired. Below 0.6 m/s is slow, and below 0.4 m/s very slow. Below 1.0 m/s there is a risk of disability. Even a loss of 0.1 m/s predicts worse outcomes. | <span class="study-source-link"><a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
 | Timed Up and Go (TUG) | <10 s normal; <20 s community mobile; >30 s needs mobility assistance (falls work-up >12 s Ch. 8, >14 s Ch. 51) | [Ch. 8, p. 121](?chapter=8#p121), [Ch. 50, p. 744](?chapter=50#p744), [Ch. 51, p. 771](?chapter=51#p771) |
-| Fried physical frailty phenotype | 5 criteria; ≥3 frail, 1–2 prefrail, 0 robust (shares weight loss, grip, gait) | [p. 736](?chapter=49#p736), [Ch. 42, p. 621](?chapter=42#p621) |
-| Protein target, disease / stress | Up to 1.5 g/kg/day in disease [<a href="?chapter=49#p737">p. 737</a>]. Acute illness: ≥1.5 g/kg/day unless renal or hepatic restriction [<a href="?chapter=30#p415">p. 415</a>]. Injury/illness 1.2–1.4 g/kg and severe stress/sepsis 1.4–1.8 g/kg [<a href="?chapter=30#p425">p. 425</a>]. | [<a href="?chapter=49#p737">p. 737</a>], [<a href="?chapter=30#p415">p. 415</a>], [<a href="?chapter=30#p425">p. 425</a>] |
-| Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point | [p. 738](?chapter=49#p738), [Ch. 50, p. 743](?chapter=50#p743), [Ch. 50, p. 744](?chapter=50#p744) |
-| Drugs, testosterone, vitamin D | No drug approved; testosterone <200–300 ng/dL (≈ 6.9–10.4 nmol/L, calculated) may raise mass without clear functional gain; vitamin D not shown to help sarcopenia, may help in severe deficiency | [p. 737](?chapter=49#p737), [p. 738](?chapter=49#p738) |
-| Community prevalence & incidence | Around 10%–15% with function (p. 729: ~10%) vs up to 40% mass-only; incidence may exceed 3%/year (no clear sex difference) | [p. 729](?chapter=49#p729), [p. 732](?chapter=49#p732) |
-| Inpatient & care prevalence | >20% hospitalized (acutely ill); >40% nursing homes; may exceed 50% post-acute/rehabilitation | [p. 733](?chapter=49#p733) |
-| Mortality risk | 3–4× higher than peers of similar health (impact may be higher >80 years) | [p. 733](?chapter=49#p733) |
-| Muscle mass & strength aging | Mass ~8%/decade after 40 (mean 24% lost by 70 vs 30; rate almost doubles >70); strength ~3%–4%/year after 50 | [p. 729](?chapter=49#p729) |
+| Fried frailty phenotype | Of its five criteria, three or more mean frail, 1–2 prefrail, and 0 robust. It shares weight loss, weak grip and slow walking with sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=42#p621">Ch. 42, p. 621</a></span> |
+| Protein in illness | Up to 1.5 g per kg a day in disease. In acute illness or after major surgery, 1.5 g/kg or more, unless the kidney or liver forbids it. Injury or illness needs 1.2–1.4 g/kg. Severe stress or sepsis needs 1.4–1.8 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
+| A gain that matters | More than 0.1 m/s in gait speed, or more than 1 point in the Short Physical Performance Battery (SPPB). A change of 0.05 m/s is small but still meaningful. | <span class="study-source-link"><a href="?chapter=49#p738">p. 738</a></span> |
+| Drugs for sarcopenia | None is approved. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> |
+| Testosterone | It may add muscle in men with a level below 200–300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p738">p. 738</a></span> |
+| Vitamin D | It has not been shown to improve muscle function in sarcopenia. It may help in a severe deficiency. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> |
+| Sarcopenia in the community | About 10% to 15% when muscle function is counted. By mass alone it is as high as 40%. New cases may exceed 3% per year. Men and women do not clearly differ. | <span class="study-source-link"><a href="?chapter=49#p732">p. 732</a></span> |
+| Sarcopenia in care settings | Over 20% of hospitalized older patients, over 40% of nursing home residents, and perhaps over 50% in rehabilitation. | <span class="study-source-link"><a href="?chapter=49#p733">p. 733</a></span> |
+| Mortality | It is 3 to 4 times higher than in people of similar health, and perhaps more above age 80. | <span class="study-source-link"><a href="?chapter=49#p733">p. 733</a></span> |
+| Muscle loss with age | After 40, about 8% of mass is lost per decade. At 70, a mean of 24% of the mass at age 30 is gone. After age 70 the rate almost doubles. | <span class="study-source-link"><a href="?chapter=49#p729">p. 729</a></span> |
+| Strength loss with age | It is much faster, about 3% to 4% per year after age 50. | <span class="study-source-link"><a href="?chapter=49#p729">p. 729</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–738</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a> (Table 30-9); <a href="?chapter=8#p121">Ch. 8, p. 121</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26395cd7bc1ac5981b1b7da5,mcq-e8a56f26a86525647deb9581,mcq-59f85952926fe582c920abfa,mcq-54abfb3201d262c46e1c4f83,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2,mcq-f6ef6ea91e391566fe18e81f,mcq-31782ec7576d24363ccf2c35">Asked 8x · 2026, 2024, 2023, 2021, 2020</a></p>

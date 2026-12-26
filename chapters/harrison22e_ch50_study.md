@@ -64,7 +64,7 @@
 | Idiopathic UWL rate despite extensive workup | Up to 25% (one-quarter); generally better prognosis | p. 315 |
 | Lean body mass decline & acceleration ages | 0.3 kg/yr from 3rd decade; faster at age 60 (men) / 65 (women) | p. 315 |
 | Energy intake decline (ages 20 to 80) | Up to 1200 kcal/d (men) and 800 kcal/d (women) | p. 315 |
-| Cancer cachexia burden | 50% lose weight; 1/3 lose >5%; up to 20% of cancer deaths | p. 315 |
+| Cancer cachexia burden | Half of all cancer patients lose some weight, one-third lose more than 5%, and cachexia directly causes up to 20% of cancer deaths. | <span class="study-source-link">p. 315</span> |
 | Inadequate food intake in nursing homes | Up to 30–50% of nursing home patients | p. 316 |
 | Nutritional evaluation triggers (Table 50-2) | BMI <21; 25% of food left uneaten after 7 d | p. 316 |
 | Lab abnormality sensitivity in organic/malignant UWL | Almost all cancers; >90% of other organic diseases | p. 316 |

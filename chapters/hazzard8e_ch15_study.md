@@ -59,7 +59,9 @@ Table 15-2 (p. 209): a sample emergency department protocol for each of seven ge
 
 ### A quiet patient after a fracture
 
-A previously independent patient who becomes quiet, distractible, and slow to respond may have **hypoactive delirium**. Ask someone who knows the patient about symptom onset and daily fluctuations. Between 6% and 38% of ED adults older than 65 years have prevalent or incident delirium. Other settings run higher: incidence up to 82% in ICUs and up to 83% of patients at the end of life (Hazzard Ch 58, p. 880).
+A previously independent patient who becomes quiet, distractible, and slow to respond may have **hypoactive delirium**. Ask someone who knows the patient about symptom onset and daily fluctuations.
+
+Between 6% and 38% of ED adults older than 65 years have prevalent or incident delirium. Other settings run higher: incidence up to 82% in ICUs and up to 83% of patients at the end of life (Hazzard Ch 58, p. 880).
 
 Hypoactive delirium is more common than hyperactive delirium in older ED patients. Clinicians recognize hypoactive delirium far less often. Delirium is triggered by an acute stressor or physiological insult, yet symptoms often persist for weeks to months (Hazzard Ch 58, p. 884). ED delirium is associated with prolonged hospital stays, cognitive and functional decline, and **post-hospital depression**.
 
@@ -161,7 +163,9 @@ After excluding delirium, **31%** of ED patients older than 65 years show possib
 
 <a id="p213"></a>
 
-Performance tests like AMT4 and O3DY often give false-negative results in highly educated adults. Asking a reliable informant to complete the cAD8 captures baseline decline over years. **ED dementia screens are not diagnostic** against the Mini-Mental State Examination (MMSE). Most have positive likelihood ratios of 1 to 4 (AMT4 pooled 7.69 in one meta-analysis, Carpenter et al. 2019) and negative ratios of 0.17 to 0.39.
+Performance tests like AMT4 and O3DY often give false-negative results in highly educated adults. Asking a reliable informant to complete the cAD8 captures baseline decline over years.
+
+**ED dementia screens are not diagnostic** against the Mini-Mental State Examination (MMSE). Most have positive likelihood ratios of 1 to 4 (AMT4 pooled 7.69 in one meta-analysis, Carpenter et al. 2019) and negative ratios of 0.17 to 0.39.
 
 Reflexive hospital admission is probably inappropriate for medically stable patients. Instead, verify discharge comprehension, adjust care transitions, and arrange outpatient evaluation.
 
@@ -190,7 +194,9 @@ Elder abuse includes physical or psychological harm, financial exploitation, and
 
 <a id="p214"></a>
 
-The **ED Senior Abuse Identification (Senior Aid) Tool** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>) combines AMT4 with six past-6-month questions. Questions cover daily help, belittling, causing trouble, threats, financial coercion, and attempted physical harm; the tool has 94.1% sensitivity and 84.3% specificity<span class="study-source-link"> (Platts-Mills et al., 2020)</span>. If the patient reports reliably, integrate answers, complaint, and observations, and examine if uncertain. If reporting ability is lacking, perform the physical exam directly.
+The **ED Senior Abuse Identification (Senior Aid) Tool** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>) combines AMT4 with six past-6-month questions. Questions cover daily help, belittling, causing trouble, threats, financial coercion, and attempted physical harm; the tool has 94.1% sensitivity and 84.3% specificity<span class="study-source-link"> (Platts-Mills et al., 2020)</span>.
+
+If the patient reports reliably, integrate answers, complaint, and observations, and examine if uncertain. If reporting ability is lacking, perform the physical exam directly.
 
 **Physical examination findings indicating suspected elder abuse or neglect**
 
@@ -265,7 +271,9 @@ Establish premorbid function across ADLs, mobility, and caregiving support, then
 - Identification of Seniors at Risk (ISAR), Rowland, and Runciman
 - Silver Code, Triage Risk Screening Tool (TRST), and Variables Indicative of Placement (VIP)
 
-Generic tools fail to separate high- or low-risk subsets for return visits, decline, institutionalization, or death. A meta-analysis across ISAR, TRST, and VIP found poor discrimination (positive likelihood ratios 0.98–1.40; negative 0.53–1.11). The **Clinical Frailty Scale (CFS)**, derived in 2005 and ED-validated in 2020, appears to predict 30-day mortality feasibly, accurately, and reliably. Its effect on return visits or functional decline remains undetermined.
+Generic tools fail to separate high- or low-risk subsets for return visits, decline, institutionalization, or death. A meta-analysis across ISAR, TRST, and VIP found poor discrimination (positive likelihood ratios 0.98–1.40; negative 0.53–1.11).
+
+The **Clinical Frailty Scale (CFS)**, derived in 2005 and ED-validated in 2020, appears to predict 30-day mortality feasibly, accurately, and reliably. Its effect on return visits or functional decline remains undetermined.
 
 **Emergency department frailty and vulnerability screening tools compared**
 
@@ -282,7 +290,9 @@ Generic tools fail to separate high- or low-risk subsets for return visits, decl
 - **Decision rule:** do not rely on generic ED risk scores alone to gate care — pair baseline frailty judgment with universal delirium/fall bundles.
 - **Memory hook:** pooled, ISAR, TRST and VIP have a positive likelihood ratio of **0.98 to 1.40**: a positive screen barely moves the risk.
 
-Option 1 (<a href="?chapter=15#book-figure-15-7">Figure 15-7</a>) pauses new tool derivation to test hybrid-effectiveness interventions. Option 2a refines screening with prehospital data, repeat exams, severity, and machine learning. Option 2b applies universal delirium and fall bundles. It reserves **Comprehensive Geriatric Assessment (CGA)** for high-resource settings or Plan-Do-Study-Act (PDSA) cycles.
+The book compares ways to go on<span class="study-source-link"> (<a href="?chapter=15#book-figure-15-7">Figure 15-7</a>)</span>. The first is to stop deriving new screening tools and to study what helps. The second is to improve the tools with prehospital data, repeated examinations, the severity of the illness and machine learning.
+
+Meanwhile, give every older patient the simple measures against delirium and falls that do no harm. A full **Comprehensive Geriatric Assessment (CGA)** is for places with many resources, or for Plan-Do-Study-Act (PDSA) cycles.
 
 ### Medication safety and EQUiPPED
 
@@ -377,8 +387,10 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 ### The geriatric emergency setting
 
-- **Utilization, complexity, and boarding mortality:** Compared with younger adults, older ED patients have **20%** longer lengths of stay, undergo up to **50%** more diagnostic studies, and are **400%** more likely to require social services; one study reported **34%** 1-year mortality after an initial ED visit. **Overnight boarding** in the ED is associated with increased in-hospital mortality, making ED avoidance preferable whenever safe outpatient alternatives exist.
-- **Goals of care before emergencies:** In one cohort, **75%** of older adults visited an ED in the last 6 months of life and **>50%** in the last month. Although **>90%** of emergency physicians view goals-of-care discussions as within their scope, **66%** report difficulty initiating them (citing insufficient time, lack of an established relationship, and patient expectations)—highlighting the need for primary care clinicians to hold these discussions early and communicate preferences verbally or via written life-sustaining treatment orders.
+- **Utilization, complexity, and boarding mortality:** Compared with younger adults, older ED patients have **20%** longer lengths of stay, undergo up to **50%** more diagnostic studies, and are **400%** more likely to require social services; one study reported **34%** 1-year mortality after an initial ED visit.
+- **Overnight boarding** in the ED is associated with increased in-hospital mortality, making ED avoidance preferable whenever safe outpatient alternatives exist.
+- **Goals of care before emergencies:** In one cohort, **75%** of older adults visited an ED in the last 6 months of life and **>50%** in the last month.
+- Although **>90%** of emergency physicians view goals-of-care discussions as within their scope, **66%** report difficulty initiating them (citing insufficient time, lack of an established relationship, and patient expectations)—highlighting the need for primary care clinicians to hold these discussions early and communicate preferences verbally or via written life-sustaining treatment orders.
 - **Primary care vs emergency medicine approach:** Emergency clinicians rely on rapid **heuristic decision-making** (e.g., PERC, HEART score, qSOFA) that prioritizes high sensitivity over specificity to rule out time-sensitive threats amid constant interruptions, whereas primary care uses longitudinal, deductive evaluation aimed at a definitive diagnosis.
 
 **Common avoidable emergency department referrals**
@@ -396,9 +408,11 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 ### Safeguarding and falls
 
-- **Geriatric trauma mortality and deceptive vital signs:** Trauma mortality in older adults is **twice** that of younger patients; falls are the leading cause of trauma death, with **traumatic brain injury** the most common direct cause. Presenting vital signs may be falsely reassuring—even subtle abnormalities in heart rate, blood pressure, or mental status predict higher mortality and warrant ED or trauma-center evaluation.
+- **Geriatric trauma mortality and deceptive vital signs:** Trauma mortality in older adults is **twice** that of younger patients; falls are the leading cause of trauma death, with **traumatic brain injury** the most common direct cause.
+- Presenting vital signs may be falsely reassuring—even subtle abnormalities in heart rate, blood pressure, or mental status predict higher mortality and warrant ED or trauma-center evaluation.
 - **Rib fractures:** Frequently underappreciated in older adults, each additional rib fracture increases mortality by **19%** and pneumonia risk by **27%** (and up to **90%** of patients with rib fractures may have other concomitant injuries). Suspected or confirmed rib fractures warrant full ED/trauma evaluation—even with normal oxygen saturation—and **multimodal analgesia** (acetaminophen, NSAIDs, topical agents, and opioids as needed).
-- **Occult hip fractures and anticoagulated head injury:** New difficulty bearing weight after a fall despite negative plain radiographs warrants **CT or MRI** (and ED/trauma referral) to detect occult hip fracture. Even **minor head trauma** in anticoagulated older adults substantially raises intracranial hemorrhage (ICH) risk, with some estimates of mortality in fall-related ICH approaching **15%**, justifying a liberal threshold for ED/trauma referral.
+- **Occult hip fractures and anticoagulated head injury:** New difficulty bearing weight after a fall despite negative plain radiographs warrants **CT or MRI** (and ED/trauma referral) to detect occult hip fracture.
+- Even **minor head trauma** in anticoagulated older adults substantially raises intracranial hemorrhage (ICH) risk, with some estimates of mortality in fall-related ICH approaching **15%**, justifying a liberal threshold for ED/trauma referral.
 - **Post-trauma functional check:** Even when fractures or major injuries are ruled out, assess gait, ADL ability, home resources, and potential PT/OT needs before discharge.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 300–301, 301.e1</p>
@@ -406,14 +420,16 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 ### Functional vulnerability, frailty, and medication safety
 
 - **ED–long-term care transition gaps:** Up to **25%** of long-term care (LTC) residents are transferred to the ED annually, yet essential information—symptoms, medication lists, baseline cognitive status, code status, and goals of care—is missing on transfer in up to **90%** of patients.
-- **Medication harm across transitions:** In one study of medication regimen changes between acute hospitals and LTC facilities, **adverse drug events occurred 20% of the time**. Similarly, hospitalized older adults frequently undergo unnecessary or hazardous regimen changes; for mildly decompensated heart failure (e.g., missed doses without hypoxia, hypotension, or ADL impairment), attempting to resume the outpatient regimen or using an **outpatient diuresis infusion center** can help avoid hospitalization and medication-transition harm.
+- **Medication harm across transitions:** In one study of medication regimen changes between acute hospitals and LTC facilities, **adverse drug events occurred 20% of the time**.
+- Similarly, hospitalized older adults frequently undergo unnecessary or hazardous regimen changes; for mildly decompensated heart failure (e.g., missed doses without hypoxia, hypotension, or ADL impairment), attempting to resume the outpatient regimen or using an **outpatient diuresis infusion center** can help avoid hospitalization and medication-transition harm.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 297–299</p>
 
 ### Geriatric emergency care alternatives
 
 - **Transition tools and Hospital at Home:** Effective transition practices include direct EMR messaging between ED and outpatient clinicians, standardized handoff tools, clear advance-directive transfer, and geriatric nurse coordinators or discharge planners. Good evidence shows **Hospital at Home (HaH)** programs can reduce costs, adverse events, and functional decline while improving satisfaction in appropriately selected patients.
-- **Chest pain triage (ACS, aortic dissection, PE, zoster):** Over half of myocardial infarctions occur in adults >65; while atypical symptoms (weakness, malaise, back pain) are more frequent than in younger adults, pain radiating to both arms, resembling prior ischemia, or changing over 24 hours strongly suggests ischemia. The **HEART score** stratifies risk: patients scoring **0–3** generally do not require urgent hospital testing, and when symptoms have lasted **≥3–6 hours**, a single undetectable **high-sensitivity troponin** in a low-risk (HEART ≤3) pathway reasonably excludes ACS. <br><br>Maintain high suspicion for **acute aortic dissection** (mortality nearly **60%** in some subtypes)—nearly **40%** lack a widened mediastinum and **>12%** have a normal chest radiograph. Inspect the skin for **herpes zoster**, and treat GERD as a diagnosis of exclusion for new chest pain.
+- **Chest pain triage (ACS, aortic dissection, PE, zoster):** Over half of myocardial infarctions occur in adults >65; while atypical symptoms (weakness, malaise, back pain) are more frequent than in younger adults, pain radiating to both arms, resembling prior ischemia, or changing over 24 hours strongly suggests ischemia.
+- The **HEART score** stratifies risk: patients scoring **0–3** generally do not require urgent hospital testing, and when symptoms have lasted **≥3–6 hours**, a single undetectable **high-sensitivity troponin** in a low-risk (HEART ≤3) pathway reasonably excludes ACS. <br><br>Maintain high suspicion for **acute aortic dissection** (mortality nearly **60%** in some subtypes)—nearly **40%** lack a widened mediastinum and **>12%** have a normal chest radiograph. Inspect the skin for **herpes zoster**, and treat GERD as a diagnosis of exclusion for new chest pain.
 
 **HEART score for acute chest pain risk stratification**
 
@@ -426,8 +442,10 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 | **Troponin** | <Normal limit | 1–3× normal limit | >3× normal limit |
 
 - **HEART score disposition:** **0–3 points** (low) — outpatient follow-up likely appropriate; **4–6 points** (moderate) — close outpatient follow-up or ED/hospital observation; **7–10 points** (high) — hospitalization appropriate.
-- **Shortness of breath triage (pneumonia, COPD, PE):** Pneumonia occurs at **4×** the general-population rate in older adults; use **CURB-65** or the **PORT score** to identify low-risk candidates for outpatient care. <br><br>In **COPD exacerbations**, tachypnea, pursed-lip breathing, or accessory muscle use indicate advancing severity, and **altered mental status** strongly suggests hypoxia or hypercarbia (true emergency); **venous blood gas** pH and CO₂ correlate closely with arterial measurements, with significant hypercapnia or acidosis prompting ED referral. <br><br>Dyspnea with a **normal lung exam or normal oxygenation** should raise suspicion for ACS, PE, or metabolic derangement. Older adults with **PE** present more often with syncope, hypoxia, and cyanosis than younger adults (Westermark sign and Hampton hump are specific but insensitive); use an **age-adjusted D-dimer** (**age × 10 µg/L**, lower limit **500 µg/L**) to improve specificity in low-risk patients, while higher pretest probability warrants timely CT angiography or V/Q imaging (typically via ED; select stable PE patients may safely initiate outpatient anticoagulation).
-- **Acute abdominal pain triage and mimics:** Keep a low threshold for ED referral or advanced imaging because classic signs are frequently absent: fever response is blunted in **20%–30%** of older adults, the appendicitis triad (anorexia, fever, RLQ pain) appears in just **20%**, the ruptured AAA triad (abdominal/back pain, hypotension, pulsatile mass) in **<50%**, and **Charcot triad** in cholangitis in as few as **30%**. Contemporary data indicate **contrast-induced nephropathy (CIN)** risk has been overestimated, so clinically indicated IV contrast for abdominal CT should still be considered. Always evaluate for **extra-abdominal mimics**.
+- **Shortness of breath triage (pneumonia, COPD, PE):** Pneumonia occurs at **4×** the general-population rate in older adults; use **CURB-65** or the **PORT score** to identify low-risk candidates for outpatient care. <br><br>In **COPD exacerbations**, tachypnea, pursed-lip breathing, or accessory muscle use indicate advancing severity, and **altered mental status** strongly suggests hypoxia or hypercarbia (true emergency); **venous blood gas** pH and CO₂ correlate closely with arterial measurements, with significant hypercapnia or acidosis prompting ED referral. <br><br>Dyspnea with a **normal lung exam or normal oxygenation** should raise suspicion for ACS, PE, or metabolic derangement. Older adults with **PE** present more often with syncope, hypoxia, and cyanosis than younger adults. The Westermark sign and Hampton hump are specific but insensitive. <br><br>In a low-risk patient, use an **age-adjusted D-dimer**, which is more specific in older adults. The limit is **age × 10 µg/L**, with **500 µg/L** as the lowest value. <br><br>A higher pretest probability calls for CT angiography or V/Q imaging, usually through the ED, so that it is done in time. Select stable patients may start anticoagulation as outpatients.
+- **Acute abdominal pain triage and mimics:** Keep a low threshold for ED referral or advanced imaging because the classic signs are often absent.
+- **How often the classic signs appear:** the fever response is blunted in **20%–30%** of older adults. The appendicitis triad (anorexia, fever, RLQ pain) appears in just **20%**. The triad of an AAA (abdominal and back pain, hypotension, pulsatile mass) appears in **<50%**. In cholangitis the **Charcot triad** appears in as few as **30%**.
+- Contemporary data indicate **contrast-induced nephropathy (CIN)** risk has been overestimated, so clinically indicated IV contrast for abdominal CT should still be considered. Always evaluate for **extra-abdominal mimics**.
 
 **Extra-abdominal mimics of acute abdominal pain**
 
@@ -447,30 +465,52 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 ## Israeli context
 
-**שימוש במיון לפי גיל.** בשנת 2022 שיעור הביקורים לאלף נפש היה 419.0 בגילי 65–74, 712.3 בגילי 75–84 ו־1,046.8 בגיל 85 ומעלה. הפער בין הקבוצות הקיצוניות הוא פי 2.5 בקירוב. לוח 2.21 מתייחס לביקורים במלר״דים של בתי חולים כלליים, ללא ביקורי מיון עקב לידה. אדם שביקר פעמיים נספר פעמיים. בקרב בני 65 ומעלה 22.2% מהביקורים היו ביקורים חוזרים בתוך חודש מהשחרור ממיון. שיעור האשפוז הכללי לאלף נפש עלה אף הוא עם הגיל. השנתון מבחין בין שיעור הביקורים, מספר האשפוזים והתפלגותם בין המחלקות. [שנתון ברוקדייל 2024, עמ׳ 135–136 ולוח 2.21](?chapter=15#ch15-il-yearbook).
+**שימוש במיון לפי גיל.** בשנת 2022 שיעור הביקורים לאלף נפש היה 419.0 בגילי 65–74, 712.3 בגילי 75–84 ו־1,046.8 בגיל 85 ומעלה. הפער בין הקבוצות הקיצוניות הוא פי 2.5 בקירוב.
 
-**חשד להתעמרות בחסר ישע.** בחוזר מנכ״ל 22/03 נדרשת בדיקה רפואית מיידית ויסודית, ביחידות לפי שיקול דעת המטפל ובשפת המטופל. מזמינים מיד עובד סוציאלי ומתעדים את הממצאים ואת השיחה. כאשר עולה חשד סביר לעבירה בידי האחראי לחסר ישע, מדווחים בהקדם לפקיד סעד (במינוח העדכני: עובד סוציאלי שמונה לפי חוק) או למשטרה. אם נדרש אשפוז עקב הפגיעה, החוזר קובע אשפוז של 24 שעות לפחות או אמצעים מיידיים אחרים להגנה, בנוסף לדיווח. שחרור מתואם עם פקיד הסעד והצוות המטפל. [חוזר מנכ״ל 22/03, עמ׳ 2, 6–7](?chapter=15#ch15-il-protection).
+לוח 2.21 מתייחס לביקורים במלר״דים של בתי חולים כלליים, ללא ביקורי מיון עקב לידה. אדם שביקר פעמיים נספר פעמיים.
+
+בקרב בני 65 ומעלה 22.2% מהביקורים היו ביקורים חוזרים בתוך חודש מהשחרור ממיון. שיעור האשפוז הכללי לאלף נפש עלה אף הוא עם הגיל. השנתון מבחין בין שיעור הביקורים, מספר האשפוזים והתפלגותם בין המחלקות. [שנתון ברוקדייל 2024, עמ׳ 135–136 ולוח 2.21](?chapter=15#ch15-il-yearbook).
+
+**חשד להתעמרות בחסר ישע.** בחוזר מנכ״ל 22/03 נדרשת בדיקה רפואית מיידית ויסודית, ביחידות לפי שיקול דעת המטפל ובשפת המטופל. מזמינים מיד עובד סוציאלי ומתעדים את הממצאים ואת השיחה.
+
+כאשר עולה חשד סביר לעבירה בידי האחראי לחסר ישע, מדווחים בהקדם לפקיד סעד (במינוח העדכני: עובד סוציאלי שמונה לפי חוק) או למשטרה.
+
+אם נדרש אשפוז עקב הפגיעה, החוזר קובע אשפוז של 24 שעות לפחות או אמצעים מיידיים אחרים להגנה, בנוסף לדיווח. שחרור מתואם עם פקיד הסעד והצוות המטפל. [חוזר מנכ״ל 22/03, עמ׳ 2, 6–7](?chapter=15#ch15-il-protection).
 
 ### שנתון ברוקדייל (בני 65+ בישראל): שימוש במלר״ד ובאשפוז הכללי — not from Hazzard
 
 *מקור מחוץ להזארד (not from Hazzard) — מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: שנתון סטטיסטי 2025 (עמ׳ 133–134, לוחות 2.21–2.26 בעמ׳ 162–167) ושנתון סטטיסטי 2024 (עמ׳ 135–136, לוחות 2.21–2.26), על בסיס נתוני אגף המידע במשרד הבריאות.*
 
 #### ביקורים וביקורים חוזרים במחלקות לרפואה דחופה (נתוני 2022)
-הנתונים בלוח **2.21** (המבוססים על דיווח של **29** בתי חולים לאשפוז כללי לשנת **2022**, ונותרו זהים בשנתונים **2024** ו־**2025**) מתייחסים למספר הפניות שנרשמו במלר״דים ללא ביקורים עקב לידה, כך שאדם שביקר יותר מפעם אחת נספר בכל ביקור. מתוך **2,884.2** אלף ביקורים בכלל האוכלוסייה, בני **65** ומעלה היוו **23.3%** (**672.4** אלף ביקורים: **319.4** אלף גברים ו־**353.1** אלף נשים) (שנתון 2025, עמ׳ 133, 162).
+הנתונים בלוח **2.21** (המבוססים על דיווח של **29** בתי חולים לאשפוז כללי לשנת **2022**, ונותרו זהים בשנתונים **2024** ו־**2025**) מתייחסים למספר הפניות שנרשמו במלר״דים ללא ביקורים עקב לידה, כך שאדם שביקר יותר מפעם אחת נספר בכל ביקור.
 
-שיעור הביקורים ל־**1,000** נפש בקרב בני **65** ומעלה עמד על **559.5** (לעומת **300.0** בכלל האוכלוסייה), ועלה בחדות עם הגיל — פי **2.5** בקירוב בין קבוצת הגיל הצעירה למבוגרת ביותר: **419.0** בגילי **65–74** (**461.5** בגברים ו־**382.0** בנשים), **712.3** בגילי **75–84** (**764.2** בגברים ו־**671.9** בנשים), ו־**1,046.8** בגיל **85** ומעלה (**1,140.6** בגברים ו־**989.1** בנשים) (שנתון 2025, עמ׳ 133, 162). שיעור **הביקורים החוזרים בתוך 30 ימים** (ביקור חוזר במלר״ד של אחד מבתי החולים בתוך חודש ממועד השחרור ממלר״ד) עמד על **22.2%** בקרב בני **65** ומעלה לעומת **17.5%** בכלל האוכלוסייה, ועלה במתינות עם הגיל: **21.1%** בגילי **65–74**, **22.9%** בגילי **75–84**, ו־**23.1%** בגיל **85** ומעלה (שנתון 2025, עמ׳ 133, 162).
+מתוך **2,884.2** אלף ביקורים בכלל האוכלוסייה, בני **65** ומעלה היוו **23.3%** (**672.4** אלף ביקורים: **319.4** אלף גברים ו־**353.1** אלף נשים) (שנתון 2025, עמ׳ 133, 162).
+
+שיעור הביקורים ל־**1,000** נפש בקרב בני **65** ומעלה עמד על **559.5** (לעומת **300.0** בכלל האוכלוסייה), ועלה בחדות עם הגיל — פי **2.5** בקירוב בין קבוצת הגיל הצעירה למבוגרת ביותר: **419.0** בגילי **65–74** (**461.5** בגברים ו־**382.0** בנשים), **712.3** בגילי **75–84** (**764.2** בגברים ו־**671.9** בנשים), ו־**1,046.8** בגיל **85** ומעלה (**1,140.6** בגברים ו־**989.1** בנשים) (שנתון 2025, עמ׳ 133, 162).
+
+שיעור **הביקורים החוזרים בתוך 30 ימים** (ביקור חוזר במלר״ד של אחד מבתי החולים בתוך חודש ממועד השחרור ממלר״ד) עמד על **22.2%** בקרב בני **65** ומעלה לעומת **17.5%** בכלל האוכלוסייה, ועלה במתינות עם הגיל: **21.1%** בגילי **65–74**, **22.9%** בגילי **75–84**, ו־**23.1%** בגיל **85** ומעלה (שנתון 2025, עמ׳ 133, 162).
 
 #### שיעורי אשפוז כללי וחלקם של בני 65+
-נתוני האשפוז הכללי מתייחסים לשחרורים ממחלקות האשפוז הכללי בכל בתי החולים ללא יולדות וללא העברות בין מחלקות בתוך אותו בית חולים. בשנת **2023** (שנתון 2025, עמ׳ 133, 163, לוח **2.22**) עמד שיעור האשפוז של בני **65** ומעלה על **369** אשפוזים ל־**1,000** נפש (לעומת **126** בכלל האוכלוסייה), ועלה בחדות עם הגיל — ולא נותר יציב — מ־**283** בגילי **65–74**, ל־**433** בגילי **75–84**, ועד **588** בגיל **85** ומעלה (**479** בקרב כלל בני **75** ומעלה). בשנת **2022** (שנתון 2024, עמ׳ 135, ולוח **2.22** בשנתון 2025) היו השיעורים **377** לכלל בני **65** ומעלה (**282** בגילי **65–74**, **449** בגילי **75–84** ו־**660** בגיל **85** ומעלה).
+נתוני האשפוז הכללי מתייחסים לשחרורים ממחלקות האשפוז הכללי בכל בתי החולים ללא יולדות וללא העברות בין מחלקות בתוך אותו בית חולים.
+
+בשנת **2023** (שנתון 2025, עמ׳ 133, 163, לוח **2.22**) עמד שיעור האשפוז של בני **65** ומעלה על **369** אשפוזים ל־**1,000** נפש (לעומת **126** בכלל האוכלוסייה), ועלה בחדות עם הגיל — ולא נותר יציב — מ־**283** בגילי **65–74**, ל־**433** בגילי **75–84**, ועד **588** בגיל **85** ומעלה (**479** בקרב כלל בני **75** ומעלה).
+
+בשנת **2022** (שנתון 2024, עמ׳ 135, ולוח **2.22** בשנתון 2025) היו השיעורים **377** לכלל בני **65** ומעלה (**282** בגילי **65–74**, **449** בגילי **75–84** ו־**660** בגיל **85** ומעלה).
 
 במגמה ארוכת הטווח מאז שנת **2000** (**494** אשפוזים ל־**1,000** בני 65+) שיעורי האשפוז נמצאים במגמת ירידה, עם ירידה חריגה בשנת **2020** (**349** ל־**1,000**) ועלייה חלקית בשנים **2021–2022** שנותרה נמוכה מרמת **2019** (שנתון 2025, עמ׳ 133, 163).
 
 בשנת 2023 היו בני 65 ומעלה **12.7%** מהאוכלוסייה ו־**38.8%** מהאשפוזים במחלקות הכלליות בישראל. [ברוקדייל, 2025, לוח 2.23](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)
 
 #### התפלגות לפי מחלקות ומשך שהייה ממוצע
-המחלקה השכיחה ביותר לאשפוז בני **65** ומעלה (לוח **2.25**, שנתון 2025, עמ׳ 134, 166) היא **מחלקה פנימית** (ולא גריאטריה חריפה), שהיוותה **44.0%** מכלל אשפוזי בני **65** ומעלה בשנת **2023** (לעומת **41.2%** בשנת **2022** בשנתון 2024). אחריה בשנת **2023** דורגו **כירורגיה כללית** (**15.4%**), **אורתופדיה** (**6.3%**), **אורולוגיה** (**4.3%**), **טיפול נמרץ לב** (**3.8%**), **עיניים** (**3.8%**) ו**גריאטריה חריפה** (**3.5%**; לעומת **3.4%** בשנת **2022**). בבחינת שיעור בני **65** ומעלה מתוך כלל המאושפזים בכל מחלקה (לוח **2.24**, ללא גריאטריה חריפה שבה שיעורם **99.3%**), חלקם גבוה במיוחד במחלקות **קורונה** (**81.8%**), **כירורגית כלי דם** (**64.9%**), **פנימית** (**64.1%**) ו**עיניים** (**62.9%**; בשנתון 2024 צוינו בטקסט קורונה, כירורגית כלי דם ופנימית, וב־2025 נוספה עיניים) (שנתון 2025, עמ׳ 134, 165).
+המחלקה השכיחה ביותר לאשפוז בני **65** ומעלה (לוח **2.25**, שנתון 2025, עמ׳ 134, 166) היא **מחלקה פנימית** (ולא גריאטריה חריפה), שהיוותה **44.0%** מכלל אשפוזי בני **65** ומעלה בשנת **2023** (לעומת **41.2%** בשנת **2022** בשנתון 2024).
 
-משך **השהייה הממוצעת** של בני **65** ומעלה בכלל המחלקות הכלליות בשנת **2023** היה **4.7 ימים** (לעומת **3.7 ימים** בכלל האוכלוסייה, ו־**4.9 ימים** לעומת **3.8 ימים** בשנת **2022** בשנתון 2024; לוח **2.26**, שנתון 2025, עמ׳ 134, 167). המחלקות שבהן השהייה הממוצעת של בני **65** ומעלה היא **הארוכה ביותר** (ולא כירורגיה כללית, שבה השהייה היא **3.6 ימים** בשנת **2023** ו־**3.4 ימים** בשנת **2022**) הן **השתלת מוח עצם** (**18.1 ימים** ב־2023; **18.0 ימים** ב־2022), **גריאטריה חריפה** (**9.8 ימים** ב־2023; **10.0 ימים** ב־2022) ו**טיפול נמרץ קורונה** (**6.9 ימים** ב־2023; **7.9 ימים** ב־2022) (שנתון 2025, עמ׳ 134, 167; שנתון 2024, עמ׳ 136, 169).
+אחריה בשנת **2023** דורגו **כירורגיה כללית** (**15.4%**), **אורתופדיה** (**6.3%**), **אורולוגיה** (**4.3%**), **טיפול נמרץ לב** (**3.8%**), **עיניים** (**3.8%**) ו**גריאטריה חריפה** (**3.5%**; לעומת **3.4%** בשנת **2022**).
+
+בבחינת שיעור בני **65** ומעלה מתוך כלל המאושפזים בכל מחלקה (לוח **2.24**, ללא גריאטריה חריפה שבה שיעורם **99.3%**), חלקם גבוה במיוחד במחלקות **קורונה** (**81.8%**), **כירורגית כלי דם** (**64.9%**), **פנימית** (**64.1%**) ו**עיניים** (**62.9%**; בשנתון 2024 צוינו בטקסט קורונה, כירורגית כלי דם ופנימית, וב־2025 נוספה עיניים) (שנתון 2025, עמ׳ 134, 165).
+
+משך **השהייה הממוצעת** של בני **65** ומעלה בכלל המחלקות הכלליות בשנת **2023** היה **4.7 ימים** (לעומת **3.7 ימים** בכלל האוכלוסייה, ו־**4.9 ימים** לעומת **3.8 ימים** בשנת **2022** בשנתון 2024; לוח **2.26**, שנתון 2025, עמ׳ 134, 167).
+
+המחלקות שבהן השהייה הממוצעת של בני **65** ומעלה היא **הארוכה ביותר** (ולא כירורגיה כללית, שבה השהייה היא **3.6 ימים** בשנת **2023** ו־**3.4 ימים** בשנת **2022**) הן **השתלת מוח עצם** (**18.1 ימים** ב־2023; **18.0 ימים** ב־2022), **גריאטריה חריפה** (**9.8 ימים** ב־2023; **10.0 ימים** ב־2022) ו**טיפול נמרץ קורונה** (**6.9 ימים** ב־2023; **7.9 ימים** ב־2022) (שנתון 2025, עמ׳ 134, 167; שנתון 2024, עמ׳ 136, 169).
 
 שאלות בחינה מקושרות: [יוני 2026 שאלה 24](?chapter=bank&q=mcq-c67df43fb4f95364375f911d)
 

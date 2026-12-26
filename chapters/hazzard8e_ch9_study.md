@@ -161,7 +161,7 @@ Fluent aphasias show normal or excessive output, preserved melody, low informati
 **How to read aphasia syndromes (Table 9-4)**
 
 - **Step 1 — Check repetition:** impaired repetition maps to perisylvian lesions (**Broca, Wernicke, conduction, global**); intact repetition maps to **transcortical**, **pure anomia**, or **thalamic** aphasias.
-- **Step 2 — Split by fluency and comprehension:** nonfluent + good comprehension = Broca (or transcortical motor if repetition is intact); fluent + poor comprehension = Wernicke (or transcortical sensory if repetition is intact); fluent + good comprehension + poor repetition = conduction.
+- **Step 2 — Split by fluency and comprehension:** Nonfluent speech with good comprehension means Broca, or transcortical motor if repetition is intact. Fluent speech with poor comprehension means Wernicke, or transcortical sensory if repetition is intact. Fluent speech with good comprehension but poor repetition means conduction aphasia.
 - **Exam trap:** a nonfluent patient with good comprehension who repeats sentences accurately has **transcortical motor** aphasia (watershed/supplementary motor area), not Broca aphasia.
 
 **Algorithm — bedside localization of major aphasia syndromes (p. 138)**
