@@ -1083,6 +1083,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           const separator=document.createElement('span');
           separator.dataset.readerMetadata='option-punctuation';
           separator.textContent='. ';
+          // Beside Hebrew the stop would stand at the wrong end of the line.
+          separator.classList.toggle('after-hebrew',/[\u05d0-\u05ea]/.test(name.textContent));
           lead.after(separator);
         }
         // A word beside the colour, under the choice so that its letter stays on its first line.

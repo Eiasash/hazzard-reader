@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1067",
+      "date": "2026-12-26",
+      "changes": [
+        "Nine more picture cases: a swallow on video, pressure injuries, footprints, a sleep record, mitral flow, a diabetic retina and skin lesions."
+      ]
+    },
+    {
       "version": "v1066",
       "date": "2026-12-26",
       "changes": [
