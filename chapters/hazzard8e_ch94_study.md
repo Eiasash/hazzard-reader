@@ -247,9 +247,13 @@ These findings indicate renal anemia rather than prosthetic-valve hemolysis. Cli
 
 Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2.1 mg/dL, hemoglobin 11.1 g/dL, and ferritin 354 ng/mL, neither ESA nor IV iron is indicated. Hemoglobin exceeds the initiation range and ferritin is replete.
 
-Kidney Disease: Improving Global Outcomes (KDIGO) 2026 suggests starting iron in nondialysis CKD at ferritin <100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%.
 
-In CKD, correct iron deficiency and other reversible causes before starting an ESA. Without dialysis, start it in most patients at hemoglobin 8.5–10.0 g/dL. On the drug, keep hemoglobin below 11.5 g/dL to avoid stroke and thrombosis<span class="study-source-link"> (KDIGO, 2026)</span>.
+<span id="kidney-anemia"></span>**Anemia in CKD:** correct iron deficiency and other reversible causes before starting an ESA.
+
+- **On hemodialysis:** Kidney Disease: Improving Global Outcomes (KDIGO) suggests starting iron when ferritin is 500 ng/mL or less **and** TSAT is 30% or less.
+- **Without dialysis or on peritoneal dialysis:** consider iron if ferritin is below 100 ng/mL and TSAT below 40%, or if ferritin is 100 to below 300 ng/mL and TSAT below 25%.
+- **Starting an ESA without dialysis:** individualize the decision, usually at hemoglobin 8.5 to 10.0 g/dL.
+- **During ESA treatment:** aim for hemoglobin below 11.5 g/dL to limit stroke and thrombosis risk<span class="study-source-link"> (KDIGO, 2026)</span>.
 
 ### Red-cell transfusion
 
@@ -289,7 +293,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 | Transfusion thresholds | 7 g/dL in general. 8 g/dL with symptoms of organ ischemia.<br>7.5 in cardiac surgery. 8 in orthopedic surgery or cardiovascular disease. Now 10 in acute myocardial infarction. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a>, AABB 2023</span> |
 | Iron deficiency thresholds | Ferritin below 30 ng/mL.<br>In inflammation: below 100 with transferrin saturation (TSAT) below 20%.<br>Men and postmenopausal women: endoscopy. | <span class="study-source-link">Harrison 22e, IMA 2025</span> · <span class="exam-chip">2020</span> |
 | Anemia in the older adult | Hemoglobin below 13 g/dL in men and 12 g/dL in women.<br>Aging alone does not lower it. | <span class="study-source-link"><a href="?chapter=94#p1479">p. 1479</a></span> |
-| Iron in kidney disease | Without dialysis: start at ferritin below 100 ng/mL with TSAT below 40%.<br>Or ferritin 100 to below 300 with TSAT below 25%. | <span class="study-source-link">KDIGO 2026</span> · <span class="exam-chip">2022</span> |
+| Starting iron in CKD with anemia | **Without dialysis or on peritoneal dialysis:** ferritin below 100 ng/mL with TSAT below 40%.<br>Or ferritin 100 to below 300 ng/mL with TSAT below 25%.<br>**On hemodialysis:** ferritin 500 ng/mL or less and TSAT 30% or less. | <span class="study-source-link">KDIGO 2026</span> · <span class="exam-chip">2022</span> |
 | Oral iron dose | 30 to 80 mg of elemental iron. Give iron salts every other day. | <span class="study-source-link">IMA 2025, <a href="?chapter=94#p1480">p. 1480</a></span> |
 | Causes of anemia in late life | Unexplained in 34% to 44%.<br>Iron deficiency 12% to 20%, inflammation 6% to 20%, myelodysplasia 9% to 16%, kidney disease 4% to 8%. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a></span> |
 | Clonal hematopoiesis (CHIP) | A myeloid mutation in at least 2% of alleles with normal blood counts.<br>The risk of myeloid cancer is 10-fold. | <span class="study-source-link"><a href="?chapter=94#p1475">p. 1475</a></span> |
