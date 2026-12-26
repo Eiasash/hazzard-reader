@@ -237,9 +237,9 @@ Falls are **multifactorial** and cannot be reduced to a single abnormal cognitiv
 
 | Mechanism | Key factors |
 | --- | --- |
-| **Predisposing risks** (Figure 15-5A) | Disequilibrium, vision loss, dysrhythmia, orthostatic hypotension, degenerative joint disease, dementia, Parkinson disease, prior stroke, malnutrition, frailty, urinary incontinence, sedatives/alcohol, poor footwear, loose clothing, pets, rugs/mats, stairs, slippery floors, walkers/crutches, poor lighting, sit-to-stand transfers |
+| **Predisposing risks** (Figure 15-5A) | **Disequilibrium**, vision loss, dysrhythmia, orthostatic hypotension,<br>degenerative joint disease, dementia, Parkinson disease, prior stroke,<br>malnutrition, frailty, urinary incontinence, sedatives/alcohol,<br>**poor footwear**, loose clothing, pets, rugs/mats, stairs, slippery floors,<br>walkers/crutches, poor lighting, sit-to-stand transfers |
 | **Impaired protective responses** (Figure 15-5B) | Impaired reflexes, lack of handrails, cluttered furniture, diminished fall awareness, impaired proprioception, weak core strength |
-| **Injury-severity amplifiers** (Figure 15-5C) | Osteoporosis (fragility fractures), cervical spinal stenosis/degenerative disc disease (hyperextension producing **central cord syndrome** with upper-greater-than-lower limb weakness), cerebral atrophy (subdural hematoma), anticoagulants/antiplatelets, muscle wasting ("long lies"), reduced fat padding, fragile skin |
+| **Injury-severity amplifiers** (Figure 15-5C) | **Osteoporosis** (fragility fractures),<br>**cervical spinal stenosis**/degenerative disc disease (hyperextension producing **central cord syndrome** with upper-greater-than-lower limb weakness),<br>**cerebral atrophy** (subdural hematoma), anticoagulants/antiplatelets,<br>muscle wasting ("long lies"), reduced fat padding, fragile skin |
 
 <a id="p216"></a>
 

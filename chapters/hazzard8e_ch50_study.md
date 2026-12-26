@@ -97,11 +97,19 @@ The cutoffs in the table are Hazzard's; EWGSOP2 low-performance cutoffs differ: 
 - **Usual gait speed bands:** **≥1.0 m/s** normal (>1.2 desired), **<1.0 m/s** disability/death risk, **<0.6** slow, **<0.4** very slow (MCID 0.05 small / 0.10 m/s substantial; today's sarcopenia cutoffs stand above the table).
 - **TUG bands:** **<10 s** normal, **<20 s** community mobility, **20–30 s** warrants evaluation (does not prove dependence), **>30 s** needs help (World Falls flags >15 s).
 - **SPPB & endurance:** **SPPB <10** signals disability risk (≤8 severe sarcopenia; MCID 0.5/1.0); **6MWT ≥300 m** marks community ambulation (MCID 20/50 m).
-- **Memory hook:** **TUG** in tens: **10** fine, **20** out the door, **30** needs a hand; **SPPB** "Stand, Pace, Poise, Balance": under 10 of 12 flags trouble.
+- **Memory hook:** under 10 seconds is normal, under 20 suggests community mobility and over 30 suggests a need for help. **SPPB:** Stand, Pace, Poise, Balance. A score under 10 of 12 flags disability risk.
 
-TUG evaluates functional mobility rather than BADLs. Times between 20 and 30 s exceed the community benchmark and warrant targeted evaluation. However, a 20–30 s result does not assume patient dependence.
+<span id="walking-cutoffs"></span>**What does the walking test decide?**
 
-> Current practice (not the book): Exam: a Timed Up and Go under 20 seconds is enough to move about in the community. Now: more than 15 seconds already marks a raised fall risk. <span class="study-source-link">— World Falls Guidelines, 2022</span>
+- **Community mobility:** a Timed Up and Go under 10 seconds is normal. Under 20 seconds suggests the person can get around in the community. From 20 to 30 seconds, assess further before assuming dependence. Over 30 seconds suggests a need for help.
+- **Geriatric assessment:** over 12 seconds calls for further evaluation. The osteoporosis chapter uses over 14 seconds to screen for possible fallers.
+- **Fall risk:** the World Falls Guidelines prefer gait speed below 0.8 m/s. If using the Timed Up and Go instead, the threshold is over 15 seconds. No single time reliably predicts a fall in the community.
+- **Sarcopenia:** EWGSOP2 uses a Timed Up and Go of at least 20 seconds or gait speed of 0.8 m/s or less to identify poor performance.
+- **Disability risk:** usual gait speed below 1.0 m/s raises concern. Under 0.6 m/s is slow, under 0.4 m/s very slow and over 1.2 m/s desirable.
+
+The Timed Up and Go measures mobility. To assess basic activities of daily living, ask about the activities themselves.
+
+> Current practice (not the book): Exam: under 20 seconds suggests community mobility. Now: a time over 15 seconds can still flag increased fall risk. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
 ### Bedside focused mobility assessment
 
@@ -409,7 +417,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Timed Up and Go (TUG) | Under 10 seconds is normal. Under 20 is enough to move about in the community.<br>Over 30 seconds means the patient needs help.<br>Now more than 15 seconds marks a raised fall risk. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a>, World Falls Guidelines, 2022</span> · <span class="exam-chip">2025</span> |
+| Timed Up and Go (TUG) | **Mobility:** under 10 seconds is normal, under 20 suggests community mobility.<br>At 20 to 30 seconds, assess further. Over 30 seconds suggests a need for help.<br>**Fall risk:** over 15 seconds by the World Falls Guidelines. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a>, World Falls Guidelines, 2022</span> · <span class="exam-chip">2025</span> |
 | Short Physical Performance Battery (SPPB) | A 4-m walk, 5 chair rises and 3 stances, scored 0 to 12.<br>Under 10 means a risk of disability.<br>8 or less is low performance, a mark of severe sarcopenia. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a>, EWGSOP2</span> · <span class="exam-chip">2024</span> |
 | Usual gait speed | Under 1.0 m/s predicts disability and death. Over 1.2 is desired.<br>Under 0.6 m/s is slow, under 0.4 very slow.<br>Now under 0.8 m/s marks a raised fall risk. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a>, World Falls Guidelines, 2022</span> |
 | Three quick bedside tests | A 30-second chair stand, a 4-stage balance test and gait speed over 4 m.<br>Each takes under 2 minutes. | <span class="study-source-link">NEJM mobility assessment, 2021</span> · <span class="exam-chip">2023</span> |

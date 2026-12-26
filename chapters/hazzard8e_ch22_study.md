@@ -233,7 +233,7 @@ The **Holmes framework** balances polypharmacy across four practical domains. Cl
 
 In advanced dementia, quality of life leads care decisions. Deprescribing preventive agents such as statins reduces pill burden, interactions, and ADEs. A trial in patients with **≤1 year** life expectancy tested statin withdrawal. Stopping statins improved quality of life without increasing cardiovascular events.
 
-In SPRINT (Systolic Blood Pressure Intervention Trial, 2015), a **systolic blood pressure (SBP) target <120 mm Hg** reduced all-cause mortality in high-risk adults aged ≥75 years. SPRINT excluded diabetes, prior stroke, heart failure, and standing SBP <110 mm Hg. Intensifying antihypertensives during hospitalization is hazardous and can precipitate syncope and falls.
+In SPRINT (Systolic Blood Pressure Intervention Trial, 2015), a **systolic blood pressure (SBP) target <120 mm Hg** reduced all-cause mortality in high-risk adults aged ≥75 years. SPRINT excluded diabetes, prior stroke, heart failure, and standing SBP <110 mm Hg. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>. Intensifying antihypertensives during hospitalization is hazardous and can precipitate syncope and falls.
 
 Applying `<120 mm Hg` broadly without assessing frailty risks harm. Exercise caution below **140 mm Hg** in five patient groups:
 

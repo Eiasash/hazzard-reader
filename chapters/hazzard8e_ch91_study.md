@@ -32,7 +32,7 @@ Two landmark randomized trials proved that **LDCT screening** lowers lung cancer
 
 | Trial | Population and protocol | Mortality outcomes and false positives |
 | --- | --- | --- |
-| National Lung Screening Trial (NLST) | Ages 55–74, ≥30 pack-years (current smokers or quit ≤15 years); 3 annual LDCT scans vs chest radiography | 20% lung cancer mortality reduction (16% in updated analysis), 6.7% all-cause mortality reduction, 12.3-year number needed to screen (NNS) = 303; 23.3% average false-positive rate per round (96.4% benign on work-up, 1.8% of cancer-free participants had an invasive procedure, 0.06% of false positives caused a major complication) |
+| National Lung Screening Trial (NLST) | Ages 55–74, ≥30 pack-years (current smokers or quit ≤15 years); 3 annual LDCT scans vs chest radiography | **20%** lung cancer mortality reduction (16% in updated analysis),<br>**6.7%** all-cause mortality reduction,<br>**12.3-year** number needed to screen (NNS) = 303;<br>**23.3%** average false-positive rate per round (96.4% benign on work-up, 1.8% of cancer-free participants had an invasive procedure, 0.06% of false positives caused a major complication) |
 | NELSON trial | High-risk adults; 4 LDCT rounds vs no screening | 24% lung cancer mortality reduction in men (95% confidence interval [CI], 6%–39%);<br>10.4% average false-positive rate per round.<br>Lung Imaging Reporting and Data System (Lung-RADS) criteria may give a somewhat lower false-positive rate than NLST's |
 
 Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 years. Weigh benefits and harms with each older adult in a **shared decision** before screening; screening differs from diagnostic evaluation of symptomatic patients. Key geriatric caveats include:

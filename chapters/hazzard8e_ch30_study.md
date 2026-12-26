@@ -79,7 +79,15 @@ In overweight or obesity with cardiovascular disease and no diabetes, semaglutid
 
 Because micronutrient needs drop less than energy needs, meals must be nutrient dense. Below 30 kcal/kg (126 kJ/kg) of energy, more protein is needed to hold nitrogen balance, and a negative energy balance usually precipitates negative nitrogen balance. Risk is highest in bed-bound patients with injury, infection, inflammation, or high-dose corticosteroids.
 
-The adult protein Recommended Dietary Allowance (RDA) is 0.8 g/kg/day. Some experts advise 1.0 to 1.25 g/kg/day for older adults, and the European guideline sets 1.0 g/kg/day as their minimum<span class="study-source-link"> (ESPEN, 2022)</span>. Give at least 1.5 g/kg/day during acute illness or major surgery when renal and hepatic function allow.
+<span id="protein-purpose"></span>**Which protein target applies?**
+
+- **Adult allowance:** 0.8 g/kg/day. For older adults, the Nutrition chapter cites an expert range of 1.0 to 1.25 g/kg/day. ESPEN advises at least 1.0 g/kg/day<span class="study-source-link"> (2022)</span>.
+- **Muscle health:** the sarcopenia chapter gives 1.0 to 1.2 g/kg/day for healthy older adults and up to 1.5 g/kg/day in disease.
+- **Acute illness, major surgery or trauma in hospital:** aim for at least 1.5 g/kg/day unless renal or hepatic disease requires restriction.
+- **Pressure injury healing:** the exam chapter gives 1.3 to 1.5 g/kg/day.
+- **Chronic kidney disease:** KDIGO suggests 0.8 g/kg/day in stages G3 to G5. <a href="?chapter=83s&amp;focus=full#renal-protein">When to individualize protein intake in CKD</a>.
+
+The table below gives the book’s estimates by degree of stress.
 
 Table 30-9 estimates energy using Harris-Benedict or Schofield RMR multiplied by 1.3 (mild), 1.5 (moderate), or 1.7–1.8 (severe illness). Pairing adequate protein with resistance training helps rebuild strength.
 
@@ -137,7 +145,14 @@ Always exclude B12 deficiency before giving folate alone. Giving folate alone in
 
 ### Vitamin D, calcium, and supplements
 
-**Avoid routine high-dose vitamins and antioxidants.** Recommended vitamin D intake is 600 international units (IU)/day up to age 70 and 800 IU/day above 70. The tolerable upper limit (UL) is 4000 IU/day. Choosing Wisely advises against routine vitamin D screening, and high-dose vitamin D may raise falls, hospitalization, and death.
+<span id="bone-intake"></span>**Which dose is being asked for?**
+
+- **Daily intake:** vitamin D 600 international units (IU) through age 70 and 800 IU after 70. For most adults, count 1,000 to 1,200 mg of elemental calcium a day from food and supplements together.
+- **Osteoporosis:** Hazzard gives 1,200 to 1,500 mg/day of elemental calcium for postmenopausal women and men over 65. The osteoporosis chapter advises at least 800 IU/day of vitamin D.
+- **Androgen deprivation:** the prostate cancer chapter gives a daily supplement of 500 mg of calcium and 400 IU of vitamin D. These are supplement doses, not total intake.
+- **Treating deficiency:** the endocrine chapter gives 800 to 1,000 IU/day of vitamin D for mild to moderate deficiency. Severe deficiency can require 2,000 IU/day of vitamin D3 for 6 to 12 months. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Replacement regimens and thresholds</a>.
+
+**Avoid routine high-dose vitamins and antioxidants.** The tolerable upper limit (UL) is 4000 IU/day. Choosing Wisely advises against routine vitamin D screening, and high-dose vitamin D may raise falls, hospitalization, and death.
 
 Hazzard advises 1000–1200 mg/day of elemental calcium (UL 2000 mg/day over age 50). Food sources are preferred over supplements. Calcium carbonate is cheapest but needs gastric acid, so take it with food; calcium citrate absorbs without acid, which suits achlorhydria or acid-suppressing drugs such as proton pump inhibitors. Calcium supplements can worsen constipation in some people.
 
@@ -425,10 +440,10 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 | Low body mass index in old age | Below 19: higher mortality.<br>Now, from age 70, below 22 counts as low and below 20 as severely low. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
 | Albumin and prealbumin | Albumin: a half-life of about 20 days.<br>Prealbumin: 2 to 3 days.<br>Both fall with inflammation alone. | <span class="study-source-link"><a href="?chapter=30#p423">p. 423</a></span> · <span class="exam-chip">2024</span> |
 | Severe protein-energy malnutrition | More than 20% weight loss, or albumin below 21 g/L.<br>Transferrin below 1 g/L, lymphocytes below 800 per microliter. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a>, <a href="?chapter=30#p427">p. 427</a></span> |
-| Energy and protein per day | Energy: 25 to 30 kcal/kg for maintenance.<br>Protein: 0.8 g/kg as a minimum for adults, at least 1.0 in older age, 1.5 in acute illness. | <span class="study-source-link"><a href="?chapter=30#p415">p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
+| Energy and protein per day | **Maintenance:** 25 to 30 kcal/kg.<br>**Adult protein allowance:** 0.8 g/kg.<br>**Older adults:** at least 1.0 g/kg.<br>**Acute illness in hospital:** at least 1.5 g/kg unless renal or hepatic disease requires restriction. | <span class="study-source-link"><a href="?chapter=30#p415">p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
 | Oral nutritional supplements | 1.5 to 2.0 kcal/mL, between meals.<br>They may reduce complications and deaths in malnourished inpatients aged 75 or older. | <span class="study-source-link"><a href="?chapter=30#p428">p. 428</a></span> |
 | When to start hospital feeding | One approach: after 5 to 7 days of severely limited intake, or over 10% weight loss. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a></span> |
-| Vitamin D and calcium per day | Vitamin D: 600 IU up to age 70, 800 IU above.<br>Calcium: 1000 to 1200 mg. Osteoporosis 1200 to 1500 mg. Upper limit 2000 mg/day over age 50. | <span class="study-source-link"><a href="?chapter=30#p420">p. 420</a>, <a href="?chapter=30#p421">p. 421</a></span> |
+| Vitamin D and calcium per day | **Vitamin D intake:** 600 IU through age 70, then 800 IU.<br>**Calcium intake:** 1,000 to 1,200 mg.<br>**Osteoporosis:** 1,200 to 1,500 mg/day of calcium for postmenopausal women and men over 65.<br>**Calcium upper limit over age 50:** 2,000 mg/day. | <span class="study-source-link"><a href="?chapter=30#p420">p. 420</a>, <a href="?chapter=30#p421">p. 421</a></span> |
 | Folate and vitamin B12 | B12 below 200 pg/mL is deficient.<br>Exclude it before giving folate alone. | <span class="study-source-link"><a href="?chapter=30#p419">p. 419</a></span> |
 | Tube feeding: start and route | Start at 10 to 30 mL an hour.<br>Beyond 4 weeks: consider a gastrostomy or jejunostomy. | <span class="study-source-link"><a href="?chapter=30#p429">p. 429</a>, <a href="?chapter=30#p430">p. 430</a></span> |
 | Tube feeding and aspiration | Raise the head of the bed 30° to 45°.<br>Gastric residual above 250 mL: investigate. Above 500 mL: hold. | <span class="study-source-link"><a href="?chapter=30#p430">p. 430</a>, <a href="?chapter=30#p431">p. 431</a></span> |
@@ -503,7 +518,7 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 | **Anthropometric measurements** | Body mass index, usual adult weight, recent weight changes, skinfold measurements |
 | **Biochemical analysis** | Complete blood count, protein status, C-reactive protein, lipid profile, electrolytes, blood urea nitrogen/creatinine |
 | **Clinical evaluation** | Physical examination, chronic conditions, current health status, oral health and dentition, medication use and polypharmacy |
-| **Dietary history and current intake** | Food preferences/habits, cultural or religious habits, meal frequency, control over food choices, fluid and alcohol intake, special diets, vitamin/mineral/botanical supplements, intake vs. needs, chewing/swallowing problems, functional/cognitive/physiologic barriers to eating |
+| **Dietary history and current intake** | **Food preferences/habits**, cultural or religious habits,<br>**meal frequency**, control over food choices,<br>**fluid and alcohol intake**, special diets, vitamin/mineral/botanical supplements,<br>intake vs. needs,<br>**chewing/swallowing problems**, functional/cognitive/physiologic barriers to eating |
 
 - **Workup, endoscopy triggers, and watchful waiting:** Characterize weight loss by **degree, assessment method, and timeframe**, plus oral examination and depression/cognition screening. Initial lab evaluation includes CBC, CMP (electrolytes and LFTs), CRP/ESR, ferritin/iron panel, vitamin D, vitamin B12, folate, TSH, HbA1c, HIV screen, lipid panel, and urinalysis. Perform **endoscopy** when unintentional weight loss accompanies **dyspepsia, dysphagia, melena, hematemesis, or rectal bleeding**. If baseline evaluation is completely normal, major organic disease including malignancy is unlikely—follow with **regular watchful waiting** rather than extensive undirected testing.
 
