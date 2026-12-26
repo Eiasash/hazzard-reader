@@ -591,7 +591,7 @@
     "study-target": [
       "105s",
       "full",
-      "add a point for each item"
+      "scores 1 point even when systolic pressure exceeds 90"
     ]
   },
   "mcq-229bda334363647ed0270231": {
@@ -1019,7 +1019,7 @@
     "study-target": [
       "105s",
       "full",
-      "severe copd with forced expiratory volume in"
+      "yes cefepime ceftazidime piperacillin tazobactam imipenem meropenem ciprofloxacin levofloxacin"
     ]
   },
   "mcq-38a0f8377b35636e2cfe5319": {
@@ -3188,7 +3188,7 @@
     "study-target": [
       "105s",
       "full",
-      "add a point for each item"
+      "a missing urea can only raise the score and improvement"
     ]
   },
   "mcq-a75d518b1fafe0ce689a84ab": {
@@ -3720,7 +3720,7 @@
     "study-target": [
       "105s",
       "full",
-      "add a point for each item"
+      "admit and consider intensive care"
     ]
   },
   "mcq-cae00a287bb5d67f443b04bb": {
@@ -3982,7 +3982,7 @@
     "study-target": [
       "105s",
       "full",
-      "add a point for each item"
+      "age alone is 1 point so with support he may"
     ]
   },
   "mcq-dac49a0a832949e5496bfde8": {
@@ -4510,7 +4510,7 @@
     "study-target": [
       "105s",
       "full",
-      "heart rate 100 beats min respiratory rate 24"
+      "better but pulse and temperature miss the list"
     ]
   },
   "mcq-f327b9019a14d9c877dd0600": {
@@ -7646,7 +7646,7 @@
     "study-target": [
       "105s",
       "full",
-      "oral intake and medication adherence"
+      "does not send home a patient who vomits his tablets"
     ]
   },
   "mcq-37a5db1377bb0057632d6ee0": {
@@ -7926,7 +7926,7 @@
     "study-target": [
       "105s",
       "full",
-      "piperacillin tazobactam plus ciprofloxacin levofloxacin"
+      "also earlier with risk factors cefepime ceftazidime or another antipseudomonal"
     ]
   },
   "mcq-f62ca432b07d0e13cac5bfba": {
@@ -7961,7 +7961,7 @@
     "study-target": [
       "105s",
       "full",
-      "treat nursing home residents on site when feasible"
+      "treat nursing home residents on site when the home can"
     ]
   },
   "mcq-09459d3ffeac87d9e150ef1c": {
@@ -8255,7 +8255,7 @@
     "study-target": [
       "105s",
       "full",
-      "for pseudomonas a β lactam plus a fluoroquinolone"
+      "an antipseudomonal β lactam plus ciprofloxacin levofloxacin amikacin or tobramycin"
     ]
   },
   "mcq-cefbcfb0c1f9c2cc757da6d1": {
@@ -8675,7 +8675,7 @@
     "study-target": [
       "105s",
       "full",
-      "optimize diabetes heart failure and overall nutrition"
+      "or with severe copd or untreated heart failure"
     ]
   },
   "mcq-25ea977899a3a03987e3b5d1": {
@@ -8871,7 +8871,7 @@
     "study-target": [
       "105s",
       "full",
-      "2 points mortality 9 2 consider admission"
+      "a short stay unit is a safe alternative in class"
     ]
   },
   "mcq-ac2565c9a6fafc7f2053bb38": {
@@ -11068,7 +11068,7 @@
     "study-target": [
       "105s",
       "full",
-      "platelets 100 000 temp 36"
+      "1 major or 3 minor criteria mean intensive care"
     ]
   },
   "mcq-7e5d1b21c5417d83da1eb47e": {
@@ -11201,7 +11201,7 @@
     "study-target": [
       "105s",
       "full",
-      "cover only after earlier respiratory mrsa"
+      "germ was found in his airways within the last year"
     ]
   },
   "mcq-482d1839fa3567986904b82e": {
@@ -11502,7 +11502,7 @@
     "study-target": [
       "105s",
       "full",
-      "ertapenem covers esbl pathogens but lacks antipseudomonal activity"
+      "consider it only if his culture within 12 months or local"
     ]
   },
   "mcq-a67b592a580e1823d853801d": {
@@ -11663,7 +11663,7 @@
     "study-target": [
       "105s",
       "full",
-      "legionella pneumophila resistant gnb or mrsa"
+      "treat longer for legionella resistant gram negative bacilli or mrsa"
     ]
   },
   "mcq-6970135bbdf68abbad9622c5": {
@@ -11740,7 +11740,7 @@
     "study-target": [
       "105s",
       "full",
-      "restart agents one by one once liver tests normalize"
+      "one by one once liver tests are back to baseline"
     ]
   },
   "mcq-d0afeac53f98c7ae868a1713": {
@@ -11810,7 +11810,7 @@
     "study-target": [
       "105s",
       "full",
-      "positive if 10 mm with 6 mm rise"
+      "a positive second step probably means an old infection"
     ]
   },
   "mcq-2f01bc7a4adaf43dd22d7f4b": {
@@ -12559,7 +12559,7 @@
     "study-target": [
       "105s",
       "full",
-      "pulmonary embolism or malignancy"
+      "stays febrile on the right drug and has lost weight"
     ]
   },
   "mcq-6276a378c97c8ed10aea7dc3": {
@@ -13868,7 +13868,7 @@
     "study-target": [
       "105s",
       "full",
-      "for mycoplasma pneumonia with a prolonged qt interval consider doxycycline"
+      "qt interval doxycycline is an option for mycoplasma"
     ]
   },
   "mcq-4fe048330eaffd128c17c261": {
@@ -16248,7 +16248,7 @@
     "study-target": [
       "105s",
       "full",
-      "for pseudomonas proven susceptible a single β lactam preferably not a carbapenem"
+      "proven susceptible one β lactam preferably not a carbapenem"
     ]
   },
   "pq-831d1ad133b24b37": {
@@ -16346,7 +16346,7 @@
     "study-target": [
       "105s",
       "full",
-      "directed pseudomonas aeruginosa"
+      "yes cefepime ceftazidime piperacillin tazobactam imipenem meropenem ciprofloxacin levofloxacin"
     ]
   },
   "pq-8ec7d0de4ccd2d14": {
@@ -16542,7 +16542,7 @@
     "study-target": [
       "105s",
       "full",
-      "late hap 5 days or with risks"
+      "also earlier with risk factors cefepime ceftazidime or another antipseudomonal"
     ]
   },
   "pq-b5758fd56eaa0dea": {
@@ -18497,6 +18497,62 @@
       "68s",
       "full",
       "blood pressure measure it before and during treatment"
+    ]
+  },
+  "mcq-1fc7887b9f88109afaaaf18b": {
+    "study-target": [
+      "105s",
+      "full",
+      "the exam accepted them as well as omeprazole"
+    ]
+  },
+  "mcq-5d2910508d3a03b9779ece99": {
+    "study-target": [
+      "105s",
+      "full",
+      "below 35 predictedcopd with more than 4 antibiotic courses"
+    ]
+  },
+  "mcq-0bb518af51e4c54d65f5c097": {
+    "study-target": [
+      "105s",
+      "full",
+      "diabetescopdcancerheart liver or kidney diseaseremoved spleen"
+    ]
+  },
+  "mcq-ffcc81375b777601f194e52e": {
+    "study-target": [
+      "105s",
+      "full",
+      "arterial ph below 7 30 weighs most 13 points"
+    ]
+  },
+  "mcq-f547478edb34790220a0c2ec": {
+    "study-target": [
+      "105s",
+      "full",
+      "or a second generation cephalosporin cefuroxime"
+    ]
+  },
+  "mcq-2248e492e6c2e7ba57331629": {
+    "study-target": [
+      "105s",
+      "full",
+      "scores 1 point even when systolic pressure exceeds 90"
+    ]
+  },
+  "mcq-58ac2b29058e672521531e55": {
+    "study-target": [
+      "105s",
+      "full",
+      "assisted living earlier antibiotic tablets and a discharge half a"
+    ]
+  },
+  "mcq-dd3ca4e7f3e974c9a3ac3e3f": {
+    "study-target": [
+      "105s",
+      "full",
+      "cefepime and ceftazidime share pseudomonas neither covers mrsa or legionella"
     ]
   }
 }
