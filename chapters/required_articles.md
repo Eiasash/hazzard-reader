@@ -762,9 +762,9 @@ Health and function set the goals. Prefer drugs that do not cause hypoglycemia.
 
 | Health | HbA1c, blood pressure | Fasting glucose, mg/dL |
 |---|---|---|
-| **Healthy:** few, stable illnesses, intact cognition and function | Below 7.0–7.5%<br>Below 130/80 | 80–130 |
-| **Complex:** at least three treated illnesses, or mild to moderate cognitive impairment | Below 8.0%<br>Below 130/80 | 90–150 |
-| **Very complex:** long-term care, end-stage illness, dialysis, moderate to severe cognitive impairment, or dependence | Avoid relying on HbA1c<br>Below 140/90 | 100–180 |
+| **Healthy**<br>Few, stable illnesses, intact cognition and function | Below 7.0–7.5%<br>Below 130/80 | 80–130 |
+| **Complex**<br>At least three treated illnesses, or mild to moderate cognitive impairment | Below 8.0%<br>Below 130/80 | 90–150 |
+| **Very complex**<br>Long-term care, end-stage illness, dialysis, moderate to severe cognitive impairment, or dependence | Avoid relying on HbA1c<br>Below 140/90 | 100–180 |
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1b9947447ef263b529e44bd0"><span>2020 Q62</span> Which targets earned credit?</a></p>
 
