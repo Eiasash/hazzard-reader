@@ -332,9 +332,13 @@ function offerMarkUndo(action,message){
   undoAction=action;undoStays=false;undoToast.hidden=false;placeUndo();
   undoToast.querySelector('[role=status]').textContent=message;
   if(chapterHeader.contains(undoToast))setHeaderHidden(false);
-  HazzardTransient.arm('#markUndoToast',expireMarkUndo,7000);
+  HazzardTransient.arm('#markUndoToast',expireMarkUndo,chapterHeader.contains(undoToast)?7000:3000);
 }
 HazzardControls.offerUndo=offerMarkUndo;
+// Over the text it is gone as soon as he reads on: a touch or a turn of the wheel on the page puts it away.
+for(const type of ['pointerdown','wheel'])document.addEventListener(type,event=>{
+  if(undoToast.parentElement===document.body&&!undoToast.hidden&&markBar.hidden&&event.target.closest?.('#readerScroll,#mcqViewport'))clearMarkUndo();
+},{capture:true,passive:true});
 undoToast.querySelector('button').onclick=()=>{
   const action=undoAction;
   clearMarkUndo();
