@@ -8623,7 +8623,7 @@
           {
             "title": "",
             "items": [
-              "Magnesium is not a drug to start for restless legs. Asked in 2024.",
+              "Magnesium is not a treatment for restless legs. Asked in 2024.",
               "Most antidepressants worsen restless legs. Bupropion does so less often.",
               "Trap: augmentation means earlier and more severe symptoms, or spread to the upper body."
             ]
@@ -8698,7 +8698,7 @@
           {
             "title": "",
             "items": [
-              "On bisoprolol, enalapril, valsartan and doxazosin, the beta-blocker is the likeliest to disturb sleep. Asked in 2022.",
+              "On bisoprolol, enalapril, valsartan and doxazosin, the beta-blocker bisoprolol is the likeliest to disturb sleep. Asked in 2022.",
               "Alerting drugs: beta-blockers and calcium channel blockers (other antihypertensives sedate), corticosteroids, bronchodilators, thyroid hormone, central nervous system stimulants, alcohol and nicotine.",
               "Trap: polysomnography is not necessary to evaluate uncomplicated insomnia."
             ]
@@ -8740,7 +8740,7 @@
       },
       {
         "title": "Insomnia pharmacotherapy",
-        "mnemonic": "Low-dose doxepin, ramelteon or orexin blockers are safer. Avoid benzodiazepines, Z-drugs and antihistamines.",
+        "mnemonic": "Low-dose doxepin, ramelteon or orexin blockers may be safer. Avoid benzodiazepines, Z-drugs and antihistamines.",
         "page": "659–661",
         "groups": [
           {
