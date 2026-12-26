@@ -81,6 +81,7 @@ ABBREVIATION = re.compile(r"\b[A-Z]{3,7}\b")
 NOT_ABBREVIATIONS = set("MOL MMOL MCG AND NOT ALL EXCEPT TRUE FALSE III VII VIII XII XIII GOLD".split())
 # Short forms the official papers print bare in stems and choices (MMSE, COPD, CRP, CSF, CURB...). A practice stem or
 # choice may use them bare too, as the board does; scan() fills this from the bank's official items (Eias, 20.12.2026).
+# An explanation uses them bare as well, and every short form its own question prints: a doctor reads TSH, not thyrotropin.
 EXAM_ABBREVIATIONS = set()
 
 
@@ -669,7 +670,7 @@ def explanation_rules(q, reference=None, *, revision=True):
         bad.add("relations")
     if US_UNITS.search(all_text):
         bad.add("units")
-    if unexplained(prose):
+    if unexplained(prose, EXAM_ABBREVIATIONS | set(ABBREVIATION.findall("\n".join([q["q"], *q["o"]])))):
         bad.add("abbreviation")
     return {"explanation." + rule for rule in bad}
 
