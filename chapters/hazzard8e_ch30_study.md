@@ -165,7 +165,7 @@ After a hip fracture, oral supplements reduce complications and shorten the stay
 | Growth hormone | Generally no gain in muscle mass or strength. | Mortality rose in intensive care and heart failure. |
 | Testosterone | More muscle mass and strength. | Unclear role in malnutrition, and cardiovascular safety concerns. |
 | Oxandrolone | Some benefit in weight loss with burns or AIDS. | It can cause hepatitis, hirsutism and fluid retention. It is contraindicated in breast or prostate cancer. |
-| Cannabinoids, omega-3 (DHA, EPA), thalidomide, anabolic steroids | No adequate evidence that they add weight. | No adequate evidence that they are safe. |
+| Cannabinoids, fish oil (DHA, EPA), thalidomide, anabolic steroids | No adequate evidence that they add weight. | No adequate evidence that they are safe. |
 
 Stop megestrol if it has no effect by week 8, and by week 12 even when it works.
 
