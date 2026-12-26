@@ -4771,5 +4771,19 @@
       "full",
       "plus intravenous metronidazole 500 mg every 8 hours"
     ]
+  },
+  "mcq-39b7ea05209e7f427e2004bf": {
+    "study-target": [
+      "H286s",
+      "full",
+      "ventricular septal rupture vsr"
+    ]
+  },
+  "mcq-801818eab30bbc1eb3808f93": {
+    "study-target": [
+      "H316s",
+      "full",
+      "culprit only pci with drug eluting stents"
+    ]
   }
 }
