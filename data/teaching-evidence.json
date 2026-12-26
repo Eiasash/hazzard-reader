@@ -219980,18 +219980,6 @@
       "firstSix": "Additional office-based screening tests that identify",
       "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
     },
-    "question/mcq-a95e9c5ca09aca36f108c948/key-note@63b7487e3faccf7af015b325454cfcaa7c8dbd8de9813b2206abc55a1a2d16de": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
-    },
-    "question/mcq-a95e9c5ca09aca36f108c948/key-note@9123c05cf90ce6d321bb7ef63c66b62afbd3be6e08cc6c4587d9436fdefc9018": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "However a systematic review involving 25",
-      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
-    },
     "question/mcq-ae255c8888da992d1d709979/option/2@f2717c740cdbc1b5ad6d849aaeede70a956dbf7280498a5b3a0d45fc4a7d51e5": {
       "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
       "locator": "section: dosage_and_administration",
@@ -415826,18 +415814,6 @@
       "firstSix": "A test time 10 sec to",
       "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
     },
-    "question/mcq-a95e9c5ca09aca36f108c948/option/3@c137de50d36ea9528c711db2bbecc0902f16a8c9ef18a49f6f00555bb3e207cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "Additional office-based screening tests that identify",
-      "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
-    },
-    "question/mcq-a95e9c5ca09aca36f108c948/option/3@694835e2e32aab6286296a1427cfd83d676271eeadc8382cda994c021f47b69c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "Additional office-based screening tests that identify",
-      "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
-    },
     "question/mcq-a95e9c5ca09aca36f108c948/opening@44817e90605011733880410c3aeacc334b930f80a61cb97d99baa01eb936502a": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -416359,6 +416335,30 @@
       "locator": "PDF p. 5",
       "firstSix": "על אחד מהקריטריונים Kidney Disease Improving",
       "sha256": "52329a96eb1d7cabda374e93327d67015b354461af6884f65253ef98aca2bd27"
+    },
+    "question/mcq-a95e9c5ca09aca36f108c948/option/3@4ee5fdca51d31650cfabec65a59d2bf8dcf8cc7cc55a7df260db767a7fc1b740": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "question/mcq-a95e9c5ca09aca36f108c948/option/3@4610ccb668e6069489a0f3685814a6a4e8b8976c929994587c4679ed34196294": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "question/mcq-a95e9c5ca09aca36f108c948/key-note@0fbfdb6b2f5720f40a8a5d1c5f97e1b1e5966efcefa68e2825df4d53c96bb5d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "question/mcq-a95e9c5ca09aca36f108c948/key-note@d4855ea6e7dd09abdda76b10039c08a5b89cc310d7ba19559a6e239b3a0295b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
     }
   },
   "corrections": {
@@ -434408,7 +434408,7 @@
     },
     "question/mcq-a95e9c5ca09aca36f108c948": {
       "issue": "explanation-contrast",
-      "change": "b503b249b728c85d47d33688a7ba8d0e248d25ed303a8639d6331de66691ea27"
+      "change": "4e400031a89d4768ae6c9a79bfe5c7fa7e4624a784d43ece4db1cdfbcf232203"
     },
     "question/mcq-a976083c8b94dbf439bef55f": {
       "issue": "explanation-contrast",
