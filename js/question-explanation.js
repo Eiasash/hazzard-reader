@@ -348,6 +348,12 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         // to its title. Restore their space without shifting source offsets.
         const run=text.slice(start,at).replace(/(\|\|TABLE [IVX]+-\d+(?:[A-Z](?=[A-Z][a-z]))?\.?)(?=[A-Z]|$)/g,'$1 ');
         const clean=run.replaceAll('||','');
+        const reference=feedback&&q.reviewClarification;
+        if(reference?.table&&partIndex===layout.length-1){
+          const offset=clean.indexOf('TABLE '+reference.table+'.');
+          if(offset>=0)return escape(clean.slice(0,offset))+'<p class="review-printed-table-title">'+
+            '<a href="'+escape(HazzardEvidence.teachingLink(q.id,'study-target'))+'">'+escape(reference.label)+'</a></p>';
+        }
         if(layout[partIndex+1]==='table'){
           const title=clean.match(/\bTABLE [IVX]+-\d+[A-Z]?\.?[^\n]*$/i);
           if(title)return escape(clean.slice(0,title.index))+'<p class="review-printed-table-title">'+escape(title[0].replace(/^TABLE/i,'Table').trim())+'</p>';
@@ -1095,6 +1101,14 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     for(const source of owner?.querySelectorAll(':scope > .mcq-citations,:scope > .mcq-source-note,:scope > .mcq-source')||[]){
       source.dataset.readerMetadata='answer-sources';source.hidden=false;section.append(source);
     }
+    // The note is outside the printed text and its saved highlight offsets.
+    if(q.reviewClarification?.note){
+      const note=document.createElement('p');
+      note.className='answer-key-note';note.dir='ltr';note.lang='en';
+      note.dataset.readerMetadata='answer-heading';
+      note.textContent='Key note: '+q.reviewClarification.note;
+      header.after(note);
+    }
     labelExamTraps(body);
     answerSourceLine(section,body,sources,he,q.t);
   }
@@ -1352,6 +1366,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       isolateAnswerLabels(line,line.textContent);
     }
     answerOverview(section,q,order,accepted,actions);summaryPassage(section,summary);
+    window.HazzardEvidence?.pointCitations(section,q.id);
     if(verdict){
       const title=section.querySelector('.mcq-explanation-title');
       title.textContent=verdict.text;

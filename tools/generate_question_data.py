@@ -250,6 +250,19 @@ def generate():
     write_decisions(bank)
     titles = review_titles(bank)
     all_questions = [clean_question(align_review(q, titles)) for q in bank]
+    # Preserve the publisher's key and wording. A separately reviewed explanation
+    # can grant additional practice credit in every view, including the score index.
+    clarifications = json.loads((ROOT / 'data/mcq/review-clarifications.json').read_text(encoding='utf-8'))
+    for question in all_questions:
+        correction = clarifications.get(question['id'])
+        if not correction:
+            continue
+        if question.get('source') != 'harrison-rq' or not question.get('reviewLayout'):
+            raise ValueError('A review clarification must refer to a printed review')
+        question['reviewClarification'] = correction
+        if 'alsoCredit' in correction:
+            extra = question['o'].index(correction['alsoCredit'])
+            question['accepted'] = sorted({*question['accepted'], extra})
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.
     sittings = json.loads((ROOT / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
     simulation = ROOT / 'js/exam-attempt-store.js'

@@ -158,6 +158,7 @@ window.HazzardLawCards = (() => {
       }
       if (links.childElementCount) (citations || host).append(links);
     } catch { /* The question remains usable if optional card metadata is unavailable. */ }
+    finally{if(host.dataset.bankId===id)window.HazzardEvidence?.pointCitations(host,id);}
   }
   function teaches(card){
     return !card.companionOf&&card.id!=='ima-harrison-22e'&&!/^not read/i.test(card.coverage||'')&&card.bullets?.some(t=>t.trim());
@@ -319,7 +320,7 @@ window.HazzardLawCards = (() => {
     return section;
   }
   function sourceIndex(chapters){
-    const section=document.createElement('section'),heading=document.createElement('h2');
+    const section=document.createElement('details'),heading=document.createElement('summary');
     section.dataset.chapters=chapters.map(ch=>ch.number).join(' ');
     section.dataset.readerMetadata='source-index';
     section.className='law-source-index';
