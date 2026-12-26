@@ -177,7 +177,7 @@ In one study, 56% of outpatients with type 2 diabetes reported constipation vers
 
 In one study, fewer than three bowel movements a week went with a more than twofold risk of colon cancer. Yet constipation alone does not warrant colonoscopy.
 
-**Exam trap:** in a bedbound patient with fecal loading, think of the antipsychotic first, even when thyroid-stimulating hormone (TSH) is high or ferritin is low. Taper **quetiapine** first. Avoid adding oral iron, giving a potassium-binding resin, or cutting levothyroxine.
+**Exam trap:** In a bedbound patient with fecal loading, think of the antipsychotic first, even when thyroid-stimulating hormone (TSH) is high or ferritin is low. Taper **quetiapine** first. Avoid adding oral iron, giving a potassium-binding resin, or cutting levothyroxine.
 
 ```chart
 type: bar
@@ -270,7 +270,7 @@ Sigmoid volvulus stems from chronic constipation, Parkinson disease, neuropathic
 
 > Current practice (not the book): Exam: sigmoid volvulus goes to surgery, usually partial colectomy, when deflation fails. Now: also after successful deflation, sigmoid colectomy in the same admission or soon after, if fit for surgery. <span class="study-source-link">— ASGE, 2020; WSES, 2023</span>
 
-**Exam trap:** never prescribe antidiarrheals for watery leakage in dementia until a **digital rectal examination** excludes overflow impaction. In Ogilvie syndrome, always check potassium and magnesium before giving neostigmine. Do not confuse neostigmine with Mestinon, which is oral pyridostigmine bromide for myasthenia gravis.
+**Exam trap:** Never prescribe antidiarrheals for watery leakage in dementia until a **digital rectal examination** excludes overflow impaction. In Ogilvie syndrome, always check potassium and magnesium before giving neostigmine. Do not confuse neostigmine with Mestinon, which is oral pyridostigmine bromide for myasthenia gravis.
 
 **Ogilvie syndrome stepwise management**
 
@@ -398,7 +398,7 @@ Osteopathic visceral manipulation may follow failed biofeedback, improving frequ
 
 Schedule post-breakfast toileting with a footstool. Provide supported seating on a real toilet or sani-chair, or a chemical toilet when commodes sit unemptied. Always **avoid bedpans**.
 
-**Exam trap: biofeedback and pelvic floor exercises are not feasible in significant cognitive impairment.** Executive dysfunction impairs learning new motor coordination, and memory deficits prevent regular practice. Rely on timed toileting, caregiver cues, and pharmacotherapy instead.
+**Exam trap: Biofeedback and pelvic floor exercises are not feasible in significant cognitive impairment.** Executive dysfunction impairs learning new motor coordination, and memory deficits prevent regular practice. Rely on timed toileting, caregiver cues, and pharmacotherapy instead.
 
 ```chart
 type: bar
