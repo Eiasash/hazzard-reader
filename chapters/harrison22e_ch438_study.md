@@ -40,7 +40,10 @@ Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamat
 
 ### Intravenous thrombolysis (Table 438-1)
 
-- **Eligibility & window:** Clinical stroke diagnosis, age **≥18 years**, CT showing **no hemorrhage and no edema >1/3 of the MCA territory**, and treatment within **≤4.5 h** of symptom onset (defined as **last seen normal**; bedtime for wake-up stroke; advanced MRI selection can identify candidates beyond 4.5 h).
+**Who is eligible for IV thrombolysis?** Harrison’s table requires a clinical diagnosis of stroke and an age of at least 18 years. CT must show no hemorrhage and no edema involving more than a third of the MCA territory.
+
+- **Time from last known well:** the standard treatment window is 4.5 hours. For a wake-up stroke, use bedtime if that is when the patient was last well.
+- **Beyond 4.5 hours:** advanced MRI can identify patients who may still benefit.
 - **NINDS, within 3 hours:** only minimal disability remained in 44% with rtPA and 32% with placebo. Symptomatic intracranial hemorrhage occurred in 6.4% and 0.6%, respectively.
 - **ECASS III, 3 to 4.5 hours:** the trial excluded patients over 80 and those with both diabetes and a previous stroke. At 90 days, 52.4% had a good outcome with rtPA and 45.2% with placebo. Symptomatic hemorrhage occurred in 2.4% and 0.2%, respectively.
 - **Minor nondisabling stroke (NIHSS 0 to 5):** early aspirin or a short course of aspirin with clopidogrel appears as effective as IV rtPA in this group.
@@ -56,7 +59,13 @@ Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamat
 - Bleeding diathesis, recent head injury or intracerebral hemorrhage.
 - Major surgery in the past **14 days** or GI bleeding in the past **21 days**.
 - Recent myocardial infarction.
-- **While you give it:** Place **two peripheral IV lines**, and avoid arterial and central lines. Check the blood pressure often with a cuff. Give **no other antithrombotic for 24 hours**, and no urethral catheter for at least 2 hours.
+
+**During thrombolysis**
+
+- Place two peripheral IV lines. Avoid arterial and central lines.
+- Check blood pressure frequently with a cuff.
+- Give no other antithrombotic for 24 hours.
+- Avoid urethral catheterization for at least 2 hours.
 
   > Current practice (not the book): Exam: Harrison lists stopping the infusion, giving cryoprecipitate and repeating brain imaging for neurological decline or uncontrolled blood pressure<span class="study-source-link"> (Table 438-1, p. 3441)</span>. Now: on neurological deterioration or acute hypertension, **stop any ongoing alteplase infusion and obtain an emergency head CT**. Cryoprecipitate is part of the protocol for **symptomatic intracranial bleeding** after thrombolysis. <span class="study-source-link">— AHA/ASA, 2026, Tables 5 and 7</span>
 
