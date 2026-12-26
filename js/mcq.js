@@ -1550,6 +1550,8 @@ window.HazzardMCQ = (() => {
       // Explicit lists and reading chips promise every listed question, including repeats.
       // Keep the printed order within each priority and preserve it on return.
       if(options.completeList){
+        // Weak keeps its own order: the heaviest topic of the exam first.
+        if(options.keepOrder)return {ids:options.rows.map(q=>q.id),open:options.rows.length,held:0,redoCount:0};
         const {rows,answers}=options,fresh=new Set(unanswered(rows,answers));
         const due=new Set(HazzardReview.catalogDue(rows));
         const rank=q=>fresh.has(q)?0:due.has(q.id)?1:2;

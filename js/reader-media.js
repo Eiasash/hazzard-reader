@@ -2159,6 +2159,9 @@ function showTable(table,markId,switching=false){
    for(const control of enlarged.querySelectorAll('.reading-more-row'))control.remove();
    for(const row of enlarged.querySelectorAll('[data-extra-row]'))delete row.dataset.extraRow;
    for(const note of enlarged.querySelectorAll('tfoot .printed-notes[hidden]'))note.hidden=false;
+   // Notes printed under three columns must not hold two empty ones open beside a list.
+   const columns=Number(enlarged.dataset.columns)||0;
+   for(const cell of columns?enlarged.querySelectorAll('[colspan]'):[])if(cell.colSpan>columns)cell.colSpan=columns;
    enlarged.classList.remove('phone-records');
   HazzardEvidence.cloneTableControls(table,enlarged);
   for(const node of enlarged.querySelectorAll('[id],[tabindex],[data-unit]')){
@@ -2212,12 +2215,16 @@ function showTable(table,markId,switching=false){
    else table.classList.remove('phone-records');
    table.style.zoom='';
    table.style.minInlineSize='';
+   table.removeAttribute('data-fits');
    if(layout==='cards'&&table.matches('.visual-grid'))fitCardFields(table);
    const width=Math.ceil(table.getBoundingClientRect().width);
    const padding=getComputedStyle(stage);
    const available=stage.clientWidth-parseFloat(padding.paddingLeft)-parseFloat(padding.paddingRight);
    tableFit=layout==='cards'?1:Math.min(1,available/Math.max(1,width));
-   if(layout==='grid')table.style.minInlineSize=width+'px';
+   if(layout==='grid'){
+     table.style.minInlineSize=width+'px';
+     table.toggleAttribute('data-fits',width<=available+1);
+   }
   resizeTable(scale);stage.scrollTo(0,0);
 }
 // Explanations mount independently of the chapter reader and can be in an exam.

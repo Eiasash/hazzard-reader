@@ -115,6 +115,12 @@ body #tableViewer[data-layout=grid] table {
   & :is(th,td) {min-inline-size:0;max-inline-size:24ch}
   & .row-name {max-inline-size:13ch}
   & .cell-value {max-inline-size:24ch}
+  /* A line across the whole table is read on the screen, not in the width of one column. */
+  & [colspan]:not([colspan="1"]) > * {max-inline-size:calc(100vw - 42px)}
+  /* The caps keep a wide table narrow. A table that fits the screen fills it. */
+  &[data-fits] {inline-size:100%}
+  &[data-fits] :is(th,td):not([colspan]:not([colspan="1"])),&[data-fits] .cell-value {max-inline-size:none}
+  &[data-fits] .row-name:not([colspan]:not([colspan="1"])) {max-inline-size:13ch}
 }
 body #tableViewer[data-layout=cards] .table-scroll {overflow-x:hidden}
 body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records,

@@ -3,7 +3,7 @@ const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimarySc
 // Fast-scroll handle on the physical right edge: hidden when still, shown while scrolling, draggable with Top/Bottom jumps.
 {
   const fastScroll=$('#fastScroll'),fastScrollTrack=$('#fastScrollTrack'),fastScrollThumb=$('#fastScrollThumb');
-  let fastScrollHideTimer=0,fastScrollDragging=false;
+  let fastScrollHideTimer=0,fastScrollDragging=false,grip=null;
   function fastScrollTarget(){
     if(document.querySelector('dialog[open]:not(#panel),#imageZoom[open],#tableViewer[open]'))return null;
     if(panel.open)return null;
@@ -60,37 +60,49 @@ const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimarySc
     if(!m)return;
     const rect=fastScrollTrack.getBoundingClientRect();
     const thumbH=fastScrollThumb.offsetHeight||44;
+    // Holding the handle moves nothing. The page follows once the finger does.
+    if(!grip.moved&&Math.abs(clientY-grip.y)<6)return;
+    grip.moved=true;
     const span=Math.max(1,rect.height-thumbH);
-    const ratio=Math.max(0,Math.min(1,(clientY-rect.top-thumbH/2)/span));
+    const ratio=Math.max(0,Math.min(1,(clientY-grip.held-rect.top)/span));
     expectUserScroll();
     const nextY=Math.round(ratio*m.maxY);
     m.el.scrollTop=nextY;
     showFastScroll();
   }
+  function holdFastScroll({clientX,clientY}){
+    fastScrollDragging=true;clearTimeout(fastScrollHideTimer);
+    grip={x:clientX,y:clientY,held:clientY-fastScrollThumb.getBoundingClientRect().top,moved:false};
+  }
   document.addEventListener('scroll',showFastScroll,{capture:true,passive:true});
   document.addEventListener('reader-route-ready',()=>{clearTimeout(fastScrollHideTimer);fastScroll.classList.remove('is-visible');requestAnimationFrame(syncFastScroll);});
   fastScrollTrack.addEventListener('pointerdown',e=>{
     if(e.button!==0&&e.pointerType!=='touch')return;
-    fastScrollDragging=true;clearTimeout(fastScrollHideTimer);
+    holdFastScroll(e);
     fastScrollTrack.setPointerCapture?.(e.pointerId);
-    e.preventDefault();scrubFastScroll(e.clientY);
+    e.preventDefault();
   });
   fastScrollTrack.addEventListener('pointermove',e=>{
     if(!fastScrollDragging)return;
     e.preventDefault();scrubFastScroll(e.clientY);
   });
-  const endFastScrollDrag=()=>{
+  const endFastScrollDrag=event=>{
     if(!fastScrollDragging)return;
     fastScrollDragging=false;
+    // A tap was meant for what the handle covers.
+    if(!grip.moved&&/up$|end$/.test(event.type)){
+      fastScroll.classList.remove('is-visible');
+      document.elementFromPoint(grip.x,grip.y)?.closest('a[href],button,summary')?.click();
+      return;
+    }
     fastScrollHideTimer=setTimeout(()=>fastScroll.classList.remove('is-visible'),1200);
   };
   fastScrollTrack.addEventListener('pointerup',endFastScrollDrag);
   fastScrollTrack.addEventListener('pointercancel',endFastScrollDrag);
   fastScrollTrack.addEventListener('touchstart',e=>{
     if(e.touches.length!==1)return;
-    fastScrollDragging=true;clearTimeout(fastScrollHideTimer);
+    holdFastScroll(e.touches[0]);
     if(e.cancelable)e.preventDefault();
-    scrubFastScroll(e.touches[0].clientY);
   },{passive:false});
   fastScrollTrack.addEventListener('touchmove',e=>{
     if(!fastScrollDragging||!e.touches.length)return;

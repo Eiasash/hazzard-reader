@@ -177,20 +177,23 @@ window.HazzardStats=(()=>{
   }
   // Topic rows: a topic named after a book chapter, Israeli law and Required articles count exactly as their Chapters
   // row (the questions the chapter cites); a topic with no chapter of that name counts its topic tag.
-  function topicRows(data,m,pool=rankingPool(m)){
+  const topicQuestions=(data,m,pool,{id,chapter})=>chapter?chapterQuestions(pool,chapter,data.evidence,m,data.lawIds,data.articleIds):
+    pool.filter(q=>M().membership(q).map(String).includes(id));
+  // exam: the past questions that weigh a topic. Its share is its own, whatever part of its questions the filters leave.
+  function topicRows(data,m,pool=rankingPool(m),exam=null){
     const rows=[],chapters=topicChapters(data);
-    const inBook=chapter=>chapterQuestions(pool,chapter,data.evidence,m,data.lawIds,data.articleIds);
-    for(const[id,name]of Object.entries(data.topics)){
-      const chapter=chapters.get(id);
-      rows.push(rowMeasure(m,chapter?inBook(chapter):pool.filter(q=>M().membership(q).map(String).includes(id)),{id,name:M().topicName(name),chapter:chapter||null}));
-    }
-    for(const[id,name]of [['law','Israeli law'],['articles','Required articles']])rows.push(rowMeasure(m,inBook(id),{id,name,collection:true,chapter:id}));
+    const add=row=>{
+      const asked=exam?topicQuestions(data,m,exam,row).map(q=>q.id):[];
+      rows.push({...rowMeasure(m,topicQuestions(data,m,pool,row),row),asked:asked.join(','),share:100*asked.length/(exam?.length||1)});
+    };
+    for(const[id,name]of Object.entries(data.topics))add({id,name:M().topicName(name),chapter:chapters.get(id)||null});
+    for(const[id,name]of [['law','Israeli law'],['articles','Required articles']])add({id,name,collection:true,chapter:id});
     // All rows are subsequences of the same pool in the same order. Equal
     // totals alone say nothing about membership. Keep both names for a shared set.
     const distinct=new Map();
     for(const row of rows){
       if(!row.total)continue;
-      const key=row.ids.join(','),same=distinct.get(key);
+      const key=row.ids.join(',')+'|'+row.asked,same=distinct.get(key);
       if(same)same.name+=' / '+row.name;
       else distinct.set(key,row);
     }
@@ -216,31 +219,21 @@ window.HazzardStats=(()=>{
   }
   // A topic's Summary: the chapter Summary its row counts (none for a topic with no chapter of that name).
   const summaryURL=row=>/^\d+$/.test(row.chapter||'')||row.chapter==='law'?'?chapter='+row.chapter+'s&focus=full':row.chapter==='articles'?'?chapter=articles':'';
-  // One order for the short list, All topics and the weak draw.
+  // The order of the weak draw.
   const weakestFirst=(a,b)=>b.risk-a.risk||a.name.localeCompare(b.name);
-  // Up to five topics with open first-try misses; ids: every question they offer to redo.
-  async function weakSpots(scope,filters,unrestricted){
-    const data=await files(),m=model(data),choice=poolChoice();
-    // A specific source or track in the directory narrows this visit only.
-    // With neither restricted, use the same ranking pool as Chapters and Today.
-    if(filters?.kind&&filters.kind!=='all')choice.kind=filters.kind;
-    if(filters?.track&&filters.track!=='all')choice.track=filters.track;
-    const pool=rankingPool(m,choice).filter(q=>!unrestricted||unrestricted.has(q.id));
-    function rank(selected){
-      const topics=missedTopicRows(data,m,selected);
-      const rows=topics.filter(row=>row.misses.length).slice(0,5);
-      return {rows,topics,ids:new Set(rows.flatMap(row=>row.misses)),choice};
-    }
-    const result=rank(scope?pool.filter(q=>scope.has(q.id)):pool);
-    // Restrict first, then rank. Each single-topic preview must use the
-    // five rows that selecting that topic would actually offer.
-    if(unrestricted)result.preview=members=>{
-      const selected=pool.filter(q=>members.has(q.id));
-      if(!selected.length)return [];
-      const {ids}=rank(selected);
-      return selected.filter(q=>ids.has(q.id));
-    };
-    return result;
+  // Weak (Eias, 26.12.2026): every question last answered wrong, by the share of the past subspecialty questions its topic
+  // holds, highest first. A question stands once, under its heaviest topic (ids: its place); rows are the
+  // topics in the same order. scope: the questions the filters leave.
+  async function weakSpots(scope){
+    const data=await files(),m=model(data);
+    if(!m.ready)throw Error(HazzardHealth.trouble.topics);
+    const pool=m.all.filter(q=>m.eligible(q)&&(!scope||scope.has(q.id))),exam=rankingPool(m,{kind:'past',track:'Subspec'});
+    const wrong=M().pick('menu',{rows:pool,lastWrong:true}),open=new Set(wrong.map(q=>q.id)),ids=new Map();
+    const topics=topicRows(data,m,pool,exam).map(row=>({...row,misses:row.list.filter(q=>open.has(q.id)).map(q=>q.id)}))
+      .sort((a,b)=>b.share-a.share||b.misses.length-a.misses.length||a.name.localeCompare(b.name));
+    for(const row of topics)for(const id of row.misses)if(!ids.has(id))ids.set(id,ids.size);
+    for(const {id} of wrong)if(!ids.has(id))ids.set(id,ids.size);
+    return {rows:topics.filter(row=>row.misses.length),topics,ids};
   }
   // Today's draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's), and each
   // chapter's share of past exam questions (the yield weight).
@@ -317,7 +310,8 @@ window.HazzardStats=(()=>{
     return rankChapters(rows,examShares,examShareOrder?.length?examShareOrder:ids);
   }
   function topicRow(r,href){
-    const rate=firstTry(r),note=[ratio(r.answered,r.total),rate.enough?rate.label:'',r.misses.length?r.misses.length+' to redo':''].filter(Boolean).join(' · ');
+    const rate=firstTry(r),n=r.misses.length,share=r.share>=.05?Number(r.share.toFixed(1))+'% of the exam':'Not on a past exam';
+    const note=[share,n+(n===1?' mistake':' mistakes'),rate.enough?rate.label:''].filter(Boolean).join(' · ');
     const body='<span dir="auto">'+esc(r.name)+'</span><small>'+esc(note)+'</small>';
     return href?'<a class="topic-performance-row" href="'+esc(href)+'">'+body+'</a>':
       '<div class="topic-performance-row">'+body+'</div>';

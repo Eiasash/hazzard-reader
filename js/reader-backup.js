@@ -12,7 +12,7 @@ function notebookValue(key,raw){
 function mergeProgress(current,incoming){
   return {...incoming,...current,grades:{...incoming.grades,...current.grades},revealed:[...new Set([...(current.revealed||[]),...(incoming.revealed||[])])]};
 }
-function mergeNotebookValue(key,current,incoming,paper){
+function mergeNotebookValue(key,current,incoming,paper,history){
   if(key===HazzardFlashcardStore.KEY)return HazzardFlashcardStore.merge(current,incoming);
   if(key===HazzardPlan.KEY)return current===null?incoming:HazzardPlan.merge(current,incoming,paper);
   if(key===HazzardAnswerHighlights.KEY)return HazzardAnswerHighlights.merge(current,incoming);
@@ -20,6 +20,7 @@ function mergeNotebookValue(key,current,incoming,paper){
   if(key===HazzardExamAttempts.KEY)return HazzardExamAttempts.merge(current,incoming);
   if(key===HazzardMCQ.SETTINGS_KEY)return HazzardMCQ.mergeSettings(current,incoming);
   if(key===HazzardMCQ.LOG_KEY)return HazzardMCQ.mergeLog(current??HazzardMCQ.emptyLog(),incoming);
+  if(key===HazzardReview.KEY)return current===null?HazzardReview.canonical(incoming,history):HazzardReview.merge(current,incoming,history);
   if(current===null)return incoming;
   if(key===HazzardStorage.explanationFlags.key){
     const items={...current.items};
@@ -38,7 +39,6 @@ function mergeNotebookValue(key,current,incoming,paper){
     const merged=[...current];for(const flag of incoming)if(!merged.some(saved=>saved.id===flag.id&&saved.at===flag.at))merged.push(flag);return merged;
   }
   if(key===HazzardMCQ.SYSTEM_KEY)return HazzardMCQ.mergeSystem(current,incoming);
-  if(key===HazzardReview.KEY)return HazzardReview.merge(current,incoming);
   if(key===HazzardMCQ.VIEW_KEY)return HazzardMCQ.mergeView(current,incoming);
   if(key.startsWith('stage-a-highlights-v1:'))return HazzardStorage.mergeHighlightStore(current,incoming);
   if(key===PLACE_KEY)return HazzardStorage.mergePlaces(current,incoming);
@@ -453,7 +453,10 @@ async function restoreFile(event){
       // Merge a timer against the selected test even if the file lists its
       // study plan first. Never replace a paused clock with another test's.
       let paper;
-      const entries=Object.entries(backup.storage).sort(([a],[b])=>Number(b===HazzardMCQ.PAPER_KEY)-Number(a===HazzardMCQ.PAPER_KEY));
+      // Older schedules depend on the merged attempts, not just the
+      // attempts already present on this device. File order is arbitrary.
+      const priority=key=>key===HazzardMCQ.PAPER_KEY?-1:key===HazzardReview.KEY?1:0;
+      const entries=Object.entries(backup.storage).sort(([a],[b])=>priority(a)-priority(b));
       for(const [key,raw] of entries){
         if(!incomingValues.has(key)){
           const existing=HazzardStorage.storedValue(key);
@@ -468,7 +471,8 @@ async function restoreFile(event){
         if(key==='stage-a-display-v4'&&!restoreAppearance&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
         const previous=previousNotebookValue(key);let current=null;
         if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error(HazzardHealth.trouble.currentNotebook)}}
-        const merged=mergeNotebookValue(key,current,incoming,paper);
+        const log=key===HazzardReview.KEY&&mergedStorage[HazzardMCQ.LOG_KEY];
+        const merged=mergeNotebookValue(key,current,incoming,paper,log?JSON.parse(log).items:undefined);
         if(key===HazzardMCQ.PAPER_KEY)paper=merged.paper;
         const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
         mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;

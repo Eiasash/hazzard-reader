@@ -1,6 +1,8 @@
 /* Review scheduling is independent of answer correctness and answer storage. */
 window.HazzardReview = (() => {
-  const KEY='hazzard-mcq-review-v1',STEPS=[1,3,7,16,35,60];
+  // STEPS spaces the flashcards. A missed question waits by MISS: 3 days, and longer after each further miss. One right
+  // answer on a later day drops the rest and leaves one last check after 60 days (Eias, 26.12.2026).
+  const KEY='hazzard-mcq-review-v1',STEPS=[1,3,7,16,35,60],MISS=[3,7,16,35,60],LAST=60,PLAN=2;
   const {record,questionId:idOK}=HazzardMCQ,stamp=n=>Number.isFinite(n)&&n>=0;
   // The study day runs on Israel time (the exam and the ward do), whatever zone the device is set to. It starts at 04:00:
   // an evening that goes on past midnight is one day, and a question missed at 23:55 comes back after a night's sleep.
@@ -75,20 +77,40 @@ window.HazzardReview = (() => {
     }
     return last!=null&&Math.floor((row.gradedAt??row.at)/60000)===last/60000&&row.due===due;
   }
-  function finishOld(items){
-    let log;
+  function finishOld(items,log){
     for(const [id,row] of Object.entries(items)){
-      if(!row.active||row.step!==STEPS.length-1||row.removed!==undefined||row.spread||row.sixty)continue;
+      if(!row.active||row.plan||row.step!==STEPS.length-1||row.removed!==undefined||row.spread||row.sixty)continue;
       log??=HazzardMCQ.historyItems();
       if(finishedBefore(log[id],row))items[id]={...row,active:false,due:null};
     }
   }
-  function canonical(v){
+  const lastCheck=(r,from)=>{const {spread,...rest}=r;return {...rest,active:true,step:MISS.length-1,sixty:true,due:plus(from,LAST),plan:PLAN};};
+  // A row of the earlier schedule takes its place in this one, from the graded attempts. Without any it keeps its date.
+  function replan(row,entries){
+    let misses=0,missed=null,right=null;
+    for(const e of entries||[]){
+      if(e[4]!=='answer'||e[5])continue;
+      const date=day(e[0]*60000);
+      if(e[1]==='c'){if(missed===null||date>missed){right=date;misses=0;}}
+      else{if(date!==missed||right!==null)misses++;missed=date;right=null;}
+    }
+    if(right!==null)return lastCheck(row,right);
+    const {sixty,...rest}=row,step=missed===null?Math.min(row.step,MISS.length-1):(misses-1)%MISS.length;
+    return {...rest,step,due:row.spread||missed===null?row.due:plus(missed,MISS[step]),plan:PLAN};
+  }
+  function replanOld(items,log){
+    for(const [id,row] of Object.entries(items)){
+      if(!row.active||row.plan||row.removed!==undefined)continue;
+      log??=HazzardMCQ.historyItems();
+      items[id]=replan(row,log[id]);
+    }
+  }
+  function canonical(v,history){
     const items={};
     for(const [id,r] of Object.entries(v.items).sort(([a],[b])=>Number(a===HazzardMCQ.currentId(a))-Number(b===HazzardMCQ.currentId(b)))){
       const target=HazzardMCQ.currentId(id);if(!items[target]||changed(r)>=changed(items[target]))items[target]=r;
     }
-    finishOld(items);
+    finishOld(items,history);replanOld(items,history);
     let batch=v.batch;
     if(batch){const answers={};for(const [id,a]of Object.entries(batch.answers)){const target=HazzardMCQ.currentId(id);if(!answers[target]||a.at>=answers[target].at)answers[target]=a;}const ids=[...new Set(batch.ids.map(HazzardMCQ.currentId))];batch={...batch,ids,answers,position:Math.min(batch.position,ids.length)};}
     if(batch?.returned)batch.returned=Object.fromEntries(Object.entries(batch.returned)
@@ -99,15 +121,14 @@ window.HazzardReview = (() => {
     // A removed question is out of the reviews: never due, never counted overdue.
     if(record.removed!==undefined)return {...record,active:false,due:null};
     // Step 3 with no due date is a graduated record written by the four-step scheduler.
-    if(!record.active&&record.step===3&&record.due===null&&record.at>0)
-      return {...record,active:true,step:4,due:plus(day(record.at),STEPS[4])};
+    if(!record.active&&!record.plan&&record.step===3&&record.due===null&&record.at>0)return lastCheck(record,day(record.at));
     return record;
   }
   const scheduledNow=r=>!!r&&scheduled(r).active;
   const resolved=(r,a)=>!!r?.resolvedAt&&r.resolvedAt>=(a?.at||0);
   function advance(step,success,first=false){return success?Math.min(STEPS.length-1,first?1:step+1):Math.max(0,step-1);}
   function read(){return canonical(HazzardStorage.readStudy(KEY,empty,true));}
-  function merge(a,b){a=canonical(a);b=canonical(b);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||changed(r)>=changed(items[id]))items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
+  function merge(a,b,history){a=canonical(a,history);b=canonical(b,history);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||changed(r)>=changed(items[id]))items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
   function write(v){if(!valid(v))throw Error(HazzardHealth.trouble.saveReviews);HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-review-change'));return v;}
   // Older review rows have no grade timestamp. Their checked answer supplies it.
   function withGradeTime(r,answer,q){
@@ -153,22 +174,24 @@ window.HazzardReview = (() => {
   // A due question answered right outside Review counts as its review.
   function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&(r.spread?r.due:effectiveDue(r.due,r.at,today,r.gradedAt??0))<=today;}
   function result(previous,{correct,unsure,review=false},now=Date.now()){
-    const counts=review||isDue(previous,day(now));
+    // A right answer counts on a review, or on any later day than the miss: not minutes after reading the explanation.
+    const today=day(now),open=!!previous&&scheduled(previous).active,last=open&&!!scheduled(previous).sixty;
+    const sameDay=!!previous&&day(previous.gradedAt||previous.at)===today,dueNow=isDue(previous,today);
+    const counts=review||dueNow||open&&!last&&!sameDay;
     const at=Math.max(now,(previous?changed(previous):0)+1);
     // Today's returned misses start at the first step. An ordinary
     // correct answer to a manually removed item still leaves it out.
     if(previous?.removed!==undefined&&correct&&!review)return {...previous,unsure,gradedAt:now,at};
-    const inactive=!previous||!scheduled(previous).active;
-    const r={...scheduled(previous||blank()),unsure,gradedAt:now,at};
+    const r={...scheduled(previous||blank()),unsure,gradedAt:now,at,plan:PLAN};
     if(correct&&!counts)return r;
     delete r.spread;delete r.removed;delete r.resolvedAt;
-    if(!correct)return {...r,active:true,step:inactive?0:advance(r.step,false),due:plus(day(now),1)};
-    if(!inactive&&r.step===STEPS.length-1)return {...r,active:false,due:null};
-    if(!inactive||review){
-      r.active=true;r.step=advance(inactive?0:r.step,true);r.due=plus(day(now),STEPS[r.step]);
-      if(r.step===STEPS.length-1)r.sixty=true;
+    if(!correct){
+      delete r.sixty;
+      const step=!open||last?0:sameDay?r.step:(r.step+1)%MISS.length;
+      return {...r,active:true,step,due:plus(today,MISS[step])};
     }
-    return r;
+    if(last&&dueNow){delete r.sixty;return {...r,active:false,due:null};}
+    return open||review?lastCheck(r,today):r;
   }
   // The first action can be grading an overdue question or clearing the
   // backlog. Keep the day's allowance with that same write, before it shrinks.
@@ -200,7 +223,7 @@ window.HazzardReview = (() => {
        !HazzardMCQ.servable()(row)||!HazzardMCQ.pick('menu',{rows:[row],lastWrong:true,answers}).length)return;
     const at=Math.max(answer.at,changed(original)+1);
     const saved={...blank(),at,unsure:original.unsure,gradedAt:original.gradedAt??prior.at};
-    v.items[source]=correct?{...saved,resolvedAt:at}:{...saved,active:true,due:plus(today,1)};
+    v.items[source]=correct?{...saved,resolvedAt:at,plan:PLAN}:{...saved,active:true,due:plus(today,MISS[0]),plan:PLAN};
   }
   // An older notebook can display its first review day before opening a review.
   function initialQueue(v, all, answers, now=Date.now()){
@@ -210,7 +233,7 @@ window.HazzardReview = (() => {
     for(const q of all){
       const a=HazzardChanged.priorAnswer(q,answers[q.id]);
       if(a?.checked&&!q.accepted.includes(a.selected)&&!items[q.id]){
-        items[q.id]={active:true,unsure:false,step:0,due:plus(day(a.at||now),1),at:now,gradedAt:a.at};
+        items[q.id]={active:true,unsure:false,step:0,due:plus(day(a.at||now),MISS[0]),at:now,gradedAt:a.at,plan:PLAN};
         count++;
       }
     }

@@ -829,11 +829,14 @@ window.HazzardSearchTerms = (() => {
     const compiled={...query,phrases:slots.map(slot=>slot.typed),rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,possible,branded,keys,doubts,respelt};
     return compiled;
   }
+  const COMPARE=new Set(['vs','vs.','versus','or','&','או','מול','לעומת','לבין']);
   function compile(value) {
     const query=prepare(value);
     const chapter=query.text.match(/^(?:ch(?:apter)?|\u05e4\u05e8\u05e7)\s*(\d{1,3})$/u)?.[1]??null;
     const literal=fold(String(value ?? '').trim().replace(/\s+/g,' '));
-    return understood({...query,chapter:chapter?String(Number(chapter)):null,literal,plain:literal?literal.split(' '):[],named:named(literal)},null);
+    // "Venous vs arterial ulcer" asks for both sides. The word between them need not stand on the page.
+    const typed=literal?literal.split(' '):[],sides=typed.filter(word=>!COMPARE.has(word));
+    return understood({...query,chapter:chapter?String(Number(chapter)):null,literal,plain:sides.length>1?sides:typed,named:named(literal)},null);
   }
   // The rows a list of questions shows for a typed search, best first: rows found by another name follow the rows that hold
   // the typed words, and rows that match only with a word one letter off are listed only when no row holds the typed words.

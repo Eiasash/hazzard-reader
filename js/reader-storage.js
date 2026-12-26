@@ -873,7 +873,8 @@ window.HazzardStorage = (() => {
   function legacyChanges(data,baseline,legacy){
     const changedRows=(rows,old)=>Object.fromEntries(Object.entries(rows||{}).filter(([id,v])=>!same(old?.[id],v)));
     let updated=false;
-    for(const [key,raw] of Object.entries(legacy)){
+    const last=key=>Number(key===HazzardReview.KEY);
+    for(const [key,raw] of Object.entries(legacy).sort(([a],[b])=>last(a)-last(b))){
       if(raw===baseline[key])continue;
       if(!validRaw(key,raw))throw changed();
       const old=JSON.parse(baseline[key]||'null'),other=JSON.parse(raw),saved=JSON.parse(data[key]||'null');
@@ -901,7 +902,8 @@ window.HazzardStorage = (() => {
           next=HazzardMCQ.mergeLog(saved||HazzardMCQ.emptyLog(),other);
         }else if(key===HazzardReview.KEY){
           if(saved&&old)for(const field of ['seed','settings','batch','batchAt'])if(same(other[field],old[field]))other[field]=saved[field];
-          next=saved?HazzardReview.merge(saved,other):other;
+          const history=data[HazzardMCQ.LOG_KEY]&&JSON.parse(data[HazzardMCQ.LOG_KEY]).items;
+          next=saved?HazzardReview.merge(saved,other,history):other;
         }else if(key===explanationFlagsKey){
           next=saved||emptyFlags();
           for(const [id,flag]of Object.entries(other.items)){

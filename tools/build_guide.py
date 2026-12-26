@@ -151,7 +151,7 @@ def steps(page, url):
     go('?home=1')
     control('#homeStudy [data-review-link]').wait_for()
     yield ('Every day, tap Today',
-           'Today mixes new questions with the ones that are due for review, and brings back up to five that you last got wrong. Stop whenever you like and tap Today again to go on. A new day starts at 04:00, so an evening that runs past midnight stays one day. Have reviews piled up? In Practice, tap Spread them out: they come back a few a day.',
+           'Today mixes new questions with the ones that are due for review, and brings back up to five that you last got wrong. A question you miss comes back after 3 days. Get it right then, and it comes one last time after 60 days. Miss it again, and it comes after 7, then 16, 35 and 60 days. Stop whenever you like and tap Today again to go on. A new day starts at 04:00, so an evening that runs past midnight stays one day. Have reviews piled up? In Practice, tap Spread them out: they come back a few a day.',
            400, [control('#homeStudy [data-review-link]')])
 
     go('?home=1')
@@ -189,19 +189,20 @@ def steps(page, url):
     go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
     control('#mcqViewport [data-review-later]').wait_for()
     yield ('Keep a question',
-           'Tap Save to find it later under Saved, Note to write a few words, and Flag a mistake at the end of an explanation when something is wrong with the question.',
+           'Tap Save to keep it. Your saved questions are in Questions & progress, under Filter, Only saved. Tap Note to write a few words, and Flag a mistake at the end of an explanation if something is wrong with the question.',
            (70,50), [control('#mcqViewport [data-review-later]')])
 
-    go('?stats=1')
-    control('.directory-filter-trigger').wait_for()
+    go('?stats=1#weak-spots',1500)
+    control('#questions .topic-performance-row').wait_for()
+    centre(control('#questions .topic-performance-row'))
     yield ('Find the questions you want',
-           'In Practice, open Questions & progress. Choose All, Not answered, Wrong or Saved, and tap Start. Filter narrows it to past exams, practice questions, topics or one exam year. Wrong shows your weakest topics first.',
-           HEIGHT, [control('.directory-filter-trigger')])
+           'In Practice, open Questions & progress. Choose All, Not answered or Weak, and tap Start. Weak holds your mistakes, and the topics that weigh most in the subspecialty exam come first. Tap a topic to do only its mistakes. Filter narrows any list to past exams, practice questions, saved questions, topics or one exam year.',
+           HEIGHT, [control('#questions [data-mode=weak]')])
 
     go('?stats=1')
     control('#statsViewport a[href*="simulation=1"]').wait_for()
     yield ('Sit a past exam',
-           'In Questions & progress, tap Past papers and choose one. The list shows how many questions of each paper you have already seen. The clock runs as in the real exam. Create a test, beside it, makes a shorter one from the topics you choose.',
+           'In Questions & progress, tap Past papers and choose one. The list shows how many questions of each paper you have already seen. The clock runs as in the real exam. If you are called away until the time is up, the paper waits where you left it. Create a test, beside it, makes a shorter one from the topics you choose.',
            HEIGHT, [control('#statsViewport a[href*="simulation=1"]')])
 
     go('?stats=1')
@@ -228,7 +229,7 @@ def steps(page, url):
     frame=control('#study-key-numbers .reading-table-frame')
     centre(frame.locator('.reading-table-subject').first)
     yield ('Open a table',
-           'Long tables show their first rows. Tap Show all rows, or the arrows beside the title for the full screen. There, Grid puts the columns side by side.',
+           'Long tables show their first rows. Tap Show all rows, or the arrows beside the title for the full screen. There, Grid puts the columns side by side, Cards puts each row under the other, and + and - change the size.',
            313, [(frame.locator('.open-table').first,'left')])
 
     go('?chapter=76&chapterTop=1')
@@ -267,12 +268,12 @@ def steps(page, url):
     page.locator('#chapterResults .search-source').first.wait_for()
     page.wait_for_function("()=>{const status=document.querySelector('#chapterSearchStatus');return status.textContent.includes('matches')&&!status.textContent.includes('Searching')}")
     yield ('Search',
-           'In Chapters, search in Hebrew or English. Try a symptom with a condition, such as hallucinations in Parkinson disease. You can also use CAM or a medicine brand such as Clexane. Tap a result to open the passage.',
+           'In Chapters, search in Hebrew or English. Try a symptom with a condition, such as hallucinations in Parkinson disease. Or compare two, such as delirium vs dementia. You can also use CAM or a medicine brand such as Clexane. Tap a result to open the passage.',
            420, [control('#chapterSearch')])
 
     go('?practice=1')
     yield ('Flashcards and medicines',
-           'Both are in Practice. Flashcards bring back what you are about to forget. Medicines gives the Israeli brands of a drug and every page that speaks of it.',
+           'Both are in Practice. Flashcards bring back what you are about to forget. Medicines opens a drug on its dose, its kidney limit and what to watch for, then gives the Israeli brands and every page that speaks of it.',
            300, [control('#practicePane a[href*="tab=flashcards"],a[href*="tab=flashcards"]:visible')])
 
     go('?tab=settings&panel=backup')
