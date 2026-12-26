@@ -117221,89 +117221,11 @@
       "firstSix": "Primary adrenal insufficiency due to tuberculosis",
       "sha256": "fde4518f91b713ef95a9677ef4e0e83ff2d10f999891dffe52a5f604919c73b3"
     },
-    "study/98s/sentence/0dd08375994fd3a75f74@0dd08375994fd3a75f74ecc884a9ad817bfdcb929563c3e337c24787aefd7304": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "For patients with tumors of 1",
-      "sha256": "10df4c9a3a1bb4f86489d3a4be20126e518477d4ddd25812ad41450ca9d71541"
-    },
-    "study/98s/sentence/171a04e91d2efad12517@171a04e91d2efad1251718e90149835c9f3b59e8fc14ea33034859754657c075": {
-      "firstSix": "Nodules 1 cm Suspicious for malignancy",
-      "locator": "p. 1555",
-      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b",
-      "source": "Hazzard 8e"
-    },
-    "study/98s/sentence/1e2a1336bc9e0a80044b@1e2a1336bc9e0a80044b2e4bc6279b9e0a6e887358ef613df662c82892ba7141": {
-      "source": "Harrison 22e",
-      "locator": "p. 3032",
-      "firstSix": "In the elderly especially patients with",
-      "sha256": "7b00c0177a5c903e358d4893a0f329dfe2799149d1e13603064f9ef17c4e0d6f"
-    },
-    "study/98s/sentence/3e4c89aafe7106f2867a@3e4c89aafe7106f2867afa3e84c5a3ccfec2ca3d62dfa0fe65071165b39f7793": {
-      "source": "guidelines/PMC13090833-Ringel-2025-ATA-DTC-guidelines-fulltext.html",
-      "locator": "section: What is the optimal operative approach for DTC?",
-      "firstSix": "RECOMMENDATION 15 A When resection is",
-      "sha256": "529ce62eb66ba3be40f8f61a498f0a29564d8db678cc74a67b4870d5f992de1b"
-    },
-    "study/98s/sentence/486625c86033b5f14118@486625c86033b5f14118a24e89b2d3010c5f686cc2c707236222ceff19533214": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "An initial dose of 200 to",
-      "sha256": "42af389dcd148334bf2e1113007fedd7215cc23d198c267e3eb96ea3d4cb10dd"
-    },
-    "study/98s/sentence/4d84c7119673aaf2ac00@4d84c7119673aaf2ac00c74fc038a2420c04f96a4df30797f1d23eda9983f579": {
-      "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
-      "locator": "section: What Is the Management of Mixed/Indefinite Forms of AIT?",
-      "firstSix": "The first one is to start",
-      "sha256": "24e8cf918a4b5bd7e4d78d6a4d708a66645656a054970f6db82522a5f8f1a005"
-    },
-    "study/98s/sentence/515ecc213bd5ec9aeaef@515ecc213bd5ec9aeaef435af2b8195025df82702af52c850d68fdd2692d03f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Since TSH has a trophic effect",
-      "sha256": "3ae4c60ae078089d4f65095f01613c9bf1106f981255fcc8685121648bd5e606"
-    },
-    "study/98s/sentence/817aaab1957c3a9f5569@817aaab1957c3a9f55697a103b5bbca91f0cbd2e99d67c365f8c5b95fa5e16bf": {
-      "source": "guidelines/NICE-NG145-2023-thyroid-disease-recommendations.html",
-      "locator": "section: 1.3.7",
-      "firstSix": "Consider starting levothyroxine at a dosage",
-      "sha256": "d0be912acd3a5f111ed3bf002aba18948bddc3e630188791d369691176e06d40"
-    },
-    "study/98s/sentence/944df2d2d3f261c480fe@944df2d2d3f261c480fe9cc0e0b39ca42dc048d9ed9a65dfec72ad2089e9fd07": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "due to competition from the nonlabeled",
-      "sha256": "bc1e3d8379d556e1ebd0e2fddbe11b09784ade96b85388e9e877543d81c4d2cd"
-    },
-    "study/98s/sentence/99a6a8b5c0fd01f0379e@99a6a8b5c0fd01f0379e76994b03b7c71660c9eb04da6113ba1267f07fe7c33b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1551",
-      "firstSix": "Current recommendations support treatment of older",
-      "sha256": "d533de450985bfc66fc9790ce41c4b6cca0f905854febc4515fec6c050ad10dd"
-    },
     "study/98s/sentence/9c3e81205837e6ec1852@9c3e81205837e6ec185256aea9df5505b94a6263329c17ee05cf729e13e124c2": {
       "source": "Hazzard 8e",
       "locator": "p. 1549",
       "firstSix": "Of the 19 signs examined the",
       "sha256": "c40e8f636675439eed3d7a1684afafe6d1b8599b072df3f46298fef8d42263b8"
-    },
-    "study/98s/sentence/a04285586400dc2d0cd9@a04285586400dc2d0cd942492579e327ae871d95b2b866891586d6fa6331f966": {
-      "source": "guidelines/PMC4637513-Biondi-2015-ETA-guidelines-endogenous-subclinical-hyperthyroidism-fulltext.html",
-      "locator": "section: Abstract",
-      "firstSix": "Treatment could be considered in patients",
-      "sha256": "c42475a9d1a589264fff51aa2a91c8fad864ad74a5d6b3ac9dcf187c81a33cdd"
-    },
-    "study/98s/sentence/ad9942af3bb641b0d036@ad9942af3bb641b0d0363750eaced9c6b1fdd668569819ae7d535ac2096bd6a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Benign nodules should be followed up",
-      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
-    },
-    "study/98s/sentence/d156863ea22048167ab7@d156863ea22048167ab7ff6f4852a5b491850f33ccc0fe399062cb0ce5613005": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "For patients with tumors of 1",
-      "sha256": "10df4c9a3a1bb4f86489d3a4be20126e518477d4ddd25812ad41450ca9d71541"
     },
     "study/99s/row/63a37d6108a09481f034@16f2d3c3404dcfa182e35b1d03440ed18666bf14636e8617a0fb591be4b3c78b": {
       "firstSix": "and 1 IADL impairment 3 or",
@@ -140791,126 +140713,6 @@
       "firstSix": "Since the C-cells do not contain",
       "sha256": "cfeacdf80a2ac362ff19fa4f0136d955e3c63161555b7325949559b99011a458"
     },
-    "study/98s/sentence/1f43da42df409ca5d4f6@1f43da42df409ca5d4f611097c1ee7e771e1f2aa9cac6ca7eccf7cc403ada680": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1547",
-      "firstSix": "The optimal iodide intake is 150",
-      "sha256": "c587afb09c0e41ba5d7374885fcb055fa66b4378f0703195ddbbf64673bce01d"
-    },
-    "study/98s/sentence/3d568a245bc3f7453293@3d568a245bc3f7453293b86666c0bf1c0fb4fa8c92d628ab5e2a46ef4222d7ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1547",
-      "firstSix": "Thyroidal uptake of iodine is tightly",
-      "sha256": "9b73ea7ab854ac3376dd2eb2d8c1b28e81f145b5252688375e2ba5a16ef471d8"
-    },
-    "study/98s/sentence/61114d3eb4e59feed048@61114d3eb4e59feed048d2bcac2fe96975c13b245ca4142db9344bce368b83f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Patients with the full constellation of",
-      "sha256": "224d600175dda95a7e85191d7dab6e6ee2214f8b9160a5f3506055e5b90d6282"
-    },
-    "study/98s/diagram/6d7e0165565f99c093fb@6fff791e54e08326e133911d61a11d21382e959827f607857cae4e7b33e60888": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "The first testing abnormality to manifest",
-      "sha256": "bdda21351ae9a5899aa249f0a992da49e78d3ec662fcada7dac470a3704829b4"
-    },
-    "study/98s/diagram/6d7e0165565f99c093fb@502744448c9b15a9e4e89d2326dfe9ffc3196d312544ef3a869c2f8af72d8e8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "In addition there is a decrease",
-      "sha256": "81bc8bff06951ce70bbe935f725c8bfd6ee8a1c57c266c4d7807c1d3b4d1eb3c"
-    },
-    "study/98s/diagram/6d7e0165565f99c093fb@956677d06566f3005b5665760f2513e1c3f88209a6824493e0c17421a5d16b50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Subsequent changes include a decrease in",
-      "sha256": "0c1070f1855d5b5e4493beba0572260e2b16fb54d8c54c83fb44f3790c44275a"
-    },
-    "study/98s/diagram/ca382b5e11ef67bc6fc9@ca382b5e11ef67bc6fc9ff84418526140266eb4c75359b30e268b590ea5952dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Patients taking high-dose corticosteroids or dopamine",
-      "sha256": "86b7aa1827af0e592bbe1a4b9ecbe9789963c3896d8dd461103168c16b74ba6a"
-    },
-    "study/98s/diagram/d093c463451a52f0494b@26bec4c3ab1a01d3fff43492ddd843e81afe1c3e924c7c20c9c874a1cfe96030": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Patients taking high-dose corticosteroids or dopamine",
-      "sha256": "86b7aa1827af0e592bbe1a4b9ecbe9789963c3896d8dd461103168c16b74ba6a"
-    },
-    "study/98s/diagram/d093c463451a52f0494b@853476349b3a65943b44a17d3f012cce95bdc4b12b656b393edf792d32195128": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "The pattern of low TSH and",
-      "sha256": "4347ff8ea1cad93f59d8945858ef4b1b1aa5e33c4652c8e897bd29824ef137cb"
-    },
-    "study/98s/diagram/8ce4ddb0f311020c9455@8ce4ddb0f311020c9455852903d97e28a1311cb38303182cfeb7630f5cc08e11": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Patients with the full constellation of",
-      "sha256": "224d600175dda95a7e85191d7dab6e6ee2214f8b9160a5f3506055e5b90d6282"
-    },
-    "study/98s/diagram/4898732231dadd7163d0@39795fd134ae6bb3cc4aef2b8d7eb58103f56e5615a95ec59d61db23aa994376": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Measurement of reverse T3 concentrations is",
-      "sha256": "4ed82576daa68e7e2154a9dfbfc9bd0bea04d41dff5465a67e4b51eebca3d1b3"
-    },
-    "study/98s/diagram/4898732231dadd7163d0@43a31b61e851199884966a78bf55b3c95ca3b94c18722e4aea7ca23780f740f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Thyroid hormone replacement with T4 or",
-      "sha256": "fe4d2157572e2c1766950997f565f2bcade10015b431b13697067cd391eec85a"
-    },
-    "study/98s/diagram/4898732231dadd7163d0@9712710320b517a78b941654d031fb87ce87fbbcd64495af400e5e280e2a7f45": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "During recovery from nonthyroidal illness TSH",
-      "sha256": "615052ff4529d60f492f648b44a1c9c4defe30ea8769f248d672eac944821a18"
-    },
-    "study/98s/diagram/4898732231dadd7163d0@291659aa637dd1b22802aee73bd9f1f6b9d36a6e292627e777421180dd6529f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "In this setting when the patient",
-      "sha256": "7f4acf0ef8aab5cf17a1d3925bb6b9051cea7605e317b7476ecb9746eb0eb02e"
-    },
-    "study/98s/sentence/b0d03aa7714a044920c1@b0d03aa7714a044920c138ea8b75f5d0356eb75bda236c9c33414dcf47e95398": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1550",
-      "firstSix": "If the autonomous nodule is the",
-      "sha256": "49688942af27ddcda21bb05ff425cf98dc09823f9db9ec04519317b02178101d"
-    },
-    "study/98s/sentence/09c1f75b2e7695845fb0@09c1f75b2e7695845fb06f4009eccfef74e1494a441e405fae5542652559ca6a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1550",
-      "firstSix": "The goal of radioactive iodine therapy",
-      "sha256": "da6f3d7a81285267447f6523bd4759ff374ad71171722546fc0e3c05a720c699"
-    },
-    "study/98s/sentence/35f4df1cee170b2ec5fd@35f4df1cee170b2ec5fd7b111ff200bf439496fb29cdd8c219915f8010600021": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1550",
-      "firstSix": "The advantage of radioactive iodine ablation",
-      "sha256": "a2d7fb1007baa8323bfc7014c1b3082d5a3f5a664c6fcf9d802eab178b18ba82"
-    },
-    "study/98s/sentence/8e7c1bb3c881cbb10a38@8e7c1bb3c881cbb10a38ae2cdc732a8468d98c8088587f9d1b26e2d822ed048f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1551",
-      "firstSix": "Of the 24 signs examined fatigue",
-      "sha256": "14aa4b2b6f3d232a180b0d033ad7158e452cc6c867d44525843cdc9b983e4548"
-    },
-    "study/98s/sentence/20394e1911ef1e6d46d8@20394e1911ef1e6d46d8e75133309ca0f8bfcf08f905278a59a83ee1ca4a682c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1551",
-      "firstSix": "Disorientation 9 0",
-      "sha256": "f88dce78b2281c8fa8cd25e01b68210d423af65afba78594061b5f835cbbd4da"
-    },
-    "study/98s/sentence/6c2c70647854b4bdab86@6c2c70647854b4bdab86434722a05c926b1fda8ba850da1a448843dec83a3179": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1552",
-      "firstSix": "The usual full replacement dose in",
-      "sha256": "060f94ca643b91d9f8ca2be0d5b2965f08b980b64df8d649057f02d4f3f12f30"
-    },
     "study/98s/sentence/142fdf5e378dccb696a7@142fdf5e378dccb696a722224cffa6a02cbca61e070afcf0dfc482b9f9562ccf": {
       "source": "Hazzard 8e",
       "locator": "p. 1552",
@@ -140922,48 +140724,6 @@
       "locator": "p. 1552",
       "firstSix": "The pace of progression of thyroid",
       "sha256": "5819200a9ca3a2e5c5c39b95a53a6b8e7f1f41e24aba6318c894cf977b823422"
-    },
-    "study/98s/sentence/9bde79baa3ec2b12e823@9bde79baa3ec2b12e82305453115d8e94500bbb8d346296d417279062bfda14d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1552",
-      "firstSix": "It is characterized by profound slowing",
-      "sha256": "19889ed8c10670945f10893313eedc9a8b8e97e48c9d9dfeffeab9f6a7a0fe0b"
-    },
-    "study/98s/diagram/21c80fbf16f68016705b@21c80fbf16f68016705b6750d4139e6627a50280295ec5596126efcda1165906": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "Hydrocortisone may be stopped if the",
-      "sha256": "f11cd7e1e0501010db0fd98e527201fe30b1abfe57305c14fd6fc3512f04ed39"
-    },
-    "study/98s/diagram/e383f73350a6d75857c3@d9f33505166e9022ab210dc284fdcb7647ee56fecc1086696aeedf003f3c87a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "Hydrocortisone may be stopped if the",
-      "sha256": "f11cd7e1e0501010db0fd98e527201fe30b1abfe57305c14fd6fc3512f04ed39"
-    },
-    "study/98s/diagram/e383f73350a6d75857c3@09eaaa05b6a8749074bd39f9c63b313e94cd656bd415e1d3e56769473c6f9772": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "An initial dose of 200 to",
-      "sha256": "42af389dcd148334bf2e1113007fedd7215cc23d198c267e3eb96ea3d4cb10dd"
-    },
-    "study/98s/diagram/78a2380cede19c161538@78a2380cede19c16153837ba790e6bb30a35eba4cb24bb4018a5c6a28dba0a0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "Serum should be obtained for cortisol",
-      "sha256": "997286b506ae97d20296f6b583df86ca6e23883f7b95531bf893572c4d7bf978"
-    },
-    "study/98s/diagram/1c67d46d805843982e80@87a2db2770e9a8d6fd809d2c8bc67ad96de1abb1a400ccce93e50bbd6a38fde7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1555",
-      "firstSix": "Patients who have a low TSH",
-      "sha256": "0b8b239fb00c8e2e6eb256dd3525bcf37fbd7ce3726720d6c366371a2cf9d615"
-    },
-    "study/98s/diagram/1c67d46d805843982e80@c6b91c3d79c8bd6564c407f5ade02d23cf5850516f8db00253686f7b6a4cb2bc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1555",
-      "firstSix": "Patients who have a low TSH",
-      "sha256": "0b8b239fb00c8e2e6eb256dd3525bcf37fbd7ce3726720d6c366371a2cf9d615"
     },
     "study/75s/sentence/1b814c08ccaa4709ae4f@1b814c08ccaa4709ae4f02d84347e421873420c5c28233778ef2db6d96934932": {
       "source": "Hazzard 8e",
@@ -148622,36 +148382,6 @@
       "firstSix": "Providers should also be aware that",
       "sha256": "6ca13f49945dcdca510742c39cb10128fdffe86d1040f2cbb225ec35da709b09"
     },
-    "study/98s/diagram/3e59f8675c4347470a71@8049e8b19441606b8949a11094e6444be6834c20a69f9764170d3a3b89e308eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1555",
-      "firstSix": "All other patients meeting the criteria",
-      "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3"
-    },
-    "study/98s/diagram/3e59f8675c4347470a71@6396ccd5aa073d3597e38d3baf17d761fd6251a039b9f92f7553140f1265105b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "However because false negatives do occur",
-      "sha256": "39b3282b135e41099db190623ceb0392c40d43bd6668cfecaddf6905e4ffba3b"
-    },
-    "study/98s/diagram/3e59f8675c4347470a71@d470a61d8764973e4ce2855dfe5f501a33e400c6c158f9a7197bd813b1726f4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Benign nodules should be followed up",
-      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
-    },
-    "study/98s/diagram/3e59f8675c4347470a71@3583d801f85f5389b58d1956dc8bc425284cb6d192bd6052c1d3240ac8a50eea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Any nodule that has undergone FNA",
-      "sha256": "d5403827f1533f8aab9f77b5fc851f967ed570030cab34cf4ac70f1c6afa1cb2"
-    },
-    "study/98s/diagram/3e59f8675c4347470a71@9bb6ca96decaac8be97c6357b17d309275f4c5bc4bb3650caa228608f6b65693": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Even if FNA confirms benign nodular",
-      "sha256": "8b3c4aaf5e5e28c420e5830884893675df1261ab9c6dc3c9481e49ad19cae5fa"
-    },
     "study/102s/diagram/74e6b091a77fc646cbd4@0414e4dbb2caf8f43c3a106cb7181479171e118576544ca1100212e0dc219022": {
       "source": "Hazzard 8e",
       "locator": "p. 1639",
@@ -148849,24 +148579,6 @@
       "locator": "p. 1377",
       "firstSix": "If ineffective bisacodyl suppositories in PEG",
       "sha256": "b1e878efdda46dc6fe6c0ca758843ad8d6ebcea853cf3f3b3f5d6254f867e7a9"
-    },
-    "study/98s/row/086628efe35642c2a1e4@d410d7c42998e4fa899548a1821f91ac45f5697998cebe4bcf67940c9883daa0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1555",
-      "firstSix": "Nodules 1 cm Suspicious for malignancy",
-      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
-    },
-    "study/98s/row/086628efe35642c2a1e4@a78fd854f623b535bce72240a48c36e604065e0b23236d3b934a4e110a91c1e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1555",
-      "firstSix": "Nodules 1 cm Suspicious for malignancy",
-      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
-    },
-    "study/98s/row/086628efe35642c2a1e4@51ebfea092f045d41c1a2aa0f54c910926100b0f5e6a8ea49fcfab7b512225a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1555",
-      "firstSix": "Nodules 1 cm Suspicious for malignancy",
-      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
     },
     "study/104s/sentence/5700ca4c545f3c09c459@5700ca4c545f3c09c45998754eb12bacf3a01f16192dc59d29054fa998e5d8fc": {
       "source": "Hazzard 8e",
@@ -153784,72 +153496,6 @@
       "sha256": "19f3fa83e71a2d0939e59ffd4e3ed212ae9810616ef77d88c1d90f16b3d61527"
     },
     "study/98s/sentence/2dbe2aceb76c68cecb8b@2dbe2aceb76c68cecb8b19b16a7274c82667c19e0f9a96ee3a9ebbbcf29b6f1f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1550",
-      "firstSix": "T3 toxicosis may occur with normal",
-      "sha256": "bbeb5b97cf3c1382f294a687a31988d21789f4acc22bdff6d5432e48e566d3f6"
-    },
-    "study/98s/sentence/8df947a360bc558b23ec@8df947a360bc558b23ecba1ba3988f8a97bcf5a60b6d51cc5831c0d2f0dba946": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1550",
-      "firstSix": "T3 toxicosis may occur with normal",
-      "sha256": "bbeb5b97cf3c1382f294a687a31988d21789f4acc22bdff6d5432e48e566d3f6"
-    },
-    "study/98s/sentence/ed6f9779abd806a9e3b4@ed6f9779abd806a9e3b41170f1a41aee189d233c9f95c6ff2d651ae7eb69fa78": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "Screening Because the adverse effects of",
-      "sha256": "74a2c1e189e8fb7ae103014ffa3856f8cb0174230723fae579b9dfb88eb76404"
-    },
-    "study/98s/sentence/2b60dbb0181f9b7a3969@2b60dbb0181f9b7a396934d424badb82d6127474428133005260201d6be4761d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Clinical Suspicion of Thyroid Dysfunction Normal",
-      "sha256": "19f3fa83e71a2d0939e59ffd4e3ed212ae9810616ef77d88c1d90f16b3d61527"
-    },
-    "study/98s/sentence/b602f6887c64f20e1676@b602f6887c64f20e16765d62dd1d21f126eca202014abd203facf00a050f5b5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Clinical Suspicion of Thyroid Dysfunction Normal",
-      "sha256": "19f3fa83e71a2d0939e59ffd4e3ed212ae9810616ef77d88c1d90f16b3d61527"
-    },
-    "study/98s/sentence/40571d12456add96a6b3@40571d12456add96a6b3456fe210d611ffb0628dd461e13151e3ce5cab7d9c44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "Subclinical hypothyroidism Subclinical hypothyroidism is defined",
-      "sha256": "22a53ad63c9bf31ec752da78359a23d1e83423b1b65072f71234ba052a53fff7"
-    },
-    "study/98s/sentence/61a1c6b76c1509f6770c@61a1c6b76c1509f6770c553111d7ec63483cebfaf49ee10d261cd2747aeefeef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1549",
-      "firstSix": "Hyperthyroidism Overt hyperthyroidism is defined as",
-      "sha256": "878a1c9602b650651bf7db0392246c0cd967f061c7dbb677d2cd7a03e0b8bdda"
-    },
-    "study/98s/sentence/bbce04cc871a69ca792b@bbce04cc871a69ca792b7f802d72cceaf57dd62dc5da3c6e353b7ecc941a42e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1551",
-      "firstSix": "Subclinical Hyperthyroidism Subclinical hyperthyroidism is defined",
-      "sha256": "74e1d95760c50a781fb3e4df40a9967b9b45fa418df71068a8cb372fe63d7d06"
-    },
-    "study/98s/sentence/24d955c0ac3234226cdb@24d955c0ac3234226cdb6122606e41a724ee585e12216f6ba2073b5bb921e49b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "These unfortunate historical terms frequently cause",
-      "sha256": "4ad7441180124e66413bac521d9d55bd54044ef2c19e0639ad85b913fe91e51e"
-    },
-    "study/98s/sentence/1dc3ff83dd256762164e@1dc3ff83dd256762164ee4732232809fafc24c2495ba79e0ce0eeb12ca8e1f96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "A low TSH is consistent with",
-      "sha256": "3c8d66ab50f3b050a9a8a4f5a7bcea0e6cd2aad05a99ca50499f00ae35068616"
-    },
-    "study/98s/sentence/088553b4e6e54dd05d70@088553b4e6e54dd05d70f709b1b6a1757287aabcc60b8df233c5adae5964fb8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "A low TSH is consistent with",
-      "sha256": "3c8d66ab50f3b050a9a8a4f5a7bcea0e6cd2aad05a99ca50499f00ae35068616"
-    },
-    "study/98s/sentence/93e4fc7b9f8b1c291dfd@93e4fc7b9f8b1c291dfd78e2ba4356be95f583b8a58540cabc46e231a3d247b4": {
       "source": "Hazzard 8e",
       "locator": "p. 1550",
       "firstSix": "T3 toxicosis may occur with normal",
@@ -373540,12 +373186,6 @@
       "firstSix": "Platelet clumping visible on the smear",
       "sha256": "1e0650197a8b48f6ce5e58dc2d1a162984b34225ba4f0faeefd1ac6c8354c328"
     },
-    "study/98s/sentence/759561ed07007ee1351d@759561ed07007ee1351d55622180bdcba59a8f8f698b8f3ad79a5bdad60eb3b7": {
-      "source": "Harrison 22e",
-      "locator": "p. 3040",
-      "firstSix": "Near-total thyroid ectomy rapidly decreases thyroid",
-      "sha256": "7c59dda4d767017f58e3f8c6a3778d1a56c95fefb63d49e8d236bb2fbe27de83"
-    },
     "study/99s/sentence/4901286284f2b4c786ea@4901286284f2b4c786ea42bed9ae2eb33c0b0905547116b663aef2e26b50d08a": {
       "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
       "locator": "section: Insulin",
@@ -374259,12 +373899,6 @@
       "locator": "p. 886",
       "firstSix": "The earliest manifestation of this tubular",
       "sha256": "ccfc4a638343243c4ed4d1f8d8d8c913544f20810cec5a07caf076f619c2f05b"
-    },
-    "study/98s/sentence/0dcff2869449f3f3a04e@0dcff2869449f3f3a04eafdd55ab0c66a4f0104604e40abe35020c57c7aa4f30": {
-      "source": "Harrison 22e",
-      "locator": "p. 3039",
-      "firstSix": "Severe thyrotoxic symptoms can be managed",
-      "sha256": "e89833add0a34b05b141bf27d718eb3aa3f6498fd0ca0f98f94ac87616aed829"
     },
     "study/H15s/sentence/5fccb9cc0efd81ef1063@5fccb9cc0efd81ef1063f9dbdc3a9f1051f96442a0d668aaf02e65206a4d2220": {
       "source": "Harrison 22e",
@@ -406819,24 +406453,6 @@
           "sha256": "92ff4aeba69a7f55ff8eca4783a3af3f0eb855774a2730ae256175337a3810a4"
         }
       ]
-    },
-    "study/98s/sentence/2a4a35b7df5a0cbb1d7d@2a4a35b7df5a0cbb1d7d375d1ad45d08675fe163a28756b4e000e80ba4d54885": {
-      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
-      "locator": "section: Introduction",
-      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
-      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
-    },
-    "study/98s/sentence/42a6393134ab9fabe934@42a6393134ab9fabe9341998ff137c811bed9aef75f2fe3611d97fec3c41b554": {
-      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
-      "locator": "section: Introduction",
-      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
-      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
-    },
-    "study/98s/sentence/d0313fdab042443a29b5@d0313fdab042443a29b52e3a2d745d322294626af0d2b0f0c3b2c94e24f9d336": {
-      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
-      "locator": "section: Introduction",
-      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
-      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
     },
     "study/articles/sentence/68c9167a07f59bdf992b@68c9167a07f59bdf992b3c8f491512bc44de1da145d7ed04d43bbca379c7a645": {
       "source": "required-reading/articles/1_AGS-Beers-2023.pdf",
@@ -464139,6 +463755,2540 @@
           "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
         }
       ]
+    },
+    "study/98s/row/83c27f4ccebf8c3c08f3@1ce3ced018ff449c661fa2f9f912150982232053d9026a7e4b262baec29948c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Independently of age a TSH concentration",
+      "sha256": "4f1c846796b385d0f8b4817ecfeaa6cc0774c8c36648ca41e07235f90cd32584"
+    },
+    "study/98s/row/983d9e6717ce145175b3@508b81c8245ce3f0aff7dca5070530eebd1c4da6a3cd40115b6c5de53b6260d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "Initial thyrotropin level 15 mU/L repeat",
+      "sha256": "c28f471998dd0e2550487c52b7ec7ec1fe3d8f7305faf28d2e488b4d45717e1d"
+    },
+    "study/98s/row/d787f033b8b8cceb20da@882c256227af6701ff72fb30ba8c3016115d3343e08c99b4eb7ba302a9bcac6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Per Figure 98-4 levothyroxine therapy at",
+      "sha256": "77d1e167538c4aa37bf810344c1e8d2ed9b9c400195c697d7beb995ebb0921b3"
+    },
+    "study/98s/sentence/1cd9e9f77a5037ef0366@1cd9e9f77a5037ef0366cfc1d9b661cb7ff95522a86e996a848c9e14faa69e86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "β-Blocking drugs are useful in the",
+      "sha256": "3a81fad1389508037fd57d88372fec46123ae841cb66cf3c944f121f9ce37904"
+    },
+    "study/98s/sentence/648c21c0bd7bd0ee64f5@648c21c0bd7bd0ee64f5e6e9ca29dd454b64dc0296084769581d8045494fc956": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Patients who have a low TSH",
+      "sha256": "0b8b239fb00c8e2e6eb256dd3525bcf37fbd7ce3726720d6c366371a2cf9d615"
+    },
+    "study/98s/sentence/a12b846d713a5aed3991@a12b846d713a5aed3991d034909efb530765e536812dc807fbe96b9b882792b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Nodular goiters may grow to the",
+      "sha256": "70dc4032d3317490083f97b2295e54ba3b8b7fd693715ab084b8664d707b2fc7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "These goiters often have a substernal",
+          "sha256": "0b05302ed100182fd118c4e62d5c61fc65ae3b6ae57a34d16150e7ed16deb2df"
+        }
+      ]
+    },
+    "study/98s/sentence/258781a153162dca881e@258781a153162dca881efb88672295d6af346aac8bba3a1b3eedb644de7641b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nonpalpable nodules discovered incidentally have the",
+      "sha256": "d51e476369c8f71715181466b8664998ee0fa4c1a82b049d571374ea147e8a1e"
+    },
+    "study/98s/sentence/e9811bad340a84c5c5bf@e9811bad340a84c5c5bf6aeb39bd3e90727858a41934d1d78404b7684ba4009b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "When a normal thyroid is exposed",
+      "sha256": "f072beddd1c559dded46daa5ddb8506abb694e305781463b1f8cda056e0f7765"
+    },
+    "study/98s/sentence/2c5c80c9fe4903bd780d@2c5c80c9fe4903bd780ddf00486e8a3bbb61b6841535bf9af5d68a76dc29d373": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Nonthyroidal Illness Syndrome In the setting",
+      "sha256": "d117edd94536eb868bca59a37aae8fd8413c5d0de2b479b31fccef22e9c6a1d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "Alternative names are low T3 syndrome",
+          "sha256": "5aa97629b54aefe7b3e47f425c5eb69c78379767958c89d69f4e91817eee97c9"
+        }
+      ]
+    },
+    "study/98s/row/366e9223a9e2e6d2ccc0@4e38366d78a89b884583b4740444b848fc49de8636fe7cf19f9248f2cdec155e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "Nodules with either atypia of undetermined",
+          "sha256": "ce2e213bcae29df99211fd3234f15b9ffa6e02d6611e86603f350bad7b463b57"
+        }
+      ]
+    },
+    "study/98s/row/35594e3d63bf1d5064d3@35594e3d63bf1d5064d3ee07939f5eedd1e90a193be7aef5b06d1808536b5fa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+    },
+    "study/98s/sentence/df863aa452c2e31abb4a@df863aa452c2e31abb4abc2a8a3ea1b1cb3e3186e79ffa687b417b82780840b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3036",
+      "firstSix": "It is essential that antithyroid drugs",
+      "sha256": "e9fb789f427a308c2d6655ba816138dbde4b724d24c17d51debc9457370d5c3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Radioactive iodine is the preferred therapeutic",
+          "sha256": "346f448843679e562d0264281d633d30e207b6b14710385e99aab984cdfeedbc"
+        }
+      ]
+    },
+    "study/98s/sentence/39d7f6ef005d0b48e463@39d7f6ef005d0b48e463da6251d22c365029dc5effc9efbc5a00045817fb9e0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Since TSH has a trophic effect",
+      "sha256": "3ae4c60ae078089d4f65095f01613c9bf1106f981255fcc8685121648bd5e606",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "In low-risk patients maintaining a TSH",
+          "sha256": "bf1383ac43e5e73c8ebd0dc9df57cdbeb406e12cb59161a8591e9d2b5cb021dc"
+        }
+      ]
+    },
+    "study/98s/sentence/3626bce0eb1527765e64@3626bce0eb1527765e649146330211b674695e50a1edf2f4226f626a2b05e65a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Any nodule that has undergone FNA",
+      "sha256": "d5403827f1533f8aab9f77b5fc851f967ed570030cab34cf4ac70f1c6afa1cb2"
+    },
+    "study/98s/sentence/9e92cf257407df0b889b@9e92cf257407df0b889bf9b205fc8970fb83a278a662300f5a311eb7efd17d8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "The advantage of radioactive iodine ablation",
+      "sha256": "a2d7fb1007baa8323bfc7014c1b3082d5a3f5a664c6fcf9d802eab178b18ba82"
+    },
+    "study/98s/row/d787f033b8b8cceb20da@3c3803de580eaca76ba1a50df747fc36e45afbca8b27e892446e7c9b19b97603": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Per Figure 98-4 levothyroxine therapy at",
+      "sha256": "77d1e167538c4aa37bf810344c1e8d2ed9b9c400195c697d7beb995ebb0921b3"
+    },
+    "study/98s/sentence/3bc0cbd2c469af87f72f@3bc0cbd2c469af87f72f77f3f2a6b9ed658f6c77a1f748f481576fc7f3c85001": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "The most serious side effect is",
+      "sha256": "3ae4690bf4e0cf9fd538df4000865ff3f983aa5b4ad8f85942917a2367684c68"
+    },
+    "study/98s/sentence/b273e468598713282815@b273e4685987132828151a7fc23fa55a3b3cb4c7a8aea4c2f7ed462dc8e86ed7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "due to competition from the nonlabeled",
+      "sha256": "bc1e3d8379d556e1ebd0e2fddbe11b09784ade96b85388e9e877543d81c4d2cd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3040",
+          "firstSix": "Thyroid scintiscans are difficult to interpret",
+          "sha256": "922e7557f287e579bce6d8fc1e0ae46e9edfbed77a291b3913df32896d661e02"
+        },
+        {
+          "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+          "locator": "section: What Is the Role of Thyroidectomy or RAI Treatment in the Management of AIT?",
+          "firstSix": "In principle RAI therapy is not",
+          "sha256": "aaa116e3cfc3c7bf99588a3d8941bd1f9558698416e15ed53787a3d9f31d27f7"
+        }
+      ]
+    },
+    "study/98s/sentence/1d7bf6200f355971943c@1d7bf6200f355971943c6aaf40a090e7dc9292969d793a204ab96a14c83e6d8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1545",
+      "firstSix": "Aside from a slight increase in",
+      "sha256": "012ea27284592c8ff649dc2b619a9593d179630aab7276e5493153af9aeb1e67",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "High doses of corticosteroids and dopamine",
+          "sha256": "6640323f9b8af2a69c89293c0bb3f08eb9405e89b1c9b5822ef9e6d37a64a551"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "Subsequent changes include a decrease in",
+          "sha256": "0c1070f1855d5b5e4493beba0572260e2b16fb54d8c54c83fb44f3790c44275a"
+        }
+      ]
+    },
+    "study/98s/sentence/cdb93107638318e025b1@cdb93107638318e025b19983f79d8dc71c19670a5f0380c0e0b12cc1fdde43e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "TSH testing usually occurs 6 weeks",
+      "sha256": "73bd08cf8965b88d38f6630a612d551229f0bda402431f8d8bb87e315b03b61b"
+    },
+    "study/98s/row/ad136a0f4e0f17487a0d@3f2f0d35109ae36f5ad19ce6ab9364768dfde6bb511929a347d4bc89995d0c5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Anaplastic thyroid carcinoma is an undifferentiated",
+      "sha256": "68537e6da8a7d4b5cd5e410770ac3b02f0c572db1b732923dd5adcb920980a5c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "Thyroidectomy radiotherapy and chemotherapy have limited",
+          "sha256": "d474be99022c9cfb8f17f63ac5112253dcd2b5faaba76bb12d3a692b61b50026"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "It has the worst prognosis of",
+          "sha256": "8ff91cf89655540a4e659221427a799c648d21f1612fcec5ddf89312bef3b465"
+        }
+      ]
+    },
+    "study/98s/row/a00f2c7a5fb38615bec4@a00f2c7a5fb38615bec475c9b908ea5e4aca657ddc07204ddf827e49497da173": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Anorexia 32 4",
+      "sha256": "df808a371deb3de3d462a6efc33b44d177c6689588370b7c38829e1d03a050d9"
+    },
+    "study/98s/sentence/7ec3e4b36ef3068831d8@7ec3e4b36ef3068831d8a463437ca440ced05fcdc277df3d6beaf7a78be373ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1545",
+      "firstSix": "Aside from a slight increase in",
+      "sha256": "012ea27284592c8ff649dc2b619a9593d179630aab7276e5493153af9aeb1e67"
+    },
+    "study/98s/row/e863d06847fe0d90fb4a@e863d06847fe0d90fb4adada6d875e34c85813cdf2a4fc258e9033ecd9728d0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Apathy 41 25",
+      "sha256": "f6c750b2d87d1a442066b66515c7f3d56403806667df04b1dee6f280f6e018c4"
+    },
+    "study/98s/sentence/f6e5d0db120ad2724185@f6e5d0db120ad2724185a75fbf7eddbcbd6ee88060308f746213709ad5487f9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Evaluation of Thyroid Nodules In autopsy",
+      "sha256": "dc775642c711e6019066df738a18007b7853a6b6d4f9701553339211b04092e4"
+    },
+    "study/98s/sentence/c4f2c74815635376f208@c4f2c74815635376f20823cfd0c9a5841da44adeae05f4a9842f9f19c2cf5ae6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Metabolism of all medications is diminished",
+      "sha256": "799966e49a0949b77e781f428f3931298629081122207fcfd1bae4f07f127cb7"
+    },
+    "study/98s/sentence/74acad046b4084f7cf00@74acad046b4084f7cf0058a2cc31c6be0b93ad1ecc2943fe9a2c882681f3995a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Older patients may benefit from pretreatment",
+      "sha256": "b443283aa129bf13eacbbe11dc04c6fff722f878a110c9012f3850826047defa"
+    },
+    "study/98s/row/d787f033b8b8cceb20da@e789948ec23f8d63adcf1b05740e5cdd5be74907ca06ef192616275ecb0278d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "There are no adverse consequences to",
+      "sha256": "1baf8b0212a49b41a7eac0ce12c255c06541e59db11e3305a87fb508c0e1b38c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1553",
+          "firstSix": "As the rate of progression to",
+          "sha256": "85d10ccf428d40fdfb9de3b19fb622a47e9246a967c8db8ee173f8da97d95e00"
+        }
+      ]
+    },
+    "study/98s/sentence/0653caf9ed6f1732890f@0653caf9ed6f1732890f1ea2195a49bd85f3d7c5b812495012f55f1ca02abfc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "of thyroid cancer biology suggests that",
+      "sha256": "26e6f66b6d4f58da9130d6d2e2adbc81f665f227987ebc74776970be6eb7a848"
+    },
+    "study/98s/row/42f492c5c871673674b5@42f492c5c871673674b5d4f6cf6236e05982392c8b3b33ce29ec69fd37c788d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules determined to be benign should",
+      "sha256": "44f1512c3e5841ecd029f07fb806e817b8c9d18f7dd14c9c0496df8a2a9ea0c2"
+    },
+    "study/98s/sentence/b1bd9a230797e769ec83@b1bd9a230797e769ec8363a1a0810be86ea63d6f7f38685de174381774d5f568": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Cardiac effects of high levothyroxine doses",
+      "sha256": "d3ecf597de2597527a8d01d0378511b6c74ce6a2a24f270325c7e354a788a157"
+    },
+    "study/98s/sentence/825486193e58d2295e74@825486193e58d2295e746109d2df57859e86c5212231de76aaf5d27be6127b4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "The main consideration is detecting the",
+      "sha256": "9dc5de406fde75a6cb514a3194d90f0dc7e86fc0624d0fd6cb160c0f667430e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "Men have a higher risk of",
+          "sha256": "e59060cc3268d41e93fe77ccff04c6d1610cf5f241cf81f835415bf8d6701c15"
+        }
+      ]
+    },
+    "study/98s/row/37683d8eda31c0cd43ed@37683d8eda31c0cd43ede027f63bd787006de7751268c9307b24d6bcc2ac7820": {
+      "source": "Harrison 22e",
+      "locator": "p. 3040",
+      "firstSix": "Thyroid hormone synthesis becomes excessive as",
+      "sha256": "577d7ab0840c09eae8df570db2754dc14a52850278300b75b4d5feec72a9d525",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1547",
+          "firstSix": "Occasionally a destructive thyroiditis may occur",
+          "sha256": "5bad5a7b67aa0112bb71b8e22ba9a813a3de65c7c8c6eaf0242b5564b12ee506"
+        }
+      ]
+    },
+    "study/98s/sentence/4a68c923d593b0ff10dc@4a68c923d593b0ff10dc694ffb960264fee4baefe6e710d8d70adc48b6a1dccd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "The pattern of low TSH and",
+      "sha256": "4347ff8ea1cad93f59d8945858ef4b1b1aa5e33c4652c8e897bd29824ef137cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "Central hypothyroidism is a rare cause",
+          "sha256": "ba2f6054ddca70140dd578aec4ae9ac709ad4f9bb5f881a72b5bcb990bfdd0ca"
+        }
+      ]
+    },
+    "study/98s/sentence/3d4c7f7a0fec5b785219@3d4c7f7a0fec5b785219d5b14bb6de95af4c5df60550210a90fcf05d25b9bb81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Tyrosine kinase inhibitors and checkpoint inhibitor",
+      "sha256": "fa941a759403a41735ff06ce683a8dd5789fae0cd641da7d7f0fee1ff0752b90",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3039",
+          "firstSix": "E DRUG-INDUCED THYROIDITIS Patients receiving cytokines",
+          "sha256": "de54fc9c15484265570200dd975d2d42e2e8d1128f5a53557f440a7d51bd2439"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1549",
+          "firstSix": "Less commonly leakage of thyroid hormone",
+          "sha256": "fccab160a0a7d4962aba7df4fefb6a034e274f32ee82d09141f59a5f92ae172d"
+        }
+      ]
+    },
+    "study/98s/sentence/36ad5bf0142cc39f53c5@36ad5bf0142cc39f53c5d8fd3e68854df60759e3d5e71803dbead9cd4c4629b4": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Myxedema Coma",
+      "firstSix": "A loading dose of 200 400",
+      "sha256": "914aa04af1572f4fe572d6fca98e55ee4240f30e70005fa25472290d7344ba53"
+    },
+    "study/98s/sentence/f062bd3b4655e27b337d@f062bd3b4655e27b337db2f9bf52b222c71b71944ef8230d7aa19f91622461a7": {
+      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
+      "locator": "section: Introduction",
+      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
+      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031",
+      "also": [
+        {
+          "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
+          "locator": "section: First examination",
+          "firstSix": "Category Ultrasound featuresa Estimated malignancy risk",
+          "sha256": "24540a03afb15a278c37b2617d713393fb683c74c0432b4ea2f771fcc27732f2"
+        }
+      ]
+    },
+    "study/98s/sentence/0ca882af980cafa2fe84@0ca882af980cafa2fe84c955225092cf4f5edf7a3d086fc5bb7e558e4f66dfc1": {
+      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
+      "locator": "section: Introduction",
+      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
+      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031",
+      "also": [
+        {
+          "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
+          "locator": "section: First examination",
+          "firstSix": "Category Ultrasound featuresa Estimated malignancy risk",
+          "sha256": "24540a03afb15a278c37b2617d713393fb683c74c0432b4ea2f771fcc27732f2"
+        }
+      ]
+    },
+    "study/98s/row/e1b897443a06253de493@e1b897443a06253de4935a553def0dd291d072c6e4079b456a913362bb774b0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Confusion 16 0",
+      "sha256": "7813e694c8c0a8b71a03a10075fe4a2b7f1ce9fcfd851a610e4ae63960f490c2"
+    },
+    "study/98s/sentence/a9ea46f4548e49d6ef0d@a9ea46f4548e49d6ef0db9136442472c1dcf6eaa9d4131a466b9c9871a130cbc": {
+      "source": "guidelines/NICE-NG145-2023-thyroid-disease-recommendations.html",
+      "locator": "section: 1.5.1",
+      "firstSix": "Consider measuring TPOAbs for adults with",
+      "sha256": "6171cefa07e2ee629ad9a0440bebdd213dd1ba4a74f543dcc3e07381374bb2e4",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG145-2023-thyroid-disease-recommendations.html",
+          "locator": "section: 1.5.2",
+          "firstSix": "When discussing whether or not to",
+          "sha256": "11712caeaefb88365e079f39ba1558cbe77690a0e0819c877692a52db1ca2e50"
+        }
+      ]
+    },
+    "study/98s/row/d544a85d880b742f4fd0@d544a85d880b742f4fd051f2fe9550530e0f635987cfa0def83745484cd184c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Constipation 15 0",
+      "sha256": "0c34744337d96a9bb6c9af6c00b8c8e8dad60d13730b44282b6d50bd239ad6bd"
+    },
+    "study/98s/sentence/65346bd6f37d0ed69fbc@65346bd6f37d0ed69fbc8eb8d68b157bb192ae6e8eb2fcd9f1ef638ab5ffc554": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Current recommendations support treatment of older",
+      "sha256": "d533de450985bfc66fc9790ce41c4b6cca0f905854febc4515fec6c050ad10dd"
+    },
+    "study/98s/sentence/555748a3c68ae208ec3c@555748a3c68ae208ec3c40108a340acd8727e94c0cdff58d199727f232fd02cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "In addition to size in three",
+      "sha256": "79362d7aed539e1cafd68d64cecd264ce06e10fb4ea68dd362d42cf286882baa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "The presence and characteristics of lymph",
+          "sha256": "8788e994daa3560dc4133bb221f2e3283c067543d0acbbbf09f7d881690940ef"
+        }
+      ]
+    },
+    "study/98s/row/21af8e86b2a1cc2233cf@21af8e86b2a1cc2233cf5adb4539b03356602263a2d611f6d7062808afd68eee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Diarrhea 18 43",
+      "sha256": "b242cf577443f0358a760f61cc6fd0d42aac70e0a47d5f1bcf7e62ef3fee2444"
+    },
+    "study/98s/sentence/31bf7170da7a6d39764e@31bf7170da7a6d39764eaa443dcd6687754fd7565f75e683466d1f3197665217": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "T3 or dessicated thyroid hormones should",
+      "sha256": "7930bb08278e41866169fa54078c2574c5750b5120d00233213c21061fb48af3"
+    },
+    "study/98s/sentence/df85c85e7a6e6c336fbb@df85c85e7a6e6c336fbb83e9e949a8d95d3ac28cbf9f3ca2c46231367d36a04f": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Discussion of the clinical literature",
+      "firstSix": "Therapy can and should be instituted",
+      "sha256": "f2f68458f8d023859cc009944d229805df4f65c07e8e018ccb9f0d7e1635469f"
+    },
+    "study/98s/row/e8f7d397caa557f8e7a4@e8f7d397caa557f8e7a4334868916355bd37b5807dd194686afd69a4f6239dcf": {
+      "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Common features of the two main",
+      "sha256": "9c4c75c7d510d5b428f6252169bd87fb6d4bc91c9e5b20cbeae9f7a097bb2769",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3040",
+          "firstSix": "Color-flow Doppler ultrasonography shows increased vascularity",
+          "sha256": "e3ff31a2184e96f22944ac129be08366b0f93193405748e4766fe0e8632177ea"
+        }
+      ]
+    },
+    "study/98s/sentence/479abc00298667e48257@479abc00298667e482578069893b90e291a916020b265457b4d01a3d1b075df2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Serum should be obtained for cortisol",
+      "sha256": "997286b506ae97d20296f6b583df86ca6e23883f7b95531bf893572c4d7bf978",
+      "also": [
+        {
+          "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+          "locator": "section: Myxedema Coma",
+          "firstSix": "Recommendation Empiric glucocorticoid coverage should be",
+          "sha256": "abb8520b45f9c4702c6217c0a0b60d01cb8de9841fa81b137697551fcdbae50e"
+        }
+      ]
+    },
+    "study/98s/sentence/dbd5f0610629e38356b0@dbd5f0610629e38356b05bc67b143931f46f17418acba4661b4eb5ec08be222f": {
+      "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+      "locator": "section: Is AIT Always an Emergency Situation?",
+      "firstSix": "We recommend that total thyroidectomy be",
+      "sha256": "75859f7cd77248d1cf196dd92a8de4d8919341dc933c961a39ec6c984f56b871",
+      "also": [
+        {
+          "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+          "locator": "section: Table 2.",
+          "firstSix": "Common features of the two main",
+          "sha256": "9c4c75c7d510d5b428f6252169bd87fb6d4bc91c9e5b20cbeae9f7a097bb2769"
+        }
+      ]
+    },
+    "study/98s/sentence/4ba011adda6e50bbc682@4ba011adda6e50bbc68235b0dbb3f46e208a4d2ccd52ab643687daa04c44c146": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Any palpable thyroid abnormality or one",
+      "sha256": "97b383fed4b3305ae44f76d0d2cbb6cb9f3544ba3d4fc7c4676c36e0e7ea6d68",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "A TSH should also be measured",
+          "sha256": "c3185659ce434569348fbe742b333ba80fcabccd4e8bc21452ba79f49b1c97c4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "The evaluation of a thyroid nodule",
+          "sha256": "ff293a525b5973306e0ae003f6560146f3350d32d4fb4db8fef132abd94b0fe7"
+        }
+      ]
+    },
+    "study/98s/sentence/04d834603d3dc7bf6362@04d834603d3dc7bf6362e9d7004e4d3c0c4e01016ed633dbf4afc80d7106d592": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "All other patients meeting the criteria",
+      "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3049",
+          "firstSix": "EVALUATION OF THYROID NODULES DETECTED BY",
+          "sha256": "e009553dfb407f856abd638e908ae8cc52260f4c8f8606bd18a5ac89c7a15282"
+        }
+      ]
+    },
+    "study/98s/sentence/7daf2234033ddb947ff0@7daf2234033ddb947ff0c1a600e5c63d175cd76b68fcf8351014f90245436d06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "The US Preventive Services Task Force",
+      "sha256": "e81eeac26d5a8c7b274ca58e8a5d45008f048145848915a73f0aaf4daff9ac82",
+      "also": [
+        {
+          "source": "guidelines/USPSTF-2015-thyroid-dysfunction-screening-recommendation-page.html",
+          "locator": "section: Recommendation Summary",
+          "firstSix": "Population Recommendation Grade Nonpregnant asymptomatic adults",
+          "sha256": "7a4c4ee1ee9e29a1049f7e5b1824a04967fab9de5aa2cfbaed9194dac2a791e0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "One or more of the myriad",
+          "sha256": "92407a3385785eab226576039a7e5ca8dc46f5f4ca09ca49a6e558d3eb6c6564"
+        }
+      ]
+    },
+    "study/98s/sentence/edf0f0052f86a5583ae0@edf0f0052f86a5583ae0b2e8df2943400b6c0f5d8e61a5f07ca2844971654aff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "If the 95 confidence interval is",
+      "sha256": "66659083e19cb01b140effac98df33d14c8764224a0193956d365518b3396000",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1546",
+          "firstSix": "Physiologic Changes with Age TSH concentrations",
+          "sha256": "38493046b0217b7035c14ed5bad2b45bc9feba4776a093e76a283c01541674b3"
+        }
+      ]
+    },
+    "study/98s/sentence/79b63d10dba1b33cf082@79b63d10dba1b33cf082b6d9c9a5e1f639cab96b43cae610f0eb4700fc7d4558": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Benign nodules should be followed up",
+      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
+    },
+    "study/98s/sentence/09d2b85c547127d0d665@09d2b85c547127d0d6659770d2b23d0c37312a4031863e413b95e2fd2414e0db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "due to competition from the nonlabeled",
+      "sha256": "bc1e3d8379d556e1ebd0e2fddbe11b09784ade96b85388e9e877543d81c4d2cd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1547",
+          "firstSix": "It can be difficult to distinguish",
+          "sha256": "3cd2af58d2e314240fd5f80831e068cf43b37b812f643e837565f85765c02d30"
+        }
+      ]
+    },
+    "study/98s/sentence/9f077050f001a4acb0f2@9f077050f001a4acb0f2aa0ed75b90d5fe98eb0986a7e7d911ee70a6dc37dbe0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "For patients with tumors of 1",
+      "sha256": "10df4c9a3a1bb4f86489d3a4be20126e518477d4ddd25812ad41450ca9d71541"
+    },
+    "study/98s/sentence/6fac348e6524e6ab303f@6fac348e6524e6ab303fd2e341213fd76bb083c640bddcb8c135a7c555826036": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "In addition to size in three",
+          "sha256": "79362d7aed539e1cafd68d64cecd264ce06e10fb4ea68dd362d42cf286882baa"
+        }
+      ]
+    },
+    "study/98s/sentence/be40c1433257da0ee6f3@be40c1433257da0ee6f394fb3cfefefaa61be94dac8f5a21b4eb0952cb44cfe9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "In this setting when the patient",
+      "sha256": "7f4acf0ef8aab5cf17a1d3925bb6b9051cea7605e317b7476ecb9746eb0eb02e"
+    },
+    "study/98s/sentence/0bbda5f6ec11ce810c65@0bbda5f6ec11ce810c65ad04d7b20a012e825c789f154bebe56352b1eaa11c22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "In most cases amiodarone should not",
+      "sha256": "e1e0331d338495d372d86aaa359ac6bc3d24d0a1eb67edc6d448cebde4035f73"
+    },
+    "study/98s/row/39a876eb4a95df35d1ae@be88b7d1078ca5d676ca245aef4c1bb1ddd567d32af7bc1c9e49cc242b5b89be": {
+      "source": "guidelines/Medsafe-NZ-Eltroxin-levothyroxine-data-sheet-Aspen.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Effects on laboratory tests Biotin may",
+      "sha256": "fef0ada7edfc50e0418706dfdbdb70a90bbd1739e31618769c438b94a762f12c",
+      "also": [
+        {
+          "source": "guidelines/Medsafe-NZ-Eltroxin-levothyroxine-data-sheet-Aspen.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "The risk of interference increases with",
+          "sha256": "027be85bbfd2d797557a43bbf2be0814878cca062eed7c44ae6c756a1c941c8e"
+        }
+      ]
+    },
+    "study/98s/row/261796bba1235e799b06@261796bba1235e799b069daa4a768e06747dce86037b9893a41829d3eddae881": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
+      "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "These situations may require an increase",
+          "sha256": "6ed83f4a2caeb82b15e1fc90b38b0747640c49a9d07c09fd3fe08189d3d71d16"
+        }
+      ]
+    },
+    "study/98s/sentence/ebcd474af9831b32b910@ebcd474af9831b32b910e18e5ee74b5f206ea94c743dfed010e624b4ed3ed320": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Of the 24 signs examined fatigue",
+      "sha256": "14aa4b2b6f3d232a180b0d033ad7158e452cc6c867d44525843cdc9b983e4548",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "Fatigue 68 83",
+          "sha256": "b691bf7bb8f9b3fc25f30a782ad04bc4cebc3e86c4c1ec03e6cb1bb1894e6cf1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "Weakness 53 67",
+          "sha256": "7646e55354e4646c460e6e685cf97da024557aa2d5b7b1efa81003790c8672d4"
+        }
+      ]
+    },
+    "study/98s/row/a0967ba5a778ebd6623b@a0967ba5a778ebd6623b1e60117ddb090bb4da46f7635dbb693d2200b26b2bd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Fatigue 56 84",
+      "sha256": "9a4ef7a9db7481413c4684406b95f57ecf280b4da734340c4eb3ab691ee4b8ac"
+    },
+    "study/98s/row/04bb74061508deb4342a@3ed7923a47d4a515bf551a0f7c83e19d91690615ea4d2307e7c09b3e937d1fce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3049",
+          "firstSix": "Follicular neoplasm a Consider molecular testing",
+          "sha256": "1ba6f2a4cb54898ba559a10bc9ca3f2acfd5c3f584fb4431f5b78ce0fdd9611c"
+        }
+      ]
+    },
+    "study/98s/sentence/3399b1c10067027cb930@3399b1c10067027cb930252daf6dcc2336643801f875a1c0303fb3652e5a1538": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Contact precautions must be observed for",
+      "sha256": "8bf64d6b0f065a6f3fc8bd52bdf95dfa080d7ecb6f9b76720b4c5d9c6436bfab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Radioactive iodine that is not taken",
+          "sha256": "2ca35ca0dce3b3ef50cbd45a3acaee3b8c1195b4eb89fcf3f2355903795a9001"
+        }
+      ]
+    },
+    "study/98s/row/d787f033b8b8cceb20da@b415232270d9dbce22e4bcee030342e5e63edc51eeae1838f27e09498d342372": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Autonomous nodules can be treated definitively",
+      "sha256": "203a91e3d77b2ec64aa8a09d0e38181853008a9bf267add8df09e56db36ab492"
+    },
+    "study/98s/sentence/83bce638bc52e03fb8c8@83bce638bc52e03fb8c85b7cdcdc5c43b30e6c13587c5c3280bfc8ed8b8611a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3036",
+      "firstSix": "Written instructions should be provided regarding",
+      "sha256": "39c37f82b9ce1677bfe2b44812f4ae03b953d38e8efa3d73bb9ec688b619ca18"
+    },
+    "study/98s/sentence/54c101f9d32a76886db4@54c101f9d32a76886db4a5ee4a9c68c72bf2062d3e7ddd2a9c3fd26c4eff7835": {
+      "source": "Harrison 22e",
+      "locator": "p. 3039",
+      "firstSix": "Severe thyrotoxic symptoms can be managed",
+      "sha256": "96756466f02b270fa774f8a55db05ea6ec4dceffeb72e55eeba8a7bcd82d3434",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3039",
+          "firstSix": "In all cases treatment is the",
+          "sha256": "c4ca242a5b840dd0b1d814620f6f3d18df4631e429cf50541a34bd75333dac29"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Since the thyrotoxicosis is due to",
+          "sha256": "eb81bb1eba730d22639cf09f4ab7c2e8376e98e4772c4fa3e328aae42b5f9bb4"
+        }
+      ]
+    },
+    "study/98s/row/83c27f4ccebf8c3c08f3@6b4e1f8f9e9fa0ba351c547b3ef6ef94592a21ea6388754b885bf90ec725f22d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "It is also associated with increased",
+      "sha256": "a37cedf9f8004de5778f0e9c440129a19330cd04ba78270fca79a6f898cccc81"
+    },
+    "study/98s/row/5bde6f5f0f43e5f0919e@5bde6f5f0f43e5f0919e3886516ec07a45d2cdf5fcd1baf71b93db268605744f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Subsequent changes include a decrease in",
+      "sha256": "0c1070f1855d5b5e4493beba0572260e2b16fb54d8c54c83fb44f3790c44275a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3039",
+          "firstSix": "The most common hormone pattern in",
+          "sha256": "078407714cc02b0f6f123613a064d9fe3c2e93877b6c82daf3e0a2b41061d036"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "Hypothyroidism Overt hyperthyroidism is defined as",
+          "sha256": "6b2c6593c4381fa6df72484ae10fee3f1a5575837f12e30a632dabddee5d1531"
+        }
+      ]
+    },
+    "study/98s/row/ec243a82798387f9fa2e@ec243a82798387f9fa2e1ed412599ee83bdf486bd8598886e89b336e8930e963": {
+      "source": "Harrison 22e",
+      "locator": "p. 3040",
+      "firstSix": "Type 1 AIT is associated with",
+      "sha256": "99d49f68f1fb49eeeafc3a652ded61d33f47955f1120e576150d2041490ffa98",
+      "also": [
+        {
+          "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+          "locator": "section: Table 2.",
+          "firstSix": "Common features of the two main",
+          "sha256": "9c4c75c7d510d5b428f6252169bd87fb6d4bc91c9e5b20cbeae9f7a097bb2769"
+        }
+      ]
+    },
+    "study/98s/sentence/ff458ab2f1d7c1090663@ff458ab2f1d7c10906639f3b1528e9dfaacd9703caf2f31067e7eaf42efd6316": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "However even in good candidates Graves",
+      "sha256": "25bbe18142bcc0f5007825b197365a41c3891a74df7d9522fd2471559829c8d3"
+    },
+    "study/98s/row/2a83fa31b68602f51114@2a83fa31b68602f51114845d8be30e0bcdf454a8452da31bcc01a51cef881124": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Although there are some clues from",
+      "sha256": "bbd79e94d1b687cbc8bec613bd514256fe11c18a53b0993d1c66dc659aa7a137",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Measurement of thyroid receptor antibodies TRAb",
+          "sha256": "9ce02bc35d1c0ed634404434f6574ec44c6b020de6a6bf2bbccf05b72f7c193b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Concomitant imaging may discriminate between diffuse",
+          "sha256": "12e7029bd15608d78cb5c4f0d89a86e65ed59cc03986b635a8768e393fcb0478"
+        }
+      ]
+    },
+    "study/98s/sentence/476b9b311e31e4415c89@476b9b311e31e4415c8924e0105e95378e27555fcda2248beafe42213a3c7628": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "This presentation has been referred to",
+      "sha256": "6cc5507b10a2fcb8ea6d39e90894551dfe920b4304149d7c480b0200768e7b6d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1549",
+          "firstSix": "These data also show the paucity",
+          "sha256": "e62ac5596c20605e141d9889d07a6bc56bb5a83fdc9b50951f8c03009c1e247e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1549",
+          "firstSix": "In addition the classic symptoms associated",
+          "sha256": "e42c0135dd62e8a277b952a1d43ad80558e1d20e25f2920ff376cd4f401aec75"
+        }
+      ]
+    },
+    "study/98s/row/2e0747910ee4b87170a2@7e5c4c851dc8cd2778fe65f4fc8b6301f7ad54fdebc05d5271786c7c44203a4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "T3 toxicosis may occur with normal",
+      "sha256": "bbeb5b97cf3c1382f294a687a31988d21789f4acc22bdff6d5432e48e566d3f6"
+    },
+    "study/98s/row/15752e7467c835e7a52e@15752e7467c835e7a52e16629989e598f70a3eadf9f83ddc29a3fd71126e065f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Hypothyroidism Overt hyperthyroidism is defined as",
+      "sha256": "6b2c6593c4381fa6df72484ae10fee3f1a5575837f12e30a632dabddee5d1531",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1545",
+          "firstSix": "Overt hyperthyroidism and overt hypothyroidism may",
+          "sha256": "0c3e3b78ac67d4e609351b1bb08e8f47097e08b1b04a2260013830b19758125a"
+        }
+      ]
+    },
+    "study/98s/row/145e88f9ce2e76d25649@b8514dc0c3db52b2cba9daa862ba78d9ae04fe18fda1c9a7a3bc65beaa1e4319": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Subclinical hypothyroidism Subclinical hypothyroidism is defined",
+      "sha256": "22a53ad63c9bf31ec752da78359a23d1e83423b1b65072f71234ba052a53fff7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1554",
+          "firstSix": "If the 95 confidence interval is",
+          "sha256": "66659083e19cb01b140effac98df33d14c8764224a0193956d365518b3396000"
+        }
+      ]
+    },
+    "study/98s/row/2f66f9cb76aa86149c0c@16a4b7926972197385fa03280fe18666a9eb0d5b3fbf56e758219fc7c091cb7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Patients taking high-dose corticosteroids or dopamine",
+      "sha256": "86b7aa1827af0e592bbe1a4b9ecbe9789963c3896d8dd461103168c16b74ba6a"
+    },
+    "study/98s/sentence/7377629b0374b2e79bfc@7377629b0374b2e79bfce23b229aade82355b28747f15115cee818705dda7a2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Patients who have a low TSH",
+      "sha256": "0b8b239fb00c8e2e6eb256dd3525bcf37fbd7ce3726720d6c366371a2cf9d615",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "All other patients meeting the criteria",
+          "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3"
+        }
+      ]
+    },
+    "study/98s/sentence/1a672664fdeec096f0eb@1a672664fdeec096f0eb6fc588b498f63a6b4ea30e734337032e17b988af3e72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "A serum TSH is the initial",
+      "sha256": "3ac250eab9b26523457e290b1ca9b7b6361f2930d2b7bd3c9fdc67872886dfaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "Since the effects of hypothyroidism are",
+          "sha256": "82c80b5d317b3baf97218e4b78bed227200aeae39151f42de3620d7575948845"
+        }
+      ]
+    },
+    "study/98s/sentence/76f7aa048f2bdf2c445f@76f7aa048f2bdf2c445f4b20ee29be452ece240afd8fcbda1a3df64a2bee2450": {
+      "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+      "locator": "section: Fig. 1.",
+      "firstSix": "AIH does not require amiodarone withdrawal",
+      "sha256": "f786d0938da6a48a1be8b2bbcc2b20ff96b724770a852b13ade48145604fd874",
+      "also": [
+        {
+          "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+          "locator": "section: Fig. 1.",
+          "firstSix": "L-T 4 treatment is recommended in",
+          "sha256": "15f7c94deae83fccf08fb485337480f576b6768a94aa33e667388ec37970aa65"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3040",
+          "firstSix": "It is usually unnecessary to discontinue",
+          "sha256": "c27ecd5b081e88c8e3f15c8675b7084239ea07fab41534173c722f737cb3c90b"
+        }
+      ]
+    },
+    "study/98s/sentence/22b02bf3058a8c06fa92@22b02bf3058a8c06fa9276420b52bc3897019cb74417fd79412cbf1bf10daa40": {
+      "source": "Harrison 22e",
+      "locator": "p. 3040",
+      "firstSix": "Near-total thyroidectomy rapidly decreases thyroid hormone",
+      "sha256": "dbf6fecad2cd7c4768302536e82f0d0605129ebaa8ec1e3b1c5d60c8928fc200"
+    },
+    "study/98s/row/39a876eb4a95df35d1ae@f8206f5cabf092234011418c02893189924af023070349933809257ed6a76e55": {
+      "source": "guidelines/Medsafe-NZ-Eltroxin-levothyroxine-data-sheet-Aspen.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "When interpreting results of laboratory tests",
+      "sha256": "f35ed536949673ce80ed0b770e5938bf43d64e47d6f900b64956b4bb697e06f9",
+      "also": [
+        {
+          "source": "guidelines/Medsafe-NZ-Eltroxin-levothyroxine-data-sheet-Aspen.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Alternative tests not susceptible to biotin",
+          "sha256": "c9540fd3693e7386e78fcc1eaad30f0b7ceca821c651fb3f59b7c03cb477765b"
+        }
+      ]
+    },
+    "study/98s/sentence/6b4a1fc263479c132c43@6b4a1fc263479c132c43609a84947d7bb45775d815b36df7a57afb897171dfb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "For multinodular goiters any nodule that",
+      "sha256": "12c241b63bb4df46bff3acca78bca266de1763b1583cbe97187e481a673ec116",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "All other patients meeting the criteria",
+          "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3"
+        }
+      ]
+    },
+    "study/98s/sentence/96e56cced2f9fc72ede5@96e56cced2f9fc72ede5d35d4cb368304904929da35f91c878d3cc5f83caded7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Older patients are more likely to",
+      "sha256": "4fb5f30483e0b8d34380e7f8d3b29a897f897385c6a84ab985abee8404786815"
+    },
+    "study/98s/sentence/90c2d2e5b5e526890366@90c2d2e5b5e526890366c5b4e6680f6553d17da8d51f3ee4898ef551713fcba5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "If the 95 confidence interval is",
+      "sha256": "66659083e19cb01b140effac98df33d14c8764224a0193956d365518b3396000"
+    },
+    "study/98s/row/2f66f9cb76aa86149c0c@fe6ada46be0b430b31b10b0cc4b54320761e1dc278e026f38496bbf5cd3720b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3039",
+      "firstSix": "TSH levels may range from 0.01",
+      "sha256": "b40e1d4d5c64e812e708af4f1502bde649f9ac5947b81809eaebe5271d90bb75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1553",
+          "firstSix": "TSH elevations may be transient due",
+          "sha256": "61e4babfe1f76ab028aa8e53fe5e9160738292975e409dff31baba8ea57c16d0"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3031",
+          "firstSix": "TSH levels may be low normal",
+          "sha256": "b0cf0e814ec3df263c42fa990ed166136f15474f8eb639bc7787f89f18ff805c"
+        }
+      ]
+    },
+    "study/98s/sentence/a0e0c477bcda1c85a811@a0e0c477bcda1c85a811306730c411d7e58d904039a728f39ac3f6b198e924d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Treatment of subclinical hypothyroidism did not",
+      "sha256": "a8ab3acdacdf8e5de394c4aa532be20bf7f2d50fc26f728f56912f5804f63a24"
+    },
+    "study/98s/sentence/01b0cdd345497d0de437@01b0cdd345497d0de437532f758784e17da1bd5342e81e3ad439c6bd05b5a220": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Cardiac disease",
+      "firstSix": "If patients are unable to tolerate",
+      "sha256": "818af7dee30101c3e9468a8bbc0e47c7888a9a29b7ffa32eb3f64d96857054d4",
+      "also": [
+        {
+          "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+          "locator": "section: Cardiac disease",
+          "firstSix": "Thyroid hormone therapy with its inotropic",
+          "sha256": "1e94e592fc40c355e6ba0c6e63eee3855aafff9791584179cbe73ab810db5ac9"
+        }
+      ]
+    },
+    "study/98s/sentence/80f211431ef11440a270@80f211431ef11440a270583b63f5c1a4f7668046a7cf01dc827d10ecf5418bb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1546",
+      "firstSix": "Because of variation between individuals in",
+      "sha256": "7032b11b4824e60662861b3d896dde2954724b333949022f8a1b300cce494d36",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "A low TSH is consistent with",
+          "sha256": "3c8d66ab50f3b050a9a8a4f5a7bcea0e6cd2aad05a99ca50499f00ae35068616"
+        }
+      ]
+    },
+    "study/98s/sentence/23b2d55221020824475f@23b2d55221020824475ffc9b73115515ccb4f940e1eccf35acdab8948f5a6cff": {
+      "source": "guidelines/Medsafe-NZ-Eltroxin-levothyroxine-data-sheet-Aspen.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In patients whose medications include levothyroxine",
+      "sha256": "8e6d27645e76b4ec8f36818599d1d4d19c4ed9bd7354821bf7c4acdc0e1d94fe",
+      "also": [
+        {
+          "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+          "locator": "section: Timing of levothyroxine administration",
+          "firstSix": "Recommendation We recommend that where feasible",
+          "sha256": "ecdfddbf36388c67087c8c9efd1c766a37178908e98250571f4075aabf2cfb19"
+        }
+      ]
+    },
+    "study/98s/sentence/9be05b7f456cc393d122@9be05b7f456cc393d1226d3a2d65461fff5fc8d0a8169cbc9a36b58f8138b67f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Multitargeted kinase inhibitors are available for",
+      "sha256": "01448a909452c3a0227e285a5bdfcb291143c800458c9a210ac79e18ce35f82e"
+    },
+    "study/98s/sentence/c801a9e748cb87be2620@c801a9e748cb87be2620088e01bca4827087108c2f05191b2f886113739d1eba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Hydrocortisone may be stopped if the",
+      "sha256": "f11cd7e1e0501010db0fd98e527201fe30b1abfe57305c14fd6fc3512f04ed39"
+    },
+    "study/98s/row/baebe0e18a19b88ea22d@baebe0e18a19b88ea22d14cc131f944267727df1f60a3aefd4771971f6b468e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Conversely androgens chronic liver disease through",
+      "sha256": "3165d0e260a5619badb9c9dccd8b64faee9e244e08b581851cdb32c6fc31ce7c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "When TBG concentration or binding is",
+          "sha256": "cfd6a61bdc9b5b981cdab74674fe767bddd1bf0c14c37a955d48e5f6b687fb8d"
+        }
+      ]
+    },
+    "study/98s/row/38a771e96fbfab7bbb50@38a771e96fbfab7bbb50f264c74707f0e5b8741cd33a0d013aa735fb0c52dfba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
+      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "If a decrease in TSH occurs",
+          "sha256": "c4e7470b9971a1c6c3e942b19aa91fda4284eb60c262870f41d03821b259cf49"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "Potential risks from iatrogenic hyperthyroidism parallel",
+          "sha256": "ebb51856e3d98b3d10bcfa7a67e538e1ce480293ad8e7f41299c056d62a92bdc"
+        }
+      ]
+    },
+    "study/98s/row/6ce43cfa191e269d5b80@6ce43cfa191e269d5b8047b57e19c9a81fd104beeb9252e24d876579fb76cb61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "High doses of corticosteroids and dopamine",
+      "sha256": "6640323f9b8af2a69c89293c0bb3f08eb9405e89b1c9b5822ef9e6d37a64a551"
+    },
+    "study/98s/row/bf3a48f0731d22743260@bf3a48f0731d227432605c7eb823f81cc59457f2511470b53144fafb46791152": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
+      "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "Bexarotene and octreotide can cause secondary",
+          "sha256": "634839f0fdb7637406b531a9cb6436b4257901d7eef2dd7c1d4be38fdbae895e"
+        }
+      ]
+    },
+    "study/98s/row/12a69249a590e8461a2e@0f95d327b6a8bd4f2356a20e0bc774a5693c3cfe5b520299b0f3886b190c12df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
+      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1547",
+          "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
+          "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857"
+        },
+        {
+          "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+          "locator": "section: Levothyroxine in Hospitalized Patients",
+          "firstSix": "However if there are concerns about",
+          "sha256": "ac4a544a323cb7747a854c5eb3d2098afa00ad0683133c3e28741245b958f4cf"
+        }
+      ]
+    },
+    "study/98s/sentence/40479a9ff62766282a00@40479a9ff62766282a002b2a58dda57f7ef93d2a8436a589e24d844173b45b50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "An initial dose of 200 to",
+      "sha256": "42af389dcd148334bf2e1113007fedd7215cc23d198c267e3eb96ea3d4cb10dd",
+      "also": [
+        {
+          "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+          "locator": "section: Myxedema Coma",
+          "firstSix": "Recommendation Initial thyroid hormone replacement for",
+          "sha256": "eb5fbd59ac5dfb8ad0720674a01c7e7ccbdf9d31a99254ce7e30a7d7c8d8bb8d"
+        }
+      ]
+    },
+    "study/98s/row/04bb74061508deb4342a@51ebfea092f045d41c1a2aa0f54c910926100b0f5e6a8ea49fcfab7b512225a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
+    },
+    "study/98s/row/366e9223a9e2e6d2ccc0@51ebfea092f045d41c1a2aa0f54c910926100b0f5e6a8ea49fcfab7b512225a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
+    },
+    "study/98s/sentence/029c63cf5845fc18b725@029c63cf5845fc18b725e0d4fe539d8bf4a67847412ecc2ec1e2893f5232b2f2": {
+      "source": "guidelines/PMC13090833-Ringel-2025-ATA-DTC-guidelines-fulltext.html",
+      "locator": "section: How long should TSH suppression to below the reference range be maintained?",
+      "firstSix": "RECOMMENDATION 46 A Long-term TSH suppression",
+      "sha256": "74c523deccacd1ac0a93ee4a8d250868c9e3d354fb2c9801bd055ac43c3f4d2a"
+    },
+    "study/98s/sentence/8cda7f08f6dbfaaeee34@8cda7f08f6dbfaaeee34b4345beb620cf89579bf0887bde18403502c3139426f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "TABLE 98-2 CLINICAL FEATURES OF HYPERTHYROIDISM",
+      "sha256": "46d183d9a51ef04c1168be76b23092a2d9eddbadf0188b85df45ec1fcb9be2ae"
+    },
+    "study/98s/row/148448649b33d790a78d@148448649b33d790a78d6bacf1e02f3f18f206c5c83babca8a5225d91a121f29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "High-dose furosemide heparin and high doses",
+      "sha256": "38e3b37e15a5d0c3ce99a1bf7071d8e574863869a2d59a9292b184830588fc60"
+    },
+    "study/98s/row/2e0747910ee4b87170a2@4ff85f03d193d9863e27d50327f5e538ec4c317f151662d87af19fddc5955a59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Hyperthyroidism Overt hyperthyroidism is defined as",
+      "sha256": "878a1c9602b650651bf7db0392246c0cd967f061c7dbb677d2cd7a03e0b8bdda",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1545",
+          "firstSix": "Overt hyperthyroidism and overt hypothyroidism may",
+          "sha256": "0c3e3b78ac67d4e609351b1bb08e8f47097e08b1b04a2260013830b19758125a"
+        }
+      ]
+    },
+    "study/98s/row/b75a172017cd79de113d@67159660d65fff1f4db872db0b121ccada00d86d848ed93a93b77c19a1a1195b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Subclinical Hyperthyroidism Subclinical hyperthyroidism is defined",
+      "sha256": "74e1d95760c50a781fb3e4df40a9967b9b45fa418df71068a8cb372fe63d7d06",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "Repeat testing is recommended 3 to",
+          "sha256": "23855fff23980b5d0a6210278dbf821440f97c536cb1a7588bbfd5297f492b62"
+        }
+      ]
+    },
+    "study/98s/row/5b07c0d8da329eeea88a@ec7e1c7429dd747c872a4f2d31818c21fa59f49922ffa47b2f6a1bf4b49c17b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Subsequent changes include a decrease in",
+      "sha256": "0c1070f1855d5b5e4493beba0572260e2b16fb54d8c54c83fb44f3790c44275a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "The pattern of low TSH and",
+          "sha256": "4347ff8ea1cad93f59d8945858ef4b1b1aa5e33c4652c8e897bd29824ef137cb"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3031",
+          "firstSix": "TSH levels may be low normal",
+          "sha256": "b0cf0e814ec3df263c42fa990ed166136f15474f8eb639bc7787f89f18ff805c"
+        }
+      ]
+    },
+    "study/98s/row/f04558b621d9bd3e7a47@9d250d94e5341bc7f470076247d57f5ec082f44eeb1e78092df969c263de5349": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Like anaplastic thyroid carcinoma it presents",
+      "sha256": "717d8cd5925cc279a5bc8338d007276173154f70c0a17a06b83e79614bf65c26",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "Large needle or surgical biopsy is",
+          "sha256": "90c69d93e399bd21a203c214fec0878a4101eb419f7ba73ffeeecd49b8fb596b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "Treatment with radiation and chemotherapy and",
+          "sha256": "5afda3a489b4bdf70a7c7da9b2f7185f11e3f0de651291d2f9df8fbb66fe4c35"
+        }
+      ]
+    },
+    "study/98s/row/12a69249a590e8461a2e@84cf084d0fc6ac826ad86add8c317e52b0277d3588b9e9cbe4e37a679476c2ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Although the trigger for this disease",
+      "sha256": "d018911af4af76b40ec9371bbc5775779110edf7b770432b839bc2c6986b08d6"
+    },
+    "study/98s/row/2628f1567901b72e62da@2628f1567901b72e62dafa9f8c12186a27f5e9ab4f3112a6f3ae5db883987d9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "Nodules determined to be benign should",
+          "sha256": "44f1512c3e5841ecd029f07fb806e817b8c9d18f7dd14c9c0496df8a2a9ea0c2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "For patients with tumors of 1",
+          "sha256": "10df4c9a3a1bb4f86489d3a4be20126e518477d4ddd25812ad41450ca9d71541"
+        }
+      ]
+    },
+    "study/98s/row/b3c7df4a531ae8048f28@b3c7df4a531ae8048f28e3022b7ab784ba2d8d4c4b6cead1e7c9de9dfae83cbb": {
+      "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Common features of the two main",
+      "sha256": "9c4c75c7d510d5b428f6252169bd87fb6d4bc91c9e5b20cbeae9f7a097bb2769"
+    },
+    "study/98s/row/a70def05fd2fb81e6c09@a56c7686d18bd9af39af9fc7b47f75477f8379a2118a8c5d26602d31b28c1baa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Medullary thyroid carcinoma should be treated",
+      "sha256": "e0e0bbe555f47eb4bbd18b80865f4a0737f8d2487cc04c9a9f013d6b85ddbce1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "For extensive nodal disease or local",
+          "sha256": "ac92ebeae108966a44c2e7a9c201226a1e9c13776863d02f34f1c2a6703cbb80"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "All patients with medullary thyroid carcinoma",
+          "sha256": "687aae4fb1ffb3272d99a092ed27c36eea27f20085c0c3a39eee5cc9a7b0d97e"
+        }
+      ]
+    },
+    "study/98s/sentence/641998b41ee3739696f0@641998b41ee3739696f0fde1b9f4b58b75b75965a62932efc8ec04858f3e580d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+    },
+    "study/98s/sentence/1dc01d1014adb62322dd@1dc01d1014adb62322dd3a137a9f0dd8b1bf08b58c5c7887faa578a568b0d129": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1545",
+      "firstSix": "In essence the pituitary and hypothalamus",
+      "sha256": "4abe4e02ec070f20acb8a0a02a390735578ec0863a57b9199faec0c61b13ec4b"
+    },
+    "study/98s/sentence/198157787b1633509cb4@198157787b1633509cb4a18c4d35d25d93f5f3f37bcdfcdc15dce40e65a7a7e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Methimazole is the preferred drug due",
+      "sha256": "e469566ea42523cf69d7b66029547b6d872f35334a3e6eefcbf0957e5da7b5dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Propylthiouracil PTU has the advantage of",
+          "sha256": "34eba8ba7c0101be35cca48c70872ffab86359b88bdae99ded14c80174aed655"
+        }
+      ]
+    },
+    "study/98s/row/ed39d7479ac097f964aa@ed39d7479ac097f964aa2bdf821804d84ff1ad76a3b074bac7c6d821919fe431": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+    },
+    "study/98s/row/5390fd4b84e7b4052a1f@5390fd4b84e7b4052a1fa8244df1f4f88a0d8212acb20250e6d1465d140a4590": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Estrogens tamoxifen and acute hepatitis increase",
+      "sha256": "864ebc8e21dde158b26ed031eb0c074d46037fa1e054e6ab303ff3de548802bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "This effect is compensated by increased",
+          "sha256": "24c15352cd1dc2781bd9bf5ca22179ab7dd65b667f95df5f3956799ee390d566"
+        }
+      ]
+    },
+    "study/98s/row/d4263e5cb80479f8c0a7@d4263e5cb80479f8c0a76e61d03ef3deac3c9c8ca6e2a59774862daffff62558": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Estrogens tamoxifen and acute hepatitis increase",
+      "sha256": "864ebc8e21dde158b26ed031eb0c074d46037fa1e054e6ab303ff3de548802bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "This effect is compensated by increased",
+          "sha256": "24c15352cd1dc2781bd9bf5ca22179ab7dd65b667f95df5f3956799ee390d566"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "These situations may require an increase",
+          "sha256": "6ed83f4a2caeb82b15e1fc90b38b0747640c49a9d07c09fd3fe08189d3d71d16"
+        }
+      ]
+    },
+    "study/98s/row/983d9e6717ce145175b3@f936ef65b77d661e5452fa3c766e8fd6ad18b599b0716bd11803d4636c64874f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Repeat testing is recommended 3 to",
+      "sha256": "23855fff23980b5d0a6210278dbf821440f97c536cb1a7588bbfd5297f492b62"
+    },
+    "study/98s/sentence/fc3e44a0b76692fd5e5b@fc3e44a0b76692fd5e5bcb76f63d7affe5c45b61dd6c8304b2b8de01743f3fc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "The majority of these nodules are",
+      "sha256": "a0437267cb7cfee1b98ed40119a827635e759f260523c5360138d84b3006dc28"
+    },
+    "study/98s/sentence/051faaa3dd316c8123dc@051faaa3dd316c8123dc911d21f996220c5c84e74f0e003f89e5302b203fe2f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "The majority of thyroid cancers are",
+      "sha256": "84728762d807233d07cdcf709970039a05daf568ecec2b10d32c1d06256b36ee"
+    },
+    "study/98s/sentence/80bdc2843392cdf011b6@80bdc2843392cdf011b658dd61d904450da02f31c7b78c21614cfd4fadfa35c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "The usual presentation is long-standing untreated",
+      "sha256": "fdc93b280d08b2dc01dea42667de2d5f3f049dacaad167af456a0c32fed62fb5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "Myxedema coma Myxedema coma is a",
+          "sha256": "2975e8b38edb40ea229d9f11dbf8d728045a52f96c4030315948d110b9b736ce"
+        }
+      ]
+    },
+    "study/98s/sentence/1a3bd22f004cc4a12f57@1a3bd22f004cc4a12f5757f9394cb4f49bacc1a52b5f6f38e7b55763db43d6d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "However no randomized trials with clinical",
+      "sha256": "8efda1aa5fc5e9bf0735b6683991f90b514fbe1d95f664247fd6036913ae25d5"
+    },
+    "study/98s/sentence/4f257bd9655a476f39e1@4f257bd9655a476f39e1f34b96ffb55b5bc39b7b04a8d3b1772fc9390ac17670": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "With increasing age there is an",
+      "sha256": "3c25cd43efcb125c469dd23e1b3432cab910e8b2e2f9bd03da42c61d393a1537"
+    },
+    "study/98s/row/25c27f6b9c2f03181609@25c27f6b9c2f03181609e1db2fe0f9fc5c0dd11bc68a468836432c37fbcad565": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
+    },
+    "study/98s/row/83c27f4ccebf8c3c08f3@24490c0ed25b1fbf827077d247ce41bcd68616f3e5243656b98a6d4171c85ab8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "However subclinical hypothyroidism is not associated",
+      "sha256": "43b32df01a91338a7e923e96c93d035575061e09ddc8465882077269455f4cd6"
+    },
+    "study/98s/sentence/96c2a26397752ac53c38@96c2a26397752ac53c38780dbd5df9a26cf9cc3e27b7ebdd74fa22a9056a1d4c": {
+      "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "We suggest continuing amiodarone in life-threatening",
+      "sha256": "5df57adb74070800fe76cac454cf9219b3a410bed9acf5553f344e288d244408",
+      "also": [
+        {
+          "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+          "locator": "section: Table 3.",
+          "firstSix": "The decision to continue or to",
+          "sha256": "55972d40820aeeacb91930178448461138c48f0f45d2761b4b11cbf86ad1fb2a"
+        }
+      ]
+    },
+    "study/98s/sentence/8963857830b2cad26303@8963857830b2cad263034909e9b63c46b89686a9736c210a39174c5400331338": {
+      "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+      "locator": "section: What Is the Management of Mixed/Indefinite Forms of AIT?",
+      "firstSix": "The first one is to start",
+      "sha256": "24e8cf918a4b5bd7e4d78d6a4d708a66645656a054970f6db82522a5f8f1a005",
+      "also": [
+        {
+          "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+          "locator": "section: What Is the Management of Mixed/Indefinite Forms of AIT?",
+          "firstSix": "We suggest that in patients in",
+          "sha256": "164241a889051f0a7f9beb597c6f70f18f92a2c36b5030e9ef9462e98b469a4a"
+        }
+      ]
+    },
+    "study/98s/sentence/ce1e5c05f5302d24ab7e@ce1e5c05f5302d24ab7e76acd99273308be47dc2514e1ada46f082273643ec5b": {
+      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
+      "locator": "section: Introduction",
+      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
+      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
+    },
+    "study/98s/sentence/eb00c78a0d30f02a5183@eb00c78a0d30f02a5183655383a77355609648a806ae78e96aff0cc6861ef61b": {
+      "source": "guidelines/PMC13090833-Ringel-2025-ATA-DTC-guidelines-fulltext.html",
+      "locator": "section: What is the optimal operative approach for DTC?",
+      "firstSix": "RECOMMENDATION 15 A When resection is",
+      "sha256": "529ce62eb66ba3be40f8f61a498f0a29564d8db678cc74a67b4870d5f992de1b"
+    },
+    "study/98s/sentence/24946688c108008f9120@24946688c108008f91202a8189aeafb75d7facc1f5ba43ef80dd7da39938beae": {
+      "source": "guidelines/PMC4637513-Biondi-2015-ETA-guidelines-endogenous-subclinical-hyperthyroidism-fulltext.html",
+      "locator": "section: Fig. 1.",
+      "firstSix": "11 Treatment of SHyper is recommended",
+      "sha256": "453e91d9cf270882c513a066358d4ab959d7fcb85feffb0dc1a14aeb8dfc3f17",
+      "also": [
+        {
+          "source": "guidelines/PMC4637513-Biondi-2015-ETA-guidelines-endogenous-subclinical-hyperthyroidism-fulltext.html",
+          "locator": "section: Fig. 1.",
+          "firstSix": "Given the risk of worsening potential",
+          "sha256": "9cad2ae6b07f4c57dceb86101308d0fa7fc69e5ded91a37de553d0df3ce4f159"
+        },
+        {
+          "source": "guidelines/PMC4637513-Biondi-2015-ETA-guidelines-endogenous-subclinical-hyperthyroidism-fulltext.html",
+          "locator": "section: First Level of Investigation: To Establish the Diagnosis of Persistent SHyper",
+          "firstSix": "2 TSH assays should be used",
+          "sha256": "4e062c711070352bcf78b1ec76ffc7f9ba45da87d6be46c5b80693aae341e316"
+        }
+      ]
+    },
+    "study/98s/sentence/4a20f9bdf86742e81596@4a20f9bdf86742e8159681a0cbd5c6424f6ec8c4255cb713d18c9c44d044c30b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3032",
+      "firstSix": "Hypertonic saline or IV glucose may",
+      "sha256": "6c852c8b2bc6318e8eb3b9cf301e9155fafdf32e1d2b49d8194f0ba2f38df804"
+    },
+    "study/98s/sentence/f3129ceccff71e39a178@f3129ceccff71e39a1789e68c479453eb21a04391921bc72e8e31f2e3d2553a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "In patients with a normal underlying",
+      "sha256": "fab5c713b072194db7152ddbf0f057f7d36a561338d953244b44dc5c620487ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1549",
+          "firstSix": "Hyperthyroidism Overt hyperthyroidism is defined as",
+          "sha256": "878a1c9602b650651bf7db0392246c0cd967f061c7dbb677d2cd7a03e0b8bdda"
+        }
+      ]
+    },
+    "study/98s/sentence/ad3ecd0dbdfb1c92d15f@ad3ecd0dbdfb1c92d15f75056f5e8bcbdbd9a2a09600b1d7482590ec41d56c55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "The pattern of low TSH and",
+      "sha256": "4347ff8ea1cad93f59d8945858ef4b1b1aa5e33c4652c8e897bd29824ef137cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "During recovery from nonthyroidal illness TSH",
+          "sha256": "615052ff4529d60f492f648b44a1c9c4defe30ea8769f248d672eac944821a18"
+        }
+      ]
+    },
+    "study/98s/sentence/0bfa719acd3a5eb7da3f@0bfa719acd3a5eb7da3f0447e5606abbe0a92e233b51f250f6070e43cd67a061": {
+      "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+      "locator": "section: Is AIT Always an Emergency Situation?",
+      "firstSix": "We recommend that total thyroidectomy be",
+      "sha256": "75859f7cd77248d1cf196dd92a8de4d8919341dc933c961a39ec6c984f56b871"
+    },
+    "study/98s/sentence/0f800a147aee74b9a335@0f800a147aee74b9a3356b4aee945c5bd1fc78204d9d6ee19c7c3f7feb87d64d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "However because false negatives do occur",
+      "sha256": "39b3282b135e41099db190623ceb0392c40d43bd6668cfecaddf6905e4ffba3b"
+    },
+    "study/98s/sentence/f418c66566bdb1aed43c@f418c66566bdb1aed43cbf5f8b504feeb9df6aa1b915d53fc7410164a19d65b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "though exogenous destruction of the thyroid",
+      "sha256": "584835809f0ab412d5d2796c465d6cad06d37374341b81ec0b6290ed5f1c9cb9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "TABLE 98-6 CAUSES OF HYPOTHYROIDISM IN",
+          "sha256": "0e1b807349bb2fd7fb25bc0bd470472c30726fb472183500193324f5b15a6a48"
+        }
+      ]
+    },
+    "study/98s/sentence/de9897998ffc9d3afac7@de9897998ffc9d3afac7e912a03cbb7547c0bc72e41dd296af86e7d7e764718e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "The prevalence is 1 to 2",
+      "sha256": "e1e76675cc75732ec1a861bd61a6994c064af358ce6a7efe5874aa58ecfeaaf0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "The prevalence is 1 to 2",
+          "sha256": "e1e76675cc75732ec1a861bd61a6994c064af358ce6a7efe5874aa58ecfeaaf0"
+        }
+      ]
+    },
+    "study/98s/sentence/1d2d5d14f277c98d21ed@1d2d5d14f277c98d21ed05de4601818f371b94bdd74c3cc76ca54f9cd09b6a4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "The prevalence in women is higher",
+      "sha256": "5e6ba993608f277fd0090efeb9fb75fd59487eb8f7e20429d4c0cfd39ea9681d"
+    },
+    "study/98s/row/cae866128eb6b78ca323@15d20f3ff5429a63a95bb8c1956299bac031b69ec065b3eaf9c6c5726042de03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "A subset of patients requires additional",
+      "sha256": "7ea3e01528fedc13519eac462a7fc5334f299ba1b0940f6dcc26f7e49da8187b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "Surgery is the primary modality for",
+          "sha256": "066da8cea307cb86ab4a667cb007976db81702b9bd38efcf560b22b2ee78f10e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "This surgery should be performed by",
+          "sha256": "0b6afbe4466468c59ab6f046913bf21852169089b3245606ea6f5de6719330c6"
+        }
+      ]
+    },
+    "study/98s/row/b403599e906a78c54d8a@63556ecc52ee92ca2e5731d6d3573b9382dd18282f1bc023be2765e4b441f329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Central hypothyroidism is a rare cause",
+      "sha256": "ba2f6054ddca70140dd578aec4ae9ac709ad4f9bb5f881a72b5bcb990bfdd0ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "Additional diagnostic testing does not need",
+          "sha256": "660b1ed27c3c6716a7248778ec7b06c7cc18a37e1e4459ef9770697449f5e1c2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "A serum TSH is the initial",
+          "sha256": "3ac250eab9b26523457e290b1ca9b7b6361f2930d2b7bd3c9fdc67872886dfaf"
+        }
+      ]
+    },
+    "study/98s/sentence/3719ccbcd56770bb2563@3719ccbcd56770bb2563bd9a0788ef323bfc985d05c63c291f915991da7f3282": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Nodular goiters may grow to the",
+      "sha256": "70dc4032d3317490083f97b2295e54ba3b8b7fd693715ab084b8664d707b2fc7"
+    },
+    "study/98s/row/c502a35e7d9585558461@c502a35e7d958555846135eb0c8d0606666cc61370fc6c922d079967ddbc7dd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+    },
+    "study/98s/sentence/a911d7d9079467f73935@a911d7d9079467f739356dfdd30684f88ddf7e0d43beefa276bb1664cb356ad4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Patients with a history of childhood",
+      "sha256": "0d5c1017e41b6368566d188ca89d32ecefd31995a98b7d613f26d5d82f815a26"
+    },
+    "study/98s/sentence/926a8ed7ab376d598a8d@926a8ed7ab376d598a8da4c1df554d2b2a37125fe0649eb1657bfcbdbd2ee957": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Radioactive iodine is the preferred therapeutic",
+      "sha256": "346f448843679e562d0264281d633d30e207b6b14710385e99aab984cdfeedbc"
+    },
+    "study/98s/sentence/b9b0fc2894d9122e5f0d@b9b0fc2894d9122e5f0dd1c00f8f5400f36061a89c6b0548a9b6d708d84dec35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Rarely methimazole can cause cholestasis and",
+      "sha256": "a472d943ecc9e9bf128469d6b6f587e34dd1002d253e9e60348cbbef727e234b"
+    },
+    "study/98s/sentence/aeb5b277228f7bc0bc82@aeb5b277228f7bc0bc82214f91792d1aafc27824352a6c1ee08980eeb8d5bf72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "The most common side effects of",
+      "sha256": "853c19fc2157770cda5a06bf9708462d0c1f7c4f824985d16a47058551fd89fb"
+    },
+    "study/98s/sentence/5742da5a5663894b7c59@5742da5a5663894b7c5946603e55bcca9390fdf39f10d781d136c55d3b20ec06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "TSH testing usually occurs 6 weeks",
+      "sha256": "73bd08cf8965b88d38f6630a612d551229f0bda402431f8d8bb87e315b03b61b",
+      "also": [
+        {
+          "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+          "locator": "section: Discussion of the clinical literature",
+          "firstSix": "In general LT 4 dose adjustments",
+          "sha256": "e67f5491f83050cdcbf410078d39630883d8ba87ad7fc9f37422eab9f47d811f"
+        }
+      ]
+    },
+    "study/98s/sentence/80eaeccec61807384932@80eaeccec618073849325bf660318df94c8dc9012338da2f1396ae7a207b96a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Benign nodules should be followed up",
+      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
+    },
+    "study/98s/row/983d9e6717ce145175b3@cfc4afeab95b0e18092e901d5ace2c79a8626bc6d6184c5cd69eb0b2519db769": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "TSH elevations may be transient due",
+      "sha256": "61e4babfe1f76ab028aa8e53fe5e9160738292975e409dff31baba8ea57c16d0"
+    },
+    "study/98s/row/b403599e906a78c54d8a@dfb67ac1ce4afbbd20138bf3b1691f3f5543602bf372b59e74589d9b76e6fc38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "In this setting when the patient",
+      "sha256": "7f4acf0ef8aab5cf17a1d3925bb6b9051cea7605e317b7476ecb9746eb0eb02e"
+    },
+    "study/98s/sentence/d1ed876b61d9edf6a3e7@d1ed876b61d9edf6a3e72c8997bf35ffb7af3334148a238dc17ddab77fecf686": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Tyrosine kinase inhibitors and checkpoint inhibitor",
+      "sha256": "fa941a759403a41735ff06ce683a8dd5789fae0cd641da7d7f0fee1ff0752b90",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1545",
+          "firstSix": "Overt hyperthyroidism and overt hypothyroidism may",
+          "sha256": "0c3e3b78ac67d4e609351b1bb08e8f47097e08b1b04a2260013830b19758125a"
+        }
+      ]
+    },
+    "study/98s/row/983d9e6717ce145175b3@abb68c94bc5644c8052b302192277ceeb7e0dad9552efdaacab7c981d436e5df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "Initial thyrotropin level 4.5 14.9 mU/L",
+      "sha256": "700fcc59e26b7aa21b92e2d0b0b781e6182e65e469db870f75ff2939b5060f22"
+    },
+    "study/98s/sentence/77b334bb3b4f487608f8@77b334bb3b4f487608f81920cbd15ff2e480a4836f17919fc4e4dfef06a2f3b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "If the autonomous nodule is the",
+      "sha256": "49688942af27ddcda21bb05ff425cf98dc09823f9db9ec04519317b02178101d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "The goal of radioactive iodine therapy",
+          "sha256": "da6f3d7a81285267447f6523bd4759ff374ad71171722546fc0e3c05a720c699"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "The advantage of radioactive iodine ablation",
+          "sha256": "a2d7fb1007baa8323bfc7014c1b3082d5a3f5a664c6fcf9d802eab178b18ba82"
+        }
+      ]
+    },
+    "study/98s/row/799c75880bd55aef813a@fb602d9379bec1c9b8d2b44ae77018c58aeb1d701db326fd1c7ffb97e094d2df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "In addition there is a decrease",
+      "sha256": "81bc8bff06951ce70bbe935f725c8bfd6ee8a1c57c266c4d7807c1d3b4d1eb3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "Measurement of reverse T3 concentrations is",
+          "sha256": "4ed82576daa68e7e2154a9dfbfc9bd0bea04d41dff5465a67e4b51eebca3d1b3"
+        }
+      ]
+    },
+    "study/98s/sentence/88372d2c954c43477cd9@88372d2c954c43477cd90bf649efb7a84d65da67da64ff63f5829821253eacee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "These data also show the paucity",
+      "sha256": "e62ac5596c20605e141d9889d07a6bc56bb5a83fdc9b50951f8c03009c1e247e"
+    },
+    "study/98s/sentence/d0e63bc60ed818eb311a@d0e63bc60ed818eb311ac1b4026e3407d578665661cf67e096176fc24c723409": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1546",
+      "firstSix": "Clearance of T4 and T3 decreases",
+      "sha256": "12a849c60e0315324a339e50434e1962cb92b35e8edfe33120e2ebd08447b2a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1546",
+          "firstSix": "There is a compensatory decline in",
+          "sha256": "f99dc41574efe3ef03e98f39c9fe428b3e29a17df5fb857d69f053588c9bcf3b"
+        }
+      ]
+    },
+    "study/98s/sentence/095f234553c67198ea73@095f234553c67198ea733d6617f74b8d18cdd65220d990f41703b7c6d0fe6fe0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1545",
+      "firstSix": "A variety of conditions can affect",
+      "sha256": "20c97f18d0a2efdaeba81de32953cebe0024831f4a7b37b49b089f7f991ac049",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1545",
+          "firstSix": "Therefore measurement of free T4 is",
+          "sha256": "f54f298d06e996b7336cff52aa774a2df6f2860159e43f8a2800f7ab47253b6e"
+        }
+      ]
+    },
+    "study/98s/row/5a054db6d88646a6c405@5a054db6d88646a6c4053307d081035a0823aaf4ad8b61d5b7d73b74fbf1d151": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+    },
+    "study/98s/row/af3c7d74a639407eb7fd@af3c7d74a639407eb7fdb365cf546d4026139971a8188083a3634f1b30bce329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+    },
+    "study/98s/sentence/39819c677a2e53d982e3@39819c677a2e53d982e3690a0d304c9fe7b747636f1fb24ea766ee4184c86bc2": {
+      "source": "guidelines/PMC13090833-Ringel-2025-ATA-DTC-guidelines-fulltext.html",
+      "locator": "section: Are there patients in whom active surveillance and percutaneous ablation are appropriate management options?",
+      "firstSix": "RECOMMENDATION 11 A Active surveillance may",
+      "sha256": "8a862e544e3f774c6301106a917934057b98202096c0f4acdb69309b45e849bd",
+      "also": [
+        {
+          "source": "guidelines/PMC13090833-Ringel-2025-ATA-DTC-guidelines-fulltext.html",
+          "locator": "section: Active surveillance",
+          "firstSix": "However if thyroid cancer is diagnosed",
+          "sha256": "e42df975bd2a0d6a8f9aa68f882467c20507c4cd8a6f0f6bc0cc74642df4c500"
+        }
+      ]
+    },
+    "study/98s/sentence/8d960636933131151407@8d960636933131151407290776c4eac9fe1ed66dc61d44fe3f2957ddc0968358": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "A subset of patients requires additional",
+      "sha256": "7ea3e01528fedc13519eac462a7fc5334f299ba1b0940f6dcc26f7e49da8187b"
+    },
+    "study/98s/sentence/517fc4b31c850e89565f@517fc4b31c850e89565fe8a3df13b73cea77408efc723c44e3acd7b8ca47ff78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "The smallest available doses 25 and",
+      "sha256": "02d3de24ee0fb1a9ad748a1f4d0d44f4d367eb32d1b387ecfa1e2b4a06f007f7"
+    },
+    "study/98s/sentence/424393200b00da05dd64@424393200b00da05dd64e280fb71ee5bbd55a88a0a8a393a5b548cd0597af42c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "Dose increments initially may be as",
+      "sha256": "c7bdc0b898158b34f5be9862f11422c55fb0471d97b8324ed28840be69763d3c"
+    },
+    "study/98s/sentence/66cf59fd03c8fd893bc7@66cf59fd03c8fd893bc7e56937bbe64f160e761f1c50d740af30fea48a880208": {
+      "source": "guidelines/NICE-NG145-2023-thyroid-disease-recommendations.html",
+      "locator": "section: 1.7.5",
+      "firstSix": "If hyperthyroidism persists after radioactive iodine",
+      "sha256": "3659918ecad4385a7dfae34f2952b1fff45b469c2490b322c00e7d8c0a8fb904",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG145-2023-thyroid-disease-recommendations.html",
+          "locator": "section: 1.7.6",
+          "firstSix": "If hyperthyroidism persists 6 months after",
+          "sha256": "daaebd302a0eda8ed62d96933386822e09d5b3c803101262d98f9cfd4192e338"
+        }
+      ]
+    },
+    "study/98s/sentence/52fe2e8d0de219f2d5a2@52fe2e8d0de219f2d5a23c4765c26b6d1376ad69d4fddc71b8aed177a0b190aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "However the prognosis of thyroid cancer",
+      "sha256": "20a18bbc9890a2beb0e6220042ae4dec2f9f8b712cdf2d6666dd5a2a9aec1df2"
+    },
+    "study/98s/sentence/81389cca6b3312a5a28a@81389cca6b3312a5a28a6dfcc3790a9f0286b8c888602b9e57c44bcf0859a7b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Any antithyroid drug should be stopped",
+      "sha256": "d68a82ac8a50058d9c71fc831038b086f0666cb53280f12876486a8f943f7dc9"
+    },
+    "study/98s/sentence/2ce3f61b0ce1b97ca8bb@2ce3f61b0ce1b97ca8bb28e0df9126fa753c2527cad2fd5ad829ddf74c570456": {
+      "source": "Harrison 22e",
+      "locator": "p. 3040",
+      "firstSix": "In AIT because of amiodarone's prolonged",
+      "sha256": "a6f7e5edc05238b965ef4319d0afa99ca49a3d2d1f9e1b5d3aec19f320ae5ec0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "It takes months for the effects",
+          "sha256": "6938162a465efb3a90e5d02561afbe233fb20bab9adddef14f09062e2974201c"
+        }
+      ]
+    },
+    "study/98s/sentence/c721231048c6479ee47a@c721231048c6479ee47ad5b488f5342d92d1b5a12148c14928b83a73df0668c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "The prevalence increases with age to",
+      "sha256": "ecfb5791cd087ca9e26d0130687dbe10741622cb99fdcd9026965561d7e46542",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "The prevalence of subclinical hyperthyroidism on",
+          "sha256": "c9711b8ffabe62b76e71423e2bd2f5626af4ebbe968ce680c45239b981ed5c48"
+        }
+      ]
+    },
+    "study/98s/sentence/78112db2fe10621d124d@78112db2fe10621d124de90fcc68bcdbdbfb0431b0f677559bec9a749d1359cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 3032",
+      "firstSix": "Ventilatory support with regular blood gas",
+      "sha256": "0f70d63ec1de7e7e51d1b535f1f1a49c8790be4bef8033402a5fc5e73cf55e25",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1553",
+          "firstSix": "Treatment of precipitating factors and supportive",
+          "sha256": "36d62f7217157dc0773706f001741f8b89caa1acaaa337d41846d3e81e43267d"
+        }
+      ]
+    },
+    "study/98s/sentence/6adc8a72b4aeebb613f2@6adc8a72b4aeebb613f274752ad9b78911e206180c2030d9b501554fc3fdc145": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Thyroidectomy is the fastest way to",
+      "sha256": "13da083222c41d93a6de1eaa3d5d2334c132971a7384153c4182ad09b13c54c1"
+    },
+    "study/98s/row/c02d9aef52c2ca35baf3@c02d9aef52c2ca35baf3c7922fcdae996e9ded795428b6f757d815f15967e2e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Increased sweating 24 95",
+      "sha256": "c541949ceaceb86ac000360306c738505499159f8a4f3aad4567a0ffdf8134de"
+    },
+    "study/98s/row/d1a4365b2ae17a005c72@d1a4365b2ae17a005c725b584a71cec3d2b3fff1f75f5dfac69f7b612c336419": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "β-Blocking drugs are useful in the",
+      "sha256": "3a81fad1389508037fd57d88372fec46123ae841cb66cf3c944f121f9ce37904"
+    },
+    "study/98s/sentence/c992327fdab4dabbc381@c992327fdab4dabbc38175c1aaecea6777d766feeac6e280957f75558068c537": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "The addition of a T3 preparation",
+      "sha256": "382ce995cfa5681c91cfeddc68b3d0288e022542bc84ef180233dc14433aed52"
+    },
+    "study/98s/row/799c75880bd55aef813a@1536cc5315be33659e02afc36fe5f065b4813a8f5640f4a92fed02d74ba89139": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "The first testing abnormality to manifest",
+      "sha256": "bdda21351ae9a5899aa249f0a992da49e78d3ec662fcada7dac470a3704829b4"
+    },
+    "study/98s/row/983d9e6717ce145175b3@ac8a0b964bd7c47b74dfd4d83feac0ac23421599fc22e7737017db13d3648c4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "Initial thyrotropin level 4.5 14.9 mU/L",
+      "sha256": "700fcc59e26b7aa21b92e2d0b0b781e6182e65e469db870f75ff2939b5060f22"
+    },
+    "study/98s/sentence/5d3838e3725944a75e2e@5d3838e3725944a75e2e96f5bc0e308c7deab978dd7dcf51c549eb5f45410029": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Myxedema Coma",
+      "firstSix": "Serum thyroxine and triiodothyronine concentrations may",
+      "sha256": "78e9649bc12dcbe61b519e2186bf35bdac2b454903235433b05ec807860e6da4",
+      "also": [
+        {
+          "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+          "locator": "section: Myxedema Coma",
+          "firstSix": "While optimal levels for serum TSH",
+          "sha256": "ac0c4597bf02ed6d302e4aba6bb6d708e9d58265ea0242ccf902b6b0b29aaad9"
+        }
+      ]
+    },
+    "study/98s/row/2f66f9cb76aa86149c0c@3bd1f4cd33e56d91ac62299d8b261eab9ee804eb0f627c47503dd9d7ecacbaab": {
+      "source": "Harrison 22e",
+      "locator": "p. 3039",
+      "firstSix": "The most common hormone pattern in",
+      "sha256": "078407714cc02b0f6f123613a064d9fe3c2e93877b6c82daf3e0a2b41061d036",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "Subsequent changes include a decrease in",
+          "sha256": "0c1070f1855d5b5e4493beba0572260e2b16fb54d8c54c83fb44f3790c44275a"
+        }
+      ]
+    },
+    "study/98s/row/0736e7f6ef1d792d85f6@0736e7f6ef1d792d85f69e35a5b7fc0bbc67819065baa20365e0077b9363f0c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Tachycardia 71 96",
+      "sha256": "289485812de5f8316b2892a987dc27638dca7c134631b572ec683791447021cc"
+    },
+    "study/98s/sentence/aad37a46ad52bfaee431@aad37a46ad52bfaee4319a3a10a1d268bdd4db506a8c9e21c1c7d12d7ed1534c": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Levothyroxine Absorption and Metabolism",
+      "firstSix": "Recommendation Because co-administration of food and",
+      "sha256": "d23dcda4f98d8bea184e318fd19b031d5b4b46371a3834262849c7e8d4c82e67"
+    },
+    "study/98s/row/3e303026ac247b182b1d@3e303026ac247b182b1d4f2d051d3f381e94fb1e6e7e507c86fde3b56d741981": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
+      "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857"
+    },
+    "study/98s/sentence/f79b86ea98e522281fdb@f79b86ea98e522281fdb8943ccbf9cf6c16dbdcd018ee8527c38918c182ac8d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Primary hypothyroidism is largely due to",
+      "sha256": "d27ab8074c07e3f3a3e77104338bb7beeb353c2d2964f74ccd9fde8ea2f6b139"
+    },
+    "study/98s/sentence/025ae0d7cdabaf772f52@025ae0d7cdabaf772f524242b62cfd78228e16145b1b0c332762812a34e1a5d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Additional diagnostic testing does not need",
+      "sha256": "660b1ed27c3c6716a7248778ec7b06c7cc18a37e1e4459ef9770697449f5e1c2"
+    },
+    "study/98s/row/2fc40c9c74b4dc93c7d1@2fc40c9c74b4dc93c7d1a6551c5d3f3249359b1ea810c334064b7a23e8a78c41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Central hypothyroidism is a rare cause",
+      "sha256": "ba2f6054ddca70140dd578aec4ae9ac709ad4f9bb5f881a72b5bcb990bfdd0ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "TABLE 98-6 CAUSES OF HYPOTHYROIDISM IN",
+          "sha256": "0e1b807349bb2fd7fb25bc0bd470472c30726fb472183500193324f5b15a6a48"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "When variability in TSH levels occurs",
+          "sha256": "f835dcf7e1f11ed78f449c2fd7e0e70006c842f6e5e09fa95c5c1dd5ec3efa45"
+        }
+      ]
+    },
+    "study/98s/sentence/2d27908cba943d6d85f5@2d27908cba943d6d85f5c1eff39aa00f585bd3bbd496293da2d05dbe71ed74ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Radioiodine scanning is the definitive way",
+      "sha256": "d829d6edf6f5b7c63c90725d6aa016c9b8ceab1bd8c69efb070413aac472f1d1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "It does not provide valid results",
+          "sha256": "7ca4c21490e727177bc634415a6a200e6861215fd43c0555e3f8def93e4c99a6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Measurement of thyroid receptor antibodies TRAb",
+          "sha256": "9ce02bc35d1c0ed634404434f6574ec44c6b020de6a6bf2bbccf05b72f7c193b"
+        }
+      ]
+    },
+    "study/98s/sentence/e70b706c2dcc8dc92d6a@e70b706c2dcc8dc92d6a0d12fd9c7dfdb4a924a8a1b96b421d405de2e0d293b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "These unfortunate historical terms frequently cause",
+      "sha256": "4ad7441180124e66413bac521d9d55bd54044ef2c19e0639ad85b913fe91e51e"
+    },
+    "study/98s/sentence/45df99aac21600054f80@45df99aac21600054f8032afecbb5074c9a34b55511df4946fc5763bc04bc511": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "These goiters often have a substernal",
+      "sha256": "0b05302ed100182fd118c4e62d5c61fc65ae3b6ae57a34d16150e7ed16deb2df",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "Flow-volume loop evaluation through pulmonary function",
+          "sha256": "1d53ba65d5e1a6bd7415f7dd73fbded348e41959a49cc5161f1c898f9671d288"
+        }
+      ]
+    },
+    "study/98s/sentence/9cb508943ff3d869cdea@9cb508943ff3d869cdea2a312d6601b31b3dac83f5a2c5deba93587261a79d15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "If an increase in TSH occurs",
+      "sha256": "19d7ede3348e3065aa75be237e8a0075f9b0f8565684e59afe285fcaed8f069d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "After exclusion of these drugs and",
+          "sha256": "a130ab4018c33b0acd05f65e398313a9b82c7dde2523d32d5f10177b777cb91e"
+        }
+      ]
+    },
+    "study/98s/sentence/c9b84b7de1e1b8b19d1b@c9b84b7de1e1b8b19d1bb0d192fc2705b4a8af3dfebcf054a4ab1080e73fd5e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "However because false negatives do occur",
+      "sha256": "39b3282b135e41099db190623ceb0392c40d43bd6668cfecaddf6905e4ffba3b"
+    },
+    "study/98s/sentence/ac0c159d99f750ebb254@ac0c159d99f750ebb254b31d8ec04ac988958740229bd8df5c6445d2bc0ff7bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1546",
+      "firstSix": "The increase in TSH with normal",
+      "sha256": "dc6d9c3a352257f4709d0a3830a7798ba05195dabda1527762a7cd159c6b2ea6"
+    },
+    "study/98s/sentence/84a180eff791bcfce265@84a180eff791bcfce26511a392a341e62b985bc1959fc9d19c8718883d393ecc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1546",
+      "firstSix": "The prevalence of thyroid autoantibodies increases",
+      "sha256": "3dfee7da29cd89b21bdce4fc4854d9708b33f43ad5d8aa0e498ab976efa712c6"
+    },
+    "study/98s/sentence/83c7eeeaa912d86803b0@83c7eeeaa912d86803b05e8042525c205d948e32a77f5e8ae67cf9a7226548c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1545",
+      "firstSix": "Nevertheless the prevalence of all forms",
+      "sha256": "a0f9ac52bbd6b95b7fee93ebb2ef258aaa989780985c9b0b395c3f86a93ea926",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1553",
+          "firstSix": "Screening Because the adverse effects of",
+          "sha256": "74a2c1e189e8fb7ae103014ffa3856f8cb0174230723fae579b9dfb88eb76404"
+        }
+      ]
+    },
+    "study/98s/sentence/35a290d61a4eddca85ad@35a290d61a4eddca85ad192da6224e8f216006ea2e41f64825dc49ad8285b481": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Treatment with thyroid hormone without hydrocortisone",
+      "sha256": "70ed2e5dc5cd1f88be777aba09e5a5e9a81550cf314e6a2cd751d1ecc7b8ee99"
+    },
+    "study/98s/sentence/e0a26bb8be65c9823d17@e0a26bb8be65c9823d17fffbf3afb23b5dd3003ae9d1ae5c9a39887d7281c880": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "In thyroid storm central nervous and",
+      "sha256": "2cc60a191c528a66e35929ad4e09db5c6ad5c24ee5a82216cb9cd82d16e14dbe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1549",
+          "firstSix": "Such patients usually require hospitalization and",
+          "sha256": "bdc97bfff990bca5f11e430f2c364e05ec1f3b45a1284139d1e2b2cbde311084"
+        }
+      ]
+    },
+    "study/98s/row/7e4084e6ee4812a62b22@7e4084e6ee4812a62b222346f6f4f7d15d05f1ed7f5a6be21d19bfeb6a935967": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Otherwise it is a useful test",
+      "sha256": "e3af60b4d3e41a9047787ff61c8da433c5952ea10e7e9fa629af5c68db13da7e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1549",
+          "firstSix": "Less commonly leakage of thyroid hormone",
+          "sha256": "fccab160a0a7d4962aba7df4fefb6a034e274f32ee82d09141f59a5f92ae172d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Patients who do not respond may",
+          "sha256": "924f7c79db7d92dc028e29d8f752934edaca08b2b919ced5078d98cda2e6c955"
+        }
+      ]
+    },
+    "study/98s/sentence/92515de6992235728c5b@92515de6992235728c5b8096d41057e6724a5c9d6201ba573fef3212661cf591": {
+      "source": "Harrison 22e",
+      "locator": "p. 3040",
+      "firstSix": "There are two major forms of",
+      "sha256": "94d2c91eaa8e8dbacb87efcd75531bfe8fb56e3159378fabc0a2a8ded115b4c0"
+    },
+    "study/98s/sentence/8237f6d071a91e81a7bd@8237f6d071a91e81a7bd802c1a5eea35130f44e6b0759d5e56a4a07eea73399a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1546",
+      "firstSix": "TBG concentrations do not change with",
+      "sha256": "c7cc1af75bbff95ad362e78205171bc0e014bc074ff0aec270daf09e6a74ffc6"
+    },
+    "study/98s/sentence/ca46d1fe42e4952d4b72@ca46d1fe42e4952d4b72840a56a31ab2bad5cf76fc0d32179d41974c5d4c6ddb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "Care should be taken to avoid",
+      "sha256": "7221861f9c4d6f21bcf4b6565fa078335421b45180e99e45759d71bbce40b5d3"
+    },
+    "study/98s/sentence/bc83497e8b2426e5bcd9@bc83497e8b2426e5bcd9e08562c297833b8cf717414c6462d65f962f157c5944": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "As many as 40 of older",
+      "sha256": "d2ab978aeadbb434cd313cc6fccf74ddeb65b4d452cb4008c7e36b0c479ea211",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "Potential risks from iatrogenic hyperthyroidism parallel",
+          "sha256": "ebb51856e3d98b3d10bcfa7a67e538e1ce480293ad8e7f41299c056d62a92bdc"
+        }
+      ]
+    },
+    "study/98s/row/f6e606c51b27eeb3d5c5@f6e606c51b27eeb3d5c5404a73ea2ae31f5dc5841458eb3e31d0d911ea1207d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "In younger people Graves disease is",
+      "sha256": "78443a899c689cba4894c0dc1cb2ee6a67dccefd7eb167e918bd06784c71a64f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Concomitant imaging may discriminate between diffuse",
+          "sha256": "12e7029bd15608d78cb5c4f0d89a86e65ed59cc03986b635a8768e393fcb0478"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1550",
+          "firstSix": "Autonomous nodules can be treated definitively",
+          "sha256": "203a91e3d77b2ec64aa8a09d0e38181853008a9bf267add8df09e56db36ab492"
+        }
+      ]
+    },
+    "study/98s/sentence/371846b5a2d2443ef401@371846b5a2d2443ef401d2bb1c5d5714d151ae9cab0dcc8b6424ca190127a1be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1550",
+      "firstSix": "Furthermore there are multiple causes of",
+      "sha256": "6a44d8a961c9c961bd8e2fedc65bffefc3f99b7ff6d3174fcf8f127e60d1909e"
+    },
+    "study/98s/row/d3cd23fc873a29372ad1@d3cd23fc873a29372ad1ed200663e4d2b6c3b978058d8d6076223ff0448d2c5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "In patients with underlying thyroid nodular",
+      "sha256": "00ee52694efbe669c970a213d1243b07723ab9c270d8346285ea4e34478ae86e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3040",
+          "firstSix": "High doses of antithyroid drugs can",
+          "sha256": "a9d18f37a1dd2ed1f6fd21726905e0c6db46e578119842d4a0f931c542942757"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1547",
+          "firstSix": "This can be treated acutely with",
+          "sha256": "5a7cd0c6fe70f7101b3e9d5cee6587444971a9e915a65a1c5a23444a844a3098"
+        }
+      ]
+    },
+    "study/98s/sentence/5132586779d1ce61e342@5132586779d1ce61e342aeab942622cbb1620f62f37eb9091e698df086aa723f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Subclinical hypothyroidism Subclinical hypothyroidism is defined",
+      "sha256": "22a53ad63c9bf31ec752da78359a23d1e83423b1b65072f71234ba052a53fff7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "Subclinical Hyperthyroidism Subclinical hyperthyroidism is defined",
+          "sha256": "74e1d95760c50a781fb3e4df40a9967b9b45fa418df71068a8cb372fe63d7d06"
+        }
+      ]
+    },
+    "study/98s/sentence/08a03f64821ed72c0497@08a03f64821ed72c04977ea828d68dbe36e5f42a56e861f034db330e74933108": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Thyroid cancer can be of follicular",
+      "sha256": "68d8d24ce8c2eb0c6cf0890905e5e60c23449b8a7571ce004b4ce64445747059",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "Thyroid lymphoma and metastases to the",
+          "sha256": "b99083e542e6777b1d41ffedb22de64bdd29ed4f3aaadc9f5b3832d04fef1495"
+        }
+      ]
+    },
+    "study/98s/row/13b6c13c9895442925b1@13b6c13c9895442925b1beb793691c7873dac3a0980faa1ba4ed64e0dd5b5dad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+    },
+    "study/98s/sentence/2647359f3b50e7a4fefb@2647359f3b50e7a4fefbabfa6515736f48c5bfa52361d10cfe3a1c07f2f06877": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "4 Treatment initiation considerations Thyrotropin level",
+      "sha256": "6c4ad3649117dcd873847a20de79ef5322bf0729bcb0adaeab5714bd2d5c4951",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1554",
+          "firstSix": "Consider treatment with levothyroxine LT4 in",
+          "sha256": "acab9732fda356754a651392cd67d37a19b68f4dd1090f7f8e2cd49c1f653451"
+        }
+      ]
+    },
+    "study/98s/sentence/d581d7eee3d071cbb63e@d581d7eee3d071cbb63eb25cbea2f860292e02e002fd36233afedc3809156956": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "Pathologic evaluation shows increased frequency of",
+      "sha256": "21251dcbacea3995962365caaa1bcafc45e83ecededcf8946bf5577278662ba1"
+    },
+    "study/98s/sentence/23357a2c1a2b5e8f329d@23357a2c1a2b5e8f329d8a1ea83733cbbebfb649c9435bffb5c8444fbdf58330": {
+      "source": "Harrison 22e",
+      "locator": "p. 3032",
+      "firstSix": "External warming is indicated only if",
+      "sha256": "d34f7a84952d93db54deab48330d7318c623eedba3972c51d952822afff49a38"
+    },
+    "study/98s/row/746edccc6e8763c8fc6b@746edccc6e8763c8fc6b4ccacc275fbdf6b11bfdcf18aa9320a7b24978b62285": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Weight loss 50 51",
+      "sha256": "68d36c77a60ff0b97653ffbed4ee831a57414c02b2ef4eb7025c26222773b635"
+    },
+    "study/98s/sentence/b8181c1579432e9b04c9@b8181c1579432e9b04c9b9e7e414705d0eff1c7f3e62cb3b0c52719aae9043a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "Impact of Drugs and Medical Conditions",
+      "sha256": "6396500e41ea7d1eefb5c14bf155b5f8a394533b6cfa453e8a42589f28339efe"
+    },
+    "study/98s/sentence/0bf861b409cfac1ab700@0bf861b409cfac1ab700cb97915e9789dfd21e0607c7716f1c10889c39261804": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Patients with multiple nodules have the",
+      "sha256": "6824dac34c7c87dc520d62aa35c50a2fae6afa8b3f124675b83682f48740e6bc"
+    },
+    "study/98s/row/83c27f4ccebf8c3c08f3@431337e2aed2832c2f3ef8c462d387021abe6108104e1623738d5bef10f2552e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "A TSH concentration of 7 mIU/L",
+      "sha256": "5047a74319bcbd9d6495ab0c286cc651bb12a5450c56377919aadd39fba9f1ea"
+    },
+    "study/98s/sentence/67f133356cc0ff9549be@67f133356cc0ff9549be9bf9bcb1933985f2eedd3d17d6fde3960f22d12d6b59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
+      "sha256": "85710817be04d5ff48b014a1010c8518c2fa9b711acd4ee07513b8a17f917239"
+    },
+    "study/98s/sentence/f47f1edc44ed92664871@f47f1edc44ed92664871471b0cf8f463813788468c23680c12f52a36c2827e26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Treatment of precipitating factors and supportive",
+      "sha256": "36d62f7217157dc0773706f001741f8b89caa1acaaa337d41846d3e81e43267d"
+    },
+    "study/98s/sentence/80e2bd253302ee3c1871@80e2bd253302ee3c1871a8f5f78ac09a97937478f65388024b57070c0ea6a148": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
+    },
+    "study/98s/row/b403599e906a78c54d8a@2c59ad4c92e24dbb090ccf8b0be8d43ea1b1004b3dcc48817d97e6a9d1bc2f96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Thyroid hormone replacement with T4 or",
+      "sha256": "fe4d2157572e2c1766950997f565f2bcade10015b431b13697067cd391eec85a"
+    },
+    "study/98s/sentence/a112afd77407fb29b884@a112afd77407fb29b8840d71e4068afda28b3b0c0bc01093ba2dac14f4f3ae1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "This effect is compensated by increased",
+      "sha256": "24c15352cd1dc2781bd9bf5ca22179ab7dd65b667f95df5f3956799ee390d566",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "When TBG concentration or binding is",
+          "sha256": "cfd6a61bdc9b5b981cdab74674fe767bddd1bf0c14c37a955d48e5f6b687fb8d"
+        }
+      ]
+    },
+    "study/98s/sentence/69664051b50eeb9347f9@69664051b50eeb9347f949909fe44a3b02e0640fcf52aeca7e984d3092df8e47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "When variability in TSH levels occurs",
+      "sha256": "f835dcf7e1f11ed78f449c2fd7e0e70006c842f6e5e09fa95c5c1dd5ec3efa45"
+    },
+    "study/98s/sentence/9356a8579c10ea3dc379@9356a8579c10ea3dc379d6f1afb0afd925f1c5569bf5b7045c1d7804f4ca292f": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Myxedema Coma",
+      "firstSix": "Oral therapy or other enteral therapy",
+      "sha256": "13f12ef8707cc7fc4919661cf38d1924c6ed73c64b1444a257d33a434c2146b3"
+    },
+    "study/98s/sentence/1dabe96a90ee643a716d@1dabe96a90ee643a716dc441512727460ba0f08c29001927b77dc5ed406dc9c8": {
+      "source": "guidelines/NICE-NG145-2023-thyroid-disease-recommendations.html",
+      "locator": "section: 1.9.8",
+      "firstSix": "Repeat thyroid ultrasound and TSH measurement",
+      "sha256": "65a3b6374a0c381827c3719021820604da22de8c6cf7017771ebf4b2bf17c69e"
+    },
+    "study/98s/sentence/06dbb2ca1f5393bae3cc@06dbb2ca1f5393bae3cce1b2ba5ff2e3074ba943dd38d0fffd6888c7ae772e7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+      "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+    },
+    "study/98s/sentence/ae0f1146f6b29cd65939@ae0f1146f6b29cd6593915fdb9dbd0cca984f31a36bfe3f50aeac4d6e9151fa0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "In patients with underlying thyroid pathology",
+      "sha256": "390a0cd839c75ed34f320761bc33ff0517d186e139542cb48ae4052a8c37a9a6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "All compounds containing iodine including amiodarone",
+          "sha256": "39d00231a65867b351991bfff3c9c6806d93140c7ed24bd23e3c5fc8584477f1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1549",
+          "firstSix": "Acute worsening of thyrotoxicosis can be",
+          "sha256": "e522cb22717eb3b6c3329178b7418d7d405907d73df300fac88e980a9b39dd5b"
+        }
+      ]
+    },
+    "study/98s/sentence/04d4ce5276e9816d11d1@04d4ce5276e9816d11d1cda0a09b6bf6deefb7d96c5242409d1d6123ec7d6272": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "In patients with a normal underlying",
+      "sha256": "fab5c713b072194db7152ddbf0f057f7d36a561338d953244b44dc5c620487ab",
+      "also": [
+        {
+          "source": "guidelines/PMC5869486-Bartalena-2018-ETA-guidelines-amiodarone-associated-thyroid-dysfunction-fulltext.html",
+          "locator": "section: How Does Amiodarone Affect Thyroid Function Tests in Euthyroid Subjects?",
+          "firstSix": "After 3 months of therapy a",
+          "sha256": "4289f149826132757166e3f8fadea58a5291fa14e17398da2f40d23895416d15"
+        }
+      ]
+    },
+    "study/98s/sentence/07ae0a70957041293f0a@07ae0a70957041293f0ae549e0b52c3dc517c7dafbd27caf84127d5a0fb0ce9c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3032",
+      "firstSix": "In the elderly especially patients with",
+      "sha256": "bc9ba72fcf2ce6f55ca9275bf4f821506170ccae6aab55eb7b73f53faa269cee"
+    },
+    "study/98s/sentence/ed79ba715242dcb7a6e9@ed79ba715242dcb7a6e97a86552e989b11ac9dce9e3145d46655b6f42338a8ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Patients with the full constellation of",
+      "sha256": "224d600175dda95a7e85191d7dab6e6ee2214f8b9160a5f3506055e5b90d6282"
+    },
+    "study/98s/sentence/dfbf483018f230500b54@dfbf483018f230500b54bf5d70fcfb07961f0bd76eaed4fdd6257debd541653e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "Annual follow-up thyrotropin measurement of asymptomatic",
+      "sha256": "93f3fcf5f0cc48d56c6a775629bf6866628bfa2372d37184a371fd8e16903385"
+    },
+    "study/98s/sentence/0da48c3216aea1127371@0da48c3216aea112737161172b6e44e41127c6ce0a0613be7d1345345eb53288": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1554",
+      "firstSix": "If the 95 confidence interval is",
+      "sha256": "66659083e19cb01b140effac98df33d14c8764224a0193956d365518b3396000"
+    },
+    "study/98s/row/83c27f4ccebf8c3c08f3@b3b608a29a4b24a82f9d80647108e5d2bdf25d211471d03240bc204028a57369": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Subclinical hyperthyroidism in older people increases",
+      "sha256": "da815aa1250d3ec8ddbee4775626392fc1dbceaa47f002799aa0abeab920cb8b"
+    },
+    "study/98s/row/983d9e6717ce145175b3@42a62799d073529c5efbb9c947da527513bbe163944d38806c78f1467f802221": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Repeat testing is recommended 3 to",
+      "sha256": "23855fff23980b5d0a6210278dbf821440f97c536cb1a7588bbfd5297f492b62"
+    },
+    "study/98s/row/b403599e906a78c54d8a@8aa5ff2d9a96148caed9e6c63c753c622203b485d83218c33ab8eab362988605": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Hypothyroidism Overt hyperthyroidism is defined as",
+      "sha256": "6b2c6593c4381fa6df72484ae10fee3f1a5575837f12e30a632dabddee5d1531",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1545",
+          "firstSix": "Overt hyperthyroidism and overt hypothyroidism may",
+          "sha256": "0c3e3b78ac67d4e609351b1bb08e8f47097e08b1b04a2260013830b19758125a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3039",
+          "firstSix": "Treatment of NTI with thyroid hormone",
+          "sha256": "cd4a44ab5e4d52cdb7a7661db207f7233d2562d564305d3d246dc2978d014968"
+        }
+      ]
+    },
+    "study/98s/row/799c75880bd55aef813a@bdd824dc5d8f2ed0d2c8ad31d54777c4f68e46a014d58dbd6155bc4f38ca387e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "It is not useful to measure",
+      "sha256": "b8ba46b3f76cdb1d1153c74ff8d75eb725c25b2a7c48d701621c5af86b696b57"
+    },
+    "study/98s/row/145e88f9ce2e76d25649@8643200a51f596473cf9e3b3aa855861123c5f6e47e3a85de38dbd1ac0fae281": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Therefore repeat testing is recommended in",
+      "sha256": "0dceda121ce9f8dacc83254df9e7fa4465ffd76531076fc1660707156ec3fa5c"
+    },
+    "study/98s/row/d787f033b8b8cceb20da@37ecb57ec5f8e91914c779bcca20360b792460f062fbcf7221bef558ff447c5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "Current recommendations support treatment of older",
+      "sha256": "d533de450985bfc66fc9790ce41c4b6cca0f905854febc4515fec6c050ad10dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "The therapeutic options are the same",
+          "sha256": "e8873859bb80ce3cf35404625b000a2fb94f628348077b330b7d16a60214535d"
+        }
+      ]
+    },
+    "study/98s/row/04bb74061508deb4342a@d88c7f712b4da30c1d4e0034dea17de277924ece01b9fe692e7569c1d9032baf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
+    },
+    "study/98s/row/a70def05fd2fb81e6c09@ef14d3c5c72bc836c48dc394b4d9715ef4a90d9770f78597321e03c732720986": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Medullary thyroid carcinoma should be treated",
+      "sha256": "e0e0bbe555f47eb4bbd18b80865f4a0737f8d2487cc04c9a9f013d6b85ddbce1"
+    },
+    "study/98s/row/a70def05fd2fb81e6c09@3310a29db0a9b1f9aefe60fbd586b2d679b77d1a3612aba63a324ec0148f821e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "For extensive nodal disease or local",
+      "sha256": "ac92ebeae108966a44c2e7a9c201226a1e9c13776863d02f34f1c2a6703cbb80"
+    },
+    "study/98s/row/ad136a0f4e0f17487a0d@bc251866607e8266fff399f58a859f00abe9113c8ec733535b9ee73fcdfeb112": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Thyroidectomy radiotherapy and chemotherapy have limited",
+      "sha256": "d474be99022c9cfb8f17f63ac5112253dcd2b5faaba76bb12d3a692b61b50026"
+    },
+    "study/98s/row/cae866128eb6b78ca323@a8a23fc0bcce855ddd4154d5291d58bc22812098788926d37339cd19280364d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "A subset of patients requires additional",
+      "sha256": "7ea3e01528fedc13519eac462a7fc5334f299ba1b0940f6dcc26f7e49da8187b"
+    },
+    "study/98s/row/f04558b621d9bd3e7a47@57f0db04d45cc8cc2a9500e7c5d81bd88dd85c1df6aa3071b802a958098c66ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Treatment with radiation and chemotherapy and",
+      "sha256": "5afda3a489b4bdf70a7c7da9b2f7185f11e3f0de651291d2f9df8fbb66fe4c35"
+    },
+    "study/98s/row/ad136a0f4e0f17487a0d@4a144d088efb93fe33e4bc8a451dd9ec01ef4a8950755f59038bef0e4f505a7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Patients with anaplastic thyroid carcinoma often",
+      "sha256": "4a7d4c8faef4af7b77036c88bdf16f4a0424f5a81522ba3dd725bcb025855b98"
+    },
+    "study/98s/row/04bb74061508deb4342a@78f6390c580f062e74bf5cd4f0497d1853a80250f60644c8e85824f9dde3bd5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
+    },
+    "study/98s/row/ad136a0f4e0f17487a0d@bef1694aaa7cda7c191391f7e0cbabce0c4bddf45bad53e9f9606484064988bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "It has the worst prognosis of",
+      "sha256": "8ff91cf89655540a4e659221427a799c648d21f1612fcec5ddf89312bef3b465"
+    },
+    "study/98s/row/f04558b621d9bd3e7a47@5a57434739cb8d35dab2de4c1f5a2ad721865124b7a9d62e1942442bb4dd98d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Like anaplastic thyroid carcinoma it presents",
+      "sha256": "717d8cd5925cc279a5bc8338d007276173154f70c0a17a06b83e79614bf65c26",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "Treatment with radiation and chemotherapy and",
+          "sha256": "5afda3a489b4bdf70a7c7da9b2f7185f11e3f0de651291d2f9df8fbb66fe4c35"
+        }
+      ]
+    },
+    "study/98s/row/366e9223a9e2e6d2ccc0@6ccc05e90d66e981b1ce1e8b37361187899f027da193a223115fc5f3559b3090": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "Nodules with either atypia of undetermined",
+          "sha256": "ce2e213bcae29df99211fd3234f15b9ffa6e02d6611e86603f350bad7b463b57"
+        }
+      ]
+    },
+    "study/98s/row/a70def05fd2fb81e6c09@eb897c3b3a5b8b47a104754f84092701e5f25c4100fa342595b65f8ae1b9266b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Tyrosine kinase inhibitors have been used",
+      "sha256": "a3abc27607656a2cb2b0cc75716c907045cfd6ee138676c1ef8eaff7c6815209"
+    },
+    "study/98s/row/f04558b621d9bd3e7a47@c079a4989458c190793aad586229d13c58c0f174c62a5f0d02819c4c64c1e71c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "A characteristic asymmetrical pseudocystic pattern is",
+      "sha256": "3d590015d6e33749b7ee05b7691ed37d9b424e698ffafdeeaf9b8384e850f663"
+    },
+    "study/98s/row/f04558b621d9bd3e7a47@4e077acba808bf794a2a10b8ba1bfe7d9e772172cc231753e675831e08a32e00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Large needle or surgical biopsy is",
+      "sha256": "90c69d93e399bd21a203c214fec0878a4101eb419f7ba73ffeeecd49b8fb596b"
+    },
+    "study/98s/row/cae866128eb6b78ca323@68c60392b99728bf4be84b4eafd9add3365ee665ded57efdf376a2922000ff00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Surgery is the primary modality for",
+      "sha256": "066da8cea307cb86ab4a667cb007976db81702b9bd38efcf560b22b2ee78f10e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "This surgery should be performed by",
+          "sha256": "0b6afbe4466468c59ab6f046913bf21852169089b3245606ea6f5de6719330c6"
+        }
+      ]
+    },
+    "study/98s/row/ad136a0f4e0f17487a0d@10d9150e136ae093d35c75ad5d79a8c8e04c3c0687d739315b1500b3610bf305": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Thyroidectomy radiotherapy and chemotherapy have limited",
+      "sha256": "d474be99022c9cfb8f17f63ac5112253dcd2b5faaba76bb12d3a692b61b50026"
+    },
+    "study/98s/row/a70def05fd2fb81e6c09@653833e399000e234d1337897d2f62ec4241d7be8155572ae01dd867dc8fe41f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Medullary thyroid carcinoma should be treated",
+      "sha256": "e0e0bbe555f47eb4bbd18b80865f4a0737f8d2487cc04c9a9f013d6b85ddbce1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1556",
+          "firstSix": "All patients with medullary thyroid carcinoma",
+          "sha256": "687aae4fb1ffb3272d99a092ed27c36eea27f20085c0c3a39eee5cc9a7b0d97e"
+        }
+      ]
     }
   },
   "corrections": {
@@ -496447,8 +498597,8 @@
       "change": "130a1fab4e3eccfc7601c602bba369c9b6793acc3405c518cf73d1eedf4739d9"
     },
     "study/98s": {
-      "issue": "lost-facts-2612/98s",
-      "change": "9500e3d73410cc912c14646773102b52ed73e14511dd71902fd74e16a9fe4ef3"
+      "issue": "law-2612/s98/98s",
+      "change": "6a8e1f109bc63478fda96425447415b1bb7099962a02b1a01e2677d0e1efb077"
     },
     "question/mcq-7009604b410469fb5561dce7": {
       "issue": "explanation-contrast",

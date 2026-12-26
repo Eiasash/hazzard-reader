@@ -2349,7 +2349,7 @@
     "study-target": [
       "98s",
       "full",
-      "older adults show multisystem symptoms without a"
+      "confusion in the old only"
     ]
   },
   "mcq-7f9940fce334df01e560b5ee": {
@@ -3748,7 +3748,7 @@
     "study-target": [
       "98s",
       "full",
-      "iodine amiodarone lithium interferon α interleukin 2"
+      "high dose prednisone other corticosteroids or dopamine"
     ]
   },
   "mcq-cbd8494292b80a90f3292def": {
@@ -12983,7 +12983,7 @@
     "study-target": [
       "98s",
       "full",
-      "low risk disease targets the lower half"
+      "low risk disease tsh in the lower half of the"
     ]
   },
   "mcq-86b4aab3131f75e1e2a4cdd4": {
@@ -15496,7 +15496,7 @@
     "study-target": [
       "98s",
       "full",
-      "draw cortisol then start iv hydrocortisone before or with thyroid hormone"
+      "draw cortisol then give iv hydrocortisone first before any thyroid hormone"
     ]
   },
   "pq-16abb55cbfc1b78c": {
@@ -17563,6 +17563,97 @@
       "99s",
       "full",
       "the kidney clears part of the insulin so the dose must often be cut substantially"
+    ]
+  },
+  "mcq-766aecb1c1359ae07b51af4b": {
+    "study-target": [
+      "98s",
+      "full",
+      "then give iv hydrocortisone first before any thyroid hormone"
+    ]
+  },
+  "mcq-efb2165a67b659aa508edeff": {
+    "study-target": [
+      "98s",
+      "full",
+      "repeat the tests in a few weeks or a couple of months"
+    ]
+  },
+  "mcq-b9a15ea73b528886155ee992": {
+    "study-target": [
+      "98s",
+      "full",
+      "tsh may rise for the first 3 months free t4"
+    ]
+  },
+  "mcq-453eb1451ecfa285a10933de": {
+    "study-target": [
+      "98s",
+      "full",
+      "the solid 2 cm nodule with microcalcifications needs fna"
+    ]
+  },
+  "mcq-73208d3bcb5312abed0b44aa": {
+    "study-target": [
+      "98s",
+      "full",
+      "iron also in multivitamins calcium carbonate aluminum hydroxide"
+    ]
+  },
+  "mcq-02bd4d5ac321fb03ca1d5e62": {
+    "study-target": [
+      "98s",
+      "full",
+      "in 8 to 14 weeks in a small trial"
+    ]
+  },
+  "mcq-af57ecd77b2b3894df010e23": {
+    "study-target": [
+      "98s",
+      "full",
+      "tsh rises gradually while free t4 stays stable"
+    ]
+  },
+  "mcq-9bddccff96cb66a3829e208c": {
+    "study-target": [
+      "98s",
+      "full",
+      "if he is tired cold or constipated check tsh first"
+    ]
+  },
+  "mcq-b2542a05496f3c5c65789a5f": {
+    "study-target": [
+      "98s",
+      "full",
+      "then give iv hydrocortisone first before any thyroid hormone"
+    ]
+  },
+  "mcq-6593d3a8fd894eded1a95488": {
+    "study-target": [
+      "98s",
+      "full",
+      "microcalcifications on ultrasound a high risk sign"
+    ]
+  },
+  "mcq-7400870fc10d03a49c2e9070": {
+    "study-target": [
+      "98s",
+      "full",
+      "limit of tsh is 7 5 miu l at 80"
+    ]
+  },
+  "mcq-614440aa6ac525d6d42ed6f2": {
+    "study-target": [
+      "98s",
+      "full",
+      "corticosteroid methimazole and a beta blocker were all accepted"
+    ]
+  },
+  "mcq-804b6ad2cccaa569c0b6acaf": {
+    "study-target": [
+      "98s",
+      "full",
+      "repeat the tests in a few weeks or a couple of months"
     ]
   }
 }
