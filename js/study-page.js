@@ -359,6 +359,19 @@ window.HazzardStudyPage = (() => {
       for(let n=heading;n&&n!==end;){
         const next=n.nextSibling;body.append(n);n=next;
       }
+      // Keep the clinical takeaway with the visible teaching. The longer
+      // reference sections and exam links end the article.
+      const firstFold=body.querySelector('details.reading-extra');
+      const takeaway=card.querySelector(':scope > ul');
+      if(tagged&&firstFold&&takeaway){
+        const previous=firstFold.previousElementSibling;
+        const endOfTeaching=/^Memory hook:/i.test(previous?.textContent.trim())?previous:firstFold;
+        const list=endOfTeaching.previousElementSibling;
+        if(list?.matches('ul')){
+          list.append(...takeaway.children);
+          takeaway.remove();
+        }else endOfTeaching.before(takeaway);
+      }
       card.prepend(body);
     }
   }
