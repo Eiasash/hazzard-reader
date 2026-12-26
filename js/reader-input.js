@@ -464,6 +464,9 @@ function installPointRail(main){
 // whitespace between sentence units and inline elements gets the same ink.
 function installSavedHighlightPaint(main){
   if(!window.CSS?.highlights||typeof Highlight!=='function')return;
+  // WebKit can register a range without painting it. Leave the saved
+  // marker backgrounds and underlines in place on iOS and desktop WebKit.
+  if(CSS.supports('-webkit-touch-callout','none')||CSS.supports('-webkit-hyphens','none'))return;
   const colours=['yellow','green','blue','pink','purple'];
   const marker='[data-marked]';
   let scheduled=false;
