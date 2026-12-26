@@ -65,7 +65,8 @@ Even prednisone 5 mg or dexamethasone 0.75 mg a day is more than many older pati
 | Situation | Dose |
 |---|---|
 | **To compare** | Prednisone 10 mg equals about 40 mg of hydrocortisone. |
-| **Fever, or another minor illness** | **Exam:** more than usual, by the same rule, unless he exceeds 10 mg a day, or dexamethasone 1 mg (2026).<br>**Now:** below 10 mg, take 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course. From 10 mg (dexamethasone 1 mg), usually no increase. |
+| **Fever, or another minor illness: exam** | More than usual, by the same rule, unless he exceeds 10 mg a day, or dexamethasone 1 mg (2026). |
+| **The same: now** | Below 10 mg: 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course.<br>From 10 mg (dexamethasone 1 mg): usually no increase. |
 | **Local anesthesia** | Below 10 mg: 10 mg in all, one hour before. |
 | **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once, whatever his dose. |
 | **Operation, or admission with infection** | The same hydrocortisone as above, also when he stopped within the past year without proven recovery.<br>On prednisone 50 mg (hydrocortisone 200 mg) or more: usually no increase, if absorbed. |
@@ -116,12 +117,20 @@ First repeat the calcium. Ionized calcium reads falsely high when the sample wai
 
 If still high, measure **intact PTH** first, then 25-hydroxyvitamin D for accompanying deficiency.
 
-**The causes by the PTH**
+**The PTH is high or high-normal**
 
-| PTH | Think of |
-|---|---|
-| **High or high-normal** | Usually **primary hyperparathyroidism**.<br>Also tertiary hyperparathyroidism, lithium and, rarely, ectopic PTH.<br>Familial hypocalciuric hypercalcemia: 24-hour urine calcium and creatinine rule it out. |
-| **Low** | **Malignancy** leads, via multiple myeloma osteolysis or bone metastases.<br>PTH-related peptide: squamous lung, kidney, breast, bladder, ovary.<br>1,25-dihydroxyvitamin D: lymphoma.<br>Also a thiazide, milk-alkali syndrome, too much vitamin D or A, granulomatous disease, acute kidney injury, immobility with cancer or Paget disease, hyperthyroidism, adrenal insufficiency. |
+- Usually **primary hyperparathyroidism**.
+- Also tertiary hyperparathyroidism, lithium and, rarely, ectopic PTH.
+- Familial hypocalciuric hypercalcemia: 24-hour urine calcium and creatinine rule it out.
+
+**The PTH is low**
+
+- **Malignancy** leads, via multiple myeloma osteolysis or bone metastases.
+- PTH-related peptide: squamous lung, kidney, breast, bladder, ovary.
+- 1,25-dihydroxyvitamin D: lymphoma.
+- Also a thiazide, milk-alkali syndrome, too much vitamin D or A, granulomatous disease, acute kidney injury, immobility with cancer or Paget disease, hyperthyroidism, adrenal insufficiency.
+
+**Clues**
 
 - **Exam:** acute confusion, creatinine 3, calcium 11.5 and a low PTH: look for **multiple myeloma**, not tertiary hyperparathyroidism (2024).
 - A low PTH makes cancer the first thing to look for, also in known primary hyperparathyroidism.
@@ -143,13 +152,18 @@ About 80% have no symptoms. An older patient may have fatigue, **proximal weakne
 
 **Exam:** cognitive decline fits; distal weakness, chest pain and diarrhea do not (Basic, 2023).
 
-**Any one of these is enough to consider surgery**
+**Any one of these is enough to consider surgery (exam)**
 
-| Look at | Enough is |
-|---|---|
-| **Calcium or symptoms** | **Exam:** >1 mg/dL above upper limit, symptoms, or the patient's wish, knowing risks and benefits.<br>**Now:** also age under 50 alone<span class="study-source-link"> (Fifth International Workshop, 2022)</span>. |
-| **Bone** | **Exam:** T-score below −2.5 at any site, the radius too, or a vertebral fracture.<br>**Now:** exactly −2.5 counts too. |
-| **Kidney** | **Exam:** creatinine clearance <60 mL/min, urine calcium >400 mg in 24 hours, or a stone or nephrocalcinosis on imaging, even silent.<br>**Now:** urine calcium >300 mg in men, >250 mg in women. Harrison also asks for raised stone risk. |
+- calcium >1 mg/dL above upper limit, or symptoms
+- the patient's wish, knowing risks and benefits
+- T-score below −2.5 at any site, the radius too, or a vertebral fracture
+- creatinine clearance <60 mL/min, urine calcium >400 mg in 24 hours, or a stone or nephrocalcinosis on imaging, even silent
+
+**Now also:**
+
+- age under 50 alone<span class="study-source-link"> (Fifth International Workshop, 2022)</span>
+- a T-score of exactly −2.5
+- urine calcium >300 mg in men, >250 mg in women; Harrison also asks for raised stone risk
 
 **Not a reason:** a T-score of −2.1 (osteopenia), a high coronary calcium score, or Chvostek and Trousseau signs, which mean low calcium.
 
@@ -294,9 +308,11 @@ After menopause a high prolactin does no known harm by itself.
 
 | Prolactin (ng/mL) | Think of, and do |
 |---|---|
-| **Mild: 20 to 50** | A drug, hypothyroidism or sampling stress.<br>Repeat after 15 min sitting, check TSH and drugs.<br>The drug may go on: lowering prolactin rarely helps.<br>Refer a man with low testosterone whose LH and FSH are not high: look for another cause. |
+| **Mild: 20 to 50** | A drug, hypothyroidism or sampling stress.<br>Repeat after 15 min sitting, check TSH and drugs.<br>The drug may go on: lowering prolactin rarely helps. |
 | **Modest: 50 to 250** | A prolactinoma or several causes.<br>Endocrinologist: other pituitary hormones and imaging, before testosterone or cabergoline. |
 | **Severe: above 250** | Nearly always a large prolactinoma.<br>Endocrinologist: imaging and other pituitary hormones. |
+
+After a mild rise, refer a man with low testosterone whose LH and FSH are not high: look for another cause.
 
 **Dopamine agonists shrink large prolactinomas.** When shrinking helps, they come first, even if the optic chiasm is compressed and he is fit for surgery.
 
@@ -327,14 +343,14 @@ Most adrenal masses found by chance are benign and make no hormone. Those that m
 
 **Adrenal mass found by chance on a CT**
 
-| What you find | What it means, and what next |
-|---|---|
-| **10 Hounsfield units (HU) or less** | If homogeneous on CT without contrast, it is fat: neither cancer nor pheochromocytoma.<br>**Exam:** most experts repeat imaging until growth is under 5 mm in 12 months. Cancer is then very unlikely.<br>**Now:** no further imaging, whatever its size<span class="study-source-link"> (ESE/ENSAT, 2023)</span>. |
-| **Above 10 HU** | It may be a pheochromocytoma. Test for it once he is well (below).<br>Repeat imaging by the same exam rule. |
-| **Over 4 cm** | Cancer is more likely. If it is also inhomogeneous or above 20 HU, it usually needs surgery<span class="study-source-link"> (ESE/ENSAT, 2023)</span>. |
-| **It grows** | Above 10 HU, growth of at least 5 mm and over 20% within 12 months suggests cancer. Discuss surgery, even if it makes no hormone. |
-| **Hypertension or low potassium** | It may be primary aldosteronism, even with normal pressure if the low potassium is unexplained. Measure aldosterone and renin. |
-| **Any mass** | It may make slightly too much cortisol.<br>**Exam:** testing is controversial.<br>**Now:** 1 mg dexamethasone overnight, except in frail patients with a short life expectancy. Cortisol above **1.8 µg/dL** is abnormal<span class="study-source-link"> (ESE/ENSAT, 2023)</span>: look for hypertension, diabetes, high lipids and osteoporosis. |
+- **10 Hounsfield units (HU) or less:** if homogeneous on CT without contrast, it is fat: neither cancer nor pheochromocytoma. **Exam:** most experts repeat imaging until growth is under 5 mm in 12 months. Cancer is then very unlikely. **Now:** no further imaging, whatever its size<span class="study-source-link"> (ESE/ENSAT, 2023)</span>.
+- **Above 10 HU:** it may be a pheochromocytoma. Test for it once he is well (below). Repeat imaging by the same exam rule.
+- **Over 4 cm:** cancer is more likely. If it is also inhomogeneous or above 20 HU, it usually needs surgery<span class="study-source-link"> (ESE/ENSAT, 2023)</span>.
+- **It grows:** above 10 HU, growth of at least 5 mm and over 20% within 12 months suggests cancer. Discuss surgery, even if it makes no hormone.
+- **Hypertension or low potassium:** it may be primary aldosteronism, even with normal pressure if the low potassium is unexplained. Measure aldosterone and renin.
+- **Any mass** may make slightly too much cortisol. **Exam:** testing is controversial. **Now:** 1 mg dexamethasone overnight, except in frail patients with a short life expectancy.
+
+Cortisol above **1.8 µg/dL** is abnormal<span class="study-source-link"> (ESE/ENSAT, 2023)</span>: look for hypertension, diabetes, high lipids and osteoporosis.
 
 ### Primary aldosteronism
 
@@ -381,13 +397,13 @@ Below 20 ng/mL, with or at risk of osteoporosis or falls, check:
 
 <span id="vitamin-d-treatment"></span>**Vitamin D dose**
 
-| Situation | Level, signs and dose |
-|---|---|
-| **Mild to moderate deficiency** | Below 30 ng/mL, down to 15 to 20. Usually no symptoms.<br>D2 or D3 **800 to 1,000 IU daily**. |
-| **Severe deficiency** | Below 15, or below 20 at high risk of fractures or falls.<br>When it is chronic, with secondary hyperparathyroidism, it may bring cramps from low calcium, bone pain, fractures from osteomalacia, weak muscles and falls.<br>D3 2,000 IU daily for 6 to 12 months. Or D2 50,000 IU **weekly** for 8 to 12 weeks, then D3 800 to 1,000 IU daily. |
-| **Malabsorption** | It stays low despite tablets.<br>Much higher D3 and calcium doses. |
-| **Kidney disease stage 5** | The kidney activates too little.<br>May need calcitriol: refer. |
-| **Too much** | **High calcium in the urine first**, later in blood.<br>Early toxicity above 90 ng/mL, severe above 150.<br>Safe limit: D3 4,000 IU daily. |
+- **Mild to moderate deficiency**, below 30 ng/mL, down to 15 to 20, usually without symptoms: D2 or D3 **800 to 1,000 IU daily**.
+- **Severe deficiency**, below 15, or below 20 at high risk of fractures or falls: D3 2,000 IU daily for 6 to 12 months. Or D2 50,000 IU **weekly** for 8 to 12 weeks, then D3 800 to 1,000 IU daily.
+- **Malabsorption:** it stays low despite tablets. Much higher D3 and calcium doses.
+- **Kidney disease stage 5:** the kidney activates too little. May need calcitriol: refer.
+- **Too much:** high calcium in the urine first, later in blood. Early toxicity above 90 ng/mL, severe above 150. Safe limit: D3 4,000 IU daily.
+
+When severe deficiency is chronic, with secondary hyperparathyroidism, it may bring cramps from low calcium, bone pain, fractures from osteomalacia, weak muscles and falls.
 
 Calcium should total **1,000 to 1,200 mg daily** with food (about 250 per dairy serving). <a href="?chapter=51s&amp;focus=full">Osteoporosis</a> has its own targets and warns against high single doses.
 

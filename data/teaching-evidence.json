@@ -520351,12 +520351,6 @@
       "firstSix": "These symptoms and signs may appear",
       "sha256": "fb82d32bb3cb6fa1a0daeb7c10ea4a529322915b0737e059ce8e2029b2c1084c"
     },
-    "study/97s/sentence/dd62bba5342c8332e2af@dd62bba5342c8332e2afcb17612d898633c9a54948bb5c8a6a10c957bb3e0ae4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1526",
-      "firstSix": "Parathyroid surgery should be considered in",
-      "sha256": "970e303c1463c121efe90c512b84f35651596f22d044eb0c3e61347e63995097"
-    },
     "study/97s/sentence/c7756f3095563f9049de@c7756f3095563f9049de180050fc8f3a7065138ef404d3165be02655c835ad5d": {
       "source": "guidelines/PubMed-39556468-Paccou-2024-ECTS-GIOP-guideline-abstract.xml",
       "locator": "section: RESULTS",
@@ -521885,12 +521879,6 @@
         }
       ]
     },
-    "study/97s/sentence/75a60026d064dfdbe4c3@75a60026d064dfdbe4c36a902092e6634be484bfd7810cdbd3c3b9a951c0431a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "Corrected serum total calcium should be",
-      "sha256": "6a0a560a0d4fa002f2b89c4b955491b34e124a2a03aeb931693a6993dd0571dc"
-    },
     "study/97s/row/9784508ae999104ac03b@9784508ae999104ac03b17a51b237f689d394ce19e672e101a4b108c95f1685e": {
       "source": "Hazzard 8e",
       "locator": "p. 1530",
@@ -522183,26 +522171,6 @@
       "firstSix": "Testosterone should be used with caution",
       "sha256": "1fdce0b9ed09bd382a9ef93854452dc0417ffdfec7b108fc4b72374edabe643f"
     },
-    "study/97s/row/3dfb74e97ed4a2fe4f72@19a59bce818860e13e8d92046ee6441f379c00b8002f22a4461fbdad7417a307": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Low radiodensity due to fat content",
-      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257",
-      "also": [
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Abstract",
-          "firstSix": "Regarding the criteria of benign adrenal",
-          "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "There is no consensus on follow-up",
-          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-        }
-      ]
-    },
     "study/97s/row/45dec162dea3feff1f57@2e124067d36809e8a041fd997ef157eac2a69544774e27970a5d24183d9664d3": {
       "source": "Hazzard 8e",
       "locator": "p. 1532",
@@ -522222,26 +522190,6 @@
       "locator": "p. 1531",
       "firstSix": "A late dose may cause insomnia",
       "sha256": "1f43f44b267d38cb1aee74c966740f82302ae3a1ae43d433cb5678aab7405e4c"
-    },
-    "study/97s/row/c6a12f19d1ed61c42bd3@808ea917d23119c3e39ec9b106db537704dd7df65f321d95f3f2ef6d608dfecb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Adrenal incidentalomas of higher density must",
-      "sha256": "35de989434a957c68b41dee2fe739c1a511a452912f441cf70abbfe11232fc15",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3064",
-          "firstSix": "after 6-12 months e 1 mg-DST",
-          "sha256": "baedf139374115d8c077a74a85ff3b66b5de89d6a04cf3a53d7b342d842d3ade"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1533",
-          "firstSix": "Screening for pheochromocytoma is done by",
-          "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58"
-        }
-      ]
     },
     "study/97s/row/642d63e3594e56d887d7@914f54f133338811b941ed6d65894f311f6b488102dac7ba7d2d1d68bc6a12fd": {
       "source": "Hazzard 8e",
@@ -522263,26 +522211,6 @@
       "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
       "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
     },
-    "study/97s/row/228b56f8679de6a50329@36a724f68cfbf630b7281083d597b332e538a7a4e748ecb25932441cfb34f38d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Finally there is controversy about the",
-      "sha256": "74b7a1371fe0205bb27c521327250c21ac3468a44c33c5110adf9d5be4598d13",
-      "also": [
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Initially hormonal evaluation",
-          "firstSix": "A notable addition to the 2023",
-          "sha256": "f1c12f6e506e4db0b418b5b77ef0e913eb7ebba7e74ae12a7e32996f6a39d588"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3063",
-          "firstSix": "Cortisol excess is the most observed",
-          "sha256": "1a54af3269247bf663613854ade2930abd99551ba517a5489806b7651acdda9f"
-        }
-      ]
-    },
     "study/97s/sentence/8b02d663289f4ee54e9a@8b02d663289f4ee54e9a5c561b6f6df4da374c021ac388a055c72258b7107c72": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
@@ -522296,12 +522224,6 @@
           "sha256": "fde4518f91b713ef95a9677ef4e0e83ff2d10f999891dffe52a5f604919c73b3"
         }
       ]
-    },
-    "study/97s/row/3dfb74e97ed4a2fe4f72@60531836d53b15c7cffc1ff424ca39ce41d83222551bafcce3557fa9a8a8c504": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "There is no consensus on follow-up",
-      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
     },
     "study/97s/row/e27655b1957f4ea5905b@e27655b1957f4ea5905b00e962e2b8970780ef9e9e3624934fe55e8207d95686": {
       "source": "Hazzard 8e",
@@ -522349,40 +522271,6 @@
       "firstSix": "On the other hand primary hypoadrenalism",
       "sha256": "e75c807bb025b261e79bb4286bb7aa23386d03c5ee60e5eae8a62abfcb78fd1f"
     },
-    "study/97s/row/228b56f8679de6a50329@80cdeebc60435ee7c6eddd154110181e031c884e9b7062e843eb46e366ebea3c": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Terminology: mild autonomous cortisol secretion",
-      "firstSix": "Therefore the 2023 ESE guideline defines",
-      "sha256": "4abc8a6f5515e23deb423b059f6ab70b245f65d7e6a14db14372cc8c1fe852d7",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3064",
-          "firstSix": "Clinically overt hormone No evidence fascia",
-          "sha256": "326e11076f4764c18d2e47aaed2b8be4b8006e08423330d5b7152d5b526829ca"
-        }
-      ]
-    },
-    "study/97s/row/fd34c200fba073a3fca4@7cc7b6c64814e54fb3969926c832c6435d45ef71dce70717193f29436f9a9e0f": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Indeterminate adrenal masses: an individualized approach in a multidisciplinary team meeting",
-      "firstSix": "Surgical treatment is considered if the",
-      "sha256": "7f6656ca4ba750668ef9a4faa288a29799c67c87dfcee5fe1d119d613866d77b"
-    },
-    "study/97s/row/9591565478bf584f342a@84a91fb80291b284a8b3467b4f5b137905f32e7e4344d94dcea24342feee4277": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Early biochemical indications of vitamin D",
-      "sha256": "97ccb85fe56b0d57abe094a664b0c90cd014f3ec6c446d5ba42396214b82ad21",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "The risk of vitamin D toxicity",
-          "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
-        }
-      ]
-    },
     "study/97s/row/45dec162dea3feff1f57@d8b911cd999ee93542b1894ccb0f572b987e9b233897cc88e4390c70501c295c": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
@@ -522396,18 +522284,6 @@
           "sha256": "0f96f5103fce9f511824cc8dd404b9caf7d34d1a38264e2a9ec21d7032613f4b"
         }
       ]
-    },
-    "study/97s/row/3dfb74e97ed4a2fe4f72@bd3803512d77c9045b32cea6cc66fc2437f5bf4d37a3118787b7054ef631f3c3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "There is no consensus on follow-up",
-      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-    },
-    "study/97s/row/228b56f8679de6a50329@475d2ac9e9975a16903b1d26ffae3c191e9aa610bc279652b5d50a95f13c21aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Finally there is controversy about the",
-      "sha256": "74b7a1371fe0205bb27c521327250c21ac3468a44c33c5110adf9d5be4598d13"
     },
     "study/97s/sentence/8ee413e662f6f2aa2bbd@8ee413e662f6f2aa2bbd5203940763310c3635470ffe23b2d7c36a7c26758ba0": {
       "source": "Hazzard 8e",
@@ -522449,79 +522325,11 @@
         }
       ]
     },
-    "study/97s/row/97a79f7030c28350a8ca@26116062f578bd01e37ce3da481bc06df23bef57be35da32af2b917cab550858": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Table 8.Suggested glucocorticoid regimens in patients",
-      "sha256": "f4bf33ba7ce210eae86e617211d7a33330f947726fce280b63fde0be8afbb8ba"
-    },
     "study/97s/row/642d63e3594e56d887d7@1d62dae5968183a039aa8c8264b8afe475e4f238874c7ef162670bda82869443": {
       "source": "Hazzard 8e",
       "locator": "p. 1535",
       "firstSix": "Patients treated with testosterone should have",
       "sha256": "fd8666c6555804fabde2a47c066bced13ecda8cc0410e9c2a288efdec0139863"
-    },
-    "study/97s/row/527b005e646cffdadaf4@214d4c6ef67acd3b390602dcc1e9d6c53521781210fdb0b63b09d4cf680cf88d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "For example a patient with adrenal",
-      "sha256": "84b2cc0bce757c883b953fff7796aa9733e5c062470591f0895bd31f61ad342f",
-      "also": [
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Initially hormonal evaluation",
-          "firstSix": "All guidelines recommend obtaining the plasma",
-          "sha256": "5a28e98de21344251b36faff09377d2756a673203b7aa0465848c7406c2b8986"
-        }
-      ]
-    },
-    "study/97s/row/164f8d6d0b0a5917904c@63a88ef6ccfbc8c13e808f307a3fcd0808c3bb47fe694c387e07434c0964cba0": {
-      "source": "Harrison 22e",
-      "locator": "p. 3065",
-      "firstSix": "In adrenal masses with suspicious imaging",
-      "sha256": "668312080af03cc5df31ec6ccceae424f57825e36c69662b54fcda6c0e8610a8",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3064",
-          "firstSix": "after 3-6 months No further imaging",
-          "sha256": "9c677a8600c35553a6a24fa9e4f7b51a3cda620f3d6c19ac1d5980a4becab7ad"
-        }
-      ]
-    },
-    "study/97s/row/fd34c200fba073a3fca4@2d156b995d2f3209a139913eb22c04c0646d073a20c8077b9479e7cfa75dcfb2": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Indeterminate adrenal masses: an individualized approach in a multidisciplinary team meeting",
-      "firstSix": "However in the ESE guideline growth",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "There is no consensus on follow-up",
-          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-        },
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Benign adrenal masses: homogeneous and ≤10 HU on unenhanced CT, irrespective of size",
-          "firstSix": "Evidence indicates that values of 10",
-          "sha256": "9825f26eef5ed59e98486269b551a5b06f4cbef327b09cff9c3d76456bb17994"
-        }
-      ]
-    },
-    "study/97s/row/e3a71c93fb79485df42e@57a1b5ed1e1807251627d8709e20158dc0e91aa30fe814744d44f5d9e4fd5ed3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with CKD stage 5 may",
-      "sha256": "022a6cc4be5c8066179384bba69bc28945ef2efb4a1752b089d11523db13a667",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "Older persons demonstrate numerous risk factors",
-          "sha256": "aa06d5a5e6c569b000e2d9cf144aa4bd6e596e542fbdba09f11ee00aa74bf827"
-        }
-      ]
     },
     "study/97s/row/db3c9be7f3c365224700@db3c9be7f3c365224700f6c4408e31a2818aa17de77c5e9d666364bfd158d2ff": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
@@ -522541,74 +522349,6 @@
       "firstSix": "Patients who develop erythrocytosis should be",
       "sha256": "53b2b1686b602575ca6c5ed07959d82f5eb1c7c539eef71fba32b202ef102d41"
     },
-    "study/97s/row/5339da2c8669479a5007@1869ecf77b2290f3ed822d670739f5c49d40cfce7891732956d4af90c44620e5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "cancer 1 25 OH vitamin D-dependent",
-          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
-        }
-      ]
-    },
-    "study/97s/row/c923d548dfd5c08c89cf@899df927714051114e9e44e2326600adb611dfe9d6676cbf044a29a113cb1841": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Individuals with gastrointestinal malabsorption require much",
-      "sha256": "b874a36f65cf9a2f281ad7d48405bf7048ba3d20039ac132545f50cbdefb0819",
-      "also": [
-        {
-          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-          "locator": "PDF p. 16",
-          "firstSix": "Adults with ongoing malabsorption may require",
-          "sha256": "19b4b68e6db7cc15f7b2997586e7dab6bc454f11c40da8c5c14e3d36f284dfe8"
-        }
-      ]
-    },
-    "study/97s/row/4d08c20b25c85a76a3c0@353dc275797d5f8dd528b6f886a9dcf93e718e5e8eac027e108337d45c6cbd29": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Older patients with mild to moderate",
-      "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1526",
-          "firstSix": "Vitamin D deficiency is defined by",
-          "sha256": "cac09733e5b61d837368659ab8c0ed1c7b846af4493c7ec1ef822d1860a89f28"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "Clinical manifestations Most patients with mild",
-          "sha256": "1a55306524d1ec60b8bb2b0b87108b6f8e4a1c869377ddbe7e58734a84657e28"
-        }
-      ]
-    },
-    "study/97s/row/7db2dc1170c65da218d6@cec94bbb40c131af742f2f527544ef0569c20aed369227fb715d69eba30d6795": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "Patients 65 years or older with",
-      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "Serum prolactin measurement should be repeated",
-          "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "Women and eugonadal men 65 years",
-          "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
-        }
-      ]
-    },
     "study/97s/row/55f40f83aec9c2ca090b@322800a32e213dff68f3da0134759df2e7527809fa097c6d2b8ceb2f7f49afca": {
       "source": "Hazzard 8e",
       "locator": "p. 1528",
@@ -522620,34 +522360,6 @@
           "locator": "p. 1528",
           "firstSix": "These patients should be referred to",
           "sha256": "f3f6330401b9fd9667845ee8d2e12ea8de3535787f8505a4a797ecf94f6398d1"
-        }
-      ]
-    },
-    "study/97s/row/228b56f8679de6a50329@f12a65981d8fdaf412f0719822fc3087dd2746f93b3f8af937674f2dc956c668": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Initially hormonal evaluation",
-      "firstSix": "All guidelines recommend a clinical assessment",
-      "sha256": "438f08e5ec0e2f426b300a45a5d18647f7645dc14a7f6a1d4acbb8e79b291b70",
-      "also": [
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Initially hormonal evaluation",
-          "firstSix": "A notable addition to the 2023",
-          "sha256": "f1c12f6e506e4db0b418b5b77ef0e913eb7ebba7e74ae12a7e32996f6a39d588"
-        }
-      ]
-    },
-    "study/97s/row/97a79f7030c28350a8ca@e1a7b228add9a1f3e2e01b53b62d83fe601c20e793bd484b3d08d4ba8bb11c8b": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Continue for 2-5 days until well",
-      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117",
-      "also": [
-        {
-          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-          "locator": "section: Rationale",
-          "firstSix": "Continue for 2-5 days until well",
-          "sha256": "aa45c84f205a7aa64488a3d6c1f7254a667375b7d21f0b2f77dc16c77c34f3ac"
         }
       ]
     },
@@ -522664,12 +522376,6 @@
           "sha256": "20f9b233d31d407e4beead36e21d3ad8006aff1b68627a8a0fdef3726696fc8c"
         }
       ]
-    },
-    "study/97s/row/3dfb74e97ed4a2fe4f72@19a19dd4b636c3c2115e732334e59b0138292ddec3821559f57a0f325f1dfb3a": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Regarding the criteria of benign adrenal",
-      "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
     },
     "study/97s/row/3f723ae229eb8c0f3f7c@e702001b5bfffd9105c7e63d7cf9b2e5c16a529e998ed39b5ee9b6c405c6ed30": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
@@ -522703,43 +522409,11 @@
       "firstSix": "The duration and dose of the",
       "sha256": "7251e58b07acc0e1cf7c8279890094d935b33908a4a98955f190273640c03a6e"
     },
-    "study/97s/row/24b723fe6cf2d0a984b6@59263cb4c872247775c82347e7257c4b3bfb8ea2ffc9abfb1a8dfb73e6dbe1fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Alternatively severely vitamin D deficient patients",
-      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
-    },
     "study/97s/row/fbdbbaa76eef3dd6643e@8a084418a53f1119a456222288cf016b3ecb317b677422f7615f5b0dacf9fb47": {
       "source": "Hazzard 8e",
       "locator": "p. 1536",
       "firstSix": "Monitoring of prostate-specific antigen PSA and",
       "sha256": "72495a54b7e3ec2ee8f75db61de3f81980972189df12b72c445e5b983cf8015a"
-    },
-    "study/97s/row/164f8d6d0b0a5917904c@2330ec6a6d11b56967da3f777313b76e9b9584f3b1243121d36ef34a4b3a7d50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Masses greater than 4 cm are",
-      "sha256": "6ab2a8f94e91e92ca7c743e8c8ebd8622ba0fbac25379880f7479535284a3d11",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3065",
-          "firstSix": "In adrenal masses with suspicious imaging",
-          "sha256": "668312080af03cc5df31ec6ccceae424f57825e36c69662b54fcda6c0e8610a8"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3064",
-          "firstSix": "after 3-6 months No further imaging",
-          "sha256": "9c677a8600c35553a6a24fa9e4f7b51a3cda620f3d6c19ac1d5980a4becab7ad"
-        }
-      ],
-      "conversions": [
-        {
-          "from": "40 mm",
-          "to": "4 cm"
-        }
-      ]
     },
     "study/97s/row/fbdbbaa76eef3dd6643e@3595215e84de89ae671c1afe99b84c3001e0ac44e7d20bbc381405025a4a7741": {
       "source": "Hazzard 8e",
@@ -522758,46 +522432,6 @@
           "locator": "p. 1536",
           "firstSix": "In men younger than 70 years",
           "sha256": "c0c79d3497f89828f18689751088649014d11f578d7565d566589dfa59a63734"
-        }
-      ]
-    },
-    "study/97s/row/7db2dc1170c65da218d6@51d638153a0177d9d8076ed7f9116527b3c5da595107169dad601cfb516afbcc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "Mild hyperprolactinemia rarely causes hypogonadotropic hypogonadism",
-      "sha256": "93d13847b79ce48c683a1f973331bd218d8616ed931b3fd5861c8896019ff329",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1534",
-          "firstSix": "Serum luteinizing hormone LH and folliclestimulating",
-          "sha256": "c4b3c384c50769ff4d7c1d3fd862c81b1f63204140d55ef86054f1e6508f1250"
-        }
-      ]
-    },
-    "study/97s/row/c6a12f19d1ed61c42bd3@985bbe08375b250c8b8abb561591a77234a716e16478a8fcd313f701b07cca7d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "There is no consensus on follow-up",
-      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-    },
-    "study/97s/row/24b723fe6cf2d0a984b6@30ba52d7a58d0ba0913d32b5a23d9a53f6e1750d721481593ca42d08968e35b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with severe vitamin D deficiency",
-      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "Alternatively severely vitamin D deficient patients",
-          "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "with secondary hyperparathyroidism may have cramps",
-          "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb"
         }
       ]
     },
@@ -522821,88 +522455,6 @@
       "firstSix": "If symptomatic improvement does not occur",
       "sha256": "a868457ba154f08771a4747cb8acb192d53dab2b5b679f4cf08edcb188f234b0"
     },
-    "study/97s/row/c6a12f19d1ed61c42bd3@e60662a474ddf6d943330016b9522e1d20ad805fc071416e99d6fcec5685767f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1533",
-      "firstSix": "Screening for pheochromocytoma is done by",
-      "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "There is no consensus on follow-up",
-          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-        }
-      ]
-    },
-    "study/97s/row/7db2dc1170c65da218d6@3b334dbacec4c13baf0a8dfc430f89542a9914977e25d42951070d472dce6d60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "The patient's medication list should be",
-      "sha256": "6835d87dcecedd16732edce71bd16674d45aa6d84e5bf9c559cd3e94e6be0643",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "Patients 65 years or older with",
-          "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7"
-        }
-      ]
-    },
-    "study/97s/row/9591565478bf584f342a@13059328f546cac62c94591c0f830b00d73452a24fc0212a8e5fcf39e872805b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "The first indication of over-treatment with",
-      "sha256": "f4d267b2b11f488882d77d013120f2aacf62b263a71fcea609f5244b6ef80ebf",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "Early biochemical indications of vitamin D",
-          "sha256": "97ccb85fe56b0d57abe094a664b0c90cd014f3ec6c446d5ba42396214b82ad21"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "The risk of vitamin D toxicity",
-          "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
-        }
-      ]
-    },
-    "study/97s/row/4d08c20b25c85a76a3c0@71620cc8b5062afea6a5f796257ab648bc7be70fba81a906525cd6dd84643cd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Clinical manifestations Most patients with mild",
-      "sha256": "1a55306524d1ec60b8bb2b0b87108b6f8e4a1c869377ddbe7e58734a84657e28"
-    },
-    "study/97s/row/24b723fe6cf2d0a984b6@edc4cb3f206cd8d4d108c5dc49b6db04ae512b2c67ab3113ca2c508c34ab7d13": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "with secondary hyperparathyroidism may have cramps",
-      "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "Patients with chronic severe vitamin D",
-          "sha256": "0a75b1c7575bc508ca37a54c227e7910e3658df3c642099e75b3119c79303cf4"
-        }
-      ]
-    },
-    "study/97s/row/5339da2c8669479a5007@56aeb33ab836cfd76250720ad0cc9663d9e993ab23ac9112676c4ce61696a9ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "cancer 1 25 OH vitamin D-dependent",
-      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3281",
-          "firstSix": "A third mechanism leading to malignancy-associated",
-          "sha256": "c04bfa67a564bec7cfd0f701e8da03c31115fb139a5d869f0065eef80a0969d0"
-        }
-      ]
-    },
     "study/97s/row/07a709b7f0fc0bd49df0@07a709b7f0fc0bd49df0909cd27578439673030980efd9de850544f617b4395e": {
       "source": "Harrison 22e",
       "locator": "p. 3068",
@@ -522917,83 +522469,17 @@
         }
       ]
     },
-    "study/97s/row/5339da2c8669479a5007@8784801bcce0c896d0a93a845c82c2689163fcd26d24f642b852b1c2ab2c8c68": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "cancer 1 25 OH vitamin D-dependent",
-          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
-        }
-      ]
-    },
-    "study/97s/row/9d4621f5671d6c20a2cc@f1fc78a975c47b3f560dbe1dd709a5f1207457d8d9481f6a654e13f3e56b4a1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "cancer 1 25 OH vitamin D-dependent",
-      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
-    },
     "study/97s/sentence/970b6654f56e9b8bdc16@970b6654f56e9b8bdc169f22ca65443ed29f4f2ceb6a84323f305961ae88c68f": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
       "firstSix": "On the other hand primary hypoadrenalism",
       "sha256": "e75c807bb025b261e79bb4286bb7aa23386d03c5ee60e5eae8a62abfcb78fd1f"
     },
-    "study/97s/row/ace8de7266eb51bfa1ea@f8c348d26d987a36bc141a862949f5aa62423f81f321fc555f2286ba55a0e7dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
-      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
-      "also": [
-        {
-          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
-          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-          "firstSix": "Thus surgery is mandatory for symptomatic",
-          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
-        }
-      ]
-    },
     "study/97s/row/4833cca9318dcd87988a@d5d5a3dd66919fcdc470137701fc87962258f362b8939620324855b6a375c6d2": {
       "source": "Hazzard 8e",
       "locator": "p. 1536",
       "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
       "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
-    },
-    "study/97s/row/87a056ae7fad30d479e2@0305283db94dd970b7cc2b194233081076c3032a05bbcc2fa0d300b591bcad21": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
-      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "Off-guidelines surgery is considered for some",
-          "sha256": "00a51bae6858cdfa9373c4495948b8bdca3dc473f0540a60e4100d84e39fdcee"
-        },
-        {
-          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
-          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-          "firstSix": "Thus surgery is mandatory for symptomatic",
-          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
-        }
-      ]
-    },
-    "study/97s/row/4d08c20b25c85a76a3c0@b2e3f92ae08ba8565bb128ac300ca361edcecd8af8858844b2ff7d1835c8d95a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Older patients with mild to moderate",
-      "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040"
-    },
-    "study/97s/row/24b723fe6cf2d0a984b6@cd458ecb7af18980c59bd4431dd9ff8b6bba13fdc277b6eaec479b3e1c1c2d4e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with severe vitamin D deficiency",
-      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f"
     },
     "study/97s/row/5e5a3875bb4a3cb72659@b3bb0a5f1e6a764231b83c7371f73b5942e2a3cab4d51a6fbc75d8f2b7a496ae": {
       "source": "Hazzard 8e",
@@ -523063,66 +522549,6 @@
         }
       ]
     },
-    "study/97s/row/9d4621f5671d6c20a2cc@95d053222ed77ffe5621ed8f1113ca13bfe72601441147460878ffc8c325ba9e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "cancer 1 25 OH vitamin D-dependent",
-          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "Finally 24-hour urine calcium and creatinine",
-          "sha256": "4564b2b5d9e638d5b730e5e8f9c27c78b01a202ba3c9c918abd8da5a6b2430e1"
-        }
-      ]
-    },
-    "study/97s/row/97a79f7030c28350a8ca@8624003945f0a5ff788cf6bea87d78179b2e17a22f42b93fedc364c09f29b774": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The management of sick days is",
-      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "The geriatrician should also reinforce the",
-          "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "The patient should seek medical evaluation",
-          "sha256": "932bb0d90a919f6680d778c0c97bfb3a926a276b35d007379ef3694115e229a1"
-        }
-      ]
-    },
-    "study/97s/row/310b804e205c022df66d@fe807c4e3ce2245fc1dc9f5f39bb077e3faef3b1545b993ec9214b8de9efc48f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
-      "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3278",
-          "firstSix": "TABLE 422-2 Guidelines for Surgery in",
-          "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "In these patients monitoring should include",
-          "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
-        }
-      ]
-    },
     "study/97s/sentence/0ac5c8299e795ea7aeee@0ac5c8299e795ea7aeee505e5bb60fa09cfc8de96230a29f220086de741fd39f": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
@@ -523135,45 +522561,11 @@
       "firstSix": "The management of sick days is",
       "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
     },
-    "study/97s/row/9d4621f5671d6c20a2cc@0d2a2e67c45c7bbc5603d6a8699387fb15b51244e1712bbb3c2fab50b365276a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "If PTH-dependent hypercalcemia is established with",
-      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-          "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
-        }
-      ]
-    },
     "study/97s/sentence/7421d282247cbf36785b@7421d282247cbf36785ba02a60d2a61d2e73cd290c674c9eca8f3b894d50e902": {
       "source": "Hazzard 8e",
       "locator": "p. 1534",
       "firstSix": "Testosterone should be used with caution",
       "sha256": "1fdce0b9ed09bd382a9ef93854452dc0417ffdfec7b108fc4b72374edabe643f"
-    },
-    "study/97s/row/310b804e205c022df66d@6d7fd136dd6fa287282588092171abfcf6f84bc222e3082fe9e89941620757be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
-      "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3278",
-          "firstSix": "TABLE 422-2 Guidelines for Surgery in",
-          "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "In these patients monitoring should include",
-          "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
-        }
-      ]
     },
     "study/97s/row/b90a701f0c1fbe251da7@b90a701f0c1fbe251da730ca7c6b18f15368cafdef932ee9fa4e161322a06ba6": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
@@ -523215,64 +522607,6 @@
         }
       ]
     },
-    "study/97s/row/e3a71c93fb79485df42e@9b8fe10d2ac97781f42606b695b5969ff0b1cfd97cfeea327dcb40868a0b94ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with CKD stage 5 may",
-      "sha256": "022a6cc4be5c8066179384bba69bc28945ef2efb4a1752b089d11523db13a667"
-    },
-    "study/97s/row/527b005e646cffdadaf4@b62cd5667e554f9bfd3dbb0ac44b46c3a1432f97eae0fb2e98ecbfe178d70e1d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "For example a patient with adrenal",
-      "sha256": "84b2cc0bce757c883b953fff7796aa9733e5c062470591f0895bd31f61ad342f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1533",
-          "firstSix": "Evaluation and management of primary hyperaldosteronism",
-          "sha256": "b1ed761f2c4f2bb330a48821dff3d483f9e52ee2aef8cb81469e446e46a75797"
-        }
-      ]
-    },
-    "study/97s/row/c923d548dfd5c08c89cf@7fe458a985402f85ce9c324f23f2add35e072c9ef16aae4f923b320b91fe7f06": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Individuals with gastrointestinal malabsorption require much",
-      "sha256": "b874a36f65cf9a2f281ad7d48405bf7048ba3d20039ac132545f50cbdefb0819"
-    },
-    "study/97s/row/87a056ae7fad30d479e2@8622c0868d468ec95040d9cd660ab5f82e183f3a697a66bb369cbd52f2f5d010": {
-      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
-      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-      "firstSix": "Thus surgery is mandatory for symptomatic",
-      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
-    },
-    "study/97s/row/ace8de7266eb51bfa1ea@e18fab243fe594b5728d3bfbbfa5ea1f8bf6ae2d7ca7cf2f2c17bafc173ee13c": {
-      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
-      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-      "firstSix": "Thus surgery is mandatory for symptomatic",
-      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
-    },
-    "study/97s/row/310b804e205c022df66d@932384cddaf78990c884b87c8e3ef655a044e77f5f37d113058d65561d374a42": {
-      "source": "Harrison 22e",
-      "locator": "p. 3278",
-      "firstSix": "TABLE 422-2 Guidelines for Surgery in",
-      "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
-    },
-    "study/97s/row/5339da2c8669479a5007@b267d9ecb5091c6bb6ea4115d675f19edc6be38f11ad8c2db3270dee541676d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "cancer 1 25 OH vitamin D-dependent",
-          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
-        }
-      ]
-    },
     "study/97s/row/ebd246820861409c7ac8@79a05f864a48ab5dd65bc76e22ce56e06c1d6b36f937610ec229dac6107eaf27": {
       "source": "Hazzard 8e",
       "locator": "p. 1536",
@@ -523292,32 +522626,6 @@
           "sha256": "565692528be64767c84876543006251517906f968530aa7fdb4577904c23ffa8"
         }
       ]
-    },
-    "study/97s/row/7db2dc1170c65da218d6@1384a8122ea0b7867946126c5a187787fda1decd1991cb4051179fe8013e253d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "Patients 65 years or older with",
-      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "Serum prolactin measurement should be repeated",
-          "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "Women and eugonadal men 65 years",
-          "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
-        }
-      ]
-    },
-    "study/97s/row/9591565478bf584f342a@9ce98ed08e48440747d9eef179318e08c16ad9598d76f8b24ca951612fea1e70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "The risk of vitamin D toxicity",
-      "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
     },
     "study/97s/sentence/e0b3ddb59cf8aedb22ff@e0b3ddb59cf8aedb22ff6f8d9dbf989a25dc268dc9f6b48fdc986b607087c063": {
       "source": "Hazzard 8e",
@@ -523496,6 +522804,736 @@
       "locator": "p. 1536",
       "firstSix": "In patients who develop a confirmed",
       "sha256": "1c0c86fad3db86b00f8dc8717218e722f624b418271589a4f5928eb5fde8ed03"
+    },
+    "study/97s/sentence/56aeb33ab836cfd76250@56aeb33ab836cfd76250720ad0cc9663d9e993ab23ac9112676c4ce61696a9ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "cancer 1 25 OH vitamin D-dependent",
+      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3281",
+          "firstSix": "A third mechanism leading to malignancy-associated",
+          "sha256": "c04bfa67a564bec7cfd0f701e8da03c31115fb139a5d869f0065eef80a0969d0"
+        }
+      ]
+    },
+    "study/97s/sentence/cd99681777c2ce724f8a@cd99681777c2ce724f8ab13fd3561f5a3dd4754fa73c6746e0758aea4a9f4185": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Low radiodensity due to fat content",
+      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257",
+      "also": [
+        {
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "Regarding the criteria of benign adrenal",
+          "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "There is no consensus on follow-up",
+          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+        }
+      ]
+    },
+    "study/97s/sentence/8784801bcce0c896d0a9@8784801bcce0c896d0a93a845c82c2689163fcd26d24f642b852b1c2ab2c8c68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        }
+      ]
+    },
+    "study/97s/sentence/f1fc78a975c47b3f560d@f1fc78a975c47b3f560dbe1dd709a5f1207457d8d9481f6a654e13f3e56b4a1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "cancer 1 25 OH vitamin D-dependent",
+      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+    },
+    "study/97s/sentence/49d15f956f119b8c1047@49d15f956f119b8c10477e35610f7f7c1533a701f7f56a130f4348644dc1bd24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1526",
+      "firstSix": "Parathyroid surgery should be considered in",
+      "sha256": "970e303c1463c121efe90c512b84f35651596f22d044eb0c3e61347e63995097"
+    },
+    "study/97s/sentence/60531836d53b15c7cffc@60531836d53b15c7cffc1ff424ca39ce41d83222551bafcce3557fa9a8a8c504": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "There is no consensus on follow-up",
+      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+    },
+    "study/97s/sentence/f13001fbb8605336fa06@80cdeebc60435ee7c6eddd154110181e031c884e9b7062e843eb46e366ebea3c": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Terminology: mild autonomous cortisol secretion",
+      "firstSix": "Therefore the 2023 ESE guideline defines",
+      "sha256": "4abc8a6f5515e23deb423b059f6ab70b245f65d7e6a14db14372cc8c1fe852d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3064",
+          "firstSix": "Clinically overt hormone No evidence fascia",
+          "sha256": "326e11076f4764c18d2e47aaed2b8be4b8006e08423330d5b7152d5b526829ca"
+        }
+      ]
+    },
+    "study/97s/sentence/7cc7b6c64814e54fb396@7cc7b6c64814e54fb3969926c832c6435d45ef71dce70717193f29436f9a9e0f": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Indeterminate adrenal masses: an individualized approach in a multidisciplinary team meeting",
+      "firstSix": "Surgical treatment is considered if the",
+      "sha256": "7f6656ca4ba750668ef9a4faa288a29799c67c87dfcee5fe1d119d613866d77b"
+    },
+    "study/97s/sentence/84a91fb80291b284a8b3@84a91fb80291b284a8b3467b4f5b137905f32e7e4344d94dcea24342feee4277": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Early biochemical indications of vitamin D",
+      "sha256": "97ccb85fe56b0d57abe094a664b0c90cd014f3ec6c446d5ba42396214b82ad21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "The risk of vitamin D toxicity",
+          "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
+        }
+      ]
+    },
+    "study/97s/sentence/bd3803512d77c9045b32@bd3803512d77c9045b32cea6cc66fc2437f5bf4d37a3118787b7054ef631f3c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "There is no consensus on follow-up",
+      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+    },
+    "study/97s/sentence/475d2ac9e9975a16903b@475d2ac9e9975a16903b1d26ffae3c191e9aa610bc279652b5d50a95f13c21aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Finally there is controversy about the",
+      "sha256": "74b7a1371fe0205bb27c521327250c21ac3468a44c33c5110adf9d5be4598d13"
+    },
+    "study/97s/sentence/95d053222ed77ffe5621@95d053222ed77ffe5621ed8f1113ca13bfe72601441147460878ffc8c325ba9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "Finally 24-hour urine calcium and creatinine",
+          "sha256": "4564b2b5d9e638d5b730e5e8f9c27c78b01a202ba3c9c918abd8da5a6b2430e1"
+        }
+      ]
+    },
+    "study/97s/sentence/63a88ef6ccfbc8c13e80@63a88ef6ccfbc8c13e808f307a3fcd0808c3bb47fe694c387e07434c0964cba0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3065",
+      "firstSix": "In adrenal masses with suspicious imaging",
+      "sha256": "668312080af03cc5df31ec6ccceae424f57825e36c69662b54fcda6c0e8610a8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3064",
+          "firstSix": "after 3-6 months No further imaging",
+          "sha256": "9c677a8600c35553a6a24fa9e4f7b51a3cda620f3d6c19ac1d5980a4becab7ad"
+        }
+      ]
+    },
+    "study/97s/sentence/9b8fe10d2ac97781f426@9b8fe10d2ac97781f42606b695b5969ff0b1cfd97cfeea327dcb40868a0b94ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Patients with CKD stage 5 may",
+      "sha256": "022a6cc4be5c8066179384bba69bc28945ef2efb4a1752b089d11523db13a667"
+    },
+    "study/97s/sentence/b62cd5667e554f9bfd3d@b62cd5667e554f9bfd3dbb0ac44b46c3a1432f97eae0fb2e98ecbfe178d70e1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "For example a patient with adrenal",
+      "sha256": "84b2cc0bce757c883b953fff7796aa9733e5c062470591f0895bd31f61ad342f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1533",
+          "firstSix": "Evaluation and management of primary hyperaldosteronism",
+          "sha256": "b1ed761f2c4f2bb330a48821dff3d483f9e52ee2aef8cb81469e446e46a75797"
+        }
+      ]
+    },
+    "study/97s/row/96485ce7173128254fa3@cec94bbb40c131af742f2f527544ef0569c20aed369227fb715d69eba30d6795": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Serum prolactin measurement should be repeated",
+          "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Women and eugonadal men 65 years",
+          "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
+        }
+      ]
+    },
+    "study/97s/sentence/7fe458a985402f85ce9c@7fe458a985402f85ce9c324f23f2add35e072c9ef16aae4f923b320b91fe7f06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Individuals with gastrointestinal malabsorption require much",
+      "sha256": "b874a36f65cf9a2f281ad7d48405bf7048ba3d20039ac132545f50cbdefb0819"
+    },
+    "study/97s/sentence/f12a65981d8fdaf412f0@f12a65981d8fdaf412f0719822fc3087dd2746f93b3f8af937674f2dc956c668": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Initially hormonal evaluation",
+      "firstSix": "All guidelines recommend a clinical assessment",
+      "sha256": "438f08e5ec0e2f426b300a45a5d18647f7645dc14a7f6a1d4acbb8e79b291b70",
+      "also": [
+        {
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Initially hormonal evaluation",
+          "firstSix": "A notable addition to the 2023",
+          "sha256": "f1c12f6e506e4db0b418b5b77ef0e913eb7ebba7e74ae12a7e32996f6a39d588"
+        }
+      ]
+    },
+    "study/97s/sentence/19a19dd4b636c3c2115e@19a19dd4b636c3c2115e732334e59b0138292ddec3821559f57a0f325f1dfb3a": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Regarding the criteria of benign adrenal",
+      "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
+    },
+    "study/97s/sentence/59263cb4c872247775c8@59263cb4c872247775c82347e7257c4b3bfb8ea2ffc9abfb1a8dfb73e6dbe1fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Alternatively severely vitamin D deficient patients",
+      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
+    },
+    "study/97s/sentence/b267d9ecb5091c6bb6ea@b267d9ecb5091c6bb6ea4115d675f19edc6be38f11ad8c2db3270dee541676d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        }
+      ]
+    },
+    "study/97s/row/96485ce7173128254fa3@1384a8122ea0b7867946126c5a187787fda1decd1991cb4051179fe8013e253d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Serum prolactin measurement should be repeated",
+          "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Women and eugonadal men 65 years",
+          "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
+        }
+      ]
+    },
+    "study/97s/sentence/985bbe08375b250c8b8a@985bbe08375b250c8b8abb561591a77234a716e16478a8fcd313f701b07cca7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "There is no consensus on follow-up",
+      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+    },
+    "study/97s/sentence/9ce98ed08e48440747d9@9ce98ed08e48440747d9eef179318e08c16ad9598d76f8b24ca951612fea1e70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "The risk of vitamin D toxicity",
+      "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
+    },
+    "study/97s/sentence/e60662a474ddf6d94333@e60662a474ddf6d943330016b9522e1d20ad805fc071416e99d6fcec5685767f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Screening for pheochromocytoma is done by",
+      "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "There is no consensus on follow-up",
+          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+        }
+      ]
+    },
+    "study/97s/row/96485ce7173128254fa3@3b334dbacec4c13baf0a8dfc430f89542a9914977e25d42951070d472dce6d60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "The patient's medication list should be",
+      "sha256": "6835d87dcecedd16732edce71bd16674d45aa6d84e5bf9c559cd3e94e6be0643",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Patients 65 years or older with",
+          "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7"
+        }
+      ]
+    },
+    "study/97s/sentence/3eceb5dba0a0bcc3d83b@3eceb5dba0a0bcc3d83b6409e2fce51bfdae7a4f50d45f00b1f7edc1125d0f6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Adrenal incidentalomas of higher density must",
+      "sha256": "35de989434a957c68b41dee2fe739c1a511a452912f441cf70abbfe11232fc15",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3064",
+          "firstSix": "after 6-12 months e 1 mg-DST",
+          "sha256": "baedf139374115d8c077a74a85ff3b66b5de89d6a04cf3a53d7b342d842d3ade"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1533",
+          "firstSix": "Screening for pheochromocytoma is done by",
+          "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58"
+        }
+      ]
+    },
+    "study/97s/sentence/61da481fa04565a987f7@61da481fa04565a987f7edd335608559b4576d584653da87cea66d31d2eb547b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Mild hyperprolactinemia rarely causes hypogonadotropic hypogonadism",
+      "sha256": "93d13847b79ce48c683a1f973331bd218d8616ed931b3fd5861c8896019ff329",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1534",
+          "firstSix": "Serum luteinizing hormone LH and folliclestimulating",
+          "sha256": "c4b3c384c50769ff4d7c1d3fd862c81b1f63204140d55ef86054f1e6508f1250"
+        }
+      ]
+    },
+    "study/97s/sentence/0ec69562817951d862be@0ec69562817951d862bed0d9741cdd4ca523196f6dbb2ed6fcbe98d338421017": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Finally there is controversy about the",
+      "sha256": "74b7a1371fe0205bb27c521327250c21ac3468a44c33c5110adf9d5be4598d13",
+      "also": [
+        {
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Initially hormonal evaluation",
+          "firstSix": "A notable addition to the 2023",
+          "sha256": "f1c12f6e506e4db0b418b5b77ef0e913eb7ebba7e74ae12a7e32996f6a39d588"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3063",
+          "firstSix": "Cortisol excess is the most observed",
+          "sha256": "1a54af3269247bf663613854ade2930abd99551ba517a5489806b7651acdda9f"
+        }
+      ]
+    },
+    "study/97s/sentence/86aa514b105ec9eca158@86aa514b105ec9eca158ec0e94327087b4b5a186e149fd0c834d8a15d8d7c52f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "It is useful to search laboratory",
+      "sha256": "9243e03072569e83af944768ddcc187deae4109ac8743d3d4b9e23669c19823d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "If PTH-dependent hypercalcemia is established with",
+          "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab"
+        }
+      ]
+    },
+    "study/97s/row/daffd866e3a009ed897b@daffd866e3a009ed897bdff9e15a2f30a237b6934a68e9b4f32c1a216f06297f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "The geriatrician should also reinforce the",
+          "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "The patient should seek medical evaluation",
+          "sha256": "932bb0d90a919f6680d778c0c97bfb3a926a276b35d007379ef3694115e229a1"
+        }
+      ]
+    },
+    "study/97s/row/b54ec76f0a6ee10f0aa6@2cff28fb2d76f101c0ec35449f8c52e1845ee7c2038e1aed99aa9f5b1b8321b9": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "Table 8.Suggested glucocorticoid regimens in patients",
+      "sha256": "f4bf33ba7ce210eae86e617211d7a33330f947726fce280b63fde0be8afbb8ba"
+    },
+    "study/97s/sentence/c0f1f2a2537e71c82064@c0f1f2a2537e71c82064f99f787edfcd4f60a5ddcccb25c367948726ca2c83e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "For example a patient with adrenal",
+      "sha256": "84b2cc0bce757c883b953fff7796aa9733e5c062470591f0895bd31f61ad342f",
+      "also": [
+        {
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Initially hormonal evaluation",
+          "firstSix": "All guidelines recommend obtaining the plasma",
+          "sha256": "5a28e98de21344251b36faff09377d2756a673203b7aa0465848c7406c2b8986"
+        }
+      ]
+    },
+    "study/97s/sentence/e4ff39a5588375791ba4@e4ff39a5588375791ba455e3e412a65e8bd7ffd88e8f12f20dffe893639393f5": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Indeterminate adrenal masses: an individualized approach in a multidisciplinary team meeting",
+      "firstSix": "However in the ESE guideline growth",
+      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "There is no consensus on follow-up",
+          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+        },
+        {
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Benign adrenal masses: homogeneous and ≤10 HU on unenhanced CT, irrespective of size",
+          "firstSix": "Evidence indicates that values of 10",
+          "sha256": "9825f26eef5ed59e98486269b551a5b06f4cbef327b09cff9c3d76456bb17994"
+        }
+      ]
+    },
+    "study/97s/sentence/795d8be57237351ba1c4@795d8be57237351ba1c41313face95eafdf2de3a2c973e725067f1240f153b3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Patients with CKD stage 5 may",
+      "sha256": "022a6cc4be5c8066179384bba69bc28945ef2efb4a1752b089d11523db13a667",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Older persons demonstrate numerous risk factors",
+          "sha256": "aa06d5a5e6c569b000e2d9cf144aa4bd6e596e542fbdba09f11ee00aa74bf827"
+        }
+      ]
+    },
+    "study/97s/sentence/d09babb8a4958bdb86f9@d09babb8a4958bdb86f99181d02a873dda258e2f1b40c59c952e9c03d67a6aaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Individuals with gastrointestinal malabsorption require much",
+      "sha256": "b874a36f65cf9a2f281ad7d48405bf7048ba3d20039ac132545f50cbdefb0819",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Adults with ongoing malabsorption may require",
+          "sha256": "19b4b68e6db7cc15f7b2997586e7dab6bc454f11c40da8c5c14e3d36f284dfe8"
+        }
+      ]
+    },
+    "study/97s/sentence/9d7a6bae8fbeef60afce@9d7a6bae8fbeef60afce1210244f5f39bdf0f4468f9ed931979147e8598875cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        }
+      ]
+    },
+    "study/97s/sentence/1851a426be36ebe0b5d8@1851a426be36ebe0b5d8a1ba924b3907443a5cd5e624093225abed15294b27c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Older patients with mild to moderate",
+      "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1526",
+          "firstSix": "Vitamin D deficiency is defined by",
+          "sha256": "cac09733e5b61d837368659ab8c0ed1c7b846af4493c7ec1ef822d1860a89f28"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Clinical manifestations Most patients with mild",
+          "sha256": "1a55306524d1ec60b8bb2b0b87108b6f8e4a1c869377ddbe7e58734a84657e28"
+        }
+      ]
+    },
+    "study/97s/sentence/edad2fc487e5a3f0b0c9@edad2fc487e5a3f0b0c96bd1da073ceda41c031ae21c2ed30372ba84a0e9067f": {
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+    },
+    "study/97s/sentence/31ac35d1b8328490d7c1@31ac35d1b8328490d7c1f4a50c5857847772dd9ba7700b68983a82b044bb345d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Masses greater than 4 cm are",
+      "sha256": "6ab2a8f94e91e92ca7c743e8c8ebd8622ba0fbac25379880f7479535284a3d11",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3065",
+          "firstSix": "In adrenal masses with suspicious imaging",
+          "sha256": "668312080af03cc5df31ec6ccceae424f57825e36c69662b54fcda6c0e8610a8"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3064",
+          "firstSix": "after 3-6 months No further imaging",
+          "sha256": "9c677a8600c35553a6a24fa9e4f7b51a3cda620f3d6c19ac1d5980a4becab7ad"
+        }
+      ]
+    },
+    "study/97s/sentence/ce069a186dfd190ae566@ce069a186dfd190ae5666cb9145799b17618a798bc3dcd03f4eb1a829b15ed39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Patients with severe vitamin D deficiency",
+      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "Alternatively severely vitamin D deficient patients",
+          "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "with secondary hyperparathyroidism may have cramps",
+          "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb"
+        }
+      ]
+    },
+    "study/97s/sentence/779c93dd658e391a01cb@779c93dd658e391a01cbd6dbeb1f1e010ed84385dbcbbc94e2fb582e4027f4be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
+      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
+      "also": [
+        {
+          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+          "firstSix": "Thus surgery is mandatory for symptomatic",
+          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+        }
+      ]
+    },
+    "study/97s/sentence/fc05b69f20440343f518@fc05b69f20440343f51872b4f9eed0c2b7cec427d79409d7739d64402f51fb6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "If PTH-dependent hypercalcemia is established with",
+      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+          "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "Corrected serum total calcium should be",
+          "sha256": "6a0a560a0d4fa002f2b89c4b955491b34e124a2a03aeb931693a6993dd0571dc"
+        }
+      ]
+    },
+    "study/97s/sentence/14a52dddd51437a595a5@14a52dddd51437a595a513196cf8ff75ae947a99ae2bcfd5104de5ce9901baab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "Primary Hyperparathyroidism Background Primary hyperparathyroidism is",
+          "sha256": "2bee63ad193e9438991cc773cb9d2bcbec3d00c2c91432bce3ffa1ab6208117c"
+        }
+      ]
+    },
+    "study/97s/row/b54ec76f0a6ee10f0aa6@5228746fe49c130cd254a23040d00945e57ac3a4fd620794447ae87b3f8b4795": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "Continue for 2-5 days until well",
+      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Rationale",
+          "firstSix": "Continue for 2-5 days until well",
+          "sha256": "aa45c84f205a7aa64488a3d6c1f7254a667375b7d21f0b2f77dc16c77c34f3ac"
+        }
+      ]
+    },
+    "study/97s/sentence/4891818443ea415ec84a@4891818443ea415ec84a16fd64ad9d185fdac1674311dce950f05c14a8f7b00b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "The first indication of over-treatment with",
+      "sha256": "f4d267b2b11f488882d77d013120f2aacf62b263a71fcea609f5244b6ef80ebf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "Early biochemical indications of vitamin D",
+          "sha256": "97ccb85fe56b0d57abe094a664b0c90cd014f3ec6c446d5ba42396214b82ad21"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "The risk of vitamin D toxicity",
+          "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
+        }
+      ]
+    },
+    "study/97s/sentence/aff8a66433ad9bb9a637@aff8a66433ad9bb9a637ce63f6630926621947cedacaead085f3493c24d2ea2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "If PTH-dependent hypercalcemia is established with",
+      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+          "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
+        }
+      ]
+    },
+    "study/97s/sentence/d3bf06beaf32fa7fa0a6@d3bf06beaf32fa7fa0a67652705a97e725b3286f2a228b947cdef02249209a4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "with secondary hyperparathyroidism may have cramps",
+      "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Patients with chronic severe vitamin D",
+          "sha256": "0a75b1c7575bc508ca37a54c227e7910e3658df3c642099e75b3119c79303cf4"
+        }
+      ]
+    },
+    "study/97s/sentence/8b07a2227e484c0761b2@8b07a2227e484c0761b2931e97d2e70d0b8d73449d4b515a376ab365ab344aaf": {
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+    },
+    "study/97s/sentence/e68e3a5cdaf43a40c34a@e68e3a5cdaf43a40c34a3952cc61161de7f2ff26c34f482e7ed340b5f269c647": {
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+    },
+    "study/97s/sentence/ad9be35d204dccb3dd64@ad9be35d204dccb3dd64cef6d25fb540282759fc6583654a856c667f06b7d239": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
+      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "Off-guidelines surgery is considered for some",
+          "sha256": "00a51bae6858cdfa9373c4495948b8bdca3dc473f0540a60e4100d84e39fdcee"
+        },
+        {
+          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+          "firstSix": "Thus surgery is mandatory for symptomatic",
+          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+        }
+      ]
+    },
+    "study/97s/sentence/f11549b36d7553bb724d@f11549b36d7553bb724d5f72814a2fcfb8f24b08755d517846385781b3c8b795": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
+      "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3278",
+          "firstSix": "TABLE 422-2 Guidelines for Surgery in",
+          "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "In these patients monitoring should include",
+          "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+        }
+      ]
+    },
+    "study/97s/sentence/ed44f7fc9c0af0e7055d@ed44f7fc9c0af0e7055d0484c4a1681fd7e83e2bd9573d72cd125bea88661a1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
+      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "Off-guidelines surgery is considered for some",
+          "sha256": "00a51bae6858cdfa9373c4495948b8bdca3dc473f0540a60e4100d84e39fdcee"
+        },
+        {
+          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+          "firstSix": "Thus surgery is mandatory for symptomatic",
+          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+        }
+      ]
+    },
+    "study/97s/sentence/f488abe139188e216dac@f488abe139188e216dacba8561c99f86ae555d9e9e814e73b21c40c2bb414ef1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
+      "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3278",
+          "firstSix": "TABLE 422-2 Guidelines for Surgery in",
+          "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "In these patients monitoring should include",
+          "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+        }
+      ]
     }
   },
   "corrections": {
