@@ -245148,12 +245148,6 @@
       "firstSix": "תוקפהJשלJההוראהJבדברJהגבלהJפיסיתJעלJסמךJהערכתJמצבJהמטופל JJ JJJJJJJJJJJJJJJJJJJJJJמוגבלתJל-J 8JJשעות J חידושJההוראהJיקבעJלפרקיJזמןJשלאJיעלוJעלJ8",
       "sha256": "54c969f97ad4f4f15dd30d77bea16fa5c01b959c7ecdabf6da2095b09af6aa41"
     },
-    "study/laws/sentence/3b842368baa46fb921be@3b842368baa46fb921be790438d422047118e8ae5d76963409321014a0675517": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 271",
-      "firstSix": "בסוף שנת2022 היו313 525 זכאים לגמלת",
-      "sha256": "e3d3b86f411d72a6f0ae3d93af6b6f759da74e182bcb14681631520f11a5c474"
-    },
     "study/laws/sentence/3bdefd69448f05b2e79e@3bdefd69448f05b2e79e10bd8d0edfcd46abb3309a856aad586934bc424ee46e": {
       "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
       "locator": "PDF p. 6",
@@ -413889,6 +413883,936 @@
       "locator": "p. 2378",
       "firstSix": "Normal urinary flow rate does not",
       "sha256": "95852c8c70cd2154aed64ecdb25d9db7597618248c83ba6c76bbba01424d0921"
+    },
+    "study/laws/row/6915620ab581b888597c@1dd6a5264834f8b7e5934e82893e448c8cefe48b488a05b661e22d74cb9cd18a": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 196",
+      "firstSix": "בשנת2022 גיל הזכאות המותנה במבחן הכנסות",
+      "sha256": "e7c292a2c4c71d95279d7e7b287986f2d562bf362542d0dc86fe25214fe87597"
+    },
+    "study/laws/row/6915620ab581b888597c@83554bce215e42046334181ef51d89660409c8a202363e36ea13511d071e84d8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 192",
+      "firstSix": "בשנת2023 גיל הזכאות המותנה במבחן הכנסות",
+      "sha256": "86e8eb83f789292d45b1347c5dce7d0153ce84ea0c8f68d8c6f34ef369b33f2c"
+    },
+    "study/laws/row/8824bfb2e260e5df2141@8824bfb2e260e5df2141b4920c10aaee9eba2c2a1039948402d303f7067bb338": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "study/laws/row/f8a101bac23b866b2d41@71d222cb72246ec875465da6b9f5a4348f7c2f28325b730c7b785b644ed3ab08": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בסוף שנת2023 היו362 119 זכאים לגמלת",
+      "sha256": "5fa953d0a8e94fab7007d1c6a20f4f72a49de5cc9a66b723715f98ec01188776"
+    },
+    "study/laws/row/f8a101bac23b866b2d41@87abbadd80e37485f34da292a67280a386de1eddf0d432e810cbcf1560c54f5e": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 271",
+      "firstSix": "בסוף שנת2022 היו313 525 זכאים לגמלת",
+      "sha256": "e3d3b86f411d72a6f0ae3d93af6b6f759da74e182bcb14681631520f11a5c474"
+    },
+    "study/laws/sentence/002a9514efdfe6b07a08@002a9514efdfe6b07a0887cb259550935bffcde889ffc1570983a9f5ddef6cc8": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "study/laws/sentence/01cb60911ed636f92d4c@01cb60911ed636f92d4c9f996332da88fb3715fd31e0e0fd36d254bb1e3dbd9a": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "study/laws/sentence/0239e3c3b5edb4997779@0239e3c3b5edb4997779b25bf42d959da3035edc1b8bcedaa8385cefdb3bba2c": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "המטפל אינו בן משפחה",
+      "sha256": "0239e3c3b5edb4997779b25bf42d959da3035edc1b8bcedaa8385cefdb3bba2c"
+    },
+    "study/laws/sentence/04bb49b9c9e3e24280c6@04bb49b9c9e3e24280c612686aaac65f53c776f0ce9960e48888ac221f348c98": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "ממצאים עובדתיים שקבעה ועדת הבקרה והאיכות",
+      "sha256": "a1a9c0f427f4e2aa58bb119a784bbded510b4daf761f6d13f77124af29a7bdc7"
+    },
+    "study/laws/sentence/067971f0ec3a80d86823@067971f0ec3a80d86823a81cd0000a309c9efc1a0812aeea25b63c9e35b73fd5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044"
+    },
+    "study/laws/sentence/0b9e45db9191811d55e9@0b9e45db9191811d55e995b54cdbe92cace4abd0d0a324f80cee4700ba8bc59e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "study/laws/sentence/0c6cee61bca0aa9cdee5@0c6cee61bca0aa9cdee55f4e17ad81b2b18999184e208a2d3ee58d28492b6440": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a"
+    },
+    "study/laws/sentence/136ea58b2467450b0a94@136ea58b2467450b0a94e1783321bc7f35116877d827b148cfccf4713f1e19a8": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259"
+    },
+    "study/laws/sentence/14d3b616c293c4a2311a@14d3b616c293c4a2311ae2a1817c0a482578fc767a5f8acf08b2813d8a15cdb9": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "לא הודיע הממנה על רצונו לבטל",
+      "sha256": "d0643e1c2ae5b595159f1f1abc2e2c316aba260e457cd99c335a90e45ccdb4b7"
+    },
+    "study/laws/sentence/171044eb444ec39fd84f@171044eb444ec39fd84f7a7b1db207eeb9aaf6d15cafa02ab06459a65edbdc90": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "כמו כן העובד צריך להיות שוהה",
+      "sha256": "c72296af4c12cc8e123d0b9e077fbced870f23badf305533bfd5446d1bba11dd"
+    },
+    "study/laws/sentence/1b562afe35a4558d4f92@1b562afe35a4558d4f92a751ef5080b427a4530fe44153219dda2ba05571ef76": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "sha256": "4b50e4dea769f1b06b53d45d1f8b1bac98817673b21278a36153cc48396de342"
+    },
+    "study/laws/sentence/1f586431e236804866f8@1f586431e236804866f87f47b9052b1660e9e09d04f6dcb31f04f97ee174651d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "study/laws/sentence/253ab8217f94f92bdcec@253ab8217f94f92bdcec9d6d018fa960496b529d64ee24332ec80466c4bdbe20": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "בעניין אישי מהותי או בעניין רפואי",
+      "sha256": "9342b5b0772d6262d3944abe567fdac1f80ca1bcae656e32cb89514c48101c54"
+    },
+    "study/laws/sentence/263d23a30bf44dea9ad5@263d23a30bf44dea9ad5585f157c81f01767523e70f7ab8b9234bd384b848e22": {
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "J JסמכויותJש י פוט JJ JJ",
+      "sha256": "0b1486330141f00046539878f69be9e81fc61511f3d21846cd384d4043ffc1a5"
+    },
+    "study/laws/sentence/29b174474b05f473e03f@29b174474b05f473e03f246f4ba4e6f941e2a5da8239c25d43e26a7b260f9ec1": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א12 רפואית בידי רופא מצא הרופא",
+      "sha256": "56ef6130efdf5806a318bea89febd2c98b6b8d348d891b7f285e564996b300df"
+    },
+    "study/laws/sentence/2cdea607f1e7a5e27abd@2cdea607f1e7a5e27abd8203f74fa0d19e66ba59b0a2cbc958d0ec20a190c5dc": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7"
+    },
+    "study/laws/sentence/2d0779a48d4c31e5a105@2d0779a48d4c31e5a1058d7e06460fb5ee921e95de5bb6d3e2c8c3b09cb5c425": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 48",
+      "firstSix": "א35 הנחיות מקדימות לצורך מינוי אפוטרופוס",
+      "sha256": "3344a46f25083f5fcf90fdf40f41a5468a92a1ecb321535f7a293722ad4bb61e"
+    },
+    "study/laws/sentence/32914144757cda014391@32914144757cda014391d2512fe2113ef2edeef65ddc305dda57531a5a672a06": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739"
+    },
+    "study/laws/sentence/352a2367e46307ddcd95@352a2367e46307ddcd951af8e5cda11f02658dd972da3c129934eb00747b4ab6": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "א22 ועדה פנימית של מוסד רפואי",
+      "sha256": "cf55822fdfe3c4f40dbc84d71a85c6b9daebc5d17bf7f70c353c45b020e570f6"
+    },
+    "study/laws/sentence/37df3303e0ae6983f37d@37df3303e0ae6983f37dc943395303110061469121376f16b4e2a3a32e615eb8": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "firstSix": "שימו לב הרופא הגריאטר אינו רשאי",
+      "sha256": "d6f20224815ffbeabaad43010995fe1059a3bbecc59c35c1d3a30ba41869cd1f"
+    },
+    "study/laws/sentence/392324d2ea7292807bc3@392324d2ea7292807bc314af9809c3530a19f5edbfcf3c9ed415d21a93b8633d": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739"
+    },
+    "study/laws/sentence/3c5d84c36b812f4126cd@3c5d84c36b812f4126cd2d5a0236649b79fc543e0a46b1773b1691767cbaa7dc": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf"
+    },
+    "study/laws/sentence/3f3ab317096a8b8ee79c@3f3ab317096a8b8ee79c5d302e9021121e764ced6bc768f8e164aa9c0b1882a8": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "הופקדו כמה ייפויי כוח מתמשכים באותם",
+      "sha256": "6a712309772e5bd3f94d8097c2bcff920300dbe980b503cd548b9d1c0643cadd"
+    },
+    "study/laws/sentence/3ff4523e7f9614afd62a@3ff4523e7f9614afd62a098dc3addc70cf6868f024396eb88641caab2ced807a": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "firstSix": "את הבדיקה יכול לבצע רק רופא",
+      "sha256": "362a018f99d2b4ca33f8a9d21dd688ce2690ee98a07ba52e5067cdabd1201852"
+    },
+    "study/laws/sentence/4280cb6d102338ae32d8@4280cb6d102338ae32d8ba9ed715cdfd524ec6fa0a55452ad07495ba892044dc": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
+      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b"
+    },
+    "study/laws/sentence/4b335c5998eb86d90d06@4b335c5998eb86d90d06116ddd608b56bbd398dc8aa464c839872c5d9352a459": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
+      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7"
+    },
+    "study/laws/sentence/4d0efb2dd80e6ae49c90@4d0efb2dd80e6ae49c900124eae50d3bcb028d9b654a78a836693fef9fa68337": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "עניינים רפואיים 2 עניינים אישיים 3",
+      "sha256": "7cb0046c9c6fa6932677c428b282356bb64bcb693afdd18ec04e2203c46c296a"
+    },
+    "study/laws/sentence/4efee23b6327982f92b8@4efee23b6327982f92b80afde977c72d851e241e5c824b16a1b16a4695eef7ed": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "הסתייגות זו נכונה אך ורק כאשר",
+      "sha256": "35822182b38980c31d02600b252dd5621e90a910632a1fc975af484bffe8da83"
+    },
+    "study/laws/sentence/50d9034fc0be71fd036c@50d9034fc0be71fd036c45a468420039e32334d8c63c3bd41862d4b739003a2a": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "firstSix": "בדיקת תפקוד על ידי גריאטר למי",
+      "sha256": "d23e369c14499731163ea9e7ed0e465095acddab35322e788b79c84eccc4cc41"
+    },
+    "study/laws/sentence/517cdfefd7c634bc8636@517cdfefd7c634bc8636c66530c3ba1ab67c92094da060bafa07f5fb17103a3e": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d"
+    },
+    "study/laws/sentence/51f4dc8864c1752cfe7b@51f4dc8864c1752cfe7bb4348b6ef19d3bcd163a116d4610436ca04c2ac6591d": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "עניינים רפואיים 2 עניינים אישיים 3",
+      "sha256": "7cb0046c9c6fa6932677c428b282356bb64bcb693afdd18ec04e2203c46c296a"
+    },
+    "study/laws/sentence/52727ca99cf159240597@52727ca99cf15924059709f3d5aa2d0ac100e3db85c2384c540a278786874895": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "firstSix": "שימו לב אם אתה מגיש בקשה",
+      "sha256": "33c3d7f3d543d47c1c4c53f52f9b1649a198d8c8b29847bede4b0ae6e2dd9c34"
+    },
+    "study/laws/sentence/53418438e134bfa6ea02@53418438e134bfa6ea0249ea3e596ccbab28f59f5e63589f475910a079461c5a": {
+      "source": "law/takanot-11262.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2379 קובץ התקנקו 26211 תונקתה ץבקובץ",
+      "sha256": "5ce667544d6d7dce23649bb5cfbd5b7df4f2c316d659aa3610d9630e889eb520"
+    },
+    "study/laws/sentence/5daa390c5255c86aeb6c@5daa390c5255c86aeb6c5a5585f571b292952229db212a300fb333017f85b4d8": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05"
+    },
+    "study/laws/sentence/5ef3822decbd376cda27@5ef3822decbd376cda27b6e81217b8a18ec70bb979812b0ce9df74e93a1a7fc5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "א51 חילוקי דעות בין חברי הוועדה",
+      "sha256": "c0b675c6349c08ac6fdcb51d2fa36d12f2509157dbdecb3286e14cac50c178c7"
+    },
+    "study/laws/sentence/6013fb09e904c5901f35@6013fb09e904c5901f3593ea3a2b4a8fb796a7fd1e21f50bbc13b37e719c2b2c": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259"
+    },
+    "study/laws/sentence/6102c5b499614942edfb@6102c5b499614942edfb9b945d946aa3840a97eed8bdea966e775df3b5a65023": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "study/laws/sentence/66bd79089f149320b77b@66bd79089f149320b77bbe6fada644dc69e605af477445bc5907d480b31c9d7b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 271",
+      "firstSix": "הרפורמה כללה מעבר משלוש רמות גמלה",
+      "sha256": "85e5393f598556d943a3578aa94e187ffc7b3fc492ce2494dd75c4d1bd641a20"
+    },
+    "study/laws/sentence/688c1d8996859106b9c6@688c1d8996859106b9c63aad2022ff952be4b078d5b5ae00047965e552d2b57b": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d"
+    },
+    "study/laws/sentence/69a7a9baa472cb4ee07e@69a7a9baa472cb4ee07e614eeee98f73b6ee91138836f0f39b757972a444a2d3": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "firstSix": "אם חלה החמרה במצבך הבריאותי מהבדיקה",
+      "sha256": "dceff0168f1b083b1a84ac107d26a8389118bd2eb1ef22a243f7b0cd5aae5bc6"
+    },
+    "study/laws/sentence/69beb4aa5ecab2865203@69beb4aa5ecab2865203b04a2d8b908841b0c454917ea920e35183f04387c15f": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "המטפל מועסק בשכר על פי חוזה",
+      "sha256": "4c46c7b6644bd3ab628e3e8ab03cd3a21b90c1365d59befb8ccae92622992127"
+    },
+    "study/laws/sentence/69d95f7bb05f457031bc@69d95f7bb05f457031bc9041b0af177ac1080a23ede0950b6b297ad1404cd94f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e"
+    },
+    "study/laws/sentence/6b225e42e9f423553906@6b225e42e9f4235539066df8ad07dff155c1e93d7429b5f93a05b803275ab251": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "study/laws/sentence/6c51aed4ac77777279c3@6c51aed4ac77777279c37c223cbc57e35c317168de4f9cbb385da34643962bb0": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "study/laws/sentence/6e58ed54780cbd6db3c1@6e58ed54780cbd6db3c1179050ba9e302a1fd67566ffd4ca488551348c032982": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "אם אתה מעסיק עובד זר אתה",
+      "sha256": "e8f8ffb76d8ef7a75e2f1209d626cb324a7f64386ece9e7d599e037c7d3592f5"
+    },
+    "study/laws/sentence/70a7222c2e48d05adc9a@70a7222c2e48d05adc9a036244232050458e2ff179e0d0b827175af1300b3132": {
+      "source": "law/files_circulars_mk_MK08_2018.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בית עצמאי משפחה חד 2 לנושא",
+      "sha256": "f4e253f5b437e4794b7e1dd9e76fce58d1919c18f4755109b2576233da772aa0"
+    },
+    "study/laws/sentence/76c83da1c16d9e4f94fb@76c83da1c16d9e4f94fb7b492166727e9381b1867dc3ea138e98b19b95e259b6": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05"
+    },
+    "study/laws/sentence/78d2b71df0e155da6754@78d2b71df0e155da675430b8fc9c2594f90388fe7b9cb5d78a54706d03b8aabf": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf"
+    },
+    "study/laws/sentence/78ff2a1c493b428b72e7@78ff2a1c493b428b72e7aebeb0a7779bee0175a7a85321503786608570becec1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
+      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7"
+    },
+    "study/laws/sentence/79a3f3503b26bc3f0b08@79a3f3503b26bc3f0b089ee78e05475b6984ec45ab035b3e7adb0ce0d3922736": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 69",
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21"
+    },
+    "study/laws/sentence/7a1003008b2cc8a819de@7a1003008b2cc8a819de0428f6cfa6cb70a91d85ddf21ea3ca982db744d0f628": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "3.4 מושגים מקצועיים ו מצבים 30",
+      "sha256": "9ec004bea9aab9e4b8faf7d575e1bdf9858b102af2926d6aecaa04c6124fa7fc"
+    },
+    "study/laws/sentence/7bbd0febbe434298f646@7bbd0febbe434298f64609eeedf466b2b8a8b32a8ad322784d416a646beeb7cd": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d"
+    },
+    "study/laws/sentence/7e8b0fa538324ace8f27@7e8b0fa538324ace8f270d11733d3c52e541319b461ca7a3867ae881bca42080": {
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "J JסמכויותJש י פוט JJ JJ",
+      "sha256": "0b1486330141f00046539878f69be9e81fc61511f3d21846cd384d4043ffc1a5"
+    },
+    "study/laws/sentence/804e6235193a79d1b4b2@804e6235193a79d1b4b2761fe9c8ce288771a4ad38bfd473944303dae52cd4e3": {
+      "source": "law/takanot-11262.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "התומך רשאי להיות נוכח בכל הליך",
+      "sha256": "b1b2b032325b6ebd376d59d194a1d605cdcbaaf6f3dcf178dd16c0e1197a0143"
+    },
+    "study/laws/sentence/82f0867cb0999759dd53@82f0867cb0999759dd53c02ea302ca99daf9f726b9dea34d7ed7f85f097f1ea8": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "א32 בייפוי הכוח שלגביהם יוסמך מיופה",
+      "sha256": "beab351f1fd1cf6b5eee549fdfafe2a14feaa81d2e16eb8ec9c1151b9c5106fd"
+    },
+    "study/laws/sentence/87da7937109b7b0bff0b@87da7937109b7b0bff0b37478d8b844d3b75e56b4c48c9241f64f55edcf70591": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "study/laws/sentence/883d0ed8ac8abd933cd7@883d0ed8ac8abd933cd74d29ccc775cb9857786bd2829971111159f080a6ac8e": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 48",
+      "firstSix": "א35 הנחיות מקדימות לצורך מינוי אפוטרופוס",
+      "sha256": "3344a46f25083f5fcf90fdf40f41a5468a92a1ecb321535f7a293722ad4bb61e"
+    },
+    "study/laws/sentence/88a34fd6a69ab542451a@88a34fd6a69ab542451a83b03e11bb3fbbdc043b48d84e7e8d5189f99bab5bf2": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "הטיפול למטפל אחר על פי הסדר",
+      "sha256": "33290f6c5f7df6a0f28a468ad69443c938ae18e5cc8290898c0849d2e0eb9cd7"
+    },
+    "study/laws/sentence/89335441527629bff44d@89335441527629bff44d635ccd372082f31ce8c1c7da033dc70cf582166a0620": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "א47 שבהם קיימת מחלוקת בין הנוגעים",
+      "sha256": "cae562a5a257272da4d55c36ed0cfa6a8bf24507e955c327c680713732891724"
+    },
+    "study/laws/sentence/92b65c411cc63a54f1a2@92b65c411cc63a54f1a2439c40398f304b9730c5ab7b636bf5c38130ee1704bb": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7"
+    },
+    "study/laws/sentence/94bf887309f43cbd10f0@94bf887309f43cbd10f05c6866b363c5debf9bcf7d85558d66e44a4c24a1e8bb": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e"
+    },
+    "study/laws/sentence/9988621170a07cc1d2a5@9988621170a07cc1d2a559fc7771d206de9e2075c94b4383951ec963fad32cc8": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "יחולו בשינויים המחויבים לפי הענין27-ו לא",
+      "sha256": "f77069d0a40445eb79791aacb810bc637149f7d9e32c6a2db414a8677db53c70"
+    },
+    "study/laws/sentence/9acfd987bea81a421b80@9acfd987bea81a421b803d030be162f7f14ca3f743cc014ee32b48d69b110337": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
+    },
+    "study/laws/sentence/9bf067f32de42c66dada@9bf067f32de42c66dadae86c8f24e2c38322d1fe338dbd0c14c03616af206634": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df"
+    },
+    "study/laws/sentence/9c496e35411f323b0b2b@9c496e35411f323b0b2bf2ce5785a119156078225b6dbd6ec44148b46e55ea93": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "על הרופא האחראי לתעד את ההחלטה",
+      "sha256": "8e0404ec0360078b07216c3ddead962d47e86d820822591e353dd2eb720c8743"
+    },
+    "study/laws/sentence/9cea7319da851678735a@9cea7319da851678735a8913c67e8923161e6a4c14c19433a0d0519a06e05bb9": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259"
+    },
+    "study/laws/sentence/9f643d0d0db0fa024019@9f643d0d0db0fa024019b57f234e60eb381b9fef262452482068e0f533ec8f23": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "study/laws/sentence/9f9a937398daa4bf3653@9f9a937398daa4bf3653039b77b92d299229f4c074029eb7b69f713be369eb4c": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א12 רפואית בידי רופא מצא הרופא",
+      "sha256": "56ef6130efdf5806a318bea89febd2c98b6b8d348d891b7f285e564996b300df"
+    },
+    "study/laws/sentence/a3ada0f36157eb52df78@a3ada0f36157eb52df786cf269d620840f08c161c2d1de11f0cf7241b1569996": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7"
+    },
+    "study/laws/sentence/a3f3c64a35cec4c9f7c6@a3f3c64a35cec4c9f7c61ad856a3e3cb8a4fde1844af0810b008eb368ba4b4bd": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "study/laws/sentence/a72f2f54a0b61bd16a18@a72f2f54a0b61bd16a18aa54eaa3ff8d30ddec37eed88afad30066bc76088017": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "א32 בכל עניין והחלטה הנוגעים אליו",
+      "sha256": "e392e257c6b6d6e16cb052aebfa834de1c2b15b37bdc4268ecd67ae858c2094f"
+    },
+    "study/laws/sentence/a7614282be67173d607b@a7614282be67173d607bfe8d34db73252ce41e7e2e886b2536e4aedc3d1feb72": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "study/laws/sentence/aabce25f390c51244ebf@aabce25f390c51244ebf6ee2df6af6c1543e20fa428d6bd904b392a5d5c7404d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f"
+    },
+    "study/laws/sentence/ae7e8e08d6a9729a7ea5@ae7e8e08d6a9729a7ea5f188ff2b268f09a8ccc07ceeaedf572a33b92c7eca89": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "study/laws/sentence/af8ef04ee8bc36539abf@af8ef04ee8bc36539abfdf857d1b0ecce1c74303b763d5bb771539fac817dd29": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "study/laws/sentence/b0d30090350da35b9e0e@b0d30090350da35b9e0e52cf900def0dce630c742100df69e3a4b61f62f3376d": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "בעניין אישי מהותי או בעניין רפואי",
+      "sha256": "9342b5b0772d6262d3944abe567fdac1f80ca1bcae656e32cb89514c48101c54"
+    },
+    "study/laws/sentence/b45f758da3d8d9265128@b45f758da3d8d92651289c16754f8cc60be52bc1d024da16a00818e3366492bd": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "מיזמתו הוא לתת לאפוטרופוס הוראות בכל",
+      "sha256": "fe5abbb3ade33e3bbccdd7cef2fbc8cb6d88820a5c72e261df8112ea94bf733c"
+    },
+    "study/laws/sentence/b5762cfa55f0d80dad60@b5762cfa55f0d80dad60b3d11c32cea8686898509f023c5cd7f7011721d4cceb": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "study/laws/sentence/b7c55e0ab9e613e96e99@b7c55e0ab9e613e96e991df510544d127c856d72a7bf7daddf7f310fed0b168f": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: איך מגישים בקשה לבדיקה מחדש?",
+      "firstSix": "שימו לב אם אתה מקבל קצבה",
+      "sha256": "4c0efb15c7a5e34c6f12a4a4bac301fb1b263004c0658e0f1a65fa2b2988efb1"
+    },
+    "study/laws/sentence/b9a526022277873a531e@b9a526022277873a531ee4f5a41060403800938c4aab86d84a4ec3f79e9076e4": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "א22 ועדה פנימית של מוסד רפואי",
+      "sha256": "cf55822fdfe3c4f40dbc84d71a85c6b9daebc5d17bf7f70c353c45b020e570f6"
+    },
+    "study/laws/sentence/c08bc3f9ab9e3030ac79@c08bc3f9ab9e3030ac799f1f3a583ca3be860851475fd2f8e4431ed858f8102f": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 68",
+      "firstSix": "זכויות החולה או לבית המשפט בבקשה",
+      "sha256": "8e1face5a00ca973d826dd2fe0b20b317617bd0be7bae35b3b0db167f8708e89"
+    },
+    "study/laws/sentence/c1b82fe6b6ef3c064279@c1b82fe6b6ef3c0642795570dfd0dac3afc644c5944edd50ad417cb36d53cb0f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "א29 אלה אינו יכול דרך קבע",
+      "sha256": "042015939f36c36033aa36419b26b21bf9b23b660160ca6c5e39d9e936026c5a"
+    },
+    "study/laws/sentence/c887ac3761dbad08657b@c887ac3761dbad08657b0a69ac124d0f6d95d41787f7d45eed186f8fe9870033": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "study/laws/sentence/cac59f1d287498fae0de@cac59f1d287498fae0dee2c09e070571e359782fe509abde7e311af358034467": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "יחולו בשינויים המחויבים לפי הענין27-ו לא",
+      "sha256": "f77069d0a40445eb79791aacb810bc637149f7d9e32c6a2db414a8677db53c70"
+    },
+    "study/laws/sentence/cb4535aa04139cb2f451@cb4535aa04139cb2f451f939926434899c3d0316e41d281e5ee7ef5a71a411f4": {
+      "source": "law/takanot-11262.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "התומך רשאי להיות נוכח בכל הליך",
+      "sha256": "b1b2b032325b6ebd376d59d194a1d605cdcbaaf6f3dcf178dd16c0e1197a0143"
+    },
+    "study/laws/sentence/ccfedb7b6c77d81a654a@ccfedb7b6c77d81a654ac964d4f5ef9d3198a92270711e066fbab6dbeee454f5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f"
+    },
+    "study/laws/sentence/cfea7aa9820be19e6516@cfea7aa9820be19e651647c77f16bcb15954a6f528fcd49cfaba1d098e58780f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0"
+    },
+    "study/laws/sentence/d536fd09ae62592f0709@d536fd09ae62592f0709f65201e250dd2c475a1871dce8f4c5ffda3fc063d294": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "study/laws/sentence/d8e55e8c82e52c16f5a0@d8e55e8c82e52c16f5a076aa25016985bb156424e8ce5661e34a51fcc44b493c": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7"
+    },
+    "study/laws/sentence/d90d7cfde50f8efad1d0@d90d7cfde50f8efad1d00cef61cf7e2cfb67a676e84849cd1c7272e9b0629abc": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "study/laws/sentence/ddfcbf9736b8ab6d2ad9@ddfcbf9736b8ab6d2ad9cf0fb7ae1a76eff1c1aa4373d660545e49c63268c437": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א21 לשם בדיקת תלונה של מטופל",
+      "sha256": "5a8d9d45a664956b625ea16f65b34cc76654027463df4e639e3abb207dba6633"
+    },
+    "study/laws/sentence/e46dca8282642d5c2b78@e46dca8282642d5c2b7815ce1a7203baa11e85ceadc13c69adb60e9ba53a0cfe": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "הופקדו כמה ייפויי כוח מתמשכים באותם",
+      "sha256": "6a712309772e5bd3f94d8097c2bcff920300dbe980b503cd548b9d1c0643cadd"
+    },
+    "study/laws/sentence/e82efa70bec1552739d9@e82efa70bec1552739d931bf7f1734f748d82e15edbfd86f1c0fa4e643a44bb8": {
+      "source": "law/files_circulars_mr_mr20_2009.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "חזרה לסעיף5 11.3 ע רעור המשפחה",
+      "sha256": "c991be6ce6b5987ab3c6094974f92294e82760520cab83a0c7f51eeddd6e7386"
+    },
+    "study/laws/sentence/f0dff14e5c185c6516d6@f0dff14e5c185c6516d60fee7612a4b35220028ec30f069d57dabc03b8c4eb24": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 57",
+      "firstSix": "התפטרות האפוטרופוס ידי הודעה בכתב לבית-האפוטרופוס",
+      "sha256": "ecf7fcde8c4f656d144be83cbb7b0e43e4d938fd6ce896da1342ae87cbf87f75"
+    },
+    "study/laws/sentence/fe012bf9ee9fe5d4c356@fe012bf9ee9fe5d4c356858180047fccb538ad8df19e726377e18387bbc5e48a": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א21 לשם בדיקת תלונה של מטופל",
+      "sha256": "5a8d9d45a664956b625ea16f65b34cc76654027463df4e639e3abb207dba6633"
+    },
+    "study/laws/sentence/ff39bf87934e8867f9cf@ff39bf87934e8867f9cf2789716bcb8bf9e366e58fa28283557d769a086b9efb": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259"
+    },
+    "study/articles/sentence/cdbe973691dd858bc6c9@cdbe973691dd858bc6c942e2d8822f6332e1f3b5236e8ed79f866f3ed19f1ff0": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Risperidone Brodaty et al 2003 olanzapine",
+      "sha256": "a5bdde8fd0027f7e161283125977748a16566fba60a3d5522b3f845daac28b0b"
+    },
+    "study/articles/sentence/810615e54ffc4b991767@810615e54ffc4b991767dce9c6da7396c7324efbdc3c520446ab1561fa838aa1": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "An alternative to mood stabilizing anticonvulsants",
+      "sha256": "7ae7aba6f85c0d2aed88fbb7658e0b723c964a4e7739b310600a2659ead1b1b7"
+    },
+    "study/articles/sentence/8b7c26fb8c4250590605@8b7c26fb8c4250590605e1975c65a989fa28398a24a63b7b623b34d9ae802e01": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "This agent reduced agitation in a",
+      "sha256": "26a348d024b55078ce81f3edb10fc75e5f9189aa0b58d9a5efcbf0e7ae13e6d4"
+    },
+    "study/articles/sentence/dfc9338e0d73a3523051@dfc9338e0d73a35230515c5fdb3082571c461adfa927f7b670aef62246f2ca3d": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "When these agents fail or produce",
+      "sha256": "cec60392da7a6708ec5ee1216a7242e4157cbc82b85849d3b4f96f493e8984c5"
+    },
+    "study/articles/sentence/17292bb622dd4178b31f@17292bb622dd4178b31fc56ccad42ff615338f8ec11ee9492bee5ad9e089f9ec": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Lecanemab has high selectivity for soluble",
+      "sha256": "942a7870ee0b83c4810836b2f1e2cf66d06c1287d6d02a218ae6d71a5a27dc15"
+    },
+    "study/articles/sentence/ae1d1872f7ef99777bbd@ae1d1872f7ef99777bbd9d230650e1dfe34ad508bf37530af0c808628f60e93d": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Scores for each domain range from",
+      "sha256": "09abb291ecbde19b5662f9f9b891f7de33faf3a42270234b35b47682c8ab28a8"
+    },
+    "study/articles/sentence/80860a9a5935d074b29a@80860a9a5935d074b29a45821bc02444560f8597527176af696489348fc6b585": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Symptoms of infusion-related reactions include fever",
+      "sha256": "c82e5f0102c86bcae982ee3493e4e5849687947de13abfa1e38c40a55af2010d"
+    },
+    "study/articles/sentence/ebb48e401576313e4fbc@ebb48e401576313e4fbc8c7a28bdad2d0745c083e617d933a54d2db954e7c533": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Prophylactic treatment with antihistamines acetaminophen nonsteroidal",
+      "sha256": "061592ed4eaadfda946ea9c26a6e66e1673e66f4cfdaa3981700f416e60577d4"
+    },
+    "study/articles/sentence/6d89b023076f7e39fb76@6d89b023076f7e39fb768e50729dc4b26b0e500a07efa4671d2c9184dc965ab4": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "6 Table 1 ARIA MRI Classification",
+      "sha256": "294c29488bb2fafeff703ab370ff2f2950b82d50314e2b9bc5b70f2c0b229cfe"
+    },
+    "study/articles/sentence/6425c00f24cf50b31f94@6425c00f24cf50b31f94c8b703afcde1b99119d37f53002c0c2e6217f5af9393": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Recommendations for Dosing Interruptions or Treatment",
+      "sha256": "c7a9131b4aa83d820d9ae78722ce3e430906228e0bec7111580d75608cdebe7a"
+    },
+    "study/articles/sentence/2edd80378ccb664e7e9c@2edd80378ccb664e7e9cb7d6ccc91b19283cd15e5de7605938a0c61fccc2bedd": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Obtain additional MRIs after 1 to",
+      "sha256": "b160b549c0ed9b9050e182c2787d88c413fa3a91352f637f8e0d69fa02f2a4a8"
+    },
+    "study/articles/sentence/5435615882b3bb2a40fb@5435615882b3bb2a40fbecab62e9333e6de91fd547ce9a040e44305ddc0ad658": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Suspend dosing for any symptomatic or",
+      "sha256": "8eaa8609caa3884e5c14ab5a7e09da31fd950e900b4a7969456416f1da755fa3"
+    },
+    "study/articles/sentence/4168aa3e2d6c68a14d85@4168aa3e2d6c68a14d8525fa94d5f6a12245fbf32d4915fdf57ceac37eb4563e": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Use clinical judgment in considering whether",
+      "sha256": "339c4f556dc1f979f63f630077d3cd14e6bf7f36aa43dba0626128363cdd01be"
+    },
+    "study/articles/sentence/437937e3fdc4be61ef04@437937e3fdc4be61ef0404ab2b6738749325a13e7589500357defcd91847d91c": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Intracerebral Haemorrhage Lecanemab should be permanently",
+      "sha256": "19ee87eb2c0abaca0b7d3b9aba35562906035f6d74f6eeb7ba783268041d20b0"
+    },
+    "study/articles/sentence/659de29c8462a30aa874@659de29c8462a30aa8744ec6dc9764b069733fcab6c134bb5172836a4078b111": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Constructional Either parietal lobe right left",
+      "sha256": "0d164bee6174bd9b358e66843fd536f299ff660278af1357c0ee33aa5ae11119"
+    },
+    "study/articles/sentence/9f2782b1973eb6da3134@9f2782b1973eb6da3134edddd4872ecb18b7137449326b6a2236b9260d73cefd": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Constructional Either parietal lobe right left",
+      "sha256": "0d164bee6174bd9b358e66843fd536f299ff660278af1357c0ee33aa5ae11119"
+    },
+    "study/articles/sentence/bb2e790a75330419022a@bb2e790a75330419022a014b6282ae591edb85f262c494bef1ba2ddc5b706d07": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Milder degrees of neglect involves various",
+      "sha256": "e2310ce83e5033a88b377ebc466ab717457d7833acf26b1b4cc3653f66c2b498"
+    },
+    "study/articles/sentence/84b390b2aaf1e233053d@84b390b2aaf1e233053d2f675a84cabf2d155e3e4d09fba2019297f938ee8d0c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For 95 of the patients best",
+      "sha256": "ee65546dd4ca5bc58c06d36934a8b9cfcc48cac25b561c4b839b7595f4a37600"
+    },
+    "study/articles/sentence/adb2d5102bf88bf75f39@37c34337d8fa617c44c588d4398a13f86bf09ea7ef593fcf0b79ef5907b5323d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Disability and Outcome of Stroke Patients",
+      "sha256": "553305a341637bcd652407e31b308c9120479e37824c9ea0151e62fa58af5076"
+    },
+    "study/articles/sentence/4f262e9537486700442f@4f262e9537486700442f1441be98c7180577a9743a8b87133dd0f0f18ee65a55": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 4 Upper extremity.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 The EPOS study demonstrated that",
+      "sha256": "f97b58f5ca0f04bce1c272bc342f493617d2b0baae1aca70bc5c94c3133cada0"
+    },
+    "study/articles/sentence/2e05c89dea6265e16c4b@2e05c89dea6265e16c4bba6926c2308fb1811bfb84bde665a82445b6514045a2": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 4 Upper extremity.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "4 In addition 60 of patients",
+      "sha256": "f3265972c7efd322cc9c4b126591a78fa2de62579e2ea6835935700dd860d275"
+    },
+    "study/articles/sentence/e6d533e7f55982c366fd@e6d533e7f55982c366fdde5f633c9778afd9e1a0dd93c603b3f55fa477daf256": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Patients with hemorrhagic strokes have lower",
+      "sha256": "8dbaf07587fe97aac40cc0ac18ac924d53447a32cbf22875b5e8ac6d7dc641c5"
+    },
+    "study/articles/sentence/5740d466e03b62032805@5740d466e03b620328056671c35d738369f1325e9d8ef8335907d12b03f03043": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Maximum score 56",
+      "sha256": "d7611f9268363a73b6e2d7e0e1c0c600227f08c30b627d77f82b0bebad00adf6"
+    },
+    "study/articles/sentence/720583ed50531fccc0ec@720583ed50531fccc0ec397494d05dd8acb7a5939aeb19021f89951761a54710": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "A score of less than 45",
+      "sha256": "ec3680aba2fc0d509d19eb5b48ac9091985446d454cf4656c50d1119e2b65fa9"
+    },
+    "study/articles/sentence/cc7fdffb5febb9ba2eaf@cc7fdffb5febb9ba2eaf2aba7ad02622c5e7d48cef11ca3b7ca389bc6d647f22": {
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "For persons with stroke resistance training",
+      "sha256": "e67a5933a52c9e4343bb19496a8427e74cdc33a9912146cef3d24cc0f2f83205"
+    },
+    "study/articles/sentence/1d0ed2d451efd63a7c79@1d0ed2d451efd63a7c79ba12cd49dd45a33ff73bdb9c9abc55a7419da1628b0c": {
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "For persons with stroke resistance training",
+      "sha256": "e67a5933a52c9e4343bb19496a8427e74cdc33a9912146cef3d24cc0f2f83205"
+    },
+    "study/articles/sentence/9c016f849923cb723ae1@9c016f849923cb723ae1d448cf2df85db0a313e7c85b71d77c0169aff1436a05": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Trunk restraint i.e physical restraint is",
+      "sha256": "0b0106f728e43d90368157cab48c0b5f4c6cb025b5fa9040026639acdace31f3"
+    },
+    "study/articles/sentence/cb3c7c31f5a96d37d4c8@127548cb42955d1607715b2c0be998cc9245d2c23bcb20bf43a4f43c1a986d25": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "6.2.3 Low-Risk Feeding Strategies It is",
+      "sha256": "e2a642655b206cfe058d891c161124ef70be77d241e533e94585bbf659301e2f"
+    },
+    "study/articles/sentence/f2e98113f049dc14eed0@f2e98113f049dc14eed02a1f2e89560472c0b3c9e7aa1a5987dc096b21bbf371": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Feed with hand-over-hand support at eye",
+      "sha256": "a1f95a3915a9fbe97639fe43d7593e79cc4e30933cfaa73e67545ebcf2e0a6f5"
+    },
+    "study/articles/sentence/a212feb210a8dd473fea@a212feb210a8dd473feaf270d7dad044785d814509205e00461d1af4766c688e": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "If differences in function occur in",
+      "sha256": "b3a80c56ad1b3b469408ea3494fb895f3e27cdf3ecfd0d42cdf9779da65600c6"
+    },
+    "study/articles/sentence/12c1d342fcb8a7bb433d@12c1d342fcb8a7bb433d50a64dbd74e904947a9ec062cdb1eb43bc107a01465e": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "1 Total Assistance The patient performs",
+      "sha256": "a6f8aae3306f093648fecac5e2a801a421c148c96af89271b166dc1ec8cc0f6d"
+    },
+    "study/articles/sentence/57b8b5fc1463d67b3267@57b8b5fc1463d67b326734d944d95fee8f6becf7699564f5d358d75d2afabf29": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "316-318 Amyloid plaque build-up contributes to",
+      "sha256": "1d561bdba0d6f3b140cd51fb3ef16a3bf051e28609f4fe89e5830571c802bd34"
+    },
+    "study/articles/sentence/dffa2a3a5a75914bf307@dffa2a3a5a75914bf307d96c55c94db4481858a5b742bb20b638984dbc9b01fe": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "316-318 Amyloid plaque build-up contributes to",
+      "sha256": "1d561bdba0d6f3b140cd51fb3ef16a3bf051e28609f4fe89e5830571c802bd34"
+    },
+    "study/articles/sentence/45abd53a089f1b369a2a@45abd53a089f1b369a2a1d28a6452d42fb0f9e3d5a6d1dd5fd1382be2a9a82a9": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "People should not curtail their sleep",
+      "sha256": "a99f3c2bd7b69965ee1ea178d13c2f192db5e8ed52e822f51c4c107f469d47c5"
+    },
+    "study/articles/sentence/cc17096de6369ca23a2c@cc17096de6369ca23a2c0810dc55b0ae692eebda219c5572d73556745a9835ea": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 57",
+      "firstSix": "57 Management We previously discussed how",
+      "sha256": "95361e35b6a4cfdcfe8df6b7999c03fd9c78afbd1ec3447d86f8cef9f704bb0b"
+    },
+    "study/articles/sentence/f361ae34e794ebe04fb9@f361ae34e794ebe04fb9f708a880f7b25d11ebf42d017e44321716053e9da208": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 57",
+      "firstSix": "Management should continue to start with",
+      "sha256": "742e6c170a69ccc1364e70b1c49304c6b0702f23ce2f5b77f066d847c0dfa0d7"
+    },
+    "study/articles/sentence/a8d03889c4e9b83f30f9@a8d03889c4e9b83f30f927d32421b622184a3deda3ca22140e71c8a8bb5b9aff": {
+      "source": "guidelines/PMC9891430-Cochrane-cognitive-stimulation-2023-NCBI.xml",
+      "locator": "section: Main results",
+      "firstSix": "We found high quality evidence for",
+      "sha256": "e8a6bb6b1d942b0e905a1182bf8c60e9bba8bf0eb0be12b4f4365015cf4c3972"
+    },
+    "study/articles/sentence/a7a196652ab1b0cb75c0@a7a196652ab1b0cb75c0b0ee29b6d25c76c53a5a247b09aa5428ccbaeb3e3f02": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Reinstate the prehospitali zation treatment plan",
+      "sha256": "d9480e891abec9d67784f5665d5585b4e8adf962ed8250a792d3eb80c8c6dcb9"
+    },
+    "study/articles/sentence/cde1590063e613f7d1ac@cde1590063e613f7d1ac475689608e3968919dd4592986e67bc01e075e4a14fd": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Reinstate the prehospitali zation treatment plan",
+      "sha256": "d9480e891abec9d67784f5665d5585b4e8adf962ed8250a792d3eb80c8c6dcb9"
+    },
+    "study/articles/sentence/a9ba4ad28acf245f078e@41deaacfec3836a1be83a69d25e6c396b981f60422e108e5904c0f2fed600688": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Many antimicrobials most commonly flu oroquinolones",
+      "sha256": "dd6990d5db38544c0f7fa3848c13a32b8290bfdf5a2d3ae376900d0f4b55dd07"
+    },
+    "study/articles/sentence/3ec92f513f6e76935907@3ec92f513f6e76935907ccf35c3f0521060fa6cdbf1a6982ce472dde528103c2": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Sulfonylureas should be reduced or temporarily",
+      "sha256": "69d82ac2add9b09c3ce64b19ddefd28b8c4923e2c951232789b1205dd8bd01f3"
+    },
+    "study/articles/sentence/2d005da9c5ff01664416@2d005da9c5ff01664416cdce5d5b86725519cfceb9ab35cdffb04f5f1b27ee87": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "two or more blood glucose val",
+      "sha256": "90791be5a560919ee66f0a3ab63306d915ee2bac5772360ba067f3aac6ad76d6"
+    },
+    "study/articles/sentence/490647cf4597d131a664@490647cf4597d131a66445555ad77d581da0dec4bff06d3b4684ed9760ee1930": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "two or more blood glucose val",
+      "sha256": "90791be5a560919ee66f0a3ab63306d915ee2bac5772360ba067f3aac6ad76d6"
+    },
+    "study/articles/sentence/c63e7b8543cdba492525@c63e7b8543cdba492525acd63becebe97a2814f4018b27daf06e780edc8c775a": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+      "firstSix": "If the daughter after judicious counseling",
+      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b"
+    },
+    "study/articles/sentence/ee2372045fc3803b2f89@ee2372045fc3803b2f899655f3539142307d9bd6bc2cf240bf3931f9a08a499f": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+      "firstSix": "If the daughter after judicious counseling",
+      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b"
+    },
+    "study/articles/sentence/b8e1f95d6e8efe46992a@b8e1f95d6e8efe46992a8c41e2b95b509298c0d0413f6e3e9bdd45cbce125cb2": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: HOSPITALIZATION",
+      "firstSix": "Of persons in the United States",
+      "sha256": "60499ac2a62529c6287e92279afa02c7879cbea8034c7c15ca1ff50e9a46dcd6"
+    },
+    "study/articles/sentence/a294fde5db7fe23a3698@a294fde5db7fe23a369876017d8ff9d9ceabe2bac769c409b332510f6d76ef0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Outpatient rehabilitation may also continue after",
+      "sha256": "e79db10a96dc114dc0fafbc9f8cfd17dd262e01221ad5e7533bbc0bb662b06e2"
+    },
+    "flashcard/ch28-study-5@35596611dcae37be4812ae21ccc6bf6fdfb2c4ba12eb0e1ef9d1fb37a099c82e": {
+      "source": "guidelines/ESAIC-2023-Fuchs-Buder-neuromuscular-management-recommendations.html",
+      "locator": "section: Interview with Prof. Fuchs-Buder on the latest guidelines on Neuromuscular blockade management",
+      "firstSix": "In former times they were happy",
+      "sha256": "0968664212a472e06be14304132f5bb4dbd828c460d9216ce14349398f1da4b7"
+    },
+    "flashcard/ch28-study-5@9f5a91ea400bd974b6af7739fbe68c07e7e179fa5981a97ce4b191320bef6468": {
+      "source": "guidelines/PubMed-36377554-ESAIC-2023-Fuchs-Buder-blockade-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "R6 We recommend the use of",
+      "sha256": "cec972827cd81f83396ebf8b7f9d5675721aa1dd98239d885461588be3cdecab"
+    },
+    "flashcard/ch28-study-5@a132d262d8ea17d14ac1f10aa94e80d9891538e0baa49cf224773059a5988c60": {
+      "source": "guidelines/ECRI-EGT-3007-ESAIC-guideline-2023-Fuchs-Buder-neuromuscular-blockade-citation.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Guideline ID 3007 Published 2023 Feb",
+      "sha256": "2a0e5e888d3a97f404b751aff5749a7d56bd88cbacb1655c87e319fbdfa4ab97"
+    },
+    "flashcard/ch28-study-5@3ef0ddb8550e2bf4c3e4d8fdb68b54b2e2bca452d94b74d5dddd20cb4092304c": {
+      "source": "guidelines/ECRI-EGT-3007-ESAIC-guideline-2023-Fuchs-Buder-neuromuscular-blockade-citation.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Guideline ID 3007 Published 2023 Feb",
+      "sha256": "2a0e5e888d3a97f404b751aff5749a7d56bd88cbacb1655c87e319fbdfa4ab97"
+    },
+    "flashcard/ch28-study-5@e303104d3ce871d079e2c15e5fd75e66672d02e2e04a0bb42e9f49b6175858a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 385",
+      "firstSix": "Indeed even a small amount of",
+      "sha256": "b51c8436677b6f610be5cf9c8ce9f1faf22802517d136f0ed6f0b375c5bb8523"
+    },
+    "study/107s/row/ac4ae9fe10cf35c93ad2@14114d9244867db9d88c626fd19455da715b9ec64c420a056dc22c36f98357a6": {
+      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Table 5 Dosage Adjustments for Patients",
+      "sha256": "a72164bf937d7b899e9ec6dbe2e2bc39cbbad3f40c2ddce1154948088f530455"
+    },
+    "study/107s/row/ac4ae9fe10cf35c93ad2@dd38006d53775ad8fc9a3e806f617113370ccc9fb90c5ac95c39162cd2311dfe": {
+      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Table 5 Dosage Adjustments for Patients",
+      "sha256": "a72164bf937d7b899e9ec6dbe2e2bc39cbbad3f40c2ddce1154948088f530455"
     }
   },
   "corrections": {
@@ -445589,8 +446513,8 @@
       "change": "104742789e69cf085d51c56feb74f1c5fe5c1b0923270cf26a92c1ac6543c07c"
     },
     "study/107s": {
-      "issue": "revision-2612/r7/107s",
-      "change": "255a9119a54346026ab241da08f18674434e1b1af87e0fe298df428ac7dee8e5"
+      "change": "6ff406ebc693a2b4bad1a5d7855b7028fce749153cbda279895be9766be30276",
+      "issue": "C44"
     },
     "study/108s": {
       "issue": "revision-2612/r8/108s",
@@ -446125,8 +447049,8 @@
       "change": "512b8011ddbf41f7246290088b4c395de1071ebb9f832de2b9e4241edacb07e2"
     },
     "study/laws": {
-      "issue": "Barthel-FIM",
-      "change": "825633fed0e1f7cd175303cda25bfddaf3ed17fe73ac7b681e3bf200a691ac5d"
+      "change": "955f19c16bb14daf72697b62c0fda2d859693b91b9ef34731d65be689d68a42d",
+      "issue": "C41"
     },
     "study/105s": {
       "issue": "revision-2612/r4/105s",
@@ -448351,6 +449275,10 @@
     "question/mcq-03b6455d73b741eaa49e262a": {
       "issue": "explanation-contrast",
       "change": "99b7001b1ddb20cd501a2418e112bf432f306a0af1f5a729c80ec5c4a1b68775"
+    },
+    "flashcard/ch28-study-5": {
+      "change": "28e093a01bd63c92e3de2ba64c1974bd56f5174d5a6b92a0d99bee230e740776",
+      "issue": "C44"
     }
   }
 }
