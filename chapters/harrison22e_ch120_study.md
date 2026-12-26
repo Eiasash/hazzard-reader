@@ -51,6 +51,8 @@ Across all ages, the two life-saving bedside reflexes are **checking the periphe
 
 - **MAHA laboratory hallmark (p. 924):** Microangiopathic hemolytic anemia combines **thrombocytopenia**, **schistocytes** on peripheral smear (Fig. 120-1D), and **hemolysis** (**↑LDH, ↑unconjugated bilirubin, ↓haptoglobin**, negative Coombs test). **PT and aPTT are characteristically NORMAL in TTP and HUS**, distinguishing them from **DIC** (where factor/fibrinogen consumption prolongs PT and often aPTT) (p. 924).
 
+**TTP, HUS and DIC**
+
 | Disorder (pp. 924–925) | Primary mechanism | Classic labs / PT & aPTT | Mortality | First-line therapy |
 | :--- | :--- | :--- | :--- | :--- |
 | **TTP** (idiopathic or Upshaw-Schulman) | **ADAMTS13** deficiency or autoantibody → **ultra-large VWF multimers** → microvascular platelet thrombi (Fig. 120-4) | **ADAMTS13 <10%**; schistocytes, ↑LDH, ↓haptoglobin; **normal PT/aPTT** | **85–100%** untreated → **10–30%** with TPE | **Immediate daily TPE** + adjunct **glucocorticoids**; add **rituximab** (if inhibitor) and **caplacizumab** (anti-VWF nanobody) once ADAMTS13 <10% |
@@ -75,6 +77,8 @@ Across all ages, the two life-saving bedside reflexes are **checking the periphe
   - **Inherited:** Autosomal recessive **Glanzmann's thrombasthenia** (absent **Gp IIb/IIIa**) and **Bernard-Soulier syndrome** (absent **Gp Ib-IX-V**); autosomal dominant **storage pool disorder** (abnormal granule formation; also Hermansky-Pudlak); **secretion defects** (most common inherited functional disorder). Treat severe bleeding with **HLA-matched single-donor platelets** (limit alloimmunization) or **recombinant FVIIa** (Glanzmann's/Bernard-Soulier); mild bleeding responds to **DDAVP** and mucosal **antifibrinolytics** (tranexamic acid or ε-aminocaproic acid) (p. 926).
   - **Acquired:** **Medications** (antiplatelets, **high-dose penicillins**), **uremia** (defective adhesion/activation—improved most by **dialysis**, also raising **hematocrit to 27–32%**, **DDAVP 0.3 μg/kg**, or **conjugated estrogens**), **cardiopulmonary bypass** (responds to platelet transfusion), paraproteins, and MPN/MDS (p. 926).
 - **Von Willebrand disease (VWD) (pp. 926–927; Table 120-2):** **Most common inherited bleeding disorder** (symptomatic prevalence **1 in 1,000 to 1 in 10,000**). VWF (1) tethers platelets to subendothelium (requires **large multimers**) and (2) binds and stabilizes **FVIII** (independent of multimer size). **Type O blood** carries **~50%** the VWF level of AB blood—diagnose mild VWD only with bleeding symptoms and/or family history (p. 926).
+
+**Types of von Willebrand disease**
 
 | VWD Type (Table 120-2, p. 926) | aPTT | VWF Ag | VWF Activity | FVIII Activity | Multimer pattern & clinical hallmark |
 | :--- | :--- | :--- | :--- | :--- | :--- |

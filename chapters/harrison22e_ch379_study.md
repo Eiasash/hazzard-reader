@@ -34,6 +34,8 @@ For geriatricians, three board-defining rules anchor care: a **significant propo
 
 - **Pulmonary features & imaging (pp. 2924–2926; Figs. 379-3, 379-5):** Lungs are involved in **95% at presentation (>90% overall)**, though PFTs and lung exam are often normal early. Advanced disease causes a **restrictive pattern**, while **airflow obstruction occurs in up to one-third** of patients (and is common in fibrotic disease due to central airway scarring and distortion). <br><br>Imaging is classically **upper-lobe predominant**; chest CT shows **perilymphatic/subpleural and peribronchovascular small nodules**, thickened interlobular septa, hilar/mediastinal adenopathy, conglomerate masses, and in advanced stages honeycombing, cavities, and bronchiectasis. <br><br>Fibrosis can be complicated by **cavitary disease, chronic pulmonary aspergillosis/aspergillomas, hemoptysis**, and **pulmonary hypertension**—even despite anti-inflammatory therapy. Pleural effusions are rare (usually indirect, or rarely lymphocytic exudate).
 
+**Scadding stages of sarcoidosis**
+
 | Scadding CXR stage (Fig. 379-4, p. 2925) | Radiographic pattern | Spontaneous resolution rate | Clinical interpretation |
 | :--- | :--- | :--- | :--- |
 | **Stage 1** | **Bilateral hilar lymphadenopathy** without parenchymal involvement | **55–90%** | **Observation alone** if asymptomatic (no steroids) |
@@ -49,6 +51,8 @@ For geriatricians, three board-defining rules anchor care: a **significant propo
 <p class="section-sources">Sources: Harrison 22e, Ch. 379, pp. 2924–2926, 2928; Figs. 379-3, 379-4, 379-5.</p>
 
 ## Extrapulmonary sarcoidosis: cardiac, neurologic, ocular, cutaneous, and calcium-renal
+
+**Sarcoidosis by organ**
 
 | Organ (% at presentation, Fig. 379-3) | Key manifestations & red flags (pp. 2924–2928) | Diagnosis & urgent management |
 | :--- | :--- | :--- |
@@ -70,6 +74,8 @@ For geriatricians, three board-defining rules anchor care: a **significant propo
   - *Biomarkers:* **Serum ACE** (macrophage-derived) and **soluble IL-2R** (T-cell–derived) lack diagnostic sensitivity but roughly track disease activity/relapse; **BAL neutrophils/eosinophils** track progression; **HLA**, *BTNL2*, *TNF-α*, and *ANXA11* variants associate with phenotype/prognosis (p. 2928).
 - **Follow-up schedule (pp. 2928–2929):** Most intensive during the **first 2 years**; after starting therapy, reassess response/toxicity at **1–3 months**, then every **3–6 months** once stable; after full remission, monitor for several years for relapse.
 - **When to treat vs observe (p. 2929):** **Do NOT treat asymptomatic Stage I disease** or mild symptoms (observation only; topical therapy for mild skin disease). Reserve oral immunosuppression for **disabling symptoms, disfigurement, moderate-to-severe/progressive pulmonary impairment**, or **organ-/life-threatening disease** (cardiac, CNS, vision-threatening ocular, severe hypercalcemia). Always weigh steroid risks in older adults (**osteoporosis [consider bisphosphonates], diabetes, cataracts, glaucoma**). Treatment duration is typically **~1 year** (shorter courses increase relapse; treat relapses with the last effective regimen).
+
+**Sarcoidosis treatment by line**
 
 | Line & drug (Table 379-3, pp. 2929–2930) | Dose range | High-yield clinical rules & monitoring |
 | :--- | :--- | :--- |

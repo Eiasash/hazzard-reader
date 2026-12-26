@@ -11,6 +11,8 @@ Severity-of-illness (SOI) scores are derived from patients already admitted to t
 - **SOFA score (Table 311-1):** Grades dysfunction across **six organ systems** from **0 to 4**, accounts for clinical interventions, and is repeated daily (rising scores correlate with rising mortality). An **increase of ≥2 SOFA points from baseline** in suspected or documented infection **defines sepsis** (pp. 2291, 2297).
 - **Quick SOFA (qSOFA).** In adults with suspected infection outside the ICU, check for **respiratory rate ≥22/min**, **altered mental status** and **systolic pressure ≤100 mm Hg**. At least **2** findings signal a higher risk of poor outcomes. This screen does not diagnose sepsis or replace SOFA [pp. 2291–2292].
 
+**SOFA score**
+
 | SOFA System (Table 311-1, p. 2291) | 0 | 1 | 2 | 3 | 4 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Respiration:** PaO2/FiO2, mmHg (kPa) | ≥400 (53.3) | <400 (53.3) | <300 (40) | <200 (26.7) w/ resp. support | <100 (13.3) w/ resp. support |
@@ -43,6 +45,8 @@ Severity-of-illness (SOI) scores are derived from patients already admitted to t
 
 **Shock** is multisystem end-organ hypoperfusion manifesting with reduced MAP, tachycardia, tachypnea, cool extremities, acute altered mentation, oliguria, and lactic acidosis (p. 2292). Because **MAP = cardiac output (CO) × systemic vascular resistance (SVR)**, a rapid initial bedside exam (taking only a few minutes) first determines whether **CO is low ("cold shock")** or **high with reduced SVR ("warm shock")** (pp. 2292–2293; Fig. 311-2). **Geriatric exam pearl:** palpate **proximal extremities (e.g., thigh)** rather than distal hands/feet, because peripheral vascular disease commonly causes chronically cool distal extremities (p. 2293).
 
+**Type of shock at the bedside**
+
 | Shock phenotype (Fig. 311-2, pp. 2292–2293) | Bedside exam signature | Primary causes | Immediate next step |
 | :--- | :--- | :--- | :--- |
 | **Hypovolemic ("empty heart", low CO)** | **Cold, clammy extremities**, narrow pulse pressure, delayed cap refill, **↓ JVP, orthostasis**, clear lungs | Hemorrhage, vomiting, diarrhea, polyuria | **IV fluids** (targeted resuscitation—avoid over-resuscitation). If **no improvement**, ask "What does not fit?" (**adrenal crisis, right heart syndrome, pericardial disease**) and obtain echo/monitoring |
@@ -63,6 +67,8 @@ Severity-of-illness (SOI) scores are derived from patients already admitted to t
 ## Respiratory failure (Types I–IV), ventilation, and liberation
 
 Respiratory failure is a leading reason for ICU admission (in some ICUs, **≥75%** of patients require mechanical ventilation) and is classified into four mechanistic types (pp. 2294–2295).
+
+**Types of respiratory failure**
 
 | Type | Core mechanism & causes | Key management pearls (pp. 2294–2295) |
 | :--- | :--- | :--- |

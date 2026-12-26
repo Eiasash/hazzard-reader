@@ -8,6 +8,8 @@
 
 **Sepsis-3** <span class="study-source-link">(2016)</span> abandoned the systemic inflammatory response syndrome (SIRS) criteria because of poor specificity for infection, and **eliminated the term "severe sepsis"**. [p. 2316] The SIRS criteria were temperature below 36°C or above 38°C, heart rate above 90 a minute, respiratory rate above 20 a minute or PaCO₂ below 32 mmHg, and white cells below 4000 or above 12,000/μL, or more than 10% bands. No gold-standard diagnostic test exists; diagnosis integrates clinical, laboratory, radiologic, and microbiologic findings (p. 2320).
 
+**Sepsis definitions**
+
 | Construct | Operational criteria (Harrison 22e) | Clinical role & limits |
 | :--- | :--- | :--- |
 | **Sepsis (Sepsis-3)** | Suspected or confirmed infection **and an acute rise in the SOFA score of 2 or more** from baseline. [p. 2320] | It defines organ dysfunction triggered by infection and replaces "severe sepsis". [pp. 2316, 2320] |
@@ -47,6 +49,8 @@ Early appropriate antimicrobial therapy is the intervention most clearly linked 
 - **Time targets (p. 2320):** Obtain IV access, blood and site-specific cultures (ideally before antimicrobials without delaying them), baseline labs (CBC/diff, BMP, LFTs, serum lactate, coagulation panel, urinalysis), and focused imaging (CXR/CT/US). Give **empiric IV antibiotics within 1 h** of suspected or confirmed **septic shock**. When sepsis is uncertain and **shock is absent**, perform time-limited evaluation and start empiric antibiotics if no alternative diagnosis is identified **within 3 h**. Target **ICU admission within 6 h** for critically ill or shocked patients (p. 2320).
 - **Undifferentiated sepsis & optimization (p. 2320):** Cover gram-negatives with **ceftriaxone/cefotaxime** if *Pseudomonas* is unlikely, or **cefepime, piperacillin-tazobactam, or imipenem/meropenem** if *Pseudomonas* is likely; use **two gram-negative agents** for known MDR gram-negative risk/colonization. Add **vancomycin or linezolid** for MRSA risk (health care exposure, hospital-onset sepsis). <br><br>Administer the **β-lactam before vancomycin**, use **prolonged β-lactam infusion** after the initial dose, and avoid routine empiric antifungals—reserve **empiric echinocandin** for fungal risk factors (recent abdominal surgery, parenteral nutrition, liver failure, diabetes, multisite *Candida* colonization). Consider **remdesivir** (SARS-CoV-2) or **oseltamivir** (influenza) when relevant (p. 2320).
 
+**First antibiotics by source**
+
 | Primary site (Table 315-1, p. 2321) | Initial empiric therapy | Key geriatric / resistance modifiers |
 | :--- | :--- | :--- |
 | **Pulmonary — CAP** | β-Lactam (ampicillin-sulbactam, ceftriaxone, or ceftaroline) + macrolide, **OR** respiratory FQ (levofloxacin/moxifloxacin) | Add vancomycin/linezolid for MRSA risk; switch to antipseudomonal β-lactam (pip-tazo, cefepime, meropenem, imipenem) if prior isolation or local *P. aeruginosa* risk |
@@ -61,6 +65,8 @@ Early appropriate antimicrobial therapy is the intervention most clearly linked 
 <p class="section-sources">Sources: Harrison 22e, Ch. 315, pp. 2320–2321; Table 315-1.</p>
 
 ## Hemodynamic and organ-specific management
+
+**Sepsis by organ system**
 
 | Organ system (Table 315-2, p. 2322) | Frequency & key clinical features | Evidence-based management & thresholds (pp. 2321–2324) |
 | :--- | :--- | :--- |

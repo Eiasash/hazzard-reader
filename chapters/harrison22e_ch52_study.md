@@ -12,6 +12,8 @@ In older adults, **jaundice**—first detectable as **scleral icterus** once ser
 - **Dark urine (bilirubinuria) (pp. 320–321):** **Tea- or cola-colored urine** reflects renal excretion of **conjugated (direct)** bilirubin—a sensitive marker of **hepatobiliary disease** because unconjugated bilirubin is albumin-bound and never filtered by the glomerulus.
 - **Yellow-skin mimics (p. 320):** Differential diagnosis is limited to **carotenoderma**, drugs (**quinacrine** in **4–37%** of recipients; tyrosine kinase inhibitors **sunitinib** and **sorafenib**), and excessive **phenol** exposure. **Carotenoderma** is most commonly caused by high intake of carotene-rich fruits/vegetables (carrots, leafy greens, squash, peaches, oranges) and is also associated with **diabetes, hypothyroidism, and anorexia nervosa**.
 
+**Jaundice or carotenoderma**
+
 | Feature (p. 320) | True jaundice | Carotenoderma |
 | :--- | :--- | :--- |
 | **Skin distribution** | **Uniform** across the body | Concentrated on **palms, soles, forehead, and nasolabial folds** |
@@ -57,6 +59,8 @@ When hyperbilirubinemia accompanies other liver test abnormalities, **history** 
 - **Bedside and synthetic-function clues (pp. 323–324):**
   - **History & exam:** Prodromal **arthralgias or myalgias** suggest viral or drug hepatitis. Sudden **severe RUQ pain with shaking chills** suggests choledocholithiasis and ascending cholangitis. **Temporal or proximal muscle wasting** suggests pancreatic cancer or cirrhosis. **Virchow's node** or **Sister Mary Joseph's nodule** suggests abdominal malignancy. So does a gross nodular liver. **Ascites** with jaundice suggests cirrhosis or peritoneal carcinomatosis. **JVD or a pulsatile liver** points to right heart failure congestion. A **right pleural effusion**, even without obvious ascites, may mean advanced cirrhosis. **Murphy's sign** suggests cholecystitis.
   - **Albumin & PT:** **Low albumin** favors a chronic process (cirrhosis, malignancy), whereas **normal albumin** favors an acute process (viral hepatitis, choledocholithiasis). Elevated **PT** reflects either **vitamin K malabsorption** (prolonged cholestasis) or hepatocellular failure—**failure of PT to correct after parenteral vitamin K** signifies **severe hepatocellular injury**.
+
+**Hepatocellular or cholestatic jaundice**
 
 | Pattern (Fig. 52-1, pp. 322, 324–325) | Hepatocellular pattern (Table 52-2) | Cholestatic pattern (Table 52-3) |
 | :--- | :--- | :--- |

@@ -27,6 +27,8 @@ For geriatricians, classic bedside alerts include **restlessness and anxiety as 
   - **IgA nephropathy (IgAN):** Classic **synpharyngitic gross hematuria** coinciding with or **1–3 days** into viral pharyngitis; mesangial deposition of **galactose-deficient IgA1** with **C3** (and mannan-binding lectin in **50%**), but **normal serum C3**. Manage hypertension and proteinuria with **anti–angiotensin II agents**; high-risk progressive IgAN (**UPCR >1.5 g/g** and reduced GFR) may be treated with an **oral dual endothelin-1/angiotensin II receptor antagonist**, while **avacopan** (C5a receptor inhibitor) lowers proteinuria. High-risk ***APOL1*** alleles accelerate GFR decline.
 - **Rapidly progressive glomerulonephritis (RPGN) (pp. 2354–2356; Fig. 319-1):** Pathologically defined by **cellular crescents** (diffuse **>50%** of glomeruli → global glomerulosclerosis; focal **<50%** → focal segmental necrotizing GN). Check **three urgent blood tests**—**ANCA, anti-GBM, and C3**—to prevent irreversible renal loss or fatal pulmonary hemorrhage:
 
+**Rapidly progressive glomerulonephritis**
+
 | RPGN category (Fig. 319-1, pp. 2354–2356) | Key serology & pathology | Prototype diseases & clinical pearls |
 | :--- | :--- | :--- |
 | **Pauci-immune (ANCA+)** | **cANCA (anti-PR3)** or **pANCA (anti-MPO)**; minimal immune deposits | Granulomatosis with polyangiitis, microscopic polyangiitis, eosinophilic GPA (asthma); upper/lower airway disease; **may recur** |
@@ -60,6 +62,8 @@ For geriatricians, classic bedside alerts include **restlessness and anxiety as 
 - **Nephrotic syndrome (NS) triad & bedside signs (pp. 2357–2359):** Defined by **edema**, **hypoalbuminemia (<3.5 g/dL)**, and **proteinuria >3.5 g/d**, typically with **high LDL, low HDL, and lipiduria** (**oval fat bodies**, polarized **Maltese crosses**, fatty casts). <br><br>Unlike heart failure, NS causes prominent **facial, eyelid, and periorbital edema** (plus weeping bullae/cellulitis, scrotal/penile urethral obstruction, vocal cord hoarseness, and **Muehrcke's horizontal white nail lines** in rapid hypoalbuminemia). <br><br>Severe hypoalbuminemia (**<2 g/dL**) causes hypercoagulability (**renal vein thrombosis**—especially in **MN**, due to urinary loss of antithrombin-3 and plasminogen + hyperfibrinogenemia) and pediatric **"nephrotic crisis"** (ischemic abdominal pain).
 - **Primary vs secondary causes of NS (pp. 2357–2359; Fig. 319-3):**
 
+**Causes of nephrotic syndrome**
+
 | Pathologic pattern (Fig. 319-3, pp. 2357–2359) | Primary / idiopathic | Key secondary causes & diagnostic clues |
 | :--- | :--- | :--- |
 | **Minimal change disease (MCD)** | Most common in children **<6 y**; abrupt adult NS with severe hypercholesterolemia (± AKI) | **NSAIDs**, **Hodgkin's / lymphoproliferative disorders**; normal light microscopy |
@@ -77,6 +81,8 @@ For geriatricians, classic bedside alerts include **restlessness and anxiety as 
 
 - **BUN-to-creatinine physiology (p. 2360):** Pure GFR decline raises BUN and creatinine proportionately, whereas **prerenal hypoperfusion** activates **ADH**, driving passive **urea reabsorption** alongside water while creatinine is not reabsorbed → **elevated BUN/Cr ratio**.
 - **Prerenal vs intrinsic renal vs postrenal AKI (pp. 2353, 2360; Table 319-1):**
+
+**Prerenal, intrinsic or postrenal**
 
 | Feature (Table 319-1, pp. 2353, 2360) | Prerenal | Intrinsic renal | Postrenal |
 | :--- | :--- | :--- | :--- |
@@ -101,6 +107,8 @@ For geriatricians, classic bedside alerts include **restlessness and anxiety as 
   - *Chronicity clues:* Normal kidneys measure **10–12 cm** on ultrasound; **<8 cm** with **cortical thinning** indicates irreversible atrophy (normal parathyroid weighs **25 mg**, so markedly elevated **PTH** from low calcitriol favors CKD).
   - *Leading causes of ESRD:* **Diabetes mellitus (~50%)**, IgAN, and **ischemic nephropathy** (nonproteinuric CKD after **age 50** with hypertension and systemic vascular disease). Contrast **fibromuscular dysplasia** (women in 4th decade; treatable hypertension, **does not progress to renal failure**).
   - *eGFR & race-free equations:* **CKD-EPI** excludes race (older MDRD **1.2×** race adjustment fell out of favor because it overestimated GFR and delayed RRT/transplant planning). **Cystatin-C** is an alternative marker; both creatinine and cystatin-C have error (creatinine depends on **muscle mass**).
+
+**Stages of chronic kidney disease**
 
 | CKD stage (>3 months) | eGFR range (Table 319-3, p. 2362) | Clinical features & management milestone |
 | :--- | :--- | :--- |

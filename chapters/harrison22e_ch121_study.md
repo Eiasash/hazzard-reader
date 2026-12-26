@@ -13,6 +13,8 @@ Acquired coagulation disorders—**liver disease, disseminated intravascular coa
   - **Normal PT and aPTT:** Consider **FXIII deficiency** (cross-links fibrin after clot formation; TT normal or prolonged) (p. 928; Table 121-1).
 - **1:1 mixing study (p. 928):** Mixing patient plasma with normal pooled plasma **corrects** a prolonged PT or aPTT caused by a **factor deficiency** (proceed to specific factor activity assays). **Failure to correct** signals a **factor inhibitor** (alloantibody or autoantibody), lupus anticoagulant, or circulating **anticoagulants** (p. 928).
 
+**Inherited factor deficiencies**
+
 | Factor deficiency (Table 121-1, p. 928) | Inheritance / Prevalence | aPTT / PT / TT | Min. hemostatic level | Plasma t½ | Primary replacement / notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Fibrinogen** | AR / 1 in 1,000,000 | + / + / + | 100 mg/dL | 2–4 d | Cryoprecipitate (or fibrinogen concentrate) |
@@ -58,6 +60,8 @@ Acquired coagulation disorders—**liver disease, disseminated intravascular coa
 
 - **DIC pathophysiology and clinical spectrum (pp. 933–934; Table 121-2, Fig. 121-4):** Uncontrolled intravascular **thrombin generation** ("thrombo-inflammation" via tissue factor, cytokines, NETs, polyphosphates, endothelial injury) + loss of natural anticoagulants → **microvascular fibrin deposition** (organ ischemia in lung/ARDS, kidney, liver, brain) + consumption of platelets/clotting factors + late **secondary hyperfibrinolysis** → diffuse bleeding (petechiae, ecchymoses, venipuncture oozing, GI/pulmonary/CNS hemorrhage). <br><br>Leading triggers: **bacterial sepsis** (also viral/fungal), trauma/brain injury/burns, obstetric catastrophes (abruptio placentae, amniotic fluid embolism, fetal demise), and malignancy (**mucin-producing adenocarcinomas, acute promyelocytic leukemia [APL]**). Acute DIC carries **30 to >80% mortality** (p. 934). <br><br>**Purpura fulminans** is severe cutaneous thrombotic DIC linked to inherited or acquired **protein C pathway** deficiency (p. 933). **Chronic compensated DIC** (metastatic cancer, giant hemangioma/Kasabach-Merritt, late fetal demise) shows elevated D-dimer/FDP with normal or high PT/aPTT/fibrinogen and mild/absent thrombocytopenia (p. 934).
 - **ISTH Overt DIC scoring criteria (Table 121-3, p. 934):** Apply in non-pregnant patients with an underlying DIC-associated disorder (separate tool for pregnancy); check peripheral smear for **schistocytes**, and repeat labs every **6–8 h** in critically ill patients. Differentiate from severe liver disease by **serial measurements** (liver parameters do not change rapidly) and from immune TTP via **ADAMTS13 inhibitor** (p. 934).
+
+**DIC score**
 
 | ISTH DIC parameter (Table 121-3, p. 934) | 0 points | 1 point | 2 points | 3 points |
 | :--- | :--- | :--- | :--- | :--- |

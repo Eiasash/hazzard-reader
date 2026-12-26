@@ -8,6 +8,8 @@
 
 Bursae are synovial-lined thin-walled sacs (>150 in adults) that reduce tendon and muscle friction over bone. Inflammation stems from excessive friction/overuse, trauma, systemic disease (rheumatoid arthritis, gout, or spondyloarthritis), or infection.
 
+**Bursitis by site**
+
 | Bursa / syndrome | Location & key triggers | Clinical hallmark & exam clues |
 | :--- | :--- | :--- |
 | **Subacromial (subdeltoid)** | Between acromion undersurface and humeral head under deltoid; **most common** bursitis, often with rotator cuff tendinitis | Anterolateral shoulder pain; directed exam and imaging rule out other shoulder disorders |
@@ -32,6 +34,8 @@ Bursae are synovial-lined thin-walled sacs (>150 in adults) that reduce tendon a
 ## Painful shoulder: rotator cuff, biceps, and adhesive capsulitis
 
 In older adults, the single highest-yield bedside step is comparing **active versus passive range of motion (ROM)**. Tendinopathy and tears impair active elevation or strength with structural findings on imaging, whereas **adhesive capsulitis** restricts both active and passive motion despite normal imaging.
+
+**Causes of a painful shoulder**
 
 | Condition | Older-adult profile & mechanism | Key clinical & imaging findings | Management highlights |
 | :--- | :--- | :--- | :--- |

@@ -30,6 +30,8 @@ In older adults, managing **nausea, vomiting, and indigestion** hinges on three 
   - *Exam & workup:* In **ileus**, bowel sounds are absent. Films show diffusely dilated air-filled loops. **Small-bowel obstruction** gives high-pitched rushes, air-fluid levels, and little colonic air. Check electrolytes (**hypokalemia, metabolic alkalosis**), CBC (iron-deficiency anemia points to a mucosal lesion), liver/pancreatic panels. **Gastric scintigraphy** (or nonradioactive **¹³C gastric emptying breath test**) confirms gastroparesis; **small-intestinal manometry** confirms pseudoobstruction (neuropathic vs myopathic); **combined esophageal pH/impedance + high-resolution manometry** diagnoses rumination.
 - **General & dietary care (p. 298):** Hospitalize severe dehydration if oral repletion fails; restart **low-fat liquid nutrients**; **low-residue, small-particle diets** provide durable benefit in gastroparesis; optimize glycemic control in diabetic gastroparesis; stop or lower offending drugs.
 
+**Medicines for nausea and gut motility**
+
 | Drug class (Table 48-2, p. 299) | Mechanism & examples | Primary clinical indications | Key safety / geriatric notes (p. 299) |
 | :--- | :--- | :--- | :--- |
 | **Antihistamines / Anticholinergics** *(antiemetic)* | H₁ (**dimenhydrinate, meclizine**) / M₁ (**scopolamine**) | Motion sickness, inner ear disease | Act on vestibular pathways; no prokinetic effect |

@@ -8,6 +8,8 @@
 
 Coma sits at the severe end of an alertness continuum: **coma** is a deep sleeplike state with **eyes closed from which the patient cannot be aroused**; **stupor** allows transient awakening to vigorous stimuli with purposeful withdrawal/avoidance; and **drowsiness** simulates light sleep with easy arousal (both stupor and drowsiness usually feature confusion) (p. 186). Record exact bedside stimuli and responses rather than ambiguous terms (*lethargy*, *semicoma*, *obtundation*) (p. 186).
 
+**Coma and states that resemble it**
+
 | Condition | Bedside appearance & preserved functions (pp. 186–187) | Lesion / etiology & key distinguishing test |
 | :--- | :--- | :--- |
 | **Vegetative state** | Awake-appearing (periodic eyelid opening) yet nonresponsive;<br>**respiratory and autonomic functions retained**;<br>yawning, coughing, swallowing, and decerebrate/decorticate posturing persist without meaningful responses | Extensive bilateral hemispheric damage (most commonly **cardiac arrest** or **head trauma**); prognosis for meaningful recovery is poor after several months and **almost nil after 1 year** (**persistent vegetative state**) |
@@ -44,6 +46,8 @@ Observe spontaneously first: restlessness, crossing legs, yawning, or coughing i
 
 - **Motor posturing (pp. 189–190):** **Decorticate posturing** (elbow/wrist flexion + arm supination, leg extension) classically indicates **bilateral damage rostral to (above) the midbrain**; **decerebrate posturing** (elbow/wrist extension + pronation) indicates damage **caudal to the midbrain** (caveat: adapted from animal studies—acute widespread cerebral insults of any site frequently cause limb extension). **Abduction-avoidance** withdrawal is purposeful and reflects an intact corticospinal tract (p. 190).
 - **Brainstem reflexes (Fig. 30-3; pp. 190–191):** **Preserved brainstem reflexes** localize coma to **bihemispheric or metabolic/toxic** causes; **abnormal brainstem reflexes** indicate intrinsic brainstem injury or secondary herniation. **Deep tendon reflexes are spinal cord–mediated—NOT brainstem reflexes—and can persist even in brain death** (p. 192).
+
+**Brainstem reflexes in coma**
 
 | Reflex & brainstem level (Fig. 30-3, pp. 190–191) | Key findings | Anatomic / clinical meaning |
 | :--- | :--- | :--- |

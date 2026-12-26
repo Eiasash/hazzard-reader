@@ -12,6 +12,8 @@ Three major immunopathogenic mechanisms drive vascular injury (Table 375-2, p. 2
 - **Diagnostic workflow and mimics (pp. 2894–2895; Table 375-3, Fig. 375-1):** Suspect vasculitis with palpable purpura, pulmonary–renal syndrome, chronic sinusitis, mononeuritis multiplex, unexplained ischemia, or multisystem GN. <br><br>**Exclude mimics first**—especially **infections** (bacterial endocarditis, disseminated gonococcal infection, syphilis, histoplasmosis, coccidioidomycosis, Lyme, RMSF, Whipple's), **thrombotic microangiopathies/coagulopathies** (APS, TTP), **neoplasms** (atrial myxoma, lymphoma, carcinomatosis), **drug toxicity** (**cocaine**, **levamisole** [causes cutaneous infarction, **granulocytopenia**, and human neutrophil elastase ANCA], amphetamines, ergots), **atheroembolic disease**, **anti-GBM disease**, amyloidosis, fibromuscular dysplasia, segmental arterial mediolysis (SAM), and **reversible cerebral vasoconstrictive syndrome (RCVS)** (pp. 2894, 2898). <br><br>Confirm by **biopsy of clinically involved tissue** (avoid blind biopsies) or **arteriography** (PAN, Takayasu, primary CNS vasculitis); remove offending antigens or treat underlying disease before primary immunosuppression (pp. 2894–2895).
 - **Mandatory drug-safety protocols (pp. 2895–2896; Table 375-4):**
 
+**Safety checks for vasculitis drugs**
+
 | Drug | Essential pre-treatment & ongoing safety rules (pp. 2895–2896; Table 375-4) |
 | :--- | :--- |
 | **Glucocorticoids** | Address **bone loss/osteoporosis** in all patients;<br>taper continuously once remission is achieved;<br>toxicity occurs in **35–65%** of GCA patients (pp. 2895, 2903) |
@@ -27,6 +29,8 @@ Three major immunopathogenic mechanisms drive vascular injury (Table 375-2, p. 2
 ## ANCA-associated vasculitides: GPA, MPA, and EGPA
 
 Although GPA, MPA, and EGPA share small-vessel necrotizing vasculitis and ANCA positivity, each has a distinct clinical phenotype, biopsy yield, and mortality driver (pp. 2896–2901).
+
+**The ANCA vasculitides**
 
 | Feature | Granulomatosis with polyangiitis (GPA) | Microscopic polyangiitis (MPA) | Eosinophilic GPA (EGPA / Churg-Strauss) |
 | :--- | :--- | :--- | :--- |
@@ -66,6 +70,8 @@ Although GPA, MPA, and EGPA share small-vessel necrotizing vasculitis and ANCA p
 <p class="section-sources">Sources: Harrison 22e, Ch. 375, pp. 2902–2904; Table 375-7.</p>
 
 ## Medium-vessel, immune-complex, single-organ, and secondary vasculitides
+
+**Other vasculitides**
 
 | Syndrome | Hallmark vessels, associations & labs | Clinical & diagnostic pearls | Key management (pp. 2901–2902, 2904–2907) |
 | :--- | :--- | :--- | :--- |

@@ -10,6 +10,8 @@ Each day, **~9 L of fluid** enters the GI tract, **~1 L** reaches the colon, and
 
 In the small intestine and colon, apical electrogenic Na⁺ uptake (coupled to glucose via **SGLT1** or fructose via **GLUT-5**, exiting basolaterally via **GLUT-2** and Na⁺-K⁺ ATPase) drives passive water absorption, whereas apical chloride channels (**CFTR, ClC-2, CaCC**) and **guanylate cyclase C (GC-C)** receptors mediate Cl⁻ secretion in diarrheal illness and serve as targets of constipation secretagogues (pp. 303–304; Fig. 49-1). Angiotensin and aldosterone also promote distal colonic absorption (p. 303).
 
+**Normal bowel function**
+
 | Segment / reflex | Key physiologic function & normal benchmark | Clinical relevance (pp. 303–305; Table 49-1; Figs. 49-1, 49-2) |
 | :--- | :--- | :--- |
 | **Enteric & autonomic nerves** | Myenteric plexus (via **interstitial cells of Cajal**) regulates motility;<br>submucosal plexus regulates secretion/blood flow.<br>Vagus supplies small bowel/proximal colon;<br>**sacral S2–S4** supplies distal colon | Excitatory motor transmitters: **ACh and tachykinins (substance P)**. Sympathetic input excites sphincters and inhibits nonsphincteric muscle |
@@ -31,6 +33,8 @@ On a typical Western diet, diarrhea is defined by stool weight **>200 g/d**, str
 Five high-risk groups are **travelers** (ETEC, enteroaggregative *E. coli*, *Campylobacter*, *Shigella*, *Aeromonas*, norovirus, *Salmonella*; *Giardia*/*Cyclospora* in campers/swimmers), **food-exposure clusters** (chicken → *Salmonella*/*Campylobacter*/*Shigella*; undercooked hamburger → EHEC O157:H7; reheated fried rice → *Bacillus cereus*; mayonnaise/creams → *S. aureus*/*Salmonella*; raw seafood → *Vibrio*/HAV), **immunodeficient or iron-overloaded hosts** (hemochromatosis predisposes to invasive/fatal *Vibrio* and *Yersinia*—avoid raw fish and seawater), **daycare contacts**, and **institutionalized patients** (nosocomial ***Clostridioides difficile***, which can also occur without prior antibiotics or be community-acquired).
 
 **~10%** are **noninfectious**, led by **medications** (antibiotics, NSAIDs, antiarrhythmics, antihypertensives, antidepressants, chemotherapy, antacids, laxatives), **ischemic colitis** (typically **age >50 y**; acute lower abdominal pain preceding watery then bloody diarrhea in sigmoid/left colon, **sparing the rectum**), diverticulitis, toxins (ciguatera, scombroid, *Amanita*, organophosphates), and alpha-gal meat allergy (p. 306).
+
+**Infectious diarrhea by mechanism**
 
 | Pathobiology / representative agents (Table 49-2, p. 306) | Incubation | Vomiting | Pain | Fever | Stool pattern & key clinical clues |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -60,6 +64,8 @@ For **persistent diarrhea (2–4 wk)**, suspect ***Giardia*** (plus *C. difficil
 
 Diarrhea lasting **>4 weeks** is **predominantly noninfectious** and requires pathophysiologic classification to avoid costly shotgun testing (pp. 307–311; Tables 49-3, 49-4; Fig. 49-4).
 
+**Chronic diarrhea by mechanism**
+
 | Mechanism (Table 49-3, pp. 307–310) | Cardinal stool & clinical features | Major causes & high-yield diagnostics |
 | :--- | :--- | :--- |
 | **Secretory** | Large-volume watery, painless, **persists with fasting**; normal osmotic gap (≤50 mosmol/L) | **Medications/toxins (most common):** stimulant laxatives, ethanol, **olmesartan** (sprue-like enteropathy), ACEi (intestinal angioedema), GLP-1 RAs. **Ileal resection <100 cm** or **idiopathic bile acid diarrhea (BAD)** (impaired ileal **FGF-19** feedback; **~40%** of unexplained chronic diarrhea, ~1% general population; diagnosed by SeHCAT, fasting **serum 7αC4**, low FGF-19, or 48-h fecal bile acids). **Hormones:** carcinoid, gastrinoma (diarrhea in 1/3, sole symptom in 10%), **VIPoma** (>3 L/d, up to 20 L/d, hypokalemia), medullary thyroid cancer, mastocytosis, villous adenoma (PG-mediated; responds to NSAIDs); Addison disease; congenital DRA/NHE3 defects |
@@ -86,6 +92,8 @@ For suspected **irritable bowel syndrome (IBS)**, Harrison describes flexible si
 ## Constipation: causes, diagnostic testing, and management
 
 Constipation encompasses infrequent (**<3 bowel movements/week**), hard/pellety stools (Bristol Stool Form Scale), excessive straining, or incomplete evacuation; need for enemas, perineal support, or digital disimpaction strongly corroborates evacuation difficulty (p. 312). **Hospitalization, chronic illness, and immobility** commonly exacerbate constipation of any cause (p. 312).
+
+**Causes of constipation**
 
 | Category (Table 49-5, p. 312) | Major etiologies | Clinical clues & required actions (pp. 312–314) |
 | :--- | :--- | :--- |

@@ -11,6 +11,8 @@ HAIs affect **at least 3% of hospitalized patients** at any given time and carry
 - **Nosocomial timing cutoff & vulnerability (p. 1147):** Infections arising within the **first 48–72 h** after admission are generally considered **community-acquired** (or attributed to a transferring facility); infections arising **after 48–72 h** are **health care–associated (nosocomial)**. <br><br>Key host risk factors include **invasive devices, immune deficiency, renal insufficiency, diabetes, and major comorbidities**, alongside antibiotic exposure that disrupts host microbiota and fosters **colonization** (a carrier state). **Colonization pressure** (the proportion of ward patients colonized) drives cross-transmission via hands, shared equipment (stethoscopes, portable imaging), plumbing, respiratory droplets, or contaminated food/water/medications.
 - **Surveillance & outbreak investigation (pp. 1146–1147):** Surveillance tracks **outcomes** (surgical site infections, hospital-onset *C. difficile*), **processes** (hand hygiene, central line insertion/maintenance), and **related measures** (health care personnel influenza immunization). Facility rates are benchmarked with the **standardized infection ratio (SIR)** = **observed infections ÷ predicted infections**. In suspected outbreaks, **whole genome sequencing (WGS)** is the **gold standard** for molecular typing to confirm clonality and detect plasmid-carried resistance genes, paired with case definition, case finding, descriptive epidemiology, control measures, and public health communication.
 
+**Isolation precautions**
+
 | Precaution level (pp. 1148–1150) | Required barriers & engineering | Key pathogens & special rules |
 | :--- | :--- | :--- |
 | **Standard precautions** | Hand hygiene, respiratory etiquette, risk-based PPE for blood/body fluids, safe injection practices | Applied to **all patients** in all settings |
@@ -26,6 +28,8 @@ HAIs affect **at least 3% of hospitalized patients** at any given time and carry
 ## Device- and procedure-related infection prevention bundles
 
 Indwelling devices and surgery breach host barriers; preventing these infections relies primarily on **avoiding unnecessary devices**, **reassessing daily for removal**, and following **evidence-based bundles** (pp. 1147–1148; Table 147-1).
+
+**Preventing hospital infections**
 
 | Target infection (pp. 1147–1148) | Burden & host risk factors | Evidence-based prevention bundle (Table 147-1) |
 | :--- | :--- | :--- |

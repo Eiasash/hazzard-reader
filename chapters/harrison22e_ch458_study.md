@@ -13,6 +13,8 @@ GBS occurs year-round at **10–20 cases per million annually**, affecting men s
 - **Red flags against GBS:** Fever or constitutional symptoms at onset, a **sensory level**, or early prominent bladder dysfunction point toward **spinal cord disease (myelopathy)** or an infectious mimic. Clinical plateau is almost always reached within **4 weeks** (p. 3617).
 - **Antecedent triggers:** **~70%** follow an acute respiratory or gastrointestinal infection by **1–3 weeks**; **20–30%** in Western populations follow ***Campylobacter jejuni*** (molecular mimicry between bacterial glycolipids and nerve gangliosides), and a similar share follows herpesviruses (CMV, EBV). Other triggers include HIV, hepatitis E, Zika, *Mycoplasma pneumoniae*, lymphoma (Hodgkin), SLE, and **immune checkpoint inhibitors**. Seasonal influenza vaccines confer **<1 case per million** risk; adenovirus-vector SARS-CoV-2 vaccines (not mRNA vaccines) carry increased risk; meningococcal vaccines do not (pp. 3617–3618).
 
+**Guillain-Barré subtypes**
+
 | Subtype | Clinical features & frequency | Primary antibody target (IgG) | Electrodiagnosis & pathology (pp. 3617–3619) |
 | :--- | :--- | :--- | :--- |
 | **AIDP** | ~90% of Western cases; adults > children; rapid recovery unless secondary axonal loss | No uniform pattern; anti-GM1 (<50%) most common | **Demyelinating** (conduction block); complement/MAC on Schwann cells, macrophages |
@@ -72,6 +74,8 @@ IVIg and plasma exchange (PLEX) work in GBS, CIDP and myasthenia gravis. **Stero
 
 ## CIDP, nodopathies/paranodopathies, and multifocal motor neuropathy
 
+**Chronic immune neuropathies**
+
 | Disorder | Typical presentation & course | Key diagnostic clues | First-line & refractory therapy (pp. 3619, 3622–3623) |
 | :--- | :--- | :--- | :--- |
 | **CIDP** | Gradual symmetric sensorimotor weakness over months.<br>Suspect acute-onset CIDP if worsening beyond **9 weeks** or after **at least 3 relapses**.<br>Variants include asymmetric MADSAM (Lewis-Sumner), sensory-ataxic CISP/DADS and ICI-associated presentations. | Acellular CSF with high protein.<br>EDx shows acquired demyelination with conduction block.<br>Axonal loss occurs in over 50%.<br>Nerves may be enlarged on MRI or ultrasound.<br>Biopsy may show onion bulbs.<br>Order **SPEP with immunofixation** to look for MGUS, present in up to 25%. | **IVIg** 2 g/kg over 2–5 days, usually for 3 monthly courses before declaring failure.<br>Alternatives include **scIg** and **PLEX** (2–3 treatments per week for 6 weeks).<br>Prednisone 60–80 mg daily for 1–2 months, then taper by 10 mg monthly as tolerated.<br>Up to one-third respond inadequately to initial treatment and should try another first-line therapy.<br>Consider adding an immunosuppressant only after IVIg, scIg, PLEX and glucocorticoids have failed.<br>Efgartigimod can reduce relapses.<br>Nearly 75% have reasonable long-term function. |
@@ -87,6 +91,8 @@ IVIg and plasma exchange (PLEX) work in GBS, CIDP and myasthenia gravis. **Stero
 ## Paraproteinemic, vasculitic, and anti-Hu paraneoplastic neuropathies
 
 Older adults with chronic or subacute progressive neuropathy require targeted screening for monoclonal gammopathy, systemic or nonsystemic vasculitis, and occult lung cancer (pp. 3623–3624).
+
+**Paraprotein, vasculitic and paraneoplastic neuropathies**
 
 | Disorder | Key clinical and serologic features | Electrodiagnosis / pathology & management (pp. 3623–3624) |
 | :--- | :--- | :--- |

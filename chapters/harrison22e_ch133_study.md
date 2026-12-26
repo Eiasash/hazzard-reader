@@ -12,6 +12,8 @@ Unlike most organisms, ***Staphylococcus aureus* can adhere to and invade intact
 
 In developed countries, **25–35% of native-valve endocarditis (NVE)** is health care–associated (55% nosocomial onset, 45% community onset), **16–30%** of all IE is **prosthetic-valve endocarditis (PVE)** (highest risk in year 1; greater on bioprosthetic than mechanical valves; TAVR-PVE mirrors surgical bioprosthetic rates), and **CIED-IE** occurs in **0.5–1.14 per 1000 recipients** (higher on ICDs/CRT than pacemakers; 1/3 within 3 mo, 1/3 at 3–12 mo, 1/3 >1 y) (p. 1037).
 
+**Endocarditis: setting and pathogens**
+
 | Clinical form (Table 133-1, p. 1037) | Leading pathogens (% of cases) | Key clinical & portal clues (pp. 1037–1039) |
 | :--- | :--- | :--- |
 | **Community-acquired NVE** | **Streptococci (40%)**, *S. aureus* (28%), enterococci (9%), culture-negative (9%), CoNS (5%), HACEK (3%) | Viridans/HACEK from oral/URT;<br>***S. gallolyticus* (formerly *S. bovis* biotype 1)** from GI polyps/colorectal tumors;<br>enterococci from GU tract |
@@ -33,6 +35,8 @@ In developed countries, **25–35% of native-valve endocarditis (NVE)** is healt
 ## Diagnosis: 2023 Duke-ISCVID criteria and cardiac imaging
 
 The **2023 Duke-ISCVID criteria** (sensitivity **80–93%**) updated microbiologic and imaging definitions (pp. 1039–1040; Table 133-3). **Definite IE** requires pathologic proof OR **2 major**, **1 major + 3 minor**, or **5 minor** clinical criteria; **Possible IE** requires **1 major + 1 minor** or **3 minor**; **Rejected IE** requires a firm alternative diagnosis, no recurrence with **<4 days** of antibiotics, or no surgical/autopsy evidence after <4 days of therapy (pp. 1039–1040). Absent extenuating circumstances, both definite and possible IE are treated as IE (p. 1039).
+
+**Duke-ISCVID criteria**
 
 | Category | Major criteria (Table 133-3, p. 1040) | Minor criteria (Table 133-3, p. 1040) |
 | :--- | :--- | :--- |
@@ -63,6 +67,8 @@ The **2023 Duke-ISCVID criteria** (sensitivity **80–93%**) updated microbiolog
 
 Therapy duration is counted from the **first negative blood culture**; PVE regimens generally run **6 weeks** (6–8 weeks for staphylococci) (pp. 1041, 1043–1044). Infectious diseases consultation improves *S. aureus* outcomes and is recommended (p. 1042).
 
+**Endocarditis treatment by organism**
+
 | Organism / setting | Preferred adult regimen (Table 133-5, pp. 1043–1045) | Key clinical rules & pitfalls |
 | :--- | :--- | :--- |
 | **Penicillin-susceptible streptococci** (MIC ≤0.12 μg/mL) | NVE: Pen G 2–3 mU IV q4h × **4 wk**. Or ceftriaxone 2 g IV once daily × **4 wk**. Or **2 wk + gentamicin** 3 mg/kg daily (uncomplicated NVE only). **PVE:** Pen G **4 mU IV q4h** or ceftriaxone 2 g once daily × **6 wk** (± gentamicin first **2 wk**). | Vancomycin (15 mg/kg IV q12h) for immediate/severe penicillin allergy. Avoid 2-wk regimen in PVE, abscess, or nephrotoxicity risk |
@@ -86,6 +92,8 @@ Therapy duration is counted from the **first negative blood culture**; PVE regim
 
 Roughly **25–40% of left-sided IE** patients undergo surgery during active infection, with NVE survival benefit of **27–55%** (greatest for pressing indications) (p. 1046). Although **50–80% of TAVR-PVE** patients have a surgical indication, **<15% undergo surgery** because of prohibitive pre-TAVR operative risk (p. 1046).
 
+**Timing of valve surgery**
+
 | Timing (Table 133-7, p. 1046) | Strong-evidence indications (Tables 133-6, 133-7, pp. 1046–1047) | Additional considerations |
 | :--- | :--- | :--- |
 | **Emergent (same day)** | Valve dysfunction with **pulmonary edema or cardiogenic shock**;<br>acute AR with mitral preclosure;<br>ruptured sinus of Valsalva into right heart;<br>pericardial rupture | Moderate-to-severe refractory **CHF** is the major indication; do not delay in deteriorating hemodynamics |
@@ -105,6 +113,8 @@ Overall survival in developed countries is **80–85%** (1-year crude survival 8
 Antibiotic prophylaxis is restricted to **high-risk cardiac lesions (Table 133-9, p. 1048)** undergoing **dental procedures manipulating gingival/periapical tissue or perforating oral mucosa** (including respiratory tract surgery): **prosthetic heart valves/material (including TAVR)**, **LVAD/implantable heart**, **prior IE**, unrepaired cyanotic CHD (including palliative shunts/conduits), completely repaired CHD during the **first 6 months**, repaired CHD with residual defects adjacent to prosthetic material, surgical/transcatheter pulmonary valve/conduit, and **cardiac transplant valvulopathy** (p. 1048).
 
 **Prophylaxis is NOT advised for GI (e.g., colonoscopy) or GU procedures** (treat active GU or skin infections beforehand) (p. 1048).
+
+**Endocarditis prophylaxis**
 
 | Scenario (Table 133-8, p. 1048) | Adult prophylaxis regimen | Key cautions |
 | :--- | :--- | :--- |

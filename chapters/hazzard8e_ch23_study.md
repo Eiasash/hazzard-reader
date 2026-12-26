@@ -363,6 +363,8 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 - *SASQ prompt:* "How many times in the past year have you had (4 for women, or 5 for men) or more drinks in a day?" A response of **≥1** warrants the checklist below (each answered **Yes** or **No**).
 
+**Alcohol Symptom Checklist**
+
 | Item | Alcohol Symptom Checklist question |
 | --- | --- |
 | **1** | Drinking the same amount has less effect than before, or needing more alcohol to get intoxicated |
@@ -381,6 +383,8 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 - *Past-year frequency scale:* **Never**, **Once or Twice**, **Monthly**, **Weekly**, or **Daily or Almost Daily**. If "No" to all four categories, reinforce abstinence and complete screening.
 
+**NIDA Quick Screen: what to do**
+
 | Past-year substance category | Action if positive |
 | --- | --- |
 | **Alcohol (≥5 drinks/day men; ≥4 drinks/day women)** | ≥1 heavy-drinking day flags an at-risk drinker; proceed to brief clinical alcohol intervention |
@@ -391,6 +395,8 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 **DSM-5-TR diagnostic criteria for substance use disorder**
 
 - *Threshold:* **≥2** of 11 criteria within **12 months** causing clinically significant impairment or distress (**Mild:** 2–3; **Moderate:** 4–5; **Severe:** ≥6).
+
+**The criteria**
 
 | # | Criterion |
 | --- | --- |

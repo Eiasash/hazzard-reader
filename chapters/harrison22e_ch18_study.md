@@ -8,6 +8,8 @@ In older adults, **low back pain (LBP)**—a leading global cause of years lived
 
 Classifying LBP into **nociceptive, neuropathic, or nociplastic** mechanisms guides every level of care, though **over half** of orthopedic patients have **mixed pain phenotypes** (pp. 118–119). More than one-third (range **<10–55%**) of patients with chronic LBP report neuropathic qualities, and **10–20%** of the overall back pain population has nociplastic pain (p. 118). Risk factors for chronic LBP include **older age, female sex, obesity, sedentary lifestyle, and unemployment** (p. 118).
 
+**Nociceptive, neuropathic and nociplastic pain**
+
 | Feature (Table 18-1, p. 118) | Nociceptive pain | Neuropathic pain | Nociplastic pain |
 | :--- | :--- | :--- | :--- |
 | **Mechanism & examples** | Tissue-damaging stimuli; degenerative spondylosis, myofascial pain | Injury/disease of somatosensory nervous system; **herniated disk, spinal stenosis** | Abnormal central pain processing without tissue/nerve lesion (**central sensitization**); nonspecific LBP |
@@ -24,6 +26,8 @@ Classifying LBP into **nociceptive, neuropathic, or nociplastic** mechanisms gui
 ## Major axial and radicular etiologies
 
 Identifying the primary pain generator requires matching age, aggravating postures, and radiation patterns (pp. 119–120, 123–125, 127–128; Table 18-3).
+
+**Back pain by cause**
 
 | Etiology | Prevalence & age pattern | Clinical & exam hallmarks | Key diagnostic & anatomic notes |
 | :--- | :--- | :--- | :--- |
@@ -56,6 +60,8 @@ Physical examination guides triage for urgent imaging and targeted interventions
   - **SI joint provocation:** Compression and distraction (higher specificity, up to 70–80%); thigh thrust, **FABER (Patrick's)**, and **Gaenslen's** pelvic torsion (higher sensitivity, up to 50–80%). **≥3 positive tests** achieve potentially **≥90% sensitivity and ≥80% specificity** for intraarticular SI pain (p. 121).
   - **Other targeted tests:** **Schober test** (<5 cm expansion of a 10-cm segment above L5 on forward flexion; nonspecific for spondyloarthropathy—also positive in discogenic pain); **Freiberg's sign** and **FADIR/FAIR** (piriformis/deep gluteal sciatic entrapment); **nonorganic signs** (**Hoover's sign**, **Tripod sign**, and **5 Waddell signs**: nonanatomic tenderness, sham stimulation pain, distraction, regional disturbances, overreaction—more positive signs predict higher treatment failure) (p. 121).
 - **Red flags (Table 18-4, pp. 120, 122, 126):** Suspect serious spinal or nonspinal pathology whenever red flags appear. In one review of 9940 LBP patients, **92.6%** endorsed ≥1 red flag (**night pain** most common at **58.1%**); red flags help detect emergencies, but their absence does not reliably exclude them (p. 122).
+
+**Back pain red flags**
 
 | Red flag category (Table 18-4, p. 126) | Specific finding | Suspected serious pathology |
 | :--- | :--- | :--- |

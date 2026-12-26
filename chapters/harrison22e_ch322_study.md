@@ -20,6 +20,8 @@ CKD progression reflects two broad mechanisms: (1) an initiating disease-specifi
 
 ## Fluid, sodium, potassium, and metabolic acidosis
 
+**Electrolytes and acid in kidney disease**
+
 | Derangement | CKD pathophysiology | Key clinical management & dialysis triggers (pp. 2389–2390) |
 | :--- | :--- | :--- |
 | **Sodium & water** | Impaired Na⁺ excretion → **isonatric ECFV expansion** and hypertension (hyponatremia is uncommon unless excess free-water intake). Rare salt-wasting or GI loss/over-diuresis causes prerenal **acute-on-chronic AKI** | Dietary salt restriction + **loop diuretics** (higher doses needed; combine with **metolazone** if resistant; chlorthalidone can lower BP even in stage 4).<br>**Water restriction only if hyponatremic.**<br>Teach **"sick-day" rules** (hold diuretics/antihypertensives during vomiting/diarrhea).<br>Refractory edema/HTN → dialysis |
