@@ -3702,9 +3702,7 @@
         "status": "Sentence-level source-image corrections; original IMA 7e bibliography retained. Review notes identify unresolved passages.",
         "release": "v75"
       },
-      "readerMapping": {
-        "bankChapter": "88"
-      }
+      "readerMapping": {}
     },
     "176": {
       "id": "mcq-04351e8011b5f96dae499b8d",
@@ -5166,9 +5164,7 @@
       "duplicates": [
         2506
       ],
-      "readerMapping": {
-        "bankChapter": "66"
-      }
+      "readerMapping": {}
     },
     "3185": {
       "id": "mcq-f61f4503b91e103bbd6d96d0",
@@ -15475,8 +15471,7 @@
             "anchor": "ch72-il-capacity",
             "label": "ארבע יכולות קליניות וכשרות משפטית"
           }
-        ],
-        "bankChapter": "10"
+        ]
       }
     },
     "3503": {
