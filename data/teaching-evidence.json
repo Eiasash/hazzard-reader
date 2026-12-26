@@ -13365,12 +13365,6 @@
       "firstSix": "Encephalitis due to underlying autoimmune or",
       "sha256": "cdc8e36bf3f4a5f328d7b212a0b1c95c3a9f7014851acbbe2f80b8500d725398"
     },
-    "question/mcq-03b6455d73b741eaa49e262a/option/1@f32340d1a7aa70b6a04dfe017b1335cafb9f2332ee9d5f60fdc047e04c88bbe1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Given the generally rapid course of",
-      "sha256": "3c61cccb70735d34e603334f3bedefe87ab32c3318cadcf66a70b484a0d793b3"
-    },
     "question/mcq-03b6455d73b741eaa49e262a/option/2@52deb643a732c89d467d39686b2824c338bb5933d8d469afbcaeaddc7bbaa07e": {
       "source": "Harrison 22e",
       "locator": "p. 3532",
@@ -66566,12 +66560,6 @@
       "firstSix": "ALZHEIMER DISEASE AD Insidious Steady gradual",
       "sha256": "d8538df802ccdfe7b3da7ef90b6073d96623cab70f0f34fceadace139d1dac26"
     },
-    "question/mcq-30bcb0d8a42db8e096d00e46/option/0@07c5af7aec625fb752596554b1f524b25f1d5b14d19b77feb1fa54ab79df4802": {
-      "source": "Hazzard 8e",
-      "locator": "p. 867",
-      "firstSix": "In contrast to impaired episodic recall",
-      "sha256": "e5049e60b33288b3cbb0cb77211556d314cc4b31d228de7769c882339916e6c2"
-    },
     "question/mcq-30bcb0d8a42db8e096d00e46/option/1@2ff19ccb3f7e95174970d42c460aef8111d40f3b5c824bc867366b9e25ef018d": {
       "source": "Hazzard 8e",
       "locator": "p. 863",
@@ -69808,12 +69796,6 @@
       "firstSix": "The published report from the conference",
       "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
     },
-    "question/mcq-337fb16dd9a502a6454e5030/key-note@606f83f03f026e04932ea056c40720500ae55624231a5800b4c4f03b52c051c1": {
-      "firstSix": "No support for this prediction was",
-      "locator": "section: Abstract",
-      "sha256": "f7f653fb110c2544d797cd41215b19083b5ad8ab6fd18772879ae11ef5cc9b72",
-      "source": "guidelines/PubMed-8054172-Hess-1994-impression-change.xml"
-    },
     "question/mcq-337fb16dd9a502a6454e5030/key-note@7a464e4be24d21ba9fef1260d54c43a5ce9a3f8ed04ed240d9eeb6ac34970536": {
       "firstSix": "When contrasted with their relevant control",
       "locator": "section: Abstract",
@@ -70161,18 +70143,6 @@
       "locator": "p. 869",
       "firstSix": "Progression to AD is also thought",
       "sha256": "6729bb6eeb53736d07a75dd25ea5d1bad7811432d04b3d6c77c3be4414e4514b"
-    },
-    "question/mcq-33e05a15737f134c19c77192/trap@f28de544fe0fc37da8d241397288b01d27a9aad88c289fa307f61b3df4b6c61e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "Studies have found that those from",
-      "sha256": "9356ae1d40928b4575a9327b699a74f0510c4e23973d41230d88640c05df611c"
-    },
-    "question/mcq-33e05a15737f134c19c77192/trap@fa2fc9e6c6ce42fa9e541eb2fbba6d704db234bb763df3505d614514dc0f4ecb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "Studies have found that those from",
-      "sha256": "9356ae1d40928b4575a9327b699a74f0510c4e23973d41230d88640c05df611c"
     },
     "question/mcq-33e2e6751cf1220a00249cc4/opening@0e55d74d4df2d4c2e4cf18e22aa8f662a7a15b50238ad7b628b1919dc3422b3f": {
       "source": "Hazzard 8e",
@@ -134405,18 +134375,6 @@
       "firstSix": "While cognitive screeners can detect certain",
       "sha256": "f95959ba836c8e4a9ee5e26cf6c01e1b7a5706b13db4d9a7b70fb0eeec33731d"
     },
-    "question/mcq-68f64b53bf7c49169f118707/option/2@d178b8e2f7291a17d97013b01a2cd07b9e7ede7973fa4d4f928bdcf96cf1f637": {
-      "source": "Hazzard 8e",
-      "locator": "p. 870",
-      "firstSix": "There are several pharmacological interventions that",
-      "sha256": "89368d2bf1184cc386082255476424b2f7d1b207f6e9a02a4373031686631a88"
-    },
-    "question/mcq-68f64b53bf7c49169f118707/option/3@0681cf1f081bb4c82f64935d517339eb1868d840c70aafd425864cf651b9ab43": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "However these criteria are not yet",
-      "sha256": "fb0abcdf4183ec44ce486e499920050e8fa5c77b7dec2fbfc8e007e3940113e1"
-    },
     "question/mcq-68f64b53bf7c49169f118707/trap@6610ed66246670274bde7532d9ed47059e3cdfc1fcce18455d2ac63448354f14": {
       "source": "Hazzard 8e",
       "locator": "p. 869",
@@ -141673,18 +141631,6 @@
       "firstSix": "Another trial CONFIRM-HE enrolled similar patients",
       "sha256": "70ba9867c43fef5e205965628c0e6620cef7be9e5df0a4547324e7efd5fbf56b"
     },
-    "question/mcq-6e959b7192d8e122edb0cdea/opening@4c417777ecdb9e215b452bb99ff9b44167af489232c4774d418d888d6427b9f8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3531",
-      "firstSix": "The first CSF surrogate biomarker used",
-      "sha256": "7ce3b74e3e8717fbfe88332c738cb74612712ac1ae86c0ee48def3e28374628f"
-    },
-    "question/mcq-6e959b7192d8e122edb0cdea/opening@8b206455806133c78b6fe9b9d500240b66c6ea6df5f914a6f55ad62ae232e214": {
-      "source": "Hazzard 8e",
-      "locator": "p. 988",
-      "firstSix": "Most patients show tau pathology at",
-      "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc"
-    },
     "question/mcq-6e959b7192d8e122edb0cdea/option/1@6e8444bb3ec83e638bb85f78b74eb125997134db5a6c192b0f50e5598ff8ce34": {
       "source": "Hazzard 8e",
       "locator": "p. 988",
@@ -141702,12 +141648,6 @@
       "locator": "p. 873",
       "sha256": "1db4130c28f6fe6e51f3b85494ff270e066fc2521f78fcdc73243b868dae0785",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-6e959b7192d8e122edb0cdea/option/3@a4d6e718483c89a72b764b806bf4c8b9bb31475ed80ac091ecf49df41b63b2d4": {
-      "source": "subspecialty/2023_key-after-appeal.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "58א ד",
-      "sha256": "b9b68650354d796bcd13acfd1d202381d2bd3641ab200e9bb0bfc7a3a0a25bcb"
     },
     "question/mcq-6e959b7192d8e122edb0cdea/option/3@ceb56582fd8b551dbbb6f506a5919ab6f5265d57663872d9c626d5bbfd656459": {
       "source": "Harrison 22e",
@@ -204225,30 +204165,6 @@
       "locator": "PDF p. 22",
       "firstSix": "153 A study of 1 189",
       "sha256": "2395fbc766f0740e38cb0d7b2b3f854a87ec94cd2ba137bda3ee9a4753ccf824"
-    },
-    "question/mcq-a3b99f2c60aa93890711b772/opening@6a5abf18c4e0c7fe608d2147c70f573e314dfb93c6a3976bd94a9cd09edb9973": {
-      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
-      "locator": "section: Question 1: Should long-term oxygen be prescribed for adults with COPD who have severe chronic resting room air hypoxemia?",
-      "firstSix": "ATS recommendationIn adults with COPD who",
-      "sha256": "8b807283798492aee78294a37ccf39a11a2950fc66eeb6c5eecb3a6bc92499ae"
-    },
-    "question/mcq-a3b99f2c60aa93890711b772/opening@cd8b8ed2a0b52fdab722d2a0e34b22cad8e76f33f57ea9a349018c8e016882eb": {
-      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
-      "locator": "section: Chronic Obstructive Pulmonary Disease",
-      "firstSix": "In adults with chronic obstructive pulmonary",
-      "sha256": "0faf9e8884d159d2977246b7e0bb5bc643ebbad903977136b78110d1155e61f0"
-    },
-    "question/mcq-a3b99f2c60aa93890711b772/option/0@5632530136abd532202acfdc6a6cc32d37a1eb2471858e4431b35ae5824c9c8a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 860",
-      "firstSix": "The decrease in arterial oxygen partial",
-      "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
-    },
-    "question/mcq-a3b99f2c60aa93890711b772/option/0@6b2ef895b9a86422cd73809e02591a8e53e0044d2bc883a93236c9e381286fec": {
-      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
-      "locator": "section: Question 1: Should long-term oxygen be prescribed for adults with COPD who have severe chronic resting room air hypoxemia?",
-      "firstSix": "In the MRC study 4 chronic",
-      "sha256": "1d590b8381703826d517fcd5b379474a89f6d3f3435e021c40ed61424fb61eab"
     },
     "question/mcq-a3b99f2c60aa93890711b772/option/1@e2055223ecd210a4020cf78892415c9991c71a5340a1eb34ff0863d56ea8e9a9": {
       "source": "Hazzard 8e",
@@ -306733,24 +306649,6 @@
       "locator": "section: Episodic Therapy for Recurrent HSV-2 Genital Herpes",
       "firstSix": "The patient should be provided with",
       "sha256": "c2909fc3937b3776fa1e3f6af0b7b4b901c8ae908ef8cff2595c6507cc9b3e09"
-    },
-    "question/mcq-fd46d1f8dfade18bbb3c4376/opening@51bef902427119e6b9f465e31c189e46ad2d7a98c07b1f7c4f2f7b60101bb35e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Given the generally rapid course of",
-      "sha256": "3c61cccb70735d34e603334f3bedefe87ab32c3318cadcf66a70b484a0d793b3"
-    },
-    "question/mcq-fd46d1f8dfade18bbb3c4376/opening@ff0f668d100a76092440cfeb263d8d4e74244e4eff93b8fbad8c437d2f822ffb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Early frank neurologic symptoms are not",
-      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9"
-    },
-    "question/mcq-fd46d1f8dfade18bbb3c4376/option/0@5eab889b93d3a095f6e7f0e376cd4dbddb7481a0976a4e1e6f3c5edf232e2e9e": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "Amyloid PET is also useful to",
-      "sha256": "bc28025d2bbcab13f2e70d0e1656b971baf36227d81614c2c052763dd7389cd6"
     },
     "question/mcq-fd46d1f8dfade18bbb3c4376/option/0@f8de69a7ae1751c1a06e021931a750a10651ad4c2f6791bd45b41e146338534a": {
       "source": "Harrison 22e",
@@ -488319,20 +488217,6 @@
       "firstSix": "Maintaining a regular predictable schedule that",
       "sha256": "396d8eeae3c8f3cb73362f1c2e3e26d97a356fb921d07bbe2d97f1cf9a6ce466"
     },
-    "study/57s/sentence/af3c3fd4dfcf3b21bf32@af3c3fd4dfcf3b21bf3225ce2a0b166172d4168a457a44c7c204613cb423761a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 855",
-      "firstSix": "However it may be significant because",
-      "sha256": "440e9bb1596d391a1513518e23abd5e5f34565eed8d8f2e4b92e11622f81b7c4",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 855",
-          "firstSix": "Some older adults also appear less",
-          "sha256": "567ebb9b3bd8bda11dcacae1d918c2ab34f64da120596a5ba6496d8955f41eb0"
-        }
-      ]
-    },
     "study/57s/sentence/e51bb55700e932528fb0@e51bb55700e932528fb0ce5a19149592688774e0f29cf709926b700bab622ee8": {
       "source": "Hazzard 8e",
       "locator": "p. 877",
@@ -488554,12 +488438,6 @@
           "sha256": "36e6b70de177efcd6c170f4ecc8ca7a888d6d572b70f7dcab81bd654d92292f7"
         }
       ]
-    },
-    "study/57s/sentence/a224808dd78acdd19e78@a224808dd78acdd19e783db6c69a5280c08552f5cdfc530859226ecf2426ede9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "Addressing driving safety is important in",
-      "sha256": "8c02fc7c38603b7eb4a6898970e61f96d939023d7d2169c618327b25f4057fb8"
     },
     "study/57s/sentence/c16f59a96bd67edbca0d@c16f59a96bd67edbca0d5de3109ff2648bc94cb510bb0eb54abbe32e878e9057": {
       "source": "Hazzard 8e",
@@ -489078,20 +488956,6 @@
           "locator": "p. 873",
           "firstSix": "In advanced major VCI palliative care",
           "sha256": "3c074c791f2c5d4d0ba5018253583057ec3af47394a757985bf1665fdde52d7d"
-        }
-      ]
-    },
-    "study/57s/sentence/66657eafeecea496316d@66657eafeecea496316d160e930ea584d8d5b3fddead92c4873877cfd28acd04": {
-      "source": "guidelines/PubMed-11014710-Chen-2000-correction-social-judgments.xml",
-      "locator": "section: Abstract",
-      "firstSix": "When contrasted with their relevant control",
-      "sha256": "ff5a71d2b2d20700e8b4b8f9c4b5af5c0ae9b66d34813754e9113d539c6391e2",
-      "also": [
-        {
-          "source": "guidelines/PubMed-11014710-Chen-2000-correction-social-judgments.xml",
-          "locator": "section: Abstract",
-          "firstSix": "Compared with younger adults under full",
-          "sha256": "deb13ece0fe2a5e7ae1449edce06fb31f2607081328438e6d6212eddbf5e11fc"
         }
       ]
     },
@@ -490768,6 +490632,342 @@
           "sha256": "3248cb7af3d8d8627e982636fabf77c949967cefd1e95c9c501c2d59af09d8e1"
         }
       ]
+    },
+    "study/57s/sentence/f40bf5e540a6acdb7ee9@f40bf5e540a6acdb7ee9c6b3f3590e317d4ab6bd32262597071048380f9d5405": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534"
+    },
+    "question/mcq-69719194c4e703036dab54f6/current-practice@f709c895c0284db5b957b1501ac82bfb272081dde1fc6e82393b26a26c459f18": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534",
+      "also": [
+        {
+          "source": "required-reading/10Redefiningtheobligation.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "יש לתעד ברשומה הרפואית את מתן",
+          "sha256": "4431fb4142af1a2b38e4206a724fba839ea2ee3ffbdac67fb28c25c712aa8640"
+        }
+      ]
+    },
+    "question/mcq-337fb16dd9a502a6454e5030/key-note@3432f3c4789b05febf7240043eb57605a95d12c56a4bb7a6724bc16b7bbbe538": {
+      "source": "guidelines/PubMed-8054172-Hess-1994-impression-change.xml",
+      "locator": "section: Abstract",
+      "firstSix": "No support for this prediction was",
+      "sha256": "f7f653fb110c2544d797cd41215b19083b5ad8ab6fd18772879ae11ef5cc9b72",
+      "also": [
+        {
+          "source": "guidelines/PubMed-8054172-Hess-1994-impression-change.xml",
+          "locator": "section: Abstract",
+          "firstSix": "On the basis of previous work",
+          "sha256": "e2d3a154f27ed3272fb2cfa11f899905ca5863a54072c5b610ebe85340ba26f5"
+        }
+      ]
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/opening@ba526742ec75dc4f95bec95a9b328358ee9650b2be61637658df4a809db333e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 860",
+          "firstSix": "The decrease in arterial oxygen partial",
+          "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
+        }
+      ]
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/3@d9d8e41c5992a1144ce29c3cc409c263222dae39c67feaa1ca68b98ad3b2359a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Further they can provide some support",
+      "sha256": "da643aa8c31fe56e6e7be9e072727c19bae306787cef86f75cef39302a6cf777",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3480",
+          "firstSix": "Antiamyloid antibody therapy is currently restricted",
+          "sha256": "a4a54572a89b8d30bacadb56ae5cd8ed9f36346e8ae1489126d80e9e7787872a"
+        }
+      ]
+    },
+    "question/mcq-33e05a15737f134c19c77192/trap@f8a2febcd8face8543f723e8d49d9022782ec2b54bdaf7189908ef13c01021b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Studies have found that those from",
+      "sha256": "9356ae1d40928b4575a9327b699a74f0510c4e23973d41230d88640c05df611c"
+    },
+    "question/mcq-fd46d1f8dfade18bbb3c4376/opening@c3991862bed07e901ca9f7eb77eab276f58654431d9119d5f8bb364df07ada4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Early frank neurologic symptoms are not",
+      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "Diagnosis typically involves measuring electroencephalographic changes",
+          "sha256": "57f40804d3b2817928cea57f2ef457af7d8d398bfadb7c7a9824fd22e269da0d"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3532",
+          "firstSix": "E CARE OF CJD PATIENTS There",
+          "sha256": "b24319ce5a862ff45d519347bf306c66c42cbfca746a821f17b41ba5cbce107c"
+        }
+      ]
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/2@ababb1ce5b3df4bcfd10653d180a1375170736018f12253c358e3b459a1d3e9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Bradycardia or heart block syncope nausea",
+      "sha256": "72cae7676ea0d65112c6c9f78e72d75273df39235e9afaca8e319ca5afbb404b"
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/3@83cc9a4f39a515858684caf3926684399b1866899ebef83bcbd7be0997c2ae1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Further they can provide some support",
+      "sha256": "da643aa8c31fe56e6e7be9e072727c19bae306787cef86f75cef39302a6cf777"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/1@c03cad196db4d80330fcfcf52f523cb4769c7b8d6c24e0c722eee748be1eb97e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3532",
+      "firstSix": "E CARE OF CJD PATIENTS There",
+      "sha256": "b24319ce5a862ff45d519347bf306c66c42cbfca746a821f17b41ba5cbce107c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "Given the generally rapid course of",
+          "sha256": "3c61cccb70735d34e603334f3bedefe87ab32c3318cadcf66a70b484a0d793b3"
+        }
+      ]
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/2@99cd279ca51526f3084e6a9a2d12ccbbc66d2eed8b31596c28021ebc35e99e07": {
+      "source": "Harrison 22e",
+      "locator": "p. 3480",
+      "firstSix": "Neither cholinesterase inhibitors nor memantine have",
+      "sha256": "a615952388f1e3bfef6d9b90eb8308612ff77f232642ff3a14509d15df6dc071",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 911",
+          "firstSix": "AChEIs have not been shown to",
+          "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
+        }
+      ]
+    },
+    "question/mcq-fd46d1f8dfade18bbb3c4376/option/0@79f79896c055940cc900f8d1cd9dd219f8a0c96dfd4d271ff6117e68fc5dbc54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Early frank neurologic symptoms are not",
+      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "Diagnosis typically involves measuring electroencephalographic changes",
+          "sha256": "57f40804d3b2817928cea57f2ef457af7d8d398bfadb7c7a9824fd22e269da0d"
+        }
+      ]
+    },
+    "question/mcq-30bcb0d8a42db8e096d00e46/option/0@71cc24008d70fc692e0970d820b73612fb095680a8241c0138335f258b52ccf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "In contrast to impaired episodic recall",
+      "sha256": "e5049e60b33288b3cbb0cb77211556d314cc4b31d228de7769c882339916e6c2"
+    },
+    "question/mcq-69719194c4e703036dab54f6/current-practice@eec7e6ea4b2dbe8916dc4f4afa226b8fa58e3bbcaed9ef0d01f122015ae7420b": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "study/57s/sentence/7a6a1e5d653d8ba18db0@7a6a1e5d653d8ba18db05121df853b1265b72fc192a071e5d792836852189e66": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "study/57s/sentence/cc0d4a4ecec44a90c290@cc0d4a4ecec44a90c290389c45dd61cfcaff7cdd6cdd4480ce7d378912b79789": {
+      "source": "guidelines/PubMed-11014710-Chen-2000-correction-social-judgments.xml",
+      "locator": "section: Abstract",
+      "firstSix": "When contrasted with their relevant control",
+      "sha256": "ff5a71d2b2d20700e8b4b8f9c4b5af5c0ae9b66d34813754e9113d539c6391e2",
+      "also": [
+        {
+          "source": "guidelines/PubMed-8054172-Hess-1994-impression-change.xml",
+          "locator": "section: Abstract",
+          "firstSix": "No support for this prediction was",
+          "sha256": "f7f653fb110c2544d797cd41215b19083b5ad8ab6fd18772879ae11ef5cc9b72"
+        }
+      ]
+    },
+    "study/57s/sentence/302493a0779f6205cbb4@302493a0779f6205cbb4aec7943bf8064da2dee57da4dab9dd7e09bde9f8e32e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Addressing driving safety is important in",
+      "sha256": "8c02fc7c38603b7eb4a6898970e61f96d939023d7d2169c618327b25f4057fb8"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/option/0@70de7d0aff9ad1b5fb6af3ae742a5e1b5f2a48a0a4e9d3b765259da06a79912f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "These changes in cognition appear to",
+      "sha256": "70b6e086b290d3247807fd22c75356e2a56beb21d9c69dfd41a944a4b5f6ffd3"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/option/0@af219be81313213a3d3ccfbbfb738a88ea0603d8a49dcc42c84b94d3c91bf2b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
+    },
+    "question/mcq-fd46d1f8dfade18bbb3c4376/opening@f6227e9764002abd10f46cc23d73bf6bd0cd2cbcd4d9bba44d068b7ec0598f98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Early frank neurologic symptoms are not",
+      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "Diagnosis typically involves measuring electroencephalographic changes",
+          "sha256": "57f40804d3b2817928cea57f2ef457af7d8d398bfadb7c7a9824fd22e269da0d"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3532",
+          "firstSix": "E CARE OF CJD PATIENTS There",
+          "sha256": "b24319ce5a862ff45d519347bf306c66c42cbfca746a821f17b41ba5cbce107c"
+        }
+      ]
+    },
+    "question/mcq-0af45a441551460c82eb40e5/current-practice@2b634bb747b4a1ad6ed1210bc25fbcc3b91bbf387b2fa75a6bee2fc708fe4201": {
+      "source": "Harrison 22e",
+      "locator": "p. 3530",
+      "firstSix": "Diffusion MRI with a combination of",
+      "sha256": "95f7ab9a9fd877ca8ebb6c8bf5550279cc64152e4a36982664deeb4e2ee650b2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3531",
+          "firstSix": "The advantage of PMCA and RT-QuIC",
+          "sha256": "54e1ca3ef7ed799404417921a2e580d569a435118c6bbb90df8938b974736f5e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3531",
+          "firstSix": "Although newer enzyme-linked immunosorbent assays ELISAs",
+          "sha256": "0afbba2805392160d097e0192d1ba00e242fb858bc20b35ab7c8be70ed8ec713"
+        }
+      ]
+    },
+    "question/mcq-f251a6ee3048289660fa7a8e/current-practice@457866ac4c245f86301349ae9f97b3fb2962ba2d0139e115ddb7f97aa38a6718": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: Discussion",
+      "firstSix": "Previous subtyping of VCID such as",
+      "sha256": "9c6feccd56f6d6d8310b95485844a73f97e0bd6976b482d60d9cc787f1f1279e"
+    },
+    "question/mcq-6e959b7192d8e122edb0cdea/opening@7d9da9c0b6af108a8f054ce326a4f36cb8d5c87d19d834b26334f593737cef10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Most patients show tau pathology at",
+      "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3531",
+          "firstSix": "The first CSF surrogate biomarker used",
+          "sha256": "7ce3b74e3e8717fbfe88332c738cb74612712ac1ae86c0ee48def3e28374628f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 873",
+          "firstSix": "Patients with PNFA also typically have",
+          "sha256": "82d0e282b9e72123ad4d606c87ae876be6e7bc55aed8156d011c666afb531425"
+        }
+      ]
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/1@8fa32096496fdae11d8fec1325750515aa949c319eeb45318979f27e2c1926fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Palliative care may involve inpatient and",
+      "sha256": "5ef449e6f1cc25b7d9a11d7085df5185bb26809dd94fcc5b8a398fb18662bd4d"
+    },
+    "question/mcq-30bcb0d8a42db8e096d00e46/option/0@48c03722ef04e563f6f6fc3b05ad34ed1d6831c0ad4c88a046a6c7bf1e71f838": {
+      "source": "Hazzard 8e",
+      "locator": "p. 863",
+      "firstSix": "ALZHEIMER DISEASE AD Insidious Steady gradual",
+      "sha256": "d8538df802ccdfe7b3da7ef90b6073d96623cab70f0f34fceadace139d1dac26"
+    },
+    "question/mcq-6e959b7192d8e122edb0cdea/opening@d6656d62037c2b9473af3c24af59770ac2c2bb57f26468cf5e90fc8059ac1fab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Most patients show tau pathology at",
+      "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3531",
+          "firstSix": "The first CSF surrogate biomarker used",
+          "sha256": "7ce3b74e3e8717fbfe88332c738cb74612712ac1ae86c0ee48def3e28374628f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 873",
+          "firstSix": "Patients with PNFA also typically have",
+          "sha256": "82d0e282b9e72123ad4d606c87ae876be6e7bc55aed8156d011c666afb531425"
+        }
+      ]
+    },
+    "study/57s/sentence/aea6f1d0ef5a4d1befbb@aea6f1d0ef5a4d1befbb9ac31456338960ef4ddcf1a05c54060a61d8454bb4fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "However it may be significant because",
+      "sha256": "440e9bb1596d391a1513518e23abd5e5f34565eed8d8f2e4b92e11622f81b7c4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 855",
+          "firstSix": "Some older adults also appear less",
+          "sha256": "567ebb9b3bd8bda11dcacae1d918c2ab34f64da120596a5ba6496d8955f41eb0"
+        }
+      ]
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/opening@1add9576d4fc18d95bff8d2cd37a1833d1dbdb5f827a245872de644df9590c40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 860",
+          "firstSix": "The decrease in arterial oxygen partial",
+          "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
+        }
+      ]
+    },
+    "question/mcq-6e959b7192d8e122edb0cdea/option/3@611d16e5f5cf07cf309df2dc5bbca21ee17a8d3564485cb0bb5b5acedfb12f9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3531",
+      "firstSix": "The first CSF surrogate biomarker used",
+      "sha256": "7ce3b74e3e8717fbfe88332c738cb74612712ac1ae86c0ee48def3e28374628f"
+    },
+    "question/mcq-f251a6ee3048289660fa7a8e/current-practice@213ba3aedc4d6aa327dacf2f7d7ef9e5f70479ecc1a640c4f3ec50d5f5f88475": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: Subtypes of VCID",
+      "firstSix": "Hemorrhagic ischemic or mixed hemorrhagic-ischemic",
+      "sha256": "1287090bf3c0ce9fc49741205c0eda9645d1e2833f3cf1d2fc7600402e598d29"
+    },
+    "question/mcq-33e05a15737f134c19c77192/trap@ed5467cfa3f0c31dad34ac05dd62eed45248d5f2b0b1eca7683bf28b55c0526c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Studies have found that those from",
+      "sha256": "9356ae1d40928b4575a9327b699a74f0510c4e23973d41230d88640c05df611c"
     }
   },
   "corrections": {
@@ -493784,8 +493984,8 @@
       "change": "5bf98fc9337e3a4befcfd733cd22a0fc309860beed46586cbe44dc61b0b75edc"
     },
     "question/mcq-03b6455d73b741eaa49e262a": {
-      "issue": "explanation-contrast",
-      "change": "99b7001b1ddb20cd501a2418e112bf432f306a0af1f5a729c80ec5c4a1b68775"
+      "issue": "t2-2612/s57/mcq-03b6455d73b741eaa49e262a",
+      "change": "69c569ab95e575d1b0be98e227659cb71e444305881cff6008cef05bf8dbf60b"
     },
     "question/mcq-03cdb2c0087e37ebed0c89f4": {
       "issue": "explanation-contrast",
@@ -494676,8 +494876,8 @@
       "change": "a81d7988bbe097aaa4be2b06a37792f9b486d1e10cb3df2e9b5df30523fe6f6a"
     },
     "question/mcq-0af45a441551460c82eb40e5": {
-      "issue": "lost-facts-2612/mcq-0af45a441551460c82eb40e5",
-      "change": "9401b1e2b4cff4699d17f2a50f6127b0cb493bab40cd25bf4dbba7a1c620a65a"
+      "issue": "t2-2612/s57/mcq-0af45a441551460c82eb40e5",
+      "change": "120ab08bb1669ef6a1a59436aa460edc7c43b6378580a79b3e854cd853543e92"
     },
     "question/mcq-0af80d9e5951ed14752b3789": {
       "issue": "explanation-contrast",
@@ -498760,8 +498960,8 @@
       "change": "4b9cab7d0b788858a33a90272bec3b29684e964500c11f583f4a256f70929237"
     },
     "question/mcq-30bcb0d8a42db8e096d00e46": {
-      "change": "4e06347322d2df1b06a8ea987280918f6922c99fecba1c59e39e04e20e09ae9c",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s57/mcq-30bcb0d8a42db8e096d00e46",
+      "change": "5c632b60ebc1937f48c3feda0a7c64641eff018a5dacf5d4242ab2959398446c"
     },
     "question/mcq-30c82a2cc97c7930197d674a": {
       "issue": "lost-facts-2612/mcq-30c82a2cc97c7930197d674a",
@@ -499060,8 +499260,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-337fb16dd9a502a6454e5030": {
-      "issue": "explanation-contrast",
-      "change": "638e47e6f1c496f661b87098e86abc9eb2c6074098f2a2cc759d8e5d97fd22e0"
+      "issue": "t2-2612/s57/mcq-337fb16dd9a502a6454e5030",
+      "change": "7bdd795bc6e9ffb21a291da1f7aeb6dec6755f29a03ad249e06022a12c5cffb1"
     },
     "question/mcq-3392b5749ad68fa33976edee": {
       "change": "d643e88c199f629806f20630db5ce11d7c98a130a2a27fbec6fa1560846d6bfb",
@@ -499104,8 +499304,8 @@
       "change": "f3ec269bf4fac8131f1f3a0988d6c45f7158508ec81d8ca3060dfafa9527b75c"
     },
     "question/mcq-33e05a15737f134c19c77192": {
-      "issue": "explanation-contrast",
-      "change": "af2078f6bac6df3fbb382795c5ed271f6b67bb6478cdafba8f95fae96341e655"
+      "issue": "t2-2612/s57/mcq-33e05a15737f134c19c77192",
+      "change": "0755e058a8392737ee4a2e5114e62bc61305722d47dffbab470d5e0a92d53d9c"
     },
     "question/mcq-33e2e6751cf1220a00249cc4": {
       "change": "ba6674cd44049d83285058999665c0209bd4efd7f6918b6f0edc38e9f67a4cdb",
@@ -504900,8 +505100,8 @@
       "change": "7e46724c6cbbd4f07284ceb62fd4d46083720f276de98b1e7ce6b42bc3d76ea1"
     },
     "question/mcq-68f64b53bf7c49169f118707": {
-      "change": "325d5c01922b5839b6e13b73080a1ec71001dc8a28563f155a4de706a3b68ac5",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s57/mcq-68f64b53bf7c49169f118707",
+      "change": "ac06a1b7a7aae2c512c92908479beb70a9786e11040333ff52d70f995bfa7d56"
     },
     "question/mcq-68fbd246fe9af04028418e22": {
       "issue": "explanation-contrast",
@@ -504980,8 +505180,8 @@
       "change": "cb612e1d7fa131c6a327d2068b5b370fae784dcd882640e814aeaf06714c0751"
     },
     "question/mcq-69719194c4e703036dab54f6": {
-      "change": "3d24109bee90a0b3d8a1e691c3e6b546910d184987d586b03451d40de6c894fe",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s57/mcq-69719194c4e703036dab54f6",
+      "change": "f7bc29f31869d8b5f1e7e88654c7e1ec56101d90d5df6b18a15ba72862bcf6e5"
     },
     "question/mcq-697f53771064687e448aa41a": {
       "change": "d605c83e9724e2ee6fccb15844f408de36f87e2a73fefd17c3cfef5e7f0b9982",
@@ -505540,8 +505740,8 @@
       "change": "3c66d20d1c7b2c7521b1955a1ccaf53b10f9862c3112fa9ff2b6ffd6d9d0363a"
     },
     "question/mcq-6e959b7192d8e122edb0cdea": {
-      "issue": "lost-facts-2612/mcq-6e959b7192d8e122edb0cdea",
-      "change": "b1f719b4cf6eecfc55b9faada8de45ab41c269eba4ed686b040c1918966cd389"
+      "issue": "t2-2612/s57/mcq-6e959b7192d8e122edb0cdea",
+      "change": "dc8fc9246dbc7bbfa35bda207892a99f58d368a7179925f0a457d24e5d7ffd5d"
     },
     "question/mcq-6ea563a01258c3c2c29b5946": {
       "issue": "lane-A/over-coverage-later",
@@ -511212,8 +511412,8 @@
       "change": "54b62169b1f24d00a77b2f0600d9b11c1d8ff7811e295964ff4c37e02f8b9b4e"
     },
     "question/mcq-a3b99f2c60aa93890711b772": {
-      "issue": "lost-facts-2612/mcq-a3b99f2c60aa93890711b772",
-      "change": "5066f7550ce13519c89b61a214f4b49327628f85e232869bb9aa7999d77c9459"
+      "issue": "t2-2612/s57/mcq-a3b99f2c60aa93890711b772",
+      "change": "5fd84ab87d0e4abe362445dd72a9d4bda6adc74b9835774d0160cd1cc5729ad8"
     },
     "question/mcq-a3bda36f293f2ad9135fe261": {
       "change": "fb1f26543ed0abf9df116ecb664cf220aa87c869d471bd655f7ff5ad9a761e6c",
@@ -519576,8 +519776,8 @@
       "change": "469ef4b56b788e28ae41244a5ebde832eea4056081569a2ce7f46d131529fc36"
     },
     "question/mcq-f251a6ee3048289660fa7a8e": {
-      "issue": "explanation-contrast",
-      "change": "db38f900916974aa9ddc932b48b3fd766b32ec109b653567b6329f5d3374a3a8"
+      "issue": "t2-2612/s57/mcq-f251a6ee3048289660fa7a8e",
+      "change": "5a9797b0e969eb49564f7c644aff662fbc95d5db928ac446d6747a20aee1c3d8"
     },
     "question/mcq-f26954a7524c4367abb0bb1f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -520644,8 +520844,8 @@
       "change": "385045a32bda2a87ac6b4a43af5d352e79f2852b52e33752e02f81fdeddcc92a"
     },
     "question/mcq-fd46d1f8dfade18bbb3c4376": {
-      "issue": "explanation-contrast",
-      "change": "f1b19ff467c8a4dffeed9accbd78109cbd9e84a889c6922fc1808310168a608c"
+      "issue": "t2-2612/s57/mcq-fd46d1f8dfade18bbb3c4376",
+      "change": "91ababa5d132ce352eab342ca0ae9bd290454862caf655eb264f4f8061cc0f6d"
     },
     "question/mcq-fd51bc3bce1466aa24bed4d2": {
       "issue": "parked-unchecked-16.12.2026",
@@ -527220,7 +527420,7 @@
       "change": "909c2d93037385fd0026bec08a40cbfe5e584b9d438742c49ab749883dc142af"
     },
     "study/57s": {
-      "issue": "law-2612/s57/57s",
+      "issue": "t2-2612/s57/57s",
       "change": "eb0e7982aeec55212590aa80d7f9c43874b14d183e7f061fc636d4b824311897"
     },
     "study/58s": {
