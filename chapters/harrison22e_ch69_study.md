@@ -87,11 +87,11 @@ No single test globally evaluates hemostasis, and laboratory assays complement�
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Gp IIb/IIIa receptors per platelet | ~50,000 binding sites | p. 470 |
-| Heavy menstrual bleeding quantitative definition | >80 mL blood loss/cycle (clots >1 inch; pad >hourly) | p. 472 |
+| Heavy menstrual bleeding quantitative definition | More than 80 mL per cycle. Clots over 1 inch or pads changed more than hourly predict it. | <span class="study-source-link">p. 472</span> |
 | Delayed post-tonsillectomy eschar-loss bleeding | ~7 days postoperatively | p. 472 |
 | Aspirin functional platelet recovery after stopping | 2–3 days (with typical platelet turnover) | p. 473 |
-| Normal platelet count / procedure & spontaneous bleed thresholds | 150,000–450,000/μL; procedures ≥50,000/μL; spontaneous usually <10,000–20,000/μL | p. 473 |
-| DVT annual incidence (early childhood vs. octogenarians) | ~1/100,000/year vs. ~1/200/year | p. 473 |
+| Normal platelet count / procedure & spontaneous bleed thresholds | Normal is 150,000–450,000/μL. Most procedures can be done at 50,000/μL or more. Isolated thrombocytopenia usually bleeds only below 10,000–20,000/μL. | <span class="study-source-link">p. 473</span> |
+| DVT annual incidence (early childhood vs. octogenarians) | Risk rises each decade: about 1/100,000 a year in early childhood, 1/200 in octogenarians. | <span class="study-source-link">p. 473</span> |
 | Sodium-citrate tube fill minimum & false-prolongation Hct | Fill >90%; Hct >55% | p. 474 |
 | Factor level threshold that prolongs aPTT | ≤30–50% of normal | p. 475 · 2024 |
 | Mixing study incubation protocol | 1:1 mix at 37°C for 30, 60, and/or 120 min | p. 475 |

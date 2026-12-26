@@ -26,8 +26,8 @@ In older adults, managing **nausea, vomiting, and indigestion** hinges on three 
   - *Minutes after eating* → **rumination syndrome**.
   - *Within 1 hour of eating* (or **food residue ingested days earlier** with severe delay; **succussion splash** on exam) → **gastroparesis** or **pyloric obstruction**.
   - *Later after meals* → **intestinal obstruction** (**feculent emesis** = distal small bowel/colon; vomiting relieves pain in obstruction, **not** in pancreatitis or cholecystitis).
-  - *Content & associated clues:* **Bilious vomiting excludes gastric/pyloric obstruction**; **undigested food** suggests **Zenker's diverticulum or achalasia**; hematemesis suggests ulcer, malignancy, or Mallory-Weiss tear; **prolonged hot showers/baths** suggest **CHS or CVS**; vertigo/tinnitus → labyrinthine; headache/visual changes/papilledema → intracranial.
-  - *Exam & workup:* Absent bowel sounds + diffusely dilated air-filled loops = **ileus**; high-pitched rushes + air-fluid levels with reduced colonic air = **small-bowel obstruction**. Check electrolytes (**hypokalemia, metabolic alkalosis**), CBC (iron-deficiency anemia → mucosal lesion), liver/pancreatic panels. **Gastric scintigraphy** (or nonradioactive **¹³C gastric emptying breath test**) confirms gastroparesis; **small-intestinal manometry** confirms pseudoobstruction (neuropathic vs myopathic); **combined esophageal pH/impedance + high-resolution manometry** diagnoses rumination.
+  - *Content & associated clues:* **Bilious vomiting excludes gastric/pyloric obstruction**. **Undigested food** suggests **Zenker's diverticulum or achalasia**. Hematemesis suggests ulcer, malignancy, or Mallory-Weiss tear. **Prolonged hot showers or baths** suggest **CHS or CVS**. Vertigo or tinnitus points to labyrinthine disease. Headache, visual changes, or papilledema point to an intracranial cause.
+  - *Exam & workup:* In **ileus**, bowel sounds are absent. Films show diffusely dilated air-filled loops. **Small-bowel obstruction** gives high-pitched rushes, air-fluid levels, and little colonic air. Check electrolytes (**hypokalemia, metabolic alkalosis**), CBC (iron-deficiency anemia points to a mucosal lesion), liver/pancreatic panels. **Gastric scintigraphy** (or nonradioactive **¹³C gastric emptying breath test**) confirms gastroparesis; **small-intestinal manometry** confirms pseudoobstruction (neuropathic vs myopathic); **combined esophageal pH/impedance + high-resolution manometry** diagnoses rumination.
 - **General & dietary care (p. 298):** Hospitalize severe dehydration if oral repletion fails; restart **low-fat liquid nutrients**; **low-residue, small-particle diets** provide durable benefit in gastroparesis; optimize glycemic control in diabetic gastroparesis; stop or lower offending drugs.
 
 | Drug class (Table 48-2, p. 299) | Mechanism & examples | Primary clinical indications | Key safety / geriatric notes (p. 299) |
@@ -95,14 +95,14 @@ In older adults, managing **nausea, vomiting, and indigestion** hinges on three 
 | :--- | :--- | :--- |
 | Population prevalence of weekly nausea / nausea + vomiting | 1.9% nausea alone; 1.1% nausea + vomiting | p. 297 |
 | Idiopathic gastroparesis postviral fraction | ~15–20% | p. 297 |
-| Cyclic vomiting syndrome prevalence & CHS criteria | CVS 1.4%; CHS >1 y cannabis ≥4 d/wk, resolves ≥6 mo off | p. 298 |
+| Cyclic vomiting syndrome prevalence & CHS criteria | Cyclic vomiting syndrome (CVS) has a prevalence of 1.4%. Cannabinoid hyperemesis syndrome (CHS) follows more than 1 year of heavy cannabis use, at least 4 days weekly. It resolves after more than 6 months off. | <span class="study-source-link">p. 298</span> |
 | Postoperative & 1st-trimester pregnancy nausea rates | 25% of surgeries; 70% of 1st-trimester pregnancies | p. 298 |
 | Gastroparesis vs pyloric obstruction vomiting timing | Within 1 hour of eating (days-old food if severe delay) | p. 298 |
 | Weekly heartburn/regurgitation prevalence & GERD accuracy | 18–28% weekly; 70% sensitivity and specificity | p. 300 |
 | GERD esophageal ulcers & Barrett's metaplasia rates | 5% esophageal ulcers; 8–20% Barrett's metaplasia | p. 300 |
 | Functional dyspepsia share, prevalence, & duration | 70–80% of dyspepsia; 7.2% (PDS 6.1%, EPS 2.4%, overlap 1.3%); ≥6 mo | p. 300 |
-| Functional dyspepsia physiologic abnormalities | Impaired accommodation ~40%; delayed emptying ~30% (rapid 5%); hypersensitivity ~30%; postviral ~20% | p. 300 |
-| Empiric PPI duration & PPI nonresponse rate in GERD | 4–8 weeks; up to 1/3 do not respond | p. 301 |
+| Functional dyspepsia physiologic abnormalities | Fundic accommodation is impaired in about 40%. Gastric emptying is delayed in about 30% and rapid in 5%. About 30% have visceral hypersensitivity. Onset after a viral illness is reported by 20%. | <span class="study-source-link">p. 300</span> |
+| Empiric PPI duration & PPI nonresponse rate in GERD | Treat for 4–8 weeks. Up to one-third do not respond. | <span class="study-source-link">p. 301</span> |
 | Barrett's screening endoscopy & unexplained dyspepsia age cutoffs | Barrett's: heartburn >5 y especially age >50; Dyspepsia EGD: age >60 | p. 301 |
 | Wireless pH monitoring duration & *H. pylori* eradication test | 48–96 h wireless pH; confirm *H. pylori* cure at 4–6 wk | p. 301 |
 | Baclofen TLESR reduction & post-fundoplication GERD recurrence | Cuts TLESRs by 40%; ~60% recurrent GERD over time | p. 302 |

@@ -101,18 +101,18 @@ Across all ages, the two life-saving bedside reflexes are **checking the periphe
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Normal platelet count, lifespan, splenic pool, & hypersplenism floor | 150,000–450,000/μL; 7–10 d; ~1/3 splenic; rarely <40,000/μL | p. 921 |
-| Microvascular hemostasis floor & MDS marrow biopsy age cutoff | 5,000–10,000/μL; bone marrow biopsy if isolated thrombocytopenia >60 y | p. 921 |
-| Classic drug thrombocytopenia vs Gp IIb/IIIa inhibitor onset | Median 21 d (resolves 7–10 d off drug) vs within 24 h (abciximab) | p. 923 |
-| HIT timing, nadir, prior exposure window, & thrombosis rate | 5–14 d (<5 d if exposed <~100 d); nadir rarely <20,000/μL; up to 50% HITT | p. 923 |
-| HIT anticoagulation duration & VITT mortality | 3–6 mo (with clot) or until platelet recovery (risk ≥1 mo); VITT ~20% fatal | pp. 923–924 |
-| ITP observation cutoff, severe threshold, & anti-Rh₀(D) monitoring | >30,000/μL no ↑ mortality; severe <5,000/μL; monitor 8 h after anti-Rh₀(D) | p. 924 |
-| TTP diagnostic ADAMTS13, mortality, TPE stop rule, & relapse | ADAMTS13 <10%; mortality 85–100% → 10–30%; stop ≥2 d normal; 25–45% 30-d relapse | p. 925 |
-| HUS mortality (diarrheal vs non-diarrheal/aHUS) | Diarrheal <5% (~40% dialysis); non-diarrheal ~26% | p. 925 |
+| Normal platelet count, lifespan, splenic pool, & hypersplenism floor | The normal count is 150,000–450,000/μL. Platelets live 7–10 days. About one-third sit in the spleen, yet an enlarged spleen rarely drops the count below 40,000/μL. | <span class="study-source-link">p. 921</span> |
+| Microvascular hemostasis floor & MDS marrow biopsy age cutoff | About 5,000–10,000/μL keeps the microcirculation intact. Examine the marrow in isolated thrombocytopenia over age 60, or if first therapy fails. | <span class="study-source-link">p. 921</span> |
+| Classic drug thrombocytopenia vs Gp IIb/IIIa inhibitor onset | The median onset is 21 days, and it resolves 7–10 days after stopping the drug. With abciximab it may occur within 24 h. | <span class="study-source-link">p. 923</span> |
+| HIT timing, nadir, prior exposure window, & thrombosis rate | Most HIT starts after 5–14 days of heparin. It can start before day 5 when heparin was given in the last weeks or months. The nadir is rarely below 20,000/μL. Up to 50% with antibodies and HIT develop thrombosis (HITT). | <span class="study-source-link">p. 923</span> |
+| HIT anticoagulation duration & VITT mortality | With thrombosis, anticoagulate for 3–6 months, and without it at least until the platelets recover. VITT is fatal in about 20%. | <span class="study-source-link">pp. 923–924</span> |
+| ITP observation cutoff, severe threshold, & anti-Rh₀(D) monitoring | Above 30,000/μL, thrombocytopenia does not appear to raise mortality. Severe means below 5000/μL. Monitor for 8 h after anti-Rh₀(D). | <span class="study-source-link">p. 924</span> |
+| TTP diagnostic ADAMTS13, mortality, TPE stop rule, & relapse | ADAMTS13 below 10% is diagnostic. Plasma exchange cut mortality from 85–100% to 10–30%. Continue until platelets are normal and hemolysis has resolved for at least 2 days. Of patients treated with exchange, 25–45% relapse within 30 days. | <span class="study-source-link">p. 925</span> |
+| HUS mortality (diarrheal vs non-diarrheal/aHUS) | With diarrhea, mortality is below 5%, though about 40% of children need dialysis support. Without diarrhea, mortality is about 26%. | <span class="study-source-link">p. 925</span> |
 | Extreme thrombocytosis bleeding threshold | >1.5 million/μL (acquired VWD) | p. 926 |
-| Uremic platelet dysfunction Hct target & DDAVP dose | Hct 27–32%; DDAVP 0.3 μg/kg IV (peak 30 min; IN 2 h; 24-h fluid restriction) | pp. 926–927 |
+| Uremic platelet dysfunction Hct target & DDAVP dose | Raising the hematocrit to 27–32% or giving DDAVP 0.3 μg/kg helps. DDAVP works best about 30 minutes after an IV dose, and 2 hours after a nasal one. Restrict fluids for 24 hours after each dose. | <span class="study-source-link">pp. 926–927</span> |
 | VWD prevalence, Type 1 share, & Type 3 FVIII level | 1:1,000–1:10,000; Type 1 ≥80%; Type 3 FVIII <10%; Type O VWF ~50% of AB | pp. 926–927 |
-| HHT epistaxis and GI bleeding onset | Epistaxis avg age 12 (>95% by middle age); GI bleeding ~25%, usually >50 y | p. 927 |
+| HHT epistaxis and GI bleeding onset | Nosebleeds start at age 12 on average and affect over 95% by middle age. About 25% have GI bleeding, usually after age 50. | <span class="study-source-link">p. 927</span> |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 120, pp. 921–927.</p>
 

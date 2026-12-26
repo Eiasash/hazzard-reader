@@ -48,7 +48,7 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 
 ## Ascites, spontaneous bacterial peritonitis, and hepatorenal syndrome
 
-**Ascites** arises from portal hypertension plus nitric oxide–mediated splanchnic vasodilation → arterial underfilling → RAAS/sympathetic activation → sodium/water retention, compounded by hypoalbuminemia (Fig. 355-4, p. 2715). Patients typically accumulate **≥1–2 L** before noticing distention; **hepatic hydrothorax** (usually **right-sided**) reflects a diaphragmatic rent. Onset of ascites carries **<50% 2-year survival**—triggering transplant evaluation (p. 2715).
+**Ascites** arises from portal hypertension plus nitric oxide–mediated splanchnic vasodilation <span class="study-source-link">(Fig. 355-4, p. 2715)</span>. The arterial circulation is underfilled, which activates the renin-angiotensin-aldosterone and sympathetic systems. These cause sodium and water retention. Hypoalbuminemia lowers plasma oncotic pressure and adds to the fluid loss into the peritoneal cavity. Patients typically accumulate **≥1–2 L** before noticing distention; **hepatic hydrothorax** (usually **right-sided**) reflects a diaphragmatic rent. Onset of ascites carries **<50% 2-year survival**—triggering transplant evaluation (p. 2715).
 
 | Ascitic fluid metric (pp. 2715–2716) | Cutoff & interpretation | Clinical implication |
 | :--- | :--- | :--- |

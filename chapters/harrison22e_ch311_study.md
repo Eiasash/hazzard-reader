@@ -83,10 +83,10 @@ Respiratory failure is a leading reason for ICU admission (in some ICUs, **≥75
 - **Multiorgan system failure (p. 2296):** Simultaneous dysfunction/failure of **≥2 organs** persisting **>24 h**; mortality climbs with both the **number of failing organs** and the **duration** of organ failure.
 - **Gas exchange and oxygen delivery (pp. 2296–2297):**
   - **ABG** is the gold standard (directly measures pH, PaO2, PCO2, SaO2; central venous pH approximates arterial pH). **Pulse oximetry** (660 nm red / 940 nm infrared, pulsatile arterial light absorption) **overestimates SpO2 in patients with darker skin**—correlate with arterial PaO2 (p. 2296).
-  - **Oxygen delivery:** `Qo2 = CO × [(1.39 × Hb × SaO2) + (0.0031 × PaO2)]` (normal adult **~1058 mL O2/min**; mixed venous O2 content **15.76 mL/dL** at **75%** saturation; normal tissue O2 extraction ratio **~25%**). Nearly all delivered O2 is hemoglobin-bound; **dissolved O2 (PaO2) contributes negligibly** (p. 2297). Low venous O2 saturation reflects ↓ CO, ↓ Hb, ↓ SaO2, or ↑ peripheral Vo2 (fever, agitation, shivering, thyrotoxicosis).
+  - **Oxygen delivery:** `Qo2 = CO (in dL/min) × [(1.39 × Hb × SaO2) + (0.0031 × PaO2)]`. In a normal adult it is about **1058 mL of oxygen a minute**. Nearly all of it is bound to hemoglobin, and **dissolved oxygen adds very little**. <br><br>Mixed venous blood is normally **75%** saturated. So the tissues take about **25%** of the oxygen. A low venous saturation means low cardiac output, low hemoglobin or low arterial saturation. It can also mean that the body uses more oxygen, as in fever, agitation, shivering and thyrotoxicosis.
   - **Pulmonary artery catheter:** Prospective trials show **no mortality or morbidity benefit** in any setting—not routinely indicated; central venous O2 saturation often suffices (p. 2297).
 - **Evidence-based ICU complication prevention (pp. 2297–2298):**
-  - **Nosocomial infection / CLABSI:** Timely removal of ETTs, vascular lines, and bladder catheters; CLABSI bundle = hand washing, full-barrier precautions, **chlorhexidine** skin prep, **avoid femoral site**, prompt removal (p. 2297).
+  - **Nosocomial infection / CLABSI:** Remove invasive devices such as ETTs, vascular lines and bladder catheters as soon as they are no longer needed. The CLABSI bundle is hand washing, full-barrier precautions, **chlorhexidine** skin prep, **avoiding the femoral site** and timely catheter removal.
   - **DVT prophylaxis:** Indicated for all ICU patients if feasible (subcutaneous heparin/LMWH + sequential compression devices); LMWH (enoxaparin) is more effective in high-risk/orthopedic patients with lower HIT risk, though limited by renal clearance (p. 2297).
   - **Stress ulcer prophylaxis:** **Only for high-risk patients** (**coagulopathy** or **mechanical ventilation**)—not all ICU patients; **PPIs** reduce bleeding more effectively than H2 blockers or sucralfate (p. 2297).
   - **Nutrition and glycemic control:** Prefer **early enteral feeding** (permissive underfeeding of nonprotein calories is noninferior) over parenteral nutrition; if supplemental parenteral nutrition is needed, **delay until ICU day 8**. Target **glucose ≤180 mg/dL** (tighter normalization increases hypoglycemia and mortality) (pp. 2297–2298).
@@ -114,7 +114,7 @@ Respiratory failure is a leading reason for ICU admission (in some ICUs, **≥75
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Sepsis SOFA threshold / renal 1-point cutoff | ≥2-point rise in SOFA; Cr 1.2–1.9 mg/dL = 1 pt | p. 2291 · 2025 |
+| Sepsis SOFA threshold / renal 1-point cutoff | Sepsis means a SOFA rise of 2 points or more. For the kidney, creatinine 1.2–1.9 mg/dL scores 1 point. | <span class="study-source-link">p. 2291</span> · <span class="exam-chip">2025</span> |
 | qSOFA poor-outcome screen (≥2 criteria) | RR >22/min, altered mentation, SBP <100 mmHg | [pp. 2291, 2297] |
 | Glasgow Coma Scale domains & range | Eye (1–4) + Verbal (1–5) + Motor (1–6) = 3–15 (no pupils) | p. 2292 · 2026 |
 | APACHE II age ≥75 points / physiologic window | 6 points; worst values in first 24 h | p. 2292 |

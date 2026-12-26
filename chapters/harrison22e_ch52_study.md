@@ -45,7 +45,7 @@ Initial labs for any jaundiced adult are **fractionated bilirubin, ALT, AST, alk
 - **Isolated indirect hyperbilirubinemia — Impaired uptake or conjugation (p. 323; Table 52-1):**
   - **Drugs:** **rifampin** and **probenecid** (impair hepatic uptake); **atazanavir**, cephalosporins, and penicillins.
   - **Gilbert's syndrome:** very common (**3–7%** of population; male:female **1.5–7:1**); reduced **UDPGT (10–35% of normal)**; bilirubin almost always **<103 μmol/L (6 mg/dL)**; fluctuates with **fasting, stress, intercurrent illness, or alcohol**; clinically benign (may even be protective).
-  - **Crigler-Najjar syndromes:** **Type I** (exceptionally rare neonatal complete UDPGT absence; bilirubin **>342 μmol/L [>20 mg/dL]**; kernicterus, usually fatal in infancy/childhood) vs **Type II** (UDPGT **≤10%**; survive to adulthood with bilirubin **103–428 μmol/L [6–25 mg/dL]**; **phenobarbital** induces UDPGT and lowers bilirubin; kernicterus risk during illness/surgery).
+  - **Crigler-Najjar syndromes:** **Type I** is exceptionally rare, with neonatal absence of UDPGT, bilirubin **>342 μmol/L (>20 mg/dL)**, and kernicterus, usually fatal in infancy or childhood. In **Type II**, patients live into adulthood with bilirubin **103–428 μmol/L (6–25 mg/dL)**. UDPGT activity is **10%** of normal or less. **Phenobarbital** can induce UDPGT and lower bilirubin. Kernicterus remains a risk during illness or surgery.
 - **Isolated direct hyperbilirubinemia (direct >15%) (p. 323; Table 52-1):** Two rare, **benign** inherited disorders presenting with asymptomatic jaundice: **Dubin-Johnson syndrome** (**MRP2** mutation → impaired canalicular excretion) and **Rotor syndrome** (**OATP1B1 and OATP1B3** deficiency → impaired hepatic reuptake). Distinguishing them is clinically unnecessary.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 52, pp. 322–323; Fig. 52-1; Table 52-1.</p>
@@ -55,7 +55,7 @@ Initial labs for any jaundiced adult are **fractionated bilirubin, ALT, AST, alk
 When hyperbilirubinemia accompanies other liver test abnormalities, **history** (especially all prescriptions, OTCs, herbals/vitamins, anabolic steroids, parenteral/travel/alcohol exposures), **physical examination**, and **enzyme/synthetic patterns** divide **hepatocellular** from **cholestatic** disease (pp. 322–325; Fig. 52-1).
 
 - **Bedside and synthetic-function clues (pp. 323–324):**
-  - **History & exam:** Prodromal **arthralgias/myalgias** → viral or drug hepatitis; sudden **severe RUQ pain + shaking chills** → choledocholithiasis / ascending cholangitis; **temporal/proximal muscle wasting** → pancreatic cancer or cirrhosis; **Virchow's node**, **Sister Mary Joseph's nodule**, or gross nodular liver → malignancy; **ascites** → cirrhosis or peritoneal carcinomatosis; **JVD / pulsatile liver** → right heart failure congestion; **right pleural effusion** without overt ascites → advanced cirrhosis; **Murphy's sign** → cholecystitis.
+  - **History & exam:** Prodromal **arthralgias or myalgias** suggest viral or drug hepatitis. Sudden **severe RUQ pain with shaking chills** suggests choledocholithiasis and ascending cholangitis. **Temporal or proximal muscle wasting** suggests pancreatic cancer or cirrhosis. **Virchow's node** or **Sister Mary Joseph's nodule** suggests abdominal malignancy. So does a gross nodular liver. **Ascites** with jaundice suggests cirrhosis or peritoneal carcinomatosis. **JVD or a pulsatile liver** points to right heart failure congestion. A **right pleural effusion**, even without obvious ascites, may mean advanced cirrhosis. **Murphy's sign** suggests cholecystitis.
   - **Albumin & PT:** **Low albumin** favors a chronic process (cirrhosis, malignancy), whereas **normal albumin** favors an acute process (viral hepatitis, choledocholithiasis). Elevated **PT** reflects either **vitamin K malabsorption** (prolonged cholestasis) or hepatocellular failure—**failure of PT to correct after parenteral vitamin K** signifies **severe hepatocellular injury**.
 
 | Pattern (Fig. 52-1, pp. 322, 324–325) | Hepatocellular pattern (Table 52-2) | Cholestatic pattern (Table 52-3) |
@@ -93,7 +93,7 @@ When hyperbilirubinemia accompanies other liver test abnormalities, **history** 
 | Unconjugated hyperbilirubinemia cutoff | Direct fraction <15% of total serum bilirubin | pp. 321–322 |
 | Delta bilirubin vs free conjugated bilirubin half-life | 18–20 days (albumin-bound) vs ~4 h | p. 321 |
 | Uncomplicated hemolysis bilirubin ceiling | Rarely >86 μmol/L (5 mg/dL) | p. 323 |
-| Gilbert's syndrome prevalence, UDPGT, and bilirubin | 3–7% (M:F 1.5–7:1); UDPGT 10–35%; bilirubin almost always <103 μmol/L (6 mg/dL) | p. 323 |
+| Gilbert's syndrome prevalence, UDPGT, and bilirubin | It affects 3–7% of the population, with a male-to-female ratio of 1.5–7:1. UDPGT activity is 10–35% of normal. Bilirubin is almost always below 103 μmol/L (6 mg/dL). | <span class="study-source-link">p. 323</span> |
 | Crigler-Najjar type I vs type II bilirubin | Type I >342 μmol/L (>20 mg/dL); Type II 103–428 μmol/L (6–25 mg/dL, UDPGT ≤10%) | p. 323 |
 | Alcoholic vs acute viral/toxin aminotransferases | Alcohol: AST:ALT ≥2:1, AST rarely >300 U/L; Viral/toxin: >500 U/L, ALT ≥ AST; ≥25× ULN = acute hepatocellular | p. 324 |
 | Acute HCV antibody seroconversion delay | Up to 6 weeks (order HCV RNA acutely) | p. 324 |
