@@ -105,7 +105,7 @@ About one-third of older patients with Parkinson disease get it. The share reach
 
 Donepezil or rivastigmine helps thinking in <a href="?chapter=61s&amp;focus=full">Parkinson disease</a>, with limited effect. If he hallucinates, review anticholinergic and dopaminergic drugs.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p984">Hazzard pp. 984–985</a>, <a href="?chapter=57#p870">Ch. 57 p. 870</a>, <a href="?chapter=61#p939">Ch. 61 p. 939</a>, <a href="?chapter=61#p942">942</a>, <a href="?chapter=61#p948">948</a></p>
+<p class="section-sources">Sources: <a href="?chapter=63#p984">Hazzard pp. 984–985</a>, <a href="?chapter=57#p870">Ch. 57 p. 870</a>, <a href="?chapter=61#p939">Ch. 61 p. 939</a>, <a href="?chapter=61#p942">942</a>, <a href="?chapter=61#p946">946</a>, <a href="?chapter=61#p948">948</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-127a926990dd25ce35544cb7,mcq-98b49863a810b2eb913c19a8">Asked 2x · 2024, 2022</a></p>
 
 ## Stiff, slow, falling: Parkinson disease or a look-alike
@@ -210,7 +210,7 @@ Up to **45%** develop **pseudobulbar affect** (uncontrolled laughing or crying).
 - **Tofersen**, intrathecal, is first-line in progressive ALS with a pathogenic *SOD1* mutation. Warn of serious adverse events<span class="study-source-link"> (EAN, 2024)</span>.
 - **Noninvasive ventilation** eases respiratory insufficiency for weeks to months.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p991">Hazzard p. 991</a>, <a href="?chapter=60#p923">Ch. 60 p. 923</a>; Harrison 22e, pp. 3521, 3524; EAN ALS guideline (Van Damme et al.), 2024; Turner, Gold Coast ALS criteria, 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p991">Hazzard p. 991</a>, <a href="?chapter=31#p445">Ch. 31 p. 445</a>, <a href="?chapter=31#p447">447</a>, <a href="?chapter=60#p921">Ch. 60 p. 921</a>, <a href="?chapter=60#p923">923</a>; Harrison 22e, pp. 3521, 3524; EAN ALS guideline (Van Damme et al.), 2024; Turner, Gold Coast ALS criteria, 2022</p>
 
 ## Weeks after a blow to the head
 
