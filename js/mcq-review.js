@@ -78,7 +78,7 @@ window.HazzardReview = (() => {
     }
   }
   const lastCheck=(r,from)=>{const {spread,...rest}=r;return {...rest,active:true,step:MISS.length-1,sixty:true,due:plus(from,LAST),plan:PLAN};};
-  // A row of the earlier schedule takes its place in this one, from the graded attempts.
+  // A row of the earlier schedule takes its place in this one, from the graded attempts. Without any it keeps its date.
   function replan(row,entries){
     let misses=0,missed=null,right=null;
     for(const e of entries||[]){
@@ -87,10 +87,9 @@ window.HazzardReview = (() => {
       if(e[1]==='c'){if(missed===null||date>missed){right=date;misses=0;}}
       else{if(date!==missed||right!==null)misses++;missed=date;right=null;}
     }
-    const graded=day(row.gradedAt||row.at);
-    if(right!==null||missed===null&&row.step>0)return lastCheck(row,right??graded);
-    const {sixty,...rest}=row,step=Math.max(0,misses-1)%MISS.length;
-    return {...rest,step,due:row.spread?row.due:plus(missed??graded,MISS[step]),plan:PLAN};
+    if(right!==null)return lastCheck(row,right);
+    const {sixty,...rest}=row,step=missed===null?Math.min(row.step,MISS.length-1):(misses-1)%MISS.length;
+    return {...rest,step,due:row.spread||missed===null?row.due:plus(missed,MISS[step]),plan:PLAN};
   }
   function replanOld(items){
     let log;

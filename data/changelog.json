@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1061",
+      "date": "2026-12-26",
+      "changes": [
+        "In Practice, Weak takes the place of Wrong and Saved. It holds your mistakes, the topics with the largest share of the subspecialty exam first. Only saved is in Filter.",
+        "A missed question comes back after 3 days, then after 7, 16, 35 and 60 days if you miss it again. Once you get it right on a later day, it comes back one last time after 60 days.",
+        "Search takes X vs Y and finds the places that name both."
+      ]
+    },
+    {
       "version": "v1060",
       "date": "2026-12-26",
       "changes": [
