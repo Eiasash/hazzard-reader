@@ -275544,12 +275544,6 @@
       "firstSix": "Persons with heat intolerance such as",
       "sha256": "79fe4feeedd65c3b4bf64efac01824e3641e35d107a3425bf957d9acc177a524"
     },
-    "study/55s/sentence/90842a9d0ec411fa84e4@90842a9d0ec411fa84e4050734064fa6884400db0b17117679778db8ac321e23": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "Peripheral Arterial Disease Studies have demonstrated",
-      "sha256": "bb9fe2cc5882963166624316c15ea4091b6a29db530c26d71417025cc5bddf36"
-    },
     "study/55s/sentence/0bfe671efad5ad8b1cba@0bfe671efad5ad8b1cba023b12519f2632f92a69c23e6a8db2553ae35b3b5c58": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 6",
@@ -388651,342 +388645,6 @@
       "firstSix": "Sit-to-stand once 1s 0.49 0.34 0.64",
       "sha256": "3c1de02f778f1762148fa6251d502aec5bef0624c48ee1b55d312f5ac89382d8"
     },
-    "study/46s/sentence/b9e495120ed858a9b72c@b9e495120ed858a9b72c0b375c2ae30f6feec80dd52378378953d967d2e7a400": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "Sacrum Unstageable Full-thickness skin and tissue",
-      "sha256": "94af29bebd5524df3410c0bab8b71765a1a377915d009b59546201a38ec540e2"
-    },
-    "study/46s/sentence/8f1cc8a70466562008bf@8f1cc8a70466562008bfebb8656a01e3c981f1e7a7b12aa42502d905f1ec10f0": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 30",
-      "firstSix": "הטרייה של קרוסטה שחורה ESCHAR בעקב",
-      "sha256": "448e1b3bd616be9aba9c18178b8650453a598b3a8cd1b8d7179624030973b351"
-    },
-    "study/46s/sentence/19f72084d29423bd7490@19f72084d29423bd7490f1fb93c8bfdd0ff9955863f8d7c885cb589fe70ddb22": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 33",
-      "firstSix": "שימוש במזרן דינמי ג",
-      "sha256": "41885177c30f09bfa5bf2dfd1d359c4b0b2d6468d876c43003cfdca35fe122f6"
-    },
-    "study/46s/row/d4248be75ab3657fca11@2d3aaeca3b3d376a36385bd0004f371a2c0b4933e79fa0ae7d1c6b85dbef649f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "High energy high protein supplements are",
-      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
-    },
-    "study/46s/sentence/7944c44a817330ac39a6@7944c44a817330ac39a6767a686c563e8d673fb4bba18e5e3451a8a5299e6f7d": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 35",
-      "firstSix": "בן78 פאראפלג סובל מפצע לחץUNSTAGABLE בסאקרום",
-      "sha256": "6b4bf35714b78c2fb3e5d8f16a3dd8398869930ba3fa753cdc07ad274be67411"
-    },
-    "study/46s/sentence/1b8f83bd897142c9f54c@1b8f83bd897142c9f54c32d62f504ab2f5e26f7f4ba8f7d1cb71ef81cb040de7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Because of the high mortality of",
-      "sha256": "c76719e82d3b8890355c4def00477a46d04ca2c49f0674b47afc2b3ec921cb62"
-    },
-    "study/46s/sentence/bff60900c2c3501e0e5f@bff60900c2c3501e0e5ff030001cfbdffc392f29fdac51a40129f8fd3f63dacd": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "כירורגית 8",
-      "sha256": "d3acb60fafd24d576525f38f18306156fc93c1e619561fcda04fbab32f728d28"
-    },
-    "study/46s/sentence/209c1bb5195b4d068b5f@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
-      "source": "subspecialty/2025_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
-    },
-    "study/46s/sentence/66d0e22285114d68feda@66d0e22285114d68feda40ef7cdceb2440592929276064614780737aa093f90e": {
-      "source": "subspecialty/2026_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2026",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
-    "study/46s/sentence/48ac282f5eb2070dd769@48ac282f5eb2070dd769c97a9c71ec515a1f3b9e040a84836304786892b15663": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "HYDROFIBER עם יוני כסף",
-      "sha256": "eb9a9955ac30b3f32453a03a891907bfb486480aa59335cdd51b68762e0e586a"
-    },
-    "study/46s/row/12eb3fb1330b77b8bb9e@4015ab6fc6604b73b14614d50d1fbf437f84848f91ba4e0ea6eadc3f5a9bd26a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Providing pain medication 30 to 40",
-      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
-    },
-    "study/46s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/46s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/46s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
-    "study/46s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
-    "study/46s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
-    "study/46s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/46s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/46s/sentence/bcc9c2784eb33a68f105~4@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/46s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/46s/row/a4d40d54c08bcc15f3cc@8dcb3fe36226af7bea37961abfa518663b5e735546f6c08752fed0c1ab7558ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "The strongest clinical indicator of osteomyelitis",
-      "sha256": "cb2b5dc624519283a99676eb4871f4355793be9a9484ad16f72fcddc651ffe81"
-    },
-    "study/46s/row/d333efc4195bc8b82cab@eb52ece3be13c076100160caa951d5c755e658a676a6b30da01df3258ac24c5f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "These dressings are changed every 3",
-      "sha256": "a617c5702c908bc8f9e0623e7cb7342fb180701c6ca2d30fc8ab6bdc47cba338"
-    },
-    "study/46s/sentence/0a7ce056529e18e41190@0a7ce056529e18e41190ccdd77341d2e54a9542ba0d3f8ae730f4c7858872dd2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "For this reason stable eschar on",
-      "sha256": "aeb534fc05d8c4df0c3b08f252c34b321861cfc97fa7127a3027b2f370ab0eee"
-    },
-    "study/46s/row/a4d40d54c08bcc15f3cc@44c69a466d879b1fade24919ee2d41a015815245af548f5a59d7ec9e981492e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Plain film x-ray is useful in",
-      "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
-    },
-    "study/46s/row/a1871be3d8870563c86a@4e058ec66b01da5f81a110c7250b60776cb36539f8ea96e1e530996649c71dff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Deep tissue PI is almost always",
-      "sha256": "6dd665a07bf291388e02aed39aa0bace3f5aedc4cfba171a0f7906897d9f4961"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@9be92d19ca414169442b6c017f0af75578372c4ddda6e8d9135473c4e0e04562": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Cooling effect can help relieve wound",
-      "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403"
-    },
-    "study/46s/sentence/3ff519bd6c19b3067bd5@3ff519bd6c19b3067bd595f2078934a5e287ceb777a195d9ad8e6f0b8f1ad838": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "שימוש טופיקלי בתכשירMetronidazole ג",
-      "sha256": "db71e314fb94a9949d6b3919f3d025d31bcfb7c37c47a5e758c267bf07e52657"
-    },
-    "study/46s/row/94848076ac51360b61a3@eda4e088b13819c65a104c52997dd1cce5d6435090b1c1c14937743a1bf6daf0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 689",
-      "firstSix": "Improvement rates for stage 3 and",
-      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@adeb9ba764a29cf2a37c30eacbd393261144c4122e6beaef0a3d0a4361db53fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Candidiasis may present from inappropriate usage",
-      "sha256": "408f0c3affdf0b93e05bb0354894c1d64a3a02bb5699270102d90c1dab58a5d1"
-    },
-    "study/46s/row/3f441988141aefbcd74f@c518d44230afdc21e9bb527adbd97a23a6c9fe6a016de9b8ab1b6fbef0279365": {
-      "source": "Hazzard 8e",
-      "locator": "p. 680",
-      "firstSix": "Nursing home residents whose PI healed",
-      "sha256": "114175ce0e801429a9021fe963d4f97c0b0e40b466f64367c3b37483d7d64e45"
-    },
-    "study/46s/row/12eb3fb1330b77b8bb9e@e863041075ae4c44f7eab4e6e3dfbc9b5e90946d125b67555dc55b356ff4ae37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Providing pain medication 30 to 40",
-      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@b88727696911b15f6b548e8f468e48f79557a8b7f1c60fa0dac827bbd9106065": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "חבישה מסוג שלFOAM למשל פולימם ד",
-      "sha256": "6653496831c0b2261fc4809db1c32c44ce936ae4a49a02242d52e312863d1d7f"
-    },
-    "study/46s/sentence/d9f46940a239056d6a50@d9f46940a239056d6a501e72ce34c223cd7e5911337a8fa7836c49f3ced047a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "These PI cannot be staged using",
-      "sha256": "32f727a30f1c3aef20709c5e897e98868bcbd21d7370411a5be357731d64ccd6"
-    },
-    "study/46s/sentence/327eb90964a935bf0f40@327eb90964a935bf0f40470a1a1638e37eb0aca817b0e8a4e3bf58a08a30daab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "Right greater trochanter Deep tissue pressure",
-      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@e40d1deed1c495b279cd92833c0d24bd03922151a857fa075c19c9ce107f2bd9": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "חבישה שומרת לחות כגוןHydrogel ג",
-      "sha256": "d2fcf321e87e12880ae06b2170591e5ef14d0b9a846e93e060860cabd53f0b1b"
-    },
-    "study/46s/row/41b9e4c9a7d093cd9737@bc7cd2e50d1eabd79b30d34add5235bf5dec33130cf3a8dba0b0227151ffc666": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Maintain the head of the bed",
-      "sha256": "853b6b3e2a43fbd86f3dae209713763dd60a97ac611a2b78369831d1ffeb2450"
-    },
-    "study/46s/row/5d6b0840e998cb258ceb@f877cbc48c94b2dc42577570ccc099265623d43e445a02c7830d59e93547aafb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Use of footstools and the foot",
-      "sha256": "390dff33d4927e77a8ebad85ae5cc1e0a44ad6137ae45537cfda58fe9252ed36"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@0bdebbe85d156dd08e9b9aa96dedd1fc0934aa5bdeb66ada4f5cd9de3a1a64cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Not indicated for moderate to heavy",
-      "sha256": "8d81afcec4ee931360e36c61e3552b48c7a9230f911cb7de1238effbf532573b"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@f0764bcea5e99bc95654f8233cbc1df5585b8a3e25eeb0880f78536decaa65af": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "May dry out should not be",
-      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
-    },
-    "study/46s/row/d333efc4195bc8b82cab@0f3127640172fef3f5f754ed4f3351d31ad62626051f2bdff8afd69d47c4268a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Moist wound healing allows wounds to",
-      "sha256": "02b2b175747b541b1678f1a0fcd06d37e31dfebc2b2259c98e9e54bec3822dba"
-    },
-    "study/46s/row/3f441988141aefbcd74f@a7ede0e82d4a16f44789f9c3b27393dfe3c40fba6ecebc7c74e4317dcf1f5dcd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 680",
-      "firstSix": "When the PI is the source",
-      "sha256": "9e88bf707c3f993c75288d81d8121b79e42353c8878bb3e467ed753cd659d1b6"
-    },
-    "study/46s/row/a4d40d54c08bcc15f3cc@03cc46684c0b9dd0fa537aa5814c84a6651109832dbb6a2166616a7e6275eb73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Osteomyelitis has been reported in 32",
-      "sha256": "01f8146822138525c6cef8a215f81552370a7ffd9159b446388936644be173ff"
-    },
-    "study/46s/row/d4248be75ab3657fca11@5b0b943462043ab2607a886a4d572f4d2d797d96456b11225ce40e536fbe8471": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Providing 30 to 35 kcal/kg of",
-      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
-    },
-    "study/46s/row/5d6b0840e998cb258ceb@227032e279b7bd8577737dfa111b53d1784d2e032949b71c873319c3fd1f223b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "When possible individuals who are able",
-      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
-    },
-    "study/46s/row/bc2cb1e06ff9d944b8bf@14e4c08c7f434a9e1e5255b59317746157c043fcd031c4279c68527493846141": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
-    },
-    "study/46s/row/5d6b0840e998cb258ceb@a1bd32276311bc93f73380699de10bc47612b3e3fc3cbb68628d3aad2091c239": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Individuals at risk for PI development",
-      "sha256": "1518459322a25e759241a37d6e0defba58a935ed721e7d911c7f84e14f425cdb"
-    },
-    "study/46s/sentence/b175f6674136e25b6fe3@b175f6674136e25b6fe336c858a4c31b8da8bb6d493b80dba4d19239eaca44a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Early Presentation PIs are labeled using",
-      "sha256": "ef03af61caef03d97dd8888cc8ca6184e3a96fe3b7e2ed0d4a9814983f8100b9"
-    },
-    "study/46s/sentence/ddb6766defcbd92881dc@ddb6766defcbd92881dc34bddf800119a496da31b7346d95d845e63251ab3f3d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "Stage 4 Full-thickness skin and tissue",
-      "sha256": "309ba40a928ea72117099f14a06da7559d7811638223114f43e99fe5307fbd6c"
-    },
-    "study/46s/row/808b54292d741c873aca@bcc700be3583ff91c0e50eb53eb347a92c0630a3f1eb72480702497f32d12c8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Scar tissue has a tensile strength",
-      "sha256": "7691774cb86c3cd10763abded25c7a239285dce4b5c5f20bd5d6d39927f7c5d3"
-    },
-    "study/46s/sentence/fa31a6ff67a8b2864028@fa31a6ff67a8b2864028a08b5ffc1a1fed15fd7c55ad9b1c09b9f2ad50e78782": {
-      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
-      "locator": "section: 3E: Norton Scale",
-      "firstSix": "Physical condition Mental condition Activity Mobility",
-      "sha256": "90d1566d4b41f59ecc0bb82e6d1fc83082f5a00250835855a22c0db69592b76f"
-    },
-    "study/46s/row/41b9e4c9a7d093cd9737@9348c2c0191fae9e66f536da973233d6fd35bfa0f4c094ad29c3bcaf7da5f3e9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Position the patient at a 30-degree",
-      "sha256": "bf6549cf8a1e83537047e794c0ffd492a2246985d874be5a7b0b475777fff773"
-    },
-    "study/46s/sentence/5f17d935f06c473cbe8a@5f17d935f06c473cbe8a4f28e2444f2094553ca32baa1284239f57b49c8b9af1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "Stable eschar ie dry adherent intact",
-      "sha256": "c1e70b2acb6edb2d9398931202fb3139d93d332ce83c4659f407ec452c1f6635"
-    },
-    "study/46s/sentence/eb4e1ade3e484cf11129@eb4e1ade3e484cf11129ab25f1c022f7f46c87cbd146110f580d4201b9434190": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "However as wounds heal they appear",
-      "sha256": "627f0b8f84c19b14eb3e31f3a658bae5309ed21b1d69e15f9a4c4cbee41d34b7"
-    },
-    "study/46s/sentence/d78f011e58321af03900@d78f011e58321af03900db39ed637c1d21af0eb507f6ae4ec8c9fa0a9ba9a4ce": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "However providing tube feeding to persons",
-      "sha256": "790b9cec02b8d6c8cc3f470ecb8e24854637a0a14c488949115de4ef45fc9267"
-    },
-    "study/46s/row/41b9e4c9a7d093cd9737@72af0876cfc99eca2535807351683b98862e5eaf73622357a1fce5b13fc2b8ce": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "The recommended time interval for full",
-      "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a"
-    },
-    "study/46s/row/94848076ac51360b61a3@049aa95f0eb49ce1807a15cd87713820b511278672be89ddf7dc68df8eb01abf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 689",
-      "firstSix": "Improvement rates for stage 3 and",
-      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
-    },
     "study/47s/sentence/6b74153efe7e284e7654@6b74153efe7e284e7654cc0f6b75dbca84eb11a332a02ee054b7eddcee4fceb4": {
       "source": "subspecialty/2026_paper.pdf",
       "locator": "PDF p. 7",
@@ -408262,546 +407920,6 @@
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/51s/row/db18f219e8bf88b61a49@700cf84c28d94e5dae0b3b0ce8856231449fd184c20d91510d9f2a99d9db5a3b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "The absolute risk of AFFs in",
-      "sha256": "9e84f30720a0a83dfe0f33bdd256deee5f74fed19e86d4724f3347327996ad77"
-    },
-    "study/51s/row/fdc831afc88ba3218892@05168c16ad7ba2c9eaf540c713cb03e664245c0b7f9f3bea87a9e7e23bf2ef0c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "Overall a professional dental checkup should",
-      "sha256": "ab2d1ef088ca97c652693071b31857eeb179d927040b80464bbe73c0862051c4"
-    },
-    "study/51s/sentence/99dd6bad172497c42a11@99dd6bad172497c42a11ae7f74dd5ac57b45b6a801b35f8d7122ec366c2566cc": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 18",
-      "firstSix": "BISPHOSPHONATES ג",
-      "sha256": "1894c2dc3e439932eb4ee941b9d56a3e327cee72f0047fa6d61bd539441bf0a7"
-    },
-    "study/51s/sentence/3fe043a64040320b985c@3fe043a64040320b985c694598c3d6e846518b411daec53b30712e457aeff499": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "These laboratory tests should be considered",
-      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516"
-    },
-    "study/51s/sentence/069b1673dc10e5a61940@069b1673dc10e5a61940a3ef6a08339886b1bba864f1019ccd66d33685094e9c": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 25",
-      "firstSix": "Calcitonin reduces vertebral fracture occurrence by",
-      "sha256": "06ef68687f51e7f99b2decd7f309ccab18d6d4ce7770b95f0fc60d9e8e9fe7bc"
-    },
-    "study/51s/row/351d81137806ed029865@5a6d368525779244fa69a523babfd2a417e973f10a01ae412be6da557a7e050f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 770",
-      "firstSix": "the same as the risk of",
-      "sha256": "136466f0857ff0b64043f6d8aa7cc45e0ed459e87157045b1a0a0b191ece3767"
-    },
-    "study/51s/row/033b97453ec256f57d4a@30b5e58f2352be11c56107e73fd76f8fb48b3c2cb410f7972fcc75d07061b1c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The management of sick days is",
-      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
-    },
-    "study/51s/row/0bbad02a922bcde0f6ab@754b46bb5bd2aee7fb331d771dab170308a63b5e7bffd48811df3891b5280e3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "for all-cause mortality with fewer deaths",
-      "sha256": "19a3fd54b025f52df7d627c724d0d570512c2add36bbcacf85bfd2fa7122baaa"
-    },
-    "study/51s/sentence/d9839a6a76e6da9dd9a3@d9839a6a76e6da9dd9a31555f5906098b8e6a17cedd19aa941e38bf054d66660": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "ATYPICAL FEMORAL FRACTURE ד",
-      "sha256": "c2b3d2c82dec46046d95f88019b2d3e4e365fcbfee4e6c4ec301b75a00e8c68f"
-    },
-    "study/51s/sentence/1d62f58735cff5a48a92@1d62f58735cff5a48a923ff23d14f9cb83d0d39328ea85966d12e0294516e963": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "מה מהאפשרויות הבאות היא הניהול המתאים",
-      "sha256": "d8a2f3fb42861e54ff21890b06009553338546d8cb4eeaa35865a060d06f6cd1"
-    },
-    "study/51s/row/51001cc725054d71d799@7a49ae3bc5a481ecb53f59654c3d240875187bb196ddfcb82a0d68a1010508ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "Romosozumab was compared with alendronate in",
-      "sha256": "072e0a625fd443785f73d2401f58ea4ce125ad39c56bd076ad040ffb40bbd1f1"
-    },
-    "study/51s/row/a2eafcaf2d154ccf1c51@0bb13a38c3806080e35c17bc8683792cce274b083d921b53d61747894b7d95e4": {
-      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Alendronate 70 mg Oral Weekly CrCl",
-      "sha256": "0aec37822d76abfcd6acb4eff158fc3e56ba871548f275e195ca0ba964ea33c2"
-    },
-    "study/51s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/51s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
-    "study/51s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
-    "study/51s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
-    "study/51s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/51s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/51s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
-      "source": "subspecialty/2025_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
-    },
-    "study/51s/sentence/7472c043f301e37fa52a~3@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
-      "source": "subspecialty/2026_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2026",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
-    "study/51s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
-      "source": "subspecialty/2026_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2026",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
-    "study/51s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
-      "source": "subspecialty/2026_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2026",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
-    "study/51s/row/0b49aff07fcaa7144741@634b8e3dee3b685254125a5fa067aac1e34286e17d941f7d752babcca2fc7e94": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Individuals with levels 30 nmol/L should",
-      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
-    },
-    "study/51s/row/fdc831afc88ba3218892@ee964be5289aecc1d46007b4b9aea79082e70e1710c5cc69434d4462cf3301b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Although bisphosphonate therapy in frequent and",
-      "sha256": "3c32351875185b929fc0719891cd9248e14b44fdd2f8d85d0adacc72b8df47aa"
-    },
-    "study/51s/row/351d81137806ed029865@985014d88b44115c4ec60d6172e67d7d3098492b53352ab81c9e76d541ab879e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "The 10-year probability of a fracture",
-      "sha256": "d9b4ed59082f17370c611d0f7a5ec6b9d2b33a5ae35366422ed86d8784521782"
-    },
-    "study/51s/row/db18f219e8bf88b61a49@d658a7658cd68558d79c47849e17a1d223beaf1a9e58414dd1545a9ad18e4c05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "tebral fractures by 25 over 3",
-      "sha256": "71e78aa6050722dec60b1b9e3ee8e2bf6b8195eb9150bd12ff1c1771bb518ea6"
-    },
-    "study/51s/row/0b49aff07fcaa7144741@94a7547d48989efa5059c5c7cfeebe82eb072daa72a7885a3e4c0d934e76e13d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 773",
-      "firstSix": "To add to the controversy surrounding",
-      "sha256": "94da5b074eef379356359e2787c537697f7ad31af209f21ed274a64c509650d4"
-    },
-    "study/51s/row/a2eafcaf2d154ccf1c51@c2c8be683932947499e54690db045d47115651ebd66c3135565a0776c6bb55b4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "activity 70 mg weekly orally Men",
-      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
-    },
-    "study/51s/row/8ff1eef6dbe02cdd0d89@2bda00cae894203fceaf8de7e3a89e520291ce5286bb02adaa0a072c042ce7a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "study/51s/row/b19cca6583f9b27fbbbe@42362e81ec04a363f123f195ed4b7df7ad3c52fb0c45845b6cdac9081933dd4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
-      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
-    },
-    "study/51s/row/4401275abbfb6c98660d@d52c6d61c268b043ecb09b15b2190b8575f99d83cee65750e0db2890ee25b30f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Bone loss typically occurs in the",
-      "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
-    },
-    "study/51s/sentence/90c8b0ae0cdfd814ec74@90c8b0ae0cdfd814ec74bb3ff081935a465de978cf1cdbd53abfac05405fe34b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "Fractures that are likely related to",
-      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529"
-    },
-    "study/51s/row/d1b4827740ac73a7f5d9@c89c2e2996490f29fe90519493215b019e80899c68caf6fb05e1d3d38fc35e17": {
-      "source": "Hazzard 8e",
-      "locator": "p. 772",
-      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
-      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
-    },
-    "study/51s/row/ca9c75ee53a40b829ab8@15d510cc210f4b6e8b4691737ddf89d99f6920070b429f9c24579fc7a20b2d71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "resorption 60 mg 6-monthly subcutaneous injection",
-      "sha256": "fcc25721bf8eacb8bf3e7ec80c6ffb0f0c9d5eea5f91d2b27b4f4a2515209316"
-    },
-    "study/51s/row/51001cc725054d71d799@3023a22cfd9d072b96953c3840fe50172a6e314dccf0d6ee34f06877b4c48c0b": {
-      "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
-      "locator": "section: boxed_warning",
-      "firstSix": "EVENITY should not be initiated in",
-      "sha256": "46ff995ac0220822cb23bd39ebf81f3279a956ad54798fb2bc0ae443f141dde8"
-    },
-    "study/51s/row/033b97453ec256f57d4a@49dbadcb0ea390f354ab27af3d916563a9a89f893073bfaff52d76ab18df8562": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The geriatrician should also reinforce the",
-      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
-    },
-    "study/51s/row/b07bfd0912f546fa8cf0@5c0ec52f8a9a813d658a22c8e2c30c2f75f766503c6bcb48149b28e2a35a1338": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Indications for teriparatide include a T-score",
-      "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb"
-    },
-    "study/51s/row/8ff1eef6dbe02cdd0d89@3baeb211352363f01529394bfd9e67c20cca62f89f72c9002f5af874537a3071": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In high-risk patients careful consideration for",
-      "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e"
-    },
-    "study/51s/sentence/97a3485d02933875728a@97a3485d02933875728a214bcdceeb8be61bdec5c9f3b481adf5774d2c6e7350": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "Men are more likely to have",
-      "sha256": "3f57c78148844517785e7dfdf8d804764aa423f46c48a07255bf5a3fd0a1ccd9"
-    },
-    "study/51s/row/3c1995536ac729cbe30a@659ea35a6fa934f2cf2b084e8ed6cd8491193aa2b3236d998baa36506952f797": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "activity 70 mg weekly orally Men",
-      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
-    },
-    "study/51s/row/033b97453ec256f57d4a@a8bcfab51dd019b304c56a568a4e887bd7503072029bb4600ebfc1c0b60faa5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Give hydrocortisone 100 mg IM",
-      "sha256": "01d30f36ea77102662a149e28673b40b7870a5bdf930e674dd7f464ad29cb4e1"
-    },
-    "study/51s/row/b07bfd0912f546fa8cf0@8a0d395324192f540e03c7dace779e75ca119ab42450185bc7f0c74b68c7493b": {
-      "source": "guidelines/Israel-2025-Terrosa-teriparatide-physician-leaflet-Rishum01_21_34206325.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2.3 Recommended Treatment Duration Use of",
-      "sha256": "b449468d3063c892c9a94e756d787dafd3e76c112c737bf9c15127cd0e53e369"
-    },
-    "study/51s/row/a2eafcaf2d154ccf1c51@c0634cada5160a3214b8331317e1f7c3153faf4de9c0d5b9f15c7a7147b7c55d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "activity 70 mg weekly orally Men",
-      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
-    },
-    "study/51s/row/3c1995536ac729cbe30a@32ee2ffd1c735fa3edf30ed03963e400ba325b798973ec6e68bcc898005440ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "Approved for use in patients on",
-      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0"
-    },
-    "study/51s/sentence/6d20b148947eb8afd83c@6d20b148947eb8afd83c2502a076f0c9c74acdbaceed6d6f681abcbb5d25d4de": {
-      "source": "Hazzard 8e",
-      "locator": "p. 775",
-      "firstSix": "Therefore limited life expectancy in older",
-      "sha256": "1ed5142ae54252f61077c84df29ba75922d336d49c99f58b25d7c256183f71dd"
-    },
-    "study/51s/row/bf0ce6c2703c7299aec7@f8270b4df852f93195fbebcefec303613b8f64389025663f4248e6adaef2595d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "Men are more likely to have",
-      "sha256": "3f57c78148844517785e7dfdf8d804764aa423f46c48a07255bf5a3fd0a1ccd9"
-    },
-    "study/51s/sentence/ab0600f97d16d2cf99b5@ab0600f97d16d2cf99b57db6f2bad9f539f5f212229a9f43f4d58fc1025fbd17": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Denosumab ג",
-      "sha256": "9dcaf63d96b648b66cd41f5999dbda4754447548e4fb15176aa17194c3056827"
-    },
-    "study/51s/row/033b97453ec256f57d4a@3fecfdae0ec7308a89271d826ee5fb5bcdc985e1f3fd7698b4e6c52f30adcf9c": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Moderate and major stress If the",
-      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
-    },
-    "study/51s/sentence/55cce1bc15d3cf390fe6@55cce1bc15d3cf390fe64871e70a3b682cf09d4997c73c3e547a6b056774a6a6": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Low bone mass osteopenia T-score between",
-      "sha256": "1fa8f287c72f9b626c58c22adac51795dbe545d36a6610e6fa776f5ea8bea341"
-    },
-    "study/51s/row/8ff1eef6dbe02cdd0d89@0484941db74e5a16ca26d33e3c13f260723dd5123e1dd41343c9939acb3ff114": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Reassess patient and BMD status for",
-      "sha256": "93f272d229adc701fa505e7583c3fead5687a22d561bf27c76f3cdf3a5b1508e"
-    },
-    "study/51s/row/4401275abbfb6c98660d@bc7fd025d5b2de30d2bd0c75e466df16cba9722671e8ff89dd3bdf949e8c5336": {
-      "source": "guidelines/PubMed-37884467-ACR-2022-glucocorticoid-induced-osteoporosis-guideline-abstract.txt",
-      "locator": "section: OBJECTIVE",
-      "firstSix": "The objective is to update recommendations",
-      "sha256": "25089e12024541ef4bd6da40c40d919e04db5534f725b33a93176fcc3aa1b1e8"
-    },
-    "study/51s/row/b7050efec6ee69271b3d@e29bef7246d35e872bda58b14807abeaa4be2d0cd39e0546dfe6159ae3cf4ff7": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "In persons with fractures of the",
-      "sha256": "f645a1db6c6b8d1e7660161ba9d731ca6fc26dc4044433b8c03fda70b13a217c"
-    },
-    "study/51s/sentence/228f365f9bc3ae38acbf@228f365f9bc3ae38acbf7b1da829fea1b642de1d9dc25466c1faf2490ceb83c8": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "In persons with fractures of the",
-      "sha256": "f645a1db6c6b8d1e7660161ba9d731ca6fc26dc4044433b8c03fda70b13a217c"
-    },
-    "study/51s/row/fdc831afc88ba3218892@1a49d3737ad0d0426a27bb963d10c7a10ce6c888a54309be3af92615e9c32df0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "The risk of ONJ in patients",
-      "sha256": "aebbea5d3c2a3fa5eb4318e7eb4267e0784ef6b2fcf782352200d89632c09df6"
-    },
-    "study/51s/sentence/a0df557b04db6d4170d4@a0df557b04db6d4170d4633b0000fc1ea71605d318e60f5ff81335aa46ce55f4": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "בתקופה של מחלת חום יש ליטול",
-      "sha256": "f97d81d46ecb48cf912a8be27d34970373004a590615cf0a86b4a5be0cde41d0"
-    },
-    "study/51s/sentence/a12056764bfc4aa5265c@a12056764bfc4aa5265cb39f48c5b6f2696abd9bcf7d7a850318db0bf763870e": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 35",
-      "firstSix": "א אוסטאונקרוזיס של הלסת ב אי",
-      "sha256": "ddfbbf876d3844e3bc420b190eaa592f2cc7219b2efe83d49be3497f4b4f0190"
-    },
-    "study/51s/row/fdc831afc88ba3218892@6ca90a91477ead8c583528a2d10df82a1d823109b8d6d52219ea48326bdcab28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "ONJ is defined as the presence",
-      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b"
-    },
-    "study/51s/row/b19cca6583f9b27fbbbe@5f14679e06d11f73dd3478bf4a729843c3e0e87391dfd1143fd651ff096355d8": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Fracture of proximal humerus pelvis or",
-      "sha256": "6abc814456b2ff4bc56b4c99e2b6f8db7ba4451374a9340b8afb772fd3a99550"
-    },
-    "study/51s/row/b19cca6583f9b27fbbbe@bcc7fc0f11143571404d93f93c338bcd7696b346896ba51a6a5c92400094ca14": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
-      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
-    },
-    "study/51s/row/b19cca6583f9b27fbbbe@5c4e433c5c5bd27e5e0fcad5029f2050159e63f54fb4a7f8e5ffd9afa1ebb4f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "Greater than 50 of all hip",
-      "sha256": "3ac1cd4a831d1e313d6a4a3e67d8841438213d27b795c5c6886b39593b87bda8"
-    },
-    "study/51s/sentence/f0f3623a6be36a935329@f0f3623a6be36a935329957b1c312e24ce5aeac221c01abc082645bd337fe305": {
-      "source": "Hazzard 8e",
-      "locator": "p. 772",
-      "firstSix": "Progressive resistance strength training of the",
-      "sha256": "091fb43397d0d6e9484770d9972daea21a483f423020b085e8fcf340dbe6c8d7"
-    },
-    "study/51s/row/a43a15c06139b3ac82f7@03e4dc5bcabcce2aa23f435011e2d8e3c3b3c23ca11429c3b87bf262a6eab588": {
-      "source": "Hazzard 8e",
-      "locator": "p. 772",
-      "firstSix": "Many of the osteoclast-specific markers can",
-      "sha256": "e81d59224025aa21395d4487139baf22da47b9f65b3a92b72888772490105aa3"
-    },
-    "study/51s/row/3c1995536ac729cbe30a@c876c89f317eebca1388591799244ca8acb34a96d26293ba4e57ddd715039496": {
-      "source": "Hazzard 8e",
-      "locator": "p. 775",
-      "firstSix": "Risedronate Risedronate has reduced the cumulative",
-      "sha256": "d081fdd54060a8b188bb53fac826abd6815a8b4541943425f7034d943246ab1b"
-    },
-    "study/51s/row/351d81137806ed029865@5f37e93e1d5b3472a3b1f7467c627357e59141f2156e4b64f678be8fa9da06ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "The overall risk of repeat fracture",
-      "sha256": "6afa5e5d0bb515a58200c1d8b72f9a292b9645cab37aa61499541e12adbbd9e0"
-    },
-    "study/51s/row/51001cc725054d71d799@0e924b2de72f2895298584a85292bfb4bbeebed51e0f58f99c850e6b2c062b7b": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "Drug administration Romosozumab 210 mg is",
-      "sha256": "25692ee877b0c6431fde4e94202b6b6fd00eedce4472d7619e4a081dd97fff5f"
-    },
-    "study/51s/row/a43a15c06139b3ac82f7@6655bf81df55fe29cf5554205d18d5d17315d0f5848f98752e34f1ab5983ddee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "Assessment of BMD should be considered",
-      "sha256": "978f5de95a4819cf42af45851dc7624bab681371d435cdf53fcdd2d8b7c7aa08"
-    },
-    "study/51s/sentence/df66328e85951bb57230@df66328e85951bb572303b58338b8e3f128f037affe37aac8387358c1bd42d14": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Alternatively severely vitamin D deficient patients",
-      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
-    },
-    "study/51s/row/b19cca6583f9b27fbbbe@b955d46614be67669bfd2c046e6c4de22233e2a21092da4bf751dbef00f32b05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
-      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
-    },
-    "study/51s/sentence/e8d43c8cedfceab92e3f@e8d43c8cedfceab92e3f762c396e93ebc73a7bdcdff878df6ebb7e88e76cec03": {
-      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Alendronate 70 mg Oral Weekly CrCl",
-      "sha256": "0aec37822d76abfcd6acb4eff158fc3e56ba871548f275e195ca0ba964ea33c2"
-    },
-    "study/51s/sentence/72c6cbdf2865f351f11f@72c6cbdf2865f351f11fd0cf3889eb0d0aeb1b561bf91508bbe36d8e194160f6": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Supplemental vitamin D should be administered",
-      "sha256": "b4223a79f6ef7c3f653346abc5f2f6c489cfe4978ed7988ef3dea91b61dcd135"
-    },
-    "study/51s/row/ca9c75ee53a40b829ab8@241a8afeaa35b182a587ef7d6fed5496208c5c1727e3109ad97ee6867f32fc7b": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "After discontinuing treatment with denosumab it",
-      "sha256": "d69760e9c3787f99a43972b5af9887be15dcac8a8f8dd586ccf185b02fa69ae0"
-    },
-    "study/51s/row/0b49aff07fcaa7144741@c6fc0422aa4958f1f3ea9cb2c48b3ca933da22101b47c6cf670aee6ba0e5284e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 767",
-      "firstSix": "Patients with serum levels between 35",
-      "sha256": "93569920910b4be20cdff3901c1fd040570cbb8cc54633b7437d8c3351ee771e"
-    },
-    "study/51s/sentence/10a0af952b14e5cec403@10a0af952b14e5cec40373c7691c33023b49826bd6f6d579e71c7a002d50b633": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Due to concerns regarding osteosarcoma in",
-      "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
-    },
-    "study/51s/row/b07bfd0912f546fa8cf0@d0b69026156a61fe2dad7811f73293aa2aaee04f5fe7ecba6ecc82566ca3f460": {
-      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Teriparatide 20 mcg SubQ Daily 2",
-      "sha256": "0887bc8e4fa6875422692df72f8d3dd3bc7513c1d2ddfebfcb14ce8512595936"
-    },
-    "study/51s/sentence/15ab773753495519dc43@15ab773753495519dc430a93b157b1202d8dd3e8845d7e3c179bf07cea37864f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
-      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
-    },
-    "study/51s/row/ca9c75ee53a40b829ab8@8ef411d8dbcdeb6bae5a8d1010c1932111d3159a4358cfcfe3c1880617007cef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The antifracture effect declines to pretreatment",
-      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
-    },
-    "study/51s/row/b07bfd0912f546fa8cf0@e55d42d83c37542d9d3bec106c6f5ea2c44c7f442acd0fc8f27c6650876b1aae": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 25",
-      "firstSix": "Antiresorptive drug treatment 2",
-      "sha256": "7a240b3a570ac991b2609516dfe94285018b9287d3a088c474e8eb4e2c4bcb86"
-    },
-    "study/51s/row/db18f219e8bf88b61a49@e39194ab6073cdbd414f9dd3295374d2691292fadc914e966cde506729852e72": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 25",
-      "firstSix": "Bilateral femoral X-rays should be ordered",
-      "sha256": "18f1c157477ee3108633e940eafbeeac1d9d92d34f2cb55f74e5a861f1a49577"
-    },
-    "study/51s/sentence/005e437793a12a3b0470@005e437793a12a3b0470139b1cc790900f2eb16896cab23917ac95f8086c44f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 772",
-      "firstSix": "In contrast aerobic exercises and low",
-      "sha256": "23bb5e9062759bb254d12d4381aadfaa621e56fe8d2fd005ff317763bd13b249"
-    },
-    "study/51s/sentence/889db23b0a18a34fbdb2@889db23b0a18a34fbdb26535099476df79d8e3dfd1659ba32d9517ad1c936774": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "At present studies suggest that teriparatide",
-      "sha256": "668f312ba4b5d41b7b4f6a4bd3f81a15f65c4ca0bb61421e5ceb34dd8bfa22ee"
-    },
-    "study/51s/sentence/dfa90d625ab7d9b625c8@dfa90d625ab7d9b625c8e607af27e70fddf971f9b8dc4de0c8111846d80b55df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 773",
-      "firstSix": "Therefore in older patients particularly those",
-      "sha256": "0385cef5b2aee3670c863c12700d0f4e379f96aabd0042b385000465ef65ea02"
-    },
-    "study/51s/sentence/b78436f3e4074d745ea6@b78436f3e4074d745ea687266bca534a47c9d3dc8ec9d3f4ea6f0200f0bec13b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "In defining BMD criteria for osteoporosis",
-      "sha256": "b2ea49a997e86bd2495b57ee02ea1dcf05b3628bc767a2547f33ee4b61ef6554"
-    },
-    "study/51s/row/a43a15c06139b3ac82f7@05bf9cd4d80184a0edbbd5633c78057e8ddf4a23af9496d65c129bb855adfe14": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "However usually 2 years between tests",
-      "sha256": "33d3834fc4525abbcd99a9f61784c6d5c062d70953bbd85fffb7c8e89fcbdde4"
-    },
-    "study/51s/row/ca9c75ee53a40b829ab8@1370c51f6768188d6d08855274c242def7daece01fd17fe55f95c4629f1f827b": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "New vertebral fractures occurred as early",
-      "sha256": "29075e0d145cc9dc1c45a4864439954ea277a15ac5f8bfc82648044d798b378b"
-    },
-    "study/51s/row/0bbad02a922bcde0f6ab@3593c84cb536128241c5c761130e95fdbec7cf77c23937bb6a716fa4eb75658c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 775",
-      "firstSix": "Zoledronic acid In postmenopausal women mean",
-      "sha256": "d6711a385b34a1c758c88f7ca547fb1dbe481c9e60e82dc71cb595d2a494832a"
-    },
-    "study/51s/row/d1b4827740ac73a7f5d9@c38c2e0b0c67f47f1f13ab543e2dc78462a4d0f7129997aaa371a8ea55d2eaec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "All should be treated with a",
-      "sha256": "4ab2401322023dde4cae7e7763837947745e0eb71e79122a3000013fb5879a1d"
-    },
-    "study/51s/row/0b49aff07fcaa7144741@0492229871ac93bac1a89ae5e7fd9d14a49967525abfc15189b3cb396c9d6b31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 767",
-      "firstSix": "Serum levels of 25 OH vitamin",
-      "sha256": "327d827b4001b173c0a4f2d48256c7c5e7cd6677e6d099a792ccbdc4319428c6"
-    },
-    "study/51s/row/bf0ce6c2703c7299aec7@39ae3e3606709037151bf40dd9c058389bf52e3135de5ca54e5ce326501e8114": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "These laboratory tests should be considered",
-      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516"
-    },
-    "study/51s/row/b7050efec6ee69271b3d@887a0d206af48677ed9d3a5e297cd36134aac9ad8b5409c4db0ef54609d2086c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "Fractures that are likely related to",
-      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529"
-    },
-    "study/51s/row/0bbad02a922bcde0f6ab@23bcd7708b5a0fe7fc83af36198ad3ffa2f8f4098effc7bbd791402d9dcfeaa5": {
-      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.4 Osteoporosis in Men The recommended",
-      "sha256": "113f507ec1aa2f1f49764e6d1e874382a8eaca43aff1d49b77aa422393545c5b"
-    },
     "study/52s/row/1e2e11a86ab0f2456e10@18690e48ecbd6550999e5a3830d835b13bf314e15caf79191ff301b6391ac3a3": {
       "source": "Hazzard 8e",
       "locator": "p. 1062",
@@ -409467,594 +408585,6 @@
       "locator": "p. 813",
       "firstSix": "Patients with proliferative retinopathy should avoid",
       "sha256": "049e523ae4bb70d70b114c8083c88c0fbb81894bc4c350a67ac47354815d7679"
-    },
-    "study/55s/sentence/6f2744f50644b137f6b5@6f2744f50644b137f6b5b9dc32dee10700692ff2c8921f0aaea4fcc0c0120205": {
-      "source": "Hazzard 8e",
-      "locator": "p. 821",
-      "firstSix": "TABLE 55-3 FACTORS THAT MAY INFLUENCE",
-      "sha256": "11c4f7a013c766d8bd31746ca8935aeefcbf7e9a8eadc4f1eac848d64ab12271"
-    },
-    "study/55s/row/6053cc3d0367656b5c23@4b5656b2c23e1350bb36d3be52053ef91a65811e396d373446051c85392138a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
-      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
-    },
-    "study/55s/sentence/e1e9dbb8c821f644bc70@e1e9dbb8c821f644bc70d336ccb3fac3bd9496e0ee44a3c819f458f138b32364": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 30",
-      "firstSix": "ירידה סנסורית איפסילטרלית בAphasia אם האירוע",
-      "sha256": "3087cc9f73d76f95016f0dc8f47da7e7b524881d0aaf4bc13f4ee42959461861"
-    },
-    "study/55s/sentence/7337da254442789c9264@7337da254442789c9264a8a7f1a613d0dd428c07ffe59a2770f54d33a1ec10ea": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "הטיפול כולל מתלה תומך למניעת תת",
-      "sha256": "c2704255e7c00c24e981a4d99668607aadc8e22cb84697db7afc9882af620451"
-    },
-    "study/55s/sentence/3d1c4585c24d2b831d00@3d1c4585c24d2b831d0030498ccf005d274360f439ed06cc0faee45c8466b0c1": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "קוצר נשימה עם חוסר יכולת להשלים",
-      "sha256": "1c5b7b78dec613f26f93f03692e0139ca25e0621cfcd9ade2ab2e5a073e70029"
-    },
-    "study/55s/row/679d64c8fb41b975ba8a@b7646e2f19ad1a8bdb992e8c1344c305d87666795cbe458653392f46f8640999": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Raised toilet seats are also recommended",
-      "sha256": "df1162e3f214ef70f7c79a763f521213e4d9cf8925c7ded248ad9d5488cfa0d1"
-    },
-    "study/55s/sentence/9682c4d6d4c99644dedb@9682c4d6d4c99644dedb8d356b25fcb15411456cb7f24b3099ee9617446a3c6c": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "Hier et al 1983 found that",
-      "sha256": "a3507bd38b75a94aa1575f71704652868b29d4ae20ea961e9214af674b0dd9de"
-    },
-    "study/55s/sentence/83038005ad1470d96743@83038005ad1470d96743abd4cbb3e4a9fc283c5447d292af22fe7a9ddbcaaaf1": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "PONTINE INFARCTION ד",
-      "sha256": "575e68c767659d5a7c3ce7860658069c8f3fcc87b25c3c2a8101a9a088f3c021"
-    },
-    "study/55s/sentence/acfeeb6b0f441d843fe2@acfeeb6b0f441d843fe2eabb65bc46c909639afed88c43ffb7ad1eb61b10ef8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 821",
-      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
-      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1"
-    },
-    "study/55s/sentence/16ec15101a42a9181622@16ec15101a42a91816229c0b838a82cd367a631331a4d3912e0f132aeb6e351c": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "ישיבה רגל על רגל ד",
-      "sha256": "790e0e8ba6dcc7124edbe4e4f88e2858f0ab5337c729ff8e2c0b81f8bcf0281f"
-    },
-    "study/55s/row/679d64c8fb41b975ba8a@ad33965bdf66d015449d3b14a3c33115e297c4d6e7eb71f3204c1d7c23fce0e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "For example in the early stages",
-      "sha256": "225d7c518a5be5efc2bb885e1a725d95786e1a785f18abb7dfbd472ec444b925"
-    },
-    "study/55s/sentence/26c3815835487a93903a@26c3815835487a93903aea0cb1aa262e6d359614e14f74aea15a19c7c14a52bf": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "בירידה במדרגות יש לרדת קודם עם",
-      "sha256": "da115d8311494a0fca9046366dfd4a07363c2699b7ec4d127eee1dca068c5afa"
-    },
-    "study/55s/sentence/dac3d7cdde0a9eab43fe@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/55s/sentence/dac3d7cdde0a9eab43fe~2@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/55s/sentence/209c1bb5195b4d068b5f@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
-      "source": "subspecialty/2025_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
-    },
-    "study/55s/sentence/209c1bb5195b4d068b5f~2@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
-      "source": "subspecialty/2025_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
-    },
-    "study/55s/sentence/66d0e22285114d68feda@66d0e22285114d68feda40ef7cdceb2440592929276064614780737aa093f90e": {
-      "source": "subspecialty/2026_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2026",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
-    "study/55s/sentence/df83dfc1d7bbc2da0811@df83dfc1d7bbc2da081166efb23ff7dd7dec548ee2882ec53633ff931b2efc9b": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "מתבטא בפגיעה ברגל יותר מאשר פגיעה",
-      "sha256": "d7b802db7f91c97e7be79227468aa14b64ec51b09c07b5501cb648ae997d43ec"
-    },
-    "study/55s/row/8943c16350c6d28234a8@008b0b52cc5113b42dfc0f3b160f9153c00d6b3237e801a6cca0222ae56bd6b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Persons who are beginning an exercise",
-      "sha256": "c8d056f054b6d2461d28cf8f09e99ae87b2aa2cc54e9a388b522675d92117ff5"
-    },
-    "study/55s/sentence/107b78dc5f4ccb5764d1~4@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/55s/sentence/107b78dc5f4ccb5764d1~3@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/55s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/55s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/55s/sentence/107b78dc5f4ccb5764d1~5@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/55s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
-    "study/55s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
-    "study/55s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
-    "study/55s/sentence/b063c8309a9403c16f56~3@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
-    "study/55s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
-    "study/55s/sentence/a1e3bd919fd224564c41~5@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/55s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/55s/sentence/a1e3bd919fd224564c41~6@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/55s/sentence/a1e3bd919fd224564c41~3@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/55s/sentence/a1e3bd919fd224564c41~4@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/55s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/55s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/55s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/55s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
-      "source": "subspecialty/2025_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
-    },
-    "study/55s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
-      "source": "subspecialty/2026_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2026",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
-    "study/55s/sentence/f025d34db4cce2dcc1da@f025d34db4cce2dcc1daaaa2e28f4f2685a477b666ed1323c5e6a398ab0845b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 831",
-      "firstSix": "Dysphagia places patients at risk of",
-      "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146"
-    },
-    "study/55s/row/eec7606ba10a4fe34f27@30c23eeb30bfe762f4baa186afcfe8048e5e2a6ff472844b59153636f191f39e": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "JלמטופליםJבשיקוםJנוירולוגיJלפחות25Jימים",
-      "sha256": "24e60b1bd3800594554444e7628252e026bcab49595ad13b5ac24d39730cc4c5"
-    },
-    "study/55s/sentence/64f4437700a3c3c240f7@64f4437700a3c3c240f7b1ae21b7091683c2f2f8b56fbff15911c3876ee8f4bc": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "הטיפול כולל מתלה תומך למניעת תת",
-      "sha256": "c2704255e7c00c24e981a4d99668607aadc8e22cb84697db7afc9882af620451"
-    },
-    "study/55s/row/6c035918d719325f9f1d@533eef960517e2da6b625aab1d9f2a0bc65cd271381145b31e6ba3c283ad284b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "and stairs 10 items scored 0/5/10/15",
-      "sha256": "77150d9de3278e18b2bdf29901c77fc79aa9c4b361925467c085eab6e08b031b"
-    },
-    "study/55s/row/c3ad93aa078faed5e42a@24fd90ac8d1f831a6a3f8f3960180adbe07e2a79c6dbe66587e8f82e7c0e4801": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "For the majority of older adults",
-      "sha256": "bf65585a016d6cb259b2f0fb1f37661984f06178fecf022db53935928ea669f8"
-    },
-    "study/55s/row/736fb6bbb91316a802b9@32881925e94aad19a1fd84569fd74d25a9a9ddf16087a6874d513f32bebd245c": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "In contrast those who were unable",
-      "sha256": "3d1d2c9c9b734532a79b747a8b15b354bc140a7d971d9cb154d4a45f0b0bc86f"
-    },
-    "study/55s/row/116d356f2507ccd16bc4@43b89f545f6736264aa30ee6d86bca1fe91c11dd869127969fd475dbbe69e7a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "Prior to initiation of an exercise",
-      "sha256": "67fdca601e4a30a0fc9bff4ebc9afee0ca66988d4132f12e787240f3741669ec"
-    },
-    "study/55s/row/c3ad93aa078faed5e42a@e6346095a37ba68261f6b6e643972c795f147da486375dfa1851055c4803da4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Prior to initiating a program to",
-      "sha256": "abb29f7d6b80777c31d43977ffc586764bdc81bc61ef551e2b0b43d224775308"
-    },
-    "study/55s/row/8943c16350c6d28234a8@a04c65763be72dd00dcd2b4edc9ea4feea5f3792d52800e845ed3a6ac2f4abe4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Vital signs and blood glucose levels",
-      "sha256": "1719e9b97756397f88bae378beb6e677021a02c612a9bbf78bc67fea3171cca5"
-    },
-    "study/55s/row/4140797705f133ecc547@99d270d617938af5f2fcf5345124553eb4e93e2f5066737e7d2e5daa4986e784": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "J JההחלטהJלגביJהטיפולJהשיקומי מתןJשיקוםJאוJאיJמתן J תועברJלגורםJהמבטחJ ולמטופלJומשפחתו",
-      "sha256": "c678c6a1c70497e4898e5f9e6c55a597c6a7069b698b0a0cf1398fb0124d348f"
-    },
-    "study/55s/row/116d356f2507ccd16bc4@bfcdb0b436c2133f64af026e9dda56b68c01916b405eafabbee8e52b5d18b690": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "Exercise training causes a downregulation of",
-      "sha256": "457e5a4abbe09092665d6af69a50b0052db63d1036a854ec9efbff1d08456463"
-    },
-    "study/55s/row/46fd694a14c85da48935@0ba1a4561127360bf6c88ea519912c5a5d842f093535805204099939bd485e89": {
-      "firstSix": "In 1996 Version 5 of the",
-      "locator": "PDF p. 2",
-      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e",
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
-    },
-    "study/55s/sentence/15c62ca68338441a9276@15c62ca68338441a9276b111bd0b5529147c11559e9aede80eaee04d645a569a": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
-    },
-    "study/55s/row/263671d7695e2660e9d1@e60b4756eaecbd951e7d6230cd5df5aed137b52e8afdb5fddbcfaa701ecd3f68": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
-      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
-    },
-    "study/55s/row/46fd694a14c85da48935@e483b4c270bfd4f17422787029355cb41d8d9a5c5a1a9040e6d2d4fc7ffb234b": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "Functional Independence Measure FIM FIM is",
-      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
-    },
-    "study/55s/row/263671d7695e2660e9d1@6c3dc5eba0826a1fa5828b2e3c8cc257108403b551026bdde8bc8830ea6de350": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
-      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
-    },
-    "study/55s/sentence/bfb60b77987d310810f2@bfb60b77987d310810f250eb02833e6a279f1d0b92e8a09bb08e20ad1ac9d60b": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "Broca's aphasia ג",
-      "sha256": "53fa770c33938a23338a72000b3c3a73a88bd177dfd1bba4b9330f137de4ea9d"
-    },
-    "study/55s/sentence/c49c53a3c1587df28d02@c49c53a3c1587df28d0276ac07b89cce8f475a89edd80341523b7b369ae6e08b": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
-    },
-    "study/55s/sentence/55ded79ddc9b2cd1cf39@55ded79ddc9b2cd1cf39c2da6e7d19c7cacc3d5ae7279da125614c95138985e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "One of the most effective treatments",
-      "sha256": "42d0699fee9ae6725407ffde9ab5510507aa3e4c9122a2855a2c7a46021aa977"
-    },
-    "study/55s/sentence/2ace4835ea06d7ba3cee@2ace4835ea06d7ba3ceec8e47dfc4ba2565ff8bed4c20c9a49acdbdfab6875d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "For patients with congestive heart failure",
-      "sha256": "1dd2688119a15957ac947bf9a18a6632da969bbe8a5039691f1b1fbb4100d95e"
-    },
-    "study/55s/sentence/6b39be407fa8772baa74@6b39be407fa8772baa74ba5e762e929803618ea973ccd2166f7c9c8e6b6ae315": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
-    },
-    "study/55s/row/0b72d7db2659c1e5c721@4ad01dfc27de44076e717575adbfafce285a2ec0a9a7fd52c82c1b6fec92124e": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
-      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0"
-    },
-    "study/55s/row/747cc98184f62a41d3c9@3976fe9033e8a0d995f365a031c44bc06b14962b39928eaa83dbe728fa9d46d8": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "כלJמעוכבJדריכ הJכאמורJבסעיף J J5.3'J ב שלעיל",
-      "sha256": "d2f77eeb7f3819b12fc5725c4fb21520c9771659c1b214315f6b7e4781187248"
-    },
-    "study/55s/row/6053cc3d0367656b5c23@61e2e0a7d8b125b24ac7d30c988fbc84091b202be56affd29adbf7379539c583": {
-      "source": "Hazzard 8e",
-      "locator": "p. 827",
-      "firstSix": "Canes should be used in the",
-      "sha256": "5542aaae03bc26885f7f3bda75f7e240ea1fd0bbd2e4ed2ebb6e3b99574abc47"
-    },
-    "study/55s/row/6053cc3d0367656b5c23@d68ab6ae33bcb7868a65844d747ae6411bd67660e69f53fd0b3699575481e105": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
-      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
-    },
-    "study/55s/row/eec7606ba10a4fe34f27@d8a3f2ddc2eb1bd23acced28e69ee4eb7e19535b1704d25b3184dfc2a56c70b0": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "JלמטופליםJבשיקוםJאורטופדיJלפחות14Jיום",
-      "sha256": "79e0dee16f0e42e45045df9af8fbb96081ae02bf6267dee9de754cbed4ef80b3"
-    },
-    "study/55s/row/46fd694a14c85da48935@29d331449efcfa8952f06a2421b53ff25dc9f719ece428cb451080c490411377": {
-      "firstSix": "5 Supervision or Setup The patient",
-      "locator": "PDF p. 47",
-      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "study/55s/row/46fd694a14c85da48935@7c010049962ff9731c6f7d448710df54e8981e7d0497d7f05d722764dce04df0": {
-      "firstSix": "6 Modified Independence One or more",
-      "locator": "PDF p. 47",
-      "sha256": "627b50a6637157d65d062e77b403bb30e4362d12aa50afeee1ce12a990f2d6f4",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "study/55s/row/c3ad93aa078faed5e42a@5f035e6a0d105015f111ff14c07eb60a452e4a98e52247ba949b79339798d599": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Increased muscle mass and strength occur",
-      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd"
-    },
-    "study/55s/sentence/4e242f4704394f6a157d@4e242f4704394f6a157d6c194db2ec93b6d762485022fb95ce8dc812659d6dd1": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "בכ 30 מהחולים הסובלים מדיספגיה יכולות",
-      "sha256": "40262ed7ba388dd8124c74fb15bdb18454184ede2fe1a1c4cb4a8651711a39ea"
-    },
-    "study/55s/sentence/4ef81f47a78b2bd55a63@4ef81f47a78b2bd55a63962401274f75dd038a14a9835f0cf1afb7dc5b5f0b1b": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "חולה הסובל מהמיפרזיס ברגל ימין קוודריפוד",
-      "sha256": "3b9171a7daa2d081d30e3c5f8323a4bdda330d0843cb4464782d48a35d28dd2d"
-    },
-    "study/55s/sentence/ddc8e7744a7ef2265166@ddc8e7744a7ef2265166ed0ef71794e9a51076e78e68803f3a052d57c6de267b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1211",
-      "firstSix": "Exercise therapy is classically performed by",
-      "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
-    },
-    "study/55s/row/116d356f2507ccd16bc4@49036c14a7638f256a91d87e59f8489719776a87f395d39c9d039b0f0a02902f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "The magnitude of improvement has ranged",
-      "sha256": "8e60f8b1dbe3b6ddbfbd62b430e828116ae32898b5cbb2627068339b065c5042"
-    },
-    "study/55s/row/c5a9e98914e50099cfc0@5134cb99582edc270de4b3d99c664e769c0464e0e8c58b70bc92925c3744f18c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
-      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
-    },
-    "study/55s/row/5de99be50cf7c2dd26ed@61e656b5569019fc85bfbfe063df1b407c80ed020167b7cfc07b1f235c2f0030": {
-      "firstSix": "Dysphagia places patients at risk of",
-      "locator": "p. 831",
-      "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146",
-      "source": "Hazzard 8e"
-    },
-    "study/55s/sentence/df46760f1a208828884a@df46760f1a208828884a426ce1979afedb3a7123f490dd29ba8c4e7744363179": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "הטיפול כולל מתלה תומך למניעת תת",
-      "sha256": "c2704255e7c00c24e981a4d99668607aadc8e22cb84697db7afc9882af620451"
-    },
-    "study/55s/sentence/7c9d2fcec26ca21b263e@7c9d2fcec26ca21b263ed5d87d883bdbfbfe5bfa7175a6cab2f1e64c40861457": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
-      "locator": "PDF p. 53",
-      "firstSix": "Spasticity in the hemiplegic lower extremity",
-      "sha256": "827fd99ff517d0af0873f486e68ab5518f818b20a67af87461561c89d339b201"
-    },
-    "study/55s/sentence/76ed1a620cb5cc804f1e@76ed1a620cb5cc804f1e8462b7a647246e063af059a69efeea250c128fc8af32": {
-      "source": "Hazzard 8e",
-      "locator": "p. 831",
-      "firstSix": "Dysphagia places patients at risk of",
-      "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146"
-    },
-    "study/55s/row/0b72d7db2659c1e5c721@86f815e64c5fe64043405c2ee7bbef7260b3b362f1bae7227a00089ae08e361d": {
-      "source": "guidelines/PMC3537742-Barthel-Collin-stroke-rehabilitation-fulltext.xml",
-      "locator": "section: Measurements",
-      "firstSix": "The total score ranges from 0",
-      "sha256": "6bab0d63a050c3ea596069561cf500d0a6402c4ce6d1235fb4067d09dc4b6dcd"
-    },
-    "study/55s/sentence/a4d509a90e922f2ef118@a4d509a90e922f2ef1187cb8eb6eb50fd25226f5be3399b1e45387aba3531349": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "מדדFIM נועד למדוד את מה שהמטופל",
-      "sha256": "ccd44196d4ca2f55b1d05acb6b617788a626d99b1345b60e1064684270b3b718"
-    },
-    "study/55s/sentence/e7a599794dde69a3160d@e7a599794dde69a3160dcb55085058c77d8ce00131e1209ce677cfdc3b251dbf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 827",
-      "firstSix": "Canes should be used in the",
-      "sha256": "5542aaae03bc26885f7f3bda75f7e240ea1fd0bbd2e4ed2ebb6e3b99574abc47"
-    },
-    "study/55s/sentence/499b440d495941212bd6@499b440d495941212bd6ff0f1ff1b768f21842443c7898b5008f5ed511a4fd41": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "מוביליזציה מוקדמת ככל הניתן עם דריכה",
-      "sha256": "3fc54938c4bd221fb7c97d38ad8e4f05a37837f34eb13c82eab2a512833649e2"
-    },
-    "study/55s/row/4140797705f133ecc547@5efa2c21b5840994b5f40c5cfec2a6bb2e5052b3d447f3eb103d1d187803280b": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "JנציגJהגורםJהמבטחJלנושאJזהJיהי הJרופאJמומחהJבגריאטריהJאוJבשיקום J אשרJייבחןJ אתJהמלצתJבי חJוייתןJמענהJמיידיJולאJיאוחרJמ",
-      "sha256": "52e1c2db47d504d32e46b7562d06c0235bd76e36a09c90a8cada9f7db593a79f"
-    },
-    "study/55s/sentence/b7e6904dd62b625e87a8@b7e6904dd62b625e87a8ea8b686514ded24f8813378897dac0fce78428d19495": {
-      "source": "Hazzard 8e",
-      "locator": "p. 822",
-      "firstSix": "For example while the physical therapist",
-      "sha256": "92b6fae4ce16d8e81c31ce3a8b6be8092b97b41166864697eb6adfa849f97d4c"
-    },
-    "study/55s/sentence/00967a1b313a7d2a0268@00967a1b313a7d2a02684f9ce803a51815b8a0fc6d2acf378a2e19fb4f67c7a3": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "חוסר שיתוף פעולה בטיפול ב",
-      "sha256": "4bad537d598e0a09815f4a45b6b08af3a24e5f36457795d3c0b1fccb1d0f4e74"
-    },
-    "study/55s/sentence/713344d9714f6d8fbe9d@713344d9714f6d8fbe9dd9223cc132f162842b902dd1db0c975d1bb4f7aa0062": {
-      "source": "Hazzard 8e",
-      "locator": "p. 822",
-      "firstSix": "For example while the physical therapist",
-      "sha256": "92b6fae4ce16d8e81c31ce3a8b6be8092b97b41166864697eb6adfa849f97d4c"
-    },
-    "study/55s/sentence/1568c6022ea5a4acc7ed@1568c6022ea5a4acc7edd50172d8e0c385bf602032f0cb63caa4484a236c8d3f": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
-      "locator": "PDF p. 53",
-      "firstSix": "53 of 71 www.ebrsr.com Serial Casting",
-      "sha256": "71ff9fad8c404e22536fb78965910908753ca05b7f8e6822a345f7186f81a68e"
-    },
-    "study/55s/row/6c035918d719325f9f1d@1d928f7a0d53d35b3502ba33d53512fae88f2f18ec3e79ed3bf6b5b8d8f1099b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "and stairs 10 items scored 0/5/10/15",
-      "sha256": "77150d9de3278e18b2bdf29901c77fc79aa9c4b361925467c085eab6e08b031b"
-    },
-    "study/55s/row/747cc98184f62a41d3c9@ff639cfef20278fb3e4db4b2a0870693a92b91ee9441821203bfbc4a30b27f50": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
-      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde"
-    },
-    "study/55s/sentence/46d81637f5c722c73f74@46d81637f5c722c73f74e2bb455322ec4686d0dfb3a4f391c73c177dde625742": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "קוצר נשימה עם חוסר יכולת להשלים",
-      "sha256": "1c5b7b78dec613f26f93f03692e0139ca25e0621cfcd9ade2ab2e5a073e70029"
-    },
-    "study/55s/sentence/5099fd3d7d37c8544fcf@5099fd3d7d37c8544fcf8fa6cdc554fe040185d34e458a0f5f0b44dda17186bc": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "בן84 סובל מדמנציה אושפז במחלקת שיקום",
-      "sha256": "b46145f6c064c2706fbac515ab5d290b190322dd97ecc42be385610e07cb7108"
-    },
-    "study/55s/sentence/eb254d32be353f29b00c@eb254d32be353f29b00c07dcd683d62f5449fb7993809a154be963c3f5671ac9": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
-      "locator": "PDF p. 53",
-      "firstSix": "Spasticity in the hemiplegic lower extremity",
-      "sha256": "827fd99ff517d0af0873f486e68ab5518f818b20a67af87461561c89d339b201"
-    },
-    "study/55s/row/c5a9e98914e50099cfc0@4308660cea922c85502e2248f9dfe0ad1c8fb2f03ae9880493ba31a15f4c9079": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
-      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
-    },
-    "study/55s/row/736fb6bbb91316a802b9@79efb7c95b87e7a88f87faa1fa46b0ffa3adbda9c2ff06320e98dffbf5427ee8": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Non-ambulant patients who regained sitting balance",
-      "sha256": "32b1c4e58e567384e748d4c9083b39f5e59d199f408d3b5e5f4cce74c4053f4c"
-    },
-    "study/55s/sentence/26a45ea6df3785b5a454@26a45ea6df3785b5a454bb5fbff689804fb2355f4a42da9cae1021222f6a850e": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 31",
-      "firstSix": "בן76 ללא ירידה קוגניטיבית ידועה בשיקום",
-      "sha256": "cf6fa5a0c564148149ed8408ef9ebed9ea8259d8fbadedb85813ff2508d58a1e"
-    },
-    "study/55s/sentence/b03277f83bd1e7e7fd41@b03277f83bd1e7e7fd4139b028601240318d5605f97417640749a0f027eb8b7a": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "במידה וקיים שיתוף פעולה מתאימה לאשפוז",
-      "sha256": "00095e89a15563354bf8c2bee140d3731d6678bbf6e5ca6a70bc12b7f97f5375"
-    },
-    "study/55s/sentence/0307a0ca977d3ccd63d6@0307a0ca977d3ccd63d68c0c8f9d960f38e82cd448d7dd7ff642bbf9015fdb6c": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "הערכת יכולת שימוש נכון ב ROLATOR",
-      "sha256": "8af10f6b96f25b2f5788ccba5d9079f3961c77bd97e7eb17ccccfa6a2fa74e42"
-    },
-    "study/55s/row/6053cc3d0367656b5c23@067749f51465ef909f4f7b10f7488a3735514a621ced5d441f2b6335e2ebd6d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 827",
-      "firstSix": "Canes are used to decrease weight",
-      "sha256": "06d751c6dc871a878e5059a772103fc5cd275fb9304f431339fb2aa364697903"
-    },
-    "study/55s/row/c5a9e98914e50099cfc0@a4186a0805f0d2122ebfd82e69ec051653a44d3e6bcd552a6d5b9d3d74911aca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
-      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
     },
     "study/58s/row/128f7fdd83ddd77aa0eb@1fa1dbac5c828c659f9020c12c12dc16b00b7a8143b93e383dac7452c06f81ba": {
       "source": "Hazzard 8e",
@@ -419670,6 +418200,1482 @@
       "locator": "p. 1687",
       "sha256": "6af9964c5fc23b6f731d5157c4e29cbfd976ecca5429efe091924cd2175f2dc9",
       "source": "Hazzard 8e"
+    },
+    "study/46s/sentence/b9e495120ed858a9b72c@b9e495120ed858a9b72c0b375c2ae30f6feec80dd52378378953d967d2e7a400": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Sacrum Unstageable Full-thickness skin and tissue",
+      "sha256": "94af29bebd5524df3410c0bab8b71765a1a377915d009b59546201a38ec540e2"
+    },
+    "study/46s/sentence/8f1cc8a70466562008bf@8f1cc8a70466562008bfebb8656a01e3c981f1e7a7b12aa42502d905f1ec10f0": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "הטרייה של קרוסטה שחורה ESCHAR בעקב",
+      "sha256": "448e1b3bd616be9aba9c18178b8650453a598b3a8cd1b8d7179624030973b351"
+    },
+    "study/46s/sentence/19f72084d29423bd7490@19f72084d29423bd7490f1fb93c8bfdd0ff9955863f8d7c885cb589fe70ddb22": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "שימוש במזרן דינמי ג",
+      "sha256": "41885177c30f09bfa5bf2dfd1d359c4b0b2d6468d876c43003cfdca35fe122f6"
+    },
+    "study/46s/row/f2272a5bf877cb19829c@2d3aaeca3b3d376a36385bd0004f371a2c0b4933e79fa0ae7d1c6b85dbef649f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "study/46s/sentence/7944c44a817330ac39a6@7944c44a817330ac39a6767a686c563e8d673fb4bba18e5e3451a8a5299e6f7d": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "בן78 פאראפלג סובל מפצע לחץUNSTAGABLE בסאקרום",
+      "sha256": "6b4bf35714b78c2fb3e5d8f16a3dd8398869930ba3fa753cdc07ad274be67411"
+    },
+    "study/46s/sentence/1b8f83bd897142c9f54c@1b8f83bd897142c9f54c32d62f504ab2f5e26f7f4ba8f7d1cb71ef81cb040de7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Because of the high mortality of",
+      "sha256": "c76719e82d3b8890355c4def00477a46d04ca2c49f0674b47afc2b3ec921cb62"
+    },
+    "study/46s/sentence/bff60900c2c3501e0e5f@bff60900c2c3501e0e5ff030001cfbdffc392f29fdac51a40129f8fd3f63dacd": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "כירורגית 8",
+      "sha256": "d3acb60fafd24d576525f38f18306156fc93c1e619561fcda04fbab32f728d28"
+    },
+    "study/46s/sentence/209c1bb5195b4d068b5f@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
+      "source": "subspecialty/2025_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2025",
+      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
+    },
+    "study/46s/sentence/66d0e22285114d68feda@66d0e22285114d68feda40ef7cdceb2440592929276064614780737aa093f90e": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
+    "study/46s/sentence/48ac282f5eb2070dd769@48ac282f5eb2070dd769c97a9c71ec515a1f3b9e040a84836304786892b15663": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "HYDROFIBER עם יוני כסף",
+      "sha256": "eb9a9955ac30b3f32453a03a891907bfb486480aa59335cdd51b68762e0e586a"
+    },
+    "study/46s/row/12eb3fb1330b77b8bb9e@4015ab6fc6604b73b14614d50d1fbf437f84848f91ba4e0ea6eadc3f5a9bd26a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Providing pain medication 30 to 40",
+      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
+    },
+    "study/46s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/46s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/46s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+      "source": "subspecialty/2021_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2021",
+      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
+    },
+    "study/46s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/46s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/46s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/46s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/46s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/46s/sentence/bcc9c2784eb33a68f105~4@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/46s/row/a4d40d54c08bcc15f3cc@8dcb3fe36226af7bea37961abfa518663b5e735546f6c08752fed0c1ab7558ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "The strongest clinical indicator of osteomyelitis",
+      "sha256": "cb2b5dc624519283a99676eb4871f4355793be9a9484ad16f72fcddc651ffe81"
+    },
+    "study/46s/row/d333efc4195bc8b82cab@eb52ece3be13c076100160caa951d5c755e658a676a6b30da01df3258ac24c5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "These dressings are changed every 3",
+      "sha256": "a617c5702c908bc8f9e0623e7cb7342fb180701c6ca2d30fc8ab6bdc47cba338"
+    },
+    "study/46s/sentence/0a7ce056529e18e41190@0a7ce056529e18e41190ccdd77341d2e54a9542ba0d3f8ae730f4c7858872dd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "For this reason stable eschar on",
+      "sha256": "aeb534fc05d8c4df0c3b08f252c34b321861cfc97fa7127a3027b2f370ab0eee"
+    },
+    "study/46s/row/a4d40d54c08bcc15f3cc@44c69a466d879b1fade24919ee2d41a015815245af548f5a59d7ec9e981492e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Plain film x-ray is useful in",
+      "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
+    },
+    "study/46s/row/a1871be3d8870563c86a@4e058ec66b01da5f81a110c7250b60776cb36539f8ea96e1e530996649c71dff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Deep tissue PI is almost always",
+      "sha256": "6dd665a07bf291388e02aed39aa0bace3f5aedc4cfba171a0f7906897d9f4961"
+    },
+    "study/46s/row/776d974f6aa21cb92a56@9be92d19ca414169442b6c017f0af75578372c4ddda6e8d9135473c4e0e04562": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Cooling effect can help relieve wound",
+      "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403"
+    },
+    "study/46s/sentence/3ff519bd6c19b3067bd5@3ff519bd6c19b3067bd595f2078934a5e287ceb777a195d9ad8e6f0b8f1ad838": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "שימוש טופיקלי בתכשירMetronidazole ג",
+      "sha256": "db71e314fb94a9949d6b3919f3d025d31bcfb7c37c47a5e758c267bf07e52657"
+    },
+    "study/46s/row/94848076ac51360b61a3@eda4e088b13819c65a104c52997dd1cce5d6435090b1c1c14937743a1bf6daf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Improvement rates for stage 3 and",
+      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
+    },
+    "study/46s/row/776d974f6aa21cb92a56@adeb9ba764a29cf2a37c30eacbd393261144c4122e6beaef0a3d0a4361db53fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Candidiasis may present from inappropriate usage",
+      "sha256": "408f0c3affdf0b93e05bb0354894c1d64a3a02bb5699270102d90c1dab58a5d1"
+    },
+    "study/46s/row/3f441988141aefbcd74f@c518d44230afdc21e9bb527adbd97a23a6c9fe6a016de9b8ab1b6fbef0279365": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "Nursing home residents whose PI healed",
+      "sha256": "114175ce0e801429a9021fe963d4f97c0b0e40b466f64367c3b37483d7d64e45"
+    },
+    "study/46s/row/12eb3fb1330b77b8bb9e@e863041075ae4c44f7eab4e6e3dfbc9b5e90946d125b67555dc55b356ff4ae37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Providing pain medication 30 to 40",
+      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
+    },
+    "study/46s/row/776d974f6aa21cb92a56@b88727696911b15f6b548e8f468e48f79557a8b7f1c60fa0dac827bbd9106065": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "חבישה מסוג שלFOAM למשל פולימם ד",
+      "sha256": "6653496831c0b2261fc4809db1c32c44ce936ae4a49a02242d52e312863d1d7f"
+    },
+    "study/46s/sentence/d9f46940a239056d6a50@d9f46940a239056d6a501e72ce34c223cd7e5911337a8fa7836c49f3ced047a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "These PI cannot be staged using",
+      "sha256": "32f727a30f1c3aef20709c5e897e98868bcbd21d7370411a5be357731d64ccd6"
+    },
+    "study/46s/sentence/327eb90964a935bf0f40@327eb90964a935bf0f40470a1a1638e37eb0aca817b0e8a4e3bf58a08a30daab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "study/46s/row/776d974f6aa21cb92a56@e40d1deed1c495b279cd92833c0d24bd03922151a857fa075c19c9ce107f2bd9": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "חבישה שומרת לחות כגוןHydrogel ג",
+      "sha256": "d2fcf321e87e12880ae06b2170591e5ef14d0b9a846e93e060860cabd53f0b1b"
+    },
+    "study/46s/row/41b9e4c9a7d093cd9737@bc7cd2e50d1eabd79b30d34add5235bf5dec33130cf3a8dba0b0227151ffc666": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Maintain the head of the bed",
+      "sha256": "853b6b3e2a43fbd86f3dae209713763dd60a97ac611a2b78369831d1ffeb2450"
+    },
+    "study/46s/row/5d6b0840e998cb258ceb@f877cbc48c94b2dc42577570ccc099265623d43e445a02c7830d59e93547aafb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Use of footstools and the foot",
+      "sha256": "390dff33d4927e77a8ebad85ae5cc1e0a44ad6137ae45537cfda58fe9252ed36"
+    },
+    "study/46s/row/776d974f6aa21cb92a56@0bdebbe85d156dd08e9b9aa96dedd1fc0934aa5bdeb66ada4f5cd9de3a1a64cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Not indicated for moderate to heavy",
+      "sha256": "8d81afcec4ee931360e36c61e3552b48c7a9230f911cb7de1238effbf532573b"
+    },
+    "study/46s/row/776d974f6aa21cb92a56@f0764bcea5e99bc95654f8233cbc1df5585b8a3e25eeb0880f78536decaa65af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+    },
+    "study/46s/row/d333efc4195bc8b82cab@0f3127640172fef3f5f754ed4f3351d31ad62626051f2bdff8afd69d47c4268a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Moist wound healing allows wounds to",
+      "sha256": "02b2b175747b541b1678f1a0fcd06d37e31dfebc2b2259c98e9e54bec3822dba"
+    },
+    "study/46s/row/3f441988141aefbcd74f@a7ede0e82d4a16f44789f9c3b27393dfe3c40fba6ecebc7c74e4317dcf1f5dcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "When the PI is the source",
+      "sha256": "9e88bf707c3f993c75288d81d8121b79e42353c8878bb3e467ed753cd659d1b6"
+    },
+    "study/46s/row/f2272a5bf877cb19829c@24d305dff57b963fcbfb5df3d80212e4f329ea194edaf9368ef8263a130ae787": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
+      "firstSix": "If indirect calorimetry is unavailable use",
+      "sha256": "1f134dde2147e1a9ccee54acc4854c10eb6918880cbd86ade527732eecee9158"
+    },
+    "study/46s/row/a4d40d54c08bcc15f3cc@03cc46684c0b9dd0fa537aa5814c84a6651109832dbb6a2166616a7e6275eb73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Osteomyelitis has been reported in 32",
+      "sha256": "01f8146822138525c6cef8a215f81552370a7ffd9159b446388936644be173ff"
+    },
+    "study/46s/row/f2272a5bf877cb19829c@5b0b943462043ab2607a886a4d572f4d2d797d96456b11225ce40e536fbe8471": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+    },
+    "study/46s/row/5d6b0840e998cb258ceb@227032e279b7bd8577737dfa111b53d1784d2e032949b71c873319c3fd1f223b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "When possible individuals who are able",
+      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
+    },
+    "study/46s/row/bc2cb1e06ff9d944b8bf@14e4c08c7f434a9e1e5255b59317746157c043fcd031c4279c68527493846141": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Use of prophylactic silicone foam dressings",
+      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+    },
+    "study/46s/row/5d6b0840e998cb258ceb@a1bd32276311bc93f73380699de10bc47612b3e3fc3cbb68628d3aad2091c239": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Individuals at risk for PI development",
+      "sha256": "1518459322a25e759241a37d6e0defba58a935ed721e7d911c7f84e14f425cdb"
+    },
+    "study/46s/sentence/b175f6674136e25b6fe3@b175f6674136e25b6fe336c858a4c31b8da8bb6d493b80dba4d19239eaca44a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Early Presentation PIs are labeled using",
+      "sha256": "ef03af61caef03d97dd8888cc8ca6184e3a96fe3b7e2ed0d4a9814983f8100b9"
+    },
+    "study/46s/sentence/ddb6766defcbd92881dc@ddb6766defcbd92881dc34bddf800119a496da31b7346d95d845e63251ab3f3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Stage 4 Full-thickness skin and tissue",
+      "sha256": "309ba40a928ea72117099f14a06da7559d7811638223114f43e99fe5307fbd6c"
+    },
+    "study/46s/row/808b54292d741c873aca@bcc700be3583ff91c0e50eb53eb347a92c0630a3f1eb72480702497f32d12c8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Scar tissue has a tensile strength",
+      "sha256": "7691774cb86c3cd10763abded25c7a239285dce4b5c5f20bd5d6d39927f7c5d3"
+    },
+    "study/46s/sentence/fa31a6ff67a8b2864028@fa31a6ff67a8b2864028a08b5ffc1a1fed15fd7c55ad9b1c09b9f2ad50e78782": {
+      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+      "locator": "section: 3E: Norton Scale",
+      "firstSix": "Physical condition Mental condition Activity Mobility",
+      "sha256": "90d1566d4b41f59ecc0bb82e6d1fc83082f5a00250835855a22c0db69592b76f"
+    },
+    "study/46s/row/41b9e4c9a7d093cd9737@9348c2c0191fae9e66f536da973233d6fd35bfa0f4c094ad29c3bcaf7da5f3e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Position the patient at a 30-degree",
+      "sha256": "bf6549cf8a1e83537047e794c0ffd492a2246985d874be5a7b0b475777fff773"
+    },
+    "study/46s/sentence/5f17d935f06c473cbe8a@5f17d935f06c473cbe8a4f28e2444f2094553ca32baa1284239f57b49c8b9af1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Stable eschar ie dry adherent intact",
+      "sha256": "c1e70b2acb6edb2d9398931202fb3139d93d332ce83c4659f407ec452c1f6635"
+    },
+    "study/46s/sentence/eb4e1ade3e484cf11129@eb4e1ade3e484cf11129ab25f1c022f7f46c87cbd146110f580d4201b9434190": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "However as wounds heal they appear",
+      "sha256": "627f0b8f84c19b14eb3e31f3a658bae5309ed21b1d69e15f9a4c4cbee41d34b7"
+    },
+    "study/46s/sentence/d78f011e58321af03900@d78f011e58321af03900db39ed637c1d21af0eb507f6ae4ec8c9fa0a9ba9a4ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "However providing tube feeding to persons",
+      "sha256": "790b9cec02b8d6c8cc3f470ecb8e24854637a0a14c488949115de4ef45fc9267"
+    },
+    "study/46s/row/41b9e4c9a7d093cd9737@72af0876cfc99eca2535807351683b98862e5eaf73622357a1fce5b13fc2b8ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "The recommended time interval for full",
+      "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a"
+    },
+    "study/46s/row/94848076ac51360b61a3@049aa95f0eb49ce1807a15cd87713820b511278672be89ddf7dc68df8eb01abf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Improvement rates for stage 3 and",
+      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
+    },
+    "study/51s/row/db18f219e8bf88b61a49@700cf84c28d94e5dae0b3b0ce8856231449fd184c20d91510d9f2a99d9db5a3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "The absolute risk of AFFs in",
+      "sha256": "9e84f30720a0a83dfe0f33bdd256deee5f74fed19e86d4724f3347327996ad77"
+    },
+    "study/51s/row/fdc831afc88ba3218892@05168c16ad7ba2c9eaf540c713cb03e664245c0b7f9f3bea87a9e7e23bf2ef0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Overall a professional dental checkup should",
+      "sha256": "ab2d1ef088ca97c652693071b31857eeb179d927040b80464bbe73c0862051c4"
+    },
+    "study/51s/sentence/99dd6bad172497c42a11@99dd6bad172497c42a11ae7f74dd5ac57b45b6a801b35f8d7122ec366c2566cc": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "BISPHOSPHONATES ג",
+      "sha256": "1894c2dc3e439932eb4ee941b9d56a3e327cee72f0047fa6d61bd539441bf0a7"
+    },
+    "study/51s/sentence/3fe043a64040320b985c@3fe043a64040320b985c694598c3d6e846518b411daec53b30712e457aeff499": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "These laboratory tests should be considered",
+      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516"
+    },
+    "study/51s/sentence/069b1673dc10e5a61940@069b1673dc10e5a61940a3ef6a08339886b1bba864f1019ccd66d33685094e9c": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Calcitonin reduces vertebral fracture occurrence by",
+      "sha256": "06ef68687f51e7f99b2decd7f309ccab18d6d4ce7770b95f0fc60d9e8e9fe7bc"
+    },
+    "study/51s/row/351d81137806ed029865@5a6d368525779244fa69a523babfd2a417e973f10a01ae412be6da557a7e050f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 770",
+      "firstSix": "the same as the risk of",
+      "sha256": "136466f0857ff0b64043f6d8aa7cc45e0ed459e87157045b1a0a0b191ece3767"
+    },
+    "study/51s/row/033b97453ec256f57d4a@30b5e58f2352be11c56107e73fd76f8fb48b3c2cb410f7972fcc75d07061b1c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "study/51s/row/0bbad02a922bcde0f6ab@754b46bb5bd2aee7fb331d771dab170308a63b5e7bffd48811df3891b5280e3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "for all-cause mortality with fewer deaths",
+      "sha256": "19a3fd54b025f52df7d627c724d0d570512c2add36bbcacf85bfd2fa7122baaa"
+    },
+    "study/51s/sentence/d9839a6a76e6da9dd9a3@d9839a6a76e6da9dd9a31555f5906098b8e6a17cedd19aa941e38bf054d66660": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "ATYPICAL FEMORAL FRACTURE ד",
+      "sha256": "c2b3d2c82dec46046d95f88019b2d3e4e365fcbfee4e6c4ec301b75a00e8c68f"
+    },
+    "study/51s/sentence/1d62f58735cff5a48a92@1d62f58735cff5a48a923ff23d14f9cb83d0d39328ea85966d12e0294516e963": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מה מהאפשרויות הבאות היא הניהול המתאים",
+      "sha256": "d8a2f3fb42861e54ff21890b06009553338546d8cb4eeaa35865a060d06f6cd1"
+    },
+    "study/51s/row/51001cc725054d71d799@7a49ae3bc5a481ecb53f59654c3d240875187bb196ddfcb82a0d68a1010508ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Romosozumab was compared with alendronate in",
+      "sha256": "072e0a625fd443785f73d2401f58ea4ce125ad39c56bd076ad040ffb40bbd1f1"
+    },
+    "study/51s/row/a2eafcaf2d154ccf1c51@0bb13a38c3806080e35c17bc8683792cce274b083d921b53d61747894b7d95e4": {
+      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Alendronate 70 mg Oral Weekly CrCl",
+      "sha256": "0aec37822d76abfcd6acb4eff158fc3e56ba871548f275e195ca0ba964ea33c2"
+    },
+    "study/51s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/51s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+      "source": "subspecialty/2021_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2021",
+      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
+    },
+    "study/51s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/51s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/51s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/51s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/51s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+      "source": "subspecialty/2025_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2025",
+      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
+    },
+    "study/51s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
+    "study/51s/sentence/7472c043f301e37fa52a~3@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
+    "study/51s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
+    "study/51s/row/0b49aff07fcaa7144741@634b8e3dee3b685254125a5fa067aac1e34286e17d941f7d752babcca2fc7e94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Individuals with levels 30 nmol/L should",
+      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
+    },
+    "study/51s/row/fdc831afc88ba3218892@ee964be5289aecc1d46007b4b9aea79082e70e1710c5cc69434d4462cf3301b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Although bisphosphonate therapy in frequent and",
+      "sha256": "3c32351875185b929fc0719891cd9248e14b44fdd2f8d85d0adacc72b8df47aa"
+    },
+    "study/51s/row/351d81137806ed029865@985014d88b44115c4ec60d6172e67d7d3098492b53352ab81c9e76d541ab879e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The 10-year probability of a fracture",
+      "sha256": "d9b4ed59082f17370c611d0f7a5ec6b9d2b33a5ae35366422ed86d8784521782"
+    },
+    "study/51s/row/db18f219e8bf88b61a49@d658a7658cd68558d79c47849e17a1d223beaf1a9e58414dd1545a9ad18e4c05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "tebral fractures by 25 over 3",
+      "sha256": "71e78aa6050722dec60b1b9e3ee8e2bf6b8195eb9150bd12ff1c1771bb518ea6"
+    },
+    "study/51s/row/0b49aff07fcaa7144741@94a7547d48989efa5059c5c7cfeebe82eb072daa72a7885a3e4c0d934e76e13d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "To add to the controversy surrounding",
+      "sha256": "94da5b074eef379356359e2787c537697f7ad31af209f21ed274a64c509650d4"
+    },
+    "study/51s/row/a2eafcaf2d154ccf1c51@c2c8be683932947499e54690db045d47115651ebd66c3135565a0776c6bb55b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
+    },
+    "study/51s/row/8ff1eef6dbe02cdd0d89@2bda00cae894203fceaf8de7e3a89e520291ce5286bb02adaa0a072c042ce7a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "A drug holiday may be considered",
+      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
+    },
+    "study/51s/row/b19cca6583f9b27fbbbe@42362e81ec04a363f123f195ed4b7df7ad3c52fb0c45845b6cdac9081933dd4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
+    },
+    "study/51s/row/4401275abbfb6c98660d@d52c6d61c268b043ecb09b15b2190b8575f99d83cee65750e0db2890ee25b30f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Bone loss typically occurs in the",
+      "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
+    },
+    "study/51s/sentence/90c8b0ae0cdfd814ec74@90c8b0ae0cdfd814ec74bb3ff081935a465de978cf1cdbd53abfac05405fe34b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Fractures that are likely related to",
+      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529"
+    },
+    "study/51s/row/d1b4827740ac73a7f5d9@c89c2e2996490f29fe90519493215b019e80899c68caf6fb05e1d3d38fc35e17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
+      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
+    },
+    "study/51s/row/ca9c75ee53a40b829ab8@15d510cc210f4b6e8b4691737ddf89d99f6920070b429f9c24579fc7a20b2d71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "resorption 60 mg 6-monthly subcutaneous injection",
+      "sha256": "fcc25721bf8eacb8bf3e7ec80c6ffb0f0c9d5eea5f91d2b27b4f4a2515209316"
+    },
+    "study/51s/row/51001cc725054d71d799@3023a22cfd9d072b96953c3840fe50172a6e314dccf0d6ee34f06877b4c48c0b": {
+      "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "EVENITY should not be initiated in",
+      "sha256": "46ff995ac0220822cb23bd39ebf81f3279a956ad54798fb2bc0ae443f141dde8"
+    },
+    "study/51s/row/033b97453ec256f57d4a@49dbadcb0ea390f354ab27af3d916563a9a89f893073bfaff52d76ab18df8562": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+    },
+    "study/51s/row/b07bfd0912f546fa8cf0@5c0ec52f8a9a813d658a22c8e2c30c2f75f766503c6bcb48149b28e2a35a1338": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Indications for teriparatide include a T-score",
+      "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb"
+    },
+    "study/51s/row/8ff1eef6dbe02cdd0d89@3baeb211352363f01529394bfd9e67c20cca62f89f72c9002f5af874537a3071": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "In high-risk patients careful consideration for",
+      "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e"
+    },
+    "study/51s/sentence/97a3485d02933875728a@97a3485d02933875728a214bcdceeb8be61bdec5c9f3b481adf5774d2c6e7350": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Men are more likely to have",
+      "sha256": "3f57c78148844517785e7dfdf8d804764aa423f46c48a07255bf5a3fd0a1ccd9"
+    },
+    "study/51s/row/3c1995536ac729cbe30a@659ea35a6fa934f2cf2b084e8ed6cd8491193aa2b3236d998baa36506952f797": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
+    },
+    "study/51s/row/033b97453ec256f57d4a@a8bcfab51dd019b304c56a568a4e887bd7503072029bb4600ebfc1c0b60faa5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Give hydrocortisone 100 mg IM",
+      "sha256": "01d30f36ea77102662a149e28673b40b7870a5bdf930e674dd7f464ad29cb4e1"
+    },
+    "study/51s/row/b07bfd0912f546fa8cf0@8a0d395324192f540e03c7dace779e75ca119ab42450185bc7f0c74b68c7493b": {
+      "source": "guidelines/Israel-2025-Terrosa-teriparatide-physician-leaflet-Rishum01_21_34206325.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2.3 Recommended Treatment Duration Use of",
+      "sha256": "b449468d3063c892c9a94e756d787dafd3e76c112c737bf9c15127cd0e53e369"
+    },
+    "study/51s/row/a2eafcaf2d154ccf1c51@c0634cada5160a3214b8331317e1f7c3153faf4de9c0d5b9f15c7a7147b7c55d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
+    },
+    "study/51s/row/3c1995536ac729cbe30a@32ee2ffd1c735fa3edf30ed03963e400ba325b798973ec6e68bcc898005440ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Approved for use in patients on",
+      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0"
+    },
+    "study/51s/sentence/6d20b148947eb8afd83c@6d20b148947eb8afd83c2502a076f0c9c74acdbaceed6d6f681abcbb5d25d4de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "Therefore limited life expectancy in older",
+      "sha256": "1ed5142ae54252f61077c84df29ba75922d336d49c99f58b25d7c256183f71dd"
+    },
+    "study/51s/row/bf0ce6c2703c7299aec7@f8270b4df852f93195fbebcefec303613b8f64389025663f4248e6adaef2595d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Men are more likely to have",
+      "sha256": "3f57c78148844517785e7dfdf8d804764aa423f46c48a07255bf5a3fd0a1ccd9"
+    },
+    "study/51s/sentence/ab0600f97d16d2cf99b5@ab0600f97d16d2cf99b57db6f2bad9f539f5f212229a9f43f4d58fc1025fbd17": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Denosumab ג",
+      "sha256": "9dcaf63d96b648b66cd41f5999dbda4754447548e4fb15176aa17194c3056827"
+    },
+    "study/51s/row/033b97453ec256f57d4a@3fecfdae0ec7308a89271d826ee5fb5bcdc985e1f3fd7698b4e6c52f30adcf9c": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Moderate and major stress If the",
+      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
+    },
+    "study/51s/sentence/749a78f92b71e30d1172@749a78f92b71e30d1172bbb21043b4dc38613989fa1a70dc7e8f41f411af60b2": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Supplemental vitamin D should be administered",
+      "sha256": "b4223a79f6ef7c3f653346abc5f2f6c489cfe4978ed7988ef3dea91b61dcd135"
+    },
+    "study/51s/sentence/55cce1bc15d3cf390fe6@55cce1bc15d3cf390fe64871e70a3b682cf09d4997c73c3e547a6b056774a6a6": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Low bone mass osteopenia T-score between",
+      "sha256": "1fa8f287c72f9b626c58c22adac51795dbe545d36a6610e6fa776f5ea8bea341"
+    },
+    "study/51s/row/8ff1eef6dbe02cdd0d89@0484941db74e5a16ca26d33e3c13f260723dd5123e1dd41343c9939acb3ff114": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Reassess patient and BMD status for",
+      "sha256": "93f272d229adc701fa505e7583c3fead5687a22d561bf27c76f3cdf3a5b1508e"
+    },
+    "study/51s/row/4401275abbfb6c98660d@bc7fd025d5b2de30d2bd0c75e466df16cba9722671e8ff89dd3bdf949e8c5336": {
+      "source": "guidelines/PubMed-37884467-ACR-2022-glucocorticoid-induced-osteoporosis-guideline-abstract.txt",
+      "locator": "section: OBJECTIVE",
+      "firstSix": "The objective is to update recommendations",
+      "sha256": "25089e12024541ef4bd6da40c40d919e04db5534f725b33a93176fcc3aa1b1e8"
+    },
+    "study/51s/row/b7050efec6ee69271b3d@e29bef7246d35e872bda58b14807abeaa4be2d0cd39e0546dfe6159ae3cf4ff7": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "In persons with fractures of the",
+      "sha256": "f645a1db6c6b8d1e7660161ba9d731ca6fc26dc4044433b8c03fda70b13a217c"
+    },
+    "study/51s/sentence/228f365f9bc3ae38acbf@228f365f9bc3ae38acbf7b1da829fea1b642de1d9dc25466c1faf2490ceb83c8": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "In persons with fractures of the",
+      "sha256": "f645a1db6c6b8d1e7660161ba9d731ca6fc26dc4044433b8c03fda70b13a217c"
+    },
+    "study/51s/row/fdc831afc88ba3218892@1a49d3737ad0d0426a27bb963d10c7a10ce6c888a54309be3af92615e9c32df0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "The risk of ONJ in patients",
+      "sha256": "aebbea5d3c2a3fa5eb4318e7eb4267e0784ef6b2fcf782352200d89632c09df6"
+    },
+    "study/51s/sentence/a0df557b04db6d4170d4@a0df557b04db6d4170d4633b0000fc1ea71605d318e60f5ff81335aa46ce55f4": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "בתקופה של מחלת חום יש ליטול",
+      "sha256": "f97d81d46ecb48cf912a8be27d34970373004a590615cf0a86b4a5be0cde41d0"
+    },
+    "study/51s/sentence/a12056764bfc4aa5265c@a12056764bfc4aa5265cb39f48c5b6f2696abd9bcf7d7a850318db0bf763870e": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "א אוסטאונקרוזיס של הלסת ב אי",
+      "sha256": "ddfbbf876d3844e3bc420b190eaa592f2cc7219b2efe83d49be3497f4b4f0190"
+    },
+    "study/51s/row/fdc831afc88ba3218892@6ca90a91477ead8c583528a2d10df82a1d823109b8d6d52219ea48326bdcab28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "ONJ is defined as the presence",
+      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b"
+    },
+    "study/51s/row/b19cca6583f9b27fbbbe@5f14679e06d11f73dd3478bf4a729843c3e0e87391dfd1143fd651ff096355d8": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Fracture of proximal humerus pelvis or",
+      "sha256": "6abc814456b2ff4bc56b4c99e2b6f8db7ba4451374a9340b8afb772fd3a99550"
+    },
+    "study/51s/row/b19cca6583f9b27fbbbe@bcc7fc0f11143571404d93f93c338bcd7696b346896ba51a6a5c92400094ca14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
+    },
+    "study/51s/row/b19cca6583f9b27fbbbe@5c4e433c5c5bd27e5e0fcad5029f2050159e63f54fb4a7f8e5ffd9afa1ebb4f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "Greater than 50 of all hip",
+      "sha256": "3ac1cd4a831d1e313d6a4a3e67d8841438213d27b795c5c6886b39593b87bda8"
+    },
+    "study/51s/sentence/f0f3623a6be36a935329@f0f3623a6be36a935329957b1c312e24ce5aeac221c01abc082645bd337fe305": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Progressive resistance strength training of the",
+      "sha256": "091fb43397d0d6e9484770d9972daea21a483f423020b085e8fcf340dbe6c8d7"
+    },
+    "study/51s/row/a43a15c06139b3ac82f7@03e4dc5bcabcce2aa23f435011e2d8e3c3b3c23ca11429c3b87bf262a6eab588": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Many of the osteoclast-specific markers can",
+      "sha256": "e81d59224025aa21395d4487139baf22da47b9f65b3a92b72888772490105aa3"
+    },
+    "study/51s/row/3c1995536ac729cbe30a@c876c89f317eebca1388591799244ca8acb34a96d26293ba4e57ddd715039496": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "Risedronate Risedronate has reduced the cumulative",
+      "sha256": "d081fdd54060a8b188bb53fac826abd6815a8b4541943425f7034d943246ab1b"
+    },
+    "study/51s/row/351d81137806ed029865@5f37e93e1d5b3472a3b1f7467c627357e59141f2156e4b64f678be8fa9da06ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "The overall risk of repeat fracture",
+      "sha256": "6afa5e5d0bb515a58200c1d8b72f9a292b9645cab37aa61499541e12adbbd9e0"
+    },
+    "study/51s/row/51001cc725054d71d799@0e924b2de72f2895298584a85292bfb4bbeebed51e0f58f99c850e6b2c062b7b": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Drug administration Romosozumab 210 mg is",
+      "sha256": "25692ee877b0c6431fde4e94202b6b6fd00eedce4472d7619e4a081dd97fff5f"
+    },
+    "study/51s/row/a43a15c06139b3ac82f7@6655bf81df55fe29cf5554205d18d5d17315d0f5848f98752e34f1ab5983ddee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Assessment of BMD should be considered",
+      "sha256": "978f5de95a4819cf42af45851dc7624bab681371d435cdf53fcdd2d8b7c7aa08"
+    },
+    "study/51s/sentence/df66328e85951bb57230@df66328e85951bb572303b58338b8e3f128f037affe37aac8387358c1bd42d14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Alternatively severely vitamin D deficient patients",
+      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
+    },
+    "study/51s/row/b19cca6583f9b27fbbbe@b955d46614be67669bfd2c046e6c4de22233e2a21092da4bf751dbef00f32b05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
+    },
+    "study/51s/sentence/e8d43c8cedfceab92e3f@e8d43c8cedfceab92e3f762c396e93ebc73a7bdcdff878df6ebb7e88e76cec03": {
+      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Alendronate 70 mg Oral Weekly CrCl",
+      "sha256": "0aec37822d76abfcd6acb4eff158fc3e56ba871548f275e195ca0ba964ea33c2"
+    },
+    "study/51s/row/ca9c75ee53a40b829ab8@241a8afeaa35b182a587ef7d6fed5496208c5c1727e3109ad97ee6867f32fc7b": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "After discontinuing treatment with denosumab it",
+      "sha256": "d69760e9c3787f99a43972b5af9887be15dcac8a8f8dd586ccf185b02fa69ae0"
+    },
+    "study/51s/row/0b49aff07fcaa7144741@c6fc0422aa4958f1f3ea9cb2c48b3ca933da22101b47c6cf670aee6ba0e5284e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 767",
+      "firstSix": "Patients with serum levels between 35",
+      "sha256": "93569920910b4be20cdff3901c1fd040570cbb8cc54633b7437d8c3351ee771e"
+    },
+    "study/51s/sentence/10a0af952b14e5cec403@10a0af952b14e5cec40373c7691c33023b49826bd6f6d579e71c7a002d50b633": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Due to concerns regarding osteosarcoma in",
+      "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
+    },
+    "study/51s/row/b07bfd0912f546fa8cf0@d0b69026156a61fe2dad7811f73293aa2aaee04f5fe7ecba6ecc82566ca3f460": {
+      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Teriparatide 20 mcg SubQ Daily 2",
+      "sha256": "0887bc8e4fa6875422692df72f8d3dd3bc7513c1d2ddfebfcb14ce8512595936"
+    },
+    "study/51s/sentence/15ab773753495519dc43@15ab773753495519dc430a93b157b1202d8dd3e8845d7e3c179bf07cea37864f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/ca9c75ee53a40b829ab8@8ef411d8dbcdeb6bae5a8d1010c1932111d3159a4358cfcfe3c1880617007cef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The antifracture effect declines to pretreatment",
+      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
+    },
+    "study/51s/row/b07bfd0912f546fa8cf0@e55d42d83c37542d9d3bec106c6f5ea2c44c7f442acd0fc8f27c6650876b1aae": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Antiresorptive drug treatment 2",
+      "sha256": "7a240b3a570ac991b2609516dfe94285018b9287d3a088c474e8eb4e2c4bcb86"
+    },
+    "study/51s/row/db18f219e8bf88b61a49@e39194ab6073cdbd414f9dd3295374d2691292fadc914e966cde506729852e72": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Bilateral femoral X-rays should be ordered",
+      "sha256": "18f1c157477ee3108633e940eafbeeac1d9d92d34f2cb55f74e5a861f1a49577"
+    },
+    "study/51s/sentence/005e437793a12a3b0470@005e437793a12a3b0470139b1cc790900f2eb16896cab23917ac95f8086c44f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "In contrast aerobic exercises and low",
+      "sha256": "23bb5e9062759bb254d12d4381aadfaa621e56fe8d2fd005ff317763bd13b249"
+    },
+    "study/51s/sentence/889db23b0a18a34fbdb2@889db23b0a18a34fbdb26535099476df79d8e3dfd1659ba32d9517ad1c936774": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "At present studies suggest that teriparatide",
+      "sha256": "668f312ba4b5d41b7b4f6a4bd3f81a15f65c4ca0bb61421e5ceb34dd8bfa22ee"
+    },
+    "study/51s/sentence/dfa90d625ab7d9b625c8@dfa90d625ab7d9b625c8e607af27e70fddf971f9b8dc4de0c8111846d80b55df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "Therefore in older patients particularly those",
+      "sha256": "0385cef5b2aee3670c863c12700d0f4e379f96aabd0042b385000465ef65ea02"
+    },
+    "study/51s/sentence/b78436f3e4074d745ea6@b78436f3e4074d745ea687266bca534a47c9d3dc8ec9d3f4ea6f0200f0bec13b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "In defining BMD criteria for osteoporosis",
+      "sha256": "b2ea49a997e86bd2495b57ee02ea1dcf05b3628bc767a2547f33ee4b61ef6554"
+    },
+    "study/51s/row/a43a15c06139b3ac82f7@05bf9cd4d80184a0edbbd5633c78057e8ddf4a23af9496d65c129bb855adfe14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "However usually 2 years between tests",
+      "sha256": "33d3834fc4525abbcd99a9f61784c6d5c062d70953bbd85fffb7c8e89fcbdde4"
+    },
+    "study/51s/row/ca9c75ee53a40b829ab8@1370c51f6768188d6d08855274c242def7daece01fd17fe55f95c4629f1f827b": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "New vertebral fractures occurred as early",
+      "sha256": "29075e0d145cc9dc1c45a4864439954ea277a15ac5f8bfc82648044d798b378b"
+    },
+    "study/51s/row/0bbad02a922bcde0f6ab@3593c84cb536128241c5c761130e95fdbec7cf77c23937bb6a716fa4eb75658c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "Zoledronic acid In postmenopausal women mean",
+      "sha256": "d6711a385b34a1c758c88f7ca547fb1dbe481c9e60e82dc71cb595d2a494832a"
+    },
+    "study/51s/row/d1b4827740ac73a7f5d9@c38c2e0b0c67f47f1f13ab543e2dc78462a4d0f7129997aaa371a8ea55d2eaec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "All should be treated with a",
+      "sha256": "4ab2401322023dde4cae7e7763837947745e0eb71e79122a3000013fb5879a1d"
+    },
+    "study/51s/row/0b49aff07fcaa7144741@0492229871ac93bac1a89ae5e7fd9d14a49967525abfc15189b3cb396c9d6b31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 767",
+      "firstSix": "Serum levels of 25 OH vitamin",
+      "sha256": "327d827b4001b173c0a4f2d48256c7c5e7cd6677e6d099a792ccbdc4319428c6"
+    },
+    "study/51s/row/bf0ce6c2703c7299aec7@39ae3e3606709037151bf40dd9c058389bf52e3135de5ca54e5ce326501e8114": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "These laboratory tests should be considered",
+      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516"
+    },
+    "study/51s/row/b7050efec6ee69271b3d@887a0d206af48677ed9d3a5e297cd36134aac9ad8b5409c4db0ef54609d2086c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Fractures that are likely related to",
+      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529"
+    },
+    "study/51s/row/0bbad02a922bcde0f6ab@23bcd7708b5a0fe7fc83af36198ad3ffa2f8f4098effc7bbd791402d9dcfeaa5": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.4 Osteoporosis in Men The recommended",
+      "sha256": "113f507ec1aa2f1f49764e6d1e874382a8eaca43aff1d49b77aa422393545c5b"
+    },
+    "study/55s/sentence/6f2744f50644b137f6b5@6f2744f50644b137f6b5b9dc32dee10700692ff2c8921f0aaea4fcc0c0120205": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-3 FACTORS THAT MAY INFLUENCE",
+      "sha256": "11c4f7a013c766d8bd31746ca8935aeefcbf7e9a8eadc4f1eac848d64ab12271"
+    },
+    "study/55s/row/6053cc3d0367656b5c23@4b5656b2c23e1350bb36d3be52053ef91a65811e396d373446051c85392138a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "study/55s/sentence/e1e9dbb8c821f644bc70@e1e9dbb8c821f644bc70d336ccb3fac3bd9496e0ee44a3c819f458f138b32364": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "ירידה סנסורית איפסילטרלית בAphasia אם האירוע",
+      "sha256": "3087cc9f73d76f95016f0dc8f47da7e7b524881d0aaf4bc13f4ee42959461861"
+    },
+    "study/55s/sentence/7337da254442789c9264@7337da254442789c9264a8a7f1a613d0dd428c07ffe59a2770f54d33a1ec10ea": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הטיפול כולל מתלה תומך למניעת תת",
+      "sha256": "c2704255e7c00c24e981a4d99668607aadc8e22cb84697db7afc9882af620451"
+    },
+    "study/55s/sentence/3d1c4585c24d2b831d00@3d1c4585c24d2b831d0030498ccf005d274360f439ed06cc0faee45c8466b0c1": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "קוצר נשימה עם חוסר יכולת להשלים",
+      "sha256": "1c5b7b78dec613f26f93f03692e0139ca25e0621cfcd9ade2ab2e5a073e70029"
+    },
+    "study/55s/row/679d64c8fb41b975ba8a@b7646e2f19ad1a8bdb992e8c1344c305d87666795cbe458653392f46f8640999": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Raised toilet seats are also recommended",
+      "sha256": "df1162e3f214ef70f7c79a763f521213e4d9cf8925c7ded248ad9d5488cfa0d1"
+    },
+    "study/55s/sentence/9682c4d6d4c99644dedb@9682c4d6d4c99644dedb8d356b25fcb15411456cb7f24b3099ee9617446a3c6c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Hier et al 1983 found that",
+      "sha256": "a3507bd38b75a94aa1575f71704652868b29d4ae20ea961e9214af674b0dd9de"
+    },
+    "study/55s/sentence/83038005ad1470d96743@83038005ad1470d96743abd4cbb3e4a9fc283c5447d292af22fe7a9ddbcaaaf1": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "PONTINE INFARCTION ד",
+      "sha256": "575e68c767659d5a7c3ce7860658069c8f3fcc87b25c3c2a8101a9a088f3c021"
+    },
+    "study/55s/sentence/acfeeb6b0f441d843fe2@acfeeb6b0f441d843fe2eabb65bc46c909639afed88c43ffb7ad1eb61b10ef8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1"
+    },
+    "study/55s/sentence/16ec15101a42a9181622@16ec15101a42a91816229c0b838a82cd367a631331a4d3912e0f132aeb6e351c": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "ישיבה רגל על רגל ד",
+      "sha256": "790e0e8ba6dcc7124edbe4e4f88e2858f0ab5337c729ff8e2c0b81f8bcf0281f"
+    },
+    "study/55s/row/679d64c8fb41b975ba8a@ad33965bdf66d015449d3b14a3c33115e297c4d6e7eb71f3204c1d7c23fce0e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "For example in the early stages",
+      "sha256": "225d7c518a5be5efc2bb885e1a725d95786e1a785f18abb7dfbd472ec444b925"
+    },
+    "study/55s/sentence/26c3815835487a93903a@26c3815835487a93903aea0cb1aa262e6d359614e14f74aea15a19c7c14a52bf": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "בירידה במדרגות יש לרדת קודם עם",
+      "sha256": "da115d8311494a0fca9046366dfd4a07363c2699b7ec4d127eee1dca068c5afa"
+    },
+    "study/55s/sentence/dac3d7cdde0a9eab43fe@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/55s/sentence/dac3d7cdde0a9eab43fe~2@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/55s/sentence/209c1bb5195b4d068b5f~2@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
+      "source": "subspecialty/2025_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2025",
+      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
+    },
+    "study/55s/sentence/209c1bb5195b4d068b5f@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
+      "source": "subspecialty/2025_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2025",
+      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
+    },
+    "study/55s/sentence/66d0e22285114d68feda@66d0e22285114d68feda40ef7cdceb2440592929276064614780737aa093f90e": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
+    "study/55s/sentence/df83dfc1d7bbc2da0811@df83dfc1d7bbc2da081166efb23ff7dd7dec548ee2882ec53633ff931b2efc9b": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "מתבטא בפגיעה ברגל יותר מאשר פגיעה",
+      "sha256": "d7b802db7f91c97e7be79227468aa14b64ec51b09c07b5501cb648ae997d43ec"
+    },
+    "study/55s/row/8943c16350c6d28234a8@008b0b52cc5113b42dfc0f3b160f9153c00d6b3237e801a6cca0222ae56bd6b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Persons who are beginning an exercise",
+      "sha256": "c8d056f054b6d2461d28cf8f09e99ae87b2aa2cc54e9a388b522675d92117ff5"
+    },
+    "study/55s/sentence/107b78dc5f4ccb5764d1~5@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/55s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/55s/sentence/107b78dc5f4ccb5764d1~3@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/55s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/55s/sentence/107b78dc5f4ccb5764d1~4@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/55s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+      "source": "subspecialty/2021_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2021",
+      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
+    },
+    "study/55s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+      "source": "subspecialty/2021_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2021",
+      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
+    },
+    "study/55s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/55s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/55s/sentence/b063c8309a9403c16f56~3@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/55s/sentence/a1e3bd919fd224564c41~6@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/55s/sentence/a1e3bd919fd224564c41~5@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/55s/sentence/a1e3bd919fd224564c41~3@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/55s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/55s/sentence/a1e3bd919fd224564c41~4@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/55s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/55s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/55s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/55s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+      "source": "subspecialty/2025_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2025",
+      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
+    },
+    "study/55s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
+    "study/55s/sentence/f025d34db4cce2dcc1da@f025d34db4cce2dcc1daaaa2e28f4f2685a477b666ed1323c5e6a398ab0845b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Dysphagia places patients at risk of",
+      "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146"
+    },
+    "study/55s/row/eec7606ba10a4fe34f27@30c23eeb30bfe762f4baa186afcfe8048e5e2a6ff472844b59153636f191f39e": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "JלמטופליםJבשיקוםJנוירולוגיJלפחות25Jימים",
+      "sha256": "24e60b1bd3800594554444e7628252e026bcab49595ad13b5ac24d39730cc4c5"
+    },
+    "study/55s/sentence/64f4437700a3c3c240f7@64f4437700a3c3c240f7b1ae21b7091683c2f2f8b56fbff15911c3876ee8f4bc": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הטיפול כולל מתלה תומך למניעת תת",
+      "sha256": "c2704255e7c00c24e981a4d99668607aadc8e22cb84697db7afc9882af620451"
+    },
+    "study/55s/row/6c035918d719325f9f1d@533eef960517e2da6b625aab1d9f2a0bc65cd271381145b31e6ba3c283ad284b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "and stairs 10 items scored 0/5/10/15",
+      "sha256": "77150d9de3278e18b2bdf29901c77fc79aa9c4b361925467c085eab6e08b031b"
+    },
+    "study/55s/row/c3ad93aa078faed5e42a@24fd90ac8d1f831a6a3f8f3960180adbe07e2a79c6dbe66587e8f82e7c0e4801": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "For the majority of older adults",
+      "sha256": "bf65585a016d6cb259b2f0fb1f37661984f06178fecf022db53935928ea669f8"
+    },
+    "study/55s/row/736fb6bbb91316a802b9@32881925e94aad19a1fd84569fd74d25a9a9ddf16087a6874d513f32bebd245c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In contrast those who were unable",
+      "sha256": "3d1d2c9c9b734532a79b747a8b15b354bc140a7d971d9cb154d4a45f0b0bc86f"
+    },
+    "study/55s/row/116d356f2507ccd16bc4@43b89f545f6736264aa30ee6d86bca1fe91c11dd869127969fd475dbbe69e7a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "Prior to initiation of an exercise",
+      "sha256": "67fdca601e4a30a0fc9bff4ebc9afee0ca66988d4132f12e787240f3741669ec"
+    },
+    "study/55s/row/c3ad93aa078faed5e42a@e6346095a37ba68261f6b6e643972c795f147da486375dfa1851055c4803da4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "Prior to initiating a program to",
+      "sha256": "abb29f7d6b80777c31d43977ffc586764bdc81bc61ef551e2b0b43d224775308"
+    },
+    "study/55s/row/8943c16350c6d28234a8@a04c65763be72dd00dcd2b4edc9ea4feea5f3792d52800e845ed3a6ac2f4abe4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Vital signs and blood glucose levels",
+      "sha256": "1719e9b97756397f88bae378beb6e677021a02c612a9bbf78bc67fea3171cca5"
+    },
+    "study/55s/row/4140797705f133ecc547@99d270d617938af5f2fcf5345124553eb4e93e2f5066737e7d2e5daa4986e784": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "J JההחלטהJלגביJהטיפולJהשיקומי מתןJשיקוםJאוJאיJמתן J תועברJלגורםJהמבטחJ ולמטופלJומשפחתו",
+      "sha256": "c678c6a1c70497e4898e5f9e6c55a597c6a7069b698b0a0cf1398fb0124d348f"
+    },
+    "study/55s/row/116d356f2507ccd16bc4@bfcdb0b436c2133f64af026e9dda56b68c01916b405eafabbee8e52b5d18b690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "Exercise training causes a downregulation of",
+      "sha256": "457e5a4abbe09092665d6af69a50b0052db63d1036a854ec9efbff1d08456463"
+    },
+    "study/55s/row/46fd694a14c85da48935@0ba1a4561127360bf6c88ea519912c5a5d842f093535805204099939bd485e89": {
+      "firstSix": "In 1996 Version 5 of the",
+      "locator": "PDF p. 2",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "study/55s/sentence/15c62ca68338441a9276@15c62ca68338441a9276b111bd0b5529147c11559e9aede80eaee04d645a569a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/55s/row/263671d7695e2660e9d1@e60b4756eaecbd951e7d6230cd5df5aed137b52e8afdb5fddbcfaa701ecd3f68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/55s/row/46fd694a14c85da48935@e483b4c270bfd4f17422787029355cb41d8d9a5c5a1a9040e6d2d4fc7ffb234b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/55s/row/263671d7695e2660e9d1@6c3dc5eba0826a1fa5828b2e3c8cc257108403b551026bdde8bc8830ea6de350": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/55s/sentence/bfb60b77987d310810f2@bfb60b77987d310810f250eb02833e6a279f1d0b92e8a09bb08e20ad1ac9d60b": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Broca's aphasia ג",
+      "sha256": "53fa770c33938a23338a72000b3c3a73a88bd177dfd1bba4b9330f137de4ea9d"
+    },
+    "study/55s/sentence/c49c53a3c1587df28d02@c49c53a3c1587df28d0276ac07b89cce8f475a89edd80341523b7b369ae6e08b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/55s/sentence/55ded79ddc9b2cd1cf39@55ded79ddc9b2cd1cf39c2da6e7d19c7cacc3d5ae7279da125614c95138985e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "One of the most effective treatments",
+      "sha256": "42d0699fee9ae6725407ffde9ab5510507aa3e4c9122a2855a2c7a46021aa977"
+    },
+    "study/55s/sentence/dcc0d852dfe1a1d98b73@dcc0d852dfe1a1d98b73681510914f01abb31192412234b8112ccd7f456cd0cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Exercise therapy is classically performed by",
+      "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+    },
+    "study/55s/sentence/2ace4835ea06d7ba3cee@2ace4835ea06d7ba3ceec8e47dfc4ba2565ff8bed4c20c9a49acdbdfab6875d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "For patients with congestive heart failure",
+      "sha256": "1dd2688119a15957ac947bf9a18a6632da969bbe8a5039691f1b1fbb4100d95e"
+    },
+    "study/55s/sentence/6b39be407fa8772baa74@6b39be407fa8772baa74ba5e762e929803618ea973ccd2166f7c9c8e6b6ae315": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/55s/row/0b72d7db2659c1e5c721@4ad01dfc27de44076e717575adbfafce285a2ec0a9a7fd52c82c1b6fec92124e": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0"
+    },
+    "study/55s/row/747cc98184f62a41d3c9@3976fe9033e8a0d995f365a031c44bc06b14962b39928eaa83dbe728fa9d46d8": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "כלJמעוכבJדריכ הJכאמורJבסעיף J J5.3'J ב שלעיל",
+      "sha256": "d2f77eeb7f3819b12fc5725c4fb21520c9771659c1b214315f6b7e4781187248"
+    },
+    "study/55s/row/6053cc3d0367656b5c23@61e2e0a7d8b125b24ac7d30c988fbc84091b202be56affd29adbf7379539c583": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "Canes should be used in the",
+      "sha256": "5542aaae03bc26885f7f3bda75f7e240ea1fd0bbd2e4ed2ebb6e3b99574abc47"
+    },
+    "study/55s/row/6053cc3d0367656b5c23@d68ab6ae33bcb7868a65844d747ae6411bd67660e69f53fd0b3699575481e105": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "study/55s/row/eec7606ba10a4fe34f27@d8a3f2ddc2eb1bd23acced28e69ee4eb7e19535b1704d25b3184dfc2a56c70b0": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "JלמטופליםJבשיקוםJאורטופדיJלפחות14Jיום",
+      "sha256": "79e0dee16f0e42e45045df9af8fbb96081ae02bf6267dee9de754cbed4ef80b3"
+    },
+    "study/55s/row/46fd694a14c85da48935@29d331449efcfa8952f06a2421b53ff25dc9f719ece428cb451080c490411377": {
+      "firstSix": "5 Supervision or Setup The patient",
+      "locator": "PDF p. 47",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "study/55s/row/46fd694a14c85da48935@7c010049962ff9731c6f7d448710df54e8981e7d0497d7f05d722764dce04df0": {
+      "firstSix": "6 Modified Independence One or more",
+      "locator": "PDF p. 47",
+      "sha256": "627b50a6637157d65d062e77b403bb30e4362d12aa50afeee1ce12a990f2d6f4",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "study/55s/row/c3ad93aa078faed5e42a@5f035e6a0d105015f111ff14c07eb60a452e4a98e52247ba949b79339798d599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Increased muscle mass and strength occur",
+      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd"
+    },
+    "study/55s/sentence/4e242f4704394f6a157d@4e242f4704394f6a157d6c194db2ec93b6d762485022fb95ce8dc812659d6dd1": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "בכ 30 מהחולים הסובלים מדיספגיה יכולות",
+      "sha256": "40262ed7ba388dd8124c74fb15bdb18454184ede2fe1a1c4cb4a8651711a39ea"
+    },
+    "study/55s/sentence/4ef81f47a78b2bd55a63@4ef81f47a78b2bd55a63962401274f75dd038a14a9835f0cf1afb7dc5b5f0b1b": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "חולה הסובל מהמיפרזיס ברגל ימין קוודריפוד",
+      "sha256": "3b9171a7daa2d081d30e3c5f8323a4bdda330d0843cb4464782d48a35d28dd2d"
+    },
+    "study/55s/sentence/ddc8e7744a7ef2265166@ddc8e7744a7ef2265166ed0ef71794e9a51076e78e68803f3a052d57c6de267b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Exercise therapy is classically performed by",
+      "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+    },
+    "study/55s/row/116d356f2507ccd16bc4@49036c14a7638f256a91d87e59f8489719776a87f395d39c9d039b0f0a02902f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "The magnitude of improvement has ranged",
+      "sha256": "8e60f8b1dbe3b6ddbfbd62b430e828116ae32898b5cbb2627068339b065c5042"
+    },
+    "study/55s/row/c5a9e98914e50099cfc0@5134cb99582edc270de4b3d99c664e769c0464e0e8c58b70bc92925c3744f18c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "study/55s/row/5de99be50cf7c2dd26ed@61e656b5569019fc85bfbfe063df1b407c80ed020167b7cfc07b1f235c2f0030": {
+      "firstSix": "Dysphagia places patients at risk of",
+      "locator": "p. 831",
+      "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146",
+      "source": "Hazzard 8e"
+    },
+    "study/55s/sentence/df46760f1a208828884a@df46760f1a208828884a426ce1979afedb3a7123f490dd29ba8c4e7744363179": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הטיפול כולל מתלה תומך למניעת תת",
+      "sha256": "c2704255e7c00c24e981a4d99668607aadc8e22cb84697db7afc9882af620451"
+    },
+    "study/55s/sentence/7c9d2fcec26ca21b263e@7c9d2fcec26ca21b263ed5d87d883bdbfbfe5bfa7175a6cab2f1e64c40861457": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Spasticity in the hemiplegic lower extremity",
+      "sha256": "827fd99ff517d0af0873f486e68ab5518f818b20a67af87461561c89d339b201"
+    },
+    "study/55s/sentence/76ed1a620cb5cc804f1e@76ed1a620cb5cc804f1e8462b7a647246e063af059a69efeea250c128fc8af32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Dysphagia places patients at risk of",
+      "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146"
+    },
+    "study/55s/row/0b72d7db2659c1e5c721@86f815e64c5fe64043405c2ee7bbef7260b3b362f1bae7227a00089ae08e361d": {
+      "source": "guidelines/PMC3537742-Barthel-Collin-stroke-rehabilitation-fulltext.xml",
+      "locator": "section: Measurements",
+      "firstSix": "The total score ranges from 0",
+      "sha256": "6bab0d63a050c3ea596069561cf500d0a6402c4ce6d1235fb4067d09dc4b6dcd"
+    },
+    "study/55s/sentence/a4d509a90e922f2ef118@a4d509a90e922f2ef1187cb8eb6eb50fd25226f5be3399b1e45387aba3531349": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מדדFIM נועד למדוד את מה שהמטופל",
+      "sha256": "ccd44196d4ca2f55b1d05acb6b617788a626d99b1345b60e1064684270b3b718"
+    },
+    "study/55s/sentence/e7a599794dde69a3160d@e7a599794dde69a3160dcb55085058c77d8ce00131e1209ce677cfdc3b251dbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "Canes should be used in the",
+      "sha256": "5542aaae03bc26885f7f3bda75f7e240ea1fd0bbd2e4ed2ebb6e3b99574abc47"
+    },
+    "study/55s/sentence/499b440d495941212bd6@499b440d495941212bd6ff0f1ff1b768f21842443c7898b5008f5ed511a4fd41": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "מוביליזציה מוקדמת ככל הניתן עם דריכה",
+      "sha256": "3fc54938c4bd221fb7c97d38ad8e4f05a37837f34eb13c82eab2a512833649e2"
+    },
+    "study/55s/row/4140797705f133ecc547@5efa2c21b5840994b5f40c5cfec2a6bb2e5052b3d447f3eb103d1d187803280b": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "JנציגJהגורםJהמבטחJלנושאJזהJיהי הJרופאJמומחהJבגריאטריהJאוJבשיקום J אשרJייבחןJ אתJהמלצתJבי חJוייתןJמענהJמיידיJולאJיאוחרJמ",
+      "sha256": "52e1c2db47d504d32e46b7562d06c0235bd76e36a09c90a8cada9f7db593a79f"
+    },
+    "study/55s/sentence/b7e6904dd62b625e87a8@b7e6904dd62b625e87a8ea8b686514ded24f8813378897dac0fce78428d19495": {
+      "source": "Hazzard 8e",
+      "locator": "p. 822",
+      "firstSix": "For example while the physical therapist",
+      "sha256": "92b6fae4ce16d8e81c31ce3a8b6be8092b97b41166864697eb6adfa849f97d4c"
+    },
+    "study/55s/sentence/00967a1b313a7d2a0268@00967a1b313a7d2a02684f9ce803a51815b8a0fc6d2acf378a2e19fb4f67c7a3": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "חוסר שיתוף פעולה בטיפול ב",
+      "sha256": "4bad537d598e0a09815f4a45b6b08af3a24e5f36457795d3c0b1fccb1d0f4e74"
+    },
+    "study/55s/sentence/713344d9714f6d8fbe9d@713344d9714f6d8fbe9dd9223cc132f162842b902dd1db0c975d1bb4f7aa0062": {
+      "source": "Hazzard 8e",
+      "locator": "p. 822",
+      "firstSix": "For example while the physical therapist",
+      "sha256": "92b6fae4ce16d8e81c31ce3a8b6be8092b97b41166864697eb6adfa849f97d4c"
+    },
+    "study/55s/sentence/1568c6022ea5a4acc7ed@1568c6022ea5a4acc7edd50172d8e0c385bf602032f0cb63caa4484a236c8d3f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "53 of 71 www.ebrsr.com Serial Casting",
+      "sha256": "71ff9fad8c404e22536fb78965910908753ca05b7f8e6822a345f7186f81a68e"
+    },
+    "study/55s/row/6c035918d719325f9f1d@1d928f7a0d53d35b3502ba33d53512fae88f2f18ec3e79ed3bf6b5b8d8f1099b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "and stairs 10 items scored 0/5/10/15",
+      "sha256": "77150d9de3278e18b2bdf29901c77fc79aa9c4b361925467c085eab6e08b031b"
+    },
+    "study/55s/row/747cc98184f62a41d3c9@ff639cfef20278fb3e4db4b2a0870693a92b91ee9441821203bfbc4a30b27f50": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde"
+    },
+    "study/55s/sentence/46d81637f5c722c73f74@46d81637f5c722c73f74e2bb455322ec4686d0dfb3a4f391c73c177dde625742": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "קוצר נשימה עם חוסר יכולת להשלים",
+      "sha256": "1c5b7b78dec613f26f93f03692e0139ca25e0621cfcd9ade2ab2e5a073e70029"
+    },
+    "study/55s/sentence/5099fd3d7d37c8544fcf@5099fd3d7d37c8544fcf8fa6cdc554fe040185d34e458a0f5f0b44dda17186bc": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בן84 סובל מדמנציה אושפז במחלקת שיקום",
+      "sha256": "b46145f6c064c2706fbac515ab5d290b190322dd97ecc42be385610e07cb7108"
+    },
+    "study/55s/sentence/eb254d32be353f29b00c@eb254d32be353f29b00c07dcd683d62f5449fb7993809a154be963c3f5671ac9": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Spasticity in the hemiplegic lower extremity",
+      "sha256": "827fd99ff517d0af0873f486e68ab5518f818b20a67af87461561c89d339b201"
+    },
+    "study/55s/row/c5a9e98914e50099cfc0@4308660cea922c85502e2248f9dfe0ad1c8fb2f03ae9880493ba31a15f4c9079": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "study/55s/row/736fb6bbb91316a802b9@79efb7c95b87e7a88f87faa1fa46b0ffa3adbda9c2ff06320e98dffbf5427ee8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Non-ambulant patients who regained sitting balance",
+      "sha256": "32b1c4e58e567384e748d4c9083b39f5e59d199f408d3b5e5f4cce74c4053f4c"
+    },
+    "study/55s/sentence/26a45ea6df3785b5a454@26a45ea6df3785b5a454bb5fbff689804fb2355f4a42da9cae1021222f6a850e": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "בן76 ללא ירידה קוגניטיבית ידועה בשיקום",
+      "sha256": "cf6fa5a0c564148149ed8408ef9ebed9ea8259d8fbadedb85813ff2508d58a1e"
+    },
+    "study/55s/sentence/b03277f83bd1e7e7fd41@b03277f83bd1e7e7fd4139b028601240318d5605f97417640749a0f027eb8b7a": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "במידה וקיים שיתוף פעולה מתאימה לאשפוז",
+      "sha256": "00095e89a15563354bf8c2bee140d3731d6678bbf6e5ca6a70bc12b7f97f5375"
+    },
+    "study/55s/sentence/0307a0ca977d3ccd63d6@0307a0ca977d3ccd63d68c0c8f9d960f38e82cd448d7dd7ff642bbf9015fdb6c": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הערכת יכולת שימוש נכון ב ROLATOR",
+      "sha256": "8af10f6b96f25b2f5788ccba5d9079f3961c77bd97e7eb17ccccfa6a2fa74e42"
+    },
+    "study/55s/row/6053cc3d0367656b5c23@067749f51465ef909f4f7b10f7488a3735514a621ced5d441f2b6335e2ebd6d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "Canes are used to decrease weight",
+      "sha256": "06d751c6dc871a878e5059a772103fc5cd275fb9304f431339fb2aa364697903"
+    },
+    "study/55s/row/c5a9e98914e50099cfc0@a4186a0805f0d2122ebfd82e69ec051653a44d3e6bcd552a6d5b9d3d74911aca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
     }
   },
   "corrections": {
@@ -451970,8 +451976,8 @@
       "change": "1563fa8af95423468eee1fa378d5fc0f23550c684c40d3e188efcb6866e0763b"
     },
     "study/46s": {
-      "issue": "final-2612/t1/46s",
-      "change": "7295628a871fa4d7d007dee9e6a80569dc27250cb6ff7ebee12dc450de7be4ee"
+      "issue": "revision-2612/r2/46s",
+      "change": "bee7e5a5e6e6167ea3c6a6ca9671b12f0a36ab151a7dd13d494f97357338a8e9"
     },
     "study/47s": {
       "issue": "final-2612/t1/47s",
@@ -451979,7 +451985,7 @@
     },
     "study/51s": {
       "issue": "revision-2612/r4/51s",
-      "change": "8acdf66e7f3acc323720f2cf290ace48e952d89ee8a0eba5c855cc63603c340f"
+      "change": "24bd4d1fbc4003acd5adae74b95c303832344153c61fed79518d8c24c9d87d70"
     },
     "study/53s": {
       "issue": "revision-2612/r2/53s",
@@ -451987,7 +451993,7 @@
     },
     "study/55s": {
       "issue": "revision-2612/r1/55s",
-      "change": "d6cca8f287d612895dc66c70c7576ca5d7236dc9014cae2ce6ec668fdef5859b"
+      "change": "efee5c7aad7af4087bbe302d6b9cbd71514f4cf25d3e37a6eeb59c6238102507"
     },
     "study/58s": {
       "issue": "revision-2612/r2/58s",
