@@ -112174,48 +112174,6 @@
       "firstSix": "There was consensus that because frailty",
       "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
     },
-    "study/43s/sentence/0dca7b04083c0ce8e65d@0dca7b04083c0ce8e65d6ffd0b4bb2d33bf314531e2b83b88f05f647bd9e167f": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Medication assessment",
-      "firstSix": "For example the following initiatives have",
-      "sha256": "baf4bd1aa71c839800a8d5c08e1bef9819c62498db1c4f07cdc4b297c95d6857"
-    },
-    "study/43s/sentence/1f49d34b6d0ff3e3a26d@1f49d34b6d0ff3e3a26db040b4a294e12e24432c4e9ed3adfb25b3df8011ad48": {
-      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
-      "locator": "section: 1.3.4",
-      "firstSix": "Although there is insufficient evidence to",
-      "sha256": "29036eba08fb2bd667c88c6af0635487be897f1842311acb3d57d1f5288d83b7"
-    },
-    "study/43s/sentence/3efbdc6c35240380f15b@3efbdc6c35240380f15b06b7bd65d1487da9bb0b266f8e79196fc9906af2c273": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "Resources with simple instructions on how",
-      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
-    },
-    "study/43s/sentence/5fd93e268a0b88d618a0@5fd93e268a0b88d618a06b2140d97bfc06112a0a3b79ee7684caec9e58d98d87": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "A simple easy-to-administer screen is to",
-      "sha256": "e1508e6eff9d94776e38b0be8234c911b6d8c1efc7ba699f1e63852c7033dcf3"
-    },
-    "study/43s/sentence/88520c9e1c8af6aab108@88520c9e1c8af6aab1088d289021db074d118da9ca697e69abc97ce290f23ba5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 641",
-      "firstSix": "Multifactorial Fall Prevention Strategies Multifactorial interventions",
-      "sha256": "3fe215b868dede5b69042ecc50dcd43e351806014f9b326535fcc147d7c23af9"
-    },
-    "study/43s/sentence/a4299460f662bbffb78e@a4299460f662bbffb78ebb76a0409e000ad115e603cdf82f87859407a242aa9a": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "Finally those at high risk include",
-      "sha256": "16f7a22113e6fc3af9840bc97227c76de6ba6b001d77d4f01ec05a0d72e33c37"
-    },
-    "study/43s/sentence/a52b31845f96845c64a6@a52b31845f96845c64a6fa5c982033f493e1897ee48ce15abb27b072cfef4945": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Exercise and physical activity interventions",
-      "firstSix": "Exercise programmes for fall prevention for",
-      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
-    },
     "study/43s/sentence/a62f399264c2e5d303f2@a62f399264c2e5d303f2f508fdbeb230a9ef8980ba9fc1f7c35fb315cab85d1d": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -112233,12 +112191,6 @@
       "locator": "section: MAIN RESULTS",
       "firstSix": "We found no evidence of a",
       "sha256": "ec9b2797fd46912c32a9cc464fa363e70b82fa43ee31c711d74469bb071eb3e2"
-    },
-    "study/43s/sentence/c818c5b1063b4f9f9a65@c818c5b1063b4f9f9a654f31337a06dd3ed1602fa4c670ba825b89e77370ab74": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "For risk stratification we recommend use",
-      "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119"
     },
     "study/44s/sentence/0432cd3004714c300120@0432cd3004714c3001204c190bc39465bf4892028c2d5b0d9ff9c324efc32835": {
       "source": "Hazzard 8e",
@@ -125377,71 +125329,11 @@
       "firstSix": "Single intervention strategies shown to successfully",
       "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
     },
-    "study/43s/sentence/ca7c2945a5f13d3b8d6f@ca7c2945a5f13d3b8d6fb0d3a751f61fd8c7bfee9138816bc90ceb207f236812": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "Prospective studies undertaken in community settings",
-      "sha256": "803ed8e4e1d12000780c55b31667c42ab4ea30348a6117d8104b8b55962afa87"
-    },
-    "study/43s/sentence/4d0bceab2ee889c3dc6b@4d0bceab2ee889c3dc6ba59c4b667ddf5285646d93917a81654f443596406080": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "Falls that do not result in",
-      "sha256": "6957938f6aaa7f90127712cb04f7f8a50dd581032a18a6326e84f301a6e66383"
-    },
-    "study/43s/sentence/970437e12141b1a537bf@970437e12141b1a537bfa59b613333c0e11cc63910f71998c784a9fffd6072e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "Furthermore falls constitute a key predisposing",
-      "sha256": "5c2f353f914f4835f1bfe7b497016b1437759afe624f46458e8404cb53439825"
-    },
-    "study/43s/sentence/0193571880c3ad3ef228@0193571880c3ad3ef2286b7e6a25ee34fac99916bf950b43be75ea0d3889305b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "As a result of age-related changes",
-      "sha256": "f267380d39645ee4ce32f43d2067f1570b95de91a82fbc74ca55a5e82d55867d"
-    },
     "study/43s/sentence/065d8d2af8ac793c0b8b@065d8d2af8ac793c0b8bdac139e0e02d86664f713b0e650f82abd617c509e12c": {
       "source": "Hazzard 8e",
       "locator": "p. 633",
       "firstSix": "Table 43-1 summarizes the findings of",
       "sha256": "dca6aadeeba311cf424dea0f768fc2d033ea64e6e0c19dfb79733a04a7e10c9e"
-    },
-    "study/43s/sentence/e50153c6803c1d1d1af3@e50153c6803c1d1d1af3aed091500fdc80332e36abecd2aab63d9cb869396354": {
-      "source": "Hazzard 8e",
-      "locator": "p. 634",
-      "firstSix": "However being more physically active does",
-      "sha256": "0a2581c5b90aa8acad8dbcf696439e21845edb87c96302cb2fb4ec5327a0cc81"
-    },
-    "study/43s/sentence/a67ac59c2a111603df05@a67ac59c2a111603df05e460c0785b9e7c3cb420c25a7d9abaa3f38f2733785d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 634",
-      "firstSix": "In addition frail older adults taking",
-      "sha256": "0de99b3a9928747fa74046da5f2ce92bc80a880cda0caaf58bc47ad816bfb060"
-    },
-    "study/43s/sentence/1ceeb1e1e392ad9086eb@1ceeb1e1e392ad9086eb4707f36c6fedcf5e75b898b5e4f88b31f872579e2566": {
-      "source": "Hazzard 8e",
-      "locator": "p. 634",
-      "firstSix": "Medications Both community and institutional studies",
-      "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
-    },
-    "study/43s/sentence/1dcdea173eb91b1da3da@1dcdea173eb91b1da3da9650c42f59ffe2d99cb231e73117ccde17aa2707b577": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "It is likely these changes are",
-      "sha256": "36fde26de9d36f66b644fe481e59ddfc9481fa6dec7c997ff51b74709ef3567f"
-    },
-    "study/43s/sentence/15ca9b93f3023400da0a@15ca9b93f3023400da0a699fd4cd2dfc625458c2f2a17a98949865a4c0707175": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "Older adults tend to walk with",
-      "sha256": "1def68a4f181888460a9bc1de33748582db2407cf68a3f392059471075d097b2"
-    },
-    "study/43s/sentence/3b64532d1bab53c760e8@3b64532d1bab53c760e8bd9a8a23e61d74e2ec1de64ea1eb893d3b6f37b6b1dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 670",
-      "firstSix": "Other common disorders of proprioception include",
-      "sha256": "c8d6696ba6bab9eebe72f8a46557a97fac49bc20b23f3dbe16c669e395b68177"
     },
     "study/43s/sentence/ad48b3dbece098ae2187@ad48b3dbece098ae21872e9b2121cd694e84eaca4a351319284bef25d7671a4f": {
       "source": "Hazzard 8e",
@@ -125449,155 +125341,11 @@
       "firstSix": "Neuropsychological Factors Several studies have shown",
       "sha256": "d2fc0ddc441fa694b334b0772ba2b20cbb2a6bdaf10c9a0472062f4417bbd54b"
     },
-    "study/43s/sentence/60da600ed85c8ec4a185@60da600ed85c8ec4a1851a67dd4f0be53529822daec13a936784ecf96f05cc8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "Older people who fall also do",
-      "sha256": "7b596e15e3fcf013f18e27abbc19ee3fedab0ba2f89641af3c57fbd62474ce4f"
-    },
-    "study/43s/sentence/53851225ecd62c4f8b04@53851225ecd62c4f8b04847ba64bf4c30017870d3f56b5bd29ce9bff52520a4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "Recording of cortical activity using functional",
-      "sha256": "a1fc062ec829900a88542ab9bf231ff54d440fb2a54b28df2a384ad00c5fc030"
-    },
-    "study/43s/sentence/dd150daf486c8efd0ea4@dd150daf486c8efd0ea4fd36f1da45dab15aa0ad9f278d1edde2f1e2ac451eed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "Older people with high levels of",
-      "sha256": "09f3d2ff92cc0ee9bac558faaa830eae10207c5c5b6c44bba209101a06874c0e"
-    },
-    "study/43s/sentence/8fccde7f734246976007@8fccde7f7342469760076d9cd9340dd1ab801066fc3f036b03ce34f9ec927646": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "TABLE 43-2 EXAMPLES OF VALIDATED FALL-RISK",
-      "sha256": "c2e055fc77f5e9455c207f4bb5432968988156ca09e1bcbebe580ce799ab1fed"
-    },
-    "study/43s/sentence/e1abd70299d46b67f5d0@e1abd70299d46b67f5d07e0eef458d09870dd07936e1d3fc055aedd0d7fd89e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Both quality of the walk and",
-      "sha256": "1433adf566b91164ec60769eb78401ebbad36d4b278c6f45e02f4cd1d2bd8ec2"
-    },
-    "study/43s/sentence/ae6d8d23e66b3fca358e@ae6d8d23e66b3fca358ebf8bc1377811beb780157ccdfd8def02621612a09612": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "However a systematic review involving 25",
-      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
-    },
-    "study/43s/sentence/e3efd6de9657646e7fd3@e3efd6de9657646e7fd3c20a1f86f37b7c43a9485088402779bdc3e196e28740": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Alternatives to the TUG that are",
-      "sha256": "614ace285a0b782cb6815763cc0084e433bc5ccd56494e1d661bd77d1b93514f"
-    },
-    "study/43s/diagram/3954f27d5515205f9975@3954f27d5515205f997570ae366c947fe49cc8ad11423b19c15f0bc98b8c47ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Assessment Hospitals The UK NICE guidelines",
-      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab"
-    },
-    "study/43s/diagram/11d0bca91f234a8e23dd@11d0bca91f234a8e23dd10a85bbc603c25ef3f9e72ea47fa57943bd45eb2167f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Assessing fall risk typically involves either",
-      "sha256": "d844a56f8c3223d09dd05e1b1e94eec700792d09c0fc9d689f6256f14d42e779"
-    },
-    "study/43s/sentence/c8c1a6ea81d391397f9d@c8c1a6ea81d391397f9d65ab71a791a7f3922171845927ab8fd8365245927ac7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 638",
-      "firstSix": "The findings from these studies indicate",
-      "sha256": "faca3058ec78000df8b5b6a51fffd287037557c1619af2f56247a419f5d3e619"
-    },
-    "study/43s/sentence/cbd16701eaad7501b508@cbd16701eaad7501b50821b0283998cddc042602729e112086b2716ff86ca844": {
-      "source": "Hazzard 8e",
-      "locator": "p. 638",
-      "firstSix": "Research is underway to determine whether",
-      "sha256": "02a0e9310776d6de0aa94ba34e86b301a8fbd615a7966dadadb4a022920c5ead"
-    },
-    "study/43s/sentence/5d662ae0ce7d5be28c82@5d662ae0ce7d5be28c827f763e0fb784f88517fa09519e576b2b3a11a11f6feb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "The effect of exercise alone as",
-      "sha256": "3062c7284d38f640bd1f940e98b532e522184f077e6ac2a43585ded82f579073"
-    },
-    "study/43s/sentence/b129709341fcd697452c@b129709341fcd697452c765065edfe669c520a261f5c3d502a2213b84da78a81": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "The evidence for exercise programs in",
-      "sha256": "a6160b3b4ad3a784611a303e3c7a792ea20c423bc810c2efa77acf8b80893a62"
-    },
-    "study/43s/sentence/42576a49872788938253@42576a49872788938253ebbabeff83908d82dd0a39d8aae1fea0abe4a8bc2763": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "Impaired vision particularly reduced contrast sensitivity",
-      "sha256": "296b181d30488e26ede0fe87fc948dbb3efe6fa9eb663adfad7fbf83fe7259b9"
-    },
-    "study/43s/sentence/89aa75518e1581a74bb5@89aa75518e1581a74bb5cc4e6fa2ec07d1d5b0e96b82085ea21f27abd9d9be2e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "This visual intervention involved counseling as",
-      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
-    },
-    "study/43s/sentence/aa8fa9bbf9e6ad177029@aa8fa9bbf9e6ad177029584b5628da7ff03116859b69b640e87fb116fa41c3f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "This suggests strategies to prevent the",
-      "sha256": "82ecc8035dd385a104ba10a5c394f30b94c7ad80dc5387e9e5fadc91c6e1e733"
-    },
-    "study/43s/sentence/2cd1aeb3790da7adec12@2cd1aeb3790da7adec123c10346f74c2f738dede5243224b1be074aa59a50a2c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 640",
-      "firstSix": "can reduce fall risk by 21",
-      "sha256": "5f10041e79d11e56328ec0b6f3288b0f994cff0d4cc6eca6ea3708514aade8d8"
-    },
     "study/43s/sentence/5360d3d177b81bea03ef@5360d3d177b81bea03ef3da7b96ed5e99ff468925dcd7b435397fe0d5701dd09": {
       "source": "Hazzard 8e",
       "locator": "p. 675",
       "firstSix": "For patients with symptomatic cardioinhibitory CSS",
       "sha256": "b68c5872692c95bbb4fab8e8c803f59285d1839c3bf79586554b5f82607bc1ed"
-    },
-    "study/43s/row/38c996bde8d88c0fac3f@59932696a3040a3f5ebe2fc9583426d72b8a793cd71a3af1a1046f5b83fed318": {
-      "source": "Hazzard 8e",
-      "locator": "p. 638",
-      "firstSix": "Overall systematic review findings from 64",
-      "sha256": "8219a830e0954763d248ecfad74bedf3ab07138d2b825b88dd80e8a25949ce1a"
-    },
-    "study/43s/row/38c996bde8d88c0fac3f@586c12cd12b35445d51fa6acb913a7f6c4da00eb52ccc9e62284006100b1bf55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 638",
-      "firstSix": "In addition to these more traditional",
-      "sha256": "60c11d53d5e56cb4ec54f12bf0614d765b65e537883abcab8fc6358715a578ef"
-    },
-    "study/43s/row/38c996bde8d88c0fac3f@ccc1e9d9c2ca17131e73536b2bdef0dbfdcb598ce39a53c3dc5b31be9e2e428e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "people with Parkinson disease and those",
-      "sha256": "0fd63b1519251729e47bb7ec6946218eb85dfa809984b546e210cb24d2212949"
-    },
-    "study/43s/row/38c996bde8d88c0fac3f@bc839403e2640b13cdf8dcb5b6ea852cd695a5c8f663913a6ad7fb3fa3c312a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "In fact one home-based exercise program",
-      "sha256": "fa6970f15f3ebd7c1d9177ae8811ba8fa123c9459b927f51a8bf0038166891fe"
-    },
-    "study/43s/row/6ca4c06ea9f689b0609a@6be86f0ee2fc9d33a365d3ca3727bf32867dcd8957a551b488b493813d081391": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "The first examined the efficacy of",
-      "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651"
-    },
-    "study/43s/row/6ca4c06ea9f689b0609a@63482796ea596e141d6971a1aea8c857aa9456f1028551f13535ff2df38aeb66": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "The second trial showed that cataract",
-      "sha256": "dc2b999cc69fd5b010493ba65903b45682c7c67a09be229733b9898c4b39025a"
-    },
-    "study/43s/row/6ca4c06ea9f689b0609a@2c54a531ff65b171c3a7eb38183b9f12283ebbfef03a2d8a5a93883654417791": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "In addition a recent prospective cohort",
-      "sha256": "5d2f5bc5b31f3241d8730565b2a56bf04d9861a224fa054491a6024813995a2e"
     },
     "study/43s/row/3aa8c23ce8af1052e324@2bbab4f465023aa6d4018027cd96ce8b93f75488ece1162e9e0c5b310aa306a6": {
       "source": "Hazzard 8e",
@@ -156644,48 +156392,6 @@
       "firstSix": "PATHOPHYSIOLOGY Genetics of Alzheimer Disease Based",
       "sha256": "6918d2c21f9c0ac8f45afd250e31c9d1a2dcb6c2c8e0a96b25ef070516278aa1"
     },
-    "study/43s/diagram/8d29bd19e3b851e95d21@7c312821ffb3e985dcc3a8dbcc908f6de6a4fa78c4b1e3ca91f933df8529127c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "A simple easy-to-administer screen is to",
-      "sha256": "e1508e6eff9d94776e38b0be8234c911b6d8c1efc7ba699f1e63852c7033dcf3"
-    },
-    "study/43s/diagram/8d29bd19e3b851e95d21@e5186fc828ad121a7a82d54bc2ed8c2814ba800f579f5667d16696fbd9d345b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Alternatives to the TUG that are",
-      "sha256": "614ace285a0b782cb6815763cc0084e433bc5ccd56494e1d661bd77d1b93514f"
-    },
-    "study/43s/diagram/8d29bd19e3b851e95d21@a4f3c73e534066a400e95d267a99c6d18308387e58df0386276d6166071a5aae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "A test time 10 sec to",
-      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
-    },
-    "study/43s/diagram/8d29bd19e3b851e95d21@be25950baa12ac7d84283cb4cf48e0257f52e2f691546bcbaa590cc304e1b923": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "A test time 12 sec to",
-      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92"
-    },
-    "study/43s/diagram/8d29bd19e3b851e95d21@e4285daee27c6e268cbbcbcc319e07f7d47f973254f503dcf16ac4ddfdae5167": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Assessment Community Older people living in",
-      "sha256": "a70ac424146dfb6f9b8a8a3eaead871eba5a88da55727aa4b6814c3334f51928"
-    },
-    "study/43s/sentence/672c9d6f3ee8966a2935@672c9d6f3ee8966a2935b65dd1dead2a3d9e8242bf513594298c275c7557a0df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 640",
-      "firstSix": "Contrast sensitivity assessments of edge stimuli",
-      "sha256": "4924745101efab61b535cde0a7db7442d3424dac4fa79a2a1791318daf7c7e0a"
-    },
-    "study/43s/sentence/21cdbd1821f9c231da72@21cdbd1821f9c231da726593442f715f0755f4b3029ff22abc3c4e8eae1351cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 640",
-      "firstSix": "For reference panel C shows differences",
-      "sha256": "024bdb1c3f5952a312c34918b288e69ab61bd82069ace0dccadab808022cb8cc"
-    },
     "study/43s/sentence/e203d59dcb00afb0651d@e203d59dcb00afb0651dc45bc5d9d7bdc1c76ef43873c40012c96e2c9adf69af": {
       "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
       "locator": "PDF p. 2",
@@ -161931,30 +161637,6 @@
       "firstSix": "It is a common disorder of",
       "sha256": "c84eedc021152414f97182e19d56ed6d722933fb4d42aec6a3a75d8eddf38b85"
     },
-    "study/43s/diagram/fc44298ea884590d08e9@3b3dbde155758dfed8a804cb0e4863360dff6082d948edfeded6c541ebd1f5a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "This visual intervention involved counseling as",
-      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
-    },
-    "study/43s/diagram/fc44298ea884590d08e9@a06c4cf7331104ff808591db3e467bbcf387a3ff8ee14b6006771b1fbe8bcc4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 640",
-      "firstSix": "can reduce fall risk by 21",
-      "sha256": "5f10041e79d11e56328ec0b6f3288b0f994cff0d4cc6eca6ea3708514aade8d8"
-    },
-    "study/43s/diagram/fc44298ea884590d08e9@46a7922df70a34d18b2d7e2a9e1dcaab633743916d75bbb8ecadfa559bd01c47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 641",
-      "firstSix": "It also seems that multiple risk",
-      "sha256": "c36d1b8fc44c4e5c30f197beb8e18bfadde66595480e07719ff87abdd31262c8"
-    },
-    "study/43s/diagram/fc44298ea884590d08e9@64998a9fd25dbe4d9e7b1310b662f33813a5a46a8cbcc629a01b27e87af671fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 641",
-      "firstSix": "Three studies have evaluated the efficacy",
-      "sha256": "b99ba9f5cded64313c66a09bbde6ca9cf5eba9610b5670563c74c5d2eb4174f8"
-    },
     "study/H15s/row/62adea9589018d916b9f@752afd153548db1bb4bb8f04f9d4ea6e2b7c3411adaace534ea1f6334286a329": {
       "source": "Harrison 22e",
       "locator": "p. 108",
@@ -162260,60 +161942,6 @@
       "locator": "p. 2571",
       "firstSix": "As indicated in Table 338-1 abdominal",
       "sha256": "4efed89bf010cc3af007fae31a0fd8b36f4ac40a0c738fd4c886f24739106bc8"
-    },
-    "study/43s/diagram/1cb949a141e384813722@75e9183d1b4c793d6363c5989c5f9cf38f287fc24ce7fa78bb5ef9a65055e802": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "The effect of exercise alone as",
-      "sha256": "3062c7284d38f640bd1f940e98b532e522184f077e6ac2a43585ded82f579073"
-    },
-    "study/43s/diagram/5d8e10f3eba780f256b5@5d8e10f3eba780f256b51e4e00f1fdbca4023785e8418c3b1576bd00019ed86e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "The effect of exercise alone as",
-      "sha256": "3062c7284d38f640bd1f940e98b532e522184f077e6ac2a43585ded82f579073"
-    },
-    "study/43s/diagram/1cb949a141e384813722@fd00d3b02cb1bc8fb10978f4f2372efa07196a225aae08bf84a7d114e41f6f82": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "The evidence for exercise programs in",
-      "sha256": "a6160b3b4ad3a784611a303e3c7a792ea20c423bc810c2efa77acf8b80893a62"
-    },
-    "study/43s/diagram/7dbe4ead5ac3ec879a30@338cd3e13d4d160a57a8ab907786e443dd56ca2c4d8e173a16ece3dcc744973b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "The CaHFRiS Fall Screen comprises easily",
-      "sha256": "f830a89142b15aff3f6e0fa72b9dae4f50691b34ea8f233c2d872eb6c96f545b"
-    },
-    "study/43s/diagram/7dbe4ead5ac3ec879a30@56f072c1276ef7322d6e9db9a69a8e4363986c7f197f0aef20a424eb15b84a70": {
-      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
-      "locator": "section: 1.1.7",
-      "firstSix": "Offer a comprehensive falls assessment and",
-      "sha256": "803988f8ba68a528f13f957129fb082d7c16c5d9d988fbdbdfdb7baef34606be"
-    },
-    "study/43s/diagram/7dbe4ead5ac3ec879a30@a7f1fb6c8a0eb33382df2fb41d53c0e35d8d5bfdafe9ae163999c38d44dc75f3": {
-      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
-      "locator": "section: 1.1.1",
-      "firstSix": "Do not use falls risk prediction",
-      "sha256": "3588f22cf8ea82e2b5e56397c706fcc1c1d0ab25a34887acde5bf963e195bcfa"
-    },
-    "study/43s/diagram/fc44298ea884590d08e9@53341b9990b02b6aa010bd7fd6fdb5efd5cd206a77e8298622c0dde89c3018cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "In fact one home-based exercise program",
-      "sha256": "fa6970f15f3ebd7c1d9177ae8811ba8fa123c9459b927f51a8bf0038166891fe"
-    },
-    "study/43s/diagram/fc44298ea884590d08e9@8fc84f3ecdea8dfec534ee926945c695c7bf12064a60b88d776e0723c0432ca1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 638",
-      "firstSix": "A systematic review showed that greater",
-      "sha256": "aed54812588f53a7137c830d12c42e06511d600ee480a3a92c982f760499dd15"
-    },
-    "study/43s/diagram/fc44298ea884590d08e9@bf7b84dd8740679f7d5d30b9108d56a9dd70890cc626c85ede95692c7d572795": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "This area requires further investigation as",
-      "sha256": "5d369e7c8932fe6b104bc25c6125b3a615e630f80d11842e2cb52bd55853ddce"
     },
     "study/43s/sentence/86f668ff11c8d28b7db2@86f668ff11c8d28b7db2a66d54c53440d74bd1092430dee3ab2570a00d9afcee": {
       "source": "Hazzard 8e",
@@ -235808,12 +235436,6 @@
       "firstSix": "The first examined the efficacy of",
       "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651"
     },
-    "study/43s/row/9e2a8311a52518d98ac9@2445e056d42330762e6c6b224f7dd5d019b70b9c5ae2ba68271d153ae3956083": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "These findings also need to be",
-      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756"
-    },
     "study/43s/row/dceedcf0b823bff1db14@2680c47d912a7db9142ad4a7f5e607e084ca53b4bee8bb7c3e6c0802f5a6dda2": {
       "source": "Hazzard 8e",
       "locator": "p. 639",
@@ -235975,12 +235597,6 @@
       "locator": "PDF p. 6",
       "firstSix": "זמן ביצוע Alternate Step Test מתוזמן",
       "sha256": "5257f2ee99dbbbbc0a422439a27edadc12f34cb39d68bb8b2f74cc7562bd1398"
-    },
-    "study/43s/row/9e2a8311a52518d98ac9@7b052d31848e7de949017260dbb06e2a4c415c7405303bca7097218f33ae749e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "In fact there is evidence that",
-      "sha256": "1d44f9fd0c1d6854a5e6c4325e032d8da204718956ba16645555db75f7844a69"
     },
     "study/43s/sentence/90a46c155d5030f2b9d5@90a46c155d5030f2b9d57ab700004c39fa6ab69267e76c64aec7f445bf3863fb": {
       "source": "subspecialty/2026_paper.pdf",
@@ -412664,24 +412280,6 @@
       "firstSix": "Resources with simple instructions on how",
       "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
     },
-    "study/43s/sentence/7afee2e30b58c474ba1a@7afee2e30b58c474ba1ada6c41505a34f28b83a78f2ca961d4e40ccb91b82941": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "However a systematic review involving 25",
-      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
-    },
-    "study/43s/sentence/fec001271867c7918538@fec001271867c79185382d35c332e95f428c8b1d4af2096209c106e955ae767f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "TABLE 43-2 EXAMPLES OF VALIDATED FALL-RISK",
-      "sha256": "c2e055fc77f5e9455c207f4bb5432968988156ca09e1bcbebe580ce799ab1fed"
-    },
-    "study/43s/sentence/469f0277ee9582c6f8e4@469f0277ee9582c6f8e4ec60190e114ad33222c1c67a564c5bf3b3d2bd2b6a17": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
-    },
     "study/43s/row/42ab04293b032efed386@c81efa7cc2bfd779cd6f6b2df3f80996311fd3aed233f48bf3eff368aed7b2c6": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -416552,18 +416150,6 @@
       "firstSix": "No 1 ring per vagina every",
       "sha256": "ca5c74e1eb3a583f198ab1d1ef163d504cd9d008ec961c6de6eb406f1f0a28d3"
     },
-    "study/43s/row/e033714dde0715bafac5@b064e1852ac5dce61b7d78742d529fa8d5977069dbea36f28107a0ac72f53c0c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "A test time 10 sec to",
-      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
-    },
-    "study/43s/row/e033714dde0715bafac5@d83d5323eac5ffa2fbf25e8bddf3e170ad59863e3b9d61b05a110a85d80f7231": {
-      "source": "guidelines/Tiedemann-2008-AgeAgeing-eight-mobility-tests-falls-fulltext.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Sit-to-stand once 1s 0.49 0.34 0.64",
-      "sha256": "3c1de02f778f1762148fa6251d502aec5bef0624c48ee1b55d312f5ac89382d8"
-    },
     "study/44s/diagram/27d1c491e10fad0e2dfd@208cb9bb57eb2ec62b59ba1aa0b3f1844af4f291f18841a40369296e72afbf91": {
       "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
       "locator": "section: GOOD PRACTICE STATEMENT",
@@ -418773,6 +418359,1742 @@
           "to": "10 cm"
         }
       ]
+    },
+    "study/43s/sentence/1159fb73cc442614ae5b@1159fb73cc442614ae5bd01a5d65b97ff5765159aae2d0c7150f844efe585c44": {
+      "source": "Harrison 22e",
+      "locator": "p. 161",
+      "firstSix": "Continuous ambulatory electrocardiographic Holter monitoring is",
+      "sha256": "9e77a3789afb8ec92d6bb02446724187164510324e7800ee35123a7fca671fa0"
+    },
+    "study/43s/sentence/4898e9aabf500353f321@4898e9aabf500353f32183bb58e9eb95698d8ffd6d2fe3b1247fe6d84e3f64cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "This maneuver should not be performed",
+      "sha256": "7d033827ac6455d9e0095618c2a90358cd02b01de3d3ef535c133d216a72feb4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "CSH is objectively defined as asystole",
+          "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68"
+        }
+      ]
+    },
+    "study/43s/sentence/758acef9704291de1df5@758acef9704291de1df516564d7c7e6be63d0401c90ec2f571ac080a91448d2c": {
+      "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "TABLE 27.1 Contributing Factors to Fall",
+      "sha256": "e99f2c78cec77eb8bd0c4f14fbcff60e44aa719272da5dd26dff6b5a2271cd0d",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Orthostatic hypotension Falls at night Urinary",
+          "sha256": "a41828da97cd59593a7618df141356d801ef54a2f8342c834c54839c1207d698"
+        }
+      ]
+    },
+    "study/43s/row/54bb97fcd823a5422a23@54bb97fcd823a5422a233e2608c2f2d5ccb54e00d60740c0162059aec429583e": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "An adult who sustains an injury",
+      "sha256": "2d01a14e7b8a08679285271cb449168ada1abe791f4c5aedf77188d5fe6ee125",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Falls risk stratification and algorithm",
+          "firstSix": "These high-risk older adults should be",
+          "sha256": "a9b0e8c19d66617adcb1221b8e5ceaaaeb2654e2a0b89e3a9e985ebbb5980ae2"
+        },
+        {
+          "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+          "locator": "section: 1.1.4",
+          "firstSix": "For people who have fallen in",
+          "sha256": "10066c62ffe3cd4a565a6d2bddb9c04ada145aea325315eeacc561db3f79e6cc"
+        }
+      ]
+    },
+    "study/43s/sentence/c4b39a277ba7bcf706f1@c4b39a277ba7bcf706f1da8294e72de205589ba80f9334966bb6a41b49193caa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Falls that do not result in",
+      "sha256": "6957938f6aaa7f90127712cb04f7f8a50dd581032a18a6326e84f301a6e66383"
+    },
+    "study/43s/sentence/fdd815fba8bae0c6fbac@fdd815fba8bae0c6fbacefdb596254d43bc1503e7a3ec981e2532531884f29f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "If the patient cannot fall asleep",
+      "sha256": "4775024ff4346126b873c11502114fc9d64672b2e29063b999f5bb7447d5e4a0"
+    },
+    "study/43s/sentence/a2b01f28e9805a8d8c88@a2b01f28e9805a8d8c88f3e1c723963043baebbe96d2021fcd333c532e60af70": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: The Tapering Process",
+      "firstSix": "Clinicians should proactively consider smaller dose",
+      "sha256": "32345e706b0438b1554e15afca88d0f5ab6d50eebad71ab712173d7366c0acd3"
+    },
+    "study/43s/sentence/7ead789dc1c5976f0c8a@7ead789dc1c5976f0c8a13cda74f5bacd28d3abc42c28d0687f7130b22a95835": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "However the oldest old often still",
+      "sha256": "ac2201905a77d2fb4395f90ea68de029d2c275a3f84e3780197f7fbee565184f"
+    },
+    "study/43s/sentence/9e06f9086251169e9da6@9e06f9086251169e9da61b13cfb22c3f00bc58a1f0de57105fb2da6b366d9b08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Individuals presenting with recurrent falls and",
+      "sha256": "984704a6e6a6b6a1889b1a35a4b36002dfeae18d10800e5ef2e6ebac3ba89617"
+    },
+    "study/43s/sentence/c32f5939266debe00c2c@c32f5939266debe00c2c68229c4ffd2e6ac441f22d9b2b866353cd5f63904199": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Although most of the abnormalities detected",
+      "sha256": "612a64b30653846f110887091663ad3d25f38b1b335da892286abbf5212c389f"
+    },
+    "study/43s/sentence/281798ff5b24f35b3e64@281798ff5b24f35b3e6472797cd04e304d2bc79fe4c6a0b2fed539244fd8d237": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "In people with more severe cognitive",
+      "sha256": "985761da76e69cd598ca7a44fb2bc20c0ce3e17f8956f67ee5be1a1dbf6dc2b2"
+    },
+    "study/43s/sentence/4f6afa1daada484d4132@4f6afa1daada484d4132177a6c7922c665d7036eb0f00d3cf1cccda0d88a3e51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1193",
+      "firstSix": "OH is defined as a sustained",
+      "sha256": "27d35c724a9efc4d72be57f6c9badff06bbc96c73f42e1860595cb5d371af4c7"
+    },
+    "study/43s/row/e41fa1d6461983fc23e2@e41fa1d6461983fc23e2f471f461aa23ef0d40c1482fd6cd1427983a910c1f16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 636",
+          "firstSix": "These findings also need to be",
+          "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756"
+        }
+      ]
+    },
+    "study/43s/sentence/eb396170aa70081c00c1@eb396170aa70081c00c17877840445b4d6c2c03ff260adbb5c7c669186db967b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "However the addition of cognitive behavioral",
+      "sha256": "2616b0249c97f31a4ab5fb45c9fef4aa3a51dd60ba714c0074b1e3b04afce02e"
+    },
+    "study/43s/row/a1e42942097d58a6ad78@4b938ad017781c41cb82c295cdb82d2db98e4d8231fc86ff2718cf027176b46e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "Major conditions include stroke Parkinson disease",
+          "sha256": "4138c7f4b185bb9683d97b9794fb25e6236d0c8cd60949d440cc0151ee28ac87"
+        }
+      ]
+    },
+    "study/43s/sentence/a4eaf668e902777f31b1@a4eaf668e902777f31b11109f1de772f3223c0a96b9a87911886de05cc34786e": {
+      "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Orthostatic hypotension Falls at night Urinary",
+      "sha256": "a41828da97cd59593a7618df141356d801ef54a2f8342c834c54839c1207d698"
+    },
+    "study/43s/sentence/ae5ac5b690b04c11202e@ae5ac5b690b04c11202e2831857afeb813fee9b3f762121dae2b579ac77e8f84": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls in hospitals",
+      "firstSix": "We recommend conducting a post-fall assessment",
+      "sha256": "6b7970b945c950fcba190c41e4d85a9f70b2b408fb8966263f69ff145b9a3a74"
+    },
+    "study/43s/sentence/187e14653b9cd18462d7@187e14653b9cd18462d7dec6661ceecdccb14618a1adfefb34592f9c6bc40f88": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.9",
+      "firstSix": "For people 16 and over who",
+      "sha256": "566bd39ae697a47502680d6f12137c0209d4b34417385c1d33013b7d4871ca41"
+    },
+    "study/43s/sentence/67cc4f3bd66408e8edc2@67cc4f3bd66408e8edc2cb4ef8b5bc197a2871ba7c276196a74cbead361b5269": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: Level of Care Considerations",
+      "firstSix": "Although withdrawal risk is difficult to",
+      "sha256": "4b6368db567529424e5b62a83509a74bbc16d247789df9664318aa20fc41e302",
+      "also": [
+        {
+          "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+          "locator": "section: Level of Care Considerations",
+          "firstSix": "Additionally inpatient care is generally indicated",
+          "sha256": "967ec113c457b5609492ab814b06cdd362f5050ec6d380a83f91846580d0bf48"
+        }
+      ]
+    },
+    "study/43s/row/7d3fbf115fea67967bc1@7d3fbf115fea67967bc16dbb03900751c589bd39cd8e56330c63d47fac27df48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "Despite examining the issue no significant",
+          "sha256": "d0de504bf762fc79c4c53949d35c1e49f52be04a26867cf53a476f891a6a1c0f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "The lack of a positive association",
+          "sha256": "e42325755fa332c83b7a874fa733cdcde48d88fef8fe3def61fe34b129c235a2"
+        }
+      ]
+    },
+    "study/43s/row/1350a08cbdb42fbc2c09@1350a08cbdb42fbc2c09a2a7b204c4c25f92d84d0117f61baef8948528f874c0": {
+      "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Medications associated with orthostatic blood pressure",
+      "sha256": "6c62ea05a5c6811544ca2b35df84ddd9ed6ea193a40239d4abf21623f86d66aa",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Moderate Strong Kidney/urinary tract Urinary incontinence",
+          "sha256": "5874e1712d220b9ce2009941c315b4471420839bde5d18d157176e8526e79dba"
+        }
+      ]
+    },
+    "study/43s/row/ec623e38a9e97ace980a@ec623e38a9e97ace980a2c14ff30a0905145778b89a2b1d4564ba2680505a344": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Alternate Step Test The Alternate",
+      "sha256": "dd6d40bf74f2f98766b4d8f329411a4e40f5114831ac15027c87f6e898e77899",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "A test time 10 sec to",
+          "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
+        }
+      ]
+    },
+    "study/43s/sentence/d3455370d3d7993f6ea8@d3455370d3d7993f6ea872d5259446b98625212b6991b4c717b47d9d8dae6b26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/row/36016406242780f6e263@36016406242780f6e2631a7863da2ce77bb7204c13aaee408c5a71316ab19068": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "Concerns remain regarding the risks of",
+      "sha256": "fd7f05b30e072d003ecb6516e5aae5883b66f0ef7e4af1ef5237e3ea24550d16",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 659",
+          "firstSix": "Nonbenzodiazepine-benzodiazepine receptor agonists NBRAs such as",
+          "sha256": "7501b89a7fd44f597f3656b2889fc7b1590f5dbd08af2d9321255dd8ee2df5f5"
+        }
+      ]
+    },
+    "study/43s/row/03a670c20c7152324e4f@03a670c20c7152324e4ffcd4f951567cab984756b988e2a6c7d583c9bdcd1b01": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Avoid Moderate Strong History of falls",
+      "sha256": "1356664bd29ab132e9b6e769a2c9b3bfe6b45c001023363ce204004d7effa859",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "If one of the drugs must",
+          "sha256": "ad2e88c8f5a827a912fcd6c153b952bff6b7a89b1c2c6b93fba449a471d5d40a"
+        },
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "TABLE 3 Continued Disease or syndrome",
+          "sha256": "1603a0d72ebf6be480ba4aeef6b8b13877660d7cbe88717bf64719ada1f80013"
+        }
+      ]
+    },
+    "study/43s/row/8850391fc747ec617e10@92e0e1cdf7aaf7ec58238a4bc404b0d0e1128306bdab0ed0d32aa9a9a0c05bd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "These findings also need to be",
+      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 635",
+          "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+          "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+        }
+      ]
+    },
+    "study/43s/sentence/5a8e862f22e358b934d3@5a8e862f22e358b934d34a1a37175396eff94748a50ce2516197ccdc2d240622": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/43s/row/0aa9055a8ba2983c28f9@0aa9055a8ba2983c28f996bfa902cad589a1f32ef8c300296726eae6aba8d464": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Medications Both community and institutional studies",
+      "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Nonbenzodiazepine benzodiazepine receptor agonist hypnotics Z-drugs",
+          "sha256": "b4de93e90cf3fa92b5e5a2bed5d7e7c814bab4502e8a0809d4bb15135f403252"
+        }
+      ]
+    },
+    "study/43s/sentence/ccf0b360c4e9173aa274@ccf0b360c4e9173aa274198562ebce2e4e50f5e894ce0011811112fad846b2b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "This suggests strategies to prevent the",
+      "sha256": "82ecc8035dd385a104ba10a5c394f30b94c7ad80dc5387e9e5fadc91c6e1e733"
+    },
+    "study/43s/sentence/cf396d06b56d27d56864@cf396d06b56d27d56864db77124c5daac7d1f59416c44aaa175a92c1e7062b01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Prospective studies undertaken in community settings",
+      "sha256": "803ed8e4e1d12000780c55b31667c42ab4ea30348a6117d8104b8b55962afa87",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 633",
+          "firstSix": "Prospective studies in residential aged care",
+          "sha256": "8cba232e2e6221d754afe8da66645e55e9405b98b4a6b2453ff2a6f34864e883"
+        }
+      ]
+    },
+    "study/43s/row/d816ef6f52d2d1449a9b@e32cf7eeab16eda3ed0e782adb833b9eb4cae04a4c36dc667da4a03f7b62bf71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Loop diuretics such as furosemide can",
+      "sha256": "31e4369bdc320d73966cbdd7460569fbdc3d4ee26ad4f9d886d188e5165f44df",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 671",
+          "firstSix": "Antiarrhythmics anticonvulsants and anxiolytics are responsible",
+          "sha256": "f8b7db68691e3189ca44c1463fe9b35c89f04e062c935eedbd95eff90a78ea03"
+        }
+      ]
+    },
+    "study/43s/row/58769ab8c47663f629bd@58769ab8c47663f629bd8e4211efb520bc938c85d78ba397269630e814708bea": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
+    },
+    "study/43s/sentence/94a1b680da9331c6b8f0@94a1b680da9331c6b8f07359d6696392132a50e0f15c28481504f140c276aec4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "This maneuver should not be performed",
+      "sha256": "7d033827ac6455d9e0095618c2a90358cd02b01de3d3ef535c133d216a72feb4"
+    },
+    "study/43s/row/ef23a86d7a4cdbefe5a4@5587663b269ce282e81abbf50a2e50850a8f27b09408234c74a4354904a5dd05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The first examined the efficacy of",
+      "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "The second trial showed that cataract",
+          "sha256": "dc2b999cc69fd5b010493ba65903b45682c7c67a09be229733b9898c4b39025a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "In addition a recent prospective cohort",
+          "sha256": "5d2f5bc5b31f3241d8730565b2a56bf04d9861a224fa054491a6024813995a2e"
+        }
+      ]
+    },
+    "study/43s/sentence/f03db53c0dca7edba1e5@f03db53c0dca7edba1e536454a7efcfb4ae5f0b6ebe0a092ba6f09c45dd5283b": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Interventions for community dwelling older adults at intermediate fall risk",
+      "firstSix": "The most relevant tasks for individuals",
+      "sha256": "43ca3632afeae8972949c520abb4690d052f5c47b9facfc432720d2082e769ab"
+    },
+    "study/43s/sentence/e178fb173e145ab4f733@e178fb173e145ab4f733ebc5afbabd5f9ce25ee1c36e284b890dcc6547dbd079": {
+      "source": "Harrison 22e",
+      "locator": "p. 130",
+      "firstSix": "Besides neck pain cervical radiculopathy is",
+      "sha256": "64b44364fb44cb9e762f4db2a43accb2800af21edf9b98870bf7c415c6da49a4"
+    },
+    "study/43s/row/e16157dce457ed2e1f94@e16157dce457ed2e1f94f7067c4e0e37199427bc2e94836f6c104d6bbb6bae67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "Medications Both community and institutional studies",
+          "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
+        }
+      ]
+    },
+    "study/43s/row/d816ef6f52d2d1449a9b@14fa99ece3222e35c906e243bd76999375b30bc7df2a5aef7bf443119c36ea7d": {
+      "source": "Harrison 22e",
+      "locator": "p. 180",
+      "firstSix": "Medications should be reviewed with particular",
+      "sha256": "197fd942bac2d9c4fa05524a07707eaeb32a51af465e44569cc31b8d5d6d74f3",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "תרופות קבועות AMIODARONE PROCOR BROTIZOLAM BONDORMIN",
+          "sha256": "475ded339e363aa9a181fe9a9260ce79b76877d6232a5b284bb09035475e185a"
+        },
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "כל התרופות הבאות יכולות ל העלות",
+          "sha256": "2ffa46fef3fa37c7dcb90b30a40bf1f67ebe8ffd0d7e8c3a742b835ff75f6d5e"
+        }
+      ]
+    },
+    "study/43s/sentence/9944ebd826ebb797b52d@9944ebd826ebb797b52df5dd27f33965efe0c82c0acf5c2ef568f33f3a2bb127": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "RecommendationsKey takeaways included the following Clinicians",
+      "sha256": "f8d73ead068551524cb5309fb6fd591785bdfbcce85edf95e433001a1a124c89"
+    },
+    "study/43s/sentence/f3b201c499e5881988ae@f3b201c499e5881988aef3a868d8768f3b2ed330212dfb757abe616f3e8d2ba4": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls in care homes",
+      "firstSix": "The focus of implementation interventions should",
+      "sha256": "1ad7d5cf36183ce4840d2d7cb64bbe3043fa640c3b0e7533bad7ec9d5dd64f66",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Falls in care homes",
+          "firstSix": "Do not use of physical restraints",
+          "sha256": "bb0e82bb8578a95331bbb3ae7c7b3855d0d45d9e73bc1b9bdf1ed66c80ca9d0c"
+        }
+      ]
+    },
+    "study/43s/sentence/017a9f6043b550306364@017a9f6043b55030636440810adebe32c44691cc92e509aa341c814845025b76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Assessment Community Older people living in",
+      "sha256": "a70ac424146dfb6f9b8a8a3eaead871eba5a88da55727aa4b6814c3334f51928"
+    },
+    "study/43s/sentence/2c420e608c32ae5cdf38@2c420e608c32ae5cdf38ed506d67bcf516d05f4ef7385f9a141a74bda0707814": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "people with Parkinson disease and those",
+      "sha256": "0fd63b1519251729e47bb7ec6946218eb85dfa809984b546e210cb24d2212949",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 638",
+          "firstSix": "Systematic review findings indicate that while",
+          "sha256": "e77cdfd09c4ce91c8dd29a53020f313e140a9bbf1fd12cc3d51adaabac20c928"
+        }
+      ]
+    },
+    "study/43s/sentence/83ed686635dc31be1042@83ed686635dc31be1042fc7748a0ca89ab797922e51a83443a51eac9af06f3ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "This work also showed that exercise",
+      "sha256": "797a32b1f52a54c0025d075bfde16bb3d6449f5a19074e0780f441bdd3fdf998"
+    },
+    "study/43s/row/7b77193d180133ff502f@7b77193d180133ff502fc0e867fd1eb5315adefe3ef2ad2ccf470bd138b2387b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "The finding that living alone is",
+          "sha256": "76e1c7ed22bec56959c744920ec3ef8d04887a2a4ee131b1a0df583a53cfc885"
+        }
+      ]
+    },
+    "study/43s/row/8a50e259d8b03cb1d93a@8a50e259d8b03cb1d93ae8b421c23e396aac3d89befdce4f85bad60267e94684": {
+      "source": "Hazzard 8e",
+      "locator": "p. 640",
+      "firstSix": "Feet and footwear Multifaceted podiatry interventions",
+      "sha256": "ac53d8130282406ddee137d2b33088abcad22c6790893fae9e5fecd7b02967dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 641",
+          "firstSix": "provision of foot orthoses and/or new",
+          "sha256": "9edccc24d51f451e6446a835715d124c3898aca7e2a4bfa1230e4e1c019b46e8"
+        },
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Multidomain falls risk intervention",
+          "firstSix": "It is not a standardized set",
+          "sha256": "103dc09a4c4269fe2b176c2a4c175d99cbc16e874d5412aa4be1359d5849fc9d"
+        }
+      ]
+    },
+    "study/43s/sentence/ea04ddffea7e8e7f3a29@ea04ddffea7e8e7f3a2962fb4fa09f25fed2260e68d0e906ab19239334c80dd8": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cognitive assessment",
+      "firstSix": "Recommendation details and justificationDementia and mild",
+      "sha256": "62b81ce2fd014c159713005903f219428fd81a0640c11d921a3526cf84ce82d3"
+    },
+    "study/43s/sentence/0a406edb40b89467bf09@0a406edb40b89467bf0921e37eb69bcf17c86f8a109998e7ad8561c096d95333": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Furthermore the prescription of benzodiazepines z-drugs",
+      "sha256": "07a1ce14a6632bdb02edf175fe8c77127645650691e3cc9bfea7f3fa8ef3e48f"
+    },
+    "study/43s/sentence/808bd22f0b75da278dc5@808bd22f0b75da278dc55d23f1e96867e3720f60abb2580c3c4668d7ca361aad": {
+      "source": "Harrison 22e",
+      "locator": "p. 161",
+      "firstSix": "The monitoring duration should ideally be",
+      "sha256": "a89aeb3f75461ba8fb3337ca3aeafe0505e7b56101ee5530fc0710b8d634374e"
+    },
+    "study/43s/sentence/9745169a0ba87ec2bb03@9745169a0ba87ec2bb038cd5fc7b61c5607d816e726608f128e6c659f3acde2f": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment and algorithm flow",
+      "firstSix": "The FP includes 5 criteria slow",
+      "sha256": "7e8cc8423ce20639682dae0577ba5b3aa29bd16ec5eb22bfba68a4ff5ea48376"
+    },
+    "study/43s/sentence/0993d0c817a3b8a07517@0993d0c817a3b8a0751740c77bdd8d88cff1801a403aec31ec5cf36c1fb002c1": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+    },
+    "study/43s/sentence/a8661e94b8c18591b23f@a8661e94b8c18591b23ff038cef52f875edd0db8c60a750c86b65596bf744c29": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "In people with more severe cognitive",
+      "sha256": "985761da76e69cd598ca7a44fb2bc20c0ce3e17f8956f67ee5be1a1dbf6dc2b2"
+    },
+    "study/43s/sentence/00ead2677ec63617ea52@00ead2677ec63617ea52927e0dde07c9a5dd3ab4aa449a1cfe3a48f6eea9f5da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/sentence/0ea015b386e60f679d01@0ea015b386e60f679d019186b96e3f83fc65bcba4e6c599897638d8f5ebf21fd": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "study/43s/sentence/31a30f10535eea79d70a@31a30f10535eea79d70a6f8789082566ec90a64439be80ece11f71f69607d3d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "825a829616fa3b0852cfb928f89f890266a44b8db2a5e2d373322a610550a90c"
+    },
+    "study/43s/row/4c91d73416b05e942a24@4c91d73416b05e942a24472ec0e160f16ba166b6efd4d5e3826ca99d2ac6a97f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/sentence/15e590171025a42eeec3@15e590171025a42eeec3a84d58376b1d63786354be592cb099e01498376ee937": {
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+      "locator": "section: 1.3.11",
+      "firstSix": "Consider cognitive behavioural interventions for people",
+      "sha256": "6a4061d95ee9a2da23fb108412fd9566aab1f0219a1415f89f90a10ac3424f6b"
+    },
+    "study/43s/sentence/a5f6dca18b4add3a77c3@a5f6dca18b4add3a77c3bbfeaba328e6cfcafee09bf0aceb3968692653d6cd9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "If the problem is due to",
+      "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+    },
+    "study/43s/sentence/6f42c0a83bf918d4c053@6f42c0a83bf918d4c053f3039c79c6664e50a33ce650781fa81ec9ce457442f7": {
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+      "locator": "section: 1.3.1",
+      "firstSix": "At presentation assess people at risk",
+      "sha256": "458d1bf5adbaa9b001795ea134d7a589b0d3a8b343ecff3d6930de797fc80937",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+          "locator": "section: 1.3.1",
+          "firstSix": "These changes may affect cognitive function",
+          "sha256": "09407f8bbf282b0f096c75d7651dd42be5083380d3690ce09192966a67c60c9c"
+        },
+        {
+          "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+          "locator": "section: 1.6.1",
+          "firstSix": "If indicators of delirium are identified",
+          "sha256": "0ff9beb158bd45ee6ca5171a82063ce42440b1a03d39a7e370b88ba0ba66d512"
+        }
+      ]
+    },
+    "study/43s/sentence/deefcfdc178ea41eb3c0@deefcfdc178ea41eb3c0a79825531b5e2fa5ba7408ccab26fe9bbc0112d5dd75": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.6.2",
+      "firstSix": "For people 16 and over who",
+      "sha256": "7a55496dc1676ac3cd74b621f4fee3dd3a218537aa2d9d9624e43bf27460dca5"
+    },
+    "study/43s/row/a1e42942097d58a6ad78@0251ed5baa4491f45e5f58e45810ef471242afa81799fe9c15f763138dc673bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "These conditions increase the risk of",
+      "sha256": "0424a0ef30d3e22860a36474bc4b29a9f28d2387944eb189301c2f5159f64a6a"
+    },
+    "study/43s/row/7c32eb332202850d213e@b1ef1609be6a6ad92fb943bc37c4bb1ad476564a6004bad8a2807a7379f3d068": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "In contrast multifactorial interventions provided by",
+      "sha256": "716a1d9dc85e5331e035c152bde6a1ad84ca99bdc1d6f41dcbb1d1a4d6cf62fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 641",
+          "firstSix": "Residents of RACFs have a high",
+          "sha256": "98eaa1d03fe86bf8d5226af795cdf3a5a1b5d0d67cde6fd5781ed39a70c6bd12"
+        }
+      ]
+    },
+    "study/43s/row/24223079f377fc904ff1@12686b4230381c093b4a90163f511602f6df1fb724394a82013ce3b7c9a73fd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The effect of exercise alone as",
+      "sha256": "3062c7284d38f640bd1f940e98b532e522184f077e6ac2a43585ded82f579073"
+    },
+    "study/43s/sentence/d698780a843259f50e49@d698780a843259f50e49c91cdd99a90baba3218356780774a64ddb77a903e488": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Similarly in RACFs knee extension and",
+      "sha256": "9f45ccd6ae6bb97b6b4b15bbe666f1a94a841ea1d0ea6252174c041936de0d25"
+    },
+    "study/43s/row/24223079f377fc904ff1@89784cb1c8ad4f39ebeabebceda0a63cfbafd1bc817cfe33f2d2e61b97ee4a3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Multifactorial interventions successful at reducing falls",
+      "sha256": "b0f43102dbff4c5b3f890fb4a0d290ec3229f8b270bfcdd403578f66aa96c735",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "The effect of exercise alone as",
+          "sha256": "3062c7284d38f640bd1f940e98b532e522184f077e6ac2a43585ded82f579073"
+        }
+      ]
+    },
+    "study/43s/sentence/5dc37f9a3fe1009a203e@5dc37f9a3fe1009a203eda6d7e1a3f2fc3129af853280363af4007cc1ab77a6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "However in hospitals and institutions fall",
+      "sha256": "0e5a5e215be09168969e7600c4b5c65b399dc10a9a41c99c64d88d5b20e09cc0"
+    },
+    "study/43s/sentence/2bebf490c0488e4a018d@2bebf490c0488e4a018dd3ffeb5f6d37faebc6ed90758c2ea80f5bd66a740897": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "In many residential care settings however",
+      "sha256": "a3dddafd5dac1dc3e4ece857b20feda39888e117e1d479b7227c90117e47449f"
+    },
+    "study/43s/sentence/89ef05aa7c55af24b5ec@89ef05aa7c55af24b5ecca2560e99499eb483e4afeade12b884bfe4b6ebf9ccc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The patient is asked to stand",
+      "sha256": "3c96878a6287ac37f965430a355b5dd8af28ce1784c4fa7f17390331bab4e641"
+    },
+    "study/43s/sentence/7cd7aa42b13bba60c434@7cd7aa42b13bba60c434ae150f9533f9e713cea9d9f246f999bb9032cd7f77bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Psychosocial and Demographic Risk Factors Falls",
+      "sha256": "69f1a6319bdb0ee459336f6959e99cf16278560009717e426d0b00de2c7b5a8f"
+    },
+    "study/43s/sentence/8e2655687779471ddff4@8e2655687779471ddff4cf0393828ddf82435a07a042f5da2731564edd89247a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Assessment Hospitals The UK NICE guidelines",
+      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab"
+    },
+    "study/43s/sentence/22c5d56f8ead88952ca4@22c5d56f8ead88952ca4b3a5389ce727b623f7a8dd82680ad91c2d30cd940d36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "people with Parkinson disease and those",
+      "sha256": "0fd63b1519251729e47bb7ec6946218eb85dfa809984b546e210cb24d2212949"
+    },
+    "study/43s/sentence/8e7cfd624714a30897b2@8e7cfd624714a30897b2d0f7faef14b833ee8c6b63f74a35f548989f14d15dbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "This maneuver should not be performed",
+      "sha256": "7d033827ac6455d9e0095618c2a90358cd02b01de3d3ef535c133d216a72feb4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "CSH is objectively defined as asystole",
+          "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68"
+        }
+      ]
+    },
+    "study/43s/sentence/35b249e87c264d51e654@35b249e87c264d51e65460f5063a963219654963a3497728521ecdb71193da8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1193",
+      "firstSix": "OH is defined as a sustained",
+      "sha256": "27d35c724a9efc4d72be57f6c9badff06bbc96c73f42e1860595cb5d371af4c7"
+    },
+    "study/43s/row/8850391fc747ec617e10@c96769851f077df88cc5bccc38622cff7cf4f06882f95da744cd9930f4162752": {
+      "source": "guidelines/PubMed-29087440-Kahlaee-2018-AmJHypertens-antihypertensives-falls-time-risk-meta-analysis-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "There was no significant association between",
+      "sha256": "55c37756a877b1605c290f7cee4a8654e87b2d0cdfb2f4119c381e25b661ffc2"
+    },
+    "study/43s/sentence/c9861749ecca6c1f3943@c9861749ecca6c1f39433756b8a12011acf99cdc560ce0a0ad333713708aae59": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Lying on the floor for more",
+      "sha256": "5841e10105f2a7410c30a2965a4cb8c8470abd6eb2f3769e881de4a22c8f30df"
+    },
+    "study/43s/sentence/4610ccb668e6069489a0@4610ccb668e6069489a0f3685814a6a4e8b8976c929994587c4679ed34196294": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "study/43s/row/5430588b9b34f0fe36ac@5430588b9b34f0fe36acc8e8262d242f89c3b009c0d321b01611aea0d157f413": {
+      "source": "Hazzard 8e",
+      "locator": "p. 640",
+      "firstSix": "Simulated view of a street scene",
+      "sha256": "b8fa70640e0949b4e149391833a077430830430cb0b3ace86d87e19e38425a4b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "This visual intervention involved counseling as",
+          "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
+        }
+      ]
+    },
+    "study/43s/sentence/a91d4c900bf3f2a4e4bc@a91d4c900bf3f2a4e4bc28c34550fcfe6b2a75df89081099b7e92e744ae964ec": {
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+      "locator": "section: 1.3.4",
+      "firstSix": "Although there is insufficient evidence to",
+      "sha256": "29036eba08fb2bd667c88c6af0635487be897f1842311acb3d57d1f5288d83b7"
+    },
+    "study/43s/sentence/3dc2f2b5c7bf6aded5e4@3dc2f2b5c7bf6aded5e41c81c35ad738e8f9d227aadafe3f33cc07949b586cfb": {
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+      "locator": "section: 1.3.23",
+      "firstSix": "Although there is insufficient evidence to",
+      "sha256": "2bb54266736d9d0a9a8439ea90ade4467dc5e32ed0439ea45679365678defa4f"
+    },
+    "study/43s/row/f59b1708c88c4ebf3428@f59b1708c88c4ebf3428c635753c27c07b8e8740998a21eaab1559b269f6a281": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 636",
+          "firstSix": "inconsistent across studies but the most",
+          "sha256": "1e28b4abcb458e85688254a30343926194249ada186c9ba9edfd0720fc115341"
+        }
+      ]
+    },
+    "study/43s/sentence/e1f8063e1cb22c8178b6@e1f8063e1cb22c8178b658c8e7bb51b486462a0f9cec7848245c578c6726bf96": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment and algorithm flow",
+      "firstSix": "For risk stratification we recommend use",
+      "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119"
+    },
+    "study/43s/sentence/3c1e139e33f23dfcbe95@3c1e139e33f23dfcbe95e84d87fb74635f947f4af23ac1ffd8e6ca2564c3b73a": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment and algorithm flow",
+      "firstSix": "Finally those at high risk include",
+      "sha256": "16f7a22113e6fc3af9840bc97227c76de6ba6b001d77d4f01ec05a0d72e33c37",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Assessment and algorithm flow",
+          "firstSix": "Older adults who had a single",
+          "sha256": "dc7be73e53bc1c8bfa42059ef2a8bd07298ace64c3d3ed43f698866797e602d6"
+        }
+      ]
+    },
+    "study/43s/sentence/7f5fe0cb77ea351019dd@7f5fe0cb77ea351019dd9ccbcb7b345e088f335ed69a6645722dc0b9bb879764": {
+      "source": "guidelines/PubMed-40441816-Goman-2025-LancetPublicHealth-ACHIEVE-hearing-intervention-falls-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "In adjusted analyses the intervention group",
+      "sha256": "08315798755cf8a311f8664f758a226a2fc744f3d7c193b99c311d3408caf157",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40441816-Goman-2025-LancetPublicHealth-ACHIEVE-hearing-intervention-falls-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "Participants were randomly assigned 1 1",
+          "sha256": "dbdedc07d8876239994409eb24f54003fe84e90450503a94195786ca070a8903"
+        },
+        {
+          "source": "guidelines/PubMed-40441816-Goman-2025-LancetPublicHealth-ACHIEVE-hearing-intervention-falls-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "Self-reported falls in the past 12",
+          "sha256": "bcbfae324c8e9f2a2207d501db147277a8e71249726972b6f523ac65ad4a70ee"
+        }
+      ]
+    },
+    "study/43s/sentence/1d70b9504a8261b4b783@1d70b9504a8261b4b78345fb2084b554ef13d5a095f7ea1e35d8b8714ff57d01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Older people who fall also do",
+      "sha256": "7b596e15e3fcf013f18e27abbc19ee3fedab0ba2f89641af3c57fbd62474ce4f"
+    },
+    "study/43s/sentence/a3de7949d140cbe770a6@a3de7949d140cbe770a6f0ae04ff118ac38f367d39b3f359c71eb7da12c206a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "CSH is objectively defined as asystole",
+      "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Cardiovascular assessment",
+          "firstSix": "Recommendation details and justificationRecurrent unexplained falls",
+          "sha256": "e8fe10ce2a9862b51f4e2953ebe4c9b5dc922b4e0ad6f4c02df67add2d5a727a"
+        }
+      ]
+    },
+    "study/43s/row/c73fcf8dcb2543c9f942@c73fcf8dcb2543c9f94262a1c844708971e9576c41cfb6f4afdbb726a45f2489": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
+    },
+    "study/43s/row/3c1dc7f829984acc3e5f@3c1dc7f829984acc3e5fe574a7a40745842f570522b12dbf8c150c552d99d0f6": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment and algorithm flow",
+      "firstSix": "Older adults who had a single",
+      "sha256": "dc7be73e53bc1c8bfa42059ef2a8bd07298ace64c3d3ed43f698866797e602d6",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Assessment and algorithm flow",
+          "firstSix": "For risk stratification we recommend use",
+          "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119"
+        }
+      ]
+    },
+    "study/43s/row/464ee0fa355440f2c82a@464ee0fa355440f2c82abe670b293cd6f1467086dd48edf0ce85535b273f812d": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "There is evidence that he TUG",
+      "sha256": "538570323ec01f59060499b57f4333c524b7cc0474206cb85aaa0330af5073d9",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Falls risk stratification and algorithm",
+          "firstSix": "We stratified falls risk into the",
+          "sha256": "d02536ef4489e601e864ed94906f4e7f98eb279c9a25784055f9eefc9528fc93"
+        },
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Falls risk stratification and algorithm",
+          "firstSix": "This low risk group should be",
+          "sha256": "81dcbd14cf47ed272b24491abc3b530d9957aa802afb83c135508db116f44e64"
+        }
+      ]
+    },
+    "study/43s/row/28b79e73c7015e53dbe4@1192b18be6d747652bbaa042c32c3933424f6c6c077972334586cbe0d77c21ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "On the other hand certain conditions",
+          "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
+        }
+      ]
+    },
+    "study/43s/row/28b79e73c7015e53dbe4@6975a067c7ee727c576f2b40378f9f270a80cf4cf9b3100de49539388e356cfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "On the other hand certain conditions",
+      "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
+    },
+    "study/43s/sentence/17572ce79f04b8a8bd5d@17572ce79f04b8a8bd5d04bc340c4e9342a89c5a806bf73e3d70448d336a597b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "to sustain fall-related fractures due to",
+      "sha256": "ac9931bc5c88bada954228903a624164fcbf80e75fe081d57c2d56d3f90854d2"
+    },
+    "study/43s/row/5ee3a3b9a1628be06e68@5ee3a3b9a1628be06e683a2e68344c0c0e6af4bf1d8933cd8f025abfe1826422": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "A second RCT that assessed vision",
+      "sha256": "40acd5ed80cae7d3ae7db4b2bf85fe37b39a77b4479c229c8dc24af1b6af125e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "In contrast the evidence for updating",
+          "sha256": "2010bbb92c08bae60a5619883728944cf522590bfec159f68412390c48edc985"
+        }
+      ]
+    },
+    "study/43s/sentence/c59e62b9bbc4fd85d24d@c59e62b9bbc4fd85d24d56dcd4c852d47d86ba60c222f7677b236fd6d0b8450f": {
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+      "locator": "section: 1.3.24",
+      "firstSix": "Encourage people to remain active by",
+      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6"
+    },
+    "study/43s/sentence/72c768fef698494c36d6@72c768fef698494c36d60e643d39b4a76e977f219628bec79bf7e5ccef6b0edd": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "study/43s/sentence/d5574253db5559e84778@d5574253db5559e847786ba7108f5e99f8b6577f6094b59e7b63a00888603c55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "A systematic review showed that greater",
+      "sha256": "aed54812588f53a7137c830d12c42e06511d600ee480a3a92c982f760499dd15"
+    },
+    "study/43s/row/168cef637427bad85f05@168cef637427bad85f057414df5d0be5d2b30dfe4787d233b1fab4cf0965692d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Most cognitive behavioral programs when implemented",
+      "sha256": "dd282e99ba0260c841a8775b9efbfd036eedc51ab24cb5f7ee405877aa6823a0"
+    },
+    "study/43s/sentence/8c3731eb54923d2149cd@8c3731eb54923d2149cd05e37567ca00b57c117eb216a730975694c08afd414a": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Vitamin D interventions",
+      "firstSix": "If older adults are considered at",
+      "sha256": "2b072595b936f7d122df5a2f1d83060179025d053d64c76749cf171407cddd38"
+    },
+    "study/43s/sentence/d03ea2eb4c24351fb093@d03ea2eb4c24351fb093491ecc037534326fd6a7bb4b237c909498150eaa347d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/row/e2556ec3040f45c46226@e2556ec3040f45c46226f1e8fe6cd511135de0256d4521b5516a0af0cc923b9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "Other common disorders of proprioception include",
+          "sha256": "c8d6696ba6bab9eebe72f8a46557a97fac49bc20b23f3dbe16c669e395b68177"
+        }
+      ]
+    },
+    "study/43s/sentence/ee55498b346e2c9243ac@ee55498b346e2c9243acaee8090f039b8062b9fb47cdbaea588238b6ee664ce8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 640",
+      "firstSix": "The effectiveness of home safety interventions",
+      "sha256": "a13d9f7367dcacfb95b3dc5d645df07e4e12a495fa0f44c91982a2fe9b8fc924"
+    },
+    "study/43s/sentence/bdbe8c5b49a8ce5e4d23@bdbe8c5b49a8ce5e4d233ab067e4c3a3493754127f0e784943b5efcf3d31fbe1": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Medication assessment",
+      "firstSix": "For example the following initiatives have",
+      "sha256": "baf4bd1aa71c839800a8d5c08e1bef9819c62498db1c4f07cdc4b297c95d6857"
+    },
+    "study/43s/sentence/25a66deaf53402394dc4@25a66deaf53402394dc4164b5fcf8e4f46776dd808c59cd9f7fbcee58b93b6d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "Exercises include standing with one foot",
+      "sha256": "de7663aa178361e17ecfc8a0dd69ee5f91bf4bb280f972ee5643ba12b6075afd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 638",
+          "firstSix": "TABLE 43-3 EXAMPLES OF EFFECTIVE EXERCISE",
+          "sha256": "12d2f48fa1f7fef72074375ad66caa98e96af531c02f8f0de53d65420b9b75fb"
+        }
+      ]
+    },
+    "study/43s/sentence/5973ad665608f5ea9cc5@5973ad665608f5ea9cc5c53bf1b126b70b962d57c7c3dbe3358bc97a1a56e2b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Table 43-1 summarizes the findings of",
+      "sha256": "dca6aadeeba311cf424dea0f768fc2d033ea64e6e0c19dfb79733a04a7e10c9e"
+    },
+    "study/43s/row/8843408af13f1df9612c@029e9842cf5b3cb16f803a68959956ce45ab466c21e4cb89748fee3a86691b5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Medications Both community and institutional studies",
+      "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Avoid Moderate Strong History of falls",
+          "sha256": "1356664bd29ab132e9b6e769a2c9b3bfe6b45c001023363ce204004d7effa859"
+        }
+      ]
+    },
+    "study/43s/row/81209c8c9ee92a88da44@81209c8c9ee92a88da440d4473196166383a27fc3e922c60854a60e9128bd024": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "A targeted home safety assessment and",
+      "sha256": "fe5c58dfcea48e7cc262281f0872dfa6f4d7f7b74822eb6c0c09f2ee5ebc4ec9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "Some older people have impaired vision",
+          "sha256": "0b919130b751243519893e078fae117fb5bded3366d79cc125469fbc067e49b5"
+        },
+        {
+          "source": "guidelines/PubMed-16183652-Campbell-2005-BMJ-VIP-severe-visual-impairment-home-safety-falls-RCT-abstract.txt",
+          "locator": "section: INTERVENTIONS",
+          "firstSix": "Participants received a home safety assessment",
+          "sha256": "4e2ded561b38f839c768c9b531b673c0c6632699ed0b57b112cd708f88365c7f"
+        }
+      ]
+    },
+    "study/43s/sentence/86ff2e6d77869b678c96@86ff2e6d77869b678c96d5f8075a4b0f5e14347b17ffb94bcb2962be7aae04dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "Tai chi Group exercise involving practiced",
+      "sha256": "757945c2f69219da4b932d404e409d025a7962c38c1ee1b7d92cb84b7bf9860b"
+    },
+    "study/43s/row/72c96264d1b0350d589b@72c96264d1b0350d589b61a99a9f211037fe8e6b1cfb41b098bfc09a51d7f8c5": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
+    },
+    "study/43s/row/78db7d97816faa7a9e07@78db7d97816faa7a9e0728cd3bb37e3b8a89b3e9c996db6445e44672ccf22462": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Sit to Stand Test The",
+      "sha256": "a09e6496c740da78a181a25c211a939267fdd4176baf892d15800865511710d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "A test time 12 sec to",
+          "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92"
+        }
+      ]
+    },
+    "study/43s/sentence/40e145b7037408d0825c@40e145b7037408d0825c3b42369bb762923a333de5f0681ce30536cbbbabd25d": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Vision and hearing assessment",
+      "firstSix": "This indicates the importance of regular",
+      "sha256": "7c5f031ffb99811cff3467f3d7f0e71ecf9810a7df573de290affe7f71c7b7aa"
+    },
+    "study/43s/sentence/830ac627b6e0269b5c4f@830ac627b6e0269b5c4f70e2abd88348d85baaf4f12f6e0d372cb4391ee65d1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "In addition to these more traditional",
+      "sha256": "60c11d53d5e56cb4ec54f12bf0614d765b65e537883abcab8fc6358715a578ef"
+    },
+    "study/43s/row/b8c4f06458066f3fa703@b8c4f06458066f3fa7036f3c54b059f589b857612803e7d8c1f4a2bdc73324b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "While initial trials found withdrawing centrally",
+      "sha256": "96aa68c7fe5756cb8fb63c275974bd4b23f59316bda4ec67ad6acaeae8e590cc"
+    },
+    "study/43s/sentence/a592886330fa92e5c0bc@a592886330fa92e5c0bcb26103a24c85c418e0024f0addd7e6afa0d0551f36af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/sentence/4273cab2546a210b416e@4273cab2546a210b416eba4aa4808cc0fab27632bfec931e807712017b1f7d4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "For each standard deviation below peak",
+      "sha256": "8f9f67e37b5029332a9da0a90816c0d4bf21a13d46f0c55eefc59e39327616c6"
+    },
+    "study/43s/sentence/a00de804c686bee82b43@a00de804c686bee82b43a49bebcdd35b8d348b820734c58862d288d1164bdb46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "FALL-RISK SCREENING AND ASSESSMENT Several tools",
+      "sha256": "7f54ffa39372c2df7d1adcca786a8876aeff8518da3210e35fae9daf747c4dda"
+    },
+    "study/43s/row/8843408af13f1df9612c@c7da29fd3532d35f98a7cefb6a831c3b8b8466de1b36d5390366b5fdf1f3870f": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Antidepressants selected classes evidence for risk",
+      "sha256": "20b95036e420108ba89c156724b8bbaf537bee57ae42d4f656404c5b4fc85b6d"
+    },
+    "study/43s/sentence/7b0df6e2d5016d6f8fcf@7b0df6e2d5016d6f8fcfd2093ca96f791349fe83497bb5388b0490d422e5de76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Best practice guidelines recommend the Timed",
+      "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
+    },
+    "study/43s/sentence/bfa34f698b377bc0b72d@bfa34f698b377bc0b72dd3083391242a5d750c55845347d1b4d050e08b4b1ba2": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls in care homes",
+      "firstSix": "Use of some of these items",
+      "sha256": "2ee7b66bc0e721dda1a8419369770851df310ede3e804229be378817c43bf423"
+    },
+    "study/43s/sentence/70b73a888001f6abf104@70b73a888001f6abf10458976248ff3b79278beb5b3e13344ca1f60da09e68e5": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment and algorithm flow",
+      "firstSix": "Resources with simple instructions on how",
+      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
+    },
+    "study/43s/sentence/35cb40bb62553eaa6b0a@35cb40bb62553eaa6b0aec752238c76fd17e9152c287b28cf739983b72cb71a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Alternatives to the TUG that are",
+      "sha256": "614ace285a0b782cb6815763cc0084e433bc5ccd56494e1d661bd77d1b93514f"
+    },
+    "study/43s/sentence/030511270e101479da95@030511270e101479da95a2a3f86d14f42389db99247b2b06b5adccdd3221f781": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The CaHFRiS Fall Screen comprises easily",
+      "sha256": "f830a89142b15aff3f6e0fa72b9dae4f50691b34ea8f233c2d872eb6c96f545b"
+    },
+    "study/43s/sentence/3f098804c76d1f626434@3f098804c76d1f626434ab4c1ed84904528002483eb1675038cac623a886efe9": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "We stratified falls risk into the",
+      "sha256": "d02536ef4489e601e864ed94906f4e7f98eb279c9a25784055f9eefc9528fc93"
+    },
+    "study/43s/sentence/6b396bf210389c6ee4b7@6b396bf210389c6ee4b74db0ebe4cfb6c542c92f31f3001f4212f65f384f9a6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The CaHFRis items are MMSE less",
+      "sha256": "9cd99cdfb816942af0c3e36460d9d75ff8480b83f6fbcb62145a560a56c20ef1"
+    },
+    "study/43s/sentence/1f372bca5dbcf43e1ae9@1f372bca5dbcf43e1ae97c04ff984453fddbb6c51e6642421a5f6206b8c16c8a": {
+      "source": "guidelines/Tiedemann-2008-AgeAgeing-eight-mobility-tests-falls-fulltext.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The tests demonstrated poor to fair",
+      "sha256": "8ee53716d589523ab3bbfc1b3cbac8535ca5dbace9fa6cc94f6038d9642d774e"
+    },
+    "study/43s/sentence/569007cefc7922da154a@569007cefc7922da154af0f3320935c53dc96d252d12b1c557d0347d132beb89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 640",
+      "firstSix": "These interventions included a comprehensive evaluation",
+      "sha256": "582279aa7330598e61b177763135d15bb4def0282038c7c9acff41c324433500"
+    },
+    "study/43s/sentence/692c067ba1938dae3ef4@692c067ba1938dae3ef464917b2b655ae699e5261db1d75624abbcf24038299d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "In many residential care settings however",
+      "sha256": "a3dddafd5dac1dc3e4ece857b20feda39888e117e1d479b7227c90117e47449f",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Falls in care homes",
+          "firstSix": "Perform a comprehensive multifactorial assessment at",
+          "sha256": "7a6a3079a24ffbffdf1f02595029cfbcf59a3958035cc4ef41fbe3e9ea5d381a"
+        }
+      ]
+    },
+    "study/43s/sentence/ac5ea6bf11511b41d484@ac5ea6bf11511b41d48401fdda38c0f0ba2dad46961870c86c65ebb662b9868c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "It also seems that multiple risk",
+      "sha256": "c36d1b8fc44c4e5c30f197beb8e18bfadde66595480e07719ff87abdd31262c8"
+    },
+    "study/43s/sentence/4db40a80770d81bf47cb@4db40a80770d81bf47cbc061c16243aef8a38bac069ced2050e103d919707156": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "The difference in fall rates between",
+      "sha256": "06bda4bb098ce69e52917a8918b01ff2b202b48cf939df71b4b6a90e9ba24567"
+    },
+    "study/43s/sentence/89e7ffba8e52d0b720fa@89e7ffba8e52d0b720faf4b8bdc2b42813fb4bb7ca5168f295318f74cdfebec8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Assessment Hospitals The UK NICE guidelines",
+      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab"
+    },
+    "study/43s/sentence/0131e66960eb067d27e9@0131e66960eb067d27e93e9baee19d02404974fd07d264078fdb1a37249c4100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "The difference in fall rates between",
+      "sha256": "06bda4bb098ce69e52917a8918b01ff2b202b48cf939df71b4b6a90e9ba24567"
+    },
+    "study/43s/sentence/4b6b22d7572d8eced3af@4b6b22d7572d8eced3af8d371ac0a7ab7bec3efd9e1b78535138896674240cba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "It is likely these changes are",
+      "sha256": "36fde26de9d36f66b644fe481e59ddfc9481fa6dec7c997ff51b74709ef3567f"
+    },
+    "study/43s/row/1f8883d3aa48d33d3c78@1f8883d3aa48d33d3c7847ae4dcea41cf5e9080ac2701389f3aa4a3ed8ff40a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "It involves measuring the time taken",
+      "sha256": "5a8e6ed34e60960e2c5d734f522a827f8aab8ede7cbd17740bb410a300004713",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "Both quality of the walk and",
+          "sha256": "1433adf566b91164ec60769eb78401ebbad36d4b278c6f45e02f4cd1d2bd8ec2"
+        }
+      ]
+    },
+    "study/43s/sentence/23be6994054f1eb0d416@23be6994054f1eb0d416a192aad5d5d6df6374395f07547fc465ebb5400f4b3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "LiFE program Integration of balance and",
+      "sha256": "9a25dc79d5f3183413d2e3e26245e313ab0dcbecccf09c5683f60d8cc9733ab9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 638",
+          "firstSix": "The strategies to improve balance include",
+          "sha256": "852e7165eef96e7311ea963f84fe68c3938856b4e638c3346e53d79eac126cf8"
+        },
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Interventions for community dwelling older adults at intermediate fall risk",
+          "firstSix": "Such exercises include sit-to-stand squats reaching",
+          "sha256": "483e613a44759b7bb5736ace6d421065ec7b73c0b15188fa89d26b3b08f42602"
+        }
+      ]
+    },
+    "study/43s/sentence/072f787db649d1656dd5@072f787db649d1656dd5fd3b638b483aafffcf2c01bfbaa0d0336bcc84e25d79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Both were undertaken in General Practice",
+      "sha256": "cc54ed8c18ffdca02de15daa308fd6bc946bfa4bdb3ae694bc509aac35aefe2a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 641",
+          "firstSix": "Impact of Multifactorial Interventions on Fall-Related",
+          "sha256": "ff0da18435cba924c7570fbab536f52036133691bb6d3c8682f2517dd67e7f95"
+        }
+      ]
+    },
+    "study/43s/sentence/e0f09ddb193e1fbd67f0@e0f09ddb193e1fbd67f01d8603e238383a1b00a999f045b77b030808f4011a1e": {
+      "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "24 For example removing throw rugs",
+      "sha256": "3e22c715e3547b6000a8cf4ea417b250c1a44b1839ee88298b7b8b4372a2d593"
+    },
+    "study/43s/sentence/9261d28c863c08ba8bdb@9261d28c863c08ba8bdb7657b5b9bdc5d7cecc057b3fbf5c4d7feadd52644f9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Falls in care homes",
+          "firstSix": "Use of some of these items",
+          "sha256": "2ee7b66bc0e721dda1a8419369770851df310ede3e804229be378817c43bf423"
+        }
+      ]
+    },
+    "study/43s/sentence/b2ab19da7174d35285c8@b2ab19da7174d35285c8302e8c6a6babb4360fcccb58219e2e65ffaedccc3de9": {
+      "source": "guidelines/PubMed-30703272-Sherrington-2019-Cochrane-exercise-falls-community-abstract.txt",
+      "locator": "section: MAIN RESULTS",
+      "firstSix": "Tai Chi may also prevent falls",
+      "sha256": "3ac7e3b82d41e7a6b6796f331446ab08fef05ee8afeb6a3fb9b14e2684cd1c83"
+    },
+    "study/43s/sentence/d2ac8be9830c51498f4f@d2ac8be9830c51498f4f367704298d4f36e80b69954e8f1e473d637dcd168936": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Decreased lower limb muscle strength also",
+      "sha256": "1a1ccd685980e2a1ee7c72344cf50902f2577ec9caa4f13596bfc28d9158db19"
+    },
+    "study/43s/row/92b12ec25a11f0005764@96e8b14979af41dd2068d5b9fd64ee239c5689d03b6057eb34b44282cffd07df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "This visual intervention involved counseling as",
+      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "A third RCT provided single lens",
+          "sha256": "c90cf8e1b224877a9c71bbb9caa7357dda85bbb1cc4bcd48afe2800fc0a63919"
+        },
+        {
+          "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "A significant increase in outside falls",
+          "sha256": "8783dc3cdeb3547e82211082ca66543e3efd8920268042b80592ba309d8d36ff"
+        }
+      ]
+    },
+    "study/43s/sentence/b5ca407c49e5b8d669fa@b5ca407c49e5b8d669fa22c36098cdaf300cde005865d111e4d4583dd4715464": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
+    },
+    "study/43s/sentence/ec91bc74e22174ab4a6f@ec91bc74e22174ab4a6fa435e53daf50940eb3d70769e6cf2a5022b7a64443b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "825a829616fa3b0852cfb928f89f890266a44b8db2a5e2d373322a610550a90c"
+    },
+    "study/43s/sentence/f0bae1d800cd971cd059@f0bae1d800cd971cd05998f73ca352fe8e43e9174d4b560bbdc28d60fb47e673": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Further research is required to clarify",
+      "sha256": "8d1234cb7224cc7db51d458ff9ba1f92a563011705272509cdcaf25124a350ae"
+    },
+    "study/43s/sentence/723cd262b736b4f16b7a@723cd262b736b4f16b7a93d89b9b680db4238b08066114c86ce28adf26500b91": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "בן75 ברקע מחלת לב איסכמית ואי",
+      "sha256": "1f1d76b7cd2f30b865c5fb53264a4c8c931d8800b3d2db698cd1871ef3083172",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "Medications Both community and institutional studies",
+          "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
+        }
+      ]
+    },
+    "study/43s/sentence/fa791021c0f2cad32c83@fa791021c0f2cad32c83803f294ea00d325fbac45bb5044513c73c898f5d808d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Three studies have evaluated the efficacy",
+      "sha256": "b99ba9f5cded64313c66a09bbde6ca9cf5eba9610b5670563c74c5d2eb4174f8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 641",
+          "firstSix": "Overall these studies indicate that pacemakers",
+          "sha256": "7164a1bb0a912b8d6b44c334c9e19f8107dc8b3866282b83bcdd47c080bd78c0"
+        },
+        {
+          "source": "guidelines/PubMed-11691528-Kenny-2001-JACC-SAFE-PACE-carotid-sinus-syndrome-pacing-falls-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "A randomized controlled trial was done",
+          "sha256": "49df1a508e6afd23592b7750890c46cfacb242b45ad33872e5f801d289bcfa12"
+        }
+      ]
+    },
+    "study/43s/sentence/750b7bc69ffbc5113645@750b7bc69ffbc51136459bc35e01c600bb9b816c1a6b995e01c576fad3e6e600": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Medications Both community and institutional studies",
+      "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
+    },
+    "study/43s/row/69f0ea7731345e47abaf@69f0ea7731345e47abafa215279f6e74850d8f88bda1e731934e4fe1f6d8d7c6": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 179",
+          "firstSix": "The stance in such patients is",
+          "sha256": "c139fe350f92d5788136308c33c99bc4d2c08349915af69eb5363dc13cec314c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+          "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+        }
+      ]
+    },
+    "study/43s/sentence/0c2c64949a53a7ca05db@0c2c64949a53a7ca05dbeaf713c95228dd22d47ea2909810a585244e15060076": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Older adults tend to walk with",
+      "sha256": "1def68a4f181888460a9bc1de33748582db2407cf68a3f392059471075d097b2"
+    },
+    "study/43s/row/8850391fc747ec617e10@58dd454f945ca9b1c3079dc6230c799497d0d8212bba2e119536cbe31026832f": {
+      "source": "guidelines/PubMed-29087440-Kahlaee-2018-AmJHypertens-antihypertensives-falls-time-risk-meta-analysis-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "When diuretics were used the risk",
+      "sha256": "1c5da7a4e452400afefcfdeb8af20b500935ecabf7848322b7d713fac3687b20"
+    },
+    "study/43s/sentence/5503ab9539a0f8d13636@5503ab9539a0f8d136360e51db96f407f4355f7d59a37802e272d9b5c4be4e8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "people with Parkinson disease and those",
+      "sha256": "0fd63b1519251729e47bb7ec6946218eb85dfa809984b546e210cb24d2212949"
+    },
+    "study/43s/sentence/a87bcd9fec5fd28c337e@a87bcd9fec5fd28c337e3acdb69b71588077c191c89aed757683095cac75385f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "people with Parkinson disease and those",
+      "sha256": "0fd63b1519251729e47bb7ec6946218eb85dfa809984b546e210cb24d2212949",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "In fact one home-based exercise program",
+          "sha256": "fa6970f15f3ebd7c1d9177ae8811ba8fa123c9459b927f51a8bf0038166891fe"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "This area requires further investigation as",
+          "sha256": "5d369e7c8932fe6b104bc25c6125b3a615e630f80d11842e2cb52bd55853ddce"
+        }
+      ]
+    },
+    "study/43s/row/7c32eb332202850d213e@3d73bb550536237ad6c21e601b39fa85f248202f5e19cdfa56de7bb31632ca97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Residents of RACFs have a high",
+      "sha256": "98eaa1d03fe86bf8d5226af795cdf3a5a1b5d0d67cde6fd5781ed39a70c6bd12"
+    },
+    "study/43s/row/ef23a86d7a4cdbefe5a4@d9173363c797a3029f5d9e38e46221f971cdf659b28a2a381c74e62359c633d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "In addition a recent prospective cohort",
+      "sha256": "5d2f5bc5b31f3241d8730565b2a56bf04d9861a224fa054491a6024813995a2e"
+    },
+    "study/43s/sentence/e8de169a2939a4716ec8@e8de169a2939a4716ec879a8b16a2d9bc5a9d9f79f3e2e194768823f32cdf5cf": {
+      "source": "guidelines/PMC8527562-Iuliano-2021-BMJ-dietary-calcium-protein-fractures-falls-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "ConclusionsImproving calcium and protein intakes by",
+      "sha256": "c98228991990d580b0c523d78b71e151cbbd9ae439c656878f4a169421ec6b31"
+    },
+    "study/43s/sentence/d13e35be662f529d5e5f@d13e35be662f529d5e5fbf822daab7c4513e03b486065f75473e7b9c2f74f92b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The evidence for exercise programs in",
+      "sha256": "a6160b3b4ad3a784611a303e3c7a792ea20c423bc810c2efa77acf8b80893a62"
+    },
+    "study/43s/sentence/9340a82935b3080a16ca@9340a82935b3080a16ca7a8cff9fa1c443cffea98583dc1caf96c8d76c695a14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Tailored multifaceted and multifactorial interventions are",
+      "sha256": "b06b33d5c54194da35ff7c000b162bb52e9f34161321df908aeba9af61f91271"
+    },
+    "study/43s/row/92b12ec25a11f0005764@c9578f5a24f471a8e62aa58bc003050c8c14c5008d669cbf9543cb9d9e6413fd": {
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A significant increase in outside falls",
+      "sha256": "8783dc3cdeb3547e82211082ca66543e3efd8920268042b80592ba309d8d36ff"
+    },
+    "study/43s/sentence/55efe4e6e3601ef00100@55efe4e6e3601ef00100f14a5cc3c3c42df8aec6c8d2e8b46fc884fd883ca270": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The CaHFRis items are MMSE less",
+      "sha256": "9cd99cdfb816942af0c3e36460d9d75ff8480b83f6fbcb62145a560a56c20ef1"
+    },
+    "study/43s/sentence/00f0ae5b2767981bd293@00f0ae5b2767981bd2938229e88545e3ae5505368bceb7e78016aac06e7e3a6d": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls in care homes",
+      "firstSix": "Do not use of physical restraints",
+      "sha256": "bb0e82bb8578a95331bbb3ae7c7b3855d0d45d9e73bc1b9bdf1ed66c80ca9d0c"
+    },
+    "study/43s/sentence/e94309dfe17dd1ca391c@e94309dfe17dd1ca391c836dcda416b0238a54df240502e4f3412202cc2b7edb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Multifactorial Fall Prevention Strategies Multifactorial interventions",
+      "sha256": "3fe215b868dede5b69042ecc50dcd43e351806014f9b326535fcc147d7c23af9"
+    },
+    "study/43s/row/ef23a86d7a4cdbefe5a4@0fa549b12c16c581d44cd9b77536f57dd59de328da184992b6a90601affb4eab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The second trial showed that cataract",
+      "sha256": "dc2b999cc69fd5b010493ba65903b45682c7c67a09be229733b9898c4b39025a"
+    },
+    "study/43s/sentence/7ef18cb9210ba45da57b@7ef18cb9210ba45da57b4d462c858708666443fa9aa3293a4e642983b43ab090": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 827",
+          "firstSix": "A walker usually is prescribed when",
+          "sha256": "d2b32b430bd91ed3968cb2921798f9ec0bf55120c0d19fd44e45316b9bf94716"
+        }
+      ]
+    },
+    "study/43s/row/970ca189534462406cf0@1eddc2e0fc5cd00596258140183192ec30686e3c13d807415105a59eab99f9ca": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "לדבריה קמה בלילה משינה הלכה בבית",
+      "sha256": "04d5c19e87bafde37f9de13b379d99677c519d48562a90f0ecea7b454403e031",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "ה ליכה עם הליכון בלבד ג",
+          "sha256": "55eccc349b661b6a91b49070bcec66f2274a54060f2a062fc0190ac2b7fc3a2f"
+        }
+      ]
+    },
+    "study/43s/row/970ca189534462406cf0@48a1d4f1540c0687c7c072afd16d51dad608087834ba460e7414657134f26e5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "A walker usually is prescribed when",
+      "sha256": "d2b32b430bd91ed3968cb2921798f9ec0bf55120c0d19fd44e45316b9bf94716"
+    },
+    "study/43s/row/f26bc9f90730cb2a8ae2@75b207ea4cb5fe23a283b86d925f4ba2c5e6d70a4a3139ed349358cd7dbb130b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "Overall systematic review findings from 64",
+      "sha256": "8219a830e0954763d248ecfad74bedf3ab07138d2b825b88dd80e8a25949ce1a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 638",
+          "firstSix": "In addition to these more traditional",
+          "sha256": "60c11d53d5e56cb4ec54f12bf0614d765b65e537883abcab8fc6358715a578ef"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 638",
+          "firstSix": "A systematic review showed that greater",
+          "sha256": "aed54812588f53a7137c830d12c42e06511d600ee480a3a92c982f760499dd15"
+        }
+      ]
+    },
+    "study/43s/row/a6bdc2766631c5ff075c@a6bdc2766631c5ff075c49aa9b7c7a0b9f3e20d645d81cc09287cc7efe346d9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "In fact there is evidence that",
+      "sha256": "1d44f9fd0c1d6854a5e6c4325e032d8da204718956ba16645555db75f7844a69"
+    },
+    "study/43s/row/0e33a0cc4b0f5408994a@742108968e0d3f8de1527866f6dab25d8b4745cb974cf00a98663d9d031c52d5": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "כל התרופות הבאות יכולות ל העלות",
+      "sha256": "2ffa46fef3fa37c7dcb90b30a40bf1f67ebe8ffd0d7e8c3a742b835ff75f6d5e",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "APIXABAN ELIQUIS ד",
+          "sha256": "2f158478a18215c7e06dbcc66e96bb34b22844887a1155aea0b3df67ec4c2c95"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1147",
+          "firstSix": "For instance a frail older person",
+          "sha256": "0976d61bdae32d0f3db616bbebd3c1200339b9b90d0a391eb151b25f313d59f8"
+        }
+      ]
+    },
+    "study/43s/row/fed547f6d431b93192a5@cb4f582c364550f9645467b2d5851b1f98a642e285efc2b326acaeb7888837a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Common strategies in multifactorial prevention programs",
+      "sha256": "6bcc2ede00961105573f0a8e9241623c33b383722a71a78832a6923012756fb5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 641",
+          "firstSix": "Multifactorial Fall Prevention Strategies Multifactorial interventions",
+          "sha256": "3fe215b868dede5b69042ecc50dcd43e351806014f9b326535fcc147d7c23af9"
+        },
+        {
+          "source": "guidelines/PubMed-42764178-Swarnalatha-2026-Cochrane-multifactorial-falls-community-update-abstract.txt",
+          "locator": "section: SYNTHESIS OF RESULTS",
+          "firstSix": "Multifactorial interventions versus falls advice or",
+          "sha256": "6430d6aa19298d8c61acd54c50a4c3e88d9532093714d28de32586216a2d1e55"
+        }
+      ]
+    },
+    "study/43s/row/fed547f6d431b93192a5@957dc21a516c24c61f7ba57ebcb33d7d073df6537eb048584730c9e384d3379d": {
+      "source": "guidelines/PubMed-42764178-Swarnalatha-2026-Cochrane-multifactorial-falls-community-update-abstract.txt",
+      "locator": "section: SYNTHESIS OF RESULTS",
+      "firstSix": "Multifactorial interventions versus falls advice or",
+      "sha256": "6430d6aa19298d8c61acd54c50a4c3e88d9532093714d28de32586216a2d1e55"
+    },
+    "study/43s/sentence/58ee1478ab0aec14ab0e@58ee1478ab0aec14ab0ed7a3edd84db41dae800b093b77a85eab6298d6dc2a9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "בבדיקתה איוושה מעל קרוטיד ימין איזה",
+          "sha256": "d9e46fefa73b32d8b7b07d6d1ca315df4b17882d25edd63f4445ca661e06b70f"
+        }
+      ]
+    },
+    "study/43s/sentence/ab14bc4172351c92198a@ab14bc4172351c92198ad831247858de979ef04b8d9303c5d819a72ddf4c74bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "study/43s/row/0e33a0cc4b0f5408994a@a599a0a55a38288484dcde29b44b8c6dae0e7daf48035961c5ceb1e64f5738c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "For instance a frail older person",
+      "sha256": "0976d61bdae32d0f3db616bbebd3c1200339b9b90d0a391eb151b25f313d59f8"
+    },
+    "study/43s/sentence/672cda2bad27a5b5d1db@672cda2bad27a5b5d1db874322ac811ac4762880ce6384c9981a7013181e88b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Nonpharmacological approaches to the management of",
+      "sha256": "ad05feaed1dae546740e520685e76ec293d33b1ac50bbb5786aae502acccbfa4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 661",
+          "firstSix": "Behavioral and other nonpharmacologic interventions Behavioral",
+          "sha256": "defde4f09d8775e6876ae91e41bb4c088788c35a9e185280fd0bb086dada63ef"
+        }
+      ]
+    },
+    "study/43s/sentence/3ab646ec867afc47be17@3ab646ec867afc47be1772fbc9df272a13f00436755f888314c149741b59aa4f": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cardiovascular assessment",
+      "firstSix": "We recommend that the further cardiovascular",
+      "sha256": "8422b967c1fab12be67978953ba9ecf870729bdb4cfb0576573c5f98b3e2536c"
+    },
+    "study/43s/sentence/0d545ab40eda867d3554@0d545ab40eda867d35548ee4651fab36be282f67017f39414e2634c2bf9250dd": {
+      "source": "guidelines/PMC8527562-Iuliano-2021-BMJ-dietary-calcium-protein-fractures-falls-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "The intervention was associated with risk",
+      "sha256": "5215ee2fd317dd446770ec02238611583b4d40ab43aae5a5b4cf4eadf8141797",
+      "also": [
+        {
+          "source": "guidelines/PMC8527562-Iuliano-2021-BMJ-dietary-calcium-protein-fractures-falls-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "InterventionFacilities were stratified by location and",
+          "sha256": "60e7d7372033e3077b57ce04b45b6a1c5170822dad40b75623dcc32ab8d530fd"
+        },
+        {
+          "source": "guidelines/PMC8527562-Iuliano-2021-BMJ-dietary-calcium-protein-fractures-falls-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "ObjectiveTo assess the antifracture efficacy and",
+          "sha256": "87a756c47a2e85d31021f4bffa7926ddd89dd418367c366f98d2a76f4e58d3c5"
+        }
+      ]
+    },
+    "study/43s/row/8854e1735e29c9513f7b@8854e1735e29c9513f7b89fd0404e038e8dcf3968864b9c0cc5741438b0d0e9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/sentence/ce3807dbe0dece01b174@ce3807dbe0dece01b1746d26ebc85239688dd6b787c03facad3704fdac57d846": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Impaired vision particularly reduced contrast sensitivity",
+      "sha256": "296b181d30488e26ede0fe87fc948dbb3efe6fa9eb663adfad7fbf83fe7259b9"
+    },
+    "study/43s/sentence/c3a75f9152bbd83b45be@c3a75f9152bbd83b45be24dbf1ae07c143b5f66293dada0351768820d94d3bd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 640",
+      "firstSix": "The effectiveness of home safety interventions",
+      "sha256": "a13d9f7367dcacfb95b3dc5d645df07e4e12a495fa0f44c91982a2fe9b8fc924"
+    },
+    "study/43s/sentence/e6389e4b8b6b07526d28@e6389e4b8b6b07526d28997468a29c89859f8a68a1b0caa844e55e9ae66aae66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The evidence for exercise programs in",
+      "sha256": "a6160b3b4ad3a784611a303e3c7a792ea20c423bc810c2efa77acf8b80893a62"
+    },
+    "study/43s/sentence/9db39998221adeae765c@9db39998221adeae765c6da033e7ad5fe2065bec086c26807f64b93a384a809e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Falls that do not result in",
+      "sha256": "6957938f6aaa7f90127712cb04f7f8a50dd581032a18a6326e84f301a6e66383"
+    },
+    "study/43s/row/b56e7f97a4a64660bea3@b56e7f97a4a64660bea33038c45019fe59fb835607c5839720973bcb34081c22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "Hypoglycemia in older patients with diabetes",
+      "sha256": "2e4607f04e6337b6569bb5362490420b3945dee833e306da4e2bc32994b20878"
+    },
+    "study/43s/row/f26bc9f90730cb2a8ae2@f895d38d9ed6e6d87b037aae49561d9e2d57dec9876306fac8f946e8e588462a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "In addition to these more traditional",
+      "sha256": "60c11d53d5e56cb4ec54f12bf0614d765b65e537883abcab8fc6358715a578ef"
+    },
+    "study/43s/row/74f30929ac4118251df2@74f30929ac4118251df2d3345b4671611d76b685db7e6b04361911fe48d5a1bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 640",
+      "firstSix": "can reduce fall risk by 21",
+      "sha256": "5f10041e79d11e56328ec0b6f3288b0f994cff0d4cc6eca6ea3708514aade8d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "A meta-analysis showed that intensive interventions",
+          "sha256": "2d874e77551ef7c5daa9e64f61e52a569229b979ffffaeeab12a7ffb307cbf7f"
+        },
+        {
+          "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "24 For example removing throw rugs",
+          "sha256": "3e22c715e3547b6000a8cf4ea417b250c1a44b1839ee88298b7b8b4372a2d593"
+        }
+      ]
+    },
+    "study/43s/row/cfbc7a2fc889652a52d0@cfbc7a2fc889652a52d025fff0a1d4010c8f0b9d22b7f8d18934b900ff1ca42a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "study/43s/sentence/c8463531b11ee6ef90f3@c8463531b11ee6ef90f3f697eae27ba2e6ba6948158469ccd12065b2aed86d43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Emergency department data for fall-related presentations",
+      "sha256": "40a2671f9a6f073dd22a15557bae902b6adbaa0b4bc2e0de956595e075a0fd1f"
+    },
+    "study/43s/sentence/67a6cf5b7469c0a7bb30@67a6cf5b7469c0a7bb306febb16c4176079df987dacee9e49cb3529c94ce9d95": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cardiovascular assessment",
+      "firstSix": "Prolonged external or internal ambulatory cardiac",
+      "sha256": "f3a150125485cdf303b35cdeb0172ff628d1ff06666a54c9316da19442900a85",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 161",
+          "firstSix": "The monitoring duration should ideally be",
+          "sha256": "a89aeb3f75461ba8fb3337ca3aeafe0505e7b56101ee5530fc0710b8d634374e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 161",
+          "firstSix": "High-risk features on history include the",
+          "sha256": "5db6de72cdbbdd4229441a2b2153b10644b9dac728a04e26b680c1fc1cd5076a"
+        }
+      ]
+    },
+    "study/43s/row/bd2c48cdb9e08e103fdc@6b32c2b54aab1dd5d15ec77f948113394266edc815cc7cfcde0e1f6fa8978423": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "In fact there is evidence that",
+      "sha256": "1d44f9fd0c1d6854a5e6c4325e032d8da204718956ba16645555db75f7844a69"
+    },
+    "study/43s/row/bd2c48cdb9e08e103fdc@2445e056d42330762e6c6b224f7dd5d019b70b9c5ae2ba68271d153ae3956083": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "These findings also need to be",
+      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756"
+    },
+    "study/43s/row/94b66447fd43d949c101@13879b71789ffdb6cba9fe1966b9dcf432df7465066837eb3edc4fe98eb63186": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "A test time 12 sec to",
+      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "The Sit to Stand Test The",
+          "sha256": "a09e6496c740da78a181a25c211a939267fdd4176baf892d15800865511710d8"
+        }
+      ]
+    },
+    "study/43s/row/94b66447fd43d949c101@f403298d4c551c1b5b54b6c1fc06240ef2bc9cbc3df2d9db42a40a74447b8b69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "A test time 10 sec to",
+      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
     }
   },
   "corrections": {
@@ -451021,8 +452343,8 @@
       "change": "235a331a2ea7f33338cef609fb8999df8999f8f2d2cc52a231ab9b581991d6aa"
     },
     "study/43s": {
-      "issue": "join-1070/43s",
-      "change": "6474858b3ca3c0a5f64ea8a73a3815b9a39bb35a489ba1fae830d111dfa4d81b"
+      "issue": "summary2-2612/s43/43s",
+      "change": "ad82ff99b784d8320e832586f3486e3100794ebb382631caa2b03e3712e349cb"
     },
     "study/44s": {
       "issue": "join-1070/44s",
