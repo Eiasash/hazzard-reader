@@ -99,13 +99,30 @@ window.HazzardSimulation = (() => {
     if(active&&!checkTimer)checkTimer=setInterval(check,1000);
     else if(!active&&checkTimer){clearInterval(checkTimer);checkTimer=0;}
   }
+  // The time can run out while the reader is shut or the phone is locked (he fell asleep, he was called to the ward).
+  // Such a paper is not handed in for him: it waits, paused at the last moment it was in use. Time that runs out in
+  // front of him submits as in the exam.
+  // awaySince: null while the reader is in front of him, the moment it was hidden, or 0 for a reader just opened.
+  let awaySince=0;
+  function holdMissed(id,since){
+    const v=read(),s=v.session,now=Date.now();
+    if(s?.id!==id||s.status!=='running'||s.pausedAt||now<s.deadline)return;
+    s.pausedAt=Math.max(s.startedAt,Math.min(Math.max(s.at,since||0),s.deadline-1000));
+    s.at=v.at=Math.max(now,v.at+1);write(v);dispatchEvent(new Event('hazzard-saved-change'));
+  }
   async function check(){
     if(checking)return;checking=true;
-    try{const s=read().session;if(s?.status==='submitting'||s?.status==='running'&&!s.pausedAt&&Date.now()>=s.deadline)await submit(true);backgroundError='';}
+    try{
+      const s=read().session,over=s?.status==='running'&&!s.pausedAt?Date.now()-s.deadline:-1;
+      const since=awaySince;
+      if(over>=0&&(since!==null||over>60000))await HazzardStorage.withWriteLock(()=>holdMissed(s.id,since));
+      else if(s?.status==='submitting'||over>=0)await submit(true);
+      backgroundError='';
+    }
     catch(e){const text=HazzardHealth.plain(e,HazzardHealth.trouble.examPending);if(text!==backgroundError)HazzardHealth.error('simulation submit',e);backgroundError=text;dispatchEvent(new Event('hazzard-simulation-error'));}
     finally{checking=false;syncClock();}
   }
-  function startClock(){check();syncClock();addEventListener('hazzard-simulation-change',syncClock);addEventListener('pageshow',()=>{check();syncClock();});document.addEventListener('visibilitychange',()=>{if(!document.hidden){check();syncClock();}});addEventListener('storage',e=>{if(e.key===KEY||e.key===null){check();syncClock();}});}
+  function startClock(){const back=()=>{check();awaySince=null;syncClock();};if(document.hidden)check();else back();addEventListener('hazzard-simulation-change',syncClock);addEventListener('pageshow',back);document.addEventListener('visibilitychange',()=>{if(document.hidden)awaySince=Date.now();else back();});addEventListener('storage',e=>{if(e.key===KEY||e.key===null){check();syncClock();}});}
   function mount({viewport,readerScroll,onShow,onHeader,openImage,resumeView,preparePaper}){
     // A background auto-submit needs the sitting data, never the display.
     // Wait for both before starting a timer or presenting a saved question.
