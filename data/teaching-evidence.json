@@ -23117,12 +23117,6 @@
       "firstSix": "Level 1 indicates good evidence that",
       "sha256": "c0909844c3c35b5341417e3d89524bfe5732d0132819f03b2b12a9487f1f3d6e"
     },
-    "question/mcq-0b3a1e91eb40ee076419243b/option/0@5184752b05064dc05b299429f3ff844f20b3dfa4f562226b93a7a19d142dd5df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1375",
-      "firstSix": "Bisacodyl is a useful alternative stimulant",
-      "sha256": "bb007abf4363e47e996636457ce292f67d64c99f5a45c1acc209b57a605201c0"
-    },
     "question/mcq-0b3a1e91eb40ee076419243b/option/0@7c82a6b1a847a244722e41564cd3c8d6d367254edc51aa7526076ae054272cbd": {
       "source": "Hazzard 8e",
       "locator": "p. 1375",
@@ -96862,30 +96856,6 @@
       "firstSix": "A rising prealbumin correlates with positive",
       "sha256": "b705abb258c96ab19213d8e7d4f9d8ce5b2e19fc2a2abcda374f65615a817bcb"
     },
-    "question/mcq-4bf8c49aa696a62bd8364e0c/current-practice@6a819e8d92348cf8f2624a5a3ae92df6d2640a3236356cb27287869f754aea5a": {
-      "firstSix": "In order to decrease the risk",
-      "locator": "p. 1361",
-      "sha256": "328dfb16d0a51cab2386a5d2912dd8720cf2c3be4299ae40d958abad520a5758",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4bf8c49aa696a62bd8364e0c/current-practice@8fc972766a9c1e4cc4b4071b487612ccf51ed225e014c61a708cb9dd11212503": {
-      "firstSix": "Treatment for longer than 3 months",
-      "locator": "PDF p. 2",
-      "sha256": "9baf59042210aece94f303beae6102f281f169b62b361359359b7e587d3492c8",
-      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf"
-    },
-    "question/mcq-4bf8c49aa696a62bd8364e0c/current-practice@aa2b93d675327b8f95f9526565e25e8fb1bfd7cbb12cf4b845fda538d8eb34bd": {
-      "firstSix": "The maximum recommended treatment period is",
-      "locator": "PDF p. 2",
-      "sha256": "a3dd99e28a1aab4ee0a63b5574293e111567ec78cc2d52a41085fe79b087c15b",
-      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf"
-    },
-    "question/mcq-4bf8c49aa696a62bd8364e0c/current-practice@c858103f291cde36383aa6f69190a5b719240a7d235828579ce66815fd8949c7": {
-      "firstSix": "Pramin_injection-SPC August_2024-02 1 SUMMARY OF PRODUCT",
-      "locator": "PDF p. 1",
-      "sha256": "20a82ab8924b581b12063a3f69294797e7c62c52309c932b530536723fda2df6",
-      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf"
-    },
     "question/mcq-4bf8c49aa696a62bd8364e0c/opening@803d6c3988e5dafdaa4abbbc6a8a8f0d3b4ba281efed9eeeb283da5680f6634d": {
       "source": "Hazzard 8e",
       "locator": "p. 1361",
@@ -161009,18 +160979,6 @@
       "firstSix": "Therapy with nitrates should be avoided",
       "sha256": "824f4db7e75202bab74e7a3c117326efa9983bbce379ec3999b1d402d93c2325"
     },
-    "question/mcq-811bbe2e4f19b983c1f44c2d/opening@2df9d5f92c1dc8d97e6dba2465a9458a184fbebb55a91229c74ad6265e70d1bf": {
-      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "For patients with ACPO who are",
-      "sha256": "cd909af369523602dbe05866590df0c413e372bc01d1a95dcd9f4c0f91d50b58"
-    },
-    "question/mcq-811bbe2e4f19b983c1f44c2d/opening@353229556cc5b64ad8aca7ca55ff3d246621c89f27ebbc242cada0a8c94d6528": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1362",
-      "firstSix": "It presents with abdominal distension and",
-      "sha256": "67d6e78d7c3fbef5cd27d56282d1ce42f89a60e593e1cbf07c043e7bf0326b8c"
-    },
     "question/mcq-811bbe2e4f19b983c1f44c2d/option/2@90e318c60105822207fc4a5fce58af8229355a2d27c0ee2f85fbc98e20e3db9b": {
       "firstSix": "Nothing by mouth flatus tube and",
       "locator": "p. 1362",
@@ -184326,18 +184284,6 @@
       "firstSix": "Plain Abdominal X-Ray Clinical diagnosis can",
       "sha256": "a2d9d803d171ac8c235444421749f645a50a3a6d58ac70418f226361e9772ea1"
     },
-    "question/mcq-9569f2b9b5070fcbd3eb7175/option/1@a2fab12a9a199480ef625f05dc8adadc864597045b372a14fb8eabc3ca774096": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Overflow fecal incontinence typically presents as",
-      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
-    },
-    "question/mcq-9569f2b9b5070fcbd3eb7175/option/1@ca5e4c5f1776464a159c3280d5575004764f87b54833a797b451f32bf0f64879": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Overflow fecal incontinence typically presents as",
-      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
-    },
     "question/mcq-9569f2b9b5070fcbd3eb7175/option/2@0234c4e0e529cfa3925885bbe451e27200866ec279ad041939716968082df956": {
       "source": "Harrison 22e",
       "locator": "p. 307",
@@ -187003,12 +186949,6 @@
       "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
       "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
     },
-    "question/mcq-9708ad4e7976a81b3ea4b324/option/0@b3cfe80d6f64d09cb8192c58c39e2f0873d0ddec58697d92c770ea4ba0bdcfc1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1378",
-      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
-      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
-    },
     "question/mcq-9708ad4e7976a81b3ea4b324/option/1@5871f36f619f994e0d1a6030591377b524ed29307fbe0e1c0c13faeca095677e": {
       "source": "Hazzard 8e",
       "locator": "p. 1378",
@@ -187022,12 +186962,6 @@
       "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
     },
     "question/mcq-9708ad4e7976a81b3ea4b324/option/2@c02cab5358a79dba2975817025d70611cb02aa954c9a190ed49abbecbbbfb28c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1378",
-      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
-      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
-    },
-    "question/mcq-9708ad4e7976a81b3ea4b324/option/3@ee651a1bb670a9c4b123491d5ed6cab1a5fb61905f2b0755f7e2f104efa694d5": {
       "source": "Hazzard 8e",
       "locator": "p. 1378",
       "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
@@ -197923,18 +197857,6 @@
       "locator": "p. 1358",
       "firstSix": "Discoordination of abdominal rectoanal and pelvic",
       "sha256": "c0220924dad6cd9e51af3ded339226d9e1b567e4cd916213f416122c698f8746"
-    },
-    "question/mcq-a106c2e93b7ced5d12e16004/trap@c4679ea399678a355155ed81443658a8eb0640d890b659d866fe6fc4960e38dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Overflow fecal incontinence typically presents as",
-      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
-    },
-    "question/mcq-a106c2e93b7ced5d12e16004/trap@d2cef9c2c6e3ca6135ee626e4577d3a4545fa5dd51d2ed5593c0ed650fbcedbf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "Anorectal Dysfunction in Older Persons The",
-      "sha256": "6aeb8b20a25b7823201f60d3f45ecbfe42fe1a219b15e80f409615bbb1d3541c"
     },
     "question/mcq-a107f1d68006598cfe6fe356/opening@19ffc60eb58e0d19e142405c45303cd98922eb3e20459de02c7cc7acdd8ddd91": {
       "source": "Hazzard 8e",
@@ -236533,24 +236455,6 @@
       "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
       "sha256": "a2ba55c47a852918aeae422991650be150b5b646192c98e30ec0829a0b84b9b0"
     },
-    "question/mcq-c35e64bb9f1ba0dc91fc878d/opening@9dc4e579edc518b62359693a89498cc07fb386705b20f5df831044d153c12ede": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1358",
-      "firstSix": "Anticholinergic medications reduce contractility of the",
-      "sha256": "17dbf37ca3beb7e19c8f96982f1f393e356744a50500cf6286fe9554bf20c407"
-    },
-    "question/mcq-c35e64bb9f1ba0dc91fc878d/option/0@cb764a620e3dbd954c65993c5012866cbcaf752b7b69458973ef3de3f8ae13f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1358",
-      "firstSix": "Anticholinergic medications reduce contractility of the",
-      "sha256": "17dbf37ca3beb7e19c8f96982f1f393e356744a50500cf6286fe9554bf20c407"
-    },
-    "question/mcq-c35e64bb9f1ba0dc91fc878d/option/0@e10f4ec9ab1763566b1d7c71a636303a4cf99a123c1dee5eade7e05bbb7a0aad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
-      "sha256": "a2ba55c47a852918aeae422991650be150b5b646192c98e30ec0829a0b84b9b0"
-    },
     "question/mcq-c35e64bb9f1ba0dc91fc878d/option/1@29f44d1e41c517cc79e10c2906b02874e772dcc81ff10417b999e93686ab3ca5": {
       "source": "Hazzard 8e",
       "locator": "p. 1552",
@@ -256604,18 +256508,6 @@
       "locator": "p. 1377",
       "firstSix": "Tenapanor is a selective sodium/hydrogen exchanger",
       "sha256": "0e84d7b0b6f2941d92c2446b150f2a65560937d8f0a80f76e41050e01473bd39"
-    },
-    "question/mcq-d671fb5cc9cd33610b8bfed6/trap@99e80b4c279efaa8f21231cf2f7fa1c593dfc9001885b189ac0b2cbafabb0d44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "Linaclotide activates guanylate cyclase C on",
-      "sha256": "944c3a2f3fdad5a5be2b94501185a0c472cdb3f18624e1538a41da92e39fc776"
-    },
-    "question/mcq-d671fb5cc9cd33610b8bfed6/trap@e72cab5a57157938537164da9d957c82d74f98699d925f70de696336f134fdfe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "Linaclotide activates guanylate cyclase C on",
-      "sha256": "944c3a2f3fdad5a5be2b94501185a0c472cdb3f18624e1538a41da92e39fc776"
     },
     "question/mcq-d6748657de083968f8b92b3a/opening@07c2c592dfc7faae8808e0755c16112c5d4021b686d70e0ee715e84d019d281c": {
       "source": "Harrison 22e",
@@ -417347,30 +417239,6 @@
         }
       ]
     },
-    "study/87s/row/617b669e89024bfd27eb@3c52f2fc90de23427f11c3897e07354c19c5b0d5044e98d8697a12d57ccfe4f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "ulatcd motilit increase 1-2 tablets once",
-      "sha256": "45f219a4d9b183af67037196365c8100988fe4a96776412f6cec2036d356dc50"
-    },
-    "study/87s/row/617b669e89024bfd27eb@58552be1f6f048d287eb10d1895017977f529698e474f558fa251faec36fff9e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Long-term use of magnesium hydroxide is",
-      "sha256": "ab4e93090c3a5ef11897ef77d321d9b7165cbe1d2809d5a7c60ce1ee63744e3a"
-    },
-    "study/87s/row/617b669e89024bfd27eb@d86ffa61eb0ad8de72fa0379e4e138ccbb47d4c699a680e6373fa01e005ae55c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Regular use of phosphate enemas should",
-      "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
-    },
-    "study/87s/row/617b669e89024bfd27eb@eda25f8816df6f857dcf5c8ac7900b2b444751432576c8c0348c5e108024c896": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "oil 15 30 mL once daily",
-      "sha256": "bd7a8eb98d8fbaf6cef744df31cfa124784a56a76e40279a166e2c1882d19e68"
-    },
     "study/87s/row/61816129a6ad7c8d0965@61816129a6ad7c8d0965e3c059ea947dca8339056ade3525b65b1de5be44d939": {
       "source": "Hazzard 8e",
       "locator": "p. 1311",
@@ -475953,6 +475821,198 @@
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
     },
+    "question/mcq-4bf8c49aa696a62bd8364e0c/current-practice@0feefbe6b2e00bcbe3830285f11d60e504d1870622f3d28b278864d74692ee2c": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Avoid unless for gastroparesis with a",
+      "sha256": "1c2d0d2113c7175cc8641d11e84b40e6092776452a8834c4263ce99ea00a2ec7"
+    },
+    "question/mcq-a106c2e93b7ced5d12e16004/trap@980f60a4e160c3ed12e3ce42c1fb71e06373723f6ecc2457560158b07f014243": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1304",
+      "firstSix": "Decreased rectal compliance occurs with aging",
+      "sha256": "594febbcc50fee3adfe6b561776e8e335fc15b57db3eaa1c13ee1cfb144a749f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1357",
+          "firstSix": "Anorectal Dysfunction in Older Persons The",
+          "sha256": "6aeb8b20a25b7823201f60d3f45ecbfe42fe1a219b15e80f409615bbb1d3541c"
+        }
+      ]
+    },
+    "question/mcq-9569f2b9b5070fcbd3eb7175/option/1@b58da076ef49ee5a3a9b592fd58b0e45c72820be11e0b976d1edce03519691d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 307",
+      "firstSix": "230 but additional causative organisms that",
+      "sha256": "07dfa43a5a207be98013a1838ffa1b58325cfbd8725edbe695a71f9c50413070"
+    },
+    "question/mcq-9708ad4e7976a81b3ea4b324/option/3@1c867462a29e678b0b9c3ecd88f483865858e0a44099c9553422121501df8d6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1378",
+      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
+      "sha256": "91e2abe825951dd77782f55887e727d78d30c40e1335c501ce74f68d5374ef8d"
+    },
+    "question/mcq-9708ad4e7976a81b3ea4b324/option/0@819fa572348834362172f6eadffa83444edcc875a93f6d52369a6048435187ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1378",
+      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
+      "sha256": "91e2abe825951dd77782f55887e727d78d30c40e1335c501ce74f68d5374ef8d"
+    },
+    "question/mcq-c35e64bb9f1ba0dc91fc878d/option/0@c6f17c2ebd4394d9a2174d421fe66104b8c0b82deaba9d6e71839312cdb983ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
+      "sha256": "a2ba55c47a852918aeae422991650be150b5b646192c98e30ec0829a0b84b9b0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1358",
+          "firstSix": "Anticholinergic medications reduce contractility of the",
+          "sha256": "17dbf37ca3beb7e19c8f96982f1f393e356744a50500cf6286fe9554bf20c407"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1379",
+          "firstSix": "For rectal outlet delay or a",
+          "sha256": "a7a301458857ca890ded2f6c6daa140a3d6bf84ea4efd8a39fbdea8c4cc27ee8"
+        }
+      ]
+    },
+    "question/mcq-4bf8c49aa696a62bd8364e0c/current-practice@77fabe55edecc31e21e4e6165be4393b4fa14777c2fd66635e188938d365ae3c": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The maximum recommended treatment period is",
+      "sha256": "a3dd99e28a1aab4ee0a63b5574293e111567ec78cc2d52a41085fe79b087c15b",
+      "also": [
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "In patients with diabetic gastroparesis the",
+          "sha256": "f58a393d7a030367af48a5dedd3686e0d1282e89d4d2dfc7b57a028931b1366e"
+        }
+      ]
+    },
+    "question/mcq-9708ad4e7976a81b3ea4b324/option/3@3f8b0e5f7f16b76acc956d021230b69a8d9c3298639d8f69295a474c45ba70cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1379",
+      "firstSix": "In patients with colonic impaction oil",
+      "sha256": "7452f34d4acb4d66840869fa515784965fcb20e2288891629cecead010607748"
+    },
+    "question/mcq-a106c2e93b7ced5d12e16004/trap@98158252d4b3ecbfa2fb6a8e6bea2ea7143e82bdb410959f292d62f2a085d07f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1304",
+      "firstSix": "Decreased rectal compliance occurs with aging",
+      "sha256": "594febbcc50fee3adfe6b561776e8e335fc15b57db3eaa1c13ee1cfb144a749f"
+    },
+    "question/mcq-d671fb5cc9cd33610b8bfed6/trap@f8a3d9ee8e6fb9a6d3e32ab187653002ced837d011034e59c6ea462e85b441bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1377",
+      "firstSix": "Linaclotide activates guanylate cyclase C on",
+      "sha256": "944c3a2f3fdad5a5be2b94501185a0c472cdb3f18624e1538a41da92e39fc776"
+    },
+    "study/87s/row/513ea552c7783d49e87b@3c52f2fc90de23427f11c3897e07354c19c5b0d5044e98d8697a12d57ccfe4f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "ulatcd motilit increase 1-2 tablets once",
+      "sha256": "45f219a4d9b183af67037196365c8100988fe4a96776412f6cec2036d356dc50"
+    },
+    "study/87s/row/513ea552c7783d49e87b@58552be1f6f048d287eb10d1895017977f529698e474f558fa251faec36fff9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Long-term use of magnesium hydroxide is",
+      "sha256": "ab4e93090c3a5ef11897ef77d321d9b7165cbe1d2809d5a7c60ce1ee63744e3a"
+    },
+    "study/87s/row/513ea552c7783d49e87b@336ccfc39e4504eadd31630e472df08ded756e205454a4e15918f7c27c9f8744": {
+      "source": "hams/Hams8e-ch20-Constipation-and-Fecal-Incontinence.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Sodium phosphate enemas should not be",
+      "sha256": "442f450b4aee11213f9872c5cd76856a5d09ef01678271bd3104acf46148a98f"
+    },
+    "question/mcq-c35e64bb9f1ba0dc91fc878d/option/0@bbada4174888ded18b5875e6d5b0488bf40e19b569acecb0da0bcbe430be6976": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
+      "sha256": "a2ba55c47a852918aeae422991650be150b5b646192c98e30ec0829a0b84b9b0"
+    },
+    "question/mcq-d671fb5cc9cd33610b8bfed6/trap@40a5624f10ffcc8fa62016e0ead27477d9b3b5fcc4c582b815b6a1b072ed9454": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1377",
+      "firstSix": "It is classified as a prostone",
+      "sha256": "eaeeffbfc4f5f616d2b763f4b122922513ab9945b33750d58482a2d60b8a2528"
+    },
+    "study/87s/row/513ea552c7783d49e87b@eda25f8816df6f857dcf5c8ac7900b2b444751432576c8c0348c5e108024c896": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "oil 15 30 mL once daily",
+      "sha256": "bd7a8eb98d8fbaf6cef744df31cfa124784a56a76e40279a166e2c1882d19e68"
+    },
+    "study/87s/row/513ea552c7783d49e87b@d86ffa61eb0ad8de72fa0379e4e138ccbb47d4c699a680e6373fa01e005ae55c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Regular use of phosphate enemas should",
+      "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
+    },
+    "question/mcq-9708ad4e7976a81b3ea4b324/option/0@0c7a150deb7bf11f8c96d4e24a0acb041b61623e7745cd2334115cad82ffad1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1378",
+      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
+      "sha256": "91e2abe825951dd77782f55887e727d78d30c40e1335c501ce74f68d5374ef8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1376",
+          "firstSix": "PEG treatment of fecal impaction in",
+          "sha256": "2075fbcd1482086dd71102263668c7e52fba8fab88191083e6341bd582cc543d"
+        }
+      ]
+    },
+    "question/mcq-c35e64bb9f1ba0dc91fc878d/opening@1fa2196f0766f6287d46efc215f8dce71e9d285dcb36ade172d2ec2da7a4811d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
+      "sha256": "a2ba55c47a852918aeae422991650be150b5b646192c98e30ec0829a0b84b9b0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1358",
+          "firstSix": "Anticholinergic medications reduce contractility of the",
+          "sha256": "17dbf37ca3beb7e19c8f96982f1f393e356744a50500cf6286fe9554bf20c407"
+        }
+      ]
+    },
+    "question/mcq-811bbe2e4f19b983c1f44c2d/opening@11b15002479c37629a69e8f27b1fb5cd129dd15781c25215089523cb22aa0e70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1362",
+      "firstSix": "It presents with abdominal distension and",
+      "sha256": "67d6e78d7c3fbef5cd27d56282d1ce42f89a60e593e1cbf07c043e7bf0326b8c"
+    },
+    "question/mcq-0b3a1e91eb40ee076419243b/option/0@b34a19e76a3e4cf2afb1f7a5a0625337c7877093cb3946769518382d2a681f00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1372",
+      "firstSix": "Availability of published evidence is poor",
+      "sha256": "1687948df7479fe5b9c17ccf453eb918622a372eaeb76857bd034e0c0ef6e25b"
+    },
+    "question/mcq-9569f2b9b5070fcbd3eb7175/option/1@c34a9494e02e3b929924e97b8601e076b9e6415ff2806f924c72a9c5ce85f01e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1363",
+      "firstSix": "Overflow fecal incontinence typically presents as",
+      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
+    },
+    "question/mcq-811bbe2e4f19b983c1f44c2d/opening@7fac246c657204314e53daa4bafdf8fe10d1700903a1d017fe1593fe4e291b7b": {
+      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For patients with ACPO who are",
+      "sha256": "cd909af369523602dbe05866590df0c413e372bc01d1a95dcd9f4c0f91d50b58",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1362",
+          "firstSix": "Nothing by mouth flatus tube and",
+          "sha256": "f49dd8dc1d509f03dce932c3c138852670dbd38bec57e261af7516d633f708f7"
+        }
+      ]
+    },
     "question/mcq-94046bbc8c7e9ec313c279d7/option/2@bea4c378142b9d4c96d417af473abc454318467a577becf9260dd623ce23b42e": {
       "source": "Hazzard 8e",
       "locator": "p. 828",
@@ -524398,8 +524458,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-0b3a1e91eb40ee076419243b": {
-      "issue": "explanation-contrast",
-      "change": "77f7b87983afb1904a87f4e323405085c5388c6c7b9d8a84d819d96b03f5c99d"
+      "issue": "t3-2612/s87/mcq-0b3a1e91eb40ee076419243b",
+      "change": "613892f8e5a6f2866c924189f609be90d1c5b2722f83aa48ae94f226ff2f2cf4"
     },
     "question/mcq-0b42c26088729d1e1829b430": {
       "issue": "lost-facts-2612/mcq-0b42c26088729d1e1829b430",
@@ -531438,8 +531498,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-4bf8c49aa696a62bd8364e0c": {
-      "issue": "lost-facts-2612/mcq-4bf8c49aa696a62bd8364e0c",
-      "change": "f67864608430f3808b8538a64fff89f20570dd009edd5a4895ebbd8bc331cd88"
+      "issue": "t3-2612/s87/mcq-4bf8c49aa696a62bd8364e0c",
+      "change": "90cf0c93e3899f1d3483b1bde53b103d08e2685ee705b66af88a9dfef6391876"
     },
     "question/mcq-4c08f69c642e1120eaa67add": {
       "change": "d4ec33b977dec7b9dbf2f1205c08d0b98b917cdc30798490c6ae0ed3c17b198e",
@@ -537258,8 +537318,8 @@
       "change": "d2c93a5d67eb6dcd08ff06b111bcc5425463ce0a4bf059de4a0f119211ef43f8"
     },
     "question/mcq-811bbe2e4f19b983c1f44c2d": {
-      "issue": "explanation-contrast",
-      "change": "46e2e17d84ebb59a947d22717f8601b3bbad96ae233f289d8c3cdf0c51b2cd71"
+      "issue": "t3-2612/s87/mcq-811bbe2e4f19b983c1f44c2d",
+      "change": "781a88fe856d620ca378f64e32b5893c97df3d2f21c85de13454f8ee8adba62b"
     },
     "question/mcq-811eb39f216948d33993fb43": {
       "change": "49b9535625bf31855f756656f85e777e5f94ffc12d6fd1f60d42644c3b35ac61",
@@ -539418,8 +539478,8 @@
       "change": "1b110ec3066048832b659924e6545583ee033c0273a496f82f6716283a6780f8"
     },
     "question/mcq-9569f2b9b5070fcbd3eb7175": {
-      "issue": "explanation-contrast",
-      "change": "7864ddf9cb46f256fb86b057081aa24d682ac2071ba12fdf3f435b8a286a16eb"
+      "issue": "t3-2612/s87/mcq-9569f2b9b5070fcbd3eb7175",
+      "change": "fb981942edc3ae5d69f20c141d0ad19517f0fb7c406be471afb401c9495b023c"
     },
     "question/mcq-9570e0fc78c6ddd6d685d270": {
       "change": "3e78f2a24b4a6c919c814d51142f1590fd10f145ddb938636cd55a1225c68753",
@@ -539634,8 +539694,8 @@
       "change": "51d8b09cd593d41b7165702695e7e1796c8214166e1646242f98fe9179f333b2"
     },
     "question/mcq-9708ad4e7976a81b3ea4b324": {
-      "change": "8b475710e7297154a1456a2882d6ff88a0aeaf7704b531af5aaa02742933909f",
-      "issue": "explanation-contrast"
+      "issue": "t3-2612/s87/mcq-9708ad4e7976a81b3ea4b324",
+      "change": "e68ffe361cecaf863e42413cde4e69c7d0b4b579896e4be043f13fb1410f1382"
     },
     "question/mcq-970b362c386272a2268b3002": {
       "issue": "explanation-contrast",
@@ -540686,8 +540746,8 @@
       "change": "4feb6d4aa1e66a08cb30b44b27eed5030d4ff41127316e09578fd2c44681b8b0"
     },
     "question/mcq-a106c2e93b7ced5d12e16004": {
-      "issue": "official-explanation",
-      "change": "94bdbdd9737df5f653ee13d0c97d2364d54ae074a820146f5821878e517bb312"
+      "issue": "t3-2612/s87/mcq-a106c2e93b7ced5d12e16004",
+      "change": "f7f0cf4010da2ad8bba1de62ec403cced463c5ae49345d1eee50cee75496786f"
     },
     "question/mcq-a107f1d68006598cfe6fe356": {
       "issue": "explanation-contrast",
@@ -544238,8 +544298,8 @@
       "change": "ce32732ae422f42826f8583195af58d91ab836ce306321a7f9c74bc04ab548a5"
     },
     "question/mcq-c35e64bb9f1ba0dc91fc878d": {
-      "issue": "lost-facts-2612/mcq-c35e64bb9f1ba0dc91fc878d",
-      "change": "be2bc56134d938001b34178a1fb822ce41555eef772506b92b6d38fa0ad344e1"
+      "issue": "t3-2612/s87/mcq-c35e64bb9f1ba0dc91fc878d",
+      "change": "8d5bff6603aec4002192c6523b56882806de293f305a4e76f5d2270bd52c6489"
     },
     "question/mcq-c3651b79a2bff9be9d6167d3": {
       "issue": "explanation-contrast",
@@ -546150,8 +546210,8 @@
       "change": "1551a8b9174db8aea2cc0a96c1693c69fc793ebb9d61bf4f29dd8d33c7264fea"
     },
     "question/mcq-d671fb5cc9cd33610b8bfed6": {
-      "change": "d02732b64f665dd7ac2b6457b100efbf3c7c2c239adaff0e319cfa3a505a67a8",
-      "issue": "explanation-contrast"
+      "issue": "t3-2612/s87/mcq-d671fb5cc9cd33610b8bfed6",
+      "change": "b78145a7bc1bd17a421ac3f193ddac22cd88f8e90c3e67b961ef96ba056760bc"
     },
     "question/mcq-d6748657de083968f8b92b3a": {
       "issue": "explanation-contrast",
@@ -557054,8 +557114,8 @@
       "change": "96c4cdd8d5cbc9ece130895cb71e314b7a4b65bbdfeb273a7f425aa9333512f1"
     },
     "study/87s": {
-      "issue": "summary2-2612/s87/87s",
-      "change": "72b1232979be1a9af05ea2803481b0c555bb97d6d83118d300e1adc0eb9a9edf"
+      "issue": "t3-2612/s87/87s",
+      "change": "bb3996c98fc74267888c0f088132c7e74d47d9eb13a2bc68e479aa7fe6a924be"
     },
     "study/88s": {
       "issue": "summary2-2612/s88/88s",
