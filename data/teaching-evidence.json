@@ -464603,10 +464603,10 @@
       ]
     },
     "study/39s/row/c7b47b1714d1fd5be71e@e883ea698f8c064ce52825059dbf0968e1328c35aec6a69de77b8e105489082b": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "We recommend limiting the increase in",
-      "sha256": "c62b255dca0ae363ec8475f32df2679e9734d37f081127c486627abab51fb6c7"
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "As for hyponatremia correction of hypernatremia",
+      "sha256": "a567295cdb8f57f79bc2660997a03d5e4543e5c7c21306fae981fb02ab7177a1"
     },
     "study/39s/sentence/812465b7c0bc6442fa87@812465b7c0bc6442fa87eaa78b42631d64df168de2ba9ca283629e3e041e6e64": {
       "source": "Hazzard 8e",
