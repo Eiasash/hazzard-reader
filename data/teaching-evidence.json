@@ -111850,41 +111850,11 @@
       "firstSix": "It is even more prevalent in",
       "sha256": "3fdc34f5a0540801f9b02973406bd3e6c85e65cb526409d5cd6cbe63c49c9ab9"
     },
-    "study/63s/sentence/7ec8564d151e135950bb@7ec8564d151e135950bbeb7deeeee05cb4d668e33693ba1dcd072358575762ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Spontaneous parkinsonism is a hallmark feature",
-      "sha256": "df595daabb5cf59e89e846f409888d5e2b56df3a8bd3bc96e89fdc3bd39d0d8f"
-    },
-    "study/63s/sentence/8c3812a0a90e0194383c@8c3812a0a90e0194383c4f2f3703ed461484e48bff584c4b5fa9c2aa72b1ac88": {
-      "source": "guidelines/PMC11235832-EAN-2024-ALS-guideline-fulltext.xml",
-      "locator": "section: 1e. Tofersen",
-      "firstSix": "In patients with progressive ALS caused",
-      "sha256": "f047cd98cf2fa7bee4f533e9dc47631863870776024f65a23b8bf214d355a6f2"
-    },
-    "study/63s/sentence/967f3207cfddc224bee3@967f3207cfddc224bee348b74e9644093f404933b8c8a601cb7d672a973cb8d4": {
-      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
-      "locator": "section: Biomarkers.",
-      "firstSix": "Probable DLB should not be diagnosed",
-      "sha256": "edfb1cf446866b3505398bcdc33605dcb2713349a7ab1fccbba6e4b507fb493e"
-    },
-    "study/63s/sentence/99349daded572cd99805@99349daded572cd9980506e24c0c0263f5fdd0f891123e3abf010d984124c8dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "RBD occurs in 85 of DLB",
-      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
-    },
     "study/63s/sentence/aeca39b7f6a96c55d6c9@aeca39b7f6a96c55d6c9cdc39922360b93763ceb92350ffd404c2f4af7ff4a81": {
       "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
       "locator": "PDF p. 16",
       "firstSix": "151 Rapid eye movement behavior disorder",
       "sha256": "31542f9aef1f688afe6adbcf309a2f858c47b8a536fbb765436911fd0ee0eb3d"
-    },
-    "study/63s/sentence/f46d5c1b3ae683295e9e@f46d5c1b3ae683295e9efd7239e8755ebe5cc7c6e649260f67161245249633f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "About two-thirds of DLB cases will",
-      "sha256": "33e9a5fb78f9ea206d6b8c3f634752f21f214e5d7d26353d189a8b22e0f9cf0d"
     },
     "study/64s/sentence/0495a4f2fe97eb5a38b3@0495a4f2fe97eb5a38b36fda82cd096ed256468b8edbd7097ea0a38a0b246c2d": {
       "source": "Hazzard 8e",
@@ -145009,461 +144979,11 @@
       "firstSix": "While vertical gaze palsy can be",
       "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
     },
-    "study/63s/sentence/775a58bef07b118c530b@775a58bef07b118c530b5eac57aac93c3772fba943f1fa9c9353617f0e27268f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 981",
-      "firstSix": "Emphasis should be placed on the",
-      "sha256": "2c3114d9e1c3681453446c2df6f0d227eb37c3406531929569e87a67ba282de9"
-    },
-    "study/63s/sentence/14b76cc705369d07f7bf@14b76cc705369d07f7bfe5c38b645b5da3e6fbcddc4e33e56e7a4df285731e64": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In the revised schema core features",
-      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
-    },
-    "study/63s/sentence/d53cbbbeb05b4fe53e19@d53cbbbeb05b4fe53e199764f617456143625bddd089ee705512f1374d23b55d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "The presenting symptoms of MSA are",
-      "sha256": "1949ad7644fbd5411f2c4f8461b780fff4a2eefef472df0beb65c0ed5edd1e9b"
-    },
-    "study/63s/sentence/c009f0a9e4a57a709924@c009f0a9e4a57a709924c55f9129ff3e02afc974a4cbb42c3b402a8f4bb4277d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "Patients presenting with primary behavioral deficits",
-      "sha256": "dfdd0a09cdc1b09e14e5553729098b9eb593509a8642942315af01f3192aa26c"
-    },
-    "study/63s/sentence/06d45641dda4c8e4b91f@06d45641dda4c8e4b91f53588a10b938ffce28a26fce6ef111da9a6cacea6410": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "History of falls and dysphagia with",
-      "sha256": "1ecdf650a9a634544f30518e66368d3749ffecde6abf8dcbffd036cde5001abb"
-    },
-    "study/63s/sentence/a5bc0cdcd33467169d36@a5bc0cdcd33467169d36bef23131dc54bcbd98f5f84e2b7c686d5b656d32f328": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "CORTICOBASAL DEGENERATION CBD is a tauopathy",
-      "sha256": "a9a5b6d6abffb2f14eeccb4353fd3889964d7c71f6aa38c22798dc95415e1b28"
-    },
-    "study/63s/sentence/6753d2d109521b7e902e@6753d2d109521b7e902eedf078f914645981f6f6584fc4e3c1178a29ed22bd3f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "Upper motor neuron findings include spasticity",
-      "sha256": "b72da51e0482d3b1b8c504ce3e4f33c2bdb080f133a1202d6736e8093195501d"
-    },
-    "study/63s/sentence/f257dceb00f8fed7203f@f257dceb00f8fed7203ffd99e926416eb6679f89db9ba84f891d3a8d8244f591": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "The examiner should test ocular pursuit",
-      "sha256": "bff9ed332452d6edbf79f0c69f59499a17a779aecdad11a1f1fd3ea2af2ff0cf"
-    },
-    "study/63s/sentence/254f0a1d4362e85a4ca0@254f0a1d4362e85a4ca04cbda075b946d2ff23455eaf71a5b8c59a681a869a1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Abnormalities in vertical gaze either reduced",
-      "sha256": "9e4e081f389a01ea8e15c173eb9ed99777c2254788dcb3f4226163b59cc454f2"
-    },
-    "study/63s/sentence/6513c70143c4a7e4130d@6513c70143c4a7e4130d5c9be56e842356c770abc2bcc03fe38abe6dbaf33edf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Horizontal gaze abnormalities are more typical",
-      "sha256": "d45ecbed52761a6dd4ed3dd6ccb61670e7acf32277ee81f7be092b24528fa1c8"
-    },
-    "study/63s/sentence/44cefe1ae63ae0bee974@44cefe1ae63ae0bee974e6fc912c4bd48f7d3954150ab0be41a955e134c38b93": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Confirmatory imaging and laboratory work and",
-      "sha256": "5e4106add4d3755209e623b67d706bd609754731150babf232258e62f6fc2dda"
-    },
-    "study/63s/sentence/96340f84d4a06e7c1b82@96340f84d4a06e7c1b8293f050391e70296b669a157552c6968b267c97c834d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "Both SPECT and FDG-PET demonstrate bilateral",
-      "sha256": "9f8522a9c42c57827d4829c7861817cd972ecb9ddd1c809e43caafae4eb8efcd"
-    },
-    "study/63s/sentence/cf22c07913f33a469a97@cf22c07913f33a469a97ff5bf5bfa72852555b0ed5adf169a6a34237027aca1f": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "F-fluorodeoxyglucose positron emission tomography FDG-PET scanning",
-      "sha256": "d7fe5a9c3295c419576d2f992a727107482e9800c9586b5ab690b187e2a3331e"
-    },
-    "study/63s/sentence/bd98500911cd67f534cf@bd98500911cd67f534cf72f443c3c05f55749f3df2547437a1711d8701db9fdc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "study/63s/sentence/9f401e6d95ee5b558f77@9f401e6d95ee5b558f779477f140c698460ee3b5bde3688febeef12a77d6058b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "study/63s/sentence/fb157da6bdde8f7bf5eb@fb157da6bdde8f7bf5ebe2595f35b749ac265671dfb9d6fa5cb6139768beda43": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "In the DLB diagnostic criteria RBD",
-      "sha256": "eaf4308d4f1bf89d888596e49dc60ee67fe6c5e60cc0752754565993cfa09873"
-    },
-    "study/63s/sentence/952d5da500b08adfaeca@952d5da500b08adfaecaf4e054dcb673d78b335c8d9dddab003ecbc3d4bb736f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "The degree of cognitive fluctuation can",
-      "sha256": "025f7be3bc45511f9af7f96a1b1d031517a520f335860ab4e3a8fe0cfde6ed17"
-    },
-    "study/63s/sentence/66aa4cd4d5d3149b4c8a@66aa4cd4d5d3149b4c8a4ad44771f0c8cabc38ef66e90833bef402ecfbb13557": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "The clinical course of DLB is",
-      "sha256": "71fb03bd5612b52c629e2cf10b284c76d6e75d8d9c22dd17d732148599933db7"
-    },
-    "study/63s/sentence/412d6916d58baeccd1a1@412d6916d58baeccd1a10cc4b80befc644eef1f1a88abedaf02c8f6542595314": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "Patients with DLB should be tried",
-      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
-    },
-    "study/63s/sentence/9831b195180fc72e622d@9831b195180fc72e622dd76d68876d8f0b81cfb8eb6271bf8df60894d76b4163": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "Symptomatic treatment with levodopa can be",
-      "sha256": "87047787f6e8756315c196b35f02a164b1b1f83b6b07ef23dbcd32ef36057aff"
-    },
-    "study/63s/sentence/9a27748c443599fb3b5e@9a27748c443599fb3b5e37897a040f92fd570bd444e0a5b6eaf83bf5a880ce4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "RBD if severe can be treated",
-      "sha256": "97bef4c2d70b3b570201144b1894448c302532efa779e01e65ee727c2f8611fd"
-    },
-    "study/63s/sentence/de16599ba7bd434e5eda@de16599ba7bd434e5edac1466041bf0bf8edd6da2fe09c2010bb5425435ee561": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Mean survival among postmortem confirmed cases",
-      "sha256": "3c534c9424cb1005a10a1eafdb640d4b2e899148c455bee2f64661484eaef6e4"
-    },
-    "study/63s/sentence/1456d789e2093f745fcf@1456d789e2093f745fcfcdb1644f29eb377a2c7db5706b4395ab5e919b07da90": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Cases of rapid progression to death",
-      "sha256": "a63bc45260a5325afc6a8636ca4cefd8fee7555cf4a5b4410012f5e88a6444ea"
-    },
-    "study/63s/sentence/46560588753fa92ede01@46560588753fa92ede01f6499dd25069f135fcbd2cf4775f8f38c4548159022b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In contrast research criteria for DLB",
-      "sha256": "47c1b2dbf0e2c6acbe693eecb0a6356a3914cc10859386405b17ff2dd4b37283"
-    },
-    "study/63s/sentence/fb61ae76fe024e13a20d@fb61ae76fe024e13a20d043012a29e9f73466cba96cebf572047886f213326b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "Approximately one-third of older Parkinson disease",
-      "sha256": "9ffa5b6146cd5bae4753eb65501a4cefc7759d446d169e2dc1dde53515a626ec"
-    },
-    "study/63s/sentence/9ebe80fac04c581a5a76@9ebe80fac04c581a5a763782d4c002a0fb91be51456c3c6ffd71f2cb0b52828a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "Possible predictors for dementia in Parkinson",
-      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
-    },
-    "study/63s/sentence/3a8eaa82ba841a88eade@3a8eaa82ba841a88eade74fbe1a9f0eec150bdc211a78f9e5575a1939b355601": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "Depression and visual hallucinations may increase",
-      "sha256": "cf8cc6a1bc21a639004f68a2e36fa16e5f49e29a80ac871c51301dc59ff5edcd"
-    },
-    "study/63s/sentence/8a1f63ba0cebc652d829@8a1f63ba0cebc652d829b42e0ee07e2d9d7e3672da3b42d1d43764827cca25ea": {
-      "source": "Harrison 22e",
-      "locator": "p. 199",
-      "firstSix": "Cholinesterase inhibitors are being used to",
-      "sha256": "90f11338f8a3fa091ddcef8f750eb16288257d36e53419ee113dbd23755a0e6c"
-    },
-    "study/63s/sentence/3c06c2cfd27bc0f9c285@3c06c2cfd27bc0f9c28537fd762389a0b37631647e216670b3bb11ebed90a388": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "The mean age of onset is",
-      "sha256": "c38ce4e5b7f94fab6783902db74f8d218fc1bfeff7e6b78ed9e916bc11f0c699"
-    },
-    "study/63s/sentence/9fd0c228f985fd2e7488@9fd0c228f985fd2e74881844fc284c6c8baced438409864bc8c42f2fee0c241a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "As with DLB and Parkinson disease",
-      "sha256": "2b2e715557565659f9a32bb68b4f2e95509b6295846c2c97d076392178620d86"
-    },
-    "study/63s/sentence/ae8656144478b8e4e928@ae8656144478b8e4e928a339aa1cd92ddc546818460483d10e5cadffbbed1a81": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "Parkinsonism MSA-P is prominent in most",
-      "sha256": "df82d9893568705513e2d60ec9471b40998ee746a9367417693d3935892f9a99"
-    },
-    "study/63s/sentence/ba9a49415e54dce858a4@ba9a49415e54dce858a4dda0a5b68cb9e5bef9136013fec7810f76397fd525ce": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Autonomic symptoms include orthostasis erectile dysfunction",
-      "sha256": "f7d006913ee7d3cb0e503650190af7641beda371e88bf64c9b175f7425263438"
-    },
-    "study/63s/sentence/d8f36bb3bcb75712319f@d8f36bb3bcb75712319fa959b9c098e9ceae6db388265667d6504e14135cb39d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Diagnostic criteria for the orthostatic component",
-      "sha256": "6f0737ff7aee110e8a0b4b6ff0d12053881c4770d0c5cb0202316b505e7dff54"
-    },
-    "study/63s/sentence/8c63994b3570244435c6@8c63994b3570244435c6c00983dfb04e74c088bb3f66352690c7ded1f0485865": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "RBD occurs in 85 of DLB",
-      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
-    },
-    "study/63s/sentence/2442929b2563f87e0c1d@2442929b2563f87e0c1d343d23dbc34a14ce2bce51ee0d982189549926a49d82": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "There is emerging evidence of higher",
-      "sha256": "40dffc77dda004435d2659126c112c7adf4d3f7a4de6294eac7ae3293025b4f0"
-    },
-    "study/63s/sentence/87ec5e9e7fbced77300b@87ec5e9e7fbced77300bec2c85d84ee0ece1fb50e77d35c041ca68d7126cfee0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "A characteristic hot cross bun sign",
-      "sha256": "6348ae02a0c80488d4c88e29072ae32a2cff75915072a64476505767475b4739"
-    },
-    "study/63s/sentence/3c69c902bbe746692537@3c69c902bbe746692537ccebce97514900ded7462b77239d341a15db295a950f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Brain MRI changes occur in some",
-      "sha256": "9e6f3a525feff38fd6f12eca80ec70ceb2bc82854f2f3b3a1d101072299d4516"
-    },
-    "study/63s/sentence/e9096aa114567842ed51@e9096aa114567842ed518810c023d060783163309e4f266088a95aa60b414b80": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Treatment is generally symptomatic with about",
-      "sha256": "51f059589478d4dbe2ee7c2cbe967b5b8a73421189606649dfc5d248caaba166"
-    },
-    "study/63s/sentence/8ca655d26517d0f66a8c@8ca655d26517d0f66a8c45461c1f43767ea1194a1e7c7fad7c13a7ae25a5a431": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Pharmacologic approaches designed to increase sympathetic",
-      "sha256": "0840ba33136512e719d1e8c765cb050bdca845457029e249f433ecef9e0e90f2"
-    },
-    "study/63s/sentence/b444992c165ddb6057b1@b444992c165ddb6057b1479df15fc690a48d4ddc014b1a5b7af04121a472d1f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "Death typically occurs within 6 to",
-      "sha256": "943daffd4f811fa5e82b403749d75363bfab7eead41955b0b80a458d495ad36c"
-    },
-    "study/63s/sentence/975c7035634e720f6b1b@975c7035634e720f6b1b976ccde289609b9d609700033532bf2e1f08ec5b4a8d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "The core anatomic feature of FTLD",
-      "sha256": "a3d7bc737cb6fa21a90935de108d5041fa614012b5f0141dd6d62ffac57af844"
-    },
-    "study/63s/sentence/15a2a77bc0d2561dab97@15a2a77bc0d2561dab9719a9303514229864f836a524b72d5a609efffeab0518": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "The neuropathologic basis for nearly one-half",
-      "sha256": "adb0c5b05ca2ca1319a6ac8f4cc093aaadd0a3d05f00fb569501deec4b82481d"
-    },
-    "study/63s/sentence/077988f76e22362c3dc3@077988f76e22362c3dc356ab9e37f036fd948bd4e0eac616f3fa11e354e6c586": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "These inclusions were shown to contain",
-      "sha256": "64ca7bf022939a13857128f0f78e56550f8bb13ca5b421055f806ace7088b4a1"
-    },
-    "study/63s/sentence/9d98b9689b4e12c94374@9d98b9689b4e12c94374b6a0f24d6bd34c398be3a1beaf035d372c3d4ce6caf2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "Less than 10 show aggregates of",
-      "sha256": "da7cc4bff8f90b472cfd43641ce14c6a43b133a3e4fd10ff218864e45b2efe4e"
-    },
-    "study/63s/sentence/aaad979406b29ba7c0b4@aaad979406b29ba7c0b440634dcabba7e1a0c924ec23e948207883ea54ff7311": {
-      "source": "Hazzard 8e",
-      "locator": "p. 990",
-      "firstSix": "Pick disease is usually associated with",
-      "sha256": "941db98ae6e8dc3deab02e3beef9d6a33d460df4cd98831825b7bf0888c66307"
-    },
-    "study/63s/sentence/44e4d0491ce7b0a25bfe@44e4d0491ce7b0a25bfe83ccf56735da7e9385460ec82f000514092c0a32eb21": {
-      "source": "Hazzard 8e",
-      "locator": "p. 990",
-      "firstSix": "PSP and CBD in contrast are",
-      "sha256": "a7ffbdbe48e2c9f7f1f70669603d8a7b7fa46b2af4e415ea92c7ab86c8a9a10f"
-    },
-    "study/63s/sentence/6238697f6723645cdcd4@6238697f6723645cdcd44a551ea9621ff33938da06eb7ad03e85be5eaa5c8388": {
-      "source": "Hazzard 8e",
-      "locator": "p. 990",
-      "firstSix": "In 2011 a mutation in the",
-      "sha256": "7be6f0faaf28b7c03b3cf7e1952ab74f5fdbe38451f7fa94b9ae8cf71c51fc06"
-    },
-    "study/63s/sentence/4d4add828c011441d54a@4d4add828c011441d54a64bc5c81fc96a28b1810694e52da6c7098a18a45f1f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 990",
-      "firstSix": "In 1998 it was discovered that",
-      "sha256": "e03eca2f4647ffc9f5423590fcbdb3de5ad89388aaa2a60603ecc023f9695ae9"
-    },
-    "study/63s/sentence/84d19c5df16ce3afc47e@84d19c5df16ce3afc47e9266ed6492d60e929acde9b33c53cfc028ae1fb96d73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Behavioral variant frontotemporal dementia bvFTD is",
-      "sha256": "c5352f7b729116e0f0d395afc37677a9413eb79a28db66cdb76cdd61d05c3755"
-    },
-    "study/63s/sentence/e49c907e89888738b9b3@e49c907e89888738b9b3bacea5f19a49b1af0456eea84426f13a6f98adec1c64": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "In most centers bvFTD accounts for",
-      "sha256": "334abf74e37abd32b0bbb63f0c39840439868d3cdb321e06994afd68b395d268"
-    },
-    "study/63s/sentence/21b57bb0193d219ac6ad@21b57bb0193d219ac6ad1463ba3d898b8cc67edb0c40cac15344719c8399019e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Recent research criteria for bvFTD require",
-      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
-    },
-    "study/63s/sentence/65995b32b659fbba3e75@65995b32b659fbba3e75c90e6436431bb4fcb1efad6a40dc59da1801c78ae34e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "Consequently the MMSE score can be",
-      "sha256": "10534285fc3c6475130a4d4336353f043ca37e07937683047488032bfdb50190"
-    },
-    "study/63s/sentence/cd5feb7113ebb7691765@cd5feb7113ebb7691765091c89f063fcffe896d2a97f0d7aba160c931aca001e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "BvFTD patients also display problems with",
-      "sha256": "79d3cb22bacd5bd3d7de26010b129b504157d458baefd1e11dd4087e42dc9415"
-    },
-    "study/63s/sentence/b1a0e87074563561f552@b1a0e87074563561f552c6ee45bef89882c8ba59badd3502729020858c53a2f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "Both SPECT and FDG-PET demonstrate bilateral",
-      "sha256": "9f8522a9c42c57827d4829c7861817cd972ecb9ddd1c809e43caafae4eb8efcd"
-    },
-    "study/63s/sentence/98c6246d40a9ae70c483@98c6246d40a9ae70c483910b396a34f849d4ef399afd3830bcc7d124a81a5153": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "Selective serotonin reuptake inhibitor SSRI medications",
-      "sha256": "16e0b36878406dff2e7b485b9a4bfd6f2d1d689c0c60746146f3df68d62d12bc"
-    },
-    "study/63s/sentence/952987ed94f9e9eed18e@952987ed94f9e9eed18e22b0a503e459ea7f3e24fec71c59888982e47ebb65b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "There is no theoretical basis for",
-      "sha256": "109843be3d7af1d097027b1667c3c7c06a29ed503ca78edbf488938b49424d87"
-    },
-    "study/63s/sentence/fae17b41ced3b692ae29@fae17b41ced3b692ae2929eebb066eaa4be4813058c2f7c51c00be5b3892c901": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "If confirmed by imaging or other",
-      "sha256": "6bdde54d3c69b7d4962527130dc6e849b7a5fa0205ab8be4f9566f1bb243de12"
-    },
     "study/63s/sentence/615abe9fbd2a1b4ac0af@615abe9fbd2a1b4ac0afcf17351b730ce0b64f62bdf2e464797ee73984a6a95e": {
       "source": "Hazzard 8e",
       "locator": "p. 991",
       "firstSix": "If delusions are problematic atypical neuroleptics",
       "sha256": "b2768905183c4ed76d6ce42d0cd5e05c28a7fcdcde7e6f1cbdbb26ac371d3743"
-    },
-    "study/63s/sentence/592d848f9d52cadcaec7@592d848f9d52cadcaec721d2a57195cf1014d69893a6997ee47fe745c1d755dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 990",
-      "firstSix": "PSP and CBD in contrast are",
-      "sha256": "a7ffbdbe48e2c9f7f1f70669603d8a7b7fa46b2af4e415ea92c7ab86c8a9a10f"
-    },
-    "study/63s/sentence/e446a1a8f597e35d0c41@e446a1a8f597e35d0c4190556866ff5654d65c7ebe0fb85ce6a61e90ac8bbb4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Ballooned neurons throughout the neocortex associated",
-      "sha256": "e12a54d57d6a3031749ca56c4dcaec87ab06ca5195b791688dab939c02351ba2"
-    },
-    "study/63s/sentence/bb1e9954e880b92a77a5@bb1e9954e880b92a77a5f14bd764e8cf272423aacaefb22e73d56ed7594888bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "CORTICOBASAL DEGENERATION CBD is a tauopathy",
-      "sha256": "a9a5b6d6abffb2f14eeccb4353fd3889964d7c71f6aa38c22798dc95415e1b28"
-    },
-    "study/63s/sentence/ca7e7fb3f8153dec38da@ca7e7fb3f8153dec38da847641129e423799561b5ed23069965bfc9294d87880": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Levodopa is beneficial in the minority",
-      "sha256": "4bc8f51afeadf41d6b251415f7631749674d7720ec2484388949c3a890af0cc7"
-    },
-    "study/63s/sentence/7b6bb1eb2fbb96243ec0@7b6bb1eb2fbb96243ec0c7250e31c387b8b505bbffb52ee62057caed3dc44603": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Muscle relaxants and physical therapy with",
-      "sha256": "8848501892cfe1b1ae5820fb36bb6af69e488a08e9555c83d8fd9be0a14b807c"
-    },
-    "study/63s/sentence/31fdb4b0872ddcf9dcff@31fdb4b0872ddcf9dcff6e453cea3aa796f4acb02d78bc02e7f689997eec0781": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Clonazepam may be instituted for myoclonus",
-      "sha256": "ab7ed0fa47f74c0deb59413bbb9b493640e6a0ab4012c2019195665d04b1d059"
-    },
-    "study/63s/sentence/4637c53cc93e08f1ea2c@4637c53cc93e08f1ea2cde5a2d65ac622428e505dc55f5911339f2ddfca0f5db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "There is no theoretical basis for",
-      "sha256": "a2901246743a4db28449f323543c0a8704cb4c94d7a04bd9943ce1e7369f37ce"
-    },
-    "study/63s/sentence/9afaf9c3cb5333df9096@9afaf9c3cb5333df9096445efa0d01cd635d87e73bc6d546409b42c720f2786c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 990",
-      "firstSix": "PSP and CBD in contrast are",
-      "sha256": "a7ffbdbe48e2c9f7f1f70669603d8a7b7fa46b2af4e415ea92c7ab86c8a9a10f"
-    },
-    "study/63s/sentence/4f7ab1db7cb2f5a08990@4f7ab1db7cb2f5a08990174407c029166b53aaac18d770b71fe107f8b939159f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "The initial descriptions of PSP emphasized",
-      "sha256": "87a53111a7762998c686a6501ded567901411150efb527fa0bca3fdc3a4dfcb5"
-    },
-    "study/63s/sentence/adf27a0419b8813b3f6d@adf27a0419b8813b3f6d6528637b25181829644f0784e251d48c47e2e04ecff6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Patients often pivot with turns and",
-      "sha256": "63657d4a9dd6eb16d64f1eeeb61f0c75688a9955032f5a03a1df9f28f41726f6"
-    },
-    "study/63s/sentence/3b34efe188a8c2bd54bb@3b34efe188a8c2bd54bbc9ffd16ca16a49893c8cefcb2f4ca6323343a27bc8a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Increased tone axial more than appendicular",
-      "sha256": "12786f6ea6db12a6ddca28edfa25172b9a732122fda73b59e6fdadd62e0ca2fd"
-    },
-    "study/63s/sentence/39f33f5a390c3d13d7f3@39f33f5a390c3d13d7f3153d98663989d21b4ed0ad26b4f2961ac9ac406156d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Behavioral symptoms of apathy compulsions perseveration",
-      "sha256": "8420326d14bf749bda789f0128952afcc8e73a93f1e5ed068b90fcf4e007acf3"
-    },
-    "study/63s/sentence/a43d7c8cff88ffbbfb20@a43d7c8cff88ffbbfb20d497614eea1320253d0298a96d8d1821e90cb374ac02": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "While vertical gaze palsy can be",
-      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
-    },
-    "study/63s/sentence/54389e5369a436bd7a93@54389e5369a436bd7a933a8e432de8472e6c4e108827f3bb9c8fb278d8f60a12": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "The oculocephalic reflex for vertical movement",
-      "sha256": "cc2ce3e91aabe0856e3990a6755093d656a912bf06e036a1e060a28c464ddea3"
-    },
-    "study/63s/sentence/07ea1d82881ff53ac1d6@07ea1d82881ff53ac1d6f9dd7af1d97067a9eea2911d53e6acbc685d23e02ca7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 941",
-      "firstSix": "Hummingbird sign on sagittal brain MRI",
-      "sha256": "d82bb20040d8bf303e4d98bc96fc97e80b3caabfac65dbf8bc90afc8452eaab7"
-    },
-    "study/63s/sentence/b5a7c2ad57464b323ace@b5a7c2ad57464b323aceef6c294aa9c38d01a8e3dee640cb75f73826d8a40c8d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Increased tone axial more than appendicular",
-      "sha256": "12786f6ea6db12a6ddca28edfa25172b9a732122fda73b59e6fdadd62e0ca2fd"
-    },
-    "study/63s/sentence/e5145ca0c5ee4a3e11d7@e5145ca0c5ee4a3e11d7c6ce9bc104581403593ed52f18ce430885f6ccf653fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Levodopa can be helpful in some",
-      "sha256": "b1c200fc265aa2d0407dc92f1d2a38d87a2e23ff7782d450525ba6f785273fa6"
-    },
-    "study/63s/sentence/dc34d78eaa64b2a57c89@dc34d78eaa64b2a57c894f7cc2aa8db640866b2dcaa9191601f8ce741b422be3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Survival is between 6 and 10",
-      "sha256": "496ba08502ea14660009d234cedf5938901db2113c01c18d218bf7aeeffe54e9"
     },
     "study/63s/row/a881ccce964d2fd51be2@71e98bdd65e38516bf77f8ca56c246717c0319ed8165e744ee8d4961e047f942": {
       "source": "Hazzard 8e",
@@ -151087,18 +150607,6 @@
       "locator": "p. 923",
       "firstSix": "Delirium is characterized by acute onset",
       "sha256": "ec507612a9730f8f1923209780d4d9a681786506a2852d791d3971aba4a3db7f"
-    },
-    "study/63s/sentence/d913ee0168131b24348c@d913ee0168131b24348cce98218df7e257e34f9aff02d552e8761af010b317cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "study/63s/sentence/9852bb167a308075ae5c@9852bb167a308075ae5cdaebc5673301f99980c8f2566ee56da01799eef2da0b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "The presenting symptoms of MSA are",
-      "sha256": "1949ad7644fbd5411f2c4f8461b780fff4a2eefef472df0beb65c0ed5edd1e9b"
     },
     "study/65s/sentence/81bc10665e849bfd91de@81bc10665e849bfd91de259f5c870d77c69ffc10cff26c1b73f82e0d0bfbfc7f": {
       "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
@@ -232000,12 +231508,6 @@
       "firstSix": "AMYOTROPHIC LATERAL SCLEROSIS LOU GEHRIG DISEASE",
       "sha256": "a42a3ef48e272048aec47855e31be285a695ebc76e4367f598d1151d2cd4d670"
     },
-    "study/63s/sentence/7df540b58358dd9f6b92@7df540b58358dd9f6b92bd3399044f7c8166d6fed04a8f755eb83f83417a988a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Clinicians should consider several different approaches",
-      "sha256": "a6dd08fd153b84cd4dfa41938a58fb6f7951677e53de5426eab99c2bdadf2338"
-    },
     "study/63s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
@@ -232138,12 +231640,6 @@
       "firstSix": "In contrast research criteria for DLB",
       "sha256": "47c1b2dbf0e2c6acbe693eecb0a6356a3914cc10859386405b17ff2dd4b37283"
     },
-    "study/63s/sentence/63bf26832f160b130043@63bf26832f160b130043d7eef8144ef7e791fb327a2b36d1840f6c8e715b2df8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "In contrast to AD depression is",
-      "sha256": "4ee9b4d487e515a54faa6ca6c2b7b93647dc4074612609b17c72854314bd037d"
-    },
     "study/63s/sentence/73f98100c1084de35873@73f98100c1084de35873e4b99c3dd3efb5fa9bcb9edbd3dcdb7507bd8c2112aa": {
       "source": "Hazzard 8e",
       "locator": "p. 992",
@@ -232215,12 +231711,6 @@
       "locator": "p. 989",
       "firstSix": "Both SPECT and FDG-PET demonstrate bilateral",
       "sha256": "9f8522a9c42c57827d4829c7861817cd972ecb9ddd1c809e43caafae4eb8efcd"
-    },
-    "study/63s/sentence/b4a574dea870aa8a6918@b4a574dea870aa8a69182e8fe8491b14506a7affe423049b712822ea30666dd1": {
-      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "It is even more prevalent in",
-      "sha256": "3fdc34f5a0540801f9b02973406bd3e6c85e65cb526409d5cd6cbe63c49c9ab9"
     },
     "study/63s/sentence/a1b7a29bbeea29f45945@a1b7a29bbeea29f45945a9dfc290db681a16f83babda1d092e5d7a6ea2d14226": {
       "source": "Hazzard 8e",
@@ -232294,12 +231784,6 @@
       "firstSix": "The degree of cognitive fluctuation can",
       "sha256": "025f7be3bc45511f9af7f96a1b1d031517a520f335860ab4e3a8fe0cfde6ed17"
     },
-    "study/63s/sentence/0d612c2c7408347a2e4c@0d612c2c7408347a2e4c7cf7c269abada931852961cce874344887ca443ad17b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "Patients with greater atrophy on the",
-      "sha256": "f0622b81cf1704a0861b95a7181df8dce15527dc9adc959f1ac01d104af286b4"
-    },
     "study/63s/sentence/4d99934832ab030380fa@4d99934832ab030380fa69af163e87cf5ff8ae5ce2e0ca2801d69cc1d8cf5e20": {
       "source": "subspecialty/2024a_paper.pdf",
       "locator": "PDF p. 10",
@@ -232371,12 +231855,6 @@
       "locator": "p. 984",
       "firstSix": "The clinical course of DLB is",
       "sha256": "71fb03bd5612b52c629e2cf10b284c76d6e75d8d9c22dd17d732148599933db7"
-    },
-    "study/63s/sentence/6d4cf731f96dd8987b23@6d4cf731f96dd8987b231df2df204b51f158034804fa340d9710191f48ae030f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "Pick Disease Pick disease is a",
-      "sha256": "29471e790df66004f1bf41aa06bd23fb65324943716056e580b27f048cb573eb"
     },
     "study/63s/row/cf768252c24c3f7275fb@77020737355d0dc8b385f9686a954207de1b5e5f337b5c754edc4de9529c58c9": {
       "source": "Hazzard 8e",
@@ -232455,12 +231933,6 @@
       "locator": "p. 988",
       "firstSix": "Patients with svPPA display surface dyslexia",
       "sha256": "079345c3ac0e49eab8cb253e7191af202325dea6524d5b25605acca2f18e0155"
-    },
-    "study/63s/sentence/d3c73682c80038e43e62@d3c73682c80038e43e62a5cc7c8a94a26f998a39f7fe0126658a20697f65702a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "Severe upper limb dystonia can result",
-      "sha256": "acf7d78c383dc061b6e49f63cf39f92a0cd03a44a4d05a47a977169ae5670cde"
     },
     "study/63s/sentence/d4f10db39869175e0426@d4f10db39869175e0426603dc15b5364d7941cbdb9de61a87282fb40d8f541f5": {
       "source": "Hazzard 8e",
@@ -232581,12 +232053,6 @@
       "locator": "p. 985",
       "firstSix": "Parkinsonism MSA-P is prominent in most",
       "sha256": "df82d9893568705513e2d60ec9471b40998ee746a9367417693d3935892f9a99"
-    },
-    "study/63s/sentence/96bd29125f1f2d04ad7e@96bd29125f1f2d04ad7e1df9eeaf09e3219258f46d7f1f6508e15b16a8638482": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "When delusional misidentification such as mistaking",
-      "sha256": "10c5eb6034709574e972971423d10e7286fda799ac68ca5bb702c51f9d120e4d"
     },
     "study/63s/sentence/3d348f33c0875986f968@3d348f33c0875986f9688dd9a90be9a9ad51b42762eb1529c980393fbfe24f0a": {
       "source": "subspecialty/2022_paper.pdf",
@@ -409538,12 +409004,6 @@
         }
       ]
     },
-    "study/63s/sentence/a4958ebc5d1253625f3f@a4958ebc5d1253625f3f0c3a353ae853baf1008b4967db8c8b1547660fe2f932": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "Amyloid imaging is extremely valuable in",
-      "sha256": "9cb4ba588007a103da488a13c9786e4202c5e71fc254f73058e3cc2f056bf2ad"
-    },
     "study/69s/sentence/8946101c91bb9fe2ba19@8946101c91bb9fe2ba1957872d808d3cd19df7406304742c19e03f2145582f8c": {
       "source": "guidelines/PubMed-36413230-Ekstrom-2022-JAMA-BEAMS-ER-morphine-COPD-breathlessness-abstract.txt",
       "locator": "section: RESULTS",
@@ -451843,6 +451303,2182 @@
       "locator": "p. 1180",
       "firstSix": "ARNi therapy increases the risk of",
       "sha256": "b2b0ff4f199d2c019f8cf35b85332192daa9569193ac3a234482287928caaa7b"
+    },
+    "study/63s/row/b74fa05b879c0282a838@b74fa05b879c0282a8386643b37f796c83327e526936ff39766ae7c82fbeb60b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Cortical hemorrhages commonly occur in cerebral",
+      "sha256": "e92f784fc5a1b64b78f8e87c4458c2416b8a1be6010f4af11879679ff89e0471"
+    },
+    "study/63s/row/e0d94288a216eed2fedf@3ae0ae17168eacaf2d7e5db1e1512124ca45686b70d0fb6b8913dcbe3e293817": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "These findings include hypointensity and atrophy",
+      "sha256": "3ede69f2dd30ab93222a52c183715f945796e19396971c79338241d279219a2c"
+    },
+    "study/63s/sentence/066b658fd811249a6f39@066b658fd811249a6f39afcc9e9f129f67a749ce9d8e6ef23a7125de43a482a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Similarly about 50 of ALS patients",
+      "sha256": "ba32bc76871bf30752af9bdf1e18bb735eb6802eeb057166559ef1eda2fcdb2a"
+    },
+    "study/63s/sentence/582f9a3e1547c7ac0837@582f9a3e1547c7ac08374e83dd0d43d56052119750f4b403d2b4c2e8bd7ae621": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Approximately one-third of older Parkinson disease",
+      "sha256": "9ffa5b6146cd5bae4753eb65501a4cefc7759d446d169e2dc1dde53515a626ec"
+    },
+    "study/63s/sentence/bd9c106a2b40692c8fff@bd9c106a2b40692c8fff489e2e4645f452d011e0d2efd64c36ce5d42be44a84a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "A major factor in choosing epilepsy",
+      "sha256": "0b8d3ea2815b6d4a7275d96246e49ed9af3c129491437ebbfb151e41979e5176"
+    },
+    "study/63s/row/1e5cbda7c2976156bd90@1e5cbda7c2976156bd909e562bca5786822802db6730cef483d2b5f194d4b10c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "TABLE 63-5 NEURODEGENERATIVE DISORDERS SYNDROME HISTORY",
+      "sha256": "a39ed338a5e32d5603114459809a2f9529069676fab7e7be4c1aa78b77ebca96",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 989",
+          "firstSix": "Thus the emergence of behavior and",
+          "sha256": "860da8d28d8f29b5cdc18d02746ad804747b6cb8d0be2c47a7216bd8ab46ae66"
+        }
+      ]
+    },
+    "study/63s/sentence/db2c977b10573f9d0242@db2c977b10573f9d02421aed0bee869ff63784e544ad2d5d75861d331893987b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Anticholinergics amantadine dopaminergic agents and catechol-O-methyl",
+      "sha256": "4a25482bf4a7cbc1c7fae772ab101ca20f100d70649b2ed293abab09f44bc66e"
+    },
+    "study/63s/sentence/bd37abecf04a63edba6d@bd37abecf04a63edba6d3b3721a295360d52144d3be7a910bbf3c95f8c47d457": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Occurrence of symptoms suggestive of MSA",
+      "sha256": "b75d5d9790bafe781023443948bac6a1e38c1afad7a6e3dc5888a16a50981370"
+    },
+    "study/63s/sentence/565567c97b8a58b49eb8@565567c97b8a58b49eb84440b5ae53a9fa3deb8851fd49831a2e9f3e1acf29e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Such a history should be obtained",
+      "sha256": "c0149781388d7409d8c0d45471ae52ff8524d5f5ee0a74525b273f83b7849b25"
+    },
+    "study/63s/sentence/084a9805634ddae43a91@084a9805634ddae43a914ddfe0e94656ee0c4b7f32454f2cdecf3d2b9277329f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Dementia in PD is often associated",
+      "sha256": "f3c3a86f2a2701fa252e889bcb6177207f348d54decaef538765e073c9426fb4"
+    },
+    "study/63s/sentence/c9ecc78428de71b54afa@c9ecc78428de71b54afabbd3d5b02a004c33a4375ebe0feed124746d55e32899": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Behavioral Variant Frontotemporal Dementia bvFTD presents",
+      "sha256": "ce64bf10b5edc9643d4def9c0134e9f2d53cb5e86c8cd099ea2fdc9255161221",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 982",
+          "firstSix": "Behavioral variant frontotemporal dementia bvFTD is",
+          "sha256": "c5352f7b729116e0f0d395afc37677a9413eb79a28db66cdb76cdd61d05c3755"
+        }
+      ]
+    },
+    "study/63s/row/3e9b091cf50a590e30cc@3e9b091cf50a590e30ccc43d97b07bc04d81c577172da25acc47592bff6f53af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 982",
+          "firstSix": "The emergence of predominant behavior and",
+          "sha256": "8d38cb6ef166815d16848131f930c06d828852d14ec5bf68247d297161eed07a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 989",
+          "firstSix": "Cravings for sweets are often observed",
+          "sha256": "80d403e67648d4bbf02a54ca0af63ebe899f9616c9d16426bb41796b690f44d9"
+        }
+      ]
+    },
+    "study/63s/sentence/070c68682f2df252149c@070c68682f2df252149cd064e60e337ec3c42a906388690cfe48c8f6052aca9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "AChEIs have not been shown to",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 912",
+          "firstSix": "8 16 and 24-mg extended-release capsules",
+          "sha256": "11a7ea4aa943ef9e6959cb38c70f30bbefb4b3a4ead9ede3ec028c3bc2a348bf"
+        }
+      ]
+    },
+    "study/63s/row/918478fb0b14da111a31@918478fb0b14da111a3160036b6a312ae448ff891e20d76bbbf008f734dc1fb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 871",
+          "firstSix": "Dementia with Lewy bodies Current consensus",
+          "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+        }
+      ]
+    },
+    "study/63s/row/0d616bc8013b402baab5@0d616bc8013b402baab559c5d3fa8722be4bf250c8f50d045723c5f38fe18ffc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3530",
+      "firstSix": "Diffusion MRI with a combination of",
+      "sha256": "95f7ab9a9fd877ca8ebb6c8bf5550279cc64152e4a36982664deeb4e2ee650b2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3531",
+          "firstSix": "Note that the abnormalities are best",
+          "sha256": "2b8ad642102658c88a0f129234e2098547247e2bcf0d85ae2f2600dbf3b74750"
+        }
+      ]
+    },
+    "study/63s/sentence/66f7039bd6959bef8cab@66f7039bd6959bef8cab6484ff8b3aef3310baa2ad072c5ffcf73be55e370111": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Up to 45 of patients will",
+      "sha256": "cd6dd4eb73a7f2221cc1ccd673b3be854564504d08a5213df5bf0b473179833b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "Symptoms include sleep disturbance reduced energy",
+          "sha256": "b7586a56a3ec468f1689dcb18bc04a4cb8590854e35ba2444574c82602e14f26"
+        }
+      ]
+    },
+    "study/63s/sentence/afe8ca7ad43351e501d9@afe8ca7ad43351e501d9e40b5ae0b4c9c510dadccb35e629988f16e86f132d77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Delusions can occur often with bizarre",
+      "sha256": "10c814ce39b0698dfed8334059189046468954e32feb3fad4e3b6f28e7288c24"
+    },
+    "study/63s/sentence/220027a715da1d6673ee@220027a715da1d6673ee224ddbdd529072fb77a8e913618e403a92cd56ab08c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "A patient with PD who develops",
+      "sha256": "0b93cfe0b3242557d40a505deddcc4e28caf1cb78d31567840e7a45a9548f52a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 939",
+          "firstSix": "PDD is clinically defined by the",
+          "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863"
+        }
+      ]
+    },
+    "study/63s/sentence/f9f5c7480a3a54fc4e66@f9f5c7480a3a54fc4e6610e7a07ebb522e216e8e3741822fb0d37e66a3eb10fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "PDD is clinically defined by the",
+      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "In PDD cognitive deterioration occurs in",
+          "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
+        }
+      ]
+    },
+    "study/63s/sentence/aba55ecd13940b5d8995@aba55ecd13940b5d89953c87206f089c23c712420e2958f0d209dd8d92081e65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "DLB often involves early executive dysfunction",
+          "sha256": "ca457f32a24e236ec475b163afce3f11fcde67e8bf0eaf4aca708ca04f4806eb"
+        }
+      ]
+    },
+    "study/63s/sentence/ff7dd738ae654ec02860@ff7dd738ae654ec02860c238c6be6b2a1545d02f61059aba28aa27f08932aa16": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.15 Do not offer AChE inhibitors",
+      "sha256": "f076cdef999426ed004738d39a1c0bd85a1d21f7a421d855affa7f03800a1161"
+    },
+    "study/63s/row/8334c36db7981d72abfc@8334c36db7981d72abfc8eff3a8612f997af756ba1c1771493a06c55cb9c92c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
+      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3497",
+          "firstSix": "MRI may reveal a characteristic atrophy",
+          "sha256": "345076bdd172317d4a6374b38c7c9509f9d25db376f540e3ed4ffd6648cdf239"
+        }
+      ]
+    },
+    "study/63s/sentence/8954fb01bfc34b9171a3@8954fb01bfc34b9171a3440901a9f11e748d72f7efe89b36e0f2b00a426cdfac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "BvFTD patients also display problems with",
+      "sha256": "79d3cb22bacd5bd3d7de26010b129b504157d458baefd1e11dd4087e42dc9415"
+    },
+    "study/63s/sentence/d16c01b93130f3e03606@d16c01b93130f3e03606fb228e98beb626e6e3b37c0fa8edd75f4404e7ab8c90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Although poor performance on executive function",
+      "sha256": "6e739ef30167ec2d2b13964f1c1c32158fa7c2e8aa384f983824b76db123e6e7"
+    },
+    "study/63s/sentence/74d7ae64ed864e75945f@74d7ae64ed864e75945f74f4be50060dc8e2779b7e426f8172b9491bef3a143e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Clinicians should consider several different approaches",
+      "sha256": "a6dd08fd153b84cd4dfa41938a58fb6f7951677e53de5426eab99c2bdadf2338",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "Unfortunately eliciting a history of fluctuation",
+          "sha256": "8b698f4d1dbe73354c47fa035a1a7b242f83d2d2e6a85104d8ba85b92da1776e"
+        }
+      ]
+    },
+    "study/63s/sentence/abd9fd507aef1405d052@abd9fd507aef1405d05233f92ab12f0a39e995a854be377bf16276dc037195ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Patients should be encouraged to sleep",
+      "sha256": "4f2facf7827b259781300ff709631e33593a8d758727c5492b2da6fdbc3c873e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "Use of positive airway pressure devices",
+          "sha256": "bc6b8aaee87b27be2e9da7a1f916a0fec3eb634a28a75b94676de582b7f40b61"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "Invasive means of controlling stridor and",
+          "sha256": "adc977c1626675c98adb8f1f28f089db330ae144dac28aa35b34bd02ab23d199"
+        }
+      ]
+    },
+    "study/63s/row/73446ba96975b90eef43@73446ba96975b90eef43cadcd31c5689cf5642323b19e446e74fa7c1dd4f5a04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "TABLE 63-5 NEURODEGENERATIVE DISORDERS SYNDROME HISTORY",
+      "sha256": "a39ed338a5e32d5603114459809a2f9529069676fab7e7be4c1aa78b77ebca96",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 197",
+          "firstSix": "F-fluorodeoxyglucose positron emission tomography FDG-PET scanning",
+          "sha256": "d7fe5a9c3295c419576d2f992a727107482e9800c9586b5ab690b187e2a3331e"
+        }
+      ]
+    },
+    "study/63s/row/e0d94288a216eed2fedf@3d66ca398115f058e681aa1087a4963071e352dd4217542570b704c025b8fa11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "A characteristic hot cross bun sign",
+      "sha256": "6348ae02a0c80488d4c88e29072ae32a2cff75915072a64476505767475b4739"
+    },
+    "study/63s/sentence/87e554e6a9c2e5de4b24@87e554e6a9c2e5de4b24d1f045ddfde50b74d5f561a9f4595259b8a01963047c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 981",
+      "firstSix": "An early history of repeated falls",
+      "sha256": "2aae01ac1cf551a85f8a5714ee7914849aef8c8def2fd210a4b7b34c83e7fac3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "Autonomic symptoms precede motor symptoms in",
+          "sha256": "22cf5c077397d1ec31cd89bf3721bcf646bbfc13328caac5967cde52fb208150"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "CORTICOBASAL DEGENERATION CBD is a tauopathy",
+          "sha256": "a9a5b6d6abffb2f14eeccb4353fd3889964d7c71f6aa38c22798dc95415e1b28"
+        }
+      ]
+    },
+    "study/63s/sentence/fd66257a3c8373a4a6ac@fd66257a3c8373a4a6ac09aa3fe859811c8e620f1e0546a44bd43cfd2a81110e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "They may demonstrate disinhibition impulsivity and",
+      "sha256": "ba6fe2a6a48ec26f07158f8454c29ef1467676707775e95c922a8834ae036bc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 989",
+          "firstSix": "These behaviors can falsely lower verbal",
+          "sha256": "c89489a6a84cb9ca3d372d0ac0ed817bd42bf50e9d5d8641427885fe6baf5d6c"
+        }
+      ]
+    },
+    "study/63s/sentence/64c59a493da856ef768f@64c59a493da856ef768f22e4a0513e9ef2ad7d7de62756d7d3d789c5200c51da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Prevention of falls is critical but",
+      "sha256": "e402664a427aebf9db39a092a6bbbcdeb9e82e5c093844436aaf5e919b2d741d"
+    },
+    "study/63s/sentence/bd25b360ef95b4dd7557@bd25b360ef95b4dd755706aca7c1280b3ee89d6eda2891737372d1d98dbbca77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "It is uncommon in other forms",
+      "sha256": "82e3afc71069ee2c7ad07ba4119afa7a95f908bfde5e4728444eb832412c166a"
+    },
+    "study/63s/sentence/211634fc2e6ae209650c@211634fc2e6ae209650c39d108268ef488d94d85d7996cc033d2ef8b83bb841a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Suitable agents for treatment of epilepsy",
+      "sha256": "f5fd54c432118ccb73eee12ed2a34853215633e3b205bdc1e59770e1ec511fbe"
+    },
+    "study/63s/sentence/1c2971bab1778d19d12c@1c2971bab1778d19d12c76014f48639507b6b2dc99cce955d531b51558d7d96f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "This risk can be reduced by",
+      "sha256": "a38dca16c55e59e23b36e7eadd14943ec026d23ffd2d8ae103da8a2987d1686f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3423",
+          "firstSix": "However patients need to be particularly",
+          "sha256": "3ba72926e71e00236b714753d0ec6fd2d4d87a7ae2208201138adb841e4ab95b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "Suitable agents for treatment of epilepsy",
+          "sha256": "f5fd54c432118ccb73eee12ed2a34853215633e3b205bdc1e59770e1ec511fbe"
+        }
+      ]
+    },
+    "study/63s/row/828f584118541a67c461@5f80fa480b5ae6f570e8b41f2a27fd95cbd24b31d683e080fd02d6e770470dc0": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "Communicating hydrocephalus with vertex effacement crowding",
+      "sha256": "c89f2c0789b75205ce64ea163ca524587f53469b0b2ecace53049a98bf182dad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "Abnormalities in the production absorption or",
+          "sha256": "900c8b5e0778900dba55b2e2811333932a1f4e478e328a34faf1e66f1f63813b"
+        }
+      ]
+    },
+    "study/63s/sentence/658bab1511beed286115@658bab1511beed286115ad854cc8ca8706173c1e473380623a1cc246eb2c5f2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 981",
+      "firstSix": "As diseases progress signs and symptoms",
+      "sha256": "089be7adc29fe6fd5239b9f71bf23ea5e268f1d103191405267b4ebcbf434d3a"
+    },
+    "study/63s/sentence/4424670690c24e1fce69@4424670690c24e1fce698b9f069bfe277bf42dc2e35402ac8d9a9d7b292f853b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3537",
+      "firstSix": "Vitamin B1 and B12 levels in",
+      "sha256": "5b0f966668aa687a5414b946ffd7e03594a109306aa97c41d375931cff7915f9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3537",
+          "firstSix": "The vitamin E deficiency form of",
+          "sha256": "3074a9f8fd67a18a80ef9eb54e67e5755392a07cc42b6bccc3a199cfd9d523eb"
+        }
+      ]
+    },
+    "study/63s/row/e0d94288a216eed2fedf@3c69c902bbe746692537ccebce97514900ded7462b77239d341a15db295a950f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Brain MRI changes occur in some",
+      "sha256": "9e6f3a525feff38fd6f12eca80ec70ceb2bc82854f2f3b3a1d101072299d4516"
+    },
+    "study/63s/row/2914772dc5957d843ca0@7e5934b4065df789b57e2ade7990e5e663351787605dffbf218a7ff16f08997d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Nonfluent Variant Primary Progressive Aphasia Patients",
+      "sha256": "ccab07f662bcab7cedfbc034375c11137febefe19a018ecd2a71a8019ebe09a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 988",
+          "firstSix": "In contrast to patients with svPPA",
+          "sha256": "90366a12a1dab3910e04b1780b0189df4bb9cfa0f44a24453b6f5ebfa45def4c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 987",
+          "firstSix": "As the syndrome progresses patients presenting",
+          "sha256": "b9373056c3c99624e6ee978cfa8908b74a3add25e5ea4e826e88fc6a93bcdd9d"
+        }
+      ]
+    },
+    "study/63s/sentence/ce5d77a53b473037d502@ce5d77a53b473037d50280cfbc0d8ccad9011d1656e2a541727dd60859294a96": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "If one or more of these",
+      "sha256": "90a0963d30b4553e136a0f2e762c26c5dd5450ca7c06bc3f05906752ecf5ff11",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Indicative biomarkers.",
+          "firstSix": "Dementia without any core clinical features",
+          "sha256": "7da5f22aa06095ab3a7a1760c29c24b8bc070c2eaf623c8cbfbb0d7ddac9cd8a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 871",
+          "firstSix": "Dementia with Lewy bodies Current consensus",
+          "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+        }
+      ]
+    },
+    "study/63s/sentence/b3b8c433144267869006@b3b8c4331442678690067fb6d49d161ac4fcacdf987d5e659a4b4a151a624d55": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "22 23 Medications that impair the",
+      "sha256": "5d86238a90e6ca4f1e9f37c301a59664ae01eeb6a40bcde7b6b3f2ce5ecda5a2"
+    },
+    "study/63s/sentence/9515affeefc998a9a0ce@9515affeefc998a9a0ce09f97e929dd9b19ce87966e3a8111c695e752ff6abf6": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.9.13",
+      "firstSix": "Urgently reassess a person with a",
+      "sha256": "23e944437c9781aa520ffd1b0d75c461848bb2333bc6538d1128f6c6aad861ea"
+    },
+    "study/63s/sentence/73910c805b18ae637649@73910c805b18ae637649510119cbdb5c1d38edec10f47471cfb1f09f43d5c68e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
+    },
+    "study/63s/row/3be9e3bed2bf9808efd5@3be9e3bed2bf9808efd5eb8abd02f7f006a1f1cd00147e2e77d69c155a9e7ba2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "Patients who present with isolated language",
+      "sha256": "284c4ee8029bde8b1b9ffac99a5fcdf6924e96a99e27a1e708d6aec6410c9de1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 873",
+          "firstSix": "Because anomia and other language deficits",
+          "sha256": "1542c58194c0afe83ed1ac7784b895f88fc418eedb54bd10100a1899bdb9a46d"
+        }
+      ]
+    },
+    "study/63s/sentence/ff748bfbf06d5331b5ca@ff748bfbf06d5331b5ca16533ff7ccbfb0c6238898696be87f9cc5330b021753": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "study/63s/sentence/4be65fed1719d067a003@4be65fed1719d067a003dc87afadf27dea77ec6f798cc23036b0ddfd707f16bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "The FDA has approved riluzole for",
+      "sha256": "419ae05ea3ea2c5c61cfcdfba5ef477578c73c37647b0346a0a59511b2ceabb8"
+    },
+    "study/63s/sentence/c1c7746d2c3ef5acaca1@c1c7746d2c3ef5acaca1adc88ad1d11ce6a2071b6b90998bfa5543fb710379cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Selective serotonin reuptake inhibitor SSRI medications",
+      "sha256": "16e0b36878406dff2e7b485b9a4bfd6f2d1d689c0c60746146f3df68d62d12bc"
+    },
+    "study/63s/sentence/18cda5757fe2ddd056e1@18cda5757fe2ddd056e1677e674e65336334c8d848c5002c4b0c5add3ddb2e6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Stridor is associated with decreased survival",
+      "sha256": "9ade68b010455d608f011cf99b277e0cdc873c1d3b9e892b3d0ab8ed265d4b13"
+    },
+    "study/63s/row/897c5abc795b891741b6@897c5abc795b891741b6679bb280d9d71dada48609254af03e3cee799f9f7302": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "In the DLB diagnostic criteria RBD",
+          "sha256": "eaf4308d4f1bf89d888596e49dc60ee67fe6c5e60cc0752754565993cfa09873"
+        },
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: SUMMARY OF CHANGES",
+          "firstSix": "The previous category of suggestive features",
+          "sha256": "f903e7c9f75bccf4d45970516a76b17cbaeb6ca857ea596bb10fe1719210b4bf"
+        }
+      ]
+    },
+    "study/63s/row/828f584118541a67c461@b90e390ac9dc7d754be9648be92b2d170bddfc0c08a5fde940a65cb0ddfbe186": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "Communicating hydrocephalus with vertex effacement crowding",
+      "sha256": "c89f2c0789b75205ce64ea163ca524587f53469b0b2ecace53049a98bf182dad"
+    },
+    "study/63s/sentence/0b36fa4f158560520621@0b36fa4f1585605206218ece51c3d6d8d3690c1b6169c83bb3546c45eb4cafca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "The importance of the first symptom",
+      "sha256": "bd383a86bfeab0214492c6196ec3d76b67397ac40b9d5cb56323e08b069a37f2"
+    },
+    "study/63s/sentence/ad215273d9d67617510a@ad215273d9d67617510a5386cdfb6fcdccd4f22fe2288aed51251f7290b83778": {
+      "source": "Hazzard 8e",
+      "locator": "p. 981",
+      "firstSix": "Emphasis should be placed on the",
+      "sha256": "2c3114d9e1c3681453446c2df6f0d227eb37c3406531929569e87a67ba282de9"
+    },
+    "study/63s/sentence/8809dd6e652388c83fe9@8809dd6e652388c83fe99f08bea5c0344ae804afb6118e2ddf691f4aed004ea7": {
+      "source": "guidelines/PMC11235832-EAN-2024-ALS-guideline-fulltext.xml",
+      "locator": "section: 1e. Tofersen",
+      "firstSix": "In patients with progressive ALS caused",
+      "sha256": "f047cd98cf2fa7bee4f533e9dc47631863870776024f65a23b8bf214d355a6f2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3524",
+          "firstSix": "Tofersen an ASO that suppresses SOD1",
+          "sha256": "e9ac342de9a5c2d96a8a104210a61a680412479912aecdf9e41b048cacf56a5d"
+        }
+      ]
+    },
+    "study/63s/row/2d89f8a692c248a761d7@2d89f8a692c248a761d7dfaaaf47cd9a9225fd02762a9d2a42678188c12c144b": {
+      "source": "Harrison 22e",
+      "locator": "p. 185",
+      "firstSix": "Both nonconvulsive status epilepticus and recurrent",
+      "sha256": "e2a658f8668634d7bfd40cfd3a1b70a11f555c57ec404e071c15ecc0d1cd93ca"
+    },
+    "study/63s/sentence/a2cd6ac4b33cf0fdff6c@a2cd6ac4b33cf0fdff6c0ff9cdc2a9b565498c1e3651e45a56a1f0b25bb57720": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Up to 45 of patients will",
+      "sha256": "cd6dd4eb73a7f2221cc1ccd673b3be854564504d08a5213df5bf0b473179833b"
+    },
+    "study/63s/row/ca96145afed35235613e@ca96145afed35235613e9db846851865a36e945ab6a9c876138f355a40d343fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 196",
+          "firstSix": "TABLE 31-4 Clinical Differentiation of the",
+          "sha256": "64d0aa704886bfbec00c1dd22b980c7bf3e3905926c04b953beae8b912b16659"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 196",
+          "firstSix": "Moreover many patients with a major",
+          "sha256": "8bd425c920b0ce5f98ec5fd9dca6ec8b867f9077fc7bb767131a97bb5c271e5b"
+        }
+      ]
+    },
+    "study/63s/sentence/afa37974aa0af2b836b5@afa37974aa0af2b836b5599256a24c0a2a7af35713b42dc44264e9cf17be4c9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "In contrast to the hallucinations sometimes",
+      "sha256": "d5c5d046b59ef35acf6b28c73e36ff42b45d47f3870551ba92eb648dabaa2c62",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "The visual hallucinations of DLB can",
+          "sha256": "9b633bfb32ff93d97cb1cecbdb0831b6d86ef42103cd0df646824d3e37d4028c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "The core features of DLB are",
+          "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92"
+        }
+      ]
+    },
+    "study/63s/sentence/b67699bf78f5d1b9499c@b67699bf78f5d1b9499c9b32042f48038254f4dc42c8923268afdd3a9256d389": {
+      "source": "guidelines/PMC11235832-EAN-2024-ALS-guideline-fulltext.xml",
+      "locator": "section: 1e. Tofersen",
+      "firstSix": "Discuss with the patient that this",
+      "sha256": "ba14f9ea569fcaca4f612b5c9915bd92925ab9be3990ae99451bab1117b6d985"
+    },
+    "study/63s/sentence/9ae787ce519ae6a22b8c@9ae787ce519ae6a22b8cd028b9f7299c7d67be1f1e0794749b5c136cf1f9447a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "However a significant number of patients",
+      "sha256": "e02f99c2e8f8b251aa20d906db712bfec588b7d0cbaf56e70594a8907b2e2bb2"
+    },
+    "study/63s/row/2914772dc5957d843ca0@b3a5f8f6e81ab5bc878e69188136e3f47a2bd45443532505d68477cdc22f28f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "As the syndrome progresses patients presenting",
+      "sha256": "b9373056c3c99624e6ee978cfa8908b74a3add25e5ea4e826e88fc6a93bcdd9d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 987",
+          "firstSix": "Thus careful attention to the development",
+          "sha256": "36d52ea90ed108f5926a61e4f6979f9b6188fde073e9c5fbc54474d4339e86b4"
+        }
+      ]
+    },
+    "study/63s/sentence/f7731d7904cee9bc9427@f7731d7904cee9bc94277f0fd759e443f8c682b6b26a804a8c07ebdb9494e354": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "TABLE 63-5 NEURODEGENERATIVE DISORDERS SYNDROME HISTORY",
+      "sha256": "a39ed338a5e32d5603114459809a2f9529069676fab7e7be4c1aa78b77ebca96"
+    },
+    "study/63s/sentence/9cffa51433034a33e49b@9cffa51433034a33e49b87b99185e95386569f97ee2ecab032711dede8dd04b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "Paraneoplastic processes should be considered in",
+      "sha256": "f4b0fe4f6a153ca4e36c9d6631e50abc837b72290091baa269f81b1755d53c25"
+    },
+    "study/63s/sentence/30ff34987c0786b0a4d5@30ff34987c0786b0a4d5c12c4a8a3cf78f36833078c833d26c661a9eedf7bcb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Diagnosis typically involves measuring electroencephalographic changes",
+      "sha256": "57f40804d3b2817928cea57f2ef457af7d8d398bfadb7c7a9824fd22e269da0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "Radiographic evidence and intraventricular pressure measurement",
+          "sha256": "47ea98f97dbe907bb40bf0e46556a5352f8dc781da0b00a3ec1a7250669a02a9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "When treated a ventriculoperitoneal shunt is",
+          "sha256": "68a74b3418664c7181a16096fed6f9cfa6d7fa5e17b594233c126ff9b1d0a6fe"
+        }
+      ]
+    },
+    "study/63s/sentence/6ac5dbe6cbe7602b4191@6ac5dbe6cbe7602b41910460033aa636668c0ccb96b3eb4b2cc1bfca95e7da30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "study/63s/sentence/f87fc5cd9bc5cd06f9be@f87fc5cd9bc5cd06f9be55fffd14bbec821bf7c24f52386652c75c2445ab8321": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
+    },
+    "study/63s/sentence/f3c0b129deb6e9db9c93@f3c0b129deb6e9db9c93de5adad83bfebfd21427e140b4697e2c2e6a4e4d8043": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "study/63s/sentence/6660b3b3557ba4be9497@6660b3b3557ba4be94972ad9ac0ddd13efde2641b0d3befc9915518617a144f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
+    },
+    "study/63s/sentence/d7f19eaf20e03f6c40dd@d7f19eaf20e03f6c40dd86ef1932d73623bd493497fff405c76bbb78b35ff2c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 989",
+          "firstSix": "Cravings for sweets are often observed",
+          "sha256": "80d403e67648d4bbf02a54ca0af63ebe899f9616c9d16426bb41796b690f44d9"
+        }
+      ]
+    },
+    "study/63s/sentence/5ae363a312be08a18d09@5ae363a312be08a18d09a9e2938a4a69c05eb4134e6e5c18fbd1d7e225407bca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
+    },
+    "study/63s/sentence/6afa6e79e2d355b00a5e@6afa6e79e2d355b00a5e54405497bd972cbc6107b990a3f1d4a570db6ccf00f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "study/63s/sentence/edb6f0a7fb58699064bf@edb6f0a7fb58699064bf059c74b4c6a676622b0236815d71467694bdccb4426c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "study/63s/sentence/3f784145efb793524adb@3f784145efb793524adba45215d76d0e0c00c40f355fd28fe17bccbc2da1f7ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9",
+      "also": [
+        {
+          "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+          "locator": "section: Table 3.",
+          "firstSix": "Oral exploration or consumption of inedible",
+          "sha256": "9b8c1716aa214a5b039c0965e09a58be07f15e6d42dd23d0e5f9b57dddc14604"
+        }
+      ]
+    },
+    "study/63s/sentence/f5434a4fc72747fa9a8f@f5434a4fc72747fa9a8f54f3ce09f93ef831ce7665286c4fbd86affbfb7e5c1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
+    },
+    "study/63s/sentence/3f4893f8ebd2ad8b8e6d@3f4893f8ebd2ad8b8e6ddedfc18e8db06d2a4784457bddfe24828af53c24397c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "study/63s/sentence/7b77ae581566031560d6@7b77ae581566031560d655b6419557083f5b25aa70166a3f1a7e60620c9cf88b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "When delusional misidentification such as mistaking",
+      "sha256": "10c5eb6034709574e972971423d10e7286fda799ac68ca5bb702c51f9d120e4d"
+    },
+    "study/63s/row/b8e518af75f9ae3f286e@cc940a12c3a6fd1f45a7e1794c8e5368a8880769f5fa3d2745ec9ca4efb97ecc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "When it starts on the left",
+      "sha256": "8752643672f547fdd0e5d047eb1b29f1d7c5d6615346a8144fd815d0a3e29405"
+    },
+    "study/63s/row/a85fb154d519ce6966a7@a85fb154d519ce6966a76b5537f4615c83f199b6f2150ebf29b4cd1a06b051af": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "Cerebrovascular disease may account for 50",
+      "sha256": "557fd9deb05eb7ba11ef342fe97c01e982581c6cdeeb85bb668398e0d62df94d",
+      "also": [
+        {
+          "source": "guidelines/PMC4001216-2014-epilepsy-in-older-adults-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "The most common specific etiology is",
+          "sha256": "ddc857037a5fc3b872f6ff77ba3d82042f822456e48837e518b774ffb217befa"
+        }
+      ]
+    },
+    "study/63s/sentence/88052b47ae6b4c63e3ef@88052b47ae6b4c63e3ef7421b08ae5238109aac459d092d88617624fafcea84e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3521",
+      "firstSix": "The absence of cranial nerve involvement",
+      "sha256": "35adb1c9bf860a31d45d71aefa5a3488a91a202507d1041757ebab53d6457a07"
+    },
+    "study/63s/sentence/220f97f717bc0fcc6446@220f97f717bc0fcc644666fe35c04fe74e3fd6d4dc794c3e644f58ece438b284": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Bulbar symptoms are presenting symptoms in",
+      "sha256": "0b95d309082653501f2bf8dd33f1b588f808602a1f1be8dac26bdab1f4edde1c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "Bulbar symptoms such as speech slurring",
+          "sha256": "e29c79f62a0ae47098a3f7ac5d1d18cca80ac145cc77945cb3085e4421a58218"
+        }
+      ]
+    },
+    "study/63s/sentence/698f4018ff2272592c8f@698f4018ff2272592c8fef597f6f8ee9e4d0870c06b6c60ee7795e901db238f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "RBD occurs in 85 of DLB",
+      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "A common feature of neurodegenerative disorders",
+          "sha256": "4175741a66b7a2189e0a1c96932579a1714fe33e129d0766c190bf2e9c205642"
+        }
+      ]
+    },
+    "study/63s/row/29249efb59794c04b423@7a08adddbd696b3f49c6a45b3531604197c27682297677c4168ad38a4f1a55ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "In addition to antiepileptic drugs treatment",
+      "sha256": "a692f48a362e33d00e9c4e293ce1aef45ad8035a36b258db41a4b99ff8269866"
+    },
+    "study/63s/row/495dfcb7516c75f97789@495dfcb7516c75f977891f59a2b2d29c6cef22df294a33cf96ad2138063dd271": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "The Lewy bodies seen in DLB",
+      "sha256": "ecdd8fee16b9b9987612aa9b9e0f57ed682621b2f530b823c581cb4b214dedb7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "Cortical Lewy bodies lack the typical",
+          "sha256": "a0706f3f7d28bb1256d72e3cbe75f95391b05dd258da7317b857802aefcda5bf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "As with DLB and Parkinson disease",
+          "sha256": "2b2e715557565659f9a32bb68b4f2e95509b6295846c2c97d076392178620d86"
+        }
+      ]
+    },
+    "study/63s/sentence/f07febc4a51eacc5652f@f07febc4a51eacc5652fbe3012e1c0ede80e0cdea5f87ca9275630003ed2281e": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Fluctuation.",
+      "firstSix": "Fluctuations may also occur in advanced",
+      "sha256": "871dc9854bb5164de5a45388c6429bbe2aa462c665f87c537af3821d35cb9797"
+    },
+    "study/63s/row/a2c8cee14ec140da5838@6643a4581c49a8665d24f27dddc8ca0a70c2738caabf5b6dfbd4beea42ce3a2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "The rate of epilepsy in AD",
+      "sha256": "efcd5dc043244eb23b87d06c750358409cd8e86e0a5afddf47b6b642838484f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "Although these events were classically considered",
+          "sha256": "b471bcff4deea96b5f6b9eb794c1c4c0cda371f2fbbb66e6f15f6308a2fd970e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "Comorbid epilepsy and AD is associated",
+          "sha256": "a8039e05e7a0fb9da3b3aac35a6c9eeb19d9434e23b58608531d0ab936cf01e2"
+        }
+      ]
+    },
+    "study/63s/sentence/e92f3e0d329b1716a0ac@e92f3e0d329b1716a0ac24a03e122273dbabab6d3bdee695e2736210e5f4eb1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Amyloid imaging is extremely valuable in",
+      "sha256": "9cb4ba588007a103da488a13c9786e4202c5e71fc254f73058e3cc2f056bf2ad"
+    },
+    "study/63s/row/4345b632527970001d56@4345b632527970001d56f06473116d2c014bf038097c9c320dc7979aed3c9cd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "TABLE 63-5 NEURODEGENERATIVE DISORDERS SYNDROME HISTORY",
+      "sha256": "a39ed338a5e32d5603114459809a2f9529069676fab7e7be4c1aa78b77ebca96",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 987",
+          "firstSix": "Called logopenic aphasia by Gorno-Tempini and",
+          "sha256": "28dd61025777de8ba69af52ecdd4ffbf82f459931ee32f8e7986a9bc2259743b"
+        }
+      ]
+    },
+    "study/63s/sentence/bc8b16563f22c22bd61b@bc8b16563f22c22bd61bb250fc050d8bdb12a1cd302412442265905688d48e67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "The neurologic examination identifies both upper",
+      "sha256": "6b2b42b63a2e942f084a21178d3485516d0a564f8ad639e0e8aab13c8a9c3c5b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "Muscle atrophy is seen usually in",
+          "sha256": "61bd5395c0d6393d0b28e9eceff83b872e020f64fe84ac30a802bb7aba105e33"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "Upper motor neuron findings include spasticity",
+          "sha256": "b72da51e0482d3b1b8c504ce3e4f33c2bdb080f133a1202d6736e8093195501d"
+        }
+      ]
+    },
+    "study/63s/sentence/1a00e6b81c6a8107c3b0@1a00e6b81c6a8107c3b0b0eb43065d33bd927816320a17f0bf1cde4a641c1ca2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Mild TBI synonymous with concussion and",
+      "sha256": "3c55359d297737695b3b2d65e1a75d3fdd5a74e13833ad05f3bae27716917656",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 995",
+          "firstSix": "and an initial GCS of 13",
+          "sha256": "24d4abdd6eadbe1f90f438dfbdb0223bd3842f429e374a8ce3c780ccb84ccefb"
+        }
+      ]
+    },
+    "study/63s/row/51d516f4fec6f180b935@2c4fa00fc3c1eafc28a44d831834900715a4b6a7d6a06176953c7bfba086163e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Bilateral limb apraxia is common and",
+      "sha256": "f15cf41770cf6d93e1bf1629a1902ca22f9a74c3b6e3be2159dbaba38709b514",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3488",
+          "firstSix": "Patients typically present with asymmetric rigidity",
+          "sha256": "6fbd8c39bd3c2112f0cf6a4278c24d3e353b0272e516617e9f03ffd14f70cf28"
+        }
+      ]
+    },
+    "study/63s/sentence/e5ffd0c592a6ac62cde1@e5ffd0c592a6ac62cde1da9bf6e5df142beaf424479743c06c33cc2373363a82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients should be advised to avoid",
+      "sha256": "b64bb93f5cd1443426af2eb41008c4d7f2c8570f3b4b865bfd85cee3bd89806e"
+    },
+    "study/63s/sentence/da164424e2e49814794d@da164424e2e49814794d162205a8de16dbd263c94d86c3880d21b5652705220e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "There is no theoretical basis for",
+      "sha256": "109843be3d7af1d097027b1667c3c7c06a29ed503ca78edbf488938b49424d87"
+    },
+    "study/63s/sentence/d9fe6c1eecd1f7b7f1dd@d9fe6c1eecd1f7b7f1dd445cbca2a4f234a24c63dc659668d841654cc7b02a00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Classes of medications most likely to",
+      "sha256": "155c24b74182a2d0a82cf883c5c6b70a9df339aac1e61c7f5b3f2cbcc770c68a"
+    },
+    "study/63s/row/86f09aa7f30e8da22faa@4bec8cb959e1ef545385ac63060e8d2d8188563b84eb0fea443828ee06eb2d02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Hyperreflexia and other pyramidal tract findings",
+      "sha256": "66bc577f63f22d3aaaabb250a4da1d0fb3199fcc998bcfec89b123e3c334904c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "Nocturnal stridor and obstructive sleep apnea",
+          "sha256": "37b9d7a4e8219b6d0f72124bd7cdcfdeff7b47b0026d82add1d66b586da494f3"
+        }
+      ]
+    },
+    "study/63s/sentence/699e567bd32cfea2ed20@699e567bd32cfea2ed20b340475ffe6a18e98fbf311e69c4526368acbd84a851": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 2011 a mutation in the",
+      "sha256": "7be6f0faaf28b7c03b3cf7e1952ab74f5fdbe38451f7fa94b9ae8cf71c51fc06",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 990",
+          "firstSix": "A large expansion of a hexanucleotide",
+          "sha256": "14fdd1e9ca30d113264fb3bf768a8325a561ecb342d9bed3f15b7cf68fb2c89a"
+        }
+      ]
+    },
+    "study/63s/sentence/b01bc287c057a225131d@b01bc287c057a225131d28d0699e4f50b0c4e41ca44ce9e6365bd2ff92a4b130": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Although primary brain tumors can cause",
+      "sha256": "6f72de2dce60055ff900ff4005cbf7b6a4d470c6d51922498653f1fde72c3b4a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "A wide variety of infections in",
+          "sha256": "b437b56b3c5a88e342871cbaebfc2a4858c5f91f49cdadafd568da92a46a1af1"
+        }
+      ]
+    },
+    "study/63s/sentence/bcdcb47310804a3671af@bcdcb47310804a3671afc2c3720aa4b23cb4e766460707667be39bb855682950": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "There is no theoretical basis for",
+      "sha256": "a2901246743a4db28449f323543c0a8704cb4c94d7a04bd9943ce1e7369f37ce"
+    },
+    "study/63s/sentence/9e0804efea6ff6358b4c@9e0804efea6ff6358b4c441d169bdb2359fecccaec2470284b34218f743a3e0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Given these concerns ideal drugs should",
+      "sha256": "2827e596b9258e83f5e5e6a3b33754b6d7e3a6654d668e3b94de36830ebaab04",
+      "also": [
+        {
+          "source": "guidelines/PMC4001216-2014-epilepsy-in-older-adults-fulltext.xml",
+          "locator": "section: Epidemiology",
+          "firstSix": "Older AEDs such as phenytoin phenobarbital",
+          "sha256": "bf4a67decab5618871a341ca88d9dc6b2ce3f70ee524b8fb987e1f890b526d52"
+        },
+        {
+          "source": "guidelines/PMC4001216-2014-epilepsy-in-older-adults-fulltext.xml",
+          "locator": "section: Epidemiology",
+          "firstSix": "These properties increase the likelihood of",
+          "sha256": "ea71d5dd49222e4b5fed5fd6ceb0f3af0c764d642d3ef54d65db7812a4d62064"
+        }
+      ]
+    },
+    "study/63s/sentence/0d453405be10944953bd@0d453405be10944953bd3106622c594db1dd556d509597263eba2af7c8865235": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Many of the SCA genetic mutations",
+      "sha256": "3c4deef3f060410f4b8f09b302fedad8c5ccd48cc535f8a2136f1cd232cb514a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 993",
+          "firstSix": "Treatment for SCA is generally aimed",
+          "sha256": "7d8ea928dfdfd1430fb3fcfb54b56b5539c39cebed3dfb97afbd7b7a551e8ea5"
+        }
+      ]
+    },
+    "study/63s/row/51d516f4fec6f180b935@4bc3687d58a4439d8ed5c65bdb03eed7c61e1caa9d84525de9bf53009f804269": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "When parkinsonian features emerge they are",
+      "sha256": "19846e166b4f5c09ca0902c32ef0b2c1da8dee32c2f9b7176f4337d0ad991070",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "Severe upper limb dystonia can result",
+          "sha256": "acf7d78c383dc061b6e49f63cf39f92a0cd03a44a4d05a47a977169ae5670cde"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "CORTICOBASAL DEGENERATION CBD is a tauopathy",
+          "sha256": "a9a5b6d6abffb2f14eeccb4353fd3889964d7c71f6aa38c22798dc95415e1b28"
+        }
+      ]
+    },
+    "study/63s/sentence/8fad8ca8e341a443216c@8fad8ca8e341a443216c684c6e896986837492bccc28c7347a50bb56d9f821e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "The clinical course is relentlessly progressive",
+      "sha256": "b590a7d997ec9a9869ca844d5ecf0a14e58df9edf866542067098f7a7fdc984d",
+      "also": [
+        {
+          "source": "guidelines/PMC11235832-EAN-2024-ALS-guideline-fulltext.xml",
+          "locator": "section: Enteral feeding*",
+          "firstSix": "Discuss gastrostomy at an early stage",
+          "sha256": "f0f018444e5bb9f0cff38de6610667226e65647b8a6685b4e54e9b0af48313be"
+        }
+      ]
+    },
+    "study/63s/row/422713db472fdc9b17e8@3fb8b95e66441d7f1663eeef3d9ea4f07deb9c5a5f7f691ea21e166b8d318ed4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Early cognitive signs of the prion",
+      "sha256": "867663ddaa32bf24c45a3bc8efbf290e0b7d8cc514147dc64f2b6718913bca8a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "Initially there are also often psychiatric",
+          "sha256": "04656ec7cbec5154b717a7711f3a59c8fd7b400fa928ca8517fe5b3652b76c07"
+        }
+      ]
+    },
+    "study/63s/sentence/2873a2199ef43286f5cf@2873a2199ef43286f5cf5873f9f32a8e5ab4c05e30d6ecfff6a04e08d87b7198": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "The clinical course of DLB is",
+      "sha256": "71fb03bd5612b52c629e2cf10b284c76d6e75d8d9c22dd17d732148599933db7"
+    },
+    "study/63s/row/335a07b93ef8bd124316@335a07b93ef8bd124316202ab556030d279fbba4a6116325806ab265c1185ac6": {
+      "source": "Harrison 22e",
+      "locator": "p. 196",
+      "firstSix": "TABLE 31-4 Clinical Differentiation of the",
+      "sha256": "64d0aa704886bfbec00c1dd22b980c7bf3e3905926c04b953beae8b912b16659",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "The core features of DLB are",
+          "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "Parkinsonism rarely occurs in isolation as",
+          "sha256": "6f4d8112ad87f3796985bec5ee0175f57855d5a006eef7a0ac9327c9d59f7f82"
+        }
+      ]
+    },
+    "study/63s/sentence/c8b36539a69b1bf6e8cb@c8b36539a69b1bf6e8cb3220448f05e7813c0c1a918bf3cdabcdb7c38f358845": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "In contrast to AD depression is",
+      "sha256": "4ee9b4d487e515a54faa6ca6c2b7b93647dc4074612609b17c72854314bd037d"
+    },
+    "study/63s/sentence/5183872586d527377a10@5183872586d527377a107dcf1f7e9eb7ffdcecac5399abdf2be47e8af5639aa8": {
+      "source": "guidelines/PMC11235832-EAN-2024-ALS-guideline-fulltext.xml",
+      "locator": "section: Enteral feeding*",
+      "firstSix": "Discuss gastrostomy at an early stage",
+      "sha256": "f0f018444e5bb9f0cff38de6610667226e65647b8a6685b4e54e9b0af48313be",
+      "also": [
+        {
+          "source": "guidelines/PMC11235832-EAN-2024-ALS-guideline-fulltext.xml",
+          "locator": "section: Enteral feeding*",
+          "firstSix": "Explain the benefits of early placement",
+          "sha256": "3b6918eab5e4b806e77f72253eae19060685da24829fadbfa2a2af2e69d5b5e2"
+        }
+      ]
+    },
+    "study/63s/sentence/031322f785103307e66c@031322f785103307e66ce79db1f0e72699fa6e6d386c39a0c7be4a1562dde114": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Cholinesterase inhibitors including donepezil and rivastigmine",
+      "sha256": "68a2f3aa71498d2b960a3da9ed100c0382868026d396263038e52d0d07e97c94",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 948",
+          "firstSix": "They are however limited in their",
+          "sha256": "202746e0d44614265cc39e564c6009f10091bd70b67cdb5af0372bd38ada83ce"
+        }
+      ]
+    },
+    "study/63s/sentence/cecfa2a7d5b01a458598@cecfa2a7d5b01a458598c10bd871ac9b50ebd244575eae7dd36f2a870a4f3778": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Parkinsonism.",
+      "firstSix": "Spontaneous parkinsonian features not due to",
+      "sha256": "c28feaba3b7e5d37c7b0e424a2f42d75849630465d01196f2dd44fdc9d7b2aea"
+    },
+    "study/63s/sentence/6cd98611f3bd8b2c1c93@6cd98611f3bd8b2c1c93d74338ff03acdd0649d27678fd3bd564cf86bba4cec6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Increased tone axial more than appendicular",
+      "sha256": "12786f6ea6db12a6ddca28edfa25172b9a732122fda73b59e6fdadd62e0ca2fd"
+    },
+    "study/63s/sentence/297eb2d6af58c1bfda01@297eb2d6af58c1bfda01e7727f89e0eaa3da2d17f04412714e79d0f7e61bac79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Consequently the MMSE score can be",
+      "sha256": "10534285fc3c6475130a4d4336353f043ca37e07937683047488032bfdb50190"
+    },
+    "study/63s/sentence/91cd3c7c15f9432b9e1a@91cd3c7c15f9432b9e1a76c6bca8b05c61907b9bb58ba46e2ce19477ea2168b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "The prevalence of postconcussive syndrome following",
+      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
+    },
+    "study/63s/sentence/5ac2ccf1c8a98eeeff0f@5ac2ccf1c8a98eeeff0f410c16ed24326edd5b96d78bb21bdf04870deadf0be7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Diagnostic criteria for the orthostatic component",
+      "sha256": "6f0737ff7aee110e8a0b4b6ff0d12053881c4770d0c5cb0202316b505e7dff54",
+      "also": [
+        {
+          "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+          "locator": "section: Cardiovascular Autonomic Failure",
+          "firstSix": "22 The classical 20/10 mmHg BP",
+          "sha256": "9e15e6adbfaad78013e5bb19df3f6513ddf4de8ce5a2bc2415ca68ee5d385ead"
+        }
+      ]
+    },
+    "study/63s/sentence/4d2990b2864f92f776b4@4d2990b2864f92f776b4ad7529926a7c942d2ce09b105a5a44e0e855647065c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "study/63s/row/da66988d8d2e82fd32e7@568f23ad78cbf42f20a236b258899b637137cb8c81552b43ae1eb2996e7fab35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "While vertical gaze palsy can be",
+      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
+    },
+    "study/63s/row/51d516f4fec6f180b935@d13052753bafe3b8a720d540139a9267cb4a732d1143c397658dec41559dfbef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Focal reflex myoclonus that is typically",
+      "sha256": "5ec9ce0b24e851ac5da2aa59eee76171f42ae3a5cf07e280a617e2b2a8c208cc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 992",
+          "firstSix": "Concurrent cortical sensory loss is seen",
+          "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "An alien limb phenomenon sometimes occurs",
+          "sha256": "fd113ac1c173419a80c21db3b74831e3aa57779d2ea531cce353418abccb2f21"
+        }
+      ]
+    },
+    "study/63s/sentence/85f74f2f2305118b2fac@85f74f2f2305118b2fac4a639354eee79987d4d0f70f6d5bdc9ac87505ec4288": {
+      "source": "Harrison 22e",
+      "locator": "p. 3533",
+      "firstSix": "Acute and reversible ataxias include those",
+      "sha256": "a199e0157ff51a4b384cf572ba97e464e870130156a16c30b9aecc30b8faf842",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3533",
+          "firstSix": "Hypothyroidism must always be considered as",
+          "sha256": "9df9c50d61dcc037351aa623acc2f37a34492f2e777c1954a1655d8de45836fe"
+        }
+      ]
+    },
+    "study/63s/row/d1a933bca2391187e48c@10354ba02d1cfbfb5abd1cf97478c527137d351265c51da10ab1767402c7bb1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Both SPECT and FDG-PET demonstrate bilateral",
+      "sha256": "9f8522a9c42c57827d4829c7861817cd972ecb9ddd1c809e43caafae4eb8efcd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "The core anatomic feature of FTLD",
+          "sha256": "a3d7bc737cb6fa21a90935de108d5041fa614012b5f0141dd6d62ffac57af844"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 862",
+          "firstSix": "Currently cerebrospinal fluid CSF β-amyloid and",
+          "sha256": "791e61f6e74f776267ed5452502f39f485f5e15f274af7bc007c168a0def70cc"
+        }
+      ]
+    },
+    "study/63s/sentence/7cca6e384ac0e7920084@7cca6e384ac0e792008460dd42288f542e7b8bd06a8fe3a1e17f1aea78a25af3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Disease onset tends to be later",
+      "sha256": "7031d3d7a5ef1003b4be580ea35d89be306aaed216c96e259278251b93dcb1cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 990",
+          "firstSix": "Asymmetry is common sometimes with one",
+          "sha256": "7a1251869b8be1b2c2509f0d2edde15a0bbafd87bac78665a385760d58741431"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 990",
+          "firstSix": "Mean disease onset is approximately 52",
+          "sha256": "451220aa2198133c2d4718580a1851674d662ae34551a4539e3e374f0efbe715"
+        }
+      ]
+    },
+    "study/63s/row/da66988d8d2e82fd32e7@9fe4156300855b9b86fe97682c9893ac4eee16f81b497253247ce69af8ede86a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Thus slowing of cognitive performance and",
+      "sha256": "1a24bf46b959293a606a5d5b51173f22d27a27e31fc3e73075adc37996f79a9b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 992",
+          "firstSix": "Behavioral symptoms of apathy compulsions perseveration",
+          "sha256": "8420326d14bf749bda789f0128952afcc8e73a93f1e5ed068b90fcf4e007acf3"
+        }
+      ]
+    },
+    "study/63s/row/b8e518af75f9ae3f286e@203e2992e9910c19a1f7321714df7a03b1e68caf530d40a4f601429ceecf07c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Patients with svPPA display surface dyslexia",
+      "sha256": "079345c3ac0e49eab8cb253e7191af202325dea6524d5b25605acca2f18e0155"
+    },
+    "study/63s/row/9042f10849d30f43382b@8a13cd727afbe0082e414ea90e56c0877ce83a92c72ec8139b9ed58b0d574ddc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "Even after recovery from the acute",
+      "sha256": "785e5411f78dcb93b96c0642d152b0ff077698198c6826fffbc7e162d4033f12",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 995",
+          "firstSix": "Additionally impaired memory and cognition fatigue",
+          "sha256": "d908a6e2d6824bdca1139140175250ed8f5109aea4d192887fdf92921aac84ba"
+        }
+      ]
+    },
+    "study/63s/sentence/fdb2ab40f1e318217818@fdb2ab40f1e318217818c495068f834c5888fa4acaa782323402fa8056dd7d32": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical management.",
+      "firstSix": "Dopaminergic therapies and anticholinergic medications can",
+      "sha256": "2c5e3897fb7b3067cfb009957c2d22b9ffd8fbdf4ef27cbd046d05c0213dbd53"
+    },
+    "study/63s/row/488339f96a4e98c0fa9f@c0fe717c4ee20b53d8ebe61a33a446fad32d8e14cc2bc78796cb5f205418dde8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "If confirmed by imaging or other",
+      "sha256": "6bdde54d3c69b7d4962527130dc6e849b7a5fa0205ab8be4f9566f1bb243de12",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 988",
+          "firstSix": "be amenable to treatment with cholinesterase",
+          "sha256": "9669c195516b6514d23aa7140e3b329fff511ec5518e9d17636693df6bfd2494"
+        }
+      ]
+    },
+    "study/63s/sentence/9c722427bf6a016c0572@9c722427bf6a016c05728c1c547ff617ffe993fc9fa6499dd2b84432619984c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Clonazepam may be instituted for myoclonus",
+      "sha256": "ab7ed0fa47f74c0deb59413bbb9b493640e6a0ab4012c2019195665d04b1d059",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 992",
+          "firstSix": "Muscle relaxants and physical therapy with",
+          "sha256": "8848501892cfe1b1ae5820fb36bb6af69e488a08e9555c83d8fd9be0a14b807c"
+        }
+      ]
+    },
+    "study/63s/row/a2c8cee14ec140da5838@16fd29b1b0d1e7b2b1926fc544e1bd7c271d71d3bd395d70db60926e0a82639b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "The most common seizure type is",
+      "sha256": "9acdfd05cf8c22eb1575711f0d744a3c5b379e009f0ef616861b8d945599d31a"
+    },
+    "study/63s/row/3b9cddc760739d4c0269@3b9cddc760739d4c02694a5ad31c6315e6dc27a5d8914ba394b470faf0ac2d27": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Reduced DAT uptake in basal ganglia demonstrated by SPECT or PET imaging.",
+      "firstSix": "The utility of DAT imaging in",
+      "sha256": "513f167c2539375926be8c26b6d2e2abb804c4520526298065e8f96fe8741d90",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Indicative biomarkers.",
+          "firstSix": "Reduced uptake on metaiodobenzylguanidine myocardial scintigraphy.123Iodine-MIBG",
+          "sha256": "1878bd52c7035d17973e347e128322d100a20486411decf4f7cbfe3f4ad06540"
+        },
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Indicative biomarkers.",
+          "firstSix": "PSG confirmation of REM sleep without",
+          "sha256": "805c211928d21eafa9a96e8af15b914342911d4daee8709ef75953b41605f533"
+        }
+      ]
+    },
+    "study/63s/sentence/32f733c260a37b8a8da0@32f733c260a37b8a8da0033d6bd5bbdefd3c28363a05ca45137c766ccf4fcba3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "The prevalence of postconcussive syndrome following",
+      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
+    },
+    "study/63s/row/c78a4b1b867ae8bda7d3@3a08170e4fe6470d3010ed763cbaae8b2ceb7b147e9895f745c2f2eac5594539": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Often this results in responses that",
+      "sha256": "e05f9b39349fa62c46af791428db7c95438fd704c5587bfda988448de427afdf"
+    },
+    "study/63s/row/9042f10849d30f43382b@bf13c22656cf1f098f4ce596df2794b439df71d8695f6537f0f54b994a1d97b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "Treatment is supportive and the symptoms",
+      "sha256": "16fde161f615109ad418c8de984688a33a001a457580c70f8212697471f6c020"
+    },
+    "study/63s/row/422713db472fdc9b17e8@704a0d166c2d38b3a15ba9a0182fea3966239df3acf6c906f5ec1064b4726fb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Early frank neurologic symptoms are not",
+      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 196",
+          "firstSix": "CJD is suggested by the presence",
+          "sha256": "b8310c21d9502f8b48ae0257f425fd6f61f6856e1e0456bda7490e37ed1e022e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3530",
+          "firstSix": "It is important to stress that",
+          "sha256": "693eb09047863547326312e1167545ae43f6963c6ae163a5fd22bd6bd7e33ab1"
+        }
+      ]
+    },
+    "study/63s/sentence/a3e10ce7580836347ebb@a3e10ce7580836347ebb0394fe712bb649c33f8a65070731622ada2fb5da578a": {
+      "source": "guidelines/FDA-label-Keppra-levetiracetam-UCB-2026-openFDA.json",
+      "locator": "section: dosage_and_administration_table",
+      "firstSix": "Total daily dose mL/day Daily dose",
+      "sha256": "da04722d7ffb1b9074ea4effe15e80dc0c6aeff4a82c6442bcfd8cfaa6ff285a",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Keppra-levetiracetam-UCB-2026-openFDA.json",
+          "locator": "section: use_in_specific_populations",
+          "firstSix": "Dose adjustment is recommended for patients",
+          "sha256": "d458d280bcb95b916c3b322905730f4478887780618b992a1cf191e87aef5a0e"
+        }
+      ]
+    },
+    "study/63s/row/51d516f4fec6f180b935@d8eabc64b8c657f8e5164563428ae102c44f202d5ef2fb206d1fd77a4e685ba0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Levodopa is beneficial in the minority",
+      "sha256": "4bc8f51afeadf41d6b251415f7631749674d7720ec2484388949c3a890af0cc7"
+    },
+    "study/63s/row/86f09aa7f30e8da22faa@e38b6388b65fa08f2d8e685dc1f0467ccaf7e17603c5c07228b86cb516f7534a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Treatment is generally symptomatic with about",
+      "sha256": "51f059589478d4dbe2ee7c2cbe967b5b8a73421189606649dfc5d248caaba166"
+    },
+    "study/63s/row/da66988d8d2e82fd32e7@2e9b31b2032b7640aa3ad7e075f82265d6e731b35ff8869ced9f736a90155be7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Levodopa can be helpful in some",
+      "sha256": "b1c200fc265aa2d0407dc92f1d2a38d87a2e23ff7782d450525ba6f785273fa6"
+    },
+    "study/63s/row/488339f96a4e98c0fa9f@6eb857d6dc879b5d625a261667e0f4ba713d087aabfe1b29d40c7c0ec923d9cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "These patients exhibit profound echoic memory",
+      "sha256": "d745fa023595c402b7f1f6dc850a867d427b4475396e0cebc3df7ac3ac065fc7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 987",
+          "firstSix": "Clinical genetic and imaging studies have",
+          "sha256": "8e1802bf94e043deb6f650beea40cb0015be16ccc727ca209a0f0725fb5edabf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 993",
+          "firstSix": "parietooccipital metabolism on FDG-PET with spared",
+          "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
+        }
+      ]
+    },
+    "study/63s/sentence/0e8cd426b3301fb423a9@0e8cd426b3301fb423a94dc4f516e5ec9a8f6d6718e25644cf0e69dfd27b1701": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "Neuroimaging studies especially MRI help to",
+      "sha256": "0420b7562d0964fcedefe42acd36fc4af88631667eb76594eafb613880635358"
+    },
+    "study/63s/sentence/64063e4371c72a247c58@64063e4371c72a247c58b2fd5ae730fe8e465e1258b3db36b44871710ff68170": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Mean survival among postmortem confirmed cases",
+      "sha256": "3c534c9424cb1005a10a1eafdb640d4b2e899148c455bee2f64661484eaef6e4"
+    },
+    "study/63s/sentence/347c3c80e8eefc726d2c@347c3c80e8eefc726d2cca1193221e448546510ada921b2c2e3e56b411f118e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "In DLB there is typically better",
+      "sha256": "ad3a31f8bf7bb305c744e8a9a6188d0d71c841024c688f4489723412c293575a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "Invariably memory becomes impaired over time",
+          "sha256": "e4ce4d46f6130ecdffd0989380d5b087d7ecef51a4d9563a444a107739215f29"
+        }
+      ]
+    },
+    "study/63s/row/473ac03431c876e7c62b@cd77029d072c6c1e16e2bdfbe7aaa434d747127eccd2a244f3d15a4ad6829fd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "Well-recognized precipitating factors for RBD symptoms",
+      "sha256": "3b993585ce2047c3a431746f54e116465608097ac45e300fa4211b386bf8e235"
+    },
+    "study/63s/row/86f09aa7f30e8da22faa@6de1110eee7c7d558de92a73c4079633e3de087358d2dfc0b5c5aa20dd935c2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Autonomic symptoms include orthostasis erectile dysfunction",
+      "sha256": "f7d006913ee7d3cb0e503650190af7641beda371e88bf64c9b175f7425263438",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3492",
+          "firstSix": "In MSA the autonomic disturbances occur",
+          "sha256": "c06bb88b0d4bfa3424a916999e6fc0674a00e907232ab75512bf18d5e71231e9"
+        },
+        {
+          "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+          "locator": "section: Clinically Established MSA",
+          "firstSix": "The presence of at least one",
+          "sha256": "f3fa25957abc57073eae9d49858bdac3747059e46f708a48700813aac1d06c9f"
+        }
+      ]
+    },
+    "study/63s/sentence/c711511691c86c204e2f@c711511691c86c204e2f0a0e42afcb332a81671d2a422da022fd03574adb13da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "The neuropathologic basis for nearly one-half",
+      "sha256": "adb0c5b05ca2ca1319a6ac8f4cc093aaadd0a3d05f00fb569501deec4b82481d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 987",
+          "firstSix": "Less than 10 show aggregates of",
+          "sha256": "da7cc4bff8f90b472cfd43641ce14c6a43b133a3e4fd10ff218864e45b2efe4e"
+        }
+      ]
+    },
+    "study/63s/sentence/4b23f02e2bef33dc2d2e@4b23f02e2bef33dc2d2ef7ee6b53c0a8b85b95b66eeb1c20362394c522043815": {
+      "source": "Harrison 22e",
+      "locator": "p. 3493",
+      "firstSix": "Patients with DLB should not be",
+      "sha256": "9f4542666ea9d70e799e879662922943b0eb07f88d2f298ef82fbe8205f4b6fe"
+    },
+    "study/63s/sentence/774c209532e4c3e88c4a@774c209532e4c3e88c4a5f6324d3a99bf0d8a69d9f2b4ae496559c8420a031ed": {
+      "source": "guidelines/PMC11235832-EAN-2024-ALS-guideline-fulltext.xml",
+      "locator": "section: 5c. Respiratory insufficiency",
+      "firstSix": "Non invasive ventilation NIV NIV should",
+      "sha256": "f400b017c152b332ce7c89b5920669df8fedca58f9a6415f3831f8746753c4f3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3524",
+          "firstSix": "For patients electing against long-term ventilation",
+          "sha256": "39f169eb42e66c042ed9ef8ce2b5a425b100e13bcebb4d2413591c0a0a1d0002"
+        }
+      ]
+    },
+    "study/63s/row/122135d280b00334029c@122135d280b00334029cbcd00d2b2ac89ef698a2325116d25905c813b150321b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Patients may present with a triad",
+      "sha256": "f0f168c1084e5230e98c03170e4378107e57e08bbb34d5f06eedc143ffe13533",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "Unlike most other dementias cognitive symptoms",
+          "sha256": "2745b870b6586f1151f763394aab31d0097b8748fc966ba619f85947268690dd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 876",
+          "firstSix": "When cognitive deficits are present they",
+          "sha256": "659d82f68d4bd84c657d1e9ad842df1e4a679541f53a4915b0cb7833eccf0783"
+        }
+      ]
+    },
+    "study/63s/sentence/1d41a0de959817466f04@1d41a0de959817466f04960d319e2d8adce8a779c4777f9a61985eeba2e71e48": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "Neurogenic orthostatic hypotension is defined as",
+      "sha256": "c4fc547caca5bc5e5262e402753fd78937558ca081047f12f5c8fa7abaec385e",
+      "also": [
+        {
+          "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+          "locator": "section: Cardiovascular Autonomic Failure",
+          "firstSix": "25 26 27 28 29 Therefore",
+          "sha256": "7839e795f67cbfd78b61acb9e7573b8cc67f1ceaa2ecc7a26bf758f1bde5e51d"
+        }
+      ]
+    },
+    "study/63s/row/a9f3c0519ebe361fa6f7@a9f3c0519ebe361fa6f7386534e6bf7595cafe95319380817a3b4ac20bcdda07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "This is relative sparing of the",
+      "sha256": "875a7e420017d797d2abaee6f041d23cc85676c1b85fbdd200c5affce96bf378",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 197",
+          "firstSix": "The FDG signature of DLB fea",
+          "sha256": "dc8fbf43fc90add598aa1c468d98c60643ca37d9649aed6b1932db8b642768d7"
+        }
+      ]
+    },
+    "study/63s/row/d1a933bca2391187e48c@33dc0c831103af54ac11a2724dd7efe8daabab74e0ad51277656c6f57ac434b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The core anatomic feature of FTLD",
+      "sha256": "a3d7bc737cb6fa21a90935de108d5041fa614012b5f0141dd6d62ffac57af844",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "The resultant brain atrophy can be",
+          "sha256": "fc8c35bfad97a3433722171f7d16cb26449692bfaef037a8d2d1d0fe044d53ad"
+        }
+      ]
+    },
+    "study/63s/sentence/f5f5caf51b90ab0b78bc@f5f5caf51b90ab0b78bce6aa8a1af43bb916a13b1a3486d99efc064dc2891ac4": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "Suitable agents for treatment of epilepsy",
+          "sha256": "f5fd54c432118ccb73eee12ed2a34853215633e3b205bdc1e59770e1ec511fbe"
+        }
+      ]
+    },
+    "study/63s/row/adc5b665444e79de68d8@153b3d325cb746f3761af5388166be269a7716d9f238cbb0ad5f127a33c2c755": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "Three of the most helpful clues",
+      "sha256": "9558566f27139eab9e7a62f073f4fed1be9e38a5adf745409e48ea48579f5ae8"
+    },
+    "study/63s/row/86f09aa7f30e8da22faa@2faf280b244035d387275cff813f044574e5780471273c6e0ebfc319fdb7353f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Parkinsonism MSA-P is prominent in most",
+      "sha256": "df82d9893568705513e2d60ec9471b40998ee746a9367417693d3935892f9a99",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "Gait ataxia limb kinetic ataxia and",
+          "sha256": "2d8f8504aa7d0ef8c8b3b45a32aca6f999dd1fa77c38c2bf9512199779b8ef54"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "Autonomic symptoms precede motor symptoms in",
+          "sha256": "22cf5c077397d1ec31cd89bf3721bcf646bbfc13328caac5967cde52fb208150"
+        }
+      ]
+    },
+    "study/63s/sentence/d5ae1561ca26b518bcb4@d5ae1561ca26b518bcb45f8cb874d35902084134dbba2d55e31a110f0d67000c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "If one core feature without any",
+      "sha256": "93d61972a748cb507b83bc38bca594316090b5b535b676da1da1e104b1ce3ad5"
+    },
+    "study/63s/row/9042f10849d30f43382b@52ef69a6122a7ad7ebd0d913b596324e8114854694aa1d80ec3fb02a8a264347": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "There are also behavioral symptoms such",
+      "sha256": "011b7d86195e9d7af94737c9447d266bcde022768b60c225676402824f58a0dc"
+    },
+    "study/63s/sentence/6d834270ae0bf89e17bb@6d834270ae0bf89e17bb21876bc3398da2f34b4eea0990b2681259106d31eddc": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "The Gold Coast criteria for the",
+      "sha256": "32e4a629a7cf818e91da6da70267db7d40270a1900063ea7534ebb5899ce8022"
+    },
+    "study/63s/row/da66988d8d2e82fd32e7@7f5f0cf405e12d95d5372e3ff9bf1805f8d1062c4a3040ae41ca0560b28fec0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "The initial descriptions of PSP emphasized",
+      "sha256": "87a53111a7762998c686a6501ded567901411150efb527fa0bca3fdc3a4dfcb5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 992",
+          "firstSix": "Patients often pivot with turns and",
+          "sha256": "63657d4a9dd6eb16d64f1eeeb61f0c75688a9955032f5a03a1df9f28f41726f6"
+        }
+      ]
+    },
+    "study/63s/row/b8e518af75f9ae3f286e@1de8d1a4555c90072ff5a03006a49d03a098d6adf12d168105a04f44fc25e648": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Approximately 20 show TDP pathology usually",
+      "sha256": "c5441ce82099d35caf76fd46c260dda16149ae4cb6867b129dde1def8280ee6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 988",
+          "firstSix": "Patients with svPPA display surface dyslexia",
+          "sha256": "079345c3ac0e49eab8cb253e7191af202325dea6524d5b25605acca2f18e0155"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 988",
+          "firstSix": "When it starts on the left",
+          "sha256": "8752643672f547fdd0e5d047eb1b29f1d7c5d6615346a8144fd815d0a3e29405"
+        }
+      ]
+    },
+    "study/63s/sentence/522eafd85bf22f1f38b9@522eafd85bf22f1f38b994095bea2aa51b6d6cee5e9609b8471468bab3e204a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3521",
+      "firstSix": "Even in the late stages of",
+      "sha256": "c3bf01fae4c47e6c11092aeab04e4799259fb236fe6ead9a614e49f5e7e3407e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3521",
+          "firstSix": "Even when there is severe brainstem",
+          "sha256": "4a46abbdce158fae190db15a2729d2d510d2b16f2c3671e21532ba9667143aa0"
+        }
+      ]
+    },
+    "study/63s/sentence/84e5446eb955b1b09528@84e5446eb955b1b0952815db78434c218ba2f15a410fca05618d2e6f0df93272": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Spontaneous parkinsonism is a hallmark feature",
+      "sha256": "df595daabb5cf59e89e846f409888d5e2b56df3a8bd3bc96e89fdc3bd39d0d8f"
+    },
+    "study/63s/sentence/02b3053f659060261338@02b3053f6590602613380871becfaa2be40f0123268e816a1cd973a5bd50d114": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Elastic stockings and elevating the head",
+      "sha256": "20221ab8a84666cd9909bec8a6b0601c183b4da0dc849d1f2bbbbf2db95d4f14",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3547",
+          "firstSix": "Increasing fluid intake up to 3",
+          "sha256": "437798ed0cf7d9c89008dd982646b7df43321569bd19793e500c300bd394ac06"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "Pharmacologic approaches designed to increase sympathetic",
+          "sha256": "0840ba33136512e719d1e8c765cb050bdca845457029e249f433ecef9e0e90f2"
+        }
+      ]
+    },
+    "study/63s/row/db6cccb8545c161d3be6@f4831eb631552160466bc82299b1360851e1156f1faf6308fcf67472dca59234": {
+      "source": "Harrison 22e",
+      "locator": "p. 3572",
+      "firstSix": "Chronic Subdural Hematoma A subacutely evolving",
+      "sha256": "979e25d99551bb8d06af70c9d77b6671ec81cbd95aa8ae15496dce8924e792e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "Subdural hematoma is a common complication",
+          "sha256": "d908a7b3ed97c6ab59b23bb6747d00654fdfc7d8853192ba1ed61f9c0b6234c8"
+        }
+      ]
+    },
+    "study/63s/row/845299d9065ab5ed60b2@845299d9065ab5ed60b285f84d4be2a7da8a4f1efe88759c739e6fc6672d40b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Supportive clinical features.",
+          "firstSix": "Severe antipsychotic sensitivity is now listed",
+          "sha256": "0107005266e6a758b8b8ab131222050151d13b8d56f09cfea6df09289f2c0de4"
+        }
+      ]
+    },
+    "study/63s/row/305ac35a89fab90e9a81@305ac35a89fab90e9a811232803a9f0adb628191fe4156b4ed53fd33a716aa4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Prominent posterior slow-wave EEG activity with periodic fluctuations in the pre-alpha/theta range.",
+          "firstSix": "Evidence is building to support quantitative",
+          "sha256": "b8784aa3d833e693bd64a3eef61fa496ac54e8cea2ff034a1dd84252bb242190"
+        },
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Relative preservation of medial temporal lobe structures on CT/MRI scan.",
+          "firstSix": "Patients with AD show greater atrophy",
+          "sha256": "95fb155147ebd2005428d5dc4d100cd94adf3aa007432a8c61febabf97c9783e"
+        }
+      ]
+    },
+    "study/63s/sentence/726b2dc584f31dacf782@726b2dc584f31dacf782c3b1e59161ab7c296932932301de31e015f11cb97857": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Death typically occurs within 6 to",
+      "sha256": "943daffd4f811fa5e82b403749d75363bfab7eead41955b0b80a458d495ad36c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 992",
+          "firstSix": "Survival is between 6 and 10",
+          "sha256": "496ba08502ea14660009d234cedf5938901db2113c01c18d218bf7aeeffe54e9"
+        }
+      ]
+    },
+    "study/63s/row/68a80ab394ba86650397@68a80ab394ba86650397aa140a4febe21c8b71584c59349409d2d680c6a1e5bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Patients with svPPA often have TDP-43",
+      "sha256": "23042decf3d51e444e75d484747e513019a129ea8adcdde6d0f0d5e90ed8163f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "These inclusions were shown to contain",
+          "sha256": "64ca7bf022939a13857128f0f78e56550f8bb13ca5b421055f806ace7088b4a1"
+        }
+      ]
+    },
+    "study/63s/row/2c757ff639784b033947@2c757ff639784b03394735f157aac57d4ae1ce7d31ab01f01908f63925f7c171": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Most patients show tau pathology at",
+      "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 993",
+          "firstSix": "parietooccipital metabolism on FDG-PET with spared",
+          "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 990",
+          "firstSix": "PSP and CBD in contrast are",
+          "sha256": "a7ffbdbe48e2c9f7f1f70669603d8a7b7fa46b2af4e415ea92c7ab86c8a9a10f"
+        }
+      ]
+    },
+    "study/63s/sentence/379be106f746ba9dfed2@379be106f746ba9dfed2a43fe90904a4385c0a9c2306aaf3b59a9d165e889358": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Saccades should be tested in all",
+      "sha256": "253a5e0ed10f37abbc30840637dc958b89e36e861aad7ef7e930751b07c72837"
+    },
+    "study/63s/sentence/482bc88335be5389da27@482bc88335be5389da27bf67e94e8d7d2c2b5c84072089f20691b1fa91dc1ad9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "The degree of cognitive fluctuation can",
+      "sha256": "025f7be3bc45511f9af7f96a1b1d031517a520f335860ab4e3a8fe0cfde6ed17"
+    },
+    "study/63s/row/d1a933bca2391187e48c@4b8dc0d56d63a2da5e17396e95857eefb9ec439a58c67d8a223882c0dc3af2b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The core anatomic feature of FTLD",
+      "sha256": "a3d7bc737cb6fa21a90935de108d5041fa614012b5f0141dd6d62ffac57af844"
+    },
+    "study/63s/row/da66988d8d2e82fd32e7@7ee59a8823737223ecf45067afc92f69ab2d3b0e1c694f3e99e3b3f34fce90b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "The oculocephalic reflex for vertical movement",
+      "sha256": "cc2ce3e91aabe0856e3990a6755093d656a912bf06e036a1e060a28c464ddea3"
+    },
+    "study/63s/sentence/764ca9fada9f8b9afe25@764ca9fada9f8b9afe25c2f40cf70906d02828a18cb9775c758d9a98e920447a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 942",
+      "firstSix": "It is estimated that about 50",
+      "sha256": "f9f7a963d3ed95b2b0caf289252bfbbc0224aae17aaf9c803fcad221dee587e1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 870",
+          "firstSix": "Of these nonmotor symptoms cognitive dysfunction",
+          "sha256": "722498ec7271c27f254cb56b71fb6e13f926ad4cb72ad55058ac2de9c980a90a"
+        }
+      ]
+    },
+    "study/63s/row/da66988d8d2e82fd32e7@7efd0ec7b0dfc6e749cc1643eb16e36a067813841f516fa0733b7a65c4d1b47e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Increased tone axial more than appendicular",
+      "sha256": "12786f6ea6db12a6ddca28edfa25172b9a732122fda73b59e6fdadd62e0ca2fd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3487",
+          "firstSix": "A stiff unstable posture with hyperextension",
+          "sha256": "681b7ec3fb79cd6572c1dd29cd4d72a94669c3c0ae8fb4c7424346655c52fa28"
+        }
+      ]
+    },
+    "study/63s/row/86f09aa7f30e8da22faa@eb90f2c682f8754d822d8683b126bbb31f6bf54363ed05a3b1ab71b32102b895": {
+      "source": "Harrison 22e",
+      "locator": "p. 3492",
+      "firstSix": "In MSA the autonomic disturbances occur",
+      "sha256": "c06bb88b0d4bfa3424a916999e6fc0674a00e907232ab75512bf18d5e71231e9"
+    },
+    "study/63s/row/29249efb59794c04b423@9f22840d5e9d4014b178df9a53c4b78c3a27a124a537f7de4186b59d6bf2c0d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Encephalitis due to underlying autoimmune or",
+      "sha256": "cdc8e36bf3f4a5f328d7b212a0b1c95c3a9f7014851acbbe2f80b8500d725398",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 746",
+          "firstSix": "B Anti NMDAR encephalitis often occurs",
+          "sha256": "e2853728549136beaeee2d15e74305089a2363f2924bc55c0e4e7453799e435d"
+        }
+      ]
+    },
+    "study/63s/sentence/e3fcdf20bf327ad53a44@e3fcdf20bf327ad53a446dfd9d57ef7ee45e1078091732588865d9dc5cf96106": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "To meet diagnostic criteria for probable",
+      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "Currently imaging studies do not add",
+          "sha256": "8b6965a8741186040b487ebdddff118d80e67405d1ee9b5df9bcc1207239de1b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 871",
+          "firstSix": "Dementia with Lewy bodies Current consensus",
+          "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+        }
+      ]
+    },
+    "study/63s/row/86f09aa7f30e8da22faa@01e3f837f5ff9c7c02500588e8b2edae3f9173898dd6412e4361f43683e18a27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "As with other synucleinopathies RBD is",
+      "sha256": "43e4f4c4305895c904f57df4c53963345b49e7a5e3274579c6162e648eddcfbd"
+    },
+    "study/63s/row/b8e518af75f9ae3f286e@08de1dfcfd03a2d8e6fcd96a41a39660a74f2029457a5b22db34e8cc1d02f42c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Approximately 20 show TDP pathology usually",
+      "sha256": "c5441ce82099d35caf76fd46c260dda16149ae4cb6867b129dde1def8280ee6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 988",
+          "firstSix": "Therefore even when they are provided",
+          "sha256": "e01cc917419062a3d62d612da701cee01b65f145caf7e47b06ee830e101b1384"
+        }
+      ]
+    },
+    "study/63s/sentence/473e942d07489542e6d0@473e942d07489542e6d010aace0cdb7bdb7a248a44c84d6f2094f8234ec28e2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Depression and visual hallucinations may increase",
+      "sha256": "cf8cc6a1bc21a639004f68a2e36fa16e5f49e29a80ac871c51301dc59ff5edcd"
+    },
+    "study/63s/row/da66988d8d2e82fd32e7@0b09c80634357447b40b604af414f3c9eef93441c7e71cc1e2c49c550035b87b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Eye movement abnormalities are the hallmark",
+      "sha256": "80524b01342f4d2b88d8b446f2ae7ed2a78685f9183f20938cc257fbe2462840",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 941",
+          "firstSix": "Slowing of vertical eye movements/saccades",
+          "sha256": "f54289b92ac6ae4af2e3343b18e0ed28f20d48389ccf55c7c71b2816a77d5fb3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 982",
+          "firstSix": "Abnormalities in vertical gaze either reduced",
+          "sha256": "9e4e081f389a01ea8e15c173eb9ed99777c2254788dcb3f4226163b59cc454f2"
+        }
+      ]
+    },
+    "study/63s/row/db6cccb8545c161d3be6@951b43c3be9999e31916717601fa1f46c864360aad561270e9136fc7da7152dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 3572",
+      "firstSix": "The mass effect of raised intra",
+      "sha256": "4c888560433b461f77833577ffac70123f6230f37a8916e14914d856e2b6c3a7"
+    },
+    "study/63s/row/422713db472fdc9b17e8@48f98dc729391b91cb939d290e57b791dc67c5a9499e4faf63bf1232f869ea75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Given the early vague symptoms and",
+      "sha256": "e0bfe9dd611eb9b3ca639216fc1b1de522b2bfda89cc83eebe487ac285809bd9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "The degree of cognitive fluctuation can",
+          "sha256": "025f7be3bc45511f9af7f96a1b1d031517a520f335860ab4e3a8fe0cfde6ed17"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "Mean survival among postmortem confirmed cases",
+          "sha256": "3c534c9424cb1005a10a1eafdb640d4b2e899148c455bee2f64661484eaef6e4"
+        }
+      ]
+    },
+    "study/63s/row/adc5b665444e79de68d8@0ae77c1469611acd13eaa765448c1b6570f00bfe088bc2498c08daf41eee9c93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "A history of a positive response",
+      "sha256": "d0d95888335f819e111c68668e42f75144cd6a35fc8559f23e7680b372e34e42"
+    },
+    "study/63s/row/9042f10849d30f43382b@99e63804159de8579e623a5678c8735dda9396eb8e6b98ac7718b746a0441174": {
+      "source": "Harrison 22e",
+      "locator": "p. 3575",
+      "firstSix": "After mild or moderate injury patients",
+      "sha256": "57e65a833e02611c12be7b35c1da2859bda0d68dd4a4264dc631fab5ad42f876",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3575",
+          "firstSix": "Headache may initially be treated with",
+          "sha256": "40c3eaa10af787814f625c7b773d4f8bbcc091e4f17cd999f4fde751a0ae28b7"
+        }
+      ]
+    },
+    "study/63s/row/51d516f4fec6f180b935@7ef783aa6b60401003b96d2b034c643edf4605b166ba9038a215ebd66dc12238": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Close evaluation of eye movements will",
+      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
+    },
+    "study/63s/row/488339f96a4e98c0fa9f@25d2efd2447d1a8246659fcf2952535c8fd3e7338a8fbb73f5e061fcddb53b18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "If confirmed by imaging or other",
+      "sha256": "6bdde54d3c69b7d4962527130dc6e849b7a5fa0205ab8be4f9566f1bb243de12",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 987",
+          "firstSix": "Called logopenic aphasia by Gorno-Tempini and",
+          "sha256": "28dd61025777de8ba69af52ecdd4ffbf82f459931ee32f8e7986a9bc2259743b"
+        }
+      ]
+    },
+    "study/63s/row/86f09aa7f30e8da22faa@b82e3f3eee411a6151e8e9c4596d8bf2c5b88b81327a0ad006f011da73f740a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "akinesia rigidity and postural rather than",
+      "sha256": "7e4fdeaa44d35f5d7587b500aaffe025d45915304301746278d72a578757b1be"
+    },
+    "study/63s/row/423ede74534afc3e30e7@abac47c4bd0127f2136fa957054e4cba5a729285160e6c1d726f6d9d50d84364": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Symptomatic treatment with levodopa can be",
+      "sha256": "87047787f6e8756315c196b35f02a164b1b1f83b6b07ef23dbcd32ef36057aff"
+    },
+    "study/63s/sentence/ce671343ac1757693287@ce671343ac1757693287db597080c56873bfbbd765d80bc2d1e279eb15c3ac32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients with DLB should be tried",
+      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
+    },
+    "study/63s/row/ce0bb2f90083f2031776@8b14a54c6a3ed00484974d55d8bf4254f2505760e3cc96de8375c863d3b3ae5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Atypical neuroleptic medications should be cautiously",
+      "sha256": "54d922e0119a9dbbef441187a4a029ed06321688e0528dc58917ce7752ccf246"
+    },
+    "study/63s/row/c78a4b1b867ae8bda7d3@c9fcc8b708729994dd7c5e412251c54aa85e32d39994cd909b853111207f6517": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients with DLB should be tried",
+      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "1.5.10 Offer donepezil or rivastigmine to",
+          "sha256": "a9a80cf5d4f4233d01fc4131db4c7536db59a67b828786966430e209c0dbb43e"
+        }
+      ]
+    },
+    "study/63s/sentence/598e81af6926e9b6b1cd@598e81af6926e9b6b1cd791d5b3bb893800bc6b4644ddd5e9bd1b8c20639b654": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "study/63s/sentence/3b0cf16372bb8a07cc66@3b0cf16372bb8a07cc66134fe9c2b7d9831e212762050395f000c4a6fc7bdd52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "Patients who present with isolated language",
+      "sha256": "284c4ee8029bde8b1b9ffac99a5fcdf6924e96a99e27a1e708d6aec6410c9de1"
+    },
+    "study/63s/row/473ac03431c876e7c62b@0d49622f20e267f904c7ef18bb8e55e4d0d53f6645180491d55f836a15940c34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "RBD if severe can be treated",
+      "sha256": "97bef4c2d70b3b570201144b1894448c302532efa779e01e65ee727c2f8611fd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3493",
+          "firstSix": "If melatonin is not effective clonazepam",
+          "sha256": "1b0e8043240e126d7fa04651de6df9d30bfe65c538debe09266be91112377d7d"
+        }
+      ]
+    },
+    "study/63s/sentence/d4e176d257050a7bf258@d4e176d257050a7bf258471990b839647fb57c62e9427d204e615267cb0dbb7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "Even after recovery from the acute",
+      "sha256": "785e5411f78dcb93b96c0642d152b0ff077698198c6826fffbc7e162d4033f12",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "Subdural hematoma is a common complication",
+          "sha256": "d908a7b3ed97c6ab59b23bb6747d00654fdfc7d8853192ba1ed61f9c0b6234c8"
+        }
+      ]
+    },
+    "study/63s/sentence/ff71101b5e9ecdb43395@ff71101b5e9ecdb43395a6c64123dc28395bcb5ee8cb7dcc1a5e35b628409caa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients should be advised to avoid",
+      "sha256": "b64bb93f5cd1443426af2eb41008c4d7f2c8570f3b4b865bfd85cee3bd89806e"
+    },
+    "study/63s/sentence/c1fcce97ae20d8229d6e@c1fcce97ae20d8229d6efa71d7cbb13a26f88534e30cb953cd7833ad398160a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "To meet diagnostic criteria for probable",
+      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
+    },
+    "study/63s/sentence/bbefeedb5870ceb6accf@bbefeedb5870ceb6accfb963c1116c4dbcd04a4283658d2b180939fd0d9dee96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Selective serotonin reuptake inhibitor SSRI medications",
+      "sha256": "16e0b36878406dff2e7b485b9a4bfd6f2d1d689c0c60746146f3df68d62d12bc"
+    },
+    "study/63s/row/b8e518af75f9ae3f286e@121b9ad5011d75ac2151a4933e48d819782d527e61fa45b11294e8eeebf8d898": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "While svPPA begins in the anterior",
+      "sha256": "4cde2d1fce900cb0f5792198d8c65bad087cc78a995443b7f78e41c22061c086"
+    },
+    "study/63s/row/473ac03431c876e7c62b@401760b9a7f4d1709b3b3c478cf625e37160fbbf5d742d8e32d2e6a11fa8c099": {
+      "source": "Harrison 22e",
+      "locator": "p. 3493",
+      "firstSix": "If melatonin is not effective clonazepam",
+      "sha256": "1b0e8043240e126d7fa04651de6df9d30bfe65c538debe09266be91112377d7d",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Pharmacologic management.",
+          "firstSix": "In the absence of DLB-specific trial",
+          "sha256": "11b6b86bf9af5f5600baaf022cf2acb1527fbca354ec70326b6ba0c0da0e4929"
+        }
+      ]
+    },
+    "study/63s/row/c78a4b1b867ae8bda7d3@ace306d156277f4e8fb0c1bfe327a225c6f50264be914b768d76a6bf1931bf19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Atypical neuroleptic medications should be cautiously",
+      "sha256": "54d922e0119a9dbbef441187a4a029ed06321688e0528dc58917ce7752ccf246",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Neuropsychiatric symptoms.",
+          "firstSix": "The use of antipsychotics for the",
+          "sha256": "0964e555205f97896532c9c1fa5c61fc649e1bf1e1283ae500baef3a669eba31"
+        }
+      ]
+    },
+    "study/63s/row/ce0bb2f90083f2031776@852f03917143b5823916eca6a0aaa28958f6c91ac473d1d0db467eba185bb431": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Neuropsychiatric symptoms.",
+      "firstSix": "The use of antipsychotics for the",
+      "sha256": "0964e555205f97896532c9c1fa5c61fc649e1bf1e1283ae500baef3a669eba31"
+    },
+    "study/63s/row/423ede74534afc3e30e7@9287dacd259f95ba948ec84a588201ed796b4a4015dfe8df3cad1fa86a84261a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Response to levodopa treatment is less",
+      "sha256": "e888695d585be5180f8c09fdff968534165df8d9eb54255228f8d2ff16fd9632",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "Clinicians are more likely to avoid",
+          "sha256": "6b51a061dbf81d34346e4cac4c5c346eeaaeb80b4a22947a2cb082c008a2390a"
+        }
+      ]
+    },
+    "study/63s/row/2914772dc5957d843ca0@c64933eaeaf3b0238dd6aa58b7a26e2f198f169aaf26bb1bab7d9ba299702db4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "MRI studies of nfvPPA have revealed",
+      "sha256": "f606378b97bcbe63c808f741ee45d8aab7e81ae63191653bf5f2d2df05ca82d9"
     }
   },
   "corrections": {
@@ -483687,8 +485323,8 @@
       "change": "7f252b5298b0a3734ae08844c31c22924a0fcc0aec754fd41ea53e00b9cfb1b2"
     },
     "study/63s": {
-      "issue": "revision-2612/r3/63s",
-      "change": "3a47f063974ee754997056f7dcb0a5c6dd507c5fa5a5da34a5a3a411e4bac4ad"
+      "issue": "law-2612/s63/63s",
+      "change": "3c97bf92d05e93f41b021917a335d9f80b6c132e24bbc4ece0dd302299ab59f9"
     },
     "study/65s": {
       "issue": "lost-facts-2612/65s",
