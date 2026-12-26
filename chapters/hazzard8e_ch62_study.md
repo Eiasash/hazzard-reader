@@ -364,7 +364,7 @@ Hypertension control is the single most important modifiable target for stroke p
 | **Blood pressure and fasting glucose** | Blood pressure below **120/80 mm Hg**, fasting glucose below 100 mg/dL |
 | **Total cholesterol and BMI** | Cholesterol below 200 mg/dL, body mass index (BMI) below 25 kg/m² |
 | **Smoking and physical activity** | Not smoking, or quit more than 12 months ago; at least 150 minutes a week of moderate activity or 75 of vigorous activity |
-| **Healthy diet** | >1,065 mL/day fruits & vegetables, >2 fish/wk, >3 whole grains/day, ≤1,065 mL/wk sugary drinks, 1,500 mg/day sodium |
+| **Healthy diet** | More than 4.5 cups of fruit and vegetables a day, more than 3 servings of whole grains a day, and more than 2 servings of fish a week. At most about 1 L of sugary drinks a week, and 1500 mg/day of sodium. |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard pp. 970–975</a></p>
 
