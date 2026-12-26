@@ -35,14 +35,29 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 
 ## Fracture, tumor, infection or an aneurysm
 
-**Telling the four apart**
+**Fracture of a vertebra**
 
-| Cause | The pain, the patient, the first step |
-|---|---|
-| **Fracture of a vertebra** | Sudden, severe, in any position. It worsens even when rolling in bed, bending, coughing or lifting, and may reach the chest, abdomen or leg.<br>Osteoporosis or long steroid use, with or without a fall.<br>**Always X-ray the spine.** |
-| **Tumor** | It begins slowly and worsens for over 4 weeks. It is usually worse at night, often the same in every position.<br>Past cancer or weight loss. He often blames a recent small injury.<br>**Blood tests and imaging**, even with a normal examination. |
-| **Infection** | Rest does not relieve it. It can begin suddenly, change with position and weaken L4 to S1, like a herniated disc.<br>Fever may be absent, so check for prosthetic valves, venous catheters, injected drugs or recent *Staphylococcus aureus* bacteremia.<br>**On suspicion, before any antibiotic:** two sets of blood cultures, ESR and CRP. |
-| **Aneurysm or another organ** | It usually gets steadily worse, whatever the position. Spine and hips are normal.<br>Aortic aneurysm, pancreatitis or pancreatic cancer, cholecystitis, a penetrating ulcer, a kidney stone or infection, prostatitis.<br>Fainting or low blood pressure suggests a ruptured aneurysm: bedside **ultrasound of the aorta** at once<span class="study-source-link"> (NICE NG156)</span>. |
+- Sudden, severe, in any position. It worsens even when rolling in bed, bending, coughing or lifting, and may reach the chest, abdomen or leg.
+- Osteoporosis or long steroid use, with or without a fall.
+- **Always X-ray the spine.**
+
+**Tumor**
+
+- It begins slowly and worsens for over 4 weeks. It is usually worse at night, often the same in every position.
+- Past cancer or weight loss. He often blames a recent small injury.
+- **Blood tests and imaging**, even with a normal examination.
+
+**Infection**
+
+- Rest does not relieve it. It can begin suddenly, change with position and weaken L4 to S1, like a herniated disc.
+- Fever may be absent, so check for prosthetic valves, venous catheters, injected drugs or recent *Staphylococcus aureus* bacteremia.
+- **On suspicion, before any antibiotic:** two sets of blood cultures, ESR and CRP.
+
+**Aneurysm or another organ**
+
+- It usually gets steadily worse, whatever the position. Spine and hips are normal.
+- Aortic aneurysm, pancreatitis or pancreatic cancer, cholecystitis, a penetrating ulcer, a kidney stone or infection, prostatitis.
+- Fainting or low blood pressure suggests a ruptured aneurysm: bedside **ultrasound of the aorta** at once<span class="study-source-link"> (NICE NG156)</span>.
 
 Tumor and infection are rare causes, but commoner with age. Look for them thoroughly when severe pain persists and the back, sacrum, hips and strength are normal.
 
@@ -63,10 +78,15 @@ Give no antibiotic until the organism is known, except in sepsis, unstable circu
 
 | Type | How you know it |
 |---|---|
-| **Mechanical** | Sitting up from lying, or bending, brings it on. Rest eases it.<br>The pain is sharp, passes quickly and often comes back.<br>The X-ray often shows one narrow disc and a slipped vertebra (spondylolisthesis). |
-| **Herniated disc with sciatica** | It starts suddenly and hurts in every position.<br>It runs down one leg below the buttock fold, often to the ankle.<br>Half of younger patients are free of it within 6 weeks, and older ones do similarly. Herniation is less common after 55. |
-| **Spinal stenosis** | Prolonged standing and walking bring it on. Sitting and bending forward ease it.<br>It comes on slowly, after shorter and shorter walks, and may last longer than disc sciatica. The leg pain may be only in the calf. |
-| **Inflammatory** | Rest and the second half of the night make it worse. Exercise eases it.<br>Morning stiffness over 30 minutes, onset before 45.<br>Examples are ankylosing spondylitis and psoriatic arthritis. |
+| **Mechanical** | Sitting up from lying, or bending, brings it on. Rest eases it.<br>The pain is sharp, passes quickly and often comes back. |
+| **Herniated disc with sciatica** | It starts suddenly and hurts in every position.<br>It runs down one leg below the buttock fold, often to the ankle. |
+| **Spinal stenosis** | Prolonged standing and walking bring it on. Sitting and bending forward ease it.<br>It comes on slowly, after shorter and shorter walks. |
+| **Inflammatory** | Rest and the second half of the night make it worse. Exercise eases it.<br>Morning stiffness over 30 minutes, onset before 45. |
+
+- **Mechanical:** the X-ray often shows one narrow disc and a slipped vertebra (spondylolisthesis).
+- **Herniated disc:** half of younger patients are free of it within 6 weeks, and older ones do similarly. Herniation is less common after 55.
+- **Stenosis:** the leg pain may be only in the calf, and may last longer than disc sciatica.
+- **Inflammatory:** examples are ankylosing spondylitis and psoriatic arthritis.
 
 Brief pain on sitting up, with comfortable walking, is **mechanical**, even when the MRI shows stenosis.
 
@@ -131,11 +151,13 @@ In older patients a plain film may be reasonable. Red flags, or a serious or pro
 
 | Test | When, and what to know |
 |---|---|
-| **X-ray** | Fracture, slipped vertebra, DISH, spondylosis. Views: front, side, flexion, extension.<br>The first film can be normal: collapse may show days to weeks later.<br>Before stenosis surgery, flexion and extension views show if a slip moves. |
-| **MRI** | Stenosis (standard test), disc, infection, new deficit. The best test for soft tissue.<br>Marrow edema tells a fresh fracture from an old one.<br>On T2, a disc that blots out the bright spinal fluid is severe stenosis. |
+| **X-ray** | Fracture, slipped vertebra, DISH, spondylosis. Views: front, side, flexion, extension.<br>The first film can be normal: collapse may show days to weeks later. |
+| **MRI** | Stenosis (standard test), disc, infection, new deficit. The best test for soft tissue.<br>Marrow edema tells a fresh fracture from an old one. |
 | **CT** | Bone detail: pars defects, spondylosis, facet hypertrophy. Poor for soft tissue. |
-| **CT myelography** | Alternative in scoliosis or MRI intolerance, such as claustrophobia. Invasive, with radiation; not routine. |
-| **Nerve tests (EMG, NCV)** | Atypical story, such as numbness or weakness that posture does not change. They tell old from active damage. |
+| **CT myelography** | Alternative in scoliosis or MRI intolerance, such as claustrophobia.<br>Invasive, with radiation; not routine. |
+| **Nerve tests (EMG, NCV)** | Atypical story, such as numbness or weakness that posture does not change.<br>They tell old from active damage. |
+
+On a T2 MRI, a disc that blots out the bright spinal fluid is severe stenosis.
 
 ## Fracture of a vertebra or the sacrum: what to do
 
@@ -218,13 +240,21 @@ The book finds weakness in almost every sciatica, Harrison<span class="study-sou
 
 ## Stenosis, disc or mechanical pain: who needs what
 
-**First treatment and next step, by cause**
+**Spinal stenosis**
 
-| Cause | First, and if that is not enough |
-|---|---|
-| **Spinal stenosis** | Physical therapy aims to strengthen the abdominal muscles and reduce the lumbar lordosis, with stretching and aerobic exercise. Analgesics are often added.<br>When moderate to severe leg pain persists despite full conservative care, consider **surgical decompression**. |
-| **Disc with sciatica** | It usually improves by itself. Avoid prolonged bed rest.<br>An **epidural steroid injection** may help. Consider surgery only if the pain persists despite conservative care.<br>A severe or progressive neurologic deficit needs decompression<span class="study-source-link"> (Harrison 22e, p. 128, 2025)</span>. |
-| **Mechanical pain** | Treat mechanical pain with isometric abdominal strengthening, knee-bent straight-back lifting, and brief corsets, avoiding extended bracing.<br>Refer for spinal fusion only for intractable pain with progressive deformity, dynamic instability, or pars interarticularis defects. |
+- **First:** physical therapy aims to strengthen the abdominal muscles and reduce the lumbar lordosis, with stretching and aerobic exercise. Analgesics are often added.
+- **Then:** when moderate to severe leg pain persists despite full conservative care, consider **surgical decompression**.
+
+**Disc with sciatica**
+
+- **First:** it usually improves by itself. Avoid prolonged bed rest.
+- **Then:** an **epidural steroid injection** may help. Consider surgery only if the pain persists despite conservative care.
+- A severe or progressive neurologic deficit needs decompression<span class="study-source-link"> (Harrison 22e, p. 128, 2025)</span>.
+
+**Mechanical pain**
+
+- **First:** treat mechanical pain with isometric abdominal strengthening, knee-bent straight-back lifting, and brief corsets, avoiding extended bracing.
+- **Then:** refer for spinal fusion only for intractable pain with progressive deformity, dynamic instability, or pars interarticularis defects.
 
 ### Epidural injection
 
@@ -268,12 +298,10 @@ Manipulation is best supported in acute pain without radiculopathy, which does w
 
 **Drugs in chronic pain**
 
-| Drug | Role, and what to watch |
-|---|---|
-| **Acetaminophen** | WHO makes no recommendation, for lack of trials. No better than placebo in acute back pain.<br>It may harm heart, kidney and gut and raise mortality, above all with liver or kidney disease. |
-| **NSAIDs** | Short or intermittent use. Little evidence that they beat simple analgesics, and complications are frequent in older people. WHO's recommendation leaves older people out.<br>Avoid in symptomatic heart failure or creatinine clearance below 30 mL/min. Watch for ulcers and bleeding. |
-| **Tramadol, other opioids** | Not routine.<br>Check sodium when starting or changing tramadol (SIADH).<br>Avoid with a benzodiazepine. Avoid with a gabapentinoid, except to switch to it or lower the opioid dose. |
-| **Adjuvant drugs** | Tricyclics, SNRIs, anticonvulsants, muscle relaxants: not routine.<br>Avoid tricyclics, including nortriptyline and desipramine, and muscle relaxants: they are anticholinergic.<br>After a fall or fracture, avoid SNRIs and anticonvulsants, unless nothing safer exists. |
+- **Acetaminophen:** WHO makes no recommendation, for lack of trials. No better than placebo in acute back pain. It may harm heart, kidney and gut and raise mortality, above all with liver or kidney disease.
+- **NSAIDs:** short or intermittent use. Little evidence that they beat simple analgesics, and complications are frequent in older people. WHO's recommendation leaves older people out. Avoid in symptomatic heart failure or creatinine clearance below 30 mL/min. Watch for ulcers and bleeding.
+- **Tramadol, other opioids:** not routine. Check sodium when starting or changing tramadol (SIADH). Avoid with a benzodiazepine. Avoid with a gabapentinoid, except to switch to it or lower the opioid dose.
+- **Adjuvant drugs** (tricyclics, SNRIs, anticonvulsants, muscle relaxants): not routine. Avoid tricyclics, including nortriptyline and desipramine, and muscle relaxants: they are anticholinergic. After a fall or fracture, avoid SNRIs and anticonvulsants, unless nothing safer exists.
 
 The cautions on all but acetaminophen are from Beers<span class="study-source-link"> (2023)</span>.
 

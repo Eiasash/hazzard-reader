@@ -520733,12 +520733,6 @@
       "firstSix": "Plain radiographs of the pelvis despite",
       "sha256": "09ef0ab96cb898d1129758514cd9fb2ca1b25c7b1a655c39d95ba8a3a94d6c60"
     },
-    "study/102s/sentence/047707d87c23fae60318@047707d87c23fae6031819aa57a265152731846eeb2aabb78c8f327017a35c2a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "Management of back pain should begin",
-      "sha256": "823c66661ace06eaef3d485700044a033f9cc9d24a52950959d52ea4e072c752"
-    },
     "study/102s/sentence/9e6835f751b9c7f7404c@9e6835f751b9c7f7404cb07ca3ddf6af0605b6fa045688fd8738b18cf926958f": {
       "source": "Hazzard 8e",
       "locator": "p. 1632",
@@ -521577,12 +521571,6 @@
       "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
       "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
     },
-    "study/102s/sentence/66d2291f90c58caaae67@66d2291f90c58caaae677761a407affec5e8edf0f364c7991eff1f46ccbc53f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1634",
-      "firstSix": "TABLE 102-5 HISTORY ITEMS THAT HELP",
-      "sha256": "bce92dd69579c412889338503b6a931bab6ad2f2c8d0aad4658d0202df709c26"
-    },
     "study/102s/sentence/2d98f190e0001a4b0290@2d98f190e0001a4b0290abc04fdbcb2f2a3abffb7e93b4f5d906357613df8928": {
       "source": "Hazzard 8e",
       "locator": "p. 1633",
@@ -521888,8 +521876,16 @@
     "study/102s/sentence/e9471b78bfdbdeed9e5e@e9471b78bfdbdeed9e5ed5d22aedea9cad18d32025a0e9a471bed6a1fd79ee43": {
       "source": "Hazzard 8e",
       "locator": "p. 1630",
-      "firstSix": "Systemic conditions such as malignancy and",
-      "sha256": "376c8ef9a220aaecbd72a359cb7e5117d1827a276df82ea4794f86102aaf85e3"
+      "firstSix": "Tumors usually present with a gradual",
+      "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "lasts longer than 4 weeks and",
+          "sha256": "d76d7e7b066531a03d0a01bea3506fdac2e3a32f991511f9ee8c0c724a86099e"
+        }
+      ]
     },
     "study/102s/sentence/65f12dc0c3965f612c86@65f12dc0c3965f612c869a0b3eaccef696ff1c7f9c3bd6ff3f236dbee4fd2aac": {
       "source": "Hazzard 8e",
@@ -522121,194 +522117,6 @@
       "firstSix": "The alleviation of pain with standing",
       "sha256": "00c5a44f7362b10d917ee47c5b7feab085a588dfd420fd6c89c51f7a8c127061"
     },
-    "study/102s/row/5f969acc7d13e126cea4@46ccfda1639bcab661a6610d658f0da348911f92568fdff21a9d52b6bca6af11": {
-      "source": "Harrison 22e",
-      "locator": "p. 128",
-      "firstSix": "Lumbar nerve root decompression is indicated",
-      "sha256": "1845ea92c13d2886ceb51c44e83d6fd31f6ae737df11e8f77fbfb81d290188ae"
-    },
-    "study/102s/row/9cca9b61c0ee65c771e1@e967062f69c2c66dac3dfaddf28bd23e6ea8411983df9d013f4aba117304493a": {
-      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "There were no trials identified that",
-      "sha256": "7a2c867c46ebead11ae52cc74df6e9695a58320c319606e5745bc22c7d4f5181",
-      "also": [
-        {
-          "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-          "locator": "PDF p. 26",
-          "firstSix": "conditional recommendation against use very low",
-          "sha256": "d883f970fea0fb2ed2439fbff86e2c87dfbd7086bf1535fd56ba2cbedb751f49"
-        }
-      ]
-    },
-    "study/102s/row/4e8834d45b4747eea8b0@15f6c54e95aef8cc1bfbf312ec43829f8b792f51c717ff720d0ca710cd0e01cd": {
-      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-      "locator": "PDF p. 25",
-      "firstSix": "conditional recommendation in favour of use",
-      "sha256": "f96e4f17ae1ffa8a1daa10f17791aed25604ccbb879c1c30e6e4b8ffe63dffa7",
-      "also": [
-        {
-          "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-          "locator": "PDF p. 26",
-          "firstSix": "conditional recommendation against use very low",
-          "sha256": "6270ab8fdccbb1b6948d8e2bf336f674d8ab77a3771b04a15be2a99c24f1b41a"
-        },
-        {
-          "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-          "locator": "PDF p. 26",
-          "firstSix": "conditional recommendation against use very low",
-          "sha256": "3f9b3e99afcd55ba51aa66e01736d264c570c54708e9ec1359199a9cfd44b929"
-        }
-      ]
-    },
-    "study/102s/row/4e8834d45b4747eea8b0@ba3594de9a0581e9ee753ada62f8ce6b9071e0e1d1094fc3f92afb3b9874081c": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Avoid Moderate Strong History of falls",
-      "sha256": "1356664bd29ab132e9b6e769a2c9b3bfe6b45c001023363ce204004d7effa859",
-      "also": [
-        {
-          "source": "articles/1_AGS-Beers-2023.pdf",
-          "locator": "PDF p. 15",
-          "firstSix": "If one of the drugs must",
-          "sha256": "ad2e88c8f5a827a912fcd6c153b952bff6b7a89b1c2c6b93fba449a471d5d40a"
-        },
-        {
-          "source": "articles/1_AGS-Beers-2023.pdf",
-          "locator": "PDF p. 15",
-          "firstSix": "Antiepileptics avoid except for seizures and",
-          "sha256": "7c90bfcfeee37d66b34308fd57e0282e5000e468decf8b054017a09304527468"
-        }
-      ]
-    },
-    "study/102s/row/831256fff5b86bdcb205@0f79d3b1dfde9f42e9e0b639752f323bcf44bd63f6d24b0addc52dbc24b4a93a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Vertebral Compression Fractures The abrupt onset",
-      "sha256": "acc3c35246d228841706bf0a208363869f86693a1a63a84796973036ea714470"
-    },
-    "study/102s/row/5f969acc7d13e126cea4@696e156bc58271268d973982253dbe49419a44aeed05bf4ac854e4ff8985b881": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Epidural steroids may be helpful in",
-      "sha256": "958b0faef3ae5e0fd84e3dace75bbaa34fb9afd8e10e3af940342d9bd9648821"
-    },
-    "study/102s/row/b929243424fca45ff2df@5c775f7b3131939483f63cef4e769500beb37e20d85ba2091f2dd757be625e4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "Along with physical therapy analgesic",
-      "sha256": "ed55da543c3222947b0e640c6b1847b1dd77c0d4d1646ce70f542fa6f1dacbf1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1639",
-          "firstSix": "and anti-inflammatory medications as monotherapy or",
-          "sha256": "c7b618ee013700d7c5db35fc49687424d10813a91a9a06d6608db94583982730"
-        }
-      ]
-    },
-    "study/102s/row/e30ce9a0b770bfdfc63c@618cb3265e8b5357fbd04945662994b9e0dd8ba57f80e91a4448b6a5189c16cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "Visceral causes of back pain such",
-      "sha256": "51164d7ec43ec911a02fd0a19500977c942c49dcf9aa21787a05df58953b334f"
-    },
-    "study/102s/row/e30ce9a0b770bfdfc63c@ecb6f3b3e5ede6f9f549f971d9f451755b35ad3d7f6aee7e9221339a11094b4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "TABLE 102-1 DIFFERENTIAL DIAGNOSES FOR BACK",
-      "sha256": "36a84fefbb0a44c0edf4127502f767b3658d6a5bf30626a0ccc8dbd4588a6a72",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1630",
-          "firstSix": "Visceral causes of back pain such",
-          "sha256": "51164d7ec43ec911a02fd0a19500977c942c49dcf9aa21787a05df58953b334f"
-        }
-      ]
-    },
-    "study/102s/row/e04aa21915eacc43364f@a329a42e82d54fe27cc4e5f5d413d071dcd4dd53cedabc1b4075e7a83ed44b2f": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
-      "sha256": "378a87a4fa05f336a181962079d72e596fda060cec85c489e82fc1a8bda7525f",
-      "also": [
-        {
-          "source": "articles/1_AGS-Beers-2023.pdf",
-          "locator": "PDF p. 22",
-          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-          "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0"
-        }
-      ]
-    },
-    "study/102s/row/5f969acc7d13e126cea4@b24a9c5f9c61c71edbe4cdd470fc4f5df37c76768609ccbdb60bd24741301053": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Prolonged bed rest should be avoided",
-      "sha256": "2010e76ad85fa1e4eff427adace3b24ca7892ed6173890d6cf3ac42f004f5b76"
-    },
-    "study/102s/row/4e8834d45b4747eea8b0@576c65a79c2723a5ce865db3d6d28b396d5663bcafcfef8338d29844e335fa10": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Central nervous system Antidepressants with strong",
-      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7",
-      "also": [
-        {
-          "source": "articles/1_AGS-Beers-2023.pdf",
-          "locator": "PDF p. 12",
-          "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
-          "sha256": "fb6f14a118927d6dba4a126888f9b7dcc5c20eb806cc32ee6500154fbf1ebc75"
-        }
-      ]
-    },
-    "study/102s/row/664108f3cfea0ca2d497@196456161367a28d53fe32c25db3a0ca2c093f573309f4fdff4b1e208a0a9e69": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "Moderate Strong Opioids Benzodiazepines Increased risk",
-      "sha256": "d4355a925d7944825b37c5161520c03fe424ec2ca954a78e6823d04b5c613531",
-      "also": [
-        {
-          "source": "articles/1_AGS-Beers-2023.pdf",
-          "locator": "PDF p. 19",
-          "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
-          "sha256": "1a79a120f1f08b6c27b5265c4b29b786ab448be4041077a0984a7ea707e0a025"
-        }
-      ]
-    },
-    "study/102s/row/664108f3cfea0ca2d497@8c869f82540b813da46c9c7e4c52be3770262a21ab9a3bb370293c95724fe14e": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
-      "sha256": "1a79a120f1f08b6c27b5265c4b29b786ab448be4041077a0984a7ea707e0a025",
-      "also": [
-        {
-          "source": "articles/1_AGS-Beers-2023.pdf",
-          "locator": "PDF p. 19",
-          "firstSix": "Avoid exceptions are when transitioning from",
-          "sha256": "1bdafb7e163d6377f071f1935956dd08ed75d8d70d6a281102c262330ee31572"
-        }
-      ]
-    },
-    "study/102s/row/b691a5848feb2fe6214b@914f9bfe7261244ad9b2f3031857eca84e7f768d04ba284f50b80cc8e32d433a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "Preoperative identification of spinal instability preferably",
-      "sha256": "32f8e624e22faa67b6850315f44f3b3cea7e319e70d0d013e0962d324b0999d3"
-    },
-    "study/102s/row/be7ae886bb432add1379@d05abe9de51031a4a36aac37c70dba32e20bb010d4b5076f927c0774887753ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1635",
-      "firstSix": "A complete blood count and erythrocyte",
-      "sha256": "cca268d831a16043ac09dc19e76277498315aa344353f159b420684fbbeb395d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1635",
-          "firstSix": "A patient with persistent severe back",
-          "sha256": "1a864d27099570ca86577a226285e49efc26529af80248851be48f0fcfa9f852"
-        }
-      ]
-    },
     "study/102s/row/3cf5b1257a8eb0c66e17@92f9904e8674982fef3baad9ae59af54741c6b0787d9714bd9e173614b0dd747": {
       "source": "Hazzard 8e",
       "locator": "p. 1636",
@@ -522335,266 +522143,6 @@
         }
       ]
     },
-    "study/102s/row/664108f3cfea0ca2d497@375a01abd50a850b804975016bba18a78e3a6c7477be83b1fb206bf9d33462e6": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 17",
-      "firstSix": "Antidepressants selected Mirtazipine SNRIs SSRIs TCAs",
-      "sha256": "48a814e2be17f0dc9dd587a68d049b6ee1d4fac856978ada03e502ba4e3d9e84"
-    },
-    "study/102s/row/5f969acc7d13e126cea4@3d7b5888ed62bd0ea135663d6b9dad296661d59c991764465685aaa4500f86ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Surgery should be considered only if",
-      "sha256": "accb46d8878bae12ba11869b7c7234bbd94a4df3750c4ae789a4537664fc1f63"
-    },
-    "study/102s/row/5f969acc7d13e126cea4@20c75e16c2cd06c5b46df7ec33d1495d0b9527bb793d449b0443353b6962e1ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "1640 CHAPTER 102 BACK PAIN AND",
-      "sha256": "a6b9c831792bc08872216174b0bda6826e79572b94cc8884f9efe62fb593110a"
-    },
-    "study/102s/row/02a443c280b7b4382155@b6964979d773ca05bef9cec1b787ba0a96325d439e6f619689c46ab2d93e9d69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "TABLE 102-1 DIFFERENTIAL DIAGNOSES FOR BACK",
-      "sha256": "39979c313decd843df7927a8003ea47a8a36329afa33cd815773ecb5e728ba18"
-    },
-    "study/102s/row/02a443c280b7b4382155@cef5e64418de06dd4708a25d46497d17cc5f098f1351ebf369b7352642ac8e9f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2883",
-      "firstSix": "The typical characteristics of this back",
-      "sha256": "5fc60e723fb2b3a6f54d7a756a41c6c0c1f3bf1a23443f2e91776e34c4c0f535"
-    },
-    "study/102s/row/e30ce9a0b770bfdfc63c@2dded5889ac12b63149c43c4f16460bcb7ecd6ee0b530fbe36520746070d4532": {
-      "source": "guidelines/NICE-NG156-abdominal-aortic-aneurysm-recommendations.html",
-      "locator": "section: 1.1.7",
-      "firstSix": "Think about the possibility of ruptured",
-      "sha256": "41baa292a6fdb3f64994e3013a10a559dcca4d9b96bd374c3b8db5be0dd2b813",
-      "also": [
-        {
-          "source": "guidelines/NICE-NG156-abdominal-aortic-aneurysm-recommendations.html",
-          "locator": "section: 1.1.9",
-          "firstSix": "Offer an immediate bedside aortic ultrasound",
-          "sha256": "a117644d57c2e6c1c2db9434898eccf1352991cd942f48d2654b5cde4197381e"
-        }
-      ]
-    },
-    "study/102s/row/87f061e218e4fb6409c5@b6b20f5579c1f4e9789b0c868bb028f506637c5345cfd72d4e4c24c79ab5a071": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Pain may be accompanied by other",
-      "sha256": "9fe069b4ce3120e731e369cd2f8d3602931f7b20f188e78d487da91a312cbcba",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1631",
-          "firstSix": "The clinician must be alert to",
-          "sha256": "91303d80b2474aa0f3e7ccbfb06c05bce7d80c22dca233b7b3f7a6af7bb57440"
-        },
-        {
-          "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "Clinicians may consider the diagnosis of",
-          "sha256": "5186401b3fbf6ef659cb118ff7eef4c47c3a8b20d8a2a3deafa49d3afbc4784b"
-        }
-      ]
-    },
-    "study/102s/row/831256fff5b86bdcb205@ccf34f50488f499b9131e2931fbf1db1db3efcf7ff6b7fe5716ca01bab878042": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1634",
-      "firstSix": "Severe pain in any position which",
-      "sha256": "a6d2aa69fd94a1fc961a45cb6a2a299e73c7939ce2fef51ca5b8575b9bd631c3"
-    },
-    "study/102s/row/eb5bf3917434c15e6281@20b00b1685ac471446131510614b3fd5b979fa82e62eb124a7035606f3e59d15": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Fifty percent of these patients have",
-      "sha256": "7a561dfa1f44a254fecfac49552435133ff086bb3c60ac291abc8a7d56fc4f9f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1632",
-          "firstSix": "Sciatica in older adults which develops",
-          "sha256": "3291c066c2d532d21236f071f7287eb265d8bb14c7350d0aa22fe7c3b141eebd"
-        }
-      ]
-    },
-    "study/102s/row/be7ae886bb432add1379@1429faadb47a9bf534c808198d221fb97680aed92daa9f3582a1c20337c3d726": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "Older adults with spinal column tumors",
-      "sha256": "e7a110e12c03b78667fd6afceaa74f873180527ccdb45eb43f7039e72d8f6157",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1630",
-          "firstSix": "This usually indicates a pathological fracture",
-          "sha256": "645bc98411a82dc929728ec3606010ea6889fb16ead55f6ab46621a55557c196"
-        }
-      ]
-    },
-    "study/102s/row/eb5bf3917434c15e6281@7e63ce8e035381e1b987319af95118b6ed77837cae56026df8cc9d187cae8aeb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Sciatica in older adults which develops",
-      "sha256": "3291c066c2d532d21236f071f7287eb265d8bb14c7350d0aa22fe7c3b141eebd"
-    },
-    "study/102s/row/eb5bf3917434c15e6281@4f547c903cd2e26d9669c10f13dbe92ce959f55de0f9688c332d9f2a1443a7b5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Because the nucleus pulposus loses water",
-      "sha256": "1deabf6a1291149ef6c8a11c42b18a2960350fe861a8b573adc797a2c08157f9"
-    },
-    "study/102s/row/87f061e218e4fb6409c5@31c293ba7ff52b2d1fa95dbd6bb2030ae9a4bf73e99a2f724f9dd81207c3eb9f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Unremitting back pain not relieved by",
-      "sha256": "bbdba402e196da0658629e8c61d9da7d921bad56df9682fe833e01554dd595c5"
-    },
-    "study/102s/row/02a443c280b7b4382155@d44ec4d921c20038b03ccf421e6ffb08dc8bd4e0fdc493ba40557bf198a3755f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2883",
-      "firstSix": "The typical characteristics of this back",
-      "sha256": "5fc60e723fb2b3a6f54d7a756a41c6c0c1f3bf1a23443f2e91776e34c4c0f535",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2883",
-          "firstSix": "Before 40 45 years 20 65",
-          "sha256": "b557d148449fc565a54d81fe2e3be2b70a04bca10dee36a62922af3b7784e14b"
-        }
-      ]
-    },
-    "study/102s/row/87f061e218e4fb6409c5@60a437d9f0c38c21dcdaea6f314a9c47caaab820522169fcd86394b89ccb9f74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Infection Although a rare cause of",
-      "sha256": "03cf0d7db8cf793ddb7f580ab20bc61ebb7f613580008033113186ebbafe1c92"
-    },
-    "study/102s/row/49f27b8c3c2836d6d967@b23baf2fc63b69d17e6837bfdb3efc9e85377bf99a7ff0ff3d1595f547274480": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Patients who develop sciatica as part",
-      "sha256": "dac29b50e0e65aefaa2be7f07fdbeaeb1557ef43531e31a58b3c0721ecf1938f"
-    },
-    "study/102s/row/be7ae886bb432add1379@df858988003b6c9857f2c84c89ea7d3e6bc710407f81db67a29933f4791f3b3a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "Tumors usually present with a gradual",
-      "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1630",
-          "firstSix": "Additionally tumor pain is often nonpositional",
-          "sha256": "29c849231855e4481b06837337cbb87cd65bf8c164c77955da969be3d9278074"
-        }
-      ]
-    },
-    "study/102s/row/9cca9b61c0ee65c771e1@b4399b9becf74c4d8a489ee3ebb1f11ac394ce9b754739fea878531653a7efd3": {
-      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "Paracetamol acetaminophen is associated with potential",
-      "sha256": "63611f263c9182e47bbea961ca6a6b9594f376544da2a09b83ad4e89b20d5f25"
-    },
-    "study/102s/row/eb5bf3917434c15e6281@a283d8bf21255ad29b0f9cd05065cf020aba50d20da2bf56034c95954ef9622f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "1632 CHAPTER 102 BACK PAIN AND",
-      "sha256": "b26f72abd5582d3b903666081ddf69d819e13f482f168beda283c0040b7e19dc",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1632",
-          "firstSix": "It is often felt in the",
-          "sha256": "cd8cef0145daeb5f25a4ff519b8c74128578889902d6481241c1281b54d76703"
-        }
-      ]
-    },
-    "study/102s/row/831256fff5b86bdcb205@1f2c16eead79222d35497003347aa90fa5b2d88810e6da5c3cb91fef824ffb64": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Any movement including rolling in bed",
-      "sha256": "0c99faa58fde6fe4278763f7322a7fa11a8aecbe46f73817ba5c351753edc332",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1631",
-          "firstSix": "Pain is usually localized to the",
-          "sha256": "cf70c364fabd206d794acb33e7f15899c687c19e6d3f87cbc226597e54b0681a"
-        }
-      ]
-    },
-    "study/102s/row/e04aa21915eacc43364f@694040756407380bbaa13ae118157550da9b9cb8eedd99992d9e5fb724f87cc6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "There is little evidence that anti-inflammatory",
-      "sha256": "ee7df92abc6eb55f046cb81db06e487e24bd6150e83c09c422da573bf47829e9"
-    },
-    "study/102s/row/eb8c688702530787c03f@93165d8dd728da9d78fa8fd683b4128aaf949e7e5dfacbd154b0911c81b7bb7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "MRI is considered the standard imaging",
-      "sha256": "29f4c6a934318af76844165f48a9f8bf656ca76353384bfccfcbe2f4f4215828",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 122",
-          "firstSix": "MRI is considered the gold standard",
-          "sha256": "f56de213edc38c59a29c8659625fa7ad8df4fb68f46ff357d9c4c86084891188"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1631",
-          "firstSix": "When osteomyelitis or discitis is discovered",
-          "sha256": "c8fa4322a6413fde4c027189b11e7059ca2857e4519e5665dd422e3fdf730429"
-        }
-      ]
-    },
-    "study/102s/row/eb8c688702530787c03f@9bfddc566110e87b462ef1dbdb969fe6b22e7b9a266cc929dfa6a593c98df976": {
-      "source": "guidelines/PMC11508230-2024-radiological-diagnosis-vertebral-compression-fractures.xml",
-      "locator": "section: 4.3. MRI Scans",
-      "firstSix": "Unlike acute fractures chronic VCFs generally",
-      "sha256": "f484de7c5595d959c42e724c4056e7527702b0f70265d7517ffd9263e4323b32",
-      "also": [
-        {
-          "source": "guidelines/PMC11508230-2024-radiological-diagnosis-vertebral-compression-fractures.xml",
-          "locator": "section: 4.3. MRI Scans",
-          "firstSix": "Bone marrow edema is indicative of",
-          "sha256": "c8e7a7dcdf3b6bf1be643650cb1304d32feae0a8872097981ded01e0fc5aafdc"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 122",
-          "firstSix": "Plain films can be used to",
-          "sha256": "887109baeac5e3d42c8a44927e39f8af2e62e6565221384b5bdbdc1762ab1e32"
-        }
-      ]
-    },
-    "study/102s/row/56deca7a223447382ded@9062ab880a04cd80da7cef647183c347766e2f917efefcd7a8c78b36109658f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "Stabilization may be achieved by isometric",
-      "sha256": "1007ed7cef88b461e5dae1417ca547a6b09331ee8ff8e9b273e961ca4d9c6768"
-    },
-    "study/102s/row/87a910fe464c1f67967f@495ec5187fd17a5f10a254bf6d3fbad8e822571188c068ac2289e7d6726ba7c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Maneuvers such as going from lying",
-      "sha256": "b64bc43ab678ed6068822119baaa4b37535bc90871117336d2993596b2ffdfd2"
-    },
-    "study/102s/row/02a443c280b7b4382155@490c6a6f359d424b2faee095065aee8416ca6160a8a98e04cf4a13d271917ee8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2883",
-      "firstSix": "The typical characteristics of this back",
-      "sha256": "5fc60e723fb2b3a6f54d7a756a41c6c0c1f3bf1a23443f2e91776e34c4c0f535"
-    },
-    "study/102s/row/e04aa21915eacc43364f@e1a53309aeac692821907004428351dda68f285f9e87c16b640f5ba8707048b9": {
-      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-      "locator": "PDF p. 153",
-      "firstSix": "NSAIDs should be used/prescribed as a",
-      "sha256": "6e1fbf200c9f8cb0b1678eacda1c0be04f907457f1c85c7f1b488dd550c7d022"
-    },
     "study/102s/row/d8010b8524a844e224f0@c214c4c2ab21e12bd582968597a77103c3f369063723e03d6f47aa92942093bf": {
       "source": "Hazzard 8e",
       "locator": "p. 1636",
@@ -522606,206 +522154,6 @@
           "locator": "p. 1637",
           "firstSix": "with a history that is not",
           "sha256": "4d7defc342eced86128bf7371d25191244933a80c06f50eda17ec0f4664df309"
-        }
-      ]
-    },
-    "study/102s/row/9cca9b61c0ee65c771e1@9ea1f784fcd447166daf44794a605f9fe451901de87e033bf2478348186a4ee9": {
-      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "Although paracetamol is commonly used as",
-      "sha256": "658fb336989a868bff558ce92d5b51c9bf3c19c0f68f9fabf1e4243021b1dd93"
-    },
-    "study/102s/row/eb8c688702530787c03f@a09cab83ab2b72ac5e2e5d978fb12117bac2cb202f2e7fe22a3c4ad72c6cf329": {
-      "source": "Harrison 22e",
-      "locator": "p. 122",
-      "firstSix": "FIGURE 18-3 In this T2-weighted sagittal",
-      "sha256": "c2d4e47f0efb39a5e42a6461a48b2926b320380c24471dff8dec55b4ccfd68d0"
-    },
-    "study/102s/row/87f061e218e4fb6409c5@5a96b6dd080e31c3f84319c48c061bd22059e623de7a6670bd20f63f93a735dc": {
-      "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "We recommend obtaining bacterial aerobic and",
-      "sha256": "0f21ece0f4a5de1422177683b722d3a0f7509977ad56d801ddd644b6d43a4dd6",
-      "also": [
-        {
-          "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
-          "locator": "PDF p. 9",
-          "firstSix": "Every effort should be made to",
-          "sha256": "d976343479cdee702e083c41958bac8fe3b5972d52655b3f64fb31fa06faa9dd"
-        }
-      ]
-    },
-    "study/102s/row/831256fff5b86bdcb205@6a563c74511d63634d4c3cf9899dfd20d5c885b7d930328a7cff650bd558a9c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Vertebral Compression Fractures The abrupt onset",
-      "sha256": "acc3c35246d228841706bf0a208363869f86693a1a63a84796973036ea714470",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1636",
-          "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
-          "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
-        }
-      ]
-    },
-    "study/102s/row/be7ae886bb432add1379@debe319bad4548f5135ce75ce259267982d49a4a416ae622da1a84d2999325e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
-      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 126",
-          "firstSix": "TABLE 18-4 Red Flag Symptoms and",
-          "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
-        }
-      ]
-    },
-    "study/102s/row/56deca7a223447382ded@f01d4cd7361e66c03986abdfc09289e77b8f9599a16a7467f8bef418341ac3e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "Spinal fusion is reserved for intractable",
-      "sha256": "3bb0de427a194135d986b2c59420fdc3e171197401776122fa1b58444d7cc884"
-    },
-    "study/102s/row/87a910fe464c1f67967f@f4ac48212d766da5137c7854113ff731630094cc037a2e85861a61a2cfa11110": {
-      "source": "Harrison 22e",
-      "locator": "p. 2883",
-      "firstSix": "Before 40 45 years 20 65",
-      "sha256": "b557d148449fc565a54d81fe2e3be2b70a04bca10dee36a62922af3b7784e14b"
-    },
-    "study/102s/row/49f27b8c3c2836d6d967@f61dbb9b63473620bb6dc6e61de75ce1690bd756f1a23bc5024598b5de861816": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Positions that extend the spine standing",
-      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
-    },
-    "study/102s/row/b929243424fca45ff2df@0f2d411edd2a605b95d227f2e0c0562884ff3f7b0c3aade87382d363c65a97d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "The goal of therapy is to",
-      "sha256": "af05e28b395f96bb87dcc7c8395c5e77b217c8bbdae9e0c13a4f1f5ae4354d47",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1638",
-          "firstSix": "In general stretching strengthening and aerobic",
-          "sha256": "ff06e0ce34f9bea3557935c2edb7a34a912c14962722bf076195ffd34d163d07"
-        }
-      ]
-    },
-    "study/102s/row/49f27b8c3c2836d6d967@22e1181b91cd57b51e1444bcc36d347c11361915307eb0bb81ed71292c595a8c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Rarely do lower extremity symptoms follow",
-      "sha256": "1806d45674efd3242e6bd5f769b9e169808dfb4895afb294027de240394f62a0"
-    },
-    "study/102s/row/e30ce9a0b770bfdfc63c@0e2d0d39197a79e3a848e505fc1d2b1b8d41fd2b471842b87009418d5a313f57": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "Visceral causes of back pain such",
-      "sha256": "51164d7ec43ec911a02fd0a19500977c942c49dcf9aa21787a05df58953b334f"
-    },
-    "study/102s/row/87a910fe464c1f67967f@ed664a4507713040a9f0ead6d267c14cdf296eef67b6f69e7a0b4d4db719af10": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Patients with this condition often have",
-      "sha256": "0ac4e26ff30e9c89b886e33b4015125fb0c2a70778ab00270c0cbdc303544f64"
-    },
-    "study/102s/row/eb8c688702530787c03f@453afdf6d15aeede587993064d83c64f1673012dfd5e45ca7c1438fafade4d84": {
-      "source": "Harrison 22e",
-      "locator": "p. 122",
-      "firstSix": "MRI is considered the gold standard",
-      "sha256": "cbdf2a9ccfc9aa7bf2f92ad05300fafb038e0f2c8a9236237125fbdeb5b9fb6d"
-    },
-    "study/102s/row/b691a5848feb2fe6214b@e589bb5c4a62ef85b2d0b941f210716a887745dcf25c6d454e366ce213d62298": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "At times the initial x-ray is",
-      "sha256": "549813fa0834c8c449f8df9b3484d0537cd4d37b8ac6cd29d8b2822c9b59c156"
-    },
-    "study/102s/row/49f27b8c3c2836d6d967@0188d97feea08c1b348d5846e4b86175f1fa708ccb745d577708ddb8365fea63": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "It may however be incomplete as",
-      "sha256": "d077d4c7cc2c7ab5519ae234d8f1fa074490a9d4a79f6de92093fa81f3532196"
-    },
-    "study/102s/row/87a910fe464c1f67967f@b94405c0bf9c5c9e5dce153b9eca4b4446ce874200f6659ea3921e685c09b8b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Older patients often have a syndrome",
-      "sha256": "92dd31b2cfe2f82e46eb616fbc2ce3c9c9a1712faca391d7da83ee2aeafe2f54"
-    },
-    "study/102s/row/664108f3cfea0ca2d497@28f43617f2465c30a813f94819d7a6b6ce0fc326362f23c384b4d9cdec104db9": {
-      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-      "locator": "PDF p. 25",
-      "firstSix": "no recommendation low certainty evidence D",
-      "sha256": "7aea77873fd72380e8d2e7164ea41ceddcd5359e8f62657184766d0ea9a7304b"
-    },
-    "study/102s/row/be7ae886bb432add1379@ffd130e65c6aaa5d0810016db6fd12dd39e372506469aae1520e00050fa70ff9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "Tumors usually present with a gradual",
-      "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1631",
-          "firstSix": "lasts longer than 4 weeks and",
-          "sha256": "d76d7e7b066531a03d0a01bea3506fdac2e3a32f991511f9ee8c0c724a86099e"
-        }
-      ]
-    },
-    "study/102s/row/b691a5848feb2fe6214b@0c7b983a4c12857963d78d7f1987af86aba5ec22bc41bd4f569af5323843ad36": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "Anterior-posterior lateral and flexionextension views should",
-      "sha256": "a02e7d6b49fa403af29d8de41efc0e5729264b8eb86ded787d81a268169df352"
-    },
-    "study/102s/row/e04aa21915eacc43364f@26985ea434edf221e2e9208a01e23d403ffed8dba7db6eaab932ebc1ee3f1676": {
-      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-      "locator": "PDF p. 156",
-      "firstSix": "Since the mean age across the",
-      "sha256": "25934105941f9f0ae4f35bdc70805392f263e4a1e8fed6616ad9de3b97ca5b82"
-    },
-    "study/102s/row/e04aa21915eacc43364f@37338b0984b82dd0c0dfcd720f94175e8471cc39d6d6a7f31e3492086c4f9b8c": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Moderate Strong Pain medications Non-COX-2-selective NSAIDs",
-      "sha256": "4370168ff5311afddf5435880c47120d13e760a5455798052edbb673aed8c829"
-    },
-    "study/102s/row/b929243424fca45ff2df@51e0142c5162e09c3c3dbaa575c6eb5432672a4ccf6f1b256885214c9394526d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "Evidence-based guidelines now recommend surgery for",
-      "sha256": "07f567646be0ef714da45fa10b08b3c6cbf690e230f26df6d217d1bf69498b6a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1639",
-          "firstSix": "For patients who have failed maximum",
-          "sha256": "29bbc3cf0d98f8cea157a23c4bff2950425ea319caa868c38ea1b9d1ffe2cba9"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1639",
-          "firstSix": "If this approach does not give",
-          "sha256": "153187d890eed4455c4f9ab7b660f477ea01a35743742c943818b51e274ac8ee"
-        }
-      ]
-    },
-    "study/102s/row/b691a5848feb2fe6214b@a16c5c57f9828f52b15d464d7d08d1c49b2fbc306815622699e99483b6bfdb8d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "A plain x-ray of the lumbar",
-      "sha256": "2f6cff8faa066f050791d5bce1702742c4f6caf70370c9e2288edabe83d48ca5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1636",
-          "firstSix": "Specific findings notable on plain films",
-          "sha256": "eeac67c23dfaf2df28c09c731be35545f0b7be12a557d0d1d46a6d22b2228cdc"
         }
       ]
     },
@@ -522834,6 +522182,706 @@
       "locator": "p. 1637",
       "firstSix": "EMG identifies lower motor neuron dysfunction",
       "sha256": "60def1f6a6156641363d09ad24ac86fe41c7e00ed5f34ae1634afb85e9566712"
+    },
+    "study/102s/sentence/46ccfda1639bcab661a6@46ccfda1639bcab661a6610d658f0da348911f92568fdff21a9d52b6bca6af11": {
+      "source": "Harrison 22e",
+      "locator": "p. 128",
+      "firstSix": "Lumbar nerve root decompression is indicated",
+      "sha256": "1845ea92c13d2886ceb51c44e83d6fd31f6ae737df11e8f77fbfb81d290188ae"
+    },
+    "study/102s/sentence/ead7a9695eaac9928995@ead7a9695eaac992899511d02d2211ab5b9c3f40c7afed8d109a515bae40d96e": {
+      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "There were no trials identified that",
+      "sha256": "7a2c867c46ebead11ae52cc74df6e9695a58320c319606e5745bc22c7d4f5181",
+      "also": [
+        {
+          "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "conditional recommendation against use very low",
+          "sha256": "d883f970fea0fb2ed2439fbff86e2c87dfbd7086bf1535fd56ba2cbedb751f49"
+        }
+      ]
+    },
+    "study/102s/sentence/ba3594de9a0581e9ee75@ba3594de9a0581e9ee753ada62f8ce6b9071e0e1d1094fc3f92afb3b9874081c": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Avoid Moderate Strong History of falls",
+      "sha256": "1356664bd29ab132e9b6e769a2c9b3bfe6b45c001023363ce204004d7effa859",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "If one of the drugs must",
+          "sha256": "ad2e88c8f5a827a912fcd6c153b952bff6b7a89b1c2c6b93fba449a471d5d40a"
+        },
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Antiepileptics avoid except for seizures and",
+          "sha256": "7c90bfcfeee37d66b34308fd57e0282e5000e468decf8b054017a09304527468"
+        }
+      ]
+    },
+    "study/102s/sentence/0f79d3b1dfde9f42e9e0@0f79d3b1dfde9f42e9e0b639752f323bcf44bd63f6d24b0addc52dbc24b4a93a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Vertebral Compression Fractures The abrupt onset",
+      "sha256": "acc3c35246d228841706bf0a208363869f86693a1a63a84796973036ea714470"
+    },
+    "study/102s/sentence/5c775f7b3131939483f6@5c775f7b3131939483f63cef4e769500beb37e20d85ba2091f2dd757be625e4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "Along with physical therapy analgesic",
+      "sha256": "ed55da543c3222947b0e640c6b1847b1dd77c0d4d1646ce70f542fa6f1dacbf1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1639",
+          "firstSix": "and anti-inflammatory medications as monotherapy or",
+          "sha256": "c7b618ee013700d7c5db35fc49687424d10813a91a9a06d6608db94583982730"
+        }
+      ]
+    },
+    "study/102s/sentence/ecb6f3b3e5ede6f9f549@ecb6f3b3e5ede6f9f549f971d9f451755b35ad3d7f6aee7e9221339a11094b4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "TABLE 102-1 DIFFERENTIAL DIAGNOSES FOR BACK",
+      "sha256": "36a84fefbb0a44c0edf4127502f767b3658d6a5bf30626a0ccc8dbd4588a6a72",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1630",
+          "firstSix": "Visceral causes of back pain such",
+          "sha256": "51164d7ec43ec911a02fd0a19500977c942c49dcf9aa21787a05df58953b334f"
+        }
+      ]
+    },
+    "study/102s/sentence/a329a42e82d54fe27cc4@a329a42e82d54fe27cc4e5f5d413d071dcd4dd53cedabc1b4075e7a83ed44b2f": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
+      "sha256": "378a87a4fa05f336a181962079d72e596fda060cec85c489e82fc1a8bda7525f",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0"
+        }
+      ]
+    },
+    "study/102s/sentence/b24a9c5f9c61c71edbe4@b24a9c5f9c61c71edbe4cdd470fc4f5df37c76768609ccbdb60bd24741301053": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Prolonged bed rest should be avoided",
+      "sha256": "2010e76ad85fa1e4eff427adace3b24ca7892ed6173890d6cf3ac42f004f5b76"
+    },
+    "study/102s/sentence/576c65a79c2723a5ce86@576c65a79c2723a5ce865db3d6d28b396d5663bcafcfef8338d29844e335fa10": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
+          "sha256": "fb6f14a118927d6dba4a126888f9b7dcc5c20eb806cc32ee6500154fbf1ebc75"
+        }
+      ]
+    },
+    "study/102s/sentence/196456161367a28d53fe@196456161367a28d53fe32c25db3a0ca2c093f573309f4fdff4b1e208a0a9e69": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Moderate Strong Opioids Benzodiazepines Increased risk",
+      "sha256": "d4355a925d7944825b37c5161520c03fe424ec2ca954a78e6823d04b5c613531",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
+          "sha256": "1a79a120f1f08b6c27b5265c4b29b786ab448be4041077a0984a7ea707e0a025"
+        }
+      ]
+    },
+    "study/102s/sentence/8c869f82540b813da46c@8c869f82540b813da46c9c7e4c52be3770262a21ab9a3bb370293c95724fe14e": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
+      "sha256": "1a79a120f1f08b6c27b5265c4b29b786ab448be4041077a0984a7ea707e0a025",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "Avoid exceptions are when transitioning from",
+          "sha256": "1bdafb7e163d6377f071f1935956dd08ed75d8d70d6a281102c262330ee31572"
+        }
+      ]
+    },
+    "study/102s/sentence/d05abe9de51031a4a36a@d05abe9de51031a4a36aac37c70dba32e20bb010d4b5076f927c0774887753ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1635",
+      "firstSix": "A complete blood count and erythrocyte",
+      "sha256": "cca268d831a16043ac09dc19e76277498315aa344353f159b420684fbbeb395d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1635",
+          "firstSix": "A patient with persistent severe back",
+          "sha256": "1a864d27099570ca86577a226285e49efc26529af80248851be48f0fcfa9f852"
+        }
+      ]
+    },
+    "study/102s/sentence/375a01abd50a850b8049@375a01abd50a850b804975016bba18a78e3a6c7477be83b1fb206bf9d33462e6": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Antidepressants selected Mirtazipine SNRIs SSRIs TCAs",
+      "sha256": "48a814e2be17f0dc9dd587a68d049b6ee1d4fac856978ada03e502ba4e3d9e84"
+    },
+    "study/102s/sentence/3d7b5888ed62bd0ea135@3d7b5888ed62bd0ea135663d6b9dad296661d59c991764465685aaa4500f86ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Surgery should be considered only if",
+      "sha256": "accb46d8878bae12ba11869b7c7234bbd94a4df3750c4ae789a4537664fc1f63"
+    },
+    "study/102s/row/303c777432466a827928@cef5e64418de06dd4708a25d46497d17cc5f098f1351ebf369b7352642ac8e9f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2883",
+      "firstSix": "The typical characteristics of this back",
+      "sha256": "5fc60e723fb2b3a6f54d7a756a41c6c0c1f3bf1a23443f2e91776e34c4c0f535"
+    },
+    "study/102s/sentence/2dded5889ac12b63149c@2dded5889ac12b63149c43c4f16460bcb7ecd6ee0b530fbe36520746070d4532": {
+      "source": "guidelines/NICE-NG156-abdominal-aortic-aneurysm-recommendations.html",
+      "locator": "section: 1.1.7",
+      "firstSix": "Think about the possibility of ruptured",
+      "sha256": "41baa292a6fdb3f64994e3013a10a559dcca4d9b96bd374c3b8db5be0dd2b813",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG156-abdominal-aortic-aneurysm-recommendations.html",
+          "locator": "section: 1.1.9",
+          "firstSix": "Offer an immediate bedside aortic ultrasound",
+          "sha256": "a117644d57c2e6c1c2db9434898eccf1352991cd942f48d2654b5cde4197381e"
+        }
+      ]
+    },
+    "study/102s/sentence/b6b20f5579c1f4e9789b@b6b20f5579c1f4e9789b0c868bb028f506637c5345cfd72d4e4c24c79ab5a071": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Pain may be accompanied by other",
+      "sha256": "9fe069b4ce3120e731e369cd2f8d3602931f7b20f188e78d487da91a312cbcba",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "The clinician must be alert to",
+          "sha256": "91303d80b2474aa0f3e7ccbfb06c05bce7d80c22dca233b7b3f7a6af7bb57440"
+        },
+        {
+          "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Clinicians may consider the diagnosis of",
+          "sha256": "5186401b3fbf6ef659cb118ff7eef4c47c3a8b20d8a2a3deafa49d3afbc4784b"
+        }
+      ]
+    },
+    "study/102s/sentence/1429faadb47a9bf534c8@1429faadb47a9bf534c808198d221fb97680aed92daa9f3582a1c20337c3d726": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "Older adults with spinal column tumors",
+      "sha256": "e7a110e12c03b78667fd6afceaa74f873180527ccdb45eb43f7039e72d8f6157",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1630",
+          "firstSix": "This usually indicates a pathological fracture",
+          "sha256": "645bc98411a82dc929728ec3606010ea6889fb16ead55f6ab46621a55557c196"
+        }
+      ]
+    },
+    "study/102s/row/faf97caac86d7df451c5@7e63ce8e035381e1b987319af95118b6ed77837cae56026df8cc9d187cae8aeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Sciatica in older adults which develops",
+      "sha256": "3291c066c2d532d21236f071f7287eb265d8bb14c7350d0aa22fe7c3b141eebd"
+    },
+    "study/102s/sentence/4f547c903cd2e26d9669@4f547c903cd2e26d9669c10f13dbe92ce959f55de0f9688c332d9f2a1443a7b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Because the nucleus pulposus loses water",
+      "sha256": "1deabf6a1291149ef6c8a11c42b18a2960350fe861a8b573adc797a2c08157f9"
+    },
+    "study/102s/row/303c777432466a827928@d44ec4d921c20038b03ccf421e6ffb08dc8bd4e0fdc493ba40557bf198a3755f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2883",
+      "firstSix": "The typical characteristics of this back",
+      "sha256": "5fc60e723fb2b3a6f54d7a756a41c6c0c1f3bf1a23443f2e91776e34c4c0f535",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2883",
+          "firstSix": "Before 40 45 years 20 65",
+          "sha256": "b557d148449fc565a54d81fe2e3be2b70a04bca10dee36a62922af3b7784e14b"
+        }
+      ]
+    },
+    "study/102s/sentence/60a437d9f0c38c21dcda@60a437d9f0c38c21dcdaea6f314a9c47caaab820522169fcd86394b89ccb9f74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Infection Although a rare cause of",
+      "sha256": "03cf0d7db8cf793ddb7f580ab20bc61ebb7f613580008033113186ebbafe1c92"
+    },
+    "study/102s/row/4bffb13e38671eea4df4@d9406c039ba71c41c005220a4590c1c0b4d944b8f0d8eb431a51684829b87122": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Patients who develop sciatica as part",
+      "sha256": "dac29b50e0e65aefaa2be7f07fdbeaeb1557ef43531e31a58b3c0721ecf1938f"
+    },
+    "study/102s/sentence/df858988003b6c9857f2@df858988003b6c9857f2c84c89ea7d3e6bc710407f81db67a29933f4791f3b3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "Tumors usually present with a gradual",
+      "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1630",
+          "firstSix": "Additionally tumor pain is often nonpositional",
+          "sha256": "29c849231855e4481b06837337cbb87cd65bf8c164c77955da969be3d9278074"
+        }
+      ]
+    },
+    "study/102s/sentence/b4399b9becf74c4d8a48@b4399b9becf74c4d8a489ee3ebb1f11ac394ce9b754739fea878531653a7efd3": {
+      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Paracetamol acetaminophen is associated with potential",
+      "sha256": "63611f263c9182e47bbea961ca6a6b9594f376544da2a09b83ad4e89b20d5f25"
+    },
+    "study/102s/row/faf97caac86d7df451c5@a283d8bf21255ad29b0f9cd05065cf020aba50d20da2bf56034c95954ef9622f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "1632 CHAPTER 102 BACK PAIN AND",
+      "sha256": "b26f72abd5582d3b903666081ddf69d819e13f482f168beda283c0040b7e19dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1632",
+          "firstSix": "It is often felt in the",
+          "sha256": "cd8cef0145daeb5f25a4ff519b8c74128578889902d6481241c1281b54d76703"
+        }
+      ]
+    },
+    "study/102s/sentence/1f2c16eead79222d3549@1f2c16eead79222d35497003347aa90fa5b2d88810e6da5c3cb91fef824ffb64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Any movement including rolling in bed",
+      "sha256": "0c99faa58fde6fe4278763f7322a7fa11a8aecbe46f73817ba5c351753edc332",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "Pain is usually localized to the",
+          "sha256": "cf70c364fabd206d794acb33e7f15899c687c19e6d3f87cbc226597e54b0681a"
+        }
+      ]
+    },
+    "study/102s/sentence/694040756407380bbaa1@694040756407380bbaa13ae118157550da9b9cb8eedd99992d9e5fb724f87cc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "There is little evidence that anti-inflammatory",
+      "sha256": "ee7df92abc6eb55f046cb81db06e487e24bd6150e83c09c422da573bf47829e9"
+    },
+    "study/102s/row/af1c17e8267a13c8176b@93165d8dd728da9d78fa8fd683b4128aaf949e7e5dfacbd154b0911c81b7bb7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "MRI is considered the standard imaging",
+      "sha256": "29f4c6a934318af76844165f48a9f8bf656ca76353384bfccfcbe2f4f4215828",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 122",
+          "firstSix": "MRI is considered the gold standard",
+          "sha256": "f56de213edc38c59a29c8659625fa7ad8df4fb68f46ff357d9c4c86084891188"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "When osteomyelitis or discitis is discovered",
+          "sha256": "c8fa4322a6413fde4c027189b11e7059ca2857e4519e5665dd422e3fdf730429"
+        }
+      ]
+    },
+    "study/102s/row/af1c17e8267a13c8176b@9bfddc566110e87b462ef1dbdb969fe6b22e7b9a266cc929dfa6a593c98df976": {
+      "source": "guidelines/PMC11508230-2024-radiological-diagnosis-vertebral-compression-fractures.xml",
+      "locator": "section: 4.3. MRI Scans",
+      "firstSix": "Unlike acute fractures chronic VCFs generally",
+      "sha256": "f484de7c5595d959c42e724c4056e7527702b0f70265d7517ffd9263e4323b32",
+      "also": [
+        {
+          "source": "guidelines/PMC11508230-2024-radiological-diagnosis-vertebral-compression-fractures.xml",
+          "locator": "section: 4.3. MRI Scans",
+          "firstSix": "Bone marrow edema is indicative of",
+          "sha256": "c8e7a7dcdf3b6bf1be643650cb1304d32feae0a8872097981ded01e0fc5aafdc"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 122",
+          "firstSix": "Plain films can be used to",
+          "sha256": "887109baeac5e3d42c8a44927e39f8af2e62e6565221384b5bdbdc1762ab1e32"
+        }
+      ]
+    },
+    "study/102s/row/5aee76e2637f04e58cf2@495ec5187fd17a5f10a254bf6d3fbad8e822571188c068ac2289e7d6726ba7c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Maneuvers such as going from lying",
+      "sha256": "b64bc43ab678ed6068822119baaa4b37535bc90871117336d2993596b2ffdfd2"
+    },
+    "study/102s/row/303c777432466a827928@490c6a6f359d424b2faee095065aee8416ca6160a8a98e04cf4a13d271917ee8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2883",
+      "firstSix": "The typical characteristics of this back",
+      "sha256": "5fc60e723fb2b3a6f54d7a756a41c6c0c1f3bf1a23443f2e91776e34c4c0f535"
+    },
+    "study/102s/sentence/9ea1f784fcd447166daf@9ea1f784fcd447166daf44794a605f9fe451901de87e033bf2478348186a4ee9": {
+      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Although paracetamol is commonly used as",
+      "sha256": "658fb336989a868bff558ce92d5b51c9bf3c19c0f68f9fabf1e4243021b1dd93"
+    },
+    "study/102s/sentence/5a96b6dd080e31c3f843@5a96b6dd080e31c3f84319c48c061bd22059e623de7a6670bd20f63f93a735dc": {
+      "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "We recommend obtaining bacterial aerobic and",
+      "sha256": "0f21ece0f4a5de1422177683b722d3a0f7509977ad56d801ddd644b6d43a4dd6",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Every effort should be made to",
+          "sha256": "d976343479cdee702e083c41958bac8fe3b5972d52655b3f64fb31fa06faa9dd"
+        }
+      ]
+    },
+    "study/102s/sentence/6a563c74511d63634d4c@6a563c74511d63634d4c3cf9899dfd20d5c885b7d930328a7cff650bd558a9c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Vertebral Compression Fractures The abrupt onset",
+      "sha256": "acc3c35246d228841706bf0a208363869f86693a1a63a84796973036ea714470",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1636",
+          "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+          "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
+        }
+      ]
+    },
+    "study/102s/sentence/debe319bad4548f5135c@debe319bad4548f5135ce75ce259267982d49a4a416ae622da1a84d2999325e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 126",
+          "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+          "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+        }
+      ]
+    },
+    "study/102s/row/5aee76e2637f04e58cf2@f4ac48212d766da5137c7854113ff731630094cc037a2e85861a61a2cfa11110": {
+      "source": "Harrison 22e",
+      "locator": "p. 2883",
+      "firstSix": "Before 40 45 years 20 65",
+      "sha256": "b557d148449fc565a54d81fe2e3be2b70a04bca10dee36a62922af3b7784e14b"
+    },
+    "study/102s/row/4bffb13e38671eea4df4@f61dbb9b63473620bb6dc6e61de75ce1690bd756f1a23bc5024598b5de861816": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Positions that extend the spine standing",
+      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
+    },
+    "study/102s/row/4bffb13e38671eea4df4@22e1181b91cd57b51e1444bcc36d347c11361915307eb0bb81ed71292c595a8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Rarely do lower extremity symptoms follow",
+      "sha256": "1806d45674efd3242e6bd5f769b9e169808dfb4895afb294027de240394f62a0"
+    },
+    "study/102s/sentence/0e2d0d39197a79e3a848@0e2d0d39197a79e3a848e505fc1d2b1b8d41fd2b471842b87009418d5a313f57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "Visceral causes of back pain such",
+      "sha256": "51164d7ec43ec911a02fd0a19500977c942c49dcf9aa21787a05df58953b334f"
+    },
+    "study/102s/row/af1c17e8267a13c8176b@453afdf6d15aeede587993064d83c64f1673012dfd5e45ca7c1438fafade4d84": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "MRI is considered the gold standard",
+      "sha256": "cbdf2a9ccfc9aa7bf2f92ad05300fafb038e0f2c8a9236237125fbdeb5b9fb6d"
+    },
+    "study/102s/row/ab7cdb37db4b3008171d@e589bb5c4a62ef85b2d0b941f210716a887745dcf25c6d454e366ce213d62298": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "At times the initial x-ray is",
+      "sha256": "549813fa0834c8c449f8df9b3484d0537cd4d37b8ac6cd29d8b2822c9b59c156"
+    },
+    "study/102s/row/5aee76e2637f04e58cf2@b94405c0bf9c5c9e5dce153b9eca4b4446ce874200f6659ea3921e685c09b8b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Older patients often have a syndrome",
+      "sha256": "92dd31b2cfe2f82e46eb616fbc2ce3c9c9a1712faca391d7da83ee2aeafe2f54"
+    },
+    "study/102s/row/ab7cdb37db4b3008171d@0c7b983a4c12857963d78d7f1987af86aba5ec22bc41bd4f569af5323843ad36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "Anterior-posterior lateral and flexionextension views should",
+      "sha256": "a02e7d6b49fa403af29d8de41efc0e5729264b8eb86ded787d81a268169df352"
+    },
+    "study/102s/sentence/26985ea434edf221e2e9@26985ea434edf221e2e9208a01e23d403ffed8dba7db6eaab932ebc1ee3f1676": {
+      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+      "locator": "PDF p. 156",
+      "firstSix": "Since the mean age across the",
+      "sha256": "25934105941f9f0ae4f35bdc70805392f263e4a1e8fed6616ad9de3b97ca5b82"
+    },
+    "study/102s/sentence/37338b0984b82dd0c0df@37338b0984b82dd0c0dfcd720f94175e8471cc39d6d6a7f31e3492086c4f9b8c": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Moderate Strong Pain medications Non-COX-2-selective NSAIDs",
+      "sha256": "4370168ff5311afddf5435880c47120d13e760a5455798052edbb673aed8c829"
+    },
+    "study/102s/row/ab7cdb37db4b3008171d@a16c5c57f9828f52b15d464d7d08d1c49b2fbc306815622699e99483b6bfdb8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "A plain x-ray of the lumbar",
+      "sha256": "2f6cff8faa066f050791d5bce1702742c4f6caf70370c9e2288edabe83d48ca5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1636",
+          "firstSix": "Specific findings notable on plain films",
+          "sha256": "eeac67c23dfaf2df28c09c731be35545f0b7be12a557d0d1d46a6d22b2228cdc"
+        }
+      ]
+    },
+    "study/102s/sentence/5def862fbe2f4778590f@5def862fbe2f4778590fc7465bf1d0425100d16c3abadaabae3bd909ebfd5bd8": {
+      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "conditional recommendation in favour of use",
+      "sha256": "f96e4f17ae1ffa8a1daa10f17791aed25604ccbb879c1c30e6e4b8ffe63dffa7",
+      "also": [
+        {
+          "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "conditional recommendation against use very low",
+          "sha256": "6270ab8fdccbb1b6948d8e2bf336f674d8ab77a3771b04a15be2a99c24f1b41a"
+        },
+        {
+          "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "conditional recommendation against use very low",
+          "sha256": "3f9b3e99afcd55ba51aa66e01736d264c570c54708e9ec1359199a9cfd44b929"
+        }
+      ]
+    },
+    "study/102s/sentence/c2ee01ca116d8572e45a@c2ee01ca116d8572e45a75954aa7ca2e2cae13db4461ce93bcabf046cf9ed300": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "Visceral causes of back pain such",
+      "sha256": "51164d7ec43ec911a02fd0a19500977c942c49dcf9aa21787a05df58953b334f"
+    },
+    "study/102s/sentence/86d905b038828351f8d0@86d905b038828351f8d0218d6ad93dab623a73d51debbb9b3735dd008362162f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "1640 CHAPTER 102 BACK PAIN AND",
+      "sha256": "a6b9c831792bc08872216174b0bda6826e79572b94cc8884f9efe62fb593110a"
+    },
+    "study/102s/sentence/84a7b9f593b536660ae8@84a7b9f593b536660ae8c8fa66f3821981d736428b446b608df82fc83e74c5a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "1640 CHAPTER 102 BACK PAIN AND",
+      "sha256": "a6b9c831792bc08872216174b0bda6826e79572b94cc8884f9efe62fb593110a"
+    },
+    "study/102s/sentence/6e50e8b0054838bcc6d3@6e50e8b0054838bcc6d3c2b7fa1cf0fc9d079806bd03b06cc32617d7b156b54d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "The goal of therapy is to",
+      "sha256": "af05e28b395f96bb87dcc7c8395c5e77b217c8bbdae9e0c13a4f1f5ae4354d47",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1638",
+          "firstSix": "In general stretching strengthening and aerobic",
+          "sha256": "ff06e0ce34f9bea3557935c2edb7a34a912c14962722bf076195ffd34d163d07"
+        }
+      ]
+    },
+    "study/102s/sentence/999c51a988153f618c61@999c51a988153f618c61c76a0d85f082e1283ad15a7e2c0000623e3f25de7fcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Stabilization may be achieved by isometric",
+      "sha256": "1007ed7cef88b461e5dae1417ca547a6b09331ee8ff8e9b273e961ca4d9c6768"
+    },
+    "study/102s/sentence/5c83e94195d7972dd22d@5c83e94195d7972dd22d29be8b0ef7e636334261a56496de367c075a6fc4f675": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "Severe pain in any position which",
+      "sha256": "a6d2aa69fd94a1fc961a45cb6a2a299e73c7939ce2fef51ca5b8575b9bd631c3"
+    },
+    "study/102s/sentence/87bdb42e84285a48b467@87bdb42e84285a48b467b42b703a19376d8ea29aae703efddf2aa9690a37d908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Fifty percent of these patients have",
+      "sha256": "7a561dfa1f44a254fecfac49552435133ff086bb3c60ac291abc8a7d56fc4f9f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1632",
+          "firstSix": "Sciatica in older adults which develops",
+          "sha256": "3291c066c2d532d21236f071f7287eb265d8bb14c7350d0aa22fe7c3b141eebd"
+        }
+      ]
+    },
+    "study/102s/sentence/647573c3148b21e5e0b0@647573c3148b21e5e0b0bb548e395380119428d31cf08f2a12f996296475e204": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Unremitting back pain not relieved by",
+      "sha256": "bbdba402e196da0658629e8c61d9da7d921bad56df9682fe833e01554dd595c5"
+    },
+    "study/102s/sentence/626d1effcdfd2f674cb6@626d1effcdfd2f674cb6875e53b9311f1bc02122d2e46b118f57c7b36a7d536b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "TABLE 102-1 DIFFERENTIAL DIAGNOSES FOR BACK",
+      "sha256": "39979c313decd843df7927a8003ea47a8a36329afa33cd815773ecb5e728ba18"
+    },
+    "study/102s/sentence/e0024d6b97d4ef14c54e@e0024d6b97d4ef14c54e81afad73ea957c51f37c7981c5edc11dc56f879692b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "Tumors usually present with a gradual",
+      "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "lasts longer than 4 weeks and",
+          "sha256": "d76d7e7b066531a03d0a01bea3506fdac2e3a32f991511f9ee8c0c724a86099e"
+        }
+      ]
+    },
+    "study/102s/sentence/336545c0bed2daac6b12@336545c0bed2daac6b12cf4fce4c42628d0185438d8ed9c686827a6dede47f51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "Visceral causes of back pain such",
+      "sha256": "51164d7ec43ec911a02fd0a19500977c942c49dcf9aa21787a05df58953b334f"
+    },
+    "study/102s/sentence/3465a30951ca7ddda419@3465a30951ca7ddda419533622819c9acc3398fc4d74babc0913c0e78a9ec5dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "Pain that occurs when going from",
+      "sha256": "d1760f2fdb791eb92e9ededc7b2e1bdb61f68f54fae51458a0243496cd057ce2"
+    },
+    "study/102s/sentence/4fe9fd4cc41323ab332d@4fe9fd4cc41323ab332d28fdb970ac7ada6afbadaa53621d1ad829e1abbbc6be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Patients with this condition often have",
+      "sha256": "0ac4e26ff30e9c89b886e33b4015125fb0c2a70778ab00270c0cbdc303544f64"
+    },
+    "study/102s/sentence/3ed245cc22e304152bbc@3ed245cc22e304152bbcf628847d61e3a93a44764de987eeebe48bcc8cbe5c54": {
+      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+      "locator": "PDF p. 153",
+      "firstSix": "NSAIDs should be used/prescribed as a",
+      "sha256": "6e1fbf200c9f8cb0b1678eacda1c0be04f907457f1c85c7f1b488dd550c7d022"
+    },
+    "study/102s/sentence/f42cbfe6bc6cb4a521a0@f42cbfe6bc6cb4a521a07d071372e641eb8eb8553204755be11aad70d04d6b4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "FIGURE 18-3 In this T2-weighted sagittal",
+      "sha256": "c2d4e47f0efb39a5e42a6461a48b2926b320380c24471dff8dec55b4ccfd68d0"
+    },
+    "study/102s/sentence/930970487d3e6e80cf81@930970487d3e6e80cf816e7861055049cadfe03773bfc29e55840101a39a5f38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Unremitting back pain not relieved by",
+      "sha256": "bbdba402e196da0658629e8c61d9da7d921bad56df9682fe833e01554dd595c5"
+    },
+    "study/102s/sentence/4c86af83314100034ad8@4c86af83314100034ad83fae3227e595fc54cb864c69ea912cd5290b8d0f41a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Rarely do lower extremity symptoms follow",
+      "sha256": "1806d45674efd3242e6bd5f769b9e169808dfb4895afb294027de240394f62a0"
+    },
+    "study/102s/sentence/bb1d395e7bbfa4280cd8@bb1d395e7bbfa4280cd83adf2efed014fd9612df632bc88e90b1ecdbfde98d61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Patients who develop sciatica as part",
+      "sha256": "dac29b50e0e65aefaa2be7f07fdbeaeb1557ef43531e31a58b3c0721ecf1938f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1632",
+          "firstSix": "It may however be incomplete as",
+          "sha256": "d077d4c7cc2c7ab5519ae234d8f1fa074490a9d4a79f6de92093fa81f3532196"
+        }
+      ]
+    },
+    "study/102s/sentence/7095c448a51bf32839f6@7095c448a51bf32839f6b64ac6f90faba6cdb6d5b10e8fb790073a73e0ea02c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "Severe pain in any position which",
+      "sha256": "a6d2aa69fd94a1fc961a45cb6a2a299e73c7939ce2fef51ca5b8575b9bd631c3"
+    },
+    "study/102s/sentence/a87e7dc5dd14eb1bc627@a87e7dc5dd14eb1bc627196bd4d1e40e81b15cb2a9a7f8ca121b943cc4523624": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Epidural steroids may be helpful in",
+      "sha256": "958b0faef3ae5e0fd84e3dace75bbaa34fb9afd8e10e3af940342d9bd9648821"
+    },
+    "study/102s/sentence/0aa89dead9accc083699@0aa89dead9accc083699bcfb1df91dd4ee760ee66e04b36a811d3130b6eb78ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Spinal fusion is reserved for intractable",
+      "sha256": "3bb0de427a194135d986b2c59420fdc3e171197401776122fa1b58444d7cc884"
+    },
+    "study/102s/sentence/bdeb44a01911b94ff3fa@bdeb44a01911b94ff3fab5dbf1452bdf10548eb0b80a3603b5b84ec72802ceca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Evidence-based guidelines now recommend surgery for",
+      "sha256": "07f567646be0ef714da45fa10b08b3c6cbf690e230f26df6d217d1bf69498b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1639",
+          "firstSix": "For patients who have failed maximum",
+          "sha256": "29bbc3cf0d98f8cea157a23c4bff2950425ea319caa868c38ea1b9d1ffe2cba9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1639",
+          "firstSix": "If this approach does not give",
+          "sha256": "153187d890eed4455c4f9ab7b660f477ea01a35743742c943818b51e274ac8ee"
+        }
+      ]
+    },
+    "study/102s/sentence/92b5e23b920a66a854a3@92b5e23b920a66a854a363ac294df560b8b5f51d14ef4bf342af8fe5db81f0df": {
+      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "no recommendation low certainty evidence D",
+      "sha256": "7aea77873fd72380e8d2e7164ea41ceddcd5359e8f62657184766d0ea9a7304b"
+    },
+    "study/102s/sentence/54746d08d5d247c066ea@54746d08d5d247c066ea01d486237830b437032c2b95b53ca05f0886639b10b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "Tumors usually present with a gradual",
+      "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "lasts longer than 4 weeks and",
+          "sha256": "d76d7e7b066531a03d0a01bea3506fdac2e3a32f991511f9ee8c0c724a86099e"
+        }
+      ]
     }
   },
   "corrections": {
