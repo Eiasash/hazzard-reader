@@ -1397,7 +1397,7 @@ window.HazzardReading = (() => {
       while(walker.nextNode())if(!walker.currentNode.parentElement.closest('[hidden],summary,.hook-heading,[data-reader-metadata]'))nodes.push(walker.currentNode);
       // A registered unit may split even the first word of the practice label.
       const text=nodes.map(n=>n.data).join('');
-      for(const match of [...text.matchAll(/\b(?:Exam(?: and now)?|Now):/gi)].reverse()){
+      for(const match of [...text.matchAll(/(?:[Ee]xam(?: and now)?|\b[Nn]ow):/g)].reverse()){
         let at=match.index,remaining=match[0].length;
         for(const node of nodes){
           if(at>=node.length){at-=node.length;continue;}
