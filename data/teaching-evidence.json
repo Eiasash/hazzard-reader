@@ -2636,12 +2636,6 @@
       "firstSix": "Rolfson et al Age Ageing 2006",
       "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
     },
-    "flashcard/ch42-study-recall-9@003e783e2a80bf4162263fb3bbe2debe8cd88c3a2a01316731510e0ff14048a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 622",
-      "firstSix": "Saliba et al J Am Geriatr",
-      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
-    },
     "flashcard/ch42-study-recall-9@72e06d9ba489a43b7910c0396809ffd29cd43b1a738f8638fda76b1dcfe5cce1": {
       "source": "Hazzard 8e",
       "locator": "p. 622",
@@ -419548,7 +419542,7 @@
     },
     "flashcard/ch42-study-recall-9": {
       "issue": "frailty-2412/answer/ch42-study-recall-9",
-      "change": "bfb48798df2ea90db78fb741c711ae8a7c445e2d34584d9826fd0f8b13df7b31"
+      "change": "d8164da9276fd8b7c2359d2a0723cc6903dcb428939ed88f7de9bf1c0e516ade"
     },
     "flashcard/ch43-age-and-position-sense": {
       "issue": "r2-fc#41",
