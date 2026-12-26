@@ -29,7 +29,7 @@ Hyperactive delirium brings agitation. Mixed delirium swings between the two.
 | Diagnosis | Onset, attention, alertness | Memory, speech, perception |
 |---|---|---|
 | Delirium | Acute, then waxing and waning<br>Attention impaired, consciousness **altered**, from lethargic to hyperalert | Memory commonly impaired, disoriented<br>Delusions common<br>Hallucinations usually **visual** |
-| Dementia | Insidious, over weeks to months, and unrelenting<br>Attention usually intact and consciousness normal, both until the end stage | Memory prominently impaired<br>Speech sparse, with aphasia<br>Delusions common<br>Hallucinations sometimes |
+| Dementia | Insidious, over weeks to months, and unrelenting<br>Attention usually intact and consciousness normal, both until the end stage | Memory prominently impaired<br>Speech sparse, with aphasia and anomia<br>Delusions common<br>Hallucinations sometimes |
 | Depression | Acute or insidious, and variable<br>Attention decreased, consciousness normal | Memory usually normal<br>Speech normal, but often slow<br>Delusions uncommon<br>Hallucinations rare |
 | Acute psychosis | Acute and episodic<br>Attention variable, consciousness **normal** | Memory and orientation usually normal<br>Delusions common<br>Hallucinations usually **auditory** and more complex |
 
@@ -116,7 +116,7 @@ Look for a drug added or changed recently. Ask about over-the-counter drugs: som
 | Clonus with sweating or agitation | **Serotonin toxicity**, for example after tramadol was added to an SSRI |
 | Drowsiness and vomiting on valproate | Measure **ammonia**, also with normal liver tests, above all after topiramate was added. |
 | Tremor and poor coordination on lithium | **Lithium toxicity**, for example after an NSAID, even close to the usual blood level |
-| Drowsiness on gabapentin or pregabalin | **Kidney function has fallen:** reduce the dose. With an opioid, breathing can fail. |
+| Drowsiness on gabapentin or pregabalin | **Check kidney function.** If it has fallen, reduce the dose. With an opioid, breathing can fail. |
 
 The associated risk is 5- to 12-fold with anticholinergics, 3- to 12-fold with sedative-hypnotics and threefold with opioids.
 
@@ -155,7 +155,7 @@ Look for these too:
 - respiratory failure, often without dyspnea or tachypnea
 - **abnormal albumin**, sodium, glucose or potassium, a high urea-to-creatinine ratio, or metabolic acidosis
 - hypercalcemia, thyroid or adrenal disease
-- vomiting or low blood pressure in a patient on steroids: treat as **adrenal crisis**, with hydrocortisone by injection and fluids
+- vomiting or low blood pressure in a patient on steroids: suspect **adrenal crisis**, and give hydrocortisone by injection and fluids
 - carbon monoxide, often with headache and nausea: 100% oxygen at once, and do not trust the ordinary oximeter
 - dehydration, major surgery, or more than 10 days in the ICU
 - untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
@@ -215,7 +215,7 @@ Up to **50%** of cases may be preventable.
 
 These measures, now the Hospital Elder Life Program (HELP), cut delirium by **40%**.
 
-**After a hip fracture**, proactive geriatric consultation also cut it, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Anemia with symptoms, such as a fast pulse that fluids do not correct, is transfused above 8 g/dL too.
+**After a hip fracture**, proactive geriatric consultation also cut it, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Transfuse above 8 g/dL too when the anemia gives symptoms, such as a fast pulse that fluids do not correct.
 
 **Continuous pain** needs analgesia **around the clock** with rescue doses. He may be unable to report pain. **Exam:** for severe breakthrough pain, avoiding opioids was wrong.
 
