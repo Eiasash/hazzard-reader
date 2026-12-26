@@ -520885,20 +520885,6 @@
       "firstSix": "TABLE 106-6 COMMONLY USED ORAL ANTIBIOTICS",
       "sha256": "887fc593b02fea5e9022efa2b0aa777ced05e12c892f63b81d029268524bd6c3"
     },
-    "study/106s/sentence/0274677b1040e1dce18c@65a72c26a1dddf176e9324264aa8635985f3412e3f64817f1e72d610e93d8c37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1700",
-      "firstSix": "Catheter-associated UTI CAUTI refers to patients",
-      "sha256": "3aa3d4febced669ffab4ffea9cebd5f36c4c36a4ae881ad3c7629ee3e2916f85",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1700",
-          "firstSix": "A single catheterized urine specimen with",
-          "sha256": "ff21150f2a8435833faf8ce1d4ee72435f0865699cd9b638a6a325bc7492897c"
-        }
-      ]
-    },
     "study/106s/sentence/92eb0818358300064394@92eb08183583000643944e770c03922886ad25e353e67f9d188da03cd9f9fbd6": {
       "source": "Hazzard 8e",
       "locator": "p. 1707",
@@ -520978,26 +520964,6 @@
       "locator": "p. 1714",
       "firstSix": "A structured review published in 2019",
       "sha256": "95cd2dd9c8b4d4c79c0f11b74e7046aa3a80dbd199675960f63a7d15bc986b42"
-    },
-    "study/106s/sentence/dd89050a1c3b70534ddf@dd89050a1c3b70534ddf7f6bc3a0c5b1de9afc3dc361714ffa8399b6b9842c49": {
-      "source": "basic/2024-05/questions.pdf",
-      "locator": "PDF p. 43",
-      "firstSix": "תרופות קבועות Mirtazapine Amiodarone Apixaban Risperidone",
-      "sha256": "0696a05de04b18d17515b00bde98d48b9126711b34f5b060417d83039b4523b0",
-      "also": [
-        {
-          "source": "basic/2024-05/questions.pdf",
-          "locator": "PDF p. 43",
-          "firstSix": "CIPROFLOXACIN ב",
-          "sha256": "6dc48f97d0da1b4e2187676ddfe6c7236269558538e41cad6d0513262bad9b5a"
-        },
-        {
-          "source": "basic/2024-05/key_after_appeal.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "143א",
-          "sha256": "31be153b09aaeb2d752c4bee4bbcf9a2afb39fd2b9e0cdaa649c9d897c37454e"
-        }
-      ]
     },
     "study/106s/sentence/877d9a7da05b1598c224@877d9a7da05b1598c2249d18822cd319a2336b77bf2fddabdb8cdf9bde72696f": {
       "source": "Hazzard 8e",
@@ -522717,12 +522683,6 @@
       "firstSix": "Catheter-associated UTI CAUTI refers to patients",
       "sha256": "3aa3d4febced669ffab4ffea9cebd5f36c4c36a4ae881ad3c7629ee3e2916f85"
     },
-    "study/106s/sentence/f1d8de34b3082e160668@f1d8de34b3082e16066828bfbe7e4f2e865fd5364f4628f713f171eac2805ca8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 715",
-      "firstSix": "Given these risks it seems appropriate",
-      "sha256": "7f8abeef41c8b6868029dfa06884fecb81d8d4de62aee239a17d9591c7f53567"
-    },
     "study/106s/sentence/1fea028f5956b8bc1873@1fea028f5956b8bc18735703a5c0bdc3f9ddbc53a2907507379a5d49d7377589": {
       "source": "Hazzard 8e",
       "locator": "p. 1703",
@@ -523188,6 +523148,40 @@
           "locator": "section: adverse_reactions",
           "firstSix": "Chronic pulmonary reactions have occurred generally",
           "sha256": "a16d9133ab4b104e22237040baea77321cc5b780b321fdd005cb9eb49d9fbfcb"
+        }
+      ]
+    },
+    "study/106s/sentence/bb785e753ebd10448020@bb785e753ebd10448020b7c9d8124cf290424e8fc85f3ef8f9f09b4c8a44f7bd": {
+      "source": "basic/2024-05/questions.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "תרופות קבועות Mirtazapine Amiodarone Apixaban Risperidone",
+      "sha256": "0696a05de04b18d17515b00bde98d48b9126711b34f5b060417d83039b4523b0",
+      "also": [
+        {
+          "source": "basic/2024-05/questions.pdf",
+          "locator": "PDF p. 43",
+          "firstSix": "CIPROFLOXACIN ב",
+          "sha256": "6dc48f97d0da1b4e2187676ddfe6c7236269558538e41cad6d0513262bad9b5a"
+        },
+        {
+          "source": "basic/2024-05/key_after_appeal.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "143א",
+          "sha256": "31be153b09aaeb2d752c4bee4bbcf9a2afb39fd2b9e0cdaa649c9d897c37454e"
+        }
+      ]
+    },
+    "study/106s/sentence/b4f150e4702cdc206f64@9097f771b81e87078889c59b395f0619e4df378e0166eaf845cb7a0d31ce8240": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Catheter-associated UTI CAUTI refers to patients",
+      "sha256": "3aa3d4febced669ffab4ffea9cebd5f36c4c36a4ae881ad3c7629ee3e2916f85",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1700",
+          "firstSix": "A single catheterized urine specimen with",
+          "sha256": "ff21150f2a8435833faf8ce1d4ee72435f0865699cd9b638a6a325bc7492897c"
         }
       ]
     }
@@ -559427,7 +559421,7 @@
     },
     "study/106s": {
       "issue": "law-2612/s106/106s",
-      "change": "0c481962fc706a2831dfccd830265237cd518a7d544dba18e3b545e4291c566e"
+      "change": "ca16bae8022f62ef3cde08cc4e22840676d707b810ee5703832a64a5cff27970"
     },
     "study/107s": {
       "issue": "lost-facts-2612/107s",
