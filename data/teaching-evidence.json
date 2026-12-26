@@ -110050,119 +110050,11 @@
       "firstSix": "The most common forms were verbal",
       "sha256": "b9ca604470e0211a153b5057804450b6fe7e94d0a5884269ecf250fbae2a28ea"
     },
-    "study/49s/row/26fb4d639bc26968854b@26fb4d639bc26968854b0207f11594a1d2f0467944e70aecbad19ca3ee430c04": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Defining cut-off points for sarcopenia tests",
-      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
-      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
-    },
-    "study/49s/row/5ad577669e6408f9d772@5ad577669e6408f9d772430ff6b0594c59582bd31c738afd62b31e86dc9fa5e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "The most widely used methods to",
-      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1"
-    },
-    "study/49s/row/c59397530d03a46c26f8@e5fa99d669a02d0303bf76e3e596d98db0f48d3849fecadd0256ea91e4b0c514": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Defining cut-off points for sarcopenia tests",
-      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
-      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
-    },
-    "study/49s/sentence/125ead2e7f7493e50fdd@125ead2e7f7493e50fdd1180c588c9535dbd44a89b293477b2cccbfb116ab3ff": {
-      "source": "Harrison 22e",
-      "locator": "p. 3117",
-      "firstSix": "In systematic reviews of randomized controlled",
-      "sha256": "91fb92691a8171360a36265d827aab141e8681e4b8ac0ef37881feaf5fbfed31"
-    },
-    "study/49s/sentence/1827e1df587ebbf96f9e@1827e1df587ebbf96f9e5753063e6e7cc8063601b5b08979d90bc6e362f4db86": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Defining cut-off points for sarcopenia tests",
-      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
-      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
-    },
-    "study/49s/sentence/27521bd0561da9a53317@27521bd0561da9a53317ef029d85aff85236607bc4a5a6dbfe499c63b18fe6e7": {
-      "source": "guidelines/PMC10960072-Kirk-2024-GLIS-sarcopenia-conceptual-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "A key finding of the Delphi",
-      "sha256": "5bb93aa2fe1da6c06c54896f1c82cd811c00ba7bbfb02d0b63359253723609a7"
-    },
-    "study/49s/sentence/297d1ae93c0e333b31f0@297d1ae93c0e333b31f03546a9956a3147a9aeaee7c84e79ea9d636ada8af9ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 732",
-      "firstSix": "However this definition still requires impairments",
-      "sha256": "09f2d65c398375431b5607b02813fdba105e379f11b983db517fc6770c16d65f"
-    },
-    "study/49s/sentence/31a8ca0f33612a0f720b@31a8ca0f33612a0f720b588f1e6dd4c8d6b58569ae4afce78b84a1e8c899bb0e": {
-      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
-      "locator": "section: AIMS AND METHODS",
-      "firstSix": "Diagnostic procedures should initially include assessment",
-      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
-    },
-    "study/49s/sentence/85f4f166d099482b7df0@85f4f166d099482b7df0f8c33eda9aea8e5cb43b80e5774bf86af24f0b661504": {
-      "source": "guidelines/PMC10960072-Kirk-2024-GLIS-sarcopenia-conceptual-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Discussion",
-      "firstSix": "This conceptual definition of sarcopenia will",
-      "sha256": "f3e007c6e7d7e5fb256722a66ce961f43491450f1722b931eaf7c6b929f28301"
-    },
-    "study/49s/sentence/88ce246266c6400c36eb@88ce246266c6400c36ebd99f68bd265a0abb59046dc6ae179591c6b20339e126": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "However the differential diagnosis is wide",
-      "sha256": "f6dbc35919d89c8e5749215d801ad2765be5a47d0e5deb93f419cd433e8801e5"
-    },
     "study/49s/sentence/89f681e966c134525f5c@89f681e966c134525f5ce880b8ed6eada5e2f8b73e3b39cc5634f2652cd35bb1": {
       "source": "Hazzard 8e",
       "locator": "p. 734",
       "firstSix": "The recommended first parameter to be",
       "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee"
-    },
-    "study/49s/sentence/8c131f704602bbb98181@8c131f704602bbb98181892a3c40d1af8ba091e5db1f3d14d9072673e0b4a2f4": {
-      "source": "guidelines/PMC10960072-Kirk-2024-GLIS-sarcopenia-conceptual-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "A key finding of the Delphi",
-      "sha256": "5bb93aa2fe1da6c06c54896f1c82cd811c00ba7bbfb02d0b63359253723609a7"
-    },
-    "study/49s/sentence/a00ee29449015076fab5@a00ee29449015076fab57cdf33815f2bc23569c72924c7bfbfcea488d6645b55": {
-      "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
-      "locator": "p. 736",
-      "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087",
-      "source": "Hazzard 8e"
-    },
-    "study/49s/sentence/ae86d8ca1a2ececf5ca2@ae86d8ca1a2ececf5ca2a164e6914d025fedb47ce542ce72edaa80bf6a360756": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "The most widely used methods to",
-      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1"
-    },
-    "study/49s/sentence/aec0fb68115723c204e4@aec0fb68115723c204e42f8753a6f22205b35691d4d47ec4e9795911b1588fff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "The diagnosis of sarcopenia using any",
-      "sha256": "e2d86c45784553befc326598ae9ca7f149e8aa342def85ac234af51bd1f5a8c8"
-    },
-    "study/49s/sentence/bb225bb3caf4d2aaaadb@bb225bb3caf4d2aaaadb2cd1d5ef5b279a324432fdb17f9383b3ec33452a24ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "The most commonly used test in",
-      "sha256": "181e4ad5add9168940a98018389915eb966f5290bbcea312e004f62a7435a4f7"
-    },
-    "study/49s/sentence/d955bc1922fe926de9e1@d955bc1922fe926de9e1d42383bf28d0dee1b51078a07472e70c2798d32a0b34": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "However the differential diagnosis is wide",
-      "sha256": "f6dbc35919d89c8e5749215d801ad2765be5a47d0e5deb93f419cd433e8801e5"
-    },
-    "study/49s/sentence/d95babf1ec1e7f8c88bf@d95babf1ec1e7f8c88bf0d7f0d8e16afa9af7d6563247b63227a405d9745d710": {
-      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
-      "locator": "section: Recommendation 1: Screening",
-      "firstSix": "Older adults aged 65 years and",
-      "sha256": "4a16d41b7131741d63ca38ab088bb944cf5aaeafcd3c25379ace4d7bb86b3d82"
-    },
-    "study/49s/sentence/dc65bb3ae8d40455c7ba@db752f446049db042bfcf7785ddc7467bf24295c74b7df9186b730cb0b7d98a2": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Defining cut-off points for sarcopenia tests",
-      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
-      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
     },
     "study/49s/sentence/f462f4268fb063fda392@f462f4268fb063fda3926016f2a9e98817e5936f3691d666faa4cc16083f6387": {
       "firstSix": "A screening instrument the SARC-F questionnaire",
@@ -119611,12 +119503,6 @@
       "firstSix": "However a systematic review involving 25",
       "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
     },
-    "study/49s/row/4f8056ce1fb93d973961@b891b7341636933fc6117b66b8bd295e6962691d5f8ce5c5bc595513d5e5c3ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1280",
-      "firstSix": "There is some evidence that low-protein",
-      "sha256": "e40ab78a61f6e5deac78faabd8a98dcffc8299ca97dd12eea76b6304218cb0ba"
-    },
     "study/11s/row/1dfb83b71cc34d45f984@e004ee760e79aff784e45e6239d524c1266aa5942d36a049d83711866f0ca193": {
       "source": "Hazzard 8e",
       "locator": "p. 420",
@@ -119670,24 +119556,6 @@
       "locator": "p. 1143",
       "firstSix": "A prespecified secondary analysis of the",
       "sha256": "47b603f37e5f5c04874f3062123413543b91b12c1bb51a4d21ae8893759f5d94"
-    },
-    "study/49s/row/4f8056ce1fb93d973961@243f8e2838869e76a356509a6598337a920dffe939b9cc13d0655fe95f8317c9": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 42",
-      "firstSix": "Practice Point 3.3.1.1 Avoid high protein",
-      "sha256": "19eb371582fe6555f39966ac39fa26cda0765a2516e1cd7b90e225d801a7b2b9"
-    },
-    "study/49s/row/4f8056ce1fb93d973961@09cefd1f558dc9df5b74996c723e0c8e15b0b4b5d329c14b9a5cb7180249a1d3": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 42",
-      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
-      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81"
-    },
-    "study/49s/row/4f8056ce1fb93d973961@87a1f2ecd5297a536ee7e00310e193e72d32c5c68822e308af7d4ed00c77c9a3": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 42",
-      "firstSix": "Practice Point 3.3.1.5 In older adults",
-      "sha256": "fec4b3cc9c2a8a421e64bb07bb2b8736f3864dc7f407e53590d7482519b80f95"
     },
     "study/16s/sentence/99a3ba5dc852c85e40d1@99a3ba5dc852c85e40d1ac524751290801fd3e8ffd059de0d48176b1242cd0f5": {
       "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
@@ -139855,54 +139723,6 @@
       "firstSix": "Improvements gait speed over 0.1 m/s",
       "sha256": "a6964049bc636e536f392cdc8ebe1cf8ed07513d84627494c0d5a48dfa76affe"
     },
-    "study/49s/diagram/11f8c1a4d2aefab9a546@11f8c1a4d2aefab9a546d7e95c90be9668a32c7d85059d90ebf4c8409566d63a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "Also the diagnosis of sarcopenia may",
-      "sha256": "724f73a0dfa50d76a570540a089051bb2364eb64bfbf3744e8422b0aafce728e"
-    },
-    "study/49s/diagram/37101a369b116accbe52@37101a369b116accbe527c2ae120d749816a4704f6ab50488627fb53e101acad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "Frequent causes of sarcopenia are described",
-      "sha256": "4e577a0681099a068be9d53cfccbf6d2de79c571b8bfcf8b9d9444bbf235381f"
-    },
-    "study/49s/diagram/899651c3980c4292b34e@899651c3980c4292b34ea8dc3c68563eac9def2052981755851e13b6902ad06d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "TABLE 49-5 FREQUENT UNDERLYING CAUSES OF",
-      "sha256": "a644344712e9b3cd5c3932bfa830a24f701f92ff450241ae558529de0e0cf43d"
-    },
-    "study/49s/diagram/cb368184939fef9d1a37@0e0753b9bf09ae7cd70051f8aeeee2b0b07a0941c09200ce68dabc3f9008f52b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "TABLE 49-5 FREQUENT UNDERLYING CAUSES OF",
-      "sha256": "a644344712e9b3cd5c3932bfa830a24f701f92ff450241ae558529de0e0cf43d"
-    },
-    "study/49s/diagram/cb368184939fef9d1a37@076e9b92df912cb8ebde128c8da5df8653dc8951a244f9f477becef717ef6ada": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "To treat sarcopenia both lower and",
-      "sha256": "5e54b9d59c3616595d6f705bcfc92573e981b1fb67ca76ecd8dff8deeb5f0f28"
-    },
-    "study/49s/diagram/8d657ca1cac857cd14fe@54f1debc4e575657ba85daf36f7a42cc977ffb2be7a8bd95692e0152c1e533cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When no evident cause of a",
-      "sha256": "7b2ed72529c84f1c09798e813e68a788302cb4b253cfe59dabd92879eb15f29c"
-    },
-    "study/49s/diagram/8d657ca1cac857cd14fe@52fcee5115e42536ef02aa083ff87d293762e69a74924513cd777585646ab66a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When no evident cause of a",
-      "sha256": "7b2ed72529c84f1c09798e813e68a788302cb4b253cfe59dabd92879eb15f29c"
-    },
-    "study/49s/diagram/e1fef8a23f78c3eac1a5@e1fef8a23f78c3eac1a5afa5a1516d21f19ecc667a6e0539fda69eb174c9c37e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When both low muscle mass and",
-      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
-    },
     "study/82s/sentence/87cffe68d89700776f65@87cffe68d89700776f6564640a85e4daf6ed76b7dcef941ec70dc39d44456042": {
       "source": "Hazzard 8e",
       "locator": "p. 1267",
@@ -152558,120 +152378,6 @@
       "locator": "p. 697",
       "firstSix": "Systemic antibiotics should be initiated for",
       "sha256": "e2b5d8559f9292e5cbed3fb3bebb6f5bb86a91cbb64af1c6cff2403a1da295cb"
-    },
-    "study/49s/diagram/efce1dbe69078ddf306a@672b1ddde606d281bea269214fca91242788498ac691f629e2bc30e1066b2fc0": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Practical algorithm: sarcopenia case-finding, diagnosis and severity",
-      "firstSix": "To generate evidence that confirms muscle",
-      "sha256": "985865b16fa766481ba0c0c4d08785b44798f6387ccefd1ec9c10975c7c36faf"
-    },
-    "study/49s/diagram/efce1dbe69078ddf306a@c1b1c5b2c1ffead23ca53d5e86c9e944ac40bf20d3e64abb065bada542da7970": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Practical algorithm: sarcopenia case-finding, diagnosis and severity",
-      "firstSix": "We advise measures of physical performance",
-      "sha256": "f5f75257cb8c43a6673eb3811b7ab6fa65efa6fb918448c99f1b80be41d0a059"
-    },
-    "study/49s/sentence/6044ff2117ca66cd1054@6044ff2117ca66cd1054a6adb50df80a7df908d16ecb3039422e8719a21e940b": {
-      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "The three phenotypic criteria are nonvolitional",
-      "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
-    },
-    "study/49s/sentence/bd508713bd052848035e@bd508713bd052848035e5025499c7fa990d1788383f05c55c92e1f842d9d7430": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Sarcopenia: operational definition",
-      "firstSix": "Table 1.2018 operational definition of sarcopeniaProbable",
-      "sha256": "89a40e1ff1c56cfd9497a53f4c34b808f6ec76fc5947fa5c368d74e1812c313c"
-    },
-    "study/49s/diagram/c587bd820259a4f33f3f@589c155af4dec4fa760eeb66bbd30a01bb48f7002e84555961b9cf4ba0a15a79": {
-      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "The three phenotypic criteria are nonvolitional",
-      "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
-    },
-    "study/49s/diagram/b347baf14b9300620c4b@a3527af1bbfaeaf72ee49e6c0c0116588db64b31ba61714b5a0850abb7f2f296": {
-      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "The three phenotypic criteria are nonvolitional",
-      "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
-    },
-    "study/49s/sentence/3c9d6b0213a4a5f8f18c@3c9d6b0213a4a5f8f18ccaf6e846ba246306b6b959c30cae775d49a417ca893d": {
-      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "The three phenotypic criteria are nonvolitional",
-      "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
-    },
-    "study/49s/sentence/c9de047c9ddb9a50cd3a@c9de047c9ddb9a50cd3a3ab5ff31a0b95f3bba7461cbc772a1947d58705d7c45": {
-      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "The three phenotypic criteria are nonvolitional",
-      "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
-    },
-    "study/49s/diagram/beadea458022b4b2e377@9a95d57740c59cc0b6d3538916bf4c96d4ce9f79a66b513822fa24a72160058c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When both low muscle mass and",
-      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
-    },
-    "study/49s/diagram/beadea458022b4b2e377@967388567604f84229539e3d9dd83b698c340ba083437b5052eba575a9836c5f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "Cachexia is a term used to",
-      "sha256": "ddf3e4517269fce82026b2cf6c091eb4fcc2c64907151df285ac4c954ae33dcc"
-    },
-    "study/49s/diagram/c587bd820259a4f33f3f@08eb2435136c583c9793d94116d040a677a6e5747fab5c8d882cdb0031896db5": {
-      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "The three phenotypic criteria are nonvolitional",
-      "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
-    },
-    "study/49s/diagram/efce1dbe69078ddf306a@517bca96e197d917ffb8d1417b658704e6862fb71f8ee1aee923551aa870b534": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Sarcopenia: operational definition",
-      "firstSix": "Specifically sarcopenia is probable when low",
-      "sha256": "4402184728235997e243bc14296e9e51ded0531f0b3acb22152ba0231d0092c9"
-    },
-    "study/49s/row/d023affcd152496ae503@d023affcd152496ae503a227d43fb062bafe4ac350f9b700b49812564a7a434e": {
-      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "To confirm a malnutrition diagnosis at",
-      "sha256": "169888883f67bb99625e56bfb577599782657d084e816e392b57784a0a10d7af"
-    },
-    "study/49s/row/52aa67f176b7dcf0d0bc@52aa67f176b7dcf0d0bc070663ebafe18cb824d72b54f84c64fbdcb0726f8e8e": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Sarcopenia: operational definition",
-      "firstSix": "Table 1.2018 operational definition of sarcopeniaProbable",
-      "sha256": "89a40e1ff1c56cfd9497a53f4c34b808f6ec76fc5947fa5c368d74e1812c313c"
-    },
-    "study/49s/diagram/efce1dbe69078ddf306a@e2a1429f5d3e233e2896a8da99a5becef2bd5dc1856f88d2ca46b62f791b47ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "Low grip strength is highly predictive",
-      "sha256": "6ae78f634bac5b6256da2a44b6713df84ee75ff952ad9392211393fe349c9d67"
-    },
-    "study/49s/sentence/ed4f06aba22f1cf2c724@ed4f06aba22f1cf2c7244e448809e88ce7909481bb7036c40fd55adcda3ae754": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When low muscle mass is not",
-      "sha256": "58c294c2a714bfe7684673b97e4550cd61669cb6dfe5b5709f997ef549567de0"
-    },
-    "study/49s/sentence/f3e84660f5c99cdb520b@f3e84660f5c99cdb520baf708f8fd5968aca3acb74bcb73ff051830d06c61163": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "Low grip strength is highly predictive",
-      "sha256": "6ae78f634bac5b6256da2a44b6713df84ee75ff952ad9392211393fe349c9d67"
-    },
-    "study/49s/diagram/b347baf14b9300620c4b@74e69cf65b99cd6ce15b614f6ca4790560eecaeb37f04ae2175673c9e915cf7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When low muscle mass is not",
-      "sha256": "58c294c2a714bfe7684673b97e4550cd61669cb6dfe5b5709f997ef549567de0"
-    },
-    "study/49s/diagram/beadea458022b4b2e377@b6c3fa7a936645d04c70c1feee4416f1ff5d1f4770479374998f44c245e04ffc": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Sarcopenia: operational definition",
-      "firstSix": "Table 1.2018 operational definition of sarcopeniaProbable",
-      "sha256": "89a40e1ff1c56cfd9497a53f4c34b808f6ec76fc5947fa5c368d74e1812c313c"
     },
     "study/51s/diagram/f16d367fd51ba5b2a420@92a3e8912e3a579dfc44146d3d2e943b132ed27618b37c7cb2f663a7b149fd4a": {
       "source": "Hazzard 8e",
@@ -169103,12 +168809,6 @@
       "locator": "p. 735",
       "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
       "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
-    },
-    "study/49s/sentence/89f681e966c134525f5c~2@89f681e966c134525f5ce880b8ed6eada5e2f8b73e3b39cc5634f2652cd35bb1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "The recommended first parameter to be",
-      "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee"
     },
     "study/49s/sentence/67f9defaa9b28af5d915@67f9defaa9b28af5d915d38acd7dd2425bc051310c6ef3bf11fdaca049315ebe": {
       "source": "Hazzard 8e",
@@ -399918,42 +399618,6 @@
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
       "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
     },
-    "study/49s/row/2b75dffb6b89c78fc040@3ad0179402e1c9ece6fbfdcb202bcddcc1824feb739811debe73fbd388dc02bb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
-    },
-    "study/49s/row/2b75dffb6b89c78fc040@de16121811a2626b517ef0e2542e814fdca12e2246fa6b49454ac21bd62c9b19": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
-    },
-    "study/49s/row/2b75dffb6b89c78fc040@10a117b101d7eac3038ea992521b73f812e616d1af38b760facc152b11013b55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
-    "study/49s/sentence/1f969ad1c519f5929ce7@1f969ad1c519f5929ce70da71534782b3b47b72acd968d9fb844e0595b5d937e": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Identifying sarcopenia in clinical practice and in research",
-      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
-      "sha256": "bdfb31c5a9586fb41d30a8e5b1fbd3c906a55a24f3551d1b51bd989ec87c0e55"
-    },
-    "study/49s/sentence/8a06e8ec5ec3a4bc2f6a@8a06e8ec5ec3a4bc2f6afca3a5042c40a9968d4b5481515c4bf4b86bb2621f02": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "Minimal clinically important difference 9.8 points",
-      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
-    },
-    "study/49s/sentence/98741c4017edfcba7182@98741c4017edfcba71826dd69703ccd3c937ec6483bd82d8b623d68b11fa8d08": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
     "study/49s/row/9af49ce4da47aa758dc0@45a4361cf5d174deaa8a953bd149e62d3f25ecdb185b79fc2f67fe619dc1b9ff": {
       "source": "Hazzard 8e",
       "locator": "p. 744",
@@ -399971,12 +399635,6 @@
       "locator": "p. 737",
       "firstSix": "Protein intake is key to muscle",
       "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
-    },
-    "study/49s/sentence/ab47ea7531b6b33f47f3@ab47ea7531b6b33f47f332b8f56e0bf011f1f3f10abcf11dffb3ad067950e305": {
-      "source": "Hazzard 8e",
-      "locator": "p. 415",
-      "firstSix": "However some contend that the recommended",
-      "sha256": "85f739dc44f1321d45324c0b074c856b910d4e90b5fff826f6cf99acb746c38d"
     },
     "study/49s/row/8cc6b3f7e98f17296db8@ab47ea7531b6b33f47f332b8f56e0bf011f1f3f10abcf11dffb3ad067950e305": {
       "source": "Hazzard 8e",
@@ -464139,6 +463797,1306 @@
           "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
         }
       ]
+    },
+    "study/49s/row/1459f68ba0246c2ede75@49a7b459f368c95876c562efcb23ae3c5c4b4f53f325f001bfdf145b9aba2e61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Nutrition The evidence about nutrition interventions",
+      "sha256": "7258c1356f99c4d48f454c48cd877c3dfaaf2f58ad6f2f4d7db6a9592a11a9cc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Protein intake is key to muscle",
+          "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
+        }
+      ]
+    },
+    "study/49s/row/1459f68ba0246c2ede75@5d3d7f88fe76d3fb04fb2e57d821dffb14eaa98df2d894336852fc83dfd30913": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Nutrition The evidence about nutrition interventions",
+      "sha256": "7258c1356f99c4d48f454c48cd877c3dfaaf2f58ad6f2f4d7db6a9592a11a9cc"
+    },
+    "study/49s/row/2250c1cc9fd921fec78d@2250c1cc9fd921fec78d0fdb1784b29c6fe14a646e6fa9f25b0e67b6ca4cd41a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6",
+      "conversions": [
+        {
+          "from": "10 pounds",
+          "to": "4.5 kg"
+        }
+      ]
+    },
+    "study/49s/row/2b17f5b1e712e225b284@0d0ff4220ae70e3dee442374e58ad05978c87844ce0c6302619e5f12e6599b5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Trials have usually included leucine and",
+      "sha256": "9c0f8d5cdd47cb3cf50f013cbe257592e6b68ed38cd4ddd31f6d5480df6e8b71"
+    },
+    "study/49s/row/2b17f5b1e712e225b284@6db8d1cec2c7d88c9c4f80636a36cec17334bd2046016a1b80323ff55643b24d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "The essential amino acid leucine and",
+      "sha256": "27d0cd2b0180ae0d3bb06c3bb196d8bc72acaf534cacaac6e43ccee61f5fa8ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "There is also some evidence supporting",
+          "sha256": "51841fe05de3ba98fdf892de162e6be7cc717353a56fab2b1c5528bf8d22f594"
+        }
+      ]
+    },
+    "study/49s/row/38d3196c5e17641045e0@38d3196c5e17641045e05ee442ea907cb7144d32c744a02d7777583d7e6a66a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When both low muscle mass and",
+      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
+    },
+    "study/49s/row/3f50a540d03432e164f5@002a55b7cafb67478955257abcf2522523389b73a62e6c7c4c774082777efb35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "fibers slow-twitch are well adapted to",
+      "sha256": "a02ea4528c7bbfb533d6db7b559c4516c360babb914d42a5540a14924a27b341"
+    },
+    "study/49s/row/3f50a540d03432e164f5@c8f372641a03f5a5d8ed892fd17c1cdd3039846f7afb33addc50d1bbf9b2680b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "TABLE 49-1 CHARACTERISTICS OF MUSCLE FIBERS",
+      "sha256": "1b3164b8d9cf7631f14a1f8fe7558fb8928ac976df5bcca57d56066c1bc6afb5"
+    },
+    "study/49s/row/415f2fc5e66a7b984ad9@17c7de5d44796fa94c13821d2e7b78dbe83e04975fd4e32b8fdc5358d3234dce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "TABLE 49-1 CHARACTERISTICS OF MUSCLE FIBERS",
+      "sha256": "1b3164b8d9cf7631f14a1f8fe7558fb8928ac976df5bcca57d56066c1bc6afb5"
+    },
+    "study/49s/row/415f2fc5e66a7b984ad9@f668a190d3053e1a8e841574a5d2e23fca2bdbed2d7e5e3b109516921914b5e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "Type IIa fibers also fast-twitch are",
+      "sha256": "6405faedc329a1ea182bf0d9e4ddcc28aed02146633100d2a393d488a55fba2c"
+    },
+    "study/49s/row/448487aea1737dc81490@4f7c384a04901fd155b3f627ee587d873b6219345c36ce2441e3347989443256": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "The first available evidence-based clinical practice",
+      "sha256": "0ad9136fd89e8b18343370bd30a2c4b088e62aa12c586e849fe498710cfc96f8"
+    },
+    "study/49s/row/448487aea1737dc81490@d9c5920d1a095fd98851e3b948e9cf8c64e1db47c37f9fad0a4fd9dba177b4fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Physical Exercise There is compelling evidence",
+      "sha256": "c37778fa7741d39347ea641006b6fe4359896bb2de87853018851474920b9486"
+    },
+    "study/49s/row/4b48fd0c1af81fa0187e@4b48fd0c1af81fa0187ee8d133ced45431378925feff9f27fca092e566bbab69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 738",
+      "firstSix": "Bimagrumab has been shown to increase",
+      "sha256": "970fb07b6d2c0f3d188ba91c2a465c977bb54764ef42a29a1f6fd4321f30d129"
+    },
+    "study/49s/row/535477e43422bcb1bc88@459b7e05120a56e5ed55ffa8c4bbbfb6a069c9464dfc2f2faef17b96ecb2dabd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "The recommended first parameter to be",
+      "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee"
+    },
+    "study/49s/row/535477e43422bcb1bc88@4d6cd4f0103927fda0f5ef29dd0e44b191871ed4658d5c76c637eee55f9819f6": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 736",
+          "firstSix": "The sit-to-stand test has also been",
+          "sha256": "abfc24f561033cce1375d7d6e9dd825bb50a0366c7c6e8b615743fedb7030923"
+        }
+      ]
+    },
+    "study/49s/row/535477e43422bcb1bc88@74649bec08b71a74cb3af4b92a250732e5248f496be287ead067cadd4dbda4e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "Low grip strength is highly predictive",
+      "sha256": "6ae78f634bac5b6256da2a44b6713df84ee75ff952ad9392211393fe349c9d67",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 736",
+          "firstSix": "Underlying Causes Once sarcopenia has been",
+          "sha256": "ea076eaece30115ad89842a0cb46cc7fc968762d590f862fd0a5fc26511497fe"
+        }
+      ]
+    },
+    "study/49s/row/535477e43422bcb1bc88@913e45a61a17d938885b1b92cc69fecab81177e96e16b065a43f0b485eda2cfb": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Sarcopenia: operational definition",
+      "firstSix": "Specifically sarcopenia is probable when low",
+      "sha256": "4402184728235997e243bc14296e9e51ded0531f0b3acb22152ba0231d0092c9"
+    },
+    "study/49s/row/580568126e1822516972@580568126e1822516972f52c8f75d4d4edd3e3f06f47f7f1208f56955b1384c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 732",
+          "firstSix": "This advanced definition opted to move",
+          "sha256": "cc14f47891ce9eefffde7ec864e91f373f505f450a0e31a6010f0c3ca2c7f7af"
+        }
+      ]
+    },
+    "study/49s/row/5f914b6ac82d0927bb46@43e64e0248a91a809e766e45f42b894e399bcdbdd2584866ee939213d8227eec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "Type IIx fibers fast-twitch contract several",
+      "sha256": "ab087d24865e3f37a0f81f290084ab4aa7656b67d81715bfc4ad2ba75294f8e8"
+    },
+    "study/49s/row/5f914b6ac82d0927bb46@b666609fec109836f041e31ba11d50cd1ba79060eeedc2338068f6040911c41c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "TABLE 49-1 CHARACTERISTICS OF MUSCLE FIBERS",
+      "sha256": "1b3164b8d9cf7631f14a1f8fe7558fb8928ac976df5bcca57d56066c1bc6afb5"
+    },
+    "study/49s/row/6ce555801d5edf550989@6ce555801d5edf5509898b6af74a506cd3f936f1c3e8bed7b51d25bca9c92080": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When low muscle mass is not",
+      "sha256": "58c294c2a714bfe7684673b97e4550cd61669cb6dfe5b5709f997ef549567de0",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "תת תזונה כי מסת שריר ירודה",
+          "sha256": "e2627d00736975253915a016b19d183074653bba0624509c4e6b00a490a274ca"
+        }
+      ]
+    },
+    "study/49s/row/7f69b038b9e2a29ab06e@25eef4bcfb11658d5bd43b8a015d9392a41f7e226ff7c0eb9ae29c51faca359c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Testosterone may increase muscle mass in",
+      "sha256": "d2810933bed52236fafe25be54b7ab1ea70918b862f00af537e0e2e78e8f18b7"
+    },
+    "study/49s/row/7f69b038b9e2a29ab06e@65a57e8d8787578ba3594b5f64a7d16c9a48d1e5a39f08c36a3245cd8e3ac4b1": {
+      "source": "guidelines/PubMed-37326322-Lincoff-2023-TRAVERSE-testosterone-cardiovascular-safety-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A higher incidence of atrial fibrillation",
+      "sha256": "bfa2b46070c9bcf8776fe8d4a5b4780909d95da62cf21cca0bd924aa911a2a24"
+    },
+    "study/49s/row/8b575bb0368de79c40f5@8b575bb0368de79c40f50820ee154034d5d6cdb66291992482129e2f1b6f4a23": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 736",
+          "firstSix": "The Timed Up and Go TUG",
+          "sha256": "0149acc2a7f4d0f0c4aae1fc8e820debeeefdedfaf1ab6d6776780d5e1f8273a"
+        }
+      ]
+    },
+    "study/49s/row/963a9fb7404b43d152e6@963a9fb7404b43d152e6d7dcd9ee7423b0c608b248b0a7e73c877fd8ec4b14fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "However patients should be aware that",
+      "sha256": "c0f53e38588a6a916db6d28da3f27cbf77c7efe21cd46113b627ee587d2969ff"
+    },
+    "study/49s/row/9686081ac47dfc16fb22@9686081ac47dfc16fb22f701082831b1559f629c3b554ae7e96b2e6e834fc5e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "נפילות ב",
+          "sha256": "ffb2dbd82fbcf8e2adc16b4acc6eb9b0f7bec60c0e371875ff5f5e6af7182c61"
+        }
+      ]
+    },
+    "study/49s/row/a06bb38ba8dd4315a5b6@04cd18cff695a7663452fe10570e9847d1ffd92ca27b9c43c9c844aaf6676c7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "study/49s/row/a06bb38ba8dd4315a5b6@12f29ce7927fa5d6ec17bc7c105816cf6f8dc8ef7c4de6aafb4bf4c91e8a65e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "Of course physical frailty can be",
+      "sha256": "2422100e2eb43f2149e3c3dfad88337edd68de3a0380eb3ddc7ce886bedd8f7c"
+    },
+    "study/49s/row/a661f582870c95f3561a@a661f582870c95f3561a051dbc89c42d409101ca5ae50ba84720ece9d63a2e78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Injury/illness 1.2 1.4 g/kg",
+      "sha256": "e74fb6eeaf8b3a341656cbae5dbcfe43c45a9841de1083a481234aeaae09c974",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "Severe stress/sepsis 1.4 1.8 g/kg I",
+          "sha256": "e1f921c2fa262aabd1f41c799871461ff853d2969a1d78ac098a4b5a69b62b19"
+        }
+      ]
+    },
+    "study/49s/row/abb25191017950d8a860@391d4de1cff2b3e2bf086df3e62a94dd107314a4fe03c4484c01890ebd0f358a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+    },
+    "study/49s/row/abb25191017950d8a860@eaaccf9c586d6e52b5655a6f90e945826d8d5ac0a8ee7b3e2b29df2e82c94bba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
+      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "מעברים במיטה ד",
+          "sha256": "db3558ddf98aa311fb4679cefb38c272fef0658fb7690808dc4a3f42786469ff"
+        }
+      ]
+    },
+    "study/49s/row/bb19600ab57df5e03e21@0c3a019b285c792d33553a4cb9373e9c26f56bab43c7358a2c3336d1e19519f3": {
+      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
+      "locator": "section: Recommendation 5: Vitamin D",
+      "firstSix": "If a patient with sarcopenia presents",
+      "sha256": "6f1c3b238e5e66f094241169a2a468e799d93327d7e9156c6210804ce63a84d2"
+    },
+    "study/49s/row/bb19600ab57df5e03e21@41c9f0d0c543b3772dc5c1d1e717cb4a7678abfe880911bf5ba35ec7859f0ca2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "It may be useful in improving",
+      "sha256": "225f16cdf8899d75fe8040c346cd2e91aa7f4874a8ce6d0c67a835ce15728f11"
+    },
+    "study/49s/row/bb19600ab57df5e03e21@70531f7ed2bb515cf82f8e01d7a9b225603d5c90023a57b565b3334047e9ae4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Vitamin D has not been shown",
+      "sha256": "ffa7239df9a012e7a035324606363ce3e92cbf72aa39883bf6ca6ea42d3bf1b1"
+    },
+    "study/49s/row/c22963a4a4051ed36e4d@a6ff9ef1b165d9ed5b00b0a07d18247d56de08c421b315107615956a2eab1227": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most widely used methods to",
+      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1",
+      "also": [
+        {
+          "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+          "locator": "section: Defining cut-off points for sarcopenia tests",
+          "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+          "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+        }
+      ]
+    },
+    "study/49s/row/d4f93b4b61974962e71b@a1f0be3be8e0f7b9f52bb8db6b5c1c749b1ad9758c5160c5cb842ba15a27f504": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Practice Point 3.3.1.1 Avoid high protein",
+      "sha256": "19eb371582fe6555f39966ac39fa26cda0765a2516e1cd7b90e225d801a7b2b9"
+    },
+    "study/49s/row/d4f93b4b61974962e71b@b9484ce4cd6fe61a5510fa685da7232eef51510192aae827a041cb1aa52b64eb": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
+      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 42",
+          "firstSix": "Practice Point 3.3.1.5 In older adults",
+          "sha256": "fec4b3cc9c2a8a421e64bb07bb2b8736f3864dc7f407e53590d7482519b80f95"
+        }
+      ]
+    },
+    "study/49s/row/d4f93b4b61974962e71b@bfa8d8638ee1141dda1f8a35281137b4c4f814a4cd40123cf94e11de28b27115": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "There is some evidence that low-protein",
+      "sha256": "e40ab78a61f6e5deac78faabd8a98dcffc8299ca97dd12eea76b6304218cb0ba",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 42",
+          "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
+          "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81"
+        }
+      ]
+    },
+    "study/49s/row/d932652157c4acca4aaa@85d1b368146d808f1ae6fe5555ac3aca10c302a37c8b7330fe8c1d9a785dc8d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 732",
+          "firstSix": "This group recommends that low grip",
+          "sha256": "a66665a0d659958c67c04486fa153c260eb2a30c6631de5d66ada1790df0d2af"
+        }
+      ]
+    },
+    "study/49s/row/d932652157c4acca4aaa@b79b6a0741089a497d62fdfd2e6e050c2be05ddc099eb68afe0925f17542057e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 732",
+      "firstSix": "This group recommends that low grip",
+      "sha256": "a66665a0d659958c67c04486fa153c260eb2a30c6631de5d66ada1790df0d2af"
+    },
+    "study/49s/row/e09066bc4c01f617e12e@24a96b46e9b8b95c128e1c25a53196a8dbe85a3c3e2ec219e9c9d2eb37f58ad2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "Cachexia is a term used to",
+      "sha256": "ddf3e4517269fce82026b2cf6c091eb4fcc2c64907151df285ac4c954ae33dcc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 736",
+          "firstSix": "Cachexia has a complex pathophysiology including",
+          "sha256": "385cfc065f79f5d2888c7549c1d39a911e1dbe01775254988f4d58ba64e59cb2"
+        }
+      ]
+    },
+    "study/49s/row/e09066bc4c01f617e12e@bfac1d0b364f2c75f8f75eec585a1f71aac3bdb13429a256babe05f8e646a458": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "International consensus definitions of cachexia may",
+      "sha256": "db1ce87b80fef4d466727d76e71b05326ee5d25ab1d7ee2342100e8a9e74c2db"
+    },
+    "study/49s/row/e1b7758dae47315e555b@e1b7758dae47315e555b1dacb4862fe524ccebce0fa99c7c33c58f3c3e5c7329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+    },
+    "study/49s/row/ea5ea4e8a2106b37d4d4@ea5ea4e8a2106b37d4d4a4f1c5424ddecc6e68bd7d469de9a3fcff7ce82fca2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 415",
+          "firstSix": "In general older hospitalized patients who",
+          "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+        }
+      ]
+    },
+    "study/49s/row/f4aca1cc90930954b99a@655bacf4c1ce7286a5d23d51fe6c4d30762974f2e3304f4542872ad0e035470e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 738",
+      "firstSix": "Pioglitazone and angiotensin-converting enzyme inhibitors have",
+      "sha256": "1745bf9e08a0fd1533790a7e3f67497b5c1c176e0dbe86355e279dbb20326853",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Combined estrogen progesterone dehydroepiandrosterone DHEA growth",
+          "sha256": "1b60c678dcb2ab18533171b8c8eb7b3382ac75d320175cea72a231ea1ed8ed5f"
+        }
+      ]
+    },
+    "study/49s/row/f4aca1cc90930954b99a@730ae428dc88e09e1cf217928410fd23e3072ee945fa35f313f9df2ceb60d17e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 738",
+      "firstSix": "In more recent trials the initial",
+      "sha256": "47881b2e2c6f71b0a2246f43ec9468bf80e3579b3dfca5df7c597d45befe5cf5"
+    },
+    "study/49s/row/f735af5aa66cbc747c29@a002af10db899b256aeab63127582f79dc460b3c5464db4284ad891911cfbfef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
+      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "ירידה במדרגות ג",
+          "sha256": "3ff09fe3ab600d21c617d9ac3ee57eb49240ec58952e2b21afbc560e5e5a84ad"
+        }
+      ]
+    },
+    "study/49s/row/f735af5aa66cbc747c29@a6e6f83b184cad40a7ff8b194907710b1158e35624113a1ac49f16147d807481": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+    },
+    "study/49s/row/fe03507d0baaa1204af8@40a98bef32d5ef05e9e50d017ea1bd3d16f445128de116ab5f9a7274c1743579": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+    },
+    "study/49s/row/fe03507d0baaa1204af8@794b70526a9bfa49e0a66ec68315bbd9bdc15beed91069985f13a5d828b839b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 732",
+          "firstSix": "However this definition still requires impairments",
+          "sha256": "09f2d65c398375431b5607b02813fdba105e379f11b983db517fc6770c16d65f"
+        }
+      ]
+    },
+    "study/49s/sentence/045c360dc353cd041dc7@045c360dc353cd041dc77535bad386310d401fbf9f8c935dc5684de57b1d0e76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 733",
+      "firstSix": "However this condition is still ill",
+      "sha256": "68419de26400fdf035a88f0dc57beef2d045afde54ec33848830556cee86afba"
+    },
+    "study/49s/sentence/060fe6998f20adf35f33@060fe6998f20adf35f33a0b85a110dec02d8660eb22e7ad7215d3fd5cd65ae3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 733",
+      "firstSix": "differences in the prevalence of sarcopenia",
+      "sha256": "b9b36d4288a1604f937c232e5b96b13e9088a52ec15f008b9b5ccadec1f5411b"
+    },
+    "study/49s/sentence/12338e305461b8a1fdc9@12338e305461b8a1fdc926db88b1333717fadd4d8e6ea8421ca83f44905a85e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "The recommended first parameter to be",
+      "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee"
+    },
+    "study/49s/sentence/1671e239d8f3d47f6934@1671e239d8f3d47f6934c0fd3c325adab2ae7564225734478af83711aa832fcf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "It is defined as a progressive",
+      "sha256": "32ebbbcc453385a1e760b145b3638be8e13fea5855763f076c565fbb3e47fcde",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 730",
+          "firstSix": "On the other hand functional measures",
+          "sha256": "3569091af894f40a761b01f1c0ca93431212c623e7287870de5d00d8f9a5d892"
+        }
+      ]
+    },
+    "study/49s/sentence/199a26af8384199ecaf1@199a26af8384199ecaf152e5ab42d46363bc916d6b1bc1c9ed8552dbae2c269f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 738",
+      "firstSix": "Patients rate improved mobility as the",
+      "sha256": "f329c6e8d6f19ff976dd9f1b2e141610aa691c5dd2c5ab16c824681c216318f8"
+    },
+    "study/49s/sentence/1a7834377ec9e7be0324@1a7834377ec9e7be0324880dd8e62582a02af0819d4ec934365fe1342c7b270a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "Also the diagnosis of sarcopenia may",
+      "sha256": "724f73a0dfa50d76a570540a089051bb2364eb64bfbf3744e8422b0aafce728e"
+    },
+    "study/49s/sentence/200fc0af96920b0e056e@200fc0af96920b0e056eb1b5bfc27865a28dab143e6d6681a365d762b6845b5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 733",
+      "firstSix": "Good adherence to a Mediterranean diet",
+      "sha256": "9c00a23a70786525d996f35370bc47c66d6516f3ff33b763a5f1f923da7d34f7"
+    },
+    "study/49s/sentence/21b7fe0972dbf59f5ff9@21b7fe0972dbf59f5ff97211d8472a4f8afe6d370969b357bbe1a606214e461b": {
+      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
+      "locator": "section: Recommendation 3: Physical Activity (Resistance-Based Training)",
+      "firstSix": "Grade strong recommendation moderate certainty of",
+      "sha256": "e6139c0f23374efa6e78a439b63090378f7bd642633aab7b63219ade8baf47be"
+    },
+    "study/49s/sentence/247b8514186ea20e106a@247b8514186ea20e106a6e9f2d266685bf99b97f6c39b5bc931f05991e25b29e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "To treat sarcopenia both lower and",
+      "sha256": "5e54b9d59c3616595d6f705bcfc92573e981b1fb67ca76ecd8dff8deeb5f0f28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 729",
+          "firstSix": "Treatment of sarcopenia requires resistance exercise",
+          "sha256": "9bf97ef40b0ec324bd7f89a22e373aa46c17968c4bc020b1fe0b69d98fe89c73"
+        }
+      ]
+    },
+    "study/49s/sentence/267776e750e32fe224be@267776e750e32fe224be7b8d76f1fcb8ffc6184f64bb0806bfffbf047e1e52c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
+    },
+    "study/49s/sentence/2705b8b61467e5ce9cc6@2705b8b61467e5ce9cc6aafb9c27ace5c9116ac9959bac6042f55d399b57573d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 738",
+      "firstSix": "Gains in muscle mass are usually",
+      "sha256": "8064b88ce04f7d039026e81b27011cf736e139e1024993627ede72d02d5a43a1"
+    },
+    "study/49s/sentence/27fa2cf0609aa227ee50@27fa2cf0609aa227ee504b8728384fde32d4b78e256db9d440c4c9d29a223313": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Therefore a timed boost of proteins",
+      "sha256": "91790bba63870198fca51bdf0cb844b29cf95157893e5ab0b300a85a8ec71ab3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Basic research has shown that aged",
+          "sha256": "60826d29717d22d4b1778839617edc00a8d7143b6538ae410beaede0975fc98e"
+        }
+      ]
+    },
+    "study/49s/sentence/2e98145c8bc28657b1c2@2e98145c8bc28657b1c2e914a95bdc45c72ada1f148988ec2c3797e6b28ceda0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "TABLE 49-5 FREQUENT UNDERLYING CAUSES OF",
+      "sha256": "4b21c4fd6f80d8465b8eafb161a88fc0c496be854c387bb6586c132f49ce7537"
+    },
+    "study/49s/sentence/327e3f760b7a3b419feb@327e3f760b7a3b419febc07d555cd83ff9aff72aec21817421acfb8343641a3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "This loss seems to be faster",
+      "sha256": "093d6d05eba2fad02d8296d5ed1a11c000ef6647820ec0434aa4d0c0568ba10f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 730",
+          "firstSix": "This process preferentially involves fast fibers",
+          "sha256": "80e770ba369408d105867781d592a55400a2459cc24a7a0c95f354c3a9a67bd2"
+        }
+      ]
+    },
+    "study/49s/sentence/328d8d8ddf8b3e8a3363@328d8d8ddf8b3e8a3363682ea12bc70a093887e3a4789be2e60d50e1f95fef33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "Muscle Strength Because it is the",
+      "sha256": "29447047c6b923e9b9db06b5873d33ab59087415f5a892bbe89d9507a34be26e"
+    },
+    "study/49s/sentence/3b8b91b9389d9440e40c@3b8b91b9389d9440e40cd2b8f1e3eea95f16b7db17895ce550cfa85420bfd632": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "study/49s/sentence/424eefcd7c8ae6277231@424eefcd7c8ae62772312747e73319d41771c600360dea39db98679910ce8327": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "However over the years it has",
+      "sha256": "9a2488498821151f6a262513733a72172382d8ba2bf847ba1b29299f6311d1cb"
+    },
+    "study/49s/sentence/448ecbd6f57e609ca5be@448ecbd6f57e609ca5be51fa2895e323ad153380bc7474c7de86565ac8c11898": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When low muscle mass is not",
+      "sha256": "58c294c2a714bfe7684673b97e4550cd61669cb6dfe5b5709f997ef549567de0"
+    },
+    "study/49s/sentence/45f2a8e7a68d9d14846f@45f2a8e7a68d9d14846f1b424162ba1f5832b00e582685320d47d16cb7696641": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "BIA is useful as a bedside",
+      "sha256": "656581046609df497c1fe0fdfdbe18f5acb99941d194b8b50845c17bd1ad25ef"
+    },
+    "study/49s/sentence/4ce5638c63438f79a257~2@4ce5638c63438f79a257cca53c2f69d8f26c71ef75be20153c98f1dd60daf31f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Pharmacologic Treatments At this time there",
+      "sha256": "00831d644aed7e8be1e00db142b0f9cea54b44b7a8173403cf7416ed07ed8212"
+    },
+    "study/49s/sentence/4dfd4258c101c1821351@4dfd4258c101c1821351dabd640fc4bc08dabfa151d40db6963c2530e6bc83be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "The first available evidence-based clinical practice",
+      "sha256": "0ad9136fd89e8b18343370bd30a2c4b088e62aa12c586e849fe498710cfc96f8"
+    },
+    "study/49s/sentence/56bf88d7d5deb71aa9f8@56bf88d7d5deb71aa9f8d76e37dd64ea48a906239248b65151c5daafbfafa522": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 743",
+          "firstSix": "Minimal clinically important difference 9.8 points",
+          "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 744",
+          "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+          "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+        }
+      ]
+    },
+    "study/49s/sentence/59a83e4a881a298731cd@59a83e4a881a298731cdcd6474b321adb5f8f4c5febe31277a34fbba7a038bcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "However the differential diagnosis is wide",
+      "sha256": "f6dbc35919d89c8e5749215d801ad2765be5a47d0e5deb93f419cd433e8801e5"
+    },
+    "study/49s/sentence/5f6857208045d730bd60@5f6857208045d730bd60a531719987abb398205d31208e27968fe9afe1f16747": {
+      "source": "Hazzard 8e",
+      "locator": "p. 738",
+      "firstSix": "At present there is a case",
+      "sha256": "f993a7936ca0d4c6cb2dad7b4f8b9af739b6a462dc5b6f0034cef6153f9861c4"
+    },
+    "study/49s/sentence/60ef9192bd9288172a34@60ef9192bd9288172a346434316b8df521c73f0e860e583fe79b86c89a84b573": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "Studies in runners have shown that",
+      "sha256": "b5787e96fd3f75c0361b0c1ed2c6e22a4fc78fa473e8cfad315b2c8948309fda"
+    },
+    "study/49s/sentence/631706f179108caf4ddb@631706f179108caf4ddbe61a980e4122b4d7a722c4154dfcced404083a270c9b": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/49s/sentence/63b62a64d88d00eec0f6@63b62a64d88d00eec0f64a14212b921105379b5df9838718444a82ce822a56f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Increased muscle mass and strength occur",
+      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd"
+    },
+    "study/49s/sentence/65737f7ddc6551541e31@65737f7ddc6551541e31965beaca1b7ed4ccd54e51910e0b0e37177a3d45b20c": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: INTRODUCTION",
+      "firstSix": "To confirm a malnutrition diagnosis at",
+      "sha256": "169888883f67bb99625e56bfb577599782657d084e816e392b57784a0a10d7af"
+    },
+    "study/49s/sentence/6acd9cccfd16af4428d8@6acd9cccfd16af4428d83f3d61e1b27c3b5d2c56f83f3dc248f62f19b7116626": {
+      "source": "guidelines/PMC10960072-Kirk-2024-GLIS-sarcopenia-conceptual-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "A key finding of the Delphi",
+      "sha256": "5bb93aa2fe1da6c06c54896f1c82cd811c00ba7bbfb02d0b63359253723609a7"
+    },
+    "study/49s/sentence/6c4117393f83b4d977f2@6c4117393f83b4d977f26547f431f2fabcef37670fc843b18c92b0fdec2dd67f": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: INTRODUCTION",
+      "firstSix": "The three phenotypic criteria are nonvolitional",
+      "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
+    },
+    "study/49s/sentence/72115c61e0a241370c9b@72115c61e0a241370c9bde5ac01d93190523e80daa3d757c13bd1373c6c16c55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "When the required levels of protein",
+      "sha256": "d0ac884a68a1df5b038d3e0a8a766bf72804964fda558f7981c8c6f2a607e36d"
+    },
+    "study/49s/sentence/72e55af031ed14329d28@72e55af031ed14329d285c80aa0b433ebab5e6c2596fbfe0b893ebe11bdb9746": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Categories of sarcopenia and sarcopenia-like conditions",
+      "firstSix": "Sarcopenia is considered primary or age-related",
+      "sha256": "677f0606fdd1668c0ecc126184d9c4941fe51218885609c75f47d1025b5ac653"
+    },
+    "study/49s/sentence/73df00fb67a0aee005b2@73df00fb67a0aee005b26f822ce8e5c9fa5e2586b53730b37f47fc18a4883ace": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/49s/sentence/73e1f89404c225f057f4@73e1f89404c225f057f4edbce0a5b39d10f1bd7c349fc3abe9b483e5d691f1d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Finally the SARC-F questionnaire Strength Assistance",
+      "sha256": "d1465afc73b3a97c516cdbba7f3e8efe3c058ac7cd6d7d2f83772aae59449ffd"
+    },
+    "study/49s/sentence/77bb3d42178ab1cca15f@77bb3d42178ab1cca15f9ef725987890d2fc3915870caf9dbec80823a07f5d9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 733",
+      "firstSix": "Sarcopenia is also associated with a",
+      "sha256": "47e429a8b0966d025c067fa3db5b66041e5755e51ad53f1cd8c86a4456cca10c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 733",
+          "firstSix": "The risk of falls and fractures",
+          "sha256": "b80fe5227fcc1164f7e5f5dfd9a90813a017a1627fbf48ee38fba1186c7c0d91"
+        }
+      ]
+    },
+    "study/49s/sentence/79c27125bace12a4343e@79c27125bace12a4343e2db5f9baee6b2d4a26bda1974ecd0858a1e34d80f4a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "Screening At this time screening for",
+      "sha256": "76b40b36edf3315464ffe39e3bbac415a50adc493ad86d2f099d03324f1e3600"
+    },
+    "study/49s/sentence/7bd929adcc4e8c78d986@7bd929adcc4e8c78d98689738e7e432eb78f471d13215c8375dfcc3a57929f0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "Underlying Causes Once sarcopenia has been",
+      "sha256": "ea076eaece30115ad89842a0cb46cc7fc968762d590f862fd0a5fc26511497fe"
+    },
+    "study/49s/sentence/7c4beae7c51d736bc8e6@7c4beae7c51d736bc8e6e8221c7a546cd9446f2fe6149028e6601cfe8424dac0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 738",
+      "firstSix": "At present there is a case",
+      "sha256": "f993a7936ca0d4c6cb2dad7b4f8b9af739b6a462dc5b6f0034cef6153f9861c4"
+    },
+    "study/49s/sentence/814b60480c1b59a4ad00@814b60480c1b59a4ad0031550c7d02aef4f98c6e70b50b042ab3b3df958a48d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "As mentioned above cellular changes include",
+      "sha256": "2715f974b81f0067795412e8118ddb11310dde46b6178fbc77736e718990188b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 734",
+          "firstSix": "Extracellular fat increases with aging as",
+          "sha256": "0a94d87a30f51798d044f2a723b330f594d194aacae18819cecb97aefeaff2c8"
+        }
+      ]
+    },
+    "study/49s/sentence/822820a71430c6ff139a@822820a71430c6ff139a6e0817a518bd2316fdf373f9b809ae0207693920528f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most widely used methods to",
+      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 734",
+          "firstSix": "The recommended first parameter to be",
+          "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee"
+        }
+      ]
+    },
+    "study/49s/sentence/840c80f734992fbc4357@840c80f734992fbc43578a5d1df0cdf0378012a5c7845e7f213a6af433777a1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The first has the widest evidence",
+      "sha256": "01698dd88bd9adb446ee565ce315d73e3e4984eaf70a71e64544a995593fbed0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 735",
+          "firstSix": "It has the advantage that bone",
+          "sha256": "63355f84f50a7d27e0fd2b49498daf6e417443588a023c8dc1933435396faeb9"
+        }
+      ]
+    },
+    "study/49s/sentence/849e9fe4541f4f85eeb8@849e9fe4541f4f85eeb8184524c5fc29edc48882e0500a8e096405ffb2535fb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 732",
+      "firstSix": "The prevalence of sarcopenia using definitions",
+      "sha256": "ca82a8d786b8ec8dcf66cce5b7fa2c2d25f7c8da415c2b194e91f606c238d5ea"
+    },
+    "study/49s/sentence/88e5652f6649634e0b14@88e5652f6649634e0b148f17c51e156b26100bb7a2a88ed5842adae2288b1d4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "However the differential diagnosis is wide",
+      "sha256": "f6dbc35919d89c8e5749215d801ad2765be5a47d0e5deb93f419cd433e8801e5",
+      "also": [
+        {
+          "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+          "locator": "section: Practical algorithm: sarcopenia case-finding, diagnosis and severity",
+          "firstSix": "The steps of the pathway are",
+          "sha256": "26c8b6a19eb09cbbfbd24596a96f970337e090dbe4e1e4ab5c422fa739aca50e"
+        }
+      ]
+    },
+    "study/49s/sentence/8b411a587d4188834868@8b411a587d4188834868382f4c480537564a0fd4ea055db69e1e668536324079": {
+      "source": "Hazzard 8e",
+      "locator": "p. 733",
+      "firstSix": "Many studies have confirmed that mortality",
+      "sha256": "fd53c1a2f0899bb917e638f2c57af5aa6c0fe7c8e7450f719d939977f785b077"
+    },
+    "study/49s/sentence/8b67a6f7c1a6b9fb7a58@8b67a6f7c1a6b9fb7a588bde660265ec4e9712c6ab1573dfd77118730118423f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 729",
+      "firstSix": "Adults tend to lose muscle mass",
+      "sha256": "696dc845e4109729adef0a706c29c7652ae13450b7f4c836c4b1fba20b9c4288"
+    },
+    "study/49s/sentence/8cf1d889721e964cbc3f@8cf1d889721e964cbc3fd6aefbdf61cda442536d80504cedbdd2fd1c8d188c1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "Most older patients will have more",
+      "sha256": "52fd3a30125b8fb7214d5cea6b33c6a56bf90093379339f625039f974e0a9789"
+    },
+    "study/49s/sentence/8d040986d552ecd5b2b1@8d040986d552ecd5b2b107eac541477aeba492513c488ca87f766c59fda5627b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "RDA healthy nonpregnant adults 0.8 g/kg",
+      "sha256": "722bdd2672253a3db62afe57283df5bedc3a13d45d2814bedfad2805c25fab8f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Protein intake is key to muscle",
+          "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
+        }
+      ]
+    },
+    "study/49s/sentence/92594657fb860038e241@92594657fb860038e2412033899e472792e2d94cc026204c99bc80e6f836af1d": {
+      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
+      "locator": "section: AIMS AND METHODS",
+      "firstSix": "Diagnostic procedures should initially include assessment",
+      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
+    },
+    "study/49s/sentence/964c0299326ecad1dff5@964c0299326ecad1dff5807ce0d586753432bfac5c1e9e3b8a9d685b4b6b46be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "TABLE 49-5 FREQUENT UNDERLYING CAUSES OF",
+      "sha256": "4b21c4fd6f80d8465b8eafb161a88fc0c496be854c387bb6586c132f49ce7537"
+    },
+    "study/49s/sentence/978fad1069f51f367269@978fad1069f51f367269c6106bd96c0fa049649f2ca80da2f277628ea8ddca0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "A screening instrument the SARC-F questionnaire",
+      "sha256": "d374268c4e1957781b5320ad8700d92c511e8fb6a3e52ccb3212c10092c4d0db"
+    },
+    "study/49s/sentence/97af6a5dbef3114d21b1@97af6a5dbef3114d21b1ca0bd426777591055569c4348b6d2f169e70af3ed447": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When no evident cause of a",
+      "sha256": "7b2ed72529c84f1c09798e813e68a788302cb4b253cfe59dabd92879eb15f29c"
+    },
+    "study/49s/sentence/97fc783838276296a0e7@97fc783838276296a0e717c3f84f10bdbcb31240e5851c32f0c52592bde87c11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "Low grip strength is highly predictive",
+      "sha256": "6ae78f634bac5b6256da2a44b6713df84ee75ff952ad9392211393fe349c9d67"
+    },
+    "study/49s/sentence/98c7e50dfd71616dbeef@98c7e50dfd71616dbeef07322b4ac754200a58ed1a9cd5d647329c65781c7738": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "ירידה ב HAND GRIP ירידה ב",
+      "sha256": "ab41686190a8c37e0c15a1409cf72ad084bc7f3077937912c531e867785afae8"
+    },
+    "study/49s/sentence/994f668ed758d7473ca7@994f668ed758d7473ca7937708969a1221fee6e391be8bffbbdec6bec440a238": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "Also the diagnosis of sarcopenia may",
+      "sha256": "724f73a0dfa50d76a570540a089051bb2364eb64bfbf3744e8422b0aafce728e"
+    },
+    "study/49s/sentence/9b826c6bded7baaeafc8@9b826c6bded7baaeafc87ece67f7cdb44301b04c1e78c3d3de2cb99db81a68ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Substantial meaningful change is 1.0 point",
+      "sha256": "cce0ee2eb9f394da3ec4c4b282b60a9edb89a078dab1414c09ab2fe4c77a3499"
+    },
+    "study/49s/sentence/9bfab7ca7c58c2bc2320@9bfab7ca7c58c2bc232050dfdbd93b953d34db458cc32bd5e8b4f7dc061ef1e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 732",
+      "firstSix": "However when muscle function is also",
+      "sha256": "0ec669c7507effbf7b6e1f4f35fa5b2cf4f85e9eb826ee86cea8642117254fd6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 733",
+          "firstSix": "However the prevalence may be higher",
+          "sha256": "8c5b21472544f8e8c7571945e1886700bdc2a1c02e1435f4ce036c635220d827"
+        }
+      ]
+    },
+    "study/49s/sentence/9d3c17f38a4aa3ccff1f@9d3c17f38a4aa3ccff1fc48388408e839669d494c38df57fbc4d1e4da170deba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "Aging modifies the balance between muscle",
+      "sha256": "05bc95e1ea77934cb5fb3162de476301bdb3e3a03ea00105b41598f07b8d1520",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 734",
+          "firstSix": "Mitochondrial integrity in myocytes is altered",
+          "sha256": "1c8e8cc87ce08d9c89fd6ce009499d275f12ed70e15e2562c221a76d20a4c347"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 734",
+          "firstSix": "Other intracellular signaling pathways including insulin-like",
+          "sha256": "32f95716eb90606c0f709ca6eb36af7c57291f85e8126eab22dea81e962b45ba"
+        }
+      ]
+    },
+    "study/49s/sentence/a04e7e682f6a283fb834@a04e7e682f6a283fb83474bdf6f41591f40f93c86ffbac2fefc7c3ae90f54a3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "As such images are obtained routinely",
+      "sha256": "bce1288b6f592181d30bf9b3f3a21b532e153a15dbe9f0385239f03b1a4ab158",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 735",
+          "firstSix": "CT and MRI can also estimate",
+          "sha256": "a5f6b1114c22ff0809fa00388722b75ddf3588122312031872d143bd952e04c2"
+        }
+      ]
+    },
+    "study/49s/sentence/a61580c6fa49ae085ae8@a61580c6fa49ae085ae8dba11cc2a75ef4d9db1080b0ce7a902d6838e78048e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
+    },
+    "study/49s/sentence/a86ad80e6eeaf0663e8c@a86ad80e6eeaf0663e8ce0586cbeeb0f33e0628609e4ef432548482da8296e8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+    },
+    "study/49s/sentence/a9d2162b35ac44f2b084@a9d2162b35ac44f2b0843a03e7c428cbe7f2c93fa2699f8acfa98de3f77c934f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most commonly used test in",
+      "sha256": "181e4ad5add9168940a98018389915eb966f5290bbcea312e004f62a7435a4f7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 735",
+          "firstSix": "Gait speed has been shown to",
+          "sha256": "3172761568ef774ce615e2e0f7ba7287a30382a2e7787ce900ff400de2217342"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 735",
+          "firstSix": "Nevertheless gait speed is probably a",
+          "sha256": "feafd99f3e9edda9a752bf5cf5a9449746fa23e7563fcb6265630e65577df9c4"
+        }
+      ]
+    },
+    "study/49s/sentence/aae806a253442dc9d1de@aae806a253442dc9d1de16a1f34ab8409024e564a2581c4deab4d6ecf51ca606": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 735",
+          "firstSix": "The Short Physical Performance Battery SPPB",
+          "sha256": "f3d0e16a91d01d4f6466f1c645e0d8ae9ff42ea8470e41a8aaa2415cad64590d"
+        }
+      ]
+    },
+    "study/49s/sentence/ad16accc96bfe386758f@ad16accc96bfe386758fc8d20f3c07b1c6303b925d0c4f41c2515b3fed9f3af2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "A score of 4 or greater",
+      "sha256": "956318d9e39ff7887922a0e58c00fb566ac45d64d37192078aa05f8f34daee91",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 771",
+          "firstSix": "The last criterion is none 0",
+          "sha256": "30e1ac3aa53e857a4c92b53b6e5fa18345aa131d319cfb0de4bc79e1b62c880d"
+        }
+      ]
+    },
+    "study/49s/sentence/adabac1c96edc2f97790@adabac1c96edc2f97790ed404e4e2ce42137a0115c2c798b4d1f33c27ee3944f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "TABLE 49-1 CHARACTERISTICS OF MUSCLE FIBERS",
+      "sha256": "1b3164b8d9cf7631f14a1f8fe7558fb8928ac976df5bcca57d56066c1bc6afb5"
+    },
+    "study/49s/sentence/aee0de5e54b335ff7e5f@aee0de5e54b335ff7e5f9ad893231f225f264e2cf59550a1cc426152c7c87d47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "Osteoporosis and sarcopenia frequently coexist and",
+      "sha256": "e07da78ce456b53b792db7ae604bc0d9489cbefeb08a415a5ef1a4ebd33f74c9"
+    },
+    "study/49s/sentence/aef9e6f918508749e2af@aef9e6f918508749e2af918151785248ca6a3722a029142a3dbbc2659da670cd": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: INTRODUCTION",
+      "firstSix": "The three phenotypic criteria are nonvolitional",
+      "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
+    },
+    "study/49s/sentence/b050fe1f14b7dde65bf5@b050fe1f14b7dde65bf5437f4f4749bcdeeb2599d70d632d485073ea8a307e41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "By age 70 the number of",
+      "sha256": "96b18ae5abf3d64d840d57d9cef96878aaadad7a8966fb5ec4ce44737666df1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 730",
+          "firstSix": "Continued loss with age after age",
+          "sha256": "95995daad84698f6b2933a8af5c19e376591882bfd78b8dadf5c4d25b07fb338"
+        }
+      ]
+    },
+    "study/49s/sentence/b270291dec018f7f9c61@b270291dec018f7f9c617f05536287b4467e5b5242d39c63443d275cac1971d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "TABLE 49-5 FREQUENT UNDERLYING CAUSES OF",
+      "sha256": "4b21c4fd6f80d8465b8eafb161a88fc0c496be854c387bb6586c132f49ce7537"
+    },
+    "study/49s/sentence/b3dcac74a7834c7665ed@b3dcac74a7834c7665ed05105347d592eab0a223275fc53654ae9affa7f557cf": {
+      "source": "guidelines/PMC10960072-Kirk-2024-GLIS-sarcopenia-conceptual-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Discussion",
+      "firstSix": "This conceptual definition of sarcopenia will",
+      "sha256": "f3e007c6e7d7e5fb256722a66ce961f43491450f1722b931eaf7c6b929f28301",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 734",
+          "firstSix": "DIAGNOSIS OF SARCOPENIA IN CLINICAL PRACTICE",
+          "sha256": "344ef90bb9908128a6201d3d9b649e13046d5452c60543d271cfa5343b6e6f15"
+        }
+      ]
+    },
+    "study/49s/sentence/b5a5aca28c0dd5616c29@b5a5aca28c0dd5616c296f6de1d4829bcd8edfe6a93f21a371a1ea025a92d0f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Resistance exercise uses weights or elastic",
+      "sha256": "d289b10c990d0e3a095ac2fb9e32847dddfe215bc5a6385e360d89b89aff8468",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "To treat sarcopenia both lower and",
+          "sha256": "5e54b9d59c3616595d6f705bcfc92573e981b1fb67ca76ecd8dff8deeb5f0f28"
+        }
+      ]
+    },
+    "study/49s/sentence/bb00b48d4f135dc6e534@bb00b48d4f135dc6e5341f49287307b9eeefabe390f137f1a2ffb9059ce3d020": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most widely used methods to",
+      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1"
+    },
+    "study/49s/sentence/bb7ea0d7b35576fb6edc@bb7ea0d7b35576fb6edc91324d517b74459f40e809489564191411e616f1b5ac": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Finding sarcopenia cases",
+      "firstSix": "SARC-F has a low-to-moderate sensitivity and",
+      "sha256": "c0fcef6aaf1e3f1688cafa832ea06afa71deaf1903f4ec6ebe5247bef0f283f7",
+      "also": [
+        {
+          "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+          "locator": "section: Finding sarcopenia cases",
+          "firstSix": "As such SARC-F will mostly detect",
+          "sha256": "ca400851dfc6fb1c2e9908943eedbcae8edcedfa0f15cab8e77e6e9aec75b91a"
+        }
+      ]
+    },
+    "study/49s/sentence/bc04f0fb90cbd84473ee@bc04f0fb90cbd84473eea8d1a9d76871f0a3f7df60766e408a6e5be3040a5442": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "The minimum expected time to obtain",
+      "sha256": "5498c0127cfc83457cf04711f42b4fd598b022dbf2432b8bbc3e3bf88cf630e8"
+    },
+    "study/49s/sentence/bc1a7871a27dfc6e5115@bc1a7871a27dfc6e511530fdb148af91f42e3234626c4b116e0b9fe10e2d0a1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Most older persons do not reach",
+      "sha256": "b2dd7e0e381b6df08ccb63d32a910549641e43cff52153bbd302033dc9a52887"
+    },
+    "study/49s/sentence/c81d0642a2ce4a2634c9@c81d0642a2ce4a2634c95c88695a3b7a851c210f26ff2b28c02bded63ef27100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "It may be considered skeletal muscle",
+      "sha256": "481070bf86466f1750ccad0b18651eec32d8d2b38b2f0228632235e489837991"
+    },
+    "study/49s/sentence/ce9e7d6dc42cf8d51a45@ce9e7d6dc42cf8d51a4526f69adcd71a04d7d1392685de77147e7ec71539a4b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "TABLE 49-5 FREQUENT UNDERLYING CAUSES OF",
+      "sha256": "4b21c4fd6f80d8465b8eafb161a88fc0c496be854c387bb6586c132f49ce7537"
+    },
+    "study/49s/sentence/d1836fb586f846ec71c9@d1836fb586f846ec71c9f8db744c9b1f9b289c1586b5cd08567e974899441b0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Since physical exercise increases energy needs",
+      "sha256": "221c14b5bc2b5fa54c24bb7a8c7ac32df0b344194086d1d4e41617d123cafd84"
+    },
+    "study/49s/sentence/d4103f3b9526aedebbb0@d4103f3b9526aedebbb094c46190bca26c345b16ca851ae5ac399f789bc019e4": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "טיפ ול פיזיותרפי יכול להעלות את",
+      "sha256": "6ca5a16cfd31c379d2086cb07cdf9fe5c0c70b07e6b0cbee4b9bb4fba82cd2c5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Physical Exercise There is compelling evidence",
+          "sha256": "c37778fa7741d39347ea641006b6fe4359896bb2de87853018851474920b9486"
+        }
+      ]
+    },
+    "study/49s/sentence/d4518fb0ab8f34f171ca@d4518fb0ab8f34f171cad9fc8314d2e1ed6dc59d177c69bccbf69dccefd16b1e": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מבחןShort Physical Performance Battery SPPB מיועד",
+      "sha256": "bd01deee5a3a788a8a3815b9eb98bc3780516a50bdb2944de183d6e7add8635a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 735",
+          "firstSix": "The Short Physical Performance Battery SPPB",
+          "sha256": "f3d0e16a91d01d4f6466f1c645e0d8ae9ff42ea8470e41a8aaa2415cad64590d"
+        }
+      ]
+    },
+    "study/49s/sentence/de5f728ff92ee3c093ec@de5f728ff92ee3c093ec1e636a54c4ba961b5aa6c0262f59d8c1804923eeab28": {
+      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
+      "locator": "section: Recommendation 1: Screening",
+      "firstSix": "Older adults aged 65 years and",
+      "sha256": "4a16d41b7131741d63ca38ab088bb944cf5aaeafcd3c25379ace4d7bb86b3d82"
+    },
+    "study/49s/sentence/debc339ed6f351b608ee@debc339ed6f351b608eea24bdca09e0c32c0ab9f8ba22af9f0ab7a0315105792": {
+      "source": "Hazzard 8e",
+      "locator": "p. 729",
+      "firstSix": "It is essential to note that",
+      "sha256": "3fea2a46f0f0457f0fab71459f9d7f0293bbd6f298ca31fc59bfd2b9ed835362"
+    },
+    "study/49s/sentence/df70090a0700b7f28584@df70090a0700b7f285845359ef974dedeedea47aae65a470d919fc9d5794e9f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 733",
+      "firstSix": "A slight deficit in protein intake",
+      "sha256": "bb675017a5cb1be9d9f8aaddd974a8efed87742d4b81a8506083c7ae2aa47106",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 733",
+          "firstSix": "Chronic diseases may also be a",
+          "sha256": "089b813bea13d42eb334f0ef52b430b52543a3ecc03985363ac298f4a2d78c36"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 733",
+          "firstSix": "Diabetes mellitus is also an established",
+          "sha256": "9720e0a2422be202c05c0db3edb6801fc37a49002be2b95686f26b4debad830e"
+        }
+      ]
+    },
+    "study/49s/sentence/dfc8971b0776ee5aa6f3@dfc8971b0776ee5aa6f369380a1cd17305e74ad1a07f0c688311e143dd042734": {
+      "source": "Hazzard 8e",
+      "locator": "p. 738",
+      "firstSix": "Improvements gait speed over 0.1 m/s",
+      "sha256": "a6964049bc636e536f392cdc8ebe1cf8ed07513d84627494c0d5a48dfa76affe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 744",
+          "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+          "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+        }
+      ]
+    },
+    "study/49s/sentence/e73703a345ed9ec741dd@e73703a345ed9ec741ddab120320c259361db5ed5b1f9aefc8775bf475231fce": {
+      "source": "Harrison 22e",
+      "locator": "p. 3117",
+      "firstSix": "In systematic reviews of randomized controlled",
+      "sha256": "91fb92691a8171360a36265d827aab141e8681e4b8ac0ef37881feaf5fbfed31"
+    },
+    "study/49s/sentence/eab262fda5c796dc0195@eab262fda5c796dc01953757ed256301124c03637f8685908b593b331b894a78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "This instrument can be used in",
+      "sha256": "3c2e1b2839c36ffefb361cc1c807423350cfd301d0065030a3da52a51800ed71"
+    },
+    "study/49s/sentence/ead3e705a066904c3dfc@ead3e705a066904c3dfca5374f15cc1a090c33abef9809a96823dc0fd97cdf61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "The consequence is that older persons",
+      "sha256": "21a63ddcc062c7b8e0ad41ff52e14909f988af15691ddc52542beaf06cd6ca24"
+    },
+    "study/49s/sentence/ef4d36fbc6d3b3edbabc@ef4d36fbc6d3b3edbabce9b1b69567a30efa6630af1609e65f12c5cbb1900007": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 735",
+          "firstSix": "Low grip strength is highly predictive",
+          "sha256": "6ae78f634bac5b6256da2a44b6713df84ee75ff952ad9392211393fe349c9d67"
+        }
+      ]
+    },
+    "study/49s/sentence/f4192624dcb0c137fc4d@f4192624dcb0c137fc4dba3eba4d5ec7214c31a754af7423edad5bc776b25a6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 729",
+      "firstSix": "At age 70 an adult will",
+      "sha256": "0186be90a374fa98cb0f55d03a489535731f93a6e8e26eefcc1b138746c2e7b2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 729",
+          "firstSix": "The rate of muscle mass loss",
+          "sha256": "9954c5401083bc8b3bac5646f61e0ad91e44dbc6cfdc2025cbe8874bf069fd9f"
+        }
+      ]
+    },
+    "study/49s/sentence/f52fb47ed3701408ad72@f52fb47ed3701408ad722592349268e1f16e16d96ef652bb0efca974040b99b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 730",
+      "firstSix": "An adaptive response to motor neuron",
+      "sha256": "2243f38cd3961b49e847c3ec9dc6d0f434fddd94edda8719a6c0663d24f8399f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 730",
+          "firstSix": "This process preferentially involves fast fibers",
+          "sha256": "80e770ba369408d105867781d592a55400a2459cc24a7a0c95f354c3a9a67bd2"
+        }
+      ]
+    },
+    "study/49s/sentence/f614d3b5978d028eb5b7@f614d3b5978d028eb5b7c55626ed3f2ada646883b55ea775320f842b901a16db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "A screening instrument the SARC-F questionnaire",
+      "sha256": "d374268c4e1957781b5320ad8700d92c511e8fb6a3e52ccb3212c10092c4d0db"
+    },
+    "study/49s/sentence/f9e620cf7f29d88d69b8@f9e620cf7f29d88d69b86c612dc059e140889430f74306b33721d760efcbf723": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "1 1.2 גרם/ק ג ג",
+          "sha256": "1fc44df433118f5aef723bd646434cb7a9c9548ccf74301e5511bfdf6b7e8318"
+        }
+      ]
+    },
+    "study/49s/sentence/fb6bc29c39966174b7c6@fb6bc29c39966174b7c6399e56686ab6a39d0168db83fa37788df316413bbdc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Ideally exercises should be started under",
+      "sha256": "860a394228b7cd248fde3f0905460cd323ae78dabce855bd69cf8dcb97f861c4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Gradually the patient will be able",
+          "sha256": "7a535e260efb12d185ccca5a8549bf0fe5fb1564bdd96bcee0fac20139048be4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Compliance is key to obtain results",
+          "sha256": "afa8c135ee0178fddae08765c66e515e68eac754f585ce4ded5dec841dec0600"
+        }
+      ]
+    },
+    "study/49s/sentence/fcd2ade80aa83ed30881@fcd2ade80aa83ed3088154b6ab391d01e02a68639aea6a0f35266d7a42c8949b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "TABLE 49-5 FREQUENT UNDERLYING CAUSES OF",
+      "sha256": "4b21c4fd6f80d8465b8eafb161a88fc0c496be854c387bb6586c132f49ce7537"
+    },
+    "study/49s/sentence/fdafe26c854ca92b2f21@fdafe26c854ca92b2f21e2981081c753cbac29b65649145b30c0b7c9049046e3": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "טיפ ול פיזיותרפי יכול להעלות את",
+      "sha256": "6ca5a16cfd31c379d2086cb07cdf9fe5c0c70b07e6b0cbee4b9bb4fba82cd2c5",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "בן93 סובל מדמנציה מתגורר בביתו עם",
+          "sha256": "a09e9c3a9c890a236065be227a41f718f032cb50a29f98abf986bb2689b1f4d8"
+        }
+      ]
     }
   },
   "corrections": {
@@ -495947,8 +496905,8 @@
       "change": "7148b5e88ac70ad88a23e95808f17159feaa2b4fd967d7d4473d901ccb456b27"
     },
     "study/49s": {
-      "issue": "Audit-B-metric",
-      "change": "b516272afbdfb37e922dc004144eb06ebd61d88c4edd98ce589e4bb0be7c8b0f"
+      "issue": "summary-2612/49s",
+      "change": "e2afce383977a287599ee2ca21eeb2ce3240edca938b4716a8f1e644aa4cf241"
     },
     "study/4s": {
       "issue": "lost-facts-2612/4s",
