@@ -123055,30 +123055,6 @@
       "sha256": "024ee33084ddfed2fc47aba62bff6aec527352ace428db19a5a2dff63ed7fabf",
       "source": "Harrison 22e"
     },
-    "study/H80s/sentence/6c3e2e2718ce9e283768@6c3e2e2718ce9e283768385d06b51557049791226625673019fc5858a2d61d9d": {
-      "firstSix": "Among patients with hyperleukocytosis 100 000/uL",
-      "locator": "p. 828",
-      "sha256": "024ee33084ddfed2fc47aba62bff6aec527352ace428db19a5a2dff63ed7fabf",
-      "source": "Harrison 22e"
-    },
-    "study/H80s/sentence/b3d831be4d85bb010337@b3d831be4d85bb010337f739a18e7263bc47427ae227d8eb6ede62477e57e98a": {
-      "firstSix": "Safe delivery of SBRT requires a",
-      "locator": "p. 590",
-      "sha256": "d1eb1647da75917d07e7580db6c07978d8d454a2633a4831046d7c836c99faa9",
-      "source": "Harrison 22e"
-    },
-    "study/H80s/sentence/bde45d1d9d5eb731ab86@bde45d1d9d5eb731ab861ea39da000c40332099d99ef03348809fe36eb5f489b": {
-      "firstSix": "The frequency of hyperleukocytosis is 5-13",
-      "locator": "p. 591",
-      "sha256": "35400ade0d95430c56d89153d38d72ba82f3224ec159f2eede097b2afb7cf7df",
-      "source": "Harrison 22e"
-    },
-    "study/H80s/sentence/fef6be677bdc07d291f7@fef6be677bdc07d291f7e7a108b5a2298f0c29ef9f557b218651280cbb057f75": {
-      "firstSix": "Separation surgery is the circumferential excision",
-      "locator": "p. 590",
-      "sha256": "73f3b50923a662addf9c993f9bcfafedb1573b98ac368badbb45362c6af1537c",
-      "source": "Harrison 22e"
-    },
     "study/articles/row/1d6997d5677620604ce4@3db675f20848284051aee532e4f94d4970b17c4eddd611bbf0e5e07aaff732f5": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
       "locator": "PDF p. 4",
@@ -131881,12 +131857,6 @@
       "firstSix": "Leukemia cutis may manifest as a",
       "sha256": "6422ce9ad064e0220cf95ed16b4945e27e7f438bc869eb68978c66d2e1e5c665"
     },
-    "study/H80s/sentence/d768d54f4e67003282d5@d768d54f4e67003282d50c8a557a7773c50d760545019377d3434a4cdb6ddcfe": {
-      "source": "Harrison 22e",
-      "locator": "p. 593",
-      "firstSix": "Hyperphosphatemia which can be caused by",
-      "sha256": "6dd605661be7da80eb00c0bd3c43af8670323459ed1a392ce4829600a1c8a81c"
-    },
     "study/H80s/sentence/309e61f96015f8c76c24@309e61f96015f8c76c24f166fad8dc1a22c15d5d8c6eeb084901c79ac30026e8": {
       "source": "Harrison 22e",
       "locator": "p. 594",
@@ -131899,47 +131869,11 @@
       "firstSix": "Samples must be cooled immediately to",
       "sha256": "4785b83fb7a2b644c5a6c2c0315ba3975b6b6ceba9ff5c2bf3a8767b0a8c66c8"
     },
-    "study/H80s/sentence/43a68d1b22bdfc84bc6a@43a68d1b22bdfc84bc6a662d42101239658df3d0b5ce3f470fcf0a7d0be9e343": {
-      "source": "Harrison 22e",
-      "locator": "p. 597",
-      "firstSix": "Both cyclophosphamide and ifosfamide are metabolized",
-      "sha256": "f8adf5b96f32436dbcfc1123e26786f27a841dcd03c030ce912699dff1d58690"
-    },
-    "study/H80s/sentence/5eb091a5fdfce0c1ee2e@5eb091a5fdfce0c1ee2e36d7188837839ac83e9c6fd76c7d3a078bf0063d3932": {
-      "source": "Harrison 22e",
-      "locator": "p. 597",
-      "firstSix": "Maintaining a high rate of urine",
-      "sha256": "a7040383ebe640d63b278210a30624f9c34d548b440c29d17be429d1db1aa94d"
-    },
     "study/H80s/sentence/f20cae817e1609c9e10b@f20cae817e1609c9e10bdccb7bbd5e36b39a65bc019f92f0ca0611226f38721a": {
       "source": "Harrison 22e",
       "locator": "p. 597",
       "firstSix": "In addition 2-mer captoethanesulfonate mesna detoxifies",
       "sha256": "c0b5f723df22bc501849d65bcaedfb064f835dad028bc9dd80f4340ae818f6f8"
-    },
-    "study/H80s/sentence/f52d3b4278de9931958a@f52d3b4278de9931958a7bf473a560ef8cf0716dd617e2400a701cf13073f3a9": {
-      "source": "Harrison 22e",
-      "locator": "p. 597",
-      "firstSix": "Mesna usually is given three times",
-      "sha256": "9310fc3204e97b9bdeb622f2f6d5ebfdb77e34f1023e5cae6ad7ad0a89396ded"
-    },
-    "study/H80s/sentence/141c2a48069cff79fb58@141c2a48069cff79fb5895b85a5cd40336c5c9bf8d9954f067bd326a24d0971c": {
-      "source": "Harrison 22e",
-      "locator": "p. 597",
-      "firstSix": "If conservative management is not effective",
-      "sha256": "3b00d78c3a6b5887b0592bf03055358b05982352c029aeed1bbd73a1e5e08722"
-    },
-    "study/H80s/sentence/5469efe03a27aad06211@5469efe03a27aad06211fb4531e32f72dde4303a2460bcea1b3b9d3621c6d49f": {
-      "source": "Harrison 22e",
-      "locator": "p. 597",
-      "firstSix": "N-Acet ylcysteine may also be an",
-      "sha256": "851b42f8614d439a48c0171954cf5323b5778f8230ad9127158fac228f1d2351"
-    },
-    "study/H80s/sentence/04997c2611543462d3ea@04997c2611543462d3eaf3d63eb07e5eab0948e9b1255f1c95a03460b6aecea1": {
-      "source": "Harrison 22e",
-      "locator": "p. 597",
-      "firstSix": "Prostaglandin carboprost can inhibit the process",
-      "sha256": "bd7a1a818253027b1c7d40da07fc66db8678c5c8f5a49b825d1087a853c3b724"
     },
     "study/H317s/sentence/63f2a4f63340645a8be2@63f2a4f63340645a8be261b047ceb404af1ef7e8c3441a5d03fe41dd58160ded": {
       "source": "Harrison 22e",
@@ -428307,6 +428241,2288 @@
       "locator": "p. 1048",
       "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
       "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "study/H80s/sentence/1b98ee3eb7cb58b17e01@1b98ee3eb7cb58b17e011c18e20ae46e6ff4567bae2437c45d6c132bede911fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "STRUCTURAL-OBSTRUCTIVE ONCOLOGIC EMERGENCIES SUPERIOR VENA CAVA",
+      "sha256": "41feeaf856f794fb6105c2e3ca9a79882108f24776f51ecaee385cfe64e70074"
+    },
+    "study/H80s/sentence/621c679e42b472adad11@621c679e42b472adad1195a651d8b67eed07891ea11f8d716ee879e68595096b": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "STRUCTURAL-OBSTRUCTIVE ONCOLOGIC EMERGENCIES SUPERIOR VENA CAVA",
+      "sha256": "41feeaf856f794fb6105c2e3ca9a79882108f24776f51ecaee385cfe64e70074"
+    },
+    "study/H80s/sentence/13408836b2385d9f8a3a@13408836b2385d9f8a3a6dc289622e1738b86e884fe1d49842410c269ecb843a": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Acute pericardial tamponade with life-threatening hemodynamic",
+      "sha256": "f94bae47992e1f19002fe849c5fda5657161f2b1a874dbb0e0f048f5cb1b6092",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 589",
+          "firstSix": "Multiple epidural metastases are noted in",
+          "sha256": "afd92b32fe68e5a7639015451b83fe82a30a4f2ed0d9fead0be4f5c8e264739a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Spinal cord compression SCC occurs in",
+          "sha256": "8b86a484713893166362d8c9c0be81a4945eafa705d18749e103c6ebd0fd7ac5"
+        }
+      ]
+    },
+    "study/H80s/sentence/8df1339272414020dda2@8df1339272414020dda21a3af7c712a4181779fb0bee0558f33ebf5526ff7e1f": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "The origin is not malignancy in",
+      "sha256": "50459a70c4ab5594a5858ae1e1ea1f585e7464907103060d9750e4aaca58383e"
+    },
+    "study/H80s/sentence/64fbf0b88b1f5fe46d4e@64fbf0b88b1f5fe46d4ede680ca242aeec18bca18f9b5a0c820cf6f98e75496f": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "With the expanding use of intravascular",
+      "sha256": "cb812fcb6040813b38f907c0147bf121a6175cf683591002eed2e9f97e5e811a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 589",
+          "firstSix": "Vertebral collapse is not a reliable",
+          "sha256": "a6e1094c9a99ddbe0290a8e0d156ed4f3dec0157b183971305e3ef945fd9f5e2"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "About 25 30 of patients are",
+          "sha256": "8a603d2aebed98684d5a934c2c38ff8b5bfa906e10f2ebc42a61a5bb5132552c"
+        }
+      ]
+    },
+    "study/H80s/sentence/147f64b7a7043e4db819@147f64b7a7043e4db819b425cd659a7543984120f02e83dc547d20b31d052277": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "The origin is not malignancy in",
+      "sha256": "50459a70c4ab5594a5858ae1e1ea1f585e7464907103060d9750e4aaca58383e"
+    },
+    "study/H80s/sentence/81ae2e83387bc2eba02c@81ae2e83387bc2eba02c8565ddf1575c637ce4b0e43f5adf425b8c767562d165": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "STRUCTURAL-OBSTRUCTIVE ONCOLOGIC EMERGENCIES SUPERIOR VENA CAVA",
+      "sha256": "41feeaf856f794fb6105c2e3ca9a79882108f24776f51ecaee385cfe64e70074"
+    },
+    "study/H80s/sentence/10e58c4e4fbfb72cfb08@10e58c4e4fbfb72cfb080bd2435f0d76f2d66e5b6fec33d1bb8e067133d51d38": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "For those with no history of",
+      "sha256": "d371217bf8103de2e6007bb16f606e4a51c7a7d201944f2e76bd2f9a4ea751c1"
+    },
+    "study/H80s/sentence/8f10fc22a6600a01666f@8f10fc22a6600a01666f2ebc7ba8cb5e3719f7541e8d632ff0b28a7ec3ae1e17": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Lung cancer particularly of small-cell and",
+      "sha256": "3b19845e7df302749dd1eba13bbaad0dadafecb0ed78389fee2591f42f746243"
+    },
+    "study/H80s/sentence/f452b914586e80572462@f452b914586e80572462e2d06655ca65a3b73034560c522187b915597a3326c0": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Metastatic cancers to the mediastinal lymph",
+      "sha256": "e37861f5345a62aac0b3e519ea153be2d8a78121fb45f6f2007a9b232bd131ae"
+    },
+    "study/H80s/sentence/a34d980ff5690ab304f8@a34d980ff5690ab304f8df4eef8ff6bb070fdc18aa9ad3b703d85516692df126": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "With the expanding use of intravascular",
+      "sha256": "cb812fcb6040813b38f907c0147bf121a6175cf683591002eed2e9f97e5e811a"
+    },
+    "study/H80s/sentence/ce39ccabc38f28e09d04@ce39ccabc38f28e09d04abb6fb68956e75c68ccd6ec0287b9e397da535fa38b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "With the expanding use of intravascular",
+      "sha256": "cb812fcb6040813b38f907c0147bf121a6175cf683591002eed2e9f97e5e811a"
+    },
+    "study/H80s/sentence/c4e2cc9c3122d71d83a3@c4e2cc9c3122d71d83a3d3a65cd310200ea9affe4d89aafb9920b9b80d794230": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Other causes include benign tumors aortic",
+      "sha256": "0b557edabe2372ff0a03e8bc9f8a4b0124aaa3229e035ec0c6948a7d84557370"
+    },
+    "study/H80s/sentence/ab794035c26ebd19a6a9@ab794035c26ebd19a6a945e0b33591c34c55d34dfbe550464f9f9c7474fe95ac": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "In young adults malignant lymphoma is",
+      "sha256": "79b594a2b6f2e71973b9e1ffd72eef9a4f71c4510518215a9dbff5ca5ba8f38a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 585",
+          "firstSix": "When SVCS is noted in a",
+          "sha256": "277df332a28d798941c5166a95ea5d9c9800db30118dccd4956967724da06cae"
+        }
+      ]
+    },
+    "study/H80s/sentence/5ec322d14f7721fe4839@5ec322d14f7721fe4839edcf5428b4d472ddfc5ad2977757549a668eaa548047": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Hodgkin's lymphoma involves the mediastinum more",
+      "sha256": "454750c53a8e7f697ac48f98cc69405ae1c256f05dee0656a2cafabbc40fa7ab"
+    },
+    "study/H80s/sentence/db4a6909c460cc77037c@db4a6909c460cc77037c1fe6126d5a654f265bb4127dd3c8c0248b2786e5dc15": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Patients with SVCS usually present with",
+      "sha256": "b058cbdd102540b69e9b932e8fcd8a233626e94e0566c9047e38381196f2e095"
+    },
+    "study/H80s/sentence/b5dc0a0b0074a36d80d0@b5dc0a0b0074a36d80d0dfcd1e30320d71582fca0c8916e7ace7d745f3cd9360": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Patients with SVCS usually present with",
+      "sha256": "b058cbdd102540b69e9b932e8fcd8a233626e94e0566c9047e38381196f2e095"
+    },
+    "study/H80s/sentence/a5db5077092d7eab1b62@a5db5077092d7eab1b62f21a21cd252768a50afee533e7aef4990ee263f607a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "The characteristic physical findings are dilated",
+      "sha256": "65881fa9d57cff3824573a3df335ee3630c85e8f1170e93b2510bbd031e5baf4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 585",
+          "firstSix": "SVC obstruction may lead to bilateral",
+          "sha256": "8393e64c427091939b5f802c7da68b7ed68ac05bf47d2c74d00f7d32f7b73e58"
+        }
+      ]
+    },
+    "study/H80s/sentence/f907730b272520e0c142@f907730b272520e0c1424447f310a3aa5b0104fb6b66a79b6eadce49dc123fe3": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Rarely esophageal varices may develop particularly",
+      "sha256": "7bf273f11c720b7ef86f83fbbdfd03be24a6b645fdce74e3e7292e1824d2f432",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 585",
+          "firstSix": "These are downhill varices based on",
+          "sha256": "6d9daab11bd124647b0752146a0ebf1e907a36c052a1482404538b1b76a61946"
+        }
+      ]
+    },
+    "study/H80s/sentence/7931f71d12b64186dbed@7931f71d12b64186dbed5dbac71c88e873f467c1fb07c3ebd4c3af04ab308eb5": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Bending forward or lying down may",
+      "sha256": "97a4b9c0ac2ceb82e3135914609ea99b8e3919bbbdb708963c411f1dd76a494c"
+    },
+    "study/H80s/sentence/fcc4b00694775e01675a@fcc4b00694775e01675aef8445a804753522f7ebc943abc2d92a1dfe73078347": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "The clinical picture is milder if",
+      "sha256": "32724b20975391cbf25e6c98d10ba441b32a2839d2e0359456bf95819799c015"
+    },
+    "study/H80s/sentence/d50649ef4ed05c0546f8@d50649ef4ed05c0546f8e47178574dcd879876b4b24e66cd872f38f32b1065cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Signs and symptoms of cerebral and/or",
+      "sha256": "093eeb9b1d4072e3739286883efcf838c180f3e24abe1d7f3fc21357be2db578"
+    },
+    "study/H80s/sentence/e6f3556e0c9bd1959b7d@e6f3556e0c9bd1959b7d503ef8b1f407d6e77f55900144f874e21498898f8189": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Seizures are more likely related to",
+      "sha256": "141ba3d31c28b58c4ec3a326cad131bb819412723f611e5db739a62bd5be0931"
+    },
+    "study/H80s/sentence/4109ccec69a64d6a19db@4109ccec69a64d6a19dbd16e5aa90b9a30a9b0d0fb406ebede2af0d5d0060b05": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Computed tomography CT provides the most",
+      "sha256": "5968c6b4e86697bf1930fc9131ae19643eae5b511394f20dcc8a91b1cac9e716",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 586",
+          "firstSix": "The diagnosis of SVCS requires diminished",
+          "sha256": "197657eea3c49a1358f677a7faa15c48fac0c08a4cb33fcb4ce04e91dbd37fee"
+        }
+      ]
+    },
+    "study/H80s/sentence/0eeb79aa1c50defa8587@0eeb79aa1c50defa8587b38790c7b893f9bf01166d0efca0bef3c73162c5f851": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "The focal hepatic hotspot on CT",
+      "sha256": "9d1dd5637aa4e7d04dfbba99c0962247784b02ec5240b1e06bab8999087bcf9f"
+    },
+    "study/H80s/sentence/7760e03b326b5791094f@7760e03b326b5791094f51b0849e64a688c2545dfb94c6d7606b1342d57ece7b": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "The most significant chest radiographic finding",
+      "sha256": "83b7456832ad7b7a6ebf5786091eb57435730b49adcfa096244f5c9b55fca567"
+    },
+    "study/H80s/sentence/b3a73072850e3b8e923b@b3a73072850e3b8e923bae90fd47b240a569a953943eea021b96bdd3729e9f76": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Pleural effusion occurs in only 25",
+      "sha256": "c43aaef0fc2aac0c3bb19eca0a2401d7ac1d751ca5d33d3827b50426e4cb9d15",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 586",
+          "firstSix": "The majority of these effusions are",
+          "sha256": "403c99dfffa6e7e8d7e0540d2fd6ded0d26060bdb548292956c508c8e8b51a48"
+        }
+      ]
+    },
+    "study/H80s/sentence/5d09327151c274b9bb6b@5d09327151c274b9bb6ba00702a3517d31361810d3602633f492ddccccd140e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "However a normal chest radiograph is",
+      "sha256": "3bfd6928d15be3b9ffd96b5420914a89446eaf4673698b1e7171ee444a803f85"
+    },
+    "study/H80s/sentence/944316762822d9e60d3c@944316762822d9e60d3c538e471800588c0e5b48156e90ff8c934e0fe9372b78": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Magnetic resonance imaging MRI is increasingly",
+      "sha256": "7f5f1d5497f17027b11233f685164da507ae88ecc17de8449240bbe76386659e"
+    },
+    "study/H80s/sentence/a90a5b6563ff4659814a@a90a5b6563ff4659814a0aa0f20d082da41a42e5fc3a158376ce5dd7ce829eac": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "TREATMENT Superior Vena Cava Syndrome The",
+      "sha256": "cebe84f50df1652cd33384378a941dd0398be894c4dc25070cbbeb47295b318e"
+    },
+    "study/H80s/sentence/80f8f19dee0c51e2a31a@80f8f19dee0c51e2a31a56cd1346fcb03616631f5b9b92a7b6df3554f3328fd3": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "TREATMENT Superior Vena Cava Syndrome The",
+      "sha256": "cebe84f50df1652cd33384378a941dd0398be894c4dc25070cbbeb47295b318e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 586",
+          "firstSix": "Upper airway obstruction demands emergent therapy",
+          "sha256": "075e25bb84a3bcd32b97764deee867ec557e94461526a49a055eafc431aff0e2"
+        }
+      ]
+    },
+    "study/H80s/sentence/a10abecf714d52d06874@a10abecf714d52d068745b914d449f040fde3d9e860f115b8f79b9b23af7fa23": {
+      "source": "Harrison 22e",
+      "locator": "p. 585",
+      "firstSix": "Cardiorespiratory symptoms at rest particularly with",
+      "sha256": "b1c93ef6fa456da36a123072c22165d3867eb51c1a6e326f639b4f3430ed3700",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 585",
+          "firstSix": "Cardiac arrest or respiratory failure can",
+          "sha256": "b2673c6518a1e14caeaaa8ad529edd32823bc112ba1a469a374bcbe695080bff"
+        }
+      ]
+    },
+    "study/H80s/sentence/6a7a66c3da3e0b368f24@6a7a66c3da3e0b368f246f007d9ad281c27261a83aaae94174af0fa8528078e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "For those with no history of",
+      "sha256": "d371217bf8103de2e6007bb16f606e4a51c7a7d201944f2e76bd2f9a4ea751c1"
+    },
+    "study/H80s/sentence/8900730d0b792441c382@8900730d0b792441c382ce428ae34c2c82621b91319f765f5565f1d4a8d2fea3": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Endobronchial or esophageal ultrasoundguided needle aspiration",
+      "sha256": "e0f9b46e477c2fc9d6a47a821bffd39100c0689dc7f71b4db50ddd895a7dc450"
+    },
+    "study/H80s/sentence/1c37df1078fc8a696205@1c37df1078fc8a69620551e83a5d46064568ae8a776ef44c839eacab2b4a9401": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Radiation therapy is the primary treatment",
+      "sha256": "462b5df56d1dc505cbcc014db7e0d16e3bc946f1946c1511dc3c42c776b116a3"
+    },
+    "study/H80s/sentence/546b0ac3bd9098bca5bb@546b0ac3bd9098bca5bb66be3b4f0e7b3cc200a3e0aebc2d5d2f1ec9b0257bef": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Chemotherapy is effective when the underlying",
+      "sha256": "851600f75ff200ef20fc0cdba8df838c8a0e9082add2102544d02e58aafb0f4b"
+    },
+    "study/H80s/sentence/bc32a06128a185ab1cb9@bc32a06128a185ab1cb91b41405941f435d1646960aad679eb42e9a8ceddf074": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Glucocorticoids have a limited role except",
+      "sha256": "1a1e02a3776211280389c2839894c67942514a95d74d9f8fadec988f80d1d4ff"
+    },
+    "study/H80s/sentence/8627d83cadc622d9cc48@8627d83cadc622d9cc48069ff0c4e427c621c7659a231992d7067a12d86ad98e": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "SVCS recurs in 10 30 of",
+      "sha256": "90bbb77457d5f468614a75950fdba3bb1ac8b0f005aa9f6bedd551e6282d8d7b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 586",
+          "firstSix": "Endovascular therapy is more frequently used",
+          "sha256": "e575e0a011bd07e3752081a32d506a6f87b4b60d39ae985fc722a19c7b59070a"
+        }
+      ]
+    },
+    "study/H80s/sentence/4efc9ec7366cc21b96a8@4efc9ec7366cc21b96a839c3bd43d562bce9de976709ffbd8debe600fe16d590": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Early stenting may be necessary in",
+      "sha256": "4b7b3bad159f732ddb0544c6a4c945167ee44e4f2e5d577ac9a0d1faf758d606"
+    },
+    "study/H80s/sentence/3797c5570cc47bfa3c43@3797c5570cc47bfa3c4359ace106622191aabf6467a47e0c231eb90ec527c621": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "SVCS recurs in 10 30 of",
+      "sha256": "90bbb77457d5f468614a75950fdba3bb1ac8b0f005aa9f6bedd551e6282d8d7b"
+    },
+    "study/H80s/sentence/a8ce803d93bd32de1ced@a8ce803d93bd32de1ced2915cd6e582c5d4eb2b0dca10fcdb12df728385fbab2": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Early stenting may be necessary in",
+      "sha256": "4b7b3bad159f732ddb0544c6a4c945167ee44e4f2e5d577ac9a0d1faf758d606"
+    },
+    "study/H80s/sentence/d5bf17ddfb8eea86208a@d5bf17ddfb8eea86208afb9b7da75f656f152e6e6afb983e89cc6d9757e92d36": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "In these cases catheter removal should",
+      "sha256": "faa596a34ba879490e926e01a4a7ee4a361c62add59acebce1ebab6087238469"
+    },
+    "study/H80s/sentence/db8e3955fd372741c3b5@db8e3955fd372741c3b54b7f40261324bf9b643cb1a89137c51547c5ff09ea48": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "SVCS in this setting if detected",
+      "sha256": "55162d927898a0b878e77cbeac4f374763410ed08cc0ac1d2b1171f64879906b"
+    },
+    "study/H80s/sentence/b5d4f2c3882006aebb3b@b5d4f2c3882006aebb3ba4cc2393fc3575e095a472072d4093784719bbb3002d": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Echocardiography is the most helpful diagnostic",
+      "sha256": "23b4ccc06839587f9c25398cbba93c3ca9ac2678450fa218fcbd9350b11540c0"
+    },
+    "study/H80s/sentence/926d794b4e50f65120ad@926d794b4e50f65120adbbaa396b47d89cbe697b89f89d2bc10eba8944af0d43": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Echocardiography is the most helpful diagnostic",
+      "sha256": "23b4ccc06839587f9c25398cbba93c3ca9ac2678450fa218fcbd9350b11540c0"
+    },
+    "study/H80s/sentence/3245aae40c346848be36@3245aae40c346848be360ba15704ccd39b39bc4bde8539f5e955d25dee04978f": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Chest radiographs and electrocardiogram ECG reveal",
+      "sha256": "ae064ccc94fddff639118ec36182cf04031e70c6e1d82f4cdd6f04e7e13002d9"
+    },
+    "study/H80s/sentence/f5d5898ce558b2c37981@f5d5898ce558b2c37981628cf50ae7a478669f1c259c55121b099d9605b19402": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Echocardiography is the most helpful diagnostic",
+      "sha256": "23b4ccc06839587f9c25398cbba93c3ca9ac2678450fa218fcbd9350b11540c0"
+    },
+    "study/H80s/sentence/ecbb92350869d51abd3a@ecbb92350869d51abd3a687556837f7a6c4ba17cab764b04cb3b0653aabdf120": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Pericardial fluid may be serous serosanguineous",
+      "sha256": "d8209f8a05955a6fc689653b3f7ec99e8e9592cdc2de14bc4cde7f2d8c76c065"
+    },
+    "study/H80s/sentence/285322eb72d199deda1f@285322eb72d199deda1f95b4127fd2eb0b4116c041d5891e8cf0b88930e079c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Cancer patients with pericardial effusion containing",
+      "sha256": "e695462b3dd7f6d34030cec06be034c123de683ee883f159b8f133d758f54844"
+    },
+    "study/H80s/sentence/b04eb6cdfbdf0bd778e9@b04eb6cdfbdf0bd778e9937f20848520a5665043fe6b19f74fa2051fc8400dae": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Measurements of tumor markers in the",
+      "sha256": "47353b092e2424d6d663510a4301574dfb9e6c9d7e68870b464b508b3f20ab06"
+    },
+    "study/H80s/sentence/55abe79de3a2e8bd9325@55abe79de3a2e8bd9325b8e7a8175da32467157e4576d331d3d9ec44be38b514": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Pericardioscopy with targeted pericardial and epicardial",
+      "sha256": "6f1b25e2f0ffc04096477edbbca8cebf6dec998f1e662df724d03837c9d569d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "A combination of cytology pericardial and",
+          "sha256": "ec1acacea38d08a77fe7ad29c9557f8d377d10235cf8fe6116749e2472c8e8df"
+        }
+      ]
+    },
+    "study/H80s/sentence/e09e0c463babcd9fa14c@e09e0c463babcd9fa14ccedf36f895d32c4d5bb7dc653db8d4d75a9b4b3746b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Acute pericardial tamponade with life-threatening hemodynamic",
+      "sha256": "f94bae47992e1f19002fe849c5fda5657161f2b1a874dbb0e0f048f5cb1b6092",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "This can be quickly achieved by",
+          "sha256": "6c24d2b9612ecc65335fa696f5229f6771f8747d95a889bcc82f203ba2bc49e5"
+        }
+      ]
+    },
+    "study/H80s/sentence/790730cb62c467ea02c8@790730cb62c467ea02c8c712e41cb8efc7cd6225f070f8cd748b74c1e7d8847d": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "The recurrence rate after percutaneous catheter",
+      "sha256": "0262975b1eecfa60f423d71d2d3c8e94296bcfffc21f15e8832691694c513d8c"
+    },
+    "study/H80s/sentence/a04589834456117e90db@a04589834456117e90db7549617de3f771c857de4f02daebc145cb286b7ae7ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Sclerotherapy pericardial instillation of bleomycin mitomycin",
+      "sha256": "1b4c2b09c43d4e0822fe5fc5b2bd7cf054950318e140f5f4a5521afbd801f4ed"
+    },
+    "study/H80s/sentence/c3dadbd6758b39fbbbb0@c3dadbd6758b39fbbbb05def884e5d876e35178b7f4f21fb7946069b937661db": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Alternatively subxiphoid pericardiotomy can be performed",
+      "sha256": "007d2c551e156ab5bc4bc68d173ad52cc05c3d38a32bcb8465162f016f1ca1f1"
+    },
+    "study/H80s/sentence/1a51f5b9081ee3fa5f1f@1a51f5b9081ee3fa5f1f44cc458cc9e10e0bfd90df97902f8865975943b09be1": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Thoracoscopic pericardial fenestration can be employed",
+      "sha256": "b4dbe4b30cc1a51fd4070f7a25e8d4df926531c4f4d8501a95326c9bce853fdd"
+    },
+    "study/H80s/sentence/b0bc7ce07dc472d867fa@b0bc7ce07dc472d867fa1a0d3252ab4bf5ceae95a4a126b22ae09ed477b0d6ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "This so-called postoperative low cardiac output",
+      "sha256": "f254673b879d1dab95a99f8439fe5e08b19d65937ac3d9ff7a1ac0b8f0ceef6a"
+    },
+    "study/H80s/sentence/6585164e8034f583011b@6585164e8034f583011b73bac852320f5256eef396f1bff103747767eab5286f": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Patients may present with dyspnea hemoptysis",
+      "sha256": "cacebd0822cca538e2e5625c6fb256dfbec5086c9a2cf51d17f09737db6c2b47"
+    },
+    "study/H80s/sentence/0d8728491b1d20ea0b89@0d8728491b1d20ea0b89d87e62d7738dcbe57f98bffb65a7baf6da00dc78552d": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "The most common cause of malignant",
+      "sha256": "257aeca2d08585ff86e1ac897bd73006a9992ad0c4f9a889f34c889605d98fd1"
+    },
+    "study/H80s/sentence/178c4ca8991ff82231aa@178c4ca8991ff82231aa74e08aa5b428199bb8ec4df968774c4bdd82aaa16301": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Extrathoracic primary tumors such as renal",
+      "sha256": "731f458526ed0c13b8df5fe91767eaaf2e1a1c0b816570bd059b363af598769d"
+    },
+    "study/H80s/sentence/7de7117c0b75e0d85c23@7de7117c0b75e0d85c235d8095b23755c045578f8b4de20cfc71f3354b9c734a": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Cool humidified oxygen glucocorticoids and ventilation",
+      "sha256": "c9bc8bb69d5e259191ef33b6a0061e5b17419c43d367c5e72d0b457737fbc6dd"
+    },
+    "study/H80s/sentence/423356065c19a3291b3c@423356065c19a3291b3c6436a62d117ebbf6548bfed4066375c272f7838d4470": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "If the obstruction is proximal to",
+      "sha256": "ad296cbef17d42b1dd177a90f5c1c5270ab258f9592e9634015b11affb5858f2"
+    },
+    "study/H80s/sentence/b06875f2ba50ff03d7ff@b06875f2ba50ff03d7ff44c51f74118fb5e9b6471a96a6607535164d02b33f68": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "For more distal obstructions particularly intrinsic",
+      "sha256": "2f7cfc81188386ca3f74af24eab190565be12b49c0578e004743fb0fce2f0873",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 592",
+          "firstSix": "However radiation therapy either externalbeam irradiation",
+          "sha256": "a98508ef7e9448eaffc577ba81dd3619b85f04294576682e064c91f9a3235811"
+        }
+      ]
+    },
+    "study/H80s/sentence/49d39d554d0338382174@49d39d554d03383821740a61535dc5fee0bc85cf079296b05a5ea251ff92b6dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Up to 20 of patients with",
+      "sha256": "b76a493ee41dbab3ae5328723b1e456a9c1c4ae9bdafef797e5a0da3ccec002d"
+    },
+    "study/H80s/sentence/0f0c8d389dec6c46fee7@0f0c8d389dec6c46fee753c58f99c4b0b879e830683e9024e4148199cce1044d": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Massive hemoptysis is defined as 200",
+      "sha256": "383720d0dc0e0e7ab8feacf0bbbfe8e47cda19aa62867e929b4f594321c315c2"
+    },
+    "study/H80s/sentence/14776f9e351ab1a09887@14776f9e351ab1a0988734dcc84ac4df6864d576e3f00fcebe987b6640bc5c1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "However any hemoptysis should be considered",
+      "sha256": "11a85cced825f28b699419e67190a3e725d3cffd6c150603bca80608932c22d9"
+    },
+    "study/H80s/sentence/29bb18a7f9aa0e9e83a9@29bb18a7f9aa0e9e83a9a2e87e5e08f8ae39d265a13c7d9c746878efb81c249c": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "The first priorities are to maintain",
+      "sha256": "cd8e42a3e819d36143f7f7d97ad3a7421f2eb2ec2900e983ad725cf504c6cfda"
+    },
+    "study/H80s/sentence/6354a8a1dcea3b4aa864@6354a8a1dcea3b4aa864c63e0635876df325e8fe441dd840fc8084dccce8f12b": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "If the bleeding side is known",
+      "sha256": "6c71f9d0151a265f64a6c6286cb31afcd45f4bebbd2e79ffecf79f5ae75ca879"
+    },
+    "study/H80s/sentence/22bc25df96f45d15ee4e@22bc25df96f45d15ee4e97e4acebe4cef7962d74865f7fa53c47e5f29b718219": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Bronchial artery embolization is considered a",
+      "sha256": "8872cffe0d93915288d12a034ee75d6914e208751fe2c42a41ffd2e6e0c4cd2d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 592",
+          "firstSix": "Bronchial artery embolization may control brisk",
+          "sha256": "6cc26ee2c303ed91e7c23323cd38d0580425dd1e3ac91785ba4989f39f920309"
+        }
+      ]
+    },
+    "study/H80s/sentence/9dfe62e750832a436831@9dfe62e750832a436831e493109c06fceceefdb68ce6802e12141c14094731a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Embolization without definitive surgery is associated",
+      "sha256": "2ac06238f4bfeb056cbb8ec61a532409d3a66bb3284065bdfd2eadb0394f27f9"
+    },
+    "study/H80s/sentence/c6b52020405af8dce828@c6b52020405af8dce828a1d795f12ea93e3d641a2fd1b92ea5064ee1fefda49f": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "After granulocytopenia resolves the lung infiltrates",
+      "sha256": "2dad6a0a56469873c1923cdb75f498a9b0e4c70f270d674e39056df98fa594e1"
+    },
+    "study/H80s/sentence/2e6ca54bd62bf04e8ffa@2e6ca54bd62bf04e8ffa352fba468255443dea1496d4046a07108a46d2cb880b": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Antibodies to vascular endothelial growth factor",
+      "sha256": "bdc408063dbcd5719869de601a33fd5399e92aeca3be4010c3d09f6acfaf1bfa"
+    },
+    "study/H80s/sentence/2ae9d9dee3f295c98946@2ae9d9dee3f295c98946e0663a7e337d79cafd1a5c76f2968beebf5c9e564af9": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Non-small-cell lung cancer patients with cavitary",
+      "sha256": "1d819b4cb2d559dbfe82ca37796c7902079a17f22882479dacda6d5c6101a45d"
+    },
+    "study/H80s/sentence/53c65d8b5362ab71c99e@53c65d8b5362ab71c99ee140bc39074445468fe1d78c4a773bb601d85def3023": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Spinal cord compression SCC occurs in",
+      "sha256": "8b86a484713893166362d8c9c0be81a4945eafa705d18749e103c6ebd0fd7ac5"
+    },
+    "study/H80s/sentence/d458b321b09fb14b1145@d458b321b09fb14b11458bda1592f3c2d8a250500d6caf10871cfc2bb95d46cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Expanding extradural tumors induce injury through",
+      "sha256": "89033ce736d7f8f973e32062eb7adb2f855ea8ebe7776d97593e3c22f7bbdc07"
+    },
+    "study/H80s/sentence/78698e7be62b57b4a584@78698e7be62b57b4a58408de077166319489fb70464b41c839e56f35d4539ccd": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Spinal cord compression SCC occurs in",
+      "sha256": "8b86a484713893166362d8c9c0be81a4945eafa705d18749e103c6ebd0fd7ac5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Epidural tumor is the first manifestation",
+          "sha256": "15f40accfe3600cd29c14080587bd60542cfecce511383babccbbf8411d26742"
+        }
+      ]
+    },
+    "study/H80s/sentence/b26d40d39ce774aa9071@b26d40d39ce774aa907164154f54a53c9a11820ad37f2aeddd35b92741c1ff6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "The underlying cancer is usually identified",
+      "sha256": "1001714eef40a23d1f5068a7d4404063fc1a3d6004ab78a82cf2fda48c555daa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Lung breast and prostate cancers are",
+          "sha256": "d3b7d5c77b9fb421f5df93a57b1890c28ce792ebf5a0e1733d00013d140fe035"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Multiple myeloma also has a high",
+          "sha256": "7a9fbbff6e317b1af602a5ef93b05e8c96ad07407f00713bb92e8c92661e52d9"
+        }
+      ]
+    },
+    "study/H80s/sentence/6ac6eec38abcacaf71e0@6ac6eec38abcacaf71e068cbd89747c3556cb12596a09ddfcd74bf9d413534b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "The thoracic spine is the most",
+      "sha256": "50842e3d459265975dd78d1e865d55992c7b6de48a463641b2d5d6b72b49f384"
+    },
+    "study/H80s/sentence/2c61bd9b724b87428f95@2c61bd9b724b87428f95f211097504ea9ce4dffa4a72459bbf5b02d1d371b25c": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Involvement of multiple sites is most",
+      "sha256": "6de8b80144a066463db0f38e684baeeaa0c7abd7e8e8b83af268fc4ff3a24cfc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 589",
+          "firstSix": "Multiple epidural metastases are noted in",
+          "sha256": "afd92b32fe68e5a7639015451b83fe82a30a4f2ed0d9fead0be4f5c8e264739a"
+        }
+      ]
+    },
+    "study/H80s/sentence/34a8b92a9d28e0676cda@34a8b92a9d28e0676cdaab5300991afea40b644810fdc48f123e6e1be21280c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Those whose physical examination suggests cord",
+      "sha256": "3f1ac18bd5e855baaac82fd8ac37dfe3a5c72878ea631756a3b459b3122ea485"
+    },
+    "study/H80s/sentence/ba78bcff58fbfb900dfc@ba78bcff58fbfb900dfc43cb13bf0520ca5a9178c3a52c49f49eedd130049238": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Treatment is more often successful in",
+      "sha256": "0c8fba05094f06beef395feefec8ba0fc5674294582c73b0841ea801d8b1e719",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "Rapid onset and progression of signs",
+          "sha256": "7022b0b35d864dc22fc089c6d5d0b528d1575130ed06a6b7e9045ccbfd635a40"
+        }
+      ]
+    },
+    "study/H80s/sentence/c68c9b1cad0025e05f33@c68c9b1cad0025e05f33da4f906d11d3b2e8b94beca33cc3b13330ef8e6d83a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Those whose physical examination suggests cord",
+      "sha256": "3f1ac18bd5e855baaac82fd8ac37dfe3a5c72878ea631756a3b459b3122ea485"
+    },
+    "study/H80s/sentence/f98b5a0236a2f9f2cc1b@f98b5a0236a2f9f2cc1b7ad7cf8dfea6268e0bbe485d9531459c939f6e09d92a": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Those whose physical examination suggests cord",
+      "sha256": "3f1ac18bd5e855baaac82fd8ac37dfe3a5c72878ea631756a3b459b3122ea485",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 589",
+          "firstSix": "The full-length image of the cord",
+          "sha256": "69aceff180f4db356a705a94ed278b130b9f4e08f6a284162b55c8da53f8c59c"
+        }
+      ]
+    },
+    "study/H80s/sentence/7dafd32ef06f2b6aca00@7dafd32ef06f2b6aca0002dc016dff3ada1c740fa9fd4b4006ea31d5b2e934a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Multiple epidural metastases are noted in",
+      "sha256": "afd92b32fe68e5a7639015451b83fe82a30a4f2ed0d9fead0be4f5c8e264739a"
+    },
+    "study/H80s/sentence/511c81a0ca3cc628741b@511c81a0ca3cc628741bf7328adec05d37701197c80fa81f3c2cb15be9fd3952": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "On T1-weighted images good contrast is",
+      "sha256": "fa86a57331c2e9faa283660af3bcae84230d27b54815b1ed0c51c3ea91b28501",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 589",
+          "firstSix": "Owing to its sensitivity in demonstrating",
+          "sha256": "5b0ebf7ec3525170c788cfec3b22b9d8975005c2ad468108035aa363cceb5536"
+        }
+      ]
+    },
+    "study/H80s/sentence/fa32e23210738cc7da3d@fa32e23210738cc7da3d25c603f6ad940fde6b47d18895a8276d05270bce71c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "T2-weighted images are most useful for",
+      "sha256": "023d8fc531eaecf2576d81f7566cca01a8ab420b025d0cec0ce7d77597a01d81",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 589",
+          "firstSix": "Gadolinium-enhanced MRI can help to delineate",
+          "sha256": "84bb1f52b5d25b1870e630ac9d46d31e38a04b628d1d4aa728c11028598bb9d4"
+        }
+      ]
+    },
+    "study/H80s/sentence/26eff748f2acdda4d375@26eff748f2acdda4d375ece8b0cd8b103750d29babd4773ce8d024127792b2a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Also a normal appearance on plain",
+      "sha256": "f08f05dc659c1187c2492d9e2bc2957166dee536cd598de2d29df651cbe7c990"
+    },
+    "study/H80s/sentence/8160341795d00f0f15fc@8160341795d00f0f15fca814ce1e58d45773c662ea962497d9e4c0702bd29ae9": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Erosion of the pedicles the winking",
+      "sha256": "0e3438c66fab689f489a44f74d414120f9c9111af5c26a220e6da225e59e2d8d"
+    },
+    "study/H80s/sentence/71443ffe84fc012d2469@71443ffe84fc012d2469fd8326999556c0f6270e05791f91289061fd4bf87bd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Vertebral collapse is not a reliable",
+      "sha256": "a6e1094c9a99ddbe0290a8e0d156ed4f3dec0157b183971305e3ef945fd9f5e2"
+    },
+    "study/H80s/sentence/d843317c0d0f69962f04@d843317c0d0f69962f04643e9b87fef3478a6416a8e3d3e2f102d77a294fe6c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "In patients with mechanical instability or",
+      "sha256": "8605bb92af439a017aacb10b116c1f297d4b7745858238f7f7b4ca505b739e61"
+    },
+    "study/H80s/sentence/a96f38d6f5d4b82fdac3@a96f38d6f5d4b82fdac3c5f8af793468aaf14a1141a82c9f1a3b85ed2cd2ceac": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "590 PART 4 Oncology and Hematology",
+      "sha256": "f6c488f54c8f4c77cc8df0798a03a19aed0af5edbb57e394b9b19667ac0768d9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "The neurologic assessment is based on",
+          "sha256": "9a61c9a475e51dab1e5c97f78e0c843db8a892f3c9b2a398dcd83875fc6829b7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "Systemic factors that need to be",
+          "sha256": "39155f6761685385d33fe98111bbbbe870348d6e2af5db192e273059abb1ba19"
+        }
+      ]
+    },
+    "study/H80s/sentence/8d3dc233f2ed2b81dec4@8d3dc233f2ed2b81dec449e86964aef557917d5122d2c848ec41ab66f7845c6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 589",
+      "firstSix": "Radiation therapy plus glucocorticoids is generally",
+      "sha256": "2f2597c283393544642f6a67adb3a2cc4a60d08ba923c2d913c57b5396f3a006"
+    },
+    "study/H80s/sentence/36638dfbf8e3bbf116f1@36638dfbf8e3bbf116f19bfedb9c38a371e5a426a70d48c677a4a2cd47f7e462": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "In patients with mechanical instability or",
+      "sha256": "8605bb92af439a017aacb10b116c1f297d4b7745858238f7f7b4ca505b739e61"
+    },
+    "study/H80s/sentence/27ed2ed568092780b937@27ed2ed568092780b937711df2914e89eb84b31e3f9b1e0d9b20b43df7c6a787": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Separation surgery followed by SBRT is",
+      "sha256": "9697c2e8c7a1ea06a1dd5a4c704e9e67e760a31025c34291722f087c130c406d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "Separation surgery is the circumferential excision",
+          "sha256": "2545c1f9f160a4ea9a235f3e673250d70168dabf0bec653eb0e8e6627ffd9558"
+        }
+      ]
+    },
+    "study/H80s/sentence/e54f4b2cf26a9f2b32ce@e54f4b2cf26a9f2b32cec71f560cc5c3636338042d8bfdf7cbede491853a6180": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Safe delivery of SBRT requires a",
+      "sha256": "d1eb1647da75917d07e7580db6c07978d8d454a2633a4831046d7c836c99faa9"
+    },
+    "study/H80s/sentence/619f7d262830f52256be@619f7d262830f52256be4636fe3e89e89af1a29fcf179cc02801a78ad8219790": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Patients with painful pathologic compression fractures",
+      "sha256": "b8672c44b35b7a9146019a3d66e488e48527043fa3c1507f98770a1dc74a37dd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "Pain palliation is common and local",
+          "sha256": "92ab216002e07b11600611f70486a2310f6c17d14581705d3bb316cac4132dae"
+        }
+      ]
+    },
+    "study/H80s/sentence/b041ccbf0c924c4cde51@b041ccbf0c924c4cde51ea9385d0b18ef8325fe336860d001b41cc9ca5b7fb46": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Cement leakage may cause symptoms in",
+      "sha256": "5445bb9c309691e0c25609c0ee4ddc14e5581efd82787a8470da2fb30ecde776"
+    },
+    "study/H80s/sentence/e3c75be2a6ec51fbae4c@e3c75be2a6ec51fbae4c44391434cbdeaa4a0958a014ca3b36ff0e344b42f383": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Bisphosphonates and/or denosumab may be helpful",
+      "sha256": "ff113795595bb0a49505086b635568bc6296d1b6754b870fa21d6724f7c74f47"
+    },
+    "study/H80s/sentence/7bac9a164a0be03e7637@7bac9a164a0be03e7637d57fc031c6bea7f7e890aab15404e52f7dbb09f78f05": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "INCREASED INTRACRANIAL PRESSURE About 25 of",
+      "sha256": "d1182c505e07c3216dfb20c9150d30872da07bf3ad57d7bb6bcc241cf52bf876"
+    },
+    "study/H80s/sentence/a60b40edf32668e2c4f7@a60b40edf32668e2c4f7a75883099b40f739e300ac25e3ff20bb3b3998f65daa": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "INCREASED INTRACRANIAL PRESSURE About 25 of",
+      "sha256": "d1182c505e07c3216dfb20c9150d30872da07bf3ad57d7bb6bcc241cf52bf876"
+    },
+    "study/H80s/sentence/1a41478c272cd0e09b94@1a41478c272cd0e09b94199b60e9d9a6e4291afda1c405e1dd837cbc417d92b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "The cancers that most often metastasize",
+      "sha256": "081889301b3fca0f9a23b3c563c93c5b4577dbe456ec96fa9ba6d06f31cde424"
+    },
+    "study/H80s/sentence/cb689083f445550c199a@cb689083f445550c199ae39cb785d8439705b969004826580650f55f1ec623e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Melanoma germ cell tumors and renal",
+      "sha256": "2aae09a52374b7ebf33ece9ba0051b0c57dd297a3e7810e1399ed76ed1354904"
+    },
+    "study/H80s/sentence/c277ed9c75338ab22629@c277ed9c75338ab226293f97edb873575f0abb19b135e1ab6ab0ea0ce928cfcb": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "MRI is superior to CT scan",
+      "sha256": "58906425cf2a60806419380d3eeb53151c9085f6e255f8ef405cd2f31699b51a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "Gadolinium-enhanced MRI is more sensitive than",
+          "sha256": "fe3cef9a891b52884f4a863f86404b340fefae734757a067f98a1cd2a080291e"
+        }
+      ]
+    },
+    "study/H80s/sentence/8ec8918e913566e79edb@8ec8918e913566e79edbe5f5edd61b468dc91f944df185ebacff0f5ccf15deb0": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "TREATMENT Increased Intracranial Pressure Dexamethasone is",
+      "sha256": "f9a2d4248cd82eca7e3d5a01be4369058562c238d0fd45459a3b9a0c85afb809"
+    },
+    "study/H80s/sentence/986e8c291557ed29dc52@986e8c291557ed29dc52c0e5d5c4736a9e0f5788603109e63abcae1e258124ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "The current success of immunotherapy approaches",
+      "sha256": "e4cc41e0c9b6bf4f3270f382b74bbc5f3a4ae26227220d98afe1e11d788f77de",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "Bevacizumab should be considered in patients",
+          "sha256": "592e00c91ee8f7cbbdff129edf48b5ff6ffaed6bb2b03621daea4350f47df6c1"
+        }
+      ]
+    },
+    "study/H80s/sentence/3288b95419ef9220d4a8@3288b95419ef9220d4a8bf7e372865cd78092888756da4499a2f4a45a3f3ccad": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Patients with a single brain metastasis",
+      "sha256": "bed67ed42ee6ad98089358892ae8ac729acd82bf1af110ec29238f6927933f3b"
+    },
+    "study/H80s/sentence/f58f355db6c488189f06@f58f355db6c488189f067f941112715b9b2ab335dadf7ce7fb329c6d0632896f": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "SRS is recommended in patients with",
+      "sha256": "565cb046df24680a1fab621b183579c9c0138a0e306cfdd7cdcced42f3cbf38f"
+    },
+    "study/H80s/sentence/495d0718591f5af2cd5c@495d0718591f5af2cd5c920bf86201bf2248225fcf4336114b260191e746ffd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "The incidence is estimated at 3",
+      "sha256": "316004899fdbf6ab4f3c645813b4901b2da05a3b18d13e545f9313ce3d2fde56"
+    },
+    "study/H80s/sentence/2210b1caff2cda342101@2210b1caff2cda342101f7993b9ddc319c4afa6e5faf8767d046ae11417d4f0a": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Patients typically present with multifocal neurologic",
+      "sha256": "e42d457d20ab6214c4e53dbd45f401535a14fcf62adfc1fb7a77d333ecb9b986",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "Signs include cranial nerve palsies extremity",
+          "sha256": "2c6c261d551c0ed3bac20b7bd4329ae5cd23cfc7a6fc42773a11a9a7de60c130"
+        }
+      ]
+    },
+    "study/H80s/sentence/86db3b3e18e445adf138@86db3b3e18e445adf1386a79c6fbbdb26ba6609be7d2377c85a6f0071b1abdf4": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Melanoma breast and lung cancer lymphoma",
+      "sha256": "4f86ababc9f4052f505deee175db560c1bd266e9ad61ee74693f4e646856b7bb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 590",
+          "firstSix": "The lobular or triple-negative subtypes of",
+          "sha256": "1905511ff8c7167630377db4eea55620ee7dab8d2389706050fe781163b397c4"
+        }
+      ]
+    },
+    "study/H80s/sentence/09a481a02b93a841efdf@09a481a02b93a841efdf050e6c8cf4973a204309cbc9be8f9b1c4deec78e1a11": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Diagnosis is made by demonstrating malignant",
+      "sha256": "1518732d083d8ab2456f21336d9a0c9192467ba7b427cf36bef2c6affa3865ea"
+    },
+    "study/H80s/sentence/658eeb81187d3cbede8f@658eeb81187d3cbede8f5ad3b0a1309853fcdb7773034288c40ec75c2ee07729": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Diagnosis is made by demonstrating malignant",
+      "sha256": "1518732d083d8ab2456f21336d9a0c9192467ba7b427cf36bef2c6affa3865ea"
+    },
+    "study/H80s/sentence/43d037a5e818f54d08ef@43d037a5e818f54d08ef1ebb316ee9879568adb1b97ec8fa457789eb65e16c4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "An elevated CSF protein level is",
+      "sha256": "1750e80fb52df14c9e908545a808411e0edece53a978270089f871920301411e"
+    },
+    "study/H80s/sentence/6d92fcaffe0176fc9534@6d92fcaffe0176fc9534fa9cbca85c879787643fa3435e9fe7f222a3b34d1803": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Spinal cord imaging by MRI is",
+      "sha256": "70233abf27c1492cf424a472adb26bd30b451897726ee73e6742218e8af28a01"
+    },
+    "study/H80s/sentence/94d9c1014d21d0aa8cda@94d9c1014d21d0aa8cdacd0d7b429b1a69ae6e614f8fa421d1d3b100fa26ed1a": {
+      "source": "Harrison 22e",
+      "locator": "p. 590",
+      "firstSix": "Spinal cord imaging by MRI is",
+      "sha256": "70233abf27c1492cf424a472adb26bd30b451897726ee73e6742218e8af28a01"
+    },
+    "study/H80s/sentence/1d6a945971f038384395@1d6a945971f0383843955c75d902cb8073f2aa52d6604672be084aa2808a3b41": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "The development of neoplastic meningitis usually",
+      "sha256": "90d87399230742aa9ca1be849334090f7465df569f8296ee52189e6bf5a876c9"
+    },
+    "study/H80s/sentence/172e920fba10451a6467@172e920fba10451a646737193617a208b024839582fb7870364c4a41a824c23f": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Intrathecal chemotherapy usually methotrexate cytarabine or",
+      "sha256": "f880b8e0c1fef54b2c78f85292a632b91daaa44ad354781ab2024dbcf252ac4a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "Targeted therapy such as systemically administered",
+          "sha256": "cd903a744384e9312c55ebb6d40817b21e68f6751a3702cf139325caf55178b9"
+        }
+      ]
+    },
+    "study/H80s/sentence/feabfa42c230e8d97cf4@feabfa42c230e8d97cf4604ed67c586f8298010bea575e30be809a607b01d749": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Focal radiotherapy may have a role",
+      "sha256": "3968d0bd3a50a4d6df7d3d1ca85b64e2b786d0cb34b63f38e1da4041fe95356f"
+    },
+    "study/H80s/sentence/1ddc557e24f9a5003f7e@1ddc557e24f9a5003f7e7efef6de4cee581494aa5197352d581ab0455b7151f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "SEIZURES Seizures occurring in a patient",
+      "sha256": "178e194b601072670f834a6a82f44a43155b610172d655eb19d16686f0764417"
+    },
+    "study/H80s/sentence/02a7e93d145a0de24ce2@02a7e93d145a0de24ce239d7486b763cb3d9aa6f7eaa0b0d37df08e1786a4fe2": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Metastatic disease to the CNS is",
+      "sha256": "cd271a0900fbb82f6fb96f0cad76bbae5b8f554fa9d00b907452108a6c50d0e3"
+    },
+    "study/H80s/sentence/0476936663f89b46b4ee@0476936663f89b46b4ee22fe4d3d2ebf8cd5b30fdffa6bf7f6f25faaba26b93c": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Seizures are a presenting symptom of",
+      "sha256": "1525491cf424c99736f6fcf47a2395f2dc8a2ce4619d9412f0a8c711a461f353"
+    },
+    "study/H80s/sentence/dcd0d54916ed778cfc52@dcd0d54916ed778cfc5227993846649d629d18c81e306fdb525cc6ab28ae4bb4": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Approximately 10 of patients with CNS",
+      "sha256": "db87b40cd4c2984c126bc0a7a4b5dbc4b4e46497c8dd77bb41ba72bd190eae68"
+    },
+    "study/H80s/sentence/2f0233fadff808dcacad@2f0233fadff808dcacad677a5af3e93cb1507551b8cc82cf0f408e61671986a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Tumors that affect the frontal temporal",
+      "sha256": "a1488a9addb213d3fb30f81ab1f6c68833bf721b896252b55d26619ef4141a02"
+    },
+    "study/H80s/sentence/1d39e21948c5de743422@1d39e21948c5de743422c328e9166a5ccdca946e9ee35cab2095ed97cc41c6c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Seizures are common in patients with",
+      "sha256": "f72ef8319b118511c681aea5d7549c7e4c54f4325d8f0b493b1a2b20b1222623"
+    },
+    "study/H80s/sentence/c43f6a5a56b9ac6e864f@c43f6a5a56b9ac6e864f2b998a6de19ad72d2deb6afd01029f4485fc7445e5b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Treatment with bispecific antibodies and chimeric",
+      "sha256": "0fe8912f709297daa192df5d95eb21cdb6e1b7b32f5fac06432cdbba50416d1d"
+    },
+    "study/H80s/sentence/a4ce9c570eb63fc4b269@a4ce9c570eb63fc4b26907f0e18adf0719369f59cf2d374dcd0b4c73958943fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Another cause of seizures related to",
+      "sha256": "36693b6464cabea9357a766520b2d1760804c0c970b51bafcaa6ec868492bf45",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "RPLS occurs in patients undergoing allogeneic",
+          "sha256": "252d502eeaa772786ab5cb45f891fc1f0061b8b149380de83088ba9706fa1319"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "RPLS is characterized by headache altered",
+          "sha256": "5d05698557a45fdb00dd15d1dc1f7da330e5b444d4df4d49863f8ec1a83bc10d"
+        }
+      ]
+    },
+    "study/H80s/sentence/04fa0192f8c473b020fe@04fa0192f8c473b020feab47730a2b74b9156c5152391b73104aefda76ddd969": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Prophylactic anticonvulsant therapy is not recommended",
+      "sha256": "17aa282a3c590adb127ca9ac9939274a6ce5204bdf44a3a6818bf54e994e8c21"
+    },
+    "study/H80s/sentence/138a19a31607931bdb34@138a19a31607931bdb341a0d1082630f6c157fee98c2278f2b07ff7ba9ab0390": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "In postcraniotomy patients prophylactic antiepileptic drugs",
+      "sha256": "1c34103e542b4c9163b299c38d1a3551d524a43eb524779d4741028dd202ddba"
+    },
+    "study/H80s/sentence/4a5af57ca52a1463545f@4a5af57ca52a1463545f89959f54bb21af8fa971321c32cbd83ffdf5e1f86eba": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Levetiracetam lacosamide and lamotrigine are anticonvulsant",
+      "sha256": "52c3980947924cdbb970e671bf50b17531f7272239ce0a2ec9e4c9e644dd229e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "Levetiracetam has become the preferred drug",
+          "sha256": "230591f2342013d4f9adc5922ca4cb249c5f06eb5144e298c7b70defe835ab2e"
+        }
+      ]
+    },
+    "study/H80s/sentence/41a25c0faebe54cf9ca0@41a25c0faebe54cf9ca035a5df0242c5a1cb84c3ab69a75b0970589874b6b82b": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Levetiracetam lacosamide and lamotrigine are anticonvulsant",
+      "sha256": "52c3980947924cdbb970e671bf50b17531f7272239ce0a2ec9e4c9e644dd229e"
+    },
+    "study/H80s/sentence/d8c52aa01697e614dfea@d8c52aa01697e614dfea56511532fcd3d7463aefe2714ed38ca23e4727323419": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Most antiseizure medications including phenytoin induce",
+      "sha256": "0c3d4b1f7ca13cc3c8c91a70608ae04b40c14da05b944f8199dc41f2dc6de171",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "Levetiracetam lacosamide and lamotrigine are anticonvulsant",
+          "sha256": "52c3980947924cdbb970e671bf50b17531f7272239ce0a2ec9e4c9e644dd229e"
+        }
+      ]
+    },
+    "study/H80s/sentence/c53d7757b50f188ab34a@c53d7757b50f188ab34a5ed27afe98587c19df23bf0a5d26e5f3bbe0d3bc9587": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "About 25 30 of patients are",
+      "sha256": "8a603d2aebed98684d5a934c2c38ff8b5bfa906e10f2ebc42a61a5bb5132552c"
+    },
+    "study/H80s/sentence/19d618b66ce05c49a3dd@19d618b66ce05c49a3dd96ae7c44eb81c472cf78fd9a063386a53846bc6b3b3f": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "About 25 30 of patients are",
+      "sha256": "8a603d2aebed98684d5a934c2c38ff8b5bfa906e10f2ebc42a61a5bb5132552c"
+    },
+    "study/H80s/sentence/a9757b3a1daf454f8e30@a9757b3a1daf454f8e30dd43e53e5fc0c9cddefa784ae8472c19a04e38d4fa84": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Adhesions from previous operations are a",
+      "sha256": "18bdae059a862afa9f1f7b8270fbbec2fcbdc1db6cd270296aa2129b1a2f78fe",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "Ileus induced by vinca alkaloids narcotics",
+          "sha256": "48176c4e3cb8d961bf48aa712e14487847e29d33eab2e00267ed9cf91b2e2d19"
+        }
+      ]
+    },
+    "study/H80s/sentence/8e16077ef022cbbfd837@8e16077ef022cbbfd83722749ec8099dcb6ad5c0a9738c90d1f65e2689323c4c": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Metastatic disease from colorectal ovarian pancreatic",
+      "sha256": "1564669dd84b4220c69e02eb36effbca3a7365b5941741d6fb7463d7c26251c0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "Ovarian cancer can lead to authentic",
+          "sha256": "abbfa023c07d8ddea738f1004070d58acebc072214d83777fdbabc1a61aad02b"
+        }
+      ]
+    },
+    "study/H80s/sentence/1c47c2860b1265c91a1a@1c47c2860b1265c91a1a8069655957bbc607d78b3983fe445a8e8f9276b70768": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Typically obstruction occurs at multiple sites",
+      "sha256": "46efd77c026724a0e683c4e74cfc429a3e42a1c26bd9b6495a0bbf20ca1ceab2"
+    },
+    "study/H80s/sentence/56185c23f9ea6514a275@56185c23f9ea6514a275a45497157bea30d3c57e7fe44b2810b23b22dfa8ceda": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Melanoma has a predilection to involve",
+      "sha256": "2106bd0c95eae4bf6f24813797c666fc134af163b1a76d8b65d1c21b6967c8a9"
+    },
+    "study/H80s/sentence/9ed7efc68bb5f9a40b24@9ed7efc68bb5f9a40b244d75a7cf9e087f7cd8bf60cb42f86dbd48774ea6fce0": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Intestinal pseudoobstruction is caused by infiltration",
+      "sha256": "f707489cafbfbffdadfbfe9dc0822126d1caa4a29fd3a9e811bd7f978f003779",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "Paraneoplastic neuropathy is associated with IgG",
+          "sha256": "983f348fab234fcddd02651d6ae46d40c9882bd5d5ffd731b680165f52ae8dab"
+        }
+      ]
+    },
+    "study/H80s/sentence/7e7b57261645a9d33b25@7e7b57261645a9d33b25161a6f35113194333d00d537c62481d5790644d9a8ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "CT scan is useful in defining",
+      "sha256": "de463c7f46f0153a18b205011a43220003888a6736edf9cbdbee775fc679af8f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "Malignant obstruction is suggested by a",
+          "sha256": "b42a1b33f9ab06a22d47d049a2974aecc5c623ecc450b48452ae1e0544dc21a1"
+        }
+      ]
+    },
+    "study/H80s/sentence/6fe137e34a6ca7be3eb7@6fe137e34a6ca7be3eb7341326f3aa476662762e3b1ac710315426b9e0921821": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Benign obstruction is more likely when",
+      "sha256": "32d7f3ab4d7bfa42b286fd2d189270c1c2de5738646d5e4e90be338732ffc36e"
+    },
+    "study/H80s/sentence/9856f1d95883665eb5ff@9856f1d95883665eb5ffc54bb99236c6d545e543c459b79c97ef0ec3ac9439a8": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Acute cecal dilation to 12 14",
+      "sha256": "8493360262c549ff48bed7112b984c3449c2dab16ea6e465ba2728bff5fb7b75"
+    },
+    "study/H80s/sentence/9e7328457e6bfebd21c9@9e7328457e6bfebd21c9f69f5001bc033ccb1819ac9c9a83ecc9b8ea4fd90edb": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "The prognosis for the patient with",
+      "sha256": "73d0c9612a82dd14901396daaa15b60489983ae53b4d1dcde6f024e0b0f3430a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "Operation is not always successful and",
+          "sha256": "91c6efb83e19a6acd2d99053b18722b3bd129ac9d8d0734700bcb29de2965898"
+        }
+      ]
+    },
+    "study/H80s/sentence/b08c2c95da11d2e2add3@b08c2c95da11d2e2add37d95052b951198a752c99ff9f62641dd3bdeefac064e": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "The initial management should include surgical",
+      "sha256": "51767508d40a493c3cd4ccf8544eb7594d04704372f0369597a4aaf921bb0d73",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "Self-expanding metal stents placed in the",
+          "sha256": "29d48ea58201264edbc1e53ccc6af516c53a1bc95cff10b313c165d8620206e4"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "Percutaneous endoscopic or surgical gastrostomy tube",
+          "sha256": "0c4c00369f2fc11d6fae5d6ac855e60eb04b602deb4dd18c1c32b1a8aa6c2939"
+        }
+      ]
+    },
+    "study/H80s/sentence/7ccece51dac2fead7859@7ccece51dac2fead78591397dac24b26be774c5f0aa70c50092a624372c55f18": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Octreotide may relieve obstructive symptoms through",
+      "sha256": "c67f731348ce98e0f8cadc3084efd9af76bf527e23fa66e6d47a65d09694a8e1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 587",
+          "firstSix": "Glucocorticoids have anti-inflammatory effects and may",
+          "sha256": "7c5e16cd8412fc5d90b29ce306dd018626d86897255743a45fe5a960457c1a47"
+        }
+      ]
+    },
+    "study/H80s/sentence/d1f892d0388dd821986b@d1f892d0388dd821986bcd457098c0ca6504cc39034fd8168c7a8c826ac80c80": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "TREATMENT Urinary Obstruction Obstruction associated with",
+      "sha256": "4cef4331f84d29d290cd369e964372d86fd3403f6a1149ab1fbc3afec47aa214",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "TREATMENT Malignant Biliary Obstruction Palliative intervention",
+          "sha256": "2ff68e082b4913e3485cbcfe852511a112ef11fee84a1d10309f1618a6791c3f"
+        }
+      ]
+    },
+    "study/H80s/sentence/a68f7d8be2a84ad58804@a68f7d8be2a84ad58804a4e5c7cadcda22c8cf3b1d7371521b7aa8403f83e402": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "588 PART 4 Oncology and Hematology",
+      "sha256": "88cded646b78e6e887eb1e5d0631d65bacab47e2a9f6634a8d1515c0ce337949",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Radiation therapy to pelvic tumors may",
+          "sha256": "a567f1c0e9607f94f2e0f6cba15f408d6b6615cf0d201fa814fb95616f3e28ea"
+        }
+      ]
+    },
+    "study/H80s/sentence/a7f4a26565cab93de00e@a7f4a26565cab93de00ed22abd3cff73d67469344fdd2b919b6f87f6becf1870": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Flank pain is the most common",
+      "sha256": "14aee0db87a0518cee0a96d64757cc7963a165af8b666413ca0138d251af3e49",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Total anuria and/or anuria alternating with",
+          "sha256": "04fa8ee6bdc27789b36528b3f613a39c5b57fa327005a1c233ee4248bd592745"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "A slow continuous rise in the",
+          "sha256": "1d39fe83cac1efe8a3cad11fba82efc33cd7de2ee29c6eae1523d5d879b4cbdb"
+        }
+      ]
+    },
+    "study/H80s/sentence/00a55772f087ecb73b8f@00a55772f087ecb73b8f53402d1d24b542011ab0509bbc198ece200ac35a105d": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Renal ultrasound is the safest and",
+      "sha256": "d9316d6bcee4218d48c5d88ecf9e68af1df5f038c8c6b3a4e4b510160f5cb589"
+    },
+    "study/H80s/sentence/77b1a0564a38ca062257@77b1a0564a38ca06225724bcd76114748c63fcb537e6bc655243b2db0a8c2602": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "TREATMENT Urinary Obstruction Obstruction associated with",
+      "sha256": "4cef4331f84d29d290cd369e964372d86fd3403f6a1149ab1fbc3afec47aa214",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Internal ureteral stents can be placed",
+          "sha256": "f19c48b1fe4f0f2cda5ece85416791527eeb9b4cc6ef9fb54309ebd25444724f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Percutaneous nephrostomy offers an alternative approach",
+          "sha256": "3e388470b1383820b35c5c90f45d90e6fccfa0648572d4a3cb55ce270365c37a"
+        }
+      ]
+    },
+    "study/H80s/sentence/e560b71dd9fd90d0d16c@e560b71dd9fd90d0d16c5902a04ef955c1bb9439edbdeab60ce47f308c05904c": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "The placement of a nephrostomy is",
+      "sha256": "6f055b61531f6d8820b05c27c8bd977487409c063366b38742a13e55ef39ec41"
+    },
+    "study/H80s/sentence/4001bc09156312807bca@4001bc09156312807bca86915b451744bd07cec81778e9d9813b10a65ed9957f": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Jaundice light-colored stools dark urine pruritus",
+      "sha256": "3ddbd6881f6c9953283076548c1fa66c2503698941f296381a1174abfbe3f5e0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 588",
+          "firstSix": "Pain and secondary infection are uncommon",
+          "sha256": "b919c5074443b175e301925c3db44a091724af3dd4c413b83cb0e8b0b01ce156"
+        }
+      ]
+    },
+    "study/H80s/sentence/93739ab91d46228ad1f5@93739ab91d46228ad1f57076df53e480a457e4031ede822cea57877e3306dc8a": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "TREATMENT Malignant Biliary Obstruction Palliative intervention",
+      "sha256": "2ff68e082b4913e3485cbcfe852511a112ef11fee84a1d10309f1618a6791c3f"
+    },
+    "study/H80s/sentence/4ff6d1fcd2e78507b11e@4ff6d1fcd2e78507b11e3f630e30de60b7b92226168cd555a96e71908e17a332": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Stenting under radiographic control surgical bypass",
+      "sha256": "70394c4e3dfc4338ca73fe6e3db1859b3ef3b78fba703955fff46a70b4e94dc3"
+    },
+    "study/H80s/sentence/39521cb6842d2ad3fe6e@39521cb6842d2ad3fe6e53b4189c1a448e098474a36c19ebaf17af289573bf0d": {
+      "source": "Harrison 22e",
+      "locator": "p. 588",
+      "firstSix": "Endoscopic ultrasonography-guided biliary drainage is a",
+      "sha256": "5ae3bba144827d56f8f086331d71d88fb05569bb13e6434324b121d506266518"
+    },
+    "study/H80s/sentence/44c03cbe36608dc306f5@44c03cbe36608dc306f5c704e59448553a6113d36d598452feba36df6a8ac005": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Brain and lung are most commonly",
+      "sha256": "32f41557236de7eee67653e8a7f725bd5a2dbdc3debf4a843c440643d7e0830b"
+    },
+    "study/H80s/sentence/8b76d078b9daa6e4f55e@8b76d078b9daa6e4f55e1fb4c2642cbfb693186a8b3104ecbb9e14be5275055b": {
+      "source": "Harrison 22e",
+      "locator": "p. 828",
+      "firstSix": "Among patients with hyperleukocytosis 100 000/μL",
+      "sha256": "73f92cadbbcd6a419cc9a4cc4d24141022e4436f2830c71364e040e19a7c35ae"
+    },
+    "study/H80s/sentence/de22f095a04157baccbc@de22f095a04157baccbc398aa14e3e2f3c7c5c8015fb86cf2055ea2733188e57": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Patients with brain leukostasis may experience",
+      "sha256": "3f6095a29dc55d5c2ea4b228efad7aaacee2edf02e4e7fdd5faf4c44f42d7b5a"
+    },
+    "study/H80s/sentence/39316b9106914dd437fb@39316b9106914dd437fb67010aefe3e28c5a95e2ea0437d57c529dc0b2cc6f81": {
+      "source": "Harrison 22e",
+      "locator": "p. 828",
+      "firstSix": "Among patients with hyperleukocytosis 100 000/μL",
+      "sha256": "73f92cadbbcd6a419cc9a4cc4d24141022e4436f2830c71364e040e19a7c35ae",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "PULMONARY AND INTRACEREBRAL LEUKOSTASIS Hyperleukocytosis and",
+          "sha256": "4730ab3b085eb72af85ddf946e78dc854f1cb960b52cdce7e461d446b88a9b06"
+        }
+      ]
+    },
+    "study/H80s/sentence/f7bc15fe75c72e44d464@f7bc15fe75c72e44d46459734cc2d00649c2c1a1d547e9ddebd72f0d379795d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "The frequency of hyperleukocytosis is 5",
+      "sha256": "8259d4b6415c49ce26038d8d444f480e722ff8b7fc220b49acedb5f823c37ff3"
+    },
+    "study/H80s/sentence/829d42d884ac8733e081@829d42d884ac8733e0816118f8eb7a9d14f1876c870b1e2d186e0abdba9555a3": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "The frequency of hyperleukocytosis is 5",
+      "sha256": "8259d4b6415c49ce26038d8d444f480e722ff8b7fc220b49acedb5f823c37ff3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "Leukostasis is very rarely a feature",
+          "sha256": "c77c55c2e397e8807b8b57638d11ffbe62278cfa52c63f22c5027fe43bfbb77a"
+        }
+      ]
+    },
+    "study/H80s/sentence/a3a0edf7c30abf4c0c55@a3a0edf7c30abf4c0c558d4ec340e420327b44bed04c1c62308df82c027a22cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Pulse oximetry is the most accurate",
+      "sha256": "85da02d38a1877cb8492d4965ea6fd78347d1dd22f2370401d3c2dd819c35230"
+    },
+    "study/H80s/sentence/7f98acdec7d90f313338@7f98acdec7d90f313338f3997efc03a0be498e940f4a46b69d63d223e3c48a80": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Arterial blood gas results should be",
+      "sha256": "49ced679a41666463974bc6205cbb83ea6a7e818e14fffda33cdc381adce80c6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "Rapid consumption of plasma oxygen by",
+          "sha256": "1501f17a2cfcbc391106d4670a423e69b3a91d86a45a4597ca1c1e23cab76fbd"
+        }
+      ]
+    },
+    "study/H80s/sentence/3d94b73b4359227d5bb0@3d94b73b4359227d5bb0492178957664a435adbdc6bd97bb4fe925f1cb48810f": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Hydroxyurea can rapidly reduce a high",
+      "sha256": "0bb6484c5794b8314a4aada4c8b805d360eafc3695eb556193025ff2afcfa2b2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "After the diagnosis is established the",
+          "sha256": "b1aed0a13c68e7578279a15aa83fd2e74fc92bced1f721ded02d560df0a1c7cb"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "Leukapheresis should be used in patients",
+          "sha256": "c58c04f51e84432125ffe8dc5cb61708fd96e411d62a1811ddf3246a6ccdd220"
+        }
+      ]
+    },
+    "study/H80s/sentence/f34eb7212697850709e7@f34eb7212697850709e7e9555dc8b407faf8bf952e89afe5a31f8a1ce6213d54": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "The clinician should monitor the patient",
+      "sha256": "37352af3a2385435625eb40e1e5a401f6e96438c3d155405fffc680dfa1be579",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 591",
+          "firstSix": "Intravascular volume depletion and unnecessary blood",
+          "sha256": "10c99efa40eb568d08e04b3ae5a39349fb6600b76b044e8b8e15fe2a5f3d9174"
+        }
+      ]
+    },
+    "study/H80s/sentence/d548bcfc422766abe95b@d548bcfc422766abe95bbbea58683372079bf08d6dd19e6dff56a6609bda9250": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "METABOLIC EMERGENCIES HYPERCALCEMIA Hypercalcemia is the",
+      "sha256": "1fc6ccb679fe5faf0c415c938214f501cb10c6bdb93b6bf38aa09d1afbc13671"
+    },
+    "study/H80s/sentence/66d9c38e504f8dca4814@66d9c38e504f8dca48146fccfb6b17e2b8c5352c0245d95b9c7e22d0c2688ee2": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "METABOLIC EMERGENCIES HYPERCALCEMIA Hypercalcemia is the",
+      "sha256": "1fc6ccb679fe5faf0c415c938214f501cb10c6bdb93b6bf38aa09d1afbc13671"
+    },
+    "study/H80s/sentence/4f877787f23bf95fbf45@4f877787f23bf95fbf455fa8162a51e33813078cec170c7d56a674193993ab06": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "SYNDROME OF INAPPROPRIATE SECRETION OF ANTIDIURETIC",
+      "sha256": "574262dff02a2dc312f24f1bb08f829882e6e1b9bf67ed1157b2f956dfda4bc9"
+    },
+    "study/H80s/sentence/ea24a219422d731a18a7@ea24a219422d731a18a71a5ec806d5fc50eb0e016188f7ac4fb16fdefc49b0fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Lactic acidosis associated with sepsis and",
+      "sha256": "df29015ab3f2018ce92f77bc8b2168e91c6927b7e8831d2a4c4596578e7f37fc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 592",
+          "firstSix": "Extensive involvement of the liver by",
+          "sha256": "192b941cc27fb2e9bb6e7601e922cffbc3ddb17b8a3c542a082312910dbcf0da"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 592",
+          "firstSix": "The serum level of lactic acid",
+          "sha256": "61487823c3221a63ffba477fa59aaa0536fdea32f1de452a33cc276c2e1149ce"
+        }
+      ]
+    },
+    "study/H80s/sentence/bdd0e2c5ff020cde4501@bdd0e2c5ff020cde4501491ba220b90d1a4328940d0ef8928f279a0fe37ad27d": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Treatment is aimed at the underlying",
+      "sha256": "898c85a9e1fddadd0648922443c2510264597fd126473e4c3341195c2b70b72e"
+    },
+    "study/H80s/sentence/bea97748b8e017961083@bea97748b8e01796108341e3d80cdab1f58388447ecf0c9bc3921fcd076b97e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Sodium bicarbonate should be added if",
+      "sha256": "eb1da4ebfcc607743d74a20f57bce0ef5fb96e7ee8c95f65d160b9ce982915be",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 592",
+          "firstSix": "Other treatment options include renal replacement",
+          "sha256": "a1a8cdfecffd367b3cf843be0c1639b56f5c7d8f63a33e5e8016f69b649d8a02"
+        }
+      ]
+    },
+    "study/H80s/sentence/24d4bb1dc10af0ba70da@24d4bb1dc10af0ba70dad90c6973552cb91b1323d45d9aa85dca785107779f24": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "The prognosis is poor regardless of",
+      "sha256": "da501f268d7e200c7fa7d6a3cd26a4ae73c8f384ecb0a5a902784e3641ee3bd8"
+    },
+    "study/H80s/sentence/11e8e4eeac92cbb1b423@2532fe96cb85e07c4a84dfc825703f6c55a213438c8bc85b3d9c0c7e2277c26b": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Usually these tumors are large FIGURE",
+      "sha256": "e18a31ed64229ae2df8dae5e33e313207583ee3fb17b5cdee6d85d0004a0a4b9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "These tumors often secrete incompletely processed",
+          "sha256": "6f7df092f630bc72119e8b3ae999a4033643b9561bc70ecadd329e9fe857a0b3"
+        }
+      ]
+    },
+    "study/H80s/sentence/d8de3239f9141e03d513@d8de3239f9141e03d513218fb3a01cb6b6e5d782e1822e091ebfad1178a9a89b": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Tumors secreting incompletely processed big IGF-II",
+      "sha256": "1d9390e5aff1eac1b6a5b327b5f0a1c0195f480a4d370cf3e83dbb776882712a"
+    },
+    "study/H80s/sentence/9dbc6a16dfd44cc88afb@9dbc6a16dfd44cc88afb6c777ed5270391bcfd31bce8f82527a76ae9ac0af330": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Hypoglycemia can be artifactual hyperleukocytosis from",
+      "sha256": "9f4e8cdb447f7f52373bc60a2ef9a564f9fe2484feffe903af2ae3ece4b9f12d"
+    },
+    "study/H80s/sentence/f26047711a9fc8342519@f26047711a9fc83425198e594540e75585db443cbe7ce8d1faf828e6b765f993": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "ADRENAL INSUFFICIENCY In patients with cancer",
+      "sha256": "81a699efe714fda3310a82edf25305ae19d752c9f13a765612f6daafab91552c"
+    },
+    "study/H80s/sentence/be2ae37693e8037964be@be2ae37693e8037964bef96a4b91616bbb779f0c607143d98ef8ee9f2fd770c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Acute adrenal insufficiency is potentially lethal",
+      "sha256": "9f6bc62d7510dff01633b61ace750226404b09184a48f4711c6689e675813cea",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Treatment of suspected adrenal crisis is",
+          "sha256": "cdac4e943af258539b45fc2ae3b68abba24ad3495c9c2afdb666866b588b962f"
+        }
+      ]
+    },
+    "study/H80s/sentence/5887335ec879b7f14442@5887335ec879b7f1444293150e22f3849f553534ccba748be0791923ed409949": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Primary adrenal insufficiency may develop owing",
+      "sha256": "35e25e0c94ca388a454c709caeb07c673669ab111cef321ef9661fbbb289aa9b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Impaired adrenal steroid synthesis occurs in",
+          "sha256": "65e625632d7e57fac1901d130b5acde888f1314c007761f19435e89d63f1b8d0"
+        }
+      ]
+    },
+    "study/H80s/sentence/7b71e967fc529d2bd19d@7b71e967fc529d2bd19d9d66024fcd942fe9f4349b54499734473f2ac04ff9e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Megestrol acetate used to manage cancer",
+      "sha256": "9abcb88866b3c45579277e6a3062a63de10da99306efe2ad53db28cd0306413d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Patients taking megestrol may develop adrenal",
+          "sha256": "705b56115e294a3f53383b0adf6ebc5914ad334e815357b80e2220e1fe70bf8a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Paradoxically some patients may develop Cushing's",
+          "sha256": "4dc0998202d8e71a0b6064700bed61343db495b7a6c88cb40606c530633b372d"
+        }
+      ]
+    },
+    "study/H80s/sentence/9be46af34c61c1ef6fad@9be46af34c61c1ef6fad5e8c5706bb324b1b46198c53038d56718bc31c0ba74c": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Ipilimumab an anti-CTLA-4 antibody used for",
+      "sha256": "c66e1f6e1ad932d3aedcf50b13cf372562781ee4e628c7a40621e8b4140d930f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Ipilimumab-associated hypophysitis symptoms occur at an",
+          "sha256": "f0f59bfccbaf6c6e5d5a0295777623a9c2cc8447517d1e773781a6245de2af5d"
+        }
+      ]
+    },
+    "study/H80s/sentence/35d07771d989c9250b57@35d07771d989c9250b574fb9adae7ffd6a8845f445bf22eca0014be4cc1d74ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Pituitary dysfunction is usually permanent requiring",
+      "sha256": "85053b5f8bee62f98833deaee7bab5e38687b9c8a70030b9bff9af35b715135b"
+    },
+    "study/H80s/sentence/c832b27ee6156dd9e107@c832b27ee6156dd9e1077a03fec1bb8caa6a56fcf547a09a0053d6e5e251316f": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Other checkpoint inhibitors such as monoclonal",
+      "sha256": "ec675a510abed1040d098abe5a01a46c5041629e4a0c2303c96e612b5c574502",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Autoimmune adrenalitis is more frequent with",
+          "sha256": "527583a5dc08ca047c470a2b3a35b2e68925ecbb5db87938bb4e76d8c5249d33"
+        }
+      ]
+    },
+    "study/H80s/sentence/f67f9dc50df2a4a0fb51@f67f9dc50df2a4a0fb51a67f515721859db5537a24c147bb5884e9ed3c8c9910": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "TREATMENT-RELATED EMERGENCIES TUMOR LYSIS SYNDROME Tumor",
+      "sha256": "821cdea6e29620da82c8f2dad969eee4d47c0ccc510c5881b27875cb8cb4f363"
+    },
+    "study/H80s/sentence/3eea8ec8c6941ba63bd8@3eea8ec8c6941ba63bd8386a0d2fa732e098b9d1f9db9b4320e961092aa47515": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Acidosis may also develop",
+      "sha256": "f5763a25cc8384d9ea74c3f5257cf792a352e3b99fb0166c0292ce438fd6b0d6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Acute renal failure occurs frequently",
+          "sha256": "db8d008f07a88bcb3717bbed9bd4735280497da7521545a2aec56acb851cdfce"
+        }
+      ]
+    },
+    "study/H80s/sentence/f46e5b5ba94032f97254@f46e5b5ba94032f972545012f37a9fb7215c24801cd7441f8d719b17b58abea6": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "TLS usually occurs during or shortly",
+      "sha256": "1a1222eda76b2de06627dc1e065e633be32254faa9cb3334b620ea3592261696"
+    },
+    "study/H80s/sentence/ee68b8b83ea59715c211@ee68b8b83ea59715c21109d2b1fdc26896821f8dfa7330e6777ee31f5c2ab6ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Rarely spontaneous necrosis of malignancies causes",
+      "sha256": "13bc29c89bb1df90ebdaccb4d23d7027b5efea7d5eb2d1e23cdb8b7f3a7e3861"
+    },
+    "study/H80s/sentence/de04d2eb132eced63d8c@de04d2eb132eced63d8c42c641bb7153b25115edfc34f65a98454ad095a5446b": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "TLS is most often associated with",
+      "sha256": "9c336051cd4ec38ccd03c55171ad8bebdb88774201f8e97c03206635dfbf918b"
+    },
+    "study/H80s/sentence/d2c364d9f18fa3877e11@d2c364d9f18fa3877e11350d3ba46f45b16a80b34a10b9518218526896bc9960": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "This syndrome is increased in frequency",
+      "sha256": "1dab8af00ea93a766d38aecc93080295d7a611262f465fb4f61ba1ce640f4f94",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "TLS has been observed with administration",
+          "sha256": "d864b15a537fc99a269ba1948ecd4c06f12facc84e91fa3e8dbf2c3af3989ca1"
+        }
+      ]
+    },
+    "study/H80s/sentence/5399be7f68b2ac00e61a@5399be7f68b2ac00e61a5a8cb9e114c977a57d1d621a73ee75a4cfe4d877b1bf": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Hyperuricemia may be present at the",
+      "sha256": "b2efc344200da98d2d2511433c8f966f25567dcbd64cb4826b343204377d2ef8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Other events may lead to renal",
+          "sha256": "866715a9877970a56aeeff84f6ba9ef7b76718b290c86e62b277fe648b82db1d"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Soluble uric acid may induce hemodynamic",
+          "sha256": "4d16dcfe4588411cc75dafb72a92e4a5d5be4ae3eda43033c9928728839f680e"
+        }
+      ]
+    },
+    "study/H80s/sentence/2412e4d9f1cc6a77f655@2412e4d9f1cc6a77f655fad423ac84c48fb73c2d1ed761ad9cb8b5a7383c562c": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "The ratio of urinary uric acid",
+      "sha256": "1721a3debcabaabd7e8bce6f49a79d2befc45bf96e07a193cbce13550035da57"
+    },
+    "study/H80s/sentence/e5ff0d7ce1a3df1ada36@e5ff0d7ce1a3df1ada364be9bb72aebd50f055dc2b1754249c63bf39e9ee96f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Hyperphosphatemia which can be caused by",
+      "sha256": "c9abafca3a1497721a64298897b03094707b68f3cb701ad5257b509d95e92595",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Deposition of calcium phosphate in the",
+          "sha256": "e2bc94d16bde47fa374b47a5e5efda16dc9c3fef953b46d380aceb89ce5f00e5"
+        }
+      ]
+    },
+    "study/H80s/sentence/579af77745c8c1e1ce61@579af77745c8c1e1ce61b8416612c11142e36d9af4622a66975e61e84d3a414e": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Potassium is the principal intracellular cation",
+      "sha256": "116b6b9834958984d5bbe557590b4db4f89f8c544b1cd4d98ca0f2c4711a8a95",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Hyperkalemia in patients with renal failure",
+          "sha256": "120607aa8bb5c60d54284cb018d507cd8f4fbf634970ec6886bf1ad4c6ed1448"
+        }
+      ]
+    },
+    "study/H80s/sentence/a7c4d51fd5f76bc2673a@a7c4d51fd5f76bc2673a6f597d9d658bc2d236ef0bbe71e1e5e6b9dc9a8b535b": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "The likelihood that TLS will occur",
+      "sha256": "e8007f42ae061fc8749723afd6580f10fa00ab43b9b71e6c16b66b05476d4448",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 593",
+          "firstSix": "Hyperuricemia and high serum levels of",
+          "sha256": "8419a7b5058ff31edb5d8e8b4f507902f78c394223afc5ce59dfd8d7f90694d8"
+        }
+      ]
+    },
+    "study/H80s/sentence/38b1284a5f20de98a99e@38b1284a5f20de98a99e3969c3af8e2a6b0e52ec4d97f1461ef87cbf103d77c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "The patient develops right lower quadrant",
+      "sha256": "5af53ddfd3cc6388b2b3f724d52cd7dc6e062b585c3f7a3dc2440beabd4fc80c"
+    },
+    "study/H80s/sentence/1823509c06dda4b80bc5@1823509c06dda4b80bc5924ca5fa51691849c0f3ffede137e2452272547ad17c": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "The patient develops right lower quadrant",
+      "sha256": "5af53ddfd3cc6388b2b3f724d52cd7dc6e062b585c3f7a3dc2440beabd4fc80c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 597",
+          "firstSix": "Watery diarrhea often containing sloughed mucosa",
+          "sha256": "8e08c4904184383c04a5f3bbfed162ca815c72208dd6153710450d5cf99d06de"
+        }
+      ]
+    },
+    "study/H80s/sentence/3f6a89a1bf37654f572a@3f6a89a1bf37654f572a2213f8bde00ddaa4ac7ff4f09fd06173fc9d1aa5502a": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "NEUTROPENIC ENTEROCOLITIS Neutropenic enterocolitis typhlitis is",
+      "sha256": "e122dc32414643903976f78105ef11e1e540f34ab1f86e28ec0a84cb4652f998"
+    },
+    "study/H80s/sentence/0b770359beede0c6f5b5@0b770359beede0c6f5b512f8b374c78d73aa71a18df1202bdc8698436ce67a64": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "This complication has also been seen",
+      "sha256": "b453b516fba60d061009aa03c98610917d2c7de84ab1e700accbfd7f54014742",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 597",
+          "firstSix": "It also has been reported in",
+          "sha256": "a4e43d22c8c042b4feaec28fcaefa21bd35cebd080dae63a071067365df1340b"
+        }
+      ]
+    },
+    "study/H80s/sentence/5f6d1607e54971ce761e@5f6d1607e54971ce761efd8754a6e3691c46b59dfb0016552cc6bf1f296e5107": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Plain abdominal films are generally of",
+      "sha256": "a08cf302c3407bb48b0521ba42f12faca5d9882a779666c4634de03a218bb595"
+    },
+    "study/H80s/sentence/0fff91a9f408b1e9aa28@0fff91a9f408b1e9aa28c72bf6f603d7ad544e5a4a3762085d897ca53b315963": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Plain abdominal films are generally of",
+      "sha256": "a08cf302c3407bb48b0521ba42f12faca5d9882a779666c4634de03a218bb595"
+    },
+    "study/H80s/sentence/b22d770b70a601799bfd@b22d770b70a601799bfd6194aaa2fb47bd14c8505256404ad0ad3ddf260cfdcd": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Pneumatosis intestinalis is a more specific",
+      "sha256": "0ac5986c172d9f62927feca1820dde6a42a17fe8553fc6635acbedc4df7115e0"
+    },
+    "study/H80s/sentence/466acf9c0f6580b7d856@466acf9c0f6580b7d85627228e4ab5500ff4d79cb4b3e76c92671de6e98e8315": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "The combined involvement of the small",
+      "sha256": "7d395dd55cd31b2a08c5e263af51d94d3000051ab5eaf38da8b095c9460d8b72"
+    },
+    "study/H80s/sentence/03c9209c8ed1e557d7e2@03c9209c8ed1e557d7e226a1714c215352aa0105441a6d60d011814d392bc54f": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Patients with bowel wall thickness 10",
+      "sha256": "318bc4966c02ad4f807bd4d83e91957fb0dc0b7c3cf264492482646b6cf6fed4"
+    },
+    "study/H80s/sentence/54740c8847bef8608d22@54740c8847bef8608d22d8068387f0f3d041101bb9a6d0dfad143baab8ae6938": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Rapid institution of broad-spectrum antibiotics bowel",
+      "sha256": "530596a0bf96a09138174998db8ab2c3f48400ee969cae573456f2e14d55595b"
+    },
+    "study/H80s/sentence/06fd7569b7d8570b461a@06fd7569b7d8570b461a0ef0e9a107c9dca46b5cc294ee1d7fd8ca839740f774": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Use of myeloid growth factors improved",
+      "sha256": "640cc9a53d1b92e1bff262e6aba984dd948e0a8a2ca9d224ef93bf9548f07e7b"
+    },
+    "study/H80s/sentence/a057e65fe093dbe14ff8@a057e65fe093dbe14ff8b93f05ef168a44f51ed92ba3e2841c417bb9c931d662": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Antibiotic coverage for C difficile should",
+      "sha256": "1c9d25c20c01fb2dc41dd2128d201a99eca336e55f9531a76548473d633a8f6e"
+    },
+    "study/H80s/sentence/c627069ee3fbe9752092@c627069ee3fbe9752092e9eec95fd0a936060f9f3da2c524eb1c6839958cbe77": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Surgical intervention is reserved for severe",
+      "sha256": "f1c8b116d5a7d559b1ef503fc2d176f3ad409cdf76bc05a35767943da3bb86e8"
+    },
+    "study/H80s/sentence/429f08e3288f469202a0@429f08e3288f469202a0a65301a2e13e30700987c9d8ec71cce4a681d9995da6": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "The pathogenesis is thought to be",
+      "sha256": "c14bce9d06215718e26e19d11bf088343f63941c883696a8f50e5ad10e8dd8ae"
+    },
+    "study/H80s/sentence/70a84c00dd1f5b959084@70a84c00dd1f5b9590840d9774bf7ad405edb2ba8a8b6d96e2e03e00a3c88410": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "594 PART 4 Oncology and Hematology",
+      "sha256": "c6eff3ea290e32c77c42f8aebe843b87ef445abaadec759cbda0df14ebb7b463"
+    },
+    "study/H80s/sentence/c2f4b660e13e2266dfcb@c2f4b660e13e2266dfcbead64c5d715d60be150cdd039aff33b90caca2a76c2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Bronchospasm and hypotension occur in 1",
+      "sha256": "e90a490cbd8d843a301247ecd1dc673596c1484196d38e2de7ee3bcdc5333080"
+    },
+    "study/H80s/sentence/2c5fde3d3cc467780f29@2c5fde3d3cc467780f296dd051783603911c7184d21070594823b4743118da17": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Although its origins are not completely",
+      "sha256": "c2db571cfe8eea06f759b3f92001fb015f843d40ca205f0dd61ccb8577fad237",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "The most common acute toxicity of",
+          "sha256": "60aadbb2375e170986c689bb692f601e80f6f410b586c78c4711a4216c54b47e"
+        }
+      ]
+    },
+    "study/H80s/sentence/5d2ccbaaa074f46ca1b0@5d2ccbaaa074f46ca1b039ec205dfff4036b1073cd9bc8e1e2d499fdce556111": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "The pathogenesis is thought to be",
+      "sha256": "c14bce9d06215718e26e19d11bf088343f63941c883696a8f50e5ad10e8dd8ae",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 594",
+          "firstSix": "Although its origins are not completely",
+          "sha256": "c2db571cfe8eea06f759b3f92001fb015f843d40ca205f0dd61ccb8577fad237"
+        }
+      ]
+    },
+    "study/H80s/sentence/20a661814a461bdc593b@20a661814a461bdc593ba9faa6f9792db50f1bac2e88b99fdd534309d00156f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Hemophagocytic lymphohistiocytosis HLH macrophage activation syndrome",
+      "sha256": "188413cae145973f6069bd8cffea2f1325246213a4325b6d4ccfa1b3982b679b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "CAR T cell associated CRS may",
+          "sha256": "c80e2efa7663b963723dc5cd70681468d00fa75136c47cd753cc11bd6d631f58"
+        }
+      ]
+    },
+    "study/H80s/sentence/b12f9dad354694832ab4@b12f9dad354694832ab4843f5068685d67158e237cedf289ea09cf57c2bbc0e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Severe CRS may require intensive support",
+      "sha256": "85983698bf4275db603b387a56bc5db2f9a25d4836ece77a5c1f42076fa4a397",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 594",
+          "firstSix": "Tocilizumab prevents IL-6 binding to both",
+          "sha256": "a472aa7a0ef9c10c94109a91b01c2ea8cd21235f80f460c21e1c9c82e7e6e6d5"
+        }
+      ]
+    },
+    "study/H80s/sentence/bcb4de319ae71d1eb4c2@bcb4de319ae71d1eb4c221994700824b63389d5c90b3074f1afde17fa6cdf765": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Other cytokine-directed therapies such as siltuximab",
+      "sha256": "6bc391c3300f38e68ba7bb7f36e4dc2fd524ab54b329aff7d7c85b792f58fcb0"
+    },
+    "study/H80s/sentence/dd570e7013d6a2c79bf8@dd570e7013d6a2c79bf8b09102136089a9874d0e69daf32f9102227917e1b485": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "HEMOLYTIC-UREMIC SYNDROME Malignancy can induce hemolytic-uremic",
+      "sha256": "4743ec03d67d83b764a3c1a97e8318697492f095c687bd241176c22255f809dc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "HUS syndromes have been reported with",
+          "sha256": "19a447d48e9f7944c3cd8e5468509e43e5c335709369a22e1c4ad2fe8792cbdb"
+        }
+      ]
+    },
+    "study/H80s/sentence/1642245e1eb335f8d19a@1642245e1eb335f8d19ae07874e59c27b86c6fc901a9fbe99a270d2ac27842a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "HUS usually has its onset 4",
+      "sha256": "c644282559ae3a005cae5a716a8502c44d141c04836db90781247f0f6f3a54e0"
+    },
+    "study/H80s/sentence/7d86fa606c51c1ea5420@7d86fa606c51c1ea5420e0565d07df2f09cf7112c2c2ae5bac16ad4e813658a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Mitomycin and gemcitabine are the most",
+      "sha256": "85cb3ac786f3596b04406170ab2c6e3cfe0d9e5d62b74c4237c53a1af0ab2240"
+    },
+    "study/H80s/sentence/0e259d65e44f5e402748@0e259d65e44f5e402748e6c5ed262a737352788386634cbe4fa152a3dbd0131b": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Unlike mitomycin there is no clear-cut",
+      "sha256": "f69848d3fdf2a63aba2e2485c08b5b977d4b371edc1e64b7dc58c8f6e5d2ef8f"
+    },
+    "study/H80s/sentence/48a785dbf3fcb62f9555@48a785dbf3fcb62f9555281ba6797c51591d4f90429d77a5dd07790a161eb548": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "HUS and less commonly thrombotic thrombocytopenic",
+      "sha256": "6c3f6ae769c144a4da03c25784e6010857c8ec95af7e09cba319d1a015253b45",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "Raynaud's phenomenon is part of the",
+          "sha256": "aa5587f80496efe2916f3ef7062f661f6aa08d890c3742c8bf83586d43e66576"
+        }
+      ]
+    },
+    "study/H80s/sentence/2c42a1381d891915a044@2c42a1381d891915a0449ed29a58ebf25aa5fea7c1a55911c5d40649257dcfee": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Laboratory findings include severe to moderate",
+      "sha256": "5ec5dedd500fa526ec40e9e399c2fa4b0887270b9467fd8b5bc5da4794cabac0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "The serum bilirubin level is usually",
+          "sha256": "0a90d789916e13eb2ac7055a26feb67b828847a7dbc28efeaefcb2a5e616a867"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "The Coombs test is negative",
+          "sha256": "d191745f2166257cf6c754f3707e2e4d2aa5afbd585d6ea6df54c49cdd9f8b5f"
+        }
+      ]
+    },
+    "study/H80s/sentence/0ab2d2c160a28812b034@0ab2d2c160a28812b03489c9838ab3e22ed0a29a58fdae2291d85e00a8902548": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "The white cell count is usually",
+      "sha256": "a59068b5a38c6cb8304c6527ea67bd1bcd89e2fe69c084135518394ed1c05e38"
+    },
+    "study/H80s/sentence/0870f49190a92fc43a41@0870f49190a92fc43a416fd9f1e13ecc1616dad6d304b570ee739ae94611ac1b": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "HUS is characterized by microangiopathic hemolytic",
+      "sha256": "85e6891ce18de6195cc64770603230c261c6d55a8c172fb3f56969abf928eb06",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "Systemic hypertension and pulmonary edema frequently",
+          "sha256": "afbfb8e8fd9f1ec8aaab228124fecb0ac4ff810f072bc63d4a99148cac728169"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "The serum creatinine level is elevated",
+          "sha256": "b6324b8a421af5172f8577bd3c7a176ec29c27e06609b68bf873a5b937aaab53"
+        }
+      ]
+    },
+    "study/H80s/sentence/04bc6b152b248734e3ad@04bc6b152b248734e3adc1dbe0b1cb2d0dde979894838d10ae1eb74099c15467": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Severe hypertension pulmonary edema and rapid",
+      "sha256": "4a0fc1113102022476d55d3ed70a1e1791f94e1b6efb6bb8935fd7ad6b1809c6"
+    },
+    "study/H80s/sentence/8d94ad8e484b998c1710@8d94ad8e484b998c1710bfae04ae04f46e22f07b5e8c3007b3e65acdb4649b6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "The outcome with plasma exchange is",
+      "sha256": "3e0ce63faa733f50f3165e9093bcdcf8c5b40254439b4bd3f0a71cf035bde843"
+    },
+    "study/H80s/sentence/b690fc463fe903ca8c31@b690fc463fe903ca8c31a3eb4d1ca088ce74676765a1292349546cc8ccec762a": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Rituximab is successfully used in patients",
+      "sha256": "9234562cfe0d1c9b275c049913067ce527502de6c8c522c011df7889dbf99893",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "Eculizumab a complement inhibitor is now",
+          "sha256": "cca35b1bcc11dad24fdbee8529bd4b296d118b5d046fb51c74c56317e4c16e69"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "Ravulizumab a humanized monoclonal antibody that",
+          "sha256": "3ccafb11e8758bd0ece6929f11166ef5d7392f0f12c683057c99f6c37f4459c8"
+        }
+      ]
+    },
+    "study/H80s/sentence/55bc60e5d44122f0e2e0@55bc60e5d44122f0e2e0633f2c77e24aea87235a4017493272c266babc070e1e": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Vaccination against Neisseria meningitis is mandatory",
+      "sha256": "5c3258a36b8a3d568d70c2c1e324ed4da802062681f47e683446f8bbad4efc2a"
+    },
+    "study/H80s/sentence/cd3bfc8c7ddd4e8106c5@cd3bfc8c7ddd4e8106c5bc1254b9df0951b82ff997192624caa411c4b935b910": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "The cause may be multifactorial however",
+      "sha256": "2750c4efc3f11b62d30cba9327df34cf5721b935d73ca729ca63c79da3d0bd0d"
+    },
+    "study/H80s/sentence/44ac4806ff8a17dd0db7@44ac4806ff8a17dd0db79c4be47dfa135f2e5204f10470191d4a6235885cabfa": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Several cytotoxic agents such as bleomycin",
+      "sha256": "00b6b9ce266381ba0352c4977fae06e9b6a01aacb6a6ed401d5d0e1563a5630f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "The most frequent presentations are interstitial",
+          "sha256": "6c839fce7c24c791e8e241bd5ec86ca92d16b40febbdd30f65318e3419784509"
+        }
+      ]
+    },
+    "study/H80s/sentence/d81bd12db01774ffa27d@d81bd12db01774ffa27d5cf6e790f5f3d2991530978b12657f4b5fb9e224a90f": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Patients should always be managed with",
+      "sha256": "b5cad055db6ecfdb69091f6869c1c801bcfbeaa1d39844858c859771267c961a"
+    },
+    "study/H80s/sentence/0ae216d98749ce271bd6@0ae216d98749ce271bd6f8c034506e8a515901a8f924601695dfb7113e7eeb7a": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Supplemental oxygen may potentiate the effects",
+      "sha256": "7cb1e90a0afdebb7a1aea0aaa8893ded96b2e43b53368d4a11db544ef89a450d"
+    },
+    "study/H80s/sentence/af20d63974826caa3987@af20d63974826caa3987d4aa2a4bf004c9a7ef4320679ff11823c636371d0426": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Molecular targeted agents imatinib erlotinib and",
+      "sha256": "6c438a6accc6f01d146e4fadfc93619b278045ac964be155f16f7435aceb1ed7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "Temsirolimus and everolimus both esters of",
+          "sha256": "26c71e8b8a9ea28440e346960bcfd2b1da55a3d08ba8c04702332e14c8fd547c"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 596",
+          "firstSix": "HER2-targeting ADC trastuzumab-deruxtecan carries a known",
+          "sha256": "c9f199ce247446be45e2821e633f87a44b96541203125f8abe04ea29ce9459a4"
+        }
+      ]
+    },
+    "study/H80s/sentence/43f20ae3f98553304578@43f20ae3f98553304578de7c03d8f954d21e0f7676b69e7401083e4865c4277b": {
+      "source": "Harrison 22e",
+      "locator": "p. 595",
+      "firstSix": "Osimertinib may cause transient pulmonary opacities",
+      "sha256": "42dbcfb5f850c9014c43bf72ab9a856fd9a19996fd912fd1a9af7fdef9869004",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "TPOs are characterized asymptomatic and localized",
+          "sha256": "3632090cf2df86fb55bce98e1684a1f9de97a7671e34f4505e1c20aabef13780"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "TPOs typically resolve during continued osimertinib",
+          "sha256": "48d888d7e1c263acd166fae8b4d711a133ab4fa6a3189d16669e92e4b9d33f07"
+        }
+      ]
+    },
+    "study/H80s/sentence/ab039e6441d9174e5cda@ab039e6441d9174e5cdae5e2bae557f6bdb8766a584c72ff4e3ef54fd0541534": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "Immunemediated pneumonitis is rare 10 but",
+      "sha256": "7fdace7d767771d3aa4eeb61dc230273b211c32ab6b814fff2a6bee8a67eba27"
+    },
+    "study/H80s/sentence/091ce6f7450d4053be1c@091ce6f7450d4053be1c04807f3727a04edcf69d3da72f48b9865bc1fffa754e": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "Chest CT manifestations of COVID-19 include",
+      "sha256": "cbe9d3941424ad3e1e95f40a7b0fc42e6a92bdde6274684796bd9ddb1defc95c"
+    },
+    "study/H80s/sentence/95c53d5f220b1abf9a3d@95c53d5f220b1abf9a3d938bf57546069d34152a91d0e1b5526cbacab62bae49": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "Treatment of immune-mediated pneumonitis includes temporary",
+      "sha256": "875b445a6e1351222611e1f50fb84db676e6d9275e95bf1152a67b4124ed7b6d"
+    },
+    "study/H80s/sentence/e65752821a713dcfc428@e65752821a713dcfc4281ac54933f05bee06b6e43ed71499a407d4c0ff03a06c": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "Radiation pneumonitis usually develops 2 6",
+      "sha256": "a5061dee95f77ac79afbbf7528e8383811f29ea311a704494e1042c25a884b3a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 596",
+          "firstSix": "The infiltrate and tissue damage usually",
+          "sha256": "6c238f65f17b5e754a99a23c007f17aa88696e7edafae154c8cbaf21c511cc6a"
+        }
+      ]
+    },
+    "study/H80s/sentence/a1c5fd953aea29484023@a1c5fd953aea294840232d919be0f7076f3317fd96612e421345dfb0d44a8c32": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "Asymptomatic infiltrates found incidentally after radiation",
+      "sha256": "f283fe718f187f91e0f8817ed051efe5f0ae0f65acf85a6009fbfa10690a3fe5"
+    },
+    "study/H80s/sentence/d2aae66adf0433ae52f7@d2aae66adf0433ae52f78cb250f71afdbcf4f2f7398b3ba468a9c1576638ac62": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "However prednisone should be administered to",
+      "sha256": "7901c1423f974f6d27970c8adec456e695b4a66e7bbeda14de2348f99eb4e44d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 596",
+          "firstSix": "The dosage should be tapered slowly",
+          "sha256": "80070d2fb516f4945ffffa0039749cdaa4ffd4e9961c7f91a09519078182a28e"
+        }
+      ]
+    },
+    "study/H80s/sentence/87d83d0bb46f2a095f5b@87d83d0bb46f2a095f5b4472404167924900112ffc88f7dbf0a6983facd0cb83": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "HEMORRHAGIC CYSTITIS Hemorrhagic cystitis is characterized",
+      "sha256": "86ab06e347830c56bfdafd35badb7c37efa802a0c05902e4e7cce6318f5008f4"
+    },
+    "study/H80s/sentence/ef8be57f9613cb409d47@ef8be57f9613cb409d47e714d28edda0fe081e8df3a547e073b835627045b77b": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Both cyclophosphamide and ifosfamide are metabolized",
+      "sha256": "f8adf5b96f32436dbcfc1123e26786f27a841dcd03c030ce912699dff1d58690"
+    },
+    "study/H80s/sentence/2d762bd4d198cb26d50d@2d762bd4d198cb26d50d66d499f98111a0797784edd88a72720a7ce453e78cf0": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Maintaining a high rate of urine",
+      "sha256": "a7040383ebe640d63b278210a30624f9c34d548b440c29d17be429d1db1aa94d"
+    },
+    "study/H80s/sentence/2261f221de1ad4353203@2261f221de1ad4353203fc0c45e1f6de7a7014c130ef7d4f9a6de960ac70a6de": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Mesna usually is given three times",
+      "sha256": "9310fc3204e97b9bdeb622f2f6d5ebfdb77e34f1023e5cae6ad7ad0a89396ded"
+    },
+    "study/H80s/sentence/c8d5b726961236198607@c8d5b72696123619860783e30b356948bb882b800286f267148974b20f1b53c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "If conservative management is not effective",
+      "sha256": "3b00d78c3a6b5887b0592bf03055358b05982352c029aeed1bbd73a1e5e08722"
+    },
+    "study/H80s/sentence/b89a1c01538273052333@b89a1c01538273052333ca6a6828541908d58b43f919b1fb3370cffffc696b97": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "N-Acetylcysteine may also be an effective",
+      "sha256": "227434b236fda0c8abed1931c76bde2554948d2b792c77a7f8579a9f57197eb4"
+    },
+    "study/H80s/sentence/6e26a0c4c27d95c382a7@6e26a0c4c27d95c382a72ecca5eeadbccffc643ef8a1e354f9d3db25c0539b4c": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Prostaglandin carboprost can inhibit the process",
+      "sha256": "bd7a1a818253027b1c7d40da07fc66db8678c5c8f5a49b825d1087a853c3b724"
+    },
+    "study/H80s/sentence/4d5a7ea7b08aa8678c03@4d5a7ea7b08aa8678c03f2f09649c820ec69a3cb2cf484f3c0ed1ebce1f9166f": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "In the BMT setting early-onset hemorrhagic",
+      "sha256": "5a7be2342a44014268e868258b341e25f8ee27fa9e9f5e0d62761b776e617e6c"
+    },
+    "study/H80s/sentence/64b8e37a4b2af1fc019c@64b8e37a4b2af1fc019c8efb9f5ba0a4f7d76a66cdc916df6487d0d5b3d15afc": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Hyperbaric oxygen therapy has been used",
+      "sha256": "dcb4c2e20f7c275147c266190c7fbeab6583ab8259d43842da04187af9e451ad"
+    },
+    "study/H80s/sentence/9b2e75dc8c22cf5b1e68@9b2e75dc8c22cf5b1e68673bffe2dd780dfe7c4a3c70e916e47c912b589b6e21": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Hyperbaric oxygen therapy has been used",
+      "sha256": "dcb4c2e20f7c275147c266190c7fbeab6583ab8259d43842da04187af9e451ad"
+    },
+    "study/H80s/sentence/79bbc9a97675697c074c@79bbc9a97675697c074c1fad264a903406b4511b380d4bb1e8c4a0782d5ccd4f": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Hypersensitivity reactions to some drugs such",
+      "sha256": "54df7c9b8c6bff0901d5f5a51632ca4ac51b6928ab9378e4952c3e023af388e5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 597",
+          "firstSix": "Hypersensitivity to platinum compounds occurs after",
+          "sha256": "fa96eaf1fe93931615539791a68ee3095834aab27ccc016895c3619d8fccbdcc"
+        }
+      ]
+    },
+    "study/H80s/sentence/49e18893205bdc9a22b3@49e18893205bdc9a22b3684d45cbec5624ddb12ecba11073e24012f4a837bce7": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Hypersensitivity reactions to some drugs such",
+      "sha256": "54df7c9b8c6bff0901d5f5a51632ca4ac51b6928ab9378e4952c3e023af388e5"
+    },
+    "study/H80s/sentence/092a5cabb4116381d9bf@092a5cabb4116381d9bfd419f8190f9b383c3ae2edb677e906f9ba0d47943f4f": {
+      "source": "Harrison 22e",
+      "locator": "p. 598",
+      "firstSix": "598 PART 4 Oncology and Hematology",
+      "sha256": "b400756b23b2485ad563d09da831428b8822e6f2105741c6cc9b8c8faa5e4e03"
+    },
+    "study/H80s/sentence/20253e178fcf0e8a39e5@20253e178fcf0e8a39e53cd64f8ac5e64895a58fd53ed3311724cf5f41ac451b": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Hypersensitivity to platinum compounds occurs after",
+      "sha256": "fa96eaf1fe93931615539791a68ee3095834aab27ccc016895c3619d8fccbdcc"
+    },
+    "study/H80s/sentence/4b5aa7d77e520ab13aa7@4b5aa7d77e520ab13aa76c63b326e0438d21878df58e425073b9ea2c4d8fe2f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 597",
+      "firstSix": "Skin testing may identify patients with",
+      "sha256": "c7c49e27d62879f723e5c77b4fb7f563f70a45e5aa55258efaab3bd311d59b1e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 598",
+          "firstSix": "Skin testing is used to assess",
+          "sha256": "8ef88369c771be61a14314c991b066a3fcbefd976c23296c4a7ac2e459abb552"
+        }
+      ]
+    },
+    "study/H80s/sentence/a1f690d85f73b1cc9229@a1f690d85f73b1cc9229fd1e0cfd6c9bac1234a316f9c819e39d1b4c10b1096d": {
+      "source": "Harrison 22e",
+      "locator": "p. 598",
+      "firstSix": "Increased tryptase levels indicate underlying mast",
+      "sha256": "9807d48e3eb572840a144f0ef9dfd10caf966f4e8e4fee30f5cf7d3acddb226b"
+    },
+    "study/H80s/sentence/41a0c40bb72d366d9966@41a0c40bb72d366d9966833fc76ff67e0fd455c8b641de79016e5840af1e2375": {
+      "source": "Harrison 22e",
+      "locator": "p. 598",
+      "firstSix": "In these cases rapid desensitization in",
+      "sha256": "ec7ed9cea9a04d577dbdd83e22c1085a5e7536a9e868f0cc01fe0b81f94d48ba",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 598",
+          "firstSix": "Candidate patients for desensitization include those",
+          "sha256": "7c00329d63c91563d6225db8bc0b07823749435a4a607702d9b782d8d72f75c1"
+        }
+      ]
     }
   },
   "corrections": {
@@ -460531,8 +462747,8 @@
       "change": "845ffc7795fb50d8267c51368694faf61ce918fa67ab5c0fc05fbb003f35285d"
     },
     "study/H80s": {
-      "issue": "prose-2512/s23/H80s",
-      "change": "dbdb0e2b7a1590b0a717363ff2796b62f601981ccf7d58b4b3619b5959a1089e"
+      "issue": "U2-H80s",
+      "change": "10ca7a7bf286049c2eae2106cbbd75985acc69719b9f2bef4205ec53f139186e"
     },
     "study/articles": {
       "issue": "AR001-C24",
