@@ -1445,7 +1445,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Exam: the Barthel Index represents what the patient “can do,” while the Functional Independence Measure (FIM) captures care burden. Now: score the Barthel Index from actual daily performance, not hypothetical ability.**\n\n**A. מדד ה -BARTHEL מבוסס על מדד ה- FIM.** The Barthel Index came first. The FIM was developed to address limitations of the earlier measure.\n**B. מדד FIM נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה BARTHEL נועד למדוד \"נטל טיפול\".** The FIM describes the type and amount of assistance needed. The Barthel Index also considers physical and verbal help.\n**C. מדד BARTHEL נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה FIM נועד למדוד \"נטל טיפול\".** The Barthel Index covers daily tasks such as feeding and transfers. The FIM grades the burden of providing the help those tasks require.\n**D. מדד ה- BARHEL הוא מדד בעל אמינות גבוהה יותר לעומת FIM.** In comparisons with the Barthel and Katz scales, the FIM scored highest for reliability, validity and responsiveness to change.\n\nTrap: A patient who transfers only under supervision is not independent on the Barthel Index. Ask what happened over the last 24 to 48 hours.\n\nReference · Cournan, Rehabilitation Nursing 2011, PDF pp. 2–4, Table 1. Barthel Index guidelines, Acta Medica Philippina 2024, Appendix, PDF p. 10.",
+    "explanation": "**The Barthel Index was designed to measure what a patient can do. The Functional Independence Measure (FIM) measures the burden of care, which is the type and amount of help he needs.**\n\n**A. מדד ה -BARTHEL מבוסס על מדד ה- FIM.** The Barthel Index came first. The FIM was developed to address limitations of the earlier measure.\n**B. מדד FIM נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה BARTHEL נועד למדוד \"נטל טיפול\".** This is the right pair with the names exchanged. The FIM was built around the help a person needs for basic activities, so the burden of care belongs to the FIM and not to the Barthel Index.\n**C. מדד BARTHEL נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה FIM נועד למדוד \"נטל טיפול\".** The Barthel Index scores 10 daily tasks, such as feeding and stairs, from 0 for dependence to 100 for full independence. The FIM grades 18 items on 7 levels, and the grade follows the amount of help the patient needs.\n**D. מדד ה- BARHEL הוא מדד בעל אמינות גבוהה יותר לעומת FIM.** In comparisons with the Barthel and Katz scales, the FIM scored highest for reliability, validity and responsiveness to change.\n\nTrap: It is tempting to think that the FIM shows what the patient can do, because its name speaks of functional independence. It was designed to show how much help he needs.\n\nCurrent practice: The scoring rules of the Barthel Index, as reprinted in 2024, record what a patient does, not what he could do, usually over the preceding 24 to 48 hours. A patient who needs supervision, for example to transfer, is not independent.\n\nReference · Cournan, Rehabilitation Nursing 2011, PDF pp. 2–4, Table 1; Barthel Index scoring rules, reprinted in Catalan and Ignacio, Acta Medica Philippina 2024, Appendix A, PDF p. 10.",
     "ref": "Use of the Functional Independence Measure",
     "images": [],
     "topic": 36,
@@ -1469,14 +1469,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מדד FIM נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה BARTHEL נועד למדוד \"נטל טיפול\".** The FIM describes the type and amount of assistance needed. The Barthel Index also considers physical and verbal help."
+          "body": ". מדד FIM נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה BARTHEL נועד למדוד \"נטל טיפול\".** This is the right pair with the names exchanged. The FIM was built around the help a person needs for basic activities, so the burden of care belongs to the FIM and not to the Barthel Index."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מדד BARTHEL נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה FIM נועד למדוד \"נטל טיפול\".** The Barthel Index covers daily tasks such as feeding and transfers. The FIM grades the burden of providing the help those tasks require."
+          "body": ". מדד BARTHEL נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה FIM נועד למדוד \"נטל טיפול\".** The Barthel Index scores 10 daily tasks, such as feeding and stairs, from 0 for dependence to 100 for full independence. The FIM grades 18 items on 7 levels, and the grade follows the amount of help the patient needs."
         }
       ],
       [
@@ -1489,7 +1489,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Exam: the Barthel Index represents what the patient “can do,” while the Functional Independence Measure (FIM) captures care burden. Now: score the Barthel Index from actual daily performance, not hypothetical ability.**\n"
+        "text": "**The Barthel Index was designed to measure what a patient can do. The Functional Independence Measure (FIM) measures the burden of care, which is the type and amount of help he needs.**\n"
       },
       {
         "options": [
@@ -1512,7 +1512,7 @@
         ]
       },
       {
-        "text": "\nTrap: A patient who transfers only under supervision is not independent on the Barthel Index. Ask what happened over the last 24 to 48 hours.\n\nReference · Cournan, Rehabilitation Nursing 2011, PDF pp. 2–4, Table 1. Barthel Index guidelines, Acta Medica Philippina 2024, Appendix, PDF p. 10."
+        "text": "\nTrap: It is tempting to think that the FIM shows what the patient can do, because its name speaks of functional independence. It was designed to show how much help he needs.\n\nCurrent practice: The scoring rules of the Barthel Index, as reprinted in 2024, record what a patient does, not what he could do, usually over the preceding 24 to 48 hours. A patient who needs supervision, for example to transfer, is not independent.\n\nReference · Cournan, Rehabilitation Nursing 2011, PDF pp. 2–4, Table 1; Barthel Index scoring rules, reprinted in Catalan and Ignacio, Acta Medica Philippina 2024, Appendix A, PDF p. 10."
       }
     ]
   },
@@ -5291,7 +5291,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**The break is below the trochanters. For this subtrochanteric fracture, an intramedullary nail reduces nonunion and reoperation compared with plates and screws.**\n\n**A. קיבוע פנימי (internal fixation) על ידי ברגים.** Screws alone suit a nondisplaced femoral neck fracture. The arrow points below the neck.\n**B. מסמור תוך לשדי (intramedullary nails).** In subtrochanteric fractures, nails lowered the risks of failure to unite and repeat surgery compared with plates and screws.\n**C. החלפת מפרק ירך (arthroplasty).** Replacement generally suits a displaced femoral neck fracture in an older adult. The femoral head and neck are intact here.\n**D. קיבוע פנימי (internal fixation) על ידי sliding hip screw.** A sliding hip screw is a cost-effective choice for a stable intertrochanteric fracture.\n\nTrap: Before choosing a sliding hip screw, check both the level and direction of the break. Even between the trochanters, reverse obliquity favors a nail.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 2, 6, 7, 8.",
+    "explanation": "**The break is below the trochanters. For this subtrochanteric fracture, an intramedullary nail reduces nonunion and reoperation compared with plates and screws.**\n\n**A. קיבוע פנימי (internal fixation) על ידי ברגים.** Screws alone suit a nondisplaced femoral neck fracture. The arrow points below the neck.\n**B. מסמור תוך לשדי (intramedullary nails).** The fragments of a subtrochanteric fracture are unstable, and up to 35% of fixations have been reported to fail. With a nail fewer fractures failed to unite and fewer needed repeat surgery than with plates and screws, although deaths and function at 1 year were similar.\n**C. החלפת מפרק ירך (arthroplasty).** Replacement generally suits a displaced femoral neck fracture in an older adult. The femoral head and neck are intact here.\n**D. קיבוע פנימי (internal fixation) על ידי sliding hip screw.** This break lies below the lesser trochanter, where the fragments are unstable. A sliding hip screw is a cost-effective choice for a stable intertrochanteric fracture.\n\nTrap: It is tempting to choose a sliding hip screw because the break is so close to the trochanters. Look at the level and the direction of the line: a nail is preferred below the lesser trochanter, and also between the trochanters when the line is reverse oblique.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 2, 6, 7, 8.",
     "ref": "Management of Acute Hip Fracture",
     "images": [
       "data/mcq/images/62a6efe67223b4c9d42f.png"
@@ -5318,7 +5318,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מסמור תוך לשדי (intramedullary nails).** In subtrochanteric fractures, nails lowered the risks of failure to unite and repeat surgery compared with plates and screws."
+          "body": ". מסמור תוך לשדי (intramedullary nails).** The fragments of a subtrochanteric fracture are unstable, and up to 35% of fixations have been reported to fail. With a nail fewer fractures failed to unite and fewer needed repeat surgery than with plates and screws, although deaths and function at 1 year were similar."
         }
       ],
       [
@@ -5332,7 +5332,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". קיבוע פנימי (internal fixation) על ידי sliding hip screw.** A sliding hip screw is a cost-effective choice for a stable intertrochanteric fracture."
+          "body": ". קיבוע פנימי (internal fixation) על ידי sliding hip screw.** This break lies below the lesser trochanter, where the fragments are unstable. A sliding hip screw is a cost-effective choice for a stable intertrochanteric fracture."
         }
       ]
     ],
@@ -5361,7 +5361,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing a sliding hip screw, check both the level and direction of the break. Even between the trochanters, reverse obliquity favors a nail.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 2, 6, 7, 8."
+        "text": "\nTrap: It is tempting to choose a sliding hip screw because the break is so close to the trochanters. Look at the level and the direction of the line: a nail is preferred below the lesser trochanter, and also between the trochanters when the line is reverse oblique.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 2, 6, 7, 8."
       }
     ]
   },
@@ -5658,7 +5658,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Exam: fasting glucose up to 150 mg/dL and pressure 140/80 mm Hg earned credit. Her independent function and intact cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n\n**A. גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The HbA1c goal below 7.5% matches her health group. The fasting and pressure values do not.\n**B. גלוקוז בצום עד 180, איזון לחצי דם של 150/90, HBA1C של מתחת ל- 8.5.** Fasting glucose up to 180 was intended for very complex or poor health.\n**C. גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower HbA1c goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden.\n**D. גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and HbA1c below 7.5%.\n\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nCurrent practice: The 2020 blood pressure goal for a healthy older adult was below 140/90 mm Hg. The 2027 American Diabetes Association goal for most older adults with diabetes is below 130/80 mm Hg if safe. A goal below 140/90 mm Hg may suit poor health, limited life expectancy or a high risk of adverse effects from treatment.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155. American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9.",
+    "explanation": "**She is independent, has intact cognition and few other illnesses, so the 2020 goals of a healthy older adult apply: HbA1c below 7.5%, not the looser 8.5% of very complex or poor health.**\n\n**A. גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** HbA1c below 7.5% is the goal of her health group. In the 2020 Standards a fasting limit of 150 mg/dL goes with HbA1c below 8.0%, in complex or intermediate health, such as at least three other chronic illnesses. The Endocrine Society also allows it for a healthy older adult on insulin, a sulfonylurea or a glinide.\n**B. גלוקוז בצום עד 180, איזון לחצי דם של 150/90, HBA1C של מתחת ל- 8.5.** These looser goals were for very complex or poor health, such as long-term care or moderate to severe cognitive impairment. She is independent and her cognition is intact.\n**C. גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** These limits are tighter than the 2020 goals for a healthy older adult, which were fasting glucose up to 130 mg/dL and pressure below 140/90. A lower HbA1c goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden.\n**D. גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** All three values are the 2020 goals for a healthy older adult: fasting glucose 90 to 130 mg/dL, pressure below 140/90 and HbA1c below 7.5%. She belongs to that group, so by the 2020 Standards this is the set that fits her.\n\nTrap: It is tempting to loosen her goals because she is 82. Age alone is a poor guide: her function, her cognition and her other illnesses decide.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option. In that row 150 mg/dL is the upper limit at bedtime.\n\nCurrent practice: In good health the 2027 Standards set fasting glucose 80 to 130, HbA1c below 7.0% to 7.5% and pressure below 130/80 if safe. Below 140/90 may suit poor health, limited life expectancy or high risk of side effects. For older adults in general, Israel's systolic goal (2026) from age 80 is around 140, or 130 to 139 if tolerated, with caution at a diastolic below 60.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155. American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9, and Table 13.2, p. S318; Israeli Medical Association position paper on hypertension in older adults 2026, p. 8.",
     "ref": "Standards of Medical Care in Diabetes—2020",
     "images": [],
     "topic": 22,
@@ -5687,34 +5687,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The HbA1c goal below 7.5% matches her health group. The fasting and pressure values do not."
+          "body": ". גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** HbA1c below 7.5% is the goal of her health group. In the 2020 Standards a fasting limit of 150 mg/dL goes with HbA1c below 8.0%, in complex or intermediate health, such as at least three other chronic illnesses. The Endocrine Society also allows it for a healthy older adult on insulin, a sulfonylurea or a glinide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". גלוקוז בצום עד 180, איזון לחצי דם של 150/90, HBA1C של מתחת ל- 8.5.** Fasting glucose up to 180 was intended for very complex or poor health."
+          "body": ". גלוקוז בצום עד 180, איזון לחצי דם של 150/90, HBA1C של מתחת ל- 8.5.** These looser goals were for very complex or poor health, such as long-term care or moderate to severe cognitive impairment. She is independent and her cognition is intact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower HbA1c goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden."
+          "body": ". גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** These limits are tighter than the 2020 goals for a healthy older adult, which were fasting glucose up to 130 mg/dL and pressure below 140/90. A lower HbA1c goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and HbA1c below 7.5%."
+          "body": ". גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** All three values are the 2020 goals for a healthy older adult: fasting glucose 90 to 130 mg/dL, pressure below 140/90 and HbA1c below 7.5%. She belongs to that group, so by the 2020 Standards this is the set that fits her."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exam: fasting glucose up to 150 mg/dL and pressure 140/80 mm Hg earned credit. Her independent function and intact cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n"
+        "text": "**She is independent, has intact cognition and few other illnesses, so the 2020 goals of a healthy older adult apply: HbA1c below 7.5%, not the looser 8.5% of very complex or poor health.**\n"
       },
       {
         "options": [
@@ -5737,7 +5737,7 @@
         ]
       },
       {
-        "text": "\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nCurrent practice: The 2020 blood pressure goal for a healthy older adult was below 140/90 mm Hg. The 2027 American Diabetes Association goal for most older adults with diabetes is below 130/80 mm Hg if safe. A goal below 140/90 mm Hg may suit poor health, limited life expectancy or a high risk of adverse effects from treatment.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155. American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9."
+        "text": "\nTrap: It is tempting to loosen her goals because she is 82. Age alone is a poor guide: her function, her cognition and her other illnesses decide.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option. In that row 150 mg/dL is the upper limit at bedtime.\n\nCurrent practice: In good health the 2027 Standards set fasting glucose 80 to 130, HbA1c below 7.0% to 7.5% and pressure below 130/80 if safe. Below 140/90 may suit poor health, limited life expectancy or high risk of side effects. For older adults in general, Israel's systolic goal (2026) from age 80 is around 140, or 130 to 139 if tolerated, with caution at a diastolic below 60.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155. American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9, and Table 13.2, p. S318; Israeli Medical Association position paper on hypertension in older adults 2026, p. 8."
       }
     ]
   },
@@ -6666,7 +6666,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**In an overwhelming ventilator shortage, compare baseline function and comorbidity first. Biological age was advisory only when those factors were equal.**\n\n**A. גיל כרונולוגי, שבריריות, תפקוד.** This list omits comorbidity. Chronological age alone was not a basis for allocating ventilation.\n**B. גיל ביולוגי, תפקוד, תחלואה.** Functional ability and comorbidity were the main criteria, and biological age entered only to distinguish patients equal in function and comorbidity.\n**C. גיל כרונולוגי, אשפוזים חוזרים, נכות.** Repeated admissions and disability do not capture the combination of baseline function and comorbidity used for triage.\n**D. גיל ביולוגי, קוגניציה, תפקוד.** Cognition stands here in the place of comorbidity, but the three criteria offered were functional ability, comorbidity and biological age. Dementia counted through function: most patients admitted to wards for those with dementia would be considered functionally impaired.\n\nTrap: Cognition cannot replace comorbidity in the proposed triage criteria. Biological age entered only as a tie-breaker.\n\nReference · Clarfield AM, Dwolatzky T, Brill S, et al. Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic. J Am Geriatr Soc 2020;68(7):1370–1375, pp. 1370, 1372–1373.",
+    "explanation": "**In an overwhelming ventilator shortage, compare baseline function and comorbidity first. Biological age was advisory only when those factors were equal.**\n\n**A. גיל כרונולוגי, שבריריות, תפקוד.** Frailty is not one of the three criteria, and comorbidity is missing from this list. The frail were named for another reason: like the very old and the severely demented, they were to be protected from dying on ventilation. Chronological age alone was not a basis for allocating ventilation.\n**B. גיל ביולוגי, תפקוד, תחלואה.** Functional ability is linked to the chance of recovering from the pneumonia, and underlying disease affects the outcome; these two were the main criteria. Between patients equal in both, biological age entered and not age in years, because chronological age alone does not predict the prognosis well enough.\n**C. גיל כרונולוגי, אשפוזים חוזרים, נכות.** Disability comes close to the criterion of function, but repeated admissions are not one of the three criteria, and comorbidity is missing. Chronological age was rejected as a sole criterion.\n**D. גיל ביולוגי, קוגניציה, תפקוד.** Cognition stands here in the place of comorbidity, but the three criteria offered were functional ability, comorbidity and biological age. Dementia counted through function: most patients admitted to wards for those with dementia would be considered functionally impaired.\n\nTrap: It is tempting to go by age in years, because fewer patients over 70 survived intensive care than patients aged 16 to 49. But a robust older patient may gain more from a ventilator than a younger one with poor function and several illnesses.\n\nReference · Clarfield AM, Dwolatzky T, Brill S, et al. Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic. J Am Geriatr Soc 2020;68(7):1370–1375, pp. 1370, 1372–1373.",
     "ref": "Israel Ad Hoc COVID-19 Committee",
     "images": [],
     "topic": 29,
@@ -6692,21 +6692,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". גיל כרונולוגי, שבריריות, תפקוד.** This list omits comorbidity. Chronological age alone was not a basis for allocating ventilation."
+          "body": ". גיל כרונולוגי, שבריריות, תפקוד.** Frailty is not one of the three criteria, and comorbidity is missing from this list. The frail were named for another reason: like the very old and the severely demented, they were to be protected from dying on ventilation. Chronological age alone was not a basis for allocating ventilation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". גיל ביולוגי, תפקוד, תחלואה.** Functional ability and comorbidity were the main criteria, and biological age entered only to distinguish patients equal in function and comorbidity."
+          "body": ". גיל ביולוגי, תפקוד, תחלואה.** Functional ability is linked to the chance of recovering from the pneumonia, and underlying disease affects the outcome; these two were the main criteria. Between patients equal in both, biological age entered and not age in years, because chronological age alone does not predict the prognosis well enough."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". גיל כרונולוגי, אשפוזים חוזרים, נכות.** Repeated admissions and disability do not capture the combination of baseline function and comorbidity used for triage."
+          "body": ". גיל כרונולוגי, אשפוזים חוזרים, נכות.** Disability comes close to the criterion of function, but repeated admissions are not one of the three criteria, and comorbidity is missing. Chronological age was rejected as a sole criterion."
         }
       ],
       [
@@ -6742,7 +6742,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cognition cannot replace comorbidity in the proposed triage criteria. Biological age entered only as a tie-breaker.\n\nReference · Clarfield AM, Dwolatzky T, Brill S, et al. Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic. J Am Geriatr Soc 2020;68(7):1370–1375, pp. 1370, 1372–1373."
+        "text": "\nTrap: It is tempting to go by age in years, because fewer patients over 70 survived intensive care than patients aged 16 to 49. But a robust older patient may gain more from a ventilator than a younger one with poor function and several illnesses.\n\nReference · Clarfield AM, Dwolatzky T, Brill S, et al. Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic. J Am Geriatr Soc 2020;68(7):1370–1375, pp. 1370, 1372–1373."
       }
     ]
   },
@@ -12493,7 +12493,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Total hip replacement gave better hip function than hemiarthroplasty in the trials assessed here. It also carried a greater risk of dislocation.**\n\n**A. לאחר ניתוח החלפת מפרק ירך מלא יש סיכון מוגבר לניתוח חוזר לעומת החלפה חלקית.** Repeat surgery was less common after total replacement in pooled trials. Most of that difference came from studies without concealed treatment allocation.\n**B. תפקוד המפרק אחרי החלפת מפרק מלא יותר טוב לעומת התפקוד לאחר החלפת מפרק חלקי.** Hip function ratings favored total replacement over 12 to 48 months of follow-up.\n**C. פריקה או תת פריקה של תותב מתרחשת בשכיחות גבוה יותר לאחר ניתוח החלפת מפרק חלקי לעומת החלפת מפרק מלא.** Dislocation occurred in 9% after total replacement and 3% after hemiarthroplasty. The higher rate was in the total replacement group.\n**D. זיהומים של המפרק מתרחשים בשכיחות גבוהה יותר לאחר החלפת מפרק מלא לעומת החלפת מפרק חלקי.** The evidence does not establish more joint infections with total replacement than with hemiarthroplasty.\n\nTrap: Before comparing infection rates, check which operations were grouped together. Both total and partial replacement counted as arthroplasty in the comparison with fixation.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 5, 7.",
+    "explanation": "**Total hip replacement gave better hip function than hemiarthroplasty in the trials assessed here. It also carried a greater risk of dislocation.**\n\n**A. לאחר ניתוח החלפת מפרק ירך מלא יש סיכון מוגבר לניתוח חוזר לעומת החלפה חלקית.** Repeat surgery was less common after total replacement in pooled trials. Most of that difference came from studies without concealed treatment allocation.\n**B. תפקוד המפרק אחרי החלפת מפרק מלא יותר טוב לעומת התפקוד לאחר החלפת מפרק חלקי.** Hip function ratings favored total replacement over 12 to 48 months of follow-up.\n**C. פריקה או תת פריקה של תותב מתרחשת בשכיחות גבוה יותר לאחר ניתוח החלפת מפרק חלקי לעומת החלפת מפרק מלא.** Dislocation occurred in 9% after total replacement and 3% after hemiarthroplasty. Fewer dislocations are an advantage of hemiarthroplasty, which is chosen for a patient with cognitive impairment or limited walking.\n**D. זיהומים של המפרק מתרחשים בשכיחות גבוהה יותר לאחר החלפת מפרק מלא לעומת החלפת מפרק חלקי.** The evidence does not establish more joint infections with total replacement than with hemiarthroplasty. The higher risk of infection was found when joint replacement of either type was compared with internal fixation.\n\nTrap: It is tempting to expect every complication to be more frequent after the larger operation. Dislocation was more frequent, but repeat surgery was not.\n\nCurrent practice: The HEALTH trial (2019) took patients who walked without another person's help before a displaced femoral neck fracture. Over 24 months repeat hip procedures did not differ significantly, and total replacement improved function by too little to matter clinically.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 4–5, 7; HEALTH Investigators, NEJM 2019, abstract, Methods and Conclusions.",
     "ref": "Management of Acute Hip Fracture",
     "images": [],
     "topic": 48,
@@ -12525,14 +12525,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". פריקה או תת פריקה של תותב מתרחשת בשכיחות גבוה יותר לאחר ניתוח החלפת מפרק חלקי לעומת החלפת מפרק מלא.** Dislocation occurred in 9% after total replacement and 3% after hemiarthroplasty. The higher rate was in the total replacement group."
+          "body": ". פריקה או תת פריקה של תותב מתרחשת בשכיחות גבוה יותר לאחר ניתוח החלפת מפרק חלקי לעומת החלפת מפרק מלא.** Dislocation occurred in 9% after total replacement and 3% after hemiarthroplasty. Fewer dislocations are an advantage of hemiarthroplasty, which is chosen for a patient with cognitive impairment or limited walking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". זיהומים של המפרק מתרחשים בשכיחות גבוהה יותר לאחר החלפת מפרק מלא לעומת החלפת מפרק חלקי.** The evidence does not establish more joint infections with total replacement than with hemiarthroplasty."
+          "body": ". זיהומים של המפרק מתרחשים בשכיחות גבוהה יותר לאחר החלפת מפרק מלא לעומת החלפת מפרק חלקי.** The evidence does not establish more joint infections with total replacement than with hemiarthroplasty. The higher risk of infection was found when joint replacement of either type was compared with internal fixation."
         }
       ]
     ],
@@ -12561,7 +12561,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before comparing infection rates, check which operations were grouped together. Both total and partial replacement counted as arthroplasty in the comparison with fixation.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 5, 7."
+        "text": "\nTrap: It is tempting to expect every complication to be more frequent after the larger operation. Dislocation was more frequent, but repeat surgery was not.\n\nCurrent practice: The HEALTH trial (2019) took patients who walked without another person's help before a displaced femoral neck fracture. Over 24 months repeat hip procedures did not differ significantly, and total replacement improved function by too little to matter clinically.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 4–5, 7; HEALTH Investigators, NEJM 2019, abstract, Methods and Conclusions."
       }
     ]
   },
@@ -12677,7 +12677,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A Garden I femoral neck fracture is nondisplaced and suits internal fixation. Displacement in an older adult generally favors joint replacement.**\n\n**A. בשבר nondisplaced fracture Garden type I הניתוח המתאים הוא internal fixation.** Garden I and II describe impacted or nondisplaced fractures. Fixation preserves the femoral head.\n**B. בשבר displaced femoral-neck fracture הניתוח המתאים הוא internal fixation.** With displacement, joint replacement is generally preferred to internal fixation from age 65.\n**C. בשבר Intertrochanteric hip fractures הניתוח המתאים הוא arthroplasty.** A sliding hip screw commonly fixes a stable intertrochanteric fracture. An unstable or reverse-oblique pattern favors an intramedullary nail.\n**D. בשבר displaced femoral-neck fracture בחולה זה עדיף טיפול שמרני ללא ניתוח.** Nonoperative care has been associated with higher mortality. His age and chronic illnesses alone do not establish that surgery is unsuitable.\n\nTrap: Displacement can disrupt the blood supply to the femoral head. That is why preserving the head by internal fixation is a different decision after a displaced fracture.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 1–2 and 4–8.",
+    "explanation": "**A Garden I femoral neck fracture is nondisplaced and suits internal fixation. Displacement in an older adult generally favors joint replacement.**\n\n**A. בשבר nondisplaced fracture Garden type I הניתוח המתאים הוא internal fixation.** Garden I and II describe impacted or nondisplaced fractures. Fixation preserves the femoral head.\n**B. בשבר displaced femoral-neck fracture הניתוח המתאים הוא internal fixation.** At 87 a displaced fracture is generally better treated with joint replacement, because from age 65 internal fixation led to more repeat operations. Fixing a displaced fracture is usual in a younger patient after high-energy trauma, such as a road accident.\n**C. בשבר Intertrochanteric hip fractures הניתוח המתאים הוא arthroplasty.** An intertrochanteric fracture generally leaves the blood supply of the femoral head intact, so the bone is usually fixed and the joint is kept. A sliding hip screw suits a stable fracture, and an intramedullary nail an unstable or reverse-oblique one. Arthroplasty is for a displaced femoral neck fracture at his age.\n**D. בשבר displaced femoral-neck fracture בחולה זה עדיף טיפול שמרני ללא ניתוח.** Nonoperative care has been associated with higher mortality. His age and chronic illnesses alone do not establish that surgery is unsuitable. Care without surgery, with early mobilization, is for a patient who is too sick for an operation.\n\nTrap: It is tempting to fix a displaced fracture too, because fixation keeps his own femoral head. But displacement can cut the blood supply of that head, and then the fracture may not unite or the head may die (avascular necrosis).\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 1–2 and 4–8.",
     "ref": "Management of Acute Hip Fracture",
     "images": [],
     "topic": 48,
@@ -12710,21 +12710,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בשבר displaced femoral-neck fracture הניתוח המתאים הוא internal fixation.** With displacement, joint replacement is generally preferred to internal fixation from age 65."
+          "body": ". בשבר displaced femoral-neck fracture הניתוח המתאים הוא internal fixation.** At 87 a displaced fracture is generally better treated with joint replacement, because from age 65 internal fixation led to more repeat operations. Fixing a displaced fracture is usual in a younger patient after high-energy trauma, such as a road accident."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בשבר Intertrochanteric hip fractures הניתוח המתאים הוא arthroplasty.** A sliding hip screw commonly fixes a stable intertrochanteric fracture. An unstable or reverse-oblique pattern favors an intramedullary nail."
+          "body": ". בשבר Intertrochanteric hip fractures הניתוח המתאים הוא arthroplasty.** An intertrochanteric fracture generally leaves the blood supply of the femoral head intact, so the bone is usually fixed and the joint is kept. A sliding hip screw suits a stable fracture, and an intramedullary nail an unstable or reverse-oblique one. Arthroplasty is for a displaced femoral neck fracture at his age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בשבר displaced femoral-neck fracture בחולה זה עדיף טיפול שמרני ללא ניתוח.** Nonoperative care has been associated with higher mortality. His age and chronic illnesses alone do not establish that surgery is unsuitable."
+          "body": ". בשבר displaced femoral-neck fracture בחולה זה עדיף טיפול שמרני ללא ניתוח.** Nonoperative care has been associated with higher mortality. His age and chronic illnesses alone do not establish that surgery is unsuitable. Care without surgery, with early mobilization, is for a patient who is too sick for an operation."
         }
       ]
     ],
@@ -12753,7 +12753,7 @@
         ]
       },
       {
-        "text": "\nTrap: Displacement can disrupt the blood supply to the femoral head. That is why preserving the head by internal fixation is a different decision after a displaced fracture.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 1–2 and 4–8."
+        "text": "\nTrap: It is tempting to fix a displaced fracture too, because fixation keeps his own femoral head. But displacement can cut the blood supply of that head, and then the fracture may not unite or the head may die (avascular necrosis).\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 1–2 and 4–8."
       }
     ]
   },
@@ -12773,7 +12773,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**She loses balance when she stops watching her feet. This dependence on vision points to sensory ataxia from peripheral neuropathy, as can occur in diabetes.**\n\n**A. מחלת פרקינסון מתקדמת.** Parkinson disease typically produces shuffling steps that may speed up. She widens her base and relies on watching her feet.\n**B. שבץ מוחי עם פגיעה בקורטקס המוטורי.** Stroke can produce a stiff, weak leg that swings outward and scuffs the floor. No unilateral pattern is described.\n**C. בלט דיסק צווארי עם לחץ שורשי.** A compressed cervical root more often causes neck, shoulder or arm symptoms. It does not explain her dependence on seeing both feet.\n**D. נוירופתיה סוכרתית מתקדמת.** A wide base and constant visual checking compensate for poor sensory feedback. Looking away removes that compensation.\n\nTrap: Parkinson disease can also disturb gait. Look at the base of support and listen for the slapping steps of sensory ataxia.\n\nReference · Hazzard 8e, Ch. 9, pp. 147–148, Table 9-12; Gait in the Elderly, Fall Prevention, PDF pp. 7–8; Harrison 22e, p. 130.",
+    "explanation": "**She loses balance when she stops watching her feet. This dependence on vision points to sensory ataxia from peripheral neuropathy, as can occur in diabetes.**\n\n**A. מחלת פרקינסון מתקדמת.** Parkinson disease typically gives a narrow base and shuffling steps that may speed up. Hers is wide, and she relies on watching her feet.\n**B. שבץ מוחי עם פגיעה בקורטקס המוטורי.** Stroke can produce a stiff, weak leg that swings outward and scuffs the floor. No unilateral pattern is described.\n**C. בלט דיסק צווארי עם לחץ שורשי.** A compressed cervical root commonly causes pain, numbness or weakness in the shoulder or arm, which does not explain why she must see her feet. A disc that presses on the spinal cord itself (cervical myelopathy) can disturb the gait too. Stiff, scissoring legs, brisk reflexes or a Babinski sign would point to it, and none is described here.\n**D. נוירופתיה סוכרתית מתקדמת.** A wide base and constant visual checking compensate for poor sensory feedback. Looking away removes that compensation. High steps with slapping feet would support it further.\n\nTrap: It is tempting to take her downward look for the stoop of Parkinson disease. She looks down because her eyes replace the lost feeling in her feet, and she loses balance as soon as she looks away.\n\nReference · Hazzard 8e, Ch. 9, pp. 147–148, Table 9-12; Gait in the Elderly, Fall Prevention, PDF pp. 7–8; Harrison 22e, p. 130.",
     "ref": "Gait in the Elderly, Fall Prevention",
     "images": [],
     "topic": 4,
@@ -12795,7 +12795,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מחלת פרקינסון מתקדמת.** Parkinson disease typically produces shuffling steps that may speed up. She widens her base and relies on watching her feet."
+          "body": ". מחלת פרקינסון מתקדמת.** Parkinson disease typically gives a narrow base and shuffling steps that may speed up. Hers is wide, and she relies on watching her feet."
         }
       ],
       [
@@ -12809,14 +12809,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בלט דיסק צווארי עם לחץ שורשי.** A compressed cervical root more often causes neck, shoulder or arm symptoms. It does not explain her dependence on seeing both feet."
+          "body": ". בלט דיסק צווארי עם לחץ שורשי.** A compressed cervical root commonly causes pain, numbness or weakness in the shoulder or arm, which does not explain why she must see her feet. A disc that presses on the spinal cord itself (cervical myelopathy) can disturb the gait too. Stiff, scissoring legs, brisk reflexes or a Babinski sign would point to it, and none is described here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". נוירופתיה סוכרתית מתקדמת.** A wide base and constant visual checking compensate for poor sensory feedback. Looking away removes that compensation."
+          "body": ". נוירופתיה סוכרתית מתקדמת.** A wide base and constant visual checking compensate for poor sensory feedback. Looking away removes that compensation. High steps with slapping feet would support it further."
         }
       ]
     ],
@@ -12845,7 +12845,7 @@
         ]
       },
       {
-        "text": "\nTrap: Parkinson disease can also disturb gait. Look at the base of support and listen for the slapping steps of sensory ataxia.\n\nReference · Hazzard 8e, Ch. 9, pp. 147–148, Table 9-12; Gait in the Elderly, Fall Prevention, PDF pp. 7–8; Harrison 22e, p. 130."
+        "text": "\nTrap: It is tempting to take her downward look for the stoop of Parkinson disease. She looks down because her eyes replace the lost feeling in her feet, and she loses balance as soon as she looks away.\n\nReference · Hazzard 8e, Ch. 9, pp. 147–148, Table 9-12; Gait in the Elderly, Fall Prevention, PDF pp. 7–8; Harrison 22e, p. 130."
       }
     ]
   },
@@ -14702,7 +14702,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**With preserved cognition and independence, her target in the requested standard is glycated hemoglobin below 7.5%. Screen cognition annually.**\n\n**A. איזון סוכרת עם המוגלובין A1C מתחת ל- 7.5% והערכה קוגניטיבית אחת לשנה.** Cognitive screening begins at age 65 even without a known impairment. Repeat it as part of ongoing care.\n**B. איזון סוכרת עם המוגלובין A1C מתחת ל-7% ואיזון לחץ דם מתחת ל- 130/80.** Her health group did not require glycated hemoglobin below 7% or blood pressure below 130/80 to meet the stated targets.\n**C. איזון סוכרת עם ערכי גלוקוז בצום 100-200 ומתן טיפול בסטטינים.** Statin treatment may be appropriate. The fasting glucose goal for her group was 90 to 130 mg/dL.\n**D. איזון סוכרת עם ערכי גלוקוז בצום 70-100 ובדיקת גילוי מוקדם לכף רגל סוכרתית.** Foot screening does not justify pushing fasting glucose as low as the proposed range.\n\nTrap: A lower glycated hemoglobin goal is an individual decision. Ask whether it is achievable without severe or recurrent hypoglycemia or an undue treatment burden.\n\nCurrent practice: The blood pressure goal taught in 2020 for a healthy older adult with diabetes was below 140/90 mm Hg. The current guidance is the American Diabetes Association Standards of Care in Diabetes, 2027. It sets the on-treatment goal for most older adults with diabetes below 130/80 mm Hg when it can be achieved safely, and a more relaxed goal, such as below 140/90 mm Hg, may be used in poor health, limited life expectancy or high risk of adverse effects of treatment.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S153, S155, S159, recommendation 12.3 and Table 12.1; Hazzard 8e, p. 1572; American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9.",
+    "explanation": "**An independent woman with intact cognition and few other illnesses belongs to the healthy group, whose 2020 goal was HbA1c below 7.5%. From age 65, diabetes also calls for cognitive screening every year.**\n\n**A. איזון סוכרת עם המוגלובין A1C מתחת ל- 7.5% והערכה קוגניטיבית אחת לשנה.** Her longer life expectancy is the reason for a lower goal than in the complex groups. Screen her every year even though no decline is known, because cognitive impairment makes it hard to monitor glucose and adjust insulin.\n**B. איזון סוכרת עם המוגלובין A1C מתחת ל-7% ואיזון לחץ דם מתחת ל- 130/80.** Both limits are tighter than her 2020 goals, which were HbA1c below 7.5% and blood pressure below 140/90 mm Hg. The blood pressure half would be right today, because the goal for most older adults with diabetes has since become below 130/80 mm Hg, when it can be achieved safely.\n**C. איזון סוכרת עם ערכי גלוקוז בצום 100-200 ומתן טיפול בסטטינים.** The statin is right for her unless it is contraindicated or not tolerated, but her fasting goal was 90 to 130 mg/dL. A looser fasting range, 100 to 180 mg/dL, was meant for very complex or poor health.\n**D. איזון סוכרת עם ערכי גלוקוז בצום 70-100 ובדיקת גילוי מוקדם לכף רגל סוכרתית.** Screening her feet is right, but most of the 70 to 100 range lies below her fasting goal of 90 to 130 mg/dL. In long-term care, readings of 70 to 100 mg/dL are a reason to call the doctor as soon as possible, because the treatment may need to be adjusted.\n\nTrap: It is tempting to give a healthy, independent woman the strictest numbers. Even in her group the usual goal was HbA1c below 7.5%, and a lower one is an individual decision, if she can reach it without severe or recurrent hypoglycemia or undue treatment burden.\n\nCurrent practice: The American Diabetes Association Standards of 2027 give healthy older adults an HbA1c goal below 7.0% to 7.5%, chosen for the patient, and fasting glucose 80 to 130 mg/dL. The blood pressure goal is below 130/80 mm Hg for most, when it can be achieved safely; below 140/90 mm Hg may be used in poor health, limited life expectancy or high risk of adverse effects.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S153, S155, S159, recommendation 12.3 and Table 12.1; American Diabetes Association, Standards of Care in Diabetes 2027, pp. S316–S318, recommendation 13.9 and Table 13.2.",
     "ref": "Standards of Medical Care in Diabetes—2020",
     "images": [],
     "topic": 22,
@@ -14729,34 +14729,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". איזון סוכרת עם המוגלובין A1C מתחת ל- 7.5% והערכה קוגניטיבית אחת לשנה.** Cognitive screening begins at age 65 even without a known impairment. Repeat it as part of ongoing care."
+          "body": ". איזון סוכרת עם המוגלובין A1C מתחת ל- 7.5% והערכה קוגניטיבית אחת לשנה.** Her longer life expectancy is the reason for a lower goal than in the complex groups. Screen her every year even though no decline is known, because cognitive impairment makes it hard to monitor glucose and adjust insulin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". איזון סוכרת עם המוגלובין A1C מתחת ל-7% ואיזון לחץ דם מתחת ל- 130/80.** Her health group did not require glycated hemoglobin below 7% or blood pressure below 130/80 to meet the stated targets."
+          "body": ". איזון סוכרת עם המוגלובין A1C מתחת ל-7% ואיזון לחץ דם מתחת ל- 130/80.** Both limits are tighter than her 2020 goals, which were HbA1c below 7.5% and blood pressure below 140/90 mm Hg. The blood pressure half would be right today, because the goal for most older adults with diabetes has since become below 130/80 mm Hg, when it can be achieved safely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". איזון סוכרת עם ערכי גלוקוז בצום 100-200 ומתן טיפול בסטטינים.** Statin treatment may be appropriate. The fasting glucose goal for her group was 90 to 130 mg/dL."
+          "body": ". איזון סוכרת עם ערכי גלוקוז בצום 100-200 ומתן טיפול בסטטינים.** The statin is right for her unless it is contraindicated or not tolerated, but her fasting goal was 90 to 130 mg/dL. A looser fasting range, 100 to 180 mg/dL, was meant for very complex or poor health."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". איזון סוכרת עם ערכי גלוקוז בצום 70-100 ובדיקת גילוי מוקדם לכף רגל סוכרתית.** Foot screening does not justify pushing fasting glucose as low as the proposed range."
+          "body": ". איזון סוכרת עם ערכי גלוקוז בצום 70-100 ובדיקת גילוי מוקדם לכף רגל סוכרתית.** Screening her feet is right, but most of the 70 to 100 range lies below her fasting goal of 90 to 130 mg/dL. In long-term care, readings of 70 to 100 mg/dL are a reason to call the doctor as soon as possible, because the treatment may need to be adjusted."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**With preserved cognition and independence, her target in the requested standard is glycated hemoglobin below 7.5%. Screen cognition annually.**\n"
+        "text": "**An independent woman with intact cognition and few other illnesses belongs to the healthy group, whose 2020 goal was HbA1c below 7.5%. From age 65, diabetes also calls for cognitive screening every year.**\n"
       },
       {
         "options": [
@@ -14779,7 +14779,7 @@
         ]
       },
       {
-        "text": "\nTrap: A lower glycated hemoglobin goal is an individual decision. Ask whether it is achievable without severe or recurrent hypoglycemia or an undue treatment burden.\n\nCurrent practice: The blood pressure goal taught in 2020 for a healthy older adult with diabetes was below 140/90 mm Hg. The current guidance is the American Diabetes Association Standards of Care in Diabetes, 2027. It sets the on-treatment goal for most older adults with diabetes below 130/80 mm Hg when it can be achieved safely, and a more relaxed goal, such as below 140/90 mm Hg, may be used in poor health, limited life expectancy or high risk of adverse effects of treatment.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S153, S155, S159, recommendation 12.3 and Table 12.1; Hazzard 8e, p. 1572; American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9."
+        "text": "\nTrap: It is tempting to give a healthy, independent woman the strictest numbers. Even in her group the usual goal was HbA1c below 7.5%, and a lower one is an individual decision, if she can reach it without severe or recurrent hypoglycemia or undue treatment burden.\n\nCurrent practice: The American Diabetes Association Standards of 2027 give healthy older adults an HbA1c goal below 7.0% to 7.5%, chosen for the patient, and fasting glucose 80 to 130 mg/dL. The blood pressure goal is below 130/80 mm Hg for most, when it can be achieved safely; below 140/90 mm Hg may be used in poor health, limited life expectancy or high risk of adverse effects.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S153, S155, S159, recommendation 12.3 and Table 12.1; American Diabetes Association, Standards of Care in Diabetes 2027, pp. S316–S318, recommendation 13.9 and Table 13.2."
       }
     ]
   },
@@ -190261,7 +190261,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Exam: advanced dementia and dependence for basic care put him in the very complex group. His 2020 targets were fasting glucose 100–180 mg/dL and HbA1c below 8.5%.**\n\n**A. סוכר בצום 90-130 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 7.5%.** The tighter targets suit an independent older adult with intact cognition and few chronic conditions. He needs help with every basic activity.\n**B. סוכר בצום 90-150 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.0%.** Several chronic illnesses alone would fit the intermediate group. His advanced dementia moves him into the very complex group.\n**C. סוכר בצום 100-180 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.5%.** The benefit of tight control is uncertain when life expectancy is limited. Now: adjust care to prevent hypoglycemia and symptomatic hyperglycemia without relying on an HbA1c target.\n**D. סוכר בצום 100-220 מ\"ג/ד\"ל, יעד המוגלובין מסוכרר מתחת ל- 9.5%.** His admission value of 9.5% is too high to use as his goal. Marked hyperglycemia can cause dehydration and poor wound healing.\n\nTrap: The June 2025 paper credited the same HbA1c goal in advanced dementia even without insulin treatment.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S155, S158, Table 12.1 and Standards of Care in Diabetes 2027, Older Adults, Table 13.2, PDF p. 8. June 2025 subspecialty paper, Q73, PDF p. 21 and final key p. 3.",
+    "explanation": "**Advanced dementia, or dependence in at least 2 basic activities, is enough for the very complex group, and he has both. Its 2020 goals were fasting glucose 100–180 mg/dL and HbA1c below 8.5%.**\n\n**A. סוכר בצום 90-130 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 7.5%.** The tighter targets suit an independent older adult with intact cognition and few chronic conditions. He needs help with every basic activity.\n**B. סוכר בצום 90-150 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.0%.** Several chronic illnesses alone would fit the intermediate group. His advanced dementia moves him into the very complex group.\n**C. סוכר בצום 100-180 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.5%.** With his limited life expectancy the benefit of tighter control is uncertain. Patients like him are less likely to benefit from preventing microvascular complications and more likely to suffer serious harm from hypoglycemia.\n**D. סוכר בצום 100-220 מ\"ג/ד\"ל, יעד המוגלובין מסוכרר מתחת ל- 9.5%.** Goals above 8.5% were not recommended even in poor health, because they may bring glycosuria, dehydration, hyperglycemic hyperosmolar syndrome and poor wound healing. The 9.5% on admission is the value to bring down, not the goal. Palliative care may put comfort and symptoms ahead of strict control.\n\nTrap: It is tempting to count his illnesses (diabetes, hypertension, heart disease and stroke) and stop at the intermediate group. Function and cognition count as well, and advanced dementia with full dependence moves him to the very complex group.\n\nCurrent practice: The American Diabetes Association Standards of 2027 give no HbA1c number for this group: avoid hypoglycemia and symptomatic hyperglycemia, with fasting glucose still 100–180 mg/dL. The June 2025 paper still used below 8.5% in advanced dementia.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S154–S155, S158, Table 12.1 and Standards of Care in Diabetes 2027, Older Adults, Table 13.2, PDF p. 8; Hazzard 8e, p. 1571, Table 99-6. June 2025 subspecialty paper, Q73, PDF p. 21 and final key p. 3.",
     "ref": "Older Adults: Standards of Medical Care in Diabetes",
     "images": [],
     "topic": 22,
@@ -190293,20 +190293,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". סוכר בצום 100-180 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.5%.** The benefit of tight control is uncertain when life expectancy is limited. Now: adjust care to prevent hypoglycemia and symptomatic hyperglycemia without relying on an HbA1c target."
+          "body": ". סוכר בצום 100-180 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.5%.** With his limited life expectancy the benefit of tighter control is uncertain. Patients like him are less likely to benefit from preventing microvascular complications and more likely to suffer serious harm from hypoglycemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". סוכר בצום 100-220 מ\"ג/ד\"ל, יעד המוגלובין מסוכרר מתחת ל- 9.5%.** His admission value of 9.5% is too high to use as his goal. Marked hyperglycemia can cause dehydration and poor wound healing."
+          "body": ". סוכר בצום 100-220 מ\"ג/ד\"ל, יעד המוגלובין מסוכרר מתחת ל- 9.5%.** Goals above 8.5% were not recommended even in poor health, because they may bring glycosuria, dehydration, hyperglycemic hyperosmolar syndrome and poor wound healing. The 9.5% on admission is the value to bring down, not the goal. Palliative care may put comfort and symptoms ahead of strict control."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exam: advanced dementia and dependence for basic care put him in the very complex group. His 2020 targets were fasting glucose 100–180 mg/dL and HbA1c below 8.5%.**\n"
+        "text": "**Advanced dementia, or dependence in at least 2 basic activities, is enough for the very complex group, and he has both. Its 2020 goals were fasting glucose 100–180 mg/dL and HbA1c below 8.5%.**\n"
       },
       {
         "options": [
@@ -190329,7 +190329,7 @@
         ]
       },
       {
-        "text": "\nTrap: The June 2025 paper credited the same HbA1c goal in advanced dementia even without insulin treatment.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S155, S158, Table 12.1 and Standards of Care in Diabetes 2027, Older Adults, Table 13.2, PDF p. 8. June 2025 subspecialty paper, Q73, PDF p. 21 and final key p. 3."
+        "text": "\nTrap: It is tempting to count his illnesses (diabetes, hypertension, heart disease and stroke) and stop at the intermediate group. Function and cognition count as well, and advanced dementia with full dependence moves him to the very complex group.\n\nCurrent practice: The American Diabetes Association Standards of 2027 give no HbA1c number for this group: avoid hypoglycemia and symptomatic hyperglycemia, with fasting glucose still 100–180 mg/dL. The June 2025 paper still used below 8.5% in advanced dementia.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S154–S155, S158, Table 12.1 and Standards of Care in Diabetes 2027, Older Adults, Table 13.2, PDF p. 8; Hazzard 8e, p. 1571, Table 99-6. June 2025 subspecialty paper, Q73, PDF p. 21 and final key p. 3."
       }
     ]
   },
@@ -194883,7 +194883,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Surgery within 24 hours of admission was associated with lower mortality. Sicker patients were also more likely to wait, so timing alone may not explain the difference.**\n\n**A. ניתוח תוך פחות מ- 24 שעות מפחית את התמותה לאחר שבר.** The association persisted after adjustment for age, sex and fitness for surgery. These were observational data.\n**B. ביצוע קיבוע עם intramedullary nails משפר את הפרוגנוזה לעומת ביצוע קיבוע חיצוני.** For subtrochanteric fractures, nails reduced nonunion and reoperation compared with plates and screws. That comparison does not establish a survival benefit over external fixation.\n**C. חולים שלא נותחו ונשארו במיטה נותרו במצב סיעודי אך ללא השפעה על אחוזי התמותה.** Conservative management with bed rest carried higher early mortality than a program of mobilization.\n**D. מתן של ביספוספונטים בחודש הראשון לאחר השבר הראה עליה בסיכון לתמותה.** Bisphosphonates are encouraged after fracture to reduce subsequent fractures. An increase in mortality from early treatment has not been shown here.\n\nTrap: An intramedullary nail can prevent a repeat operation without improving survival. In subtrochanteric fractures, mortality at a year was similar to that with plates and screws.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 5, 7–8.",
+    "explanation": "**Surgery within 24 hours of admission was associated with lower mortality. Sicker patients were also more likely to wait, so timing alone may not explain the difference.**\n\n**A. ניתוח תוך פחות מ- 24 שעות מפחית את התמותה לאחר שבר.** The association persisted after adjustment for age, sex and fitness for surgery. These were observational data.\n**B. ביצוע קיבוע עם intramedullary nails משפר את הפרוגנוזה לעומת ביצוע קיבוע חיצוני.** For subtrochanteric fractures, nails reduced nonunion and reoperation compared with plates and screws. That comparison does not establish a survival benefit over external fixation.\n**C. חולים שלא נותחו ונשארו במיטה נותרו במצב סיעודי אך ללא השפעה על אחוזי התמותה.** In a retrospective study, the risk of death at 1 year was 4 times as high without surgery. In another, 73% of unoperated patients on bed rest died within 30 days, 3.8 times the risk with early mobilization. Operated patients and those only mobilized early did not differ significantly in mortality, so mobilize early anyone too sick for surgery.\n**D. מתן של ביספוספונטים בחודש הראשון לאחר השבר הראה עליה בסיכון לתמותה.** Starting a bisphosphonate promptly is encouraged, because it reduces the risk of another fracture. Yearly intravenous zoledronic acid, started within 90 days after the repair, was even associated with better survival; it is recommended to give the infusion at least 2 weeks after the repair. The harm to remember is a rare atypical femur fracture, linked to long-term use.\n\nTrap: An intramedullary nail can prevent a repeat operation without improving survival. In subtrochanteric fractures, mortality at a year was similar to that with plates and screws.\n\nCurrent practice: Operating even faster has not been shown to save more lives. In a 2020 randomized trial, surgery at a median of 6 hours after diagnosis did not significantly lower mortality compared with a median of 24 hours. Surgery within 24 to 48 hours of admission may be associated with better outcomes (American Academy of Orthopaedic Surgeons, 2021).\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 5, 7–8; Lyles et al., NEJM 2007, abstract; European Medicines Agency, Aclasta product information, PDF p. 2; HIP ATTACK, Lancet 2020, abstract; American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults 2021, PDF p. 25.",
     "ref": "Management of Acute Hip Fracture",
     "images": [],
     "topic": 38,
@@ -194918,14 +194918,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חולים שלא נותחו ונשארו במיטה נותרו במצב סיעודי אך ללא השפעה על אחוזי התמותה.** Conservative management with bed rest carried higher early mortality than a program of mobilization."
+          "body": ". חולים שלא נותחו ונשארו במיטה נותרו במצב סיעודי אך ללא השפעה על אחוזי התמותה.** In a retrospective study, the risk of death at 1 year was 4 times as high without surgery. In another, 73% of unoperated patients on bed rest died within 30 days, 3.8 times the risk with early mobilization. Operated patients and those only mobilized early did not differ significantly in mortality, so mobilize early anyone too sick for surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מתן של ביספוספונטים בחודש הראשון לאחר השבר הראה עליה בסיכון לתמותה.** Bisphosphonates are encouraged after fracture to reduce subsequent fractures. An increase in mortality from early treatment has not been shown here."
+          "body": ". מתן של ביספוספונטים בחודש הראשון לאחר השבר הראה עליה בסיכון לתמותה.** Starting a bisphosphonate promptly is encouraged, because it reduces the risk of another fracture. Yearly intravenous zoledronic acid, started within 90 days after the repair, was even associated with better survival; it is recommended to give the infusion at least 2 weeks after the repair. The harm to remember is a rare atypical femur fracture, linked to long-term use."
         }
       ]
     ],
@@ -194954,7 +194954,7 @@
         ]
       },
       {
-        "text": "\nTrap: An intramedullary nail can prevent a repeat operation without improving survival. In subtrochanteric fractures, mortality at a year was similar to that with plates and screws.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 5, 7–8."
+        "text": "\nTrap: An intramedullary nail can prevent a repeat operation without improving survival. In subtrochanteric fractures, mortality at a year was similar to that with plates and screws.\n\nCurrent practice: Operating even faster has not been shown to save more lives. In a 2020 randomized trial, surgery at a median of 6 hours after diagnosis did not significantly lower mortality compared with a median of 24 hours. Surgery within 24 to 48 hours of admission may be associated with better outcomes (American Academy of Orthopaedic Surgeons, 2021).\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 5, 7–8; Lyles et al., NEJM 2007, abstract; European Medicines Agency, Aclasta product information, PDF p. 2; HIP ATTACK, Lancet 2020, abstract; American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults 2021, PDF p. 25."
       }
     ]
   },
@@ -196420,7 +196420,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A left middle cerebral artery stroke can cause aphasia when it affects the language-dominant hemisphere.**\n\n**A. ירידה סנסורית איפסילטרלית.** Sensory loss occurs on the side of the body opposite the cerebral lesion.\n**B. Aphasia אם האירוע הוא בהמיספירה שמאלית.** Damage to the dominant hemisphere can cause partial or global aphasia. In most right-handed people, that hemisphere is the left.\n**C. homonymous hemianopsia איפסילטרלית.** A left-sided infarct can remove the right visual field of both eyes.\n**D. Diplopia.** Double vision suggests involvement of cranial nerves in the brainstem, a different vascular territory.\n\nTrap: Homonymous describes matching halves of the visual fields. Ipsilateral would put the deficit on the same side as the brain lesion, which reverses the localization.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 6–8, 11, 16; Hazzard 8e, pp. 958–959, 963; Harrison 22e, pp. 201, 3429.",
+    "explanation": "**A middle cerebral artery stroke causes weakness, loss of sensation and loss of half the visual field, all on the side opposite the lesion. In the left hemisphere it can also cause aphasia.**\n\n**A. ירידה סנסורית איפסילטרלית.** A middle cerebral artery stroke takes sensation from the opposite side of the body. In a lateral medullary stroke the face loses pain and temperature on the side of the lesion, and the arm and leg on the opposite side.\n**B. Aphasia אם האירוע הוא בהמיספירה שמאלית.** Damage to the dominant hemisphere can cause partial or global aphasia. In most right-handed people, that hemisphere is the left.\n**C. homonymous hemianopsia איפסילטרלית.** The field loss does belong to this artery, but on the opposite side: a left-sided infarct can take the right half of the visual field in both eyes. What does go to the side of the lesion is the gaze, when the frontal eye fields are involved.\n**D. Diplopia.** Double vision suggests involvement of cranial nerves in the brainstem, a different vascular territory.\n\nTrap: It is tempting to choose the field loss because it is a well-known sign of this artery. The word ipsilateral makes it wrong, since the lost half of the field is opposite the lesion.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 6–8, 11, 16; Hazzard 8e, pp. 958–959, 963; Harrison 22e, pp. 201, 3429.",
     "ref": "Rehabilitation Clinical Handbook 2020 · p. 7",
     "images": [],
     "topic": 20,
@@ -196438,7 +196438,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ירידה סנסורית איפסילטרלית.** Sensory loss occurs on the side of the body opposite the cerebral lesion."
+          "body": ". ירידה סנסורית איפסילטרלית.** A middle cerebral artery stroke takes sensation from the opposite side of the body. In a lateral medullary stroke the face loses pain and temperature on the side of the lesion, and the arm and leg on the opposite side."
         }
       ],
       [
@@ -196452,7 +196452,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". homonymous hemianopsia איפסילטרלית.** A left-sided infarct can remove the right visual field of both eyes."
+          "body": ". homonymous hemianopsia איפסילטרלית.** The field loss does belong to this artery, but on the opposite side: a left-sided infarct can take the right half of the visual field in both eyes. What does go to the side of the lesion is the gaze, when the frontal eye fields are involved."
         }
       ],
       [
@@ -196465,7 +196465,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A left middle cerebral artery stroke can cause aphasia when it affects the language-dominant hemisphere.**\n"
+        "text": "**A middle cerebral artery stroke causes weakness, loss of sensation and loss of half the visual field, all on the side opposite the lesion. In the left hemisphere it can also cause aphasia.**\n"
       },
       {
         "options": [
@@ -196488,7 +196488,7 @@
         ]
       },
       {
-        "text": "\nTrap: Homonymous describes matching halves of the visual fields. Ipsilateral would put the deficit on the same side as the brain lesion, which reverses the localization.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 6–8, 11, 16; Hazzard 8e, pp. 958–959, 963; Harrison 22e, pp. 201, 3429."
+        "text": "\nTrap: It is tempting to choose the field loss because it is a well-known sign of this artery. The word ipsilateral makes it wrong, since the lost half of the field is opposite the lesion.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 6–8, 11, 16; Hazzard 8e, pp. 958–959, 963; Harrison 22e, pp. 201, 3429."
       }
     ]
   },
@@ -198819,7 +198819,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Thirst, frequent urination and weight loss indicate symptomatic hyperglycemia despite his relaxed treatment goals. Start long-acting basal insulin and adjust it to relieve symptoms.**\n\n**A. התחלת טיפול באינסולין ארוך טווח וטיטרציה עד לשיפור בתסמיני ההיפרגליקמיה.** A once-daily long-acting insulin, started low and titrated, relieves his symptoms with a simple regimen a caregiver can manage.\n**B. מעקב ערכי סוכר 3 פעמים ביום והתאמת טיפול באינסולין קצר טווח לפי טבלה.** Frequent checks with sliding-scale doses add burden and calculations, which simplified regimens for older adults avoid. In post-acute and long-term care a sliding scale is to be avoided except during periods of instability associated with acute illness.\n**C. בגילו ובמצבו אין צורך להקפיד על איזון סוכרת.** Stopping all treatment may be reasonable for a dying patient who can barely eat, a situation not described here.\n**D. התחלת טיפול באנלוגים של GLP1 ומעכבי SGLT2.** Glucagon-like peptide agonists may cause nausea and further weight loss in a patient who has already lost weight.\n\nTrap: A drug that increases urinary glucose and water loss could worsen dehydration in someone already passing large amounts of urine.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1580–1581, Table 99-6; Harrison 22e, p. 3882; American Diabetes Association, Standards of Care in Diabetes 2027, section 13, pp. S322, S328.",
+    "explanation": "**Relaxed goals in dementia still mean treating hyperglycemia that causes symptoms. His thirst, frequent urination and weight loss with an HbA1c of 11% call for long-acting insulin, titrated until the symptoms improve.**\n\n**A. התחלת טיפול באינסולין ארוך טווח וטיטרציה עד לשיפור בתסמיני ההיפרגליקמיה.** In type 2 diabetes, symptoms of hyperglycemia or an HbA1c above 10% are each a reason to consider insulin, and he has both. Start low, for example 0.1 to 0.2 units/kg a day, and titrate to his own goals while avoiding hypoglycemia. One injection a day is simple, and his caregiver can help to give it.\n**B. מעקב ערכי סוכר 3 פעמים ביום והתאמת טיפול באינסולין קצר טווח לפי טבלה.** Frequent checks with sliding-scale doses add burden and calculations, which simplified regimens for older adults avoid. In post-acute and long-term care a sliding scale is to be avoided except during periods of instability associated with acute illness.\n**C. בגילו ובמצבו אין צורך להקפיד על איזון סוכרת.** His goals are looser than those of a healthy man, but glucose this poorly controlled can bring dehydration, poor wound healing and hyperglycemic coma. Stopping all glucose-lowering drugs may be reasonable in a dying person with type 2 diabetes, who is unlikely to eat or drink.\n**D. התחלת טיפול באנלוגים של GLP1 ומעכבי SGLT2.** A glucagon-like peptide (GLP-1) agonist may cause nausea and weight loss, and he has already lost 6 kg. An SGLT2 inhibitor increases urine volume and may cause volume depletion in a man who already passes a lot of urine. Both classes have shown benefit in established atherosclerotic cardiovascular disease, and SGLT2 inhibitors also in heart failure and chronic kidney disease.\n\nTrap: It is tempting to leave his glucose alone, because at 87 with Alzheimer disease the goals are relaxed. A relaxed goal still has to prevent symptoms, and he is thirsty, passes urine often and is losing weight.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2022, section 13, pp. S197–S198, S200–S202, S204; American Diabetes Association, Standards of Care in Diabetes 2027, section 9, p. S222, recommendation 9.20; Hazzard 8e, ch. 99, pp. 1571, 1580–1581, Table 99-6; Harrison 22e, p. 3882.",
     "ref": "ADA Older Adults · Table 13-2",
     "images": [],
     "topic": 22,
@@ -198837,7 +198837,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". התחלת טיפול באינסולין ארוך טווח וטיטרציה עד לשיפור בתסמיני ההיפרגליקמיה.** A once-daily long-acting insulin, started low and titrated, relieves his symptoms with a simple regimen a caregiver can manage."
+          "body": ". התחלת טיפול באינסולין ארוך טווח וטיטרציה עד לשיפור בתסמיני ההיפרגליקמיה.** In type 2 diabetes, symptoms of hyperglycemia or an HbA1c above 10% are each a reason to consider insulin, and he has both. Start low, for example 0.1 to 0.2 units/kg a day, and titrate to his own goals while avoiding hypoglycemia. One injection a day is simple, and his caregiver can help to give it."
         }
       ],
       [
@@ -198851,20 +198851,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בגילו ובמצבו אין צורך להקפיד על איזון סוכרת.** Stopping all treatment may be reasonable for a dying patient who can barely eat, a situation not described here."
+          "body": ". בגילו ובמצבו אין צורך להקפיד על איזון סוכרת.** His goals are looser than those of a healthy man, but glucose this poorly controlled can bring dehydration, poor wound healing and hyperglycemic coma. Stopping all glucose-lowering drugs may be reasonable in a dying person with type 2 diabetes, who is unlikely to eat or drink."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התחלת טיפול באנלוגים של GLP1 ומעכבי SGLT2.** Glucagon-like peptide agonists may cause nausea and further weight loss in a patient who has already lost weight."
+          "body": ". התחלת טיפול באנלוגים של GLP1 ומעכבי SGLT2.** A glucagon-like peptide (GLP-1) agonist may cause nausea and weight loss, and he has already lost 6 kg. An SGLT2 inhibitor increases urine volume and may cause volume depletion in a man who already passes a lot of urine. Both classes have shown benefit in established atherosclerotic cardiovascular disease, and SGLT2 inhibitors also in heart failure and chronic kidney disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thirst, frequent urination and weight loss indicate symptomatic hyperglycemia despite his relaxed treatment goals. Start long-acting basal insulin and adjust it to relieve symptoms.**\n"
+        "text": "**Relaxed goals in dementia still mean treating hyperglycemia that causes symptoms. His thirst, frequent urination and weight loss with an HbA1c of 11% call for long-acting insulin, titrated until the symptoms improve.**\n"
       },
       {
         "options": [
@@ -198887,7 +198887,7 @@
         ]
       },
       {
-        "text": "\nTrap: A drug that increases urinary glucose and water loss could worsen dehydration in someone already passing large amounts of urine.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1580–1581, Table 99-6; Harrison 22e, p. 3882; American Diabetes Association, Standards of Care in Diabetes 2027, section 13, pp. S322, S328."
+        "text": "\nTrap: It is tempting to leave his glucose alone, because at 87 with Alzheimer disease the goals are relaxed. A relaxed goal still has to prevent symptoms, and he is thirsty, passes urine often and is losing weight.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2022, section 13, pp. S197–S198, S200–S202, S204; American Diabetes Association, Standards of Care in Diabetes 2027, section 9, p. S222, recommendation 9.20; Hazzard 8e, ch. 99, pp. 1571, 1580–1581, Table 99-6; Harrison 22e, p. 3882."
       }
     ]
   },
@@ -201185,7 +201185,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Rising with the arms crossed identifies the chair stand test. It tests leg strength without pushing on the armrests.**\n\n**A. מבחן עמידה מכיסא.** Rising with the arms crossed and without using the armrests is the chair stand test. The patient repeats the rise as many times as possible in 30 seconds.\n**B. בדיקת איזון בת ארבעה שלבים.** The four-stage balance test assesses standing on both feet, a semitandem stance, a tandem stance and standing on one foot, so it involves no rising from a chair. The test is positive if any one of these positions cannot be held for 10 seconds.\n**C. מדידת מהירות הליכה.** Gait speed times a walk, and taking more than 13 seconds to cover 10 m predicts recurrent falls, with no chair rise involved.\n**D. מבחן קום ולך.** The Timed Up and Go includes a walk of 3 m, a turn, the way back and sitting down again.\n\nTrap: A stopwatch alone does not identify the Timed Up and Go, so look for a walk and turn after standing.\n\nKey note: Hazzard's geriatric assessment chapter uses more than 12 seconds for further evaluation. Its falls chapter instead recommends no Timed Up and Go cut-point for community-dwelling older adults.\n\nReference · Hazzard 8e, ch. 8, p. 121, Table 8-3. James K, Schwartz AW, Orkaby AR, Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, Figures 1 and 2; Hazzard 8e, Ch. 43, p. 637.",
+    "explanation": "**The man stands in front of a chair with his arms crossed over his chest: this is the chair stand test. It checks leg strength, because he may not push on the armrests.**\n\n**A. מבחן עמידה מכיסא.** He rises to a full stand and sits down again as many times as possible in 30 seconds. A count below the average for age and sex signals a risk of falls, for example fewer than 10 in a man aged 80 to 84.\n**B. בדיקת איזון בת ארבעה שלבים.** The four-stage balance test assesses standing on both feet, a semitandem stance, a tandem stance and standing on one foot, so it involves no rising from a chair. The test is positive if any one of these positions cannot be held for 10 seconds.\n**C. מדידת מהירות הליכה.** Gait speed times a walk, and taking more than 13 seconds to cover 10 m predicts recurrent falls, with no chair rise involved.\n**D. מבחן קום ולך.** The Timed Up and Go also begins in a chair, but it times a walk of 3 m, a turn, the way back and sitting down again. The picture shows no walk, and the crossed arms belong to the chair stand test.\n\nTrap: A stopwatch alone does not identify the Timed Up and Go, so look for a walk and turn after standing.\n\nKey note: Hazzard's geriatric assessment chapter uses more than 12 seconds for further evaluation. Its falls chapter instead recommends no Timed Up and Go cut-point for community-dwelling older adults.\n\nReference · Hazzard 8e, ch. 8, p. 121, Table 8-3. James K, Schwartz AW, Orkaby AR, Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, Table 2, Figures 1 and 2; Hazzard 8e, Ch. 43, p. 637.",
     "ref": "Mobility Assessment in Older Adults",
     "images": [
       "data/mcq/images/dcd1d092b954e003e36a.png"
@@ -201204,7 +201204,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מבחן עמידה מכיסא.** Rising with the arms crossed and without using the armrests is the chair stand test. The patient repeats the rise as many times as possible in 30 seconds."
+          "body": ". מבחן עמידה מכיסא.** He rises to a full stand and sits down again as many times as possible in 30 seconds. A count below the average for age and sex signals a risk of falls, for example fewer than 10 in a man aged 80 to 84."
         }
       ],
       [
@@ -201225,13 +201225,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מבחן קום ולך.** The Timed Up and Go includes a walk of 3 m, a turn, the way back and sitting down again."
+          "body": ". מבחן קום ולך.** The Timed Up and Go also begins in a chair, but it times a walk of 3 m, a turn, the way back and sitting down again. The picture shows no walk, and the crossed arms belong to the chair stand test."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rising with the arms crossed identifies the chair stand test. It tests leg strength without pushing on the armrests.**\n"
+        "text": "**The man stands in front of a chair with his arms crossed over his chest: this is the chair stand test. It checks leg strength, because he may not push on the armrests.**\n"
       },
       {
         "options": [
@@ -201254,7 +201254,7 @@
         ]
       },
       {
-        "text": "\nTrap: A stopwatch alone does not identify the Timed Up and Go, so look for a walk and turn after standing.\n\nKey note: Hazzard's geriatric assessment chapter uses more than 12 seconds for further evaluation. Its falls chapter instead recommends no Timed Up and Go cut-point for community-dwelling older adults.\n\nReference · Hazzard 8e, ch. 8, p. 121, Table 8-3. James K, Schwartz AW, Orkaby AR, Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, Figures 1 and 2; Hazzard 8e, Ch. 43, p. 637."
+        "text": "\nTrap: A stopwatch alone does not identify the Timed Up and Go, so look for a walk and turn after standing.\n\nKey note: Hazzard's geriatric assessment chapter uses more than 12 seconds for further evaluation. Its falls chapter instead recommends no Timed Up and Go cut-point for community-dwelling older adults.\n\nReference · Hazzard 8e, ch. 8, p. 121, Table 8-3. James K, Schwartz AW, Orkaby AR, Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, Table 2, Figures 1 and 2; Hazzard 8e, Ch. 43, p. 637."
       }
     ]
   },
@@ -202914,7 +202914,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**For type 2 diabetes, replacing his small mealtime insulin doses with sitagliptin simplifies treatment. He can keep basal insulin while avoiding injections at every meal.**\n\n**A. הפסקת הטיפול בסטטינים בשל פינוי כלייתי לקוי ושינוי לטיפול ב- BEZAFIBRATE.** Kidney disease and established coronary disease favor continuing the statin. Fibrates are considered above 500 mg/dL of triglycerides, and his level is only 124.\n**B. הפסקת טיפול ב- METFORMIN מחשש לחמצת לקטית.** His GFR is 52, above the threshold of 30 for metformin. Continue monitoring kidney function.\n**C. הפסקת טיפול ב- EMPAGLYFLOZIN בגלל אי-ספיקת כליות.** Empagliflozin retains kidney and cardiovascular benefits even as its glucose-lowering effect wanes. His GFR of 52 is no reason to stop it.\n**D. החלפת הטיפול ב- INSULIN APIDRA לטיפול ב- SITGALIPTIN (JANUVIA).** His 6 units per meal are within the limit of 10 units per dose for replacing mealtime insulin with a noninsulin drug. Check kidney function when selecting the sitagliptin dose.\n\nTrap: Adding up the day’s mealtime insulin would put him above the threshold. Apply it to each injection separately.\n\nCurrent practice: Now: the kidney guidance was updated in 2022. Start this class at an eGFR of 20 or higher when indicated and continue as tolerated until dialysis or transplantation.\n\nReference · American Diabetes Association, Older Adults 2022, p. S201, Figure 13.1. Hazzard 8e, ch. 99, pp. 1572, 1577, 1580. ADA Standards of Care 2027, pp. S287, S324. KDIGO 2022 diabetes and chronic kidney disease guideline, p. S19, Figure 1.",
+    "explanation": "**In type 2 diabetes, mealtime insulin of 10 units a dose or less can be stopped and replaced with a noninsulin drug. He takes 6 units with each meal, so sitagliptin can replace them while the basal insulin goes on.**\n\n**A. הפסקת הטיפול בסטטינים בשל פינוי כלייתי לקוי ושינוי לטיפול ב- BEZAFIBRATE.** Kidney disease and established coronary disease favor continuing the statin. Fibrates are considered above 500 mg/dL of triglycerides, and his level is only 124.\n**B. הפסקת טיפול ב- METFORMIN מחשש לחמצת לקטית.** His GFR is 52, above the threshold of 30 for metformin. Continue monitoring kidney function.\n**C. הפסקת טיפול ב- EMPAGLYFLOZIN בגלל אי-ספיקת כליות.** Empagliflozin retains kidney and cardiovascular benefits even as its glucose-lowering effect wanes. His GFR of 52 is no reason to stop it.\n**D. החלפת הטיפול ב- INSULIN APIDRA לטיפול ב- SITGALIPTIN (JANUVIA).** Sitagliptin saves him three injections a day and itself carries a minimal risk of hypoglycemia. At his GFR of 52 he takes the full dose, 100 mg once a day. The dose falls to 50 mg at a GFR of 30 to below 45, and to 25 mg below 30.\n\nTrap: Adding up the day’s mealtime insulin would put him above the threshold. Apply it to each injection separately.\n\nCurrent practice: Earlier teaching was that empagliflozin may be best avoided at an eGFR of 30 to 60; since 2022 it is started from 20 and continued as tolerated until dialysis or transplantation. With coronary and kidney disease, a GLP-1 receptor agonist is now preferred to sitagliptin, which reduces neither cardiovascular nor kidney risk (ADA, 2027). If that is not tolerated, sitagliptin may be useful in mild hyperglycemia or high hypoglycemia risk.\n\nReference · American Diabetes Association, Older Adults 2022, pp. S200–S201, Figure 13.1. Hazzard 8e, ch. 99, pp. 1572, 1580. ADA Standards of Care 2027, pp. S217, S287, S322, S324. KDIGO 2022 diabetes and chronic kidney disease guideline, p. S19, Figure 1. FDA Januvia prescribing information, section 2.2.",
     "ref": "ADA Older Adults · Figure 13.1",
     "images": [],
     "topic": 22,
@@ -202953,13 +202953,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". החלפת הטיפול ב- INSULIN APIDRA לטיפול ב- SITGALIPTIN (JANUVIA).** His 6 units per meal are within the limit of 10 units per dose for replacing mealtime insulin with a noninsulin drug. Check kidney function when selecting the sitagliptin dose."
+          "body": ". החלפת הטיפול ב- INSULIN APIDRA לטיפול ב- SITGALIPTIN (JANUVIA).** Sitagliptin saves him three injections a day and itself carries a minimal risk of hypoglycemia. At his GFR of 52 he takes the full dose, 100 mg once a day. The dose falls to 50 mg at a GFR of 30 to below 45, and to 25 mg below 30."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For type 2 diabetes, replacing his small mealtime insulin doses with sitagliptin simplifies treatment. He can keep basal insulin while avoiding injections at every meal.**\n"
+        "text": "**In type 2 diabetes, mealtime insulin of 10 units a dose or less can be stopped and replaced with a noninsulin drug. He takes 6 units with each meal, so sitagliptin can replace them while the basal insulin goes on.**\n"
       },
       {
         "options": [
@@ -202982,7 +202982,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding up the day’s mealtime insulin would put him above the threshold. Apply it to each injection separately.\n\nCurrent practice: Now: the kidney guidance was updated in 2022. Start this class at an eGFR of 20 or higher when indicated and continue as tolerated until dialysis or transplantation.\n\nReference · American Diabetes Association, Older Adults 2022, p. S201, Figure 13.1. Hazzard 8e, ch. 99, pp. 1572, 1577, 1580. ADA Standards of Care 2027, pp. S287, S324. KDIGO 2022 diabetes and chronic kidney disease guideline, p. S19, Figure 1."
+        "text": "\nTrap: Adding up the day’s mealtime insulin would put him above the threshold. Apply it to each injection separately.\n\nCurrent practice: Earlier teaching was that empagliflozin may be best avoided at an eGFR of 30 to 60; since 2022 it is started from 20 and continued as tolerated until dialysis or transplantation. With coronary and kidney disease, a GLP-1 receptor agonist is now preferred to sitagliptin, which reduces neither cardiovascular nor kidney risk (ADA, 2027). If that is not tolerated, sitagliptin may be useful in mild hyperglycemia or high hypoglycemia risk.\n\nReference · American Diabetes Association, Older Adults 2022, pp. S200–S201, Figure 13.1. Hazzard 8e, ch. 99, pp. 1572, 1580. ADA Standards of Care 2027, pp. S217, S287, S322, S324. KDIGO 2022 diabetes and chronic kidney disease guideline, p. S19, Figure 1. FDA Januvia prescribing information, section 2.2."
       }
     ]
   },
@@ -233363,7 +233363,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**His four-frequency average of 70 dB and persistent difficulty understanding speech despite well-fitted hearing aids support referral for cochlear implant evaluation. The threshold alone does not determine eligibility.**\n\n**A. הגברת עוצמת ההגברה במכשירי השמיעה הקיימים.** Amplifying sound further may not restore clarity. His difficulty understanding speech persists with well-fitted aids.\n**B. המלצה לעבור למכשירי שמיעה חזקים יותר מסוג אחר.** Higher-output aids may help severe loss when amplification is inadequate. Persistent poor speech understanding despite adequate aids calls for implant assessment.\n**C. המלצה להמשיך עם מכשירי השמיעה הנוכחיים ולהתמקד באסטרטגיות תקשורת.** Face-to-face, low-noise conversation helps at any level of loss, but on its own it withholds an implant from a candidate who fails with aids.\n**D. הפניה להערכה לקראת השתלת שתל שבלול.** Consider referral from about 60 dB when aids provide insufficient benefit. An implant directly stimulates the cochlear nerve.\n\nTrap: Hearing a louder voice and understanding the words are different outcomes. Ask what he can understand with his aids in place.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1509–1511, Figure 2; Hazzard 8e, pp. 499–500.",
+    "explanation": "**His four-frequency average of 70 dB and persistent difficulty understanding speech despite well-fitted hearing aids support referral for cochlear implant evaluation. The threshold alone does not determine eligibility.**\n\n**A. הגברת עוצמת ההגברה במכשירי השמיעה הקיימים.** A hearing aid only amplifies sound and depends on the sensory cells that remain, so more volume may not make words clear to him. Adjusting the aids helps when they are not yet tailored to the hearing test, and his already are.\n**B. המלצה לעבור למכשירי שמיעה חזקים יותר מסוג אחר.** Higher-output aids may help severe loss when amplification is inadequate. Persistent poor speech understanding despite adequate aids calls for implant assessment.\n**C. המלצה להמשיך עם מכשירי השמיעה הנוכחיים ולהתמקד באסטרטגיות תקשורת.** Face-to-face, low-noise conversation helps at any level of loss, but on its own it withholds an implant from a candidate who fails with aids.\n**D. הפניה להערכה לקראת השתלת שתל שבלול.** Consider referral from about 60 dB when aids provide insufficient benefit. An implant bypasses the sensory cells and stimulates the cochlear nerve directly. The outcome varies, but almost all recipients greatly improve their speech perception.\n\nTrap: It is tempting to try stronger aids before thinking of an operation. The referral is only for an assessment, and the reason for it is already here: he struggles to understand speech even in a quiet room with well-fitted aids.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1509–1511, Figure 2; Hazzard 8e, pp. 499–500.",
     "ref": "Supplied hearing-loss article; title not specified in IMA list or question paper",
     "images": [],
     "topic": 37,
@@ -233380,7 +233380,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הגברת עוצמת ההגברה במכשירי השמיעה הקיימים.** Amplifying sound further may not restore clarity. His difficulty understanding speech persists with well-fitted aids."
+          "body": ". הגברת עוצמת ההגברה במכשירי השמיעה הקיימים.** A hearing aid only amplifies sound and depends on the sensory cells that remain, so more volume may not make words clear to him. Adjusting the aids helps when they are not yet tailored to the hearing test, and his already are."
         }
       ],
       [
@@ -233401,7 +233401,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הפניה להערכה לקראת השתלת שתל שבלול.** Consider referral from about 60 dB when aids provide insufficient benefit. An implant directly stimulates the cochlear nerve."
+          "body": ". הפניה להערכה לקראת השתלת שתל שבלול.** Consider referral from about 60 dB when aids provide insufficient benefit. An implant bypasses the sensory cells and stimulates the cochlear nerve directly. The outcome varies, but almost all recipients greatly improve their speech perception."
         }
       ]
     ],
@@ -233430,7 +233430,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hearing a louder voice and understanding the words are different outcomes. Ask what he can understand with his aids in place.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1509–1511, Figure 2; Hazzard 8e, pp. 499–500."
+        "text": "\nTrap: It is tempting to try stronger aids before thinking of an operation. The referral is only for an assessment, and the reason for it is already here: he struggles to understand speech even in a quiet room with well-fitted aids.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1509–1511, Figure 2; Hazzard 8e, pp. 499–500."
       }
     ]
   },
@@ -242487,7 +242487,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Describe, investigate, create and evaluate a care plan. His agitation occurs during personal care, settles with conversation and poses no immediate danger.**\n\n**A. מומלץ על התחלת טיפול בתרופות אנטיפסיכוטיות.** Aggression that threatens harm may justify urgent medication. His caregivers can usually calm him without it.\n**B. מומלץ על התחלת טיפול ב-CITALOPRAM.** Citalopram can reduce agitation in Alzheimer disease. First address the triggers during bathing and dressing, then reassess whether medication is needed.\n**C. מומלץ להפסיק METFORMIN כיוון שעשוי להחמיר אגיטציה.** When reviewing medicines, consider the anticholinergic effects of fesoterodine. Nothing in this history links metformin to his distress during personal care.\n**D. יש להבין את הסיבות לאגיטציה ולבנות תוכנית טיפול לפי עקרונות ה- DICE.** Ask what happens just before he resists care and check for pain. Work with his caregivers to change the routine and see whether the outbursts ease.\n\nTrap: Before prescribing citalopram, ask whether he becomes agitated outside the situations his family described. The consistent trigger gives them a place to intervene.\n\nReference · Hazzard 8e, pp. 922, 924–925, 927, 929, 1576, Tables 60-3 and 60-4; Kales HC et al., J Am Geriatr Soc 2014; AGS Beers Criteria 2023, Table 7; Cummings J et al., Int Psychogeriatr 2024;36, pp. 251–262.",
+    "explanation": "**His agitation comes with bathing and dressing, usually settles with talk and harms nobody, so it is not urgent. Find its causes and plan care with DICE (Describe, Investigate, Create, Evaluate) before any drug.**\n\n**A. מומלץ על התחלת טיפול בתרופות אנטיפסיכוטיות.** Antipsychotics are associated with a higher risk of death in dementia, and his caregivers can usually calm him without them. They have a place when aggression causes harm or a risk of harm, or when symptoms stay severe and dangerous after nondrug care was tried.\n**B. מומלץ על התחלת טיפול ב-CITALOPRAM.** Citalopram can reduce agitation in Alzheimer disease. First address the triggers during bathing and dressing, then reassess whether medication is needed.\n**C. מומלץ להפסיק METFORMIN כיוון שעשוי להחמיר אגיטציה.** Nothing in this history links metformin to his distress during personal care. The drug to question is fesoterodine, because anticholinergic drugs can cause delirium and agitation. Metformin would be stopped if his eGFR fell below 30.\n**D. יש להבין את הסיבות לאגיטציה ולבנות תוכנית טיפול לפי עקרונות ה- DICE.** Ask what happens just before he resists care and check for pain. Work with his caregivers to change the routine and see whether the outbursts ease.\n\nTrap: It is tempting to answer the word aggression with a drug. First ask whether anyone is in danger: he hurts nobody and rages when he is washed or changed, so the first target is the trigger.\n\nReference · Hazzard 8e, pp. 922, 924–925, 927, 929, 1576, Tables 60-3 and 60-4; Kales HC et al., J Am Geriatr Soc 2014; AGS Beers Criteria 2023, Table 7; Cummings J et al., Int Psychogeriatr 2024;36, pp. 251–262.",
     "ref": "Cummings et al. Reduction and prevention of agitation in persons with neurocognitive disorders: an international psychogeriatric association consensus algorithm. · p. 6",
     "images": [],
     "topic": 49,
@@ -242505,7 +242505,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מומלץ על התחלת טיפול בתרופות אנטיפסיכוטיות.** Aggression that threatens harm may justify urgent medication. His caregivers can usually calm him without it."
+          "body": ". מומלץ על התחלת טיפול בתרופות אנטיפסיכוטיות.** Antipsychotics are associated with a higher risk of death in dementia, and his caregivers can usually calm him without them. They have a place when aggression causes harm or a risk of harm, or when symptoms stay severe and dangerous after nondrug care was tried."
         }
       ],
       [
@@ -242519,7 +242519,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מומלץ להפסיק METFORMIN כיוון שעשוי להחמיר אגיטציה.** When reviewing medicines, consider the anticholinergic effects of fesoterodine. Nothing in this history links metformin to his distress during personal care."
+          "body": ". מומלץ להפסיק METFORMIN כיוון שעשוי להחמיר אגיטציה.** Nothing in this history links metformin to his distress during personal care. The drug to question is fesoterodine, because anticholinergic drugs can cause delirium and agitation. Metformin would be stopped if his eGFR fell below 30."
         }
       ],
       [
@@ -242532,7 +242532,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Describe, investigate, create and evaluate a care plan. His agitation occurs during personal care, settles with conversation and poses no immediate danger.**\n"
+        "text": "**His agitation comes with bathing and dressing, usually settles with talk and harms nobody, so it is not urgent. Find its causes and plan care with DICE (Describe, Investigate, Create, Evaluate) before any drug.**\n"
       },
       {
         "options": [
@@ -242555,7 +242555,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before prescribing citalopram, ask whether he becomes agitated outside the situations his family described. The consistent trigger gives them a place to intervene.\n\nReference · Hazzard 8e, pp. 922, 924–925, 927, 929, 1576, Tables 60-3 and 60-4; Kales HC et al., J Am Geriatr Soc 2014; AGS Beers Criteria 2023, Table 7; Cummings J et al., Int Psychogeriatr 2024;36, pp. 251–262."
+        "text": "\nTrap: It is tempting to answer the word aggression with a drug. First ask whether anyone is in danger: he hurts nobody and rages when he is washed or changed, so the first target is the trigger.\n\nReference · Hazzard 8e, pp. 922, 924–925, 927, 929, 1576, Tables 60-3 and 60-4; Kales HC et al., J Am Geriatr Soc 2014; AGS Beers Criteria 2023, Table 7; Cummings J et al., Int Psychogeriatr 2024;36, pp. 251–262."
       }
     ]
   },
@@ -245352,7 +245352,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**A right middle cerebral artery stroke may cause left neglect. He might eat only from the right side of his plate.**\n\n**A. בפגיעה ב- RT MCA, בחלק המטופלים יתכן Neglect.** Neglect occurred with 42% of right-sided lesions and 8% of left-sided lesions. It is common after right hemisphere stroke but far from universal.\n**B. בפגיעה ב- RT MCA, צפויה אפאזיה גלובלית.** Language is usually left-sided in a right-handed patient. A large stroke there could produce global aphasia.\n**C. בפגיעה ב- LT MCA, צפויה פגיעה בראיה.** Either hemisphere can produce loss of the opposite visual field. A left middle cerebral artery stroke alone does not predict a visual deficit.\n**D. בפגיעה ב- LT MCA, צפויה פגיעה בולטת יותר ברגל בהשוואה ליד.** Middle cerebral artery strokes generally affect the arm more than the leg. Greater leg weakness suggests anterior cerebral artery involvement.\n\nTrap: Missing a visual stimulus only when the other side is stimulated at the same time suggests extinction. A fixed field deficit would not need that competition.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 6–7, 9, 11; Hazzard 8e, pp. 958, 960.",
+    "explanation": "**A right middle cerebral artery stroke may cause left neglect. He might eat only from the right side of his plate.**\n\n**A. בפגיעה ב- RT MCA, בחלק המטופלים יתכן Neglect.** Neglect occurred with 42% of right-sided lesions and 8% of left-sided lesions. It is common after right hemisphere stroke but far from universal.\n**B. בפגיעה ב- RT MCA, צפויה אפאזיה גלובלית.** Language is usually left-sided in a right-handed patient. A large stroke there could produce global aphasia.\n**C. בפגיעה ב- LT MCA, צפויה פגיעה בראיה.** This is the nearest miss, because a middle cerebral artery stroke on either side may take the opposite half of the visual field. The choice calls the loss expected, which is too strong, while neglect is said only to occur in some patients. A posterior cerebral artery stroke that reaches the medial occipital lobe gives rise to this loss.\n**D. בפגיעה ב- LT MCA, צפויה פגיעה בולטת יותר ברגל בהשוואה ליד.** Middle cerebral artery strokes generally affect the arm more than the leg. Greater leg weakness suggests anterior cerebral artery involvement.\n\nTrap: It is tempting to expect aphasia after any large middle cerebral artery stroke. Language sits in the left hemisphere in 99% of right-handed people, so in this man a right-sided stroke suggests neglect and a left-sided one aphasia.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 6–9, 11; Hazzard 8e, pp. 958, 960.",
     "ref": "Teasell et al. Stroke Rehabilitation Clinician Handbook 2020. 1. Clinical Consequences of Stroke. · pp. 6–9",
     "images": [],
     "topic": 20,
@@ -245384,7 +245384,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בפגיעה ב- LT MCA, צפויה פגיעה בראיה.** Either hemisphere can produce loss of the opposite visual field. A left middle cerebral artery stroke alone does not predict a visual deficit."
+          "body": ". בפגיעה ב- LT MCA, צפויה פגיעה בראיה.** This is the nearest miss, because a middle cerebral artery stroke on either side may take the opposite half of the visual field. The choice calls the loss expected, which is too strong, while neglect is said only to occur in some patients. A posterior cerebral artery stroke that reaches the medial occipital lobe gives rise to this loss."
         }
       ],
       [
@@ -245420,7 +245420,7 @@
         ]
       },
       {
-        "text": "\nTrap: Missing a visual stimulus only when the other side is stimulated at the same time suggests extinction. A fixed field deficit would not need that competition.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 6–7, 9, 11; Hazzard 8e, pp. 958, 960."
+        "text": "\nTrap: It is tempting to expect aphasia after any large middle cerebral artery stroke. Language sits in the left hemisphere in 99% of right-handed people, so in this man a right-sided stroke suggests neglect and a left-sided one aphasia.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 6–9, 11; Hazzard 8e, pp. 958, 960."
       }
     ],
     "sourceOptionOrder": true
@@ -246428,7 +246428,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**For nonvalvular atrial fibrillation or venous thromboembolism, start a direct oral anticoagulant when feasible. Reserve warfarin for contraindications or substantial barriers to alternatives.**\n\n**A. ל- WARFARIN יש יעילות דומה ל-DOAC בטיפול ב-VTE או בפרפור פרוזדורים לא-שסתומי (Non-Valvular), וגם סיכון דומה לדימום מג'ורי.** Warfarin carries a higher risk of major bleeding, particularly intracranial bleeding. A patient already stable on long-term warfarin may reasonably continue it.\n**B. DABIGATRAN הוא נוגד קרישה בטוח ויעיל יותר מ-APIXABAN עבור קשישים.** Dabigatran warrants caution in older adults. Gastrointestinal and major bleeding are more frequent with dabigatran than with apixaban.\n**C. יש להימנע משימוש ב-APIXABAN עבור מטופלים עם מחלת כליות סופנית.** The 2023 list dropped its earlier advice against apixaban below a clearance of 25 mL/min, so end-stage kidney disease alone does not automatically exclude it. Dabigatran has a specific restriction below a creatinine clearance of 30 mL/min.\n**D. WARFARIN אינו מומלץ כטיפול התחלתי עבור VTE או פרפור פרוזדורים לא-שסתומי (Non - Valvular), אלא אם כן אין חלופות מתאימות.** Direct oral anticoagulants cause less intracranial bleeding than warfarin. That favors them when starting treatment for these indications.\n\nTrap: Starting warfarin and continuing established warfarin are different decisions. Continuing can be reasonable after long-term use with more than 70% of time in the therapeutic range and no adverse effects.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 4, 6 and 8, and PDF p. 20.",
+    "explanation": "**For nonvalvular atrial fibrillation or venous thromboembolism, start a direct oral anticoagulant when feasible. Reserve warfarin for contraindications or substantial barriers to alternatives.**\n\n**A. ל- WARFARIN יש יעילות דומה ל-DOAC בטיפול ב-VTE או בפרפור פרוזדורים לא-שסתומי (Non-Valvular), וגם סיכון דומה לדימום מג'ורי.** The half on effectiveness is close to true: warfarin is as effective as direct oral anticoagulants or less so. The half on bleeding is wrong: warfarin carries a higher risk of major bleeding, particularly intracranial bleeding.\n**B. DABIGATRAN הוא נוגד קרישה בטוח ויעיל יותר מ-APIXABAN עבור קשישים.** Dabigatran warrants caution in older adults. Gastrointestinal and major bleeding are more frequent with dabigatran than with apixaban.\n**C. יש להימנע משימוש ב-APIXABAN עבור מטופלים עם מחלת כליות סופנית.** The 2023 list dropped its earlier advice against apixaban below a clearance of 25 mL/min, so end-stage kidney disease alone does not automatically exclude it. Dabigatran has a specific restriction below a creatinine clearance of 30 mL/min.\n**D. WARFARIN אינו מומלץ כטיפול התחלתי עבור VTE או פרפור פרוזדורים לא-שסתומי (Non - Valvular), אלא אם כן אין חלופות מתאימות.** Direct oral anticoagulants cause less intracranial bleeding than warfarin. That favors them when starting treatment for these indications.\n\nTrap: It is tempting to conclude that every patient must come off warfarin. The advice is about starting treatment: a long-term user with more than 70% of the time in the therapeutic range and no adverse effects may reasonably continue.\n\nCurrent practice: The 2023 Beers list no longer warns against apixaban in kidney failure. In Israel, however, the 2026 physician guide does not recommend apixaban below a creatinine clearance of 15 mL/min or on dialysis.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 4, 6 and 8, and PDF p. 20. Israeli Apixaban Taro physician guide, January 2026, PDF p. 11.",
     "ref": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71:2052–2081. · p. 2057 · Table 2",
     "images": [],
     "topic": 8,
@@ -246445,7 +246445,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ל- WARFARIN יש יעילות דומה ל-DOAC בטיפול ב-VTE או בפרפור פרוזדורים לא-שסתומי (Non-Valvular), וגם סיכון דומה לדימום מג'ורי.** Warfarin carries a higher risk of major bleeding, particularly intracranial bleeding. A patient already stable on long-term warfarin may reasonably continue it."
+          "body": ". ל- WARFARIN יש יעילות דומה ל-DOAC בטיפול ב-VTE או בפרפור פרוזדורים לא-שסתומי (Non-Valvular), וגם סיכון דומה לדימום מג'ורי.** The half on effectiveness is close to true: warfarin is as effective as direct oral anticoagulants or less so. The half on bleeding is wrong: warfarin carries a higher risk of major bleeding, particularly intracranial bleeding."
         }
       ],
       [
@@ -246495,7 +246495,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting warfarin and continuing established warfarin are different decisions. Continuing can be reasonable after long-term use with more than 70% of time in the therapeutic range and no adverse effects.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 4, 6 and 8, and PDF p. 20."
+        "text": "\nTrap: It is tempting to conclude that every patient must come off warfarin. The advice is about starting treatment: a long-term user with more than 70% of the time in the therapeutic range and no adverse effects may reasonably continue.\n\nCurrent practice: The 2023 Beers list no longer warns against apixaban in kidney failure. In Israel, however, the 2026 physician guide does not recommend apixaban below a creatinine clearance of 15 mL/min or on dialysis.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 4, 6 and 8, and PDF p. 20. Israeli Apixaban Taro physician guide, January 2026, PDF p. 11."
       }
     ]
   },
