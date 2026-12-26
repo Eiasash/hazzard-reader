@@ -340,14 +340,19 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   // search and saved work. Never interpret the source text as markup.
   function reviewHTML(q,text,layout,feedback=false){
     let at=0;
-    return layout.map(part=>{
+    return layout.map((part,partIndex)=>{
       if(typeof part==='number'){
         const start=at;
         at+=part;
         // The export leaves the toolbar bars and joins a printed number
         // to its title. Restore their space without shifting source offsets.
         const run=text.slice(start,at).replace(/(\|\|TABLE [IVX]+-\d+(?:[A-Z](?=[A-Z][a-z]))?\.?)(?=[A-Z]|$)/g,'$1 ');
-        return escape(run.replaceAll('||',''));
+        const clean=run.replaceAll('||','');
+        if(layout[partIndex+1]==='table'){
+          const title=clean.match(/\bTABLE [IVX]+-\d+[A-Z]?\.?[^\n]*$/i);
+          if(title)return escape(clean.slice(0,title.index))+'<p class="review-printed-table-title">'+escape(title[0].replace(/^TABLE/i,'Table').trim())+'</p>';
+        }
+        return escape(clean);
       }
       const image=/^image(\d+)$/.exec(part);
       if(image){
@@ -400,7 +405,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     const w=d?.[0],h=d?.[1];
     const btnStyle=w&&h?' style="width:min(100%,'+w+'px)"':'';
     const imgAttrs=w&&h?' width="'+w+'" height="'+h+'" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:'+w+'/'+h+'"':' loading="lazy" decoding="async"';
-    return '<button class="mcq-image" data-image="'+i+'" aria-label="Enlarge '+label.toLowerCase()+'"'+btnStyle+'><img src="'+escape(url)+'" alt="'+label+'"'+imgAttrs+'></button>';
+    return '<button type="button" class="mcq-image" data-image="'+i+'" aria-label="Enlarge '+label.toLowerCase()+'"'+btnStyle+'><img src="'+escape(url)+'" alt="'+label+'"'+imgAttrs+'></button>';
   }
   function explanationLines(q,order){
     if(!q.explanationParts||!q.optionRationales)return [{line:q.explanation||'',label:-1}];
@@ -547,6 +552,13 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         add(a.textContent,a.getAttribute('href'));hide(a);
       }
       if(p.querySelector('.reading-source-former'))HazzardChapterContent.cleanSourceGaps(p);
+    }
+    const printed=sources.filter(s=>/^Printed review ch\.\s*[A-Z]?\d+$/i.test(s.label));
+    if(printed.length>1){
+      const chapters=[...new Set(printed.map(s=>s.label.match(/ch\.\s*(.+)$/i)[1]))];
+      const first=sources.indexOf(printed[0]);
+      for(const s of printed)sources.splice(sources.indexOf(s),1);
+      sources.splice(first,0,{label:'Printed review chs. '+chapters.join(', '),href:null});
     }
     return sources;
   }
@@ -1022,7 +1034,12 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     header.append(heading);
     if(actions)header.insertAdjacentHTML('beforeend',actions);
     section.prepend(header);
-    if(concept?.querySelector('.answer-lead')&&!concept.classList.contains('mcq-answer-declaration')){
+    if(q.reviewLayout&&concept&&body.querySelector('table,.mcq-image')){
+      const point=document.createElement('div'),title=document.createElement('h3');
+      point.className='mcq-key-point';title.dataset.readerMetadata='answer-heading';
+      title.innerHTML=HazzardIcon('bulb')+(he?'נקודה מרכזית':'Key point');
+      const printed=[...body.childNodes];body.prepend(point);point.append(title,...printed);
+    }else if(concept?.querySelector('.answer-lead')&&!concept.classList.contains('mcq-answer-declaration')){
       const point=document.createElement('div'),title=document.createElement('h3');
       point.className='mcq-key-point';
       title.dataset.readerMetadata='answer-heading';

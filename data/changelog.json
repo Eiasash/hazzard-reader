@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1026",
+      "date": "2026-12-26",
+      "changes": [
+        "Correct table units, clinical row associations, independent lists and exam choice labels.",
+        "Keep Book sentences and their table notes together, improve reading breaks, and tighten the Sections sheet.",
+        "Keep question media, source links and table titles readable."
+      ]
+    },
+    {
       "version": "v1025",
       "date": "2026-12-26",
       "changes": [

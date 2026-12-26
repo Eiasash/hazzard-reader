@@ -395,3 +395,5 @@ body.statistics-open #readerViewport #statsViewport.bars-hidden{padding-top:0}
 #mcqViewport .mcq-last-time {margin-block-start:6px}
 #mcqViewport .mcq-explanation .mcq-explanation-title {font-size:var(--small-size);line-height:var(--small-line)}
 #mcqViewport .mcq-option-rationale {display:block;margin-block-start:6px}
+#mcqViewport .answer-sources a:not([data-standalone-link]),
+#mcqViewport .mcq-source a:not([data-standalone-link]) {display:inline!important;min-height:0!important;min-width:0!important;padding:0!important;margin:0!important;font:inherit}

@@ -1027,7 +1027,7 @@ function activeTab(){
     const via=new URLSearchParams(location.search).get('via');
     if(['home','practice','chapters','tools'].includes(via))return via;
   }
-  return pane&&pane!=='contents'?(['practice','syllabus','flashcards'].includes(pane)?'practice':['notebook','backup'].includes(pane)?'notebook':['whatsNew','cram'].includes(pane)?'home':pane==='tools'?'tools':'reading'):$('#statsViewport')?'practice':currentView==='library'||cid==='drugs'&&currentView==='reader'?'chapters':currentView==='desk'?'home':['mock','bank'].includes(cid)?'practice':chapterScreen()?'chapters':'home';
+  return pane&&pane!=='contents'?(['practice','syllabus','flashcards'].includes(pane)?'practice':['notebook','backup'].includes(pane)?'notebook':['whatsNew','cram'].includes(pane)?'home':pane==='tools'?'tools':'reading'):$('#statsViewport')?'practice':cid==='drugs'&&currentView==='reader'?'practice':currentView==='library'?'chapters':currentView==='desk'?'home':['mock','bank'].includes(cid)?'practice':chapterScreen()?'chapters':'home';
 }
 function tabVisitKey(){
   if(!panel.open&&!document.body.classList.contains('flashcards-open')&&currentView==='reader'&&cid==='drugs'&&activeTab()!=='practice')return 'drugs';

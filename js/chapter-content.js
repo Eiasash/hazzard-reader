@@ -172,6 +172,8 @@ function smoothPageMarkers(copy){
  }
 // Visual paragraph boundaries preserve the original prose and mark offsets.
 function insertReadableBreak(block,pieces,offset,kind='paragraph'){
+  const text=pieces.map(item=>item.node.data).join('');
+  if(kind==='paragraph'&&!readableBoundaries(text)(offset))return;
   const piece=pieces.findLast(item=>item.start<=offset);
   if(!piece||offset-piece.start>=piece.node.length)return;
   const {node,start}=piece;
@@ -181,7 +183,7 @@ function insertReadableBreak(block,pieces,offset,kind='paragraph'){
   gap.className='reading-paragraph-break';gap.dataset.readingBreak=kind;
   gap.dataset.readerMetadata='paragraph-break';gap.setAttribute('aria-hidden','true');edge.before(gap);
 }
-const proseAbbreviation=/(?:\b(?:vs|e\.g|i\.e|dr|mr|mrs|prof|fig|pp?|et al|cf|approx|no|ref|vol|dept|st|incl)\.|\b\p{Lu}\.)["”’)\]]*$/iu;
+const proseAbbreviation=/(?:\b(?:vs|e\.g|i\.e|dr|mr|mrs|prof|fig|pp?|rt|lt|et al|cf|approx|no|ref|vol|dept|st|incl)\.|\b\p{Lu}\.)["”’)\]]*$/iu;
 let readableCanvas;
 function readableLineCount(block){
   const style=getComputedStyle(block),table=!!block.closest('table');
@@ -200,7 +202,23 @@ function readableLineCount(block){
     return lines;
   };
 }
-function readableCuts(text,lines,limit,book){
+// A break is valid only between complete visible clauses. Track balanced
+// brackets and quotations on the complete block, including around hidden cites.
+function readableBoundaries(text){
+  const stack=[],safe=new Set(),close={'(':')','[':']','{':'}','“':'”','‘':'’','«':'»','"':'"',"'" : "'"};
+  for(let i=0;i<text.length;i++){
+    if(!stack.length)safe.add(i);
+    const c=text[i],before=text[i-1]||'',after=text[i+1]||'';
+    if(/['"’‘]/u.test(c)&&/[\p{L}\p{N}]/u.test(before)&&/[\p{L}\p{N}]/u.test(after))continue;
+    if(stack.at(-1)===c){stack.pop();continue;}
+    if(Object.hasOwn(close,c)){
+      if(/['"‘]/u.test(c)&&/[\p{L}\p{N}]/u.test(before))continue;
+      stack.push(close[c]);
+    }
+  }
+  return at=>safe.has(at)&&!/^[\p{Ll}\p{Pe}\p{Pf}.,;:!?…]/u.test(text.slice(at).trimStart());
+}
+function readableCuts(text,lines,limit,book,safe=readableBoundaries(text)){
   const cuts=[];
   const sentences=window.HazzardHighlighter?.sentences;
   function split(part,offset){
@@ -210,10 +228,10 @@ function readableCuts(text,lines,limit,book){
     for(let i=0;i<ranges.length-1;i++){
       const sentence=ranges[i],next=ranges[i+1],start=next.text.search(/\S/u);
       if(start<0||proseAbbreviation.test(sentence.text.trimEnd()))continue;
-      candidates.push(next.start+start);
+      if(safe(offset+next.start+start))candidates.push(next.start+start);
     }
     if(book&&!candidates.some(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2)){
-      candidates=[...part.matchAll(/;\s+(?=\S)/gu)].map(m=>m.index+m[0].length);
+      candidates=[...part.matchAll(/;\s+(?=\S)/gu)].map(m=>m.index+m[0].length).filter(at=>safe(offset+at));
     }
     candidates=candidates.filter(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2);
     if(!candidates.length)return;
@@ -222,8 +240,23 @@ function readableCuts(text,lines,limit,book){
   }
   split(text,0);return cuts;
 }
+function displayMathSigns(root){
+  const walker=proseWalker(root),nodes=[];
+  while(walker.nextNode()){
+    const n=walker.currentNode;
+    if(/->|10\^[+-]?\d+/.test(n.data)&&!n.parentElement.closest('[hidden],[data-reader-metadata],.reader-symbol,.reading-source-former,a[href]'))nodes.push(n);
+  }
+  const raised=Object.fromEntries([...'-+0123456789'].map((c,i)=>[c,'⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹'[i]]));
+  for(const node of nodes)for(const match of [...node.data.matchAll(/->|10\^([+-]?\d+)/g)].reverse()){
+    const end=match.index+match[0].length;if(end<node.length)node.splitText(end);
+    const original=match.index?node.splitText(match.index):node,wrap=document.createElement('span'),hidden=document.createElement('span');
+    wrap.className='reader-symbol';wrap.dataset.shown=match[0]==='->'?'→':'10'+[...match[1]].map(c=>raised[c]).join('');
+    hidden.className='reader-symbol-original';original.before(wrap);hidden.append(original);wrap.append(hidden);
+  }
+}
 function layOutReadableBlocks(root,{book=false}={}){
   if(!root)return;
+  displayMathSigns(root);
   const selector='p,li,.cell-value,.cell-line,.mcq-option-rationale,.study-current-practice,.mistake-trap,.reader-guidance,.table-shared-text';
   const excluded='[hidden],[data-reader-metadata],.reading-source-former,.reading-tested-former,.source-aside,.mcq-stem,.mcq-options,.chapter-sources,.reading-sources,.read-exam-source,summary,figure,.study-source-note,.meta';
   for(const block of root.querySelectorAll(selector)){
@@ -240,14 +273,14 @@ function layOutReadableBlocks(root,{book=false}={}){
     }
     for(let i=1;i<pieces.length;i++)if(pieces[i].node.parentElement.closest('.reading-ordinal-point')!==pieces[i-1].node.parentElement.closest('.reading-ordinal-point'))edges.add(pieces[i].start);
     const points=[...text.matchAll(/(?:^|\s)\(([1-9]\d?)\)\s*(?=\S)/g)];
-    const cuts=new Map();
+    const cuts=new Map(),safe=readableBoundaries(text);
     if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
-      for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)){edges.add(at);cuts.set(at,'point');}}
+      for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}}
     }
     const bounds=[...edges].sort((a,b)=>a-b),lines=readableLineCount(block);
     for(let i=1;i<bounds.length;i++){
       const start=bounds[i-1],end=bounds[i];
-      for(const at of readableCuts(text.slice(start,end),lines,book?12:8,book))if(!cuts.has(start+at))cuts.set(start+at,'paragraph');
+      for(const at of readableCuts(text.slice(start,end),lines,book?12:8,book,at=>safe(start+at)))if(!cuts.has(start+at))cuts.set(start+at,'paragraph');
     }
     for(const [at,kind] of [...cuts].sort((a,b)=>b[0]-a[0]))insertReadableBreak(block,pieces,at,kind);
   }
@@ -890,7 +923,7 @@ function withoutCitationAsides(text,add){
     return /[ \t]/.test(text[index-1]||'')&&/[\p{L}\p{N}]/u.test(text[index+match.length]||'')?' ':'';
   }).split('\n').map(line=>line.trimEnd()).join('\n');
 }
-const sourceInText=new RegExp(String.raw`\b(?:${editionSource}(?:(?:,\s*|\s+)${printedLocator})*|Ham['’]s\s+${printedPage}|${etAlSource})`,'gu');
+const sourceInText=new RegExp(String.raw`\b(?:${editionSource}(?:(?:,\s*|\s+)${printedLocator})*|(?:Harrison(?:['’]s)?|Ham['’]s)(?:\s*[,.:]\s*|\s+)${printedPage}|${etAlSource})`,'gu');
 function sizeStudyCitations(block,inNested,skip){
   const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),segments=[];
   let full='';
@@ -902,11 +935,19 @@ function sizeStudyCitations(block,inNested,skip){
     segments.push({node,offset:full.length});full+=node.data;
   }
   const ranges=[];
+  const namedPage=/\b(?:Harrison(?:['’]s)?|Ham['’]s)\s*\[\s*pp?\.\s*\d+(?:\s*[–—−-]\s*\d+)?\s*\]/gu;
+  for(const m of full.matchAll(namedPage))ranges.push([m.index,m.index+m[0].length,m[0]]);
   for(const m of full.matchAll(citationAsides)){
-    if(isCitationAside(m[0]))ranges.push([m.index,m.index+m[0].length,m[0]]);
+    if(isCitationAside(m[0])&&!ranges.some(([a,b])=>a<=m.index&&m.index<b))ranges.push([m.index,m.index+m[0].length,m[0]]);
   }
   for(const m of full.matchAll(sourceInText)){
     if(!ranges.some(([a,b])=>a<=m.index&&m.index<b))ranges.push([m.index,m.index+m[0].length,m[0]]);
+  }
+  if(/^H\d+s$/.test(block.closest('[data-chapter-id]')?.dataset.chapterId||'')){
+    const page=new RegExp(String.raw`\bpp?\.\s*`+PAGE_LIST,'giu');
+    for(const m of full.matchAll(page)){
+      if(!ranges.some(([a,b])=>a<=m.index&&m.index<b))ranges.push([m.index,m.index+m[0].length,m[0]]);
+    }
   }
   wrapCiteRanges(segments,ranges,{label:true});
 }
@@ -1177,6 +1218,7 @@ function cleanBlock(block,selector){
   for(const m of v.text.matchAll(/[,;·]\s*(?:(?:and|or)\s+)?(?:[\ue000\ue001][\s,;·]*)+(?=[)\]])/gi))erase(v,m.index,m.index+m[0].length);
   eraseMatches(v,/\s*[—–·]\s*(?=[\ue000\ue001](?:\s*[\ue000\ue001])*\s*(?:[.,;:)\]]|$))/g);
   eraseMatches(v,/,\s*(?=[\ue000\ue001](?:\s*[\ue000\ue001])*\s*\.(?:\s|$))/g);
+  eraseMatches(v,/[,;]\s*(?=[\ue000\ue001][\ue000\ue001\s]*$)/g);
   // Two neighbouring references may have comma, dash or conjunction separators in separate nodes.
   for(const m of v.text.matchAll(/(?<=[\ue000\ue001])\s*(?:[,;·–—-]\s*)?(?:and\s+|or\s+)?(?=[\ue000\ue001])/gi))erase(v,m.index,m.index+m[0].length);
   v=view(false);
@@ -1190,6 +1232,10 @@ function cleanBlock(block,selector){
   });
   eraseMatches(v,/(?<=[(\[])[ \t\u00a0]+/g);
   eraseMatches(v,/(?<=[ \t\u00a0])[ \t\u00a0]+/g);
+  v=view(false);
+  for(const match of v.text.matchAll(/(?<!\.)\.[ \t\u00a0]*\.(?![.\d])/gu)){
+    erase(v,match.index+1,match.index+match[0].length);
+  }
   // Original characters stay in their original units for saved quotations.
   const byNode=new Map();
   for(const i of hidden){const [node,offset]=locations[i];if(!byNode.has(node))byNode.set(node,[]);byNode.get(node).push(offset);}

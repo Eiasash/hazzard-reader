@@ -165,11 +165,11 @@ readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');i
  const tableVersions=new WeakMap();
  let tableDialog,tableDialogURL,tablePlace,tableScale=1,tableFit=1;
  const tableRecords=new WeakMap(),tableBookmarkRecords=new WeakMap(),tableRoots=new WeakMap();
- const tableHeadings=new WeakMap(),tableOrder=new WeakMap();
+ const tableHeadings=new WeakMap(),tableOrder=new WeakMap(),knownTableTitles=new Map();
 const readingTables=root=>tableOrder.get(root)||[...root.querySelectorAll('table')];
 const tableText=node=>node?.textContent.replace(/\s+/g,' ').trim()||'';
  function tableDisplayTitle(record){
-  const title=record?.title||'Table';
+  const title=record&&(knownTableTitles.get(record.route+'|'+record.tableId)||record.title)||'Table';
   const caption=record&&new URLSearchParams(record.route).has('concept')?
     title.replace(/ · (?:Deciding rule|הכלל המכריע)$/u,''):title;
   return formatTableCaption(caption);
@@ -437,7 +437,8 @@ function tableTitle(table,wrap,scan,above,chapter){
     const title=titleOf(node);
     if(/^\d+$/.test(reader.cid)&&isTableHeading(title))return {caption:title};
   }
-  return {caption:section()};
+  const headings=[...table.tHead?.rows?.[0]?.cells||[]].map(columnLabel).filter(Boolean);
+  return {caption:headings.length?headings.slice(0,3).join(' · '):section()};
 }
 const numberedTableCaption=/^(Table|טבלה)\s+(\d+(?:[-.–—]\d+[a-z]?)?)(?=\s|[■:—–.,-]|Table\s|$)/iu;
 const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PSA PSP REM SD SOAP SPECT SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
@@ -446,7 +447,7 @@ tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
 tableCaptionNames.set('HFREF','HFrEF');
 tableCaptionNames.set('PYLORI','pylori');
-for(const word of 'AMI FLIPI MIPI PIT IPS CHD NGS HRQOL PT APTT CTE PLISSIT LUTS AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF'.split(' '))tableCaptionInitials.add(word);
+for(const word of 'AMI SAAG FTLD ATS ERS GLI GOLD FLIPI MIPI PIT IPS CHD NGS HRQOL PT APTT CTE PLISSIT LUTS AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF'.split(' '))tableCaptionInitials.add(word);
 for(const word of 'Bilbao-Garay Blatchford Bosch Broca Crohn Glasgow Hispanic Huerta Lankisch Levine Lewy Marton Metalidis Rabinovitz Rockall Thompson Wernicke Bayes Hodgkin McKee'.split(' '))tableCaptionNames.set(word.toUpperCase(),word);
 for(const [old,display] of Object.entries({'APTT':'aPTT','HEP-2':'HEp-2','METS':'METs','MPH':'mph','IIA':'IIa','IIX':'IIx'}))tableCaptionNames.set(old,display);
 
@@ -455,7 +456,7 @@ function sentenceCaseHeading(text){
   const firstAt=text.search(/\p{L}/u);
   return text.replace(upperHeaderWord,(word,offset)=>{
     const keep=tableCaptionInitials.has(word)||/\d/.test(word)||
-      word.length<=2&&!/^(?:OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE)$/u.test(word);
+      word.length<=2&&!/^(?:A|OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE)$/u.test(word);
     const prefix=word.split('-')[0];
     const value=tableCaptionNames.get(word)||(keep?word:word.includes('-')&&tableCaptionInitials.has(prefix)?prefix+word.slice(prefix.length).toLowerCase():word.toLowerCase());
     return offset===firstAt&&!keep?value[0].toUpperCase()+value.slice(1):value;
@@ -468,7 +469,11 @@ function columnLabel(cell){
   const copy=cell.cloneNode(true);
   for(const br of copy.querySelectorAll('br'))br.replaceWith(' ');
   for(const sup of copy.querySelectorAll('sup'))sup.remove();
-  return sentenceCaseHeading(titleOf(copy));
+  let text=HazzardChapterContent.withoutCitationAsides(titleOf(copy));
+  if(/^H\d+s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')){
+    text=text.replace(/\s*(?:on\s+)?pp?\.\s*\d+(?:\s*[–-]\s*\d+)?/gi,'').replace(/\s*[,;]\s*(?=[)\]])/g,'').replace(/\s*[,;]\s*$/,'');
+  }
+  return sentenceCaseHeading(text);
 }
 function renderColumnCase(cell){
   const text=tableText(cell);
@@ -643,7 +648,7 @@ function tableFromText(md,beforeRows,afterRows,number,chapter=reader.cid){
 }
 // Turn line-start bullets into a list while retaining registered spans.
 function cellList(cell){
-  if(cell.querySelector('ul,ol'))return;
+  if(cell.querySelector('ul,ol,.cell-line'))return;
   if(!cell.querySelector('br')){
     if(/^[•◦▪]\s*/u.test(tableText(cell))){
       const n=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT).nextNode(),mark=n?.data.match(/^\s*[•◦▪]\s*/u);
@@ -813,7 +818,7 @@ function pairedParallelLists(table,heads,rows,layout){
     list.append(heading);
     for(const original of rows){
       const fields=group.columns.map(i=>original.cells[i]);
-      if(fields.every(c=>!tableText(c)))continue;
+      if(fields.every(c=>!tableText(c)||/^[–—-]+$/.test(tableText(c))))continue;
       const row=document.createElement('div');row.className='parallel-pair-row';
       for(const source of fields){
         const field=document.createElement('div');move(source,field);row.append(field);
@@ -868,8 +873,11 @@ function parallelColumns(table,layout){
     table.insertBefore(table.tHead,body.nextElementSibling);
   }
   function addEntries(container,sourceRows,column){
+    let previous='';
     for(const old of sourceRows){
-      const cell=[...old.cells].filter(c=>!c.hidden)[column];if(!cell||!tableText(cell))continue;
+      const cell=[...old.cells].filter(c=>!c.hidden)[column],text=tableText(cell);
+      if(!cell||!text||layout?.deduplicate&&text===previous)continue;
+      previous=text;
       const lines=splitTableLines(cell);
       if(tableNumber(table)==='83-1')for(let i=0;i<lines.length-1;i++){
         if(tableLineText(lines[i])==='Chronic: ischemic and hypertensive'&&tableLineText(lines[i+1])==='cardiomyopathies'){
@@ -885,7 +893,24 @@ function parallelColumns(table,layout){
       }
     }
   }
-  if(unnamed){
+  if(layout?.groupByFirst){
+    const groups=[];
+    for(const row of rows){
+      const first=row.cells[0],label=tableText(first);
+      if(groups.at(-1)?.label===label)groups.at(-1).rows.push(row);
+      else groups.push({label,first,rows:[row]});
+    }
+    for(const group of groups){
+      const strip=body.insertRow();strip.dataset.groupBand='';
+      const title=document.createElement('th');title.className='row-band';title.append(...group.first.childNodes);strip.append(title);
+      for(let column=1;column<headings.length;column++){
+        if(!group.rows.some(row=>tableText(row.cells[column])))continue;
+        const header=body.insertRow();header.dataset.groupBand='';
+        const name=document.createElement('th');name.className='row-band';name.dataset.readerMetadata='table';name.textContent=columnLabel(headings[column]);header.append(name);
+        addEntries(body.insertRow().insertCell(),group.rows,column);
+      }
+    }
+  }else if(unnamed){
     const row=body.insertRow(),container=row.insertCell();
     for(let i=0;i<sections[0].heads.length;i++)addEntries(container,rows,i);
   }else for(const [sectionIndex,section] of sections.entries()){
@@ -923,9 +948,9 @@ function pairDrugLines(table){
   const labels=[...head.cells].map(tableText);
   const antibodyPair=/^autoantibody$/i.test(labels[0])&&/^target autoantigen\b/i.test(labels[1]);
   if(!antibodyPair&&(!/drug|agent|class|insulin|test|practice|target autoantigen/i.test(labels[0])||
-     !/dose|dosage|onset|frequency/i.test(labels[1])))return;
-  const columns=[1];
-  for(let i=2;!antibodyPair&&i<labels.length&&/dose|dosage|onset|peak|duration|frequency/i.test(labels[i]);i++)columns.push(i);
+     !/dos(?:e|age|ing)|onset|frequency/i.test(labels[1])))return;
+  const columns=antibodyPair&&/^frequency/i.test(labels[2]||'')?[1,2]:[1];
+  for(let i=2;!antibodyPair&&i<labels.length&&/dos(?:e|age|ing)|onset|peak|duration|frequency/i.test(labels[i]);i++)columns.push(i);
   const trim=line=>tableLineText(line).replace(/^[•◦▪]\s*/,'');
   const bullet=line=>/^[•◦▪]/.test(tableLineText(line));
   const addLine=(target,line)=>{
@@ -957,13 +982,22 @@ function pairDrugLines(table){
       }
       details.push(grouped);routes.push(route);
     }
-    if(!names.length||details.some(group=>group.length!==names.length))continue;
+    // In the antibody table, Anti-ARS is the general function row; the
+    // eight printed frequencies start with Anti-Jo-1.
+    if(antibodyPair&&columns.length===2&&/^Anti-ARS$/i.test(trim(names[0]||[]))&&details[1].length===names.length-1)details[1].unshift([]);
+    const shared=!!category&&/^insulin/i.test(labels[0])&&names.length>1&&details.every(group=>group.length===1);
+    if(!names.length||!shared&&details.some(group=>group.length!==names.length))continue;
     // All labels and values retain the actual source nodes and their mark units.
-    first.replaceChildren();first.colSpan=1+columns.length;first.dataset.pairedFields='';
+    first.replaceChildren();first.dataset.pairedFields='';
+    if(!shared)first.colSpan=1+columns.length;
     if(category){
       const strip=document.createElement('tr');strip.dataset.groupBand='';
       const title=document.createElement('th');title.className='row-band';title.colSpan=cells.length;
       title.append(...category);strip.append(title);row.before(strip);
+    }
+    if(shared){
+      for(const name of names)addLine(first,name);
+      continue;
     }
     for(const route of routes)if(route)moveTableLine(first,route,'paired-route');
     for(const [i,name] of names.entries()){
@@ -971,8 +1005,9 @@ function pairDrugLines(table){
       if(columns.length>1)pair.classList.add('paired-multiple');
       const left=document.createElement('div');left.className='paired-name';addLine(left,name);pair.append(left);
       for(const [j,group] of details.entries()){
+        if(!group[i].length)continue;
         const value=document.createElement('div');value.className='paired-value';
-        if(columns.length>1){const label=document.createElement('small');label.dataset.readerMetadata='table';label.textContent=sentenceCaseHeading(labels[columns[j]]);value.append(label);}
+        if(columns.length>1){const label=document.createElement('small');label.dataset.readerMetadata='table';label.textContent=antibodyPair?(j?'Frequency (%)':'Target autoantigen') :sentenceCaseHeading(labels[columns[j]]);value.append(label);}
         for(const line of group[i])addLine(value,line);
         pair.append(value);
       }
@@ -994,7 +1029,7 @@ function splitKeyFacts(value){
   }
 }
 const variableHeadingTables=new Set(['11-1','38-3','64-1']);
-const clearLowerHeadingTables=new Set(['8-7','35-3','103-7','100-3']);
+const clearLowerHeadingTables=new Set(['8-7','35-3','103-7','100-3','81-5','105-12']);
 const descriptiveRowNames=new Set(['96-2','50-4','78-2','11-2']);
 function variableColumnHeadings(table,number){
   const initial=[...table.tHead?.rows?.[0]?.cells||[]].map(columnLabel);
@@ -1039,16 +1074,139 @@ function sharedReadingCells(table,number){
     }
   }
 }
+function formatPushScale(table){
+  const rows=[...table.tBodies].flatMap(b=>[...b.rows]);
+  const length=rows.find(r=>/^Length$/i.test(tableText(r.cells[0]))),width=rows.find(r=>/^× Width$/i.test(tableText(r.cells[0])));
+  if(!length||!width)return;
+  const strip=document.createElement('tr');strip.dataset.groupBand='';
+  const title=document.createElement('th');title.colSpan=length.cells.length;title.className='row-band';
+  title.append(...length.cells[0].childNodes,' ',...width.cells[0].childNodes);strip.append(title);length.before(strip);
+  const scale=document.createElement('tr');scale.dataset.parallelListBody='';
+  const cell=scale.insertCell();cell.colSpan=length.cells.length;
+  const list=document.createElement('div');list.className='push-area-scale';cell.append(list);
+  for(const row of [length,width]){
+    for(const field of [...row.cells].slice(1)){
+      if(!tableText(field)||/^Subscore$/i.test(tableText(field)))continue;
+      const entry=document.createElement('div');
+      for(const attr of field.attributes)if(attr.name.startsWith('data-')||attr.name==='id')entry.setAttribute(attr.name,attr.value);
+      field.removeAttribute('id');entry.append(...field.childNodes);list.append(entry);
+    }
+  }
+  const subscore=[...width.cells].find(c=>/^Subscore$/i.test(tableText(c)));
+  if(subscore)cell.append(...subscore.childNodes);
+  length.before(scale);
+  for(const row of [length,width]){row.hidden=true;(table.tFoot||table.createTFoot()).append(row);}
+}
+function groupSpecificFields(table,number){
+  const rows=[...table.tBodies].flatMap(b=>[...b.rows]);
+  if(number==='105-12'){
+    for(const row of rows){
+      if(row.cells.length!==5||!tableText(row.cells[0]))continue;
+      const drug=row.cells[2],dose=row.cells[3];
+      if(tableText(drug)===tableText(row.cells[0])&&tableText(dose)){
+        const original=document.createElement('span');original.hidden=true;original.append(...drug.childNodes);drug.append(original);
+        drug.append(...dose.childNodes);drug.colSpan=2;dose.hidden=true;
+        drug.dataset.continuationDose='';
+      }
+    }
+  }
+  if(number==='74-1'){
+    let context='';
+    for(let i=0;i<rows.length-1;i++){
+      const row=rows[i],next=rows[i+1],first=row.cells[0];
+      if(!tableText(first)||!tableText(row.cells[3])||[...next.cells].slice(0,3).some(c=>tableText(c)))continue;
+      const label=tableText(first);
+      if(/lipids/i.test(label)&&context){
+        const prefix=document.createElement('span');prefix.dataset.readerMetadata='table';prefix.textContent=context+' · ';first.prepend(prefix);
+      }else context=label;
+      const group=row.cells[3],post=row.cells[4],other=next.cells[3],otherPost=next.cells[4];
+      const pairs=[[...group.childNodes],[...post.childNodes],[...other.childNodes],[...otherPost.childNodes]];
+      group.replaceChildren();group.colSpan=2;group.dataset.pairedFields='';
+      const heading=document.createElement('strong');heading.dataset.readerMetadata='table';heading.textContent='Treadmill test · Posttest likelihood (%)';group.append(heading);
+      for(let j=0;j<2;j++){
+        const pair=document.createElement('div');pair.className='drug-dose-pair';
+        const left=document.createElement('div');left.className='paired-name';left.append(...pairs[j*2]);const right=document.createElement('div');right.append(...pairs[j*2+1]);pair.append(left,right);group.append(pair);
+      }
+      post.hidden=true;next.hidden=true;(table.tFoot||table.createTFoot()).append(next);i++;
+    }
+  }
+  if(number==='44-4')table.dataset.blankGrid='';
+}
+function layoutTableHierarchy(table,number){
+  const rows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
+  const singleGroups=new Set(['36-2','102-3','9-7']);
+  if(singleGroups.has(number)){
+    for(const row of rows){
+      const cell=row.cells[0];if(!cell)continue;
+      cellList(cell);
+      const lines=[...cell.querySelectorAll(':scope > .cell-line')];
+      if(lines.length<2)continue;
+      lines[0].classList.add('table-hierarchy-parent');
+      for(const line of lines.slice(1)){
+        line.dataset.tableLevel=/^(?:Primary|Secondary)\b/i.test(tableText(line))&&number==='36-2'?'2':'1';
+      }
+    }
+  }
+  if(number==='104-2')for(const row of rows){
+    const label=tableText(row.cells[0]);
+    if(!/^(?:Infections|Inflammatory disorders|Malignancy|Other \(pulmonary emboli|No diagnosis)/i.test(label))row.dataset.tableLevel='1';
+  }
+  if(number==='2-6')for(const row of rows)if(!/^\d+\./.test(tableText(row.cells[0])))row.dataset.tableLevel='1';
+  if(number==='2-7'){
+    const row=rows.find(r=>/^Any physical activity/i.test(tableText(r.cells[0])));
+    if(row){
+      const strip=document.createElement('tr');strip.dataset.groupBand='';
+      const title=document.createElement('th');title.colSpan=row.cells.length;title.dataset.readerMetadata='table';title.textContent='Physical activity';strip.append(title);row.before(strip);
+    }
+  }
+  if(number==='21-2')for(const row of rows){
+    const cell=row.cells[0];if(!cell)continue;cellList(cell);
+    for(const band of cell.querySelectorAll('.row-band'))if(/^Percentage reporting/i.test(tableText(band)))band.classList.replace('row-band','table-scale-caption');
+  }
+  if(/^table I-15\b/i.test(tableHeadings.get(table)?.caption||'')){
+    const parents=/^(?:Low Parathyroid Hormone Levels|High Parathyroid Hormone Levels|Parathyroid agenesis|Parathyroid destruction|Reduced parathyroid function|Vitamin D deficiency|Parathyroid hormone resistance syndromes|Drugs|Miscellaneous causes)/i;
+    for(const row of rows){
+      const text=tableText(row.cells[0]);if(!text)continue;
+      if(parents.test(text))row.cells[0].classList.add('table-hierarchy-parent');
+      else row.dataset.tableLevel='1';
+    }
+  }
+}
+function consolidateScheduleColumns(table){
+  const head=table.tHead?.rows[0],rows=[...table.tBodies].flatMap(b=>[...b.rows]);
+  for(const index of [3,4]){
+    if(!head?.cells[index]||!rows[0]?.cells[index])continue;
+    const header=head.cells[index],source=rows[0].cells[index],body=rows.at(-1).parentElement;
+    const strip=body.insertRow();strip.dataset.groupBand='';
+    const label=document.createElement('th');label.colSpan=3;label.append(...header.childNodes);strip.append(label);
+    const row=body.insertRow();row.dataset.parallelListBody='';
+    const cell=row.insertCell();cell.colSpan=3;cell.append(...source.childNodes);
+    header.hidden=true;for(const original of rows)if(original.cells[index])original.cells[index].hidden=true;
+  }
+}
+function tableHeadingMatchesLaw(table){
+  const labels=[...table.tHead?.rows?.[0]?.cells||[]].map(tableText);
+  return labels[0]==='סיווג'&&labels[1]==='ההגדרה בנוהל'&&labels[2]==='מה מכריע'&&labels[3]==='סמכות ומימון';
+}
 function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
   table.classList.add('visual-grid');
   const number=tableNumber(table),parallelLayout=parallelTableLayout(table);
+  if(tableHeadingMatchesLaw(table))table.dataset.uniformFields='';
+  if(table.closest('.reading-table-frame')?.dataset.printedObject==='figure 46-3')formatPushScale(table);
   if(variableHeadingTables.has(number))variableColumnHeadings(table,number);
-  else if(!parallelLayout?.before)columnGroups(table);
+  else if(number==='44-4'){
+    const head=table.tHead?.rows[0],row=table.tBodies[0]?.rows[0];
+    if(head&&row){head.cells[1].colSpan=7;for(const c of [...head.cells].slice(2))c.hidden=true;table.tHead.append(row);}
+  }else if(!parallelLayout?.before)columnGroups(table);
   sharedReadingCells(table,number);
+  groupSpecificFields(table,number);
   tickTable(table);
   pairDrugLines(table);
   parallelColumns(table,parallelLayout);
+  layoutTableHierarchy(table,number);
+  if(number==='41-1')consolidateScheduleColumns(table);
+  if(/^קל להתבלבל: תשוש/.test(tableHeadings.get(table)?.caption||''))table.dataset.uniformFields='';
   const keyTable=!!table.closest('.study-numbers');
   const headRows=[...table.tHead?.rows||[]];
   const finalHead=headRows.at(-1);
@@ -1068,7 +1226,7 @@ function layoutGrid(table){
   }
   for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
     const entries=[...row.cells].filter(c=>!c.hidden);
-    if(entries.length>1&&tableText(entries[0])&&entries.slice(1).every(c=>!tableText(c)&&!c.querySelector('img,svg,a,button,[data-marked]'))){
+    if(!table.hasAttribute('data-blank-grid')&&entries.length>1&&tableText(entries[0])&&entries.slice(1).every(c=>!tableText(c)&&!c.querySelector('img,svg,a,button,[data-marked]'))){
       entries[0].colSpan=entries.reduce((n,c)=>n+c.colSpan,0);entries[0].classList.add('row-band');
       row.dataset.groupBand='';for(const c of entries.slice(1))c.hidden=true;
     }
@@ -1078,12 +1236,13 @@ function layoutGrid(table){
   const cells=row=>[...row.cells].filter(c=>!c.matches('[hidden],.reading-source-former'));
   const rows=[...table.tBodies].flatMap(body=>[...body.rows]).filter(row=>!row.hidden);
   const head=[...table.tHead?.rows||[]].filter(r=>!r.hidden&&!r.hasAttribute('data-table-heading-copy')).at(-1);
-  const fields=head?cells(head).flatMap(c=>Array(c.colSpan).fill(clearLowerHeadingTables.has(number)||columnFootnote(c)?columnLabel(c):sentenceCaseHeading(titleOf(c)))):[];
+  const fields=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnLabel(c))):[];
   const fieldNotes=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnFootnote(c))):[];
   for(const row of table.tHead?.rows||[])for(const cell of row.cells)renderColumnCase(cell);
   const upper=!table.hasAttribute('data-parallel-lists')&&headRows.length>1?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(clearLowerHeadingTables.has(number)?columnLabel(c):sentenceCaseHeading(titleOf(c)))):[];
   const clearLower=clearLowerHeadingTables.has(number);
   if(clearLower)for(let i=0;i<upper.length;i++)if(!fields[i])fields[i]=upper[i];
+  if(number==='17-2'&&fields[2]==='Setting')fields[2]='Study design';
   if(number==='100-3')table.dataset.sharedHead='';
   if(number==='20-3')table.dataset.sharedOverview='';
   const columns=Math.max(fields.length,1,...rows.map(row=>cells(row).reduce((n,c)=>n+c.colSpan,0)));
@@ -1108,7 +1267,7 @@ function layoutGrid(table){
     let col=row.dataset.rowName?1:0;
     for(const cell of shown){
       const text=tableText(cell);
-      if((col>0||variableHeadingTables.has(number))&&!text&&!cell.id&&!cell.querySelector('img,svg,button,a,[id],[data-unit],[data-marked]')){
+      if((col>0||variableHeadingTables.has(number)||number==='57-3')&&!text&&!cell.id&&!cell.querySelector('img,svg,button,a,[id],[data-unit],[data-marked]')){
         cell.dataset.emptyDetail='';
       }
       cellList(cell);
@@ -1116,18 +1275,28 @@ function layoutGrid(table){
       const heading=cell.querySelector(':scope > strong:only-child');
       if(row.hasAttribute('data-group-band')||!parallelList&&single&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
         cell.classList.add('row-band');
+        if(row.hasAttribute('data-group-band'))renderColumnCase(cell);
       }else if(!parallelList&&!cell.hasAttribute('data-paired-fields')&&!table.hasAttribute('data-grouped-rows')&&col===0&&columns>1){
-        if(cell.querySelector('.cell-line')){
+        if(number==='57-3'&&!text)cell.dataset.emptyDetail='';
+        else if(number==='89-4'||number==='35-3')cell.classList.add('row-name');
+        else if(cell.querySelector('.cell-line')){
           const first=cell.querySelector('.cell-line');first.classList.add('row-band');cell.dataset.rowTitleDetail='';
         }else if(!cell.querySelector('p,ul,ol'))cell.classList.add('row-name');
         else if(cell.querySelector(':scope > :is(p,strong,em)'))cell.querySelector(':scope > :is(p,strong,em)').classList.add('row-band');
       }else if(!parallelList&&rowFields[col]&&!cell.hasAttribute('data-paired-fields')){
-        const label=rowFields[col];
-        cell.dataset.column=namedFields.has(col)?label.replace(/\s+\([^()]+\)\s*$/u,'').replace(/\s+\[[^\[\]]+\]\s*$/u,''):label;
+        let label=rowFields[col];
+        if(number==='5-1'&&/^Age-adjusted ratio/i.test(tableText(row.cells[0]))){
+          label='Age-adjusted ratio · '+(col<=2?'1960':'2017');
+        }else if(number==='35-3'&&col>0)label+=' · % (95% CI)';
+        else if(number==='105-12'&&col===1)label='Intensive phase (2 months) · Daily dose';
+        else if(number==='105-12'&&cell.hasAttribute('data-continuation-dose'))label='Continuation phase (6 months) · Daily dose';
+        else if(number==='81-5'&&col===1&&row.cells[2]&&!tableText(row.cells[2])&&!tableText(row.cells[3]))label='Chronic airflow obstruction';
+        cell.dataset.column=namedFields.has(col)?label.replace(/\s*(\([^()]+\)|\[[^\[\]]+\])\s*$/u,(suffix,aside)=>
+          HazzardChapterContent.isCitationAside(aside)?'':suffix):label;
         if(rowNotes[col])cell.dataset.columnNote=rowNotes[col];
         namedFields.add(col);
       }
-      if(col===0&&descriptiveRowNames.has(number)&&text&&rowFields[0]&&!row.hasAttribute('data-group-band')){
+      if(col===0&&(descriptiveRowNames.has(number)||/^SAAG\b/i.test(rowFields[0]||''))&&text&&rowFields[0]&&!row.hasAttribute('data-group-band')){
         const label=document.createElement('span');label.dataset.readerMetadata='table';
         const field=columnLabel(head.cells[0]);
         label.textContent=field.replace(/walking speed\s*m\/s/i,'Walking speed, m/s')+': ';
@@ -1255,6 +1424,7 @@ function placeLongTableNotes(table,box,line){
 }
 // Measure the complete grid with ordinary word breaks before choosing the long form.
 function fitReadingGrid(table){
+  if(table?.hasAttribute('data-blank-grid'))return;
   if(!table?.isConnected||table.closest('[hidden],details:not([open])'))return;
   const box=table.closest('.reading-table-frame');
   if(!box?.clientWidth)return;
@@ -1277,6 +1447,7 @@ function fitReadingGrid(table){
   placeLongTableNotes(table,box,line);
 }
 function previewRows(box,grid){
+  if(grid.closest('.mcq-stem,.mcq-options')||grid.hasAttribute('data-blank-grid'))return;
   const rows=[...grid.tBodies].flatMap(body=>[...body.rows]);
   const entries=rows.filter(row=>!row.hidden&&!row.hasAttribute('data-group-band')&&(!row.hasAttribute('data-table-heading-copy')||
     row.matches('[data-mark-key],[data-marked],.reading-revealed-target')||row.querySelector('[data-mark-key],[data-marked]')));
@@ -1313,6 +1484,9 @@ function revealRow(node){
 function installGrid(box,grid){
   prepareReadingGrid(grid);
   layoutGrid(grid);
+  if(grid.hasAttribute('data-blank-grid')){
+    const scroll=document.createElement('div');scroll.className='blank-grid-scroll';grid.before(scroll);scroll.append(grid);
+  }
   fitReadingGrid(grid);
   previewRows(box,grid);
 }
@@ -1348,7 +1522,7 @@ function printedGrid(table,wrap,record,number,order,source){
   tableRecords.set(grid,record);tableHeadings.set(grid,tableHeadings.get(table));order.push(grid);
   return grid;
 }
-function hideMediaAnnouncement(wrap,kind,number){
+function hideMediaAnnouncement(wrap,kind,number,caption=''){
   if(!number)return;
   for(const side of ['previousElementSibling','nextElementSibling']){
     const line=neighbor(wrap,side);
@@ -1359,6 +1533,8 @@ function hideMediaAnnouncement(wrap,kind,number){
     if(!lead||lead[1].toLowerCase()!==kind.toLowerCase()||
        lead[2].toLowerCase().replace(/\s/g,'').replace(/[–.]/g,'-')!==number)continue;
     const description=text.slice(lead[0].length);
+    const normalized=value=>value.replace(/[.\s]+$/,'').trim().toLowerCase();
+    if(caption&&normalized(text)===normalized(caption)){line.dataset.tableHeadingCopy='';continue;}
     if(!/\d|[!?]|\.\s+\S/.test(description)&&
       /^(?:what (?:to do|it shows|is included)|side-by-side (?:features|comparison)|uses and limits|examples? of |comparison of |summary of |overview of |criteria for |components of )/i.test(description))
       line.dataset.tableHeadingCopy='';
@@ -1575,12 +1751,13 @@ function mountReadingTable(parts,order){
   const bar=document.createElement('div');
   bar.className='table-actions';bar.dataset.readerMetadata='table';
   const displayCaption=formatTableCaption(caption);
+  if(number&&!number.startsWith('figure-'))hideMediaAnnouncement(wrap,'Table',number,displayCaption);
   if(number)wrap.dataset.printedObject=number.startsWith('figure-')?'figure '+number.slice(7):'table '+number;
   wrap.setAttribute('aria-label',displayCaption);
   const rest=[];
   for(const item of parts){
     tableHeadings.get(item.table).caption=displayCaption;
-    item.record.title=displayCaption;
+    item.record.title=displayCaption;knownTableTitles.set(item.record.route+'|'+item.record.tableId,displayCaption);
     if(item.scan){
       const diagram=number?.startsWith('figure-');
       hideMediaAnnouncement(item.wrap,diagram?'Figure':'Table',diagram?number.slice(7):number);
@@ -1699,7 +1876,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
   const above=wrap.matches('.table-wrap,figure,.mcq-lab-scroll')?neighbor(wrap,'previousElementSibling'):table.previousElementSibling;
   const resolved=reading?(wrap._looseTitle?{caption:titleOf(wrap._looseTitle),source:wrap._looseTitle}:tableTitle(table,wrap,scan,above,chapter)):null;
   const caption=resolved?.caption||tableText(table.caption)||
-    (above?.matches('h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child)')||isTableHeading(tableText(above))?titleOf(above):'');
+    (above?.matches('h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child),.review-printed-table-title')||isTableHeading(tableText(above))?titleOf(above):'');
   const he=chapter==='law'||table.closest('[lang]')?.lang==='he';
   const fallback=scan?table.alt:(he?'טבלה':'Table')+' '+(counts.size+1);
   const identity=scan?(table.dataset.src||table.getAttribute('src')):JSON.stringify([...table.rows].map(row=>[...row.cells].map(cell=>{
@@ -1716,7 +1893,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
   const key=hash+'-'+(counts.get(hash)||0);
   counts.set(hash,(counts.get(hash)||0)+1);
    const record={kind:'table',chapter,route:new URLSearchParams(route).toString(),tableId:key,title:title||caption||fallback};
-   tableRecords.set(table,record);tableRoots.set(record,root);
+   tableRecords.set(table,record);tableRoots.set(record,root);knownTableTitles.set(record.route+'|'+record.tableId,record.title);
    const context=readingChapterId(chapter)?notebookTitle(chapter):'';
    const displayCaption=reading?caption:tableDisplayTitle(record);
    tableHeadings.set(table,{chapter:context,caption:displayCaption});
@@ -1737,7 +1914,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
    const bar=document.createElement('div');
    bar.className='table-actions';bar.dataset.readerMetadata='table';
    bar.append(visualAction('Full screen','open-table',()=>showTable(table)),tableBookmarkButton(record,he));
-   readingTableFrame(table,frame,bar,displayCaption,null,he);
+   readingTableFrame(table,frame,bar,displayCaption,above?.matches('.review-printed-table-title')?above:null,he);
    installGrid(frame,table);
 }
 function mountLooseTableLists(root){
@@ -1827,7 +2004,7 @@ function combineComparisons(root){
   first.querySelector('.reading-more-rows')?.remove();
   previewRows(first,table);
 }
-window.HazzardTables={combineComparisons,replacementFor,pairedSummaryText,
+window.HazzardTables={combineComparisons,replacementFor,pairedSummaryText,attachGuide:guideFor,
   mount:mountTables,keyNumbers:keyNumberTable,mountFigure,revealRow,
   question(root,q){
     const chapter=q.law?'law':(HazzardMCQ.studyChapter(q)||q.sourceType==='Article'&&'articles');
@@ -1999,6 +2176,9 @@ function showTable(table,markId,switching=false){
    tableDialogURL=location.href;
 }
  function setTableLayout(layout,scale=1){
+   const blankGrid=tableDialog.lastElementChild.firstElementChild.hasAttribute('data-blank-grid');
+   if(blankGrid)layout='grid';
+   tableDialog.querySelector('.table-views button[data-layout=cards]').hidden=blankGrid;
    tableDialog.dataset.layout=layout;
    tableDialog.querySelector('.table-zoom-controls').hidden=layout==='cards';
   for(const button of tableDialog.querySelectorAll('.table-views button'))button.setAttribute('aria-pressed',String(button.dataset.layout===layout));
@@ -2122,6 +2302,6 @@ function measureTables(){
   }
   if(changedTables.size&&!tableFrame)tableFrame=requestAnimationFrame(updateTableWidths);
 }
-  return {zoom,openZoom,closeZoom,readingTables,tableDisplayTitle,paintTableBookmarks,tableById,reopenSavedTable,showTable,installTableViewer,measureTables,
+  return {zoom,openZoom,closeZoom,attachGuide:guideFor,readingTables,tableDisplayTitle,paintTableBookmarks,tableById,reopenSavedTable,showTable,installTableViewer,measureTables,
     get dialog(){return tableDialog;},get dialogURL(){return tableDialogURL;}};
 };

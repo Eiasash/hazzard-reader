@@ -243,7 +243,7 @@ window.HazzardDrugs = (() => {
           }
           for(const {asset,label,href} of seenArt.values()){
             const artLink=el('a','Open '+label);
-            row.append(artLink);
+            row.append(' · ',artLink);
             if(href){artLink.href=href;continue;}
             artLink.dataset.drugPageArt=label;
             artLink.href='chapters/'+encodeURIComponent(asset);

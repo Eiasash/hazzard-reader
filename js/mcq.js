@@ -474,7 +474,15 @@ window.HazzardMCQ = (() => {
   function rememberPractice(screen,detail){try{const raw=JSON.stringify({version:1,screen,...detail,scroll:Math.max(0,detail.scroll)});if(localStorage.getItem(PLACE_KEY)!==raw)HazzardStorage.setItem(PLACE_KEY,raw);}catch{}}
   function practiceURL(){const p=readPracticePlace(),screen=p?.screen||'bank';if(screen==='saved')return '?stats=1#saved';return '?chapter='+(['mock','simulation'].includes(screen)?'mock':'bank')+'&practiceResume=1'+({review:'&review=1&today=1',changed:(p?.optionalRedo?'&redo=optional':'&redo=1')+'&run=1','saved-practice':'&saved=1',simulation:'&simulation=1',mock:p?.building?'&n=builder':'&run=1',flags:'#flags',missed:'#missed'}[screen]||'');}
   function linkedOptions(q){
-    return q.o.some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
+    const rowLetters=q.labTable?.rows?.map(row=>String(row[0]||'').trim().replace(/[.'"׳״): -]+$/u,''))||[];
+    const letters=rowLetters.filter(label=>/^[A-Dא-ד]$/u.test(label));
+    if(letters.length>=2&&new Set(letters).size===letters.length)return true;
+    const stem=[q.q,q.he?.q].filter(Boolean).join('\n');
+    const references=/(?:\b(?:patient|case|option|choice|answer|group|figure|table)\s+[A-D](?![\p{L}\d])|(?:מטופל|חולה|תשובה|אפשרות|מקרה|קבוצה)\s+[א-ד]['׳״"]?(?![\p{L}\d]))/iu;
+    if(references.test(stem))return true;
+    const enumerated=[...stem.matchAll(/(?:^|\n|\s{2,})([A-Dא-ד])[.)׳]\s+/gu)];
+    if(new Set(enumerated.map(m=>m[1])).size>=2)return true;
+    return [...q.o,...q.he?.o||[]].some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
   }
   function answerLabels(q,order=q.o.map((_,i)=>i),accepted=q.accepted||[q.c]){
     const letters=questionScript(q).letters;
