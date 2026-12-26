@@ -68,6 +68,8 @@ In one model, three Ps feed insomnia. They are predisposing (anxiety), precipita
 
 **The next step of sleep restriction:** at 80% to 85% sleep efficiency, he goes to bed 15 minutes earlier. Repeat up to 8 hours, or what he needs.
 
+Sleep restriction can make him sleepier at first, so warn about driving and falls. With epilepsy, sleep restriction may be contraindicated<span class="study-source-link"> (Brazilian guideline, 2023)</span>. In older adults, cutting time in bed gradually may be safer<span class="study-source-link"> (Ham's 8e)</span>.
+
 **Sleep hygiene, for bad sleep habits**
 
 - No caffeine, alcohol or cigarettes after lunch.
@@ -75,8 +77,6 @@ In one model, three Ps feed insomnia. They are predisposing (anxiety), precipita
 - Regular hours.
 - No nap, or one a day of up to 30 minutes.
 - Exercise, not just before bed.
-
-He may be sleepier at first, so warn about driving and falls. With epilepsy, sleep restriction may be contraindicated<span class="study-source-link"> (Brazilian guideline, 2023)</span>. In older adults, cutting time in bed gradually may be safer<span class="study-source-link"> (Ham's 8e)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–658</a>, <a href="?chapter=44#p661">661–662</a>; Harrison 22e, p. 215; Ham's 8e, p. 356; AASM insomnia drug guideline (Sateia et al.), 2017; AASM chronic insomnia combination treatment guideline (Buysse et al.), 2026; Brazilian Sleep Association insomnia guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bec9f7bc700b6732cb9a08cd">Asked 1x · 2022</a></p>
@@ -125,6 +125,7 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 - Suvorexant 12 hours
 - Doxepin 15.3 hours, its metabolite 31
 - Lemborexant 17 to 19 hours
+- Mirtazapine 31 to 39 hours in older adults
 
 If he stays on zolpidem, give 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>.
 
@@ -183,7 +184,7 @@ If he stays on zolpidem, give 5 mg, or 6.25 mg extended-release<span class="stud
 |---|---|
 | He shouts, hits or falls out of bed, more often late in the night. Easy to wake, he can often tell a matching dream. | **REM sleep behavior disorder**<br>A sleep study shows REM sleep without the normal paralysis. |
 | He snores or stops breathing, and lashes out as breathing starts again. | **Sleep apnea that mimics dreams**<br>A sleep study shows that REM sleep keeps its normal paralysis. Treating the apnea usually stops the movements. |
-| Early in the night he walks about, is hard to wake and remembers neither event nor dream. | **NREM parasomnia, such as sleepwalking**<br>It mainly affects the young and rarely begins in old age. Confusional arousals and sleep terrors belong here. |
+| Early in the night he walks about, is hard to wake and remembers neither event nor dream. | **Sleepwalking, confusional arousal, sleep terror**<br>These NREM parasomnias mainly affect the young and rarely begin in old age. |
 | After a Z-drug such as zolpidem he cooks, eats or drives in his sleep. | **Drug-induced complex sleep behaviors**<br>This is rare but can be dangerous: stop the drug. |
 | He bends the toes, ankles and knees for 0.5 to 10 seconds, at least four times in a row, 5 to 90 seconds apart. | **Periodic leg movements**<br>A sleep study shows them. Up to 45% of older people have them, often without harm. |
 
@@ -284,7 +285,7 @@ In end-stage kidney disease, the guideline suggests IV iron sucrose when ferriti
 
 **What to watch**
 
-- **α2δ ligands:** particularly useful with neuropathy. Watch for dizziness, sleepiness and suicidal thoughts.
+- **Gabapentin and pregabalin:** particularly useful with neuropathy. Watch for dizziness, sleepiness and suicidal thoughts.
 - **Opioids:** only when the first drugs failed or brought augmentation. Not with other drugs that sedate. They may cloud thinking.
 - **Dopamine agonists:** nausea and sleepiness. They can take away restraint, so ask about gambling and spending<span class="study-source-link"> (pramipexole label, §5.3)</span>.
 
