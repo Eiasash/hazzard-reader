@@ -433,7 +433,7 @@
   }
   const legend={
     outcomes:'Last seven study days. Repeated open misses use the full current-wording log, including removed reviews. Reading means at least 5 visible seconds. Slow means at least 30 seconds before a correct answer. Unknown means no observation. Next grade may still be pending.',
-    landings:'Counts by source, stayed for five active seconds or returned sooner. Resumes compare the last observed section or live question after the break.',
+    landings:'Counts by source, stayed for five active seconds or returned sooner. Resumes compare the last observed section or live question after the break. lookedUp means search or Sections within 20 active seconds of returning.',
     time:'Jerusalem study days from 04:00, including today. Seconds in view stop after 60 s idle. Null means unknown, absent counts in recorded rows mean zero.',
     summary:'7d and 30d before file trimming. Ranked lists give names and counts unless marked Sec. Quick exits within 3 s. Controls include zeros across all retained rows.',
     days:'d date or W + week start. c control counts. f trouble counts by screen and kind. end next steps by result screen.',

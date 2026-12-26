@@ -478,7 +478,7 @@
     let cal=date(wall),phaseTime=0,depth=0,chosen=false,offer,channel;
     const searches=new Map();
     // Only this live view knows the attempt ID. Usage receives totals only.
-    let attempt,exposure=0,watching=false,returnTo,arrival;
+    let attempt,exposure=0,watching=false,returnTo,recentReturn,arrival;
     const readyToRead=5000;
     let sitting=0,taps=0,started=false;
     function answerClock(q){
@@ -593,15 +593,24 @@
         if(part)part.stop=stamp;
       }
     }
-    function screen(next,info={}){
-      tick();
+    function returned(next,info){
       if(returnTo){
+        recentReturn={name:returnTo.name,at:studyTime};
         if(returnTo.name!==next)inc(bucket(row(),'resumes',returnTo.name),'differentScreen');
         else if(returnTo.token)inc(bucket(row(),'resumes',next),info.token===returnTo.token?'samePlace':'differentPlace');
         else if(returnTo.heading)inc(bucket(row(),'resumes',next),heading()===returnTo.heading?'samePlace':'differentPlace');
         else inc(bucket(row(),'resumes',next),'unknown');
         returnTo=null;
       }
+    }
+    function lookedAgain(){
+      if(!recentReturn)return;
+      if(studyTime-recentReturn.at<20000)inc(bucket(row(),'resumes',recentReturn.name),'lookedUp');
+      recentReturn=null;
+    }
+    function screen(next,info={}){
+      tick();
+      returned(next,info);
       if(name!==next){
         if(arrival?.pending){arrival.name=next;arrival.pending=false;}
         leave();
@@ -756,7 +765,7 @@
         if(meta.read){const r=reading();r.p=Math.max(r.p||0,n)}
       },
       startSearch(box){
-        tick();
+        tick();lookedAgain();
         if(searches.get(box)?.done||!searches.has(box))searches.set(box,{start:studyTime});
       },
       search(box,letters,empty){
@@ -889,6 +898,9 @@
       if(!active&&!scroll&&document.hasFocus())resume();
       if(!active)return;
       tick(true);
+      // An idle reader can continue in place without changing route.
+      // The first interaction is on that visible page.
+      if(returnTo)returned(name,meta);
       if(at-writeAt>=minute)flush();
     }
     function pause(){
@@ -910,7 +922,7 @@
     document.addEventListener('visibilitychange',()=>document.hidden?hide():resume());
     function reset(){
       forgetPending();
-      attempt=arrival=returnTo=null;started=watching=false;exposure=sitting=taps=0;
+      attempt=arrival=returnTo=recentReturn=null;started=watching=false;exposure=sitting=taps=0;
       data=local();part=visit=from=null;phaseTime=depth=studyTime=0;chosen=false;searches.clear();
       at=last=writeAt=performance.now();wall=Date.now();cal=date(wall);
     }
@@ -1004,6 +1016,7 @@
     function tap(el,label,node){
       activity();if(!active)return;
       taps++;
+      if(label==='sections'||label==='jump to section')lookedAgain();
       if(el?.matches('a[href]')&&el.closest('.mcq-question,.sim-page')&&el.origin===location.origin&&
         /^(?:H?\d{1,3}s?|laws?|articles)$/.test(new URLSearchParams(el.search).get('chapter'))){
         if(attempt)attempt.opened=true;
