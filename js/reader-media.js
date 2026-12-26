@@ -1304,7 +1304,9 @@ function layoutGrid(table){
         if(number==='57-3'&&!text)cell.dataset.emptyDetail='';
         else if(number==='89-4'||number==='35-3')cell.classList.add('row-name');
         else if(cell.querySelector('.cell-line')){
-          const first=cell.querySelector('.cell-line');first.classList.add('row-band');cell.dataset.rowTitleDetail='';
+          // On a Study page a first cell without a bold title or a colon lists equal things, so every line is the row's name.
+          if(/s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')&&!cell.querySelector('.cell-line strong')&&!/:$/.test(tableText(cell.querySelector('.cell-line'))))cell.classList.add('row-name');
+          else{const first=cell.querySelector('.cell-line');first.classList.add('row-band');cell.dataset.rowTitleDetail='';}
         }else if(!cell.querySelector('p,ul,ol'))cell.classList.add('row-name');
         else if(cell.querySelector(':scope > :is(p,strong,em)'))cell.querySelector(':scope > :is(p,strong,em)').classList.add('row-band');
       }else if(!parallelList&&rowFields[col]&&!cell.hasAttribute('data-paired-fields')){
