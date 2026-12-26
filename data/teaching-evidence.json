@@ -466691,6 +466691,12 @@
       "locator": "p. 1053",
       "firstSix": "Spontaneous nontraumatic gangrene among patients with",
       "sha256": "5e186a0240d997e12e5692f8c221c3730866e4b2bc055ce3d3b8e50353909477"
+    },
+    "study/104s/sentence/59c817e0061657781ee7@59c817e0061657781ee78f23b81d0f37f8d221d05aca4fc2b3962c36b2da70e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "episodes of bacteremia seeding the implant",
+      "sha256": "9865398ad8872a36856a9df80383fba7a4e01669033d75be64aa0820da2d9e88"
     }
   },
   "corrections": {

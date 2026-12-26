@@ -296,7 +296,7 @@ Treat staphylococcal infection of a native joint for 4 weeks. Without endocardit
 
 Renewed pain and a draining wound after joint replacement suggest an infected prosthesis.
 
-In the first 60 days skin germs predominate. Later infection more likely comes through the blood, with new pain and rarely lasting fever.
+In the first 60 days skin germs predominate. Later infection more likely comes through the blood, with new pain and rarely lasting fever. Skin staphylococci still predominate then.
 
 In clinically stable patients, **withhold empiric antibiotics** before sampling. Culture joint fluid, and at surgery at least three tissue samples, best six. **With sepsis or shock, start intravenous antibiotics now.**
 
