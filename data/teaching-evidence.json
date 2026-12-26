@@ -520567,20 +520567,6 @@
       "firstSix": "One measure of frailty G8 was",
       "sha256": "d868ead855a0225d6402103af2caea2f01540437bc2c2bd9e24352329de2d5d0"
     },
-    "study/92s/row/634c73b16f9b70473db6@14bcfe73a6bef41ec9b211fff40e22144f4c97cd7e151917c0efd1179f0a8f0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1444",
-      "firstSix": "In multivariate analysis persons 65 years",
-      "sha256": "e89b7f7dfaac7ae1132ee195e4462dda969e4745645b7189e3cdb831410415df",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1444",
-          "firstSix": "This risk increased further to 17.9",
-          "sha256": "f6766638ae587fcd586e5948f197d5c59cbee3b6f6b1c83f45954b3c1521b857"
-        }
-      ]
-    },
     "study/92s/sentence/8a1b9d5ba1583b6bb85b@8a1b9d5ba1583b6bb85b1a3e1a43cd696e6a92c9589afb3517464a94ae0febb6": {
       "source": "Harrison 22e",
       "locator": "p. 656",
@@ -520654,12 +520640,6 @@
           "sha256": "da84ceff5d5cb9c8e5f5681b0d919bec834892d6de81c6d26d8d886aced6b2a7"
         }
       ]
-    },
-    "study/92s/row/634c73b16f9b70473db6@60e1f15b4b5da3558db152514c134cc123057ae71580d3fe766446fdc0dd0f5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1444",
-      "firstSix": "Bevacizumab may increase the risk of",
-      "sha256": "102de77941dddf4e8efdc14008caca20faf0900cf267111c86ce377096d0b420"
     },
     "study/92s/row/d3881e887e68bbac1eb5@d3881e887e68bbac1eb5aa73d35dde82cdf7c27cec870f49b8b2db373c283644": {
       "source": "Harrison 22e",
@@ -522352,6 +522332,40 @@
           "sha256": "28883e0d2b1737d9c3a6262262cd610acabb3e44e4c010bd02d16afc7afcbd53"
         }
       ]
+    },
+    "study/92s/row/5074cd313683b67a08f8@ec21e3a878ec099afbeaa26f9605178972c501395da033645c889a0dd2e1e8ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "Therefore bevacizumab was felt to potentially",
+      "sha256": "029380263b875053061ba8164161e9b97f134206e1ec78301296d6e4b4b3a880",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1444",
+          "firstSix": "Bevacizumab may increase the risk of",
+          "sha256": "102de77941dddf4e8efdc14008caca20faf0900cf267111c86ce377096d0b420"
+        }
+      ]
+    },
+    "study/92s/row/5074cd313683b67a08f8@14bcfe73a6bef41ec9b211fff40e22144f4c97cd7e151917c0efd1179f0a8f0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "In multivariate analysis persons 65 years",
+      "sha256": "e89b7f7dfaac7ae1132ee195e4462dda969e4745645b7189e3cdb831410415df",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1444",
+          "firstSix": "This risk increased further to 17.9",
+          "sha256": "f6766638ae587fcd586e5948f197d5c59cbee3b6f6b1c83f45954b3c1521b857"
+        }
+      ]
+    },
+    "study/92s/row/5074cd313683b67a08f8@60e1f15b4b5da3558db152514c134cc123057ae71580d3fe766446fdc0dd0f5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "Bevacizumab may increase the risk of",
+      "sha256": "102de77941dddf4e8efdc14008caca20faf0900cf267111c86ce377096d0b420"
     }
   },
   "corrections": {
