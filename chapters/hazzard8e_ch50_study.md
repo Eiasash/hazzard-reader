@@ -407,25 +407,22 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| TUG 25 seconds. | Timed Up and Go (TUG) past the <20-s community threshold and below the >30-s assistance level. | 2025 |
-| TUG <10 s / <20 s / >30 s | Normal / able to move in the community / needs help (rise, walk 3 m, turn, return, sit) | 2025 |
-| SPPB 0–12 | Short Physical Performance Battery (SPPB: 4-m walk, 5 chair rises, 3 balance stances) grades sarcopenia | 2024 |
-| 30 s; <2 min | Bedside screen (NEJM 2021): 30-second chair stand, 4-stage balance, 4-m gait speed, each under 2 min | 2023 |
-| Gait speed under 1.0 m/s | It predicts disability and death. Over 1.2 m/s is desired, under 0.6 is slow and under 0.4 very slow. | — |
-| Gait <0.8 m/s; TUG >15 s | Fall-risk cutoffs (World Falls Guidelines 2022) | — |
-| 0.1 m/s in 1 year | A decline of this size doubles 5-year mortality, and a gain cuts 8-year mortality by 40%. | — |
-| SPPB under 10 | A score under 10 means disability risk. A score of 8 or less is low performance, a mark of severe sarcopenia in EWGSOP2. | — |
-| 6-min walk ≥300 m | Community ambulation (>450–500 m tests vigorous reserve); meaningful change 20 / 50 m | — |
-| 400 m: +1 min | Each extra minute on the long-distance corridor walk: 52% higher rate of mobility disability | — |
-| 1.0 m/s = 360 m | Normal speed, 2.7 metabolic equivalents (METs); 0.67 m/s self-care (<2 METs) up to 1.3 m/s stairs (3.5 METs) | — |
-| Barthel 0–100 | Basic (not instrumental) activities of daily living; minimal clinically important difference 9.8 | — |
-| FIM <75 / Barthel <16 | Israel: post-stroke or neurologic patient goes to inpatient rehabilitation (Functional Independence Measure; Ministry of Health Circular 4/2009) | — |
-| FES >80 | Falls Efficacy Scale: higher = more fear; FES-International high concern 28–64 | — |
-| ABC 0–100 and mGES 10–100 | On the Activities-specific Balance Confidence scale and the Modified Gait Efficacy Scale, a higher score is better. | — |
-| 1% to 5% a day | Muscle strength that can be lost on enforced bed rest. | — |
-| Minimum stays and time limits | Israel: inpatient orthopedic rehabilitation lasts at least 14 days. Inpatient neurologic rehabilitation lasts at least 25 days. After discharge, community assessment is due within 2 working days, and plan and setting within 5 working days of the referral. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Timed Up and Go (TUG) | Under 10 seconds is normal. Under 20 is enough to move about in the community.<br>Over 30 seconds means the patient needs help.<br>Now more than 15 seconds marks a raised fall risk. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a>, World Falls Guidelines, 2022</span> · <span class="exam-chip">2025</span> |
+| Short Physical Performance Battery (SPPB) | A 4-m walk, 5 chair rises and 3 stances, scored 0 to 12.<br>Under 10 means a risk of disability.<br>8 or less is low performance, a mark of severe sarcopenia. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a>, EWGSOP2</span> · <span class="exam-chip">2024</span> |
+| Usual gait speed | Under 1.0 m/s predicts disability and death. Over 1.2 is desired.<br>Under 0.6 m/s is slow, under 0.4 very slow.<br>Now under 0.8 m/s marks a raised fall risk. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a>, World Falls Guidelines, 2022</span> |
+| Three quick bedside tests | A 30-second chair stand, a 4-stage balance test and gait speed over 4 m.<br>Each takes under 2 minutes. | <span class="study-source-link">NEJM mobility assessment, 2021</span> · <span class="exam-chip">2023</span> |
+| Enforced bed rest | Muscle strength can drop 1% to 5% a day. | <span class="study-source-link"><a href="?chapter=50#p747">p. 747</a></span> |
+| What a change in gait speed means | A decline of 0.1 m/s in 1 year doubles 5-year mortality.<br>A gain of the same size cuts 8-year mortality by 40%. | <span class="study-source-link"><a href="?chapter=50#p746">p. 746</a></span> |
+| Six-minute walk | 300 m or more means walking in the community.<br>A change of 20 m is small, 50 m is substantial. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a></span> |
+| Time to walk 400 m | Each extra minute goes with a 52% higher rate of mobility disability. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a></span> |
+| Falls Efficacy Scale | Above 80 signals a fall risk. Higher means more fear.<br>On the International version, 28 to 64 is high concern. | <span class="study-source-link"><a href="?chapter=50#p745">p. 745</a></span> |
+| Balance confidence and gait efficacy scales | Balance confidence runs from 0 to 100, gait efficacy from 10 to 100.<br>Higher is better on both. | <span class="study-source-link"><a href="?chapter=50#p745">p. 745</a></span> |
+| Barthel Index | It runs from 0 to 100.<br>It covers basic daily activities, not instrumental ones.<br>The smallest change that matters is 9.8 points. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a></span> |
+| Inpatient rehabilitation in Israel | After a neurological injury: a Functional Independence Measure below 75, or a Barthel below 16.<br>That Barthel is the version scored 0 to 20. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
+| Length of inpatient rehabilitation in Israel | At least 14 days in orthopedic rehabilitation.<br>At least 25 days in neurologic rehabilitation. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
+| Rehabilitation in the community: deadlines | Assessment within 2 working days of discharge.<br>Plan and setting within 5 working days of the referral. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a>; Israeli MoH Circular 4/2009</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e7c860e8f2e9076d408c9f1,mcq-e04066f84a3a95a8b9aab699,mcq-7025f4162f1dd6a89f317d36,mcq-04264ad2870fe33fb2ff62e0">Asked 4x · 2025, 2024, 2023</a></p>
