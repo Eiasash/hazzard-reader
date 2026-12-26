@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "v1029",
+   "date": "2026-12-26",
+   "changes": [
+    "Today, Next and Quick 4: the topic above a question now appears after you answer, because its name sometimes gave the answer away.",
+    "Phone turned sideways with a question open: Home, Chapters, Practice and Settings can be tapped again.",
+    "iPhone: the Start button is back under the list of a chapter's questions."
+   ]
+  },
+  {
    "version": "v1028",
    "date": "2026-12-26",
    "changes": [

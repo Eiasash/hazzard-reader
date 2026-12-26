@@ -1024,12 +1024,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const answerActions=(nextDisabled,paperReview,last,first=position===0)=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(first?'disabled':'')+'>'+HazzardIcon('back')+'Previous</button><button class="mcq-pill" data-mcq="next" '+(nextDisabled?'disabled':'')+'><span>'+(last?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next question')+'</span>'+HazzardIcon('arrow-right')+'</button></div>';
     const listButton=label=>'<button type="button" class="question-counter" data-mcq="navigate">'+label+'</button>';
     // The direct link exposes the same buttons, notes and stem before the index arrives.
-    function questionBody(q,script,navigator,topicLabel,options,actions,feedback=''){
+    function questionBody(q,script,navigator,topicLabel,options,actions,feedback='',topicWaits=false){
       const flip=q.he?'<button type="button" class="mcq-pill" data-mcq="language" dir="auto">'+
         (HazzardMCQ.displayQuestion(q).inHebrew?'English':'עברית')+'</button>':'';
       const languageByTopic=todayMode&&topicLabel;
       return '<div class="mcq-question-toolbar">'+navigator+(languageByTopic?'':flip)+'</div>'+
-        (topicLabel?'<p class="mcq-topic-label"><span dir="auto">'+escape(topicLabel)+'</span>'+(languageByTopic?flip:'')+'</p>':'')+
+        (topicLabel?'<p class="mcq-topic-label"><span dir="auto"'+(topicWaits?' data-waits':'')+'>'+escape(topicLabel)+'</span>'+(languageByTopic?flip:'')+'</p>':'')+
         '<div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         (timedRun()?'':'<div class="mcq-confidence">'+revisionButtons(q)+'</div>'+revisionStatus())+
         questionImagesHTML(q)+
@@ -1269,6 +1269,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        const meter=savedOnly?'<progress class="question-position" max="'+list.length+'" value="'+(position+1)+'" aria-label="Question position"></progress>':'';
         const navigator=todayMode||timedRun()?'':meter+listButton(navigatorLabel);
         const topicLabel=timedRun()?'':questionTopic(q)||chapterLabel(q,chapterTitles);
+        // In a set of several topics the name can give the answer away: it keeps its line and shows with the explanation.
+        const topicWaits=!shown&&list.some(other=>other.topic!==q.topic);
         const soleBlank=fixedPractice&&!directoryPick&&!state.checked&&list.every((item,i)=>i===position||doneInSet(item));
         const nextDisabled=soleBlank||(!state.checked&&(bonusMode||weakTopic&&position===list.length-1))||
           (!fixedPractice&&!mockMode&&nextPosition(list)<0);
@@ -1292,9 +1294,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         // selected option and its feedback are the only changed content.
         for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time'))node.remove();
         content.querySelector('.mcq-options').insertAdjacentHTML('afterend',answerFeedback);
+        if(!topicWaits)content.querySelector('.mcq-topic-label [data-waits]')?.removeAttribute('data-waits');
       }else{
         content.innerHTML=questionBody(q,script,navigator,topicLabel,answerOptions(),
-          answerActions(nextDisabled,paperReview,position===list.length-1),answerFeedback);
+          answerActions(nextDisabled,paperReview,position===list.length-1),answerFeedback,topicWaits);
       }
       content.dataset.bankId=q.id;
       if(controller.active&&!host.hidden){

@@ -188,6 +188,7 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
 #mcqViewport :is(.mcq-question-toolbar,.review-progress,.mcq-explanation-head,.mcq-topic-label) .mcq-pill::before{content:none}
 #mcqViewport :is(.mcq-question-toolbar,.review-progress,.mcq-explanation-head,.mcq-actions,.sim-actions) button>.ic{inline-size:15px;block-size:15px;flex:none}
 #mcqViewport .mcq-question .mcq-topic-label{margin:0 0 8px;color:var(--muted);font:400 13px/19px var(--ui)}
+#mcqViewport .mcq-topic-label [data-waits]{visibility:hidden}
 #mcqViewport .mcq-topic-label:has([data-mcq="language"]){display:flex;align-items:center;justify-content:space-between;gap:8px}
 #mcqViewport .mcq-result:is(.correct,.wrong){
   position:absolute;inline-size:1px;block-size:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;
