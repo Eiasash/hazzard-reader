@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1048",
+      "date": "2026-12-26",
+      "changes": [
+        "Backup and Diagnostics save your study report faster, even with the whole book downloaded."
+      ]
+    },
+    {
       "version": "v1047",
       "date": "2026-12-26",
       "changes": [
