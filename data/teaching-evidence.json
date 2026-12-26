@@ -419924,6 +419924,96 @@
       "locator": "PDF p. 5",
       "firstSix": "על אחד מהקריטריונים Kidney Disease Improving",
       "sha256": "52329a96eb1d7cabda374e93327d67015b354461af6884f65253ef98aca2bd27"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@c64ef02d83a1b2d0b5802177c213d6b8c03d429f5132eda6874a0518ad5419f9": {
+      "firstSix": "Moderate Strong Edoxaban 15 50 15",
+      "locator": "section: TABLE 6",
+      "sha256": "c0adbc08810c548fd86babd395791370bf45cbcc15a3bd6866af8d6cfff6bf44",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@a94498ed9e18e34b7481d007a2674053616a7041b6ce1598a195a57c0ac3fe95": {
+      "firstSix": "Reduce dosage if CrCl is 15",
+      "locator": "section: TABLE 6",
+      "sha256": "e9635d4d36856a8761f0d911e40fee36257f9ad5dba0f7e608609afc7a07d22b",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@4a2032894a0a3576e278bbf48c20e8e6fd8a40a9d0aedc25555078f3dec11e79": {
+      "firstSix": "Avoid if CrCl 15 mL min",
+      "locator": "section: TABLE 6",
+      "sha256": "754d3045c30f6582c263b36a24a3cd576c0fbcdd426586752a9832ddbafc73b9",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@ea760778a3b6b4c93158ba8c881a8cba7f44b35c0992c0a7cbe235b10d12c9e5": {
+      "firstSix": "Ranitidine Removed from the U.S market",
+      "locator": "section: TABLE 8",
+      "sha256": "82391c4f625f2b3b1f7db8289064accf680255b9a0c07f94f458b6f7f45d7225",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@8bab0b2742fce58bd74278cccb596422b50a487c80d0bf1490de14c0ffa8175c": {
+      "firstSix": "Avoid baclofen in older adults with",
+      "locator": "section: TABLE 6",
+      "sha256": "88db422e8188a23f1f8c72dbd2ca4853a50788bd7e9a7864ef47d3b9c0bf6b61",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@aabea06ea7c820881dae50723316268e2e1fab2638a709a8d5d80abe8f55179b": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@d58f611910f80ea35c93da73e48705cfbde0544a13d3165d24ac943cb255eff2": {
+      "firstSix": "We also remind readers that drugs",
+      "locator": "section: DISCUSSION",
+      "sha256": "d12707798360bff3ef9a68563ea7b2d4a3720b11c803a256bb142f92f68937f9",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@310153eaf845541093f7d4716ac6caab869865c48ea16869285a0a27603896fb": {
+      "firstSix": "Moderate Strong Cardiovascular and antithrombotics Amiloride",
+      "locator": "section: TABLE 6",
+      "sha256": "9c277c3c69e9d96ee6362dc6697e71881323fc765f79d2d37948df256ab66eb2",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@8ba2f164eccc2c4143c4215df4077dbad5b2c3075875bb95aa7a61e48b0c8a11": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@9f1af3e67362bde3bec72a8abbb7c5a4814a0e64c1699f0681fe825ce41c2655": {
+      "firstSix": "Avoid if CrCl 20 mL min",
+      "locator": "section: TABLE 6",
+      "sha256": "328e55d2643acea4e8d26133fd3b31b9badc2271247331c1dc63217bfdd3b130",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@d974e20821587c4d04576eb3abb143caf9c55d524aa5e4628dcd4d4bc44e4e04": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@d8e2cdf5677c6d938d608a059ae38a346e60c5a4bce92f1646f28b83fbf5a765": {
+      "firstSix": "Avoid Moderate Strong Anti-infective Nitrofurantoin Potential",
+      "locator": "section: TABLE 2",
+      "sha256": "8a59aa08d62ee8f14da6249574f4df0fe81d82086f9d0db68d27018f61df8e94",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@f8d8359b7e8ea176aa66d008a256b315ca4707c955029684386bf1e746897004": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@a5ac1c81bde30b2befef0653ed33e24e51286b9192d1948d4ff1fbff7f228549": {
+      "firstSix": "Moderate Strong Enoxaparin 30 Increased risk",
+      "locator": "section: TABLE 6",
+      "sha256": "e8c2d530796d60f48e367326f00a3f1e1fcead05854c8ae3a13c065f1f5224d5",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/22s/row/d4c5b2b7baf3ccbe37d0@3499b408b3858b61ad43065fe0c7dff728c808f756265aedede388715fb298ca": {
+      "firstSix": "Reduce dose if CrCl is 20",
+      "locator": "section: TABLE 6",
+      "sha256": "9b81c6891d37b52eb1dc34141f3027dbe3fea17d9a36f92ee4294cfef5e8c2c2",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     }
   },
   "corrections": {
@@ -452552,8 +452642,8 @@
       "change": "adb82237f6c83ebb5b5cc8c085c6ea0e77e737208639774f95ae091be45cd229"
     },
     "study/22s": {
-      "issue": "revision-2612/r7/22s",
-      "change": "a5ad1ac6c0691f46c4231475a9c5a91d948ee51603902cf9b01512a2ac333f01"
+      "issue": "beers-2612/22s",
+      "change": "89acd4c7027dcdedee84e373c6bd9b5e7acfad0b3e851b872801e4ef62561258"
     },
     "study/24s": {
       "issue": "revision-2612/r12/24s",
