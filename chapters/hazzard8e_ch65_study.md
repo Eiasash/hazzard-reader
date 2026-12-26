@@ -138,13 +138,13 @@ Start with an SSRI, but not **paroxetine**.
 |---|---|---|
 | Confusion or large prostate | Avoid **paroxetine**<br>**Exam:** citalopram instead | Anticholinergic: delirium, urinary retention |
 | Long QT | Avoid **citalopram** and escitalopram | QT lengthens with the dose: torsades de pointes. Its QRS complexes grow and shrink. |
-| Tramadol | Avoid SSRIs and **venlafaxine** | Serotonin syndrome |
+| Tramadol | Avoid SSRIs, **venlafaxine** and **mirtazapine** | Serotonin syndrome |
 | NSAID or anticoagulant | SSRIs with care | Can cause bleeding from the gut |
 | Seizures or psychosis | Avoid **bupropion** | Seizures, but no orthostatic hypotension |
 | High blood pressure | **Venlafaxine** with care | Rises with the dose |
 | Low sodium or falls | SSRIs and SNRIs with care | Can worsen both: check **everyone's** sodium at start and dose changes |
 | Kidney failure | **Mirtazapine** allowed, maybe a lower dose | Slower clearance |
-| Sexual side effects | **Mirtazapine** or **bupropion** | Fewer with both |
+| Sexual side effects | **Mirtazapine**, **bupropion** or **vortioxetine** | Fewer with all three |
 
 Daily maximum above age 60: citalopram **20 mg**, escitalopram **10 mg**, sertraline **200 mg**. Now, UK and Israel: the citalopram and escitalopram limits apply above 65<span class="study-source-link"> (MHRA, 2011; Israeli leaflets, 2021)</span>.
 
@@ -258,7 +258,7 @@ Erikson: midlife sets generativity against stagnation (care). Later life sets eg
 | Stopping an SSRI suddenly | Insomnia, vivid dreams, dizziness, sweating, chills and shock-like sensations. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
 | Suicide risk in depression | Higher with a previous attempt, male sex, insomnia, caregiving stress, isolation, substance use, hopelessness and chronic pain. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> · <span class="exam-chip">2023</span> |
 | Tolerated drug, no full response | Sertraline: raise it gradually from 50 to 100 mg a day, judge after some weeks.<br>Escitalopram with a partial gain: from 5 to 10 mg. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2022, 2020</span> |
-| Tramadol with an antidepressant | Avoid it with an SSRI or venlafaxine: together they can bring on serotonin syndrome. | <span class="study-source-link"><a href="?chapter=68#p1061">Ch. 68, p. 1061</a>, <a href="?chapter=103#p1653">Ch. 103, p. 1653</a></span> · <span class="exam-chip">2020</span> |
+| Tramadol with an antidepressant | Avoid it with an SSRI, venlafaxine or mirtazapine: together they can bring on serotonin syndrome. | <span class="study-source-link"><a href="?chapter=68#p1061">Ch. 68, p. 1061</a>, <a href="?chapter=103#p1653">Ch. 103, p. 1653</a></span> · <span class="exam-chip">2020</span> |
 | Prolonged grief | It develops in 9% to 25% of older bereaved people.<br>Hazzard: 6 or 12 months after the death. Now at least 12 months (DSM-5-TR) or 6 months (ICD-11).<br>The exam's risk factor was female sex. | <span class="study-source-link"><a href="?chapter=4#p80">Ch. 4, p. 80</a>; DSM-5-TR; ICD-11</span> · <span class="exam-chip">2022</span> |
 | Depression in cancer | It affects 17% to 25% of patients.<br>It is strongly related to pain. | <span class="study-source-link"><a href="?chapter=88#p1392">Ch. 88, p. 1392</a></span> · <span class="exam-chip">2021</span> |
 | How to taper an antidepressant | SSRI, serotonin-norepinephrine reuptake inhibitor or mirtazapine: 2 to 4 weeks. Tricyclic: several months.<br>Now: stepwise, over weeks or months.<br>Withdrawal despite a long taper: consider fluoxetine 20 mg once. | <span class="study-source-link"><a href="?chapter=65#p1016">p. 1016</a></span> |
