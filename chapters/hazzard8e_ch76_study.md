@@ -425,7 +425,7 @@ Patients aged 80 or older more often receive pacing-only CRT (CRT-P) rather than
 
 ### Blood pressure, diuretics, comorbidities, and lifestyle
 
-More than half of older adults with HF have HFpEF, and 70% to 80% have hypertension. It may be reasonable to target blood pressure **below 130/90 mm Hg** in community-dwelling older adults, personalized for frailty, falls, and orthostasis. Loop diuretics require caution because HFpEF is preload-dependent. Overdiuresis drops stroke volume sharply, causing fatigue, hypotension, and prerenal azotemia.
+More than half of older adults with HF have HFpEF, and 70% to 80% have hypertension. **Hazzard, HFpEF:** below 130/90 mm Hg may be reasonable for older adults living in the community. Individualize for frailty, falls and orthostatic symptoms. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>. Loop diuretics require caution because HFpEF is preload-dependent. Overdiuresis drops stroke volume sharply, causing fatigue, hypotension, and prerenal azotemia.
 
 Avoid routine beta blockers in HFpEF (EF ≥50%) because they worsen chronotropic incompetence without survival gain. Reserve them for angina, AF rate control, or prior MI.
 

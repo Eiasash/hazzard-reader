@@ -60,7 +60,7 @@ By the Fourth Universal Definition, abnormal troponin is **above (>)** the 99th 
 | Acute myocardial injury | Troponin rise/fall >99th percentile URL without acute ischemia | Acute heart failure or myocarditis |
 | Acute MI | Troponin rise/fall >99th percentile URL with acute ischemia | Symptoms, ECG changes, Q waves, imaging loss, or thrombus |
 | Type 1 (spontaneous) MI | Atherosclerotic plaque rupture or erosion | ST-segment elevation MI (STEMI) or non-ST-segment elevation MI (NSTEMI); antithrombotic therapy and catheterization |
-| Type 2 (secondary) MI | Oxygen supply–demand imbalance | Fixed coronary artery disease (CAD), spasm, anemia, hypotension, tachyarrhythmia, sepsis, chronic obstructive pulmonary disease (COPD), or congestive heart failure (CHF); treat the stressor (about 30% of MI patients present with a concomitant acute noncardiac condition) |
+| Type 2 (secondary) MI | Oxygen supply–demand imbalance | Fixed coronary artery disease (CAD), spasm, anemia, hypotension, tachyarrhythmia,<br>sepsis, chronic obstructive pulmonary disease (COPD), or congestive heart failure (CHF);<br>**treat the stressor** (about 30% of MI patients present with a concomitant acute noncardiac condition) |
 
 **How to read myocardial injury vs acute MI types**
 
@@ -372,7 +372,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 | --- | --- |
 | **Non-cardiac** | Renal failure, pulmonary hypertension, pulmonary embolus, adverse drug reactions/toxicity, burns |
 | **Sepsis and critical illness** | Sepsis, respiratory distress/failure, neurologic injury (CNS bleed, stroke), hypoxia, severe hypertension, severe hypotension (shock), acute pancreatitis |
-| **Cardiac-related** | Heart failure, myocarditis, pericarditis, cardiomyopathies (hypertrophic, peripartum, stress, chemotherapy-related), acute aortic syndromes (aortic dissection, intramural hematomas, penetrating ulcers), arrhythmias, stimulants (methamphetamines, cocaine), physiologic stress with known CAD, post-PCI or postcardiac surgery |
+| **Cardiac-related** | Heart failure, myocarditis, pericarditis, cardiomyopathies (hypertrophic, peripartum, stress, chemotherapy-related),<br>**acute aortic syndromes** (aortic dissection, intramural hematomas, penetrating ulcers),<br>**arrhythmias**, stimulants (methamphetamines, cocaine),<br>physiologic stress with known CAD, post-PCI or postcardiac surgery |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 436–439, 442, 445</p>
 

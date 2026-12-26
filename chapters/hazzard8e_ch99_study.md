@@ -217,7 +217,7 @@ Geriatric diabetes care coordinates primary care, nurses, dietitians, pharmacist
 
 ### Stratifying glycemic targets by overall health
 
-Chronological age poorly predicts benefit because many adults older than 75 remain relatively healthy. An otherwise healthy 75-year-old woman may have 15 or more years of remaining life expectancy. Hazzard uses a three-tier framework that pairs ceilings with lower A1C boundaries (**7.0%–<7.5%**, **7.5%–<8.0%**, and **8.0%–<8.5%**) on drugs that may cause hypoglycemia (insulin, sulfonylureas, or glinides).
+Chronological age poorly predicts benefit because many adults older than 75 remain relatively healthy. An otherwise healthy 75-year-old woman may have 15 or more years of remaining life expectancy. For the exam, **choose the health group first**, then check for insulin, a sulfonylurea or a glinide before choosing the HbA1c range.
 
 ![Figure 99-7: Health status of adults with diabetes by age group; many older than 75 remain relatively healthy (p. 1570)](hazzard8e_ch99_figure99-7.webp)
 
@@ -239,39 +239,39 @@ Comorbidities, cognition, and daily function determine the tier. **Poor health**
 
 ![Table 99-6: Conceptual framework for glycemic targets by health status and hypoglycemia-risk drug use (p. 1571)](hazzard8e_ch99_table99-6_p1571.webp)
 
-**Hazzard glycemic targets by health tier and hypoglycemia-risk drugs**
+**Exam goals for HbA1c and glucose (mg/dL)**
 
-| Health tier (Hazzard) | No hypoglycemia-risk drug | Insulin, sulfonylurea, or glinide |
+| Health group | Without a drug that can cause hypoglycemia | On insulin, a sulfonylurea or a glinide |
 | --- | --- | --- |
-| Good | A1C <7.5%, fasting 90–130, bedtime 90–150 | A1C ≥7.0% to <7.5%, fasting 90–150, bedtime 100–180 |
-| Intermediate | A1C <8.0%, fasting 90–150, bedtime 100–180 | A1C ≥7.5% to <8.0%, fasting 100–150, bedtime 150–180 |
-| Poor | A1C <8.5%, fasting 100–180, bedtime 110–200 | A1C ≥8.0% to <8.5%, fasting 100–180, bedtime 150–250 |
+| Good | HbA1c <7.5%<br>Fasting 90–130<br>Bedtime 90–150 | HbA1c ≥7.0% to <7.5%<br>Fasting 90–150<br>Bedtime 100–180 |
+| Intermediate | HbA1c <8.0%<br>Fasting 90–150<br>Bedtime 100–180 | HbA1c ≥7.5% to <8.0%<br>Fasting 100–150<br>Bedtime 150–180 |
+| Poor | HbA1c <8.5%<br>Fasting 100–180<br>Bedtime 110–200 | HbA1c ≥8.0% to <8.5%<br>Fasting 100–180<br>Bedtime 150–250 |
 
 **How to read Hazzard glycemic targets by tier and drug class (Table 99-6)**
 
-- **Upper A1C ceilings (step by 0.5%):** Good **<7.5%**, Intermediate **<8.0%**, Poor **<8.5%** (~200 mg/dL average; looser risks glycosuria, dehydration, and poor wound healing).
-- **Lower A1C boundary rule:** when taking **insulin, sulfonylurea, or glinide**, target paired ranges — Good **7.0%–<7.5%**, Intermediate **7.5%–<8.0%**, Poor **8.0%–<8.5%** — and raise bedtime targets to prevent hypoglycemia; no lower boundary is set on low-hypoglycemia-risk drugs (e.g., metformin, sodium-glucose cotransporter-2 [SGLT-2] inhibitors).
+- **Upper limit:** a higher glucose goal may be appropriate if reaching the target would cause clinically significant hypoglycemia.
+- **Lower limit:** insulin, sulfonylureas and glinides add a lower limit to reduce the risk of hypoglycemia. Without these drugs, use the upper limit alone.
 
 The glucose values in Table 99-6 are in mg/dL, and shared decision-making may move the goals lower or higher. An **A1C of 8.5%** averages roughly 200 mg/dL, and looser targets may cause glycosuria, dehydration, hyperglycemic crisis, and poor wound healing. An independent 71-year-old on basal insulin at A1C 7.4% fits Good Health without added mealtime insulin. A nursing-home resident on empagliflozin at A1C 8.1% meets Poor Health without hypoglycemia-risk drugs.
 
 ### Current ADA targets and exam editions
 
-> Current practice (not the book): Exam: in poor health A1C below 8.5%, and not under 8.0% on insulin, a sulfonylurea or a glinide. Now: no A1C target in poor health; just avoid hypoglycemia and symptomatic hyperglycemia. <span class="study-source-link">— ADA, 2027</span>
+> Current practice (not the book): Exam: in poor health, aim for HbA1c below 8.5%. On insulin, a sulfonylurea or a glinide, the lower limit is 8.0%. Now: in very complex or poor health, avoid relying on HbA1c. Prevent hypoglycemia and symptomatic hyperglycemia. <span class="study-source-link">— ADA, 2027</span>
 
-**Current ADA glycemic, blood pressure, and continuous glucose monitoring (CGM) goals**
+**ADA goals by health status, including continuous glucose monitoring (CGM)**
 
-| Health status | A1C | Fasting | Bedtime | BP | CGM time in range |
+| Health status | HbA1c | Fasting | Bedtime | BP if safe | CGM time in range |
 | --- | --- | --- | --- | --- | --- |
-| Group 1 (Healthy) | <7.0%–7.5% | 80–130 mg/dL | 80–180 mg/dL | <130/80 mm Hg | ≥70% (≤4% <70 mg/dL) |
-| Group 2 (Intermediate) | <8.0% | 90–150 mg/dL | 100–180 mg/dL | <130/80 mm Hg | ≥50% (<1% <70 mg/dL) |
-| Group 3 (Poor) | Avoid A1C reliance | 100–180 mg/dL | 110–200 mg/dL | <140/90 mm Hg | Prevent lows and symptoms |
+| Healthy | Individual upper goal in the 7.0% to 7.5% range | 80–130 mg/dL | 80–180 mg/dL | <130/80 mm Hg | ≥70% (≤4% <70 mg/dL) |
+| Complex or intermediate | <8.0% | 90–150 mg/dL | 100–180 mg/dL | <130/80 mm Hg | ≥50% (<1% <70 mg/dL) |
+| Very complex or poor | Avoid relying on HbA1c | 100–180 mg/dL | 110–200 mg/dL | <140/90 mm Hg | Prevent lows and symptoms |
 
 **How to read the ADA older-adult diabetes goals**
 
-- **Group 1 (Healthy) vs Group 2 (Intermediate):** A1C **<7.0%–7.5%** (CGM time in range [TIR] ≥70%, ≤4% <70 mg/dL) vs **<8.0%** (CGM TIR ≥50%, <1% <70 mg/dL); both target BP **<130/80 mm Hg** if safely achievable.
-- **Poor health (very complex):** **avoid A1C reliance**, target glucose **100–180** fasting / **110–200** bedtime and BP **<140/90**, focusing on preventing lows and symptomatic hyperglycemia.
+- **Healthy:** the ADA range describes where to set the upper goal. The lower limit in the exam table depends on the drugs used.
+- **Very complex or poor health:** use glucose readings and symptoms to guide treatment.
 
-Exam editions: the prior ADA older-adult table had healthy A1C <7.0–7.5% and BP <140/90 (healthy and intermediate), with BP <150/90 for very complex or poor health (see Sources for edition years).
+**Older exam papers:** the earlier ADA table used BP below 140/90 mm Hg in healthy and intermediate health and below 150/90 mm Hg in very complex or poor health.
 
 During short-term rehabilitation after a hospital stay, aim for glucose 100–200 mg/dL and do not rely on A1C<span class="study-source-link"> (ADA, 2027)</span>.
 
@@ -288,7 +288,11 @@ Older adults combine metabolic risks with ventricular thickening, diastolic stif
 
 **Statin benefit appears within 1 to 2 years** (especially with prior CVD), so statins may suit nearly all older adults except those with end-stage illness. Obtain annual lipid panels, though benefit at age ≥75 without atherosclerotic cardiovascular disease (ASCVD) remains under study. Add ezetimibe or a proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitor when low-density lipoprotein cholesterol (LDL-C) misses goal.
 
-Lowering very high systolic blood pressure (SBP) reduces cardiovascular risk, but ACCORD-BP found no major benefit below 120 versus 140 mm Hg despite fewer strokes. The ADA now encourages SBP below 120 mm Hg at high cardiovascular or kidney risk, whereas Israeli guidance for older adults advises against going below 120<span class="study-source-link"> (ADA, 2027; Israeli Medical Association, 2026)</span>. Diastolic blood pressure (DBP) below 70 mm Hg may raise mortality. Target **BP below 140/90 mm Hg**, or consider 130/80 mm Hg at high risk (prior stroke, progressing CKD) while monitoring orthostasis.
+> Current practice (not the book): Exam: statin benefit appears within 1 to 2 years, especially after cardiovascular disease. Now: about 2.5 years in primary prevention. <span class="study-source-link">— Yourman et al., 2021; ADA, 2027</span>
+
+**Check for orthostatic hypotension** when aiming for a lower BP. Diastolic BP below 70 mm Hg may raise mortality.
+
+**ACCORD-BP:** targeting systolic BP below 120 rather than 140 mm Hg reduced strokes without reducing the primary composite of major cardiovascular events.
 
 **Cardiovascular risk factor targets and therapies in diabetes**
 
@@ -296,14 +300,13 @@ Lowering very high systolic blood pressure (SBP) reduces cardiovascular risk, bu
 | --- | --- | --- |
 | LDL-C | Statin (add ezetimibe or PCSK9 inhibitor) | Stop or skip in end-stage illness |
 | Triglycerides >500 mg/dL | Fish oil or fenofibrate | Reduces pancreatitis risk; also look for secondary causes<span class="study-source-link"> (ADA, 2027)</span> |
-| Hypertension | <140/90 mm Hg (<130/80 high risk) | First-line angiotensin-converting enzyme (ACE) inhibitor or angiotensin receptor blocker (ARB) in nephropathy |
+| Hypertension | **Exam:** below 140/90 mm Hg for most.<br>After stroke or with progressive CKD, consider 130/80 mm Hg. | First-line angiotensin-converting enzyme (ACE) inhibitor or angiotensin receptor blocker (ARB) in nephropathy |
 | Secondary CVD | Aspirin 75–162 mg/day | Assess bleeding risk first |
 
 For severe hypertriglyceridemia with gallstones, favor concentrated omega-3 fatty acids over a fibrate. Fibrates increase gallstone risk<span class="study-source-link"> (Harrison 22e, p. 3250)</span>.
 
-> Current practice (not the book): Exam: below 140/90 mm Hg for most, lower after stroke or with progressing CKD. Now: below 130/80 mm Hg when safe, below 140/90 in poor health. In Israel: systolic about 140 from age 80. <span class="study-source-link">— ADA, 2027; Israeli Medical Association, 2026</span>
+> Current practice (not the book): Exam: <span id="diabetes-bp"></span>below 140/90 mm Hg for most, with a lower goal after stroke or with progressive CKD if tolerated. Now: the ADA aims below 130/80 mm Hg if safe and allows below 140/90 in poor health. At high cardiovascular or kidney risk, the ADA encourages systolic BP below 120 mm Hg. <br>**In Israel:** from age 80, aim for systolic BP around 140 mm Hg, taking frailty and other illnesses into account. In general, avoid lowering BP below 120/70 mm Hg. <span class="study-source-link">— ADA, 2027, and Israeli Medical Association, 2026</span>
 
-> Current practice (not the book): Exam: statin benefit appears within 1 to 2 years, especially after cardiovascular disease. Now: about 2.5 years in primary prevention. <span class="study-source-link">— Yourman et al., 2021; ADA, 2027</span>
 
 ### Microvascular complications
 
@@ -584,18 +587,18 @@ In the last days, if insulin is stopped in type 2 diabetes, check urine glucose 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Hemoglobin A1C (A1C) in good health | Below 7.5%, with fasting glucose 90 to 130 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.0% to 7.5%, with fasting glucose 90 to 150 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2021, 2020</span> |
-| A1C in poor health | Below 8.5%, with fasting glucose 100 to 180 mg/dL.<br>On insulin, a sulfonylurea or a glinide, stay between 8.0% and 8.5%.<br>Now no A1C goal: avoid lows and symptoms of high glucose. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2025, 2022</span> |
+| HbA1c in good health | **Exam:** below 7.5%, fasting glucose 90 to 130 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.0% to below 7.5%, fasting 90 to 150 mg/dL.<br>**Now:** the ADA individualizes the upper goal within 7.0% to 7.5%. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2021, 2020</span> |
+| HbA1c in poor health | **Exam:** below 8.5%, fasting glucose 100 to 180 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 8.0% to below 8.5%.<br>**Now:** avoid relying on HbA1c. Prevent hypoglycemia and symptomatic hyperglycemia. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2025, 2022</span> |
 | Kidney limits of the drugs | Metformin: not with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m². Now do not start it below 45.<br>SGLT2 inhibitors: the same limit in the book. Now they are started from 20. | <span class="study-source-link"><a href="?chapter=99#p1577">p. 1577</a>, <a href="?chapter=99#p1578">p. 1578</a>, <a href="?chapter=99#p1580">p. 1580</a>, ADA, 2027</span> · <span class="exam-chip">2026, 2024, 2023</span> |
 | Simplifying mealtime insulin | In type 2 diabetes, at 10 units a dose or less, stop it and add a noninsulin drug.<br>Above 10 units a dose, halve it and add a noninsulin drug.<br>The basal insulin goes on. | <span class="study-source-link">ADA Standards of Care 2027, Section 13</span> · <span class="exam-chip">2023</span> |
 | Starting basal insulin | Type 2 diabetes: begin with 0.1 to 0.2 units/kg once a day. The book's example is 10 to 20 units.<br>Change it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog. | <span class="study-source-link"><a href="?chapter=99#p1581">p. 1581</a>, <a href="?chapter=99#p1582">p. 1582</a></span> · <span class="exam-chip">2023</span> |
 | Glucose at the end of life | Keep it between 108 and 270 mg/dL.<br>From 350 mg/dL it may bring thirst, dehydration, infections, incontinence and falls. | <span class="study-source-link"><a href="?chapter=99#p1586">p. 1586</a></span> · <span class="exam-chip">2025</span> |
-| A1C in intermediate health | Below 8.0%, with fasting glucose 90 to 150 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.5% to 8.0%, with fasting glucose 100 to 150 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> |
+| HbA1c in intermediate health | **Exam:** below 8.0%, fasting glucose 90 to 150 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.5% to below 8.0%, fasting 100 to 150 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> |
 | Diagnosis | Diabetes: A1C of 6.5%, fasting glucose of 126 mg/dL or 2-hour glucose of 200 mg/dL, or more.<br>Prediabetes: A1C 5.7% to 6.4%, fasting 100 to 125 or 2-hour 140 to 199 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1560">p. 1560</a></span> · <span class="exam-chip">2021</span> |
 | Cognitive screening | At diagnosis, then every 2 to 3 years if normal, every year if borderline.<br>Dementia is about twice as likely with diabetes. So is depression. | <span class="study-source-link"><a href="?chapter=99#p1568">p. 1568</a></span> · <span class="exam-chip">2026</span> |
 | Prevention after age 60 | Diet and exercise cut progression to type 2 diabetes by more than 70% over 3 years.<br>A weight loss of only 5% to 7% was enough. | <span class="study-source-link"><a href="?chapter=99#p1565">p. 1565</a>, <a href="?chapter=99#p1566">p. 1566</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Exercise each week | At least 150 minutes of moderate aerobic activity, on at least 3 days.<br>No more than 2 days off in a row. Resistance training at least twice. | <span class="study-source-link"><a href="?chapter=99#p1574">p. 1574</a></span> · <span class="exam-chip">2026</span> |
-| Blood pressure | Below 140/90 mmHg for most. Consider 130/80 after a stroke or when kidney disease progresses.<br>Now below 130/80 if safe, below 140/90 in poor health. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a>, <a href="?chapter=99#p1572">p. 1572</a></span> · <span class="exam-chip">2020</span> |
+| Blood pressure in diabetes | **Exam:** below 140/90 mm Hg for most.<br>After stroke or with progressive CKD, consider 130/80 mm Hg.<br>**Now:** below 130/80 mm Hg if safe, below 140/90 in poor health.<br>**In Israel:** from age 80, aim for systolic BP around 140 mm Hg. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a>, <a href="?chapter=99#p1572">p. 1572</a></span> · <span class="exam-chip">2020</span> |
 | Screening after age 65 | Fasting glucose or A1C every 2 to 3 years, every year at high risk. | <span class="study-source-link"><a href="?chapter=99#p1561">p. 1561</a></span> · <span class="exam-chip">2024</span> |
 | Statins | The benefit shows within 1 to 2 years. Now, in primary prevention: about 2.5 years. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2024</span> |
 | Ketoacidosis on SGLT2 inhibitors | They can cause it, but rarely in type 2 diabetes. Surgery can trigger it. | <span class="study-source-link">[<a href="?chapter=99#p1578">p. 1578</a>], [<a href="?chapter=99#p1580">p. 1580</a>]; <span class="study-source-link">FDA empagliflozin (Jardiance) label, 2026</span></span> · <span class="exam-chip">2026, 2020</span> |
@@ -668,7 +671,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 | --- | --- | --- |
 | **Poor-health A1C and BP ceilings** | Poor health: A1C **<8.5%** (lower floor **≥8.0%** on hypoglycemia-risk drugs).<br>BP **<140/90 mm Hg** for most older adults.<br>A higher systolic target may be appropriate in poor health (no number given). | Very complex / poor health: A1C **<8.5% or higher** (no lower A1C floor listed) and BP **<150/90 mm Hg**. Hypertension prose advises **<140/80 mm Hg**, or **<130/80** in high 10-year CV risk |
 
-**Treatment goals for blood glucose and blood pressure based on health status**
+**Ham’s table of treatment goals by health status**
 
 | Health status / function | Implications for survival | Suggested HbA1C goal (%) | Fasting or preprandial glucose (mg/dL) | Blood pressure (mm Hg) |
 | --- | --- | --- | --- | --- |
@@ -690,7 +693,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 | **Dilated eye exam interval** | Annually for all older adults with diabetes | At diagnosis, then **annually if high risk** (retinopathy, glaucoma, cataracts, HbA1C >8%, T1D, or BP >140/80 mm Hg) and **every 2 years** if lower risk |
 | **Diabetic nephropathy prevalence** | ~**50%** of adults >65 yr with diabetes | **20%–40%** of patients with diabetes overall |
 
-- **Hypertension titration and RAS monitoring:** Aim for **<140/80 mm Hg** if tolerated (or **<130/80 mm Hg** in elevated 10-year CV risk, weighing higher adverse-event risk in older adults and CKD). Lower systolic BP **gradually—initially by no more than 20 mm Hg**—before advancing further, and initiate pharmacologic plus behavioral therapy **within 1 month** if BP is **>160/100 mm Hg**. Check renal function and serum potassium **within 1–2 weeks** of starting an ACE inhibitor or ARB, after dose increases, and annually.
+- **Ham’s hypertension text:** Aim for **<140/80 mm Hg** if tolerated (or **<130/80 mm Hg** in elevated 10-year CV risk, weighing higher adverse-event risk in older adults and CKD). Lower systolic BP **gradually—initially by no more than 20 mm Hg**—before advancing further, and initiate pharmacologic plus behavioral therapy **within 1 month** if BP is **>160/100 mm Hg**. Check renal function and serum potassium **within 1–2 weeks** of starting an ACE inhibitor or ARB, after dose increases, and annually.
 - **Smoking cessation:** About **12%** of adults older than 65 smoke; quitting may lower macrovascular and microvascular complication risks toward presmoking levels.
 - **Neuropathy, falls, and bone fragility:** Foot and nerve complication risk is highest with **>10 years** of diabetes, male sex, poor control, or concurrent CV/retinal/renal disease; painful peripheral neuropathy affects up to **50%** of older T2D patients. **Gabapentin** requires renal dose adjustment in CKD and often needs higher daily doses than initial targets; add physical therapy (gait training, TENS) and podiatry when needed. <br><br>Diabetes promotes falls through reduced **ankle dorsiflexion and step length**, vestibular and vibration deficits, orthostasis, neuropathy, and hypoglycemia. Despite **higher bone mineral density** in T2D than in nondiabetics, bone quality is **more porous and fragile**, increasing **fracture risk**.
 

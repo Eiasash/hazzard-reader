@@ -53,7 +53,7 @@ In **hospitalized patients**, admissions for rheumatic issues reflect acute infl
 
 | Drug-induced syndrome | High-yield culprit medications (Table 382-2, p. 2940) |
 | :--- | :--- |
-| **Drug-induced lupus (systemic)** | Hydralazine, procainamide, quinidine, phenytoin, carbamazepine, methyldopa, isoniazid, chlorpromazine, lithium, penicillamine, tetracyclines, TNF inhibitors, **ACE inhibitors**, ticlopidine, terbinafine, aromatase inhibitors, ethosuximide, vedolizumab, immune checkpoint inhibitors, trastuzumab |
+| **Drug-induced lupus (systemic)** | Hydralazine, procainamide, quinidine, phenytoin, carbamazepine, methyldopa,<br>isoniazid, chlorpromazine, lithium, penicillamine, tetracyclines,<br>TNF inhibitors, **ACE inhibitors**, ticlopidine, terbinafine,<br>aromatase inhibitors, ethosuximide, vedolizumab, immune checkpoint inhibitors, trastuzumab |
 | **Drug-induced subacute lupus** | **Proton pump inhibitors**, calcium channel blockers (diltiazem), **ACE inhibitors**, TNF inhibitors, terbinafine, interferons (α, β-1a), taxanes, gemcitabine, capecitabine, aromatase inhibitors, **hydrochlorothiazide (HCTZ)** |
 | **Gout** | Diuretics, **aspirin**, cytotoxics, cyclosporine, tacrolimus, alcohol, pyrazinamide, ethambutol, nicotinic acid, fructose-containing soft drinks |
 | **Myalgias / myopathy** | Glucocorticoids, statins, clofibrate, colchicine, hydroxychloroquine, amiodarone, quinolones, alcohol, calcineurin inhibitors, checkpoint inhibitors |

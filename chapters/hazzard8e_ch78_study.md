@@ -118,7 +118,7 @@ Every patient needs **maximal medical therapy**, and continued smoking nearly do
 - Blood pressure control
 - Smoking cessation
 
-Hazzard targets systolic blood pressure <120 mm Hg for stroke prevention in asymptomatic stenosis. The European Society for Vascular Surgery (ESVS) 2023 guideline sets <140/<80 mm Hg for non-diabetic patients aged ≥65. In recently symptomatic stenosis, avoid rapid blood pressure lowering early after symptoms, but treat uncontrolled hypertension (>180/90 mm Hg).
+**Asymptomatic carotid stenosis:** Hazzard discusses a systolic BP target below 120 mm Hg for stroke prevention. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>. The European Society for Vascular Surgery (ESVS) 2023 guideline sets <140/<80 mm Hg for non-diabetic patients aged ≥65. In recently symptomatic stenosis, avoid rapid blood pressure lowering early after symptoms, but treat uncontrolled hypertension (>180/90 mm Hg).
 
 Because procedural benefit accrues over years, candidates require **>5 years** (at least 4 to 5 years) of anticipated survival. Frail older adults undergoing carotid artery stenting (CAS) face high competing multi-year mortality. Risk is especially high with symptoms or renal failure.
 
