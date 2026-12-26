@@ -343,7 +343,7 @@ Measure 25-hydroxyvitamin D. The active 1,25 form is often normal even in severe
 
 **Exam:** Below **30 ng/mL** (75 nmol/L) is deficiency in an older patient. For bone health in the general population, the Institute of Medicine calls more than 20 ng/mL enough.
 
-**Now:** No cut-off is agreed. Healthy people need no routine test, and from age 75 daily vitamin D is suggested without one<span class="study-source-link"> (Endocrine Society, 2024)</span>. Trials averaged about 900 IU a day. Test when there is a reason, such as low calcium.
+**Now:** No cut-off is agreed. Healthy people need no routine test, and from age 75 daily vitamin D is suggested without one<span class="study-source-link"> (Endocrine Society, 2024)</span>. Test when there is a reason, such as low calcium.
 
 **At risk**
 
