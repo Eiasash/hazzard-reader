@@ -17843,18 +17843,6 @@
       "firstSix": "Treatment can include timed voiding schedules",
       "sha256": "37e720388580a9f0eb2879775b22a03f68ee67d90ead716cd6004c6f0c85ad50"
     },
-    "question/mcq-072b59baab204ab328efd569/option/2@9f7f8e70bf99557e76322ef9e061420104a83dcb7a5aa790ffac07550cb242da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 709",
-      "firstSix": "To be successful patient-dependent interventions require",
-      "sha256": "313545f4923564788022d5953d30186827f40b2e0f2b628b5cb97855474e38a0"
-    },
-    "question/mcq-072b59baab204ab328efd569/option/2@ed668233df0a22a47999651394f55718373fa1f8bf1ef310106c7fafa7ae197d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 709",
-      "firstSix": "To be successful patient-dependent interventions require",
-      "sha256": "313545f4923564788022d5953d30186827f40b2e0f2b628b5cb97855474e38a0"
-    },
     "question/mcq-072b59baab204ab328efd569/option/3@f092f5bb6140cb15fd2434b0ef3d08ce13918157b6fdc6753899f309c911a30b": {
       "source": "Hazzard 8e",
       "locator": "p. 831",
@@ -26951,18 +26939,6 @@
       "locator": "PDF p. 24",
       "firstSix": "Joint protection strategies should be applied",
       "sha256": "38b39a89ddb87d715693e0e8c239b370de584dffa3fc6d6a615cd4a45f366636"
-    },
-    "question/mcq-0dc69564ae915eadd12eaeda/option/0@4d8bc46d0562b3499522785013ddb62ac91a794d245d09c604ae427099784669": {
-      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "Shoulder slings should only be considered",
-      "sha256": "401fddbb89f9a63285d65464433e993c8cfc01de3ca93a0104502b8eb29022ae"
-    },
-    "question/mcq-0dc69564ae915eadd12eaeda/option/0@fcd296a17c56ad3747fbb808c1f7b905aae44dfa4e8416bfd656691a59dd0fe6": {
-      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "Shoulder slings should only be considered",
-      "sha256": "401fddbb89f9a63285d65464433e993c8cfc01de3ca93a0104502b8eb29022ae"
     },
     "question/mcq-0dc69564ae915eadd12eaeda/option/1@4266b8f058b2300caba972f82b4525bac293dd9c092dcf0d31802bff4496c42e": {
       "source": "Hazzard 8e",
@@ -42499,18 +42475,6 @@
       "firstSix": "Physiologic effects of heat include increased",
       "sha256": "4c6919d79f5034826171205057bf535494ad20cf089fde6f5f515d1fd5a89aa4"
     },
-    "question/mcq-1c6a8632e81d4eaae66344e3/option/1@13b99cb7a54bf85da8ceb398c0cb1873c9d0f8a97d1a21ea10fd4b4c9b43a555": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Cold therapy provides short-term analgesia and",
-      "sha256": "2bf4e8f8d9baa28548f211d8d514028e376b1afc82caa80fb7e68022be3fa79f"
-    },
-    "question/mcq-1c6a8632e81d4eaae66344e3/option/1@23420f1f0555addff9374c2c10a999b6d0c4f88d20a9dfc7c476475db9315e58": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Cold therapy should be avoided in",
-      "sha256": "0051b6cbbbdb3c85e54cd33b0d9f8e16c98d125b1326093f2fe640ba904673c1"
-    },
     "question/mcq-1c6a8632e81d4eaae66344e3/option/2@51823d71fadcd4baa9938fd56a83d3dac83fce49649a9e950656f560a4ac6604": {
       "source": "Hazzard 8e",
       "locator": "p. 826",
@@ -48337,12 +48301,6 @@
       "locator": "PDF p. 45",
       "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-212751f175e67bf60c42f61b/opening@628af9ff6f77d431ca6ce214b59c29b27343e44f4649ec205db35deacce7c3b8": {
-      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "The upper extremity should not be",
-      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842"
     },
     "question/mcq-212751f175e67bf60c42f61b/option/0@8c7e05cd550e0c1f742850e209c81b84d17ab07bcfbdf4d23382b58a153aa748": {
       "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
@@ -84646,18 +84604,6 @@
       "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
       "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
     },
-    "question/mcq-403fd909d8963b5766ac33df/option/0@2d8aedc589966ccecb308913c26004cc6230b21aee77c835bb0ce6effa92235d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 827",
-      "firstSix": "The rollator requires greater skill because",
-      "sha256": "f34b1939e62b5a7e239ff34a61c4af67c73b847641da6e194d1236a9f60bb4c0"
-    },
-    "question/mcq-403fd909d8963b5766ac33df/option/0@7de5d30efdad8263922d742713d4cb03cbc722b4ca85d8c905e49549657d1954": {
-      "source": "Hazzard 8e",
-      "locator": "p. 827",
-      "firstSix": "The rollator requires greater skill because",
-      "sha256": "f34b1939e62b5a7e239ff34a61c4af67c73b847641da6e194d1236a9f60bb4c0"
-    },
     "question/mcq-403fd909d8963b5766ac33df/option/1@245b35ce0d116bc0e0039112f73643193fcd08813f57e0c8740d493e6ad71a8a": {
       "source": "Hazzard 8e",
       "locator": "p. 828",
@@ -107595,18 +107541,6 @@
       "locator": "PDF p. 19",
       "firstSix": "Moderate Strong Phenytoin Trimethoprimsulfamethoxazole Increased risk",
       "sha256": "869af09de70e270ac4a01eaa5e7d91fb42487db51594c2fe181db651eb14fb2b"
-    },
-    "question/mcq-53b10a4c302b8b0a6d5b87a8/opening@6adda2074be2f9131ab8e06bf5e3c82171c4c953a5855f9b9df4724660b89d68": {
-      "firstSix": "PROGRAM TYPE RECOMMENDED WATER TEMPERATURE General",
-      "locator": "PDF p. 4",
-      "sha256": "42f0432a6d43269d2a4e6acb18abc8ef6babdec2180da73e593a16b65b28b824",
-      "source": "guidelines/AEA-Standards-Guidelines-2026-aquatic-fitness.pdf"
-    },
-    "question/mcq-53b10a4c302b8b0a6d5b87a8/opening@f69246fb463edadc2ae264554ad809b783c7d784ad837717a2683deb1f9d6c6d": {
-      "firstSix": "Worsening of symptoms caused by an",
-      "locator": "section: 2.2. Pseudo-Relapses",
-      "sha256": "faaccf68e1f48f0d8a34d1224583aa4dd72bef2fec0db3acdb0657dab3f199ee",
-      "source": "guidelines/PMC8780774-MS-relapse-diagnosis-treatment-fulltext.xml"
     },
     "question/mcq-53b10a4c302b8b0a6d5b87a8/option/0@503b8741edcc39380128918a08bddfad8c2bb466166eb3e5d51959aab71f78ea": {
       "firstSix": "Its onset and resolution typically coincide",
@@ -178236,18 +178170,6 @@
       "firstSix": "Persons who are not independent in",
       "sha256": "601de791147f9c3138fafd276998dc160dcfa9073f8a2506bce80f78481576e3"
     },
-    "question/mcq-8daf3cd2dd4012fec67804e0/option/0@02c82972015e00fa43b65214eaea9f5f7105b71d11cf6f699910aeac221aed0b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "Persons who are not independent in",
-      "sha256": "601de791147f9c3138fafd276998dc160dcfa9073f8a2506bce80f78481576e3"
-    },
-    "question/mcq-8daf3cd2dd4012fec67804e0/option/0@f073a0a80b12d9e2af9a5a288918b5a90138cda1fab362eef4e6c9e108aaa865": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "Persons who are not independent in",
-      "sha256": "601de791147f9c3138fafd276998dc160dcfa9073f8a2506bce80f78481576e3"
-    },
     "question/mcq-8daf3cd2dd4012fec67804e0/option/1@4ce02a0b0b70cbaf0325068ad090303f796326605cb69bf4f5dd8eecc5a5c979": {
       "source": "Hazzard 8e",
       "locator": "p. 829",
@@ -186176,12 +186098,6 @@
       "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
       "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
     },
-    "question/mcq-94046bbc8c7e9ec313c279d7/option/2@2ed8b7cd73ef5675bb30ec941bede08e360346f0c9410fb52190084144ce60c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
-      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
-    },
     "question/mcq-94046bbc8c7e9ec313c279d7/option/3@ebdef7cf99acdcb13fc5efb0ebfa3203202af45669ac70ebc85622f911f614a9": {
       "source": "Hazzard 8e",
       "locator": "p. 828",
@@ -186193,18 +186109,6 @@
       "locator": "p. 828",
       "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
       "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
-    },
-    "question/mcq-94046bbc8c7e9ec313c279d7/trap@706b0a608af59cee728079f38bdcecfbaeff9d781e17fbc2135cb55d6bdbf271": {
-      "source": "Hazzard 8e",
-      "locator": "p. 827",
-      "firstSix": "The standard four-point or pick-up walker",
-      "sha256": "f7fbc55815f99f8f5f7fe7d9a5f5b4eef1e479409eee5e51164ef02c50e1e5e0"
-    },
-    "question/mcq-94046bbc8c7e9ec313c279d7/trap@eee084e1989ba720c86aad2a42d10122f841fe046f7fc091ffdfb7a77a1d7e1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 827",
-      "firstSix": "The standard four-point or pick-up walker",
-      "sha256": "f7fbc55815f99f8f5f7fe7d9a5f5b4eef1e479409eee5e51164ef02c50e1e5e0"
     },
     "question/mcq-940e1a2218bb564522f838ea/opening@626fa56a1f68126f1e1f8b458db4c42c16e29660806936c84d86b2a4ed6a10c3": {
       "source": "Hazzard 8e",
@@ -223883,12 +223787,6 @@
       "locator": "p. 825",
       "firstSix": "Exercises performed on altered surfaces such",
       "sha256": "50f82146d58e9b6e8512622e33674779065ddac294c63eee31397f90ace5f9fa"
-    },
-    "question/mcq-b482d85092c3b38f097a8559/option/2@a78acc0838f6cb324b6a6ced67971974903ed4035da99f128c38f7c5291c409f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 755",
-      "firstSix": "Peripheral sensory disorders are often not",
-      "sha256": "930f5faa72cb0cc5231d8198cc67f10c2988250a671ce27453dce27e50551af6"
     },
     "question/mcq-b482d85092c3b38f097a8559/option/3@0651965ad85e5f63017c356228d07ae63805808f6e742816f07c76479fe5ccd1": {
       "source": "Hazzard 8e",
@@ -291825,36 +291723,6 @@
       "locator": "section: Recommendations (Abridged)",
       "firstSix": "In patients who will undergo endoscopic",
       "sha256": "75c45f6986568ce9f2071e19ebcaab6bd127cec779247cd1fce97aa8f688a1e8"
-    },
-    "question/mcq-ef77c3f440fa29a46ca59282/opening@4afa12f4c03cb32b987a0284d302a9779579204497753cb4dd7af870dd4fdf65": {
-      "source": "Hazzard 8e",
-      "locator": "p. 831",
-      "firstSix": "Treatment involves proper positioning to avoid",
-      "sha256": "51c3cda46489d5bbd7ea3d4f34a0114976a3a6b4a5f1c553eb192e2fbc37d8a2"
-    },
-    "question/mcq-ef77c3f440fa29a46ca59282/opening@9bbbac8148a6d42b1fcef641b88f8a3b4e10b47f367aa191d9da9995867e0c66": {
-      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "Shoulder slings should only be considered",
-      "sha256": "401fddbb89f9a63285d65464433e993c8cfc01de3ca93a0104502b8eb29022ae"
-    },
-    "question/mcq-ef77c3f440fa29a46ca59282/option/0@a4cc9c16a2d15288642c5f156e5b2f5dab977b98d6cf9863f2ac556974d95c0d": {
-      "firstSix": "Treatment involves proper positioning to avoid",
-      "locator": "p. 831",
-      "sha256": "51c3cda46489d5bbd7ea3d4f34a0114976a3a6b4a5f1c553eb192e2fbc37d8a2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ef77c3f440fa29a46ca59282/option/1@1a2f5edb9441c8d162656fa3469113a15bd638f12ce4a813dab860403250da97": {
-      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
-      "locator": "PDF p. 78",
-      "firstSix": "The diagnosis of central poststroke pain",
-      "sha256": "a8b263c05a2827d69b48f593173eea8e903da5f01b2da2a39c63c6d9bc8017ea"
-    },
-    "question/mcq-ef77c3f440fa29a46ca59282/option/1@b1d804e3d169535d46ecbea56a50f10595c4c51274fe63213b3962cd7c392cd5": {
-      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
-      "locator": "PDF p. 78",
-      "firstSix": "Individuals should receive a gabapentinoid class",
-      "sha256": "0d9992c93d2daadb95e42dae16b1bbb4642cd4e5434e34a61ecdd876ef80c6db"
     },
     "question/mcq-ef77c3f440fa29a46ca59282/option/2@1c109f7285c456a859d7db13f3e4f14cd457fb1309cca53824c8ba50c97eb6b3": {
       "source": "Hazzard 8e",
@@ -368668,24 +368536,6 @@
       "firstSix": "Exercise training causes a downregulation of",
       "sha256": "457e5a4abbe09092665d6af69a50b0052db63d1036a854ec9efbff1d08456463"
     },
-    "study/55s/row/116d356f2507ccd16bc4@43b89f545f6736264aa30ee6d86bca1fe91c11dd869127969fd475dbbe69e7a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "Prior to initiation of an exercise",
-      "sha256": "67fdca601e4a30a0fc9bff4ebc9afee0ca66988d4132f12e787240f3741669ec"
-    },
-    "study/55s/row/116d356f2507ccd16bc4@49036c14a7638f256a91d87e59f8489719776a87f395d39c9d039b0f0a02902f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "The magnitude of improvement has ranged",
-      "sha256": "8e60f8b1dbe3b6ddbfbd62b430e828116ae32898b5cbb2627068339b065c5042"
-    },
-    "study/55s/row/116d356f2507ccd16bc4@bfcdb0b436c2133f64af026e9dda56b68c01916b405eafabbee8e52b5d18b690": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "Exercise training causes a downregulation of",
-      "sha256": "457e5a4abbe09092665d6af69a50b0052db63d1036a854ec9efbff1d08456463"
-    },
     "study/55s/row/1a06fbba76ecd00ae9aa@9bb34679234008cd3a1995f04dfee7a22fb4e6cb18bec498c40fed9dddbf9d12": {
       "source": "Hazzard 8e",
       "locator": "p. 827",
@@ -369169,18 +369019,6 @@
       "locator": "PDF p. 15",
       "sha256": "61c20db00bd19418079a4a6daf6105fdd61174e8ce2d24eacb90d118b36fba9c",
       "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf"
-    },
-    "study/55s/row/679d64c8fb41b975ba8a@ad33965bdf66d015449d3b14a3c33115e297c4d6e7eb71f3204c1d7c23fce0e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "For example in the early stages",
-      "sha256": "225d7c518a5be5efc2bb885e1a725d95786e1a785f18abb7dfbd472ec444b925"
-    },
-    "study/55s/row/679d64c8fb41b975ba8a@b7646e2f19ad1a8bdb992e8c1344c305d87666795cbe458653392f46f8640999": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Raised toilet seats are also recommended",
-      "sha256": "df1162e3f214ef70f7c79a763f521213e4d9cf8925c7ded248ad9d5488cfa0d1"
     },
     "study/55s/row/6ab8e5ec7ce9a8b12700@351fd981ce1880e72f73a017c71a377c4b567f4b388e00e46fb56d6782b0ae2d": {
       "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
@@ -487813,6 +487651,364 @@
       "locator": "PDF p. 9",
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
+    },
+    "question/mcq-94046bbc8c7e9ec313c279d7/option/2@bea4c378142b9d4c96d417af473abc454318467a577becf9260dd623ce23b42e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "study/55s/sentence/8b9dc85a40d98a4dd2d7@8b9dc85a40d98a4dd2d7fafecc80413bfb6604cc5ca13e97373a51c1ec486500": {
+      "source": "guidelines/ADA-2027-S5-health-behaviors-wellbeing.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For individuals taking insulin or insulin",
+      "sha256": "e1d3898a1279a054a02576044b0e1446d9087ed1cb42cfd30e13f80d0f9bfcee",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S5-health-behaviors-wellbeing.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "Individuals on these thera pies may",
+          "sha256": "275facfd085514da25a3bd25b17806f3ba6503f94c0face149ee64db45312ba0"
+        }
+      ]
+    },
+    "study/55s/row/083292c9f0c4ab423ee3@b7646e2f19ad1a8bdb992e8c1344c305d87666795cbe458653392f46f8640999": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Raised toilet seats are also recommended",
+      "sha256": "df1162e3f214ef70f7c79a763f521213e4d9cf8925c7ded248ad9d5488cfa0d1"
+    },
+    "question/mcq-403fd909d8963b5766ac33df/option/0@5c2e14d5b9f7fbfdddc3657f05059d929e591b514b4020d7a834e45838fd1e43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "The rollator requires greater skill because",
+      "sha256": "f34b1939e62b5a7e239ff34a61c4af67c73b847641da6e194d1236a9f60bb4c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 828",
+          "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+          "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+        }
+      ]
+    },
+    "question/mcq-0dc69564ae915eadd12eaeda/option/0@17bb3c148cffbb29aff7755801b198dbddd0b4412c0c4f5842267ab0ea2f296a": {
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "In persons with shoulder subluxation after",
+      "sha256": "56a95272b66455e04131520047886753c9eaec9904fafecb2be1e4b04c627515",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "DOI 10.1161/STR.0000000000000536 October 2026 e533 Richards",
+          "sha256": "2d78ae01a9193d0011dd4b4b65184b3bcf8e018a3fa78d8cc8d6c83719c9d87e"
+        }
+      ]
+    },
+    "question/mcq-ef77c3f440fa29a46ca59282/option/0@ede8a37c1d40423e93721d17d606809aeafa9fd18e2a21ff88d6eb40403e2c7a": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Stroke Engine http www.strokengine.ca Summary of",
+      "sha256": "9ab7d506a34a23d75b18a3e46f0ed70dcbc37e331277ef7c06dd7efbea566100",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "In persons with shoulder subluxation after",
+          "sha256": "56a95272b66455e04131520047886753c9eaec9904fafecb2be1e4b04c627515"
+        }
+      ]
+    },
+    "study/55s/row/083292c9f0c4ab423ee3@ad33965bdf66d015449d3b14a3c33115e297c4d6e7eb71f3204c1d7c23fce0e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "For example in the early stages",
+      "sha256": "225d7c518a5be5efc2bb885e1a725d95786e1a785f18abb7dfbd472ec444b925"
+    },
+    "study/55s/sentence/b0946828a7a03bcf533a@b0946828a7a03bcf533ae2101e4d35289da7eb7462a8babc567b304a5b0a8e1f": {
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+      "locator": "PDF p. 75",
+      "firstSix": "In persons with stroke and aphasia",
+      "sha256": "b7204f97fa0d1bc95f445116b170093542cdebf407ae45cc72e8f6c1f89ea3e0"
+    },
+    "question/mcq-212751f175e67bf60c42f61b/opening@d03b9a984d7379739210c012fc093fd64f7723188cc0a39e126bd2476d1d6aab": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "The upper extremity should not be",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842"
+    },
+    "question/mcq-94046bbc8c7e9ec313c279d7/trap@f2ec66b41940dfa3d1b761f99176df8218cfa89786793076ed7042cace7ed08d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "study/55s/row/0032558729bac03fb404@43b89f545f6736264aa30ee6d86bca1fe91c11dd869127969fd475dbbe69e7a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "Prior to initiation of an exercise",
+      "sha256": "67fdca601e4a30a0fc9bff4ebc9afee0ca66988d4132f12e787240f3741669ec"
+    },
+    "question/mcq-1c6a8632e81d4eaae66344e3/option/1@52c063889f3f1d4bf90793cdd3edcacfb2e0ba54041480cedd3e0e32c81960d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "Physiologic effects of cold include cutaneous",
+      "sha256": "e75c194d2a6980990ca52689ede3ac6494168cd7234d2ac0b5d82f0788eff512"
+    },
+    "study/55s/sentence/dc12fcf54efbdd55e5a3@dc12fcf54efbdd55e5a3dae42834c35ee8e9a420914fc02d654fd630885a96fe": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.13.19",
+      "firstSix": "Consider constraint-induced movement therapy for people",
+      "sha256": "83bd6f2f713d4f9b706b445670255f55a0002760932cfc34c3cc0bac93d868e7"
+    },
+    "study/55s/sentence/0b708c7f81bff99feea8@0b708c7f81bff99feea80a2d12e1c53a51d774a5a2c1bf579aea19ca0a2deb61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "For example in the early stages",
+      "sha256": "225d7c518a5be5efc2bb885e1a725d95786e1a785f18abb7dfbd472ec444b925"
+    },
+    "study/55s/sentence/9db9dd9253203cf8af3b@9db9dd9253203cf8af3b1c534b43b6a4d4a257c8f8e53ef15e06371da9183647": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "In addition to improvements in symptoms",
+      "sha256": "76a48ee791e06d22709aca8cb6cfa88392bd75b59b4e9d33964e18884e6dc6a8"
+    },
+    "study/55s/row/0032558729bac03fb404@bfcdb0b436c2133f64af026e9dda56b68c01916b405eafabbee8e52b5d18b690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "Exercise training causes a downregulation of",
+      "sha256": "457e5a4abbe09092665d6af69a50b0052db63d1036a854ec9efbff1d08456463"
+    },
+    "question/mcq-403fd909d8963b5766ac33df/option/0@305d1df7648a2fe0828bfce0a7c5ffee9c44de5f91c4f0b23b70109cc1697f4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 827",
+          "firstSix": "The rollator requires greater skill because",
+          "sha256": "f34b1939e62b5a7e239ff34a61c4af67c73b847641da6e194d1236a9f60bb4c0"
+        }
+      ]
+    },
+    "question/mcq-ef77c3f440fa29a46ca59282/option/0@a93defcd62659c7da9a572c9663d5f018b336ad6106fde47f376b5b0c69951f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Treatment involves proper positioning to avoid",
+      "sha256": "51c3cda46489d5bbd7ea3d4f34a0114976a3a6b4a5f1c553eb192e2fbc37d8a2"
+    },
+    "question/mcq-b482d85092c3b38f097a8559/option/2@58fe09cbebb31a9fb9a06de7387dae6d3253007f8ae0e78b3a62f442d4640953": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Exercises performed on altered surfaces such",
+      "sha256": "50f82146d58e9b6e8512622e33674779065ddac294c63eee31397f90ace5f9fa"
+    },
+    "question/mcq-072b59baab204ab328efd569/option/2@b9bd9e69164f077cc494ef4a9f7be7a8a5106a99fcb929cab7da396088352088": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Treatment can include timed voiding schedules",
+      "sha256": "37e720388580a9f0eb2879775b22a03f68ee67d90ead716cd6004c6f0c85ad50"
+    },
+    "question/mcq-8daf3cd2dd4012fec67804e0/option/0@1eb1ad0b06810b79970950ee48ec73c514b98c194ae030a0af4617d70e3aaca0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Persons who are not independent in",
+      "sha256": "601de791147f9c3138fafd276998dc160dcfa9073f8a2506bce80f78481576e3"
+    },
+    "question/mcq-0dc69564ae915eadd12eaeda/option/0@d998177282ef22258781b6eceb8a3dba5fb5956caaa7e0e331499c7703f8b07e": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Protecting and supporting the shoulder in",
+      "sha256": "8573c764ee78ad5ef539bf03abcd89bb181259912d903fbfaf4ec8959f55505b"
+    },
+    "study/55s/sentence/a2976361b8618ba24422@a2976361b8618ba24422581276b75b2f7bdd5101fc0cf2f1ebad58c148131813": {
+      "source": "guidelines/PubMed-38451843-Cochrane-heart-failure-exercise-rehabilitation-2024.xml",
+      "locator": "section: AUTHORS' CONCLUSIONS",
+      "firstSix": "Compared to no exercise control whilst",
+      "sha256": "d4deae4c533ce1381b776cf4296c99a13c92664c5726efcd7235324f1205fb65"
+    },
+    "study/55s/sentence/6e23cf5ea1d9f6ebdf44@6e23cf5ea1d9f6ebdf44c79182ede874106b49474cc684c5fb993064f6aaf2f8": {
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "In persons with acute stroke high-dose",
+      "sha256": "d738445f164408e461d8a096c80fed9e36466c622d06e241767ddc4d36a910fc"
+    },
+    "question/mcq-94046bbc8c7e9ec313c279d7/trap@7ee0f85262d546f017df8223b00f9f48978a7ff77eb9c3de24f3b35765ccb142": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "The standard four-point or pick-up walker",
+      "sha256": "f7fbc55815f99f8f5f7fe7d9a5f5b4eef1e479409eee5e51164ef02c50e1e5e0"
+    },
+    "question/mcq-94046bbc8c7e9ec313c279d7/option/2@d6e6880ffa238626253489f214b6006cbb20dc003c7ac6a8ef32d0fabb2255d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-1c6a8632e81d4eaae66344e3/option/1@7cc529a9991607c368169d70b47f380987fd8c59bc5b4c0b694c855d99d95c41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "Cold therapy provides short-term analgesia and",
+      "sha256": "2bf4e8f8d9baa28548f211d8d514028e376b1afc82caa80fb7e68022be3fa79f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 826",
+          "firstSix": "Cold therapy should be avoided in",
+          "sha256": "0051b6cbbbdb3c85e54cd33b0d9f8e16c98d125b1326093f2fe640ba904673c1"
+        }
+      ]
+    },
+    "question/mcq-212751f175e67bf60c42f61b/opening@2f7886e3eb1669f79baf3d23319a2626bfb7b533d328f21f2f93a5e819935144": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "The upper extremity should not be",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842"
+    },
+    "study/55s/row/0032558729bac03fb404@2fd0ef0b3637605757248b8f8f2ce7942a46ede2ca94783f503ecdc36f8e2fc4": {
+      "source": "guidelines/PubMed-38451843-Cochrane-heart-failure-exercise-rehabilitation-2024.xml",
+      "locator": "section: AUTHORS' CONCLUSIONS",
+      "firstSix": "Compared to no exercise control whilst",
+      "sha256": "d4deae4c533ce1381b776cf4296c99a13c92664c5726efcd7235324f1205fb65"
+    },
+    "study/55s/row/083292c9f0c4ab423ee3@c0afe7bf137b0b3e5776fbd8f26ea94b6314bc54dc46e5a268f4d220429d800a": {
+      "source": "guidelines/PMC10087740-2023-hip-precautions-arthroplasty-fulltext.xml",
+      "locator": "section: Conclusion",
+      "firstSix": "The current evidence does not support",
+      "sha256": "e0d8cf841d7094c832d8d524fad28bbc1639dffb5c56376580d10e58273fee03",
+      "also": [
+        {
+          "source": "guidelines/PMC10087740-2023-hip-precautions-arthroplasty-fulltext.xml",
+          "locator": "section: Eligibility criteria",
+          "firstSix": "We included studies with patients undergoing",
+          "sha256": "5232e1e5da7d198add065a09ea682d784aab62331803247172ebf0564ff9fd76"
+        }
+      ]
+    },
+    "study/55s/sentence/7a55f0ab6743f1f9ee23@7a55f0ab6743f1f9ee233a203b19e1c7cc6592698ea2a29a3a2e1ecc372fe17d": {
+      "source": "guidelines/PMC10087740-2023-hip-precautions-arthroplasty-fulltext.xml",
+      "locator": "section: Conclusion",
+      "firstSix": "The current evidence does not support",
+      "sha256": "e0d8cf841d7094c832d8d524fad28bbc1639dffb5c56376580d10e58273fee03",
+      "also": [
+        {
+          "source": "guidelines/PMC10087740-2023-hip-precautions-arthroplasty-fulltext.xml",
+          "locator": "section: Eligibility criteria",
+          "firstSix": "We included studies with patients undergoing",
+          "sha256": "5232e1e5da7d198add065a09ea682d784aab62331803247172ebf0564ff9fd76"
+        }
+      ]
+    },
+    "study/55s/sentence/9744b081389781263568@9744b0813897812635689e98a81809275286f2e96731b2f4bf84cfb3736b3cdf": {
+      "source": "guidelines/PubMed-38451843-Cochrane-heart-failure-exercise-rehabilitation-2024.xml",
+      "locator": "section: AUTHORS' CONCLUSIONS",
+      "firstSix": "Compared to no exercise control whilst",
+      "sha256": "d4deae4c533ce1381b776cf4296c99a13c92664c5726efcd7235324f1205fb65"
+    },
+    "question/mcq-072b59baab204ab328efd569/option/2@4a0d11b2b375fcdafa68f55d41c0ce7d439cc88feedbe4eba233a04d94f23bf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 709",
+      "firstSix": "Pelvic floor muscle Kegel exercises are",
+      "sha256": "d48d414f484d0dd60df1146e93f7810a8090ad8fdeaa872216a91e207596616a",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "In persons with chronic stroke with",
+          "sha256": "bbad42a9f8a3b21438e336c5e542cd574fcff433ec14cdf436889236ed74912f"
+        }
+      ]
+    },
+    "question/mcq-ef77c3f440fa29a46ca59282/opening@30d826bbc5273c4aad3c32b594e224b252ca060caa3e6096493bc6ae4fb0aa27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Treatment involves proper positioning to avoid",
+      "sha256": "51c3cda46489d5bbd7ea3d4f34a0114976a3a6b4a5f1c553eb192e2fbc37d8a2"
+    },
+    "question/mcq-ef77c3f440fa29a46ca59282/option/1@4edbe6aba4986d5f3a64c2f11135eef2007723dc7f52e1005efbffe9319bfdea": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 78",
+      "firstSix": "Individuals should receive a gabapentinoid class",
+      "sha256": "0d9992c93d2daadb95e42dae16b1bbb4642cd4e5434e34a61ecdd876ef80c6db",
+      "also": [
+        {
+          "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+          "locator": "PDF p. 78",
+          "firstSix": "The diagnosis of central poststroke pain",
+          "sha256": "a8b263c05a2827d69b48f593173eea8e903da5f01b2da2a39c63c6d9bc8017ea"
+        }
+      ]
+    },
+    "study/55s/row/0032558729bac03fb404@49036c14a7638f256a91d87e59f8489719776a87f395d39c9d039b0f0a02902f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "The magnitude of improvement has ranged",
+      "sha256": "8e60f8b1dbe3b6ddbfbd62b430e828116ae32898b5cbb2627068339b065c5042"
+    },
+    "question/mcq-53b10a4c302b8b0a6d5b87a8/opening@56fde1b378ac5eae3ea62b6b23bc02676e404942c3de6c6467a155b30d4f88ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "Persons with heat intolerance such as",
+      "sha256": "79fe4feeedd65c3b4bf64efac01824e3641e35d107a3425bf957d9acc177a524",
+      "also": [
+        {
+          "source": "guidelines/AEA-Standards-Guidelines-2026-aquatic-fitness.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "PROGRAM TYPE RECOMMENDED WATER TEMPERATURE General",
+          "sha256": "42f0432a6d43269d2a4e6acb18abc8ef6babdec2180da73e593a16b65b28b824"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 826",
+          "firstSix": "A therapeutic pool provides a combination",
+          "sha256": "5b69c82a4e79d9b86f3f2e99366c8c9e748e91ffea741d1b1657cda856502310"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "90°F",
+          "to": "32.2 °C"
+        }
+      ]
+    },
+    "question/mcq-ef77c3f440fa29a46ca59282/option/1@73541e6c4a8fc105fbd88f08d69b10ab729dcad27f84d98370a0e8e05a175832": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Shoulder Pain Complex Regional Pain Syndrome",
+      "sha256": "0cf0a4ebd9612fcc0d40cb21283fab13579c87c025be2ae22f353939f4fa5958"
+    },
+    "question/mcq-ef77c3f440fa29a46ca59282/opening@99e32830774b77348e9fcbbc7c7c4f2005db497953bc12ad734d227dfa26c7d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Treatment involves proper positioning to avoid",
+      "sha256": "51c3cda46489d5bbd7ea3d4f34a0114976a3a6b4a5f1c553eb192e2fbc37d8a2"
+    },
+    "question/mcq-8daf3cd2dd4012fec67804e0/option/0@1d10fde172b8e52df4e8385c7f2d6e2f09340caeac9cd005128eaa6ded76bf16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "To achieve the optimal outcome the",
+      "sha256": "868227790c0ebc5972b7fbed8a54734e91dc2154de2e5f79eca0b03807c2124a"
+    },
+    "question/mcq-b482d85092c3b38f097a8559/option/2@655a5872cdba0b87912fa0b91210e495cd36ba785695176db4c50b64b8e7d254": {
+      "source": "Hazzard 8e",
+      "locator": "p. 755",
+      "firstSix": "Peripheral sensory disorders are often not",
+      "sha256": "930f5faa72cb0cc5231d8198cc67f10c2988250a671ce27453dce27e50551af6"
+    },
+    "question/mcq-53b10a4c302b8b0a6d5b87a8/opening@5857a6d0233b447a5a253d1f5244c385771cfb4d03ecd296599dd21e36f72e01": {
+      "source": "guidelines/PMC8780774-MS-relapse-diagnosis-treatment-fulltext.xml",
+      "locator": "section: 2.2. Pseudo-Relapses",
+      "firstSix": "Worsening of symptoms caused by an",
+      "sha256": "faaccf68e1f48f0d8a34d1224583aa4dd72bef2fec0db3acdb0657dab3f199ee"
+    },
+    "study/55s/sentence/47684a1574388a316613@47684a1574388a31661346b5c46c35890f0f1afddfc4cc979853d333756c7506": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "The upper extremity should not be",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842"
     }
   },
   "corrections": {
@@ -491245,8 +491441,8 @@
       "change": "17483e5b4aef1bda2d22a0434dbd1911dddc81cd6b9124d7a07ae9ef131970ad"
     },
     "question/mcq-072b59baab204ab328efd569": {
-      "issue": "explanation-contrast",
-      "change": "b860234cf4be1211c824acb2d98c6b20e12428fbb948b4e7bc7ddfa9f3fa906a"
+      "issue": "t4-2612/s55/mcq-072b59baab204ab328efd569",
+      "change": "c2919b4aa676908fdc8a38b526379204fdd8cafa5daf026ce5ed78a1ddddfe32"
     },
     "question/mcq-072e464ecf2e61d67f8d2df8": {
       "issue": "parked-unchecked-16.12.2026",
@@ -492037,8 +492233,8 @@
       "change": "3cc7d35c5761d1c8600a6fce64441c47cd1636fe8a396a46b02fb2203a2d1e7b"
     },
     "question/mcq-0dc69564ae915eadd12eaeda": {
-      "issue": "explanation-contrast",
-      "change": "9ccf46a964292f5bf5c734a3e7257c2a3ce07b26a3d3468a9e2e17770f939058"
+      "issue": "t4-2612/s55/mcq-0dc69564ae915eadd12eaeda",
+      "change": "0becacf8fa1f073dee5ff4329da7f85be74f133d659a36aa3dfd5e70843901e3"
     },
     "question/mcq-0dc93c8e3a807cd339dee2f1": {
       "change": "84d116b711bc5fec10c67090471e5ef6e31857d791ca21eb1e4a8917a11fc781",
@@ -493533,8 +493729,8 @@
       "change": "c3c9793a44fa3e5d87f7e9201ce4af3f8bbd996a0e96df072bd44ffe92dd073c"
     },
     "question/mcq-1c6a8632e81d4eaae66344e3": {
-      "issue": "explanation-contrast",
-      "change": "d3b4f5d95967d661e4c518361a5327c7933825813ffc9c820eeab38c3b3e8e4d"
+      "issue": "t4-2612/s55/mcq-1c6a8632e81d4eaae66344e3",
+      "change": "104600cf3f1aa57c730c2f5f9fcdc2c43d491a80be83e0e579a5b749725200fc"
     },
     "question/mcq-1c76049927365b2af4fa3ab4": {
       "issue": "parked-unchecked-16.12.2026",
@@ -494089,8 +494285,8 @@
       "change": "d5703389b42fea6c8d1134e64c8426b309fe0863734f56f82bc12a42e480088a"
     },
     "question/mcq-212751f175e67bf60c42f61b": {
-      "issue": "explanation-contrast",
-      "change": "fbccdd7a0e8252ffde3b9d4644d7cf8523c3768b94c34e9fb56677a209fb5dbe"
+      "issue": "t4-2612/s55/mcq-212751f175e67bf60c42f61b",
+      "change": "abec8950ec184ecc45ae68e0c2c11050ab157da8c9a638461f1a5acffb37b5db"
     },
     "question/mcq-212b643daa9c591d6cffc1f9": {
       "issue": "parked-unchecked-16.12.2026",
@@ -497461,8 +497657,8 @@
       "change": "c0651505a60350cc1805df4beb69817e0f2571c7badfa3cd44226d4548135a72"
     },
     "question/mcq-403fd909d8963b5766ac33df": {
-      "issue": "explanation-contrast",
-      "change": "e70bd188d913616c67c0e0aa3b820ef759762729fc11d0fa11f6b4c75be52ff7"
+      "issue": "t4-2612/s55/mcq-403fd909d8963b5766ac33df",
+      "change": "c94d0595f19ece28d94b6dcbed7dad94d9da616f05baf4f6eb3c5dbe22fd26c3"
     },
     "question/mcq-4046487b249c57bca45cd1f8": {
       "change": "88116dee5aa95bef51a58aa051a46e08f5ded084907a7220df8aa183bfd51ff4",
@@ -499609,8 +499805,8 @@
       "change": "2552bc50d6e7e51fad3bc4a86fe28a83af7c38958568ccbfc55d2d6a36ae8fad"
     },
     "question/mcq-53b10a4c302b8b0a6d5b87a8": {
-      "issue": "explanation-contrast",
-      "change": "bda70763eb30466d10ac1ae23d1f15eea33c77448e1d2d8a7fcd82981cd29a00"
+      "issue": "t4-2612/s55/mcq-53b10a4c302b8b0a6d5b87a8",
+      "change": "c8d0b774d27cecca15d4f25f17f88f00940c1d5e9a3772e38f753b999345cd67"
     },
     "question/mcq-53c520c618f7ab56060f49e9": {
       "issue": "explanation-contrast",
@@ -505877,8 +506073,8 @@
       "change": "ac34be641ea8f8de7948ddc6de61b5ba428763329ef2ab298b36dd6545c35de5"
     },
     "question/mcq-8daf3cd2dd4012fec67804e0": {
-      "issue": "explanation-contrast",
-      "change": "9c3480cb9a850a458b3597c212f06a382416f00d05d7cdbda20fdfc93259bcae"
+      "issue": "t4-2612/s55/mcq-8daf3cd2dd4012fec67804e0",
+      "change": "5b28fe0b8425593ba97bdbf1854a855228d33841eb3ca188926d0929979c5415"
     },
     "question/mcq-8db93b8ee5605e971bdcc9ce": {
       "issue": "lost-facts-2612/mcq-8db93b8ee5605e971bdcc9ce",
@@ -506605,8 +506801,8 @@
       "change": "f6982e9e719c816c26c2358cb03c67dea0523c8403436989333e458443e05587"
     },
     "question/mcq-94046bbc8c7e9ec313c279d7": {
-      "issue": "explanation-contrast",
-      "change": "1920dd615b0a82937a5f2edf9f5566a2dbcbeb4de3b1faf28c589c78e4d99c29"
+      "issue": "t4-2612/s55/mcq-94046bbc8c7e9ec313c279d7",
+      "change": "c28f8bd84d1742ac8f740e850f0279625414b81f698d5f2cfb15e58ba59c0c94"
     },
     "question/mcq-940e1a2218bb564522f838ea": {
       "issue": "lost-facts-2612/mcq-940e1a2218bb564522f838ea",
@@ -510025,8 +510221,8 @@
       "change": "c994744a322257bb72b949a6807bbfa054e026774c7a7cbe04e2d615c07657a1"
     },
     "question/mcq-b482d85092c3b38f097a8559": {
-      "issue": "explanation-contrast",
-      "change": "c483410f028b6bd5473be49e3b16ca6c40f8c2dd1fc59bbe4ae260af86556744"
+      "issue": "t4-2612/s55/mcq-b482d85092c3b38f097a8559",
+      "change": "d72725108923e48b0134542ea3f5974f28f1bd66bcfa2c4a4a2805fa87b4f56a"
     },
     "question/mcq-b483cc3cc1bc7c2cc97acf7c": {
       "issue": "explanation-contrast",
@@ -516321,8 +516517,8 @@
       "change": "701985b6bd9c05f4cc6156bb94e51b2dcef599eabffeaaeb8d894599a9a8a85f"
     },
     "question/mcq-ef77c3f440fa29a46ca59282": {
-      "issue": "explanation-contrast",
-      "change": "7f68afaadf0e86b2cbc29900434325804ccfc978ae7ab4c0841a489ed0b2db7b"
+      "issue": "t4-2612/s55/mcq-ef77c3f440fa29a46ca59282",
+      "change": "c39a5ecdb1a7f2e5a70ad95214318f989e4e4146ba455853fbcf233f4ee32d3f"
     },
     "question/mcq-ef7b060d2fd9671ef12f94fa": {
       "issue": "explanation-contrast",
@@ -524257,8 +524453,8 @@
       "change": "b5d72939363f187bdac257a98316418505b77dd4b809e1b0b0367fcfc3a465b1"
     },
     "study/55s": {
-      "issue": "summary-2612/s1/55s",
-      "change": "dfc7e95b3544e70aa9b67fc1e45eddfc0ed88e811ba57803990a24e76a0db09e"
+      "issue": "t4-2612/s55/55s",
+      "change": "1f70ec22ce01500e9311831d23a4df0d629de61a8c4856bd390699311139e057"
     },
     "study/56s": {
       "issue": "revision-2612/r10/56s",
