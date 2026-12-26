@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1033",
+      "date": "2026-12-26",
+      "changes": [
+        "The Key numbers list on Home in the last days before the exam opens at its start, the chapters you miss most first. A row shows its fact only, without a question count that belonged to the whole chapter."
+      ]
+    },
+    {
       "version": "v1032",
       "date": "2026-12-26",
       "changes": [
