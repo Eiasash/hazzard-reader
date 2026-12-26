@@ -78,7 +78,7 @@ Older adults have heightened CNS sensitivity to all opioids. **Reduce opioid dos
 
 NMBAs act more slowly and last longer in older adults. One exception is **cisatracurium**, an intermediate-acting benzylisoquinolinium cleared by organ-independent Hofmann elimination. Even minimal residual blockade weakens pharyngeal muscles. Silent aspiration and pneumonia can occur despite visible eye opening or limb movement.
 
-Favor organ-independent agents whenever possible. Before extubation, confirm full recovery with a peripheral nerve stimulator, by a measured twitch (TOF) ratio above 0.9 and not by the look or feel of the twitches<span class="study-source-link"> (European Society of Anaesthesiology, 2023)</span>. Avoid nondepolarizing NMBAs in neuromuscular diseases such as myasthenia gravis because of prolonged weakness.
+Favor organ-independent agents whenever possible. Before extubation, confirm full recovery with a peripheral nerve stimulator, by a measured train-of-four (TOF) ratio above 0.9 and not by the look or feel of the twitches<span class="study-source-link"> (European Society of Anaesthesiology, 2023)</span>. Avoid nondepolarizing NMBAs in neuromuscular diseases such as myasthenia gravis because of prolonged weakness.
 
 Pancuronium is a long-acting nondepolarizer excreted **30% to 70%** unchanged in urine. Avoid it in renal disease, and note it can transiently raise heart rate.
 
@@ -319,7 +319,7 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 | Blood pressure during surgery | Stay within 20% of the patient's baseline.<br>Mean arterial pressure at least 65 mmHg.<br>Even 10 minutes with a systolic below 100 mmHg goes with cardiac events. | <span class="study-source-link"><a href="?chapter=28#p388">p. 388</a></span> |
 | Opioids | At 80 years and older, cut the dose by 50%.<br>Fentanyl is 100 times as potent as morphine. | <span class="study-source-link"><a href="?chapter=28#p386">p. 386</a></span> |
 | Before a spinal or epidural | Apixaban at a high dose: stop at least 72 hours before. Low prophylactic dose: 36 hours.<br>Clopidogrel: stop 5 to 7 days before. | <span class="study-source-link">ASRA 2025</span> |
-| Muscle relaxants | Before extubation the twitch ratio is above 0.9 on quantitative monitoring.<br>In kidney disease use cisatracurium, not pancuronium. |  |
+| Muscle relaxants | Before extubation the train-of-four ratio is above 0.9 on quantitative monitoring.<br>In kidney disease use cisatracurium, not pancuronium. |  |
 | Nausea after surgery | Ondansetron 4 mg IV every 6 hours.<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours. If IV, monitor the ECG.<br>Avoid dexamethasone above 4 mg because of delirium risk. | <span class="study-source-link"><a href="?chapter=28#p391">p. 391</a></span> |
 | Pain drugs to watch | Gabapentin: lower the dose when the glomerular filtration rate is under 60 mL/min.<br>Anti-inflammatory drugs: the bleeding risk rises over age 75. | <span class="study-source-link"><a href="?chapter=28#p392">p. 392</a></span> |
 | Cognitive decline after surgery | Up to 30 days: delayed neurocognitive recovery.<br>Then up to 12 months: postoperative neurocognitive disorder. | <span class="study-source-link"><a href="?chapter=28#p389">p. 389</a></span> |

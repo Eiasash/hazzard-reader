@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1070",
+      "date": "2026-12-26",
+      "changes": [
+        "Rehabilitation has a new Summary in the order in which you meet the patient: who goes to rehabilitation and when to wait, which cane or walker, what to expect after a stroke. The Israeli rules the exam asks stand at the top.",
+        "63 lines have their age, dose, cut-off or name back: statins after 75, the fever that triples hydrocortisone, CURB-65, train-of-four.",
+        "16 study rows say again when they hold, for example the ceiling dose of alteplase (90 mg) and tenecteplase (25 mg).",
+        "20 page links that opened the wrong chapter now open the page they name.",
+        "Study pages give measurements in metric units. Haloperidol, oxycodone, iron and melatonin show which dose or cut-off goes with which situation.",
+        "Two tramadol and sertraline cases count as one decision in Today, so they no longer come close together."
+      ]
+    },
+    {
       "version": "v1069",
       "date": "2026-12-26",
       "changes": [

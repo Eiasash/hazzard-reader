@@ -424,7 +424,7 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 | Medical illness behind behavior | Undetected illness may contribute to up to 34% of behavioral hospital admissions. Exclude delirium first. | <span class="study-source-link"><a href="?chapter=66#p1027">p. 1027</a></span> |
 | Buspirone for generalized anxiety | It takes 2 to 4 weeks for its full effect. It is not a rescue drug. | <span class="study-source-link"><a href="?chapter=66#p1034">p. 1034</a></span> |
 | Insomnia disorder | Sleep complaints with distress at least 3 nights a week for at least 3 months. | <span class="study-source-link"><a href="?chapter=66#p1034">p. 1034</a></span> |
-| Apnea-hypopnea index cutoff | Book: more than 5 to 10 events an hour.<br>Now: more than 15, or more than 5 with symptoms. | <span class="study-source-link"><a href="?chapter=66#p1034">p. 1034</a>, <a href="?chapter=44#p645">Ch. 44, p. 645</a></span> |
+| Apnea-hypopnea index cutoff | Book: more than 5 to 10 events an hour.<br>Now: at least 15, or at least 5 with symptoms. | <span class="study-source-link"><a href="?chapter=66#p1034">p. 1034</a>, Harrison 22e, p. 2277</span> |
 | Periodic limb movements | The disorder: at least 15 an hour, with disturbed sleep or daytime function. | <span class="study-source-link"><a href="?chapter=44#p651">Ch. 44, p. 651</a></span> |
 | Evening light for early sleepers | Bright light from 7:00 PM to 9:00 PM for advanced sleep phase. | <span class="study-source-link"><a href="?chapter=66#p1035">p. 1035</a></span> |
 
