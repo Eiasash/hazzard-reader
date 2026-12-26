@@ -317,7 +317,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| At most 20 minutes | Limit each use of ice or cold packs to this time. | <span class="exam-chip">2025</span> |
+| At most 20 minutes | Limit each use of heat, ice or cold packs to this time. | <span class="exam-chip">2025</span> |
 | Up to 30 minutes | Morning stiffness in osteoarthritis (OA) typically clears within this time. More than an hour suggests inflammatory arthritis. | <span class="exam-chip">2024</span> |
 | Up to 2 months | Pain relief after a glucocorticoid injection into the joint typically lasts this long. | <span class="exam-chip">2024</span> |
 | eGFR <30 mL/min/1.73 m² | Estimated glomerular filtration rate (eGFR) in stages IV–V of chronic kidney disease (CKD). Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs). This includes oral and parenteral forms. | <span class="exam-chip">2024</span> |

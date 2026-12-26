@@ -412,7 +412,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | 2.5-fold | Prostate cancer risk with 1 first-degree relative (greatest if relative <65 y) (Harrison 22e) | 2020 |
 | About 10% | This share of prostate cancers is hereditary. The genes are BRCA1/2, HOXB13 or ATM. | <span class="exam-chip">2020</span> |
 | <5 years | Life expectancy where routine cancer screening is unlikely to benefit and may cause net harm | — |
-| G8 ≤14 / 17 | A score of 14 or less shows a risk profile and calls for full CGA. It takes 2–3 minutes. |
+| G8 ≤14 / 17 | A score of 14 or less shows a risk profile and calls for full CGA. The G8 itself takes 2–3 minutes. |
 | GFI ≥4 / 15 | A score of 4 or more shows a risk profile and calls for full CGA. |
 | VES-13 ≥3 / 10 | A score of 3 or more shows vulnerability and calls for full CGA. |
 | Abbreviated geriatric assessment (aCGA) | A depression score (GDS) of 2 or more calls for the full scale. Any impairment in daily activities calls for the full ADL and IADL lists. A cognitive score of 6 or less calls for the full MMSE. | — |
@@ -427,7 +427,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | Up to 50% | This share of patients gets delirium after an allogeneic stem cell transplantation. | — |
 | About 5 months | Asking about symptoms routinely and treating them can lengthen survival by this much, with no change in the cancer treatment. | — |
 | 50%–90% / 60%–70% | Cancer pain affects 50%–90% with advanced disease and about 60%–70% of those in active treatment. |
-| One in three | This share of patients in the HELP study died in severe pain. | — |
+| One in three | This share of the hospitalized older patients in the HELP study died in severe pain. | — |
 | 40%–90% / 19%–80% | Cancer fatigue affects 40%–90% during treatment and 19%–80% after it. |
 | Nearly 40% | This share of the caregivers of older adults with cancer has other illnesses. They often call their own health fair or poor. | — |
 
