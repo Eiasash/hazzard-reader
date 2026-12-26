@@ -523277,12 +523277,6 @@
       "firstSix": "Patients with LOL may be more",
       "sha256": "d1f88f819667eef3c14999e5be6fa7e081a949fbd89b65300011e8107ec81d59"
     },
-    "study/101s/sentence/7525093768be0a6f663d@7525093768be0a6f663d944eba379639b89a6d0daed331d0b23b0a67a8d59e06": {
-      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
-      "locator": "section: Rituximab",
-      "firstSix": "For patients with RMD receiving rituximab",
-      "sha256": "404e3882a7fd2b0bca439a6467844c03cb3694fc4be83fae82aaa6c55b645535"
-    },
     "study/101s/sentence/b35ea30b6c06f4fdfa7d@b35ea30b6c06f4fdfa7d1962e95cb719811a87585379429e7724c79d7b2b35c8": {
       "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
       "locator": "section: Rituximab",
@@ -523294,6 +523288,12 @@
       "locator": "p. 1621",
       "firstSix": "Intravenous pulse methylprednisolone in doses of",
       "sha256": "75b75eb4a66cbf237ac890bfefc4abd97de181676d87d10f265e90ec59983e06"
+    },
+    "study/101s/sentence/daf7f3c30f9cb99658d1@daf7f3c30f9cb99658d173c4ee6630228fb258c37221344c5fefec35fd57d688": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Rituximab",
+      "firstSix": "For patients with RMD receiving rituximab",
+      "sha256": "404e3882a7fd2b0bca439a6467844c03cb3694fc4be83fae82aaa6c55b645535"
     }
   },
   "corrections": {
