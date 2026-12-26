@@ -115828,71 +115828,11 @@
       "firstSix": "The current evidence base suggests that",
       "sha256": "3bc284872a64bcedffeb637140d2d975e9f00805d7f1233375665e7efccb8702"
     },
-    "study/88s/row/532e75c0945806af1e3e@455493c3b13e448a96dc14d5bb0197929b042c267909b6f818bd6599253698ad": {
-      "source": "Harrison 22e",
-      "locator": "p. 642",
-      "firstSix": "Risk factors for adenocarcinoma include chronic",
-      "sha256": "d50157d5f5f210f80327b28ce6a5368578469219735c597b8a0cc02287c44d64"
-    },
-    "study/88s/row/532e75c0945806af1e3e@713d0a9d0dd0295e34a199d4240c64fe1c7f79e255ae1bd0c026864d202e2100": {
-      "source": "Harrison 22e",
-      "locator": "p. 642",
-      "firstSix": "The most established high-risk factors for",
-      "sha256": "f425da3444f74795c50e56fc5850538384a37e0ff715e6b8c19a0e38187c7ea5"
-    },
-    "study/88s/row/6340d75b7a3df8085cb6@7f1f5e0c2294391a16e956dab92bfe1bded560c0c1b76ee0168e704120d0da46": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1391",
-      "firstSix": "Corticosteroids are a useful adjunct to",
-      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6"
-    },
-    "study/88s/row/6340d75b7a3df8085cb6@872a6ee761f8bab6ff667cfffddf37aa56955d3b80c51a58e2d913b4604d65f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1391",
-      "firstSix": "Palonosetron was more effective in controlling",
-      "sha256": "733ba6494f8f4d7ee4b3bb8cd480447e065f287e0044a8f8aa71f4abe971b986"
-    },
-    "study/88s/row/6340d75b7a3df8085cb6@d3d1a7d59680e59492c87bd514a98bfba8494e6fe3361dbfeff0a27f1c2cc639": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1391",
-      "firstSix": "One recent study evaluated the comparative",
-      "sha256": "09df80cfcc943c7464db2272dda9cb08acf377db1221a7b8f4aa40e5977dc6cd"
-    },
-    "study/88s/row/87088b2f2bd439f63c6a@87088b2f2bd439f63c6a5a804f277df8a19fdd6053dd13198acf288542278552": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Some SSRIs such as paroxetine have",
-      "sha256": "b62a08d99ce4ecb4f4fca2f225b38bb4ae79f16288e96bc9363f16f241ee0b4d"
-    },
-    "study/88s/row/8b877026d44e3f765f0c@8b877026d44e3f765f0c4f8b7122761c93cb8895c887536257a6e62beac042d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1389",
-      "firstSix": "Short-course EBRT is an alternative to",
-      "sha256": "e5d3d52cf4eab1e85efda56e99deece3f894034a7660bd486a15a2b4e05bcad7"
-    },
-    "study/88s/row/c9c2a15b7b028360a121@c9c2a15b7b028360a12179fc9a2da111b520743170167d4abc977dd91ab5e77f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The USPSTF and American Cancer Society",
-      "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
-    },
     "study/88s/sentence/03d8ac96e69166ae3a47@03d8ac96e69166ae3a47f9a8f5a0413ce17c091b7bc985378e24de9da1884298": {
       "firstSix": "In the geriatric population studies have",
       "locator": "PDF p. 4",
       "sha256": "896b4bcb1bf9be29d7ee726344421e035545262f7449671884a26dac5c5058b9",
       "source": "hams/Hams8e-ch41-Geriatric-Oncology.pdf"
-    },
-    "study/88s/sentence/1b561142b04bd0cbe0f5@d1cf4d9e87b0fef8633afe6e7bb8ec37cb564b98cbd8f2d8a5a370021f582fff": {
-      "source": "Harrison 22e",
-      "locator": "p. 509",
-      "firstSix": "These agents did not decrease nausea",
-      "sha256": "3756a60dce01bcfaa4f05140b523abad2101d03ee1c9113dec4ee22939a36585"
-    },
-    "study/88s/sentence/2213123dcad61a811df2@2213123dcad61a811df274a3e2c88dad3db36b1d3931ffcef50bed55bc944905": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "More commonly nonpharmacologic interventions are used",
-      "sha256": "5f398361500e5f363da5a2a47134ae2916672cc724211f9a2b4a21172a49aa51"
     },
     "study/88s/sentence/50d6aec8361ae0f4f505@50d6aec8361ae0f4f505efe9a3a158c427ff7bc7c2fc811434179b4203579690": {
       "source": "Hazzard 8e",
@@ -115900,23 +115840,11 @@
       "firstSix": "For women who have a life",
       "sha256": "4cc4bccdb25c4d1698b68261c8573c55a37388ce5e2555114faea1093e720402"
     },
-    "study/88s/sentence/5424d7b415e6408b1463@5424d7b415e6408b14634340e77fc704437643b52a7b19bb1150287ccbd62c53": {
-      "source": "guidelines/PMC8485211-Li-2021-GAIN-JAMAOncol-fulltext.html",
-      "locator": "section: Secondary Outcomes",
-      "firstSix": "Among those who did not have",
-      "sha256": "eca8d09cb0c420ab4a4946d7766660619f60006474f4db57485dc6f779074fe6"
-    },
     "study/88s/sentence/756f15c1d69e03c31251@756f15c1d69e03c3125165bb6c9abdf17cb2ac13c9d19fa7b92e8b6f732e7ec8": {
       "source": "guidelines/PMC12082589-ASCO-cancer-fatigue-2024-fulltext.xml",
       "locator": "section: Abstract",
       "firstSix": "Clinicians should not recommend L-carnitine antidepressants",
       "sha256": "dd6dd1cff541c064bd9161d8a1f2d1820d0a6a7ebfa87d6d7f0b0c932ad2f04b"
-    },
-    "study/88s/sentence/765e3256ae06286e7af1@765e3256ae06286e7af19023d2108ccf20f0b467aa72fd7cb8c4e563ad0407a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "These studies demonstrate that CGA-guided interventions",
-      "sha256": "828d73323332da2f6d3ed8466540986a253de57918390eca8054d6dda0760986"
     },
     "study/88s/sentence/8468240f5ecef4ddb700@8468240f5ecef4ddb700acbb538dbda150d3f4bde7a36c07e3a24bf2a5d7c4c5": {
       "source": "Hazzard 8e",
@@ -115930,35 +115858,11 @@
       "firstSix": "First-line antiemetics for nausea and vomiting",
       "sha256": "fbd218bf7bbf433bdd74d9cb7f4f33e7cc8d8d2c0c43e21142fc443fe65bfbd9"
     },
-    "study/88s/sentence/9af011b7f92d70692592@9af011b7f92d70692592c0d3b662340a754188b100a53c980f5a608152b953ef": {
-      "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt",
-      "locator": "section: RECOMMENDATIONS",
-      "firstSix": "Based on recently published RCTs demonstrating",
-      "sha256": "7a914f97bfe2fecd1faccf857c63e3d1e99c3d0870206841d541c074cdf5531b"
-    },
-    "study/88s/sentence/9be593d9b88556de0143@9be593d9b88556de0143083d8f9e03754438e9b4ffd734f0a1be7bbea510f61f": {
-      "source": "guidelines/PMC8485211-Li-2021-GAIN-JAMAOncol-fulltext.html",
-      "locator": "section: Findings",
-      "firstSix": "In this randomized clinical trial that",
-      "sha256": "5385a45ac04ce57fabfe6e495fc887a25ca40e285ef133269df391b0d24d57fa"
-    },
-    "study/88s/sentence/aa8970b1ad4af35ed0f7@aa8970b1ad4af35ed0f7c423df409f5054837cdf49007f6d1c4ce95ac5b6b400": {
-      "source": "guidelines/PMC8485211-Li-2021-GAIN-JAMAOncol-fulltext.html",
-      "locator": "section: Design, Setting, and Participants",
-      "firstSix": "Patients were 65 years and older",
-      "sha256": "9a5043aca97f6504085402c5839409d66fa9d994fbf682a59af8661746b43689"
-    },
     "study/88s/sentence/c419b2beb693dbd9905e@c419b2beb693dbd9905ef235b34478fa99f9c9834c5eb62c0633431e55c334bf": {
       "source": "Hazzard 8e",
       "locator": "p. 1392",
       "firstSix": "The only reported discomfort due to",
       "sha256": "ebe9104bc1b16bac62793ec8803ad346f52b361887c6c62f6515a39fa88a7966"
-    },
-    "study/88s/sentence/c7588973f6068a402aef@c7588973f6068a402aef3db3b3db221949bd2eadc3211211752b89d330580db7": {
-      "source": "guidelines/PubMed-38748941-Sanders-2024-ASCO-palliative-care-cancer-guideline-update-abstract.txt",
-      "locator": "section: RECOMMENDATIONS",
-      "firstSix": "Oncology clinicians should refer patients with",
-      "sha256": "78a82616db083a4770d2ab92e00fb738a9a0da12b8b22ded2bae5d9fcb84af2a"
     },
     "study/88s/sentence/cc123d3c88d134751df2@cc123d3c88d134751df27c5bb7a4317c32282e342beba577e2f1bd3c6c7b8394": {
       "source": "guidelines/PubMed-34051293-Hunter-2021-mirtazapine-cancer-anorexia-RCT-abstract.txt",
@@ -115971,18 +115875,6 @@
       "locator": "p. 509",
       "firstSix": "In the largest randomized controlled trial",
       "sha256": "99a085d19c15703f9ffc25b4fe324234195e1201cf2add542f6c497c05fac676"
-    },
-    "study/88s/sentence/d57579e8dec26b6918be@d57579e8dec26b6918be04ab95b4f8c881eaf507961c2572096f427ad9d42266": {
-      "source": "guidelines/PubMed-31268539-Jayadevappa-2019-ADT-dementia-abstract.txt",
-      "locator": "section: CONCLUSIONS AND RELEVANCE",
-      "firstSix": "Among elderly patients with prostate cancer",
-      "sha256": "e4c70260d7ab6f8170c7c402da5f5d1923aee39e4a509cfdeecb1aa9d12cc411"
-    },
-    "study/88s/sentence/dfa1423099355e6973f2@dfa1423099355e6973f2390324da5c9076ea2c11de720c21463d94df2b011b35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 160",
-      "firstSix": "If the life expectancy approximates the",
-      "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
     },
     "study/89s/row/b600fc2e8ea88ba08d5b@b600fc2e8ea88ba08d5b9b98c24a900bb8dbd013f2ee78b045122652e5d7cd31": {
       "source": "Hazzard 8e",
@@ -139092,96 +138984,6 @@
       "locator": "p. 1392",
       "firstSix": "The only reported discomfort due to",
       "sha256": "ebe9104bc1b16bac62793ec8803ad346f52b361887c6c62f6515a39fa88a7966"
-    },
-    "study/88s/sentence/fddc8f2c26d1d4d8342d@fddc8f2c26d1d4d8342d8f67b3cba2ebfb7ddabd44871e8ee901e6b11e92abdf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1389",
-      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
-      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
-    },
-    "study/88s/sentence/da217b60dbabb8923fcb@da217b60dbabb8923fcb0a0b3ffdbc8740867faf434a9a333a166b25cd093fa1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1389",
-      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
-      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
-    },
-    "study/88s/diagram/3c98082e432cb363bf72@3c98082e432cb363bf72b7886e65fb69637fbcbce2c031da5f9f0bd026def4a6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1389",
-      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
-      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
-    },
-    "study/88s/diagram/31d74b692671b8d081e5@31d74b692671b8d081e56adfd3737593e6b108c4e5ae12644180c53b9c2ba66c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1387",
-      "firstSix": "However in the geriatric oncology population",
-      "sha256": "2922eccaba44868795bfa7d0437af3567aab3a4437b6aca76a745f67a69e86d1"
-    },
-    "study/88s/diagram/9906633c9e5d8dbd81bb@9906633c9e5d8dbd81bb7631f2e9dffedb3c519591e6e9fecf29c9583aee366f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "These studies demonstrate that CGA-guided interventions",
-      "sha256": "828d73323332da2f6d3ed8466540986a253de57918390eca8054d6dda0760986"
-    },
-    "study/88s/diagram/5e538f15cbcbb50f8ef1@5e538f15cbcbb50f8ef1351b52f9d931b0fe5b23ef3eca7a990545178aeea281": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "A CGA comprises several domains including",
-      "sha256": "60ed4a0a1fe61da393359d9f0fc9a22676d9cd7e4fb4aad506bcd8ebaeda5b67"
-    },
-    "study/88s/diagram/5fe83364d1f355098b97@5fe83364d1f355098b9777c252b253583eead4aa04f598fa6f692d4b11c03085": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1391",
-      "firstSix": "Palliative and Supportive Care Palliative care",
-      "sha256": "ac0cb1da52e3013a5dcb1d5aa9959868639a8c1af87af29c300105687d1c9079"
-    },
-    "study/88s/diagram/b1a028bcee580ea2bad5@929bb71d6c24e0d64d03cb9f3b3ff1ee3926e4572241e70c5a50573c3efeb9fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "Anxiety and depression Recent studies indicate",
-      "sha256": "3ae8a8e5b858e1e3f0da55a7e588ec01c12daa758bb1d139bf8d605e0d7893fd"
-    },
-    "study/88s/diagram/b1a028bcee580ea2bad5@27a6710b4ca89d3b226984967f7ef027c2b441de90e7943d602d8260489f39a6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "We recommend checking thyroid-stimulating hormone TSH",
-      "sha256": "0850a1f21c8a0876706b368955994203b996549fea0f305145ccad68175a83cf"
-    },
-    "study/88s/diagram/2217917cb11827d70ac3@2217917cb11827d70ac3dbeeb16eaf42655d595adff55e46d55407f94d40fe51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "However for patients with cancer mirtazapine",
-      "sha256": "91e69e5690c6e7661158e59acf7e2b2312fa1a2c5827a287dcf86e64075c416e"
-    },
-    "study/88s/diagram/75ec00868db6975167a1@cf7ffa5f82deab76f69fd0c27c6ca64e115fae56f3a1e360bb0d26cebca14b46": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "For depression treatment selective serotonin reuptake",
-      "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
-    },
-    "study/88s/diagram/75ec00868db6975167a1@f96800e1ce50b8917f14709c3fc6af3517c19a9499bbd09ea1cfb2bae05c62b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "However for patients with cancer mirtazapine",
-      "sha256": "91e69e5690c6e7661158e59acf7e2b2312fa1a2c5827a287dcf86e64075c416e"
-    },
-    "study/88s/diagram/8ecc4a38ead289e00912@01e89d44b33b13569509a232f47dbb89700b3ae7b570279b4f1b8931915cd977": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "For depression treatment selective serotonin reuptake",
-      "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
-    },
-    "study/88s/diagram/8ecc4a38ead289e00912@49a989e542f7229684e737521871907b0dd68b0aec52789bace87f18415f12d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "For depression treatment selective serotonin reuptake",
-      "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
-    },
-    "study/88s/sentence/7efd4b783f83d652d18c@7efd4b783f83d652d18cc9fae26ee7ec3829aa5306fad2b5f7d89148706eb2d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "These include oral corticosteroids progestational agents",
-      "sha256": "5ca03b7828c3153bd85378eb274d21202a9f0aa301ca311c53093a2350c12ab3"
     },
     "study/88s/sentence/aba89c184d97e7e92236@aba89c184d97e7e92236b33b19dfbb443a712ec22b50ca8509da70f6126e23f6": {
       "source": "hams/Hams8e-ch41-Geriatric-Oncology.pdf",
@@ -170190,12 +169992,6 @@
       "firstSix": "Risk of progression of Barretts esophagus",
       "sha256": "0b16756eaf1d791823c4117c993abeca0ca8de7a84acb432fba1ae4412fbf3ca"
     },
-    "study/88s/row/672967e4420a507ee425@b4b7cccf39820d3d0a814a049ecb99072be79b4efc1422f920a5726ff3be3fa8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1409",
-      "firstSix": "Approximately 10 of all prostate cancer",
-      "sha256": "52d85b659e29b5c39d1f13b5197431c4ff56b1f5b89699a08788820a3876a88f"
-    },
     "study/88s/row/6d4fb3f20ce24c1b276a@63d4db1df7380ad360346dcaea5b8f731cc38e092fee4edc7262525f6e7736c5": {
       "source": "Hazzard 8e",
       "locator": "p. 1388",
@@ -170213,12 +170009,6 @@
       "locator": "p. 1416",
       "firstSix": "The duration of response to first-line",
       "sha256": "f1e4379d57125e39f3f8430a50bd26467ffd287319f707fc5658f4187a0ab549"
-    },
-    "study/88s/row/60370a31864c8c173ca0@d6f99d7daf0a5c836a3976e4e3dc58ba9ac022a5f120c3ab06044b3f55f98a81": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "For depression treatment selective serotonin reuptake",
-      "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
     },
     "study/88s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
@@ -170256,23 +170046,11 @@
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/88s/row/a15c3d1d713d3852e69c@e59d3e9e6ed186a894078d4f42df48687cfd4b52eb717b4fd3707c1ed3720cbc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1391",
-      "firstSix": "In fact routine symptom assessment and",
-      "sha256": "a9a13d994c539502319b1b21694ce3407427c3de7c76f91a290429c2eaefe1e4"
-    },
     "study/88s/sentence/bda2a280750c58912866@bda2a280750c589128663520364a7620c1449337bdff9d2b62dd50df467c1a8b": {
       "source": "subspecialty/2022_paper.pdf",
       "locator": "PDF p. 4",
       "firstSix": "בדיקת סקר לשד לאישה בת72 ברקע",
       "sha256": "e94e1c024c90d0cff7d91ef101c41947a49127a633df85dca5eb25d545db6a17"
-    },
-    "study/88s/row/60370a31864c8c173ca0@3d9f84c4be4f628e298b92b645649478ae71c5242214e1b2e38d24ec715f60f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Some SSRIs such as paroxetine have",
-      "sha256": "b62a08d99ce4ecb4f4fca2f225b38bb4ae79f16288e96bc9363f16f241ee0b4d"
     },
     "study/88s/row/d0db1a2797f0b11a4c4c@364a88e242ba2002a80f39c7e0934d101499e163907a29609ef8d44c4eb36010": {
       "source": "subspecialty/2021_paper.pdf",
@@ -170285,12 +170063,6 @@
       "locator": "PDF p. 28",
       "firstSix": "הטיפול יכול להעלות סיכון לדמנציה ג",
       "sha256": "73ff8c79772f13950c8f740a2425e17ba5f76704de356ad35c14e811b7b31ef0"
-    },
-    "study/88s/row/629e4392f2790edbfd1a@87c2ec90f1c0dffbdb7b68c133e5a687e369c1cea56018703e5bceeac024f070": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1390",
-      "firstSix": "Bone-directed therapy should be given to",
-      "sha256": "54f5625f473dff0b77819b7fc6b918e428a8ceedf0aa102fdb8ee751219dddfc"
     },
     "study/88s/sentence/f59be65d3ccedd505ed5@f59be65d3ccedd505ed5a32927ad30cf355c87ab99e7dcf32a74e540f6fb3a9d": {
       "source": "Hazzard 8e",
@@ -170339,12 +170111,6 @@
       "locator": "p. 1392",
       "firstSix": "More commonly nonpharmacologic interventions are used",
       "sha256": "5f398361500e5f363da5a2a47134ae2916672cc724211f9a2b4a21172a49aa51"
-    },
-    "study/88s/row/672967e4420a507ee425@789bc8655b117928a063bbe067c766c4f03a348dcff89e74e124c452a3cceab1": {
-      "source": "Harrison 22e",
-      "locator": "p. 695",
-      "firstSix": "E EPIDEMIOLOGY Epidemiologic studies show that",
-      "sha256": "b43dea826532ef5dcde079b19cb6f6d7563684e680fd95fe611e1f1e851e3d3b"
     },
     "study/88s/row/a6315710d7cc92321842@e4b0ea8e35480fd42334b43b055dd586a52e16b2f77186204917312e152840ef": {
       "source": "Hazzard 8e",
@@ -170436,12 +170202,6 @@
       "firstSix": "הבדיקה תבוצע בגברים ונשים בגיל 60",
       "sha256": "82362ea9f6a2c7bf53e78820d30d5b6745948d56aecc32b71885adf5a333f2d4"
     },
-    "study/88s/row/60370a31864c8c173ca0@8a1a74e8607370e6abf29aee10b5324eed094e3158ddc21583e95c5298009625": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "However for patients with cancer mirtazapine",
-      "sha256": "91e69e5690c6e7661158e59acf7e2b2312fa1a2c5827a287dcf86e64075c416e"
-    },
     "study/88s/row/1d9c72ec71cffa36f450@580d0899ff564ef4ec36c93a65f78c2de71b9cd978cb01aa23fd65720fcb4535": {
       "source": "guidelines/PubMed-34398289-MASCC-2021-antiemetics-advanced-cancer-abstract.txt",
       "locator": "section: CONCLUSION",
@@ -170453,12 +170213,6 @@
       "locator": "p. 509",
       "firstSix": "Treatment A variety of drugs have",
       "sha256": "0f0b3c0a91d115a90350158b168c7b94a2b3fe4cd0e409bf882ee64040a34e43"
-    },
-    "study/88s/row/629e4392f2790edbfd1a@221517b1f278c0d22b804026bffd7ab7f0243252e9d054e4066d56671fb9113e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1390",
-      "firstSix": "Bone-directed therapy should be given to",
-      "sha256": "54f5625f473dff0b77819b7fc6b918e428a8ceedf0aa102fdb8ee751219dddfc"
     },
     "study/88s/row/1ff63ed0e777593da6d2@ef37a9caeb0ba8f4647f3b4de062bc1fcd5d0962ec015af79c1e68bfef965d10": {
       "source": "Harrison 22e",
@@ -170501,18 +170255,6 @@
       "locator": "section: CONCLUSION",
       "firstSix": "First-line antiemetics for nausea and vomiting",
       "sha256": "fbd218bf7bbf433bdd74d9cb7f4f33e7cc8d8d2c0c43e21142fc443fe65bfbd9"
-    },
-    "study/88s/sentence/0ec6f3143890942fe0b2@0ec6f3143890942fe0b20054b8ff8d78e816977aebb64df76455e6a741e18054": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "In the 620 patients randomized a",
-      "sha256": "dbf400430fabb53c15dcfa90deeb7c0ec6c15196ad328205de3d59e99da055a7"
-    },
-    "study/88s/sentence/cba2299b8676f9725f33@cba2299b8676f9725f338062b6602f9e6a8380b0a83818733d0608176738dab7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1385",
-      "firstSix": "It is easy to attribute such",
-      "sha256": "dfb10221aeb6f1c205b184f97f99f31d38e8643918c382b87a59ec3f8e1d38ab"
     },
     "study/88s/row/df21ecb3d65d7adbfd7d@d785b9805d77e6778adc24ae90b54ec7d92dea86747347b6229397e4e39d94e5": {
       "source": "Hazzard 8e",
@@ -376372,12 +376114,6 @@
       "firstSix": "Indeed in observational studies peripheral α-blockers",
       "sha256": "2d0e4cbc73b985deede0e7e42315c28c2b31efe19763a7ec5c1f3f74a7e92f39"
     },
-    "study/88s/sentence/f02b00f5454b53482e32@f02b00f5454b53482e32156c07b13505275a9aec20b248a812193e42ee27a1d6": {
-      "source": "Harrison 22e",
-      "locator": "p. 554",
-      "firstSix": "Radiation of the head and neck",
-      "sha256": "e97a63e8d8b29b1c426d6bb3435195cceca4e3e3665b8b70bf4268bdac0326fb"
-    },
     "study/91s/sentence/f410d8976d5fb7dfdbc4@f410d8976d5fb7dfdbc4c77b6ebcc84959c4e3e978521e149cae253490dbb1e7": {
       "source": "Harrison 22e",
       "locator": "p. 558",
@@ -376540,12 +376276,6 @@
       "firstSix": "The most frequent presentation is pneumonitis",
       "sha256": "47682244a8c505bd7f8449a9481cdc78a7954059fcac4e5e64b51a99d0119a0c"
     },
-    "study/88s/sentence/77c37b68c5f753a6ed1e@77c37b68c5f753a6ed1edc806c9d02f89311557904d6e5195c02c0c98551141b": {
-      "source": "Harrison 22e",
-      "locator": "p. 754",
-      "firstSix": "PULMONARY DYSFUNCTION Radiation-induced lung injury presents",
-      "sha256": "5e0aaf1dfd8f23920d8f9a5ca71d7c583017bbffa2ce52453f27b2e6f2b71acd"
-    },
     "study/44s/sentence/8a0d5d8ffb2b16979610@8a0d5d8ffb2b169796108690c1b612d265ceee71e90deafa3dc92ca1fd9a8dc9": {
       "source": "Harrison 22e",
       "locator": "p. 2281",
@@ -376636,12 +376366,6 @@
       "firstSix": "The cause of this clinical picture",
       "sha256": "b73d6b0845bb03a9f574d71c31ca387830db5d04e37190db0a5149de589ca4ff"
     },
-    "study/88s/sentence/1094e02ce5eee02d4354@1094e02ce5eee02d4354ded269c911c4146d35234cf31de971409ad9756de94a": {
-      "source": "Harrison 22e",
-      "locator": "p. 558",
-      "firstSix": "Only PSO PS1 and PS2 patients",
-      "sha256": "467aade53fe20ce9ff3e0486ef8cd7f380dd1a67bfa83412f267d3114a724f9c"
-    },
     "study/107s/sentence/06200e7ef9f74a117293@06200e7ef9f74a11729371f7c2ef98cbe0b18ca2be8ae5600598aa5c492f9501": {
       "source": "Harrison 22e",
       "locator": "p. 1507",
@@ -376701,12 +376425,6 @@
       "locator": "p. 951",
       "firstSix": "The precision of INR determination varies",
       "sha256": "afaccda58eea2a0d276604c18074f6d8f961926d19cf81d27fd17a5e622ce351"
-    },
-    "study/88s/sentence/f87df34215bbfa4b083d@f87df34215bbfa4b083d0baf020a22eca1e853e92b0569421fe2a53ad692d30d": {
-      "source": "Harrison 22e",
-      "locator": "p. 564",
-      "firstSix": "564 i Z AZopoyewsy pue AZojosuC",
-      "sha256": "1374dd6514a3d60dddb3603a432f7a3aec0e06f2c2d1ca1aae8a1e756a1c75ad"
     },
     "study/96s/sentence/b71dd621ad66d3dbf554@b71dd621ad66d3dbf5546cf0139d6c2cf90fd8d8830186ee43ee60268d0f544c": {
       "source": "Harrison 22e",
@@ -376839,12 +376557,6 @@
       "locator": "p. 2053",
       "firstSix": "Exercise testing with TTE can be",
       "sha256": "dbe91f5899104da79ff4732424e0e4606f3498b7ea085824874ee518f3886411"
-    },
-    "study/88s/sentence/e1fa792b9e2fd5922742@e1fa792b9e2fd592274251293ab8f2d53582dd80ed0b524b02ea0575a25579d2": {
-      "source": "Harrison 22e",
-      "locator": "p. 559",
-      "firstSix": "Unique toxicities include cytokine release syndrome",
-      "sha256": "228eff334e113f823851f841ff99f677637e52ecccbdc5620e386019230fa0a6"
     },
     "study/85s/sentence/ea4133d7fd117a114a7d@ea4133d7fd117a114a7df52a27f358955c9cb484d34c00768ead55477df29a5f": {
       "source": "Harrison 22e",
@@ -377307,12 +377019,6 @@
       "locator": "p. 754",
       "firstSix": "Patients who develop ICI-mediated myo carditis",
       "sha256": "bd042933611fb6d3ddeed48e1bd738417df3eed316d22f3bb6bd36824d988e01"
-    },
-    "study/88s/sentence/e23016458a5ea899e0fb@e23016458a5ea899e0fb580114599d17453cb139819bbcca961c3f6e78ff37d7": {
-      "source": "Harrison 22e",
-      "locator": "p. 756",
-      "firstSix": "Chronic late radiation injury occurs 9",
-      "sha256": "aae878e3f552d349c1e8d7e7db99c7272d5418721cc7b89618f7603ee3997a0a"
     },
     "study/88s/sentence/3401888f3a662c630bfa@3401888f3a662c630bfac3afcad7389011ccfc0114cd2b2de2b741c8bbd4939c": {
       "source": "Harrison 22e",
@@ -451843,6 +451549,2474 @@
       "locator": "p. 1180",
       "firstSix": "ARNi therapy increases the risk of",
       "sha256": "b2b0ff4f199d2c019f8cf35b85332192daa9569193ac3a234482287928caaa7b"
+    },
+    "study/88s/row/ab6fae41809472be57d3@71f0e6259dc405a181c0d24fe6671a69277d3262f35a83bb97f1d6f490b7c94e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Thus while thyroid cancer overall appears",
+      "sha256": "a038ca215c9c5ef1a330b90af29e9dbc8c2c36f766073a2b4f56e316c45d5f86"
+    },
+    "study/88s/sentence/bea9385cd1936eb8e1a0@bea9385cd1936eb8e1a0ca971f2fc5a90bf23aa011cc527b8450a79211c44727": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "AADLs refer to the ability to",
+      "sha256": "ccc0d67282acc08b38e1cb7f4ba145076254a0ad24ef9054a2c2e60bd589981d"
+    },
+    "study/88s/sentence/b21d1b7b12a3b066ac35@b21d1b7b12a3b066ac353a2940b191723ad0c1ce2eb07cf1d77c2e73e5bcb72b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Among the findings to date are",
+      "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 828",
+          "firstSix": "Next a prolonged symptomatic interval with",
+          "sha256": "45b9731fd1e2fdad62a670762544207a4788f1fbb5375c5210477141bb1afcf5"
+        }
+      ]
+    },
+    "study/88s/sentence/4a207ef07d132947a961@4a207ef07d132947a9613a7d2e247f2e3ef636c92ce4c90699e8b009f8b30587": {
+      "source": "Harrison 22e",
+      "locator": "p. 701",
+      "firstSix": "Agents that lower testosterone are associated",
+      "sha256": "1fa3bc8d4d3248be2f9eca9256b6ec2fa81fe8128b79ab2e5b9763a1196e2cbe"
+    },
+    "study/88s/sentence/1f49a4cd3494ba6f8d6f@1f49a4cd3494ba6f8d6f5238e4fd321db45b79d260013ceb3d50e7835931981a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
+    },
+    "study/88s/sentence/766fbb618851b68ebb71@766fbb618851b68ebb7118af5f488f087626d326d62a7895933d001bdabdcfbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Although the reasons are unclear acute",
+      "sha256": "efadd9e44049b222bc4c1e3e9c9c14263c21d42b11e6dcfa2c32a51f6fb7cec8"
+    },
+    "study/88s/sentence/fd0ff1288ffe0efa349a@fd0ff1288ffe0efa349a255b559565e3a5ef03db6640d8654933c5f8a46f65d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Bone-directed therapy should be given to",
+      "sha256": "54f5625f473dff0b77819b7fc6b918e428a8ceedf0aa102fdb8ee751219dddfc"
+    },
+    "study/88s/sentence/4b8e2f050a0ec01df692@4b8e2f050a0ec01df6925f0350623783c80e4b0643f136ee923c409c49b610dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1382",
+      "firstSix": "Patients and their caregivers should continually",
+      "sha256": "1634a132101e7130a962873efc5ae46e4bb2a73288f55fee50e906f641b57cd0"
+    },
+    "study/88s/sentence/cbd87b827fa5d3ade133@cbd87b827fa5d3ade1330eb5502c1a0571863585b1f059df79c78e51893829f3": {
+      "source": "guidelines/FDA-label-methotrexate-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Concomitant administration of some NSAIDs with",
+      "sha256": "84b8788320853e9c872f06d49980dbdc91cfd2135f3320192061c6b4cb639d8e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 564",
+          "firstSix": "Methotrexate is cleared by the kidney",
+          "sha256": "787792f15ee5478cdf568c45d474a1783ef1506d42733e313fb242f241e31137"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 564",
+          "firstSix": "However with decreased creatinine clearance doses",
+          "sha256": "2c7668795fade8c030ed669a6c6020bc774594bece3fe7d1f860fd75f5c0d855"
+        }
+      ]
+    },
+    "study/88s/sentence/c08c1335182294b6fc8e@c08c1335182294b6fc8e324bccddace212df8c8246a2f22dcb5bc4a43cde9af8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
+    },
+    "study/88s/sentence/87fa102b6b4139aa700f@87fa102b6b4139aa700f30728b3035aa697155d0c0fa07aafaeccbb08942bfa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Antiemetic drugs have improved substantially and",
+      "sha256": "4b359f59d49063d378e78761f8f227c987b5714f0aea11ad855e6e4001c31507",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-ondansetron-hydrochloride-IV-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "1 INDICATIONS AND USAGE Ondansetron Injection",
+          "sha256": "680c44a7b5266d2d9c123d0fd735be021a81c8093000cccf9e8665750f5ed438"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 575",
+          "firstSix": "Emesis from moderately emetic chemotherapy regimens",
+          "sha256": "6f4ce7fad6d8925d5b611e43441ccfc8ae5534775b6972877b8f62ae313617a3"
+        }
+      ]
+    },
+    "study/88s/sentence/6f9a197da41ac7376d69@6f9a197da41ac7376d69cfaa812a84804de1eb945d13412169622aff63ac7011": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Older adults frequently underreport their symptoms",
+      "sha256": "0a72baea22dd8f942005b3abbf999bc0d27b6342f9a0644e4e1e2278d94245e8"
+    },
+    "study/88s/sentence/500231e4ba37b74e5be5@500231e4ba37b74e5be57e303fdf1b4d1e1fb73ad366f1d08d41b437162a72a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "On the other hand because of",
+      "sha256": "5a213b96e3e3195e916394d32d50b14510da4f6773a6455de901c4ef0d73c058"
+    },
+    "study/88s/row/c04365d735c1f1f865e2@41552bc6c52b7e7f1154aa50a61771b53b5e238b8d9e91df198a03a7d8bf532a": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Atrial fibrillation heart failure low Dosage",
+      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "Some SSRIs such as paroxetine have",
+          "sha256": "b62a08d99ce4ecb4f4fca2f225b38bb4ae79f16288e96bc9363f16f241ee0b4d"
+        }
+      ]
+    },
+    "study/88s/sentence/c4184617a32a7be0c8cc@c4184617a32a7be0c8cc55984766b312ab0fd73c3b63def19434514aa366f229": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Side effects from hormonal therapies include",
+      "sha256": "9bfe6eb83fb6fd66991b0dc01930379857c5c7c1a2b0792b86e504429ec8aa09",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1390",
+          "firstSix": "Side effects of impotence breast tenderness",
+          "sha256": "433055481955b96fbcfdbd019d258fa0ba7959712e5e8c67cdc6eef924f9e22e"
+        }
+      ]
+    },
+    "study/88s/sentence/f6a31f36b926370af015@f6a31f36b926370af0155e935c47eec34667a80bcc98c570dd26081f56050604": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1388",
+          "firstSix": "These studies demonstrate that CGA-guided interventions",
+          "sha256": "828d73323332da2f6d3ed8466540986a253de57918390eca8054d6dda0760986"
+        }
+      ]
+    },
+    "study/88s/sentence/8d664bb85d8c447decb0@8d664bb85d8c447decb0245fe4e926f811041286d00f066ea10b1a2ca2b3c4fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 554",
+      "firstSix": "Organs with less need for cell",
+      "sha256": "42c12f31f920a27366974d422abc2a323e510e952de3329b14dd4fed88460432",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 554",
+          "firstSix": "Bone is among the most radio-resistant",
+          "sha256": "e626fdfc3ca7502a61f2a4f7730880244f135aa72f73740d661c17cb927bbc18"
+        }
+      ]
+    },
+    "study/88s/row/17c1d3d9be3d4352d21a@fbb84c81fc6903684470130bcf362cbc08957617509708ee0b60eabfea0b5058": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Such biological differences may be manifested",
+      "sha256": "1957ebdc90a4b1241f37a42b70e5ceacb8eef90359398adb3ea666ff1b5288e7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1385",
+          "firstSix": "An additional factor is the longer",
+          "sha256": "453def6402e01064368e8b931b59898c827847306bb1a7be8a106ce1cce2743b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1385",
+          "firstSix": "Despite this overall cancer-related survival is",
+          "sha256": "f473e4bab8518518413cd97d539d04c75e75a875b5641aff01a73d173bbaf3f8"
+        }
+      ]
+    },
+    "study/88s/sentence/15403fce25a5ce416515@15403fce25a5ce416515d7a704d4d59bd73b889f6a9038522c898cdd2bedcfa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1393",
+      "firstSix": "Chronological age is not a reliable",
+      "sha256": "bef709db92e69861052334bc01df5a2b43eff162b72a197c866f371bd979b0d1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1381",
+          "firstSix": "Over 60 of all newly diagnosed",
+          "sha256": "af8f1f21e391b025709e7cfea50086a1959c6da5dc011ffbcf4e726b84741679"
+        }
+      ]
+    },
+    "study/88s/row/2d12867d433437999d8e@de72c28932b89198c167b368abecbaa8630e94abce4442da915c428f67e2d7b8": {
+      "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 1 Recommended Dosage Modifications for",
+      "sha256": "e6486c9705687404bd36a58de6020c8f13d9240b6b9c932b6040da9b1418ad0f",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "100 2nd appearance 75 3rd appearance",
+          "sha256": "81fabfaac1f69adb6f8f3ccfbbaaacb769f752cbafe9473a680e242276807ac2"
+        },
+        {
+          "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+          "locator": "section: spl_patient_package_insert",
+          "firstSix": "Hand and foot syndrome is common",
+          "sha256": "88bb5ce276448d73803dcdfc8d05b1639bd6512528fc5fdcc6bcf2d381ada3cb"
+        }
+      ]
+    },
+    "study/88s/sentence/45d9f0366de2a5c8234b@45d9f0366de2a5c8234b059094c71c75e7d12145fddc6343e0531722663d5073": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "Patients with definite myocarditis on endomyocardial",
+      "sha256": "26aa05220527e958c248049868feedde2e7f020543da8df603e9bbda9c2c0442"
+    },
+    "study/88s/sentence/fb6383bd5afa8a8d679a@fb6383bd5afa8a8d679a1d4e5e36a671bcf73dfafabba1f1f9f3b692c01b70a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1393",
+      "firstSix": "Moreover caregiver burden is associated with",
+      "sha256": "22ca804120844cfd98f1faf12e6ee2dcbebf1e36177fc3a39e14d22e6af0db50"
+    },
+    "study/88s/sentence/2eb01d9bf4913f01c0f7@2eb01d9bf4913f01c0f7dc5bb7023621e9ba3a27c9b276ac9e34e3e63f4d93bd": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Endocrine toxicity",
+      "firstSix": "Patients with asthma or chronic obstructive",
+      "sha256": "1d45091ec85f8fded623cdcdce082f32ef5da625472a684b052cd336f1ca1430"
+    },
+    "study/88s/sentence/a5f05be96c817e4fe9a6@a5f05be96c817e4fe9a65def20a235f958104dd58387a139167013d17554baa4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "irAEs can affect almost every organ",
+      "sha256": "29f2305fc7a9dd9a92a4b1ab6faa69dafc59fb9d961fc40625d8560231a5835f"
+    },
+    "study/88s/sentence/5eddc35e56f77b8cef0a@5eddc35e56f77b8cef0a3ba5357ebf39b09f4942f338e64a722fdec539192567": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Requires paid certification at https www.mocatest.org",
+      "sha256": "282517413f3d843599d26fd0fefcb1cb9a518ab2dd078e552f62c0e969c4b710",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 122",
+          "firstSix": "Does not require visual tasks",
+          "sha256": "1e46789e84074237adf717538ace35505573878eabfe8aba1c6106c027b827e6"
+        }
+      ]
+    },
+    "study/88s/sentence/9a83033d4b2e906de3b1@9a83033d4b2e906de3b13a2af6cac47c542f038eff80ce95d4276300d7b2e23a": {
+      "source": "guidelines/PubMed-38754041-Bower-2024-ASCO-SIO-cancer-fatigue-guideline-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Exercise cognitive behavioral therapy CBT and",
+      "sha256": "11f083c5479be3bf360b773ba31b241a2502d1420616ae77ff28a3a46e99e6ad"
+    },
+    "study/88s/sentence/6ea242e90ff9240806db@6ea242e90ff9240806dba40b6adfc587c7bd1be0ea4b638d475ff6eab14081cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "The International Society of Geriatric Oncology",
+      "sha256": "a77992915f2ac7202f8f08192f4274eac89de12297907cca94fcf85483492c8d"
+    },
+    "study/88s/sentence/a316b6aa3c5fdab31625@a316b6aa3c5fdab316254f32b8bbb38d1dd5fed675620df373fb26d19a3d46b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Neurotoxicity secondary to taxanes platinum agents",
+      "sha256": "dfb1da65d9daf8190c61964ba193c6dd52d4639e7a0894ebde33090b081363b1"
+    },
+    "study/88s/sentence/1edb9f18830097375af0@1edb9f18830097375af06c3bafc2461de9f99c15469282af0b2144e04d52e098": {
+      "source": "Hazzard 8e",
+      "locator": "p. 365",
+      "firstSix": "4 Can the patient appreciate the",
+      "sha256": "c9d1471e2eef4b41fb9b195b8f6628f9d023a34c1593f77382aec5073c3086bd"
+    },
+    "study/88s/sentence/dee9f1cf00a7903de042@dee9f1cf00a7903de042eb70d83abbad0880ebf88a7c5f4675028e2138ed299d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "For example delirium occurs in up",
+      "sha256": "6414893e22a2037cdec70102a13588c1fe06d96f4e9863a2112007a3a79844dc"
+    },
+    "study/88s/sentence/68996a834cfc7a333310@68996a834cfc7a3333103ccc9165b9892868736872781cb350ec046168595764": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Anxiety and depression Recent studies indicate",
+      "sha256": "3ae8a8e5b858e1e3f0da55a7e588ec01c12daa758bb1d139bf8d605e0d7893fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1392",
+          "firstSix": "Patients at greatest risk are those",
+          "sha256": "082b4c50578cd1e3ebdc87ba81e2a8f0d80e4ac8318ef973209a59f9bc7d6d69"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1392",
+          "firstSix": "Among patients with cancer there is",
+          "sha256": "d99a293115fcf60be700451ba796b2c4615cc9ac0de5e38046a447ee9d325ccb"
+        }
+      ]
+    },
+    "study/88s/sentence/827173387553cb3abc69@827173387553cb3abc690851990d260a525b604ffab5b1a094e826b1450793bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "It is easy to attribute such",
+      "sha256": "dfb10221aeb6f1c205b184f97f99f31d38e8643918c382b87a59ec3f8e1d38ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1385",
+          "firstSix": "The increasing prevalence of findings such",
+          "sha256": "807d8bd0e094b2da1ffd878afdb0c40ebef05592a285bc18dee79183bd3b25db"
+        }
+      ]
+    },
+    "study/88s/sentence/ff151494298db4dad2b7@ff151494298db4dad2b78a681c16521bc654fc94f1c92e4980be8b31ed06652a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "The total CARG-BC risk score is",
+      "sha256": "d9146ecd0a0bce6b51e60a400985df4fee65e7d9fcf760ef90f2f2d25c1aca40"
+    },
+    "study/88s/sentence/1874022cc9115625b1b2@1874022cc9115625b1b28ca8bbca36da0bba634c93734ae8827f68f38346199c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Comprehensive geriatric care involving other geriatric",
+      "sha256": "70614dff79d0598275a1b6a10ee8732d1763d3ed538ac820f9fe5c4efc2b5433",
+      "also": [
+        {
+          "source": "guidelines/PubMed-20818875-Temel-2010-early-palliative-care-metastatic-NSCLC-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "Among patients with metastatic non-small-cell lung",
+          "sha256": "77e73c31997a2f70a3f23ec0005a0c197c37b5712f98078f80885aa96d5176cd"
+        },
+        {
+          "source": "guidelines/PubMed-20818875-Temel-2010-early-palliative-care-metastatic-NSCLC-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "As compared with patients receiving standard",
+          "sha256": "beb52489f205da26e7e4602bad6d3c00e79f1d3601bfbd96c6e73ceced5f77c3"
+        }
+      ]
+    },
+    "study/88s/sentence/a54e9d52b57118640520@a54e9d52b57118640520f5b41f422f12ab9ee2d829ba7526e7bb7ff14afdd797": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "Risk factors for adenocarcinoma include chronic",
+      "sha256": "d50157d5f5f210f80327b28ce6a5368578469219735c597b8a0cc02287c44d64",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 642",
+          "firstSix": "In patients with adenocarcinoma of the",
+          "sha256": "9d0de641fda8bad20155e2acdb4865030d7699cad30fe6fb73a686f7e0abe4c7"
+        }
+      ]
+    },
+    "study/88s/sentence/dffb4c191d3222d167f2@dffb4c191d3222d167f2fb1afa5202ce38f7601882e5567d31f4699dda82ae6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "Often it is more appropriate to",
+      "sha256": "53ded70ccb611401b89e817b9d6f6a70fea3f86fde2f5c28828c7841113cb244"
+    },
+    "study/88s/sentence/f2930c2c68d1f25dfb87@f2930c2c68d1f25dfb87a9804a2e289dec48fd56a52566159325fdde3e0588c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Among the findings to date are",
+      "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1386",
+          "firstSix": "Compared to younger patients leukemic blasts",
+          "sha256": "05a72df2af1c73a3c949e95fd8f472ddefe40740d6c967252fb8ffe2b4af7fb4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1386",
+          "firstSix": "Gene-expression studies have demonstrated that older",
+          "sha256": "3242cc17dd10a5715817ad209b89ef92f6d93308ce724f026505c137e6f4926d"
+        }
+      ]
+    },
+    "study/88s/sentence/3713f47021f912361ecd@3713f47021f912361ecdd33e366df643e00fdd81e7164d0df2ddc92bc379cd38": {
+      "source": "guidelines/PubMed-34741815-Mohile-2021-GAP70-Lancet-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "Patients in the intervention group had",
+      "sha256": "9bfe388377178eba93dcc2a2f2c38ac6b5266e0752dc09a876418feed32a0477"
+    },
+    "study/88s/sentence/f5f169e198c70a2631de@f5f169e198c70a2631dee4cb72993d6b9f0df316dc5f5caabd977051d260a390": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1381",
+      "firstSix": "The 5-year survival rate for most",
+      "sha256": "b51556e83731398db85b9d1a0c6c511d75ab4a2c5c7eb9a0da99cbe2f4f39f6d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1381",
+          "firstSix": "Possible explanations include an altered natural",
+          "sha256": "f44bac14a31d0f2f841bbed17f10e6c8600c00d7ad9dcbb44e9e6c6db5cfdaa5"
+        }
+      ]
+    },
+    "study/88s/sentence/de7eb737f547c556010c@de7eb737f547c556010c7fb40a0558d6f013f00d3c8048b675d5af9a8b39e9db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "For most cancers examined there has",
+      "sha256": "8aca838fae36fd03062ed4fbd2ded74a842121e6a7cf8819a87bd68c4bd9a0ff"
+    },
+    "study/88s/sentence/8c28d79645bcaabba5e2@8c28d79645bcaabba5e27a50b478768e454a9779554d0a007968c6964362e6d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1393",
+      "firstSix": "The majority of these data come",
+      "sha256": "cd51d3d03cfe905532a96bd3d969e51cf4ee15bd167a4e8c3f53371842132e17",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1393",
+          "firstSix": "In some individuals cancer and its",
+          "sha256": "d820b34edde6d531687f8534eb9345f65f8a6763222a068eb61ad55a2e0768f5"
+        }
+      ]
+    },
+    "study/88s/sentence/c959d36dcffe38a18bfc@c959d36dcffe38a18bfc2fb650454674e7d8afeb730a1338b8829f945fb7b60c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "BADLs refer to self-care tasks such",
+      "sha256": "2ece7408527b0718f68e4599f4a8214dc4226ec8426a5c046a36a24077c415f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 123",
+          "firstSix": "Instrumental activities of daily living refer",
+          "sha256": "668e2c33d256ec479ae5bb50ce9c0e23f18b3ef47a80cd3e2e4da6e2efb61a41"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 123",
+          "firstSix": "AADLs refer to the ability to",
+          "sha256": "ccc0d67282acc08b38e1cb7f4ba145076254a0ad24ef9054a2c2e60bd589981d"
+        }
+      ]
+    },
+    "study/88s/sentence/3168971610c543be0cbe@3168971610c543be0cbef57520ebfc6432963ef5df725472be1e67a37b9a7684": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "For depression treatment selective serotonin reuptake",
+      "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
+    },
+    "study/88s/sentence/1e38b883a52307713344@1e38b883a5230771334444e066e08632c3549d66f6463b17875829b2a6c43cd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2513",
+      "firstSix": "Oral fluconazole 400 mg on the",
+      "sha256": "b730222d3e584792de2dc1712af7b6fc3601552ddffcd2c4851aa66bb47ffeb3"
+    },
+    "study/88s/sentence/b587162b40f2ff1c2e65@b587162b40f2ff1c2e65f25ae24141f9bc8a91c05dd8a0b12dacd9743f46be77": {
+      "source": "Harrison 22e",
+      "locator": "p. 509",
+      "firstSix": "In 2020 a double-blind placebo-controlled clinical",
+      "sha256": "46efdf08f85fb5e870bae32d57d054e5087f678a49406454d077e8d2df7a0253",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 509",
+          "firstSix": "Treatment A variety of drugs have",
+          "sha256": "445734fd88980132c00e3685c1623b8c1878bb4eed0827a420d3b8f76a58e9aa"
+        }
+      ]
+    },
+    "study/88s/sentence/6ae76c30281ab3bc0749@6ae76c30281ab3bc07490fda76cc345291cb18fa6d29195bc98f3d18aab47e35": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "סובל מדיכאון ללא הפרעת שינה והתיאבון",
+      "sha256": "8d0625a760825e5a93bf910d671f282883ea207b016209c504541df9ef917df2"
+    },
+    "study/88s/sentence/0c360b70ebc9def3e6a6@0c360b70ebc9def3e6a65d9ca2b9cb0cd71c825d24af15839f6d73c06d567d00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "However for patients with cancer mirtazapine",
+      "sha256": "91e69e5690c6e7661158e59acf7e2b2312fa1a2c5827a287dcf86e64075c416e"
+    },
+    "study/88s/sentence/3979db1dd87240d6ad8d@3979db1dd87240d6ad8de8f355854fd7235c5f022bf24e6d550b263deef15694": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Hence symptom awareness and appraisal by",
+      "sha256": "08876a490d11b53668d3f0000ccac681697eba2e66b11f01c18a7c0360aa14be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1393",
+          "firstSix": "Chronological age is not a reliable",
+          "sha256": "bef709db92e69861052334bc01df5a2b43eff162b72a197c866f371bd979b0d1"
+        }
+      ]
+    },
+    "study/88s/sentence/23be676aa5f919d110d0@23be676aa5f919d110d0e892384e613b774eebf2888afe82aade8ae0b58fe9ae": {
+      "source": "guidelines/PMC12082589-ASCO-cancer-fatigue-2024-fulltext.xml",
+      "locator": "section: New Cancer Therapies",
+      "firstSix": "In patients treated with ICIs fatigue",
+      "sha256": "7d931ca06c61f32c08419b0548f3a22edaa0e3b3f3dbc1d8e2840ea77c31431f"
+    },
+    "study/88s/sentence/d13469874a1fe8027e39@d13469874a1fe8027e39f7c55e33f1f8e9e244578c946bb78d98d8f55eb19e5d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1723",
+      "firstSix": "Treatment and Prognosis Mild oral thrush",
+      "sha256": "013a58163851dcd85a8a09f0b0f86a507b01bf6b2e06d1dc9563fe872c01c126"
+    },
+    "study/88s/sentence/af2bccb8e2aa5b3cd896@af2bccb8e2aa5b3cd89627d399684375e4552de753a6e74ee1eee3db18ef4195": {
+      "source": "guidelines/CBS-Israel-2026-Senior-Citizen-Month-EN.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Life expectancy at age 65 was",
+      "sha256": "24bf02a92474436f0224b7d4232840d1f2b838b38f4fc8d572a4e50079acb16e"
+    },
+    "study/88s/row/6cf8f6fc6f0e499bf778@b8a6e8393a48b5ed42012c92630e3474de6c3279c61f97311ffcfc351f9e3a6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "Radiation to the oral pharynx and",
+      "sha256": "792691d1be3eb9ea8bfe74d145abb6facf7a3795fb72fe928fdf0f0c3ccb4a69"
+    },
+    "study/88s/sentence/fe06d7010e2f0a139b9d@fe06d7010e2f0a139b9da6c30ce205e5a582f7833fc2b9b160be19ed79de0bcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Treatment of fatigue is to treat",
+      "sha256": "dbe3524c51539b6b6bde142f4c7557093172ac2ef5a929c3cccf90940d27bb8d",
+      "also": [
+        {
+          "source": "guidelines/PMC12082589-ASCO-cancer-fatigue-2024-fulltext.xml",
+          "locator": "section: Antidepressants Literature Review Update and Clinical Interpretation",
+          "firstSix": "As recommended in the original guideline",
+          "sha256": "05e527aff90d87cf12119b89cbb89f2374c3564edde5f150d956aa76ec453a41"
+        }
+      ]
+    },
+    "study/88s/row/17c1d3d9be3d4352d21a@5c4d8b8838f66ab6fec5f9b815fb37dbb5b7958ef268974342437ff59bee5346": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "For breast cancer some studies show",
+      "sha256": "b3e365d384ace216a0d880e1db4d8c9a309150b03ad38ad75a75aad8ff66d6e2"
+    },
+    "study/88s/row/0e7a4cc1c2ba13a8261a@0e7a4cc1c2ba13a8261a125578cc9433cbec4648547345c5e53e41587ddd80ac": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בדיקת סקר לערמונית לגבר בן90 עצמאי",
+      "sha256": "4562e506530babc6d3a6454408587ee1d7028372dd31824a380f36520a7d1386",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "The USPSTF and American Cancer Society",
+          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
+        }
+      ]
+    },
+    "study/88s/sentence/3698abb6690e41f842f3@3698abb6690e41f842f3686cc136dbd32b890e40e4d16c917d6c85daf06bfaf8": {
+      "source": "Harrison 22e",
+      "locator": "p. 554",
+      "firstSix": "Other late vascular effects include chronic",
+      "sha256": "372e5f8cb611bf0a64870749e7d5490447d7017ca946d5094df4747fc40f5037"
+    },
+    "study/88s/row/af2710ca7c3477e232af@af2710ca7c3477e232af54e46e786d53d8eef2de322577ed008ab00003cea843": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "For patients with intermediate-risk prostate cancer",
+      "sha256": "88063ee7bcc002e8be7f161b40452119b096e426aec711d4376e63fb920d4496"
+    },
+    "study/88s/sentence/38b4e38058c1ac98aeb2@38b4e38058c1ac98aeb2c1a48521e11400287e23fc1b8813ff01be8a2a6ef7ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Intravenous fluids total parenteral nutrition TPN",
+      "sha256": "be95e8867e265c75d6e9c87ee216204f068c2989f1caaf516b824fe9daa40f73"
+    },
+    "study/88s/sentence/3964c134efa43c137525@3964c134efa43c137525fc8bf949f5f84f00fb341c0fccfd966f88c1c531997f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "A CGA comprises several domains including",
+      "sha256": "60ed4a0a1fe61da393359d9f0fc9a22676d9cd7e4fb4aad506bcd8ebaeda5b67"
+    },
+    "study/88s/sentence/40cdca3219d0158ba021@40cdca3219d0158ba0212772a6789af925c8566d4be47c1cd9b6465433d92de3": {
+      "source": "Harrison 22e",
+      "locator": "p. 702",
+      "firstSix": "Androgen depletion is not curative because",
+      "sha256": "d8f6e62ba3ac425b500513b42f3bd5615d836871da7e15fe328587c3fc53ec5a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 702",
+          "firstSix": "Considered by disease manifestation PSA levels",
+          "sha256": "eefb791fe3d0adbba755b23946ea3bff36afff28d2558bb97c248aab1ebcd2d7"
+        }
+      ]
+    },
+    "study/88s/sentence/1384aa6aaadb569e1440@1384aa6aaadb569e1440d1501e06a6dfd810b69921343573652d3de9b9929459": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "There is presently no evidence supporting",
+      "sha256": "1378b0d945ed7d0c35c71ba6e0ca92881cb07597ff2fb2ca8cbd155a6106561d"
+    },
+    "study/88s/sentence/872bfc224ccc99e0bcde@872bfc224ccc99e0bcde2ad39fe0e2308e8dc6c0fa7a36cbb897d4c370e64825": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Endocrine toxicity",
+      "firstSix": "Patients with asthma or chronic obstructive",
+      "sha256": "1d45091ec85f8fded623cdcdce082f32ef5da625472a684b052cd336f1ca1430"
+    },
+    "study/88s/row/a75445125dc9594a1257@a75445125dc9594a1257830ddbdf0d7c32c232cd16a5fcf1d243d70e75974b41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "For malignant melanoma older patients have",
+      "sha256": "d598ac9598baef76cce0e55d087e03a9e447d9ea2c51899f82d9f63e7df17720",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1385",
+          "firstSix": "Similarly for malignant melanoma although there",
+          "sha256": "0df64b2f85e2f3a8abe1bc5796e410d7b84e56897846c2ab64e396363988e0c0"
+        }
+      ]
+    },
+    "study/88s/sentence/76dcdb064c002d76c003@76dcdb064c002d76c003676d253b069ce2cd71c7e7d5990b2148bb02cd3361f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "The etiology of fatigue is multifold",
+      "sha256": "7bd1eb35ef215fc999da883dbf6d3f70cfedd741e89613632dfa7dc30a196510"
+    },
+    "study/88s/sentence/e2ea8e2d31fedfcab343@e2ea8e2d31fedfcab343f6a68fe239cfee4a3b82e7eff51d9f27625484e661bf": {
+      "source": "Harrison 22e",
+      "locator": "p. 564",
+      "firstSix": "Methotrexate can be sequestered in third",
+      "sha256": "18f59549d0d215df4a0265067ffe05062658a539c4e194e71fb34db13ba60272",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 565",
+          "firstSix": "prolonged myelosuppression",
+          "sha256": "c62f415e9827de7a2b2498f42a44d67b8bf5b261e0824120c125f470f5af402b"
+        },
+        {
+          "source": "guidelines/FDA-label-methotrexate-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Methotrexate exits slowly from third space",
+          "sha256": "81e13eea643593540cf6f7ce4a12926cb21dc62ffd364cb0e8fddbc562ebc014"
+        }
+      ]
+    },
+    "study/88s/sentence/0388603dea970a8ffd5e@0388603dea970a8ffd5e783e281878017f6426f83f14d81afc9aa98dd16f6980": {
+      "source": "Harrison 22e",
+      "locator": "p. 1723",
+      "firstSix": "Treatment and Prognosis Mild oral thrush",
+      "sha256": "013a58163851dcd85a8a09f0b0f86a507b01bf6b2e06d1dc9563fe872c01c126"
+    },
+    "study/88s/sentence/041e3f043cc1c755e41c@041e3f043cc1c755e41cd392741b89ee4bb99704528c1f099d84fd0e12d3e0f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Patients can try eating smaller portions",
+      "sha256": "a89082c03f36492cadc3b3419f700d9fd2f80733d7181becdc7b9569233b90c9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1391",
+          "firstSix": "Patients can try saltier rather than",
+          "sha256": "76aa469aa5416016a8b3075659e4ae90882501b9d7c28831ba4399510e6a2f60"
+        }
+      ]
+    },
+    "study/88s/sentence/e3bcc9c951326f7c3f53@e3bcc9c951326f7c3f534fad0d521763f02bcf5473feef67374e2c50a05fb826": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Older adults frequently underreport their symptoms",
+      "sha256": "0a72baea22dd8f942005b3abbf999bc0d27b6342f9a0644e4e1e2278d94245e8"
+    },
+    "study/88s/sentence/4890ab495ed97ec2e3a1@4890ab495ed97ec2e3a130c4a29850b1d12fde6db524f7a04ee28240f964975e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In addition patient-factors such as comorbidity",
+      "sha256": "61bffd79b1692113b84230839e0dc1fc8d4c061c2b8d7f7356cf1dacd63fa8ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1488",
+          "firstSix": "Overall AML in older patients is",
+          "sha256": "015a2a0324a37a19d167e5bb8a4fd318ec4393bbe8106de3e98c027ebc7c712d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1385",
+          "firstSix": "Acute myelogenous leukemia AML has a",
+          "sha256": "bdebf37b7a6ccc4d932732c04794d19201232b82563846a76056c23df1eb3c2c"
+        }
+      ]
+    },
+    "study/88s/row/e0d25ed93fcb7596811d@3b1d769de2783464d21af1cb053a72c7b8020fe918a055f9e29903ee1dee6299": {
+      "source": "Harrison 22e",
+      "locator": "p. 756",
+      "firstSix": "In adult cancers patients over the",
+      "sha256": "cd78305da153333030209845c9b2c0ec32c27e3596d27367096e20bffef70e43"
+    },
+    "study/88s/sentence/535365d3a84360edc2ad@535365d3a84360edc2ad6b42e5388e47392443fdd73b5b5fbd31872bbb9d449b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Among the findings to date are",
+      "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
+    },
+    "study/88s/sentence/8e77d1f7e3ec4eca792b@8e77d1f7e3ec4eca792b418bef680f7b394d3c2f6d32bc2f1b263e6de5538a9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "The only undisputed risk factors for",
+      "sha256": "0bd0ac555a22dff991309ea9a45ec0e6055f09a46fc9f210a5fcb92e8bc658a4"
+    },
+    "study/88s/sentence/bd35645c21a24ab98e8d@bd35645c21a24ab98e8d1ecb7edf5c50ef3eddd76aa544d7307084536b08276a": {
+      "source": "guidelines/MoH-me-health-2026-geriatric-consultation-comprehensive-geriatric-assessment-triggers-page-18.12.2023-Hebrew.html",
+      "locator": "section: הערכה גריאטרית מקיפה",
+      "firstSix": "גברים ונשים שמתמודדים עם תסמונות גריאטריות",
+      "sha256": "4bfdab1093e7fcc5c432a42f7f54472abb6d71c324f89a7552f248130fc26c86",
+      "also": [
+        {
+          "source": "guidelines/MoH-me-health-2026-geriatric-consultation-comprehensive-geriatric-assessment-triggers-page-18.12.2023-Hebrew.html",
+          "locator": "section: הערכה גריאטרית מקיפה",
+          "firstSix": "גברים ונשים שלוקחים באופן קבוע שש",
+          "sha256": "73c3562af6e2530cdb8a750798c44493fb412799a3f288c42eeb9f8241865ec1"
+        },
+        {
+          "source": "guidelines/MoH-me-health-2026-geriatric-consultation-comprehensive-geriatric-assessment-triggers-page-18.12.2023-Hebrew.html",
+          "locator": "section: הערכה גריאטרית מקיפה",
+          "firstSix": "גברים ונשים שסובלים מאשפוזים חוזרים",
+          "sha256": "b3fca091a09f4614ed29a1da38e0a370644de2115e9beff24c0ae0c5b89dcba7"
+        }
+      ]
+    },
+    "study/88s/sentence/fecab22a87d00fb3034a@fecab22a87d00fb3034a25df72e0726a960ce24b999b98c2aa1be2136734015a": {
+      "source": "guidelines/PubMed-38748941-Sanders-2024-ASCO-palliative-care-cancer-guideline-update-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Oncology clinicians should refer patients with",
+      "sha256": "78a82616db083a4770d2ab92e00fb738a9a0da12b8b22ded2bae5d9fcb84af2a"
+    },
+    "study/88s/sentence/04ffa3b9b1acbe7fd7db@04ffa3b9b1acbe7fd7db04dc7d198387304f68c88bb9b35d71ae4cd9b6063932": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Among the findings to date are",
+      "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1488",
+          "firstSix": "In addition expression of MDR1 which",
+          "sha256": "24f1cb3cccf678f2f5259524ec05fce17534a2434bb0fea6b7f2038cd5900267"
+        }
+      ]
+    },
+    "study/88s/sentence/2a75d763eb24ca2aa25e@2a75d763eb24ca2aa25e303931545948b949f02c9b3dae338eb4df8159f6f9cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 554",
+      "firstSix": "Such tumors can develop in any",
+      "sha256": "ea923ba4c2729f4513f5651141ec911178015d635c0fd8b61569cdfa055be304",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 554",
+          "firstSix": "A serious late toxicity is the",
+          "sha256": "10420aa083a4673a52c2b752a054829d404a1f8a640e505c5994b2d9e2c18280"
+        }
+      ]
+    },
+    "study/88s/sentence/5acf923d9e48f59bbd52@5acf923d9e48f59bbd52a1ecf2e9afbe407515aa2db2c0f25a948e3c78943e60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Recent data demonstrate equivalent incidence of",
+      "sha256": "1e9af19624c6f87afc0227a6e2c375fad1ca3c4a00c082749b508417400b4bf1"
+    },
+    "study/88s/row/6cf8f6fc6f0e499bf778@7bb6158cfcc4091295825d2256827f8a38ffe64a9eebc604f668a57e1abdc868": {
+      "source": "Harrison 22e",
+      "locator": "p. 554",
+      "firstSix": "Radiation of the head and neck",
+      "sha256": "e97a63e8d8b29b1c426d6bb3435195cceca4e3e3665b8b70bf4268bdac0326fb"
+    },
+    "study/88s/sentence/d4f47815cfb68fb6647e@d4f47815cfb68fb6647edffa27579f49788b13fa205161a701ed5b8d14a3f54b": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "The most established high-risk factors for",
+      "sha256": "f425da3444f74795c50e56fc5850538384a37e0ff715e6b8c19a0e38187c7ea5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 642",
+          "firstSix": "Less common risk factors include chronic",
+          "sha256": "d52a071a9bee6097fe7e136fe120a03c71127108ba6874b1ccc9e72428d123a5"
+        }
+      ]
+    },
+    "study/88s/sentence/baf6694e6b1e9144a6ba@baf6694e6b1e9144a6babfb82264069b5f55596a9679cb13e50e769f3ba781b0": {
+      "source": "guidelines/PubMed-34591080-Li-2021-GAIN-JAMAOncol-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "No significant differences were observed in",
+      "sha256": "26720a85d6c4f793c75218bd03415be55227adc0caeacbace4756f58fa2bfa3c"
+    },
+    "study/88s/sentence/3e4ad3a7f27c4e86c591@3e4ad3a7f27c4e86c59192797328eb15a8008fcf37601ec4e4f52bda1058add7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "It is important to educate family",
+      "sha256": "134c08ac088f19e1d206a543cb7fb27ab83a292088f57aac9073bc3f5558e336"
+    },
+    "study/88s/sentence/645e19e8af8a21376af3@645e19e8af8a21376af33fdaafc369596ef22c8ff3cf91aa181479bb032da5db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "It can uncover problems that would",
+      "sha256": "473911196bbfa2a84736e57b8d677b0be86813723eda69577dd0b94d1b12a48f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1388",
+          "firstSix": "The CGA identifies clinically significant aging-related",
+          "sha256": "806f1ef7fe3d579d454ad6adf365aa5c9e795c744dd894aa39041e5eb93b854d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1388",
+          "firstSix": "A CGA comprises several domains including",
+          "sha256": "60ed4a0a1fe61da393359d9f0fc9a22676d9cd7e4fb4aad506bcd8ebaeda5b67"
+        }
+      ]
+    },
+    "study/88s/sentence/b17bd46a91e1c940f283@b17bd46a91e1c940f2839ec1d6221383259c57ebc45cf80e77890b90de07d159": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "On the other hand because of",
+      "sha256": "5a213b96e3e3195e916394d32d50b14510da4f6773a6455de901c4ef0d73c058",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1390",
+          "firstSix": "Thus tamoxifen and aromatase inhibitors like",
+          "sha256": "5994ccc2d2da3d8f0620c990729174787cd667b40439ca340f494668729c728e"
+        }
+      ]
+    },
+    "study/88s/sentence/5281a7df0253ea25828a@5281a7df0253ea25828ae9b8d4a3d71f37f887366dd55cf8ee442bf45e8600d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1386",
+      "firstSix": "Compared to younger patients leukemic blasts",
+      "sha256": "05a72df2af1c73a3c949e95fd8f472ddefe40740d6c967252fb8ffe2b4af7fb4"
+    },
+    "study/88s/sentence/2e456776d20249c402ca@2e456776d20249c402ca6928eca9ce733b03559b62d8bf77d9b6e271fa79594d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1386",
+      "firstSix": "Gene-expression studies have demonstrated that older",
+      "sha256": "3242cc17dd10a5715817ad209b89ef92f6d93308ce724f026505c137e6f4926d"
+    },
+    "study/88s/sentence/7b5a9264e5bb1533767b@7b5a9264e5bb1533767b65c3991b77fd3b65e879be5c54fb833a6fa98eb32f04": {
+      "source": "Harrison 22e",
+      "locator": "p. 695",
+      "firstSix": "E EPIDEMIOLOGY Epidemiologic studies show that",
+      "sha256": "b43dea826532ef5dcde079b19cb6f6d7563684e680fd95fe611e1f1e851e3d3b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 695",
+          "firstSix": "Risk is greatest for those whose",
+          "sha256": "44cc5d6dea86b65e25d5b9641f5547f51a62959481e4f6298e0e68f9af9e9aed"
+        }
+      ]
+    },
+    "study/88s/sentence/6afaa02c95176ab155e8@6afaa02c95176ab155e8ccc4e81a88ac935b1fabd1e9b1162d3850fa99ca5d18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Multiple epidemiologic case-control and cohort studies",
+      "sha256": "f29d36cf6f352c4c31f63e913995dca8c3ad6ccd1e5764ad0ef1a034ce4de417",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1409",
+          "firstSix": "Dietary fat may be a risk",
+          "sha256": "e2ed04e9092fc8d811d97c203b1181869d9ace5dac96663ef45be2efcba627cd"
+        }
+      ]
+    },
+    "study/88s/sentence/96c4826fd7bc3109a326@96c4826fd7bc3109a326f9d94174ebf31c19905ba88cead00f70d0088d279aa7": {
+      "source": "Harrison 22e",
+      "locator": "p. 554",
+      "firstSix": "By contrast the male testis female",
+      "sha256": "1b33ef10acc3ea17a6353b3b3a2cdb12b7f778ef181342ee19011e9ffe4f108c"
+    },
+    "study/88s/sentence/ee3671bf8ebd9a34647d@ee3671bf8ebd9a34647d75f2c3848774f8faf6b008261d4168bcbe71ae7998d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 158",
+      "firstSix": "Example Mammography has an expected time-to-benefit",
+      "sha256": "1eef9774b8a004b9696f7c9d0e26537e3cabcb8c5f5c5d028a4207ee818fee98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "APPLICATION OF SCREENING PRINCIPLES TO SPECIFIC",
+          "sha256": "c265a25f8bc4994221802a0a9a4d567284b5cb69a6cce34a2f1ff4c3db57dc59"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "Colorectal Cancer Time-to-benefit for colorectal cancer",
+          "sha256": "717bb56d17575ddbfe2fb9a1e2ee617c06b1a10f17284fa4f6a59455bce70491"
+        }
+      ]
+    },
+    "study/88s/sentence/4869d8abd6778451435b@4869d8abd6778451435b4e5aee351f5f1c3db8b666b10b03f0b4bc16c52edeeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Adverse effects of artificial nutrition in",
+      "sha256": "562bb66a33bd5a6458b4bfbc0bc5b37ea916e773c01d6099d23d44de8cb8aa00"
+    },
+    "study/88s/sentence/66dc5df49392f6e2e9b3@66dc5df49392f6e2e9b3b492c15164a65ca30ad64536c212fdc852276e9ab917": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Neurotoxicity secondary to taxanes platinum agents",
+      "sha256": "dfb1da65d9daf8190c61964ba193c6dd52d4639e7a0894ebde33090b081363b1"
+    },
+    "study/88s/sentence/1bf566705e4b963a1e1e@1bf566705e4b963a1e1e0cc0441574dbf7c081fef37f9b37b6bfb4ac875d041b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "While some irAEs can be mild",
+      "sha256": "57cfee9e858fa48ac327a5bfd16cd80f0ab8e258f0a45037069b09e334003b18"
+    },
+    "study/88s/row/ab6fae41809472be57d3@e188a792c6d42f03077c8e00144e6359b2afe4b7f967605cba35ea010a0fdff5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Thus while thyroid cancer overall appears",
+      "sha256": "a038ca215c9c5ef1a330b90af29e9dbc8c2c36f766073a2b4f56e316c45d5f86"
+    },
+    "study/88s/row/a02b40ec7af28e78517a@a02b40ec7af28e78517a720344584be7c9ea4646d3ddd8bf80daf00216f5ef34": {
+      "source": "guidelines/EMA-Herceptin-trastuzumab-EPAR-product-information.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "If left ventricular ejection fraction LVEF",
+      "sha256": "8a3acd3bcbc1dbe3c5ddd9e824fde7b5b6408b4036e875c59fe2bfae042050e9"
+    },
+    "study/88s/row/82165d8d29dca608a400@82165d8d29dca608a4006a9822b754cccaeb096074aa68ba6d7b4288278b56b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Uterine and cervical cancers have in",
+      "sha256": "4674a7811b3e806a27c52bae6d42f32a0b0b544716c237f3a4e78f9b8df5d4b4"
+    },
+    "study/88s/sentence/66bbaf99e5728704a258@66bbaf99e5728704a25849db1d7c0dec232e3906c7acf40ae8d194ea48a75b69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Chemotherapeutic drugs like vincristine vinblastine thalidomide",
+      "sha256": "be021bc48965c8c1c21e9755d397b18d78b099e218b5643b74481c0e4271b6e4"
+    },
+    "study/88s/sentence/ad8c31ffd54fe5c1e94f@ad8c31ffd54fe5c1e94f7a94b2d472a517c9abf0be8dac799876bd4179a146b7": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Only PS0 PS1 and PS2 patients",
+      "sha256": "09054e68c49553e21a69096260d8903d8f7e671c1abf11bb2d569bfaaf576ea6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 503",
+          "firstSix": "Up and about 50 of waking",
+          "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+        }
+      ]
+    },
+    "study/88s/sentence/a6172744e0867c88a160@a6172744e0867c88a16041c6003398c6b28e1b47eb4442b33b82e76b255062fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Conditions that may cause poor intake",
+      "sha256": "87d6af0a9530c35bb488a3823cae4a2ac149bbab7f8aa185e00233d759221623"
+    },
+    "study/88s/sentence/780e7be6b9bad9a7ddeb@780e7be6b9bad9a7ddeb69452be9528d86530fd2ca2cabcbcbfb54e80de99c8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1384",
+      "firstSix": "Despite this a number of studies",
+      "sha256": "9ff718577b28bf2f663a6f578cd6c9058fa9a3a32191f33ea4c0c4061e30e7f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1384",
+          "firstSix": "Cancer screening in such patients not",
+          "sha256": "86e6e055640e91c90b3ba4322af3fff89675a5b0d618042c1692023700405491"
+        }
+      ]
+    },
+    "study/88s/sentence/5ef641db59762521878b@5ef641db59762521878bf14ebdd2ec0d6ba2f7bba29627cfc94439d8cfa80467": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 66",
+      "firstSix": "The most important sources of error",
+      "sha256": "7edcdbeaf314a551002b5acfd6c1cf93718985ead5b265de9ede4fde1f5aa647",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 63",
+          "firstSix": "In clinical practice there may be",
+          "sha256": "218bff83e4c652b9559b469c6a60ad6a450dc68619471de67b88293baff449ef"
+        }
+      ]
+    },
+    "study/88s/row/575b95ebee508cefc2c7@575b95ebee508cefc2c7bcbd8e194116417515c164e5ec27eaa6ab0ad289e034": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בדיקת סקר למעי גס לאישה בת77",
+      "sha256": "bfec601c3964fc8af2532eb93e1342e31f5e21bdf9b382a89e69cf42432bd705",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "Since the rates of serious complications",
+          "sha256": "567ad14fe80ef0942bd9e1968b64c41c2e63ed6c8d3ca5e5a08692d26cc04f91"
+        }
+      ]
+    },
+    "study/88s/sentence/3b32bb4b55b48f79a7a7@3b32bb4b55b48f79a7a7b82eb3c04543c41bae777cf9da78e159221584dbcf49": {
+      "source": "Harrison 22e",
+      "locator": "p. 559",
+      "firstSix": "Unique toxicities include cytokine release syndrome",
+      "sha256": "228eff334e113f823851f841ff99f677637e52ecccbdc5620e386019230fa0a6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 559",
+          "firstSix": "Blinatumomab is active in B-cell neoplasms",
+          "sha256": "98309e3f1737583705a50ccbf0dde9b09228ab3f5fdffe0c9d1768988945b63e"
+        }
+      ]
+    },
+    "study/88s/sentence/7f4ff496262ae26cc2f3@7f4ff496262ae26cc2f3f430b131b69f53acec44572cb45776838e83e5827deb": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4 CONTRAINDICATIONS Reclast is contraindicated in",
+      "sha256": "b6f88d630cc7e56341caa419683708f85f96fc06a5bb36bbaefbd4d339380fe2",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "Oral bisphosphonates are contraindicated in people",
+          "sha256": "f5b16fb89a28813d295587bb7d6699aa59c3878c09835ad17e12f878ecb3b627"
+        }
+      ]
+    },
+    "study/88s/sentence/fb759de337a41929e17e@fb759de337a41929e17ebc40ca464a77ddca3c19c71caf8b5c3a9a9ebe293aea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Bone-directed therapy should be given to",
+      "sha256": "54f5625f473dff0b77819b7fc6b918e428a8ceedf0aa102fdb8ee751219dddfc"
+    },
+    "study/88s/sentence/7f893c7e6b122c994afb@7f893c7e6b122c994afb0785c4f33bf050b577f89dcc36c3f5c3db91a1feea26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Bone-directed therapy should be given to",
+      "sha256": "54f5625f473dff0b77819b7fc6b918e428a8ceedf0aa102fdb8ee751219dddfc"
+    },
+    "study/88s/sentence/f79c7ed641f29accf092@f79c7ed641f29accf092913c66710a0997459a12412e1dfcce93f73476cf84ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Conditions that may cause poor intake",
+      "sha256": "87d6af0a9530c35bb488a3823cae4a2ac149bbab7f8aa185e00233d759221623"
+    },
+    "study/88s/sentence/090dbf54a58fef07d203@090dbf54a58fef07d2038e1c17c2329691091a4338e8017e3047cff32478bc80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Conditions that may cause poor intake",
+      "sha256": "87d6af0a9530c35bb488a3823cae4a2ac149bbab7f8aa185e00233d759221623"
+    },
+    "study/88s/sentence/e31040de4051bb5c2117@e31040de4051bb5c21170eea8d3690ac4706d9fd6d119771e743936fae3f878b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Conditions that may cause poor intake",
+      "sha256": "87d6af0a9530c35bb488a3823cae4a2ac149bbab7f8aa185e00233d759221623"
+    },
+    "study/88s/sentence/184e75baaadf54bc3125@184e75baaadf54bc31255c22ec286a0ba8151a998a1422b5c2b3ff4810a5d39c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Conditions that may cause poor intake",
+      "sha256": "87d6af0a9530c35bb488a3823cae4a2ac149bbab7f8aa185e00233d759221623"
+    },
+    "study/88s/sentence/5c78c8e7160e76ba9b6c@5c78c8e7160e76ba9b6c41f74247bb7ba4887f5c06faecd6b9a009785b248c72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Conditions that may cause poor intake",
+      "sha256": "87d6af0a9530c35bb488a3823cae4a2ac149bbab7f8aa185e00233d759221623"
+    },
+    "study/88s/sentence/5565f009d3c900385653@5565f009d3c90038565333fc202b62febe8eba9e0dc90eb4769af1aee1d6a303": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Bone-directed therapy should be given to",
+      "sha256": "54f5625f473dff0b77819b7fc6b918e428a8ceedf0aa102fdb8ee751219dddfc"
+    },
+    "study/88s/sentence/b0502707d66bb8867eec@b0502707d66bb8867eecc159f8e278251aa44070ec833db1b77600c22a386780": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The most commonly used measure the",
+      "sha256": "cd0bc52c5a8de91b14c5632cb0acc2f37dfd707168a95a6ff67f9216193e7b26",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1387",
+          "firstSix": "However in the geriatric oncology population",
+          "sha256": "2922eccaba44868795bfa7d0437af3567aab3a4437b6aca76a745f67a69e86d1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1388",
+          "firstSix": "assessment of older cancer patients including",
+          "sha256": "453db1ade18afb2c040c7dc60567639909a103f7d9ad1ac81ff1ba45136bfc7a"
+        }
+      ]
+    },
+    "study/88s/sentence/9265090ae53eba3dccfe@9265090ae53eba3dccfeceef4571bb7a2fa6bf521fc1354411d1a5109068951d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 365",
+      "firstSix": "4 Can the patient appreciate the",
+      "sha256": "c9d1471e2eef4b41fb9b195b8f6628f9d023a34c1593f77382aec5073c3086bd"
+    },
+    "study/88s/row/ecf0461430b433b1261b@ecf0461430b433b1261b6ffccc81bdbf21936e98de364448479e98ea952d017b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "Interview 3 questions about ADLs 4",
+      "sha256": "51af98ae102104474e9eced9a6df01ee6c999d5976a213274862bda2f3cec564",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1389",
+          "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
+          "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
+        }
+      ]
+    },
+    "study/88s/sentence/c95f6e7d75c3de12135b@c95f6e7d75c3de12135ba9d2db75c4888251f8be43bd143f105f078d3acf1daf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Venlafaxine mirtazapine and bupropion are considered",
+      "sha256": "5e96cfdcf1d5cb773b25d56fcc1832e9363715622dc83d3cef70f02a30e3bbd2"
+    },
+    "study/88s/row/2a125d8dd26301c9d720@5caab0789d212b48d59eff64b0118405682bb7930aa90b533ec8233da8ce1fa0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Corticosteroids are a useful adjunct to",
+      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 299",
+          "firstSix": "Metoclopramide a 5-HT agonist and D",
+          "sha256": "7103a6980a2a2ba5b4b328c1246ec5116d3fdbddf4f745df08df89bc01c5bf4d"
+        }
+      ]
+    },
+    "study/88s/row/8f574d3c2843e05d92ac@8f574d3c2843e05d92ac2a3d6019fc4dfc2823c698433db53eccd15fdcbc7241": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Corticosteroids are a useful adjunct to",
+      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 299",
+          "firstSix": "Antici patory nausea and vomiting is",
+          "sha256": "43f9a46b236403dbfd484e4b762c63aac585b7cddf83879f227bb0291fc8b45c"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 575",
+          "firstSix": "Nausea may be acute within 24",
+          "sha256": "c9b2b06ca2533725e9f82933d748344056c5e50eacb06111258f845022fcf8d6"
+        }
+      ]
+    },
+    "study/88s/row/c8330d58fa8a6600a66d@89520eadf30dff8a903e961ce8f88c6ea12e0d7840b407a37d2858dd8ea3de10": {
+      "source": "guidelines/PubMed-22072065-Extermann-2012-CRASH-chemo-toxicity-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Grade 4 hematologic H or grade",
+      "sha256": "4c94bb6fbed51501e80158df78f049ea6fba1ae2e020743c66f9a905825e6c26",
+      "also": [
+        {
+          "source": "guidelines/PubMed-22072065-Extermann-2012-CRASH-chemo-toxicity-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The best model included the 4",
+          "sha256": "eab82192917df87df6c99ab3f6ce31b2d2435f84bb6a80c57d00ae7224ffcb7a"
+        },
+        {
+          "source": "guidelines/PubMed-22072065-Extermann-2012-CRASH-chemo-toxicity-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The 4 latter predictors provided the",
+          "sha256": "6e9af1ccce4bc006c1cc30e551fd36f3ba16e581120d44c41c31fd69bdaaaee0"
+        }
+      ]
+    },
+    "study/88s/row/e0d25ed93fcb7596811d@b5ca8c4fb915d7526b911837691e2dfffa15713b13f5c7b57ca154021c9ff234": {
+      "source": "Harrison 22e",
+      "locator": "p. 756",
+      "firstSix": "NEUROLOGIC DYSFUNCTION Delayed radiation CNS toxicity",
+      "sha256": "5b19d5a0b8478b138d9d8bf1c42d35f04f471849052412b5cc60be26c0477d63"
+    },
+    "study/88s/sentence/ee4ca02f77911c7e76ce@ee4ca02f77911c7e76cecf2e0147e3e276afb49e2b04da2b89a977b76146eba5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "To identify patients who are likely",
+      "sha256": "fb4c6b38baa09cb2d739eea7b86d002d439adf5f24978a5572f214cc2353f8af"
+    },
+    "study/88s/row/0b484c0f224e45409787@e91bd1976b9fb9b1ddc1463ac8412a5ca8658e4dd7e7ea7e376b683484974416": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Corticosteroids are a useful adjunct to",
+      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 299",
+          "firstSix": "LIN Motion sickness inner ear disease",
+          "sha256": "3cede14d077d18b1ab369b14ae6879ec6a985d9ece95f26000413ca672355449"
+        }
+      ]
+    },
+    "study/88s/row/1c1b4c49ff18d29e6986@f0d481f6882b390ef503ef4cc6867c27799fe613502533054b02437decae4187": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "In one study by the Cancer",
+      "sha256": "0dec568cac7bf1b7634bcd368fa1b1c67f543ef422b630d539e052b9bf37fa56",
+      "also": [
+        {
+          "source": "guidelines/PubMed-21810685-Hurria-2011-CARG-chemo-toxicity-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "In total 500 patients with a",
+          "sha256": "a26d0cc928bdc368ce998e46f1fa6ff299f45397e5ea5f2716cbd243dd2883b0"
+        }
+      ]
+    },
+    "study/88s/row/c8330d58fa8a6600a66d@a91b5c86e0f253b999c384185616f1bb43b5535c17b5822a31601adaa600773b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "In another study the Chemotherapy Risk",
+      "sha256": "258dd089031b898b1974cbb46cc6d57e1672127958885382ce8419dff56381c8",
+      "also": [
+        {
+          "source": "guidelines/PubMed-22072065-Extermann-2012-CRASH-chemo-toxicity-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "The authors conducted a prospective multicentric",
+          "sha256": "5927c3912014af732e50c68a69b1eaf93244143e37e518cde54ae165888ef75c"
+        }
+      ]
+    },
+    "study/88s/sentence/578a566a3035efa47728@9cbefdcd453b7a514a6e09dbcb8d4c6c2039db872b9e544f44778c0607be315a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "We recommend checking thyroid-stimulating hormone TSH",
+      "sha256": "0850a1f21c8a0876706b368955994203b996549fea0f305145ccad68175a83cf"
+    },
+    "study/88s/sentence/0eb786da710f0f060de6@0eb786da710f0f060de689152ae728316c64c91501c6b9199ecdfbc25fd70471": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "irAEs can affect almost every organ",
+      "sha256": "29f2305fc7a9dd9a92a4b1ab6faa69dafc59fb9d961fc40625d8560231a5835f"
+    },
+    "study/88s/row/c04365d735c1f1f865e2@16aa4811693c5c0a221fc2b452185fd8a3eecd6543681b9522844ed80d8f6733": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "For depression treatment selective serotonin reuptake",
+      "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
+    },
+    "study/88s/row/74c02d623123448002c8@74c02d623123448002c8f83a8ff7809f58c8fe45f2e6e44541d8532df043c09a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
+      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
+    },
+    "study/88s/row/1c1b4c49ff18d29e6986@9eee699403d6a72a334c76b4e921de1268a065ec4dcc464af774573aab5f6eff": {
+      "source": "guidelines/PubMed-21810685-Hurria-2011-CARG-chemo-toxicity-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A scoring system in which the",
+      "sha256": "503395c6677a25daa16c5d401004eba8746312985c2e7bb67e6f68d61060ebf8"
+    },
+    "study/88s/row/6cf8f6fc6f0e499bf778@a50bfaa15b61f402fad97a378f9cd21258400ace1ad2a3d1bde07ca799fca494": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "Radiation to the oral pharynx and",
+      "sha256": "792691d1be3eb9ea8bfe74d145abb6facf7a3795fb72fe928fdf0f0c3ccb4a69"
+    },
+    "study/88s/sentence/67919768695eafec21f3@67919768695eafec21f3746892b9f0a9bda27445f5a932c64bad5a552ec39d18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "irAEs can affect almost every organ",
+      "sha256": "29f2305fc7a9dd9a92a4b1ab6faa69dafc59fb9d961fc40625d8560231a5835f"
+    },
+    "study/88s/sentence/5395be1f7e0970c54ab9@5395be1f7e0970c54ab92eff10f1ed92b80714e74adf87d5092ac47ba03414a6": {
+      "source": "guidelines/MoH-me-health-2026-geriatric-consultation-comprehensive-geriatric-assessment-triggers-page-18.12.2023-Hebrew.html",
+      "locator": "section: המלצות ההערכה הגריאטרית המקיפה",
+      "firstSix": "ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית",
+      "sha256": "e31dfc91b11bb3424d4aaf519ad29a50036cfea85530cd581842331a3ec98d9a"
+    },
+    "study/88s/sentence/122c0bfd454e605f0742@122c0bfd454e605f0742f40b0e595cf8fcf4da6ce8da66023db8f89c2ae4d6b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "The appropriate setting is usually determined",
+      "sha256": "ca52d915e1306cc214f3bfc432a83ae6a0c3b5e9b801ab8dc6e470d6303a0096"
+    },
+    "study/88s/row/0b484c0f224e45409787@995dd1043058dc1246dde7cd820edf01e4fae7c1b32c364b5c16204f2f959f1f": {
+      "source": "Harrison 22e",
+      "locator": "p. 298",
+      "firstSix": "D antagonists treat emesis evoked by",
+      "sha256": "e7bb822a853af93044f7ef7f3bb37e05adf7c48c4064736b3a43af2d14dd67fc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 297",
+          "firstSix": "The area postrema in the medulla",
+          "sha256": "357ae766efcec1534c8c39bcc484dea9f51a64407e3e5f0964a79e8aae3e7cba"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 299",
+          "firstSix": "LIN Motion sickness inner ear disease",
+          "sha256": "3cede14d077d18b1ab369b14ae6879ec6a985d9ece95f26000413ca672355449"
+        }
+      ]
+    },
+    "study/88s/row/2a125d8dd26301c9d720@f4557fd0851776bcd9c4edde852c70e3c918740853c3e08eab1899db7b265671": {
+      "source": "Harrison 22e",
+      "locator": "p. 299",
+      "firstSix": "Metoclopramide causes irreversible movement disorders like",
+      "sha256": "6739ef29eb6047fa7c06679ed08bf24b9af624e7a57c659c2812516e3823bd6f"
+    },
+    "study/88s/sentence/08dac16b1fc51bea011d@08dac16b1fc51bea011d9aa8b5d74ab2dfb1ed63a23702c39ba02a9ef87bae2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 365",
+      "firstSix": "4 Can the patient appreciate the",
+      "sha256": "c9d1471e2eef4b41fb9b195b8f6628f9d023a34c1593f77382aec5073c3086bd"
+    },
+    "study/88s/sentence/e4e6181f6141fb48ce4e@e4e6181f6141fb48ce4ed09ae8443c3242af8472c79cdb812b488877252b6633": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "AADLs refer to the ability to",
+      "sha256": "ccc0d67282acc08b38e1cb7f4ba145076254a0ad24ef9054a2c2e60bd589981d"
+    },
+    "study/88s/sentence/2da2a13d91bd79e5a90b@2da2a13d91bd79e5a90bd389cb4b051c46cf485d60d43c86e8172890d1c6994c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "The etiology of fatigue is multifold",
+      "sha256": "7bd1eb35ef215fc999da883dbf6d3f70cfedd741e89613632dfa7dc30a196510"
+    },
+    "study/88s/sentence/0e42eb5d19eb216bc385@0e42eb5d19eb216bc385c6eafe3f104f71a10796d9fc2996aa08554d93a1339a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "Overall AML in older patients is",
+      "sha256": "015a2a0324a37a19d167e5bb8a4fd318ec4393bbe8106de3e98c027ebc7c712d"
+    },
+    "study/88s/sentence/7ce31d4a4cd22743c74d@7ce31d4a4cd22743c74da79a401f3e3cbdf359ace5ba1ba29b75dfff9c0995b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy is more",
+      "sha256": "740c66075231c4df147f47e99d5fca417e43f55e3a916be69d5c39a9a7db20ca"
+    },
+    "study/88s/sentence/3aa30964d3843da248c6@3aa30964d3843da248c61e394e70d8041eb5fca875e42358361cac59ecceaabe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "The only undisputed risk factors for",
+      "sha256": "0bd0ac555a22dff991309ea9a45ec0e6055f09a46fc9f210a5fcb92e8bc658a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1449",
+          "firstSix": "ESOPHAGEAL CANCER Squamous cell carcinomas and",
+          "sha256": "a54c7c9b86f80d50f3d4eaec1a283ca367d0cd2c4f16bec8c9f6df9195a4a973"
+        }
+      ]
+    },
+    "study/88s/sentence/bbe270c12378ef94a5dc@bbe270c12378ef94a5dca5c2a21d79f777f0b0c4d5033af6f3a4ca76dca57add": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1393",
+          "firstSix": "A CGA is increasingly being utilized",
+          "sha256": "3d25b9d857693e4d0527928c8fe0ba79d77859d73ec527d8c07ef5b890bee728"
+        }
+      ]
+    },
+    "study/88s/row/6d9445cab89144255ecd@6d9445cab89144255ecdbea4ee25af561f982fba8e149ed26a844062de812dbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "In patients with non-small-cell lung cancer",
+      "sha256": "40c2492a665e28882edd49aa9f8ab535491400066e0d3db2185d1a12f46488e2"
+    },
+    "study/88s/row/635b529cbc034ff504f8@f528e63b8e0473ea686609e3690db300659888c1e9aec6412c5a97ebb5b9339c": {
+      "source": "guidelines/PMC11935266-2024-guidelines-radiation-induced-bladder-injury-fulltext.xml",
+      "locator": "section: DEFINITION",
+      "firstSix": "Acute radiation induced bladder injury is",
+      "sha256": "e87474d935a52f16f5bed60793a893b4635a5b07bd21fc086491e748c8684c0d"
+    },
+    "study/88s/sentence/80e29a2460099ff0e00a@80e29a2460099ff0e00a91ba001a6061e2c716722b91818a7bdb00859c7aeace": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "irAEs can affect almost every organ",
+      "sha256": "29f2305fc7a9dd9a92a4b1ab6faa69dafc59fb9d961fc40625d8560231a5835f"
+    },
+    "study/88s/row/bd9c12003ca4446c0cac@bd9c12003ca4446c0cac2f8808b55c15fda34cee3a711e1f395456a691d2dbf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "For primary brain tumors shorter courses",
+      "sha256": "10b30bf7a350ae24386ac0d9f08aee368cbe99b00a2bcd9585f53c3a4eed4923"
+    },
+    "study/88s/sentence/211b0a73de268bd1d712@211b0a73de268bd1d71208c01433d3b335e256740271c542cff4130b5d995e03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "The CGA can identify patients age",
+      "sha256": "1c1703845d4e71cfb8a9bdcbbe0cb95680ab6238b711803fe5930abe9ce70e9b"
+    },
+    "study/88s/row/2d12867d433437999d8e@8ff653409986d56db7e8d1b272f0c2b777a04ae9398dcab4fa35ff9e4683424e": {
+      "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "100 2nd appearance 75 3rd appearance",
+      "sha256": "81fabfaac1f69adb6f8f3ccfbbaaacb769f752cbafe9473a680e242276807ac2"
+    },
+    "study/88s/row/35238927b70fd9db3b72@03e3311e2f246f51137670c8fd4002c4d67eaa29e8d121c6611bef4a5fcd20fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
+      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
+    },
+    "study/88s/row/bfa338798ef04597ab15@f8aba29c2420115a9c6085753a01578d3c9ee56307ff8e3d0b405c973d4d79fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "One recent study evaluated the comparative",
+      "sha256": "09df80cfcc943c7464db2272dda9cb08acf377db1221a7b8f4aa40e5977dc6cd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1391",
+          "firstSix": "Palonosetron was more effective in controlling",
+          "sha256": "733ba6494f8f4d7ee4b3bb8cd480447e065f287e0044a8f8aa71f4abe971b986"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1391",
+          "firstSix": "Corticosteroids are a useful adjunct to",
+          "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6"
+        }
+      ]
+    },
+    "study/88s/row/35238927b70fd9db3b72@2c1e7358dcfeaa9702312cff50dea9dab934e13f40906d5a44818d37ac7b6d55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
+      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
+    },
+    "study/88s/sentence/a3be7262c00b0992aa3b@a3be7262c00b0992aa3b09e8b9519ad57fee38021009ef3f1c5548714b908e6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Does not require visual tasks",
+      "sha256": "1e46789e84074237adf717538ace35505573878eabfe8aba1c6106c027b827e6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 122",
+          "firstSix": "Requires paid certification at https www.mocatest.org",
+          "sha256": "282517413f3d843599d26fd0fefcb1cb9a518ab2dd078e552f62c0e969c4b710"
+        }
+      ]
+    },
+    "study/88s/sentence/dacc0a71f045b9cdef3b@dacc0a71f045b9cdef3b38da65019da2a0a3e92ee6ed3593f5a632d869b5748e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Reduced-intensity conditioning RIC for allogeneic HCT",
+      "sha256": "d0eadb01fd26465bb463334863a72e4edd6e568bdd9ad32c3ca29a2d46e328a4"
+    },
+    "study/88s/sentence/4d9036dc9afdc38b1bb5@4d9036dc9afdc38b1bb599516956fbe4423d3ba74fe76c9ca723d5dc106ea008": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "For breast cancer some studies show",
+      "sha256": "b3e365d384ace216a0d880e1db4d8c9a309150b03ad38ad75a75aad8ff66d6e2"
+    },
+    "study/88s/sentence/8b78c2aa9e3a5e1dff12@8b78c2aa9e3a5e1dff120501e4ea6024e54d92b2520779a7695e7c343571fcb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Corticosteroids are a useful adjunct to",
+      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6"
+    },
+    "study/88s/sentence/a9de5110ccfd14468989@a9de5110ccfd14468989969739372dad6d7667638302b7e72cf42604dc651299": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מי מהחולים הבאים יפיק תועלת מבדיקת",
+      "sha256": "6780b4eebaa9c55cb4f76cdc1603f18d6f80fc8311c0f93945522673394606e7"
+    },
+    "study/88s/sentence/4d13ac83200dc508113d@4d13ac83200dc508113dfb2975ebe1c69638805b114f4c7aae5f98a7f39153d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
+    },
+    "study/88s/row/1c1b4c49ff18d29e6986@0d28c306820a5f86b5cfbc321b5ec0c5680aa3c0a0cba8dcac09103351cf696c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "This model identified older adults at",
+      "sha256": "3a80126be74b8d186fcc062335f0722bcabb0387289e32fb0952be0fcc0b0516"
+    },
+    "study/88s/row/c8330d58fa8a6600a66d@3b3eb344963bdd4a58894d727f9431bc1299447970938eece7284a70ffb017d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "In another study the Chemotherapy Risk",
+      "sha256": "258dd089031b898b1974cbb46cc6d57e1672127958885382ce8419dff56381c8"
+    },
+    "study/88s/row/635b529cbc034ff504f8@14d3d6c7c0b4ad007268454648d1260368db99bfa68b3b52de3b26f8e3e3bef7": {
+      "source": "Harrison 22e",
+      "locator": "p. 554",
+      "firstSix": "Other late vascular effects include chronic",
+      "sha256": "372e5f8cb611bf0a64870749e7d5490447d7017ca946d5094df4747fc40f5037",
+      "also": [
+        {
+          "source": "guidelines/PMC11935266-2024-guidelines-radiation-induced-bladder-injury-fulltext.xml",
+          "locator": "section: DEFINITION",
+          "firstSix": "Late radiation induced bladder injury can",
+          "sha256": "cfb0852bd3358fcd6ba8cd1dec16bbe382d5517b68e4dc9559134b5a1682ebe2"
+        }
+      ]
+    },
+    "study/88s/row/6cf8f6fc6f0e499bf778@6c326bb161a64280a6532a8f7c069335b9c070a9ccd79e83852487a17c038cee": {
+      "source": "Harrison 22e",
+      "locator": "p. 554",
+      "firstSix": "Radiation of the head and neck",
+      "sha256": "e97a63e8d8b29b1c426d6bb3435195cceca4e3e3665b8b70bf4268bdac0326fb"
+    },
+    "study/88s/row/35238927b70fd9db3b72@bdc1ff3609473d585bfe51fbd738705c234087888665851da20543531d0799ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
+      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
+    },
+    "study/88s/row/e0d25ed93fcb7596811d@b61ea97564f098fc85f54ed61b602468f8ac41df09497c0eca10504bb8e25213": {
+      "source": "Harrison 22e",
+      "locator": "p. 756",
+      "firstSix": "Chronic late radiation injury occurs 9",
+      "sha256": "aae878e3f552d349c1e8d7e7db99c7272d5418721cc7b89618f7603ee3997a0a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 756",
+          "firstSix": "In adult cancers patients over the",
+          "sha256": "cd78305da153333030209845c9b2c0ec32c27e3596d27367096e20bffef70e43"
+        }
+      ]
+    },
+    "study/88s/row/e4851e169e2afb5ccf91@b4b7cccf39820d3d0a814a049ecb99072be79b4efc1422f920a5726ff3be3fa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Approximately 10 of all prostate cancer",
+      "sha256": "52d85b659e29b5c39d1f13b5197431c4ff56b1f5b89699a08788820a3876a88f"
+    },
+    "study/88s/sentence/413269c98a582c7d14b8@413269c98a582c7d14b8c09e6d88b5688531f17b56493e8731e615fe812da0e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "These studies demonstrate that CGA-guided interventions",
+      "sha256": "828d73323332da2f6d3ed8466540986a253de57918390eca8054d6dda0760986",
+      "also": [
+        {
+          "source": "guidelines/PubMed-34741815-Mohile-2021-GAP70-Lancet-abstract.txt",
+          "locator": "section: INTERPRETATION",
+          "firstSix": "A geriatric assessment intervention for older",
+          "sha256": "1760642d780c38cb96a22468f0f2b3f4738888d209da55abcdbbacc696aecfee"
+        }
+      ]
+    },
+    "study/88s/sentence/39f5c26b5282b176c66a@39f5c26b5282b176c66a04e5acb66d23ddba9fd7f0a62adde95518e3cf77da06": {
+      "source": "guidelines/ESPEN-2025-Clinical-Nutrition-in-Surgery-update.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "Weight loss 10 15 within six",
+      "sha256": "de4a91be27a39ffaef7c3053fbd8b35f51bc4bda3e988c1b4bb8df680c163e14",
+      "also": [
+        {
+          "source": "guidelines/ESPEN-2025-Clinical-Nutrition-in-Surgery-update.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "Recommendation 20 Patients with severe malnutrition",
+          "sha256": "fd0f520f30b250096634ef4ec18a1078bee80ae4d6962aeb020d8958b1910c06"
+        },
+        {
+          "source": "guidelines/ESPEN-2025-Clinical-Nutrition-in-Surgery-update.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "High metabolic risk has been define",
+          "sha256": "6396bf3ddce67d0d1c3190f0847d579d151ab8fdbc35db39f9a19f6bcb3b08f0"
+        }
+      ]
+    },
+    "study/88s/sentence/d265b00f9dacaabc2d01@ad554e2fa5b938d7d622deebe1ee00250b7e83dbe2534828da3100d9a7e3c7c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Treatment of fatigue is to treat",
+      "sha256": "dbe3524c51539b6b6bde142f4c7557093172ac2ef5a929c3cccf90940d27bb8d"
+    },
+    "study/88s/sentence/20f04307ef72deedfc59@20f04307ef72deedfc59452c34a61d66926d9c3c1e0f4f4d387b6534145ef154": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Side effects of impotence breast tenderness",
+      "sha256": "433055481955b96fbcfdbd019d258fa0ba7959712e5e8c67cdc6eef924f9e22e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 701",
+          "firstSix": "Agents that lower testosterone are associated",
+          "sha256": "1fa3bc8d4d3248be2f9eca9256b6ec2fa81fe8128b79ab2e5b9763a1196e2cbe"
+        },
+        {
+          "source": "guidelines/PubMed-31268539-Jayadevappa-2019-ADT-dementia-abstract.txt",
+          "locator": "section: CONCLUSIONS AND RELEVANCE",
+          "firstSix": "Among elderly patients with prostate cancer",
+          "sha256": "e4c70260d7ab6f8170c7c402da5f5d1923aee39e4a509cfdeecb1aa9d12cc411"
+        }
+      ]
+    },
+    "study/88s/sentence/1266a5ce9a2aba116992@1266a5ce9a2aba1169925287d48fd62455b3991322c8a795037fd754cfc6a91d": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Haloperidol ב",
+      "sha256": "64bb79188d76fc2df536e7c49d23025178ebf40a42a560f940b442c934acabf2",
+      "also": [
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "11א",
+          "sha256": "0cc99589f6689849962e6c8ba3b7a69f2688fe9b95eea4cb1dd882736c588780"
+        }
+      ]
+    },
+    "study/88s/row/4ffc33e6d5384a47b8bb@d6f99d7daf0a5c836a3976e4e3dc58ba9ac022a5f120c3ab06044b3f55f98a81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "For depression treatment selective serotonin reuptake",
+      "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
+    },
+    "study/88s/row/de1427e76fa37bfcfe35@ad547bf43102e0c482ad2b98b94c1674110b5cee74d8a95113dea7f61568e6e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "In fact routine symptom assessment and",
+      "sha256": "a9a13d994c539502319b1b21694ce3407427c3de7c76f91a290429c2eaefe1e4"
+    },
+    "study/88s/sentence/53c9921f78412c1e55aa@8d29e52d27deb1cd5462c682ab8f5c8e2f8f65b5f7de4d06d4a7143bcafbc0c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "In fact routine symptom assessment and",
+      "sha256": "a9a13d994c539502319b1b21694ce3407427c3de7c76f91a290429c2eaefe1e4"
+    },
+    "study/88s/row/1b0ec5e5a3d3546dfc00@89308df38ad35074c0469b195f87a1ff1f960bcc508a376d62c241cc13e2c295": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Atrial fibrillation heart failure low Dosage",
+      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Moderate Strong Kidney/urinary tract Urinary incontinence",
+          "sha256": "3fedbf1a29e19d81def4e321add96883d6eb178020b757e80720755aa4633a2e"
+        }
+      ]
+    },
+    "study/88s/row/4ffc33e6d5384a47b8bb@b5803afff5cfcc57a34ec7bbcf0a1ad6ee49ed79d26d6f0c406b3e4a1a988b17": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Atrial fibrillation heart failure low Dosage",
+      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "Some SSRIs such as paroxetine have",
+          "sha256": "b62a08d99ce4ecb4f4fca2f225b38bb4ae79f16288e96bc9363f16f241ee0b4d"
+        }
+      ]
+    },
+    "study/88s/sentence/ae9c31cfdbc72543c80e@ae9c31cfdbc72543c80e8312b55bc35d0b28af00a4f2b93d219d46dfc83356fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 559",
+      "firstSix": "The BiTe antibody blinatumomab was constructed",
+      "sha256": "24e3dcdfd4ef0bbae066fd59ab452953a36be9508da9194125acbe0db903ba42"
+    },
+    "study/88s/row/7ec02afb0486f86a9be5@87c2ec90f1c0dffbdb7b68c133e5a687e369c1cea56018703e5bceeac024f070": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Bone-directed therapy should be given to",
+      "sha256": "54f5625f473dff0b77819b7fc6b918e428a8ceedf0aa102fdb8ee751219dddfc"
+    },
+    "study/88s/row/541493a3594fde384be3@541493a3594fde384be3cd5ad7188b3e68162d6bb549b989e8bb2e3a05d18c46": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בדיקת סקר ללבלב לגבר בן65 בריא",
+      "sha256": "b7a98f31265c82a794a3fae27a7a94ce2ad69b9e88c4c3791bcdf05b642a03b2",
+      "also": [
+        {
+          "source": "subspecialty/2022_key.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "7ג",
+          "sha256": "4c4e8945bff63d7dc7080bb2fbab0e667eb301f8af35231a0799560ddbe10020"
+        },
+        {
+          "source": "guidelines/PMC7295005-CAPS-2020-Goggins-Gut-familial-pancreatic-cancer-surveillance-fulltext.xml",
+          "locator": "section: Who should be screened?",
+          "firstSix": "The number of first and second-degree",
+          "sha256": "363d48ca22f834aaa335ec53d63cd3065f071f1943038db284d813566e991502"
+        }
+      ]
+    },
+    "study/88s/row/0f61d95a0db1c6b6e4c4@0f61d95a0db1c6b6e4c4b6556633c19cadd3b9600766d7a2f4b9b5b5b36dc761": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "In older adults with breast cancer",
+      "sha256": "9a1683f4fc76ac2696d393a92e993e6b7f09af5a7fa0ccdc4ca8f425f3b3f544"
+    },
+    "study/88s/row/5bcff6a56786ca0ff636@3226b645ea0a4031ed894a5577799bd98f560e7962ce0024dc042b9e5b4a9ee5": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html",
+      "locator": "section: מתי בודקים",
+      "firstSix": "אחת לשנתיים מעל גיל 50 או",
+      "sha256": "721cfa964a3304e9c38dee2fc567bd8f68b817d115f30d73ca10bd4d5e512b91",
+      "also": [
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html",
+          "locator": "section: מי מממן",
+          "firstSix": "מידע נוסף על יתר לחץ דם",
+          "sha256": "3c15396e6811d3cae181216157a5ab195fb2591dba4eccb3b83e0c6786e5e0d7"
+        }
+      ]
+    },
+    "study/88s/row/547d056baea8cc07d1d7@003fd58bef2e45786359552c9377f3e7f938055769d387e240d02bde61d66cdd": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "The adverse reactions leading to discontinuation",
+      "sha256": "39d099c578d2989c87c3fc5286ad245c48fc0ca1eb85bbe62a156c2f5cefcaa2"
+    },
+    "study/88s/row/7208ccb0b36a074249e6@fa34d199f2d9baf1b16b5d614e8b04218aedc3bc63d76e641a097c416c759269": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "Radiation pneumonitis usu ally develops 2-6",
+      "sha256": "c94ff66ab182811ea57eedfe6377ec61235531cafdec845c0b1205fa3fd39d54"
+    },
+    "study/88s/sentence/41e86af396d6dbaa3a97@41e86af396d6dbaa3a97150556d275794d161888be7ba86d01ec6eed02319868": {
+      "source": "guidelines/ESPEN-2025-Clinical-Nutrition-in-Surgery-update.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "A period of 10 14 days",
+      "sha256": "ff470b076c932f5a52f0f8c482735290835404706f61f0c94dbcfbc1b0310f5f",
+      "also": [
+        {
+          "source": "guidelines/ESPEN-2025-Clinical-Nutrition-in-Surgery-update.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "Recommendation 21 Oral/enteral tube delivery shall",
+          "sha256": "48523b8dc88b686ab3e0646d0d28794d742fd046f1d72f444257963ba15b3844"
+        }
+      ]
+    },
+    "study/88s/sentence/1d746d186d5b420bd7f8@1d746d186d5b420bd7f83828ba1d60c0e7957072be887afa27e895347e1e5fcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "However for patients with cancer mirtazapine",
+      "sha256": "91e69e5690c6e7661158e59acf7e2b2312fa1a2c5827a287dcf86e64075c416e"
+    },
+    "study/88s/row/7208ccb0b36a074249e6@fbe5067a7f5bcfd25310c28306f69e08ced100c3c1b3407f2285e0d78ab566ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 753",
+      "firstSix": "Chronic constrictive pericarditis and cardiac valvular",
+      "sha256": "998ba576da7b3bedb62a577987bfcb96d90ee6423e9a91ebeb228d6b91b8e3ea",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 753",
+          "firstSix": "Radiation is associated with premature coronary",
+          "sha256": "370b3982caa36aa7452ec0d7b47707953c7fb5b4271ece158303e6c07fe88ee6"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 755",
+          "firstSix": "Any organ in the treatment field",
+          "sha256": "ea2b586a07a6337f2690d2e064a481f8700c1409af84c1defa1ff829a3274c28"
+        }
+      ]
+    },
+    "study/88s/sentence/933ec99237c15ca8646d@933ec99237c15ca8646dff7dc6086885132027e5efa7d46dd4f43b8d7a8988b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Also there is a decrease in",
+      "sha256": "3510fc2d71e5a712705d9569c50634047177ba6225eaa94e486e8646ecb5eb91",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1390",
+          "firstSix": "Caution must be exercised when administering",
+          "sha256": "9d8ca9c096a1ef97361800aae8727c3626ea20c6e043eafb7c025d41cb64dfab"
+        }
+      ]
+    },
+    "study/88s/sentence/9e77a75b95b29ac280f5@9e77a75b95b29ac280f5ba9de0080249e050d49ebf1202a2f16f7adcd8bd67fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy is more",
+      "sha256": "740c66075231c4df147f47e99d5fca417e43f55e3a916be69d5c39a9a7db20ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy is less",
+          "sha256": "eebc0c7733315b2f724d88ec27100ecbb112897cbb6093cdc03969a6eb36625f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy approximates the",
+          "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
+        }
+      ]
+    },
+    "study/88s/sentence/36cb2a6f3af057ae276b@36cb2a6f3af057ae276b06e507f1b3aa6610daa79fec499b7635ffed545b0fde": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "הטיפול יכול לגרום לירידה בלחץ הדם",
+      "sha256": "ae3c5cec212e22ada2ade62104a5ec2e9d6f058d8fbf3a4204df8a256fb7376d",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "הומלץ לו על טיפולandrogendeprivation therapy בזריקותGNRH",
+          "sha256": "d5eb32f7422c41885fe1acd3a4f6a66161e9fba93b7d7d3196da74e745a53954"
+        }
+      ]
+    },
+    "study/88s/sentence/93793d39efc36bb6406d@93793d39efc36bb6406dc923ec705fee025052018de256a935bc094ed94c4fa0": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בת70 וא בחנה לאחרונה עם כולנגיוקרצינומה",
+      "sha256": "a84e85731cec1d2a14d8ea6abe60b56537709ce8277ff4a4200f1c85ea01ff68",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "תלונתה העיקרית היא בחילה אשר לא",
+          "sha256": "34cb0b273a988c98492063c3d2285cf33e98c95ed51761ca1ba094cb609b4358"
+        },
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "באנמנזה מעבירה גזים שוללת עצירות או",
+          "sha256": "583154c9a9f5a21210b0c919f2ea742a51ad473824c773a7f52dda3396f201fb"
+        }
+      ]
+    },
+    "study/88s/row/7208ccb0b36a074249e6@d14426bf750dd2c00a63211e869fa5fea26072c9fc534c7f89c94c0de3cfbfd2": {
+      "source": "basic/2022/questions.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "כל התופעות הבאות יכולות להיות משניות",
+      "sha256": "702ebc13cb07445ab3b3cdf3821200e9912166f4abc252a1314fbad93ebf8575",
+      "also": [
+        {
+          "source": "basic/2022/questions.pdf",
+          "locator": "PDF p. 54",
+          "firstSix": "lung emphysema ג",
+          "sha256": "8479c5b3dd39a07cfd3339373fc0634233446385f7f29ac8b55a4489af616982"
+        }
+      ]
+    },
+    "study/88s/sentence/491bb5c1ba55998aff0a@491bb5c1ba55998aff0a62f48a1222c5901189521d230318509c0e79b1e73619": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אם למטופל יש דיכאון סביר לתת",
+      "sha256": "36551c7f825a7e598d721e0ee976ec2bc05877e3bea7efe7e306020189cad18e",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "המטופל תשוש מדווח על תאבון ירוד",
+          "sha256": "600de230a6e129c6e4ffa64561b4ecb980b02b0d182858bb454138772b660df1"
+        },
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "בן 81 עם סרטן ריאות מתקדם",
+          "sha256": "482ce6c925492c658ad7ebc5faa49e8f8d56202b287f7432d5b1ec4d0e7843a2"
+        }
+      ]
+    },
+    "study/88s/row/cee391e22fea170b9854@b5632080b815344af3115939ec7279b6e25e062eeb1941c0a24fb21dc6356ddd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "A range of single intervention strategies",
+      "sha256": "8cf5735c16ccd3c58ba89adacd6951dd7559f55bc1c0eeab45eece900e295bc7"
+    },
+    "study/88s/row/e4851e169e2afb5ccf91@d42da793b01da7692b8687a7507f21a5ff7fbc7d407275ec0874eaeeb8bb66a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 695",
+      "firstSix": "E EPIDEMIOLOGY Epidemiologic studies show that",
+      "sha256": "b43dea826532ef5dcde079b19cb6f6d7563684e680fd95fe611e1f1e851e3d3b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 695",
+          "firstSix": "Risk is greatest for those whose",
+          "sha256": "44cc5d6dea86b65e25d5b9641f5547f51a62959481e4f6298e0e68f9af9e9aed"
+        }
+      ]
+    },
+    "study/88s/sentence/5e96ec76cb8eaf5febd4@5e96ec76cb8eaf5febd473226e7ad6d582ffe67e5ebe734faf1f85f11d426a8d": {
+      "source": "hams/Hams8e-ch41-Geriatric-Oncology.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Studies have shown that patients with",
+      "sha256": "2a9e87bd7b4a4f0940b94680f6b4c0d0bfde6490e0085e95630f5bf9ddf4a1b8"
+    },
+    "study/88s/sentence/756855a13253243f5c26@756855a13253243f5c26be845228d2ea9fd071fe07bf653b715de1f40b18c720": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "Both of these randomized double-blind placebo-controlled",
+      "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "The PCPT and the Reduction by",
+          "sha256": "7608705926b4b773d73cc21ac7f046e71b435f01aaeb946bbbf07bb57e091f80"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "5α-Reductase Inhibitors Finasteride blocks the actions",
+          "sha256": "4dcba8e1ef372b8629ab28d62759681a86d100957357d17b63878541baac3195"
+        }
+      ]
+    },
+    "study/88s/sentence/a7fd8bd2f123d452e933@a7fd8bd2f123d452e933c96b7e197c3479e020c445b7c25ee4ea74487b46d6d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "The CGA identifies clinically significant aging-related",
+      "sha256": "806f1ef7fe3d579d454ad6adf365aa5c9e795c744dd894aa39041e5eb93b854d"
+    },
+    "study/88s/sentence/2c3676660f16fc06fc40@2c3676660f16fc06fc40e438b82944667ecc4f34ff2384c856c6a374e242f113": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The mortality benefit is small and",
+      "sha256": "935607c5fc60ce6881403d76c892ca893592b4056d39aef433f971c849618e2b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Prostate Cancer Screening Although prostate-specific antigen",
+          "sha256": "2575b51b0ffb605d61b00882fc8024224b40a4c7c4f25e2f58705c5b23f5a67e"
+        }
+      ]
+    },
+    "study/88s/sentence/188b87fbb50953bd7866@48261d66f942afebf8652c8b66b8b0e28628ed42c00386108a7241a82d6c0f0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 575",
+      "firstSix": "Some practice guidelines have endorsed its",
+      "sha256": "92bc8f0023a9f505bc5567424e5be2316b8ed1a02b9225934260163ae89c2bc3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 575",
+          "firstSix": "Olanzapine an atypical antipsychotic acting at",
+          "sha256": "b1b9c519b3cd9822cce82121f36026e2607bcf357dfab12009e82141e682b378"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 509",
+          "firstSix": "Olanzapine appears to be the most",
+          "sha256": "b095502e81848b65aeb332bcf758fc63b8fd88258765f5888dc0398990d0e276"
+        }
+      ]
+    },
+    "study/88s/sentence/2c839570f4264ba8e2dc@2c839570f4264ba8e2dca4e2549adfdce10cc405f3ef1b4567af20c2f0a606fa": {
+      "source": "hams/Hams8e-ch41-Geriatric-Oncology.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Studies have shown that patients with",
+      "sha256": "2a9e87bd7b4a4f0940b94680f6b4c0d0bfde6490e0085e95630f5bf9ddf4a1b8"
+    },
+    "study/88s/sentence/0b9d4fe9d4928af4d86c@0b9d4fe9d4928af4d86c32e6ff3cb7adc299b8ea92f6b0301600e1a4af32bd81": {
+      "source": "guidelines/PubMed-34591080-Li-2021-GAIN-JAMAOncol-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Incidence of grade 3 or higher",
+      "sha256": "d92295b11bff4442b8742f5efcdf73ec9afaaa390fa06fa0d40682ece2f8a780",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1388",
+          "firstSix": "Another study a singlecenter randomized controlled",
+          "sha256": "ef97ce19d71fd6d4833d4b65d7dea69f69e6a6e2d78533af5877bfb89d3124c8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1388",
+          "firstSix": "In the usual care arm the",
+          "sha256": "fef88c1a4b63d2879ff304308128bc4718ffd50d838047ae1a9861a6beee154a"
+        }
+      ]
+    },
+    "study/88s/sentence/3892e7cc3f4b02818692@3892e7cc3f4b0281869227cb9b48e3ca037348440a1694497f79a437a3ebb36b": {
+      "source": "guidelines/PubMed-34741815-Mohile-2021-GAP70-Lancet-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "A lower proportion of patients in",
+      "sha256": "9f05f1b20b17b47cb1a395ed3f7e4751031a24e36d9b8321f18ee36785f29854",
+      "also": [
+        {
+          "source": "guidelines/PubMed-34741815-Mohile-2021-GAP70-Lancet-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "The primary outcome was the proportion",
+          "sha256": "c5781135c2cea0bb0fa736633a779e7f508393a43614ee2cf9c71a2b683a14d2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1388",
+          "firstSix": "In one study a cluster randomized",
+          "sha256": "3c6f736ae0ab9b058c01af9c28cc4e2289c3bab1a075dac5b3760dda494269f4"
+        }
+      ]
+    },
+    "study/88s/row/a16f04350e3fd76271d7@754ede26c165a40cce93e914b971e014a907f8d8ee0803a37c3ed4041cfec376": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The authors do not recommend routine",
+      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465"
+    },
+    "study/88s/sentence/818057478273df771cb7@818057478273df771cb7e64a5f0d404367b85004e5bad23dc63e8a4b5766cc3c": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "Practice Point 1.2.2.2 Where more accurate",
+      "sha256": "d20569ba171e00b7b2f52a048c462ed9b97959efd8cdf4bdc06162311ad40572",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 135",
+          "firstSix": "more profound in people with cancer",
+          "sha256": "071adf43f8dbc368bdac414801b238afcb644aebbed039613ed858abe5821106"
+        },
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 63",
+          "firstSix": "Urinary or plasma clearance of exogenous",
+          "sha256": "07889c93d22df4ed4c23c02a467329517802d80e30e34eaf21abcd43ad192a52"
+        }
+      ]
+    },
+    "study/88s/sentence/1ae3dcbcff6e176b01be@1ae3dcbcff6e176b01be2818bc2cb6cf873ad0f03e0a3dd659fdc889851ac343": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Gastrointestinal toxicity",
+      "firstSix": "Administration of infliximab or vedolizumab should",
+      "sha256": "eafd482425bbfe5979bdfe6c5d1d0e4dbd05867f1569d678b7b029816af9a335"
+    },
+    "study/88s/sentence/45c88985a8b13c2cb2a5@45c88985a8b13c2cb2a5a80fbabd49aa49c5bd3cf48b2d638aeeafbac9b36bc7": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Gastrointestinal toxicity",
+      "firstSix": "Administration of infliximab or vedolizumab should",
+      "sha256": "eafd482425bbfe5979bdfe6c5d1d0e4dbd05867f1569d678b7b029816af9a335"
+    },
+    "study/88s/sentence/a3cee93290e13c38c6b2@a3cee93290e13c38c6b2813bf3f3a2462bcac1867ddcd866ec14912e35aa845b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Chemotherapeutic drugs like vincristine vinblastine thalidomide",
+      "sha256": "be021bc48965c8c1c21e9755d397b18d78b099e218b5643b74481c0e4271b6e4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 82",
+          "firstSix": "INTERVENTION Medical treatment of nausea is",
+          "sha256": "a8e0563fda656b295ea81b4d71d4139f63d87622afa37898756cf476980cd1b6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1391",
+          "firstSix": "Avoidance of constipation is also a",
+          "sha256": "05177d513ce093a0a654b1ec831ce52bd08c9a1452c47cdc96159f9d56c9ca5e"
+        }
+      ]
+    },
+    "study/88s/sentence/501de02f3aa4783d5800@501de02f3aa4783d5800330a794ac33fbe8ee9ec195c8a4d2babb504ffa7a5c0": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+          "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+        }
+      ]
+    },
+    "study/88s/sentence/945f283719a96cc624d9@945f283719a96cc624d99950f304589e748b07491af4246c2443093cf1314bab": {
+      "source": "guidelines/IDSA-2016-candidiasis-guideline-Pappas-idsociety-fulltext.html",
+      "locator": "section: Evidence Summary",
+      "firstSix": "The presence of oropharyngeal candidiasis and",
+      "sha256": "fbd8da4ffdbf6b5acf7802573cb18247cc3d313c97696255db54174ed20a4026",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1723",
+          "firstSix": "Diagnosis Diagnosis of oral thrush is",
+          "sha256": "e8b232a5f18a2fb8376a8e614859abccd2bcf05de145560384d965cc979735b5"
+        }
+      ]
+    },
+    "study/88s/sentence/54281255533fdcf1e912@54281255533fdcf1e91236c9f7c3188761fc58516ea49e64844de63cd8558d0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "However for patients with cancer mirtazapine",
+      "sha256": "91e69e5690c6e7661158e59acf7e2b2312fa1a2c5827a287dcf86e64075c416e"
+    },
+    "study/88s/sentence/1cf0d1fb6000df9c6f48@1cf0d1fb6000df9c6f487b7e55fb83229c920b25f6f825f4c36f5808bdbf3c5c": {
+      "source": "guidelines/PubMed-32822490-Shahrokni-2020-geriatric-comanagement-surgery-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "However the adjusted probability of death",
+      "sha256": "22b8467b1d4b9208432e2e85457efa340bb7dda164a21a6ba77dddb280169e5b",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32822490-Shahrokni-2020-geriatric-comanagement-surgery-abstract.txt",
+          "locator": "section: DESIGN, SETTING, AND PARTICIPANTS",
+          "firstSix": "This retrospective cohort study assessed outcomes",
+          "sha256": "e472cc61b135d83d036377c70d214e0985b2194058186afe567bb64fbc84b671"
+        },
+        {
+          "source": "guidelines/PubMed-32822490-Shahrokni-2020-geriatric-comanagement-surgery-abstract.txt",
+          "locator": "section: DESIGN, SETTING, AND PARTICIPANTS",
+          "firstSix": "Patients aged 75 years and older",
+          "sha256": "70a568d7a4e6c51457cfd09d0551c7a8825f5c977f7c5e0b4656082788e340ec"
+        }
+      ]
+    },
+    "study/88s/sentence/1c2cba2dc3974ebb1517@1c2cba2dc3974ebb151768a78805ac408cfd10f4b10a9a7d4fb43a579632ff6c": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        }
+      ]
+    },
+    "study/88s/sentence/a975fbd430140264b5c3@a975fbd430140264b5c31be4f4c0e8dd7a4cc9047abc66709a10c7550ead489d": {
+      "source": "Harrison 22e",
+      "locator": "p. 82",
+      "firstSix": "Specific causes of nausea include metabolic",
+      "sha256": "793c451553ba6cd8fb1141c24e9681781e4b0ee8d5ded08937061d7957c14b1c",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-ondansetron-hydrochloride-IV-openFDA.json",
+          "locator": "section: adverse_reactions",
+          "firstSix": "Gastrointestinal Constipation has been reported in",
+          "sha256": "6745b7194ab07dbabf0f100cf535e058a6a31698d60ba079a4dde5a059efc85e"
+        }
+      ]
+    },
+    "study/88s/sentence/133f2243b13a6ec1e593@133f2243b13a6ec1e59386ecfacc620a3791c59c06b35f261c90b8e0a968305b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "Often it is more appropriate to",
+      "sha256": "53ded70ccb611401b89e817b9d6f6a70fea3f86fde2f5c28828c7841113cb244",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1388",
+          "firstSix": "Additionally complications are more common when",
+          "sha256": "756648d7496a7014fa29d601ec6a44c736053114276c0418c218080e72ea82ba"
+        }
+      ]
+    },
+    "study/88s/sentence/9fd89d4eb1d57e7af68e@9fd89d4eb1d57e7af68e04c20ec17d3b12719d8c86259c35a2c7dff71a5f8ab8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Venlafaxine mirtazapine and bupropion are considered",
+      "sha256": "5e96cfdcf1d5cb773b25d56fcc1832e9363715622dc83d3cef70f02a30e3bbd2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1392",
+          "firstSix": "For depression treatment selective serotonin reuptake",
+          "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
+        }
+      ]
+    },
+    "study/88s/sentence/27774dcd38f3f507f03e@27774dcd38f3f507f03ef2be9a76ae36b2d8d604adc1a3d979501d89c35b1f0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "In addition concomitant administration of drugs",
+      "sha256": "9fc4ded4728007277436921d8c9d2ca3470906987f949bd387a5e54507dcd1e2"
+    },
+    "study/88s/row/6e0efaad91e39448b7b1@8a4ac81726a724bf338cfe20fdf1418cb0a8a45be70fa3a9f6e3e890e5a30d55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy is more",
+      "sha256": "740c66075231c4df147f47e99d5fca417e43f55e3a916be69d5c39a9a7db20ca"
+    },
+    "study/88s/sentence/f1387ace031f2262af2e@f1387ace031f2262af2e9c27b2b98167f6b0c97d54c1ced304f563d6108d11c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 82",
+      "firstSix": "INTERVENTION Medical treatment of nausea is",
+      "sha256": "a8e0563fda656b295ea81b4d71d4139f63d87622afa37898756cf476980cd1b6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 82",
+          "firstSix": "Specific causes of nausea include metabolic",
+          "sha256": "793c451553ba6cd8fb1141c24e9681781e4b0ee8d5ded08937061d7957c14b1c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1391",
+          "firstSix": "Avoidance of constipation is also a",
+          "sha256": "05177d513ce093a0a654b1ec831ce52bd08c9a1452c47cdc96159f9d56c9ca5e"
+        }
+      ]
+    },
+    "study/88s/row/2717df4d5bd5de96b742@a79387114075c1504d2ce7a4331a759a75c14a757b40d9b74132700d2e362ef8": {
+      "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "הבדיקה תבוצע בגברים ונשים בגיל 60",
+      "sha256": "82362ea9f6a2c7bf53e78820d30d5b6745948d56aecc32b71885adf5a333f2d4",
+      "also": [
+        {
+          "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "סקר באמצעות טומוגרפי ה ממוחשבת של",
+          "sha256": "9be6332ceba73a7f2b9675176d2a2bb8fcac12a46a1dfeb35dd8d3f90f4eb5a6"
+        },
+        {
+          "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "1 ט י באדר התשפ ו",
+          "sha256": "954a508795fd8332e213112d29ec8487f5f93b562ee092e8ab86b5c0e362d65e"
+        }
+      ]
+    },
+    "study/88s/row/1b0ec5e5a3d3546dfc00@36879552fc064c2ddacb4bb62a5de7593c50a818267f3407f1049512955a4dad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Nortriptyline or desipramine are used as",
+      "sha256": "2015621ac9e23a1b6aa6a28cf10e945dfb16dbcd430848cce149c2d7a0b4831f"
+    },
+    "study/88s/row/4ffc33e6d5384a47b8bb@8a1a74e8607370e6abf29aee10b5324eed094e3158ddc21583e95c5298009625": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "However for patients with cancer mirtazapine",
+      "sha256": "91e69e5690c6e7661158e59acf7e2b2312fa1a2c5827a287dcf86e64075c416e"
+    },
+    "study/88s/sentence/7d6f3316228af09de4ac@7d6f3316228af09de4ac993bc3a4f843253444a5870d8821586bdcb91589766d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "It is crucial to monitor older",
+      "sha256": "c5df07209cac3d1872d3ae76d64109e450290021407dcd8bc6af57f5af51d58c"
+    },
+    "study/88s/sentence/3a5a61a7287852448438@3a5a61a728785244843898ef41f9c4b260ca909b8c19f1cba89f98addb505f96": {
+      "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Based on recently published RCTs demonstrating",
+      "sha256": "7a914f97bfe2fecd1faccf857c63e3d1e99c3d0870206841d541c074cdf5531b"
+    },
+    "study/88s/sentence/a1703ec450b2817c5ad3@a1703ec450b2817c5ad3d21b52321cc84f559302c50b7299e81a0e3e995790ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Older patients are at risk for",
+      "sha256": "9e0e6af1c95ead389ba75b340844c36c39881a9a349d18508b9bdfa225366a8e"
+    },
+    "study/88s/sentence/6178969f9cdd33f8ca37@6178969f9cdd33f8ca373acde6bf17d32755c52c014e52cbf2954b5cd34de3f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Palliative and Supportive Care Palliative care",
+      "sha256": "ac0cb1da52e3013a5dcb1d5aa9959868639a8c1af87af29c300105687d1c9079",
+      "also": [
+        {
+          "source": "guidelines/PubMed-38748941-Sanders-2024-ASCO-palliative-care-cancer-guideline-update-abstract.txt",
+          "locator": "section: RECOMMENDATIONS",
+          "firstSix": "Oncology clinicians should refer patients with",
+          "sha256": "78a82616db083a4770d2ab92e00fb738a9a0da12b8b22ded2bae5d9fcb84af2a"
+        }
+      ]
+    },
+    "study/88s/sentence/c7d1b364c8f1f8dc2633@c7d1b364c8f1f8dc26335d4d62c23d22ad67196b49c5629870acfb6db522c477": {
+      "source": "guidelines/PubMed-38748941-Sanders-2024-ASCO-palliative-care-cancer-guideline-update-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Oncology clinicians should refer patients with",
+      "sha256": "78a82616db083a4770d2ab92e00fb738a9a0da12b8b22ded2bae5d9fcb84af2a"
+    },
+    "study/88s/row/a16f04350e3fd76271d7@6cbf0c62a671bac0094a3f0512be1d581f0d204dcfd58f634c5a535bc6a809b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The USPSTF and American Cancer Society",
+      "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "The authors do not recommend routine",
+          "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465"
+        }
+      ]
+    },
+    "study/88s/sentence/00f1b28a4f8859f574a4@00f1b28a4f8859f574a48ed975f41217e82af00175351acbed773a444cff2272": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Reduced-intensity conditioning RIC for allogeneic HCT",
+      "sha256": "d0eadb01fd26465bb463334863a72e4edd6e568bdd9ad32c3ca29a2d46e328a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1391",
+          "firstSix": "Historically the associated morbidity and mortality",
+          "sha256": "134c223ff22ba3aa1790681eb0de81eafe3b33ef0fcf1e20ee4107c0535627a6"
+        }
+      ]
+    },
+    "study/88s/row/2717df4d5bd5de96b742@aa49c4dd47e28448fd1f3b757d51f437fb070ca32b068b593d38b4c2be1e1371": {
+      "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקרים של בדיקת סקר תקינה ציוןLung-RADS",
+      "sha256": "4d02ca56d5d69de1b1ef516d6115965dd06b175a63d02c9fca88536ace54d91b"
+    },
+    "study/88s/row/547d056baea8cc07d1d7@9153d84f4f64c13bb266da0a7d75c90721cdbe372d6d7205972a42786fb15488": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Venlafaxine mirtazapine and bupropion are considered",
+      "sha256": "5e96cfdcf1d5cb773b25d56fcc1832e9363715622dc83d3cef70f02a30e3bbd2",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-EffexorXR-venlafaxine-Viatris-2023-openFDA.txt",
+          "locator": "section: WARNING",
+          "firstSix": "The most common side effects of",
+          "sha256": "563d19015c551c069f084baddfd6ad1ac05e44f70804559888afab6e3cf9a3c0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "Serotonin norepinephrine reuptake inhibitors Serotonin norepinephrine",
+          "sha256": "2020cb3620f94032651739c9fc3f538ea797859ebc10d73ecdb63dc9535e512f"
+        }
+      ]
+    },
+    "study/88s/sentence/ac247a0ea6e574a67d45@ac247a0ea6e574a67d4583e3c1205811740ac5a648bd6b523b7c8b00f9460339": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "The CGA can identify patients age",
+      "sha256": "1c1703845d4e71cfb8a9bdcbbe0cb95680ab6238b711803fe5930abe9ce70e9b"
+    },
+    "study/88s/row/cee391e22fea170b9854@ed20d3f0c39827b0d0c05a2ba93325797b04b7f207ca9a20c04759ee3007857d": {
+      "source": "guidelines/PubMed-32663120-ASCO-2020-CIPN-abstract.xml",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Duloxetine is the only agent that",
+      "sha256": "bde10f2128d3991bb66074416f8c15273ac8e8618d966442c5534130f35c187d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1390",
+          "firstSix": "Neurotoxicity secondary to taxanes platinum agents",
+          "sha256": "dfb1da65d9daf8190c61964ba193c6dd52d4639e7a0894ebde33090b081363b1"
+        }
+      ]
+    },
+    "study/88s/row/5bcff6a56786ca0ff636@111eb4530a10f9a3220c8c58fac40f64d9dae3ee62b843d51d7a2c8c9ab2d232": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html",
+      "locator": "section: מי מממן",
+      "firstSix": "מידע נוסף על יתר לחץ דם",
+      "sha256": "3c15396e6811d3cae181216157a5ab195fb2591dba4eccb3b83e0c6786e5e0d7"
+    },
+    "study/88s/sentence/77eed3095302f9ff193d@77eed3095302f9ff193db36e99433b704e4f4c6dce4f88707e40f8219e0811ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "Both the PCPT and REDUCE trials",
+      "sha256": "8532169ec2ee391b4a35451bc8a0f9d5984bba5cf44431b07d78cb1cd71e0b88"
+    },
+    "study/88s/row/1b0ec5e5a3d3546dfc00@62c372f26171cd11001c0308bd4ce4c52adaf6b531476bbde5d828d5ab6e1eeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Nortriptyline or desipramine are used as",
+      "sha256": "2015621ac9e23a1b6aa6a28cf10e945dfb16dbcd430848cce149c2d7a0b4831f"
+    },
+    "study/88s/sentence/b310c5c13b450e44e121@b310c5c13b450e44e121a7cef7290f3861b329c4ea2e6650fd40b1aa625134d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
+    },
+    "study/88s/sentence/ea5c22557559274b1590@ea5c22557559274b159034bf64ce971e4257269e8d3fd66a2520627cd5fa05ab": {
+      "source": "guidelines/PubMed-29782209-Mohile-2018-ASCO-geriatric-oncology-guideline-JCO-abstract.txt",
+      "locator": "section: A(1).",
+      "firstSix": "Either the CARG Cancer and Aging",
+      "sha256": "60b661e4e7c0c302ee66104323d1b504926e8a351ff28bfef3c3f96d0b18871a"
+    },
+    "study/88s/sentence/0c3085a256917de0ceaa@0c3085a256917de0ceaab56304df1179b0f4e7f32eb7ea854d5b9f69d4dafbc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "These studies demonstrate that CGA-guided interventions",
+      "sha256": "828d73323332da2f6d3ed8466540986a253de57918390eca8054d6dda0760986"
+    },
+    "study/88s/sentence/d8ed77cb5e2102132332@d8ed77cb5e21021323328af37f3178f1769f3445b8da59533da0e22167d5d7af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "It is easy to attribute such",
+      "sha256": "dfb10221aeb6f1c205b184f97f99f31d38e8643918c382b87a59ec3f8e1d38ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1385",
+          "firstSix": "The increasing prevalence of findings such",
+          "sha256": "807d8bd0e094b2da1ffd878afdb0c40ebef05592a285bc18dee79183bd3b25db"
+        }
+      ]
+    },
+    "study/88s/sentence/247a88cee67e69ff7cda@247a88cee67e69ff7cda3140364fe61d5470bdb21acc55eaa8509a9b322a4828": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Side effects from hormonal therapies include",
+      "sha256": "9bfe6eb83fb6fd66991b0dc01930379857c5c7c1a2b0792b86e504429ec8aa09"
+    },
+    "study/88s/sentence/a9fb68660933ccb75df4@a9fb68660933ccb75df4a8ce2c133155b281b5d4a52d0e6ff461921da177b3a0": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Consider alternative treatment options if these",
+      "sha256": "3e3dc3bca46e68f328c75ab57ca4ed1460b988b5a2971cbeea085a8247f7facf",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 30",
+          "firstSix": "Denosumab is given as a subcutaneous",
+          "sha256": "f83162145ac1205389cb52f5a42e5975ddeecbf82ceeb8d9a595fc014900c1d7"
+        },
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 30",
+          "firstSix": "The SPC states all patients should",
+          "sha256": "561deceaf2a4e814a1c97961d2194ea1594820d641293d33313b731639943252"
+        }
+      ]
+    },
+    "study/88s/row/7ec02afb0486f86a9be5@3dadc32fa001ae3bd50a3331fa2c5178f951300086107ce7a0454872c0130edf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Bone-directed therapy should be given to",
+      "sha256": "54f5625f473dff0b77819b7fc6b918e428a8ceedf0aa102fdb8ee751219dddfc"
+    },
+    "study/88s/row/6e0efaad91e39448b7b1@7f3821dc4300a71d86b50ff41ca35003b7e136cd063fb1b3f146ecb27fc14c86": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בדיקת סקר לשד לאישה בת72 ברקע",
+      "sha256": "e94e1c024c90d0cff7d91ef101c41947a49127a633df85dca5eb25d545db6a17",
+      "also": [
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html",
+          "locator": "section: מי מממן",
+          "firstSix": "מידע נוסף על יתר לחץ דם",
+          "sha256": "3c15396e6811d3cae181216157a5ab195fb2591dba4eccb3b83e0c6786e5e0d7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy is more",
+          "sha256": "740c66075231c4df147f47e99d5fca417e43f55e3a916be69d5c39a9a7db20ca"
+        }
+      ]
+    },
+    "study/88s/row/7208ccb0b36a074249e6@00670fa24ca840a53bf85eb0b038a1f050d800765d18c9d5eb90f97bad70314d": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "PULMONARY DYSFUNCTION Radiation-induced lung injury presents",
+      "sha256": "5e0aaf1dfd8f23920d8f9a5ca71d7c583017bbffa2ce52453f27b2e6f2b71acd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 596",
+          "firstSix": "Delayed radiation fibrosis may occur years",
+          "sha256": "0337b122fde94581693ff6e6480b29e02a9e98b421b96d25e25ec79222e23d2e"
+        }
+      ]
     }
   },
   "corrections": {
@@ -483763,8 +485937,8 @@
       "change": "96c4cdd8d5cbc9ece130895cb71e314b7a4b65bbdfeb273a7f425aa9333512f1"
     },
     "study/88s": {
-      "issue": "C88-Fried-Audit-B",
-      "change": "ec636499422cdf55cd502e7f9383d325c9f021aef8787abbd9eab57cfe26bfa2"
+      "issue": "summary2-2612/s88/88s",
+      "change": "b5e5b2030806a6c81777840b909e1549f3e8e9072a542b416168693e25848b3e"
     },
     "study/90s": {
       "issue": "U1",
