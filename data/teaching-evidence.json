@@ -302378,12 +302378,6 @@
       "firstSix": "In older patients with diabetes mellitus",
       "sha256": "2245b969e24173f61a74c080ca9273c53b8cdf449cbf604d6f53c2b9054c0f0b"
     },
-    "study/54s/sentence/39e30d91fecc3ba9faa2@39e30d91fecc3ba9faa207120090f47f7ef03a792cbf1fecc71ffb7c058d96c5": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
-      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
-    },
     "study/54s/sentence/52d6e29fc2f3e79e3746@52d6e29fc2f3e79e3746d6e86561216c9714f449b7932efcce82b04f9c830737": {
       "source": "Harrison 22e",
       "locator": "p. 2126",
@@ -302413,12 +302407,6 @@
       "locator": "p. 3206",
       "firstSix": "To avoid exercise-related hyper or hypoglycemia",
       "sha256": "66ba3bd05aa29d7185558c42ea464e750e056595a2429e18f37c85436d3a1220"
-    },
-    "study/54s/sentence/86527b5c9b533ec9582a@86527b5c9b533ec9582a4c197229d392af801af7dd7968853fed7e1961f7b295": {
-      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
-      "locator": "section: טיפים לשילוב פעילות גופנית בשגרה היומית",
-      "firstSix": "פעילות גופנית סדירה היא אחד הדברים",
-      "sha256": "5231ca293de366e584367875d423ab99b0b2584ebece75178fedb502153fb9b9"
     },
     "study/54s/sentence/8dd91a3a35fb301ef027@8dd91a3a35fb301ef027ee8425576d82f05ce0ff5db1b806662b8bcc39c4e1ac": {
       "source": "Hazzard 8e",
@@ -309289,12 +309277,6 @@
       "locator": "p. 1426",
       "firstSix": "Patients with stage II NSCLC including",
       "sha256": "e516f3f2e9c52c71de39de4eabde8c3cb7022288efb5d2f0f898c5869d25b404"
-    },
-    "study/91s/sentence/8ab71db8c06442b2ac39@8ab71db8c06442b2ac39ff1877ac642bf1f09960014d64411354f1caefd3b3b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1422",
-      "firstSix": "Aside from the activating mutations in",
-      "sha256": "8bce0d1ffb98d466bf49f106a9a8d2bd7f760a7144a94142c14fdf6e264c5386"
     },
     "study/91s/sentence/92e301d612e4820c6ac4@92e301d612e4820c6ac4608e41b22101336dfbabeac0e4e10fb201234d960c97": {
       "source": "Harrison 22e",
@@ -320996,6 +320978,1338 @@
       "locator": "p. 1870",
       "firstSix": "Right ventricular hypertrophy due to a",
       "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "study/54s/sentence/4621e9bd705cd92801bf@4621e9bd705cd92801bf3f095565a56edad65d42eb5e69e80498ea3336d9252a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 805",
+      "firstSix": "Combining resistance and aerobic exercise appears",
+      "sha256": "bdf30133a9d449e41f7f219bc2177f76a51620e2d6eed1d3915f6d52db1f27b2"
+    },
+    "study/54s/sentence/27ed675ff7a34244ee96@27ed675ff7a34244ee96819aa15d99827b14e9d820b7a1bd04279b2d7668ee27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 805",
+      "firstSix": "Sedentary behavior includes activities that require",
+      "sha256": "3776abaaa1e2827e8076b1676307d9c09c80eaf6790b2f4084deacabcfb2856c"
+    },
+    "study/54s/sentence/32287880f7b064f63cd5@32287880f7b064f63cd54dabbf01cfde47896fcd6a5f7214ba3f1e27e32e3878": {
+      "source": "Hazzard 8e",
+      "locator": "p. 806",
+      "firstSix": "In older adults the number of",
+      "sha256": "f8d16d5448ae632f2ae5adfa3a9d2e5775ff3eb00ec1eaa18fb7ab9f70743282"
+    },
+    "study/54s/sentence/04268db4a6d58318b162@04268db4a6d58318b162cd7aff35f90895a446c643ac39e9e25c400c3654fff0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "In the past a pre-exercise assessment",
+      "sha256": "22279c86a3c65f72d698605708e561e4ab63a0dbcc77872f423f81f9bf567d26"
+    },
+    "study/54s/sentence/f4d57b27d5207d340bc2@f4d57b27d5207d340bc263d2fa3d941c1b352a0ef62b7d6607e97d3c4866c45d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 806",
+      "firstSix": "The rate of decline in muscle",
+      "sha256": "704e4bf1b1a5dd124fbfe4d2563e7f413bd22d6d01d34b75be1adb91412045e9"
+    },
+    "study/54s/sentence/beee62d0aff387221fbc@beee62d0aff387221fbc8098e94676095874068ec893a010f404a016914680c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 807",
+      "firstSix": "Thus exercise may produce a large",
+      "sha256": "d44ae1ed8f05fcb5c4aa3c315d3b438b6da641a9bfedd0331e92d148cacbffc7"
+    },
+    "study/54s/sentence/5a815805f7efc96ecf05@5a815805f7efc96ecf05b15c759427630f72de502802bf5b809ce96b9972372c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 806",
+      "firstSix": "Skeletal Muscle Strength and Power Aging",
+      "sha256": "9c007b5031380e3c31ae13297d23d40fc13b18769d29013fc7a71f896bbdf380"
+    },
+    "study/54s/sentence/02f5b0a9a755ca33a5fb@02f5b0a9a755ca33a5fb909ea9387e3bbd270d42c6b4157b4a384a9e14b472a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 806",
+      "firstSix": "The rate of decline in muscle",
+      "sha256": "704e4bf1b1a5dd124fbfe4d2563e7f413bd22d6d01d34b75be1adb91412045e9"
+    },
+    "study/54s/sentence/12ffc3ea7c89a2e7ff46@12ffc3ea7c89a2e7ff46beee12c17dd70b86516ebcc8f68f966ec7dfbbc6d394": {
+      "source": "Hazzard 8e",
+      "locator": "p. 806",
+      "firstSix": "To a large extent the age-associated",
+      "sha256": "430a1e3abfc86a16adc17cd879b8efb0828db4d183e31738f7853646bb8235a6"
+    },
+    "study/54s/sentence/e9b2db5def6ca6e13114@e9b2db5def6ca6e1311429126714fd332ae50e72226ff4a461961bf51e8bebfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 807",
+      "firstSix": "In contrast to the overwhelming evidence",
+      "sha256": "8a4b86377b312721321af2d9a86b2911785d5116865caff7a2f1353a283caf50"
+    },
+    "study/54s/sentence/9b3da7bdf1df3b8d260f@9b3da7bdf1df3b8d260fd450a635ed54b040e495c11d4880fb2e43afc05739c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "These conditions include unstable angina uncontrolled",
+      "sha256": "22de73bd2515072b601a055f3a4bcaaf374218a39a9273d18715c73265e63b49"
+    },
+    "study/54s/sentence/491316e688ee7ff42a1d@491316e688ee7ff42a1d7f66d5bd4e2d352253f60559dca135b72b890abb4866": {
+      "source": "Hazzard 8e",
+      "locator": "p. 808",
+      "firstSix": "Because of the reported benefit of",
+      "sha256": "f01d7c8d7a0be7bc8a8f1594c0393581ce4211ca229435339bd6d92d93ba79c8"
+    },
+    "study/54s/sentence/2f8d56b8b31922954f0b@2f8d56b8b31922954f0b5123b8c9591985bb9efe0a1af7ac61ff98c43b49f0fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 807",
+      "firstSix": "Both short bouts and longer continuous",
+      "sha256": "235421c71535c54f165507dfe38051354f5a50d48234f5d97d24e426a9637ae9"
+    },
+    "study/54s/sentence/1121694409e581d388a8@1121694409e581d388a8e90ebac39190d7d79ebcc0ab2511702467a92de763ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 808",
+      "firstSix": "Because walking is effective in improving",
+      "sha256": "5d404ef6e4026b40d2cb4285105a7bdf8158a5a79add15aca7430693c9db6351"
+    },
+    "study/54s/sentence/fc4036caa246f2ff2317@fc4036caa246f2ff231708723992767261f28c58a00b7751115d131c0e26e356": {
+      "source": "Hazzard 8e",
+      "locator": "p. 808",
+      "firstSix": "However the data are insufficient particularly",
+      "sha256": "3726f5ac73c729347e2ed22e6ecf7f3e33970ac2c84dc6d949c67253dcccbff2"
+    },
+    "study/54s/sentence/4945afc24f28bb651258@4945afc24f28bb651258c4a0e1ae6b1695bd2d56e12e7c79cefa1e390148fbbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "Aerobic exercise training programs effectively lower",
+      "sha256": "3e79cba9ca19c3bb642c21c57f6e6d3ea0466ece42e57c723f84c35709576b6d"
+    },
+    "study/54s/sentence/72f56e176458b55fc2fb@72f56e176458b55fc2fba7a415c16170f5a4f025e6d96e11621f29d4d3a07694": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Eccentric exercise eg lowering a weight",
+      "sha256": "132d67c4baa7949df678fa2763d06cefb21fa425015aab444a809a3866c3f32d"
+    },
+    "study/54s/sentence/38c519905f7e3d0fbb0a@38c519905f7e3d0fbb0a88b3e114ecfc61c100b4ca43f0b6bf1a64d564a937df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "Although there are limited data comparing",
+      "sha256": "f3926e6b99116c6caf2f9b57455cd1cdb0b9051d834b340318930f1700603a84"
+    },
+    "study/54s/sentence/653a2678f9266cdbca96@653a2678f9266cdbca964f23e2d0b41627f9550b8bf733dd55ecf65ccee7d931": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "For example weight loss alone or",
+      "sha256": "0f764550c9c3903621990e1a3c969f48f439cd7725d8250d3c2257c99513d959"
+    },
+    "study/54s/sentence/d1a606f68f7a3d0153da@d1a606f68f7a3d0153dacadb153e7a754ce3cfceb11667f3b9a28098920d35e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "The mechanisms underlying the blood pressure",
+      "sha256": "6ae81c7f297af3f9796d2a229116574aa5c0bf04b4e4e0215e53f85a4060524a"
+    },
+    "study/54s/sentence/07f21c4772e194c9ea4f@07f21c4772e194c9ea4fd169d800069fc63aa2f1144f31240eb2eea51ef59ab9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Patients with proliferative retinopathy should avoid",
+      "sha256": "049e523ae4bb70d70b114c8083c88c0fbb81894bc4c350a67ac47354815d7679"
+    },
+    "study/54s/sentence/b0039917e038c4ffae02@b0039917e038c4ffae0217be239d9a117d0b5c02984dc565b5c21e67a17fc78d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "However with low to moderate-intensity strength",
+      "sha256": "668764174e67d031dc31c5ee7fd07603d6b3e8d5ba7bbacf79d4c770a4b88b0a"
+    },
+    "study/54s/sentence/eeb560b09a87b805ef98@eeb560b09a87b805ef98fe5690e27471e6832a71f9424bcb801f97ced6fceb02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 810",
+      "firstSix": "While weight loss alone can improve",
+      "sha256": "0fe42f1293be7c9d9c151a0d61d73c10b72b05a9022307477f05b561361e3251"
+    },
+    "study/54s/sentence/ef46050ecacb274fa835@ef46050ecacb274fa83569380cc293e4735b4852c225414c9a1677a9557346f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 810",
+      "firstSix": "They have also identified that 1",
+      "sha256": "8fa3949501d3c96d5a9e0d7d23b1a7ebf25f60c2cbe125b01f8ad6eb1b291aa9"
+    },
+    "study/54s/sentence/c4c12ff4a94ef3413801@c4c12ff4a94ef341380136cff0ab262752027b286ee9a241d5c8c4fe68693d6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 810",
+      "firstSix": "While weight loss alone can improve",
+      "sha256": "0fe42f1293be7c9d9c151a0d61d73c10b72b05a9022307477f05b561361e3251"
+    },
+    "study/54s/sentence/4227c867aa9601dc33ba@4227c867aa9601dc33ba387993becc6f38c950a0d457977dd353d801c5201139": {
+      "source": "Hazzard 8e",
+      "locator": "p. 810",
+      "firstSix": "They compared 52 weeks of weight",
+      "sha256": "077733114b7defdc39bc6a54acbe0febb7eff455b40a8866e2f02a77b1e74315"
+    },
+    "study/54s/sentence/367d3254f6f0ba9362ad@367d3254f6f0ba9362adb1ad9e14e33ff71d79e705ad260a28be3f6029f7b363": {
+      "source": "Hazzard 8e",
+      "locator": "p. 811",
+      "firstSix": "Analysis of 11 exercise intervention studies",
+      "sha256": "0871f5f0d8b893eaf5d2ce9e815178b4703700b38bffc71ae703d8156c23eaf5"
+    },
+    "study/54s/sentence/db421c559c6d575228df@db421c559c6d575228df4fa594b12030e8c3e4fa6cc5524a13ab9c28488db2e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 811",
+      "firstSix": "The Erlangen Fitness and Osteoporosis Prevention",
+      "sha256": "f3a35030e7e676182ecbe406331ee22843ee5bbf684f6ac73c681e76cba7d8e7"
+    },
+    "study/54s/sentence/1726503bddd0883d908d@1726503bddd0883d908d79cc76ef3fdcbcfcd24097d62ac801aeb7c6e5e45e7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 812",
+      "firstSix": "Exercise appears to improve function in",
+      "sha256": "e5e2f8cf3a95437ddb0e06e0f7a192216b8efffc27be4ad2ee65a50d633945a6"
+    },
+    "study/54s/sentence/c6d42ccc0f7386c5acba@c6d42ccc0f7386c5acba47ee26f5393bbe086a951a48d7fe52792597b0baf2f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 812",
+      "firstSix": "These findings suggest that physical activity",
+      "sha256": "3f8bcaf13e7e5daf5de60d4d4342e98e6c7d4fb2bf025415d6b6cf1709a4e7be"
+    },
+    "study/54s/sentence/a853086e8d6477f93d71@a853086e8d6477f93d71f773205b97af3af7e942af024069143a127afafebdbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 812",
+      "firstSix": "Exercise appears to improve function in",
+      "sha256": "e5e2f8cf3a95437ddb0e06e0f7a192216b8efffc27be4ad2ee65a50d633945a6"
+    },
+    "study/54s/sentence/965251662f15f08c4d4f@965251662f15f08c4d4f11e59cf84a5dc3728184a4ab16c3d7a53fd4467e01a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 811",
+      "firstSix": "The effects of exercise appear to",
+      "sha256": "3f1b1b84911df7d5bc227a0b3162e0b9b5a384878fc5a6438e741218e8d32b17"
+    },
+    "study/54s/sentence/bee0f9729edf01594478@bee0f9729edf015944784d95e8ee204cecef540ebe2f3457ebe5345162d875e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 812",
+      "firstSix": "The effects of frequency of exercise",
+      "sha256": "0c66ad611da0dabc308aa416f0695ade8cfa31b0a45356a25d0a19009abf45ec"
+    },
+    "study/54s/sentence/f834936f93fdc6caff77@f834936f93fdc6caff777edb887ab401d4536a60e0cc6b14f6f3f3c3f2bc92d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 812",
+      "firstSix": "Higher levels of cardiorespiratory fitness and",
+      "sha256": "adb1f8ca8ebdc4ec8ead551bcf24efa578bc95a84574522f10c4eadc388f432f"
+    },
+    "study/54s/sentence/1464a72bca70396357d9@1464a72bca70396357d9ddbea63861ba4e66952ec76983bb5ed1fb292723113d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Physical activity and exercise recommendations for",
+      "sha256": "0d6da5e229d802e245df08c5e557550654693137b1348ceebf2772103f3f8536"
+    },
+    "study/54s/sentence/05994e65b5efc9ba200b@05994e65b5efc9ba200bfbb3e0567ddf6e48f96d7ae2e082331b3036d8f16ca3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Overuse injuries involving soft tissues are",
+      "sha256": "2fe7e73f666146db87500da5b9c081ae5c391fc663fe76d979c40fecec14107c"
+    },
+    "study/54s/sentence/0a8a3ae773944561f76c@0a8a3ae773944561f76c8800c3527931f3f26457fdf36e1e14da0f98bf5529db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "The geriatric medicine axiom of start",
+      "sha256": "750dd131e29b9b646b24e2a130f62de732f1398702857b0738caa6880effd51d"
+    },
+    "study/54s/sentence/3da1e2e0fde7c4154d07@3da1e2e0fde7c4154d0755e81060b3f0793f2a7f5a40bcd01ffa556a50925476": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "In the past a pre-exercise assessment",
+      "sha256": "22279c86a3c65f72d698605708e561e4ab63a0dbcc77872f423f81f9bf567d26"
+    },
+    "study/54s/sentence/0c067c04079b6415eff8@0c067c04079b6415eff886ba678e1634df6f28f86ba1caac499d09d83b50f66c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Overuse injuries involving soft tissues are",
+      "sha256": "2fe7e73f666146db87500da5b9c081ae5c391fc663fe76d979c40fecec14107c"
+    },
+    "study/54s/sentence/5cb2332af3ed48b409b5@5cb2332af3ed48b409b59c14b3bd3516cc2953c3b2e737af28cc90cf099d7b94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Eccentric exercise eg lowering a weight",
+      "sha256": "132d67c4baa7949df678fa2763d06cefb21fa425015aab444a809a3866c3f32d"
+    },
+    "study/54s/sentence/83a6baa7e118c67c7c7a@83a6baa7e118c67c7c7a791026130f238aa43bb2a9ea745138f6e590bd4d2ccd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "The prevalence of asymptomatic coronary artery",
+      "sha256": "40be56a25cff4e8865e735eca1463cca09ee5200a7e4ee89272e59ecba5c4dd7"
+    },
+    "study/54s/sentence/a7b96fed63b011f9ce69@a7b96fed63b011f9ce694d9bb854c58db70c284ed897cfbd5c23319b998ebc40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Appropriate warm-up and cool-down periods as",
+      "sha256": "1298e0b87d1644f7c37a1fd1d3a9a99b79daac6fdc3933e23563ae20d1b510b7"
+    },
+    "study/54s/sentence/7df335b00aa5f3a89582@7df335b00aa5f3a89582493f56ed869adfbe6a91cd0f0c24898d83e2e7962d56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "This problem may be reduced by",
+      "sha256": "f75991b1ddae579ea5477e066adccb120bf7f2729f36e3e59ff19fa297f2803c"
+    },
+    "study/54s/sentence/0c3856e18a93b8e6d8c8@0c3856e18a93b8e6d8c8f53918e8a4a87819a43583c752eb472f00ea04104bfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Muscle-strengthening activities and/or balance training may",
+      "sha256": "32c16c6117bec99b883364cf6376a867236366607e8c951a76c7328a862e919b"
+    },
+    "study/54s/sentence/1c16b95e75f0b52c3eb4@1c16b95e75f0b52c3eb437dba14ea64740691c62105ca8f1151a6ae4272c5479": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "The geriatric medicine axiom of start",
+      "sha256": "750dd131e29b9b646b24e2a130f62de732f1398702857b0738caa6880effd51d"
+    },
+    "study/54s/sentence/a698550ce1c540aa50bf@a698550ce1c540aa50bf9fd9460c735a2ce8b7cd6968e19e65e539eb11571bde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "The specific modifications for older adults",
+      "sha256": "2f3b0d52fe85ea0491b035e6931cc12ee1f173911e5435abd85a74ee8c002d1a"
+    },
+    "study/54s/sentence/ded3e5efffaa598e4690@ded3e5efffaa598e4690fe294b787c55898f73c235a5d5641b2d249b3fd42f31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "The specific modifications for older adults",
+      "sha256": "2f3b0d52fe85ea0491b035e6931cc12ee1f173911e5435abd85a74ee8c002d1a"
+    },
+    "study/54s/sentence/9b027f3544e1d50c0288@9b027f3544e1d50c028800d93bc0f50a0beeb1056b1f04847da985b7f1b387a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "Over 80 of adults age 60",
+      "sha256": "1d231842beb8ec96bc20fbb1dd7133ce57f77eb9d9228eccc1c06660317c6041"
+    },
+    "study/54s/row/0de3baf3acd35e6f4d5a@34b5cbdd675ab703232f063e38a83e31b009316973eee64e4232b0a5b18dfd0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 811",
+      "firstSix": "A reduced risk of colon cancer",
+      "sha256": "2225fa9c4e0cc069ff44397ce0c78375a1278fb34fee7ca029389579c1d007fa"
+    },
+    "study/54s/row/0de3baf3acd35e6f4d5a@bcafbec57beabcc6fefd4ca6681bdefdf46db09ea1dcbd7fdf6ea092b69c7240": {
+      "source": "Hazzard 8e",
+      "locator": "p. 811",
+      "firstSix": "Among patients with colon cancer any",
+      "sha256": "8120635208bb18380d12da18074e0ea1c97ee5ce1745f044b50addec79e91f43"
+    },
+    "study/54s/row/0de3baf3acd35e6f4d5a@28513451ee15f8260bc522ba39fcb8a361024560c627b1231f38989a86371d73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 811",
+      "firstSix": "Moderate to high levels of postdiagnosis",
+      "sha256": "470b37938171ab86f7429084d7288e27ce680d21af17fa5373aa0c19c5e71539"
+    },
+    "study/54s/diagram/1cf86296aed3e2aaa2c3@1cf86296aed3e2aaa2c3dd2a38c9371825915be29bddb15b262d29ddff6e2bb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "These conditions include unstable angina uncontrolled",
+      "sha256": "22de73bd2515072b601a055f3a4bcaaf374218a39a9273d18715c73265e63b49"
+    },
+    "study/54s/diagram/842a1fba9404bb150097@842a1fba9404bb150097cff1f842860768cdc0ba54b3e33c596d4e3472fee993": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "These conditions include unstable angina uncontrolled",
+      "sha256": "22de73bd2515072b601a055f3a4bcaaf374218a39a9273d18715c73265e63b49"
+    },
+    "study/54s/diagram/92d836c255397789f58b@c7ec009b185e9168ef488fe55ad37af8b18951077b5351436d2fb6a92f2b008b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "These conditions include unstable angina uncontrolled",
+      "sha256": "22de73bd2515072b601a055f3a4bcaaf374218a39a9273d18715c73265e63b49"
+    },
+    "study/54s/diagram/92d836c255397789f58b@16a35b4717caa0715d6e3d4935ec9245a212da5cf10a828b5f5a59e42d650fb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "These conditions include unstable angina uncontrolled",
+      "sha256": "22de73bd2515072b601a055f3a4bcaaf374218a39a9273d18715c73265e63b49"
+    },
+    "study/54s/diagram/e99c2dd67b7a4d8e4a47@dfc6bbd3539eedede44846ce24eaea89f2acab11869af157ae84d4c3924bf789": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "In the past a pre-exercise assessment",
+      "sha256": "22279c86a3c65f72d698605708e561e4ab63a0dbcc77872f423f81f9bf567d26"
+    },
+    "study/54s/diagram/e99c2dd67b7a4d8e4a47@6c39f6e850cb35c54e2a1a24fada0dc664747c28e8319b1e39ecac0df1e943f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "It is appropriate for patients to",
+      "sha256": "8104710ea484867ecbfeccf4bc69c6a5b8619a261ae386055571328d7688b10c"
+    },
+    "study/54s/diagram/e99c2dd67b7a4d8e4a47@96586975370a73d7149321a1f41895cf4d7770a52f52d24407654c2ba4b62b5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "In older patients with diabetes mellitus",
+      "sha256": "2245b969e24173f61a74c080ca9273c53b8cdf449cbf604d6f53c2b9054c0f0b"
+    },
+    "study/54s/diagram/e99c2dd67b7a4d8e4a47@9d1039e96593dac79cb682e7ad3af2d71cb1b9c00fe295090cd45010d5e1c1d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Patients with proliferative retinopathy should avoid",
+      "sha256": "049e523ae4bb70d70b114c8083c88c0fbb81894bc4c350a67ac47354815d7679"
+    },
+    "study/54s/diagram/100990873fba09eff485@982068a070fd51347e6a2dfc8f785a39f61cd6a4b88b4be92f6d1ac022522265": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "Provision of written exercise prescriptions from",
+      "sha256": "182fdc94c319a33e35cd8beda10be8df4a64d0f6887f9fabbf3414b2ccb06062"
+    },
+    "study/54s/diagram/100990873fba09eff485@97be153b3ce329fdd8020eb4c283d27362d95698a746e76ceb977c1884f086de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "Because the physical activity goals may",
+      "sha256": "d3f50a5c7ffa735952db2a3798f1b21d198cf42a69727bae49745a65410cbc7b"
+    },
+    "study/54s/diagram/3e07cc4e5ed269052e69@3e07cc4e5ed269052e692d7f3d17160842a3096bb2dafbbc8a2fb81828120e98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 805",
+      "firstSix": "Among adults older than 60 years",
+      "sha256": "05d2012913d543dae3f4fb9a4212ef99e032e687c312087a89c4605fdbfde5ef"
+    },
+    "study/54s/diagram/1f4a1e1e43a9a43cffd1@d78811be2d5b895f7cfe2585216d760795df468e605df2737d93b7c5bb3b4ce1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Perform 1 moderate-intensity endurance activities at",
+      "sha256": "c7a38e218642eb443710814ddf9a8a604670f2bdfcaceaad5c1d6f371c22e395"
+    },
+    "study/54s/diagram/1f4a1e1e43a9a43cffd1@fcbd10874c281936bed43865d9fb08224993a0753f2f41eea74eb9642c708ef3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "The specific modifications for older adults",
+      "sha256": "2f3b0d52fe85ea0491b035e6931cc12ee1f173911e5435abd85a74ee8c002d1a"
+    },
+    "study/54s/diagram/d0db5ee1d96cda95fe8f@12d65cf36c6a8d4e4a71f49f2ca31f2fcf21e20f1fdd3710d8f07f164454b498": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "The specific modifications for older adults",
+      "sha256": "2f3b0d52fe85ea0491b035e6931cc12ee1f173911e5435abd85a74ee8c002d1a"
+    },
+    "study/54s/diagram/d0db5ee1d96cda95fe8f@86d16f2223c5ba20117753d2aa033032419112df7f5b24366d49b84dec3a35f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "Muscle-strengthening activities and/or balance training may",
+      "sha256": "32c16c6117bec99b883364cf6376a867236366607e8c951a76c7328a862e919b"
+    },
+    "study/54s/diagram/ca8a55e2f5d8610b0341@ca8a55e2f5d8610b034171cf0843fffc4ac8d2e2d20e2f710c55ad17afe39a82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 814",
+      "firstSix": "This problem may be reduced by",
+      "sha256": "f75991b1ddae579ea5477e066adccb120bf7f2729f36e3e59ff19fa297f2803c"
+    },
+    "study/54s/row/4f5b39cd141d8bcaaa14@4f5b39cd141d8bcaaa1401e5379ec976e64f87880096659cf0204087bd84b5d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 808",
+      "firstSix": "Supervised aerobic exercise training is associated",
+      "sha256": "3ebc56a56859978a62f1bb4df22b164a7426c7e7d4d73a5f870a711591523b56"
+    },
+    "study/54s/row/c39477fd7f29d068d3ec@78c8a5369d364967f68257fea5684a3be3a0eba9bd96e49ea6741241a512b6ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "In older patients with diabetes mellitus",
+      "sha256": "2245b969e24173f61a74c080ca9273c53b8cdf449cbf604d6f53c2b9054c0f0b"
+    },
+    "study/54s/row/c39477fd7f29d068d3ec@0c1138065359f758416c79576b5cfc64b1a931782aef5538d110e0edc4c5fba3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "In older patients with diabetes mellitus",
+      "sha256": "2245b969e24173f61a74c080ca9273c53b8cdf449cbf604d6f53c2b9054c0f0b"
+    },
+    "study/54s/sentence/9438276d77706f32df3c@9438276d77706f32df3c71f65c8bedf57278c109b7cdc480a38206ce2715dc28": {
+      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
+      "locator": "section: תרגילים בישיבה - הציוד היחידי הנדרש הוא כיסא יציב",
+      "firstSix": "גם פעילות גופנית מועטה עדיפה על",
+      "sha256": "6b75a3699f9d1deca16c36c3938f8b5e1234fc9df223935389d07511037845f9"
+    },
+    "study/54s/sentence/5a85fc4be61ea89d8da3@5a85fc4be61ea89d8da324004ee3e30891554708862a29606040a7b63ebfc855": {
+      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
+      "locator": "section: טיפים לשילוב פעילות גופנית בשגרה היומית",
+      "firstSix": "התאימו את משך האימון ואת העצימות",
+      "sha256": "dbce26b5c7cf755ce5aa8a772d574e5f39ad2f4c261a5c218abfdcc7ee550346"
+    },
+    "study/54s/sentence/9c24b342d1f5158b6ff0@9c24b342d1f5158b6ff0be94d107ce8240205c6ddbfe61323ed7b0299ac31584": {
+      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
+      "locator": "section: טיפים לשילוב פעילות גופנית בשגרה היומית",
+      "firstSix": "כדאי להתחיל לאט ולהגביר את הקצב",
+      "sha256": "63f24e6907ed61339520f1eef924ddd1f4a6222a554fecbf87cffb2a7646822d"
+    },
+    "study/54s/sentence/2ea3db10464842ab33ad@2ea3db10464842ab33ad25a1173c516dda56e78aa23cd248e70ce5ac543b2e15": {
+      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
+      "locator": "section: תרגילים בישיבה - הציוד היחידי הנדרש הוא כיסא יציב",
+      "firstSix": "להוסיף מרחק הליכה למשל ללכת למכולת",
+      "sha256": "2bd8f5f635c7dd53d384ce987eb62621f985b274c613b73781735ac682e17337"
+    },
+    "study/54s/sentence/059bd8f676bdbc94c151@059bd8f676bdbc94c15169159ba22a59ee861945df3aa4651420cd2bb3cec46e": {
+      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
+      "locator": "section: טיפים לשילוב פעילות גופנית בשגרה היומית",
+      "firstSix": "הקפידו על כללי בטיחות לבוש נוח",
+      "sha256": "df5e87e6c68030cb1df62bae48b97e2cefd9c2e6b6bcce7313fcef43800cbd9f"
+    },
+    "study/54s/sentence/9b01c35f86cff65f1968@9b01c35f86cff65f196820b806026acc13d0fb238548ea2f74e9c6e8deee5c24": {
+      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
+      "locator": "section: טיפים לשילוב פעילות גופנית בשגרה היומית",
+      "firstSix": "התאמנו עם חברים",
+      "sha256": "00e025ada4ce3f1aa8a1ee059f28abf87b6496ab27ade2fe809b03021cd58203"
+    },
+    "study/54s/sentence/6199f347dca41a866c2b@6199f347dca41a866c2b4450223498247457c425544d7b572ab4349d2855b429": {
+      "source": "guidelines/MOH-personal-exercise-older-adult-page-2026.html",
+      "locator": "section: להיות בתנועה, גם בבית",
+      "firstSix": "יש תרגילים שאפשר לבצע מהבית https",
+      "sha256": "8e19e191b762c7b6c9fcf0817c126f7e41c5e5f52b503d1de2e4e06b62406c54"
+    },
+    "study/54s/sentence/a4a99e6fbd3473f60359@a4a99e6fbd3473f603593e25580285019952f10960b88a5ba40577990f8d8000": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מבחינת ירידה במשקל בגיל זה אין",
+      "sha256": "aa0eaeb7825abc6f651296f5fbcfd8af26fc50e9624b6c0720816795f24a6621"
+    },
+    "study/54s/sentence/804652540b443d0fd4ae@804652540b443d0fd4aeb1395c60ae3adb5534a34e07f0ba6a2ea08502bcb897": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בישיבה ובעמידה בגלל סכנת אורטוסטטיזם",
+      "sha256": "c54f253fd90afbf2966b9fe84e57910182e54eb95780837ead82167dcd762c3b"
+    },
+    "study/54s/sentence/2d32137eb03f7635e328@2d32137eb03f7635e328d1ac8ac1a32a7453c04315c0f930a05ecd7f6b7c1e39": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "עם זאת יש לשקול קבוצת חוסמי",
+      "sha256": "dd4d141b1daacf475bf87731e2fbb881173b87df01c7be147dc4ade80141fa49"
+    },
+    "study/71s/sentence/a5c3c886724cc9ec5b56@a5c3c886724cc9ec5b56da9df73d0c8c43224f6e7dbeb1ad9b10d794db995d19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1089",
+      "firstSix": "They felt this responsibility to begin",
+      "sha256": "54f6801ac7a966f656e5e83bcdfd0f2acf1e468c4b60df214e3f2c500b3ad7a0"
+    },
+    "study/71s/sentence/de629da87ddd12c5b715@de629da87ddd12c5b715947572e747e6c2e1c0ab01deb52ffc9874df76ded551": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1090",
+      "firstSix": "TABLE 71-1 PROVIDER BARRIERS AND SUGGESTED",
+      "sha256": "fdeaa92053af444ed3b9773422a2923cc9cd57cbb3a3e3e0eb0a27f98e532278"
+    },
+    "study/71s/sentence/97bfbcab393d29a3f4c2@97bfbcab393d29a3f4c2e7ddbaff446fb6a661f05da1dfe4970858a2f2215a9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1090",
+      "firstSix": "TABLE 71-1 PROVIDER BARRIERS AND SUGGESTED",
+      "sha256": "fdeaa92053af444ed3b9773422a2923cc9cd57cbb3a3e3e0eb0a27f98e532278"
+    },
+    "study/71s/sentence/cef9748abd76976d7d64@cef9748abd76976d7d6400fe978cadc69b7e9e11ed31e38661277eb83d4d2a81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1090",
+      "firstSix": "TABLE 71-1 PROVIDER BARRIERS AND SUGGESTED",
+      "sha256": "fdeaa92053af444ed3b9773422a2923cc9cd57cbb3a3e3e0eb0a27f98e532278"
+    },
+    "study/71s/sentence/7fef1fad913185bd63de@7fef1fad913185bd63de5ae6da92561d311c3f53fb84dd452e7a451b588ca27f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1090",
+      "firstSix": "TABLE 71-1 PROVIDER BARRIERS AND SUGGESTED",
+      "sha256": "fdeaa92053af444ed3b9773422a2923cc9cd57cbb3a3e3e0eb0a27f98e532278"
+    },
+    "study/71s/sentence/c90c48c31600b695feb6@c90c48c31600b695feb69521957d7621c96774905e3bf415b883d7e6ff5262a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "This ASK-TELL-ASK cycle is often repeated",
+      "sha256": "ed61b33ca09f5b2bd2d8f791f8ecc424042856201e0ca2b9d6deef690740af81"
+    },
+    "study/71s/sentence/ddb7a9bf2f37daf4e15a@ddb7a9bf2f37daf4e15a456bb21159fe800b3b6a486863a2ca9df01768b09ca1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "This ASK-TELL-ASK cycle is often repeated",
+      "sha256": "ed61b33ca09f5b2bd2d8f791f8ecc424042856201e0ca2b9d6deef690740af81"
+    },
+    "study/71s/sentence/8072e463928085f47b6e@1c7d27f740f7f8891c9dd635fe8bee25283994cbb48612ae7160e61cca6250de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "An easy way to ask is",
+      "sha256": "14704e7195df44e2dc0fdc3a6b12bb30023eac808b328333511c2985fa921b78"
+    },
+    "study/71s/sentence/8cd9359a68b2003cb6c3@8cd9359a68b2003cb6c3b41ee15f1557195357bc88c3af24e311bae1d2ed6910": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "This ASK-TELL-ASK cycle is often repeated",
+      "sha256": "ed61b33ca09f5b2bd2d8f791f8ecc424042856201e0ca2b9d6deef690740af81"
+    },
+    "study/71s/sentence/55512f032110109b5e5f@55512f032110109b5e5fd1eb3d53fe43714ce09136f04f1315d5df74ae089ea0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "Responding to emotional cues is a",
+      "sha256": "5cabfbf54f40ab729c859c6c7b62f3096379a67b3dd6e5ac6ed451635182b092"
+    },
+    "study/71s/sentence/5a71a32514ebabc2a5c2@5a71a32514ebabc2a5c23c430e7d53a214298b524fc3a612f553ac6185cad159": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1092",
+      "firstSix": "This is also an opportune time",
+      "sha256": "ee7feb0e5ecee73d7735669ba2bcefe4b1bfb997054081ec2a3de0252b305c5e"
+    },
+    "study/71s/sentence/cf883a1474ad25b1c84a@cf883a1474ad25b1c84af137c1337a2b286639fba6dfe2cc9c13e2877dae9fd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1092",
+      "firstSix": "Keep lips at the patient's face",
+      "sha256": "77b4b787cf2af7119c0187c5be33a2bfbc137a15a46edfd7db1fea60497427c0"
+    },
+    "study/71s/sentence/6971819f8ee0a7c526f9@6971819f8ee0a7c526f9fce24fa0037c7713fc91931fcc4080732df940f5f1a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1092",
+      "firstSix": "Avoid shouting as speaking loudly raises",
+      "sha256": "5af1d347a6ffbefa3bb5a3e526da5fd1e529a78a769ffe6e8af20cff2fd34ee2"
+    },
+    "study/71s/sentence/9dbbba96f8bdcae19750@9dbbba96f8bdcae19750afee94cbb137ed79de6c51b2382d95f3c5f7ece0c8c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "First background information should be obtained",
+      "sha256": "fc42d36be75ee9d051faae03e40a66076061aa6f471222341a7940dfea565828"
+    },
+    "study/71s/sentence/171635a8dfdee5f30e23@171635a8dfdee5f30e230e5a18f3ade839c3b1c22681ed06a32bba506ae6845b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1092",
+      "firstSix": "In a study of 323 health",
+      "sha256": "c3313e7b4e2be0aa6fece8b46f30228cdaad6b62618c2e762d550160f0e78820"
+    },
+    "study/71s/sentence/51e2c2978b2bff81d3fa@51e2c2978b2bff81d3fa582cd3d799d1c549b01fbf05fe52ef822dcf66612d8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1092",
+      "firstSix": "In a study of 323 health",
+      "sha256": "c3313e7b4e2be0aa6fece8b46f30228cdaad6b62618c2e762d550160f0e78820"
+    },
+    "study/71s/sentence/a10a57748bf8c4247e7c@a10a57748bf8c4247e7c3a6900e1a33490eddaf6872dc72ac7c74f20af17c349": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1092",
+      "firstSix": "In a study of nursing home",
+      "sha256": "7700d5ae16e6b580fa1c9c147466696ce2701c1bde34f71331ceb2d1a6293599"
+    },
+    "study/71s/sentence/f7a13ceb486ab8ce559d@f7a13ceb486ab8ce559d96dbf363640031705afb50dc9d9328086a9b93a8bb93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "This finding demonstrates the need for",
+      "sha256": "d7fba30d26008a2bdb7ea4619183dceb2018653bbc5ce2740631959bdea448fe"
+    },
+    "study/71s/sentence/eccc83ce41a4c6a7ef8d@eccc83ce41a4c6a7ef8dc37fb23aa344e55d889480b37f2e403a4462f44ba811": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "While providers often consider prognosis conversations",
+      "sha256": "65dde933d76b922371a8b4abb9e08fd3b593121d3e5c51bdf06efb30f84a6ff2"
+    },
+    "study/71s/sentence/f297bf5b83927b53540f@f297bf5b83927b53540fc42622f5b07036211ce61989b18a964c56240bf86433": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "When it comes to prognosticating this",
+      "sha256": "5a92ce2d78cee774a2a88ac9dbcf79d8ae43a54d85d7015994ddfb58c5dd66dc"
+    },
+    "study/71s/sentence/aa8c936caaa1f681ff7c@aa8c936caaa1f681ff7ca3dc596dddbbf4f6fde016f7769b1be0b6369c6e3f26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "Prognostic uncertainty may heighten providers hesitancy",
+      "sha256": "e85f7bb256afc8fb72ed113e4a4360cf87f4128cc517d6888a5cd1bbc7fe6cf6"
+    },
+    "study/71s/sentence/ce3031767f272655ab49@ce3031767f272655ab499de0eb4d98254cc275ed649b1e7ca9dc4c653bd4e2db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "Provide prognostic estimates using ranges eg",
+      "sha256": "0ffd10cfa5cb07802cd861648e76cd1a5cb7c71cbab8572f5d78caa84acc0a44"
+    },
+    "study/71s/sentence/a6ddb35f2fc10e4cfdda@a6ddb35f2fc10e4cfddaf0abc62d385152b6e8d99a987699e7adef85744464a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "TABLE 71-7 ADDRESSING PROGNOSTIC UNCERTAINTY TASK",
+      "sha256": "5150d593c393153248893e51f92871bf60d037d9264d3272988798a71ad33c2e"
+    },
+    "study/71s/sentence/4d935a32d7d9729fa1cc@4d935a32d7d9729fa1cc79cb16224a1cec7272f0934cd673f0bf0f7e85fee1ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "It is important to remember that",
+      "sha256": "1bc16aad84f632dcf5f77b58ff779f60a93f18e635219426f6117ac349ff102f"
+    },
+    "study/71s/sentence/be827115c0adb76046f5@be827115c0adb76046f572a1b5386ff4a1509331d461123171cf52d9be437dc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1095",
+      "firstSix": "Resist the temptation to make things",
+      "sha256": "97c4668451f7b646e1e691988e50d02110de9552ed1135637b710fa7271ad12a"
+    },
+    "study/71s/sentence/a0755e1cbeefefba7e3a@a0755e1cbeefefba7e3a7ffc0d92d074636eb30800ea5bf56e45030d8ffa9a39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "It is also important to recognize",
+      "sha256": "42b5413eb3189935b3be5a8aa0b916d939e81e6f0925484a28774c171215df04"
+    },
+    "study/71s/sentence/aff833852de8ac47a927@aff833852de8ac47a927780d30edd2fc482e0f5d74e762246efc84a340cfde09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "It is important to remember that",
+      "sha256": "1bc16aad84f632dcf5f77b58ff779f60a93f18e635219426f6117ac349ff102f"
+    },
+    "study/71s/sentence/0be3f4aa8fa206a6cf8a@0be3f4aa8fa206a6cf8a8fa6f5b389b005c5810adf7f959e573e421b8d35b915": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1095",
+      "firstSix": "Resist the temptation to make things",
+      "sha256": "97c4668451f7b646e1e691988e50d02110de9552ed1135637b710fa7271ad12a"
+    },
+    "study/71s/sentence/8077695e890fb08c6d74@8077695e890fb08c6d74df5dd27188656b4a99b310d5c501f4b767ffb6cb25cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1095",
+      "firstSix": "Consider using I wish statements eg",
+      "sha256": "cfd163f39476cd1aa07328b67d1ce0bf56bd9db7e218f9c28728f89cc81c455e"
+    },
+    "study/71s/sentence/e3f4aa309e6a32bed47e@e3f4aa309e6a32bed47ed1d83d6ebe21ecbcae7f40d070f804b1eb275ba58f86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "Tube Feeding in Advanced Dementia Outcomes",
+      "sha256": "0b114d858857ef2d66afc8f3b55d1c1076d4f61808120918522551cf34ecd80d"
+    },
+    "study/71s/sentence/1baa8d1ec0d453eaeb41@1baa8d1ec0d453eaeb419e52c2b0f1679bf68ca0762ef9ea7713ec3842c68e0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "Tube Feeding in Advanced Dementia Outcomes",
+      "sha256": "0b114d858857ef2d66afc8f3b55d1c1076d4f61808120918522551cf34ecd80d"
+    },
+    "study/71s/sentence/943f4fd2dd49cc88a15a@943f4fd2dd49cc88a15a093efd70110aff58f0673aa78a949bf682133957ff6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "Additionally the risk of hospitalization ER",
+      "sha256": "ff0bb69a9290a962a1d60bc7ebe11a1c6f3e0794f93105081813bcd408067b5f"
+    },
+    "study/71s/sentence/3eac2a01b2cd16fb3024@3eac2a01b2cd16fb3024d1af7ac6dfe0f778ed34c345239e28d4c50ed4841cdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "Given this data the American Geriatrics",
+      "sha256": "cf33a9a5265463197149b44fe92f8109b597ba9b17772df93b588d53202de760"
+    },
+    "study/71s/sentence/a11176b45e99e3aed405@a11176b45e99e3aed4050cdefbf6cecb799a3e5c648cd49874f64252a39b5e3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1095",
+      "firstSix": "Equally if not more important is",
+      "sha256": "8c7ff33393e355371c67bbd10017fb460b7f6fb40f7a151fd7296a4233f9fc9c"
+    },
+    "study/71s/sentence/14147358593d15886d52@14147358593d15886d528f5fc20073cc95d253daaa9c47d0aa3846f5c76d1e42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1095",
+      "firstSix": "Equally if not more important is",
+      "sha256": "8c7ff33393e355371c67bbd10017fb460b7f6fb40f7a151fd7296a4233f9fc9c"
+    },
+    "study/71s/sentence/6d25d9216fae8e8fa48d@6d25d9216fae8e8fa48d29867a3181354f06d29961a6bd116fad4ed305e38648": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1095",
+      "firstSix": "Equally if not more important is",
+      "sha256": "8c7ff33393e355371c67bbd10017fb460b7f6fb40f7a151fd7296a4233f9fc9c"
+    },
+    "study/71s/sentence/25b8d597f32a965d4560@25b8d597f32a965d456066fb8de11a4c85a00532c0c25dda9f5f6d08ad644207": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1089",
+      "firstSix": "In general these discussions are often",
+      "sha256": "f458df270bb99530d24851d37f43f4e4e4a1a0f8bc5eb93871bde3e9872c2770"
+    },
+    "study/71s/diagram/919fc91dbabbdbd33199@919fc91dbabbdbd331999c29ee2e7cbe8049ea5ab7868ed229d0652f9a5d4d58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "Responding to emotional cues is a",
+      "sha256": "5cabfbf54f40ab729c859c6c7b62f3096379a67b3dd6e5ac6ed451635182b092"
+    },
+    "study/71s/diagram/33973b605fd10eb14165@33973b605fd10eb1416518fe68f41d0313079333d513585000a76376d436c82a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "In many situations based on what",
+      "sha256": "85145746319a2f03988916fdfb608446496389ca9eeb3477340caa0e7cd19d37"
+    },
+    "study/71s/diagram/2a5637120c4f64454af0@b51cb16058600f684cdb82eafd6ba574b177416eed267c239a37a0a6392a92b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "Many patients and families may need",
+      "sha256": "bb0e1722b89a103dbc24a5a49106afdedb1af099257632db31ecbea846dbd277"
+    },
+    "study/71s/diagram/2a5637120c4f64454af0@79fe06f8748a385481a514f0af1800849881d82fc31cc19b52178f0d9706adb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "Many patients and families may need",
+      "sha256": "bb0e1722b89a103dbc24a5a49106afdedb1af099257632db31ecbea846dbd277"
+    },
+    "study/71s/diagram/7531d95fbea9b04a66ab@7531d95fbea9b04a66abd2fd4d784169fce4b188c8d56f2ef649d76aafe67c9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1091",
+      "firstSix": "TABLE 71-4 SUGGESTED LANGUAGE FOR EXPLORING",
+      "sha256": "88828a27852d27d391cf58edc1b2f2c632ec55cd6be419bd327d5219d115b093"
+    },
+    "study/71s/diagram/478bc425fd2c69124b90@478bc425fd2c69124b9006dc60b930bdf27e96e4f3ff87b1bf063fb15312e698": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1092",
+      "firstSix": "Step 6 Summarize and Plan To",
+      "sha256": "9f2b9887c61383ab360f462ade5fa73cf215c89af09674298bc54065d812bce0"
+    },
+    "study/71s/diagram/99d6f21276b9f243cb01@0ebf54e2eda658ae269139ec50a9ccdb3b9c217de7d0520805fe4cddd2979340": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1092",
+      "firstSix": "In cases where a patient suffers",
+      "sha256": "c6620fd830c34c7c180dc39baa645736c92409b380761225d547a3524f318f62"
+    },
+    "study/71s/diagram/99d6f21276b9f243cb01@afbfce5af421c0d3566e827c719a4f76cc176b05a1a037105256f108efc5087f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "First background information should be obtained",
+      "sha256": "fc42d36be75ee9d051faae03e40a66076061aa6f471222341a7940dfea565828"
+    },
+    "study/71s/diagram/dbc92707a847a350e8c4@dbc92707a847a350e8c40ce693284842da9c1eae0db10d70fc34da4246536b07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "First background information should be obtained",
+      "sha256": "fc42d36be75ee9d051faae03e40a66076061aa6f471222341a7940dfea565828"
+    },
+    "study/71s/diagram/27212f3005b234520a66@27212f3005b234520a66c9663733419283bc484e6c65602aec60836ec444fa52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "This finding demonstrates the need for",
+      "sha256": "d7fba30d26008a2bdb7ea4619183dceb2018653bbc5ce2740631959bdea448fe"
+    },
+    "study/71s/diagram/2b0573d5d73a4e6c2fc1@50d98df272471830d1b8dbed4514d7f5ff0aad1eeac66df03607d8017e883b8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "When further discussion is needed the",
+      "sha256": "40b543bdad03c2a9799126f81dcd47d114e6f35224c46cd251ae288026283f08"
+    },
+    "study/71s/diagram/2b0573d5d73a4e6c2fc1@198c51c7c70ef975199cbd112701fd1d0c9622014ec0d61da993f1ef9c0f6d14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "When there is no reasonable basis",
+      "sha256": "b1836eff2a56ce96fe76c944effb2af7f61a0c6ec1a13d81a2cf849c5954f7c0"
+    },
+    "study/71s/diagram/2b0573d5d73a4e6c2fc1@81b655dcfdcd64070ed07b190c0a9f68bd605e1a510dbf488716d9b6a8c79463": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1093",
+      "firstSix": "Providers are encouraged to consult with",
+      "sha256": "7b338ba32ba7a2f8ae26d6b087d5a53763c6598d18bbd65d238d1aeb5d100001"
+    },
+    "study/71s/sentence/65b166a754face2de86a@65b166a754face2de86a272ff99a3ab003f30f17e27295e92f2cc226bc243e4f": {
+      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "השירות נמצא בסל השירותים המפורט בתוספת",
+      "sha256": "09bff68448b8bb46539f2b08e6bcd195747580eb7b14b612183ac2cc2e3b7350"
+    },
+    "study/71s/sentence/f503d20f4ded79ea4ede@f503d20f4ded79ea4edeff1059708103b2a03cfcc0444f21569b725f64b5ebe1": {
+      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "הצו ו ת יכלול לפחות רופא",
+      "sha256": "a771c62ec4911a91066d0b2b552ca7f949901174b2fbccfd7b8868a1359e44fd"
+    },
+    "study/71s/sentence/eece986b6ff9fb6d8c4e@eece986b6ff9fb6d8c4e58007ea6479407ee9f3eec18350effb9505297c805bb": {
+      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "קיום מערך פליאטיבי ייעודי לבית המטופל",
+      "sha256": "9d2c6bebd93b2112cbe28e6b9683690bbafc1a0a2261a3e38bc4d5085cfb3b01"
+    },
+    "study/71s/sentence/fd65e3f2040d5c1ffa30@fd65e3f2040d5c1ffa309922108d3b5cc347aded192f27fd7dd4dfa9e2f3d214": {
+      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חולה עם אי ספיקת לב סופנית",
+      "sha256": "cf051a4a3f14f519008d12fa61ee5ec19247b52b5c5d0b15285984cf12363b93"
+    },
+    "study/91s/sentence/a2ce135371baa00926de@a2ce135371baa00926de28edc27358f97a2d22355686318771cda2600135cf87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1422",
+      "firstSix": "The National Lung Screening Trial NLST",
+      "sha256": "370c47cdb5de53701e0d5aa9f9b1182bc37c069bbbd6b9b4ac254b32d1ce7ad8"
+    },
+    "study/91s/sentence/86d43b17a65eb9198f47@86d43b17a65eb9198f47b576194642cca0dbf118aeb26de6c4af4bbe062b578c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1422",
+      "firstSix": "Among older adults there is a",
+      "sha256": "49fa0866bff3b685ff11fac6866262df7ee669f8dbff27db83f56f7c8c321b40"
+    },
+    "study/91s/sentence/352a827d43354db39f3b@352a827d43354db39f3b9ecc317708eb85998ba49c5f210c485aaa7a02be06a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1421",
+      "firstSix": "Lung cancer in never-smokers accounts for",
+      "sha256": "ee9c29f16beecb6ad6ba6a81ff81598e9c60ffe31ad1359d1440d3117c5f7b28"
+    },
+    "study/91s/sentence/0f8becb6efca264e8965@0f8becb6efca264e8965df94c948c9fb60e07bd857be81f805af2531a809e1d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1422",
+      "firstSix": "Occupational and environmental exposures are important",
+      "sha256": "aafcfe7f9b7fa70a61908651ab19a478e44d12d9307244671010ba33fdaa6bee"
+    },
+    "study/91s/sentence/c29d567d8362f4e7ede4@c29d567d8362f4e7ede43bfb83f9ecde9ae3b6936a8262b514653505d6f6470f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1422",
+      "firstSix": "Prior radiation therapy to the chest",
+      "sha256": "21a0e408ab57d43d04f04c84dcce9c71ef5c64e31809610bbd7e4280f44724c2"
+    },
+    "study/91s/sentence/f55a1c310de25d750107@f55a1c310de25d75010777a1710f7a2e6399dfa0b3aa390518e5aa3b201f0b2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1422",
+      "firstSix": "Over 96 of the patients with",
+      "sha256": "9fb890cf8f589f189581d044797f96d9e28391aa2361553c4a2dcd0e3d6e77a7"
+    },
+    "study/91s/sentence/2003d0e8b3fc68c57c44@2003d0e8b3fc68c57c44f7a271da88225ff30f315c2142f40cf54ba4efca38b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1422",
+      "firstSix": "In addition to the overdiagnosis of",
+      "sha256": "c228ff40641bca283d2b401f6ed6fea651097700a139e0cb084bee6df501760f"
+    },
+    "study/91s/sentence/95da2b4806ce61aced6f@95da2b4806ce61aced6fd0af2d34667e09077f86358a1bf6d50ca0b5bdfff8bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1423",
+      "firstSix": "Squamous cell carcinoma classically is central",
+      "sha256": "2f01a79db1a0c9a29e1dfa17f5acc695bddf76b770894a095bd167f3ac5d46d4"
+    },
+    "study/91s/sentence/e4313b1c063bdbe3fa85@e4313b1c063bdbe3fa85bb6659fd2671e4e364f09d288b9582a18eac802f5f8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "SCLCs are known to cause syndrome",
+      "sha256": "a3945d5b025dbeeb9bd42607a028c3878a5d487863d3e7cb223ad85bc666b010"
+    },
+    "study/91s/sentence/fb38f6e6d3d860a600e9@fb38f6e6d3d860a600e92d197ea61fe1a689280f50c29d0b27fc8bcadf508208": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "Superior sulcus tumors may produce shoulder",
+      "sha256": "d5d8c9de04d23322b8426ff114acbe1c65de794cceef4f443a339c4c52efc06a"
+    },
+    "study/91s/sentence/ba5a09a7714660fae29a@ba5a09a7714660fae29a98806ea1c6e9a7da10fac8f53c0a1137a1ebe7ea8ba5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "Symptoms related to mediastinal disease include",
+      "sha256": "d3926c76843c0a312f82348ff83fd5103ea2a1a9b2ae49c7cbf2480f3c7249f8"
+    },
+    "study/91s/sentence/8517fd7695315ec962d0@8517fd7695315ec962d0dcc646f865d9bf41f06e1a6c476a2f9309760399f70f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "If the metastasis is not causing",
+      "sha256": "efa910c7d8d8b4082e704f71440a7f348ec0443c9655576f6c85121c1d6bdc01"
+    },
+    "study/91s/sentence/c0cf2bb69aa90bcae3c8@c0cf2bb69aa90bcae3c80a2559f9f7d0c9263ccad975434f28ffaccfe940dcca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "SRS is preferred over WBRT as",
+      "sha256": "4ee80ba539aa275164d020f04ef9368b44508aa33a3b68030752a8ea25010938"
+    },
+    "study/91s/sentence/08fd9b7a72b94997e5f5@08fd9b7a72b94997e5f559ab163fbdf096eb41d4d33229f7de3491bd125b2b0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "The general principles of diagnostic evaluation",
+      "sha256": "c88ef3ff4edaff63afb54274ed4515d9e9025f6d9b887384f4f691f81f037e26"
+    },
+    "study/91s/sentence/d267e7466217efa06ef7@d267e7466217efa06ef778bcc13adba7215d66003818572e6d3793bbde722632": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "Due to the ever-growing number of",
+      "sha256": "596254329d8f13cdb04a854f9556842ebcaa0774d5074374bcb4a30a47670ad6"
+    },
+    "study/91s/sentence/3be22610ea58c38d597d@3be22610ea58c38d597d9caa58e59504c176f90fb15dd3f079f9a966396cc078": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "Patients with central masses are best",
+      "sha256": "04842a9e6094ebed73a387bdddef3e64773c0de0032f7536d561b3e5eecc42dd"
+    },
+    "study/91s/sentence/ea7b98e51ad14bdbf49a@ea7b98e51ad14bdbf49af7b66cb6f2a6ba26dbb5c13fa719c5379a03727a62fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "Patients with central masses are best",
+      "sha256": "04842a9e6094ebed73a387bdddef3e64773c0de0032f7536d561b3e5eecc42dd"
+    },
+    "study/91s/sentence/b61087f2b7870e446669@b61087f2b7870e446669b1ad7ab4b3252203a3f95440b2b6acd771b6933e61e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "However patients may still need mediastinoscopy",
+      "sha256": "2f80a9448e91f014a8c36985f528eafcab9cdd362674a36d78555639e4f4fff6"
+    },
+    "study/91s/sentence/974c8448b6f61f3d7ecb@974c8448b6f61f3d7ecbd2bc5bcbaaa43024f3c1549d000bed97b15a2310a098": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "Certainly if more distant lesions are",
+      "sha256": "c42316d31bef59117db7aa262c62947c3143cda859f415288a5ab15c1fcd2ed0"
+    },
+    "study/91s/sentence/89a5072dfd34ba83ef98@89a5072dfd34ba83ef98915f5a889d09b0646919bb4aa5f5445f3cd5d61bf51e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "A single negative cytology result does",
+      "sha256": "cde5824bd69a9331c220b8414b987d8ddd9374ddbadde00916d7523925bbdb31"
+    },
+    "study/91s/sentence/7ffba76f9f53302cce4f@7ffba76f9f53302cce4f9a61665662638016f683e4954677a34b5c7d1ec888c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1424",
+      "firstSix": "A single negative cytology result does",
+      "sha256": "cde5824bd69a9331c220b8414b987d8ddd9374ddbadde00916d7523925bbdb31"
+    },
+    "study/91s/sentence/4f5f8e611d68045427bc@4f5f8e611d68045427bcbae6b65f52e17a47f18d7d8e66361ce264c72aa17e3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "If metastatic disease is identified on",
+      "sha256": "90959734d5e1695bffb5a39a9f116214526fdf6984f1ab67f2d8f9b7b9cf1fa3"
+    },
+    "study/91s/sentence/51d2250d25b66dea9681@51d2250d25b66dea96811bdb8adbbc126210956cd86e1002e91b90316e89dd4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "If metastatic disease is identified on",
+      "sha256": "90959734d5e1695bffb5a39a9f116214526fdf6984f1ab67f2d8f9b7b9cf1fa3"
+    },
+    "study/91s/sentence/ad1f85a87439f292d37a@ad1f85a87439f292d37a1f06e44f239591426568bf5e8855ada801dfd4fe4859": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "For patients with coexisting medical conditions",
+      "sha256": "4272c6a784f65fe3d113053d65bc9f617f001c4dfda207df977e66b454be37c0"
+    },
+    "study/91s/sentence/ead9534a5ad00249dd42@ead9534a5ad00249dd42de0225587a395ad34395ab20f51b1fd45b7271ba6932": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "In the PACIFIC trial 713 patients",
+      "sha256": "00713f3deaa4954b8b9319ab082654aa10d96e97371180ee82fd350ad5b9786a"
+    },
+    "study/91s/sentence/4395244d226c31de23ae@4395244d226c31de23aeba027a3fb98788a96711e9cfae2ef116963c81927440": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "For patients with coexisting medical conditions",
+      "sha256": "4272c6a784f65fe3d113053d65bc9f617f001c4dfda207df977e66b454be37c0"
+    },
+    "study/91s/sentence/4fc8ddcb2c9e704f5c7a@4fc8ddcb2c9e704f5c7a01b2907ef50242c6ea82642da817bbe6e90123e2b599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "and found no difference in local",
+      "sha256": "58695fb1096486923ce5bb9c0f3c888e7bb36b54970faf81ad38c8c5ac90b57f"
+    },
+    "study/91s/sentence/b21771a2bfd079cb796d@b21771a2bfd079cb796d3ac7b0c1c982a7b1b4f202f487ba0afa1a6b4015cc40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "This observed overall survival benefit could",
+      "sha256": "74631762b242c3ee686e763e008b9bf3db761b44d7bae7778668a32f99596fed"
+    },
+    "study/91s/sentence/87f1c14c07d87b6a1c05@87f1c14c07d87b6a1c05482410afed7a9cd5e7bb3deff6c3b1e4faf76b3a8407": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Patients with stage II NSCLC including",
+      "sha256": "e516f3f2e9c52c71de39de4eabde8c3cb7022288efb5d2f0f898c5869d25b404"
+    },
+    "study/91s/sentence/eaeb81b652128f831129@eaeb81b652128f8311295d96447f1291a8e576dbc7a35afa815b025ff0d0a2ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "However many of these seminal trials",
+      "sha256": "6d9ba1c48aa9f6a6c76d711227d1522358adcb0addcd0f4114397abb101579dc"
+    },
+    "study/91s/sentence/4ef351a0ecde95a16c0f@4ef351a0ecde95a16c0f39d50fe8cdb633cc2c435e0413db3ae2e2ce1877abdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Regardless of chemotherapy regimen choice a",
+      "sha256": "510bf64f8a4f5ae5ecdf9d92987ee2ee5453498b5ee1a76aba5af4f8277adcd6"
+    },
+    "study/91s/sentence/78513a425173098ede3c@78513a425173098ede3ca203ad197e8b5137719984cd69edbd8466c560bd0754": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Unlike for surgery currently there are",
+      "sha256": "b5af7e360fad41537cc937fa425bf8df3eb0502c72c41e39520d41a657942545"
+    },
+    "study/91s/sentence/6b27e5436f850fbad9e4@6b27e5436f850fbad9e49068dac8f0868db8a73d9a81bdfc002d406ffe529c51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Postoperative radiation therapy should be considered",
+      "sha256": "b64f74545c07ef3f05d7817c9f7ab18e3f79b84cfd8a38942c5b15e75a8086fd"
+    },
+    "study/91s/sentence/e4fbd087f7f85339e124@e4fbd087f7f85339e124611d132563106bb2e7dae017884c4f3922c5b4c0de50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "However for those upstaged to IIIA",
+      "sha256": "43f79d98c8081a26a043cf68e8b224ec6334cf98de8701f52bb32db8f2810ac0"
+    },
+    "study/91s/sentence/4c4592bf2204ab32bde8@4c4592bf2204ab32bde860f6b806940dd878933b981d28d50ee17da3c911086e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Patients with stage III NSCLC due",
+      "sha256": "5a788af99a5b8faf251295c013971b48fb2ed6082a7b84f03bec85560eb26ba8"
+    },
+    "study/91s/sentence/45b70bd7e3160cf96078@45b70bd7e3160cf96078794be7efee7c756e78ac41fdfc5ec4a152559b6d6f15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "However stage III is usually attributable",
+      "sha256": "2f519461381c08ba768133b2e8da44698634d26b50d0e6a23b87fdd2b80f60fa"
+    },
+    "study/91s/sentence/377f0556229e8faae827@377f0556229e8faae827f3d72a3f3efe1091b2d997498cb4d0af1865236388e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "For unresectable IIIA disease or stage",
+      "sha256": "c554ab73c73d323beffcd2e3ee3244b3ec42c1c209bb4b4149adc09f4379f1ba"
+    },
+    "study/91s/sentence/bbc2f6ab247ccd791cb5@bbc2f6ab247ccd791cb545c640f559c9036749d5b8fd1c0774bb2f29a6cc19d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "However concurrent chemoradiation significantly increases the",
+      "sha256": "135ac26e8174093273533771e3b03fcf4168681b68c7723d1079b7ea528bbe04"
+    },
+    "study/91s/sentence/96b54660c02ec4496fc2@96b54660c02ec4496fc207c7d45574d98f7832bec1f901df49bb680288279ee9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "The KEYNOTE-024 trial established pembrolizumab a",
+      "sha256": "d11ded24f28ea918f9d2465a56e98c99ac325bd7906dc1bbb226c49b5c7a29ac"
+    },
+    "study/91s/sentence/967a708c3b351beb6b01@967a708c3b351beb6b014b5be1d9713ecab98ac59c41e876a54f2521e8e96a16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "Molecular alterations are usually mutually exclusive",
+      "sha256": "5df650dd34857bedc2ce6930660d2f2b559e2200bf70640e12793d344ba57a1b"
+    },
+    "study/91s/sentence/946ecfd3a95ecdd0f0a5@946ecfd3a95ecdd0f0a5e3901cef5a4063e575fd4fd90c10898d907c30bc3d1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1429",
+      "firstSix": "MET exon 14 skipping mutations Capmatinib",
+      "sha256": "af64a543b4b8c980d5a10e7e16b290114ffef53dff868ce4ec8cb43667cee5d2"
+    },
+    "study/91s/sentence/c5e9a866a1fbf8fe3b68@c5e9a866a1fbf8fe3b68e2723d322d3f9dbe04fc47eccf82ff099a5d1f41daa2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "Osimertinib is a thirdgeneration TKI that",
+      "sha256": "c18d7df6f28938fe72272609339211252ba10bacd0c2983ac58e800d46d591b5"
+    },
+    "study/91s/sentence/f3886dff380815d3b877@f3886dff380815d3b87754e9c93d760443afe7855f92e7138fe408e095978641": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "Around 46 of the enrolled patients",
+      "sha256": "27613357782524c06a8742f1cd4eb82bec5aa936b045a98b222127863aba84a3"
+    },
+    "study/91s/sentence/f61771ac06827a4c39b4@f61771ac06827a4c39b48168504d622fdff5ad012f2a74302ccc928c51bcd0ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1428",
+      "firstSix": "mOS of 38.6 m vs 31.8",
+      "sha256": "7a676a5c0d7ba5f164fe19dc7f74e303bbea778713a92cd161d0659d52792f9b"
+    },
+    "study/91s/sentence/98df506087d07ef87109@98df506087d07ef871092d64f13a242ad589dc8678cf94d71d30a0cbc6c63de2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1428",
+      "firstSix": "2021 Dabrafenib plus trametinib 65 29/57",
+      "sha256": "a8531fd46ca765d3b053203dd9d1ce01836e30f69ae569c4545788456a157018"
+    },
+    "study/91s/sentence/193da51d0299310397db@193da51d0299310397dbdaf4f3564d2f0da53f6e8dcb1a1d5b88d73355c3d177": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "The KEYNOTE-024 trial established pembrolizumab a",
+      "sha256": "d11ded24f28ea918f9d2465a56e98c99ac325bd7906dc1bbb226c49b5c7a29ac"
+    },
+    "study/91s/sentence/684b61e113ccdedf1ffc@684b61e113ccdedf1ffc66dd1a4175c76cb61c4f22e0bc17e2ecb39843fed76a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "After the introduction of pembrolizumab in",
+      "sha256": "0e04ff089b279827e78baf1e862f13cc5c64f7c08d6dfe7dbcfaffc3f7760ec1"
+    },
+    "study/91s/sentence/08068c26eba71116f22b@08068c26eba71116f22b2045a685f6aa5db9a137658221735d1a6c2bd8b3724a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "It also has a lower frequency",
+      "sha256": "f5ec4ed947ac35e059d8c36e56a65f1d73774281f122d30818eaa5f0f76bed14"
+    },
+    "study/91s/sentence/99353a3cca2d6c63002b@99353a3cca2d6c63002bef16f3aa30e37e561f10fd20757c90d207d95c779698": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "Unlike conventional chemotherapy immunotherapy-related adverse events",
+      "sha256": "4d4e582d1f73e3003c995bbd458f37f4daf1ecbc93abe56e8128902b24e04306"
+    },
+    "study/91s/sentence/be3406d25d2c63133b2c@be3406d25d2c63133b2ce96c21f861bd57a55c7a5939f78704bf0546859b03b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "The majority of irAEs can be",
+      "sha256": "8cf727c48123ae29bf28f52e0870ac65df380a928a808fb59d6a68cd04db547f"
+    },
+    "study/91s/sentence/faf80dcb7aeef61618f3@faf80dcb7aeef61618f36feb5fd6672a98b6ac815172b3a4572dcdc6c37b0b05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "Two ongoing phase II clinical trials",
+      "sha256": "db2fa9d6415eb45549e0d9dc36105877180e3efcb8df89bb7a716380e8db3d03"
+    },
+    "study/91s/sentence/651fdfbd585164245285@651fdfbd585164245285a664de5b97125ca402fea69e6048de27a0b54754835c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1429",
+      "firstSix": "the combination of pembrolizumab and platinum-based",
+      "sha256": "2dda69fb7651ec0adc95c69b18fcbaa3a607e195d1b6603c85008f471de04f0c"
+    },
+    "study/91s/sentence/e8ddfad58b8fde2b2545@e8ddfad58b8fde2b2545e2dfc9ac838e64d14bc19eb36b8d66ef89b39acb37ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1429",
+      "firstSix": "Subsequent clinical trials demonstrated the superiority",
+      "sha256": "32f51e97f1a628b97954b763a2d65b22fcd9b96d42947d3b6e2433bbf04beaf9"
+    },
+    "study/91s/sentence/1dbd9a883ed499b5590a@1dbd9a883ed499b5590a2d81393682e26c643f5db1412011a972b0937b881fce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "Because of SCLC's higher penchant for",
+      "sha256": "e1e15a703bc246362afc55d06abdbbcfe68d6fbb3aee108d44873a14c95fc524"
+    },
+    "study/91s/sentence/ee4c8c4e481d5f5d71e7@ee4c8c4e481d5f5d71e7e8fcaa01d78fcd99faae002095c0bca2f8621c969bc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "Platinum-based chemotherapy with etoposide is the",
+      "sha256": "e0822bac52668b57e15f15eaaf2b070e26e02744ea22b1a938c5680f23cb3197"
+    },
+    "study/91s/sentence/b500bf35b8a9006741b4@b500bf35b8a9006741b4a3e23c70daeeb1c1a211ea311478f5e36051049774cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "Although the same tumor node metastasis",
+      "sha256": "f7bff79a346799c60e5c6a0eac72472b66f5ee59cb1f3c115ab4244233e3b7b1"
+    },
+    "study/91s/sentence/a8fd5ef1877249795cc7@a8fd5ef1877249795cc7a2d22efb1084c840d7f68987aa3b7a654027fbb2e907": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "Although the same tumor node metastasis",
+      "sha256": "f7bff79a346799c60e5c6a0eac72472b66f5ee59cb1f3c115ab4244233e3b7b1"
+    },
+    "study/91s/sentence/cfc8b962e84ca93d6314@cfc8b962e84ca93d6314cfd6ed690f0196ff48d5f2f7cf52ea9e997dc86bc6ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "Because of the risk of CNS",
+      "sha256": "47c1b23b38677c41bc9da53258633b0d57d288b459da91fe40777ce8fe92840a"
+    },
+    "study/91s/sentence/9245d4dbbdfd3b5e71c7@9245d4dbbdfd3b5e71c73ee763248784be6d1fe08db1056fad379fd507df5fd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "Older adults ie 70 80 years",
+      "sha256": "3b292f2f78c47de77e8a5e20360dccf9ea748a16e4fdf429baa17221f4eb32c3"
+    },
+    "study/91s/sentence/0483df057bf48390d9d0@0483df057bf48390d9d043e2e5c2a9330f41f9e046ef3462a59de6061a5bb8a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "Data for older adults with LS-SCLC",
+      "sha256": "59eb5a92733c66169eb38a3b9d9cc97a2f294f179dad30dcb9bb744980f9218d"
+    },
+    "study/91s/sentence/a305afdcc0b801a26959@a305afdcc0b801a26959b0e86f5f3dec8b90811623979c4838fe8fb2f2f75294": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "PCI was associated with detrimental effect",
+      "sha256": "3274f1a811f9da5aeb59b93d0835a49d549446c876e4281b38c858882183e081"
+    },
+    "study/91s/sentence/ee86740ee8bb005d6aa7@ee86740ee8bb005d6aa725514400f33b1a15e48081491a8e913823d1254285dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "Topotecan is associated with a response",
+      "sha256": "0ac93e22f853efe47d1a4eba51778b48cab7fe037b5fd7e0853d32edb70a1cfc"
+    },
+    "study/91s/sentence/8f5d45b88dc264b8b251@8f5d45b88dc264b8b2517aabd7d8f9a8f04c4cf02c6fc570a0190c027dc75215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "After a median follow-up of 17.1",
+      "sha256": "d7da026bc5d28391594ba02b56805c7ebfc0c6eb6f82fbd0c460c052264f8cc4"
+    },
+    "study/91s/sentence/79956f232fd445c8703c@79956f232fd445c8703c17fdcb51bcf1e9fe33d9951e4ba2e3357d86b2d59834": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "Despite the fact that fewer patients",
+      "sha256": "d6da1d6b2744ebbd29d054641c28ed2b14c2b4ecada333a92f98790aa6c22254"
+    },
+    "study/91s/sentence/b9beed43d71fd5a07bec@b9beed43d71fd5a07bec13bd224629fc2115b8bf32a7025d858e7323a6756e90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "In a multiinstitutional prospective observational cohort",
+      "sha256": "4aee21e280e382ba83cc056feedfe960e0b37162a60e01e43a68b331793c1d40"
+    },
+    "study/91s/sentence/9167f32001616cbe1545@9167f32001616cbe15454a739fa3daddc05e2572bb6fcc3bb53cc5145c1056f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "However there was a strong trend",
+      "sha256": "4620d8bc8ff478c0ef62785af040a5bcccd7075a2a72855600984ede2ef26943"
+    },
+    "study/91s/sentence/f49c1977d4e8cba4ef8a@f49c1977d4e8cba4ef8a44a17b509df4900e12214c165bd80ca2bb5bf1c9cbff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "In a multiinstitutional prospective observational cohort",
+      "sha256": "4aee21e280e382ba83cc056feedfe960e0b37162a60e01e43a68b331793c1d40"
+    },
+    "study/91s/sentence/b6d00a691bd862a51f8c@b6d00a691bd862a51f8c1b65d37b24e40183f2bca8b2f5e0328e461e487468eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1433",
+      "firstSix": "Steroids have been found to be",
+      "sha256": "dd13f365d78bcdb9a57bec15eb36012ed7df813da7a2f3a3c3f2d204b06ce80e"
+    },
+    "study/91s/sentence/2594c80d490ad412e22e@2594c80d490ad412e22e7921b582c0dae97d14c50b02906c1aa0334fcb2b414f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1433",
+      "firstSix": "Pain control often requires long and",
+      "sha256": "fe12bf93199dfb00d31acd0ab5ce57efa09ad4890f77af28a08e521fae1a6b97"
+    },
+    "study/91s/sentence/10d3db010715be1d2f0b@10d3db010715be1d2f0bf96f084795bca9a53af682c63d5fd07c76678af85f04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1433",
+      "firstSix": "This brief primarily selfadministered CGA large",
+      "sha256": "df6fa0a83771a53e153306643c99a008fe4c9d6105fabc8f5503b640c468046e"
+    },
+    "study/91s/sentence/27388f8ade41952fb72e@27388f8ade41952fb72ea6c206030b90d63501403c0d9887e165dcba06e0998b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1433",
+      "firstSix": "It was a multicenter study comparing",
+      "sha256": "7f4ede5f8dbe1f7ad767de0df23dda8094b283a2ca455a574395f9888ac65ad2"
+    },
+    "study/91s/diagram/dbdc2a4edb2abdb99561@dbdc2a4edb2abdb99561e466bd0c5d0adbf18f07d321b7e09ec52ec64511893d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "Integrated positron emission tomography PET CT",
+      "sha256": "9a32e13db26bfb1010c21f4df9d0918f7759dccab69ea8417e5129e1ee42e70d"
+    },
+    "study/91s/diagram/ff3c18c89e0ed506f5b8@ff3c18c89e0ed506f5b8e52158d53f7dde1322eee21ffae1deeb4f159621ae9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "For patients with coexisting medical conditions",
+      "sha256": "4272c6a784f65fe3d113053d65bc9f617f001c4dfda207df977e66b454be37c0"
+    },
+    "study/91s/diagram/f6346f8c8cb1abbb1ebf@67771b00ec9f58e3f37b662efd13871f489f8f74c9b4320611cf7f14668863ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "For fit patients the treatment of",
+      "sha256": "b503cd682a371f56027185bf8c2c55f52639d8a6a81e6c154fde136ee6c95303"
+    },
+    "study/91s/diagram/f6346f8c8cb1abbb1ebf@1aa357f76483a6715a182ea422b914dde4d177043774aa3d17638012cc040f72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Patients with stage II NSCLC including",
+      "sha256": "e516f3f2e9c52c71de39de4eabde8c3cb7022288efb5d2f0f898c5869d25b404"
+    },
+    "study/91s/diagram/2fd244fd5d0504b242ff@2fd244fd5d0504b242ffbc96bcfc6c07db644912bdb080a1afe363382964504b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "and found no difference in local",
+      "sha256": "58695fb1096486923ce5bb9c0f3c888e7bb36b54970faf81ad38c8c5ac90b57f"
+    },
+    "study/91s/diagram/ba608273821a8818e086@ba608273821a8818e08635c25d9ec29a7703d75b68252f8f4eef8db19aa9a4a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "The KEYNOTE-024 trial established pembrolizumab a",
+      "sha256": "d11ded24f28ea918f9d2465a56e98c99ac325bd7906dc1bbb226c49b5c7a29ac"
+    },
+    "study/91s/diagram/a63bfa76c1a52660f186@a63bfa76c1a52660f18609f04bdfa2aaf9c4e3d1838aeb6f6fc504eddccad2ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1425",
+      "firstSix": "Mutational testing of genes including EGFR",
+      "sha256": "efdd4a14012d0f672d559a3513b4feb967ec8bf815b9e6289d8380d4d84e142f"
+    },
+    "study/91s/diagram/bb0c1a5c8a8b976660a0@bb0c1a5c8a8b976660a0292eecc69c7a1bb83578a435d6d89ca7a9780fb6a732": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "Osimertinib is a thirdgeneration TKI that",
+      "sha256": "c18d7df6f28938fe72272609339211252ba10bacd0c2983ac58e800d46d591b5"
+    },
+    "study/91s/diagram/999c8dd4abe25694e5b2@6cbe9b3aad0a3a0436cb01a21e5fbb9a822f3b1e2482e0f5cc26b7fa208b3f63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1427",
+      "firstSix": "The KEYNOTE-024 trial established pembrolizumab a",
+      "sha256": "d11ded24f28ea918f9d2465a56e98c99ac325bd7906dc1bbb226c49b5c7a29ac"
+    },
+    "study/91s/diagram/999c8dd4abe25694e5b2@5dfedd9b6c54394f25af56da18ac5061c70d876b7765ad80d806a6a228b41335": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1429",
+      "firstSix": "the combination of pembrolizumab and platinum-based",
+      "sha256": "2dda69fb7651ec0adc95c69b18fcbaa3a607e195d1b6603c85008f471de04f0c"
+    },
+    "study/91s/diagram/999c8dd4abe25694e5b2@9cd9ff8a83052d6ce30f30d40b10f7aea49482535f7a9f24b42cb7bcd26d1680": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1429",
+      "firstSix": "For patients with contraindications to ICI",
+      "sha256": "8f6a9d073ca1fabeda1afc764299297f99d968ed1c7e533d3377954d04308ecc"
+    },
+    "study/91s/diagram/999e5fee79ea3a02d91c@999e5fee79ea3a02d91ce84a1d5a159cbe4105ae9faf49941c8fcf800304de39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "Despite the fact that fewer patients",
+      "sha256": "d6da1d6b2744ebbd29d054641c28ed2b14c2b4ecada333a92f98790aa6c22254"
+    },
+    "study/91s/row/07d3efa62b392d4aea59@2139758eb5e08740651df3820354b7861e6b08b585dc4a38fe6d620dc8cbfa55": {
+      "source": "Harrison 22e",
+      "locator": "p. 3628",
+      "firstSix": "LEMS is caused by autoantibodies directed",
+      "sha256": "8c0822f708bf9e9269d2175ada0561940a778b690e9ca630db2ece4c1618cb1a"
+    },
+    "study/91s/row/07d3efa62b392d4aea59@ce6aecf1f191ffa255123545d11ed5678c2c89f18d79167d66ad7b8315b8adf0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3628",
+      "firstSix": "However in older adults LEMS is",
+      "sha256": "3c959c5be9afd3bea59b5283a409687d9c9725e4df66d95c5b737317904967d1"
+    },
+    "study/91s/row/943c8b196121a3df061c@943c8b196121a3df061cc365a6c305edc88d9f69a9e513bec656875e7f8c89a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1422",
+      "firstSix": "In the NLST trial only 25",
+      "sha256": "d8f45a6004fc16a5867d4770877041940601120bec1eb76291a6b97cdce57539"
+    },
+    "study/91s/row/d185181357b2a65bc380@663a7405abfdae4d3ca65aae83042e4aee6b265781bf64e305b508c9bf1f7d71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "Upon relapse disease is usually divided",
+      "sha256": "652bf5da1661309d7ebd11bcbe555a90f844a6b04f6fd5dabdd09dedfc055048"
+    },
+    "study/91s/row/d185181357b2a65bc380@c6f67029b8b00d34d6a3be080edc6622a79d6772956e0afba5de98515fe162a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1432",
+      "firstSix": "Platinum-based chemotherapy plus etoposide remains a",
+      "sha256": "be25b1ea77b6f9c81a2c3f573823e4858b9730aad3a3da5851159d5c909ac3d3"
     },
     "study/28s/sentence/e3c3837f18c3484fc76a@e3c3837f18c3484fc76ad09fe5ade1c58f37b3a472734f20885c780b7e48d6bb": {
       "source": "Hazzard 8e",
@@ -402452,8 +403766,8 @@
       "change": "d80ec70ffea5179726a9d17e22382da4d1c82cf80ab84a2011920def23796bde"
     },
     "study/54s": {
-      "issue": "hazzard-lastwalk-agy-2512/W03-07",
-      "change": "4ac921fb616e26537d2aae5e47ae99a73143faf96e652537356b33382d939247"
+      "issue": "prose-2512/s18/54s",
+      "change": "3333a459166f6b6885c49a70bbb3176f11d0751e95c58cf6498c3acad9534cdc"
     },
     "study/55s": {
       "issue": "prose-2512/s19/55s",
@@ -402528,8 +403842,8 @@
       "change": "225aafebc9a970706d816c68a73e08393a0b3ae3d95110a70ec1c2240809a0e7"
     },
     "study/71s": {
-      "issue": "r5-held/follow#3",
-      "change": "e88092fa7fd2dca9f1e24cdf37d8a19db1ee7c70fe1275e9ff33b4b8c8258221"
+      "issue": "prose-2512/s18/71s",
+      "change": "82574eee8d8393f35aa42ec7cf1454b40e8ca0cf6cea425ae49c7c450dd37026"
     },
     "study/72s": {
       "issue": "prose-2512/s25/72s",
@@ -402616,8 +403930,8 @@
       "change": "c6d8f452133ed6763543bcc2b0bd12377ce3fc5607ee589ceb23f65a2068c6ed"
     },
     "study/91s": {
-      "change": "a390fecd3a22f3a62354d201cdf22cc024a52cfdc396f6a69576379c6ae4868f",
-      "issue": "caveats-2512/s2/91s"
+      "issue": "prose-2512/s18/91s",
+      "change": "ee15f9ef25c6afcba2a5719e5f9f1c7f106693d765a601b7701edcf83791d87d"
     },
     "study/92s": {
       "issue": "prose-2512/s20/92s",
