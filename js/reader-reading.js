@@ -4,7 +4,7 @@ window.HazzardCreateReadingTools=host=>{
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
-    markBar, clearMarkUndo, offerMarkUndo, readerScroll,
+    markBar, clearMarkUndo, offerMarkUndo, placeUndo, readerScroll,
     readerActions, readingResume, markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
     holdReadingAnchor, saveDisplay, readingText, disableTextDrag, syncMarkingUI, readingReturnAnchor,
@@ -564,43 +564,24 @@ async function revealSearch(payload,url){
 
 let rangeMarks=new Map(),unplacedRanges=[];
 const editor=$('#highlightEditor'),noteField=$('#markNote');
-const selectionHint=document.createElement('div');
-selectionHint.className='reader-selection-hint';selectionHint.hidden=true;
-selectionHint.innerHTML='<span role="status">Select text to copy or translate</span><button type="button">Resume highlighting</button>';
-document.body.append(selectionHint);
-function finishNativeSelection(){
-  if(selectionHint.hidden)return;
-  selectionHint.hidden=true;document.documentElement.classList.remove('browser-text-selection');
-  window.getSelection()?.removeAllRanges();
-}
-function selectReaderText(){
-  dismissMarkBar();stopNumbering();clearEraseMode();clearMarkUndo();setHeaderHidden(false);window.getSelection()?.removeAllRanges();
-  selectionHint.hidden=false;document.documentElement.classList.add('browser-text-selection');
-}
-selectionHint.querySelector('button').onclick=finishNativeSelection;
-document.addEventListener('click',event=>{
-  if(!event.target.closest('[data-select-reader-text]'))return;
-  if(panel.open)returnReading(selectReaderText);else selectReaderText();
-});
-window.addEventListener('pagehide',finishNativeSelection);
-
 // After one tap on Number, each new highlight in the same section or question takes the next number, until Done.
 let numbering=null;
 const numberHint=document.createElement('div');
 numberHint.className='reader-selection-hint';numberHint.id='numberHint';numberHint.hidden=true;
 numberHint.innerHTML='<span role="status"></span><button type="button">Done</button>';
+const [numberHintText,numberHintButton]=numberHint.children;
 document.body.append(numberHint);
 // The next question ends it, however it was opened.
 const questionWatch=new MutationObserver(()=>syncNumbering());
 function stopNumbering(){numbering=null;questionWatch.disconnect();syncNumbering();}
-numberHint.querySelector('button').onclick=()=>{if(host.erasing)clearEraseMode();else stopNumbering();};
+numberHintButton.onclick=()=>{if(host.erasing)clearEraseMode();else stopNumbering();};
 function showNumberHint(message,action){
-  numberHint.querySelector('span').textContent=message;numberHint.querySelector('button').textContent=action;
-  numberHint.hidden=false;
+  numberHintText.textContent=message;numberHintButton.textContent=action;
+  numberHint.hidden=false;placeUndo();
 }
 function syncNumbering(){
   if(host.erasing){showNumberHint('Drag over highlights to erase them','Cancel');return;}
-  if(!numbering){numberHint.hidden=true;return;}
+  if(!numbering){numberHint.hidden=true;placeUndo();return;}
   const root=numbering.kind==='answer'?document.querySelector('.mcq-question[data-mark-prompt],.mcq-explanation'):host.copy;
   const shown=numbering.ids.map(id=>root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')).filter(node=>node?.getClientRects().length);
   if(!shown.length){stopNumbering();return;}
@@ -668,13 +649,15 @@ function numberBookMark(saved,kind,id,fresh,ix=host.passages.bookTextIndex()){
   const others=items.filter(i=>i.id!==id),numbered=orderedNumberedItems(others);
   const at=numbered.findIndex(i=>i.start>self.start||i.start===self.start&&i.end>self.end);
   const next=at<0?null:numbered[at],prev=at<0?numbered.at(-1):numbered[at-1];
-  if(fresh&&(!prev||!next||next.mark.restart)&&!(prev&&sameNumberList(ix,prev,self))&&!(next&&sameNumberList(ix,next,self))){
+  const same=item=>Boolean(item&&sameNumberList(ix,item,self));
+  // Numbers follow the page: a highlight above the first of a list becomes its 1, and the others move up.
+  if(next?.mark.restart&&(!fresh&&numbering?.ids.includes(next.id)||same(next)&&!same(prev))){
+    record.colour=next.mark.colour;delete next.mark.restart;restartPointsFrom(items,id,'at');return;
+  }
+  if(fresh&&(!prev||!next||next.mark.restart)&&!same(prev)&&!same(next)){
     if(prev)record.restart=true;
     if(next&&!next.mark.restart){next.mark.restart=true;next.mark.at=Math.max(Date.now(),(next.mark.at||0)+1);}
     return;
-  }
-  if(!fresh&&next?.mark.restart&&numbering?.ids.includes(next.id)){
-    record.colour=next.mark.colour;delete next.mark.restart;restartPointsFrom(items,id,'at');return;
   }
   record.colour=pointRunColour(others,self.start,self.end)||record.colour;
   record.number=nextPointNumber(others,self.start,self.end);
@@ -793,7 +776,7 @@ function persistBook(saved,keptFlashIds=null){
 
 function positionMarkBar(){
   // CSS docks the editor against the same measured bottom inset as the main navigation.
-  if(!markBar.hidden)markBar.style.setProperty('--editor-height',markBar.offsetHeight+'px');
+  if(!markBar.hidden)document.body.style.setProperty('--editor-height',markBar.offsetHeight+'px');
 }
 window.visualViewport?.addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
 addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
@@ -829,7 +812,7 @@ function showMark(kind,id,mark){
   $('#pointChip').setAttribute('aria-label',pointLabel);$('#pointChip').title=pointLabel;
   $('#pointChip').setAttribute('aria-pressed',String(!!mark.number));
   $('#pointRestart').hidden=!mark.number||mark.number===1&&!mark.restart;
-  $('#pointRestart span').textContent=mark.restart?'Continue numbering':'Restart at 1';
+  $('#pointRestart span').textContent=mark.restart?'Continue':'Restart at 1';
   selectInk(host.erasing?'erase':mark.colour);
   const draft=host.noteDrafts.get([readEditableStore(kind,id).storageKey,kind,id].join('|'));
   const note=draft?.note ?? mark.note ?? '';
@@ -952,8 +935,8 @@ for(const value of [...markColours.filter(c=>c!=='green'),...markColours.filter(
   $('#inkStyle').append(b);
 }
 function showMarkMore(open){$('#markMoreList').hidden=!open;$('#markMore').setAttribute('aria-expanded',String(open));}
-for(const [id,icon,label] of [['markMore','sliders','More'],['markNoteToggle','note','Note'],['markDelete','trash','']]){
-  document.getElementById(id).innerHTML=HazzardIcon(icon)+(label&&'<span>'+label+'</span>');
+for(const [id,icon,label] of [['markMore','sliders','More'],['markNoteToggle','note','Note']]){
+  document.getElementById(id).innerHTML=HazzardIcon(icon)+'<span>'+label+'</span>';
 }
 $('#markMore').onclick=()=>{
   noteField.hidden=true;
@@ -1865,7 +1848,7 @@ async function loadArticle(id,force,isCurrent,superseded){
 
   return {
     chapterNavigation, loadReadingImage, visiblePlates, smoothPageMarkers, chapterArticle, unitParts, matchUnitEntries,
-    restoreChapterHighlights, landOnMatch, editor, finishNativeSelection, dismissMarkBar, stopNumbering, positionMarkBar,
+    restoreChapterHighlights, landOnMatch, editor, dismissMarkBar, stopNumbering, positionMarkBar,
     closeMark, paintFlashcardMarks, readEditableStore, clearEraseMode, readerInputState, bindInput,
     resyncHighlights, disclosureKeyMap, restoredFolds, setReadingFold, isRevisionFold, isStudyCheck,
     studyCheckScreen, restoreStudyChecks, restoreRevisionDisclosures, captureReadingDisclosures, restoreOpenDisclosures, currentPlace,
