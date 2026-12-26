@@ -5658,7 +5658,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Exam: fasting glucose up to 150 and pressure 140/80 earned credit. Her independence and preserved cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n\n**A. גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The glycated hemoglobin goal below 7.5% matches her health group. The fasting and pressure values do not.\n**B. גלוקוז בצום עד 180, איזון לחצי דם של 150/90, HBA1C של מתחת ל- 8.5.** Fasting glucose up to 180 was intended for very complex or poor health.\n**C. גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower glycated hemoglobin goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden.\n**D. גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and glycated hemoglobin below 7.5%.\n\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155.",
+    "explanation": "**Exam: fasting glucose up to 150 mg/dL and pressure 140/80 mm Hg earned credit. Her independent function and intact cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n\n**A. גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The HbA1c goal below 7.5% matches her health group. The fasting and pressure values do not.\n**B. גלוקוז בצום עד 180, איזון לחצי דם של 150/90, HBA1C של מתחת ל- 8.5.** Fasting glucose up to 180 was intended for very complex or poor health.\n**C. גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower HbA1c goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden.\n**D. גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and HbA1c below 7.5%.\n\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nCurrent practice: The 2020 blood pressure goal for a healthy older adult was below 140/90 mm Hg. The 2027 American Diabetes Association goal for most older adults with diabetes is below 130/80 mm Hg if safe. A goal below 140/90 mm Hg may suit poor health, limited life expectancy or a high risk of adverse effects from treatment.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155. American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9.",
     "ref": "Standards of Medical Care in Diabetes—2020",
     "images": [],
     "topic": 22,
@@ -5687,7 +5687,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The glycated hemoglobin goal below 7.5% matches her health group. The fasting and pressure values do not."
+          "body": ". גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The HbA1c goal below 7.5% matches her health group. The fasting and pressure values do not."
         }
       ],
       [
@@ -5701,20 +5701,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower glycated hemoglobin goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden."
+          "body": ". גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower HbA1c goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and glycated hemoglobin below 7.5%."
+          "body": ". גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and HbA1c below 7.5%."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exam: fasting glucose up to 150 and pressure 140/80 earned credit. Her independence and preserved cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n"
+        "text": "**Exam: fasting glucose up to 150 mg/dL and pressure 140/80 mm Hg earned credit. Her independent function and intact cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n"
       },
       {
         "options": [
@@ -5737,7 +5737,7 @@
         ]
       },
       {
-        "text": "\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155."
+        "text": "\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nCurrent practice: The 2020 blood pressure goal for a healthy older adult was below 140/90 mm Hg. The 2027 American Diabetes Association goal for most older adults with diabetes is below 130/80 mm Hg if safe. A goal below 140/90 mm Hg may suit poor health, limited life expectancy or a high risk of adverse effects from treatment.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155. American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9."
       }
     ]
   },
@@ -13134,7 +13134,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**In advanced dementia with pneumonia, antibiotics were associated with longer survival and greater discomfort. Ask whether the primary goal is comfort or prolonging life.**\n\n**A. על פי מחקרים אקראיים כפולי סמיות, טיפול אנטיביוטי הוא בעל ערך בהורדת נטל סימפטומים בחולים אלו.** The evidence came from observational studies. A randomized trial has not established that antibiotics relieve symptoms in advanced dementia.\n**B. טיפול אנטיביוטי בדלקת ריאות יעיל בהארכת חיים במטופלים אלו, אולם גם הגביר את הסבל מסימפטומים גופניים.** Treated residents lived an average of 273 days longer in the cohort. Nurses rated their comfort lower than that of untreated residents.\n**C. טיפול אנטיביוטי הוכח כמקל על סימפטומים רק בזיהומים בדרכי השתן.** There is no proven symptom-relief advantage for urinary infections either. Consider what can be achieved with palliative measures.\n**D. מחלה זיהומית היא הסיבה השכיחה ביותר לסימפטומים גופניים בחולי דמנציה סופנית ולכן יש לתת טיפול אנטיביוטי אצלם מוקדם ככל האפשר.** If prolonging life is the priority and clinical findings support treatment, choose the least burdensome effective route.\n\nTrap: Declining antibiotics need not mean leaving symptoms untreated. Offer active palliation when the patient’s priority is comfort.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015;372, pp. 2533–2540, section on infections.",
+    "explanation": "**In advanced dementia with pneumonia, antibiotics were associated with longer survival and greater discomfort. Ask whether the primary goal is comfort or prolonging life.**\n\n**A. על פי מחקרים אקראיים כפולי סמיות, טיפול אנטיביוטי הוא בעל ערך בהורדת נטל סימפטומים בחולים אלו.** The evidence came from observational studies. A randomized trial has not established that antibiotics relieve symptoms in advanced dementia.\n**B. טיפול אנטיביוטי בדלקת ריאות יעיל בהארכת חיים במטופלים אלו, אולם גם הגביר את הסבל מסימפטומים גופניים.** Treated residents lived an average of 273 days longer in the cohort. Nurses rated their comfort lower than that of untreated residents.\n**C. טיפול אנטיביוטי הוכח כמקל על סימפטומים רק בזיהומים בדרכי השתן.** There is no proven symptom-relief advantage for urinary infections either. Consider what can be achieved with palliative measures.\n**D. מחלה זיהומית היא הסיבה השכיחה ביותר לסימפטומים גופניים בחולי דמנציה סופנית ולכן יש לתת טיפול אנטיביוטי אצלם מוקדם ככל האפשר.** Infections are common, but antibiotics may add discomfort and do not reliably relieve symptoms. If prolonging life is the goal and the clinical findings support treatment, use the least burdensome effective route.\n\nTrap: Declining antibiotics need not mean leaving symptoms untreated. Offer active palliation when the patient’s priority is comfort.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015;372, pp. 2533–2540, section on infections.",
     "ref": "Advanced Dementia",
     "images": [],
     "topic": 6,
@@ -13181,7 +13181,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מחלה זיהומית היא הסיבה השכיחה ביותר לסימפטומים גופניים בחולי דמנציה סופנית ולכן יש לתת טיפול אנטיביוטי אצלם מוקדם ככל האפשר.** If prolonging life is the priority and clinical findings support treatment, choose the least burdensome effective route."
+          "body": ". מחלה זיהומית היא הסיבה השכיחה ביותר לסימפטומים גופניים בחולי דמנציה סופנית ולכן יש לתת טיפול אנטיביוטי אצלם מוקדם ככל האפשר.** Infections are common, but antibiotics may add discomfort and do not reliably relieve symptoms. If prolonging life is the goal and the clinical findings support treatment, use the least burdensome effective route."
         }
       ]
     ],
@@ -66069,13 +66069,13 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Measured memory decline with independence kept is mild cognitive impairment (MCI) and not dementia. He still runs his own bills and medications, and doing them more slowly still counts as independent.**\n\n**A. Mild cognitive impairment.** His scores are 1.5 standard deviations below age norms, so the decline is measured and not only a complaint. The diagnosis allows for taking more time, being less efficient and making more errors, as long as he does the tasks himself.\n**B. Mild-stage dementia.** Dementia needs a decline that takes away independence in everyday activities, and he still handles his bills and medications alone. It would be the diagnosis once somebody else has to pay the bills or set out the tablets.\n**C. Subjective cognitive decline.** Subjective cognitive decline is a complaint with test scores in the normal range. His scores are 1.5 standard deviations below age norms, so this label would fit only if testing had been normal.\n**D. Hypoactive delirium.** Delirium begins acutely, fluctuates and impairs attention. His forgetfulness has grown over a year and his attention stayed steady through the visit.\n\nTrap: It is tempting to call this dementia because the memory scores are clearly abnormal. But abnormal scores do not separate the two diagnoses, and what does is whether he still manages his daily affairs without help.\n\nReference · Hazzard 8e, Ch. 2, pp. 39, 40 and Petersen et al., Practice guideline update summary: mild cognitive impairment, Neurology 2018, Definition and Recommendations.",
-    "ref": "Hazzard 8e, Ch. 2, pp. 39, 40 and Petersen et al., Practice guideline update summary: mild cognitive impairment, Neurology 2018, Definition and Recommendations",
+    "explanation": "**Objective memory decline with preserved independence is mild cognitive impairment (MCI). He still pays his bills and manages his own medication, even though both take longer.**\n\n**A. Mild cognitive impairment.** His scores are 1.5 standard deviations below age norms, so the decline is measured and not only a complaint. The diagnosis allows for taking more time, being less efficient and making more errors, as long as he does the tasks himself.\n**B. Mild-stage dementia.** Dementia needs a decline that takes away independence in everyday activities, and he still handles his bills and medications alone. It would be the diagnosis once somebody else has to pay the bills or set out the tablets.\n**C. Subjective cognitive decline.** Subjective cognitive decline is a complaint with test scores in the normal range. His scores are 1.5 standard deviations below age norms, so this label would fit only if testing had been normal.\n**D. Hypoactive delirium.** Delirium begins acutely, fluctuates and impairs attention. His forgetfulness has grown over a year and his attention stayed steady through the visit.\n\nTrap: A low memory score alone cannot distinguish MCI from dementia. Ask whether someone else has had to take over his bills or medicines.\n\nReference · Hazzard 8e, Ch. 59, p. 896.",
+    "ref": "Hazzard 8e, Ch. 59, p. 896",
     "images": [],
-    "topic": 1,
+    "topic": 6,
     "law": false,
-    "chapter": "2",
-    "chapterTitle": "DEMOGRAPHY AND EPIDEMIOLOGY",
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "optionRationales": [
       [
@@ -66109,7 +66109,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Measured memory decline with independence kept is mild cognitive impairment (MCI) and not dementia. He still runs his own bills and medications, and doing them more slowly still counts as independent.**\n"
+        "text": "**Objective memory decline with preserved independence is mild cognitive impairment (MCI). He still pays his bills and manages his own medication, even though both take longer.**\n"
       },
       {
         "options": [
@@ -66132,12 +66132,12 @@
         ]
       },
       {
-        "text": "\nTrap: It is tempting to call this dementia because the memory scores are clearly abnormal. But abnormal scores do not separate the two diagnoses, and what does is whether he still manages his daily affairs without help.\n\nReference · Hazzard 8e, Ch. 2, pp. 39, 40 and Petersen et al., Practice guideline update summary: mild cognitive impairment, Neurology 2018, Definition and Recommendations."
+        "text": "\nTrap: A low memory score alone cannot distinguish MCI from dementia. Ask whether someone else has had to take over his bills or medicines.\n\nReference · Hazzard 8e, Ch. 59, p. 896."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 2, pp. 39, 40 and Petersen et al., Practice guideline update summary: mild cognitive impairment, Neurology 2018, Definition and Recommendations",
+      "locator": "Hazzard 8e, Ch. 59, p. 896",
       "outcome": "VERIFIED",
       "release": "practice-cover-B6",
       "route": "practice-cover",
@@ -180703,7 +180703,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Choose activities that use her stronger skills. She copied the cube and drew the clock successfully despite striking difficulty with delayed recall.**\n\n**A. מומלץ לבצע תרגול קוגניטיבי בתחומים שהיו לקויים באבחון כמו הזיכרון והריכוז.** Making recall drills the center of the activity could turn her weakest skill into a source of frustration.\n**B. מומלץ לבצע תרגול קוגניטיבי בתחומים שנמצאו שמורים באבחון, לדוגמא בתחום השפתי ובתחום התפיסה החזותית מרחבית.** Her naming and drawing results suggest she could enjoy activities using those abilities.\n**C. מומלץ להימנע מתרגול קוגניטיבי מאחר ואינו יעל והוא עשוי להוביל לתסכול ולדיכאון.** Cognitive stimulation can still benefit someone with mild Alzheimer disease, so avoiding all such activity goes too far.\n**D. מומלץ להמשיך ולהשתתף בפעילות לגירוי קוגניטיבי לצורך עניין והנאה בלבד.** An enjoyable activity can also provide cognitive benefits for someone with mild Alzheimer disease.\n\nTrap: Distinguish group cognitive stimulation, recommended for mild to moderate dementia, from formal cognitive training. Do not prescribe the latter as treatment for mild to moderate Alzheimer disease.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916. NICE NG97, Dementia, recommendations 1.4.2 and 1.4.7.",
+    "explanation": "**Choose activities that draw on her preserved naming and visuospatial skills. On the MoCA she named the animals, copied the cube and drew the clock despite poor delayed recall.**\n\n**A. מומלץ לבצע תרגול קוגניטיבי בתחומים שהיו לקויים באבחון כמו הזיכרון והריכוז.** Making recall drills the center of the activity could turn her weakest skill into a source of frustration.\n**B. מומלץ לבצע תרגול קוגניטיבי בתחומים שנמצאו שמורים באבחון, לדוגמא בתחום השפתי ובתחום התפיסה החזותית מרחבית.** Her naming and drawing results suggest she could enjoy activities using those abilities.\n**C. מומלץ להימנע מתרגול קוגניטיבי מאחר ואינו יעל והוא עשוי להוביל לתסכול ולדיכאון.** Cognitive stimulation can still benefit someone with mild Alzheimer disease, so avoiding all such activity goes too far.\n**D. מומלץ להמשיך ולהשתתף בפעילות לגירוי קוגניטיבי לצורך עניין והנאה בלבד.** An enjoyable activity can also provide cognitive benefits for someone with mild Alzheimer disease.\n\nTrap: It is easy to choose memory drills because recall was her worst MoCA score. Repeating the task she struggles with can leave her frustrated.\n\nCurrent practice: The exam credits training in preserved abilities. NICE NG97 (2018) recommends group cognitive stimulation for mild to moderate dementia and advises against formal cognitive training as treatment for mild to moderate Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 915–916. NICE NG97, Dementia, recommendations 1.4.2 and 1.4.7.",
     "ref": "Hazzard 7e · p. 1041",
     "images": [
       "data/mcq/images/0f85e9efb8ece23f9dc2.png"
@@ -180755,7 +180755,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Choose activities that use her stronger skills. She copied the cube and drew the clock successfully despite striking difficulty with delayed recall.**\n"
+        "text": "**Choose activities that draw on her preserved naming and visuospatial skills. On the MoCA she named the animals, copied the cube and drew the clock despite poor delayed recall.**\n"
       },
       {
         "options": [
@@ -180778,7 +180778,7 @@
         ]
       },
       {
-        "text": "\nTrap: Distinguish group cognitive stimulation, recommended for mild to moderate dementia, from formal cognitive training. Do not prescribe the latter as treatment for mild to moderate Alzheimer disease.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916. NICE NG97, Dementia, recommendations 1.4.2 and 1.4.7."
+        "text": "\nTrap: It is easy to choose memory drills because recall was her worst MoCA score. Repeating the task she struggles with can leave her frustrated.\n\nCurrent practice: The exam credits training in preserved abilities. NICE NG97 (2018) recommends group cognitive stimulation for mild to moderate dementia and advises against formal cognitive training as treatment for mild to moderate Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 915–916. NICE NG97, Dementia, recommendations 1.4.2 and 1.4.7."
       }
     ]
   },
@@ -758564,7 +758564,7 @@
     "id": "mcq-bf50aeffad4c088410509ea1",
     "sourceIndex": 45044,
     "kind": "practice",
-    "q": "A 77-year-old woman has had urinary frequency, unchanged for years. For two months she has also had daily bloating and early fullness. Urine dipstick results are normal. Colonoscopy two years ago was normal, and her bowel habit is as before. Which test should come next?",
+    "q": "A 77-year-old woman has had urinary frequency, unchanged for years. For two months she has also had daily bloating and early fullness. Urine dipstick results are normal. Gastroscopy and colonoscopy last month were normal. Her bowel habit is unchanged. Which test should come next?",
     "o": [
       "Upper gastrointestinal endoscopy",
       "Repeat colonoscopy",
@@ -758576,8 +758576,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**New daily bloating with early fullness in an older woman can be ovarian cancer, so imaging of the pelvis is considered early. Long-standing urinary frequency does not explain them.**\n\n**A. Upper gastrointestinal endoscopy.** Early fullness can come from the stomach, and endoscopy is the next step if the pelvis is normal. It would move forward with vomiting, anemia or weight loss.\n**B. Repeat colonoscopy.** Her last colonoscopy was normal and her bowel habit is as before, so the colon is not the first place to look. A new change in bowel habit would make repeating it reasonable.\n**C. Post-void residual measurement.** Her frequency has not changed in years, so checking bladder emptying would not address the new abdominal symptoms. This measurement would come first for new hesitancy with a sense of incomplete emptying.\n**D. Pelvic ultrasound.** Her new bloating and early fullness may signal ovarian cancer, so the pelvis should be imaged now. Screening is ineffective in low-risk women, but her suspicious symptoms make this a diagnostic test.\n\nTrap: Upper gastrointestinal endoscopy is tempting because she feels full early, but the new bloating that came with it calls for pelvic imaging first.\n\nReference · Hazzard 8e, Ch. 36, pp. 527–528.",
-    "ref": "Hazzard 8e, Ch. 36, pp. 527–528",
+    "explanation": "**New persistent bloating and early satiety in an older woman warrant pelvic ultrasound to look for an ovarian mass. Her urinary frequency predates these symptoms by years.**\n\n**A. Upper gastrointestinal endoscopy.** Early satiety can arise from the stomach, but gastroscopy was normal last month. New vomiting, weight loss or anemia would prompt reassessment.\n**B. Repeat colonoscopy.** Her bowel habit is unchanged and colonoscopy last month was normal. A new change in bowel habit would give a reason to reassess the colon.\n**C. Post-void residual measurement.** Her frequency has not changed in years, so checking bladder emptying would not address the new abdominal symptoms. This measurement would come first for new hesitancy with a sense of incomplete emptying.\n**D. Pelvic ultrasound.** Her new bloating and early fullness may signal ovarian cancer, so the pelvis should be imaged now. Screening is ineffective in low-risk women, but her suspicious symptoms make this a diagnostic test.\n\nTrap: A normal gastroscopy and colonoscopy leave the ovaries unevaluated. Imaging for new symptoms is diagnostic, even when routine screening is ineffective.\n\nReference · Hazzard 8e, Ch. 36, pp. 527–528, 539. NICE NG12, Suspected cancer, recommendations 1.2.9 and 1.5.2.",
+    "ref": "Hazzard 8e, Ch. 36, pp. 527–528, 539",
     "images": [],
     "topic": 26,
     "law": false,
@@ -758586,23 +758586,24 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 36, pp. 527–528",
+      "locator": "Ch. 36, pp. 527–528, 539",
       "outcome": "VERIFIED",
-      "release": "v930"
+      "release": "audit-C-2612",
+      "changedAt": "2026-12-26T15:26:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Upper gastrointestinal endoscopy.** Early fullness can come from the stomach, and endoscopy is the next step if the pelvis is normal. It would move forward with vomiting, anemia or weight loss."
+          "body": ". Upper gastrointestinal endoscopy.** Early satiety can arise from the stomach, but gastroscopy was normal last month. New vomiting, weight loss or anemia would prompt reassessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat colonoscopy.** Her last colonoscopy was normal and her bowel habit is as before, so the colon is not the first place to look. A new change in bowel habit would make repeating it reasonable."
+          "body": ". Repeat colonoscopy.** Her bowel habit is unchanged and colonoscopy last month was normal. A new change in bowel habit would give a reason to reassess the colon."
         }
       ],
       [
@@ -758622,7 +758623,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**New daily bloating with early fullness in an older woman can be ovarian cancer, so imaging of the pelvis is considered early. Long-standing urinary frequency does not explain them.**\n"
+        "text": "**New persistent bloating and early satiety in an older woman warrant pelvic ultrasound to look for an ovarian mass. Her urinary frequency predates these symptoms by years.**\n"
       },
       {
         "options": [
@@ -758645,9 +758646,10 @@
         ]
       },
       {
-        "text": "\nTrap: Upper gastrointestinal endoscopy is tempting because she feels full early, but the new bloating that came with it calls for pelvic imaging first.\n\nReference · Hazzard 8e, Ch. 36, pp. 527–528."
+        "text": "\nTrap: A normal gastroscopy and colonoscopy leave the ovaries unevaluated. Imaging for new symptoms is diagnostic, even when routine screening is ineffective.\n\nReference · Hazzard 8e, Ch. 36, pp. 527–528, 539. NICE NG12, Suspected cancer, recommendations 1.2.9 and 1.5.2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-d803cc145b8594deb7c8dde0",
@@ -807389,7 +807391,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For this question, the low diffusing capacity is the exclusion in homogeneous emphysema. The original trial also required very severe airflow obstruction.**\n\n**A. Residual volume of 200% of predicted.** A large residual volume shows the hyperinflation the operation aims to reduce.\n**B. Diffusing capacity of 15% of predicted.** The value falls below the textbook threshold of 20% of predicted in homogeneous disease.\n**C. Forced expiratory volume in one second of 40% of predicted.** A value below 50% of predicted indicates severe obstruction but does not by itself exclude surgery.\n**D. Low exercise tolerance despite pulmonary rehabilitation.** Persistent limitation despite rehabilitation is a reason to consider surgery in an otherwise suitable candidate.\n\nTrap: Do not use the forced expiratory volume threshold for selecting candidates as the threshold for excluding them.\n\nKey note: Hazzard lists either measure below its cutoff in homogeneous disease. By contrast, the trial required forced expiratory volume in one second at or below 20% of predicted plus either homogeneous emphysema or diffusing capacity at or below 20% of predicted.\n\nReference · Hazzard 8e, Ch. 81, p. 1258. National Emphysema Treatment Trial Research Group, N Engl J Med 2001, 345, 1075–1083, Results.",
+    "explanation": "**In homogeneous emphysema, a DLCO of 15% predicted falls below the 20% cutoff for excess mortality after surgery. The original trial also required very severe airflow obstruction.**\n\n**A. Residual volume of 200% of predicted.** A large residual volume shows the hyperinflation the operation aims to reduce.\n**B. Diffusing capacity of 15% of predicted.** With homogeneous disease, a DLCO of 15% predicted is below the 20% threshold for avoiding surgery. The risk is higher postoperative mortality.\n**C. Forced expiratory volume in one second of 40% of predicted.** A value below 50% of predicted indicates severe obstruction but does not by itself exclude surgery.\n**D. Low exercise tolerance despite pulmonary rehabilitation.** Persistent limitation despite rehabilitation is a reason to consider surgery in an otherwise suitable candidate.\n\nTrap: An FEV1 below 50% predicted can support referral for assessment. The high-risk threshold in the trial was 20% or less, with another risk feature.\n\nKey note: Hazzard excludes patients with homogeneous emphysema when either FEV1 or DLCO is below 20% predicted. The trial required FEV1 at or below 20% predicted plus either homogeneous emphysema or DLCO at or below 20% predicted.\n\nReference · Hazzard 8e, Ch. 81, p. 1258. National Emphysema Treatment Trial Research Group, N Engl J Med 2001, 345, 1075–1083, Results.",
     "ref": "Hazzard 8e, Ch. 81, p. 1258",
     "images": [],
     "topic": 21,
@@ -807415,7 +807417,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diffusing capacity of 15% of predicted.** The value falls below the textbook threshold of 20% of predicted in homogeneous disease."
+          "body": ". Diffusing capacity of 15% of predicted.** With homogeneous disease, a DLCO of 15% predicted is below the 20% threshold for avoiding surgery. The risk is higher postoperative mortality."
         }
       ],
       [
@@ -807435,7 +807437,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**For this question, the low diffusing capacity is the exclusion in homogeneous emphysema. The original trial also required very severe airflow obstruction.**\n"
+        "text": "**In homogeneous emphysema, a DLCO of 15% predicted falls below the 20% cutoff for excess mortality after surgery. The original trial also required very severe airflow obstruction.**\n"
       },
       {
         "options": [
@@ -807458,7 +807460,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not use the forced expiratory volume threshold for selecting candidates as the threshold for excluding them.\n\nKey note: Hazzard lists either measure below its cutoff in homogeneous disease. By contrast, the trial required forced expiratory volume in one second at or below 20% of predicted plus either homogeneous emphysema or diffusing capacity at or below 20% of predicted.\n\nReference · Hazzard 8e, Ch. 81, p. 1258. National Emphysema Treatment Trial Research Group, N Engl J Med 2001, 345, 1075–1083, Results."
+        "text": "\nTrap: An FEV1 below 50% predicted can support referral for assessment. The high-risk threshold in the trial was 20% or less, with another risk feature.\n\nKey note: Hazzard excludes patients with homogeneous emphysema when either FEV1 or DLCO is below 20% predicted. The trial required FEV1 at or below 20% predicted plus either homogeneous emphysema or DLCO at or below 20% predicted.\n\nReference · Hazzard 8e, Ch. 81, p. 1258. National Emphysema Treatment Trial Research Group, N Engl J Med 2001, 345, 1075–1083, Results."
       }
     ],
     "examForm": "fact",

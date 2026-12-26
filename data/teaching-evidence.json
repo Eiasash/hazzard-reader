@@ -84014,42 +84014,6 @@
       "firstSix": "Compared to the 2018 version ultrasound",
       "sha256": "3bc39e0873521e4e0b41898355a4119ea6c5c8cf11d6c701308d507eb85a2ea9"
     },
-    "question/mcq-bf50aeffad4c088410509ea1/opening@c25d8d8525ecc58489b9f478bf41146f6aa3355d2ed61a3f9136778e8d480d9b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 527",
-      "firstSix": "Although ultrasound and serum CA-125 screening",
-      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7"
-    },
-    "question/mcq-bf50aeffad4c088410509ea1/opening@e704806b2bd8c2536ef30e052d7a2d5c99a8ed9b0e86ab35a055fd6723039b22": {
-      "source": "Hazzard 8e",
-      "locator": "p. 527",
-      "firstSix": "Although ultrasound and serum CA-125 screening",
-      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7"
-    },
-    "question/mcq-bf50aeffad4c088410509ea1/option/0@472f3c189b2ed82f2a2c5670ad86b993a82e98037a88feff8f111bb22a1c0dc2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 527",
-      "firstSix": "Although ultrasound and serum CA-125 screening",
-      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7"
-    },
-    "question/mcq-bf50aeffad4c088410509ea1/option/0@8d3850b7679393c2fe4e9dfd19d3c23ad71a6253d8cdcee70e0452b1e1a0e287": {
-      "source": "Hazzard 8e",
-      "locator": "p. 527",
-      "firstSix": "Pelvic pain is not commonly due",
-      "sha256": "b6cc2ba6b28ea35612efd1567d12cd210d7c268b87ccadc13803fd3819c5cbad"
-    },
-    "question/mcq-bf50aeffad4c088410509ea1/option/1@3271716860029acc846bbe5d1afeaccb6cf23e5042cccdf3ab7983f91ebef4f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 528",
-      "firstSix": "TABLE 36-1 GYNECOLOGIC HISTORY AND EXAMINATION",
-      "sha256": "faa667a0ac535965af021db2b6c0c7a994dc7b33d49c0e88956d60767124f6bc"
-    },
-    "question/mcq-bf50aeffad4c088410509ea1/option/1@c393191fc5885cee9eaa9189b25482a890390c5d966bcdc03736590b388b6c41": {
-      "source": "Hazzard 8e",
-      "locator": "p. 527",
-      "firstSix": "Although ultrasound and serum CA-125 screening",
-      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7"
-    },
     "question/mcq-bf50aeffad4c088410509ea1/option/2@47b4b9106e10af9c09bd26f61caf7a6fbfec03e74639696b724d1909dbd49cf5": {
       "source": "Hazzard 8e",
       "locator": "p. 527",
@@ -84069,12 +84033,6 @@
       "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7"
     },
     "question/mcq-bf50aeffad4c088410509ea1/option/3@dd9270ee450dfa23975219fd1cf4110e9d2f838a70a077b1d593dd0f8c504303": {
-      "source": "Hazzard 8e",
-      "locator": "p. 527",
-      "firstSix": "Although ultrasound and serum CA-125 screening",
-      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7"
-    },
-    "question/mcq-bf50aeffad4c088410509ea1/trap@4205ad953cb9e4e55a800b47078f8847510bfbfbfdf38117ae87201c1a0a2355": {
       "source": "Hazzard 8e",
       "locator": "p. 527",
       "firstSix": "Although ultrasound and serum CA-125 screening",
@@ -215734,12 +215692,6 @@
       "firstSix": "The extent of discomfort from infections",
       "sha256": "de4839f538638465804394270ce79a84d609531f3897a6974d4c8b6b79ed47bd"
     },
-    "question/mcq-afc59f4904977cff5ceae519/option/3@7abca44486177061c52ff6330214e21c51fc9c0ec302a003d2e6e665e45b5bdc": {
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
-      "locator": "section: Infections",
-      "firstSix": "If prolongation of life is the",
-      "sha256": "2869e59d1b11a955af75ac529713a3ae063cafdb86d9abde87656724109d2065"
-    },
     "question/mcq-afc59f4904977cff5ceae519/opening@6dd637f389427bcfd0fb3c25ed21d88d4e988cdda5db77ee9108bacc58d5bb75": {
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
       "locator": "section: Infections",
@@ -218615,30 +218567,6 @@
       "firstSix": "Evidence also supports that encouraging AD",
       "sha256": "90e111a7e6b83dce8d541fc711ead43add0553f3df9188200fb77608dc988b98"
     },
-    "question/mcq-825df84a1ac736a4d39649d1/opening@1625971c7c0f6e9f2a0f5964b20ad39e0e8cedcacf320c47aff9713754089e42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 915",
-      "firstSix": "Depending on an individual's physical abilities",
-      "sha256": "d9df84ba711227eb5cdd3c8868e43836766052312d9c4fe8c2ae289b0b9647de"
-    },
-    "question/mcq-825df84a1ac736a4d39649d1/opening@97b2a1a48e49718a30ca0c4888c86858735e956045ea6bc1e51c888c47cd8bc3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 915",
-      "firstSix": "Depending on an individual's physical abilities",
-      "sha256": "d9df84ba711227eb5cdd3c8868e43836766052312d9c4fe8c2ae289b0b9647de"
-    },
-    "question/mcq-825df84a1ac736a4d39649d1/trap@99b5bebab191490599f333487b75204f6f00545863f4e6435f55e15f3fdae155": {
-      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "1.4.2 Offer group cognitive stimulation therapy",
-      "sha256": "49f40cd59365488f1a7a08e05162471079f3f9b81d171894ba5538d77568bab7"
-    },
-    "question/mcq-825df84a1ac736a4d39649d1/trap@065576aad18f3bb199dbf509215605c199876739b92c5dcdc016df1d5355e4a0": {
-      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "1.4.7 Do not offer cognitive training",
-      "sha256": "ed0e4bae0cd042b063f9cddb8e4f7e0a3a83d70f5dea90e2ec9a40d6ee1bdb35"
-    },
     "question/mcq-e8b485ecde3675dc9786a734/option/0@5914c9d8914be5e8c0d9b907a4088f4ca14c1461ffbc277fa0e212add96b7dbe": {
       "source": "Hazzard 8e",
       "locator": "p. 1484",
@@ -219407,12 +219335,6 @@
       "firstSix": "Recently findings from a 5-year follow-up",
       "sha256": "ae0ac400e814376e5239f6b08c46785ffbbc0028e78c5dfc90d993fcb8f392a5"
     },
-    "question/mcq-1b9947447ef263b529e44bd0/option/0@425c3bfa0390fd83e841a2ebb56a19ab8d540f4e7a3060778c9cec12bc5d92a0": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
     "question/mcq-1b9947447ef263b529e44bd0/option/0@661b13112fe743c94fc0b9d310a2b9964115d2d4e9568136037b0fe986ef9629": {
       "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
       "locator": "PDF p. 4",
@@ -219420,30 +219342,6 @@
       "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
     },
     "question/mcq-1b9947447ef263b529e44bd0/option/1@dffdc2173947eaa0a94df6cc285cb322d8fc7f4102e46b1c4eccd4ab362019cd": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/option/2@85002885ef508888ccf373a24bc2938f163a317e228c2374d983555aca2b13ed": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "A lower A1C goal may be",
-      "sha256": "6db0101e2bcffdaaac918e855d88e9e0d348610d2503361496f92a64b731d2aa"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/option/3@3fba3973feff3fe9c4ed10efb6b2717c3ee7fe3ee51b920771fcda91cc610a15": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/opening@813d10efad7724b77f5a7589f14675c69583bafd376f2fbe3c10f2792405d759": {
-      "source": "subspecialty/2020_key.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "62א",
-      "sha256": "2506c260650bfecb50a6ff08361f891045c6e026fc076754bb3b1bdc5f81104b"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/opening@e90a9a97faeed8452cffd6094595a94d29794e2df99242d7b48273702d72f3a7": {
       "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
       "locator": "PDF p. 4",
       "firstSix": "See Fig 9.1 for general recommendations",
@@ -325717,41 +325615,17 @@
       "firstSix": "Patients 65 years or older with",
       "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39"
     },
-    "question/mcq-2d1f257e976c4c4c7b6fc86c/key-note@a266963cee1f53e5a410b881391d989667b97821500d25b5ee89e6d6e851814f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Those whose FEV1 or diffusing capacity",
-      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
-    },
-    "question/mcq-2d1f257e976c4c4c7b6fc86c/key-note@f582cd1b26e226302879c9510a3354e9badd24260a95e5065c5f434b7ad86607": {
-      "source": "guidelines/PubMed-11596586-NETT-2001-NEJM-high-risk-LVRS-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "For 69 patients who had a",
-      "sha256": "55e305abd59d6e02ca8183e3ff88745c44a94dfc905034cf98441149664d9c02"
-    },
     "question/mcq-2d1f257e976c4c4c7b6fc86c/opening@c61d1eb34a00a5a2988fdba0e38b80bfd283e467e612008b63c23fac91422f69": {
       "source": "guidelines/PubMed-11596586-NETT-2001-NEJM-high-risk-LVRS-abstract.txt",
       "locator": "section: RESULTS",
       "firstSix": "For 69 patients who had a",
       "sha256": "55e305abd59d6e02ca8183e3ff88745c44a94dfc905034cf98441149664d9c02"
     },
-    "question/mcq-2d1f257e976c4c4c7b6fc86c/opening@fac92a99a24e925e50a3085ddf53701bdee24acf2aaf7fd9be7022361fff015c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Those whose FEV1 or diffusing capacity",
-      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
-    },
     "question/mcq-2d1f257e976c4c4c7b6fc86c/option/0@4fefdb39f4c3f44af5c9aa0f7cf5de97c342d6588b1b1f0451e7ad434c3c2e54": {
       "source": "Hazzard 8e",
       "locator": "p. 1258",
       "firstSix": "Ideal candidates for surgical LVRS are",
       "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
-    },
-    "question/mcq-2d1f257e976c4c4c7b6fc86c/option/1@f642c245a802d236162762c5295e3666020adda2d5afc74e26213435d2d8cc04": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Those whose FEV1 or diffusing capacity",
-      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
     },
     "question/mcq-2d1f257e976c4c4c7b6fc86c/option/2@036f321d5587d1c6975b2a499f79574cfa94463d26e4e61c0e43e03046566ff8": {
       "source": "Hazzard 8e",
@@ -325760,12 +325634,6 @@
       "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
     },
     "question/mcq-2d1f257e976c4c4c7b6fc86c/option/3@fc6e791d39987d28eb9c29c7a1954627d90aff3d3871708f3e695f4298e44315": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Ideal candidates for surgical LVRS are",
-      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
-    },
-    "question/mcq-2d1f257e976c4c4c7b6fc86c/trap@894cc6e8b58506f53c582f09fe3b1e55315e792825374ceb6be5fbbe82e39cc9": {
       "source": "Hazzard 8e",
       "locator": "p. 1258",
       "firstSix": "Ideal candidates for surgical LVRS are",
@@ -405468,18 +405336,6 @@
       "firstSix": "It usually presents as a flat",
       "sha256": "bf19733bfc9f180dbc18427b448bf403e1f121c8e5185c0768d2798eca59a581"
     },
-    "question/mcq-22f162fd1a7df7479fe1bdb8/opening@9f11668e2b2e1b81532f6af142433d151d35be91b5c744e2db8813878079ddc1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "The patient maintains preserved independence in",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
-    },
-    "question/mcq-22f162fd1a7df7479fe1bdb8/opening@4afa6bde4402d7b14531bf97663010444e3048790064dd8a613609854879df21": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "The patient maintains preserved independence in",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
-    },
     "question/mcq-22f162fd1a7df7479fe1bdb8/option/0@20ba07ee3c46ceffe1a0b24a7a4bec21c2f56d0c281fb47b9d7eada291fedc01": {
       "source": "Hazzard 8e",
       "locator": "p. 896",
@@ -405527,18 +405383,6 @@
       "locator": "p. 896",
       "firstSix": "aDSM-5 mild neurocognitive disorder criteria also",
       "sha256": "fc92983ff3fa274797654fdab120390fc215c6e5507656e18e0fc643eaae51f1"
-    },
-    "question/mcq-22f162fd1a7df7479fe1bdb8/trap@32f56f9a82a892ea3d8dfc2b6696b7f581314023a05781903c5c965c14615180": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "The patient maintains preserved independence in",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
-    },
-    "question/mcq-22f162fd1a7df7479fe1bdb8/trap@10ff8ca5fbace381dd48ecfe69e6e7875cd5a58f8f6d351c4021829ece515d99": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "The patient maintains preserved independence in",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     },
     "question/mcq-2012c2ba106e6203cd6dccdb/opening@5443608cd8e6e537478e0163a85445a8f4bbcd9f7afe3071e93ac33382c997ec": {
       "source": "Hazzard 8e",
@@ -416629,6 +416473,290 @@
       "locator": "PDF p. 6",
       "firstSix": "Melatonin 0.5 2 mg Ramelteon 1",
       "sha256": "fb3f7ada2e95f9511f9e95e94edc68badcab6682c8aa02795eda8aad162c25af"
+    },
+    "question/mcq-afc59f4904977cff5ceae519/option/3@5e6ff36952a6a9f44c6bca7c49accc67e877de2d69590b65265d01d435a768db": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Infections",
+      "firstSix": "Infections are very common in patients",
+      "sha256": "ffc57189d7e7a292e5ff048c2d91bda263e6016ea991710eb3c92e76090178ad",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+          "locator": "section: Infections",
+          "firstSix": "The extent of discomfort from infections",
+          "sha256": "de4839f538638465804394270ce79a84d609531f3897a6974d4c8b6b79ed47bd"
+        },
+        {
+          "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+          "locator": "section: Infections",
+          "firstSix": "In the CASCADE study patients with",
+          "sha256": "916ea64ca24c96337a663aec12da6ba48fff5f0e181e04bb49ae16f09539aa0c"
+        }
+      ]
+    },
+    "question/mcq-afc59f4904977cff5ceae519/option/3@d03c5eab0ee3c34968f0109ba11659a2a65afded046cac26ca1e90130139488e": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Infections",
+      "firstSix": "If prolongation of life is the",
+      "sha256": "2869e59d1b11a955af75ac529713a3ae063cafdb86d9abde87656724109d2065"
+    },
+    "question/mcq-825df84a1ac736a4d39649d1/opening@52e588f8e6dc86a63c78fcab237c5fc4c3c7d2485a736eb8929212ba1bdec4cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Depending on an individual's physical abilities",
+      "sha256": "d9df84ba711227eb5cdd3c8868e43836766052312d9c4fe8c2ae289b0b9647de"
+    },
+    "question/mcq-825df84a1ac736a4d39649d1/opening@a62db69b193e9a2ad23f17060dd00d3319cd91aff5e7bbc4b7cb23f71cfad8bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Depending on an individual's physical abilities",
+      "sha256": "d9df84ba711227eb5cdd3c8868e43836766052312d9c4fe8c2ae289b0b9647de"
+    },
+    "question/mcq-825df84a1ac736a4d39649d1/trap@89db4f443749feaa073da5dd28aba8aeb1d63656f98c06fc6e99b9a2ba1596b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "For example an AD patient with",
+      "sha256": "e9b0efc2f65005644c68eae1620889f20161ecadc4cc50846f7127e141f8baeb"
+    },
+    "question/mcq-825df84a1ac736a4d39649d1/trap@d711806ee20fe3c63fefe5a7a6f065ee1d79cc884eacc1ededcf606ec5404bc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "For example an AD patient with",
+      "sha256": "e9b0efc2f65005644c68eae1620889f20161ecadc4cc50846f7127e141f8baeb"
+    },
+    "question/mcq-825df84a1ac736a4d39649d1/current-practice@e0af2b92b4094c8e74bbe275e6f38f46ec8f381276bdcc0a76e84acd42cfcb02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Depending on an individual's physical abilities",
+      "sha256": "d9df84ba711227eb5cdd3c8868e43836766052312d9c4fe8c2ae289b0b9647de"
+    },
+    "question/mcq-825df84a1ac736a4d39649d1/current-practice@35b59c59da4fc40e32f658b65b75c3c8465ce36e41063358eead1dfb3b34447f": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "1.4.2 Offer group cognitive stimulation therapy",
+      "sha256": "49f40cd59365488f1a7a08e05162471079f3f9b81d171894ba5538d77568bab7",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "1.4.7 Do not offer cognitive training",
+          "sha256": "ed0e4bae0cd042b063f9cddb8e4f7e0a3a83d70f5dea90e2ec9a40d6ee1bdb35"
+        }
+      ]
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/0@e5c456adc8d6def0465b9f1852b6bba642df54cab2c0fb1639579e8de4ec2d8a": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/2@389dc6120ee9ce70775cf5b9f2f063e237ea77f71a716bdabf2aca1fc296767a": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "A lower A1C goal may be",
+      "sha256": "6db0101e2bcffdaaac918e855d88e9e0d348610d2503361496f92a64b731d2aa"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/3@dd98204d4e7eef9f003e6940886048b656467737eb670667b0d56858ebf699f6": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/opening@bb2ca8040d1b3a546fb48c7bd2b7b52db983a975b9fb0070ba21ceb3c58ed56b": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "62א",
+      "sha256": "2506c260650bfecb50a6ff08361f891045c6e026fc076754bb3b1bdc5f81104b"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/opening@97bd5ba895dc1e3a747a0de0cb96239afa13d76c26dfa07aa94b9cc4bd0aae45": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/current-practice@2086cdccb91eeefb936807ed70e1b5be812257642c3eb5ac31b49c47bfb2f69c": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/current-practice@1311822f23d515ea80f51af064566df5671fecf2940484f950354962f0dacd50": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/current-practice@2b84c714d023f6bd4ae91800fd901cad8480bc68d418711421503670d7843f27": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+    },
+    "question/mcq-2d1f257e976c4c4c7b6fc86c/option/1@8290120d5533b803832077be93f310b59e391fb6b76c55ffb40432f8bcbec1e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Those whose FEV1 or diffusing capacity",
+      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
+    },
+    "question/mcq-2d1f257e976c4c4c7b6fc86c/option/1@cf39d5af05d703bc415fcce1d921e18e962b173882e1aec0742623fa8d3b7e41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Those whose FEV1 or diffusing capacity",
+      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
+    },
+    "question/mcq-2d1f257e976c4c4c7b6fc86c/opening@6ff8bbe7d4936895575c7d43d59632cd0f3b1fcbfdb8aa3fade735193dc418c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Those whose FEV1 or diffusing capacity",
+      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
+    },
+    "question/mcq-2d1f257e976c4c4c7b6fc86c/trap@a06f709f20d10d7db00b8b05bdaefe9add433d4aca2c32e672c616a073b3b353": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Ideal candidates for surgical LVRS are",
+      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
+    },
+    "question/mcq-2d1f257e976c4c4c7b6fc86c/trap@4507aa96b6f74f469a86ff24983357aef2752679ea3ecbc96298a7c495f44957": {
+      "source": "guidelines/PubMed-11596586-NETT-2001-NEJM-high-risk-LVRS-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "For 69 patients who had a",
+      "sha256": "55e305abd59d6e02ca8183e3ff88745c44a94dfc905034cf98441149664d9c02"
+    },
+    "question/mcq-2d1f257e976c4c4c7b6fc86c/key-note@01ba46c5dd59c7744a421dc5f91d0dd42843effc5dc8601220457d60a31c20a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Those whose FEV1 or diffusing capacity",
+      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
+    },
+    "question/mcq-2d1f257e976c4c4c7b6fc86c/key-note@45729a5acc11039e48ad0459586b484c379449d85d1bd872eb0d70c7c62fa8d5": {
+      "source": "guidelines/PubMed-11596586-NETT-2001-NEJM-high-risk-LVRS-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "For 69 patients who had a",
+      "sha256": "55e305abd59d6e02ca8183e3ff88745c44a94dfc905034cf98441149664d9c02"
+    },
+    "question/mcq-bf50aeffad4c088410509ea1/option/0@b41e8234e1a40ac0c5159147d9417ba0beccbde6edc83f98298a5735a6779785": {
+      "source": "Hazzard 8e",
+      "locator": "p. 527",
+      "firstSix": "Although ultrasound and serum CA-125 screening",
+      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG12-2026-suspected-cancer-site-recommendations.html",
+          "locator": "section: 1.5.2",
+          "firstSix": "Carry out tests in primary care",
+          "sha256": "ae66d453a2786ad6569179c400acb8d377d844b129ace2a2d3f13e0a55c68a95"
+        }
+      ]
+    },
+    "question/mcq-bf50aeffad4c088410509ea1/option/0@1a5f0c27b686f43f10e66a8da15816215eb0b61d8024bea2901e0f6172a66c59": {
+      "source": "guidelines/NICE-NG12-2026-suspected-cancer-site-recommendations.html",
+      "locator": "section: 1.2.9",
+      "firstSix": "Consider non-urgent direct access upper gastrointestinal",
+      "sha256": "259a43d16849831b4bcddca839e039e1edb7521abf8a279353e31504b9091b82"
+    },
+    "question/mcq-bf50aeffad4c088410509ea1/option/1@99bc29f8f3d19ffa7fadeeff4b17272bf93be347995ed984a47a5e689a106452": {
+      "source": "Hazzard 8e",
+      "locator": "p. 527",
+      "firstSix": "Although ultrasound and serum CA-125 screening",
+      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 528",
+          "firstSix": "TABLE 36-1 GYNECOLOGIC HISTORY AND EXAMINATION",
+          "sha256": "faa667a0ac535965af021db2b6c0c7a994dc7b33d49c0e88956d60767124f6bc"
+        }
+      ]
+    },
+    "question/mcq-bf50aeffad4c088410509ea1/option/1@5a68db872b1f8a2bcd15ac456c7ce8092f40ed91b1cbd3ee241fd4079028fffb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 528",
+      "firstSix": "TABLE 36-1 GYNECOLOGIC HISTORY AND EXAMINATION",
+      "sha256": "faa667a0ac535965af021db2b6c0c7a994dc7b33d49c0e88956d60767124f6bc"
+    },
+    "question/mcq-bf50aeffad4c088410509ea1/opening@61a00fae6b5d30806a670e379136d89a61b1a0c032aaecee9dd77de586b2ccfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 527",
+      "firstSix": "Although ultrasound and serum CA-125 screening",
+      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 539",
+          "firstSix": "Transvaginal ultrasound is the preferred imaging",
+          "sha256": "0d6157b98446ac0caded05d60dd82bd35bd96a8cea8776925388d680cc5fe699"
+        },
+        {
+          "source": "guidelines/NICE-NG12-2026-suspected-cancer-site-recommendations.html",
+          "locator": "section: 1.5.2",
+          "firstSix": "Carry out tests in primary care",
+          "sha256": "ae66d453a2786ad6569179c400acb8d377d844b129ace2a2d3f13e0a55c68a95"
+        }
+      ]
+    },
+    "question/mcq-bf50aeffad4c088410509ea1/opening@06884af131958600759e2b8165466bd690467d9576c25536510681482ddd081d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 527",
+      "firstSix": "Although ultrasound and serum CA-125 screening",
+      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7"
+    },
+    "question/mcq-bf50aeffad4c088410509ea1/trap@8e4f676e7d24fc8226f47649806ac02337bfa7467df298f932f702399e69ee80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 539",
+      "firstSix": "Transvaginal ultrasound is the preferred imaging",
+      "sha256": "0d6157b98446ac0caded05d60dd82bd35bd96a8cea8776925388d680cc5fe699"
+    },
+    "question/mcq-bf50aeffad4c088410509ea1/trap@1cfa46f17b087055daa13333a6275370f7c479df174f9cec72a0f5fe02bc579a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 527",
+      "firstSix": "Although ultrasound and serum CA-125 screening",
+      "sha256": "1d3315bb26b9bca6692a550db5c1bf0a7e2dfc462913b089f71b17b49c7a0fb7"
+    },
+    "question/mcq-22f162fd1a7df7479fe1bdb8/opening@1ae84702a503d51e84b2e2b8425c4202b14a9ca031946da5ca3cbd1f9f68bd5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "There is evidence of lower performance",
+      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "The patient maintains preserved independence in",
+          "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "The patient does not meet criteria",
+          "sha256": "1e885c9ca6c50fcd96524c0a6330d4779c4439a44460c87f9a35eb5ecd48139e"
+        }
+      ]
+    },
+    "question/mcq-22f162fd1a7df7479fe1bdb8/opening@c2302ca7502f55de8c70296f8b8be6ee1775e5974b7b694ac6fd20cc920cc00a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+    },
+    "question/mcq-22f162fd1a7df7479fe1bdb8/trap@04c9ad8edb3d29a1b06c0292224c1055220479b3a1dcedc1fa12e7c526f06a3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "There is evidence of lower performance",
+      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "The patient maintains preserved independence in",
+          "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+        }
+      ]
+    },
+    "question/mcq-22f162fd1a7df7479fe1bdb8/trap@4a85872c3bcd6476ad20b89df666bcfd1ebfc6a9f7cb14516e2efe4635a12979": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     }
   },
   "corrections": {
@@ -421733,8 +421861,8 @@
       "change": "7abda9b409c8a06df06703447e98d72cfe5a8ca84c8425818a6310f29f924477"
     },
     "question/mcq-1b9947447ef263b529e44bd0": {
-      "issue": "explanation-contrast",
-      "change": "ed2d747902c5d5e5f34433b603cf452b56e6b2602e758cf3ca4875605e3d3bab"
+      "issue": "Audit2-C-1b994744",
+      "change": "996ea0183f38098f9ed2efe0db2ddcd150d5819f0a27e51c7caacf0dce9f20bf"
     },
     "question/mcq-1bb1df26244ae4e52b12d615": {
       "change": "d10f72304c27a2f38d8a4ed19932bbf6c695ca6204ab305fb563edf75c7532e9",
@@ -422425,8 +422553,8 @@
       "change": "0e0ee9e5c42c80fdacb0c8f1c52d9473a759bf137d5d82e2f86b6d5a8b686512"
     },
     "question/mcq-22f162fd1a7df7479fe1bdb8": {
-      "issue": "explain-2612",
-      "change": "a44a10767445fc1e16312e3871e1b24259d60c3bab6f9871bda0b0675bea77b9"
+      "issue": "Audit2-C-22f162fd",
+      "change": "ae02fb607f2066087d301fcbb739b3f5de4dfe53c4583f58738fc26f71a3329d"
     },
     "question/mcq-22f88418bfdfb6fd0dbfa1d0": {
       "issue": "explanation-contrast",
@@ -423377,8 +423505,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-2d1f257e976c4c4c7b6fc86c": {
-      "issue": "explanation-contrast",
-      "change": "d00be323237df2a480f7f7e315be750fc018fe28578152e88144ab4ef167e514"
+      "issue": "Audit2-C-2d1f257e",
+      "change": "178e1d31292cb7b36610d820b3f87938f2b27a51af5e2261a16f52c47e46a16a"
     },
     "question/mcq-2d2136158de144580f0bb96e": {
       "issue": "meaning2-meaning2-b02-mcq-2d2136158de144580f0bb96e",
@@ -431221,8 +431349,8 @@
       "change": "990f180691d704c18b98d4ce908c643f9645bdba53a8e8c771d68ced48bebd9a"
     },
     "question/mcq-825df84a1ac736a4d39649d1": {
-      "issue": "explanation-contrast",
-      "change": "c246cbdc035092498a0bb07cf5b7310213da6fb0c68dcacd7b9c9993047eb5dd"
+      "issue": "Audit2-C-825df84a",
+      "change": "10427f009bef3ac8d0ddd76737fe68a3248c89f756f2fa21b4b28c3d903855d8"
     },
     "question/mcq-82667c40c368e653d8d7bde2": {
       "issue": "lane-A/over-coverage-later",
@@ -435249,8 +435377,8 @@
       "change": "e6ee789d2ad11b20e654959d74037699cbb0c07ad79b6f4a4ec2425ae455a3f8"
     },
     "question/mcq-afc59f4904977cff5ceae519": {
-      "issue": "explanation-contrast",
-      "change": "b68a1d243d2d58d2d5aeabc087d23213179de6bd119c4356558ed52d58fce409"
+      "issue": "Audit2-C-afc59f49",
+      "change": "d1109b0c61ed6d8afe6daa36b45d25de342110a48e7ff9791e3ecb51b13411a6"
     },
     "question/mcq-afc82d0e912ff00e3c80ab3e": {
       "issue": "official-explanation",
@@ -436617,8 +436745,8 @@
       "change": "b183ab07047dcd9d5539488044ba1c313215ed01ce9f00fafa177b0239112028"
     },
     "question/mcq-bf50aeffad4c088410509ea1": {
-      "issue": "meaning-meaning-b17-mcq-bf50aeffad4c088410509ea1",
-      "change": "5c7192c442dabb259f10f1b3e4982eaa912604b2f0eddad54d43ca741032c01f"
+      "issue": "Audit2-C-bf50aeff",
+      "change": "1b0c360f2fdfbaf0358b6492a6d82af2b42e76a52684419f373f20afa5b98c60"
     },
     "question/mcq-bf5d6e13228d1d2a64f248a2": {
       "issue": "explanation-contrast",

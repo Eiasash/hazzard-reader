@@ -1923,7 +1923,8 @@
       "file": "hazzard8e_ch2_demography_and_epidemiology.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/2.json",
-      "offSyllabus": true
+      "offSyllabus": true,
+      "hasQuestions": false
     },
     {
       "number": "2s",
@@ -1932,7 +1933,8 @@
       "kind": "study",
       "markUnits": "data/mark-units/2s.json",
       "drillCount": 15,
-      "textLayout": "data/chapter-layout/2s.json"
+      "textLayout": "data/chapter-layout/2s.json",
+      "hasQuestions": false
     },
     {
       "number": "3",
