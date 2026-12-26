@@ -100,13 +100,6 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 }
 .point-badge[data-ink=green]>span { color:var(--underline-red); background:var(--surface); border-color:var(--underline-red); }
 
-html.browser-text-selection :is(#copy,.mcq-explanation),
-html.browser-text-selection :is(#copy,.mcq-explanation) * {
-  user-select:text; -webkit-user-select:text; -webkit-touch-callout:default;
-}
-html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
-  user-select:none; -webkit-user-select:none;
-}
 @media (max-width:599px) {
   #reader.page,.mcq-explanation { padding-inline:16px; }
   /* The 44px scroll handle sits on the physical right, including on Hebrew rows. */
@@ -2631,12 +2624,11 @@ body #imageZoom[open] {z-index:25}
 #markBar .mark-more {margin-block-start:2px;border-top:1px solid var(--sheet-edge)}
 #markBar #inkStyle {display:flex;align-items:center;justify-content:center;gap:1px}
 #highlightEditor .mark-row {flex-wrap:wrap;justify-content:center}
-#highlightEditor .mark-row > #markDelete {flex:0 0 44px;padding-inline:0;justify-content:center}
-/* Four equal places, the picture above its word like the tabs below, so that they stay on one line in every text size. */
-body #highlightEditor .mark-tools.action-bar {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;max-inline-size:26rem;margin-inline:auto}
+/* Equal places, the picture above its word like the tabs below, so that they stay on one line in every text size. */
+body #highlightEditor .mark-tools.action-bar {display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;max-inline-size:26rem;margin-inline:auto}
 body #highlightEditor .mark-tools.action-bar > button:not([hidden]) {display:grid;justify-items:center;align-content:center;gap:2px;padding:4px 0;line-height:1.2;white-space:nowrap}
 #markBar #inkStyle button[data-ink=green] svg {width:16px;height:16px}
-body #markBar .mark-more.action-bar {gap:1px 3px}
+body #markBar .mark-more>.action-bar {gap:1px 3px}
 #markBar #inkStyle button[data-ink=green] {display:flex;align-items:center;gap:4px;padding-inline:5px}
 #markBar #inkStyle button {
   display:grid;place-items:center;padding:0;background:transparent;border:0;border-radius:6px;
@@ -2646,7 +2638,6 @@ body #markBar .mark-more.action-bar {gap:1px 3px}
   content:"";inline-size:20px;block-size:20px;border-radius:50%;background:var(--swatch);
   box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 30%,transparent);
 }
-body #markBar #markDelete {color:var(--stop)}
 @media (min-width:1200px){
   body :is(#mcqViewport,#readerScroll) .companion-slot>#companionReopen:not([hidden]) {
     position:absolute;
