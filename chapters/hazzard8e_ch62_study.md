@@ -133,7 +133,7 @@ Isolated brainstem strokes typically spare cognition and language. When swallowi
 
 **Anterior inferior cerebellar artery (AICA):** Look for deafness and facial weakness on the side of the lesion, with vertigo.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p955">Hazzard pp. 955–960</a>; <a href="?chapter=9#p137">Ch. 9 pp. 137–140</a>, <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 201–203, 3429–3434; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, pp. 6–24 (<a href="?chapter=62#ch62-praxis">praxis</a>, <a href="?chapter=62#ch62-aphasia">aphasia</a>, <a href="?chapter=62#ch62-crossed">crossed signs</a>)</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p955">Hazzard pp. 955–960</a>; <a href="?chapter=9#p137">Ch. 9 pp. 137–140</a>, <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 175, 203, 3429–3433; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, pp. 6–24, and Ch. 5 (<a href="?chapter=62#ch62-praxis">praxis</a>, <a href="?chapter=62#ch62-aphasia">aphasia</a>, <a href="?chapter=62#ch62-crossed">crossed signs</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64">Asked 10x · 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## The first hours
@@ -368,7 +368,7 @@ In most older patients an extensive hypercoagulable panel is usually not warrant
 
 Palpitations may come from atrial fibrillation. Persistent fever with a prosthetic valve or a known valve lesion strongly suggests endocarditis.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard pp. 954–955</a>, <a href="?chapter=62#p957">957–965</a>, <a href="?chapter=62#p973">973–974</a>, <a href="?chapter=62#book-table-62-1">Table 62-1</a>; Harrison 22e, pp. 2837–2838, 3447–3448; Stroke Rehabilitation Clinician Handbook 2020, Ch. 1, p. 24</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard pp. 954–955</a>, <a href="?chapter=62#p957">957–965</a>, <a href="?chapter=62#p970">970–974</a>, <a href="?chapter=62#book-table-62-1">Table 62-1</a>; Hazzard pp. 1158, 1172; Harrison 22e, pp. 2837–2838, 3447; Stroke Rehabilitation Clinician Handbook 2020, Ch. 1, p. 24</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-fd265aa00a76f0d393b73d2a">Asked 2x · 2026, 2021</a></p>
 
 ## Preventing the next stroke
@@ -455,7 +455,7 @@ The usual treatment is **early heparin**, unfractionated or low-molecular-weight
 
 When he is neurologically stable, change to an oral anticoagulant such as warfarin for **3 to 6 months**, or until imaging shows that the thrombosis has resolved, depending on risk and benefit.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p961">p. 961</a>, <a href="?chapter=62#p969">pp. 969–975</a>; <a href="?chapter=78#p1213">Ch. 78 pp. 1213–1214</a>; Harrison 22e, p. 3449; Ham's 8e, pp. 621–622; AHA/ASA acute ischemic stroke guideline (Prabhakaran et al., 2026); CREST-2 (Brott et al., <em>N Engl J Med</em> 2026)</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p970">pp. 970–975</a>; <a href="?chapter=78#p1213">Ch. 78 pp. 1213–1214</a>; Harrison 22e, p. 3449; Ham's 8e, pp. 621–622; AHA/ASA acute ischemic stroke guideline (Prabhakaran et al., 2026); CREST-2 (Brott et al., <em>N Engl J Med</em> 2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0248cf414c0e282383f0c986,mcq-8c2e249d7c54762ff2a08ac6">Asked 2x · 2023, 2021</a></p>
 
 ## Bleeding into the brain
@@ -516,7 +516,7 @@ Evacuate cerebellar hematomas **larger than 3 cm** early when there is neurologi
 
 The book also considers surgery for a deep hemorrhage when a growing mass effect lowers consciousness.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–977</a>; ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH guideline (Ziai et al.), 2026, sections 4.1, 4.2.1 and 5.1.1</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p975">Hazzard pp. 975–977</a>; ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH guideline (Ziai et al.), 2026, sections 4.1, 4.2.1 and 5.1.1</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e6b1e9f6cadbead54a532673">Asked 1x · 2021</a></p>
 
 ## Subarachnoid hemorrhage
@@ -551,7 +551,7 @@ Compare a new CT with the earlier one, and look for enlarged ventricles.
 
 Removing 30 to 50 mL may improve gait or cognition for a while, but this does not reliably predict benefit from a shunt. If that is uncertain, consider a trial of temporary drainage first<span class="study-source-link"> (NICE, 2022)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p977">pp. 977–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11–1.1.14, 1.3.2–1.3.5)</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p977">pp. 977–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; Harrison 22e, p. 3483; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11–1.1.14, 1.3.2–1.3.5)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541">Asked 1x · 2023</a></p>
 
 ## Seizures after a stroke
@@ -677,7 +677,7 @@ Fewer than half return to work.
 
 Assess cognition, insight, judgment and visual fields, ideally with an occupational therapist. A patient at high risk needs an on-road test with a professional instructor.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p969">Hazzard pp. 969–970</a>, <a href="?chapter=62#p975">p. 975</a>, <a href="?chapter=62#p978">pp. 978–979</a>; Stroke Rehabilitation Clinician Handbook 2020, Chs. 2–7; NICE guideline NG128 (stroke, 2019, rec 1.7.3); AHA/ASA stroke rehabilitation guideline (Richards et al., 2026); Canadian stroke rehabilitation guideline, 2025; Ham's 8e, pp. 623–624</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p969">Hazzard pp. 969–970</a>, <a href="?chapter=62#p975">p. 975</a>, <a href="?chapter=62#p978">pp. 978–979</a>; Stroke Rehabilitation Clinician Handbook 2020, Chs. 2–7; NICE guideline NG128 (stroke, 2019, rec 1.7.3); AHA/ASA stroke rehabilitation guideline (Richards et al., 2026); Canadian stroke rehabilitation guideline, 2025</p>
 
 ## Vascular cognitive impairment: the VasCog-2 criteria
 
