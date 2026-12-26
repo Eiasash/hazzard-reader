@@ -2,32 +2,37 @@
 window.HazzardReview = (() => {
   const KEY='hazzard-mcq-review-v1',STEPS=[1,3,7,16,35,60];
   const {record,questionId:idOK}=HazzardMCQ,stamp=n=>Number.isFinite(n)&&n>=0;
-  // The study day is the Israeli date (the exam and the ward run on Israel time), whatever zone the device is set to.
+  // The study day runs on Israel time (the exam and the ward do), whatever zone the device is set to. It starts at 04:00:
+  // an evening that goes on past midnight is one day, and a question missed at 23:55 comes back after a night's sleep.
+  const DAY_START=4;
   const israel=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
   const israelParts=at=>Object.fromEntries(israel.formatToParts(new Date(at)).map(p=>[p.type,p.value]));
   const dayKey=p=>`${p.year}-${p.month}-${p.day}`;
-  function day(at=Date.now()){return dayKey(israelParts(at));}
+  const plus=(date,n)=>new Date(Date.parse(date+'T12:00:00Z')+n*86400000).toISOString().slice(0,10);
+  // The calendar date, for files and saved copies.
+  function date(at=Date.now()){return dayKey(israelParts(at));}
+  const studyDay=p=>+p.hour<DAY_START?plus(dayKey(p),-1):dayKey(p);
+  function day(at=Date.now()){return studyDay(israelParts(at));}
   // Compare wall-clock readings in one coordinate system, independent of the device zone.
   const wallTime=p=>Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
   let currentDay=day(),dayTimer;
   function checkDay(){
     clearTimeout(dayTimer);
-    const now=new Date(),p=israelParts(now),today=dayKey(p);
+    const now=new Date(),p=israelParts(now),today=studyDay(p);
     if(today!==currentDay){
       currentDay=today;
       dispatchEvent(new Event('hazzard-review-day'));
     }
-    // A clock change during the day shifts the actual midnight by an hour.
-    const midnight=Date.UTC(+p.year,+p.month-1,+p.day+1);
-    const projected=now.getTime()+midnight-wallTime(p)-now.getMilliseconds();
-    const correction=midnight-wallTime(israelParts(projected));
+    // A clock change during the day shifts the actual start of the next day by an hour.
+    const next=Date.UTC(+p.year,+p.month-1,+p.day+(+p.hour<DAY_START?0:1),DAY_START);
+    const projected=now.getTime()+next-wallTime(p)-now.getMilliseconds();
+    const correction=next-wallTime(israelParts(projected));
     dayTimer=setTimeout(checkDay,Math.max(1,projected+correction-Date.now()));
   }
   checkDay();
   for(const event of ['pageshow','focus'])addEventListener(event,checkDay);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkDay();});
   const dateOK=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
-  const plus=(date,n)=>new Date(Date.parse(date+'T12:00:00Z')+n*86400000).toISOString().slice(0,10);
   const blank=()=>({active:false,unsure:false,step:0,due:null,at:0});
   const empty=()=>({version:1,items:{},seed:null,settings:{size:30,at:0},batch:null,batchAt:0});
   function valid(v){
@@ -318,5 +323,5 @@ window.HazzardReview = (() => {
     }
     return earliest;
   }
-  return {KEY,STEPS,dateOK,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,currentPool,catalogDue,todayBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
+  return {KEY,STEPS,dateOK,advance,day,date,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,currentPool,catalogDue,todayBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
 })();

@@ -667,6 +667,8 @@ window.HazzardStudyPage = (() => {
         const absEnd = absStart + m[0].length;
         const beforeBlock = blockInfo.full.slice(0, absStart);
         const afterBlock = blockInfo.full.slice(absEnd);
+        // An ACE inhibitor is a drug, also in a chapter whose own ACE is Acute Care for Elders.
+        if (ab === 'ACE' && /^[\s-]*inhibitor/i.test(afterBlock) && !/angiotensin/i.test(exp)) return null;
         if (!isPlural && isRomanNumeral(ab) && isRomanNumeralContext(beforeBlock, afterBlock)) return null;
         const normExp = normPhrase(exp);
         const expPrefix = normExp.slice(0, Math.min(12, normExp.length));
