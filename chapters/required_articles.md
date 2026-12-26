@@ -2,55 +2,35 @@
 
 <h2 data-article-card="ima-article-beers-2023">AGS Beers Criteria 2023: medication risks and alternatives</h2>
 
-For long-term treatment of nonvalvular atrial fibrillation or venous thromboembolism, prefer a safer direct oral anticoagulant (DOAC), such as apixaban, to warfarin or rivaroxaban. Look for drugs to stop: aspirin for primary prevention and systemic estrogen. Count the drugs that act on the brain: three or more together raise the risk of falls and fractures.
+Look for drugs to stop: aspirin for primary prevention and systemic estrogen. Count the drugs that act on the brain: three or more together raise the risk of falls and fractures.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Which sedative should be reviewed first?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Which drug is cut first?</a></p>
 
 **Exam:** clonazepam is cut or stopped first in an alert 90-year-old also taking venlafaxine, mirtazapine and quetiapine.
 
-Avoid benzodiazepines: they raise the risk of cognitive impairment, delirium, falls, fractures and crashes. They may be appropriate for seizures, REM sleep behavior disorder, alcohol or benzodiazepine withdrawal, severe generalized anxiety disorder and periprocedural anesthesia. After more than 4 weeks of use, withdraw gradually, because a sudden stop can cause a withdrawal syndrome<span class="study-source-link"> (STOPP/START version 3)</span>.
+Avoid benzodiazepines: they raise the risk of cognitive impairment, delirium, falls, fractures and crashes.
 
-Her other drugs: quetiapine may be justified as an add-on in major depression, venlafaxine is avoided after falls or fractures, and mirtazapine calls for sodium checks.
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-102e4ab82b9fd8d644e4dbbb"><span>June 2026 Q30</span> Drug for new atrial fibrillation?</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b7bab775e701c6dacdbdbbcc"><span>2020 Q56</span> How much do Z-drugs help?</a></p>
-
-Very little: the gain in time to fall asleep and in sleep duration is minimal. Avoid them: their harms are similar to those of benzodiazepines.
-
-**What to offer instead**<span class="study-source-link"> (AGS alternatives paper, 2025)</span>**:** look for causes, then start with cognitive behavioral therapy for insomnia. If that fails, low-dose doxepin (up to 6 mg), ramelteon or an orexin receptor antagonist may be safer, but not completely safe, for short-term use. Evidence for melatonin, trazodone and mirtazapine is insufficient.
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-96e73d093ad671f5ad7ae40e"><span>2020 Q19</span> When can an antipsychotic be appropriate?</a></p>
-
-**Exam:** bipolar disorder. The 2019 exceptions were schizophrenia, bipolar disorder and short-term use against vomiting during chemotherapy.
-
-**Now:** the 2023 exceptions also include Parkinson disease psychosis and add-on treatment of major depression. Short-term antiemetic use is no longer tied to chemotherapy.
-
-For behavioral problems of dementia or delirium, consider an antipsychotic only if nondrug measures have failed or are not possible and the patient threatens substantial harm to self or others. Try periodically to stop it or lower the dose; in delirium, treat for hours to days<span class="study-source-link"> (AGS alternatives paper, 2025)</span>. In people with dementia, antipsychotics raise the risk of stroke and death and speed cognitive decline.
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4641bad3c4f4169ea022ed51"><span>September 2024 Q94</span> Which antidepressant reactions were credited?</a></p>
-
-**Exam:** delirium from paroxetine and serotonin syndrome from citalopram were both accepted.
-
-Avoid paroxetine: it is strongly anticholinergic and can bring on or worsen delirium. Serotonin syndrome is a risk of SSRIs as a group, and an MAO inhibitor with an SSRI is contraindicated for this reason<span class="study-source-link"> (Harrison)</span>. Citalopram prolongs the QT interval at doses above 20 mg, whereas venlafaxine raises blood pressure as the dose rises<span class="study-source-link"> (Hazzard)</span>.
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-102e4ab82b9fd8d644e4dbbb"><span>June 2026 Q30</span> Which anticoagulant for atrial fibrillation?</a></p>
-
-**Apixaban.** Avoid rivaroxaban for long-term treatment: it appears to cause more major and gastrointestinal bleeding than other DOACs, particularly apixaban (observational studies and network meta-analyses). Rivaroxaban may be reasonable in special situations, for example when once-daily dosing is needed for adherence.
-
-Be cautious about choosing dabigatran over apixaban: it causes more major and gastrointestinal bleeding, and is avoided at a creatinine clearance (CrCl) below 30 mL/min.
+**Apixaban.** Avoid rivaroxaban for long-term treatment: it appears to cause more major and gastrointestinal bleeding than other DOACs, particularly apixaban (observational studies and network meta-analyses).
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2d928ababba95770cc9cd5c7"><span>June 2025 Q84</span> Starting or continuing warfarin?</a></p>
 
-Do not start warfarin for nonvalvular atrial fibrillation or venous thromboembolism unless DOACs are contraindicated or there are substantial barriers to their use. It causes more major bleeding than DOACs, particularly intracranial, and is similarly or less effective. A long-term user may reasonably continue, particularly with more than 70% of time in range and no adverse effects.
+Do not start warfarin for nonvalvular atrial fibrillation or venous thromboembolism unless DOACs are contraindicated or there are substantial barriers to their use. A long-term user may reasonably continue, particularly with more than 70% of time in range and no adverse effects.
 
-**Exam:** avoiding apixaban in end-stage kidney disease was a wrong choice. The 2023 criteria removed their earlier limit, a CrCl below 25 mL/min.
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1003c2e78dcf195a31c9d5a2"><span>June 2026 Q76</span> Which drug causes near-syncope?</a></p>
 
-**In Israel:** for atrial fibrillation, the apixaban physician guide gives 2.5 mg twice daily at a CrCl of 15 to 29 mL/min. It does not recommend apixaban below 15 mL/min or on dialysis.
+**Clonidine.** Avoid it as first-line or routine treatment for hypertension: the risk of central nervous system effects is high, and it may cause bradycardia and orthostatic hypotension.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1003c2e78dcf195a31c9d5a2"><span>June 2026 Q76</span> Which blood pressure drug can cause near-syncope?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4641bad3c4f4169ea022ed51"><span>September 2024 Q94</span> Harm of antidepressants?</a></p>
 
-**Clonidine.** Avoid it as first-line treatment for hypertension: the risk of central nervous system effects is high, and it may cause bradycardia and orthostatic hypotension. When stopping it, lower the dose gradually over 2 to 4 days to avoid withdrawal<span class="study-source-link"> (clonidine label)</span>. A thiazide-type diuretic, an ACE inhibitor or an angiotensin receptor blocker (ARB) is a suitable first drug<span class="study-source-link"> (Hazzard)</span>.
+**Exam:** delirium from paroxetine and serotonin syndrome from citalopram were both accepted.
 
-Non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) are also to be avoided as antihypertensives, because the risk of orthostatic hypotension is high. Guanfacine is avoided for hypertension too. Avoid immediate-release nifedipine: it may cause hypotension and precipitate myocardial ischemia.
+Avoid paroxetine: it is strongly anticholinergic and can bring on or worsen delirium. Serotonin syndrome is a risk of SSRIs as a group, and an MAO inhibitor with an SSRI is contraindicated for this reason<span class="study-source-link"> (Harrison)</span>.
+
+"Avoid" is not an absolute contraindication: a listed drug can be chosen with the patient, for example after a safer one failed.
+
+<details class="reading-extra reading-guide"><summary>Earlier medication questions</summary>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-13327a29535d18ffb684c32a"><span>June 2022 Q21</span> When is long-term acid suppression justified?</a></p>
 
@@ -68,39 +48,79 @@ Other choices: amiodarone is avoided as first-line, not second-line, treatment o
 
 **Now:** avoid all sulfonylureas, gliclazide included, as first- or second-line treatment unless there are substantial barriers to safer drugs. They carry higher risks of hypoglycemia, cardiovascular events and death than the alternatives. If one is used, choose a short-acting one such as glipizide; glibenclamide and glimepiride cause more prolonged hypoglycemia.
 
-**Other rules to carry to the bedside**
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-96e73d093ad671f5ad7ae40e"><span>2020 Q19</span> When can an antipsychotic be appropriate?</a></p>
+
+**Exam:** bipolar disorder. The 2019 exceptions were schizophrenia, bipolar disorder and short-term use against vomiting during chemotherapy.
+
+**Now:** the 2023 exceptions also include Parkinson disease psychosis and add-on treatment of major depression. Short-term antiemetic use is no longer tied to chemotherapy.
+
+For behavioral problems of dementia or delirium, consider an antipsychotic only if nondrug measures have failed or are not possible and the patient threatens substantial harm to self or others. Try periodically to stop it or lower the dose; in delirium, treat for hours to days<span class="study-source-link"> (AGS alternatives paper, 2025)</span>. In people with dementia, antipsychotics raise the risk of stroke and death and speed cognitive decline.
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b7bab775e701c6dacdbdbbcc"><span>2020 Q56</span> How much do Z-drugs help?</a></p>
+
+Very little: the gain in time to fall asleep and in sleep duration is minimal. Avoid them: their harms are similar to those of benzodiazepines.
+
+**What to offer instead**<span class="study-source-link"> (AGS alternatives paper, 2025)</span>**:** look for causes, then start with cognitive behavioral therapy for insomnia. If that fails, low-dose doxepin (up to 6 mg), ramelteon or an orexin receptor antagonist may be safer, but not completely safe, for short-term use. Evidence for melatonin, trazodone and mirtazapine is insufficient.
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>More on benzodiazepines, anticoagulants, blood pressure drugs and SSRIs</summary>
+
+Benzodiazepines may be appropriate for seizures, REM sleep behavior disorder, alcohol or benzodiazepine withdrawal, severe generalized anxiety disorder and periprocedural anesthesia.
+
+After more than 4 weeks of use, withdraw gradually, because a sudden stop can cause a withdrawal syndrome<span class="study-source-link"> (STOPP/START version 3)</span>.
+
+The other drugs in the clonazepam question: quetiapine may be justified as an add-on in major depression, venlafaxine is avoided after falls or fractures, and mirtazapine calls for sodium checks.
+
+Rivaroxaban may be reasonable in special situations, for example when once-daily dosing is needed for adherence.
+
+Be cautious about choosing dabigatran over other DOACs: it causes more major and gastrointestinal bleeding than apixaban, and is avoided at a creatinine clearance (CrCl) below 30 mL/min.
+
+Warfarin causes more major bleeding than DOACs, particularly intracranial, and is similarly or less effective.
+
+**Exam:** avoiding apixaban in end-stage kidney disease was a wrong choice. The 2023 criteria removed their earlier limit, a CrCl below 25 mL/min.
+
+**In Israel:** for atrial fibrillation, the apixaban physician guide gives 2.5 mg twice daily at a CrCl of 15 to 29 mL/min. It does not recommend apixaban below 15 mL/min or on dialysis.
+
+When stopping clonidine, lower the dose gradually over 2 to 4 days to avoid withdrawal<span class="study-source-link"> (clonidine label)</span>.
+
+A thiazide-type diuretic, an ACE inhibitor or an angiotensin receptor blocker (ARB) is a suitable first drug<span class="study-source-link"> (Hazzard)</span>.
+
+Non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) are also to be avoided as antihypertensives, because the risk of orthostatic hypotension is high. Guanfacine is avoided for hypertension too. Avoid immediate-release nifedipine: it may cause hypotension and precipitate myocardial ischemia.
+
+Citalopram prolongs the QT interval at doses above 20 mg, whereas venlafaxine raises blood pressure as the dose rises<span class="study-source-link"> (Hazzard)</span>.
+
+Harm is usually greater in the very old and the frail. Doctors in other countries should consider adapting the list, because the approval and use of drugs differ.
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>Other drugs to avoid: a table and a list</summary>
 
 | Drug | What to do | Why |
 | --- | --- | --- |
-| **Three or more brain-acting drugs:** antiepileptics (gabapentinoids too), tricyclics, SSRIs, SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, muscle relaxants | Avoid;<br>for example venlafaxine, quetiapine and clonazepam together | Falls and fractures |
+| **Three or more brain-acting drugs:** antiepileptics (gabapentinoids too), tricyclics, SSRIs, SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, muscle relaxants | Avoid, for example venlafaxine, quetiapine and clonazepam together;<br>use as few as possible | Falls and fractures |
 | **More than one anticholinergic** | Avoid | Cognitive decline, delirium, falls and fractures |
 | **Opioid with a benzodiazepine** | Avoid | Respiratory depression, coma and death |
 | **Opioid with gabapentin or pregabalin** | Avoid, except to replace the opioid or lower its dose, and then with caution | Severe sedation, respiratory depression and death |
 | **Aspirin, primary prevention** | Do not start;<br>consider stopping in current users.<br>Keep it for established cardiovascular disease | Major bleeding rises markedly with age;<br>probably no net benefit |
 | **Systemic estrogen** (tablets, patches) | Do not start;<br>consider stopping in current users | May cause breast and endometrial cancer.<br>Started at age 60 or over: more heart disease, stroke, clots and dementia |
-| **Oral NSAIDs** | No long-term use unless alternatives fail and a proton pump inhibitor or misoprostol is added.<br>Same rule for short scheduled courses with a corticosteroid, anticoagulant or antiplatelet | Ulcer, gross bleeding or perforation in about 1% of patients treated for 3 to 6 months and 2% to 4% treated for 1 year.<br>Risk is higher above age 75;<br>stomach protection does not remove it.<br>Can raise blood pressure and injure the kidney |
+| **Oral NSAIDs** (not COX-2 selective) | No long-term use unless alternatives fail and a proton pump inhibitor or misoprostol is added.<br>Same rule for short scheduled courses with a corticosteroid, anticoagulant or antiplatelet | Ulcer, gross bleeding or perforation in about 1% of patients treated for 3 to 6 months and 2% to 4% treated for 1 year.<br>Risk is higher above age 75;<br>stomach protection does not remove it.<br>Can raise blood pressure and injure the kidney |
 | **Digoxin** | Not first-line in atrial fibrillation or heart failure.<br>At most 0.125 mg/day, perhaps less in stage 4 or 5 kidney disease | Higher doses add no benefit in heart failure and may be toxic.<br>Stopping it in heart failure with reduced ejection fraction needs caution |
-| **Metoclopramide** | Only for gastroparesis, at most 12 weeks except in rare cases | Tardive dyskinesia, other extrapyramidal effects |
+| **Metoclopramide** | Only for gastroparesis, at most 12 weeks except in rare cases | Tardive dyskinesia, other extrapyramidal effects;<br>the risk may be greater in the frail and with longer use |
 | **Baclofen** | Avoid if eGFR is below 60 mL/min or on dialysis.<br>If unavoidable: lowest effective dose, watch for altered mental status | Encephalopathy that needs hospital admission |
-
-**For whom it does not hold**
-
-The criteria are for people aged 65 and over in every setting of care, except hospice and the end of life. "Avoid" is not an absolute contraindication: a listed drug can be chosen with the patient, for example after a safer one failed. Harm is usually greater in the very old and the frail. The list was written for the United States and needs adapting elsewhere.
-
-<details class="reading-extra reading-guide"><summary>Other drugs to avoid</summary>
 
 - **First-generation antihistamines** (diphenhydramine, hydroxyzine, chlorpheniramine, promethazine, meclizine, dimenhydrinate, doxylamine): strongly anticholinergic, and cleared more slowly with age. Diphenhydramine may be appropriate for an acute severe allergic reaction.
 - **Anticholinergic antidepressants** (amitriptyline, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin above 6 mg/day): also sedation and orthostatic hypotension. Doxepin up to 6 mg/day is about as safe as placebo.
 - **Other strong anticholinergics to count:** bladder antimuscarinics, olanzapine, clozapine, chlorpromazine, prochlorperazine, cyclobenzaprine, orphenadrine, scopolamine.
-- **Benztropine, trihexyphenidyl:** not for extrapyramidal effects of antipsychotics; better drugs exist for Parkinson disease.
+- **Benztropine, trihexyphenidyl:** strongly anticholinergic, and not for extrapyramidal effects of antipsychotics; better drugs exist for Parkinson disease.
 - **Muscle relaxants for musculoskeletal complaints:** anticholinergic effects, sedation, fractures and doubtful benefit. The rule excludes baclofen and tizanidine, which can also do substantial harm.
 - **Meperidine (pethidine):** usual oral doses do not work, and neurotoxicity, including delirium, may be more frequent than with other opioids.
 - **Indomethacin, ketorolac (also parenteral):** gastrointestinal bleeding, ulcers and acute kidney injury.
 - **Dronedarone in permanent atrial fibrillation:** worse outcomes.
-- **Sliding-scale insulin** without basal or long-acting insulin: more hypoglycemia without better glucose control.
+- **Sliding-scale insulin** without basal or long-acting insulin, in any care setting: more hypoglycemia without better glucose control.
 - **Testosterone,** unless hypogonadism is confirmed and symptomatic: possible cardiac problems, and risks in prostate cancer.
 - **Megestrol:** minimal weight gain, more thrombosis, possibly more deaths.
-- **Desmopressin for nocturia:** hyponatremia.
+- **Desmopressin for nocturia or nocturnal polyuria:** high risk of hyponatremia.
 - **Allowed: low-dose vaginal estrogen** (such as estradiol below 25 mcg twice weekly) for dyspareunia, recurrent lower urinary infections and other vaginal symptoms. After breast cancer, discuss risks and benefits if nonhormonal treatment fails.
 
 </details>
@@ -108,10 +128,10 @@ The criteria are for people aged 65 and over in every setting of care, except ho
 <details class="reading-extra reading-guide"><summary>Drugs to avoid with a given disease</summary>
 
 - **Heart failure:** cilostazol and dextromethorphan-quinidine. With reduced ejection fraction, also diltiazem and verapamil. With symptoms, also NSAIDs, COX-2 inhibitors and pioglitazone; without symptoms, use these with caution. Dronedarone if severe or recently decompensated; for milder symptoms the article says both "caution" and "avoid".
-- **Syncope:** cholinesterase inhibitors if bradycardia may be the cause, and alpha-1 blockers if orthostatic hypotension may be the cause. Also chlorpromazine, olanzapine and tertiary tricyclics such as amitriptyline.
+- **Syncope:** cholinesterase inhibitors if bradycardia may be the cause, and non-selective alpha-1 blockers (such as doxazosin) if orthostatic hypotension may be the cause. Also chlorpromazine, olanzapine and tertiary tricyclics such as amitriptyline.
 - **Delirium or high risk of it:** anticholinergics, benzodiazepines, Z-drugs, opioids, antipsychotics, H2 blockers and systemic corticosteroids. If a corticosteroid is needed, give the lowest dose for the shortest time and watch for delirium. For pain, use a validated pain tool and nondrug measures to keep opioids low.
-- **Dementia:** anticholinergics, benzodiazepines, Z-drugs, and antipsychotics given chronically or repeatedly as needed.
-- **Past falls or fractures:** anticholinergics, antidepressants (SSRI, SNRI, tricyclic), antiepileptics, antipsychotics, benzodiazepines, Z-drugs and opioids, unless nothing safer is available. Antiepileptics may stay for seizures and mood disorders, and opioids for severe acute pain. Short-acting benzodiazepines are not safer.
+- **Dementia or cognitive impairment:** anticholinergics, benzodiazepines, Z-drugs, and antipsychotics given chronically or repeatedly as needed.
+- **Past falls or fractures:** anticholinergics, antidepressants (SSRI, SNRI, tricyclic), antiepileptics, antipsychotics, benzodiazepines, Z-drugs and opioids, unless nothing safer is available. If one must be given, consider cutting the other brain-acting drugs. Antiepileptics may stay for seizures and mood disorders, and opioids for severe acute pain. Short-acting benzodiazepines are not safer.
 - **Parkinson disease:** metoclopramide, prochlorperazine, promethazine and antipsychotics, except clozapine, pimavanserin and quetiapine.
 - **Past gastric or duodenal ulcer:** aspirin and nonselective NSAIDs, unless alternatives fail and stomach protection is given.
 - **Urinary incontinence in women:** alpha-1 blockers and oral or transdermal estrogen.
@@ -119,20 +139,18 @@ The criteria are for people aged 65 and over in every setting of care, except ho
 
 </details>
 
-<details class="reading-extra reading-guide"><summary>Drugs to use with caution</summary>
+<details class="reading-extra reading-guide"><summary>Drugs to use with caution, and pairs to avoid</summary>
 
 - **Hyponatremia:** check sodium closely when starting or changing SSRIs, SNRIs, tricyclics, mirtazapine, carbamazepine, oxcarbazepine, antipsychotics, diuretics or tramadol.
 - **Prasugrel, ticagrelor:** more major bleeding than clopidogrel, especially from age 75, though cardiovascular benefit may offset it. At that age consider prasugrel 5 mg.
-- **SGLT2 inhibitors:** watch early for urogenital infection and euglycemic ketoacidosis. The panel recognizes their value.
+- **SGLT2 inhibitors:** watch early for urogenital infection, above all in women in the first month, and for euglycemic ketoacidosis. The panel recognizes their value.
 - **Trimethoprim-sulfamethoxazole with an ACE inhibitor, ARB or ARNI:** hyperkalemia when CrCl is reduced.
 
-</details>
+**Pairs to avoid**
 
-<details class="reading-extra reading-guide"><summary>Drug pairs to avoid</summary>
-
-- **Two renin-angiotensin blockers, or one with amiloride or triamterene,** from stage 3a kidney disease: hyperkalemia. Spironolactone has its own limit, below.
+- **Two renin-angiotensin blockers, or one with amiloride or triamterene,** from stage 3a kidney disease, as a routine: hyperkalemia. Spironolactone has its own limit, below.
 - **Lithium** with an ACE inhibitor, ARB, ARNI or loop diuretic: lithium toxicity; monitor levels.
-- **Alpha-1 blocker with a loop diuretic** in older women: urinary incontinence.
+- **Non-selective alpha-1 blocker with a loop diuretic** in older women, unless both are needed: urinary incontinence.
 - **Phenytoin** with trimethoprim-sulfamethoxazole: phenytoin toxicity.
 - **Theophylline** with cimetidine or ciprofloxacin: theophylline toxicity.
 - **Warfarin** with amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim-sulfamethoxazole or SSRIs: bleeding; if used together, monitor INR closely.
@@ -144,7 +162,7 @@ The criteria are for people aged 65 and over in every setting of care, except ho
 Limits are CrCl in mL/min.
 
 - **Avoid below 30:** spironolactone, amiloride and triamterene (hyperkalemia). All NSAIDs, oral or parenteral (kidney injury). Fondaparinux (bleeding). Duloxetine (nausea, diarrhea) and probenecid (stops working). Nitrofurantoin, which is also avoided for long-term suppression (lung, liver and nerve toxicity).
-- **Reduce below 30:** enoxaparin (bleeding), ciprofloxacin (seizures, confusion, tendon rupture) and colchicine (gut, neuromuscular and marrow toxicity). Tramadol immediate-release; avoid extended-release.
+- **Reduce below 30:** enoxaparin (bleeding), ciprofloxacin (seizures, confusion, tendon rupture) and colchicine, with monitoring (gut, neuromuscular and marrow toxicity). Tramadol immediate-release; avoid extended-release.
 - **Reduce at 15 to 29, avoid below 15:** trimethoprim-sulfamethoxazole.
 - **Reduce at 15 to 50, avoid below 15:** rivaroxaban (by indication) and edoxaban. Edoxaban is also avoided above 95.
 - **Reduce at 20 to 59, avoid below 20:** dofetilide (torsades de pointes).
@@ -159,19 +177,23 @@ Limits are CrCl in mL/min.
 
 <h2 data-article-card="ima-article-vascog-2-wso-2025">VasCog-2-WSO 2025: vascular cognitive impairment and dementia</h2>
 
-Once testing confirms a cognitive decline, judge its level by independence, and call the cause vascular only when **both the clinical picture and the scan** fit. **Major depression no longer excludes the diagnosis**; it can be recorded as a contribution. Gait disturbance and urinary frequency are too nonspecific to count as criteria.
+Once testing confirms a decline that the patient, the family or the doctor noticed, judge its level by independence, and call the cause vascular only when **both the clinical picture and the scan** fit.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5df16a1d0d61c7ad67f08df6"><span>June 2026 Q56</span> Which findings point to a vascular cause?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5df16a1d0d61c7ad67f08df6"><span>June 2026 Q56</span> Who has vascular dementia?</a></p>
 
-**Without a stroke or TIA,** a vascular cause fits when the decline is gradual and slow, typically led by attention, processing speed or executive function, and imaging shows **at least 2 lacunes outside the brainstem**. A single strategic lacune may suffice, for example in the thalamus or basal ganglia, and so may one lacune with extensive white matter changes.
+**Without a stroke or TIA,** a vascular cause fits when the decline is gradual and slow, typically led by attention, processing speed or executive function, and imaging shows **at least 2 lacunes outside the brainstem**.
 
 **Exam:** the key credited the man with attention problems and several lacunes, although the stem did not say that he had lost independence, which dementia requires.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a27bfbe9359d6d1da40dbdc6"><span>June 2026 Q65</span> Which causes contributed?</a></p>
 
-**Mixed dementia** means that the patient meets the criteria for vascular dementia and also for another disease, such as Alzheimer or Lewy body disease. Focal signs count as evidence of stroke even without a known stroke, if no other cause explains them. For Alzheimer disease, **phosphorylated** tau or amyloid in spinal fluid or plasma gives support at levels that fit brain amyloid; APOE ε4 does so only with **two copies**.
+**Mixed dementia** means that the patient meets the criteria for vascular dementia and also for another disease, such as Alzheimer or Lewy body disease. Focal signs count as evidence of stroke even without a known stroke, if no other cause explains them.
 
 **Exam:** for Alzheimer disease the stem gave only a positive tau and an APOE4 carrier, and the key still credited mixed vascular and Alzheimer dementia.
+
+**Limits:** these are expert consensus criteria that remain to be tested in the field.
+
+<details class="reading-extra reading-guide"><summary>Level, cause and certainty in one table</summary>
 
 **VasCog-2-WSO: level, cause and certainty**
 
@@ -184,23 +206,16 @@ Once testing confirms a cognitive decline, judge its level by independence, and 
 | **Probable** | The clinical criteria are supported by the scan, or by a proven genetic vessel disease such as CADASIL. |
 | **Possible** | The clinical criteria are met, but scan or genetic evidence is **not available**.<br>A scan with no or minimal vascular lesions may point to another cause instead. |
 
-### Reading the tests
+A single strategic lacune may suffice, for example in the thalamus or basal ganglia, and so may one lacune with extensive white matter changes.
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>Cognitive testing and independent function</summary>
 
 - **Norms:** where possible, compare with people of similar age, sex, education and sociocultural background.
 - **No formal testing available:** valid objective tests, including screening tests, can replace it, except in research.
 - **Domains:** naming, word finding and fluency test language; planning and mental flexibility test executive function.
 - **Memory:** give a repeated word list, then test free recall and recognition. A patient who cannot recall the words but recognizes them has mostly a **retrieval** problem. That fits vascular impairment, where learning and retrieval are typically inefficient. Early Alzheimer disease brings poor consolidation and rapid forgetting.
-
-### Naming the cause
-
-- Microbleeds, cortical superficial siderosis and cerebral amyloid angiopathy support a vascular cause but are not sufficient alone.
-- The vascular subtypes are ischemic, hemorrhagic or mixed hemorrhagic-ischemic; poststroke dementia was not accepted as a subtype.
-- In mixed dementia, state which etiology is clinically more salient: vascular or other.
-- An early prominent movement disorder can suggest Lewy body disease or another nonvascular movement disorder.
-
-**Limits:** these are expert consensus criteria that remain to be tested in the field. Vascular lesions are common incidental findings in cognitively healthy older people, and their severity relates only modestly to impairment.
-
-<details class="reading-extra reading-guide"><summary>Cognitive testing and independent function</summary>
 
 Besides language and executive function, the domains are attention and processing speed, learning and memory, perceptual-motor function (visual perception, construction, coordination) and social cognition (recognizing emotions, insight).
 
@@ -209,6 +224,17 @@ Besides language and executive function, the domains are attention and processin
 </details>
 
 <details class="reading-extra reading-guide"><summary>Stroke timing, imaging and alternative causes</summary>
+
+- Microbleeds, cortical superficial siderosis and cerebral amyloid angiopathy support a vascular cause but are not sufficient alone.
+- The vascular subtypes are ischemic, hemorrhagic or mixed; the older ones (poststroke, subcortical ischemic, multi-infarct) found no consensus.
+- In mixed dementia, state which etiology is clinically more salient: vascular or other.
+- An early prominent movement disorder can suggest Lewy body disease or another nonvascular movement disorder.
+
+**Major depression no longer excludes the diagnosis**; it can be recorded as a contribution.
+
+For Alzheimer disease, **phosphorylated** tau or amyloid in spinal fluid or plasma gives support at levels that fit brain amyloid; APOE ε4 does so only with **two copies**.
+
+Vascular lesions are common incidental findings in cognitively healthy older people, and their severity relates only modestly to impairment.
 
 - **Signs of stroke** include hemiparesis, lower facial weakness, Babinski sign, visual field defect, pseudobulbar signs and limb ataxia.
 - Multiple strokes may give a stepwise or fluctuating course.
@@ -231,9 +257,15 @@ Besides language and executive function, the domains are attention and processin
 
 In most people with normal cognition, a positive amyloid test is a **risk** for Alzheimer disease (AD), not the disease: tell them they are at risk, and do not diagnose AD. In an impaired patient, name the clinical picture first; positive biomarkers then support the diagnosis, even while function is preserved.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-892f3ac99385c931f627310d"><span>June 2026 Q43</span> Which person has presymptomatic disease?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-892f3ac99385c931f627310d"><span>June 2026 Q43</span> Who has presymptomatic disease?</a></p>
 
-A cognitively normal adult with Down syndrome meets the presymptomatic category. Almost everyone with Down syndrome develops AD dementia. A cognitively normal person with positive tau in spinal fluid is only **at risk**: fluid tau is not neocortical tau on PET. Once memory has declined, the person is no longer presymptomatic.
+A cognitively normal adult with Down syndrome meets the presymptomatic category: the lifetime risk of AD is almost certain. A cognitively normal person with positive tau in spinal fluid is only **at risk**: fluid tau is not neocortical tau on PET.
+
+**Memory hook:** presymptomatic AD is **D-A-N**: **D**own syndrome, **A**utosomal dominant variant, **N**eocortical tau with amyloid.
+
+**Limits:** the article's estimates come from small, unrepresentative cohorts. It gives no lifetime figure for women, older ages or frail people.
+
+<details class="reading-extra reading-guide"><summary>Who is at risk, who is presymptomatic, who has Alzheimer disease</summary>
 
 **Cognition first, then the gene or biomarker (International Working Group, IWG 2024)**
 
@@ -248,30 +280,21 @@ A cognitively normal adult with Down syndrome meets the presymptomatic category.
 - The common clinical pictures are amnestic syndrome of the hippocampal type, logopenic aphasia and posterior cortical atrophy.
 - In logopenic aphasia the patient cannot repeat a long phrase exactly. The semantic variant keeps repetition but loses word knowledge; the nonfluent (agrammatic) variant has labored speech with grammar errors.
 
-**Memory hook:** presymptomatic AD is **D-A-N**: **D**own syndrome, **A**utosomal dominant variant, **N**eocortical tau with amyloid.
-
-### Whom to test
-
-- Avoid routine diagnostic testing in cognitively normal people outside research, including those with subjective concerns alone.
-- Testing to estimate risk, not to diagnose, is for now a research activity.
-- Predictive values depend on how common the disease is. When a healthy person buys a test that was validated in a memory clinic, a positive result is more often false.
-- **Now:** in an impaired patient in specialized memory care, a blood test with sensitivity and specificity of at least 90% can replace amyloid PET or CSF, but not the clinical evaluation<span class="study-source-link"> (Alzheimer's Association, 2025)</span>.
-
 ### Normal cognition, positive amyloid PET: two labels
 
 - **Alzheimer's Association (AA) 2024:** AD, because one abnormal Core 1 biomarker, such as amyloid PET, is enough.
 - **IWG 2024:** at risk, because AD needs objective cognitive deficits and biomarkers together.
 - In the clinic the advice is the same: the AA also advises against diagnosing AD in people without symptoms at this time.
 
-### The risk in numbers
+</details>
+
+<details class="reading-extra reading-guide"><summary>Risk estimates, genetic profiles and clinical presentations</summary>
 
 - A 65-year-old man with positive amyloid has an estimated lifetime risk of AD dementia of 21.9%, 1.7 times that of a person of similar age without amyloid. So about four in five such men never develop it.
 - In research cohorts, 17% of cognitively normal people with amyloid alone progressed to mild cognitive impairment over 6 years.
 - With amyloid and neocortical tau on PET, symptoms in the near future may be virtually inevitable.
 
-**Limits:** the article's estimates come from small, unrepresentative cohorts. It gives no lifetime figure for women, older ages or frail people.
-
-<details class="reading-extra reading-guide"><summary>Risk estimates, genetic profiles and clinical presentations</summary>
+Almost everyone with Down syndrome develops AD dementia. Once memory has declined, the person is no longer presymptomatic.
 
 - **Amyloid with fluid p-tau:** only marginally higher risk of progression (hazard ratio 1.08 to 1.31).
 - **Amyloid with positive tau PET, region not specified:** 35% progressed over 7 years.
@@ -280,7 +303,12 @@ A cognitively normal adult with Down syndrome meets the presymptomatic category.
 
 </details>
 
-<details class="reading-extra reading-guide"><summary>What to tell a patient with a positive biomarker</summary>
+<details class="reading-extra reading-guide"><summary>Whom to test, and what to tell a patient with a positive biomarker</summary>
+
+- Avoid routine diagnostic testing in cognitively normal people outside research, including those with subjective concerns alone.
+- Testing to estimate risk, not to diagnose, is for now a research activity.
+- Predictive values depend on how common the disease is. When a healthy person buys a test that was validated in a memory clinic, a positive result is more often false.
+- **Now:** in an impaired patient in specialized memory care, a blood test with sensitivity and specificity of at least 90% can replace amyloid PET or CSF, but not the clinical evaluation<span class="study-source-link"> (Alzheimer's Association, 2025)</span>.
 
 - Say clearly that a positive amyloid test does not equal AD.
 - Diagnosing AD in a person who never develops symptoms can do psychological and social harm.
@@ -294,11 +322,21 @@ A cognitively normal adult with Down syndrome meets the presymptomatic category.
 
 <h2 data-article-card="ima-article-aa-2024">Alzheimer's Association 2024: revised criteria for AD diagnosis and staging</h2>
 
-In a patient with cognitive impairment, one abnormal **Core 1** test, if accurate, is enough to diagnose Alzheimer disease (AD). The tau marker also required in 2018 is no longer needed. Still look for other causes of the symptoms: in old age, mixed disease is the rule. Do not test people without cognitive impairment outside research.
+In a patient with cognitive impairment, one abnormal **Core 1** test, if accurate, is enough to diagnose Alzheimer disease (AD). The tau marker also required in 2018 is no longer needed. Do not test people without cognitive impairment outside research.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-50913261c9d08f2875dc46ce"><span>June 2026 Q23</span> Which test detects the disease early?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-50913261c9d08f2875dc46ce"><span>June 2026 Q23</span> Which test is Core 1?</a></p>
 
-Plasma phosphorylated tau 217 is Core 1. It turns abnormal at about the same time as amyloid positron emission tomography (PET) and well before tau PET, which is Core 2.
+Plasma phosphorylated tau 217 is Core 1. It turns abnormal at about the same time as amyloid positron emission tomography (PET) and before tau PET, which is Core 2.
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a1dae018a6c6f55cc5b317e8"><span>June 2026 Q73</span> Stage 2 or stage 3?</a></p>
+
+**Exam:** stage 2 and stage 3 were both accepted for an independent man with a MoCA of 23.
+
+Independence is preserved at both stages. The test result separates them: still in the expected range in stage 2, impaired in stage 3. The article gives no cut-off; on the MoCA 26 and above is normal, so 23 favors stage 3.
+
+**Caution:** the 2025 guideline on blood tests asks for care with limited life expectancy, severe chronic kidney disease or acute brain injury.
+
+<details class="reading-extra reading-guide"><summary>Which biomarkers diagnose and which help stage disease?</summary>
 
 **Which test answers which question**
 
@@ -309,11 +347,21 @@ Plasma phosphorylated tau 217 is Core 1. It turns abnormal at about the same tim
 | **Not specific:** atrophy on MRI, FDG PET, neurofilament light chain (NfL) | How much damage is there? | Abnormal in many brain diseases |
 | **Other diseases:** infarcts on MRI or CT,<br>α-synuclein seed test in CSF | Is there also vascular or Lewy body disease? | AD may be present too |
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a1dae018a6c6f55cc5b317e8"><span>June 2026 Q73</span> How do normal and impaired test results differ?</a></p>
+- **Amyloid PET (florbetapir), read by eye:** sensitivity 96%, specificity 100% for moderate or frequent plaques at autopsy within 1 year.
+- **Blood tests:** accuracy from 60% to over 90%, depending on the assay. Plasma p-tau217 typically does better than the other plasma tests.
+- **Staging by fluids alone** (p-tau205, MTBR-tau243) is conceptual, not equivalent to PET.
 
-**Exam:** stage 2 and stage 3 were both accepted for an independent man with a MoCA of 23.
+### Which blood test is good enough?
 
-Independence is preserved at both stages. The test result separates them: still in the expected range in stage 2, impaired in stage 3. The article gives no cut-off; on the MoCA 26 and above is normal, so 23 favors stage 3. `APOE ε4` is a risk factor: it neither diagnoses nor stages AD.
+**The 2024 criteria** ask for at least 90% accuracy, against amyloid PET, spinal fluid or autopsy, in the kind of patient tested.
+
+**Now:** the Alzheimer's Association guideline (2025) asks for at least 90% sensitivity and 90% specificity to replace amyloid PET or CSF. With at least 90% sensitivity but only 75% specificity, a negative result makes AD unlikely and a positive one must be confirmed. This holds for objective impairment in specialized memory care, not for subjective complaints alone.
+
+**For whom this is uncertain:** most data come from highly educated, non-Hispanic White cohorts.
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>Clinical stages and scan findings</summary>
 
 **Clinical stages (from stage 1 on, only with an abnormal Core 1 test)**
 
@@ -328,6 +376,8 @@ Independence is preserved at both stages. The test result separates them: still 
 | **6: severe dementia** | Completely dependent in basic activities |
 
 The change in stage 2 may be reported decline, subtle decline on repeated tests, or only a new change in mood, anxiety or motivation, if life events do not explain it: ask about them.
+
+`APOE ε4` is a risk factor: it neither diagnoses nor stages AD.
 
 ### How far has it spread?
 
@@ -344,6 +394,12 @@ The change in stage 2 may be reported decline, subtle decline on repeated tests,
 - A positive Core 1 fluid assay establishes biological stage A or higher, but cannot alone distinguish PET stages A through D; tau PET is needed to separate them. Amyloid PET does not help: it counts only as positive or negative.
 - In atypical AD the medial temporal lobe may be spared; the neocortex still sets the stage.
 
+</details>
+
+<details class="reading-extra reading-guide"><summary>What causes the symptoms, and when a test misleads</summary>
+
+Still look for other causes of the symptoms: in old age, mixed disease is the rule.
+
 ### Is AD causing the symptoms?
 
 - Symptoms follow the place and amount of tau, not of amyloid. Abnormal tau PET suggests that AD is a main cause; normal tau PET makes this less likely.
@@ -356,20 +412,6 @@ The change in stage 2 may be reported decline, subtle decline on repeated tests,
 - **Head trauma or cardiac arrest** may raise p-tau for a time, so a sample soon after can mislead.
 - **A recent brain infarct, head trauma or anoxia** raises total tau sharply, so the total tau/Aβ42 ratio can mislead. An abnormal amyloid PET still diagnoses AD.
 - **After anti-amyloid antibodies** a negative amyloid PET is not a cure: the disease process is still active, and the stages no longer show its natural course. Faster brain shrinkage or ventricular enlargement is common then and does not prove faster neuron loss.
-
-### Which blood test is good enough?
-
-**Exam:** the 2024 criteria ask for at least 90% accuracy in the kind of patient tested.
-
-**Now:** the Alzheimer's Association guideline (2025) asks for at least 90% sensitivity and 90% specificity to replace amyloid PET or CSF. With at least 90% sensitivity but only 75% specificity, a negative result makes AD unlikely and a positive one must be confirmed. This holds for objective impairment in specialized memory care, not for subjective complaints alone.
-
-**For whom this is uncertain:** most data come from highly educated, non-Hispanic White cohorts. The 2025 guideline advises caution with limited life expectancy, severe chronic kidney disease or acute brain injury.
-
-<details class="reading-extra reading-guide"><summary>Which biomarkers diagnose and which help stage disease?</summary>
-
-- **Amyloid PET (florbetapir), read by eye:** sensitivity 96%, specificity 100% for moderate or frequent plaques at autopsy within 1 year.
-- **Blood tests:** accuracy from 60% to over 90%, depending on the assay. Plasma p-tau217 typically does better than plasma Aβ42/40.
-- **Staging by fluids alone** (p-tau205, MTBR-tau243) is conceptual, not equivalent to PET.
 
 </details>
 
@@ -388,11 +430,25 @@ The change in stage 2 may be reported decline, subtle decline on repeated tests,
 
 Treating modifiable risks may bring other health benefits, but do not promise that it prevents dementia. For distressing behavior, find the cause and train the caregiver before adding a drug. An abrupt neurological change on an anti-amyloid antibody needs an emergency brain MRI.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-26ba0a6e4969ec4edfbd0987"><span>June 2026 Q16</span> What has a randomized trial actually shown?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-26ba0a6e4969ec4edfbd0987"><span>June 2026 Q16</span> What did randomized trials show?</a></p>
 
 **Exam:** 12 modifiable factors account for **39.7%** of dementia worldwide. That estimate does not measure the effect of treating them. No single intervention has conclusive randomized evidence that it prevents dementia (2024 review).
 
 **Now:** 14 factors account for 45.3%<span class="study-source-link"> (Lancet 2024)</span>. A 2025 trial of blood pressure treatment did lower dementia over 48 months.
+
+### For whom it does not hold
+
+- Antibodies were not tested in mixed dementia, present in more than 50% of diagnosed Alzheimer disease.
+- Lecanemab is unproven in moderate disease and when memory loss does not lead.
+- With increasing age, the risk-benefit balance of prevention may worsen.
+
+### Distressing behavior
+
+- For distressing behavior, identify triggers and help the caregiver adapt activities first. DICE (Describe, Investigate, Create, Evaluate) helps find the cause.
+- Caregiver programs have the most consistent evidence. Best: several components, fitted to both partners, at home, with regular follow-up.
+- Before adding medication, review drugs already prescribed for behavior and consider stopping ineffective ones. Start with the most harmful, such as gabapentin or a benzodiazepine taken with an opioid. Continue cholinesterase inhibitors and memantine. Drugs for an earlier psychiatric disorder are not on this stopping list.
+
+<details class="reading-extra reading-guide"><summary>Risk factors and what the prevention trials measured</summary>
 
 **What the prevention studies found**
 
@@ -400,19 +456,28 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 | --- | --- | --- |
 | Systolic goal below 120, against below 140 mm Hg (SPRINT MIND) | Dementia 17% lower (relative), not significant: 7.2 against 8.6 per 1000 person-years<br>Mild cognitive impairment significantly lower: 14.6 against 18.3 | Hypertension without diabetes or stroke, age 50 or over |
 | Goal below 130/80 mm Hg, against usual care (2025) | Dementia significantly lower: risk ratio 0.85 | Uncontrolled hypertension, age 40 or over, rural China |
-| Hearing aids | Trial: no overall effect on cognition at 3 years<br>19% less decline: mostly observational studies | Trial age 70–84; those at higher dementia risk benefited |
+| Hearing aids | Trial: no overall effect on cognition at 3 years<br>19% less decline, cochlear implants included: mostly observational studies | Trial age 70–84; those at higher dementia risk benefited |
 | MIND diet, 3 years | No difference in global cognition or MRI | Control diet: mild calorie restriction |
 | Diet, exercise, cognitive training and vascular risk control, 2 years (FINGER) | Better cognition; too short to show dementia prevention | Healthy older adults at increased risk of decline |
 | Nondrug delirium prevention | May prevent about 50% of delirium<br>6 fewer dementia cases per 1000 patients | Dementia figure: a simulation, not a trial |
 
-### Distressing behavior
+**Share of dementia linked to each factor**
 
-- For distressing behavior, identify triggers and help the caregiver adapt activities first. DICE (Describe, Investigate, Create, Evaluate) helps find the cause.
-- Caregiver programs have the most consistent evidence. Best: several components, fitted to both partners, at home, with regular follow-up.
+- **2020:** hearing loss 8.2% (largest single share), less education 7.1%, smoking 5.2%, depression 3.9%, social isolation 3.5%, brain injury 3.4%, air pollution 2.3%, hypertension 1.9%, inactivity 1.6%, diabetes 1.1%, alcohol above 21 UK units (168 g) a week 0.8%, obesity 0.7%.
+- **2024:** hearing loss and high LDL cholesterol lead, 7% each.
+
+**Other evidence**
+
+- No benefit shown: statins, aspirin, or intensive against standard diabetes control at 5 years.
+- Combined exercise with strength training improved cognition, especially in mild cognitive impairment. More social activity gave small gains on some tests. Computerized training improves the tasks trained, without convincing benefit for cognition.
+- Stopping smoking was associated with less dementia over 8 years (observational).
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>Treatment by dementia type and behavioral symptom</summary>
+
 - Care mapping: watch the patient during care, note what brings distress, and change the care. Agitation falls for up to 6 months.
-- Before adding medication, review drugs already prescribed for behavior and consider stopping ineffective ones. Start with the most harmful, such as gabapentin or a benzodiazepine taken with an opioid. Continue cholinesterase inhibitors, memantine and drugs for an earlier psychiatric disorder.
 - Even sertraline can trigger GI distress or akathisia presenting as agitation.
-- If distress or danger remains, try a drug for a limited time, with a clear goal.
 
 ### Persistent agitation · Cummings algorithm
 
@@ -426,9 +491,26 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 | Antipsychotics fail | Carbamazepine or gabapentin; prazosin is the alternative | Valproate: mostly no benefit.<br>Low-dose lithium: no effect |
 | Immediate danger | Intramuscular olanzapine or aripiprazole | If they fail or harm: electroconvulsive therapy (evidence: case series, chart reviews) |
 
-The 2024 review calls trazodone and carbamazepine ineffective for agitation. Its potential first drug, if behavioral approaches fail and symptoms are dangerous, is short-term risperidone.
+The 2024 review calls trazodone, carbamazepine and valproate ineffective for agitation. Its potential first drug, if behavioral approaches fail and symptoms are dangerous, is short-term risperidone; the evidence for atypical antipsychotics is modest.
 
 Fever, rigidity and altered mental state on an antipsychotic suggest neuroleptic malignant syndrome: stop it immediately.
+
+**Cognitive drugs**
+
+| Drug | Use | Adverse effects |
+| --- | --- | --- |
+| Cholinesterase inhibitors | Donepezil, rivastigmine patch: mild to severe Alzheimer disease<br>Galantamine, rivastigmine capsules: mild to moderate<br>Rivastigmine: mild to moderate Parkinson disease dementia | Nausea, diarrhea, weight loss, bradycardia, syncope<br>Donepezil: peptic ulcer, GI bleeding<br>Patch: dermatitis |
+| Memantine | Moderate to severe Alzheimer disease | Dizziness, confusion, anxiety, low or high blood pressure, diarrhea, agitation |
+
+- Both delay institutionalization and reduce caregiver burden. Cholinesterase inhibitors are associated with modest lasting cognitive benefit and lower mortality.
+- Lewy body and vascular dementia: small benefit, weak evidence. Frontotemporal dementia: neither is recommended.
+- Parkinson disease psychosis: pimavanserin, not with other QT-prolonging drugs.
+- Apathy: methylphenidate may help; antidepressants do not.
+- Quetiapine: most prescribed antipsychotic, among the least proven.
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>Anti-amyloid treatment and brain scans</summary>
 
 ### Lecanemab · Clarity AD trial
 
@@ -456,53 +538,13 @@ An amyloid PET result below about **30 centiloids** was negative in the trial. A
 
 | Finding | Dosing | Next MRI |
 | --- | --- | --- |
-| Edema at one site under 5 cm, no symptoms | May continue | 1 to 2 months, sooner if symptoms appear |
+| Edema at one site under 5 cm, no symptoms (mild ARIA-E) | May continue | 1 to 2 months, sooner if symptoms appear |
 | Larger, multiple or symptomatic edema | Suspend until edema and symptoms resolve<br>Stop for good after a second such episode | 2 to 4 months |
 | Up to 4 new microhemorrhages, no symptoms | May continue | No date given |
 | 5 to 9 new microhemorrhages, or fewer with mild or moderate symptoms | Suspend until symptoms resolve and MRI is stable, even if spots remain | 2 to 4 months |
 | Microhemorrhages: 10 or more new, or severe symptoms<br>Intracerebral hemorrhage over 1 cm | Stop for good | |
 
-### For whom it does not hold
-
-- Antibodies were not tested in mixed dementia, present in more than 50% of diagnosed Alzheimer disease.
-- Lecanemab is unproven in moderate disease and when memory loss does not lead.
-- With increasing age, the risk-benefit balance of prevention may worsen.
-
-<details class="reading-extra reading-guide"><summary>Risk factors and what the prevention trials measured</summary>
-
-**Share of dementia linked to each factor**
-
-- **2020:** hearing loss 8.2% (largest single share), less education 7.1%, smoking 5.2%, depression 3.9%, social isolation 3.5%, brain injury 3.4%, air pollution 2.3%, hypertension 1.9%, inactivity 1.6%, diabetes 1.1%, alcohol above 21 UK units (168 g) a week 0.8%, obesity 0.7%.
-- **2024:** hearing loss and high LDL cholesterol lead, 7% each.
-
-**Other evidence**
-
-- No benefit shown: statins, aspirin, or intensive against standard diabetes control at 5 years.
-- Better test scores: exercise with strength training, social activity. Computerized training improves the tasks trained.
-- Stopping smoking was associated with less dementia over 8 years (observational).
-
-</details>
-
-<details class="reading-extra reading-guide"><summary>Treatment by dementia type and behavioral symptom</summary>
-
-**Cognitive drugs**
-
-| Drug | Use | Adverse effects |
-| --- | --- | --- |
-| Cholinesterase inhibitors | Donepezil, rivastigmine patch: mild to severe Alzheimer disease<br>Galantamine, rivastigmine capsules: mild to moderate<br>Rivastigmine: mild to moderate Parkinson disease dementia | Nausea, diarrhea, weight loss, bradycardia, syncope<br>Donepezil: peptic ulcer, GI bleeding<br>Patch: dermatitis |
-| Memantine | Moderate to severe Alzheimer disease | Dizziness, confusion, low or high blood pressure, diarrhea, agitation |
-
-- Both delay institutionalization and reduce caregiver burden. Cholinesterase inhibitors are associated with modest lasting cognitive benefit and lower mortality.
-- Lewy body and vascular dementia: small benefit, weak evidence. Frontotemporal dementia: neither is recommended.
-- Parkinson disease psychosis: pimavanserin, not with other QT-prolonging drugs.
-- Apathy: methylphenidate may help; antidepressants do not.
-- Quetiapine: most prescribed antipsychotic, among the least proven.
-
-</details>
-
-<details class="reading-extra reading-guide"><summary>Anti-amyloid treatment and brain scans</summary>
-
-- **Lecanemab:** 10 mg/kg intravenously every 2 weeks. MRI before infusions 3, 5, 7 and 14. Stop when disease becomes moderate.
+- **Lecanemab (Europe):** 10 mg/kg intravenously every 2 weeks. MRI before infusions 3, 5, 7 and 14. Stop when disease becomes moderate.
 - **Donanemab:** every 4 weeks, 350 mg, 700 mg, 1050 mg, then 1400 mg. MRI before infusions 2, 3, 4 and 7. Stop when plaques clear, within 18 months.
 - In trials of both, decline was 27–40% slower (relative), perhaps a 5-month delay.
 - Aducanumab was withdrawn in November 2024.
@@ -516,13 +558,15 @@ An amyloid PET result below about **30 centiloids** was negative in the trial. A
 
 A patient who wears well-fitted hearing aids and still cannot follow speech may need a cochlear implant: refer. Before you blame age, look in the ear and ask about red flags.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69"><span>June 2026 Q39</span> What comes next when hearing aids fail?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69"><span>June 2026 Q39</span> What if hearing aids fail?</a></p>
 
 **Exam:** refer for **cochlear implant evaluation**. The patient had a pure-tone average (PTA4) of 70 decibels (dB) in the better ear and still struggled to understand speech in quiet, despite well-fitted hearing aids.
 
-The article asks for both: a PTA4 of generally **at least 60 dB** in one or both ears, and too little benefit from hearing aids for daily communication. Hearing aids make sound louder but cannot fully make up for the poor signal from a damaged cochlea.
+The article asks for both: a PTA4 of generally **at least 60 dB** in one or both ears, and too little benefit from hearing aids for daily communication.
 
-**What each finding calls for**
+**For whom it does not hold.** ACHIEVE took people in the community with untreated hearing loss and without substantial cognitive impairment: not people with dementia or in nursing homes.
+
+<details class="reading-extra reading-guide"><summary>What each finding calls for: red flags, sudden loss, wax, noise</summary>
 
 | Finding | What to do |
 | --- | --- |
@@ -534,14 +578,20 @@ The article asks for both: a PTA4 of generally **at least 60 dB** in one or both
 | **Speech lost in background noise** | Talk face to face, at arm's length<br>Reduce the noise<br>More advanced aids lift the voice above it |
 | **Speech lost in a quiet room with a high ceiling and hard surfaces** | This is reverberation<br>Choose a room with carpets, upholstered furniture and a lower ceiling |
 
-**What hearing aids achieve**
+</details>
+
+<details class="reading-extra reading-guide"><summary>What hearing aids achieve</summary>
+
+Hearing aids make sound louder but cannot fully make up for the poor signal from a damaged cochlea.
 
 - **Quality of life:** better, hearing-specific and general, in adults with mild to moderate loss (Cochrane review).
-- **Cognition, whole ACHIEVE trial:** no benefit over 3 years, compared with health education, in 977 people aged 70 to 84.
+- **Cognition, whole ACHIEVE trial** (hearing aids with audiology support): no benefit over 3 years, compared with health education, in 977 people aged 70 to 84.
 - **Cognition, the 238 at higher risk of decline:** 48% less decline (relative) over 3 years, in a prespecified sensitivity analysis. A test score, not dementia, changed by −0.211 against −0.402 standard deviations.
 - **Cognition, healthy volunteers at low risk:** no effect.
 
-**For whom it does not hold.** ACHIEVE took people in the community with untreated hearing loss and without substantial cognitive impairment: not people with dementia or in nursing homes. In mild cognitive impairment, hearing aids did not significantly reduce dementia-level impairment over 24 months: 3.09% against 4.74% with education<span class="study-source-link"> (CHOICE trial, 2026)</span>.
+In mild cognitive impairment, hearing aids did not significantly reduce dementia-level impairment over 24 months: 3.09% against 4.74% with education<span class="study-source-link"> (CHOICE trial, 2026)</span>.
+
+</details>
 
 <details class="reading-extra reading-guide"><summary>Hearing grades and device options</summary>
 
@@ -550,9 +600,9 @@ The article asks for both: a PTA4 of generally **at least 60 dB** in one or both
 | PTA4 | Grade and conversation |
 | --- | --- |
 | Below 20 dB | **Normal** |
-| 20 to under 35 dB | **Mild:** may be difficult in noise |
+| 20 to under 35 dB | **Mild:** clear in quiet, may be difficult in noise |
 | 35 to under 50 dB | **Moderate:** difficult in noise, may be difficult in quiet |
-| 50 to under 65 dB | **Moderately severe:** difficult in quiet, raised voices are heard |
+| 50 to under 65 dB | **Moderately severe:** difficult in quiet and in noise, raised voices are heard |
 | 65 to under 80 dB | **Severe:** mostly not heard in quiet |
 | 80 to under 95 dB | **Profound:** even raised voices extremely difficult |
 | At least 95 dB | **Complete:** no speech heard |
@@ -587,41 +637,49 @@ Device ranges overlap:
 
 On day 2, ask the patient to straighten his fingers and lift his arm sideways. If both move even slightly, **98%** have some dexterity at 6 months, otherwise **25%**. Full arm recovery is less certain: 60% if fingers extend within 72 hours.
 
-**Encourage self-feeding** when oral intake is safe. Being fed by someone else, generally too fast, raises the risk of aspiration pneumonia **20-fold**. Slow down the impulsive eater, often after right hemisphere stroke.
+**Encourage self-feeding** when oral intake is safe. Being fed by someone else, generally too fast, raises the risk of aspiration pneumonia **20-fold**.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1c216c76c7ca78a420618afe"><span>June 2023 Q5</span> Effortful speech with good comprehension</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1c216c76c7ca78a420618afe"><span>June 2023 Q5</span> Halting speech, good comprehension</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8e2b002ef51e8ed9620074a"><span>September 2024 Q48</span> What does poor repetition add?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8e2b002ef51e8ed9620074a"><span>September 2024 Q48</span> And he repeats poorly?</a></p>
 
 - Halting speech, good comprehension: **Broca** if he cannot repeat, **transcortical motor** if he can.
 - Halting, poor comprehension, cannot repeat: **global**.
 - Fluent, good comprehension: **conduction** if he cannot repeat, **anomic** if he can but cannot find words.
 - Fluent, poor comprehension, cannot repeat: **Wernicke**. Invented words suggest it, but comprehension decides.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76c3fe4d0034388d48825975"><span>June 2022 Q83</span> What can follow a dominant left middle cerebral artery stroke?</a></p>
+**Exam:** a man who understood, could not express himself, invented words and repeated poorly had Broca aphasia.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2bf17228f99344b4887b156b"><span>June 2025 Q72</span> What can follow a right middle cerebral artery stroke?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76c3fe4d0034388d48825975"><span>June 2022 Q83</span> Left middle cerebral artery stroke</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2bf17228f99344b4887b156b"><span>June 2025 Q72</span> Right middle cerebral artery stroke</a></p>
+
+**Exam:** in some patients neglect, after a right middle cerebral artery stroke.
 
 **Either side:** weakness (mostly face and arm), sensory loss and loss of half the visual field, all opposite the lesion. Double vision suggests brainstem.
 
 - **Left:** aphasia. In 99% of right-handers language sits here.
-- **Right:** left neglect. Neglect follows 42% of right-sided but 8% of left-sided lesions. Food stays on the left of the plate.
+- **Right:** left neglect. Neglect follows 42% of right-sided but 8% of left-sided lesions. Food may stay on the left of the plate.
 
-**Tactile extinction** is mild neglect: he feels touch on either side alone but misses the affected side when both are touched.
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-de35ec8f8613614fad033467"><span>September 2024 Q36</span> Which deficit prevents a learned action despite recovery of strength?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-de35ec8f8613614fad033467"><span>September 2024 Q36</span> Strong, but cannot dress?</a></p>
 
 **Apraxia** is inability to carry out purposeful learned movements despite intact strength, mobility, sensation, coordination and comprehension. The lesion is most often left-sided.
 
-**Constructional apraxia** (parts do not form a picture) and dressing apraxia are more often right-sided.
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-87d97d9a7a60602c31a10797"><span>June 2023 Q76</span> When does weakness affect the leg more than the arm?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-87d97d9a7a60602c31a10797"><span>June 2023 Q76</span> When is the leg weaker than the arm?</a></p>
 
 **Anterior cerebral artery stroke** affects the opposite leg more than the arm. Look for abulia, urinary incontinence and difficulty initiating walking. Emboli cause it more often than atheroma.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04094d640ab7256b38fe0c81"><span>June 2023 Q48</span> A sixth nerve palsy with weakness on the opposite side</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04094d640ab7256b38fe0c81"><span>June 2023 Q48</span> Sixth nerve palsy, opposite weakness</a></p>
 
 **Lower pons** (Raymond), on the side of the eye palsy. Third nerve palsy means midbrain, tongue palsy medial medulla.
+
+<details class="reading-extra reading-guide"><summary>Extinction, other apraxias, recovery, balance and FIM scoring</summary>
+
+**Tactile extinction** is mild neglect: he feels touch on either side alone but misses the affected side when both are touched.
+
+**Constructional apraxia** (parts do not form a picture) and dressing apraxia are more often right-sided.
+
+Slow down the impulsive eater, often after right hemisphere stroke.
 
 ### Recovery after stroke
 
@@ -642,6 +700,8 @@ On day 2, ask the patient to straighten his fingers and lift his arm sideways. I
 - If performance varies, **record the lowest, most dependent level**, unless only the ward limits him.
 - **Eating** scores 1 if the patient relies even partly on gastrostomy feeds and someone else gives them.
 
+</details>
+
 <p class="section-sources">Sources: Teasell et al., Stroke Rehabilitation Clinician Handbook 2020 · Hazzard 8e · Harrison 22e · AHA/ASA 2026 · Canadian Stroke Best Practices 2025 · IRF-PAI Training Manual 2012</p>
 
 <h2 data-article-card="cited-lancet-dementia-2024">Lancet Commission · Dementia risk</h2>
@@ -656,13 +716,15 @@ In midlife, treat high blood pressure and LDL cholesterol. At any age, correct h
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7c85e40d5ccc8aaa1481c211"><span>December 2021 Q24</span> How can hearing care help?</a></p>
 
+**Exam:** hearing aids were credited as lowering his risk of dementia.
+
 In cohorts, hearing aid users had 17% less dementia than non-users. A 3-year trial at age 70–84 found no cognitive benefit overall. At high risk, users declined 48% less than controls.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d174954cc165e4a4bf4cb9e3"><span>June 2023 Q54</span> Which treatment starts in midlife?</a></p>
 
 **Exam:** Treating hypertension lowers dementia risk (2020), not aspirin or late-life statins.
 
-From age 40, keep systolic pressure at 130 mm Hg or less. In 12 trials, drugs lowered dementia or cognitive impairment (odds ratio 0.93).
+From age 40, keep systolic pressure at 130 mm Hg or less.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-cae00a287bb5d67f443b04bb"><span>June 2022 Q49</span> Is it too late to stop smoking?</a></p>
 
@@ -670,11 +732,15 @@ From age 40, keep systolic pressure at 130 mm Hg or less. In 12 trials, drugs lo
 
 **Now:** Shown before age 65 (hazard ratio 0.8), not later (1.0; 2024). Still advise stopping.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4bec111cf773419535c13cb7"><span>June 2025 Q61</span> Does genetic risk rule out prevention?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4bec111cf773419535c13cb7"><span>June 2025 Q61</span> Can genetic risk be lowered?</a></p>
 
 **Exam:** No intervention lowers the *APOE* ε4 risk.
 
 **Now:** The 2024 report disagrees: dementia risk remains modifiable regardless of *APOE* status. Its 14 factors explain 45% of cases, not 60%.
+
+<details class="reading-extra reading-guide"><summary>Blood pressure trials, sleep, and care once he has dementia</summary>
+
+In 12 trials, drugs lowered dementia or cognitive impairment (odds ratio 0.93).
 
 Do not cut long sleep to prevent dementia. It may be an early sign.
 
@@ -683,6 +749,8 @@ Do not cut long sleep to prevent dementia. It may be an early sign.
 - **Falling blood pressure:** reduce or stop antihypertensives.
 - **Hallucinations without distress or disruption may need no drug.** Exclude delirium if new. Improve hearing and sight first.
 - **Cognitive stimulation** improves communication and social interaction, and MMSE (1.99 points above controls).
+
+</details>
 
 <p class="section-sources">Sources: Lancet Commission 2020, 2024 · Woods, Cochrane 2023</p>
 
@@ -694,35 +762,37 @@ Health and function set the goals. Prefer drugs that do not cause hypoglycemia.
 
 **Exam:** HbA1c below 7.5%, fasting glucose up to 150 mg/dL, blood pressure 140/80. The real 2020 healthy goals, fasting 90–130 and pressure below 140/90, earned no credit: 150 was the bedtime limit.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e41e7a32048963dcee0a671"><span>December 2021 Q93</span> Which routine assessment accompanies glucose monitoring?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e41e7a32048963dcee0a671"><span>December 2021 Q93</span> What is checked every year?</a></p>
 
 **Exam:** HbA1c below 7.5% and yearly cognitive assessment.
 
 **Screen cognition** from age 65 at the first visit, annually, and after insulin errors or skipped meals.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-56a18f5157de81e337b3769d"><span>June 2022 Q28</span> How should poor health change the goal?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-56a18f5157de81e337b3769d"><span>June 2022 Q28</span> Goals in advanced dementia?</a></p>
 
 **Exam:** fasting 100–180 mg/dL, HbA1c below 8.5% in advanced dementia (2020).
 
 **Now:** do not rely on HbA1c (2027). Avoid hypoglycemia and symptomatic hyperglycemia.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7df358e819f02b4a8d3dd0d7"><span>June 2023 Q24</span> What can relieve thirst, frequent urination and weight loss from hyperglycemia?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7df358e819f02b4a8d3dd0d7"><span>June 2023 Q24</span> Thirst, weight loss, HbA1c 11%</a></p>
 
 **Exam:** long-acting insulin, titrated until symptoms improve.
 
 Consider insulin for symptoms of hyperglycemia, HbA1c above 10% or glucose of at least 300 mg/dL. GLP-1 drugs do not suit unexplained weight loss.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8180581eed958ca16d78940c"><span>June 2023 Q70</span> How can mealtime glulisine be simplified?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8180581eed958ca16d78940c"><span>June 2023 Q70</span> What replaces mealtime insulin?</a></p>
 
 **Exam:** sitagliptin.
 
 **Replace small mealtime doses with a suitable noninsulin agent** in type 2 diabetes, when each dose is at most 10 units. For premixed insulin, give only morning basal insulin, 70% of the total dose.
 
+<details class="reading-extra reading-guide"><summary>How to choose the target and simplify insulin</summary>
+
 **Goals when safe, 2027**
 
 | Health | HbA1c, blood pressure | Glucose before meals, mg/dL |
 |---|---|---|
-| **Healthy:** few illnesses, intact cognition and function | Below 7.0–7.5%<br>Below 130/80 | 80–130 |
+| **Healthy:** few, stable illnesses, intact cognition and function | Below 7.0–7.5%<br>Below 130/80 | 80–130 |
 | **Complex:** at least three treated illnesses, or mild to moderate cognitive impairment | Below 8.0%<br>Below 130/80 | 90–150<br>Sensor: at least 50% of time at 70–180, under 1% below 70 |
 | **Very complex:** long-term care, end-stage illness, dialysis, moderate to severe cognitive impairment, or dependence | Avoid relying on HbA1c<br>Below 140/90 | 100–180 |
 
@@ -736,6 +806,8 @@ Consider insulin for symptoms of hyperglycemia, HbA1c above 10% or glucose of at
 - **Rehabilitation after hospital:** resume the earlier regimen if admission made it more complex.
 - **Long-term care:** glucose below 70 mg/dL, treat and call immediately. Call promptly for a significant clinical change with at least two glucose readings above 250 mg/dL within 24 hours.
 
+</details>
+
 <p class="section-sources">Sources: ADA 2027, sections 9, 13 · ADA 2020, section 12</p>
 
 <h2 data-article-card="cited-mitchell-advanced-dementia-2015">Advanced dementia · Mitchell 2015</h2>
@@ -744,7 +816,7 @@ Before treating, ask the proxy what the patient would want. Over 90% choose comf
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-14495b2b993ed80a455dcf47"><span>2020 Q16</span> How much function must have been lost?</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7f8661f001992e760b345025"><span>September 2024 Q57</span> How does albumin enter the criteria?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7f8661f001992e760b345025"><span>September 2024 Q57</span> Where does albumin count?</a></p>
 
 Hospice criteria (survival under 6 months) need **both**:
 
@@ -753,67 +825,77 @@ Hospice criteria (survival under 6 months) need **both**:
 
 **In tube-fed patients**, that means albumin below 2.5 g/dL or weight loss over 10% in 6 months.
 
-**Exam:** both counted, no tube mentioned.
+**Exam:** weight loss over 10% and an albumin of 2.2 g/dL were credited although no feeding tube was mentioned.
 
-These criteria predict survival poorly; offer palliative care when comfort is wanted.
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-22ad374d60860dc3b36fced5"><span>June 2022 Q46</span> Which problems commonly require a care decision?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-22ad374d60860dc3b36fced5"><span>June 2022 Q46</span> The commonest complications?</a></p>
 
 **Eating problems (86%) and infections** (pneumonia 41%), over 18 months in nursing home residents. Incontinence and immobility are the stage itself.
 
 Feed by hand for comfort and contact with caregivers. Tube feeding is not recommended: no proven benefit, more pressure ulcers.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-afc59f4904977cff5ceae519"><span>December 2021 Q68</span> Do antibiotics improve comfort in pneumonia?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-afc59f4904977cff5ceae519"><span>December 2021 Q68</span> Antibiotics for pneumonia?</a></p>
 
 Antibiotic use was associated with longer survival but more discomfort. Survival averaged **273 days** longer, by any route. No randomized trials.
 
 **In Israel**, the law requires antibiotics and feeding, even artificial, until the last two weeks of life, then still fluids, unless contraindicated.
 
-### When should a resident go to hospital?
+<details class="reading-extra reading-guide"><summary>When should a resident go to hospital?</summary>
+
+These criteria predict survival poorly; offer palliative care when comfort is wanted.
 
 - **Comfort:** relieve symptoms; transfer rarely, as for hip fracture or unavailable palliative care.
 - **Middle road:** antibiotics in the nursing home, least invasive route.
-- **Everything, including ventilation:** antibiotics there first; transfer if he deteriorates.
+- **Everything, including ventilation:** for pneumonia, antibiotics there first; transfer if he deteriorates.
+
+</details>
 
 <p class="section-sources">Sources: Mitchell 2015; <a href="?chapter=laws#law-card-ima-2026-05">Dying Patient Law</a></p>
 
 <h2 data-article-card="cited-acute-hip-fracture-2017">Acute hip fracture · Bhandari and Swiontkowski 2017</h2>
 
-The film chooses the operation; needing a walker does not cancel it. If surgery is too dangerous, mobilize early: bed rest carried 3.8 times the 30-day risk of death (73% died).
+The site of the break, its displacement and the patient's condition choose the operation; needing a walker does not cancel it. If surgery is too dangerous, mobilize early: bed rest carried 3.8 times the 30-day risk of death (73% died).
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-03f2d251e63e4dd9a8c4925b"><span>December 2021 Q60</span> How should a Garden I fracture be treated?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-03f2d251e63e4dd9a8c4925b"><span>December 2021 Q60</span> Garden I: which operation?</a></p>
 
 **Internal fixation**, as for Garden II: both are nondisplaced. A basicervical or vertical line needs a sliding hip screw.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-85ecd5f34b95bd4208559b25"><span>2020 Q25</span> What changes if the femoral neck fracture is displaced?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-85ecd5f34b95bd4208559b25"><span>2020 Q25</span> Displaced femoral neck fracture?</a></p>
 
-**Joint replacement** is usually preferred in older adults (from 65): displacement risks avascular necrosis and nonunion. Aim for surgery within 48 hours of injury and mobilize early. At 60 or younger, fixation comes first.
+**Joint replacement** is usually preferred in older adults (from 65): displacement risks avascular necrosis and nonunion. Aim for surgery within 48 hours of injury and mobilize early.
 
-Against fixation, replacement means fewer reoperations (relative risk 0.23) but more infections (1.81).
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b3939c33f45491551d8ea87"><span>December 2021 Q58</span> Total or half replacement?</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b3939c33f45491551d8ea87"><span>December 2021 Q58</span> Which gives better hip function?</a></p>
-
-**Exam:** Total replacement gave better function than hemiarthroplasty. Dislocations were commoner, 9% against 3%.
+**Exam:** Total replacement gave better function than hemiarthroplasty over 12 to 48 months. Dislocations were commoner, 9% against 3%.
 
 **Now:** HEALTH (2019) found this gain clinically unimportant, and repeat procedures similar.
 
-Consider total replacement in a healthy person who walked independently and has intact cognition. Limited walking ability or cognitive impairment favors hemiarthroplasty.
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-75d3bab7b0cbdfbc7293b06a"><span>2020 Q57</span> Which implant suits an unstable intertrochanteric fracture?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-75d3bab7b0cbdfbc7293b06a"><span>2020 Q57</span> When is a nail the answer?</a></p>
 
 **An intramedullary nail** suits reverse obliquity or a large posteromedial fragment. A sliding hip screw suits a stable intertrochanteric fracture.
 
 The exam film, subtrochanteric (below the lesser trochanter), also gets a nail: fewer reoperations than plates, similar 1-year mortality.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b0c5d8693a2a6b69ff477c9"><span>June 2022 Q82</span> How does earlier surgery relate to survival?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b0c5d8693a2a6b69ff477c9"><span>June 2022 Q82</span> Does early surgery save lives?</a></p>
 
-**Exam:** Surgery within 24 hours of admission was associated with lower mortality (relative risk 0.81). Sicker patients were also more likely to wait.
+**Exam:** Surgery within 24 hours of admission was associated with lower mortality in observational studies (relative risk 0.81).
 
 **Now:** HIP ATTACK (2020): surgery at 6 instead of 24 hours after diagnosis did not significantly lower 90-day deaths.
+
+<details class="reading-extra reading-guide"><summary>Total or partial replacement and care after surgery</summary>
+
+Consider total replacement in a healthy person who walked independently and has intact cognition. Limited walking ability or cognitive impairment favors hemiarthroplasty.
+
+At 60 or younger, fixation comes first.
+
+Against fixation, replacement means fewer reoperations (relative risk 0.23) but more infections (1.81).
+
+Sicker patients were also more likely to wait.
 
 **Start a bisphosphonate** promptly, whatever the bone density. Zoledronic acid within 90 days of repair lowered deaths: 9.6%, placebo 13.3% (median 1.9 years).
 
 **After home therapy**, he may continue rehabilitation in an outpatient clinic if he can travel and still has goals<span class="study-source-link"> (Hazzard p. 800)</span>.
+
+</details>
 
 <p class="section-sources">Sources: NEJM 2017, HEALTH 2019, HIP ATTACK 2020, Lyles 2007, BHOF 2022</p>
 
@@ -821,19 +903,21 @@ The exam film, subtrochanteric (below the lesser trochanter), also gets a nail: 
 
 In advanced dementia, feed by hand; do not recommend a feeding tube. Before adding a drug, review all drugs for risk, interactions and ended indications.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0763892c4fe5cc16609cece1"><span>2020 Q42</span> What harm can tube feeding cause in advanced dementia?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0763892c4fe5cc16609cece1"><span>2020 Q42</span> What harm can tube feeding cause?</a></p>
 
-**Exam:** Tube feeding sometimes requires physical or chemical restraint (2014 and 2015 lists).
+**Exam:** Tube feeding sometimes requires physical or chemical restraint.
 
-It is also associated with agitation and worsening pressure injuries, and does not improve nutritional status. Careful hand feeding is at least as good for survival, aspiration pneumonia, function and comfort.
+The lists associate it with more restraint, agitation and worsening pressure injuries, and it does not improve nutritional status. Careful hand feeding is at least as good for survival, aspiration pneumonia, function and comfort.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5f5bd52885b3e44f366df72b"><span>2020 Q92</span> What should be reviewed first when appetite falls?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5f5bd52885b3e44f366df72b"><span>2020 Q92</span> Poor appetite: what comes first?</a></p>
 
-**Exam:** Stop medicines that suppress appetite (2015 list only).
+**Exam:** Stop medicines that impair appetite (2015 list: that may interfere with eating).
 
 Offer appealing food, company and help with meals, and discuss goals.
 
 Avoid prescription appetite stimulants and high-calorie supplements for anorexia or cachexia. Supplements raise weight, without evidence of better mood, function, quality of life or survival.
+
+<details class="reading-extra reading-guide"><summary>Appetite, sedatives, bacteriuria and other treatment decisions</summary>
 
 - **Megestrol:** 1 in 12 gains weight; 1 in 23 has a fatal adverse event.
 - **Mirtazapine:** likely to raise appetite or weight when treating depression; little evidence otherwise.
@@ -846,8 +930,10 @@ Avoid prescription appetite stimulants and high-calorie supplements for anorexia
 | --- | --- | --- |
 | Bacteriuria | Do not treat asymptomatic bacteriuria with antibiotics in older adults:<br>no benefit, more adverse effects | Treat if specific urinary symptoms<br>Before urologic procedures with expected mucosal bleeding: screen and treat |
 | Insomnia, agitation, delirium | Do not use benzodiazepines or other sedative-hypnotics as first choice:<br>risk of serious crashes, falls and hip fractures can more than double | Benzodiazepines for:<br>alcohol withdrawal symptoms<br>refractory severe generalized anxiety<br>seizure or REM sleep behavior disorder (Beers 2023) |
-| Inpatient delirium | No physical restraints:<br>can cause serious injury, death or worse delirium<br>Relieve discomfort | Last resort:<br>least restrictive, shortest time |
-| Cancer screening | Do not recommend breast, colorectal, or prostate (PSA) cancer screening, or lung, without weighing life expectancy and harms | Life expectancy under 10 years:<br>little chance of benefit (2014; not lung) |
+| Inpatient delirium | No physical restraints:<br>can cause serious injury or death, may worsen agitation and delirium<br>Relieve discomfort | Last resort:<br>least restrictive, shortest time |
+| Cancer screening | Do not recommend breast, colorectal, or prostate (PSA) cancer screening, or lung, without weighing life expectancy, harms, overdiagnosis and overtreatment | Life expectancy under 10 years:<br>little chance of benefit (2014; not lung) |
+
+</details>
 
 <details class="reading-extra reading-guide"><summary>HbA1c, cholinesterase inhibitors, screening numbers</summary>
 
@@ -859,7 +945,7 @@ Avoid prescription appetite stimulants and high-calorie supplements for anorexia
 
 **Now:** no HbA1c goal in very complex illness (ADA 2027).
 
-**Cholinesterase inhibitors:** agree on practical goals, then reassess benefit and gastrointestinal effects. Stop if no desired effect (stable cognition counts) within about 12 weeks (2014: consider stopping).
+**Cholinesterase inhibitors:** agree on practical goals, then reassess cognitive benefit and gastrointestinal effects periodically. Stop if no desired effect (stable cognition counts) within about 12 weeks (2014: consider stopping).
 
 **Screened to avoid one death**
 
@@ -872,21 +958,23 @@ Avoid prescription appetite stimulants and high-calorie supplements for anorexia
 
 <h2 data-article-card="valve-esc-eacts-2025">Valve disease · Choosing a procedure</h2>
 
-Before sending an old patient with severe aortic stenosis for a valve, ask what a successful valve would give him. With more than a year to live and an acceptable quality of life, Europe starts from age 70 with a catheter valve (TAVI, also called TAVR) if his anatomy fits. Otherwise the treatment is palliative care.
+Before sending an old patient with severe aortic stenosis for a valve, ask what a successful valve would give him. With more than a year to live and an acceptable quality of life, Europe starts from age 70 with a catheter valve (TAVI, also called TAVR) if his anatomy fits.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4f72edde12c83ecaea816428"><span>June 2026 Q71</span> Severe aortic stenosis with complex multivessel coronary disease</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4f72edde12c83ecaea816428"><span>June 2026 Q71</span> And complex coronary disease?</a></p>
 
-**Surgical replacement (SAVR)**, because complex coronary disease favors bypass, and one operation then does both. Heart failure is a reason to replace the valve, not to prefer the catheter. Earlier chest radiation and severe lung, liver or kidney disease do favor the catheter valve, but it brings more new pacemakers, not fewer.
+**Surgical replacement (SAVR)**, because complex coronary disease favors bypass, and one operation then does both. Heart failure is a reason to replace the valve, not to prefer the catheter.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-65b34859cab672fc287d6c20"><span>June 2025 Q22</span> What if replacing the valve is unlikely to help?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-65b34859cab672fc287d6c20"><span>June 2025 Q22</span> What if a valve will not help?</a></p>
 
 **Palliative care** is recommended, after discussing the patient's wishes, if he is expected to live less than 12 months even with a new valve or to gain very little quality of life. Severe dementia, and severe frailty that a valve is unlikely to improve, point the same way.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76fb4ce0edbbab9f1ac529f2"><span>June 2023 Q97</span> Does severe stenosis without symptoms always require replacement?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76fb4ce0edbbab9f1ac529f2"><span>June 2023 Q97</span> No symptoms: replace the valve?</a></p>
 
 **No.** Without symptoms, two findings still require it: an ejection fraction below 50% with no other cause, or heart surgery planned anyway, such as bypass.
 
 **Exam:** the woman with neither (no symptoms, ejection fraction 55%) had no indication for a new valve.
+
+<details class="reading-extra reading-guide"><summary>Aortic stenosis · Which valve, and what the trials showed</summary>
 
 **Now:** if her procedural risk is low, Europe (2025) says to consider early replacement as an alternative to close follow-up, at least every 6 months.
 
@@ -898,9 +986,9 @@ Before sending an old patient with severe aortic stenosis for a valve, ask what 
 | **Surgery first** | Below 70 at low surgical risk | Below 65, or life expectancy above 20 years |
 | **Either one** | Everyone else, by Heart Team decision | Age 65 to 80 with symptoms and groin access, decided with the patient |
 | **Also favors surgery** | Complex coronary disease, a bicuspid valve or no groin access. | The same three. |
-| **No symptoms, ejection fraction at least 50%, low risk** | Consider early replacement for any high-gradient severe stenosis. | Reasonable only with a warning sign (first lookup below), and then by surgery. |
+| **No symptoms, ejection fraction at least 50%, low risk** | Consider early replacement for any high-gradient severe stenosis. | Reasonable only with a warning sign (next lookup), and then by surgery. |
 
-Severe means a mean gradient of at least 40 mm Hg or a peak velocity of at least 4 m/s, usually with a valve area of 1 cm² or less.
+Earlier chest radiation and severe lung, liver or kidney disease do favor the catheter valve, but it brings more new pacemakers, not fewer.
 
 **What the catheter valve gives, from the trials**
 
@@ -915,6 +1003,8 @@ The catheter valve causes more leaks beside the valve and vascular injury. Surge
 **Who was not in the trials:** complex coronary disease, low-flow low-gradient stenosis and almost all bicuspid valves were left out; few patients were below 70. The advantage of the catheter valve is largely confined to groin access.
 
 <p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 31–37 · ACC/AHA 2020 PDF pp. 20–32</p>
+
+</details>
 
 <details class="reading-extra reading-guide"><summary>Aortic stenosis · When should the valve be replaced?</summary>
 
@@ -947,7 +1037,7 @@ An exercise test, when feasible, shows whether symptoms are truly absent. Never 
 
 <details class="reading-extra reading-guide"><summary>Aortic stenosis · Surgery, catheter treatment or symptom care?</summary>
 
-In Europe the Heart Team decides for every patient, whatever his age, from anatomy, life expectancy and possible later valve procedures (I/C).
+In Europe the Heart Team decides for every patient, whatever his age, from anatomy, life expectancy and possible later valve procedures (I/C). Where neither valve is clearly first, it also weighs his own preference.
 
 - **Bicuspid valve:** a catheter valve may be considered only at increased surgical risk, if the anatomy is suitable (IIb/B).
 - **No groin access and unfit for surgery:** consider a catheter valve by another route (IIa/B).
@@ -959,7 +1049,7 @@ Surgical scores tend to overestimate the risk of a catheter valve.
 **Risk of open surgery in America, any one is enough:**
 
 - **High:** predicted death above 8%, 1 frailty index, or 1 to 2 organ systems that surgery will not improve.
-- **Prohibitive:** predicted death or major morbidity above 50% at 30 days, 2 or more frailty indices, or 3 or more organ systems.
+- **Prohibitive:** predicted death or major morbidity above 50% at 30 days, 2 or more frailty indices, 3 or more organ systems, or a severe obstacle to the procedure such as a calcified aorta.
 
 The seven frailty indices are feeding, bathing, dressing, transferring, toileting, urinary continence and walking without help; only moderate to severe loss counts. Dementia counts as one damaged organ system. The book (chapter 75) is milder: 1 index is intermediate risk, 2 or more is high.
 
@@ -980,7 +1070,7 @@ Both guidelines recommend surgery for symptomatic severe regurgitation regardles
 
 Use the number per square meter in small patients (body surface below 1.68 m²).
 
-**Catheter valve:** in Europe it may be considered for symptoms when surgery is not possible and the anatomy fits (IIb/B). America calls it harmful if the patient can have surgery (3/B-NR).
+**Catheter valve:** in Europe it may be considered for symptoms when surgery is not possible and the anatomy fits (IIb/B). In isolated regurgitation America calls it harmful if the patient can have surgery (3/B-NR).
 
 <p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 26–28 · ACC/AHA 2020 PDF p. 36 · Severity on echocardiography: chapter 75</p>
 
@@ -1018,7 +1108,7 @@ With fewer than three, still consider surgery for that pulmonary pressure or for
 
 **Ventricular type (diseased left ventricle).** First give full heart failure treatment, with resynchronization if the ejection fraction is at most 35% and the QRS is wide. In about 40% the leak improves within 1 to 3 months. For very frail patients or those with limited life expectancy, drugs are the only option.
 
-If severe regurgitation and symptoms persist in a stable patient, Europe recommends a clip (edge-to-edge repair, I/A) and America calls it reasonable (2a/B-R). It lowers heart failure readmissions (hazard ratio 0.63 at 24 months), with no significant difference in deaths.
+If severe regurgitation and symptoms persist in a stable patient, Europe recommends a clip (edge-to-edge repair, I/A) and America calls it reasonable (2a/B-R). It lowers heart failure readmissions (hazard ratio 0.63 at 24 months) and improves quality of life, with no significant difference in deaths.
 
 **Both ask for:**
 
@@ -1045,11 +1135,17 @@ If a criterion is missing, a clip may still be considered to relieve symptoms (I
 
 With a mechanical valve the patient stays on warfarin, even with atrial fibrillation. After a catheter aortic valve he gets aspirin alone, or the anticoagulant alone if he needs one anyway.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ca4ef9243406c07cf8276806"><span>June 2025 Q48</span> Which drug after mechanical mitral replacement?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ca4ef9243406c07cf8276806"><span>June 2025 Q48</span> Drug for a mechanical mitral valve?</a></p>
 
 **Warfarin for life.** For a mechanical mitral valve the international normalized ratio (INR) target is 3.0 (2.5–3.5). Apixaban is wrong: direct oral anticoagulants are contraindicated with a mechanical valve, and dabigatran's trial was stopped early for excess clots and bleeding. Aspirin plus clopidogrel cannot replace warfarin.
 
-Without an anticoagulant, first-generation mitral valves clotted or sent emboli at 22% per year, aortic ones at 12%.
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a48ff09dba8d7490a501c290"><span>September 2024 Q70</span> No symptoms: next echo?</a></p>
+
+**Severe stenosis: at least every six months.** Look for early symptoms and a falling ejection fraction.
+
+<p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 32, 36, 37, 57, 62, 63 · ACC/AHA 2020 PDF pp. 12, 71, 72, 75</p>
+
+<details class="reading-extra reading-guide"><summary>Mechanical valves · How much anticoagulation?</summary>
 
 **INR target (range) for a mechanical valve**
 
@@ -1057,34 +1153,22 @@ Without an anticoagulant, first-generation mitral valves clotted or sent emboli 
 | --- | --- | --- |
 | **Modern aortic (bileaflet or single-tilting), no added risk** | 2.5 (2–3)<br>At high bleeding risk 2.0 (1.5–2.5) is possible | 2.5 (2–3) |
 | **Modern aortic, added risk** | 3.0 (2.5–3.5) | 3.0 (2.5–3.5) |
-| **Mitral, or old ball-cage or tilting-disc** | 3.0 (2.5–3.5)<br>With added risk 3.5 (3–4) | 3.0 (2.5–3.5) |
+| **Mitral (in Europe also tricuspid), or old ball-cage or tilting-disc** | 3.0 (2.5–3.5)<br>With added risk 3.5 (3–4) | 3.0 (2.5–3.5) |
 | **What counts as added risk** | Atrial fibrillation only with significant mitral stenosis<br>Ejection fraction below 35%<br>Major thrombotic event within 12 months<br>Hypercoagulable state | Atrial fibrillation alone<br>Left ventricular dysfunction<br>Any previous thromboembolism<br>Hypercoagulable state |
 
 A modern aortic valve with atrial fibrillation but no mitral stenosis: 2.5 in Europe, 3.0 in America.
 
-Do not add aspirin to warfarin by habit. It raised clinically relevant bleeding (odds ratio 1.50 against warfarin alone); Europe keeps 75–100 mg/day for symptomatic atherosclerotic disease at low bleeding risk.
+Do not add aspirin to warfarin by habit. It raised clinically relevant bleeding (odds ratio 1.50 against warfarin alone); Europe considers 75–100 mg/day in selected patients with symptomatic atherosclerotic disease at low bleeding risk.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a48ff09dba8d7490a501c290"><span>September 2024 Q70</span> When should severe asymptomatic aortic stenosis be reassessed?</a></p>
+Without an anticoagulant, first-generation mitral valves clotted or sent emboli at 22% per year, aortic ones at 12%.
 
-**Severe stenosis: at least every six months.** Look for early symptoms and a falling ejection fraction. New symptoms need prompt reassessment: in high-gradient severe stenosis they call for intervention.
-
-**Aortic stenosis without symptoms: the interval follows severity**
-
-| Severity | Europe 2025: review | America 2020: echo |
-| --- | --- | --- |
-| **Mild** | May be every 2–3 years in younger patients without significant leaflet calcification | Every 3–5 years |
-| **Moderate** | At least yearly in degenerative stenosis | Every 1–2 years |
-| **Severe** | At least every six months | Every 6–12 months |
-
-The American intervals assume a normal left ventricle; mixed valve disease may need earlier review. With poor expected warfarin control, high bleeding risk or short life expectancy, Europe recommends a biological valve. Few studies included enough older adults; frailty and cognition may change the decision.
-
-<details class="reading-extra reading-guide"><summary>Mechanical valves · Procedures and a high INR (Europe 2025)</summary>
+**Around a procedure, and a high INR (Europe 2025)**
 
 - Do not stop warfarin for dental extraction, cataract, pacemaker or low-risk endoscopy (I/A).
 - Before major surgery stop it at least four days ahead; bridge with heparin for a mitral or old valve or added risk. A modern aortic valve without added risk may need only 3–4 days and no bridging (IIb/B).
 - INR 4.5–10 without bleeding: pause warfarin; vitamin K adds no benefit. Above 10, give vitamin K 2–3 mg by mouth.
 
-<p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 32, 36, 37, 57, 59, 60 · ACC/AHA 2020 PDF pp. 10, 12, 71, 72, 75, 111</p>
+<p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 57, 59, 60 · ACC/AHA 2020 PDF pp. 71, 72</p>
 
 </details>
 
@@ -1112,6 +1196,18 @@ The American intervals assume a normal left ventricle; mixed valve disease may n
 
 <details class="reading-extra reading-guide"><summary>Valve disease · When is the next echocardiogram?</summary>
 
+**Aortic stenosis without symptoms: the interval follows severity**
+
+| Severity | Europe 2025: review | America 2020: echo |
+| --- | --- | --- |
+| **Mild** | May be every 2–3 years in younger patients without significant leaflet calcification | Every 3–5 years |
+| **Moderate** | At least yearly in degenerative stenosis | Every 1–2 years |
+| **Severe** | At least every six months | Every 6–12 months |
+
+New symptoms need prompt reassessment: in high-gradient severe stenosis they call for intervention.
+
+The American intervals assume a normal left ventricle; mixed valve disease may need earlier review. With poor expected warfarin control, high bleeding risk or short life expectancy, Europe recommends a biological valve. Few studies included enough older adults; frailty and cognition may change the decision.
+
 In regurgitation America uses the same echo intervals as in aortic stenosis.
 
 **Other valves without symptoms: Europe 2025**
@@ -1123,16 +1219,16 @@ In regurgitation America uses the same echo intervals as in aortic stenosis.
 | **Moderate regurgitation** | Review yearly<br>Aortic: echo every two years<br>Primary mitral, normal left ventricle: every 1–2 years |
 | **Biological valve** | Echo within three months, at one year, then yearly |
 
-- America repeats the echo of a surgical biological valve at 5 and 10 years, then yearly; of a catheter valve yearly. It asks no yearly echo of a mechanical valve with a normal baseline and no clinical change.
+- In America an echo of a surgical biological valve is reasonable at 5 and 10 years, then yearly; of a catheter valve yearly. It asks no yearly echo of a mechanical valve with a normal baseline and no clinical change.
 - New symptoms or signs of prosthetic valve dysfunction: repeat the echo; even if normal, add transesophageal echo, CT or fluoroscopy.
 
-<p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 26, 41, 57 · ACC/AHA 2020 PDF pp. 10, 66, 68</p>
+<p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 26, 37, 41, 57 · ACC/AHA 2020 PDF pp. 10, 66, 68, 111</p>
 
 </details>
 
 <details class="reading-extra reading-guide"><summary>Valve disease · Who needs antibiotics before dental work?</summary>
 
-- Both guidelines support prophylaxis for any prosthetic valve, prosthetic repair material or previous endocarditis, before extraction or work on the gum or root tip.
+- Both guidelines support prophylaxis for any prosthetic valve, prosthetic repair material or previous endocarditis, before extraction, oral surgery or work on the gum or root tip.
 - Europe also considers it after catheter repair of a mitral or tricuspid valve. America adds certain congenital lesions and transplant valve disease.
 - Disease of the patient's own valve alone is not on the list.
 - Amoxicillin 2 g by mouth once, 30–60 minutes before. Penicillin allergy: cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg. No cephalosporin after anaphylaxis, angioedema or urticaria.

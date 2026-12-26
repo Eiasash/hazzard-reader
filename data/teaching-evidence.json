@@ -181471,12 +181471,6 @@
       "firstSix": "RecommendationWe recommend abandoning use of the",
       "sha256": "821c9e7d574f5ea965f54e4efea7cc765a175c9f34604c29750610c3c6e55673"
     },
-    "study/articles/sentence/07fc5ff5c03d48bc0031@07fc5ff5c03d48bc0031c9490d6232c69ff3029ec4740ce8895f1afc335299be": {
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Cognitively normal persons with positive AD",
-      "sha256": "ed840ba03ff0759983b6ba5e8e8ef4307ac1f4b5b812ddf82eb97f3eb75773b0"
-    },
     "question/mcq-658204486ccbe771d799fa34/option/1@ad8860ccdb4c1b53f65cf77fc62bd81e4b31e35d95d098707ba79749e4283dca": {
       "source": "Harrison 22e",
       "locator": "p. 1983",
@@ -181662,12 +181656,6 @@
       "locator": "PDF p. 4",
       "firstSix": "מטופלים עם פגיעה כלייתית פגיעה כלייתית",
       "sha256": "0a4282c2199a738abf8eb03aecea282b965d63c1a096f41d41d345742833109f"
-    },
-    "study/articles/sentence/c97c5f8f820b87420706@c97c5f8f820b87420706d0b1f501e3592399e535a4c208527316cbf5c733409c": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 58",
-      "firstSix": "In patients with chronic severe secondary",
-      "sha256": "d2cb5f8fb6d049b1bfb53900bcdf79dbae020b7f84d7949359b7f29c538d5da4"
     },
     "question/mcq-c6b00b5d138b700320dd560b/opening@4149eaf8032bd736c010c01edb370c50116e1c766465cf3dec5f3e148f65f9d8": {
       "source": "Harrison 22e",
@@ -184753,12 +184741,6 @@
       "locator": "p. 686",
       "firstSix": "This stage of tissue injury is",
       "sha256": "602830f9ce773670a0caca452e9fa65df94f4d47790512b1590c051f776e471a"
-    },
-    "study/articles/sentence/2bf7207082ff0bf43178@2bf7207082ff0bf431781bf5ad427e00c2c916648a5835abe59d70eefa5ec8e1": {
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Persons affected with Down syndrome",
-      "sha256": "f486181aba1e7c3c963cb5969e29447e595e9df0964affbcddb8f7a3bba781e5"
     },
     "question/mcq-00447e6d3dddf948ba023322/trap@482bb34909e2d78de063bf5cdabe0aec0f6c83b0374a99334399a53d71deec95": {
       "source": "guidelines/ADA-2027-S5-health-behaviors-wellbeing.pdf",
@@ -404624,12 +404606,6 @@
       "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
       "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
     },
-    "study/articles/sentence/68c9167a07f59bdf992b@68c9167a07f59bdf992b3c8f491512bc44de1da145d7ed04d43bbca379c7a645": {
-      "source": "required-reading/articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "The criteria are intended to be",
-      "sha256": "360a9a57e708fb168d22ea5920a79cf0eb62a75dc75c977eaf89a3a32daadb7d"
-    },
     "question/mcq-061a9c2d5ed0ac98d4dcc4e2/option/0@15763ded662f81c7947c38da37839fcd3687d46bb8f9628e40da806a660517cc": {
       "source": "Hazzard 8e",
       "locator": "p. 1332",
@@ -461970,12 +461946,6 @@
       "firstSix": "Stage 1 Asymptomatic biomarker evidence only",
       "sha256": "22ba5d65369a0c5d3775c4f9c47eb70d66c3ad2f7fca7008c180385732eec1af"
     },
-    "study/articles/row/6c29dcb858f4245febe4@6c29dcb858f4245febe49529c550579abe45f6e7f149d9023042c3ec3cee4111": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "PTA4 in the Better Hearing Ear",
-      "sha256": "a9928389a090fc9477851010ce4dbbeabc690aa1089070d7afa12a3f8c850027"
-    },
     "study/articles/sentence/ef6049abbde9a72d6316@ef6049abbde9a72d63163e0c881023676c15ee3ad14069ff6f76c91f8f0e5671": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
       "locator": "PDF p. 2",
@@ -462055,12 +462025,6 @@
           "sha256": "60d09252ccf1cc9c793e1cac506450ad47a9590b4400e98346975df8692955b6"
         }
       ]
-    },
-    "study/articles/row/dd81b737e964e7ba5496@dd81b737e964e7ba54960a09c17e27a77b84f03cdacdeeacc15b4a4ead9a3601": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "PTA4 in the Better Hearing Ear",
-      "sha256": "a9928389a090fc9477851010ce4dbbeabc690aa1089070d7afa12a3f8c850027"
     },
     "study/articles/row/785f7e4f384ebc922a7e@785f7e4f384ebc922a7e9ed5ae872d142b50190a3c5fe957a79b54d189608602": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -462634,20 +462598,6 @@
       "firstSix": "This scenario is fitting for the",
       "sha256": "95f5d58dc4aa422a6519663e7754baca5b33fd4ed7eec31df9ee420ae0d894e9"
     },
-    "study/articles/sentence/02d5a2ac04c97afdb867@02d5a2ac04c97afdb867f9007de675dd3fe7491c2139fcf42dad4b1e375d0302": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Moderate Strong Non-selective peripheral alpha-1 blockers",
-      "sha256": "44d9116e1ebc0a3f579e257b9daa0e1b1d9e7cfde59cfdb24c273ef997d5928e",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 5",
-          "firstSix": "Avoid in older women unless conditions",
-          "sha256": "6015b58952ad2d6eec971ebd019bd6855d55d0556f82f53399d85d5563d867e6"
-        }
-      ]
-    },
     "study/articles/sentence/dcf6a4c8e5e3e8c314ce@dcf6a4c8e5e3e8c314cef961eb92affa9b6b28e7d9d8f7049521c0b351d18313": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 3",
@@ -462735,34 +462685,6 @@
       "locator": "PDF p. 31",
       "firstSix": "TAVI is not recommended in patients",
       "sha256": "3b1731fc1d2e069d1ff253df0d286efb72149052b6e76c3e6d0c201108eda4c5"
-    },
-    "study/articles/sentence/37664eff6a148d874b65@37664eff6a148d874b65684bbf4aac54c8b0ac206e48c2f30c6509a4aebbd842": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "In patients with isolated severe AR",
-      "sha256": "157c72372cb8a365dcb15916d232586627721fc5eabf4f7ac9f873b0d5c70fec",
-      "also": [
-        {
-          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-          "locator": "PDF p. 36",
-          "firstSix": "In asymptomatic patients with severe AR",
-          "sha256": "e33991dd5e3ebf361df7d6505edec376e27656d372d136903dfa11f108e591e7"
-        }
-      ]
-    },
-    "study/articles/sentence/cd9f82f65614493dd0bd@cd9f82f65614493dd0bd65a22068f09bdeb4e5ebe6cfb832ffb4182cdc887ccf": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 66",
-      "firstSix": "In patients with a bioprosthetic surgical",
-      "sha256": "57d6abcb85372fe42fbae37a12372d3deaedbef27fed66add99abeaea7a4943f",
-      "also": [
-        {
-          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-          "locator": "PDF p. 66",
-          "firstSix": "In patients with a bioprosthetic TAVI",
-          "sha256": "5b4e91b4d58fa65f75a511b6f1d88300644e337342db03ef08b5e04926c19282"
-        }
-      ]
     },
     "study/articles/sentence/ab4098400ec423c677bf@ab4098400ec423c677bf0c25253e6b430180b0e49b174f84d718d17ab1029697": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
@@ -463274,20 +463196,6 @@
         }
       ]
     },
-    "study/articles/sentence/f52dbdfcd962619952c0@f52dbdfcd962619952c0501fc02ffb2e81503cdf2148f7834cb0a4c8fc31966b": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Moderate Strong Central alpha-agonists for the",
-      "sha256": "aa2648cbb31bebc6342927c2744315ff6261d63719839f012e8dfdbb8535e6b8",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "Avoid clonidine as first-line treatment for",
-          "sha256": "e1b909c82d99ff6d34c7670bc8faee4d721440e4c55002a5fc6c55841303fe36"
-        }
-      ]
-    },
     "study/articles/sentence/84e43fb6c8538a15b757@84e43fb6c8538a15b757bcd8573f6c881c7e8d317120ed89cbba154d221936ce": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
@@ -463428,26 +463336,6 @@
         }
       ]
     },
-    "study/articles/sentence/e9a00b172b48c04b9a6f@e9a00b172b48c04b9a6f200880647a6777a38da866db57bf1a2b866e4e160d22": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Drug s b Rationale Recommendation Quality",
-      "sha256": "8b5f096008aa64166773e7942a343f8122a1e0e00dbf681683c56dc8bbe9a085",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 4",
-          "firstSix": "Use caution in selecting dabigatran over",
-          "sha256": "272361fa1f3b4c35eff302a8aca31fb9ce08c80c889398de8e1a437aab56fe23"
-        },
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 6",
-          "firstSix": "Avoid when CrCl 30 mL/min dose",
-          "sha256": "2fce7c7b949ceab84ad4ccf73a198c614a02a8ed16d647c0e113836a8c497414"
-        }
-      ]
-    },
     "study/articles/sentence/ea8d70085469dcc806bf@ea8d70085469dcc806bf100edb34198e0e19122319526e3a3ac4fba8c7891905": {
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
       "locator": "PDF p. 2",
@@ -463576,20 +463464,6 @@
       "firstSix": "PTA4 in the Better Hearing Ear",
       "sha256": "a9928389a090fc9477851010ce4dbbeabc690aa1089070d7afa12a3f8c850027"
     },
-    "study/articles/sentence/19ff1ffbad2a34367c4c@19ff1ffbad2a34367c4c685d0e44833fb9df6917f03ffd0342f5e8a1df729cc7": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid High Strong Antiparkinsonian agents with",
-      "sha256": "36d072e58728466b73f18a4ccacfccab3ae373a69820bcb4609488312abe489d",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "Avoid Moderate Strong Antipsychotics first typical",
-          "sha256": "e6c6bacecb235815605ce25ed7bfbe325b11a8fe66a8d11281dc439749f06b7f"
-        }
-      ]
-    },
     "study/articles/sentence/b5b03ea321a46080af1a@b5b03ea321a46080af1ad37687d5ad0281f2b147ab8c35438c79987508db933b": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
       "locator": "PDF p. 10",
@@ -463649,20 +463523,6 @@
       "locator": "section: Agitation in the Home with Family Caregivers",
       "firstSix": "Interventions that included multiple components were",
       "sha256": "737841aba8269a5f3fd23848bec3288ecc070b227d48c57479618da33cf10eda"
-    },
-    "study/articles/sentence/aebb58ec80b4a04ebf4f@aebb58ec80b4a04ebf4f7e75cc75472ca62409157e0fdf17164adcaa76e8393f": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Midlife physical activity has not been",
-      "sha256": "d4770db8d15ad92be94839d67b74de97b80b835b016edd932c23f808d434baf5",
-      "also": [
-        {
-          "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
-          "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8"
-        }
-      ]
     },
     "study/articles/sentence/94f4e9aedf45b1b0a33c@94f4e9aedf45b1b0a33c6c602c7bb18f2eac16918c0e458dc0c5e71556ca8072": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -463744,26 +463604,6 @@
       "firstSix": "It isnowestablishedthatresponsetoCIsiscomplexandaffectedbymany factors including but not",
       "sha256": "a94f6eb4dfda8a29a8879daa7a729a055f538ac37cc2e95a2ef177f7034f81b3"
     },
-    "study/articles/sentence/cff0f8ed56fae2c02727@cff0f8ed56fae2c02727a4e72319c7e2c8ca6bd5bc76f06bbedac4655510b624": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 64",
-      "firstSix": "Endocarditis Antibiotic prophylaxis is recommended in",
-      "sha256": "9a2261c33e76c3af3be317774976fcbdfae7bf7e5dfc38c2ebf7ab0f8d79dd51",
-      "also": [
-        {
-          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-          "locator": "PDF p. 11",
-          "firstSix": "Antibiotic prophylaxis is reasonable before dental",
-          "sha256": "6f79dbee1d4abf1e2956900aacfcc47af880767008112053fe58008971001f3c"
-        },
-        {
-          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-          "locator": "PDF p. 11",
-          "firstSix": "Prosthetic cardiac valves including transcatheter-implanted prostheses",
-          "sha256": "752926316c60b6d2f8c03a7c3562482b6bf12e43f4d0ed08d3cca3ad57a338a9"
-        }
-      ]
-    },
     "study/articles/sentence/7adbcfa8f633f367982e@7adbcfa8f633f367982e728d5a6f99f76d9e6010d4cce9d7d68fd79566ba7097": {
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
       "locator": "PDF p. 2",
@@ -463801,26 +463641,6 @@
           "locator": "PDF p. 17",
           "firstSix": "Call as soon as possible when",
           "sha256": "5b7ad16e1e0eaaded91be940be80ac8392fe6b18e1bad27b934a85ec25df5456"
-        }
-      ]
-    },
-    "study/articles/row/4f866e0b23317fd81ebd@579323956a1cd4a236d1b641f5323e5b9d6a097d6d25bbadc113d3e4f6cad024": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Also can increase blood pressure and",
-      "sha256": "73b63d503736817b343c999550e23bc0c8d00dee8c2f1ae1edcb56e4aa3ae3b7"
-    },
-    "study/articles/row/f0dfee81b673d664e780@f0dfee81b673d664e780a8bafbd2e67d42841e21a4b7238529423e85ba1aa167": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Don't recommend screening for breast colorectal",
-      "sha256": "05e2f1b3a689defedfc0e65c54bf7af20d65cb49a67607b9e5ab92a8c8d2863f",
-      "also": [
-        {
-          "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "For patients with a life expectancy",
-          "sha256": "c34736e13a72ac6d92a18e178013ec4bd288aae04977d8154e6029fbb76be88f"
         }
       ]
     },
@@ -463917,20 +463737,6 @@
           "locator": "section: indications_and_usage",
           "firstSix": "1 INDICATIONS AND USAGE EXELON PATCH",
           "sha256": "1ceb38f3d84731dc1dd7f55ca6001017df8429c6aaa2e17a9ca539aa177fdf3b"
-        }
-      ]
-    },
-    "study/articles/sentence/a504461e6d3caa9c2418@a504461e6d3caa9c24182c022f405322ca289b87234476f03ea42820444acf52": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Clinicians patients and their caregivers should",
-      "sha256": "2d08e51ef8c47dc66787921409a97be2e0675c59c72d8cd5a5f014a4dde896de",
-      "also": [
-        {
-          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "Don't prescribe cholinesterase inhibitors for dementia",
-          "sha256": "b151163483090fab510a9efc78bd4f7f633c3104701c164d02e24e0a54fbf07b"
         }
       ]
     },
@@ -464056,20 +463862,6 @@
         }
       ]
     },
-    "study/articles/sentence/7dffa270dbce5cb3a73e@7dffa270dbce5cb3a73ed2217427389f51ee2df0e40d274fcf6c64edd2a59f58": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "n engl j med 390 16",
-      "sha256": "f6088452242c98cd6dfcf33fd30437d53f29386d7879d9ae2510b8276b5df68d",
-      "also": [
-        {
-          "source": "guidelines/PubMed-42804222-CHOICE-2026-and-37478886-ACHIEVE-2023-hearing-intervention-trials-abstracts.txt",
-          "locator": "section: FINDINGS",
-          "firstSix": "From Nov 9 2017 to Oct",
-          "sha256": "cea388d4469f017c8e44a218000623c4b53aee3032c5b4220a0a8339cf2f4dd3"
-        }
-      ]
-    },
     "study/articles/sentence/bff2c2c72b795c37707e@bff2c2c72b795c37707e4a7736aa0917af9485bd45cf712a6df8d3b9e16651ab": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
       "locator": "PDF p. 4",
@@ -464150,12 +463942,6 @@
         }
       ]
     },
-    "study/articles/sentence/c7b64b6e47a02b758246@c7b64b6e47a02b758246c8b9a28f79859e7732952e93c6076312c30164daded3": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Systematic reviews of interventions such as",
-      "sha256": "86934412f5fa488b43d8dec42cb93492c1664bce0acd195c85d04aed0ff47e92"
-    },
     "study/articles/sentence/bb4a4228b533f7869a6b@bb4a4228b533f7869a6bdfa609d73a122880a5a2cb69b056ba915fdfe7205a79": {
       "source": "guidelines/ADA-2027-S9-pharmacologic-treatment.pdf",
       "locator": "PDF p. 14",
@@ -464175,12 +463961,6 @@
           "sha256": "b32f3a9733b01845331ad1734dfbad9818485c91bedb9ff1d612c3afcb4f3307"
         }
       ]
-    },
-    "study/articles/sentence/95aa51ea25eb681f16bb@95aa51ea25eb681f16bbbaff9116bd01d3414ba0df2c2349414fe3a179d9345b": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Following the approach outlined by Davies",
-      "sha256": "0c0b38f3a3c7bad9dfc260eb69bcb6ad2df9925de288f84ff8bcc4e4b9494238"
     },
     "study/articles/row/c3dd8c4179431d8db8ca@91f63cffe4d712c05c6c5e5dbfddbcc40f335be7573efaed17f4988f505f1921": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -464285,26 +464065,6 @@
           "locator": "PDF p. 23",
           "firstSix": "RR for dementia 95 CI Risk",
           "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-        }
-      ]
-    },
-    "study/articles/sentence/07548863b44f5f856997@07548863b44f5f856997118a97016504f7749246a5794d4fa08e14046708c690": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 3",
-      "firstSix": "H2-receptor antagonists Low All others Moderate",
-      "sha256": "919022130ea3f848baf8130835230aacff6e4697b5bed29a4473a06baf9fa3ae"
-    },
-    "study/articles/sentence/cfab85ec45a711aa8cad@cfab85ec45a711aa8cad070ac7e21309963ab4cbaf11e94b38d7c90982d8fc77": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid Moderate Strong Genitourinary Desmopressin High",
-      "sha256": "4b828c485dd37ed9e3427fe833c7757feb7fd0dbd7a57b9a97d6758a3156f0ae",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "Avoid for treatment of nocturia or",
-          "sha256": "91f57c5dc5d78737b9505cacb2064e4ea946fbdbe6b3ef20f8857a3039c89bd0"
         }
       ]
     },
@@ -464510,23 +464270,11 @@
       "firstSix": "The IPA Agitation Workgroup organized interventions",
       "sha256": "b8649e24d0c3cddce1063b261a9340109ad4468799b205c758614e1b2dcc765e"
     },
-    "study/articles/sentence/821bdc889e0983a21b3e@821bdc889e0983a21b3e535f2780258d3b6aeeb8c21b44fc3e25a17787f30aba": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "2023 American Geriatrics Society Beers Criteria",
-      "sha256": "ecca3bad663f76a4448c793ce4f24b4be1deabf115aa4f2f228a8d071d8eb31e"
-    },
     "study/articles/sentence/df4ce39fc3a2315373d3@df4ce39fc3a2315373d3291e8212f2137d81092bf9725cf45fde545de88c6668": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 3",
       "firstSix": "2023 American Geriatrics Society Beers Criteria",
       "sha256": "469c8a05e8c456d2858f777b5d0f7845bd7d6f12bc8738f5b87a6d1c88bf51e7"
-    },
-    "study/articles/sentence/1ef71a6cf35a9e055a2d@1ef71a6cf35a9e055a2db1f6821a6ad247a8f541981e9d84ba2d7709f018a793": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "2023 American Geriatrics Society Beers Criteria",
-      "sha256": "b42521cf760d1344b215f5b1199e04c33a7dc1fa4cbe716fa7007d23544e6aec"
     },
     "study/articles/sentence/81a0ec8d87d4f13391c1@81a0ec8d87d4f13391c1e9552e058143a103ec6732a5662156bfe5eb81005766": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
@@ -464591,26 +464339,6 @@
           "locator": "section: THE CLINICAL PROBLEM",
           "firstSix": "The clinical course of advanced dementia",
           "sha256": "068e7b7dea983148f7d39f0f4f80b5492413019a1297fde5b90786b7aa93d6bc"
-        }
-      ]
-    },
-    "study/articles/row/fedb1cb7bea85ece4572@fedb1cb7bea85ece4572ae93e019811a33887f903cfe923ab475f35a56d16cc1": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "6 Table 1 ARIA MRI Classification",
-      "sha256": "294c29488bb2fafeff703ab370ff2f2950b82d50314e2b9bc5b70f2c0b229cfe",
-      "also": [
-        {
-          "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "Recommendations for Dosing Interruptions or Treatment",
-          "sha256": "c7a9131b4aa83d820d9ae78722ce3e430906228e0bec7111580d75608cdebe7a"
-        },
-        {
-          "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "Obtain additional MRIs after 1 to",
-          "sha256": "b160b549c0ed9b9050e182c2787d88c413fa3a91352f637f8e0d69fa02f2a4a8"
         }
       ]
     },
@@ -464794,20 +464522,6 @@
       "firstSix": "Clinicians might prioritize medications for discontinuation",
       "sha256": "df4cdeace4c1d56c3721148f243bca440debf828f6198cecd740c149c4de438c"
     },
-    "study/articles/sentence/661cf1281284c1f52fc3@661cf1281284c1f52fc30f94e237505f67b7aceea6aac90eff2404b10acb4636": {
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
-      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
-      "firstSix": "If the daughter after judicious counseling",
-      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b",
-      "also": [
-        {
-          "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
-          "locator": "section: APPROACH TO DECISION MAKING",
-          "firstSix": "After the provider has explained the",
-          "sha256": "b29a69e78a88c0c34743acee29323e1b7f4a3db3e0d3efdf5b770211bb62ae0d"
-        }
-      ]
-    },
     "study/articles/sentence/5e036c397a4190575dd6@5e036c397a4190575dd6039ca5532e4c06ada1441d4c61f9fd44418ad23c6ed1": {
       "source": "guidelines/AGS-2025-Alternatives-to-Beers-Criteria-medications-author-manuscript.pdf",
       "locator": "PDF p. 20",
@@ -464896,26 +464610,6 @@
         }
       ]
     },
-    "study/articles/sentence/29cec330026144cc03f9@29cec330026144cc03f937a962555e678234b901af0c1d67d5aa3ad70d579227": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 38",
-          "firstSix": "הפסקת תרופות שפוגעות בתיאבון ב",
-          "sha256": "c0007a8e982d2b0e7fc55ac61685589db3274c05f6d188fdbc1d6160afcab7a7"
-        },
-        {
-          "source": "subspecialty/2020_key.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "92א",
-          "sha256": "462b1d97e973d95b0d3e125564e966cb83465bd84812a5cbba62d0b9a4f3c4b4"
-        }
-      ]
-    },
     "study/articles/sentence/20003789fc6313b3486f@20003789fc6313b3486faf28cd07cda7d118f816ce82b23401974a288dc58f1e": {
       "source": "subspecialty/2022_paper.pdf",
       "locator": "PDF p. 19",
@@ -464936,46 +464630,6 @@
         }
       ]
     },
-    "study/articles/sentence/9b92ea099ccff9fceaf2@9b92ea099ccff9fceaf2c8c8ba31a6165c6fb9ef469839850e99a07b4090dfe5": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Recent evidence suggests that minimizing the",
-      "sha256": "f0a9477dfb9e1f3d611fbd19eba821580786f2bceffa7b525bdb567f347cf214",
-      "also": [
-        {
-          "source": "subspecialty/2022_paper.pdf",
-          "locator": "PDF p. 30",
-          "firstSix": "ניתוח תוך פחות מ 24 שעות",
-          "sha256": "5ee2b3e3d57dc8a69168b9ce6a56e62fc625366d93fcdef233e701ac1bc0943d"
-        },
-        {
-          "source": "subspecialty/2022_key.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "82א",
-          "sha256": "256ec4d75ddc3f158aab390e5ee0802aa6d843cc4f38973386bf404e260cd08b"
-        }
-      ]
-    },
-    "study/articles/sentence/cbbd46f3befff62081b3@cbbd46f3befff62081b3008787d3f1f35e586a27bb8151cef983ba835ba18a09": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "A meta-analysis showed a higher risk",
-      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0",
-      "also": [
-        {
-          "source": "subspecialty/2021_paper.pdf",
-          "locator": "PDF p. 24",
-          "firstSix": "תפקוד המפרק אחרי החלפת מפרק מלא",
-          "sha256": "fdb5457eee73b88a7c1947d29248e0cbef181598109418011a3402b54e97ccb0"
-        },
-        {
-          "source": "subspecialty/2021_key.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "58ב",
-          "sha256": "14f75c67765f602777cfd7ce7d2ab1a6f09f25240554de000f3a83fec816eec3"
-        }
-      ]
-    },
     "study/articles/sentence/427014b612d696424c3a@427014b612d696424c3af5c599508033fbfc04db573a454a017c8b2bd9c49fb2": {
       "source": "subspecialty/2023_paper.pdf",
       "locator": "PDF p. 18",
@@ -464993,26 +464647,6 @@
           "locator": "PDF p. 9",
           "firstSix": "The second included 15 trials and",
           "sha256": "421cfeb4f1f7423425b218b37a61cfcb4a5fa4a6893c983543a46da44631b242"
-        }
-      ]
-    },
-    "study/articles/sentence/cd2f5746443a06e7470f@cd2f5746443a06e7470f33c236855f3fce625f42c98537211081590ccaa22f9a": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Tube feeding is associated with agitation",
-      "sha256": "0acf578a45e90cb0f48739c44349e7dde9f13dc222e863bf80c3b41f234071b0",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 16",
-          "firstSix": "הזנת צינור מצריכה לעת ים שימוש",
-          "sha256": "597d49e217b941015367faf98d508b92ef2f2156155615d22a2853b8c05363ed"
-        },
-        {
-          "source": "subspecialty/2020_key.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "42ב",
-          "sha256": "1d8a873127f1ed4dd892a1b429be084c9231c67333341e2218b3b4ec87bdbd18"
         }
       ]
     },
@@ -465053,26 +464687,6 @@
           "locator": "PDF p. 7",
           "firstSix": "Organ System Therapeutic Category Drug s",
           "sha256": "4fc2daaec6d6293126b19ec4ae48f9e92aa8965b6a38a2b92a5daa1ae1cd30d1"
-        }
-      ]
-    },
-    "study/articles/sentence/bdfa9b91037ca863c840@bdfa9b91037ca863c840b088049edfed4edfff0ac5eb6d9469062c42a7924917": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "מרותק לכ י סא גלגלים ירידה",
-      "sha256": "36fc0b1d565ba7c7907b61efb69ca8528bf5f95197fe569e367ef169b3710f6d",
-      "also": [
-        {
-          "source": "subspecialty/2024b_paper.pdf",
-          "locator": "PDF p. 14",
-          "firstSix": "היפואלבומינמיה2.2 גרם לדציליטר 58",
-          "sha256": "3a0bb445ae7d9204ea64b766eb1ce9bc7100cf42b90d3fff0f0dcc9b77307a42"
-        },
-        {
-          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
-          "locator": "section: References",
-          "firstSix": "The patient must have had at",
-          "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
         }
       ]
     },
@@ -465253,26 +464867,6 @@
           "locator": "PDF p. 8",
           "firstSix": "תרופות ממשפחת ה Sulfonylureas רק בחולים",
           "sha256": "208c16ec25e09cf223da3d2426d397a619bf32d4ad5b213ce5393141ce77f028"
-        }
-      ]
-    },
-    "study/articles/sentence/170b40cf955aa075f90d@170b40cf955aa075f90d66e52bb3ba858cf5228905a15a642645b79b20afc2ba": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: BIOMARKER CATEGORIZATION",
-      "firstSix": "We recommend as a minimum requirement",
-      "sha256": "93fc8da833e36b9229db82e5ad0b2384bfd23f31fd03dbc1d39faf5aea57067e",
-      "also": [
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 9",
-          "firstSix": "טיפול ב Interferon-Gamma 23 איזה דפוס",
-          "sha256": "a69c29b09037c902bd9d3c0febbc73e719c6ee5abe46f75436b8f3f2414e345a"
-        },
-        {
-          "source": "subspecialty/2026_key-after-appeal.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "23ב",
-          "sha256": "adb9a190584dd1efb8113d0cfb5caa1be3d45fdc324f52dbd4a419ada99e2c00"
         }
       ]
     },
@@ -465498,12 +465092,6 @@
       "firstSix": "Moderate Strong Enoxaparin 30 Increased risk",
       "sha256": "e8c2d530796d60f48e367326f00a3f1e1fcead05854c8ae3a13c065f1f5224d5"
     },
-    "study/articles/sentence/4844f2a911677b10888b@4844f2a911677b10888b2630132d488ea7249554a33c93ab6ebab0dbe76f681d": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "Some may fail to eat food",
-      "sha256": "1c419cc924907dd3ab8aefdb772e378b07c0560a9bfdc30b954462e6e60d9377"
-    },
     "study/articles/sentence/b01d2cbd1f67cadda956@b01d2cbd1f67cadda956295d18efcc55d16b94aa351a582c531f6ff44b11bcb6": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 5",
@@ -465558,26 +465146,6 @@
         }
       ]
     },
-    "study/articles/sentence/56c6283b7f2a974be1db@56c6283b7f2a974be1db85194f9c0036b2abe4ecdd338e5ba537f530fbe8b5fb": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "High Strong Rivaroxaban for long-term treatment",
-      "sha256": "fe6d0c41ac3f251f432caecaf213421ce7cc429791ca85dda7534d8b5a51d375",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "c Avoid for long-term treatment of",
-          "sha256": "69badc573eb8f2f9623656b00dfccf553a5574c1974da1308a64ad7d162eb567"
-        },
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "DOACs are thus the preferred choice",
-          "sha256": "2c70b56d1e40860102bc3a2f03ab8ce42704c4c8c7da77138ab09ca360893285"
-        }
-      ]
-    },
     "study/articles/sentence/548a870e8495eb443a1d@548a870e8495eb443a1d563833b6147517e9156e67c7561945daa9cb0222d6e0": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 3",
@@ -465603,12 +465171,6 @@
       "locator": "PDF p. 43",
       "firstSix": "GDMT is the only option for",
       "sha256": "17a7acbb7b5b68b4c6b1a2c9af7ebf4f7af340673c48498221165e1c4e313487"
-    },
-    "study/articles/sentence/9ac408f4478c34699b5c@9ac408f4478c34699b5c2fd0d7c5255b15b8530547f35d40578d7e4405346165": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "The criteria are intended to be",
-      "sha256": "cfc88bf493f09f7fce2f0987aaea62bf62cba2ca1c360884290f80a9f365633f"
     },
     "study/articles/sentence/58841ff42b7cd0b780d1@58841ff42b7cd0b780d1fcdb60edc968e3a89f6141ca811c6fd697e9faf14034": {
       "source": "guidelines/PubMed-42804222-CHOICE-2026-and-37478886-ACHIEVE-2023-hearing-intervention-trials-abstracts.txt",
@@ -465661,12 +465223,6 @@
           "sha256": "73c4987f49e049754a6e1bf554f5279d3f2ed55d2674925ce48881fbf97b1a41"
         }
       ]
-    },
-    "study/articles/sentence/052cc80aeef0e6fddd12@052cc80aeef0e6fddd12f086f1646675257a29a1d23718e46f1da6ee4270474a": {
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "changes reached consensus unlike gait disturbance",
-      "sha256": "c9bb0bb22115ff0c460871424f919b9ae8b768f09785bdf33d765f94c546086b"
     },
     "study/articles/sentence/79a820b6749fb617ba0e@79a820b6749fb617ba0e3af5cce1707775609de8664aa40c32d6d896daeba381": {
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
@@ -465846,12 +465402,6 @@
       "firstSix": "Table 13.2 Framework for considering treatment",
       "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
     },
-    "study/articles/row/6e2d0b4e5e3d514a1195@6e2d0b4e5e3d514a11950c5c4ed7807bbcabc37e79c4f9c029742747bee0f4ec": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
-    },
     "study/articles/sentence/1b2f7159255b2ee099e3@1b2f7159255b2ee099e3910d275ce8e1821b94fdb7899620d2f4aa315eeedb37": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
       "locator": "PDF p. 5",
@@ -465863,26 +465413,6 @@
           "locator": "PDF p. 4",
           "firstSix": "Among persons with hearing impairment in",
           "sha256": "3f2750641b37be9508c01749f4ca2f75d07636e8f78e3080f81c932675cf389f"
-        }
-      ]
-    },
-    "study/articles/row/24e1b767b5402372a774@24e1b767b5402372a77408655ef4fa57061294e28b01873b81ee69ddc03557ff": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "A meta-analysis of mostly observational studies",
-      "sha256": "0b6c46407c7388aeabdec201e1744f90f6e6770b15e942e075ea8460999135ab",
-      "also": [
-        {
-          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-          "locator": "PDF p. 10",
-          "firstSix": "The ACHIEVE study the first RCT",
-          "sha256": "f747d7196b958a57254290822686e1d542e0458784d910ab746cadc434b5665b"
-        },
-        {
-          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-          "locator": "PDF p. 10",
-          "firstSix": "Importantly a prespecified sensitivity analysis identified",
-          "sha256": "4bb717d5993942f309eb24e3782502d95748f889193c2c66b85edf5198f7d123"
         }
       ]
     },
@@ -465929,26 +465459,6 @@
           "locator": "PDF p. 8",
           "firstSix": "Patients with ICH gained more FIM",
           "sha256": "c6af70617015ffcad5c4353e1833c2dffc8d4f9d60f7e37c2b9344578c939c62"
-        }
-      ]
-    },
-    "study/articles/sentence/099e20a6dbd679e8468f@099e20a6dbd679e8468f14b04c214070792a94c6212daa8ce1be7fb57ad35f1a": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid except in FDA-approved indications such",
-      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 3",
-          "firstSix": "Avoid Moderate Strong History of falls",
-          "sha256": "42a06051fc1d12d11b45200ca539ce1d9c3e8324319b74d8ffcd0be8cf067d85"
-        },
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 4",
-          "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-          "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
         }
       ]
     },
@@ -466059,12 +465569,6 @@
       "locator": "PDF p. 3",
       "firstSix": "3 The EPOS study demonstrated that",
       "sha256": "f97b58f5ca0f04bce1c272bc342f493617d2b0baae1aca70bc5c94c3133cada0"
-    },
-    "study/articles/sentence/f0145f3058de581d8015@f0145f3058de581d8015229b56b2630e35d721bd92091b738efa90943f983768": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "There is a considerableevidencebasesupportingnonpharmacologicalinterventionstoaddressBPSDinpersonslivingwithdementiaandassociated caregiverdistress.96-98Caregiver-focusedinterventionshavethemost consistentevidencebase",
-      "sha256": "79b6bd6a5cc53b32eb53106c352b316700e698ebf32a1e68bb448644dc193d64"
     },
     "study/articles/sentence/4d0c54c2fce1cb7a0bc8@4d0c54c2fce1cb7a0bc851e8f7dd967773c27274f1557c5c2e7f676d88abd2a7": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
@@ -466452,26 +465956,6 @@
       "firstSix": "Moderate Strong Indomethacin Ketorolac oral and",
       "sha256": "72659e22f543ca98fcf5aed1ae73d4bcdde8f7a96244658a72a36da8d44a171b"
     },
-    "study/articles/row/e7df18ce1aa4a9222b32@e7df18ce1aa4a9222b32315e254bc1b486a43bd10680fd1a3e420058de5a74ed": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "If physical restraints are used they",
-      "sha256": "cee6ab62aeaf612cbc0aa8fb86d887fae58b7c887b0547dfb882d6d5a22b2e02",
-      "also": [
-        {
-          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "Physical restraints can lead to serious",
-          "sha256": "2423546574b895f8bb6d5f85fae851703e66c68391f6f55c2bba835573b511b5"
-        },
-        {
-          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "Effective alternatives include strategies to prevent",
-          "sha256": "bdda951058f133386cc2bb7b946cc94b085c190a28e4cfd6361d517164af5653"
-        }
-      ]
-    },
     "study/articles/row/cb94b04b4dc245a2c7b5@cb94b04b4dc245a2c7b5612b952d899227ad8fc6c5c8e4a5902be2ba4b84634d": {
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
       "locator": "PDF p. 1",
@@ -466518,12 +466002,6 @@
       "firstSix": "A standardized definition and grading system",
       "sha256": "4b168b02ba9106175cb5fe9dc30fd4dfc160fa296cad4e9c4b24253cf38e94cc"
     },
-    "study/articles/sentence/a57da065e80aee7299ad@a57da065e80aee7299add3dbeec75981da6df0b33b92b1d3e5b3b884a0227acc": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "High Strong Warfarin for the treatment",
-      "sha256": "542310a729aaf71c98fa34d967bd9f0cfd92a4e949c22a423c09e312e8584263"
-    },
     "study/articles/sentence/ca545d5363580f28ec9f@ca545d5363580f28ec9f490e232efe2574611a0c88b9e3aabfb063492c44f732": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: DIAGNOSIS",
@@ -466542,39 +466020,11 @@
       "firstSix": "Indeed the lifetime risk of AD",
       "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc"
     },
-    "study/articles/sentence/b71e82d712b746eab124@b71e82d712b746eab12456c5fdb77270b194afb9333d9c5fc88f29429f5367b5": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Tube feeding is associated with agitation",
-      "sha256": "0acf578a45e90cb0f48739c44349e7dde9f13dc222e863bf80c3b41f234071b0",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 435",
-          "firstSix": "Tube feeding patients with advanced dementia",
-          "sha256": "d6e264c2de0605ceadac86556b3661bb1eb3b11e0cc522753ca490b5d3ece527"
-        }
-      ]
-    },
     "study/articles/sentence/94dc19b2a97258fc0cfd@94dc19b2a97258fc0cfddff5f1d709af6cf4f85eec652cc5ab9ef5a97d75a5c9": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
       "locator": "PDF p. 11",
       "firstSix": "Takes somewhat longer to administer than",
       "sha256": "7525ff4638baf3d38334f37a9b08ea0bc56e37ab126a235fab4ef1776633c2c3"
-    },
-    "study/articles/sentence/39382bf82166fde35124@39382bf82166fde35124072b91a8902ef2501318139b96607503f566f30f115f": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "In addition there was a significant",
-      "sha256": "5f378427533aaa27482a34a9055c9e1c0f2d585506a7f911b72f23de74cf5c6d",
-      "also": [
-        {
-          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-          "locator": "PDF p. 44",
-          "firstSix": "In addition there was a significant",
-          "sha256": "5f378427533aaa27482a34a9055c9e1c0f2d585506a7f911b72f23de74cf5c6d"
-        }
-      ]
     },
     "study/articles/sentence/ee57cdb79235950560b1@ee57cdb79235950560b138d2a534007b564e2e666c7004ade4b5f256745a3d0a": {
       "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
@@ -466587,40 +466037,6 @@
       "locator": "section: TABLE 2",
       "firstSix": "Avoid High Strong Amiodarone Effective for",
       "sha256": "a53395ae111719ff012cab087abdce553edbf8cc28219c55a61808f253074441"
-    },
-    "study/articles/sentence/5c4be317ddd096e77c23@5c4be317ddd096e77c23ae57ec51373a7483085541787f1899a0b4e47e9d63bc": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 57",
-      "firstSix": "In a large meta-analysis that included",
-      "sha256": "f46c74be08e53d2b9044ae2c8c1fe66c2bb5b516660ca0e9ba0902234142ae5d",
-      "also": [
-        {
-          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-          "locator": "PDF p. 57",
-          "firstSix": "In patients with an MHV developing",
-          "sha256": "a7eabeb6e554100dc13776d93ae86f81c1deb630db9e45c59efbdab5bf5bcb74"
-        },
-        {
-          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-          "locator": "PDF p. 59",
-          "firstSix": "For the management of antithrombotic drugs",
-          "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
-        }
-      ]
-    },
-    "study/articles/sentence/b8a6f7c3f00c7252c415@b8a6f7c3f00c7252c415458eb637a0d1117fdb2f4c1c8d6561c122a7a378223e": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: BIOMARKER CATEGORIZATION",
-      "firstSix": "Phosphorylated mid region fragments phosphorylated tau",
-      "sha256": "786188fa6c16d6bf5f3a13790b1caa23ab05f9cca5eb9095107b2dee7cfc50ed",
-      "also": [
-        {
-          "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-          "locator": "section: BIOMARKER CATEGORIZATION",
-          "firstSix": "We then group core biomarkers into",
-          "sha256": "cafd1a6fa5422ba1458c374e081a337909dbb11fe0a873d2751951cee3a60837"
-        }
-      ]
     },
     "study/articles/sentence/ca954f0e40cbdd2fdbfb@ca954f0e40cbdd2fdbfb024f45d3f1f3b60d324a512742280fb02a14a069c489": {
       "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
@@ -466641,12 +466057,6 @@
           "sha256": "fbc20969dd74f1839df503fb2815aa3416e03634d0bd2bbfc10bea062d6a2d1f"
         }
       ]
-    },
-    "study/articles/sentence/93488cb591bac83d5e1f@93488cb591bac83d5e1fd8348e87b6ae1ae8d1085ee712011cbd9d48858966a9": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Although evidence of efficacy is lacking",
-      "sha256": "0bfcaecf2e5ae6297a0ad47ac438ffe79b26e78c4dfb36f009a8199a1676b2a2"
     },
     "study/articles/sentence/709d40c59a458e435452@709d40c59a458e4354525443b28170e36dc7ac6f6b1400db6d79b55270f3dc51": {
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
@@ -466751,12 +466161,6 @@
       "locator": "PDF p. 13",
       "firstSix": "The safety and efficacy of treatment",
       "sha256": "e1fa1b70d06ab3f1fb165818ab4a312400dee2680d2333ed8982a8861145c80f"
-    },
-    "study/articles/sentence/ccc523677e0afc294ce4@ccc523677e0afc294ce4baf848f553484f5659ab09f012376ec9124eb93986a6": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Posology The recommended dose of lecanemab",
-      "sha256": "61c12915cbb01195402d419c74f6ba6edb4cf7376f10073e91a5702502314e56"
     },
     "study/articles/sentence/7988d0df4ca48c2e0761@7988d0df4ca48c2e07618834e4ebc375523690033ea7bd9f620a10f199463e99": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
@@ -466970,20 +466374,6 @@
         }
       ]
     },
-    "study/articles/sentence/3a9bba92a6a1a0e4a029@3a9bba92a6a1a0e4a029c68c796b0644cd89b55affa0922bab44c91f6a5ec66f": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 59",
-      "firstSix": "Management of anticoagulation therapy before and",
-      "sha256": "aa84e121fe5298ededaf9c51d493c135f339790fa39b7817252c25fab1d5e29e",
-      "also": [
-        {
-          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-          "locator": "PDF p. 59",
-          "firstSix": "Randomized controlled trials and a meta-analysis",
-          "sha256": "2e690eb365797e2b7d119f9ea3f0733f1c6a12383463e36743f86da07d3d0c33"
-        }
-      ]
-    },
     "study/articles/sentence/1fc2d79a5ecfdde9b7b0@1fc2d79a5ecfdde9b7b0e99b908b569ac2af0aac774ad982c9d630962b7eab8b": {
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
       "locator": "PDF p. 2",
@@ -466995,12 +466385,6 @@
       "locator": "section: TABLE 2",
       "firstSix": "Avoid Low Strong Megestrol Minimal effect",
       "sha256": "39e685568b471ae6935a0660d14dba6a49d0a4e61995fbc2388cee69997829ca"
-    },
-    "study/articles/row/50e96b4027a6b51c3562@50e96b4027a6b51c35626c35da0273b35da7c6753c0b00693f309aa0a704e49e": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "US Food and Drug Administration FDA",
-      "sha256": "a28fc936eef590599b4775a6d419e1138556bf44dca6a985e44e60630ce4970c"
     },
     "study/articles/sentence/5d51d5c726f0ecb57b31@5d51d5c726f0ecb57b31c3b42dd2dc69a9a6c107a0922b7b8fe8402b56d3b89f": {
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
@@ -467033,20 +466417,6 @@
       "locator": "section: TABLE 2",
       "firstSix": "Avoid Moderate Strong Meperidine Oral analgesic",
       "sha256": "174f3d41934fb6060e0a151ef746945c58b675dbedf7d94d3f4fa93b7550adfa"
-    },
-    "study/articles/row/bc5baea3701aa6c6abe9@bc5baea3701aa6c6abe921a5f622e757cacf4319a33e578fd7a72b3ee9de9b89": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid unless for gastroparesis with a",
-      "sha256": "94bc14b9dd8684e89c71bdb9214723a5dbbba28ebbeb335ee73107f8ebe4a43a",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "C difficile bone loss and fractures",
-          "sha256": "36c20b1b857779fc333369a6b1cfded5363b6187a07d61fbe4499cdc74649150"
-        }
-      ]
     },
     "study/articles/sentence/fc2746ec7e1fc80a9ebd@fc2746ec7e1fc80a9ebde4c8488e4573a1df1a9c4a940c67f303c25b13ba9643": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -467153,26 +466523,6 @@
       "locator": "PDF p. 2",
       "firstSix": "Mirtazapine is likely to cause weight",
       "sha256": "c49e406949f1b35ce253ef5859de2cbfd28448db55b408c878fdcd16e27ff686"
-    },
-    "study/articles/row/3b9cd3bb268ea4eb856e@3b9cd3bb268ea4eb856e3ca94205d3bffdfaa10b897f94ebe0a85f4ebe5bb895": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 59",
-      "firstSix": "Table 10 International normalized ratio targets",
-      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39",
-      "also": [
-        {
-          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-          "locator": "PDF p. 72",
-          "firstSix": "An INR target of 3.0 range",
-          "sha256": "9192d42ae6e56420a68d74ade798a3e3675e9ac23f81d208df6258a0e5069f7f"
-        },
-        {
-          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-          "locator": "PDF p. 71",
-          "firstSix": "For patients with a mechanical AVR",
-          "sha256": "461ff3d3dde63935c59cb5750655a9e9e27136098ff9971c1e64808854fb50ae"
-        }
-      ]
     },
     "study/articles/sentence/14d784dc6d44152d2802@14d784dc6d44152d280288540bb911ec60777738f25f6a1b11b66852280b388d": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
@@ -467494,12 +466844,6 @@
         }
       ]
     },
-    "study/articles/row/4b763759c9220e1c5a77@62e7381f03076678bd6472393b9949fb478fe9aca1d6ceac3a2e07df8e379e46": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "Recommendation Table 4 Recommendations on indications",
-      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
-    },
     "study/articles/row/d7d6a732f28cafc8bb42@d7d6a732f28cafc8bb422944ed81f470c24f16ac74a8888d4fab8c1b3a96eddf": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
       "locator": "PDF p. 41",
@@ -467800,26 +467144,6 @@
       "firstSix": "Refers to cognitively normal individuals with",
       "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8"
     },
-    "study/articles/sentence/892aec7d4f1ac27da9c6@892aec7d4f1ac27da9c61b4eaf37763624b0989b772cc7f41f1cd41890b9f3a9": {
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "This is the first step in",
-      "sha256": "b16130c21635bea3de5d76c758cd4f55a16c52eab17d50a1d4686349dda26084",
-      "also": [
-        {
-          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "B The cognitive deficits in isolation",
-          "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
-        },
-        {
-          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "Consensus Evidence for Predominantly Vascular Etiology",
-          "sha256": "94d5958096799e24a2e3d84c41fe8eb8fefcad7b7342e23b92dd84989739530d"
-        }
-      ]
-    },
     "study/articles/sentence/dc063a3dc3d918abd475@dc063a3dc3d918abd475596c88a90324affb925803d370d50ac2cbf352f8e89b": {
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
       "locator": "PDF p. 4",
@@ -467862,12 +467186,6 @@
         }
       ]
     },
-    "study/articles/row/4f866e0b23317fd81ebd@c3082bc21755410eb3c3d3b3a46d47ef5e581d306cec7db48f7c56b7b0061f53": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid chronic use unless other alternatives",
-      "sha256": "1e81bcc5276f8cdd8804710f90bfcb62a8625e9dcab6ffaa5d8975e2904af2cb"
-    },
     "study/articles/sentence/3652d5afda5a706aec3e@3652d5afda5a706aec3ea24573d36d7a74635e8ada02227e69237ac6f0a6bfd0": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 5",
@@ -467894,12 +467212,6 @@
         }
       ]
     },
-    "study/articles/sentence/3b0ca3954472b90c3b69@3b0ca3954472b90c3b699b29b7730ca5c2798c12f95336aa718ee5b15baf195d": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "2023 American Geriatrics Society Beers Criteria",
-      "sha256": "6df11263cf9c155d06711c4d61caac418c787bded647cf1b14b930471f0e425a"
-    },
     "study/articles/sentence/ce43a37b502ea6c5451d@ce43a37b502ea6c5451df5d777ee52d025c5c32af6bbd23b27ca4211df0e7ef0": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
       "locator": "PDF p. 3",
@@ -467917,20 +467229,6 @@
           "locator": "PDF p. 23",
           "firstSix": "In asymptomatic patients with severe AS",
           "sha256": "89039f2ea5a23abb41473d35950e3aac74de1acd780be995576bdc3991a647e4"
-        }
-      ]
-    },
-    "study/articles/sentence/0c7e433ce72c2973fbe6@0c7e433ce72c2973fbe655c3bd26ace9eaf44cf12b5efb1cad7ce1cab623b4ce": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "2023 American Geriatrics Society Beers Criteria",
-      "sha256": "6df11263cf9c155d06711c4d61caac418c787bded647cf1b14b930471f0e425a",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 5",
-          "firstSix": "2023 American Geriatrics Society Beers Criteria",
-          "sha256": "ecca3bad663f76a4448c793ce4f24b4be1deabf115aa4f2f228a8d071d8eb31e"
         }
       ]
     },
@@ -467967,12 +467265,6 @@
           "sha256": "660e0b49363ffa7d24278d7ed9b1a980b857b16b5dbd444fc5dc9aa878d36d0d"
         }
       ]
-    },
-    "study/articles/sentence/6f54b6a064635df33885@6f54b6a064635df3388566c1db22182ad6c1a6dc077cedd35ee6d38c43ea9a2b": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "For symptomatic patients with severe AS",
-      "sha256": "2ba912e6b9c393e2aa715adac433d0394765ee426e654926403da01fdb65b217"
     },
     "study/articles/sentence/f320d647843d99e53bc7@f320d647843d99e53bc768542adc6e560acf905289c497b77ff139221b3b0fb1": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
@@ -468077,12 +467369,6 @@
       "locator": "section: TABLE 5",
       "firstSix": "Moderate Strong Phenytoin Trimethoprim-sulfamethoxazole Increased risk",
       "sha256": "04d99c8c3e2b16090f71270649c8f6c19f5635a0ab569ccf8a9cf285a05d2f57"
-    },
-    "study/articles/sentence/921a5e9593938f2d10d2@921a5e9593938f2d10d24626f2b2fc9b2e29b30365a2d1e9bf8f2e1cb9fcb83f": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: BIOMARKER CATEGORIZATION",
-      "firstSix": "The focus in this table is",
-      "sha256": "b5d95c53c8bd3a3cf15a39fe208852a07a6552103785acede119ed01d7543397"
     },
     "study/articles/row/2fb1c122e48031adf31e@a7d7699c352f8bbf8eb8a72106cd9de2cfd55ac0af0fef99537a9c59c4dd1d2e": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
@@ -468204,12 +467490,6 @@
         }
       ]
     },
-    "study/articles/sentence/9bd1c4dff1ef16f5afcf@9bd1c4dff1ef16f5afcffa561333c194f02db3a060475868ca8bb44a59cf1108": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "Risk Assessment for Surgical Valve Procedures",
-      "sha256": "b9673ae738aa82a53e64a4cb4db53c9a4af514cc028c687f36d882a76c04f28c"
-    },
     "study/articles/sentence/3cf4679876fd6858d1e6@3cf4679876fd6858d1e648c1eef0a5401ce75a0fe6f8fd5732711f2255672e89": {
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
       "locator": "PDF p. 2",
@@ -468322,26 +467602,6 @@
       "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
       "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
     },
-    "study/articles/sentence/295c963c1dc888818f9c@295c963c1dc888818f9c0a6c4390af2ed8b78fb0ec87c26666b312a743b07088": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Enoxaparin 30 Increased risk",
-      "sha256": "e8c2d530796d60f48e367326f00a3f1e1fcead05854c8ae3a13c065f1f5224d5",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 6",
-          "firstSix": "Drug CrCl mL/min at which action",
-          "sha256": "f2b933a6bf972b88d0994e2097acec45e5330e0e195b145021fef6dbfe7cc5fb"
-        },
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 6",
-          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-          "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-        }
-      ]
-    },
     "study/articles/sentence/59cdbbee9bdfb1598954@59cdbbee9bdfb159895448afe64e4a2d0899b564f307653b9db53817c67ff98d": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 6",
@@ -468408,12 +467668,6 @@
       "firstSix": "Right hemispheric Visual perceptual deficits including",
       "sha256": "600424165d824cc6ba3e2e88e98a6b64651f67b719ec85607835fd31a195c53a"
     },
-    "study/articles/row/4f866e0b23317fd81ebd@eb437d1ba80db50337a81dadaf9f1cc3c8830e6fdb5f4c6ff768c77eea31984d": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Moderate Strong Pain medications Non-COX-2-selective NSAIDs",
-      "sha256": "ee49344b3807f038d3b3ef1bd60b658ddafca5c3712b1eaffd966fcdb768b153"
-    },
     "study/articles/sentence/a944ae03bff423759887@a944ae03bff4237598877021b28971a180d8022adb668874e38895c525f5c132": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
       "locator": "PDF p. 14",
@@ -468445,26 +467699,6 @@
       "locator": "section: TABLE 2",
       "firstSix": "c Rivaroxaban may be reasonable in",
       "sha256": "e6961e5f7eed279651c9061dbf4789b3e59a70c86d53a0218573359a14754572"
-    },
-    "study/articles/sentence/675af408338ea10c0b3f@675af408338ea10c0b3f0708f89169388b4fb8f751e4b3e5b8f5f66d53124be2": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 18",
-      "firstSix": "A new criterion was added advising",
-      "sha256": "3fc5d799ab005aca16c26d243dd6f5348c45bf96b4b498c0c822c529461c8ff0"
-    },
-    "study/articles/row/4f866e0b23317fd81ebd@c71a5a5a6cd092ba10e8c88a39a9ef96070393f966183db8d3c6221618f7ca13": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid short-term scheduled use in combination",
-      "sha256": "12bfe3fcc8d95134afb60b4f64ec2e267bcc1f3e71e006444840d573f2018af2",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "Upper GI ulcers gross bleeding or",
-          "sha256": "475b59e6d1ea3d22acecf0e508df81902f8486f245d1abe086ad1ccfa5c46619"
-        }
-      ]
     },
     "study/articles/sentence/7d61d31b35db139a0373@7d61d31b35db139a0373774114aa575f36cd6437a680b3b2be8185fac40c890a": {
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
@@ -468626,20 +467860,6 @@
         }
       ]
     },
-    "study/articles/sentence/e8073b21003c24dfea96@1a69330e29125f86db51ac593d6818b0ea488e77ecab93b09103839b835aec00": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "High-gradient AS mean gradient 40 mmHg",
-      "sha256": "27ccc0156a4e2db777ea82b5158efd918a96c22a1132fbc57574f1fe376774d2",
-      "also": [
-        {
-          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-          "locator": "PDF p. 20",
-          "firstSix": "Stages of AS Stage Definition Valve",
-          "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
-        }
-      ]
-    },
     "study/articles/row/610350397ecfdeae0242@610350397ecfdeae0242b16427dd8a8b0d17088707e927303a0ca20928baa78d": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
       "locator": "PDF p. 41",
@@ -468711,20 +467931,6 @@
       "locator": "PDF p. 5",
       "firstSix": "Guidance Physical signs may include but",
       "sha256": "da960cd7426c2eb824165b4fc1fbfa966998b85bcf85d4382c703d3cc8bdf371"
-    },
-    "study/articles/sentence/dd1492f0e103752ffd4b@dd1492f0e103752ffd4ba3e8fc359c63785cc5ad0c7f97e8ec7fedb916c790eb": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid insulin regimens that include only",
-      "sha256": "95acb768a9648ead011cc886db45211fdf991f2b89e1b14e8056efde10af5406",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "Oral and patch high Vaginal cream",
-          "sha256": "a9db8569c7d041e02fe3856c5c630c5af7e2fecaea8a43017ccac44ad4214423"
-        }
-      ]
     },
     "study/articles/sentence/7ec189af4fe03eebcd49@7ec189af4fe03eebcd49dc7cc2121aaa68ee01de50027f0e446b84931776292a": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
@@ -469084,20 +468290,6 @@
         }
       ]
     },
-    "study/articles/sentence/cff5835366d8f3350ff0@cff5835366d8f3350ff0cadd03a537bca3014272cbc86869acad59bca6bbb33c": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 3",
-      "firstSix": "AChEIs cause bradycardia and should be",
-      "sha256": "eaa75d05e73107ec0bdc84e24f4261468dfa98666d91c3145fc7f2c20681e53d",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 3",
-          "firstSix": "Non-selective peripheral alpha-1 blockers cause orthostatic",
-          "sha256": "9a2f96e6e09b9516a7101124d7d54a18d479818dedf00a958f92a21f9527d7fa"
-        }
-      ]
-    },
     "study/articles/row/874b144b9e561350885c@6e90fc3d9a11d6c87869167fa9bf1f4ff8fabbc5fab33d59ee55f66298f1162f": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
@@ -469222,18 +468414,6 @@
       "firstSix": "First as noted above different older",
       "sha256": "07f5ccc50844da17f8123066f125de1823f798c70cbcb5b09d5a9aa1f91af311"
     },
-    "study/articles/sentence/61688499699b4ede76a0@61688499699b4ede76a04b8ff3ad4858ff12a332b31ebc03d4baecbb64028eeb": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "tive for apathy 110 111 although",
-      "sha256": "1f93e708ea2bb55dae2fcf0f7e3ebf9a373846759e21f280f99c81d3f0dc86b8"
-    },
-    "study/articles/sentence/dff557927d6c11bf96f9@dff557927d6c11bf96f97b48163a362e2f7679d64aa887be2efd3c9b238abb9c": {
-      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
-      "locator": "section: Recommendations and remarks",
-      "firstSix": "In the following clinical scenarios a",
-      "sha256": "f51a821cee1cf45d1f7dac992e840ddec97dfae0ae2453a90c0ecfa0f0b7db14"
-    },
     "study/articles/sentence/6ecd553891b1a6e64721@6ecd553891b1a6e64721dc8a159478887c34a8b77fec51a75b7df804066f10e3": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
       "locator": "PDF p. 10",
@@ -469354,26 +468534,6 @@
         }
       ]
     },
-    "study/articles/sentence/73ef587accf8f43b796b@73ef587accf8f43b796b032ac9a1fc75bf9e68b1e9326c634f8126f3cfbf97f3": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "If so how quickly can it",
-      "sha256": "6c4ec741532f405fc4097093f54b44172283159272ec7edc311302656868a514",
-      "also": [
-        {
-          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "Femoral-neck fracture 60 yr of age",
-          "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
-        },
-        {
-          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "n engl j med 377 21",
-          "sha256": "0bba256d41849d36578e811acfcf478b777545cf3dc0232ab2e4056556f56825"
-        }
-      ]
-    },
     "study/articles/sentence/f68ef870836da017fa82@f68ef870836da017fa821c324b383fb474f4e67613b246a6bf6694a85ffe1c55": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
@@ -469385,20 +468545,6 @@
       "locator": "PDF p. 88",
       "firstSix": "Left parietal or frontal premotor area",
       "sha256": "49b73aeaa9bb803ac5c3ecd47b9adc9a02e5d426de3060047ffca24f86055ada"
-    },
-    "study/articles/sentence/11091998d031d1148e41@11091998d031d1148e413703fac9d998280c00a6ecbdaae697febf73067967d7": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Because medications included in the criteria",
-      "sha256": "5ba837e689969ed4b796cedbada2f9aa5513a7a1e558d1b562195254ad63855f",
-      "also": [
-        {
-          "source": "articles/1_AGS-Beers-2023.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "Although the AGS Beers Criteria may",
-          "sha256": "6460a657b21ea2270fad4eb7d36a809c7ed03fc690d64aacf1c962700975984e"
-        }
-      ]
     },
     "study/articles/sentence/4058f4e759d98e116998@4058f4e759d98e11699887427a9560c9c059426a3e59a91f14c3789354ba3d95": {
       "source": "articles/1_AGS-Beers-2023.pdf",
@@ -469526,20 +468672,6 @@
       "firstSix": "Stage 2 Transitional decline mild detectable",
       "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
     },
-    "study/articles/sentence/9f1af67ffa0f4e61ba95@9f1af67ffa0f4e61ba9524c06f63a8e3a5db09e6a61cf0534482c06ed711938e": {
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Clinical criteria for VCID are met",
-      "sha256": "a476e21c1a6ee222e8edd78869591424f7410abc91945b0317bd75e532c000f0",
-      "also": [
-        {
-          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "The subcortical/cortical-subcorticalsubtypefromVasCogdidnotreach consensus nor did a",
-          "sha256": "2a43bbf98710c21b61e8851cc841596339d9d2115814f5f87073c8cb1ce50590"
-        }
-      ]
-    },
     "study/articles/sentence/8d46eb800281a9c1c4c4@8d46eb800281a9c1c4c44f32b953cb74cb20b200d34f580cdb0f6efae0238735": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 5",
@@ -469566,12 +468698,6 @@
       "firstSix": "Avoid Moderate Strong Sulfonylureas all including",
       "sha256": "4774a05779a405c5a5e77fbaa2cab4e69b8bc0c0c34063ef11f507aaead0a1bd"
     },
-    "study/articles/sentence/ef2a481f9ccab534aba5@ef2a481f9ccab534aba5626db4fa798c7dc1af1d54c926b671011b4af73c5d07": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "May be appropriate for seizure disorders",
-      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
-    },
     "study/articles/sentence/06d4aba14e89898a0dfa@06d4aba14e89898a0dfa43d51184d0cc78d6e52e5b0ec74fa18dfbc07344dbe7": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 17",
@@ -469589,26 +468715,6 @@
           "locator": "section: Guideline scope",
           "firstSix": "It does not address the use",
           "sha256": "b06294f2153a08bf7a786b58c58815b3070052b5ba9c5a1f321d5bbcd94eee7a"
-        }
-      ]
-    },
-    "study/articles/row/afe0c13461c65b26b5f7@afe0c13461c65b26b5f71b65a1b379af114492d4c01ddcf431ea6b0866cdfb7f": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Moderate Strong Antiepileptics including gabapentinoids Antidepressants",
-      "sha256": "d1b676cf70022e72f768d1ffcc55871e41543ea7636b2b9a010ea0d93bb2a1ab",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 5",
-          "firstSix": "Avoid concurrent use of 3 CNS-active",
-          "sha256": "3a636e718db66b7727e9e2f40bce3c01fd5b0c5fdd8676e55bceeaf65a6d6277"
-        },
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
-          "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
         }
       ]
     },
@@ -469683,20 +468789,6 @@
           "locator": "section: Eating Problems",
           "firstSix": "A 2009 Cochrane review of observational",
           "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db"
-        }
-      ]
-    },
-    "study/articles/sentence/f8c7add9e4790d039537@f8c7add9e4790d03953776ae3c794aded195e1d62b4bb5114657c693ec86e2ab": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Avoid routinely using 2 or more",
-      "sha256": "728ce4ce6d7207d20fc7cd186178b3666113e2f5e23412306dfcd145d3fcf1b1",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 5",
-          "firstSix": "Object drug or class Interacting drug",
-          "sha256": "5d289f87a012960e457c09780d23612e93a3be762f2f7bb799c37eefc766f1d0"
         }
       ]
     },
@@ -469884,12 +468976,6 @@
         }
       ]
     },
-    "study/articles/sentence/537b629922389e5fe653@537b629922389e5fe6539eafe9f4be624239560557bcd9584a877ff61056e095": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Symptoms and signs accompanying hearing loss",
-      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
-    },
     "study/articles/sentence/0f31032750bb67acd229@0f31032750bb67acd229390ac9e717af4b162856aff39a8a9223cfc08213c978": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
       "locator": "PDF p. 7",
@@ -469935,12 +469021,6 @@
           "sha256": "5a1a0a66eddb50f1ae775e04c0904d576ee21a8badb3a1b22a1e4c68b2524fc5"
         }
       ]
-    },
-    "study/articles/sentence/bd5c9c03a9935b489599@bd5c9c03a9935b489599599e6f2b4e450e3af80d8a560ded9c716eb40c8dd660": {
-      "source": "guidelines/FDA-label-clonidine-hydrochloride-tablets-DailyMed-Unichem-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "When discontinuing therapy with clonidine hydrochloride",
-      "sha256": "70516f57f317503c7c3c9575cde5a9f68d12a5b25b091fcfeac2216b1dd9fb54"
     },
     "study/articles/sentence/e8a5bcc2e6714166eb1f@e8a5bcc2e6714166eb1f13672bd6b251f0d3c243cbd7c7aef7597bbe4e6d3646": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -470226,7 +469306,995 @@
         }
       ]
     },
-    "study/articles/row/4b763759c9220e1c5a77@1f1cce6cd0faa741a1d4d13c1642d3ad56714407253e69d9893e7867be4630cc": {
+    "study/articles/row/e07b3e8764bf7e818fa4@299a874a5e0405f09342eef292722b86167f0ba07f8f40f033862d8a3a3a79f0": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "A Simplified Framework With Examples of",
+      "sha256": "b95aff59c4708146a148c3499ceb25a127b6cd509bfb8c0b86bc01af3e66e0f9"
+    },
+    "study/articles/sentence/7c93302e67826f01a59f@7c93302e67826f01a59f4cfb6d66aad44935f95a6b78090876fa4f124f0d9c09": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Because medications included in the criteria",
+      "sha256": "5ba837e689969ed4b796cedbada2f9aa5513a7a1e558d1b562195254ad63855f"
+    },
+    "study/articles/sentence/74d5f813999052479d77@74d5f813999052479d77b9feb6ece235ea8d138690f4557f0bfc5ee6f675cf9c": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
+    },
+    "study/articles/sentence/fbf61bf3adc8d546a11b@fbf61bf3adc8d546a11bdd9580af9f84e6011d2fe2249bc58abb322e01533707": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/e355fcdf662b91e24c1f@e355fcdf662b91e24c1f13c27d9f928afc07e11a75dcff537d18394938ee15ec": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/articles/sentence/718d0c89637a6f9a1dc1@718d0c89637a6f9a1dc1a758416c98d0a507cdfe3f74de62a57057204ce09b3d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid except in FDA-approved indications such",
+      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
+    },
+    "study/articles/sentence/ff51cbf48213a2a3cd76@ff51cbf48213a2a3cd7630065ba21b9b49777c4ba4865dbfb785c5b0413c7aa6": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "E 13.14c Simplify complex treatment plans",
+      "sha256": "cedb461a4ddef6bac701e03132de96cb060d786e43d7a17e4d44f920cacdb263"
+    },
+    "study/articles/sentence/cc285d969f2ec11c5697@cc285d969f2ec11c5697250c584f388043a5dac277b105a3bf10de2b01a48656": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "The six clinically defined stages are",
+      "sha256": "10b311db3ee809eca36e84aa375c72bb992aa833df286c963d8df472141dbc6f"
+    },
+    "study/articles/row/09766d3aafadefe83804@09766d3aafadefe83804acc9d24f2d7b662bdbca72d94e06e3ec15cc4cc13213": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "PTA4 in the Better Hearing Ear",
+      "sha256": "a9928389a090fc9477851010ce4dbbeabc690aa1089070d7afa12a3f8c850027"
+    },
+    "study/articles/row/83468a37a58ee7c621c7@83468a37a58ee7c621c7b6c3174640750f2e27506247d657a36775d9a43a9791": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "PTA4 in the Better Hearing Ear",
+      "sha256": "a9928389a090fc9477851010ce4dbbeabc690aa1089070d7afa12a3f8c850027"
+    },
+    "study/articles/sentence/b2bc861d01c4a85147a6@b2bc861d01c4a85147a671a917394c00465a5c49787cf9bc84bab60a869e984d": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Refers to cognitively normal individuals with",
+      "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Persons affected with Down syndrome",
+          "sha256": "f486181aba1e7c3c963cb5969e29447e595e9df0964affbcddb8f7a3bba781e5"
+        }
+      ]
+    },
+    "study/articles/sentence/dc34a2a2a0a245ffa889@dc34a2a2a0a245ffa88949da37e9a5e2f5baabbfd3fb0d260762cc1ab4399d54": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/c89ba554f24c8412f205@c89ba554f24c8412f2059a9f45f433eff729084c8865e6a0600c8dfea8c1a755": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Moderate Strong Central alpha-agonists for the",
+      "sha256": "aa2648cbb31bebc6342927c2744315ff6261d63719839f012e8dfdbb8535e6b8",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Avoid clonidine as first-line treatment for",
+          "sha256": "e1b909c82d99ff6d34c7670bc8faee4d721440e4c55002a5fc6c55841303fe36"
+        }
+      ]
+    },
+    "study/articles/sentence/c6d0431b4447f89ed085@c6d0431b4447f89ed085fb5395c8b04406383bf61d89a57c399b508a451edf33": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Drug s b Rationale Recommendation Quality",
+      "sha256": "8b5f096008aa64166773e7942a343f8122a1e0e00dbf681683c56dc8bbe9a085",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 4",
+          "firstSix": "Use caution in selecting dabigatran over",
+          "sha256": "272361fa1f3b4c35eff302a8aca31fb9ce08c80c889398de8e1a437aab56fe23"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Avoid when CrCl 30 mL/min dose",
+          "sha256": "2fce7c7b949ceab84ad4ccf73a198c614a02a8ed16d647c0e113836a8c497414"
+        }
+      ]
+    },
+    "study/articles/sentence/b27d60c9079c291db6e1@b27d60c9079c291db6e1cec30ebc71b70cc34bd10c4a03ec6ab13706cf1b9cb8": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "May be appropriate for seizure disorders",
+      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
+    },
+    "study/articles/sentence/ada091457e96d843f7dc@ada091457e96d843f7dcbccb3634e1bf0402c8dce7d2cd25c778a1c3239a8dc1": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid High Strong Antiparkinsonian agents with",
+      "sha256": "36d072e58728466b73f18a4ccacfccab3ae373a69820bcb4609488312abe489d",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Avoid Moderate Strong Antipsychotics first typical",
+          "sha256": "e6c6bacecb235815605ce25ed7bfbe325b11a8fe66a8d11281dc439749f06b7f"
+        }
+      ]
+    },
+    "study/articles/sentence/5387cdfcafbaea820628@5387cdfcafbaea820628752cbdfb0022ac7bd48d25933dc146e9cce98a32874c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "Endocarditis Antibiotic prophylaxis is recommended in",
+      "sha256": "9a2261c33e76c3af3be317774976fcbdfae7bf7e5dfc38c2ebf7ab0f8d79dd51",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "Antibiotic prophylaxis is reasonable before dental",
+          "sha256": "6f79dbee1d4abf1e2956900aacfcc47af880767008112053fe58008971001f3c"
+        },
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "Prosthetic cardiac valves including transcatheter-implanted prostheses",
+          "sha256": "752926316c60b6d2f8c03a7c3562482b6bf12e43f4d0ed08d3cca3ad57a338a9"
+        }
+      ]
+    },
+    "study/articles/row/52726165b8c549a4ff36@579323956a1cd4a236d1b641f5323e5b9d6a097d6d25bbadc113d3e4f6cad024": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Also can increase blood pressure and",
+      "sha256": "73b63d503736817b343c999550e23bc0c8d00dee8c2f1ae1edcb56e4aa3ae3b7"
+    },
+    "study/articles/row/9dc5c9c1d2b08e6b09d0@9dc5c9c1d2b08e6b09d0745980ff22254d579ab9fc90c7fdf271c0b0025a0419": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Don't recommend screening for breast colorectal",
+      "sha256": "05e2f1b3a689defedfc0e65c54bf7af20d65cb49a67607b9e5ab92a8c8d2863f",
+      "also": [
+        {
+          "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "For patients with a life expectancy",
+          "sha256": "c34736e13a72ac6d92a18e178013ec4bd288aae04977d8154e6029fbb76be88f"
+        }
+      ]
+    },
+    "study/articles/sentence/6d353e7bf33b974ae8da@6d353e7bf33b974ae8dac5a86162c449f49d685a10f15132829b1c75fa7c5133": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Clinicians patients and their caregivers should",
+      "sha256": "2d08e51ef8c47dc66787921409a97be2e0675c59c72d8cd5a5f014a4dde896de",
+      "also": [
+        {
+          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Don't prescribe cholinesterase inhibitors for dementia",
+          "sha256": "b151163483090fab510a9efc78bd4f7f633c3104701c164d02e24e0a54fbf07b"
+        }
+      ]
+    },
+    "study/articles/sentence/fe70245815012f17b6f9@fe70245815012f17b6f9e240c8d37db1d28cd505659ac0160a180a67a2319a9f": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "n engl j med 390 16",
+      "sha256": "f6088452242c98cd6dfcf33fd30437d53f29386d7879d9ae2510b8276b5df68d",
+      "also": [
+        {
+          "source": "guidelines/PubMed-42804222-CHOICE-2026-and-37478886-ACHIEVE-2023-hearing-intervention-trials-abstracts.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "From Nov 9 2017 to Oct",
+          "sha256": "cea388d4469f017c8e44a218000623c4b53aee3032c5b4220a0a8339cf2f4dd3"
+        }
+      ]
+    },
+    "study/articles/sentence/9d43756d524017e19759@9d43756d524017e19759b8b0d371ea70b0d2dfaa7fc859cfc30413f2252c8470": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Midlife physical activity has not been",
+      "sha256": "d4770db8d15ad92be94839d67b74de97b80b835b016edd932c23f808d434baf5"
+    },
+    "study/articles/sentence/d3aa928aa8bd43c10adf@d3aa928aa8bd43c10adfc881a42164c0ed16715b3ae62954d2b73a93e3fe9aad": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Systematic reviews of interventions such as",
+      "sha256": "86934412f5fa488b43d8dec42cb93492c1664bce0acd195c85d04aed0ff47e92"
+    },
+    "study/articles/sentence/8d85fbc6cee2d645aa48@8d85fbc6cee2d645aa48902478af66a63f1cad2b4e0a65ddc0a0a096fd6f61c5": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Following the approach outlined by Davies",
+      "sha256": "0c0b38f3a3c7bad9dfc260eb69bcb6ad2df9925de288f84ff8bcc4e4b9494238"
+    },
+    "study/articles/sentence/0a4eaf3f3c5fad922d0c@0a4eaf3f3c5fad922d0c9e07d6089dd1b6d0bc62a3a32f51e2aae703cedcf14a": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "H2-receptor antagonists Low All others Moderate",
+      "sha256": "919022130ea3f848baf8130835230aacff6e4697b5bed29a4473a06baf9fa3ae"
+    },
+    "study/articles/sentence/04630d7d02e8e33d0bda@04630d7d02e8e33d0bdafae8c7fdfff905f75da27820c656c494d8937f42f22c": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Genitourinary Desmopressin High",
+      "sha256": "4b828c485dd37ed9e3427fe833c7757feb7fd0dbd7a57b9a97d6758a3156f0ae",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Avoid for treatment of nocturia or",
+          "sha256": "91f57c5dc5d78737b9505cacb2064e4ea946fbdbe6b3ef20f8857a3039c89bd0"
+        }
+      ]
+    },
+    "study/articles/sentence/ce745c7cdc51666c80b5@ce745c7cdc51666c80b52a25c070a10696af4ecc87578e85bd2844eb9d2e9550": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Following the approach outlined by Davies",
+      "sha256": "0c0b38f3a3c7bad9dfc260eb69bcb6ad2df9925de288f84ff8bcc4e4b9494238"
+    },
+    "study/articles/row/3a79f02b4aea4bc8c5c9@3a79f02b4aea4bc8c5c9b9a16bc3db6b92fe9f20b4acf310a84ad81e74a5249e": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "6 Table 1 ARIA MRI Classification",
+      "sha256": "294c29488bb2fafeff703ab370ff2f2950b82d50314e2b9bc5b70f2c0b229cfe",
+      "also": [
+        {
+          "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Recommendations for Dosing Interruptions or Treatment",
+          "sha256": "c7a9131b4aa83d820d9ae78722ce3e430906228e0bec7111580d75608cdebe7a"
+        },
+        {
+          "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Obtain additional MRIs after 1 to",
+          "sha256": "b160b549c0ed9b9050e182c2787d88c413fa3a91352f637f8e0d69fa02f2a4a8"
+        }
+      ]
+    },
+    "study/articles/sentence/b7a63e7bfa70f47e622b@b7a63e7bfa70f47e622b6e56692f816113316478927bdaf96dc0072be0eaa8c1": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+      "firstSix": "If the daughter after judicious counseling",
+      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+          "locator": "section: APPROACH TO DECISION MAKING",
+          "firstSix": "After the provider has explained the",
+          "sha256": "b29a69e78a88c0c34743acee29323e1b7f4a3db3e0d3efdf5b770211bb62ae0d"
+        }
+      ]
+    },
+    "study/articles/sentence/433550e20473369d3177@433550e20473369d31770331a661285a9c3975cab0db8df0f69a195b137ca770": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "הפסקת תרופות שפוגעות בתיאבון ב",
+          "sha256": "c0007a8e982d2b0e7fc55ac61685589db3274c05f6d188fdbc1d6160afcab7a7"
+        },
+        {
+          "source": "subspecialty/2020_key.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "92א",
+          "sha256": "462b1d97e973d95b0d3e125564e966cb83465bd84812a5cbba62d0b9a4f3c4b4"
+        }
+      ]
+    },
+    "study/articles/sentence/74918aa9daa680b88b41@74918aa9daa680b88b4116f4937327706dfa8e1d2a0f4bbac1787fc203492a03": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Recent evidence suggests that minimizing the",
+      "sha256": "f0a9477dfb9e1f3d611fbd19eba821580786f2bceffa7b525bdb567f347cf214",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 30",
+          "firstSix": "ניתוח תוך פחות מ 24 שעות",
+          "sha256": "5ee2b3e3d57dc8a69168b9ce6a56e62fc625366d93fcdef233e701ac1bc0943d"
+        },
+        {
+          "source": "subspecialty/2022_key.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "82א",
+          "sha256": "256ec4d75ddc3f158aab390e5ee0802aa6d843cc4f38973386bf404e260cd08b"
+        }
+      ]
+    },
+    "study/articles/sentence/0f2f545a7b1d8b5caed7@0f2f545a7b1d8b5caed7e0829d040eebaf5934a9523048c56dd99e213071dc5c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "תפקוד המפרק אחרי החלפת מפרק מלא",
+          "sha256": "fdb5457eee73b88a7c1947d29248e0cbef181598109418011a3402b54e97ccb0"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "58ב",
+          "sha256": "14f75c67765f602777cfd7ce7d2ab1a6f09f25240554de000f3a83fec816eec3"
+        }
+      ]
+    },
+    "study/articles/sentence/c495ea3d8863bf63e36d@c495ea3d8863bf63e36df0fe1e102a5feded0a58c5de49d79096a80c279f9a8c": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Tube feeding is associated with agitation",
+      "sha256": "0acf578a45e90cb0f48739c44349e7dde9f13dc222e863bf80c3b41f234071b0",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "הזנת צינור מצריכה לעת ים שימוש",
+          "sha256": "597d49e217b941015367faf98d508b92ef2f2156155615d22a2853b8c05363ed"
+        },
+        {
+          "source": "subspecialty/2020_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "42ב",
+          "sha256": "1d8a873127f1ed4dd892a1b429be084c9231c67333341e2218b3b4ec87bdbd18"
+        }
+      ]
+    },
+    "study/articles/sentence/5556c0b2f5818e8a4723@5556c0b2f5818e8a47238abd6e6d613cdaa3c7a0d2d94aceb1eb97966fc58861": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "בן65 יד ימין דומיננטית מאושפז בשיקום",
+      "sha256": "23f565cb900f189a7590dab32fe4c59cddafdee325a00743ad27be4221d412f6",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Broca's aphasia ג",
+          "sha256": "53fa770c33938a23338a72000b3c3a73a88bd177dfd1bba4b9330f137de4ea9d"
+        },
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "48ב",
+          "sha256": "4566e6b510c79555c25cd464f4e2a524fe02498f162355490e05297e9c6d2fd1"
+        }
+      ]
+    },
+    "study/articles/sentence/f379f8fbcb2b02cf8477@f379f8fbcb2b02cf8477b18d36db715ce2049ecb46406f6d50f33732bcd7e141": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "שימוש במכשירי שמיעה ב",
+      "sha256": "e93bf66a2bea8e5934b93dd3e7c029786a508fe9e091afc012d6aa7af58d5cda",
+      "also": [
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "24א",
+          "sha256": "4c3b50c1643da8a81df0df69a5a90d9169264c7a11fa305e0b38d49700e4f51c"
+        }
+      ]
+    },
+    "study/articles/sentence/751052275cb9eab9fbf1@751052275cb9eab9fbf1f12f380da0384360eaf0600d55882d06998fe8550735": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "בפגיעה ב RT MCA בחלק המטופלים",
+      "sha256": "784fe458ea79536bf50af0feae9643d62fdbdfb1f673201d25e8f5b3f5d6f7e8",
+      "also": [
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "72א",
+          "sha256": "271f86bf1f40a1f52eef0736197dde341ce1c352c986983b617d4b5c655f55a3"
+        }
+      ]
+    },
+    "study/articles/sentence/fb5f1677dbd65d0d44d8@fb5f1677dbd65d0d44d83e7aab5d7b176e0365be753f604ace70d6b0d0db6cfd": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: BIOMARKER CATEGORIZATION",
+      "firstSix": "We recommend as a minimum requirement",
+      "sha256": "93fc8da833e36b9229db82e5ad0b2384bfd23f31fd03dbc1d39faf5aea57067e",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "טיפול ב Interferon-Gamma 23 איזה דפוס",
+          "sha256": "a69c29b09037c902bd9d3c0febbc73e719c6ee5abe46f75436b8f3f2414e345a"
+        },
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "23ב",
+          "sha256": "adb9a190584dd1efb8113d0cfb5caa1be3d45fdc324f52dbd4a419ada99e2c00"
+        }
+      ]
+    },
+    "study/articles/sentence/72626f19c67678ca64ef@72626f19c67678ca64ef1b3a4382a7f305262bced013ab2cf90e389cddaaaf84": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "מרותק לכ י סא גלגלים ירידה",
+      "sha256": "36fc0b1d565ba7c7907b61efb69ca8528bf5f95197fe569e367ef169b3710f6d",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "היפואלבומינמיה2.2 גרם לדציליטר 58",
+          "sha256": "3a0bb445ae7d9204ea64b766eb1ce9bc7100cf42b90d3fff0f0dcc9b77307a42"
+        },
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+          "locator": "section: References",
+          "firstSix": "The patient must have had at",
+          "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+        }
+      ]
+    },
+    "study/articles/sentence/30c89e3c71211cb6cc4a@30c89e3c71211cb6cc4a6bb415cd09c06612ab1a6276868fd105251ea70cabe1": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Some may fail to eat food",
+      "sha256": "1c419cc924907dd3ab8aefdb772e378b07c0560a9bfdc30b954462e6e60d9377"
+    },
+    "study/articles/row/2381379c469c7df0b692@2381379c469c7df0b692e4c23b05aa18e8701a048372d8f14dbe142c48acb2df": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "TREATMENT GOALS Recommendations 13.7a Older adults",
+          "sha256": "b312c98cf9d4f91fab7b6c02600dc187e076a772ab5a524976fcf13af9962b1d"
+        }
+      ]
+    },
+    "study/articles/row/7bab98203ad0b95a3d03@7bab98203ad0b95a3d035ece699e08c9db1f5462e3ca47b4ba35a540b6cfdf0f": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "A meta-analysis of mostly observational studies",
+      "sha256": "0b6c46407c7388aeabdec201e1744f90f6e6770b15e942e075ea8460999135ab",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "The ACHIEVE study the first RCT",
+          "sha256": "f747d7196b958a57254290822686e1d542e0458784d910ab746cadc434b5665b"
+        },
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Importantly a prespecified sensitivity analysis identified",
+          "sha256": "4bb717d5993942f309eb24e3782502d95748f889193c2c66b85edf5198f7d123"
+        }
+      ]
+    },
+    "study/articles/sentence/13f9f99e189ced59f57a@13f9f99e189ced59f57a227797592081be416cf761565c3559b9408b19b25a79": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "If one of the drugs must",
+      "sha256": "88f50ce7238078f8e7687ceb746e64f2754bc9eee96d046771d4ebac6696097b"
+    },
+    "study/articles/sentence/28a94a70bf068c184344@28a94a70bf068c1843446861446b02864b07776a01704664b879bd105d16e76c": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 66",
+      "firstSix": "In patients with a bioprosthetic surgical",
+      "sha256": "57d6abcb85372fe42fbae37a12372d3deaedbef27fed66add99abeaea7a4943f",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 66",
+          "firstSix": "In patients with a bioprosthetic TAVI",
+          "sha256": "5b4e91b4d58fa65f75a511b6f1d88300644e337342db03ef08b5e04926c19282"
+        }
+      ]
+    },
+    "study/articles/sentence/1b9aa9f60094f14bff61@1b9aa9f60094f14bff6156e8622d7b26cfe082574c03ba0ebb1c5cc6404467a3": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In patients with isolated severe AR",
+      "sha256": "157c72372cb8a365dcb15916d232586627721fc5eabf4f7ac9f873b0d5c70fec",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "In asymptomatic patients with severe AR",
+          "sha256": "e33991dd5e3ebf361df7d6505edec376e27656d372d136903dfa11f108e591e7"
+        }
+      ]
+    },
+    "study/articles/row/a299b0212183b8dc1c85@a299b0212183b8dc1c85206723bb5865b33966b0c5ef906de7787304fe7b3081": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "If physical restraints are used they",
+      "sha256": "cee6ab62aeaf612cbc0aa8fb86d887fae58b7c887b0547dfb882d6d5a22b2e02",
+      "also": [
+        {
+          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Physical restraints can lead to serious",
+          "sha256": "2423546574b895f8bb6d5f85fae851703e66c68391f6f55c2bba835573b511b5"
+        },
+        {
+          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Effective alternatives include strategies to prevent",
+          "sha256": "bdda951058f133386cc2bb7b946cc94b085c190a28e4cfd6361d517164af5653"
+        }
+      ]
+    },
+    "study/articles/sentence/9196f701233d1b6a99fb@9196f701233d1b6a99fb7174a89d7af5d1893a64d33e5f420712a3b2057e7685": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "In addition there was a significant",
+      "sha256": "5f378427533aaa27482a34a9055c9e1c0f2d585506a7f911b72f23de74cf5c6d",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "In addition there was a significant",
+          "sha256": "5f378427533aaa27482a34a9055c9e1c0f2d585506a7f911b72f23de74cf5c6d"
+        },
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "Transcatheter edge-to-edge repair is therefore recommended",
+          "sha256": "9f5ac99e9f87edfe18fe8b1e92d976bee5a1cf239fa27cb4326ae0e8bbc39fc5"
+        }
+      ]
+    },
+    "study/articles/sentence/f9eb2c2492be951cb18d@f9eb2c2492be951cb18d40ecaa1e9e583399e1ea5d4d6d135e4edaba28314120": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 57",
+      "firstSix": "In a large meta-analysis that included",
+      "sha256": "f46c74be08e53d2b9044ae2c8c1fe66c2bb5b516660ca0e9ba0902234142ae5d",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 57",
+          "firstSix": "In patients with an MHV developing",
+          "sha256": "a7eabeb6e554100dc13776d93ae86f81c1deb630db9e45c59efbdab5bf5bcb74"
+        },
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 59",
+          "firstSix": "For the management of antithrombotic drugs",
+          "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+        }
+      ]
+    },
+    "study/articles/sentence/26e07cb99b0cfffea065@26e07cb99b0cfffea065dba9530edb5aff50d74591bc265c67315e7811d95d45": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: BIOMARKER CATEGORIZATION",
+      "firstSix": "Phosphorylated mid region fragments phosphorylated tau",
+      "sha256": "786188fa6c16d6bf5f3a13790b1caa23ab05f9cca5eb9095107b2dee7cfc50ed",
+      "also": [
+        {
+          "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+          "locator": "section: BIOMARKER CATEGORIZATION",
+          "firstSix": "We then group core biomarkers into",
+          "sha256": "cafd1a6fa5422ba1458c374e081a337909dbb11fe0a873d2751951cee3a60837"
+        }
+      ]
+    },
+    "study/articles/sentence/49b40ca3682554975202@49b40ca36825549752027df94ade64d861963d0a5dfb594950d19855e8676ddf": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Although evidence of efficacy is lacking",
+      "sha256": "0bfcaecf2e5ae6297a0ad47ac438ffe79b26e78c4dfb36f009a8199a1676b2a2"
+    },
+    "study/articles/sentence/e7e9743bb5cd0c41a31d@e7e9743bb5cd0c41a31d52f4550463c3daecc1bcadbf1e07a106bf0ca24edfef": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Posology The recommended dose of lecanemab",
+      "sha256": "61c12915cbb01195402d419c74f6ba6edb4cf7376f10073e91a5702502314e56"
+    },
+    "study/articles/sentence/4117b8d31651a25eedf8@4117b8d31651a25eedf8b5353078911b7088e08ea23e497fe8fcb0d00c311bce": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "RESULTS Three survey rounds included 49",
+      "sha256": "205674553bf8b13ef6a779bd0ab23b5528c5dd174104cb0635b422da32e0946d"
+    },
+    "study/articles/row/094585d6bf32bea93614@094585d6bf32bea936145df9c9d837dd62b07570046d61bdcf8a7658c6e77f92": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "US Food and Drug Administration FDA",
+      "sha256": "a28fc936eef590599b4775a6d419e1138556bf44dca6a985e44e60630ce4970c"
+    },
+    "study/articles/row/c8fd235daac8c24134b3@c8fd235daac8c24134b341d4a51e9799477e587e9a360b751e112d1631d7bc30": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid unless for gastroparesis with a",
+      "sha256": "94bc14b9dd8684e89c71bdb9214723a5dbbba28ebbeb335ee73107f8ebe4a43a",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "C difficile bone loss and fractures",
+          "sha256": "36c20b1b857779fc333369a6b1cfded5363b6187a07d61fbe4499cdc74649150"
+        }
+      ]
+    },
+    "study/articles/row/3de90f6be0903f8bc27e@3de90f6be0903f8bc27e5a8baa50c7e54685b76965e31ef5783872051f7c4c08": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Table 10 International normalized ratio targets",
+      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 72",
+          "firstSix": "An INR target of 3.0 range",
+          "sha256": "9192d42ae6e56420a68d74ade798a3e3675e9ac23f81d208df6258a0e5069f7f"
+        },
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 71",
+          "firstSix": "For patients with a mechanical AVR",
+          "sha256": "461ff3d3dde63935c59cb5750655a9e9e27136098ff9971c1e64808854fb50ae"
+        }
+      ]
+    },
+    "study/articles/sentence/3d98728a81b6e4a353f8@3d98728a81b6e4a353f8cbb85c7dcd85dff7f3951fdebbcb89491683c9e91f2f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "2023 American Geriatrics Society Beers Criteria",
+      "sha256": "6df11263cf9c155d06711c4d61caac418c787bded647cf1b14b930471f0e425a",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "2023 American Geriatrics Society Beers Criteria",
+          "sha256": "ecca3bad663f76a4448c793ce4f24b4be1deabf115aa4f2f228a8d071d8eb31e"
+        }
+      ]
+    },
+    "study/articles/sentence/acfeb6478eb2d39d458e@acfeb6478eb2d39d458eea9d4a8fafc8d1e5840326d780c128d2ed7f36bab415": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
+      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8"
+    },
+    "study/articles/row/c6e32047ed43ddeb0238@62e7381f03076678bd6472393b9949fb478fe9aca1d6ceac3a2e07df8e379e46": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/4f5946022487b4622e8c@4f5946022487b4622e8ca10d2be021a5e713011eadfe4ecf11767264629d2922": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Moderate Strong Non-selective peripheral alpha-1 blockers",
+      "sha256": "44d9116e1ebc0a3f579e257b9daa0e1b1d9e7cfde59cfdb24c273ef997d5928e",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "Avoid in older women unless conditions",
+          "sha256": "6015b58952ad2d6eec971ebd019bd6855d55d0556f82f53399d85d5563d867e6"
+        }
+      ]
+    },
+    "study/articles/sentence/ba7b496113426d97c3c2@ba7b496113426d97c3c23032012ea577c1684f8cb90a78a7cb28294ea517aae7": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Concerns of the person knowledgeable informant",
+      "sha256": "2506f1495dd4d1b6f169effaf5c37d3e53ea69357d13e4bf94613f04d26b9442",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "B The cognitive deficits in isolation",
+          "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+        },
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Consensus Evidence for Predominantly Vascular Etiology",
+          "sha256": "94d5958096799e24a2e3d84c41fe8eb8fefcad7b7342e23b92dd84989739530d"
+        }
+      ]
+    },
+    "study/articles/row/52726165b8c549a4ff36@3d79823a43b58a2554049db1d65d6221dd97e516099ef6d064308bcbb926438d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid chronic use unless other alternatives",
+      "sha256": "1e81bcc5276f8cdd8804710f90bfcb62a8625e9dcab6ffaa5d8975e2904af2cb",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Moderate Strong Pain medications Non-COX-2-selective NSAIDs",
+          "sha256": "ee49344b3807f038d3b3ef1bd60b658ddafca5c3712b1eaffd966fcdb768b153"
+        }
+      ]
+    },
+    "study/articles/sentence/089bb87cd1cf3c06e92f@089bb87cd1cf3c06e92f061f8a8ede5bb96a9e04fd1a2699923ee754c461eb25": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: BIOMARKER CATEGORIZATION",
+      "firstSix": "The focus in this table is",
+      "sha256": "b5d95c53c8bd3a3cf15a39fe208852a07a6552103785acede119ed01d7543397"
+    },
+    "study/articles/sentence/a4e9d8636432c36a23cb@a4e9d8636432c36a23cbd9a45c22f565326f9908185b5fcd03e5638cf7e6dd40": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Risk Assessment for Surgical Valve Procedures",
+      "sha256": "b9673ae738aa82a53e64a4cb4db53c9a4af514cc028c687f36d882a76c04f28c",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Examples of procedure-specific impediments include presence",
+          "sha256": "b824612707d355b8db26537e8092903d143fb6591fa7aa4c89865ab7db294b12"
+        }
+      ]
+    },
+    "study/articles/sentence/3f60f95280625d193dbf@3f60f95280625d193dbf8f0a3ef1beb6371bad6d7b26bbe2a7898fdb5d378999": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Enoxaparin 30 Increased risk",
+      "sha256": "e8c2d530796d60f48e367326f00a3f1e1fcead05854c8ae3a13c065f1f5224d5",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Drug CrCl mL/min at which action",
+          "sha256": "f2b933a6bf972b88d0994e2097acec45e5330e0e195b145021fef6dbfe7cc5fb"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+        }
+      ]
+    },
+    "study/articles/row/52726165b8c549a4ff36@eb437d1ba80db50337a81dadaf9f1cc3c8830e6fdb5f4c6ff768c77eea31984d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Moderate Strong Pain medications Non-COX-2-selective NSAIDs",
+      "sha256": "ee49344b3807f038d3b3ef1bd60b658ddafca5c3712b1eaffd966fcdb768b153"
+    },
+    "study/articles/sentence/f53cad33b372bb4ac92c@f53cad33b372bb4ac92c88dcdf23ae40c93a9fc1955b85b8ec91d6ffb2e43346": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "A new criterion was added advising",
+      "sha256": "3fc5d799ab005aca16c26d243dd6f5348c45bf96b4b498c0c822c529461c8ff0",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 4",
+          "firstSix": "Low Strong Sodium-glucose co-transporter-2 SGLT2 inhibitors",
+          "sha256": "acda69e09aa1bab42fdb2465be4bf6721a6fb97ad9d5cfb67ae7ec3cfd51786d"
+        }
+      ]
+    },
+    "study/articles/row/52726165b8c549a4ff36@c71a5a5a6cd092ba10e8c88a39a9ef96070393f966183db8d3c6221618f7ca13": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid short-term scheduled use in combination",
+      "sha256": "12bfe3fcc8d95134afb60b4f64ec2e267bcc1f3e71e006444840d573f2018af2",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Upper GI ulcers gross bleeding or",
+          "sha256": "475b59e6d1ea3d22acecf0e508df81902f8486f245d1abe086ad1ccfa5c46619"
+        }
+      ]
+    },
+    "study/articles/sentence/9a734baa847f28acf8bb@9a734baa847f28acf8bbde9302d4b498c70d2257ef06bc954888770ab23faf4a": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid insulin regimens that include only",
+      "sha256": "95acb768a9648ead011cc886db45211fdf991f2b89e1b14e8056efde10af5406",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Oral and patch high Vaginal cream",
+          "sha256": "a9db8569c7d041e02fe3856c5c630c5af7e2fecaea8a43017ccac44ad4214423"
+        }
+      ]
+    },
+    "study/articles/sentence/9f8a3d7860fa696d695e@9f8a3d7860fa696d695efe0f96f99c65fb5bc177ed40d8d18528d897f1ed8a57": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "AChEIs cause bradycardia and should be",
+      "sha256": "eaa75d05e73107ec0bdc84e24f4261468dfa98666d91c3145fc7f2c20681e53d",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Non-selective peripheral alpha-1 blockers cause orthostatic",
+          "sha256": "9a2f96e6e09b9516a7101124d7d54a18d479818dedf00a958f92a21f9527d7fa"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
+          "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74"
+        }
+      ]
+    },
+    "study/articles/sentence/f06c69dd8e5a7d38818b@f06c69dd8e5a7d38818b18db47cd60b0b9871ac77588d5c1a28a27fc14bc194d": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "tive for apathy 110 111 although",
+      "sha256": "1f93e708ea2bb55dae2fcf0f7e3ebf9a373846759e21f280f99c81d3f0dc86b8"
+    },
+    "study/articles/sentence/4fb531d61985ff693059@4fb531d61985ff693059fd7cd50a2569af48108438e22c843d2caa1a4a3fded3": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Tube feeding is associated with agitation",
+      "sha256": "0acf578a45e90cb0f48739c44349e7dde9f13dc222e863bf80c3b41f234071b0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 435",
+          "firstSix": "Tube feeding patients with advanced dementia",
+          "sha256": "d6e264c2de0605ceadac86556b3661bb1eb3b11e0cc522753ca490b5d3ece527"
+        }
+      ]
+    },
+    "study/articles/sentence/28b7279934df44f6ccba@28b7279934df44f6ccba149372121c8ae2f1229a4114b74fd07d5300c1e37f59": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "If so how quickly can it",
+      "sha256": "6c4ec741532f405fc4097093f54b44172283159272ec7edc311302656868a514",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Femoral-neck fracture 60 yr of age",
+          "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+        },
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "n engl j med 377 21",
+          "sha256": "0bba256d41849d36578e811acfcf478b777545cf3dc0232ab2e4056556f56825"
+        }
+      ]
+    },
+    "study/articles/sentence/bf8c023a14ec0e3af920@bf8c023a14ec0e3af920a24e226240731e2ddca98ad28e6c7a9f751db15a61da": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Clinical criteria for VCID are met",
+      "sha256": "a476e21c1a6ee222e8edd78869591424f7410abc91945b0317bd75e532c000f0",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Previous subtyping of VCID such as",
+          "sha256": "9c6feccd56f6d6d8310b95485844a73f97e0bd6976b482d60d9cc787f1f1279e"
+        }
+      ]
+    },
+    "study/articles/row/b942a728c6650634fed6@b942a728c6650634fed63699b462752fcf23f373241042bde9a4df0bfcdb5293": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Moderate Strong Antiepileptics including gabapentinoids Antidepressants",
+      "sha256": "d1b676cf70022e72f768d1ffcc55871e41543ea7636b2b9a010ea0d93bb2a1ab",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "Avoid concurrent use of 3 CNS-active",
+          "sha256": "3a636e718db66b7727e9e2f40bce3c01fd5b0c5fdd8676e55bceeaf65a6d6277"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
+          "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
+        }
+      ]
+    },
+    "study/articles/sentence/220f4daf132b1fb5c014@220f4daf132b1fb5c01449daebae25d7facc50d6e2234da17ebb82b33425fe90": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid routinely using 2 or more",
+      "sha256": "728ce4ce6d7207d20fc7cd186178b3666113e2f5e23412306dfcd145d3fcf1b1",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "Object drug or class Interacting drug",
+          "sha256": "5d289f87a012960e457c09780d23612e93a3be762f2f7bb799c37eefc766f1d0"
+        }
+      ]
+    },
+    "study/articles/sentence/17f903b1eb339f497239@17f903b1eb339f49723995a02930644742b19f78b1a3e3e6bbb58e0088ff7abf": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "High Strong Warfarin for the treatment",
+      "sha256": "542310a729aaf71c98fa34d967bd9f0cfd92a4e949c22a423c09e312e8584263"
+    },
+    "study/articles/sentence/515b4dfdfc3f94e76e7d@515b4dfdfc3f94e76e7d2449198868e0054869b2e39e88b97eb59581c6a4cb57": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Biological staging with amyloid PET and tau PET",
+      "firstSix": "35 40 In individuals with abnormal",
+      "sha256": "143929207def4b65db0992b4aed35cfca1ebe3e1e01179e883cd044017ec4b70"
+    },
+    "study/articles/sentence/0e5df2e9b91c5e12abbd@0e5df2e9b91c5e12abbdc627b808cda8700c77a91afa15770a861a0e7d9cae36": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Symptoms and signs accompanying hearing loss",
+      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
+    },
+    "study/articles/sentence/a3f7d520c72429d1dfd5@a3f7d520c72429d1dfd5d2b990a5505ec4b6b0334e59391228edb8cba164c814": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: HOSPITALIZATION",
+      "firstSix": "Of persons in the United States",
+      "sha256": "60499ac2a62529c6287e92279afa02c7879cbea8034c7c15ca1ff50e9a46dcd6",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+          "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+          "firstSix": "If there are clear comfort-focused goals",
+          "sha256": "7cdd93a841f005ed478748b22a23f062d80f41ef661cb0ce273af0fc8cfe2e7d"
+        }
+      ]
+    },
+    "study/articles/sentence/5731c9d4d833db529055@5731c9d4d833db5290554285244f877017799edd3c903e09c9b3dd6ace3e8029": {
+      "source": "guidelines/FDA-label-clonidine-hydrochloride-tablets-DailyMed-Unichem-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "When discontinuing therapy with clonidine hydrochloride",
+      "sha256": "70516f57f317503c7c3c9575cde5a9f68d12a5b25b091fcfeac2216b1dd9fb54"
+    },
+    "study/articles/sentence/979f8d8165c4fd5a7fbf@979f8d8165c4fd5a7fbffdde468ee6ced4400fba94703d2f9b6b4a1e3b3c4516": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "For all other candidates for a",
+      "sha256": "6b9e8a1bf790ed90afba9782a1c8ea5e708fb1e71793c8bd1c6010871750d2b8"
+    },
+    "study/articles/sentence/6f316aeb3c4950a4c025@6f316aeb3c4950a4c0252c2e5e81339529ad594033e7ae912f406f20b66769a5": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The 2024 International Working Group Lexicon",
+      "sha256": "da9cdc3732a1d9ab479159ab3bf8030665361b25b4d7df51b6e6ac35530eacc1",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "To summarize the IWG approach allows",
+          "sha256": "09f9ab1dcf780acf04ffcd42bd6143c6386de177a7b2d7fd14bf7c1741c14963"
+        }
+      ]
+    },
+    "study/articles/sentence/4e29821a39011ae07e9c@4e29821a39011ae07e9c51991f454bf87557b5f7025eb6eecf24e06153bf03b3": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Biomarker investigations in cognitively normal individuals",
+      "sha256": "b0cdf7eafbd65364d118a99f27e7da92dbb970195f3d4c946b04f3512826c077"
+    },
+    "study/articles/row/c6e32047ed43ddeb0238@9f81d7eb8766b56a4bd43ef8902c67f853407be607bbddd10d9b744fa56e4cb6": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
       "locator": "PDF p. 23",
       "firstSix": "In apparently asymptomatic patients with severe",
@@ -470246,11 +470314,97 @@
         }
       ]
     },
-    "study/articles/row/e07b3e8764bf7e818fa4@299a874a5e0405f09342eef292722b86167f0ba07f8f40f033862d8a3a3a79f0": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "A Simplified Framework With Examples of",
-      "sha256": "b95aff59c4708146a148c3499ceb25a127b6cd509bfb8c0b86bc01af3e66e0f9"
+    "study/articles/sentence/f3531c58c524f00b113c@f3531c58c524f00b113c30babed6d04bb2e8502f0abd129d218a3cfb3cbd370c": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid except in FDA-approved indications such",
+      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Avoid Moderate Strong History of falls",
+          "sha256": "42a06051fc1d12d11b45200ca539ce1d9c3e8324319b74d8ffcd0be8cf067d85"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 4",
+          "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+          "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
+        }
+      ]
+    },
+    "study/articles/sentence/bb0559c779c6ae84d2ce@bb0559c779c6ae84d2ce217fc4b9141370e5fac217592da60c0454e475b85e67": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Management of anticoagulation therapy before and",
+      "sha256": "aa84e121fe5298ededaf9c51d493c135f339790fa39b7817252c25fab1d5e29e",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 59",
+          "firstSix": "Randomized controlled trials and a meta-analysis",
+          "sha256": "2e690eb365797e2b7d119f9ea3f0733f1c6a12383463e36743f86da07d3d0c33"
+        }
+      ]
+    },
+    "study/articles/sentence/ebd83f825aa7d5a3ccc2@ebd83f825aa7d5a3ccc2700fff6bb6ce4a6fa35df076a99514e4054e6dd9c0ad": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "People should not curtail their sleep",
+      "sha256": "a99f3c2bd7b69965ee1ea178d13c2f192db5e8ed52e822f51c4c107f469d47c5"
+    },
+    "study/articles/sentence/a3a8ed96adc12b051d9e@a3a8ed96adc12b051d9e940c3164eff1d42434f278af897d9ff17ca2eedcb756": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: Recommendations and remarks",
+      "firstSix": "In the following clinical scenarios a",
+      "sha256": "f51a821cee1cf45d1f7dac992e840ddec97dfae0ae2453a90c0ecfa0f0b7db14"
+    },
+    "study/articles/sentence/8780d9ed99ffa66c9b1e@8780d9ed99ffa66c9b1ede93e832871845fc3efaa17dbcedcd9ffe3172b1c3ba": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "2023 American Geriatrics Society Beers Criteria",
+      "sha256": "b42521cf760d1344b215f5b1199e04c33a7dc1fa4cbe716fa7007d23544e6aec"
+    },
+    "study/articles/sentence/c4937e4c38bd9878eac5@c4937e4c38bd9878eac5cc31fd008ec18309b1f04e87b3ae992ab9ea1f8ee0df": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For 95 of the patients best",
+      "sha256": "ee65546dd4ca5bc58c06d36934a8b9cfcc48cac25b561c4b839b7595f4a37600"
+    },
+    "study/articles/sentence/22d4b751adf5ad6192db@22d4b751adf5ad6192dbfb9382104f22a072071afe6cd6e323513c2c6c084c25": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "2023 American Geriatrics Society Beers Criteria",
+      "sha256": "6df11263cf9c155d06711c4d61caac418c787bded647cf1b14b930471f0e425a",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "2023 American Geriatrics Society Beers Criteria",
+          "sha256": "ecca3bad663f76a4448c793ce4f24b4be1deabf115aa4f2f228a8d071d8eb31e"
+        }
+      ]
+    },
+    "study/articles/sentence/e38f74ec5a2f16a3d442@e38f74ec5a2f16a3d442f49403b781a168830723212bb764cf895d2ec3e81d2d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "2023 American Geriatrics Society Beers Criteria",
+      "sha256": "ecca3bad663f76a4448c793ce4f24b4be1deabf115aa4f2f228a8d071d8eb31e"
+    },
+    "study/articles/sentence/3e5c6333963b46fc9141@d8f46b7e7cb87d48b1cff0cbf8edaf7e9d544b04e80ff2bef983c03ebc7b0b10": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "High-gradient AS mean gradient 40 mmHg",
+      "sha256": "27ccc0156a4e2db777ea82b5158efd918a96c22a1132fbc57574f1fe376774d2",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "Stages of AS Stage Definition Valve",
+          "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+        }
+      ]
     }
   },
   "corrections": {
@@ -502480,7 +502634,7 @@
     },
     "study/articles": {
       "issue": "law-2612/sarticle/articles",
-      "change": "aee5a84e19c94a7ebc03e6ed805a21f556d75663c88cded11ffa56456263bf2d"
+      "change": "21364ffa4550b06728a9778c753501e5f672e2a58fe0e371bf8745f42ec027c8"
     },
     "study/law": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04",
