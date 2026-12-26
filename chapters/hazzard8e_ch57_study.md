@@ -18,7 +18,7 @@ Normal aging slows him but leaves him **independent**. Before calling it dementi
 | Visuospatial | Simple construction and simple copy | Mental rotation, complex copy, assembly |
 | Psychomotor | — | Reaction time, psychomotor speed |
 
-Loss of grammar is not normal aging. Test hearing before blaming comprehension.
+Loss of grammar is not normal aging. Test hearing before blaming comprehension. Hearing loss makes him miss spoken words, but does not affect language itself.
 
 **Normal or not**
 
@@ -28,7 +28,7 @@ Loss of grammar is not normal aging. Test hearing before blaming comprehension.
 | **Learning a list** | He learns less, more slowly, but generally keeps the same share after 15 to 30 minutes. | He forgets what he learned, or repeats questions. |
 | **New problems** | Scores fall slightly, but real-world executive functions stay intact. | Bills or multistep errands fail (dysexecutive syndrome).<br>Look for stroke, long heavy drinking, head injury or neurodegenerative disease. |
 | **Attention** | Two things at once may be harder. | He clearly cannot stay with one task (vigilance).<br>Look for illness, pain, drugs, poor sight or hearing, depression, anxiety. |
-| **Blocks and drawings** | Slowness explains part of the loss, but rotation, complex copying and assembly typically worsen even untimed. | Simple copying fails. |
+| **Blocks and drawings** | Slowness explains part of the loss: a low timed score that turns normal without the time limit points to slowing.<br>But rotation, complex copying and assembly typically worsen even untimed. | Simple copying fails. |
 
 The average 85-year-old learns and recalls about half the list items of age 18<span class="study-source-link"> (Harrison 22e, p. 194)</span>. Grouping items by category narrows the age gap in recall, but some older adults do it less. As reactions slow, watch his driving.
 
@@ -45,7 +45,7 @@ First ask him, and someone who sees him regularly, whether he still **manages al
 
 | It is | The patient | Do |
 | --- | --- | --- |
-| **Normal aging** | He is slower but independent, and tests fit his age and education. | If suspicion remains, consider retesting in 6 to 12 months. |
+| **Normal aging** | He is slower but independent, and tests fit his age and education. | Explain and reassure him<span class="study-source-link"> (Ham's 8e, p. 164)</span>.<br>If suspicion remains, consider retesting in 6 to 12 months. |
 | **Subjective cognitive decline** | He feels a decline, but tests are normal. | Retest yearly. |
 | **Mild cognitive impairment (MCI)** | He, a relative or doctor noticed a change.<br>Tests are low for his age and education in **one or more** domains.<br>He is independent, but may need some help with complex tasks (finances, unfamiliar places). | Rule out head injury, cerebrovascular disease, and medical or metabolic illness as the **main** cause. They may still play a smaller part. |
 | **Dementia** | **At least two** domains declined, not better explained by delirium or psychiatric illness.<br>He cannot manage medicines, money, driving or cooking alone.<br>Early Alzheimer disease spares washing and feeding. | Ask which dementia. |
@@ -124,7 +124,7 @@ In people with hypertension aged 50 or older, aiming for a systolic pressure **b
 | What came first | Think of | Remember |
 |---|---|---|
 | **Disinhibited (rude) or apathetic, craves sweets** | Behavioral variant frontotemporal dementia | The frontotemporal group starts gradually, usually in the late 50s to early 60s.<br>Early executive loss sparing memory and visuospatial skills fairly well.<br>**Exam:** **tau**, found in almost half of the group. |
-| **Labored or ungrammatical speech** | Nonfluent aphasia | Often with apraxia of speech.<br>He understands simple but not complex sentences.<br>Usually **tau**. |
+| **Labored or ungrammatical speech** | Nonfluent aphasia | Often with apraxia of speech.<br>He understands simple but not complex sentences.<br>Usually **tau**.<br>**Exam:** **tau** was credited, and on appeal also "14-3-3 protein deposits". In the book, 14-3-3 in spinal fluid helps to diagnose prion disease. |
 | **Fluent speech, words without meaning** | Semantic aphasia | He no longer knows what objects are, but repeats well.<br>Often **TDP-43**. |
 | **Pauses to find words** | Logopenic aphasia | He knows objects, and his grammar usually holds.<br>He repeats single words but not sentences, probably because short-term memory is weak.<br>Usually **Alzheimer disease**. |
 | **One stiff, clumsy, jerking hand** | Corticobasal syndrome | Asymmetric rigidity, dystonia, myoclonus, alien limb, unilateral apraxia, slowly progressive.<br>Tremor, lost coordination or slow word finding may join. Memory usually holds early.<br>Usually **tau**. Alzheimer disease in up to 30% of some series<span class="study-source-link"> (Harrison 22e, p. 3488)</span>. |
@@ -191,7 +191,7 @@ In patients who respond to temporary CSF drainage, shunting improves gait at 3 m
 
 Give a **cholinesterase inhibitor**, donepezil or rivastigmine. It helps thinking at all stages, with limited effect. The rivastigmine patch is approved for mild to moderate dementia with Parkinson disease<span class="study-source-link"> (Exelon label)</span>.
 
-Levodopa and dopamine agonists treat movement and can bring hallucinations, agonists more often. So can anticholinergics. If levodopa or an agonist causes psychosis, **quetiapine or clozapine** can usually control it. Avoid other antipsychotics, because they more often worsen movement.
+Levodopa and dopamine agonists treat movement and can bring hallucinations and confusion, agonists more often. Anticholinergics can also bring hallucinations. If levodopa or an agonist causes psychosis, **quetiapine or clozapine** can usually control it. Avoid other antipsychotics, because they more often worsen movement.
 
 Dementia before the motor signs or within 1 year of them is **dementia with Lewy bodies**. More than 1 year after them it is **Parkinson disease dementia**. Lewy body dementia covers both. Count to the day when failing thinking ends his independence, not to the first hallucination or slowed thinking.
 
@@ -262,7 +262,7 @@ When he later wanders or becomes agitated, look for **infection and pain**. Give
 
 Lecanemab was tested only in people with poor episodic memory<span class="study-source-link"> (van Dyck et al., 2023)</span>. Its benefit is unproven when language leads and recall is normal.
 
-There is little evidence that vitamin E protects thinking.
+There is little evidence that vitamin E protects memory or other thinking. In a large trial it slowed the loss of daily function.
 
 > Current practice (not the book): Exam: high-dose vitamin E slowed functional decline in mild-to-moderate Alzheimer disease, with its risks and benefits still unclear; now: do not offer vitamin E to treat dementia. <span class="study-source-link">— NICE NG97, 2018</span>
 
@@ -295,7 +295,7 @@ Occupational therapy, treating depression and caregiver support may help, and en
 - Chapter prose prints "increased psychomotor speed and reaction time" although the rest of the paragraph and Table 57-1 describe slowing (p. 856).
 - Table 57-3 prints behavioral variant frontotemporal lobar degeneration progression as "Steady, rapid," whereas chapter prose describes gradual progression (p. 864).
 - Table 57-3 prints "Corticobasal degeneration syndrome (CBS)" and lists early recent memory as "Variable, may be severe," whereas chapter prose describes memory as typically well preserved early (p. 865).
-- Chapter prose states cholinesterase inhibitors are labeled only for early-to-moderate Alzheimer disease, whereas donepezil and the rivastigmine patch include severe disease (p. 870).
+- Chapter prose gives the cholinesterase inhibitors for early-to-moderate Alzheimer disease<span class="study-source-link"> (p. 870)</span>. The book's own Table 59-7 lists donepezil and the rivastigmine patch for severe disease too<span class="study-source-link"> (<a href="?chapter=59#p912">Ch. 59, pp. 912–913</a>)</span>.
 - Under the 1-year rule, the text writes "motor symptoms occurring after the onset of dementia (or within one year of motor symptom onset)" rather than dementia occurring within 1 year of motor onset (p. 870).
 - Chapter prose counts a pathogenic mutation toward probable behavioral variant frontotemporal dementia, whereas the 2011 international consensus criteria (Rascovsky) class histopathology or a pathogenic mutation as definite frontotemporal lobar degeneration (p. 873).
 - Chapter prose links roughly 30% to 40% of FTLD cases to genetic mutations, whereas Harrison's textbook (p. 3486) puts autosomal dominant inheritance at 10% to 20% (p. 873).
@@ -309,15 +309,15 @@ Occupational therapy, treating depression and caregiver support may help, and en
 | What normal aging slows | New learning, word finding and reaction time.<br>Delayed recall is tested after 15 to 30 minutes.<br>Less is recalled, but the share kept is generally stable. | <span class="study-source-link"><a href="?chapter=57#p855">p. 855</a></span> · <span class="exam-chip">2020</span> |
 | Mild cognitive impairment (MCI) | One or more domains are impaired, but daily independence is preserved, though he may need some help with complex tasks.<br>Typically 1 to 1.5 standard deviations (SD) below the norm. There is no formal cutoff. | <span class="study-source-link"><a href="?chapter=57#p868">p. 868</a>, <a href="?chapter=57#p869">p. 869</a></span> · <span class="exam-chip">2020</span> |
 | Parkinson or Lewy body dementia | Parkinson disease dementia (PDD): dementia comes over 1 year after the motor signs.<br>Dementia with Lewy bodies (DLB): dementia comes before them, or within 1 year. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a></span> · <span class="exam-chip">2025</span> |
-| Drug for Parkinson disease dementia | A cholinesterase inhibitor. The rivastigmine patch is approved for mild to moderate dementia.<br>Dopaminergic and anticholinergic drugs may provoke hallucinations. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a></span> · <span class="exam-chip">2025</span> |
+| Drug for Parkinson disease dementia | A cholinesterase inhibitor. The rivastigmine patch is approved for mild to moderate dementia.<br>Dopaminergic and anticholinergic drugs may provoke hallucinations. | <span class="study-source-link"><a href="?chapter=61#p948">Ch. 61, p. 948</a>, Exelon label, 2024</span> · <span class="exam-chip">2025</span> |
 | Creutzfeldt-Jakob disease (CJD) | It advances within months. The sporadic form is mostly diagnosed in the 60s (typical range 40 to 80).<br>Later signs: hyperreflexia, incoordination, abnormal saccades, incontinence.<br>Care is hospice and support. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Behavioral variant frontotemporal dementia (FTD) | Executive function fails early, and the Mini-Mental State Examination (MMSE) is often normal.<br>At least three of six core features make the diagnosis possible, not yet probable. | <span class="study-source-link"><a href="?chapter=57#p873">p. 873</a></span> · <span class="exam-chip">2024</span> |
+| Behavioral variant frontotemporal dementia (FTD) | Executive function fails early, and the Mini-Mental State Examination (MMSE) is often normal.<br>At least three of six core features make the diagnosis possible, not yet probable. | <span class="study-source-link"><a href="?chapter=57#p873">p. 873</a>, <a href="?chapter=63#p982">Ch. 63, p. 982</a></span> · <span class="exam-chip">2024</span> |
 | Nonfluent primary progressive aphasia (PPA) | Usually tau. Speech is labored or loses grammar, often with apraxia of speech.<br>Simple phrases are understood, complex ones are not. | <span class="study-source-link"><a href="?chapter=57#p873">p. 873</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Corticobasal syndrome (CBS) | Asymmetric rigidity, myoclonus, alien limb and unilateral apraxia.<br>It starts on average in the early 60s. | <span class="study-source-link"><a href="?chapter=57#p874">p. 874</a></span> · <span class="exam-chip">2025</span> |
 | Normal pressure hydrocephalus and shunt | Gait, continence and thinking fail. A shunt works best with the full triad.<br>Walking was better in 83% at 6 months. After 5 years it still was in 39% of survivors. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2020</span> |
 | Syphilitic dementia | It generally comes 5 to 25 years after infection.<br>Hallucinations, delusions, ataxia, strokes or global decline. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2025</span> |
 | Probable dementia with Lewy bodies | Dementia with two or more core features, or one with an indicative biomarker.<br>Visual hallucinations with an MMSE above 20 favor it over Alzheimer disease. | <span class="study-source-link"><a href="?chapter=57#p871">p. 871</a></span> |
-| Alzheimer disease drugs by stage | Cholinesterase inhibitors: early to moderate. Memantine: moderate to severe.<br>Current labels extend donepezil and the rivastigmine patch to severe disease. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a></span> |
+| Alzheimer disease drugs by stage | Cholinesterase inhibitors: early to moderate. Memantine: moderate to severe.<br>Current labels extend donepezil and the rivastigmine patch to severe disease. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a>, <a href="?chapter=59#p912">Ch. 59, p. 912</a>, <a href="?chapter=59#p913">Ch. 59, p. 913</a></span> |
 | Alzheimer dementia | At least two cognitive domains, enough to impair daily independence.<br>The pathology often begins 20 years or more before dementia. | <span class="study-source-link"><a href="?chapter=57#p862">p. 862</a></span> |
 | Memory and naming in Alzheimer disease | Recall and recognition both fail. Phonemic cues are unlikely to help naming.<br>Test with a list of at least 10 words with recognition, plus story recall. | <span class="study-source-link">p. 863, p. 867</span> |
 | Vascular dementia | A deficit in at least one domain that itself, not weakness or sensory loss from a stroke, takes away daily function.<br>Alzheimer disease occurs with it in 20% to 40% of patients with dementia. | <span class="study-source-link"><a href="?chapter=57#p872">p. 872</a></span> |
