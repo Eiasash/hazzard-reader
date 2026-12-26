@@ -381,7 +381,7 @@ Romosozumab then denosumab (24 mo) | 75% | p. 777
 ```flow
 Very high fracture risk (T-score < -3.5, fracture with T-score < -2.5, or 2-yr bisphosphonate failure) (p. 776)?
 yes: Give teriparatide, for no longer than 2 years. An antiresorptive drug must follow it, to keep the bone that was gained.
-no: Give an antiresorptive drug. After 3 to 5 years on a bisphosphonate, a patient at low or moderate risk of fracture may take a drug holiday. A patient at high risk may gain from going on. Never stop denosumab without another antiresorptive drug to follow it. Its protection is gone 12 months after stopping, and the risk of fracture then rises markedly in patients with an earlier vertebral fracture.
+no: Give an antiresorptive drug. After 3 to 5 years on a bisphosphonate, a patient at low or moderate risk of fracture may take a drug holiday. A patient at high risk may gain from going on. Never stop denosumab without another antiresorptive drug to follow it. The book describes loss of effect by 12 months. Vertebral fractures have occurred as early as seven months after the last injection. Prior vertebral fracture increases the risk of multiple fractures.
 On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with X-rays of both femurs (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
 ```
 

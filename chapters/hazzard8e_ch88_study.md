@@ -344,7 +344,7 @@ Increasing **physical activity and exercise** is among the most effective treatm
 
 | Line | Agents | Older-adult considerations |
 | --- | --- | --- |
-| First-line | **Selective serotonin reuptake inhibitors (SSRIs)**: sertraline, citalopram; avoid paroxetine, which is strongly anticholinergic<span class="study-source-link"> (Hazzard p. 930; AGS Beers Criteria, 2023)</span> | Preferred in ischemic heart disease, conduction defects, benign prostatic hyperplasia (BPH), or uncontrolled glaucoma where tricyclics are hazardous |
+| First-line | **Selective serotonin reuptake inhibitors (SSRIs)**: sertraline, citalopram; avoid paroxetine, which is strongly anticholinergic<span class="study-source-link"> (AGS Beers Criteria, 2023)</span> | Preferred in ischemic heart disease, conduction defects, benign prostatic hyperplasia (BPH), or uncontrolled glaucoma where tricyclics are hazardous |
 | Second-line | **Mirtazapine**, venlafaxine, bupropion | In depressed cancer patients, mirtazapine treats mood, appetite, and sleep in one drug with minimal side effects |
 | Third-line | Nortriptyline, desipramine; monoamine oxidase inhibitors (MAOIs) | Tricyclics reserved for severe melancholic depression (poorly tolerated); MAOIs limited by dietary and drug restrictions |
 

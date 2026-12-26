@@ -190,7 +190,7 @@ CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or 
 | Severity scale | Core criteria and key thresholds | Risk strata and site of care |
 | --- | --- | --- |
 | Pneumonia Severity Index (PSI) | Age-weighted score plus comorbidities, exam, labs, and oxygenation | 30-day mortality: I (≤50 y, no risks) 0.1%, II (≤70 pts) 0.6%, III (71–90) 2.8%, IV (91–130) 8.2%, V (>130) 29.2% |
-| CURB-65 | 1 pt each: Confusion, urea >44 mg/dL, blood urea nitrogen (BUN) >20 mg/dL or >7 mmol/L, respiratory rate ≥30/min, systolic blood pressure (SBP) <90 or diastolic blood pressure (DBP) ≤60 mm Hg, age ≥65 y | Mortality: 0–1 = 0.7%–2.1% (outpatient), 2 = 9.2% (consider hospital), 3 = 15% (admit), 4–5 = >40% (admit, consider ICU) |
+| CURB-65 | Add a point for each item.<br>**C** Confusion.<br>**U** Urea >44 mg/dL or blood urea nitrogen (BUN) >20 mg/dL. Count this once. In SI units, urea above 7 mmol/L qualifies.<br>**R** Respiratory rate ≥30/min.<br>**B** Systolic blood pressure (SBP) <90 or diastolic blood pressure (DBP) ≤60 mm Hg.<br>**65** Age ≥65 years. | **0–1 points.** Mortality 0.7%–2.1%. Outpatient care may be possible.<br>**2 points.** Mortality 9.2%. Consider admission.<br>**3 points.** Mortality 15%. Admit.<br>**4–5 points.** Mortality above 40%. Admit and consider intensive care. |
 | Severity of Community-Acquired Pneumonia (SCAP) | Major: **arterial pH <7.30** (13 pts), SBP <90 mm Hg (11 pts). Minor: respiratory rate >30 (9), partial pressure of arterial oxygen (PaO₂) <54 or PaO₂/fraction of inspired oxygen (FiO₂) <250 (6), confusion, BUN >30, multilobar radiograph, age ≥80 (5 each) | Low 0–1 (<10 pts), intermediate 2 (10–19 pts), high 3–4 (>20 pts) for ventilation or inotropes |
 | SMART-COP (SBP, multilobar, albumin, respiratory rate, tachycardia, confusion, oxygenation, pH) | SBP <90 (2), PaO₂ <60 or oxygen saturation (SpO₂) ≤90% or PaO₂/FiO₂ <250 at age ≥50 (2), arterial pH <7.35 (2), multilobar, albumin <3.5 g/dL, respiratory rate ≥30 at ≥50 y, heart rate ≥125, confusion (1 each) | Low 0–2, moderate 3–4, high 5–6, very high ≥7 for vasopressors or respiratory support |
 | American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) ICU criteria | Major: mechanical ventilation or septic shock. Minor: SBP <90 needing fluids, ≥2 lobes, respiratory rate ≥30, confusion, urea ≥45, PaO₂/FiO₂ ≤250, WBC <4,000, platelets <100,000, temp <36 °C, metabolic acidosis, lactate >3 mmol/L (>27 mg/dL), hyponatremia, hyperglycemia in a nondiabetic, alcohol intake | Intensive care admission for 1 major or 3 minor criteria |
@@ -439,12 +439,14 @@ Give preventive therapy for recent conversion within 2 years or radiographic cha
 
 ### Active tuberculosis regimens
 
-Active TB uses four first-line drugs: isoniazid, rifampin, pyrazinamide, and ethambutol. Take doses fasting if tolerated, or with food rather than splitting doses. Give all four drugs for 2 months, dropping ethambutol once susceptibility is proven. Then give 4 months of isoniazid and rifampin for a **6-month total course**; a 4-month regimen of isoniazid, rifapentine, moxifloxacin, and pyrazinamide is an alternative for drug-susceptible pulmonary TB<span class="study-source-link"> (ATS/CDC/ERS/IDSA, 2025)</span>.
+Active TB uses four first-line drugs: isoniazid, rifampin, pyrazinamide, and ethambutol. Take doses fasting if tolerated, or with food rather than splitting doses. Give all four drugs for 2 months, dropping ethambutol once susceptibility is proven. Then give 4 months of isoniazid and rifampin for a **6-month total course**.
 
 Extend continuation to 7 months (9 months total) if pyrazinamide is omitted. Also extend to 9 months for cavitary disease with a positive month-2 culture (10% of cases). Add pyridoxine 10 to 50 mg/day for neuropathy risk:
 
 - Alcoholism or malnutrition
 - Diabetes or renal failure
+
+**Four-month alternative for eligible patients with drug-susceptible pulmonary TB.** Give isoniazid, rifapentine, pyrazinamide and moxifloxacin daily for 8 weeks. Stop pyrazinamide and continue isoniazid, rifapentine and moxifloxacin daily for 9 more weeks<span class="study-source-link"> (ATS/CDC/ERS/IDSA, 2025, Table 1)</span>.
 
 In untreated HIV coinfection, time antiretroviral therapy (ART) by CD4 count and site. Start ART within 2 weeks if CD4 is below 50 cells/µL without central nervous system (CNS) TB. Start at 8 to 12 weeks if CD4 is 50 cells/µL or higher, or if CNS TB exists. Substitute rifabutin for rifampin when using protease inhibitors.
 

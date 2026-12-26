@@ -431,7 +431,7 @@ For symptomatic HF with LVEF ≥45% and BMI ≥30 kg/m², consider semaglutide o
 
 **No HFpEF drug trial conclusively lowered all-cause mortality alone.** In Hazzard, only SGLT2 inhibitors showed major trial benefit, while other agents remain largely empiric.
 
-> Current practice (not the book): Exam: in HFpEF, SGLT2 inhibitors can be considered to reduce HF admissions; an MRA may help. Now: both an SGLT2 inhibitor and an MRA (spironolactone or finerenone) are recommended in every symptomatic patient. <span class="study-source-link">— ESC, 2026</span>
+> Current practice (not the book): Exam: in HFpEF, consider an SGLT2 inhibitor to reduce admissions. An MRA may help. Now: for symptomatic HFpEF, use both if eligible. Check kidney function and potassium before choosing spironolactone or finerenone, and check the renal limits for each drug. <span class="study-source-link">— ESC, 2026</span>
 
 **HFpEF drug trials, primary outcomes, and clinical role**
 

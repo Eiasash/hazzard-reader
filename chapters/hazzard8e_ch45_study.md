@@ -138,7 +138,7 @@ Low preload and vigorous contraction of an underfilled ventricle trigger the **B
 
 **Carotid sinus hypersensitivity (CSH)** reflects exaggerated baroreceptor firing in older men. Risk factors include coronary artery disease (CAD), hypertension, neck radiotherapy, digoxin, beta-blockers, and alpha-methyldopa. Head turning or tight collars trigger episodes.
 
-Diagnose CSH with monitored sequential unilateral carotid sinus massage for 5 to 10 seconds. Avoid massage with carotid bruits, occlusion, heart block, or recent stroke or MI within 3 months. Routine carotid Doppler ultrasound is unnecessary.
+Diagnose CSH with monitored sequential unilateral carotid sinus massage for 5 to 10 seconds. Avoid massage with carotid bruits, occlusion or heart block. Also avoid it after a transient ischemic attack, stroke or myocardial infarction in the past 3 months. Routine carotid Doppler ultrasound is unnecessary.
 
 CSH means asystole **≥3 seconds**, an SBP drop >50 mm Hg, or both. Reproducing spontaneous syncope confirms carotid sinus syndrome (CSS). One-third have coexisting OH or vasovagal syncope, and about half sustain injury or fracture.
 
@@ -324,7 +324,7 @@ Electronystagmography (ENG) with caloric testing, rotational chair, and computer
 Ask about timing, triggers and drugs. Check postural blood pressure, vision, hearing and neck movement. If the patient feels faint, work it up as syncope
 Vertigo present: are focal brainstem signs or vertical non-suppressible nystagmus present (pp. 673–674)?
 yes: Suspect a lesion in the brainstem or cerebellum, and order an MRI or MRA of the brain rather than a CT
-no: Work up a peripheral vertigo by its trigger. If a position triggers it, do the Dix-Hallpike test with the head turned 45 degrees. If hearing loss fluctuates or grows slowly, order audiometry for Ménière disease or acoustic neuroma
+no: Stroke remains possible. In continuous acute vertigo with nystagmus, a trained examiner should use HINTS and test hearing. Without nystagmus, assess gait. A central or uncertain HINTS result warrants MRI. For brief positional spells, use Dix-Hallpike with the head turned 45 degrees. If hearing loss fluctuates or progresses, order audiometry for Ménière disease or acoustic neuroma.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard p. 666</a> · <a href="?chapter=45#p673">pp. 673–675</a> · <a href="?chapter=45#p674">Figure 45-1 (p. 674)</a> · Harrison 22e, Table 24-1 (p. 163) · GRACE-3, 2023 · American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017</p>
@@ -352,14 +352,14 @@ Reserve medications for disabling orthostatic or postprandial hypotension that p
 
 | Medication | Typical dose | Clinical caveats |
 | --- | --- | --- |
-| Midodrine | 2.5 to 10 mg three times daily | Approved for OH; last dose 3 to 4 hours before bed |
+| Midodrine | 2.5 to 10 mg three times daily | Approved for OH. Take the last dose 3 to 4 hours before bed. Avoid in urinary retention or severe organic heart disease. |
 | Droxidopa | 100 to 600 mg three times daily | Norepinephrine precursor; not approved in Israel or Europe; monitor supine hypertension |
-| Fludrocortisone | 0.1 to 0.5 mg/day | Volume expander; monitor supine hypertension and hypokalemia |
+| Fludrocortisone | Exam: 0.1 to 0.5 mg/day. Now: 0.05 to 0.2 mg once daily. | Avoid in heart failure. It expands volume. Monitor for supine hypertension and hypokalemia. |
 | Pyridostigmine | 30 to 60 mg two or three times daily | Modest upright benefit without raising supine pressure |
 | Morning caffeine | 250 mg (2 cups brewed) | For severe orthostatic or postprandial hypotension |
 | Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | Small single-dose study only (Jansen, 1989), not a routine regimen |
 
-> Current practice (not the book): Exam: fludrocortisone 0.1 to 0.5 mg daily. Now: 0.05 to 0.2 mg daily, and none in heart failure; midodrine is the safer drug. <span class="study-source-link">— Wieling, Lancet Neurol, 2022; American Heart Association, 2024; Ham's 8e, ch. 36</span>
+> Current practice (not the book): Exam: the book gives a higher maximum dose of fludrocortisone. Now: avoid it in heart failure. Before choosing midodrine, check for urinary retention and severe organic heart disease. <span class="study-source-link">— Wieling, Lancet Neurol, 2022; American Heart Association, 2024; Ham's 8e, ch. 36</span>
 
 ### Carotid sinus syndrome and cardiac syncope
 

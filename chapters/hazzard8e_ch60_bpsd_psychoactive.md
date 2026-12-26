@@ -334,9 +334,9 @@ Aside from depression, antidepressants are also used to treat other NPS, includi
 | Desvenlafaxine | 50 | 100 | Dizziness, dry mouth, insomnia, decreased appetite, GI distress, dose-dependent hypertension, elevated cholesterol and triglycerides, hyponatremia |
 | **OTHER** |  |  |  |
 | Mirtazapine | 7.5 | 30–45 | Dry mouth, GI distress, dizziness, QT prolongation, elevated cholesterol and triglycerides, weight gain, increased appetite, sedation |
-| Bupropion XL | 150 | 450 | Mild anticholinergic effects, hypotension, high sedation, slight sexual dysfunction, serotonin syndrome, increased appetite, dry mouth |
-| Bupropion SR | 100 | 150 BID | ″ |
-| Bupropion IR | 75 | 150 TID | ″ |
+| Bupropion XL | 150 | 450 | **Correction.** Bupropion rarely causes sexual dysfunction and lacks the usual anticholinergic, sedating and orthostatic effects. It can cause dry mouth, insomnia and agitation. Seizure risk rises with the dose. *[sic — The printed list reads “Mild anticholinergic effects, hypotension, high sedation, slight sexual dysfunction, serotonin syndrome, increased appetite, dry mouth”.]* |
+| Bupropion SR | 100 | 150 BID | **Correction.** Bupropion rarely causes sexual dysfunction and lacks the usual anticholinergic, sedating and orthostatic effects. It can cause dry mouth, insomnia and agitation. Seizure risk rises with the dose. *[sic — The printed ditto mark repeats the incorrect XL list.]* |
+| Bupropion IR | 75 | 150 TID | **Correction.** Bupropion rarely causes sexual dysfunction and lacks the usual anticholinergic, sedating and orthostatic effects. It can cause dry mouth, insomnia and agitation. Seizure risk rises with the dose. *[sic — The printed ditto mark repeats the incorrect XL list.]* |
 | **PREFERRED TRICYCLIC ANTIDEPRESSANTS** |  |  |  |
 | Nortriptyline | 10–25 | 75–150 | Therapeutic window 50–150 ng/mL; anticholinergic effects, hypotension, sedation, sexual dysfunction, slight weight gain |
 | Desipramine | 10–25 | 50–150 | Therapeutic window 150–300 ng/mL; mild anticholinergic effects, hypotension, slight GI distress, sedation, sexual dysfunction, slight weight gain |

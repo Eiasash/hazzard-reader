@@ -65,8 +65,8 @@ Post-implant understanding requires practice and depends on neural function and 
 **Algorithm — presbycusis evaluation and auditory rehabilitation (p. 493)**
 
 ```flow
-The patient has trouble hearing speech in noise. Screen with the HHIE-S -> Do pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex and word recognition -> Fit a digital hearing aid, which improves hearing up to about 3000 Hz -> Does the poorer ear still recognize less than 60% of sentences with the aid, in quiet or in noise?
-yes: Refer for a cochlear implant, which stimulates the auditory nerve directly
+The patient has trouble hearing speech in noise. Screen with the HHIE-S -> Do pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex and word recognition. -> Fit a digital hearing aid, which improves hearing up to about 3000 Hz. -> Is the four-frequency pure-tone average at least 60 dB in one or both ears, with poor speech understanding despite hearing aids?
+yes: Refer for a cochlear implant evaluation. An implant stimulates the auditory nerve directly.
 no: Improve the fit of the aid and its use. Test with QuickSIN, speak slowly and reduce background noise
 ```
 

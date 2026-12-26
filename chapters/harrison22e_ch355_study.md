@@ -52,14 +52,14 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 
 | Ascitic fluid metric (pp. 2715–2716) | Cutoff & interpretation | Clinical implication |
 | :--- | :--- | :--- |
-| **SAAG** (serum albumin − ascitic albumin) | **>1.1 g/dL** = portal hypertension; **<1.1 g/dL** = non–portal (malignancy, infection/TB) | Replaces transudate/exudate classification |
-| **Ascitic total protein** (with SAAG >1.1) | **<2.5 g/dL** = cirrhosis; **>2.5 g/dL** = **cardiac ascites**; **<1.5 g/dL** = **high SBP risk** | Perform diagnostic tap at first presentation and on hospitalization |
-| **Absolute PMN count** | **>250/μL** = **spontaneous bacterial peritonitis (SBP)** | Inoculate blood culture bottles at bedside; **>2 organisms** → suspect **secondary peritonitis** (perforated viscus) |
+| **SAAG** (serum albumin − ascitic albumin) | **≥1.1 g/dL** suggests portal hypertension. Below 1.1 g/dL, consider a nonportal cause such as cancer or tuberculosis. | The gradient replaces the transudate/exudate distinction. |
+| **Ascitic total protein** when the gradient is high | **<2.5 g/dL** favors cirrhosis. **≥2.5 g/dL** suggests a cardiac cause. **<1.5 g/dL** means high risk of spontaneous bacterial peritonitis (SBP). | Perform a diagnostic tap at first presentation and on admission. |
+| **Ascitic neutrophils (PMNs)** | **≥250/µL** meets the cell count criterion for SBP. | Inoculate blood culture bottles at the bedside. With a raised count, multiple organisms suggest a secondary source such as a perforated viscus. |
 
 <p data-content-block="how-to-read"><strong>How to read the ascitic fluid cut-offs</strong></p>
 
 * **What it is for:** classifies new ascites at the first diagnostic tap by its cause and checks for infection.
-* **The cut-offs:** serum-ascites albumin gradient (SAAG, serum minus ascitic albumin) over 1.1 g/dL means portal hypertension, under 1.1 g/dL a non-portal cause (cancer, infection such as tuberculosis); with SAAG over 1.1, ascitic protein under 2.5 g/dL points to cirrhosis and over 2.5 g/dL to cardiac ascites, and under 1.5 g/dL marks high risk of spontaneous bacterial peritonitis (SBP); neutrophils over 250/µL means SBP.
+* **SAAG ≥1.1 g/dL** suggests portal hypertension.<br>**Ascitic protein ≥2.5 g/dL** with a high gradient favors cardiac ascites.<br>**Protein <2.5 g/dL** with a high gradient favors cirrhosis.<br>**Protein <1.5 g/dL** raises the risk of spontaneous bacterial peritonitis (SBP).<br>**Neutrophils ≥250/µL** meet the cell count criterion for SBP.
 * **What it means:** tap at first presentation and on every admission; SBP is treated at once; more than two organisms suggest secondary peritonitis from a perforation.
 * **Exam trap:** the SAAG replaces the old transudate/exudate split; heart failure gives a high SAAG with high protein, cirrhosis a high SAAG with low protein.
 * **Memory hook:** "**1.1** for the **gradient**, **2.5** for the **protein**, **250** for the **pus** cells".
@@ -68,7 +68,7 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 - **Spontaneous bacterial peritonitis (SBP, pp. 329, 2716).** Gut bacteria, often *Escherichia coli*, can enter ascitic fluid without an abdominal source. Up to 30% of hospitalized patients with cirrhosis and ascites develop SBP, with 25% in-hospital mortality. Fever and pain may be absent. <br><br>Perform **diagnostic paracentesis within 12 hours of admission** and inoculate blood culture bottles at the bedside. Chapter 53 uses **≥250 neutrophils/µL**. Multiple organisms with an elevated count suggest a secondary source. <br><br>Start antibiotics promptly for suspected SBP. A third-generation cephalosporin for five days is typical for a susceptible infection with clinical improvement. Consider local resistance in hospital-acquired infection. Intravenous albumin (1.5 g/kg on day 1 and 1 g/kg on day 3) reduces renal failure and improves survival. <br><br>Give prophylaxis **at presentation with upper gastrointestinal bleeding**. June 2025 Q117 accepted a history of variceal bleeding, but the chapter ties this indication to the acute bleed. After recovery from SBP, give a quinolone to prevent recurrence.
 - **Hepatorenal syndrome (HRS, p. 2716):** Functional renal vasoconstriction without intrinsic pathology (~10% of advanced cirrhosis/ALF). AKI = Cr rise **≥0.3 mg/dL over 48 h** or **≥50% above baseline**. **HRS-AKI** (formerly type 1: rapid decline) has worse prognosis than **HRS-CKD** (formerly type 2: stable reduced GFR). <br><br>**Diagnosis requires stopping diuretics and giving IV albumin 1 g/kg/d for 48 h without improvement**, while excluding volume depletion, intrinsic AKI (ATN, AIN, GN), and obstruction. <br><br>Treat with vasoconstrictors (**terlipressin** first-line; low-dose **norepinephrine** in ICU if unavailable; **midodrine + octreotide + IV albumin** third-line); RRT if refractory; **liver transplantation** is definitive therapy and typically restores renal function (p. 2716).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Never skip admission paracentesis because the abdomen is nontender or afebrile—<strong>SBP commonly presents silently</strong> (p. 2716). Also do not confuse <strong>cardiac ascites</strong> (SAAG &gt;1.1 g/dL, <strong>protein &gt;2.5 g/dL</strong>) with cirrhosis (protein &lt;2.5 g/dL), and never start diuretics in suspected HRS (<strong>stop diuretics</strong> and give albumin challenge, pp. 2715–2716).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Never skip admission paracentesis because the abdomen is nontender or afebrile—<strong>SBP commonly presents silently</strong> (p. 2716). Also do not confuse <strong>cardiac ascites</strong> (SAAG ≥1.1 g/dL, <strong>protein ≥2.5 g/dL</strong>) with cirrhosis (protein &lt;2.5 g/dL), and never start diuretics in suspected HRS (<strong>stop diuretics</strong> and give albumin challenge) [pp. 328–329, 2715–2716].</p></div>
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Three IV albumin protocols in cirrhosis</strong></summary><div class="memory-hook-body"><ul><li><strong>LVP ≥5 L:</strong> <strong>6–8 g/L removed</strong> (25% albumin) to prevent circulatory dysfunction (p. 2715).</li><li><strong>SBP:</strong> <strong>1.5 g/kg day 1 + 1.0 g/kg day 3</strong> with 5-day 3rd-gen cephalosporin (p. 2716).</li><li><strong>HRS-AKI challenge:</strong> <strong>1 g/kg/d × 48 h</strong> after stopping diuretics to exclude volume depletion (p. 2716).</li></ul></div></details>
 
@@ -113,7 +113,7 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 | Mortality per variceal hemorrhage / median survival after decompensation | 20–30% per bleed / <2 years | p. 2713 · 2024 |
 | Restrictive RBC transfusion in acute variceal bleed | Start Hb <7 g/dL; target 7–9 g/dL | p. 2714 |
 | Post-TIPS hepatic encephalopathy rate | Up to 20% (higher in older adults) | p. 2714 |
-| Ascitic fluid SAAG, cardiac protein, SBP risk & PMN cutoffs | SAAG >1.1 g/dL; cardiac protein >2.5; SBP risk <1.5; PMN >250/μL | pp. 2715–2716 · 2026, 2024 |
+| Ascitic fluid | Portal hypertension at SAAG ≥1.1 g/dL. With a high gradient, protein ≥2.5 g/dL suggests a cardiac cause. Protein <1.5 g/dL raises SBP risk. The SBP cell count is ≥250 neutrophils/µL. | <span class="study-source-link">pp. 328–329, 2715–2716 · 2026, 2024</span> |
 | Ascites sodium limit & max spironolactone / furosemide | 2 g/d Na; 400 mg/d / 160 mg/d | p. 2715 · 2025 |
 | Albumin dosing (LVP ≥5 L / SBP / HRS-AKI diagnostic challenge) | 6–8 g/L / 1.5 g/kg d1 + 1.0 g/kg d3 / 1 g/kg/d × 48 h | pp. 2715–2716 |
 | HE lactulose stool target & rifaximin dose | 2–3 soft stools/d; rifaximin 550 mg PO bid | p. 2717 |
@@ -128,7 +128,7 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-aaf51ceb70488796bdcb790d"><span>June 2026 Basic Q137</span> Admission diagnostic paracentesis and IV ceftriaxone for silent SBP (pp. 2715–2716)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ec84dec372f58abc0a8594d6"><span>June 2025 Basic Q117</span> Qualifying indications for SBP antibiotic prophylaxis (variceal bleeding) (pp. 2714, 2716)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3f128545fc43247949026d44"><span>June 2025 Basic Q113</span> Refractory cirrhotic ascites despite maximal spironolactone and furosemide (p. 2715)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f7153b9addb77b1c5fd37ae0"><span>September 2024 Basic Q120</span> Interpreting SAAG &gt;1.1 g/dL, cardiac ascites protein, and SBP protein risk (p. 2715)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f7153b9addb77b1c5fd37ae0"><span>September 2024 Basic Q120</span> Interpreting the albumin gradient, ascitic protein and infection risk (pp. 328–329, 2715)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-116b6d95fc7148bc9c1ae24b"><span>September 2024 Basic Q125</span> Acute variceal hemorrhage mortality (20–30%), monitoring, and antibiotics (pp. 2713–2714)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6532276e55096c3ac357c40b"><span>September 2024 Basic Q135</span> MRCP for PSC vs HCV cirrhosis rate and AMA sensitivity in PBC (pp. 2710–2712)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-97172bb8c8b5a1c13361eeb3"><span>September 2024 Basic Q141</span> Glucocorticoid threshold (DF &gt;32) and 28-day course in alcoholic hepatitis (pp. 2709–2710)</a></p>
@@ -149,7 +149,7 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 
 <details class="study-self-check" data-check-key="h355:recall-3"><summary>How do SAAG, total protein, and PMN count separate cirrhotic ascites, cardiac ascites, malignant ascites, and SBP?</summary>
 
-<strong>SAAG &gt;1.1 g/dL</strong> indicates portal hypertension (<strong>protein &lt;2.5 g/dL</strong> = cirrhosis; <strong>protein &gt;2.5 g/dL</strong> = cardiac ascites; <strong>protein &lt;1.5 g/dL</strong> = high SBP risk). <strong>SAAG &lt;1.1 g/dL</strong> indicates malignancy or infection. <strong>Absolute PMNs &gt;250/μL</strong> diagnoses SBP (treat 5 d IV 3rd-gen cephalosporin + albumin days 1 &amp; 3); <strong>&gt;2 organisms</strong> suggests secondary peritonitis. (Harrison 22e, pp. 2715–2716)
+<strong>SAAG ≥1.1 g/dL</strong> suggests portal hypertension.<br><strong>SAAG &lt;1.1 g/dL</strong> suggests a nonportal cause such as cancer or infection.<br>With a high gradient, <strong>protein &lt;2.5 g/dL</strong> favors cirrhosis.<br><strong>Protein ≥2.5 g/dL</strong> favors cardiac ascites.<br><strong>Protein &lt;1.5 g/dL</strong> raises SBP risk.<br><strong>Neutrophils ≥250/µL</strong> support SBP if there is no secondary source. [pp. 328–329, 2715–2716]
 
 </details>
 
