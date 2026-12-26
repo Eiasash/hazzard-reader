@@ -2,28 +2,85 @@
 
 # Anemia and Polycythemia
 
-**Anemia affects 11% of community-dwelling adults and up to 40% of nursing home residents older than 65 years, independently predicting death, hospitalization, and frailty, and is frequently multifactorial.** Pairing the absolute reticulocyte count with the mean corpuscular volume (MCV) and blood smear separates impaired marrow production (≥75% of anemias) from hemolysis or bleeding, while serum erythropoietin (EPO) and *JAK2* testing anchor the workup of polycythemia once hypoxemia is excluded.
+**Is the marrow responding to the anemia?** Start with the absolute reticulocyte count. If it is high, look for bleeding or hemolysis. If it is too low for the degree of anemia, use the mean corpuscular volume (MCV) and blood smear to identify the cause.
+
+Above age 65, anemia affects 11% of people living in the community and up to 40% of nursing home residents. It is associated with death, hospitalization and frailty. Several causes often coexist.
+
+**If hemoglobin is high**, check for hypoxemia. Serum erythropoietin (EPO) and *JAK2* testing then help distinguish secondary polycythemia from polycythemia vera.
 
 ## Erythropoiesis, EPO physiology, and anemia compensation
 
-- **Normal red cell lifecycle:** Hematopoietic stem cells commit to a common erythroid/megakaryocytic progenitor requiring **GATA-1** and **FOG-1** transcription factors. The **pronormoblast** (first morphologically recognizable precursor) divides 4–5 times to yield **16–32 mature red blood cells** (8 µm, anucleate biconcave disks maximizing surface area for O₂ delivery). Red cells circulate **100–120 days**, so **0.8–1%** are replaced daily.
-- **EPO synthesis and hypoxia sensing:** Peritubular capillary lining cells in the kidney (plus a small hepatocyte fraction) secrete the glycoprotein **EPO** (plasma half-life **6–9 h**; normal plasma level **10–25 U/L**, Fig. 66-2: **9–26 mU/mL**). Under normoxia, **HIF-1α** is proline-hydroxylated, ubiquitinated, and degraded by the proteasome; under hypoxia, hydroxylation stops and HIF-1α translocates to the nucleus to upregulate the *EPO* gene.
-- **Response to anemia and aging/CKD blunting:** When hemoglobin falls below **100–120 g/L (10–12 g/dL)**, plasma EPO rises logarithmically, increasing marrow output **4- to 5-fold within 1–2 weeks** provided renal EPO production, marrow function, and substrates (especially iron) are intact. In **older adults, chronic kidney disease (CKD), and chronic inflammation**, EPO levels are lower than expected for the degree of anemia; anemia is almost always present when **GFR <30 mL/min/1.73 m²**, and **ACE inhibitors** can further suppress EPO.
-- **Three physiologic compensations for anemia:**
-  1. **Increased cardiac output (minutes):** Tissue O₂ delivery equals cardiac output × hemoglobin; older adults with limited cardiac reserve or atherosclerosis develop angina, dyspnea, or TIA/stroke at higher hematocrits.
-  2. **Increased 2,3-DPG (hours to days):** Stabilizes deoxygenated hemoglobin, decreasing O₂ affinity so more O₂ unloads in tissues while high alveolar PO₂ preserves full pulmonary loading.
-  3. **Increased plasma volume (weeks):** Preserves cardiac output and blood pressure and may reduce viscosity, but can precipitate edema and heart failure in frail or cardiac patients.
-- **Reference hemoglobin/hematocrit values (Table 66-2):** Adult men **16 ± 2 g/dL** (**47 ± 6%**); menstruating women **13 ± 2 g/dL** (**40 ± 6%**); postmenopausal women **14 ± 2 g/dL** (**42 ± 6%**); pregnancy **12 ± 2 g/dL** (**37 ± 6%**). Clinical signs (mucosal pallor, resting tachycardia, flow murmur) are unreliable predictors of the hematocrit.
+**Where do red cells come from?** Hematopoietic stem cells give rise to a common erythroid and megakaryocytic progenitor. Its development requires the transcription factors GATA-1 and FOG-1.
+
+The **pronormoblast** is the first precursor recognizable by morphology. Four to five divisions produce 16 to 32 mature red cells. The mature cell is an 8 µm biconcave disc without a nucleus. This shape maximizes the surface area for oxygen exchange.
+
+A red cell lives **100 to 120 days**. The marrow replaces 0.8% to 1% of circulating red cells each day.
+
+**How does the kidney detect hypoxia?** Cells lining the renal peritubular capillaries release EPO, a glycoprotein. Hepatocytes make a small fraction.
+
+- **Normal oxygen:** hydroxylation of a proline on HIF-1α leads to ubiquitination and proteasomal degradation.
+- **Hypoxia:** hydroxylation stops. HIF-1α enters the nucleus and increases *EPO* gene expression.
+
+The plasma half-life of EPO is 6 to 9 hours. Harrison gives a normal level of 10 to 25 U/L in the text and 9 to 26 mU/mL in Fig. 66-2.
+
+**When is the EPO response inadequate?** Below a hemoglobin of 10 to 12 g/dL (100 to 120 g/L), EPO normally rises logarithmically. With intact renal EPO production, functioning marrow and enough iron and other nutrients, red cell production can rise fourfold to fivefold in 1 to 2 weeks.
+
+- **Older age, CKD and chronic inflammation:** EPO may be lower than expected for the degree of anemia.
+- **GFR below 30 mL/min/1.73 m²:** anemia is almost universal. ACE inhibitors can further suppress EPO production.
+
+**How quickly can the body compensate?**
+
+- **Minutes:** cardiac output rises to maintain oxygen delivery as hemoglobin falls. An older patient with little cardiac reserve can become dyspneic at a higher hematocrit. With atherosclerosis, anemia can precipitate angina, a TIA or stroke.
+- **Hours to days:** rising 2,3-DPG stabilizes deoxygenated hemoglobin. Lower oxygen affinity improves unloading in tissues. High alveolar oxygen tension preserves full loading in the lungs.
+- **Weeks:** plasma volume expands, preserving cardiac output and blood pressure and sometimes reducing blood viscosity. In a frail patient with limited cardiac reserve, this can cause edema and heart failure.
+
+**Reference hemoglobin and hematocrit (Table 66-2)**
+
+- Men: 16 ± 2 g/dL and 47 ± 6%.
+- Menstruating women: 13 ± 2 g/dL and 40 ± 6%.
+- Postmenopausal women: 14 ± 2 g/dL and 42 ± 6%.
+- Pregnancy: 12 ± 2 g/dL and 37 ± 6%.
+
+Mucosal pallor, resting tachycardia and a flow murmur cannot reliably predict the hematocrit.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 66, pp. 443–445, 450; Table 66-2; Figs. 66-1, 66-2.</p>
 
 ## Initial diagnostic toolkit: indices, smear, reticulocytes, and marrow
 
-Every anemia workup rests on **four initial steps**: targeted history (prior anemia/transfusions, blood donation, diarrhea suggesting celiac/IBD, menstrual losses), focused exam (flow murmur, splenomegaly, stool blood), **peripheral blood smear**, and **reticulocyte count**.
+**Start with four steps.**
 
-- **Red cell indices (Table 66-1):** **MCV (85–95 fL; Hct / RBC count × 10)** is the primary index because **MCH (28.5–32.3 pg)** varies linearly with MCV and **MCHC (33.8–34.2 g/dL)** changes very little in most anemias (both offer limited additional value). A raised **RDW** points to iron deficiency, because the red cells vary in size (**anisocytosis**). In thalassemia the cells are more uniform and the RDW is low.
-- **Reticulocyte count:** Newly released RBCs keep mRNA for **about 24 h**. They take up new methylene blue stain. On Wright-Giemsa stain they are grayish blue (**polychromasia**). Because percentage rises falsely as hematocrit falls (e.g., 1% appears as 2% at Hct 23%), use either the **absolute reticulocyte count** (Reticulocyte % / 100 × RBC count, directly reported by modern counters without adjustment) or the **corrected reticulocyte count** (Measured % × [Patient Hct / 45%]).
-- **Bone marrow examination (posterior iliac spine):** Normal cellularity is **~50%** (**marrow fat % roughly equals the patient's age**); normal **myeloid-to-erythroid (M:E) ratio is 2.5:1** (range **2:1–5:1**; erythroid hyperplasia ~1:1, myeloid hyperplasia >3:1). Perform **core biopsy BEFORE aspiration** (aspirating first induces bleeding that distorts core architecture). General indications: (1) circulating immature cells/blasts, (2) severe pancytopenia, (3) very low reticulocyte count (**<0.1%**), (4) circulating nucleated RBCs, (5) marrow infiltration clues (teardrop cells + nucleated RBCs), (6) malignancy staging (e.g., lymphoma), and (7) unexplained severe anemia.
+1. Ask about prior anemia, transfusions, blood donation and menstrual losses. Diarrhea can suggest celiac disease or inflammatory bowel disease.
+2. Look for a flow murmur, splenomegaly and blood in the stool.
+3. Examine the peripheral blood smear.
+4. Check the reticulocyte count to see how well the marrow is responding.
+
+**Start with MCV (Table 66-1).** Calculate it as hematocrit divided by the RBC count, multiplied by 10. The reference range is 85 to 95 fL.
+
+- **MCH** (28.5 to 32.3 pg) varies linearly with MCV.
+- **MCHC** (33.8 to 34.2 g/dL) changes little in most anemias.
+
+Neither adds much to the MCV. A raised **RDW** points to iron deficiency, because the red cells vary in size (**anisocytosis**). In thalassemia the cells are more uniform and the RDW is low.
+
+**Why can the reticulocyte percentage mislead?** As the hematocrit falls, the percentage can rise without any increase in production. At a hematocrit of 23%, a reticulocyte count of 1% can appear to be 2%.
+
+- **Absolute count:** reticulocyte percentage divided by 100, multiplied by the RBC count. Modern counters report this directly. It needs no correction for anemia.
+- **If only a percentage is available:** multiply it by the patient's hematocrit divided by 45%.
+
+Newly released red cells retain mRNA for about 24 hours. They take up new methylene blue. On a Wright-Giemsa stain, the grayish blue cells account for polychromasia.
+
+### When to examine the marrow
+
+- **CBC:** severe pancytopenia, unexplained severe anemia or a reticulocyte count below 0.1%.
+- **Smear:** circulating immature cells such as blasts, or nucleated red cells. Teardrop cells together with nucleated red cells suggest marrow infiltration.
+- **Staging:** selected malignancies, including lymphoma.
+
+**Which sample first?** When both are needed, Harrison advises taking the core biopsy from the posterior iliac spine before aspiration. Bleeding from aspiration can distort the core.
+
+**How to read the sample**
+
+- Normal marrow is about 50% cellular. The percentage of fat roughly equals the patient's age.
+- The normal myeloid-to-erythroid (M:E) ratio averages 2.5:1 and ranges from 2:1 to 5:1.
+- In the illustrated examples the ratio is about 1:1 in erythroid hyperplasia and above 3:1 in myeloid hyperplasia.
 
 **Blood smear findings**
 
@@ -48,8 +105,14 @@ Every anemia workup rests on **four initial steps**: targeted history (prior ane
 ## Classifying and evaluating anemia: hyperproduction vs underproduction
 
 Start with the **absolute reticulocyte count** (Fig. 66-17):
-- **Elevated absolute reticulocyte count (hyperproduction):** Rule out **bleeding**, then evaluate **hemolysis** (acquired: autoimmune, mechanical; congenital: membrane abnormality, hemoglobinopathies, enzyme defects). Hemolysis labs show **high LDH, low haptoglobin, and elevated blood/urine free hemoglobin**; confirm autoimmune hemolysis (spherocytes) with **direct antibody testing**.
-- **Low or inappropriately low absolute reticulocyte count (underproduction — ≥75% of all anemias):** Most commonly **mild-to-moderate iron deficiency or inflammation**. Branch next by **MCV** and blood smear:
+
+**High count (increased production).** Exclude bleeding first, then look for hemolysis.
+
+- Look for high LDH, low haptoglobin and increased free hemoglobin in blood or urine.
+- Spherocytes suggest autoimmune hemolysis. Use a direct antiglobulin test to detect antibodies on red cells.
+- Other causes include mechanical fragmentation and inherited membrane defects, hemoglobinopathies and enzyme deficiencies.
+
+**Low or inappropriately normal count (underproduction).** At least 75% of anemias are hypoproliferative. Mild to moderate iron deficiency and inflammation are the most common causes. Check MCV and the smear next.
 
 **Anemia by cell size**
 
@@ -62,13 +125,29 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 
 <p data-content-block="how-to-read"><strong>How to interpret iron studies and nutritional deficiencies</strong></p>
 
-- **Normal iron panel (p. 449):** Serum iron **9–27 µmol/L (50–150 µg/dL)** (diurnal variation); TIBC **54–64 µmol/L (300–360 µg/dL)**; transferrin saturation **25–50%** (serum iron × 100 / TIBC). Serum ferritin averages **~100 µg/L** in adult men (~1 g stores) and **~30 µg/L** in premenopausal women (~300 mg stores).
-- **Iron deficiency vs anemia of inflammation:** In uncomplicated states, **serum ferritin <30 µg/L** confirms depleted body iron stores (with low iron, elevated TIBC, low transferrin saturation); microcytosis may be absent in early iron deficiency or confounding liver disease. In **anemia of inflammation**, cytokines (e.g., TNF) suppress EPO and raise **hepcidin**, trapping iron in stores — producing **low/normal transferrin (TIBC)**, low serum iron, and normal or elevated ferritin (an acute-phase reactant; **>200 µg/L** generally confirms at least some tissue iron).
-- **Other nutritional & treatment pearls:** **Copper deficiency** causes anemia with neurologic disease and neutropenia; **vitamin C deficiency** causes severe anemia with scurvy. Clear reasons to transfuse are **hypotension** or signs of **cardiac compromise such as angina**. Patients with bone marrow failure may also need transfusion while definitive therapy is given. Check iron status fully before and during treatment of any anemia. For example, severe rheumatoid arthritis can bring both anemia of inflammation and gut blood loss from anti-inflammatory drugs.
+**What does the iron panel measure?**
+
+- **Serum iron:** 9 to 27 µmol/L (50 to 150 µg/dL). It varies during the day.
+- **Total iron-binding capacity (TIBC):** 54 to 64 µmol/L (300 to 360 µg/dL).
+- **Transferrin saturation:** serum iron × 100 / TIBC. The usual range is 25% to 50%.
+- **Ferritin** reflects iron stores. In adult men it averages about 100 µg/L, corresponding to about 1 g of stored iron. In premenopausal women it averages 30 µg/L, corresponding to about 300 mg.
+
+**Iron deficiency or inflammation?**
+
+- **Iron deficiency:** ferritin below 30 µg/L indicates depleted stores. Iron and transferrin saturation are low, and TIBC rises. MCV may still be normal early on or with coexisting liver disease.
+- **Inflammation:** iron is low but transferrin and TIBC are normal or low. Ferritin can be normal or high because it is an acute-phase reactant. A value above 200 µg/L generally means some tissue iron remains.
+- **Why is the iron unavailable?** Inflammation raises hepcidin, limiting iron absorption and release from stores. Cytokines such as TNF also suppress EPO production.
+
+**What else could explain the anemia?**
+
+- With neutropenia and neurologic disease, consider copper deficiency. Severe anemia with scurvy suggests vitamin C deficiency.
+- Check iron status before and during treatment, even if another cause is apparent. A patient with severe rheumatoid arthritis may have inflammation and gastrointestinal blood loss from anti-inflammatory drugs.
+
+**When to transfuse:** hypotension or cardiac compromise such as angina is a clear indication. A patient with marrow failure may need transfusions while definitive treatment takes effect.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> June 2026 Q113 accepted all four options. With normal inflammatory markers, <strong>ferritin &lt;30 µg/L</strong> (30 ng/mL) is the strongest evidence of depleted stores. Serum iron fluctuates and cell size may be normal early. The upper reference limit for total iron-binding capacity is 64 µmol/L (360 µg/dL). Hypothyroidism can produce round macrocytes. Vitamin B12 deficiency favors oval macrocytes and hypersegmented neutrophils. <strong>A low reticulocyte response can coexist with high lactate dehydrogenase</strong> because erythroid precursors die in the marrow. Both findings were accepted in September 2024 Q127 (pp. 449, 451, 765, 784–785).</p></div>
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Oval vs round macrocytes on the smear</strong></summary><div class="memory-hook-body"><ul><li><strong>O</strong>val = DNA synthesis defect (<strong>B12, Folate, MDS, Drugs</strong>) — look for hypersegmented neutrophils; if B12/folate normal, biopsy marrow for MDS.</li><li><strong>R</strong>ound = membrane/metabolic (<strong>Alcohol, Liver disease, Hypothyroidism, Reticulocytosis, Smoking, Hypoxia, Dysproteinemia</strong>).</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Oval or round macrocytes?</strong></summary><div class="memory-hook-body"><ul><li><strong>Oval:</strong> think impaired DNA synthesis. Look for hypersegmented neutrophils and check B12, folate and drugs.</li><li>If B12 and folate are normal, consider myelodysplasia (MDS) and examine the marrow.</li><li><strong>Round:</strong> think membrane or metabolic changes. Check for alcohol use, liver disease, hypothyroidism, reticulocytosis, smoking, hypoxia and dysproteinemia.</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 66, pp. 448–451; Table 66-4; Fig. 66-17.</p>
 
@@ -76,19 +155,53 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 
 ## Polycythemia: thresholds, causes, and stepwise workup
 
-- **Diagnostic thresholds:** Investigate hemoglobin **>17 g/dL (170 g/L)** in men or **>15 g/dL (150 g/L)** in women (Hct **>50%** men, **>45%** women). Hemoglobin is preferred over Hct because electronic counters measure Hb directly and calculate Hct. Hematocrit **>60%** in men or **>55%** in women almost invariably confirms true increased red cell mass (**>36 mL/kg** men, **>32 mL/kg** women; radiolabeled RBC mass testing is rarely performed today).
-- **Clinical manifestations and history:** Blood viscosity rises **logarithmically above Hct 55%**, causing hyperviscosity (headache, vertigo, tinnitus, visual disturbance, hypertension) and arterial/venous thrombosis (digital ischemia, **Budd-Chiari syndrome**, hepatic/splenic/mesenteric vein thrombosis); hypoxemia plus hyperviscosity can cause **cor pulmonale**. <br><br>Always ask about smoking, altitude, diuretics (**spurious/relative polycythemia = Gaisbock's syndrome**), sleep apnea, chronic lung disease, congenital heart disease (right-to-left shunt: tetralogy of Fallot, Eisenmenger's), **testosterone, exogenous EPO, and SGLT2 inhibitors (gliflozins)**. **Aquagenic pruritus**, **splenomegaly**, peptic ulcer disease, bleeding/epistaxis, leukocytosis, **basophilia**, and thrombocytosis favor **polycythemia vera (PV)**.
-- **Stepwise workup (Fig. 66-18):**
-  1. **Check prior CBCs:** If no prior elevation and asymptomatic, repeat in **1 month**.
-  2. **Exclude hypoxia:** Confirm O₂ saturation **>93%** at rest and exercise (**<92%** triggers cardiopulmonary evaluation unless at high altitude).
-  3. **Measure serum EPO** (often paired with ***JAK2*** testing in practice):
-     - **Low or normal EPO:** Test for ***JAK2*** mutations and obtain an **abdominal ultrasound** for spleen size. **Val617Phe** is found in **90–95%** of PV. Many patients without it have mutations in **exon 12**. *LNK* mutations are also tested. For either gene, a VAF **of 5% or more** is positive for **PV**. If the result is negative or the VAF is below 5%, still consider PV, renal disease, tumors, familial **EPO receptor mutation**, or high-O₂-affinity hemoglobin.
-     - **Elevated EPO (secondary polycythemia):**
-       - O₂ saturation **<92%** → chronic lung/heart disease or high altitude.
-       - Normal O₂ saturation + **smoker** → check **carboxyhemoglobin (COHb)** (**"smoker's polycythemia"** from CO displacement of O₂); treat with smoking cessation (phlebotomy if unable to quit).
-       - Normal O₂ saturation + **nonsmoker** → evaluate for **high-O₂-affinity hemoglobin**, **renal artery stenosis**, renal cysts/cancer, or **EPO-secreting tumors** (**hepatoma, uterine leiomyoma, renal carcinoma** on abdominopelvic CT; **cerebellar hemangioma** presents with localizing neurologic signs), or genetic hypoxia-sensing mutations (Chuvash/*VHL*, *EGLN1*/PHD2, *EPAS1*/HIF-2α).
+**Is the hemoglobin high enough to investigate?** Harrison gives these thresholds for investigation. Use hemoglobin first because the counter measures it directly and calculates the hematocrit.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> (1) <strong>Low EPO</strong> points to clonal <strong>polycythemia vera</strong> (90–95% carry <strong><em>JAK2</em></strong> Val617Phe—never "JAK4"). (2) <strong>High EPO</strong> does <em>not</em> mandate immediate tumor hunting before checking arterial O₂ saturation and smoking/COHb. (3) <strong>Renal artery stenosis</strong> drives inappropriate EPO release and <strong>secondary polycythemia</strong>, whereas <strong>chronic renal failure</strong> causes EPO-deficient <strong>anemia</strong>.</p></div>
+- **Men:** hemoglobin above 17 g/dL (170 g/L) or hematocrit above 50%.
+- **Women:** hemoglobin above 15 g/dL (150 g/L) or hematocrit above 45%.
+
+**Is red cell mass really increased?** A hematocrit above 60% in men or 55% in women almost always means an increased red cell mass. The corresponding mass thresholds are above 36 mL/kg in men and above 32 mL/kg in women. Radiolabeled red cell testing is now rare.
+
+**Look for hyperviscosity and thrombosis.** Blood viscosity rises logarithmically above a hematocrit of 55%. Ask about headache, vertigo, tinnitus and visual disturbance. Check for hypertension.
+
+- Arterial or venous thrombosis may present as digital ischemia, Budd-Chiari syndrome or hepatic, splenic or mesenteric vein thrombosis.
+- Hypoxemia and hyperviscosity together can cause cor pulmonale.
+
+**What could explain the high count?**
+
+- **Reduced plasma volume:** ask about diuretics. This can give relative or spurious polycythemia (Gaisbock syndrome).
+- **Hypoxia:** ask about smoking, altitude, sleep apnea and chronic lung disease. Consider congenital heart disease with a right-to-left shunt, such as tetralogy of Fallot or Eisenmenger syndrome.
+- **Drugs:** ask about testosterone, exogenous EPO and SGLT2 inhibitors (gliflozins).
+- **Polycythemia vera (PV):** look for aquagenic pruritus, splenomegaly, peptic ulcer disease, epistaxis or other bleeding. Leukocytosis, basophilia and thrombocytosis support PV.
+
+### How to investigate polycythemia
+
+**Check previous blood counts.** If there was no prior elevation and the patient has no symptoms, repeat the CBC in 1 month.
+
+**Check oxygen saturation at rest and with exercise.** Harrison uses a saturation above 93% to exclude hypoxia. Below 92%, investigate heart or lung disease unless the patient lives at high altitude.
+
+**Measure serum EPO** if the elevation persists, is substantial or causes symptoms and oxygen saturation is normal. Clinicians often order *JAK2* testing at the same time.
+
+**Low or normal EPO**
+
+- Low EPO favors PV. Test for *JAK2* mutations and check spleen size by abdominal ultrasound.
+- **Val617Phe** occurs in 90% to 95% of PV. Many patients without this mutation have a mutation in exon 12.
+- Figure 66-18 includes *JAK2* and *LNK* testing. It marks a variant allele frequency (VAF) of 5% or more as positive on the PV pathway.
+- With negative tests or a VAF below 5%, still consider PV. Also consider renal disease, tumors, an inherited EPO receptor mutation or high-affinity hemoglobin.
+
+**High EPO suggests secondary polycythemia.** Is it a response to hypoxia or autonomous EPO production?
+
+- **Oxygen saturation below 92%:** look for chronic lung disease, heart disease or high altitude.
+- **Normal saturation in a smoker:** measure carboxyhemoglobin (COHb). Carbon monoxide displaces oxygen. High COHb supports smoker's polycythemia. Advise smoking cessation. Harrison describes phlebotomy if the patient cannot quit.
+- **Normal saturation in a nonsmoker:** consider high-affinity hemoglobin, renal artery stenosis, renal cysts and EPO-producing tumors.
+
+**Where to look next**
+
+- Abdominopelvic CT can detect renal cysts, renal carcinoma, hepatoma and uterine leiomyoma.
+- A cerebellar hemangioma can produce EPO. Expect localizing neurologic signs.
+- Inherited defects in oxygen sensing include *VHL* (Chuvash polycythemia), *EGLN1* (PHD2) and *EPAS1* (HIF-2α).
+
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Low EPO points to clonal polycythemia vera. The mutation to look for is <strong>JAK2 Val617Phe</strong>, found in 90% to 95% of cases. With high EPO, check oxygen saturation and smoking history before looking for a tumor. In a smoker check COHb.</p><p><strong>Renal artery stenosis</strong> can raise EPO and cause secondary polycythemia. Chronic kidney failure can reduce EPO and cause anemia.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 66, pp. 444, 450–452; Fig. 66-18.</p>
 
