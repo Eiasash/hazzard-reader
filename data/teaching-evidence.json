@@ -466054,12 +466054,6 @@
       "firstSix": "External warming is indicated only if",
       "sha256": "d34f7a84952d93db54deab48330d7318c623eedba3972c51d952822afff49a38"
     },
-    "study/98s/row/746edccc6e8763c8fc6b@746edccc6e8763c8fc6b4ccacc275fbdf6b11bfdcf18aa9320a7b24978b62285": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1549",
-      "firstSix": "Weight loss 50 51",
-      "sha256": "68d36c77a60ff0b97653ffbed4ee831a57414c02b2ef4eb7025c26222773b635"
-    },
     "study/98s/sentence/b8181c1579432e9b04c9@b8181c1579432e9b04c9b9e7e414705d0eff1c7f3e62cb3b0c52719aae9043a7": {
       "source": "Hazzard 8e",
       "locator": "p. 1547",
@@ -466819,6 +466813,12 @@
           "sha256": "6f7b8d0b3672b934fc334832d7bfb83f97eb3ccecb19301d6a1e639ae4c7da36"
         }
       ]
+    },
+    "study/98s/sentence/2b5c5bc4e00fa94e255c@2b5c5bc4e00fa94e255c7c832f31c70aa68cc4e4be1da7193856e9aaf84a7f04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Weight loss 50 51",
+      "sha256": "68d36c77a60ff0b97653ffbed4ee831a57414c02b2ef4eb7025c26222773b635"
     }
   },
   "corrections": {
