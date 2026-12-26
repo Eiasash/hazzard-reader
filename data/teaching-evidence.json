@@ -412759,25 +412759,31 @@
       "firstSix": "In an intention-to-treat analysis active treatment",
       "sha256": "bb2fb761324a28b47c7f245e4559f430233f97b35d8f5be41fe6b4c189d78c3d"
     },
-    "study/79s/row/9ff736219cb0dbd64d48@faeb63d68368c5b5acf9af0cbce45a79eaa4306c6e4c74b0aa91d1029e72544a": {
+    "study/79s/row/be9e8603a3ca45e79262@d0247656e6295274aa9fd5b776cbb45b833ca06ec1a585e4f322966a347c072d": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "כמו כן מומלצת בדיקת לחץ שעות.24",
-      "sha256": "febd2b72ecf4043f828f1f2df2d55a175242056a191d41d5c0b526096b0b3fc7"
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
     },
-    "study/79s/row/9ff736219cb0dbd64d48@90611aa275e78adfae4e1a4b508bef850b7e15119663bd9d774166c9ea0872ce": {
+    "study/79s/row/be9e8603a3ca45e79262@1b9e8517e5791ae9e12fc0e4f71dab6441226bf1a4fa88aa98e2b742f96a221f": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 4",
       "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
       "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
     },
-    "study/79s/row/9ff736219cb0dbd64d48@54fb79659bd27aaafa0c89cefc5746cb73b460c42c1f1338b8aa26aa0434a01b": {
+    "study/79s/row/be9e8603a3ca45e79262@23d5b3c0163faffc7320a66a099f5873ad69a6cec07d6a61f93e222c074d0d44": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/row/be9e8603a3ca45e79262@54fb79659bd27aaafa0c89cefc5746cb73b460c42c1f1338b8aa26aa0434a01b": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 4",
       "firstSix": "בהמשך ואם הטיפול נסבל ניתן אף",
       "sha256": "0fce9cf962805ef799a4e91a38b6ef9332936b75e51c9dbd3aa4b342fa35779f"
     },
-    "study/79s/row/9ff736219cb0dbd64d48@c0e4355edca2bd891d4cf5f19307878e815d6871abcc97f19184eeb4e1c126ca": {
+    "study/79s/row/be9e8603a3ca45e79262@6f0fe5b5e82477b7d41a8527ffb1fb838744b6e35205cfd8ff6c221fc7b48b78": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 8",
       "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
@@ -413071,7 +413077,7 @@
       "firstSix": "DAWN enrolled 207 patients and showed",
       "sha256": "1212cd838bac4af918d43956bc90854ced3a229ad0320575feec25178ae800a8"
     },
-    "study/62s/sentence/bb50487748ca24da0349@bb50487748ca24da0349f8affbca2b05ef0d3b5617af8af7cb1e3e6c2cea8d9f": {
+    "study/62s/sentence/bd6ef66a7d2934bae6c7@bd6ef66a7d2934bae6c7be538aa40fc2e3f6470f24a6c2927b133d39116e7855": {
       "source": "Hazzard 8e",
       "locator": "p. 969",
       "firstSix": "Similarly in DEFUSE enrollment was terminated",
@@ -446281,7 +446287,7 @@
     },
     "study/79s": {
       "issue": "U1",
-      "change": "219949f4c17fc2c8f9267bca7ae7cb816af86fef3eee6b661ad8a84501969a8d"
+      "change": "397cb23c25c84e19d83cae490251283b9997621e41686e64017a33f10e47cf7c"
     },
     "study/89s": {
       "issue": "revision-2612/r9/89s",

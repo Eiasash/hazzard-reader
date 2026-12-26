@@ -295,7 +295,7 @@ The Stroke Hyperglycemia Insulin Network Effort (SHINE) trial studied 1,151 pati
 
 **Imaging selected the later cases.** From last known well, DAWN enrolled at 6 to 24 hours and DEFUSE 3 at 6 to 16 hours.
 
-**Hazzard trial figures:** in DAWN (207 patients), 49% regained independence with thrombectomy versus 13% with medical care. In DEFUSE (182 patients), the corresponding rates were 41% and 15%. Favorable collaterals are no reason to delay treatment. Age alone does not exclude an older adult.
+**Hazzard trial figures:** in DAWN (207 patients), 49% regained independence with thrombectomy versus 13% with medical care. In DEFUSE 3 (182 patients), the corresponding rates were 41% and 15%. Favorable collaterals are no reason to delay treatment. Age alone does not exclude an older adult.
 
 ```chart
 type: bar
