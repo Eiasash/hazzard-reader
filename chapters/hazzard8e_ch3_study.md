@@ -185,14 +185,14 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 24% | Relative efficacy of the high-dose over the standard-dose influenza vaccine. | — |
-| 97% (≥50 yr) | Recombinant zoster vaccine reduction in herpes zoster | — |
-| 90% (≥70 yr) | Recombinant zoster vaccine reduction in herpes zoster | — |
-| 64% to 18% | Protection from the live attenuated zoster vaccine, at ages 60 to 69 and over 80. | — |
-| ~20% | Experimental low-dose rapamycin increase in flu antibody titer | — |
-| ~10% | Thymic T-cell output by young adulthood vs infancy | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Neutrophils in old age | Chemotaxis falls, so fewer cells reach an infection.<br>They also engulf and kill less. | <span class="study-source-link"><a href="?chapter=3#p50">p. 50</a>, <a href="?chapter=3#p51">p. 51</a></span> · <span class="exam-chip">2021</span> |
+| High-dose flu vaccine | Against influenza-like illness, its relative efficacy over the standard dose was 24%. | <span class="study-source-link"><a href="?chapter=3#p60">p. 60</a></span> |
+| Zoster vaccine and age | Recombinant: 97% less zoster from age 50, and 90% less from age 70.<br>Live: protection fell from 64% at ages 60 to 69 to 18% over age 80. | <span class="study-source-link"><a href="?chapter=3#p61">p. 61</a></span> |
+| Monoclonal gammopathy | It affects up to 3% of people aged 50 or older, and 5% of those 70 or older. | <span class="study-source-link"><a href="?chapter=3#p58">p. 58</a></span> |
+| Thymus output of new T cells | By young adulthood it is about 10% of that in infancy. | <span class="study-source-link"><a href="?chapter=3#p55">p. 55</a></span> |
+| Rapamycin and vaccines | Experimental: low doses raised the antibody response to influenza vaccination by about 20%. | <span class="study-source-link"><a href="?chapter=3#p60">p. 60</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard pp. 47–62</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-464ec512c4048c136965e84e">Asked 1x · 2021</a></p>

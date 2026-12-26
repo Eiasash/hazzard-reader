@@ -282,16 +282,16 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| ≤ 6 months | Dying Patient Act life-expectancy cutoff despite treatment | 2025, 2023, 2022 |
-| 4 elements | Capacity criteria: understanding, appreciation, reasoning, expression | 2024 |
-| 6 steps | SPIKES protocol for breaking bad news | 2024 |
-| ≤ 2 weeks | Final-stage dying patient with multi-organ failure | 2023, 2022 |
-| ≥ 17 years | Minimum competence age under Dying Patient Act | — |
-| 5 years | Maximum validity of advance directives and medical proxy | — |
-| ≥ 16 years | Mandatory unsafe-driver reporting age in Israel | — |
-| 54% / 87% | 1-year dialysis: 54% survival (≥80y); 87% nursing-home death/decline | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Dying patient under the Israeli law | Incurable, with a life expectancy of at most 6 months, even with treatment.<br>Final stage: several vital systems have failed, and life expectancy is at most 2 weeks. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2025, 2023, 2022</span> |
+| What may be withheld or switched off | Cyclic treatment, such as dialysis, need not be renewed. In the final stage, high potassium may be left untreated.<br>Continuous pacing stays on. Future defibrillator shocks may be disabled. | <span class="study-source-link">Dying Patient Act, 2005, IMA, 2020</span> · <span class="exam-chip">2025, 2022</span> |
+| Who declares the patient dying | The responsible physician. In hospital this is the department or unit director. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
+| Dying patient without capacity | Order: advance directives, then a medical proxy, then a committee.<br>Without these, the responsible physician weighs what a close person states. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
+| Decision-making capacity | It needs understanding, appreciation, reasoning and expressing a choice. | <span class="study-source-link"><a href="?chapter=10#p151">Ch. 10, p. 151</a>, <a href="?chapter=10#p152">Ch. 10, p. 152</a></span> · <span class="exam-chip">2024</span> |
+| SPIKES for breaking bad news | Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and summary. | <span class="study-source-link"><a href="?chapter=72#p1102">p. 1102</a></span> · <span class="exam-chip">2024</span> |
+| Request to stop dialysis | Check that the decision does not come from depression. | <span class="study-source-link"><a href="?chapter=72#p1100">p. 1100</a></span> · <span class="exam-chip">2023</span> |
+| Age of capacity under the Act | A person of 17 years or older can count as having capacity. | <span class="study-source-link">Dying Patient Act, 2005</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a>; <a href="?chapter=10#p151">Ch. 10 pp. 151–152</a>; <a href="?chapter=83#p1296">Ch. 83 p. 1296</a>; Dying Patient Act 2005, ss. 3, 8, 34, 39; Traffic Ordinance s. 12B / MoH Circular 6/2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c96af8d727732c9078673e23,mcq-3cb7ddba4d5a84d56620fbae,mcq-48a5d49ae2033ae5ac32e7a1,mcq-b548e0a478043a7ca7d21e89,mcq-77439aa8a979ace4bbc4db8e,mcq-7bd5c333fb742a1192c41f33,mcq-da1e76694d63f5b833729f75,mcq-494727bd6d0b833fa37bea32">Asked 8x · 2025, 2024, 2023, 2022, 2020</a></p>

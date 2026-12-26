@@ -429,32 +429,23 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| Grade 3–4 ulcer | Complex nursing if permanently dependent; does not bar rehab unless preventing therapy | <span class="exam-chip">2026, 2025, 2022</span> |
-| 2 to 4 or more times a day. Residual urine under 300 to 400 mL. | Schedule and target for intermittent catheterization. It lowers symptomatic infection compared with a chronic catheter. | <span class="exam-chip">2025</span> |
-| ≥40% mental disability (age ≥18) | Community mental-health rehabilitation eligibility (נכה נפש) | 2024 |
-| Stage ≤2 pressure ulcer | Managed in regular nursing (סיעודי) ward | 2023 |
-| 24 h/day safety supervision | Ambulatory dementia criterion for cognitively frail (תשוש נפש) | 2022, 2020 |
-| First 1–2 months | High-frequency window for adverse events after admission | — |
-| Within 72 h (up to 1 wk) | Initial medical evaluation, med reconciliation, baseline status | — |
-| Monthly for 90 days. Then every 1 to 2 months. | Periodic medical visits, with a major reassessment every year. | — |
-| Within 1 to 2 weeks, then every 3 months | Interdisciplinary care-plan meeting and quarterly updates. | — |
-| Monthly weight/vitals; annual exam | Long-stay vision, hearing, dental, podiatry, tuberculosis screening | — |
-| Glucose every 1 to 2 months; glycated hemoglobin (HbA1c) every 4 to 6 months | Monitoring of stable diabetes, without sliding-scale insulin. | — |
-| Electrolytes and creatinine every 2 to 3 months | Monitoring on diuretics or with renal insufficiency. | — |
-| On iron or hemoglobin under 10 g/dL: monthly, then every 2 to 3 months | Anemia monitoring, with iron or erythropoietin stopped once stable. | — |
-| Drug levels every 3 to 6 months | Anticonvulsants, digoxin and lithium, checked more often at the start. | — |
-| Within 24 to 48 hours | Start oseltamivir or zanamivir in a suspected influenza outbreak. | — |
-| Every 10 years, or 5 with a tetanus-prone wound. Tetanus immune globulin (TIG) 250 to 500 units. | Tetanus booster. If unimmunized, give toxoid and TIG, toxoid again at 4 to 6 weeks, and a third dose 6 to 12 months after the second. | — |
-| Isoniazid 300 mg a day for 9 to 12 months | Prophylaxis for latent tuberculosis skin-test conversion in high-risk residents. | — |
-| Temperature >38.1 °C; oxygen saturation (SpO2) <90% | Interventions to Reduce Acute Care Transfers (INTERACT) respiratory alert for immediate clinician notification | — |
-| Heart rate (HR) above 100 or below 50 a minute. Respiratory rate (RR) above 28 or below 10 a minute. | INTERACT respiratory alert: notify the clinician at once. | — |
-| Systolic blood pressure (BP) below 90 or above 200 mm Hg | INTERACT respiratory alert: notify the clinician at once. | — |
-| Glucose <70 or >300 mg/dL | INTERACT alert (≈ <3.9 or >16.7 mmol/L, calculated); unable to eat/drink | — |
-| White blood cells (WBC) above 14,000/µL, or neutrophils above 90% | Blood count result that means notifying the clinician at once. | — |
-| Vital signs every 4 to 8 hours | Onsite monitoring interval during INTERACT respiratory care. | — |
-| At least 14 days | Work quarantine for nursing-home staff after a positive viral test or close exposure, early in the pandemic. It is historical context, not current policy. | — |
+| Frail patient (תשוש) | Needs only partial help in daily activities.<br>Placement goes through the Welfare Ministry or is private. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2026, 2025</span> |
+| Mental disability (נכה נפש) | A functional disability from chronic mental illness.<br>It goes to mental health services, not to a geriatric ward. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2024</span> |
+| Cognitively frail (תשוש נפש) | Walks, has marked cognitive decline, and needs full help with daily activities.<br>Needs safety supervision at all hours. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2022, 2020</span> |
+| Who approves a status | For a Health Ministry Code: only the district geriatrician.<br>Without a Code: a geriatrics specialist in the hospital.<br>Never while the functional state is only temporary. | <span class="study-source-link">MoH circular 26/2010</span> · <span class="exam-chip">2023, 2021, 2020</span> |
+| Complex nursing: who qualifies | A permanent status of nursing or cognitively frail, plus a heavy care need.<br>Unstable condition, stage 3 to 4 pressure ulcer, long intravenous therapy, dialysis, or active cancer treatment. | <span class="study-source-link">MoH circular 4/2010</span> · <span class="exam-chip">2026, 2024, 2022</span> |
+| Rehabilitation or complex nursing | Rehabilitation potential rules out complex nursing.<br>An ulcer that does not prevent therapy, a weight-bearing ban or tube feeding does not delay rehabilitation. | <span class="study-source-link">MoH circular 4/2010, MoH circular 4/2009</span> · <span class="exam-chip">2025, 2020</span> |
+| Complex nursing: breathing and blood | Tracheostomy, BiPAP, or suction more than once a day.<br>Transfusions more than once a month. | <span class="study-source-link">MoH circular 4/2010</span> · <span class="exam-chip">2024</span> |
+| Pressure ulcer and the ward | Stage 2 or lower: a regular nursing ward.<br>Stage 3 to 4 in a permanently dependent patient: complex nursing. | <span class="exam-chip">2026, 2025, 2023, 2022</span> |
+| What the health fund pays in a ward | Drugs, tests, specialists and equipment such as hearing aids.<br>Rehabilitation, subacute, complex nursing and ventilation. | <span class="study-source-link">MoH procedure 0.4.4</span> · <span class="exam-chip">2023, 2022</span> |
+| Paying for a nursing ward | A Health Ministry Code, with a copay set by the income of the patient, spouse and adult children. | <span class="study-source-link">MoH circular 8/2018</span> · <span class="exam-chip">2020</span> |
+| Status of a ventilated patient | Long-term ventilation is set by an intensive respiratory care or lung specialist, not by a geriatrician alone. | <span class="study-source-link">MoH circular 26/2010</span> · <span class="exam-chip">2022</span> |
+| Catheter for a neurogenic bladder | Intermittent catheterization brings less symptomatic infection than a chronic one.<br>2 to 4 or more times a day. Residual under 300 to 400 mL. | <span class="exam-chip">2025</span> |
+| Medical visits in a nursing home | First assessment within 72 hours, at most 1 week.<br>Then monthly visits for 90 days.<br>Care plan in 1 to 2 weeks, then every 3 months. |  |
+| Vital signs that need a clinician now | Oxygen saturation below 90%.<br>Pulse above 100 or below 50.<br>Breathing above 28 or below 10.<br>Systolic below 90 or above 200 mmHg. |  |
+| Blood results that need a clinician now | Glucose below 70 or above 300 mg/dL.<br>White cells above 14,000 per microliter, or neutrophils above 90%. |  |
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–235</a>; <a href="?chapter=47#p715">Ch. 47, p. 715</a> (intermittent catheterization); Israel MoH Procedure 0.2.1; MoH Circulars 4/2010 &amp; 4/2009; MoH Mental Health Rehabilitation Basket Eligibility (≥40% mental disability)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-911d970243b87dbe2fe1c675,mcq-1bbe7663ed422d20fc60e429,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-fb612354b8ab97a21a687655,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-9af80dd50d3021366172470f,mcq-f7cdd68518d6671b51791c12,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

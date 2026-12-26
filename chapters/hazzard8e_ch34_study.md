@@ -282,22 +282,16 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| Four-frequency pure-tone average (PTA4) ≥60 decibels (dB); sentence score <60% | Cochlear implant evaluation once well-fitted aids fail: Lin uses PTA4, Hazzard the poorer-ear sentence score (a 70-dB PTA4 qualifies) | 2026 |
-| 500, 1000, 2000, 4000 hertz (Hz) | Four frequencies averaged in PTA4 speech-range score | 2026 |
-| 65–<80 dB PTA4 | World Health Organization (WHO) severe hearing loss; does not hear most conversational speech | 2026 |
-| 3000–8000 Hz | Voiceless consonants (/f, k, s, t, th/), lost first | 2025 |
-| 1000–2000 Hz | Core speech frequencies (/sh/); quiet conversation relies here | 2025 |
-| ~55% (>50%) | Heritability of age-related hearing loss in older adults | 2024 |
-| Ideally within 3 days | Refer sudden sensorineural loss to otolaryngology for early glucocorticoids (Lin) | — |
-| Audiogram levels | Normal hearing lies at about 0 to 25 dB on the audiogram. Thresholds of 25 to 30 dB suggest mild loss, and 70 dB or more makes average speech inaudible without aids or an implant. The axis covers 250 to 8000 Hz. | — |
-| <20; 20–<35; 35–<50; 50–<65 dB | WHO PTA4: normal; mild; moderate; moderately severe | — |
-| ≥80 dB PTA4 | WHO profound or complete hearing loss (better ear) | — |
-| 500–750 Hz | Vowel frequencies, preserved longer than high-frequency consonants | — |
-| 85 dB (8 h); 100 dB (≤15 min); 140 dB (<1 s) | Safe noise limits (85, 100 dB); hearing deficit at 140 dB (conversation 50–60 dB) | — |
-| About 44%, 66% and 90% | Significant hearing loss in the 60s, at 70 to 79, and after age 80. About 25% of cases may be of mixed pathology. | — |
-| 10%–30% | Eligible older adults who continue wearing hearing aids | — |
+| Speech sounds by frequency | 3000 to 8000 Hz: f, k, s, t, th. These are lost first.<br>1000 to 2000 Hz: sh. Quiet conversation relies here.<br>Vowels, 500 to 750 Hz, last longer. | <span class="study-source-link"><a href="?chapter=34#p495">p. 495</a></span> · <span class="exam-chip">2025</span> |
+| Cochlear implant evaluation | Speech stays unclear despite fitted hearing aids, and the four-frequency average (PTA4) is 60 dB or higher.<br>Hazzard: sentence score below 60% in the poorer ear. | <span class="study-source-link"><a href="?chapter=34#p499">p. 499</a>, Lin, NEJM 2024</span> · <span class="exam-chip">2026</span> |
+| Heredity in age-related hearing loss | About 55% of it can be attributed to heredity.<br>Many genes share it. | <span class="study-source-link"><a href="?chapter=34#p489">p. 489</a></span> · <span class="exam-chip">2024</span> |
+| When to refer hearing loss | Sudden sensorineural loss: ideally within 3 days, for early glucocorticoids.<br>Also ear drainage, vertigo, unremitting tinnitus, or asymmetric loss. | <span class="study-source-link">Lin, NEJM 2024</span> |
+| Hearing number (PTA4) grades | Better-ear average at 500, 1000, 2000 and 4000 Hz.<br>Normal under 20 dB, mild from 20, moderate from 35, moderately severe from 50, severe from 65, profound from 80. | <span class="study-source-link">Lin, NEJM 2024</span> · <span class="exam-chip">2026</span> |
+| Which hearing aid | Over the counter: generally up to about 60 dB.<br>Prescription: about 20 to 90 dB. | <span class="study-source-link">Lin, NEJM 2024</span> |
+| Audiogram levels in Hazzard | Normal is about 0 to 25 dB. 25 to 30 dB suggests mild loss.<br>At 70 dB or more, average speech is inaudible without aids or an implant. | <span class="study-source-link"><a href="?chapter=34#p496">p. 496</a></span> |
+| Hearing loss and aid use in old age | About 44% in the 60s, 66% at 70 to 79, and 90% after age 80.<br>Only 10% to 30% of eligible older adults keep wearing an aid. | <span class="study-source-link"><a href="?chapter=34#p499">p. 499</a>, <a href="?chapter=34#p490">p. 490</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501</a>; Lin, <em>N Engl J Med</em>, 2024 (WHO PTA4 hearing-loss grades and cochlear-implant/sudden-loss guidance)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92ab23f4ca6e471480cf69,mcq-ca570710752bad38efb708ba,mcq-db9b505b636e803c1bb580ce">Asked 3x · 2026, 2025, 2024</a></p>
