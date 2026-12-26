@@ -50,7 +50,7 @@ If the urine pours after saline (above 100 mL/hour), check the sodium every 2 ho
 
 ### Is it real
 
-First verify true hypotonicity, since hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison adds 1.6 to 2.4 mmol/L<span class="study-source-link"> (p. 350)</span>.
+First verify true hypotonicity: a measured serum osmolality **below 275 mOsm/kg**<span class="study-source-link"> (European guideline)</span>. Hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison adds 1.6 to 2.4 mmol/L<span class="study-source-link"> (p. 350)</span>.
 
 Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with normal osmolality. Look for and treat high triglycerides or myeloma. A blood gas analyzer gives the true sodium; a repeated laboratory test repeats the error<span class="study-source-link"> (European guideline)</span>.
 
@@ -61,11 +61,13 @@ Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with norm
 | Cause | What you find | What to do |
 |---|---|---|
 | Excess water or low solute intake | Urine osmolality is **100 mOsm/kg or less**.<br>With tea and toast or beer it may reach the low 200s, with urine sodium below 20. | It may correct itself. |
-| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney.<br>Low pressure, orthostasis, weight loss, urine sodium below 20 to 40 mmol/L.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline** |
-| SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | Symptoms decide (below) |
+| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure.<br>Low pressure, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline** |
+| SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | **Seizures, coma or confusion:** 3% saline, as above.<br>**Stable:** stop the drug behind it. Below 130 mmol/L, restrict fluid first. |
 | Fluid overload | Heart failure, cirrhosis, nephrotic syndrome.<br>Hypertension, peripheral or pulmonary edema.<br>The urine sodium can be low here too. | High-dose loop diuretic and water restriction |
 
 SIADH is the leading cause in older adults. It comes from drugs (SSRIs, NSAIDs, haloperidol), lung or brain disease, cancer, or hypotonic fluids after surgery. But its urine is not dilute.
+
+**Before you call it SIADH,** think of secondary adrenal failure and hypothyroidism: there too the volume looks normal<span class="study-source-link"> (Harrison 22e, p. 350)</span>. Hypothyroidism rarely lowers sodium unless it is severe<span class="study-source-link"> (European guideline)</span>.
 
 Low urine sodium fits dehydration and low solute intake. Dilute urine does not fit dehydration.
 
@@ -168,7 +170,7 @@ Basal temperature does not change.
 
 | Core temperature | What you find | What you do |
 |---|---|---|
-| 32–35°C (early) | Fatigue, slowed gait, slurred speech, confusion, cool skin | Insulation and warm environment; active external heat risks vasodilation and shock |
+| 32–35°C (early) | Fatigue, slowed gait, slurred speech, confusion, cool skin | Insulation and a warm room generally suffice; active external heat risks vasodilation and shock.<br>**Unstable or very old:** today, active warming (see Now, below). |
 | 28 to <32°C (advanced) | Cold, cyanotic skin, falling mental status and reflexes, hypopnea, bradycardia, cold diuresis, J (Osborn) waves, atrial or ventricular arrhythmias | Active core rewarming |
 | <28°C (near death) | Absent reflexes, fixed pupils, apnea | Active core rewarming<br>Resuscitation may be required |
 
@@ -202,7 +204,7 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 
 **Heatstroke** is a core temperature **above 40°C** with hot, dry skin and delirium, seizures or coma. Harrison's textbook uses 40.5°C.
 
-In **heat exhaustion** the brain still works, but it can go on to heatstroke<span class="study-source-link"> (Harrison 22e, p. 3774)</span>.
+**Heat exhaustion** looks like flu: headache, dizziness, nausea, malaise and muscle cramps, often with a fast pulse and a pressure that falls on standing. The core temperature is generally below 40.5°C and the brain still works. It can go on to heatstroke<span class="study-source-link"> (Harrison 22e, p. 3774)</span>.
 
 Rhabdomyolysis, DIC and acute renal failure are more common in the exertional heatstroke of the young.
 
@@ -269,7 +271,7 @@ In heart failure with kidney disease the advice pulls in two directions: diuresi
 | Orthostatic hypotension | A fall of at least 20 mmHg systolic or 10 diastolic within 3 minutes of standing. | <span class="study-source-link"><a href="?chapter=77#p1193">Ch. 77, p. 1193</a></span> |
 | Low sodium: the cutoffs | Below 135 mmol/L is hyponatremia.<br>Below 115 it is virtually always symptomatic. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p587">p. 587</a></span> |
 | Sodium when glucose is high | Add 1.5 mmol/L to the sodium for every 100 mg/dL of glucose above 100. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a></span> |
-| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia unless the urine is dilute. Aging kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p589">p. 589</a></span> |
+| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia unless the urine is dilute. Old kidneys, diuretics and salt-losing kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p589">p. 589</a></span> |
 | Urine when sodium is high | Above 600 mOsm/kg, and little of it: water lost outside the kidney, or poor access to water.<br>Over 50 to 100 mL an hour, or 300 mOsm/kg or less: the kidney is losing water. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> |
 | BUN to creatinine ratio | Above 20:1 suggests volume depletion, but it misleads with low muscle mass. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
 | Aldosterone deficiency alone | Fludrocortisone 0.1 mg daily. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
