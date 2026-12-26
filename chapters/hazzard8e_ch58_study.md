@@ -165,7 +165,7 @@ Table 58-5 (p. 888): what to do for each of the seven delirium risk factors.
 
 ## Pharmacologic treatment
 
-<span id="delirium-haloperidol"></span>**Reserve medication for severe agitation that threatens safety or essential treatment.** If haloperidol is appropriate in a frail older patient, start with **0.25 mg**.
+<span id="delirium-haloperidol"></span>**Medication is the last resort, only for severe agitation that threatens safety or essential treatment.** If haloperidol is appropriate in a frail older patient, start with **0.25 mg**.
 
 - **Acute titration:** reassess the patient and vital signs before considering another dose after 30 minutes. Stop when the patient is awake and manageable.
 - **As needed:** the behavioral symptoms chapter gives 0.25 to 0.5 mg every 6 hours for agitation.
@@ -209,7 +209,7 @@ Trials show no consistent benefit of antipsychotics (including ICU haloperidol/z
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>Reported fluctuation alone scores 4. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol for dangerous agitation | Reserve it for severe agitation that threatens safety or essential care.<br>**Frail patient:** start with 0.25 mg orally or IM. Use IV only with monitoring. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol for dangerous agitation | Medication is the last resort, only for severe agitation that threatens safety or essential treatment.<br>**Frail patient:** start with 0.25 mg orally or IM. Use IV only with monitoring. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
 | What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |

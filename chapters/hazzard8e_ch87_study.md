@@ -661,7 +661,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 | --- | --- | --- |
 | **Routine baseline laboratory tests** | Orders targeted baseline labs (CBC, electrolytes, calcium, glucose, liver, thyroid) when indicated. | Cites ACG guidance that **insufficient evidence** supports routine labs without alarm signs,<br>though most GI societies recommend a **CBC** to screen for iron-deficiency anemia (selectively adding TSH, calcium, glucose).<br>Its gastroenterology chapter lists CBC, electrolytes, thyroid tests, and HbA1c |
 
-- **Alarm triggers and shared decision-making:** Ham's lists **weight loss ≥10 lb**, **hematochezia**, **positive fecal occult blood test**, **obstructive symptoms**, **acute-onset** or **severe treatment-unresponsive constipation**, **stool-caliber change**, **new-onset iron-deficiency anemia**, and **family history of colon cancer or IBD** as triggers to weigh colonoscopy via shared decision-making in multimorbid older adults.
+- **Alarm triggers and shared decision-making:** Ham's lists **weight loss of at least 4.5 kg**, **hematochezia**, **positive fecal occult blood test**, **obstructive symptoms**, **acute-onset** or **severe treatment-unresponsive constipation**, **stool-caliber change**, **new-onset iron-deficiency anemia**, and **family history of colon cancer or IBD** as triggers to weigh colonoscopy via shared decision-making in multimorbid older adults.
 - **Selected imaging and testing notes:** Consider **abdominal ultrasound** if acute or chronic cholecystitis is suspected as a cause of altered bowel habits. When colonoscopy is indicated, mucosal biopsy can also detect **microscopic colitis**. Specialized transit and anorectal physiology tests have rarely been evaluated for cost-effectiveness and are reserved for patients failing lifestyle measures and laxatives.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 202–203, 477</p>
@@ -673,7 +673,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
 | **Fiber titration and target** | Start **3–4 g/day**, titrating to **20–35 g/day** (Fig. 87-6 prints 20–30 g/day) | Increase by **5 g/day at 1-week intervals** up to **25–30 g/day** (Box 20.2) or **20–35 g/day** (text) |
-| **Fluid target** | **1.5–2 L/day** (8–10 glasses) alongside fiber | Cites consensus total fluid intake of **91 oz/day** from beverages and food (~2.7 L), and **30 mL/kg/day** when taking supplemental fiber to prevent impaction |
+| **Fluid target** | **1.5 to 2 L/day** alongside fiber in adults aged 18 to 50.<br>Increase gradually to 8 to 10 glasses a day. | About **2,700 mL daily** from food and drinks combined.<br>With supplemental fiber, take **30 mL/kg/day** to prevent impaction. |
 
 - **Core lifestyle steps (LOE C):** Establish a regular bowel pattern using morning waking and the postprandial gastrocolic reflex, encourage appropriate exercise, maintain adequate fluid and gradual fiber intake, and **avoid excessive straining**.
 - **Constipation recipes and probiotics:** Mixing high-fiber bran cereal with **prune or pear juice** (natural cathartic effect), **1–2 tablespoons of the mixture daily**, in oatmeal or a warm drink can help. Chronic constipation is linked to low colonic *Lactobacillus* and *Bifidobacterium*; prospective data suggest *Lactobacillus* probiotics may help nursing-home residents, though controlled trials are lacking and commercial products are not standardized.

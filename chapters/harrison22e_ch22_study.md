@@ -8,7 +8,7 @@
 
 Petersdorf and Beeson's 1961 inpatient time-based definition (≥3 weeks, ≥38.3°C on ≥2 occasions, 1 week inpatient workup) has been replaced by a **qualitative four-part adult definition** that excludes immunocompromised hosts (who need urgent, aggressive management) and standardizes baseline testing (p. 149):
 
-1. **Fever ≥38.3°C (≥101°F) on at least two occasions**
+1. **Fever ≥38.3°C on at least two occasions**
 2. **Illness duration of at least 3 weeks**
 3. **No known immunocompromised state** (e.g., excludes patients on high-dose glucocorticoids or immunosuppressive therapy)
 4. **Uncertain diagnosis** after thorough history, physical examination, and all **obligatory investigations** (below)
@@ -114,7 +114,7 @@ When PDC-guided tests fail to establish a diagnosis, **18F-FDG-PET/CT** is the p
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| FUO temperature, frequency, and duration criteria | ≥38.3°C (≥101°F) on ≥2 occasions; ≥3 weeks; immunocompetent | p. 149 · 2026 |
+| Fever of unknown origin | Temperature ≥38.3°C on at least two occasions.<br>Illness for at least 3 weeks.<br>No known immunocompromise. | <span class="study-source-link">p. 149 · 2026</span> |
 | IUO duration and baseline culture requirement | Elevated CRP/ESR ≥3 weeks (normal T); 3 negative blood cultures | p. 149 · 2024 |
 | Western Europe FUO median proportions (NIID / No diagnosis / Infection / Malignancy) | 25% NIID (up to 1/3) / 39.5% no diagnosis (up to >50%) / 15.5% infection / 11% malignancy | pp. 149–150 |
 | Middle East / Asia median infection share in FUO | The median share is 66% in the Middle East and 42% in Asia. Up to half of all infections outside Western nations are caused by *M. tuberculosis*. | <span class="study-source-link">pp. 149–150</span> |

@@ -665,8 +665,8 @@ Dyspnea alone | 40% | Nursing-home residents</code></pre>
 
 | Clinical presentation | Minimum criteria for starting antibiotics |
 | --- | --- |
-| **High fever** (>38.9 °C / >102 °F) | Respiratory rate >25 breaths/min or productive cough |
-| **Fever** (≤38.9 °C / ≤102 °F, defined as >37.9 °C / >100 °F or >1.5 °C / >2.4 °F over baseline) | Cough plus ≥1 of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
+| **High fever** (>38.9 °C) | Respiratory rate >25 breaths/min or productive cough |
+| **Fever** (≤38.9 °C).<br>Count a single reading >37.9 °C or a rise >1.5 °C above baseline. | Cough plus at least one of the following: heart rate >100/min, delirium, rigors or respiratory rate >25/min. |
 | **Afebrile with COPD** | New or increased cough and purulent sputum production |
 | **Afebrile without COPD** | New cough with purulent sputum plus respiratory rate >25 breaths/min or delirium |
 

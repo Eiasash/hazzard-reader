@@ -133,7 +133,7 @@ Figure 46-3 (p. 690): how to score a wound by surface area, exudate and tissue t
 
 ## Local wound care: cleansing and moisture-retentive dressings
 
-Cleanse clean granulating beds with **normal saline**. Avoid hydrogen peroxide, povidone-iodine, hypochlorite and acetic acid there, because they are toxic to fibroblasts. Low-pressure lavage (4 to 15 pounds per square inch) lifts loose slough.<br><br>For dirty or colonized beds, use hypochlorous acid, 0.25% Dakin's solution or dilute povidone-iodine. Polyhexamethylene biguanide (PHMB) and octenidine work too, when you leave them on for 10 to 15 minutes. <br><br>Moist dressings are better than any form of dry gauze, because moist wounds re-epithelialize up to **40% faster than wounds left open to air**.<br><br>Avoid regular gauze when changes are frequent. Semi-occlusive **hydrocolloid and foam dressings** improve the healing of stage 2 injuries. Change them every **3 to 5 days**, so that fluid gathers and the epithelium can migrate. If the skin around the wound macerates, choose a more absorbent dressing.
+Cleanse clean granulating beds with **normal saline**. Avoid hydrogen peroxide, povidone-iodine, hypochlorite and acetic acid there, because they are toxic to fibroblasts. Low-pressure lavage (about 28 to 103 kPa) lifts loose slough.<br><br>For dirty or colonized beds, use hypochlorous acid, 0.25% Dakin's solution or dilute povidone-iodine. Polyhexamethylene biguanide (PHMB) and octenidine work too, when you leave them on for 10 to 15 minutes. <br><br>Moist dressings are better than any form of dry gauze, because moist wounds re-epithelialize up to **40% faster than wounds left open to air**.<br><br>Avoid regular gauze when changes are frequent. Semi-occlusive **hydrocolloid and foam dressings** improve the healing of stage 2 injuries. Change them every **3 to 5 days**, so that fluid gathers and the epithelium can migrate. If the skin around the wound macerates, choose a more absorbent dressing.
 
 **Dressings by exudate**
 
@@ -293,7 +293,7 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 - In **obesity**, excess adipose creates skin-fold pressure rather than padding, lift-team dependence reduces turning frequency, and narrow chairs or bed rails cause device-related injury.
 - Key medications that delay wound healing include **cytotoxic antineoplastics, immunosuppressants, corticosteroids, NSAIDs, and anticoagulants**.
 - **Risk tools and AI:** The Braden Scale (6 highest risk to 23 lowest) does not capture every clinical risk domain and must be paired with clinical judgment. Machine-learning risk models currently lack sufficient specificity for definitive risk prediction.
-- **Prevention additions:** Baseline high-specification foam mattresses are typically **5 inches** thick.
+- **Prevention additions:** Baseline high-specification foam mattresses are typically **12.7 cm** thick.
 - Begin range-of-motion mobilization in critically ill patients while still on bed rest.
 - **Never place an indwelling urinary catheter** simply to keep skin dry (high CAUTI risk); use external collection devices, or intermittent self-catheterization every **4–6 hours** in neurogenic bladder (spinal cord injury or multiple sclerosis).
 - Prophylactic multilayered foam dressings are now used in the **emergency department, operating room, and prolonged cardiac catheterization** procedures in addition to the ICU.

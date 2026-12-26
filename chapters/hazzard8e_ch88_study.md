@@ -461,7 +461,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 
 ### Geriatric assessment, toxicity prediction, and interventions
 
-- **Phenotype model of frailty (Fried):** it looks for unintended loss of more than 10 lb in the prior year, a weak grip, difficulty starting a movement, slow walking and fatigue. No sign means fit, one or two mean prefrail, and a high number means frail.
+- **Fried frailty phenotype:** **0 criteria** means robust, **1 or 2** prefrail and **3 to 5** frail.<br>Count unintentional weight loss of more than **4.5 kg (10 lb)** in the past year, weak grip, slow walking, low physical activity and exhaustion<span class="study-source-link"> (Hazzard, Table 42-3)</span>.<br>Ham’s oncology chapter describes difficulty starting movement. For the Fried score, use low physical activity.
 - **Cumulative impairment model:** it counts the impairments that a person has collected with age. The count goes with mortality, chemotherapy toxicity and institutionalization.
 - **Performance status:** good means **ECOG <2** on a scale of 0–5. It also means **KPS ≥80** on a scale of 0–100. On the KPS, 0 is death and 100 is normal activity. Both are subjective, and both leave out cognition and comorbidities.
 - **Full geriatric assessment:** done by a clinician, it can take up to **60 minutes**.

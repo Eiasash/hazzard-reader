@@ -449,7 +449,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 | Condition | Signs and symptoms | Primary-care management |
 | --- | --- | --- |
-| **Blepharitis** | Red eye, no red flags, flaky lash deposits, worse on waking | Warm compresses (clean washcloth, tap water) 3–5 min BID;<br>lid scrubs (2 drops baby shampoo in 2 oz water) BID if oily;<br>preservative-free lubricating drops BID–TID |
+| **Blepharitis** | Red eye, no red flags, flaky lash deposits, worse on waking | Warm compresses (clean washcloth, tap water) 3–5 minutes twice daily.<br>For oily lids, scrub twice daily with 2 drops of baby shampoo in about 60 mL of water.<br>Use preservative-free lubricating drops BID–TID. |
 | **Subconjunctival hemorrhage** | Very localized redness, completely asymptomatic | No treatment necessary; monitor for change or worsening |
 | **Stye (hordeolum)** | Painful, red, indurated eyelid lump | Warm compresses or oral antibiotics; emergency referral for preseptal/orbital cellulitis signs (severe pain, worsening swelling, conjunctival congestion, vision/pupil change, pain on eye movements) |
 | **Chalazion** | Painless, freely mobile, solid eyelid lump | Warm compresses BID–QID; refer to ophthalmology if no improvement after **4–8 weeks** |

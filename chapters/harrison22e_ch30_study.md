@@ -35,7 +35,7 @@ Nearly all coma stems from either **(1) widespread bilateral cerebral hemispheri
 - **Metabolic, drug, and toxic coma (pp. 188–189):** Far more common than structural lesions. After cerebral blood flow ceases, brain **glucose stores last ~2 min** and **oxygen stores last 8–10 s** (simultaneous hypoxia + ischemia depletes glucose faster). Unlike hypoxia-ischemia (which causes neuronal destruction), most metabolic states cause minimal structural neuropathology and depend on the **rapidity** of serum change:
   - **Sodium/osmolarity:** Sodium **below 125 mmol/L**, especially if reached quickly, causes confusion. An acute fall **below 119 mmol/L** typically brings coma and convulsions. In hyperosmolar coma, serum osmolarity is generally **above 350 mosmol/L**.
   - **Hepatic vs uremic encephalopathy:** In hepatic coma, high ammonia is thought to raise glutamine in astrocytes, with osmotic swelling and mitochondrial energy failure; GABA is raised too. Chronic hepatic encephalopathy typically causes diffuse astrocytosis. Unlike ammonia, **urea does not depress the CNS** when infused; uremic encephalopathy reflects guanidine/creatinine accumulation, catecholamine depletion, altered glutamate/GABA tone, brain calcium rise, and BBB inflammation (p. 188).
-  - **Temperature & drugs:** Core temperature **<31°C (87.8°F)** causes coma regardless of cause (p. 189). Anticholinergics cause dilated pupils, tachycardia, and dry skin; opioids cause pinpoint pupils **<1 mm**; **barbiturates and severe sedative overdoses can mimic every sign of brain death** (pp. 189, 192).
+  - **Temperature & drugs:** Core temperature **<31°C** causes coma regardless of cause <span class="study-source-link">(p. 189)</span>. Anticholinergics cause dilated pupils, tachycardia, and dry skin; opioids cause pinpoint pupils **<1 mm**; **barbiturates and severe sedative overdoses can mimic every sign of brain death** (pp. 189, 192).
 - **Epileptic and widespread structural coma (p. 189):** **Nonconvulsive status epilepticus (NCSE)** causes coma without motor convulsions and requires EEG; postictal coma shows generalized EEG slowing and lasts minutes (rarely hours–days). Widespread bilateral hemispheric structural injury simulates metabolic coma (hypoxia-ischemia, microvascular occlusion in TTP/hyperviscosity/cerebral malaria, traumatic axonal shear, delayed opioid leukoencephalopathy, demyelination).
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 30, pp. 187–189; Figs. 30-1, 30-2.</p>
@@ -107,7 +107,7 @@ Harrison divides coma into **three clinical categories (Table 30-1, p. 191)**:
 | Brain energy stores after blood-flow cessation | Glucose ~2 min; oxygen 8–10 s | p. 188 |
 | Acute hyponatremia confusion vs coma/seizures | <125 mmol/L (confusion); <119 mmol/L (coma/convulsions) | p. 188 |
 | Hyperosmolar coma serum osmolarity | >350 mosmol/L | p. 188 |
-| Hypothermia causing coma directly | <31°C (87.8°F) | p. 189 |
+| Hypothermia causing coma directly | <31°C | <span class="study-source-link">p. 189</span> |
 | Pupillary size thresholds | 2.5–5 mm (midsize); >6 mm (CN III); 1–2.5 mm (metabolic/thalamic); <1 mm (opioid/pons) | pp. 189–190 · 2026, 2023 |
 | Ethanol intoxication levels (nonhabituated and tolerant) | In nonhabituated patients, 43 mmol/L (0.2 g/dL) impairs mental activity and above 65 mmol/L (0.3 g/dL) goes with stupor. Tolerant chronic drinkers may stay awake above 87 mmol/L (0.4 g/dL). | <span class="study-source-link">p. 191</span> |
 | Alpha coma EEG frequency (unreactive) | 8–12 Hz | p. 191 |

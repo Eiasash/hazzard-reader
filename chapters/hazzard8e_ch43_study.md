@@ -370,7 +370,7 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **TUG and gait speed cutoffs** | TUG has limited community predictive value with **no recommended cut-point** (25-study review); World Falls Guidelines use gait speed <0.8 m/s or TUG >15 s | High fall risk is flagged by **TUG >12 s** (stand, walk 10 feet at comfortable pace, turn, return, sit) or usual **gait speed <0.6 m/s** over 4 m |
+| **TUG and gait speed cutoffs** | **Community prediction:** a review of 25 studies found no reliable TUG cutoff.<br>**World Falls Guidelines:** gait speed below 0.8 m/s flags risk.<br>The alternative is a TUG over 15 seconds. | **TUG:** stand, walk 3 m (10 feet) at a comfortable pace, turn, return and sit.<br>Over 12 seconds flags high risk.<br>So does usual gait speed below 0.6 m/s over 4 m. |
 
 - **Annual three-question screen:** Ask every older adult yearly (or after any fall): (1) *Have you fallen in the last year?*, (2) *Do you worry about falling?*, and (3) *Do you feel unsteady when standing or walking?* A "yes" to any item triggers multifactorial risk assessment (Fig. 27.1).
 - **Mandatory screens even without reported symptoms:** Measure **orthostatic BP** in every faller regardless of dizziness (asymptomatic orthostasis still precipitates falls) and administer a brief standardized **cognitive test** (MMSE, Mini-Cog, or MoCA) even when no memory loss is reported, so caregivers can be engaged for history and follow-through.
