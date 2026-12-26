@@ -26,7 +26,7 @@ In healthy aging without autoimmunity, TSH rises gradually while free T4 stays s
 
 Slower clearance balances lower hormone secretion, so T4 does not fall. Thyroxine-binding globulin (TBG) does not change. Thyroid antibodies become more common. Any further change is not aging: look for a drug, an illness or thyroid disease.
 
-**Exam:** A well woman of 82, TSH 6.1, normal free T4, no antibodies: normal aging (Basic, 2026).
+**Exam:** A well woman of 82, TSH 6.1, normal free T4, no antibodies: normal aging (Basic exam, 2026).
 
 ### Acute illness
 
@@ -54,7 +54,7 @@ Central disease is rare and comes with other pituitary or hypothalamic signs. If
 |---|---|---|
 | Less TSH | High-dose prednisone, other corticosteroids or dopamine | The thyroid is healthy. |
 | Less TSH, perhaps disease | Octreotide, bexarotene | They can cause true central hypothyroidism. |
-| The gland itself | Lithium | It releases more hormone or less.<br>**Exam:** Prednisone and lithium were both credited for lowering TSH secretion (Basic, 2025). |
+| The gland itself | Lithium | It releases more hormone or less.<br>**Exam:** Prednisone and lithium were both credited for lowering TSH secretion (Basic exam, 2025). |
 | More TBG | Estrogens, tamoxifen, acute hepatitis | Total T4 is high, free T4 and TSH normal. |
 | Less TBG | Androgens, nephrotic syndrome, chronic liver disease, severe illness | Total T4 is low, free T4 normal. |
 | Looser binding to TBG | High-dose furosemide or aspirin, heparin | Free T4 stays normal. |
@@ -171,7 +171,7 @@ When TSH rises or swings on an unchanged dose, **check adherence first**. Missin
 
 **Myxedema coma** is life-threatening, decompensated hypothyroidism, usually long untreated, almost always in an older patient. Coma itself is not required.
 
-**Exam:** It followed months without levothyroxine (2020), or total thyroidectomy (Basic, 2025).
+**Exam:** It followed months without levothyroxine (2020), or total thyroidectomy (Basic exam, 2025).
 
 - **Precipitants:** infection, cold, alcoholism, narcotics, sedatives, or antipsychotics.
 - **Core features:** altered mental status, hypothermia needing a low-reading thermometer, bradycardia, and hypoventilation.
