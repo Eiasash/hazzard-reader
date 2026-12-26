@@ -421691,7 +421691,7 @@
     },
     "question/mcq-277116b7402900be3437f4f3": {
       "issue": "explain-2612",
-      "change": "12b505f86c1ba060111155c0f8b58e42c885129b4e6df5facb551caea15d6b5a"
+      "change": "88a932a7f2f7530c2067d6e912af6b2cf662242cdced2c74993ca1617d2feed9"
     },
     "question/mcq-2777ae61cc2bc02af8df3cf8": {
       "change": "4806c0e1fdf8a4b7964bb99534f1158eb4d9f9fd15c6956b7ba7b87a7e125cfe",
@@ -423843,7 +423843,7 @@
     },
     "question/mcq-3f2f86686c8f635a29558150": {
       "issue": "explain-2612",
-      "change": "03f6b6e335011c3470e2a3bd87e136d16e7e862dab0f9aadea7691adbee73895"
+      "change": "f9872a4a8b1a0072588174054d8cd14e245e26c91dd862a1eb9a10c88cd2db16"
     },
     "question/mcq-3f443ce1b1615ff04b99701a": {
       "issue": "explanation-contrast",
@@ -424503,7 +424503,7 @@
     },
     "question/mcq-460f7fbe47402da945338ba3": {
       "issue": "explain-2612",
-      "change": "f115bfa9c8c8713e5a57b908c34a2a17b0552112239cde446b895d476f7318fb"
+      "change": "ef738cdcdbbc5249e151540fbc92e1d8f9ea626e8ecc1b636f94741c483d9ef4"
     },
     "question/mcq-4622c89ed67ad52082279134": {
       "issue": "parked-unchecked-16.12.2026",
@@ -426223,7 +426223,7 @@
     },
     "question/mcq-57eb8d7b20786a341d61f9a8": {
       "issue": "explain-2612",
-      "change": "a4669628fad93e102830944cdbf2df1f461723e36403bee303863af24d319982"
+      "change": "a0135f4bf4e21514699a45252335dbe24f6dddea375d263b0de93f8407833a7e"
     },
     "question/mcq-57f3e3ab49d029a8cd7fa2d6": {
       "issue": "explanation-contrast",
@@ -429275,7 +429275,7 @@
     },
     "question/mcq-79476ca3236e86af5b00e399": {
       "issue": "explain-2612",
-      "change": "4272e76655780b87d455d8c321192cd6525d1740465de0129758830d335062a4"
+      "change": "d355ad86a43253d7b1066c5db28c3f4e65492dcef32351cbfcaaaba63241a87e"
     },
     "question/mcq-79584542f298194892331bbd": {
       "change": "66842c5e4f9b3de2dd2eff17eb09d98ba74a0d0d1d82e980b4e4edcadd968bde",
@@ -433219,7 +433219,7 @@
     },
     "question/mcq-a550bce1db2fc4eb4d82c201": {
       "issue": "explain-2612",
-      "change": "6a2e5e8d530b02a8ce40f202caa768efa9633b7d50a4711fd9d42706ead2baed"
+      "change": "c2d3bdb8219dc8121097c1940bfe2d90cb934f839098ef283c21106d568d5661"
     },
     "question/mcq-a55ebd876862d6b57fea4cab": {
       "issue": "parked-unchecked-16.12.2026",
@@ -434807,7 +434807,7 @@
     },
     "question/mcq-b8052a9c600d8e4fff7edeff": {
       "issue": "explain-2612",
-      "change": "6683b2659d2112cda4f6da654f6317cdb4632fd38f7b18dcdb26133f42d16554"
+      "change": "e3587e0c3549d2f9cec94e7eea5d9b63f74640c9d70afbd8c76983809af8b7ad"
     },
     "question/mcq-b80f7395c8d20b3718e510da": {
       "issue": "explanation-contrast",
