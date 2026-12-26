@@ -15,7 +15,7 @@ Normal breathing requires the heart and lungs to work together. Four structures 
 
 Lung growth continues after birth into young adulthood. Peak capacity usually sits well above resting breathing needs. Pulmonary function declines gradually from the fourth decade of life. This decline affects oxygenation, ventilation, and infection defense.
 
-Normal age-related decline often never causes symptomatic lung disease. Symptomatic dyspnea, lower exercise capacity, and mortality follow two trajectories. Adults either start from a **reduced peak** in early life or face accelerated decline from cumulative injury. Much chronic obstructive pulmonary disease (COPD) arises in adults who never reached optimal early-life lung function.
+Normal age-related decline often never causes symptomatic lung disease. Dyspnea, lower exercise capacity and death can follow. Adults either start from a **reduced peak** in early life or face accelerated decline from cumulative injury. Much chronic obstructive pulmonary disease (COPD) arises in adults who never reached optimal early-life lung function.
 
 Evaluating an older adult's lungs requires weighing childhood development, cumulative injury, and drivers of faster decline. New dyspnea warrants checking the airways, parenchyma, respiratory muscles, chest wall, and heart. Immune aging fuels inflammation while blunting antigen responses, making four preventive measures essential:
 
@@ -72,7 +72,7 @@ Oxidative stress, telomere shortening, DNA damage, inflammation, and mitochondri
 
 Pulmonary function testing (PFT) centers on three core studies: spirometry, static lung volumes, and diffusing capacity. During spirometry, the patient inhales maximally and exhales as hard and completely as possible into a closed circuit. Total exhaled volume is the **forced vital capacity (FVC)**. Volume exhaled in the first second is the forced expiratory volume in 1 second (FEV1).
 
-A reduced **FEV1/FVC ratio** shows airflow obstruction against age, sex, and height norms, as narrowed airways empty slowly. Spirometry cannot measure trapped air after full exhalation. It therefore cannot determine total lung capacity (TLC) or residual volume (RV). Thus, a low FVC alone cannot confirm restriction.
+A reduced **FEV1/FVC ratio** shows airflow obstruction, because narrowed airways empty slowly. Compare the results with values predicted for age, sex and height. Spirometry cannot measure trapped air after full exhalation. It therefore cannot determine total lung capacity (TLC) or residual volume (RV). Thus, a low FVC alone cannot confirm restriction.
 
 Static volumes require inert gas dilution or body plethysmography, which relates pressure and volume changes. **Functional residual capacity (FRC)** is the resting volume after quiet exhalation. At FRC, inward lung recoil balances outward chest-wall pull. Diffusing capacity of the lung for carbon monoxide (DLCO) uses trace carbon monoxide to estimate alveolar–capillary oxygen uptake.
 
@@ -102,7 +102,7 @@ Bronchial thickening, diaphragmatic weakness, and loss of elastic recoil (p. 123
 
 ### Diffusing capacity and arterial gases
 
-**DLCO** declines with age because capillary destruction shrinks the microvascular bed and reduces alveolar surface area. Lost elasticity also lets gravity over-distend the apices while blood stays basal, creating ventilation–perfusion mismatch.
+**DLCO** declines with age because capillary destruction shrinks the microvascular bed and reduces alveolar surface area. Lost elasticity also lets gravity stretch the apices more. Blood flow stays greatest at the bases, which creates ventilation–perfusion mismatch.
 
 Consequently, mean arterial oxygen tension (PaO2) falls from **100 mm Hg** (13.3 kPa) at ages 18–24. It drops to 89 mm Hg (11.9 kPa) at age 65 or older. Arterial carbon dioxide tension (PaCO2) remains normal. Low TLC with low DLCO and progressive exertional dyspnea indicates parenchymal disease beyond normal aging.
 
@@ -123,7 +123,7 @@ Pulmonary function tests usually show a restrictive pattern with reduced TLC and
 
 | Chest CT feature | Clinical interpretation |
 | --- | --- |
-| Subpleural, basal-predominant reticular changes, honeycombing, traction bronchiectasis, architectural distortion | Classic **usual interstitial pneumonia (UIP)** pattern supporting IPF (lower > mid-lung zones) |
+| Subpleural, basal-predominant reticular changes, honeycombing, traction bronchiectasis, architectural distortion | Classic **usual interstitial pneumonia (UIP)** pattern supporting IPF (worse in the lower zones than in the middle ones) |
 | Extensive ground-glass opacity, mosaic attenuation, micronodules, upper-lung predominance, or hilar/mediastinal adenopathy | Points away from IPF (for example, toward sarcoidosis or hypersensitivity pneumonitis) |
 
 ### Antifibrotic therapy, adverse effects and disease course
@@ -198,14 +198,14 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | > 60 years | Age after which idiopathic pulmonary fibrosis (IPF) is more common | 2026, 2025, 2021 |
-| 50% at 3–5 years | Estimated IPF survival from diagnosis (Harrison 22e; Hazzard: median survival of only a few years) | 2026 |
+| 50% at 3–5 years | Estimated survival after IPF is diagnosed<span class="study-source-link"> (Harrison 22e)</span>. Hazzard gives a median survival of only a few years. | <span class="exam-chip">2026</span> |
 | 90% SpO2 | Room-air oxygen saturation (SpO2) around 90% with basal reticular changes and a normal echocardiogram points to IPF rather than heart failure | 2021 |
 | 25–30 mL/year | Normal decline of forced expiratory volume in 1 second (FEV1) from age 35–40 | — |
 | Up to 60 mL/year | FEV1 decline can double to this after age 70 | — |
-| 100 to 89 mm Hg | Mean normal arterial oxygen tension (PaO2), ages 18–24 vs ≥ 65 (Chapter 81) | — |
+| 100 to 89 mm Hg | The mean normal arterial oxygen tension (PaO2) falls from 100 at ages 18 to 24 to 89 at 65 or older<span class="study-source-link"> (Chapter 81)</span>. | — |
 | ~62% | Diarrhea with nintedanib vs 18% on placebo | — |
 | ≥ 65 years (≥ 18 lung disease) | Age for pneumococcal vaccination: in the exam the older conjugate vaccine, then the polysaccharide vaccine; now, in Israel, one dose of the newer conjugate vaccine instead of both (Ministry of Health 2025) | — |
-| ≥ 60 years (18–59 if COPD) | Respiratory syncytial virus (RSV) vaccination discussion age (Israel); 18–59 with chronic obstructive pulmonary disease (COPD) | — |
+| 60 or older | In Israel, one dose of respiratory syncytial virus (RSV) vaccine can be given, by shared decision. From 18 to 59, it is for people with chronic diseases at high risk, such as chronic obstructive pulmonary disease (COPD). | — |
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006; nintedanib (Ofev) label, 2025; Ministry of Health pneumococcal vaccine guide 330, May 2025; Ministry of Health RSV vaccine guide 380, August 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-b51ad3fe1826ffb8741047b1,mcq-86b262840f3c7de29023078e,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df,mcq-91b98ca785a73e91ef64d8b4">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

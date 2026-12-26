@@ -1100,7 +1100,7 @@
     "8s": [
       {
         "title": "Geriatric assessment scope",
-        "mnemonic": "Center on Function, See Seven Spokes, Seek Three Silent Symptoms.",
+        "mnemonic": "Function sits in the center. Ask about the silent symptoms.",
         "page": "117–118",
         "groups": [
           {
@@ -1117,7 +1117,7 @@
       },
       {
         "title": "Vision and hearing screening",
-        "mnemonic": "Specs on Snellen, Half on a Whisper, Middle Tones on the Scope.",
+        "mnemonic": "Snellen with glasses on. Whisper: repeat at least half.",
         "page": "118–119",
         "groups": [
           {
@@ -1125,7 +1125,7 @@
             "items": [
               "Specs on: the Snellen chart is read in the patient's own glasses.",
               "Half on a whisper: fewer than half repeated fails; a pass nearly excludes loss (negative likelihood ratio 0.03).",
-              "Middle tones: the AudioScope fails on 1,000 or 2,000 hertz in both ears, or both in one ear.",
+              "The patient fails the AudioScope by missing 1,000 or 2,000 hertz in both ears, or both tones in one ear.",
               "Exam 2024: diabetes screening continues after 65; the first hearing screen is an office test, not audiometry."
             ]
           }
@@ -1142,14 +1142,14 @@
       },
       {
         "title": "Malnutrition and weight screening",
-        "mnemonic": "Weigh Every Visit, Watch Home Swings, Track Meals Not Blood.",
+        "mnemonic": "Weigh at every visit. In hospital, track meals, not blood.",
         "page": "119–120",
         "groups": [
           {
             "title": "",
             "items": [
               "Weigh every visit; measure height once.",
-              "Meals, not blood: in hospital, use nurses' daily percentage eaten; albumin (half-life 18 days) is slow and falls with inflammation, prealbumin (2 days) may track response; neither diagnoses malnutrition."
+              "Meals, not blood. In hospital, nurses report every day the percentage of the diet eaten. Albumin has a long half-life, about 18 days. It can drop acutely with inflammation. Prealbumin, with a half-life of about 2 days, may track the response. Neither test diagnoses malnutrition."
             ]
           }
         ],
@@ -1159,14 +1159,14 @@
       },
       {
         "title": "Incontinence screening: two and three questions",
-        "mnemonic": "Two Questions Spot a Leak; Three Questions Type the Streak.",
+        "mnemonic": "Two questions spot a leak. Three name its type.",
         "page": "120",
         "groups": [
           {
             "title": "",
             "items": [
               "Spot: two yeses (any leak this year; leaks on several separate days).",
-              "Type: the Three Incontinence Questions (3IQ; women, past 3 months) name the commonest trigger: activity is stress, not reaching the toilet is urge, both equally is mixed."
+              "Type: the Three Incontinence Questions (3IQ) are for women. They ask about the last 3 months. The commonest trigger names the type. Leaking most often with physical activity is stress. Leaking most often with the urge, before reaching the toilet, is urge. About equally with both is mixed."
             ]
           }
         ],
@@ -1176,7 +1176,7 @@
       },
       {
         "title": "Falls and balance screening",
-        "mnemonic": "Twice Fallen Flags Injury: Watch Chair, Stance, and Timed Walk.",
+        "mnemonic": "Twice fallen flags injury risk. Then watch them move.",
         "page": "120–121",
         "groups": [
           {
@@ -1199,7 +1199,7 @@
       },
       {
         "title": "Mobility performance testing",
-        "mnemonic": "Cross Arms and Count, Hold All Four, Faster Pace Tracks Survival.",
+        "mnemonic": "Cross the arms and count. A faster walk goes with longer life.",
         "groups": [
           {
             "title": "",
@@ -1222,7 +1222,7 @@
       },
       {
         "title": "Polypharmacy and prescribing cascades",
-        "mnemonic": "Cascade Trap: New Symptom? Trial Off the Suspect, Don't Stack Another.",
+        "mnemonic": "Cascade trap: with a new symptom, try stopping the suspect drug before you add another.",
         "page": "121",
         "groups": [
           {
@@ -1239,15 +1239,15 @@
       },
       {
         "title": "Cognition and delirium screening",
-        "mnemonic": "Screens Shift Odds, Never Diagnose; Quick Clock, Mild Check, Hospital Chaos.",
+        "mnemonic": "A screen shifts the odds but never diagnoses.",
         "page": "121–123",
         "groups": [
           {
             "title": "",
             "items": [
-              "Shift odds: normal lowers, abnormal raises dementia probability; abnormal needs full testing.",
+              "Shift the odds: a normal result lowers the probability of dementia, and an abnormal result raises it. An abnormal screen needs full testing.",
               "Quick clock: Mini-Cog is 3 words plus a clock. Mild check: the Montreal Cognitive Assessment targets mild cognitive impairment; the Brief Alzheimer Screen misses it.",
-              "Hospital chaos: screen on admission and periodically (Confusion Assessment Method); recheck cognition weeks after delirium."
+              "In hospital, screen on admission and then periodically. Use the Confusion Assessment Method. Recheck cognition several weeks after delirium."
             ]
           }
         ],
@@ -1257,13 +1257,13 @@
       },
       {
         "title": "Depression screens: PHQ and Cornell",
-        "mnemonic": "Two-Week Blues: Screen with Two, Score with Nine, Use Cornell When Memory Fails.",
+        "mnemonic": "Two-week blues: screen with two, score with nine. When memory fails, use the Cornell scale.",
         "page": "123",
         "groups": [
           {
             "title": "",
             "items": [
-              "Two: the Patient Health Questionnaire-2 (mood, interest, 2 weeks) screens; nine: the PHQ-9 grades severity.",
+              "The two-item Patient Health Questionnaire-2 (PHQ-2) screens for low mood and loss of interest over 2 weeks. The PHQ-9 grades severity.",
               "Cornell in dementia: draws on the patient and a caregiver or nurse."
             ]
           }
@@ -1274,14 +1274,14 @@
       },
       {
         "title": "Basic, instrumental and advanced daily activities",
-        "mnemonic": "Body, House, World: Three Functional Tiers, Warned Early by Perceived Strain.",
+        "mnemonic": "Body, house and world are the three levels of function.",
         "page": "118, 123",
         "groups": [
           {
             "title": "",
             "items": [
               "Body: basic activities of daily living (self-care). House: instrumental activities (running a household). World: advanced activities (work, hobbies, social roles).",
-              "World slips first; feeling tasks get harder precedes dependence."
+              "World slips first. A task that feels harder often comes before dependence."
             ]
           }
         ],
@@ -1291,13 +1291,13 @@
       },
       {
         "title": "Clinical Frailty Scale",
-        "mnemonic": "Fit to Frail Climbs to Eight; Nine Means Time Left, Not Total Care.",
+        "mnemonic": "Fit to frail climbs to 8. Level 9 means time left, not total care.",
         "page": "123–124",
         "groups": [
           {
             "title": "",
             "items": [
-              "Climb by help needed: 4 slowed, no daily help; 5 help with finances, transport, heavy housework; 6 all outside activities, housework, bathing; 7 total personal care, stable; 8 total care, nearing death.",
+              "At 4 the person is slowed but needs no daily help. At 5 the help is with finances, transport and heavy housework. At 6 it covers all outside activities and keeping house. Bathing needs help too. At 7 all personal care is done by others. Even so, the person seems stable. At 8 the person is completely dependent and nearing death.",
               "Nine means time left: under 6 months without severe frailty.",
               "Exam 2026: lives alone, rollator, help with bathing, housework and outings is 6, not 4; age and living alone do not set the score."
             ]
@@ -1315,7 +1315,7 @@
       },
       {
         "title": "Frailty and VES-13",
-        "mnemonic": "Three of Five Turns Frail; Three of Ten Flags Vulnerable.",
+        "mnemonic": "Three of five means frail. A score of three flags the vulnerable elder.",
         "page": "125–126",
         "groups": [
           {
@@ -1332,7 +1332,7 @@
       },
       {
         "title": "SEES holistic assessment",
-        "mnemonic": "SEES the Whole Home: Support, Expenses, Environment, Spirit.",
+        "mnemonic": "SEES the whole home: support, expenses, environment, spirit.",
         "page": "124–126",
         "groups": [
           {
@@ -1349,7 +1349,7 @@
       },
       {
         "title": "Care goals and telehealth",
-        "mnemonic": "Goals Guide Living, Directives Guard Crisis; Delegate Screens, Save Video for Follow-Up.",
+        "mnemonic": "Goals guide daily living, and directives guard the crisis.",
         "page": "126–128",
         "groups": [
           {
@@ -1366,7 +1366,7 @@
       },
       {
         "title": "CGA structure and targeting",
-        "mnemonic": "Four Domains, Three Steps, Core Trio: Target the Middle, Manage in Six.",
+        "mnemonic": "Four domains. Three steps.",
         "page": "128–130",
         "groups": [
           {
@@ -1374,7 +1374,7 @@
             "items": [
               "Four domains: physical, functional, psychological, socioenvironmental. Three steps: target, assess, implement.",
               "Target the middle: not too healthy, not too sick (terminal illness, severe dementia, total dependence). Core trio: physician, nurse, social worker.",
-              "Six: gather, discuss, plan, implement, monitor, revise."
+              "Manage in six steps: gather, discuss, plan, implement, monitor and revise."
             ]
           }
         ],
@@ -1384,14 +1384,14 @@
       },
       {
         "title": "CGA care setting evidence",
-        "mnemonic": "Wards Keep Home, Young-Old Visits Save, Hip Teams Spare Care.",
+        "mnemonic": "Wards keep people at home. Home visits save the young-old.",
         "page": "118, 130–131",
         "groups": [
           {
             "title": "",
             "items": [
               "Wards keep home: more living at home, fewer nursing-home admissions, little or no mortality effect.",
-              "Young-old visits save: home visits cut mortality at 73–78 and, with an examination, decline; outpatient CGA gives no survival gain.",
+              "Young-old visits save: home visits cut mortality at ages 73 to 78. With a clinical examination they also reduce functional decline. Outpatient CGA gives no survival gain.",
               "Hip teams spare care: hip-fracture comanagement cuts discharge to a higher level of care.",
               "Exam 2022: new cancer staged after a fall and lost independence: CGA next, not chemotherapy by protocol."
             ]
@@ -11246,14 +11246,14 @@
     "56s": [
       {
         "title": "Cognitive aging and resilience",
-        "mnemonic": "After sixty: Potentiate fades, Depress erases—yet resilience holds.",
+        "mnemonic": "Most decline comes after 60. Yet some brains resist.",
         "page": "836–837",
         "groups": [
           {
             "title": "",
             "items": [
               "Trap: mild cognitive impairment (MCI) keeps daily independence; lost daily function means dementia.",
-              "Aged impaired rats show lower hippocampal long-term potentiation (LTP) and easier long-term depression (LTD); resilient brains keep cognition despite the same autopsy lesions."
+              "Aged impaired rats show lower hippocampal long-term potentiation (LTP) than resilient rats. They are also more susceptible to long-term depression (LTD). Resilient brains keep cognition despite the same lesions at autopsy."
             ]
           }
         ],
@@ -11262,7 +11262,7 @@
       },
       {
         "title": "Brain volume and connectivity",
-        "mnemonic": "Gray drops straight, white curves; within-network fades while bilateral wakes.",
+        "mnemonic": "Gray matter falls in a straight line, white in a curve.",
         "page": "837–838",
         "groups": [
           {
@@ -11279,7 +11279,7 @@
       },
       {
         "title": "Synaptic loss and tauopathy",
-        "mnemonic": "Synapses slip while somas stay; thin actin, thick microtubules, axonal tau tangles.",
+        "mnemonic": "The neurons mostly stay. The synapses go.",
         "page": "838–839",
         "groups": [
           {
@@ -11296,15 +11296,15 @@
       },
       {
         "title": "Amyloid and senescent microglia",
-        "mnemonic": "Forty in vessels, Forty-two in brain; yolk-sac microglia rust and inflame.",
+        "mnemonic": "Amyloid 40 settles in vessels, amyloid 42 in brain tissue.",
         "page": "840",
         "groups": [
           {
             "title": "",
             "items": [
               "Amyloid β-peptide (Aβ) 40 favors vessels, Aβ42 parenchyma; intracellular Aβ appears more pathogenic than plaques.",
-              "Trap: plaques track cognition poorly; synaptic loss and NFTs appear better predictors, and entorhinal-hippocampal neuronal and synaptic loss appears the only feature separating normal aging from MCI and early Alzheimer disease.",
-              "Microglia come from the yolk sac, not the neural tube; senescent microglia hold iron and secrete cytokines; risk variants include TREM2 and CD33 (Alzheimer disease), TLR2 and LRRK2 (Parkinson disease)."
+              "Trap: plaques track cognition poorly. Synaptic loss and NFTs appear to predict memory deficits better. Loss of neurons and synapses in the entorhinal cortex and hippocampus appears to be the only feature that separates normal aging from MCI and early Alzheimer disease.",
+              "Microglia come from the yolk sac. They do not arise from the neural tube. Senescent microglia hold iron and secrete inflammatory molecules. Risk variants include TREM2 and CD33 (Alzheimer disease), and TLR2 and LRRK2 (Parkinson disease)."
             ]
           }
         ],
@@ -11313,15 +11313,15 @@
       },
       {
         "title": "Mitochondrial and calcium aging",
-        "mnemonic": "Parkinson cuts Complex One, Alzheimer cuts Oxidase; soma calcium slows firing.",
+        "mnemonic": "Parkinson disease cuts complex I. Alzheimer disease cuts cytochrome c oxidase.",
         "page": "841–842",
         "groups": [
           {
             "title": "",
             "items": [
-              "Alzheimer disease cuts cytochrome c oxidase and α-ketoglutarate dehydrogenase (and pyruvate dehydrogenase); Parkinson disease cuts complex I and α-ketoglutarate dehydrogenase.",
+              "Alzheimer disease cuts cytochrome c oxidase and the α-ketoglutarate and pyruvate dehydrogenases. Parkinson disease cuts complex I and α-ketoglutarate dehydrogenase.",
               "Normal aging changes brain energy metabolism only modestly, yet older adults are much more vulnerable to metabolic encephalopathy.",
-              "Calcium channels by site: L-type soma, N-type dendrites, T-type terminals; aged cornu ammonis area 1 (CA1) L-type currents lengthen after-hyperpolarization and slow firing."
+              "L-type calcium channels sit in the cell body, N-type in the dendrites and T-type in the presynaptic terminals. In aged cornu ammonis area 1 (CA1), L-type calcium currents are larger. They lengthen after-hyperpolarization and slow firing."
             ]
           }
         ],
@@ -11330,13 +11330,13 @@
       },
       {
         "title": "Neurotransmitter aging shifts",
-        "mnemonic": "Dopamine and Serotonin sink, Acetylcholine slips; Norepinephrine climbs, Inhibition stays spared.",
+        "mnemonic": "Dopamine falls. Norepinephrine may climb.",
         "page": "842",
         "groups": [
           {
             "title": "",
             "items": [
-              "Alzheimer disease cholinergic deficits are far more severe and qualitatively different from aging, with poor muscarinic coupling to guanosine triphosphate (GTP)-binding proteins.",
+              "Cholinergic deficits are far more severe in Alzheimer disease than in normal aging, and differ in quality. Muscarinic agonists activate guanosine triphosphate (GTP)-binding proteins poorly.",
               "Striatal dopamine, transporters and D2 sites fall with age, likely explaining older adults' extrapyramidal sensitivity to dopamine blockers.",
               "Norepinephrine may rise while serotonin may fall; gamma-aminobutyric acid (GABA) interneurons are typically spared in Alzheimer disease."
             ]
@@ -11347,7 +11347,7 @@
       },
       {
         "title": "Neuroendocrine and choroid aging",
-        "mnemonic": "Stress steroids sensitize, estrogen lacks proof; Choroid interferon rises, precursor overtakes growth.",
+        "mnemonic": "Stress steroids hurt the hippocampus. Estrogen is unproven.",
         "page": "843–844",
         "groups": [
           {
@@ -11365,7 +11365,7 @@
       },
       {
         "title": "Autophagy and endoplasmic reticulum acetylation",
-        "mnemonic": "Autophagy cleans to stretch life; Acetylation excess ages, enzyme blockade rescues.",
+        "mnemonic": "Autophagy lengthens life. Too much acetylation ages mice early.",
         "page": "844–845",
         "groups": [
           {
@@ -11382,13 +11382,13 @@
       },
       {
         "title": "Longevity genes and transcriptome",
-        "mnemonic": "Dial down growth to stretch life; Dwarf mice live longer, Klotho guards, truncation ages.",
+        "mnemonic": "Less growth signaling means longer life.",
         "page": "845–847",
         "groups": [
           {
             "title": "",
             "items": [
-              "Brain aging alters only about 3% to 5% of brain-expressed genes: inflammation and stress up, plasticity and neurogenesis down.",
+              "Brain aging alters only about 3% to 5% of brain-expressed genes. Inflammation and stress genes go up, and plasticity and neurogenesis genes go down.",
               "Longevity: lower insulin-like growth factor 1 receptor (IGF-1R) signaling, more klotho, apolipoprotein E2 and cholesteryl ester transfer protein (CETP) variants; Delta40p53 overexpression causes mouse progeria.",
               "Ames and Snell dwarf mice gain 40% to 60% lifespan; growth hormone–deficient or receptor-knockout mice gain 25% to 55%."
             ]
@@ -11399,7 +11399,7 @@
       },
       {
         "title": "Progeroid syndromes and glymphatics",
-        "mnemonic": "Diseases, not aging: Lamin or repair breaks progeria; water channels drain rodent waste.",
+        "mnemonic": "Progerias are diseases, not true aging.",
         "page": "846–848",
         "groups": [
           {
@@ -11416,7 +11416,7 @@
       },
       {
         "title": "Exercise and cognitive training",
-        "mnemonic": "Body builds space and speed, brain builds solving and juggling; cut calories, folate fails.",
+        "mnemonic": "Physical training suits space and speed, cognitive training problem solving.",
         "page": "848–849",
         "groups": [
           {
@@ -11440,7 +11440,7 @@
       },
       {
         "title": "Aging and Alzheimer biomarkers",
-        "mnemonic": "Curves beat snapshots; spinal fluid spots Alzheimer via phosphorylated tau and 42-over-40.",
+        "mnemonic": "A trend beats a single snapshot.",
         "page": "849–850",
         "groups": [
           {
@@ -11448,7 +11448,7 @@
             "items": [
               "Trajectories may beat snapshots: visit-to-visit blood pressure swings at ages 70 to 75 appear to outpredict stable moderate hypertension.",
               "Trap: low CSF Aβ42 alone also occurs in frontotemporal and Lewy body dementia; the Aβ42/Aβ40 ratio resolves it.",
-              "CSF phosphorylated tau is quite specific for Alzheimer disease; total tau only grades neurodegeneration; the book rates blood markers low, but raised plasma p-tau217 now counts as proof of Alzheimer pathology."
+              "CSF phosphorylated tau is quite specific for Alzheimer disease. Total tau only grades neurodegeneration. The book rates blood markers low, but raised plasma p-tau217 now counts as proof of Alzheimer pathology."
             ]
           }
         ],
@@ -16979,7 +16979,7 @@
     "80s": [
       {
         "title": "Lung aging trajectories",
-        "mnemonic": "Low Peak or Steep Slide: How Aging Lungs Reach Symptoms",
+        "mnemonic": "A low peak or a steep slide brings the aging lung to symptoms.",
         "page": "1229–1230",
         "groups": [
           {
@@ -16996,13 +16996,13 @@
       },
       {
         "title": "Pulmonary cellular senescence",
-        "mnemonic": "Senescent Cells: Stubborn Survivors That Soothe First, Scar Later",
+        "mnemonic": "Senescent cells are stubborn survivors that soothe first and scar later.",
         "page": "1229–1230",
         "groups": [
           {
             "title": "",
             "items": [
-              "Senescent cells stop dividing and show decreased apoptosis, blocking damaged-cell spread while limiting repair and releasing a senescence-associated secretory phenotype (SASP).",
+              "Senescent cells stop dividing and show decreased apoptosis. They can block the spread of damaged cells but also limit repair. They release a senescence-associated secretory phenotype (SASP).",
               "An early SASP may suppress immunity and aid healing, whereas a persistent SASP drives chronic inflammation and fibrosis.",
               "Key triggers include oxidative stress, telomere shortening, deoxyribonucleic acid (DNA) damage, inflammation, and mitochondrial stress."
             ]
@@ -17013,13 +17013,13 @@
       },
       {
         "title": "Airway immunity and ECM",
-        "mnemonic": "Stale T Cells, Slow Sweepers, Stiff Scaffold",
+        "mnemonic": "Stale T cells, slow sweepers, stiff scaffold.",
         "page": "1230",
         "groups": [
           {
             "title": "",
             "items": [
-              "Immune senescence builds memory T cells while depleting naive T cells, blunting new-antigen defense and boosting inflammatory innate responses.",
+              "With age the body builds up memory T cells. The pool of naive T cells shrinks. This immune senescence leaves a weaker defense against new antigens. In a new infection, the innate response grows and adds inflammation.",
               "Airway cilia move less with age, reducing clearance of mucus, debris, and pathogens.",
               "The extracellular matrix loses flexible elastin and gains rigid collagen, stiffening lung tissue and lowering elastic recoil."
             ]
@@ -17037,7 +17037,7 @@
       },
       {
         "title": "Pulmonary function tests",
-        "mnemonic": "Blow, Box, and Bind: three ways to test a lung",
+        "mnemonic": "Blow, box and bind: three ways to test a lung.",
         "page": "1230–1231",
         "groups": [
           {
@@ -17054,7 +17054,7 @@
       },
       {
         "title": "Aging spirometry and volumes",
-        "mnemonic": "Out Falls, Left-In Rises, Total Ties",
+        "mnemonic": "Blown-out volume falls and left-in air rises. Total capacity stays.",
         "page": "1231",
         "groups": [
           {
@@ -17093,13 +17093,13 @@
       },
       {
         "title": "Aging gas exchange",
-        "mnemonic": "Air in the Attic, Blood in the Basement — Diffusing Drops",
+        "mnemonic": "Air in the attic, blood in the basement, and diffusing capacity drops.",
         "page": "1231",
         "groups": [
           {
             "title": "",
             "items": [
-              "Capillary loss shrinks gas-exchange vessels, while apical stretch puts more air at the top whereas blood flow stays greatest at the bases.",
+              "Capillary loss shrinks the gas-exchange vessels. The apices are stretched more. That puts more air at the top. Blood flow stays greatest at the bases.",
               "Together, capillary loss and ventilation-perfusion mismatch lower diffusing capacity of the lung for carbon monoxide (DLCO) with aging.",
               "Mean arterial oxygen tension (PaO2) falls from 100 millimeters of mercury in young adults to 89 at 65 or older; carbon dioxide stays normal."
             ]
@@ -17122,15 +17122,15 @@
       },
       {
         "title": "IPF diagnosis and CT",
-        "mnemonic": "Idiopathic Pulmonary Fibrosis: Creeps, Crackles, and Honeycombs",
+        "mnemonic": "Idiopathic pulmonary fibrosis creeps, crackles and honeycombs.",
         "page": "1231–1232",
         "groups": [
           {
             "title": "",
             "items": [
-              "Commonest interstitial lung disease (ILD), idiopathic pulmonary fibrosis (IPF) favors adults over sixty with insidious exertional dyspnea, cough, and fine basal crackles.",
+              "Idiopathic pulmonary fibrosis (IPF) is the commonest interstitial lung disease (ILD). It is more common after age 60. It brings insidious dyspnea on exertion. Cough and fine crackles at the bases can occur.",
               "Advanced disease brings hypoxia with possible cyanosis or nail clubbing; pulmonary testing usually shows low total lung capacity and diffusing capacity.",
-              "Chest computed tomography (CT) is key, showing usual interstitial pneumonia (UIP): subpleural basal reticulation, traction bronchiectasis, and honeycombing; refer to pulmonology."
+              "Chest computed tomography (CT) is key. It shows a usual interstitial pneumonia (UIP) pattern, with reticular changes, honeycombing and traction bronchiectasis. The involvement is subpleural, in the lower lungs. Refer to a pulmonologist."
             ]
           }
         ],
@@ -17146,14 +17146,14 @@
       },
       {
         "title": "IPF antifibrotic therapy",
-        "mnemonic": "Antifibrotics Brake the Scar, Never Rewind It",
+        "mnemonic": "Antifibrotics brake the scar but never rewind it.",
         "page": "1229, 1231",
         "groups": [
           {
             "title": "",
             "items": [
-              "Give nintedanib or pirfenidone, not chronic steroids; antifibrotics slow restriction progression, do not reverse scar, and may not immediately ease symptoms.",
-              "Nausea and diarrhea make discontinuation not uncommon, so individualize therapy; infections or clots can trigger life-threatening inflammatory flares.",
+              "Give nintedanib or pirfenidone, not chronic steroids. They slow the progression of restriction but do not reverse scar. They may not ease symptoms at once.",
+              "Stopping because of nausea and diarrhea is not uncommon. Tailor the therapy to each patient. Infections or clots can trigger life-threatening inflammatory flares.",
               "Median survival is only a few years; give oxygen if hypoxic and consider lung transplantation evaluation for suitable patients."
             ]
           }
@@ -17180,7 +17180,7 @@
       },
       {
         "title": "Aging lung COVID-19",
-        "mnemonic": "Timid Adaptive, Wild Innate: Viral Lung Flood",
+        "mnemonic": "A timid adaptive response and a wild innate response flood the lung.",
         "page": "1231–1232",
         "groups": [
           {
@@ -17197,13 +17197,13 @@
       },
       {
         "title": "Pulmonary aging prevention",
-        "mnemonic": "Guard the Airway, Lighten the Belly, Prop the Chest",
+        "mnemonic": "Guard the airway, lighten the belly, prop the chest.",
         "page": "1229, 1232–1233",
         "groups": [
           {
             "title": "",
             "items": [
-              "Avoid tobacco and pollution; give influenza, coronavirus disease 2019, and 13- plus 23-valent pneumococcal vaccines (current: 20-valent and respiratory syncytial virus).",
+              "Avoid tobacco and pollution. Vaccinate against influenza, COVID-19 and pneumococcus (13-valent and 23-valent vaccines). Current practice is the 20-valent pneumococcal vaccine. A respiratory syncytial virus (RSV) vaccine can also be given.",
               "Give oxygen if hypoxic, limit abdominal fat to ease the diaphragm, manage heart failure, and prevent osteoporotic vertebral fractures.",
               "Consider cardiac and pulmonary rehabilitation after acute illness in chronic heart or lung disease to help reverse functional decline."
             ]
@@ -17214,7 +17214,7 @@
       },
       {
         "title": "Israeli pulmonary rehab",
-        "mnemonic": "Basket Lung Rehab: Blocked, Scarred, Pressured, or Post-Ventilator",
+        "mnemonic": "Lung rehab in the health basket: blocked, scarred, under pressure or off the ventilator.",
         "groups": [
           {
             "title": "",
@@ -19241,7 +19241,7 @@
     "89s": [
       {
         "title": "Breast cancer epidemiology",
-        "mnemonic": "First in women, last in trials: age climbs, care lags.",
+        "mnemonic": "Commoner with age, yet older women get less: less screening, worse surgery, fewer trials.",
         "page": "1395–1397",
         "groups": [
           {
@@ -19257,15 +19257,15 @@
       },
       {
         "title": "Breast risk and genetics",
-        "mnemonic": "Gail gauges the Estrogen Marathon; inherited genes strike before fifty.",
+        "mnemonic": "Longer estrogen exposure raises the risk. Think of inherited genes before age 50.",
         "page": "1395–1396",
         "groups": [
           {
             "title": "",
             "items": [
-              "Estrogen marathon: early menarche, late menopause, first birth after 30, postmenopausal hormones and obesity; alcohol adds risk.",
+              "Longer estrogen exposure: early menarche, late menopause, first birth after 30, postmenopausal hormones and obesity; alcohol adds risk.",
               "Exam trap: late menarche, many births and underweight do not raise risk.",
-              "A family history implying a gene defect appears in 5% to 20%, mostly before 50; BRCA1, BRCA2 and PALB2 lead."
+              "A family history implying a gene defect appears in 5% to 20% of cases and matters most before age 50. BRCA1, BRCA2 and PALB2 lead."
             ]
           }
         ],
@@ -19297,14 +19297,14 @@
       },
       {
         "title": "Breast screening by longevity",
-        "mnemonic": "Past seventy-five, screen by runway, not birthday.",
+        "mnemonic": "After 75, screen by life expectancy, not by age.",
         "page": "1396–1398",
         "groups": [
           {
             "title": "",
             "items": [
-              "With 5 to 10 years expected, benefit is unlikely: decide together, with a decision aid.",
-              "Fattier breasts sharpen the film, yet a yearly clinical exam after 70 still finds 15% of cancers the mammogram misses."
+              "With a life expectancy of 5 to 10 years, benefit is unlikely, so decide together with a decision aid.",
+              "A fattier breast makes the mammogram clearer. Yet a yearly clinical exam after 70 still finds 15% of cancers the mammogram misses."
             ]
           }
         ],
@@ -19336,7 +19336,7 @@
       },
       {
         "title": "DCIS vs LCIS",
-        "mnemonic": "Ductal: do remove it; Lobular: look and watch both.",
+        "mnemonic": "Ductal in situ: treat it. Lobular in situ: follow closely.",
         "page": "1399",
         "groups": [
           {
@@ -19368,14 +19368,14 @@
       },
       {
         "title": "Adjuvant breast radiation",
-        "mnemonic": "Five and four after mastectomy; three and free after lumpectomy.",
+        "mnemonic": "After mastectomy, radiate over 5 cm or four positive nodes.",
         "page": "1400",
         "groups": [
           {
             "title": "",
             "items": [
               "After lumpectomy, radiation cuts in-breast recurrence from 30% to 40% to under 10%.",
-              "Omitting it in older women on endocrine therapy: about 10% versus 2% to 3% recurrence at 10 years, same survival."
+              "Older women on endocrine therapy who omit it have about 10% recurrence at 10 years, against 2% to 3% with it, and the same survival."
             ]
           }
         ],
@@ -19384,7 +19384,7 @@
       },
       {
         "title": "CARG-BC adjuvant decisions",
-        "mnemonic": "Treat fitness, not birthday candles; falls and long chemo weigh four each.",
+        "mnemonic": "Treat by fitness, not by age. A fall and long chemotherapy score 4 points each.",
         "page": "1401–1403",
         "groups": [
           {
@@ -19400,7 +19400,7 @@
       },
       {
         "title": "Adjuvant and primary endocrine",
-        "mnemonic": "Pills fit any age; primary pills shrink and hold the frail.",
+        "mnemonic": "Endocrine pills fit any age. Used first, they shrink and hold the tumor for a while.",
         "page": "1402–1403",
         "groups": [
           {
@@ -19423,7 +19423,7 @@
             "title": "",
             "items": [
               "Hormone receptor-positive: endocrine first (aromatase inhibitor plus CDK4/6 [cyclin-dependent kinase 4/6] inhibitor) unless visceral crisis; bisphosphonate or denosumab for bone.",
-              "Chemotherapy for endocrine-refractory, triple-negative or visceral-crisis disease, not withheld for age alone; single agents in sequence.",
+              "Give chemotherapy for endocrine-refractory or triple-negative disease. It may come first in visceral crisis. Do not withhold it for age alone. Sequential single agents work as well as combinations.",
               "Older patients: more myelosuppression, less nausea; methotrexate, carboplatin and cisplatin need renal dosing."
             ]
           }
@@ -19456,7 +19456,7 @@
       },
       {
         "title": "HER2 therapy toxicities",
-        "mnemonic": "Trastuzumab hurts the heart, unless deruxtecan hits the lung.",
+        "mnemonic": "Trastuzumab hurts the heart. Deruxtecan hits the lung.",
         "page": "1404",
         "groups": [
           {
@@ -19479,7 +19479,7 @@
       },
       {
         "title": "Breast survivorship follow-up",
-        "mnemonic": "Prevent without survival; follow with hands and film, not labs.",
+        "mnemonic": "Prevention drugs give no survival gain. Follow up without routine lab tests.",
         "page": "1405",
         "groups": [
           {
@@ -19495,7 +19495,7 @@
       },
       {
         "title": "Male breast cancer",
-        "mnemonic": "Men are rare, inherited genes beware: tamoxifen is king.",
+        "mnemonic": "Male breast cancer is rare. Tamoxifen is the drug of choice.",
         "page": "1405–1406",
         "groups": [
           {
@@ -19511,7 +19511,7 @@
       },
       {
         "title": "Breast cancer care barriers",
-        "mnemonic": "Palliative means now, not hospice; navigate the barriers.",
+        "mnemonic": "Palliative care starts early, not only at the end of life.",
         "page": "1406",
         "groups": [
           {
@@ -19544,14 +19544,14 @@
     "90s": [
       {
         "title": "Prostate cancer risk factors",
-        "mnemonic": "Age, Ancestry, and Family tree: the undisputed three.",
+        "mnemonic": "Age, ancestry and family tree: the only undisputed risks.",
         "page": "1409–1410",
         "groups": [
           {
             "title": "",
             "items": [
               "Exam answer: only age, African-American ancestry, and family history are undisputed; diet, obesity, testosterone, and benign prostatic hypertrophy are not.",
-              "Breast cancer gene 2 (BRCA2), not BRCA1, raised incidence and aggressiveness in targeted screening."
+              "In targeted screening, only carriers of breast cancer gene 2 (BRCA2), not BRCA1, had a higher incidence and more clinically significant tumors."
             ]
           }
         ],
@@ -19567,7 +19567,7 @@
       },
       {
         "title": "Prostate cancer chemoprevention",
-        "mnemonic": "No pill prevents prostate cancer: five-alpha raises grade, E raises rate.",
+        "mnemonic": "No pill is approved to prevent it. Vitamin E even raised the count.",
         "page": "1409–1411",
         "groups": [
           {
@@ -19583,7 +19583,7 @@
       },
       {
         "title": "Prostate screening trials",
-        "mnemonic": "Silent posterior; one trial adds cases, Europe's cuts cancer deaths.",
+        "mnemonic": "Silent at the back. Only Europe's trial cut cancer deaths.",
         "page": "1411",
         "groups": [
           {
@@ -19599,7 +19599,7 @@
       },
       {
         "title": "PSA screening eligibility",
-        "mnemonic": "Ten-to-fifteen years ahead to screen; symptoms test at any age.",
+        "mnemonic": "No screening without 10 to 15 years ahead. Symptoms earn a PSA at any age.",
         "page": "1411–1412",
         "groups": [
           {
@@ -19616,7 +19616,7 @@
       },
       {
         "title": "PSA and Gleason grading",
-        "mnemonic": "Below four, fifteen percent still harbor cancer; primary Gleason drives the grade.",
+        "mnemonic": "A PSA under 4 still hides cancer in 15%. The first Gleason number drives the outlook.",
         "page": "1412",
         "groups": [
           {
@@ -19632,14 +19632,14 @@
       },
       {
         "title": "Prostate risk and staging",
-        "mnemonic": "Ten, Twenty, Tumor stage set the risk; only higher risk scans the bone.",
+        "mnemonic": "Above 20 is high risk. Only higher risk gets a bone scan.",
         "page": "1412–1413",
         "groups": [
           {
             "title": "",
             "items": [
               "No staging imaging for very low or low risk; bone scan only when high risk, or unfavorable intermediate with T2 and PSA above 10.",
-              "When findings clash (high PSA, low Gleason), online nomograms beat the broad risk groups."
+              "When findings clash, such as a high PSA with a low Gleason score, online nomograms can sometimes help more than the broad risk groups."
             ]
           }
         ],
@@ -19648,7 +19648,7 @@
       },
       {
         "title": "Watchful waiting vs surveillance",
-        "mnemonic": "Watchful Waits to palliate; Active Surveils to cure.",
+        "mnemonic": "Watchful waiting waits for symptoms. Active surveillance watches closely, to cure in time.",
         "page": "1414",
         "groups": [
           {
@@ -19664,13 +19664,13 @@
       },
       {
         "title": "Localized prostate treatments",
-        "mnemonic": "Cut upgrades, Beams avoid inflamed bowels, Seeds need small glands.",
+        "mnemonic": "Beams avoid an inflamed bowel. Seeds need a small gland.",
         "page": "1414–1415",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap (Crohn disease): inflammatory bowel disease is a relative contraindication to external beam radiation; laparoscopic surgery equals open in experienced hands; neoadjuvant hormones add nothing to prostatectomy.",
+              "Exam trap (Crohn disease): inflammatory bowel disease is a relative contraindication to external beam radiation. In experienced hands, laparoscopic surgery is comparable to open surgery. Neoadjuvant hormones add nothing to prostatectomy.",
               "Only prostatectomy reveals the true grade: almost half of biopsy Gleason 6 tumors are upgraded."
             ]
           }
@@ -19687,13 +19687,13 @@
       },
       {
         "title": "Local therapy vs ADT",
-        "mnemonic": "Equal control, pick the toll; primary hormones never cure.",
+        "mnemonic": "Similar control, so choose by the side effects. Hormones alone never cure.",
         "page": "1415",
         "groups": [
           {
             "title": "",
             "items": [
-              "Control is similar, so pick by side effects: surgery means incontinence, radiation bladder and bowel irritation, and all three impotence in up to half.",
+              "Control is similar, so pick by side effects. Surgery mainly causes incontinence. Radiation causes short-term bladder irritation. It can also disturb the bowel. All three local treatments cause impotence in up to half of men.",
               "Hormones alone never cure."
             ]
           }
@@ -19703,14 +19703,14 @@
       },
       {
         "title": "Biochemical recurrence thresholds",
-        "mnemonic": "Zero-point-two after surgery, Nadir-plus-two after rays; fast relapse means spread.",
+        "mnemonic": "0.2 after surgery. Nadir plus 2 after rays.",
         "page": "1415–1416",
         "groups": [
           {
             "title": "",
             "items": [
               "Do not use 0.2 ng/mL after radiation: the irradiated gland still makes PSA, so use nadir plus 2.",
-              "Relapse within 6 months more likely means hidden metastases than local failure — unlikely to respond to local salvage."
+              "A relapse within 6 months more likely means hidden metastases than local failure. It is unlikely to respond to local salvage therapy."
             ]
           }
         ],
@@ -19719,14 +19719,14 @@
       },
       {
         "title": "Spinal cord compression",
-        "mnemonic": "New back pain? Steroids and spine scan: normal exam never delays.",
+        "mnemonic": "New back pain in prostate cancer: suspect the cord.",
         "page": "1416",
         "groups": [
           {
             "title": "",
             "items": [
               "Back pain comes weeks before weakness: do not wait for neurologic signs.",
-              "Painful weight-bearing metastasis: x-ray, no weight-bearing, surgical and radiation consults now."
+              "For a painful metastasis in a weight-bearing bone, get an x-ray for an impending fracture. Stop weight-bearing and get surgical and radiation consults now."
             ]
           }
         ],
@@ -19735,15 +19735,15 @@
       },
       {
         "title": "ADT flare and toxicity",
-        "mnemonic": "Antiandrogen first stops agonist flare; low testosterone melts bone yearly.",
+        "mnemonic": "An antiandrogen first, so the agonist cannot flare.",
         "page": "1416–1417",
         "groups": [
           {
             "title": "",
             "items": [
               "Exam case (frail 97-year-old, PSA 1,000, bone pain): androgen deprivation with a luteinizing hormone-releasing hormone agonist, not surgery, chemotherapy, or comfort care alone.",
-              "Agonist flare can worsen pain, obstruction, or cord compression: start the antiandrogen 7–10 days before.",
-              "Orchiectomy is a single outpatient procedure, underused, with better perceived sexual function in one cohort."
+              "Agonist flare can worsen pain, obstruction, or cord compression: start the antiandrogen 7 to 10 days before the agonist.",
+              "Orchiectomy is an underused hormonal treatment. It is usually an outpatient procedure. In a cohort, men on agonists reported more problems with sexual function than men after orchiectomy."
             ]
           }
         ],
@@ -19759,14 +19759,14 @@
       },
       {
         "title": "Castration-resistant prostate therapy",
-        "mnemonic": "Abiraterone adds prednisone for salt; Enzalutamide skips it, risking seizures.",
+        "mnemonic": "Abiraterone can hold salt. Enzalutamide can cause seizures.",
         "page": "1417–1418",
         "groups": [
           {
             "title": "",
             "items": [
               "Before calling it castration-resistant, confirm castrate testosterone; on combined blockade, first withdraw the antiandrogen.",
-              "Frail or long prior response: more hormones. Rapid PSA doubling: chemotherapy.",
+              "A good, long response to the first hormonal therapy favors more hormones. So do frailty and other illnesses. A rapid PSA doubling time favors chemotherapy.",
               "Sipuleucel-T prolongs survival without lowering PSA."
             ]
           }
@@ -19776,7 +19776,7 @@
       },
       {
         "title": "Bone-targeting prostate agents",
-        "mnemonic": "Zoledronic checks creatinine; Denosumab checks calcium; both check the jaw.",
+        "mnemonic": "Zoledronic acid: watch the creatinine. Denosumab: watch the calcium.",
         "page": "1418",
         "groups": [
           {
@@ -19799,13 +19799,13 @@
       },
       {
         "title": "Palliative radiation and isotopes",
-        "mnemonic": "Spots get rays; widespread gets Beta for palliation, Alpha for survival.",
+        "mnemonic": "Spots get rays. Widespread pain gets radioisotopes.",
         "page": "1418–1419",
         "groups": [
           {
             "title": "",
             "items": [
-              "One or two very painful sites: palliative radiation. Widespread pain: radioisotopes.",
+              "One or two very painful sites get palliative radiation. Widespread pain gets radioisotopes.",
               "Start opioids low in older men and treat constipation from the start."
             ]
           }
@@ -20289,7 +20289,7 @@
     "93s": [
       {
         "title": "Skin cancer epidemiology and ultraviolet etiology",
-        "mnemonic": "UVB = Burning, UVA = Aging; melanoma is the 5% slice behind nearly half the deaths.",
+        "mnemonic": "UVB burns. UVA ages the skin.",
         "page": "1455–1456",
         "groups": [
           {
@@ -20335,7 +20335,7 @@
             "title": "",
             "items": [
               "Immunosuppression is the biggest risk factor: solid-organ transplant recipients get squamous cell carcinoma 65 to 250 times more often, rising with the intensity of the regimen.",
-              "Spread goes to regional nodes first (85% to 90%); high-risk features are diameter >2 cm, deep or perineural invasion, recurrence, scar, ear or lip site, and immunosuppression."
+              "Spread goes to regional nodes first (85% to 90%). High-risk features are diameter over 2 cm, deep or perineural invasion, recurrence, scar, ear or lip site, and immunosuppression."
             ]
           }
         ],
@@ -20344,14 +20344,14 @@
       },
       {
         "title": "Keratinocyte risk zones and local therapy",
-        "mnemonic": "The closer to the face, the smaller the tumor that already counts as high risk (mask >5 mm, cheek-scalp-neck >9 mm, trunk-limbs >19 mm).",
+        "mnemonic": "High risk is over 5 mm on the mask, 9 on neck, 19 on trunk.",
         "page": "1460–1462",
         "groups": [
           {
             "title": "",
             "items": [
               "High-risk tumors (size by zone, recurrence, ill-defined border, perineural invasion, immunosuppression, aggressive histology) go to Mohs surgery or excision with full margin control; low-risk tumors exceed 90% control with simpler methods.",
-              "Traps: radiation is not ideal if life expectancy exceeds 15 years (second skin cancers); Mohs complications are the same 7% at 80 years or older and younger, and the reconstruction, not the excision, drives morbidity."
+              "Traps: radiation is not ideal if life expectancy exceeds 15 years, because of second skin cancers. Mohs complications are 7% both at 80 or older and under 80. The extensive repair, more than the excisions themselves, drives morbidity."
             ]
           }
         ],
@@ -20383,14 +20383,14 @@
       },
       {
         "title": "Melanoma risk, ABCDE rule, and subtypes",
-        "mnemonic": "ABCDE = Asymmetry, Border, Color, Diameter/Difference (Ugly Duckling)/Dark, Evolution — Two-Thirds De Novo.",
+        "mnemonic": "ABCDE: Asymmetry, Border, Color, Diameter or Difference (the ugly duckling), Evolution. Two-thirds arise de novo.",
         "page": "1463–1467",
         "groups": [
           {
             "title": "",
             "items": [
-              "Diameter >6 mm alone is insensitive: the odd-one-out mole (ugly duckling sign) and any change (evolution) matter more; 3% to 4% are amelanotic and found late.",
-              "Two-thirds arise de novo, so prophylactic removal of nevi is not indicated; nodular melanoma grows vertically early and can lack ABCDE clues; acral lentiginous melanoma is 35% to 60% of melanoma in skin of color."
+              "Diameter over 6 mm alone is insensitive: the odd-one-out mole (ugly duckling sign) and any change (evolution) matter more. About 3% to 4% are amelanotic and found late.",
+              "Two-thirds arise de novo. So prophylactic removal of nevi is not indicated. Nodular melanoma grows vertically early. It can lack the ABCDE clues. Acral lentiginous melanoma is 35% to 60% of melanoma in skin of color."
             ]
           }
         ],
@@ -20413,7 +20413,7 @@
             "title": "",
             "items": [
               "Biopsy by full-thickness excision with 2-mm margins (or deep saucerization); wide-excision margins then grow with Breslow depth (Key numbers; NCCN; Harrison 22e).",
-              "Lentigo maligna spreads down hair follicles beyond what is visible: 5-mm margins often leave tumor, so use margin-controlled excision; fit adults aged 75 or older still benefit from sentinel node biopsy."
+              "Lentigo maligna spreads down hair follicles beyond what is visible. Margins of 5 mm often leave tumor, so use margin-controlled excision. Fit adults aged 75 or older still benefit from sentinel node biopsy."
             ]
           }
         ],
@@ -20422,7 +20422,7 @@
       },
       {
         "title": "Melanoma systemic therapy and staging imaging",
-        "mnemonic": "Dabrafenib drops warfarin: recheck the international normalized ratio when it starts or stops.",
+        "mnemonic": "Dabrafenib can lower warfarin, so recheck the INR when starting or stopping.",
         "page": "1468–1469",
         "groups": [
           {
@@ -20444,8 +20444,8 @@
           {
             "title": "",
             "items": [
-              "A rapidly growing red-to-purple nodule on sun-exposed head or neck skin, often first mistaken for a cyst or boil; Merkel cell polyomavirus is found in 8 of 10 tumors.",
-              "Even small primaries carry at least 15% to 20% occult nodal spread; 5-year survival falls from 51% (local) to 14% (distant)."
+              "Look for a rapidly growing red-to-purple nodule on sun-exposed head or neck skin. It is often first mistaken for a cyst or boil. Merkel cell polyomavirus is found in eight of 10 tumors.",
+              "Even small primaries have at least a 15% to 20% risk of occult nodal spread. Five-year survival falls from 51% with local disease to 14% with distant spread."
             ]
           }
         ],
@@ -20454,14 +20454,14 @@
       },
       {
         "title": "Treatment nuances and geriatric skin cancer triage",
-        "mnemonic": "Same tumor, different address: a small nodular basal cell cancer on the back is curable almost any way, but not by curettage on the nose.",
+        "mnemonic": "Same tumor, different address: curettage works on the back, not on the nose.",
         "page": "1455, 1470–1471",
         "groups": [
           {
             "title": "",
             "items": [
-              "A 6-mm ulcerated basal cell carcinoma on the lower nose: curettage under 50%, radiation 90% (many visits), excision over 95% (flap), Mohs 98% in one day.",
-              "Triage by mortality risk (melanoma, Merkel cell) and morbidity (a bleeding 2-cm tumor), weighed against life expectancy, function and lag time to benefit; near the end of life, active nonintervention can be considered for asymptomatic low-risk lesions."
+              "Take a 6-mm ulcerated basal cell carcinoma on the lower nose. Curettage cures under 50% there. Radiation cures 90% but needs many visits. Excision cures over 95% but likely needs a flap. Mohs cures 98% in one day.",
+              "Triage by mortality risk (melanoma, Merkel cell) and morbidity risk (a bleeding 2-cm tumor). Weigh them against life expectancy, function and lag time to benefit. Near the end of life, active nonintervention can be considered for asymptomatic low-risk lesions."
             ]
           }
         ],
@@ -20653,15 +20653,15 @@
     "95s": [
       {
         "title": "MDS scoring and therapy",
-        "mnemonic": "MDS = Marrow Dysplasia Stalls: Score Five, Fit the Frailty",
+        "mnemonic": "A marrow that stalls: score the risk and fit the treatment.",
         "page": "1483–1486",
         "groups": [
           {
             "title": "",
             "items": [
               "About 80% of myelodysplastic syndromes (MDS) occur past age 70; confirm with marrow cytogenetics, then score cytogenetics, blasts, hemoglobin, platelets, and neutrophils.",
-              "Daily-living dependence predicts shorter survival; lower-risk care uses erythropoietin under 500 milliunits per milliliter, or lenalidomide for transfusion-dependent isolated 5q deletion.",
-              "Adjust lenalidomide even for mild kidney impairment; in higher-risk disease, azacitidine improves survival past 75, and reduced-intensity transplant can cure selected candidates."
+              "Needing help with daily activities predicts shorter survival. In lower-risk MDS, erythropoietin works best when the serum level is under 500 milliunits per milliliter. Lenalidomide is for transfusion-dependent isolated 5q deletion.",
+              "Adjust lenalidomide even for mild kidney impairment. In higher-risk disease, azacitidine improves survival, even past 75. Stem cell transplant is the only cure. With reduced-intensity conditioning, it is considered for selected patients."
             ]
           }
         ],
@@ -20682,15 +20682,15 @@
       },
       {
         "title": "AML and APL management",
-        "mnemonic": "Treat Function, Not Birthdays; Promyelocytic Needs Retinoic Immediately",
+        "mnemonic": "Treat function, not birthdays. Promyelocytic leukemia needs retinoic acid at once.",
         "page": "1486–1489",
         "groups": [
           {
             "title": "",
             "items": [
               "Untreated acute myeloid leukemia (AML) carries a median survival under 2 months; in older adults treated intensively, impaired cognition and physical performance predict worse survival.",
-              "Fit older adults get intensive induction (or liposomal cytarabine-daunorubicin for secondary AML); unfit adults get venetoclax plus azacitidine (survival 15 vs 10 months).",
-              "Acute promyelocytic leukemia (APL) with t(15;17) risks fatal disseminated intravascular coagulation bleeding; start all-trans retinoic acid (ATRA) immediately, achieving roughly 90% remission."
+              "Fit older adults get intensive induction (or liposomal cytarabine-daunorubicin for secondary AML); unfit adults get venetoclax plus azacitidine (median survival 15 months against 10).",
+              "Acute promyelocytic leukemia (APL) carries t(15;17). It presents with bleeding from disseminated intravascular coagulation (DIC). This bleeding is a frequent cause of early death. Start all-trans retinoic acid (ATRA) immediately. Remission and disease-free survival are about 90%."
             ]
           }
         ],
@@ -20706,15 +20706,15 @@
       },
       {
         "title": "CML and TKI therapy",
-        "mnemonic": "Philadelphia Nine-Twenty-Two: Faster Isn't Farther",
+        "mnemonic": "Philadelphia is nine-twenty-two. Faster is not farther.",
         "page": "1489–1490",
         "groups": [
           {
             "title": "",
             "items": [
               "Philadelphia chromosome t(9;22) defines chronic myelogenous leukemia (CML); about 85% present in chronic phase (<10% blasts), whereas blast phase has ≥20%.",
-              "Second-generation tyrosine kinase inhibitors deepen responses faster than imatinib without proven overall survival gain; pick by heart failure, QT-interval, and thrombosis comorbidities.",
-              "Imatinib has the longest safety record; daily adherence and serial polymerase chain reaction monitoring are critical, while stem cell transplant has minimal older-adult role."
+              "Second-generation tyrosine kinase inhibitors give faster and better responses than imatinib, with no proven gain in overall survival. Choose by comorbidity, such as heart failure, QT prolongation and thrombosis.",
+              "Imatinib has the longest safety record. Daily adherence and serial polymerase chain reaction monitoring are critical. Stem cell transplant has a minimal role in older adults."
             ]
           }
         ],
@@ -20730,15 +20730,15 @@
       },
       {
         "title": "CLL staging and therapy",
-        "mnemonic": "CLL = Crushed Lazy Lymphs; Watch Zero, Coombs Drops",
+        "mnemonic": "Crushed, lazy lymphocytes. Watch stage 0.",
         "page": "1490–1492, 1497",
         "groups": [
           {
             "title": "",
             "items": [
-              "Smudge cells and CD5+/CD23+ flow cytometry confirm chronic lymphocytic leukemia (CLL); observe Rai 0, while treating anemia or thrombocytopenia (Rai III–IV) improves survival.",
-              "Bruton tyrosine kinase inhibitors and venetoclax lead first-line care, while 11q/17p deletions worsen prognosis; watch bleeding, atrial fibrillation, heart failure, and hypertension.",
-              "Check reticulocytes and direct Coombs testing for new anemia to spot autoimmune hemolysis; give pneumococcal vaccine early because recurrent infections lead mortality."
+              "Smudge cells are typical of chronic lymphocytic leukemia (CLL). CD5 and CD23 on flow cytometry confirm it. Observe Rai stage 0. In stage III or IV (anemia or thrombocytopenia), treatment improves survival.",
+              "Bruton tyrosine kinase inhibitors and venetoclax lead first-line care. Deletions of 11q and 17p carry a worse prognosis. Watch for bleeding. Also watch for atrial fibrillation, heart failure and hypertension.",
+              "For new anemia, check reticulocytes and direct Coombs testing to spot autoimmune hemolysis. Give pneumococcal vaccine early. Recurrent infections are the commonest cause of death."
             ]
           }
         ],
@@ -20759,15 +20759,15 @@
       },
       {
         "title": "Lymphoma biopsy and staging",
-        "mnemonic": "Core Not Needle; Chromosome Fourteen Fires Three",
+        "mnemonic": "Take a core, not a needle. Chromosome 14 drives three lymphomas.",
         "page": "1492–1497",
         "groups": [
           {
             "title": "",
             "items": [
               "Fine-needle aspiration cannot subtype lymphoma; obtain excisional or core biopsy. B symptoms: fever >38°C, night sweats, or >10% weight loss over 6 months.",
-              "Heavy-chain chromosome 14 drives Burkitt t(8;14) MYC, follicular t(14;18) BCL-2, mantle cell t(11;14) cyclin D1; mucosa-associated lymphoid tissue t(11;18); anaplastic large-cell t(2;5).",
-              "Lugano staging uses positron emission tomography, skipping routine marrow biopsy without bone lesions in Hodgkin and most diffuse large B-cell lymphomas; assess fitness."
+              "Chromosome 14, the heavy-chain chromosome, drives Burkitt t(8;14) with MYC. It drives follicular t(14;18) with BCL-2. It drives mantle cell t(11;14) with cyclin D1. Mucosa-associated lymphoid tissue lymphoma has t(11;18). Anaplastic large-cell lymphoma has t(2;5).",
+              "Lugano staging uses positron emission tomography (PET). In Hodgkin and most diffuse large B-cell lymphomas, a routine marrow biopsy may not be needed if PET shows no bone lesions. Also assess fitness."
             ]
           }
         ],
@@ -20783,14 +20783,14 @@
       },
       {
         "title": "DLBCL follicular Hodgkin therapy",
-        "mnemonic": "Diffuse Cures, Follicular Waits, Hodgkin Drops Bleomycin at Two",
+        "mnemonic": "Diffuse large B-cell can be cured. Follicular can wait.",
         "page": "1497–1500",
         "groups": [
           {
             "title": "",
             "items": [
-              "Frontline chemoimmunotherapy (R-CHOP) achieves 60% to 70% overall survival in diffuse large B-cell lymphoma; consider steroid prephase, attenuated 80+ dosing, and lifetime doxorubicin ≤400 milligrams per square meter.",
-              "Observe asymptomatic low-burden follicular lymphoma without losing survival; treat high tumor burden or rapid nodal growth, hypercalcemia, and high lactate dehydrogenase signaling aggressive transformation.",
+              "First-line chemoimmunotherapy (R-CHOP) gives 60% to 70% overall survival in diffuse large B-cell lymphoma. Consider a steroid prephase. Consider a reduced dose from age 80. Keep lifetime doxorubicin at 400 milligrams per square meter or less.",
+              "Watching asymptomatic, low-burden follicular lymphoma does not cost survival. Treat when the tumor burden is high. Rapid nodal growth or hypercalcemia can signal aggressive transformation. So can a high lactate dehydrogenase (LDH).",
               "Hodgkin lymphoma shows bimodal peaks with CD15- and CD30-positive Reed-Sternberg cells; drop bleomycin after two cycles in older adults to prevent pulmonary toxicity."
             ]
           }
@@ -20801,14 +20801,14 @@
       },
       {
         "title": "MGUS smoldering and myeloma",
-        "mnemonic": "Ten-Thirty Split: Attribute CRAB, Skip Bone Scan",
+        "mnemonic": "Ten and thirty mark off MGUS. Skip the bone scan.",
         "page": "1501–1504",
         "groups": [
           {
             "title": "",
             "items": [
               "Electrophoresis can miss light-chain myeloma; add immunofixation, 24-hour urine testing, and free light chains, whose kappa-to-lambda ratio stays near normal in kidney disease.",
-              "Monoclonal gammopathy of undetermined significance holds under 30 grams per liter and 10% marrow cells; smoldering crosses either without damage (10% yearly initially).",
+              "Monoclonal gammopathy of undetermined significance stays under 30 grams per liter and 10% marrow cells. Smoldering myeloma reaches either one without organ damage. About 10% a year progress at first.",
               "Myeloma needs ≥60% (book >60%) plasma cells or attributable hypercalcemia, renal insufficiency, anemia, or bone lesions (CRAB); nuclear bone scans are generally negative."
             ]
           }
@@ -20830,13 +20830,13 @@
       },
       {
         "title": "Myeloma therapy and amyloidosis",
-        "mnemonic": "Low Steroid Outlives, Bortezomib Spares Kidneys, Fat Types Amyloid",
+        "mnemonic": "Low-dose steroid outlives high-dose. A fat pad shows the amyloid.",
         "page": "1504–1506",
         "groups": [
           {
             "title": "",
             "items": [
-              "Weekly low-dose dexamethasone outlives high-dose; adjust lenalidomide for kidney impairment, whereas weekly subcutaneous bortezomib skips renal adjustment and needs herpes zoster prophylaxis.",
+              "Weekly low-dose dexamethasone gives better survival than high-dose. Adjust lenalidomide for kidney impairment. Weekly subcutaneous bortezomib needs no renal adjustment. It needs herpes zoster prophylaxis.",
               "Prevent myeloma fractures with intravenous bisphosphonates or denosumab in renal impairment, vaccinate against pneumococcus and influenza, and radiate solitary plasmacytoma for cure.",
               "Light-chain amyloidosis features albuminuria, heart failure, macroglossia, and periorbital purpura; aspirate abdominal fat, type the amyloid deposit, and stage using cardiac markers."
             ]
@@ -20856,14 +20856,14 @@
     "96s": [
       {
         "title": "Platelet plug, cascade, and fibrinolysis",
-        "mnemonic": "Glycoprotein Ib Binds von Willebrand factor, IIb/IIIa Bridges Fibrinogen — Initiate (tissue factor–VIIa), Amplify, Propagate, Terminate.",
+        "mnemonic": "Glycoprotein Ib holds von Willebrand factor, and IIb/IIIa holds fibrinogen.",
         "page": "1509–1512",
         "groups": [
           {
             "title": "",
             "items": [
               "Platelets stick to von Willebrand factor through glycoprotein Ib-alpha and aggregate on fibrinogen through glycoprotein IIb/IIIa.",
-              "Tissue factor–VIIa starts clotting (factors IX and X), trace thrombin amplifies it, tenase and prothrombinase make the thrombin burst, and antithrombin, protein C/S and tissue factor pathway inhibitor stop it; plasmin breaks fibrin into D-dimer."
+              "Tissue factor with factor VIIa activates factors IX and X, which starts clotting. A trace of thrombin then amplifies it. The intrinsic tenase and prothrombinase complexes make the thrombin burst. Antithrombin, protein C and S, and tissue factor pathway inhibitor limit it. Plasmin breaks fibrin into D-dimer."
             ]
           }
         ],
@@ -20872,15 +20872,15 @@
       },
       {
         "title": "PT/aPTT patterns and acquired hemophilia A",
-        "mnemonic": "PT Peeks Outside at Seven; aPTT Hides Inside (Heparin, Lupus Clots, Factor XI Post-Op, Acquired VIII Bleeds).",
+        "mnemonic": "PT looks outside, at factor VII. The aPTT looks inside.",
         "page": "1510–1513",
         "groups": [
           {
             "title": "",
             "items": [
               "Aging tilts toward clotting (fibrinogen and von Willebrand factor rise each decade). Petechiae and gum bleeding point to platelets; deep bruises, hematomas and bleeding after procedures point to factors.",
-              "Isolated long prothrombin time (PT): warfarin, poor-intake vitamin K deficiency, factor VII. Isolated long activated partial thromboplastin time (aPTT): heparin prophylaxis, factor VIII/IX/XI/XII, von Willebrand disease, lupus anticoagulant (clots, does not bleed). Exam: bleeding after surgery with isolated long aPTT = factor XI deficiency.",
-              "Acquired hemophilia A: new soft-tissue or gut bleeding in an older adult, isolated long aPTT, mixing study does not correct; mortality >20% if missed."
+              "A long prothrombin time (PT) alone points to warfarin, vitamin K deficiency from poor intake, or factor VII deficiency. A long activated partial thromboplastin time (aPTT) alone points to heparin prophylaxis, deficiency of factor VIII, IX, XI or XII, von Willebrand disease, or lupus anticoagulant. Lupus anticoagulant clots and does not bleed. Exam: bleeding after surgery with an isolated long aPTT means factor XI deficiency.",
+              "Think of acquired hemophilia A when an older adult has new soft-tissue or gut bleeding without trauma. The aPTT alone is long. A mixing study does not correct it after incubation. Mortality is more than 20% if the diagnosis is delayed or missed."
             ]
           }
         ],
@@ -20896,7 +20896,7 @@
       },
       {
         "title": "Thrombocytopenia, ITP, and drug timing",
-        "mnemonic": "drug-induced thrombocytopenia Clock: Hours (<24 h) Already Armed, Days (3–10 d) Recalled, Weeks (>2 wk) Marrow or Brand-New.",
+        "mnemonic": "Hours mean old antibodies, days mean recall, weeks mean marrow.",
         "page": "1513–1515",
         "groups": [
           {
@@ -20921,13 +20921,13 @@
       },
       {
         "title": "Heparin-induced thrombocytopenia and platelets",
-        "mnemonic": "HIT Clots Days 5–14 (Score 4Ts, Confirm serotonin release assay, Stop All Heparin, Hold Warfarin); selective serotonin reuptake inhibitors Bleed, Don't Clot.",
+        "mnemonic": "HIT clots rather than bleeds. Stop all heparin.",
         "page": "1514–1515",
         "groups": [
           {
             "title": "",
             "items": [
-              "Heparin-induced thrombocytopenia clots rather than bleeds: a new thrombosis with a platelet fall supports it (exam). Antibodies target platelet factor 4–heparin, not glycoprotein IIb/IIIa; onset is earlier only after heparin in the last ~100 days.",
+              "Heparin-induced thrombocytopenia clots rather than bleeds: a new thrombosis with a platelet fall supports it (exam). Antibodies target platelet factor 4–heparin, not glycoprotein IIb/IIIa. Onset is earlier only after heparin in about the last 100 days.",
               "Score (4Ts), confirm (serotonin release assay), stop all heparin, give no platelets, delay warfarin; use argatroban (suits severe kidney disease), bivalirudin, fondaparinux or a direct oral anticoagulant.",
               "Nitrates, calcium channel blockers and selective serotonin reuptake inhibitors impair platelets: more bleeding, not more clots."
             ]
@@ -20945,14 +20945,14 @@
       },
       {
         "title": "VTE risks, Virchow triad, and thrombophilias",
-        "mnemonic": "Hospital Beds Clot #1; Factor Five = 5% (3–5×), G20210A = 2% (3×), APS waits 12 wk, JAK2 hits Splanchnic.",
+        "mnemonic": "A hospital stay is the top clot trigger. Factor V Leiden heads the inherited list.",
         "page": "1515–1516",
         "groups": [
           {
             "title": "",
             "items": [
-              "Venous thromboembolism rises from 2–3 to about 7 per 1,000 a year after 70; recent hospitalization is the top trigger. Cancer raises risk 4–7×, hormone therapy about 3× (mostly year 1). Exam trap: escitalopram does not raise deep vein thrombosis risk.",
-              "Factor V Leiden (5% of White people, 3–5×) and prothrombin G20210A (about 2%, 3×) head the inherited list; Janus kinase-2 (JAK2) V617F neoplasms clot splanchnic veins.",
+              "Venous thromboembolism rises from 2–3 to about 7 per 1,000 a year after 70; recent hospitalization is the top trigger. Cancer raises the risk four- to sevenfold. Hormone therapy raises it nearly threefold, especially in the first year. Exam trap: escitalopram does not raise deep vein thrombosis risk.",
+              "Factor V Leiden heads the inherited list and is found in 5% of White people. It raises the risk three- to fivefold. Prothrombin G20210A comes second. It is found in about 2% and triples the risk. Neoplasms with the Janus kinase-2 (JAK2) V617F mutation clot the splanchnic veins.",
               "Antiphospholipid syndrome: think of it when unexplained low platelets meet thrombosis (exam: second stroke with platelets around 100); routine antibody screening without thrombosis is not recommended."
             ]
           }
@@ -20974,13 +20974,13 @@
       },
       {
         "title": "Wells scores, D-dimer, and VTE imaging",
-        "mnemonic": "Two tips DVT to Likely (≥2); Four keeps PE Unlikely (≤4, SpO₂ uncounted); Age × 10 sets D-dimer ≥50.",
+        "mnemonic": "DVT is likely from 2 points. PE is unlikely up to 4.",
         "page": "1516–1519",
         "groups": [
           {
             "title": "",
             "items": [
-              "Deep vein thrombosis unlikely: D-dimer first; likely: compression ultrasound first, and if negative, D-dimer, then a repeat scan in 1 week if it is positive.",
+              "When deep vein thrombosis is unlikely, check D-dimer first. When it is likely, do compression ultrasound first. If that is negative, check D-dimer. If the D-dimer is positive, repeat the scan in 1 week.",
               "Wells pulmonary embolism scores 3 for clot signs or 'embolism most likely', 1.5 for heart rate >100, recent immobility or surgery, or prior clot, 1 for hemoptysis or cancer; oxygen saturation is not scored (trap).",
               "Computed tomographic pulmonary angiography is first-choice imaging; use a ventilation–perfusion scan when contrast is unsafe. Age-adjusted D-dimer now has a deep vein thrombosis trial too (ADJUST-DVT, 2026)."
             ]
@@ -20998,15 +20998,15 @@
       },
       {
         "title": "VTE anticoagulants, dosing, and thrombolysis",
-        "mnemonic": "Apixaban & Rivaroxaban = Ready Right Away (7 d / 21 d); Dabigatran, Edoxaban & Warfarin = Wait 5 Days.",
+        "mnemonic": "Apixaban and rivaroxaban start right away. Dabigatran and edoxaban wait 5 days.",
         "page": "1519–1521",
         "groups": [
           {
             "title": "",
             "items": [
-              "Unfractionated heparin suits kidney failure or high bleeding risk because it reverses fast; low-molecular-weight heparin has fewer clots, less bleeding and lower mortality. No warfarin loading doses.",
+              "Unfractionated heparin suits kidney failure or high bleeding risk because it reverses fast. Compared with it, low-molecular-weight heparin causes fewer clots, less major bleeding and lower mortality. No warfarin loading doses.",
               "At age ≥75, direct oral anticoagulants beat warfarin on recurrence (relative risk 0.55) and major bleeding (0.39).",
-              "Systemic thrombolysis only with hypotension (systolic <90 mm Hg or a ≥40 mm Hg fall); age >75 is a relative contraindication. Catheter thrombolysis for proximal deep vein thrombosis: no post-thrombotic benefit, more bleeding (ATTRACT)."
+              "Systemic thrombolysis only with hypotension (systolic <90 mm Hg or a ≥40 mm Hg fall); age >75 is a relative contraindication. For proximal deep vein thrombosis, catheter thrombolysis did not lower post-thrombotic syndrome and caused more major bleeding (ATTRACT)."
             ]
           }
         ],
@@ -21015,14 +21015,14 @@
       },
       {
         "title": "Bleeding risk, reversal, and VTE prophylaxis",
-        "mnemonic": "HAS-BLED Fixes Risks (Never Refuses); Padua ≥4 = 32× Clots; Reverse with Protamine, Idarucizumab, or 4F-PCC.",
+        "mnemonic": "HAS-BLED finds what to fix and never refuses anticoagulation.",
         "page": "1521–1522",
         "groups": [
           {
             "title": "",
             "items": [
-              "Anticoagulated older adults bleed 3%–5% a year (vs 1%–2%). HAS-BLED points to fixable risks (unneeded antiplatelets or anti-inflammatories, blood pressure, falls, gastroprotection, labile warfarin); it should not be used to withhold anticoagulation.",
-              "Reversal: protamine (heparin; low-molecular-weight heparin only partly), vitamin K (~24 hours) or four-factor prothrombin complex concentrate (immediate) for warfarin, idarucizumab for dabigatran, andexanet for rivaroxaban and apixaban (today four-factor concentrate instead, because andexanet raised thrombosis).",
+              "Anticoagulated older adults have a major bleed at a rate of 3% to 5% a year, against 1% to 2% in younger people. HAS-BLED points to fixable risks (unneeded antiplatelets or anti-inflammatories, blood pressure, falls, gastroprotection, labile warfarin); it should not be used to withhold anticoagulation.",
+              "Protamine reverses heparin, and low-molecular-weight heparin only partly. For warfarin, vitamin K takes about 24 hours, and four-factor prothrombin complex concentrate reverses it immediately. Idarucizumab reverses dabigatran. Andexanet was approved for rivaroxaban and apixaban. Today four-factor concentrate is used instead, because andexanet raised thrombosis.",
               "Padua: any 3-point item plus age ≥70 already reaches the high-risk 4 (exam: compare totals). Active ulcer, platelets <50 × 10⁹/L or age >85 favor mechanical prophylaxis alone."
             ]
           }
