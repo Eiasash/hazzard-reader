@@ -146,9 +146,15 @@ COUNTED = re.compile(
     r"(?:[ -](?:or|to|and)[ -][\w-]+)?[ -](?:[^\W\d_]+[ -])?"
     r"(?:days?|weeks?|months?|years?|hours?|minutes?|seconds?|doses?|tablets?|grams?|milligrams?|kilograms?|percent|"
     r"points?|criteria|items?|thirds?|quarters?|half|halves|fold|times|sessions?|episodes?|visits?|injections?|"
-    r"met(?:er|re)s?|lit(?:er|re)s?|ימים|יום|שבועות|שבוע|חודשים|חודש|שנים|שנה|שעות|שעה|דקות|דקה|פעמים|מנות|נקודות|"
+    r"met(?:er|re)s?|lit(?:er|re)s?|symptoms?|signs?|features?|findings?|falls?|deficits?|ימים|יום|שבועות|שבוע|חודשים|חודש|שנים|שנה|שעות|שעה|דקות|דקה|פעמים|מנות|נקודות|"
     r"אחוזים|אחוז|קריטריונים)\b|\s+(?:or more\s+)?(?:out\s+)?(?:of\s+(?:the\s+|these\s+|those\s+)?|מתוך\s+)"
     r"(?:\d|(?:two|three|four|five|six|seven|eight|nine|ten)\b)", re.I)
+
+
+BOUND = re.compile(
+    r"(?:\b(?:at least|at most|no more than|no fewer than|no less than|more than|fewer than|less than|up to|"
+    r"minimum of|maximum of)|לפחות|לכל היותר|יותר מ-?|פחות מ-?|עד)\s*$", re.I)
+OPEN_END = re.compile(r"\s+(?:or (?:more|fewer|less)|ומעלה|או יותר|או פחות)\b", re.I)
 
 
 def demanded(text):
@@ -165,7 +171,8 @@ def demanded(text):
         yield value(match[0]), unit[0].strip().casefold() if unit else ""
     text = text.casefold()
     for match in WRITTEN.finditer(text):
-        if match[3] and not COUNTED.match(text, match.end()):
+        if match[3] and not (COUNTED.match(text, match.end()) or OPEN_END.match(text, match.end())
+                             or BOUND.search(text[:match.start()])):
             continue
         yield Decimal(CARDINAL[match[3]] if match[3] else TENS[match[1]] + CARDINAL.get(match[2], 0)), ""
 
@@ -193,31 +200,48 @@ def acuity(pair, claim, source):
     return {(c, ""), (d, "")}
 
 
+def beside(text, number, units):
+    """Does this number stand in the text with one of these units, also as the lower end of a range (10 to 20 lb)?"""
+    text = normalized(text).casefold()
+    return any(value(match[0]) == number and re.match(
+        r"(?:\s*(?:[-–—−]|to|or|and)\s*[\d.,]+)?[\s-]*(?:" + "|".join(map(re.escape, sorted(units, key=len, reverse=True)))
+        + r")(?![^\W\d_])", text[match.end():]) for match in NUMBER.finditer(text))
+
+
 US = {name: (unit, Decimal(size)) for names, unit, size in (
     ("lb lbs pound pounds", "kg", "0.45359237"), ("oz ounce ounces", "g", "28.349523"),
     ("ft foot feet", "m", "0.3048"), ("in inch inches", "cm", "2.54"), ("yard yards", "m", "0.9144"),
     ("mile miles", "km", "1.609344"), ("pint pints", "ml", "473.176"), ("quart quarts", "ml", "946.353"),
     ("gallon gallons", "l", "3.785412"), ("psi", "kpa", "6.894757")) for name in names.split()}
 US.update({"fl oz": ("ml", Decimal("29.57353")), "fluid ounces": ("ml", Decimal("29.57353"))})
+METRIC = {"kg": {"kg", "kilogram", "kilograms"}, "g": {"g", "gram", "grams"}, "m": {"m", "meter", "meters", "metre", "metres"},
+          "cm": {"cm", "centimeters", "centimetres"}, "km": {"km", "kilometers", "kilometres"}, "ml": {"ml", "milliliters"},
+          "l": {"l", "liter", "liters", "litre", "litres"}, "kpa": {"kpa"}, "°c": {"°c", "° c", "degrees celsius"}}
 
 
-def metric(pair, claim, source):
-    """A unit of the American source in the metric unit of the page: 10 lb is 4.5 kg, 101.5 °F is 38.6 °C."""
+def metric(pair, claim, text, source):
+    """A unit of the American source in the metric unit of the page: 10 lb is 4.5 kg, 101.5 °F is 38.6 °C.
+    A plus sign on both sides marks a rise: +2.4 °F is +1.3 °C."""
     if not isinstance(pair, dict) or set(pair) != {"from", "to"}:
         return None
-    sides = [re.fullmatch(r"([\d.,]+)\s*-?(\D+)", normalized(str(pair[name])).casefold()) for name in ("from", "to")]
+    raw = [normalized(str(pair[name])).casefold() for name in ("from", "to")]
+    rise = all(text.startswith("+") for text in raw)
+    sides = [re.fullmatch(r"([\d.,]+)\s*-?(\D+)", text.lstrip("+") if rise else text) for text in raw]
     if not all(sides) or not (sides[0][2] in US or sides[0][2] == "°f"):
         return None
     amount, result, unit = value(sides[0][1]), value(sides[1][1]), sides[1][2]
     if sides[0][2] == "°f":
-        exact, wanted = (amount - 32) * 5 / 9, "°c"
+        exact, wanted, printed = (amount - (0 if rise else 32)) * 5 / 9, "°c", {"°f", "° f", "degrees fahrenheit"}
     else:
         wanted, size = US[sides[0][2]]
-        exact = amount * size
+        exact, printed = amount * size, {name for name, row in US.items() if row == (wanted, size)}
+        # Drinks are printed in plain ounces, pressures in pounds per square inch.
+        printed |= {"ml": {"oz", "ounce", "ounces"}, "kpa": {"lb per square inch", "pounds per square inch"}}.get(wanted, set())
     step = Decimal(1).scaleb(result.as_tuple().exponent)
     near = exact.quantize(step, rounding=ROUND_HALF_UP) == result or wanted != "°c" and abs(exact - result) <= exact / 50
-    tokens = {token for token in claim if token[0] == result}
-    if unit != wanted or not near or not tokens or not any(number == amount for number, _ in source):
+    tokens = {token for token in claim if token[0] == result and token[1] in METRIC[wanted] | {""}}
+    if (unit not in METRIC[wanted] or not near or not tokens or not beside(text, result, METRIC[wanted])
+            or not beside(source, amount, printed)):
         raise ValueError("invalid conversion to metric units")
     return tokens
 
@@ -282,7 +306,7 @@ def verify_claim(claim, evidence, lookup, question_inputs=()):
     if not isinstance(also, list) or len(also) > 2 or not isinstance(evidence.get("conversions", []), list):
         raise ValueError("invalid evidence metadata")
     # One claim may rest on up to three source sentences: the rule on one page, its number on another.
-    cited = set()
+    cited, quoted = set(), []
     for row in (evidence, *also):
         if row is not evidence and (not isinstance(row, dict) or not fields <= row.keys() <= fields | {"continues"}):
             raise ValueError("a further receipt holds source, locator, firstSix, sha256 and optional continues only")
@@ -297,10 +321,11 @@ def verify_claim(claim, evidence, lookup, question_inputs=()):
         if not sentence or receipt(row["source"], row["locator"], sentence)["firstSix"] != row["firstSix"]:
             raise ValueError("sentence or first six words do not match this locator")
         cited |= set(quantities(sentence))
+        quoted.append(sentence)
     # Keep each printed precision. Decimal("1.5") and Decimal("1.50") compare equal.
     facts = list(quantities(claim))
     supplied = {token for pair in evidence.get("conversions", []) for token in
-                acuity(pair, facts, cited) or metric(pair, facts, cited) or {converted(pair, facts, cited)}}
+                acuity(pair, facts, cited) or metric(pair, facts, claim, "\n".join(quoted)) or {converted(pair, facts, cited)}}
     # Only direct inputs may be operands. Never feed a result back into the pool.
     inputs = cited.union(*(quantities(text) for text in question_inputs))
     for number, unit in demanded(claim):
