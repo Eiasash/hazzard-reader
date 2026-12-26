@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "v1030",
+   "date": "2026-12-26",
+   "changes": [
+    "In Settings, the line under the exam date counts your days off too. It now says by which date you finish all new questions, or how many you reach by the exam.",
+    "In a list of questions, a practice question no longer shows its source, which could give the answer away."
+   ]
+  },
+  {
    "version": "v1029",
    "date": "2026-12-26",
    "changes": [

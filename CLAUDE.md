@@ -73,7 +73,7 @@ Update rules and measurable checks in the same change. Keep one supported tool p
 - Practice offers Learn 10 new cards once a day, until that day’s ten are graded, for readers with nothing due as well. Inside Flashcards, show due today, done and left if any cards are due or done. Tapping the line starts up to ten due cards, oldest first.
 - Notes on questions have no tags. Keep the stored tags as they are, and never show or set one.
 - Highlights have no automatic numbering. Keep Add number, the stored switches and the look of every numbered mark.
-- With an exam date set, the line under the days left in Settings says whether the present pace reaches every question in time: the ungraded wordings Today and Next can serve, over new questions answered per study day in the last 14 days, against the days left. Show it nowhere else.
+- With an exam date set, the line under the days left in Settings says whether the present pace reaches every question in time: the ungraded wordings Today and Next can serve, over new questions answered per calendar day in the last four weeks, days off counted, against the days left. Say by which date all are done, or how many he reaches and what all of them take. Show it nowhere else.
 - Holding the app icon offers Today and Next questions (`shortcuts` in `app.webmanifest`). Each opens its screen directly, and Next questions goes on with a set left open.
 - Show the saved words of a mark that no longer finds its text in one folded place at the end of its chapter page, or under the question’s explanation, as well as in Notebook, under the same name (`HazzardAnswerHighlights.EARLIER_TEXT`). Never attach them to the new text or change the mark.
 

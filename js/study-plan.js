@@ -147,8 +147,9 @@ window.HazzardPlan = (() => {
     showPace(note, left);
   }
   // Whether the present rate reaches every question before the exam. Counted: past-exam and practice questions never
-  // graded on this wording that the daily draws can serve, and new grades per study day in the last 14 days.
-  const PACE_DAYS = 14;
+  // graded on this wording that the daily draws can serve, and new grades per calendar day in the last four weeks. Days off
+  // count, because the days left are calendar days too. A reader who started later is measured from the first day.
+  const PACE_DAYS = 28;
   let paceTurn = 0;
   async function showPace(note, left) {
     const turn = ++paceTurn;
@@ -159,12 +160,14 @@ window.HazzardPlan = (() => {
     try {
       const [catalog] = await Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]), today = day(), number = n => n.toLocaleString('en-GB');
       const unanswered = HazzardMCQ.unseenPool(catalog).length;
-      const studied = Array.from({length: PACE_DAYS}, (_, i) => HazzardMCQ.answeredToday(HazzardReview.plus(today, -i))).filter(d => d.answered);
-      const rate = studied.reduce((sum, d) => sum + d.new, 0) / studied.length || 0, need = Math.ceil(unanswered / rate);
+      const fresh = Array.from({length: PACE_DAYS}, (_, i) => HazzardMCQ.answeredToday(HazzardReview.plus(today, -i)).new);
+      const span = fresh.reduce((last, n, i) => n ? i + 1 : last, 0);
+      const rate = fresh.reduce((sum, n) => sum + n, 0) / span || 0, need = Math.ceil(unanswered / rate);
+      const pace = 'at your ' + number(Math.max(1, Math.round(rate))) + ' new questions a day, days off counted, ';
       text = !unanswered ? HazzardHealth.trouble.emptyBank :
-        !rate ? 'No new questions answered in the last two weeks, so there is no pace yet.' :
-        (need <= left ? 'On pace: ' : 'Behind: ') + number(unanswered) + ' new questions take ' + number(need) + (need === 1 ? ' study day' : ' study days') +
-          ' at your ' + number(Math.max(1, Math.round(rate))) + ' new a day.' + (need <= left ? '' : ' It takes ' + number(Math.ceil(unanswered / left)) + ' a day.');
+        !rate ? 'No new questions answered in the last four weeks, so there is no pace yet.' :
+        need <= left ? 'On pace: ' + pace + 'you finish all ' + number(unanswered) + ' by ' + displayDate(HazzardReview.plus(today, need)) + '.' :
+          'A' + pace.slice(1) + 'you reach about ' + number(Math.round(rate * left)) + ' of the ' + number(unanswered) + ' left. All of them take ' + number(Math.ceil(unanswered / left)) + ' a day.';
     } catch { /* The days left still show. */ }
     if (turn === paceTurn) line.textContent = text;
   }

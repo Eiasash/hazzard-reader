@@ -129,7 +129,9 @@ window.HazzardPracticeDirectory = (() => {
     const meta=element('span','directory-meta');
     meta.dir=script.dir;meta.lang=script.lang;
     const label=q.kind==='past'&&grouped&&q.examNumber?'Q'+q.examNumber:
-      q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):HazzardMCQ.sourceLabel(q);
+      q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):
+      // The checked reference can name the answer. It belongs to the explanation.
+      HazzardMCQ.sourceLabel({...q,sourceChecked:null});
     const source=element('span','directory-source',label);source.dir='ltr';source.title=label;meta.append(source);
     const marks=element('span','directory-marks');
     if(marked){
