@@ -106,12 +106,12 @@ For arthroplasty after a femoral-neck fracture, a cemented stem is recommended<s
 **Occult fracture evaluation and surgical repair flow**
 
 ```flow
-Fall onto hip: assess pain, shortened externally rotated leg, inability to bear weight, or pain on gentle leg rolling (nondisplaced fractures may still walk) (p. 794)
-Obtain plain hip radiographs; if negative despite clinical suspicion and pain, perform MRI (more sensitive than CT) to detect occult fracture (p. 794)
-Confirmed fracture is intracapsular femoral neck (rather than extracapsular intertrochanteric or subtrochanteric) (p. 794)?
-yes: Femoral-neck fracture: if nondisplaced, treat with in situ fixation (or non-weight bearing) to prevent displacement; if displaced, medial circumflex vascular risk favors arthroplasty (hemiarthroplasty or total hip replacement in active patients) (p. 794)
-no: Intertrochanteric (plentiful redundant blood supply) or subtrochanteric (within 5 cm below lesser trochanter): perform internal fixation with hip plate and screw or intramedullary hip screw (p. 794)
-After surgical repair (arthroplasty or internal fixation), allow immediate weight bearing as tolerated (p. 794)
+After a fall on the hip, look for pain, a short leg turned outward, and a patient who cannot stand on it. Some with a nondisplaced fracture still walk.
+Take a plain X-ray. If it is normal but the pain goes on, do an MRI, which finds more than CT.
+Is the fracture in the femoral neck, inside the capsule?
+yes: A nondisplaced fracture is fixed in place, or treated without weight bearing. When the bone is displaced, the joint is usually replaced. In an active patient a total hip replacement gives better results.
+no: Here the blood supply is plentiful, and the bone heals well after internal fixation.
+After the repair, let the patient put full weight on the leg as tolerated.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794–795</a> · <a href="?chapter=53#book-figure-53-2">Figure 53-2</a> · <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (repair choice, Figure 3; nondisplaced share, Figure 1) · AAOS hip fracture guideline 2021</p>
@@ -240,13 +240,13 @@ Check serum vitamin D during the acute admission if unmeasured recently, and whe
 **Postoperative mobilization, surveillance, and prevention flow**
 
 ```flow
-Preoperative regional nerve block: lowers pain, may avoid a Foley catheter (p. 797)
-Mobilize on surgery day or by postoperative day 1: reduces immobility risks (p. 797)
-If a urinary catheter was placed: remove the morning after surgery (p. 797)
-Watch for subtle delirium: may signal PE, UTI, or pneumonia (p. 797)
-Monitor atrial fibrillation and CHF: CHF often worsens after hospital discharge (p. 797)
-Check serum vitamin D in hospital: replete before starting a bisphosphonate (p. 798)
-Continue DVT prophylaxis for 21 to 31 days after hip fracture surgery (p. 801)
+A nerve block before surgery lowers the pain, and may make a catheter unnecessary.
+Get the patient up on the day of surgery, or by day 1 after it.
+If there is a catheter, remove it the morning after surgery.
+Watch for subtle delirium. It may be the sign of a pulmonary embolus, a urinary infection or pneumonia.
+Follow atrial fibrillation and heart failure. Heart failure often gets worse after discharge.
+Check vitamin D in hospital, and correct it before starting a bisphosphonate.
+Prevent clots for 21 to 31 days after the surgery.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=53#p797">Hazzard p. 797–798</a>, <a href="?chapter=53#p801">801–802</a> · AAOS hip fracture guideline 2021 · HORIZON-RFT, <em>N Engl J Med</em> 2007</p>
@@ -295,10 +295,10 @@ During coronavirus disease 2019 (COVID-19), patients with active respiratory sym
 **Multidisciplinary discharge and care-transition flow**
 
 ```flow
-Before discharge: perform multidisciplinary assessment of mobility, medical/nursing needs, home layout (stairs, ground-floor setup, caregiver, or single-floor stay), and OT/PT home evaluation (p. 798)
-High post-surgery function with capable family and strong home support for safe discharge home (p. 798)?
-yes: Discharge directly home with caregiver preparation and coordinated outpatient follow-up (p. 798)
-no: Send a detailed geriatric handoff note immediately before transfer to prevent transition errors -> transfer to acute inpatient rehabilitation or subacute skilled nursing facility (p. 798)
+Before discharge the whole team assesses the patient. It looks at walking, medical needs and the layout of the home.
+Is the patient very functional, with a capable family and good support?
+yes: Discharge home. Prepare the caregivers for what is needed.
+no: Transfer to rehabilitation or to a skilled nursing facility. Send a detailed note of the geriatrician just before the transfer, because transitions are full of errors.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=53#p798">Hazzard p. 798–799</a>, <a href="?chapter=53#p801">801–802</a></p>
@@ -415,30 +415,30 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Apixaban hold (atrial fibrillation) | ≥72 h pre-neuraxial; immediate general anesthesia avoids wait (mortality matches spinal) | <span class="study-source-link">[p. 797](?chapter=53#p797); hold: American Society of Regional Anesthesia and Pain Medicine, fifth edition, 2026</span> · <span class="exam-chip">2025</span> |
-| Venous thromboembolism prophylaxis | 21–31 d, counted from surgery date | [p. 801](?chapter=53#p801) · 2024 |
-| Domain recovery sequence | ~4 mo mood, upper-limb activities of daily living (ADL), cognition; ~9 mo gait/balance; ~1 yr lower-limb ADL, instrumental ADL (IADL), social | [p. 800](?chapter=53#p800) · 2024 |
-| Postfracture depression | May persist up to 6 mo; often resolves ≤2 mo | [p. 799](?chapter=53#p799), [p. 801](?chapter=53#p801) · 2024, 2022 |
+| Apixaban and spinal anesthesia | Stop apixaban 72 hours before a neuraxial block. General anesthesia needs no such wait, and mortality is the same. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a>; hold: American Society of Regional Anesthesia and Pain Medicine, fifth edition, 2026</span> · <span class="exam-chip">2025</span> |
+| Preventing clots after surgery | Continue for 21 to 31 days after hip fracture surgery, counted from the operation. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> · <span class="exam-chip">2024</span> |
+| The order of recovery | Mood, arm activities and cognition peak at about 4 months. Balance and gait level off at about 9 months. Leg activities and instrumental activities take about a year. | <span class="study-source-link"><a href="?chapter=53#p800">p. 800</a></span> · <span class="exam-chip">2024</span> |
+| Depression after a hip fracture | It may appear for up to 6 months. It often resolves within 2 months with limited help. | <span class="study-source-link"><a href="?chapter=53#p799">p. 799</a>, <a href="?chapter=53#p801">p. 801</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Operative timing | Target ≤48 h (walker users remain candidates); ≤24 h linked to lower death (observational) | [p. 795](?chapter=53#p795), [p. 797](?chapter=53#p797); hours: Bhandari 2017 · 2022, 2020 |
 | Functional Independence Measure (FIM) scoring | 18 items (13 motor 13–91, 5 cognitive 5–35); 1–7/item (18–126); care burden | Cournan 2011 / FIM manual · 2021 |
-| Mobilization & catheter | Mobilize day 0 or by postoperative day 1; remove urinary catheter morning after | [p. 797](?chapter=53#p797) · 2020 |
-| First-year mortality by sex | ~18% women vs 36% men. Overall 20%–25%. Approaches 10% at 1 month | [[p. 793](?chapter=53#p793)], [[p. 760](?chapter=51#p760)], Bhandari · <span class="exam-chip">2020</span> |
-| Subtrochanteric zone | ≤5 cm below lesser trochanter; fix with intramedullary nail | [p. 794](?chapter=53#p794); nail: Bhandari 2017 · 2020 |
-| Epidemiology | Mean age 82 yr; 25%–30% men | [p. 793](?chapter=53#p793) |
-| Lifetime fracture risk | Age 85 yr: ~19% women, ~12% men; 90 yr: 30% women, 20% men | [p. 793](?chapter=53#p793) |
-| Excess & cause-specific death | 9 extra deaths/100 women (4 yr); ~4× cardiac, ~3× stroke and chronic obstructive pulmonary disease; men higher sepsis/pneumonia (2 yr, one study) | [p. 794](?chapter=53#p794) |
-| Fracture site split | ~50% femoral neck (intracapsular), ~50% intertrochanteric (extracapsular) | [p. 794](?chapter=53#p794) |
-| Delirium & consult | Up to 60% post-repair; proactive consult cuts overall 1/3 (severe 1/2 in one study) | [p. 795](?chapter=53#p795) |
-| Body composition (women) | Muscle −3% to 6% by 2 mo; fat +3% to 4% over 1 yr | [p. 796](?chapter=53#p796) |
-| Contralateral bone loss (1 yr) | Women: nearly 3% total hip, >4.5% femoral neck (12.5× expected 0.5%); men also accelerated | [p. 796](?chapter=53#p796) |
-| Multistory home rule | 4 options: independent stairs, 1-floor setup, caregiver, or 1-floor family stay | [p. 798](?chapter=53#p798) |
-| 1-yr ADL impairment | Previously unimpaired: 20% pants, 40% ≈ 3 m room (calculated), 66% toilet, 90% 5 stairs | [p. 799](?chapter=53#p799) |
-| 1-yr IADL assistance | Previously independent: 42% shopping, 53% transport, 62% housecleaning | [p. 799](?chapter=53#p799) |
-| 1-yr mobility & plateau | Up to 50% (previously independent) need cane/walker; 10× nursing-facility risk; plateau 6 mo in most | [p. 801](?chapter=53#p801) |
-| Comorbidities & age >85 yr | >75% have ≥4 chronic illnesses; >85 yr: longer stay, worse lower-limb recovery, more pain/long-term care | [p. 801](?chapter=53#p801) |
-| Stage II+ pressure ulcers | ~5% within 21 d | [p. 801](?chapter=53#p801) |
-| FIM locomotion cutoffs | >2 (with helper) needs ≈46 m (150 ft) or 12–14 stairs; level 5 household ≥15 m (50 ft) or 4–6 stairs | Cournan 2011 / FIM manual |
-| Inpatient orthopedic rehab | ≥14 d minimum (shortening needs functional rationale; non–weight bearing qualifies) | Israeli Ministry of Health circular 4/2009 |
+| First steps and catheter | Get the patient up on the day of surgery if possible, and by day 1 at the latest. Remove the urinary catheter the morning after surgery. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a></span> · <span class="exam-chip">2020</span> |
+| Death in the first year | About 18% of women and 36% of men. Overall it is 20% to 25%. | <span class="study-source-link"><a href="?chapter=53#p793">p. 793</a>, <a href="?chapter=51#p760">Ch. 51, p. 760</a></span> · <span class="exam-chip">2020</span> |
+| Subtrochanteric fracture | It lies within 5 cm below the lesser trochanter. It is fixed with an intramedullary nail. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a>; nail: Bhandari 2017</span> · <span class="exam-chip">2020</span> |
+| Who breaks a hip | The average age is 82 years. Men are 25% to 30% of the patients. | <span class="study-source-link"><a href="?chapter=53#p793">p. 793</a></span> |
+| Lifetime risk of a hip fracture | Of those who reach 85, about 19% of women and 12% of men. Of those who reach 90, 30% of women and 20% of men. | <span class="study-source-link"><a href="?chapter=53#p793">p. 793</a></span> |
+| What patients die of | Heart disease kills about four times as often as in people without a fracture. Stroke and chronic obstructive pulmonary disease kill three times as often. In one study, men died more often of infection. The fracture itself brings nine extra deaths per 100 patients in the first 4 years. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a></span> |
+| Where the bone breaks | About half are in the femoral neck, inside the capsule. The other half are between the trochanters, outside it. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a></span> |
+| Delirium after repair | It affects up to 60% of patients. A proactive geriatric consultation cut it by a third, and severe delirium by half, in one study. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795</a></span> |
+| Body composition in women | Within 2 months they lose 3% to 6% of their muscle. Over the year fat mass rises by 3% to 4%. | <span class="study-source-link"><a href="?chapter=53#p796">p. 796</a></span> |
+| Bone loss in the other hip | In a year women lose nearly 3% of total hip density and more than 4.5% in the femoral neck. That is 12.5 times the expected loss of 0.5%. Men lose bone faster too. | <span class="study-source-link"><a href="?chapter=53#p796">p. 796</a></span> |
+| Going home to a house with stairs | The patient climbs the stairs, or lives on one floor, or has a caregiver, or stays with family on one floor. | <span class="study-source-link"><a href="?chapter=53#p798">p. 798</a></span> |
+| Help needed after 1 year | Among patients who were independent, 20% cannot put on their pants alone. To cross a small room 40% need help or equipment, to use the toilet 66%, and to climb five stairs 90%. | <span class="study-source-link"><a href="?chapter=53#p799">p. 799</a></span> |
+| Housework, travel and shopping after 1 year | Of those who managed before, 62% need help with housecleaning, 53% with transport and 42% with shopping. | <span class="study-source-link"><a href="?chapter=53#p799">p. 799</a></span> |
+| Walking after 1 year | Up to 50% of those who were independent need a cane or a walker. Most reach a plateau by 6 months. The risk of admission to a nursing facility is 10 times higher. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
+| Other illnesses | More than 75% have at least four other conditions. Above age 85, rehabilitation takes longer, the legs recover less, and persistent pain and long-term care are more likely. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
+| Pressure ulcers of stage II or more | About 5% within 21 days of the fracture. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
+| Functional Independence Measure (FIM): walking and stairs | A walking score of 3 or more needs at least 50 m (150 ft). A stairs score above 2 needs 12 to 14 stairs. At level 5, walking about the house needs at least 15 m (50 ft). Stairs at home need 4 to 6 steps. | <span class="study-source-link">Cournan 2011; FIM manual</span> |
+| Inpatient orthopedic rehabilitation | It lasts at least 14 days. A shorter stay needs a functional reason. A patient who may not bear weight qualifies. | <span class="study-source-link">Israeli Ministry of Health circular 4/2009</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a> · <a href="?chapter=53#p794">p. 794</a> · <a href="?chapter=53#p795">p. 795</a> · <a href="?chapter=53#p796">p. 796</a> · <a href="?chapter=53#p797">p. 797</a> · <a href="?chapter=53#p798">p. 798</a> · <a href="?chapter=53#p799">p. 799</a> · <a href="?chapter=53#p800">p. 800</a> · <a href="?chapter=53#p801">p. 801</a> · <a href="?chapter=51#p760">Ch. 51 p. 760</a> · Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-d59bcda0cc381a35cc3134db,mcq-72e468cf141dda15964157c9,mcq-a6c338a57828b765465f7cbf,mcq-78b3359272a717f584c23b2c,mcq-6c76daed1c0fae0916954643,mcq-5b0c5d8693a2a6b69ff477c9,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-d77dd3b1ab1dbb492058f5df,mcq-863c990591ff2eedbfe5e922,mcq-75d3bab7b0cbdfbc7293b06a,mcq-aef3c629ece2ab30b9a741de,mcq-85ecd5f34b95bd4208559b25">Asked 14x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>

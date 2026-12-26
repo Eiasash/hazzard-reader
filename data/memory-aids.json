@@ -4880,7 +4880,7 @@
     "27s": [
       {
         "title": "Surgical risk and reserve",
-        "mnemonic": "Age is blunt, complications are sharp: skip the fix-it trap and map baseline reserve.",
+        "mnemonic": "Age is a blunt tool. Judge the reserve, not the birthday.",
         "page": "371–372",
         "groups": [
           {
@@ -4894,7 +4894,7 @@
       },
       {
         "title": "Perioperative frailty scales",
-        "mnemonic": "Fried flips the mind, Edmonton flags events, Clinical Frailty calls death or nonhome discharge.",
+        "mnemonic": "Fried points to delirium, Edmonton to complications, the Clinical Frailty Scale to death or a nursing home.",
         "page": "372–373, 375",
         "groups": [
           {
@@ -4908,7 +4908,7 @@
       },
       {
         "title": "Geriatric preoperative screening",
-        "mnemonic": "One is never minor: one lost daily task, one recent fall — screen nutrition, function, mind, and mood.",
+        "mnemonic": "One lost daily task or one fall already matters.",
         "page": "373–374",
         "groups": [
           {
@@ -4922,13 +4922,13 @@
       },
       {
         "title": "Perioperative cardiac physiology",
-        "mnemonic": "Stiff heart walks a tightrope: extra fluid floods the lungs, bleeding drops the pressure.",
+        "mnemonic": "A stiff heart hates both: fluid floods the lungs, and bleeding drops the pressure.",
         "page": "374–375",
         "groups": [
           {
             "title": "",
             "items": [
-              "Age over 65 independently predicts perioperative stroke, prior stroke predicts major cardiac events, and conduction aging raises drug-induced bradycardia and high-grade atrioventricular block."
+              "Age over 65 is itself a risk factor for perioperative stroke, and an earlier stroke predicts cardiac events. The aging conduction system makes drug-induced bradycardia and high-grade atrioventricular block more likely."
             ]
           }
         ],
@@ -4974,7 +4974,7 @@
       },
       {
         "title": "Organ system aging",
-        "mnemonic": "Old organs slow down: skin heals slow, lungs mismatch, and both kidneys and liver stretch drug half-life.",
+        "mnemonic": "Old skin heals slowly, and old kidneys and liver keep drugs longer.",
         "page": "375–376",
         "groups": [
           {
@@ -4999,7 +4999,7 @@
       },
       {
         "title": "Postoperative pulmonary risk",
-        "mnemonic": "Silent swallows sink older lungs — ask about swallowing, then walk and breathe deep.",
+        "mnemonic": "Ask about swallowing before surgery. Get the patient walking soon after it.",
         "page": "375",
         "groups": [
           {
@@ -5013,13 +5013,13 @@
       },
       {
         "title": "Aspiration renal emergency risks",
-        "mnemonic": "Over-optimizing breeds emergencies; silent creatinine hides kidney shock, and reflux feeds the lungs.",
+        "mnemonic": "A normal creatinine can hide weak kidneys. Reflux can feed the lungs.",
         "page": "376",
         "groups": [
           {
             "title": "",
             "items": [
-              "Perioperative aspiration risk may be increased by stroke and aging upper-gastrointestinal changes (hiatal hernia, weak lower esophageal sphincter tone, slow gastric emptying, and reflux) rather than pain or atelectasis."
+              "Changes of the upper gut with age raise the risk of aspiration around surgery: hiatal hernia, a weak lower esophageal sphincter, slow gastric emptying and reflux."
             ]
           }
         ],
@@ -5040,7 +5040,7 @@
       },
       {
         "title": "Goals and anesthesia choice",
-        "mnemonic": "Baseline beats the gas: patient reserve drives early survival, quality outranks quantity, and the first weeks hit hardest.",
+        "mnemonic": "The patient's risk counts more than the kind of anesthesia. Half of the trouble comes in the first 3 weeks.",
         "page": "376",
         "groups": [
           {
@@ -5054,7 +5054,7 @@
       },
       {
         "title": "Preoperative 5Ms planning",
-        "mnemonic": "Five Ms from booking day: Matters, Mentation, Mobility, Meds, Multimorbidity — one gold-standard team plan.",
+        "mnemonic": "Five Ms from booking day: matters most, mentation, mobility, medication, multimorbidity.",
         "page": "377–379",
         "groups": [
           {
@@ -5068,7 +5068,7 @@
       },
       {
         "title": "Postoperative ward care",
-        "mnemonic": "Doses on the clock, feet on the floor, catheter out at dawn — and frozen shoulder freezes passive motion too.",
+        "mnemonic": "Get up early, and take the catheter out the next morning.",
         "page": "378–379",
         "groups": [
           {
@@ -5090,7 +5090,7 @@
       },
       {
         "title": "Postoperative delirium",
-        "mnemonic": "Belly, then heart, worst at the hip — delirium wants daylight and family, never preventive pills.",
+        "mnemonic": "Delirium is worst after a hip fracture. Family and daylight help.",
         "page": "378–379",
         "groups": [
           {
@@ -5104,7 +5104,7 @@
       },
       {
         "title": "Postoperative medical complications",
-        "mnemonic": "Silent ischemia, fixable arrhythmias, stingy blood, and no lasting off-pump brain shield.",
+        "mnemonic": "Correct what drives an arrhythmia, and keep blood for symptoms or a hemoglobin below 7.",
         "page": "379–380",
         "groups": [
           {
@@ -5118,7 +5118,7 @@
       },
       {
         "title": "Perioperative anticoagulation",
-        "mnemonic": "Direct blockers burn the bridge; warfarin crosses it only for fresh clots or mechanical valves.",
+        "mnemonic": "A direct anticoagulant needs no heparin bridge. Warfarin needs one only for a recent clot or a mechanical valve.",
         "page": "380",
         "groups": [
           {
@@ -5138,7 +5138,7 @@
       },
       {
         "title": "Antiplatelets diabetes and VTE",
-        "mnemonic": "Heparin won't guard a stent: keep aspirin, honor stent windows, pause keto-risk diabetes pills, and block surgical clots.",
+        "mnemonic": "After a stent, keep the aspirin even when clopidogrel is stopped.",
         "page": "",
         "groups": [
           {
@@ -9543,7 +9543,7 @@
     "49s": [
       {
         "title": "Motor unit aging",
-        "mnemonic": "Mass slips by decade, Force falls by year — Fast fibers fade first.",
+        "mnemonic": "Strength goes faster than mass, and the fast fibers go first.",
         "page": "729–731",
         "groups": [
           {
@@ -9559,7 +9559,7 @@
       },
       {
         "title": "Sarcopenia diagnostic criteria",
-        "mnemonic": "Poverty of flesh, Function first: Strength flags, Mass confirms, Performance grades severity.",
+        "mnemonic": "Strength raises the suspicion, mass confirms it, performance grades it.",
         "page": "730–734",
         "groups": [
           {
@@ -9582,7 +9582,7 @@
       },
       {
         "title": "Sarcopenia prevalence",
-        "mnemonic": "Settings Stack Sarcopenia: the sicker the setting, the higher the share — town, ward, home, rehab.",
+        "mnemonic": "The sicker the setting, the more sarcopenia.",
         "page": "729, 732–733",
         "groups": [
           {
@@ -9598,7 +9598,7 @@
       },
       {
         "title": "Osteosarcopenia pathophysiology",
-        "mnemonic": "Food Feeds muscle alone; Exercise Fires Nerve and Muscle — Osteosarcopenia Multiplies risk.",
+        "mnemonic": "Exercise trains muscle and nerve; food alone does not.",
         "page": "733–734",
         "groups": [
           {
@@ -9614,7 +9614,7 @@
       },
       {
         "title": "SARC-F screening",
-        "mnemonic": "SARC-F: Strength, Assistance, Rise, Climb UP, Falls.",
+        "mnemonic": "SARC-F: strength, assistance, rising, climbing stairs, falls.",
         "page": "734",
         "groups": [
           {
@@ -9637,7 +9637,7 @@
       },
       {
         "title": "Handgrip strength",
-        "mnemonic": "Grip First: Dynamometer measures Force, not Flesh — weak grip Alone starts treatment.",
+        "mnemonic": "Test the grip first. A weak grip is enough to start treatment.",
         "page": "734–736",
         "groups": [
           {
@@ -9665,7 +9665,7 @@
       },
       {
         "title": "Muscle mass assessment",
-        "mnemonic": "Mass measures Flesh, never Force: DXA pulls Double duty with Bone, Impedance sits Bedside.",
+        "mnemonic": "Mass is flesh, not force.",
         "page": "735",
         "groups": [
           {
@@ -9687,7 +9687,7 @@
       },
       {
         "title": "Physical performance tests",
-        "mnemonic": "Gait = Vital Sign; Battery = Severity; Barthel = Basic care; Functional Measure = Rehab.",
+        "mnemonic": "Gait speed is the test used most. The short battery adds balance and chair rises.",
         "page": "735–736",
         "groups": [
           {
@@ -9715,7 +9715,7 @@
       },
       {
         "title": "Primary vs secondary",
-        "mnemonic": "Primary = Pure aging; Secondary = DANI (Disease, Activity, Nutrition, Iatrogenic).",
+        "mnemonic": "No cause found: primary sarcopenia. Otherwise look for disease, inactivity, poor nutrition or treatment.",
         "page": "736",
         "groups": [
           {
@@ -9737,7 +9737,7 @@
       },
       {
         "title": "Malnutrition cachexia frailty",
-        "mnemonic": "Mass down, Grip fine = Malnutrition; Catabolic Cachexia Won't respond; Fried Frailty shares three.",
+        "mnemonic": "Little muscle but a good grip: think of malnutrition.",
         "page": "736",
         "groups": [
           {
@@ -9760,7 +9760,7 @@
       },
       {
         "title": "Resistance exercise",
-        "mnemonic": "Resist to Rebuild: Walking Won't Work.",
+        "mnemonic": "Lift weights. Walking alone does not treat sarcopenia.",
         "page": "737",
         "groups": [
           {
@@ -9788,7 +9788,7 @@
       },
       {
         "title": "Protein and vitamin D",
-        "mnemonic": "Pack Protein Post-workout, in Complete supplements — Vitamin D only if Depleted.",
+        "mnemonic": "Give enough protein. Vitamin D helps only in a severe deficiency.",
         "page": "737",
         "groups": [
           {
@@ -9816,7 +9816,7 @@
       },
       {
         "title": "Pharmacotherapy and response",
-        "mnemonic": "Zero Drugs approved; Measure Motion, not Mass.",
+        "mnemonic": "No drug is approved. Judge success by how the patient moves, not by mass.",
         "page": "737–738",
         "groups": [
           {
@@ -10508,7 +10508,7 @@
     "53s": [
       {
         "title": "Hip fracture mortality",
-        "mnemonic": "Hip at eighty-two: men die times two.",
+        "mnemonic": "After a hip fracture, men die about twice as often as women.",
         "page": "793–794",
         "groups": [
           {
@@ -10530,7 +10530,7 @@
       },
       {
         "title": "Hip fracture imaging",
-        "mnemonic": "Short and Turned Out won't walk; a Hairline walks past X-ray to MRI.",
+        "mnemonic": "Short and turned out is broken. A normal X-ray with pain needs an MRI.",
         "page": "794",
         "groups": [
           {
@@ -10546,7 +10546,7 @@
       },
       {
         "title": "Hip fracture surgical repair",
-        "mnemonic": "Neck snaps the Thread, Replace the head; Trochanter stays Fed, Fix the head.",
+        "mnemonic": "The femoral neck loses its blood, so replace the head. The trochanter keeps it, so fix the bone.",
         "page": "794–795",
         "groups": [
           {
@@ -10589,7 +10589,7 @@
       },
       {
         "title": "Hip fracture delirium",
-        "mnemonic": "Narrow Reserve, Noisy Brain: Geriatrics cuts Delirium a third, Severe by half.",
+        "mnemonic": "A geriatrician at the bedside prevents a third of the delirium.",
         "page": "795",
         "groups": [
           {
@@ -10605,7 +10605,7 @@
       },
       {
         "title": "Hip fracture nutrition",
-        "mnemonic": "Muscle melts, fat fills, and the opposite hip drains twelvefold.",
+        "mnemonic": "After a hip fracture muscle goes, fat comes, and the other hip thins too.",
         "page": "796",
         "groups": [
           {
@@ -10621,7 +10621,7 @@
       },
       {
         "title": "Hip surgery timing",
-        "mnemonic": "Walkers get Fixed in Two Days—No 6-Hour Sprint, No Traction, No Bed Rest.",
+        "mnemonic": "Operate soon, also on a patient who already used a walker.",
         "page": "795, 797",
         "groups": [
           {
@@ -10650,7 +10650,7 @@
       },
       {
         "title": "Orthogeriatric care and anesthesia",
-        "mnemonic": "Ortho plus Geriatrics cuts death and stay; Spinal ties General, Nerve-block pain away.",
+        "mnemonic": "A geriatrician beside the surgeon saves lives. Spinal is no safer than general anesthesia.",
         "page": "796–797",
         "groups": [
           {
@@ -10678,7 +10678,7 @@
       },
       {
         "title": "Postoperative hip care",
-        "mnemonic": "Up by day one, catheter out at dawn; fill D before B (bisphosphonate).",
+        "mnemonic": "Out of bed by day one. Catheter out the next morning. Vitamin D before the bisphosphonate.",
         "page": "797–798",
         "groups": [
           {
@@ -10695,7 +10695,7 @@
       },
       {
         "title": "Hip discharge planning",
-        "mnemonic": "Upstairs bedroom? Four ways home: Climb, Convert downstairs, Caregiver, or Kin on one floor.",
+        "mnemonic": "Bedroom upstairs? Climb, move it down, find a caregiver, or stay with family on one floor.",
         "page": "798–799",
         "groups": [
           {
@@ -10711,7 +10711,7 @@
       },
       {
         "title": "Hip recovery timeline",
-        "mnemonic": "Head to Toe over a Year: 4 Mood-Arms, 6 Plateau, 9 Gait, 12 Legs.",
+        "mnemonic": "Mood and arms take 4 months, gait and balance 9, legs a whole year.",
         "page": "799–801",
         "groups": [
           {
@@ -10739,7 +10739,7 @@
       },
       {
         "title": "Hip rehabilitation and prophylaxis",
-        "mnemonic": "Loss plus Participation earns Rehab; Non-weight-bearing enters, Clot Guard runs a Month.",
+        "mnemonic": "Clot prevention runs for about a month from the operation.",
         "page": "800–802",
         "groups": [
           {
@@ -17591,7 +17591,7 @@
     "82s": [
       {
         "title": "Kidney aging overview",
-        "mnemonic": "Rats rise, humans shrink after forty; steady at rest, shaky under stress.",
+        "mnemonic": "A rat's kidney grows for life, but a human's shrinks. Steady at rest, shaky under stress.",
         "page": "1267–1268",
         "groups": [
           {
@@ -17613,7 +17613,7 @@
       },
       {
         "title": "GFR and renal reserve",
-        "mnemonic": "600 down to 300, both arterioles tighten; 30% steady, most drop 10% a decade.",
+        "mnemonic": "About 30% hold steady. Most lose 10% of GFR a decade.",
         "page": "1268",
         "groups": [
           {
@@ -17640,7 +17640,7 @@
       },
       {
         "title": "Creatinine and eGFR",
-        "mnemonic": "Flat creatinine, falling muscle—a small early rise means a steep drop.",
+        "mnemonic": "In old age, a high-normal creatinine already means real kidney loss.",
         "page": "1268–1269",
         "groups": [
           {
@@ -17667,7 +17667,7 @@
       },
       {
         "title": "CKD staging and referral",
-        "mnemonic": "Three months to stick; sixty-plus needs damage, three splits at forty-five, refer at four.",
+        "mnemonic": "Three months make it chronic. Refer at stage 4.",
         "page": "1269",
         "groups": [
           {
@@ -17689,7 +17689,7 @@
       },
       {
         "title": "Proteinuria and tubular aging",
-        "mnemonic": "Only rats leak protein; aging tubules lose medullary oxygen control, concentration, and acid excretion.",
+        "mnemonic": "Only rats leak protein with age. In people, proteinuria needs a full work-up.",
         "page": "1269–1270",
         "groups": [
           {
@@ -17726,7 +17726,7 @@
       },
       {
         "title": "Hypokalemia workup",
-        "mnemonic": "Weak legs, ileus, polyuria below 3.5; urine over 40 is renal loss—skip dextrose.",
+        "mnemonic": "Urine potassium above 40 means renal loss. In severe hypokalemia, think twice about dextrose.",
         "page": "1270",
         "groups": [
           {
@@ -17759,7 +17759,7 @@
       },
       {
         "title": "Hyperkalemia pitfalls",
-        "mnemonic": "Normal tracing clears nothing; recheck in plasma, and watch sulfa plus spironolactone.",
+        "mnemonic": "A normal ECG does not clear a high potassium. Watch trimethoprim–sulfamethoxazole with spironolactone.",
         "page": "1270–1271",
         "groups": [
           {
@@ -17813,7 +17813,7 @@
       },
       {
         "title": "Kidney aging mechanisms",
-        "mnemonic": "Cortex thins, sclerosis seen in all autopsies by 50; one-fifth flow risks emboli, donors challenge hyperfiltration.",
+        "mnemonic": "By 50, every autopsy shows some sclerosis. Kidney donors do not decline faster.",
         "page": "1271–1274",
         "groups": [
           {
@@ -17846,7 +17846,7 @@
       },
       {
         "title": "Renoprotection and transplant",
-        "mnemonic": "Dialysis brings 4-to-5-fold death, 10-fold heart risk; aim under 120, older kidneys beat dialysis.",
+        "mnemonic": "Dialysis brings four to five times the death rate. An old donor kidney still beats it.",
         "page": "1275–1276",
         "groups": [
           {
@@ -17907,7 +17907,7 @@
       },
       {
         "title": "AKI: prerenal, intrinsic or postrenal",
-        "mnemonic": "Low albumin, low pressure, prerenal: cirrhosis, nephrotic syndrome and malnutrition starve the kidney of flow.",
+        "mnemonic": "Cirrhosis, nephrotic syndrome and malnutrition lower the albumin and starve the kidney of blood.",
         "page": "1280–1282",
         "groups": [
           {
@@ -17979,7 +17979,7 @@
       },
       {
         "title": "Nephrotic syndrome: clinic vs biopsy",
-        "mnemonic": "The clinic says Diabetes; the biopsy says MMA: Membranous, Minimal change, Amyloid.",
+        "mnemonic": "The clinic says diabetes. The biopsy says membranous, minimal change or amyloid.",
         "page": "1285–1286",
         "groups": [
           {
@@ -18001,7 +18001,7 @@
       },
       {
         "title": "AIN and renovascular disease",
-        "mnemonic": "Interstitial nephritis: stop the drug (think of the long-standing proton pump inhibitor); renal artery stenosis: pills first.",
+        "mnemonic": "Interstitial nephritis: stop the drug. Renal artery stenosis: pills first.",
         "page": "1287–1289",
         "groups": [
           {
@@ -18017,7 +18017,7 @@
       },
       {
         "title": "Starting dialysis and choosing a modality",
-        "mnemonic": "Uremia in old age wears a disguise: confusion, failure to thrive, worsening heart failure.",
+        "mnemonic": "Uremia in old age may look like confusion, failure to thrive or worse heart failure.",
         "page": "1291–1294",
         "groups": [
           {
@@ -18034,7 +18034,7 @@
       },
       {
         "title": "CKD anemia and the uremic smear",
-        "mnemonic": "A burr is small and even, like the spikes on a uremic red cell.",
+        "mnemonic": "Burr cells on the smear: think of uremia.",
         "page": "1294",
         "groups": [
           {
@@ -18056,7 +18056,7 @@
       },
       {
         "title": "ESKD bones, crystals and itch",
-        "mnemonic": "Old bones on dialysis: same phosphate, more pain; skip vitamin C and diphenhydramine.",
+        "mnemonic": "Older bones on dialysis hurt and break more. No diphenhydramine for the itch.",
         "page": "1295–1296",
         "groups": [
           {
@@ -18106,7 +18106,7 @@
       },
       {
         "title": "Dialysis prognosis and withdrawal",
-        "mnemonic": "Before 'stop', ask 'why': depression, or a burden that can be eased?",
+        "mnemonic": "Before you stop dialysis, ask why. It may be depression, or a burden that can be eased.",
         "page": "1296–1297",
         "groups": [
           {
@@ -21041,13 +21041,13 @@
     "97s": [
       {
         "title": "Endocrine aging principles",
-        "mnemonic": "Slow clearance, slow start — repeat when well, never rejuvenate.",
+        "mnemonic": "Older bodies clear hormones slowly, so start low. Repeat an odd result when the patient is well.",
         "page": "1525–1527",
         "groups": [
           {
             "title": "",
             "items": [
-              "Start thyroid hormone, hydrocortisone, or testosterone slightly below young-adult replacement doses due to slower metabolic clearance, and do not prescribe testosterone, growth hormone (GH), or dehydroepiandrosterone (DHEA) to reverse aging."
+              "Start thyroid hormone, hydrocortisone or testosterone slightly below the full dose, because the body clears them more slowly with age. Do not give testosterone, growth hormone (GH) or dehydroepiandrosterone (DHEA) to reverse aging."
             ]
           }
         ],
@@ -21057,13 +21057,13 @@
       },
       {
         "title": "Pituitary and prolactin",
-        "mnemonic": "Sit out 20 to 50, refer over 50; 1-centimeter mass tests every axis.",
+        "mnemonic": "Prolactin up to 50 is usually left alone. Above 50, refer.",
         "page": "1527–1529",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap (2023): risperidone raises prolactin, unlike most newer atypical antipsychotics; verapamil does, other calcium-channel blockers do not."
+              "Exam trap: Risperidone raises prolactin, unlike most of the newer atypical antipsychotics. Verapamil raises it too, unlike the other calcium channel blockers."
             ]
           }
         ],
@@ -21079,13 +21079,13 @@
       },
       {
         "title": "ADH and sodium balance",
-        "mnemonic": "Flooded by antidiuretic hormone and antidepressants, dried by lost thirst and low aldosterone.",
+        "mnemonic": "Antidepressants make older people hold water. Weak thirst dries them out.",
         "page": "1529–1530",
         "groups": [
           {
             "title": "",
             "items": [
-              "Dehydration trap (2020): antidiuretic hormone (ADH) secretion rises with age, yet lower renin and aldosterone, a blunted renal response to ADH, and reduced thirst predispose to hypernatremia; monitor sodium if desmopressin is given for nocturnal polyuria."
+              "Exam trap: With age there is more antidiuretic hormone (ADH), and still older people dry out. They feel less thirst, their renin and aldosterone are lower, and the kidney responds less to ADH. Follow the sodium when you give desmopressin for nocturnal polyuria."
             ]
           }
         ],
@@ -21101,13 +21101,13 @@
       },
       {
         "title": "Cushing syndrome",
-        "mnemonic": "Five prednisone, point-seven-five dexamethasone — ask every route and natural remedy.",
+        "mnemonic": "Even 5 mg of prednisone a day is more than the body makes. Ask about every steroid route.",
         "page": "1526, 1530–1531",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam (2025): the commonest cause in older adults is iatrogenic. Take a route-by-route history (oral, injected, high-dose inhaled, topical) and ask about natural remedies containing adrenal extracts; refer suspected endogenous Cushing syndrome."
+              "In older people Cushing syndrome usually comes from treatment. Ask about tablets, injections, high-dose inhalers and creams, and about natural remedies that hold adrenal extract. Refer a suspected endogenous Cushing syndrome."
             ]
           }
         ],
@@ -21123,13 +21123,13 @@
       },
       {
         "title": "Adrenal insufficiency diagnosis",
-        "mnemonic": "Abrupt steroids or bled on thinners — primary dumps aldosterone; cosyntropin must top 18.",
+        "mnemonic": "Stimulated cortisol should exceed 18. High potassium points to the adrenal gland itself.",
         "page": "1526, 1531",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam (2020): primary disease loses aldosterone too, so dizziness, hypotension, and hyperkalemia are more likely; secondary disease spares aldosterone. Corticotropin stimulation makes the definitive diagnosis."
+              "Suspect it when long steroid treatment was stopped abruptly. Suspect it too after severe hypotension in a patient on an anticoagulant. Primary disease loses aldosterone as well, so dizziness, hypotension and hyperkalemia are more likely. Secondary disease spares aldosterone. The corticotropin stimulation test makes the diagnosis."
             ]
           }
         ],
@@ -21150,14 +21150,14 @@
       },
       {
         "title": "Glucocorticoid replacement rules",
-        "mnemonic": "Morning-lunch hydrocortisone, never late; triple at 38.6 °C, inject 100 mg if vomiting.",
+        "mnemonic": "Fever: triple the hydrocortisone. Vomiting: inject it.",
         "page": "1526, 1531–1532",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap (2026): even prednisone 5 mg daily needs a sick-day increase; Hazzard exempts only doses above 10 mg prednisone or 1 mg dexamethasone (current guidance: minor illness only).",
-              "Exam trap (2022): unexplained shock after surgery or trauma in a chronic steroid user suggests adrenal crisis: hydrocortisone 100 mg intravenous (IV) or IM at once, then 200 mg over 24 hours."
+              "Exam trap: Even a patient on low-dose prednisone needs more on sick days. Only above 10 mg of prednisone or 1 mg of dexamethasone a day is no increase needed.",
+              "Exam trap: Unexplained shock after surgery or trauma in a patient on long-term steroids suggests adrenal crisis. Give hydrocortisone 100 mg IV or IM at once, then 200 mg over 24 hours."
             ]
           }
         ],
@@ -21178,7 +21178,7 @@
       },
       {
         "title": "Adrenal incidentaloma",
-        "mnemonic": "Check pheochromocytoma and cancer: under 10 Hounsfield clears, over 4 centimeters suspects.",
+        "mnemonic": "Under 10 Hounsfield units clears an adrenal mass. Over 4 cm is suspicious.",
         "page": "1526, 1532",
         "groups": [],
         "source": "Hazzard 8e, p1532",
@@ -21187,13 +21187,13 @@
       },
       {
         "title": "Endocrine hypertension",
-        "mnemonic": "Three drugs or low potassium? Stop spironolactone four weeks, draw morning ratio.",
+        "mnemonic": "Three drugs or low potassium: test for aldosterone. Stop spironolactone four weeks before.",
         "page": "1532–1533",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap (2024): aldosterone excess wastes potassium, so unexpected hyperkalemia in a well patient with severe thrombocytosis is spurious; confirm with plasma potassium."
+              "Exam trap: Aldosterone excess wastes potassium, so a high potassium does not fit it. In a well patient with severe thrombocytosis it is probably false. Confirm it with a plasma potassium."
             ]
           }
         ],
@@ -21209,7 +21209,7 @@
       },
       {
         "title": "Male hypogonadism diagnosis",
-        "mnemonic": "Symptoms plus two fasting mornings; confirm free testosterone, let gonadotropins locate it.",
+        "mnemonic": "Low testosterone needs symptoms and two fasting morning samples.",
         "page": "1526, 1533–1534",
         "groups": [],
         "source": "Hazzard 8e, Table 97-5, p1533–1534",
@@ -21218,13 +21218,13 @@
       },
       {
         "title": "Testosterone and ovarian aging",
-        "mnemonic": "Skip active prostate or breast cancer; hematocrit 50 cautions, 54 stops, 6 months proves.",
+        "mnemonic": "Testosterone: never in active prostate or breast cancer. Stop above a hematocrit of 54.",
         "page": "1534–1536",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam (2025): active prostate cancer (including metastatic) and active breast cancer contraindicate testosterone; avoid long-acting undecanoate or pellets because they cannot be withdrawn quickly."
+              "Avoid long-acting undecanoate and pellets, because they cannot be withdrawn quickly. Stop the treatment if 6 months bring no benefit."
             ]
           }
         ],
@@ -21240,13 +21240,13 @@
       },
       {
         "title": "Calcium and hyperparathyroidism",
-        "mnemonic": "Outside it's the gland, inside it's the growth: outpatient hypercalcemia is parathyroid, inpatient is cancer.",
+        "mnemonic": "High calcium at home is usually the parathyroid, in the hospital cancer.",
         "page": "1536–1538",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam traps (2023, 2024): hypercalcemia with renal failure and high parathyroid hormone (PTH) is tertiary hyperparathyroidism; with suppressed PTH it is malignancy such as myeloma. Primary disease is a single adenoma in 80%."
+              "Exam trap: High calcium with a high parathyroid hormone (PTH) in renal failure is tertiary hyperparathyroidism. With a suppressed PTH it is malignancy, such as myeloma. Primary disease is a single adenoma in 80%."
             ]
           }
         ],
@@ -21267,7 +21267,7 @@
       },
       {
         "title": "Hyperparathyroidism workup",
-        "mnemonic": "80% silent; stones, weak legs, psychiatric overtones — parathyroid hormone sorts hypercalcemia.",
+        "mnemonic": "Most patients feel nothing. Measure parathyroid hormone to sort high calcium.",
         "page": "1537–1538",
         "groups": [],
         "source": "Hazzard 8e, p1537",
@@ -21282,7 +21282,7 @@
       },
       {
         "title": "Hyperparathyroidism treatment",
-        "mnemonic": "Operate for symptoms, osteoporosis (not osteopenia) or vertebral fracture, stones, high urine calcium, or clearance under 60.",
+        "mnemonic": "Operate for weak bones, stones or a clearance under 60.",
         "page": "1526, 1538–1539",
         "groups": [
           {
@@ -21309,13 +21309,13 @@
       },
       {
         "title": "Vitamin D deficiency",
-        "mnemonic": "Over 20 for most, over 30 if frail; cap at 4,000—hypercalciuria warns first.",
+        "mnemonic": "Vitamin D above 20 is enough for most. The frail need above 30.",
         "page": "1526, 1539–1540",
         "groups": [
           {
             "title": "",
             "items": [
-              "Measure serum 25-hydroxyvitamin D as the store marker: the Institute of Medicine defines sufficiency above 20 ng/mL (deficiency below 12), whereas the American Geriatrics Society targets above 30 ng/mL in frail older adults at high fall or fracture risk."
+              "Measure 25-hydroxyvitamin D. Above 20 ng/mL is sufficient for bone, and below 12 ng/mL is a deficiency. For a frail patient at high risk of falls or fractures, the American Geriatrics Society wants more than 30 ng/mL. Up to 4000 IU a day is safe. The first sign of too much is calcium in the urine."
             ]
           }
         ],
@@ -21325,7 +21325,7 @@
       },
       {
         "title": "Paget bone disease",
-        "mnemonic": "Night-load bone pain, high alkaline phosphatase — one zoledronic 5 mg if kidneys clear 35.",
+        "mnemonic": "Paget aches at night and under load. Zoledronic acid needs a clearance of at least 35.",
         "page": "1540–1542",
         "groups": [],
         "source": "Hazzard 8e, p1541–1542",
@@ -22081,7 +22081,7 @@
     "101s": [
       {
         "title": "RA epidemiology",
-        "mnemonic": "Female Lead Fades to Even; Synovial Fluid Tops Two Thousand.",
+        "mnemonic": "Rheumatoid arthritis favors women, but after 60 men catch up.",
         "page": "1608–1610",
         "groups": [
           {
@@ -22096,7 +22096,7 @@
       },
       {
         "title": "RA classification and serology",
-        "mnemonic": "Synovitis unlocks Six Points, Citrulline ignores Old Age.",
+        "mnemonic": "No swollen joint, no points. Anti-CCP does not rise with age.",
         "page": "1607–1608",
         "groups": [
           {
@@ -22124,7 +22124,7 @@
       },
       {
         "title": "RA evaluation and imaging",
-        "mnemonic": "Clear the Ten-Year Neck Before the Tube; Bare-Area Erosions, Methotrexate Grows Nodules.",
+        "mnemonic": "After ten years of disease, film the neck before you intubate.",
         "page": "1611–1613",
         "groups": [
           {
@@ -22139,7 +22139,7 @@
       },
       {
         "title": "LORA and RS3PE",
-        "mnemonic": "Late-Onset hits Shoulders, Spares Nodules; Pitting Hands Melt With Prednisone.",
+        "mnemonic": "Late-onset disease hits the shoulders. Swollen, pitting hands melt with prednisone.",
         "page": "1610–1611",
         "groups": [
           {
@@ -22177,7 +22177,7 @@
       },
       {
         "title": "Conventional DMARDs in RA",
-        "mnemonic": "Methotrexate Solo Starts the Climb; Leflunomide Lingers, Antimalarials Watch the Macula.",
+        "mnemonic": "Start with methotrexate alone. Hydroxychloroquine needs an eye check every year.",
         "page": "1614–1616, 1619",
         "groups": [
           {
@@ -22192,7 +22192,7 @@
       },
       {
         "title": "Biologics and JAK inhibitors",
-        "mnemonic": "Screen Tuberculosis and Hepatitis First—Tocilizumab Perforates, Janus Kinases Warn Seniors.",
+        "mnemonic": "Before a biologic, look for tuberculosis and hepatitis.",
         "page": "1614–1617",
         "groups": [
           {
@@ -22214,7 +22214,7 @@
       },
       {
         "title": "Biologic safety and vaccines",
-        "mnemonic": "CONSIDER Before Biologics; Hold Methotrexate Two Weeks After Flu.",
+        "mnemonic": "Hold methotrexate for two weeks after the flu shot.",
         "page": "1617–1619",
         "groups": [
           {
@@ -22236,7 +22236,7 @@
       },
       {
         "title": "Late-onset lupus",
-        "mnemonic": "Late Lupus: Milder Outside, Blood-Lung-Lining Inside—Aging Blurs Antibodies.",
+        "mnemonic": "Late lupus is milder outside, but it goes for blood, lungs and linings.",
         "page": "1619–1621",
         "groups": [
           {
@@ -22258,7 +22258,7 @@
       },
       {
         "title": "Sjögren syndrome",
-        "mnemonic": "Plug the Puncta, Swallow Pilocarpine; Skip Tumor Necrosis Blockers, Watch for Lymphoma.",
+        "mnemonic": "Plug the tear ducts, moisten with pilocarpine, and watch for lymphoma.",
         "page": "1622–1623, 1626",
         "groups": [
           {
@@ -22281,7 +22281,7 @@
       },
       {
         "title": "Drug lupus and paraneoplastic",
-        "mnemonic": "Histone Lupus Spares Kidneys; Lung Leads Osteoarthropathy; Tocilizumab for Coronavirus: Book Says Trials, Today Treats.",
+        "mnemonic": "Drug lupus spares the kidneys. Clubbing with bone pain points to lung cancer.",
         "page": "1624–1628",
         "groups": [
           {
@@ -22760,7 +22760,7 @@
     "104s": [
       {
         "title": "Immunosenescence and atypical infection",
-        "mnemonic": "Senescence Stalls killing, Sparks inflammation — up to a third Stay cold.",
+        "mnemonic": "A serious infection in old age often comes without fever.",
         "page": "1667–1669",
         "groups": [
           {
@@ -22780,13 +22780,13 @@
       },
       {
         "title": "Geriatric antibiotic dosing",
-        "mnemonic": "Load Full First, ditch 'start low'; Twice daily max, Leave colonizers alone.",
+        "mnemonic": "Give the full first dose at once. Leave the germs on skin and catheters alone.",
         "page": "1667–1671",
         "groups": [
           {
             "title": "",
             "items": [
-              "Avoid skin wound swabs and routine chronic-catheter urine cultures unless symptomatic urinary infection is suspected, and observe isolated delirium with bacteriuria while checking noninfectious causes."
+              "Do not swab skin wounds, and culture the urine of a patient with a long-term catheter only if you suspect a symptomatic infection. Delirium alone with bacteriuria: observe, and look for other causes."
             ]
           }
         ],
@@ -22795,14 +22795,14 @@
       },
       {
         "title": "Sepsis and endocarditis",
-        "mnemonic": "Sepsis Steals mind and life; Endocarditis Erases fever and whites — Echo via Esophagus.",
+        "mnemonic": "In old age endocarditis often has no fever and no high white count. Echo through the esophagus.",
         "page": "1671, 1673",
         "groups": [
           {
             "title": "",
             "items": [
               "Give vancomycin plus piperacillin-tazobactam or carbapenem ideally within 1 hour for septic shock or probable sepsis (within 3 hours for possible sepsis without shock), with a conditionally suggested initial mean arterial pressure target of 60 to 65 mm Hg in septic shock at 65 or older.",
-              "Endocarditis at 65 or older shows fever in 55% and leukocytosis in 25%, transesophageal echocardiography adds 45% yield, and empiric native therapy uses vancomycin plus ceftriaxone while prosthetic uses vancomycin plus gentamicin (± rifampin, which may be delayed)."
+              "Empiric native therapy uses vancomycin plus ceftriaxone while prosthetic uses vancomycin plus gentamicin (± rifampin, which may be delayed)."
             ]
           }
         ],
@@ -22811,7 +22811,7 @@
       },
       {
         "title": "Prosthetic joint infections",
-        "mnemonic": "Sixty splits Skin from Seeding; Culture before Cure; Function picks the Path.",
+        "mnemonic": "Early joint infection comes from the skin. Function, not age, decides on surgery.",
         "page": "1668, 1671, 1673–1675",
         "groups": [
           {
@@ -22826,7 +22826,7 @@
       },
       {
         "title": "Empiric antimicrobial regimens",
-        "mnemonic": "Vein Vancomycin Visits lungs, Oral stays in gut; Meningitis adds Ampicillin, Shiga gets Zero.",
+        "mnemonic": "Intravenous vancomycin treats the lungs, oral vancomycin only the gut. No antibiotic for Shiga toxin.",
         "page": "1672–1673",
         "groups": [
           {
@@ -22848,7 +22848,7 @@
       },
       {
         "title": "Gastrointestinal infection and C. difficile",
-        "mnemonic": "Vancomycin first in the exam, Fidaxomicin First now; Fulminant adds Metronidazole, Fecal transplant Fixes Relapse — Never test cure.",
+        "mnemonic": "Vancomycin first in the exam, fidaxomicin first now. Stool transplant for the relapse.",
         "page": "1672–1673, 1675",
         "groups": [
           {
@@ -22885,7 +22885,7 @@
       },
       {
         "title": "Tuberculosis in older adults",
-        "mnemonic": "Senior tuberculosis: Dull, Dizzy, Diffuse — One Draw dodges vaccine bias, Never splits Latent from Active.",
+        "mnemonic": "Old tuberculosis is dizzy and dull, not coughing. One blood test is enough.",
         "page": "1675",
         "groups": [
           {
@@ -22908,7 +22908,7 @@
       },
       {
         "title": "Fever of unknown origin",
-        "mnemonic": "Three weeks never shrinks; Giant cell ousts Lupus; Steroids Blind Biopsy and Scan.",
+        "mnemonic": "Fever that nobody explains in old age: think of giant cell arteritis. Steroids blind the biopsy and the scan.",
         "page": "1668, 1675–1676",
         "groups": [
           {
@@ -22940,7 +22940,7 @@
       },
       {
         "title": "Adult vaccines and travel",
-        "mnemonic": "Boost shots, Cocoon home, Unsure = Vaccinate; Yellow fever hits Sixfold at Sixty.",
+        "mnemonic": "Vaccinate the older person and the people around. Yellow fever vaccine is six times riskier.",
         "page": "1668, 1676",
         "groups": [
           {
