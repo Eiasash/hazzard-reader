@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1043",
+      "date": "2026-12-26",
+      "changes": [
+        "The explanations of 716 more past exam questions are new, so all 1,100 now read the same way: first what earns the credit and why, then each choice in turn. Questions that came back in another year say so.",
+        "Revision is new for 19 more chapters, among them Lung Cancer, Surgical Quality, Transitions of Care, Age-Friendly Care, Integrative Medicine and Social Workers. Two or three short lines stand under each memory hook.",
+        "Five limits that repeated a misprint of the book are right: the step test and the chair test in Falls, the gain that matters in Muscle Aging, the palliative consult in intensive care, and mammography after 75."
+      ]
+    },
+    {
       "version": "v1042",
       "date": "2026-12-26",
       "changes": [
