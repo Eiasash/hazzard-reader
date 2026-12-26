@@ -623,7 +623,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const lastDay=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',day:'2-digit',month:'2-digit',year:'numeric'});
     // The practice set's questions in their drawn order: a directory set lists them, any other set names them.
     function showSet(ids){
-      const byId=new Map(items.map(q=>[q.id,q])),rows=ids.map(id=>byId.get(id)).filter(q=>q&&(!params.has('weakDrill')||HazzardMCQ.inSyllabusMix(q)));
+      const byId=new Map(items.map(q=>[q.id,q])),rows=ids.map(id=>byId.get(currentId(id))).filter(q=>q&&(!params.has('weakDrill')||HazzardMCQ.inSyllabusMix(q)));
       if(directoryRun)directoryRows=rows;else sessionIds=rows.map(q=>q.id);
     }
 
@@ -1577,7 +1577,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            // Use the same assignment as the chapter filter and Progress.
            if(harrison)directoryMembers.set(chapter,directoryMembers.get('ima-harrison-22e-ch'+harrison[1])||new Set());
            const assigned=directoryMembers.get(chapter)||new Set();
-           items=crossChapter||!directoryMembers.has(chapter)?context.catalog:context.catalog.filter(q=>assigned.has(q.id));
+           // A sitting opened before an update keeps its cases, even when
+           // a case is now taught elsewhere. A fresh list uses only assigned.
+           const held=practiceSetRun?history.state?.practiceSet?.ids:directoryPick?history.state?.directorySession:null;
+           const resumed=Array.isArray(held)?new Set(held.map(currentId)):null;
+           items=crossChapter||!directoryMembers.has(chapter)?context.catalog:
+             context.catalog.filter(q=>assigned.has(q.id)||resumed?.has(q.id));
           // Each hydrated official item carries the same bibliography as the full reference map.
           evidence={study:context.evidence.study,studyPassages:context.evidence.studyPassages||{},questions:{...chapterData?.questions}};
         }else{
@@ -1668,7 +1673,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            const prior=directoryPick?history.state?.directorySession:null;
            if(prior){
              const byId=new Map(candidates.map(q=>[q.id,q]));
-             directoryRows=prior.map(id=>byId.get(id)).filter(Boolean);
+             directoryRows=prior.map(id=>byId.get(currentId(id))).filter(Boolean);
            }else{
              const selection=directory.restoreFilters(chapter,params,directoryRun?HazzardScreenResume.get('questions:bank'):null);
              if(selection.term)await directory.prepareSearch(candidates,selection.term);
