@@ -243,28 +243,19 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| ≥17 years | Competence presumption and Dying Patient Act minimum signing age | 2026, 2025, 2023, 2021, 2020 |
-| **≤6 months** | Dying patient cutoff: incurable life expectancy despite treatment | 2026, 2024, 2022 |
-| ≤2 weeks | Final-stage dying patient cutoff with multi-organ failure | 2026 |
-| 2 witnesses | Disinterested, non-proxy witnesses for Dying Patient Act forms | 2025, 2021 |
-| 2 criteria | Cumulative "close person" test: devotion plus continuous contact | 2025 |
-| ≤3 business days | Routine Administrator General approval for medical enduring power of attorney (EPOA) activation | 2024 |
-| 5 years | Maximum Dying Patient Act document validity before renewal | 2021 |
-| ≥18 years | Minimum age for Medical-only EPOA (Form D) | — |
-| ≤5 minutes | Often the time per advance care planning (ACP) step, across 4 steps | — |
-| 70%–99% | Symptomatic carotid stenosis range in the imaging review; confirm only if endarterectomy would be considered and change management (Hazzard: intra-arterial angiography; current practice: noninvasive confirmation, with digital subtraction angiography only for discordant results) | — |
-| 89% / 84% | Carotid Doppler ultrasonography (DUS) sensitivity / specificity (positive likelihood ratio [+LR] 5.6, negative likelihood ratio [−LR] 0.13) | — |
-| 95% / 93% | Contrast-enhanced magnetic resonance angiography (MRA) sensitivity / specificity (+LR 13, −LR 0.06) | — |
-| 77% / 95% | Carotid computed tomographic angiography (CTA) sensitivity / specificity (+LR 15, −LR 0.24) | — |
-| Capable refusal | Honor capable dying patient's refusal; gently encourage oxygen, food, fluids, routine, and palliative care | 2026 |
-| Final-stage care | Incapacitated final-stage dying patients (≤2 weeks) with significant suffering and a determined wish (§5) not to prolong life: withhold accompanying care and food, continuing fluids unless the responsible physician determines fluids cause suffering or harm (§17) | 2026 |
-| Physician or nurse | Explains Dying Patient Act directives before capable non-dying adults sign | 2025 |
-| Medical EPOA | Governs non-terminal incapacity; urgent hospital care accepts proxy consent before formal approval | 2024 |
-| Current wish | Capable dying patient's current explicit wish overrides prior advance directives | 2023 |
-| Responsible physician | Removes competence presumption; expired proxies guide consultation with a close person over a guardian | 2021 |
-| Continuous vs cyclic | Dying Patient Act forbids stopping continuous care if stopping could cause death, permits withholding cyclic dialysis; social workers witness medical EPOA | 2020 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Declaring a dying patient incompetent | Only the responsible physician does it, by a reasoned and documented decision. | <span class="exam-chip">2021, 2020</span> |
+| Stopping or not renewing treatment | The next cyclic session, such as dialysis, may be withheld.<br>Continuous care is not stopped if stopping could cause death. | <span class="exam-chip">2020</span> |
+| Dying patient and final stage | Dying: incurable, with at most 6 months to live despite treatment.<br>Final stage: several vital systems have failed, with at most 2 weeks to live. | <span class="exam-chip">2026, 2024, 2022</span> |
+| Food and fluids in the final stage | If the patient is not capable and did not want life prolonged, food may be withheld.<br>Fluids go on unless they cause suffering or harm. | <span class="exam-chip">2026</span> |
+| When the medical attorney decides | Only when the patient cannot understand the matter, as in delirium.<br>Urgent hospital care: the attorney consents before the formal approval. | <span class="exam-chip">2024, 2022, 2021, 2020</span> |
+| Wish of a capable dying patient | It overrides earlier directives. Honor a refusal, and gently encourage food and fluids.<br>An expired proxy still guides: consult the close person named in it. | <span class="exam-chip">2026, 2023, 2021</span> |
+| Who explains advance directives | A physician or a registered nurse. If the patient is already dying, a specialist physician. | <span class="exam-chip">2025, 2021</span> |
+| Signing the forms | From age 17, before 2 witnesses without any interest, who are not the proxy.<br>Valid for at most 5 years, and renewable. | <span class="exam-chip">2025, 2023, 2021</span> |
+| Signing a medical power of attorney | Before a lawyer, physician, nurse, social worker or psychologist. | <span class="exam-chip">2020</span> |
+| Who is a close person | Two conditions together: a family or emotional tie with devotion, and continuous contact that gave good knowledge of the patient. | <span class="exam-chip">2025</span> |
+| Carotid stenosis imaging, 70% to 99% | Contrast MR angiography: sensitivity 95%, specificity 93%. CT angiography: 77% and 95%. Doppler: 89% and 84%.<br>Confirm only if surgery would be considered. | <span class="study-source-link"><a href="?chapter=7#p112">p. 112</a>, <a href="?chapter=7#p113">p. 113</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=7#p109">Hazzard pp. 109–115</a>; Dying Patient Act 2005; Legal Capacity and Guardianship Law 1962; Ministry of Health and Administrator General guidance, 07.08.2023; European Society for Vascular Surgery carotid guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8ceb825522dee040d6bc0a79,mcq-7fbd59a824fc038d8fdb2a37,mcq-347194b95c71c6d4fcbb34f4,mcq-a5af01dd00d786e51c85ce5b,mcq-e72e8a76b8db84bd613defc5,mcq-ece2bd90f12d03c630b999f9,mcq-2420c29631c2ef60e0dcfac5,mcq-558754bdd0a7904a5c8cdd50,mcq-34851c7f12c60ea021445215,mcq-09467962fb342d44fd6b55fc,mcq-4f69e7c2f0d4c3517a8f1e6b,mcq-30ca809d5327e7a3f40fa96f,mcq-1491a19270cfe5e385a4c663,mcq-46770db589a259ce0b35d4b0,mcq-5ad0bdc999886ea23dd577f8,mcq-25977eff884454c1df2ec0a8,mcq-9356163afe4cd0cf36ad01a6">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

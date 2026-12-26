@@ -583,29 +583,18 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| 2 months | When to reassess a lump the woman had found, if you both agree that nothing can be felt now. |
-| ~20% | Malignancy risk: spontaneous single-duct bloody/serous nipple discharge in older women | — |
-| 6 months or more | Chronic pelvic pain lasts this long. A strictly gynecologic cause is uncommon in older women, except with advanced cancer. |
-| Up to 4%–5% | The cancer risk with vulvar lichen sclerosus, which is debated. Inspect at least once a year. |
-| ≥4 weeks | Moderate-strength topical steroid course for lichen sclerosus (now a potent one for longer, then maintenance) | — |
-| 3 months or more | How long unexplained vulvar pain must last to be called vulvodynia. |
-| pH >4.5 | Vaginal pH in genitourinary syndrome of menopause (GSM) | — |
-| 10 mcg | Vaginal estradiol tablet: nightly 2 wk, then twice weekly | — |
-| 7.5 mcg/day | Estradiol 2-mg vaginal ring release for 90 days | — |
-| <20 pg/mL | Serum estradiol ceiling on low-dose vaginal therapy (≈ 73 pmol/L, calculated) | — |
-| Age 65 or older | Stop cervical screening only in a low-risk woman with adequate negative tests. That means 3 negative Pap tests in a row, or 2 negative cotests, within 10 years, the latest within 5 years. |
-| 25 years or more | How long to keep screening after cervical intraepithelial neoplasia (CIN) 2 or worse. With HIV, screen every year indefinitely. |
-| ≤4 mm | Endometrial biopsy may be deferred in postmenopausal bleeding (now only after a single bleed without strong risk factors<span class="study-source-link">, ACOG, 2026</span>). Biopsy is preferred in older women or recurrent bleeding | — |
-| <4 cm³ | Average postmenopausal ovarian volume | — |
-| 3–6 months | When to repeat transvaginal ultrasound and CA-125 for a simple cyst under 10 cm, without symptoms and with a normal CA-125. |
-| 10 cm or larger | An ovarian cyst this size needs urgent referral, and so does a complex cyst or a high CA-125. |
-| 12 months | Amenorrhea for this long defines menopause. Afterward, estradiol is usually below 20 pg/mL, and FSH is most often above 70 mU/mL. |
-| >65 yr | Starting systemic hormone therapy is contraindicated (now an individual decision, with caution) | — |
-| About 6%–9% | The share of patients with a urethral diverticulum in whom cancer has been found. |
-| 1–3 months | Close pessary follow-up that less mobile or cognitively impaired patients may need | — |
-| 6 months | Maximum interval between pessary removals (current practice, NICE; Hazzard gives no interval) | — |
+| Bleeding after menopause | Endometrium 4 mm or less: biopsy may be deferred. Prefer biopsy in older women or with recurrent bleeding.<br>Now deferral is only for a single bleed without strong risk factors. | <span class="study-source-link"><a href="?chapter=36#p538">p. 538</a>, ACOG, 2026</span> |
+| Ovarian cyst after menopause | Simple, under 10 cm, no symptoms, normal CA-125: repeat ultrasound and CA-125 in 3 to 6 months.<br>10 cm or larger, complex, or a high CA-125: refer urgently. | <span class="study-source-link"><a href="?chapter=36#p540">p. 540</a></span> |
+| Stopping cervical screening | Age 65 or older and low risk. Needed: 3 negative Pap tests in a row or 2 cotests in 10 years, the latest within 5.<br>After a high-grade lesion: go on for 25 years or more. | <span class="study-source-link"><a href="?chapter=36#p536">p. 536</a>, <a href="?chapter=36#p537">p. 537</a></span> |
+| Systemic hormone therapy after 65 | Starting it is contraindicated. Now it is an individual decision, with caution. | <span class="study-source-link"><a href="?chapter=36#p540">p. 540</a>, NICE NG23</span> |
+| Lichen sclerosus | A topical steroid for 4 weeks or longer. Now a potent one, then maintenance.<br>Inspect at least once a year: the vulvar cancer risk is up to 4% to 5%. | <span class="study-source-link"><a href="?chapter=36#p533">p. 533</a>, EuroGuiDerm, 2024</span> |
+| Vaginal estradiol | Tablet of 10 μg: nightly for 2 weeks, then twice weekly.<br>Estring ring of 7.5 μg. Replace it every 90 days. | <span class="study-source-link"><a href="?chapter=36#p536">p. 536</a></span> |
+| Pessary follow-up | Less mobile or cognitively impaired patients may need close review every 1 to 3 months.<br>Now remove the pessary at least every 6 months. | <span class="study-source-link"><a href="?chapter=36#p545">p. 545</a>, NICE NG123, 2019</span> |
+| Breast lump or discharge | A lump that neither of you can feel: reassess in 2 months.<br>Spontaneous bloody or serous discharge from a single duct: cancer risk about 20%. | <span class="study-source-link"><a href="?chapter=36#p529">p. 529</a>, <a href="?chapter=36#p530">p. 530</a></span> |
+| Signs of menopause | 12 months without periods. FSH is then most often above 70 mU/mL.<br>Vaginal pH above 4.5 in the genitourinary syndrome of menopause. | <span class="study-source-link"><a href="?chapter=36#p527">p. 527</a>, <a href="?chapter=36#p534">p. 534</a></span> |
+| Long-lasting vulvar or pelvic pain | Vulvodynia: unexplained vulvar pain for 3 months or more.<br>Chronic pelvic pain: 6 months or more. The cause is seldom purely gynecologic, except in advanced cancer. | <span class="study-source-link"><a href="?chapter=36#p530">p. 530</a>, <a href="?chapter=36#p533">p. 533</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–545</a> · NICE guideline NG123, 2019 (pessary removal interval, not in Hazzard)</p>
 

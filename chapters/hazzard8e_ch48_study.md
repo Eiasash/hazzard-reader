@@ -268,23 +268,15 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| ≥ 24 h | Minimum inpatient admission for suspected elder mistreatment needing hospitalization (or immediate alternative protection) | 2026 |
-| ≥ 18 years | Minimum age defining adult family or co-resident responsible person | 2026, 2023 |
-| Up to 10% | The share of community-dwelling older adults who are mistreated each year. |
-| Nearly 50% | How many people with dementia are mistreated by caregivers, in several smaller studies. |
-| As few as 1 in 24 | The share of elder mistreatment cases that the authorities identify. |
-| Threefold | How much higher the risk of death is in victims of mistreatment. |
-| Over 5 cm | In one study, physically abused older adults more often had bruises this large, on the face, lateral right arm, or posterior torso. |
-| 22% vs 3% | Left cheek or zygoma injury: abuse versus accidental fall | — |
-| 15% vs 0% | Neck injury frequency: abuse versus accidental fall | — |
-| 6% vs 0% | Ear injury frequency: abuse versus accidental fall | — |
-| 5 + 1 items | Elder Abuse Suspicion Index (EASI) over 12 months; "yes" on Q2–6 prompts concern | — |
-| 0.47 and 0.75 | EASI sensitivity and specificity, validated only in cognitively intact primary care patients. |
-| Over 50% | The share of long-term care nursing aides who are hit by a resident each year. |
-| 20.2% | The share of nursing-home residents who had a mistreatment event involving another resident within one month. |
-| Caregiver-present silence | Refusal to answer while caregiver is present signals psychological mistreatment; interview patient alone | 2022 |
+| Suspected abuse or neglect | Report to the welfare officer or the police. Consent is not needed.<br>If hospital care is needed, admit for at least 24 hours.<br>Do not discharge before a safe solution. | <span class="study-source-link">MoH circular 22/03, s. 9, Penal Law §368D</span> · <span class="exam-chip">2026, 2023</span> |
+| Silence with the caregiver present | Refusing to answer while the caregiver is there points to psychological mistreatment. Interview the patient alone. | <span class="study-source-link"><a href="?chapter=48#p723">p. 723</a></span> · <span class="exam-chip">2022</span> |
+| Abuse or fall: where the injury is | Left cheek or zygoma: 22% in abuse, 3% in falls.<br>Neck 15% against 0%, ear 6% against 0%.<br>Bruises are more often over 5 cm. | <span class="study-source-link"><a href="?chapter=48#p722">p. 722</a></span> |
+| Elder Abuse Suspicion Index (EASI) | Five questions for the patient and one for the physician. A yes to any of questions 2 to 6 raises concern.<br>Sensitivity 0.47, specificity 0.75, tested with intact cognition. | <span class="study-source-link"><a href="?chapter=48#p722">p. 722</a></span> |
+| How common mistreatment is | Up to 10% of community-dwelling older adults each year.<br>Nearly 50% of people with dementia in several smaller studies.<br>As few as 1 in 24 cases are identified. | <span class="study-source-link"><a href="?chapter=48#p720">p. 720</a></span> |
+| Risk of death in victims | The risk of death is threefold higher in victims of mistreatment. | <span class="study-source-link"><a href="?chapter=48#p723">p. 723</a></span> |
+| Mistreatment in long-term care | Over 50% of nursing aides are hit by a resident each year.<br>20.2% of residents had a mistreatment event with another resident within 1 month. | <span class="study-source-link"><a href="?chapter=48#p725">p. 725</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a>; Rosen et al., Ann Emerg Med, 2020; Lachs et al., Ann Intern Med, 2016; MoH circular 22/03, s. 9 (24 h); Penal Law s. 368A (18 years)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-632ba530eb4611e16d60adfe,mcq-e8ba38432f0a33923c977eb3,mcq-e3c3ec0e57070e39c010d2fe">Asked 3x · 2026, 2023, 2022</a></p>

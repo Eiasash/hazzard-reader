@@ -185,7 +185,7 @@ title: Pooled European dementia incidence by age (per 1,000 person-years)
 90+ | 70 | p. 40
 ```
 
-Biomarkers indicate exposure, biological response, disease, or prognosis without proving causation. Epigenetic clocks trained to predict chronological age do not prove that altering the clock extends healthy life. Validated biomarkers require longitudinal prediction of clinical outcomes across independent cohorts.
+Biomarkers indicate exposure, biological response, disease, or prognosis without proving causation. Epigenetic clocks trained to predict chronological age do not prove that altering the clock extends healthy life. Validated biomarkers require longitudinal prediction of clinical outcomes across independent cohorts. Studies of telomeres in blood white cells are inconsistent. In a trial, fish oil and losartan changed neither interleukin-6 nor walking speed.
 
 Different measurements often capture sequential stages on one causal pathway rather than competing causes. A blood test captures current physiology, whereas gait speed integrates multisystem function. Neighborhood metrics reflect cumulative exposure. Repeated longitudinal measurements clarify whether a marker reflects baseline risk, early disease, or functional consequence.
 
@@ -193,7 +193,7 @@ Different measurements often capture sequential stages on one causal pathway rat
 
 Table 2-7 compares behavioral factors between middle-aged and older adults. Older adults report less current smoking and binge drinking, but more former smoking, routine checkups and immunization. Because these are cross-sectional survivor comparisons, differences reflect quitting, cohort history, and differential mortality alongside age.
 
-Education, income, neighborhood safety, and social networks strongly shape health behaviors and residual disability. Recommending outdoor walking fails when sidewalks are unsafe or transport is unaffordable. Conversely, accessible housing reduces disability for the same physical impairment.
+Education, income, neighborhood safety, and social networks strongly shape health behaviors and residual disability. Environment outweighs genetics across the first eight decades, though single-behavior effects appear to attenuate late in life as multimorbidity and resource losses accumulate. Recommending outdoor walking fails when sidewalks are unsafe or transport is unaffordable. Conversely, accessible housing reduces disability for the same physical impairment.
 
 Racial and ethnic comparisons reflect lifelong exposures, migration histories, and healthcare barriers rather than group identity. In clinical care, ask what concrete obstacle limits participation. In population research, define exposures and denominators clearly. That separates social barriers from age structure and survival bias.
 
@@ -213,25 +213,20 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 22.0 yr (to age 87) | Remaining life expectancy, Israeli women at age 65, 2018–2022 (men 19.4 yr); 23.0 and 20.2 yr in 2025 | 2026 |
-| ~2.5x | Emergency department (ED) visit rate at 85+ vs 65–74 (2022); 22.2% are repeat visits within a month of discharge | 2026 |
-| 23.3% | Share of all Israeli ED visits by adults aged 65+ | 2026 |
-| 86.4 yr vs 82.4 yr | Life expectancy at birth: Monaco (#1) vs Israel (#29) | 2025 |
-| 38.2% (>1/3) | General hospital admissions aged 65+ in 2022, triple their 12.4% population share (38.8% in 2023) | 2024 |
-| 27.0% → 19.7% → 17.3% | Income-supplement receipt (2005, 2018, 2024; men 67+, women 62+) | 2024, 2021 |
-| ~4 yr (84.8 vs 80.7 yr) | Female-over-male life expectancy gap at birth in Israel, 2022 (85.9 vs 81.4 yr in 2025) | 2023 |
-| >30% (37%) | Adults aged 75+ with severe difficulty walking or climbing stairs, 2020–2022 (37.4% in 2022–2024) | 2023 |
-| 75.2% (79.4% women, 68.4% men) | Adults aged 85+ eligible for the National Insurance long-term care (LTC) benefit (end of 2023; over half of 85+) | <span class="exam-chip">2022</span> |
-| 5.9% | Adults aged 85+ living in long-term care institutions. Among all 65+, 1.7% lived in long-term care institutions at the end of 2023 | <span class="exam-chip">2022</span> |
-| 21% deaths / 19% severe | 65+ share of traffic casualties vs ~12.8% population share | 2021 |
-| 30% (30.2%) | Older adults (65+) registered in municipal social services, 2015 | 2020 |
-| 26% (2015) → 34% (2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |
-| 12% couple / 5% single | 65+ living with children (48.9% couple only, 23.1% alone) | 2020 |
-| Under 0.6 m/s, or unable to walk 400 m | Dismobility as some experts define it. The Short Physical Performance Battery (SPPB) uses a 4 m walk. | — |
-| About 20% over 2.6 years | Fall in the risk of major mobility disability with structured exercise in at-risk older adults (Lifestyle Interventions and Independence for Elders (LIFE) trial). | — |
-| 21.8% (rising) | Labor force participation at 65+ in 2025, rising as income-supplement receipt fell | 2021 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Income supplement and work | The share of older people who receive an income supplement is falling.<br>21.8% of those 65 and older are in the labor force. | <span class="exam-chip">2024, 2021</span> |
+| Emergency department visits | From 85: about 2.5 times the rate of ages 65 to 74.<br>People 65 and older make 23.3% of all visits (2022). | <span class="exam-chip">2026</span> |
+| Road casualties | Older people are a larger share of those killed or severely injured than of the population. | <span class="exam-chip">2021</span> |
+| Life expectancy at 65 in Israel | The exam: a woman of 65 reaches about 87.<br>Now: women have 23.0 more years, men 20.2. | <span class="exam-chip">2026</span> |
+| Hospital admissions after 65 | More than a third of all admissions.<br>Now 38.8% (2023). | <span class="exam-chip">2024</span> |
+| Long-term care benefit after 85 | The exam: over half receive it.<br>Now 75.2%: women 79.4%, men 68.4%. | <span class="exam-chip">2022</span> |
+| Life expectancy at birth | Women outlive men by about 4 years. Now 85.9 against 81.4.<br>Monaco leads with 86.4 years. Israel: 82.4 years, place 29. | <span class="exam-chip">2025, 2023</span> |
+| Trouble walking after 75 | More than 30% find walking or stairs very hard. Now 37.4%. | <span class="exam-chip">2023</span> |
+| How older people live | In long-term care: 5.9% of those 85 and older. Of all from 65, 1.7%.<br>As a couple with children 12%, as a single parent 5%.<br>Alone 24%: women 32%, men 14%. | <span class="exam-chip">2020</span> |
+| People 80 and older among the old | The exam: 26% of those 65 and older, rising to 34% by 2035. | <span class="exam-chip">2020</span> |
+| Social services | About 30% of older people are registered with social services departments. | <span class="exam-chip">2020</span> |
+| Leading cause of death | Cancer, ahead of heart disease, at 65 and older. | <span class="study-source-link">Statistical Yearbook, 2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; Myers-JDC-Brookdale Statistical Yearbooks (2024, 2025); Brookdale 2018 Elderly 65+ in Israel Facts &amp; Figures; Israel Central Bureau of Statistics (CBS 344/2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -248,7 +243,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 ### הסדרי מגורים, מוסדות, שירותי רווחה ומצב כלכלי ותעסוקתי
 
-<span id="ch2s-il-living" data-practice-ids="mcq-ba59a9ce44a01ad7c2566471" data-reader-metadata="exam"></span>בשנת 2025 התגוררו כ־**4%** מבני 65 ומעלה במוסדות, מהם כ־67% בבתי אבות ובדיור מוגן. בקרב הגרים במשקי בית, מגורים לבד שכיחים יותר אצל נשים. בשנת 2022 גרו כ־12% (11.6%) במשק בית של זוג עם ילדים. כ־5% (4.9%) גרו במשק בית של הורה יחיד עם ילדים.
+<span id="ch2s-il-living" data-practice-ids="mcq-ba59a9ce44a01ad7c2566471" data-reader-metadata="exam"></span>בשנת 2025 התגוררו כ־**4%** מבני 65 ומעלה במוסדות, מהם כ־67% בבתי אבות ובדיור מוגן. בקרב הגרים במשקי בית, מגורים לבד שכיחים יותר אצל נשים. כ־24% מבני 65 ומעלה גרו לבד: כ־32% מהנשים לעומת כ־14% מהגברים. בשנת 2022 גרו כ־12% (11.6%) במשק בית של זוג עם ילדים. כ־5% (4.9%) גרו במשק בית של הורה יחיד עם ילדים.
 
 בשנת 2025 היו כ־201,200 בני 65 ומעלה רשומים בשירותי הרווחה, ולכ־90% מהם נזקקות מוגדרת. בשנת 2015 היו כ־30% רשומים במחלקות לשירותים חברתיים, לפני העברת גמלת הסיעוד לביטוח הלאומי. בשנת 2025 השתתפו בכוח העבודה 21.8% מבני 65 ומעלה. <span id="ch2s-il-income" data-practice-ids="mcq-b43997ccbaf4ab24fb543218 mcq-53129c84f608ac807da5bc14" data-reader-metadata="exam"></span>שיעור מקבלי השלמת ההכנסה ירד מ־27.0% ב־2005 ל־19.7% ב־2018 ול־17.3% ב־2024.
 

@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1045",
+      "date": "2026-12-26",
+      "changes": [
+        "Revision is new for the last nine chapters: Legal Issues, Gynecologic Disorders, Elder Mistreatment, Demography, Decision Making, Community Care, The Patient Perspective, Anesthesia and Sexuality. All 108 chapters now have the short form, with what to act on first and the exam years beside it.",
+        "In Demography, Legal Issues and Community Care the exam's number stands first and today's number after it.",
+        "Signs in short lines are written out as words, and a weight loss that needs evaluation now says which limit belongs to which chapter."
+      ]
+    },
+    {
       "version": "v1044",
       "date": "2026-12-26",
       "changes": [
