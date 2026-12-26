@@ -21266,42 +21266,6 @@
       "firstSix": "Obstruction can be present without radiologic",
       "sha256": "c01b72d84bbf5a99e037e1660f29c01b33fd79dbc95d5bc21d41bbd2d4b013a2"
     },
-    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/opening@078e9116a96c74fe65d823f76c1a743824782ae440c8b799ab2e811cdce1f6ee": {
-      "firstSix": "If a FIM activity does not",
-      "locator": "PDF p. 44",
-      "sha256": "05b6d1abaa1b84a741272164887d5796f751e43dfc32be4209d3dbcb512ba517",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/option/0@f3c172b89d24eeede40836a07b134bf07b4ac2d9c96e32aaadeb5e8ca016c834": {
-      "firstSix": "If a FIM activity does not",
-      "locator": "PDF p. 44",
-      "sha256": "05b6d1abaa1b84a741272164887d5796f751e43dfc32be4209d3dbcb512ba517",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/option/1@cb9e3d1dbd1aae8e56beee4062bcc7922e704d0e56cf2336961e12491f203725": {
-      "firstSix": "Can code 0 Activity does not",
-      "locator": "PDF p. 46",
-      "sha256": "0edab00305d45a97c145acd9f2b52b52a6794165dafbe105a7c232f69f9bbbb8",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/option/2@11d12da61aaf6aa466518a878da37c5d26e846309d59915d7eb24a0860fbcac3": {
-      "firstSix": "Please note that the mode for",
-      "locator": "PDF p. 43",
-      "sha256": "9b47f6a94adfb92d3ba427123ff83d86dc5bce4ef2ee6829abdf83db5906e04d",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/option/3@df5fd17e6260222a3316f3f4032505578517dad721643e7b6b3679c90dd99701": {
-      "firstSix": "For certain FIM items a code",
-      "locator": "PDF p. 44",
-      "sha256": "034fdc65b69b633ebffbe03f1d557d8354322b13efc7417b3336dcc195ffd41d",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/trap@f7881ca32151ccb28adae01f840a5fa3537c1721c2f14a2aa07ded00cdf7cf0a": {
-      "firstSix": "If a FIM activity does not",
-      "locator": "PDF p. 44",
-      "sha256": "05b6d1abaa1b84a741272164887d5796f751e43dfc32be4209d3dbcb512ba517",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
     "question/mcq-0bd942603a4753f851e6aede/opening@860f8e6860615ede1dc8440617468f20262e91187302fd2300010207d11a8bab": {
       "source": "Hazzard 8e",
       "locator": "p. 1609",
@@ -137657,42 +137621,6 @@
       "locator": "section: Radiological Features of UIP",
       "sha256": "7a3153b26fe9d026746e359e9101e0c58ae586e794090b86b0ef61555f7dab6d",
       "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
-    },
-    "question/mcq-8189ba5dc91eed96d307ed2b/opening@77e72274a70ebc2c2ebd25865e12f49a32c1e4bff295fd9ce5be9aef986a2b2e": {
-      "firstSix": "In such cases you should code",
-      "locator": "PDF p. 44",
-      "sha256": "ba2076c9fa2fcbd0e2b71a03c24639bf9b0d4a1d081d7b95e99935666c98a8e3",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-8189ba5dc91eed96d307ed2b/option/0@3712b0557973853725e7ff2d8441d79b8de7f4cb440e2b5e890a8b9d893230ff": {
-      "firstSix": "The mode of locomotion for the",
-      "locator": "PDF p. 44",
-      "sha256": "a58961e4acb7e033560d6b233576a09e7ed949fac4ed80f78760f7a72d6930f8",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-8189ba5dc91eed96d307ed2b/option/1@12200a135a5cc4ddc3cb66851fed1bb51e9745b9a68243ffffdd7fd8b4e08adc": {
-      "firstSix": "Some patients may change the mode",
-      "locator": "PDF p. 44",
-      "sha256": "25fbb488a9d3623aa796efb2622629030351c383ee52f2b6ba0bee199284565f",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-8189ba5dc91eed96d307ed2b/option/2@823ab33e1443752ed3a85430e3737ce4a75aea62a910cfad5aec6f8984a3c13e": {
-      "firstSix": "If at discharge the patient uses",
-      "locator": "PDF p. 44",
-      "sha256": "b70be078db684e3eeb58640999eff125f3ddb12f121cb1d46d649106a6edb032",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-8189ba5dc91eed96d307ed2b/option/3@23a86d3b73df763677488db6f687bd9f7ad43acc4f443474a80e7465a5ec4783": {
-      "firstSix": "If the patient changes the mode",
-      "locator": "PDF p. 79",
-      "sha256": "72c593fae0ef5a5a40ec6898e718c08bac6906ac3cd7596fcba491d1c7d62322",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
-    },
-    "question/mcq-8189ba5dc91eed96d307ed2b/trap@88efc072532fc5461b0b29263c5ec2516cb5059bf3621e1ae61ed7e3aae336d1": {
-      "firstSix": "The mode of locomotion for the",
-      "locator": "PDF p. 44",
-      "sha256": "a58961e4acb7e033560d6b233576a09e7ed949fac4ed80f78760f7a72d6930f8",
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
     },
     "question/mcq-81988966178bdb50332960b9/opening@60e9e940ac3b82091d20e9c3ca646913f37444fca56cd216bbaca4abc0089a6a": {
       "source": "Hazzard 8e",
@@ -384199,66 +384127,6 @@
       "firstSix": "Patients fail the screening if they",
       "sha256": "3d56ea9098bd5d8ff624b131d90194c67fb02570dd4541b59d19c1a98c56ceff"
     },
-    "study/24s/row/5a1cd4b906cae02a0017@60d5287debfe559f83f26699a4d96edded2f686c111831a6f5d7b1358050382b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 334",
-      "firstSix": "The most effective preparations appear to",
-      "sha256": "2593c8d2398c4726394031a9150133695909521b9c1bdaeeb8d01bdc5c493f4a"
-    },
-    "study/24s/row/5a1cd4b906cae02a0017@b17a056e459b6f9cf861159b1580e1bb34362c71f787a267a25e4a61f1e88ce0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 332",
-      "firstSix": "The recent Omega-3 Fatty Acids in",
-      "sha256": "f421de181688933ff66190e5caa4a8889e76b92003b3d78d46ce96bbb4470dcf"
-    },
-    "study/24s/row/5a1cd4b906cae02a0017@90d0c6151b5c35f12ce2d8f5fd6a799e2fe22285d1dd696f47c7971fd28b1b91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 332",
-      "firstSix": "There is mixed evidence regarding vitamin",
-      "sha256": "02beb7c7bdd662a5234dbdef354daeb86d9dd604a34fd2d06e88cb742e271ee0"
-    },
-    "study/24s/row/5a1cd4b906cae02a0017@81bbeaf3175cf44df2f03b3347b846b90da075e243a931fa220de353738ef397": {
-      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Contributor either withdrew or was engaged",
-      "sha256": "4a7a228498771d34af8436a03e961d09aa0708b5bf115aae97bf8d62b9b0869f"
-    },
-    "study/29s/sentence/c252248b418921930bfd@c252248b418921930bfdb76183fc79a9fb1954443467993c11377d6ebb38936d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 402",
-      "firstSix": "Forty-six percent of patients had increased",
-      "sha256": "9b999cc17d98e0306a647b6ec936cb91f1ae0205adb208d5647b5c6ea06f0e90"
-    },
-    "study/91s/sentence/0a589b34f0015aab5f9b@0a589b34f0015aab5f9b22efe9b17003a6ec93db788b30b7fabc32181835336d": {
-      "firstSix": "Squamous cancers have a much higher",
-      "locator": "p. 629",
-      "sha256": "404cd04e68ed0a7e1a9e47efe1100c7006df5fbdb1db560df01df1db1b1f2ffb",
-      "source": "Harrison 22e"
-    },
-    "study/91s/row/02cba46911b187caaa38@20c5d181c211495cf40c86091b05156b23620a991e2579b08b850403488954a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1430",
-      "firstSix": "TABLE 91-3 FIRST-LINE TREATMENT FOR PATIENTS",
-      "sha256": "e634725a5d6c86e7252172cf5dd7e6b0542b05e80008ef6f0a5a4dae24a51c48"
-    },
-    "study/20s/row/9c08a3a2d4a53c164600@f1a97acbc30432058088cc7b06b89a07cd710a2e0314f547d56ece05effd013b": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "א14 בגיר של המטופל לפי סדר",
-      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
-    },
-    "study/20s/row/9c08a3a2d4a53c164600@dcc18c2fa9af7273d72c5f62c77d15bc5a3f89177d17e9c62266226a4135cf82": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "של קופת החולים או מי שהוא",
-      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc"
-    },
-    "study/20s/row/9c08a3a2d4a53c164600@f14efde6d3752848e5551b98121235dd148c96e8fa152f5ca59498b64da84363": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "של קופת החולים או מי שהוא",
-      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc"
-    },
     "question/mcq-18b0ad7f9e472a626caf7cbe/option/0@e2fb9035a49e7552566d0bff826f7427393378d2cee1a4374152e6a9912b7f9d": {
       "source": "Hazzard 8e",
       "locator": "p. 375",
@@ -452047,43 +451915,51 @@
     },
     "study/16s": {
       "issue": "revision-2612/r10/16s",
-      "change": "f6dfb031c4837235a9f24a8da2cae83faa930da7e411c83d40968cef3b39e21b"
+      "change": "50138945d500f1c27fac3ec744f2e82a214275dba6975417f44ca0c8e02fa4de"
     },
     "study/20s": {
       "issue": "revision-2612/r12/20s",
-      "change": "5d0f8e63fdd5871af8e0d22b683d59ca502577244603d660062df4660ac70994"
+      "change": "8ca2de685aa3584d7ddebac55524d130692f4ec8f2551f19d1f30fcb3eed2ee0"
     },
     "study/24s": {
       "issue": "revision-2612/r12/24s",
-      "change": "c749594703aed0e713e061678eda927f890fcf236032ff2f14e1ae70dae086ca"
+      "change": "4d0276ef992776cd0f29fd4c7a49b083d337269ad801474861c2b2200453dab3"
     },
     "study/29s": {
       "issue": "revision-2612/r12/29s",
-      "change": "7022fb3cee6031feb3c34b1281b49b27bb0581191c18c297dc81687b80eb5d55"
+      "change": "2f5b1a12082db6ed4a65cb3f5d1e9977eb044c12783837605d1f0f56c379c3e4"
     },
     "study/30s": {
       "issue": "revision-2612/r7/30s",
-      "change": "15aeba9381e8d5d277a5a3ee2931970f0f4d49c45a3d416f1e6b04340e383010"
+      "change": "4197e1991da8305c4c6e5537146c4b7ec07ed9ebca2e0a0796844885861ddeb8"
     },
     "study/32s": {
       "issue": "revision-2612/r11/32s",
-      "change": "7f02ed86ec848bab3cef743ceec9c31c30b8ffda6f17d276b3d358d41208216f"
+      "change": "12d1ca6a914750a96ec2592894ff4c9be4b8f1045aaf5eb0f614237243e1db1a"
     },
     "study/64s": {
       "issue": "revision-2612/r9/64s",
-      "change": "6664f975d0d95847180ed47164b69c07d65b2810ce40d979ffaf539842fced11"
+      "change": "139b32329dc8f89acf36c28a4209df11b64cc461d10c07da0a658b1f72b73d9d"
     },
     "study/79s": {
       "issue": "revision-2612/r9/79s",
-      "change": "1fb3e8aaa9a08e92d624ff78113e78dafda14c40a85e53f0baf1c18c02a49d44"
+      "change": "3b13185265c165c3e7737f4887aa1aacbc4ffaed5204941d3015b76bfd09da86"
     },
     "study/89s": {
       "issue": "revision-2612/r9/89s",
-      "change": "0b98e9c8a6572bc2fafe73b7e9b4b537727f2f473d89c8cb824c8af349aa6eb6"
+      "change": "90daedc421c8bec6c12d80dae609efe43619d4b4688c55c7b9bf8c2ad6d72c6b"
     },
     "study/91s": {
       "issue": "revision-2612/r12/91s",
-      "change": "b1232d840033737ad09ad51d55e64b747283a9f8c1101af9de3d890a5ef49685"
+      "change": "4f1ae1bdcb51b7dc292e69da8ec83183a17cc2e52cc337fbfbef961c584ef21c"
+    },
+    "question/mcq-8189ba5dc91eed96d307ed2b": {
+      "issue": "retired-twin/mcq-8189ba5dc91eed96d307ed2b",
+      "change": "69ca6e0638209f41958dde0a9c31add719f77a1a7e0e4a0a361ea1b06ad12aeb"
+    },
+    "question/mcq-0bc4d0d7bc07e2c40b08b7ec": {
+      "issue": "retired-twin/mcq-0bc4d0d7bc07e2c40b08b7ec",
+      "change": "e7a6ad7cec38ce9dbc9ed0e097bf6957041301b5f1809a40262150a89472d425"
     }
   }
 }
