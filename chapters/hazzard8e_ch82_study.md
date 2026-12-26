@@ -89,7 +89,7 @@ Each method for calculating estimated glomerular filtration rate (eGFR) or measu
 ```flow
 Interpret serum creatinine alongside age-related sarcopenia: falling muscle mass masks falling GFR so baseline creatinine stays steady, while along the hyperbolic curve small early creatinine rises reflect steep GFR loss (p. 1268)
 Is serum creatinine rising/upper-normal, or is precise GFR needed for renal drug dosing in a frail elder (pp. 1268–1269)?
-yes: Treat it as real loss of filtration and adjust renal drug doses. Low muscle mass can mislead the formulas. Cockcroft–Gault probably overestimates GFR in frail older women. MDRD was built on people aged 18 to 70. Cystatin C does not depend on muscle. A 24-hour urine creatinine clearance gives the most reliable results. It beats the formulas in the very old and frail. It overestimates GFR, because the tubule secretes creatinine.
+yes: Treat it as real loss of filtration and adjust renal drug doses. Low muscle mass can mislead the formulas. Cockcroft–Gault probably overestimates GFR in frail older women. MDRD was built on people aged 18 to 70. It was never validated in the very old or frail. Cystatin C does not depend on muscle. A 24-hour urine creatinine clearance gives the most reliable results. It beats the formulas in the very old and frail. It overestimates GFR, because the tubule secretes creatinine.
 no: Continue routine renal monitoring and nephrotoxin avoidance, remembering normal serum creatinine does not exclude age-related GFR decline (p. 1268)
 ```
 
@@ -263,7 +263,7 @@ Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and 
 ```flow
 Serum K above 5.3 mEq/L counts as hyperkalemia. In a well patient, first rule out a false high value with a plasma K. Hemolysis or very high platelet or white cell counts can cause it. Get an urgent ECG and examination, but a normal ECG never excludes danger.
 ECG conduction delay, bradycardia, or severe hyperkalemia present (p. 1271)?
-yes: Give IV calcium gluconate first. It acts at once, only for a short time, and does not lower K. Then move K into cells with IV insulin or an inhaled beta-agonist. Insulin works fastest, within 15 minutes. Then remove K with a loop diuretic (if the kidneys allow), exchange resins, or dialysis.
+yes: Give IV calcium gluconate first. It steadies the heart muscle cells at once, but only for a short time, and does not lower K. Then move K into cells with IV insulin or an inhaled beta-agonist. Insulin works fastest, within 15 minutes. Then remove K with a loop diuretic (if the kidneys allow), exchange resins, or dialysis.
 no: Without symptoms or danger, stop the culprit drugs and hydrate. Culprits include RAAS blockers, NSAIDs, and TMP-SMX with spironolactone. Also think of adrenal insufficiency.
 ```
 

@@ -132,7 +132,7 @@ Provide clear anticipatory guidance on pain and anesthesia. Pair this guidance w
 **Algorithm — preoperative geriatric vulnerability screening (pp. 372–377)**
 
 ```flow
-Judge frailty and gait speed, not age alone. -> Ask about weight loss of more than 10% in 6 months or 5% in 1 month, and about falls.
+Judge frailty and gait speed, not age alone. -> Ask about weight loss of more than 10% in 6 months or 5% in 1 month, and about even one fall in the last 6 months.
 Do the four-question Short Simple Screening Test, a Mini-Cog, and a screen for mood and substance use.
 Are any frailty, nutritional, functional, fall, cognitive, or mood vulnerabilities detected (p. 374)?
 yes: Do the full assessment of daily activities, nutrition, cognition and falls. Agree on goals with the patient and the surrogate, and plan prehabilitation and recovery support. Then assess the cardiac and pulmonary risk.
@@ -391,7 +391,7 @@ In practice, omit the DOAC for 1 day before a low-bleeding-risk procedure and 2 
 ```flow
 Weigh the bleeding risk, the risk of thrombosis and the renal function. Put off elective surgery for at least 3 months after a DVT or PE.
 Is the patient on warfarin, and not on a DOAC?
-yes: Hold four doses, so that the INR falls below 1.5. Measure the INR on the day of surgery. After a recent clot, bridge with LMWH and stop it 24 hours before surgery.
+yes: If the INR goal is 2.0 to 3.0, hold four doses, so that the INR falls below 1.5. With a goal above 3.0, it may take longer. Measure the INR on the day of surgery. After a recent clot, bridge with LMWH and stop it 24 hours before surgery.
 no: Stop the DOAC 1 to 4 days before surgery. No heparin bridge is needed.
 Make sure that the bleeding has stopped before you restart the anticoagulant.
 ```
@@ -462,7 +462,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 | Clopidogrel hold | After coronary stenting: stop **5–7 days** if interrupted (or continue in selected patients), intravenous antiplatelet bridge only for selected high-risk patients, keep aspirin unless catastrophic bleeding | [AHA/ACC guideline](?chapter=27#ch27-clopidogrel) · <span class="exam-chip">2022</span> |
 | Stress-testing cutoff | **<4 metabolic equivalents (METs)** or unknown + elevated risk: pharmacologic imaging only if altering care (<1% MACE or ≥4 METs proceeds) | <span class="study-source-link">[AHA/ACC guideline, 2026](?chapter=27#ch27-stress-imaging)</span> · <span class="exam-chip">2022</span> |
 | Revised Cardiac Risk Index (RCRI) | Creatinine **>2.0 mg/dL** (≈ 177 µmol/L, calculated) = 1 of 6 points, prediabetes and isolated right bundle-branch block = 0 | [Lee et al., Circulation, 1999](?chapter=27#ch27-rcri) · 2021 |
-| Padua score for venous thromboembolism (VTE) in medical patients | A score of 4 or more is high risk, with 32-fold more VTE. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
+| Padua score for venous thromboembolism (VTE) in hospitalized medical patients | A score of 4 or more is high risk, with 32-fold more VTE. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
 | Padua: 3 points each | An earlier VTE. Immobility for 3 days or more. Thrombophilia. Active cancer. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> |
 | Padua: 2 points or 1 point | Trauma or surgery in the last month gives 2. One point each: age 70 or more, heart or lung failure, myocardial infarction or stroke, infection or rheumatologic disease, obesity and hormones. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> |
 | Cardiac deaths | The heart causes an estimated 25% to 30% of all perioperative deaths. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a></span> · <span class="exam-chip">2020</span> |

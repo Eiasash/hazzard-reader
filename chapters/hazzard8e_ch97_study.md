@@ -193,7 +193,7 @@ Patients taking higher maintenance doses (above 10 mg prednisone or 1 mg dexamet
 Every day: 15–20 mg of hydrocortisone in all, in the morning and at lunchtime. The patient wears an alert bracelet and keeps a kit at home with 100 mg for injection. In primary disease, add fludrocortisone if hypotension or hyperkalemia persists.
 Is there severe vomiting, no oral intake, intensive care or major surgery?
 yes: For vomiting or no oral intake, give hydrocortisone 100 mg IM at once. In intensive care or major surgery, give stress doses.
-no: In a high fever, triple the hydrocortisone to 60 mg a day for 3 days. Get medical help if it is not better after 3 days. Prednisone of 10 mg a day or less follows the same rule; above that no increase is needed.
+no: In a high fever, triple the hydrocortisone to 60 mg a day for 3 days. Get medical help if it is not better after 3 days. Long-term prednisone of 10 mg a day or less follows the same rule; above that no increase is needed.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1531">Hazzard p. 1531–1532</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; Endocrine Society primary adrenal insufficiency guideline (Bornstein et al., J Clin Endocrinol Metab, 2016); ESE/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline (Beuschlein et al., 2024)</p>
@@ -388,7 +388,7 @@ For nonsurgical candidates, maintain hydration and avoid thiazides and immobiliz
 ```flow
 Measure the corrected calcium again, together with intact PTH.
 Is PTH high or inappropriately high-normal?
-yes: Primary hyperparathyroidism is most likely. Check the 24-hour urine calcium and the vitamin D level. Refer to a surgeon when there are symptoms or one of the limits for surgery is passed. Otherwise check calcium, creatinine and eGFR every year, and DXA every 1 to 2 years.
+yes: Primary hyperparathyroidism is most likely. Check the 24-hour urine calcium and creatinine, to rule out familial hypocalciuric hypercalcemia, and the vitamin D level. Refer to a surgeon when there are symptoms or one of the limits for surgery is passed. Otherwise check calcium, creatinine and eGFR every year, and DXA every 1 to 2 years.
 no: With a low PTH, look for malignancy such as multiple myeloma, vitamin D excess or a culprit drug.
 ```
 
@@ -538,7 +538,7 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 | Adrenal insufficiency from age 65 | The incidence is about 100 per 100,000, and may be higher from age 85. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> |
 | Adrenal incidentaloma | Found on about 4% of abdominal CT scans. Below 10 Hounsfield units, malignancy and pheochromocytoma are excluded. Above 4 cm, malignancy is more likely. Growth of less than 5 mm in 12 months makes it very unlikely. | <span class="study-source-link"><a href="?chapter=97#p1532">p. 1532</a></span> |
 | Primary aldosteronism | It causes 5% to 10% of hypertension. Suspect it with three or more drugs or spontaneous hypokalemia. | <span class="study-source-link"><a href="?chapter=97#p1533">p. 1533</a></span> |
-| Testing for aldosteronism | Draw blood after at least 2 hours out of bed. Stop spironolactone 4 weeks before. Typical is an aldosterone above 10 ng/dL with a renin below 1 ng/mL/hour. Above 20 with severe hypertension and spontaneous hypokalemia, consider an endocrinologist, for possible surgery. | <span class="study-source-link"><a href="?chapter=97#p1533">p. 1533</a></span> |
+| Testing for aldosteronism | Draw blood after at least 2 hours out of bed. Stop spironolactone 4 weeks before. Typical is an aldosterone above 10 ng/dL with a renin below 1 ng/mL/hour. With an aldosterone above 20 ng/dL, severe hypertension and spontaneous hypokalemia, consider an endocrinologist, for possible surgery. | <span class="study-source-link"><a href="?chapter=97#p1533">p. 1533</a></span> |
 | Pheochromocytoma | Fewer than 5 per million a year. It seems more common after age 50. | <span class="study-source-link"><a href="?chapter=97#p1533">p. 1533</a></span> |
 | Diagnosing male hypogonadism | Symptoms plus a low morning testosterone on at least two occasions, preferably fasting. Age, obesity and some drugs change the binding protein, so then measure free testosterone. LH and FSH show whether the testes or the pituitary are at fault. | <span class="study-source-link"><a href="?chapter=97#p1533">p. 1533</a></span> |
 | Testosterone: when to be careful | Prostate-specific antigen (PSA) above 4.0 ng/mL, hematocrit above 50, International Prostate Symptom Score (IPSS) above 19, or a myocardial infarction or stroke within 6 months. | <span class="study-source-link"><a href="?chapter=97#p1534">p. 1534</a></span> |

@@ -106,11 +106,11 @@ For arthroplasty after a femoral-neck fracture, a cemented stem is recommended<s
 **Occult fracture evaluation and surgical repair flow**
 
 ```flow
-After a fall on the hip, look for pain, a short leg turned outward, and a patient who cannot stand on it. Some with a nondisplaced fracture still walk.
+After a fall on the hip, look for pain, a short leg turned outward, and a patient who cannot stand on it. Pain when the leg is gently rolled also points to a fracture. Some with a nondisplaced fracture still walk.
 Take a plain X-ray. If it is normal but the pain goes on, do an MRI, which finds more than CT.
 Is the fracture in the femoral neck, inside the capsule?
 yes: A nondisplaced fracture is fixed in place, or treated without weight bearing. When the bone is displaced, the joint is usually replaced. In an active patient a total hip replacement gives better results.
-no: Here the blood supply is plentiful, and the bone heals well after internal fixation.
+no: Between the trochanters the blood supply is plentiful, and the bone heals well after internal fixation. Most often this is a hip plate and screw, or an intramedullary hip screw.
 After the repair, let the patient put full weight on the leg as tolerated.
 ```
 
@@ -426,7 +426,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | Subtrochanteric fracture | It lies within 5 cm below the lesser trochanter. It is fixed with an intramedullary nail. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a>; nail: Bhandari 2017</span> · <span class="exam-chip">2020</span> |
 | Who breaks a hip | The average age is 82 years. Men are 25% to 30% of the patients. | <span class="study-source-link"><a href="?chapter=53#p793">p. 793</a></span> |
 | Lifetime risk of a hip fracture | Of those who reach 85, about 19% of women and 12% of men. Of those who reach 90, 30% of women and 20% of men. | <span class="study-source-link"><a href="?chapter=53#p793">p. 793</a></span> |
-| What patients die of | Heart disease kills about four times as often as in people without a fracture. Stroke and chronic obstructive pulmonary disease kill three times as often. In one study, men died more often of infection. The fracture itself brings nine extra deaths per 100 patients in the first 4 years. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a></span> |
+| What patients die of | Heart disease kills about four times as often as in people without a fracture. Stroke and chronic obstructive pulmonary disease kill three times as often. In one study, men with a hip fracture died far more often of septicemia and pneumonia in the first 2 years than men without one. In women, as compared with equally impaired women without a fracture, the fracture itself brings nine extra deaths per 100 in the first 4 years. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a></span> |
 | Where the bone breaks | About half are in the femoral neck, inside the capsule. The other half are between the trochanters, outside it. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a></span> |
 | Delirium after repair | It affects up to 60% of patients. A proactive geriatric consultation cut it by a third, and severe delirium by half, in one study. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795</a></span> |
 | Body composition in women | Within 2 months they lose 3% to 6% of their muscle. Over the year fat mass rises by 3% to 4%. | <span class="study-source-link"><a href="?chapter=53#p796">p. 796</a></span> |

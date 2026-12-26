@@ -5019,7 +5019,7 @@
           {
             "title": "",
             "items": [
-              "Changes of the upper gut with age raise the risk of aspiration around surgery: hiatal hernia, a weak lower esophageal sphincter, slow gastric emptying and reflux."
+              "Changes of the upper gut with age may raise the risk of aspiration around surgery: hiatal hernia, a weak lower esophageal sphincter, slow gastric emptying and reflux. A stroke may raise it too."
             ]
           }
         ],
@@ -21156,7 +21156,7 @@
           {
             "title": "",
             "items": [
-              "Exam trap: Even a patient on low-dose prednisone needs more on sick days. Only above 10 mg of prednisone or 1 mg of dexamethasone a day is no increase needed.",
+              "Exam trap: Even a patient on low-dose prednisone needs more on sick days. Only above 10 mg of prednisone or 1 mg of dexamethasone a day do sick days need no increase. Intensive care and major surgery still need stress doses.",
               "Exam trap: Unexplained shock after surgery or trauma in a patient on long-term steroids suggests adrenal crisis. Give hydrocortisone 100 mg IV or IM at once, then 200 mg over 24 hours."
             ]
           }
@@ -21282,7 +21282,7 @@
       },
       {
         "title": "Hyperparathyroidism treatment",
-        "mnemonic": "Operate for weak bones, stones or a clearance under 60.",
+        "mnemonic": "Operate for osteoporosis, stones or a clearance under 60.",
         "page": "1526, 1538–1539",
         "groups": [
           {
@@ -21567,7 +21567,7 @@
           {
             "title": "",
             "items": [
-              "Exam trap: fasting glucose rises only slightly with age. The hallmark is a slow return to normal after a glucose load. Insulin stays at the level of young adults instead of rising against the resistance. Central body fat explains much of that resistance.",
+              "Exam trap: fasting glucose rises only slightly with age. The hallmark is a slow return to normal after a glucose load. Insulin stays at the level of young adults instead of rising against the resistance. Central body fat explains much of that resistance, and moving less adds to it.",
               "Metformin worked better in younger adults."
             ]
           }
@@ -21758,7 +21758,7 @@
               "Lows come from insulin, sulfonylureas and glinides; the other classes rarely cause them alone.",
               "Avoid glyburide, because its long half-life brings more lows. No sulfonylurea is safe in renal or liver failure, because the liver and the kidney clear it. With a thiazide it can cause hyponatremia. Never combine repaglinide with gemfibrozil. Give no thiazolidinedione in heart failure.",
               "Of the gliptins, linagliptin needs no dose change in kidney disease. SGLT-2 inhibitors and three GLP-1 agonists (liraglutide, semaglutide, dulaglutide) prevent cardiovascular events. The first group also slows kidney disease.",
-              "Surgery can bring on ketoacidosis in a patient on empagliflozin or dapagliflozin, so think of it in postoperative confusion.",
+              "SGLT-2 inhibitors raise the risk of ketoacidosis. Surgery can bring it on, so think of it in postoperative confusion.",
               "Symptomatic hyperglycemia in dementia: start once-daily basal insulin; age or dementia is no reason to withhold it (2023 exam).",
               "Simplifying mealtime insulin in older patients with type 2 diabetes: at 10 units a dose or less, stop it and add a noninsulin agent. Above 10 units a dose, cut the dose by 50% and add a noninsulin agent."
             ]
@@ -21816,7 +21816,7 @@
               "After long hyperglycemia, symptoms of a low may start already at 80 to 100 mg/dL. Repeated lows do the opposite, and the patient no longer feels them.",
               "The hyperosmolar state brings severe dehydration and renal insufficiency without ketoacidosis. Give fluids and sodium first, with insulin, and treat the cause.",
               "In long-term care, residents with an A1C between 8% and 9% survive better. When intake is irregular, give short-acting insulin right after the meal.",
-              "Exam trap: stop the pills and the glucose checks only in the last days of life. With months to live, simplify the drugs and relax the diet."
+              "Exam trap: only in the last days of life, stop the pills, the GLP-1 injections and the glucose checks, and think about stopping insulin. With months to live, simplify the drugs and relax the diet."
             ]
           }
         ],
@@ -22811,7 +22811,7 @@
       },
       {
         "title": "Prosthetic joint infections",
-        "mnemonic": "Early joint infection comes from the skin. Function, not age, decides on surgery.",
+        "mnemonic": "Early infection of an artificial joint comes from the skin. Function, not age, decides on surgery.",
         "page": "1668, 1671, 1673–1675",
         "groups": [
           {
@@ -22885,7 +22885,7 @@
       },
       {
         "title": "Tuberculosis in older adults",
-        "mnemonic": "Old tuberculosis is dizzy and dull, not coughing. One blood test is enough.",
+        "mnemonic": "Old tuberculosis is dizzy and dull, not coughing. For latent tuberculosis, one blood test is enough.",
         "page": "1675",
         "groups": [
           {
@@ -22940,7 +22940,7 @@
       },
       {
         "title": "Adult vaccines and travel",
-        "mnemonic": "Vaccinate the older person and the people around. Yellow fever vaccine is six times riskier.",
+        "mnemonic": "Vaccinate the older person and the people around. In old age, the yellow fever vaccine is six times riskier.",
         "page": "1668, 1676",
         "groups": [
           {
