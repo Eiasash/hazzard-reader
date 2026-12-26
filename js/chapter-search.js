@@ -93,7 +93,8 @@ async function refreshLibraryMarks(){
       row.toggleAttribute('data-weak',weakHere);
       row.querySelector('.chapter-name').ariaDescription=weakHere?'Below 80% right first time':null;
     }
-    if(chapterSort==='yield')placeChapterRows(counted.sort((a,b)=>b.past-a.past||chapterNumberOrder(a.id,b.id)).map(x=>x.row));
+    const examPlace=id=>choice.track==='Subspec'?examYieldRank.get(id.replace(/^(\d+|law)s$/,'$1'))??9999:0;
+    if(chapterSort==='yield')placeChapterRows(counted.sort((a,b)=>b.past-a.past||examPlace(a.id)-examPlace(b.id)||chapterNumberOrder(a.id,b.id)).map(x=>x.row));
   }catch{for(const row of rows)row.querySelector('.library-status').textContent=HazzardHealth.trouble.history;}
 }
 let searchTicket=0,searchTimer,previewGroups;
