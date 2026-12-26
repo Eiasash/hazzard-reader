@@ -2,11 +2,15 @@
 
 # Cirrhosis and Its Complications
 
-**Cirrhosis** is defined histopathologically by **stage 4 fibrosis** (hepatic stellate cell–driven collagen deposition) with architectural distortion and **regenerative nodules**, yet fibrosis can partially reverse if the underlying insult is removed (p. 2708). In older adults, distinguishing **compensated** cirrhosis from **decompensated** cirrhosis (onset of **ascites, hepatic encephalopathy, or variceal hemorrhage**, where median survival falls to **<2 years**), preventing **sarcopenia/frailty**, and acting promptly on silent **spontaneous bacterial peritonitis (SBP)** and **variceal bleeding** dominate clinical care (pp. 2708, 2713, 2716–2717).
+**Has the cirrhosis decompensated?** Ascites, hepatic encephalopathy or variceal bleeding marks decompensation. Median survival then falls below 2 years.
+
+In an older adult, look for muscle loss and frailty. Act promptly on variceal bleeding. Spontaneous bacterial peritonitis (SBP) can be present without fever or pain.
 
 ## Pathobiology, staging, and major etiologies of cirrhosis
 
-Most biopsy staging schemes designate bridging fibrosis with nodularity as **stage 3** and cirrhosis as **stage 4** (p. 2708). Although end-stage complications are largely shared across causes, identifying the etiology (Table 355-1, p. 2708) directs specific disease-modifying therapy.
+**What does the biopsy show?** Activated hepatic stellate cells deposit collagen. Bridging fibrosis with nodularity is usually stage 3. Cirrhosis is stage 4, with distorted architecture and regenerative nodules.
+
+Identify the cause even when the complications look similar. Specific treatment depends on it, and fibrosis can partly regress when the cause is removed.
 
 **Causes of cirrhosis**
 
@@ -30,18 +34,46 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 
 ## Portal hypertension and variceal hemorrhage
 
-**Portal hypertension** is defined as **hepatic venous pressure gradient (HVPG) >5 mmHg**, driven by increased intrahepatic resistance plus splanchnic arterial vasodilation (p. 2713). Compensated cirrhosis (HVPG 5–10 mmHg) can remain asymptomatic for ≥10 years; **clinically significant portal hypertension (CSPH, HVPG ≥10 mmHg)** drives decompensation, and **HVPG >12 mmHg** confers **variceal bleeding risk** (pp. 2713–2714).
+**Read the hepatic venous pressure gradient (HVPG).** Portal pressure rises when intrahepatic resistance increases and splanchnic arteries dilate.
 
-**Intrahepatic causes account for >95%** of cases (sinusoidal cirrhosis/alcoholic hepatitis; presinusoidal schistosomiasis/congenital hepatic fibrosis; postsinusoidal SOS); prehepatic causes include portal/splenic vein thrombosis (evaluate hypercoagulability/myeloproliferative disorders) and posthepatic causes include Budd-Chiari, IVC webs, and right-sided cardiac disease (Table 355-3, p. 2713).
+- **Above 5 mm Hg:** portal hypertension. A patient with a gradient of 5 to 10 mm Hg can remain asymptomatic for 10 years or more.
+- **At least 10 mm Hg:** clinically significant portal hypertension (CSPH), with a substantial risk of decompensation.
+- **Above 12 mm Hg:** risk of variceal hemorrhage.
 
-- **Variceal risk & surveillance (pp. 2713–2714):** Roughly **one-third** of cirrhotics have varices at diagnosis (5–15%/y develop them), **one-third** of those with varices bleed, and **each variceal bleed carries 20–30% mortality**—mandating close clinical/lab monitoring and clear family communication even when initially stable (p. 2713). Perform screening EGD at diagnosis of compensated cirrhosis (repeat q2y if active disease, q3y if inactive) and at decompensation; **screening is unnecessary if platelet count is normal AND transient elastography liver stiffness is <20 kPa** (p. 2714).
-- **Primary prophylaxis (p. 2714):** For medium/large varices, small varices with high-risk stigmata (red wale/cherry red spots), or decompensated cirrhosis, **nonselective beta blockers (NSBBs)—especially carvedilol** (added anti-α₁ vasodilation, no HR titration required, may prevent decompensation and improve survival in CSPH)—are generally first-line (traditional propranolol/nadolol titrated to **HR 55–60 bpm** with **SBP >90 mmHg**). **Endoscopic variceal ligation (EVL)** has equivalent bleeding-prevention efficacy. Once primary prophylaxis begins, repeat surveillance EGD is unnecessary (p. 2714).
-- **Acute variceal hemorrhage bundle (p. 2714):**
-  1. **Resuscitation & restrictive transfusion:** Start RBCs when **Hb <7 g/dL**, targeting **7–9 g/dL** (lowers early rebleeding and mortality; individualize for cardiac risk). **Do NOT routinely give FFP** for elevated PT/INR unless active coagulopathic bleeding at other sites.
-  2. **Vasoactive vasoconstrictors:** Start **IV somatostatin or octreotide** immediately (improves bleeding control, cuts transfusions and all-cause mortality). **Do not start nonselective beta blockers during acute bleeding** because hypotension can worsen<span class="study-source-link"> (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6347650/">Boregowda et al., 2019</a>)</span>.
-  3. **Prophylactic antibiotics:** Start **IV ceftriaxone** (before endoscopy) in every cirrhotic upper GI bleed—reduces infection, rebleeding, and mortality even without fever.
-  4. **Urgent EGD with EVL** (first-line control). Use balloon tamponade (Sengstaken-Blakemore/Minnesota tube) or self-expandable metal stent as a bridge; use **TIPS** for endoscopic failure or gastric varices (or **BRTO** if splenorenal shunt present).
-- **Secondary prophylaxis & related syndromes <span class="study-source-link">(pp. 2714–2715; Fig. 355-3)</span>:** Combine **repeated EVL (until obliteration) + NSBB**; use **TIPS** for recurrent variceal bleeding (and evaluate for transplant; **TIPS causes encephalopathy in up to 20%**, especially in **elderly patients** or preexisting HE; monitor TIPS with Doppler US, no further variceal EGD). **Portal hypertensive gastropathy** ("snakeskin-like" mosaic mucosa) is treated with NSBB + iron (TIPS if refractory); **hypersplenism** (earliest sign of portal hypertension—thrombocytopenia/leukopenia) requires no specific treatment <span class="study-source-link">(pp. 2714–2715)</span>.
+**Where is the obstruction?**
+
+- **Intrahepatic causes account for over 95%.** Cirrhosis and alcohol-associated hepatitis are sinusoidal. Schistosomiasis and congenital hepatic fibrosis are presinusoidal. Sinusoidal obstruction syndrome is postsinusoidal.
+- **Prehepatic:** portal or splenic vein thrombosis. Investigate hypercoagulability and myeloproliferative disease.
+- **Posthepatic:** Budd-Chiari syndrome, webs in the inferior vena cava or right heart disease.
+
+**Who needs endoscopy?** About a third of patients have varices when cirrhosis is diagnosed. Another 5% to 15% develop them each year. About a third of patients with varices bleed. Mortality is 20% to 30% per bleed, so follow clinical and laboratory findings closely and speak with the family even if the patient initially looks stable.
+
+- Harrison recommends screening at diagnosis of compensated cirrhosis and again at decompensation.
+- If no varices are found, repeat every 2 years with active liver disease and every 3 years with inactive disease.
+- **When can screening be omitted?** Both conditions must hold: a normal platelet count and liver stiffness below 20 kPa on transient elastography.
+
+**Prevent the first bleed.** Treat medium or large varices, small varices with high-risk signs such as red wale markings or cherry red spots, and varices in decompensated cirrhosis.
+
+- **First choice if tolerated:** a nonselective beta blocker (NSBB). Carvedilol also blocks alpha-1 receptors and lowers portal pressure without a heart rate target. It may prevent decompensation and improve survival in CSPH.
+- **Propranolol or nadolol:** aim for 55 to 60 beats/min with systolic pressure above 90 mm Hg.
+- **Endoscopic variceal ligation (EVL)** is similarly effective in preventing a first bleed. Once primary prophylaxis is established, repeat endoscopy solely for surveillance is unnecessary.
+
+**What comes first in acute variceal bleeding?**
+
+1. **Stabilize circulation.** Start red cells below a hemoglobin of 7 g/dL and aim for 7 to 9 g/dL. This restrictive strategy reduces early rebleeding and mortality. Adjust for cardiac risk and hemodynamics.
+   **Do not give plasma for prolonged PT or high INR alone.** Consider fresh frozen plasma if there is coagulopathic bleeding elsewhere, such as at IV sites.
+2. **Start IV somatostatin or octreotide immediately.** These drugs improve bleeding control and reduce transfusion requirements and mortality. Do not start a nonselective beta blocker during acute bleeding because hypotension can worsen<span class="study-source-link"> (Boregowda et al., 2019)</span>.
+3. **Start prophylactic IV ceftriaxone before endoscopy** in cirrhosis with upper GI bleeding, even without fever. Prophylaxis reduces infection, rebleeding and mortality.
+4. **Arrange urgent upper endoscopy.** Band ligation is first-line treatment for bleeding esophageal varices. Balloon tamponade with a Sengstaken-Blakemore or Minnesota tube, or a self-expanding metal stent, can bridge to definitive treatment.
+5. **Consider a transjugular intrahepatic portosystemic shunt (TIPS)** if endoscopic treatment fails or the varices are gastric. A splenorenal shunt can allow balloon-occluded retrograde transvenous obliteration (BRTO).
+
+**What prevents another bleed?**
+
+- Combine a nonselective beta blocker with repeat EVL until the varices are obliterated.
+- **Recurrent bleeding:** use TIPS and assess for transplantation. Encephalopathy develops after TIPS in up to 20%, especially in older adults or those with previous encephalopathy.
+- Monitor shunt patency with Doppler ultrasound. No further endoscopy is needed for variceal surveillance.
+- **Portal hypertensive gastropathy** produces a mosaic or snakeskin appearance. Treat bleeding with an NSBB and iron. Consider TIPS if bleeding persists.
+- **Hypersplenism** can be an early sign of portal hypertension. Thrombocytopenia and leukopenia are typical. It needs no specific treatment.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In acute variceal hemorrhage, give <strong>IV somatostatin or octreotide</strong> plus <strong>prophylactic IV ceftriaxone before endoscopy</strong> and transfuse only if <strong>Hb &lt;7 g/dL</strong>—never start <strong>propranolol</strong> acutely, never withhold antibiotics because fever is absent, and never underestimate the <strong>20–30% per-episode mortality</strong> despite initial hemodynamic stability (pp. 2713–2714).</p></div>
 
@@ -50,7 +82,11 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 
 ## Ascites, spontaneous bacterial peritonitis, and hepatorenal syndrome
 
-**Ascites** arises from portal hypertension plus nitric oxide–mediated splanchnic vasodilation <span class="study-source-link">(Fig. 355-4, p. 2715)</span>. The arterial circulation is underfilled, which activates the renin-angiotensin-aldosterone and sympathetic systems. These cause sodium and water retention. Hypoalbuminemia lowers plasma oncotic pressure and adds to the fluid loss into the peritoneal cavity. Patients typically accumulate **≥1–2 L** before noticing distention; **hepatic hydrothorax** (usually **right-sided**) reflects a diaphragmatic rent. Onset of ascites carries **<50% 2-year survival**—triggering transplant evaluation (p. 2715).
+**Why does ascites develop?** Portal hypertension and nitric oxide-mediated splanchnic vasodilation reduce effective arterial filling. The renin–angiotensin–aldosterone and sympathetic systems then promote sodium and water retention. Low albumin reduces plasma oncotic pressure and favors further loss of fluid into the peritoneal cavity.
+
+- Patients often notice distention only after at least 1 to 2 L have accumulated.
+- **Hepatic hydrothorax** is usually right-sided. Ascitic fluid crosses a defect in the diaphragm.
+- Some studies report less than 50% survival at 2 years after ascites begins. Consider transplant evaluation.
 
 **Reading the ascitic fluid**
 
@@ -68,38 +104,92 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 * **Exam trap:** the SAAG replaces the old transudate/exudate split; heart failure gives a high SAAG with high protein, cirrhosis a high SAAG with low protein.
 * **Memory hook:** "**1.1** for the **gradient**, **2.5** for the **protein**, **250** for the **pus** cells".
 
-- **Ascites therapy (p. 2715; Fig. 355-5):** Mild ascites responds to **2 g/d dietary sodium restriction** alone (routine fluid restriction is not indicated). Moderate ascites requires **spironolactone 100 mg/d** (titrate to max **400 mg/d**) plus **furosemide 40 mg/d** (max **160 mg/d**). **Refractory ascites** (persists despite verified low-sodium diet and maximal diuretics) is managed with **repeated large-volume paracentesis (LVP)** or **TIPS** (TIPS controls ascites without survival benefit and increases HE). For **LVP ≥5 L**, give **IV 25% albumin 6–8 g per liter removed** to prevent circulatory dysfunction. **Avoid NSAIDs and aminoglycosides**; use ACE inhibitors/ARBs cautiously (p. 2715).
-- **Spontaneous bacterial peritonitis (SBP, pp. 329, 2716).** Gut bacteria, often *Escherichia coli*, can enter ascitic fluid without an abdominal source. Up to 30% of hospitalized patients with cirrhosis and ascites develop SBP, with 25% in-hospital mortality. Fever and pain may be absent. <br><br>Perform **diagnostic paracentesis within 12 hours of admission** and inoculate blood culture bottles at the bedside. Chapter 53 uses **≥250 neutrophils/µL**. Multiple organisms with an elevated count suggest a secondary source. <br><br>Start antibiotics promptly for suspected SBP. A third-generation cephalosporin for five days is typical for a susceptible infection with clinical improvement. Consider local resistance in hospital-acquired infection. Intravenous albumin (1.5 g/kg on day 1 and 1 g/kg on day 3) reduces renal failure and improves survival. <br><br>Give prophylaxis **at presentation with upper gastrointestinal bleeding**. June 2025 Q117 accepted a history of variceal bleeding, but the chapter ties this indication to the acute bleed. After recovery from SBP, give a quinolone to prevent recurrence.
-- **Hepatorenal syndrome (HRS, p. 2716):** Functional renal vasoconstriction without intrinsic pathology (~10% of advanced cirrhosis/ALF). AKI = Cr rise **≥0.3 mg/dL over 48 h** or **≥50% above baseline**. **HRS-AKI** (formerly type 1: rapid decline) has worse prognosis than **HRS-CKD** (formerly type 2: stable reduced GFR). <br><br>**Diagnosis requires stopping diuretics and giving IV albumin 1 g/kg/d for 48 h without improvement**, while excluding volume depletion, intrinsic AKI (ATN, AIN, GN), and obstruction. <br><br>Treat with vasoconstrictors (**terlipressin** first-line; low-dose **norepinephrine** in ICU if unavailable; **midodrine + octreotide + IV albumin** third-line); RRT if refractory; **liver transplantation** is definitive therapy and typically restores renal function (p. 2716).
+**Match treatment to the amount of ascites**
+
+- **Mild:** restricting sodium to 2 g daily may be enough. Do not routinely restrict fluid.
+- **Moderate:** start spironolactone 100 mg daily. Add furosemide 40 mg daily, especially with peripheral edema. After checking sodium intake, titrate if needed to maximum daily doses of 400 mg and 160 mg, respectively.
+- **Refractory ascites** persists despite verified sodium restriction and maximal diuretic therapy. Consider repeated large-volume paracentesis or TIPS. TIPS controls ascites but increases encephalopathy and has no proven survival benefit here.
+- **Removing 5 L or more:** give IV 25% albumin at 6 to 8 g/L of ascites removed to prevent circulatory dysfunction.
+- **Avoid NSAIDs and aminoglycosides.** Use ACE inhibitors or ARBs cautiously and monitor kidney function.
+- **Spontaneous bacterial peritonitis (SBP, pp. 329, 2716).** Gut bacteria, often *Escherichia coli*, can enter ascitic fluid without an abdominal source. Up to 30% of hospitalized patients with cirrhosis and ascites develop SBP, with 25% in-hospital mortality. Fever and pain may be absent.
+
+Perform **diagnostic paracentesis within 12 hours of admission** and inoculate blood culture bottles at the bedside. Chapter 53 uses **≥250 neutrophils/µL**. Multiple organisms with an elevated count suggest a secondary source.
+
+Start antibiotics promptly for suspected SBP. A third-generation cephalosporin for five days is typical for a susceptible infection with clinical improvement. Consider local resistance in hospital-acquired infection. Intravenous albumin (1.5 g/kg on day 1 and 1 g/kg on day 3) reduces renal failure and improves survival.
+
+Give prophylaxis **at presentation with upper gastrointestinal bleeding**. June 2025 Q117 accepted a history of variceal bleeding, but the chapter ties this indication to the acute bleed. After recovery from SBP, give a quinolone to prevent recurrence.
+
+**Is this hepatorenal syndrome (HRS)?** Renal vasoconstriction can reduce filtration without intrinsic renal disease. Harrison reports HRS in about 10% of patients with advanced cirrhosis or acute liver failure.
+
+- **HRS-AKI**, formerly type 1, progresses rapidly. A creatinine rise of at least 0.3 mg/dL within 48 hours or at least 50% above baseline meets the creatinine criterion for AKI.
+- **HRS-CKD**, formerly type 2, has a persistently low but stable GFR and a better prognosis.
+- Exclude volume depletion, obstruction, acute tubular necrosis, interstitial nephritis and glomerulonephritis.
+
+> Current practice (not the book): Exam: Harrison stops diuretics and gives IV albumin 1 g/kg daily for 48 hours. Lack of improvement supports HRS-AKI after other causes are excluded.<br>Now: in cirrhosis with ascites and AKI, reassess creatinine or urine output within 24 hours of adequate volume replacement if indicated. Look for another primary cause. The ADQI/ICA consensus does not require a routine 48-hour albumin challenge<span class="study-source-link"> (2024)</span>.
+
+**Treatment**
+
+- Terlipressin is first line. If unavailable, use low-dose norepinephrine with ICU monitoring.
+- Midodrine plus octreotide and IV albumin is third line. Kidney replacement therapy may be necessary if treatment fails.
+- Liver transplantation is definitive and usually restores kidney function.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Never skip admission paracentesis because the abdomen is nontender or afebrile—<strong>SBP commonly presents silently</strong> (p. 2716). Also do not confuse <strong>cardiac ascites</strong> (SAAG ≥1.1 g/dL, <strong>protein ≥2.5 g/dL</strong>) with cirrhosis (protein &lt;2.5 g/dL), and never start diuretics in suspected HRS (<strong>stop diuretics</strong> and give albumin challenge) [pp. 328–329, 2715–2716].</p></div>
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Three IV albumin protocols in cirrhosis</strong></summary><div class="memory-hook-body"><ul><li><strong>LVP ≥5 L:</strong> <strong>6–8 g/L removed</strong> (25% albumin) to prevent circulatory dysfunction (p. 2715).</li><li><strong>SBP:</strong> <strong>1.5 g/kg day 1 + 1.0 g/kg day 3</strong> with 5-day 3rd-gen cephalosporin (p. 2716).</li><li><strong>HRS-AKI challenge:</strong> <strong>1 g/kg/d × 48 h</strong> after stopping diuretics to exclude volume depletion (p. 2716).</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>IV albumin in cirrhosis</strong></summary><div class="memory-hook-body"><ul><li><strong>Paracentesis of 5 L or more:</strong> IV 25% albumin at 6 to 8 g/L removed to prevent circulatory dysfunction.</li><li><strong>SBP:</strong> 1.5 g/kg on day 1 and 1 g/kg on day 3. Harrison gives a third-generation cephalosporin for 5 days.</li><li><strong>Harrison’s HRS-AKI challenge:</strong> stop diuretics and give 1 g/kg daily for 48 hours. Current consensus does not require this challenge routinely.</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 355, pp. 2715–2716; Figs. 355-4, 355-5.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-aaf51ceb70488796bdcb790d,mcq-ec84dec372f58abc0a8594d6,mcq-f7153b9addb77b1c5fd37ae0,mcq-3f128545fc43247949026d44">Asked 4x · 2026, 2025, 2024</a></p>
 
 ## Hepatic encephalopathy and acute-on-chronic liver failure
 
-**Hepatic encephalopathy (HE)** results from gut-derived neurotoxins (ammonia, false neurotransmitters, mercaptans) reaching the brain via portosystemic shunting and reduced hepatic mass (p. 2716). **Brain edema and herniation** (treated with hypertonic saline or mannitol) occur in **acute liver failure**, **not chronic liver disease** (p. 2716). Diagnosis is **clinical** (personality change, confusion, somnolence, **asterixis/"liver flap"**); **blood ammonia correlates poorly with severity and should not be used to diagnose HE or guide therapy** (p. 2716).
+**Diagnose hepatic encephalopathy (HE) clinically.** Look for a personality change, confusion, somnolence or asterixis (liver flap). Blood ammonia correlates poorly with severity. Do not use it to make the diagnosis or to guide treatment.
 
-- **Always hunt for precipitants <span class="study-source-link">(p. 2716)</span>:** **Infection** (perform diagnostic paracentesis if ascites present), **GI bleeding**, **volume depletion**, **hyponatremia and other electrolyte imbalances**, and **constipation**.
-- **Treatment (pp. 2716–2717):**
-  - **Never restrict dietary protein**—strongly discouraged because it worsens malnutrition and muscle wasting.
-  - **Lactulose** (mainstay): nonabsorbable disaccharide acidifying the colon and trapping/expelling nitrogen; titrate to **2–3 soft stools/day** and continue after the initial episode.
-  - **Rifaximin 550 mg PO twice daily:** adjunct for recurrent episodes or lactulose intolerance; has **replaced neomycin and metronidazole** (nephro-/oto-/neurotoxicity). Consider closing large portosystemic shunts in refractory cases; zinc is harmless and sometimes helpful.
-- **Acute-on-chronic liver failure (ACLF, p. 2717):** Acute decompensation of cirrhosis with **≥1 organ failure** (liver, kidney, brain, lung, circulation, coagulation), behaving like a sepsis syndrome with **28-day mortality 20–70%** (rising with number of failing organs). Triggered by direct hepatic injury (most commonly **alcoholic hepatitis**; viral/AIH/DILI) or systemic insults (most commonly **bacterial/fungal infection**; GI bleed, surgery). Manage precipitants, ICU support, and urgent transplant referral; if **≥4 organ failures persist after 3–7 days of ICU care** and transplant is not an option, **consider palliative care** (p. 2717).
+Portosystemic shunting and reduced liver mass let gut-derived toxins reach the brain. These include ammonia, false neurotransmitters and mercaptans.
+
+**Brain edema with herniation** is a concern in acute liver failure, unlike typical HE in chronic cirrhosis. Hypertonic saline or mannitol may reduce brain edema in acute liver failure.
+
+**Find the precipitant.** Check for infection and perform diagnostic paracentesis if ascites is present. Look for GI bleeding, volume depletion, hyponatremia or another electrolyte disturbance, and constipation.
+**Treat the cause and reduce gut nitrogen**
+
+- **Do not restrict protein.** Restriction worsens malnutrition and muscle wasting.
+- **Lactulose** is a nonabsorbable disaccharide. It acidifies the colon and helps clear nitrogenous compounds. Titrate to **2 to 3 soft stools daily** and continue after the first episode.
+- **Rifaximin 550 mg orally twice daily** helps prevent recurrence and is useful when lactulose is poorly tolerated. It has replaced neomycin and metronidazole because of renal, auditory and neurologic toxicity.
+- **Persistent symptoms:** consider closing a large portosystemic shunt. Zinc is generally well tolerated and sometimes helps.
+
+**Acute-on-chronic liver failure (ACLF)** means acute decompensation with at least one organ failure. Check liver, kidney, brain, respiratory, circulatory and coagulation function. The syndrome resembles sepsis. Mortality at 28 days ranges from 20% to 70% and rises with the number of failing organs.
+
+- **Hepatic triggers:** alcohol-associated hepatitis is the most common. Consider viral hepatitis, autoimmune hepatitis and drug injury.
+- **Systemic triggers:** look first for bacterial or fungal infection. Also check for GI bleeding or recent surgery.
+- Treat precipitating causes, provide ICU support when needed and refer urgently for transplant assessment.
+- If **at least 4 organ failures persist after 3 to 7 days** of ICU support and transplant is not an option, consider a transition to palliative care.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 355, pp. 2716–2717.</p>
 
 ## Systemic complications: cardiopulmonary, frailty, coagulation, and bone
 
 - **Liver-lung syndromes (p. 2717):**
-  - **Hepatopulmonary syndrome (HPS):** Occurs in **4–32%** of cirrhotics; intrapulmonary vascular dilations cause shunting, V/Q mismatch, **hypoxemia, dyspnea, and platypnea** without primary lung disease; diagnose with **bubble echocardiography**; treat with supplemental O₂ and **liver transplantation**.
-  - **Portopulmonary hypertension (PPHT):** Rare (**~5%** of advanced cirrhosis); vasoconstrictors elevate pulmonary artery pressure; screen on echo and confirm by **right heart catheterization** (**↑mPAP, ↑PVR, normal PCWP**); poor prognosis, treated with vasodilators before transplant.
-- **Malnutrition, sarcopenia, and frailty (p. 2717):** Decompensated cirrhosis is catabolic, and **edema or obesity can mask sarcopenia**. Perform periodic frailty/sarcopenia assessments with early dietician and physical therapy referrals. Target **35 kcal/kg/d** (actual weight discounted for ascites/edema; reduce if BMI >35 kg/m²) and **1.2–1.5 g/kg/d protein** (ideal body weight) via **multiple small meals** throughout waking hours; consider relaxing sodium restriction if caloric goals are not met. Recommend tailored **150–300 min/wk aerobic + 2 d/wk muscle-strengthening** exercise (p. 2717).
-- **Rebalanced coagulation (p. 2717):** Cirrhosis lowers both pro- and anticoagulant factors, and elevated vWF offsets thrombocytopenia/platelet dysfunction (adequate thrombin generation occurs at **platelets >50,000–60,000/μL**). Judge hemostasis **clinically** (PT/INR is unreliable): **routine INR correction before procedures or variceal bleeding is NOT required**, and **standard inpatient DVT prophylaxis is generally recommended**. In chronic cholestasis, parenteral **vitamin K** rapidly corrects factor II, VII, IX, and X deficiency (p. 2717).
-- **Bone & hematologic disease (p. 2717):** Osteoporosis/osteopenia (vitamin D malabsorption, excess resorption) requires **DEXA screening** and **bisphosphonates** when osteoporosis is present (plus Ca/vit D). Hematologic findings include multifactorial anemia (hypersplenism, hemolysis, iron/folate deficiency), **macrocytosis**, thrombocytopenia, and neutropenia (p. 2717).
+  - **Hepatopulmonary syndrome** affects 4% to 32% of patients with cirrhosis. Dilated pulmonary vessels cause shunting and ventilation-perfusion mismatch. Look for hypoxemia, dyspnea and platypnea without primary lung disease.
+  - Demonstrate the shunt with **bubble echocardiography**. Give supplemental oxygen and assess for liver transplantation.
+  - **Portopulmonary hypertension** affects about 5% of patients with advanced cirrhosis. Vasoconstriction raises pulmonary artery pressure. Screen by echocardiography and confirm with right heart catheterization.
+  - Mean pulmonary artery pressure and pulmonary vascular resistance are high with normal wedge pressure. Prognosis is poor. Use pulmonary vasodilators before transplant.
+
+**Do not let edema or obesity hide muscle loss.** Decompensated cirrhosis is catabolic. Assess frailty and sarcopenia periodically and involve a dietitian and physical therapist early.
+
+- **Energy:** aim for 35 kcal/kg daily using actual weight after subtracting estimated edema and ascites. Reduce the goal if BMI exceeds 35 kg/m².
+- **Protein:** use ideal body weight for the target of 1.2 to 1.5 g/kg daily.
+- Offer small meals throughout waking hours. Consider relaxing sodium restriction if the patient cannot meet calorie goals.
+- Tailor activity to the patient. Aim for 150 to 300 minutes of aerobic exercise a week and strength training on 2 days each week.
+
+**Does the INR predict bleeding?** Cirrhosis reduces both procoagulant and anticoagulant factors. Increased von Willebrand factor partly offsets thrombocytopenia and platelet dysfunction. Thrombin production can remain adequate at platelet counts above 50,000 to 60,000/μL.
+
+- Judge bleeding clinically. PT and INR alone are unreliable. Routine correction of INR before procedures or during variceal bleeding is unnecessary.
+- Standard inpatient DVT prophylaxis is generally appropriate.
+- In chronic cholestasis, parenteral vitamin K rapidly corrects deficiency of factors II, VII, IX and X.
+
+**Bone and blood disorders**
+
+- Vitamin D malabsorption and increased bone resorption contribute to osteopenia and osteoporosis. Screen by DXA. Treat established osteoporosis with a bisphosphonate and ensure adequate calcium and vitamin D.
+- Anemia can reflect hypersplenism, hemolysis, iron deficiency or folate deficiency. Look also for macrocytosis, thrombocytopenia and neutropenia.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 355, p. 2717.</p>
 
@@ -113,16 +203,16 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 | HCV chronicity vs cirrhosis progression (20–30 y) | ~80% chronic; ~20–30% cirrhosis (DAA cure >95%) | p. 2710 · 2024 |
 | AMA positivity in PBC / UDCA dose | ~95% / 13–15 mg/kg/d (28–30 mg/kg/d harmful in PSC) | pp. 2711–2712 · 2024 |
 | IBD prevalence in PSC (colonoscopy at diagnosis) | 60–80% (mainly UC); pANCA ~65% | p. 2712 |
-| Portal hypertension / CSPH / variceal bleed HVPG cutoffs | >5 / ≥10 / >12 mmHg | pp. 2713–2714 |
+| **Hepatic venous pressure gradient** | **Above 5 mm Hg:** portal hypertension.<br>**At least 10 mm Hg:** clinically significant.<br>**Above 12 mm Hg:** risk of variceal bleeding. | <span class="study-source-link">pp. 2713–2714</span> |
 | Mortality per variceal hemorrhage / median survival after decompensation | 20–30% per bleed / <2 years | p. 2713 · 2024 |
 | Restrictive RBC transfusion in acute variceal bleed | Start Hb <7 g/dL; target 7–9 g/dL | p. 2714 |
 | Post-TIPS hepatic encephalopathy rate | Up to 20% (higher in older adults) | p. 2714 |
 | Ascitic fluid | Portal hypertension at SAAG ≥1.1 g/dL.<br>With a high gradient, protein ≥2.5 g/dL suggests a cardiac cause.<br>Protein <1.5 g/dL raises SBP risk.<br>The SBP cell count is ≥250 neutrophils/µL. | <span class="study-source-link">pp. 328–329, 2715–2716 · 2026, 2024</span> |
-| Ascites sodium limit & max spironolactone / furosemide | 2 g/d Na; 400 mg/d / 160 mg/d | p. 2715 · 2025 |
-| Albumin dosing (LVP ≥5 L / SBP / HRS-AKI diagnostic challenge) | 6–8 g/L / 1.5 g/kg d1 + 1.0 g/kg d3 / 1 g/kg/d × 48 h | pp. 2715–2716 |
-| HE lactulose stool target & rifaximin dose | 2–3 soft stools/d; rifaximin 550 mg PO bid | p. 2717 |
-| Cirrhosis nutrition targets (energy / protein) | 35 kcal/kg/d (dry weight); 1.2–1.5 g/kg/d protein (IBW) | p. 2717 |
-| ACLF 28-day mortality & palliative transition trigger | 20–70%; ≥4 organ failures after 3–7 d ICU (non-transplant) | p. 2717 |
+| **Ascites** | **Sodium:** 2 g daily.<br>**Spironolactone:** start at 100 mg daily, maximum 400 mg daily.<br>**Furosemide:** start at 40 mg daily, maximum 160 mg daily. | <span class="study-source-link">p. 2715 · 2025</span> |
+| **IV albumin by indication** | **Paracentesis of 5 L or more:** 6 to 8 g/L of ascites removed.<br>**SBP:** 1.5 g/kg on day 1 and 1 g/kg on day 3.<br>**HRS-AKI in Harrison:** 1 g/kg daily for 48 hours.<br>**ADQI/ICA:** a routine 48-hour diagnostic challenge is no longer required. | <span class="study-source-link">Harrison pp. 2715–2716 and ADQI/ICA 2024</span> |
+| **Hepatic encephalopathy** | Titrate lactulose to 2 to 3 soft stools per day.<br>Rifaximin 550 mg orally twice daily. | <span class="study-source-link">p. 2717</span> |
+| **Nutrition** | **Energy:** 35 kcal/kg daily using dry weight.<br>**Protein:** 1.2 to 1.5 g/kg daily using ideal weight. | <span class="study-source-link">p. 2717</span> |
+| **Acute-on-chronic liver failure** | Mortality at 28 days is 20% to 70%.<br>Consider palliative care when at least 4 organ failures persist after 3 to 7 days of ICU care and transplant is not an option. | <span class="study-source-link">p. 2717</span> |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 355, pp. 2708–2717.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-aaf51ceb70488796bdcb790d,mcq-ec84dec372f58abc0a8594d6,mcq-3f128545fc43247949026d44,mcq-f7153b9addb77b1c5fd37ae0,mcq-116b6d95fc7148bc9c1ae24b,mcq-6532276e55096c3ac357c40b,mcq-97172bb8c8b5a1c13361eeb3,mcq-7b449356dc0715968d32c786,mcq-ef148976c34a2adcb6f4d8f2">Asked 9x · 2026, 2025, 2024, 2022</a></p>
