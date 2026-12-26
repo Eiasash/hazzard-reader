@@ -100,7 +100,7 @@ NH clinical problems span chronic illness, neuropsychiatric disease, geriatric s
 |---|---|
 | **Chronic medical illnesses** | `CHF`, osteoarthritis, diabetes mellitus, gastroesophageal reflux, constipation, diarrhea, respiratory/urinary/skin infections, conjunctivitis, chronic kidney disease (`CKD`), chronic obstructive pulmonary disease (`COPD`), asthma, malignancies |
 | **Neuropsychiatric & neurologic** | Dementia, depression, psychosis, dementia-related anxiety or aggression, stroke, parkinsonism, multiple sclerosis, brain or spinal cord injury |
-| **Pain, syndromes & iatrogenic harms** | Musculoskeletal/neuropathic/cancer pain, delirium, incontinence, gait instability, falls, malnutrition, dehydration, pressure sores, insomnia, post-fracture/stroke disability, adverse drug reactions (`ADRs`), nosocomial infections, restraint or catheter harms, end-of-life care |
+| **Pain, syndromes & iatrogenic harms** | Musculoskeletal/neuropathic/cancer pain, delirium, incontinence,<br>gait instability, falls, malnutrition, dehydration,<br>pressure sores, insomnia, post-fracture/stroke disability,<br>adverse drug reactions (`ADRs`), nosocomial infections,<br>restraint or catheter harms, end-of-life care |
 
 A single fall shows why a diagnosis list cannot replace bedside interdisciplinary assessment. Baseline dementia or arthritis explains vulnerability, while frontline staff uncover immediate triggers. Triggers include a new sedating drug, unassisted toileting, painful feet, or missing eyeglasses. Integrating injury evaluation, medication review, and functional baseline turns the event into targeted safety adjustments.
 
@@ -164,7 +164,7 @@ Strong leadership from a trained **medical director** sets clinical standards an
 
 | Documentation tool | Required elements & purpose |
 |---|---|
-| **Clinical face sheet** (<a href="?chapter=16#book-figure-16-2">Figure 16-2</a>) | Kept updated and **accompanies resident on transfer**; lists active problems, hospitalizations in last 12 months, major surgeries, allergies, functional and cognitive baseline, advance directives (`Do Not Hospitalize [DNH]`), surrogate contacts, and updating clinician |
+| **Clinical face sheet** (<a href="?chapter=16#book-figure-16-2">Figure 16-2</a>) | Kept updated and **accompanies resident on transfer**;<br>lists active problems, hospitalizations in last 12 months, major surgeries, allergies,<br>functional and cognitive baseline, advance directives (`Do Not Hospitalize [DNH]`),<br>**surrogate contacts**, and updating clinician |
 | **Subjective, objective, assessment, plan (`SOAP`) notes** (<a href="?chapter=16#book-table-16-5">Table 16-5</a>) | Replaces scanty entries like "stable"; records symptoms, weights, vitals, exam, team reports, presumptive diagnoses, psychotropic response, deprescribing, nursing orders, and discharge plans |
 | **Permanent advance care planning log** | Files all capacity and preference discussions legibly in a dedicated EHR or chart section without removal |
 
@@ -531,10 +531,10 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 | --- | --- | --- |
 | **Short-stay (post-acute)** | Hospital transfers & discharge | Rehospitalization rate, outpatient ED visits, successful return to home/community, 30-day potentially preventable readmissions, and infections causing hospitalization |
 | **Short-stay (post-acute)** | Function & mobility | Discharge Function Score, documented functional goals, attaining expected self-care/mobility at discharge, and change in self-care and mobility |
-| **Short-stay (post-acute)** | Safety, prevention & drugs | Falls with major injury, new or worsened pressure injuries, resident/staff influenza vaccination, staff COVID-19 primary series, resident pneumococcal vaccination, medication review with follow-up, and new antipsychotic use without a psychotic or related diagnosis |
+| **Short-stay (post-acute)** | Safety, prevention & drugs | Falls with major injury, new or worsened pressure injuries,<br>resident/staff influenza vaccination, staff COVID-19 primary series, resident pneumococcal vaccination,<br>**medication review** with follow-up,<br>and **new antipsychotic use** without a psychotic or related diagnosis |
 | **Long-stay** | Clinical harms & syndromes | Falls with major injury, urinary tract infections, self-reported moderate-to-severe pain, high-risk pressure injuries, low-risk bowel/bladder incontinence, indwelling bladder catheters, and daily physical restraints |
 | **Long-stay** | Function, nutrition & mood | Increased need for ADL help, worsened independent mobility, weight loss ≥5% in 1 month or ≥10% over two quarters, and depressive symptoms |
-| **Long-stay** | Prevention, drugs & utilization | Influenza and pneumococcal vaccination, new antipsychotic use without a psychotic or related diagnosis (schizophrenia, bipolar disorder, Tourette or Huntington disease, hallucinations, or delusions), antianxiety/hypnotic use, and hospitalizations or outpatient ED visits per 1,000 resident days |
+| **Long-stay** | Prevention, drugs & utilization | Influenza and pneumococcal vaccination,<br>**new antipsychotic use** without a psychotic or related diagnosis (schizophrenia, bipolar disorder, Tourette or Huntington disease, hallucinations, or delusions),<br>**antianxiety/hypnotic use**,<br>and hospitalizations or outpatient ED visits per 1,000 resident days |
 
 - **Antibiotic stewardship and quality of life:** Dedicated infection prevention and antibiotic stewardship programs curb MRSA, VRE, and *C. difficile*. Quality-of-life evaluation should capture choice and control over ADLs, outdoor access, interpersonal relationships, privacy, physical activity, and participation in care planning.
 

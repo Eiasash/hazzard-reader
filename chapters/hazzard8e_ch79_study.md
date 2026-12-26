@@ -432,7 +432,7 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Atherosclerotic renal artery stenosis (RAS)** | Careful evaluation with a focus on a renovascular cause, especially with relatively abrupt-onset diastolic hypertension. | Suspect RAS if serum creatinine rises **≥0.5–1.0 mg/dL** after starting an ACEi/ARB or HTN worsens severely, but **medical management matches revascularization** for BP control and CV mortality without surgical risk, so diagnosing RAS adds little value in most older adults |
+| **Atherosclerotic renal artery stenosis (RAS)** | Careful evaluation with a focus on a renovascular cause, especially with relatively abrupt-onset diastolic hypertension. | **Suspect RAS** if serum creatinine rises **≥0.5–1.0 mg/dL** after starting an ACEi/ARB or HTN worsens severely,<br>but **medical management matches revascularization** for BP control and CV mortality without surgical risk,<br>so diagnosing RAS adds little value in most older adults |
 
 - **Additional secondary causes and baseline evaluation:** Screen for **thyroid disease** (TSH), **parathyroid disease** (calcium and PTH), and **decongestants** (alongside NSAIDs and steroids). Baseline tests include fasting glucose, CBC, lipid profile, creatinine, sodium, potassium, **calcium, TSH**, urinalysis, and ECG; add cognitive/memory testing when clinically warranted.
 

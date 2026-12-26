@@ -91,7 +91,7 @@ Routine evaluation requires only urinalysis, mainly to detect microscopic hematu
 
 | Diagnostic test | Role and key thresholds |
 | :--- | :--- |
-| Postvoiding residual (PVR) | Not required initially in mild–moderate LUTS (75th percentile 35 mL; larger in morning). Check with complex neurologic disease, unexplained renal impairment, detrusor-impairing drugs (anticholinergics, opioids, calcium channel blockers), or failed empiric therapy |
+| Postvoiding residual (PVR) | **Not required initially** in mild–moderate LUTS (75th percentile 35 mL; larger in morning).<br>**Check with** complex neurologic disease, unexplained renal impairment,<br>detrusor-impairing drugs (anticholinergics, opioids, calcium channel blockers),<br>or failed empiric therapy |
 | Peak urinary flow rate | Normal flow (> 12 mL/s with voided volume ≥ 150 mL) excludes BOO; low flow does not distinguish obstruction from a weak detrusor |
 | Cystoscopy | Indicated for failed medical therapy, hematuria (especially in smokers), positive cytology, or pelvic pain; do not use to diagnose BOO |
 | Pressure-flow & renal ultrasound | Pressure-flow assesses outlet function during voiding; consider renal ultrasound for new renal impairment (hydronephrosis usually occurs only when PVR > 150 mL) |

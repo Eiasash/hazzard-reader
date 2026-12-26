@@ -102,7 +102,7 @@ A central pain-prone phenotype includes female sex, early-life trauma, and a fam
 | :--- | :--- |
 | Peripheral tissue | Minimal evidence; reduced epidermal nerve fiber density on skin biopsy, resembling small fiber neuropathy but nonspecific |
 | Sensitization | Increased pain after repeated noxious stimuli ("windup" or temporal summation) and diminished endogenous pain inhibition |
-| Neuroendocrine & autonomic | Hypothalamic-pituitary dysregulation (abnormal adrenocorticotropic hormone [ACTH], cortisol, and a possibly blunted stress response); abnormal heart-rate variability, attenuated orthostatic and cold-pressor responses, and reduced plasma and cerebrospinal fluid catecholamines |
+| Neuroendocrine & autonomic | **Hypothalamic-pituitary dysregulation** (abnormal adrenocorticotropic hormone [ACTH], cortisol, and a possibly blunted stress response);<br>abnormal **heart-rate variability**, attenuated orthostatic and cold-pressor responses,<br>and reduced plasma and cerebrospinal fluid catecholamines |
 | Neuroimaging | Functional magnetic resonance imaging (MRI) shows heightened activation in the anterior cingulate cortex, insula, and secondary somatosensory cortex;<br>less gray matter on voxel-based morphology;<br>reduced regional blood flow on single-photon emission computed tomography (SPECT) |
 | Genetics & epigenetics | **14-fold** higher risk in siblings;<br>chromosome 17 linkage; serotonin transporter (5HTT) promoter polymorphisms;<br>histone modification and deoxyribonucleic acid (DNA) methylation |
 
@@ -323,7 +323,7 @@ MPS can occur alone or alongside temporomandibular joint dysfunction, visceral p
 | Hypothesis | Proposed mechanism |
 | :--- | :--- |
 | Integrated | Direct trauma (whiplash, injury) or indirect overuse causes an energy crisis: aberrant acetylcholine release, excess calcium, adenosine triphosphate (ATP) depletion, sustained contracture, and capillary compression.<br>This forms contraction knots and local inflammation (substance P, calcitonin gene-related peptide [CGRP], bradykinin, serotonin, tumor necrosis factor-alpha, interleukins);<br>electromyography (EMG) shows spontaneous electrical activity in the MTrP. |
-| Neurogenic | Visceral or somatic primary disease (irritable bowel syndrome, chronic pelvic pain, osteoarthritis) bombards the dorsal horn via group III and IV fibers, driving central and peripheral sensitization, antidromic CGRP and substance P release, and alpha motor neuron excitation without direct muscle trauma. |
+| Neurogenic | Visceral or somatic primary disease (irritable bowel syndrome, chronic pelvic pain, osteoarthritis) bombards the dorsal horn via group III and IV fibers,<br>driving central and peripheral sensitization,<br>antidromic CGRP and substance P release,<br>and alpha motor neuron excitation without direct muscle trauma. |
 | Cinderella | Small motor fibers are recruited first and deactivated last during low- to moderate-level exertion, causing selective overload (e.g. upper trapezius MTrPs after 30 minutes of typing). |
 | Shift | Postural muscles rotate fiber recruitment in shifts; MPS develops when relaxation intervals shorten. |
 

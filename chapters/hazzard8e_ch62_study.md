@@ -260,7 +260,7 @@ no: Admit to the intensive care unit for acute ICH; stop antithrombotics, revers
 | **Cervical arterial dissection** | Most common "other" cause;<br>ICA (~2 cm above bifurcation) causes unilateral neck pain and Horner syndrome;<br>vertebral causes occipital pain and lateral medullary ischemia |
 | **Giant cell arteritis** | Transient monocular blindness, vertebrobasilar predilection; urgent erythrocyte sedimentation rate and C-reactive protein |
 | **Reversible cerebral vasoconstriction syndrome** | Recurrent thunderclap headaches; linked to selective serotonin reuptake inhibitors (SSRIs) and sympathomimetics |
-| **Other arteriopathies & thrombosis** | Primary central nervous system angiitis, cerebral venous sinus thrombosis, cancer-associated thrombosis, Binswanger subcortical leukoencephalopathy, and cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL, Notch3) |
+| **Other arteriopathies & thrombosis** | Primary central nervous system angiitis, cerebral venous sinus thrombosis,<br>cancer-associated thrombosis, Binswanger subcortical leukoencephalopathy,<br>and cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL, Notch3) |
 
 ### Intravenous thrombolysis
 
@@ -674,7 +674,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 | Territory | Key clinical features |
 | --- | --- |
-| **Middle cerebral artery (MCA)** | Gaze deviation (printed as "contralateral" in Ham's Table 56.1; Hazzard and Ham's own case note gaze prefers the injured hemisphere), contralateral homonymous hemianopia, contralateral face/arm/leg hemiparesis (arm > leg), left-hemisphere aphasia, right-hemisphere dyspraxia and hemineglect |
+| **Middle cerebral artery (MCA)** | **Gaze deviation** (printed as "contralateral" in Ham's Table 56.1; Hazzard and Ham's own case note gaze prefers the injured hemisphere),<br>**contralateral homonymous hemianopia**, contralateral face/arm/leg hemiparesis (arm > leg),<br>**left-hemisphere aphasia**, **right-hemisphere dyspraxia** and hemineglect |
 | **Anterior cerebral artery (ACA)** | Cognitive changes (confusion, disorientation, memory loss), abulia or apathy, euphoria or disinhibition, contralateral hemiparesis (leg > arm), impaired bladder control |
 | **Posterior circulation (PCA, basilar, vertebral)** | Dizziness and vertigo, nausea and vomiting, diplopia/nystagmus/dysconjugate gaze, dysarthria/dysphagia/hoarseness, limb and truncal ataxia, crossed face-and-body signs, altered consciousness, amnesia, and behavioral changes |
 | **Lacunar syndromes** | Pure sensory stroke, pure motor stroke, sensorimotor stroke, dysarthria–clumsy hand syndrome, ataxic hemiparesis |
