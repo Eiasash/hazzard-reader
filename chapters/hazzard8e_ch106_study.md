@@ -145,7 +145,7 @@ Catheter-associated UTI (CAUTI) needs a catheter, compatible symptoms without an
 
 - A Penrose drain is a surgical drain, not a urinary catheter.
 - A catheter removed a week ago is outside the 48 hours.
-- *E. coli* at 10⁵ cfu/mL without a symptom is colonization.
+- Growth of 10⁵ cfu/mL *E. coli* without a symptom is colonization.
 
 Fever with a new cough and crackles points to the lung, whatever the urine grows.
 
@@ -267,7 +267,7 @@ Most of these studies left out catheters, severe sepsis, a weak immune system, a
 | **An ACE inhibitor or ARB** | Potassium rises when creatinine clearance is low, also with sacubitril-valsartan.<br>Use with caution and check potassium<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | **Phenytoin** | Phenytoin toxicity becomes more likely. Avoid TMP-SMX with phenytoin<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 
-**Exam:** ciprofloxacin explained why a woman on amiodarone and risperidone fainted (Basic, 2024). Harrison lists TMP-SMX as QT-prolonging too, but no beta-lactam.
+**Exam:** ciprofloxacin explained why a woman on amiodarone and risperidone fainted (Basic exam, 2024). Harrison lists TMP-SMX as QT-prolonging too, but no beta-lactam.
 
 **Brown urine** from nitrofurantoin is harmless. Continue if she improves and has neither bloody urine nor signs of liver disease.
 
@@ -328,8 +328,6 @@ The best prevention is **no catheter**. If she needs one, take it out as soon as
 - some operations; take it out preferably within 24 hours, unless another reason remains
 
 **Not reasons:** incontinence alone, hard transfers or routine charting of urine. A catheter does not replace nursing care.
-
-[<a href="?chapter=47#p715">Reasons for a long-term catheter</a>].
 
 **In retention, start with intermittent catheterization**, because it may cause fewer infections. Change briefly to an indwelling catheter when she needs it **more often than every 4 hours** or drains more than 500 mL every 4 hours<span class="study-source-link"> (JAMA Netw Open, 2024)</span>.
 
@@ -520,6 +518,8 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 - **אמצעים שיש להימנע מהם (סעיף 2.7):** אין לבצע **סקירה או טיפול בבקטריוריה אסימפטומטית (ASB)** למעט בהריון, במושתלי כליה ולפני פעולות אורולוגיות חודרניות (סעיפים 2.7.2–2.7.3); אין לתת אנטיביוטיקה סיסטמית מונעת ל־CAUTI ואין לבצע שטיפות צנתר/שלפוחית.
 
 **Antimicrobial resistance in Israeli uropathogens and *E. coli* bacteremia.** Community systemic antibiotic use in Israel remains high at **781** dispensations per 1,000 adults/year in 2025 across three health funds (HMOs) ([QICH 2025, slide 106](https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf)), driving substantial local resistance relevant to empiric UTI therapy in older Israelis:
+
+### Resistance in Israel
 
 | Israeli surveillance / cohort | Sample & setting | Key resistance & clinical findings |
 |---|---|---|
