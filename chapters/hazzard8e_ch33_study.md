@@ -352,11 +352,11 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Normal aging or eye disease | A clear drop in corrected high-contrast visual acuity is disease.<br>Slow focusing, confusing dark colors and slow dark adaptation are normal. | <span class="study-source-link"><a href="?chapter=33#p470">p. 470</a>, <a href="?chapter=33#p471">p. 471</a></span> · <span class="exam-chip">2020</span> |
-| Who to refer for rehabilitation | Acuity below 20/50 in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
+| Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
 | Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=33#p639">p. 639</a></span> |
 | Light an older adult needs | 2 to 3 times more than a younger adult. | <span class="study-source-link"><a href="?chapter=33#p471">p. 471</a></span> |
 | Visual disorders after stroke | Found in 20% to 40%. Test the visual fields by perimetry. | <span class="study-source-link"><a href="?chapter=33#p474">p. 474</a></span> |
-| Acuity for newspaper print | About 20/40 or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
+| Acuity for newspaper print | About 6/12 (20/40) or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
 | How common visual loss is | After age 85, about 1 in 4 older people are visually impaired.<br>In nursing homes, as many as half of residents. In one study only 25% of eligible residents were referred. | <span class="study-source-link"><a href="?chapter=33#p476">p. 476</a>, <a href="?chapter=33#p477">p. 477</a>, <a href="?chapter=33#p469">p. 469</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a>; Lord et al. 2002; Haran et al. 2010</p>
