@@ -28859,24 +28859,6 @@
       "firstSix": "It is now appreciated that some",
       "sha256": "0a1e7b09861cbe6ab9eb03058f643a0ac01676efef3cd473e71719ac5d49a56a"
     },
-    "question/mcq-0f5980839fdcf9136b86fb63/key-note@17ba4dcc49c0c3345118b0e508b7baf6c2b46adee23c9601860bc3c6c3c0def0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-0f5980839fdcf9136b86fb63/key-note@a09ab0874af03e80f519e56110e584459f72d06b392f176ebabf36717d92a765": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "To meet diagnostic criteria for probable",
-      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
-    },
-    "question/mcq-0f5980839fdcf9136b86fb63/key-note@cf4ee06e68c66048c5ef17e64af952165e16bb8637682d95e37c6c58dd194271": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "If one core feature without any",
-      "sha256": "93d61972a748cb507b83bc38bca594316090b5b535b676da1da1e104b1ce3ad5"
-    },
     "question/mcq-0f5980839fdcf9136b86fb63/opening@330f0cb2bc05c492621677c8dcbb7546b70d0eb08fc4c3d2321cfc8e7fca91d8": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
@@ -28888,12 +28870,6 @@
       "locator": "p. 984",
       "firstSix": "If one core feature without any",
       "sha256": "93d61972a748cb507b83bc38bca594316090b5b535b676da1da1e104b1ce3ad5"
-    },
-    "question/mcq-0f5980839fdcf9136b86fb63/option/0@3780fa49c018e8ece40b38b38cbb3a34d347596d8df21eb2f3c14daf86c02f1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
     },
     "question/mcq-0f5980839fdcf9136b86fb63/option/0@935dde2fbd319847eedd5d08853b81d5aab0be46c29f42c1ce32c762dd34243f": {
       "source": "Hazzard 8e",
@@ -31185,24 +31161,6 @@
       "firstSix": "The QRS axis may shift to",
       "sha256": "3a38972908de64e55fc94a95ccae1fcef595e65092facdf25ddb17f91aca4e63"
     },
-    "question/mcq-11cd4c7df5f06368806ea398/opening@80108d0f900d7c170b66406457acb5f7d796afc159b4359212a49f836cf7e98c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-11cd4c7df5f06368806ea398/opening@f7d8c7f80db7bffd8ff4471487744da22d614ecb5f0cadcd6a0ebed41de96af7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-11cd4c7df5f06368806ea398/option/0@765eee5c0e1861d40f340b229df2cca0e6e87b525bb3c04b488d7560cdb010ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
     "question/mcq-11cd4c7df5f06368806ea398/option/1@2a9c5dfaaf5fae5e89244a65df80d414e17433e94c4a1f84e4dc3b6e37238869": {
       "source": "Hazzard 8e",
       "locator": "p. 906",
@@ -31210,18 +31168,6 @@
       "sha256": "04f5b5ffa349ed24777b0b9569a5c4f6f5f0112f7cd006dea6b4e706ff6fb28e"
     },
     "question/mcq-11cd4c7df5f06368806ea398/option/1@48ad23854e2a2372dc29cd5424b26a8519d229536e0e3a0eabc2383addbad691": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-11cd4c7df5f06368806ea398/trap@4bdd26c051d3d3e7082e3e51af2923f776c9193a2a322b9a0e8bc71833b956aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "Structural magnetic resonance imaging MRI often",
-      "sha256": "8d088d0b7244c99bbec215b927ded98002ec142a70b116960a94d2b8a6feaf61"
-    },
-    "question/mcq-11cd4c7df5f06368806ea398/trap@8ce69376404c7b8f5814ffae579c1f5f454f031541fa188050ba1abb02e04a8a": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
       "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
@@ -35059,18 +35005,6 @@
       "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d",
       "source": "Hazzard 8e"
     },
-    "question/mcq-14a74b272deb47e84ad4ed44/opening@42c211f9a1e8a353ef0caf520a08d842ea03e3c5382162b06aac17de9759a0c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "There are also behavioral symptoms such",
-      "sha256": "011b7d86195e9d7af94737c9447d266bcde022768b60c225676402824f58a0dc"
-    },
-    "question/mcq-14a74b272deb47e84ad4ed44/opening@4e16a3039bf338974c27bd48a5675449ea96b79c04090207f5ad7326ea5f20f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "The prevalence of postconcussive syndrome following",
-      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
-    },
     "question/mcq-14a74b272deb47e84ad4ed44/option/0@b9ea28a4781afe9115304f759bf8b7436ed0e8600c08697faae1237fc6a2f649": {
       "source": "Harrison 22e",
       "locator": "p. 3574",
@@ -35083,12 +35017,6 @@
       "firstSix": "Guidelines have also indicated that older",
       "sha256": "792997cb26487d4a4aa2eb95d81ed44c5bbbc2f79f998bf05bb4887f16daa301"
     },
-    "question/mcq-14a74b272deb47e84ad4ed44/option/1@3854c055778a886942e07438d7e4567ac7d3bb33dfa9cf7646b06e0e19e88802": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "Even after recovery from the acute",
-      "sha256": "785e5411f78dcb93b96c0642d152b0ff077698198c6826fffbc7e162d4033f12"
-    },
     "question/mcq-14a74b272deb47e84ad4ed44/option/2@4402085b745c0e5f3b5296960b2b47c0af1efa7cee0388cb9ad0b9bf36d07113": {
       "source": "Hazzard 8e",
       "locator": "p. 995",
@@ -35100,18 +35028,6 @@
       "locator": "p. 995",
       "firstSix": "Additionally impaired memory and cognition fatigue",
       "sha256": "d908a6e2d6824bdca1139140175250ed8f5109aea4d192887fdf92921aac84ba"
-    },
-    "question/mcq-14a74b272deb47e84ad4ed44/option/3@3359d6a3173b94e154f62e6d647829e22de579a2367bb8c8ed9bfa302735674c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "The prevalence of postconcussive syndrome following",
-      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
-    },
-    "question/mcq-14a74b272deb47e84ad4ed44/option/3@50c4f59b038e2305085d8abb2b9c5092df4415ed17a72e02e437d8ae1ee21fd4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "and an initial GCS of 13",
-      "sha256": "24d4abdd6eadbe1f90f438dfbdb0223bd3842f429e374a8ce3c780ccb84ccefb"
     },
     "question/mcq-14a74b272deb47e84ad4ed44/trap@7cd1dda2f1887d449bd82c30480307bbf9803408873acde3f6f4e942e7ef1943": {
       "source": "Hazzard 8e",
@@ -49130,30 +49046,6 @@
       "firstSix": "To meet diagnostic criteria for probable",
       "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
     },
-    "question/mcq-220af0ce42a5a8e6b5aa8ccc/key-note@4e0e1b7222f65cf46a2db41138f7269dd3ba8e75a561b278775ccf54780b0eb3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In the revised schema core features",
-      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
-    },
-    "question/mcq-220af0ce42a5a8e6b5aa8ccc/key-note@9c593e7ed134635deaf908cfcf21c17293d867d457ae7ecb0a5e027846f2421b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-220af0ce42a5a8e6b5aa8ccc/opening@8cc56707139ad9d7ab3b6bcf83e3705e67c0f430299c7696f6840897ff834485": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "To meet diagnostic criteria for probable",
-      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
-    },
-    "question/mcq-220af0ce42a5a8e6b5aa8ccc/opening@c00fe397569e0da7be0461dcca170d06339c5bf2bf0398ebe7fafc54197954de": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In the revised schema core features",
-      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
-    },
     "question/mcq-220af0ce42a5a8e6b5aa8ccc/option/0@50abb02b0591c32bf47943c59d184d50d2eb83159a2cd7df8ed5cff6eadb88cb": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
@@ -49171,24 +49063,6 @@
       "locator": "p. 984",
       "firstSix": "In the revised schema core features",
       "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
-    },
-    "question/mcq-220af0ce42a5a8e6b5aa8ccc/option/1@dc59113b93f310c6f5875d5096c1a1d9a92aba8eddab22a4adabf6ff4bf21131": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-220af0ce42a5a8e6b5aa8ccc/option/2@3c51e15a2cf5abbc829acb3acd54efac07050ae9f0c4ea8a0fc982ae72e446c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In PDD cognitive deterioration occurs in",
-      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
-    },
-    "question/mcq-220af0ce42a5a8e6b5aa8ccc/option/2@9347293a05c66ecd393871be3d1d9c68f6b7872cbb7f42abe91327ec88b8f680": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In PDD cognitive deterioration occurs in",
-      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
     },
     "question/mcq-220af0ce42a5a8e6b5aa8ccc/option/3@1fff527ea8862be99b05ad11aa327d34d74262893d0e55550fa04bf82f2d1fc1": {
       "source": "Hazzard 8e",
@@ -59867,12 +59741,6 @@
       "locator": "p. 988",
       "firstSix": "Approximately 20 show TDP pathology usually",
       "sha256": "c5441ce82099d35caf76fd46c260dda16149ae4cb6867b129dde1def8280ee6a"
-    },
-    "question/mcq-2b4cea4e41b7da9545fcddb9/trap@adb378eb241bc14d2462693b44a945d3cc0095f5571c0a4ecc1f4c509b8fa826": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "Thus careful attention to the development",
-      "sha256": "36d52ea90ed108f5926a61e4f6979f9b6188fde073e9c5fbc54474d4339e86b4"
     },
     "question/mcq-2b6b550c0a3690fbb8fed417/opening@566e4f9e048bb207f4765927fdb0a80c883aef70ad44eb9bf03a76e2d02dca11": {
       "source": "Hazzard 8e",
@@ -81553,18 +81421,6 @@
       "locator": "p. 993",
       "firstSix": "Paraneoplastic processes should be considered in",
       "sha256": "f4b0fe4f6a153ca4e36c9d6631e50abc837b72290091baa269f81b1755d53c25"
-    },
-    "question/mcq-3de654198060d3c966a69b80/option/1@724cd6ec87cb7e9591907f761c844df17c934e54f374dc053e783f10f7ff2333": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "Genetic analyses are estimated to identify",
-      "sha256": "ebfd00868913ec6ddf45cc852c5747b6ba3a218aaa7c5b7a08039578d9068ff0"
-    },
-    "question/mcq-3de654198060d3c966a69b80/option/1@768a26300c7a6d4e6571fedd795f2e4007cb0848c1d1505bb2f70ae03eb2da91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "The likelihood that a gene mutation",
-      "sha256": "d85494c5dfa41d4eab2e024612b0d2112b470ff2d97508a6a69327d7622f7129"
     },
     "question/mcq-3de654198060d3c966a69b80/option/2@ddf9b04ce53ccf44c3f1f1a5807efc8f75b3e4e986ae0d9c353641494ecda147": {
       "source": "Hazzard 8e",
@@ -109354,18 +109210,6 @@
       "firstSix": "Pressure-flow studies are indeed required to",
       "sha256": "7d8be5103f512e13615f69dfd5f51425a18961d7eacb867f589d02158cfec456"
     },
-    "question/mcq-547eebb19117759411a47609/opening@39560f7dce00b6fc7397809cac019b5baa11a0e34ac1599399a0cf1794832ee3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Eye movement abnormalities are the hallmark",
-      "sha256": "80524b01342f4d2b88d8b446f2ae7ed2a78685f9183f20938cc257fbe2462840"
-    },
-    "question/mcq-547eebb19117759411a47609/opening@704d5792450df94c683384c5827f13dfd73b1e8c030a39d8cd66ae8781faf80a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 941",
-      "firstSix": "Slowing of vertical eye movements/saccades",
-      "sha256": "f54289b92ac6ae4af2e3343b18e0ed28f20d48389ccf55c7c71b2816a77d5fb3"
-    },
     "question/mcq-547eebb19117759411a47609/option/0@22459948552aecaac463d5511a397efbea6b0aa5e7330556a16db2fc14849b0f": {
       "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
       "locator": "p. 908",
@@ -109383,30 +109227,6 @@
       "locator": "p. 993",
       "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-547eebb19117759411a47609/option/3@4d583a8a94145585ce8a50e520343aedc8dfdd4c4858d8016c80038b63389c2e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 941",
-      "firstSix": "Slowing of vertical eye movements/saccades",
-      "sha256": "f54289b92ac6ae4af2e3343b18e0ed28f20d48389ccf55c7c71b2816a77d5fb3"
-    },
-    "question/mcq-547eebb19117759411a47609/option/3@647c736452a05370668a318606382a7c6f72ec27dd600b6ee5771182c0ef7b1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Eye movement abnormalities are the hallmark",
-      "sha256": "80524b01342f4d2b88d8b446f2ae7ed2a78685f9183f20938cc257fbe2462840"
-    },
-    "question/mcq-547eebb19117759411a47609/trap@41d89e13ee00b6cc32742fbaf171399c66940194e9cd8c7911efb68d38d04c47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Close evaluation of eye movements will",
-      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
-    },
-    "question/mcq-547eebb19117759411a47609/trap@6dc2ca41617945e4aba97fb3424aabdc18a489d7ad2d600ad94e4c2089e82929": {
-      "source": "Hazzard 8e",
-      "locator": "p. 941",
-      "firstSix": "Slowing of vertical eye movements/saccades",
-      "sha256": "f54289b92ac6ae4af2e3343b18e0ed28f20d48389ccf55c7c71b2816a77d5fb3"
     },
     "question/mcq-54855672e06bbe4e0da24eee/opening@b096e18860593e39c04cf88dd54cb56b7248d2da3b06b53e3545ca311f5b2718": {
       "source": "Harrison 22e",
@@ -118603,18 +118423,6 @@
       "locator": "p. 597",
       "firstSix": "Surgical intervention is reserved for severe",
       "sha256": "e0725f573a409e6248f512b76d95148f43c41e7784e6de306366d6eabeda8cfb"
-    },
-    "question/mcq-5bf331fde8ae2c6f9f86f24b/key-note@c17f2e6115cbdb85e1719010ce3c053023317c376ab227efa42071f6274cf100": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-5bf331fde8ae2c6f9f86f24b/key-note@c666bdf75370e7b52dc76aa5a8be4190d0fb0b17c8b7b745dd5e42e5f2ef4822": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "To meet diagnostic criteria for probable",
-      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
     },
     "question/mcq-5bf331fde8ae2c6f9f86f24b/opening@3e4d2e7a8cba5369a53701d5d311b10f7c475d4c141d95fe46249f9db760cb6b": {
       "source": "Hazzard 8e",
@@ -143767,12 +143575,6 @@
       "firstSix": "In the absence of DLB-specific trial",
       "sha256": "11b6b86bf9af5f5600baaf022cf2acb1527fbca354ec70326b6ba0c0da0e4929"
     },
-    "question/mcq-705a7dd63bd2b53167291138/option/0@e6b31ecd7143a883ca2e68082b988e2e4d5cf0f5a7718e6c8880fe5d8080b128": {
-      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
-      "locator": "section: Neuropsychiatric symptoms.",
-      "firstSix": "In alignment with general advice on",
-      "sha256": "034572fc7e5fcc9fa5e11acf595781a6bbc5f855618cdf712f0b4044fbbd10cd"
-    },
     "question/mcq-705a7dd63bd2b53167291138/option/1@0a1c668b9b662063087b3f678349fbcc91cc4d5eb3242af862b9676cecf8de88": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
@@ -146895,12 +146697,6 @@
       "firstSix": "RBD occurs in 85 of DLB",
       "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
     },
-    "question/mcq-72ec9475b053196055f36d12/opening@dbf1fe787302493d59be17c46897fd8198142446dc1c89917b78778088a27529": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "RBD if severe can be treated",
-      "sha256": "97bef4c2d70b3b570201144b1894448c302532efa779e01e65ee727c2f8611fd"
-    },
     "question/mcq-72ec9475b053196055f36d12/option/0@682631e3172ce1dbf9dcb9376e4b6039724a5bb4057551bb02a59fff7a8fb2ac": {
       "source": "Hazzard 8e",
       "locator": "p. 983",
@@ -146912,12 +146708,6 @@
       "locator": "p. 984",
       "firstSix": "Social stimulation and physical exercise to",
       "sha256": "9e1be9c7479129cd57ff51243751426d821dd3cd2a1d320740fddd0a456d8ce7"
-    },
-    "question/mcq-72ec9475b053196055f36d12/option/1@a1dd7391e6cf3410f0737836e5811748c95f89f3abc9015f6256d8b9ed828a21": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "RBD if severe can be treated",
-      "sha256": "97bef4c2d70b3b570201144b1894448c302532efa779e01e65ee727c2f8611fd"
     },
     "question/mcq-72ec9475b053196055f36d12/option/1@ac5bc6ff96c5f79322881443be40e7be729e662a24a11673c20ca03aca84fbe1": {
       "source": "Hazzard 8e",
@@ -146948,12 +146738,6 @@
       "locator": "p. 983",
       "firstSix": "Accurate diagnosis has clinical implications as",
       "sha256": "f8b9323a8e9968755458c5c46de04e19e7dc5313256e70cea8aa1734832988bb"
-    },
-    "question/mcq-72ec9475b053196055f36d12/trap@f1d94a9839e9bcefa811e62a094094f5c7efc2531a9092693f891a82ee103c95": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "The core features of DLB are",
-      "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92"
     },
     "question/mcq-7319e79077ad4bac3d4ea2d6/opening@00ccd1bdb2ca3e2fead622274140505a860346175fe59bc9fdebba00fe592f39": {
       "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
@@ -150922,12 +150706,6 @@
       "locator": "p. 984",
       "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
       "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-75f20a243f65f847ffef005f/key-note@f33d65b7d573b307939dd8eb4c73149dc2d54adbabc7824c6e3b0348dc553791": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "In the DLB diagnostic criteria RBD",
-      "sha256": "eaf4308d4f1bf89d888596e49dc60ee67fe6c5e60cc0752754565993cfa09873"
     },
     "question/mcq-75f20a243f65f847ffef005f/opening@2ac1c1def4807ca42594627ba635696efbc1a66079bcaff559d60ba628ccc0f3": {
       "source": "Hazzard 8e",
@@ -179874,18 +179652,6 @@
       "firstSix": "This problem may be reduced by",
       "sha256": "f75991b1ddae579ea5477e066adccb120bf7f2729f36e3e59ff19fa297f2803c"
     },
-    "question/mcq-8ebd24e88685391b550381e3/opening@9e7d00ca2ff92aa4d755692d6094d94597f3d99a94793ab60b5615105c4d8912": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-8ebd24e88685391b550381e3/opening@bffd1cac602b7ea0d3841b63f8093f15f9c15cbe5ec0affd18ab4ec3a5f603eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Combined cortical and subcortical deficits are",
-      "sha256": "ddada002ee4af06e1401de77fb75396ec89f55ad31b85a0f57427fd83026cc38"
-    },
     "question/mcq-8ebd24e88685391b550381e3/option/0@53834d6fa5324906fe7fff7307baa259ee567fbebd3b6c6713feff19e26631fd": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
@@ -179898,12 +179664,6 @@
       "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
       "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
     },
-    "question/mcq-8ebd24e88685391b550381e3/option/1@3c60e43c17065346ba3e665f06f05c90dac2cc958d1b66cbf5f29f8c7fc500c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
     "question/mcq-8ebd24e88685391b550381e3/option/1@5651f75ffde43a7230280f04d95cc6641323f3231619509a6b7de34dd9e0d0ed": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
@@ -179911,36 +179671,6 @@
       "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
     },
     "question/mcq-8ebd24e88685391b550381e3/option/2@8c542890df05440ce7650bf4bef8a27bdccb954f4f38f9e25ee81c52070035c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-8ebd24e88685391b550381e3/option/2@ec1f3fb3241a26819ddaa02a48bb71677d481ede5a2e994d5138afa7a9e4ab88": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-8ebd24e88685391b550381e3/option/3@54bb8ac12bba93573ee10e7e7e9460d5fd94f1da44b886dbe861ab90f898d72f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Combined cortical and subcortical deficits are",
-      "sha256": "ddada002ee4af06e1401de77fb75396ec89f55ad31b85a0f57427fd83026cc38"
-    },
-    "question/mcq-8ebd24e88685391b550381e3/option/3@ab562a9c94c62fcda47dcc8e42e93f73d05078e32c91bfb86e9db986de1c16b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Combined cortical and subcortical deficits are",
-      "sha256": "ddada002ee4af06e1401de77fb75396ec89f55ad31b85a0f57427fd83026cc38"
-    },
-    "question/mcq-8ebd24e88685391b550381e3/trap@015a62740ac2e513c43a95f804f7e8f95c44eeabdd1eee8057a08872de7dd432": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-8ebd24e88685391b550381e3/trap@8a0115bc33d6e43e98fd79fda3e5921ef0436d5fccada580a43f046fd641ef20": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
       "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
@@ -188209,18 +187939,6 @@
       "locator": "p. 2125",
       "firstSix": "Ven tricular aneurysms are readily detected",
       "sha256": "0721474853bf9620906d4248d58a3aa6431049d12f7ac00726572dc55131f1c5"
-    },
-    "question/mcq-959ef926c69993fddf35e106/key-note@385750ea625c7d686b233ac3fe89c46fe6064fc250eefcbf85d15cdb3f1ed5cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "question/mcq-959ef926c69993fddf35e106/key-note@dec43eacd60126ff8feba83a454a0991cac6a7806f9badb77f676fd65de0fbf4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "To meet diagnostic criteria for probable",
-      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
     },
     "question/mcq-959ef926c69993fddf35e106/opening@15ef3dade9d3d4a216a8a2190f01957a831d40a344173b52ebf49c04407578f6": {
       "source": "Hazzard 8e",
@@ -197519,12 +197237,6 @@
       "firstSix": "The importance of the first symptom",
       "sha256": "bd383a86bfeab0214492c6196ec3d76b67397ac40b9d5cb56323e08b069a37f2"
     },
-    "question/mcq-9db5505a98b0c7907a908379/option/0@eeabbca5ee4338736fb4d1cfc39604bde39e78f1061e6f9457502c854ae7ff4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "When cognitive testing is completed suspicion",
-      "sha256": "a8905afd7ebdee515fd987a99896de4cc99f5cb5073a8ff09c44e677a2742ec1"
-    },
     "question/mcq-9db5505a98b0c7907a908379/option/1@cb3d2d0c8687b7555ec5df99dd7aee8f48d95491fc36c5f33ab25a3c3ba7f669": {
       "source": "Hazzard 8e",
       "locator": "p. 989",
@@ -202905,18 +202617,6 @@
       "locator": "p. 982",
       "firstSix": "History of falls and dysphagia with",
       "sha256": "1ecdf650a9a634544f30518e66368d3749ffecde6abf8dcbffd036cde5001abb"
-    },
-    "question/mcq-a1f67cc915e84de47a4dc33a/option/1@f4e6069a4712fd15545c1c292228d29e6014a1a8b01fa9c4de5c2dc93e4e4677": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Horizontal gaze abnormalities are more typical",
-      "sha256": "d45ecbed52761a6dd4ed3dd6ccb61670e7acf32277ee81f7be092b24528fa1c8"
-    },
-    "question/mcq-a1f67cc915e84de47a4dc33a/option/2@6fdb0284fec6fdbe9ee30bc998901aef698989fc1b4ea4601e7b1ca81dfcbfff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "RBD occurs in 85 of DLB",
-      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
     },
     "question/mcq-a1f67cc915e84de47a4dc33a/option/3@ad7f2a6e9a65ec8f16d4fbb89966305d23f55f58de48f8f3c1261e0c7d372933": {
       "source": "Hazzard 8e",
@@ -251783,23 +251483,11 @@
       "firstSix": "The clinical course is relentlessly progressive",
       "sha256": "b590a7d997ec9a9869ca844d5ecf0a14e58df9edf866542067098f7a7fdc984d"
     },
-    "question/mcq-cd96f9e234e81cf6b90a0ca6/option/0@59697da23e6446fc5f1f1e7d362415e3a53558f3c899794648ad9fcc6fba6946": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "This is best achieved with a",
-      "sha256": "aefcb2e06a7c7946f3bf326f35874798d83fa23388cedf901112ca19263f57e8"
-    },
     "question/mcq-cd96f9e234e81cf6b90a0ca6/option/1@13482aa68e79d8560a5147ecc72e6f9f5707c8d0cef68c338604d7f63148c8b2": {
       "source": "Hazzard 8e",
       "locator": "p. 991",
       "firstSix": "Mild muscle weakness progresses to inability",
       "sha256": "c16501af6fbf438937bed3ea17d30f4f06c8ccb3b5dd84dfc304e9d291164ef4"
-    },
-    "question/mcq-cd96f9e234e81cf6b90a0ca6/option/2@df39558d1efca28b3adb6fdb4ecfdbef53232d10483e1379e0bdc0dcf9d4ed4e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "The clinical course is relentlessly progressive",
-      "sha256": "b590a7d997ec9a9869ca844d5ecf0a14e58df9edf866542067098f7a7fdc984d"
     },
     "question/mcq-cd96f9e234e81cf6b90a0ca6/option/3@d9e1e00186f1bf110f8d5d9bace219352eddba93e47464a92aaeae67adbfa584": {
       "source": "Hazzard 8e",
@@ -270883,12 +270571,6 @@
       "firstSix": "Given these risks the American Psychiatric",
       "sha256": "b82564a6d1b6b5da5ed32292e1da8d24109e118af990f5c2988c271e7b841ab3"
     },
-    "question/mcq-def61e8caade30d13b59cd2e/option/0@23f81ed228cde7e44e0e055c247bee90394f2bcc348123346ff304341ac90ea8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 911",
-      "firstSix": "Memantine Namenda is an FDA-approved medication",
-      "sha256": "a023df8ef582f65e9d3b312b80ffeeaf5d8bce428a2f82753eade452534f75ca"
-    },
     "question/mcq-def61e8caade30d13b59cd2e/option/0@63a46e4f3634325e2c164056fb2577ceec5a2a75f6e1d5ca0d7e5a69e935969a": {
       "source": "Hazzard 8e",
       "locator": "p. 911",
@@ -270912,18 +270594,6 @@
       "locator": "p. 991",
       "firstSix": "There is no theoretical basis for",
       "sha256": "109843be3d7af1d097027b1667c3c7c06a29ed503ca78edbf488938b49424d87"
-    },
-    "question/mcq-def61e8caade30d13b59cd2e/option/3@285e598d7983ba77b5fcaea30548d6774dce394ddb9877257a0acce421f90240": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "If a risk/benefit assessment favors the",
-      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
-    },
-    "question/mcq-def61e8caade30d13b59cd2e/option/3@3c5fe73cd64ad023b31f23777bce14fa9060cc43ea5d7d5a1617d8d97ab0ecfa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "Given these risks the American Psychiatric",
-      "sha256": "b82564a6d1b6b5da5ed32292e1da8d24109e118af990f5c2988c271e7b841ab3"
     },
     "question/mcq-def61e8caade30d13b59cd2e/trap@f4fc29ce3d8c77adde17522451e0284996f301421f55cca676738fda9b950476": {
       "source": "Hazzard 8e",
@@ -279607,30 +279277,6 @@
       "firstSix": "Malignant ascites does not respond to",
       "sha256": "36d82c5b54f79b5087d6cb8e028caf344b36c8f1992d84bdcac07f3f29ea5363"
     },
-    "question/mcq-e5b559956f7d5143d12a8b45/key-note@4d147242ad2f0aea2da7bff5abaebda28743527a6077520b500fe75832c3efba": {
-      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "It is even more prevalent in",
-      "sha256": "3fdc34f5a0540801f9b02973406bd3e6c85e65cb526409d5cd6cbe63c49c9ab9"
-    },
-    "question/mcq-e5b559956f7d5143d12a8b45/key-note@c934e05087a7ea93de5553b9c4955521ae3f0d7444afe152c00cae9af9afa88d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "RBD occurs in 85 of DLB",
-      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
-    },
-    "question/mcq-e5b559956f7d5143d12a8b45/opening@c3929eee6581605c82edf5fcb676e8b8bb4d61e11503e9c8e62c06c88388d1cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In the revised schema core features",
-      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
-    },
-    "question/mcq-e5b559956f7d5143d12a8b45/opening@f2a35b930608faeca7396bd5d776a2c8499ff4dc1f165cd756d9b32a8530068f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "RBD occurs in 85 of DLB",
-      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
-    },
     "question/mcq-e5b559956f7d5143d12a8b45/option/0@b035690e28949c3e014e222dffed67c0e56fe2382f344aed4c6dc2b9db73eb82": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
@@ -279654,12 +279300,6 @@
       "locator": "p. 896",
       "firstSix": "The patient maintains preserved independence in",
       "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
-    },
-    "question/mcq-e5b559956f7d5143d12a8b45/option/2@0e7127f3555e06e21f686e2f6891d7473a4f49c818dec2f10d0895ed0925c3a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In the revised schema core features",
-      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
     },
     "question/mcq-e5b559956f7d5143d12a8b45/option/2@9d5a4c214965598d385f838987368b866e070641e583aa338623df400390f38e": {
       "source": "Hazzard 8e",
@@ -302425,12 +302065,6 @@
       "sha256": "9cb4ba588007a103da488a13c9786e4202c5e71fc254f73058e3cc2f056bf2ad"
     },
     "question/mcq-f8e0859aaeffa8d21512a809/option/1@6120b9be2045d352c1c5f824f9122d23961d05086e6b3e8e211c643ef821e9c6": {
-      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
-      "locator": "section: Table 3.",
-      "firstSix": "A Meets criteria for possible bvFTD",
-      "sha256": "7fd9dfdcb5f5bdcbb080c9594fa61d138ab259ad084a39c83dc7910a9869ff38"
-    },
-    "question/mcq-f8e0859aaeffa8d21512a809/option/1@af6205371da8fed507844dc0b3084a9bc9064e9f1ee8c66b13195780c1c0a62c": {
       "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
       "locator": "section: Table 3.",
       "firstSix": "A Meets criteria for possible bvFTD",
@@ -489004,20 +488638,6 @@
         }
       ]
     },
-    "study/63s/sentence/e2d212320b9b0a2d1b63@85dab82f4a7855faf180274733d238b262b019ce5a78b67469fbb697ffacff5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "A characteristic hot cross bun sign",
-      "sha256": "6348ae02a0c80488d4c88e29072ae32a2cff75915072a64476505767475b4739",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 986",
-          "firstSix": "These findings include hypointensity and atrophy",
-          "sha256": "3ede69f2dd30ab93222a52c183715f945796e19396971c79338241d279219a2c"
-        }
-      ]
-    },
     "study/63s/sentence/78e3ba124788e1bbf3d7@78e3ba124788e1bbf3d76969c9323b32dc1ae959d4f7bbb905de62ba552839f0": {
       "source": "Hazzard 8e",
       "locator": "p. 994",
@@ -490017,6 +489637,698 @@
           "locator": "p. 992",
           "firstSix": "Patients often pivot with turns and",
           "sha256": "63657d4a9dd6eb16d64f1eeeb61f0c75688a9955032f5a03a1df9f28f41726f6"
+        }
+      ]
+    },
+    "question/mcq-cd96f9e234e81cf6b90a0ca6/option/0@442963284fbdc18b5e1d937a51fa7f0cfb243c4c266d5cc78c086d3060d3c5a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 447",
+      "firstSix": "Nonetheless once dysphagia is suspected a",
+      "sha256": "3df2c064198c82ef53e4012b1dfe6241980766dc6267edb63a48ac2c2736aabd"
+    },
+    "question/mcq-547eebb19117759411a47609/opening@964d8cc0cb4ee13985927b9d3a17fb686780fdd12497806152be3f2ac18f01b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Eye movement abnormalities are the hallmark",
+      "sha256": "80524b01342f4d2b88d8b446f2ae7ed2a78685f9183f20938cc257fbe2462840"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/key-note@91d61ee9bc063c28caf088c7548d04d8dcecda93ebe8427b158ffb7b782ee418": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "It is particularly likely if dreams",
+      "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
+    },
+    "question/mcq-e5b559956f7d5143d12a8b45/opening@f372737b882376fa6a89683966222dc5f9ac001c66f6f5142aac2f9e41b3ecad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "RBD occurs in 85 of DLB",
+      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "It is uncommon in other forms",
+          "sha256": "82e3afc71069ee2c7ad07ba4119afa7a95f908bfde5e4728444eb832412c166a"
+        }
+      ]
+    },
+    "question/mcq-a1f67cc915e84de47a4dc33a/option/2@6cc93334f0188457003f6d0f626edd0c2547b05f832e983505268fa5cdbdf0a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "RBD occurs in 85 of DLB",
+      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
+    },
+    "question/mcq-3de654198060d3c966a69b80/option/1@d004bf9c1bbb05e6176ae46fc773e4b4eb59e48993e5c7dcf4a6a2e7e2d1e7f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "Genetic analyses are estimated to identify",
+      "sha256": "ebfd00868913ec6ddf45cc852c5747b6ba3a218aaa7c5b7a08039578d9068ff0"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/option/3@c0ae0b85ce909901bab0fe9d4e9715f42ca074feaf56a666c4679196bf7cca68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "If delusions are problematic atypical neuroleptics",
+      "sha256": "b2768905183c4ed76d6ce42d0cd5e05c28a7fcdcde7e6f1cbdbb26ac371d3743"
+    },
+    "question/mcq-72ec9475b053196055f36d12/opening@49f78bbed3cbe598669c1c76be35322c163e334a1048211f95e569303ed0a05e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "RBD if severe can be treated",
+      "sha256": "97bef4c2d70b3b570201144b1894448c302532efa779e01e65ee727c2f8611fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 655",
+          "firstSix": "Avoiding benzodiazepines is generally preferable in",
+          "sha256": "884054a0ffa6ffa975b1f365201dcc85dfdf41a2add4de4a9fcc999c7a6964f9"
+        }
+      ]
+    },
+    "question/mcq-a1f67cc915e84de47a4dc33a/option/1@d6e44d55cfdbe2d1e1e4ae8146154fa05729100c25418f267c2bfb658be0929a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
+      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
+    },
+    "question/mcq-8ebd24e88685391b550381e3/opening@813be22310167ef55209caea875ff340340b59c60d26135fff5283c784397b1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In the revised schema core features",
+      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+          "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+        }
+      ]
+    },
+    "question/mcq-11cd4c7df5f06368806ea398/trap@e2cb2385f4c4fd9c347e5bce1d527a9113422c65bd30d388752448504e73aae2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Structural magnetic resonance imaging MRI often",
+      "sha256": "8d088d0b7244c99bbec215b927ded98002ec142a70b116960a94d2b8a6feaf61",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+          "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+        }
+      ]
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/opening@8f92de796509e28ce3a90ad088089ca670668ad880d64e08cdf536a29c2e879a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "To meet diagnostic criteria for probable",
+      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "In the revised schema core features",
+          "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+          "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+        }
+      ]
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809/option/1@1933a78dea98f4cfde43df21b314d60c68f47dcb7f4471e2e570a705f5057779": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Stages of atrophy have been described",
+      "sha256": "df1ad89b1382e5ee0b1780c716d83dad6585c6f77fc63defbf53dbcecc20af76",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 993",
+          "firstSix": "TABLE 63-5 NEURODEGENERATIVE DISORDERS SYNDROME HISTORY",
+          "sha256": "a39ed338a5e32d5603114459809a2f9529069676fab7e7be4c1aa78b77ebca96"
+        }
+      ]
+    },
+    "question/mcq-8ebd24e88685391b550381e3/option/1@1ef3395d971a6111f55ed91053c0e73020d79b96557104019b3a94ba3175bf49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 981",
+      "firstSix": "An early history of repeated falls",
+      "sha256": "2aae01ac1cf551a85f8a5714ee7914849aef8c8def2fd210a4b7b34c83e7fac3"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/option/3@b2754abcc7e040b23367ace7887d8a8695ee16ea00993860574ab65f5d2ea5b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Given these risks the American Psychiatric",
+      "sha256": "b82564a6d1b6b5da5ed32292e1da8d24109e118af990f5c2988c271e7b841ab3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 927",
+          "firstSix": "If a risk/benefit assessment favors the",
+          "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
+        }
+      ]
+    },
+    "question/mcq-8ebd24e88685391b550381e3/opening@fe10132b454e256e05cfeb5ec473ccf15adffad4b60ebac1cbb734f93873cd79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In the revised schema core features",
+      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+          "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+        }
+      ]
+    },
+    "question/mcq-11cd4c7df5f06368806ea398/opening@77aef772d8213d14f2c92bce8f2a17b3384afb884a5b56d949367443243686d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/key-note@e23de960736a918426e3d7582f95c08cffa5d8aa57dcd109c95b25886b398bf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Clinical features.",
+          "firstSix": "Severe antipsychotic sensitivity is now listed",
+          "sha256": "0107005266e6a758b8b8ab131222050151d13b8d56f09cfea6df09289f2c0de4"
+        },
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Indicative biomarkers.",
+          "firstSix": "Reduced DAT uptake in basal ganglia",
+          "sha256": "638a5e33e6bb5112d6616783828ec6b6f3693cbda71d2419f81d14e965ae49d9"
+        }
+      ]
+    },
+    "question/mcq-959ef926c69993fddf35e106/key-note@b15b78125264330d5448f2995f0be4c3ed9fe1044153e0e95990a5d7183a2002": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Indicative biomarkers.",
+          "firstSix": "Reduced DAT uptake in basal ganglia",
+          "sha256": "638a5e33e6bb5112d6616783828ec6b6f3693cbda71d2419f81d14e965ae49d9"
+        },
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: SUMMARY OF CHANGES",
+          "firstSix": "The previous category of suggestive features",
+          "sha256": "f903e7c9f75bccf4d45970516a76b17cbaeb6ca857ea596bb10fe1719210b4bf"
+        }
+      ]
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/opening@b8c6591a52c2017f2687c7d0d4170a6da5b924d6b25abb8daea438b563ecc0ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "To meet diagnostic criteria for probable",
+      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "In the revised schema core features",
+          "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+          "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+        }
+      ]
+    },
+    "question/mcq-72ec9475b053196055f36d12/opening@fdb86078e931603da03daa43d62be35e50e00c9981e3c29afbea91864e0f1110": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "RBD if severe can be treated",
+      "sha256": "97bef4c2d70b3b570201144b1894448c302532efa779e01e65ee727c2f8611fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 655",
+          "firstSix": "Avoiding benzodiazepines is generally preferable in",
+          "sha256": "884054a0ffa6ffa975b1f365201dcc85dfdf41a2add4de4a9fcc999c7a6964f9"
+        }
+      ]
+    },
+    "question/mcq-3de654198060d3c966a69b80/option/1@76ed1a699e0a009170528e2f81e46661537608594459ad4bb9c3914bd7eff16f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "These disorders most commonly present in",
+      "sha256": "e1d700de14157f7a06378c25b8f7c943ea943b58ce7bc8a68fad32dff31f99d3"
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/option/1@b1438fe0a56477d8148a2518ac3d7d97ff5371cabc488bb2d5cb187e7976571c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Accurate diagnosis has clinical implications as",
+      "sha256": "f8b9323a8e9968755458c5c46de04e19e7dc5313256e70cea8aa1734832988bb"
+    },
+    "question/mcq-a1f67cc915e84de47a4dc33a/option/1@9925f3850e37e988266b3f823609956de8693893dc09d67c061b9fe82a06fbac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
+      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
+    },
+    "study/63s/sentence/1d7dd40639f3eaca646c@471bab9afb64ff05f776d863c5d4516665cd014b0addf5b5327be6ccf83ae030": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "A characteristic hot cross bun sign",
+      "sha256": "6348ae02a0c80488d4c88e29072ae32a2cff75915072a64476505767475b4739",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 986",
+          "firstSix": "These findings include hypointensity and atrophy",
+          "sha256": "3ede69f2dd30ab93222a52c183715f945796e19396971c79338241d279219a2c"
+        }
+      ]
+    },
+    "question/mcq-a1f67cc915e84de47a4dc33a/option/2@dbb394c094121a1e31cabb89eb6dc7c95bb4a29f2de3e0dc28d5923e0936579d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In PDD cognitive deterioration occurs in",
+      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
+    },
+    "question/mcq-72ec9475b053196055f36d12/option/1@73c02d74b9d3908153a7347d0033cb392b65b22db398316e69148d6784e4cb69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "A single-center retrospective study of RBD",
+      "sha256": "33a5ad56f657bb6b4756c7804314deb0fd230ca5765200f8ee7461bf6f9d5850"
+    },
+    "question/mcq-11cd4c7df5f06368806ea398/option/0@a2ef3e84ae24bbfaefbd87cdfc4e12d8ec5b2c3834747dd72942c8f1f5d04105": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Supportive biomarkers.",
+          "firstSix": "Prominent posterior slow-wave EEG activity with",
+          "sha256": "98e3a84a374061f63c714f09b13a4439cf7e89f1cd0f198a119415042430eef4"
+        }
+      ]
+    },
+    "question/mcq-705a7dd63bd2b53167291138/option/0@5d7b1034785f0409f38334776c5dc6e3f7fe846230a025428393ab20e44c109e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "Well-recognized precipitating factors for RBD symptoms",
+      "sha256": "3b993585ce2047c3a431746f54e116465608097ac45e300fa4211b386bf8e235"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/option/0@b6169cc04ba22cfb3228937a0acb472263928de119a8591a15b972c5dcc20767": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.15 Do not offer AChE inhibitors",
+      "sha256": "f076cdef999426ed004738d39a1c0bd85a1d21f7a421d855affa7f03800a1161"
+    },
+    "question/mcq-72ec9475b053196055f36d12/trap@0a98b692758fa10a12099f88b11d3667713a887362af346e48e8e8619b41d088": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "RBD if severe can be treated",
+      "sha256": "97bef4c2d70b3b570201144b1894448c302532efa779e01e65ee727c2f8611fd"
+    },
+    "question/mcq-547eebb19117759411a47609/trap@1dd33c03f16ff5a44b2169d77b9aecb11d0e71b1e2b0940ab5ba67f4da7511bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Close evaluation of eye movements will",
+      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
+    },
+    "question/mcq-8ebd24e88685391b550381e3/trap@7dc1796a42983e15dcc43f90230a64d8402e23499c157d34b7640524b3e8cda5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-11cd4c7df5f06368806ea398/trap@6e614cd77677174ec3904ffdc06ed229f7acee546af57f99f047ff61236a3b54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Structural magnetic resonance imaging MRI often",
+      "sha256": "8d088d0b7244c99bbec215b927ded98002ec142a70b116960a94d2b8a6feaf61"
+    },
+    "question/mcq-2b4cea4e41b7da9545fcddb9/trap@6b68e4fecfa25d1df60152f46edd8da86a78180d4230c1f5a1cba4dccf3dad8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "As the syndrome progresses patients presenting",
+      "sha256": "b9373056c3c99624e6ee978cfa8908b74a3add25e5ea4e826e88fc6a93bcdd9d"
+    },
+    "question/mcq-e5b559956f7d5143d12a8b45/opening@1746805dbbd78748e57c22514151d97648d9af9fd32de5bda47a15b966d0b7f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "RBD occurs in 85 of DLB",
+      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "It is uncommon in other forms",
+          "sha256": "82e3afc71069ee2c7ad07ba4119afa7a95f908bfde5e4728444eb832412c166a"
+        }
+      ]
+    },
+    "question/mcq-8ebd24e88685391b550381e3/option/2@5aa626d38809cbfda4ea90a637028b5a91b08dcacb4ca56a10ecae965bee8b8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Significant depressive symptoms occur in up",
+      "sha256": "e9fe9276d9ffc3080090e714a71feadb842868132e0b194945099465c634474c"
+    },
+    "question/mcq-14a74b272deb47e84ad4ed44/option/3@7ed28003a8fdbd751a5a576afef7adb073e909343140d345a2f15ec9b2a5fd58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "and an initial GCS of 13",
+      "sha256": "24d4abdd6eadbe1f90f438dfbdb0223bd3842f429e374a8ce3c780ccb84ccefb"
+    },
+    "question/mcq-705a7dd63bd2b53167291138/option/0@7924c89a9f30dba7d4466f9cd29762a422736fb1213b76b03737b30d8eac04e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Mirtazapine 7.5 7.5 45 31 39",
+      "sha256": "d033b5e585c45286e4e163af02da32e05b06e2396e488c3b1f78ecfc3a619f2b"
+    },
+    "question/mcq-8ebd24e88685391b550381e3/option/3@dbd4353beb30c55d405dd1a1d86a61fb0e0b5a571fb77a3a4e6371399b64df16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-11cd4c7df5f06368806ea398/opening@6c59219ce5487246c863ec3764238ea36f25ccdd2816e20850ea5db1aafdceff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/option/2@38e7fb628e3a2b25e3cde1d40daf4dfede2a3107101f4a1c31846140d27b6597": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In PDD cognitive deterioration occurs in",
+      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
+    },
+    "question/mcq-14a74b272deb47e84ad4ed44/option/1@3451f7318972f8e30720f291ab357192b992cf55c0bf8faa463ab4cfd062b842": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "Even after recovery from the acute",
+      "sha256": "785e5411f78dcb93b96c0642d152b0ff077698198c6826fffbc7e162d4033f12"
+    },
+    "question/mcq-14a74b272deb47e84ad4ed44/opening@93c31c5e1a4d9dacae27ef801298a3e3e451eb107f16519bc336e645bccc8db4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "There are also behavioral symptoms such",
+      "sha256": "011b7d86195e9d7af94737c9447d266bcde022768b60c225676402824f58a0dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 995",
+          "firstSix": "Even after recovery from the acute",
+          "sha256": "785e5411f78dcb93b96c0642d152b0ff077698198c6826fffbc7e162d4033f12"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 995",
+          "firstSix": "The prevalence of postconcussive syndrome following",
+          "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
+        }
+      ]
+    },
+    "question/mcq-cd96f9e234e81cf6b90a0ca6/option/2@0b5afc10e5437952f77f9344c3085b499a4891aecf7cb1b487c6c9c9792a1157": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "The clinical course is relentlessly progressive",
+      "sha256": "b590a7d997ec9a9869ca844d5ecf0a14e58df9edf866542067098f7a7fdc984d"
+    },
+    "question/mcq-8ebd24e88685391b550381e3/trap@128288fe79ed9dc783df1a4687048815fc0c4ea7c503ec9c7f8157383931d4e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-cd96f9e234e81cf6b90a0ca6/option/0@2c3ca7baeffc4c71a556eb196926fc132d5eb51eaeae6241952d5a10f3113079": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Bulbar symptoms such as speech slurring",
+      "sha256": "e29c79f62a0ae47098a3f7ac5d1d18cca80ac145cc77945cb3085e4421a58218",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "The clinical course is relentlessly progressive",
+          "sha256": "b590a7d997ec9a9869ca844d5ecf0a14e58df9edf866542067098f7a7fdc984d"
+        }
+      ]
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/option/0@b02bcd472261093327223df29e22519ee3b31b431bd9f040d2b927040f980428": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "In the revised schema core features",
+          "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
+        }
+      ]
+    },
+    "question/mcq-cd96f9e234e81cf6b90a0ca6/option/2@51d94ba5289b7ea3568478a957b1bef964ba3f2f744cb02bedfceaf5f4dcc8af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "The clinical course is relentlessly progressive",
+      "sha256": "b590a7d997ec9a9869ca844d5ecf0a14e58df9edf866542067098f7a7fdc984d"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/option/0@48c846e65ae6a259262ba27f7f9a62eea49e470c54669daa9f8898f2d0276760": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "CLINICAL PRESENTATION The most common clinical",
+      "sha256": "05c3bb3e89c580e1f327176e77d5200d6f68321bd4f23ffbb538f329774e31d5"
+    },
+    "question/mcq-11cd4c7df5f06368806ea398/option/0@dbfe0e59748372c0bd55512ba39982dc4682d69f57955d7f858f2389c5909b30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-8ebd24e88685391b550381e3/option/3@dbf8f506c6607fe5055597e82072c3d587e8d9b4bb700e1573253288a12877af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-8ebd24e88685391b550381e3/option/0@72254d35b2e6fa729094671d8ca5c0eb7253b1f4a24f9bff2566f7782d6db549": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "When delusional misidentification such as mistaking",
+      "sha256": "10c5eb6034709574e972971423d10e7286fda799ac68ca5bb702c51f9d120e4d"
+    },
+    "question/mcq-2b4cea4e41b7da9545fcddb9/trap@2361ba4c1c8d3df111a97c8f0d01f69e40754294c57e3335b2fb373f4c4a8255": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "As the syndrome progresses patients presenting",
+      "sha256": "b9373056c3c99624e6ee978cfa8908b74a3add25e5ea4e826e88fc6a93bcdd9d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 987",
+          "firstSix": "These patients exhibit profound echoic memory",
+          "sha256": "d745fa023595c402b7f1f6dc850a867d427b4475396e0cebc3df7ac3ac065fc7"
+        }
+      ]
+    },
+    "question/mcq-5bf331fde8ae2c6f9f86f24b/key-note@d1f36a996e3b3fc781e2e22905eb324dc33aff7bd615b49bf8348e10c5017399": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 942",
+          "firstSix": "Individuals meet the threshold for probable",
+          "sha256": "b5539160a1ce3f73f4300080f24a0c8f5e1676cae94df5e9190e5b5ad28e7eb4"
+        },
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: SUMMARY OF CHANGES",
+          "firstSix": "The previous category of suggestive features",
+          "sha256": "f903e7c9f75bccf4d45970516a76b17cbaeb6ca857ea596bb10fe1719210b4bf"
+        }
+      ]
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/key-note@9087d1e9546017255868e850253644633146a30e1413ac060d43211ab39f255f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Clinical features.",
+          "firstSix": "It is particularly likely if dreams",
+          "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
+        },
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Clinical features.",
+          "firstSix": "Severe antipsychotic sensitivity is now listed",
+          "sha256": "0107005266e6a758b8b8ab131222050151d13b8d56f09cfea6df09289f2c0de4"
+        }
+      ]
+    },
+    "question/mcq-75f20a243f65f847ffef005f/key-note@7af5fc27fdc457cf8fd9bc75c5b55c6030e49585b16ce3b747af4ef44d2defe4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Clinical features.",
+          "firstSix": "It is particularly likely if dreams",
+          "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
+        }
+      ]
+    },
+    "question/mcq-e5b559956f7d5143d12a8b45/option/2@740b8ef5eda356f6e3529882ebb5dba45f26b6d18d0e8552b08c175a1a03eee2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "A common feature of neurodegenerative disorders",
+      "sha256": "4175741a66b7a2189e0a1c96932579a1714fe33e129d0766c190bf2e9c205642"
+    },
+    "question/mcq-72ec9475b053196055f36d12/trap@c2542ca95f686094146c5f7c32f11c8a0bd18b83496812b1b3a719a082cdcf27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "RBD if severe can be treated",
+      "sha256": "97bef4c2d70b3b570201144b1894448c302532efa779e01e65ee727c2f8611fd"
+    },
+    "question/mcq-547eebb19117759411a47609/key-note@0bbf0c42bf2b416246345fefb6c41f1e2152918eb1780a174a186d62b9df0cd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Slowing of vertical eye movements/saccades",
+      "sha256": "f54289b92ac6ae4af2e3343b18e0ed28f20d48389ccf55c7c71b2816a77d5fb3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 992",
+          "firstSix": "Square wave jerks and both latency",
+          "sha256": "7213dd7bcbdafe1ee231a6a4827ba3a363c152e8e1fac1254854b855dbfdccb8"
+        }
+      ]
+    },
+    "question/mcq-547eebb19117759411a47609/option/3@4b2c1b22481f67ec9002a416fa1384c4cfe53043f80b5ef1d1e54a2536842ea5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Square wave jerks and both latency",
+      "sha256": "7213dd7bcbdafe1ee231a6a4827ba3a363c152e8e1fac1254854b855dbfdccb8"
+    },
+    "question/mcq-14a74b272deb47e84ad4ed44/opening@bdf140177539382054991066149470c36a0ba3c440c7819fdb9cf7dbed2af4f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "There are also behavioral symptoms such",
+      "sha256": "011b7d86195e9d7af94737c9447d266bcde022768b60c225676402824f58a0dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 995",
+          "firstSix": "Even after recovery from the acute",
+          "sha256": "785e5411f78dcb93b96c0642d152b0ff077698198c6826fffbc7e162d4033f12"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 995",
+          "firstSix": "The prevalence of postconcussive syndrome following",
+          "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
+        }
+      ]
+    },
+    "question/mcq-14a74b272deb47e84ad4ed44/option/3@297f88a9d4c0662b58be0b245b4d86e18b385159795f13758dcc66c4c2461666": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "The prevalence of postconcussive syndrome following",
+      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
+    },
+    "question/mcq-547eebb19117759411a47609/option/3@1b97138a3bc48e101c51d43478e7b9268f93d5f23d1683761540be458e536b27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Slowing of vertical eye movements/saccades",
+      "sha256": "f54289b92ac6ae4af2e3343b18e0ed28f20d48389ccf55c7c71b2816a77d5fb3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 992",
+          "firstSix": "While vertical gaze palsy can be",
+          "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
+        }
+      ]
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/option/2@9612f0ae141c6869ac6698b90fb52e2d4453f5d36a1236a291991cf3609c56e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In PDD cognitive deterioration occurs in",
+      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
+    },
+    "question/mcq-547eebb19117759411a47609/trap@97dc970f23ff90baa1d0d9cfa498277bba9e8e850152e1f131c3faab12dd18ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Close evaluation of eye movements will",
+      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
+    },
+    "study/63s/sentence/befdcb9e6987f8507305@befdcb9e6987f8507305e7a2a4ed888eb97b62ffae279333de209b32dc9891e7": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: Hypopituitarism",
+      "firstSix": "Underactivity of the pituitary gland that",
+      "sha256": "fbf59c80256f9f12c0d03cad9eff10dfeb6ce770fbc86de7281606600acbf75b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2999",
+          "firstSix": "Pending more detailed assessment of hypopituitarism",
+          "sha256": "b9d1f3d903415183683acd2c859e673ce38cf51917e4bbf3e9aeba14a4617904"
+        }
+      ]
+    },
+    "question/mcq-959ef926c69993fddf35e106/key-note@ec41794d0f21a1bb10c2bf7cffef2413029a1298680db0918772822d62efff8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Biomarkers.",
+          "firstSix": "Indicative biomarkers.If one or more of",
+          "sha256": "7b11b4032c345ad32b05eb2c7a2022de365472e3d75a360518d0de74008d23ad"
+        }
+      ]
+    },
+    "question/mcq-14a74b272deb47e84ad4ed44/option/1@f9fc3b4def42cb63b6f9ccb6354f422a12ee459beb9d5b7f645f7eff927d14b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "The prevalence of postconcussive syndrome following",
+      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/key-note@ce4ab4dbd7e7c663ce30d88e306e4e7da6b05e236353c23564671338d061d543": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "If one core feature without any",
+      "sha256": "93d61972a748cb507b83bc38bca594316090b5b535b676da1da1e104b1ce3ad5",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Biomarkers.",
+          "firstSix": "Dementia without any core clinical features",
+          "sha256": "7da5f22aa06095ab3a7a1760c29c24b8bc070c2eaf623c8cbfbb0d7ddac9cd8a"
         }
       ]
     }
@@ -494395,8 +494707,8 @@
       "change": "55a89356869acdbbddce8c609b5f05edb70a76fde9fa4626e91f782951e58e94"
     },
     "question/mcq-0f5980839fdcf9136b86fb63": {
-      "change": "4dd28249b4e357d31a0e12f868929ef4996368844cba4530621ae6027ca067b6",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s63/mcq-0f5980839fdcf9136b86fb63",
+      "change": "5b69dcbbb9023205af3e22b76de282327f2c037c48a79e6655f44b4c640695f5"
     },
     "question/mcq-0f5bf3163ae7ca048878ab63": {
       "issue": "explanation-contrast",
@@ -494639,8 +494951,8 @@
       "change": "99783cacb84a22adf40e8be8f6e46679523bb9e9e4d31cdfccbc83ad46481d90"
     },
     "question/mcq-11cd4c7df5f06368806ea398": {
-      "issue": "explanation-contrast",
-      "change": "27a7896e115dd76648f614bde61f5d079dc69ae22c616c8c3ac6eed5607f5f84"
+      "issue": "t2-2612/s63/mcq-11cd4c7df5f06368806ea398",
+      "change": "0b5bdd276a1c14269d12a3b36e2b7cc3ec021db976b55ee3f212661a24ea4942"
     },
     "question/mcq-11d6a7f88c3704d4d0a57c7b": {
       "issue": "meaning-meaning-b17-mcq-11d6a7f88c3704d4d0a57c7b",
@@ -495007,8 +495319,8 @@
       "change": "003b77be46cb6a87c7395b482daf53af4bcda894325613b227d5755240ee028b"
     },
     "question/mcq-14a74b272deb47e84ad4ed44": {
-      "issue": "explanation-contrast",
-      "change": "17fd9b734a2b24cb190957b1df4e3f1431f145064a64bd68f2d918b354161098"
+      "issue": "t2-2612/s63/mcq-14a74b272deb47e84ad4ed44",
+      "change": "2df1f98e460d2e1c3aaa18529f362d7591eb889707ea596244cee6b2576d1ad6"
     },
     "question/mcq-14a7a840ca55c1e68a6c242e": {
       "issue": "explanation-contrast",
@@ -496383,8 +496695,8 @@
       "change": "6804683e2a397f36cfb239db3b798de87d409348390ceb944254642bc60616e5"
     },
     "question/mcq-220af0ce42a5a8e6b5aa8ccc": {
-      "issue": "explanation-contrast",
-      "change": "ac8c06814e6c696e2bb79517eaad1b696280c47df8efc0a1bd9d5895f774280c"
+      "issue": "t2-2612/s63/mcq-220af0ce42a5a8e6b5aa8ccc",
+      "change": "0ecf0af1336ab09576533ab8f5df5479085c4957b9d6de70071c36f71ae9f940"
     },
     "question/mcq-220bd398b6aa0c9f2fd91b5d": {
       "issue": "lost-facts-2612/mcq-220bd398b6aa0c9f2fd91b5d",
@@ -497395,8 +497707,8 @@
       "change": "52f416952c0de3294d0445c31f85927711f4d6c984131650a4ec2a3b6f5b697d"
     },
     "question/mcq-2b4cea4e41b7da9545fcddb9": {
-      "issue": "explanation-contrast",
-      "change": "872531f3f76360aca97fc913d4cf820d52d937165d6a299d6a179a4b0a629ce4"
+      "issue": "t2-2612/s63/mcq-2b4cea4e41b7da9545fcddb9",
+      "change": "f9e276a1f14d080f85c75a8b7471ec53a47b8844bb2ad7d76e6711200aa0b764"
     },
     "question/mcq-2b6b550c0a3690fbb8fed417": {
       "change": "d22a29c8e4d52f0a998391aa7aca9d8c9d91e472b5f431afcd43b02292c8ef7a",
@@ -499423,8 +499735,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-3de654198060d3c966a69b80": {
-      "change": "697d17f78b8f7a95330333e74ec5b6689ec4e37c7e79ef13d149d6810fc5701c",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s63/mcq-3de654198060d3c966a69b80",
+      "change": "13f867417528067827733ff9abd9f85acb8fe72fa0bc89f12cc702919b6fc7dd"
     },
     "question/mcq-3df5cb7b6908f625553110c5": {
       "issue": "explanation-contrast",
@@ -501951,8 +502263,8 @@
       "change": "58d9ad08b92ae4f406df287b68984f615fbd033e98f7e3206106eb12bf182e15"
     },
     "question/mcq-547eebb19117759411a47609": {
-      "issue": "official-explanation",
-      "change": "8038e9710292cede9c39ed5f5d1e8fbac7c35ffdd508ffec78676d818ab333a1"
+      "issue": "t2-2612/s63/mcq-547eebb19117759411a47609",
+      "change": "e8deb0eacfd1d52e3a0f36d85bb8658971599300d959d95f641b8327a8c8d930"
     },
     "question/mcq-54855672e06bbe4e0da24eee": {
       "issue": "explanation-contrast",
@@ -502799,8 +503111,8 @@
       "change": "0813a1a90f80cc98849c50cb5cbf7da0a9e769ad8e9ee72029f7ba0d6644e6fe"
     },
     "question/mcq-5bf331fde8ae2c6f9f86f24b": {
-      "issue": "explanation-contrast",
-      "change": "d6f651f42b2b8bf062b34f51f995a831e8a0ec99d16b5b283912631093184390"
+      "issue": "t2-2612/s63/mcq-5bf331fde8ae2c6f9f86f24b",
+      "change": "bc83092334827575f6617cdae971a4da826cb5b28ffc6229fc586fbacc0cc398"
     },
     "question/mcq-5bf687489dbf090550970e98": {
       "issue": "explanation-contrast",
@@ -504995,8 +505307,8 @@
       "change": "aed60f5ef916852c2f8b5d04865c9a2b3e57dff9f913bd0c0bb8552b687ec566"
     },
     "question/mcq-705a7dd63bd2b53167291138": {
-      "issue": "agy-v806-section-1-row-35",
-      "change": "11d7a4fbaa24e5532d8317b01563a46cffa8b66504161e2527a9dcc4f3fc5663"
+      "issue": "t2-2612/s63/mcq-705a7dd63bd2b53167291138",
+      "change": "b51f59a6b7280510aee7d9b68bba325c54c6a197201103d111db1431c7d9773d"
     },
     "question/mcq-705d5c8390a7a88bff33b4e4": {
       "issue": "explanation-contrast",
@@ -505287,8 +505599,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-72ec9475b053196055f36d12": {
-      "issue": "C30",
-      "change": "f44d219aab36cf6dab8721dc9a27fab366dba792e619cd7cd6d1d9c3035f3cfa"
+      "issue": "t2-2612/s63/mcq-72ec9475b053196055f36d12",
+      "change": "b4643fdc5dbd56a5a4911109240727d43630619d24b3d7760c0baf0696dd204d"
     },
     "question/mcq-731265dee7488e9635b86fb3": {
       "issue": "parked-unchecked-16.12.2026",
@@ -505611,8 +505923,8 @@
       "change": "924185d7c8f96e01c5e10c3e272ce0a6a0b9a2c05b562d18f1267dbbfca6d0cd"
     },
     "question/mcq-75f20a243f65f847ffef005f": {
-      "issue": "explanation-contrast",
-      "change": "96bad9e6543a8e4af8a18b979df5631af710fe365a5c69ccd89f1b8f741e60a7"
+      "issue": "t2-2612/s63/mcq-75f20a243f65f847ffef005f",
+      "change": "2ea88f71f0075d76a458e6fedf0d4a5385989c4c40d9c809730161714281dcf7"
     },
     "question/mcq-75fdc00ca50225501fbce7d9": {
       "issue": "explanation-contrast",
@@ -508223,8 +508535,8 @@
       "change": "07b27225e62486d4cedcaeb5a9b7fc909d830dbbe6cbaa35aca846b9c14660f1"
     },
     "question/mcq-8ebd24e88685391b550381e3": {
-      "issue": "explanation-contrast",
-      "change": "d2c6850428e2962b3baa3cb48b5be4f6e89a4145d16137e0786220f2c331dac6"
+      "issue": "t2-2612/s63/mcq-8ebd24e88685391b550381e3",
+      "change": "3c352a6b1e37432542c6746a5ddf1219f2b38e11e6c1cff3eab3f141c9694d5c"
     },
     "question/mcq-8ed6c384a6d2158995ac8e76": {
       "change": "5ab947600550f2f07d012973ba8a3ece68cdaffbab81a40a280b415eab77eae5",
@@ -508983,8 +509295,8 @@
       "change": "b025d952f188a2f36bccabc08def60bf36763651a45db10cd9f6022f047dfb2f"
     },
     "question/mcq-959ef926c69993fddf35e106": {
-      "change": "f577701b881b57ba465a474096645e4900a8504925ec4cca2b99581e4c16ffa0",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s63/mcq-959ef926c69993fddf35e106",
+      "change": "521d09448569c5e9c303a2def574f12a1144afad1da1d7254831c7aa82f7a6af"
     },
     "question/mcq-95b9d9652c67758a2a5b3c3c": {
       "issue": "explanation-contrast",
@@ -509847,8 +510159,8 @@
       "change": "7829e1b9598601869c970b01dca7c40ac651ade997b07f0d02a2c2b301ec6d8b"
     },
     "question/mcq-9db5505a98b0c7907a908379": {
-      "issue": "explanation-contrast",
-      "change": "bb9100eab4fda7d011ff22f63d2502065d7733db4999ac76fccf6306b3f22dc4"
+      "issue": "t2-2612/s63/mcq-9db5505a98b0c7907a908379",
+      "change": "2560def59c8711c60d54627cec1b12414cd913bc8d8c94b96821a2805e024ee1"
     },
     "question/mcq-9dc94ff0e1edf7e48947d93b": {
       "change": "b1553bf6ab90290d43c2754f15806371bba04b9fdea9aa62c40d3154ae7e54b6",
@@ -510331,8 +510643,8 @@
       "change": "f06b65ac88dea03f232f13a681476a44e5970d084d35986af25e53f1d10bfa85"
     },
     "question/mcq-a1f67cc915e84de47a4dc33a": {
-      "issue": "explanation-contrast",
-      "change": "c0dd96625a67fbd4a5c64e650998f7c3b1ced12f6bd4ef49c7b6d4b3ad7fc5b8"
+      "issue": "t2-2612/s63/mcq-a1f67cc915e84de47a4dc33a",
+      "change": "7366818acf3af862efbf189377d5e81d3120cdb8a088b9bb10d02ea1c27ec035"
     },
     "question/mcq-a210412f8b9a326610f1d759": {
       "issue": "parked-unchecked-16.12.2026",
@@ -514815,8 +515127,8 @@
       "change": "a9350719c1c00a060b6e8d2e371c2526db87533a66340aea6785b27b4ea133a6"
     },
     "question/mcq-cd96f9e234e81cf6b90a0ca6": {
-      "change": "63dbf131da8cc4264ac3ff9732bd7e9824ace40f7c479251d2a57d01af0d707c",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s63/mcq-cd96f9e234e81cf6b90a0ca6",
+      "change": "3e0d4737e3542acb185656e01dd64e9b014066ee12426d1c6172ab250dd3a881"
     },
     "question/mcq-cdb243e2508a337bebf6d5c2": {
       "issue": "explanation-contrast",
@@ -516615,8 +516927,8 @@
       "change": "449733d13dc725e1ab4663e6fb92bc50ba536c6eeaf2f00356c325ed96627e68"
     },
     "question/mcq-def61e8caade30d13b59cd2e": {
-      "issue": "lost-facts-2612/mcq-def61e8caade30d13b59cd2e",
-      "change": "2e7e09cf5657dcf9c464dc94973246dd3ee10a5fea0bb2ff8d225f8d26e881fd"
+      "issue": "t2-2612/s63/mcq-def61e8caade30d13b59cd2e",
+      "change": "4526fcce786f0234f487e7c1613bd57554af92af6b15722922de58f74d937c0c"
     },
     "question/mcq-def9a832eb6ddde525f6ac16": {
       "change": "d8a6f244903386126d59a1509b1e0c8a800cd1b66673cda20fddaf2e04304a75",
@@ -517383,8 +517695,8 @@
       "change": "768003c8339feaf12a75014b8acb8e23f4f68f6857269e9f4464179267d29fc6"
     },
     "question/mcq-e5b559956f7d5143d12a8b45": {
-      "issue": "lost-facts-2612/mcq-e5b559956f7d5143d12a8b45",
-      "change": "ebde15a257cbcade75f2f2ae099609a189c147850854375277ed0c2a1efa203a"
+      "issue": "t2-2612/s63/mcq-e5b559956f7d5143d12a8b45",
+      "change": "072215c1da0b7a3493f19c4f587252fe78907e0dd3e7d47cb44b29f78892c732"
     },
     "question/mcq-e5b9ffb2406faf2e6f3ce650": {
       "issue": "parked-unchecked-16.12.2026",
@@ -519511,8 +519823,8 @@
       "change": "2a0ddecb8bc8638f468890afd5191f8dd968fcb511a505963abe15e70a305cdf"
     },
     "question/mcq-f8e0859aaeffa8d21512a809": {
-      "issue": "lost-facts-2612/mcq-f8e0859aaeffa8d21512a809",
-      "change": "d61ca922a6457ba05516319fc37a53d4ff2e6070b411a00c317b882474be078a"
+      "issue": "t2-2612/s63/mcq-f8e0859aaeffa8d21512a809",
+      "change": "f5d6b8910b3371e354ae64643b06bea95c1815178635f16f4ea26aa624c636f0"
     },
     "question/mcq-f8e2b002ef51e8ed9620074a": {
       "issue": "explanation-contrast",
@@ -526499,8 +526811,8 @@
       "change": "b0ce74530e867e5062ed7a243e64f344c508e5699330825e2e5ec5be9974f3dc"
     },
     "study/63s": {
-      "issue": "law-2612/s63/63s",
-      "change": "01ae43d5fe3e425ae657ab81182c1a67639a7ffdc2303744e52513ab147382cf"
+      "issue": "t2-2612/s63/63s",
+      "change": "90b85964d3d41d55d87542d2759db585d07734161f3aa970bffb3f5ff7e1d489"
     },
     "study/64s": {
       "issue": "revision-2612/r9/64s",
