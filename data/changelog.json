@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1079",
+      "date": "2026-12-26",
+      "changes": [
+        "The Undo button over the text goes away after three seconds, or as soon as you touch the page. Beside Done it stays."
+      ]
+    },
+    {
       "version": "v1078",
       "date": "2026-12-26",
       "changes": [
