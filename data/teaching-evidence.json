@@ -112984,29 +112984,11 @@
       "firstSix": "LTOT has been shown to increase",
       "sha256": "2263c982abcac07c2f9431cc062c9333cbbd8917bdcb40e5eb3a8b179ddd3557"
     },
-    "study/82s/row/0abf1a6b7a6dfc719f63@0abf1a6b7a6dfc719f6382f75bb04abdeb8a5649c9d65aae902b77b236ce8385": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 73",
-      "firstSix": "The 2009 CKD-EPI creatinineequationincludescreatinine age race",
-      "sha256": "732168f3524716847b30295a5d56a495c86f4fc8b975e130aaae16c62fea2865"
-    },
-    "study/82s/row/da1f769a207e8b7fd6e4@da1f769a207e8b7fd6e4beb875d84695f7ecefd840c1c69f71a6db19cdb5836a": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 43",
-      "firstSix": "3.4 Blood pressure control The Work",
-      "sha256": "780bedf5ece70c83b388f3ba168f1aec1f4499791ef2245794491d3cce7380b6"
-    },
     "study/82s/sentence/1521b2c04f42ede52caa@1521b2c04f42ede52caa418239fca11b71e352dfab04430911d9c25e6a090f17": {
       "source": "guidelines/PubMed-35791072-abstract.xml",
       "locator": "section: RESULTS",
       "firstSix": "A total of 612 vascular accesses",
       "sha256": "dcc89fc7e29e80d6d2b7e7d34359e911015b70db49c3fdb5b4942a0a27dba2e9"
-    },
-    "study/82s/sentence/20422e3b87aae09a483c@20422e3b87aae09a483c753936a4624a7abedc629b3a5d15770f37a93e48194b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "The three options listed in order",
-      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3"
     },
     "study/82s/sentence/26d4c341ce1689a25280@26d4c341ce1689a25280170febf2276af1cfa824dad4f18609fa6323c6e3e788": {
       "source": "guidelines/PubMed-35791072-abstract.xml",
@@ -113014,77 +112996,11 @@
       "firstSix": "In Israel more than half of",
       "sha256": "a3db9449e9d10bc3cdad6721b99f3c01b76210329b58e797879d45672b7de5a4"
     },
-    "study/82s/sentence/2e792c98b116f71a2a59@2e792c98b116f71a2a59fe153b84bad39377ee89c1b49b44bcd865f22d04733f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Intravenous insulin inhaled β-agonists and if",
-      "sha256": "17683a8e3b81bec4117fa88d38b0578ee1cc69bd54eaa1a50dd3923777e624a6"
-    },
-    "study/82s/sentence/2ff447acd688aa891e63@72c7173b025b783a1cc323779345514f25d23425963f092e1b74c09da44eba43": {
-      "source": "guidelines/PMC13588138-Cockcroft-Gault-SI-formula-fulltext.xml",
-      "locator": "section: Materials and Methods",
-      "firstSix": "The Cockcroft-Gault formula was used for",
-      "sha256": "36706480e9d6c3743f20858b6567dfbb632369842acdcc9d54db1b9dcc5f6540"
-    },
-    "study/82s/sentence/387a8ed291c0dbee8ca0@387a8ed291c0dbee8ca06d12703ec8a60d0f25671d4793f966155a218ab96116": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "Intravenous bicarbonate has no role in",
-      "sha256": "7939eea915f3a6a0c44324b06e8f58d9d0c5b981ab82c2b8d7f574216430a071"
-    },
-    "study/82s/sentence/3e8b59fe37f4ad67501a@3e8b59fe37f4ad67501a51e076333839e244221eceac3da75bf4477968803949": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1270",
-      "firstSix": "However because older individuals frequently are",
-      "sha256": "c6a4173d95f8df36aca7ea8befab5bd90ff2dca55549f1fdd139f407bfa0a821"
-    },
-    "study/82s/sentence/47d4a14892d0b61b15a9@5d23eb4c44818ce73037f6c5107b7c3bc8ea073dd3f3c6f06fc71f83b91069de": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Recommendation 3.7.2 We recommend treating adults",
-      "sha256": "c259f1496ec930fdd91e20d4f8f9b39ac8cecdb42779df649dde160b36a5ce81"
-    },
-    "study/82s/sentence/515e8ff6f5ccba988cbb@515e8ff6f5ccba988cbbc3eaf9d1ed226682ea8f421bfde394aef746043c2ab6": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "3.8 Mineralocorticoid receptor antagonists MRA The",
-      "sha256": "7b03c115adc5397d623822a632b9eb6894dbdd447ee63188e8ee6e66cf5e2d46"
-    },
-    "study/82s/sentence/581ec7c221e6ba4d208f@581ec7c221e6ba4d208ff0e3122a13546a002facd17b7c9596de5b5b26e2014b": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Practice Point 3.6.3 Hyperkalemia associated with",
-      "sha256": "d167e5926d8a9dd5d1739ffcac43e1086e48e574ba4520f1374b8b3e7a15ebca"
-    },
-    "study/82s/sentence/7fddda336fe36ec63c60@7fddda336fe36ec63c60c7a826c8acbcb3b7a2295d96f3ce691ca5a537c589e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Asymptomatic non life-threatening hyperkalemia can be",
-      "sha256": "0448e541261a3b12a94119b16b8f41ec313609de495e968f90c260270bcba9a0"
-    },
-    "study/82s/sentence/8802cda0b08a67a08d8a@8802cda0b08a67a08d8aec7ab3a1531cac5b46fac18be32334d1a34261b4e774": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1275",
-      "firstSix": "Great care should be taken to",
-      "sha256": "6fe79c9a8ad0924192faccc4c71334a9b78bced987281e2d7044ba7e18b657c5"
-    },
     "study/82s/sentence/9465cf73cac015ed1172@9465cf73cac015ed117291ebef98fba24d23f947771e6113ae51cb16738a6b09": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 12",
       "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
       "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
-    },
-    "study/82s/sentence/9be4aa951932976ff17a@9be4aa951932976ff17a7f906b2f10cd113adfe498cdba332142a259cd5a5fb1": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "Recommendation 1.2.2.1 We recommend using eGFRcr-cys",
-      "sha256": "13a349c45c7f7de1f95f149b1e83b6d9f8872efb953eed131514ba51b48da220"
-    },
-    "study/82s/sentence/a37c1e2572c4133c6f12@a37c1e2572c4133c6f122a21e7fb4f31939abd6511ff2a3d13280642e36e59f4": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "These agents lack the intestinal toxicity",
-      "sha256": "6739695a29c0a467b5615e0ed67727acafe0a437fc48d280f923eee111915423"
     },
     "study/82s/sentence/a9645702bd9fd7d77be9@a9645702bd9fd7d77be99e32456d7c70bb674f71f40bccd4b594347ecda91d8c": {
       "source": "guidelines/PubMed-35791072-abstract.xml",
@@ -113092,23 +113008,11 @@
       "firstSix": "Mean age of the 75 years",
       "sha256": "7efb7d13783e5017bca13f5aac3ab134fa538729ebcf93563ff33c3157eeef37"
     },
-    "study/82s/sentence/b052f9ed4f10a5da7790@b052f9ed4f10a5da77904d5d161bfa28f6289ac425461548890f04b14eb84346": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 51",
-      "firstSix": "A consistent finding of ACR 700",
-      "sha256": "c9dc7e2f3285e00210152b58bf5aa338874d17ce50590f4b9e7efb6dc9dab641"
-    },
     "study/82s/sentence/b255167db74f31e33229@b255167db74f31e33229c3a0cbe20cdaf090733c642148231a5dd7732cab8205": {
       "source": "guidelines/PubMed-35791072-abstract.xml",
       "locator": "section: INTRODUCTION",
       "firstSix": "The hemodialysis population is aging worldwide",
       "sha256": "d364e91453708293665dad7d03d6b41b2fcb954214cf218c1f0413154cc0a5d5"
-    },
-    "study/82s/sentence/b2c410e9ca347e07e511@b2c410e9ca347e07e511ae6d863aad51f5999cc600d97079dc9df22fed7c63e7": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "Table 3 Albuminuria categories in chronic",
-      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be"
     },
     "study/82s/sentence/b990ffe923fb68efc4ad@b990ffe923fb68efc4ad79cb4e992e6e0aa2b3e360414c6155b4ca928a82b805": {
       "source": "guidelines/PubMed-35791072-abstract.xml",
@@ -113116,41 +113020,11 @@
       "firstSix": "Vascular access site was the most",
       "sha256": "f183e6f736a38e5189263fd99ed0cac36ed10772c3f522efd40bd74a6159e01a"
     },
-    "study/82s/sentence/cdd0db4ecf3f85d5da8b@cdd0db4ecf3f85d5da8b1dd9e7d6ed170f87ea8911b24e31fb779fb9e4724813": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 39",
-      "firstSix": "Confirm ACR 30 mg/g 3 mg/mmol",
-      "sha256": "5a09fd77c6417f4aa2bfb7422225d2a827fd16bdb9a49d1d9f731cec0f8070df"
-    },
-    "study/82s/sentence/d789d1d571c7c52ac516@d789d1d571c7c52ac516a2b00df8045fb6222a300279a2b698c4fc94e01d02c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Glomerulus The young healthy human kidney",
-      "sha256": "80ff7443c5f592cb31b34cc2f2fe858553f36967d9d01e51b5d35d218664d12d"
-    },
-    "study/82s/sentence/e6382fefadf64fe331b3@e6382fefadf64fe331b35327a508ab662b0bededdfcc4a8f912a6689c0ceb907": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Practice Point 3.7.1 Once an SGLT2i",
-      "sha256": "7c5b06e5a7fb50a19a3549c702f600a4600f45e1e40c233a52e99fb6dec6d3c9"
-    },
     "study/82s/sentence/e978f9e49dbce963b137@e978f9e49dbce963b137b864455c1cc5fc7b2584dcd3daf60c10800ee8c4e7ef": {
       "source": "guidelines/PubMed-35791072-abstract.xml",
       "locator": "section: RESULTS",
       "firstSix": "Eight percent of the patients 75",
       "sha256": "59ccc691f888575d7f5e56692d5d0650ec14fb27be57f09837ddbb4466f12bb6"
-    },
-    "study/82s/sentence/f46d9e5081d928bd32a1@f46d9e5081d928bd32a1ce536ac3e3b1b3f3a94bcaa6cb8b0c82580d90476be8": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 42",
-      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
-      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81"
-    },
-    "study/82s/sentence/f5e4a493559ff8108018@f5e4a493559ff81080182c7838ba2076b818d576ddcb5e6de84faae280146926": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "The most reliable results come from",
-      "sha256": "1199dc850f6c308719e67d1e3ee0860b35d76dee652eabf1e3fb75fc8de1540f"
     },
     "study/83s/row/9f460bdb82a33a7bc669@9f460bdb82a33a7bc66919a6575dd20df60ccf617fe81989c58d861a16d4b765": {
       "source": "Hazzard 8e",
@@ -137593,42 +137467,6 @@
       "firstSix": "This is despite studies showing that",
       "sha256": "031fe9b306a5bb122447bf3de0f81bbf352af26492e8f26130130f18a484b48f"
     },
-    "study/82s/diagram/01dfc96221ad19007ccc@ddfd48ba73b604ee9bdbe55fd5695c9ed7dd373e7dd5b39e461ab651579987a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Generally a potassium of greater than",
-      "sha256": "b97eb6f21761f3fb811a261958a9b6bd12c32c62c2c2d70e61e0ca18862f46ce"
-    },
-    "study/82s/diagram/01dfc96221ad19007ccc@4f01401091a825ead72fa43334d3880981e36d05b2f4d8f831de79d259500a4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "If this is suspected obtaining a",
-      "sha256": "886cbf7b79a4cc14c95f02f5cc0ccbfd47f473c5ffaf682607da69ade739b65d"
-    },
-    "study/82s/diagram/01dfc96221ad19007ccc@7bd0d9da9c158e9143cddf24a3468a9cb0444d7df7e1f346c8e32b0185a8b404": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Thus the absence of ECG findings",
-      "sha256": "ad2815a77e969ef0edc945d5c90ad03fab70689becbc1c6a43fc5853438a6007"
-    },
-    "study/82s/diagram/c2e3e7c85a51833ad8b9@d4ae2bf0f61bb5a7ac7e30cd34e77d1bdaa3d016a46cde641e6d0e26572ad11a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Asymptomatic non life-threatening hyperkalemia can be",
-      "sha256": "0448e541261a3b12a94119b16b8f41ec313609de495e968f90c260270bcba9a0"
-    },
-    "study/82s/diagram/c2e3e7c85a51833ad8b9@7d2077802d79f1a56e78fc1bb5b76188a33d70cb8b3d0c04a68dd19ca5a9f983": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Recent studies have identified particularly high-risk",
-      "sha256": "b6eb4a2efffe5272758cdf24eca7470b7b364540ff8e6de6a6c1c34fd198768a"
-    },
-    "study/82s/diagram/c2e3e7c85a51833ad8b9@75898828cea41a40bed4afc1909f1b92636cf9c9350e7247a385c5c689e114d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "One additional diagnosis to consider when",
-      "sha256": "4e0a9463228fcf328fc715b9fd05c38c8e4276c5133728d3e425e0fb40c6d357"
-    },
     "study/87s/sentence/f903707cbed8197d5cab@f903707cbed8197d5cab33b77f0d054ed9a1aea54a0878ec7b38425a9aac204e": {
       "source": "Hazzard 8e",
       "locator": "p. 1357",
@@ -145567,84 +145405,6 @@
       "locator": "p. 1539",
       "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
       "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@8b40c0fe4cd2b41e681b71b9e06a7cb4aedf03debd45c03a5fb7e45b6de7dfaa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "As can be seen in Figure",
-      "sha256": "b94b28314a0e8dae379d3b23d0f9cc2544f22a7f278f1b05be78cc9d1f3037b5"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@86ef43a937589a2a4ffab6e9c673aa63d37113d2d461b2b8cd546a3117407a27": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "Using cystatin C as a measure",
-      "sha256": "24606d779a71ea723f88139275856a8e6835dd04e9b1705931c608f19b0c8850"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@47d677758c83ef046fcab2b865b05b224e8c9db3140a2421b61d9777335e3302": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "In frail older women with very",
-      "sha256": "6f05baa7179a3373459e1dba81be883a8f3807c684b8e5163b5c0c5762f6473e"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@84a83ffabb22d4ca357766ff5c6ebaeeced07a083491eaa4d247b52a161d7845": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "It is essential to understand that",
-      "sha256": "0130ecbdca52f89efcde917f41a028f644d54e4325ce99f17e975574f4c49333"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@a9d0efb69965ace09d5117e264bbadbf79a702f072b875bc3e91bc3954dd3a39": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "It has never been validated in",
-      "sha256": "b185e0530a735f87f1145310fac5583bdcbc6418ce9d96cf3f432a9d7e363059"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@ee3b140f39c3c7f87269e16ecce2ec964f711765afb3725a581884f76a71c28e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "Using cystatin C as a measure",
-      "sha256": "24606d779a71ea723f88139275856a8e6835dd04e9b1705931c608f19b0c8850"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@737ee03e4f5af18c3df38ce2a3d07798971eed6b0fcbe09911089f7820e6b64f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "The most reliable results come from",
-      "sha256": "1199dc850f6c308719e67d1e3ee0860b35d76dee652eabf1e3fb75fc8de1540f"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@41348547be1c9ef66be331b1a8f335e69cb3ad067627d4fe42275bc8fde4424b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "It is however more reliable than",
-      "sha256": "60ae4468445974f16f240860a1c3e7edc06010e52885fd87784dcaa570fea3c6"
-    },
-    "study/82s/diagram/f89975364039f0ae653f@642d22ec3a9c51851ddf864c702985574d4b1badb056d1e48e35f2f886882bd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "This will always be an overestimate",
-      "sha256": "ef8cd27a0510095efb3dc3fed52b05f116deb7e05bab98d85378c425849a241c"
-    },
-    "study/82s/diagram/b60fa3afa7b95c29fc49@7cc7ec323d2e384d4e6de1146af6121989ff944fb9e0fb91be47e05d5179fc9a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Intravenous calcium gluconate will stabilize the",
-      "sha256": "6816721873d200b7ed5decad1f2d441b1f5645487b5821ebbd8003e92cd04a5b"
-    },
-    "study/82s/diagram/b60fa3afa7b95c29fc49@91d69ee965ecdb06ece236beb90521be114c9b3107933af3c971782e2fd4c21f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "This effect is essentially immediate but",
-      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
-    },
-    "study/82s/diagram/b60fa3afa7b95c29fc49@b0a622373e60790c7e3c6aaf0ea017e96bf9dbebb137e8636540f03de71f59a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Insulin works fastest within 15 minutes",
-      "sha256": "700f03482242e2aaa9a27fd110bf4cd4d36e1b9f2e9adddfad89b46ba9da14a2"
-    },
-    "study/82s/diagram/b60fa3afa7b95c29fc49@d013fff4102e8071b91227ad278ee3f9fefc346e0ba55e70dd00e66d61a15706": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "The three options listed in order",
-      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3"
     },
     "study/79s/sentence/55b46423243097f6aed4@55b46423243097f6aed4d8f66f43c14b3b087f0e42aad3465dc482255813ed3a": {
       "source": "Hazzard 8e",
@@ -399724,52 +399484,6 @@
         }
       ]
     },
-    "study/82s/sentence/0b61b3449cf2b2d69e90@0b61b3449cf2b2d69e90587a61c225389d749e27f49da29d8237f48a28f92f8a": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Hyperkalaemia may be mild K 5.5",
-      "sha256": "f6d3fd1f7ee2753834ddc5149307b7c0e867d8de277cacde4168f6a105772412",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1271",
-          "firstSix": "Hyperkalemia is seen in up to",
-          "sha256": "fc2d96d6af2e6a802ac1b138c2e36cb7246cef59d42aea2049dc693fa14ed9f3"
-        }
-      ]
-    },
-    "study/82s/sentence/1db539198721bd4f914b@1db539198721bd4f914b9b20233d721f13176b821e8cd09b642f37dfe1627307": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 41",
-      "firstSix": "Practice Point 2.2.1 A 5-year kidney",
-      "sha256": "569f1913809e7c516e993253f8ce1731b2103ba979a784fb327402ea14ab820a"
-    },
-    "study/82s/sentence/2143e04da9f4f5e84c63@2143e04da9f4f5e84c637de2c984f519b48f664720a864ae89a384a23be525e9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3386",
-      "firstSix": "The risk of contrast nephropathy is",
-      "sha256": "67c56543f5423b477a8f0f26ce8376a7fbab4cccb355829236852a4de43961d0",
-      "also": [
-        {
-          "source": "guidelines/PubMed-31961246-Davenport-2020-ACR-NKF-IV-contrast-kidney-disease-consensus-abstract.txt",
-          "locator": "section: ABSTRACT",
-          "firstSix": "In individual high-risk circumstances prophylaxis may",
-          "sha256": "9f79637f6e8f3fcfd05ef7d09b46762c60740567fb64f5c953e28f7624b06c50"
-        },
-        {
-          "source": "guidelines/PubMed-31961246-Davenport-2020-ACR-NKF-IV-contrast-kidney-disease-consensus-abstract.txt",
-          "locator": "section: ABSTRACT",
-          "firstSix": "Although the true risk of CI-AKI",
-          "sha256": "898fefeb2429cec5dc9b8f6a58e9fe4f64d46308fdf31973710da77daf795dc1"
-        }
-      ]
-    },
-    "study/82s/sentence/6ceff02554820dbcd9b3@6ceff02554820dbcd9b32c959e29852c19a64e9fffdd03fe01901caf3bd25c3f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1270",
-      "firstSix": "Several factors will regulate the movement",
-      "sha256": "86fac40b38e40f34bb122466f97fab88a388d3faa25660ba244c76524c1a1f1c"
-    },
     "study/82s/sentence/be265addbbb59492231b@be265addbbb59492231b8760da9022d71b25cc087acb108a9c0ea7b9a3d9307d": {
       "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
       "locator": "PDF p. 13",
@@ -399783,26 +399497,6 @@
           "sha256": "b175d467c71fb2972007fd732d755b285a4643931d3c540811b86991219040f2"
         }
       ]
-    },
-    "study/82s/sentence/cf2471847a635eef35ab@cf2471847a635eef35abc343cc0ca77f8120d33b45021e339eabfa1397bf0711": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "1C Guideline 16.3.1 Hyperkalaemia STEP 2",
-      "sha256": "f65d8ca7fe04318d09acd3e9174ddc400035dd321f6ccae6b21af5757094df69",
-      "also": [
-        {
-          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-          "locator": "PDF p. 117",
-          "firstSix": "Pierce et al 2015 reported late",
-          "sha256": "cd5d497074f97a73d9a27af590d02a496c0a23e25ef2951bb5ea5385e688766d"
-        }
-      ]
-    },
-    "study/82s/sentence/d98cbeff6a7812dfa851@d98cbeff6a7812dfa8515546cc0be759969070396702796cc80f6377984c7d47": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 42",
-      "firstSix": "Practice Point 3.3.1.1 Avoid high protein",
-      "sha256": "19eb371582fe6555f39966ac39fa26cda0765a2516e1cd7b90e225d801a7b2b9"
     },
     "study/83s/sentence/a612cf37ae1adecb5371@a612cf37ae1adecb5371c9d3839bd98c5d79b98c82c735b8d4a2dc76ae8e7fe5": {
       "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
@@ -457279,6 +456973,1330 @@
           "locator": "p. 906",
           "firstSix": "Genetic testing for APOE ε4 genotype",
           "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
+        }
+      ]
+    },
+    "study/82s/row/0454b22e134892c0c3db@d009b77c8b88289f678748945474139e4c45101b61b4077b2567ef59e2db88ba": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1C Guideline 16.3.1 Hyperkalaemia STEP 2",
+      "sha256": "f65d8ca7fe04318d09acd3e9174ddc400035dd321f6ccae6b21af5757094df69",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Insulin works fastest within 15 minutes",
+          "sha256": "700f03482242e2aaa9a27fd110bf4cd4d36e1b9f2e9adddfad89b46ba9da14a2"
+        }
+      ]
+    },
+    "study/82s/row/0454b22e134892c0c3db@da89067415d5b140e0050af3388968b598c482719e7d60aa4d85640ffc475299": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 117",
+      "firstSix": "Pierce et al 2015 reported late",
+      "sha256": "cd5d497074f97a73d9a27af590d02a496c0a23e25ef2951bb5ea5385e688766d"
+    },
+    "study/82s/row/2ee8adef67fb10ece22c@2ee8adef67fb10ece22c6d7348ebe0b3b00162952a33e16a07a596fbf29dd23c": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "3.8 Mineralocorticoid receptor antagonists MRA The",
+      "sha256": "7b03c115adc5397d623822a632b9eb6894dbdd447ee63188e8ee6e66cf5e2d46"
+    },
+    "study/82s/row/33051c6e961e2b556916@33051c6e961e2b5569164b19de67abeecd00fa14ce17bfd3c11c25bc3563a8a3": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Table 2 GFR categories in CKD",
+      "sha256": "56948cd00ef3391aee7a68dea84e9a6040718cd971a1554ba1242e24bdf558fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "Kidney failure is defined as a",
+          "sha256": "707a1a034ba3a2395004ab695f7f1a56840dc13e3964e9fe0d258075d3c01602"
+        }
+      ]
+    },
+    "study/82s/row/43423d09c12634b33398@43423d09c12634b3339851045c6c4e9056e37d115d8c13eba46a264b72ea7bdf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "The three options listed in order",
+      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Without doubt the least invasive approach",
+          "sha256": "3c7725a3e93306d3f28396b3606a15995543f1d91bcc2cc63d2d2059a94d89f6"
+        }
+      ]
+    },
+    "study/82s/row/49109ae422eb30aeabac@49109ae422eb30aeabac87f7451d72ecc84067fc0e9572bc4ea63283a255619a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Although iothalamate clearance is the gold",
+      "sha256": "9c1c8679677fa99c1aaea7feb2b03f12e4e47ee7d9b93af25e424d923b7bb475"
+    },
+    "study/82s/row/4a97a0ace89693c865e3@4a97a0ace89693c865e323c4db27ebb6aa7d60b62fb4107632721f427676edd6": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Table 2 GFR categories in CKD",
+      "sha256": "56948cd00ef3391aee7a68dea84e9a6040718cd971a1554ba1242e24bdf558fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "National Kidney Foundation guidelines recommend referral",
+          "sha256": "c040eae0b3344d86697bbc3885b84d8128a78a7c1c2d97a6633d393c5c77c654"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "An informed discussion regarding kidney replacement",
+          "sha256": "56af159e92d0204670885fcda6744d6655ab119f7b6b650b352a2a09a5f82bab"
+        }
+      ]
+    },
+    "study/82s/row/4c720a1f0a05791a7f25@01f45206c2f29e44951dd5704d3893ea723c9490b59cc627e562e291db3065c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Using cystatin C as a measure",
+      "sha256": "24606d779a71ea723f88139275856a8e6835dd04e9b1705931c608f19b0c8850"
+    },
+    "study/82s/row/4c720a1f0a05791a7f25@70d3fe97386ae08ae4e3cae1f631cf21a7b3007a0d4bd3204381a9668cdbd8a5": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation 1.2.2.1 We recommend using eGFRcr-cys",
+      "sha256": "13a349c45c7f7de1f95f149b1e83b6d9f8872efb953eed131514ba51b48da220"
+    },
+    "study/82s/row/4d94ab81f16a0cc5c1c8@4d94ab81f16a0cc5c1c85f166c5f19a4940ec34a6743113965d502534703d121": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Table 2 GFR categories in CKD",
+      "sha256": "56948cd00ef3391aee7a68dea84e9a6040718cd971a1554ba1242e24bdf558fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "The classification defines stage 1 as",
+          "sha256": "9bfc38a5c228d0ba22faaf403e8e680acc601a43b8d9ae5384a7e2555b1e8822"
+        }
+      ]
+    },
+    "study/82s/row/51294939592d955e2aa3@03439534a10b60d85798aaf69e08bab4a21c0a0ffe70549d0b998cf151592e8d": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "We also highlight practice points from",
+      "sha256": "d2158d68463acf33a3fca161b05cc42889bfa759100a745bf66c742bd7130ea7",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "Recommendation 3.7.2 We recommend treating adults",
+          "sha256": "c259f1496ec930fdd91e20d4f8f9b39ac8cecdb42779df649dde160b36a5ce81"
+        },
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "Recommendation 3.7.3 We suggest treating adults",
+          "sha256": "97596bf005dd81c7d4bfe5c0941d28d04fba7fc002e9b9d9a363493645e50194"
+        }
+      ]
+    },
+    "study/82s/row/51294939592d955e2aa3@81b92c5e0c96b965e6e707dc57ebce457922121d4495f5812864c39a70060d7f": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.1 Once an SGLT2i",
+      "sha256": "7c5b06e5a7fb50a19a3549c702f600a4600f45e1e40c233a52e99fb6dec6d3c9"
+    },
+    "study/82s/row/5141eb8fecd61e30c52d@2cc27e6b1655caae9ac423f3208ec4330c9847342f0273f6738a83f2748d16dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Most of the decrease in weight",
+      "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95"
+    },
+    "study/82s/row/5141eb8fecd61e30c52d@e1cfd473b61a7714564f6e7b9d19938f9871fda64745c01800d0b1ade20bce15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Most of the decrease in weight",
+      "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "ירידה בנפח הכליה ד",
+          "sha256": "4d2789719be19c1ec23473b036b3b2220f0044cf0bd6c2a6766d3f7bceac61f4"
+        }
+      ]
+    },
+    "study/82s/row/59f3cd866215c8022077@59f3cd866215c80220772e79bde872a973dd59e40841c804c8ac4a9e0998c760": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Using cystatin C as a measure",
+      "sha256": "24606d779a71ea723f88139275856a8e6835dd04e9b1705931c608f19b0c8850"
+    },
+    "study/82s/row/65e0eaed3a32a42500bc@65e0eaed3a32a42500bcfb439c047f8827e970c87a39c8c6e7a75d400a679987": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Table 2 GFR categories in CKD",
+      "sha256": "56948cd00ef3391aee7a68dea84e9a6040718cd971a1554ba1242e24bdf558fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "Early recognition of impaired kidney function",
+          "sha256": "2a712cecc39149d8a613108b14a45c87e22997179d006cfcb6e6b82e37ffba51"
+        }
+      ]
+    },
+    "study/82s/row/7d92ffb0511bea669c86@0b2b98e297be84be65c5a43aca0dbe4bc253e47877a3263564e5a50307b52bd7": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Practice Point 3.3.1.1 Avoid high protein",
+      "sha256": "19eb371582fe6555f39966ac39fa26cda0765a2516e1cd7b90e225d801a7b2b9"
+    },
+    "study/82s/row/7d92ffb0511bea669c86@1e99ccd897829ac24a13c9e120b9bab9fa144798174a9075d929a777f7e8693f": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Practice Point 3.3.1.5 In older adults",
+      "sha256": "fec4b3cc9c2a8a421e64bb07bb2b8736f3864dc7f407e53590d7482519b80f95"
+    },
+    "study/82s/row/7d92ffb0511bea669c86@fe75ca3f477850a124eb359105e48b82803a9a58652bf2f073aac14ae829dcef": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
+      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81"
+    },
+    "study/82s/row/815c310fe090c60bb012@00c8879520b23c98cb2b1d973bfe5c31e769c3b9cdddab3c5bc75110ffd84201": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "This is accompanied by increasing resistance",
+      "sha256": "da522bd50a0ec86911109402e14fae8a4e5e3d33e54246b7f57c580b6e757ca9",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 37",
+          "firstSix": "עלייה בהתנגדות של כלי הדם בכליות",
+          "sha256": "daabee8af86ac3e10d4db73e1d322823ce475971be8fab352d9b1b8c8cd75044"
+        }
+      ]
+    },
+    "study/82s/row/815c310fe090c60bb012@846f1604120fc745d4308159862a0527c644721f4dd04b65af46d1ca6ac87dc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Renal blood flow Average renal blood",
+      "sha256": "df860c0cb85a2c693630fb41383775f5091ba910a564efea9043ef98d2bff74c"
+    },
+    "study/82s/row/9411621cb5c7dda2dae6@4fb98fe4045e1a152948c315ab09f9553ff7e4bca65c502a4842fe9f3e1c0b46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Although there is an age-related decline",
+      "sha256": "ddc49f89cef8275f73bc075f3b2a2134db0706e0b0fba1e001c9ab5daab144a6"
+    },
+    "study/82s/row/9411621cb5c7dda2dae6@7426d54bce87fdacfbef900a231b25b7d85447ad7341e25ab603a693f6246232": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Animal and human studies have shown",
+      "sha256": "7c386a53e167cfb0c10904453b94c53e4476999211b321433df59d4c20e06219",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "Studies have also demonstrated impaired capacity",
+          "sha256": "d6e3961b43137b346f087886be285166d9d1a6a4e08c88e1180a2880f5ad082b"
+        }
+      ]
+    },
+    "study/82s/row/a4d6433ceaa69a6aea2e@a4d6433ceaa69a6aea2e97bd58c3ea8efb0665c9480855f6c7c878e77df92af0": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Table 2 GFR categories in CKD",
+      "sha256": "56948cd00ef3391aee7a68dea84e9a6040718cd971a1554ba1242e24bdf558fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "TABLE 82-1 NATIONAL KIDNEY FOUNDATION CLASSIFICATION",
+          "sha256": "a16ace3c5ac0dc19765479474b2d4d26273e45720a97fde111a3eddb309a7ec4"
+        }
+      ]
+    },
+    "study/82s/row/a734c61fcc4e13a64cfc@1d75d2a6b3b93e3d2dd06c74b133f23f36537bbbb1c9b809fc262d3aac857ee1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Approximately 30 of the population shows",
+      "sha256": "c09ef32e6c12b70fb5878457e81a73e929efca57451eaef74f65ab947af80491"
+    },
+    "study/82s/row/a734c61fcc4e13a64cfc@fd4580e72db6f07522b6cb24ca41699a245fbfd26e1e97389ad2f917000cf8d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "The bulk of the population loses",
+      "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "בכ 2/3 מהאוכלוסייה נצפית ירידה בתפקודי",
+          "sha256": "08b79566779ac2ae806f0f36302d450f3fdec8e6675f8efd0044b3c8accd19db"
+        }
+      ]
+    },
+    "study/82s/row/ab2da2eb8aa9896b67ed@40281770dd1d88bb6a2f41485ead62024d76a9d5679fc8fb2251695c1445871a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "The aging kidney is generally characterized",
+      "sha256": "97fd43dadad64439e8fad651f566ed4ec6c3a9582119b7a8ec708e7e331998e9",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "בפתולוגיה ניתן לראות התעבות של הbasement",
+          "sha256": "9cd7755bbae42364e549f41ef7c79e4caee84a94eddce82362f44233a857e717"
+        }
+      ]
+    },
+    "study/82s/row/ab2da2eb8aa9896b67ed@95587875224aa7564b993d77ac75053405f99fba755b2e259657a60a7687e9d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "By age 50 all subjects examined",
+      "sha256": "161bf9e9b8a8ec266306eff4cd94ea756aeb515498a81ca0d01fed5fb71b55b9"
+    },
+    "study/82s/row/b353a0e39ce49af3c8a8@921b945f4a7dbd2564c861d065b0d412c9ee708e9b3cee320523c0c9914291a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Medications excreted by the kidney should",
+      "sha256": "0c469c0abb7f01444d3261f7e3d03d61ef96623d8630c14681b672ae550adaee"
+    },
+    "study/82s/row/b353a0e39ce49af3c8a8@97f6225080cd5a7cc063583611a7d828c9f5779c888beb2f56f2f73472c12812": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Great care should be taken to",
+      "sha256": "6fe79c9a8ad0924192faccc4c71334a9b78bced987281e2d7044ba7e18b657c5"
+    },
+    "study/82s/row/b87de5d6858522b5aff6@656854fbf967a93fb277f22a0f19fdd1b9c85956a7a7a6c229bf6d651fad9375": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "This effect is essentially immediate but",
+      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
+    },
+    "study/82s/row/b87de5d6858522b5aff6@d1dcc93006a8e2aeac5b1c850f45823be8a4efebf44972e9102bbc0b05c2dca5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Intravenous calcium gluconate will stabilize the",
+      "sha256": "6816721873d200b7ed5decad1f2d441b1f5645487b5821ebbd8003e92cd04a5b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "This effect is essentially immediate but",
+          "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
+        }
+      ]
+    },
+    "study/82s/row/c9fe4831d0dec07933a4@c9fe4831d0dec07933a4750d258e469225be886d4460b3ccf9c53b9dbf032caf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "The most reliable results come from",
+      "sha256": "1199dc850f6c308719e67d1e3ee0860b35d76dee652eabf1e3fb75fc8de1540f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "This will always be an overestimate",
+          "sha256": "ef8cd27a0510095efb3dc3fed52b05f116deb7e05bab98d85378c425849a241c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "It is however more reliable than",
+          "sha256": "60ae4468445974f16f240860a1c3e7edc06010e52885fd87784dcaa570fea3c6"
+        }
+      ]
+    },
+    "study/82s/row/cefae33f5524c900932c@cefae33f5524c900932ce92723202c6a455d02941a092a54b5d96584409581ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "In frail older women with very",
+      "sha256": "6f05baa7179a3373459e1dba81be883a8f3807c684b8e5163b5c0c5762f6473e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1268",
+          "firstSix": "As can be seen in Figure",
+          "sha256": "b94b28314a0e8dae379d3b23d0f9cc2544f22a7f278f1b05be78cc9d1f3037b5"
+        }
+      ]
+    },
+    "study/82s/row/db87eb3464ccb6c08fe9@64bedea3ffa99f13a69cec5edf9d04997192a8fe7cd312309901edad6d5b938c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "In the setting of relatively well-preserved",
+      "sha256": "a7a8a7275f0a4e894fa53813402dd719d96633bcffb9adcad0daa6f7201d909e"
+    },
+    "study/82s/row/db87eb3464ccb6c08fe9@f978c28d4c82495410c817ccba27817e30cbec9b3012410f1f230c90a71c182b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "In the setting of relatively well-preserved",
+      "sha256": "a7a8a7275f0a4e894fa53813402dd719d96633bcffb9adcad0daa6f7201d909e"
+    },
+    "study/82s/row/e152c6c4b6d53dd28d4d@8c8e2e3c1e9f440fc4082c82121e2fe0342e1f901d8d78f8b130e9c142b57a81": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Practice Point 3.4.1 Consider less intensive",
+      "sha256": "a9ecd52500e83dec13331fba88870be40516b32960c793be3e7f3f990e5a80e5"
+    },
+    "study/82s/row/e152c6c4b6d53dd28d4d@a2b48fc96dc50eebd241d6f1cebafd5343af52cff588cb6df6fcb5b5dfc1207a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Aggressive measures should be taken to",
+      "sha256": "815f25c5ac3e3333c3726ddcb01f53ceb770589b5debafddc4c7f581b0ecb1e7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1275",
+          "firstSix": "A regimen should be used that",
+          "sha256": "b16266ddc0698f06b60eadf99aac2bfbe40e364b1f255fc016cccfc30af7eaad"
+        }
+      ]
+    },
+    "study/82s/row/e152c6c4b6d53dd28d4d@a462740d5dc7d004a29ab0b7ca2f02684cd40ceeaf2b9449979047c410868e3f": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Recommendation 3.6.4 We recommend avoiding any",
+      "sha256": "5f6ad81126dabe99f7d67a20af6fa26378b0f3f28a78fccd83716d51e5c2fd88"
+    },
+    "study/82s/row/e9551611f07bd7475f42@e9551611f07bd7475f42ef97dda1c761e9848001e71688de303a7933670baabf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "It is essential to understand that",
+      "sha256": "0130ecbdca52f89efcde917f41a028f644d54e4325ce99f17e975574f4c49333",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1268",
+          "firstSix": "It has never been validated in",
+          "sha256": "b185e0530a735f87f1145310fac5583bdcbc6418ce9d96cf3f432a9d7e363059"
+        }
+      ]
+    },
+    "study/82s/sentence/0398b15efb45822b38c6@0398b15efb45822b38c68550f1e936da2ea5693116cd0f88b1d9e099490f7186": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1274",
+      "firstSix": "Hyperfiltration The term hyperfiltration is used",
+      "sha256": "4047ef1eb0ab7d5b419d7dc4c07a3a9405149b8654fe3ca73ee93c07f2ed2cd9",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "עם הגיל מופיעה היפרפילטרציה כפיצוי על",
+          "sha256": "780515d1f0f9f9fc5fa48d38764fb1cc171c1e20d453dbfbdf64c26e47712546"
+        }
+      ]
+    },
+    "study/82s/sentence/078bc59361864764c8fb@078bc59361864764c8fb1d2797f25c1303808c949a3675d08abd566dbb1a76d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1274",
+      "firstSix": "Long-term follow-up in humans for older",
+      "sha256": "2371eebcb3f2437ab09a267ba4686fef252c3f9890fb93aeead04f302edc39b8"
+    },
+    "study/82s/sentence/08f179a3086a15958a09@08f179a3086a15958a09e15209ad73cd4ee607075ebfa8c33508da6095d93fac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Although baseline homeostasis of fluids and",
+      "sha256": "c4d0c8e60af7cec480133dd00e8ca8caf0af30defc55c89b6c6a4a97204958b7"
+    },
+    "study/82s/sentence/09c6aead35c1292ebdfb@09c6aead35c1292ebdfb5468f841dab73b52cc7d8965d2fea8c0ce3ea1092758": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1273",
+      "firstSix": "If other signs of embolization are",
+      "sha256": "ffe2e856a9e13711056078afda638cf5580ea5ac9a926e51fd96e4037ef6bf2b"
+    },
+    "study/82s/sentence/0a20fbd9c12895a4292a@0a20fbd9c12895a4292aa625233023593e65a1f17f5d10c5d5dd23f73dea2bf2": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בת79 בבדיקות דם התגלה קריאטינין1.1 מ",
+      "sha256": "66c971ce5eab68a1007ffd7df5e988fa92db62675f747dd23e7255fd761f39b5",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בבדיקה קודמת לפני כשנה קריאטינין היה0.8",
+          "sha256": "85cd73592610b5d0817f127e531adecd0cbce83a5344e5598c6c56eab6198723"
+        },
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "למרות ירידה טבעית ב GFR עם",
+          "sha256": "48dc1424d4328c9b4dcf6adc719c6cc6fb9cfab7511c0c6854824a99ed290fba"
+        }
+      ]
+    },
+    "study/82s/sentence/0c140cad688e7c043cea@0c140cad688e7c043ceadd6d56dea85b989c205c679992874971b3a31f1bf83a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Since there is also a steady",
+      "sha256": "d551effa875c9654b12a83e71e964ed1a773759fe3cdf82686a752ae68abe934"
+    },
+    "study/82s/sentence/0d4ef26030dc94491da3@0d4ef26030dc94491da33f5ff40bfd5d2125f69624ac74fc2d987f35caa082dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Between 5 and 10 of the",
+      "sha256": "1cf9247602d126ec817b3a0ddd279d9e91aa6928ab4dfcc7f4cdafb819ed38b9"
+    },
+    "study/82s/sentence/11971fd0237d66ee25da@11971fd0237d66ee25dae0826fbe536bcdaa6fa975481109a3286d891767becb": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "These agents lack the intestinal toxicity",
+      "sha256": "6739695a29c0a467b5615e0ed67727acafe0a437fc48d280f923eee111915423",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "Intestinal necrosis typically of the colon",
+          "sha256": "7a39fac179e3e05a2e25ed697163e0887a0c3b2a37e7bb1182bc33422ac009b8"
+        }
+      ]
+    },
+    "study/82s/sentence/129055ac82ca3a31b261@129055ac82ca3a31b261487847499de64046a6aa39e8e3ae7357ddc12beaea45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Glomerulus The young healthy human kidney",
+      "sha256": "80ff7443c5f592cb31b34cc2f2fe858553f36967d9d01e51b5d35d218664d12d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "There is no evidence for postnatal",
+          "sha256": "96700aa1db2724d799c9d1c01d4e4bbf2d0f0bc7cb33d062cc8629ac4865554c"
+        }
+      ]
+    },
+    "study/82s/sentence/1bd3c951885e44fd3d04@1bd3c951885e44fd3d04dc17a5f6d78cd0034ee4547933fa4d8f9b6a6e0deaca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1274",
+      "firstSix": "There is evidence to support protein",
+      "sha256": "61dcab553c32361d60c06af77473140a49757e29e38e3101b7ce8fe94e96364a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1274",
+          "firstSix": "The relevance of these studies in",
+          "sha256": "d10a2dec908d8cbaaf714cd35842c3668bd5567a9659ab80cadb67f5c824cc4b"
+        }
+      ]
+    },
+    "study/82s/sentence/1d7f6f44d22dc3b55911@1d7f6f44d22dc3b559116488fe1b01ba96df97d87fb1ca267a3c6142fe510985": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "This results in a compromise in",
+      "sha256": "f9d49f6341c28c565f05370acf51d370430246522de9a1c3a641108d21e1f427",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1268",
+          "firstSix": "This manifests clinically in patients being",
+          "sha256": "0c6bd4247709daab35a6f4f4cf48e3a7882836f506b19666c0930de3d8086273"
+        }
+      ]
+    },
+    "study/82s/sentence/20ba1cb46f0561817c1f@20ba1cb46f0561817c1f59de98d0765dc2980b6abfba1aeffd6c9d9d5f3405e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Thus the absence of ECG findings",
+      "sha256": "ad2815a77e969ef0edc945d5c90ad03fab70689becbc1c6a43fc5853438a6007"
+    },
+    "study/82s/sentence/22b423f2118dd029a97c@22b423f2118dd029a97cc79f30d5a9d265bef8ad7c69cd735baa5c579202ae45": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Table 3 Albuminuria categories in chronic",
+      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be"
+    },
+    "study/82s/sentence/22d76a61f77094ae6eba@22d76a61f77094ae6eba5009e78f7654e1fa1e27a41f6173a9d7293ab6deb904": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Hypokalemia can result from poor intake",
+      "sha256": "6092aafc4328be5b59bd2ad2b129375146d5c926081c97abf82e16f134056965"
+    },
+    "study/82s/sentence/22fb02e69d735153621a@22fb02e69d735153621a0dfaff05f29515c5f9df553972f2135c79cf0b12f810": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Asymptomatic non life-threatening hyperkalemia can be",
+      "sha256": "0448e541261a3b12a94119b16b8f41ec313609de495e968f90c260270bcba9a0"
+    },
+    "study/82s/sentence/276d920fe5a0bec1e509@276d920fe5a0bec1e509d639e00b626fabf93c17fd67f12281950d401f10756c": {
+      "source": "Harrison 22e",
+      "locator": "p. 372",
+      "firstSix": "Hyporeninemic hypoaldosteronism typically presents as a",
+      "sha256": "adae1bd4187629b702108db756836ac707a69cb16aebee07a748a82f1965885e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "Older individuals also are more likely",
+          "sha256": "8ffa52e82ad5a8e6f9875502bd25fa678e8c4091b2907d739a1106efef49931e"
+        }
+      ]
+    },
+    "study/82s/sentence/27ea8ba9a3114bce753e@27ea8ba9a3114bce753eb5c422e51e08af37d2da250270fe3c5d06e4333ee820": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Hypokalemia associated with medications underlying disease",
+      "sha256": "adb6c55d98e923def15a610483e27896c80cf5b46812b97c3e8432f01bc7b2e1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Hyperkalemia is seen in up to",
+          "sha256": "fc2d96d6af2e6a802ac1b138c2e36cb7246cef59d42aea2049dc693fa14ed9f3"
+        }
+      ]
+    },
+    "study/82s/sentence/28712daa45624d7f21a1@28712daa45624d7f21a1afcb4f7ff01ce89ce84d1ea3ba4995bff235c4b5e4de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "However these agents need to be",
+      "sha256": "cdb2df9a7f84aa26fd46e67e75e54b51f84bd6a3b5ae0466efcd516ca8bd9f8b"
+    },
+    "study/82s/sentence/29e4a14c9a97f822982a@29e4a14c9a97f822982ab8bd36c6d8a86a0ced055a17e9e77aabe54fb2e2682b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "For patients who require continuous diuretic",
+      "sha256": "50416975793e45ba3053b77ab7adce73518dd210b746797c3ff0ccbf0a5d0d3a"
+    },
+    "study/82s/sentence/2ae46b720ca97997ff98@2ae46b720ca97997ff98eea1e76347dab2b915dd129a3f7707f921d887c9aab7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "CKD is defined as either kidney",
+      "sha256": "807a5aaedd6b7e37e6f8ca8c7d6214d981e53f9e178ee1df257900ea97f102ee"
+    },
+    "study/82s/sentence/2bd9cb230ba776edbdbb@2bd9cb230ba776edbdbbd987f18566ca6f7f4e808da4eb1827efe709255d38fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1273",
+      "firstSix": "By far the most prevalent of",
+      "sha256": "4cc6ca4ff3529225a86008f6325efd7f6c7d9f4f0676a82e91a97670576d1050"
+    },
+    "study/82s/sentence/2c16bb3c0b25db569f31@2c16bb3c0b25db569f31e03fcf32f80342b9162ae0f8d3b146e20232fd921cd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Generally a potassium of greater than",
+      "sha256": "b97eb6f21761f3fb811a261958a9b6bd12c32c62c2c2d70e61e0ca18862f46ce",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 358",
+          "firstSix": "358 PART 2 Cardinal Manifestations and",
+          "sha256": "59ee010ce37ad03a0bcda365b2d856aa9b6065ac266f4aae4764ee925275326b"
+        },
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Hyperkalaemia may be mild K 5.5",
+          "sha256": "f6d3fd1f7ee2753834ddc5149307b7c0e867d8de277cacde4168f6a105772412"
+        }
+      ]
+    },
+    "study/82s/sentence/325b8dbc9a249061f35e@325b8dbc9a249061f35e11d3027ae4093f477f9643e9cb31f2a9edbe770de5cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Moderate decrease in GFR 30 59",
+      "sha256": "8429273eb78ec47463216fcadfce600c38eb699f24398800783badd36957e5d7",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בת79 בבדיקות דם התגלה קריאטינין1.1 מ",
+          "sha256": "66c971ce5eab68a1007ffd7df5e988fa92db62675f747dd23e7255fd761f39b5"
+        }
+      ]
+    },
+    "study/82s/sentence/330816bafd9dcc1b23cc@330816bafd9dcc1b23ccfd759c9ca3dca6d4588e81af6f166d67df5d23dddb08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Recent studies have identified particularly high-risk",
+      "sha256": "b6eb4a2efffe5272758cdf24eca7470b7b364540ff8e6de6a6c1c34fd198768a"
+    },
+    "study/82s/sentence/353ca8749e2197c1e4cf@353ca8749e2197c1e4cf85696274bba9953b623733c10d733312c61bddf698a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Hypokalemia can result from poor intake",
+      "sha256": "6092aafc4328be5b59bd2ad2b129375146d5c926081c97abf82e16f134056965"
+    },
+    "study/82s/sentence/35925ddda77b68d928ab@35925ddda77b68d928abab190bceda2ce1f50aad1e67ca43c22a5eb00dd30a2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Recent studies have identified particularly high-risk",
+      "sha256": "b6eb4a2efffe5272758cdf24eca7470b7b364540ff8e6de6a6c1c34fd198768a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "Older patients are more susceptible to",
+          "sha256": "9b969a4c9090dc38ae03700e243839237ee1994d0d898002fc45b75445e9af97"
+        }
+      ]
+    },
+    "study/82s/sentence/3cac123837a4daa7a620@3cac123837a4daa7a62004662af9b397b02be82bc90deeaa5d5310409591563f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "As can be seen in Figure",
+      "sha256": "b94b28314a0e8dae379d3b23d0f9cc2544f22a7f278f1b05be78cc9d1f3037b5"
+    },
+    "study/82s/sentence/3e5c35bcd7a4ca3525a3@3e5c35bcd7a4ca3525a38ab0442ab9f35dd74d910060b2958afecb8c35ffd607": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Asymptomatic non life-threatening hyperkalemia can be",
+      "sha256": "0448e541261a3b12a94119b16b8f41ec313609de495e968f90c260270bcba9a0"
+    },
+    "study/82s/sentence/3f4258945f18f2764434@3f4258945f18f27644346be8d469098e556de1324db7ffcddae60fc02f27f643": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "The clinical result is increased sensitivity",
+      "sha256": "19eb65b313070b661220400cb300301e35f829dd7e01c42311aec466b8790523",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "Older individuals are also more sensitive",
+          "sha256": "3ce6cd9bff4598c27225be05989c0c74a4d00cea6e7fc6714220bcc3ff106a53"
+        }
+      ]
+    },
+    "study/82s/sentence/41c72db159a7661c1eb1@41c72db159a7661c1eb15d8b628ff38bb0e3b611fbfc4b9712325295313f2506": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Prolongation of the QT interval is",
+      "sha256": "70fdf9aa42b5a3e839c5fe6dc8073fd27d37affd663672618e4811274d576341"
+    },
+    "study/82s/sentence/43864d531b9bdd5f468a@43864d531b9bdd5f468a0244d809ea5ee04e8039630a376a61751ad419e4cb68": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Practice Point 1.2.2.2 Where more accurate",
+      "sha256": "d20569ba171e00b7b2f52a048c462ed9b97959efd8cdf4bdc06162311ad40572"
+    },
+    "study/82s/sentence/466331290bc325378ee9@466331290bc325378ee999cc76647b2100de8b1fd3fba26db151023866f82d68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "However because older individuals frequently are",
+      "sha256": "c6a4173d95f8df36aca7ea8befab5bd90ff2dca55549f1fdd139f407bfa0a821"
+    },
+    "study/82s/sentence/4a27d9bdc9cca7e89c28@4a27d9bdc9cca7e89c28429416b939421f37a147b6b9cfe821a59c0afc93b517": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1276",
+      "firstSix": "All older patients should have an",
+      "sha256": "ee4e6505c84acf2c9664a1257b3326b42b4b1c200d3c4c8cae1a12692ba8456a"
+    },
+    "study/82s/sentence/4ac2f5efd5f95aa0a5a8@4ac2f5efd5f95aa0a5a8566a3f19418025a93929274eb3816341a3f75bbe9086": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Patients who show signs of impaired",
+      "sha256": "9f1d984dc23349d013210d91ccbcbc47be1160fe2d0e86916c4e168b74c884d9"
+    },
+    "study/82s/sentence/4b38402ae7de14db6611@4b38402ae7de14db6611b483683ebb84b8f195206bb1acf1642774574ccb4061": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Electrocardiographic changes in hypokalemia include broad",
+      "sha256": "b57ba44390e06e5820adaa709e0bec581c34a327b9de97e056e85245c88f1b9b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1874",
+          "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+          "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+        },
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 32",
+          "firstSix": "היפוקלמיה ב",
+          "sha256": "4f54c3cde093774b0b926201767c2a049c23afc9c96c9a02cf4b29066246a2da"
+        }
+      ]
+    },
+    "study/82s/sentence/4b689a37f9a5d2b05986@4b689a37f9a5d2b05986c93b697b04ba308340649a3e48fab200e84ad3645c9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "These specialized cells are postmitotic and",
+      "sha256": "020e9b97e9d9dd429513f569919e1830dfff00b1e2b8feeb69afdb0161a43139"
+    },
+    "study/82s/sentence/4bc845d76ee48ffebf70@4bc845d76ee48ffebf7038ca074f8d9e3c11933b17babcbac92f92324eabb31a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Hypokalemia can result from poor intake",
+      "sha256": "6092aafc4328be5b59bd2ad2b129375146d5c926081c97abf82e16f134056965"
+    },
+    "study/82s/sentence/52d3c3ac7c2439a3e594@52d3c3ac7c2439a3e5949d536d703a9499b78d318aba2e40fd892ce67d4189c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1267",
+      "firstSix": "For example kidney weight increases throughout",
+      "sha256": "b401bdaafd249d41f3c64dc7eaba9a9cdd55973c74196b67ee554bdfbbe13b03",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "In contrast in most rodent models",
+          "sha256": "495619f3b9e211f4b6fc27427e4f5eb639d79ef23ec735b8de0412935f721a31"
+        }
+      ]
+    },
+    "study/82s/sentence/53b5df7a00177f5a2fc2@53b5df7a00177f5a2fc28cee8aaad3ac27485121d49875b6459f07c73741fa94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "An isolated urine potassium of greater",
+      "sha256": "d98b6baa3934a790418bfeb45187d82a17adf1b5d1ba56adf4b3d66068409c5e"
+    },
+    "study/82s/sentence/58eeec4e878e50ee6d5d@58eeec4e878e50ee6d5d3ce75288eee52f8b56b94f832d10baca1e51f9f056be": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "In consequence hypomagnesemic patients are clinically",
+      "sha256": "a5fce0b43a7a760cedf7b53a2ca74186bfb46be6e45a78c3ea31b28583c9a136"
+    },
+    "study/82s/sentence/5e0056d10e424d429cbe@5e0056d10e424d429cbe2ea35904f08edf080dac9ccefb16e4b61b3b817e26b3": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בעליית קריאטנין מ 0.8 ל 1.5",
+      "sha256": "5b68caca4d4e0bada51a52dfe5c3aa51c29309230c624ab2ca9a1cc3fca67415",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "כעבור6 חודשים אושפזה שנית עם עליה",
+          "sha256": "5f7989fbaa8427f4424d935d02884a7daed83ab41aee62c2562d9b5d30dc18db"
+        },
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "כעבור6 חודשים נוספים אושפזה פעם שלישית",
+          "sha256": "abcbab8f9fd6d487fed38dd1a766f6652d7a42cb6e1c1f8b5cbade8a335a13d9"
+        }
+      ]
+    },
+    "study/82s/sentence/5ea0968821df68226f9e@5ea0968821df68226f9e2f034c8f0ca3dc1562078cf582f4b886fb9397042522": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "Confirm ACR 30 mg/g 3 mg/mmol",
+      "sha256": "5a09fd77c6417f4aa2bfb7422225d2a827fd16bdb9a49d1d9f731cec0f8070df"
+    },
+    "study/82s/sentence/62da9fc855dbe2e3693b@62da9fc855dbe2e3693b61908ea79c8a4e0e65d134a42704e377e7c2daabc36c": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "A consistent finding of ACR 700",
+      "sha256": "c9dc7e2f3285e00210152b58bf5aa338874d17ce50590f4b9e7efb6dc9dab641",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 51",
+          "firstSix": "CKD and hypertension refractory to treatment",
+          "sha256": "c7a0bf8b294967b5144848c36c6d3349c7ac180103b8ed3414426d7cc46fba15"
+        },
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "Practice Point 2.2.1 A 5-year kidney",
+          "sha256": "569f1913809e7c516e993253f8ce1731b2103ba979a784fb327402ea14ab820a"
+        }
+      ]
+    },
+    "study/82s/sentence/6383e91e0158e42312fc@6383e91e0158e42312fcf63ce61579bb409867519400d7f3dc35dc406aff0888": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Modest adrenal insufficiency in the geriatric",
+      "sha256": "7e23edf0db9e2efbc296539662ba264e40507c92756077bcc2c9c111780668f4"
+    },
+    "study/82s/sentence/67107266e4ac741e7d0f@67107266e4ac741e7d0f9aceb22e555804456557614553db107edd7d6389ef55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Great care should be taken to",
+      "sha256": "6fe79c9a8ad0924192faccc4c71334a9b78bced987281e2d7044ba7e18b657c5"
+    },
+    "study/82s/sentence/68ee7e608c60521e8f11@68ee7e608c60521e8f11e1c2e80e561a4ebe107636533cb98f88e8108248b2f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Proteinuria is always a pathological finding",
+      "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
+    },
+    "study/82s/sentence/6d70b0e9b9fef47e2ac7@6d70b0e9b9fef47e2ac7792986856a99d8e1249a1a5fb6aa777389dd78b2453d": {
+      "source": "guidelines/PubMed-31961246-Davenport-2020-ACR-NKF-IV-contrast-kidney-disease-consensus-abstract.txt",
+      "locator": "section: ABSTRACT",
+      "firstSix": "Although the true risk of CI-AKI",
+      "sha256": "898fefeb2429cec5dc9b8f6a58e9fe4f64d46308fdf31973710da77daf795dc1",
+      "also": [
+        {
+          "source": "guidelines/PubMed-31961246-Davenport-2020-ACR-NKF-IV-contrast-kidney-disease-consensus-abstract.txt",
+          "locator": "section: ABSTRACT",
+          "firstSix": "In individual high-risk circumstances prophylaxis may",
+          "sha256": "9f79637f6e8f3fcfd05ef7d09b46762c60740567fb64f5c953e28f7624b06c50"
+        }
+      ]
+    },
+    "study/82s/sentence/70a7e9bf29069b78ab67@70a7e9bf29069b78ab676b5a977390d638f3188afd3058ff5ff768cb8e8e7edd": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.3 Hyperkalemia associated with",
+      "sha256": "d167e5926d8a9dd5d1739ffcac43e1086e48e574ba4520f1374b8b3e7a15ebca"
+    },
+    "study/82s/sentence/71cacd223e4cc163617a@71cacd223e4cc163617a3ecb6f07ccbc31e9afffc92b0d4f49fed75b2ae21784": {
+      "source": "Harrison 22e",
+      "locator": "p. 3386",
+      "firstSix": "The risk of contrast nephropathy is",
+      "sha256": "67c56543f5423b477a8f0f26ce8376a7fbab4cccb355829236852a4de43961d0"
+    },
+    "study/82s/sentence/7b9b957b587516a18694@7b9b957b587516a18694c8408609e29e08ac5de8e01745754385da5f40b135db": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation 1.2.2.1 We recommend using eGFRcr-cys",
+      "sha256": "13a349c45c7f7de1f95f149b1e83b6d9f8872efb953eed131514ba51b48da220"
+    },
+    "study/82s/sentence/83e4f1883153183e9539@83e4f1883153183e953922479e25b95de415e1387ae4489979673d074950f4dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Hypokalemia can result from poor intake",
+      "sha256": "6092aafc4328be5b59bd2ad2b129375146d5c926081c97abf82e16f134056965"
+    },
+    "study/82s/sentence/848febb7d505159cfad9@848febb7d505159cfad9bea56da3a57665ed4c53e6e6ab8add8d5b37ce4280cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Hypokalemia defined as a serum potassium",
+      "sha256": "1d4fa3d2096b307ffa1be618e721db8b57381bfe698db7c20faaf8707fc02122",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "Although many individuals with hypokalemia are",
+          "sha256": "2397c30e2f7e72c6d37765d4bd35a39c8007b1bbfa3aee5c0f9433bc55e26d70"
+        },
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "היפוקלמיה ג",
+          "sha256": "00ed38ba693a2dd08d3387e98ea1b7d662a732c153bad757a1a0a67c33c190bd"
+        }
+      ]
+    },
+    "study/82s/sentence/871b7acc180e4e27433f@871b7acc180e4e27433f340d0d0831f3a6c655ba327cce7a9169b12dbfaeccb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "The safest method for potassium replacement",
+      "sha256": "101113cf4ebd8fd64786ff4d70a8edfd3f57663c94b83482de7157af5116934f"
+    },
+    "study/82s/sentence/87ac11a619fd6f47d883@87ac11a619fd6f47d883ad8a74521a69af146601fcb2fc5e01afd84631f00537": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Intravenous bicarbonate has no role in",
+      "sha256": "7939eea915f3a6a0c44324b06e8f58d9d0c5b981ab82c2b8d7f574216430a071"
+    },
+    "study/82s/sentence/89c5f219a1d7f4491f3d@89c5f219a1d7f4491f3d72293d9447848cd77d832830a12c2328c779d219ecd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Lipids should also be aggressively managed",
+      "sha256": "9dfdb841229b11bf08f27c974f72ae19f4b58e0850837a188230e853e290e1f1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1275",
+          "firstSix": "Overweight patients should be encouraged to",
+          "sha256": "f1c9d02792c01b1505bbd158ab114ad9c125c8d317628c6e6aa784ccb609b635"
+        }
+      ]
+    },
+    "study/82s/sentence/89d31456eea6bb652734@89d31456eea6bb652734e04a724693e4d1624ba80547d2051b7dd82647e8acc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Severe hyperkalemia manifested as advanced degrees",
+      "sha256": "68bb8759d4f77f3c6df116d492c63bd596047eb30bded2d80a6acb50d55c6a9e"
+    },
+    "study/82s/sentence/8b9a76d8e1a87ee385d4@8b9a76d8e1a87ee385d4a9c3510c6eec01f350d2da19f54b54b8d2b503f5b3f2": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Hyperkalaemia may be mild K 5.5",
+      "sha256": "f6d3fd1f7ee2753834ddc5149307b7c0e867d8de277cacde4168f6a105772412"
+    },
+    "study/82s/sentence/951e2da90a4969e2f97f@951e2da90a4969e2f97fabb787362553f5bd4b34b037f28cec1094b6c9834ee5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1267",
+      "firstSix": "For the 70 to 75-year-old age",
+      "sha256": "169c97c58534791b6a610c450a38b333baa820a47d78a62d4c64a0e621320488"
+    },
+    "study/82s/sentence/9581e2ea2274ff42eda4@9581e2ea2274ff42eda4d441593416a509cbed80a611c2772fe4512875fc9840": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "CKD is defined as either kidney",
+      "sha256": "807a5aaedd6b7e37e6f8ca8c7d6214d981e53f9e178ee1df257900ea97f102ee"
+    },
+    "study/82s/sentence/984859b44cdd5ffb74cf@984859b44cdd5ffb74cf9e32450b9e7076b622a4c111874c8eb350b0c988fba3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Individuals who reach dialysis have a",
+      "sha256": "266045764b1a66b6257814b46eddd60a1ae391b60e14eb8580ef4fde865401eb"
+    },
+    "study/82s/sentence/9e9f5bc83d6be457daa0@9e9f5bc83d6be457daa0b83f0b2ef067240372ca7a81484ebfd6f13e82d0d8b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "If this is suspected obtaining a",
+      "sha256": "886cbf7b79a4cc14c95f02f5cc0ccbfd47f473c5ffaf682607da69ade739b65d"
+    },
+    "study/82s/sentence/a2aa9bb8cc199b6297bb@a2aa9bb8cc199b6297bb0e6e284cf529f576bc89a2a1d7415dcbcaa3546791ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Since there is also a steady",
+      "sha256": "d551effa875c9654b12a83e71e964ed1a773759fe3cdf82686a752ae68abe934"
+    },
+    "study/82s/sentence/a42bcbd5f9aba6136fc9@a42bcbd5f9aba6136fc9206400db01b5d4eacba6ca357dc0dcc0c805d7742a14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Recent studies have identified particularly high-risk",
+      "sha256": "b6eb4a2efffe5272758cdf24eca7470b7b364540ff8e6de6a6c1c34fd198768a"
+    },
+    "study/82s/sentence/a8441b0179094a329697@a8441b0179094a3296971a1d0e8f93038955479e79d7e6a182f9c014d62a055b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "The potassium level may plummet with",
+      "sha256": "70aa51592fa812cbc9f0b8b88d8a9b9713907a71ce9940e57aa9cbdf7e1ba103",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "A similar dramatic fall in potassium",
+          "sha256": "3228677f183983d1037f9bd2472ea7256346aae77a24d8bf4108e8c5a0299eec"
+        }
+      ]
+    },
+    "study/82s/sentence/a9d0bf7c6b298e61c970@a9d0bf7c6b298e61c97060febe954b790b282aa1f9cfb9a33f158335a8444765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Hyperkalemia is frequently asymptomatic but muscle",
+      "sha256": "81924cfacb44015cf3c3c5de36a5090341bf0abb41e56b390b5b232b8797f06f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "The physical examination may show muscle",
+          "sha256": "b427b4a890c23a37ebde9a81e7bb25c8bda94d2ba0c84cfe4351ebf2a6cfa02a"
+        }
+      ]
+    },
+    "study/82s/sentence/aa30e776f70157910335@aa30e776f7015791033588b56a87ad8443140b0712e3c0c4cc5e44842d6b189c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "There is no doubt about their",
+      "sha256": "c8b41968ebd4c9885e08b64567dad204db360b45601c9e33114ca968b69e56a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1275",
+          "firstSix": "It remains to be seen whether",
+          "sha256": "dca4919f78e1b1a4df53c58ae396e17aabf8da9bfd67c8afaf9c28ca8702540f"
+        }
+      ]
+    },
+    "study/82s/sentence/abec827d650bfd039209@abec827d650bfd03920959c7d2f6aef35833579a826beef95468bc997ee3765f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "All of the studies have shown",
+      "sha256": "cb15e06a3b2e4bfae65f14fc24f8010785f41853b00e7820925924660d388326"
+    },
+    "study/82s/sentence/af0a66ca03d85a1bb8e8@af0a66ca03d85a1bb8e85cd798114f66bc49a78cd4e69c2f5e00723f99a8087c": {
+      "source": "basic/2024-09/questions.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Hypoaldosteronism ד",
+      "sha256": "4fb115a7b5399608e6cc0a90150a6df50d0717414747ee232e33032a5f93a4fd",
+      "also": [
+        {
+          "source": "basic/2025/questions.pdf",
+          "locator": "PDF p. 37",
+          "firstSix": "4 Renal Tubular Acidosis Type ג",
+          "sha256": "ccf2a6baaa2388b61ba7e5739343963f02b89e174fef810a8ea83460c49904c9"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 372",
+          "firstSix": "Hyporeninemic hypoaldosteronism typically presents as a",
+          "sha256": "adae1bd4187629b702108db756836ac707a69cb16aebee07a748a82f1965885e"
+        }
+      ]
+    },
+    "study/82s/sentence/b4e4aefe45d0a4fe08f1@b4e4aefe45d0a4fe08f1931d90f765d8b051cf49c3c69a40b43fc8b7eca2bb7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Spurious hyperkalemia where the measured potassium",
+      "sha256": "eefc5dff22e8be6cdea085e9b330d0c821fac7293c75538bee0656daee3b2709",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "THROMBOCYTOSIS ג",
+          "sha256": "edf7e2794e6ddd37aaed1fc72f3db451ead3d06a98c1b8d66e08ba652f889eac"
+        }
+      ]
+    },
+    "study/82s/sentence/b6532a42324351d70b6d@b6532a42324351d70b6d3e43ed6fd85d9aa97136f9dc5aab9a6dcda053e4b16c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "For severe hypokalemia or hypokalemia associated",
+      "sha256": "10d540d0251b2ab3626ab512757a2e357fac09bdebb51c127c641b2b3115152e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "Determining the amount of potassium needed",
+          "sha256": "f5767822233756d572beeee439eb31d47bb36ecb5a2d953de14e48b81f00c163"
+        }
+      ]
+    },
+    "study/82s/sentence/b9ecb9564bb97f7776cb@b9ecb9564bb97f7776cb6f04137fa2cf7ae116a7e512246e8f0369e7c8b299a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "For these reasons it is recommended",
+      "sha256": "18c270cad301e8e8f7c9208ef947a4a2b7f1cab2f26339aacd3518c1d236ebd3"
+    },
+    "study/82s/sentence/ba713d2bb356135c6640@ba713d2bb356135c6640037e34da292bdc0cc394c47d9ec17a54201fa5e4a4f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "It is this area of bare",
+      "sha256": "12902e9f272b94e3057df73ca37c7f01e398ced417cdb32ab6488207f8b430c4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1272",
+          "firstSix": "Gradually an entire glomerulus becomes sclerosed",
+          "sha256": "fe7a83a1225a363086690a3d7f653b19a6506d1a99b3f4d30437309941ac82ba"
+        }
+      ]
+    },
+    "study/82s/sentence/beaf4288f20bc1329a16@beaf4288f20bc1329a164adb7053ed4fa753e2e81338d7892aedf03048110ff1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "The aging kidney is generally characterized",
+      "sha256": "97fd43dadad64439e8fad651f566ed4ec6c3a9582119b7a8ec708e7e331998e9"
+    },
+    "study/82s/sentence/c3106d433eb60aa32748@c3106d433eb60aa32748a287d2a13c2ca83ad2eb5979625349e7672f23578d06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "ACE inhibition is believed to preserve",
+      "sha256": "b8d6c1a7631c6a843e318e2c7d6b4ddc58f2d3dd950401b3790610804b95466d"
+    },
+    "study/82s/sentence/c75543af555c74bfeab4@c75543af555c74bfeab45c6824662c0d0092d9ec3ab94c2ef386a825841c94ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Extra care should be taken when",
+      "sha256": "3c62fc7e44b753ec02945d02e8aea08b098e824a26a750b0e8daf26cc3b001fa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1268",
+          "firstSix": "This steady decline in renal function",
+          "sha256": "52183257a3309897f16e3b61c79a9528fdd56fffd9e090a6268a2b8d899196b1"
+        }
+      ]
+    },
+    "study/82s/sentence/cb0cd9c529a617be28da@cb0cd9c529a617be28daab22389d9aa8b32bad6a4dc0fc75164fc898acf953b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1274",
+      "firstSix": "Both the anatomical and functional changes",
+      "sha256": "e5fd9d9ce882ed25571bbd88e836afcda91644fb6a2f7c46ee70da784fdeaf44"
+    },
+    "study/82s/sentence/cb768668bc16b859d2a1@cb768668bc16b859d2a11961cef3d59b2e55867e8cf3bef84dcbfc1473397371": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Individuals with very poor nutrition such",
+      "sha256": "13cca99779a78d0639bea823c485acc2757882bfe88ba058c88717392ce89b79"
+    },
+    "study/82s/sentence/cf0cfd091697e79ecd67@cf0cfd091697e79ecd6714f4e48d1ea9c445cd8e5e7c4c8a7d337e067a85d8b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Intravenous insulin inhaled β-agonists and if",
+      "sha256": "17683a8e3b81bec4117fa88d38b0578ee1cc69bd54eaa1a50dd3923777e624a6"
+    },
+    "study/82s/sentence/d16df84eb5a6b54fdf10@d16df84eb5a6b54fdf105fc1719b4a2ca113e8372714018bf761644ab566edcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Relationship between serum creatinine and calculated",
+      "sha256": "2d22f53880c8030b2e3787c1d566f75ef4c66b836831502c2e9c6e2adb244ebf"
+    },
+    "study/82s/sentence/d281d444a39e709a530d@d281d444a39e709a530d85de8e0eeb4bfb8d7d7806d0caf641abdc95e85623ee": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בעליית קריאטנין מ 0.8 ל 1.5",
+      "sha256": "5b68caca4d4e0bada51a52dfe5c3aa51c29309230c624ab2ca9a1cc3fca67415"
+    },
+    "study/82s/sentence/d2d683ba8aec26e2318d@d2d683ba8aec26e2318ddff84d8a9e394925f30b6a006404206994cd1f566dc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Recent studies have identified particularly high-risk",
+      "sha256": "b6eb4a2efffe5272758cdf24eca7470b7b364540ff8e6de6a6c1c34fd198768a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "Older patients are more susceptible to",
+          "sha256": "9b969a4c9090dc38ae03700e243839237ee1994d0d898002fc45b75445e9af97"
+        }
+      ]
+    },
+    "study/82s/sentence/d348ed3a5a11a95f06d8@d348ed3a5a11a95f06d811d7e66340ec1628c8c593ff9df4a0087b17f5987fdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Generally a potassium of greater than",
+      "sha256": "b97eb6f21761f3fb811a261958a9b6bd12c32c62c2c2d70e61e0ca18862f46ce"
+    },
+    "study/82s/sentence/d383e46a5cd9b2be0ce4@d383e46a5cd9b2be0ce47a3a55865efdee240e109431990c280790c41014a695": {
+      "source": "basic/2024-09/questions.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "IV NaHCO3 50 ml over 5",
+      "sha256": "7864e0c2af5b2643dca3908516245ec339b3183c94b00913c21892dae31e5f0d",
+      "also": [
+        {
+          "source": "basic/2024-09/questions.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "מה לא מהווה חלק מפרוטוקול הטיפול",
+          "sha256": "e7fb82631bb0f5d772beedd9f877a0da6db9c375a875f35e5400e52e2ac97f19"
+        }
+      ]
+    },
+    "study/82s/sentence/d40ccd85e9fa37c4cf9d@d40ccd85e9fa37c4cf9d0768d02cbbb22c5400a81fa59549ef2a006e607bf955": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "TABLE 82-2 COMPLICATIONS OF CHRONIC KIDNEY",
+      "sha256": "732ff9203b6066e8757a55ce420dd92d353ba59bc366c07ab7dcd125adeb7d75"
+    },
+    "study/82s/sentence/d44d14ea94e881f95b4d@d44d14ea94e881f95b4d2f0b53405311eba6b96623f06f903b421af19c82c856": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "The widely taught progression of the",
+      "sha256": "81c0e2bf88f4937dff7017ea9bfb88435a83425d0a2320a5eed0fa9d5b329c6f"
+    },
+    "study/82s/sentence/d4c4ca54d053a7bfdd2d@d4c4ca54d053a7bfdd2dd05f7a35598a4ba1429ef366ffd271fb4aaeca03e0b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2414",
+      "firstSix": "Normal 8 10 30 150",
+      "sha256": "e0338f5d3e170c4a27f813c51165efbc780378e20fd7904858a48b6166044ed9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "Proteinuria is always a pathological finding",
+          "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
+        }
+      ]
+    },
+    "study/82s/sentence/d9609a8f00c7092a9144@d9609a8f00c7092a914422241a872dcbc092b0091df6bb04ca993a12abb9b56d": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "למרות ירידה טבעית ב GFR עם",
+      "sha256": "48dc1424d4328c9b4dcf6adc719c6cc6fb9cfab7511c0c6854824a99ed290fba",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1268",
+          "firstSix": "Since there is also a steady",
+          "sha256": "d551effa875c9654b12a83e71e964ed1a773759fe3cdf82686a752ae68abe934"
+        }
+      ]
+    },
+    "study/82s/sentence/deea58838f12c01f8f2e@deea58838f12c01f8f2eb80daa8841d35062dfb2a98886a1ad84e94eca41fbf3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "These curves were calculated using the",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976",
+      "also": [
+        {
+          "source": "guidelines/PMC13588138-Cockcroft-Gault-SI-formula-fulltext.xml",
+          "locator": "section: Materials and Methods",
+          "firstSix": "The Cockcroft-Gault formula was used for",
+          "sha256": "36706480e9d6c3743f20858b6567dfbb632369842acdcc9d54db1b9dcc5f6540"
+        }
+      ]
+    },
+    "study/82s/sentence/e2421ffa5a9cee8d6f60@e2421ffa5a9cee8d6f605b864bd0fa635b3f549598ae2fb81a5306decbda6e20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Proteinuria is always a pathological finding",
+      "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
+    },
+    "study/82s/sentence/e6440a7137d433e2398f@e6440a7137d433e2398f18a891e600192340edd29c88bde2811f90db8dc76c91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Elevations in serum creatinine should therefore",
+      "sha256": "234d5ef22696eced9431b0a08bdbf02b049976d5f315b1a0a862f1da9114d4c3"
+    },
+    "study/82s/sentence/eb4a6d8344f9a8b9993b@eb4a6d8344f9a8b9993baff025056eafb3141ac31af274ab61dcdf43112f9892": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Hypokalemia can result from poor intake",
+      "sha256": "6092aafc4328be5b59bd2ad2b129375146d5c926081c97abf82e16f134056965"
+    },
+    "study/82s/sentence/eda9a6755ab5e5512763@eda9a6755ab5e5512763b8cb97b3133d5ce9d6f68b70c115e0bba8e528a441e7": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.3 Hyperkalemia associated with",
+      "sha256": "d167e5926d8a9dd5d1739ffcac43e1086e48e574ba4520f1374b8b3e7a15ebca"
+    },
+    "study/82s/sentence/efb50a04a1c8896d993b@efb50a04a1c8896d993bd9770e711e487d464e6b04aff8fe42564a49aacf8bd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "TABLE 82-1 NATIONAL KIDNEY FOUNDATION CLASSIFICATION",
+      "sha256": "a16ace3c5ac0dc19765479474b2d4d26273e45720a97fde111a3eddb309a7ec4"
+    },
+    "study/82s/sentence/f032e915c7a3e3f53276@f032e915c7a3e3f532767df9262b9e74ef0d3c8890214d8a114e7e13f112f681": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Recent studies have identified particularly high-risk",
+      "sha256": "b6eb4a2efffe5272758cdf24eca7470b7b364540ff8e6de6a6c1c34fd198768a"
+    },
+    "study/82s/sentence/f137ccea688ab2035bd0@f137ccea688ab2035bd0f2145f17ae1d86016c127453a85b318c73c5fbf10176": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "This is despite studies showing that",
+      "sha256": "031fe9b306a5bb122447bf3de0f81bbf352af26492e8f26130130f18a484b48f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1276",
+          "firstSix": "Many transplant programs are routinely offering",
+          "sha256": "4e78fff10a9317c332f3c10faa2268af557f160b1dc3fc4ab3b419ce59caf42f"
+        }
+      ]
+    },
+    "study/82s/sentence/f1aae77538d6f959660e@f1aae77538d6f959660e34d6279523def40f9af59cd656283ac3ddca64a5ddc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Spurious hyperkalemia where the measured potassium",
+      "sha256": "eefc5dff22e8be6cdea085e9b330d0c821fac7293c75538bee0656daee3b2709"
+    },
+    "study/82s/sentence/f202a6e464cd87046e4a@f202a6e464cd87046e4ae899c8809272733357186fefb412044928e63b028d5f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2414",
+      "firstSix": "Fever exercise obesity sleep apnea emotional",
+      "sha256": "5cce7a0b7bd230c68c2c836b66967824aa88bbc7f4422f1c420167aee53cc624",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2414",
+          "firstSix": "This latter class of proteinuria is",
+          "sha256": "bea4a88e1cbce0b0e278ac0c553ef4af1d3c6ceb332b4c973007e75ea4d06927"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2414",
+          "firstSix": "Proteinuria only seen with upright posture",
+          "sha256": "e3825b93576a283ad9007e93ec9a58bd63139c11a1101c167e55f38e19954b46"
+        }
+      ]
+    },
+    "study/82s/sentence/f6eaabb0947b5f2d7a6e@f6eaabb0947b5f2d7a6e6a8cb63497559f9336703a6aa21025e91f479f4efeaf": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "In consequence hypomagnesemic patients are clinically",
+      "sha256": "a5fce0b43a7a760cedf7b53a2ca74186bfb46be6e45a78c3ea31b28583c9a136"
+    },
+    "study/82s/sentence/f94ce87971fc972943b1@f94ce87971fc972943b1b467c49e30930be1d685afcc97c37a3b2ba3fbefbb0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Avoidance of dextrosecontaining parenteral fluids should",
+      "sha256": "5f832766d0e201d3ce417abc6c8d9e91da2654cec32cd1480be1f99e3827e40d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1270",
+          "firstSix": "A similar dramatic fall in potassium",
+          "sha256": "3228677f183983d1037f9bd2472ea7256346aae77a24d8bf4108e8c5a0299eec"
         }
       ]
     },
@@ -519639,8 +520657,8 @@
       "change": "0c3384b3ba8110358b7783ed20e0d0638f86eb3baf7b969c4cbb02bd34153ef0"
     },
     "study/82s": {
-      "issue": "lost-facts-2612/82s",
-      "change": "83ec7a39e21eda7d2a72baf6c6e7b784eab4e2452ad56959302c865ab24b505c"
+      "issue": "summary-2612/82s",
+      "change": "7282b02c157d533defa4276dec89fb5d03ae6a6b29c83ba145dd14b1ab3b7b85"
     },
     "study/83s": {
       "issue": "lost-facts-2612/83s",
