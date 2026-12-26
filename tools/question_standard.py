@@ -76,8 +76,9 @@ US_UNITS = re.compile(
     r"(?:\d\s*(?:°\s*F\b|fahrenheit|lbs?\.?\b|pounds?\b|oz\b|ounces?\b|inches\b|"
     r"feet\b|ft\b|miles?\b|gallons?\b)|\d+\s*(?:['′])\s*\d+\s*[\"″])", re.I)
 ABBREVIATION = re.compile(r"\b[A-Z]{3,7}\b")
-# Units, technical notation, and words often set in uppercase in English.
-NOT_ABBREVIATIONS = set("MOL MMOL MCG AND NOT ALL EXCEPT TRUE FALSE".split())
+# Units, technical notation, and words often set in uppercase in English. Roman numerals (factor VII, stage III)
+# and GOLD, the lung report every ward calls by that name, need no words in brackets.
+NOT_ABBREVIATIONS = set("MOL MMOL MCG AND NOT ALL EXCEPT TRUE FALSE III VII VIII XII XIII GOLD".split())
 # Short forms the official papers print bare in stems and choices (MMSE, COPD, CRP, CSF, CURB...). A practice stem or
 # choice may use them bare too, as the board does; scan() fills this from the bank's official items (Eias, 20.12.2026).
 EXAM_ABBREVIATIONS = set()

@@ -146,6 +146,19 @@ def quantities(text):
         yield Decimal(number), ""
 
 
+def acuity(pair, claim, source):
+    """Visual acuity from 20 feet and from 6 metres: 20/40 is 6/12. Only the exact equal passes."""
+    if not isinstance(pair, dict) or set(pair) != {"from", "to"}:
+        return None
+    sides = [re.fullmatch(r"(20|6)/(\d+(?:\.\d+)?)", str(pair[name])) for name in ("from", "to")]
+    if not all(sides):
+        return None
+    (a, b), (c, d) = ((value(side[1]), value(side[2])) for side in sides)
+    if a == c or a * d != c * b or not {(a, ""), (b, "")} <= set(source) or not {(c, ""), (d, "")} <= set(claim):
+        raise ValueError("invalid acuity conversion")
+    return {(c, ""), (d, "")}
+
+
 def converted(pair, claim, source):
     def side(name, values):
         raw = normalized(pair[name])
@@ -215,7 +228,8 @@ def verify_claim(claim, evidence, lookup, question_inputs=()):
         raise ValueError("sentence or first six words do not match this locator")
     # Keep each printed precision. Decimal("1.5") and Decimal("1.50") compare equal.
     facts, cited = list(quantities(claim)), set(quantities(sentence))
-    supplied = {converted(pair, facts, cited) for pair in evidence.get("conversions", [])}
+    supplied = {token for pair in evidence.get("conversions", [])
+                for token in acuity(pair, facts, cited) or {converted(pair, facts, cited)}}
     # Only direct inputs may be operands. Never feed a result back into the pool.
     inputs = cited.union(*(quantities(text) for text in question_inputs))
     for number, unit in facts:
