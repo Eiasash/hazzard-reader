@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1077",
+      "date": "2026-12-26",
+      "changes": [
+        "Highlights: tap Number once, then each new highlight in that section or question takes the next number, until Done. A new list starts at 1 by itself.",
+        "The highlight menu shows Number, Erase, Select text and the bin at once. Note is under More.",
+        "With the menu open, a tap on another highlight opens that one, and a hold marks the next words at once.",
+        "Diabetes Mellitus: when to change to 0.45% saline in HHS, today's rule beside Harrison's.",
+        "Two past questions explain a wrong choice more exactly: leukemia after cancer treatment, and mixed growth with a permanent catheter.",
+        "Comparisons of Hazzard with Ham’s use the whole width of the phone in 27 chapters."
+      ]
+    },
+    {
       "version": "v1076",
       "date": "2026-12-26",
       "changes": [
