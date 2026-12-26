@@ -346968,6 +346968,18 @@
       "locator": "p. 1586",
       "firstSix": "Stage D Final days/terminal care with",
       "sha256": "cdb250a0a085a5cd20b3d27c710c38d3cb3bbb80959248b7bdc86f7653f33e13"
+    },
+    "study/62s/row/22fcf832361c1c086617@e4ea6c4f358de11a108f4d1b9f8b998c9689c8ea1defcd4daf1f5cfe656f8cdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 974",
+      "firstSix": "Among other recommendations for a healthy",
+      "sha256": "d938717352807a723ff8f5a3bb3aced7ced95433eda1d3400f99b07f2e763209"
+    },
+    "study/62s/row/22fcf832361c1c086617@a47ff8250ec4975828f5c5593ef7701dbeae006b1d4135b8b21ba4aa3be4ab69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 974",
+      "firstSix": "Among other recommendations for a healthy",
+      "sha256": "d938717352807a723ff8f5a3bb3aced7ced95433eda1d3400f99b07f2e763209"
     }
   },
   "corrections": {
@@ -378912,8 +378924,8 @@
       "change": "f866b7adec091144243b0c3e1ccf06618dab4769422c028938eb0006e7cf54d1"
     },
     "study/62s": {
-      "issue": "prose-2512/s21/62s",
-      "change": "6a945180ec7d6c22d7601e16eabf93c8e31d9c463b918b3cd9c19958bdb8f3cf"
+      "issue": "prose-2512/s28/62s",
+      "change": "4e32be232bd1ed076936327dba384b6fd4e899a053d32228cdb403e55defd1d8"
     },
     "study/63s": {
       "issue": "prose-2512/s21/63s",
