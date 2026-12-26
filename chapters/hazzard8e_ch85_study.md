@@ -544,32 +544,25 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| 76% → 24% | The share of reflux esophagitis patients with heartburn falls from 76% at a mean age of 37 to 24% at 88. | <span class="exam-chip">2021</span> |
-| 4% → 30% | Vomiting becomes more common with age. Anemia rises from 0% to 21% and dysphagia from 0% to 12%. | <span class="exam-chip">2021</span> |
-| ≥ 1 year | Proton pump inhibitor (PPI) use this long is linked to fractures. The risk is higher with multiple daily doses. | <span class="exam-chip">2021</span> |
-| ~2× | *Clostridioides difficile* infection risk with PPI use | 2021 |
-| > 3 cm | Hiatus hernia that is a key prognostic factor for long-term treatment | — |
-| 78% / 54% | The sensitivity and specificity of an empiric PPI trial. In older adults, do endoscopy first. | — |
-| ≤ 5 mm; ≥ 75% | Los Angeles grade A breaks are 5 mm or shorter and grade B breaks are longer. Grade C involves less than 75% of the circumference and grade D at least 75%. | — |
-| 4–8 wk / 8–12 wk | The PPI course is 4 to 8 weeks for nonerosive reflux disease and 8 to 12 weeks for Los Angeles A to D esophagitis. Ulcers also get 4 to 8 weeks. | — |
-| 95% vs 33% | 12-month remission continuing vs stopping maintenance PPI at 6 months | — |
-| ≥ 60 yr | Rapid urease sensitivity falls [<a href="?chapter=85#p1327">p. 1327</a>]. Above 60 yr, only one-third have typical ulcer pain [<a href="?chapter=85#p1326">p. 1326</a>] | — |
-| ≥ 1 month | Wait after therapy before testing for *H. pylori* cure | — |
-| ≥ 7 days | The book's triple therapy is a PPI, clarithromycin 500 mg and amoxicillin 1 g, each twice daily. In older patients, clarithromycin 250 mg twice daily cured as many as 500 mg. The book therefore suggests the low dose for them. | — |
-| < 15% / < 40% | Use clarithromycin below the first level of local resistance and metronidazole below the second. | — |
-| 3 | The number needed to treat with a PPI to prevent a nonsteroidal anti-inflammatory drug (NSAID) ulcer. Ulcers fell from 51% to 14% with acute use and from 37% to 2.3% with chronic use. | — |
-| > 50% | Share of upper gastrointestinal bleeding (UGIB) in cirrhosis that is nonvariceal | — |
-| > 12 mm Hg | Hepatic venous pressure gradient at which varices can bleed | — |
-| ≤ 8 g/dL (80 g/L) | Book transfusion threshold in UGIB (higher if unstable or comorbid; current < 7) | — |
-| 24–48 h | The book's endoscopy window in acute upper GI bleeding. Current practice is within 24 hours. Repeat it only for rebleeding. | — |
-| 55% / 43% / 5% | Forrest rebleeding: 1a–1b active, 2a visible vessel, 3 clean base | — |
-| 80 mg + 8 mg/h × 72 h | IV PPI bolus and infusion after high-risk ulcer hemostasis | — |
-| 1–3 days (≤ 7 days) | The book restarts secondary-prevention aspirin this soon after hemostasis. Current practice is not to stop it, or to restart it once hemostasis is confirmed. | — |
-| 0 / ≤ 2 | Low risk: Glasgow-Blatchford 0 (range 0–23); complete Rockall ≤ 2 (range 0–11) | — |
-| < 0.33 / > 0.66 | Multidimensional Prognostic Index (0–1) low / high risk | — |
-| Every 3 years | Surveillance endoscopy in autoimmune atrophic gastritis | — |
+| Reflux disease symptoms with age | Heartburn falls from 76% of patients at a mean age of 37 to 24% at 88.<br>Vomiting becomes more common. Anemia rises from 0% to 21% and dysphagia from 0% to 12%. | <span class="study-source-link"><a href="?chapter=85#p1315">p. 1315</a></span> · <span class="exam-chip">2021</span> |
+| Drugs that weaken the sphincter | Calcium channel blockers (amlodipine), nitrates, theophylline, benzodiazepines and tricyclics. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a></span> · <span class="exam-chip">2024</span> |
+| Drugs that injure the esophagus | Aspirin, NSAIDs, potassium, iron, steroids and alendronate. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a></span> |
+| Harm from a proton pump inhibitor | Fractures after 1 year or longer, more with multiple daily doses.<br>C. difficile infection about doubles. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a>, <a href="?chapter=85#p1323">p. 1323</a></span> · <span class="exam-chip">2021</span> |
+| Length of the acid-suppression course | Nonerosive reflux disease: 4 to 8 weeks. Ulcers also get 4 to 8 weeks.<br>Esophagitis, Los Angeles A to D: 8 to 12 weeks. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a></span> |
+| Los Angeles grades of esophagitis | A: breaks 5 mm or shorter. B: longer.<br>C: less than 75% of the circumference. D: at least 75%. | <span class="study-source-link"><a href="?chapter=85#p1318">p. 1318</a></span> |
+| Trial of acid suppression for diagnosis | Sensitivity 78%, specificity 54%. In older adults, do endoscopy first. | <span class="study-source-link"><a href="?chapter=85#p1317">p. 1317</a></span> |
+| Stopping maintenance treatment | In older patients with esophagitis, stopping at 6 months cuts remission at 1 year from 95% to 33%.<br>A hiatus hernia over 3 cm predicts a need for long-term treatment. | <span class="study-source-link"><a href="?chapter=85#p1317">p. 1317</a>, <a href="?chapter=85#p1321">p. 1321</a></span> |
+| Book triple therapy for H. pylori | A proton pump inhibitor, clarithromycin 500 mg and amoxicillin 1 g, each twice daily, for at least 7 days.<br>Clarithromycin only if local resistance is below 15%. | <span class="study-source-link"><a href="?chapter=85#p1328">p. 1328</a>, <a href="?chapter=85#p1329">p. 1329</a></span> |
+| H. pylori and ulcer signs after 60 | The rapid urease test loses sensitivity.<br>Only a third have typical ulcer pain. | <span class="study-source-link"><a href="?chapter=85#p1326">p. 1326</a>, <a href="?chapter=85#p1327">p. 1327</a></span> |
+| Test for H. pylori cure | At least 1 month after treatment ends. | <span class="study-source-link"><a href="?chapter=85#p1327">p. 1327</a></span> |
+| Preventing an NSAID ulcer | A proton pump inhibitor has a number needed to treat of 3.<br>Ulcers fell from 51% to 14% with acute use and from 37% to 2.3% with chronic use. | <span class="study-source-link"><a href="?chapter=85#p1329">p. 1329</a></span> |
+| Upper GI bleeding: blood and endoscopy | Exam: transfuse at hemoglobin 8 g/dL or less.<br>Now: below 7, or below 8 with cardiovascular disease.<br>Endoscopy within 24 to 48 hours. Now within 24 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
+| High-risk bleeding ulcer | Forrest rebleeding risk: 55% if active, 43% with a visible vessel, 5% with a clean base.<br>After hemostasis: 80 mg bolus, then 8 mg/h into a vein for 72 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
+| Aspirin after an ulcer bleed | Secondary prevention: restart within 1 to 3 days, at most 7.<br>Now do not stop it, or restart once hemostasis is confirmed. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a></span> |
+| Low-risk bleed scores | Glasgow-Blatchford 0, on a scale of 0 to 23.<br>Complete Rockall of 2 or less, on a scale of 0 to 11. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a></span> |
+| Bleeding in cirrhosis | Over 50% of upper gastrointestinal bleeding in cirrhosis is nonvariceal.<br>Varices can bleed when the hepatic venous pressure gradient exceeds 12 mmHg. | <span class="study-source-link"><a href="?chapter=85#p1332">p. 1332</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1335</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b9c4a66523aee26652ec01e3,mcq-0cd4f4f46a752c02ded1a842,mcq-dd84ab2a8a962111bd9b32b2,mcq-df7467a91c55e65d07e6d730">Asked 4x · 2024, 2021</a></p>

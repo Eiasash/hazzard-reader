@@ -291,30 +291,25 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| 0.9% NaCl | In hypernatremia with a threatened circulation, this is the first fluid, to restore intravascular volume. Hypotonic fluid follows once the volume status is established. | <span class="exam-chip">2025</span> |
-| 0.45 × kg × (Na/140 − 1) | Hypernatremia free water deficit in liters | 2025 |
-| <3 L | Below this water deficit, oral water is reasonable if the patient can drink safely. Otherwise give intravenous 5% dextrose in water. | <span class="exam-chip">2025</span> |
-| <35°C | Hypothermia core temperature diagnostic cutoff | 2025 |
-| ≤100 mOsm/kg | Urine osmolality of suppressed ADH: water excess or low solute (European guideline 2014) | 2021 |
-| <32°C | Advanced hypothermia; start active core rewarming | — |
-| <30°C | Insulin becomes ineffective below this temperature | — |
-| <28°C | Near-death hypothermia band (apnea, fixed pupils, absent reflexes) | — |
-| >50% | Mortality of severe hypothermia (worse with age and comorbidity) | — |
-| >40°C | Heatstroke core temperature with CNS dysfunction | — |
-| ≥20 / ≥10 mm Hg | Orthostatic systolic/diastolic drop within 3 min (Hazzard chapter 77) | — |
-| <135 mmol/L | Hyponatremia (<115 mmol/L usually symptomatic) | — |
-| +1.5 mmol/L | Add this to the measured sodium for every 100 mg/dL of glucose above 100 mg/dL. | — |
-| ≤8 mEq/L per 24 h | Maximum hyponatremia sodium correction rate. Chronic target: <6–8 mEq/L in 24 h<span class="study-source-link"> [Harrison Ch. 56]</span> | — |
-| <20–40 mmol/L | Hyponatremia urine sodium suggesting hypovolemia | — |
-| 8–10 mmol/L per 24 h | Maximum hypernatremia sodium fall rate | — |
-| <20 mL/h; >600 mOsm/kg | Hypernatremia urine profile in extrarenal water loss | — |
-| >50–100 mL/h; ≤300 mOsm/kg | Hypernatremia urine profile in renal water loss | — |
-| Urine Na ≤20 mmol/L; FENa <1% | Volume depletion clues (may be lost in aging kidneys) | — |
-| >20:1 | BUN:creatinine ratio in dehydration (misleads in sarcopenia) | — |
-| 0.1 mg daily | Fludrocortisone dose for isolated mineralocorticoid deficiency | — |
-| Up to 5%/week; may approach 40% by 6 weeks | Bed-rest muscle mass loss and strength decline | — |
+| What homeostenosis means | The range of challenges a person can absorb narrows.<br>Resting values may look normal until stress shows the low reserve. | <span class="study-source-link"><a href="?chapter=39#p575">p. 575</a>, <a href="?chapter=39#p580">p. 580</a></span> · <span class="exam-chip">2026</span> |
+| Hypothermia after a fall | Core temperature below 35 °C.<br>Weaker shivering is the main danger in old age. Basal temperature does not change. | <span class="study-source-link"><a href="?chapter=39#p581">p. 581</a>, <a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> · <span class="exam-chip">2025</span> |
+| High sodium with low blood pressure | First 0.9% saline, to restore intravascular volume.<br>Hypotonic fluid follows once the volume status is established. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
+| Free water deficit in liters | 0.45 × weight in kg × (sodium/140 − 1).<br>Under 3 L with a safe swallow: oral water. Otherwise 5% dextrose in water by vein. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
+| Low sodium with very dilute urine | Urine osmolality of 100 mOsm/kg or less: antidiuretic hormone (ADH) is suppressed.<br>Think of water excess or low solute intake. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, European hyponatraemia guideline, 2014</span> · <span class="exam-chip">2021</span> |
+| How fast to correct sodium | Low sodium: raise it by no more than 8 mmol/L in 24 hours.<br>High sodium: lower it by no more than about 8 to 10 mmol/L in 24 hours. | <span class="study-source-link"><a href="?chapter=39#p587">p. 587</a>, <a href="?chapter=39#p588">p. 588</a></span> |
+| Stages of hypothermia | 28 to below 32°C: advanced. Rewarm the core actively.<br>Below 28°C: apnea, fixed pupils and absent reflexes can mimic death. | <span class="study-source-link"><a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> |
+| Severe hypothermia | Mortality is above 50%, worse with age and comorbidity.<br>Below 30°C insulin does not work. | <span class="study-source-link"><a href="?chapter=39#p583">p. 583</a>, <a href="?chapter=39#p584">p. 584</a></span> |
+| Heatstroke | Core temperature above 40°C with failure of the central nervous system. | <span class="study-source-link"><a href="?chapter=39#p584">p. 584</a></span> |
+| Orthostatic hypotension | A fall of at least 20 mmHg systolic or 10 diastolic within 3 minutes of standing. | <span class="study-source-link"><a href="?chapter=77#p1193">Ch. 77, p. 1193</a></span> |
+| Low sodium: the cutoffs | Below 135 mmol/L is hyponatremia.<br>Below 115 it is virtually always symptomatic. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p587">p. 587</a></span> |
+| Sodium when glucose is high | Add 1.5 mmol/L to the sodium for every 100 mg/dL of glucose above 100. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a></span> |
+| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia. Aging kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p589">p. 589</a></span> |
+| Urine when sodium is high | Above 600 mOsm/kg, and little of it: water lost outside the kidney, or poor access to water.<br>Over 50 to 100 mL an hour, or 300 mOsm/kg or less: the kidney is losing water. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> |
+| Urea to creatinine ratio | Above 20:1 suggests dehydration, but it misleads with low muscle mass. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
+| Aldosterone deficiency alone | Isolated mineralocorticoid deficiency: fludrocortisone 0.1 mg daily. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
+| Muscle loss in bed | Muscle mass falls by up to 5% a week.<br>Strength may fall nearly 40% by 6 weeks. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard pp. 575–590</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c7f1796411e5742b15b4aea,mcq-8d25a66a3df7ec66e248a685,mcq-28f16301f638acf0121222dd,mcq-e3d703443b76b9de6cb9b9b3,mcq-a607490c61c3576b8a25b473">Asked 5x · 2026, 2025, 2021</a></p>

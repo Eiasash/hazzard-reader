@@ -398,29 +398,25 @@ Individualized HbA1c targets reflect health status and life expectancy. The curr
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| >8 weeks | Beers says to avoid scheduled proton pump inhibitors (PPIs) longer than this, unless there is a high-risk indication. | <span class="exam-chip">2022</span> |
-| >200 mg/day | Drug-induced lupus risk is highest with hydralazine above this dose. | <span class="exam-chip">2022</span> |
-| 1 year or more | PPI use for this long raises the risk of fracture. PPIs also double the risk of *Clostridioides difficile* infection. | <span class="exam-chip">2022</span> |
-| Weekly for 6 months | Clozapine needs weekly blood counts in the first 6 months of treatment. It causes agranulocytosis in about 1% to 2% of patients. | <span class="exam-chip">2021</span> |
-| <500 / 500–999 /µL | Severe / moderate neutropenia by absolute neutrophil count (ANC) (mild 1,000–1,499/µL) | 2021 |
-| Advanced dementia feeding | Avoid percutaneous feeding tubes; offer careful oral assisted hand feeding [<a href="?chapter=71#p1094">p. 1094</a>]. | 2020 |
-| >0.125 mg/day | In atrial fibrillation or heart failure, Beers says to avoid digoxin doses above this. | — |
-| ≥3 CNS-active drugs | Beers says to avoid this many central nervous system (CNS) active drugs together, because falls and fractures become more likely. | — |
-| ≤6 mg/day | Maximum doxepin dose allowed for insomnia (Beers) | — |
-| >70% TTR | With a TTR above this and no adverse effects, it may be reasonable to continue long-term warfarin. | — |
-| eGFR <60 mL/min | Avoid baclofen below this estimated glomerular filtration rate (eGFR), because of the risk of encephalopathy. | — |
-| CrCl <30 mL/min | Creatinine clearance (CrCl) cutoff to avoid nonsteroidal anti-inflammatory drugs (NSAIDs), nitrofurantoin, dabigatran, potassium-sparing diuretics | — |
-| <120 mm Hg SBP | Intensive systolic blood pressure (SBP) target that lowered all-cause death in high-cardiovascular-risk adults aged ≥75 years | — |
-| <140 mm Hg SBP | Lower blood pressure cautiously if age >80, frail, or orthostatic | — |
-| 7.0%–7.5% HbA1c | Hemoglobin A1c (HbA1c) target for healthy older adults | — |
-| 7.5%–8% / 8%–9% glycemic targets | Moderate comorbidity with life expectancy <10 years (7.5%–8%) and multiple comorbidities with shorter life expectancy (8%–9%) [<a href="?chapter=22#p315">p. 315</a>]. ADA complex/intermediate health: <8.0% A1C; avoid relying on A1C in very complex health or long-term care. | — |
-| 12 weeks | Cholinesterase inhibitor trial period before reassessing response | — |
-| 90 days | A typical antipsychotic or clozapine within this time makes starting anti-Parkinson therapy more than five times as likely. | — |
-| <10 years | Life expectancy below which cancer screening is discouraged | — |
-| ≥9 medications/day | Daily drug burden in nearly half of long-term care residents | — |
-| Weight loss | Stop appetite-suppressing drugs first; avoid megestrol and prefer hand feeding in advanced dementia | 2020 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Prescribing cascade | A side effect is misread as a new disease and gets its own drug.<br>Consider another drug, a lower dose or stopping the culprit. | <span class="study-source-link"><a href="?chapter=22#p304">p. 304</a>, <a href="?chapter=22#p306">p. 306</a></span> · <span class="exam-chip">2023, 2022</span> |
+| Proton pump inhibitor limits and harms | Beers: no scheduled use over 8 weeks without a high-risk indication.<br>Use for 1 year or more raises fracture risk.<br>Clostridioides difficile infection doubles. | <span class="study-source-link">AGS Beers 2023, <a href="?chapter=85#p1322">Ch. 85, p. 1322</a></span> · <span class="exam-chip">2022</span> |
+| Benzodiazepines in old age | Beers: avoid them.<br>They are lipid-soluble: with more body fat they spread more widely. | <span class="study-source-link"><a href="?chapter=22#p302">p. 302</a>, AGS Beers 2023</span> · <span class="exam-chip">2026, 2021</span> |
+| Digoxin in old age | Avoid doses above 0.125 mg/day, and as first line in atrial fibrillation or heart failure.<br>Without heart failure, it may be possible to stop it. | <span class="study-source-link"><a href="?chapter=22#p313">p. 313</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
+| Anticoagulants in the Beers list | Avoid starting warfarin for nonvalvular atrial fibrillation or venous thromboembolism.<br>Stable warfarin may continue if time in range is over 70%. | <span class="study-source-link">AGS Beers 2023</span> · <span class="exam-chip">2025</span> |
+| Hydralazine-induced lupus | Joint pain and a pericardial rub are the clue.<br>The risk is highest above 200 mg/day. | <span class="study-source-link"><a href="?chapter=101#p1625">Ch. 101, p. 1625</a></span> · <span class="exam-chip">2022</span> |
+| Clozapine blood counts | Weekly counts in the first 6 months. Agranulocytosis in about 1% to 2%.<br>Neutrophils below 500/µL: severe neutropenia. | <span class="study-source-link"><a href="?chapter=60#p928">Ch. 60, p. 928</a>, Harrison 22e, p. 456</span> · <span class="exam-chip">2021</span> |
+| Antipsychotics: when the Beers list allows | Schizophrenia, bipolar disorder, Parkinson disease psychosis, or added to treat major depression.<br>Or short-term against vomiting. | <span class="study-source-link">AGS Beers 2023</span> · <span class="exam-chip">2020</span> |
+| Drug handling with age | Absorption stays largely unchanged.<br>Body fat rises. Liver metabolism and kidney clearance fall. | <span class="study-source-link"><a href="?chapter=22#p302">p. 302</a>, <a href="?chapter=22#p303">p. 303</a></span> · <span class="exam-chip">2021, 2020</span> |
+| Feeding tube in advanced dementia | Offer careful hand feeding instead.<br>Tubes increase agitation, restraints and pressure ulcers. | <span class="study-source-link"><a href="?chapter=71#p1094">Ch. 71, p. 1094</a></span> · <span class="exam-chip">2020</span> |
+| Weight loss and drugs | Stop drugs that suppress appetite first.<br>Avoid megestrol. In advanced dementia, prefer hand feeding. | <span class="study-source-link"><a href="?chapter=22#p315">p. 315</a>, <a href="?chapter=71#p1094">Ch. 71, p. 1094</a>, AGS Choosing Wisely 2014</span> · <span class="exam-chip">2020</span> |
+| Blood pressure targets | In one large trial (SPRINT), below 120 mmHg lowered death at 75 or older.<br>Go cautiously below 140 over age 80, if frail or with orthostasis. | <span class="study-source-link"><a href="?chapter=22#p307">p. 307</a></span> |
+| HbA1c targets | Healthy: 7% to 7.5%.<br>Moderate comorbidity, under 10 years to live: 7.5% to 8%.<br>Many illnesses, shorter life: 8% to 9%. | <span class="study-source-link"><a href="?chapter=22#p315">p. 315</a></span> |
+| Drugs to avoid with weak kidneys | Creatinine clearance below 30: NSAIDs, nitrofurantoin, dabigatran, potassium-sparing diuretics.<br>Baclofen: avoid below eGFR 60. | <span class="study-source-link">AGS Beers 2023</span> |
+| Drugs that act on the brain | Avoid 3 or more together: falls and fractures become more likely. | <span class="study-source-link">AGS Beers 2023</span> |
+| Trial of a cholinesterase inhibitor | Reassess, for example after 12 weeks. Benefit beyond a year is unproven. | <span class="study-source-link">AGS Choosing Wisely 2014</span> |
+| Cancer screening cutoff | Avoid breast, colorectal and prostate screening when life expectancy is under 10 years. | <span class="study-source-link">AGS Choosing Wisely 2014</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–315</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>, <a href="?chapter=61#p946">Ch. 61 p. 946</a>, <a href="?chapter=71#p1094">Ch. 71 p. 1094</a>, <a href="?chapter=85#p1323">Ch. 85 p. 1323</a>, <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; AGS Beers Criteria, 2023; AGS Choosing Wisely, revised 2015; Clozaril (clozapine) FDA prescribing information, 2025 (ANC neutropenia cutoffs); ADA Standards of Care in Diabetes, 2027 (Section 13)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6394b74a1a69f2de3bcda7b2,mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-6e143cb30a2a136307230c2d,mcq-95f642a729895dc17239d748,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-9ede49a4be37835024268ced,mcq-d9dad11b70ff02c71e9f53e4,mcq-89fe56c9f8817bf5df610ee7,mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1,mcq-96e73d093ad671f5ad7ae40e,mcq-6dd18e86c2b0884c947a0130">Asked 16x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>

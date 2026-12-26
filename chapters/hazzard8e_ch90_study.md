@@ -414,24 +414,21 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 10–15 years | Life expectancy below which prostate-specific antigen (PSA) screening may not benefit | — |
-| PSA 4 ng/mL | The usual cutoff is 4 ng/mL, but 15% of men with a normal PSA have cancer, and 2% have high-grade cancer. | — |
-| 3 + 4 and 4 + 3 | Both are Gleason 7, but 3 + 4 is grade group 2 and 4 + 3 is grade group 3. The first pattern carries the prognosis. | — |
-| PSA under 10 ng/mL and fewer than 3 cores | Very low risk also needs T1c, grade group 1 and no more than 50% cancer in each core. | — |
-| Below 0.15 ng/mL per cc | PSA density cutoff for very low risk. | — |
-| PSA above 20 ng/mL | It means high risk, and so does T3a or grade group 4 or 5. | — |
-| PSA every 3 months, rectal exam every 6 months | Hazzard's active surveillance schedule. Current practice: PSA at least every 6 months, DRE at least yearly. | — |
-| PSA 0.2 ng/mL or more | Biochemical recurrence after prostatectomy, if rising on 2 or more tests. | — |
-| 2 ng/mL or more above the nadir | Biochemical recurrence after external beam radiation therapy (EBRT). | — |
-| 4 to 6 months, or 2 to 3 years | Androgen deprivation therapy (ADT) with EBRT lasts 4 to 6 months in intermediate risk and 2 to 3 years in high risk. Current practice gives 4 to 6 months in unfavorable intermediate risk only. For high risk it gives 18 to 36 months. | — |
-| 3 months or less | A PSA doubling time this short after recurrence predicts prostate cancer death. | — |
-| Testosterone below 50 ng/dL (1.7 nmol/L) | This castrate level defines castration-resistant prostate cancer. | — |
-| 500 mg and 400 IU | Hazzard's daily calcium and vitamin D on ADT. Current practice: calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU daily. | — |
-| 2%–3% per year | Hip and spine bone density loss early on ADT | — |
-| Below 30 mL/min | Below this creatinine clearance, denosumab risks severe hypocalcemia (drug label). The label of zoledronic acid advises against it in severe renal impairment. Hazzard says any renal insufficiency rules out zoledronic acid. Hazzard also calls denosumab safe. | — |
-| 1 to 10 fractions | Most palliative radiation for bone pain is given in this range, and 80% to 90% of patients get durable relief. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| PSA screening | With under 10 to 15 years to live, testing prostate-specific antigen (PSA) may give no benefit.<br>The usual cutoff is 4 ng/mL. 15% of men with a normal PSA have cancer, and 2% have high-grade cancer. | <span class="study-source-link"><a href="?chapter=90#p1411">p. 1411</a>, <a href="?chapter=90#p1412">p. 1412</a></span> |
+| First treatment for painful metastases | Androgen deprivation therapy (ADT), usually with a luteinizing hormone-releasing hormone (LHRH) agonist.<br>Start an antiandrogen 7 to 10 days before it, against the flare. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a>, <a href="?chapter=90#p1417">p. 1417</a></span> · <span class="exam-chip">2023</span> |
+| Bone drugs for metastases | Zoledronic acid is the only proven bisphosphonate. It is not recommended in severe renal impairment.<br>Denosumab is noninferior to it. Below a creatinine clearance of 30 mL/min it risks severe hypocalcemia. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a>, Xgeva label, 2026</span> · <span class="exam-chip">2024</span> |
+| Castration-resistant cancer | PSA rises or imaging progresses although testosterone is castrate.<br>Castrate means below 50 ng/dL (1.7 nmol/L). | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
+| Gleason 7: two grades | 3 + 4 is grade group 2. 4 + 3 is grade group 3 and does worse.<br>The first pattern carries the prognosis. | <span class="study-source-link"><a href="?chapter=90#p1412">p. 1412</a></span> |
+| High risk | PSA above 20 ng/mL, or T3a, or grade group 4 or 5. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
+| Very low risk | T1c, grade group 1, PSA under 10, fewer than 3 cores, at most 50% in each.<br>PSA density below 0.15 ng/mL per cc. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
+| Active surveillance schedule | PSA every 3 months, rectal exam every 6 months.<br>Now: PSA at least every 6 months, rectal exam at least yearly. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, EAU, 2026</span> |
+| Biochemical recurrence | After prostatectomy: PSA 0.2 ng/mL or more, rising on 2 or more tests.<br>After external radiation: 2 ng/mL or more above the nadir. | <span class="study-source-link"><a href="?chapter=90#p1415">p. 1415</a>, <a href="?chapter=90#p1416">p. 1416</a></span> |
+| Fast PSA doubling after recurrence | A doubling time of 3 months or less predicts death from prostate cancer. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a></span> |
+| Hormone therapy with radiation | Intermediate risk: 4 to 6 months. High risk: 2 to 3 years.<br>Now: 4 to 6 months in unfavorable intermediate risk only.<br>Now in high risk: 18 to 36 months. | <span class="study-source-link"><a href="?chapter=90#p1415">p. 1415</a>, AUA/ASTRO, 2022</span> |
+| Bone loss on hormone therapy | Hip and spine lose 2% to 3% a year early on.<br>Book: calcium 500 mg and vitamin D 400 IU a day.<br>Now: calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU. | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
+| Radiation for bone pain | 1 to 10 fractions give durable relief in 80% to 90%. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a> · EAU prostate cancer guideline 2026 (active surveillance follow-up)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e1679665a965ea90eade835b,mcq-ac3eccdcd0b272b7e74ac6e3,mcq-44ec5232c3b70be5ec3546a8,mcq-b6010174acb8db2434926ba0">Asked 4x · 2024, 2023, 2021, 2020</a></p>

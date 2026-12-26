@@ -169,7 +169,7 @@ Resection is the only potentially curative therapy for pancreatic cancer. In 138
 
 After resection, gemcitabine plus capecitabine beat gemcitabine alone in ESPAC-4 (median survival 28.0 vs 25.5 months). Modified FOLFIRINOX (folinic acid, 5-fluorouracil, irinotecan, and oxaliplatin) improved survival over gemcitabine (**54.4 vs 35.0 months**) in another trial. Do not rank medians across different trials head to head.
 
-In metastatic disease, FOLFIRINOX carries risks of febrile neutropenia, diarrhea, and sensory neuropathy; NALIRIFOX, the same combination with liposomal irinotecan, is another first-line option<span class="study-source-link"> (Harrison 22e, p. 674, 2025)</span>. Nab-paclitaxel plus **gemcitabine** beats gemcitabine alone for response and survival, causing peripheral neuropathy and cytopenias.
+In metastatic disease, FOLFIRINOX carries risks of febrile neutropenia, diarrhea, and sensory neuropathy; NALIRIFOX, the same combination with liposomal irinotecan, is another first-line option<span class="study-source-link"> (Harrison 22e, p. 674, 2025)</span>. Nab-paclitaxel plus **gemcitabine** beats gemcitabine alone for response and survival, causing peripheral neuropathy and cytopenias. Gemcitabine can raise liver enzymes and rarely causes hemolytic uremic syndrome.
 
 POLO tested maintenance olaparib (**300 mg twice daily**) in germline *BRCA*-mutated disease controlled at least 16 weeks on platinum. Olaparib improved progression-free survival (7.4 vs 3.8 months) without significant interim overall survival gain (18.9 vs 18.1 months). Final overall survival was also neutral at 19.0 versus 19.2 months (hazard ratio 0.83, P = 0.35).
 
@@ -294,25 +294,20 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| +70% | Colorectal cancer (CRC) risk increase in irradiated bowel after prostate radiation | 2026 |
-| ≥80 years | Nearly one-third of all CRC cases diagnosed at this age | 2025 |
-| 68 / 72 years | Median age at CRC diagnosis in men (68) and women (72) | 2025 |
-| 70 years | Median age at pancreatic cancer presentation | 2023 |
-| 6% / 45% | Pancreatic resection mortality (6%) and major complications (45%) in one selected >70 series | 2023 |
-| 0.4–0.5%/year | Annual progression rate from Barrett esophagus to esophageal adenocarcinoma | 2021 |
-| 5–10 years | The time an adenoma takes to become a cancer. Screening may reasonably stop if life expectancy is shorter. The USPSTF suggests individualizing at ages 76 to 85 and stopping at 86 or older. | — |
-| From 50 years | Exam: start of average-risk colorectal cancer screening; now: in Israel, annual fecal occult blood testing from 50 to 75, with colonoscopy if positive | — |
-| ≥12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
-| 3 vs 6 months | Stage III colon adjuvant chemotherapy duration; weigh oxaliplatin neuropathy | — |
-| ≥65 years | Women receiving anal chemoradiation can face threefold pelvic fracture risk | — |
-| ~10% | About this share of pancreatic cancer patients carry a germline variant. Offer genetic testing. | — |
-| ≤3 cm | Small hepatocellular carcinoma (≤3 nodules; SURF enrolled under 80): surgery and ablation gave similar 5-year overall survival (74.6% vs 70.4%) | — |
-| 7.1% vs 2.3% | Bevacizumab arterial thrombosis rate ≥65 years (17.9% if prior thrombosis) | — |
-| 16.5 vs 8.2 mo | Pembrolizumab vs chemotherapy progression-free survival in microsatellite instability-high (MSI-H) CRC (grade ≥3 events 22% vs 66%) | — |
-| 300 mg twice daily | The olaparib maintenance dose in germline BRCA-mutated metastatic pancreatic cancer, after at least 16 weeks of platinum. | — |
-| Chronic reflux esophagitis | Drives esophageal adenocarcinoma via Barrett esophagus, unlike squamous carcinoma | 2021 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Colorectal cancer after prostate radiation | Curative radiation for localized prostate cancer raises the risk in the irradiated bowel by 70%. | <span class="study-source-link"><a href="?chapter=92#p1437">p. 1437</a></span> · <span class="exam-chip">2026</span> |
+| Barrett esophagus and adenocarcinoma | Chronic reflux leads to adenocarcinoma through Barrett esophagus. Squamous cancer comes from alcohol and tobacco.<br>About 0.4% to 0.5% a year progress. | <span class="study-source-link">Harrison 22e, p. 642</span> · <span class="exam-chip">2021</span> |
+| When colorectal screening may stop | An adenoma takes 5 to 10 years to become cancer. A shorter life expectancy may justify stopping.<br>USPSTF: individualize from 76 to 85, stop from 86. | <span class="study-source-link"><a href="?chapter=92#p1440">p. 1440</a>, Harrison 22e, p. 658</span> |
+| Colorectal screening in Israel | Fecal occult blood test once a year from 50 to 75. Colonoscopy if positive. | <span class="study-source-link">MoH, 2026</span> |
+| Pancreatic cancer surgery in old age | One selected series over 70: 6% mortality, 45% major complications.<br>Median age at presentation is 70. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> · <span class="exam-chip">2023</span> |
+| Gene testing in pancreatic cancer | Almost 10% carry an inherited variant. Test regardless of age. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> |
+| Lymph nodes in colon resection | Examine at least 12, to avoid understaging. | <span class="study-source-link"><a href="?chapter=92#p1440">p. 1440</a></span> |
+| Adjuvant chemotherapy for colon cancer | Stage III: for most, 3 months of capecitabine with oxaliplatin is enough.<br>Oxaliplatin causes neuropathy. | <span class="study-source-link">André et al., 2020</span> |
+| Bevacizumab and arterial clots | At 65 or older: 7.1% versus 2.3%.<br>With a prior thrombosis: 17.9%. | <span class="study-source-link"><a href="?chapter=92#p1444">p. 1444</a></span> |
+| Olaparib in pancreatic cancer | For germline BRCA mutation: 300 mg twice daily, after at least 16 weeks of platinum. | <span class="study-source-link"><a href="?chapter=92#p1446">p. 1446</a></span> |
+| Anal chemoradiation | Women aged 65 or older can face a threefold risk of pelvic fracture. | <span class="study-source-link"><a href="?chapter=92#p1450">p. 1450</a></span> |
+| Age at colorectal cancer diagnosis | Median 68 in men and 72 in women.<br>Nearly one-third are 80 or older. | <span class="study-source-link"><a href="?chapter=92#p1435">p. 1435</a></span> · <span class="exam-chip">2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a>; Harrison 22e p. 642 (Barrett progression); André et al. NEJM 2020; Kawaguchi et al. JCO 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e43d0fa9a584161a9b6e8a68,mcq-f9ddad4ce7003ed68fcf7bd8,mcq-20e54ddaf7f4529fefdbae47,mcq-f9a24fcda06002dc5dd9baca,mcq-7edac86c45eaf0d742915980">Asked 5x · 2026, 2025, 2024, 2023, 2021</a></p>
