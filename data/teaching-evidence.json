@@ -131083,24 +131083,6 @@
       "firstSix": "The red cells in thalassemia are",
       "sha256": "85fd1403a47d8e872084963e2aa232e1a139ec408da62cbd99b8ce1ec54fcebf"
     },
-    "study/H66s/sentence/60697e0bee76f4e7cbf7@60697e0bee76f4e7cbf7f3da87d650ef5595d6092b8b3258b1843b0bed26fe1a": {
-      "source": "Harrison 22e",
-      "locator": "p. 447",
-      "firstSix": "E THE RETICULOCYTE COUNT Red cells",
-      "sha256": "66a96229f75f8282dfb0813d4bc70ce6f3bd9522f2cbf42a921b8aa77f830ad5"
-    },
-    "study/H66s/sentence/cb21c40dfa0eaec0cfb4@cb21c40dfa0eaec0cfb411161c6274681921bb912e07b5febd47f34237d063ad": {
-      "source": "Harrison 22e",
-      "locator": "p. 447",
-      "firstSix": "The oldest method of determining reticulocyte",
-      "sha256": "d32766d89661c8b14b48bbf6424360af41a4e14a6fcf3ba48a913f7349fca7a7"
-    },
-    "study/H66s/sentence/925f0eed23f204727b5c@925f0eed23f204727b5c1b3532df710a994de2c249ce9bfd17deb33a66332fbe": {
-      "source": "Harrison 22e",
-      "locator": "p. 445",
-      "firstSix": "The blood smear may also reveal",
-      "sha256": "0e0cf70325fe012f245347ee4a15cdf5859bc5ce65719ea5faaf40be3f44fbbb"
-    },
     "study/H66s/row/cc689f6dbd434db49d71@303632581e5a2c315988add9601b3c4e1911bb2290cd8b5b5f16b355d42d1c72": {
       "source": "Hazzard 8e",
       "locator": "p. 1484",
@@ -131130,54 +131112,6 @@
       "locator": "p. 449",
       "firstSix": "TABLE 66-4 Classification of Anemia By",
       "sha256": "11512cf3944cf703a78328feabeb300d4eb094a4d8a318146fbf536fd1674fff"
-    },
-    "study/H66s/sentence/f7f13f8ae8fbe0546062@f7f13f8ae8fbe0546062aa69ee91c4a173445a91482415137b4d5d990f456b6b": {
-      "source": "Harrison 22e",
-      "locator": "p. 450",
-      "firstSix": "Clear indications for blood transfusion are",
-      "sha256": "baebd3701f88eee7c94e36606f9799f936227dc785c84ee6c2972071d21f9eeb"
-    },
-    "study/H66s/sentence/074155e48a86e8eed2d5@074155e48a86e8eed2d580644f0e1b0787bb95646fe98320e6b376f040035dfb": {
-      "source": "Harrison 22e",
-      "locator": "p. 450",
-      "firstSix": "For some patients such as those",
-      "sha256": "5dd7a2d1a43be9bef199d5d2ecbc7d23457ee2875beb399d2fd19918eaec7bce"
-    },
-    "study/H66s/sentence/5ebea5d7e8f004c694ec@5ebea5d7e8f004c694ece39607f64459b0a8f79a5f22305629829ede86353201": {
-      "source": "Harrison 22e",
-      "locator": "p. 450",
-      "firstSix": "In every circumstance it is important",
-      "sha256": "01e8a1878fa282e863296e4b2501b1b52066efb54f30562b267ed39ab7177a77"
-    },
-    "study/H66s/sentence/af8323ed7dcf2c89b975@af8323ed7dcf2c89b9758ef8dd2a443b2f09ff846db13cd0fda98b1589617819": {
-      "source": "Harrison 22e",
-      "locator": "p. 450",
-      "firstSix": "For example a patient with severe",
-      "sha256": "dace8b58bc9b1db8faf5c4e72d3a2afe60b595f59eb1e50a4edfd4764b658870"
-    },
-    "study/H66s/sentence/ff78b4934eefc140f095@ff78b4934eefc140f095b11167cd797d63ecf2d870387bb589103540dfb26339": {
-      "source": "Harrison 22e",
-      "locator": "p. 452",
-      "firstSix": "If EPO levels are low check",
-      "sha256": "fcd1a0035d872b777dbee2a83492671281583bec52482193304c5c713ccac2c8"
-    },
-    "study/H66s/sentence/401559ecdd2e3c536834@401559ecdd2e3c536834546b870d9f3aeac3174a84ab30664d59075abfc15b06": {
-      "source": "Harrison 22e",
-      "locator": "p. 452",
-      "firstSix": "A mutation in JAK2 Val617Phe a",
-      "sha256": "277ef38cad52e07880d4343d82e6566ed09559354ac3de3a9d0ab2b26f9cb697"
-    },
-    "study/H66s/sentence/dbda7175878921dcdc1b@dbda7175878921dcdc1b42a63625b6c5f07807fd7fbbf563ca9e2df430bdd27c": {
-      "source": "Harrison 22e",
-      "locator": "p. 452",
-      "firstSix": "Many of those without this particular",
-      "sha256": "1ddbec39bc9c16ea8d798c35a9c4264426cb37232475f94700a04afbe8555a5f"
-    },
-    "study/H66s/sentence/a24c15001bda8a29c5ce@7db766d33697a121384472a9fc2ba134a0e2a2739f27ea50f20bd18c34cd07f1": {
-      "source": "Harrison 22e",
-      "locator": "p. 452",
-      "firstSix": "452 Elevated red cell count hemoglobin",
-      "sha256": "5b95939ee6a310f29c0f2770a5c727ca6f9fd1baddd5dab084f9ab3075b26980"
     },
     "study/H66s/row/14432e0dfd40df098ddb@7c514a79a8886bc3bea3fd0e0064f851dcea89c3a5cd78b297a73ec384cf1201": {
       "source": "Harrison 22e",
@@ -158504,18 +158438,6 @@
       "locator": "p. 450",
       "firstSix": "Iron defi ciency is characterized by",
       "sha256": "b744dd7243a68cdb591a5d8402024de87d4439b261a683cc5583e75697d2b91b"
-    },
-    "study/H66s/sentence/f1f354af167f7c1c028d@f1f354af167f7c1c028d37b97fe6eb7ffd6e2fe25c35b3838f605dd31f034311": {
-      "source": "Harrison 22e",
-      "locator": "p. 452",
-      "firstSix": "452 Elevated red cell count hemoglobin",
-      "sha256": "5b95939ee6a310f29c0f2770a5c727ca6f9fd1baddd5dab084f9ab3075b26980"
-    },
-    "study/H66s/sentence/029f9c7246d1eb3aa24b@029f9c7246d1eb3aa24b765057ea7e9e431383338a5e37d3ee94d3cf9ffa63c0": {
-      "source": "Harrison 22e",
-      "locator": "p. 452",
-      "firstSix": "452 Elevated red cell count hemoglobin",
-      "sha256": "5b95939ee6a310f29c0f2770a5c727ca6f9fd1baddd5dab084f9ab3075b26980"
     },
     "study/H67s/sentence/bad23521f9ecc5b87d75@bad23521f9ecc5b87d75c66728d1c75773eb6e0251b187f65cbfbabc3a6cda58": {
       "source": "Harrison 22e",
@@ -430277,6 +430199,1496 @@
       "locator": "p. 373",
       "firstSix": "Low plasma renin activity and values",
       "sha256": "29d56c8b3337b6faa912ede59b52a4c50947041f528876fbdfd7b89e6ebae41b"
+    },
+    "study/H66s/sentence/ec8f494da63389188966@ec8f494da63389188966b76b28cf102801508c38965914151d316b57b2aa081f": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "Measuring the number of new red",
+      "sha256": "6e9dc557ebd635490a542ea6aa1bee214e6908cd94cfa0793ed0aff1c4e00d17"
+    },
+    "study/H66s/sentence/f28e98d46ee821e609aa@f28e98d46ee821e609aae0c6f2fc575fc3b74814b9fd87bf79c3d208fb475039": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "EVALUATION OF ANEMIA The results of",
+      "sha256": "cf755cfa4363ba13d77a305123938044a1e1b7033c3a170c086b0c1a8391a94f"
+    },
+    "study/H66s/sentence/0983d2330718c9f6dd53@0983d2330718c9f6dd533c340c7611bc576c030884a0e6159173056995079f79": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "If the reticulocyte count is high",
+      "sha256": "0fc4ff0717fb0ab02a58f663fa21c4e9c8d239367b1b291071e0184d16f25549"
+    },
+    "study/H66s/sentence/044a8a5ad271c59caf16@044a8a5ad271c59caf164f014268794255ddf3c05d7674862b722eae9aad7e0c": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "If the reticulocyte count is not",
+      "sha256": "a436efe9c251d1ef9289481714c57eed5269ebc3bd5b7196b4d67a9bde9bc4ae",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "A review of the blood smear",
+          "sha256": "5d28a5f27490af4985f2240b1466cca8d1fc6d5fe4126884798828e8bcc2d442"
+        }
+      ]
+    },
+    "study/H66s/sentence/8f8d3502dbdaffd47fca@8f8d3502dbdaffd47fcae8bbd739a82b97742e144e4ef2dc832bb6243e43e4a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Anemia is common in people over",
+      "sha256": "9de49ca48f18338d9bd4470f597ac9f3bbb2c5c9bd01ee772b6a7a0edc12f7d8"
+    },
+    "study/H66s/sentence/dd334f4d4cc292a75b76@dd334f4d4cc292a75b760920f9686bdcd1db0134b7b5f025ba1f3fa95c6304e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Anemia is associated with increased risk",
+      "sha256": "cac52cda740f5462f3e1cb75d732c86dd9087da9e69808f1a76ce17d35368b64"
+    },
+    "study/H66s/sentence/97e93e2991d4f3f70cf5@97e93e2991d4f3f70cf57fbcfd4f68f8fdca3319b4788efe4b8ca2cf9905b95b": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Often the cause of the anemia",
+      "sha256": "402b765594bec43415f25806c623e8491057cc5eb7a48349c9d2f299a4122b4a"
+    },
+    "study/H66s/sentence/e0e983e072763a92392a@e0e983e072763a92392a627ca3f8e966abc0e3cc786a7c0cf6f2af0e09a80c64": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "It is more common to measure",
+      "sha256": "c37ad0f87fba6f08f959985f5188e8a39b6d93e61e03a45d626f3e8053635744"
+    },
+    "study/H66s/sentence/ac528828bb5280c646b3@ac528828bb5280c646b3fb4053a9774e57b6a0032e6987bc5a752d1b16f2282d": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If EPO levels are low or",
+      "sha256": "5c01b41a23783a13e80a46c3b89fc1fe54bed6b7ee07678fe50a96625f5eb08f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 452",
+          "firstSix": "In practice many physicians order EPO",
+          "sha256": "5f79c8fa1b0f00146a9ef3cff06d17701a63298b7528aaf806cc40702ce57d9b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 452",
+          "firstSix": "If serum EPO levels are elevated",
+          "sha256": "5e7612ef8e8501fa594ba41b23387820c70772aa67d087b41b99c0a2912db203"
+        }
+      ]
+    },
+    "study/H66s/sentence/0ac7e5cf911a72cd5b34@0ac7e5cf911a72cd5b34dcf456fceee2ef69068beeece31c98e7f17f23a9bb2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "The process is regulated through a",
+      "sha256": "84b8b7c9629d60a4a25c00c2cdd7ed780b49ad1dc511da77147b522f9d44436f"
+    },
+    "study/H66s/sentence/cdfb4946bc0a6c66f2bd@cdfb4946bc0a6c66f2bd455fb69cbc43451cd813113b3326c0f3329db1f82032": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "The process is regulated through a",
+      "sha256": "84b8b7c9629d60a4a25c00c2cdd7ed780b49ad1dc511da77147b522f9d44436f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 443",
+          "firstSix": "However experiments in mice suggest that",
+          "sha256": "b1dbe0ac4a07a6fea02f57f703d7fb5636e159c029fb5f7fc86179097a0c7e5c"
+        }
+      ]
+    },
+    "study/H66s/sentence/81709e0b7edf1c710956@81709e0b7edf1c710956db11084d5e2f56027403b46ab47468ae4a2a4c2b3869": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "However experiments in mice suggest that",
+      "sha256": "b1dbe0ac4a07a6fea02f57f703d7fb5636e159c029fb5f7fc86179097a0c7e5c"
+    },
+    "study/H66s/sentence/b13b10678ff82bf7a5f7@b13b10678ff82bf7a5f7f0a15b3ae10f89377a6e29b32f4e19588cc3c12e48b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "In the bone marrow the first",
+      "sha256": "66cbdf4311ab1233d726ffe85d50735fc32c789380f71a76f472d0234bb8a8b8"
+    },
+    "study/H66s/sentence/8f7424b6f275c2dabc36@8f7424b6f275c2dabc36cf1e062f3dd4609ae01edc89a27b5fcbdc73d5ffb1a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "This cell can undergo four to",
+      "sha256": "c02419b976e0469847fc10fac930774dd2e5e9300b410fe1b8a3f47c44fa4a84"
+    },
+    "study/H66s/sentence/90364e2892a60612ffea@21a86fb1f816d2cc94f402445df51b4d5a77d1146986e8a54bbf7b3260566385": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "The mature red cell is 8",
+      "sha256": "49c93530002ae790ec1ad74418f7e8a1138e177730d895809a714f99477d34ce"
+    },
+    "study/H66s/sentence/39dd952f4149af295859@39dd952f4149af295859321bb17468da8d007419da88407d098080c6b6cdbf6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "The biconcave disk provides the greatest",
+      "sha256": "ec44ab9958243830b1e9e382e8af971e6cc38e91d1bec28dc9acabfa57b017d6"
+    },
+    "study/H66s/sentence/3d97665e56e925eb0141@3d97665e56e925eb0141267274390fcb342358fe27a19c5f3ce0c9154fa90c83": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "Normal red cell production results in",
+      "sha256": "3d3481c42e5bd7fa268d5d445ebf7d084e692a9307997319b80819999a2c9073"
+    },
+    "study/H66s/sentence/f2d549a95dfae7d7ba66@f2d549a95dfae7d7ba66986b9298472f930a463950ad865e0a3b67497e8d7cc2": {
+      "source": "Harrison 22e",
+      "locator": "p. 443",
+      "firstSix": "Normal red cell production results in",
+      "sha256": "3d3481c42e5bd7fa268d5d445ebf7d084e692a9307997319b80819999a2c9073"
+    },
+    "study/H66s/sentence/00bba446ee5a11c18e1c@00bba446ee5a11c18e1c63cbc2cf365c1bfc66041dd7bb078b938ce570e4a345": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "The fundamental stimulus for EPO production",
+      "sha256": "087fffaa77c86ac409e0d85ee1de6598c9ce5af7e1c6dd752ad5481b97d02aa4"
+    },
+    "study/H66s/sentence/79b770fec15523ec798a@79b770fec15523ec798adc966a4223f9e3a0c5d82c524f1b1aca4e19bf29cf3c": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "The physiologic regulator of red cell",
+      "sha256": "85f378dc73d82683a6559007ca1a576d3e0e6d0f9862ffb29e54d309d2720fb6"
+    },
+    "study/H66s/sentence/f144fb56e6ec47277e67@f144fb56e6ec47277e6765042a5b5e8ad230aa2295fee661b9ce796f66df6217": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "A small amount of EPO is",
+      "sha256": "1a379f01f8da7e05b055890cf5e365222839ca73bc5c88e4fe691656c707fc84"
+    },
+    "study/H66s/sentence/6fb2e4b8a106b9298527@6fb2e4b8a106b9298527075217932bd68913a17299d292dcaf045c886bfbcf44": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "In the presence of O2 HIF-1α",
+      "sha256": "81b5fc93577cb76172009aab20a429b7492e3df9415b8159c8b576c86b2b52d1"
+    },
+    "study/H66s/sentence/3ac1e536e96878ed7b1e@3ac1e536e96878ed7b1e08789a8e340761b17bdc9e18ed760769493119f2da79": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "If O2 becomes limiting this critical",
+      "sha256": "428df536210c5dfe70ee382d752d2d5c74709c39cea5d3f7c1af5af6a1b66190"
+    },
+    "study/H66s/sentence/b024eb56d76f0c9da891@b024eb56d76f0c9da8911fd45bebb3399e3fb32e7dbc904140ad382bf2ef9536": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "If O2 becomes limiting this critical",
+      "sha256": "428df536210c5dfe70ee382d752d2d5c74709c39cea5d3f7c1af5af6a1b66190"
+    },
+    "study/H66s/sentence/27c91cfd5c73ece70504@27c91cfd5c73ece7050464e77d0b00e25212e3e92db27ab69fd586532bcb4f32": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "In circulation EPO has half-life time",
+      "sha256": "5eee503d4a9c22c0ba3549eefcdaa700699c341e72af184a24eb35111de489c9"
+    },
+    "study/H66s/sentence/85fefbfb1d6aa15bcb22@85fefbfb1d6aa15bcb22ff35ad6f619fe9744f3dbcd9ddd0c8732362cbf222eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "EPO governs the day-to-day production of",
+      "sha256": "5b31ff5457babdefec1ed01a9e7db4a3982abbe3181a88dae029c2f64c5cdc62",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "In people who menstruate a good",
+          "sha256": "3ab3e84c851a0e947ed2276d07dcd779004e4123d4314182204e35230eb52ffb"
+        }
+      ]
+    },
+    "study/H66s/sentence/9eff659e732693b24fa2@9eff659e732693b24fa29e4c10ecbe5dc078038ce0c5cb18d4d3904dbed1a28a": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "In the presence of chronic kidney",
+      "sha256": "8ab027c0aa727eaaf737be00b86129975ee8ee146180d49345712e3e43aeeb07"
+    },
+    "study/H66s/sentence/74343b32c56dcc4ea08c@74343b32c56dcc4ea08c37c2c7d9d11c5846944ab63ac4e1cc4d5dd8e6930da5": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "EPO governs the day-to-day production of",
+      "sha256": "5b31ff5457babdefec1ed01a9e7db4a3982abbe3181a88dae029c2f64c5cdc62",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "When the hemoglobin level falls to",
+          "sha256": "f1c71ecca0d2ad911b3d3f152c0ddc381171a60470dd4a805badcee17e8f4942"
+        }
+      ]
+    },
+    "study/H66s/sentence/bc60ab7f6d985f6803a9@bc60ab7f6d985f6803a9a38c3dfc94f643d811f2866d5b1c63abd0db70c919a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "With EPO stimulation red cell production",
+      "sha256": "b6746e455776c38bed6d28053df7e349b636e165a3f090193831e2723e8ea075",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "The functional capacity of the erythron",
+          "sha256": "14960137101b8fe8a1da62cbc038698fda5188c3b235498bb5feb59382122e1e"
+        }
+      ]
+    },
+    "study/H66s/sentence/43d86c458ffdd07bcd43@43d86c458ffdd07bcd43f6a47fd6d52dc463eb459be31b33192faf87af627ca2": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "In the presence of chronic kidney",
+      "sha256": "8ab027c0aa727eaaf737be00b86129975ee8ee146180d49345712e3e43aeeb07",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 450",
+          "firstSix": "EPO levels tend to be lower",
+          "sha256": "e41c08678aea33c09a7e06e23d028bdcf644e6946d5f1509d39fb6407d838b01"
+        }
+      ]
+    },
+    "study/H66s/sentence/0486a1a32dc1d6062a6e@244a3fe31c95c35039f6710c257f69e9ed08cc745ba265b4dbabe95e5dfb89fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "While anemia is almost always present",
+      "sha256": "7ba34001515086730549b0e170e713e363d62f8ddfe976fef895492b2ae628dd"
+    },
+    "study/H66s/sentence/cca421d59ec4238bfcf6@cca421d59ec4238bfcf615b0abb9b74914f38262f3efff290a186759cb871648": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Certain medications most notably angiotensin-converting enzyme",
+      "sha256": "b580d5e49de88cd5df16df3958101225eee2dac2683a56875847386dadb3f8c9"
+    },
+    "study/H66s/sentence/97054301dfdead7b07f6@97054301dfdead7b07f6dcc7bcde0baeaf7a68130e4cf070c79e32690c8b1469": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "There are three physiologic compensatory mechanisms",
+      "sha256": "1d0b2034631ea6a5f115b395cf42e6aafc3364f1272bcf2f823e1c896576c183"
+    },
+    "study/H66s/sentence/6cfcf8cf6e5c8a077159@6cfcf8cf6e5c8a077159eb005ce8cd50fabdd4b3c176dea63dff2078f770b2d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "The first compensatory mechanism is an",
+      "sha256": "f9ee911a5c3d88fcc96fda33e0db910ad9d0a33f82ab116dc1f2bc3db26ef2e9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "Oxygen delivery to tissues is a",
+          "sha256": "b8d058c74eba8e54b0f2c816fa6e7d2deeb66d216ba2d00fcebae0f16a5a3f04"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "This compensatory mechanism can occur within",
+          "sha256": "3bf1b6b465959500ae102e527572eb165bc81ba675e013a736190a3560aecf14"
+        }
+      ]
+    },
+    "study/H66s/sentence/3adcabe90d20ae07856a@3adcabe90d20ae07856ab0cd53f8eeabef67b3adaa3bbafe5fce2d729a17ef4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "Since blood delivers oxygen many of",
+      "sha256": "d39d2fce4c58d1c9aeb4eff13f91edb02d4fe8fea8c7a75b68235a6be30eee56",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "Therefore patients with a limited cardiac",
+          "sha256": "f7d571a7ec07e937843bb31a6634355ebb2519fae0128b5fb3b3374dd3153180"
+        }
+      ]
+    },
+    "study/H66s/sentence/2b3ce76a37c37f947ed0@2b3ce76a37c37f947ed0791925fa59fa5b25422a0d985debe7cff271c99ded49": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "If patients have atherosclerosis they may",
+      "sha256": "1ff3fe9b6c2edf171c1f44cb1e592e9070e40510a948fb105d9822c4f27f9b71"
+    },
+    "study/H66s/sentence/65a24add5a5f3578266a@65a24add5a5f3578266abf4430a4837cfe33dfeb318847dc59832417e6ea392e": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "2 3-DPG decreases oxygen affinity for",
+      "sha256": "ae4e186b325b93c1470bb6fd5571c6c2fcfe4e577612d45394dfd2af22b92ed0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "This mechanism takes place over hours",
+          "sha256": "9c2309aa7d1085ecd5c0e147d7eda66cd71d625cd08240914af603fd61667aba"
+        }
+      ]
+    },
+    "study/H66s/sentence/f4b20c9f231296d4c01d@f4b20c9f231296d4c01d6838ddeebe41f384327aa97ade884610ad86d587fc83": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "While this may seem counterintuitive this",
+      "sha256": "4e797862773b9fb44b78f65ebbbbb918335bbbd02ffbb54f648036aeec4a112b"
+    },
+    "study/H66s/sentence/e57cebe15393c3862862@e57cebe15393c3862862ed4fceddd35b8e892eeca9d48c1c151990ec064b6587": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "The high ambient oxygen tension in",
+      "sha256": "5066ab3f0fc0b214a4bb77ea65566236ddb01804b26efd977305164bc8c1935c"
+    },
+    "study/H66s/sentence/08fbf3f7d41c06ffb8b9@08fbf3f7d41c06ffb8b98c824271b0f7e757f31842614139312a566b930e776a": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "Finally over time plasma volume increases",
+      "sha256": "0ab2cf77ec316442e7f83e1e8ab35fc81c172fbe99aa08221528daf4283d3bba",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "This compensation for anemia occurs over",
+          "sha256": "9c1668bdbd9dcac2cb866b2838f4f0446fc6c6fe96ff2ec5f4101c6589bec3aa"
+        }
+      ]
+    },
+    "study/H66s/sentence/16594621e9e9532cf172@16594621e9e9532cf172673cd05ac7da32566e5ac590c44ae73956023b7cbed5": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "In some cases this increased plasma",
+      "sha256": "4f199dfd9c572743923b4f145c4b6ce8a3bd84879648d19b4bd22309eb893eea"
+    },
+    "study/H66s/sentence/c988bb94d49d08a0ce95@c988bb94d49d08a0ce957ac9a35877bad6f39227d2a025d2a36f545754bb7f67": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "TABLE 66-2 Changes in Normal Hemoglobin/Hematocrit",
+      "sha256": "89987af66227415d1f0310fd83f3cd9dba8d8680b410a916884534dba65c2e68"
+    },
+    "study/H66s/sentence/9c25c0c9bc3f97a3d801@9c25c0c9bc3f97a3d8016cb05b2db3e5b493ed6600fe97e635f2c0088a050ee4": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "Adult man 16 2 47 6",
+      "sha256": "82da7745f1b5b0e9abcfabc5a2e47da55a5314ba3a3307a09a062bb0d46b746a"
+    },
+    "study/H66s/sentence/89c19495154973838def@89c19495154973838def92972b7f6275e2b8939a8fa7b1420615326b2dc1e1df": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "Adult man 16 2 47 6",
+      "sha256": "82da7745f1b5b0e9abcfabc5a2e47da55a5314ba3a3307a09a062bb0d46b746a"
+    },
+    "study/H66s/sentence/60d6fda2d5606e4e8f76@60d6fda2d5606e4e8f76d95010550c3d73a6d1da772fabd3fd36d4c5cc9700b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "Adult man 16 2 47 6",
+      "sha256": "82da7745f1b5b0e9abcfabc5a2e47da55a5314ba3a3307a09a062bb0d46b746a"
+    },
+    "study/H66s/sentence/e146462b35b4d35fe24d@e146462b35b4d35fe24dd7f2b77cce497cd8bef65a5826fb57ab3875ff0d770f": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "During pregnancy 12 2 37 6",
+      "sha256": "01ade583e9bbf7db401b29538303c137f15a035d89e7abeb5fa59c85f742be34"
+    },
+    "study/H66s/sentence/6862b41017187c278845@6862b41017187c278845a9d8fa97d39493b36190a517f14ad6b0945b525afdde": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "On exam this is manifested by",
+      "sha256": "d5c097268b4553f98a6783c43a83ae11cd1793690fd0d761a9dbec3e361352da",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "The physical exam should be focused",
+          "sha256": "5e284c03b759dc08d2d953163fd4ecfd33e8827d67ce6ea992a5e616c8edfff8"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "In general the signs and symptoms",
+          "sha256": "0168eca08dfa37a4b6a5f48a316cde4f2defcd44c70ce7a7790e201dad3e4b1e"
+        }
+      ]
+    },
+    "study/H66s/sentence/29a2238febdf073240d9@29a2238febdf073240d9d956892e8aed20903eb2e1bb489e7cd469d3d1057ac7": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "APPROACH TO THE DIAGNOSIS OF ANEMIA",
+      "sha256": "bbc11fa802642715fb3df7a3aa479d0503ef8a11115dda5c2eeefd3e7ca709fe"
+    },
+    "study/H66s/sentence/446c0a5efa81cf894934@446c0a5efa81cf894934b923776d353ff6bcc7c5d833f3eaf2fbe114fac66de3": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "The first step is a good",
+      "sha256": "e3e91e090b28aa16db3a6f1c9e5617dde071231d99811721e32cce071b1ebb78",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "In people who menstruate a good",
+          "sha256": "3ab3e84c851a0e947ed2276d07dcd779004e4123d4314182204e35230eb52ffb"
+        }
+      ]
+    },
+    "study/H66s/sentence/d4a5514d618ed1d94f65@d4a5514d618ed1d94f6541096de63101164c24718b999a88ec71932556f8967b": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "For example diarrhea can be a",
+      "sha256": "734b2ca63f96fe61eed143cdf30e1db8faffb79eda5eb8ca7253134a311d8105"
+    },
+    "study/H66s/sentence/1abeca617d168f8727dd@1abeca617d168f8727dd561a7a39dfc6ebc22777bf9be30a146674facf6e9a03": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "The physical exam should be focused",
+      "sha256": "5e284c03b759dc08d2d953163fd4ecfd33e8827d67ce6ea992a5e616c8edfff8"
+    },
+    "study/H66s/sentence/ae62836ae332396594cc@ae62836ae332396594cc283e8edb168c685dd9cd7e9745ae8397115ff0bdb4cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "A review of the blood smear",
+      "sha256": "5d28a5f27490af4985f2240b1466cca8d1fc6d5fe4126884798828e8bcc2d442"
+    },
+    "study/H66s/sentence/c8daa6d4d4967852f699@c8daa6d4d4967852f69925d38f028d1f9d8738b4f35c5836ba7b5a3466dfcfc9": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "Measuring the number of new red",
+      "sha256": "6e9dc557ebd635490a542ea6aa1bee214e6908cd94cfa0793ed0aff1c4e00d17"
+    },
+    "study/H66s/sentence/5d2fd3bdf506f2a240f8@5d2fd3bdf506f2a240f8e1caba968685fa3e1469e09ebfe3ae7590e21b58220c": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "TABLE 66-1 Red Cell Indices INDEX",
+      "sha256": "67a6beeb030c6abc0f74830bd3dc86fb73d7b5f7503663dfb2ddb7ec3a6ec935"
+    },
+    "study/H66s/sentence/5a839a5aacd67f7052cd@5a839a5aacd67f7052cd74e01be132831859bfe273149f0e069a76296a41f483": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "TABLE 66-1 Red Cell Indices INDEX",
+      "sha256": "67a6beeb030c6abc0f74830bd3dc86fb73d7b5f7503663dfb2ddb7ec3a6ec935",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 445",
+          "firstSix": "count 10 85 95 fL RBC",
+          "sha256": "fb9217726efe9cd3223c19c6935ddf5d7351d258384f3bccc771ce538861bffc"
+        }
+      ]
+    },
+    "study/H66s/sentence/1ec5af7cb01795785fbe@1ec5af7cb01795785fbe41c392059b31d66620d216109f410dc7afb83580833b": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "count 10 85 95 fL RBC",
+      "sha256": "fb9217726efe9cd3223c19c6935ddf5d7351d258384f3bccc771ce538861bffc"
+    },
+    "study/H66s/sentence/6d64c9ae773a892ee2e8@6d64c9ae773a892ee2e80b80729735d57e6ee00888f4e051b3719b797a6b2405": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "count 10 28.5 32.3 pg Varies",
+      "sha256": "81931fa6d83f323367481d6abb9a50fd6357dfa2d2bd1a2d6f700403831b9563"
+    },
+    "study/H66s/sentence/fcf5347c3a13eb1b9809@fcf5347c3a13eb1b980970e56abbc70c092446825781a242c865adcca9b9b8c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "Hgb/Hct 100 33.8 34.2 g/dL Changes",
+      "sha256": "eb3572aae82e33d55c81d47be9c8901cc417b816afa240617b8987d6468d4210"
+    },
+    "study/H66s/sentence/0d37a19ce3b84635baac@0d37a19ce3b84635baacf8a0788c598d65724e2c8b5110573ed50e9937602ef4": {
+      "source": "Harrison 22e",
+      "locator": "p. 444",
+      "firstSix": "The index most commonly used is",
+      "sha256": "067c85b6e147ecd296b68315d12c91b4f7008eb3c1e3f8a1c14472bf79779e30"
+    },
+    "study/H66s/sentence/c9a04f8d73da499e8aa9@c9a04f8d73da499e8aa9fe0aaeb0ff8896248a5e77e6249ee724b331fbe20e71": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "However this needs to be adjusted",
+      "sha256": "8522ef0006935e9d5bb4fc79b248018a2974b89742515a44aef6bf78fc583b7c"
+    },
+    "study/H66s/sentence/6f659c79f61c53c67dba@6f659c79f61c53c67dbaa237a216850348fe612d0ab9d970afb1c0f25dbceb44": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "However this needs to be adjusted",
+      "sha256": "8522ef0006935e9d5bb4fc79b248018a2974b89742515a44aef6bf78fc583b7c"
+    },
+    "study/H66s/sentence/e7a34f6751165857226a@e7a34f6751165857226ae50f4329b239bd2f9e6a590d085eb1815b7dac1defe4": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "For example a reticulocyte count of",
+      "sha256": "eeb360ac56064ae68f6d50df9c58f2ca21eb47420a8e2d282cb1bd85491cca0d"
+    },
+    "study/H66s/sentence/f1bf87b97804a1436083@f1bf87b97804a1436083cbf574cafd3a80ce091c9c4908506d6dae9aac34fd56": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "Absolute reticulocyte number Reticulocyte count/100 Red",
+      "sha256": "29f6533ab1cbecdc8669cac10bcd711b6be86a6bbbd1a0f654b418eafa7afb55"
+    },
+    "study/H66s/sentence/8c14dcd5ac1f2eadaa05@8c14dcd5ac1f2eadaa05eadf636ad139d9c4a410963fc96456da3e6864330c97": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "Therefore the reticulocyte count needs to",
+      "sha256": "ab462d7f20d74d41d4517b74d5eec005853d0d51622d1a9cfda791f9aea22877"
+    },
+    "study/H66s/sentence/b746e7aac9a512ee708f@b746e7aac9a512ee708f17140bd21848cc9fdd1f1832d02e7742da6cfb44fdb1": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "Since this is per volume no",
+      "sha256": "8ea127f7ebbdc15151eeff73c8d7989352883fd9648b55d657b78e93dd2cd2ed"
+    },
+    "study/H66s/sentence/585d64df8d59a59ac9cd@585d64df8d59a59ac9cd7699c8e829554595a8563deb46e0502616e2056252f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "Therefore the reticulocyte count needs to",
+      "sha256": "ab462d7f20d74d41d4517b74d5eec005853d0d51622d1a9cfda791f9aea22877",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 447",
+          "firstSix": "If the absolute reticulocyte count is",
+          "sha256": "e83bb3600cdecccf41d9c8035331b72a77bf222768cd2d1e2c6f3b438d55752f"
+        }
+      ]
+    },
+    "study/H66s/sentence/d9561be7406533cb87bb@d9561be7406533cb87bb6be527631accbf529ea5237392040701e639ace93290": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "THE RETICULOCYTE COUNT Red cells still",
+      "sha256": "804f27de6f69600716daf234aebf731669842b12b728cb1c653b25bb72de620e"
+    },
+    "study/H66s/sentence/9302afaef6e1a262ed78@9302afaef6e1a262ed78752db1f6433addcf635722d491d1d2a6ffb5039031dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 447",
+      "firstSix": "The oldest method of determining reticulocyte",
+      "sha256": "d32766d89661c8b14b48bbf6424360af41a4e14a6fcf3ba48a913f7349fca7a7"
+    },
+    "study/H66s/sentence/fa64424dc55c8b695d7f@fa64424dc55c8b695d7f7e1af3afd17913efdd1e3e47b5776f1e86a3921318ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 445",
+      "firstSix": "The blood smear may also reveal",
+      "sha256": "0e0cf70325fe012f245347ee4a15cdf5859bc5ce65719ea5faaf40be3f44fbbb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 445",
+          "firstSix": "These cells are reticulocytes that have",
+          "sha256": "f3d06c2abf8323884949ffdd0c3d18a1d0e74cd9a03a91b5f4642a9ef2047e16"
+        }
+      ]
+    },
+    "study/H66s/sentence/bec64b8ff68a3a568650@bec64b8ff68a3a568650ceb6cf5898087fdf63ca9c7245bd1802844663c13f9c": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "Severe pancytopenia 3",
+      "sha256": "a8aecf1b1a0b447b2cdba5080907ec4e919c42371e1741eabdee3f6e405e3f48",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 448",
+          "firstSix": "Very low reticulocyte counts 0.1 4",
+          "sha256": "5ea06274dd867275eb2d32f0d4b51a9d89e3265a585de61dfb0fd63dea8b50fd"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 448",
+          "firstSix": "Unexplained severe anemia ANEMIA DEFINITION AND",
+          "sha256": "28ffd8ee558f2422e814bbd1863f27183b19c4865eb5e301ebf54c5e7ef56c51"
+        }
+      ]
+    },
+    "study/H66s/sentence/1ca41658575244ef0124@1ca41658575244ef01240074b27b5fe8bb6737c6ebb5d3e0b8fe1f466e8ba6cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "Circulating immature cells e.g blasts 2",
+      "sha256": "081ad0742cd5c7079abc65997d5aa9d6a9eb247a50cb2e5da5543b116d153fec",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 448",
+          "firstSix": "Circulating nucleated red blood cells 5",
+          "sha256": "260a4e9a087746d2cdd089028c1a15eb1f3fe1481d9f254baa2c62d4539c62a3"
+        }
+      ]
+    },
+    "study/H66s/sentence/dc6de0e3fa602ccf6598@dc6de0e3fa602ccf6598d49f65800c6fb264700a4d196ce84260ebac8c00ee5f": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "Evidence of marrow infiltration teardrop red",
+      "sha256": "ab30e836999d43c75fcdaedbea7fe6ae36977935f942449abdc34b383450586d"
+    },
+    "study/H66s/sentence/31c8b269dd235fd34cf1@31c8b269dd235fd34cf1b7d28a17827838de702b82efc9eeb0bc448e94776c52": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "Staging of certain malignancies e.g lymphoma",
+      "sha256": "c418bbeb270f3c79dbd1af6672f3015c369ae24a2d9eb1884e1ca12772a0abe2"
+    },
+    "study/H66s/sentence/0236b0adb3477e076dfc@0236b0adb3477e076dfcc45b66e78261d1f88844d2d814eb23c828d5034cce09": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "The biopsy should precede the aspiration",
+      "sha256": "5074548e74005f9af04e4cb099a17f5c83d8b9e5a1d2c15f9cbb527bcef0cb2f"
+    },
+    "study/H66s/sentence/7c22e605a292884dc87f@7c22e605a292884dc87f2b2a4fdc6bdf9d2651f0db26108733d23eb0ffc0ae12": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "For a marrow biopsy a core",
+      "sha256": "9d1d4c0f6110001a88a19af3ee3c6f52a399375108f63e70a3cc22830e37d620",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 448",
+          "firstSix": "The biopsy should precede the aspiration",
+          "sha256": "5074548e74005f9af04e4cb099a17f5c83d8b9e5a1d2c15f9cbb527bcef0cb2f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 447",
+          "firstSix": "With bone marrow aspiration the marrow",
+          "sha256": "a061aa2688980fc16b405324ede0c131b3d73c4c2992340278f43ce804e2b2da"
+        }
+      ]
+    },
+    "study/H66s/sentence/9d7de7fcc394c9d83880@9d7de7fcc394c9d8388031b3370ed9f72e3956e9fef0d716032d3fdbc6f83262": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "If the aspiration is done first",
+      "sha256": "e259054cf9dafafc5a871df1c2a2a45430f4e16ab1749cd7796964ae2408c2c3"
+    },
+    "study/H66s/sentence/feb7f8e664a14215d6ca@feb7f8e664a14215d6ca43cde1da593debad2f2585a786f6d8afd3acd4da5bb0": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "This technique reveals the undisturbed marrow",
+      "sha256": "733930790dba62872e103f926983849439143f03058f325ace19230cc3eb6139"
+    },
+    "study/H66s/sentence/dbdfb946759f67c880f0@dbdfb946759f67c880f0a18e4de0b9a00a66c060d11e71d0a1b8dce8b9967619": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "The normal bone marrow is 50",
+      "sha256": "aea70e285cb6933ba2eb1e9eb4bf25f24581dccfedfc45127c59cf452a62e1e0"
+    },
+    "study/H66s/sentence/83b21cbbc2647eaa63ee@83b21cbbc2647eaa63eea348265fb53cd0f15fee36986c9bdafd9ebd0221d2f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "In general the marrow fat percentage",
+      "sha256": "ce3d7eafe9d00ba9d2e080ce5028bd8f8db56ffba035e58aedf231c464d812ed"
+    },
+    "study/H66s/sentence/5c603dc593d669f40189@5c603dc593d669f40189667760a498e9927dba0714185b5ae3d358fc627a9a3f": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "This ratio is normally 2.5 1",
+      "sha256": "1a231b93ea5ffdd5ca494125694a2f259835536a98fdc26876947f1aa56b35de"
+    },
+    "study/H66s/sentence/1786ad624827eb13b3c1@1786ad624827eb13b3c1eac98faf38f35f1cfbbd30f165bc458105a0f7385e5f": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "The myeloid/erythroid M/E ratio is about",
+      "sha256": "76007a6e1c2bee4ec94f4ec41e69ea41ebab4202c545384f02decbd54d1523b3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 448",
+          "firstSix": "The myeloid/erythroid M/E ratio is 3",
+          "sha256": "cab86122ef0f8d15aeb2352ca5329ddc3b85a5ba04fd62e6741a6e04cd8b633f"
+        }
+      ]
+    },
+    "study/H66s/sentence/87ea8520e5a1f26f1c09@87ea8520e5a1f26f1c09b9eafcb721f078742a939e677fa6222480ec48d68e34": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "If reticulocytes are elevated the mechanism",
+      "sha256": "058c166014b7806131f85030b2985f06c2f41e5a72e69444d2ce1301245846ac"
+    },
+    "study/H66s/sentence/723461e36cbaee33536f@723461e36cbaee33536f73f65a12725244f22644e90c20b667bb379a5ae68319": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "If the reticulocyte count is high",
+      "sha256": "0fc4ff0717fb0ab02a58f663fa21c4e9c8d239367b1b291071e0184d16f25549"
+    },
+    "study/H66s/sentence/f12be96817613ac7c9b4@f12be96817613ac7c9b4c3b6fc15de1da0f6979894694cdd97437dfbe5c946a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "Laboratories will show evidence of red",
+      "sha256": "5bfb8a17201b02096b5893eaa6eedb5c359d348be66612a341ee320cf1c85a82"
+    },
+    "study/H66s/sentence/851dbd6c8b4446124f55@851dbd6c8b4446124f553f704d1e5ac7fe09b6e4921c87f9237734655fede124": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "For example autoimmune hemolytic anemia will",
+      "sha256": "2028dbdfc8657b355e619fa2d368f45228761cc5a251cf5492c4d1052d555d5d"
+    },
+    "study/H66s/sentence/edbf0372cb926e4367e1@edbf0372cb926e4367e1b5ef90296ba666c660c5cc74a776e76c7de75c8e2ed5": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "For example autoimmune hemolytic anemia will",
+      "sha256": "2028dbdfc8657b355e619fa2d368f45228761cc5a251cf5492c4d1052d555d5d"
+    },
+    "study/H66s/sentence/ab9a438f55094aeee01e@ab9a438f55094aeee01e816db25f5b464f5d9004f1921d80a8bf45c8750c92b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "451 Anemia and Polycythemia CHAPTER 66",
+      "sha256": "339a96f0b308399036932209fb2c72964e7b7c0b5de655bda2824802a879ef2a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 449",
+          "firstSix": "This can be due to extrinsic",
+          "sha256": "c3bfd909f43afd5ac1dd72217ab195ea37baeed595a0b6ee26b1441ea77b8ce2"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 446",
+          "firstSix": "Red cells may become fragmented in",
+          "sha256": "95574da0758ad1a2e295da80dbd3a13c3d0979401e43f6bb261aa9416f217219"
+        }
+      ]
+    },
+    "study/H66s/sentence/5b1df074570a8e228a9c@5b1df074570a8e228a9c99774e0f1bfefc483547523583a9852bb18d0855b509": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "The absolute reticulocyte count is an",
+      "sha256": "a4f3eb8efdef047e666d9794d84c3d4dee9cb4b9a44723010431fa8297c8383c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 448",
+          "firstSix": "If reticulocytes are low or FIGURE",
+          "sha256": "428d44d0be6468cad7576cc6d7d2401bf98bd8742f9635489f34eef143055cd5"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 449",
+          "firstSix": "Impaired production includes",
+          "sha256": "5ac91258236ba7e660022ae5a6f0f5d42080fca16e6a1946415f6320db9c0ac9"
+        }
+      ]
+    },
+    "study/H66s/sentence/5792819284cc04c85470@5792819284cc04c854708b02bf8a17d151e46963e2695975029217767638f545": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "UNDERPRODUCTION At least 75 of all",
+      "sha256": "7be4654f7ecf493f899b81212ccb4e30e7a4d146be8069d2b7beec0727c256b6"
+    },
+    "study/H66s/sentence/0af49cdd2d0ebccbc616@0af49cdd2d0ebccbc61655b885008e0de9317bdf0947a18b20307c5596fb5f1a": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "The most common cause is mild",
+      "sha256": "33e0275f5009ef6ae2e84b70406033e6ac4ba11f5ed6b2c48b69b3164a96d23e"
+    },
+    "study/H66s/sentence/c2b82859a01999be5764@c2b82859a01999be5764c3592f9e95167f1ae9334857dd6983ab8bf025e22aa4": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "If the reticulocyte count is not",
+      "sha256": "a436efe9c251d1ef9289481714c57eed5269ebc3bd5b7196b4d67a9bde9bc4ae",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 444",
+          "firstSix": "A review of the blood smear",
+          "sha256": "5d28a5f27490af4985f2240b1466cca8d1fc6d5fe4126884798828e8bcc2d442"
+        }
+      ]
+    },
+    "study/H66s/sentence/d02d57671931b9f980f9@d02d57671931b9f980f9bec6aafb8b689fbd9f10b0ddb8989f3197646462380c": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "The laboratory measurements that reflect the",
+      "sha256": "3474cb661059ed3a28f76c23020cf4f3d2a4ce4fafa294fe9ba0b79c58464270"
+    },
+    "study/H66s/sentence/559a046f1aea28d189b1@b3de2823b21808837f27ca31914682a567521331d0d40728217c34f7ae814bcc": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "The normal serum iron ranges from",
+      "sha256": "9daa8df71077cf531cbbf962186c109d1e5f5365f37fb0048a753bb232fac88d"
+    },
+    "study/H66s/sentence/b72945622057e199f52a@b72945622057e199f52a32ac804d29681c7e9845d55677865b2c287175186719": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "A diurnal variation in the serum",
+      "sha256": "a5bbff7d07f93f94ce99ba910f502d1550f31540154d097d413f7fd04157d316"
+    },
+    "study/H66s/sentence/30d7ac617b777b951c82@b183702f4166125401516acf3230bc5d189489b5d587912778614f4b4d8e452c": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "The normal serum iron ranges from",
+      "sha256": "9daa8df71077cf531cbbf962186c109d1e5f5365f37fb0048a753bb232fac88d"
+    },
+    "study/H66s/sentence/cd2f6f5b1ad7d1d6aaf2@cd2f6f5b1ad7d1d6aaf28e1e32df26919fddda976954c4374b540b1cb1ae8ef7": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "The percent transferrin saturation is derived",
+      "sha256": "8c84453ac5ea063afd3018e3feb76c041f85718cf432ed3a4807f651f0ac6f70"
+    },
+    "study/H66s/sentence/9edabce2002f081be72c@9edabce2002f081be72c34a6cfa4044a35f67682e8cfb79233ab6a2c71392526": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "The normal serum iron ranges from",
+      "sha256": "9daa8df71077cf531cbbf962186c109d1e5f5365f37fb0048a753bb232fac88d"
+    },
+    "study/H66s/sentence/e33f48a69d6ac11e882f@e33f48a69d6ac11e882f1dad6a2a046e431df25ceb2c0f090d11e7357d61b885": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "The serum ferritin is used to",
+      "sha256": "f76a0a77e9a952b2dcdc92448d4d7c513a66174a6359e0671eefb0a915914dae"
+    },
+    "study/H66s/sentence/3317eb407cb4f8bb6929@2b166a7f7d739ccd1e2555bcd510abd6050335c2a9d2c54c5d9e36a17f61dc6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "Adult males have serum ferritin levels",
+      "sha256": "a971f264d516f15d2c2c269edfa39e43284e0256adcfd30602640fad645239fc"
+    },
+    "study/H66s/sentence/2e67ea36d6ca1fbf4e1a@5cfb0b0dd589f7d31c4b570d06fa986f27957cd4a31891c8510a0307b8aceb09": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "Adult premenopausal females have lower serum",
+      "sha256": "fa12fa44b1b0c6fb24d08c2aea9f8159b1f2de83070b8a03fd7d5190e73e8aa4"
+    },
+    "study/H66s/sentence/e1c9b74238420c86ef8d@e1c9b74238420c86ef8d7e605a6206c852721e75cf288cf3da361a0187f50702": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "A serum ferritin less than 30",
+      "sha256": "11a9b34c843da4689b996bd60cbd4a3d7d37a67bd3d59bc181e63f4ca7757421",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 449",
+          "firstSix": "However ferritin is also an acute-phase",
+          "sha256": "a177ef42cd6094fb54de6e92e28e14b3c4cdd1eadc02c3572335a467e978a605"
+        }
+      ]
+    },
+    "study/H66s/sentence/a28dd5a0e11e7505edb4@b310c60afab6e7f779b970e04f53400fe4c99c3e76e6ded2e34c1d362e61eab9": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "A serum ferritin less than 30",
+      "sha256": "11a9b34c843da4689b996bd60cbd4a3d7d37a67bd3d59bc181e63f4ca7757421"
+    },
+    "study/H66s/sentence/476ac09664f6e1277b1e@476ac09664f6e1277b1e562340e97b4cf30612654d48f0a312b93830924cfca9": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "Laboratory findings show a low serum",
+      "sha256": "61036d6f6bac1299d1623ff40f880bd26a2cb7b8354e8b006ad90ba2ee7b3e71",
+      "also": [
+        {
+          "source": "guidelines/AAFP-Evaluation-of-Microcytosis-2010.html",
+          "locator": "section: Figure 1. Diagnosing the Cause of Microcytosis",
+          "firstSix": "Iron deficiency anemia is still probable",
+          "sha256": "061b16699d92dd6de3b55ba75f9fdf48750d9400bd35d726eee4bdf986dfd150"
+        }
+      ]
+    },
+    "study/H66s/sentence/be57d7181669591df601@be57d7181669591df6016bad40e6d178acf08a9ae62ea404e2cc08b3a9b3624d": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "The classic finding of iron deficiency",
+      "sha256": "b097d36610a337b3c38b35e91d53118d7eb60c6d8e970c12c91b9c0ac3f5b5a8"
+    },
+    "study/H66s/sentence/e6e92444f5ba9ca409e3@e6e92444f5ba9ca409e3f6ace5b1f748fc27da74da6701d84e781331db15d437": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "In addition inflammation will increase levels",
+      "sha256": "4700f1eac48c02b7fe85c890f42d8f8c5e3aee3b131136bba03e25493b673331",
+      "also": [
+        {
+          "source": "guidelines/AAFP-Evaluation-of-Microcytosis-2010.html",
+          "locator": "section: Figure 1. Diagnosing the Cause of Microcytosis",
+          "firstSix": "On the other hand if the",
+          "sha256": "1b645988abc890aa99ba38058a73bab5aafc58c5e845b1cf5978ea341bbe999c"
+        }
+      ]
+    },
+    "study/H66s/sentence/f7ca15d7a9ba0e342835@f7ca15d7a9ba0e3428350e95a20e8fb6e8f886fb60589c33052f38235ff2f1e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "However ferritin is also an acute-phase",
+      "sha256": "a177ef42cd6094fb54de6e92e28e14b3c4cdd1eadc02c3572335a467e978a605"
+    },
+    "study/H66s/sentence/84e25d92c9e32fd2844b@06e59bc109914211c5faa250eeac969062cfab30698f04fd61abc321a98dd7d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "As a rule a serum ferritin",
+      "sha256": "9d8e519859e337c4ebdbccc41b7d4377d8072cbb341cd5801d52804075654673"
+    },
+    "study/H66s/sentence/69e7ce67308949bdb716@69e7ce67308949bdb7165797abeda3630da2faa1d703b446b85a0be1c55bf30a": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "In addition inflammation will increase levels",
+      "sha256": "4700f1eac48c02b7fe85c890f42d8f8c5e3aee3b131136bba03e25493b673331"
+    },
+    "study/H66s/sentence/55f5bac57c131cb69939@55f5bac57c131cb69939e1326d9f2534449154331fe011fa877168d137869624": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "In addition inflammation will increase levels",
+      "sha256": "4700f1eac48c02b7fe85c890f42d8f8c5e3aee3b131136bba03e25493b673331"
+    },
+    "study/H66s/sentence/9b2836e03c5b2ab0eac1@9b2836e03c5b2ab0eac1b58bd338b11d874fc01616acdc1b9b64d13e97f6cbfa": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Inflammatory cytokines such as tumor necrosis",
+      "sha256": "4dfd11238ce7bb9c7d89fc799a83603080aff1087d7c8af534890822854990dc"
+    },
+    "study/H66s/sentence/37f6c09d514d81f9c489@37f6c09d514d81f9c489db6455f7dd5d157eee34d4a33b6b845cf3d79c94faf0": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "Other nutrient deficiencies lead to anemia",
+      "sha256": "9d74ccdb0c540a152c29e926274bd9f55fde9fa0aa667bae396d563f149d1e0f"
+    },
+    "study/H66s/sentence/cc5c41f3ba596f89e126@cc5c41f3ba596f89e1267e98c1b72c1cc6b60b97fa166509187bf691c425bfa8": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "Copper deficiency is often associated with",
+      "sha256": "1050593d538bc887c989a0312462e772c1b21bb65ae7dca31980e7549a3c4956",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 450",
+          "firstSix": "450 PART 2 Cardinal Manifestations and",
+          "sha256": "0ddabd01fa9591ff140e7ccdaec1024a6fb05baa78b702fa0519e776badad345"
+        }
+      ]
+    },
+    "study/H66s/sentence/3bef62d1300183df44d4@3bef62d1300183df44d466f978615b075350cbd906a282473954f3c6c140fe5c": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Vitamin C deficiency can be associated",
+      "sha256": "190d506140ff48cbdccc766227fb4c53bbae0f0b15b3dbcae8dc4a854ec51282"
+    },
+    "study/H66s/sentence/e3587a997f27d1bddb5e@e3587a997f27d1bddb5eadc11522c219a332021ff77bd52b0e57e59421da3e67": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "In every circumstance it is important",
+      "sha256": "01e8a1878fa282e863296e4b2501b1b52066efb54f30562b267ed39ab7177a77"
+    },
+    "study/H66s/sentence/4ee36537aaf0d83ef8e4@4ee36537aaf0d83ef8e4d620cef064dba25700f9bff507234c46ddc5cc112daa": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "For example a patient with severe",
+      "sha256": "dace8b58bc9b1db8faf5c4e72d3a2afe60b595f59eb1e50a4edfd4764b658870"
+    },
+    "study/H66s/sentence/8adbc7f3640019b43ca6@8adbc7f3640019b43ca67f64574ff0170c6a9a6b5fc0c3751ed1004fe527dc1b": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Clear indications for blood transfusion are",
+      "sha256": "baebd3701f88eee7c94e36606f9799f936227dc785c84ee6c2972071d21f9eeb"
+    },
+    "study/H66s/sentence/96ee851a11fe3900a5f4@96ee851a11fe3900a5f4d32f3609a2b4e3077c5a30d316baf718da85b8bff10c": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "For some patients such as those",
+      "sha256": "5dd7a2d1a43be9bef199d5d2ecbc7d23457ee2875beb399d2fd19918eaec7bce"
+    },
+    "study/H66s/sentence/74ad29a1152e5c32fd8f@74ad29a1152e5c32fd8f25b4a5373ebb874ca43b1b2a6408764ba460506b4956": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Some experts distinguish large round red",
+      "sha256": "4abb4b5c659d83c84d78caf10ad4b9e4569a4a594d065b6d57cdf74512463aa9"
+    },
+    "study/H66s/sentence/e5b96209371c721e080e@e5b96209371c721e080ea1a1faf67cadd574f80edf21707387de7dc6b933cad5": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "Oval macrocytes are due to defects",
+      "sha256": "a2332a5532feb469e6cfce8b9361c2639e0903c18f4668a8f736802e0d20b8c6"
+    },
+    "study/H66s/sentence/6e664cb65df79b6a2b05@6e664cb65df79b6a2b05f43a6c23c850e4ef6a5c143d69aa78ea8def58343ead": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "TABLE 66-4 Classification of Anemia By",
+      "sha256": "375f80b41f9e351ebc005418994ec47b45011d18a965a2f000d00372fb150736",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 449",
+          "firstSix": "In addition the neutrophils will show",
+          "sha256": "4bc777a7ae84d09f43719d9788c235acd7367044b24df2b97e9a9a30b4b8a530"
+        }
+      ]
+    },
+    "study/H66s/sentence/60e8678f09f383858230@60e8678f09f38385823003b630f7c30aa9b1ae475b17e6382a45a95eb2a17d1d": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "If macro-ovalocytes are seen and nutritional",
+      "sha256": "0d477a382e3726435cf129d4bc03b05ca33d9b63cd8e6016edd53706292e7c67",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 449",
+          "firstSix": "TABLE 66-4 Classification of Anemia By",
+          "sha256": "375f80b41f9e351ebc005418994ec47b45011d18a965a2f000d00372fb150736"
+        }
+      ]
+    },
+    "study/H66s/sentence/b72f899a46bfea1b1515@b72f899a46bfea1b1515596e65a14932cd98169342257d01c4e52be7be76225b": {
+      "source": "Harrison 22e",
+      "locator": "p. 448",
+      "firstSix": "Oval macrocytes are due to defects",
+      "sha256": "a2332a5532feb469e6cfce8b9361c2639e0903c18f4668a8f736802e0d20b8c6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 449",
+          "firstSix": "TABLE 66-4 Classification of Anemia By",
+          "sha256": "375f80b41f9e351ebc005418994ec47b45011d18a965a2f000d00372fb150736"
+        }
+      ]
+    },
+    "study/H66s/sentence/75ea5832a4a9e13fd8a4@75ea5832a4a9e13fd8a48c5b494e70711f9b6433ebff36ec224d0b5221f39879": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "TABLE 66-4 Classification of Anemia By",
+      "sha256": "375f80b41f9e351ebc005418994ec47b45011d18a965a2f000d00372fb150736"
+    },
+    "study/H66s/sentence/5741f010bf49c216856a@5741f010bf49c216856acaed13d7200eb2a4d8e245005148d1a82586dfdc26d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Concern that the hemoglobin level may",
+      "sha256": "6f103cdb955e09fe91fe5043066130e6fa461255aa94c3a7e2a7306bdb381e83"
+    },
+    "study/H66s/sentence/02203c6968a6d2e1c711@02203c6968a6d2e1c711ffcb949611acaf79349b3c7995ad1d51f49d97419fe5": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Concern that the hemoglobin level may",
+      "sha256": "6f103cdb955e09fe91fe5043066130e6fa461255aa94c3a7e2a7306bdb381e83"
+    },
+    "study/H66s/sentence/68d73fc0d0ba43326a39@68d73fc0d0ba43326a39564a1e0592bf3f2016a1548fd0f0a91770bf0b57106a": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Given that the machine that quantitates",
+      "sha256": "55b6fabdbdb839ad2c1818f079236518ba3577f77ff57adb4951484d03ddb231"
+    },
+    "study/H66s/sentence/4e5c3239c3620de26fd5@4e5c3239c3620de26fd53c941545a45de9b499f2ec0fff3c865fc419875a57e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Concern that the hemoglobin level may",
+      "sha256": "6f103cdb955e09fe91fe5043066130e6fa461255aa94c3a7e2a7306bdb381e83",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "Hematocrit levels of 50 in men",
+          "sha256": "3f2ef4e23a9223a1d695c7cd9082b358105c21b290aba3b0b9a881b65b99fcd2"
+        }
+      ]
+    },
+    "study/H66s/sentence/f14153623f83b7939ebd@f14153623f83b7939ebdc9ff9f7cea99621e60d43f72995fe6d35ac1a8608386": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Concern that the hemoglobin level may",
+      "sha256": "6f103cdb955e09fe91fe5043066130e6fa461255aa94c3a7e2a7306bdb381e83",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "Hematocrit levels of 50 in men",
+          "sha256": "3f2ef4e23a9223a1d695c7cd9082b358105c21b290aba3b0b9a881b65b99fcd2"
+        }
+      ]
+    },
+    "study/H66s/sentence/6783f01ddabca7349ac4@6783f01ddabca7349ac4653773f26b5e8287d55318a68f08dc4edec5f585a87b": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Hematocrit levels of 60 in men",
+      "sha256": "daf69e51a3b144d937668787325084349145ad42fab52eaa0336fc66ead5210b"
+    },
+    "study/H66s/sentence/2bcdaaf52e6612f216c2@2bcdaaf52e6612f216c26b92a474bb9a760b6b08373e72ab3138b5af91917be9": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Hematocrit levels of 60 in men",
+      "sha256": "daf69e51a3b144d937668787325084349145ad42fab52eaa0336fc66ead5210b"
+    },
+    "study/H66s/sentence/1a931b635b60deb8e46d@1a931b635b60deb8e46dc03d0631d0b77a5378f3c0103fa79b0679979a4fecd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If the red cell mass is",
+      "sha256": "e435cb6430f89d26186807b623c58d5d601fe6a547d9df72b98707c281b83a4f"
+    },
+    "study/H66s/sentence/3d1a16e494a9e0a35b8c@3d1a16e494a9e0a35b8cf369b44f8056e36fff6082c25438cbb99fa09c0b2636": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Ideally one would document the presence",
+      "sha256": "518b75bd6afd6973c82edbb70afcb3ff6eaeb27d6ae32c12a99abbaef4ffd268",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 452",
+          "firstSix": "It must be acknowledged that measurement",
+          "sha256": "cd2e8020c1edae1876fc7d50c954a55845860a0b26c613cb717ea418ad1a812e"
+        }
+      ]
+    },
+    "study/H66s/sentence/f56bb89c9aecf12f325b@f56bb89c9aecf12f325b94f4afbfb5747c74197b87701017992f0ddb5b89962a": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "The dominant symptoms from an increased",
+      "sha256": "cd9d8f5173aac181c9a6eb6e2043931f7a93dbfffd179caf1a782b22871971b1"
+    },
+    "study/H66s/sentence/0be92d3618f747c46fc6@0be92d3618f747c46fc635cde2b42f9da0908bde44131ecf4991d8feaf0bed07": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "The dominant symptoms from an increased",
+      "sha256": "cd9d8f5173aac181c9a6eb6e2043931f7a93dbfffd179caf1a782b22871971b1"
+    },
+    "study/H66s/sentence/b84658718414de019581@b84658718414de0195815a55abe5bb28f5aec41d49682d5b854f3b6d95c60bcc": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Manifestations include neurologic symptoms such as",
+      "sha256": "7fb5c6982d4d0ab27acb0e5351733af74ad51fc8e5c4b8327c954918cfb7ab9b"
+    },
+    "study/H66s/sentence/6fa5e881032247195218@6fa5e881032247195218c3bafc7e39f035f354d49e795c2ef7de890d10c2cb4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Hypertension is often present",
+      "sha256": "5e178ee75cfb76a8b1784421567efc326c9c13200ed6f788334c0becc25d8cfb"
+    },
+    "study/H66s/sentence/e2088cdecd0417790b39@e2088cdecd0417790b39e46bc04924bdfb034aeafaa7721783858caed601a280": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "The dominant symptoms from an increased",
+      "sha256": "cd9d8f5173aac181c9a6eb6e2043931f7a93dbfffd179caf1a782b22871971b1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "Such patients also may present with",
+          "sha256": "bdf60d4400c5f60578d80cd92036da62b39f75679f926cddde5501ed761fc6c9"
+        }
+      ]
+    },
+    "study/H66s/sentence/e82d73b42b6f0ac94b24@e82d73b42b6f0ac94b243de11590ad6a1c4a28452d7defdb43484a6fefff443d": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Increased blood viscosity raises pulmonary artery",
+      "sha256": "183b146f6c125420297d6eb1a82154e059c781595342beba6a7d5a22d920b021",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "Together these factors can produce cor",
+          "sha256": "3f5d34038ff4007cb5210a1447ffbdb72575f6846abb7b8712b0233d839de2bb"
+        }
+      ]
+    },
+    "study/H66s/sentence/5510976c1c75578f7b4d@5510976c1c75578f7b4d4a80d63bc7a4074aa863379170be7ab291dca1b829bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Polycythemia can be spurious related to",
+      "sha256": "0dd672b106e5df76062809d40276eb8d88e877ff81d47bb91e4b6e4c46ef8ce3"
+    },
+    "study/H66s/sentence/75f4dc4e76aca02e0cf2@75f4dc4e76aca02e0cf276298a5009b1921402c8ad2c703331fdad2ceb7b2232": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Features of the clinical history that",
+      "sha256": "27556728204774eb9adacb27945567b39b619361240598a5cba307ce3ab48300",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "Polycythemia can be spurious related to",
+          "sha256": "0dd672b106e5df76062809d40276eb8d88e877ff81d47bb91e4b6e4c46ef8ce3"
+        }
+      ]
+    },
+    "study/H66s/sentence/26a46b5846bbd8033022@26a46b5846bbd8033022c09948d33e0106588fe7fe2e652679c1eb042e0f19a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Polycythemia can be spurious related to",
+      "sha256": "0dd672b106e5df76062809d40276eb8d88e877ff81d47bb91e4b6e4c46ef8ce3"
+    },
+    "study/H66s/sentence/af06b8c657b48d054f05@af06b8c657b48d054f05582201543a37ae37ee3ec06f55cbf828868bae4481d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Features of the clinical history that",
+      "sha256": "27556728204774eb9adacb27945567b39b619361240598a5cba307ce3ab48300"
+    },
+    "study/H66s/sentence/74cbe4338e8003728a26@74cbe4338e8003728a26638feede2f8d74ff410f108196af97b47b6c2c5bb668": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "The presence of cyanosis or evidence",
+      "sha256": "5aff6ecadd1ba8f3889ed5d6c9db2d1d640cb204e945f4fd62dc3fbd7ec6636a"
+    },
+    "study/H66s/sentence/dfef82e6fa16c9573e22@dfef82e6fa16c9573e228f9ee96f8de947dd3665e9881a4dbe838181e0189a2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "It is also useful to inquire",
+      "sha256": "c36b1ea21839c71ba66f83fd54790b6c9e985139e1b6654ab28c3612bb2b43a0"
+    },
+    "study/H66s/sentence/42b5a14773b6d71b068a@42b5a14773b6d71b068adba2302f995e2afc5e361805135d4ef9eb5db751d34f": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "Patients with polycythemia vera may have",
+      "sha256": "20f884c42ceb4356f7031c730845b0d0eece0f2e6de6cad5ad5b91d3036e40b1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "Peptic ulcer disease is common",
+          "sha256": "e20147ccaf7758b1ff00d8e398655b70e9e00e25226e67ad532928f710ee627e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "Splenomegaly favors polycythemia vera as the",
+          "sha256": "b2196c252eb8c7678d3eb4fb0d6d5ce6a7039c42c72098d18999843124317c9a"
+        }
+      ]
+    },
+    "study/H66s/sentence/027fa0d0263a621b1c6b@027fa0d0263a621b1c6b71c396f915e9cf35685d3b91c6304fb35b6195e7914b": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Tests that support the diagnosis of",
+      "sha256": "fe45d0be6975ebd29872e2c375a95c3e65f6c23414f5eaa92875740ab69668e6"
+    },
+    "study/H66s/sentence/b33be46011fc24c4ffeb@b33be46011fc24c4ffeb4ff766d8aefffee57a4f926b216a95b96dc60d54e712": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "APPROACH TO THE PATIENT Polycythemia As",
+      "sha256": "23b6ff1e01bd835b7b7c33f4819f80a0d4d66748bb6ebd547de9ae62d93d690b"
+    },
+    "study/H66s/sentence/0328251ff3317b6fb1bb@0328251ff3317b6fb1bbf46e43d38c1c7f42672d17e5ac7331f05e90a1ddf462": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7"
+    },
+    "study/H66s/sentence/4137aacd653eac64c026@4137aacd653eac64c0264f84570b5f1173edefa037c8913b29fc0ad4a374e37c": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7"
+    },
+    "study/H66s/sentence/2b5c5fa03d316714854c@2b5c5fa03d316714854c200dd4094073f2d419f2dc05ec26cbec84f9b30dc886": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "It is more common to measure",
+      "sha256": "c37ad0f87fba6f08f959985f5188e8a39b6d93e61e03a45d626f3e8053635744"
+    },
+    "study/H66s/sentence/94af499c7e25be92a506@94af499c7e25be92a506aa48f431808e89ec4c8272d3fedffd5aa0c9c1fd4296": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Patients with low arterial O2 saturation",
+      "sha256": "51d5aef1d70b3362b5e8122f311e947fe3216e43a85f495dca6c3c0f31ac42c4"
+    },
+    "study/H66s/sentence/64f16c3530dd75ba7c8b@64f16c3530dd75ba7c8bb42c9d2569a265904c00eeab0f3511c697082c18b0bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7"
+    },
+    "study/H66s/sentence/485e3885f443639dc13c@485e3885f443639dc13caa1369cd45ca044ca6c5aec2575684bce8881ad8a21b": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "In practice many physicians order EPO",
+      "sha256": "5f79c8fa1b0f00146a9ef3cff06d17701a63298b7528aaf806cc40702ce57d9b"
+    },
+    "study/H66s/sentence/20510efaf047dfcba5a5@20510efaf047dfcba5a575f709e59164545dac034a87782e7c91e91fc3262d38": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7"
+    },
+    "study/H66s/sentence/27b810b715988f824987@27b810b715988f824987538790e273f76d12b1f7de1f99cc38b6a3776b9c45fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If EPO levels are low or",
+      "sha256": "5c01b41a23783a13e80a46c3b89fc1fe54bed6b7ee07678fe50a96625f5eb08f"
+    },
+    "study/H66s/sentence/fae7cce1ef044a65b7fb@fae7cce1ef044a65b7fb6a0c2f09490c59c563457e1dee61c375032b7398ac39": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If EPO levels are low check",
+      "sha256": "fcd1a0035d872b777dbee2a83492671281583bec52482193304c5c713ccac2c8"
+    },
+    "study/H66s/sentence/75faf1b24fa744a6d439@75faf1b24fa744a6d439d700fc52ba21ce5500225229c8f93b86dd4b85fc1693": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "A mutation in JAK2 Val617Phe a",
+      "sha256": "ed2d34d868abca097d0f77266d22abea63068f2714b7d743b4ca44f97a050be8"
+    },
+    "study/H66s/sentence/9082a38c14a25e19aae5@9082a38c14a25e19aae5d8f5e0820ade800d94115ad56e8b1dd04a8242d591fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Many of those without this particular",
+      "sha256": "1ddbec39bc9c16ea8d798c35a9c4264426cb37232475f94700a04afbe8555a5f"
+    },
+    "study/H66s/sentence/27b3deb92e6ee0c059e7@27b3deb92e6ee0c059e72c6f788c991f10a6c75023f02273883ca26167a12baf": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7"
+    },
+    "study/H66s/sentence/98466f21bae7a057fabb@98466f21bae7a057fabbd1fcfd103c80513ba47648ffc27d3344e877a3b7fdd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7"
+    },
+    "study/H66s/sentence/a727a4b5bf36b231b2b4@a727a4b5bf36b231b2b49ccff3c465009c0250391d2860f13ba2fcea1a6d2e9e": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7"
+    },
+    "study/H66s/sentence/ad060c755cf2d7c87979@ad060c755cf2d7c87979f9612ff758935dc7ac75d3381a4d0d019dd72ebf0866": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 452",
+          "firstSix": "452 PART 2 Cardinal Manifestations and",
+          "sha256": "745ae1c2a3b253e4be9bd224d998606e2fc1df4739b1a151e34d4f02eb57090e"
+        }
+      ]
+    },
+    "study/H66s/sentence/ff3aecc5208d0da62434@ff3aecc5208d0da62434a4ad88cc0b6a7318c72f4eadaf4852738aff027c0304": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If serum EPO levels are elevated",
+      "sha256": "5e7612ef8e8501fa594ba41b23387820c70772aa67d087b41b99c0a2912db203"
+    },
+    "study/H66s/sentence/0d58acafb7e3c0442f33@0d58acafb7e3c0442f33de8b6cd2b66fe44a09dab66701100c382f3e36160295": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If serum EPO levels are elevated",
+      "sha256": "5e7612ef8e8501fa594ba41b23387820c70772aa67d087b41b99c0a2912db203"
+    },
+    "study/H66s/sentence/85022905252aa6c4834e@85022905252aa6c4834e511efc5bf25ee04ef7d4f0281b78b5b02940b771b95a": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Patients with low arterial O2 saturation",
+      "sha256": "51d5aef1d70b3362b5e8122f311e947fe3216e43a85f495dca6c3c0f31ac42c4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "Features of the clinical history that",
+          "sha256": "27556728204774eb9adacb27945567b39b619361240598a5cba307ce3ab48300"
+        }
+      ]
+    },
+    "study/H66s/sentence/528d342ed13737d884c1@528d342ed13737d884c1a9f7dd0971b143b236436047fd58c46376c73d4ef690": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Patients with normal O2 saturation who",
+      "sha256": "cede5d8380f15e5c7d40270b77b407ea47047fe236d3fa6b3f52854989576203",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 452",
+          "firstSix": "If carboxyhemoglobin COHb levels are high",
+          "sha256": "b8c0001834ad5344651c0465156af71ce5070d054085fc2fc8455f348ed1c4d8"
+        }
+      ]
+    },
+    "study/H66s/sentence/e3849004580dd66e64c8@e3849004580dd66e64c8c0ec4aaf5af2183224bf545fe40ea793ad65d82f3be9": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Patients with normal O2 saturation who",
+      "sha256": "cede5d8380f15e5c7d40270b77b407ea47047fe236d3fa6b3f52854989576203"
+    },
+    "study/H66s/sentence/94531faf2b3f1cace4b2@94531faf2b3f1cace4b25934e3ab51e7732403ff91f1d6128e1292e836938875": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If carboxyhemoglobin COHb levels are high",
+      "sha256": "b8c0001834ad5344651c0465156af71ce5070d054085fc2fc8455f348ed1c4d8"
+    },
+    "study/H66s/sentence/bbab6eb118376e1e51a4@bbab6eb118376e1e51a4b2978e044f0146ec60559d4e6868d633f1f8b4783357": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Such patients should be urged to",
+      "sha256": "a4943f209a58946e5d4f0ae7b56f5143a6852c74e4bf1e3334ee99231226196d"
+    },
+    "study/H66s/sentence/15ce4990e584ef153001@15ce4990e584ef15300127e526ded99fc176a528272675391e9e923a290bffd9": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Those who cannot stop smoking require",
+      "sha256": "1aedb1b5ee624942439b7349f2256b51494f7a4f281a715a49441a8e4834a34f"
+    },
+    "study/H66s/sentence/47c9d060a4a88496a8fd@47c9d060a4a88496a8fd6d83064d3294816059d9dbf5fb5bae847ae6ec751d21": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Patients with normal O2 saturation who",
+      "sha256": "c954f99cde15357bd2ce364fcb0064f6dcdc908f60a9c8bffd85841888aa8cd2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 451",
+          "firstSix": "The secondary causes are nearly all",
+          "sha256": "c235896287f57798a8255717b9f5e85700ef53141c1297c892bc1907e2514e3d"
+        }
+      ]
+    },
+    "study/H66s/sentence/f1c913cc7b77f77e4061@f1c913cc7b77f77e4061e2bf38abe1fe32eb68f3f33403ac5fe917f274854518": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Further workup is dictated by the",
+      "sha256": "bba873d47dd64ec15cad9cf6c8bf26745f58ffb854d9550ad14874afca2780e4"
+    },
+    "study/H66s/sentence/ace2d8c0f87a7ab226a5@ace2d8c0f87a7ab226a5809dcf7c16899793c018d0a4481f1cf9d9bed53146cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Hepatoma uterine leiomyoma and renal cancer",
+      "sha256": "82fd2caf7cd9b76ce52afe539d2fd7288c1df6f0806640bfb0d01097e66ed8aa"
+    },
+    "study/H66s/sentence/f1c3161a944c746a1400@f1c3161a944c746a1400ba5e9b33f65c0b1e51fc841caf2bb30c986dc6d62d31": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Cerebellar hemangiomas may produce EPO but",
+      "sha256": "0f0b7949ac919fe1b7a569b8864df334d8e424242f6787857076a117db542fb6"
+    },
+    "study/H66s/sentence/2fc4be88c07d4ef9f316@2fc4be88c07d4ef9f31600481f923436add7fe42a2d00bbc55bc8b188b973509": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Cerebellar hemangiomas may produce EPO but",
+      "sha256": "0f0b7949ac919fe1b7a569b8864df334d8e424242f6787857076a117db542fb6"
+    },
+    "study/H66s/sentence/054ba2f605e7610e2243@054ba2f605e7610e224330f4723f78412657d41b2491355ef1eafdc0e1e92b49": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "Elevated red cell count hemoglobin or",
+      "sha256": "c7fb33750632a2f5cf8bc46e3da9c8b3c2b18d790ae2767c460a1d9db4d2d8c7"
+    },
+    "study/H66s/sentence/8ca2cd38e3a04c910ca9@8ca2cd38e3a04c910ca95cf2bd88f596430d655d6626778088b96742ac3de2e0": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If EPO levels are low or",
+      "sha256": "5c01b41a23783a13e80a46c3b89fc1fe54bed6b7ee07678fe50a96625f5eb08f"
+    },
+    "study/H66s/sentence/8ec7611f68e3911d1091@8ec7611f68e3911d1091d4d34332056799ffd96ff83e38caed106b2556fbe9da": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "A mutation in JAK2 Val617Phe a",
+      "sha256": "ed2d34d868abca097d0f77266d22abea63068f2714b7d743b4ca44f97a050be8"
+    },
+    "study/H66s/sentence/6a7dcec9a1c165e5a535@6a7dcec9a1c165e5a535b92782ae172d59b6a0bb990b7cd20e6195d9fa800a0c": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If serum EPO levels are elevated",
+      "sha256": "5e7612ef8e8501fa594ba41b23387820c70772aa67d087b41b99c0a2912db203",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 452",
+          "firstSix": "Patients with low arterial O2 saturation",
+          "sha256": "51d5aef1d70b3362b5e8122f311e947fe3216e43a85f495dca6c3c0f31ac42c4"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 452",
+          "firstSix": "Patients with normal O2 saturation who",
+          "sha256": "cede5d8380f15e5c7d40270b77b407ea47047fe236d3fa6b3f52854989576203"
+        }
+      ]
+    },
+    "study/H66s/sentence/79cbb260097d2d09b0ab@79cbb260097d2d09b0ab0a0785cf6277552daed55ace1bb91d4f2e1a41f07f04": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If carboxyhemoglobin COHb levels are high",
+      "sha256": "b8c0001834ad5344651c0465156af71ce5070d054085fc2fc8455f348ed1c4d8"
+    },
+    "study/H66s/sentence/d87da0acb243b2f6c8b3@d87da0acb243b2f6c8b3afcfbc339bf6a5eea20b7219400ece33699900e7b5e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 451",
+      "firstSix": "The secondary causes are nearly all",
+      "sha256": "c235896287f57798a8255717b9f5e85700ef53141c1297c892bc1907e2514e3d"
+    },
+    "study/H66s/sentence/ce260443b8379d0b003a@ce260443b8379d0b003a0fa0709d0fe7454bb9d43e29ef98332ba243655a964a": {
+      "source": "Harrison 22e",
+      "locator": "p. 450",
+      "firstSix": "Since the kidney is the primary",
+      "sha256": "f5aeb9207ac52c565ce4c75e1773781f5f2c3a613104158c7ac68b8d5585616a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 450",
+          "firstSix": "While anemia is almost always present",
+          "sha256": "7ba34001515086730549b0e170e713e363d62f8ddfe976fef895492b2ae628dd"
+        }
+      ]
     }
   },
   "corrections": {
@@ -462481,8 +463893,8 @@
       "change": "b191a172eb4d53f8b6618ab41d60034aab8dc39078122f7b093b5bc07c48ed7f"
     },
     "study/H66s": {
-      "issue": "prose-2512/s32/H66s",
-      "change": "667714e2c239ecbb930ea8e164edd151a73e7ca2c0e417b93443b3633327ea5d"
+      "issue": "U2-H66s",
+      "change": "ffde3b7a2cfe008e58f6a0c140bd09ffa202df376165c298e4434eeab9d5c483"
     },
     "study/H67s": {
       "issue": "prose-2512/s23/H67s",
