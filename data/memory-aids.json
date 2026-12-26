@@ -1433,8 +1433,8 @@
           {
             "title": "",
             "items": [
-              "Document alertness first: altered arousal skews cognitive testing and signals an almost always treatable underlying medical illness.",
-              "Coma needs bilateral hemisphere or brainstem dysfunction; hyperarousal most often reflects toxic-metabolic or withdrawal states."
+              "Document alertness first. Altered arousal skews cognitive testing and signals an almost always treatable medical illness.",
+              "Coma needs both hemispheres or the brainstem to fail. Hyperarousal most often reflects a toxic-metabolic or withdrawal state."
             ]
           }
         ],
@@ -1449,8 +1449,9 @@
           {
             "title": "",
             "items": [
-              "Orbitofrontal dysfunction disinhibits, dorsolateral causes distractibility, and medial frontal causes apathy; Parkinson disease may flex posture while progressive supranuclear palsy extends rigidly.",
-              "Book table prints rest tremor 3–5 hertz and action or intention 10–15 hertz (current consensus: rest 4–7, essential 6–10, intention under 5 hertz); asterixis drops limb tone suddenly."
+              "Years of symmetric hand tremor with head tremor and a normal exam otherwise: essential tremor. Give a beta-blocker. Asked in 2021.",
+              "Orbitofrontal damage disinhibits, dorsolateral damage distracts, and medial frontal damage causes apathy.",
+              "Trap: the book's table gives intention tremor as 10 to 15 Hz. Now it is below 5 Hz."
             ]
           }
         ],
@@ -1472,9 +1473,9 @@
           {
             "title": "",
             "items": [
-              "Check hearing and vision first; repetition stays normal in transcortical aphasias, pure anomia, and thalamic aphasia, versus impaired in Broca, Wernicke, conduction, and global.",
-              "Global impairs all; spoken comprehension stays good in Broca and transcortical motor aphasia, but is abnormal in Wernicke, transcortical sensory, mixed, and thalamic.",
-              "In locked-in syndrome (bilateral pontine lesions), intellect stays intact via eye blinks; akinetic mutism sits alert-eyed yet inert from frontal or midbrain injury."
+              "Halting words, good understanding and failed repetition: nonfluent, Broca aphasia. Asked in 2023. Again in 2024.",
+              "Accurate repetition with little spontaneous speech is transcortical motor aphasia. Asked in 2026.",
+              "Basilar occlusion can lock a patient in, and akinetic mutism can be taken for coma. Asked in 2022. Again in 2026."
             ]
           }
         ],
@@ -1517,7 +1518,7 @@
             "title": "",
             "items": [
               "Prefer a ten-word delayed recall over three words to beat primacy and recency.",
-              "Clues may aid frontal-basal ganglia retrieval deficits, not hippocampal-thalamic storage amnesia; count only exact date answers."
+              "Cues may help a retrieval deficit (frontal lobe, basal ganglia), but not a storage amnesia (hippocampus, thalamus)."
             ]
           }
         ],
@@ -1526,14 +1527,15 @@
       },
       {
         "title": "Executive and informant screens",
-        "mnemonic": "Eighteen animals keep a healthy zoo. Under fourteen warns you.",
+        "mnemonic": "Eighteen animals keep a healthy zoo. A tiny clock plans badly, and a half clock neglects.",
         "page": "140–141",
         "groups": [
           {
             "title": "",
             "items": [
+              "The MoCA question about the shared category of two things tests abstract thinking. Asked in 2026.",
               "Tiny clocks show poor planning, half-clocks show neglect.",
-              "Montreal Cognitive Assessment scores twenty-six or higher of thirty normally, adding one point for twelve or fewer school years; Mini-Cog has little bias."
+              "A MoCA of 26 or more is normal. Add 1 point for 12 years of education or fewer."
             ]
           }
         ],
@@ -1555,9 +1557,9 @@
           {
             "title": "",
             "items": [
-              "Delusions, including Capgras impostor beliefs, outnumber formal thought disorders in neurologic psychosis; new thought or insight loss prompts searching for brain or psychiatric disease.",
-              "Charles Bonnet syndrome pairs vision loss with complex visual hallucinations and intact insight; dementia with Lewy bodies features early formed children or animals.",
-              "Alzheimer brings poor insight and, later, vaguer visual hallucinations; taste or smell ones suggest seizures or medial temporal tumors; right parietal lesions deny deficits."
+              "Poor vision, a near-normal MoCA and seeing things that are not there: Charles Bonnet syndrome. Asked in 2025.",
+              "Dementia with Lewy bodies features early, formed hallucinations of children or animals.",
+              "Taste or smell hallucinations suggest seizures or a medial temporal tumor."
             ]
           }
         ],
@@ -1579,9 +1581,9 @@
           {
             "title": "",
             "items": [
-              "Test smell with coffee or vanilla, never ammonia; papilledema blurs discs, glaucoma widens cups.",
-              "Opioids constrict pupils except meperidine, which dilates like anticholinergics; Argyll Robertson pupils accommodate without light response; isolated sixth-nerve palsy may signal raised intracranial pressure.",
-              "Trigeminal ophthalmic division senses the cornea so both facial nerves blink; mandibular branch chews; trigeminal neuralgia triggers usually in mandibular or maxillary zones."
+              "A lesion of the trigeminal nerve disturbs the corneal reflex. Asked in 2024.",
+              "An isolated sixth-nerve palsy may signal raised intracranial pressure.",
+              "Opioids constrict the pupils, except meperidine, which dilates them."
             ]
           }
         ],
@@ -1603,9 +1605,9 @@
           {
             "title": "",
             "items": [
-              "Peripheral facial palsy paralyzes forehead and eye closure, whereas central spares the forehead; stapedius branch damage causes hyperacusis.",
-              "Conductive loss puts bone over air and Weber to the bad ear; peripheral vertigo typically causes nausea and horizontal or horizontal-rotatory nystagmus.",
-              "Reduced gag can age normally, unlike frank accessory weakness; tongue deviates toward its lesion, and tongue fasciculations are lower motor neuron (book misprints upper)."
+              "A face that wakes up crooked, with a peripheral palsy: the eye on that side closes poorly. Asked in 2024.",
+              "In nerve deafness, air conduction stays better than bone conduction, though both are reduced.",
+              "Trap: tongue fasciculations are a lower motor neuron finding."
             ]
           }
         ],
@@ -1632,8 +1634,9 @@
           {
             "title": "",
             "items": [
-              "Distal weakness fits peripheral neuropathy and proximal fits primary muscle disease; distract with window-washing circles to feel Parkinson cogwheel rigidity or Gegenhalten resistance.",
-              "In the Hoover test for functional weakness, voluntary hip extension is weak while involuntary extension is normal when flexing the opposite hip against resistance."
+              "An arm that moves only against gravity and a leg that does not move: arm 3/5, leg 0/5. Asked in 2025.",
+              "Distal weakness fits peripheral neuropathy, and proximal weakness fits muscle disease.",
+              "Hoover test for functional weakness: hip extension is weak on request but normal when the other hip flexes against resistance."
             ]
           }
         ],
@@ -1660,9 +1663,9 @@
           {
             "title": "",
             "items": [
-              "Small fibers carry pain and temperature. Large fibers carry vibration. A proprioceptive Romberg sway corrects when the eyes are open.",
-              "Cerebellar lesions cause dysmetria, dysdiadochokinesia, hypotonia, wide-based ataxia, and coarse irregular intention tremor worsening in the terminal third of a movement.",
-              "Parkinson festinates, sensory ataxia slaps high, spastic circumducts."
+              "A wide base, eyes on the feet and unsteadiness on looking away: diabetic neuropathy. Asked in 2021.",
+              "Cerebellar lesions give dysmetria, wide-based ataxia and intention tremor.",
+              "Parkinson disease festinates, sensory ataxia slaps high, and a spastic leg circumducts."
             ]
           }
         ],
@@ -1678,15 +1681,15 @@
       },
       {
         "title": "Frontal release signs",
-        "mnemonic": "Parkinson keeps blinking when the glabella is tapped.",
+        "mnemonic": "A grasp that will not let go is frontal. Parkinson keeps blinking when the glabella is tapped.",
         "page": "147–148",
         "groups": [
           {
             "title": "",
             "items": [
-              "Lateralized hyperreflexia, spasticity, and Babinski signal contralateral pyramidal upper motor neuron disease; spondylosis turns from early hyperreflexia to late root loss.",
-              "Sucking reflects frontal or diffuse dysfunction. The palmomental reflex may be normal unless it is unilateral or does not fatigue. Persistent glabellar blinking marks Parkinson and other basal ganglia disease.",
-              "Two-point discrimination, graphesthesia, and stereognosis localize to the contralateral parietal lobe once primary sensation is intact; finish with bruits, pulses, and postural pressures."
+              "The grasp reflex points to frontal lobe damage. Asked in 2025.",
+              "The palmomental reflex may be normal unless it is unilateral or does not fatigue.",
+              "Lateralized hyperreflexia, spasticity and Babinski sign signal disease of the opposite pyramidal tract."
             ]
           }
         ],
@@ -1708,9 +1711,9 @@
           {
             "title": "",
             "items": [
-              "Dementia impairs cognition in a clear sensorium; delirium alters consciousness and often worsens at night.",
-              "Frontotemporal dementia brings early disinhibition, apathy, and dietary changes, sparing visuospatial and calculation skills; Lewy bodies may mix fluctuations, formed visual hallucinations, and parkinsonism.",
-              "Delirium usually stems from drugs like anticholinergics, benzodiazepines, or opioids, infection, head injury, or metabolic illness, predisposed by advanced age, dementia, and sensory loss."
+              "Dementia impairs cognition in a clear sensorium. Delirium alters consciousness and often worsens at night.",
+              "Frontotemporal dementia brings early disinhibition, apathy and dietary changes. Lewy bodies mix fluctuations, formed visual hallucinations and parkinsonism.",
+              "Delirium usually comes from drugs (anticholinergics, benzodiazepines, opioids), infection, head injury or metabolic illness."
             ]
           }
         ],
@@ -1913,9 +1916,9 @@
           {
             "title": "",
             "items": [
-              "Compare life expectancy (LE) against time to benefit (TTB): encourage if LE exceeds TTB, skip if shorter, let patient values drive if close.",
-              "Most cancer-screening trials excluded adults over 75, so estimate life expectancy from age quartiles and validated mortality calculators, not age alone.",
-              "Harms hit first: false positives and overdiagnosis (under 25% of ductal carcinoma in situ progresses in 5–10 years); harmful testing in dementia requires assent."
+              "With a life expectancy under 10 years, colorectal screening brings no benefit. Asked in 2022.",
+              "Compare life expectancy with the time to benefit. Encourage if it is longer, skip if it is shorter, and let the patient's values decide if it is close.",
+              "Harms hit first: false positives and overdiagnosis. Under 25% of ductal carcinoma in situ progresses in 5 to 10 years."
             ]
           }
         ],
@@ -1937,9 +1940,9 @@
           {
             "title": "",
             "items": [
-              "Mammography needs about 11 years to prevent 1 death per 1,000 screened, while serious complications strike about 1 in 1,000 from the start.",
-              "Randomized trials show 27% relative mortality drop at ages 50–69, with no trials >75; biennial 10-year false positives hit 14%–27% at 75+ (nearly double annually).",
-              "In one study, overdiagnosis rose from 12%–29% stopping at 74 to 32%–48% at 90, so the authors keep biennial screening for healthy women likely to outlive the wait."
+              "Mammography is recommended when life expectancy is over 9.5 years. Asked in 2024.",
+              "Above age 75, no study proves that routine mammography prevents death. Asked in 2020.",
+              "Mammography needs about 11 years to prevent 1 death per 1,000 screened, while serious complications strike about 1 in 1,000 from the start."
             ]
           }
         ],
@@ -1966,9 +1969,9 @@
           {
             "title": "",
             "items": [
-              "Stool testing needs ~10 years to prevent 1 death per 1,000 screened; ~1 in 10 guaiac fecal occult blood tests (FOBT) is false positive.",
-              "Colonoscopy risks per 1,000: 1 perforation, 3 serious bleeds, 12 cardiorespiratory events, 1 death; confirm willingness for follow-up before any stool test.",
-              "Guidelines screen 45–75, individualize 76–85 by health and prior screening, and discourage screening after 85; never-screened healthy adults may gain most."
+              "Stool testing needs about 10 years to prevent 1 death per 1,000 screened. About 1 in 10 guaiac tests is a false positive.",
+              "Colonoscopy risks per 1,000: 1 perforation, 3 serious bleeds, 12 cardiorespiratory events, 1 death. Before a stool test, confirm that the patient would go on to one.",
+              "Screen at 45 to 75, individualize at 76 to 85, and not after 85. Healthy adults never screened before may gain most."
             ]
           }
         ],
@@ -1995,8 +1998,8 @@
           {
             "title": "",
             "items": [
-              "Hearing screens: a single question, the whisper test (fail under half of 3–6 words), the handheld audioscope (most accurate), or the Hearing Handicap Inventory Screening Version.",
-              "A positive office screen or reported difficulty triggers referral to an audiologist for formal audiometry (the diagnostic step, not the screen).",
+              "Hearing screening starts with a brief office test, not with a full audiologist's test. Asked in 2024.",
+              "Office tests: a single question, the whisper test (fail under half of 3 to 6 words), the handheld audioscope (most accurate), or a hearing handicap questionnaire.",
               "Diabetes: screen with fasting plasma glucose or hemoglobin A1c every 2 to 3 years, yearly if high risk."
             ]
           }
@@ -2019,9 +2022,9 @@
           {
             "title": "",
             "items": [
-              "Cervix: stopping needs an adequate negative history with the last test within 5 years; postmenopausal false positives are common (positive predictive value <1%).",
-              "Lung: in one low-dose computed tomography trial 96% of positives were false; screen only those fit for curative treatment, from 55 to 74–80 by society.",
-              "Prostate: prostate-specific antigen benefit is small and takes >10 years; authors advise against routine screening (some allow 55–69 shared choice, most advise against >70)."
+              "Cervix: stop only after an adequate negative history, with the last test within 5 years. False positives are common after menopause.",
+              "Lung: 96% of positives were false in one low-dose CT trial. Screen only those fit for curative treatment.",
+              "Prostate: the benefit of PSA is small and takes over 10 years. The authors advise against routine screening."
             ]
           }
         ],
@@ -2036,9 +2039,9 @@
           {
             "title": "",
             "items": [
-              "Intensive glycemic control brings serious hypoglycemia now and vascular benefit only years later, so de-intensify when life is short.",
-              "Starting antihypertensives appears to raise hip-fracture risk in the first 45 days through orthostatic hypotension and falls, before stroke benefit accrues.",
-              "Statins act fastest after a recent myocardial infarction; in primary prevention myalgia, rhabdomyolysis and cost come long before benefit."
+              "Tight glucose control brings serious hypoglycemia now and vascular benefit only years later. De-intensify when life is short.",
+              "Starting a blood pressure drug appears to raise the risk of hip fracture in the first 45 days, before any stroke benefit.",
+              "Statins act fastest after a recent heart attack. In primary prevention muscle harm and cost come long before the benefit."
             ]
           }
         ],
@@ -2060,9 +2063,9 @@
           {
             "title": "",
             "items": [
-              "Vaccines carry low risk, so nearly all older adults need pneumococcal, annual influenza, and zoster shots; meningococcal is only for specific risks, not age.",
-              "Book: conjugate vaccine first, then polysaccharide; also vaccinate below 65 with smoking, diabetes, or chronic lung disease.",
-              "Current practice (Israel): single 20-valent pneumococcal conjugate vaccine from age 65 (or 18 at risk), or ≥1 year after prior pneumococcal shots."
+              "A very old patient with COPD needs influenza vaccine, and the 13-valent and the 23-valent vaccine once each. Asked in 2023.",
+              "When an earlier dose is in doubt, vaccinating again is allowed. Asked in 2020.",
+              "Now in Israel: one 20-valent dose from age 65 (or 18 at risk), at least 1 year after earlier pneumococcal shots."
             ]
           }
         ],
@@ -2094,9 +2097,9 @@
           {
             "title": "",
             "items": [
-              "Influenza: yearly from >6 months (high-dose or adjuvanted may boost response at 65+); Guillain–Barré syndrome risk is an estimated 1–2 excess cases per million.",
-              "One acellular pertussis dose (book: after 65 if none since 19) replaces a tetanus-diphtheria booster; respiratory syncytial vaccine once from 60 (18–59 at risk).",
-              "Zoster (30% lifetime risk): recombinant vaccine is advised from 50 even after the live vaccine, which prevented only 38% of zoster and 67% of neuralgia."
+              "Vaccinate the wife of a zoster patient too: it lowers her risk of postherpetic neuralgia. Asked in 2020.",
+              "Meningococcal vaccine is for older adults with risk factors, not for all of them. Asked in 2022.",
+              "Influenza vaccine every year. High-dose or adjuvanted vaccine may boost the response from 65. Guillain–Barré syndrome adds an estimated 1 to 2 cases per million."
             ]
           }
         ],
@@ -2123,9 +2126,9 @@
           {
             "title": "",
             "items": [
-              "Food: track weight and use Mini Nutritional Assessment or Malnutrition Screening Tool, not albumin; encourage Mediterranean diet and avoid unnecessary diet restrictions.",
-              "Feet: by 75, 1 in 3 men and 1 in 2 women are inactive; aim for 30 moderate minutes on 5 days a week, with flexibility, stretching and balance work alongside strength and endurance training.",
-              "Friends and Feelings: social ties act behaviorally, psychologically, and physiologically; screen depression (older than 55: 2% major, 14% symptoms) with Patient Health Questionnaire."
+              "Food: track the weight and use a nutrition screen, not albumin. Encourage a Mediterranean diet and avoid needless diet restrictions.",
+              "Feet: aim for 30 moderate minutes on 5 days a week. Add flexibility, stretching and balance work to strength and endurance training.",
+              "Friends and Feelings: social ties matter. Screen for depression with the Patient Health Questionnaire. Over age 55, 2% have major depression and 14% symptoms."
             ]
           }
         ],
@@ -2140,9 +2143,9 @@
           {
             "title": "",
             "items": [
-              "For alcohol dependence, refer for formal treatment and consider a trial of naltrexone.",
-              "Overweight (body mass index 25 to under 30) does not appear to raise mortality, while weight cycling does, so aim for slow, steady loss with activity.",
-              "Prescription-drug misuse exceeds illicit use; avoid benzodiazepines (only short-term for specific indications) and taper gradually after >30 days of daily use."
+              "On a long list of sedating drugs, reduce the benzodiazepine clonazepam first. Asked in 2026.",
+              "Overweight (body mass index 25 to under 30) does not appear to raise mortality, but weight cycling does. Aim for slow, steady loss with activity.",
+              "For alcohol dependence, refer for formal treatment and consider a trial of naltrexone."
             ]
           }
         ],
@@ -2164,9 +2167,9 @@
           {
             "title": "",
             "items": [
-              "Nursing-home baseline: over half need toileting, bathing, or transfer help; nearly half have dementia; over half take 9 or more routine drugs.",
-              "Like palliative care, weigh 3 factors: time to benefit versus limited life expectancy, short-term harms, and competing medical priorities.",
-              "Confirm willingness for downstream workup, seek caregiver consent and dementia assent, de-intensify drugs such as tight glycemic control, and still vaccinate."
+              "Over half of residents need help with toileting, bathing or transfers, nearly half have dementia, and over half take 9 or more routine drugs.",
+              "Weigh the time to benefit against life expectancy, short-term harms, and competing medical priorities.",
+              "Ask first whether the patient would accept a further workup. Still vaccinate, and relax tight glucose control."
             ]
           }
         ],
@@ -2187,9 +2190,9 @@
           {
             "title": "",
             "items": [
-              "Ministry of Health screens: yearly fecal occult blood test at 50–75, biennial mammography 50–74; hearing goes family doctor, ear, nose, and throat, then audiometry.",
-              "Zoster (Shingrix, two doses) is advised from 50 and covered from 65 (from 18 if immunocompromised), with a family-doctor prescription and referral.",
-              "Give influenza yearly from 65, and the coronavirus disease 2019 vaccine from 65 and in geriatric facilities, in autumn alongside influenza."
+              "Fecal occult blood test every year at 50 to 75. Mammography every two years at 50 to 74.",
+              "Zoster vaccine: advised from 50, and covered by the health basket from 65.",
+              "Influenza vaccine every year from 65, with the COVID-19 vaccine in autumn."
             ]
           }
         ],
@@ -2668,7 +2671,7 @@
       },
       {
         "title": "ED delirium screening",
-        "mnemonic": "In the 4AT, clearly abnormal alertness alone scores 4. On the RASS, drowsy means eye contact for over 10 seconds.",
+        "mnemonic": "No history, no CAM. A positive quick screen is not yet delirium.",
         "page": "210–211",
         "groups": [
           {
@@ -2730,7 +2733,7 @@
       },
       {
         "title": "ED elder abuse screening",
-        "mnemonic": "Elder abuse is a hidden epidemic, usually unrecognized.",
+        "mnemonic": "Abuse without a bruise: suspect neglect, admit and report.",
         "page": "213–214",
         "groups": [
           {
@@ -2795,7 +2798,7 @@
       },
       {
         "title": "Israeli geriatric ED data",
-        "mnemonic": "Age multiplies emergency doors; Internal Medicine takes the lion's share.",
+        "mnemonic": "The older the patient, the more often the emergency door opens.",
         "groups": [
           {
             "title": "",
@@ -3851,15 +3854,15 @@
     "22s": [
       {
         "title": "Aging PK and PD",
-        "mnemonic": "Blame a pill for any new ill.",
+        "mnemonic": "Blame a pill for any new ill. With more fat, clonazepam lingers.",
         "page": "301–303",
         "groups": [
           {
             "title": "",
             "items": [
-              "With any new symptom, consider an adverse drug event. Older people take about three times as many prescriptions as younger people. In one survey, almost 75% did not tell their physician about unconventional treatments, including herbals.",
-              "Absorption stays largely unchanged, while higher body fat widens lipid-soluble drug distribution, liver cytochrome P450 metabolism drops, and kidney clearance falls.",
-              "Older adults may be more sensitive to benzodiazepines, opioids and warfarin. Older women may be even more sensitive to some drugs. Short-acting benzodiazepines and zolpidem may carry the same fall risk as long-acting ones."
+              "Drug absorption stays almost unchanged with age. Asked in 2020.",
+              "Clonazepam lasts longer because the proportion of body fat rises. Asked in 2021.",
+              "Trap: short-acting benzodiazepines and zolpidem may carry the same fall risk as long-acting ones."
             ]
           }
         ],
@@ -3886,9 +3889,9 @@
           {
             "title": "",
             "items": [
-              "The Beers Criteria have five lists. Version 2 of STOPP, the Screening Tool of Older Persons potentially inappropriate Prescriptions, has 80 criteria.",
-              "Cumulative anticholinergic burden brings confusion, dry mouth, constipation, falls, and urinary retention; measure with Drug Burden Index or Anticholinergic Risk Scale.",
-              "Studies suggest that Beers drugs are only a very small fraction of the drugs behind emergency adverse events. Three drug classes carry the highest risk. They are anticoagulants (bleeding), opioids (delirium) and insulin (hypoglycemia)."
+              "Taper the clonazepam first. Clonidine is the blood pressure drug to avoid. Asked in 2026.",
+              "Warfarin is not the drug to start for atrial fibrillation or venous clots, unless nothing else suits. Asked in 2025.",
+              "Proton pump inhibitors can bring fractures, C. difficile and kidney failure. They do not worsen COPD. Asked in 2022."
             ]
           }
         ],
@@ -3945,9 +3948,9 @@
           {
             "title": "",
             "items": [
-              "A prescribing cascade misreads a drug side effect as new disease; map the timeline, then stop, lower, or switch the culprit.",
-              "Calcium channel blockers can cause edema, which leads to a loop diuretic. Antipsychotics can cause parkinsonism, which leads to an anti-Parkinson drug. So can metoclopramide. With typical antipsychotics or clozapine, anti-Parkinson therapy was started more than five times as often.",
-              "Cholinesterase inhibitors can trigger urge incontinence. The anticholinergic given for it may counter the cognitive benefit. Hydrochlorothiazide can lead to anti-gout therapy. Nonsteroidal anti-inflammatory drugs can lead to antihypertensives."
+              "New urinary incontinence on rivastigmine: consider stopping the rivastigmine. Asked in 2023.",
+              "Levodopa then furosemide is no cascade. A calcium channel blocker, edema and then furosemide is one. Asked in 2023.",
+              "Donepezil, then incontinence, then fesoterodine is a prescribing cascade. Asked in 2022."
             ]
           }
         ],
@@ -3973,15 +3976,15 @@
       },
       {
         "title": "Underuse and BP targets",
-        "mnemonic": "Too much and too little are both errors. Below 140, go gently with the frail.",
+        "mnemonic": "Too much and too little are both errors, often in the same patient.",
         "page": "306–308",
         "groups": [
           {
             "title": "",
             "items": [
-              "Overprescribing and underprescribing coexist in more than 40% of older adults in some studies. Weigh remaining life expectancy, the time until benefit and the goals of care.",
-              "Caution with systolic blood pressure below 140 millimeters of mercury in age over 80, moderate-to-severe frailty, cognitive impairment, orthostasis, or falls.",
-              "Nearly half of nursing-home residents take nine or more drugs. Antipsychotics raise mortality in dementia. Of fatal or life-threatening adverse drug events, 70% may be preventable."
+              "Overprescribing and underprescribing coexist in more than 40% of older adults in some studies.",
+              "Weigh remaining life expectancy, the time until benefit and the goals of care.",
+              "Underused treatments include those for heart failure, heart attack, fractures, atrial fibrillation and depression."
             ]
           }
         ],
@@ -3991,15 +3994,15 @@
       },
       {
         "title": "Sex dosing and reconciliation",
-        "mnemonic": "Trials leave out the frail.",
+        "mnemonic": "Every handover is a drug review. Women get half the zolpidem.",
         "page": "309–312",
         "groups": [
           {
             "title": "",
             "items": [
-              "Following every guideline would give a hypothetical 79-year-old with several diseases 12 drugs. Trials have often left out frail older adults. Fewer than 5% of COVID-19 investigators had planned a sex-disaggregated analysis. The zolpidem dose for women is now half of the dose for men.",
-              "Pharmacoepidemiology catches rare or delayed harms and functional outcomes in frail populations; propensity scores, homogeneous restriction, and crossover designs help control confounding.",
-              "Review all medications at important health transitions. Changes caused adverse events in 20% of transfers from hospital to a nursing home. In one study, 25% of older adults had an adverse event after discharge home. Try non-drug care first, such as gentle exercise for pain. An example for dementia behaviors is a structured bedtime routine."
+              "Review all medications at care transitions. Changes caused adverse events in 20% of transfers from hospital to nursing home.",
+              "The recommended zolpidem dose for women is now half.",
+              "Try non-drug care first, such as gentle exercise for pain or a structured bedtime routine in dementia."
             ]
           }
         ],
@@ -4015,9 +4018,9 @@
           {
             "title": "",
             "items": [
-              "DRUGS blends sex-and-gender care: Discuss goals, Review bottles and herbals, Use tools, Geriatric matching, and Stop or taper when harms exceed benefits.",
-              "Avoid inertia and momentum; in one small study, select nursing-home residents with normal systolic function and sinus rhythm stopped digoxin safely at 2 months.",
-              "Generally avoid drugs targeting hemoglobin A1c below 7.5% in most older adults; target 7%–7.5% if healthy, or 8%–9% with multiple comorbidities and shorter survival."
+              "Digoxin for years without heart failure, now dehydrated: reassess it and consider tapering off. Asked in 2026.",
+              "Stop drugs that harm the appetite. Tube feeding sometimes requires chemical or physical restraint. Asked in 2020.",
+              "Generally avoid drugs to push hemoglobin A1c below 7.5% in most older adults."
             ]
           }
         ],
@@ -4043,15 +4046,14 @@
       },
       {
         "title": "Israeli med review",
-        "mnemonic": "Review new, renewal, discharge; six pills earn geriatric skill, seventy-two trims the bill.",
+        "mnemonic": "Six regular drugs earn a geriatrician's look.",
         "page": null,
         "groups": [
           {
             "title": "",
             "items": [
               "Ministry of Health Circular 3/2013 mandates review at new prescriptions, renewals, and discharge, recommends annual review, and covers over-the-counter drugs and supplements.",
-              "Taking ≥6 regular drugs, recurrent falls, or new unexplained functional decline are indications for a National Health Basket geriatric consultation via family physician referral.",
-              "Check Drug Registry and Kol Habriut for alternatives and copayments; adults aged 72 or older and income-supplement pension recipients receive drug discounts."
+              "Taking ≥6 regular drugs, recurrent falls, or new unexplained functional decline are indications for a National Health Basket geriatric consultation via family physician referral."
             ]
           }
         ],
@@ -5072,7 +5074,7 @@
       },
       {
         "title": "Postoperative ward care",
-        "mnemonic": "Get up early, and take the catheter out the next morning.",
+        "mnemonic": "Get up early, and take the catheter out the next morning. A shoulder that nobody can move is frozen.",
         "page": "378–379",
         "groups": [
           {
@@ -5519,7 +5521,7 @@
             "title": "",
             "items": [
               "Even at a steady weight, visceral fat rises and muscle may fall up to 45% by the eighth decade, faster after 65.",
-              "Bed rest for 1–2 weeks wastes muscle despite adequate food; rebuild with protein plus resistance training, not nutrition alone."
+              "Bed rest for 1 to 2 weeks wastes muscle despite adequate food. Rebuild with protein plus resistance training, not with nutrition alone."
             ]
           }
         ],
@@ -5536,7 +5538,8 @@
             "title": "",
             "items": [
               "Medications, Emotion (depression), Alcohol or anorexia, Late-life paranoia, Swallowing trouble, Oral health, No money.",
-              "Wandering (dementia), Hormones (thyroid, diabetes), Enteric malabsorption, Eating help needed, Low-salt or low-cholesterol diets, Social isolation."
+              "Wandering (dementia), Hormones (thyroid, diabetes), Enteric malabsorption, Eating help needed, Low-salt or low-cholesterol diets, Social isolation.",
+              "Levetiracetam can cause loss of appetite. Asked in 2022."
             ]
           }
         ],
@@ -5558,8 +5561,8 @@
           {
             "title": "",
             "items": [
-              "Hazzard's normal BMI is 19–25 (guidelines 18.5–24.9); central obesity: waist ≥89 cm in women, ≥102 cm in men.",
-              "Mortality is J-shaped, higher below BMI 19; after 65, fat may cushion falls and raise estrone, protecting bone."
+              "Hazzard's normal BMI is 19 to 25. Central obesity is a waist of 89 cm or more in women and 102 cm in men.",
+              "Mortality is J-shaped, higher below a BMI of 19. In old age fat may cushion falls and protect bone."
             ]
           }
         ],
@@ -5575,7 +5578,8 @@
           {
             "title": "",
             "items": [
-              "Sarcopenic obesity (heavy frame, little muscle) carries especially high disability risk; dieting alone strips muscle and bone.",
+              "Obesity raises the risk of urinary incontinence. Asked in 2021.",
+              "Sarcopenic obesity (heavy frame, little muscle) carries an especially high risk of disability. Dieting alone strips muscle and bone.",
               "Pair 1100–1300 kcal/day and ≥1.0 g/kg protein with endurance plus resistance exercise, losing ≤0.9 kg a week toward about 10%."
             ]
           }
@@ -5615,8 +5619,8 @@
           {
             "title": "",
             "items": [
-              "Without documented deficiency, supplements prevent no heart disease, cancer, or dementia; beta-carotene, vitamin E, and selenium can harm.",
-              "Eye vitamins slightly slowed macular degeneration progression, not onset; omega-3 added nothing."
+              "Without a documented deficiency, supplements prevent no heart disease, cancer or dementia. Beta-carotene, vitamin E and selenium can harm.",
+              "Eye vitamins slightly slowed macular degeneration, but did not prevent it. Omega-3 added nothing."
             ]
           }
         ],
@@ -5632,9 +5636,9 @@
           {
             "title": "",
             "items": [
-              "Vitamin B12 below 200 pg/mL (200–350 borderline) usually reflects food-cobalamin malabsorption; neuropathy can occur without anemia, so check before folate.",
+              "Vitamin B12 below 200 pg/mL usually reflects food-cobalamin malabsorption. Neuropathy can occur without anemia, so check it before giving folate.",
               "Without symptoms, give it by mouth, 1 mg daily. With symptoms, give it intramuscularly, 1000 µg several times over days to weeks, then monthly.",
-              "Prefer food calcium (~300 mg per cup of milk); dietary calcium also lowers oxalate stone risk."
+              "Prefer calcium from food, about 300 mg per cup of milk. It also lowers the risk of oxalate stones."
             ]
           }
         ],
@@ -5644,15 +5648,15 @@
       },
       {
         "title": "Nutritional screening and albumin",
-        "mnemonic": "Scales tell intake; cytokines sink albumin",
+        "mnemonic": "Today's weight hides the loss, so ask for the usual weight.",
         "page": "406, 422–424",
         "groups": [
           {
             "title": "",
             "items": [
-              "A single body mass index hides recent loss, so ask the usual weight. A loss of 5% or more within 3 months, or 10% or more within 6 months to 3 years, is a warning.",
-              "Albumin (~20 days) and prealbumin (2–3 days) fall with inflammation; prealbumin should rise ≥20 mg/L a week on adequate feeding without inflammation.",
-              "In one study, inpatients eating under half their needs had sevenfold mortality; measure intake daily."
+              "With a low-normal BMI, ask about recent weight loss and check the albumin. Asked in 2024.",
+              "A single body mass index hides recent loss, so ask the usual weight.",
+              "Inpatients who ate under half their needs had sevenfold mortality. Measure the intake daily."
             ]
           }
         ],
@@ -5675,7 +5679,8 @@
             "title": "",
             "items": [
               "Two of six criteria diagnose malnutrition: low intake, weight loss, muscle loss, fat loss, fluid accumulation, weak grip.",
-              "Starvation often reverses with usual intake. Cachexia may not reverse with refeeding. Depression, gastrointestinal disease and cancer are the most common causes. About 25% of cases stay unexplained at first, so watch actively."
+              "Starvation often reverses with usual intake. Cachexia may not reverse with refeeding.",
+              "Depression, gastrointestinal disease and cancer are the most common causes. About 25% of cases stay unexplained at first, so watch actively."
             ]
           }
         ],
@@ -5691,14 +5696,14 @@
       },
       {
         "title": "Managing oral undernutrition",
-        "mnemonic": "Verify the weight, free the plate, sip Plus between",
+        "mnemonic": "Check the weight, free the plate, and feed by mouth before the tube.",
         "page": "406, 425–428",
         "groups": [
           {
             "title": "",
             "items": [
-              "First verify the loss, then check whether intake is adequate. Low intake points to access, mouth, mood or drugs. Normal intake points to malabsorption or catabolic disease.",
-              "Honor goals, lift diet restrictions, fortify favorite foods, add company; tube-feed only when oral intake fails."
+              "Verify the loss, then ask whether intake is adequate. Low intake points to access, mouth, mood or drugs. Normal intake points to malabsorption or catabolic disease.",
+              "Honor the goals, lift diet restrictions, fortify favorite foods and add company. Tube-feed only when oral intake fails."
             ]
           }
         ],
@@ -5714,15 +5719,15 @@
       },
       {
         "title": "Appetite stimulants and anabolics",
-        "mnemonic": "Megestrol adds fat, clots, and adrenal flatness",
+        "mnemonic": "Megestrol adds fat, water and clots.",
         "page": "428–429",
         "groups": [
           {
             "title": "",
             "items": [
-              "Avoid megestrol and cyproheptadine: gain is mostly fat, and megestrol adds clots, fluid retention, and deaths.",
-              "Stop megestrol by week 8 if no effect (adrenal suppression beyond 8–12 weeks); mirtazapine lacks evidence without depression.",
-              "Growth hormone raised intensive care and heart failure deaths; oxandrolone risks hepatitis and fluid retention and is contraindicated in breast or prostate cancer."
+              "Avoid megestrol and cyproheptadine. The gain is mostly fat, and megestrol adds clots, fluid retention and deaths.",
+              "Stop megestrol by week 8 if it has no effect. Mirtazapine lacks evidence without depression.",
+              "Growth hormone raised deaths in intensive care and heart failure. Oxandrolone risks hepatitis and is contraindicated in breast or prostate cancer."
             ]
           }
         ],
@@ -5743,9 +5748,9 @@
           {
             "title": "",
             "items": [
-              "Advanced dementia: hand-feed, not tube-feed; tubes add agitation, restraints, and pressure ulcers without better survival.",
-              "Skip appetite stimulants and calorie shakes: in the cited review (mostly cancer and AIDS trials), megestrol gave 1 extra weight gain per 12 treated and 1 extra death per 23.",
-              "Review the whole drug regimen before prescribing, and remove appetite-suppressing drugs."
+              "For loss of appetite and weight in very old age, stop the drugs that reduce appetite. Asked in 2020.",
+              "Advanced dementia: feed by hand, not by tube. Tubes add agitation, restraints and pressure ulcers without better survival.",
+              "Skip appetite stimulants and calorie shakes. Megestrol gave 1 extra weight gain per 12 treated and 1 extra death per 23, mostly in cancer and AIDS trials."
             ]
           }
         ],
@@ -5767,8 +5772,9 @@
           {
             "title": "",
             "items": [
-              "Confirm position by x-ray; check residuals only with symptoms (investigate >250 mL, hold >500 mL).",
-              "Formulas are at most 70% to 80% water. Add 300 to 400 mL of water per °C of fever. Flush with warm water, not cola, and hold feeds for 15 minutes around ciprofloxacin."
+              "Confirm the position by x-ray. Check residuals only with symptoms: investigate above 250 mL, hold above 500 mL.",
+              "Formulas are at most 70% to 80% water. Add 300 to 400 mL of water per °C of fever.",
+              "Flush with warm water, not cola, and hold feeds for 15 minutes around ciprofloxacin."
             ]
           }
         ],
@@ -5784,9 +5790,9 @@
           {
             "title": "",
             "items": [
-              "Insulin drives phosphate, potassium, and magnesium into cells during early feeding, while sodium and water retention can bring on heart failure.",
-              "Start low and advance gradually; for the first three days check weight, glucose, and electrolytes and give thiamine.",
-              "Refeeding lowers rather than raises calcium; hypercalcemia in a bed-bound patient suggests prolonged immobilization or excess parenteral calcium."
+              "With the first tube feeds, phosphate shifts into the cells. Potassium falls and glucose rises too. Asked in 2023. Again in 2020.",
+              "Start low and advance gradually. For the first three days check weight, glucose and electrolytes, and give thiamine.",
+              "Insulin drives phosphate, potassium, and magnesium into cells during early feeding, while sodium and water retention can bring on heart failure."
             ]
           }
         ],
@@ -5807,14 +5813,15 @@
       },
       {
         "title": "Parenteral nutrition timing",
-        "mnemonic": "Well-nourished waits a week; sixty percent sets you free",
+        "mnemonic": "The well-nourished can wait a week for the vein.",
         "page": "432–435",
         "groups": [
           {
             "title": "",
             "items": [
-              "Well-nourished intensive care patients wait a week for parenteral nutrition (sooner if severely malnourished); stop once oral or enteral intake exceeds 60%.",
-              "Use a peripherally inserted central catheter short-term, or a tunneled line long-term. Confirm the position by x-ray first. Start at 25 to 50 mL/h. Give insulin intravenously."
+              "Well-nourished intensive care patients can wait a week for parenteral nutrition, severely malnourished ones less.",
+              "Use a peripherally inserted central catheter short-term, or a tunneled line long-term. Confirm the position by x-ray first.",
+              "Start at 25 to 50 mL/h. Give insulin intravenously."
             ]
           }
         ],
@@ -5836,8 +5843,8 @@
           {
             "title": "",
             "items": [
-              "Up to half of hip-fracture patients are malnourished; oral supplements cut complications and stay; nasal tube feeds do not improve survival.",
-              "In chronic obstructive pulmonary disease, 20%–70% are malnourished; oral support improves strength and lung function."
+              "Up to half of hip-fracture patients are malnourished. Oral supplements cut complications and stay, but nasal tube feeds do not improve survival.",
+              "In chronic obstructive pulmonary disease, 20% to 70% are malnourished. Oral support improves strength and lung function."
             ]
           }
         ],
@@ -7499,13 +7506,14 @@
     "39s": [
       {
         "title": "Homeostenosis and allostasis",
-        "mnemonic": "Homeostenosis narrows the lane; allostatic load resets the baseline.",
+        "mnemonic": "Homeostenosis narrows the lane: steady at rest, off the road at a small push.",
         "page": "575–578",
         "groups": [
           {
             "title": "",
             "items": [
-              "Homeostenosis narrows the capacity to cope with stress, so normal resting function hides low reserve. A challenge may then cause delayed recovery, disability or death."
+              "Homeostenosis is a narrowing tolerance range: small challenges now upset the balance. Asked in 2026.",
+              "Normal resting function hides the low reserve. A challenge may then cause delayed recovery, disability or death."
             ]
           }
         ],
@@ -7543,8 +7551,9 @@
           {
             "title": "",
             "items": [
-              "Resting sympathetic nerve activity and plasma norepinephrine rise with age, epinephrine varies, and resting cortisol is inconsistently reported as unchanged or raised.",
-              "Stress triggers higher, longer norepinephrine and cortisol surges because central feedback and peripheral alpha- and beta-adrenergic receptor responses are blunted."
+              "At rest, sympathetic activity and norepinephrine rise with age. Resting cortisol is reported as unchanged or raised.",
+              "Under stress norepinephrine and cortisol rise higher and for longer, because feedback and receptor responses are blunted.",
+              "The aging bladder senses its filling less, and the detrusor contracts more weakly. Asked in 2025."
             ]
           }
         ],
@@ -7566,8 +7575,9 @@
           {
             "title": "",
             "items": [
+              "After a long lie in very old age, the main cause is weaker heat production by shivering. Asked in 2025.",
               "Always use a low-reading thermometer. Check thyroid-stimulating hormone to exclude myxedema coma. Think also of sepsis, hypoglycemia, sedative drugs, malnutrition and cold rooms.",
-              "Stages (degrees Celsius): 32 to 35 early, 28 to below 32 advanced, below 28 near death; electrocardiograms may show specific Osborn J waves."
+              "Stages: 32 to 35°C early, 28 to below 32°C advanced, below 28°C near death. Electrocardiograms may show specific Osborn J waves."
             ]
           }
         ],
@@ -7583,14 +7593,15 @@
       },
       {
         "title": "Hypothermia rewarming",
-        "mnemonic": "Handle like glass, warm from the core, wait on insulin.",
+        "mnemonic": "Handle like glass and warm from the core. Leave a beating heart alone.",
         "page": "583–584",
         "groups": [
           {
             "title": "",
             "items": [
-              "Handle gently because cold hearts fibrillate easily; avoid chest compressions or pacemakers while spontaneous heartbeat and breathing persist, and avoid central lines due to cardiac irritability.",
-              "Passively rewarm mild hypothermia at 32 to 35 degrees Celsius; below 32 degrees Celsius, use active core rewarming, most practically warm peritoneal dialysis."
+              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis.",
+              "Handle gently and avoid central lines, because cold hearts fibrillate easily.",
+              "Trap: no chest compressions or pacemaker while the patient still has a heartbeat and breathes."
             ]
           }
         ],
@@ -7606,8 +7617,8 @@
           {
             "title": "",
             "items": [
-              "Aging delays sweating and blunts skin vasodilatation; anticholinergics inhibit sweating, diuretics deplete volume, and neuroleptics risk neuroleptic malignant syndrome.",
-              "Cool rapidly with cold water, ice packs, or evaporation, consider cool intravenous fluids over oral hydration (aspiration risk), and monitor continuously against overshoot."
+              "Cool rapidly with cold water, ice packs or evaporation, and watch for overshoot. Prefer cool intravenous fluids to drinking, because of aspiration.",
+              "Aging delays sweating and blunts skin vasodilatation. Anticholinergics, diuretics and neuroleptics add to the risk."
             ]
           }
         ],
@@ -7617,14 +7628,14 @@
       },
       {
         "title": "Orthostasis and glucose aging",
-        "mnemonic": "Healthy elders stand steady, dine steady, yet clear sugar slowly.",
+        "mnemonic": "Healthy elders stand steady, yet clear sugar slowly.",
         "page": "581, 585–586",
         "groups": [
           {
             "title": "",
             "items": [
-              "Significant orthostatic hypotension is rare in healthy older adults; reduced baroreceptor sensitivity and ventricular compliance unmask drops during frailty, disease, or polypharmacy.",
-              "Glucose clears much more slowly after a load, while recovery from hypoglycemia stays adequate in healthy aging unless drugs or illness interfere."
+              "A large orthostatic drop is rare in healthy older adults. Frailty, disease or many drugs unmask it.",
+              "Glucose clears much more slowly after a load. Recovery from hypoglycemia stays adequate unless drugs or illness interfere."
             ]
           }
         ],
@@ -7640,8 +7651,8 @@
           {
             "title": "",
             "items": [
-              "Lower body water, glomerular filtration rate, and thirst magnify osmolality swings; vasopressin rises for hyperosmolality yet responds poorly to hypovolemia.",
-              "Syndrome of inappropriate antidiuretic hormone is the commonest cause. A chronic case may seem quiet at 120 to 125, yet below 115 it virtually always causes symptoms."
+              "Less body water, filtration and thirst magnify the swings of osmolality. Vasopressin answers well to osmolality and poorly to volume loss.",
+              "Inappropriate antidiuretic hormone is the commonest cause of low sodium. Below 115 mmol/L it virtually always causes symptoms."
             ]
           }
         ],
@@ -7657,8 +7668,9 @@
           {
             "title": "",
             "items": [
-              "High urine osmolality means impaired free-water excretion; low urine sodium below 20 to 40 millimoles per liter points to hypovolemia unless diuretics confound.",
-              "Selective serotonin reuptake inhibitors, small-cell lung cancer, and head trauma cause euvolemic inappropriate antidiuretic hormone; primary adrenal insufficiency causes saline-responsive hypovolemia."
+              "Confusion on escitalopram with a very dilute urine means too much water, not inappropriate antidiuretic hormone. Asked in 2021.",
+              "High urine osmolality means impaired free-water excretion. Urine sodium below 20 to 40 mmol/L points to hypovolemia, unless diuretics confound.",
+              "SSRIs, small-cell lung cancer and head trauma cause inappropriate ADH without volume loss. Primary adrenal insufficiency causes hypovolemia that answers to saline."
             ]
           }
         ],
@@ -7697,8 +7709,9 @@
           {
             "title": "",
             "items": [
-              "Up to 30 percent of nursing-home patients develop hypernatremia during hospital admission from blunted thirst, immobility, diarrhea, uncontrolled diabetes, or diabetes insipidus.",
-              "Give 0.9 percent saline first if hypotensive; otherwise replace deficit using 0.45 water fraction, limiting sodium fall to about 8 to 10 millimoles per liter daily."
+              "Dehydration, high sodium and low pressure: the first liter is 0.9% saline. Asked in 2025.",
+              "Up to 30% of nursing-home patients develop a high sodium during a hospital admission. Blunted thirst, immobility, diarrhea and diabetes bring it on.",
+              "Once stable, estimate the deficit with a water fraction of 0.45. Limit the sodium fall to about 8 to 10 mmol/L a day."
             ]
           }
         ],
@@ -7714,14 +7727,14 @@
       },
       {
         "title": "Aging sodium balance",
-        "mnemonic": "Paradoxical salt: high peptide, sluggish conservation, sneaky labs.",
+        "mnemonic": "The old kidney holds on to salt too late.",
         "page": "588–589",
         "groups": [
           {
             "title": "",
             "items": [
-              "Atrial natriuretic peptide rises while renin and aldosterone fall, yet salt-sensitive hypertension increases and kidneys conserve sodium too slowly during depletion.",
-              "Check morning cortisol, renin, and aldosterone for saline-responsive hypotension even without hyperkalemia; use fludrocortisone for isolated deficiency and spot edema-causing drugs."
+              "Renin and aldosterone fall with age, so the kidney saves sodium too slowly during a loss.",
+              "Low pressure that answers to saline: check morning cortisol, renin and aldosterone, even without a high potassium."
             ]
           }
         ],
@@ -7737,8 +7750,8 @@
           {
             "title": "",
             "items": [
-              "Anticholinergics trigger altered cognition, dry mouth, constipation and urinary retention. One proposed reason is a more permeable blood-brain barrier in old age. Muscarinic receptors also lose their ability to be upregulated.",
-              "Neuroleptics trigger rigidity, poverty of movement, and tardive dyskinesia while acute dystonia stays rare; early mobilization and exercise help even frail residents."
+              "Anticholinergics trigger altered cognition, dry mouth, constipation and urinary retention. A more permeable blood-brain barrier in old age is one proposed reason.",
+              "Neuroleptics bring rigidity, poverty of movement and tardive dyskinesia, but rarely acute dystonia. Early mobilization and exercise help even frail residents."
             ]
           }
         ],
@@ -8564,7 +8577,7 @@
       },
       {
         "title": "Sleep apnea treatment",
-        "mnemonic": "Mild dementia can wear the mask. A weak heart gets no servo-ventilation.",
+        "mnemonic": "A sleepy driver needs the mask. A jaw splint needs teeth. A weak heart gets no servo-ventilation.",
         "page": "649–650",
         "groups": [
           {
@@ -8861,7 +8874,7 @@
       },
       {
         "title": "Vestibular dizziness subtypes",
-        "mnemonic": "Ménière muffles the low tones. Acoustic neuroma attacks the high ones.",
+        "mnemonic": "Turn the head and it spins: positional vertigo. Ménière muffles the low tones, acoustic neuroma the high ones.",
         "page": "670, 673–674",
         "groups": [
           {
@@ -9879,7 +9892,7 @@
     "50s": [
       {
         "title": "Disablement framework and mobility tiers",
-        "mnemonic": "NAV: Nonambulatory transfers, Ambulatory walks, Vigorous has reserve.",
+        "mnemonic": "Same legs, another house: the place makes the disability.",
         "page": "741–742",
         "groups": [
           {
@@ -10022,7 +10035,7 @@
       },
       {
         "title": "Clinical mobility triage and biomechanical differential",
-        "mnemonic": "Foot drop means weak dorsiflexors. Pelvic drop means weak abductors opposite.",
+        "mnemonic": "Hesitant is Parkinson, wide is cerebellum or nerves, weaving is the inner ear.",
         "page": "751–755",
         "groups": [
           {
@@ -10039,7 +10052,7 @@
       },
       {
         "title": "Mobility rehabilitation and care of the immobile patient",
-        "mnemonic": "A light touch steadies sway. Bed rest is almost never indicated.",
+        "mnemonic": "Parkinson drugs speed the walk but do not steady it. Bed rest is almost never indicated.",
         "page": "755–756",
         "groups": [
           {
@@ -11101,7 +11114,7 @@
       },
       {
         "title": "Stroke recovery and spasticity",
-        "mnemonic": "Cannot walk, but sits and moves the leg within 72 hours? Walks by 6 months. Repair peaks at one to three months.",
+        "mnemonic": "Sling the sore shoulder. Test the silent swallow. Spare the useful stiff leg.",
         "page": "831",
         "groups": [
           {
@@ -11573,7 +11586,7 @@
       },
       {
         "title": "Alzheimer criteria and biomarkers",
-        "mnemonic": "Alzheimer disease is silent for 20 years or more.",
+        "mnemonic": "Alzheimer disease is silent for 20 years or more. Now one Core 1 test is enough to name it.",
         "page": "861–862",
         "groups": [
           {
@@ -12704,7 +12717,7 @@
       },
       {
         "title": "Antidepressants and Beers rules",
-        "mnemonic": "Cap citalopram, drop paroxetine, check sodium, don't stack three brain-active drugs.",
+        "mnemonic": "Don't stack three brain-active drugs. The benzodiazepine goes first. A thiazide lifts lithium.",
         "page": "929–931",
         "groups": [
           {
@@ -13611,7 +13624,7 @@
       },
       {
         "title": "Geriatric epilepsy and head injury",
-        "mnemonic": "A lobar bleed points to amyloid. Even a trivial fall can leave a subdural.",
+        "mnemonic": "A knock on the head can change the mood. Alzheimer can bring seizures early.",
         "groups": [
           {
             "title": "",
@@ -14129,9 +14142,9 @@
           {
             "title": "",
             "items": [
-              "Palliative care fits any diagnosis or stage alongside curative therapy; hospice serves limited life expectancy without aiming to shorten or prolong life.",
-              "Balance prolonging life, preserving or restoring function, limiting harm, and relieving symptoms; all clinicians provide primary care while interprofessional teams co-manage complex needs.",
-              "Israel Ministry of Health Circular 30/2009 places 24-hour home hospice and palliative care in the statutory health maintenance organization (HMO) health basket."
+              "Palliative care fits any diagnosis or stage alongside curative therapy. Hospice serves limited life expectancy.",
+              "Hospice does not aim to shorten or prolong life.",
+              "In Israel, palliative and hospice care are in the health basket, with home hospice around the clock."
             ]
           }
         ],
@@ -14146,9 +14159,9 @@
           {
             "title": "",
             "items": [
-              "Metastatic non-small-cell lung cancer: early care was associated with better quality of life, less depression, and longer survival.",
-              "Many outcomes reached significance only in the fourth month. Starting at diagnosis, not 3 months later, raised 1-year survival (63% against 48%). Noncancer trials saw fewer hospitalizations and symptoms. Dementia results were least promising.",
-              "In nursing-home dementia, last-month hospice is associated with fewer hospital deaths and more opioid treatment of pain."
+              "In lung cancer with a spinal metastasis, palliative care now can improve quality of life and prolong it. Asked in 2026.",
+              "Starting at diagnosis, not 3 months later, raised 1-year survival (63% against 48%).",
+              "Noncancer trials saw fewer hospitalizations and symptoms. Dementia results were least promising."
             ]
           }
         ],
@@ -14170,9 +14183,9 @@
           {
             "title": "",
             "items": [
-              "For dementia behavioral symptoms, take five steps: specify behavior and severity, find triggers, remove them, try non-drug care, then targeted drugs last for safety.",
-              "Avoid antipsychotics first-line; in one nursing-home cluster trial, stepwise pain treatment starting with acetaminophen (opioids for nonresponders) reduced behavioral symptoms.",
-              "Use Pain Assessment in Advanced Dementia (PAINAD, 0-10) when self-report fails, scoring breathing, negative vocalization, facial expression, body language, and consolability."
+              "Advanced dementia carries a heavy load of physical symptoms, no less than cancer does. Asked in 2021.",
+              "Severe dementia with restlessness: rate the pain with PAINAD. Asked in 2023.",
+              "Find and remove the triggers, try non-drug care, and keep targeted drugs for last. Antipsychotics are not first-line."
             ]
           }
         ],
@@ -14199,9 +14212,9 @@
           {
             "title": "",
             "items": [
-              "Offer oral assisted feeding: tubes fail to improve survival, quality of life, aspiration, nutrition, or ulcer healing, and associate with pressure ulcers and restraints.",
-              "Suspected urinary tract infections rarely meet criteria and treatment suggests no survival gain; aspiration pneumonia antibiotics associate with survival (any route) without improving comfort.",
-              "Intravenous therapy and hospitalization associate with greatest pneumonia discomfort; prioritize opioids, fans, and acetaminophen for comfort, plus early proxy talks on terminal prognosis."
+              "Tube feeding raises the risk of pressure ulcers. Offer assisted oral feeding. Asked in 2025.",
+              "Antibiotics for aspiration pneumonia go with longer survival, not more comfort. Asked in 2025.",
+              "Opioids, fans and acetaminophen can increase comfort. Proxies who understand the terminal prognosis mean fewer burdensome interventions."
             ]
           }
         ],
@@ -14228,9 +14241,9 @@
           {
             "title": "",
             "items": [
-              "Pre-frailty (1-2 criteria) suits prevention; early frailty (3 criteria) responds best to intervention, where nutrition appears effective only alongside resistance exercise.",
-              "Severe frailty (4-5 criteria, low cholesterol and albumin) signals high 6-12 month mortality where intensive rehabilitation may harm; consider palliation (trial if unsure).",
-              "Even without one terminal illness, severe frailty and multimorbidity limit prognosis; apply five steps: preferences, evidence limits, prognosis, feasibility, and optimizing therapies."
+              "Pre-frailty suits prevention. Early frailty responds best, and nutrition appears effective only alongside resistance exercise.",
+              "In severe frailty, intensive rehabilitation may harm.",
+              "With multimorbidity, weigh preferences, evidence limits, prognosis and feasibility before optimizing therapies."
             ]
           }
         ],
@@ -14245,9 +14258,9 @@
           {
             "title": "",
             "items": [
-              "Disparities stem mainly from clinician bias and system barriers, not patient preferences; use a trained medical interpreter, not family.",
-              "Lesbian, gay, bisexual, and transgender (LGBT) older adults risk late presentation, hiding identity in care, personal-care abuse, and silent mourning; include lavender families.",
-              "Legally appoint a chosen surrogate for name, pronouns, and gender-concordant care, plus separate post-death authority over remains because proxy power ends at death."
+              "Disparities stem mainly from clinician bias and system barriers. Use a trained medical interpreter, not family.",
+              "Lesbian, gay, bisexual, and transgender (LGBT) patients may hide their identity to get long-term care.",
+              "Trap: proxy power ends at death, so authority over the remains needs a separate appointment."
             ]
           }
         ],
@@ -14262,9 +14275,9 @@
           {
             "title": "",
             "items": [
-              "Skip prevention whose time to benefit exceeds life expectancy; prognostic indices may beat clinician estimates.",
-              "Ask permission, give ranges or best-worst-common scenarios, name emotion, and use therapeutic silence; this does not worsen anxiety or depression.",
-              "Surrogates are often more optimistic (faith, strength, appearance): explain your clinical factors and ask how they shaped their view."
+              "Ask permission, give ranges or scenarios, name emotion, and use therapeutic silence.",
+              "Skip prevention whose time to benefit exceeds life expectancy.",
+              "Surrogates are often more optimistic. Explain your clinical factors and ask how they shaped their view."
             ]
           }
         ],
@@ -14279,9 +14292,9 @@
           {
             "title": "",
             "items": [
-              "Advance care planning is ongoing at any stage; it reduces surrogate distress without losing hope.",
-              "Three roles: a proxy names who decides, a living will states future wishes, and portable clinician orders direct current life-sustaining care across settings.",
-              "Healthy adults focus on choosing a proxy. With predictable decline, discuss tracheostomy or dialysis. Serious illness may need actual decisions. Near death, consider deactivating defibrillators."
+              "A proxy names who decides, a living will states future wishes, and portable clinician orders direct current care.",
+              "Advance care planning reduces surrogate distress without losing hope.",
+              "Near death, consider deactivating defibrillators."
             ]
           }
         ],
@@ -14296,9 +14309,8 @@
           {
             "title": "",
             "items": [
-              "ICARE guides code-status talks: Introduce, ask Care goals, Align by reflecting, Recommend natural death or cardiopulmonary resuscitation (CPR) with permission, and Explore mismatches.",
-              "Metastatic cancer, sepsis, or multiple organ failure are associated with worse in-hospital CPR outcomes.",
-              "Address Total Pain (physical, psychological, social, spiritual); screen spiritual needs with FICA (Faith, Importance, Community, Address)."
+              "ICARE: Introduce, ask Care goals, Align by reflecting, Recommend with permission, and Explore mismatches.",
+              "FICA screens spiritual needs: Faith, Importance, Community, Address."
             ]
           }
         ],
@@ -14312,9 +14324,9 @@
           {
             "title": "",
             "items": [
-              "Gauge dyspnea by self-report rather than oximetry; pair a fan and pursed-lip breathing with cause-directed therapy, and start a laxative with every opioid.",
-              "Long-term oxygen prolongs survival in hypoxic chronic obstructive pulmonary disease. Without hypoxia, air relieves dyspnea as well as oxygen. In renal failure, morphine-3-glucuronide causes neurotoxicity.",
-              "Noisy breathing near death rarely troubles the patient: reassure family, reposition, and trial an antimuscarinic only if it distresses the patient (NICE NG31, not the book)."
+              "Noisy breathing near death rarely troubles the patient: reassure the family and reposition.",
+              "Try an antimuscarinic only if the noise distresses the patient (NICE, not the book).",
+              "Gauge dyspnea by self-report rather than oximetry."
             ]
           }
         ],
@@ -14328,8 +14340,7 @@
           {
             "title": "",
             "items": [
-              "In idiopathic pulmonary fibrosis (IPF), antifibrotics slow decline without reversing scars, may not promptly ease symptoms, and cause gastrointestinal side effects.",
-              "Integrate palliative assessment for dyspnea, cough, distress, and caregiver needs from diagnosis, referring to specialist palliative care when usual team capacity is exceeded."
+              "In idiopathic pulmonary fibrosis, add palliative care early in the disease. Asked in 2022."
             ]
           }
         ],
@@ -14345,14 +14356,14 @@
       },
       {
         "title": "Israeli dementia PEG law",
-        "mnemonic": "Six months feeds both; two weeks keeps fluids, bans acute or final PEG",
+        "mnemonic": "The dying are fed. In the final stage fluids go on. No new tube is placed then.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Under Israel's Dying Patient Act, dying means incurable illness with up to 6 months; final stage adds multi-organ failure with up to 2 weeks.",
-              "Incapacitated dying patients receive food and fluids unless medically contraindicated; in final stage, withhold food per wishes, yet keep fluids unless causing suffering or harm.",
-              "Prefer slow oral feeding first; percutaneous endoscopic gastrostomy (PEG) is preferred over permanent nasogastric (NG) tubes, yet banned in acute illness or final stage."
+              "A dying patient with advanced dementia: continue oral comfort feeding, and add intravenous fluids if needed. Asked in 2020.",
+              "A gastrostomy (PEG) is preferred to a lasting nasogastric tube. None is placed in acute illness or the final stage.",
+              "In the final stage, fluids continue unless the physician finds that they cause suffering or harm."
             ]
           }
         ],
@@ -14584,7 +14595,7 @@
       },
       {
         "title": "Spine blocks, fractures, and joint injections",
-        "mnemonic": "If a nerve block takes away 80% of the pain, burn the nerve.",
+        "mnemonic": "Old spines break on bending more than on falling. No cement for a patient who bleeds.",
         "page": "1065–1067",
         "groups": [
           {
@@ -14626,9 +14637,8 @@
           {
             "title": "",
             "items": [
-              "Screen for symptoms routinely in every comprehensive geriatric assessment. In a national study, 28% had three or more. With a 10-item tool, the average was 3.7 and one-third had five or more.",
-              "In that cohort, fatigue (48%) led nonpain symptoms; in a 318-adult housecalls study, 43% reported severe burden from one or more symptoms.",
-              "In 754 adults' last year of life, restricting symptoms stayed fairly constant at 20% at first. They rose from 27% about 5 months before death to 57% in the last month."
+              "Screen for symptoms routinely in every comprehensive geriatric assessment.",
+              "In the last year of life, restricting symptoms rose from 27% about 5 months before death to 57% in the last month."
             ]
           }
         ],
@@ -14644,33 +14654,25 @@
           {
             "title": "",
             "items": [
-              "Breathlessness leads in chronic obstructive pulmonary disease (COPD, 97%), congestive heart failure (88%), and dementia (46%, ahead of constipation 40% and pain 39%).",
-              "Fatigue leads in chronic kidney disease (88%, sleep disturbance 82%, anorexia 55%) and acquired immunodeficiency syndrome (AIDS, 73%, pain 69%, dry mouth 54%).",
-              "Pain leads in cancer (84%, fatigue 69%, anorexia 66%); dry mouth hits 85% in COPD."
+              "Breathlessness leads in chronic obstructive pulmonary disease (COPD, 97%) and congestive heart failure (88%).",
+              "Fatigue leads in chronic kidney disease (88%). Pain leads in cancer (84%)."
             ]
           }
         ],
         "source": "Hazzard 8e, Figure 69-1, p1072",
-        "tested": [
-          {
-            "sitting": "2024-May",
-            "number": 77,
-            "questionId": "mcq-04041334b8bb59711f917744"
-          }
-        ],
+        "tested": [],
         "revisionGroup": "Symptom burden"
       },
       {
         "title": "Symptom assessment tools",
-        "mnemonic": "Edmonton's nine, Brief's ten, Memorial's many, Denmark's dozens.",
+        "mnemonic": "Edmonton asks nine, Brief asks ten, Memorial asks too many.",
         "page": "1072",
         "groups": [
           {
             "title": "",
             "items": [
-              "Brief Symptom Inventory: 10 common symptoms, developed in 1,000 community-dwelling older adults.",
-              "Borrowed from oncology: Edmonton Symptom Assessment Scale rates 9 symptoms (0 to 10), while 32-item Memorial Symptom Assessment Scale's length can hinder clinic use.",
-              "Danish 36-symptom tool (100,000 adults aged 20 and older): mean 5.4 symptoms, one more per added comorbid condition."
+              "Edmonton Symptom Assessment Scale rates 9 symptoms (0 to 10). The 32-item Memorial scale's length can hinder clinic use.",
+              "Brief Symptom Inventory: 10 common symptoms, developed in 1,000 community-dwelling older adults."
             ]
           }
         ],
@@ -14686,9 +14688,8 @@
           {
             "title": "",
             "items": [
-              "Generalized fatigue ranges from 5% to almost 70% with the measure, the population, the time of day and the cut point. It is associated with decreased function and higher mortality.",
-              "In 492 older primary care patients, \"Do you feel tired most of the time?\" identified a 1.5 to almost twofold higher 10-year mortality risk.",
-              "The Brief Fatigue Inventory (9 items, past 24 hours) is used mainly in cancer. Fatigability ties fatigue to a defined task, such as a 5-minute treadmill test. It is harder to use in routine practice."
+              "In older primary care patients, \"Do you feel tired most of the time?\" identified a 1.5 to almost twofold higher 10-year mortality risk.",
+              "The Brief Fatigue Inventory (9 items, past 24 hours) is used mainly in cancer."
             ]
           }
         ],
@@ -14704,9 +14705,9 @@
           {
             "title": "",
             "items": [
-              "History covers onset (sudden or gradual), daily pattern, modifiers, impact on function and relationships, sleep, medications, and systematic depression screening.",
-              "Biopsychosocial model: obesity, depression, loneliness, social isolation, and spiritual distress may also shape fatigue.",
-              "Physical causes include electrolyte disturbances, anemia, infection, occult malignancy, hepatitis, polymyalgia rheumatica, human immunodeficiency virus; new fatigue may signal myocardial infarction or heart failure."
+              "Ask about onset, daily pattern, sleep and medications, and screen systematically for depression.",
+              "Look for electrolyte disturbances, anemia, infection, occult malignancy and polymyalgia rheumatica.",
+              "Trap: new fatigue may signal myocardial infarction or heart failure."
             ]
           }
         ],
@@ -14722,9 +14723,9 @@
           {
             "title": "",
             "items": [
-              "Functional training, counseling, sleep hygiene, and vitamin D3 (if deficient) show some promise; protein, thyroid in subclinical hypothyroidism, and male testosterone do not.",
-              "Antidepressants may help, but avoid strongly anticholinergic agents; nonpharmacologic multicomponent plans work best overall for fatigue and breathlessness.",
-              "In palliative care, methylphenidate or modafinil may be considered, but data are mixed (methylphenidate raised blood pressure and heart rate); do not use psychostimulants in cardiovascular disease or arrhythmias, and donepezil lacked benefit."
+              "Functional training, counseling, sleep hygiene, and vitamin D3 (if deficient) show some promise.",
+              "In palliative care, methylphenidate or modafinil may be considered, but data are mixed.",
+              "Trap: do not use psychostimulants in cardiovascular disease or arrhythmias."
             ]
           }
         ],
@@ -14740,9 +14741,8 @@
           {
             "title": "",
             "items": [
-              "Community dyspnea prevalence ranges 17% to 62%; in one hospice survey, 24% without known cardiopulmonary disease experienced dyspnea.",
-              "Three mechanisms: effort (obstruction or restriction), weakness (multiple sclerosis, amyotrophic lateral sclerosis), and ventilation-perfusion mismatch (heart failure, pulmonary embolism; book adds anemia).",
-              "Self-report is the best dyspnea measure because breathlessness does not always correlate with hypoxia, hypercarbia, or tachypnea."
+              "Effort means obstruction or restriction. Weakness means multiple sclerosis. Mismatch means heart failure or pulmonary embolism.",
+              "Self-report is the best dyspnea measure, because breathlessness does not always correlate with hypoxia, hypercarbia, or tachypnea."
             ]
           }
         ],
@@ -14764,9 +14764,7 @@
           {
             "title": "",
             "items": [
-              "Medical Research Council (MRC) grade 1 occurs only on strenuous exercise; grade 2 with hurrying on level ground or walking up a slight hill.",
-              "Grade 3 walks slower than peers, stopping after 1.6 kilometers or 15 minutes; grade 4 stops after about 91 meters or a few minutes.",
-              "Grade 5 is housebound or breathless undressing; the modified MRC scale (mMRC) numbers the same five grades 0 to 4."
+              "Grade 5 is too breathless to leave the house, or breathless when undressing."
             ]
           }
         ],
@@ -14783,7 +14781,7 @@
             "title": "",
             "items": [
               "Start nonpharmacologic measures first-line alongside drugs, not after they fail, while still treating the underlying cause.",
-              "Fan on the face, energy conservation, pursed-lip breathing, prolonged exhalation, posture change, mindfulness, relaxation, guided imagery, and distraction (music, television, reading)."
+              "Fan on the face, energy conservation, pursed-lip breathing, prolonged exhalation, posture change, relaxation and distraction."
             ]
           }
         ],
@@ -14799,9 +14797,9 @@
           {
             "title": "",
             "items": [
-              "Long-term oxygen in hypoxic COPD and, in a subset of patients with COPD, bilevel positive airway pressure can improve quality of life and survival.",
-              "Fewer than half of dyspneic advanced-cancer patients are hypoxic; without hypoxia, nasal room air relieved dyspnea as well as nasal oxygen.",
-              "In 200 mostly older advanced-cancer adults, noninvasive ventilation cut dyspnea and morphine need versus oxygen, though more stopped for mask intolerance and anxiety."
+              "In COPD with low oxygen saturation, oxygen improves quality of life and prolongs life. Asked in 2022.",
+              "Without hypoxemia, air flow relieves dyspnea as well as oxygen does. CPAP does not suit an unconscious, dying patient. Asked in 2024.",
+              "Noninvasive ventilation can help relieve symptoms in advanced lung cancer with COPD. Asked in 2021."
             ]
           }
         ],
@@ -14832,15 +14830,13 @@
       },
       {
         "title": "Opioids for breathlessness",
-        "mnemonic": "Treat the cause first. In bad kidneys, morphine-3-glucuronide brings twitches and pain on touch.",
+        "mnemonic": "An opioid eases the breath but can dull the mind.",
         "page": "1074",
         "groups": [
           {
             "title": "",
             "items": [
-              "Treat underlying cause first (beta-agonist for COPD, diuretic for heart failure) before calling dyspnea at rest or minimal exertion refractory.",
-              "Opioids may help refractory dyspnea, though results versus control are inconsistent, and decreased mental functioning may be unacceptable to some older patients.",
-              "Morphine-3-glucuronide (M3G) accumulates in renal insufficiency, common in older adults, and causes neurotoxicity: hyperalgesia, allodynia, and myoclonus."
+              "Opioids may help refractory dyspnea, but decreased mental functioning may be unacceptable to some older patients."
             ]
           }
         ],
@@ -14856,9 +14852,9 @@
           {
             "title": "",
             "items": [
-              "Multimorbidity (two or more conditions) is the norm in older adults; higher symptom burden is associated with doubled mortality and reduced quality of life.",
-              "Nonsteroidal anti-inflammatory drugs (NSAIDs) often worsen heart failure or hypertension; opioids may worsen confusion in cognitive impairment.",
-              "In a prescribing cascade, drug side effects prompt extra drugs like proton pump inhibitors for NSAIDs; opioids routinely require preventive laxatives or bowel stimulants."
+              "In palliative care, ask about constipation every day. Asked in 2021.",
+              "NSAIDs often worsen heart failure or hypertension. Opioids may worsen confusion in cognitive impairment.",
+              "Opioids routinely require preventive laxatives or bowel stimulants."
             ]
           }
         ],
@@ -14880,9 +14876,8 @@
           {
             "title": "",
             "items": [
-              "Symptom trials focus mostly on pain and less on cancer dyspnea, leaving sparse evidence for noncancer illness and multimorbidity.",
-              "Because benefit is uncertain, ask patients to rank universal outcomes: survival, function, cognition, and comfort; some add staying out of hospital or dying at home.",
-              "Most patients want their values guiding care even if clinicians decide; reevaluate regularly as goals shift."
+              "Because benefit is uncertain, ask patients to rank universal outcomes: survival, function, cognition, and comfort.",
+              "Reevaluate regularly as goals shift."
             ]
           }
         ],
@@ -15595,9 +15590,9 @@
           {
             "title": "",
             "items": [
-              "Trap: low cholesterol at ≥75 is no reassurance; it may mark frailty, malnutrition or inflammation, and both ends of the curve may carry higher risk (p. 1134).",
-              "Older plaques are calcified and less likely to rupture, yet events rise because there are many more lesions (p. 1135).",
-              "Type 2 MI: treat the trigger (sepsis, anemia, arrhythmia); the antithrombotic-and-catheterization path is for Type 1 (p. 1139)."
+              "Older plaques rupture less easily, yet there are many more of them, so events rise.",
+              "Type 2 infarction: treat the trigger, such as sepsis, anemia or a fast arrhythmia.",
+              "Trap: low cholesterol at 75 or older is no reassurance. It may mark frailty, malnutrition or inflammation."
             ]
           }
         ],
@@ -15606,14 +15601,14 @@
       },
       {
         "title": "Atypical presentation and delayed infarction care",
-        "mnemonic": "Older patients often report dyspnea or fatigue instead of angina.",
+        "mnemonic": "The older the heart, the later the call, and not always for pain.",
         "page": "1133, 1135–1136",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam hook: typical angina is still the commonest symptom at every age; dyspnea, epigastric pain, fatigue or confusion are equivalents, not the rule (pp. 1133, 1136).",
-              "Rapid Early Action for Coronary Treatment (REACT): about 14 extra minutes of delay for every decade of age from 30 (p. 1136)."
+              "Typical angina is still the commonest symptom at any age. Dyspnea, epigastric pain, fatigue or confusion can stand for it.",
+              "Delay grows by 14 minutes for every decade of age after 30."
             ]
           }
         ],
@@ -15628,9 +15623,9 @@
           {
             "title": "",
             "items": [
-              "Exam 2023: exertional angina in a fit 82-year-old with a normal ECG → exercise ECG, not computed tomography (CT) angiography or catheterization (p. 1138).",
-              "Exam 2024: stress imaging for a paced rhythm, a prior stent or bypass, and pharmacologic stress when the patient cannot exercise (p. 1138).",
-              "Trap: in PROMISE, a positive CT angiogram did not predict events at ≥65; functional testing did (p. 1138)."
+              "A fit old man with exertional chest pressure and a normal resting ECG: a stress test comes next. Asked in 2023.",
+              "With a stent placed 3 years ago, a patient of 72 needs stress echocardiography. Asked in 2024.",
+              "Trap: in one trial at 65 or older, a positive CT angiogram did not predict events. Functional testing did."
             ]
           }
         ],
@@ -15657,9 +15652,9 @@
           {
             "title": "",
             "items": [
-              "Exam 2024 (PCI at 85): aspirin + one heparin + ticagrelor or clopidogrel. Distractors: prasugrel at ≥75; enoxaparin + fondaparinux (two anticoagulants, no P2Y12 inhibitor) (p. 1140).",
-              "Exam 2024: clopidogrel added to aspirin after NSTEMI cut events 20% (CURE); ASCEND aspirin did raise major bleeding (p. 1140).",
-              "No oral anticoagulant for coronary disease alone: APPRAISE-2 apixaban added bleeding without benefit (p. 1140)."
+              "Angioplasty in a very old patient: aspirin and heparin with ticagrelor, or aspirin and enoxaparin with clopidogrel. Asked in 2024.",
+              "Adding clopidogrel to aspirin after NSTEMI may lower cardiovascular complications. Asked in 2024.",
+              "No oral anticoagulant for coronary disease alone: apixaban added bleeding without benefit."
             ]
           }
         ],
@@ -15686,8 +15681,8 @@
           {
             "title": "",
             "items": [
-              "Exam 2020: after NSTEMI with LVEF 45% and pulse 58, add ramipril; a beta-blocker would slow an already slow heart (pp. 1141, 1143).",
-              "Calcified conduction tissue makes older hearts sensitive to beta-blockers and other atrioventricular nodal blockers: profound bradycardia (pp. 1141, 1147).",
+              "On discharge after a heart attack with a slow pulse, add ramipril. Asked in 2020.",
+              "Calcified conduction tissue makes older hearts sensitive to beta-blockers, with profound bradycardia.",
               "Israel: cardiac rehabilitation after MI, PCI or bypass is in the health basket, with telerehabilitation for those who cannot attend (Ministry of Health)."
             ]
           }
@@ -15704,14 +15699,14 @@
       },
       {
         "title": "Statins and nonstatin lipid-lowering therapy",
-        "mnemonic": "Weigh time to benefit before starting or stopping statins.",
+        "mnemonic": "Statin aches are mostly nocebo. Ezetimibe pays most at 75 or older.",
         "page": "1141–1143",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: muscle aches on statins are mostly nocebo; in SAMSON 90% of symptom burden appeared on placebo, and half restarted (p. 1142).",
-              "Add-ons age well: ezetimibe's largest absolute gain was at ≥75 (IMPROVE-IT), and alirocumab's benefit grew with age (ODYSSEY OUTCOMES) (p. 1143)."
+              "Ezetimibe gave its largest absolute gain at 75 or older, and alirocumab's benefit grew with age.",
+              "Trap: muscle aches on statins are mostly nocebo. In one trial, 90% of statin symptoms occurred on placebo."
             ]
           }
         ],
@@ -15726,9 +15721,9 @@
           {
             "title": "",
             "items": [
-              "Age was the strongest predictor of benefit from routine invasive care in non-ST-elevation ACS (p. 1144).",
-              "Trap: in stable disease PCI can relieve angina (ISCHEMIA, COURAGE) without lowering mortality, while ORBITA found no exercise-time or angina gain over sham.",
-              "Bypass at ≥75: stroke 3%–6% versus <1% with angioplasty; up to 50% leave hospital with measurable cognitive deficits (p. 1144)."
+              "Age was the strongest predictor of benefit from routine invasive care in non-ST-elevation syndromes.",
+              "Bypass at 75 or older: stroke in 3% to 6%, against under 1% with angioplasty.",
+              "Trap: in stable disease, PCI can relieve angina without lowering mortality."
             ]
           }
         ],
@@ -15743,8 +15738,8 @@
           {
             "title": "",
             "items": [
-              "Older adults may gain the most in absolute terms: fibrinolysis showed a trend toward threefold more lives saved over 75 than under 55 despite a smaller relative effect.",
-              "Dementia tripled intracranial hemorrhage after fibrinolysis in one trial (p. 1146)."
+              "Fibrinolysis showed a trend toward threefold more lives saved over 75 than under 55, despite a smaller relative effect.",
+              "Dementia tripled intracranial hemorrhage after fibrinolysis in one trial."
             ]
           }
         ],
@@ -15753,15 +15748,15 @@
       },
       {
         "title": "Frailty, radial access, renal dosing, and care goals",
-        "mnemonic": "Go radial first: it bleeds less.",
+        "mnemonic": "Go radial first: it bleeds less. A thin patient's creatinine lies.",
         "page": "1146–1148",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: a normal creatinine in a thin 80-year-old hides low clearance; calculate creatinine clearance at ≥75 (p. 1147).",
-              "SILVER-AMI warning signs after MI at ≥75: hearing loss, mobility impairment, weight loss, poor self-rated health (p. 1146).",
-              "Trials enroll about 9% over 75, yet they are more than 37% of real-world ACS (p. 1146)."
+              "Death after infarction in old age is predicted by hearing loss, poor mobility, weight loss and poor self-rated health.",
+              "Trials enroll about 9% over 75, yet they are more than 37% of real cases.",
+              "Trap: a normal creatinine in a thin older patient can hide low clearance."
             ]
           }
         ],
@@ -16343,7 +16338,7 @@
       },
       {
         "title": "CRT TAVR and pacing",
-        "mnemonic": "Right ventricle paced too often, left ventricle pays.",
+        "mnemonic": "Near death, silence the shocks. In Israel the pacing stays on.",
         "page": "1199–1200",
         "groups": [
           {
@@ -16521,9 +16516,9 @@
           {
             "title": "",
             "items": [
-              "Calf pain eased by standing still points to the arteries; pain that needs sitting or leaning on a walker points to the spine.",
-              "Fewer than half with peripheral arterial disease (PAD) tell the classic story; suspect it whenever an older adult's walking fails.",
-              "Reassure about the leg, worry about the heart: over 5 years, myocardial infarction, stroke and death far outnumber amputations."
+              "Calf pain eased by standing still points to the arteries. Pain that needs sitting or leaning on a walker points to the spine.",
+              "Fewer than half with peripheral arterial disease tell the classic story.",
+              "Over 5 years, myocardial infarction, stroke and death far outnumber amputations."
             ]
           }
         ],
@@ -16532,15 +16527,15 @@
       },
       {
         "title": "Peripheral arterial exam, ABI, and imaging",
-        "mnemonic": "An ankle-brachial index of 0.90 or less is abnormal.",
+        "mnemonic": "An ankle-brachial index of 0.90 or less is abnormal. Movement and feeling show whether the foot lives.",
         "page": "1210–1211",
         "groups": [
           {
             "title": "",
             "items": [
-              "Viability trap: in acute or severe ischemia judge the foot by movement and sensation, not by pulses.",
-              "No computed tomographic or magnetic resonance angiography just for anatomy; image when revascularization is planned.",
-              "Israeli vascular society: ask after how many meters the patient stops and why; use toe pressures or pulse-volume recording when calcified arteries spoil the index."
+              "In acute or severe ischemia, judge the foot by movement and sensation, not by pulses.",
+              "No computed tomographic or magnetic resonance angiography just for anatomy. Image when revascularization is planned.",
+              "Israeli vascular society: ask after how many meters the pain makes the patient stop."
             ]
           }
         ],
@@ -16555,9 +16550,9 @@
           {
             "title": "",
             "items": [
-              "Exam (2024): smoker with reproducible claudication: stop smoking and walk past the pain; walking does the legs no harm.",
-              "Cilostazol: up to 50% more walking; in heart failure the exam says caution, today it is contraindicated.",
-              "Exam (2022): established atherosclerotic disease gets a statin at any age; primary prevention past 75 is a shared decision."
+              "A heavy smoker with claudication stops smoking and walks past the pain threshold. Asked in 2024.",
+              "At 86, with hypertension and smoking but no vascular disease, a statin is not needed. Asked in 2022.",
+              "Cilostazol: up to 50% more walking. In heart failure the exam says caution, today it is contraindicated."
             ]
           }
         ],
@@ -16578,15 +16573,15 @@
       },
       {
         "title": "Peripheral arterial revascularization and bypass",
-        "mnemonic": "Endovascular treatment is preferred first.",
+        "mnemonic": "Walk first, balloon second. Short lesions stent well, long ones fail.",
         "page": "1209, 1212",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam (2021): heavy smoker with claudication: conservative care first; angioplasty of a short lesion only if it fails.",
-              "Short focal lesions stent well; long occlusions fail early.",
-              "Age over 80, renal failure, home oxygen and heart failure stack surgical risk; primary amputation may treat pain and infection better."
+              "Angioplasty of a short occlusion suits a heavy smoker only when conservative care has failed. Asked in 2021.",
+              "Short focal lesions stent well, and long occlusions fail early.",
+              "Age over 80, renal failure, home oxygen and heart failure raise surgical risk. Primary amputation may treat pain and infection better."
             ]
           }
         ],
@@ -16608,10 +16603,9 @@
           {
             "title": "",
             "items": [
-              "Not carotid: vertigo, ataxia, diplopia, nausea, generalized weakness.",
-              "Do not screen for a bruit alone, an aortic aneurysm or past neck radiation; duplex is the first test.",
-              "Exam (2023): frailty and renal failure shrink the benefit of operating on a 50% symptomatic stenosis.",
-              "Israeli vascular society: before intervention confirm with CT angiography, or two duplex scans by different examiners."
+              "A frail patient with a stenosis after a transient ischemic attack: life expectancy decides about surgery. Asked in 2023.",
+              "Vertigo, ataxia, diplopia, nausea and generalized weakness are not carotid symptoms.",
+              "Do not screen for a bruit alone. Duplex is the first test."
             ]
           }
         ],
@@ -16633,9 +16627,9 @@
           {
             "title": "",
             "items": [
-              "Endarterectomy costs more heart attacks and cranial nerve palsies; transfemoral stenting costs more strokes, rising with age and calcified arches.",
-              "Stent only for neck radiation or surgery, contralateral vocal cord injury, significant coronary disease, or heart failure.",
-              "Exam (2021): asymptomatic 80% stenosis at 75: endarterectomy only with more than 5 years to live and a low-risk center."
+              "At 75, an 80% stenosis without symptoms is treated by endarterectomy. Asked in 2021.",
+              "Endarterectomy costs more myocardial infarctions and cranial nerve injuries. Transfemoral stenting costs more strokes.",
+              "Stent for neck radiation or surgery, contralateral vocal cord injury, significant coronary disease, or heart failure."
             ]
           }
         ],
@@ -16658,8 +16652,8 @@
             "title": "",
             "items": [
               "Palpation misses most small aneurysms; screen with ultrasound.",
-              "Israel: Maccabi lists one screening ultrasound in the basic basket for men 65-74 who ever smoked; refer first-degree relatives.",
-              "Exercise and blood-pressure surges do not cause rupture; beta-blockers and doxycycline do not slow growth."
+              "Israel: one screening ultrasound for men aged 65 to 74 who smoke or ever smoked (Maccabi), and one for first-degree relatives of a patient.",
+              "Trap: exercise does not cause rupture. Beta-blockers and doxycycline do not slow growth."
             ]
           }
         ],
@@ -16674,7 +16668,7 @@
           {
             "title": "",
             "items": [
-              "Women rupture smaller: female sex is an independent rupture risk, hence the lower threshold.",
+              "Women rupture at smaller diameters, hence the lower threshold.",
               "Endovascular aneurysm repair (EVAR) wins the first month, not the long run: lower 30-day mortality, same long-term survival.",
               "Open repair for a poor aortic neck, renal artery involvement or complex pelvic anatomy."
             ]
@@ -16691,9 +16685,9 @@
           {
             "title": "",
             "items": [
-              "Swelling is least on waking and worst by evening; recliner sleepers lose the overnight relief.",
-              "Exam (Basic 2026): bilateral lower-leg hemosiderin staining: order venous duplex ultrasound.",
-              "Check arterial perfusion before strong compression; with superficial reflux, early ablation heals ulcers faster (EVRA trial, 2018)."
+              "Hemosiderin staining of both lower legs calls for venous duplex ultrasound. Asked in 2026.",
+              "Swelling is least on waking and worst by evening.",
+              "Check arterial perfusion before strong compression. With superficial reflux, early ablation heals ulcers faster."
             ]
           }
         ],
@@ -17333,7 +17327,7 @@
       },
       {
         "title": "COPD comorbidities and polypharmacy",
-        "mnemonic": "In COPD, watch the heart: heart failure is the leading cause of death at autopsy.",
+        "mnemonic": "COPD thins the bones. Sedatives thin the breath.",
         "page": "1241–1242, 1247",
         "groups": [
           {
@@ -18504,9 +18498,8 @@
           {
             "title": "",
             "items": [
-              "Presbyesophagus: weak, short sphincter, slow clearance, less saliva, hiatus hernia, and kyphosis.",
-              "Burners injure mucosa (aspirin, NSAIDs, potassium, iron, steroids, alendronate); relaxers lower sphincter pressure (calcium channel blockers, nitrates, theophylline, benzodiazepines, tricyclics, anticholinergics, dopaminergics).",
-              "Trap: heartburn despite high-dose PPI on amlodipine; acid suppression cannot restore the sphincter."
+              "Heartburn despite a high-dose proton pump inhibitor in a patient on amlodipine: the drug weakens the lower sphincter. Asked in 2024.",
+              "Presbyesophagus: weak, short sphincter, slow clearance, less saliva, hiatus hernia, and kyphosis."
             ]
           }
         ],
@@ -18528,9 +18521,9 @@
           {
             "title": "",
             "items": [
-              "With age, heartburn and pain fade; vomiting, anemia, anorexia, dysphagia, and weight loss rise.",
-              "Extraesophageal symptoms stay rare: the older pattern is nonspecific, not atypical.",
-              "Blunted pain and acid sensing let mild symptoms hide severe esophagitis."
+              "Dysphagia, anorexia and anemia, nonspecific symptoms of reflux disease, become more common with age. Asked in 2021.",
+              "Blunted pain and acid sensing let mild symptoms hide severe esophagitis.",
+              "Trap: the older pattern is nonspecific, not atypical. Extraesophageal symptoms stay rare."
             ]
           }
         ],
@@ -18553,7 +18546,7 @@
             "title": "",
             "items": [
               "Scope first: symptoms underestimate injury, so rarely try a PPI before endoscopy.",
-              "Dysphagia: barium swallow plus endoscopy; videofluoroscopy finds Zenker diverticulum.",
+              "Dysphagia: barium swallow plus endoscopy. Videofluoroscopy finds Zenker diverticulum.",
               "Los Angeles: A and B by break length, C and D by circumference bridged."
             ]
           }
@@ -18569,9 +18562,9 @@
           {
             "title": "",
             "items": [
-              "Prokinetics heal no better than placebo and risk tardive dyskinesia; PPIs beat histamine-2 blockers.",
+              "Prokinetics heal no better than placebo and risk tardive dyskinesia. PPIs beat histamine-2 blockers.",
               "Grade C or D needs a double dose.",
-              "Step down, not up; deprescribe any PPI without a clear indication."
+              "Step down, not up, and deprescribe any PPI without a clear indication."
             ]
           }
         ],
@@ -18586,9 +18579,8 @@
           {
             "title": "",
             "items": [
-              "Linked: Clostridioides difficile, Salmonella, Campylobacter, fractures, low vitamin B12 and magnesium.",
-              "Not raised: pneumonia admission or Barrett neoplasia; fundic gland polyps are harmless.",
-              "Avoid omeprazole or esomeprazole with clopidogrel; ketoconazole and atazanavir absorption halves.",
+              "Long-term use raises the risk of hip fracture and of C. difficile infection. Asked in 2021.",
+              "Avoid omeprazole or esomeprazole with clopidogrel. Ketoconazole and atazanavir absorption halves.",
               "Trap: the kidney is on the list too, since proton pump inhibitors are among the most common culprits in acute interstitial nephritis."
             ]
           }
@@ -18616,9 +18608,9 @@
           {
             "title": "",
             "items": [
-              "H. pylori is found in about 70% of older ulcer patients. NSAIDs or aspirin are linked to 25% of duodenal and 40% of gastric ulcers. About 20% have neither.",
-              "Pain is often vague; bleeding or stenosis may be the first sign.",
-              "Scope new abdominal symptoms; biopsy center and rim of every gastric ulcer."
+              "H. pylori is found in about 70% of older ulcer patients. NSAIDs or aspirin are linked to 25% of duodenal and 40% of gastric ulcers.",
+              "Pain is often vague, and bleeding or stenosis may be the first sign.",
+              "Scope new abdominal symptoms, and biopsy center and rim of every gastric ulcer."
             ]
           }
         ],
@@ -18633,8 +18625,8 @@
           {
             "title": "",
             "items": [
-              "Acid suppression pushes H. pylori into the body: biopsy antrum and body; retest any negative urease or histology.",
-              "Serology cannot separate active from past infection; breath and stool tests can.",
+              "Acid suppression pushes H. pylori into the body: biopsy antrum and body.",
+              "Serology cannot separate active from past infection. Breath and stool tests can.",
               "Prove cure by testing, never by symptom relief."
             ]
           }
@@ -18650,7 +18642,7 @@
           {
             "title": "",
             "items": [
-              "Book: PPI, clarithromycin, and amoxicillin or a nitroimidazole; 250 mg clarithromycin equals 500 mg in older adults.",
+              "In the book, 250 mg clarithromycin equals 500 mg in older adults.",
               "After failure, refer for susceptibility-guided retreatment.",
               "Current practice: 14-day bismuth quadruple when clarithromycin resistance exceeds 15% or is unknown."
             ]
@@ -18661,14 +18653,14 @@
       },
       {
         "title": "NSAID ulcer prophylaxis",
-        "mnemonic": "The number needed to treat is 3. A steroid or an anticoagulant alone needs no shield.",
+        "mnemonic": "Shield the stomach from the first NSAID dose. A steroid or an anticoagulant alone needs no shield.",
         "page": "1329–1331",
         "groups": [
           {
             "title": "",
             "items": [
-              "Six steps: identify risk, lower dose, coxib, gastroprotection, eradicate H. pylori, educate.",
-              "PPI from the first NSAID or antiplatelet dose; a steroid or anticoagulant alone needs none.",
+              "Identify the risk, lower the dose, use a coxib, protect the stomach, eradicate H. pylori and educate.",
+              "Give a PPI from the first NSAID or antiplatelet dose. A steroid or anticoagulant alone needs none.",
               "Misoprostol works but causes diarrhea."
             ]
           }
@@ -18684,9 +18676,9 @@
           {
             "title": "",
             "items": [
-              "Upper GI bleeding starts above the ligament of Treitz. Posterior duodenal ulcers erode the gastroduodenal artery.",
               "Older patients may first show syncope, angina, stroke, falls, or delirium.",
-              "Cirrhosis does not prove varices; newer oral anticoagulant (NOAC) ulcer bleeds carry up to 12% mortality."
+              "Posterior duodenal ulcers erode the gastroduodenal artery. Ulcer bleeds on newer oral anticoagulants carry up to 12% mortality.",
+              "Trap: cirrhosis does not prove varices. Over half of the bleeds have another source."
             ]
           }
         ],
@@ -18702,8 +18694,8 @@
             "title": "",
             "items": [
               "Resuscitate before endoscopy. The exam transfuses at 8 g/dL or less. Today's threshold is lower.",
-              "Spurting, oozing or a visible vessel means high risk. A clean base means low risk. A routine second look is not recommended.",
-              "Hazzard reverses dabigatran with idarucizumab; current guidance avoids routine reversal."
+              "Spurting, oozing or a visible vessel means high risk. A clean base means low risk.",
+              "Hazzard reverses dabigatran with idarucizumab. Now reversal is considered only in life-threatening bleeding."
             ]
           }
         ],
@@ -18718,9 +18710,9 @@
           {
             "title": "",
             "items": [
-              "Octreotide or terlipressin on suspicion; band, do not inject.",
-              "Early transjugular intrahepatic portosystemic shunt (TIPS) within 72 hours for selected patients; older adults may fare worse.",
-              "Rebleeding: Hazzard bands alone; guidelines add a nonselective beta-blocker, preferably carvedilol."
+              "Octreotide or terlipressin on suspicion. Band, do not inject.",
+              "Early transjugular intrahepatic portosystemic shunt (TIPS) within 72 hours suits selected patients. Older adults may fare worse.",
+              "Rebleeding: Hazzard bands alone. Guidelines add a nonselective beta-blocker, preferably carvedilol."
             ]
           }
         ],
@@ -18737,7 +18729,7 @@
             "items": [
               "Before endoscopy, Blatchford predicts the need for transfusion or intervention. After it, Rockall predicts rebleeding and death.",
               "The Multidimensional Prognostic Index averages eight geriatric domains.",
-              "Restart secondary-prevention aspirin with a PPI; stop primary-prevention aspirin."
+              "Restart secondary-prevention aspirin with a PPI. Stop primary-prevention aspirin."
             ]
           }
         ],
@@ -18752,8 +18744,8 @@
           {
             "title": "",
             "items": [
-              "Women are affected three times as often as men. The disease is found in about 20% to 30% of refractory iron or vitamin B12 deficiency.",
-              "Achlorhydria makes the reflux nonacid, so PPIs are wrong; intrinsic-factor antibodies cause pernicious anemia.",
+              "Women are affected three times as often as men.",
+              "Achlorhydria makes the reflux nonacid, so PPIs are wrong. Intrinsic-factor antibodies cause pernicious anemia.",
               "Biopsy the corpus. Exclude thyroiditis and diabetes, and give parenteral vitamin B12."
             ]
           }
@@ -19651,7 +19643,7 @@
           {
             "title": "",
             "items": [
-              "Exam answer: only age, African-American ancestry, and family history are undisputed; diet, obesity, testosterone, and benign prostatic hypertrophy are not.",
+              "Only older age, African-American race and a family history are undisputed. Diet, obesity, testosterone and prostatic hypertrophy are not. Asked in 2020.",
               "In targeted screening, only carriers of breast cancer gene 2 (BRCA2), not BRCA1, had a higher incidence and more clinically significant tumors."
             ]
           }
@@ -19674,8 +19666,8 @@
           {
             "title": "",
             "items": [
-              "Trap: 5-alpha-reductase inhibitors cut total diagnoses but raised high-grade tumors, so they are not approved for prevention.",
-              "Vitamin E alone increased prostate cancers on longer follow-up: supplements are not harmless."
+              "Vitamin E alone increased prostate cancers on longer follow-up, so supplements are not harmless.",
+              "Trap: 5-alpha-reductase inhibitors cut total diagnoses but raised high-grade tumors, so they are not approved for prevention."
             ]
           }
         ],
@@ -19684,14 +19676,14 @@
       },
       {
         "title": "Prostate screening trials",
-        "mnemonic": "Silent at the back. Only Europe's trial cut cancer deaths.",
+        "mnemonic": "Finding more is not saving more. Only Europe's trial cut cancer deaths.",
         "page": "1411",
         "groups": [
           {
             "title": "",
             "items": [
-              "More early tumors and longer survival from diagnosis prove nothing (lead time, overdiagnosis); only fewer prostate cancer deaths count.",
-              "The American screening trial found no mortality benefit; the European one found fewer prostate cancer deaths but not fewer deaths overall."
+              "More early tumors and longer survival from diagnosis prove nothing (lead time, overdiagnosis). Only fewer prostate cancer deaths count.",
+              "The American screening trial found no mortality benefit. The European one found fewer prostate cancer deaths, but not fewer deaths overall."
             ]
           }
         ],
@@ -19739,7 +19731,8 @@
           {
             "title": "",
             "items": [
-              "No staging imaging for very low or low risk; bone scan only when high risk, or unfavorable intermediate with T2 and PSA above 10.",
+              "No staging imaging for very low or low risk.",
+              "Bone scan only when high risk, or unfavorable intermediate with T2 and PSA above 10.",
               "When findings clash, such as a high PSA with a low Gleason score, online nomograms can sometimes help more than the broad risk groups."
             ]
           }
@@ -19771,7 +19764,8 @@
           {
             "title": "",
             "items": [
-              "Exam trap (Crohn disease): inflammatory bowel disease is a relative contraindication to external beam radiation. In experienced hands, laparoscopic surgery is comparable to open surgery. Neoadjuvant hormones add nothing to prostatectomy.",
+              "Crohn disease is a relative contraindication to external beam radiation. Asked in 2021.",
+              "In experienced hands, laparoscopic surgery is comparable to open surgery. Neoadjuvant hormones add nothing to prostatectomy.",
               "Only prostatectomy reveals the true grade: almost half of biopsy Gleason 6 tumors are upgraded."
             ]
           }
@@ -19794,7 +19788,8 @@
           {
             "title": "",
             "items": [
-              "Control is similar, so pick by side effects. Surgery mainly causes incontinence. Radiation causes short-term bladder irritation. It can also disturb the bowel. All three local treatments cause impotence in up to half of men.",
+              "Surgery mainly causes incontinence. Radiation causes short-term bladder irritation and can disturb the bowel.",
+              "All three local treatments cause impotence in up to half of men.",
               "Hormones alone never cure."
             ]
           }
@@ -19842,9 +19837,9 @@
           {
             "title": "",
             "items": [
-              "Exam case (frail 97-year-old, PSA 1,000, bone pain): androgen deprivation with a luteinizing hormone-releasing hormone agonist, not surgery, chemotherapy, or comfort care alone.",
+              "A very old man with painful bone metastases is treated with an LHRH agonist. Asked in 2023.",
               "Agonist flare can worsen pain, obstruction, or cord compression: start the antiandrogen 7 to 10 days before the agonist.",
-              "Orchiectomy is an underused hormonal treatment. It is usually an outpatient procedure. In a cohort, men on agonists reported more problems with sexual function than men after orchiectomy."
+              "Orchiectomy is an underused option, usually an outpatient procedure. In a cohort, men on agonists reported more sexual problems than men after it."
             ]
           }
         ],
@@ -19860,13 +19855,13 @@
       },
       {
         "title": "Castration-resistant prostate therapy",
-        "mnemonic": "Abiraterone adds salt. Enzalutamide excites the brain: it can cause seizures.",
+        "mnemonic": "Prove the castration first. A long response earns more hormones. A fast PSA earns chemotherapy.",
         "page": "1417–1418",
         "groups": [
           {
             "title": "",
             "items": [
-              "Before calling it castration-resistant, confirm castrate testosterone; on combined blockade, first withdraw the antiandrogen.",
+              "First confirm castrate testosterone. On combined blockade, withdraw the antiandrogen before you call it resistant.",
               "A good, long response to the first hormonal therapy favors more hormones. So do frailty and other illnesses. A rapid PSA doubling time favors chemotherapy.",
               "Sipuleucel-T prolongs survival without lowering PSA."
             ]
@@ -19883,8 +19878,9 @@
           {
             "title": "",
             "items": [
-              "Exam answer: zoledronic acid is the only bisphosphonate proven for prostate bone metastases; denosumab is noninferior to it (in the trial it delayed the first skeletal event longer); neither prolongs survival; pamidronate is not the renal-failure fallback.",
-              "Hazzard calls denosumab safe in renal insufficiency; the label warns of severe hypocalcemia at creatinine clearance below 30 mL/min."
+              "Zoledronic acid is proven more effective than other bisphosphonates against bone metastases. Asked in 2024.",
+              "In the trial, denosumab delayed the first skeletal event longer than zoledronic acid. Neither prolongs survival.",
+              "Book: denosumab is safe in renal insufficiency. Its label warns of severe hypocalcemia below a creatinine clearance of 30 mL/min."
             ]
           }
         ],
@@ -20076,7 +20072,7 @@
           {
             "title": "",
             "items": [
-              "Gastrointestinal (GI) cancer trials enroll far fewer adults over 75 than clinics see; weigh treatment toxicity against concurrent illnesses, function, and support."
+              "Trials in gastrointestinal cancer enroll far fewer adults over 75 than clinics see. Weigh toxicity against other illness, function and support."
             ]
           }
         ],
@@ -20092,9 +20088,9 @@
           {
             "title": "",
             "items": [
-              "Same colorectal cancer (CRC) stage at diagnosis, with more right-sided tumors, obstruction, perforation, and weight loss.",
-              "Some studies find overall survival differs little once noncancer deaths (like heart failure, chronic obstructive pulmonary disease, and diabetes) are excluded.",
-              "Curative prostate radiation raises irradiated-bowel cancer risk 70%; regular aspirin appears to lower CRC risk (relative risk 0.56 to 0.68)."
+              "Men after local radiation for prostate cancer have a higher risk of colorectal cancer. Asked in 2026.",
+              "Older patients have more tumors on the right side of the colon, and more obstruction and perforation. Asked in 2025.",
+              "Regular aspirin appears to lower the risk, with a relative risk of 0.56 to 0.68."
             ]
           }
         ],
@@ -20115,14 +20111,14 @@
       },
       {
         "title": "Colorectal screening tests",
-        "mnemonic": "Colonoscopy sees high. Skip septin 9.",
+        "mnemonic": "Colonoscopy sees high. Stool DNA catches more than the stool blood test.",
         "page": "1439",
         "groups": [
           {
             "title": "",
             "items": [
-              "Colonoscopy (50% lower CRC incidence) sees proximal tumors that sigmoidoscopy misses, at the cost of more perforation and bleeding.",
-              "Stool DNA is more sensitive than fecal immunochemical testing (92.3% against 73.8%). It is not advised at 85 or older. Skip septin 9."
+              "Colonoscopy sees proximal tumors that sigmoidoscopy misses, at the cost of more perforation and bleeding.",
+              "Stool DNA is more sensitive than fecal immunochemical testing (92.3% against 73.8%). It is not advised at 85 or older."
             ]
           }
         ],
@@ -20138,7 +20134,7 @@
           {
             "title": "",
             "items": [
-              "Do not stop CRC screening at an arbitrary age; adjust remaining life expectancy for illness burden and function."
+              "Do not stop at an arbitrary age. Adjust the remaining life expectancy for illness and function."
             ]
           }
         ],
@@ -20154,9 +20150,9 @@
           {
             "title": "",
             "items": [
-              "Examine at least 12 lymph nodes for staging; older adults receive inadequate node checks more often, correlating with higher recurrence and lower survival.",
-              "High-volume centers show lower colon surgery mortality than low-volume hospitals, most clearly above 80.",
-              "In one study, laparoscopy lowered overall morbidity at 70+ (17.6% vs 37.3%), not mortality."
+              "Examine at least 12 lymph nodes. Older adults often get too few, which goes with more recurrence and lower survival.",
+              "High-volume centers show lower mortality after colon surgery, most clearly above 80.",
+              "In one study of older adults laparoscopy lowered overall morbidity (17.6% against 37.3%), not mortality."
             ]
           }
         ],
@@ -20178,7 +20174,7 @@
           {
             "title": "",
             "items": [
-              "Fluorouracil adjuvant benefit holds in older adults; added oxaliplatin showed no survival gain over 70 in several analyses, and its neuropathy risks falls."
+              "Adjuvant fluorouracil keeps its benefit in older adults. Added oxaliplatin showed no survival gain over 70 in several analyses, and its neuropathy risks falls."
             ]
           }
         ],
@@ -20194,8 +20190,8 @@
           {
             "title": "",
             "items": [
-              "In metastatic colorectal cancer, remove the primary tumor only for impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease.",
-              "Fluorouracil, capecitabine, and irinotecan match younger survival; older adults face more severe neutropenia, stomatitis, or diarrhea with 5-FU and irinotecan."
+              "Remove the primary tumor only for impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease.",
+              "Fluorouracil, capecitabine and irinotecan match the survival of younger patients. Older adults get more severe neutropenia, stomatitis or diarrhea."
             ]
           }
         ],
@@ -20211,7 +20207,7 @@
           {
             "title": "",
             "items": [
-              "Anti-epidermal growth factor receptor antibodies (cetuximab, panitumumab) require wild-type KRAS; severe early acneiform rash predicts better response and survival."
+              "Cetuximab and panitumumab need wild-type KRAS. An early, severe acne-like rash predicts a better response."
             ]
           }
         ],
@@ -20227,8 +20223,8 @@
           {
             "title": "",
             "items": [
-              "Confirm pancreatic cancer with tissue at any age to avoid misdiagnosis; almost 10% carry inherited variants, prompting genetic testing regardless of age.",
-              "Surgical resection is the only potential cure; selected 70+ series show 6% to 9% mortality (five-year survival 21% vs 29% in one cohort)."
+              "Confirm pancreatic cancer with tissue at any age, to avoid misdiagnosis.",
+              "Resection is the only potential cure."
             ]
           }
         ],
@@ -20250,9 +20246,9 @@
           {
             "title": "",
             "items": [
-              "Gemcitabine suits less fit adults, with median survival of 5 to 7 months. It can raise liver enzymes and rarely causes hemolytic uremic syndrome. Erlotinib adds no benefit at 65 or older.",
-              "FOLFIRINOX (folinic acid, fluorouracil, irinotecan, oxaliplatin) reaches a median survival of 11.1 months, against 6.8 with gemcitabine. It brings febrile neutropenia and neuropathy. Gemcitabine plus albumin-bound paclitaxel reaches 8.5 months, against 6.7 with gemcitabine.",
-              "In germline breast cancer gene (BRCA) disease, maintenance olaparib extends progression-free survival (7.4 months against 3.8). It did not extend overall survival. Palliate with stents, lipase and celiac plexus neurolysis."
+              "For pain that resists treatment, a celiac plexus block can be considered. Asked in 2023.",
+              "FOLFIRINOX reaches a median survival of 11.1 months, against 6.8 with gemcitabine. Gemcitabine suits less fit adults, with a median of 5 to 7 months.",
+              "In germline BRCA disease, olaparib delays progression but did not extend overall survival."
             ]
           }
         ],
@@ -20274,8 +20270,8 @@
           {
             "title": "",
             "items": [
-              "Gastrectomy is the only cure; surgical risk is similar with age in most studies, but adults 80+ were twice as likely to need rehabilitation after discharge.",
-              "Dose platinum carefully as renal clearance falls; trastuzumab helps human epidermal growth factor receptor 2 (HER2)-positive disease."
+              "Gastrectomy is the only cure. Its risk is similar with age in most studies, but older adults twice as often need rehabilitation afterwards.",
+              "Dose platinum carefully as renal clearance falls. Trastuzumab helps in HER2-positive disease."
             ]
           }
         ],
@@ -20291,9 +20287,9 @@
           {
             "title": "",
             "items": [
-              "Curative-intent therapy (resection, transplant, or ablation) is often underused in eligible older adults with hepatocellular carcinoma (HCC), even for solitary or under-3-cm lesions.",
-              "Transarterial chemoembolization (TACE) achieves similar five-year survival and complication rates at 75+ as in younger adults, offering a reasonable alternative to resection.",
-              "Carefully selected older adults tolerate liver resection well; the Geriatric 8 (G8) frailty screen independently predicts postoperative complications and guides surgical selection."
+              "Transarterial chemoembolization carries similar risks in older and younger patients. Asked in 2024.",
+              "Curative therapy is often underused in eligible older adults, even for solitary or small lesions.",
+              "The Geriatric 8 (G8) frailty screen independently predicts postoperative complications."
             ]
           }
         ],
@@ -20315,8 +20311,8 @@
           {
             "title": "",
             "items": [
-              "Cytotoxic chemotherapy adds little in advanced hepatocellular carcinoma (HCC); textbook targeted options are sorafenib (10.7 months against 7.9 with placebo in Child-Pugh A) or lenvatinib.",
-              "In older adults, sorafenib appears to cause more hand-foot syndrome and lenvatinib more hypertension; second-line options include regorafenib and cabozantinib."
+              "Chemotherapy adds little in advanced hepatocellular carcinoma (HCC). The book gives sorafenib (10.7 months against 7.9 with placebo in Child-Pugh A) or lenvatinib.",
+              "In older adults sorafenib appears to bring more hand-foot syndrome, and lenvatinib more hypertension."
             ]
           }
         ],
@@ -20338,8 +20334,9 @@
           {
             "title": "",
             "items": [
-              "Median age is 68 (41% aged 75+); most, not all, studies show age alone does not bar esophagectomy, though cardiopulmonary complications rise.",
-              "Chemoradiation appears equally effective at 70+ with good performance status; single agents (taxanes, irinotecan, 5-fluorouracil, capecitabine, vinorelbine) may palliate advanced disease."
+              "Barrett esophagus is the risk factor for adenocarcinoma. Asked in 2021.",
+              "Age alone does not bar esophagectomy in most studies, though cardiopulmonary complications rise.",
+              "Chemoradiation appears equally effective at 70 and older with good performance status."
             ]
           }
         ],
@@ -20361,8 +20358,8 @@
           {
             "title": "",
             "items": [
-              "In biliary cancer, endoscopic retrograde cholangiopancreatography (ERCP) was well tolerated at 90+ (0.7% mortality); surgery is the only potential cure, with adjuvant capecitabine.",
-              "Fluorouracil, mitomycin, and radiation keep 60% to 73% of anal cancers recurrence- and colostomy-free at four years, regardless of age."
+              "Endoscopic cholangiography (ERCP) was well tolerated at 90 and older. Mortality was 0.7%. Surgery is the only potential cure of biliary cancer.",
+              "Fluorouracil, mitomycin and radiation keep 60% to 73% of anal cancers free of recurrence and colostomy at four years, regardless of age."
             ]
           }
         ],
@@ -20396,8 +20393,9 @@
           {
             "title": "",
             "items": [
-              "Frequency: basal cell carcinoma 79%, squamous cell carcinoma 14%, melanoma 5%; melanoma still causes nearly half of skin cancer deaths worldwide (World Health Organization 2018).",
-              "Trap: risk is not only childhood sun. Five or more blistering sunburns at ages 15 to 20 raise melanoma risk 80%, but adult and lifetime sunburns count too, and tanning beds can emit up to 10 times solar ultraviolet."
+              "Five or more blistering sunburns at ages 15 to 20 raise melanoma risk by 80%.",
+              "Tanning beds can emit up to 10 times solar ultraviolet.",
+              "Trap: adult and lifetime sunburns count too, not only childhood sun."
             ]
           }
         ],
@@ -20412,8 +20410,9 @@
           {
             "title": "",
             "items": [
-              "Biopsy an actinic keratosis only if thick, indurated or not responding; any lesion suspicious for carcinoma, such as a pearly papule below the eyelid, is biopsied before treatment.",
-              "Basal cell carcinoma rarely metastasizes (0.0028% to 0.55%) but recurs late: 56% of recurrences appear 5 or more years after treatment, so keep yearly skin checks."
+              "A new suspicious lesion is sent to a plastic surgeon for biopsy. Asked in 2024.",
+              "Biopsy an actinic keratosis only if it is thick, indurated or not responding.",
+              "Basal cell carcinoma rarely metastasizes. It can recur years later, so keep checking the skin."
             ]
           }
         ],
@@ -20435,8 +20434,9 @@
           {
             "title": "",
             "items": [
-              "Immunosuppression is the biggest risk factor: solid-organ transplant recipients get squamous cell carcinoma 65 to 250 times more often, rising with the intensity of the regimen.",
-              "Spread goes to regional nodes first (85% to 90%). High-risk features are diameter over 2 cm, deep or perineural invasion, recurrence, scar, ear or lip site, and immunosuppression."
+              "Immunosuppression is the biggest risk factor. After a solid-organ transplant it is 65 to 250 times more common, rising with the intensity of the regimen.",
+              "Spread goes to the regional nodes first (85% to 90%).",
+              "High-risk: diameter over 2 cm, deep or perineural invasion, recurrence, scar, ear or lip site, and immunosuppression."
             ]
           }
         ],
@@ -20451,8 +20451,9 @@
           {
             "title": "",
             "items": [
-              "High-risk tumors (size by zone, recurrence, ill-defined border, perineural invasion, immunosuppression, aggressive histology) go to Mohs surgery or excision with full margin control; low-risk tumors exceed 90% control with simpler methods.",
-              "Traps: radiation is not ideal if life expectancy exceeds 15 years, because of second skin cancers. Mohs complications are 7% both at 80 or older and under 80. The extensive repair, more than the excisions themselves, drives morbidity."
+              "High-risk tumors go to Mohs surgery or excision with full margin control. Low-risk tumors exceed 90% control with simpler methods.",
+              "Mohs complications are 7% both at 80 or older and under 80.",
+              "The extensive repair, more than the excisions themselves, drives morbidity."
             ]
           }
         ],
@@ -20467,8 +20468,9 @@
           {
             "title": "",
             "items": [
-              "Smoothened (Hedgehog) inhibitors treat inoperable basal cell carcinoma, not squamous cell carcinoma or melanoma; macrolides raise vismodegib levels, acid suppressors may lower them, and sonidegib needs creatine kinase checks.",
-              "After a keratinocyte carcinoma, 30% to 50% develop another within 5 years; squamous cell carcinoma recurs mostly in the first 2 years, so examine the nodes closely then."
+              "Vismodegib fits basal cell carcinoma, such as one on the lower eyelid or one recurring on the scalp. Asked in 2023.",
+              "Macrolides raise vismodegib levels and acid suppressors may lower them. Sonidegib needs creatine kinase checks.",
+              "After a squamous cell carcinoma, follow closely in the first 2 years and teach self-examination of the lymph nodes."
             ]
           }
         ],
@@ -20490,8 +20492,9 @@
           {
             "title": "",
             "items": [
-              "Diameter over 6 mm alone is insensitive: the odd-one-out mole (ugly duckling sign) and any change (evolution) matter more. About 3% to 4% are amelanotic and found late.",
-              "Two-thirds arise de novo. So prophylactic removal of nevi is not indicated. Nodular melanoma grows vertically early. It can lack the ABCDE clues. Acral lentiginous melanoma is 35% to 60% of melanoma in skin of color."
+              "Asymmetry makes a skin lesion suspicious for melanoma. Asked in 2025.",
+              "Nodular melanoma grows vertically early and can lack the ABCDE clues. About 3% to 4% of melanomas are amelanotic.",
+              "Prophylactic removal of nevi is not indicated."
             ]
           }
         ],
@@ -20513,8 +20516,8 @@
           {
             "title": "",
             "items": [
-              "Biopsy by full-thickness excision with 2-mm margins (or deep saucerization); wide-excision margins then grow with Breslow depth (Key numbers; NCCN; Harrison 22e).",
-              "Lentigo maligna spreads down hair follicles beyond what is visible. Margins of 5 mm often leave tumor, so use margin-controlled excision. Fit adults aged 75 or older still benefit from sentinel node biopsy."
+              "Lentigo maligna spreads down hair follicles. Margins of 5 mm often leave tumor, so use margin-controlled excision.",
+              "Fit adults aged 75 or older still benefit from sentinel node biopsy."
             ]
           }
         ],
@@ -20523,14 +20526,15 @@
       },
       {
         "title": "Melanoma systemic therapy and staging imaging",
-        "mnemonic": "Dabrafenib drops warfarin, so recheck the INR when it starts or stops.",
+        "mnemonic": "Prove BRAF before the pill. Stage I needs no scan. Stage IV needs tissue.",
         "page": "1468–1469",
         "groups": [
           {
             "title": "",
             "items": [
-              "Confirm a BRAF V600 mutation before BRAF plus MEK (mitogen-activated extracellular signal-regulated kinase) inhibitors; older adults on dabrafenib plus trametinib keep efficacy but get more edema (26% versus 12%) and anorexia (21% versus 9%).",
-              "Stage I melanoma without symptoms needs no routine laboratory tests or scans; stage IV needs tissue confirmation, imaging and lactate dehydrogenase."
+              "Confirm a BRAF V600 mutation before BRAF plus MEK inhibitors.",
+              "Stage I melanoma without symptoms needs no routine laboratory tests or scans.",
+              "Stage IV needs tissue confirmation, imaging and lactate dehydrogenase."
             ]
           }
         ],
@@ -20545,8 +20549,9 @@
           {
             "title": "",
             "items": [
-              "Look for a rapidly growing red-to-purple nodule on sun-exposed head or neck skin. It is often first mistaken for a cyst or boil. Merkel cell polyomavirus is found in eight of 10 tumors.",
-              "Even small primaries have at least a 15% to 20% risk of occult nodal spread. Five-year survival falls from 51% with local disease to 14% with distant spread."
+              "A fast-growing red-to-purple nodule on sun-exposed head or neck skin. It is often first mistaken for a cyst or boil.",
+              "Merkel cell polyomavirus is found in eight of 10 tumors.",
+              "Five-year survival falls from 51% with local disease to 14% with distant spread."
             ]
           }
         ],
@@ -20561,8 +20566,9 @@
           {
             "title": "",
             "items": [
-              "Take a 6-mm ulcerated basal cell carcinoma on the lower nose. Curettage cures under 50% there. Radiation cures 90% but needs many visits. Excision cures over 95% but likely needs a flap. Mohs cures 98% in one day.",
-              "Triage by mortality risk (melanoma, Merkel cell) and morbidity risk (a bleeding 2-cm tumor). Weigh them against life expectancy, function and lag time to benefit. Near the end of life, active nonintervention can be considered for asymptomatic low-risk lesions."
+              "Same small carcinoma on the lower nose: curettage cures under 50%. Mohs cures 98% in one day.",
+              "Weigh mortality and morbidity risk against life expectancy, function and lag time to benefit.",
+              "Near the end of life, active nonintervention can be considered for asymptomatic low-risk lesions."
             ]
           }
         ],
@@ -21381,7 +21387,7 @@
       },
       {
         "title": "Hyperparathyroidism workup",
-        "mnemonic": "Most patients feel nothing. Measure parathyroid hormone to sort high calcium.",
+        "mnemonic": "Most patients feel nothing. Still, it can weaken the thighs. It can also cloud the mind.",
         "page": "1537–1538",
         "groups": [
           {
@@ -21826,7 +21832,7 @@
       },
       {
         "title": "Cardiovascular and microvascular care",
-        "mnemonic": "Statins pay off within 1 to 2 years.",
+        "mnemonic": "A diabetic nerve can droop a lid. It can also leak a bladder. For the kidney, block angiotensin first.",
         "groups": [
           {
             "title": "",
@@ -21860,7 +21866,7 @@
       },
       {
         "title": "Monitoring exercise and nutrition",
-        "mnemonic": "Never rest more than 2 days in a row.",
+        "mnemonic": "Do not starve the frail. Before the glucose meter, check hands, eyes and mind.",
         "groups": [
           {
             "title": "",
@@ -22013,8 +22019,8 @@
           {
             "title": "",
             "items": [
-              "Trap: aging and cool limbs slightly lengthen motor unit potentials, but aging alone never produces fibrillations or positive sharp waves.",
-              "Never biopsy the muscle just needled for electromyography; let magnetic resonance imaging pick a mildly weak one."
+              "Never biopsy the muscle just needled for electromyography. Let magnetic resonance imaging pick the muscle.",
+              "Trap: aging and cool limbs slightly lengthen motor unit potentials, but aging alone never produces fibrillations or positive sharp waves."
             ]
           }
         ],
@@ -22029,9 +22035,9 @@
           {
             "title": "",
             "items": [
-              "TIF sounds like 'tumor is found': anti-transcriptional intermediary factor 1-gamma marks cancer-associated dermatomyositis.",
+              "Rash, leg pain and a high CK: expect myopathic changes in the proximal muscles on electromyography. Asked in 2023.",
               "Anti-melanoma differentiation-associated protein 5: skin ulcers and fast-moving lung disease, often with little weakness.",
-              "Older-patient trap: fewer remissions and more deaths (cancer, aspiration pneumonia) — check swallowing early."
+              "Older patients have fewer remissions and more deaths (cancer, aspiration pneumonia). Check swallowing early."
             ]
           }
         ],
@@ -22053,9 +22059,9 @@
           {
             "title": "",
             "items": [
-              "Weakness that persists after stopping a statin: think anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase myopathy; it responds to immunosuppression.",
-              "Antisynthetase clue: mechanic's hands with lung disease; Jo-1 hits muscle harder, PL-7 and PL-12 hit the lungs.",
-              "Inclusion body myositis: older man, weak finger flexors, buckling knees, no steroid response — train strength and brace."
+              "Weakness that persists after stopping a statin: think of anti-HMG-CoA reductase myopathy. It responds to immunosuppression.",
+              "Antisynthetase clue: mechanic's hands with lung disease. Jo-1 hits muscle harder, PL-7 and PL-12 hit the lungs.",
+              "Inclusion body myositis: an older man with weak finger flexors and buckling knees, and no steroid response. Train strength and brace."
             ]
           }
         ],
@@ -22070,8 +22076,8 @@
           {
             "title": "",
             "items": [
-              "Hypothyroid myopathy poses as polymyositis (high CK) or polymyalgia; look for slow relaxation after a tap (pseudomyotonia).",
-              "Paradox: hyperthyroid weakness outruns wasting while CK stays normal; osteomalacia also keeps CK normal."
+              "Hypothyroid myopathy poses as polymyositis (high CK) or polymyalgia. Look for slow relaxation after a tap.",
+              "In hyperthyroid weakness and in osteomalacia CK stays normal."
             ]
           }
         ],
@@ -22086,9 +22092,9 @@
           {
             "title": "",
             "items": [
-              "Steroid myopathy or myositis relapse? Normal CK and high urine creatinuria favor the steroid: taper and exercise.",
-              "Acute alcoholic rhabdomyolysis mimics severe polymyositis, but CK falls within days — hold the steroids.",
-              "Book trap: rifampin is printed among cytochrome P450 3A4 inhibitors but induces the enzyme; real boosters include amiodarone, macrolides, cyclosporine, fibrates, and grapefruit."
+              "Amiodarone can raise the risk of statin myopathy. So can macrolides, cyclosporine, fibrates and grapefruit. Asked in 2020.",
+              "Steroid myopathy or myositis relapse? Normal CK and high urine creatinuria favor the steroid: taper it and exercise.",
+              "Acute alcoholic rhabdomyolysis mimics severe polymyositis. With conservative care, CK may drop over days to a week."
             ]
           }
         ],
@@ -22126,10 +22132,9 @@
           {
             "title": "",
             "items": [
-              "Trap: true weakness or a high CK argues against polymyalgia; no response to low-dose prednisone by 2–4 weeks means rethink (giant cell arteritis, cancer, rheumatoid arthritis, infection).",
-              "Hazzard: methotrexate is the only trial-proven steroid sparer; follow symptoms, not ESR alone; daily beats alternate-day dosing.",
-              "Current practice (2025 European Alliance of Associations for Rheumatology [EULAR]): specialist referral, steroids after confirmation in most, 15–25 mg/day, and sarilumab, tocilizumab, or methotrexate in selected patients.",
-              "Isolated PMR starts at prednisone 10–20 mg/day (Harrison)."
+              "Polymyalgia rheumatica is more common in women, at 2 to 1. Asked in 2020.",
+              "A negative ANA fits polymyalgia. The shoulders are involved more often than the hips. Asked in 2021. Again in 2023.",
+              "Trap: true weakness is usually not present. CK levels are normal in polymyalgia."
             ]
           }
         ],
@@ -22155,16 +22160,15 @@
       },
       {
         "title": "Giant cell arteritis presentation and diagnosis",
-        "mnemonic": "Jaw claudication with poor vision: a likelihood ratio of 44.",
+        "mnemonic": "Jaw claudication with poor vision: a likelihood ratio of 44. A clean biopsy does not clear it.",
         "page": "1603–1605",
         "groups": [
           {
             "title": "",
             "items": [
-              "Jaw claudication is the strongest single clue; a new headache alone barely moves the odds.",
-              "Negative biopsy does not exclude GCA: re-examine the specimen; a contralateral biopsy is infrequently positive.",
-              "Exam trap: C-reactive protein is not a 1990 criterion; the 2022 criteria add it, an ultrasound halo, and sudden vision loss.",
-              "Israel: rapid-access GCA clinics (for example Tel Aviv Sourasky, Ichilov) do same-visit temporal and axillary ultrasound — the 2023 EULAR first-line test."
+              "Temporal artery tenderness belongs to the older classification criteria. Asked in 2022.",
+              "A negative biopsy does not exclude the disease. The exam repeats it, although the second biopsy is seldom positive. Asked in 2026.",
+              "Trap: C-reactive protein is not one of the older criteria. The newer ones add it, an ultrasound halo and sudden vision loss."
             ]
           }
         ],
@@ -22191,9 +22195,9 @@
           {
             "title": "",
             "items": [
-              "Never wait for the biopsy to start steroids; it stays informative for about a week.",
-              "Relapses return mostly as polymyalgia, not blindness; a rising ESR without symptoms means look for aortitis or hidden infection.",
-              "Current practice: aspirin only for critical carotid or vertebral stenosis (2021 American College of Rheumatology/Vasculitis Foundation); upadacitinib 15 mg/day is a newer steroid sparer (SELECT-GCA, 2025)."
+              "With a high risk of steroid side effects, add tocilizumab from the start. Asked in 2025.",
+              "Never wait for the biopsy to start steroids. It stays informative for about a week.",
+              "Relapses return mostly as polymyalgia, not blindness. A rising ESR without symptoms means look for aortitis or hidden infection."
             ]
           }
         ],
@@ -22211,7 +22215,7 @@
     "101s": [
       {
         "title": "RA epidemiology",
-        "mnemonic": "Rheumatoid arthritis favors women, but after 60 men catch up.",
+        "mnemonic": "Rheumatoid arthritis favors women, but after 60 men catch up. Sick gums are linked to it.",
         "page": "1608–1610",
         "groups": [
           {
@@ -22912,7 +22916,7 @@
     "104s": [
       {
         "title": "Immunosenescence and atypical infection",
-        "mnemonic": "A serious infection in old age often comes without fever.",
+        "mnemonic": "A serious infection in old age often comes without fever. Low albumin weakens the vaccine.",
         "page": "1667–1669",
         "groups": [
           {
@@ -23754,8 +23758,8 @@
           {
             "title": "",
             "items": [
-              "Trap: many older patients assume routine blood tests include HIV; ask what was actually tested.",
-              "Pre-exposure prophylaxis (PrEP) is presumed to work in older adults, but they were rarely studied and toxicity may be higher."
+              "Pre-exposure prophylaxis (PrEP) is presumed to work in older adults, but they were rarely studied and toxicity may be higher.",
+              "Trap: many older patients assume that routine blood tests include HIV. Ask what was actually tested."
             ]
           }
         ],
@@ -23771,7 +23775,7 @@
             "title": "",
             "items": [
               "Test at any age for unexplained cytopenia, zoster, new neuropathy, thrush, weight loss or cognitive change.",
-              "The fourth-generation test can miss the first days; with recent exposure add HIV-1 RNA polymerase chain reaction (PCR)."
+              "The fourth-generation test can miss the first days. After a recent exposure add HIV-1 RNA."
             ]
           }
         ],
@@ -23787,7 +23791,7 @@
             "title": "",
             "items": [
               "Do not wait for CD4 to fall: older adults suppress the virus well but rebuild CD4 slowly.",
-              "'Add exercise': weight gain on newer regimens brings hypertension, lipids, diabetes and fatty liver; counsel when therapy starts."
+              "Newer regimens bring weight gain, with hypertension, high lipids, diabetes and fatty liver. Advise exercise when therapy starts."
             ]
           }
         ],
@@ -23818,8 +23822,8 @@
           {
             "title": "",
             "items": [
-              "Mind: the Mini-Mental State Examination may miss the executive deficits of HIV; screen with the Montreal Cognitive Assessment, then formal testing.",
-              "Medications trap: protease inhibitors push up atorvastatin levels; check every new drug, vitamin and dose change for interactions."
+              "Mind: the Mini-Mental State Examination may miss the executive deficits of HIV. Screen with the Montreal Cognitive Assessment, then test formally.",
+              "Medications: protease inhibitors push up atorvastatin levels. Check every new drug, vitamin and dose change."
             ]
           }
         ],
@@ -23834,8 +23838,8 @@
           {
             "title": "",
             "items": [
-              "Mobility: people with HIV at 45-65 fall as often as people 65+ without it; ask about falls and prescribe strength training.",
-              "Matters most: anal cancer screening may need to be more aggressive; document the chosen decision-maker early.",
+              "Mobility: people with HIV at 45 to 65 fall as often as people over 65 without it. Ask about falls and prescribe strength training.",
+              "Matters most: anal cancer screening may need to be more aggressive. Document the chosen decision-maker early.",
               "Modifiable: sexually transmitted infections, food insecurity, loneliness, adherence and activity."
             ]
           }
@@ -23852,7 +23856,8 @@
             "title": "",
             "items": [
               "Zoster is always reactivation: an exposed virus-naive contact gets chickenpox, never zoster.",
-              "Exam trap (2026): of male sex, Asian race, lupus and interferon-gamma, only systemic lupus erythematosus is on the book's risk list."
+              "Systemic lupus erythematosus is a risk factor for zoster. Male sex is not. Asked in 2026.",
+              "Trap: immunosuppressive drugs raise the risk. Immunostimulants such as interferon-gamma do not."
             ]
           }
         ],
@@ -23874,8 +23879,8 @@
           {
             "title": "",
             "items": [
-              "Prodromal pain mimics myocardial infarction, cholecystitis, renal colic or disk disease; look for dermatomal hyperesthesia.",
-              "Ramsay Hunt (cranial nerves VII and VIII): facial palsy with ear vesicles; a painful Bell palsy in an older adult suggests zoster.",
+              "Prodromal pain mimics myocardial infarction, cholecystitis, renal colic or disk disease. Look for hypersensitive skin along a dermatome.",
+              "Ramsay Hunt (cranial nerves VII and VIII): facial palsy with ear vesicles. A painful Bell palsy in an older adult suggests zoster.",
               "Vesicle-fluid PCR when herpes simplex is possible, organs are involved or the host is immunocompromised."
             ]
           }
@@ -23898,8 +23903,8 @@
           {
             "title": "",
             "items": [
-              "Exam (2023): eye pain and blurred vision on day 4 without new vesicles still get oral antivirals plus urgent ophthalmology.",
-              "Exam (2022): zoster in untreated chronic lymphocytic leukemia gets IV acyclovir, not oral valacyclovir.",
+              "Eye pain and blurred vision days into the rash: oral acyclovir, even without new vesicles. Asked in 2023.",
+              "Zoster in untreated chronic lymphocytic leukemia gets intravenous acyclovir, not oral valacyclovir. Asked in 2022.",
               "Topical antivirals do not work at any stage."
             ]
           }
@@ -23956,6 +23961,7 @@
           {
             "title": "",
             "items": [
+              "Vaccinate the wife of a zoster patient too: it lowers her risk of postherpetic neuralgia. Asked in 2020.",
               "Recombinant glycoprotein E plus the AS01B adjuvant: no live virus, so immune compromise is not a contraindication.",
               "Frail adults keep about 90% protection with fewer reactions."
             ]
@@ -23973,14 +23979,14 @@
       },
       {
         "title": "Shingrix schedule and safety",
-        "mnemonic": "One in six feels floored, older arms feel less — two doses, never restart.",
+        "mnemonic": "A late second dose is fine: never restart.",
         "page": "1728–1730",
         "groups": [
           {
             "title": "",
             "items": [
-              "Only contraindication: severe allergy to a component or a prior dose; no varicella screening first.",
-              "Late second dose: just give it; never restart.",
+              "The only contraindication is a severe allergy to a component or a prior dose. No varicella screening first.",
+              "A late second dose is simply given. Never restart.",
               "Guillain-Barre syndrome within 42 days is a label warning (2026), not a contraindication."
             ]
           }
@@ -24002,9 +24008,9 @@
           {
             "title": "",
             "items": [
-              "בישראל: שינגריקס, חיסון לא-חי בשתי מנות, מתאים גם למדוכאי חיסון.",
-              "מומלץ מעל גיל 50; בסל הבריאות מגיל 65, ומגיל 18 בקבוצת סיכון (מדוכאי חיסון), בהשתתפות עצמית ובמרשם והפניה מרופא.",
-              "מומלץ גם אחרי שלבקת בעבר; בחולה פעיל ממתינים עד שכל הפצעים הגלידו."
+              "In Israel the vaccine is recommended from age 50, but the health basket covers healthy people from 65.",
+              "From age 18 it is for people at risk, such as the immunocompromised.",
+              "After zoster, wait until every lesion has crusted."
             ]
           }
         ],
@@ -24020,9 +24026,9 @@
           {
             "title": "",
             "items": [
-              "Eight ribonucleic acid (RNA) segments; only types A and B matter clinically.",
-              "Hemagglutinin (HA) binds for entry; neuraminidase (NA) cleaves sialic acid to release virions and is the drug target.",
-              "Drift = yearly small mutations, so a new vaccine every year; shift = whole-segment swap with an animal virus, the pandemic route."
+              "Only types A and B matter clinically. The genome has eight RNA segments.",
+              "Hemagglutinin binds for entry. Neuraminidase frees the new viruses, and it is the drug target.",
+              "Drift is small yearly mutations, so a new vaccine every year. Shift swaps a whole segment with an animal virus: the pandemic route."
             ]
           }
         ],
@@ -24044,9 +24050,8 @@
           {
             "title": "",
             "items": [
-              "Older adults catch influenza as often as young adults but are hospitalized far more (136–508 versus 10–25 per 100,000).",
-              "The only clues may be cough, a change in baseline temperature, or a flare of chronic lung disease or heart failure.",
-              "Secondary bacterial pneumonia after influenza: Streptococcus pneumoniae or Staphylococcus aureus."
+              "Pneumonia soon after influenza in a nursing-home resident: Streptococcus pneumoniae or Staphylococcus aureus. Asked in 2023.",
+              "The only clues may be cough, a change in baseline temperature, or a flare of chronic lung disease or heart failure."
             ]
           }
         ],
@@ -24062,7 +24067,7 @@
             "title": "",
             "items": [
               "Rapid antigen tests are insensitive in older adults, so a negative result does not rule out influenza.",
-              "RT-PCR is the test; nursing homes must test because RSV looks the same.",
+              "RT-PCR is the test. Nursing homes must test, because RSV looks the same.",
               "Spread is by large droplets from coughs and sneezes, so staff wear masks."
             ]
           }
@@ -24095,8 +24100,8 @@
           {
             "title": "",
             "items": [
-              "Onset is explosive, yet one study found outbreaks commonly missed even with active nurse surveillance.",
-              "Control: hand hygiene, neuraminidase-inhibitor prophylaxis for well residents, and vaccination of the unvaccinated; cohorting is usually not feasible.",
+              "The onset is explosive. Even with active nurse surveillance, outbreaks were commonly missed.",
+              "Control: hand hygiene, a neuraminidase inhibitor for well residents, and vaccination of the unvaccinated. Cohorting is usually not feasible.",
               "Four cluster-randomized trials show staff vaccination lowers resident mortality."
             ]
           }
@@ -24119,9 +24124,9 @@
           {
             "title": "",
             "items": [
-              "Adamantanes (amantadine, rimantadine) face widespread resistance and are no longer recommended.",
-              "Asthma or chronic obstructive pulmonary disease: avoid inhaled zanamivir, which can provoke bronchospasm; give oral oseltamivir dosed for kidney function.",
-              "A symptomatic patient needs treatment doses, not prophylactic doses; resistance to baloxavir emerges quickly."
+              "A woman with asthma, exposed to her daughter's influenza: besides the vaccine, give oseltamivir. Asked in 2024.",
+              "With asthma or chronic obstructive pulmonary disease, avoid inhaled zanamivir, which can provoke bronchospasm.",
+              "A symptomatic patient needs treatment doses, not prophylactic doses. Resistance to baloxavir emerges quickly."
             ]
           }
         ],
@@ -24136,8 +24141,8 @@
           {
             "title": "",
             "items": [
-              "In one surveillance study, children acquired and shed influenza about twice as often as adults.",
-              "Vaccinating 86% of children in one community cut adult influenza by one-third; Japan's excess deaths rose after its school program ended in 1994.",
+              "Children acquired and shed influenza about twice as often as adults.",
+              "Vaccinating 86% of the children of a community cut adult influenza by one-third. Japan's excess deaths rose after its school program ended in 1994.",
               "Randomized proof that vaccinating children protects older adults remains limited."
             ]
           }
@@ -24160,9 +24165,9 @@
           {
             "title": "",
             "items": [
+              "RSV and influenza give similar symptoms, but fever is more typical of influenza. Asked in 2024.",
               "RSV leaves weak immunity, so reinfection recurs throughout life.",
-              "It circulates in winter, often before influenza.",
-              "Later studies show RSV hospitalization rates in older adults similar to or higher than influenza; nursing-home attack rates range from 2% to 90%."
+              "Nursing-home attack rates range from 2% to 90%."
             ]
           }
         ],
@@ -24189,9 +24194,9 @@
           {
             "title": "",
             "items": [
-              "Less fever and more wheeze than influenza, but not reliably distinguishable: test by RT-PCR, as culture is only 50% sensitive.",
-              "Care is supportive; aerosolized ribavirin has sparse adult data, is hard to give by mask, and is teratogenic for staff and visitors.",
-              "Hand hygiene, gowns, and gloves; Hazzard lists no licensed vaccine, but single-dose adult vaccines now exist."
+              "Wheezing is more prominent with RSV than with influenza. Asked in 2026.",
+              "Test by RT-PCR, because viral culture is only 50% sensitive.",
+              "Care is supportive. Single-dose adult vaccines now exist."
             ]
           }
         ],
@@ -24206,9 +24211,8 @@
           {
             "title": "",
             "items": [
-              "Viruses appear in 12%–18% of older-adult pneumonias.",
-              "Human metapneumovirus is RSV's milder cousin; parainfluenza type 3 causes the most severe disease; rhinovirus triggers wheeze.",
-              "Adenovirus is a DNA virus that reddens eyes; intravenous cidofovir helps immunocompromised patients but can harm the kidneys."
+              "Human metapneumovirus is RSV's milder cousin. Parainfluenza type 3 most often causes severe disease. Rhinovirus triggers wheeze.",
+              "Adenovirus can cause conjunctivitis. Intravenous cidofovir helps immunocompromised patients but can harm the kidneys."
             ]
           }
         ],
@@ -24230,9 +24234,9 @@
           {
             "title": "",
             "items": [
-              "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) enters through angiotensin-converting enzyme 2 (ACE2), like SARS-CoV.",
-              "High upper-airway viral load and shedding that peaks at onset allow spread before symptoms (up to 79% of documented cases in one study).",
-              "Droplets, airborne particles, and the conjunctiva transmit it (protect eyes); there was no evidence of fecal-oral spread."
+              "SARS-CoV-2 enters through the ACE2 receptor. Asked in 2024.",
+              "Shedding peaks at onset, which allows spread before symptoms.",
+              "Droplets, airborne particles and the conjunctiva transmit it, so protect the eyes."
             ]
           }
         ],
@@ -24247,9 +24251,9 @@
           {
             "title": "",
             "items": [
-              "In one study (mean age 81), 40% presented with falls, weakness, or delirium.",
-              "In one hospitalized cohort, Clinical Frailty Scale frailty predicted outcome better than age or comorbidity alone.",
-              "Long-term care held 2% of cases but over a quarter of deaths; in one study, isolation raised mortality about as much as smoking."
+              "In a study with a mean age of 81, 40% presented with falls, weakness or delirium.",
+              "In hospital, frailty predicted the outcome better than age or comorbidity alone.",
+              "Long-term care held 2% of cases but over a quarter of deaths. Isolation raised mortality about as much as smoking."
             ]
           }
         ],
@@ -24264,9 +24268,9 @@
           {
             "title": "",
             "items": [
-              "Nasopharyngeal RT-PCR leads; antigen tests are faster but less sensitive, and serology has no role in acute diagnosis.",
+              "Nasopharyngeal RT-PCR leads. Antigen tests are faster but less sensitive. Serology has no role in acute diagnosis.",
               "Dexamethasone lowers mortality only in patients needing oxygen or ventilation.",
-              "Current practice: early outpatient nirmatrelvir–ritonavir or remdesivir for high-risk older adults; check ritonavir drug interactions."
+              "Now: early outpatient nirmatrelvir–ritonavir or remdesivir for high-risk older adults. Check the interactions of ritonavir."
             ]
           }
         ],
@@ -24276,88 +24280,131 @@
     ],
     "laws": [
       {
-        "title": "זכויות החולה והגבלה פיזית",
-        "mnemonic": "הסכמה בדעת, תוספת בדיו; סירוב בוועדה, תוספת בחירום ללא הסכמה בשלושה (אם הנסיבות מאפשרות), והגבלה כשאין ברירה.",
+        "title": "זכויות המטופל והסכמה מדעת",
+        "mnemonic": "הסכמה בדעת, תוספת בדיו. מי שיכול להסכים אך אינו יכול לחתום מסכים בפני שני עדים.",
         "source": "חוק זכויות החולה, התשנ״ו–1996 (סעיפים 1–20); חוזר מינהל רפואה 15/2009",
-        "revisionGroup": "זכויות המטופל והגבלה פיזית",
+        "revisionGroup": "זכויות המטופל והסכמה מדעת",
         "groups": [
           {
             "title": "",
             "items": [
-              "מלכודת: כשיר רשאי לסרב גם לדיאליזה; טיפול בניגוד לרצונו רק באישור ועדת אתיקה ובתנאי סעיף 15, לא בהחלטת המשפחה או הרופא לבדו.",
-              "מלכודת: מי שאינו יכול לחתום על טיפול שבתוספת הראשונה מסכים בפני עדים, ובחירום בעל פה; בשני המקרים מתעדים בכתב סמוך ככל האפשר.",
-              "תרשומת אישית של המטפל אינה חלק מהרשומה הרפואית (סעיף 17).",
-              "הגבלה פיזית: כשיר המתנגד — אסור; קרוב ללא מינוי אינו מסכים במקומו."
+              "בטיפול שבתוספת הראשונה בחירום אפשר להסכים בעל פה. מתעדים בכתב בהקדם האפשרי גם הסכמה בעל פה וגם הסכמה בפני עדים.",
+              "אם בגלל החירום אי אפשר לקבל הסכמה, נותנים טיפול דחוף. לטיפול שבתוספת נדרשת הסכמת שלושה רופאים, אלא אם נסיבות החירום אינן מאפשרות זאת.",
+              "מטופל כשיר רשאי לסרב גם לדיאליזה. רק ועדת האתיקה רשאית לאשר טיפול למרות הסירוב בסכנה חמורה ובתנאי החוק.",
+              "תרשומת אישית של המטפל אינה חלק מהרשומה הרפואית."
             ]
           }
         ]
       },
       {
-        "title": "כשרות משפטית וייפוי כוח",
-        "mnemonic": "כשרות בראש: תומך לא מחליף, מיופה קודם, זמני לדחוף, ואפוטרופוס בסוף",
+        "title": "מי מוסמך להחליט?",
+        "mnemonic": "התומך עוזר, המטופל מחליט. אם אינו יכול להחליט גם בעזרת תמיכה, בודקים מי מוסמך לייצג אותו.",
         "source": "חוק הכשרות המשפטית והאפוטרופסות (סעיפים 2, 32א–35א, 67ב–74א); חוק זכויות החולה (סעיפים 14א–14ג); הנחיית 07.08.2023; חוזר 10/2006",
-        "revisionGroup": "כשרות משפטית וייצוג",
+        "revisionGroup": "מי מוסמך להחליט?",
         "groups": [
           {
             "title": "",
             "items": [
-              "סדר הייצוג: מיופה כוח שנכנס לתוקף או אפוטרופוס קודמים; מקבל החלטות זמני רק בהיעדרם ובטיפול דחוף.",
-              "קדימות למקבל החלטות זמני: בן זוג, ילד, הורה, אח — אלא אם נקוב שם בייפוי כוח שהופקד וטרם נכנס לתוקף או בהנחיות מקדימות.",
-              "מלכודת (נשאל 2024, 2026): בטיפול דחוף בבית חולים לא מחכים לאישור האפוטרופוס הכללי — מיופה הכוח מציג את המסמך ומתחייב לפעול מולו.",
-              "מלכודת: ייפוי כוח מתמשך אינו מסמיך לפעול לפי חוק החולה הנוטה למות, ומקבל החלטות זמני אינו מסמיך לאשפוז פסיכיאטרי.",
-              "בני המשפחה רשאים להסכים על מקבל החלטות זמני שלא לפי סדר הקדימויות, ובלבד שהסכימו הקודמים לו בסדר ובני המשפחה באותו מדרג."
+              "בודקים תחילה אם יש מיופה כוח פעיל או אפוטרופוס רפואי. רק בהיעדרם ובצורך דחוף בודקים מינוי מקבל החלטות זמני.",
+              "בבית חולים אפשר לפעול לפני האישור כשאין יכולת להסכים, הטיפול דחוף וההפעלה תואמת לרצון שבמסמך. מיופה הכוח מציג את המסמך ומתחייב להשלים את ההפעלה.",
+              "לייצוג זמני קודם מי שנבחר בייפוי כוח שהופקד וטרם הופעל או בהנחיות מקדימות למינוי אפוטרופוס. אחריו באים לפי הסדר בן זוג, ילד, הורה ואח.",
+              "אפשר לשנות את הסדר בהסכמת הקודמים למועמד והקרובים באותה דרגה.",
+              "ייפוי כוח מתמשך אינו מסמיך לפעול לפי חוק החולה הנוטה למות. מקבל החלטות זמני אינו מוסמך להסכים לאשפוז פסיכיאטרי."
             ]
           }
         ]
       },
       {
         "title": "חוק החולה הנוטה למות",
-        "mnemonic": "כשיר משכנעים; לא־כשיר בסבל משמעותי ורצון שנקבע — לא־סופי מזינים, סופי שומר נוזלים אלא אם רופא אחראי קבע נזק; מפסיקים מחזורי בלבד.",
+        "mnemonic": "מחזור שהסתיים אפשר שלא לחדש בתנאי החוק. טיפול רציף אין מפסיקים אם ההפסקה עלולה לגרום למוות.",
         "source": "חוק החולה הנוטה למות, התשס״ו–2005 (סעיפים 3–57); המלצות מותב הוועדה הארצית להזנה בקיהיון (11.08.2016)",
-        "revisionGroup": "סוף חיים והזנה בקיהיון",
+        "revisionGroup": "חוק החולה הנוטה למות",
         "groups": [
           {
             "title": "",
             "items": [
-              "ייפוי כוח לפי חוק זה הוא מסמך נפרד מייפוי כוח מתמשך; העדים אינם מיופי הכוח ואין להם עניין בממנה.",
-              "מלכודת: הנחיות מקדימות שפג תוקפן אינן מחייבות, אך הרופא האחראי חייב לעיין בהן.",
-              "רציף — לא מפסיקים; מחזורי — רשאים לא לחדש; הקלת כאב וסבל מותרת גם בסיכון סביר לחיים.",
-              "בקיהיון אין מונעים הזנה בגלל הירידה הקוגניטיבית לבדה: האכלה פומית איטית קודמת, PEG (גסטרוסטומיה אנדוסקופית מלעורית) עדיף על זונדה קבועה, ולא מתקינים PEG במחלה חריפה או בשלב סופי.",
-              "במצב חירום רפואי של חולה בשלב סופי מותר להימנע מטיפול רפואי מציל חיים, אלא אם נודע למטפל כי נקבע שרצון החולה לקבל טיפול כזה. חולה בשלב סופי הוא מי שכשלו כמה מערכות חיוניות בגופו ותוחלת חייו, אף אם יינתן לו טיפול, אינה עולה על שבועיים."
+              "כשחולה כשיר מסרב, מכבדים את רצונו ומנסים לשכנע לקבל מזון ונוזלים.",
+              "בחולה שאינו כשיר, סובל סבל משמעותי ונקבע שאינו רוצה בהארכת חייו, ממשיכים מזון ונוזלים עד לשלב הסופי. בשלב הסופי ממשיכים בנוזלים אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.",
+              "בשלב הסופי כשלו כמה מערכות חיוניות ונותרו עד שבועיים גם עם טיפול. בחירום בשלב זה מותר להימנע מטיפול מציל חיים אלא אם ידוע שנקבע שרצונו לקבלו.",
+              "ייפוי כוח לפי חוק החולה הנוטה למות נפרד מייפוי כוח מתמשך. העדים אינם מיופי הכוח ואין להם עניין בממנה.",
+              "הרופא האחראי חייב לעיין גם בהנחיות מקדימות שפג תוקפן, אף שכבר אינן מחייבות.",
+              "חובה לפעול להקלת כאב וסבל גם כשכרוך בכך סיכון סביר לחיים.",
+              "אין מונעים מזון בגלל קיהיון בלבד. מעדיפים האכלה איטית דרך הפה. בהזנה מלאכותית ממושכת מעדיפים גסטרוסטומיה אנדוסקופית מלעורית (PEG) על זונדה קבועה אם הפעולה מתאימה. אין מתקינים PEG במחלה חריפה או בשלב הסופי."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "הגבלה פיזית",
+        "mnemonic": "מגבילים רק כשאין חלופה. אסור להגביל בגיר כשיר שמתנגד במפורש.",
+        "source": "חוק זכויות החולה, התשנ״ו–1996 (סעיפים 1–20); חוזר מינהל רפואה 15/2009",
+        "revisionGroup": "הגבלה פיזית",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "קרוב משפחה ללא מינוי אינו רשאי להסכים במקום המטופל.",
+              "רופא במחלקה או אחות אחראית משמרת מורים על הגבלה. נותן ההוראה חותם ומוסיף חותמת."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "דיווח על נהיגה",
+        "mnemonic": "הרופא מדווח, המרב״ד ממליץ, רשות הרישוי מחליטה.",
+        "source": "חוק העונשין (סעיף 368ד, תיקון 152); חוזרי מנכ״ל 22/03 ו־20/2012; פקודת התעבורה (סעיף 12ב) וחוזר 6/2023 (עדכון 24.08.2023)",
+        "revisionGroup": "דיווח על נהיגה",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "בודקים מצב כרוני או קבוע. מדווחים על פגיעה בפועל או על סכנה ממשית לאובדן שליטה פתאומי.",
+              "אבחנה התחלתית בלי פגיעה או סיכון אינה מספיקה. במצב חריף חולף מזהירים מפני נהיגה עד להתייצבות ומתעדים.",
+              "החריג של עילפון ואזווגאלי אופייני חל ברישיון פרטי בלבד."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "התעמרות בזקנים",
+        "mnemonic": "יש יסוד? שוברים סוד. חשד סביר לעבירה בחסר ישע בידי האחראי עליו מחייב דיווח מיידי לפקיד סעד או למשטרה. אם הפגיעה מצריכה אשפוז, מאשפזים ל־24 שעות לפחות או נוקטים אמצעי הגנה מיידיים אחרים.",
+        "source": "חוק העונשין (סעיף 368ד, תיקון 152); חוזרי מנכ״ל 22/03 ו־20/2012; פקודת התעבורה (סעיף 12ב) וחוזר 6/2023 (עדכון 24.08.2023)",
+        "revisionGroup": "התעמרות בזקנים",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "כאשר קיימת חובת דיווח מדווחים גם אם חסר הישע מתנגד. אין לכפות טיפול על זקן כשיר שאינו חסר ישע.",
+              "בודקים ביחידות ומזמינים עובד סוציאלי מיד. מצלמים רק בהסכמה. מתאמים שחרור עם פקיד סעד והצוות המטפל."
             ]
           }
         ]
       },
       {
         "title": "סיווגים תפקודיים ושיקום",
-        "mnemonic": "סיעודי מרותק, תשוש־נפש משוטט, מורכב בשבעה — ושיקום מוציא ממורכב",
+        "mnemonic": "קודם בודקים אפשרות לשיקום. סיעוד מורכב דורש גם תלות קבועה מתאימה וגם טיפול מיומן.",
         "source": "נוהל 0.2.1; נוהל 3.4.2; חוזרי מינהל רפואה 4/2009, 20/2009, 4/2010, 26/2010; חוזר מנכ״ל 8/2018; נוהל 0.4.4; מבקר המדינה (יוני 2026)",
-        "revisionGroup": "סיווג, שיקום ומימון גריאטרי",
+        "revisionGroup": "סיווגים תפקודיים ושיקום",
         "groups": [
           {
             "title": "",
             "items": [
-              "מלכודת: ירידה תפקודית זמנית אינה סיווג סיעודי קבוע; במחלוקת על סיווג (למעט שיקומי) מכריע הגריאטר המחוזי.",
-              "מלכודת: פצע לחץ, עיכוב דריכה זמני, זונדה או PEG וירידה קוגניטיבית עם יכולת לשתף פעולה אינם שוללים שיקום.",
-              "גמלת סיעוד (ביטוח לאומי): שש רמות; כ־392,000 מקבלים בסוף 2025, 95% מהסיעודיים מטופלים בבית, והקרן צפויה להתרוקן ב־2035 (מבקר המדינה, 2026).",
-              "לסיעוד מורכב נדרש מטופל המוגדר סיעודי או תשוש נפש באופן קבוע. פצע לחץ בדרגה 3 או 4 הוא מצב מזכה. מזכים גם: עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך, בעיות נשימתיות הדורשות, למשל, טיפול קבוע בטרכאוסטומיה או הנשמה במכשיר (BIPAP) ללא טרכאוסטומיה, דיאליזה קבועה, ממאירות הדורשת טיפול אקטיבי ועירויי דם חוזרים לתקופה ממושכת בתדירות העולה על פעם בחודש. מזכה גם מצב בלתי יציב הדורש טיפול וניטור רפואי רצוף, כשלא נדרש אשפוז בבית חולים כללי. מטופל הזקוק להנשמה ממושכת במכשיר אינו מתאים.",
-              "מלכודת: תשוש נפש מתהלך עם ירידה קוגניטיבית וזקוק לעזרה מלאה; נכה נפש מוגבל בתפקוד היומיומי על רקע מחלת נפש."
+              "ירידה תפקודית זמנית אינה קובעת סיווג סיעודי קבוע. במחלוקת על הסיווג מכריע הגריאטר המחוזי, למעט בשיקום.",
+              "עיכוב דריכה זמני אינו שולל שיקום. פצע לחץ, זונדה או PEG אינם שוללים שיקום שאפשר לבצע. גם עם ירידה קוגניטיבית בודקים אם המטופל יכול לשתף פעולה ולהשתפר.",
+              "תשוש נפש מתהלך אך זקוק לעזרה מלאה בגלל ירידה קוגניטיבית. אצל נכה נפש הפגיעה בתפקוד נובעת ממחלת נפש.",
+              "גמלת סיעוד (ביטוח לאומי): שש רמות; כ־392,000 מקבלים בסוף 2025, 95% מהסיעודיים מטופלים בבית, והקרן צפויה להתרוקן ב־2035 (מבקר המדינה, 2026)."
             ]
-          }
-        ]
-      },
-      {
-        "title": "התעמרות בזקנים ודיווח נהיגה",
-        "mnemonic": "יש יסוד? שוברים סוד. חשד סביר לעבירה בחסר ישע בידי האחראי עליו מחייב דיווח מיידי לפקיד סעד או למשטרה. אם הפגיעה מצריכה אשפוז, מאשפזים ל־24 שעות לפחות או נוקטים אמצעי הגנה מיידיים אחרים.",
-        "source": "חוק העונשין (סעיף 368ד, תיקון 152); חוזרי מנכ״ל 22/03 ו־20/2012; פקודת התעבורה (סעיף 12ב) וחוזר 6/2023 (עדכון 24.08.2023)",
-        "revisionGroup": "התעמרות ונהיגה",
-        "groups": [
+          },
           {
-            "title": "",
+            "title": "מה יכול להצדיק סיעוד מורכב אצל מטופל סיעודי או תשוש נפש בקביעות?",
             "items": [
-              "חסר ישע: חשד סביר לעבירה בידי האחראי עליו — מדווחים לפקיד סעד או למשטרה גם נגד רצונו ומעל הסודיות; בזקן כשיר שאינו חסר ישע אין כופים.",
-              "בודקים ביחידות, מזמינים עובד סוציאלי מיד, מצלמים רק בהסכמה ומשחררים רק בתיאום עם פקיד סעד.",
-              "מרב״ד: מדווחים על מצב כרוני עם פגיעה בפועל או סכנת אובדן שליטה פתאומי; לא על מצב חריף חולף, אבחנה התחלתית או עילפון וזווגאלי אופייני ברישיון פרטי. הדיווח אינו שלילת רישיון."
+              "חוסר יציבות המחייב טיפול וניטור רצופים ללא צורך באשפוז כללי.",
+              "פצע לחץ בדרגה 3 או 4.",
+              "עירוי נוזלים או תרופות לווריד לאורך זמן.",
+              "צורך בטיפול נשימתי קבוע, כגון טיפול בטרכאוסטומיה או הנשמת BiPAP ללא טרכאוסטומיה. מונשם ממושך אינו מתאים למחלקה.",
+              "דיאליזה קבועה.",
+              "ממאירות המחייבת טיפול פעיל.",
+              "עירויי דם חוזרים לאורך זמן, יותר מפעם בחודש."
             ]
           }
         ]

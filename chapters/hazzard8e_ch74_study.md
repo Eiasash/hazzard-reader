@@ -312,27 +312,24 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 75 years or older | Prasugrel carries a boxed warning from this age, because of bleeding. If essential, give a maintenance dose of 5 mg daily<span class="study-source-link"> (ESC, 2023)</span>. | <span class="exam-chip">2024</span> |
-| 100 mg of aspirin a day | The ASCEND trial compared this with placebo in people with diabetes, for primary prevention. Cardiovascular events fell, but major bleeding rose from 3.2% to 4.1%. | <span class="exam-chip">2024</span> |
-| >70 yr | ASPREE primary aspirin: no disability-free survival gain, more hemorrhage; POPular AGE (≥70, non-ST-elevation acute coronary syndrome [ACS], Lancet 2020): clopidogrel bleeds less than ticagrelor or prasugrel | 2024 |
-| 2 years after PCI, 5 after CABG | Do not repeat a stress test before this if the symptoms have not changed. A change in symptoms is a reason to test again. | <span class="exam-chip">2024</span> |
-| 3 flights / 10 min | Fit 82-year-old with angina and a normal electrocardiogram (ECG): exercise ECG first | 2023 |
-| LVEF 45% | After non-ST-elevation myocardial infarction (MI; NSTEMI) with left ventricular ejection fraction (LVEF) 45% and pulse 58: add ramipril, not a beta-blocker | 2020 |
-| 26% | In the HOPE trial, ramipril cut coronary death by this much after 5 years. The dose was 10 mg a day. The benefit was greater from age 65. | <span class="exam-chip">2020</span> |
-| >99th percentile | Abnormal troponin: above the 99th percentile upper reference limit | — |
-| 20% to 70% | Intermediate pretest probability, where stress testing helps most. At 20% or less it is low, and the patient can often just be followed. Above this range it is high, and catheterization can come first if revascularization is an option. | — |
-| 80% before, over 60% after | After a negative stress test, a woman at this high risk still has more than a 60% chance of coronary disease. | — |
-| 81 mg daily | Aspirin when indicated for secondary prevention. Doses above 150 mg/day increase bleeding without apparent added efficacy. | — |
-| At least 2.5 years | Time on a statin before 1 major cardiovascular event is prevented in 100 treated adults, in primary prevention at ages 50 to 75. | — |
-| LDL cholesterol 70 to 189 mg/dL | From age 75, a moderate-intensity statin "may be reasonable" at this level (Class IIb). | — |
-| First year | A beta-blocker helps most in the first year after a myocardial infarction. | — |
-| 44% and 56% | Early invasive care cut death or MI at 30 days by 44% from age 65, and by 56% after 75 (TACTICS-TIMI 18). | — |
-| Ejection fraction under 35% | Choose CABG when it is this low and the muscle is viable, or with left main disease or diabetes. In stable disease at 35% or more, starting with medical therapy is safe. A fractional flow reserve (FFR) under 0.8 shows which lesion to treat by PCI. | — |
-| 6 hours | More than two-thirds of MI patients over 65 do not reach the hospital within this time. From age 80, about 8% die in the hospital. | — |
-| 15% | Fibrinolysis cut deaths by this much at age 75 or older. Its risk of brain bleeding after 70 is 0.7% to 2.1%, and nearly 3% after 85. | — |
-| 10 mL/min | A fall this big in creatinine clearance raises in-hospital mortality as much as 10 more years of age. Calculate the clearance in every acute coronary syndrome from age 75. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Exercise ECG as the first test | A normal resting ECG, able to exercise, and no earlier stent or bypass: exercise ECG first.<br>Now CT angiography or stress imaging first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a>, <a href="?chapter=74#p1139">p. 1139</a>, ESC 2024</span> · <span class="exam-chip">2023</span> |
+| When stress testing needs imaging | A paced rhythm, an abnormal resting ECG, or an earlier stent or bypass.<br>Unable to exercise: drug stress imaging. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024</span> |
+| Angioplasty for a heart attack: the drugs | Aspirin, clopidogrel or ticagrelor, and one parenteral anticoagulant.<br>Enoxaparin with fondaparinux cannot replace clopidogrel or ticagrelor. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
+| Ramipril or beta-blocker after a heart attack | Mildly reduced ejection fraction and a slow pulse: add ramipril, not a beta-blocker.<br>A beta-blocker helps most in the first year. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a></span> · <span class="exam-chip">2020</span> |
+| Clopidogrel with aspirin after NSTEMI | In non-ST-elevation myocardial infarction (NSTEMI), adding it cut cardiovascular death, infarction or stroke by 20%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
+| Antiplatelet choice in old age | Prasugrel: boxed warning from age 75, because of bleeding. If essential, give 5 mg daily.<br>From age 70, in non-ST-elevation acute coronary syndrome, clopidogrel bleeds less than ticagrelor. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a>, ESC, 2023, Lancet, 2020</span> · <span class="exam-chip">2024</span> |
+| Aspirin for primary prevention | After 70: no gain in disability-free survival, and more major hemorrhage.<br>In diabetes, 100 mg a day cut cardiovascular events. Major bleeding rose from 3.2% to 4.1%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
+| Repeat stress test without new symptoms | Not before 2 years after coronary angioplasty (PCI), or 5 after bypass surgery.<br>A change in symptoms is a reason to test again. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024</span> |
+| Ramipril for high cardiovascular risk | The dose tested was 10 mg a day.<br>After 5 years, coronary death was 26% lower. The benefit was greater from age 65. | <span class="study-source-link"><a href="?chapter=74#p1143">p. 1143</a></span> · <span class="exam-chip">2020</span> |
+| When to choose bypass surgery | Ejection fraction under 35% with viable muscle.<br>Left main disease, or diabetes with multivessel disease. | <span class="study-source-link"><a href="?chapter=74#p1144">p. 1144</a></span> |
+| Early invasive care in NSTEMI | Death or MI at 30 days fell by 44% from age 65, and by 56% after 75. | <span class="study-source-link"><a href="?chapter=74#p1144">p. 1144</a></span> |
+| Statin from age 75 | LDL cholesterol 70 to 189 mg/dL: moderate intensity "may be reasonable".<br>Ages 50 to 75, no prior disease: at least 2.5 years to prevent 1 event per 100. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a>, <a href="?chapter=74#p1142">p. 1142</a></span> |
+| Aspirin dose for secondary prevention | 81 mg daily. Above 150 mg/day bleeding rises without added efficacy. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> |
+| Creatinine clearance in acute coronary syndrome | Calculate it in every patient from age 75.<br>A fall of 10 mL/min raises in-hospital mortality as much as 10 more years of age. | <span class="study-source-link"><a href="?chapter=74#p1147">p. 1147</a></span> |
+| Pretest probability and testing | Above 20% to 70%: stress testing helps most.<br>Higher: catheterization can come first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a></span> |
+| Fibrinolysis in old age | At 75 or older it cut deaths by 15%.<br>Brain bleeding after 70: 0.7% to 2.1%, nearly 3% after 85. | <span class="study-source-link"><a href="?chapter=74#p1145">p. 1145</a>, <a href="?chapter=74#p1146">p. 1146</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1148</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92fb4b43790e0815a2591e91,mcq-50a8d3094541c315ba9859cf,mcq-a4e3d6ba430e0534aff9d3e6,mcq-fa33b286f3d03d33e2242529,mcq-13e618f70748ac4d528540ae">Asked 5x · 2024, 2023, 2020</a></p>

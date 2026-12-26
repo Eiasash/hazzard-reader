@@ -279,12 +279,15 @@ Clear goals guide both starting and stopping burdensome care. Evaluate at regula
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| Up to 70%–100% | Constipation prevalence in palliative care | 2021 |
-| Daily | Constipation inquiry frequency in palliative care | 2021 |
-| **Arterial oxygen pressure ≤55 mm Hg or saturation ≤88%** (≤59 mm Hg or ≤89% with heart failure or cor pulmonale, pulmonary hypertension, or erythrocytosis) | Resting cutoffs for long-term oxygen in chronic obstructive pulmonary disease | — |
-| Noninvasive ventilation (NIV) | May relieve dyspnea in selected advanced-cancer patients with acute respiratory failure, most in hypercapnic ones. | 2021 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Long-term oxygen in COPD | Oxygen pressure at most 55 mmHg or saturation at most 88%.<br>At most 59 mmHg or 89% with cor pulmonale, heart failure, pulmonary hypertension or erythrocytosis. | <span class="study-source-link"><a href="?chapter=69#p1256">p. 1256</a></span> · <span class="exam-chip">2022</span> |
+| Noninvasive ventilation | May relieve dyspnea in selected advanced-cancer patients with acute respiratory failure, most in hypercapnic ones. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a>, Nava et al., Lancet Oncol, 2013</span> · <span class="exam-chip">2021</span> |
+| Asking about constipation | Ask every day in palliative care. | <span class="study-source-link"><a href="?chapter=69#p1071">p. 1071</a>, December 2021 exam, Q46</span> · <span class="exam-chip">2021</span> |
+| Refractory breathlessness | Treat the cause first: a beta-agonist for COPD, a diuretic for heart failure.<br>Opioids may then help. Several studies show some benefit. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
+| Morphine in weak kidneys | Morphine-3-glucuronide accumulates and is neurotoxic: hyperalgesia, allodynia and myoclonus. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
+| MRC breathlessness grades 1 to 3 | 1: only on strenuous exercise. 2: hurrying on level ground or up a slight hill.<br>3: walks slower than most people, or stops after 15 minutes at own pace. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
+| MRC breathlessness grades 4 and 5 | 4: stops after a few minutes on level ground.<br>5: housebound, or breathless undressing. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1256">Hazzard p. 1256</a>; <a href="?chapter=81#p1264">p. 1264</a>; Harrison 22e, p. 82 (bowel-habit history; neither book gives an inquiry frequency); Nava et al., Lancet Oncol, 2013; December 2021 exam, Q46 (palliative constipation inquiry: accepted answer is daily inquiry) and Q47 (noninvasive ventilation in a patient with metastatic lung cancer and COPD, SpO2 92%: accepted answer is that it can relieve symptoms)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>

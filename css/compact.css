@@ -120,4 +120,4 @@ button.tip:active{background:var(--tint)}
 }
 :root[data-theme=dark] #panel .cram-rank {font-size:max(13px,.85em)}
 
-#mcqViewport:is(.is-directory,:has(.sim-result-breakdown)).bars-hidden {top:var(--vv-top,0px)!important}
+#mcqViewport:is(.is-directory,:has(.sim-result-breakdown,.result-details)).bars-hidden {top:var(--vv-top,0px)!important}

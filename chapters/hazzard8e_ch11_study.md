@@ -320,27 +320,25 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 0.5 mg 3x/day | Clonazepam regimen in 2026 stem; avoid benzodiazepines per Beers Criteria | 2026 |
-| ≥9.5 years | Life expectancy where modeling suggests cost-effective biennial mammography | 2024 |
-| 40 decibels (dB) | Handheld audioscope tone level for office hearing screening | 2024 |
-| >10 years | Minimum life expectancy for colorectal/cancer screening benefit | 2024, 2022 |
-| Over 65 | Go on screening for diabetes with a fasting glucose or an A1C. Nearly everyone this age should have the pneumococcal vaccine. Give one dose of Tdap (tetanus, diphtheria and pertussis) if none was given after age 19. | <span class="exam-chip">2024, 2023</span> |
-| 6–12 months | Book interval from 13-valent conjugate (PCV13) to 23-valent polysaccharide (PPSV23) pneumococcal vaccine at ≥65. Minimum interval is 8 weeks [p. 1690] | <span class="exam-chip">2023</span> |
-| 1, 5 or 10 years | Colorectal screening: a stool blood test every year, or sigmoidoscopy every 5 years, or colonoscopy every 10 years. | — |
-| Age 65 | After this age stop Pap smears if screening was adequate: three negative cytologies in a row, or two negative papillomavirus co-tests, within 10 years and the last within 5. | — |
-| Hazzard lists annual low-dose CT for ages 55–74 (up to 80), ≥30 pack-years and current smoking or quitting within 15 years [p. 164]. | Mortality benefit emerged after 6 years [p. 163]. Israel uses ages 60–74 and ≥20 pack-years with the same smoking or quit criteria. | — |
-| 1–5 years (1–3 intensive) | Time to benefit for antihypertensive therapy | — |
-| 2.5 years | Time before a statin helps in primary prevention. After a recent myocardial infarction it helps within 3 months. | — |
-| 8–15 years | Time to benefit for intensive glycemic control | — |
-| 6–8 weeks | Time to benefit for antidepressant therapy | — |
-| 2 doses, 2 to 6 months apart | The recombinant zoster vaccine. From age 70 it prevents 91% of zoster cases. It cuts postherpetic neuralgia by 89%. | — |
-| 24.2% | Higher efficacy of high-dose influenza vaccine at age ≥65 | — |
-| Every 10 years | Tetanus-diphtheria (Td) booster interval after a single Tdap at age ≥65 | — |
-| ≥5% in 6–12 months | Unintentional weight loss warranting clinical evaluation | — |
-| Body mass index (BMI) <19 kg/m² | Associated with higher mortality at age >70 than BMI >35 | — |
-| >7 drinks/week | Exceeds moderate alcohol intake in older adults | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Life expectancy and cancer screening | Consider screening mainly when life expectancy exceeds 10 years.<br>Below 10 years, colorectal screening brings no benefit. | <span class="study-source-link"><a href="?chapter=11#p157">p. 157</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Benzodiazepine on a long drug list | Clonazepam is the first to reduce or stop, by the Beers Criteria.<br>Taper it slowly after more than 30 days of daily use. | <span class="study-source-link"><a href="?chapter=11#p1065">p. 1065</a>, AGS Beers Criteria, 2023</span> · <span class="exam-chip">2026</span> |
+| Mammography in old age | Biennial screening is cost-effective when life expectancy reaches 9.5 years.<br>No trial included women over 75. It takes about 11 years to prevent a death. | <span class="study-source-link"><a href="?chapter=11#p160">p. 160</a></span> · <span class="exam-chip">2024, 2020</span> |
+| Hearing screen in the office | Handheld audioscope set at 40 decibels (dB).<br>A positive screen is referred to an audiologist. | <span class="study-source-link"><a href="?chapter=11#p119">p. 119</a></span> · <span class="exam-chip">2024</span> |
+| Pneumococcal vaccine at 65 and over | Book: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=11#p1690">p. 1690</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Zoster vaccine | Two doses, 2 to 6 months apart.<br>From age 70 it prevents 91% of zoster and cuts postherpetic neuralgia by 89%. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> · <span class="exam-chip">2020</span> |
+| Diabetes screening in old age | Fasting glucose or hemoglobin A1c, every 2 to 3 years after a normal test. | <span class="study-source-link"><a href="?chapter=11#p1561">p. 1561</a>, Endocrine Society, 2019</span> · <span class="exam-chip">2024</span> |
+| Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p161">p. 161</a></span> |
+| Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a></span> |
+| Lung cancer screening | Low-dose CT at 55 to 74 (up to 80) with 30 pack-years, smoking now or within 15 years.<br>Now in Israel: 60 to 74 with 20 pack-years, every two years. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a>, <a href="?chapter=11#p164">p. 164</a></span> |
+| Time to benefit: pressure and statins | Blood pressure drugs: 1 to 5 years.<br>Statin in primary prevention: 2.5 years. After a recent heart attack: within 3 months. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
+| Time to benefit: glucose and depression | Tight glucose control: 8 to 15 years.<br>Antidepressant: 6 to 8 weeks. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
+| High-dose influenza vaccine | In one trial of older adults it was 24.2% more effective than the standard dose. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |
+| Tetanus boosters | One dose with pertussis (Tdap) if none since age 19.<br>Then a booster every 10 years. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |
+| Weight loss to work up | Unintended loss of 5% or more in 6 to 12 months needs evaluation. | <span class="study-source-link"><a href="?chapter=11#p406">p. 406</a></span> |
+| Underweight after 70 | A body mass index (BMI) below 19 goes with higher mortality than one above 35. | <span class="study-source-link"><a href="?chapter=11#p168">p. 168</a></span> |
+| Drinking above moderate | More than 7 drinks a week, or binge drinking. | <span class="study-source-link"><a href="?chapter=11#p168">p. 168</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a>; <a href="?chapter=3#p61">pp. 61</a>, <a href="?chapter=8#p119">119</a>, <a href="?chapter=30#p406">406</a>, <a href="?chapter=65#p1014">1014</a>, <a href="?chapter=81#p1256">1256</a>, <a href="?chapter=99#p1561">1561</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1729">1729</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-e8ffe5e4732e7d63293662ad,mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-96c14291d2e808ba8a7b3d45">Asked 5x · 2026, 2024, 2023, 2022</a></p>

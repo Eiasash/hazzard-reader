@@ -556,23 +556,17 @@ Medications contribute to 30% or more of delirium cases, most often psychoactive
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| **3/5** | Muscle movement against gravity only, not against resistance (key cutoff) | 2025 |
-| 0/5 | No muscle contraction (1 flicker, 2 no-gravity, 4 resistance, 5 normal) | 2025 |
-| ≥2 / 8 (AD8) | Eight-Item Interview to Differentiate Aging and Dementia (AD8): informant screen abnormal, prompting formal cognitive evaluation (0–1 normal) | — |
-| <5 / <3 digits | Abnormal digit span (normal: 7 forward, 5 backward) | — |
-| <5 of 10 words | Abnormal delayed 10-word recall (normal ≥5; cues may aid retrieval, not storage) | — |
-| <14 animals / 1 min | Abnormal animal fluency (~18/min normal; sensitive, nonspecific) | — |
-| >1 hour off | Abnormal time orientation (within 1 hour is normal) | — |
-| ≤1 mm | Physiologic pupil size difference (normal anisocoria limit) | — |
-| 60–80 mg/day × 5 d | Prednisone for idiopathic Bell palsy, then 5-day taper (Harrison 22e) | — |
-| 512 Hz / 128 Hz | Tuning forks for hearing (512 Hz) and vibration (128 Hz) | — |
-| ≈36 cm / ≥9 m | Near vision card distance (14 in in book); minimum gait observation | — |
-| 1–2 steps | Normal retropulsion recovery steps on pull test | — |
-| Up to 60% | Older patients with a primary or secondary neurologic sign or symptom (examine every older patient) | — |
-| Up to 20% | Hospitalized patients who develop delirium | — |
-| MoCA abstraction | Montreal Cognitive Assessment (MoCA) item: name the shared category linking two items (similarities) | 2026 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Muscle strength grades | 0: no contraction. 1: flicker. 2: moves only without gravity.<br>3: against gravity, not against resistance.<br>4: against resistance. 5: normal. | <span class="study-source-link"><a href="?chapter=9#p146">p. 146</a></span> · <span class="exam-chip">2025</span> |
+| Aphasia: what repetition tells | Repetition stays normal in transcortical, pure anomic and thalamic aphasias.<br>It fails in Broca, Wernicke, conduction and global aphasia. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
+| Nonfluent speech with good comprehension | Broca aphasia if repetition fails.<br>Transcortical motor aphasia if the patient repeats accurately. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Peripheral or central facial palsy | Peripheral: forehead and eye closure are paralyzed.<br>Central: the forehead is spared. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a></span> · <span class="exam-chip">2024</span> |
+| Sign and where the lesion is | No corneal reflex: trigeminal nerve.<br>Grasp reflex: frontal lobe.<br>Locked in: pons, by basilar occlusion.<br>Slapping, high-stepping gait: neuropathy. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a>, <a href="?chapter=9#p147">p. 147</a>, <a href="?chapter=9#p137">p. 137</a>, <a href="?chapter=9#p148">p. 148</a></span> · <span class="exam-chip">2025, 2024, 2022, 2021</span> |
+| Abstraction item on the MoCA | Similarities test abstraction: the patient names what the items share. | <span class="study-source-link"><a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026</span> |
+| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal.<br>Recall of fewer than 5 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a></span> |
+| Animal fluency | Under 14 animals in 1 minute is abnormal. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a></span> |
+| Informant screen for dementia | The AD8 asks about change in memory, judgment and interest.<br>A cut-off of 2 items calls for formal cognitive evaluation. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a>, Galvin, Neurology, 2005</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–150</a>; Harrison 22e pp. 3380, 3555</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2784f21c9ce37ffb19273f5d,mcq-969d468917902ea022b54f50,mcq-6885558109e8e77f5cee7a87,mcq-57c893ac288cd17663b1e3c3,mcq-b636980ea067e5dc8b2d57c5,mcq-c9d51b9f2f9b51f0a157938b,mcq-f8e2b002ef51e8ed9620074a,mcq-ff32d387904a513e1d0cd5a1,mcq-2424f3d42a504ae0a13087cd,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
