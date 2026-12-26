@@ -315,24 +315,23 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| At most 20 minutes | Limit each use of heat, ice or cold packs to this time. | <span class="exam-chip">2025</span> |
-| Up to 30 minutes | Morning stiffness in osteoarthritis (OA) typically clears within this time. More than an hour suggests inflammatory arthritis. | <span class="exam-chip">2024</span> |
-| Up to 2 months | Pain relief after a glucocorticoid injection into the joint typically lasts this long. | <span class="exam-chip">2024</span> |
-| eGFR <30 mL/min/1.73 m² | Estimated glomerular filtration rate (eGFR) in stages IV–V of chronic kidney disease (CKD). Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs). This includes oral and parenteral forms. | <span class="exam-chip">2024</span> |
-| Under 2000 cells/mm3 | The synovial fluid in OA often has a white cell count this low. More suggests inflammation or infection. | — |
-| More than two metacarpophalangeal joints | When so many are involved, think of another kind of arthritis. | — |
-| More than 5% | A realistic goal of weight loss within 20 weeks, for overweight patients with OA of the hip or knee. | — |
-| 150 or 75 minutes a week | Moderate activity for at least 150 minutes, or vigorous activity for 75 minutes. | — |
-| 15 to 20 degrees | The elbow bends this much when the cane has the right height, at the level of the greater trochanter. | — |
-| 3 g/day | Acetaminophen ceiling for osteoarthritis. The general adult limit is 4 g daily across all products. For hepatic impairment or a history of alcohol use, the daily limit is 2,000 to 3,000 mg. | <a class="study-source-link" href="?chapter=52#p787">p. 787</a>, <a class="study-source-link" href="?chapter=68#p1062">Ch. 68 p. 1062</a> |
-| ~1/10 | Systemic plasma exposure of topical vs oral NSAIDs (Harrison 22e) | — |
-| 0.03% | Capsaicin of this strength is better tolerated than 0.08%, and both relieve the pain of knee OA. | — |
-| ~30% | Greater pain relief from oral NSAIDs than high-dose acetaminophen (Harrison 22e) | — |
-| Three in 6 months | Do not inject a joint with a glucocorticoid more often than this. | — |
-| 3 to 6 months | Most of the gain after a joint replacement comes in this time. It levels off after 9 to 12 months. | — |
-| 15 years or more | An artificial joint typically lasts this long. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Morning stiffness | Osteoarthritis: it typically clears within 30 minutes.<br>More than an hour suggests inflammatory arthritis. | <span class="study-source-link"><a href="?chapter=52#p781">p. 781</a></span> · <span class="exam-chip">2024</span> |
+| Glucocorticoid injection into a joint | Relief typically lasts up to 2 months.<br>No more than 3 injections in 6 months. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> · <span class="exam-chip">2024</span> |
+| Oral NSAIDs and the kidneys | Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs) when eGFR is below 30.<br>A proton pump inhibitor protects only the stomach. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a></span> · <span class="exam-chip">2024</span> |
+| Harm from tramadol | It is linked with higher mortality.<br>Avoid it with other serotonergic drugs or a history of seizures. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a>, <a href="?chapter=68#p1061">Ch. 68, p. 1061</a></span> · <span class="exam-chip">2024</span> |
+| Heat, ice or cold packs | They ease hand, knee and hip pain for a while.<br>Limit each use to 20 minutes. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> · <span class="exam-chip">2025</span> |
+| X-ray signs of osteoarthritis | Joint space narrowing, osteophytes, subchondral sclerosis and cysts.<br>The film is not needed for the diagnosis. | <span class="study-source-link"><a href="?chapter=52#p782">p. 782</a></span> · <span class="exam-chip">2024</span> |
+| Topical drugs | NSAID gel comes first for hand, knee and foot, not the hip.<br>Capsaicin 0.03% is better tolerated than 0.08%. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
+| Cane height and hand | In the hand opposite the painful limb.<br>At greater trochanter height, the elbow bends 15 to 20 degrees. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
+| Weight loss goal | More than 5% of body weight within 20 weeks, for knee or hip. | <span class="study-source-link"><a href="?chapter=52#p786">p. 786</a></span> |
+| Weekly exercise | At least 150 minutes of moderate activity, or 75 of vigorous. | <span class="study-source-link"><a href="?chapter=52#p790">p. 790</a></span> |
+| Acetaminophen daily ceiling | 3 g a day for osteoarthritis (OA). The general adult limit is 4 g.<br>2000 to 3000 mg with liver disease or alcohol use. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a>, <a href="?chapter=68#p1062">Ch. 68, p. 1062</a></span> |
+| Oral NSAID against acetaminophen | About 30% more pain relief than high-dose acetaminophen. | <span class="study-source-link">Harrison 22e, p. 2955</span> |
+| Joint fluid in osteoarthritis | Under 2000 white cells/mm3, without crystals.<br>More suggests inflammation or infection. | <span class="study-source-link"><a href="?chapter=52#p783">p. 783</a></span> |
+| Finger-base knuckles involved | More than two metacarpophalangeal joints points to another arthritis. | <span class="study-source-link"><a href="?chapter=52#p782">p. 782</a></span> |
+| After a joint replacement | Most of the gain comes in 3 to 6 months. It levels off after 9 to 12.<br>The implant typically lasts 15 years or more. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–790</a>; Harrison 22e p. 2955</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-08422871dc127dcc0309a5da,mcq-21da5c61dfcebe5d355fab8f,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e,mcq-06ed2999f88c1ab0c78b66e4,mcq-7de65b6035bfccb52beb4ddb">Asked 7x · 2025, 2024, 2022, 2020</a></p>

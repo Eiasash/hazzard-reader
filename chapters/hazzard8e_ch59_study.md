@@ -230,7 +230,7 @@ Six months after suspected pneumonia, **50%** had died.
 | Genes of familial Alzheimer disease | Presenilin 1 carries 78% of the familial mutations.<br>*APP* accounts for about 18%, presenilin 2 for about 4%.<br>Familial AD is 1% to 5% of all cases. | <span class="study-source-link"><a href="?chapter=59#p897">p. 897</a>, <a href="?chapter=59#p898">p. 898</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Blood pressure and cognition | In SPRINT-MIND, a systolic goal of 120 instead of 140 mmHg cut new cases of MCI by 19%.<br>The fall in probable dementia was not significant. | <span class="study-source-link"><a href="?chapter=59#p915">p. 915</a></span> · <span class="exam-chip">2023</span> |
 | Advanced dementia: what comes | Eating problems occur in 86% and pneumonia in 41%.<br>Median survival is 1.3 years. | <span class="study-source-link">Mitchell, NEJM 2015</span> · <span class="exam-chip">2022</span> |
-| Imaging for vascular dementia | At least 2 lacunes outside the brainstem, or extensive white matter changes of Fazekas grade 2 to 3. |  |
+| Imaging for vascular dementia | At least 2 lacunes outside the brainstem, or extensive white matter changes of Fazekas grade 2 to 3.<br>One lacune is enough if it is strategic. |  |
 | Vascular MCI or vascular dementia | Vascular MCI is 1 to 2 standard deviations below the norm.<br>Vascular dementia is at least 2 below it. |  |
 
 Table 59-2 (p. 896): the four criteria for mild cognitive impairment.

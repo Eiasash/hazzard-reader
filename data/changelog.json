@@ -2,6 +2,23 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1035",
+      "date": "2026-12-26",
+      "changes": [
+        "97 explanations are shorter and speak about the patient in the question: 30 of past papers and 67 of practice. Each choice says when it would be right.",
+        "Where the exam book and today's guidance differ, the question now says which of the two it asks for.",
+        "Revision is new for 16 chapters, among them Sarcopenia, Urinary Tract Infections, Osteoarthritis, Cardiac Arrhythmias, Emergency Department Care, Perioperative Care and Kidney Diseases: Key numbers named by their subject, short hooks."
+      ]
+    },
+    {
+      "version": "v1034",
+      "date": "2026-12-26",
+      "changes": [
+        "A full past paper that you left open is no longer handed in when its time runs out while the reader is closed. It waits under Today in Practice, with the time you had left.",
+        "In the explanations of the Hebrew questions the full stop no longer stands in front of the choice."
+      ]
+    },
+    {
       "version": "v1033",
       "date": "2026-12-26",
       "changes": [
