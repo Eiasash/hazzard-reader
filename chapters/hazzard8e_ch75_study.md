@@ -2,475 +2,257 @@
 
 # Valvular Heart Disease
 
-Valvular heart disease grows markedly more common with age. Clinicians must weigh **hemodynamic severity and symptom trajectory** against surgical risk, frailty, and life expectancy. Shared decisions should align valve intervention or palliative care with each older patient's personal goals.
+**Aortic stenosis** is the valve disease you will meet most. It is silent for years. Once he has **chest pain, fainting or breathlessness**, he can die suddenly. Then the valve should be replaced soon, if he has at least 1 year to live.
 
-## Aortic stenosis
+He may only say that he does less, so ask what he has given up. Severe dementia, severe frailty or less than 1 year to live means palliative care, not a new valve.
 
-### What it is and how it progresses
+## A murmur or a pulse: which valve is it
 
-Aortic stenosis (AS) is progressive narrowing that causes systolic left ventricular (LV) outflow obstruction. It differs from **aortic valve sclerosis**, where thickened or calcified leaflets cause no meaningful obstruction. Moderate or severe valve disease affects <1% at ages 18 to 44 years versus 13% at ≥75 years. AS affects 2% to 9% of older adults and is their leading clinically significant valve disorder.
+**What you hear and feel**
 
-In 90% of patients >65 years, AS stems from calcific degeneration of a tricuspid valve. Mechanisms include lipid deposition, inflammation, neoangiogenesis, and calcification. Bicuspid aortic valves affect 2% of people and calcify earlier, presenting in the fourth to sixth decade. Rheumatic AS presents earlier with concurrent mitral disease, fusing leaflets into mixed stenosis and regurgitation.
+| The lesion | The murmur | Other signs |
+|---|---|---|
+| **Aortic stenosis** | Harsh and late in systole, at the right second rib space, up to the carotids | A weak, late carotid pulse (**parvus et tardus**). Stiff old arteries can hide it. |
+| **Aortic regurgitation** (insufficiency) | Early in diastole, best when he leans forward | A pulse that rises fast and collapses (**Corrigan**, water-hammer), a wide pulse pressure, a higher pressure in the leg than in the arm (**Hill**) |
+| **Mitral stenosis** | A rumble in diastole at the apex, best on his left side | An opening snap soon after the second sound. **Hoarseness** from the large left atrium (Ortner). |
+| **Mitral regurgitation** | Through the whole systole, at the apex, toward the left axilla | A soft or buried first sound, a third sound, a wide split of the second. A fourth sound means it is acute. |
+| **Mitral valve prolapse** | Late in systole, **longer and louder on Valsalva** and on standing | After a premature beat it is no louder. |
+| **Obstructive hypertrophic cardiomyopathy** | Mid-systole, from the lower left sternal border to the apex, **louder on Valsalva** and on standing. | Softer when he squats or you raise his legs. Louder after a premature beat. |
+| **Not a valve** | None | A systolic pressure that falls more than 10 mm Hg on breathing in is tamponade. A pericardial knock is constriction. |
 
-Aortic valve sclerosis occurs in 25% of adults >65 years and 48% >75 years. It links to male sex, hypertension, smoking, diabetes, and dyslipidemia. Sclerosis progresses to frank AS in about 10% within 5 years and independently predicts cardiovascular events.
+Most murmurs soften during Valsalva. Prolapse and hypertrophic cardiomyopathy are the **two exceptions**. The murmur of tricuspid regurgitation grows louder on breathing in.
 
-In established AS, average progression is **0.3 m/s per year** in peak jet velocity. Aortic valve area (AVA) narrows by an average of 0.1 cm² per year. However, individual progression rates remain hard to predict.
+Order an echocardiogram for a systolic murmur that is early, late, holosystolic, or grade 3 or louder in mid-systole.
 
-### Physical exam and hypertrophy
+<p class="section-sources">Sources: <a href="?chapter=75#p1150">Hazzard pp. 1150–1154</a>, <a href="?chapter=75#p1156">pp. 1156–1158</a>; <a href="?chapter=75#book-table-75-4">Table 75-4</a>; Harrison 22e, pp. 1861–1867, 2047, 2053.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1ca54bc9605d926030d7d932,mcq-8b25bc06ab666f9e2b1a5628,mcq-0cb5ebbfdf9b6fcfbc2a7d24,mcq-84fa6dc3c314a805e10625d0,mcq-842d3e1ee5c32df82a7895ae,mcq-ac78425d31aff77f8821da4d">Asked 6x · 2025, 2024, 2021</a></p>
 
-After a long asymptomatic latency, exam reveals a **harsh, late-peaking systolic murmur** at the right second interspace. This murmur radiates to the carotids, and the second heart sound (S2) may split paradoxically. Carotid upstroke is weak and delayed (pulsus parvus et tardus), though vascular aging can blunt it. Obstructive hypertrophic cardiomyopathy produces a midsystolic murmur, usually loudest along the left sternal border or toward the apex.
+## Aortic stenosis: how he presents
 
-Compensatory left ventricular hypertrophy (LVH) preserves early systolic contraction and appears on echocardiogram, electrocardiogram (ECG), and chest radiograph. Most patients with severe AS show LVH on ECG, though its absence does not exclude severe obstruction (Harrison 22e, pp. 2037–2038). Older women are prone to excessive LVH, which may contribute to higher perioperative morbidity and mortality.
+**The three symptoms**
 
-### Classic symptoms and bleeding
+| The symptom | Why it comes | Without a new valve |
+|---|---|---|
+| **Angina** | **Coronary disease** beside the stenosis is the usual cause in an old patient. But 40% have no significant coronary disease: the inner layer of the thick muscle gets too little oxygen (subendocardial ischemia). | Half are alive after 5 years. |
+| **Syncope** | Too little output, a poor reflex of the ventricle, or an arrhythmia | Half die within 3 years. |
+| **Heart failure** | The stiff ventricle needs the atrial beat, so new atrial fibrillation can bring it on, even in moderate stenosis. | Half die within 2 years. |
 
-Older patients often miss symptom onset because reduced exercise tolerance mimics normal aging. Classic symptoms are **angina, syncope, and heart failure**. Angina occurs in two-thirds of patients, driven most often by concomitant coronary artery disease (CAD). Still, 40% lack CAD and have subendocardial ischemia from high LV demand and low flow reserve.
+Angina with only moderate stenosis: look for coronary disease before you blame the valve.
 
-Exertional syncope reflects low cardiac output, abnormal LV baroreceptor reflexes, or arrhythmias. Heart failure causes exertional dyspnea, orthopnea, edema, and rales, often triggered by atrial fibrillation (AF) losing atrial filling. Severe AS cleaves von Willebrand factor and causes **impaired platelet function**, producing epistaxis or ecchymoses in up to 20%. Associated Heyde syndrome causes gastrointestinal (GI) bleeding from colonic angiodysplasias, not B12 deficiency or villous atrophy, and resolves after replacement.
+**Bleeding:** severe stenosis harms the platelets and lowers von Willebrand factor. About 20% have nosebleeds or bruises, and some bleed from angiodysplasia of the colon (**Heyde syndrome**). All this goes away with a new valve.
 
-### Diagnosis and grading
+**Exam:** the typical finding without symptoms is **left ventricular hypertrophy** on the ECG. Its absence does not exclude severe stenosis. A third heart sound and a narrow pulse pressure come late.
 
-The American Heart Association (AHA) sets murmur triggers for echocardiography. Image early systolic, mid-systolic grade 3 or louder, late systolic, or holosystolic murmurs. Transthoracic echocardiography (TTE) is the diagnostic test of choice, defining **severe AS** by area, velocity, and gradient. Stress echocardiography helps evaluate asymptomatic severe AS.
+<p class="section-sources">Sources: <a href="?chapter=75#p1150">Hazzard pp. 1150–1151</a>; Harrison 22e, pp. 2037–2038.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-451247c9890caf3f339aeb4d,mcq-3e9b544b729728bac5b28c1c,mcq-d2c5ea7ebee8dc1b114cfb92">Asked 3x · 2024, 2023</a></p>
 
-Computed tomography (CT) angiography plans transcatheter aortic valve replacement (TAVR) rather than grading severity. Cardiac magnetic resonance imaging (MRI) helps occasionally. Preoperative cardiac catheterization routinely checks for CAD and verifies discordant gradients.
+## How severe is it, and does he need a new valve now
 
-<span id="as-severity"></span>**Echocardiographic grading of aortic stenosis severity**
+<span id="as-severity"></span>**How severe is the aortic stenosis**
 
-| AS severity | Aortic valve area | Peak jet velocity | Mean gradient |
-| :--- | :--- | :--- | :--- |
-| Mild | >1.5 cm² | <3.0 m/s | <25 mm Hg |
-| Moderate | 1.0–1.5 cm² | 3.0–4.0 m/s | 25–40 mm Hg |
-| Severe | <1.0 cm² | >4.0 m/s | >40 mm Hg |
+| On the echo | Moderate | Severe |
+|---|---|---|
+| **Valve area** | 1.0 to 1.5 cm² | Below 1.0 cm² |
+| **Peak velocity** | 3.0 to 4.0 m/s | Above 4.0 m/s |
+| **Mean gradient** | 25 to 40 mm Hg | Above 40 mm Hg |
 
-**How to read aortic stenosis severity grades**
+**Now** the limits themselves already count as severe: 1.0 cm², 4 m/s and 40 mm Hg<span class="study-source-link"> (ACC/AHA, 2020)</span>.
 
-- **Severe AS thresholds:** valve area **<1.0 cm²**, peak velocity **>4.0 m/s**, and mean gradient **>40 mm Hg** (the current American College of Cardiology [ACC]/AHA guideline uses ≤1.0 cm², ≥4.0 m/s, ≥40 mm Hg).
-- **Mild vs Moderate:** mild is area >1.5 cm² (<3.0 m/s, <25 mm Hg); moderate sits at **1.0–1.5 cm²** (3.0–4.0 m/s, 25–40 mm Hg).
-- **Safety trap:** supervised exercise testing can unmask symptoms in apparently asymptomatic severe AS, but is **contraindicated in symptomatic AS**.
+**When the numbers disagree:** a weak or small ventricle pumps little blood, so the gradient can stay below 40 although the stenosis is severe. Calcium above 2,000 units on CT in a man, or 1,200 in a woman, then proves it.
 
-In apparently asymptomatic severe AS, closely supervised exercise testing unmasks symptoms in up to one-third of patients. Stop testing immediately for any blood pressure (BP) drop, significant ST depression, or arrhythmia. Exercise testing is **contraindicated in symptomatic AS** because it risks hemodynamic collapse.
+The other way round, anemia, an overactive thyroid or a fistula can raise the gradient: treat that first and repeat the echo.
 
-### Medical therapy and surveillance
+**Replace the valve in severe stenosis when**
 
-Truly asymptomatic patients need no activity restriction. Repeat TTE every **6 to 12 months** for severe AS. Repeat TTE every 1 to 2 years for moderate AS and every 3 to 5 years for mild AS. Any new symptoms require prompt re-evaluation.
+- he has **symptoms**
+- the **ejection fraction is below 50%**, even without symptoms
+- he has **another operation** on the heart or the ascending aorta, such as a bypass
 
-No medication slows or reverses AS, and statins failed in randomized controlled trials (RCTs). Reserve statins for concomitant CAD or high atherosclerotic cardiovascular disease (ASCVD) risk. Follow standard hypertension therapy: beta-blockers help concomitant CAD, and angiotensin-converting enzyme (ACE) inhibitors may have a beneficial effect on LV fibrosis. Discourage diuretics when the LV cavity is small because they lower cardiac output.
+**Consider it early**, at low surgical risk, when his blood pressure falls or he tires early on an exercise test, when the velocity is 5 m/s or more, when BNP is repeatedly more than 3 times normal, or when the stenosis grows fast. The usual pace is 0.3 m/s and 0.1 cm² a year. A moderate stenosis is replaced only during another heart operation.
 
-### Indications for valve replacement
+**Exam:** severe stenosis without symptoms, with an ejection fraction of 50% or more and no other operation, gets follow-up, not surgery.
 
-Once symptoms appear, surgical aortic valve replacement (SAVR) or TAVR is considered when life expectancy is **at least 1 year**. Perform replacement promptly because sudden death can occur.
+**Now:** at low risk early replacement is an accepted alternative<span class="study-source-link"> (European guideline, 2025)</span>.
 
-**Indications for aortic valve replacement in aortic stenosis**
+**Balloon valvuloplasty** is no replacement. It is a bridge or a relief for a few months and does not prolong life: 10% have a complication, and the valve narrows again within 6 months to a year.
 
-| Trigger level | AS patient profile |
-| :--- | :--- |
-| Indicated | Symptomatic severe AS; asymptomatic severe AS with LV ejection fraction (LVEF) <50% or during cardiac surgery (such as coronary artery bypass grafting [CABG]); symptomatic low-flow/low-gradient severe AS |
-| Considered (low surgical risk) | Asymptomatic severe AS with exercise intolerance or BP drop, velocity ≥5 m/s, B-type natriuretic peptide (BNP) >3 times normal, or rapid progression |
-| Possible / controversial | Moderate AS during cardiac surgery (possible); mild AS during cardiac surgery (controversial; arguable with moderate-to-severe calcification) |
+<p class="section-sources">Sources: <a href="?chapter=75#p1150">Hazzard p. 1150</a>, <a href="?chapter=75#p1152">p. 1152</a>; <a href="?chapter=75#book-table-75-1">Table 75-1</a>; <a href="?chapter=75#book-table-75-2">Table 75-2</a>; ESC/EACTS, 2025.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-76fb4ce0edbbab9f1ac529f2,mcq-e4cde6058ec0e9998ca3d55c">Asked 2x · 2023, 2020</a></p>
 
-Balloon aortic valvuloplasty (BAV) is not a substitute for valve replacement. It rarely enlarges the valve area beyond 1.0 cm². It carries a 10% risk of complications, and restenosis follows within 6 months to a year. Use BAV only for temporary palliation or unstable bridging.
+## No symptoms: test him and follow him
 
-> Current practice (not the book): Exam: asymptomatic severe AS with none of the triggers above: follow with echocardiography; now: with LVEF ≥50% and low procedural risk, early valve replacement is an accepted alternative to follow-up. <span class="study-source-link">— ESC/EACTS, 2025</span>
+If he says that he feels well, a supervised **exercise test** can bring out symptoms in up to a third. Stop it at a fall in blood pressure, clear ST depression or an arrhythmia. A systolic rise of less than 20 mm Hg is abnormal too. **Never test a patient with symptoms.**
 
-### Choosing SAVR, TAVR, or palliative care
+After an abnormal test only 19% stay free of symptoms for 2 years, after a normal one 85%.
 
-Choosing among SAVR, TAVR, and palliative care requires shared decision-making weighing comorbidities, frailty, valve durability, and life expectancy. Age alone is never a contraindication to surgery. TAVR uses femoral, apical, subclavian, carotid, or aortic access with peripheral closure devices.
+**Repeat the echo:** severe once or twice a year, moderate every 1 to 2 years, mild every 3 to 5 years, and at once when symptoms come. **Now** a moderate stenosis with much calcium is seen at least once a year.
 
-**Comparing SAVR, TAVR, and palliative care in aortic stenosis**
+**What to tell him:** without symptoms he lives as long as others of his age, and sudden death is rare (below 1%). But within 5 years half of those with severe stenosis get symptoms.
 
-| Option | Benefits and trade-offs | Favored patient profile |
-| :--- | :--- | :--- |
-| SAVR | Prolongs life, fewer pacemakers and vascular events, longer stay | Longer life expectancy, low frailty, concomitant CAD (eg, three-vessel disease needing CABG) or valve disease, TAVR-unsuited anatomy |
-| TAVR | As good as SAVR in low, intermediate and high-risk patients.<br>Less stroke, major bleeding and AF, and faster recovery.<br>More pacemakers, paravalvular leak and vascular complications. | Shorter life expectancy, severe lung/liver/renal disease, mobility limits, prior chest irradiation, prohibitive risk (Society of Thoracic Surgeons [STS] >50%) |
-| Palliative care | Temporary symptom relief only; avoids procedural stroke, pacemaker, and vascular risk | Life expectancy <1 year, severe dementia, severe frailty, multiorgan failure, futile goals |
+He may exercise. Treat high blood pressure as in others, and an ACE inhibitor is allowed. No drug slows the stenosis, so a statin is only for coronary disease or high risk. Give a diuretic with care when the ventricle is small, because the output can fall.
 
-TAVR, also called transcatheter aortic valve implantation (TAVI), increases permanent pacemaker and paravalvular leak rates. Its frame sits near the conduction system and may seal incompletely against a calcified annulus. Pre-deployment BAV is increasingly skipped in favor of single-step deployment.
+<p class="section-sources">Sources: <a href="?chapter=75#p1151">Hazzard pp. 1151–1152</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a48ff09dba8d7490a501c290">Asked 1x · 2024</a></p>
 
-Prohibitive surgical risk means a Society of Thoracic Surgeons (STS) morbidity and mortality risk >50%. In these patients, TAVR cuts mortality and hospitalizations versus medical care with or without BAV. However, stroke and vascular events increase.
+## Surgery, catheter or comfort care
 
-### Outcome
+**Three ways in symptomatic severe stenosis**
 
-![Figure 75-1: Average clinical course of valvular aortic stenosis in adults (p. 1150)](hazzard8e_ch75_figure75-1.webp)
+| The way | Choose it when | What to expect |
+|---|---|---|
+| **Surgery (SAVR)** | He has more years to live and little frailty. **Coronary disease that needs a bypass**, or another valve to repair. An anatomy that does not suit a catheter. | Fewer pacemakers, vascular injuries and repeat procedures, but a longer stay |
+| **Catheter (TAVR, TAVI)** | He has fewer years to live, severe lung, liver or kidney disease, or moves badly. **Earlier radiation to the chest.** | As good as surgery at low, intermediate and high risk, and he recovers faster. **More pacemakers**, leaks around the valve and vascular injuries. Less stroke, major bleeding and atrial fibrillation. |
+| **Palliative care** | Less than 1 year to live, **severe dementia**, severe frailty, or several failing organs | It relieves for a while and does not prolong life. |
 
-Truly asymptomatic AS carries <1% sudden death and normal age-matched survival. However, in severe AS, 5-year symptom-free survival averages only 50%. Abnormal exercise tests feature symptoms, systolic BP rise <20 mm Hg, or ST changes. These abnormal findings cut 2-year symptom-free survival from 85% to 19%.
+The book does not know how a catheter valve lasts beyond 5 years. **Now:** after 10 years death, stroke and infarction were as frequent as after surgery.
 
-Without replacement, patients with angina have a **50% 5-year survival**. Mortality reaches 50% at 3 years with syncope and 50% at 2 years with heart failure. Palliative BAV alone yields 35% to 50% 1-year mortality.
+Before any new valve he needs a **coronary angiography**, and before TAVR CT angiography too. When surgery is out, TAVR still lengthens life, with more strokes than drugs alone.
 
-Operative SAVR mortality in older adults ranges from 3% to 4% to as high as 24%. Higher mortality follows emergency surgery, right failure, New York Heart Association (NYHA) class IV, and renal insufficiency. Female sex (male sex is favorable), depressed LV function, CABG, and concomitant mitral surgery also worsen operative mortality.
+Age alone does not forbid surgery, and mild dementia does not forbid a new valve. **Now:** from age 70 the European guideline prefers the catheter through the groin, if the valve has three cusps and the anatomy suits.
 
-In two studies, 41% of symptomatic severe AS patients >70 years and 33% >75 years were not offered replacement; deferred referral can end in riskier emergency surgery. Bioprosthetic SAVR primary structural deterioration is about 10% at 15 to 20 years. The book notes TAVR durability beyond 5 years remains unknown, with possible valve-in-valve reintervention. In lower-risk patients, death, stroke and myocardial infarction at 10 years have since been as frequent as after surgery<span class="study-source-link"> (Thyregod et al., 2024)</span>.
+**What raises the risk of dying at surgery:** an emergency, right heart failure, NYHA class IV, renal insufficiency, **female sex**, a weak left ventricle, and a bypass or mitral operation at the same time. **Exam:** so male sex was the favorable factor. In old women the ventricle thickens too much, which may raise the risk.
 
-**Aortic stenosis evaluation and management flow**
+The **STS and EuroSCORE II** scores come only from patients who were operated on, so do not decide by them alone. A heart valve team with a geriatrician improves the outcome.
 
-```flow
-A mid-systolic murmur of grade 3 or more, or another suspicious murmur: order an echocardiogram.
-Severe AS with angina, syncope, or heart failure (p. 1150)?
-yes: Do cardiac catheterization before the valve is replaced, to look for coronary disease. When TAVR is planned, do a CT angiography too. Replace the valve, by SAVR or TAVR, if the patient has at least 1 year to live. BAV only palliates, or serves as a bridge.
-no: Replace the valve also when the ejection fraction is below 50%. Do the same when the patient is having other heart surgery anyway. Otherwise consider an exercise test, under supervision, to make sure that there are no symptoms. Never do it in a patient with symptoms. Repeat the echocardiogram once or twice a year in severe AS, every 1 to 2 years in moderate and every 3 to 5 years in mild AS.
-```
+**Frailty** counts too: weak legs, cognitive impairment, anemia and low albumin (Essential Frailty Toolset) predict death within a year. 
 
-**Aortic stenosis progression and prognosis timeline**
+**The STS risk, remember 4, 8, 50:** below 4% is low, above 8% is high, and above 50% for death or a major complication surgery is out. The worst finding counts: one sign of frailty or one failing organ makes the risk at least intermediate, two make it high. Three failing organs or a severe technical obstacle forbid surgery.
 
-```flow
-Aortic valve sclerosis is found in 25% of people over 65 and in 48% of those over 75. About 10% go on to stenosis within 5 years.
-In stenosis the jet velocity rises on average by 0.3 m/s a year, and the valve area shrinks by 0.1 cm² a year.
-Asymptomatic AS: survival is the same as in people of the same age without AS. In severe AS, only 50% are still symptom-free at 5 years.
-After symptoms begin: with angina, half of the untreated patients are alive at 5 years. With syncope, half die within 3 years without a new valve.
-With heart failure the outlook is worst: half die within 2 years without a new valve.
-After BAV the valve area rarely exceeds 1.0 cm², and 10% have a complication.
-```
+After TAVR, new breathlessness with a wide pulse pressure points to a leak around the valve.
 
-```chart
-type: bar
-title: Severe AS symptom-free survival by status (%)
-Normal exercise test (2-yr) | 85% | p. 1151
-Abnormal exercise test (2-yr) | 19% | p. 1151
-Severe AS average (5-yr) | 50% | p. 1151
-```
+<p class="section-sources">Sources: <a href="?chapter=75#p1151">Hazzard pp. 1151–1153</a>, <a href="?chapter=75#p1160">p. 1160</a>; <a href="?chapter=75#book-table-75-3">Table 75-3</a>; <a href="?chapter=75#book-table-75-12">Table 75-12</a>; ESC/EACTS, 2025.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-65b34859cab672fc287d6c20,mcq-4f72edde12c83ecaea816428,mcq-6773688c3c44df05d7ecb0b5,mcq-92f1bc01da4974c018371e81">Asked 4x · 2026, 2025, 2024</a></p>
 
-![Echocardiographic classification of mild, moderate, and severe aortic stenosis (p. 1150)](hazzard8e_ch75_table75-1_p1150.webp)
+## A prosthetic valve: which anticoagulant
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1153</a> (<a href="?chapter=75#book-table-75-1">Table 75-1</a>, <a href="?chapter=75#book-table-75-2">Table 75-2</a>, <a href="?chapter=75#book-table-75-3">Table 75-3</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); 2020 ACC/AHA valvular heart disease guideline (Table 13); 2025 ESC/EACTS valvular heart disease guideline; NOTION 10-year results (Thyregod, Eur Heart J 2024); Harrison 22e, pp. 2037–2038.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-e4cde6058ec0e9998ca3d55c">Asked 10x · 2026, 2025, 2024, 2023, 2020</a></p>
+A **mechanical valve needs warfarin for life**. No direct oral anticoagulant such as apixaban, and no aspirin or clopidogrel in its place.
 
-## Aortic insufficiency
+**Warfarin and aspirin by valve**
 
-### What it is and how it shows
+| The valve | The book and the exam | Now |
+|---|---|---|
+| **Mechanical, mitral** | INR 2.5 to 3.5, with aspirin 75 to 325 mg | INR 3.0, or 3.5 with a risk factor. No routine aspirin. |
+| **Mechanical, aortic** | INR 2 to 3, with a risk factor 2.5 to 3.5, with aspirin | INR 2.5, or 3.0 with a risk factor. No routine aspirin. If he bleeds easily, 2.0 is allowed. |
+| **On-X, aortic** | INR 1.5 to 2.0 after 3 months, with aspirin | The low INR only without a risk factor |
+| **Tissue valve** | INR 2 to 3 for 3 months, and aspirin 75 to 100 mg | For 3 months: aspirin or warfarin after an aortic valve, warfarin after a mitral or tricuspid one |
+| **Catheter valve (TAVR)** | Not in the table | Aspirin alone, 75 to 100 mg a day, for 12 months, and often longer. If he needs an anticoagulant, only that. |
 
-Aortic insufficiency (AI), or aortic regurgitation (AR), occurs when the aortic valve fails to close in diastole. Blood then returns from the aorta into the LV. **Acute AR is a surgical emergency**, whereas chronic AI affects 20% to 30% of adults >65 years. Acute AR presents in cardiogenic shock, usually from acute aortic dissection or infective endocarditis (IE). In acute severe AR the early diastolic murmur can be soft and short, and bounding pulses may be absent.
+**Risk factors** are atrial fibrillation, an earlier embolus, a clotting disorder, and an ejection fraction below 30% (now below 35%).
 
-Intravenous (IV) opiate use causes IE far less often in older than in younger adults. In older adults, IE more often comes from dental infections, abscesses, sepsis, pneumonia, or infected foreign bodies. Culprit foreign bodies include dialysis access, catheters, and IV pacing leads.
+**INR 5 to 10:** hold warfarin.
 
-### Chronic course and classic exam signs
+- **He does not bleed:** the exam also gives 1 to 2.5 mg of vitamin K by mouth. Now you only hold warfarin.
+- **He bleeds:** the exam gives fresh frozen plasma. Now a major bleed gets four-factor prothrombin complex with vitamin K.
 
-Chronic AI progresses insidiously over a long asymptomatic latency. It later causes palpitations, infrequent angina from coronary flow mismatch, and eventually heart failure. Exam reveals a diastolic murmur, widened pulse pressure, and a **Corrigan pulse**. This carotid pulse rises rapidly and falls abruptly, paired with the bounding Watson water-hammer peripheral pulse.
+**Before an operation, exam:** stop warfarin 48 to 72 hours before and start it again within 24 hours after. A mechanical mitral valve, or an aortic one with a risk factor, gets **heparin** in between: from an INR below 2 until 4 to 6 hours before surgery. The others need none.
 
-**Classic physical exam signs in aortic insufficiency**
+**Now:** stop it at least 4 days before major surgery and start it again within 24 hours. Heparin in between is still for a mitral valve and for risk factors. Do not stop warfarin for a tooth extraction or a cataract.
 
-| Eponymous sign | Classic physical finding |
-| :--- | :--- |
-| Austin Flint | Mid-diastolic apical rumble |
-| Hill / Mayne | Higher leg BP / BP drop on arm elevation |
-| de Musset / Sherman | Head bobbing / prominent dorsalis pedis (>75 years) |
-| Quincke / Mueller / Becker | Pulsatile nail beds / uvula / retina |
-| Gerhard / Rosenbach | Pulsatile spleen / liver |
-| Duroziez / Traube | Femoral to-and-fro murmur / double sound |
+**Which valve?** The choice is his, unless he cannot take warfarin. Many surgeons advise a tissue valve from age 65 in the aortic and from 70 in the mitral position. It wears out more slowly in old people and in the aortic position: from age 70, 90% are still sound after 15 to 20 years. A mechanical valve causes fewer clots in the aortic position too. A stentless valve does not prolong his life.
 
-### Diagnosis and grading
+A **holosystolic murmur at the apex** with a mitral tissue valve means a leak. Order an echo soon, even if he feels well.
 
-TTE diagnoses and grades AR, measuring regurgitant jet width relative to the left ventricular outflow tract (LVOT). Transesophageal echocardiography (TEE) improves accuracy. CT angiography and magnetic resonance angiography (MRA) assess aortic dissection, aneurysms, and annuloaortic ectasia. MRA also quantifies AR when echocardiography is suboptimal.
+<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard pp. 1161–1163</a>; <a href="?chapter=75#book-table-75-15">Table 75-15</a>; Harrison 22e, pp. 952, 1867; ESC/EACTS, 2025; ACC/AHA, 2020.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ca4ef9243406c07cf8276806">Asked 1x · 2025</a></p>
 
-Exercise testing clarifies equivocal symptoms, though it inconsistently predicts outcomes when resting LV function is normal. Preoperative cardiac catheterization evaluates coronaries and pressures. However, catheterization is **contraindicated in acute aortic dissection or large mobile aortic vegetations**.
+## Before the dentist: endocarditis prophylaxis
 
-**Echocardiographic severity grading for aortic regurgitation**
+It needs **both**: a high-risk heart, and a dental procedure that touches the gum or the root of a tooth or pierces the mucosa, such as scaling or an extraction.
 
-| AR measure | Mild / Moderate | Severe |
-| :--- | :--- | :--- |
-| Jet / LVOT width | <25% / 25%–64% | ≥65% |
-| Vena contracta | <0.3 / 0.3–0.59 cm | ≥0.6 cm |
-| Regurgitant volume | <30 / 30–59 mL/beat | ≥60 mL/beat |
-| Regurgitant fraction | <30% / 30%–49% | ≥50% |
-| Effective regurgitant orifice area (EROA) | <10 / 10–29 mm² | ≥30 mm² |
+- **High risk:** any prosthetic valve, also by catheter, a valve repaired with prosthetic material, earlier endocarditis, complex congenital heart disease, a transplanted heart with a diseased valve, and a ventricular assist device.
+- **Not high risk:** a native valve, even with severe rheumatic mitral stenosis, a bicuspid valve or prolapse.
+- **No prophylaxis** for bronchoscopy, gastroscopy, colonoscopy or cystoscopy without active infection.
 
-**How to read aortic regurgitation severity grades**
+**An old rule:** the book's Table 75-13 still recommends it for a bicuspid valve and for prolapse with regurgitation. This is no longer done.
 
-- **Severe AR cutoffs:** jet/LVOT width **≥65%**, vena contracta **≥0.6 cm**, regurgitant volume **≥60 mL/beat**, regurgitant fraction **≥50%**, or EROA **≥30 mm²**.
-- **Mild vs Moderate:** mild sits below 25% jet width / 0.3 cm vena contracta / 30 mL / 30% regurgitant fraction / 10 mm² EROA; moderate spans the intermediate values.
-- **Hypertension in aortic regurgitation (p. 1155)** — Because they slow the heart rate, **beta-blockers are not first-line treatment for hypertension** in this setting, although they may benefit patients with left ventricular dysfunction.
-- **Memory hook:** severe AR is "the **sixes**": vena contracta **0.6** cm, volume **60** mL, jet **65**%; then **half** the stroke leaks back (fraction 50%) through an orifice of **30** mm².
+**Which antibiotic**
 
-### Medical therapy and surveillance
+| The patient | The book and the exam | Now |
+|---|---|---|
+| **Takes tablets** | **Amoxicillin 2 g**, 1 hour before | The same, 30 to 60 minutes before |
+| **Allergic to penicillin** | Clindamycin 600 mg or cephalexin 2 g, 1 hour before. The exam also accepted azithromycin 500 mg. | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g, 30 to 60 minutes before. **No clindamycin.** |
+| **Cannot swallow** | Ampicillin 2 g by injection, 30 minutes before | Ampicillin 2 g, or cefazolin or ceftriaxone 1 g, 30 to 60 minutes before |
+| **Cannot swallow, and allergic** | Clindamycin 600 mg or cefazolin 1 g by injection, 30 minutes before | Cefazolin or ceftriaxone 1 g, 30 to 60 minutes before |
 
-Vasodilators, which reduce afterload, are mainly for patients who cannot have surgery, for improving hemodynamics before surgery, and for asymptomatic hypertensive patients with normal LV function. They are not indicated in normotensive asymptomatic patients with normal LV function. Evaluate patients for surgery if symptoms or ventricular dysfunction develop (pages 1154–1155).
+No cephalosporin after anaphylaxis, angioedema or urticaria from penicillin. Before any valve operation his teeth must be in order, and every infection in the mouth treated.
 
-Asymptomatic patients with normal LV function may exercise safely after prudent exercise testing. Isometric exercises and intra-aortic balloon counterpulsation (IABP) are contraindicated.
+<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard p. 1161</a>; <a href="?chapter=75#book-table-75-13">Table 75-13</a>; <a href="?chapter=75#book-table-75-14">Table 75-14</a>; AHA, 2026; ESC, 2023.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c1702190897fa5c2a444d31c,mcq-de92a386e0ddf092e78f5d24">Asked 2x · 2025, 2021</a></p>
 
-Hazzard recommends annual clinical exams with TTE every 2 to 3 years for mild AR; the current interval is 3 to 5 years for mild and 1 to 2 years for moderate AR<span class="study-source-link"> (ACC/AHA, 2020)</span>. Obtain annual or biannual imaging around 60 mm LV dilatation. Severe asymptomatic dilatation (>70 mm) carries up to 20% annual risk of symptoms or LV dysfunction and requires TTE every 4 to 6 months.
+## Aortic regurgitation: acute or chronic
 
-### Indications for surgery
+**Acute is a surgical emergency.** He is in shock or his lungs fill within hours, from endocarditis or an aortic dissection. The murmur is soft and short, and the pulse may not bound. Do not wait for the end of the antibiotics.
 
-![Table 75-6: Recommendations for surgery in aortic insufficiency (p. 1155)](hazzard8e_ch75_table75-6_p1155.webp)
+With sudden chest pain and a new diastolic murmur do CT angiography of the aorta first. **Never** use an intra-aortic balloon pump. No cardiac catheter in a dissection or with a large mobile vegetation.
 
-- Indicated: symptomatic severe AR, asymptomatic severe AR with LVEF <50%, or severe AR during other cardiac surgery
-- Considered: normal LVEF with left ventricular end-systolic dimension (LVESD) >50 mm (in small patients also >25 mm/m² of body surface<span class="study-source-link"> (ESC/EACTS, 2025)</span>), or moderate AI during other surgery
-- Possible (low risk): progressive left ventricular end-diastolic dimension (LVEDD) >65 mm confirmed on **two consecutive studies**
+**Chronic: operate when it is severe and**
 
-Valve-sparing root replacement (David procedure) is used judiciously in older adults because simple replacement is more predictable. Hazzard does not recommend TAVR for AI.
+- he has symptoms, whatever the ejection fraction
+- the ejection fraction is below 50% (now 55% or less, at low surgical risk)
+- he has another heart operation
+- the left ventricle measures more than 50 mm at the end of systole: consider it, after two studies that agree. **Now** that is a clear reason, and so is more than 25 mm/m² in a small patient.
 
-> Current practice (not the book): Exam: in asymptomatic severe AR, operate at LVEF below 50%. Now: at 55% or less (ACC/AHA); ESC/EACTS allows this only when surgical risk is low. <span class="study-source-link">— ACC/AHA, 2020; ESC/EACTS, 2025</span>
+**Severe is "the sixes":** a vena contracta of 0.6 cm, a regurgitant volume of 60 mL a beat, a jet of 65% of the outflow tract, each of them or more. Then half of the stroke leaks back (50%), through an orifice of 30 mm² or more. If the echo is poor or does not fit, cardiac MRI measures the leak.
 
-> Current practice (not the book): Exam: TAVR is not recommended in aortic insufficiency. Now: it may be used for symptomatic severe AR when surgery is not possible and the anatomy suits; operable patients still get surgery. <span class="study-source-link">— ESC/EACTS, 2025; ACC/AHA, 2020</span>
+**Follow-up:** mild every 2 to 3 years (now 3 to 5), moderate every 1 to 2 years, severe once or twice a year, and every 4 to 6 months when the ventricle is wider than 70 mm.
 
-### Outcome
+Without symptoms he may exercise, but not lift or press hard. For high blood pressure give a vasodilator. A beta-blocker is not the first choice, because it slows the heart, but it may help when the ventricle is weak.
 
-Asymptomatic chronic AI with normal LV carries 0.2% sudden death and about 3.5% annual symptom onset. LV dysfunction or symptoms develop in about 6% yearly. Risk rises with age, LVESD, LVEDD, and exercise LVEF. An LVESD >50 mm predicts **19% annual events** versus 6% for 40 to 50 mm.
+**Exam:** no TAVR for aortic regurgitation.
 
-Once LV dysfunction begins, >25% per year develop symptoms, and adults >75 years deteriorate earlier. Without surgery, symptomatic mortality exceeds 10% yearly with angina and 20% yearly with heart failure. Annual mortality reaches 25% in NYHA III–IV versus 6% in NYHA II. Severe LV dysfunction carries ≥10% operative mortality and persistent postoperative dysfunction, favoring earlier referral.
+**Now:** it may be used for severe symptoms when surgery is impossible and the anatomy suits.
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard p. 1153–1155</a>, <a href="?chapter=75#p1149">p. 1149</a> (<a href="?chapter=75#book-table-75-4">Table 75-4</a>, <a href="?chapter=75#book-table-75-5">Table 75-5</a>, <a href="?chapter=75#book-table-75-6">Table 75-6</a>); 2025 ESC/EACTS valvular heart disease guideline, Figure 5 and section 7.5; 2020 ACC/AHA valvular heart disease guideline, Table 5 and section 4.3.3.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b25bc06ab666f9e2b1a5628,mcq-1ca54bc9605d926030d7d932">Asked 2x · 2024, 2021</a></p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard pp. 1153–1155</a>; <a href="?chapter=75#book-table-75-5">Table 75-5</a>; <a href="?chapter=75#book-table-75-6">Table 75-6</a>; Harrison 22e, p. 1866; ACC/AHA, 2020; ESC/EACTS, 2025.</p>
 
-## Mitral stenosis
+## Mitral regurgitation: the valve or the ventricle
 
-### What it is and how it shows
+**Primary or secondary**
 
-Mitral stenosis (MS) is progressive narrowing of the mitral orifice. It raises left atrial (LA), pulmonary artery (PA), and right ventricular pressures. Most developed-country patients present in their 40s or 50s, though some studies note one-third exceed 65 years.
+| Look at | Primary | Secondary |
+|---|---|---|
+| **What is ill** | The leaflet or its cords: prolapse, a flail leaflet, endocarditis, rheumatic disease | The left ventricle: it is wide and pulls on normal leaflets |
+| **What comes first** | **Surgery**, a repair rather than a new valve | **Full heart failure treatment**, with an SGLT2 inhibitor. The leak itself can shrink with it. |
+| **When to intervene** | Symptoms, with an ejection fraction above 30%. Without symptoms: an ejection fraction below 60%, or a left ventricle of 40 mm or more at the end of systole. | Symptoms that stay in spite of it. **Now** a catheter clip (edge-to-edge repair) is advised for selected patients. |
 
-Most MS is rheumatic, causing leaflet calcification and commissural fusion. However, only 60% recall rheumatic fever 20 to 40 years earlier. Normal mitral valve area (MVA) is 4.0 to 5.0 cm². It narrows 0.09 to 0.32 cm² yearly, causing symptoms around 2.5 to 1.5 cm².
+At another heart operation a severe leak is repaired too. New atrial fibrillation or pulmonary hypertension is a reason to consider surgery. With none of these, operate early only if a lasting repair is almost certain. A clip in primary disease is for a patient at high surgical risk.
 
-**Senile calcific MS** occurs when mitral annular calcification (MAC) extends into the leaflets. It is linked to older age, renal impairment, inflammation and senile AS. Not every case progresses, but those that do progress faster than rheumatic disease. Rarer causes include intracardiac thrombus, myxoma, and congenital malformations.
+**Severe** means a regurgitant volume of 60 mL a beat or more, a fraction of 50% or more, a vena contracta of 0.7 cm or more, or an orifice of 0.40 cm² or more. If he is breathless although the leak looks moderate at rest, do an echo during exercise.
 
-### Clinical presentation
+**Follow-up without symptoms:** severe every 6 to 12 months after an exercise test, moderate every 1 to 2 years, mild every 3 to 5 years. With a normal ventricle and normal blood pressure he needs no drug and may exercise freely.
 
-New-onset AF occurs in 30% to 40% of older patients, linked to age and LA size. Systemic embolism affects 20%, linked to age and AF. Fatigue, dyspnea, and rare hemoptysis also occur, and AF can trigger pulmonary edema or death.
+**Repair or replacement:** about 2% die with a repair and 6% with a new valve. In a study of people over 70 it was 0.7% with a repair and 14% with a new valve. A repair also spares him warfarin.
 
-An enlarged LA can compress the left recurrent laryngeal nerve, causing **hoarseness (Ortner syndrome)**. Examination reveals a diastolic rumble and an opening snap shortly after S2.
+Surgery gives an old patient back his expected years as it does a young one. In secondary regurgitation a repair added to a bypass may ease symptoms but does not prolong life.
 
-### Diagnosis and grading
+**Acute** regurgitation, from a torn papillary muscle after an infarction, a torn cord or endocarditis, brings shock or sudden breathlessness and needs surgery.
 
-TTE confirms the diagnosis and grades severity, though transmitral gradients vary with heart rate and flow. TEE clarifies poor windows, excludes LA thrombus, and guides valvuloplasty. Cardiac catheterization assesses preoperative coronaries rather than gradients. Stress testing resolves discordant symptoms, and CT maps annular calcification in senile MS.
+<p class="section-sources">Sources: <a href="?chapter=75#p1158">Hazzard pp. 1158–1160</a>; <a href="?chapter=75#book-table-75-10">Table 75-10</a>; <a href="?chapter=75#book-table-75-11">Table 75-11</a>; Harrison 22e, pp. 1988, 2052–2054; ESC/EACTS, 2025.</p>
 
-**Echocardiographic severity grading for mitral stenosis**
+## Mitral stenosis: atrial fibrillation, balloon or surgery
 
-| MS severity | Mitral valve area | Mean gradient / PA pressure |
-| :--- | :--- | :--- |
-| Mild | >1.5 cm² | <5 mm Hg / <30 mm Hg |
-| Moderate | 1.0–1.5 cm² | 5–10 mm Hg / 30–50 mm Hg |
-| Severe | <1.0 cm² | >10 mm Hg / >50 mm Hg |
+Most cases are rheumatic. In old age it can also be calcium that grows from the ring into the leaflets. **Severe** is an area below 1.0 cm² with a gradient above 10 mm Hg. **Now:** 1.5 cm² or less is severe.
 
-**How to read mitral stenosis severity grades**
+**Anticoagulate** for any atrial fibrillation, however short, for an earlier embolus and for a clot in the left atrium. The drug is **warfarin**: a direct oral anticoagulant is avoided when the valve area is 2.0 cm² or less.
 
-- **Book grading (Hazzard):** mild = MVA **>1.5 cm²** (<5 mm Hg gradient, PA <30); moderate = **1.0–1.5 cm²** (5–10 / 30–50); severe = **<1.0 cm²** (>10 / >50).
+After 24 to 48 hours of atrial fibrillation look for a clot with a transesophageal echo before you cardiovert. If there is one, give 3 weeks of anticoagulant and look again.
 
-> Current practice (not the book): Exam: severe MS is a valve area below 1.0 cm² with a mean gradient above 10 mm Hg. Now: 1.5 cm² or less is severe, whatever the gradient. <span class="study-source-link">— ACC/AHA, 2020; ESC/EACTS, 2025</span>
+In sinus rhythm with symptoms on effort a **beta-blocker** helps: the ventricle gets more time to fill. For wet lungs give a diuretic and less salt. The atrial fibrillation comes in 30% to 40% of older patients.
 
-### Medical therapy and percutaneous intervention
+**Balloon valvuloplasty** is first when he has symptoms or pulmonary hypertension and the valve scores low on the **Wilkins score**: mobility, thickness, thickening below the valve, and calcium. Not with a clot in the left atrium (look with a transesophageal echo), and not with moderate or severe regurgitation (30 mL a beat or more). After age 65 it succeeds less often, and the relief is shorter.
 
-Medications cannot relieve mechanical narrowing, but beta-blockers may help in sinus rhythm with exertional symptoms by lengthening diastolic filling. Sodium restriction and diuretics treat pulmonary edema. Exercise is unrestricted in asymptomatic mild MS and tailored in worse disease.
+**Surgery** is for severe symptoms (NYHA III or IV) when the balloon is not possible and the risk is not high. In calcific stenosis wait until drugs no longer hold the symptoms: work on the calcified ring is dangerous, and above all in old age the heart can tear at the groove between atrium and ventricle.
 
-Anticoagulate paroxysmal or persistent AF, prior emboli, or LA thrombus. If AF lasts **>24 to 48 hours**, anticoagulate promptly and exclude LA thrombus by TEE before electrical cardioversion. Repeat TEE after 3 weeks of anticoagulation if a clot is present.
+If the symptoms are worse than the valve looks at rest, do an echo during exercise.
 
-**Percutaneous mitral balloon valvuloplasty (PMBV)** is the primary intervention for suitable MS and often doubles MVA. Candidate selection uses the Wilkins score, favoring low scores for mobility, thickening, subvalvular thickening, and calcification. PMBV is contraindicated with moderate-to-severe mitral regurgitation or LA thrombus.
+<p class="section-sources">Sources: <a href="?chapter=75#p1155">Hazzard pp. 1155–1158</a>; <a href="?chapter=75#book-table-75-7">Table 75-7</a>; <a href="?chapter=75#book-table-75-9">Table 75-9</a>; ACC/AHA, 2020; ESC/EACTS, 2025.</p>
 
-- Indicated: symptomatic severe MS with favorable morphology
-- Considered: asymptomatic severe MS with MVA ≤1.0 cm²
-- Other candidates: selected new-onset AF, suboptimal morphology at high surgical risk, or exercise-induced hemodynamic significance
+## How it begins, and how common it is
 
-![Table 75-8: Complications of percutaneous mitral valvuloplasty (p. 1157)](hazzard8e_ch75_table75-8_p1157.webp)
+After age 65, 90% of aortic stenosis comes from calcium on a normal valve with three cusps. A **bicuspid valve**, in about 2% of people, narrows in the fourth to sixth decade. A rheumatic valve is earlier still and usually has mitral disease beside it.
 
-**Complication risks of percutaneous mitral balloon valvuloplasty**
+**Aortic sclerosis** is thick leaflets that do not block the blood. It is found in 25% of people over 65 and in 48% over 75, more often in men and with high blood pressure, smoking, diabetes and high blood lipids. About 10% go on to stenosis within 5 years, and it goes with more cardiovascular events. Moderate or severe valve disease is found in 13% of people of 75 and older.
 
-| PMBV complication | Reported risk |
-| :--- | :--- |
-| LV perforation | 0.5%–4.0% |
-| Embolization | 0.5%–3.0% |
-| Myocardial infarction (MI) | 0.3%–0.5% |
-| Procedural death | 1.0%–2.0% |
-
-### Surgical options
-
-Open commissurotomy or valve replacement is **not recommended for isolated mild MS**. Surgery is reserved for selected severe or complex cases:
-
-- Indicated: NYHA III–IV patients ineligible for PMBV who are not high risk, or severe MS during other cardiac surgery
-- Possible: moderate MS during other cardiac surgery, or recurrent emboli despite anticoagulation
-
-In senile calcific MS, valve replacement often needs debridement of the annulus, which significantly raises the operative risk. So surgery is often delayed until symptoms are severely limiting and cannot be managed medically. Atrioventricular groove disruption is a rare but catastrophic complication. It is most closely linked to age and mitral annular calcification.
-
-### Outcome
-
-Ten-year survival is **80%** when asymptomatic or minimally symptomatic, with 60% free of progression. Survival falls to 50% to 60% once symptomatic and <30% if unoperated despite surgical criteria. Ten-year survival is 25% with AF versus 46% in sinus rhythm. Severe pulmonary hypertension usually limits survival to <3 years.
-
-PMBV relieves symptoms in 90% of selected patients, with 50% to 65% 7-year event-free survival. Favorable Wilkins scores achieve 80% to 90% 7-year event-free survival. However, adults >65 years face lower success and shorter relief.
-
-Surgical mortality reaches 20% in older comorbid patients with pulmonary hypertension, worsening with age, LV dysfunction, and CAD. Avoid delaying until NYHA IV, yet still consider surgery in NYHA IV given dismal untreated survival.
-
-<p class="section-sources">Sources: <a href="?chapter=75#p1155">Hazzard p. 1155–1158</a>, <a href="?chapter=75#p1149">p. 1149</a> (<a href="?chapter=75#book-table-75-7">Table 75-7</a>, <a href="?chapter=75#book-table-75-8">Table 75-8</a>, <a href="?chapter=75#book-table-75-9">Table 75-9</a>); 2025 ESC/EACTS valvular heart disease guideline; 2020 ACC/AHA valvular heart disease guideline (Table 16).</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8b25bc06ab666f9e2b1a5628">Asked 1x · 2024</a></p>
-
-## Mitral regurgitation
-
-### What it is and how it causes disease
-
-Mitral regurgitation (MR) is systolic backflow from the LV into the LA. Primary MR involves organic leaflet or chordal disease, whereas secondary MR reflects functional LV dysfunction and annular dilation. Significant MR affects about 2% of the population equally in men and women. Other primary causes include rheumatic disease, endocarditis, and CAD.
-
-**Mitral valve prolapse (MVP)** affects 1% to 2.5% of people and is the most common cause. Standing lengthens the murmur of prolapse, but the beat after a premature beat can shorten it without making it louder. Familial MVP carries a low but significant sudden-death risk, likely from ventricular arrhythmias. Acute MR follows leaflet perforation, chordal rupture, or papillary muscle rupture, often post-MI or with endocarditis. Acute MR presents abruptly with shock or respiratory distress.
-
-### Symptoms and physical exam
-
-Chronic MVP causes palpitations, AF, panic attacks, atypical chest pain, dyspnea, fatigue, or heart failure. Stopping caffeine, tobacco, alcohol, and stimulants may ease anxiety.
-
-Examination shows an **apical holosystolic murmur** radiating to the left axilla. The murmur may soften in severe MR as LA and LV pressures equalize. A third heart sound (S3) appears with cardiac enlargement. In chronic severe MR, the first heart sound may be soft or buried in the holosystolic murmur. During Valsalva strain, most murmurs soften, but the murmur of mitral valve prolapse lengthens and often grows louder as prolapse starts earlier.
-
-### Diagnosis and grading
-
-TTE confirms and quantifies MR, though TEE is often superior for mitral anatomy. Cardiac catheterization, cardiac MRI, and viability studies help evaluate ischemic functional MR. Severe MR produces a large or wall-impinging color Doppler jet alongside quantitative thresholds.
-
-**Echocardiographic severity grading for mitral regurgitation**
-
-| MR measure | Mild / Moderate | Severe |
-| :--- | :--- | :--- |
-| Vena contracta | <0.3 / 0.3–0.69 cm | ≥0.7 cm |
-| Regurgitant volume | <30 / 30–59 mL/beat | ≥60 mL/beat |
-| Regurgitant fraction | <30% / 30%–49% | ≥50% |
-| EROA | <0.20 / 0.20–0.39 cm² | ≥0.40 cm² |
-
-**How to read mitral regurgitation severity grades**
-
-- **Severe MR cutoffs:** vena contracta **≥0.7 cm**, regurgitant volume **≥60 mL/beat**, regurgitant fraction **≥50%**, or EROA **≥0.40 cm²**.
-- **Follow-up cadence:** repeat TTE every **3–5 years** (mild), **1–2 years** (moderate), or **6–12 months** (asymptomatic severe), and remember the murmur can soften in severe MR as LA/LV pressures equalize.
-
-### Medical therapy and surgical indications
-
-When breathlessness on exertion seems out of proportion to mitral regurgitation at rest, exercise echocardiography can show whether the leak worsens with effort<span class="study-source-link"> (Harrison 22e, p. 2053)</span>.
-
-Follow asymptomatic primary MR with TTE every 3 to 5 years (mild) or 1 to 2 years (moderate). Repeat TTE every 6 to 12 months for severe MR after exercise testing confirms absent symptoms. Patients with normal ejection fraction (EF), normal LV size, and no pulmonary hypertension may exercise unrestricted. Vasodilators and diuretics control BP, whereas normotensive asymptomatic patients with normal LV function need no drugs.
-
-In heart failure, secondary mitral regurgitation may improve with optimal medical therapy. For reduced ejection fraction, check whether treatment includes an SGLT-2 inhibitor such as dapagliflozin before considering catheter repair<span class="study-source-link"> (Harrison 22e, pp. 1988, 2054–2055)</span>.
-
-**Mitral valve repair is strongly preferred over replacement** because it preserves ventricular geometry and annular motion. Repair also improves survival and LV function while avoiding lifelong anticoagulation. Isolated posterior leaflet disease yields greatest durability, and replacement should preserve subvalvular apparatus whenever possible.
-
-**Surgical indications for mitral regurgitation by recommendation strength**
-
-| Strength | MR surgical indication |
-| :--- | :--- |
-| Indicated | Symptomatic chronic severe primary MR (LVEF >30%);<br>asymptomatic severe MR with LVEF <60% (table 30%–60%) or LVESD ≥40 mm;<br>severe primary MR during cardiac surgery; acute MR |
-| Considered | Asymptomatic severe MR with normal LV and high repair certainty;<br>new-onset AF or resting pulmonary hypertension (add maze and LA appendage closure);<br>moderate primary MR during surgery;<br>severe secondary MR |
-| Possible | Symptomatic primary MR (LVEF ≤30%);<br>selected rheumatic repair;<br>NYHA III–IV secondary MR;<br>moderate secondary MR during surgery |
-
-Replacement **must not be performed** for isolated primary MR involving under half the posterior leaflet unless repair fails. In the book, percutaneous options are still under investigation: an edge-to-edge mitral clip, an annular constraint device, and artificial chords.
-
-> Current practice (not the book): Exam: the mitral clip (edge-to-edge repair) is under investigation; now: recommended in selected severe secondary MR with symptoms despite full heart failure treatment, and considered in primary MR at high surgical risk. <span class="study-source-link">— ESC/EACTS, 2025; ACC/AHA, 2020</span>
-
-### Outcome
-
-Severe chronic MR, especially with a flail leaflet, carries 7% annual mortality. Untreated 10-year survival falls sharply with EF. It is 70% with EF above 60% and 32% with EF below 50%. In between, with EF 50% to 60%, it is 53%. Although older adults have higher operative risk, surgery restores life expectancy to match younger peers.
-
-**Mitral valve repair versus replacement surgical outcomes**
-
-| Outcome | Mitral repair | Mitral replacement |
-| :--- | :--- | :--- |
-| Operative mortality (overall) | 1%–2% (~2%) | 5.4%–6.4% (~6%) |
-| Operative mortality (>70 years) | 0.7% | 14% |
-| 10-year reoperation rate | 7%–10% | Same as repair (book) |
-
-Operative mortality is lower after **mitral repair than replacement**, even above age 70. Ischemic functional MR fares worse, and concomitant repair with CABG may ease symptoms but does not improve survival.
-
-<p class="section-sources">Sources: <a href="?chapter=75#p1158">Hazzard p. 1158–1160</a>, <a href="?chapter=75#p1163">p. 1163</a> (<a href="?chapter=75#book-table-75-10">Table 75-10</a>, <a href="?chapter=75#book-table-75-11">Table 75-11</a>); 2025 ESC/EACTS valvular heart disease guideline; 2020 ACC/AHA valvular heart disease guideline.</p>
-
-## Surgical risk, anticoagulation, and endocarditis prophylaxis
-
-### Preoperative risk, frailty, and the heart valve team
-
-The Society of Thoracic Surgeons Predicted Risk of Mortality (STS-PROM) derives **solely from operated patients**. The European System for Cardiac Operative Risk Evaluation (EuroSCORE-II) shares this exact limitation. These calculators cannot predict conservative-care outcomes and must never serve as the sole surgical determinant. Consulting a multidisciplinary heart valve team with a geriatrician improves outcomes and aligns care with patient goals.
-
-A 5-domain frailty index assesses nutrition, activity, mobility, strength, and energy. The 4-item Essential Frailty Toolset evaluates lower-extremity weakness, cognitive impairment, anemia, and hypoalbuminemia. This toolset strongly predicts 1-year mortality (adjusted odds ratio 3.72) and worsening disability (odds ratio 2.13).
-
-**Cardiac surgical risk tiers by STS-PROM and frailty**
-
-| Risk tier | STS-PROM & frailty | Organ dysfunction & impediments |
-| :--- | :--- | :--- |
-| Low | <4% AND no frailty | No uncorrectable organ system, no impediment |
-| Intermediate | 4%–8% OR 1 frailty | 1 organ system, possible impediment |
-| High | >8%, ≥2 frailty | ≤2 organ systems, possible impediment |
-| Prohibitive | >50% morbidity/mortality risk | ≥3 organ systems, severe impediment |
-
-**How to read cardiac surgical risk tiers**
-
-- **Escalation rule (worst column drives tier):** **Low** (<4% STS-PROM AND 0 frailty/organ limits), **Intermediate** (4%–8% OR 1 frailty/1 organ system), **High** (>8% or ≥2 frailty, ≤2 organ systems), **Prohibitive** (>50% morbidity/mortality, ≥3 organ systems, or severe impediment).
-- **Exam trap:** STS-PROM and EuroSCORE-II derive **only from operated patients** — they do not reflect conservative-care outcomes and should not be relied on as the sole indicator for surgery without a multidisciplinary heart valve team.
-- **Memory hook:** "**4, 8, 50**": under **4**% low, up to **8**% intermediate, over **8**% high, over **50**% prohibitive; the **worst** box wins.
-
-### Endocarditis prophylaxis
-
-All valve-surgery candidates need preoperative dental clearance with extraction healing before surgery. Prophylaxis requires an eligible cardiac condition plus a dental procedure perforating gingiva, periapical tissue, or oral mucosa. **Nondental procedures without active infection** need no prophylaxis, including routine bronchoscopy, endoscopy, colonoscopy, and cystoscopy.
-
-Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis (IE), and cardiac transplants with abnormal valves. Complex congenital heart disease (CHD) also qualifies, and so do a transcatheter valve and a valve repaired with prosthetic material<span class="study-source-link"> (ESC, 2023; AHA, 2026)</span>. A ventricular assist device qualifies too<span class="study-source-link"> (ESC, 2023)</span>.
-
-For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g** 1 hour beforehand. Alternative oral or parenteral regimens cover penicillin allergy or patients unable to swallow.
-
-Table 75-13 (p. 1161): which valve conditions the book lists as needing endocarditis prophylaxis and which it does not.
-
-**Indications for endocarditis prophylaxis**
-
-| Endocarditis prophylaxis | Condition |
-| --- | --- |
-| Recommended | Patients with any prosthetic valve—either mechanical or bioprosthetic |
-| Recommended | Patients who have had valve repair procedures |
-| Recommended | Patients with abnormal native valves—eg, bicuspid aortic valve |
-| Recommended | Mitral valve prolapse with clinical findings of regurgitation or leaflet abnormalities by echocardiogram |
-| Not required | Mitral valve prolapse without regurgitation or abnormal leaflets |
-| Not required | Aortic valve sclerosis if jet velocity < 2 m/s |
-| Not required | Physiologic mitral regurgitation with normal valve leaflets |
-| Not required | Physiologic tricuspid regurgitation with normal valvular apparatus |
-| Not required | Physiologic pulmonary valve regurgitation with normal valvular apparatus |
-
-> Current practice (not the book): Exam: the table gives prophylaxis for a bicuspid aortic valve and for mitral prolapse with regurgitation; now: native valve disease does not qualify, and a repaired valve only if prosthetic material was used. <span class="study-source-link">— AHA, 2026; ESC, 2023</span>
-
-**Endocarditis antibiotic prophylaxis regimens by route and allergy**
-
-| Route / allergy status | Timing before procedure | Book regimen (Table 75-14) | Current practice (ESC 2023) |
-| :--- | :--- | :--- | :--- |
-| Oral, standard | 1 hour (current: 30–60 min) | Amoxicillin 2 g | Amoxicillin 2 g |
-| Oral, penicillin allergy | 1 hour (current: 30–60 min) | Clindamycin 600 mg or cephalexin 2 g | No clindamycin; cephalexin 2 g (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg |
-| IV or intramuscular (IM), unable to take oral | 30 minutes (current: 30–60 min) | Ampicillin 2 g | Ampicillin 2 g or cefazolin/ceftriaxone 1 g |
-| IV or IM, penicillin allergy | 30 minutes (current: 30–60 min) | Clindamycin 600 mg IV or cefazolin 1 g | No clindamycin; cefazolin or ceftriaxone 1 g (unless anaphylaxis, angioedema, or urticaria) |
-
-> Current practice (not the book): Exam: clindamycin 600 mg is a choice in penicillin allergy. Now: no clindamycin; azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria). <span class="study-source-link">— AHA, 2026; ESC, 2023</span>
-
-![Table 75-14: Endocarditis prophylaxis antibiotic recommendations (p. 1161)](hazzard8e_ch75_table75-14_p1161.webp)
-
-### Prosthetic anticoagulation
-
-**Mechanical valves require lifelong warfarin**, since direct oral anticoagulants (DOACs) like apixaban or dabigatran are not approved. Antiplatelets alone cannot substitute for warfarin. Annual thromboembolism averages 1% to 2% for anticoagulated mechanical valves versus 0.7% for unanticoagulated bioprostheses. Rates are lower in the aortic than mitral position.
-
-Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembolism, hypercoagulable states, and LV dysfunction (LVEF <30%). In the book, mechanical valves get daily aspirin 75 to 325 mg on top of warfarin. Bioprostheses get 3 months of warfarin plus aspirin 75 to 100 mg daily. With risk factors, warfarin continues with no 3-month limit (aortic INR 2–3, mitral INR 2.5–3.5).
-
-> Current practice (not the book): Exam: poor LV function raises the INR target when LVEF is below 30%. Now: when LVEF is below 35%. <span class="study-source-link">— ESC/EACTS, 2025</span>
-
-**Target international normalized ratio (INR) and aspirin therapy by prosthetic valve type**
-
-| Valve type | Book target INR | Book aspirin & duration | Current practice (ESC/EACTS 2025; ACC/AHA 2020) |
-| :--- | :--- | :--- | :--- |
-| Mechanical aortic (low risk) | 2.0–3.0 | Aspirin 75–325 mg lifelong. | ESC/EACTS and ACC/AHA target INR 2.5 without routine aspirin (add only for a separate indication) |
-| Mechanical aortic (risk factors) | 2.5–3.5 | Aspirin 75–325 mg lifelong. | ESC/EACTS and ACC/AHA target INR 3.0 without routine aspirin (add only for a separate indication) |
-| On-X mechanical aortic | 1.5–2.0 (after 3 mo) | Plus daily aspirin. | ACC/AHA (Class 2b): INR 1.5–2.0 (after 3 months) plus aspirin 75–100 mg daily in low-risk patients. ESC/EACTS allows INR 2.0 (1.5–2.5) without routine aspirin only at high bleeding risk |
-| Mechanical mitral | 2.5–3.5 | Aspirin 75–325 mg lifelong. | ESC/EACTS targets INR 3.0 (2.5–3.5) without risk factors or 3.5 (3.0–4.0) with pro-thrombotic factors, without routine aspirin. ACC/AHA targets INR 3.0 |
-| Bioprosthesis | 2.0–3.0 (for 3 mo) | Aspirin 75–100 mg daily. | ESC/EACTS: aspirin 75–100 mg/day or VKA for 3 months (aortic) and VKA for 3 months (mitral/tricuspid). ACC/AHA: VKA (INR 2.5) for 3–6 months if low bleeding risk |
-
-
-
-> Current practice (not the book): Exam: mechanical valve, aspirin 75–325 mg daily added; bioprosthesis, warfarin for 3 months plus aspirin. Now: mechanical valve, no routine aspirin; TAVR, aspirin alone, 75–100 mg/day for 12 months, then consider going on; or only the anticoagulant if one is needed. <span class="study-source-link">— ESC/EACTS, 2025</span>
-
-![Table 75-15: Anticoagulation for prosthetic valves (p. 1161)](hazzard8e_ch75_table75-15_p1161.webp)
-
-### Bleeding reversal and perioperative interruption
-
-Bleeding rises when INR exceeds 5, complicated by polypharmacy in older adults. For nonbleeding INR 5 to 10, hold warfarin and give oral **vitamin K 1 to 2.5 mg**. Recheck INR daily until <5.
-
-For active bleeding or emergency surgery, Hazzard prefers intravenous fresh frozen plasma (FFP) over vitamin K. Vitamin K complicates subsequent reanticoagulation.
-
-For temporary surgical interruption of a low-risk mechanical aortic valve, Hazzard holds warfarin 48 to 72 hours preoperatively and restarts it within 24 hours without bridging. Mechanical mitral or high-risk aortic valves receive heparin bridging once INR <2, stopped 4 to 6 hours preoperatively.
-
-> Current practice (not the book): Exam: INR 5–10 without bleeding, hold warfarin and give oral vitamin K 1–2.5 mg; bleeding, fresh frozen plasma. Now: without bleeding, only hold warfarin; major bleeding, four-factor prothrombin complex plus vitamin K. <span class="study-source-link">— ESC/EACTS, 2025; Harrison 22e, p. 952, 2025</span>
-
-> Current practice (not the book): Exam: hold warfarin 48–72 hours before surgery. Now: stop it at least 4 days before major surgery, and not at all for dental extraction or cataract surgery. <span class="study-source-link">— ESC/EACTS, 2025; Harrison 22e, p. 952, 2025</span>
-
-### Prosthetic valve choices and specialized options
-
-Unless anticoagulation is contraindicated, **valve choice belongs to the patient**. Patients trade lifelong warfarin and mechanical durability against finite bioprosthetic lifespan. Bileaflet mechanical designs replaced older ball-caged valves. Mechanical valves suit AF, multiple valves, prior mechanical valves, prior surgery, or small annuli.
-
-Bioprosthetic degeneration slows with age, showing 90% freedom from deterioration at 15 to 20 years at age 70. Above age 75, freedom from reoperation reaches 90% to 95%. Stentless valves lower gradients without improving older-adult survival. Biological aortic valves outlast mitral valves; because deterioration slows with age, many surgeons recommend bioprostheses past age 65 (aortic) and 70 (mitral). With a mitral tissue valve, a holosystolic murmur at the apex suggests a leak and warrants prompt noninvasive imaging.
-
-Specialized surgical and transcatheter valve options fit selected older patients. In the book, no approved transcutaneous mitral valve exists.
-
-- **Aortic homografts:** cadaveric, no immunosuppression, useful in endocarditis with tissue loss, though calcification complicates redo surgery
-- **Ross procedure:** pulmonary autograft, rarely indicated in older adults due to high risk
-- **Transcutaneous aortic valves:** balloon-expandable or self-expanding platforms
-- **Sutureless aortic valves:** speed implantation with larger orifices, yet still require open cardiopulmonary bypass
-- **Aortic valve repair:** suits normal leaflets (85% 10-year freedom from reoperation) rather than calcific disease
-
-<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; 2025 ESC/EACTS valvular heart disease guideline; 2026 AHA prevention of infective endocarditis wallet card, pp. 1–2; Harrison 22e, p. 952; <a href="https://doi.org/10.1093/eurheartj/ehad193">2023 European Society of Cardiology (ESC) endocarditis guideline</a>, Recommendation Table 1 and Table 6 (PDF p. 14); 2017 FRAILTY-AVR cohort.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-c1702190897fa5c2a444d31c">Asked 3x · 2025, 2021</a></p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1150</a>.</p>
 
 ## Book quirks
 
@@ -495,7 +277,7 @@ Specialized surgical and transcatheter valve options fit selected older patients
 | Catheter (TAVR) or surgical (SAVR) aortic valve | Catheter: less stroke, major bleeding and atrial fibrillation. But more pacemakers and leak around the valve.<br>Surgery: favored for triple-vessel coronary disease that needs bypass. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a>, <a href="?chapter=75#p1153">p. 1153</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Antibiotic before dental work | Amoxicillin 2 g by mouth, 1 hour before. In penicillin allergy the exam answer is clindamycin 600 mg.<br>Cephalexin 2 g is the other choice. Now clindamycin is no longer advised. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2025</span> |
 | Penicillin allergy, current practice | Give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg, 30 to 60 minutes before.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC, 2023</span> |
-| Who needs endocarditis antibiotics | Prosthetic valve, prior endocarditis, transplant valve disease, complex congenital heart disease: cover dental perforation of gum or mucosa.<br>Not for native mitral stenosis or bronchoscopy. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2021</span> |
+| Who needs endocarditis antibiotics | Prosthetic valve, prior endocarditis, transplant valve disease, complex congenital heart disease.<br>Before dental work that handles the gum or the root tip, or pierces the mucosa.<br>Not for native mitral stenosis or bronchoscopy. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2021</span> |
 | Mechanical valve anticoagulation | Lifelong warfarin, never a direct oral anticoagulant. Mitral INR 2.5 to 3.5, aortic 2 to 3.<br>The book adds aspirin 75 to 325 mg daily. Now aspirin only in selected patients. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a>, ESC/EACTS, 2025</span> · <span class="exam-chip">2025</span> |
 | Echo in silent aortic stenosis | Severe: once or twice a year.<br>Moderate: every 1 to 2 years. Mild: every 3 to 5 years. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
 | Angina with aortic stenosis | Angina occurs in two-thirds. Coronary artery disease may be the cause, though 40% have none that is significant. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a>, <a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2023</span> |
