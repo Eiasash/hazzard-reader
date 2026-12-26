@@ -2984,7 +2984,7 @@
           {
             "title": "",
             "items": [
-              "A patient who can cooperate goes to rehabilitation despite deep pressure ulcers. Asked in 2025.",
+              "A patient who can cooperate goes to rehabilitation despite stage 3 pressure ulcers. Asked in 2025.",
               "A dependent patient with a tracheostomy, weaned and needing no suction, goes to complex nursing. Asked in 2024.",
               "Partly dependent after rehabilitation: frail, apply to the Welfare Ministry. Dialysis alone does not make it complex nursing. Asked in 2026."
             ]
@@ -5209,7 +5209,7 @@
             "title": "",
             "items": [
               "Dose slowly in steps. Propofol drops pressure, etomidate inhibits cortisol and midazolam adds to delirium.",
-              "In kidney failure, a morphine glucuronide accumulates and depresses breathing for a long time. Remifentanil clears fast.",
+              "In kidney failure, morphine-6-glucuronide accumulates and depresses breathing for a long time. Remifentanil clears fast.",
               "Slight residual block invites silent aspiration. Confirm recovery with a quantitative monitor."
             ]
           }
@@ -9922,7 +9922,7 @@
             "items": [
               "The SPPB is the test that fits the assessment of sarcopenia. Asked in 2024.",
               "The Barthel index scores basic daily activities. The Functional Independence Measure scores disability in rehabilitation, not the risk of falls.",
-              "The earliest warning is a change in the way the patient walks a distance or climbs stairs."
+              "The earliest warning is a change in the way the patient walks 800 m or climbs stairs."
             ]
           }
         ],
@@ -10691,7 +10691,7 @@
       },
       {
         "title": "Hip surgery timing",
-        "mnemonic": "Operate soon, also on a patient who already used a walker.",
+        "mnemonic": "Operate within 48 hours, also on a patient who already used a walker.",
         "page": "795, 797",
         "groups": [
           {
@@ -11701,7 +11701,7 @@
       },
       {
         "title": "Behavioral variant FTD",
-        "mnemonic": "Frontotemporal dementia can erode the social filter early while other abilities remain relatively spared.",
+        "mnemonic": "Frontotemporal dementia starts around 60 and erodes the social filter first, while memory stays relatively spared.",
         "page": "864, 873",
         "groups": [
           {
@@ -13827,7 +13827,7 @@
             "items": [
               "The placebo response is large. Some analyses find a true drug effect only in more severe depression. Asked in 2025. Again in 2026.",
               "In dementia the usefulness of antidepressants is questionable. Asked in 2024.",
-              "Mild symptoms with preserved enjoyment call for measures without antidepressants. Asked in 2026."
+              "A PHQ-9 of 5 with preserved enjoyment calls for measures without antidepressants. Asked in 2026."
             ]
           }
         ],
@@ -16603,7 +16603,7 @@
           {
             "title": "",
             "items": [
-              "A frail patient with a stenosis after a transient ischemic attack: life expectancy decides about surgery. Asked in 2023.",
+              "A frail patient with a 50% stenosis after a transient ischemic attack: life expectancy decides about surgery. Asked in 2023.",
               "Vertigo, ataxia, diplopia, nausea and generalized weakness are not carotid symptoms.",
               "Do not screen for a bruit alone. Duplex is the first test."
             ]
@@ -16806,7 +16806,7 @@
           {
             "title": "",
             "items": [
-              "The SHEP trial first proved systolic treatment safe and effective in older people. HYVET extended it to the very old.",
+              "The SHEP trial first proved systolic treatment safe and effective in older people. HYVET extended it to people of 80 and older.",
               "The SPRINT benefit held in the frailest and slowest walkers, without excess serious adverse events or injurious falls.",
               "Intensive treatment cut mild cognitive impairment by 19%, but not dementia significantly."
             ]
@@ -16902,7 +16902,7 @@
             "items": [
               "At 165/90 in spite of diet and exercise, start amlodipine. Expect to need a second drug. Osteoporosis is no reason to avoid a thiazide. Asked in 2020. Again in 2025.",
               "The fall in pressure matters more than the drug, unless there is a compelling indication. From age 60, no first-line beta-blocker, central agent or direct vasodilator.",
-              "A second drug on top of a thiazide works well. In Israel, in the very old start with one drug and raise it slowly."
+              "A second drug on top of a thiazide works well. In Israel, from age 80 start with one drug and raise it slowly."
             ]
           }
         ],
@@ -20144,7 +20144,7 @@
             "items": [
               "Examine at least 12 lymph nodes. Older adults often get too few, which goes with more recurrence and lower survival.",
               "High-volume centers show lower mortality after colon surgery, most clearly above 80.",
-              "In one study of older adults laparoscopy lowered overall morbidity (17.6% against 37.3%), not mortality."
+              "In one study of people aged 70 or older laparoscopy lowered overall morbidity (17.6% against 37.3%), not mortality."
             ]
           }
         ],
@@ -23224,7 +23224,7 @@
             "title": "",
             "items": [
               "Count the diastolic: 60 mmHg or less scores a point even when the systolic is normal. Asked in 2022. Again in 2026.",
-              "A score of 1 means under 2% mortality, and home care if there is support. Asked in 2024.",
+              "A CURB-65 of 1 means under 2% mortality, and home care if there is support. Asked in 2024.",
               "A high score on arrival still calls for admission, even after quick improvement. Asked in 2023."
             ]
           }
@@ -23778,7 +23778,7 @@
       },
       {
         "title": "Immediate ART initiation",
-        "mnemonic": "ART means ASAP: start as soon as possible, at any count, and add exercise.",
+        "mnemonic": "ART means ASAP: start as soon as possible, at any CD4 count, and add exercise.",
         "page": "1720–1721",
         "groups": [
           {

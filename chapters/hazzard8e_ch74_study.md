@@ -181,7 +181,7 @@ Beta-blockers lower myocardial oxygen demand. They treat angina, hypertension, a
 
 Titrate beta-blockers cautiously in older adults. Cardiac conduction-system calcification increases sensitivity to these drugs. Side effects include hypotension, worsening heart failure, and profound bradycardia.
 
-After MI with LVEF ≥50%, long-term beta-blockers did not lower death or new infarction<span class="study-source-link"> (REDUCE-AMI, N Engl J Med, 2024)</span>. With mildly reduced LVEF and no heart failure, they lowered the combined rate of death, new infarction, or heart failure<span class="study-source-link"> (Rossello et al., Lancet, 2025)</span>.
+After MI with LVEF ≥50%, long-term beta-blockers did not lower death or new infarction<span class="study-source-link"> (REDUCE-AMI, N Engl J Med, 2024)</span>. With an LVEF of 40% to 49% and no heart failure, they lowered the combined rate of death, new infarction, or heart failure<span class="study-source-link"> (Rossello et al., Lancet, 2025)</span>.
 
 Angiotensin-converting enzyme (ACE) inhibitors improve survival after anterior MI or MI with heart failure. They also improve survival when left ventricular (LV) function is depressed.
 
