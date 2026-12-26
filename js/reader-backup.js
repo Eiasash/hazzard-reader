@@ -12,7 +12,7 @@ function notebookValue(key,raw){
 function mergeProgress(current,incoming){
   return {...incoming,...current,grades:{...incoming.grades,...current.grades},revealed:[...new Set([...(current.revealed||[]),...(incoming.revealed||[])])]};
 }
-function mergeNotebookValue(key,current,incoming,paper){
+function mergeNotebookValue(key,current,incoming,paper,history){
   if(key===HazzardFlashcardStore.KEY)return HazzardFlashcardStore.merge(current,incoming);
   if(key===HazzardPlan.KEY)return current===null?incoming:HazzardPlan.merge(current,incoming,paper);
   if(key===HazzardAnswerHighlights.KEY)return HazzardAnswerHighlights.merge(current,incoming);
@@ -20,6 +20,7 @@ function mergeNotebookValue(key,current,incoming,paper){
   if(key===HazzardExamAttempts.KEY)return HazzardExamAttempts.merge(current,incoming);
   if(key===HazzardMCQ.SETTINGS_KEY)return HazzardMCQ.mergeSettings(current,incoming);
   if(key===HazzardMCQ.LOG_KEY)return HazzardMCQ.mergeLog(current??HazzardMCQ.emptyLog(),incoming);
+  if(key===HazzardReview.KEY)return current===null?HazzardReview.canonical(incoming,history):HazzardReview.merge(current,incoming,history);
   if(current===null)return incoming;
   if(key===HazzardStorage.explanationFlags.key){
     const items={...current.items};
@@ -38,7 +39,6 @@ function mergeNotebookValue(key,current,incoming,paper){
     const merged=[...current];for(const flag of incoming)if(!merged.some(saved=>saved.id===flag.id&&saved.at===flag.at))merged.push(flag);return merged;
   }
   if(key===HazzardMCQ.SYSTEM_KEY)return HazzardMCQ.mergeSystem(current,incoming);
-  if(key===HazzardReview.KEY)return HazzardReview.merge(current,incoming);
   if(key===HazzardMCQ.VIEW_KEY)return HazzardMCQ.mergeView(current,incoming);
   if(key.startsWith('stage-a-highlights-v1:'))return HazzardStorage.mergeHighlightStore(current,incoming);
   if(key===PLACE_KEY)return HazzardStorage.mergePlaces(current,incoming);
@@ -68,7 +68,7 @@ function mergeNotebookValue(key,current,incoming,paper){
   if(key===MOCK_KEY)return {...mergeProgress(current,incoming),ids:[...new Set([...current.ids,...incoming.ids])]};
   return current; // Preserve a historical backup value when both copies exist.
 }
-function previousNotebookValue(key){return localStorage.getItem(key)??HazzardStorage.archivedValues()[key]??null;}
+function previousNotebookValue(key){return HazzardStorage.storedValue(key)??HazzardStorage.archivedValues()[key]??null;}
 // File backups also preserve unreadable device records verbatim.
 function recoveryFileKey(key){
   const match=/^(.+)-unreadable-[0-9-]+$/.exec(key);
@@ -85,7 +85,7 @@ function validDeviceFileValue(key,raw){
 }
 function downloadableNotebook(){
   const file=captureNotebook(true);
-  for(const key of Object.keys(localStorage))if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=localStorage.getItem(key);
+  for(const key of HazzardStorage.storageKeys())if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=HazzardStorage.storedValue(key);
   // A draft that cannot be applied goes beside storage, unchanged, so the file still downloads.
   // Restore merges these records along with the saved notebook.
   const pendingNotes=[];
@@ -116,7 +116,7 @@ function downloadableNotebook(){
 }
 function captureNotebook(allowUnsaved=false){
   if(reader.mcq?.hasUnsaved&&!allowUnsaved)throw Error(HazzardHealth.trouble.unsaved);
-  const storage=HazzardStorage.archivedValues();for(const key of Object.keys(localStorage).filter(isNotebookKey).sort()){const raw=localStorage.getItem(key);if(key===HazzardMCQ.SETTINGS_KEY){
+  const storage=HazzardStorage.archivedValues();for(const key of HazzardStorage.storageKeys().filter(isNotebookKey).sort()){const raw=HazzardStorage.storedValue(key);if(key===HazzardMCQ.SETTINGS_KEY){
     const settings=HazzardMCQ.settingsFromRaw(raw);if(!settings)continue;
     if(settings.practiceLanguage){delete settings.practiceLanguage;storage[key]=JSON.stringify(settings);continue;}
   }storage[key]=raw;}
@@ -299,6 +299,8 @@ async function notebookFile(notebook){
      }
     if(reader.mcq?.hasUnsaved)try{reader.mcq.save?.()}catch{}
     flushPendingNote();
+    const sync=HazzardStorage.beforeExport();
+    if(sync)await sync;
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
     const kept=(notebook.unsaved?' Some recent practice changes are not saved on this phone yet; the file keeps a separate copy of them.':'')+(notebook.pendingNotes?' '+(notebook.pendingNotes.length===1?'An unsaved note is':notebook.pendingNotes.length+' unsaved notes are')+' kept separately in the file.':'');
     notebook.storage[LAST_BACKUP_KEY]=String(at);
@@ -451,10 +453,13 @@ async function restoreFile(event){
       // Merge a timer against the selected test even if the file lists its
       // study plan first. Never replace a paused clock with another test's.
       let paper;
-      const entries=Object.entries(backup.storage).sort(([a],[b])=>Number(b===HazzardMCQ.PAPER_KEY)-Number(a===HazzardMCQ.PAPER_KEY));
+      // Older schedules depend on the merged attempts, not just the
+      // attempts already present on this device. File order is arbitrary.
+      const priority=key=>key===HazzardMCQ.PAPER_KEY?-1:key===HazzardReview.KEY?1:0;
+      const entries=Object.entries(backup.storage).sort(([a],[b])=>priority(a)-priority(b));
       for(const [key,raw] of entries){
         if(!incomingValues.has(key)){
-          const existing=localStorage.getItem(key);
+          const existing=HazzardStorage.storedValue(key);
           // An import can fill a missing device setting, but never replace a newer local value.
           if(existing===null){saved[key]=null;mergedStorage[key]=raw;}
           else if(key===LAST_BACKUP_KEY&&Number(raw)>Number(existing))mergedStorage[key]=raw;
@@ -466,7 +471,8 @@ async function restoreFile(event){
         if(key==='stage-a-display-v4'&&!restoreAppearance&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
         const previous=previousNotebookValue(key);let current=null;
         if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error(HazzardHealth.trouble.currentNotebook)}}
-        const merged=mergeNotebookValue(key,current,incoming,paper);
+        const log=key===HazzardReview.KEY&&mergedStorage[HazzardMCQ.LOG_KEY];
+        const merged=mergeNotebookValue(key,current,incoming,paper,log?JSON.parse(log).items:undefined);
         if(key===HazzardMCQ.PAPER_KEY)paper=merged.paper;
         const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
         mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;
@@ -506,12 +512,8 @@ async function restoreFile(event){
         result=plan();
       }
       const {changes}=result;
-      const written=[];
-      try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
-      catch{
-        let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
-        throw new Error(rolledBack?HazzardHealth.trouble.restoreLimit:HazzardHealth.trouble.restorePartial);
-      }
+      try{await HazzardStorage.replaceStores(changes);}
+      catch(error){throw Error(HazzardHealth.plain(error,HazzardHealth.trouble.restoreLimit));}
       HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
       return result;
     });

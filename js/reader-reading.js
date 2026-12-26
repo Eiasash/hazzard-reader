@@ -357,7 +357,7 @@ function* restoreHighlightSteps(){
     }
     paintFlashcardMarks(host.copy);
     syncPointBadges(host.copy);
-    host.syncedHighlightRaw=localStorage.getItem(host.highlightStorageKey);
+    host.syncedHighlightRaw=HazzardStorage.storedValue(host.highlightStorageKey);
   }catch{host.highlightLoadFailed=true}
   updateStorageNotice();
 }
@@ -664,7 +664,7 @@ function writeBookChanges(changes){
   // Offer the flashcard prompt after the mark and its removal record have been saved.
   const keys=changes.map(change=>change.key);
   if(keys.some(key=>HazzardStorage.blockedKeys().includes(key)))throw Error(HazzardHealth.trouble.recoverHighlight);
-  const raw=new Map([...keys,HazzardStorage.removals.key].map(key=>[key,localStorage.getItem(key)]));
+  const raw=new Map([...keys,HazzardStorage.removals.key].map(key=>[key,HazzardStorage.storedValue(key)]));
   const removedCards=[];
   try{
     for(const {key,before,after} of changes){
@@ -675,8 +675,8 @@ function writeBookChanges(changes){
     }
   }catch(error){
     for(const [key,value] of raw){
-      if(localStorage.getItem(key)===value)continue;
-      if(value===null)localStorage.removeItem(key);else localStorage.setItem(key,value);
+      if(HazzardStorage.storedValue(key)===value)continue;
+      if(value===null)HazzardStorage.putRaw(key,null);else HazzardStorage.putRaw(key,value);
     }
     throw error;
   }
@@ -1041,7 +1041,7 @@ function resyncHighlights(){
 function syncVisibleReaderState(forceResync=false){
   if(document.hidden)return;
   if(!host.readingPage||host.copy.dataset.notLoaded)return;
-  const changed=localStorage.getItem(host.highlightStorageKey)!==host.syncedHighlightRaw;
+  const changed=HazzardStorage.storedValue(host.highlightStorageKey)!==host.syncedHighlightRaw;
   if(forceResync||changed)resyncHighlights();
 }
 addEventListener('pageshow',e=>{syncVisibleReaderState(e.persisted);});
@@ -1585,7 +1585,7 @@ function cacheActiveArticle(){
   const prev=articleCache.get(host.mountedId);
   if(prev&&prev.copy!==host.copy){prev.copy._cachedInReader=false;prev.copy._disposeEvidence?.();}
   articleCache.delete(host.mountedId);
-  articleCache.set(host.mountedId,{copy:host.copy,unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,readingPeak:host.readingPeak,saved:localStorage.getItem(host.highlightStorageKey)});
+  articleCache.set(host.mountedId,{copy:host.copy,unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,readingPeak:host.readingPeak,saved:HazzardStorage.storedValue(host.highlightStorageKey)});
   while(articleCache.size>maxCachedArticles)evictCachedArticle(articleCache.keys().next().value);
 }
 function openingBookTail(article,id){
@@ -1631,7 +1631,7 @@ function differentLesson(id,article,params){
   return (id==='laws'||id==='articles')&&(params.get('lawCard')||'')!==(article.dataset.lawSource||'');
 }
 async function loadArticle(id,force,isCurrent,superseded){
-  const nextKey='stage-a-highlights-v1:'+id,raw=localStorage.getItem(nextKey);
+  const nextKey='stage-a-highlights-v1:'+id,raw=HazzardStorage.storedValue(nextKey);
   if(force)evictCachedArticle(id);
   const cached=force?null:articleCache.get(id);
   const reusable=cached&&cached.saved===raw&&!differentLesson(id,cached.copy,host.launchParams);

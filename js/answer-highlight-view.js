@@ -309,11 +309,11 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     });
   }
   let lastAnswerRaw=null;
-  const syncAnswerPaint=()=>{lastAnswerRaw=localStorage.getItem(KEY);repaint();};
+  const syncAnswerPaint=()=>{lastAnswerRaw=HazzardStorage.storedValue(KEY);repaint();};
   addEventListener('hazzard-answer-highlights-change',()=>{syncAnswerPaint();dispatchEvent(new Event('hazzard-answer-highlights-ready'));});
   addEventListener('storage',e=>{if(e.key===KEY){syncAnswerPaint();dispatchEvent(new Event('hazzard-answer-highlights-change'));}});
   addEventListener('pageshow',e=>{if(e.persisted)syncAnswerPaint();});
-  const resumeAnswerPaint=()=>{if(!document.hidden&&current&&localStorage.getItem(KEY)!==lastAnswerRaw)syncAnswerPaint();};
+  const resumeAnswerPaint=()=>{if(!document.hidden&&current&&HazzardStorage.storedValue(KEY)!==lastAnswerRaw)syncAnswerPaint();};
   document.addEventListener('visibilitychange',resumeAnswerPaint);
   addEventListener('resume',resumeAnswerPaint);
   function edit(id,fields,original){
