@@ -413,30 +413,24 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| **≥ 5% (6–12 mo)** | Weight loss of 5% or more over 6 to 12 months should prompt investigation [pp. 406, 424]. Screening cut-offs for a potentially serious nutritional problem: **≥ 5% (3 mo); ≥ 10% (6 mo–3 yr)** [p. 422]. | 2024 |
-| First few days | Refeeding onset; monitor phosphate, potassium, magnesium, glucose, thiamine | 2023, 2020 |
-| BMI ≥ 30 kg/m² | Body mass index (BMI) obesity threshold; overweight is 25–<30 kg/m² | 2021 |
-| BMI < 19 kg/m² | Underweight cutoff linked to higher mortality in old age | 2021 |
-| Albumin ~20 d; prealbumin 2–3 d | Half-lives; both drop with inflammation alone | — |
-| > 20% weight loss; albumin < 21 g/L | Severe malnutrition (transferrin < 1 g/L, lymphocytes < 800/µL) | — |
-| 5–7 days severely limited intake | One approach to start hospital nutritional support (or > 10% preillness weight loss) | — |
-| 25–30 kcal/kg/day | Daily maintenance energy target | — |
-| 0.8–1.5 g/kg/day protein | Baseline 0.8; older adults ≥ 1.0; acute illness ≥ 1.5 | — |
-| 1.5–2.0 kcal/mL | Oral nutritional supplements given between meals | — |
-| ≥ 75 yr | Hospitalized malnourished age group where supplements may reduce mortality | — |
-| 600–800 IU/day vitamin D | 600 international units (IU) (≤ 70 yr); 800 IU (> 70 yr) | — |
-| 1000–1200 mg calcium | Daily target. Upper limit 2000 mg/day (> 50 yr). Osteoporosis: 1,200–1,500 mg/day<span class="study-source-link"> [Ch. 51]</span> | — |
-| Vitamin B12 < 200 pg/mL | Exclude B12 deficiency before giving folate alone | — |
-| Nasal tube < 30 d; gastrostomy > 4 wk | Enteral access duration threshold | — |
-| 10–30 mL/h | Starting enteral infusion rate | — |
-| Gastric residual > 500 mL | Hold enteral feeds for high gastric residual volume | — |
-| 30°–45° | Head-of-bed elevation during enteral feeding | — |
-| Dextrose < 10%; fat ≤ 2.5 g/kg/day | Peripheral parenteral dextrose cap; daily lipid limit | — |
-| Glucose ≤ 200 mg/dL (≈ 11.1 mmol/L, calculated) | Target glycemic ceiling on parenteral nutrition | — |
-| > 60% oral/enteral intake | Stop parenteral nutrition once oral/enteral exceeds 60% | — |
-| Anticonvulsants (levetiracetam) | Anticonvulsants can suppress appetite and alter olfactory function [<a href="?chapter=30#p410">p. 410</a>]. Anorexia and decreased appetite are reported with levetiracetam. Any medication being taken should be considered suspect when anorexia or weight loss occurs [<a href="?chapter=30#p422">p. 422</a>]. Avoid prescription appetite stimulants or high-calorie supplements for anorexia or cachexia in older adults. Do not prescribe a medication without conducting a drug regimen review <span class="study-source-link">(AGS Choosing Wisely, revised 2015)</span>. | <span class="exam-chip">2022, 2020</span> |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Weight loss that needs a workup | 5% or more over 6 to 12 months: investigate.<br>5% or more within 3 months, or 10% or more over 6 months to 3 years, is a serious warning. | <span class="study-source-link"><a href="?chapter=30#p406">p. 406</a>, <a href="?chapter=30#p422">p. 422</a></span> · <span class="exam-chip">2024</span> |
+| Refeeding in the first days | Glucose rises, and potassium and phosphate fall.<br>They move into cells, so requirements are high.<br>For three days check phosphate, magnesium, potassium and thiamine. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a>, ESPEN 2022</span> · <span class="exam-chip">2023, 2020</span> |
+| Drugs that cut appetite | Suspect any drug being taken, and review the whole list. Levetiracetam can cause anorexia.<br>Also antidepressants, cardiac drugs, antimicrobials and antiparkinsonian drugs. | <span class="study-source-link"><a href="?chapter=30#p410">p. 410</a>, <a href="?chapter=30#p422">p. 422</a></span> · <span class="exam-chip">2022</span> |
+| Anorexia or cachexia: first steps | Stop drugs that interfere with eating, help with feeding and clarify the goals.<br>Avoid appetite stimulants and high-calorie supplements (American Geriatrics Society). | <span class="study-source-link"><a href="?chapter=30#p422">p. 422</a>, AGS Choosing Wisely</span> · <span class="exam-chip">2020</span> |
+| Obesity by body mass index | A body mass index (BMI) of 30 or more is obesity. From 25 to under 30 is overweight.<br>Excess weight can cause or worsen urinary incontinence. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
+| Low body mass index in old age | Below 19: higher mortality.<br>Now, from age 70, below 22 counts as low and below 20 as severely low. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
+| Albumin and prealbumin | Albumin: a half-life of about 20 days.<br>Prealbumin: 2 to 3 days.<br>Both fall with inflammation alone. | <span class="study-source-link"><a href="?chapter=30#p423">p. 423</a></span> · <span class="exam-chip">2024</span> |
+| Severe protein-energy malnutrition | More than 20% weight loss, or albumin below 21 g/L.<br>Transferrin below 1 g/L, lymphocytes below 800 per microliter. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a>, <a href="?chapter=30#p427">p. 427</a></span> |
+| Energy and protein per day | Energy: 25 to 30 kcal/kg for maintenance.<br>Protein: 0.8 g/kg as a minimum for adults, at least 1.0 in older age, 1.5 in acute illness. | <span class="study-source-link"><a href="?chapter=30#p415">p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
+| Oral nutritional supplements | 1.5 to 2.0 kcal/mL, between meals.<br>They may reduce complications and deaths in malnourished inpatients aged 75 or older. | <span class="study-source-link"><a href="?chapter=30#p428">p. 428</a></span> |
+| When to start hospital feeding | One approach: after 5 to 7 days of severely limited intake, or over 10% weight loss. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a></span> |
+| Vitamin D and calcium per day | Vitamin D: 600 IU up to age 70, 800 IU above.<br>Calcium: 1000 to 1200 mg. Osteoporosis 1200 to 1500 mg. Upper limit 2000 mg/day over age 50. | <span class="study-source-link"><a href="?chapter=30#p420">p. 420</a>, <a href="?chapter=30#p421">p. 421</a></span> |
+| Folate and vitamin B12 | B12 below 200 pg/mL is deficient.<br>Exclude it before giving folate alone. | <span class="study-source-link"><a href="?chapter=30#p419">p. 419</a></span> |
+| Tube feeding: start and route | Start at 10 to 30 mL an hour.<br>Beyond 4 weeks: consider a gastrostomy or jejunostomy. | <span class="study-source-link"><a href="?chapter=30#p429">p. 429</a>, <a href="?chapter=30#p430">p. 430</a></span> |
+| Tube feeding and aspiration | Raise the head of the bed 30° to 45°.<br>Gastric residual above 250 mL: investigate. Above 500 mL: hold. | <span class="study-source-link"><a href="?chapter=30#p430">p. 430</a>, <a href="?chapter=30#p431">p. 431</a></span> |
+| Parenteral nutrition limits | Peripheral vein: less than 10% dextrose.<br>Lipid at most 2.5 g/kg a day. Glucose at most 200 mg/dL.<br>Stop once oral or enteral intake passes 60% of needs. | <span class="study-source-link"><a href="?chapter=30#p433">p. 433</a>, <a href="?chapter=30#p434">p. 434</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=30#p405">Hazzard pp. 405–435</a> (<a href="?chapter=30#p410">Table 30-2, p. 410</a>; <a href="?chapter=30#p422">p. 422</a>); AGS Choosing Wisely (revised 2015, items 8–9); FDA Keppra (levetiracetam) label (2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7b26cdc007e22b5187d35b3b,mcq-9133456e88257f8d41edd4d4,mcq-5e8b2616064c7017b1a9e357,mcq-5a499e769081989f66f37ce2,mcq-5f5bd52885b3e44f366df72b,mcq-a7176a5f42d0f58dc5e4419b">Asked 6x · 2024, 2023, 2022, 2021, 2020</a></p>

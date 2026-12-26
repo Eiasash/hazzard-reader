@@ -314,7 +314,7 @@ Physical examination is abnormal in up to two-thirds of patients. In one study, 
 
 ### Diagnosis, biopsy, and classification criteria
 
-ESR is markedly elevated (often 80 to 100 mm/h or higher), alongside normo- to hypochromic anemia and reactive thrombocytosis. CRP, haptoglobin, and alpha-2 globulin rise, with mild transaminitis or elevated alkaline phosphatase. Hazzard designates **temporal artery biopsy (TAB)** as the gold standard, ideally within 1 week of starting glucocorticoids. Obtain at least a 1 cm specimen (preferably >2 cm), sectioned at 3 to 5 mm intervals.
+ESR is markedly elevated (often 80 to 100 mm/h or higher), alongside normo- to hypochromic anemia and reactive thrombocytosis. CRP, haptoglobin, and alpha-2 globulin rise, with mild transaminitis or elevated alkaline phosphatase. Hazzard designates **temporal artery biopsy (TAB)** as the gold standard, ideally within 1 week of starting glucocorticoids. Obtain at least a 1 cm specimen (preferably >2 cm), sectioned at 3 to 5 mm intervals. Israel: rapid-access GCA clinics (for example Tel Aviv Sourasky, Ichilov) do same-visit temporal and axillary ultrasound — the 2023 EULAR first-line test.
 
 Pathology shows intima-media panarteritis with predominantly mononuclear infiltrates or granulomatous inflammation. Multinucleated giant cells appear in only 50% of positive specimens. Skip lesions cause an initial negative biopsy in up to one-third of cases, especially with subclavian disease. Reevaluate the specimen first, and consider contralateral biopsy if suspicion stays high.
 
@@ -374,33 +374,25 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 10%–15% | Permanent vision loss in giant cell arteritis (GCA), from anterior ischemic optic neuropathy; rarely recovers after a few hours | 2026, 2025 |
-| 1 mg/kg (40 to 60 mg a day) | Oral prednisone for giant cell arteritis (GCA) without visual loss. Start it at once, even before the biopsy. | <span class="exam-chip">2026, 2025</span> |
-| At least 1 cm, better over 2 cm | Length of the temporal artery biopsy. Take it ideally within 1 week of starting steroids. Up to one-third of first biopsies are negative. | <span class="exam-chip">2026, 2025</span> |
-| 15 mg/kg (1000 mg a day) | Intravenous methylprednisolone for GCA with active visual symptoms. | <span class="exam-chip">2026</span> |
-| 44 | Likelihood ratio for GCA when jaw claudication comes with decreased vision. Jaw claudication alone has a ratio of 6.9. | <span class="exam-chip">2026</span> |
-| About 2 years | Average length of steroid treatment in GCA. Add tocilizumab early after a relapse, or when the risk of steroid side effects is high. | <span class="exam-chip">2025</span> |
-| 20% to 50% | Share of GCA patients who get side effects from corticosteroids. Up to two-thirds flare while the dose comes down or after treatment ends. | <span class="exam-chip">2025</span> |
-| Age 50 or older | Polymyalgia rheumatica (PMR) starts from this age, and 90% of cases after 60. GCA too starts at 50 or later. | <span class="exam-chip">2023, 2022, 2021, 2020</span> |
-| 4 of 6, or 5 of 8 with ultrasound | At this score or higher, the criteria classify PMR. Morning stiffness of more than 45 minutes gives 2 points. So does a negative rheumatoid factor and anti-citrullinated peptide antibody. | <span class="exam-chip">2023, 2021</span> |
-| 75% to 90%, and 50% to 70% | In PMR, shoulder pain is more common than hip pain. A third of patients may have a mild nonerosive arthritis. | <span class="exam-chip">2023, 2020</span> |
-| About 15% | Share of adults with dermatomyositis who have or will get cancer, especially after age 40. Anti-transcriptional intermediary factor 1-gamma (anti-TIF1-γ) is found in 40% to 75% of cancer-associated cases. | <span class="exam-chip">2023</span> |
-| 3 of 5 | The older American College of Rheumatology criteria<span class="study-source-link"> (1990)</span> classify GCA from this number. An erythrocyte sedimentation rate (ESR) of 50 mm/h or more is one of them. So is onset at age 50 or older. Only 50% of positive biopsies show giant cells. | <span class="exam-chip">2022</span> |
-| At least 80% to 90% | Share of PMR patients with a raised acute-phase reactant, the ESR or C-reactive protein. The ESR is above 40 mm/h. Two-thirds may have a normocytic anemia. | <span class="exam-chip">2021</span> |
-| 2 to 1 | Women to men in PMR. | <span class="exam-chip">2020</span> |
-| 5% to 10%, 1% and 0.1% | How often statins cause myalgia with a normal creatine kinase (CK), myositis with a high CK, and rhabdomyolysis, in that order. | <span class="exam-chip">2020</span> |
-| 6 months, up to 4 years | Median time on a statin before the symptoms start. They clear 2 to 3 months after it is stopped. | <span class="exam-chip">2020</span> |
-| More than 10 times normal | At this CK level the statin is stopped. | — |
-| Over 6% | Creatinuria in a 24-hour urine is above this in steroid myopathy, while CK is normal. | — |
-| Up to 12 times normal | CK in most patients with sporadic inclusion body myositis; about 20% have a normal CK. It is the most common inflammatory myopathy after age 50. Men get it two to three times as often as women. | — |
-| 32% | Share of patients with immune checkpoint inhibitor myositis who also have myocarditis. | — |
-| 6%–10% (90% statin >50 yr) | Anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase (anti-HMGCR) necrotizing myopathy among inflammatory myopathies; screen it and seronegative cases for cancer | — |
-| 5%–10% | Anti-signal recognition particle (anti-SRP) necrotizing myopathy (high CK, dysphagia); screen all for myocarditis | — |
-| 12.5 to 25 mg a day | First dose of prednisone in PMR. Improvement shows after 2 weeks and is nearly complete at 4. The course takes at least 12 to 18 months. For isolated PMR, Harrison gives 10 to 20 mg a day<span class="study-source-link"> [Harrison Ch. 375]</span>. | — |
-| 15% to 20% | Share of PMR patients who have GCA. The other way round, PMR is found in 40% to 60% of GCA patients and is the first symptom in 25%. | — |
-| 20 mg a day or more | At this prednisone dose, consider prophylaxis against *Pneumocystis jirovecii*. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Steroid dose in giant cell arteritis | Without visual loss: prednisone 1 mg/kg (40 to 60 mg) a day. Start at once, before the biopsy.<br>Active visual symptoms: methylprednisolone 15 mg/kg (1000 mg) a day, intravenously. | <span class="study-source-link"><a href="?chapter=100#p1605">p. 1605</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Temporal artery biopsy | At least 1 cm, better over 2 cm, ideally within 1 week of starting steroids.<br>Up to one-third of first biopsies are negative. | <span class="study-source-link">p. 1604, p. 1605</span> · <span class="exam-chip">2026, 2025</span> |
+| Vision loss in giant cell arteritis | It occurs in 10% to 15%.<br>After more than a few hours it very rarely returns. | <span class="study-source-link"><a href="?chapter=100#p1604">p. 1604</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Tocilizumab and length of treatment | Add it early after a relapse, or when the risk of steroid side effects is high.<br>Steroids last about 2 years on average. Toxicity occurs in 20% to 50%. | <span class="study-source-link">p. 1605, p. 1606</span> · <span class="exam-chip">2025</span> |
+| First prednisone dose in polymyalgia | 12.5 to 25 mg a day. Harrison gives 10 to 20 mg for isolated disease.<br>Nearly complete response at 4 weeks. The course takes at least 12 to 18 months. | <span class="study-source-link">p. 1601, p. 1602, Harrison 22e, p. 2903</span> |
+| Aspirin in giant cell arteritis | Exam: low-dose aspirin lowers cranial ischemic events.<br>Now: not routine. Give it for another reason, such as coronary or vertebral artery disease. | <span class="study-source-link"><a href="?chapter=100#p1606">p. 1606</a>, EULAR, 2025</span> |
+| Shoulders or hips in polymyalgia | Shoulder pain (75% to 90%) is more common than hip pain (50% to 70%). | <span class="study-source-link"><a href="?chapter=100#p1601">p. 1601</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Who gets polymyalgia rheumatica | From age 50, 90% after 60. Women to men 2:1.<br>15% to 20% also have giant cell arteritis. | <span class="study-source-link"><a href="?chapter=100#p1600">p. 1600</a></span> · <span class="exam-chip">2023, 2022, 2021, 2020</span> |
+| Polymyalgia classification score | 4 of 6, or 5 of 8 with ultrasound.<br>Morning stiffness over 45 minutes gives 2 points. So do negative rheumatoid factor and anti-citrullinated peptide antibody. | <span class="study-source-link"><a href="?chapter=100#p1602">p. 1602</a></span> · <span class="exam-chip">2023, 2021</span> |
+| Blood tests in polymyalgia | The ESR or C-reactive protein is raised in at least 80% to 90%.<br>The ESR is above 40 mm/h. | <span class="study-source-link"><a href="?chapter=100#p1601">p. 1601</a></span> · <span class="exam-chip">2021</span> |
+| Jaw claudication and giant cell arteritis | Likelihood ratio 6.9 alone, and 44 with decreased vision. | <span class="study-source-link"><a href="?chapter=100#p1604">p. 1604</a></span> · <span class="exam-chip">2026</span> |
+| Older criteria for giant cell arteritis | 3 of 5: age 50 or older, new headache, tender or weak temporal artery, ESR 50 mm/h or more, biopsy. | <span class="study-source-link"><a href="?chapter=100#p1605">p. 1605</a></span> · <span class="exam-chip">2022</span> |
+| Cancer with dermatomyositis | About 15% have or will get cancer, especially after age 40. | <span class="study-source-link"><a href="?chapter=100#p1593">p. 1593</a></span> · <span class="exam-chip">2023</span> |
+| When to stop a statin for muscle | Creatine kinase (CK) more than 10 times normal.<br>Symptoms start after a median of 6 months.<br>They clear a median of 2 to 3 months after stopping. | <span class="study-source-link"><a href="?chapter=100#p1598">p. 1598</a></span> · <span class="exam-chip">2020</span> |
+| How often statins harm muscle | Myalgia with normal CK: 5% to 10%. Myositis: about 1%.<br>Rhabdomyolysis: about 0.1%. | <span class="study-source-link"><a href="?chapter=100#p1598">p. 1598</a></span> · <span class="exam-chip">2020</span> |
+| Inclusion body myositis | The commonest inflammatory myopathy after age 50. CK is at most 12 times normal in most.<br>Men get it two to three times as often. | <span class="study-source-link"><a href="?chapter=100#p1595">p. 1595</a></span> |
+| Cancer and heart in necrotizing myopathy | Anti-HMGCR or seronegative: screen for cancer.<br>Anti-SRP: screen for myocarditis. | <span class="study-source-link"><a href="?chapter=100#p1594">p. 1594</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard pp. 1589–1606</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a914458cacf7c8f2fe7390b,mcq-0aa5f686e3b59340f14db1f7,mcq-1fcd40e8291a57c865060963,mcq-b278a02fd7eb7f2e75f74912,mcq-186034b9ada01a15d0310a5d,mcq-d9237aba5608ead24fbab02e,mcq-775eea0fe2be25460871ab1d,mcq-12c69c59f425d3c5e2eb601a">Asked 8x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
