@@ -458650,20 +458650,6 @@
       "firstSix": "Current ESC pacing guidelines state based",
       "sha256": "bb0cb59b1de0b91cafbcd9d99b42e8bef77af52b2e8123285aa6b17da8c1c37c"
     },
-    "study/77s/sentence/93a0f26a0e1f6deafce7@93a0f26a0e1f6deafce73ffc2022de7b21f84bcad6a0a02533a67ba41fb0c45b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1195",
-      "firstSix": "The benefit of PPM is to",
-      "sha256": "41704d45e50aec86e74f2e27693f5fbd9842385be59ed787163a69d0b9098f35",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1194",
-          "firstSix": "Compared with single-chamber ventricular pacing dual-chamber",
-          "sha256": "e9ad2800afeb8cb14f4148023f2c36a8ca42edba9fc4bc726fc402557fe79447"
-        }
-      ]
-    },
     "study/77s/sentence/9414e8e58e7007bb9a15@9414e8e58e7007bb9a153edb89d39071e418ca83391435ef8e73e85fe330a193": {
       "source": "Hazzard 8e",
       "locator": "p. 1202",
