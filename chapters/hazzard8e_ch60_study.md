@@ -2,131 +2,234 @@
 
 # Behavioral Symptoms of Dementia and Psychoactive Drug Therapy
 
-Neuropsychiatric symptoms (NPS), also called behavioral and psychological symptoms of dementia (BPSD), affect nearly all patients with dementia. They appear when a brain with damaged circuits meets a trigger such as pain, illness, unmet needs or too much stimulation. **Exclude delirium first.** Then start **non-drug care with DICE (Describe, Investigate, Create, Evaluate)**. Keep antipsychotics for symptoms that are severe and dangerous, after non-drug care has been tried. If they bring no clear response in 4 weeks, taper and stop them.
+Neuropsychiatric symptoms (NPS), also called behavioral and psychological symptoms of dementia (BPSD), affect nearly all patients with dementia. They appear when a brain with damaged circuits meets a trigger such as pain, illness, unmet needs or too much stimulation. 
 
-## Burden, domains and brain mechanisms
+**Exclude delirium first.** Then find the trigger with **DICE (Describe, Investigate, Create, Evaluate)** and start non-drug care. A drug comes after that, when the symptoms are dangerous or severe enough to spoil his life. If an antipsychotic brings no clear response in 4 weeks, taper and stop it.
 
-Almost **98%** of patients with Alzheimer disease have NPS. New symptoms late in life that last **over 6 months** in someone without dementia, with no other psychiatric disorder to explain them, are called **mild behavioral impairment (MBI)**. NPS fall into **4 groups**: **affective and motivational** (such as depression or apathy), **psychotic** (delusions, hallucinations), **disturbed basic drives** (sleep, eating), and **disinhibited or socially inappropriate behavior**.
+## Is it the dementia, delirium or depression
 
-Damaged frontal-subcortical and limbic circuits, and disturbed cholinergic and monoaminergic signals, leave the patient less able to bear stress. Pain, constipation, illness, unmet needs, too much or too little stimulation, or a caregiver who expects too much can then set NPS off. Patients with NPS have higher mortality and move faster from mild to severe dementia. NPS also worsen quality of life and the burden on the caregiver. Difficult behavior and psychosis are among the strongest reasons for moving to a nursing home.
+**What a change in behavior points to**
 
-Table 60-1 (p. 921): the 12 neuropsychiatric symptom domains with examples of each.
+| Think of | The patient has | What follows |
+|---|---|---|
+| **The dementia itself** | Years of decline, with wandering, undressing in public or shouting at night | Look for the trigger. |
+| **Psychosis of Alzheimer disease** | False beliefs or hallucinations for a month or more, which began after the dementia. "They stole it", because he forgot where he put it. | Do not argue. |
+| **Delirium** | A change over hours to days that fluctuates. He cannot keep attention, his thinking is disorganized, or he is less awake. New sleepiness and withdrawal count too. | Exclude it before you call the change behavioral. |
+| **Depression** | Loss of pleasure, guilt, thoughts of suicide. In dementia it often shows as agitation, irritability or anxiety. | It can look like failing memory or apathy. |
+| **Lewy bodies** | Well-formed visual hallucinations of people, animals or objects, with fluctuations and falls | Try a cholinesterase inhibitor first. |
 
-![Table 60-1: Neuropsychiatric symptoms (p. 921)](hazzard8e_ch60_table60-1_p921.webp)
+New psychiatric symptoms in dementia most likely come from the dementia, not from a second illness. Loss of pleasure counts as depression even when he denies sadness.
 
-<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard pp. 919–921</a>, <a href="?chapter=60#book-table-60-1">Table 60-1</a>.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-482e5db0580ad7a0c6dcd21c">Asked 1x · 2024</a></p>
+### The examination
 
-## Assessment, delirium and psychiatric differentials
+Take the history from someone who knows the patient well: the exact trigger, the time of day, the setting and the danger. Ask about past trauma too, because a flashback can make him agitated.
 
-Take the history from someone who knows the patient well: the exact trigger, the time of day, the setting and the danger. Rate severity with the Neuropsychiatric Inventory-Questionnaire (**NPI-Q**), which covers 12 symptoms. The Cohen-Mansfield Agitation Inventory is another choice (APA guideline). Examine for **pain, fecal impaction, urinary retention, infection and sensory loss**, and go through all the drugs. Some **anticholinergic drugs are easy to miss**: metoclopramide, digoxin, furosemide, ranitidine, dipyridamole and theophylline raise the risk of delirium, just as antihistamines, tricyclic antidepressants (TCAs), oxybutynin and paroxetine do. Do **not** treat asymptomatic bacteriuria without urinary or systemic signs (Ham's, not Hazzard).
+Examine for **pain, constipation, urinary retention, infection and sensory loss**, and go through all the drugs. Liquid smears can be overflow around an impaction, so examine the rectum.
 
-- **Delirium first:** With any acute change in cognition, exclude delirium before you call it BPSD. Delirium comes on over hours to days and fluctuates, and the patient cannot keep attention. If its agitation is dangerous and non-drug measures have failed, a short course of a low-dose antipsychotic can be considered.
-- **Agitation in delirium:** <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">Haloperidol for dangerous agitation</a> starts at 0.25 mg in a frail patient. This chapter gives 0.25 to 0.5 mg orally or IV every 6 hours as needed. Quetiapine 12.5 to 25 mg by mouth. Olanzapine 2.5 mg by mouth, or 1.25 to 2.5 mg into the muscle. Risperidone 0.25 to 0.5 mg by mouth only, since no intravenous form exists.
-- **Depression and anxiety:** Up to **50%** of patients with dementia become depressed at some point. It often shows as agitation, irritability or anxiety. The Cornell Scale for Depression in Dementia or the Geriatric Depression Scale may help. New anxiety is usually part of the dementia, too.
-- **Psychosis:** Delusions and hallucinations occur in **20% to 30%** of patients with Alzheimer disease (AD), and in **over 50%** of those with **dementia with Lewy bodies (DLB) or Parkinson disease dementia (PDD)**. A typical delusion in AD is that something was stolen. Well-formed visual hallucinations with fluctuations and falls suggest DLB. Try a cholinesterase inhibitor such as **donepezil**, and avoid dopamine blockers. The drugs for Parkinson disease (anticholinergics, amantadine, dopaminergic agents and COMT inhibitors) can make hallucinations worse.
+Some **anticholinergic drugs are easy to miss**: metoclopramide, digoxin, furosemide, ranitidine, dipyridamole and theophylline raise the risk of delirium, just as antihistamines, tricyclic antidepressants (TCAs), oxybutynin and paroxetine do.
 
-Table 60-3 (p. 922): drugs with anticholinergic activity that raise the risk of delirium.
+An acute change usually needs a blood count, metabolic panel, liver tests and urine. Add a chest X-ray for respiratory signs, CT or MRI for a new focal finding, EEG for suspected seizures, and lumbar puncture for suspected meningitis or encephalitis.
 
-![Table 60-3: Medications with anticholinergic activity, which have increased risk of causing delirium (p. 922)](hazzard8e_ch60_table60-3_p922.webp)
+Do **not** treat asymptomatic bacteriuria without urinary or systemic signs (Ham's, not Hazzard).
 
-<p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard p. 920</a>, <a href="?chapter=60#p922">pp. 922–924</a>, <a href="?chapter=60#p928">p. 928</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; <a href="?chapter=58#p888">Ch. 58, pp. 888–889</a>; APA antipsychotics-in-dementia guideline, 2016 (Cohen-Mansfield Agitation Inventory); Ham's 8e ch. 49 (asymptomatic bacteriuria)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b6e0367710cf1836980a73db,mcq-9fd00abfaa6396324e34c1d1,mcq-57825e4b2e4819d0b41d9393">Asked 3x · 2025, 2024</a></p>
+The caregiver fills in the Neuropsychiatric Inventory-Questionnaire (**NPI-Q**): how severe each of 12 symptoms is, and how much it distresses the caregiver. For agitation without psychosis, the Cohen-Mansfield Agitation Inventory is another choice (APA guideline).
 
-## Non-drug care, DICE and caregiver support
+If delirium brings dangerous agitation and non-drug measures have failed, a short course of a low-dose antipsychotic can be considered. <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">Haloperidol for dangerous agitation</a> starts at 0.25 mg in a frail patient.
 
-Non-drug care comes **first** for almost all BPSD, and **DICE** gives it an order. **Describe** the exact behavior and its context. **Investigate** what sets it off: pain, constipation, hidden anticholinergics, boredom or too much stimulation. **Create** a plan with the caregiver, with routines, music, daylight and activity, validation, simpler tasks and respite. **Evaluate** how it worked.
+<p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard pp. 920–924</a>, <a href="?chapter=60#p926">p. 926</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-1">Table 60-1</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=58#p888">Ch. 58, pp. 888–889</a>; <a href="?chapter=87#p1363">ch. 87, pp. 1363–1364</a>; psychosis criteria, 2020, and depression criteria of Alzheimer disease; APA antipsychotics-in-dementia guideline, 2016 (Cohen-Mansfield Agitation Inventory); Ham's 8e ch. 17 (urinary retention) and ch. 49 (asymptomatic bacteriuria)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9fd00abfaa6396324e34c1d1">Asked 1x · 2024</a></p>
+
+## Find the trigger first: DICE
+
+Non-drug care comes **first** for almost all BPSD, and **DICE** gives it an order.
+
+- **Describe** what happens: when, where, with whom, and how much it distresses him and the caregiver.
+- **Investigate** the causes: delirium, **pain, constipation**, dehydration, infection, the **drugs**, poor sight or hearing, boredom or too much noise, fear, unmet needs, and a caregiver who expects too much.
+- **Create** a plan with him, the caregiver and the team: treat the cause, simplify the task, give him something meaningful to do, make the home safe.
+- **Evaluate** whether the plan was carried out and whether it worked. If the caregiver did not use it, ask what stood in the way.
 
 <div hidden data-study-aid="DICE steps" data-reader-metadata="study-aid"></div>
 
-**Three early psychotropic exceptions** (start drugs alongside non-drug care): (1) **clear-cut major depression**, (2) **psychosis causing harm or with significant potential for harm**, and (3) **aggression causing harm or risk of harm** to self or others. Outside these exceptions and emergencies where safety is compromised, psychotropics come only after non-drug efforts have been tried. In practice, only 12% of newly admitted nursing home residents got non-drug care within 3 months, while 71% got a psychotropic.
+Refusing care, such as bathing, counts as agitation. If it comes only at the shower, settles with talk and harms nobody, it calls for this plan, not for a drug.
+
+**What helps with each behavior**
+
+| The behavior | What helps |
+|---|---|
+| **Overwhelmed by a task** | Remove noise and distractions. Give one or two steps at a time, and at most two choices. |
+| **Delusions or hallucinations** | Go along with his view and do not argue. Distract him. Ignore what does not distress him. |
+| **Does not recognize people or things** | Tell him who is in front of him. Use calendars, labels, and pictures or arrows to the bathroom. |
+| **Wandering** | Supervise him day and night, lock the exits, and give him an ID bracelet. Tell neighbors and police. |
+| **Awake at night** | Limit naps, caffeine and alcohol. Keep a quiet bedtime routine and a comfortable room. |
+| **Anxious, irritable or asking again** | Use a calm voice and a light touch. Give him time to answer. |
+| **Bored, restless or apathetic** | Give the day a structure with exercise, and a simple job such as folding towels. The doing counts, not the result. |
+| **Disinhibition** | Change the subject calmly and firmly. |
+
+**Psychotherapy** can help in early dementia, when he is demoralized, depressed or anxious.
+
+If it is unclear what he can still do, an occupational therapist can assess him at home. If he drives, consider a driving evaluation.
+
+**The caregiver** first needs to learn the skills of care. Respite gives temporary relief, a support group gives contact with others like him, and counseling helps when his own mood stays low.
+
+<p class="section-sources">Sources: <a href="?chapter=60#p924">Hazzard pp. 924–926</a>; <a href="?chapter=60#book-table-60-4">Table 60-4</a>; <a href="?chapter=60#book-table-60-5">Table 60-5</a>; <a href="?chapter=60#book-table-60-6">Table 60-6</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9fd9a6436651576bca84dab2,mcq-18490c5933b53a866c445587,mcq-c0cc138e1a6ccfd5eaa9fa9d">Asked 3x · 2025, 2024, 2022</a></p>
+
+## When to give an antipsychotic, and when to stop
+
+Non-drug care comes before any psychotropic drug, with **three exceptions**:
+
+- clear-cut **major depression**
+- **psychosis** that harms him or others, or may well do so
+- **aggression** that harms him or others, or risks it
 
 <div hidden data-study-aid="Early psychotropic exceptions" data-reader-metadata="study-aid"></div>
 
-Table 60-4 (p. 924): what belongs to each step of DICE (Describe, Investigate, Create, Evaluate).
+Otherwise, unless there is an emergency, a drug comes in only when non-drug care has failed and the symptoms spoil his function or quality of life. Then give a **low-dose atypical antipsychotic for a limited time**. Haloperidol is not first-line outside an emergency.
 
-![Table 60-4: Describe, Investigate, Create, and Evaluate (DICE) approach (p. 924)](hazzard8e_ch60_table60-4.webp)
+The AGS Beers Criteria (not Hazzard) accept antipsychotics for **schizophrenia, bipolar disorder and Parkinson disease psychosis**, as an add-on in major depression, and for short-term use against nausea. Routine agitation in dementia, long-term use against nausea and prevention of delirium are not on the list.
 
-Table 60-6 (p. 926): what to do for each behavior, from wandering and night waking to delusions and apathy.
+### How to give it
 
-![Table 60-6: General behavioral strategies for common neuropsychiatric symptoms (p. 926)](hazzard8e_ch60_table60-6.webp)
+These rules hold for every drug you give for behavior.
 
-<p class="section-sources">Sources: <a href="?chapter=60#p924">Hazzard pp. 924–927</a>; <a href="?chapter=60#book-table-60-4">Table 60-4</a>; <a href="?chapter=60#book-table-60-5">Table 60-5</a>; <a href="?chapter=60#book-table-60-6">Table 60-6</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9fd9a6436651576bca84dab2,mcq-18490c5933b53a866c445587,mcq-c6a327d1e984cf14664a4c22,mcq-c0cc138e1a6ccfd5eaa9fa9d">Asked 4x · 2025, 2024, 2023, 2022</a></p>
+- Choose **the symptom you want to treat**. Explain the risks and get consent, and go over benefit and risk again with him and the caregiver while he takes the drug.
+- Start with a **low dose** and raise it slowly to the lowest dose that works.
+- Change **one drug at a time**, and go on with non-drug care.
+- You can time the dose to the hard moment, for example half an hour before morning care.
+- Watch for delirium, sedation, orthostatic hypotension and falls. If he is dizzy on standing after an increase, go back to the last dose he tolerated.
+- For a patient who hides tablets, choose a dissolving tablet or a solution. Long-acting injections are only for a patient who also has a chronic psychotic disorder.
 
-## Antipsychotics and prescribing rules
+### What it brings and what it risks
 
-Start low, go slow, target one measurable symptom, and document shared decision-making. The Clinical Antipsychotic Trials of Intervention Effectiveness–Alzheimer's Disease (**CATIE-AD**) showed only **modest** symptom benefit with **no functional gain**, and over 36 weeks cognition worsened as much as in 1 year on placebo.
+In the **CATIE-AD** trial atypical antipsychotics brought only a **modest** benefit and **no gain in function**. Over 36 weeks cognition worsened as much as in 1 year on placebo.
 
-**All antipsychotics carry a boxed warning of higher mortality in dementia.** They also raise the risk of strokes and cardiac events, prolong the QT interval (QTc), and cause weight gain and parkinsonism. Mortality is highest soon after starting and rises with the dose. In cohort studies, **haloperidol carried a higher mortality than the atypical drugs**. When haloperidol is given intravenously, monitor the ECG for QT prolongation and arrhythmia<span class="study-source-link"> (haloperidol injection label, 2026)</span>.
+**All antipsychotics carry a boxed warning of higher mortality in dementia.** They also raise the risk of strokes and cardiac events, prolong the QT interval (QTc), and cause weight gain and parkinsonism. Mortality is highest soon after starting and rises with the dose. Most of the deaths are from the heart, such as heart failure or sudden death, or from infection such as pneumonia. In cohort studies, **haloperidol carried a higher mortality than the atypical drugs**. When haloperidol is given intravenously, monitor the ECG for QT prolongation and arrhythmia<span class="study-source-link"> (haloperidol injection label, 2026)</span>.
 
-The AGS Beers Criteria (not Hazzard) accept antipsychotics for **schizophrenia, bipolar disorder and Parkinson disease psychosis**, not for routine agitation in dementia.
+**Now:** a large cohort study also links antipsychotics to venous thrombosis<span class="study-source-link"> (BMJ, 2024)</span>.
 
-**Stopping rule:** If there is no significant response within **4 weeks**, **taper and stop**. Check the symptoms at least **every month while tapering** and for at least **4 months after stopping**. Keep every antipsychotic time-limited, because the symptoms may resolve. If it works, still attempt a gradual taper within 4 months of starting, unless earlier tapers brought a relapse<span class="study-source-link"> (American Psychiatric Association, 2016)</span>.
+If the QTc passes **500 ms**, stop the drug and get a cardiology review at once. Above 440 ms in a man or 470 ms in a woman, consider a lower dose or another drug, and repeat the ECG<span class="study-source-link"> (British Heart Rhythm Society, 2019)</span>.
 
-| Antipsychotic | Typical geriatric daily dose | Key clinical note |
+### When to stop it
+
+If there is no significant response within **4 weeks**, **taper and stop**. Check the symptoms at least **every month while tapering** and for at least **4 months after stopping**. Keep every antipsychotic time-limited, because the symptoms may resolve. If it works, still attempt a gradual taper within 4 months of starting, unless earlier tapers brought a relapse<span class="study-source-link"> (American Psychiatric Association, 2016)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p925">pp. 925–928</a>; <a href="?chapter=60#book-table-60-7">Table 60-7</a>; AGS Beers Criteria, 2019 and 2023; APA guideline, 2016; quetiapine label; British Heart Rhythm Society, QT prolongation on antipsychotics, 2019</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2da4c054f7061a52e843c385,mcq-eb1d5bba9a6717079d54d5d1,mcq-87f221efa3f09f65bf3d1d7a,mcq-c6a327d1e984cf14664a4c22,mcq-96e73d093ad671f5ad7ae40e">Asked 5x · 2026, 2024, 2023, 2021, 2020</a></p>
+
+## Which antipsychotic: dose and side effect
+
+**Antipsychotics in dementia**
+
+| The drug | Dose a day | What to know |
 |---|---|---|
-| Risperidone | 0.25–1 mg/d | Best evidence for psychosis and agitation; dose-dependent extrapyramidal symptoms (EPS), cerebrovascular events |
-| Olanzapine | 2.5–10 mg/d | Sedating, anticholinergic at higher doses, metabolic risk |
-| Aripiprazole | 5–10 mg/d | Sedation, nausea, weight gain; lower EPS risk |
-| Quetiapine | 12.5–150 mg/d | Sedation, orthostasis; with clozapine, **less likely to worsen parkinsonism** (DLB, Parkinson disease) |
-| Haloperidol | 0.5–5 mg/d | Not first-line outside emergencies; high EPS risk, seizures; higher mortality than atypicals |
+| **Risperidone** | 0.25 to 1 mg | Among the most effective for psychosis and agitation.<br>Extrapyramidal symptoms (EPS) rise with the dose.<br>Strokes. |
+| **Olanzapine** | 2.5 to 10 mg | **Weight gain**, diabetes and sedation.<br>Anticholinergic at higher doses. |
+| **Quetiapine** | 12.5 to 150 mg | **Sedation** and orthostatic hypotension.<br>Like clozapine, less likely to worsen parkinsonism.<br>Anticholinergic at higher doses. |
+| **Aripiprazole** | 5 to 10 mg | Sedation, nausea and weight gain.<br>Lower risk of EPS. |
+| **Haloperidol** | 0.5 to 5 mg | **High risk of EPS**, and **seizures**.<br>Higher mortality than the atypicals. |
+| **Clozapine** | 6.25 to 75 mg | **Agranulocytosis**: take blood every week for the first 6 months.<br>Seizures and heavy sedation. |
+| **Pimavanserin** | 34 mg | **Edema** and confusion.<br>It does not block dopamine. |
+| **Brexpiprazole** | At first 0.5 mg, then 2 mg, at most 3 mg | For agitation in Alzheimer disease, not as needed.<br>At most 2 mg if creatinine clearance is below 60 mL/min<span class="study-source-link"> (label, 2026)</span>. |
 
-In **DLB or Parkinson disease psychosis**, avoid haloperidol, risperidone, and olanzapine — use **quetiapine**, **pimavanserin 34 mg/d**, or **clozapine 6.25–75 mg/d** (weekly blood counts for the first 6 months for agranulocytosis).
+### Lewy bodies and Parkinson disease
 
-Table 60-7 (p. 927): rules for starting a psychotropic drug for neuropsychiatric symptoms.
+These patients are extremely sensitive to extrapyramidal side effects. Go in this order:
 
-**General guidelines for starting psychotropic medications for neuropsychiatric symptoms**
+1. The drugs for Parkinson disease (anticholinergics, amantadine, dopaminergic agents and COMT inhibitors) can make hallucinations worse. If one of them was just added, stop that one first.
+2. Try a cholinesterase inhibitor such as **donepezil**, and avoid dopamine blockers. If he does not tolerate it, for example with a slow heart rate and fainting, consider memantine in dementia with Lewy bodies<span class="study-source-link"> (NICE NG97, 2018)</span>.
+3. If he still needs an antipsychotic, choose **clozapine, quetiapine or pimavanserin**. In Parkinson disease the Beers criteria accept only these three<span class="study-source-link"> (Beers, 2023)</span>. In dementia with Lewy bodies the book calls clozapine a good option.
 
-| # | Guideline |
-|---|---|
-| 1 | Explore potential contributing factors for neuropsychiatric symptoms. Consider the need for a medical work-up. |
-| 2 | Define specific targets for intervention |
-| 3 | Implement nonpharmacologic interventions concomitantly |
-| 4 | Be mindful that isolated neuropsychiatric disturbances are unlikely to respond to medications |
-| 5 | Use medications sparingly, starting at a low dose, monitoring for adverse effects (particularly delirium, sedation, orthostasis, falls), and using the lowest effective dose |
-| 6 | Change one medication at a time to allow for a clearer picture of how it affects target symptoms and to minimize adverse effects |
-| 7 | Be aware of potential drug–drug interactions |
-| 8 | Consider timing doses around difficult behaviors (eg, administering a dose half an hour prior to morning care) |
-| 9 | Psychotropic use (particularly antipsychotics) should be time-limited, as symptoms may resolve |
-| 10 | Obtain informed consent prior to starting medications. Routinely review the risk–benefit ratio of treatment with patients and caregivers |
-| 11 | Have a plan in place to manage after-hours crisis |
+<p class="section-sources">Sources: <a href="?chapter=60#p922">Hazzard pp. 922–923</a>, <a href="?chapter=60#p927">pp. 927–928</a>, <a href="?chapter=60#p932">p. 932</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; brexpiprazole label, 2026; NICE NG97, 2018 (rec 1.5.13); AGS Beers Criteria, 2023 (Table 3)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ea0e38022bf9d5645f8e014,mcq-274382e2c38144a8f8c22a15,mcq-d9dad11b70ff02c71e9f53e4,mcq-663fcbfa80f7875e874f04c2,mcq-b6e0367710cf1836980a73db">Asked 5x · 2025, 2024, 2022, 2021</a></p>
 
-Table 60-8 (p. 928): antipsychotic formulations, daily doses and full side-effect lists in dementia.
+## Depression: which antidepressant
 
-![Table 60-8: Select antipsychotic dosages and side effects (p. 928)](hazzard8e_ch60_table60-8_p928.webp)
+**Selective serotonin reuptake inhibitors (SSRIs)** are first-line for late-life depression. Venlafaxine, mirtazapine and bupropion are second-line.
 
-> *[sic — the book's own Table 60-8 (p. 928) gives every other dose in this "recommended daily dose" column in mg, and its text (p. 923) doses haloperidol in mg: read haloperidol 0.5–5 mg/day]*
+In dementia, trials found little or no gain over placebo for depression. The evidence for agitation is growing. **Exam:** for depression in Alzheimer disease, escitalopram and donepezil were both accepted.
 
-<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p925">pp. 925–928</a>, <a href="?chapter=60#p932">p. 932</a>; <a href="?chapter=60#book-table-60-7">Table 60-7</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; AGS Beers Criteria, 2023</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2da4c054f7061a52e843c385,mcq-eb1d5bba9a6717079d54d5d1,mcq-4ea0e38022bf9d5645f8e014,mcq-663fcbfa80f7875e874f04c2,mcq-87f221efa3f09f65bf3d1d7a,mcq-96e73d093ad671f5ad7ae40e">Asked 6x · 2026, 2024, 2022, 2021, 2020</a></p>
+The Cornell Scale for Depression in Dementia or the Geriatric Depression Scale may help.
 
-## Antidepressants and other psychoactive drugs
+**Antidepressants in older adults**
 
-**Selective serotonin reuptake inhibitors (SSRIs)** are first-line for late-life depression. In dementia, trials found little or no gain over placebo for depression. The evidence for agitation is growing. The daily dose is 25 to 200 mg of **sertraline**. For **escitalopram** it is 5 to 10 mg. **Citalopram** stops at 20 mg because of QTc prolongation. Citalopram can cause torsades de pointes, a rapid ventricular rhythm in which the QRS complexes grow and shrink as their axis shifts. In the Citalopram for Agitation in Alzheimer's Disease (CitAD) trial, citalopram eased agitation. It also prolonged the QT interval and worsened cognition. Now: UK and Israeli labels apply the 20 mg citalopram and 10 mg escitalopram daily limits above age 65<span class="study-source-link"> (MHRA, 2011; Israeli leaflets, 2021)</span>.
+| The drug | Dose a day | What to know |
+|---|---|---|
+| **Sertraline** | 25 to 200 mg | **First choice**, above all with ischemic heart disease. |
+| **Citalopram** | 5 to 10 mg, at most 20 mg | **Long QT** above 20 mg.<br>At 30 mg it eased agitation in Alzheimer disease, but worsened cognition<span class="study-source-link"> (CitAD trial)</span>. |
+| **Escitalopram** | 5 mg, at most 10 mg | The QT interval gets longer with the dose.<br>**Exam:** the least anticholinergic, beside metoclopramide, amitriptyline and promethazine. |
+| **Paroxetine** | Avoid | **Anticholinergic**: delirium and urinary retention. |
+| **SNRIs** | Venlafaxine XR 37.5 mg, at most 225 mg.<br>Duloxetine 30 mg, at most 120 mg. | Venlafaxine raises the **blood pressure** with the dose. It sedates little.<br>Duloxetine helps neuropathic pain. Avoid it if creatinine clearance is below 30 mL/min.<br>In dementia their evidence is limited. |
+| **Mirtazapine** | 7.5 mg, at most 30 to 45 mg | **Sedation, more appetite and weight.** |
+| **Bupropion XL** | 150 mg, at most 450 mg | **Seizures.** Avoid it after seizures or psychosis.<br>It stimulates and does not sedate.<br>Not anticholinergic, no orthostatic hypotension, few sexual side effects. |
+| **Tricyclics** such as amitriptyline | Best avoided | Strongly anticholinergic. The book prefers nortriptyline and desipramine, Beers avoids both.<br>Blood level for nortriptyline 50 to 150 ng/mL, for desipramine 150 to 300 ng/mL. |
 
-**Avoid paroxetine**, which is anticholinergic and can cause delirium and urinary retention. TCAs and monoamine oxidase inhibitors (MAOIs) are limited by adverse effects, and nortriptyline and desipramine too are best avoided as strongly anticholinergic<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. **Duloxetine** (avoid if creatinine clearance <30 mL/min) helps comorbid neuropathic pain.
+In dementia **mirtazapine** did no better than placebo or sertraline for depression. In a small trial it did not improve sleep, but made patients sleepier during the day. It failed for agitation in dementia, with possibly higher mortality<span class="study-source-link"> (SYMBAD trial)</span>.
 
-**Mirtazapine** starts at 7.5 mg a day, and the maximum is 30 to 45 mg. For depression in dementia it did no better than placebo or sertraline<span class="study-source-link"> (HTA-SADD trial)</span>. It failed for agitation in dementia, with possibly higher mortality<span class="study-source-link"> (SYMBAD trial)</span>. In a small trial it did not improve sleep in dementia. It did make patients sleepier during the day.
+Nausea, loose stools and anxiety from an SSRI usually ease in **1 to 2 weeks**. An SSRI such as escitalopram can set off acute angle closure in an eye with a narrow angle<span class="study-source-link"> (escitalopram label)</span>.
 
-SSRIs, serotonin-norepinephrine reuptake inhibitors, TCAs and, less often, mirtazapine can all cause hyponatremia from the syndrome of inappropriate antidiuretic hormone secretion (SIADH), so check sodium closely when starting them or changing the dose; bupropion is not on this list<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. **Bupropion XL** (150–450 mg/d): **avoid it with seizures or psychosis**.
+### Long QT
 
-- **Mood stabilizers:** **Valproate does not work** for agitation in dementia. It also causes sedation, ataxia and thrombocytopenia. Carbamazepine has many drug interactions. **Lithium** has a narrow therapeutic window in dementia. **Thiazides, loop diuretics, angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, angiotensin receptor–neprilysin inhibitors and nonsteroidal anti-inflammatory drugs** can bring on **lithium toxicity** (lithium FDA label; AGS Beers Criteria, not Hazzard).
-- **Cognitive enhancers and apathy:** Donepezil, galantamine and memantine modestly reduce new NPS. A cholinesterase inhibitor with memantine does more than either alone. They suit chronic NPS, but they are not first-line for acute NPS of moderate or greater severity. **Methylphenidate** reduced **apathy** in AD in 6- and 12-week trials. Modafinil did not. Avoid stimulants in schizophrenia, bipolar disorder or impulse-control disorders.
-- **Benzodiazepines and sleep:** **8.5% to 20%** of patients with AD take a benzodiazepine, with little evidence that it helps. It clouds thinking, brings on delirium and leads to falls and fractures, so **deprescribe it first**. Keep it for an emergency with severe agitation and a risk of harm, or for when other drugs have failed. Even then use it sparingly, and choose a short-acting drug. **Lorazepam, oxazepam and temazepam** are preferred, because they are cleared by glucuronidation. For insomnia, use **cognitive behavioral therapy for insomnia (CBT-I) and sleep hygiene first** (melatonin up to 10 mg may have little or no effect on sleep in dementia); avoid Z-drugs and antihistamines; avoid **central nervous system (CNS) polypharmacy (≥3 CNS-active drugs)**.
+**Citalopram** stops at 20 mg because of QTc prolongation. Citalopram can cause torsades de pointes, a rapid ventricular rhythm in which the QRS complexes grow and shrink as their axis shifts.
 
-Table 60-9 (p. 929): starting dose, maximum dose and side effects of each antidepressant in older adults.
+Escitalopram, **amiodarone** and fluoroquinolones such as levofloxacin also prolong the QT interval, and the risk grows when they are combined. High calcium and digoxin **shorten** it.
 
-![Table 60-9: Antidepressant oral dosages and side effects (p. 929)](hazzard8e_ch60_table60-9_p929.webp)
+**Now:** UK and Israeli labels apply the 20 mg citalopram and 10 mg escitalopram daily limits above age 65<span class="study-source-link"> (MHRA, 2011; Israeli leaflets, 2021)</span>.
 
-*[sic — bupropion is not anticholinergic, sedating or hypotensive (Harrison's textbook, p. 3666); it can cause insomnia, agitation and dose-related seizures]*
+### Low sodium
 
-<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Banerjee et al., Lancet, 2021 (SYMBAD); Remeron (mirtazapine) label, 2025 (hyponatremia); bupropion label (insomnia, agitation, seizures); lithium carbonate FDA label, 2026 (Section 7); AGS Beers Criteria, 2023 (Table 2, Z-drugs and first-generation antihistamines; Table 4, lithium interactions; Table 6, duloxetine kidney cut-off; Table 5, CNS-active drugs); AASM insomnia guidelines, 2017/2026 (CBT-I).</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-63bf3798074f1dec36283b45,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
+SSRIs, SNRIs such as venlafaxine, tricyclics and, less often, mirtazapine can all cause hyponatremia from SIADH. Check sodium closely at the start and after each change of dose<span class="study-source-link"> (AGS Beers Criteria, 2023; Gheysens, 2024)</span>. **Exam:** bupropion and mirtazapine had the lowest risk.
+
+### Serotonin syndrome
+
+Every SSRI can cause it, above all beside a second serotonergic drug. Look for agitation, muscle jerks and high fever.
+
+<p class="section-sources">Sources: <a href="?chapter=60#p923">Hazzard p. 923</a>, <a href="?chapter=60#p928">pp. 928–930</a>, <a href="?chapter=88#p1392">p. 1392</a>, <a href="?chapter=68#p1064">p. 1064</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Harrison 22e, pp. 1171, 1868, 1874, 3659, 3660, 3666; Porsteinsson et al., JAMA, 2014 (CitAD); Banerjee et al., Lancet, 2021 (SYMBAD); Gheysens et al., 2024 (hyponatremia); escitalopram label; AGS Beers Criteria, 2023 (Table 4, hyponatremia; Table 6, duloxetine kidney cut-off)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-45b29368078d5d087a1a0b91,mcq-4641bad3c4f4169ea022ed51,mcq-aa5c10df9c19aad52cd3cfa8,mcq-57825e4b2e4819d0b41d9393,mcq-241d17b10ca8797e300714dc,mcq-e912594a9fb26110b2414061,mcq-77b00818873a0ab6f67a6a08,mcq-1dfbf73e2dc873a06712d01b,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-63bf3798074f1dec36283b45">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
+
+## Benzodiazepines and sleeping pills
+
+Avoid a **benzodiazepine** in any older adult, with or without dementia. It raises the risk of cognitive impairment, delirium, falls, fractures and car crashes<span class="study-source-link"> (Beers, 2023)</span>. **Exam:** of venlafaxine, mirtazapine, quetiapine and clonazepam, clonazepam is reduced first.
+
+**Taper it**, do not stop it at once. A patient who takes it on 3 days a week or fewer has little risk of withdrawal<span class="study-source-link"> (tapering guideline, 2025)</span>.
+
+Keep it for an emergency with severe agitation and a risk of harm, or for when other drugs have failed. Even then use it sparingly, and choose a short-acting drug. In a patient with several diseases **lorazepam, oxazepam and temazepam** are preferred, because they are cleared by glucuronidation.
+
+Avoid **Z-drugs** such as zolpidem too. They hardly improve sleep, and they cause delirium, falls and fractures much as benzodiazepines do<span class="study-source-link"> (Beers, 2023)</span>.
+
+For insomnia, start with **cognitive behavioral therapy for insomnia (CBT-I)**, not with sleep hygiene alone. <a href="?chapter=24s&amp;focus=full#sleep-melatonin">Melatonin</a> up to 10 mg may have little or no effect on sleep in dementia. Avoid antihistamines. Avoid **three or more drugs that act on the brain** together<span class="study-source-link"> (Beers, 2023)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=60#p931">Hazzard p. 931</a>; AGS Beers Criteria, 2023 (Table 2, benzodiazepines, Z-drugs and first-generation antihistamines; Table 5, CNS-active drugs); joint guideline on benzodiazepine tapering, 2025; AASM insomnia guidelines, 2017/2026 (CBT-I)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-b7bab775e701c6dacdbdbbcc">Asked 2x · 2026, 2020</a></p>
+
+## Lithium, valproate and other drugs
+
+**New tremor, confusion, drowsiness or falls on lithium:** take a **lithium level** at once, with kidney function and electrolytes. Its therapeutic window is narrow. **Thiazides, loop diuretics, ACE inhibitors, ARBs, ARNIs and NSAIDs** can bring on lithium toxicity<span class="study-source-link"> (lithium label; AGS Beers Criteria, 2023)</span>.
+
+- **Mood stabilizers:** **Valproate does not work** for agitation in dementia. It also causes sedation, ataxia and thrombocytopenia. Carbamazepine helped in one small trial after antipsychotics had failed, but it has many drug interactions and can harm the bone marrow.
+- **Cognitive enhancers:** Donepezil, galantamine and memantine modestly reduce new NPS. A cholinesterase inhibitor with memantine does more than either alone. They suit chronic NPS, but they are not first-line for acute NPS of moderate or greater severity.
+- **Apathy:** For at least 4 weeks he starts less and shows less interest or feeling, without being sad. **Methylphenidate** reduced **apathy** in AD in 6- and 12-week trials. Modafinil did not. It can cause insomnia and poor appetite; if it helps him, lower the dose first. Avoid stimulants in schizophrenia, bipolar disorder or impulse-control disorders.
+
+<p class="section-sources">Sources: <a href="?chapter=60#p930">Hazzard pp. 930–931</a>; Harrison 22e, p. 3019; lithium carbonate label, 2026; AGS Beers Criteria, 2023 (Table 5, lithium interactions); Dolphin et al., apathy in Alzheimer disease, 2023; Mintzer et al., JAMA Neurology, 2021 (methylphenidate)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a783600c347387919b4a077a">Asked 1x · 2021</a></p>
+
+## How common, how harmful
+
+Almost **98%** of patients with Alzheimer disease have NPS. They occur at **every stage** of dementia, even before the cognitive decline, and become more severe as it advances. New symptoms late in life that last **over 6 months** in someone without dementia, with no other psychiatric disorder to explain them, are called **mild behavioral impairment (MBI)**.
+
+Patients with NPS have higher mortality and move faster from mild to severe dementia. NPS also worsen quality of life and the burden on the caregiver. Difficult behavior and psychosis are among the strongest reasons for moving to a nursing home.
+
+- **Psychosis:** Delusions and hallucinations occur in **20% to 30%** of patients with Alzheimer disease (AD), and in **over 50%** of those with **dementia with Lewy bodies (DLB) or Parkinson disease dementia (PDD)**. In AD, hallucinations come mostly in moderate to severe dementia, and are more often seen than heard.
+- **Depression:** Up to **50%** of patients with dementia become depressed at some point. In Alzheimer disease the risk is higher with older age, female sex, past depression and less education.
+
+Apathy goes with dopamine and noradrenaline, depression with serotonin and noradrenaline, psychosis with dopamine, and agitation with all three.
+
+<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard pp. 919–921</a>, <a href="?chapter=60#p923">p. 923</a>; <a href="?chapter=60#book-table-60-1">Table 60-1</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-482e5db0580ad7a0c6dcd21c">Asked 1x · 2024</a></p>
 
 ## Book quirks
 
 - Delirium text prints "oral or intravenous" for risperidone, whereas the dosing table lists oral only and no intravenous risperidone exists.
+- Table 60-8 prints haloperidol 0.5–5 without a unit. Every other dose in that column is in mg, and the text doses haloperidol in mg.
 - The antidepressant table mistakenly attributes anticholinergic effects, hypotension, high sedation, serotonin syndrome, and increased appetite to bupropion.
 - Table 60-9 (p. 929) omits hyponatremia for mirtazapine, which can cause it.
 
@@ -141,16 +244,16 @@ Table 60-9 (p. 929): starting dose, maximum dose and side effects of each antide
 | Citalopram and escitalopram limits | Citalopram at most 20 mg a day, for the QT interval. Escitalopram 5 to 10 mg.<br>In the book above age 60, in the UK and Israeli labels above 65. | <span class="study-source-link"><a href="?chapter=60#p929">p. 929</a>; Israeli leaflets 2021; MHRA 2011</span> · <span class="exam-chip">2024, 2022</span> |
 | Paroxetine in older adults | Avoid it. It is anticholinergic and can cause delirium and urinary retention. | <span class="study-source-link">p. 929, p. 930</span> · <span class="exam-chip">2025, 2024</span> |
 | First-line drug for late-life depression | A selective serotonin reuptake inhibitor (SSRI).<br>Sertraline: 25 to 200 mg a day. | <span class="study-source-link"><a href="?chapter=60#p929">p. 929</a></span> · <span class="exam-chip">2026, 2023</span> |
-| Hallucinations with Lewy bodies | Try donepezil. Avoid dopamine blockers.<br>If needed: quetiapine, pimavanserin or clozapine. | <span class="study-source-link"><a href="?chapter=60#p922">p. 922</a>, <a href="?chapter=60#p928">p. 928</a></span> · <span class="exam-chip">2025</span> |
-| Benzodiazepines in dementia | Deprescribe first: they cloud thinking and lead to delirium and falls.<br>May be right for seizures, REM sleep behavior disorder, withdrawal or severe anxiety. | <span class="study-source-link"><a href="?chapter=60#p931">p. 931</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
-| Antidepressants and low sodium | SSRIs, serotonin and norepinephrine reuptake inhibitors, tricyclics and, less often, mirtazapine can cause it.<br>Bupropion is not on this list. | <span class="study-source-link"><a href="?chapter=60#p930">p. 930</a>, AGS Beers 2023</span> · <span class="exam-chip">2024</span> |
+| Hallucinations with Lewy bodies | Try donepezil. Avoid dopamine blockers.<br>If needed: clozapine or quetiapine; in Parkinson disease also pimavanserin. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a>, <a href="?chapter=63#p984">p. 984</a></span> · <span class="exam-chip">2025</span> |
+| Benzodiazepines in dementia | The first drug to reduce, and by a taper: they cloud thinking and lead to delirium and falls.<br>In dementia only for an emergency with a risk of harm, or when other drugs have failed. | <span class="study-source-link"><a href="?chapter=60#p931">p. 931</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
+| Antidepressants and low sodium | SSRIs, serotonin and norepinephrine reuptake inhibitors, tricyclics and, less often, mirtazapine can cause it.<br>The exam gave bupropion and mirtazapine the lowest risk. | <span class="study-source-link"><a href="?chapter=60#p930">p. 930</a>, AGS Beers 2023</span> · <span class="exam-chip">2024</span> |
 | Lithium toxicity from other drugs | Thiazides, loop diuretics, ACE inhibitors, angiotensin receptor blockers and anti-inflammatory drugs can bring it on. | <span class="study-source-link">lithium label, 2026, AGS Beers</span> · <span class="exam-chip">2021</span> |
 | Antipsychotic side effects | Haloperidol can cause seizures.<br>Olanzapine is anticholinergic at high doses.<br>Risperidone gives movement effects that rise with the dose. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Daily antipsychotic dose in dementia | Risperidone 0.25 to 1 mg. Olanzapine 2.5 to 10 mg. Aripiprazole 5 to 10 mg.<br>Quetiapine 12.5 to 150 mg. Haloperidol 0.5 to 5 mg.<br>Clozapine 6.25 to 75 mg. Pimavanserin 34 mg. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a></span> |
 | Agitation in delirium, every 6 hours as needed | Haloperidol 0.25 to 0.5 mg by mouth or vein.<br>Olanzapine 2.5 mg by mouth, or 1.25 to 2.5 mg into the muscle.<br>Quetiapine 12.5 to 25 mg by mouth. Risperidone 0.25 to 0.5 mg by mouth. | <span class="study-source-link"><a href="?chapter=60#p923">p. 923</a></span> |
 | Mirtazapine and bupropion doses | Mirtazapine 7.5 mg a day, up to 30 to 45 mg.<br>Bupropion XL 150 to 450 mg a day. Not with seizures or psychosis. | <span class="study-source-link">p. 929, p. 930</span> |
 | How common these symptoms are | Alzheimer disease (AD): almost 98% have some.<br>Psychosis: 20% to 30% in AD, over 50% with Lewy bodies.<br>Depression: up to 50%. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a>, <a href="?chapter=60#p923">p. 923</a></span> |
-| Mild behavioral impairment | New symptoms late in life that last over 6 months in someone without dementia. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a></span> |
+| Mild behavioral impairment | New symptoms late in life that last over 6 months in someone without dementia, with no other psychiatric disorder to explain them. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a></span> |
 
 Table 60-4 (p. 924): the steps of DICE (Describe, Investigate, Create, Evaluate).
 
@@ -181,7 +284,7 @@ Table 60-9 (p. 929): starting dose, maximum dose and side effects of each antide
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Screen via PHQ-9, GDS, or Koenig scale in mild dementia -&gt; Cornell scale as dementia advances
 Moderate-to-severe distressing depression?
 yes: Start SSRI, avoiding paroxetine
-no: Try CBT, counseling, or exercise in mild dementia</code></pre>
+no: Try exercise; in mild dementia also CBT or counseling</code></pre>
 
 - **Stage-adjusted depression screening:** Standard validated scales—**PHQ-9**, **Geriatric Depression Scale (GDS)**, or **Koenig Depression Scale**—remain usable in mild dementia. As language and insight decline, rely on caregiver-reported signs (anhedonia, crying spells, apathy, sleep or appetite shifts) and the **Cornell Scale for Depression in Dementia**, which is validated with or without cognitive impairment and performs better in dementia.
 - **Observational pain assessment and setting:** Because patients with moderate-to-severe dementia often cannot answer standard pain scales, use observational instruments such as **PAINAD** (Pain Assessment in Advanced Dementia). Whenever feasible, assess acute behavioral changes in the patient's residence rather than transporting them to clinic, as transport can worsen agitation.
@@ -191,7 +294,7 @@ no: Try CBT, counseling, or exercise in mild dementia</code></pre>
 
 ### Non-drug care, DICE and caregiver support
 
-- **Systematic pain treatment for agitation:** In one study of nursing-home residents with moderate-to-severe dementia, **systematic pain management** reduced agitation—supporting empiric evaluation and scheduled analgesia (e.g., scheduled acetaminophen plus heat, ice, or cushioning) when occult pain is suspected.
+- **Systematic pain treatment for agitation:** In one study of nursing-home residents with moderate-to-severe dementia, **systematic pain management** reduced agitation, so treating pain may have an important role.
 - **Anticipating needs and sensory strategies:** Frame BPSD as an effort to communicate an unmet physical or psychosocial need, aiming to **anticipate needs before triggers arise** alongside distraction and redirection. In advanced dementia, **personalized music** and **tactile stimulation** (which may be preferred over auditory or visual input) can promote calm and well-being.
 - **Nonpharmacologic depression care:** **CBT and counseling** may benefit patients with mild dementia who can still participate meaningfully, and **exercise** helps reduce depressive symptoms.
 - **Caregiver burden screening and support:** Screen caregiver strain using the **Zarit Burden Interview** (or its short forms). Evidence-based caregiver supports center on four pillars: disease and symptom education, in-person or virtual support groups, care-challenge consultation, and **respite care (particularly adult day care)**. In-home primary care reduces caregiver burden and improves quality of life for both patient and caregiver, although no single intervention has consistently delayed nursing-home placement.

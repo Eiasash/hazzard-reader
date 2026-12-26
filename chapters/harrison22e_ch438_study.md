@@ -25,7 +25,7 @@ Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamat
 - **Before thrombolysis**, use IV treatment if needed to bring BP below **185/110 mm Hg**. If BP remains above that limit despite treatment, withhold thrombolysis.
 - **Without thrombolysis**, higher pressure may maintain collateral flow. Treat only if BP exceeds **220/120 mm Hg**, or if there is malignant hypertension or acute myocardial ischemia. Routine lowering below those limits can worsen the outcome.
 - **With myocardial ischemia**, a cardioselective beta blocker such as esmolol can reduce heart rate and cardiac oxygen demand while preserving blood pressure.
-- **Fever and glucose:** fever and glucose above 200 mg/dL (11.1 mmol/L) worsen ischemic injury. Treat fever with antipyretics and surface cooling. Keep glucose between 60 and 180 mg/dL (3.3 to 10.0 mmol/L). More intensive control does not improve outcomes.
+- **Fever and glucose:** fever and glucose above 200 mg/dL (11.1 mmol/L) worsen ischemic injury. Treat fever with antipyretics and surface cooling. Harrison keeps glucose between 60 and 180 mg/dL (3.3 to 10.0 mmol/L), Hazzard between 80 and 179 mg/dL. More intensive control does not improve outcomes.
 - **Cerebral edema and surgical decompression:** Edema causes obtundation or herniation in 5% to 10% of patients. It peaks on the second or third day, and can press on the brain for about 10 days. Hypertonic saline or mannitol may help, but avoid hypovolemia. **Hemicraniectomy cuts mortality by 50%**, and the survivors do better. Patients over 60 gain less, but still clearly.
 - A **cerebellar infarct** can look like labyrinthitis, with vertigo and vomiting. Head or neck pain suggests a vertebral dissection. Even a little edema there can block the CSF or press on the brainstem. If the patient gets worse, do a **suboccipital decompression** before the brainstem is compressed.
 - **Stroke unit, DVT, neuroprotection and rehabilitation:** Care in a stroke unit, followed by rehabilitation, lowers mortality and improves the outcome. To prevent DVT, subcutaneous heparin is safe. **Pneumatic compression stockings** also work, and are a safe alternative.
@@ -120,7 +120,7 @@ A large-vessel source can look the same at first, so still look for emboli from 
 
 **An acute infarct on imaging makes this a stroke**, even if the symptoms have already resolved. In a transient ischemic attack (TIA), symptoms last less than 24 hours and usually less than an hour. Normal imaging does not exclude a TIA.
 
-Evaluate a TIA as urgently as a stroke. The risk of stroke is **10% to 15% in the first 3 months**, with most events in the **first 2 days**.
+Evaluate a TIA as urgently as a stroke. Harrison puts the risk of stroke at **10% to 15% in the first 3 months**, with most events in the **first 2 days**.
 
 **ABCD² score for 3-month stroke risk after TIA (Table 438-5)**
 
@@ -147,9 +147,9 @@ Evaluate a TIA as urgently as a stroke. The risk of stroke is **10% to 15% in th
 - **600 mg in the authors’ regimen.** After a noncardioembolic TIA or minor ischemic stroke, the authors give aspirin with clopidogrel, then continue clopidogrel at **75 mg daily** alongside aspirin.
 - **Ticagrelor instead of clopidogrel:** give 180 mg once, then 90 mg twice daily with aspirin. The CYP2C19 variant, common in Asian populations, does not affect ticagrelor.
 
-The authors continue **dual antiplatelet therapy for 21 to 30 days**, then aspirin alone at **81 mg daily**.
+The Harrison authors continue **dual antiplatelet therapy for 21 to 30 days**, then aspirin alone at **81 mg daily**. Current American guidance gives both for **21 days** after a minor stroke (NIHSS 3 or less) or a high-risk TIA (ABCD² 4 or more).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Do not award the ABCD² blood pressure point for a medical history of hypertension alone—score <strong>+1</strong> only if the <strong>presenting BP</strong> exceeds 140/90 mmHg.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Do not award the ABCD² blood pressure point for a medical history of hypertension alone—score <strong>+1</strong> only if the <strong>presenting BP</strong> exceeds 140/90 mmHg, as Harrison prints it. In the original score 140 or 90 already counts.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 438, pp. 3440, 3448–3450; Table 438-5.</p>
 
@@ -222,7 +222,7 @@ The risk of ischemic stroke rises with age, **hypertension**, diabetes, smoking,
 | :--- | :--- | :--- |
 | Blood flow and infarction | Without any flow, tissue dies in 4 to 10 minutes.<br>Below 16 to 18 mL/100 g per minute, infarction comes within an hour.<br>Below 20, ischemia can still be reversed. | <span class="study-source-link">p. 3439</span> |
 | Blood pressure in acute stroke | **Before thrombolysis:** below 185/110 mm Hg.<br>**Without thrombolysis:** treat above 220/120 mm Hg or for malignant hypertension or acute myocardial ischemia. | <span class="study-source-link">pp. 3440–3441</span> |
-| Glucose and brain edema | Keep glucose between **60 and 180 mg/dL (3.3 to 10.0 mmol/L)**.<br>Severe edema comes in 5% to 10%.<br>It peaks on the second or third day.<br>Hemicraniectomy cuts mortality by **50%**. | <span class="study-source-link">pp. 3440–3441</span> |
+| Glucose and brain edema | Harrison: glucose between **60 and 180 mg/dL (3.3 to 10.0 mmol/L)**.<br>Severe edema comes in 5% to 10%.<br>It peaks on the second or third day.<br>Hemicraniectomy cuts mortality by **50%**. | <span class="study-source-link">pp. 3440–3441</span> |
 | IV thrombolysis | Give it within **4.5 hours**. rtPA **0.9 mg/kg**, up to 90 mg: 10% at once and the rest over 60 minutes.<br>Or tenecteplase **0.25 mg/kg**, up to 25 mg, over 5 seconds.<br>Not after major surgery in the last 14 days or gastrointestinal bleeding in the last 21 days. | <span class="study-source-link">p. 3441 (Table 438-1)</span> |
 | Mechanical thrombectomy | **Early window:** within 6 hours for eligible carotid or middle cerebral artery occlusions.<br>Independence reached 46% versus 26.5% with medical care.<br>**From 6 to 24 hours:** select by imaging.<br>For basilar occlusion, nonrandomized data supported safety up to 24 hours. | <span class="study-source-link">pp. 3440–3442</span> |
 | Stroke risk after TIA & ABCD² maximum | **10% to 15%** in the first 3 months, and most of them in the first **2 days**. By ABCD² score, the risk runs from 0% with 0 points to 22% with 7. | <span class="study-source-link">p. 3448 (Table 438-5)</span> · <span class="exam-chip">2022</span> |

@@ -585,7 +585,9 @@ window.HazzardReading = (() => {
   function mode(copy,want){
     const value=want?'quick':'full';
     if(!copy?.dataset.readingArranged)return;
+    if(copy.dataset.summaryMode===value)return;
     copy.dataset.summaryMode=value;
+    dispatchEvent(new Event('hazzard-summary-mode'));
   }
   function finish(copy,{next,nextId,readButton}){
     const nav=document.createElement('nav');nav.className='chapter-nav endcap reading-finished';nav.setAttribute('aria-label','Chapter actions');
