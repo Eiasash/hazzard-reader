@@ -108082,191 +108082,17 @@
       "sha256": "64203abcbb9b34ce9a8e1c88909c9609acfb4933e4a52be70d89bf0667f42dec",
       "source": "Harrison 22e"
     },
-    "study/27s/row/99e16cbbcfb3cf3b4f2e@99e16cbbcfb3cf3b4f2e1042ec0d33e465dd05167fbf9e0540ff1c4afe912bce": {
-      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
-      "locator": "PDF p. 50",
-      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
-      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf"
-    },
     "study/27s/row/9bb76aeda76dac961e1e@9bb76aeda76dac961e1e9083e953601ee09609c25e7aeee62ed6b55d8d81b4d1": {
       "source": "Hazzard 8e",
       "locator": "p. 376",
       "firstSix": "Once the preoperative risk factors are",
       "sha256": "fe43bb5498b0e47122c7862cf57499e08b1f3bb7fdeeb5e0aff65c5152ddfa0c"
     },
-    "study/27s/sentence/2724a58de907a1aeb328@2724a58de907a1aeb328acf378b0187694f4b266d58a9ee46297be474a5233cf": {
-      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml",
-      "locator": "section: 4.3. Beta-Blockers & ACE Inhibitors",
-      "firstSix": "For patients with a new indication",
-      "sha256": "4718633b8d5fa87f8c184bc64821f2c3d75abd47d5028b66d0def92dc8942630"
-    },
-    "study/27s/sentence/4403aa94e59734486121@4403aa94e597344861210fd8975a5949c0a55b85e3185a8553b498901aedcceb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "The use of a urinary catheter",
-      "sha256": "635a640484445020ac3aa8ddc52a951515cbbd38694cce18f2225f1ec03e510f"
-    },
-    "study/27s/sentence/46b835c024a0d4d60cf1@46b835c024a0d4d60cf1e40695759a691eeb3142090359e06ab3f4f0ff1d48aa": {
-      "source": "Harrison 22e",
-      "locator": "p. 3908",
-      "firstSix": "Avoidance of beta-blocker withdrawal or initiation",
-      "sha256": "da9ce501fb3c908f4b5bd80053d2cdfc24232dda25beb57e25a03b9fbfd766a2"
-    },
-    "study/27s/sentence/4d196bb74b5228438bdf@4d196bb74b5228438bdfe107f3d912c9ccef540c4c8cd80b5a1cffc4e47b53da": {
-      "source": "guidelines/PubMed-31380891-Douketis-2019-JAMAIM-PAUSE-DOAC-perioperative-abstract.txt",
-      "locator": "section: INTERVENTIONS",
-      "firstSix": "The DOAC regimens were omitted for",
-      "sha256": "c2e75ced7dfb610030aff856520da9b13b80f8b5ca540f188ebb53285b9a3af9"
-    },
-    "study/27s/sentence/51cc7cc05b6dd726153c@51cc7cc05b6dd726153c0ad2f6883699276c34ea34cee83aafdd1b3127420a6d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "As a rule postoperative myocardial infarctions",
-      "sha256": "9bfe050f91e6489db88b8c2e2d174a28016e0c3cb540bc4008eca5911d06509a"
-    },
-    "study/27s/sentence/560b18791949f18ee4c8@560b18791949f18ee4c8199e9b826ab325afd12c2262d76b44cd8b013697f17b": {
-      "source": "guidelines/PubMed-37824153-Carson-2023-JAMA-AABB-red-cell-transfusion-guideline-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "In accordance with the restrictive strategy",
-      "sha256": "09821ec44a02ad59af5e81e4d1702234f2821c102fba596702f1d5d1919b7a72"
-    },
-    "study/27s/sentence/564e3a92a747462fea9c@564e3a92a747462fea9c4fc94f9a706c7c012c85d4e05c2fbc4aacb07ec96a99": {
-      "source": "guidelines/PubMed-35964704-Douketis-2022-CHEST-perioperative-antithrombotic-guideline-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "A multidisciplinary panel generated 44 guideline",
-      "sha256": "371af6a1c3ff88d1ba566809e7a43a68913379fdc8cd3c1baa40448be3e9f786"
-    },
-    "study/27s/sentence/6c4c8e8e80e35e18be1e@6c4c8e8e80e35e18be1e2b9f813c08a55f59e03a4144b63d2307d8d25a6bf702": {
-      "source": "guidelines/PubMed-34928310-Li-2022-JAMA-RAGA-regional-vs-general-hip-fracture-delirium-abstract.txt",
-      "locator": "section: CONCLUSIONS AND RELEVANCE",
-      "firstSix": "In patients aged 65 years and",
-      "sha256": "37308bc47f6bd7b90e5ced62780e82b39b8e85f4c323c781e3bf7368419df34d"
-    },
-    "study/27s/sentence/74277c105dce8ba1f5e3@74277c105dce8ba1f5e3c84454fb8758469baa9e072a5551fe4f620886cbb54d": {
-      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "In select patients on chronic renin-angiotensin-aldosterone",
-      "sha256": "52b107f7724c5e896a4947a934bd849595824992c1e5214e20b9a8652686cc91"
-    },
-    "study/27s/sentence/8b49bf2e5c38363af51f@8b49bf2e5c38363af51f24a3ace5f7e381feedc13803496dbd011f9cdeeccfa9": {
-      "source": "Harrison 22e",
-      "locator": "p. 952",
-      "firstSix": "Treatment with vitamin K should be",
-      "sha256": "6a1bb212edd3ac7cea8e5cf8e83398da8eb887c9dcc564290878fe598a21b958"
-    },
-    "study/27s/sentence/8da2122049ca3133c360@8da2122049ca3133c3607b5753d420a20b63b7d1001aadeace439ba88435566e": {
-      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml",
-      "locator": "section: 5.1. Key New Recommendations",
-      "firstSix": "The use of B-type natriuretic peptide",
-      "sha256": "d939f420a87eaac59e0eba5a814c8f0a384b073f1e3c0a939e297d9148e58ac8"
-    },
-    "study/27s/sentence/90a8947108d151b7f515@90a8947108d151b7f5155281d58272a0d81637f8ac1f4615dea6f574cc90e195": {
-      "source": "Harrison 22e",
-      "locator": "p. 3909",
-      "firstSix": "Preoperative spirometry and chest radiography should",
-      "sha256": "4b31ec0b1bb6ed7d0051c120c49e39257da0a012d0fb2429284cbf309a8ddb3f"
-    },
-    "study/27s/sentence/9d55281f594cf7f4ad69@9d55281f594cf7f4ad69209cd119078761ff48a43d035d40d338d52566cebd62": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "If rapid reversal of the INR",
-      "sha256": "39e5085476bbc91d023d4e621e2d717a2ac037afad5055c665a4b4a2c0154e99"
-    },
-    "study/27s/sentence/a65c4655be9b60de27cb@a65c4655be9b60de27cb5be1c72df6ceca05526393b50ba65413c6908f224648": {
-      "source": "Harrison 22e",
-      "locator": "p. 3908",
-      "firstSix": "Several meta-analyses have shown that rates",
-      "sha256": "991fa34427f8caf2e2700f537f86f4269cc62f5339a05fea698a8ed4c949b86f"
-    },
     "study/27s/sentence/aed2a539a869d84f0c10@aed2a539a869d84f0c10cfeffc5d02ebdf76752f5e31354b5f2ff69c1bc6642c": {
       "firstSix": "Rolfson et al Age Ageing 2006",
       "locator": "p. 621",
       "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9",
       "source": "Hazzard 8e"
-    },
-    "study/27s/sentence/aee9144d1da57e16d18a@aee9144d1da57e16d18a16757f36edb0700a5d0b0a3f09748a3e61884a631a0f": {
-      "source": "guidelines/SCCM-PADIS-2025-focused-update-recommendations-page.html",
-      "locator": "section: A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
-      "firstSix": "hide Anxiety Benzodiazepines We suggest using",
-      "sha256": "c7bdf94046e437014f8b6ef3401f190fc9b3869ed835810504d7bfad503954a8"
-    },
-    "study/27s/sentence/b48ed958624bd19577bf@b48ed958624bd19577bff6fed2dba83306bb8a94450d21d83c0e5ed6029408ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Transfusions should be reserved for patients",
-      "sha256": "c8cbcc90371fc5f4cce501db6d24ac4ee84946d894525bc68aede1d476668280"
-    },
-    "study/27s/sentence/b938e49325515e4be8f6@b938e49325515e4be8f65cf899fc73371389b17ceea05851544ee31c5aa01ece": {
-      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
-      "locator": "PDF p. 64",
-      "firstSix": "In patients with known CVD symptoms",
-      "sha256": "25de0281223546a1a7ffe5533c522f32ff459b9239583d6082c00c3289f2b890"
-    },
-    "study/27s/sentence/be2ba386c5aa3b8d7a05@be2ba386c5aa3b8d7a05c3d3bf5cd5c74612b6e672adcf4238056343b0e79ba8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3909",
-      "firstSix": "TABLE 492-5 Predisposing Risk Factors for",
-      "sha256": "5b7d9c30698e52249077a978787c7eff1502ef885f081c5549ee11c175fde4b6"
-    },
-    "study/27s/sentence/c2552880859a75548ba0@c2552880859a75548ba029d2e65fa0deaaf75b6cf49d76064e3715c0f771891b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3909",
-      "firstSix": "Practice guidelines advocate a target glucose",
-      "sha256": "3a1934f2a6a8d110b2ff5a17d179497404b6a3bd4a7f2fee4f574c9a5704b9ef"
-    },
-    "study/27s/sentence/ca0fc402fbaa8b6d5dc7@ca0fc402fbaa8b6d5dc78d931a3a0ae6770d2f224ea6c7b6916b08a4c2df8948": {
-      "source": "guidelines/PMC5901697-AGS-2015-postoperative-delirium-guideline-fulltext.xml",
-      "locator": "section: XII. Antipsychotics in the Setting of Severe Agitation",
-      "firstSix": "RecommendationThe prescribing practitioner may use antipsychotics",
-      "sha256": "f1a0f96d0dfee6224ee99fd2e7265cd5e00de5ec67f08ae630b0e6878d6f07b5"
-    },
-    "study/27s/sentence/cd04b1493b786bec4d44@cd04b1493b786bec4d44f20d9a802061c6d153489e22d6ef2aa6fbccb0e38856": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "In patients without documented CAD surveillance",
-      "sha256": "67f02a833e90d5a23d2912405d91a02253dddc619c0ef8daf51e663a05ce2dc4"
-    },
-    "study/27s/sentence/cf2c5bfe6821d76a2c79@cf2c5bfe6821d76a2c79134e16a92c92c6f044a74c711a6cad876c4aefa3f738": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "Many trials examining the efficacy of",
-      "sha256": "25d6cbb372ab3d1eda9d9648e18f289e7ae2100abb785e5f8e5da53e19c2144d"
-    },
-    "study/27s/sentence/d120e24784659327663e@d120e24784659327663eb20c9d666b15283ccb59359b1e676d0a71ab55a8c786": {
-      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
-      "locator": "PDF p. 67",
-      "firstSix": "In patients with suspected type 2",
-      "sha256": "396d5d2d19a184840d0384fc20afd87a208c90a2c21a689458345e7db87756ca"
-    },
-    "study/27s/sentence/d3ec598e63c4493cb217@d3ec598e63c4493cb2178d7c92c0ef9b26c10ef4e77b98c26f9abc943551897f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "For patients on chronic warfarin with",
-      "sha256": "f51854cf4fc4f5981a0c83c1f392359ea001c7e98a470245c1d01fddcc7ec714"
-    },
-    "study/27s/sentence/d8535b49d191ab1aaad5@d8535b49d191ab1aaad5db1dc1c0ebcd78699a5c700d9edd1140cc88b82d453b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3909",
-      "firstSix": "agonists should not be given on",
-      "sha256": "7d17f33ff83f936b81892ab073d865f8a07830ed991f2355278e57130812d213"
-    },
-    "study/27s/sentence/e6f81cfb3835cbc4a1f9@e6f81cfb3835cbc4a1f9526a6bf8e7cbc9cffce5d067ff89ea1dddc3bc4b0b81": {
-      "source": "guidelines/PubMed-31380891-Douketis-2019-JAMAIM-PAUSE-DOAC-perioperative-abstract.txt",
-      "locator": "section: INTERVENTIONS",
-      "firstSix": "The DOAC regimens were resumed 1",
-      "sha256": "3a2de84f56d28399a592ee68b1b3eb8dae06be1795a885fd13493ffeba93b702"
-    },
-    "study/27s/sentence/ed90c6c8c18e0ca1105c@ed90c6c8c18e0ca1105c444c529a7eafdbde1e44670e75bbd144089abec74938": {
-      "source": "Harrison 22e",
-      "locator": "p. 952",
-      "firstSix": "There is no need to stop",
-      "sha256": "4a917bec23f089c81bf73e2e0b47732785ec757ba5c43102ef19b768b1007f1b"
-    },
-    "study/27s/sentence/f2a4ced2442f85b4d42f@f2a4ced2442f85b4d42fca6646cf67bed13ebc3c93c74e42bef3450c4d3e7c1d": {
-      "firstSix": "ORAL ANTIPLATELET AGENTS The 4 to",
-      "locator": "p. 3908",
-      "sha256": "232db6d32c1eb2d8fba1a0ffa036207c9aa51b36bf40726de1c0bce1d925250b",
-      "source": "Harrison 22e"
     },
     "study/28s/row/94a97bf73a556e377090@94a97bf73a556e3770900b99ae2e893fb9b8751b19eba034d0f3dddc3b463425": {
       "firstSix": "Society 2015 Recommended Recommended Consider N/A",
@@ -137161,78 +136987,6 @@
       "firstSix": "If P2Y inhibitor therapy clopidogrel prasugrel",
       "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d"
     },
-    "study/27s/row/d6600189663964020308@d6600189663964020308aa20151ea0b8062ac6af0ae90d292c969fe4d3136a7c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "study/27s/diagram/efbd271ea368f24fa70f@efbd271ea368f24fa70f9031c8185236cf35946bf9e34899167a3e5cc4967910": {
-      "source": "Hazzard 8e",
-      "locator": "p. 374",
-      "firstSix": "The ACS NSQIP AGS Best Practice",
-      "sha256": "f08f358dc14d63dc0aa10a2ff2886cee7a4593aa24417216debaaa5565a25bea"
-    },
-    "study/27s/diagram/16767e8211001b191ae4@5349a7dbcaa97cd558cddf8de8992c2062a7a4479c3d3ee8fd4a9feb22ba4f4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 377",
-      "firstSix": "Preoperative clinics should leverage community resources",
-      "sha256": "ca95b116e6b5bf6fc26f4fd68df6e479bbe3a05767c52c131132d706cf815c29"
-    },
-    "study/27s/diagram/16767e8211001b191ae4@96273072df8946ab1fa0ba8e6c0dc60c69b3d530c5e6d3231112c047238544bc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 377",
-      "firstSix": "It is also recommended to have",
-      "sha256": "87135b2cd3c992d3bb1ba47cce4a402e38db61953b70ce653f5555ed67356bba"
-    },
-    "study/27s/diagram/16767e8211001b191ae4@6a675e8678a40e98a83cf0498c36bc58cfc5714dcdc5332083ba78d7897c45d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "However age is associated with a",
-      "sha256": "1d2d4b32528c2d1d1608b75ca207f1c9228da435dd5abf6c75d283c731b07ff1"
-    },
-    "study/27s/diagram/382a9b5c422522ed36a8@382a9b5c422522ed36a84d98ecfed99bc62f9682a8f8f9470cc5ea0fb0ef38ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Interdisciplinary teams Preoperative clinics should leverage",
-      "sha256": "c949abfb8532d2d03b1e1dc774d4c5d75369c34390b117fddd0da17a2a62eb8c"
-    },
-    "study/27s/diagram/69ffe69b10deaa72e6fc@14992dfdab7dc478afb958adfd79a3a3dcb1dd3947a229fe45d49e15403d2cd6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "These medications can be discontinued 1",
-      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
-    },
-    "study/27s/diagram/69ffe69b10deaa72e6fc@d9456036fd032f8cbd15b294d5f4da37bf3a71e2bed4bb60721ee95aecc2e941": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Elective surgery is best avoided for",
-      "sha256": "89c60a7bdb72ed4c6a841f717b116134843721bfcce724f16f77c9294e5e935b"
-    },
-    "study/27s/diagram/ef491140dc70111a17a0@ef491140dc70111a17a0ddc2c230e476e4b765dcf5b1c8669b6c554891309450": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "For patients on chronic warfarin with",
-      "sha256": "f51854cf4fc4f5981a0c83c1f392359ea001c7e98a470245c1d01fddcc7ec714"
-    },
-    "study/27s/diagram/de3b620c468485693948@146a489fe2f241708795fcfe2c1e45df12285f6bae3128680f8083d67bd3c17c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "These medications can be discontinued 1",
-      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
-    },
-    "study/27s/diagram/de3b620c468485693948@f22cb04a32359ede122d36fbfdb9b73ec191e31b5923314849c9581164ea3a15": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Patients receiving one of the newer",
-      "sha256": "3b8ead44b23a6960fd0562ac52753be5123ff4625d6d2dac883e0e2098d75c8c"
-    },
-    "study/27s/diagram/43e83dc23958919aff9b@43e83dc23958919aff9b1c5d5fe5a1207ab2f0916a626371ae414c88b529517e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "LMWH should be stopped 24 hours",
-      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
-    },
     "study/27s/row/7e0c0163f75ba1d7f463@50411cf01c925b0801a3bb163734721bd9f36e0297bf1b725c28e9dae625e934": {
       "source": "Hazzard 8e",
       "locator": "p. 380",
@@ -145777,42 +145531,6 @@
       "locator": "p. 1675",
       "firstSix": "However IFGRA requires a single blood",
       "sha256": "d2464d34f6692cfbb2375d46aeac36b3bf2f14267879f7fdbabe1e4f9a70c1c1"
-    },
-    "study/27s/diagram/70296a35d7b29e00ca46@0aa3e2e79dffaaa916a4242e6a24fff2111fb30715d1fe96c9c433a7f20b2faa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 372",
-      "firstSix": "Age is the bluntest tool we",
-      "sha256": "752d87e25aaba9a95231c08a2e1442f265e6cbf179477a8bea7ad1eed16d81d6"
-    },
-    "study/27s/diagram/70296a35d7b29e00ca46@03f06cd668b0b4a41fa2a34f04fd10b0fd73d9f8c5c0a0db7779b57e060098fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 373",
-      "firstSix": "When an older adult has lost",
-      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
-    },
-    "study/27s/diagram/daf3e27fa809f5b02aaa@db120a294312646c487e7ce452203fd275ab99e93d1306d53e6269d71df317a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "For patients on chronic warfarin with",
-      "sha256": "f51854cf4fc4f5981a0c83c1f392359ea001c7e98a470245c1d01fddcc7ec714"
-    },
-    "study/27s/diagram/daf3e27fa809f5b02aaa@6e66e7f14f70a82bbbbea1e8bd401381fe9629a72c5f9438081637abbaa9b837": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "If the INR is typically kept",
-      "sha256": "a01fbd2e21e091ec17a707df266f1765ca6dde9c074936be48c59c8e1b39896b"
-    },
-    "study/27s/diagram/daf3e27fa809f5b02aaa@555e4cd3dbb3ed86ec6d0e3159e9b1d1623f0a575022dc361daff2586d9c577f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "The INR should be measured on",
-      "sha256": "ea1f5201fbe37f3c46320fbe368fd6d7676a20b6363bed1accf8f1f459880249"
-    },
-    "study/27s/diagram/daf3e27fa809f5b02aaa@73211be8caf8be030526d63001da4130d843d5418e38a8ce2dfe55a7b68b08fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "LMWH should be stopped 24 hours",
-      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
     },
     "study/53s/diagram/2f0ad04776b6853c3637@2b37fe9eafa5454bd942c2e2bdf5b185a18b2092a30203146246c9d65b5dcd98": {
       "source": "Hazzard 8e",
@@ -349252,12 +348970,6 @@
       "firstSix": "The amount of blood that is",
       "sha256": "217a0da78bda6b6ec7817c0882ce44adfad3fe5c318ae648196148f11fb875b8"
     },
-    "study/27s/sentence/1e4c3b2e706122123802@1e4c3b2e706122123802c9b93d96167964126073df2ebcbf4b826506edf46da7": {
-      "firstSix": "The dose may be repeated every",
-      "locator": "p. 889",
-      "sha256": "91cb10dcbd080e073053b8d64b4d4bc4fa2295091e71a47a4bcc66aceb753ba1",
-      "source": "Hazzard 8e"
-    },
     "study/H133s/sentence/0bbda834032a924f0255@0bbda834032a924f0255a11e41ecb25e32a30ee0fb55b971bbfca1b2703e23be": {
       "firstSix": "TABLE 133-8 Antibiotic Regimens for Prophylaxis",
       "locator": "p. 1048",
@@ -367359,18 +367071,6 @@
       "locator": "p. 3197",
       "firstSix": "A random plasma glu cose concentration",
       "sha256": "857c2ebcb154dc313a1381a348e3352c739dd87386917bd9323017863b6cb51f"
-    },
-    "study/27s/sentence/df3366350d1d44683e74@df3366350d1d44683e745c44c29721767a2be4ef089e61aa6202acaa22faafd4": {
-      "source": "guidelines/PubMed-28463896-Columbo-2018-AnnSurg-antiplatelet-bleeding-noncardiac-surgery-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "The RR of bleeding requiring reintervention",
-      "sha256": "52d9fe3d8720c9987824e5a8f62cba78c5c22d0d792e464cdca795d17ef5ffd1"
-    },
-    "study/27s/sentence/51959e6840d1e72f9271@51959e6840d1e72f9271c2f48cf7fd8814a644e90bd0213c2c10c733e9f73516": {
-      "source": "Harrison 22e",
-      "locator": "p. 944",
-      "firstSix": "To reduce the risk of bleeding",
-      "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc"
     },
     "study/85s/sentence/8e51d09aee9d8a803628@8e51d09aee9d8a803628e9bbe6d6a0aeea925f7ae4a20fdc5c6c371c76f61792": {
       "source": "Harrison 22e",
@@ -399677,12 +399377,6 @@
       "locator": "p. 1540",
       "firstSix": "Older patients with mild to moderate",
       "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040"
-    },
-    "study/27s/sentence/be8a6e38486be1c34aca@be8a6e38486be1c34aca84c709a8581de7e3aa3483cac523284bddee179089a4": {
-      "source": "Harrison 22e",
-      "locator": "p. 3909",
-      "firstSix": "Perioperative hyperglycemia should be treated with",
-      "sha256": "91a78371bb8d40a39a35cb33e8d0649d7824aa176856aa0337a8c9f0d5afca13"
     },
     "study/28s/sentence/6dfabc87fbeed7b6d3a6@6dfabc87fbeed7b6d3a676a2f4ad804036d538f762346a49965c93b322f02aec": {
       "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
@@ -457587,6 +457281,1612 @@
           "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
         }
       ]
+    },
+    "study/27s/row/03b7396ae5524708b8e8@03b7396ae5524708b8e88a9b144320ca2e01f942b4227fc11f245ff6d0d1ae0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "ירידה בזרימת הדם לדרמיס וירידה ביכולת",
+          "sha256": "158e69380e22860124ffbbc27a5af4f3045ca4ea4bebd4d15de4e13ef0a49496"
+        }
+      ]
+    },
+    "study/27s/row/19626b90048943b58bc2@02720affbb8a59790106cec00880564e673e6ca185ed2d169673f813c9ea19df": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "If P2Y inhibitor therapy clopidogrel prasugrel",
+      "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d"
+    },
+    "study/27s/row/19626b90048943b58bc2@b8882334850b58014a60a149bfdb3985d9320ffa9a11ceefd518ac40fcdb4413": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "If P2Y inhibitor therapy clopidogrel prasugrel",
+      "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d"
+    },
+    "study/27s/row/22aacf2d8a47e19a456f@19217295b8c21f265ccd1fd044dd0d08db5d6b12c07786b156115b8806f36cc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Anxiety is also associated with increased",
+      "sha256": "0c6cbe9811b62863b776f3b938192aa4b2de6372b5d6438a122463bdedfbda08"
+    },
+    "study/27s/row/22aacf2d8a47e19a456f@6d3d629a3e8864a954ab24f36ddcfc4fc3d7899e105b00df7878de17b99ccf9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Older patients who present with depressive",
+      "sha256": "c4e7343ceb9cebc8c2afe48f9231d86e4d6fc430226e36c56fccad48d8aaeb55",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 374",
+          "firstSix": "Anxiety is also associated with increased",
+          "sha256": "0c6cbe9811b62863b776f3b938192aa4b2de6372b5d6438a122463bdedfbda08"
+        }
+      ]
+    },
+    "study/27s/row/265012f05b86e2d3a308@265012f05b86e2d3a308204a466f31825f693b977e90ad2169891ae76a175add": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "In patients with DES-PCI placed for",
+      "sha256": "719de6eb2495d2cb3bc663376c51b3f093a55b26dce77049605662a0a4613a71"
+    },
+    "study/27s/row/279abbe1980e78b5b6de@53deeb96576aacf78353ec38882efc11f4922f3fa9a33383465ac9b8491b5f35": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 57",
+      "firstSix": "In patients with diabetes or impaired",
+      "sha256": "85e8ecf754303a98c94908fa05f2181abf7b3f79c0819f6e3322242f6735ed68",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 58",
+          "firstSix": "SGLT2i noninsulin glucose lowering agents that",
+          "sha256": "a745c95bcce05bf6cacbe899a258bbfc6e6a22ac3001b44a15f9eb588fbd3f34"
+        }
+      ]
+    },
+    "study/27s/row/279abbe1980e78b5b6de@f417c75083f5bc359800fefcaa376dc25d8fe8d3e31999be9c1b284ac7f6066c": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "Ideally they should not be recommended",
+      "sha256": "85db8b571cc9b1b448a015d2d3824285c1eea6e1d908b53bf59e7f0f720ea76d"
+    },
+    "study/27s/row/2b65d27f2579169af9a2@2b65d27f2579169af9a2ec3a7b148895b0ad6c7fd1652b0cb70c130474c6de0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7"
+    },
+    "study/27s/row/2d63e74772ff19512f7f@2d63e74772ff19512f7fd00aa40de424151cbdc043cd82eae90cdf7f06fb2284": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "In patients with CAD who require",
+      "sha256": "63ca70db2594f80f2af51b5cf059731b2b494137faecf60d1070a0fd41b4b82d"
+    },
+    "study/27s/row/416034bae4a24417889f@416034bae4a24417889f5110bdbf445c5f7b302c14eed63b822bd8b2550ec50b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "Select procedures and surgeries e.g select",
+      "sha256": "6c9d9dda17c3aa021ed8977dfcd72cc159f47911ce92faa06adf6348d932607c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3906",
+          "firstSix": "Patients with moderate or greater 4",
+          "sha256": "ee8245015b807a97921d0b9f9cc19eb681346143978a300c68b9ebc2c0107660"
+        }
+      ]
+    },
+    "study/27s/row/4d3a7170b7f9640f5cd3@8db376428cd99b778679268b2eb5c06f4d10c73069800c2412ff8d936c16a649": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "This single measure used during preoperative",
+      "sha256": "4089a5b22108b3cc3425bde3a813337d823ef972497df169bb56c9e1031588b5"
+    },
+    "study/27s/row/4d3a7170b7f9640f5cd3@ff40832e027aa3e50280a79e17562fa50cc7aed0adf94a6d752fd2a4b6004f9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "This single measure used during preoperative",
+      "sha256": "4089a5b22108b3cc3425bde3a813337d823ef972497df169bb56c9e1031588b5"
+    },
+    "study/27s/row/5349eebf9f80e7eb1e0e@5349eebf9f80e7eb1e0e57b3b9c5e863782abe5a9c8df3db261f6c91f2111040": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Age 70 y 1",
+      "sha256": "894cc0e52ec141e05b6c2fe865ba52071b2d35b477ca90454fa922be2a579296",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Obesity BMI 30 1",
+          "sha256": "46c22b01cd4677c76b77fcb6c2f724e77153157907f34f7a774760e7d09989d7"
+        }
+      ]
+    },
+    "study/27s/row/54057b31143ce58edf11@54057b31143ce58edf115c7554db33fb080c4e71db1ae93eb42c96e41382b6b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Early mobilization from bed is vital",
+      "sha256": "d9c50692157d7c09c64c412f9842de2d91cac2d3e38f0cca3e396c8b3cf70f8f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 379",
+          "firstSix": "Changes noted with prolonged immobility include",
+          "sha256": "dd0fa1ded028b6071c9b046aa3e4b63f1ec7df25ede8b4c4716883878ab446e7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 378",
+          "firstSix": "Chest physiotherapy and incentive spirometry",
+          "sha256": "999491f04b663465081f20894dc420fb95f81547918dde8af15e1eadc3dd2f5a"
+        }
+      ]
+    },
+    "study/27s/row/582a4a3a62faab91097d@582a4a3a62faab91097dd435761a4228630fdc9961ae4cd2f7caa74ea111a064": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "3906 e 2 5 3 S",
+      "sha256": "beb164a9d8c6f1111338d8388ca2d7d87796255431ecb3e3e8fb90bd1155e3d9"
+    },
+    "study/27s/row/5d2b7e736d67b18ab50c@5d2b7e736d67b18ab50cd3ea93931068255450b8c6dae7d3dd1e543499534ee6": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "In patients with recent coronary artery",
+      "sha256": "879d8d1d461007db1d2f63ea2a1636f8e5e5211de5b87f43e9228279b5f68207"
+    },
+    "study/27s/row/5ec19cf69a89a78d90af@58ec26c6329e9b9461128cacb9670ec06496f9d2854e071911b045dd2caef2a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "If P2Y inhibitor therapy clopidogrel prasugrel",
+      "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d"
+    },
+    "study/27s/row/5ec19cf69a89a78d90af@d1350e50802c651c8c9c944cdea0f2756cb22b53d4f5f39f8bf59d2bed848df1": {
+      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
+      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e"
+    },
+    "study/27s/row/6edbe3d5ac620f886db6@6edbe3d5ac620f886db6e8007dcf7749cc00b84da232d21f6046246a77203b54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 378",
+      "firstSix": "Vision and hearing aids accessible",
+      "sha256": "4beb58fcbf66a6e00c59cef94423ee42c1c7e2454d463d37742623f3bae80dd6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 378",
+          "firstSix": "Structural uncluttered hallways large clocks and",
+          "sha256": "513778bc0e96c7e26668bde0df98c9904cbe7675a1e8a11e00b4de59926e1c8b"
+        }
+      ]
+    },
+    "study/27s/row/7086b7285285ae1cb7d5@4b814262fe9b51b0a0566d2bdea30109de48aff2924dbba06d9a6f3d75af3599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Catheter use should be short with",
+      "sha256": "046cdaac257d3ca069ea58ebe7f7c64b0fc6e02630cc8bbbaf8bd70aff7e5393"
+    },
+    "study/27s/row/7086b7285285ae1cb7d5@4c931f1229d6d6047e693f2035a91673f58bde78af8467dbdcb788a7e27000ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "The use of a urinary catheter",
+      "sha256": "635a640484445020ac3aa8ddc52a951515cbbd38694cce18f2225f1ec03e510f"
+    },
+    "study/27s/row/7086b7285285ae1cb7d5@f1a6da1a32c68be02fe52d9609894053be7295de7f0add8b4ef15ea88272869c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If there is a concern for",
+      "sha256": "3b0e2a5074f16cda37d90e388c20acaec30025cf721adf2b7286fa2321a38fe1"
+    },
+    "study/27s/row/7146c06087e173ffe41a@7146c06087e173ffe41a0cbcd67133a001acc8bb359eb15de41fdccc98251b18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Advancing age is also associated with",
+      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "המצאות בקע סרעפתי 67",
+          "sha256": "5fa29b2ce252ecba11116f2701cfe2e0a03cc77a60558bef72ce9a25ed9355ac"
+        }
+      ]
+    },
+    "study/27s/row/719fa39c335a7f444c62@2ee770d4e7b76847905cdb9ad94fcdb1767abe7d5c3cb2190f0a9ced130e148b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "dressing grooming transferring or bathing prior",
+      "sha256": "4c059a534b87bf39920019dd9c58c17b686a2d77d6a05530ab46be7c66943a87"
+    },
+    "study/27s/row/719fa39c335a7f444c62@36f346d3a64f0676d77452ebf7823096a04d4fd4d097172390b2f21d476f18fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "Dependency in just one ADL toileting",
+      "sha256": "5e4a22b5fea7c6226f9ada21a70f4102d15f8a7ffd77f788c3b886bd56d76626"
+    },
+    "study/27s/row/7d1d3a78ba7ecb81e6d9@0e946b6f45ae4c222a5cd837a526e06dd95f51709b8d682a37454af4ab3d0f29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7"
+    },
+    "study/27s/row/7d1d3a78ba7ecb81e6d9@b9b0f7245785af682b39f67f54caafe65af7c219010408f268d92d3f2057e08d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Impaired glucose regulation and risk for",
+      "sha256": "ba4b047dcb89955a0584cdf26721c73debe31dc58f85b396b0aaa46d392cae2a"
+    },
+    "study/27s/row/84f94f26c021f0dc3af4@c7731dd280eed3112e410ec8cb4b33c52e30c10a6c58784684a337cca51b0988": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "The extended use of indwelling devices",
+      "sha256": "8d9fcfc43b2fe5ea20b326f8aae1d8763bf3e012e481e14df1a55f915cef5152"
+    },
+    "study/27s/row/84f94f26c021f0dc3af4@d8f2a72cf8e199c342764edfbca9757c2483d7f333063efbeab5a511af795664": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "The extended use of indwelling devices",
+      "sha256": "8d9fcfc43b2fe5ea20b326f8aae1d8763bf3e012e481e14df1a55f915cef5152",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 376",
+          "firstSix": "Prolonged need for antimicrobials can also",
+          "sha256": "38e76326858bd1b8f20dc009235ef303566196300f90b0937f0057ada9df8958"
+        }
+      ]
+    },
+    "study/27s/row/8bf417524e82216c51f1@d2954ca39424bc466c88d8eb2ff6abc50974b0a1576f1a94d344914d842eb9e2": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "In patients with DES-PCI who require",
+      "sha256": "78c63894fdae743fde46bd3c9c47054dad73a1a464e17115d9c1592fd305279d"
+    },
+    "study/27s/row/8bf417524e82216c51f1@ed1c4ac0a386c0b99a3e1fc259b6099845dfa73cc472e1d7bb996a269a013ca6": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "In patients with DES-PCI placed for",
+      "sha256": "5b6f6829266fd67532212fe81de7e1000fd28696bd5856506cc817f7bd5c4762"
+    },
+    "study/27s/row/8cb2c8a45ff1ba9d0660@8cb2c8a45ff1ba9d0660c2202a91a5d0bef0d21ec3d10914067c75f4a2908056": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Recent surgery and/or trauma 2",
+      "sha256": "f03558377a5537b93fe505abb26c3eda0a8b7e03bdee8f46d4a023ed1ad54450"
+    },
+    "study/27s/row/90e48d92fc2287fee395@02720affbb8a59790106cec00880564e673e6ca185ed2d169673f813c9ea19df": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "In patients on chronic RAASi for",
+      "sha256": "5775492cdf3e98f95f6faf58f3dbecd483839dcfada302b951c2bfce60048e9e"
+    },
+    "study/27s/row/90e48d92fc2287fee395@82cf938799aefa36c4e59a80d5799bd4b96c177e8d7240eac8e99095787f2c0f": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "In patients on chronic RAASi for",
+      "sha256": "5775492cdf3e98f95f6faf58f3dbecd483839dcfada302b951c2bfce60048e9e"
+    },
+    "study/27s/row/90e48d92fc2287fee395@bc200905d61ae221bfaca9d8365a006ca719566012534e9d0c062a6ae0c2fef3": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "In select patients on chronic renin-angiotensin-aldosterone",
+      "sha256": "52b107f7724c5e896a4947a934bd849595824992c1e5214e20b9a8652686cc91"
+    },
+    "study/27s/row/97f820541aba12919c0e@56caa216cd3f6c32ba4cb059c8d31948ded36854c53b81984d6b2f75860d81f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "The recognition of any mental health",
+      "sha256": "85605454413a7f57157e696ef814521a9f3c81d468ce0b3d3148b49ab7710eb0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 374",
+          "firstSix": "Alcohol dependence may be overlooked in",
+          "sha256": "337a1018f4aa306fd29d848cae2dd8bb84f51e13c0c40325094070925d8f4b3d"
+        }
+      ]
+    },
+    "study/27s/row/97f820541aba12919c0e@b9ef6f45a5ad1d204606672b30ddbea73c5b838b6a1d4a874536187a590fbd5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Alcohol dependence may be overlooked in",
+      "sha256": "337a1018f4aa306fd29d848cae2dd8bb84f51e13c0c40325094070925d8f4b3d"
+    },
+    "study/27s/row/9e7ea602fb823e9a20f4@9e7ea602fb823e9a20f470e0ace09033bdecb4511f796020241b25dbd4c70a9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 375",
+          "firstSix": "Age-related declines in the electrical conduction",
+          "sha256": "be5c41d136ca0e0285067883239c0f87d98b02efddbb3f0bd06add1734191f87"
+        }
+      ]
+    },
+    "study/27s/row/a2112306af1996136816@a2112306af1996136816249a4e2229c118aba01531ebaad559b12fe4015aad25": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "In patients with ACS being considered",
+      "sha256": "62f099de1b3aba7d10806ac7072f69390e566ac889d381591a7bd5b84ccf45b7"
+    },
+    "study/27s/row/a25e1e1812d55860f144@a25e1e1812d55860f144e095da998893aaca042851820b8c869dc46eb7bf7b84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 378",
+      "firstSix": "Dentures made available",
+      "sha256": "1ba647f011ae6cb823efeaa3e465c41fb8910823b8ab0cba9d0b21eaf4347176"
+    },
+    "study/27s/row/a5101b6fd771928386a0@a5101b6fd771928386a0ed570161d8585347eef4b5d2696b2802735daa72059e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Immobilization 3 d 3",
+      "sha256": "f18846d26598b05507f993d428cf303d6aeda3e46f0ce2a22c261256ad1c6270",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "previous 6 mo 3 Previous deep",
+          "sha256": "2220cfa700f2fb282622cf41d861068e7dddff0141a887b3241ad539926efe5f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "previous 6 mo 3 Previous deep",
+          "sha256": "2220cfa700f2fb282622cf41d861068e7dddff0141a887b3241ad539926efe5f"
+        }
+      ]
+    },
+    "study/27s/row/ab568a85d39e1c827551@ab568a85d39e1c8275512a1f4c39d84e09c3966aeef1b36e1ea111e0cca012df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7"
+    },
+    "study/27s/row/ad7088598cf393e49080@5f88f4d364c4e18e06f9d555780bc7907872212d861d7b74665bb675a16eb45f": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "For procedures associated with a moderate",
+      "sha256": "164a28e6efbddcedef2ae78e5eb8131b6e2eb66b89c52b97fc85e04b74797351"
+    },
+    "study/27s/row/ad7088598cf393e49080@ad3f9e649906a9eb60aa794cac48af83da50a8ef5b0dc181660ffe3bd40dd88f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "study/27s/row/ad7088598cf393e49080@c4ceb3c48848e398985768ab724782be607734e87752547627429dcf23874014": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "For patients on chronic warfarin with",
+      "sha256": "f51854cf4fc4f5981a0c83c1f392359ea001c7e98a470245c1d01fddcc7ec714"
+    },
+    "study/27s/row/ad7088598cf393e49080@e8138ea953a91a372f8abcd9c646525802b7405bda5ff72b4de4f1574d586c54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "For patients on chronic warfarin with",
+      "sha256": "f51854cf4fc4f5981a0c83c1f392359ea001c7e98a470245c1d01fddcc7ec714",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 380",
+          "firstSix": "The INR should be measured on",
+          "sha256": "ea1f5201fbe37f3c46320fbe368fd6d7676a20b6363bed1accf8f1f459880249"
+        }
+      ]
+    },
+    "study/27s/row/b09475c90d8630f4203a@b09475c90d8630f4203a7966653cc6061baa88ff9fa9ab52e1e7ab57af72a03e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "When examined in older adults undergoing",
+      "sha256": "1f9f133c9469e87e2561f7d5025e5790fa720c5015bb22ecaa2633817c4bf822"
+    },
+    "study/27s/row/b5b5ac423fe33fb27c6e@15d2471789f80998db685e01c19e9de09eb8e6a048fe1d50a1a6c4c8ae33db49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Postoperative patients should be regularly asked",
+      "sha256": "03383be8c892cc31db89d351bdfe87b294e520c5be42918e269a29dda40a8655",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 378",
+          "firstSix": "Multimodal individualized pain control",
+          "sha256": "b5dcc97ea181c117888d41cd99b8a97c0c74ae071c301e6595de41e0ec36fe82"
+        }
+      ]
+    },
+    "study/27s/row/b5b5ac423fe33fb27c6e@22bdec7e48c5674371c8ef10cb9eea870b7ac839f5674d1b189a0ccfecc96cb4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Pain control Pain is often undertreated",
+      "sha256": "b24a5fe0548575d6e98b9e748873bbf4b8e838865b04221b3c9a2827ffbb0af9"
+    },
+    "study/27s/row/c26c357e40548952f2ed@10ec68a420b410c70f04c2725b6f953ba969cca372932a5044f14e8eec25ea51": {
+      "source": "guidelines/PubMed-31380891-Douketis-2019-JAMAIM-PAUSE-DOAC-perioperative-abstract.txt",
+      "locator": "section: INTERVENTIONS",
+      "firstSix": "The DOAC regimens were omitted for",
+      "sha256": "c2e75ced7dfb610030aff856520da9b13b80f8b5ca540f188ebb53285b9a3af9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 380",
+          "firstSix": "These medications can be discontinued 1",
+          "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
+        }
+      ]
+    },
+    "study/27s/row/c26c357e40548952f2ed@3273959d0c40f251c9ffc3be06f76133b8f6d8207f7aa0284862a8b571ff50fd": {
+      "source": "guidelines/PubMed-31380891-Douketis-2019-JAMAIM-PAUSE-DOAC-perioperative-abstract.txt",
+      "locator": "section: INTERVENTIONS",
+      "firstSix": "The DOAC regimens were resumed 1",
+      "sha256": "3a2de84f56d28399a592ee68b1b3eb8dae06be1795a885fd13493ffeba93b702"
+    },
+    "study/27s/row/c26c357e40548952f2ed@3976d94de676ef58b644f4cd5555ca770981ee46f767b54fa3a023160cfad734": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "These medications can be discontinued 1",
+      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
+    },
+    "study/27s/row/c26c357e40548952f2ed@39bdd7a0addc54ddc9d6e7426adc7ee4de55d35a30a5d8f8bb476281844e1684": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Patients receiving one of the newer",
+      "sha256": "3b8ead44b23a6960fd0562ac52753be5123ff4625d6d2dac883e0e2098d75c8c",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "מטופל המקבלRIVAROXABAN יכול להפסיק טיפול ללא",
+          "sha256": "ebbb89258cb217e94262492789c26d27109612e44e137f73d25ed77baef67c2c"
+        }
+      ]
+    },
+    "study/27s/row/c61365450b18c1a70dc2@c61365450b18c1a70dc20288c93638b8fbd96e848d2c67e9abd2183f49ebc36e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7"
+    },
+    "study/27s/row/cd689701b9c69d9fe977@02720affbb8a59790106cec00880564e673e6ca185ed2d169673f813c9ea19df": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "Avoidance of beta-blocker withdrawal or initiation",
+      "sha256": "da9ce501fb3c908f4b5bd80053d2cdfc24232dda25beb57e25a03b9fbfd766a2",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 46",
+          "firstSix": "In patients currently on statins and",
+          "sha256": "a96c8e86e974041bd22c0cab478fa935dab0c232ddec2ccd2b66ff1297d999da"
+        }
+      ]
+    },
+    "study/27s/row/cd689701b9c69d9fe977@305b53c13cd301d9b96e31591936e3a0bbd272ca55ebf4e51ebfde87dcf48b79": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "Avoidance of beta-blocker withdrawal or initiation",
+      "sha256": "da9ce501fb3c908f4b5bd80053d2cdfc24232dda25beb57e25a03b9fbfd766a2"
+    },
+    "study/27s/row/cd689701b9c69d9fe977@b7953dd57d2795e05ef500e2bcae41252753d0302645c9f18e14abc47ac7363c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "Avoidance of beta-blocker withdrawal or initiation",
+      "sha256": "da9ce501fb3c908f4b5bd80053d2cdfc24232dda25beb57e25a03b9fbfd766a2",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 46",
+          "firstSix": "In patients currently on statins and",
+          "sha256": "a96c8e86e974041bd22c0cab478fa935dab0c232ddec2ccd2b66ff1297d999da"
+        }
+      ]
+    },
+    "study/27s/row/cda7de37b866a879cc47@cda7de37b866a879cc47bcd1946d37df4aee4a2504df5673b9d35b65d2eb4f0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "When dementia-level cognitive impairment is present",
+      "sha256": "7d0e2a01adf38ffbb9d48191f1a343809f36ce671fc254c8a04a67ad37284f97",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 374",
+          "firstSix": "Cognition Cognitive impairment dementia or history",
+          "sha256": "6d0cd43406624a78718cfac4b599aebf801ec4b121a1c378405dc29ae8154911"
+        }
+      ]
+    },
+    "study/27s/row/d54fcd303ff351e7b97c@866cf94fdb2c4a516942460b8df4877e5f460e3259951f0eb55efc3eba6375e2": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "Emerging data suggest that glucagon-like polypeptide",
+      "sha256": "c5da98894eccc74655a6d00f7e3bf6fcc79ed601d3d69acc241813220c1ba33e"
+    },
+    "study/27s/row/d54fcd303ff351e7b97c@97e34b8fc84140495576cf88441ed6e9add25ec6c2cacf9cf239b948adafee98": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "Emerging data suggest that glucagon-like polypeptide",
+      "sha256": "c5da98894eccc74655a6d00f7e3bf6fcc79ed601d3d69acc241813220c1ba33e"
+    },
+    "study/27s/row/d54fcd303ff351e7b97c@f417c75083f5bc359800fefcaa376dc25d8fe8d3e31999be9c1b284ac7f6066c": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "Emerging data suggest that glucagon-like polypeptide",
+      "sha256": "c5da98894eccc74655a6d00f7e3bf6fcc79ed601d3d69acc241813220c1ba33e"
+    },
+    "study/27s/row/e8d09c39cff266886000@e8d09c39cff266886000aad4cb546660c3c051339799786ea14ce09fd3e84154": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "When an older adult has lost",
+      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 373",
+          "firstSix": "Weight and muscle mass Weight loss",
+          "sha256": "4db05635c53319268693716a29c0ed5df722d7a5f08e75e58c2e4b73a1989c30"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 373",
+          "firstSix": "Furthermore weight loss preceding surgery increases",
+          "sha256": "c18a4f57fcdea24d426336ab8031df0c03687a25dd8b277518a2b38a217b3582"
+        }
+      ]
+    },
+    "study/27s/row/f1ce2be25cff7b843e2c@f1ce2be25cff7b843e2c0fae1ea375516a826ccf8260ffba0d8a9692b870c305": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For patients undergoing elevated-risk NCS with",
+      "sha256": "cb69986a580932776a2dd8c024ff4a3da1e65334a6bd964d0344e4f29661386f",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "יש צורך מבחן מאמץ פרמקולוגי עם",
+          "sha256": "f6d9f27d38f45ac1e9f8cb9e5b1ac8644fb17004c223c81aaa2eb3b95decfea3"
+        }
+      ]
+    },
+    "study/27s/row/faea8faadc4c513939e9@faea8faadc4c513939e973ba3c0e8886683ce6690dc671bd4553ecd11327a2e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "עליה ב V/Q mismatch ולכן עליה",
+          "sha256": "8b4583d3a606db271a66596ba9da99ce7b0022d333e9d1e048789563110189f2"
+        }
+      ]
+    },
+    "study/27s/sentence/0336428a04344e0115d9@0336428a04344e0115d97d9d2fd36130f9c18e8dcc8b0918f164130bc08a281d": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "In patients with known CVD symptoms",
+      "sha256": "25de0281223546a1a7ffe5533c522f32ff459b9239583d6082c00c3289f2b890"
+    },
+    "study/27s/sentence/07671f63a1546f0a26db@07671f63a1546f0a26db28bef813865b54b06d7e8ebdc2e6da49c487bf723d82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "The phenotypic frailty scale is more",
+      "sha256": "13b06e837dd5e09704d59ff0a6cd2c37f5ea2d31b8525d2ce1dcb7f371508d34"
+    },
+    "study/27s/sentence/088113ba82f710423988@088113ba82f710423988310317bd13971b5ccabdfba8e77448f59231de96bbe0": {
+      "source": "Harrison 22e",
+      "locator": "p. 953",
+      "firstSix": "Thromboprophylaxis after elective hip or knee",
+      "sha256": "45b7ad35f9b702e465fb62d092dcae310411a6aa6ec55cc24fb0957bf1ffcad3"
+    },
+    "study/27s/sentence/094b0bbe37cc494db99c@094b0bbe37cc494db99ca2d116818a7a7f7f3aec3baf8c50e8bd7e0141879dd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "A detailed pulmonary and occupational exposure",
+      "sha256": "9fe4dc3851555f0c99e51f75a501243319f09884b410fe8fde1fa37523005e05",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 375",
+          "firstSix": "Because neurologic events that may impair",
+          "sha256": "86f01e9a79322ec7680b7c66467476dbe2ff74645d9d30b5e505ee265020b9ac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 375",
+          "firstSix": "Besides patient-related risk factors such as",
+          "sha256": "501c05517ff1ab18b93f63488d15670ba51df274551c8a060859814c1d113176"
+        }
+      ]
+    },
+    "study/27s/sentence/0c410cb1e5ce8ec5a775@0c410cb1e5ce8ec5a7758ab79e8041b4d45e06c258a053c9b1331adbdb62193d": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "In patients with non left main",
+      "sha256": "6fa4b693e62ef78eabe41d567e715bc9c56c3e20e546420cddc536c9f6b9efe7"
+    },
+    "study/27s/sentence/0efd41b5ec38ae72ce8a@0efd41b5ec38ae72ce8adb33796ed4cf6d4c0db244054abd737a443177ed6e00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Emergency Surgeries While emergency surgeries are",
+      "sha256": "cf7913a99f50bbc60711c42c5e76ae66556792c114df352adb4ede07f5dbcc6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 376",
+          "firstSix": "The identical surgical disease in the",
+          "sha256": "453238f53652c0cf2fc89886794fc2e64eb446033b42c89ac086411cc3163872"
+        }
+      ]
+    },
+    "study/27s/sentence/117c9015f170b93805ab@117c9015f170b93805ab1185b8f0b880a03fe03fe936c644ae957d21d2a1410a": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "In patients with suspected type 2",
+      "sha256": "396d5d2d19a184840d0384fc20afd87a208c90a2c21a689458345e7db87756ca"
+    },
+    "study/27s/sentence/133e3a44a5111b8c532f@133e3a44a5111b8c532f491ae002456e9998a31925bfce2e2c74c0ea823e34cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "If an older adult being considered",
+      "sha256": "f3ee0efe3160efe1dd216d16d3678f04357b429879266c089d07e0916773d750"
+    },
+    "study/27s/sentence/1533ffc15136c39222b9@1533ffc15136c39222b98f6df9256e0d489d7960bfb8888c0975eeeb5c58eabd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Many trials examining the efficacy of",
+      "sha256": "25d6cbb372ab3d1eda9d9648e18f289e7ae2100abb785e5f8e5da53e19c2144d"
+    },
+    "study/27s/sentence/1666596a7b649f15d3d8@1666596a7b649f15d3d84a6cf4f4fde203a22280cc5b53d0569610b8a6f45d4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "However age is associated with a",
+      "sha256": "1d2d4b32528c2d1d1608b75ca207f1c9228da435dd5abf6c75d283c731b07ff1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 371",
+          "firstSix": "Older adults are a distinctly vulnerable",
+          "sha256": "daf435a20439c20a5cef735382034285f34fb4f41e94bac6257c206ac151052c"
+        }
+      ]
+    },
+    "study/27s/sentence/174e07549afda1d584ee@174e07549afda1d584ee34df34250fc67fa47809e74f95bd5fea3c7f7cd20d1b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3909",
+      "firstSix": "Oral hypoglycemic agonists should not be",
+      "sha256": "9d1b38a93a4a8f960c28dfabad2e484c04ae68d512dcab173e3a238d06274a92"
+    },
+    "study/27s/sentence/1a7b919e968127f8f587@1a7b919e968127f8f587ce54f8e9950ca66262924643445aaab0376d45399e12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "The phenotypic frailty scale is more",
+      "sha256": "13b06e837dd5e09704d59ff0a6cd2c37f5ea2d31b8525d2ce1dcb7f371508d34"
+    },
+    "study/27s/sentence/1bc827a43be921962e1e@1bc827a43be921962e1e37d1052f195df9a35bbbb5896d2088aec222ba6c9862": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "The shoulder is tender to palpation",
+      "sha256": "e08db9b357058041a0f4891703d3ecc38427f981a7aa69df2d89efae537a26d5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2974",
+          "firstSix": "Night pain is often present in",
+          "sha256": "2f6284970b8153081589a24c5b43fe5d5922e70be0ce63e16ddf9a3d97a0561c"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Adhesive Capsulitis ד",
+          "sha256": "babcee92316ab52c76db04255a9ca31291e062f6f42f5bca75d0a29b30e2a527"
+        }
+      ]
+    },
+    "study/27s/sentence/1dc45738a00735aacb5a@1dc45738a00735aacb5a3fe77b5fad7a879ab9361dd4bd6e3d63a5df483f57d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "If the INR is typically kept",
+      "sha256": "a01fbd2e21e091ec17a707df266f1765ca6dde9c074936be48c59c8e1b39896b"
+    },
+    "study/27s/sentence/1fd062538f8e1962ba1e@1fd062538f8e1962ba1e611510f50ff8cb93a7d6fa2e03b3fa9cb7dc3ea52ab1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Preoperative risk factors are a better",
+      "sha256": "ddc7d22b235f46e29bf3f3ae792262ef1744c054bebd17f9c62f78bf97211819"
+    },
+    "study/27s/sentence/1fd0d90effc6b4d049e1@1fd0d90effc6b4d049e121fda177a84a3f9a74bcfadbfc9aced1b8f12424eafd": {
+      "source": "Harrison 22e",
+      "locator": "p. 3905",
+      "firstSix": "Based on the presence of none",
+      "sha256": "38619a7db23d48322b043056d39c3db1975901724272987805584ac909b17a6c"
+    },
+    "study/27s/sentence/212e6e830d7e331e1989@212e6e830d7e331e198948d8f31edec0bd01246ff2621a4caec97d838acc1ff5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "In patients without documented CAD surveillance",
+      "sha256": "67f02a833e90d5a23d2912405d91a02253dddc619c0ef8daf51e663a05ce2dc4"
+    },
+    "study/27s/sentence/22ade2d9234bb4814a31@22ade2d9234bb4814a312216b4ceec72556e447d6b065050ad7da8ee1cbc704f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "An acute increase in volume eg",
+      "sha256": "6d53cfb54deb7e951191bdb24a3dcdbc7654541a0cc790c1b92919bd2291cfbe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 374",
+          "firstSix": "Conversely an acute loss of intravascular",
+          "sha256": "fcf5c0e3359ed12b51a205335a3c9f78941cc1b6385e8abccbf6da1e540ffe7b"
+        }
+      ]
+    },
+    "study/27s/sentence/288a6f13fe5852edd775@288a6f13fe5852edd775b5febdb28f0ec160d798b330161cca3e7bcf31b689c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Behaviors can often be controlled with",
+      "sha256": "b6a68fd0a63de3addb4064ecd876379c118dd842be1eba903a8a81e1be99158e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 378",
+          "firstSix": "Optimize physical environment eg sleep hygiene",
+          "sha256": "a5d3e4e9b6ecf3d80b6cd52ac70ec157f82b9827113aa7afe075618122b73578"
+        }
+      ]
+    },
+    "study/27s/sentence/28d8c7aff52db2ad114f@28d8c7aff52db2ad114f480bba6c22879a126caf210a6f5074691ffcf4d569ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 3909",
+      "firstSix": "Serum albumin 3.5 g/dL 9",
+      "sha256": "cfddbab0ecf60bc935442d2efe992d20795de3e5cd916b4ca05d55e1849ba117"
+    },
+    "study/27s/sentence/29e6f26b27ba46a9a2ea@29e6f26b27ba46a9a2ea8b6dd3a7c5b495c450e38a3973c08f0edcf2f65e6681": {
+      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml",
+      "locator": "section: 5.1. Key New Recommendations",
+      "firstSix": "The use of B-type natriuretic peptide",
+      "sha256": "d939f420a87eaac59e0eba5a814c8f0a384b073f1e3c0a939e297d9148e58ac8"
+    },
+    "study/27s/sentence/2b1331cf16e392d20214@2b1331cf16e392d202147d94284bb8400a9c5a1e9df465a0b638e840cf316628": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "The International Study of Postoperative Cognitive",
+      "sha256": "29a4bf3f4a2bf0babdd5c6ef228bcf7417180026ffb7a568025311f027f0f202"
+    },
+    "study/27s/sentence/2c9c082a945aacd3b3ef@2c9c082a945aacd3b3ef2b055e22af7d50742f39d1854aee6fae34fe8954185d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Lower-potency drugs such as chlorpromazine and",
+      "sha256": "8b3c2b3b6bd8230c4c40c1184e6f075f8c77bf9cde5c82d438c57dc2e2f3a0dd"
+    },
+    "study/27s/sentence/30bdc6a0189a5ae0c616@30bdc6a0189a5ae0c616248be511320690b19eae37b645926f26ce2e4dd61e85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Postoperative cerebral infarcts many subclinical are",
+      "sha256": "b77754bf13f9b161174d9981ccba0b96b7cf6c735f80392231cb4214348e0bad"
+    },
+    "study/27s/sentence/344ad23fefa96a155f4e@344ad23fefa96a155f4e84ebefa592ceea3edd6102151890901d70d703dfcd58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "POSTOPERATIVE MANAGEMENT Postoperative management includes the",
+      "sha256": "cdf869d62509978d9a4b7058fa8ee9220c48cab2d2b21cf2777660e895f89472"
+    },
+    "study/27s/sentence/359b770d1f845979896f@359b770d1f845979896f4791f8bbe28a65d8c95756495582b0b8a0964b9a72d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "Several meta-analyses have shown that rates",
+      "sha256": "991fa34427f8caf2e2700f537f86f4269cc62f5339a05fea698a8ed4c949b86f"
+    },
+    "study/27s/sentence/3c485ce2f394620392d7@3c485ce2f394620392d7593d0aa8d8cdb624d8859b170d7f61e6a8559b78cf55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 377",
+      "firstSix": "TABLE 27-4 ACS NSQIP Ø/AGS BEST",
+      "sha256": "6f868d22b4b40c19881b3e7118c29b2323ff4b90eff37f7b773044a2fd71a264"
+    },
+    "study/27s/sentence/3cba25c934e58045d5ee@3cba25c934e58045d5ee562e82aae3cfa5aadd8f82d85737b891ebbc77fb2d65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Can you get out of bed",
+      "sha256": "ca7aee7b0aad6ba9ac663b9bc67d6d77b7728b7318d497737192b160e2e380ee",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 374",
+          "firstSix": "If an older adult being considered",
+          "sha256": "f3ee0efe3160efe1dd216d16d3678f04357b429879266c089d07e0916773d750"
+        }
+      ]
+    },
+    "study/27s/sentence/3f4c23bd7c21a43c765c@3f4c23bd7c21a43c765c544fe917686f0d789ce62f37386b92a800ce773ebc58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Once the preoperative risk factors are",
+      "sha256": "fe43bb5498b0e47122c7862cf57499e08b1f3bb7fdeeb5e0aff65c5152ddfa0c",
+      "also": [
+        {
+          "source": "guidelines/PubMed-34928310-Li-2022-JAMA-RAGA-regional-vs-general-hip-fracture-delirium-abstract.txt",
+          "locator": "section: CONCLUSIONS AND RELEVANCE",
+          "firstSix": "In patients aged 65 years and",
+          "sha256": "37308bc47f6bd7b90e5ced62780e82b39b8e85f4c323c781e3bf7368419df34d"
+        }
+      ]
+    },
+    "study/27s/sentence/43d47430592e747a8436@43d47430592e747a8436ea15751d8e1166f91644ac9a8d359de329643e922dd9": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "יש צורך מבחן מאמץ פרמקולוגי עם",
+      "sha256": "f6d9f27d38f45ac1e9f8cb9e5b1ac8644fb17004c223c81aaa2eb3b95decfea3",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "Functional capacity of 4 METs eg",
+          "sha256": "6290103b312803d371ddbead91cc2b0d2e8d15e279af058efb111de3409e6866"
+        }
+      ]
+    },
+    "study/27s/sentence/4757764623ff9ae22507@4757764623ff9ae22507471f3d3ea6657f426080e542d72d073d41998d7e9cb7": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "The risk of perioperative stent thrombosis",
+      "sha256": "a61104a8cfc3e3d46ecb1d35f93bc26d0f9fbe92086d080e5838f1242f3362a6"
+    },
+    "study/27s/sentence/49319eebec26137edf4b@49319eebec26137edf4b23e5d42b76f8909effef3f1854317778ad1db95db0e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1346",
+      "firstSix": "However for older patients who are",
+      "sha256": "bcf091ad928bc5ed130280678775c420c384465d5cd423809cac0b0ae5303104"
+    },
+    "study/27s/sentence/4961f9f6f31f2d02e99d@4961f9f6f31f2d02e99dc510d85be23b1a37df4830e9415fc0af277c20199df5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Sustained ventricular tachycardia with or without",
+      "sha256": "c20346c7c74741660a38e9730d027a148e7b7d552f2e15debb29f5f44709770f"
+    },
+    "study/27s/sentence/4b163195f2c1522321e2@4b163195f2c1522321e2ca346e8061ca35a8e3533234610f8a85da6532c8b6f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Once the preoperative risk factors are",
+      "sha256": "fe43bb5498b0e47122c7862cf57499e08b1f3bb7fdeeb5e0aff65c5152ddfa0c"
+    },
+    "study/27s/sentence/4f594c5c20ec9f0aa3dd@4f594c5c20ec9f0aa3ddd6bb8603499e8d2eba7551b57d00952de6ff91cf14d2": {
+      "source": "guidelines/PMC5901697-AGS-2015-postoperative-delirium-guideline-fulltext.xml",
+      "locator": "section: XII. Antipsychotics in the Setting of Severe Agitation",
+      "firstSix": "RecommendationThe prescribing practitioner may use antipsychotics",
+      "sha256": "f1a0f96d0dfee6224ee99fd2e7265cd5e00de5ec67f08ae630b0e6878d6f07b5"
+    },
+    "study/27s/sentence/4f6a22cfd75add11a689@4f6a22cfd75add11a689d629414899d535c64e0970f78a4c6f8903d9a8da2d63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "The greatest period of risk for",
+      "sha256": "837cdbcf1ec0b18c0852a8318610bb7a30b1fad7968964998f4a7783315fb494"
+    },
+    "study/27s/sentence/50cf3d01671e353b539b@50cf3d01671e353b539bff04d15380c075ddae997f803bc0be4c550ee179471c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "a AGONISTS Based on the results",
+      "sha256": "04c332ddd86618607872dc74f8943702e1b0f42ca2981f0446487d0580719568"
+    },
+    "study/27s/sentence/54976f8b46c8e39a4582@54976f8b46c8e39a4582a6f347537d4e4ee787d4172552a49ebff8fd29423688": {
+      "source": "Harrison 22e",
+      "locator": "p. 3909",
+      "firstSix": "Preoperative spirometry and chest radiography should",
+      "sha256": "d2f3e71356d3abe17f4da4bbb4c4444eafc482d7674a1e65d3a6d360d2abfe69"
+    },
+    "study/27s/sentence/5579644b975a4884259c@5579644b975a4884259c32f92001149c8b927468d050405fa48e3afc39dda8a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "These changes subsequently make the ventricle",
+      "sha256": "10dbc1e5557deae280a4b010797f2399b315f84152e8d5fa9e501cdc4efe7ca9"
+    },
+    "study/27s/sentence/56c3148e2f90a89279aa@56c3148e2f90a89279aac055abb512ac535ff81c042127fc0e6c946446e78b68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "A cumulative score greater than or",
+      "sha256": "703a1f789e65842b4fc5c99c0824daa3cf1e3dce6b23b0780065bb046b8e757b"
+    },
+    "study/27s/sentence/56fd9fc0074b8e55376a@56fd9fc0074b8e55376ae8482210a4875d8706326824763816016d562309305f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Small trials have demonstrated that administering",
+      "sha256": "859bd942aae0b0d53066afbd0ef0555cb4622be6eb236fdb130bb629339ffb5a"
+    },
+    "study/27s/sentence/5871a7634a78c624da84@5871a7634a78c624da845d330987ec0fa5dea8207cbe97e5d2a935ef3a28e736": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If delirium is secondary to alcohol",
+      "sha256": "a70b0933920d065b3bfb5cb20a91d3044d8c95e4f30f65dc10d313e79da6a65a"
+    },
+    "study/27s/sentence/5936507c8626a28ca1b0@5936507c8626a28ca1b0f6e4ca40592673d035df864db621dbbf880ea18f5303": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7"
+    },
+    "study/27s/sentence/5c899ecb716482a7fed5@5c899ecb716482a7fed5a1a4f41f64b7e7c3d6a21875b7ee165a14b42349189b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "Postoperative delirium FRAIL Scale 5 domains",
+      "sha256": "1a3b7b03405f73ff32532339b196c03fe171a2023539d2d632fc50969831a665",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 373",
+          "firstSix": "Predictive for mortality and complications in",
+          "sha256": "b79107a31a481a592eaa1993c4311a4b4f5443c6650a947326a8d424b2dc0ef7"
+        }
+      ]
+    },
+    "study/27s/sentence/5df025016f1f138b783d@5df025016f1f138b783d8a8312dcc3ede8359413cb8a23da7ffffc887d09a19c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "Patients with moderate or greater 4",
+      "sha256": "ee8245015b807a97921d0b9f9cc19eb681346143978a300c68b9ebc2c0107660"
+    },
+    "study/27s/sentence/5f817b8608f693702081@5f817b8608f6937020813f8e146ab6e8bded7aa7d52fb15b38502467a3a3e538": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Shorter-term goals such as the quality",
+      "sha256": "c9342f571c61bc42fffb3402d9ca30ed82b818fad0642647a23e64e52aa48fe0"
+    },
+    "study/27s/sentence/61f5e97f533c100fb4ef@61f5e97f533c100fb4ef177368d3020ec1d7d8b9494224476938571b80439c11": {
+      "source": "Harrison 22e",
+      "locator": "p. 3905",
+      "firstSix": "The RCRI relies on the presence",
+      "sha256": "f1e1d50062930ee857cca89ab3c70ba69449308da3817ae19c8135c48bdf61ed",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "קריאטינין2 ד",
+          "sha256": "ad0994ec723e8fa60f354bcf2e73672ef0e8255d9bdfb8c526355636107160be"
+        }
+      ]
+    },
+    "study/27s/sentence/6380a1e9b5edc278ef48@6380a1e9b5edc278ef4874b96400e6217f980186fdd1d9dc981c750b3b0842cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "An estimated 25 to 30 of",
+      "sha256": "6b734713487c707a9d0a35b5939232a199a887366b4ea26a9682721b581342cd"
+    },
+    "study/27s/sentence/6882a2ae729d783578c5@6882a2ae729d783578c55093ef2d03d64c57f08a06164b4c495ea5e2a02c6cab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "If the INR is excessive a",
+      "sha256": "460c32226dd17282f5ba3930b02301fc5fb7d85dbe0452e0de80c16acec21b45"
+    },
+    "study/27s/sentence/69708dab4ab7aeb9b8c4@69708dab4ab7aeb9b8c4279f4ff8c244a872e09ebebe1a0b34739dc75e997dc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "The left ventricular ejection fraction LVEF",
+      "sha256": "ac8d74bbb8109877cd0724bfe1aca4b28fd4ad74021792e5e03f20c48452cb16",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 375",
+          "firstSix": "The risk of MACE is also",
+          "sha256": "f4f7a349da2048dc856a62fff050147fa347e8c2e9fac0fcb4a8707d64d47c7a"
+        }
+      ]
+    },
+    "study/27s/sentence/6c26950a80f5ef5cf88a@6c26950a80f5ef5cf88a186aa172da26eda58de9787ac16c66fe3e903acd4077": {
+      "source": "Hazzard 8e",
+      "locator": "p. 378",
+      "firstSix": "Geriatric 5 Ms Age-friendly health systems",
+      "sha256": "99698f07a7ab0a99d4f78bdc264216f0ad8b99689657b402f137363214744ade"
+    },
+    "study/27s/sentence/6ce25c37ecd530368527@6ce25c37ecd53036852752a600366f9e020f6627fc20c489744df1660ad6bd91": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "ביצועgallbladder drainage 40",
+      "sha256": "6b3dbddc833e5e85370251d6dc7c184339647845012c720d26173c6802a573c8",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "בת92 סיעודית וסובלת מדמנציה מתקדמת אושפזה",
+          "sha256": "630922884944c240cd29be7f633f81a0164d31ccb603602e89dccd17320bd755"
+        }
+      ]
+    },
+    "study/27s/sentence/6e0fc80dafe825f5dbc6@6e0fc80dafe825f5dbc62450b0bfc72afe74ff82da382dc40adc773a922dbcd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Risk factors included older age greater",
+      "sha256": "8e77757fcc7fe6fb02b2d9b76460dcb72e92bd017f2b991cf36278fc9a0308e4"
+    },
+    "study/27s/sentence/76ccd66720e7565762af@76ccd66720e7565762af716e654c7ade80ecf1530a67c8426cdbf33c4507f322": {
+      "source": "Hazzard 8e",
+      "locator": "p. 372",
+      "firstSix": "Despite increased physiological vulnerabilities the demand",
+      "sha256": "f1b2041f5fcbb14e8870695cf2f417cd48acecc32e36a9d0f799391b737371c4"
+    },
+    "study/27s/sentence/8353452b433b16538dd1@8353452b433b16538dd1359afb6fdfad0f1658137ace7691f58038f4b0ceae65": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "בן 71 יממה לאחר ניתוח עקב",
+      "sha256": "08d0321ebe1c182cbe836e8cbdbbece75172930db48cb699a5a0edf87d2929d1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Recent surgery and/or trauma 2",
+          "sha256": "f03558377a5537b93fe505abb26c3eda0a8b7e03bdee8f46d4a023ed1ad54450"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "previous 6 mo 3 Previous deep",
+          "sha256": "2220cfa700f2fb282622cf41d861068e7dddff0141a887b3241ad539926efe5f"
+        }
+      ]
+    },
+    "study/27s/sentence/85548ec3ee3a506daf13@85548ec3ee3a506daf1346bddb8a0f2c9b99109831e03b7046602d089275da43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "The Mini Nutritional Assessment MNA is",
+      "sha256": "44d9434ecc941531781002c4e7de3d0f5c6c41f10c5214099ea02093926a62d2"
+    },
+    "study/27s/sentence/867700fedf8cf7b73381@867700fedf8cf7b73381521a3b0c77c210b6eeeadc6767d9a1f3492160e3f8ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "The management of anticoagulants prior to",
+      "sha256": "66e0ca986c6dbc594ba698ddd3f2471002a328293ad5d57449e009e608c3c9a5"
+    },
+    "study/27s/sentence/88c8ede9b5690cbc0b36@88c8ede9b5690cbc0b36e378b70f9eaf050c814b6cdfff2c3c9d03572201cbba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "Weakly to moderately discriminative for mortality",
+      "sha256": "9abc41594b1c394bbdd95148655c6308e2b7792a50ac9694f086f09a1a719905",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 373",
+          "firstSix": "The phenotypic frailty scale is more",
+          "sha256": "13b06e837dd5e09704d59ff0a6cd2c37f5ea2d31b8525d2ce1dcb7f371508d34"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 379",
+          "firstSix": "Interestingly the Clinical Frailty Scale is",
+          "sha256": "fdf956ee277825b356bebf3caeea98a3f9360c1129bc6c422f4878fefd3dd455"
+        }
+      ]
+    },
+    "study/27s/sentence/8b4e9c35759a5e3118ba@8b4e9c35759a5e3118ba7c5971253fd4a76a1a6d19f7e7850264edc4d27fa13d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Older adults are more susceptible to",
+      "sha256": "d1178b19dd8be56417537c971d4f4680a1d2a1d1a4d4f65e104b888468862749",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 376",
+          "firstSix": "Certain medications and use of contrast",
+          "sha256": "e7e64347f9b453eb34aa13b86a5f9d4dcef2a54ecd2f26c4d5b3bd46167bcbf6"
+        }
+      ]
+    },
+    "study/27s/sentence/8cbc2b03bff2bb860724@8cbc2b03bff2bb8607240b5582cdeceb02858af2decab1742e4b9a157554c1c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2975",
+      "firstSix": "Physical therapy provides the foundation of",
+      "sha256": "3cb92d85d0de8230a6e54f428baead177c5f63f936ee26f07e1eb3db5ed89b5c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2974",
+          "firstSix": "In most patients the condition improves",
+          "sha256": "bd2cce3ecbb480300deec5a176d460c6d6fe76ab7fb18b643113398c3e68d4d3"
+        }
+      ]
+    },
+    "study/27s/sentence/8facb626b664e1b69864@8facb626b664e1b6986451210b7b429c65644dfbf5e1361394a33d2cc13c0ac9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3905",
+      "firstSix": "The RCRI relies on the presence",
+      "sha256": "f1e1d50062930ee857cca89ab3c70ba69449308da3817ae19c8135c48bdf61ed",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "קריאטינין2 ד",
+          "sha256": "ad0994ec723e8fa60f354bcf2e73672ef0e8255d9bdfb8c526355636107160be"
+        }
+      ]
+    },
+    "study/27s/sentence/91e431423cbd81088e1d@91e431423cbd81088e1d79290a3b76a41d157e9f1584ef5ab52bfa898f9215c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Period of Risk Anesthesia is generally",
+      "sha256": "8e04fe3a769b71a478027d538236a3695341506037624311b80dcbc62d7673b8"
+    },
+    "study/27s/sentence/92eaee6a4ffe8304b55f@92eaee6a4ffe8304b55f7082e32c9b473416523d51c0687421f2f87dce3244a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Prophylactic use of antiarrhythmics other than",
+      "sha256": "308cd7e00533779a23fbc297e4c5bdbe1bbaaffe87bd7f9ccd23524b4b3dcc3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 380",
+          "firstSix": "The prophylactic use of a β-blocker",
+          "sha256": "51f18e99c91c4ce96bda7a984eb8a76b17d4ffc686f5d68fb4cc924d22011dfa"
+        }
+      ]
+    },
+    "study/27s/sentence/93ebfc2b17c62d77e39d@93ebfc2b17c62d77e39d81e59a57620c68d7dcb7bccc68d1eec9e01a8064702d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Postoperative pneumonia in older patients is",
+      "sha256": "bd40282993a893a32fc1eb75ffdff566d7408cdff291e998b497b4c39f4a7ede"
+    },
+    "study/27s/sentence/969af6ea3eb5b5ff7a14@969af6ea3eb5b5ff7a1475ee7e1b5c808bf1c0898e4727188060a3b21a6206dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "The age-associated reduction in skeletal muscle",
+      "sha256": "546934b7aac5539d7ac1ab8cbda9a41a06e2a74c9f4ef7141a75c7c530da287f"
+    },
+    "study/27s/sentence/9f81a284a67a1279aca3@9f81a284a67a1279aca3e99878ecf3c38100ef5961ec5c9ce27794324bb2228b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Therefore clinicians should be aware that",
+      "sha256": "50db13c6b6822c9e33f38aae41d7b0bc5ea49228e8a25773a5c6cbc583f995ec"
+    },
+    "study/27s/sentence/a12cd165d5bc837b241e@a12cd165d5bc837b241e1cc51e49937cafe9b2d642d93b9661b65be9d3f6da2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "When cardiac risk measures such as",
+      "sha256": "c2a3a8bbaa1af93229a77f9e35001c8b734651533225766cb3ef2435a8d30859"
+    },
+    "study/27s/sentence/a147856522e54fc8eea9@a147856522e54fc8eea904dde64d65ab2d2fd80a30f2d58686eb2321e9b047b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1346",
+      "firstSix": "Percutaneous cholecystostomy drainage is an effective",
+      "sha256": "74b4ecfa18128a654821c5510217ef3acb1007b0b8398ae85dc9cedfb3f448fd"
+    },
+    "study/27s/sentence/a283d1f85f9e104d9db9@a283d1f85f9e104d9db96b1a2dda73d6ba7886d708ea3b57c0bd5147b7c77dfd": {
+      "source": "guidelines/PubMed-37824153-Carson-2023-JAMA-AABB-red-cell-transfusion-guideline-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "In accordance with the restrictive strategy",
+      "sha256": "09821ec44a02ad59af5e81e4d1702234f2821c102fba596702f1d5d1919b7a72"
+    },
+    "study/27s/sentence/a4cd1fa7de0733dbc513@a4cd1fa7de0733dbc513c82a49015672109185206eaa74409e0e908eb0037fe3": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "Treatment with vitamin K should be",
+      "sha256": "80358111b6d0d194e5ca4b0dc368d2ab12585037eba9bd9c8369eaac6de6c5c4"
+    },
+    "study/27s/sentence/a630ec2c3c4c414679b9@a630ec2c3c4c414679b9b04104c2e4bc8baf3a08f5dd4c017f20958ada3c292a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "Obese older adults should also be",
+      "sha256": "410dbf0b0bcb70a00b1b532599e78f8fd6fb0d67f7a3f55e9355085362493194",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 373",
+          "firstSix": "This prevalence increases to a staggering",
+          "sha256": "cc42dba7a94b27062616e8383fd5e0d2dcea6b9ee24cae601d7ad7d183cc220c"
+        }
+      ]
+    },
+    "study/27s/sentence/a9ffdc64336111a252a8@a9ffdc64336111a252a808430d53d569db80b8ccb1b8283716fa3d7a711b2966": {
+      "source": "Hazzard 8e",
+      "locator": "p. 377",
+      "firstSix": "All available data should be gathered",
+      "sha256": "839b16d66cc64ca1f2186fa6c36139dcf9630a37c142ee5ebd15544cd9bd71f7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 377",
+          "firstSix": "Planning for a potential ostomy is",
+          "sha256": "7387ea84ce8b9f0dc4b715f7fa5f266ea3a184f6dd64fd49a78d94f07aebca97"
+        }
+      ]
+    },
+    "study/27s/sentence/aa83a958269696acc8f7@aa83a958269696acc8f75af1680b105dd27025afc96015aebdffa9f5c3f5fe9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 372",
+      "firstSix": "When the outcomes for major noncardiac",
+      "sha256": "f55441c9e2cbbc1be44ddc5afa5f3b38834ecf356b97739c6fde1ef27cb98625"
+    },
+    "study/27s/sentence/ab49a75e25da0c93b4b0@ab49a75e25da0c93b4b054c29ec4660f938a3ecbe80852d26a37b9d04eb93345": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "An estimated 14 of older patients",
+      "sha256": "f5a17aa07a8dd997dc330bcf863db118bb4394d065f50ffab0cbe1532685ee6b"
+    },
+    "study/27s/sentence/abb201a75d682eacd4b9@abb201a75d682eacd4b927b91e0b5729f1e505a57cf60d5fba6ccaa69c945382": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "Prediction of longer-term outcomes up to",
+      "sha256": "cd8a5336d11ce75b7ab5522589e78490d1b6fd0f6e0359606acc2225f13dd600",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 373",
+          "firstSix": "Prediction of longer-term outcomes up to",
+          "sha256": "cd8a5336d11ce75b7ab5522589e78490d1b6fd0f6e0359606acc2225f13dd600"
+        }
+      ]
+    },
+    "study/27s/sentence/ad23a12071a08029ae57@ad23a12071a08029ae578a62f797adc49d0e04c31a300ce85138421bddab1773": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Elective surgery is best avoided for",
+      "sha256": "89c60a7bdb72ed4c6a841f717b116134843721bfcce724f16f77c9294e5e935b"
+    },
+    "study/27s/sentence/b14ed075c121691d746c@b14ed075c121691d746c57daa22729b6fe4c9332bb1edb703f6b429d5463d28a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3909",
+      "firstSix": "Practice guidelines advocate a target glucose",
+      "sha256": "3a1934f2a6a8d110b2ff5a17d179497404b6a3bd4a7f2fee4f574c9a5704b9ef"
+    },
+    "study/27s/sentence/b1fd57547c8976653561@b1fd57547c897665356155e1451c16695eaf59ea0ac00d92fcbc844d80b366fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Transfusions should be reserved for patients",
+      "sha256": "c8cbcc90371fc5f4cce501db6d24ac4ee84946d894525bc68aede1d476668280"
+    },
+    "study/27s/sentence/b40a9d9d2a8b0d74516d@b40a9d9d2a8b0d74516d1402834c8e5a8782c1d436e697705ffcb31520f6a4c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "ORAL ANTIPLATELET AGENTS The 4 to",
+      "sha256": "232db6d32c1eb2d8fba1a0ffa036207c9aa51b36bf40726de1c0bce1d925250b"
+    },
+    "study/27s/sentence/b6e21be29e7b0ccf15d0@b6e21be29e7b0ccf15d0f8a3522e0ca67f6690d6c7814deb48f34741bf3b23c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Immobilization 3 d 3",
+      "sha256": "f18846d26598b05507f993d428cf303d6aeda3e46f0ce2a22c261256ad1c6270",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Age 70 y 1",
+          "sha256": "894cc0e52ec141e05b6c2fe865ba52071b2d35b477ca90454fa922be2a579296"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "A cumulative score greater than or",
+          "sha256": "703a1f789e65842b4fc5c99c0824daa3cf1e3dce6b23b0780065bb046b8e757b"
+        }
+      ]
+    },
+    "study/27s/sentence/bd1b6b98c875b79dc5eb@bd1b6b98c875b79dc5eb767cd7bb4fd4a3eb3c41cdbb7520f01aabdf6c1828f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "study/27s/sentence/beb92b5a96a28a4a1edd@beb92b5a96a28a4a1edd16b2993696dba725d9ce4bd547fcb5448d13c6921728": {
+      "source": "Harrison 22e",
+      "locator": "p. 3905",
+      "firstSix": "The RCRI relies on the presence",
+      "sha256": "f1e1d50062930ee857cca89ab3c70ba69449308da3817ae19c8135c48bdf61ed"
+    },
+    "study/27s/sentence/bed8c64823b98a2dd37c@bed8c64823b98a2dd37c0b885033ac85ee06b9081e28ca67e089d2646cd38803": {
+      "source": "Harrison 22e",
+      "locator": "p. 3909",
+      "firstSix": "Perioperative hyperglycemia should be treated with",
+      "sha256": "91a78371bb8d40a39a35cb33e8d0649d7824aa176856aa0337a8c9f0d5afca13"
+    },
+    "study/27s/sentence/bf77dd8218d4433c6463@bf77dd8218d4433c64638b287d610db9e097f3812f9feba837ba114e45e7cbdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "As a rule postoperative myocardial infarctions",
+      "sha256": "9bfe050f91e6489db88b8c2e2d174a28016e0c3cb540bc4008eca5911d06509a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 380",
+          "firstSix": "Therefore when this complication occurs appropriate",
+          "sha256": "8c19c91346bfd7198d2f2a896465295dbfbf836cdca3e710a80a33581c064ceb"
+        }
+      ]
+    },
+    "study/27s/sentence/c1be586032d33266571f@c1be586032d33266571f5595e16a6dd0b8b7957758d5c64d692fdd616e274a01": {
+      "source": "Harrison 22e",
+      "locator": "p. 3909",
+      "firstSix": "Preoperative spirometry and chest radiography should",
+      "sha256": "d2f3e71356d3abe17f4da4bbb4c4444eafc482d7674a1e65d3a6d360d2abfe69"
+    },
+    "study/27s/sentence/c34f2d209bf433a4a96c@c34f2d209bf433a4a96ca0fc2fadac225a8df153bf13fa88f6e2be9463ba9e1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Pharmacologic agents are generally more effective",
+      "sha256": "0ef03098cd10f1951fd5ae1ce9a130758ab778cbcf2c0ceaf8914def32a66c46"
+    },
+    "study/27s/sentence/c4cd200597a97a16413f@c4cd200597a97a16413f36d5289e5f4bb1790f27698856244226782c5aae9cd3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3905",
+      "firstSix": "The RCRI relies on the presence",
+      "sha256": "f1e1d50062930ee857cca89ab3c70ba69449308da3817ae19c8135c48bdf61ed"
+    },
+    "study/27s/sentence/c59757340d49ead1de95@c59757340d49ead1de9509f1b290a26ca6aa23d2fe537295cb04b5f62169171e": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "Patients who develop STEMI after NCS",
+      "sha256": "b91d3d1e1caa5b9a465310aa1dece16476a1e9ca12a305ac44416f57dbb757f1",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 67",
+          "firstSix": "Perioperative STEMI due to acute plaque",
+          "sha256": "8582f6be76bddfdff43837e364367c013d9985f3746388c31d0a7b26da326fb3"
+        }
+      ]
+    },
+    "study/27s/sentence/c78d2e464d86e82325be@c78d2e464d86e82325be58491a3dce7a9dd9dfe2e94181c82696b9fb0bc9fe15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "As a rule delirium fluctuates and",
+      "sha256": "124df496854536cfb608ea21740e6b69124c3622b2f802ff5e62353de4a1adc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 379",
+          "firstSix": "Nursing staff and family members are",
+          "sha256": "dfbe35269e116f6fc5d9324cb8a8493d474c8f1cd224dfbed26ac64079f64f99"
+        }
+      ]
+    },
+    "study/27s/sentence/c948e8f97a228b09170b@c948e8f97a228b09170b5912f396d68e7560ae28f6efc6213d839bdec9675dc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Postoperative delirium An acute confusional state",
+      "sha256": "49e32431ef14fa1a397a00773b5a0e6c80d0f4c35d3d7d7b8dbb2a44e14b0f99"
+    },
+    "study/27s/sentence/ca782cd5e08cfb2f05bb@ca782cd5e08cfb2f05bb121dacbde54104968dfbfed22a2c26092a3d8f015445": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Among orthopedic patients those with adequate",
+      "sha256": "b7840c9eed774c99929c3a5cdff1e531c4125832116ce4b92b0f12b0bec2c638"
+    },
+    "study/27s/sentence/cc839b3b0e43cbf8c6d7@cc839b3b0e43cbf8c6d7c7498ab44bef2827a393eafb2a2ab972ce94f56adfec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 377",
+      "firstSix": "TABLE 27-4 ACS NSQIP Ø/AGS BEST",
+      "sha256": "6f868d22b4b40c19881b3e7118c29b2323ff4b90eff37f7b773044a2fd71a264"
+    },
+    "study/27s/sentence/d22c7dc62978eafbebdd@d22c7dc62978eafbebdd323acb2bc7b0f835ccbe597ca243979af6f89ea77bd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Off-pump coronary artery bypass surgery seems",
+      "sha256": "4e4ef8a0c39071268705e5ac264c6ae31b04e4260a7aac21ac67c3b027000fe4"
+    },
+    "study/27s/sentence/d2a2b03c24ba5fd70eb5@d2a2b03c24ba5fd70eb5b17a370b80e70cdbbdd3ca5dd6e9e3836bda144acf31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 377",
+      "firstSix": "Clinical programs that foster close communication",
+      "sha256": "52327045e4d3f920d54492dd5cf5b6211b7d1ea7f85ca7c441cfca5e8fc4ed12",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 377",
+          "firstSix": "The integration and coordination of care",
+          "sha256": "e9a624404d8238728ada5f0c1e80e706a738dd3be3a321bcc6b221e882cfa4c8"
+        }
+      ]
+    },
+    "study/27s/sentence/d2bfea3ee882ad283789@d2bfea3ee882ad2837895c0d94834ac75682fd555c2872b8f50ceb25b63bd4ab": {
+      "source": "guidelines/PubMed-35964704-Douketis-2022-CHEST-perioperative-antithrombotic-guideline-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A multidisciplinary panel generated 44 guideline",
+      "sha256": "371af6a1c3ff88d1ba566809e7a43a68913379fdc8cd3c1baa40448be3e9f786"
+    },
+    "study/27s/sentence/d7d0c69b8547d134c408@d7d0c69b8547d134c408ff9c4781245d93f38cdabc2632f3364c1ff12841d075": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "יש להפסיק טיפול ב CLOPIDOGREL 5-7",
+      "sha256": "e82ac66acc880274f25318bb41aac3d7129b5f53648a86f82c49d72732951027",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "יש להפסיק טיפול ב CLOPIDOGREL 5-7",
+          "sha256": "e82ac66acc880274f25318bb41aac3d7129b5f53648a86f82c49d72732951027"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 944",
+          "firstSix": "To reduce the risk of bleeding",
+          "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc"
+        }
+      ]
+    },
+    "study/27s/sentence/da64f6ed5da037339ba3@da64f6ed5da037339ba34e86838d0f75f729d27b08db1cc41a03a05d0b90674c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1346",
+      "firstSix": "Timing of intervention is also important",
+      "sha256": "ca3d65986441c7a8ece59be4fb6773b8ad90bb0ee84eafe21991ab821bc9733b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1346",
+          "firstSix": "In addition to intravenous fluids antibiotics",
+          "sha256": "e38857c18a2a237f175247b5e1981ebdeb9617726037e7f21d6a3a9afec167c2"
+        }
+      ]
+    },
+    "study/27s/sentence/dc62fcd508101076c19f@dc62fcd508101076c19fb3e4ba32de5694f19b38b7990d55cbe7d4ce6ca696ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Postoperative arrhythmias are often caused by",
+      "sha256": "8dc3cf43880eed017bf477c643de902329744594fe937ec40f893c029180c2fe"
+    },
+    "study/27s/sentence/de7e47b4a77f054eab4b@de7e47b4a77f054eab4b429329c4abb2aaedde7c3af96e0f7b00c8fc86318060": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Adhesive capsulitis occurs more commonly in",
+      "sha256": "7e52aa650c4b4c252b7f0d68cd90371c42c7472a09102911aa2ddef7eec63643",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2974",
+          "firstSix": "It most often develops in the",
+          "sha256": "4cf4f4726ae7d5b0346aae6258ec4af0ee51682d7a319e86a7f7f9520981fdaa"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2974",
+          "firstSix": "Adhesive capsulitis has been associated with",
+          "sha256": "5f5f0100b08ed1c97164455457d3afdf1e651be0a4d22810b7ea3a5b355730af"
+        }
+      ]
+    },
+    "study/27s/sentence/df8f13ec7fd9356b697b@df8f13ec7fd9356b697b9c1346e771e48fd782f71ecd53353920e150662c4287": {
+      "source": "Harrison 22e",
+      "locator": "p. 3909",
+      "firstSix": "Intensive vs lenient glycemic control in",
+      "sha256": "9610f313b1dba36734a84c6109e10390dd2a49cef32aa421c670b43056eedc83"
+    },
+    "study/27s/sentence/e021cc7dd8e0c5c3884f@e021cc7dd8e0c5c3884f046c7d217dbc24909108793ee083bdd6880e2dcbf44d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Finally postoperative critical pathways involving regimens",
+      "sha256": "928df5be9ad1a2b539a04be5aa9a906825a0a3399b543fa14cd2e2627c6daee0"
+    },
+    "study/27s/sentence/e0eb6e17734b57c35dd9@e0eb6e17734b57c35dd9d7d9ba28e3477e9253aeffa04d0dd10e6e222a4be747": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Anginal pain may be masked by",
+      "sha256": "31f7dddeaeb4319aa8c620d3d1bc2d98f6e79c26fa4e0719878efdb7f52cb228",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 379",
+          "firstSix": "Postoperative ST-segment changes on electrocardiogram ECG",
+          "sha256": "d7d094c501db3a0700c3267bc00fb894aebd6fda5eab019dddc70c07cdde2e59"
+        }
+      ]
+    },
+    "study/27s/sentence/e1a6659b699accaddacd@e1a6659b699accaddacdddbe9ef6f9916a7fcd7f157d58f736d69e584f9b838e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "3906 e 2 5 3 S",
+      "sha256": "beb164a9d8c6f1111338d8388ca2d7d87796255431ecb3e3e8fb90bd1155e3d9"
+    },
+    "study/27s/sentence/e99afb9c3ba3c53e3144@e99afb9c3ba3c53e31442c2cdbbd186cca3ca4dc84786755c2e29af92c090cc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "The understanding that a longer time",
+      "sha256": "b386e0e89ebf0f17db0e81a08e1bb8a1ee0558110f24d8bc8df85c209796ca32",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 376",
+          "firstSix": "It is also important to inform",
+          "sha256": "1c49364e13c6962240ae4cdcba7cb529ff1743a58c64bd96a3cff878306edcea"
+        }
+      ]
+    },
+    "study/27s/sentence/eb6a1295565b428dd69a@eb6a1295565b428dd69a91a161de83471d80fb5320369480807c1abd22c6d264": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "רוע יא מוחי בעבר הוא גורם",
+      "sha256": "f84d1157763f534780463d7f8e5c04bef06a9f4d05f66d0dcbd026ff56ab2694",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "בן84 ברקע סוכרת עישון יתר לחץ",
+          "sha256": "e00eb9e312511ad511d7357cad3829128a4bc3021e69edcc7d604d029234d054"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 375",
+          "firstSix": "Older age 65 years is also",
+          "sha256": "22cf51a8d45ecaceb2a13e73c7566209938c6b1590f54edb5914d043c6584ca8"
+        }
+      ]
+    },
+    "study/27s/sentence/ee99ded440a776507e52@ee99ded440a776507e529b11500629ac95198c834fb096a1dbccaa68a808e575": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Other Concerns A neurologic event such",
+      "sha256": "8835a100e415ddf413ce00f4c253011942ca8509b338e41e6041e78932902786"
+    },
+    "study/27s/sentence/eecbaf618cb50fb34b06@eecbaf618cb50fb34b064305afef6a060204ef436f787b7783566e9aefd1c63b": {
+      "source": "guidelines/SCCM-PADIS-2025-focused-update-recommendations-page.html",
+      "locator": "section: A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+      "firstSix": "The task force issued conditional recommendations",
+      "sha256": "08f64679d0fefff21a74bc2c6437c49c41e323a78705c4a89a6f840b4b6347f5"
+    },
+    "study/27s/sentence/effeb04aed1ee700b5b1@effeb04aed1ee700b5b10d792655b0450c64710b6edcebdb3f93f8f1a9ed4cf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "study/27s/sentence/f2cb1989793f6f9cc1af@f2cb1989793f6f9cc1afdfbf561bff67609a1f57bea19f3f441cd031f1b93e11": {
+      "source": "Harrison 22e",
+      "locator": "p. 3905",
+      "firstSix": "The RCRI relies on the presence",
+      "sha256": "f1e1d50062930ee857cca89ab3c70ba69449308da3817ae19c8135c48bdf61ed"
+    },
+    "study/27s/sentence/f4468e397569692d715d@f4468e397569692d715de9f127fde4a1df2eeadb6487d638ca61d3849ab491df": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "Patients at high risk for thrombosis",
+      "sha256": "e3e8bdc6327ee77db19b090d268eebf832cb4b8b989e6896ac8c280f2a17b2e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 380",
+          "firstSix": "If this is not possible then",
+          "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
+        }
+      ]
+    },
+    "study/27s/sentence/f454c93b57bb6259f4c3@f454c93b57bb6259f4c3718cc755e82c71a5890c4ca997399a2a5677c4867a62": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Adhesive Capsulitis ד",
+      "sha256": "babcee92316ab52c76db04255a9ca31291e062f6f42f5bca75d0a29b30e2a527"
+    },
+    "study/27s/sentence/f6a862fc55db00cd76f4@f6a862fc55db00cd76f41dd442a0174fc5c4b42d04bd55cf1ab8517c6f2960d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 372",
+      "firstSix": "Thus age alone cannot be used",
+      "sha256": "65da316c51dc30d2769dd4d5f1d07837f318ab66b0b84c752b546bced47c1f08"
+    },
+    "study/27s/sentence/f745b99515db145c40a3@f745b99515db145c40a3e4aa52d6a102f99c15a757c5d9a4019b6ca34e3401b0": {
+      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml",
+      "locator": "section: 4.3. Beta-Blockers & ACE Inhibitors",
+      "firstSix": "For patients with a new indication",
+      "sha256": "4718633b8d5fa87f8c184bc64821f2c3d75abd47d5028b66d0def92dc8942630"
+    },
+    "study/27s/sentence/f9cdbf8471413cc28af2@f9cdbf8471413cc28af2c4e3bd962f78d40d6ec78db3220fd5001386db3eba8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Approximately 25 of older patients develop",
+      "sha256": "fbaffcfe9c6f48d5e3fe8f445e08251ec7f589d8657a66053bbc3b82b419fb2c"
+    },
+    "study/27s/sentence/fdca302451a1d90c8682@fdca302451a1d90c86829325c5318b1b4b2d77f70beccda1917e7c343899bce6": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "There is no need to stop",
+      "sha256": "4a917bec23f089c81bf73e2e0b47732785ec757ba5c43102ef19b768b1007f1b"
+    },
+    "study/27s/sentence/fe2b1a3d875a89ddeb99@fe2b1a3d875a89ddeb995d03e1a151414e4804a96647d471c7b6b0f848aed7af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "If rapid reversal of the INR",
+      "sha256": "39e5085476bbc91d023d4e621e2d717a2ac037afad5055c665a4b4a2c0154e99"
     },
     "study/49s/row/1459f68ba0246c2ede75@49a7b459f368c95876c562efcb23ae3c5c4b4f53f325f001bfdf145b9aba2e61": {
       "source": "Hazzard 8e",
@@ -518203,8 +519503,8 @@
       "change": "8a02acf294810ff0761da17dea240b7aaffd843a3708ac41e21d7473aa85e672"
     },
     "study/27s": {
-      "issue": "C58",
-      "change": "a63ee2841200eb5f5b003d0fd6f507a7c5f331b8e00d1b33114b29a52406093e"
+      "issue": "summary-2612/27s",
+      "change": "27c9547b55fbc4c71f1a9c18b97dbc6e078a6b2fc13f9580494ff7c21a1817cd"
     },
     "study/28s": {
       "issue": "lost-facts-2612/28s",
