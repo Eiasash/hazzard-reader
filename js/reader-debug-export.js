@@ -503,13 +503,14 @@
       }
     }
     const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
-    table.tHead.hidden=!chapters.length;
+    const studied=week?.sittings?chapters.filter(([,seconds,answers,marks])=>seconds>=5||answers||marks):[];
+    table.tHead.hidden=!studied.length;
+    for(const [name,time,answers,marks] of studied.slice(0,3))row(name,time>0&&time<3?'<0.1':tenth(time/60),answers,marks);
     row('Answers',result?.answers??week?.answers??'Unknown');
     row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
-    row('Still wrong after two or more misses',result?String(result.repeatedOpen):'Unknown');
+    row('Missed at least twice',result?result.repeatedOpen+' still wrong':'Unknown');
     if(!week||!week.sittings)row('Study on this phone',usage?.days?'No study sittings recorded yet':'Unknown');
     else{
-      for(const [name,time,answers,marks] of chapters.slice(0,3))row(name,time>0&&time<3?'<0.1':tenth(time/60),answers,marks);
       const days=values(week.minutesByDay).filter(n=>n!==null).length;
       row('Study time',(week.activeSec>0&&week.activeSec<3?'<0.1':tenth(week.activeSec/60))+' min in '+days+(days===1?' day':' days'));
       row('Sittings',week.sittings+(week.sittings?' · median '+seconds(week.medianSittingSec):''));
