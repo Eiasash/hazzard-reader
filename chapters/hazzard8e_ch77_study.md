@@ -347,7 +347,7 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 | --- | --- | --- |
 | Warfarin | Target INR 2–3 for mitral stenosis [[p. 1203](?chapter=77#p1203)]. Target INR 2.5–3.5 for a mechanical mitral valve or a mechanical aortic valve with AF [[p. 1161](?chapter=75#p1161)]. | Required for valvular AF. Switch to a DOAC in nonvalvular AF if INR is unstable [[p. 1203](?chapter=77#p1203)]. |
 | Apixaban for nonvalvular AF | Usual dose: 5 mg twice daily.<br>Reduce to 2.5 mg twice daily for at least two of age ≥80 years, weight ≤60 kg or serum creatinine ≥1.5 mg/dL (133 µmol/L). | Israel: CrCl 15–29 mL/min alone calls for 2.5 mg twice daily.<br>It is not recommended below 15 mL/min or on dialysis.<br>US guidance allows selected patients on dialysis to take it.<br>Beers favors apixaban over rivaroxaban. |
-| Rivaroxaban | 20 mg daily, 15 mg if CrCl 15–49 mL/min | Avoid Child-Pugh B/C, Beers avoids long-term use |
+| Rivaroxaban | 20 mg daily, 15 mg if CrCl 15–49 mL/min | Avoid below CrCl 15 mL/min and in Child-Pugh B/C.<br>Beers avoids long-term use. |
 | Edoxaban | 60 mg daily, 30 mg if CrCl 15–50, ≤60 kg, or strong P-glycoprotein inhibitor | None in end-stage CKD or dialysis; less effective at CrCl >95 mL/min |
 | Dabigatran | 150 mg twice daily, 110 mg if ≥80 years, verapamil, or GI bleed risk | Not in end-stage CKD or dialysis; at CrCl <30 mL/min exam and Israel differ (see below); Beers: use with caution |
 

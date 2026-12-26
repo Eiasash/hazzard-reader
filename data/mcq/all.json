@@ -133297,7 +133297,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce rasagiline next. Once amantadine is removed, the recommended sequence places monoamine oxidase type B inhibitors before dopamine agonists.**\n\n**A. Direct dopamine agonist.** Pramipexole is the agonist to review after the monoamine oxidase inhibitor if symptoms persist.\n**B. Methyltransferase inhibitor.** Entacapone inhibits catechol-O-methyltransferase. Its reduction follows withdrawal of both rasagiline and pramipexole.\n**C. Monoamine oxidase inhibitor.** Rasagiline is the monoamine oxidase type B inhibitor. It precedes agonist reduction in the stepwise approach to psychosis.\n**D. Dopamine precursor therapy.** Levodopa is the most effective oral motor treatment. Its dose can be reduced if psychosis persists after simplifying adjuncts and movement still permits reduction.\n\nTrap: Before tapering several adjuncts together, identify their classes. Entacapone, the methyltransferase inhibitor, comes after the direct dopamine agonist.\n\nKey note: Hazzard highlights greater psychosis risk with dopamine agonists than levodopa in older adults. It advises reducing dopaminergic therapy as tolerated without ranking these adjuncts. The newer German Society of Neurology guideline instead specifies reducing monoamine oxidase type B inhibitors before dopamine agonists and then methyltransferase inhibitors.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis.",
+    "explanation": "**Reduce rasagiline next. In Parkinson psychosis the drugs are cut in this order: anticholinergics, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor.**\n\n**A. Direct dopamine agonist.** Pramipexole is the dopamine agonist. It comes next, if the visions persist after rasagiline is stopped.\n**B. Methyltransferase inhibitor.** Entacapone is the COMT inhibitor. It comes only after rasagiline and pramipexole.\n**C. Monoamine oxidase inhibitor.** Rasagiline is the MAO-B inhibitor. His amantadine is already stopped, so rasagiline is next in the order.\n**D. Dopamine precursor therapy.** Levodopa controls movement best of the oral drugs, so the other drugs go first. Lower its dose only if psychosis persists without them and movement allows it.\n\nTrap: It is tempting to stop pramipexole first, because dopamine agonists are known for hallucinations. But the MAO-B inhibitor comes before the agonist.\n\nKey note: Hazzard advises reducing dopaminergic therapy as tolerated and gives no order. The order comes from the newer guideline of the German Society of Neurology.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis.",
     "ref": "Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis",
     "images": [],
     "topic": 40,
@@ -133318,34 +133318,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Direct dopamine agonist.** Pramipexole is the agonist to review after the monoamine oxidase inhibitor if symptoms persist."
+          "body": ". Direct dopamine agonist.** Pramipexole is the dopamine agonist. It comes next, if the visions persist after rasagiline is stopped."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Methyltransferase inhibitor.** Entacapone inhibits catechol-O-methyltransferase. Its reduction follows withdrawal of both rasagiline and pramipexole."
+          "body": ". Methyltransferase inhibitor.** Entacapone is the COMT inhibitor. It comes only after rasagiline and pramipexole."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Monoamine oxidase inhibitor.** Rasagiline is the monoamine oxidase type B inhibitor. It precedes agonist reduction in the stepwise approach to psychosis."
+          "body": ". Monoamine oxidase inhibitor.** Rasagiline is the MAO-B inhibitor. His amantadine is already stopped, so rasagiline is next in the order."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dopamine precursor therapy.** Levodopa is the most effective oral motor treatment. Its dose can be reduced if psychosis persists after simplifying adjuncts and movement still permits reduction."
+          "body": ". Dopamine precursor therapy.** Levodopa controls movement best of the oral drugs, so the other drugs go first. Lower its dose only if psychosis persists without them and movement allows it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reduce rasagiline next. Once amantadine is removed, the recommended sequence places monoamine oxidase type B inhibitors before dopamine agonists.**\n"
+        "text": "**Reduce rasagiline next. In Parkinson psychosis the drugs are cut in this order: anticholinergics, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor.**\n"
       },
       {
         "options": [
@@ -133368,7 +133368,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before tapering several adjuncts together, identify their classes. Entacapone, the methyltransferase inhibitor, comes after the direct dopamine agonist.\n\nKey note: Hazzard highlights greater psychosis risk with dopamine agonists than levodopa in older adults. It advises reducing dopaminergic therapy as tolerated without ranking these adjuncts. The newer German Society of Neurology guideline instead specifies reducing monoamine oxidase type B inhibitors before dopamine agonists and then methyltransferase inhibitors.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis."
+        "text": "\nTrap: It is tempting to stop pramipexole first, because dopamine agonists are known for hallucinations. But the MAO-B inhibitor comes before the agonist.\n\nKey note: Hazzard advises reducing dopaminergic therapy as tolerated and gives no order. The order comes from the newer guideline of the German Society of Neurology.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis."
       }
     ],
     "content_changed": true
@@ -297232,14 +297232,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**With monoclonal protein below 30 g/L, clonal marrow plasma cells below 10% and no organ injury, the findings suggest monoclonal gammopathy of undetermined significance. Severe neuropathy attributable to the clone can justify treatment.**\n\n**A. במידה ויחס שרשראות קאפא ללמדה מופרע, יש לבצע מעקב אלקטרופורזה אחת לשנתיים.** An abnormal free light chain ratio or monoclonal protein above 15 g/L raises progression risk. Higher-risk patients need repeat testing every six months, so a two-year interval is too long.\n**B. במידה וקיימת פולינוירופתיה ניתן לשקול טיפול למחלת תאי הפלזמה.** Severe polyneuropathy can justify treatment if the clone is the likely cause, particularly when no alternative cause is found. Neuropathy alone is insufficient.\n**C. לחולים ברמת סיכון גבוהה יש סיכוי של 20% להתקדם לmultiple myeloma לאחר 20 שנים.** The highest-risk group with all three adverse factors has about a 60% risk of progression over 20 years. The proposed 20% understates that risk.\n**D. שכיחות המחלה בבני 75 ומעלה היא כ 1%.** The 1% prevalence refers to people over 50. Above age 75 the reported prevalence can reach 10%.\n\nTrap: An average annual progression rate near 1% can make 20% over 20 years sound plausible. That average misses the much higher risk when all three adverse factors are present.\n\nKey note: The question prints 30 g/dL, but Harrison’s diagnostic criteria use 30 g/L, equivalent to 3 g/dL.\n\nReference · Harrison 22e, Ch. 116, pp. 887–889.",
+    "explanation": "**With monoclonal protein below 30 g/L, clonal marrow plasma cells below 10% and no organ injury, the findings suggest monoclonal gammopathy of undetermined significance. Severe neuropathy attributable to the clone can justify treatment.**\n\n**A. במידה ויחס שרשראות קאפא ללמדה מופרע, יש לבצע מעקב אלקטרופורזה אחת לשנתיים.** Three findings raise the risk of progression: a type other than IgG, an abnormal free light chain ratio, and monoclonal protein above 15 g/L. Higher-risk patients need repeat testing every six months, so two years is too long.\n**B. במידה וקיימת פולינוירופתיה ניתן לשקול טיפול למחלת תאי הפלזמה.** Severe polyneuropathy can justify treatment if the clone is the likely cause, particularly when no alternative cause is found. Neuropathy alone is insufficient.\n**C. לחולים ברמת סיכון גבוהה יש סיכוי של 20% להתקדם לmultiple myeloma לאחר 20 שנים.** With all three adverse factors the risk of progression over 20 years is about 60%, so 20% is far too low.\n**D. שכיחות המחלה בבני 75 ומעלה היא כ 1%.** The 1% prevalence refers to people over 50. Above age 75 the reported prevalence can reach 10%.\n\nTrap: An average annual progression rate near 1% can make 20% over 20 years sound plausible. That average misses the much higher risk when all three adverse factors are present.\n\nKey note: The question prints 30 g/dL, but Harrison’s diagnostic criteria use 30 g/L, equivalent to 3 g/dL.\n\nReference · Harrison 22e, Ch. 116, pp. 887–889.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". במידה ויחס שרשראות קאפא ללמדה מופרע, יש לבצע מעקב אלקטרופורזה אחת לשנתיים.** An abnormal free light chain ratio or monoclonal protein above 15 g/L raises progression risk. Higher-risk patients need repeat testing every six months, so a two-year interval is too long."
+          "body": ". במידה ויחס שרשראות קאפא ללמדה מופרע, יש לבצע מעקב אלקטרופורזה אחת לשנתיים.** Three findings raise the risk of progression: a type other than IgG, an abnormal free light chain ratio, and monoclonal protein above 15 g/L. Higher-risk patients need repeat testing every six months, so two years is too long."
         }
       ],
       [
@@ -297253,7 +297253,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". לחולים ברמת סיכון גבוהה יש סיכוי של 20% להתקדם לmultiple myeloma לאחר 20 שנים.** The highest-risk group with all three adverse factors has about a 60% risk of progression over 20 years. The proposed 20% understates that risk."
+          "body": ". לחולים ברמת סיכון גבוהה יש סיכוי של 20% להתקדם לmultiple myeloma לאחר 20 שנים.** With all three adverse factors the risk of progression over 20 years is about 60%, so 20% is far too low."
         }
       ],
       [

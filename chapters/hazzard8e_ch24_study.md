@@ -146,7 +146,7 @@ Vitamin D is a fat-soluble vitamin. It supports bone health, serum calcium and p
 
 Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in Chapter 43. Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
 
-Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient<span class="study-source-link"> (Israeli Ministry of Health, 2023)</span>. From age 75, daily vitamin D may lower mortality and needs no blood test first<span class="study-source-link"> (Endocrine Society, 2024)</span>.
+Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient<span class="study-source-link"> (Israeli Ministry of Health, 2023)</span>. From age 75, daily vitamin D may lower mortality and needs no blood test first<span class="study-source-link"> (Endocrine Society, 2024)</span>. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Daily doses of vitamin D</a>.
 
 Magnesium is an enzymatic cofactor sold as citrate, oxide, or chloride. Older adults face deficiency from poor intake and reduced intestinal absorption. **Serum magnesium poorly reflects intracellular or bone stores**, where most body magnesium resides. Status is therefore hard to assess.
 

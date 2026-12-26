@@ -4,6 +4,8 @@
 
 A drug you would avoid starting can still be reasonable to continue when it is working safely.
 
+The criteria are for people aged 65 and over in every setting of care, except hospice and the end of life.
+
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-102e4ab82b9fd8d644e4dbbb"><span>June 2026 Q30</span> Which anticoagulant for atrial fibrillation?</a></p>
 
 **Apixaban.** Major and gastrointestinal bleeding appear less frequent than with rivaroxaban during long-term treatment of nonvalvular atrial fibrillation.

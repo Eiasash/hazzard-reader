@@ -344,7 +344,7 @@ Table 30-12 (p. 431): complications of tube feeding and what to do for each, inc
 
 **The first few days matter.** Restarting enteral or parenteral feeding after prolonged poor intake, such as post-stroke dysphagia, triggers insulin release from carbohydrates. Insulin shifts phosphate, potassium, and magnesium into cells while retaining sodium and water.
 
-Serum phosphate, potassium, and magnesium drop, and hyperglycemia or fluid overload can follow. Hyperkalemia from muscle breakdown reflects a separate process.
+Serum phosphate, potassium, and magnesium drop, and hyperglycemia or fluid overload can follow. A fall of at least 10% in any of the three within 5 days of restarting calories makes the diagnosis<span class="study-source-link"> (ASPEN, 2020)</span>. Hyperkalemia from muscle breakdown reflects a separate process.
 
 <span data-exam-ids="mcq-9133456e88257f8d41edd4d4" data-exam-read-page="431" data-reader-metadata="exam"></span>
 

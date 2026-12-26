@@ -24,7 +24,9 @@ Always establish the **first symptom** from a reliable informant, because late-s
 - **4R-Tau atypical parkinsonism (PSP vs CBD):** **PSP** causes early backward falls, **vertical downgaze palsy**, axial rigidity, and midbrain hummingbird sign; **CBD** causes asymmetric apraxia, alien limb, and **impaired horizontal saccades**.
 - **bvFTD trap:** presents with disinhibition, apathy, loss of empathy, and hyperorality — can score **high on MMSE** despite poor MoCA abstraction, and **avoid AChEIs**.
 
-Test **saccades in every direction**, and look at tone in the trunk and the limbs, primitive reflexes and gait. A slow or absent vertical gaze points to PSP. Horizontal gaze trouble is more typical of CBD. Structural magnetic resonance imaging (MRI) rules out mimics and shows where the brain has shrunk. On **fluorodeoxyglucose positron emission tomography (FDG-PET)**, bvFTD is dark in the frontal lobes. Alzheimer disease (AD) is dark in the temporoparietal and posterior cingulate areas. In DLB the occipital lobe is dark but the posterior cingulate is spared (**cingulate island sign**).
+Test **saccades in every direction**, and look at tone in the trunk and the limbs, primitive reflexes and gait. A slow or absent vertical gaze points to PSP. Horizontal gaze trouble is more typical of CBD.
+
+Structural magnetic resonance imaging (MRI) rules out mimics and shows where the brain has shrunk. On **fluorodeoxyglucose positron emission tomography (FDG-PET)**, bvFTD is dark in the frontal lobes. Alzheimer disease (AD) is dark in the temporoparietal and posterior cingulate areas. **Amyloid imaging** helps greatly to tell these two apart, above all under age 70, when amyloid is not yet common. In DLB the occipital lobe is dark but the posterior cingulate is spared (**cingulate island sign**).
 
 Table 63-5 (p. 993): ten neurodegenerative syndromes with their history clues, underlying protein and typical imaging, such as dorsal midbrain atrophy in progressive supranuclear palsy.
 
