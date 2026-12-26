@@ -299,23 +299,20 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| Over 6 mm | The diameter cutoff in the ABCDE warning signs for melanoma. | — |
-| Over 5, 9 or 19 mm | Keratinocyte carcinoma is high risk over 5 mm on mask areas, genitals, hands and feet, over 9 mm on cheek, neck and scalp, and over 19 mm on trunk and limbs. | — |
-| –196°C | Liquid nitrogen cryotherapy for isolated actinic keratoses. Spray for about 10 seconds, let it thaw, and repeat. | — |
-| Twice daily, 2–4 wk (FDA label). Hazzard [<a href="?chapter=93#p1461">p. 1461</a>]: once daily up to 4 wk | Topical 5-fluorouracil 5% cream for AKs | — |
-| Twice a week for 16 weeks | Imiquimod 5% for actinic keratoses. A superficial BCC of 2.0 cm or less gets it 5 times a week for 6 weeks. | — |
-| 4 to 10 mm | Standard excision margin for keratinocyte carcinoma. A Mohs stage takes a 1 to 3 mm margin. | — |
-| Over 15 years | Radiation is not ideal for keratinocyte carcinoma if life expectancy is longer than this. | — |
-| 150 mg daily | Vismodegib dose for locally advanced or metastatic BCC | — |
-| 200 mg fasting daily | Sonidegib dose for locally advanced or metastatic inoperable BCC (monitor creatine kinase) | — |
-| First 2 years | SCC recurs most often in this window. Within 5 years, 30% to 50% develop another keratinocyte carcinoma. | — |
-| 2 mm | Narrow full-thickness biopsy margin for suspected melanoma (no superficial shave) | — |
-| 0.5–1.0 / 1 / 1–2 / 2 cm | Melanoma wide excision margins, in the same order: in situ, up to 1.0 mm thick, over 1.0 to 2.0 mm, and over 2.0 mm<span class="study-source-link"> (NCCN; Harrison 22e)</span>. | — |
-| >1 mm, or 0.76–1.0 mm with a high-risk feature | Consider melanoma SLNB (Hazzard [<a href="?chapter=93#p1468">p. 1468</a>]). Today: recommended for >1 mm or an ulcerated T1 tumor (NCCN; Harrison [p. 603]). AJCC eighth-edition T1b is 0.8–1.0 mm or ulcerated <0.8 mm | — |
-| Stage IIB–III | Adjuvant anti-PD-1 immunotherapy today (Harrison 22e; Hazzard: often considered in stage II) | — |
-| ≤2 cm | Stage I Merkel cell carcinoma primary diameter (AJCC 8th) | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Melanoma warning signs | Asymmetry, border, color, diameter over 6 mm, evolution (ABCDE).<br>Size alone is insensitive. The ugly duckling mole and any change matter more. | <span class="study-source-link"><a href="?chapter=93#p1464">p. 1464</a></span> · <span class="exam-chip">2025</span> |
+| Suspicious skin lesion | Any lesion suspicious for carcinoma, such as a pearly papule below the eyelid, is biopsied before treatment. | <span class="study-source-link"><a href="?chapter=93#p1457">p. 1457</a></span> · <span class="exam-chip">2024</span> |
+| Hedgehog pills for basal cell cancer | For metastatic or inoperable locally advanced basal cell carcinoma only.<br>Vismodegib 150 mg daily. Sonidegib 200 mg daily, fasting, with creatine kinase checks. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> · <span class="exam-chip">2023</span> |
+| Melanoma: biopsy and excision | Biopsy: full thickness, 2 mm margin, no superficial shave.<br>Excision margin in situ: 0.5 to 1.0 cm. Up to 1 mm thick: 1 cm.<br>Over 1.0 to 2.0 mm: 1 to 2 cm. Over 2.0 mm: 2 cm. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, Harrison 22e, p. 603</span> |
+| Sentinel node biopsy in melanoma | Consider over 1 mm, or 0.76 to 1.0 mm with a high-risk feature.<br>Today, discuss it also at 0.8 to 1.0 mm, and thinner if ulcerated. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, ESMO 2025</span> |
+| High-risk size of keratinocyte cancer | Over 5 mm: mask areas, genitals, hands and feet.<br>Over 9 mm: cheek, neck and scalp. Over 19 mm: trunk and limbs. | <span class="study-source-link"><a href="?chapter=93#p1460">p. 1460</a></span> |
+| Excision margin of keratinocyte cancer | Standard excision: 4 to 10 mm. A Mohs stage takes a 1 to 3 mm margin. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> |
+| Actinic keratosis treatment | Isolated lesions: liquid nitrogen. Large areas: imiquimod twice a week for 16 weeks.<br>Or 5-fluorouracil once a day for up to 4 weeks. Its label says twice a day for 2 to 4 weeks. | <span class="study-source-link">p. 1460, p. 1461</span> |
+| Radiation and life expectancy | Not ideal for keratinocyte cancer if life expectancy is over 15 years, because of second skin cancers. | <span class="study-source-link"><a href="?chapter=93#p1461">p. 1461</a></span> |
+| Follow-up after keratinocyte cancer | Squamous cell carcinoma recurs most often in the first 2 years.<br>Within 5 years, 30% to 50% develop another keratinocyte carcinoma. | <span class="study-source-link"><a href="?chapter=93#p1463">p. 1463</a></span> |
+| Merkel cell carcinoma spread | Even the smallest tumors have at least a 15% to 20% risk of occult nodal spread. | <span class="study-source-link"><a href="?chapter=93#p1470">p. 1470</a></span> |
+| Adjuvant immunotherapy for melanoma | After surgery for stage IIB or IIC: pembrolizumab or nivolumab for 1 year. | <span class="study-source-link">Harrison 22e, p. 603</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard pp. 1455–1471</a>; dosing: FDA labels (fluorouracil 5% cream, imiquimod 5% cream, Erivedge, Odomzo); melanoma staging and SLNB: Harrison 22e, pp. 603–606, AJCC 8th edition (Gershenwald et al., 2017), MSLT-II (Faries et al., 2017).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-02207f011b9ce911fa8d7efa,mcq-03212a29c6c5136df49162da,mcq-18c32735090147ca21409515">Asked 3x · 2025, 2024, 2023</a></p>
