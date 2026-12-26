@@ -109762,42 +109762,6 @@
       "firstSix": "Once FRC is obtained TLC and",
       "sha256": "12fcfb9326b9aa51cce05d47e3560bbfb86135d6c6a7f101eb3edad396c8b272"
     },
-    "question/mcq-6512e0a92fe1fe2be71f47ee/option/0@d0912a2e5aff5293b1ff2807c6c7eb30ad1d8e5f0925c05fbb22f511f6731c0d": {
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "locator": "p. 908",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6512e0a92fe1fe2be71f47ee/option/0@dd4877bf90f670038009fe49716e8b280c0dc7e8f13444a4f1a6b844fc71f004": {
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "locator": "p. 908",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6512e0a92fe1fe2be71f47ee/option/1@26338af7bf29c69580e0514630cf44263581322e39012a1d1a88d5e4fb727109": {
-      "firstSix": "The patient maintains preserved independence in",
-      "locator": "p. 896",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6512e0a92fe1fe2be71f47ee/option/1@b0b9b28e5877df727c86fcb456efc53524737a7c3992c07715c9520b7d162c24": {
-      "firstSix": "There is evidence of lower performance",
-      "locator": "p. 896",
-      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6512e0a92fe1fe2be71f47ee/option/2@2c193f8b818d521a2bbaa1a7aa8f8bf401b9dfb56c44a877e20ea37317992158": {
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "locator": "p. 908",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6512e0a92fe1fe2be71f47ee/trap@2e2a2ac360e7fa28ed131262f6d1372305449c8928d6f16cadb718664a6fb488": {
-      "firstSix": "The patient maintains preserved independence in",
-      "locator": "p. 896",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-65173f8bbd967b7c74a9f44f/opening@9589026dc8adf4eb7393dd42c3e6fcc89d85616f7ebd91561df943b5bb2a9ee5": {
       "source": "Hazzard 8e",
       "locator": "p. 1461",
@@ -117725,36 +117689,6 @@
       "locator": "p. 874",
       "firstSix": "The hypothesized mechanism behind some of",
       "sha256": "2cb750099c6a26b84a6bb11022413e258b002595efdbed246c90d5a83c22bec3"
-    },
-    "question/mcq-6d95836c1f971f2123c4f768/option/0@792b54d8118521a98bb72157636bf8d72894e57508a3a8b19779e10c7c9e5069": {
-      "firstSix": "Typical findings for AD on neuroimaging",
-      "locator": "p. 906",
-      "sha256": "507c71e04e72dc998dab19902e4846f75081dcf2e276e0711b3b5a8931d41af9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6d95836c1f971f2123c4f768/option/0@f1c6a18e80ceb8a4f6631a4862249e39c21b1effb39d2b8d8f256dc445ebccca": {
-      "firstSix": "A CT of the head without",
-      "locator": "p. 906",
-      "sha256": "c416f5f697e9beacb2bd6412d9edff20a98469dc3c9562211a45c8f825eb20fd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6d95836c1f971f2123c4f768/option/1@127aa5e2fa7d3254e10ebb55278e9253a0d7d5b524f55258df0138646ed556fb": {
-      "firstSix": "Treating depression and anxiety may lead",
-      "locator": "p. 905",
-      "sha256": "7fcaa156d0328834d62322d31521f7798acae0df7f13d490b89ae84d34ae9f26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6d95836c1f971f2123c4f768/option/1@f401cfdaf4495a74c91d4775dbc48366da478992ddda484f92e0ade3be62b82b": {
-      "firstSix": "While depression has long been recognized",
-      "locator": "p. 896",
-      "sha256": "ca09814c96a73529f099d79ee9197b5f04ae591fd2776b9122e43eba717af1a6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6d95836c1f971f2123c4f768/trap@49db1b831aa58e2447da8c900706dc1fa198c1ebfbb84f0685e652bc3ae9ffb9": {
-      "firstSix": "Clear-cut history of worsening cognition by",
-      "locator": "p. 895",
-      "sha256": "1fc474e1873b3f7f9655bc0361701a48ec1cb0067cb901bb81111ec94388478e",
-      "source": "Hazzard 8e"
     },
     "question/mcq-6da89591739e05a385a485fe/opening@7f98a8970edbec0ee18b9819f6dfbd0da82f7de5c99fba40c4d542e8536b61b5": {
       "source": "Harrison 22e",
@@ -175280,48 +175214,6 @@
       "sha256": "26623121b734482229f9c406101ba80575bcc89d49b21c7ad318c1a14e9e217d",
       "source": "Hazzard 8e"
     },
-    "question/mcq-a77459f28aa5bea68b87e0b9/option/0@2b2c349f92ee7b828c98aef14dcc8c29d0ad67f46f21545a2e68c4edab565d33": {
-      "firstSix": "Sympathetic tone closes the bladder neck",
-      "locator": "p. 700",
-      "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a77459f28aa5bea68b87e0b9/option/0@c2f6c19a42b8b2c0bd87f9303cebf87ad3d8c9b2e5201b0cd0658171206c17ac": {
-      "firstSix": "For bladder emptying sympathetic and somatic",
-      "locator": "p. 700",
-      "sha256": "f3bd46e7606e28f496b14ec203d9148beb35026612bf025f178a07d6fbdfca46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a77459f28aa5bea68b87e0b9/option/1@3857b165baa46cc6ec6f63efef088fe0bbc16dc70d46c2782b061ecb9e12259c": {
-      "firstSix": "For bladder emptying sympathetic and somatic",
-      "locator": "p. 700",
-      "sha256": "f3bd46e7606e28f496b14ec203d9148beb35026612bf025f178a07d6fbdfca46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a77459f28aa5bea68b87e0b9/option/1@d18b927ea0990e8247c25dc394256ca1ca4f7a880efd68aac491bbcd6533677f": {
-      "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
-      "locator": "p. 700",
-      "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a77459f28aa5bea68b87e0b9/option/2@1ecc28d01af79eaba14956be09e0349de74bc269effe68e42582efaa1ec686c5": {
-      "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
-      "locator": "p. 700",
-      "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a77459f28aa5bea68b87e0b9/option/3@01f089901ac51addde68e4c0c0b1774d3f5d5668754015051db2688198b4a9e2": {
-      "firstSix": "Sympathetic tone closes the bladder neck",
-      "locator": "p. 700",
-      "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a77459f28aa5bea68b87e0b9/option/3@662d362592c5156dd16c8afde80e4a8d3c4a082bd9fa86b7ff7abd3c82804fef": {
-      "firstSix": "During normal bladder filling afferent pathways",
-      "locator": "p. 700",
-      "sha256": "a72df252a131e0f848aa005e93c4e6bf0a3b1553e14bac31302cb21974d2cc27",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-a77f2ce6d61e523b411e1a86/opening@9cfd6832b661b2d6af020e73ab6bdd64ed13d7b17cb4fbe7d36785b65d79242e": {
       "source": "Hazzard 8e",
       "locator": "p. 474",
@@ -228254,12 +228146,6 @@
       "firstSix": "If the rate remains Primary prevention",
       "sha256": "3fe2e77e11abfd68ff9d1d064506f7c08d1e99c94277dee19af11bf387312855"
     },
-    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/option/0@e6d9f047b7bd1b227f2d4e783642afb0be5ab443cf4fb0865eca7f328e14ce5a": {
-      "firstSix": "Cortex With lesions of the parietal",
-      "locator": "p. 176",
-      "sha256": "81f55aea46859a7664338806ef35ba8d3d88efc0abe8dbc8466aa8299ed632e8",
-      "source": "Harrison 22e"
-    },
     "question/mcq-e13b9b21e988c54eb5b3e2e0/opening@0ea99d475c7f3152812922318ea6108737bbb6fe3396ef142e726e927f9791f8": {
       "source": "Hazzard 8e",
       "locator": "p. 904",
@@ -255379,24 +255265,6 @@
       "locator": "PDF p. 7",
       "sha256": "8d5f7633f485b0a93ac9406f0dd69eb215fb4e20b37260d323a720d1e37ca187",
       "source": "guidelines/ADA-2026-S16-hospital.pdf"
-    },
-    "question/mcq-fd265aa00a76f0d393b73d2a/opening@a4b9b0f016a69238f4b427409b0546e4bd9ea2dc956d10c184394541bfe42e2e": {
-      "firstSix": "In general both artery-to-artery embolism and",
-      "locator": "p. 957",
-      "sha256": "cb282cb48d15b94ab69590d96ea6ac3603c022e8b68c29971b6785b1643e4bf0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fd265aa00a76f0d393b73d2a/option/1@6500cc45a9d540844c7874671b274e53a9f6ab1beba1da0fda7f6849ee38c74f": {
-      "firstSix": "Although the origins of the common",
-      "locator": "p. 957",
-      "sha256": "b9258e2a0c348dd29b346f1f71136eccfb8ea60d3c6c62f8730d9870ded5e9f3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fd265aa00a76f0d393b73d2a/option/1@a447997dcd83fd1e33ab1b63829c088871f9f5a2667f22026b56c6acbc090c0c": {
-      "firstSix": "Intracranial atherosclerotic disease ICAD When considered",
-      "locator": "p. 957",
-      "sha256": "48aa30923224219fbcbc6f331f7384b873f15ea9e8ab672718d5b7c6797c56c8",
-      "source": "Hazzard 8e"
     },
     "question/mcq-fd42d172bdbbbb55b8141a92/opening@1ac229b8c29106277b3149c9ca952d04c98ca449a9449703444adb98a70d7de5": {
       "source": "Hazzard 8e",
@@ -417054,6 +416922,258 @@
       "locator": "p. 1519",
       "firstSix": "For example a patient with high",
       "sha256": "773677b51eaae80b42bacea352869c1de82fac618aada23084de5a368b70ca95"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/option/2@49d9973a38fd1e87dc841b1246a28330907c4bdeafc580f52e3febf9b7d67b68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Older patients with depression frequently complain",
+      "sha256": "a974cc55d6fc3a96577fbf0f7eff2cefb8c647251788438b3151481427dc1470"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/opening@ead9dd49be24bf2efa06f85bd680fd99c2564faa277bf800a3a435cade492138": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Insidious onset over months to years",
+      "sha256": "ddb82f507cfd3134d036b600eb81a5601ffbc92b2ba6189555f8f3bc6daa9aa4"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/option/1@c0b6d0f4ea5f31e2212eabf9fefc3c08346462041fcf0e06f3215e4aa9b6204d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Treating depression and anxiety may lead",
+      "sha256": "7fcaa156d0328834d62322d31521f7798acae0df7f13d490b89ae84d34ae9f26"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/option/0@d0cab3d58d683a89246262cf3ca6176f2844aa0ff39bb098ec40ca28a4bfb4d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "A CT of the head without",
+      "sha256": "c416f5f697e9beacb2bd6412d9edff20a98469dc3c9562211a45c8f825eb20fd"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/opening@4b283465f274b5aac34b1d1bd59422f841ecddd663c78c75a714bd26c1e27c8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Clear-cut history of worsening cognition by",
+      "sha256": "1fc474e1873b3f7f9655bc0361701a48ec1cb0067cb901bb81111ec94388478e"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/option/1@a8a8c73fbc61d39bac6e76e4c1c28243900aa757fb1c91f558193eeadec635eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Older patients with depression frequently complain",
+      "sha256": "a974cc55d6fc3a96577fbf0f7eff2cefb8c647251788438b3151481427dc1470"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/trap@638102ebb156dfcb32c5af44bf43d460246c3348e4d2e65ac6625d375a140df6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Interfere with the ability to function",
+      "sha256": "8ccc13bcf4899e1e1628269f1d1a0a935f15cb0034ee98dfa8655742145dbd31"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/option/0@5d035a5f3ee61f4dd8c22da63c6afd007262c6a8e00d45c59b9e31d89ef9711f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Typical findings for AD on neuroimaging",
+      "sha256": "507c71e04e72dc998dab19902e4846f75081dcf2e276e0711b3b5a8931d41af9"
+    },
+    "question/mcq-6d95836c1f971f2123c4f768/option/3@101a9da9f81dd0fee08301851d1c5f5f30ac38af042280d527df8123927e59e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Insidious onset over months to years",
+      "sha256": "ddb82f507cfd3134d036b600eb81a5601ffbc92b2ba6189555f8f3bc6daa9aa4"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/option/3@36780eed197867217a10796c799b9a47b7380afcca4271376470b6512558c8f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 957",
+      "firstSix": "Internal carotid artery Most often atheroma",
+      "sha256": "0f269694229fe96309cd21c467e28c79e7183e88bf4299b062978fce1d320a58"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/option/2@6e2ebbba0f7d478374ab556e341921a6750a31a03e1fa265727fb151ad7916c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "The cause is lipohyalinotic narrowing or",
+      "sha256": "5222d8e211bd6766d57cea115712c685e3a5f9640b91fbadd71b8733d7c7de5d"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/option/2@3193c2d1a83812c12a62d6e6c7d2d2b65c86f264dd4474b923e9668dde2448c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "Small-vessel lacunar stroke/TIA subtype A lacunar",
+      "sha256": "7621ccfd8cf0a5a1f2fd055cd58511261db1f24e628e15889659db6b127cdd91"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/option/1@0df7bb1eb69d46000ee13d1578f2979a99d3b32df3ef633e217d5318b7d8d51b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 957",
+      "firstSix": "Although the origins of the common",
+      "sha256": "b9258e2a0c348dd29b346f1f71136eccfb8ea60d3c6c62f8730d9870ded5e9f3"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/opening@3ec4953772d939b226f11e640f1076790c6039495943eeb7ee880a5805841c3e": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "שבץ במנגנוןartery to artery embolism יקרה",
+      "sha256": "f41aae2a672bf7ff5b326c15b63646d6d711db1e2f452e3e00194121e84c65b5"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/option/0@6307127bfcb7e723fb24a1f05f6a7f874169730b46fd60126adbed5010efafe8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 962",
+      "firstSix": "Stroke may be more common in",
+      "sha256": "44bf8fcfd23daabbe4955549476a150a22105294030432d1f2f772f1fd3dd86c"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/trap@846ea1a44376ecc5bc8df473705f6d3f828d95e2a3dd306b6753f4595d9fbfdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 957",
+      "firstSix": "Atherothrombotic disease of the anterior cerebral",
+      "sha256": "0de47c5983c3f060afafc5c2ab8626edc6c977d5759f7c9c3824467c3859027b"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/option/3@5bdb2c3e958e57d4d3a470aff012691f46de4d41c2a8fb29da38a8a71b6ede16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 957",
+      "firstSix": "Embolism from thrombus forming in an",
+      "sha256": "da469a80d85f16d4a1af37eae65480551a10a994cf0a0fd8363da85da22269af"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/option/0@9e7732ada152189cf462ed70b98c12bb00d0989c708fc0d78cedf7e0f7f514d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 962",
+      "firstSix": "Alternately the PFO may itself be",
+      "sha256": "f1b0a170e1b1498bd391479ec9bca968175f65275d13f560801b896c3ed9d85f"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/opening@827e81e406aaa18ed8f94f4e7cdfd75b6296bf48e2223bda564bd4f630ce43a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "The cause is lipohyalinotic narrowing or",
+      "sha256": "5222d8e211bd6766d57cea115712c685e3a5f9640b91fbadd71b8733d7c7de5d"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/trap@74f4344af2767869b6f07a1219a52034a81861e2233a1c9e05d82e954adbea2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "For bladder emptying sympathetic and somatic",
+      "sha256": "f3bd46e7606e28f496b14ec203d9148beb35026612bf025f178a07d6fbdfca46"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/option/1@00cbfbed5ed4c92094a1fbff98dafe1cbf93b8e4b40e8d542fa58eb97524b9c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
+      "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/option/2@1aae0bb3944a1f8953eedde430b077791161096822886d930554c2e14f043a68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
+      "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/option/3@3cb709fbba5336ad364d92ca63a4549d7dbf5207a04c86c67246397b8a9db63a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "During normal bladder filling afferent pathways",
+      "sha256": "a72df252a131e0f848aa005e93c4e6bf0a3b1553e14bac31302cb21974d2cc27"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/opening@cea3e0ba01c2c55d327ad11962b2319e12e123741c8645b4743092e12c26c528": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Sympathetic tone closes the bladder neck",
+      "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/option/0@9ce7a4e6e9950b761c6479084233a103018d2d83a5e9f0e26c07526b7af69ef5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "For bladder emptying sympathetic and somatic",
+      "sha256": "f3bd46e7606e28f496b14ec203d9148beb35026612bf025f178a07d6fbdfca46"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/trap@237ad0b80af96ad1b29f3074769173586fc7cad06ce1f23b63c8a357303ffcf2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3382",
+      "firstSix": "or sensory abnormalities following nerve distribution",
+      "sha256": "2eef47f23d18f73979d152c75c2775e47aac0d4c5c0aded58491cb04400b2bb7"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/option/0@4daa31e4bf3c4c5bf9011327e7c7317c5711a104bc935c1bcc4ba56990bb3cee": {
+      "source": "Harrison 22e",
+      "locator": "p. 176",
+      "firstSix": "Anterior parietal infarction may pres ent",
+      "sha256": "f2e68e22f488e544d157dae527e5cfbed4e71c538080e38f5e7c1e898537b4bc"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/option/3@e05bcd35f9418cb365fffbcf86f0fc6846fee82e0d242913725410d0c2f842fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 3382",
+      "firstSix": "or sensory abnormalities following nerve distribution",
+      "sha256": "2eef47f23d18f73979d152c75c2775e47aac0d4c5c0aded58491cb04400b2bb7"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/option/3@7dadda8659d2a830b182c07b3fa4bc91d46332aa28f545385a2a90dc0b66ed3b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3382",
+      "firstSix": "or sensory abnormalities following nerve distribution",
+      "sha256": "2eef47f23d18f73979d152c75c2775e47aac0d4c5c0aded58491cb04400b2bb7"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/opening@c13c70ed0dbc24c5d39fb5603bb5fafd2c0a60ccd309a49069c02a719895b2a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3382",
+      "firstSix": "and sensory abnormalities of head and",
+      "sha256": "e788707bce9652642f6f68b7efe53ecb263b9d303d3e76f74c3fb4d29d494860"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/option/2@03d1f267d3a7dde6e02c79b19e0e6e4148a263a6ff69b58b777e6ddcabb66fa6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3382",
+      "firstSix": "and sensory abnormalities sparing the head",
+      "sha256": "ba86d12f598fbe1f78a53e81cdf6fb0527f04d8c89e251f419683ffb1e920b9b"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/option/1@1f19b4f38cd044059645f41ea97332381f94a19de52958bc9c5a95bd4c293405": {
+      "source": "Harrison 22e",
+      "locator": "p. 3382",
+      "firstSix": "and sensory abnormalities including head and",
+      "sha256": "818578b6e32fc50559796456f579a635ca1aab14bbaf83773842bdd5ac078a28"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/opening@3f3312259d0c5251485f7e6644a210fcf62efa330a969ab967c95454b78d8953": {
+      "source": "Harrison 22e",
+      "locator": "p. 3382",
+      "firstSix": "and sensory abnormalities including head and",
+      "sha256": "818578b6e32fc50559796456f579a635ca1aab14bbaf83773842bdd5ac078a28"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/option/1@1c3dc5449de003280ad7dbee523a25f2f02ff7320596b1030c9de0bda5eecfa6": {
+      "source": "Harrison 22e",
+      "locator": "p. 176",
+      "firstSix": "A lesion in the tegmentum of",
+      "sha256": "62699ca878eaa78f88b12dde600fb05b3d38f657065e5bda8bc6649c51ad483f"
+    },
+    "question/mcq-e138ae4c54e9bc2b8f8c2a9d/option/0@340aed62a7f1d306c42eba34778dde4294e16ca57884bebd5faae791e6e43c17": {
+      "source": "Harrison 22e",
+      "locator": "p. 176",
+      "firstSix": "Cortex With lesions of the parietal",
+      "sha256": "81f55aea46859a7664338806ef35ba8d3d88efc0abe8dbc8466aa8299ed632e8"
+    },
+    "question/mcq-6512e0a92fe1fe2be71f47ee/opening@57da2d29a19e68b0e6f3b98f11fee5dc0118b528ac8bbb8529f7d2719db37c76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+    },
+    "question/mcq-6512e0a92fe1fe2be71f47ee/opening@1e7ddd2e93b179e592b65e12aa6b3d6437a62b611cfa1985fae537c8fcc1c346": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "There is evidence of lower performance",
+      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a"
+    },
+    "question/mcq-6512e0a92fe1fe2be71f47ee/trap@0f6cbf88812d1641ee1a930d93fc78cd1580b4985078db63634821407e9ed37d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-6512e0a92fe1fe2be71f47ee/option/3@df1aafe6ab43389a359703887e195fbbde5a262ca8fd910391133c67f863c931": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "There is evidence of lower performance",
+      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a"
+    },
+    "question/mcq-6512e0a92fe1fe2be71f47ee/option/1@01d657ccba5ac56ee6a8878eec1d551d264b3d3bfecfc5fc5ca33e030b91162e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "There is evidence of lower performance",
+      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a"
+    },
+    "question/mcq-6512e0a92fe1fe2be71f47ee/option/0@d2fe8471ac79146152b0d9e18490392d57451c84313434f772499b2450152067": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-6512e0a92fe1fe2be71f47ee/option/2@3da88df652449f4d912fea0c003882219d19098edba6643391ee5b9600f1ee08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     }
   },
   "corrections": {
@@ -428982,8 +429102,8 @@
       "issue": "HS010"
     },
     "question/mcq-6512e0a92fe1fe2be71f47ee": {
-      "change": "26fc182637d5357897768ee6ce31f47d01946e65ff6c5c38f303626b643962a3",
-      "issue": "blocks-2412/mcq-6512e0a92fe1fe2be71f47ee"
+      "issue": "official-explanation",
+      "change": "824141f992ab8944c434a4a85f19504026e316fef51f429e800d743fe1f61d61"
     },
     "question/mcq-65173f8bbd967b7c74a9f44f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -429690,8 +429810,8 @@
       "change": "8609342dcd3b709cda9afccdb5772e7abb7760313e18e3154012cf0ae14258e3"
     },
     "question/mcq-6d95836c1f971f2123c4f768": {
-      "change": "be1efde93c8b7af6f6a9e01d98e5d5bc95eb7a038cd1c590ea337b5369836f2c",
-      "issue": "blocks-2412/mcq-6d95836c1f971f2123c4f768"
+      "issue": "official-explanation",
+      "change": "91702c67f8cabde75af02639bb4f03fee259f0e10340d32aef268917ec15b897"
     },
     "question/mcq-6da89591739e05a385a485fe": {
       "issue": "meaning2-meaning2-b05-mcq-6da89591739e05a385a485fe",
@@ -434958,8 +435078,8 @@
       "issue": "blocks-2412/mcq-a773ba0df554f946eb021e78"
     },
     "question/mcq-a77459f28aa5bea68b87e0b9": {
-      "change": "6e98a8046feb583b71b54fa89d63c8d142db3bd88906afd15201b04c32f3bc8c",
-      "issue": "depth-w9#5"
+      "issue": "official-explanation",
+      "change": "3deafe816bc4e31769521004b5d5e6eb01ad4d6ff8e7336735e46a46277773bc"
     },
     "question/mcq-a77905de6832eacd158d1d89": {
       "issue": "weakfix-batch02-mcq-a77905de6832eacd158d1d89",
@@ -439914,8 +440034,8 @@
       "change": "9f6c3e8373d5833a4f62289f895f61f7ed45a038f2513ed28917cef7ed658083"
     },
     "question/mcq-e138ae4c54e9bc2b8f8c2a9d": {
-      "change": "927261ad162da37407155a85ef40b1e5bd25c96265b5ee2b83e743ae2da233ce",
-      "issue": "blocks-2412/mcq-e138ae4c54e9bc2b8f8c2a9d"
+      "issue": "official-explanation",
+      "change": "93e557af96b46a7d70683b1faf4f8d8c275f660b92b41782d9b503bae4142bfe"
     },
     "question/mcq-e140bf94198227e8f440d713": {
       "issue": "agy-v806-section-1-row-33",
@@ -442430,8 +442550,8 @@
       "change": "2e8105e1f2425a091c1ca93af31fb951b22d9646984914f917de76ff2a932334"
     },
     "question/mcq-fd265aa00a76f0d393b73d2a": {
-      "change": "599b52f7f4c7c7e3f0381d7170f8b54ccf3adcee85306d1e293214317dce587c",
-      "issue": "blocks-2412/mcq-fd265aa00a76f0d393b73d2a"
+      "issue": "official-explanation",
+      "change": "a3c916ea421326ed2f0709d5a699e022b283ac9e72cb1b7d07a942dc70f78305"
     },
     "question/mcq-fd42d172bdbbbb55b8141a92": {
       "issue": "A5-b24/fix-new-genital-ulcer-treatment",

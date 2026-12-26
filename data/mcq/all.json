@@ -3654,7 +3654,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Probable Alzheimer dementia rests on an insidious onset over months to years with a clear history of worsening cognition.** Atrophy, low mood and inattention do not point to it specifically.\n\n**A. אטרופיה מוחית שנמצאה ב- CT.** Imaging in Alzheimer disease can range from a fairly normal scan to focal or diffuse atrophy, so atrophy does not settle the diagnosis. The scan serves to screen for significant cerebrovascular disease, brain tumor, subdural hematoma or normal pressure hydrocephalus.\n**B. אפקט דיכאוני.** Depression may mimic dementia and is likely also a risk factor for Alzheimer disease, so low affect does not show whether he has Alzheimer disease or depression. It is a finding to treat, because treating depression may improve cognitive performance as well as mood.\n**C. הפרעה בקשב.** Impaired attention also occurs with depression and delirium, so it does not point specifically to Alzheimer disease.\n**D. החמרה הדרגתית במצב הקוגניטיבי.** Gradual worsening of cognition over the past year is the insidious, progressive course required for probable Alzheimer dementia.\n\nTrap: Atrophy on the scan feels like objective proof, but what the diagnosis requires is a clear-cut history of worsening cognition by report or observation, here the account his daughter gives.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 905–906, Table 59-1.",
+    "explanation": "**His daughter describes gradually worsening cognition over the past year. This slow onset and progression support Alzheimer disease more specifically than the scan or mood symptoms.**\n\n**A. אטרופיה מוחית שנמצאה ב- CT.** Brain imaging can look nearly normal or show atrophy in Alzheimer disease. It also helps detect other causes such as a subdural hematoma.\n**B. אפקט דיכאוני.** Depression can impair concentration and memory. Treating it may improve cognition as well as mood.\n**C. הפרעה בקשב.** Poor attention can also accompany depression and could contribute to his difficulty with serial subtraction.\n**D. החמרה הדרגתית במצב הקוגניטיבי.** A decline over months to years fits the characteristic onset of Alzheimer dementia.\n\nTrap: Before diagnosing dementia from atrophy and a low test score, ask which everyday activities he can no longer manage independently.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 905–906, Table 59-1.",
     "ref": "Hazzard 7e · p. 993,998,999,1011",
     "images": [],
     "topic": 6,
@@ -3672,34 +3672,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אטרופיה מוחית שנמצאה ב- CT.** Imaging in Alzheimer disease can range from a fairly normal scan to focal or diffuse atrophy, so atrophy does not settle the diagnosis. The scan serves to screen for significant cerebrovascular disease, brain tumor, subdural hematoma or normal pressure hydrocephalus."
+          "body": ". אטרופיה מוחית שנמצאה ב- CT.** Brain imaging can look nearly normal or show atrophy in Alzheimer disease. It also helps detect other causes such as a subdural hematoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אפקט דיכאוני.** Depression may mimic dementia and is likely also a risk factor for Alzheimer disease, so low affect does not show whether he has Alzheimer disease or depression. It is a finding to treat, because treating depression may improve cognitive performance as well as mood."
+          "body": ". אפקט דיכאוני.** Depression can impair concentration and memory. Treating it may improve cognition as well as mood."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפרעה בקשב.** Impaired attention also occurs with depression and delirium, so it does not point specifically to Alzheimer disease."
+          "body": ". הפרעה בקשב.** Poor attention can also accompany depression and could contribute to his difficulty with serial subtraction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". החמרה הדרגתית במצב הקוגניטיבי.** Gradual worsening of cognition over the past year is the insidious, progressive course required for probable Alzheimer dementia."
+          "body": ". החמרה הדרגתית במצב הקוגניטיבי.** A decline over months to years fits the characteristic onset of Alzheimer dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Probable Alzheimer dementia rests on an insidious onset over months to years with a clear history of worsening cognition.** Atrophy, low mood and inattention do not point to it specifically.\n"
+        "text": "**His daughter describes gradually worsening cognition over the past year. This slow onset and progression support Alzheimer disease more specifically than the scan or mood symptoms.**\n"
       },
       {
         "options": [
@@ -3722,7 +3722,7 @@
         ]
       },
       {
-        "text": "\nTrap: Atrophy on the scan feels like objective proof, but what the diagnosis requires is a clear-cut history of worsening cognition by report or observation, here the account his daughter gives.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 905–906, Table 59-1."
+        "text": "\nTrap: Before diagnosing dementia from atrophy and a low test score, ask which everyday activities he can no longer manage independently.\n\nReference · Hazzard 8e, ch. 59, pp. 895–896, 905–906, Table 59-1."
       }
     ]
   },
@@ -8875,7 +8875,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**In general, artery-to-artery embolism occurs when a vessel is narrowed to a degree that decreases pressure across the arterial segment. A lacunar infarct usually results from disease of a small penetrating artery.**\n\n**A. שבץ משני ל-Patent Foramen Ovale הוא תמיד ממקור טרומבוזיס ורידי ו- paradoxical embolism.** A venous clot can cross a patent foramen ovale, but a clot can also form within the opening itself.\n**B. שבץ של כלי דם גדולים נובע בשכיחות גבוהה מאמבוליה מ- common carotid artery.** The origin of the common carotid artery is also a site of atheroma, but it is less often the cause of stroke or transient ischemic attack. Atheroma commonly has a predilection for the internal carotid origin, the carotid siphon, the middle cerebral artery stem and the vertebrobasilar junction.\n**C. אוטמים לקונרים נגרמים מאמבוליה ל- penetrating arteries מכלי דם ב- circle of Willis.** An embolus can block a penetrating artery. More often, lipohyalinosis narrows the vessel or a local atherothrombotic lesion obstructs its origin.\n**D. שבץ במנגנון artery to artery embolism יקרה בדרך כלל בכלי דם עם חסימה מוקדמת של >70%.** Marked narrowing at the internal carotid origin favors embolism. An ulcerated plaque can also shed emboli at 50 to 70 percent stenosis, though less commonly.\n\nTrap: The common carotid artery ends at the bifurcation, a frequent site of plaque. The plaque usually starts on the internal carotid side.\n\nKey note: The key accepts ג, ד. The published key gives credit for multiple answers. Small-vessel disease usually causes lacunar infarcts, although an embolus can block a penetrating artery. Severe carotid narrowing favors artery-to-artery embolism, but ulcerated plaque can also embolize with less narrowing.\n\nCurrent practice: The 2023 European Society for Vascular Surgery guidelines also consider plaque features and evidence of spontaneous microembolization when assessing stroke risk.\n\nReference · Hazzard 8e, Ch. 62, pp. 957–958, 960, 962; Fisher, Arch Neurol 1979, pp. 65–73, PMID 420625; ESVS carotid guidelines 2023, PDF pp. 11, 19; Frontiers in Neurology 2026, 1889405, p. 2.",
+    "explanation": "**The exam links artery-to-artery embolism to stenosis above 70%. The other credited mechanism, an embolus blocking a penetrating artery, can cause a lacunar infarct, although local small-vessel disease is more common.**\n\n**A. שבץ משני ל-Patent Foramen Ovale הוא תמיד ממקור טרומבוזיס ורידי ו- paradoxical embolism.** A venous clot can cross a patent foramen ovale. A clot can also form in the opening itself.\n**B. שבץ של כלי דם גדולים נובע בשכיחות גבוהה מאמבוליה מ- common carotid artery.** Plaque at the common carotid origin is a less frequent cause of stroke or transient ischemic attack.\n**C. אוטמים לקונרים נגרמים מאמבוליה ל- penetrating arteries מכלי דם ב- circle of Willis.** A lacunar infarct involves a single penetrating artery. More often the artery narrows from lipohyalinosis or a plaque obstructs its origin.\n**D. שבץ במנגנון artery to artery embolism יקרה בדרך כלל בכלי דם עם חסימה מוקדמת של >70%.** Marked internal carotid narrowing can lower pressure across a plaque and favor embolism. An ulcerated plaque can also shed emboli at 50% to 70% stenosis.\n\nTrap: At the carotid bifurcation, distinguish the common carotid artery from the origin of the internal carotid artery, where plaque usually begins.\n\nKey note: The key accepts ג, ד. The published key gives credit for multiple answers. Small-vessel disease usually causes lacunar infarcts, although an embolus can block a penetrating artery. Severe carotid narrowing favors artery-to-artery embolism, but ulcerated plaque can also embolize with less narrowing.\n\nCurrent practice: The 2023 European Society for Vascular Surgery guidelines also consider plaque features and evidence of spontaneous microembolization when assessing stroke risk.\n\nReference · Hazzard 8e, Ch. 62, pp. 957–958, 960, 962; Fisher, Arch Neurol 1979, pp. 65–73, PMID 420625; ESVS carotid guidelines 2023, PDF pp. 11, 19; Frontiers in Neurology 2026, 1889405, p. 2. December 2021 subspecialty paper, Q1 and key, PDF p. 1.",
     "ref": "Hazzard 7e · p. 969-976",
     "images": [],
     "topic": 20,
@@ -8898,34 +8898,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". שבץ משני ל-Patent Foramen Ovale הוא תמיד ממקור טרומבוזיס ורידי ו- paradoxical embolism.** A venous clot can cross a patent foramen ovale, but a clot can also form within the opening itself."
+          "body": ". שבץ משני ל-Patent Foramen Ovale הוא תמיד ממקור טרומבוזיס ורידי ו- paradoxical embolism.** A venous clot can cross a patent foramen ovale. A clot can also form in the opening itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". שבץ של כלי דם גדולים נובע בשכיחות גבוהה מאמבוליה מ- common carotid artery.** The origin of the common carotid artery is also a site of atheroma, but it is less often the cause of stroke or transient ischemic attack. Atheroma commonly has a predilection for the internal carotid origin, the carotid siphon, the middle cerebral artery stem and the vertebrobasilar junction."
+          "body": ". שבץ של כלי דם גדולים נובע בשכיחות גבוהה מאמבוליה מ- common carotid artery.** Plaque at the common carotid origin is a less frequent cause of stroke or transient ischemic attack."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אוטמים לקונרים נגרמים מאמבוליה ל- penetrating arteries מכלי דם ב- circle of Willis.** An embolus can block a penetrating artery. More often, lipohyalinosis narrows the vessel or a local atherothrombotic lesion obstructs its origin."
+          "body": ". אוטמים לקונרים נגרמים מאמבוליה ל- penetrating arteries מכלי דם ב- circle of Willis.** A lacunar infarct involves a single penetrating artery. More often the artery narrows from lipohyalinosis or a plaque obstructs its origin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". שבץ במנגנון artery to artery embolism יקרה בדרך כלל בכלי דם עם חסימה מוקדמת של >70%.** Marked narrowing at the internal carotid origin favors embolism. An ulcerated plaque can also shed emboli at 50 to 70 percent stenosis, though less commonly."
+          "body": ". שבץ במנגנון artery to artery embolism יקרה בדרך כלל בכלי דם עם חסימה מוקדמת של >70%.** Marked internal carotid narrowing can lower pressure across a plaque and favor embolism. An ulcerated plaque can also shed emboli at 50% to 70% stenosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In general, artery-to-artery embolism occurs when a vessel is narrowed to a degree that decreases pressure across the arterial segment. A lacunar infarct usually results from disease of a small penetrating artery.**\n"
+        "text": "**The exam links artery-to-artery embolism to stenosis above 70%. The other credited mechanism, an embolus blocking a penetrating artery, can cause a lacunar infarct, although local small-vessel disease is more common.**\n"
       },
       {
         "options": [
@@ -8948,7 +8948,7 @@
         ]
       },
       {
-        "text": "\nTrap: The common carotid artery ends at the bifurcation, a frequent site of plaque. The plaque usually starts on the internal carotid side.\n\nKey note: The key accepts ג, ד. The published key gives credit for multiple answers. Small-vessel disease usually causes lacunar infarcts, although an embolus can block a penetrating artery. Severe carotid narrowing favors artery-to-artery embolism, but ulcerated plaque can also embolize with less narrowing.\n\nCurrent practice: The 2023 European Society for Vascular Surgery guidelines also consider plaque features and evidence of spontaneous microembolization when assessing stroke risk.\n\nReference · Hazzard 8e, Ch. 62, pp. 957–958, 960, 962; Fisher, Arch Neurol 1979, pp. 65–73, PMID 420625; ESVS carotid guidelines 2023, PDF pp. 11, 19; Frontiers in Neurology 2026, 1889405, p. 2."
+        "text": "\nTrap: At the carotid bifurcation, distinguish the common carotid artery from the origin of the internal carotid artery, where plaque usually begins.\n\nKey note: The key accepts ג, ד. The published key gives credit for multiple answers. Small-vessel disease usually causes lacunar infarcts, although an embolus can block a penetrating artery. Severe carotid narrowing favors artery-to-artery embolism, but ulcerated plaque can also embolize with less narrowing.\n\nCurrent practice: The 2023 European Society for Vascular Surgery guidelines also consider plaque features and evidence of spontaneous microembolization when assessing stroke risk.\n\nReference · Hazzard 8e, Ch. 62, pp. 957–958, 960, 962; Fisher, Arch Neurol 1979, pp. 65–73, PMID 420625; ESVS carotid guidelines 2023, PDF pp. 11, 19; Frontiers in Neurology 2026, 1889405, p. 2. December 2021 subspecialty paper, Q1 and key, PDF p. 1."
       }
     ],
     "sourceOptionOrder": true
@@ -196774,7 +196774,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**During bladder filling, sympathetic tone closes the bladder neck and relaxes the bladder dome, preventing premature emptying.**\n\n**A. המערכת הסימפטטית מופעלת בזמן מילוי השלפוחית ומונעת התרוקנות מוקדמת.** Sympathetic outflow (T11 to L2) increases adrenergic tone to contract the bladder neck and urethra while inhibiting parasympathetic tone to relax the detrusor dome. This coordinated storage response prevents premature emptying during filling.\n**B. המערכת הפראסימפטטית מרפה את השריר של השלפוחית.** Parasympathetic cholinergic impulses (S2 to S4) contract the bladder to empty it rather than relaxing it. Voiding occurs when sympathetic and somatic tones diminish as parasympathetic firing rises.\n**C. המערכת הסימפטטית משפיעה על הטונוס של שרירי רצפת האגן.** Somatic innervation (S2 to S4), rather than sympathetic tone, maintains contraction of the pelvic floor muscles and striated urethral sphincter.\n**D. המערכת הסימפטטית גורמת לתחושת הרגשת דחיפות במתן שתן.** Afferent pathways via somatic and autonomic nerves carry bladder volume information to the spinal cord and cortex. Sympathetic motor output mediates outlet closure and detrusor relaxation rather than sensory urgency.\n\nTrap: Pelvic floor tone sounds autonomic, but it is somatic, whereas the sympathetic system closes the bladder neck during filling.\n\nReference · Hazzard 8e, ch. 47, p. 700.",
+    "explanation": "**During filling, sympathetic activity keeps the bladder neck closed and the bladder muscle relaxed so urine can accumulate without premature emptying.**\n\n**A. המערכת הסימפטטית מופעלת בזמן מילוי השלפוחית ומונעת התרוקנות מוקדמת.** Sympathetic fibers from T11 to L2 increase adrenergic tone while inhibiting the parasympathetic signals that contract the bladder.\n**B. המערכת הפראסימפטטית מרפה את השריר של השלפוחית.** Parasympathetic fibers from S2 to S4 stimulate bladder contraction through cholinergic signals during voiding.\n**C. המערכת הסימפטטית משפיעה על הטונוס של שרירי רצפת האגן.** Somatic fibers from S2 to S4 maintain contraction of the pelvic floor and the striated urethral sphincter.\n**D. המערכת הסימפטטית גורמת לתחושת הרגשת דחיפות במתן שתן.** Sensory fibers carry information about bladder filling to the spinal cord through both somatic and autonomic nerves.\n\nTrap: During voiding, parasympathetic activity increases while sympathetic and somatic activity fall, allowing urine to flow.\n\nReference · Hazzard 8e, ch. 47, p. 700.",
     "ref": "Hazzard 8e · p. 700",
     "images": [],
     "topic": 11,
@@ -196792,34 +196792,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". המערכת הסימפטטית מופעלת בזמן מילוי השלפוחית ומונעת התרוקנות מוקדמת.** Sympathetic outflow (T11 to L2) increases adrenergic tone to contract the bladder neck and urethra while inhibiting parasympathetic tone to relax the detrusor dome. This coordinated storage response prevents premature emptying during filling."
+          "body": ". המערכת הסימפטטית מופעלת בזמן מילוי השלפוחית ומונעת התרוקנות מוקדמת.** Sympathetic fibers from T11 to L2 increase adrenergic tone while inhibiting the parasympathetic signals that contract the bladder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". המערכת הפראסימפטטית מרפה את השריר של השלפוחית.** Parasympathetic cholinergic impulses (S2 to S4) contract the bladder to empty it rather than relaxing it. Voiding occurs when sympathetic and somatic tones diminish as parasympathetic firing rises."
+          "body": ". המערכת הפראסימפטטית מרפה את השריר של השלפוחית.** Parasympathetic fibers from S2 to S4 stimulate bladder contraction through cholinergic signals during voiding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". המערכת הסימפטטית משפיעה על הטונוס של שרירי רצפת האגן.** Somatic innervation (S2 to S4), rather than sympathetic tone, maintains contraction of the pelvic floor muscles and striated urethral sphincter."
+          "body": ". המערכת הסימפטטית משפיעה על הטונוס של שרירי רצפת האגן.** Somatic fibers from S2 to S4 maintain contraction of the pelvic floor and the striated urethral sphincter."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". המערכת הסימפטטית גורמת לתחושת הרגשת דחיפות במתן שתן.** Afferent pathways via somatic and autonomic nerves carry bladder volume information to the spinal cord and cortex. Sympathetic motor output mediates outlet closure and detrusor relaxation rather than sensory urgency."
+          "body": ". המערכת הסימפטטית גורמת לתחושת הרגשת דחיפות במתן שתן.** Sensory fibers carry information about bladder filling to the spinal cord through both somatic and autonomic nerves."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**During bladder filling, sympathetic tone closes the bladder neck and relaxes the bladder dome, preventing premature emptying.**\n"
+        "text": "**During filling, sympathetic activity keeps the bladder neck closed and the bladder muscle relaxed so urine can accumulate without premature emptying.**\n"
       },
       {
         "options": [
@@ -196842,7 +196842,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pelvic floor tone sounds autonomic, but it is somatic, whereas the sympathetic system closes the bladder neck during filling.\n\nReference · Hazzard 8e, ch. 47, p. 700."
+        "text": "\nTrap: During voiding, parasympathetic activity increases while sympathetic and somatic activity fall, allowing urine to flow.\n\nReference · Hazzard 8e, ch. 47, p. 700."
       }
     ]
   },
@@ -231606,7 +231606,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Right ocular and facial weakness with left limb weakness and sensory loss localizes to the brainstem.** Cranial nerve pathways lie close to the long tracts for the opposite side of the body.\n\n**A. אונה פריאטלית ימנית.** A right hemispheric lesion causes contralateral left-sided facial and limb deficits. Her left face is normal, and the most prominent symptoms of a parietal lesion are contralateral hemineglect, hemi-inattention and a tendency not to use the affected hand and arm.\n**B. גזע המוח.** A brainstem lesion can affect the cranial nerves on its own side while interrupting motor and sensory pathways for the opposite limbs.\n**C. חוט השדרה.** Spinal cord lesions spare cranial nerves and typically cause a sensory level. Absent back pain, sensory level, or sphincter dysfunction argues against cord disease.\n**D. חיבור עצב-שריר.** Myasthenia causes fatigable ptosis and dysphagia without sensory loss or spasticity. Hyperreflexia, spasticity, and hemisensory loss localize centrally rather than to the neuromuscular junction.\n\nTrap: A right parietal lesion could explain left sensory loss, but it does not account for the right eye movement deficit and right facial weakness.\n\nReference · Harrison 22e, p. 176; Harrison 22e, Ch. 433, p. 3382, Table 433-1.",
+    "explanation": "**Right facial weakness with left arm and leg weakness is a crossed pattern that localizes to the brainstem. The right eye movement abnormality adds another cranial nerve sign.**\n\n**A. אונה פריאטלית ימנית.** A right parietal lesion can cause left neglect. It can also explain left sensory loss but does not account for the right eye and facial findings.\n**B. גזע המוח.** The brainstem contains cranial nerve pathways close to the long tracts. A lesion here can impair sensation on the opposite side of the body.\n**C. חוט השדרה.** A spinal cord lesion usually spares the head and may cause a sensory level or sphincter dysfunction.\n**D. חיבור עצב-שריר.** Neuromuscular junction disease typically causes fatigable weakness with intact sensation. Her sensory loss and brisk reflexes favor a central lesion.\n\nTrap: Before attributing ptosis and dysphagia to the neuromuscular junction, check sensation and reflexes in the limbs.\n\nReference · Harrison 22e, p. 176; Harrison 22e, Ch. 433, p. 3382, Table 433-1.",
     "ref": "Harrison · ch. 433 · p. 3382 · Table 433-1",
     "images": [],
     "topic": 78,
@@ -231623,34 +231623,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אונה פריאטלית ימנית.** A right hemispheric lesion causes contralateral left-sided facial and limb deficits. Her left face is normal, and the most prominent symptoms of a parietal lesion are contralateral hemineglect, hemi-inattention and a tendency not to use the affected hand and arm."
+          "body": ". אונה פריאטלית ימנית.** A right parietal lesion can cause left neglect. It can also explain left sensory loss but does not account for the right eye and facial findings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". גזע המוח.** A brainstem lesion can affect the cranial nerves on its own side while interrupting motor and sensory pathways for the opposite limbs."
+          "body": ". גזע המוח.** The brainstem contains cranial nerve pathways close to the long tracts. A lesion here can impair sensation on the opposite side of the body."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חוט השדרה.** Spinal cord lesions spare cranial nerves and typically cause a sensory level. Absent back pain, sensory level, or sphincter dysfunction argues against cord disease."
+          "body": ". חוט השדרה.** A spinal cord lesion usually spares the head and may cause a sensory level or sphincter dysfunction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חיבור עצב-שריר.** Myasthenia causes fatigable ptosis and dysphagia without sensory loss or spasticity. Hyperreflexia, spasticity, and hemisensory loss localize centrally rather than to the neuromuscular junction."
+          "body": ". חיבור עצב-שריר.** Neuromuscular junction disease typically causes fatigable weakness with intact sensation. Her sensory loss and brisk reflexes favor a central lesion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Right ocular and facial weakness with left limb weakness and sensory loss localizes to the brainstem.** Cranial nerve pathways lie close to the long tracts for the opposite side of the body.\n"
+        "text": "**Right facial weakness with left arm and leg weakness is a crossed pattern that localizes to the brainstem. The right eye movement abnormality adds another cranial nerve sign.**\n"
       },
       {
         "options": [
@@ -231673,7 +231673,7 @@
         ]
       },
       {
-        "text": "\nTrap: A right parietal lesion could explain left sensory loss, but it does not account for the right eye movement deficit and right facial weakness.\n\nReference · Harrison 22e, p. 176; Harrison 22e, Ch. 433, p. 3382, Table 433-1."
+        "text": "\nTrap: Before attributing ptosis and dysphagia to the neuromuscular junction, check sensation and reflexes in the limbs.\n\nReference · Harrison 22e, p. 176; Harrison 22e, Ch. 433, p. 3382, Table 433-1."
       }
     ]
   },
@@ -233099,7 +233099,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Mild cognitive impairment combines a cognitive concern and test performance below that expected for age and education with preserved independence, even if tasks take longer.**\n\n**A. Vascular Dementia.** She still drives, shops and manages her money, so she does not meet the criteria for dementia, which this diagnosis requires first. It would fit a patient with dementia, typically of acute onset, stepwise course or both, and evidence of relevant cerebrovascular disease on brain imaging.\n**B. Mild Cognitive Impairment.** The decline reported in her history comes with a Mini-Mental State Examination score of 22, which is 5 points below her norm of 27 and so lower than expected for her. She maintains her independence in driving, finances, shopping and medicines, although they take more time than before, as this diagnosis allows.\n**C. Alzheimer’s Dementia.** Alzheimer dementia requires cognitive decline that interferes with independence, which her driving, shopping and finances exclude. It would fit an insidious, gradually progressive decline, most commonly affecting memory, in a patient who already meets the criteria for dementia.\n**D. Subjective Cognitive Decline.** Subjective decline means a concern with test performance in the expected range, whereas her score of 22 is below it.\n\nTrap: Alzheimer dementia is tempting because of her failing memory, her mother’s disease and her slower tasks, but taking more time while keeping her independence is still mild cognitive impairment.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 908, Tables 59-2 and 59-5.",
+    "explanation": "**A score of 22 against an expected 27 documents cognitive impairment. Mild cognitive impairment fits because she still manages medicines, money and shopping independently, even though they take longer.**\n\n**A. Vascular Dementia.** A prior transient ischemic attack alone cannot establish dementia or show that vascular injury caused her memory loss.\n**B. Mild Cognitive Impairment.** The reported decline is supported by performance below expectations for her age and education.\n**C. Alzheimer’s Dementia.** Her family history does not establish dementia because the important distinction is whether she can still perform everyday tasks without help.\n**D. Subjective Cognitive Decline.** Subjective decline would fit a memory concern with performance still in the expected range for her age and education.\n\nTrap: Vascular dementia becomes more plausible when decline follows a stroke or progresses in steps, whereas her family describes gradual memory loss.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 908, Tables 59-2 and 59-5.",
     "ref": "Hazzard 8e · p. 896 · Table 59-2",
     "images": [],
     "topic": 6,
@@ -233117,34 +233117,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vascular Dementia.** She still drives, shops and manages her money, so she does not meet the criteria for dementia, which this diagnosis requires first. It would fit a patient with dementia, typically of acute onset, stepwise course or both, and evidence of relevant cerebrovascular disease on brain imaging."
+          "body": ". Vascular Dementia.** A prior transient ischemic attack alone cannot establish dementia or show that vascular injury caused her memory loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mild Cognitive Impairment.** The decline reported in her history comes with a Mini-Mental State Examination score of 22, which is 5 points below her norm of 27 and so lower than expected for her. She maintains her independence in driving, finances, shopping and medicines, although they take more time than before, as this diagnosis allows."
+          "body": ". Mild Cognitive Impairment.** The reported decline is supported by performance below expectations for her age and education."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Alzheimer’s Dementia.** Alzheimer dementia requires cognitive decline that interferes with independence, which her driving, shopping and finances exclude. It would fit an insidious, gradually progressive decline, most commonly affecting memory, in a patient who already meets the criteria for dementia."
+          "body": ". Alzheimer’s Dementia.** Her family history does not establish dementia because the important distinction is whether she can still perform everyday tasks without help."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Subjective Cognitive Decline.** Subjective decline means a concern with test performance in the expected range, whereas her score of 22 is below it."
+          "body": ". Subjective Cognitive Decline.** Subjective decline would fit a memory concern with performance still in the expected range for her age and education."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mild cognitive impairment combines a cognitive concern and test performance below that expected for age and education with preserved independence, even if tasks take longer.**\n"
+        "text": "**A score of 22 against an expected 27 documents cognitive impairment. Mild cognitive impairment fits because she still manages medicines, money and shopping independently, even though they take longer.**\n"
       },
       {
         "options": [
@@ -233167,7 +233167,7 @@
         ]
       },
       {
-        "text": "\nTrap: Alzheimer dementia is tempting because of her failing memory, her mother’s disease and her slower tasks, but taking more time while keeping her independence is still mild cognitive impairment.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 908, Tables 59-2 and 59-5."
+        "text": "\nTrap: Vascular dementia becomes more plausible when decline follows a stroke or progresses in steps, whereas her family describes gradual memory loss.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 908, Tables 59-2 and 59-5."
       }
     ]
   },
