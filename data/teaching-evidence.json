@@ -425242,18 +425242,6 @@
       "firstSix": "In multivariate analysis persons 65 years",
       "sha256": "e89b7f7dfaac7ae1132ee195e4462dda969e4745645b7189e3cdb831410415df"
     },
-    "study/92s/row/994752b0d5e3bd8150cc@bbbfbba9191f365539b30eaf7fd2bed33f279d48e37b90e3f829a9fefe6fc5f9": {
-      "source": "Harrison 22e",
-      "locator": "p. 658",
-      "firstSix": "Oxaliplatin is a platinum analogue that",
-      "sha256": "ae5333ce41ec4e7942b7f620d1b43ea55d5fa9bd84a7bf1cce27403bbccacf1a"
-    },
-    "study/92s/row/994752b0d5e3bd8150cc@c861c8f202645543890d9b8a23a2d8d6b23fcbc874eade56e9c397c9db6d359d": {
-      "source": "guidelines/PubMed-33271092-Andre-2020-IDEA-final-overall-survival-LancetOncol-abstract.txt",
-      "locator": "section: INTERPRETATION",
-      "firstSix": "Overall survival results support the use",
-      "sha256": "1b253bba2a6acd007bef33ddaec8ba9da43f4eb7fb9cf923fbd08e899ac59be8"
-    },
     "study/92s/row/b4b9a749f7963833e174@1dcab5cb92d59b184c674cf5c62c9c4c56ccb0aea6d2e9b77bafd6d4bf1fabcb": {
       "source": "Hazzard 8e",
       "locator": "p. 1437",
@@ -520943,12 +520931,6 @@
         }
       ]
     },
-    "study/92s/row/114abd531a936cef6319@38689c7d88d2f6897c504a1e1347d7873d7847197f7629986c1a14ea9e0e51ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1441",
-      "firstSix": "Currently oxaliplatin can be considered for",
-      "sha256": "a56f335188ad3c736cb0fab1d9aaf654600d71bd06805f6633486e2ceaacfc7d"
-    },
     "study/92s/sentence/78b75be4232263a8dcdf@78b75be4232263a8dcdfcb158ccab88fcfbcbedd1c5df541a0aeee7cd8029a03": {
       "source": "Hazzard 8e",
       "locator": "p. 1445",
@@ -521563,20 +521545,6 @@
         }
       ]
     },
-    "study/92s/sentence/9ae9b6a2ae9d61ee799c@9ae9b6a2ae9d61ee799c298f9eaca4d6a74ec1bf9f178e51556988a3c15ebd1b": {
-      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
-      "locator": "section: RECOMMENDATIONS",
-      "firstSix": "In the first-line setting pembrolizumab is",
-      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
-      "also": [
-        {
-          "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
-          "locator": "section: RECOMMENDATIONS",
-          "firstSix": "Encorafenib plus cetuximab is recommended for",
-          "sha256": "71f3c1adc3c3634c1191d74d4fc0375f0f4227fb070be21b6a46b9fd7eae562c"
-        }
-      ]
-    },
     "study/92s/sentence/d398d03af9b21a91e47d@d398d03af9b21a91e47dddd12519b00228c23717774a65677efb358d24b74fbf": {
       "source": "Harrison 22e",
       "locator": "p. 658",
@@ -521696,20 +521664,6 @@
       "locator": "p. 1442",
       "firstSix": "Advanced CRC Surgery advanced CRC Removal",
       "sha256": "781f2d1256c5955711d4dcfc5933ce6e8fbc7959f7457673af13739c02f42fa9"
-    },
-    "study/92s/row/7e1bcabc16cef2a53fce@d94e6b8126851e94fef041e89e580496c27584284d0da947479f79f5d4670111": {
-      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
-      "locator": "section: RECOMMENDATIONS",
-      "firstSix": "In the first-line setting pembrolizumab is",
-      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 658",
-          "firstSix": "The effect of cetuximab and panitumumab",
-          "sha256": "208a62a2567070b6cc30209dbc6bee00ad4d7746ba3e09d1d583ad2306552735"
-        }
-      ]
     },
     "study/92s/sentence/35898b63136f3ffaa650@35898b63136f3ffaa650d963bb51ae929ae59728a4bbd2312e50f02123d4aec4": {
       "source": "Hazzard 8e",
@@ -521937,20 +521891,6 @@
       "firstSix": "It may be reasonable to discontinue",
       "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807"
     },
-    "study/92s/sentence/1e4ae4a3c08e290c768d@1e4ae4a3c08e290c768d967f9ddcb1be84b40db7ad3c9dd5822a6817093cef79": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1448",
-      "firstSix": "In a retrospective multicenter study by",
-      "sha256": "dd74305fbb22e573381bc1de6ede0d2250d9a4c5cc319f18a36ea67c6f61d2de",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1448",
-          "firstSix": "Operative mortality and 5-year survival rates",
-          "sha256": "f439fa3ba1ac3e7933a8716282ee32dcce7641e9d92fa9b430e417d8dde68ed6"
-        }
-      ]
-    },
     "study/92s/row/4a045f6a944b22341ea2@e5574950a3a91036689dcdcc394ff69465776b3303be18ad677f6b6c9c1a463e": {
       "source": "guidelines/PubMed-35834777-Kindler-2022-POLO-final-overall-survival-JCO-abstract.txt",
       "locator": "section: RESULTS",
@@ -521988,20 +521928,6 @@
       "locator": "p. 1439",
       "firstSix": "The US Preventive Services Task Force",
       "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7"
-    },
-    "study/92s/sentence/115fe97696be72f57a93@115fe97696be72f57a935d5775d8955bf98491bd131cb2b40d5db0993e794345": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "Ample evidence suggests that surgical resection",
-      "sha256": "bf87eaf1ccf3baaa6cdaf5a7fb861a495c439710d7e72715b3c70ca0b04485cf",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1445",
-          "firstSix": "Similarly the operative mortality in 138",
-          "sha256": "028b0cb73e3acd92bd88cbc900034d8b0b205adc17fd261136e965b7fbb0e543"
-        }
-      ]
     },
     "study/92s/sentence/46d2bd1a5cf0d37f4eb7@46d2bd1a5cf0d37f4eb71cc405d3210e23b4095e24a5b9cae068c5d0c9306b1b": {
       "source": "Hazzard 8e",
@@ -522199,20 +522125,6 @@
       "firstSix": "Positive results on stool-based screening tests",
       "sha256": "1dc095976147d01a2e30e3f7fd0b014278edf8170515cab13cc68c00f36e2443"
     },
-    "study/92s/row/7e1bcabc16cef2a53fce@1dfe3ee518da2e4bb12b335b518c6eca4ffc19a3b02373b6fb29d9faf16ecfd2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1444",
-      "firstSix": "A severe rash early in the",
-      "sha256": "34b3a218b13d8d3dd72004005b03b7bc2552012d2d79bb232646efa9ca727ee3",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1444",
-          "firstSix": "The most common severe toxicities of",
-          "sha256": "2371d4fd5b95e6549815fac2642806f00fce3b24958a18a26ac852e65f8b7e74"
-        }
-      ]
-    },
     "study/92s/row/e7475fcf282087789acc@d77eb75bfec51e0622b398750054c5a8f59949c2bab331d4d8bd85d09b039c3f": {
       "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
       "locator": "section: RECOMMENDATIONS",
@@ -522224,12 +522136,6 @@
       "locator": "p. 1440",
       "firstSix": "A benefit for postoperative chemotherapy has",
       "sha256": "ab12d0db9596c490ed1a3b0590f976334dfd4de7c72e72ae7226d58f8f4f0498"
-    },
-    "study/92s/row/114abd531a936cef6319@c83739785c9961078f31df34a9967ad0516dfa784b24effde3cd29eef594aec8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1441",
-      "firstSix": "In 2013 an updated analysis of",
-      "sha256": "aaa208a52044cf1ced7e8575f755b21de6fa9f4768c8d56513383aa5066aae8d"
     },
     "study/92s/row/a6a545a3caefb149ec50@d6bed21b6ea09da5e3734483ccf3ecdd8756caa9fc9d4e4fc413b295510d79f9": {
       "source": "Hazzard 8e",
@@ -522274,6 +522180,178 @@
       "locator": "p. 1441",
       "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
       "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+    },
+    "study/92s/row/f86ca21465bcb6cc1e2f@69bb3c65b740581263559f266eaffb22b088cba8483f1e3c969133997de837d4": {
+      "source": "guidelines/PubMed-33271092-Andre-2020-IDEA-final-overall-survival-LancetOncol-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "Overall survival results support the use",
+      "sha256": "1b253bba2a6acd007bef33ddaec8ba9da43f4eb7fb9cf923fbd08e899ac59be8"
+    },
+    "study/92s/row/df41c34072aeb15f58ab@f6ffd04345044646512a11816c66bc867b29fb1ad9b1063c280fe4057aa1d0ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "Currently oxaliplatin can be considered for",
+      "sha256": "a56f335188ad3c736cb0fab1d9aaf654600d71bd06805f6633486e2ceaacfc7d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "Until then the current data need",
+          "sha256": "0694b97d999efc41567666bbd6dd342abb788023de0bddb6ff43ffe0036bc701"
+        }
+      ]
+    },
+    "study/92s/row/f86ca21465bcb6cc1e2f@317cf328192cc13c894537a9a6df56d6787ba8384fe784f39c0414522ca95040": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "In 2013 an updated analysis of",
+      "sha256": "aaa208a52044cf1ced7e8575f755b21de6fa9f4768c8d56513383aa5066aae8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+          "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+        }
+      ]
+    },
+    "study/92s/row/df41c34072aeb15f58ab@b0ba1cb4166b085e2f79b14f7bc280704a72b11ae4bccb600ef971a564537fba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "Currently oxaliplatin can be considered for",
+      "sha256": "a56f335188ad3c736cb0fab1d9aaf654600d71bd06805f6633486e2ceaacfc7d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "Until then the current data need",
+          "sha256": "0694b97d999efc41567666bbd6dd342abb788023de0bddb6ff43ffe0036bc701"
+        }
+      ]
+    },
+    "study/92s/sentence/c2cb9fa195c01112ec63@c2cb9fa195c01112ec632003618d288b3f38b2a7300dc9b1d6ead3af44c6e3c1": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In the first-line setting pembrolizumab is",
+      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "Patients without mutations of the RAS/RAF",
+          "sha256": "32f7c9843dd4988aa285daf9269fab1c69496b149d33c49421c2741e9cc819f7"
+        }
+      ]
+    },
+    "study/92s/sentence/54b9e9e28f8a0d3e4ebd@54b9e9e28f8a0d3e4ebdbe077e30fc39d5c05d5ab39922e6ef923deecbb18b20": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In the first-line setting pembrolizumab is",
+      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "Patients without mutations of the RAS/RAF",
+          "sha256": "32f7c9843dd4988aa285daf9269fab1c69496b149d33c49421c2741e9cc819f7"
+        },
+        {
+          "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+          "locator": "section: RECOMMENDATIONS",
+          "firstSix": "Encorafenib plus cetuximab is recommended for",
+          "sha256": "71f3c1adc3c3634c1191d74d4fc0375f0f4227fb070be21b6a46b9fd7eae562c"
+        }
+      ]
+    },
+    "study/92s/row/df41c34072aeb15f58ab@e10173f61240a0ae5a109074927da46125c4300a4a0a3cae6f3b0fc569cba677": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "The data showed trend toward a",
+      "sha256": "89234642f4ff9bb09f1d1dbc6a3d66185bea1139cbdaf44c5ad7ca15e8ac6a10",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "In 2012 Sanoff et al published",
+          "sha256": "a40f63eb7f0adeb34f281cb4bb25d6dc81a5e5df04474d9154e41a911f6c4280"
+        }
+      ]
+    },
+    "study/92s/row/55d1066d3c87e1a8651f@83c9c4fd71a7c5952d08a06142ad4e7738110cc54fe4645d9b3fe050dbf433ea": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In the first-line setting pembrolizumab is",
+      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "Patients without mutations of the RAS/RAF",
+          "sha256": "32f7c9843dd4988aa285daf9269fab1c69496b149d33c49421c2741e9cc819f7"
+        }
+      ]
+    },
+    "study/92s/sentence/8d57cb2243402c5540e8@8d57cb2243402c5540e8a3bf32768ebc9c83a5f455e21f32b285b275e083826f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "One measure of frailty G8 was",
+      "sha256": "d868ead855a0225d6402103af2caea2f01540437bc2c2bd9e24352329de2d5d0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1448",
+          "firstSix": "In a retrospective multicenter study by",
+          "sha256": "dd74305fbb22e573381bc1de6ede0d2250d9a4c5cc319f18a36ea67c6f61d2de"
+        }
+      ]
+    },
+    "study/92s/sentence/5465a6ce335d1e694d6d@5465a6ce335d1e694d6d52dc52caf67a6b90483d1f44c4bd5baa54dcd83809aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Similarly the operative mortality in 138",
+      "sha256": "028b0cb73e3acd92bd88cbc900034d8b0b205adc17fd261136e965b7fbb0e543",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "These results are virtually identical to",
+          "sha256": "03bfd056fbf8ceaa08066541a691e356af6d4a3c3e040f1b77a96e5ed142edd7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Ample evidence suggests that surgical resection",
+          "sha256": "bf87eaf1ccf3baaa6cdaf5a7fb861a495c439710d7e72715b3c70ca0b04485cf"
+        }
+      ]
+    },
+    "study/92s/row/55d1066d3c87e1a8651f@1dfe3ee518da2e4bb12b335b518c6eca4ffc19a3b02373b6fb29d9faf16ecfd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "A severe rash early in the",
+      "sha256": "34b3a218b13d8d3dd72004005b03b7bc2552012d2d79bb232646efa9ca727ee3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1444",
+          "firstSix": "The most common severe toxicities of",
+          "sha256": "2371d4fd5b95e6549815fac2642806f00fce3b24958a18a26ac852e65f8b7e74"
+        }
+      ]
+    },
+    "study/92s/row/df41c34072aeb15f58ab@30876f4d98eb3823737bee5297a0daea465a83668f8c2d7012882ecd56fb5c92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "In 2013 an updated analysis of",
+      "sha256": "aaa208a52044cf1ced7e8575f755b21de6fa9f4768c8d56513383aa5066aae8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "Additionally a subgroup analysis of adults",
+          "sha256": "28883e0d2b1737d9c3a6262262cd610acabb3e44e4c010bd02d16afc7afcbd53"
+        }
+      ]
     }
   },
   "corrections": {
@@ -558882,8 +558960,8 @@
       "change": "4325e8c194749c83a8f692acf78c21243d50844a8e29e3073df641fa45bf2c96"
     },
     "study/92s": {
-      "issue": "summary2-2612/s92/92s",
-      "change": "10c98018f2e59e74659d7f9f0bb9980b970a9d8dccfd1ba9828fee8707c29535"
+      "issue": "t5-2712/s92/92s",
+      "change": "a9561455352ec1c1d9d51535c1f093e47184450e23a54e850a6c2244bfdc3624"
     },
     "study/93s": {
       "issue": "lost-facts-2612/93s",
