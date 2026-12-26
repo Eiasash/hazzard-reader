@@ -438,8 +438,11 @@ function tableTitle(table,wrap,scan,above,chapter){
     if(/^\d+$/.test(reader.cid)&&isTableHeading(title))return {caption:title};
   }
   const headings=[...table.tHead?.rows?.[0]?.cells||[]].map(columnLabel).filter(Boolean);
-  // A Study table right under its heading already has its name there.
-  if(/s$/.test(chapter||'')&&(headings[0]==='Measure'||above?.matches('h2,h3,h4')))return {caption:section()};
+  // A Study table without a name of its own is called by its heading, a Hebrew one under an English heading by its first column.
+  if(/s$/.test(reader.cid)){
+    const name=section(),hebrew=/[\u0590-\u05ff]/;
+    return {caption:hebrew.test(headings[0])&&!hebrew.test(name)?headings[0]:name};
+  }
   return {caption:headings.length?headings.slice(0,3).join(' · '):section()};
 }
 const numberedTableCaption=/^(Table|טבלה)\s+(\d+(?:[-.–—]\d+[a-z]?)?)(?=\s|[■:—–.,-]|Table\s|$)/iu;
@@ -473,9 +476,9 @@ function columnFootnote(cell){
   return [...cell.querySelectorAll('sup')].map(s=>s.textContent).join(',');
 }
 // Study pages are typed in mixed case, so a word in capitals there is an
-// abbreviation. Only the headings of the printed book need the lowercase form.
+// abbreviation, also when it is the whole column name (DKA beside Check). Only the headings of the printed book need the lowercase form.
 function typedHeading(cell,text){
-  return /s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')&&/\p{Ll}/u.test(text);
+  return /s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')&&/\p{Ll}/u.test(text+(cell.parentElement?.textContent||''));
 }
 const printLocator=/\s*(?:\bon\s+)?(?:\bpp?\.\s*\d+(?:\s*[–-]\s*\d+)?(?:,\s*\d{2,4}(?:\s*[–-]\s*\d+)?)*|\b(?:Harrison\s+)?(?:Tables?|Figs?\.|Figures?)\s*\d+-\d+[A-Z]?(?:\s*(?:,|to|and|&|–)\s*\d+-\d+[A-Z]?)*)/g;
 function columnLabel(cell){

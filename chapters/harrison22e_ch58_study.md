@@ -2,11 +2,22 @@
 
 # Acidosis and Alkalosis
 
-**Older adults with CKD, diabetes, cirrhosis, heart failure, diuretic therapy, or hypoalbuminemia frequently present with masked high-anion-gap acidoses, hyporeninemic hypoaldosteronism (type 4 RTA), or mixed acid-base disorders where a normal pH or uncorrected anion gap hides severe pathology.** Always interpret simultaneous blood gas and electrolyte panels in order: verify HCO₃⁻ agreement, albumin-correct the anion gap, check expected compensation, and compare delta values.
+**A normal pH can hide two disorders.** In an older patient with cirrhosis or heart failure taking a diuretic, check whether the PaCO₂ fits the bicarbonate. If albumin is low, correct the anion gap before calling it normal.
+
+In an older adult with diabetes and CKD, a normal gap with high potassium suggests **type 4 renal tubular acidosis (RTA)** from hyporeninemic hypoaldosteronism.
 
 ## Stepwise diagnosis, compensation equations, and mixed disorders
 
-Normal arterial pH is **7.35–7.45** and steady-state PaCO₂ is **~40 mmHg** (Henderson-Hasselbalch: pH = 6.1 + log₁₀([HCO₃⁻] / [0.03 × PaCO₂])). Follow the **8-step approach (Table 58-3)**: draw ABG and venous electrolytes **simultaneously prior to therapy**; confirm calculated ABG [HCO₃⁻] and measured electrolyte [HCO₃⁻] agree within **±2 mmol/L** (disagreement signals sampling or lab error); calculate and **albumin-correct the anion gap**; apply compensation equations; and compare ΔAG vs ΔHCO₃⁻ and ΔCl⁻ vs ΔNa⁺.
+**Start with blood drawn before treatment.** Use the eight steps in Table 58-3.
+
+1. **Can you trust the bicarbonate?** Draw the arterial blood gas (ABG) and venous electrolytes together. The calculated ABG bicarbonate and the measured value should agree within 2 mmol/L. If they differ by more, check for a sampling or laboratory error.
+2. **Is the anion gap high?** Correct it for albumin, then look for causes of high-gap or normal-gap acidosis.
+3. **Is compensation appropriate?** Use the equation for the primary disorder below.
+4. **Is there a second metabolic disorder?** Compare the rise in the gap with the fall in bicarbonate. Also compare the changes in chloride and sodium.
+
+Normal arterial pH is **7.35 to 7.45** and steady-state PaCO₂ is about **40 mm Hg**.
+
+Henderson-Hasselbalch equation<br>pH = 6.1 + log₁₀([HCO₃⁻] / [0.03 × PaCO₂]).
 
 **Expected compensation**
 
@@ -21,10 +32,31 @@ Normal arterial pH is **7.35–7.45** and steady-state PaCO₂ is **~40 mmHg** (
 
 <p data-content-block="how-to-read"><strong>How to read compensation, the anion gap, and mixed disorders</strong></p>
 
-- **Direction and completeness of compensation:** Simple compensation moves PaCO₂ and [HCO₃⁻] in the **same direction**; changes in **opposite directions** prove a **mixed disorder**. Compensation returns pH *toward*, not *to*, normal—with **one exception: prolonged chronic respiratory alkalosis** can normalize pH (pp. 367, 376). Values inside the nomogram's shaded area (Fig. 58-1) do not rule out a mixed disorder—always use Table 58-1 equations.
-- **Anion gap (AG) & albumin correction:** AG = [Na⁺] − ([Cl⁻] + [HCO₃⁻]) (plasma [K⁺] is typically omitted). Normal AG is **6–12 mmol/L** (average **~10 mmol/L**; high AG **>10 mEq/L**). Because hypoalbuminemia lowers the measured AG, **add 2.5 mmol/L to the reported AG for each 1 g/dL serum albumin falls below 4.5 g/dL**. Other causes of a **low AG**: increased unmeasured cations, **lithium intoxication**, cationic immunoglobulins (**plasma cell dyscrasias**), and hyperviscosity/severe hyperlipidemia.
-- **Delta-delta (ΔAG vs ΔHCO₃⁻):** Compare ΔAG (AG − 10) with ΔHCO₃⁻ (25 − [HCO₃⁻]). **ΔAG ≫ ΔHCO₃⁻** detects **high-AG acidosis + metabolic alkalosis** even when pH and [HCO₃⁻] look normal (e.g., uremia or alcoholic ketoacidosis with vomiting). **ΔHCO₃⁻ > ΔAG** indicates **mixed high-AG + non-AG acidosis** (e.g., diarrhea + lactic acidosis, toluene, or DKA/AKA with urinary ketone excretion).
-- **Classic mixed patterns (Table 58-2):** Sepsis/lactic acidosis (**metabolic acidosis + respiratory alkalosis**: PaCO₂ lower than predicted); severe pneumonia, pulmonary edema, or COPD (**metabolic acidosis + respiratory acidosis**: PaCO₂ higher than predicted); **decompensated cirrhosis with ascites on loop/thiazide diuretics** (**metabolic alkalosis + respiratory alkalosis**: PaCO₂ fails to rise, pH markedly elevated); **COPD on diuretics** (**metabolic alkalosis + respiratory acidosis**: pH near normal despite high PaCO₂ and high [HCO₃⁻]).
+**Does the direction fit?** In a simple disorder, PaCO₂ and bicarbonate move in the same direction. Opposite directions establish a mixed disorder. Even a point in the shaded area of the nomogram (Fig. 58-1) can hide a second process. Check the equations in Table 58-1.
+
+Compensation brings pH closer to normal. **Only prolonged chronic respiratory alkalosis** can bring it all the way back to normal.
+
+**Calculate the anion gap (AG).** Omit potassium.
+
+AG = Na⁺ − (Cl⁻ + HCO₃⁻)
+
+- **Low albumin:** add 2.5 mmol/L to the measured AG for each g/dL of albumin below 4.5 g/dL.
+- **Which normal value?** Laboratories report a range of 6 to 12 mmol/L, averaging about 10. Table 58-3 uses a gap above 10 mEq/L to flag a possible high-gap acidosis.
+- **Low AG:** also consider excess unmeasured cations, including lithium intoxication and cationic immunoglobulins in plasma cell dyscrasias. Hyperviscosity or severe hyperlipidemia can also lower the measured gap.
+
+**How much did the gap rise and the bicarbonate fall?**
+
+- ΔAG = corrected AG − 10.
+- ΔHCO₃⁻ = 25 − measured bicarbonate.
+- **Much larger rise in AG:** suspect metabolic alkalosis as well as high-gap acidosis, even with normal pH and bicarbonate. Think of vomiting with uremia or alcoholic ketoacidosis.
+- **Larger fall in bicarbonate:** suspect high-gap and normal-gap acidosis together. Look for diarrhea with lactic acidosis, toluene toxicity or urinary ketone loss in diabetic or alcoholic ketoacidosis.
+
+**Compare measured and predicted PaCO₂ (Table 58-2).**
+
+- **Metabolic acidosis, PaCO₂ too low:** concurrent respiratory alkalosis. Think of sepsis with lactic acidosis.
+- **Metabolic acidosis, PaCO₂ too high:** concurrent respiratory acidosis. Look for severe pneumonia, pulmonary edema or COPD.
+- **Metabolic alkalosis, PaCO₂ fails to rise:** concurrent respiratory alkalosis drives pH even higher. Think of decompensated cirrhosis with ascites on a loop or thiazide diuretic.
+- **Metabolic alkalosis, PaCO₂ too high:** concurrent respiratory acidosis. A patient with COPD taking diuretics may have a nearly normal pH despite high bicarbonate and PaCO₂.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> With albumin of 2.1 g/dL, an anion gap of 10 mmol/L corrects to 16 mmol/L. This reveals a raised gap but does not identify its cause. In June 2026 Q139, pH 7.56 and bicarbonate 33 mmol/L indicate metabolic alkalosis. The arterial carbon dioxide pressure of 38 mm Hg is lower than expected for compensation, indicating <strong>concurrent respiratory alkalosis</strong>. Table 58-2 gives cirrhosis with ascites on diuretics. The question specifies spironolactone, which can instead cause hyperkalemic normal-gap acidosis. All four options received credit (pp. 368, 372, 374).</p></div>
 
@@ -34,7 +66,9 @@ Normal arterial pH is **7.35–7.45** and steady-state PaCO₂ is **~40 mmHg** (
 
 ## High-anion-gap metabolic acidosis and toxic alcohols
 
-Metabolic acidosis depresses intrinsic cardiac contractility (often masked by catecholamines), causes peripheral arterial vasodilation with **central venoconstriction** (predisposing to **pulmonary edema with minimal volume overload**), and causes CNS depression and glucose intolerance. The four main high-AG categories are **lactic acidosis, ketoacidosis, ingested toxins, and kidney failure** (Table 58-4).
+**A high gap narrows the search.** Look for lactic acidosis, ketoacidosis, ingested toxins or kidney failure.
+
+Metabolic acidosis can depress cardiac contractility, although catecholamines may mask the effect. Peripheral arteries dilate and central veins constrict. Even slight volume overload can then cause pulmonary edema. Watch for CNS depression and glucose intolerance.
 
 **Causes of a high anion gap**
 
@@ -43,20 +77,37 @@ Metabolic acidosis depresses intrinsic cardiac contractility (often masked by ca
 | **L-Lactic acidosis** | **Type A** (hypoperfusion: shock, HF, severe anemia, CO/cyanide; **unrecognized bowel ischemia/infarction** is relatively common in older adults on vasopressors);<br>**Type B** (aerobic: malignancy, HIV NRTIs, diabetes, renal/hepatic failure, thiamine deficiency, sepsis, seizures, **metformin/biguanides**, alcohols).<br>**D-Lactic acidosis:** short bowel/bypass/obstruction | Fix underlying hypoperfusion (caution with vasoconstrictors). Reserve NaHCO₃ for **pH <7.00** (target **pH ≤7.20 / [HCO₃⁻] ≤12 mmol/L**; never normalize—risks fluid overload, hypercapnia, overshoot alkalosis, and phosphofructokinase-driven lactate production) |
 | **Diabetic ketoacidosis (DKA / eDKA)** | Hyperglycemia + ketonemia + high AG;<br>**SGLT2 inhibitors** cause **euglycemic DKA** (normal glucose).<br>Nitroprusside dipstick misses **β-hydroxybutyrate** | **Isotonic saline** (avoid overexpansion → hyperchloremic acidosis)<br>+ **IV regular insulin** **0.1 U/kg bolus then 0.1 U/kg/h** until AG normalizes.<br>**NaHCO₃ only if** **pH <7.00** or shock<br>(**50 mEq in 300 mL saline over 30–45 min**; no bolus; target [HCO₃⁻] 10–12, pH ~7.20; watch for hypokalemia & cerebral edema) |
 | **Alcoholic ketoacidosis (AKA)** | Chronic alcohol/binge, vomiting, poor intake, variable glucose, predominantly **β-hydroxybutyrate** (nitroprusside may turn *more* positive during fluid resuscitation) | Give **IV 5% dextrose in 0.9% NaCl**.<br>Closely monitor **hypophosphatemia**, potassium and magnesium.<br>Hypophosphatemia emerges **12–24 h** after admission.<br>Glucose makes it worse, and if severe it can cause weakness, hemolysis, rhabdomyolysis or respiratory arrest |
-| **Salicylates** | Adults: **respiratory alkalosis** or **mixed high-AG acidosis + respiratory alkalosis** (lactate contributes) | Gastric lavage with isotonic saline (not NaHCO₃), **activated charcoal 1 g/kg up to 50 g**, **IV NaHCO₃ to alkalinize urine (pH >7.5)** (pH 6.5 → 7.5 boosts clearance **5-fold**), aggressive K⁺ & dextrose; HD if AKI |
-| **Ethylene glycol / Methanol** | **High AG + osmolar gap >10–15 mOsm/kg H₂O** (Posm = 2[Na⁺] + Glu/18 + BUN/2.8; osmolar gap rises early, falls as AG rises).<br>**EG (antifreeze):** glycolate (ATN) + **urinary oxalate crystals**.<br>**Methanol:** formaldehyde/formic acid (optic nerve/CNS) | **Give fomepizole immediately without waiting for toxic alcohol levels** (**15 mg/kg IV over 30 min, then 10 mg/kg q12h × 4**; continue until pH normal or osmolar gap **<10 mOsm/kg H₂O**) + fluids, thiamine/pyridoxine (EG). **Hemodialysis** if **pH <7.3**, high-AG acidosis, **osmolar gap >20 mOsm/kg H₂O**, or end-organ injury |
+| **Salicylates** | Adults usually have respiratory alkalosis, alone or with high-gap metabolic acidosis.<br>Lactate can contribute to the gap. | **If AKI prevents salicylate clearance, use hemodialysis.**<br>Give IV sodium bicarbonate to raise urine pH above 7.5. Raising urine pH from 6.5 to 7.5 increases clearance fivefold.<br>Correct hypokalemia promptly and give dextrose.<br>Harrison gives activated charcoal 1 g/kg, up to 50 g. |
+| **Ethylene glycol and methanol** | Look for a **high AG and an osmolar gap above 10 to 15 mOsm/kg H₂O**.<br>Calculated osmolality = 2 × Na⁺ + glucose/18 + BUN/2.8 (glucose and BUN in mg/dL).<br>The osmolar gap rises early and falls as the AG rises.<br>**Ethylene glycol (antifreeze):** glycolate causes acute tubular injury. Look for urinary oxalate crystals.<br>**Methanol:** formaldehyde and formic acid damage the optic nerve and CNS. | **Give IV fomepizole immediately. Do not wait for the toxic alcohol level.**<br>Load with 15 mg/kg over 30 minutes, then give 10 mg/kg every 12 hours for 4 doses.<br>For ethylene glycol, give IV fluids, thiamine and pyridoxine.<br>**Harrison’s indications for hemodialysis in ethylene glycol poisoning:** pH below 7.3, high-gap acidosis, osmolar gap above 20 mOsm/kg H₂O or end-organ injury. |
 | **Propylene glycol / Isopropyl alcohol / 5-Oxoproline** | **Propylene glycol:** IV lorazepam/diazepam/phenobarbital/phenytoin vehicle in ICU (high AG + osmolar gap).<br>**Isopropyl alcohol:** metabolized to **acetone** → **high osmolar gap WITHOUT high AG** (hypoglycemia; above 400 mg/dL it is life-threatening).<br>**Pyroglutamic acid (5-oxoproline):** standard-dose or overdose **acetaminophen** in malnourished/critically ill (high AG, **no osmolar gap**) | Stop IV vehicle (fomepizole if severe).<br>Isopropanol: supportive care + **HD** for coma, instability, or **>400 mg/dL**.<br>5-Oxoproline: stop acetaminophen + IV NaHCO₃ (NAC benefit unproven) |
 | **CKD acidosis** | Stage 3B non-AG → Stages 4–5 **high-AG uremic acidosis** (↓ NH₄⁺ excretion; nonmetabolizable anions). Causes **bone CaCO₃ loss, muscle wasting, and faster CKD progression** | Oral alkali (**1.0–1.5 mmol/kg/d**: NaHCO₃ 650 mg = **7.8 mEq**, Shohl's solution, or dietary **fruits & vegetables**—rarely causes hyperkalemia) to maintain [HCO₃⁻] **>22–24 mmol/L** (target ≥22 mmol/L) |
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> (1) Reserve routine alkali for <strong>non-AG acidosis or nonmetabolizable high-AG anions (CKD/toxins)</strong>; metabolizable anions (lactate, ketones) are <strong>"potential HCO₃⁻"</strong> that regenerate bicarbonate once treated. (2) Never wait for a blood ethylene glycol level before giving <strong>fomepizole</strong> (ethanol infusion is historic/second-line). (3) <strong>Isopropyl alcohol</strong> raises the osmolar gap <em>without</em> raising the anion gap.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Isopropyl alcohol typically raises the osmolar gap without raising the anion gap. If ethylene glycol poisoning is likely, start fomepizole before the level returns. Ethanol infusion is a historical alternative only if fomepizole is unavailable.</p></div>
+
+**Which acidosis needs routine alkali?** Consider it for normal-gap acidosis or when nonmetabolizable anions accumulate, as in CKD or some poisonings. Lactate and ketones are potential bicarbonate. Treating the cause allows bicarbonate to regenerate.
+
+> Current practice (not the book): Exam: for ethylene glycol, Harrison stops fomepizole when pH normalizes or the osmolar gap falls below 10 mOsm/kg H₂O.<br>Now: **normal pH alone is insufficient.** The US label requires a normal pH, no symptoms and an ethylene glycol or methanol level below 20 mg/dL or undetectable. <span class="study-source-link">Harrison, p. 371 and FDA, Fomepizole Injection</span>
+
+> Current practice (not the book): Exam: for salicylates, Harrison describes gastric lavage with isotonic saline rather than sodium bicarbonate.<br>Now: do not perform gastric lavage routinely in poisoning. <span class="study-source-link">Harrison, p. 370 and AACT/EAPCCT, Gastric lavage</span>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 369–372; Table 58-4.</p>
 
 ## Non-anion-gap (hyperchloremic) metabolic acidosis and the RTAs
 
-Non-AG metabolic acidosis is defined by **normal AG with hyperchloremia** (ΔCl⁻ ≈ ΔHCO₃⁻; disparity signals a mixed disorder) and arises mainly from **gastrointestinal HCO₃⁻ loss**, **renal tubular acidosis (RTA)**, progressive CKD (normokalemic), or **expansion acidosis** (rapid saline infusion) (Table 58-5).
+**A normal gap with hyperchloremia** suggests normal-gap metabolic acidosis. The rise in chloride should roughly match the fall in bicarbonate. A mismatch suggests a mixed disorder.
 
-- **Separating diarrhea from RTA:** Diarrheal stool loses HCO₃⁻, yet **urine pH is typically >6** because systemic acidosis and hypokalemia stimulate renal **NH₄⁺** buffering—so an alkaline urine pH does *not* exclude diarrhea. Urinary NH₄⁺ is **high in diarrhea** and **low in RTA**. Traditionally estimated via the **urine anion gap (UAG = [Na⁺ + K⁺]u − [Cl⁻]u)**—**negative UAG** suggests high NH₄⁺ (extrarenal) and **positive UAG** suggests low NH₄⁺ (RTA)—Harrison 22e notes poor correlation between UAG and true urine NH₄⁺ and favors **direct enzymatic urine NH₄⁺ assay** (diluted 1:200 in normal saline).
+Look for gastrointestinal bicarbonate loss, RTA, progressive CKD with normal potassium or rapid saline infusion (expansion acidosis).
+
+**Diarrhea or RTA?** In diarrhea, stool losses deplete bicarbonate. Urine pH is often above 6 because acidosis and hypokalemia increase urinary ammonium buffering. Alkaline urine therefore does not exclude diarrhea.
+
+**Urine ammonium (NH₄⁺) is high in diarrhea and usually low in RTA.** The urine anion gap (UAG) is an indirect estimate.
+
+UAG = urine Na⁺ + urine K⁺ − urine Cl⁻
+
+- **Negative UAG:** suggests high ammonium excretion and an extrarenal cause.
+- **Positive UAG:** suggests low ammonium excretion and RTA.
+
+The UAG correlates poorly with measured urine ammonium. Harrison favors a direct enzymatic assay on urine diluted 1:200 in normal saline.
 
 **Normal-gap acidosis and tubular acidosis**
 
@@ -71,7 +122,7 @@ Harrison favors **patiromer** over sodium polystyrene sulfonate for hyperkalemia
 
 > Current practice (not the book): Exam: Harrison gives patiromer 8.4 g orally twice daily, up to 25.2 g/day. Now: KDIGO starts at 8.4 g orally once daily, up to 25.2 g/day. <span class="study-source-link">— Harrison, p. 373, and KDIGO, 2024</span>
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> On a non-AG hyperchloremic acidosis vignette in an older adult, look immediately at <strong>serum K⁺</strong>: <strong>hyperkalemia</strong> points straight to <strong>Type 4 RTA / hypoaldosteronism</strong> (whereas diarrhea, amphotericin B / Type 1 RTA, and Type 2 RTA are <strong>hypokalemic</strong>, and metformin causes <em>high-AG</em> lactic acidosis).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> In an older adult with hyperchloremic acidosis and a normal gap, check potassium. <strong>High potassium suggests type 4 RTA</strong> from hypoaldosteronism. Diarrhea, type 1 RTA from amphotericin B and type 2 RTA usually lower potassium. Metformin can cause lactic acidosis with a high gap.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 369, 372–373; Table 58-5.</p>
 
@@ -79,16 +130,55 @@ Harrison favors **patiromer** over sodium polystyrene sulfonate for hyperkalemia
 
 ## Metabolic alkalosis: saline-responsive vs saline-unresponsive
 
-Metabolic alkalosis (high pH, high [HCO₃⁻], high PaCO₂, typically with **hypochloremia and hypokalemia**) requires a **generation phase** (HCO₃⁻ gain or H⁺ loss) plus a **maintenance phase** preventing renal HCO₃⁻ excretion. Symptoms mimic hypocalcemia (confusion, obtundation, seizures, paresthesias, cramps, tetany, arrhythmias, worsened hypoxemia in COPD). **Geriatric note:** Nursing home residents on **enteral tube feedings** have a higher incidence of metabolic alkalosis than those on regular diets.
+**High pH and high bicarbonate point to metabolic alkalosis.** PaCO₂ rises in compensation. Chloride and potassium are often low.
 
-- **Saline-responsive:** urine [Cl⁻] is low. In hypochloremic alkalosis, urine [Cl⁻] below 25 mM suggests hypovolemia. The picture is ECFV contraction, normal or low BP with orthostasis, and secondary hyperreninemic hyperaldosteronism.
-  - *GI causes:* **Vomiting, gastric suction**, villous adenoma, congenital chloridorrhea. During **active vomiting**, bicarbonaturia obligates **high urine [Na⁺] and [K⁺]** (alkaline urine), while **urine [Cl⁻] remains low** (typically **<10 mmol/L** in vomiting [pp. 356–357]); once vomiting stops, urine becomes relatively acid with low Na⁺, K⁺, and Cl⁻.
-  - *Renal/exogenous causes:* **Loop and thiazide diuretics** (furosemide, bumetanide, torsemide — contraction alkalosis + increased distal Na⁺ delivery driving H⁺/K⁺ secretion), **posthypercapnic state**, recovery from lactic/ketoacidosis ("rebound alkalosis"), nonreabsorbable anions (IV carbenicillin/ticarcillin), exogenous alkali in CHF/low ECFV (NaHCO₃, citrate loads from transfusions/apheresis, milk-alkali).
-  - *Treatment:* Stop H⁺ loss (**PPIs** for gastric loss, **discontinue diuretics**), restore ECFV and Cl⁻ with **isotonic NaCl**, and **always repair K⁺ deficits (KCl)**. If CHF precludes saline, give **acetazolamide 125–250 mg IV** (adequate kidney function required; monitor and replace urinary K⁺ losses). **Dilute IV HCl (0.1 N) is not advised** (hemolysis and administration errors).
-- **Saline-unresponsive (urine [Cl⁻] >20 mEq/L in a patient not receiving diuretics suggests primary mineralocorticoid excess [p. 373]):**
-  - *ECFV expansion + hypertension + hypokalemia + mineralocorticoid excess:* **High renin** (renal artery stenosis, accelerated HTN, renin-secreting tumor, estrogen) vs **Low renin** (**primary aldosteronism** [adenoma/hyperplasia/carcinoma], Cushing's, 11β-/17α-hydroxylase deficiency, **licorice**, carbenoxolone, chewing tobacco) → treat underlying disorder.
-  - ***Liddle's syndrome*:** Gain-of-function **ENaC** mutation causing HTN, hypokalemia, metabolic alkalosis, and **hyporeninemic hypoaldosteronism** → treat with **amiloride or triamterene**.
-  - *Normotensive with non-depressed urine Na⁺/K⁺/Cl⁻:* **Current diuretics**, **Mg²⁺ deficiency**, **severe K⁺ depletion** (upregulates ammoniagenesis and distal H⁺,K⁺-ATPase; resistant to NaCl alone, corrects with K⁺ repair), **Bartter's** (TALH) vs **Gitelman's** (DCT, distinguished by **hypocalciuria**).
+- **What started it?** The patient gained bicarbonate or lost hydrogen ions.
+- **What maintains it?** The kidneys cannot excrete the excess bicarbonate.
+
+Symptoms can resemble hypocalcemia. Look for confusion, obtundation, seizures, paresthesias, cramps and tetany. Arrhythmias and hypoxemia in COPD can worsen.
+
+In nursing homes, metabolic alkalosis is more common with enteral tube feeding than with a regular diet.
+
+### When will saline help?
+
+**Low urine chloride suggests saline-responsive alkalosis.** In hypochloremic alkalosis, urine chloride below 25 mM suggests volume depletion. Look for normal or low blood pressure with orthostasis. Volume contraction raises both renin and aldosterone.
+
+**Gastrointestinal losses**
+
+- **Active vomiting:** bicarbonaturia makes urine alkaline and raises urine sodium and potassium despite hypovolemia. Urine chloride stays low, typically below 10 mmol/L.
+- **Once vomiting stops:** urine becomes relatively acidic and sodium, potassium and chloride are all low.
+- Also ask about gastric suction, villous adenoma and congenital chloridorrhea.
+
+**Drugs and other causes**
+
+- **Loop and thiazide diuretics** cause contraction alkalosis. Examples of loop diuretics are furosemide, bumetanide and torsemide. Increased distal sodium delivery promotes hydrogen and potassium secretion.
+- Look for posthypercapnic alkalosis or rebound alkalosis during recovery from lactic acidosis or ketoacidosis.
+- IV carbenicillin and ticarcillin act as nonreabsorbable anions.
+- If effective circulating volume is low, as in heart failure, ask about sodium bicarbonate and citrate from transfusions or apheresis. Consider milk-alkali syndrome.
+
+**Stop the losses and replace the deficit**
+
+- Use a proton pump inhibitor for gastric acid loss. Stop the offending diuretic.
+- Replace volume and chloride with isotonic saline. Always correct potassium deficits with KCl.
+- **If heart failure precludes saline** and kidney function is adequate, give acetazolamide 125 to 250 mg IV. Monitor and replace urinary potassium losses.
+- Avoid dilute IV hydrochloric acid (0.1 N). It can cause hemolysis and serious administration errors.
+
+### When will saline alone fail?
+
+**Hypertension, volume expansion and hypokalemia** suggest mineralocorticoid excess. In a patient off diuretics, urine chloride above 20 mEq/L with low plasma renin activity suggests primary mineralocorticoid excess.
+
+**Use renin to narrow the cause.** Treat the underlying disorder.
+
+- **High renin:** look for renal artery stenosis, accelerated hypertension or a renin-secreting tumor. Ask about estrogen therapy.
+- **Low renin:** consider primary aldosteronism. Causes include an adenoma, hyperplasia or carcinoma. Other causes include Cushing syndrome and 11β- or 17α-hydroxylase deficiency. Ask about licorice, carbenoxolone and chewing tobacco.
+
+**Low renin and low aldosterone despite hypertension:** think of Liddle syndrome. An ENaC gain-of-function mutation causes hypertension, hypokalemia and metabolic alkalosis. Treat with amiloride or triamterene.
+
+**Normal blood pressure with urine sodium, potassium and chloride that are not low**
+
+- Check for current diuretic use and magnesium deficiency.
+- **Severe potassium depletion** increases ammoniagenesis and distal H⁺,K⁺-ATPase activity. Saline alone will fail until potassium is replaced.
+- **Bartter syndrome** affects the thick ascending limb. **Gitelman syndrome** affects the distal convoluted tubule and is distinguished by hypocalciuria.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In active vomiting, <strong>do not be fooled by a high urine [Na⁺]</strong>—bicarbonaturia pulls Na⁺ into the urine despite severe hypovolemia. A <strong>low urine [Cl⁻]</strong> confirms saline-responsive alkalosis needing <strong>NaCl and KCl</strong> (avoid acetazolamide in volume-depleted patients).</p></div>
 
@@ -98,12 +188,53 @@ Metabolic alkalosis (high pH, high [HCO₃⁻], high PaCO₂, typically with **h
 
 ## Respiratory acidosis and respiratory alkalosis
 
-- **Respiratory acidosis (high PaCO₂, low pH; Table 58-7):** Caused by central depression (anesthetics, morphine, sedatives, stroke, obesity-hypoventilation), airway obstruction/severe asthma, parenchymal disease (COPD, ARDS), neuromuscular/chest-wall fatigue (myasthenia, kyphoscoliosis), high PEEP with low cardiac output, or permissive hypercapnia. **Acute hypercapnia** causes anxiety, dyspnea, confusion, psychosis, and coma; **chronic hypercapnia (>24 h)** causes somnolence, memory loss, tremor, myoclonus, **asterixis**, and papilledema mimicking raised ICP.
-  - *Management:* Restore ventilation; **titrate O₂ cautiously in COPD with chronic CO₂ retention** (excess O₂ worsens hypercapnia/acidemia). **Lower PaCO₂ gradually** to baseline with adequate Cl⁻ and K⁺—rapid correction provokes arrhythmias, cerebral hypoperfusion, seizures, and posthypercapnic alkalosis. For permissive hypercapnia requiring alkali, target **pH ~7.20** (never normalize).
-- **Respiratory alkalosis (low PaCO₂, high pH; Table 58-7):** **Most common acid-base disturbance in critically ill patients** (severe chronic form predicts poor prognosis) and the **only disorder whose compensation can return pH to normal**. Key causes: CNS stimulation (pain, anxiety, fever, CVA, meningitis), hypoxemia (pneumonia, pulmonary edema, severe anemia, altitude), **salicylates** (most common drug cause via medullary chemoreceptor stimulation), methylxanthines, **progesterone/pregnancy** (lowers PaCO₂ by **5–10 mmHg**), **PE**, heart failure, **hepatic failure**, **early gram-negative septicemia** (often before fever or hypotension), and mechanical hyperventilation.
-  - *Clinical clues & management:* Rapid hypocapnia reduces cerebral blood flow (dizziness, confusion, seizures), left-shifts the Hb-O₂ curve (**Bohr effect** → arrhythmias in cardiac disease), shifts Na⁺/K⁺/PO₄²⁻ intracellularly, and **lowers ionized Ca²⁺** via increased protein binding (paresthesias, circumoral numbness, rarely tetany). **Normocapnia + hypoxemia in a hyperventilating patient warns of impending respiratory failure.** Treat underlying cause; hyperventilation syndrome (diagnosis of exclusion—rule out PE, CAD, hyperthyroidism) responds to reassurance, paper-bag rebreathing, and β-blockers (**antidepressants and sedatives are not recommended**).
+### Respiratory acidosis
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Respiratory compensation 1-2-4-4 &amp; the sole normalizer</strong></summary><div class="memory-hook-body"><ul><li>Per <strong>10 mmHg</strong> PaCO₂ change, [HCO₃⁻] shifts by: <strong>1</strong> (Acute Resp Acidosis), <strong>2</strong> (Acute Resp Alkalosis), <strong>4</strong> (Chronic Resp Acidosis), <strong>4–5</strong> (Chronic Resp Alkalosis).</li><li><strong>Chronic respiratory alkalosis</strong> is the <strong>only</strong> simple disturbance whose compensation can normalize arterial pH.</li></ul></div></details>
+**High PaCO₂ with low pH means inadequate ventilation.** How quickly did the CO₂ rise?
+
+- **Acute hypercapnia** can cause anxiety, dyspnea, confusion or psychosis and can progress to coma.
+- **Chronic hypercapnia (over 24 hours)** can cause daytime somnolence, memory loss, tremor, myoclonus and asterixis. Papilledema can mimic raised intracranial pressure.
+
+**Look for the cause (Table 58-7).**
+
+- **Reduced drive:** anesthetics, morphine, sedatives or stroke. Consider obesity hypoventilation.
+- **Airway or lung disease:** obstruction or severe asthma. Also consider COPD and ARDS.
+- **Respiratory muscle fatigue or chest wall restriction:** myasthenia or kyphoscoliosis.
+- **Ventilation:** check for high PEEP with low cardiac output or deliberate permissive hypercapnia.
+
+**Restore ventilation.** In COPD with chronic CO₂ retention, titrate oxygen carefully. Excess oxygen can worsen hypercapnia and acidemia.
+
+- **Chronic respiratory acidosis:** lower PaCO₂ gradually to baseline and supply chloride and potassium. Rapid correction can cause arrhythmias, cerebral hypoperfusion, seizures and posthypercapnic alkalosis.
+- **Permissive hypercapnia:** if bicarbonate is needed, aim for pH around 7.20. Do not try to normalize pH.
+
+### Respiratory alkalosis
+
+**Low PaCO₂ with high pH** indicates respiratory alkalosis. The chronic form is the most common acid-base disorder in critically ill patients. Severe chronic respiratory alkalosis carries a poor prognosis. It is the only simple disorder in which compensation can normalize pH.
+
+**Why is the patient hyperventilating?**
+
+- **CNS stimulation:** pain, anxiety or fever. Consider stroke and meningitis.
+- **Hypoxemia or tissue hypoxia:** pneumonia, pulmonary edema, severe anemia or high altitude.
+- **Cardiopulmonary causes:** pulmonary embolism, heart failure or excessive mechanical ventilation.
+- **Drugs:** salicylates are the leading drug cause because they stimulate medullary chemoreceptors. Methylxanthines also stimulate ventilation.
+- **Pregnancy:** progesterone can lower PaCO₂ by 5 to 10 mm Hg.
+- Consider hepatic failure. In gram-negative sepsis, respiratory alkalosis can precede fever or hypotension.
+
+**A normal PaCO₂ despite hyperventilation and hypoxemia can signal impending respiratory failure.** Assess the patient promptly.
+
+**What does a rapid fall in PaCO₂ do?**
+
+- Reduced cerebral blood flow can cause dizziness, confusion or seizures.
+- A left shift of the oxyhemoglobin dissociation curve (Bohr effect) can contribute to arrhythmias in patients with heart disease.
+- Sodium, potassium and phosphate shift into cells. Increased protein binding lowers ionized calcium. Look for paresthesias, circumoral numbness and, rarely, tetany.
+
+**Treat the cause.** Hyperventilation syndrome is a diagnosis of exclusion. Consider pulmonary embolism, coronary artery disease and hyperthyroidism before attributing symptoms to anxiety.
+
+Reassure the patient and address psychological stress. Harrison notes that beta blockers may relieve peripheral adrenergic symptoms and advises against antidepressants and sedatives for this purpose.
+
+> Current practice (not the book): Exam: Harrison mentions breathing into a paper bag during an attack.<br>Now: **Do not use a paper bag.** Rebreathing can critically lower oxygen levels. Encourage slow, regular breathing. <span class="study-source-link">Harrison, p. 376 and ANZCOR, First Aid Management of Rapid Breathing</span>
+
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>How much should bicarbonate change?</strong></summary><div class="memory-hook-body"><p>For each 10 mm Hg change in PaCO₂, bicarbonate moves in the same direction.</p><ul><li><strong>Acute respiratory acidosis:</strong> up 1 mmol/L.</li><li><strong>Acute respiratory alkalosis:</strong> down 2 mmol/L.</li><li><strong>Chronic respiratory acidosis:</strong> up 4 mmol/L.</li><li><strong>Chronic respiratory alkalosis:</strong> down 4 to 5 mmol/L. Only this disorder can bring pH back to normal by compensation alone.</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 367, 375–376; Table 58-7.</p>
 
@@ -118,10 +249,10 @@ Metabolic alkalosis (high pH, high [HCO₃⁻], high PaCO₂, typically with **h
 | Severe acidemia threshold for IV bicarbonate (DKA or lactic) | The threshold is pH below 7.00.<br>Aim for a bicarbonate of 10–12 mmol/L and a pH of about 7.20.<br>In DKA, give 50 mEq of bicarbonate in 300 mL saline over 30–45 min. | <span class="study-source-link">pp. 369–370</span> |
 | Salicylate urine alkalinization target | Urine pH >7.5 (pH 6.5 → 7.5 increases clearance 5-fold) | p. 370 |
 | Elevated osmolar gap & toxic-alcohol HD criteria | Osmolar gap >10–15 mOsm/kg H₂O; HD if pH <7.3, high AG, osmolar gap >20, or end-organ injury | pp. 370–371 |
-| Fomepizole regimen (ethylene glycol / methanol) | 15 mg/kg IV over 30 min, then 10 mg/kg q12h × 4 until pH normal or osmolar gap <10 mOsm/kg H₂O | p. 371 |
+| **Fomepizole for ethylene glycol or methanol (US label)** | Give each dose IV over 30 minutes.<br>**Loading dose:** 15 mg/kg.<br>**Next 4 doses:** 10 mg/kg every 12 hours.<br>**Then:** 15 mg/kg every 12 hours.<br>**During hemodialysis:** dose every 4 hours. Check the dialysis schedule for doses at the start and end of the session.<br>**Stop** when the patient has no symptoms, pH is normal and the level is undetectable or below 20 mg/dL. | <span class="study-source-link">FDA, Fomepizole Injection, Dosage and Administration</span> |
 | CKD chronic oral alkali dose & [HCO₃⁻] target | 1.0–1.5 mmol/kg/d (NaHCO₃ 650 mg = 7.8 mEq); maintain [HCO₃⁻] >22–24 mmol/L | p. 372 |
 | Type 4 RTA (high potassium), and patiromer | This is generalized distal RTA, with a high potassium.<br>These patients typically have a potassium of 5.2–6.0 mmol/L and hypertension.<br>Harrison gives patiromer 8.4 g twice a day, up to 25.2 g a day.<br>KDIGO starts with 8.4 g once a day. | <span class="study-source-link">pp. 372–373; KDIGO, 2024</span> · <span class="exam-chip">2025, 2024</span> |
-| Urine [Cl⁻] in metabolic alkalosis | Low urine [Cl⁻] in saline-responsive alkalosis [p. 373]. In hypochloremic alkalosis, <25 mM suggests hypovolemia [p. 347]. Typical vomiting gives <10 mmol/L [pp. 356–357]. >20 mEq/L in a patient not receiving diuretics suggests primary mineralocorticoid excess [p. 373]. | [pp. 347, 356–357, 373] |
+| **Urine chloride in metabolic alkalosis** | Low urine chloride suggests a response to saline.<br>**Below 25 mM** with hypochloremia suggests hypovolemia.<br>**Below 10 mmol/L** is typical of vomiting.<br>**Above 20 mEq/L** with low renin and no diuretic use suggests primary mineralocorticoid excess. | <span class="study-source-link">pp. 347, 356–357, 373</span> |
 | Max renal compensation ceilings (respiratory disorders) | Bicarbonate usually does not rise above 38 mmol/L in respiratory acidosis. In pure respiratory alkalosis, it is unusual to see it below 12 mmol/L. | <span class="study-source-link">pp. 375–376</span> |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 366–376; Ch. 56, pp. 347, 356–357; Fig. 56-7.</p>
