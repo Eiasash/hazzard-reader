@@ -1,4 +1,4 @@
-/* Primary writes remain synchronous and keep their exact existing formats.
+/* Primary writes remain synchronous. The portable v1 formats are unchanged.
    IndexedDB holds five checksummed, complete reader-only snapshots and the
    last one of each of the past seven days. */
 window.HazzardStorage = (() => {
@@ -50,7 +50,7 @@ window.HazzardStorage = (() => {
     for(const [chapter,marks]of Object.entries(out.highlights))if(!Object.keys(marks).length)delete out.highlights[chapter];
     return out;
   }
-  function readRemovals(){if(protect(REMOVALS_KEY))return structuredClone(unreadable.get(REMOVALS_KEY).value);const raw=localStorage.getItem(REMOVALS_KEY);if(raw===null)return emptyRemovals();const v=JSON.parse(raw);if(!validRemovals(v))throw Error(HazzardHealth.trouble.deletionHistory);return v;}
+  function readRemovals(){if(protect(REMOVALS_KEY))return structuredClone(unreadable.get(REMOVALS_KEY).value);const raw=rawValue(REMOVALS_KEY);if(raw===null)return emptyRemovals();const v=JSON.parse(raw);if(!validRemovals(v))throw Error(HazzardHealth.trouble.deletionHistory);return v;}
   function applyRemovals(key,value,removals){
     const survives=(item,at)=>at===undefined||addTime(item)>at;
     if(key===BOOKMARK_KEY)return value.filter(b=>survives(b,removals.bookmarks[bookmarkSignature(b)]));
@@ -60,7 +60,7 @@ window.HazzardStorage = (() => {
   }
   function removalChange(key,raw){
     if(key!==BOOKMARK_KEY&&key!==HazzardMCQ.GENERATED_FLAGS_KEY&&!key.startsWith('stage-a-highlights-v1:'))return null;
-    const previous=localStorage.getItem(key),next=JSON.parse(raw);validateNotebookValue(key,next);
+    const previous=rawValue(key),next=JSON.parse(raw);validateNotebookValue(key,next);
     if(previous===null)return null;const before=JSON.parse(previous);validateNotebookValue(key,before);
     const out=readRemovals(),at=Date.now();let changed=false;
     const put=(map,id)=>{map[id]=Math.max(map[id]??-1,at);changed=true;};
@@ -231,7 +231,7 @@ window.HazzardStorage = (() => {
   function recoverPractice(key,raw){
     if(!practiceRecoveryReady||!practiceKeys.includes(key))return false;
     const copy=practiceCopies.get(key);
-    if(raw===null&&!copy&&!localStorage.getItem(HazzardMCQ.VIEW_KEY))return false;
+    if(raw===null&&!copy&&!rawValue(HazzardMCQ.VIEW_KEY))return false;
     let local=null;try{local=JSON.parse(raw);}catch{}
     let replacement=copy;
     if(key===HazzardMCQ.SETTINGS_KEY){
@@ -247,7 +247,7 @@ window.HazzardStorage = (() => {
         if(HazzardMCQ.validPracticePlace(local))replacement=JSON.stringify(local);
       }
       if(!replacement){
-        let view;try{view=JSON.parse(localStorage.getItem(HazzardMCQ.VIEW_KEY));}catch{}
+        let view;try{view=JSON.parse(rawValue(HazzardMCQ.VIEW_KEY));}catch{}
         const known=HazzardMCQ.validView(view);
         replacement=JSON.stringify({version:1,screen:'bank',id:known?view.id:null,scroll:known?view.scroll:0});
       }
@@ -256,25 +256,25 @@ window.HazzardStorage = (() => {
     // Preserve the exact damaged bytes first. Nothing else in the notebook is replaced.
     if(raw!==null){
       const saved=preserveUnreadable(key,raw);
-      if(!saved||localStorage.getItem(saved)!==raw)return false;
+      if(!saved||rawValue(saved)!==raw)return false;
     }
-    if(localStorage.getItem(key)!==raw)return false;
-    localStorage.setItem(key,replacement);unreadable.delete(key);
+    if(rawValue(key)!==raw)return false;
+    putRaw(key,replacement);unreadable.delete(key);
     return true;
   }
   function unreadableKey(key,raw,pending={}){
   const date=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format().replaceAll('-','');
   const base=key+'-unreadable-'+date;let side=base;
     if(raw===null)return;
-    const taken=name=>Object.hasOwn(pending,name)?pending[name]:localStorage.getItem(name);
+    const taken=name=>Object.hasOwn(pending,name)?pending[name]:rawValue(name);
     for(let i=2;taken(side)!==null&&taken(side)!==raw;i++)side=base+'-'+i;
     return side;
   }
   function preserveUnreadable(key,raw){
     if(typeof raw!=='string')return;
     const side=unreadableKey(key,raw);
-    if(localStorage.getItem(side)===null)localStorage.setItem(side,raw);
-    if(localStorage.getItem(side)!==raw)throw Error(HazzardHealth.trouble.original);
+    if(rawValue(side)===null)putRaw(side,raw);
+    if(rawValue(side)!==raw)throw Error(HazzardHealth.trouble.original);
     return side;
   }
   // scrollTop is fractional (and may overscroll on phones); the layout heights are rounded.
@@ -489,13 +489,13 @@ window.HazzardStorage = (() => {
   const removedKeys=new Set();
   function putBack(key){
     const dropped=name=>Object.hasOwn(latestCopy,name)&&!removedKeys.has(name)&&!retiredKeys.has(name)&&name!==HazzardMCQ.SETTINGS_KEY&&
-      localStorage.getItem(name)===null&&validRaw(name,latestCopy[name]);
+      rawValue(name)===null&&validRaw(name,latestCopy[name]);
     if(!dropped(key))return null;
     for(const name of Object.keys(latestCopy).filter(dropped)){
-      try{localStorage.setItem(name,latestCopy[name]);}catch{continue;}
+      try{putRaw(name,latestCopy[name]);}catch{continue;}
       invalidateStudyValues(name);status.restored++;
     }
-    return localStorage.getItem(key);
+    return rawValue(key);
   }
   const repairs=new Map();
   function repairNotice(){
@@ -509,8 +509,8 @@ window.HazzardStorage = (() => {
     const {value,damaged,restored}=fixed;
     try{
       preserveUnreadable(key,raw);
-      if(localStorage.getItem(key)!==raw)return false;
-      localStorage.setItem(key,JSON.stringify(value));
+      if(rawValue(key)!==raw)return false;
+      putRaw(key,JSON.stringify(value));
     }catch{
       // A full phone cannot safely hold both copies. Read the good rows
       // without throwing away the original or claiming the change was saved.
@@ -532,9 +532,9 @@ window.HazzardStorage = (() => {
     try{return work();}finally{gradeLog=null;}
   }
   function storedValue(key){
-    if(!gradeLog||key!==HazzardMCQ.LOG_KEY)return localStorage.getItem(key);
+    if(!gradeLog||key!==HazzardMCQ.LOG_KEY)return rawValue(key);
     if(gradeLog.raw!==undefined)return gradeLog.raw;
-    const raw=localStorage.getItem(key);
+    const raw=rawValue(key);
     if(raw!==null&&validRaw(key,raw))gradeLog.raw=raw;
     return raw;
   }
@@ -547,7 +547,7 @@ window.HazzardStorage = (() => {
       const copy=latestCopy[key]??recoverySnapshots.get(key)?.raw;
       if(validRaw(key,copy))try{
         preserveUnreadable(key,raw);
-        localStorage.setItem(key,copy);unreadable.delete(key);return false;
+        putRaw(key,copy);unreadable.delete(key);return false;
       }catch{/* Leave the primary untouched if its side copy does not fit. */}
     }
     if(practiceKeys.includes(key)){
@@ -558,7 +558,7 @@ window.HazzardStorage = (() => {
     if(fixed){
       try{
         preserveUnreadable(key,raw);
-        localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;
+        putRaw(key,JSON.stringify(fixed));unreadable.delete(key);return false;
       }catch{/* Leave the damaged original intact when its side copy does not fit. */}
     }
     if(unreadable.get(key)?.raw!==raw){
@@ -568,8 +568,7 @@ window.HazzardStorage = (() => {
     return true;
   }
   function blockedKeys(){
-    for(let index=0;index<localStorage.length;index++){
-      const key=localStorage.key(index);
+    for(const key of storageKeys()){
       if(highlightKey(key))protectedStore(key);
     }
     for(const key of protectedStores.keys())protect(key);
@@ -577,7 +576,7 @@ window.HazzardStorage = (() => {
   }
   function readProtected(key,fallback){
     if(protect(key))return structuredClone(unreadable.get(key).value);
-    const raw=localStorage.getItem(key);return raw===null?fallback():JSON.parse(raw);
+    const raw=rawValue(key);return raw===null?fallback():JSON.parse(raw);
   }
   // Callers borrow these records for reading and copy any containers they edit.
   // The raw comparison also catches same-tab restores and writes before a queued
@@ -590,12 +589,12 @@ window.HazzardStorage = (() => {
     return studyValues.get(key).value;
   }
   function applySavedRemovals(records){
-    for(const key of Object.keys(localStorage)){
+    for(const key of storageKeys()){
       if(key!==BOOKMARK_KEY&&key!==HazzardMCQ.GENERATED_FLAGS_KEY&&!highlightKey(key))continue;
-      const inMemory=protect(key),value=inMemory?unreadable.get(key).value:JSON.parse(localStorage.getItem(key));
+      const inMemory=protect(key),value=inMemory?unreadable.get(key).value:JSON.parse(rawValue(key));
       const next=applyRemovals(key,value,records),raw=JSON.stringify(next);
       if(raw===JSON.stringify(value))continue;
-      if(inMemory)unreadable.get(key).value=next;else localStorage.setItem(key,raw);
+      if(inMemory)unreadable.get(key).value=next;else putRaw(key,raw);
     }
   }
   function startFresh(key){
@@ -605,10 +604,10 @@ window.HazzardStorage = (() => {
     if(!confirm('Start '+spec.fresh+' fresh? Temporary changes will be lost. The unreadable original will be kept.'))return;
     const prior=unreadable.get(key).raw;
     preserveUnreadable(key,prior);
-    if(localStorage.getItem(key)!==prior)throw Error(HazzardHealth.trouble.changedNotebook);
+    if(rawValue(key)!==prior)throw Error(HazzardHealth.trouble.changedNotebook);
     const base=spec.empty();
     const next=key===REMOVALS_KEY?mergeRemovals(base,unreadable.get(key).value):base;
-    try{localStorage.setItem(key,JSON.stringify(next));}catch(error){throw storageFull(error);}
+    try{putRaw(key,JSON.stringify(next));}catch(error){throw storageFull(error);}
     unreadable.delete(key);
     if(key===REMOVALS_KEY)applySavedRemovals(next);
     snapshot();
@@ -633,11 +632,11 @@ window.HazzardStorage = (() => {
     const row=await snapshotFor(key);
     if(!row||!validRaw(key,row.storage[key]))return false;
     const blocked=unreadable.get(key);
-    if(!blocked||localStorage.getItem(key)!==blocked.raw)return false;
+    if(!blocked||rawValue(key)!==blocked.raw)return false;
     try{preserveUnreadable(key,blocked.raw);}catch{return false;}
     const merged=mergeHighlightStore(blocked.value,JSON.parse(row.storage[key]));
     validateNotebookValue(key,merged);
-    localStorage.setItem(key,JSON.stringify(merged));
+    putRaw(key,JSON.stringify(merged));
     unreadable.delete(key);
     status.restored++;
     return true;
@@ -649,11 +648,11 @@ window.HazzardStorage = (() => {
     if(!row)throw Error(HazzardHealth.trouble.copyLost);
     if(!confirm('Restore '+protectedStore(key).fresh+' from '+snapshotTime(row.at)+'? Temporary changes will be lost. The unreadable original will be kept.'))return;
     preserveUnreadable(key,prior);
-    if(localStorage.getItem(key)!==prior)throw Error(HazzardHealth.trouble.changedNotebook);
+    if(rawValue(key)!==prior)throw Error(HazzardHealth.trouble.changedNotebook);
     // Explicit recovery keeps the raw side copy; recovered removals also prune deleted marks.
     if(!protect(key))return;
     const records=key===REMOVALS_KEY?mergeRemovals(JSON.parse(row.storage[key]),unreadable.get(key).value):null;
-    try{localStorage.setItem(key,records?JSON.stringify(records):row.storage[key]);}catch(error){throw storageFull(error);}
+    try{putRaw(key,records?JSON.stringify(records):row.storage[key]);}catch(error){throw storageFull(error);}
     unreadable.delete(key);
     if(records)applySavedRemovals(records);
     snapshot();
@@ -674,7 +673,7 @@ window.HazzardStorage = (() => {
     preserveUnreadable(PLACE_KEY,blocked.raw);
     const merged=mergePlaces(mergePlaces(salvage,copy),blocked.value);
     validateNotebookValue(PLACE_KEY,merged);
-    localStorage.setItem(PLACE_KEY,JSON.stringify(merged));unreadable.delete(PLACE_KEY);
+    putRaw(PLACE_KEY,JSON.stringify(merged));unreadable.delete(PLACE_KEY);
     status.restored++;return true;
   }
   function recoveryHTML(reader=false,blocked=blockedKeys()){
@@ -707,18 +706,371 @@ window.HazzardStorage = (() => {
     try{await navigator.storage?.persist?.();status.persisted=await navigator.storage?.persisted?.()??false;}catch{status.persisted=false;}notify();return status.persisted;
   }
   let snapshotsAvailable=false,tail=Promise.resolve(),queuedPayload=null;
-  const notebook=HazzardDatabase(DB_NAME,connection=>{
+  let notebook=HazzardDatabase(DB_NAME,connection=>{
     connection.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});
   },HazzardHealth.trouble.blocked,()=>{queuedPayload=null;});
   // Different questions still write the same answer, schedule and attempt
   // stores. Hold one origin-wide lock across the read and every related write.
   // Snapshot commits use their own lock, so a restore can await them here.
   async function withWriteLock(work){
-    return navigator.locks?.request?navigator.locks.request('hazzard-notebook-write',()=>work()):work();
+    const locked=async()=>{await synchronize();return work();};
+    return navigator.locks?.request?navigator.locks.request('hazzard-notebook-write',locked):locked();
   }
   function transaction(mode,work){
     return notebook.run(STORE,mode,tx=>work(tx.objectStore(STORE)),{durability:'strict'});
   }
+  // Local storage is small, and a single log or a year's chapter marks can
+  // exhaust it. Leave older readers their original values. Once the growing
+  // records reach this limit, keep their complete v1 strings in IndexedDB.
+  // Only edits since the last checkpoint need synchronous local space.
+  const ROOM=1450000, FOLD=160000, tailKey='hazzard-notebook-edits-v1';
+  const largeKey=key=>highlightKey(key)||[HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardReview.KEY,HazzardAnswerHighlights.KEY,explanationFlagsKey,HazzardPlan.KEY,REMOVALS_KEY].includes(key);
+  const physical=()=>Object.fromEntries(Object.keys(localStorage).filter(largeKey).map(k=>[k,localStorage.getItem(k)]));
+  const units=data=>Object.values(data).reduce((n,v)=>n+(v?.length||0),0);
+  const changed=()=>Error(HazzardHealth.trouble.changedNotebook);
+  let volume=null,edits={},tailRaw=null,live={},moving=false,sequence=0;
+  const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+
+  // Changed rows are sufficient even when a fresh answer moves to the
+  // front of the object. Preserve its place, the complete attempt list
+  // (including times), batch data and all unchanged rows.
+  function difference(key,before,raw){
+    const field=key===HazzardMCQ.KEY?'answers':key===HazzardPlan.KEY?'errors':'items';
+    if(!before||!raw||highlightKey(key)||key===REMOVALS_KEY||!validRaw(key,before))return raw;
+    const source=JSON.parse(before)[field],next=JSON.parse(raw),rows=next[field];
+    const put={},drop=[];
+    for(const id of Object.keys(rows))if(!same(rows[id],source[id]))put[id]=rows[id];
+    for(const id of Object.keys(source))if(!Object.hasOwn(rows,id))drop.push(id);
+    // Preserve JSON object order on restart. An ordinary grade only
+    // moves a few changed rows, so store their positions, not 7,000 IDs.
+    const names=Object.keys(rows),positions=[];
+    for(const [index,id] of names.entries())if(Object.hasOwn(put,id))positions.push([index,id]);
+    const rest=Object.keys(source).filter(id=>!Object.hasOwn(put,id)&&Object.hasOwn(rows,id));
+    const order=names.filter(id=>!Object.hasOwn(put,id));
+    next[field]=null;
+    return {field,put,drop,next,positions,...(!same(rest,order)?{order}:null)};
+  }
+  function applyEdit(before,edit){
+    if(!isRecord(edit))return edit;
+    const {field,put,drop,next}=edit,rows=JSON.parse(before)[field];
+    for(const id of drop)delete rows[id];
+    const order=edit.order||Object.keys(rows).filter(id=>!Object.hasOwn(put,id));
+    for(const [index,id] of edit.positions)order.splice(index,0,id);
+    const updated=Object.fromEntries(order.map(id=>[id,Object.hasOwn(put,id)?put[id]:rows[id]]));
+    return JSON.stringify({...next,[field]:updated});
+  }
+  function loadEdits(raw){
+    const saved=JSON.parse(raw);
+    if(saved.id!==volume.id||saved.pending)throw changed();
+    const data={...volume.data};
+    for(const [key,edit] of Object.entries(saved.edits)){
+      if(!largeKey(key))throw changed();
+      const value=applyEdit(data[key],edit);
+      if(value===null)delete data[key];
+      else if(validRaw(key,value))data[key]=value;
+      else throw changed();
+    }
+    edits=saved.edits;live=data;tailRaw=raw;sequence=saved.sequence||0;invalidateStudyValues();
+  }
+  function refreshEdits(writing=false){
+    const raw=localStorage.getItem(tailKey);
+    if(raw===tailRaw)return;
+    // The storage event can arrive while the other tab is publishing
+    // its verified generation. Keep reading this complete copy until
+    // synchronize() has loaded the new one. Never write on the old base.
+    const marker=JSON.parse(raw);
+    if(!volume||!marker||marker.pending||marker.id!==volume.id){
+      if(writing)throw changed();
+      return;
+    }
+    loadEdits(raw);
+  }
+  function rawValue(key){
+    if(!largeKey(key))return localStorage.getItem(key);
+    if(!moving&&!batching)refreshEdits();
+    return volume?live[key]??null:localStorage.getItem(key);
+  }
+  function storageKeys(){
+    if(!moving&&!batching)refreshEdits();
+    const list=Object.keys(localStorage);
+    return volume?list.filter(k=>!largeKey(k)).concat(Object.keys(live)):list;
+  }
+  function putRaw(key,raw){
+    if(!largeKey(key))return raw===null?localStorage.removeItem(key):localStorage.setItem(key,raw);
+    if(moving)throw changed();
+    if(!batching)refreshEdits(true);
+    if(!volume)return raw===null?localStorage.removeItem(key):localStorage.setItem(key,raw);
+    if((live[key]??null)===raw)return;
+    const patch={...edits};
+    if((volume.data[key]??null)===raw)delete patch[key];
+    else patch[key]=difference(key,volume.data[key],raw);
+    if(!batching)saveEdits(patch);
+    edits=patch;
+    if(raw===null)delete live[key];else live[key]=raw;
+  }
+
+  // The old reader must never try to restore an oversized snapshot to
+  // localStorage. Its database remains intact. Copy its history once into
+  // an independent database, without upgrading a schema under an open tab.
+  const LARGE_DB=DB_NAME+'-large',PRIMARY='notebook';
+  const largeDB=HazzardDatabase(LARGE_DB,db=>{
+    db.createObjectStore(STORE,{keyPath:'id',autoIncrement:true}).createIndex('byDate',['at','hash']);
+    db.createObjectStore(PRIMARY);
+  },HazzardHealth.trouble.blocked,()=>{queuedPayload=null;});
+  const primary=(mode,work)=>largeDB.run(PRIMARY,mode,tx=>work(tx.objectStore(PRIMARY)),{durability:'strict'});
+  const journal=id=>JSON.stringify({id,edits:{}});
+  const physicalPut=(key,value)=>value===null?localStorage.removeItem(key):localStorage.setItem(key,value);
+  const volumeData=()=>volume?{...live}:physical();
+  const identical=(a,b)=>Object.keys(a).length===Object.keys(b).length&&Object.keys(a).every(k=>a[k]===b[k]);
+  function examSoon(changes=[]){
+    const today=HazzardReview.date(),last=HazzardReview.plus(today,60);
+    const proposed=changes.find(c=>c.key===HazzardPlan.KEY);
+    const dates=[HazzardPlan.examDate(),proposed?.next&&JSON.parse(proposed.next).examDate];
+    return dates.some(at=>at>=today&&at<=last);
+  }
+  function chooseVolume(row,raw){
+    volume=row;notebook=largeDB;
+    loadEdits(raw);
+    queuedPayload=null;
+  }
+  async function openVolume(startup=false){
+    let raw=localStorage.getItem(tailKey);
+    if(!startup&&raw===tailRaw)return;
+    if(!volume&&!raw&&indexedDB.databases&&!(await indexedDB.databases()).some(db=>db.name===LARGE_DB))return;
+    let state=JSON.parse(raw);
+    if(volume&&state?.id===volume.id&&!state.pending){refreshEdits();return;}
+    const row=await primary('readonly',store=>store.get('active'));
+    if(localStorage.getItem(tailKey)!==raw)throw changed();
+    if(!row&&!raw)return;
+    if(row&&!state?.pending){
+      const copy=await primary('readonly',store=>store.get('edits'));
+      const held=copy&&JSON.parse(copy);
+      if(held?.id===row.id&&(state?.id!==row.id||held.sequence>(state.sequence||0))){
+        if(localStorage.getItem(tailKey)!==raw)throw changed();
+        localStorage.setItem(tailKey,copy);
+        raw=copy;state=held;
+      }
+    }
+    if(row&&row.digest!==await hash([row.id,row.data,row.legacy,row.side]))throw changed();
+    if(state?.pending||row&&row.id!==state?.id){
+      // If the app closed in the middle of a restore, the strict
+      // transaction decides which half of the small writes to replay.
+      const committed=!!row&&row.id===state?.pending?.id;
+      const changes=state?.pending?.side||row?.side||[];
+      const forward=committed||!state?.pending;
+      for(const {key,next,previous} of changes){
+        if(localStorage.getItem(key)===(forward?previous:next))physicalPut(key,forward?next:previous);
+      }
+      const marker=row?(state?.id===row.id?JSON.stringify({id:row.id,edits:state.edits,sequence:state.sequence}):journal(row.id)):null;
+      physicalPut(tailKey,marker);
+      if(row)chooseVolume(row,marker);
+    }else if(row)chooseVolume(row,raw);
+    else throw changed();
+  }
+
+  // Limit an older client's contribution to entries it actually edited.
+  // In particular an unchanged local copy must not undo a later Go back.
+  function legacyChanges(data,baseline,legacy){
+    const changedRows=(rows,old)=>Object.fromEntries(Object.entries(rows||{}).filter(([id,v])=>!same(old?.[id],v)));
+    let updated=false;
+    for(const [key,raw] of Object.entries(legacy)){
+      if(raw===baseline[key])continue;
+      if(!validRaw(key,raw))throw changed();
+      const old=JSON.parse(baseline[key]||'null'),other=JSON.parse(raw),saved=JSON.parse(data[key]||'null');
+      let next;
+      if(key===REMOVALS_KEY)next=mergeRemovals(saved,other);
+      else if(highlightKey(key)){
+        const incoming={...other,marks:changedRows(other.marks,old?.marks)};
+        if(other.ranges)incoming.ranges=changedRows(other.ranges,old?.ranges);
+        if(other.history)incoming.history=other.history.filter(m=>!old?.history?.some(p=>same(p,m)));
+        next=saved?mergeHighlightStore(saved,incoming):incoming;
+      }else if(key===HazzardPlan.KEY){
+        other.errors=changedRows(other.errors,old?.errors);
+        if(saved&&old)for(const field of ['timer','examDate','examAt'])if(same(other[field],old[field]))other[field]=saved[field];
+        next=saved?HazzardPlan.merge(saved,other):other;
+      }else if(key===HazzardMCQ.KEY){
+        other.answers=changedRows(other.answers,old?.answers);
+        next=saved?HazzardMCQ.mergeStore(saved,other):other;
+      }else{
+        other.items=changedRows(other.items,old?.items);
+        if(key===HazzardMCQ.LOG_KEY){
+          for(const [id,list] of Object.entries(other.items)){
+            const was=new Map(old?.items?.[id]?.map(e=>[e[3],e]));
+            other.items[id]=list.filter(e=>!same(was.get(e[3]),e));
+          }
+          next=HazzardMCQ.mergeLog(saved||HazzardMCQ.emptyLog(),other);
+        }else if(key===HazzardReview.KEY){
+          if(saved&&old)for(const field of ['seed','settings','batch','batchAt'])if(same(other[field],old[field]))other[field]=saved[field];
+          next=saved?HazzardReview.merge(saved,other):other;
+        }else if(key===explanationFlagsKey){
+          next=saved||emptyFlags();
+          for(const [id,flag]of Object.entries(other.items)){
+            const prior=next.items[id];
+            if(!prior||flag.updatedAt>prior.updatedAt||flag.updatedAt===prior.updatedAt&&flag.removed)next.items[id]=flag;
+          }
+        }else next=HazzardAnswerHighlights.merge(saved,other);
+      }
+      data[key]=JSON.stringify(next);updated=true;
+    }
+    if(updated&&data[REMOVALS_KEY]){
+      const removals=JSON.parse(data[REMOVALS_KEY]);
+      for(const key of Object.keys(data).filter(highlightKey)){
+        data[key]=JSON.stringify(applyRemovals(key,JSON.parse(data[key]),removals));
+      }
+    }
+    return data;
+  }
+
+  // Caller holds the same origin lock as grades, restore and Go back.
+  // A verified copy is durable before a single compatibility key changes.
+  async function checkpoint(changes=[]){
+    const previous=tailRaw,legacy=physical(),data=volumeData();
+    if(!volume&&examSoon(changes))throw changed();
+    if(volume&&!identical(volume.legacy,legacy))legacyChanges(data,volume.legacy,legacy);
+    for(const {key,next} of changes){
+      if(!largeKey(key))continue;
+      if(next===null)delete data[key];else data[key]=next;
+    }
+    for(const [key,value] of Object.entries(data))if(!validRaw(key,value))throw changed();
+    const side=changes.filter(c=>!largeKey(c.key));
+    const id=crypto.randomUUID(),row={id,data,legacy,side,digest:await hash([id,data,legacy,side])};
+    if(!volume){
+      // Do not rely on an in-memory snapshot. Check the bytes just read
+      // back, then carry over all five recent and seven daily copies.
+      const current=capture(),held=await transaction('readonly',store=>store.getAll());
+      const last=held.filter(r=>typeof r.id==='number').sort((a,b)=>b.at-a.at||b.id-a.id)[0];
+      if(!last||!await usable(last)||!identical(last.storage,current))throw changed();
+      await largeDB.run(STORE,'readwrite',tx=>{
+        const store=tx.objectStore(STORE);
+        store.clear();
+        for(const item of held)store.put(item);
+      },{durability:'strict'});
+    }
+    await primary('readwrite',store=>store.put(row,'staged'));
+    const saved=await primary('readonly',store=>store.get('staged'));
+    if(!saved||saved.id!==id||!identical(saved.data,data)||!identical(saved.legacy,legacy)||
+       !same(saved.side,side)||saved.digest!==row.digest||localStorage.getItem(tailKey)!==previous||
+       !identical(physical(),legacy)||side.some(c=>localStorage.getItem(c.key)!==c.previous)||
+       !volume&&examSoon(changes))throw changed();
+    const pending=JSON.stringify({...JSON.parse(previous),pending:{id,side}});
+    const written=[];
+    moving=true;
+    try{
+      localStorage.setItem(tailKey,pending);
+      for(const c of side){physicalPut(c.key,c.next);written.push(c);}
+      await primary('readwrite',store=>{store.put(saved,'active');store.delete('edits');store.delete('staged');});
+    }catch(error){
+      for(const c of written.reverse())if(localStorage.getItem(c.key)===c.next)physicalPut(c.key,c.previous);
+      if(localStorage.getItem(tailKey)===pending)physicalPut(tailKey,previous);
+      throw error;
+    }finally{moving=false;}
+    const marker=journal(id);
+    localStorage.setItem(tailKey,marker);
+    chooseVolume(saved,marker);
+  }
+
+  function projected(changes){
+    const growing=volumeData();
+    for(const {key,next}of changes)if(largeKey(key))growing[key]=next;
+    return units(growing);
+  }
+  async function replaceStores(changes){
+    if(!changes.length)return;
+    if(volume||projected(changes)>=ROOM&&!examSoon(changes)){
+      await checkpoint(changes);
+      return;
+    }
+    // The small notebook keeps the original synchronous storage format.
+    // Free only the entries that this restore replaces, as for Go back.
+    const written=[];
+    try{
+      for(const c of changes){
+        if(c.next===null){localStorage.removeItem(c.key);written.push(c);}
+      }
+      for(const c of changes){
+        if(c.next!==null){localStorage.setItem(c.key,c.next);written.push(c);}
+      }
+    }catch(error){
+      for(const {key,previous} of written.reverse())physicalPut(key,previous);
+      throw error;
+    }
+  }
+
+  async function synchronize(initial=false){
+    await openVolume(initial);
+    if(volume&&!identical(volume.legacy,physical()))await checkpoint();
+  }
+  // Ordinary writes stay synchronous, including rollback, by retaining a
+  // small journal until the next strict checkpoint. Never retire a journal
+  // on error. A later edit or manual save can retry.
+  let scheduled=false;
+  function scheduleMove(storage){
+    if(scheduled||!snapshotsAvailable||unreadable.size)return;
+    if(volume?tailRaw.length<FOLD:units(storage)<ROOM||examSoon())return;
+    scheduled=true;
+    setTimeout(async()=>{
+      try{
+        await withWriteLock(async()=>{
+          if(volume&&tailRaw.length<FOLD||!volume&&examSoon())return;
+          if(!volume){
+            await snapshot({preserveInvalid:true});
+            if(errors.snapshot||blockedKeys().length)return;
+          }
+          await checkpoint();
+        });
+      }catch(error){
+        if(volume)setError('snapshot',snapshotFailure(error),error);
+      }finally{scheduled=false;}
+    },0);
+  }
+  function beforeExport(){
+    if(localStorage.getItem(tailKey)!==tailRaw||volume&&!identical(volume.legacy,physical()))return withWriteLock(()=>{});
+  }
+  function notifyChanges(before){
+    for(const key of new Set([...Object.keys(before),...Object.keys(live)])){
+      if(live[key]!==before[key])dispatchEvent(new StorageEvent('storage',
+        {key,storageArea:localStorage,oldValue:before[key]??null,newValue:live[key]??null}));
+    }
+  }
+  addEventListener('storage',event=>{
+    if(event.storageArea!==localStorage||event.key!==tailKey&&!(volume&&largeKey(event.key)))return;
+    if(event.key===tailKey&&event.newValue===tailRaw)return;
+    const before=volumeData();
+    withWriteLock(()=>{}).then(()=>notifyChanges(before))
+      .catch(error=>setError('recovery',HazzardHealth.trouble.recovery,error));
+  });
+
+  // Group one answer with its attempt and schedule, or a highlight with
+  // its deletion stamps. No tab can see only the first of these writes.
+  let batching=false;
+  // Chrome may delay flushing localStorage on an installed phone.
+  // Mirror only the bounded journal, with its base and sequence, before
+  // the more expensive full snapshot. Never replay it across a restore.
+  let mirrorWrite=Promise.resolve();
+  function saveEdits(patch){
+    const saved=JSON.stringify({id:volume.id,sequence:sequence+1,edits:patch});
+    if(localStorage.getItem(tailKey)!==tailRaw)throw changed();
+    localStorage.setItem(tailKey,saved);
+    tailRaw=saved;sequence++;
+    mirrorWrite=primary('readwrite',store=>store.put(saved,'edits'))
+      .catch(error=>setError('snapshot',snapshotFailure(error),error));
+  }
+  function together(work){
+    if(!volume||batching)return work();
+    refreshEdits(true);
+    const original=live,prior=edits;
+    live={...original};batching=true;
+    try{
+      const result=work();
+      if(edits!==prior)saveEdits(edits);
+      return result;
+    }catch(error){
+      live=original;edits=prior;invalidateStudyValues();
+      if(gradeLog)delete gradeLog.raw;
+      throw storageFull(error);
+    }finally{batching=false;}
+  }
+
   // Retired records remain in the existing checksummed snapshots and exports.
   // Remove the active key only when its committed copy has the same raw bytes.
   const retiredKeys=new Set(['hazzard-timer-v1','hazzard-timer-v2']),archived={};
@@ -797,7 +1149,7 @@ window.HazzardStorage = (() => {
   async function checkpointGrade(after,bases){
     const previous=(await Promise.all(bases)).filter(Boolean);
     const digest=await hash([after,previous]);
-    if(graded!==after||after[0]!==localStorage.getItem(gradeKeys[0])||after[1]!==localStorage.getItem(gradeKeys[1]))return;
+    if(graded!==after||after[0]!==rawValue(gradeKeys[0])||after[1]!==rawValue(gradeKeys[1]))return;
     await transaction('readwrite',store=>store.put({id:gradeId,after,previous,digest}));
   }
   async function recoverInterruptedGrades(){
@@ -815,10 +1167,10 @@ window.HazzardStorage = (() => {
     try{
       for(const [i,key] of gradeKeys.entries()){
         if(after[i]===local[i])continue;
-        localStorage.setItem(key,after[i]);written.push(i);
+        putRaw(key,after[i]);written.push(i);
       }
     }catch(error){
-      for(const i of written.reverse())localStorage.setItem(gradeKeys[i],local[i]);
+      for(const i of written.reverse())putRaw(gradeKeys[i],local[i]);
       throw error;
     }
     // A second kill can precede Chrome's flush of this recovery itself.
@@ -841,7 +1193,7 @@ window.HazzardStorage = (() => {
     const copy=JSON.parse(storage[PLACE_KEY]),place=copy.chapters?.[chapter];
     if(place?.chapter!==chapter||place.at!==screen.placeAt||copy.last?.at!==place.at||
        copy.last.chapter!==chapter||Math.round(place.readerY)!==screen.scroll)return;
-    const raw=localStorage.getItem(PLACE_KEY);
+    const raw=rawValue(PLACE_KEY);
     if(!validRaw(PLACE_KEY,raw))return;
     const local=JSON.parse(raw),previous=local.chapters?.[chapter];
     if(!previous||previous.at>=place.at||!local.last||local.last.at>=place.at)return;
@@ -849,12 +1201,12 @@ window.HazzardStorage = (() => {
     local.chapters[chapter]=merged.chapters[chapter];
     local.last=merged.last;
     validateNotebookValue(PLACE_KEY,local);
-    localStorage.setItem(PLACE_KEY,JSON.stringify(local));
+    putRaw(PLACE_KEY,JSON.stringify(local));
   }
   async function archiveRetired(previous={}){
     const active={};
     for(const key of retiredKeys){
-      const raw=localStorage.getItem(key);
+      const raw=rawValue(key);
       if(raw!==null)active[key]=raw;
     }
     await transaction('readwrite',store=>{
@@ -871,12 +1223,12 @@ window.HazzardStorage = (() => {
     Object.assign(archived,verified);
     for(const [key,raw] of Object.entries(active)){
       if(verified[key]!==raw)throw Error('A historical backup value could not be verified.');
-      if(localStorage.getItem(key)===raw)localStorage.removeItem(key);
+      if(rawValue(key)===raw)localStorage.removeItem(key);
     }
     if(errors.archive)setError('archive','');
   }
   function capture(preserveInvalid=false,skip=new Set()){
-    const storage=archivedValues();for(const key of Object.keys(localStorage).filter(owns).sort()){if(skip.has(key))continue;const raw=storedValue(key);if(!preserveInvalid&&!protectedStores.has(key)&&!validRaw(key,raw))continue;if(!(preserveInvalid&&!protectedStores.has(key))&&!validRaw(key,raw))throw Error(HazzardHealth.trouble.invalidStore);storage[key]=raw;}
+    const storage=archivedValues();for(const key of storageKeys().filter(owns).sort()){if(skip.has(key))continue;const raw=storedValue(key);if(!preserveInvalid&&!protectedStores.has(key)&&!validRaw(key,raw))continue;if(!(preserveInvalid&&!protectedStores.has(key))&&!validRaw(key,raw))throw Error(HazzardHealth.trouble.invalidStore);storage[key]=raw;}
     return storage;
   }
   async function hash(storage){const bytes=new TextEncoder().encode(JSON.stringify(storage));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');}
@@ -921,7 +1273,7 @@ window.HazzardStorage = (() => {
   function snapshotNow({preserveInvalid=false}={}){
     // Capture the whole reader state at the change, not at pagehide. Primary
     // localStorage has already acknowledged this write before we get here.
-    if(snapshotsAvailable&&[...retiredKeys].some(key=>localStorage.getItem(key)!==null)){
+    if(snapshotsAvailable&&[...retiredKeys].some(key=>rawValue(key)!==null)){
       tail=tail.then(()=>archiveRetired()).catch(error=>setError('archive',HazzardHealth.trouble.timerCopy,error));
     }
     // An unreadable store keeps its last good snapshot copy; every other store is still captured.
@@ -930,6 +1282,7 @@ window.HazzardStorage = (() => {
     const skipped=blocked.map(key=>protectedStore(key)?.label||key);
     if(skipped.join('|')!==status.skipped.join('|')){status.skipped=skipped;notify();}
     let storage;try{storage=Object.assign(capture(preserveInvalid,new Set(blocked)),carried);}catch(error){setError('snapshot',error.message,error);return tail;}
+    if(readySettled&&!preserveInvalid)scheduleMove(storage);
     const payload=JSON.stringify(storage),at=Date.now();
     if(payload===queuedPayload&&!preserveInvalid)return tail;
     queuedPayload=payload;
@@ -949,26 +1302,65 @@ window.HazzardStorage = (() => {
   function scheduleSnapshot(batch){
     return tail=tail.then(()=>commitSnapshot(batch.shift()));
   }
+  // On a marked book the seven daily copies can exceed 100 MB. Read
+  // their keys and dates, fetching the actual copy only when needed.
+  function snapshotHeaders(store,accept){
+    if(!store.indexNames.contains('byDate')){
+      const all=store.getAll(newestRows());
+      all.onsuccess=()=>accept(all.result);
+      return all;
+    }
+    const list=[],query=store.index('byDate').openKeyCursor();
+    query.onsuccess=()=>{
+      const cursor=query.result;
+      if(!cursor){accept(list);return;}
+      const [at,digest]=cursor.key;
+      list.push({id:cursor.primaryKey,at,hash:digest});
+      cursor.continue();
+    };
+    return query;
+  }
+  async function copyList(){
+    if(!volume)return transaction('readonly',store=>store.getAll());
+    let result;
+    await transaction('readonly',store=>snapshotHeaders(store,list=>{result=list;}));
+    return result;
+  }
   async function commitSnapshot({storage,at}){
     const writeRow=async()=>{
       if(!snapshotsAvailable)throw Error(HazzardHealth.trouble.noSnapshot);
       const digest=await hash(storage);
+      let newest;
       await transaction('readwrite',store=>{
         store.add({version:1,at,storage,hash:digest});
-        const request=store.getAll(newestRows());request.onsuccess=()=>{
-          const ordered=request.result.sort((a,b)=>b.at-a.at||b.id-a.id),first=firstDay();
+        snapshotHeaders(store,all=>{
+          const ordered=all.filter(r=>typeof r.id==='number').sort((a,b)=>b.at-a.at||b.id-a.id),first=firstDay();
+          newest=ordered[0];
           for(const [i,row] of ordered.entries()){
             if(i<KEEP)continue;
             // The copy after it is from a later day: this was the last one of its own day.
             const day=HazzardReview.date(row.at);
-            if(day>=first&&day!==HazzardReview.date(ordered[i-1].at))store.put({...row,id:dayId(day)});
+            if(day>=first&&day!==HazzardReview.date(ordered[i-1].at)){
+              if(row.storage)store.put({...row,id:dayId(day)});
+              else{
+                const read=store.get(row.id);
+                read.onsuccess=()=>store.put({...read.result,id:dayId(day)});
+              }
+            }
             store.delete(row.id);
           }
           store.delete(IDBKeyRange.bound(dayId(''),dayId(first),false,true));
           store.delete(IDBKeyRange.bound(undoPrefix,undoPrefix+first,false,true));
-        };
+        });
       });
-      latestCopy=(await indexSnapshots())?.storage||{};
+      if(volume&&newest?.hash===digest&&Object.keys(latestCopy).every(k=>Object.hasOwn(storage,k))&&
+         Object.entries(storage).every(([key,raw])=>validRaw(key,raw))){
+        latestCopy={...storage};
+        for(const [key,raw] of Object.entries(storage)){
+          if(practiceKeys.includes(key))practiceCopies.set(key,raw);
+          if(protectedStore(key))recoverySnapshots.set(key,{id:newest.id,at,hash:digest,raw});
+        }
+      }else latestCopy=(await indexSnapshots())?.storage||{};
       status.snapshotAt=at;errors.snapshot='';notify();
     };
     try{
@@ -982,7 +1374,7 @@ window.HazzardStorage = (() => {
   // Keep the immediate undo first and the seven day choices in their usual
   // positions. Older undo copies follow, so trying another day is reversible.
   async function heldCopies(){
-    const all=await transaction('readonly',store=>store.getAll()),today=HazzardReview.date(),first=firstDay(),days=new Map(),undo=[];
+    const all=await copyList(),today=HazzardReview.date(),first=firstDay(),days=new Map(),undo=[];
     for(const {id,at,hash} of all){
       if(!Number.isFinite(at))continue;
       const day=HazzardReview.date(at);
@@ -1002,10 +1394,11 @@ window.HazzardStorage = (() => {
     if(errors.snapshot)throw Error(errors.snapshot);
     // Two writes can share a timestamp. Match the copy actually offered even
     // if an intervening save has moved it from the newest five to a day row.
-    const held=await transaction('readonly',store=>store.getAll());
-    const row=before?held.find(r=>r.id===(id||beforeId)):
+    const held=await copyList();
+    const selected=before?held.find(r=>r.id===(id||beforeId)):
       held.findLast(r=>r.at===at&&(!selectedHash||r.hash===selectedHash)&&(typeof r.id==='number'||String(r.id).startsWith(dayId(''))));
-    if(!row||row.at!==at||HazzardReview.date(at)<firstDay()||!await usable(row))throw Error(HazzardHealth.trouble.badCopy);
+    const row=selected&&(!volume?selected:await transaction('readonly',store=>store.get(selected.id)));
+    if(!row||row.hash!==selected.hash||row.at!==at||HazzardReview.date(at)<firstDay()||!await usable(row))throw Error(HazzardHealth.trouble.badCopy);
     if(blockedKeys().length)throw Error(HazzardHealth.trouble.beforeGoBack);
     const now=Date.now(),day=HazzardReview.date(now);
     const prior=held.filter(r=>String(r.id).startsWith(undoPrefix+day+':')).map(r=>r.at);
@@ -1017,14 +1410,9 @@ window.HazzardStorage = (() => {
     graded=null;gradeBases=[];
     const stays=key=>key==='stage-a-display-v4'||key==='hazzard-last-backup-v1'||retiredKeys.has(key);
     const wanted=key=>Object.hasOwn(row.storage,key)?row.storage[key]:null;
-    const changes=[...new Set([...Object.keys(localStorage).filter(owns),...Object.keys(row.storage)])]
-      .filter(key=>!stays(key)&&localStorage.getItem(key)!==wanted(key)).map(key=>({key,previous:localStorage.getItem(key),next:wanted(key)}));
-    const put=side=>{
-      // Make room first: the two notebooks together may not fit.
-      for(const {key} of changes)localStorage.removeItem(key);
-      for(const change of changes)if(change[side]!==null)localStorage.setItem(change.key,change[side]);
-    };
-    try{put('next');}catch(error){put('previous');throw storageFull(error);}
+    const changes=[...new Set([...storageKeys().filter(owns),...Object.keys(row.storage)])]
+      .filter(key=>!stays(key)&&rawValue(key)!==wanted(key)).map(key=>({key,previous:rawValue(key),next:wanted(key)}));
+    try{await replaceStores(changes);}catch(error){throw storageFull(error);}
     for(const {key,next} of changes){
       unreadable.delete(key);
       if(next===null)removedKeys.add(key);else removedKeys.delete(key);
@@ -1034,6 +1422,7 @@ window.HazzardStorage = (() => {
     return changes.map(change=>change.key);
   }
   async function flush(){
+    await mirrorWrite;
     await (turnCapture||tail);
     // If the handle was lost or a previous write failed, capture current
     // validated values again before any handoff. A genuine failure still
@@ -1046,6 +1435,8 @@ window.HazzardStorage = (() => {
   const ready=(async()=>{
     try{
       await notebook.open();
+      if(navigator.locks?.request)await navigator.locks.request('hazzard-notebook-write',()=>synchronize(true));
+      else await synchronize(true);
       snapshotsAvailable=true;
       const latest=await indexSnapshots();
       practiceRecoveryReady=true;blockedKeys();
@@ -1065,7 +1456,7 @@ window.HazzardStorage = (() => {
         let count=0;
         for(const [key,raw] of Object.entries(latest.storage)){
           if(retiredKeys.has(key))continue;
-          if(key!==HazzardMCQ.SETTINGS_KEY&&!protect(key)&&!validRaw(key,localStorage.getItem(key))){localStorage.setItem(key,raw);status.restored++;restoredKeys.add(key);}
+          if(key!==HazzardMCQ.SETTINGS_KEY&&!protect(key)&&!validRaw(key,rawValue(key))){putRaw(key,raw);status.restored++;restoredKeys.add(key);}
           if(++count%8===0)await new Promise(r=>setTimeout(r,0));
         }
         latestCopy=latest.storage;
@@ -1084,6 +1475,9 @@ window.HazzardStorage = (() => {
   // Startup waits at most 5 s for IndexedDB; recovery still finishes in the background.
   setTimeout(()=>{if(!readySettled)setError('snapshot',SLOW_START);},5000);
   function setItem(key,raw,opts){
+    return volume&&largeKey(key)?together(()=>writeItem(key,raw,opts)):writeItem(key,raw,opts);
+  }
+  function writeItem(key,raw,opts){
     if(owns(key)&&!validRaw(key,raw))throw Error(HazzardHealth.trouble.save);
     const study=studyValues.get(key);
     if(protect(key)){unreadable.get(key).value=JSON.parse(raw);return;}
@@ -1099,9 +1493,9 @@ window.HazzardStorage = (() => {
     }else if(!opts?.skipRemovals){
       change=removalChange(key,raw);
     }
-    const protectedRemovals=change!==null&&protect(REMOVALS_KEY),previous=localStorage.getItem(REMOVALS_KEY),previousValue=protectedRemovals?structuredClone(unreadable.get(REMOVALS_KEY).value):null;
-    if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=JSON.parse(change);else try{localStorage.setItem(REMOVALS_KEY,change);}catch(error){throw storageFull(error);}}
-    try{localStorage.setItem(key,raw);}catch(error){if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=previousValue;else if(previous===null)localStorage.removeItem(REMOVALS_KEY);else localStorage.setItem(REMOVALS_KEY,previous);}throw storageFull(error);}
+    const protectedRemovals=change!==null&&protect(REMOVALS_KEY),previous=rawValue(REMOVALS_KEY),previousValue=protectedRemovals?structuredClone(unreadable.get(REMOVALS_KEY).value):null;
+    if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=JSON.parse(change);else try{putRaw(REMOVALS_KEY,change);}catch(error){throw storageFull(error);}}
+    try{putRaw(key,raw);}catch(error){if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=previousValue;else if(previous===null)putRaw(REMOVALS_KEY,null);else putRaw(REMOVALS_KEY,previous);}throw storageFull(error);}
     if(gradeLog&&key===HazzardMCQ.LOG_KEY)gradeLog.raw=raw;
     removedKeys.delete(key);
     if(study){studyValues.set(key,study);validatedRaw.set(key,raw);}
@@ -1136,5 +1530,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {withGradeLog,storedValue,salvage,unreadableKey,get repairNotice(){return repairNotice()},explanationFlags,get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
+  return {beforeExport,together,storageKeys,putRaw,replaceStores,withGradeLog,storedValue,salvage,unreadableKey,get repairNotice(){return repairNotice()},explanationFlags,get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
 })();

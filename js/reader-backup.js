@@ -68,7 +68,7 @@ function mergeNotebookValue(key,current,incoming,paper){
   if(key===MOCK_KEY)return {...mergeProgress(current,incoming),ids:[...new Set([...current.ids,...incoming.ids])]};
   return current; // Preserve a historical backup value when both copies exist.
 }
-function previousNotebookValue(key){return localStorage.getItem(key)??HazzardStorage.archivedValues()[key]??null;}
+function previousNotebookValue(key){return HazzardStorage.storedValue(key)??HazzardStorage.archivedValues()[key]??null;}
 // File backups also preserve unreadable device records verbatim.
 function recoveryFileKey(key){
   const match=/^(.+)-unreadable-[0-9-]+$/.exec(key);
@@ -85,7 +85,7 @@ function validDeviceFileValue(key,raw){
 }
 function downloadableNotebook(){
   const file=captureNotebook(true);
-  for(const key of Object.keys(localStorage))if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=localStorage.getItem(key);
+  for(const key of HazzardStorage.storageKeys())if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=HazzardStorage.storedValue(key);
   // A draft that cannot be applied goes beside storage, unchanged, so the file still downloads.
   // Restore merges these records along with the saved notebook.
   const pendingNotes=[];
@@ -116,7 +116,7 @@ function downloadableNotebook(){
 }
 function captureNotebook(allowUnsaved=false){
   if(reader.mcq?.hasUnsaved&&!allowUnsaved)throw Error(HazzardHealth.trouble.unsaved);
-  const storage=HazzardStorage.archivedValues();for(const key of Object.keys(localStorage).filter(isNotebookKey).sort()){const raw=localStorage.getItem(key);if(key===HazzardMCQ.SETTINGS_KEY){
+  const storage=HazzardStorage.archivedValues();for(const key of HazzardStorage.storageKeys().filter(isNotebookKey).sort()){const raw=HazzardStorage.storedValue(key);if(key===HazzardMCQ.SETTINGS_KEY){
     const settings=HazzardMCQ.settingsFromRaw(raw);if(!settings)continue;
     if(settings.practiceLanguage){delete settings.practiceLanguage;storage[key]=JSON.stringify(settings);continue;}
   }storage[key]=raw;}
@@ -299,6 +299,8 @@ async function notebookFile(notebook){
      }
     if(reader.mcq?.hasUnsaved)try{reader.mcq.save?.()}catch{}
     flushPendingNote();
+    const sync=HazzardStorage.beforeExport();
+    if(sync)await sync;
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
     const kept=(notebook.unsaved?' Some recent practice changes are not saved on this phone yet; the file keeps a separate copy of them.':'')+(notebook.pendingNotes?' '+(notebook.pendingNotes.length===1?'An unsaved note is':notebook.pendingNotes.length+' unsaved notes are')+' kept separately in the file.':'');
     notebook.storage[LAST_BACKUP_KEY]=String(at);
@@ -454,7 +456,7 @@ async function restoreFile(event){
       const entries=Object.entries(backup.storage).sort(([a],[b])=>Number(b===HazzardMCQ.PAPER_KEY)-Number(a===HazzardMCQ.PAPER_KEY));
       for(const [key,raw] of entries){
         if(!incomingValues.has(key)){
-          const existing=localStorage.getItem(key);
+          const existing=HazzardStorage.storedValue(key);
           // An import can fill a missing device setting, but never replace a newer local value.
           if(existing===null){saved[key]=null;mergedStorage[key]=raw;}
           else if(key===LAST_BACKUP_KEY&&Number(raw)>Number(existing))mergedStorage[key]=raw;
@@ -506,12 +508,8 @@ async function restoreFile(event){
         result=plan();
       }
       const {changes}=result;
-      const written=[];
-      try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
-      catch{
-        let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
-        throw new Error(rolledBack?HazzardHealth.trouble.restoreLimit:HazzardHealth.trouble.restorePartial);
-      }
+      try{await HazzardStorage.replaceStores(changes);}
+      catch(error){throw Error(HazzardHealth.plain(error,HazzardHealth.trouble.restoreLimit));}
       HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
       return result;
     });

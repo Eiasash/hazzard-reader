@@ -12,7 +12,15 @@ window.HazzardReview = (() => {
   // The calendar date, for files and saved copies.
   function date(at=Date.now()){return dayKey(israelParts(at));}
   const studyDay=p=>+p.hour<DAY_START?plus(dayKey(p),-1):dayKey(p);
-  function day(at=Date.now()){return studyDay(israelParts(at));}
+  // Attempts have minute precision. Avoid converting every past minute
+  // to Jerusalem time again on every tap in a large notebook.
+  const minuteDays=new Map();
+  function day(at=Date.now()){
+    const minute=Math.floor(at/60000);
+    if(minuteDays.has(minute))return minuteDays.get(minute);
+    if(minuteDays.size>=65536)minuteDays.clear();
+    const value=studyDay(israelParts(at));minuteDays.set(minute,value);return value;
+  }
   // Compare wall-clock readings in one coordinate system, independent of the device zone.
   const wallTime=p=>Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
   let currentDay=day(),dayTimer;
@@ -71,7 +79,7 @@ window.HazzardReview = (() => {
     let log;
     for(const [id,row] of Object.entries(items)){
       if(!row.active||row.step!==STEPS.length-1||row.removed!==undefined||row.spread||row.sixty)continue;
-      log??=HazzardMCQ.mergeLog(HazzardMCQ.emptyLog(),HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog)).items;
+      log??=HazzardMCQ.historyItems();
       if(finishedBefore(log[id],row))items[id]={...row,active:false,due:null};
     }
   }

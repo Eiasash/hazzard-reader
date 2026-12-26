@@ -170,13 +170,13 @@ window.HazzardCreateNotebook=reader=>{
     await reader.loadReadingModules();
     if(ch===reader.cid&&reader.readingPage)return notebookPlacements(reader.copy,reader.unitMap,items);
     const cached=articleCache.get(ch);
-    if(cached&&cached.saved===localStorage.getItem('stage-a-highlights-v1:'+ch))return notebookPlacements(cached.copy,cached.unitMap,items);
+    if(cached&&cached.saved===HazzardStorage.storedValue('stage-a-highlights-v1:'+ch))return notebookPlacements(cached.copy,cached.unitMap,items);
     const [root,registry]=await Promise.all([
       chapterArticle(ch,true),
       chapterMarkUnits(ch)
     ]);
     if(root.dataset.notLoaded)throw Error('Chapter unavailable');
-    const saved=JSON.parse(localStorage.getItem('stage-a-highlights-v1:'+ch)||'{}'),units=new Map();
+    const saved=JSON.parse(HazzardStorage.storedValue('stage-a-highlights-v1:'+ch)||'{}'),units=new Map();
     HazzardStudyPage.prepareWording(root,saved);HazzardFlashcardReading.foldRecall?.(root,ch,saved);
     if(ch==='laws'||ch==='articles'){await HazzardLoadScript('js/law-cards.js');await HazzardLawCards.decorate(root,'',saved);}
     smoothPageMarkers(root);await registerUnits(root,units,registry,[],true);
@@ -212,7 +212,7 @@ window.HazzardCreateNotebook=reader=>{
     return 'Saved';
   }
   async function readNotebookHighlights(view,problems){
-    const prefix='stage-a-highlights-v1:',chapters=new Set(Object.keys(localStorage).filter(k=>k.startsWith(prefix)&&!k.includes('-unreadable-')).map(k=>k.slice(prefix.length)));
+    const prefix='stage-a-highlights-v1:',chapters=new Set(HazzardStorage.storageKeys().filter(k=>k.startsWith(prefix)&&!k.includes('-unreadable-')).map(k=>k.slice(prefix.length)));
     let deleted;
     try{deleted=HazzardStorage.removals.read();}
     catch{problems.push(HazzardHealth.trouble.deletionHistory);deleted=HazzardStorage.removals.empty();}
@@ -234,7 +234,7 @@ window.HazzardCreateNotebook=reader=>{
   }
   const signatureKeys=[BOOKMARK_KEY,HazzardAnswerHighlights.KEY,HazzardPlan.KEY,HazzardMCQ.SETTINGS_KEY,'hazzard-removals-v1'];
   const isDataKey=k=>k.startsWith('stage-a-highlights-v1:')||signatureKeys.includes(k);
-  const signature=()=>Object.keys(localStorage).filter(isDataKey).sort().flatMap(k=>[k,localStorage.getItem(k)]);
+  const signature=()=>HazzardStorage.storageKeys().filter(isDataKey).sort().flatMap(k=>[k,HazzardStorage.storedValue(k)]);
   const problem=(data,text)=>{
     if(!data.problems.includes(text))data.problems.push(text);
     if(model===data){notice.textContent=data.problems.join(' ');notice.hidden=false;}
