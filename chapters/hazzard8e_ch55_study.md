@@ -304,16 +304,12 @@ Language is left-dominant in 97% of adults (99% right-handers, 70% left-handers)
 
 **Aphasia by fluency, comprehension and repetition**
 
-| Aphasia | Fluent | Understands | Repeats |
-|---|---|---|---|
-| **Broca** | No | Yes | No |
-| **Transcortical motor** | No | Yes | Yes |
-| **Global** | No | No | No |
-| **Mixed transcortical** | No | No | Yes |
-| **Wernicke** | Yes | No | No |
-| **Transcortical sensory** | Yes | No | Yes |
-| **Conduction** | Yes | Yes | No |
-| **Anomic** | Yes | Yes | Yes |
+| Speech and understanding | Cannot repeat | Can repeat |
+|---|---|---|
+| Not fluent, understands | **Broca** | **Transcortical motor** |
+| Not fluent, does not understand | **Global** | **Mixed transcortical** |
+| Fluent, does not understand | **Wernicke** | **Transcortical sensory** |
+| Fluent, understands | **Conduction** | **Anomic** |
 
 Repetition sorts them: it fails in Broca, Wernicke, conduction and global aphasia, and is kept in the transcortical types.
 
