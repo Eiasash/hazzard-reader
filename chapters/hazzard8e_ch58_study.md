@@ -2,7 +2,7 @@
 
 # Delirium
 
-Delirium is an acute, fluctuating disorder of **attention and awareness** signaling underlying illness. Confirm baseline from an informant, treat the precipitants, and start with care without drugs. Drugs are only for symptoms that would interrupt needed treatment or endanger the patient or others.
+Delirium is an acute, fluctuating disorder of **attention and awareness** signaling underlying illness. Confirm baseline from an informant, treat the precipitants, and start with care without drugs. Drugs are only for symptoms that would interrupt needed treatment, endanger the patient or others, or cause intractable distress.
 
 ## Is it delirium
 
@@ -32,6 +32,11 @@ Hyperactive delirium brings agitation. Mixed delirium swings between the two.
 | Dementia | Insidious, over weeks to months, and unrelenting<br>Attention usually intact and consciousness normal, both until the end stage | Memory prominently impaired<br>Speech sparse, with aphasia<br>Delusions common<br>Hallucinations sometimes |
 | Depression | Acute or insidious, and variable<br>Attention decreased, consciousness normal | Memory usually normal<br>Speech normal, but often slow<br>Delusions uncommon<br>Hallucinations rare |
 | Acute psychosis | Acute and episodic<br>Attention variable, consciousness **normal** | Memory and orientation usually normal<br>Delusions common<br>Hallucinations usually **auditory** and more complex |
+
+**Two look-alikes with normal attention**
+
+- **Charles Bonnet syndrome:** a patient with severe sight loss sees formed images, such as faces or animals, and often knows that they are not real.
+- **Transient global amnesia:** for hours he keeps nothing new in mind, but he is alert and knows who he is. It clears within 24 hours.
 
 ### When you cannot tell
 
@@ -95,12 +100,23 @@ Look for a drug added or changed recently. Ask about over-the-counter drugs: som
 | The drug | Examples | What you do |
 |---|---|---|
 | **Anticholinergics** | Bladder drugs: trospium (Spasmex), oxybutynin<br>First-generation antihistamines: promethazine (Phenergan), chlorpheniramine, diphenhydramine<br>Muscle relaxant: orphenadrine (in Muscol), which also sedates<br>Antidepressants: tricyclics, paroxetine<br>Antiemetic: prochlorperazine | Avoid. Stop the one he takes if possible. They can cause dry mouth and constipation. |
-| **Z-drugs** | Zolpidem (Zodorm) | Avoid. In dementia a single dose can be enough. |
-| **Benzodiazepines** | Oxazepam (Vaben) | Avoid. If withdrawal is possible, taper carefully. |
+| **Z-drugs** | Zolpidem (Zodorm) | Avoid. In dementia a single dose can be enough.<br>If he eats, phones or walks about while not fully awake, stop it at once. |
+| **Benzodiazepines** | Oxazepam (Vaben) | Avoid. If withdrawal is possible, taper carefully.<br>If he cannot sleep during the taper, pause it at the present dose, then go on more slowly. |
 | **Opioids** | All of them<span class="study-source-link"> (Beers, 2023)</span>, meperidine above all | Avoid meperidine. Treat pain with nondrug measures too, to keep opioids low. |
 | **Antipsychotics** | Regular or as needed | They can worsen delirium. Avoid for behavior, unless nondrug care has failed or is impossible and he threatens substantial harm to himself or others. |
 | **Corticosteroids** | Oral or by injection | If needed, give the lowest dose for the shortest time and watch for delirium. |
-| **H2 blockers** | Famotidine | Avoid. |
+| **H2 blockers** | Famotidine | Avoid.<br>If he still needs acid suppression, give a proton pump inhibitor, beyond 8 weeks only for a reason such as erosive esophagitis. |
+
+**The sign that names the drug**
+
+| You see | Think of, and do |
+|---|---|
+| Small pupils, slow breathing | **An opioid**<br>Tramadol builds up when kidney function falls. |
+| Jerks (myoclonus) | **Cefepime**, even at a dose adjusted to the kidney: stop it and change the antibiotic.<br>**Morphine**, if light touch hurts too: change to fentanyl. A higher dose can make it worse. |
+| Clonus with sweating or agitation | **Serotonin toxicity**, for example after tramadol was added to an SSRI |
+| Drowsiness and vomiting on valproate | Measure **ammonia**, also with normal liver tests, above all after topiramate was added. |
+| Tremor and poor coordination on lithium | **Lithium toxicity**, for example after an NSAID, even close to the usual blood level |
+| Drowsiness on gabapentin or pregabalin | **Kidney function has fallen:** reduce the dose. With an opioid, breathing can fail. |
 
 The associated risk is 5- to 12-fold with anticholinergics, 3- to 12-fold with sedative-hypnotics and threefold with opioids.
 
@@ -132,10 +148,15 @@ Major iatrogenic events, such as bleeding from over-anticoagulation, double the 
 Look for these too:
 
 - infection, sometimes without fever or leukocytosis
+- fever with low blood pressure and no clear source: broad antibiotics, not the one chosen for an old urine culture
+- new diarrhea during an antibiotic: test for *Clostridioides difficile*
 - myocardial infarction or heart failure, with little pain or dyspnea
+- bleeding, such as a soaked dressing and a rising pulse after surgery: check the hemoglobin first
 - respiratory failure, often without dyspnea or tachypnea
 - **abnormal albumin**, sodium, glucose or potassium, a high urea-to-creatinine ratio, or metabolic acidosis
 - hypercalcemia, thyroid or adrenal disease
+- vomiting or low blood pressure in a patient on steroids: treat as **adrenal crisis**, with hydrocortisone by injection and fluids
+- carbon monoxide, often with headache and nausea: 100% oxygen at once, and do not trust the ordinary oximeter
 - dehydration, major surgery, or more than 10 days in the ICU
 - untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
 
@@ -156,7 +177,7 @@ Simultaneously confirm delirium, look for its causes, rule out the life-threaten
 | **Bone metastases** | Calcium | They can cause hypercalcemia.<br>**Exam:** stopping a stable fentanyl patch was wrong. |
 | **Heart or lung disease** | ECG, chest radiograph or arterial blood gas | Either may hide behind delirium. |
 | **A clue to rarer causes** | Thyroid tests, B12, cortisol, ammonia<br>Drug levels, toxicology, syphilis serology | Not routine. |
-| **Fever with suspected meningitis or encephalitis** | Lumbar puncture | Hazzard's flowchart adds unexplained fever. |
+| **Fever with suspected meningitis or encephalitis** | Lumbar puncture | Hazzard's flowchart adds unexplained fever.<br>If he needs a brain scan first, take blood cultures and give antibiotics before it.<br>On warfarin, first give vitamin K and prothrombin complex. |
 | **A new focal sign or head trauma** | Brain CT or MRI | Suspect a stroke or subdural hematoma. Tremor and asterixis can be the delirium itself. Image also when no other cause is found. |
 | **Suspected nonconvulsive seizures** | EEG | Lip smacking raises the suspicion. |
 
@@ -185,7 +206,7 @@ Up to **50%** of cases may be preventable.
 
 | Risk | Measure |
 |---|---|
-| **Confusion** | Family or a sitter, clock and calendar, repeated orientation, few room and staff changes |
+| **Confusion** | Family or a sitter, clock and calendar, repeated orientation, therapeutic activities, few room and staff changes<br>If the family cannot come: a video call that a nurse sets up<br>If he needs watching: a private room, or one near the nurses |
 | **Immobility** | Early walking, or bed exercises<br>Remove a bladder catheter or monitor he no longer needs |
 | **Broken sleep** | Quiet, dim room, night medicines and checks grouped<br>Warm milk or herbal tea, relaxing music, back massage |
 | **Psychoactive drugs** | Restrict as-needed sedatives, opioids and anticholinergics |
@@ -194,7 +215,7 @@ Up to **50%** of cases may be preventable.
 
 These measures, now the Hospital Elder Life Program (HELP), cut delirium by **40%**.
 
-**After a hip fracture**, proactive geriatric consultation also cut it by **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not.
+**After a hip fracture**, proactive geriatric consultation also cut it, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Anemia with symptoms, such as a fast pulse that fluids do not correct, is transfused above 8 g/dL too.
 
 **Continuous pain** needs analgesia **around the clock** with rescue doses. He may be unable to report pain. **Exam:** for severe breakthrough pain, avoiding opioids was wrong.
 
@@ -213,7 +234,11 @@ These measures, now the Hospital Elder Life Program (HELP), cut delirium by **40
 - would interrupt needed medical therapies, such as ventilation
 - causes intractable distress
 
-A quiet, hypoactive patient gets none<span class="study-source-link"> (AGS, 2015)</span>. **Exam:** fighting only during dressing changes was no reason to start one. Look for pain and treat it<span class="study-source-link"> (NICE, 2023)</span>.
+**Quietness alone is no reason for one**<span class="study-source-link"> (AGS, 2015)</span>. But ask the quiet patient what he sees and fears. If he is distressed and calming him has failed, consider haloperidol for a week or less<span class="study-source-link"> (NICE, 2023)</span>.
+
+**Exam:** fighting only during dressing changes was no reason to start one. Look for pain and treat it<span class="study-source-link"> (NICE, 2023)</span>.
+
+**Before the first dose of haloperidol,** take an ECG and correct the electrolytes. **A long QTc rules it out**<span class="study-source-link"> (MHRA, 2021)</span>. With a long QTc or low potassium avoid quetiapine too. If palpitations come just before a faint, put him on a heart monitor, even after a normal ECG<span class="study-source-link"> (ESC, 2018)</span>.
 
 **Haloperidol, step by step**
 
@@ -223,6 +248,9 @@ A quiet, hypoactive patient gets none<span class="study-source-link"> (AGS, 2015
 4. Give half of the loading dose, divided over the next 24 hours, then taper over 48 hours as the agitation resolves.
 
 It can cause extrapyramidal symptoms and acute dystonia.
+
+- **The neck twists or the eyes stay turned up:** acute dystonia, within hours. An anticholinergic IM, such as benztropine, relieves it quickly. Metoclopramide can cause it too.
+- **He cannot stop walking after the dose was raised:** akathisia. Lower the dose. A higher one can make it worse.
 
 **The other antipsychotics**
 
@@ -238,7 +266,7 @@ Antipsychotics do not shorten delirium or lower mortality, and may prolong it. I
 
 **Benzodiazepines** worsen delirium. They are the treatment of choice only for seizures and alcohol or medication withdrawal. **Exam:** an agitated alcoholic after surgery, refusing oral drugs, got **IV lorazepam** first.
 
-In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay, helps haloperidol-resistant agitation and is preferred to propofol for sedation<span class="study-source-link"> (SCCM, 2025)</span>; melatonin/ramelteon trials are mixed, and neither should be used to prevent or treat delirium<span class="study-source-link"> (APA, 2025)</span>.
+In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay, helps haloperidol-resistant agitation and is preferred to propofol for sedation<span class="study-source-link"> (SCCM, 2025)</span>; melatonin/ramelteon trials are mixed, and neither should be used to prevent or treat delirium<span class="study-source-link"> (APA, 2025)</span>. Clonidine was safe but had no effect on delirium.
 
 The choice over propofol holds when light sedation or less delirium matters most. In the ICU, another guideline suggests melatonin<span class="study-source-link"> (SCCM, 2025)</span>.
 
@@ -257,6 +285,8 @@ Capacity fluctuates with the delirium. Return during a **lucid interval** and ch
 - express a choice
 
 Neither a delirium diagnosis nor Mini-Cog settles capacity. When a decision cannot wait, an appropriate surrogate represents him.
+
+**In Israel** a relative decides only as his attorney or guardian, or after a written approval as <a href="?chapter=laws&amp;lawCard=ima-2026-07#law-card-ima-2026-07">temporary decision maker</a>.
 
 **Exam:** with surgery days away, speak with him in the **morning**.
 
@@ -283,7 +313,7 @@ The book's sedative is **lorazepam**, starting at 0.5–1.0 mg by mouth, IV or s
 
 Symptoms typically last a month or more, and as few as 20% of patients have recovered fully at 6 months. Cognition can suffer for up to a year.
 
-Delirium predicts nursing home placement and, in medical inpatients, death within **12 months** of admission<span class="study-source-link"> (McCusker, 2002)</span>. **Exam:** nursing home risk "only with dementia" was wrong.
+Delirium predicts nursing home placement and, in medical inpatients, death within **12 months** of admission, above all without dementia<span class="study-source-link"> (McCusker, 2002)</span>. **Exam:** nursing home risk "only with dementia" was wrong.
 
 Delirium can speed up an existing dementia. After delirium, a new dementia is more likely.
 
@@ -296,7 +326,7 @@ Of patients admitted to postacute care with delirium, over 50% were still deliri
 
 ## Why it happens, and how common it is
 
-**Dopamine is high and acetylcholine is low**, or their balance is disturbed. Serotonin may be raised or lowered. Physostigmine can reverse anticholinergic delirium. Severe illness activates the sympathetic system. **Exam:** norepinephrine suppression was wrong.
+**Dopamine is high and acetylcholine is low**, or their balance is disturbed. Serotonin may be raised or lowered. Physostigmine can reverse anticholinergic delirium. Severe illness activates the sympathetic system. In sepsis, inflammation in the body sets off inflammation in the brain and impairs its blood flow. Delirium and dementia share low acetylcholine, inflammation and low brain metabolism. **Exam:** norepinephrine suppression was wrong.
 
 Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates are highest in ventilated intensive care patients. Up to 70%–85% of cases are unrecognized.
 
@@ -312,7 +342,7 @@ Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>Reported fluctuation alone scores 4. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>A change still evident in the past 24 hours scores 4 alone. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
