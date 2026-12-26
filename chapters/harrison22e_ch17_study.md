@@ -11,6 +11,8 @@ Headache is responsible globally for more disability than any other neurologic d
 - **Pain-producing vs insensitive structures (p. 113):** Only a few cranial structures generate pain—the **scalp, meningeal arteries, dural sinuses, falx cerebri, and proximal segments of large pial arteries**—whereas the **ventricular ependyma, choroid plexus, pial veins, and much of the brain parenchyma are NOT pain-producing**. Trigeminal innervation of large intracranial vessels and dura mater forms the **trigeminovascular system**, converging with C1–C2 afferents in the **trigeminocervical complex**.
 - **Epidemiology & autonomic symptoms (Table 17-1, pp. 113–114, 117):** In population prevalence, primary headaches are dominated by **tension-type (69%)** and **migraine (16%)** (idiopathic stabbing 2%, exertional 1%, cluster 0.1%), while **>90% of patients presenting to primary care** with a primary headache complaint have **migraine** (p. 117). Secondary headaches are led by **systemic infection (63%)** and **head injury (4%)**, whereas **vascular disorders (1%)**, **subarachnoid hemorrhage (<1%)**, and **brain tumor (0.1%)** are rare (Table 17-1, p. 113). <br><br>**Cranial autonomic symptoms** (lacrimation, conjunctival injection, **nasal congestion, rhinorrhea**, periorbital swelling, aural fullness, ptosis) reflect cranial parasympathetic activation in trigeminal autonomic cephalalgias (TACs) and migraine—they are **secondary (not causative)** and are frequently **misdiagnosed as sinusitis**. Migraine is a **brain disorder**, not a "vascular headache" (p. 114).
 
+**Headache red flags**
+
 | Headache red flags suggesting a serious underlying disorder (Table 17-2, p. 114) | Key clinical significance |
 | :--- | :--- |
 | **Sudden-onset headache**, **first severe headache**, or **"worst" headache ever** | Urgent rule-out of **subarachnoid hemorrhage** (thunderclap), intracranial hemorrhage, meningitis |
@@ -39,6 +41,8 @@ Headache is responsible globally for more disability than any other neurologic d
   > Current practice (not the book): Exam: Harrison describes temporal artery biopsy followed immediately by prednisone **80 mg daily for 4–6 weeks** [p. 115]. Now: **start glucocorticoids immediately** when giant cell arteritis is strongly suspected, without waiting for biopsy. With acute visual loss, consider urgent **IV methylprednisolone pulses**. <span class="study-source-link">— EULAR, 2025</span>
 
   Hazzard gives an initial morning prednisone dose of **1 mg/kg**, usually **40–60 mg daily**. It recommends higher intravenous doses for active visual symptoms<span class="study-source-link"> (<a href="?chapter=100#p1605">Hazzard, p. 1605</a>)</span>.
+
+**Secondary headaches not to miss**
 
 | Other high-stakes secondary headaches (pp. 114–115) | Distinguishing clinical features & mandatory workup |
 | :--- | :--- |
@@ -74,6 +78,8 @@ For medically intractable disabling primary headache, CGRP blockers and **noninv
 ## New daily persistent headache (NDPH) and CSF/posttraumatic syndromes
 
 **New daily persistent headache (NDPH)** presents with daily, unremitting headache whose **exact day and moment of onset** the patient vividly recalls (usually abrupt; **≤3 days** evolution is the upper limit) (p. 116). First exclude **subarachnoid hemorrhage** (most serious secondary cause), then distinguish primary NDPH (migrainous or featureless tension-type) from key secondary causes (Table 17-4, pp. 116–117):
+
+**New daily persistent headache: causes**
 
 | Secondary NDPH syndrome (pp. 116–117) | Hallmark clinical pattern & imaging | Diagnosis & targeted treatment |
 | :--- | :--- | :--- |

@@ -12,6 +12,8 @@ In older adults, baseline oral temperature drops by **0.02°C per decade**, seri
 - **Thermometer site differences (pp. 134–135):** Use the **same anatomic site consistently** when trending fever (p. 135). **Rectal** readings average **0.4°C (0.7°F) higher than oral** readings (mouth breathing lowers oral values during tachypnea/respiratory infection). **Lower-esophageal** temperature closely tracks core temperature. **Tympanic membrane** readings are more variable; **unadjusted-mode tympanic** readings average **0.8°C (1.6°F) lower than rectal** values (p. 134).
 - **Hyperpyrexia and hypothalamic fever (p. 134):** **Hyperpyrexia** is a fever **>41.5°C (>106.7°F)**; it can occur in severe infections (infectious fevers rarely exceeded 106°F preantibiotics, possibly due to a neuropeptide "thermal ceiling") but **most commonly occurs in CNS hemorrhage** (p. 134). Local trauma, hemorrhage, tumor, or intrinsic hypothalamic malfunction rarely elevates the set point (*hypothalamic fever*)—most hypothalamic lesions produce **subnormal** temperatures (p. 134).
 
+**Fever or hyperthermia**
+
 | Feature (p. 134) | Fever (including hyperpyrexia) | Hyperthermia (e.g., heat stroke) |
 | :--- | :--- | :--- |
 | **Hypothalamic set point** | **Elevated** (e.g., 37°C → 39°C); typical rise **1–2°C** | **Unchanged** |

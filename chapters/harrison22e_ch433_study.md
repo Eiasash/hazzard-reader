@@ -38,6 +38,8 @@ Use a consistent sequence (mental status → cranial nerves → motor → reflex
 - **Memory:** Immediate (repeat 3 items), short-term (recall at **5 and 15 minutes**), long-term (coherent personal/illness chronology) (p. 3380).
 - **Fund of information, insight/judgment, abstract thought, calculations:** Test insight/judgment with situational questions ("wallet on the sidewalk"); test **abstract thought** by asking for **similarities (shared overarching category) between objects or concepts** (e.g., apple and orange, desk and chair, poetry and sculpture) or listing items with a shared attribute (four-legged animals); test calculations with serial 7s from 100 or 3s from 20 (p. 3380).
 
+**Cranial nerves at the bedside**
+
 | Cranial nerve | Bedside test (p. 3380) | Key localizing / exam findings |
 | :--- | :--- | :--- |
 | **CN I (Olfactory)** | Sniff mild odorant (coffee, toothpaste) | Usually omitted unless inferior frontal lesion (e.g., meningioma) suspected |
@@ -59,6 +61,8 @@ Use a consistent sequence (mental status → cranial nerves → motor → reflex
 
 - **Appearance and tone (pp. 3380–3381):** Inspect for atrophy, fasciculations, and involuntary movements (rest: pill-rolling parkinsonian tremor, tics, myoclonus, choreoathetosis; postural: essential tremor; movement: cerebellar intention tremor). **Decreased tone** indicates LMN/peripheral nerve disease; **increased tone** manifests as **spasticity** (velocity- and angle-dependent; corticospinal), **rigidity** (uniform across angles, or **cogwheel** in parkinsonism; extrapyramidal), or **paratonia** (fluctuating resistance; frontal lobe or difficulty relaxing).
 - **Strength and pronator drift (p. 3381):** Screen upper limbs with **pronator drift** (arms extended, eyes closed, **~10 s**; beware false positives from shoulder pain or restricted ROM). Pattern matters as much as grade: **pyramidal weakness** weakens upper-limb extensors and lower-limb flexors; bilateral **proximal** weakness suggests myopathy; bilateral **distal** weakness suggests peripheral neuropathy.
+
+**Muscle strength grades**
 
 | Strength grade | Practical term | Definition (p. 3381) |
 | :--- | :--- | :--- |
@@ -91,6 +95,8 @@ Use a consistent sequence (mental status → cranial nerves → motor → reflex
 ## Anatomic localization across the neuroaxis
 
 Synthesize history and exam findings to pinpoint the level of the nervous system (Table 433-1, p. 3382):
+
+**Where the lesion is**
 
 | Level | Hallmarks and localizing signs (Table 433-1, p. 3382) |
 | :--- | :--- |

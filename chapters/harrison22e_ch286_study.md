@@ -27,6 +27,8 @@ Immediate ED priorities are rapid reperfusion, antiplatelet/anticoagulant therap
 - **Initial ED medications:** Give chewed **aspirin 160–325 mg** (irreversible COX-1 inhibition lowering thromboxane A2), followed by **75–162 mg/day** (27% relative mortality reduction across antiplatelet trials) (pp. 2118, 2121). Give supplemental O2 **only if SpO2 <90%** (p. 2118). <br><br>Give sublingual **nitroglycerin 0.4 mg** every 5 min up to 3 doses for persistent pain—its anti-ischemic effect works primarily by **reducing preload** (venodilation) and dilating coronary/collateral vessels; **avoid nitrates** if **SBP <90 mmHg**, **suspected RV infarction**, or **PDE-5 inhibitor use within 24 h** (p. 2118). <br><br>Give **IV morphine 2–4 mg** every 5 min if needed (watch for vagotonic bradycardia/heart block in inferior MI, reversed by **atropine 0.5 mg IV**) (p. 2118).
 - **Drugs to avoid acutely:** Strictly avoid **glucocorticoids and non-aspirin NSAIDs**—they impair infarct healing, increase **myocardial rupture** risk, enlarge infarct scar, and raise coronary vascular resistance (p. 2119). Routine **calcium channel blockers** offer no benefit, and short-acting dihydropyridines may increase mortality (pp. 2118, 2122). Routine **IV nitroglycerin** does not improve major outcomes (reserve for persistent hypertension, HF, or ongoing ischemia) (p. 2122).
 
+**Reperfusion in ST-elevation infarction**
+
 | Reperfusion strategy | Indication & time target | Key clinical rules & caveats |
 | :--- | :--- | :--- |
 | **Primary PCI** | **Preferred** whenever FMC-to-device is **≤90 min** (PCI-capable center) or **≤120 min** (transfer, DIDO **≤30 min**); also preferred for cardiogenic shock, high bleeding risk, doubtful diagnosis, or symptoms **>2–3 h** | Nonculprit multivessel PCI (index procedure or within **45 days**) reduces events in **non-shock** STEMI; in **cardiogenic shock**, routine nonculprit PCI during initial PCI is **contraindicated** (higher death/severe renal failure) |
@@ -56,6 +58,8 @@ Killip classes stratify congestion and mortality: **I** (no congestion), **II** 
 Treat congestion with **loop diuretics** and cautious **nitrates** (digitalis is unimpressive); first exclude and cautiously correct **hypovolemia** (LV filling pressure <15 mmHg responds to volume; >22 mmHg responds to diuresis) (p. 2123).
 
 - **Right ventricular (RV) infarction:** Complicates **~one-third of inferior infarctions**. Suspect immediately in inferior STEMI with **jugular venous distention (Kussmaul's sign, hepatomegaly), clear lung fields, and hypotension** (± bradycardia). Obtain an immediate **right-sided ECG**: ST elevation in **lead V4R** is frequently present within the first 24 h. Echocardiography grades RV dysfunction; right-heart catheterization shows a constrictive-like pattern (steep RA *y* descent, RV early diastolic dip-and-plateau). Treat with **volume expansion** to maintain RV preload and **avoid nitrates** [pp. 2118, 2123].
+
+**Mechanical complications after infarction**
 
 | Mechanical complication | Incidence & timing | Bedside & echo hallmarks | Right-heart catheterization |
 | :--- | :--- | :--- | :--- |

@@ -25,6 +25,8 @@ Because free iron generates reactive oxygen species, systemic iron is tightly co
 - **Non-hematologic & clinical clues (pp. 764–766):** Because heart, skeletal muscle, and brain deplete earlier than the erythron, **isolated iron deficiency** can cause fatigue, irritability, poor concentration, **restless legs syndrome**, impaired adaptive immunity (lymphocyte iron requirement), reduced exercise capacity, and worsened **CHF** symptoms independent of anemia. Anemia itself often remains silent until **Hb <8 g/dL**; specific clues include **pica** (ice, soil, clay), fragile nails/**koilonychia**, hair loss, cheilosis, atrophic glossitis, **Plummer-Vinson syndrome** (esophageal webs causing dysphagia), and reactive **thrombocytosis** (common erythroid–megakaryocyte progenitor shift in severe IDA).
 - **Two-step workup & older-adult causes (pp. 765–766; Table 102-2):** First confirm iron deficiency biochemically, then identify the cause. In **adult males and postmenopausal females**, imaging and **GI endoscopy are essential** to exclude **GI malignancy (especially right colon cancer)** and nonmalignant bleeding: **angiodysplasias** (including **Heyde's syndrome**: aortic stenosis + acquired von Willebrand disease), erosive gastritis/peptic ulcer, large hiatal hernia, gastric antral vascular ectasia (**watermelon stomach**), large polyps, IBD, or drugs (**aspirin, NSAIDs, corticosteroids, antithrombotics**). <br><br>Also consider malabsorption (**celiac disease**, ***H. pylori*** or **atrophic/autoimmune gastritis**, gastrectomy/bariatric surgery; **PPIs** are unlikely the sole cause), vegan/vegetarian diets, urinary blood loss (intravascular hemolysis/PNH, prosthetic valves, renal/bladder cancer), hemodialysis, and diagnostic phlebotomy (Table 102-2, p. 766).
 
+**Iron deficiency or another anemia**
+
 | Biomarker (Table 102-3, p. 767) | Iron deficiency | Anemia of inflammation | Mixed forms | Thalassemia trait |
 | :--- | :--- | :--- | :--- | :--- |
 | **Ferritin (μg/L)** | **Low (≤15–30)** | **Normal to high (>100)** | **Low to normal (<70–100)** | Normal to high |
@@ -54,6 +56,8 @@ Because free iron generates reactive oxygen species, systemic iron is tightly co
 ## Iron replacement therapy and prevention
 
 Both anemic patients and those with **symptomatic isolated iron deficiency** should receive replacement therapy; route depends on anemia severity, mucosal integrity, and hepcidin suppression (p. 766). **Avoid blood transfusions** in IDA unless the patient is **hemodynamically unstable or rapidly deteriorating** (p. 767).
+
+**Oral and intravenous iron**
 
 | Route & agent (Table 102-4, p. 767) | Elemental iron / concentration | Typical regimen / max single dose | Key clinical notes (pp. 766–767, 769) |
 | :--- | :--- | :--- | :--- |

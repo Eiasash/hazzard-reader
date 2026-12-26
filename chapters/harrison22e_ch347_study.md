@@ -25,6 +25,8 @@ For geriatricians, key age-related nuances are essential: **adults >60 years** c
 
 Initial liver tests (ALT, AST, AlkP, total/direct bilirubin, albumin, PT/INR ± γGT) classify injury into **hepatocellular** (predominant **↑↑ALT/AST**), **cholestatic** (predominant **↑↑AlkP, ↑↑γGT**, mild ↑ALT), or **mixed** (**↑ALT and ↑AlkP**), stratified by **acute (<6 months)** vs **chronic (>6 months)** duration (Ch. 347, pp. 2627, 2630–2631; Fig. 347-1). In **immunocompromised patients** (HIV, transplant), expand evaluation to opportunistic infections (adenovirus, CMV, *Coccidioides*, **HEV**), GVHD, and sinusoidal obstruction syndrome (Fig. 347-1, p. 2631).
 
+**Tests by liver disease**
+
 | Liver disease (Table 347-3, p. 2630) | Key diagnostic test(s) | Pattern & immunoglobulin / clinical pearl |
 | :--- | :--- | :--- |
 | **Viral hepatitis (A–E)** | **HAV:** Anti-HAV IgM.<br>**Acute HBV:** HBsAg + anti-HBc IgM.<br>**Chronic HBV:** HBsAg + HBeAg and/or HBV DNA.<br>**HCV:** Anti-HCV + HCV RNA.<br>**HDV:** HBsAg + anti-HDV.<br>**HEV:** Anti-HEV IgM + HEV RNA | Predominantly hepatocellular (can be mixed/cholestatic); chronic HEV occurs mainly in immunosuppressed hosts |
@@ -71,6 +73,8 @@ Initial liver tests (ALT, AST, AlkP, total/direct bilirubin, albumin, PT/INR ± 
 - **Liver biopsy (Ch. 347, p. 2632; Ch. 348, p. 2636):** Gold standard for **grading** (METAVIR, histology activity index—since aminotransferases can be normal despite active HBV/HCV and unreliable in ASH/MASH) and **staging** (METAVIR **0–4+**, Ishak **0–6+**; only method detecting mild–moderate fibrosis). Accurate fibrosis staging requires a sample **1.5–2 cm long with 10 portal tracts**. <br><br>Rarely needed in acute liver disease unless diagnosis remains unclear (can help in DILI and acute alcoholic hepatitis). **Never use biopsy as the initial test in cholestasis** (exclude biliary obstruction first). **Contraindications to percutaneous biopsy** are **significant ascites and prolonged INR**—use the **transjugular approach** instead (Ch. 348, p. 2636).
 - **Noninvasive fibrosis assessment (Ch. 347, p. 2632; Table 347-5; Ch. 348, p. 2636):** **Mild thrombocytopenia** is often the **first routine lab sign** of worsening fibrosis. Multiparameter panels and elastography separate advanced from early fibrosis (cutoffs derived primarily from chronic HCV):
 
+**Fibrosis without a biopsy**
+
 | Noninvasive method (Table 347-5, p. 2632) | Parameters / principle | Advanced fibrosis cutoff | Cirrhosis cutoff |
 | :--- | :--- | :--- | :--- |
 | **APRI** | AST, platelet count | **>1** | **>1.5 (1–2)** |
@@ -92,6 +96,8 @@ Initial liver tests (ALT, AST, AlkP, total/direct bilirubin, albumin, PT/INR ± 
 ## Cirrhosis prognosis (Child-Pugh, MELD) and general liver management
 
 - **Child-Pugh classification (Ch. 347, p. 2633; Table 347-6):** Totals 5 variables (**5–15 points**): **Class A = 5–6** ("compensated cirrhosis"), **Class B = 7–9** (**≥7 = decompensated cirrhosis**, historically the transplant-listing threshold), and **Class C = 10–15**. Predicts survival and major complications (variceal bleeding, spontaneous bacterial peritonitis).
+
+**Child-Pugh score**
 
 | Child-Pugh factor (Table 347-6, p. 2633) | 1 point | 2 points | 3 points |
 | :--- | :--- | :--- | :--- |

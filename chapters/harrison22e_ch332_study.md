@@ -9,6 +9,8 @@ Evaluating gastrointestinal (GI) complaints starts with separating **organic str
 - **Segmental absorption and fluid handling (p. 2459):** The proximal small intestine rapidly absorbs most nutrients and minerals (aided by pancreatic enzymes, **pancreatic bicarbonate** to optimize luminal pH, and hepatobiliary bile for lipid digestion), whereas the **ileum absorbs bile acids and vitamin B12**. The **colon** (not the ileum) dehydrates stool via to-and-fro contractions, reducing daily luminal volume from **1000–1500 mL** in the ileum to **100–200 mL** expelled from the rectum.
 - **Transit times and mucosal defense**<span class="study-source-link"> (p. 2459)</span>: Esophageal transit takes **seconds**, the stomach and small intestine empty in **minutes to a few hours**, and the colon takes **more than 1 day** in most people. Gut defenses include mucosal lymphocytes and plasma cells. **Paneth cells secrete antimicrobial peptides**. The liver detoxifies drugs and toxins that arrive through the portal vein. The brain-gut axis also acts on the gut. Stress disrupts its motor, secretory, and sensory function.
 
+**Mechanisms of gut disease**
+
 | Pathophysiologic category (pp. 2459–2460) | Representative disorders | High-yield clinical distinctions |
 | :--- | :--- | :--- |
 | **Impaired digestion / absorption** | Lactase deficiency (most common maldigestion), sucrase-isomaltase deficiency; celiac disease, SIBO, Crohn's ileitis, radiation enteritis, biliary obstruction, chronic pancreatitis / pancreatic cancer | Brush-border enzyme deficiencies cause gas/diarrhea without adverse outcomes; diffuse mucosal, biliary, or pancreatic disease produces **anemia, electrolyte disorders, dehydration, or malnutrition** |
@@ -41,6 +43,8 @@ Evaluating gastrointestinal (GI) complaints starts with separating **organic str
 ## Diagnostic tools: labs, luminal studies, endoscopy, imaging, and functional tests
 
 - **Blood, ascitic, and luminal tests (pp. 2461–2462):** Screen with iron/B12 studies, CBC/ESR/CRP (leukopenia in viral illness), electrolytes/BUN, liver/pancreatic chemistries, TSH/cortisol/calcium, celiac/atrophic-gastritis serologies, **secretin-stimulated serum gastrin** (gastrinoma), tumor markers (CEA, CA 19-9, CA 125, AFP), thiopurine metabolites (IBD), and ascitic fluid analysis. <br><br>Stool testing includes **fecal *H. pylori* antigen**, pathogens/*Giardia*, **fecal fat** (high in malabsorption), **fecal elastase** (low in exocrine pancreatic insufficiency), **fecal calprotectin or lactoferrin** (high in IBD and other inflammation), electrolytes, laxative screen, and FIT or multitarget stool DNA (low-risk colon cancer screening). **Esophageal pH/impedance** evaluates refractory GERD and unexplained belching.
+
+**Which endoscopy**
 
 | Endoscopic modality (p. 2462; Table 332-2) | Primary diagnostic & therapeutic roles | Key exam caveats |
 | :--- | :--- | :--- |

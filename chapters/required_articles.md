@@ -418,6 +418,25 @@ Clinical benefit from aducanumab was uncertain. Its approval was withdrawn in No
 
 </details>
 
+### Persistent agitation · Cummings algorithm
+
+- If agitation remains severe after an antidepressant but everyone is safe, discuss risks and benefits and consider an atypical antipsychotic such as **olanzapine**.
+- If antipsychotics fail, discuss **prazosin** with a specialist. Evidence is limited.
+- For ongoing **immediate danger**, consider **electroconvulsive therapy** if emergency drugs fail or cause unacceptable adverse effects.
+
+### Lecanemab · Clarity AD trial
+
+An amyloid PET result below about **30 centiloids** was negative in the trial. A higher Clinical Dementia Rating sum of boxes still means clinical decline.
+
+### Lecanemab · European prescribing guidance
+
+- Chills and aches during treatment suggest an infusion reaction. Consider **paracetamol** before subsequent infusions.
+- In European guidance, **amyloid-related edema (ARIA-E)** at one site under 5 cm is mild on MRI. Without symptoms, dosing may continue. Repeat MRI in **1 to 2 months**, sooner if symptoms appear.
+- **Suspend** lecanemab for any symptomatic or moderate to severe ARIA-E and check MRI for resolution after 2 to 4 months. Stop treatment after a second such episode.
+- **Stop permanently** for intracerebral hemorrhage over 1 cm in diameter.
+
+<p class="section-sources">Sources: Cummings et al., IPA agitation algorithm, panels 3–4 · Van Dyck et al., Clarity AD, NEJM 2023 · EMA Leqembi, sections 4.2 and 4.4</p>
+
 <p class="section-sources">Sources: Reuben, Kremen, &amp; Maust (JAMA Intern Med, Mar 4, 2024; doi:10.1001/jamainternmed.2023.8522, pp. E1–E7, Figure, Tables 1–4); FDA rivastigmine capsules &amp; Exelon patch labels; FDA Leqembi label (July 2026); EMA Leqembi SmPC (2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26ba0a6e4969ec4edfbd0987">Asked 1x · 2026</a></p>
 
@@ -498,9 +517,13 @@ Practical clinical approach: exclude conductive causes and otolaryngology red fl
 
 After a left hemisphere stroke, a patient may understand how to dress or use a tool but fail to perform the movements on command.
 
+**Constructional apraxia** disrupts spatial arrangement. The patient may write each number correctly but misplace the numbers on both halves of a clock.
+
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2bf17228f99344b4887b156b"><span>June 2025 Q72</span> What can follow a right middle cerebral artery stroke?</a></p>
 
 **Left neglect** can leave food untouched on the left side of the plate or a sleeve unworn. It predicts poorer functional recovery.
+
+**Tactile extinction** appears when the patient feels touch on either side alone but misses the affected side when both are touched together.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76c3fe4d0034388d48825975"><span>June 2022 Q83</span> What can follow a dominant left middle cerebral artery stroke?</a></p>
 
@@ -528,6 +551,26 @@ After a left hemisphere stroke, a patient may understand how to dress or use a t
 - Fluent speech with good comprehension but poor repetition suggests conduction aphasia.
 
 </details>
+
+### Recovery after stroke
+
+- In the Copenhagen cohort, **95%** of survivors reached their best neurological recovery by 11 weeks and their best daily function by **12.5 weeks** after stroke. In the handbook’s Barthel groups, daily function took 16 weeks with severe disability and 17 with very severe disability.
+- In the EPOS study, some voluntary finger extension and shoulder abduction on day 2 predicted a **98%** chance of at least some dexterity at 6 months. Full recovery was less certain.
+- Patients entering rehabilitation after **hemorrhagic stroke** tend to start with lower functional scores but gain more than those with ischemic stroke.
+
+### From assessment to practice
+
+- The **Berg Balance Scale** has a maximum of 56. A score **below 45** suggests impaired balance or fall risk.
+- To improve walking endurance and balance, **train both legs against resistance**. Training only the less affected leg lacks this evidence.
+- If the patient leans forward to reach a cup, **trunk restraint during supervised reaching practice** can reduce compensation and focus the work on the affected arm.
+- When oral intake is safe, **encourage self-feeding** at the patient’s pace to reduce aspiration risk. Guide the hand if necessary.
+
+### Functional Independence Measure (FIM) · 2012 scoring manual
+
+- If performance varies across shifts or settings, **record the lowest, most dependent level** for that task.
+- **Eating** scores 1 if the patient relies even partly on gastrostomy feeds and someone else gives them.
+
+<p class="section-sources">Sources: Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, parts 1–4 and 6 · AHA/ASA 2026 p. e563 · Canadian Stroke Best Practices 2025, part 2, p. 14 · IRF-PAI Training Manual 2012, section III</p>
 
 <h2 data-article-card="cited-lancet-dementia-2024">Lancet Commission · Dementia risk</h2>
 
@@ -558,6 +601,14 @@ Treating hypertension across midlife is recommended to lower dementia risk. Two 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4bec111cf773419535c13cb7"><span>June 2025 Q61</span> Does genetic risk rule out prevention?</a></p>
 
 **No.** Overall dementia risk remains modifiable regardless of APOE status.
+
+### What changes care?
+
+- **Assess cognition** when longer sleep accompanies new trouble managing daily tasks. Emerging dementia can prolong sleep. Cutting sleep is not a prevention strategy.
+- **Hallucinations without distress or disruption** may need no drug. Check how well the patient hears conversation and optimize hearing and vision.
+- **Better conversation and social participation** can justify continuing cognitive stimulation even if a screening score stays the same.
+
+<p class="section-sources">Sources: Livingston et al., Lancet Commission 2024, Sleep and Management · Woods et al., Cochrane 2023, cognitive stimulation</p>
 
 <h2 data-article-card="cited-ada-older-adults-2026">Diabetes in older adults · ADA 2027</h2>
 
@@ -601,6 +652,14 @@ A dipeptidyl peptidase 4 inhibitor is one option. Match treatment to comorbiditi
 
 </details>
 
+### When illness changes the plan
+
+- Did acute illness require a more complex diabetes regimen? **At discharge after recovery**, resume the previous regimen if it controlled glucose and is still safe.
+- **Trimethoprim–sulfamethoxazole** can amplify a sulfonylurea’s effect and cause hypoglycemia. Reduce or temporarily hold the sulfonylurea during treatment.
+- In long-term care, **call promptly** for a significant clinical change with at least two glucose readings above **250 mg/dL within 24 hours**. The high readings need not be consecutive.
+
+<p class="section-sources">Sources: ADA 2027, Older Adults, Table 13.3, Insulin Secretagogues and Treatment in Post-Acute and Long-Term Care Settings</p>
+
 <p class="section-sources">Sources: ADA 2027 Table 13.2 p. S318 · ADA 2026 Table 13.2 and Figure 13.3 · ADA 2020 Table 12.1 p. S155</p>
 
 <h2 data-article-card="cited-mitchell-advanced-dementia-2015">Advanced dementia · Mitchell 2015</h2>
@@ -635,6 +694,13 @@ Being unable to sit, smile or hold up the head comes later. Check for at least o
 
 </details>
 
+### When should a resident go to hospital?
+
+- For **pneumonia with a goal of full life support** including ventilation, start antibiotics in the nursing home when safe. Transfer to hospital if the resident deteriorates.
+- **Comfort** can justify hospital transfer for a painful hip fracture when the home cannot control the pain.
+
+<p class="section-sources">Sources: Mitchell, Advanced Dementia, NEJM 2015, Hospitalization and Conclusions</p>
+
 <h2 data-article-card="cited-acute-hip-fracture-2017">Acute hip fracture · Bhandari and Swiontkowski 2017</h2>
 
 First locate the fracture and check displacement. For a femoral neck fracture, this helps decide between fixation and joint replacement.
@@ -655,6 +721,8 @@ First locate the fracture and check displacement. For a femoral neck fracture, t
 
 **Lower mortality** was associated with surgery within 24 hours of admission in observational studies. Sicker patients were also more likely to wait.
 
+**After home therapy**, continue rehabilitation in an outpatient clinic if the patient can travel and is still progressing toward a walking goal.
+
 <details class="reading-extra reading-guide"><summary>Total or partial replacement and care after surgery</summary>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b3939c33f45491551d8ea87"><span>December 2021 Q58</span> Which gives better hip function?</a></p>
@@ -668,6 +736,8 @@ Clinical update: in independently ambulatory adults with displaced femoral-neck 
 Osteoporosis therapy after fracture: prompt bisphosphonate treatment reduces subsequent fractures, and the mortality benefit applies specifically to intravenous zoledronic acid given 2–12 weeks after fracture versus placebo rather than to every bisphosphonate started in the first month.
 
 </details>
+
+<p class="section-sources">Sources: Bhandari and Swiontkowski, NEJM 2017, Perioperative Care · Hazzard 8e, pp. 800–802</p>
 
 <h2 data-article-card="cited-ags-choosing-wisely-2014">Choosing Wisely · Geriatrics recommendations</h2>
 

@@ -8,6 +8,8 @@
 
 Bacterial meningitis is an acute purulent infection of the subarachnoid space (SAS) that typically involves the meninges, SAS, and brain parenchyma (meningoencephalitis) (p. 1118). In community-acquired adult series, the leading pathogens are ***Streptococcus pneumoniae* (~50%; most common in adults >20 years)**, ***Neisseria meningitidis* (~25%; recurring epidemics every 8–12 years)**, **group B streptococci (*Streptococcus agalactiae*, ~15%; rising in adults >50 years with comorbidities)**, ***Listeria monocytogenes* (~10%)**, and ***Haemophilus influenzae* type b (<10%; non-b *H. influenzae* is emerging in older adults)** (pp. 1118–1119).
 
+**Meningitis: who gets which pathogen**
+
 | Pathogen (pp. 1118–1119) | Classic predisposing conditions and clinical clues |
 | :--- | :--- |
 | ***S. pneumoniae*** | **Pneumococcal pneumonia (most important)**, acute/chronic sinusitis or otitis media, **alcoholism, diabetes, splenectomy, hypogammaglobulinemia, complement deficiency, head trauma with basilar skull fracture and CSF rhinorrhea**; mortality remains **~20%** |
@@ -39,6 +41,8 @@ Much of the neurologic injury arises from the **host inflammatory response**—a
 1. **Draw blood cultures immediately** (very first step).
 2. **Assess whether LP is safe without prior neuroimaging:** Immediate LP without CT/MRI is considered safe **only** in an **immunocompetent** patient with **no recent head trauma**, **normal level of consciousness**, and **no papilledema or focal neurologic deficits** (p. 1120).
 3. **If neuroimaging is needed (e.g., altered mental status, focal signs, papilledema, immunosuppression):** Initiate **dexamethasone and empirical antimicrobials immediately after blood cultures and BEFORE head CT/MRI and LP**. A few hours of prior antibiotics do **not** significantly alter CSF WBC count, glucose, Gram stain visualization, or PCR detection (p. 1120). **MRI is preferred over CT** during the illness to detect edema and ischemia; gadolinium meningeal enhancement reflects BBB permeability and is not specific for meningitis (p. 1121).
+
+**Cerebrospinal fluid by type of meningitis**
 
 | CSF parameter | Acute bacterial meningitis (Table 143-2, pp. 1120–1121) | Acute viral meningitis (p. 1124) | Tuberculous meningitis (p. 1127) |
 | :--- | :--- | :--- | :--- |
@@ -73,6 +77,8 @@ Much of the neurologic injury arises from the **host inflammatory response**—a
 - **Adults >55 years** (or alcoholism, debilitating illness, pregnancy, malignancy, organ transplantation, impaired cell-mediated immunity, or infants <3 months): **Add ampicillin (12 g/d q4h)** to cover ***L. monocytogenes*** (pp. 1121–1122).
 - **Otitis, sinusitis, or mastoiditis:** Add **metronidazole (1500–2000 mg/d q6h)** for gram-negative anaerobes (pp. 1121–1122).
 - **Hospital-acquired, postneurosurgery, posttraumatic, neutropenic, or impaired cell-mediated immunity:** **Ampicillin + ceftazidime (6 g/d q8h) or meropenem (6 g/d q8h) + vancomycin**—ceftriaxone and cefotaxime lack adequate *P. aeruginosa* CNS activity; meropenem covers *Listeria*, *P. aeruginosa*, and resistant pneumococci but must **never be used as monotherapy** (pp. 1121–1122).
+
+**Meningitis treatment by pathogen**
 
 | Pathogen (Table 143-3, pp. 1122–1123) | Definitive IV therapy & duration | Key clinical rules & prophylaxis |
 | :--- | :--- | :--- |
@@ -114,6 +120,8 @@ Immunocompetent adults present with fever, frontal/retroorbital headache, photop
 ## Subacute meningitis: tuberculous, fungal, and syphilitic
 
 Subacute meningitis presents over days to weeks with unrelenting headache, stiff neck, low-grade fever, lethargy, cranial nerve palsies, and night sweats—though all of these pathogens can also present acutely (p. 1126).
+
+**Subacute meningitis**
 
 | Etiology (pp. 1126–1127) | Pathogenesis & key diagnostic tests | First-line therapy & monitoring |
 | :--- | :--- | :--- |

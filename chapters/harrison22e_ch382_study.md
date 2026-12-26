@@ -15,6 +15,8 @@ Narrow the differential by answering four clinical questions (Table 382-1; Fig. 
 3. **Acute (≤6 weeks) or chronic (>6 weeks)?** Acute arthropathies favor infectious, crystal-induced, or reactive disease; chronic patterns favor osteoarthritis (OA), rheumatoid arthritis (RA), spondyloarthritis, myositis, or fibromyalgia (p. 2940).
 4. **Distribution and chronology:** Monoarticular (1 joint), oligoarticular/pauciarticular (2–3 joints), or polyarticular (≥4 joints); focal vs widespread; chronic (OA), additive (RA, psoriatic arthritis), intermittent (crystal, Lyme), or migratory (rheumatic fever, gonococcal, viral) (p. 2940).
 
+**Joint or periarticular pain**
+
 | Feature | Articular disorder | Nonarticular (periarticular) disorder |
 | :--- | :--- | :--- |
 | Pain quality | Deep, diffuse pain | Point or focal tenderness adjacent to or remote from the joint capsule |
@@ -47,6 +49,8 @@ Musculoskeletal pain in older adults may stem from **sarcopenia, deconditioning,
 
 In **hospitalized patients**, admissions for rheumatic issues reflect acute inflammatory monoarthritis (gout, pseudogout, septic arthritis), febrile/systemic illness, trauma, disease flares, or—most commonly in established rheumatic disease—**comorbid medical problems (infection, cardiovascular events, pulmonary disease, neoplasia) or drug complications** rather than the autoimmune disease itself (p. 2941). Immobilization and hospitalization commonly precipitate acute gout, pseudogout, or infection; avoid admitting patients solely for widespread pain, serologic abnormalities, or starting new therapies (p. 2941).
 
+**Medicines behind joint and muscle symptoms**
+
 | Drug-induced syndrome | High-yield culprit medications (Table 382-2, p. 2940) |
 | :--- | :--- |
 | **Drug-induced lupus (systemic)** | Hydralazine, procainamide, quinidine, phenytoin, carbamazepine, methyldopa, isoniazid, chlorpromazine, lithium, penicillamine, tetracyclines, TNF inhibitors, **ACE inhibitors**, ticlopidine, terbinafine, aromatase inhibitors, ethosuximide, vedolizumab, immune checkpoint inhibitors, trastuzumab |
@@ -64,6 +68,8 @@ In **hospitalized patients**, admissions for rheumatic issues reflect acute infl
 ## Physical examination and regional musculoskeletal patterns
 
 Examine the **28 easily palpated joints** (PIPs, MCPs, wrists, elbows, shoulders, knees) with contralateral comparison (p. 2941). Palpation distinguishes **synovial effusion** (fluctuant), **synovial hypertrophy** (grape-like compressibility), and **bony hypertrophy** (firm as a nut) (p. 2941). Fine crepitus in large joints is often insignificant, whereas **coarse crepitus** indicates advanced cartilage degeneration such as OA (Table 382-3, p. 2942). Capsule distention is held in **partial flexion** (lowest intraarticular pressure), predisposing to flexion contractures if chronic (p. 2942).
+
+**Muscle strength grades**
 
 | Motor strength grade | Definition (p. 2942) |
 | :--- | :--- |
@@ -98,6 +104,8 @@ Order laboratory tests to **confirm a clinical suspicion—never to screen vague
 
 **Synovial fluid aspiration and analysis (Fig. 382-6, p. 2946)** is mandatory in acute monoarthritis and whenever infection, crystal arthropathy, or hemarthrosis is suspected. **Do not order synovial glucose, protein, LDH, lactate, or autoantibodies**—they have no diagnostic value (p. 2946).
 
+**Synovial fluid by class**
+
 | Synovial fluid class | Appearance & viscosity | WBC count & differential | Key diagnoses / notes (p. 2946) |
 | :--- | :--- | :--- | :--- |
 | **Noninflammatory** | Clear, amber; high viscosity ("string sign") | **<2000/μL**; mononuclear predominance | OA, trauma |
@@ -121,6 +129,8 @@ Order laboratory tests to **confirm a clinical suspicion—never to screen vague
 ## Targeted musculoskeletal imaging
 
 **Conventional radiography** is cost-effective for trauma, suspected chronic infection, monoarthritis, progressive disability, or baseline staging of chronic arthritis, but is **rarely helpful in acute or early arthritis** (often showing only soft tissue swelling or juxtaarticular demineralization) (p. 2946).
+
+**Choosing the joint imaging**
 
 | Modality | Key indications (Table 382-5, pp. 2947–2948) | Key caveats |
 | :--- | :--- | :--- |

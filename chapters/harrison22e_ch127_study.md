@@ -19,6 +19,8 @@ In an acutely ill infected patient, **early recognition of infectious disease em
 - **Overwhelming postsplenectomy infection (p. 990).** Risk persists for life. About half or more of infections occur in the first one to two years. The chapter reports a median interval of four to six years, with a range of one to nineteen. *Streptococcus pneumoniae* accounts for 40–70% of cases. *Haemophilus influenzae* and *Neisseria meningitidis* are also characteristic. June 2022 Q143 chose *Staphylococcus aureus* as the exception to this group. Severe infection with that organism has nevertheless been reported, as it has with *Escherichia coli*, *Bordetella holmesii*, *Capnocytophaga*, *Babesia* and *Plasmodium*.
 - **Babesiosis & zoonotic sepsis (pp. 990–991):** *Babesia* presents **1–4 weeks** after an *Ixodes* tick bite (co-infection with *Borrelia burgdorferi* and *Anaplasma* occurs). European ***B. divergens*** is more frequently fulminant (hemolysis, jaundice, hemoglobinemia, renal failure; mortality up to **40%**) than *B. microti*. Severe disease strikes **asplenic hosts, adults >60 years**, and immunocompromised patients (HIV, malignancy). <br><br>**Typhoidal tularemia** (*Francisella tularensis*: rabbits/ticks/flies) carries **>30% mortality**, especially with comorbid or immunosuppressive conditions, and the rare **septic plague** (*Yersinia pestis*, mostly in Africa, especially Madagascar) **30% mortality** with shock and multiorgan failure; both (with *Bacillus anthracis*) are bioterrorism agents [p. 990].
 
+**Sepsis syndromes and first treatment**
+
 | Clinical syndrome (Table 127-1, p. 991) | Key pathogens | First-line empirical adult regimen | Critical caveats & adjustments |
 | :--- | :--- | :--- | :--- |
 | **Septic shock (no clear focus)** | *Pseudomonas*, enteric GNB, *Staphylococcus*, *Streptococcus* | **Vancomycin** 15 mg/kg q12h **+** (**piperacillin-tazobactam** 4.5 g q8h EI **or cefepime** 2 g q8h EI) | Consider carbapenem or aminoglycoside if high MDR GNB risk; tailor to local resistance |
@@ -47,6 +49,8 @@ In an acutely ill infected patient, **early recognition of infectious disease em
 ## Sepsis with skin or soft tissue findings
 
 Secondary skin lesions (purpura, petechiae, ecchymoses) occur in **~18%** of severe sepsis cases (p. 990). Petechiae confined to the **superior vena cava (SVC) distribution** rarely indicate severe disease, whereas generalized petechiae, purpura, bullae, erythroderma, or disproportionate soft-tissue pain demand immediate action (pp. 992–993).
+
+**Sepsis with a skin lesion**
 
 | Syndrome / lesion | Classic host & bedside pattern (pp. 992–994) | Prognosis & decisive action |
 | :--- | :--- | :--- |

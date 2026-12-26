@@ -23,6 +23,8 @@ Hemostasis balances procoagulant forces (platelet plug formation and fibrin gene
 
 A detailed **personal and family bleeding history is the most important predictor of bleeding risk** (p. 472). The validated **ISTH Bleeding Assessment Tool (BAT)** (including a self-administered form) is most useful for **excluding** an inherited bleeding disorder—particularly type 1 VWD—and is recommended by 2021 guidelines for primary care VWD screening (p. 472).
 
+**Platelet or clotting factor bleeding**
+
 | Clinical domain | Primary hemostasis (platelet plug / VWD) | Secondary hemostasis (clotting factors) |
 | :--- | :--- | :--- |
 | **Hallmark sites** | **Mucocutaneous bleeding:** epistaxis (most common in HHT and boys with VWD; suspicious if nonseasonal or needing cautery/medical care), gum/dental cleaning bleeding, **heavy menstrual bleeding** (**>80 mL/cycle**, clots >1 inch, pad/tampon >hourly, often from menarche), **postpartum hemorrhage** (may be **delayed** in type 1 VWD or hemophilia A as VWF/FVIII normalize in pregnancy), large bruises with lumps (p. 472) | **Spontaneous hemarthroses** (severe pain, swelling, loss of function, rarely surrounding skin bruising) and **spontaneous muscle hematomas**—hallmarks of moderate/severe **factor VIII or IX** deficiency (also fibrinogen, II, V, VII, X; rare in VWD unless severe with very low FVIII). Muscle/soft-tissue bleeds are also common in **acquired factor VIII deficiency** (pp. 472–473) |
@@ -40,6 +42,8 @@ A detailed **personal and family bleeding history is the most important predicto
 ## Thrombosis risk and when (not) to test for thrombophilia
 
 The major risk factor for **arterial thrombosis is atherosclerosis**, whereas **venous thrombosis** reflects immobility, surgery, malignancy, hormonal therapy, obesity, age, and inherited risk (p. 473). **Age** is a major determinant: DVT incidence climbs per decade from **~1/100,000 per year** in early childhood to **~1/200 per year among octogenarians** (p. 473). Because thrombosis is usually multicausal (Fig. 69-5), a mild inherited defect such as heterozygous **factor V Leiden** or **prothrombin G20210A** is a **minor determinant** in an older adult undergoing major surgery (p. 473).
+
+**Venous and arterial thrombosis risks**
 
 | Thrombosis vascular bed (Table 69-2, p. 473) | Inherited risk factors | Acquired risk factors | Unknown (inherited or acquired) |
 | :--- | :--- | :--- | :--- |
@@ -62,6 +66,8 @@ No single test globally evaluates hemostasis, and laboratory assays complement�
 - **PT/INR vs. aPTT (Fig. 69-6, pp. 474–475):**
   - **PT** assesses **factors I (fibrinogen), II, V, VII, and X**. **INR = (PTpatient / PTnormal mean)<sup>ISI</sup>** standardizes **warfarin** monitoring across thromboplastin reagents, but its ISI calibration does **not** apply accurately to **liver disease** (thrombin generation is often preserved in mild-to-moderate liver dysfunction, so mildly elevated INR likely overestimates bleeding risk). PT sensitivity to direct Xa inhibitors varies and is **usually normal on apixaban** (p. 474).
   - **aPTT** assesses intrinsic and common factors (**HMWK, prekallikrein, XII, XI, IX, VIII, X, V, II, fibrinogen**) and usually prolongs when an individual factor drops to **≤30–50%** (pp. 474–475).
+
+**Prolonged PT or aPTT**
 
 | Coagulation abnormality (Table 69-3, p. 475) | Etiologies & clinical correlation | Confirmatory step / key note |
 | :--- | :--- | :--- |

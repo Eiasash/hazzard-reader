@@ -10,6 +10,8 @@ The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)
 
 Delirium is a bedside clinical diagnosis made before confirming a single cause—even with normal brain imaging, investigate and manage as delirium.
 
+**How common delirium is**
+
 | Metric or setting | Burden or outcome |
 |---|---|
 | Hospitalized adults ≥65 years | Up to **50%** affected; up to **50%** preventable |
@@ -166,6 +168,8 @@ Table 58-5 (p. 888): what to do for each of the seven delirium risk factors.
 Reserve drugs **strictly as last resort** when delirium symptoms would interrupt needed medical therapies or endanger the safety of the patient or others.
 
 Trials show no consistent benefit of antipsychotics (including ICU haloperidol/ziprasidone) on duration, length of stay, or mortality; all carry increased **mortality in dementia** and should be avoided in Parkinson disease and Lewy body dementia (where clozapine/quetiapine carry lowest motor risk; clozapine risks agranulocytosis).
+
+**Antipsychotic doses in delirium**
 
 | Antipsychotic | Starting dose and titration | Dose limits and cautions |
 |---|---|---|

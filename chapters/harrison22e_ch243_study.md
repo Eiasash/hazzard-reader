@@ -31,6 +31,8 @@ A complete cardiac diagnosis (NYHA framework) systematically defines **four elem
 3. **Physiologic disturbances** (arrhythmia, CHF, myocardial ischemia).
 4. **Functional disability** (NYHA Functional Classification, Table 243-1).
 
+**NYHA classes**
+
 | NYHA Class (Table 243-1, p. 1842) | Physical limitation | Symptom trigger |
 | :--- | :--- | :--- |
 | **Class I** | No limitation of physical activity | No symptoms with ordinary exertion |
@@ -46,6 +48,8 @@ A complete cardiac diagnosis (NYHA framework) systematically defines **four elem
 ## Heart murmur triage, pitfalls, and management principles
 
 Evaluate every murmur across its major attributes (**timing, duration, intensity, quality, frequency, configuration, location, and radiation**) alongside the history and general cardiac exam (p. 1842).
+
+**Which murmur needs echocardiography**
 
 | Murmur profile (Fig. 243-1, pp. 1842–1843) | Associated clinical / ECG / CXR findings | Recommended next step |
 | :--- | :--- | :--- |

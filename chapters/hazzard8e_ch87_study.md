@@ -424,6 +424,8 @@ In adult meta-analyses, **polyethylene glycol (PEG)** holds Level 1 (good) evide
 
 ### Traditional laxatives, enemas, and suppositories
 
+**Laxatives, enemas and suppositories**
+
 | Agent | Dosing and onset | Mechanism and key harms |
 | --- | --- | --- |
 | Polyethylene glycol | 0.5–2 sachets/d (disimpaction 1 L/d for 3 d) | Holds luminal water (89% disimpaction) |

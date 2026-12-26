@@ -11,6 +11,8 @@
   - **Solid tumors:** Predispose via **obstruction and mucosal invasion**—airway (postobstructive pneumonia), pancreatic/biliary (cholangitis), urinary tract (obstructive UTI), head and neck (local infection, aspiration pneumonia), and **colorectal carcinoma** (enteric abscesses and bacteremia with ***Streptococcus gallolyticus*** [formerly *S. bovis*] or ***Clostridium septicum***).
   - **Hematologic malignancies:** AML/MDS cause pancytopenia (*GATA2* deficiency causes marrow failure plus major viral/bacterial/fungal infections and malignancies); **multiple myeloma and CLL** impair immunoglobulin production (recurrent sinopulmonary infections, poor vaccine responses); **hairy cell leukemia** increases nontuberculous mycobacteria (NTM); **T-cell leukemias/lymphomas** (associated with HTLV-1) predispose to *Pneumocystis jirovecii*, *Cryptococcus neoformans*, TB, and disseminated strongyloidiasis.
 
+**Immune defect and likely pathogens**
+
 | Host-defense defect & key triggers | Predominant pathogens (Table 79-1, pp. 577–579) | Essential clinical actions & caveats |
 | :--- | :--- | :--- |
 | **Neutropenia** (risk rises once ANC <1000/µL; NF threshold <500/µL; **prolonged ≥10 days & profound <100/µL** highest risk) | Gram-negative and gram-positive bacteria; if prolonged/profound: **candidemia**, **invasive aspergillosis and other molds** (ANC <500/µL ≥2 wk), HSV reactivation, respiratory viruses | AML induction (anthracycline + cytarabine) combines prolonged neutropenia and mucositis (viridans streptococci, enterococci, Enterobacterales, *Candida*, typhlitis, perirectal infection) |
@@ -33,6 +35,8 @@
   - **Five best-studied monotherapy agents:** **ceftazidime, cefepime, imipenem, meropenem, or piperacillin-tazobactam** (guided by local resistance patterns) (p. 580).
   - **Clinically unstable / septic shock** (hypotension, altered mental status, pulmonary edema, acute kidney injury): Broader combination, e.g., **vancomycin + meropenem ± aminoglycoside**, plus an **echinocandin** if candidiasis risk (p. 580).
   - **Indications to add a glycopeptide (e.g., vancomycin) empirically:** **NOT routine** (meta-analysis shows no outcome benefit and **more nephrotoxicity**). Reserve for **sepsis**, **clinically evident soft-tissue infection**, **suspected catheter exit-site infection**, **pneumonia**, **severe mucositis (only if ceftazidime is the empirical backbone**, due to viridans streptococci), or **known carrier of MRSA or penicillin-resistant pneumococcus** (p. 580).
+
+**Course of neutropenic fever**
 
 | Fever trajectory | Clinical behavior & diagnostic yield | Recommended action (pp. 580–581) |
 | :--- | :--- | :--- |
@@ -62,6 +66,8 @@
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-25fade3bda9f47fba53505e6">Asked 1x · 2023</a></p>
 
 ## Site-specific infections and noninfectious mimics
+
+**Neutropenic infection by site**
 
 | Organ system | Key pathogens, imaging & diagnostic pearls | Targeted management (pp. 581–584) |
 | :--- | :--- | :--- |
