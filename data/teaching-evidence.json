@@ -117035,72 +117035,6 @@
       "firstSix": "Furthermore such modeling also predicted increased",
       "sha256": "cc2d3e3c0b829b35ff8025221268c90f5cee898c05df0af87dea9c50b37088a1"
     },
-    "study/95s/diagram/3f8a6d7c6b00dc6c077c@3f8a6d7c6b00dc6c077ca3c889c3661541b64d2692ab060dc2bd264471458e5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1484",
-      "firstSix": "Prevention of complications in those with",
-      "sha256": "e58cd9c2c5ac2fe2040a4aad9869db21a81915ff1f563c8df25c4f0a85503103"
-    },
-    "study/95s/diagram/e20dddc8c2f23931eb78@e20dddc8c2f23931eb78c105d46bcd7a530ff22fe767ee6740ea1da196ed444d": {
-      "source": "guidelines/PMC5505575-IMWG-2014-criteria-imaging-MM-fulltext.html",
-      "locator": "section: Table 1.",
-      "firstSix": "Definition of multiple myeloma Clonal bone",
-      "sha256": "cfc7f3326f4d6f1c2b31aa349b661624b76a23061e9e2d184ebc49efbe0295c5"
-    },
-    "study/95s/row/48b2382e3585a108d078@48b2382e3585a108d07878662f1d543ffecc1ac66474494fb4c0595b8bf29521": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1504",
-      "firstSix": "In a randomized trial of lenalidomide",
-      "sha256": "79865a5e7015cba9a74873bec41c8799f78444e8a179a04d80a4afe2b05666a5"
-    },
-    "study/95s/row/5b5fc06b97e58137ef02@1b2a6041446b952a57f0536890d916b8bff128b8b70d2d697b9ad3aedf78b0e7": {
-      "firstSix": "We randomly assigned previously untreated patients",
-      "locator": "section: METHODS",
-      "sha256": "9406e8325027f58e6a6c8268f239dcbeb778f3602e069510707597a33eb9e67c",
-      "source": "guidelines/PubMed-32786187-DiNardo-2020-VIALE-A-venetoclax-azacitidine-AML-abstract.txt"
-    },
-    "study/95s/row/5b5fc06b97e58137ef02@a89fa70b1934a8ee60982b8201a34365ca4bb734427508a1c5c77c0ceecd0159": {
-      "firstSix": "At a median follow-up of 20.5",
-      "locator": "section: RESULTS",
-      "sha256": "eb694deacad0fd03f576ff3228a91bc96e0c1ff65a3fa1fe981634af380d9475",
-      "source": "guidelines/PubMed-32786187-DiNardo-2020-VIALE-A-venetoclax-azacitidine-AML-abstract.txt"
-    },
-    "study/95s/row/a24bc91540a1f3d60c7f@87a8728386a6a867048211e8f6ac69e818656d6e053ea6ff9ac056b35652c458": {
-      "firstSix": "A distinct MYD88 L265P somatic mutation",
-      "locator": "p. 893",
-      "sha256": "069f1bbd3ea39c46442204579828ba0450dceea9d9ea4d7b35b860ce8425b585",
-      "source": "Harrison 22e"
-    },
-    "study/95s/row/a24bc91540a1f3d60c7f@d81e1d6667cead1bcbc3897d0e734e02001bee93c680549f39a93c35b9f590ea": {
-      "firstSix": "TABLE 95-9 LYMPHOMAS WITH KNOWN TRANSLOCATIONS",
-      "locator": "p. 1494",
-      "sha256": "06d01b6638e052187e38dc7eeb0274404d5b1548dad77560719523d1b1ca9836",
-      "source": "Hazzard 8e"
-    },
-    "study/95s/row/aee103edb15f9f7a71ba@aee103edb15f9f7a71ba6dd4ef8a81e3b80ab972f6218bf4c3f6f8833389bc64": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1486",
-      "firstSix": "Lenalidomide an oral immunomodulatory drug significantly",
-      "sha256": "9f7f51e9fbe3e0f6a1e1a2daf1132b6f275344469ed0d554872995a02f100cb5"
-    },
-    "study/95s/row/f6ded937b4ee87fe7521@17cc093146e02494613ef8924ce5e024e41fca12f8b35e03251fd687c962ef8b": {
-      "firstSix": "Oral azacitidine maintenance provides a survival",
-      "locator": "p. 1489",
-      "sha256": "9e6f31aeb616a4a3e6682816ba8e7d6ba5d2180ea8a06f761b70b2ac47aceba2",
-      "source": "Hazzard 8e"
-    },
-    "study/95s/row/f6ded937b4ee87fe7521@184861c43d4278fd8740432451578e856d4cbe2969e5fde6fe7562e1c6e5b50c": {
-      "firstSix": "For those patients with FLT3 mutated",
-      "locator": "p. 1488",
-      "sha256": "1f6d11c9b1de39709426adaa604a89b6e3e2b67c8475059e790f9966054f9702",
-      "source": "Hazzard 8e"
-    },
-    "study/95s/row/f6ded937b4ee87fe7521@2a576404f89aa212a60b3fed687a87bf72d532ab9de9a805c6982eb8bac3bb3f": {
-      "firstSix": "In general intensive induction chemotherapy inclusive",
-      "locator": "p. 1488",
-      "sha256": "ccdbba78b4bc95f611e0cdd134a9c446e9c520a4c0d881a7e2428b1362fe2105",
-      "source": "Hazzard 8e"
-    },
     "study/95s/sentence/061ddbf18c7dd2ff496d@061ddbf18c7dd2ff496ddf0da7a96bf7b0b01133d10cb1d99a8f61dee103aa1a": {
       "source": "Harrison 22e",
       "locator": "p. 888",
@@ -117125,59 +117059,11 @@
       "firstSix": "Two trials performed in relapsed/refractory CLL",
       "sha256": "9daadebe929993ffe4d82f12d5f0511f738c3ab8bc94a186807a85725842ec66"
     },
-    "study/95s/sentence/56f80c21d53cd8c554fd@56f80c21d53cd8c554fd7d5dd2acc070b377c61779d5e0cd194b5ffcc5fc67ed": {
-      "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Monitoring of calcium levels should be",
-      "sha256": "b7498ce3662e98812670c7f7871eb34dcf2760de5b14dc9543863be5b4ecfb1f"
-    },
     "study/95s/sentence/58da5307f8be24248ef3@58da5307f8be24248ef3d6e947a993cee5c50708bb3938ea8a6a8fc1d598b40d": {
       "source": "guidelines/EMA-Xospata-gilteritinib-EPAR-product-information.pdf",
       "locator": "PDF p. 2",
       "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Xospata",
       "sha256": "ade62ca372c453baac021412bbe1ff54b107a75ad12c3d3065f2f89b71e7efe2"
-    },
-    "study/95s/sentence/671159cf75ab15ac4073@671159cf75ab15ac4073d69bb1d857a68369eee807891b829665ee2ca8901be1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1497",
-      "firstSix": "Based on randomized controlled trials RCTs",
-      "sha256": "77f63f83484773d09904924f8098706857acc56336e2aee557df8bb039f565de"
-    },
-    "study/95s/sentence/68853f5b7688f8f8edc4@68853f5b7688f8f8edc4afefc5b4a1ddec5701c744583fb550c414944711e73c": {
-      "source": "guidelines/PubMed-39413375-Herrera-2024-SWOG-S1826-nivolumab-AVD-HL-abstract.xml",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "N AVD resulted in longer progression-free",
-      "sha256": "52d232b0ed04bdb6ef0cce01b8c14942f713452f21fb26138e8f2f1508e000ce"
-    },
-    "study/95s/sentence/70d39a7287cc0e42c281@70d39a7287cc0e42c2810005091343de93e39b3760275d96b869d2bcc604df15": {
-      "source": "guidelines/EMA-Darzalex-daratumumab-EPAR-product-information.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "34 Smouldering multiple myeloma DARZALEX as",
-      "sha256": "4caffbdb12f4e4d42d84b50ceb98c9f54c4a2d882316edc4b72573f43a4eaf19"
-    },
-    "study/95s/sentence/71129fedc47ebaa8b386@71129fedc47ebaa8b386cd93a1d81994e92ee88b58d75b3aece32ee4eca4baf9": {
-      "firstSix": "Serum-free light chain assay The serum-free",
-      "locator": "p. 1501",
-      "sha256": "af6eebebed13db24d299b471f9b97fa9932cdb6ec09a4337d4281386bf459065",
-      "source": "Hazzard 8e"
-    },
-    "study/95s/sentence/75a133901390e2afa721@75a133901390e2afa7210267091c6e763ff09e60b94619b1e5d947d7e56fbaa3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1505",
-      "firstSix": "Select fit older adults generally under",
-      "sha256": "b48ce085e4ee779d9f39f7268a60ea1e2dddb5ce1e72fc0efe64e0baf5605302"
-    },
-    "study/95s/sentence/774aa4c32cec816604ee@774aa4c32cec816604eeac13d41dc39d2f5df6584e9e3f43082a05d9dab9daff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1489",
-      "firstSix": "Induction therapy is followed by consolidation",
-      "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
-    },
-    "study/95s/sentence/7aaf0eb94fc52ce7ad5d@7aaf0eb94fc52ce7ad5df00f25f7b06b0f733602f9a7102d8b2f16ec697a9d25": {
-      "source": "Harrison 22e",
-      "locator": "p. 863",
-      "firstSix": "The randomized ZUMA-7 and TRANSFORM studies",
-      "sha256": "22e8400ccb737aa04173a3d8886fa485d3e88fbca10279dda9dcec71705a4da4"
     },
     "study/95s/sentence/8f670a91537f4fd6f19f@8f670a91537f4fd6f19f833dd8e33b1572f91cc425ff4d5a8c5815b18bc6a35f": {
       "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
@@ -117185,41 +117071,11 @@
       "firstSix": "Renal impairment Patients with severe renal",
       "sha256": "70c2be5a15a906148c409f6ad54533f5452b359f990967eb1a5d646b5b4f83f6"
     },
-    "study/95s/sentence/8fa817cde00949134066@8fa817cde009491340660760866002b06624d4e211d39b6f407dd3a9405629e3": {
-      "source": "Harrison 22e",
-      "locator": "p. 841",
-      "firstSix": "Discontinuation of TKIs and TFR Several",
-      "sha256": "cc26ae5a25341002cde2da35653cc294098630654d7d9675e5e054c98cd07de9"
-    },
-    "study/95s/sentence/a244f2de2726d7b8e782@a244f2de2726d7b8e7827088c69b51878057e929f7058ab6125382646e283ca6": {
-      "source": "guidelines/PMC12310532-Apperley-2025-ELN-CML-recommendations-Leukemia-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Because ABL1 exon 2 a2 encodes",
-      "sha256": "a5ed90206441877b8cd40dd4653515cc0651fd99321802423f5a4e8b142c647b"
-    },
-    "study/95s/sentence/adbcde1af95f773d098f@adbcde1af95f773d098f791cdfc49580af3c88010bda24021892c17d81a5746c": {
-      "source": "guidelines/EMA-Tibsovo-ivosidenib-EPAR-product-information.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Tibsovo",
-      "sha256": "05d0301d2c2e8263a3d068600fd24b01771cb1593962bc806a98e8946799f2bf"
-    },
     "study/95s/sentence/b0097211415ce40d5757@b0097211415ce40d57577d19e3d1c833e5b007f5c47f31df026fdfc16ca29054": {
       "source": "Hazzard 8e",
       "locator": "p. 1500",
       "firstSix": "Advanced-stage disease stage III/IV For patients",
       "sha256": "d1d8cd5af0f45cbb0bf9af117cd519074d8fd7622d2427df94efcea8dfdc2012"
-    },
-    "study/95s/sentence/bd39de814c0c7dac0994@bd39de814c0c7dac0994b3a6d3d016f16bf4151886d1bbaf4b204a7f80cec10a": {
-      "source": "guidelines/PubMed-39038479-DellaPorta-2024-COMMANDS-luspatercept-MDS-abstract.xml",
-      "locator": "section: BACKGROUND",
-      "firstSix": "The preplanned interim analysis of the",
-      "sha256": "372ec7f85e9d10d894fbc3c5ecdba3917001f32a3f536c9e750f1fd41773c0a8"
-    },
-    "study/95s/sentence/c046471b113e541457b6@c046471b113e541457b6341eaecd17386ae3f5ddb60926b69aa682d7fa2399e4": {
-      "source": "Harrison 22e",
-      "locator": "p. 898",
-      "firstSix": "Immunoelectron microscopy is more reliable laser",
-      "sha256": "14ad7d7b79946af2ec047cbe0c2b987559cdb75880baeb5a2f6476abc1182c39"
     },
     "study/95s/sentence/cbf82038573437a8dadb@cbf82038573437a8dadb912e41b08171440f47011884ad84c699f4c2e481c40a": {
       "source": "Hazzard 8e",
@@ -117232,18 +117088,6 @@
       "locator": "p. 1491",
       "firstSix": "Standard first-line regimens for older adults",
       "sha256": "9f64ce8b2b7f83fa44a78d6bbe7a14a52dd3930d9398e0c2e1441be4cde419a9"
-    },
-    "study/95s/sentence/ee9bed9e2ecabd284b53@ee9bed9e2ecabd284b5371420a42a61f27a706acb6dcc428712a6b1095535484": {
-      "source": "Harrison 22e",
-      "locator": "p. 826",
-      "firstSix": "It is increasingly understood that genetic",
-      "sha256": "4c56faee36558aa04b6ef0ef55a766474c8a355ca8f1d0843cc61e9aee8b5af8"
-    },
-    "study/95s/sentence/f5bfc0d57242116d9893@f5bfc0d57242116d98934ed692602fdddbca5357ffcda7cb3f059ed8ea74044d": {
-      "source": "Harrison 22e",
-      "locator": "p. 898",
-      "firstSix": "The best therapy for those who",
-      "sha256": "5f67cf1c8e20f4f0838a598e20feb86f2765d069f46ff9a79572633d91113ab1"
     },
     "study/96s/row/2bda2a306773829a9918@2bda2a306773829a9918180aa9db1756f7f47fbd0859fd8ce49801c1b6e6a7f9": {
       "source": "Hazzard 8e",
@@ -150068,114 +149912,6 @@
       "firstSix": "Dose must be adjusted for renal",
       "sha256": "ab022f7d47ed04f3baf12fe77014b5b0bdb9b7cbe3170be10d590a575e15383f"
     },
-    "study/95s/row/f11a1896b1bd8c927762@beca1c48698654cb741ab5455449e4ab19b39cef91871c631c2a79863de3aa5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1485",
-      "firstSix": "A survival advantage exists even for",
-      "sha256": "c098c96d9243c3209048fe41413229cd3fe69f80c0132b00219a89abc4a7f944"
-    },
-    "study/95s/row/f11a1896b1bd8c927762@4806c59d27b269b2c87fe7ede06b26d65a8d51e158c0f9e0093212aefd4b9e5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1485",
-      "firstSix": "A challenge for older adults using",
-      "sha256": "4d02971e89f52ce257cd0f75153623e5a721417f0342477f75be18113ac0918d"
-    },
-    "study/95s/row/f11a1896b1bd8c927762@1c21f7b1d744424d0515f04ab75aef0102eeb79b34c772de0ae89525cb010122": {
-      "source": "Harrison 22e",
-      "locator": "p. 817",
-      "firstSix": "Azacitidine is usually administered subcutaneously daily",
-      "sha256": "334a8901d6dddbac71a4dfdaeff36a56d7c3ed37fed12df714bc4d72ce3d6fc1"
-    },
-    "study/95s/row/f11a1896b1bd8c927762@3872efb114021db90ba86938cd9c7bb3cb1969aa801d8d20947ccbd9afc629fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1485",
-      "firstSix": "The duration of treatment can be",
-      "sha256": "2ac3254e17bd831d9fdf1236faa356296e31b6050c760a6a151cc0285ae09f02"
-    },
-    "study/95s/row/6ea01527ce7a67c76a05@51b2a264b5391ce4c53a7411c08c65ebbc25ae67f18a4e22f576b873f67f2869": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1489",
-      "firstSix": "TABLE 95-5 CHRONIC MYELOGENOUS LEUKEMIA CLASSIFICATION",
-      "sha256": "119ceea7a1ab0580d5f255f8c708196c8559d327e1e43b62b24a92265c38d204"
-    },
-    "study/95s/row/6ea01527ce7a67c76a05@2653d4b1a72ba89c0bd7059952fa3b8aef4268dcb35e4c5121bcc88cdaa9a00e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1489",
-      "firstSix": "The disease characteristically proceeds through three",
-      "sha256": "98d0c57e8510715a9ec291ccdba2a328473490bac11e5d333b62bae72213f96b"
-    },
-    "study/95s/row/6ea01527ce7a67c76a05@4fbff7f03494b31d9449d091aeb29dd842eebdab7f83e90b5f3cc64606f84164": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1490",
-      "firstSix": "Many patients are asymptomatic diagnosis prompted",
-      "sha256": "746e332cbfe41a55a8d82e889ba8d9731506c74bc0f27ce85a199fe246c77078"
-    },
-    "study/95s/row/a200c81cf253b776f7f6@30022db616c56ad30c27db1fc2fc826655323b3b440e2ff87aed9d25e028877f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1495",
-      "firstSix": "The concurrent presence of the antiapoptotic",
-      "sha256": "10d7059d911e529406d92b6f8eb2f10e7d776ebd8b1fbe9d5ecf8bd30eb14e85"
-    },
-    "study/95s/row/a200c81cf253b776f7f6@192c3a5bbe2a650b9549e4d2fb4521c3b5807bdd75ba24fcf6a12baf823a235b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1495",
-      "firstSix": "Roughly 10 of patients with DLBCL",
-      "sha256": "eb179e9f92b049bb5bbea6e0f527bc5ea9208da1914d219e2c830d8489a43062"
-    },
-    "study/95s/row/a200c81cf253b776f7f6@22a07d5a966f4f657c6234d18ae44b1dc0247c83473dee11eeb5440d8e8cb1b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1495",
-      "firstSix": "A larger population 1/3 of DLBCL",
-      "sha256": "4e77978ada0b2bfdbbf9b1a89c284f4ecaee52682051585bff336553ecd8d9ff"
-    },
-    "study/95s/row/94216795110824f6c074@d5e45a62d7f978b1b41c9c19fdec189aca9cdad0fcbe623c829c948c79321c82": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "30 g/L with bone marrow plasma",
-      "sha256": "a91d3c5fd0ba8c865c31d2e5e56037fc41b034f15de94f649853a5c20f261a53"
-    },
-    "study/95s/row/94216795110824f6c074@9a357188fae21b3749ad37609df65835b60c6263776df19ef14b4c4c4afe7dee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "30 g/L with bone marrow plasma",
-      "sha256": "a91d3c5fd0ba8c865c31d2e5e56037fc41b034f15de94f649853a5c20f261a53"
-    },
-    "study/95s/row/94216795110824f6c074@3732ca443cfcf0c166f0af81ed6fb3402fe558ecd15d7be1ec3ebe06b539dd9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "The rate of progression to symptomatic",
-      "sha256": "b7be7515301d516c85d2e29a40709100c6c57d5f6349c990c69cde455c3467ca"
-    },
-    "study/95s/row/94216795110824f6c074@7c76b17369b1848d5cb5961a579fe07ea13c101b0bbdaa71f637fdccca9c5b91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "Patients identified as having MGUS are",
-      "sha256": "d5bb159e9304c53585e808d418d84e05d24a3b41ddc4465ccf2e0567e8e9ffd0"
-    },
-    "study/95s/row/a423101ddeef5341cd9c@09386a0fce27d5f96ff32419458a0da00cb04020a4ae2e87de8d48f909694bac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
-      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472"
-    },
-    "study/95s/row/a423101ddeef5341cd9c@ae3747a9bdcd04e7bcec85513d5da84eb0c27fe8bd4c9fb0ff50bbdd14b2db0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
-      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472"
-    },
-    "study/95s/row/a423101ddeef5341cd9c@dc52e1c18aea494e8680dae90a116e3940278acf1f379da799a96093df2cbaf6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "Pathophysiology classification Only 50 of patients",
-      "sha256": "1e36512d000fefd33ccb32fe9b6979393d5e3f1199f2e6480497a74bd16cc68b"
-    },
-    "study/95s/row/a423101ddeef5341cd9c@8364bc2790264650141275c9d8071b372ff5a91492af8e24af1acc86849f07a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "As with MGUS bone imaging such",
-      "sha256": "8d9739af5d3c40a1dbb70d1fcd94e95b7751a207a4bf606aa191beedbc38ba83"
-    },
     "study/56s/sentence/803e5257390cab0336c1@803e5257390cab0336c132db60bcfd65b27b3f67dbacc8697a1aa2c97576e957": {
       "source": "Hazzard 8e",
       "locator": "p. 836",
@@ -158470,23 +158206,11 @@
       "firstSix": "The rate of progression to symptomatic",
       "sha256": "b7be7515301d516c85d2e29a40709100c6c57d5f6349c990c69cde455c3467ca"
     },
-    "study/95s/row/d83c29a162e07c473751@dc52e1c18aea494e8680dae90a116e3940278acf1f379da799a96093df2cbaf6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "Pathophysiology classification Only 50 of patients",
-      "sha256": "1e36512d000fefd33ccb32fe9b6979393d5e3f1199f2e6480497a74bd16cc68b"
-    },
     "study/95s/row/ffd23810a86e88034369@823c5829963c2018b990563fc2197345cd900052881b2e79ba134e5eca318bed": {
       "source": "Harrison 22e",
       "locator": "p. 863",
       "firstSix": "Several studies other than the above",
       "sha256": "daad47ac25d8eb741a88b612d9f6eaf47653840138f8b7e020ba544e1dd26fcc"
-    },
-    "study/95s/row/ded4bbb674e7eac45cd7@3fdee86126a65c181eca1ffdc8938ce3057b706055d7cfb68c7313f8e1ad8f41": {
-      "source": "guidelines/PMC5505575-IMWG-2014-criteria-imaging-MM-fulltext.html",
-      "locator": "section: Table 1.",
-      "firstSix": "Definition of multiple myeloma Clonal bone",
-      "sha256": "cfc7f3326f4d6f1c2b31aa349b661624b76a23061e9e2d184ebc49efbe0295c5"
     },
     "study/95s/row/ea8f3a96a67be0c6243e@b5357252025df2f649097108bc1fcea8e8205d46279ca94fee80d413acf762e2": {
       "source": "Hazzard 8e",
@@ -158584,12 +158308,6 @@
       "firstSix": "Clinical characteristics of lymphomas include B",
       "sha256": "cee8abe0004dc35b19d6abce4c805a753a12848493e71031540259c13c57febc"
     },
-    "study/95s/row/ded4bbb674e7eac45cd7@e47062763728c67fe01c3133b58b47c612724771102550a2ede6d0aedb073b58": {
-      "source": "guidelines/PMC5505575-IMWG-2014-criteria-imaging-MM-fulltext.html",
-      "locator": "section: Table 1.",
-      "firstSix": "Definition of multiple myeloma Clonal bone",
-      "sha256": "cfc7f3326f4d6f1c2b31aa349b661624b76a23061e9e2d184ebc49efbe0295c5"
-    },
     "study/95s/sentence/295f1b088b81fc9d5422@295f1b088b81fc9d54222193f74a02a03f801af2153b22720bd92acf432a4e53": {
       "source": "Hazzard 8e",
       "locator": "p. 1489",
@@ -158603,18 +158321,6 @@
       "firstSix": "Any of the following 10 19",
       "sha256": "ec8694e296316cae38b1c0285806cda10016d800896a9fece8e12aca3a593b84",
       "continues": true
-    },
-    "study/95s/row/47b5c46587f401c2482e@a70f98fd0efa9524dd55e4de884c533c347dbce2e50ca8c3351d74af98c7c4d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1500",
-      "firstSix": "Thus it is now recommended that",
-      "sha256": "de5b19b76a28464078f3dbd95d62cdb9cb57f977c396e40d001c009a356eded9"
-    },
-    "study/95s/row/29d93631578bb5bb742e@147733b91f9113a5a1178ad48334089992516bd93e1e7e3777a370f0df550e07": {
-      "source": "Harrison 22e",
-      "locator": "p. 892",
-      "firstSix": "Bisphosphonates e.g pamidronate 90 mg or",
-      "sha256": "a77135fc3c0217d69a63daef372ddd5f6db316660adcefc4524d8437005e186b"
     },
     "study/95s/sentence/f4e932e95fb09f27bc5c@f4e932e95fb09f27bc5cddc900a652868c00aae448204aac2cd76e91e498901d": {
       "source": "Hazzard 8e",
@@ -158645,12 +158351,6 @@
       "locator": "p. 1489",
       "firstSix": "TABLE 95-5 CHRONIC MYELOGENOUS LEUKEMIA CLASSIFICATION",
       "sha256": "119ceea7a1ab0580d5f255f8c708196c8559d327e1e43b62b24a92265c38d204"
-    },
-    "study/95s/row/29d93631578bb5bb742e@9baffdc956e67782856480954ac99f23d327c92133474889ebda7968c657301b": {
-      "source": "Harrison 22e",
-      "locator": "p. 892",
-      "firstSix": "Denosumab is an alternative agent administered",
-      "sha256": "eeeb4fc5f8edc072bc92a208d1d79c6bab17a917e8520eacbf80a6194efc4d4a"
     },
     "study/95s/row/4a50b554968ccdb182b4@eb3c50d7518f492c3ab984d4dc3299b5279b9a9589e344f98d9c0736cd364671": {
       "source": "Hazzard 8e",
@@ -158730,12 +158430,6 @@
       "firstSix": "Inclusion of flow cytometric evaluation for",
       "sha256": "cf56ddb5e8a34689f1ed76573f47bd2f70f356d781e1fc3234901effdbcd2e6f"
     },
-    "study/95s/row/d83c29a162e07c473751@8364bc2790264650141275c9d8071b372ff5a91492af8e24af1acc86849f07a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "As with MGUS bone imaging such",
-      "sha256": "8d9739af5d3c40a1dbb70d1fcd94e95b7751a207a4bf606aa191beedbc38ba83"
-    },
     "study/95s/row/ea8f3a96a67be0c6243e@b85424742fe535fbfd5f4b91cd6e4f9124675bdc255ecf0fa5058d3ac3af995b": {
       "source": "Harrison 22e",
       "locator": "p. 826",
@@ -158760,23 +158454,11 @@
       "firstSix": "Finally pathologic confirmation of the diagnosis",
       "sha256": "8581bd79c2a04829f9d17951a4e618c763690a2fbff9f45f38184f72334bb1c0"
     },
-    "study/95s/row/ded4bbb674e7eac45cd7@48f63bce2dfa707c3b854873221325dd91ab1128fb3fb62ec98eb20b5f223f9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1502",
-      "firstSix": "END-ORGAN DAMAGE Non-lgM MGUS 30 g/1",
-      "sha256": "d96fcd759dd45f9d4406143e69024c775ae95eea6204e8e2a42df447b3306f06"
-    },
     "study/95s/row/8947b53da43ba286cd53@e1e1ee6e66a9d6f80344ac7bf338d30e3f87c0c6fe68eec6269f00ec74b6fee5": {
       "source": "Hazzard 8e",
       "locator": "p. 1488",
       "firstSix": "Older patients are more likely to",
       "sha256": "7da937555b8ca3222ff371b0b094c70704d2a2212104ea4231e0255d98003426"
-    },
-    "study/95s/row/e2cefed87a4faf50e6a9@425fed2ac1a6db9421e6aeeea8b87b83846eaf17b06362835b8adaeb5d3243b4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1485",
-      "firstSix": "Those most likely to benefit have",
-      "sha256": "61197611119da4081ceb1d6707b6d68a6e0a529b04fa9709a8086bb4250efe21"
     },
     "study/95s/sentence/5f3f4396b33a8d2de329@5f3f4396b33a8d2de329244b6b6d98449636b8ca798757873c0b9d1f78dc7bda": {
       "source": "Hazzard 8e",
@@ -158790,23 +158472,11 @@
       "firstSix": "A randomized multicenter trial electrophoresis reveals",
       "sha256": "ed77c6d3191253f220583f9d97823a921e52c432ee50502632246973de86a557"
     },
-    "study/95s/row/d83c29a162e07c473751@cb3b1e69915be4435c229eae8a7194970507a1a3b9118f25256b1d9c61ecf670": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
-      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472"
-    },
     "study/95s/row/ea1df915f12ca986a7ed@bcf2b74d6c246b1a89a6fa0158e9230821f4ebed6ec26dff41538d2acc944b50": {
       "source": "Harrison 22e",
       "locator": "p. 854",
       "firstSix": "TABLE 112-3 Staging of CLL Low",
       "sha256": "f56e243e79fcd6161ba20a6b06273fe3474125056b3da49bb40e8b9c1e75cdc7"
-    },
-    "study/95s/row/e2cefed87a4faf50e6a9@b9e10903c7de37074a5c99f5be643470883a9265ca32c9bd348353d15b858af3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1485",
-      "firstSix": "Iron chelation therapy should be initiated",
-      "sha256": "2a047992d3a72e1c242f2bb60e141da7a2bc80479ea5a8a9ba373e0119e02d77"
     },
     "study/95s/sentence/55b913729ea8b08d3dcd@55b913729ea8b08d3dcdc8ed9b725d3205ef3d79abdc7374dc1b79a4b6df4b19": {
       "source": "Hazzard 8e",
@@ -376384,12 +376054,6 @@
       "firstSix": "iid TABLE 78-3 Clinical Impact on",
       "sha256": "709d604cb0bbcf30ae4c2feaf28cc61719a53219efbf46dd59d5c3e7831a88ac"
     },
-    "study/95s/sentence/0b18a827c545a77e4555@0b18a827c545a77e455531992307508649cf2d77b4e4a8f858a1dfdcdd52582a": {
-      "source": "Harrison 22e",
-      "locator": "p. 567",
-      "firstSix": "In hematologic tumors the prototypic agent",
-      "sha256": "fb7358de57da65bfa38b5394267811bee3019ebde59b659a3fa84567c10e18d5"
-    },
     "study/51s/sentence/eecc0f4a4d547727b64e@eecc0f4a4d547727b64e0b2ff80e7262742e1726774b32d0a8a8cceccdf61787": {
       "source": "Harrison 22e",
       "locator": "p. 3292",
@@ -376521,24 +376185,6 @@
       "locator": "p. 3219",
       "firstSix": "Fluid replacement should initially stabilize the",
       "sha256": "5edb25b49c5449d65ea0526acc0ff7b22050ceec3a7b3f817079dfe3beb823b8"
-    },
-    "study/95s/sentence/37afcc9ef09aff80562b@37afcc9ef09aff80562b47d32f0c0609f2b592469258282aea130ebd053e98b5": {
-      "source": "Harrison 22e",
-      "locator": "p. 754",
-      "firstSix": "A nonproductive cough may be an",
-      "sha256": "73c203eca8596b7c3af2ea0ee4d07c977578467bbab5e297924906f832381cbb"
-    },
-    "study/95s/sentence/e3c4f474e8c53f48800d@e3c4f474e8c53f48800d84e90d9b17b9f97136ab13ee39dd98b260078754332c": {
-      "source": "Harrison 22e",
-      "locator": "p. 823",
-      "firstSix": "Approximately 50 of ET patients express",
-      "sha256": "0e12f47f167572154174ec49c81219b8bb60f9705dba7e68086b40e72288eba6"
-    },
-    "study/95s/sentence/84cdfb6df0d56751d855@84cdfb6df0d56751d855b674100492a1c8bb0a6eb44bed2bb7c8f9cf0e8a958b": {
-      "source": "guidelines/FDA-label-bleomycin-6824b1e1-openFDA.json",
-      "locator": "section: adverse_reactions",
-      "firstSix": "The most frequent presentation is pneumonitis",
-      "sha256": "47682244a8c505bd7f8449a9481cdc78a7954059fcac4e5e64b51a99d0119a0c"
     },
     "study/88s/sentence/77c37b68c5f753a6ed1e@77c37b68c5f753a6ed1edc806c9d02f89311557904d6e5195c02c0c98551141b": {
       "source": "Harrison 22e",
@@ -376864,12 +376510,6 @@
       "firstSix": "Acute exacerbations are most common and",
       "sha256": "db121fede359b8cd05bf406143fdae414861ac9fb3ebb454aafd7a22d06d9bef"
     },
-    "study/95s/sentence/96ad46410d731b60edb7@96ad46410d731b60edb75dff69ac6a386df4f19574e665d19f5ed1cd2bad5581": {
-      "source": "Harrison 22e",
-      "locator": "p. 558",
-      "firstSix": "If there is curative potential even",
-      "sha256": "a0b837df6c5df28fd31d0e96d26fb15524d05d7e7eff2e8682830bce882f33ed"
-    },
     "study/84s/sentence/742854548593d2377b94@742854548593d2377b94e0854ee41f6e4d6fa9e19b7f3ee6b16eba4c4e97cfeb": {
       "source": "Harrison 22e",
       "locator": "p. 2587",
@@ -377188,12 +376828,6 @@
       "firstSix": "Evaluation of Anemia Initial work-up for",
       "sha256": "8811951e7fff6489885cbcbb4337a28168e5432f58a06689f299d03fb39a3fb7"
     },
-    "study/95s/sentence/46ed2b27003f1951ca48@46ed2b27003f1951ca48614646592abc649b011d7dfcd7f74dd0d78e457c963e": {
-      "source": "Harrison 22e",
-      "locator": "p. 893",
-      "firstSix": "Control of serious hypervis cosity symptoms",
-      "sha256": "2da96aa0ca89a23dcfcc22921e260859414c1f3ea84f30d5e5e7a91bddc599f4"
-    },
     "study/95s/sentence/632ab261229c6ebf26b8@632ab261229c6ebf26b8dd73dd3ae5c0bd347c772e877aa4c83a1c59657b74a1": {
       "source": "Harrison 22e",
       "locator": "p. 887",
@@ -377320,18 +376954,6 @@
       "firstSix": "The mechanism of these toxicities is",
       "sha256": "4b2e306bcbeb36c00202037a17a8d428258dac1a16c8e7fe8bdef1f4d13ea7a6"
     },
-    "study/95s/sentence/c1a5f5207ebc56351082@c1a5f5207ebc563510826d4d619c17c7a8c58d9669985682be1d888509e71b13": {
-      "source": "Harrison 22e",
-      "locator": "p. 820",
-      "firstSix": "The use of salicylates to prevent",
-      "sha256": "ef141564a912a5073128789d1ee99d5be8861381535dcf827eae369b0e2e399c"
-    },
-    "study/95s/sentence/2c5be614a4e296ca7a01@2c5be614a4e296ca7a01ce5cd213eb71ba732b4a01f2d8953b9a39a26e5e73f7": {
-      "source": "Harrison 22e",
-      "locator": "p. 821",
-      "firstSix": "A reduction in platelet number may",
-      "sha256": "71a11758005bb5735f4fc9c3ac1c835526f0ebb488181a6cc536f4f37cd3f5a6"
-    },
     "study/95s/sentence/1ede85d55c1301523e15@1ede85d55c1301523e153122f04acd0fcb6e8957944d3d0165f5adfe330f3e27": {
       "source": "Harrison 22e",
       "locator": "p. 821",
@@ -377343,12 +376965,6 @@
       "locator": "p. 757",
       "firstSix": "Immunomodulatory agents including lenalidomide are associated",
       "sha256": "c261545c9fa1b8373d059325df522a3a5f4dd8d63532bb652fa370a208a1822a"
-    },
-    "study/95s/sentence/74d7f134c90caa09d503@74d7f134c90caa09d503de06d490dcfe767e0a86b46548b67baae93ae53a2e90": {
-      "source": "Harrison 22e",
-      "locator": "p. 754",
-      "firstSix": "The DL is a sensitive measure",
-      "sha256": "8ac11e8b2eec4810e3a8659c016c7a333c2c49143ccc2857c5912d1099b5a695"
     },
     "study/95s/sentence/2d77cdb2656d44b22707@2d77cdb2656d44b227072ffa07c328bb1ba0705885ef075f59f96356b1508598": {
       "source": "Harrison 22e",
@@ -451843,6 +451459,3314 @@
       "locator": "p. 1180",
       "firstSix": "ARNi therapy increases the risk of",
       "sha256": "b2b0ff4f199d2c019f8cf35b85332192daa9569193ac3a234482287928caaa7b"
+    },
+    "study/95s/sentence/41610e2cee6a7a42fd81@41610e2cee6a7a42fd81c3f6cc141b9017d4410a03d16d436161523ea232e6ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1504",
+      "firstSix": "Patients who present with pathologic fractures",
+      "sha256": "9997ef3f67d8f9c1dcd2c332b8a9d05750e7aeffca7671d6dad36b9e613acb89"
+    },
+    "study/95s/sentence/4ce2213df7e9a1e523cc@4ce2213df7e9a1e523ccf871f132a29e2c4a1832037109efa2cf3614772d74f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 854",
+      "firstSix": "TABLE 112-5 Criteria for the Initiation",
+      "sha256": "c2409b470e34b4f32af49336b304abcde8c6e2a160c42705eea35484b91d456f"
+    },
+    "study/95s/sentence/623d60cfdf3866aae0eb@623d60cfdf3866aae0eb2c4b43515612f50dfb9ebaff67b6486dcaca95f874c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "LABORATORY INVESTIGATION Serum protein electrophoresis and",
+      "sha256": "634adc0683f8b7625a910ae667109e4510b32cf87e6a334a2ad12c838d221d6b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 888",
+          "firstSix": "The serum M component is IgG",
+          "sha256": "a17d5a41a1559b9d7aab7bf5cb62b6b7935fe0ad1c4010eab5dc7be5a9c85c39"
+        }
+      ]
+    },
+    "study/95s/sentence/1528348b2e7e8dea6c86@1528348b2e7e8dea6c8644f9dce1172d83ef79f4ecc8e9ee243288487d7a101e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1492",
+      "firstSix": "Often these entities present with slowly",
+      "sha256": "35faf8e6d068d9170e4ba85478844f362f8245812ebc785798741d35142998be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1492",
+          "firstSix": "Broadly speaking lymphomas can be characterized",
+          "sha256": "91791134e7462a944d38ab1cd1d7eec0b8e6bdd853aa1f355584d771341f37b7"
+        }
+      ]
+    },
+    "study/95s/sentence/e8772a5b322249ca8f78@e8772a5b322249ca8f782849fbd6e7d4b6e00f6388d9c9f107075cf024fb657a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "Presentation Solitary plasmacytomas of bone occur",
+      "sha256": "df772b7558cbfd8b312cbe6d1ba049341eba381b0f648c40c208bf81c3da260d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1506",
+          "firstSix": "Solitary extramedullary plasmacytomas occur most commonly",
+          "sha256": "5b1c3da3dc056d56a75a7dd0ce6db9c2581272b11e1476a56035fe4bb64d5450"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1506",
+          "firstSix": "Solitary Plasmacytomas Definition Solitary plasmacytomas are",
+          "sha256": "456f33ad1b9318d5025985255f42a1352319346d5e1d9c918f45c96c4da4ca1d"
+        }
+      ]
+    },
+    "study/95s/row/4b7136bd7bcfcc9aa4c3@3732ca443cfcf0c166f0af81ed6fb3402fe558ecd15d7be1ec3ebe06b539dd9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "The rate of progression to symptomatic",
+      "sha256": "b7be7515301d516c85d2e29a40709100c6c57d5f6349c990c69cde455c3467ca"
+    },
+    "study/95s/row/f586906ff7b546004ab9@dc52e1c18aea494e8680dae90a116e3940278acf1f379da799a96093df2cbaf6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "Pathophysiology classification Only 50 of patients",
+      "sha256": "1e36512d000fefd33ccb32fe9b6979393d5e3f1199f2e6480497a74bd16cc68b"
+    },
+    "study/95s/sentence/dab7fd0cacffe0b18230@dab7fd0cacffe0b18230bf6527ff58990a36dfd11d4773e2e7de6fff59192cf1": {
+      "source": "Harrison 22e",
+      "locator": "p. 816",
+      "firstSix": "Cytogenetic abnormalities are found in approximately",
+      "sha256": "f02aaa1c612ecea35d6304c5bc4797cf0aa1e181538c040496a1b74d5a21015c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1484",
+          "firstSix": "Common cytogenetic abnormalities involve chromosomes 5",
+          "sha256": "cdd0fb8baee2a6cfa496a936077fb337c2f1b2c26718eecfbaaad49703c10ca3"
+        }
+      ]
+    },
+    "study/95s/sentence/fcbddb738de3c69093c5@fcbddb738de3c69093c5bd49ee65cdacf3c871968cbef7a9f71599ee79eaec4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1487",
+      "firstSix": "Patients usually present with evidence of",
+      "sha256": "f32683e960e909e37b8ba1bc12b2f45e2fc2a6d34d8c6330042e752216fa5c26",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1487",
+          "firstSix": "Fatigue dyspnea bleeding fever and infection",
+          "sha256": "6f0f94a8a4010ba847c40cce46e5e301f4a7f7f539cb33ae8ec749742b121f8f"
+        }
+      ]
+    },
+    "study/95s/row/1da444a1ebf93bb57d8a@1da444a1ebf93bb57d8a84912cda401b9d3ab97bbed2f1f831cee903df2599c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "AML is a disease of older",
+      "sha256": "2bde218daf69b3e66a291b17c7e9976b72d9ad522d2fc82b5054abe0c24cd8de"
+    },
+    "study/95s/row/c963b170252e743a46e7@05d83b225c0d4e1364ef7cf8ef977d93ae63f6f35a388a593dd9807a1e4659f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "For those patients with FLT3 mutated",
+      "sha256": "1f6d11c9b1de39709426adaa604a89b6e3e2b67c8475059e790f9966054f9702"
+    },
+    "study/95s/sentence/4b386ac8ece7a57da637@4b386ac8ece7a57da637d2f6ff538f5d60dd6c67654afb70783c3b514273c86d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "While older age particularly 75 years",
+      "sha256": "38dde72c8627616b44bada4886ef1ba9b5cd6c15951b278f752502338eea2a79"
+    },
+    "study/95s/sentence/1d7d76cda76e56f1feab@1d7d76cda76e56f1feab3e1a5a55c0de946cc757f6a2bd2ccdd4325b1cfddbf1": {
+      "source": "guidelines/PMC4425443-Greenberg-2012-Blood-IPSS-R-MDS-abstract-only.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Patient age performance status serum ferritin",
+      "sha256": "f30fc2513f67bde6b95ba8c5497a2660a8aa3f91e12ab4ec960d66f8b59d5b73"
+    },
+    "study/95s/sentence/20105bc3de8c47865ca2@20105bc3de8c47865ca2ea4e6a1996ddbbf38741f87bbd80cd5dc7e0f9a89766": {
+      "source": "Harrison 22e",
+      "locator": "p. 818",
+      "firstSix": "818 Ə 5 3 4 2",
+      "sha256": "c2d882f1e1bf0e85e6f5686ea5b63e571bb452a82f5411f813003b4883f97aeb"
+    },
+    "study/95s/sentence/f7316a08abcccf23d7c0@f7316a08abcccf23d7c018e0148d0f92b1ada9f385b50807198e41d0534b8df1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "In the presence of concomitant explanations",
+      "sha256": "2131e065f18606f50c2c2c303a8303c9fc6676b3fec901583ab78641d76ece60"
+    },
+    "study/95s/sentence/06612bfe23dd2a6ec492@06612bfe23dd2a6ec492e9674ec94cb77f22adc75e1724dc56d31a9be45b490f": {
+      "source": "Harrison 22e",
+      "locator": "p. 855",
+      "firstSix": "Because acalabrutinib and zanubrutinib are newer",
+      "sha256": "8bab69784691610b669d443b66af90ddc512f89e911a5442cfe0a4466f018158"
+    },
+    "study/95s/sentence/bb08e7629120a3faa757@bb08e7629120a3faa75766de2ae75873394cfd9e8032b3f9d0b0f7fe5d16f4ce": {
+      "source": "guidelines/PMC12310532-Apperley-2025-ELN-CML-recommendations-Leukemia-fulltext.xml",
+      "locator": "section: First-line treatment",
+      "firstSix": "Availability and affordability is preventing the",
+      "sha256": "fbe53a3e8ebb7526b04e94484cf33290102431c80b37693f3f84de3fdb18e9e7"
+    },
+    "study/95s/sentence/35e1649233171c31d2c5@35e1649233171c31d2c5320c3a80bc1178ab357dafeead46d97732b8aad20c0d": {
+      "source": "Harrison 22e",
+      "locator": "p. 820",
+      "firstSix": "The use of salicylates to prevent",
+      "sha256": "ef141564a912a5073128789d1ee99d5be8861381535dcf827eae369b0e2e399c"
+    },
+    "study/95s/row/9a60f387e5254dbf4128@ea47953411fcc9ebf44b66238186d8660590b23b04f1308d59cd990272fad9b1": {
+      "source": "Harrison 22e",
+      "locator": "p. 817",
+      "firstSix": "Azacitidine is usually administered subcutaneously daily",
+      "sha256": "334a8901d6dddbac71a4dfdaeff36a56d7c3ed37fed12df714bc4d72ce3d6fc1"
+    },
+    "study/95s/sentence/eabc887ccea504680f07@eabc887ccea504680f07655f857a4c0db7bf4564db8fd511bf6e145ab377758d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In the registration trial which defined",
+      "sha256": "07b32f114d7a1c31b891b3bcccb707b0e721563ab2a42f97d91d313726bcdd18",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "clearance 30 45 mL/min pulmonary disease",
+          "sha256": "b91d857c93ac7de70f99c9594d9156d006811682fb7407a0d3bd3b2012893b93"
+        }
+      ]
+    },
+    "study/95s/sentence/e9eec9927546a02acf11@e9eec9927546a02acf11ec2c4c9a1be7b0d471350ac3fddc57aa50a8781ae297": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "Follow-up once a year or less",
+      "sha256": "1db9719e1ee97b7430b0442114a4b541e7a0c159f40f8595bf46094c006b4ad7"
+    },
+    "study/95s/sentence/ff625ccffb67670f1cb5@ff625ccffb67670f1cb5806d14b0a892fad4b0f066a37165e75445db53a82c97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "Randomized studies with azacitidine compared to",
+      "sha256": "f742031a78087ae7415d59d435fa3c17ead51a7b3e457778159b08c82ee98d7f"
+    },
+    "study/95s/sentence/ea28bd92718b8c9dd9b3@ea28bd92718b8c9dd9b3fd5e583e51bf15762176ab8fdf04564808defdacef05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "At least one of the following",
+      "sha256": "fe56d531f1f17f475f4b94c54a8f6430e7af8f555205f6fb67a472cfbb148e1e"
+    },
+    "study/95s/sentence/42b511f0e786ae7a0d7c@42b511f0e786ae7a0d7c3aaa3fed99b7dc399b77f023b4fbc9e875bce1d0f4ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "B-Cell CLL B-cell CLL accounts for",
+      "sha256": "2e2a6a76a41cff43ffdd88994d28303af6776d3e6f5c773fa842513d1c26d53e"
+    },
+    "study/95s/sentence/78ad174e32d49ba89afd@78ad174e32d49ba89afd252c1ae49303b8711c20e8ec8127b61d0e4641c19b6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 844",
+      "firstSix": "Thus Philadelphia chromosome positive ALL Ph",
+      "sha256": "9de3cb4f0c5c66baea345620c6ff40ef218fd2d2424585e602b0355e7a366738"
+    },
+    "study/95s/row/fe1508d1db0385a5e05c@fe1508d1db0385a5e05caab0148511f078f9282bc61f14ad6303d37ba8e269c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 559",
+      "firstSix": "STROMA-DIRECTED ANTIBODIES FIG 78-4 The anti",
+      "sha256": "daced53613ed15daf8abaf9ab6bb266a0b5fa6dfbed8eabaec09e02c85e90902"
+    },
+    "study/95s/row/a4f6e0f80fda4ed2a71d@a4f6e0f80fda4ed2a71d33ba705dd44e54a48d4246f67c8e56d671df83338299": {
+      "source": "guidelines/FDA-label-bleomycin-6824b1e1-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "The most frequent presentation is pneumonitis",
+      "sha256": "47682244a8c505bd7f8449a9481cdc78a7954059fcac4e5e64b51a99d0119a0c"
+    },
+    "study/95s/sentence/90b8e6b10146f9826f4e@90b8e6b10146f9826f4eca5033024832b32c37752c6195c1583fefb4c70743a4": {
+      "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "All patients with MM with osteolytic",
+      "sha256": "14b550e2745f5ff3fb1b88366e7314056fa43bcf61d1437fe32892f93868d364"
+    },
+    "study/95s/sentence/1c2696d62a3de82e1912@1c2696d62a3de82e1912651cad8e6fb1d43b77ee10e8cedfbabb3c3687744300": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "Bone lesions one or more osteolytic",
+      "sha256": "51e40a310516c953f483a905a1b5f2d45f8e164f7392aeb9e0db0b8e396db5a8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 888",
+          "firstSix": "If bone marrow has 10 clonal",
+          "sha256": "6da3fdd329cb9f2f1ad7463d2f3a072b2d44b6eefc1f69a2f631032be0d12bc9"
+        }
+      ]
+    },
+    "study/95s/sentence/c7c069a74bb200759639@c7c069a74bb20075963986bb8c7b0ffbf8f26c60342eaec1885b3265acc056ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "A bone marrow biopsy with cytogenetic",
+      "sha256": "bd801135cfb0f42d0493d105ed0260f3f3ca865429a37a92b055760c487e2b12"
+    },
+    "study/95s/sentence/739ecae21ac868023fad@739ecae21ac868023fada57a03e04eec43be32715e0006ef94d66a175c63ac08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "Bulky disease is defined as 10",
+      "sha256": "a13fce5a22e80f8f0083078fef472d06d5d336dc2fe857fe80e33b9a98f36519"
+    },
+    "study/95s/sentence/2327df4ad43ff75bcaac@2327df4ad43ff75bcaac14ee212ca797942edcd0b20a4cffbb66845d65f44605": {
+      "source": "Harrison 22e",
+      "locator": "p. 820",
+      "firstSix": "It occurs with a variable frequency",
+      "sha256": "d98f01c58b21b6345378fb9cabaa46c4ffd75fe665d22378dddfbd29c21815b6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 820",
+          "firstSix": "Erythromelalgia is a curious syndrome of",
+          "sha256": "1bc053acc2051cba8a3a285e1c440f42d330e63f91d2fa7c40c703cd7b7d1f13"
+        }
+      ]
+    },
+    "study/95s/sentence/70fce3a9d26e84075d22@70fce3a9d26e84075d2238ac285bb3102b271d04485d09686787831babe5bee3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "The diagnosis of CLL requires presence",
+      "sha256": "faf6feb120851fed67d8d99eef8c2d768692f794d2f1d851e3f82e5d74275ac8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "TABLE 95-6 IMMUNOPHENOTYPE OF MATURE B-CELL",
+          "sha256": "fb226c0955aac71c42677b9372a13373da314c20c65c7b8b10c8334cd83061be"
+        }
+      ]
+    },
+    "study/95s/sentence/f7bc6a89f690e2b9ab84@f7bc6a89f690e2b9ab8497f8a947b352a49c768d20f3348c5c9625b221904dca": {
+      "source": "Harrison 22e",
+      "locator": "p. 3285",
+      "firstSix": "Therefore in life-threatening hypercalcemia calcitonin can",
+      "sha256": "dd287372a64edfaf0270b0c6e494689c337bddefc06b29f306664e98ee720faa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3285",
+          "firstSix": "Calcitonin after 24-48 h of use",
+          "sha256": "0cb4c82c1c5c28d4168505c5c58be21ad0f07efb25a1e5431a5f8365c70101fa"
+        }
+      ]
+    },
+    "study/95s/row/64eee3da03d0a346ec72@64eee3da03d0a346ec725e82155364bc4f8aa7248451cebf9330e031790a6f6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "Cardiotoxicity is an increasingly recognized adverse",
+      "sha256": "b282d78cf24f1ca0cf80310dc2a346e610ea8a062f7454422e112c475025c5ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1505",
+          "firstSix": "Its toxicities include cytopenias and dyspnea",
+          "sha256": "9bc6cab2d83c0871c9869283160d2843b8d741fc9386598d9ae6623c95db2c19"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 892",
+          "firstSix": "The second-generation proteasome inhibitor carfilzomib and",
+          "sha256": "31e7374bb8de6dca04e64aeaef79e2152909422c7a6005d459a7c01440c18cd5"
+        }
+      ]
+    },
+    "study/95s/sentence/87cf03bc253a1f319595@87cf03bc253a1f319595e81a8c8a70cd7a6cd76458c5c897f2c734165fde29f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "Choice if first line therapy for",
+      "sha256": "14f45e40d5de34559852b10d555951fb1c6277eaaf93e59ac35615aba2fc88e7"
+    },
+    "study/95s/row/1a85ed54828ec13cc5c4@1a85ed54828ec13cc5c481c50b4bece5e31ef4ad0320d6f3dd1052298690852a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "CLL occurs predominantly in older adults",
+      "sha256": "be47c9dc2610c855ab062ae4a3cd3e820cc535ac16a311e7173d96e4bad8494b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1490",
+          "firstSix": "CHRONIC LYMPHOCYTIC LEUKEMIA Chronic lymphocytic leukemia",
+          "sha256": "3febfd67d8170b0ce18f8eafdbf174c025d590a1af8b14cce852c5eeaae540ed"
+        }
+      ]
+    },
+    "study/95s/row/fc10b22d95a4e6cd54d0@fc10b22d95a4e6cd54d040c81b35427c8c015f745dbb94faf5553ec7d852d605": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "The incidence increases with age and",
+      "sha256": "24e07b4ddab79d5199b60fb4185f10f2dbb91633830bcc68bdaa1285cf91857b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "It accounts for a little over",
+          "sha256": "4c0076ff732c202db2cea0faab034dafa20d58592c7a5d5d76b5dfc1e50631a5"
+        }
+      ]
+    },
+    "study/95s/row/5b8f4d27cb9d76dc1a1e@aa1a35c9201f5727b2d9d25b8e6e49962b76a346d37620562e3442b9d71b2d62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "The presence of the Philadelphia chromosome",
+      "sha256": "046222aed6bd834c0fc9bc9a3c4d734687cfd9f93f2838bb3b480f50aa593275",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "CML is associated with the fusion",
+          "sha256": "b43450c156898c0a5365a854cc7226d76e974e52cbcd4e4d7bccd35e665b04d0"
+        }
+      ]
+    },
+    "study/95s/row/97d65d9b651ed3fdf825@97d65d9b651ed3fdf825fe2749bf2569d380dfb50b3795dc7b14fe275d40702e": {
+      "source": "Harrison 22e",
+      "locator": "p. 563",
+      "firstSix": "Hypomagnesemia frequently attends cisplatin use and",
+      "sha256": "9eb6aceb458c7a2a3706852c1cf0718d00b0180b7e8433b31ff42d3a17cd5148",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 563",
+          "firstSix": "Other common toxicities include neurotoxicity with",
+          "sha256": "b35cbf47b2e20a400f0d28decced29131fdd7bf3f9c3e9857075a1b962365a8c"
+        }
+      ]
+    },
+    "study/95s/sentence/8647005b82f2ec736b99@8647005b82f2ec736b994986f34a9e59433016cf49d70e35c9c536814822cfef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "A periumbilical fat pad aspiration may",
+      "sha256": "2738e407838d00712867f5ae0a0595846560f475e7f95b0b6904b415f6f34d2f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 895",
+          "firstSix": "Fat globules expelled onto a glass",
+          "sha256": "d90757a7f1435cc42a03889e6b8a0ba87344e996905cb725c25984f40c549338"
+        }
+      ]
+    },
+    "study/95s/sentence/f3c0841e620aaa86fb2c@f3c0841e620aaa86fb2c75d26b8aa321b8d1e93d7ac2581065d926a853d02f7e": {
+      "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Hypocalcaemia Pre-existing hypocalcaemia must be corrected",
+      "sha256": "8ac2891dfd8319308ed26d48cf654ea7509240f5706b62868c858f42dd54a816",
+      "also": [
+        {
+          "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Monitoring of calcium levels should be",
+          "sha256": "b7498ce3662e98812670c7f7871eb34dcf2760de5b14dc9543863be5b4ecfb1f"
+        }
+      ]
+    },
+    "study/95s/sentence/5afd7bf48aef95a6fe7e@5afd7bf48aef95a6fe7e6132c6b3f8701b8de5767880a00d20133f9559fd32f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "TABLE 116-1 Diagnostic Criteria for Multiple",
+      "sha256": "38ea363c9320b08b889a56df80079b99745516cc644f6e884b6944b444cf33a9"
+    },
+    "study/95s/row/ef4e47e13e2df365675e@ef4e47e13e2df365675e5744c12e01ec212c5ce4f2f0c9453d953543683b9fa6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "It is approved for use in",
+      "sha256": "6ded655ca6f1874653c0ff6c0052c6ba93936ba2c8929f3b258753b34ecc1bea",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1505",
+          "firstSix": "It is available in both intravenous",
+          "sha256": "89cbc47110fe215e28d667942103d0732dca950efd7c0923574591707f1ef26f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 893",
+          "firstSix": "Patients receiving bortezomib or CD38-directed therapies",
+          "sha256": "b4e2f7fe7de8584edc389dab5884ee33d041c98ccde9043d820ebe89813873e1"
+        }
+      ]
+    },
+    "study/95s/sentence/2e80dc55523ab94609f5@2e80dc55523ab94609f524241d00acc9a670d3d2f96bebc2dd612f13dcd93fcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "Comprehensive Geriatric Assessment Performance status and",
+      "sha256": "067c21bf1ea7eea5a5c34490d48db1131f4e1fa6e7f0fb2ea9188a8b606ea02f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1497",
+          "firstSix": "In this vein the National Comprehensive",
+          "sha256": "b17b99049d44afa703ad435f844c9f6730e172032b22548bbe3f70764ecf116a"
+        }
+      ]
+    },
+    "study/95s/row/d012a9e5dc901170bfee@30022db616c56ad30c27db1fc2fc826655323b3b440e2ff87aed9d25e028877f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "The concurrent presence of the antiapoptotic",
+      "sha256": "10d7059d911e529406d92b6f8eb2f10e7d776ebd8b1fbe9d5ecf8bd30eb14e85"
+    },
+    "study/95s/sentence/bb77a0f74b823d93d59d@bb77a0f74b823d93d59daa08455fd85516ce3ac63b29f84411237fac476924d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 817",
+      "firstSix": "Transient marrow dysplasia can be observed",
+      "sha256": "c11d5dcd04fe2c2979abed28fe6ca776572cf0959a2999db63d0baffac93e232",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 817",
+          "firstSix": "Myeloid and ery throid precursor cell",
+          "sha256": "f6c434f081d3310df3061dcda09341092532129b6bc110258ab4daa2684fd98f"
+        }
+      ]
+    },
+    "study/95s/sentence/758ae584cc6e05271294@758ae584cc6e05271294737048142d8c3a30afb34542c91816a7a05379401c09": {
+      "source": "Harrison 22e",
+      "locator": "p. 562",
+      "firstSix": "TABLE 78-5 Commonly Used Cytotoxic Chemotherapy",
+      "sha256": "5ebec448cebd4c500ab5985858c46e6a5be223953cd77d3bf85d88cdd5183111"
+    },
+    "study/95s/sentence/6e8e1205515fb97767a2@6e8e1205515fb97767a2fed80d5a730be9129d860ff6d329b7b27383f792fa3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1501",
+      "firstSix": "A complete metabolic response even with",
+      "sha256": "f30d34d4bf89875b2974c14cdd3db178aa5d13e7fbebb2c63da2f84c86290d07",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1501",
+          "firstSix": "Surveillance imaging in remission is increasingly",
+          "sha256": "430bc71e3e203e910101c36177623bf777baf64f3ca6767d8919b1375c7ff35a"
+        }
+      ]
+    },
+    "study/95s/sentence/3f844582bf0e3be229b8@3f844582bf0e3be229b8f4c776d6ecaea9f3bf14167f54ed8756ab24832392a4": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "שחרור למעקב מרפאה המטולוגית בחשד ל",
+      "sha256": "4e45aacac18622fbdcf4aa5e67edb7222e391d3bbc11f63a0d7f008003bc914e"
+    },
+    "study/95s/sentence/793bf8d4a6f310530a50@793bf8d4a6f310530a50841f40d324a9c4ab06c28f90a65f092ec4dcdafac666": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "BURKITT LYMPHOMA T8 14 ב",
+      "sha256": "8869f3b3645e1a34118b51e9d6567d2327b98f98215c84159f44c68d1ddda265",
+      "also": [
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 39",
+          "firstSix": "איזה מהבאים מתאר קשר נכון בין",
+          "sha256": "aef1e9eb59e0db45e00be2623ce4e307e1c331f008a26dcd3642fe96b07ca163"
+        },
+        {
+          "source": "basic/2023/key_after_appeal.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "124א",
+          "sha256": "de1aefd8b71f5003bfa14cb9ede857263dc8530d8e47e4d11026132f3d6ca4ba"
+        }
+      ]
+    },
+    "study/95s/sentence/1298c253e965b1f493b0@1298c253e965b1f493b0f96893f712efa9370417c83d8808d52b23a633bcde9c": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "בבדיקות המעבדה מדד ויחידות המטופל ערכים",
+      "sha256": "5a5a3f198a822df319fad90436fc098651e6f2fd0fc10e1d366506f2c84e3f53",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "רק שיפור במצבו הזיהומי ישפר את",
+          "sha256": "9f40d01b0f64ed87d6c8abe9804ca5c7a4ea90eaa1410af2e85249fa7ff749ea"
+        },
+        {
+          "source": "subspecialty/2020_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "41ד",
+          "sha256": "ec9f5dc58dcfddd48e128ca82a946dc1c625154ad7166a55b612cc9fe0b93299"
+        }
+      ]
+    },
+    "study/95s/sentence/23248f8a4d7b3e623a56@23248f8a4d7b3e623a56eaa1a465b8a219e4174e237dd39951bd3354119210d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Inclusion of flow cytometric evaluation for",
+      "sha256": "cf56ddb5e8a34689f1ed76573f47bd2f70f356d781e1fc3234901effdbcd2e6f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "TABLE 95-6 IMMUNOPHENOTYPE OF MATURE B-CELL",
+          "sha256": "fb226c0955aac71c42677b9372a13373da314c20c65c7b8b10c8334cd83061be"
+        }
+      ]
+    },
+    "study/95s/sentence/00ed7e9832bee3ced551@00ed7e9832bee3ced551d10da5e9cfb611d13d0b5d91c93a522262b87e659bb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "For example underlying peripheral neuropathy may",
+      "sha256": "0e22b174e9a9bafd4940227f17fc1400f4c0a154a74211b1ee37b8301df164bb"
+    },
+    "study/95s/sentence/a8a99eeb87f1527f8f68@a8a99eeb87f1527f8f68fbd2940c9e45ef45c04f7081ace250a33cdd55313c1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "The initial serologic work-up includes a",
+      "sha256": "689b07ed3107c417dfba724671af84cc34bbc3067d1429c62e8e77179f73acf0"
+    },
+    "study/95s/row/c963b170252e743a46e7@6f37ef270308152d1dc785c0fc8542c0c468857cac6ced33e2ad692ecff063ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In general intensive induction chemotherapy inclusive",
+      "sha256": "ccdbba78b4bc95f611e0cdd134a9c446e9c520a4c0d881a7e2428b1362fe2105"
+    },
+    "study/95s/row/e502a2a0f9755211a826@e502a2a0f9755211a8263dddc123d7b114a57438c3584e2fc2a11197aa00922b": {
+      "source": "Harrison 22e",
+      "locator": "p. 562",
+      "firstSix": "TABLE 78-5 Commonly Used Cytotoxic Chemotherapy",
+      "sha256": "5ebec448cebd4c500ab5985858c46e6a5be223953cd77d3bf85d88cdd5183111",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 565",
+          "firstSix": "Intravenous administration of 5-FU leads to",
+          "sha256": "e0ddf6209957698c557a022f8a7cf44ca369c92ec1d4fc1c30fb8bd6670c7dc0"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 563",
+          "firstSix": "Other common toxicities include neurotoxicity with",
+          "sha256": "b35cbf47b2e20a400f0d28decced29131fdd7bf3f9c3e9857075a1b962365a8c"
+        }
+      ]
+    },
+    "study/95s/row/b43c4fe7a3d7316f2652@9fb7b9f1878ce5d7646ecc262a9c4697000a66f004736fe2d01faf54240b97fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "Folate supplementation alone may improve the",
+      "sha256": "ee6245933577c9c2a96dfe822499ced38561234bebe8a1fb89e505ced604f251"
+    },
+    "study/95s/sentence/666f6a6e80a53fd425aa@666f6a6e80a53fd425aa6b334449078629e9eddbcd444aaaff491ad766fa4872": {
+      "source": "guidelines/PMC9252913-WHO-2022-myeloid-fulltext.xml",
+      "locator": "section: Myelodysplastic neoplasms",
+      "firstSix": "Additionally the recommended threshold for dysplasia",
+      "sha256": "191ace23fc9e94814674f9cf332d69e233eced83f8c9d7b465b61b3cc2ac55a7"
+    },
+    "study/95s/sentence/a69236e037f973a73014@a69236e037f973a730142078c4c7c345949c584b0934b8e756ad95c630a263d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1493",
+      "firstSix": "Examples include human immunodeficiency virus HIV",
+      "sha256": "6c44119d309ad1181c762fce7d40c7e2f6852b3ef6162746ed398cd526b7ecbe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1494",
+          "firstSix": "type I HTLV-I Epstein-Barr virus EBV",
+          "sha256": "8dfa2538ddb9ee948541c4f19049179d127638474b3190ae08df68a2a3c82632"
+        }
+      ]
+    },
+    "study/95s/sentence/d001f628f4f400b21043@d001f628f4f400b210436836c2d62d5ef93e36f7d96aeea3329008fb44492e30": {
+      "source": "Harrison 22e",
+      "locator": "p. 838",
+      "firstSix": "Criteria of acceleratedphase CML historically associated",
+      "sha256": "06476f6a7acc1157530178977046536fd2290a7d8f792103ca2f5e21cbf46ffa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 838",
+          "firstSix": "Blastic-phase CML is defined by the",
+          "sha256": "bedd9ee8c0c90584e249b8a15bb6096ad9178bdd6b7ea3a71a459a503fa958f9"
+        }
+      ]
+    },
+    "study/95s/sentence/90f9e254281a30566b0e@90f9e254281a30566b0eb879bc02f9b2432b6352108acb0bcf90ca7d6f4f1fe8": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "אשפוז לצורך בדיקת מח עצם בחשד",
+      "sha256": "551d2bc7378c388bc1bd28b91ff8c7b56288ff0a364e4941cfc0baa98ec509ef",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "שחרור עם המלצה לטיפול ב CSF",
+          "sha256": "06ac35d6e51aee58de71d771eab01ae1e2a8a1d3efa751491b7ae332cf9da798"
+        },
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "שחרור למעקב מרפאה המטולוגית בחשד ל",
+          "sha256": "4e45aacac18622fbdcf4aa5e67edb7222e391d3bbc11f63a0d7f008003bc914e"
+        }
+      ]
+    },
+    "study/95s/row/9a60f387e5254dbf4128@beca1c48698654cb741ab5455449e4ab19b39cef91871c631c2a79863de3aa5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
+      "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1485",
+          "firstSix": "Randomized studies with azacitidine compared to",
+          "sha256": "f742031a78087ae7415d59d435fa3c17ead51a7b3e457778159b08c82ee98d7f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1485",
+          "firstSix": "A survival advantage exists even for",
+          "sha256": "c098c96d9243c3209048fe41413229cd3fe69f80c0132b00219a89abc4a7f944"
+        }
+      ]
+    },
+    "study/95s/row/a5593cb4a23ca0837821@a5593cb4a23ca0837821d825a027af67d2a4cbdabb460cd67bd0eb998e3371ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1500",
+      "firstSix": "Hodgkin Lymphoma While HL median age",
+      "sha256": "5e68d03345a2fafcfc5ff846c4caa35687de5730191953b75ad911272ef4bd45",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1500",
+          "firstSix": "Biology and outcomes in older patients",
+          "sha256": "9b6224b68765606910bc2cdaff98e668d6a2712e0f52dd771a236124a3aef0f6"
+        }
+      ]
+    },
+    "study/95s/sentence/4fec9aa86883fb6aee1e@4fec9aa86883fb6aee1e20cf4ce3c55585e4a6f5278eca73900b2569b1ef540d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "The Lugano revision of the staging",
+      "sha256": "70a27fb54be536efbeac08a95f3dc2556bf66d1c3212a972db08e7f55c7fe393"
+    },
+    "study/95s/sentence/6a3cb85856bcffdae2e8@6a3cb85856bcffdae2e84a2a7ca6c3ea4b67f7eb16a740e008634635378bcc51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "TABLE 95-5 CHRONIC MYELOGENOUS LEUKEMIA CLASSIFICATION",
+      "sha256": "119ceea7a1ab0580d5f255f8c708196c8559d327e1e43b62b24a92265c38d204",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "Any of the following 10 19",
+          "sha256": "50c15fbe65cb332e53bb99d575a065004109a7e3353cf4da8d52debae9227115"
+        }
+      ]
+    },
+    "study/95s/sentence/145eae942195eafcda87@145eae942195eafcda87ecf411b23375f6b6e55663e7f06be4af111597b0b787": {
+      "source": "Harrison 22e",
+      "locator": "p. 853",
+      "firstSix": "Like AIHA initial therapy consists of",
+      "sha256": "4d2f3368197b3a47d650293a9061c6e979441c88d72e582a7da2d6301958eda9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 853",
+          "firstSix": "Second most common is immune thrombocytopenia",
+          "sha256": "0363b0c5faf7201f29890161b8b0412c7d677c80427adc90b355258487808582"
+        }
+      ]
+    },
+    "study/95s/sentence/16d6a3d8802ab133052e@16d6a3d8802ab133052efc8d29ae1c2f54e497fab8bf29284552b1f2edf517f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 765",
+      "firstSix": "The laboratory diagnosis is usually simple",
+      "sha256": "6924501b2d77aad9c12cabc1428ff13ef7d0b8abdfb0f7216ebbc7d6d7fcfb4d"
+    },
+    "study/95s/sentence/11c9b040d9abb7010ac2@11c9b040d9abb7010ac28fc1e77170157d4e0b26073f9f288bdef7d8557a6b06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1501",
+      "firstSix": "Notably as the light chains are",
+      "sha256": "04477b90d31ca367726fe17189c5a3f71749c4a7702d719a7a621a5831c17623",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1501",
+          "firstSix": "The ratio of kappa to lambda",
+          "sha256": "9427fdbbb82ce24da6e9e83f91f5382f339383c6ac9df0dcd8dc1315fd8b820d"
+        }
+      ]
+    },
+    "study/95s/sentence/c644860c29607d02cdf0@c644860c29607d02cdf01f6755b476006a3d5c8bbe4dc5594532dd37e4b51179": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "A prospective study investigating the predictive",
+      "sha256": "b62813e2323dc4aaf990ab92580bfa4b1792abe056cdcf2ce33e807876d2eadb"
+    },
+    "study/95s/sentence/7321ef2f8900ffef6117@7321ef2f8900ffef6117bce46fc58433075cb8885013095ad3f5a7296111f495": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "Instructively Tucci and colleagues demonstrated that",
+      "sha256": "e6fa5303f002ec50223399e91f7c7caf616da8ea05ab3e731f138474107bb1c0"
+    },
+    "study/95s/sentence/a4c451fbb70cc40ef318@a4c451fbb70cc40ef31881ab0c4007889c5322bff4e0606bcfab6fa8b87d23f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1492",
+      "firstSix": "All of the autoimmune complications are",
+      "sha256": "3ed232f563d017f4986cbc048b23598212a205efc49af7a51993cf7cf51f9aa2"
+    },
+    "study/95s/sentence/a720d05c28a1d5c6e951@a720d05c28a1d5c6e95105a2baaafa8a5ad7053dd26a775212b1fddf8f1d82a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 834",
+      "firstSix": "Temporary discontinuation of ATRA is necessary",
+      "sha256": "2862f607d7b25b18dbf27bc0bfac9d4bbf1d9d5749fdd45752a1306ec6cee33f"
+    },
+    "study/95s/sentence/2650b62097f5b97168a6@2650b62097f5b97168a6ff81e5966a7da35f1d12e1102d71e1fe05c2d2705691": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1501",
+      "firstSix": "Given the long natural history of",
+      "sha256": "fef3ffcc8d27c404f3695ce137a278ad18018a8f8c2dbf5fd091117fd84d91ca"
+    },
+    "study/95s/sentence/c5ca68012f93a26a5716@c5ca68012f93a26a5716daea139b5ab7e5f195fe8ddd2f95a622e8287017738a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1483",
+      "firstSix": "Unfortunately the response rates and cure",
+      "sha256": "1bffa1e2927b96769ae3469e57c00c624b5dd1d47e9537874c03c7ede1da085d"
+    },
+    "study/95s/sentence/8dca7f0ebf3273fc9bd4@8dca7f0ebf3273fc9bd4a459626c85f52ab702a3af189a999d37bcd5b2eb1a26": {
+      "source": "Harrison 22e",
+      "locator": "p. 854",
+      "firstSix": "TABLE 112-3 Staging of CLL Low",
+      "sha256": "f56e243e79fcd6161ba20a6b06273fe3474125056b3da49bb40e8b9c1e75cdc7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+          "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 854",
+          "firstSix": "TABLE 112-5 Criteria for the Initiation",
+          "sha256": "c2409b470e34b4f32af49336b304abcde8c6e2a160c42705eea35484b91d456f"
+        }
+      ]
+    },
+    "study/95s/sentence/d77bda19d42001f76b1a@d77bda19d42001f76b1a4d710b04cc420421aa99a9137255247ffed2e62136ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1498",
+      "firstSix": "Several pivotal studies led to approvals",
+      "sha256": "8ee05f3ff17ce1446522837351e75d5659919b193b66da971e5418edf7d97aca"
+    },
+    "study/95s/sentence/b98800d7f09dbaf74874@b98800d7f09dbaf748740d1c78a69d9db796f3e184f484b7fae33594e190f185": {
+      "source": "Harrison 22e",
+      "locator": "p. 834",
+      "firstSix": "Occurring within the first 3 weeks",
+      "sha256": "e757084aa72fd4675290db45a28d9d3d9cd27467c5f0a54bc452f08bf4f5fcad"
+    },
+    "study/95s/sentence/f20d71a2ec2f08df261a@f20d71a2ec2f08df261a60b80a52491ff756c41b12df9fd3e6651fef86551c6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 891",
+      "firstSix": "Addition of a fourth agent daratumumab",
+      "sha256": "d31d796d8aef41d07a9a485a00e366f040be86831328c80dd61588b096967c43"
+    },
+    "study/95s/sentence/222873617f8906c6bda6@222873617f8906c6bda6b43f449d622b4f519e8a965197caf7cb34506c9cc86e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Comprehensive geriatric assessment may help inform",
+      "sha256": "84944af3d6908d9c26dd1d7478cc8be201429745f46eafa095c1f4f1d003cdb2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1486",
+          "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
+          "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
+        }
+      ]
+    },
+    "study/95s/sentence/6f53539e657d0aab26fd@6f53539e657d0aab26fd05706dbca980a815a6c31676965e8d4fb3d5b420881a": {
+      "source": "Harrison 22e",
+      "locator": "p. 821",
+      "firstSix": "Ruxolitinib has also been demonstrated in",
+      "sha256": "ec1a856c5e59964307747022b7e066cce15d9343e091ed37d346fffb65261f15"
+    },
+    "study/95s/sentence/d6b5086126430d672db9@d6b5086126430d672db93716966b7f5fe430537f292b1c6ec97d9e0379987fdc": {
+      "source": "Harrison 22e",
+      "locator": "p. 893",
+      "firstSix": "Patients developing neurologic symptoms in the",
+      "sha256": "e1a6443a74fb34c958cbfe4a0a2c569428910e92416405aafbac029734872dce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1504",
+          "firstSix": "Patients who present with cord compression",
+          "sha256": "1eea77077e75f08b48a3398e98bd8e047bff9d132f46ecd9b80364df290a01a0"
+        }
+      ]
+    },
+    "study/95s/sentence/7bf2025d3d4f7330d921@7bf2025d3d4f7330d921cd1762b7a4becdc7bc06db263d7ecc38c056d935698b": {
+      "source": "Harrison 22e",
+      "locator": "p. 820",
+      "firstSix": "Thrombosis due to erythrocytosis is the",
+      "sha256": "e7191aa96beb1b0771e5a78a50a131fe86dc8555d43c41ef981bf02ea3187370",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 820",
+          "firstSix": "Periodic phlebotomies thereafter serve to maintain",
+          "sha256": "12df8705cfadedf6f5aec46bd1f9978fa9c14e02ca221f3d3f62a64b5581b690"
+        }
+      ]
+    },
+    "study/95s/sentence/88e3d6dc8f725bfdf804@88e3d6dc8f725bfdf8047e5e556a6960fe898f7f37eb8e9ef23dfead46ee72f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "Dose must be adjusted for renal",
+      "sha256": "ab022f7d47ed04f3baf12fe77014b5b0bdb9b7cbe3170be10d590a575e15383f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1505",
+          "firstSix": "The main toxicities of bortezomib are",
+          "sha256": "873b5001fec9693c4bcaa350f0e78aa55ed30a2210000113891937276cc49a67"
+        }
+      ]
+    },
+    "study/95s/row/b43c4fe7a3d7316f2652@e42cd12e8525cae5070ee4006ae8a0650fa06d6c475b0372cd52f93befdd6293": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "Vitamin B12 deficiency level 200 pg/mL",
+      "sha256": "ccd7f0737c3363c8fb261c25a4f8021a62fa31ebb44e86c109a933662adfde19",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 419",
+          "firstSix": "And there is a neurologic disorder",
+          "sha256": "40eaff3c09935435a4c099c809aace10fb601fb77969a35cacf4a18748cee715"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 419",
+          "firstSix": "Like vitamin B12 deficiency it can",
+          "sha256": "d68ed7bc46bb69a82b9853209e72a024aa05982418ee1207d6010decf6eaeb1b"
+        }
+      ]
+    },
+    "study/95s/sentence/66718adb3bab145580b8@66718adb3bab145580b8721563696eaaed69f3f4754f17c47a89a9ef7221d349": {
+      "source": "Harrison 22e",
+      "locator": "p. 756",
+      "firstSix": "Chronic late radiation injury occurs 9",
+      "sha256": "aae878e3f552d349c1e8d7e7db99c7272d5418721cc7b89618f7603ee3997a0a"
+    },
+    "study/95s/row/815a116314de0114c247@815a116314de0114c2477dcefdffae8d2b1200c9577dc71ecca45c10fe3b76f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 561",
+      "firstSix": "The imids thalidomide lenalidomide and pomalidomide",
+      "sha256": "552b161ae326dbbdfa852de15994dafacae386b0ff3a0b71e6ba53386a14cd31"
+    },
+    "study/95s/sentence/931faebbd841a240c632@931faebbd841a240c632726b6a55860b87b26beb2a3f7fb4415a203c994a9a64": {
+      "source": "Harrison 22e",
+      "locator": "p. 591",
+      "firstSix": "Leukostasis is very rarely a feature",
+      "sha256": "c77c55c2e397e8807b8b57638d11ffbe62278cfa52c63f22c5027fe43bfbb77a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "Leukostasis associated with high circulating blast",
+          "sha256": "014782e22abf54316619800644b2c653421cdeb0c1138f2aeb24dbd047df8724"
+        }
+      ]
+    },
+    "study/95s/sentence/f4098265f3f753e2cb67@f4098265f3f753e2cb677c3a390515240313ce0fe7532d023751b398fa586dd2": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "Evidence of one or more indicators",
+      "sha256": "28d9b50de24f130c460847230e5d72b5e6a1e5a5314ab0e4284021c5e27e7bae",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 888",
+          "firstSix": "Any one or more of the",
+          "sha256": "38f35b0b6985b846e50a20c32fbe280cc190d905585e08b9c5e8ce17f9b3ea9e"
+        }
+      ]
+    },
+    "study/95s/sentence/0241d820ef4cf95d45db@0241d820ef4cf95d45db15b21672c51d99e9d8f3fa76ab37befcdef7574c4a3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1493",
+      "firstSix": "Dysregulation of the immune system may",
+      "sha256": "5383ff3e678242d77c991a4946d4b714963b38905b7b10b16289c6258927f44c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1493",
+          "firstSix": "A number of infections have also",
+          "sha256": "254542b55aca46b0cca6874f889846a58836076ff11f78f8a4fc65bcd36060f7"
+        }
+      ]
+    },
+    "study/95s/row/41150803d344b1fb5781@d81e1d6667cead1bcbc3897d0e734e02001bee93c680549f39a93c35b9f590ea": {
+      "firstSix": "TABLE 95-9 LYMPHOMAS WITH KNOWN TRANSLOCATIONS",
+      "locator": "p. 1494",
+      "sha256": "06d01b6638e052187e38dc7eeb0274404d5b1548dad77560719523d1b1ca9836",
+      "source": "Hazzard 8e"
+    },
+    "study/95s/sentence/c21e88f3bbc5fdaab6a1@c21e88f3bbc5fdaab6a19c3e15e87e5f1414154510506b4e7c70aebab966c747": {
+      "source": "Harrison 22e",
+      "locator": "p. 887",
+      "firstSix": "MGUS is vastly more common than",
+      "sha256": "2f968bebcfc576e8635e90fe359938153b9a911bd81c1ec85fc17bcbd9c41b0e"
+    },
+    "study/95s/sentence/50098202260db024210e@50098202260db024210e64f7a08bdcee92258915912bebdb653758dddc326f79": {
+      "source": "Harrison 22e",
+      "locator": "p. 853",
+      "firstSix": "AIHA usually presents as an isolated",
+      "sha256": "f6d2daf60a7e7aaee254ad1d7a3f54542e48d407726a7b40710bc50a8908320a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1492",
+          "firstSix": "For anemic patients reticulocyte counts and",
+          "sha256": "873d9b268e7a4589a6c0913d5151054a6d93a40859ed482bf7a8e9e864be37ac"
+        }
+      ]
+    },
+    "study/95s/row/b43c4fe7a3d7316f2652@dced71a5a67323fe7668c4b403f4b39c9c9ee1f4b400da656d8cef58cb6e238f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "TABLE 30-6 CAUSES OF VITAMIN B12",
+      "sha256": "a734b0aef7c07969024e711424588425720a46f9e7f3e2ff4ac9b81ff6262fa1"
+    },
+    "study/95s/row/568e67513d43e437ed27@14758d094172547b82d68c44de494e0ce8ba42620c4b755d44f4de62946f5f94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "However most older adults in this",
+      "sha256": "1cd150d7c6d3051e089db6f145f14e70258af86a6388199133b99b2834ee48a1"
+    },
+    "study/95s/row/f586906ff7b546004ab9@8364bc2790264650141275c9d8071b372ff5a91492af8e24af1acc86849f07a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "As with MGUS bone imaging such",
+      "sha256": "8d9739af5d3c40a1dbb70d1fcd94e95b7751a207a4bf606aa191beedbc38ba83"
+    },
+    "study/95s/row/4b7136bd7bcfcc9aa4c3@7c76b17369b1848d5cb5961a579fe07ea13c101b0bbdaa71f637fdccca9c5b91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "Patients identified as having MGUS are",
+      "sha256": "d5bb159e9304c53585e808d418d84e05d24a3b41ddc4465ccf2e0567e8e9ffd0"
+    },
+    "study/95s/sentence/f4140fddfbc5e778ab52@f4140fddfbc5e778ab52005285586d63fe901f9bcd32dcebd4e1280d918f6ddf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "SCORE 0 0.5 1.0 1.5 2.0",
+      "sha256": "13fc12a886fc81d32982830f23888b8710f0012e1d38230d406b8b155ceedc52"
+    },
+    "study/95s/sentence/94e2e58453c6a643284c@94e2e58453c6a643284c9dde8608903683138bb096ff2074414dd6e0cddef97c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "Most patients with MDS have additional",
+      "sha256": "64108b42a08b950a9c9decdaf233e53fa0ff5a96441493ddadd5faae9e8dcc18"
+    },
+    "study/95s/sentence/7684f3b4d834528e8dc9@7684f3b4d834528e8dc96999df7663e9eb193711dec92bb0444e43ea328ed90b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "SCORE 0 0.5 1.0 1.5 2.0",
+      "sha256": "13fc12a886fc81d32982830f23888b8710f0012e1d38230d406b8b155ceedc52"
+    },
+    "study/95s/row/0eb5d6c0bbf882f46f95@0eb5d6c0bbf882f46f957c6fc6386f534ee53f31fd5f95f5af64f8acf2b33dae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1494",
+      "firstSix": "TABLE 95-9 LYMPHOMAS WITH KNOWN TRANSLOCATIONS",
+      "sha256": "06d01b6638e052187e38dc7eeb0274404d5b1548dad77560719523d1b1ca9836",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 860",
+          "firstSix": "TABLE 113-4 Genetic Features of B",
+          "sha256": "3b3631a177fdade8380f671d9e2acdf10a754b40e160ad9694bcfb53edbc860c"
+        }
+      ]
+    },
+    "study/95s/sentence/c35a3b2515b66cd8cef3@c35a3b2515b66cd8cef3341fc7ecaddfcb6092888fd33db4ef1ff4fcfa0b4561": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "Epidemiology Multiple myeloma is the second",
+      "sha256": "5dcd9d83726d8199185f12d23f7f51a3ea4e2a0e7f662613e6e9174d3601cd38"
+    },
+    "study/95s/row/b54f2e717ac5a0a27c14@b54f2e717ac5a0a27c149a46aafc65acbff9ce56d5af772d106ff83cf1c960cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1483",
+      "firstSix": "Approximately 15 000 to 20 000",
+      "sha256": "1cc610eeaeb22c3a709f2cfafc2b2a6745a3013280670ede62bf988f1ed854b4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1483",
+          "firstSix": "MDS is associated with impaired quality",
+          "sha256": "f177fc1a8edf3d115f16f228af7ca72d845f1ea86dcf24be9241313697c36fd9"
+        }
+      ]
+    },
+    "study/95s/row/9a60f387e5254dbf4128@868537ac9b1dfbbee5812dbfa3b473f24bbfd780e4ebb1b122871b0b87440129": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "A challenge for older adults using",
+      "sha256": "4d02971e89f52ce257cd0f75153623e5a721417f0342477f75be18113ac0918d"
+    },
+    "study/95s/sentence/beb7ce55493b5cc6dcdb@beb7ce55493b5cc6dcdb844d8dfb93a29cb233544c53a20607796cbefcd1cef9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "Staging is based on NT-proBNP levels",
+      "sha256": "4cb2e18a8bb2cd9d6a2ea6cca6328d51022e8eaed5f393a72aef8bd97c2604e6"
+    },
+    "study/95s/sentence/14bf7116332365cdf0b7@14bf7116332365cdf0b7d22aec672ce7929fe7c499d1e2a82ab65843732d33d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 893",
+      "firstSix": "Patients developing neurologic symptoms in the",
+      "sha256": "e1a6443a74fb34c958cbfe4a0a2c569428910e92416405aafbac029734872dce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1504",
+          "firstSix": "Patients who have developed cord compression",
+          "sha256": "69a0c63c757b15d9123e6ecd9169f5c0e7fb9b2158e8d57c7d7414b3f8d6e4f0"
+        }
+      ]
+    },
+    "study/95s/sentence/1fa96a875a5bd304feda@1fa96a875a5bd304fedadf7d518ac1a68ce122e8ec9b04984b491d84407720fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 898",
+      "firstSix": "The best therapy for those who",
+      "sha256": "5f67cf1c8e20f4f0838a598e20feb86f2765d069f46ff9a79572633d91113ab1",
+      "also": [
+        {
+          "source": "guidelines/EMA-Darzalex-daratumumab-EPAR-product-information.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "Light chain AL amyloidosis DARZALEX is",
+          "sha256": "e216e88ee46bb337d169f9bc653f53839d5060186a0ef85a329a71b472f05d43"
+        }
+      ]
+    },
+    "study/95s/row/6f9122b110532891ced6@6f9122b110532891ced606d8aebe46c94e4c94ec8f983ba2cc01a75fda6cc8cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 839",
+      "firstSix": "All phases 400 mg daily See",
+      "sha256": "a6ebc85b0bc53a7b8db3184ae9a34315ac3de1d029ef657d898e2caf1d86f6ff",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 568",
+          "firstSix": "TABLE 78-7 Molecularly Targeted Agents DRUG",
+          "sha256": "2eae84242e39e710c2c4d32b15244c9d28e1f99731a7c2c5b17ffb8c3fc5ddbb"
+        }
+      ]
+    },
+    "study/95s/row/4b7136bd7bcfcc9aa4c3@d5e45a62d7f978b1b41c9c19fdec189aca9cdad0fcbe623c829c948c79321c82": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "TABLE 116-1 Diagnostic Criteria for Multiple",
+      "sha256": "38ea363c9320b08b889a56df80079b99745516cc644f6e884b6944b444cf33a9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1503",
+          "firstSix": "30 g/L with bone marrow plasma",
+          "sha256": "a91d3c5fd0ba8c865c31d2e5e56037fc41b034f15de94f649853a5c20f261a53"
+        }
+      ]
+    },
+    "study/95s/sentence/b92ed542ab3005e2ea1d@b92ed542ab3005e2ea1dbe87324b587d1a08b14169701e5a84b240fb1b221dd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "SCORE 0 0.5 1.0 1.5 2.0",
+      "sha256": "13fc12a886fc81d32982830f23888b8710f0012e1d38230d406b8b155ceedc52"
+    },
+    "study/95s/row/5b8f4d27cb9d76dc1a1e@acafaa30ea6f231994151742a1fc4b45e88193f0e04e74f6fe96604e8c9768d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 826",
+      "firstSix": "Similarly core binding factor CBF AML",
+      "sha256": "7192135121f1f0383f89b8157c4ec70224ce21b4cf995b679979fa933b4c347d"
+    },
+    "study/95s/sentence/f376d07d07db3e407f06@f376d07d07db3e407f06714b014cb84bf2d251e7a7140f4cf294a6ad8fc3ae80": {
+      "source": "guidelines/EMA-Reblozyl-luspatercept-EPAR-product-information.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Reblozyl",
+      "sha256": "89f355187eade9f31a848053ceec6604da511f5c80b79cd2af116865229264f4",
+      "also": [
+        {
+          "source": "guidelines/PubMed-39038479-DellaPorta-2024-COMMANDS-luspatercept-MDS-abstract.xml",
+          "locator": "section: INTERPRETATION",
+          "firstSix": "Luspatercept represents a new standard of",
+          "sha256": "a6fdd7cd13a94953ba6a856e34eecbb6cd3de7a4de8abdc209b9ae19a7147f83"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1485",
+          "firstSix": "A subcutaneously administered recombinant fusion protein",
+          "sha256": "1fd3e355202a7896487c2200fe5b1ba7cf80c345a607fbe7d374e393f0cfe868"
+        }
+      ]
+    },
+    "study/95s/sentence/4f017a7d6c44068c3d2d@4f017a7d6c44068c3d2d7b13ba1a81459dc6882f0fc5faf83358abb42915b142": {
+      "source": "guidelines/EMA-Darzalex-daratumumab-EPAR-product-information.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "34 Smouldering multiple myeloma DARZALEX as",
+      "sha256": "4caffbdb12f4e4d42d84b50ceb98c9f54c4a2d882316edc4b72573f43a4eaf19",
+      "also": [
+        {
+          "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Currently a watch and wait approach",
+          "sha256": "44c475ff49d95e705e05eddd6e639cf1a1f796e48d7f667fd5e28c7a86cb4fd5"
+        }
+      ]
+    },
+    "study/95s/sentence/84ae54dd881a1ba33b3c@84ae54dd881a1ba33b3cbb6a6a2f0706c7cfbf3a1b074079f78c23f48325199c": {
+      "source": "guidelines/PubMed-39413375-Herrera-2024-SWOG-S1826-nivolumab-AVD-HL-abstract.xml",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "N AVD resulted in longer progression-free",
+      "sha256": "52d232b0ed04bdb6ef0cce01b8c14942f713452f21fb26138e8f2f1508e000ce",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 870",
+          "firstSix": "A multicenter randomized trial comparing brentuximab-AVD",
+          "sha256": "6e5483ebc02974ba64e5a39e2a154fe488a423d72574c11c4fc0c78114c5a533"
+        }
+      ]
+    },
+    "study/95s/sentence/a1378ccc0d756247b752@a1378ccc0d756247b752143e9b8c018874ee740a2159debf7f1d98dbbfda6caa": {
+      "source": "Harrison 22e",
+      "locator": "p. 826",
+      "firstSix": "It is increasingly understood that genetic",
+      "sha256": "4c56faee36558aa04b6ef0ef55a766474c8a355ca8f1d0843cc61e9aee8b5af8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 826",
+          "firstSix": "Cases with 20 blasts that are",
+          "sha256": "0e7d9709e70bcc32209de6d0f4ecb94876a28a74fd453fe0c70c2b1dad12de5c"
+        }
+      ]
+    },
+    "study/95s/sentence/80884e5481188efcbea4@80884e5481188efcbea40c198c9d04cd45558e0a2a25f8c47eb9155af43eaf10": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "A nonproductive cough may be an",
+      "sha256": "73c203eca8596b7c3af2ea0ee4d07c977578467bbab5e297924906f832381cbb",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-bleomycin-6824b1e1-openFDA.json",
+          "locator": "section: adverse_reactions",
+          "firstSix": "The earliest symptom associated with bleomycin",
+          "sha256": "5de5a05f5c8a575708e7a02a647370b502a21cec3291c9b9f2eea9e15d0e6f5e"
+        }
+      ]
+    },
+    "study/95s/sentence/21ab3c769260d2ab42bd@3c340a6bfd3eec4ca382b40a3deae3fda4b40addc3e72e83c6fb988a95f8d1ad": {
+      "source": "guidelines/PMC12804256-2026-prophylactic-platelet-transfusion-thresholds-fulltext.json",
+      "locator": "section: Current evidence for prophylactic platelet transfusion",
+      "firstSix": "These include transfusions at platelet counts",
+      "sha256": "d473e2810f6781172d22e7779e1f8ea3d9a2ec431557c3c91851f782d3187ee0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 832",
+          "firstSix": "Platelet transfusions should be given as",
+          "sha256": "dddd6855fcae2427012da21a91a56d805ce6acddb00d6acf7a597dad67abad9b"
+        }
+      ]
+    },
+    "study/95s/sentence/88e7840fcb4d1bee5e2b@ac9a00e4b12e2f1fff7f26b8b5b5cf3fb2f2c0d32a6ae7a78213d6c49c6f51bb": {
+      "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dose Adjustments for Hematologic Toxicities During",
+      "sha256": "1c182d419d9a4405d482503e4a3019a55458a8f61eba3c465573b5fa86e1b498"
+    },
+    "study/95s/sentence/e6228d4fb9ee99359fdf@e6228d4fb9ee99359fdf79682da69b59b8e9d970beac410ee6a2ca05fd6bb46b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "It coexists with multiple myeloma in",
+      "sha256": "5cad8af34c517bc0b2e075df3d5e33c73bc2d76e83203ca300dba18cdcace186"
+    },
+    "study/95s/sentence/70cb79aa26212c29c19f@70cb79aa26212c29c19f0c0fb27e4504c1cb64f971e084e9a38e578b4c66ba7b": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "The HER2/neu receptor overexpressed on epithelial",
+      "sha256": "b2929ade15236537fd2c3e898b4dc2def94d91f8617b14f8eb396ce42999e984",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 559",
+          "firstSix": "STROMA-DIRECTED ANTIBODIES FIG 78-4 The anti",
+          "sha256": "daced53613ed15daf8abaf9ab6bb266a0b5fa6dfbed8eabaec09e02c85e90902"
+        }
+      ]
+    },
+    "study/95s/row/41150803d344b1fb5781@a3d2cc04b83b3f555ba30be1799c60193026c6cbc0c412f6eab5df8cefdb38e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 893",
+      "firstSix": "A distinct MYD88 L265P somatic mutation",
+      "sha256": "069f1bbd3ea39c46442204579828ba0450dceea9d9ea4d7b35b860ce8425b585"
+    },
+    "study/95s/sentence/05355740b8b58e8a71ac@05355740b8b58e8a71ac746f5f058842c6670f6ed84e99abea2f2085ea405b83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "TABLE 95-10 REVISED STAGING SYSTEM FOR",
+      "sha256": "ff57e1b4c3b8799246994c7166f4bc9a80f4890db638d79c7afddde8af398032",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1495",
+          "firstSix": "The most salient changes included formal",
+          "sha256": "c59f3840342547e1e8e35501f34692bb799d8dc353aa82c057fb9cbbeb852676"
+        }
+      ]
+    },
+    "study/95s/sentence/3945e1a83063b7c9eb0c@3945e1a83063b7c9eb0c5a83ed75603c80b19674fc62c296cc6cd13ef2d22e96": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "איזה מהבאים מתאר קשר נכון בין",
+      "sha256": "aef1e9eb59e0db45e00be2623ce4e307e1c331f008a26dcd3642fe96b07ca163"
+    },
+    "study/95s/row/a642cf9fa53849cb691b@a642cf9fa53849cb691b59d2567f97f1ab2b99444f16e2972751af1c0b6d6ae5": {
+      "source": "Harrison 22e",
+      "locator": "p. 804",
+      "firstSix": "The shortage of GPI is due",
+      "sha256": "1e9c74e65d4702a661e1bf7477dc98202151358f1cf0840a16302bf802a342ff"
+    },
+    "study/95s/sentence/1e853d34f68a204bec2a@1e853d34f68a204bec2aa5b1f4cc0714fa799414d5f43d892854be820b1781ac": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The recommended dose of Prolia is",
+      "sha256": "cea3585fe0e050dd15284658f08b73d501855de54c3a2b94ebafa0d1b585940c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 774",
+          "firstSix": "maximum of 24 months Postmenopausal women",
+          "sha256": "c23f2a9f0bb233e4176c4a95dc2d2d3dfd84d3f0bc80cdecd4bb8a32ea34c816"
+        }
+      ]
+    },
+    "study/95s/sentence/79c686dd3b69f4b7c5ba@79c686dd3b69f4b7c5ba3249982b6c7d9044aec96232d0e9dbb180548b5dbbdb": {
+      "source": "Harrison 22e",
+      "locator": "p. 890",
+      "firstSix": "Patients with solitary bone plasmacytomas and",
+      "sha256": "b4dcf62b41080255a344992ac3858caae099f52f4ab7ff10a135b0995eb222de",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1506",
+          "firstSix": "Management Nonpharmacologic The treatment for solitary",
+          "sha256": "bb4d920b1873536eeca6516b19ce1596ffc85c064f08103b86a0aee6c14a85bc"
+        }
+      ]
+    },
+    "study/95s/sentence/2610ce4c7dcc7b3e4ede@2610ce4c7dcc7b3e4ede274ef626274113dd67e62d27250d55aef507a6369646": {
+      "source": "Harrison 22e",
+      "locator": "p. 814",
+      "firstSix": "The bone marrow shows red cell",
+      "sha256": "4106803beda0dda38bf16953ca8ffa17393a676f32292e212d931230202f7174"
+    },
+    "study/95s/row/568e67513d43e437ed27@34203133ee70f8667bcdb234e3dbd4e123108f319e096497395ca5018b2cc975": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "However with use of reducedintensity conditioning",
+      "sha256": "a37276d4097b41a2bade0d0945715d4ea111d66aacf21b53e0cd8f9aa754eca6"
+    },
+    "study/95s/sentence/0074b07814708462e911@0074b07814708462e9117a10cad059b715eea557453f4c8528364400d486b526": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Effective non-chemotherapy regimens extend therapeutic options",
+      "sha256": "49c1f9c3c02e830239178c122d435f04643ac38da74cf839985811d4c421be75"
+    },
+    "study/95s/sentence/917671b389bb3698f17c@105cf22c4caa3d4c89dc726e99da5c89545190db33620d1b36fdb3d80142f6e3": {
+      "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dose Adjustments for Hematologic Toxicities During",
+      "sha256": "1c182d419d9a4405d482503e4a3019a55458a8f61eba3c465573b5fa86e1b498"
+    },
+    "study/95s/sentence/49d7a4373bf41d293822@49d7a4373bf41d2938225695f7db445651d3d84d0c6110e4665b304bf7b35f29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "The revised IPSS is commonly used",
+      "sha256": "6483d081749a77e2213300a5dc347a6c48fafd29a27af41ccdaf2807eeba452d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1484",
+          "firstSix": "The International Prognostic Scoring System IPSS",
+          "sha256": "b234d079c8fa5a1cfe0a2551c11550dec6eaa342426c90fd1a76b68dc1d73a73"
+        }
+      ]
+    },
+    "study/95s/row/0c416cb609b26546c282@0c416cb609b26546c282d7a0f7b7aebf821937e3e0f407d3c29f1a71f1c07243": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "ANTI-TUMOR CELL ANTIBODIES FIG 78-4 Humanized",
+      "sha256": "f0dd866c4c4489e0659de84bd59776f7b0858167f05efd02db8e0f341c8196d6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 852",
+          "firstSix": "In CLL this will reveal the",
+          "sha256": "6e1d2271f1c02342356b4a4dd88f4e7241c16c4f7f68843795c26c5c5afd6123"
+        }
+      ]
+    },
+    "study/95s/sentence/8f432f62a401ef5875e2@8f432f62a401ef5875e2c5aae4692b0c785bd0bcf84ce4ed1245bda5a868e224": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "Clonal bone marrow plasma cell percentagea",
+      "sha256": "a5addaadfaef42c8d102b99bc4b2f860a037641695118b19608a1938a8321301"
+    },
+    "study/95s/row/a6797475310c6c0f0817@a6797475310c6c0f08177569a7afc66fa960e14b6f586e1e3c49f3211f4edc1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "Another advance for older adults is",
+      "sha256": "96e9db34b8d95109cf3186eaf58d80cf06ac1ab05b6aff3aff1b9c7da2383e55"
+    },
+    "study/95s/row/568e67513d43e437ed27@4f0be34aaf8098f64f62e173017183cb9e07d6307e0b0281c37a26ce99bf6ef9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Higher-intensity therapy such as allogeneic stem",
+      "sha256": "057308668ff4c1c87085b7c634fe1de8367cce72aa7732846b25bb2b4482192a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1486",
+          "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
+          "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1486",
+          "firstSix": "However with use of reducedintensity conditioning",
+          "sha256": "a37276d4097b41a2bade0d0945715d4ea111d66aacf21b53e0cd8f9aa754eca6"
+        }
+      ]
+    },
+    "study/95s/row/cc868058cc6564cd883b@cc868058cc6564cd883b13ecf0657acfc6cac4677b6fc3e55e2cfb3382559d92": {
+      "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Denosumab is a reasonable option but",
+      "sha256": "cd28814ba83d12f3484554d73f3474127a204d332a407d1912801cdb986bbaf3",
+      "also": [
+        {
+          "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "However in this study patients who",
+          "sha256": "6e93e6a044cd995f2d5e9f4c80652a090a63e78110576ee9d544610cc1b982dd"
+        },
+        {
+          "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "3 Prevention of skeletal related events",
+          "sha256": "3b2753f29997c39fa24aa9675cc316f01eeacbd5c3d7fd6948b4765da70157ba"
+        }
+      ]
+    },
+    "study/95s/sentence/fdcb9691802192b89fe6@fdcb9691802192b89fe66a2fe2014e00524e54ab0aad6554f4cfe36a270ebd50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "One must acknowledge however that bone",
+      "sha256": "01f30036b7703edbc0ef72390f786d30659819772e12bb606a73e5f515336f0b"
+    },
+    "study/95s/row/f586906ff7b546004ab9@b19cfd8f39cce272f11729b9d6d1792a4723d8772dddaa1e4ec2cc1b3aca56f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
+      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 888",
+          "firstSix": "Clonal bone marrow plasma cell percentagea",
+          "sha256": "a5addaadfaef42c8d102b99bc4b2f860a037641695118b19608a1938a8321301"
+        }
+      ]
+    },
+    "study/95s/sentence/7a7826385de7e4f02ed4@7a7826385de7e4f02ed4b1940dc1b160b2e6d53202cc295f9017410aa889e81f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "At least one of the following",
+      "sha256": "fe56d531f1f17f475f4b94c54a8f6430e7af8f555205f6fb67a472cfbb148e1e"
+    },
+    "study/95s/sentence/8086eb3ade46785e2396@8086eb3ade46785e23962de17bd7c22750aa6e3df70d162217a4d5eec654bdc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "SCORE 0 0.5 1.0 1.5 2.0",
+      "sha256": "13fc12a886fc81d32982830f23888b8710f0012e1d38230d406b8b155ceedc52",
+      "also": [
+        {
+          "source": "guidelines/PMC4425443-Greenberg-2012-Blood-IPSS-R-MDS-abstract-only.xml",
+          "locator": "section: Abstract",
+          "firstSix": "Bone marrow cytogenetics marrow blast percentage",
+          "sha256": "31b78607805b919f6b47bfbabf2dbfbc8650523382d2bb62af944b1b045dfd24"
+        }
+      ]
+    },
+    "study/95s/row/683fbb0e9232a267f3f9@683fbb0e9232a267f3f9638a36c0f8916d158f40a91dd405b05fa5e35f910a86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "Leukocytosis alone stage 0 does not",
+          "sha256": "580201dac97113d3198a6b2581805419b1b84b119e4af87dfad55fea1a82f0fc"
+        }
+      ]
+    },
+    "study/95s/sentence/dedcfa57d9eb24f613a7@dedcfa57d9eb24f613a79ba44d8771ae58cfce2af6142f4fcd9bebc03f80f42f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "TABLE 95-10 REVISED STAGING SYSTEM FOR",
+      "sha256": "ff57e1b4c3b8799246994c7166f4bc9a80f4890db638d79c7afddde8af398032"
+    },
+    "study/95s/sentence/163dc17679ef50da5f1c@163dc17679ef50da5f1cac71c159d192021cdd6dac8da181d49e919cb581ff6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "TABLE 95-10 REVISED STAGING SYSTEM FOR",
+      "sha256": "ff57e1b4c3b8799246994c7166f4bc9a80f4890db638d79c7afddde8af398032"
+    },
+    "study/95s/sentence/48bb2fe3e56acd0aa59e@48bb2fe3e56acd0aa59e2e9ea459dc784e35cb4265b48b5121b5f2ec8c227581": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "TABLE 95-10 REVISED STAGING SYSTEM FOR",
+      "sha256": "ff57e1b4c3b8799246994c7166f4bc9a80f4890db638d79c7afddde8af398032"
+    },
+    "study/95s/sentence/c8916ade9ab72d2eb8df@c8916ade9ab72d2eb8dfa8131defb0de84e656ae30481c7b738b305ff4a96aed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "TABLE 95-10 REVISED STAGING SYSTEM FOR",
+      "sha256": "ff57e1b4c3b8799246994c7166f4bc9a80f4890db638d79c7afddde8af398032"
+    },
+    "study/95s/row/31a6d0caf797a47ef14a@31a6d0caf797a47ef14ac4b4516bc6b46c20a16a396f7f7c29f5d288fdd51331": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "Treatment with systemic therapy or local",
+          "sha256": "e4eea0ab3e6bcb05f11b8120bb0514944ed38458cb5e3a0e2a3b3f547701d051"
+        }
+      ]
+    },
+    "study/95s/row/2f2f6599f558fb1264ee@0370d47d0c9aaa6b812d812e62d2504f34f41a8aa67785e1104d31c1f97173cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "In contrast patients with stage III",
+          "sha256": "17cdc659c43a7236246877ca6e134ddc484096e912eb0a98faa75db0b459c3b6"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 854",
+          "firstSix": "TABLE 112-3 Staging of CLL Low",
+          "sha256": "f56e243e79fcd6161ba20a6b06273fe3474125056b3da49bb40e8b9c1e75cdc7"
+        }
+      ]
+    },
+    "study/95s/sentence/601d68d716f4a269451c@601d68d716f4a269451ca10257478e3e6d8ded27974e11741fc0b0ac6faa68d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "Clinically transformation is often heralded by",
+      "sha256": "c36bb865f0cd014ad4acc13af4be3e5c924016d5198e32981079d99b9d64ae75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1500",
+          "firstSix": "LDH increased Ki67 and higher standardized",
+          "sha256": "bf46143579a2afc2114456b60f3f2dc41d3e024e3877a4cebb3ebbf31772c27f"
+        }
+      ]
+    },
+    "study/95s/row/63c1fbcfa640add638ec@63c1fbcfa640add638ec791d7357dff936d99f586ab1edbd1260c67f8aed96a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "These agents differ from the vinca",
+      "sha256": "7f39e17e2d5f73b3f70b7b1d7f82a5119f505e8714b09dcdd41d22d1b3479105",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 565",
+          "firstSix": "Mitotic Spindle Inhibitors Microtubules form the",
+          "sha256": "90b1241f6ec4ab98f7b9aeae064beaae515cab809e7f06d3dc16e5f185c7f9f9"
+        }
+      ]
+    },
+    "study/95s/sentence/2a4cafd8e72ad1dd7bc1@2a4cafd8e72ad1dd7bc109fd84c832e8851a524ff5c9aad32ccc1ae46cff521b": {
+      "source": "guidelines/EMA-Tibsovo-ivosidenib-EPAR-product-information.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Tibsovo",
+      "sha256": "05d0301d2c2e8263a3d068600fd24b01771cb1593962bc806a98e8946799f2bf"
+    },
+    "study/95s/sentence/22f8920d7a37339a46e7@22f8920d7a37339a46e73fe9de4f2ffddf3daca33792c6df8e5bab9f9af45431": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1492",
+      "firstSix": "Clinical characteristics of lymphomas include B",
+      "sha256": "cee8abe0004dc35b19d6abce4c805a753a12848493e71031540259c13c57febc"
+    },
+    "study/95s/sentence/d81f60972e65e2ec56e5@d81f60972e65e2ec56e5d7f87302f1f6fe48c46b4f089074e3dbb37bc5a14aac": {
+      "source": "Harrison 22e",
+      "locator": "p. 855",
+      "firstSix": "Unlike BTK inhibitors which are continuously",
+      "sha256": "03dc113e4160f616da122ea850cd7f4c804768b726f9267a7cfefc583937e786"
+    },
+    "study/95s/sentence/060dacb95835db26f916@060dacb95835db26f9168ed78ffc9c2c7d6fdca81d019fc525635dd3a7919755": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1487",
+      "firstSix": "Peripheral blood findings range from pancytopenia",
+      "sha256": "b5287dec86c8848858761892b2c1f45347163a5f5eeac250e4e2a0a15e944256"
+    },
+    "study/95s/row/568e67513d43e437ed27@4e690c004ad7a0b1467537b4a38abbfdcc276e1fda726eb43cf15681cf7570e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
+      "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1486",
+          "firstSix": "However with use of reducedintensity conditioning",
+          "sha256": "a37276d4097b41a2bade0d0945715d4ea111d66aacf21b53e0cd8f9aa754eca6"
+        }
+      ]
+    },
+    "study/95s/sentence/db0bee90d92177fa9652@db0bee90d92177fa96522d6d44627ca1ceff34562ba5350ed52d1565cd870652": {
+      "source": "Harrison 22e",
+      "locator": "p. 860",
+      "firstSix": "Table 113-4 presents the most common",
+      "sha256": "1d31761c19800389fc446da59676e45d2fd3b57a73fa080096a66701e436864e"
+    },
+    "study/95s/sentence/a2d6520379dd78a1c780@a2d6520379dd78a1c78094cd19759b6f664ad73709c305bfe62b22e6648c9b75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1480",
+      "firstSix": "Evaluation of Anemia Initial work-up for",
+      "sha256": "8811951e7fff6489885cbcbb4337a28168e5432f58a06689f299d03fb39a3fb7"
+    },
+    "study/95s/sentence/71708500a918b4bbfdc9@71708500a918b4bbfdc95909246d16bfe6df4877bb9d8bd8bf7a66d4154a1a6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 887",
+      "firstSix": "Non-IgG subtype abnormal kappa/lambda free light",
+      "sha256": "0df4675cfbaf6303bbeae6b2eef9f337afa7df129f503d1418a52ad924243a86",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 887",
+          "firstSix": "Absence of all three features predicts",
+          "sha256": "752062407e4432f5e860b677b6a8655d242892df873b166db05f371f7bf54a91"
+        }
+      ]
+    },
+    "study/95s/sentence/07dbeafdec8f94bcccaf@07dbeafdec8f94bcccafc068f277ac7281dbca66ac9ba517b5f12102c1e50db8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "Classic findings on the peripheral smear",
+      "sha256": "1c00abb5070190d202139c0aa1eb344aa675a812d6fae030bc314565334e98d1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "Leukostasis associated with high circulating blast",
+          "sha256": "014782e22abf54316619800644b2c653421cdeb0c1138f2aeb24dbd047df8724"
+        }
+      ]
+    },
+    "study/95s/sentence/544c47c978a0d0faab38@544c47c978a0d0faab3817f1e4b4b8dbadbd18f7d853fdf402adc49bb84b06d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 855",
+      "firstSix": "Two trials performed in relapsed/refractory CLL",
+      "sha256": "9daadebe929993ffe4d82f12d5f0511f738c3ab8bc94a186807a85725842ec66"
+    },
+    "study/95s/sentence/438f9aa8324393280363@438f9aa8324393280363accea79eec86191b86f6b0e544f87d9935e063ec1af4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1498",
+      "firstSix": "The complications of cytokine release syndrome",
+      "sha256": "ad1b618205e1f6239e17d1451d0267418fb8238f4a21569f684bdc0d2f05eafe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1498",
+          "firstSix": "This often manifests as systemic signs",
+          "sha256": "7631675cc0b0ec0aa981afee0f62d2743966191ce11ca7626b52ae99e9010e7c"
+        }
+      ]
+    },
+    "study/95s/sentence/f91353127dc3e5c99964@f91353127dc3e5c999642c6b5792ac67c6630d405ebf03c443072c1eab742e8b": {
+      "source": "guidelines/PMC4425443-Greenberg-2012-Blood-IPSS-R-MDS-abstract-only.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Patient age performance status serum ferritin",
+      "sha256": "f30fc2513f67bde6b95ba8c5497a2660a8aa3f91e12ab4ec960d66f8b59d5b73"
+    },
+    "study/95s/sentence/e72de372702cd6a9e960@e72de372702cd6a9e960947159012cd5568634741ebb879d7eeb9cbe8a7be67f": {
+      "source": "Harrison 22e",
+      "locator": "p. 896",
+      "firstSix": "Clinical suspicion unexplained nephropathy cardiomyopathy neuropathy",
+      "sha256": "f6c4830d5235c82bc77b678213048327137ed746de8ae48911522d0bbb342dc9"
+    },
+    "study/95s/sentence/5095ae2c72d127ebdc50@5095ae2c72d127ebdc502f76c6d1eb296a3269036b1c260a1619915e9aad01ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "Supportive care aimed at controlling symptoms",
+      "sha256": "d6f7c41dddcf5060b7bc94319092904484d2da4857ae2d3661ed6dc89040d0e0"
+    },
+    "study/95s/sentence/19db144f052b9624affd@19db144f052b9624affd11843b5ba476b09fcff4c9280ce350789c66f4a0ca2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "At least one of the following",
+      "sha256": "fe56d531f1f17f475f4b94c54a8f6430e7af8f555205f6fb67a472cfbb148e1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1499",
+          "firstSix": "TABLE 95-13 INDICATIONS FOR THERAPY IN",
+          "sha256": "0262b207df519ef86a035d39b696d8c48d36b3678b8065ddccc961dc1ec0dabe"
+        }
+      ]
+    },
+    "study/95s/sentence/bca29496e60038bc6a05@bca29496e60038bc6a05b368f5f549d67e1350ae0e3d0e9a1f71c59a30590271": {
+      "source": "Harrison 22e",
+      "locator": "p. 863",
+      "firstSix": "The randomized ZUMA-7 and TRANSFORM studies",
+      "sha256": "22e8400ccb737aa04173a3d8886fa485d3e88fbca10279dda9dcec71705a4da4"
+    },
+    "study/95s/row/639c8062f3251243aebc@639c8062f3251243aebcddffef5004caf89c161f8f69da53b7d5a0f2d18ac3d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "The HER2/neu receptor overexpressed on epithelial",
+      "sha256": "b2929ade15236537fd2c3e898b4dc2def94d91f8617b14f8eb396ce42999e984"
+    },
+    "study/95s/row/1f1e1b3068105200c023@1f1e1b3068105200c0236c6b834b85be10bed6b548fb6f4745aa155955fbcba3": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "In contrast to anthracyclines cardiotoxicity is",
+      "sha256": "fee616f4c694ff081b574f80d668028b430cdfd0d89fdf2ebddd49f8fc103ddd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 754",
+          "firstSix": "Inhibitors of the human epidermal growth",
+          "sha256": "98190f4775424058b6731c00af969d0ddf543646d25b34cf174596ddcf66d483"
+        }
+      ]
+    },
+    "study/95s/sentence/0f3c184c8bb1038deea7@0f3c184c8bb1038deea76388cb65d834787321a3f1e77e21ce4d383426a88c7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "This subtype of AML should be",
+      "sha256": "f0cc382a13b532bf132c1117cfdc18b1f36e13e80937329a5b41b0c011993009"
+    },
+    "study/95s/sentence/e955622fcb018650b30a@e955622fcb018650b30af409c752420aa3289509faa13a927a91fe6701ac90db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1492",
+      "firstSix": "All of the autoimmune complications are",
+      "sha256": "3ed232f563d017f4986cbc048b23598212a205efc49af7a51993cf7cf51f9aa2"
+    },
+    "study/95s/row/7052dd54e4c7ebb2aaf5@1b2a6041446b952a57f0536890d916b8bff128b8b70d2d697b9ad3aedf78b0e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "Recently the addition of the BCL-2",
+      "sha256": "59a2df59ed2318225865782e7d64fae6e7a14fe86229f8b3a9f3f1eaa17f2de0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1488",
+          "firstSix": "In the registration trial which defined",
+          "sha256": "07b32f114d7a1c31b891b3bcccb707b0e721563ab2a42f97d91d313726bcdd18"
+        },
+        {
+          "source": "guidelines/PubMed-32786187-DiNardo-2020-VIALE-A-venetoclax-azacitidine-AML-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "We randomly assigned previously untreated patients",
+          "sha256": "9406e8325027f58e6a6c8268f239dcbeb778f3602e069510707597a33eb9e67c"
+        }
+      ]
+    },
+    "study/95s/sentence/d746a9b61cb0c51cf3ef@d746a9b61cb0c51cf3ef10a6dba143a86c560964422cd7ad63da093d8b71780f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
+      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
+    },
+    "study/95s/sentence/87d6fb68a288ed966078@87d6fb68a288ed9660782852527be3131e92376080835832c64ce5900762f6cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "Risk of transformation Up to half",
+      "sha256": "b50e33d59775b74fe1d93a9d8e9e0389ba8a7052d6723904d5a5b8adc867b0ba",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 865",
+          "firstSix": "Patients with FL have a high",
+          "sha256": "2c1ae8221cb9509300f1480c4835451bc7db4b943846b0e5483120dcba0c259e"
+        }
+      ]
+    },
+    "study/95s/sentence/b474b76b91dbdf17bcaf@b474b76b91dbdf17bcaf7e92390559a4c9763b2966ca865e70cc53fb6e871fa8": {
+      "source": "Harrison 22e",
+      "locator": "p. 816",
+      "firstSix": "MDS with coexisting inflammatory disease including",
+      "sha256": "bb097215736568f615fc074c29397a863703603e6688dec3f6fd90aa95afeaf7"
+    },
+    "study/95s/row/d012a9e5dc901170bfee@5c7ebbd18c93dfa2d7877b0a5e26bce527ba717aaa4f350d953aae4bab9f7082": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "Roughly 10 of patients with DLBCL",
+      "sha256": "eb179e9f92b049bb5bbea6e0f527bc5ea9208da1914d219e2c830d8489a43062"
+    },
+    "study/95s/sentence/dcb1c723a90806f0a969@dcb1c723a90806f0a969784d923581f45f06ad09c3f5ba0936e9306eddb1f30e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
+      "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
+    },
+    "study/95s/row/98c2af3ed5b4caaf5b0f@98c2af3ed5b4caaf5b0f0790d0a4a04a6c827fcf70d9ce11efcecf677ef7ae6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "In the older individual although grade",
+      "sha256": "84969699131056f3ff1b3db7be6d27370501c2a18260a2ba89c35b02701e9f03",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1497",
+          "firstSix": "Pharmacologic Considerations for Older NHL Patients",
+          "sha256": "6c6c96d9af5a49a861614721986c071c6dcefe4b8651c1eea29762b95bd91a2b"
+        }
+      ]
+    },
+    "study/95s/sentence/d837cab84678999ec324@d837cab84678999ec324f6b957e7ee6cfd814f8d0d3504b843e280452c2a2f99": {
+      "source": "Harrison 22e",
+      "locator": "p. 855",
+      "firstSix": "Noncovalent Inhibitors of BTK Despite the",
+      "sha256": "b71af16b9578db74b0b937ac48c73ee08caa8f657070c51a524d5a7c4af38ba7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 856",
+          "firstSix": "have been developed to overcome this",
+          "sha256": "c267a134424940a8db69b861d0d9a7dd7db8241bfbe15d6b45978b7ff3d31dcd"
+        },
+        {
+          "source": "guidelines/EMA-Jaypirca-pirtobrutinib-EPAR-product-information.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Jaypirca as monotherapy is indicated for",
+          "sha256": "41495ce1aa59e1c97b7cb002f8dbbcdadad5730c319258470e5d6598c20fa341"
+        }
+      ]
+    },
+    "study/95s/sentence/19f41c8b8221d764d73c@19f41c8b8221d764d73cc0b08b2bbba74b1ce5378e8579b0ea918058a334a94e": {
+      "source": "Harrison 22e",
+      "locator": "p. 767",
+      "firstSix": "TABLE 102-3 Laboratory Biomarkers for Differential",
+      "sha256": "12aef4d90983c35726dc0b7a9ec4896a89ea0b9e758707ff0989d02a945b6279"
+    },
+    "study/95s/sentence/6fccb108056f726ea318@6fccb108056f726ea31822a732395d240c0b34a0211992ef49d00b11e0468598": {
+      "source": "Harrison 22e",
+      "locator": "p. 841",
+      "firstSix": "T315I mutations require therapy with ponatinib",
+      "sha256": "e7a0870bdb16c62aeff763735592000e82d69cb74cb58e63e6974aac88f0a3eb"
+    },
+    "study/95s/sentence/889d9f65075b543eb0a1@889d9f65075b543eb0a1233a87ac6978c39226ef1f270659ab7378822a855e5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 863",
+      "firstSix": "The combination of R-CHP R-CHOP without",
+      "sha256": "acbdfe1eb67072357f213945fc6a8d8f339178033c1b976254f0b0231d16cca5"
+    },
+    "study/95s/sentence/0e2f1c23d3e06e761750@0e2f1c23d3e06e761750bc71850dcaba09c70d0de878d519b0c0062a8d770386": {
+      "source": "guidelines/PMC9252913-WHO-2022-myeloid-fulltext.xml",
+      "locator": "section: Clonal haematopoiesis",
+      "firstSix": "Clonal cytopenia of undetermined significance CCUS",
+      "sha256": "136975e108fc627edc0c3a22f617802cb236689a6699e53843a42f21a0b166f7"
+    },
+    "study/95s/sentence/449af8f530fd4c3ecfed@449af8f530fd4c3ecfedb2c235e8291a50206f58812e1ddcb8ca34e626f0e126": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "Examination may reveal periorbital purpura macroglossia",
+      "sha256": "0facf52ea547a24040f4e09bd2739236d143ec804f30f4a141c97e2c4b0529bb"
+    },
+    "study/95s/sentence/f0d6ffd909cb99de4581@f0d6ffd909cb99de45815407270b7f2aa93cbdbf03cdae8063c9f7a303fb39e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1493",
+      "firstSix": "Dysregulation of the immune system may",
+      "sha256": "5383ff3e678242d77c991a4946d4b714963b38905b7b10b16289c6258927f44c"
+    },
+    "study/95s/sentence/671d63b4d61ba496ebef@671d63b4d61ba496ebef37278bb9a27dcb5b93d6c543f4d271e597b75d671de3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "Evaluation History may reveal fatigue dyspnea",
+      "sha256": "693681468a372badbc17f87ec9c50cb227863a5644f48121b31912cb1996dbb8"
+    },
+    "study/95s/sentence/f06b658bf0a64a08c6c9@f06b658bf0a64a08c6c914e3df3fffbb9be8047509bf93737a3a12672d26a2aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "At least one of the following",
+      "sha256": "fe56d531f1f17f475f4b94c54a8f6430e7af8f555205f6fb67a472cfbb148e1e"
+    },
+    "study/95s/sentence/d88d27197ae1778e0296@d88d27197ae1778e02963b0e9f3058ff0ba41019375ebe7c18c4b279210287d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1493",
+      "firstSix": "Dysregulation of the immune system may",
+      "sha256": "5383ff3e678242d77c991a4946d4b714963b38905b7b10b16289c6258927f44c"
+    },
+    "study/95s/sentence/05a0413e72c2ed1c3a94@05a0413e72c2ed1c3a941e2b6be96ace505ce87c6995023d099d10bb60d68706": {
+      "source": "Harrison 22e",
+      "locator": "p. 897",
+      "firstSix": "Renal amyloidosis usually manifests as proteinuria",
+      "sha256": "4bc429d8cab8b32348e8114d23be3694681b15a65252e51b97b3053751058243",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1506",
+          "firstSix": "A 24-hour urine collection for electrophoresis",
+          "sha256": "701c876968d6db828986061e7b874d6d50ff8d23c5c57091f85d7e4d8dc5d151"
+        }
+      ]
+    },
+    "study/95s/sentence/665b3adbc3f3f5d4a8f6@665b3adbc3f3f5d4a8f64bff353e57bf637a102a47ec53645f3f17291f651606": {
+      "source": "Harrison 22e",
+      "locator": "p. 836",
+      "firstSix": "Molecular events associated with transformation include",
+      "sha256": "d29758708861874d323d74276ea28b2ef2d14313a7969416c4bf3636fe87061e"
+    },
+    "study/95s/sentence/8f168ca3faca583ce521@8f168ca3faca583ce521c7f07ecf21bfc10950b81b77e98c7d2e7456f7dfb191": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "Examination may reveal periorbital purpura macroglossia",
+      "sha256": "0facf52ea547a24040f4e09bd2739236d143ec804f30f4a141c97e2c4b0529bb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 896",
+          "firstSix": "Clinical suspicion unexplained nephropathy cardiomyopathy neuropathy",
+          "sha256": "f6c4830d5235c82bc77b678213048327137ed746de8ae48911522d0bbb342dc9"
+        }
+      ]
+    },
+    "study/95s/sentence/8387d78a04adf7be32d2@8387d78a04adf7be32d2fa4266b07fce21261852f6b616c36589d85e8a8dc7bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "At least one of the following",
+      "sha256": "fe56d531f1f17f475f4b94c54a8f6430e7af8f555205f6fb67a472cfbb148e1e"
+    },
+    "study/95s/row/7052dd54e4c7ebb2aaf5@3759f1f3b991636f4335265b4d3400169d1b9fb93de9070c4fc2908a73953d32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "Recently the addition of the BCL-2",
+      "sha256": "59a2df59ed2318225865782e7d64fae6e7a14fe86229f8b3a9f3f1eaa17f2de0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "Side effects of cytopenias and infections",
+          "sha256": "8cfe5622ac7db921d555c18ffefa900a8f11cdf1d8ffc04e7ad1ed71b987ed58"
+        }
+      ]
+    },
+    "study/95s/row/c963b170252e743a46e7@554517674eeffd5a55e1c4b97480235fc51e05696ea3bacd1a78dce108cf91a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "An increasing number of older adults",
+      "sha256": "2668e747084d69d5f611f6570d9fefc67859317f80ea6623e2bbf706b77af976",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "Oral azacitidine maintenance provides a survival",
+          "sha256": "9e6f31aeb616a4a3e6682816ba8e7d6ba5d2180ea8a06f761b70b2ac47aceba2"
+        }
+      ]
+    },
+    "study/95s/row/4b7136bd7bcfcc9aa4c3@4021a4974d91f376ed9907636badfa10c46e8f3802f973dd55d4074e91b51c96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "30 g/L with bone marrow plasma",
+      "sha256": "a91d3c5fd0ba8c865c31d2e5e56037fc41b034f15de94f649853a5c20f261a53"
+    },
+    "study/95s/row/f586906ff7b546004ab9@59b0a18678c2185ee9d311efc4ce703a4daaee02bc6e75835d5faee8fa6e2b8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "Absence of myeloma-defining events or amyloidosis",
+      "sha256": "de9a94b7b144409c1aed6d9782a54b44f3e0c780cc0574e6490f21d6f1473817",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1503",
+          "firstSix": "End-organ damage related to the paraprotein",
+          "sha256": "f06a331fef82ed9e1ba427ee250058fa6e67e0e8dad2cc4396e8fa836de34b4f"
+        }
+      ]
+    },
+    "study/95s/sentence/fe3819b74ac51011c4f1@fe3819b74ac51011c4f1f292c5e0be320c58f32f71afbe35ccc4674de8eea9b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "CLL occurs predominantly in older adults",
+      "sha256": "be47c9dc2610c855ab062ae4a3cd3e820cc535ac16a311e7173d96e4bad8494b"
+    },
+    "study/95s/sentence/3bfdb271bcb661ac1ec4@3bfdb271bcb661ac1ec4bdecd4aa2b7e4ab1c1a9508324e371b49f03e788918d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "The initial decision regarding the feasibility",
+      "sha256": "6f6dbb55d9acb243b398fa9aaadea5fda1f66f813e16789b135a543890c24f83"
+    },
+    "study/95s/sentence/eec29baf37bf6afbe302@eec29baf37bf6afbe302b997372707a16ac0525b10e37d33d5d3e0354bebf3f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "A 24-h urine specimen is necessary",
+      "sha256": "999008ef92932e5e903fad5946c1ff7346a62aa6ef77ada9fc19d6eaa56f5f49",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1501",
+          "firstSix": "Generally the percentage of each type",
+          "sha256": "9d9746757952138c6cd341bd477ca102e324bd12356733edff693e8175964bcd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1501",
+          "firstSix": "Given that only the light chains",
+          "sha256": "344cec0c7be6ccc8046dcfe22b4d38269bd788efecc2bc9dd6a84478d20673de"
+        }
+      ]
+    },
+    "study/95s/sentence/0456fb61c5b2d890c013@0456fb61c5b2d890c013b65c5802cb270497ca5ee466db01b24aecf90198f88a": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "Dipsticks for detecting proteinuria are not",
+      "sha256": "fa3b543193a25114a1a6d596103f82ef3abbdfa7b0c67f05e99318e186d03ff1"
+    },
+    "study/95s/sentence/820ee3839f4b07fbdf6f@820ee3839f4b07fbdf6f57e49d7451cc3202c41cfafbe6e8ac5ec061981f1371": {
+      "source": "guidelines/PMC9252913-WHO-2022-myeloid-fulltext.xml",
+      "locator": "section: Clonal haematopoiesis",
+      "firstSix": "Clonal haematopoiesis of indeterminate potential CHIP",
+      "sha256": "fb76cbf3fa433fd67a194b6176de8767116b76d6f0bbeea4bfac1ebdf6c5dc43"
+    },
+    "study/95s/row/326930506d935f1ae05f@326930506d935f1ae05f3ae6e4b9c79cb26f623deba200fc0203eaf2eee89ae7": {
+      "source": "Harrison 22e",
+      "locator": "p. 807",
+      "firstSix": "A special type of APHA is",
+      "sha256": "bc7f568c836aa2ed2658b42cc7a69c90bcea4db28dcf63bea7dc6cef6505001c",
+      "also": [
+        {
+          "source": "guidelines/PubMed-15213502-Halm-2004-JOrthopTrauma-hip-fracture-anemia-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The mean drop in hemoglobin after",
+          "sha256": "9f827c1443232523ad814534ce4821c68abecf3a9b6328b97cd9ecf40906fc9f"
+        },
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "עבר קיבוע ניתוחי בבדיקות הדם בקבלה",
+          "sha256": "a5ff8300ec34a90cd1e9fd653cab3603061b4d53576d138d51d23ed5c5852b46"
+        }
+      ]
+    },
+    "study/95s/sentence/8bc5d655540e4cdeaaad@8bc5d655540e4cdeaaad98589f0c4118b548acf510966c92545012ba8354e2a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "The serum M component is IgG",
+      "sha256": "a17d5a41a1559b9d7aab7bf5cb62b6b7935fe0ad1c4010eab5dc7be5a9c85c39",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1501",
+          "firstSix": "Serum-free light chain assay The serum-free",
+          "sha256": "af6eebebed13db24d299b471f9b97fa9932cdb6ec09a4337d4281386bf459065"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 888",
+          "firstSix": "In most of these patients light",
+          "sha256": "078f02fae62a0158ec554c7575c45cc90827e03bc5ae2f93711e997ef75bf574"
+        }
+      ]
+    },
+    "study/95s/row/a61dfa90c1eb654f85d1@dc52e1c18aea494e8680dae90a116e3940278acf1f379da799a96093df2cbaf6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "Pathophysiology classification Only 50 of patients",
+      "sha256": "1e36512d000fefd33ccb32fe9b6979393d5e3f1199f2e6480497a74bd16cc68b"
+    },
+    "study/95s/sentence/82502ad6ca008b8fcd25@82502ad6ca008b8fcd255eb3e9839b25bbf118bb7a0ea32e4a232b6064d1fbd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 841",
+      "firstSix": "Discontinuation of TKIs and TFR Several",
+      "sha256": "cc26ae5a25341002cde2da35653cc294098630654d7d9675e5e054c98cd07de9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 841",
+          "firstSix": "Discontinuation of TKI therapy after 5",
+          "sha256": "f153eed8ade8d883d2d0cc22830ba2eaf2ef0b39cc7fc41495f83aca3de9fb7b"
+        }
+      ]
+    },
+    "study/95s/row/b87943d02eff481705ae@3fdee86126a65c181eca1ffdc8938ce3057b706055d7cfb68c7313f8e1ad8f41": {
+      "source": "guidelines/PMC5505575-IMWG-2014-criteria-imaging-MM-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Definition of multiple myeloma Clonal bone",
+      "sha256": "cfc7f3326f4d6f1c2b31aa349b661624b76a23061e9e2d184ebc49efbe0295c5"
+    },
+    "study/95s/sentence/aba0562cb82edb615832@aba0562cb82edb6158329963ce73cdb2c95c4169997079f62d1ae66743a4a2e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 755",
+      "firstSix": "Chemotherapy is significantly associated with two",
+      "sha256": "8f7d367bf853b5babeebe4b97669ca8438fd3d16102dbb5adf55b794182c403b"
+    },
+    "study/95s/row/50ca1ceb4eeaa28a14e8@eac6c3fbea85590ebc5a3a31c1136c4e5dad663cf2e64fb7d4456ef353e9de71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "Dose must be adjusted for renal",
+      "sha256": "ab022f7d47ed04f3baf12fe77014b5b0bdb9b7cbe3170be10d590a575e15383f"
+    },
+    "study/95s/row/5cbfa82137c95927a065@2496b2cf6cbb3986fbbfe738846aaae814a9214ee2c4fb7a0013a4b7be99190b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Careful attention to dosing is required",
+      "sha256": "4937ff2d41b247c50fe4c8530e4fd48524285114acd1e9d1bf9497b77f387d25"
+    },
+    "study/95s/sentence/52049de24bd17bef3a84@52049de24bd17bef3a84ac7be53e7e76553d83457b6e842cd65460f93139d569": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "It has minimal role in older",
+      "sha256": "c4e852c8e771d207ab680cf65752ce085b71e59d875a48fd07bbabcefd941bff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1490",
+          "firstSix": "Allogeneic stem cell transplantation in the",
+          "sha256": "6628f5c60555ec68fad1aa9abb8e5f09692b23f398e04f3b1d0007c7c4ba9412"
+        }
+      ]
+    },
+    "study/95s/sentence/d7b406f142ebd13b1824@d7b406f142ebd13b18249a3b9fff93d19a552696762990aedc92e7d012c85359": {
+      "source": "Harrison 22e",
+      "locator": "p. 815",
+      "firstSix": "For persistent B19 parvovirus infection almost",
+      "sha256": "386709766e44c440cdb8d962fe6cc559ecbbba764b6f3fffdf3f4ee5abeca137"
+    },
+    "study/95s/sentence/87700de7d11a103af1d5@87700de7d11a103af1d50c0595803ea48e25326988e55352e21937f4350d8192": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1492",
+      "firstSix": "In contrast aggressive lymphomas are more",
+      "sha256": "1cfc588632e1f07bda80b3281a5ab028f8cafbd512d403c762c11f16378c45cd"
+    },
+    "study/95s/sentence/3c14f3e9a5c2bd5f3915@3c14f3e9a5c2bd5f39159bf826c686427610a85394c3095642dc7d362bab2e21": {
+      "source": "guidelines/FDA-label-Imbruvica-ibrutinib-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Use of either anticoagulant or antiplatelet",
+      "sha256": "0dc86f02788121cb82cb60b8ac3d74f55223e4de7fd142fb532c4e4cd4a67f4e",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Imbruvica-ibrutinib-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Consider the risks and benefits of",
+          "sha256": "c61aec8e5dc242265398fb1399f200d15bf58e54f4598b2a4f0a8f80ee1f50ed"
+        }
+      ]
+    },
+    "study/95s/sentence/2e183dcdfaaa097047af@2e183dcdfaaa097047aff32888c293c09a90c20254f6545f4089d8f526fdd365": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1494",
+      "firstSix": "Generally an excisional or incisional core",
+      "sha256": "3b8ceb1ac57cf27c2fe34602878092cf75d7e1d56213388d4b7add4ab74507c1"
+    },
+    "study/95s/sentence/c58f6793a1d02890ef2a@c58f6793a1d02890ef2a65894f0c2ce92b09b1bba2c671471e62b6265907bac3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "Randomized studies have shown consistent survival",
+      "sha256": "e55ecd1852670c1ab7e58ed24730782d95656395d47f7fd4b13d76369551408b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1487",
+          "firstSix": "However it is clear from both",
+          "sha256": "ff45e200bcd264fe106d952d07aebaf440198157770be40831c97af2aa3911be"
+        }
+      ]
+    },
+    "study/95s/sentence/ffad3513c275b9721e5f@ffad3513c275b9721e5f3ff210b9839bfc8253275e72c26c0e521bdf3d6c7328": {
+      "source": "Harrison 22e",
+      "locator": "p. 853",
+      "firstSix": "In contrast live vaccines should be",
+      "sha256": "e05f3c4975715f74ace25ad53f69750eeba20150a67a6c1c52540793afe283f5"
+    },
+    "study/95s/row/b87943d02eff481705ae@2945cfbb586a430334349d9bdccc6b87b84e0de6215e20c5fcac491be3242a03": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "Clonal bone marrow plasma cell percentagea",
+      "sha256": "a5addaadfaef42c8d102b99bc4b2f860a037641695118b19608a1938a8321301",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 888",
+          "firstSix": "Involved uninvolved serum free light chain",
+          "sha256": "586ac35ccce5366ade39bfe4a2689a0bb16a80222e12dbf2c6201ce8b85e3255"
+        }
+      ]
+    },
+    "study/95s/row/8c1ca5719f63486176ab@dbc4e3ea33270ba7ca738ce50c067543e29c2b8d337d22723ff24242c4b58535": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1500",
+      "firstSix": "Early-stage disease stage I-IIA The standard",
+      "sha256": "b7f506c1c9dabdeda102c046e03ae8e39cd0a3ae40311b16f09572b4280c1c34",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1500",
+          "firstSix": "Thus it is now recommended that",
+          "sha256": "de5b19b76a28464078f3dbd95d62cdb9cb57f977c396e40d001c009a356eded9"
+        }
+      ]
+    },
+    "study/95s/row/4ed7e09b558c37c07b7e@147733b91f9113a5a1178ad48334089992516bd93e1e7e3777a370f0df550e07": {
+      "source": "Harrison 22e",
+      "locator": "p. 892",
+      "firstSix": "Bisphosphonates e.g pamidronate 90 mg or",
+      "sha256": "a77135fc3c0217d69a63daef372ddd5f6db316660adcefc4524d8437005e186b"
+    },
+    "study/95s/sentence/7e51a368b7693c3689f4@7e51a368b7693c3689f4c402266f4115b702ddfcfe6a3e45093e27862c6895c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Chemoimmunotherapy regimens may be considered in",
+      "sha256": "8e6899d121ed0321082272703a85b54ebfbcd8d7a545c2d1d2ea5753b1794f40"
+    },
+    "study/95s/sentence/a54ae99d7f305c2b29a9@a54ae99d7f305c2b29a9eb74b56d955f32509b9fa5c967a502df7a1cc308cff4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "Selection of treatment for patients with",
+      "sha256": "d30ac78855242943ee858e78c7a91b2369237d68f9993253857ffb7ee52cceaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1484",
+          "firstSix": "Comorbidity and frailty are strong modifiers",
+          "sha256": "1fae1a7133e0dd33e119e5945efa5e704706bb855dece7d141755f667b6b1c70"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1488",
+          "firstSix": "While older age particularly 75 years",
+          "sha256": "38dde72c8627616b44bada4886ef1ba9b5cd6c15951b278f752502338eea2a79"
+        }
+      ]
+    },
+    "study/95s/sentence/b14c5b9e96e72bb3775a@b14c5b9e96e72bb3775a940f28c6015b2759d10e6b08a6ffc0ff566d54c844e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "Currently BSC alone should be considered",
+      "sha256": "043dda991fe6e7fa8f47d5ce234c0143419d73f6f7618e19e5b999d95d0feb9a"
+    },
+    "study/95s/sentence/b7cacbd33ad4a8b13e09@b7cacbd33ad4a8b13e09147a35782aa8db035918dec3d3a192cf389561d251e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "Drugs Previously only observation was recommended",
+      "sha256": "3f718703b1f5cdb303100955e93bc224a6ffc0e49dc82ab2fa245a94a9fa1031",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1503",
+          "firstSix": "Data are emerging demonstrating a benefit",
+          "sha256": "ec1c20258d32dee4a21541beb101914d5a80b36f95b798caddccebb2f6b26e66"
+        }
+      ]
+    },
+    "study/95s/sentence/c72e4cb39fcf4c9edd62@c72e4cb39fcf4c9edd62c160e1e1cadb505ef843eecd6b908914f70351aad06f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "30 g/L with bone marrow plasma",
+      "sha256": "a91d3c5fd0ba8c865c31d2e5e56037fc41b034f15de94f649853a5c20f261a53",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1503",
+          "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
+          "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472"
+        }
+      ]
+    },
+    "study/95s/sentence/a4c472f178aa8a8ff935@a4c472f178aa8a8ff935a5b782159dc1fb893a172ecc49510dd947710d9f1af8": {
+      "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json",
+      "locator": "section: Polycythemia vera (PV)",
+      "firstSix": "et al ref Blood A1 Elevated",
+      "sha256": "727a15e357bbcb56adc649d15c66c26c37e38e7b3c7ede186f2542c6b53c214f",
+      "also": [
+        {
+          "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json",
+          "locator": "section: Polycythemia vera (PV)",
+          "firstSix": "The current diagnostic parameters for PV",
+          "sha256": "7332f361cd1ca679b852128ce420d855782e9de5db941c5e38005b0def1ffb11"
+        }
+      ]
+    },
+    "study/95s/row/ddca82ee0f9da28294fd@ddca82ee0f9da28294fdf081d7a9161d1483e1c3112f8a65bf638f7f9ff29b3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1498",
+      "firstSix": "treatment of DLBCL in both older",
+      "sha256": "52243083fad466b49d94165ba7437b60beb8f21c15939f6364ee4133675908f2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1497",
+          "firstSix": "Based on randomized controlled trials RCTs",
+          "sha256": "77f63f83484773d09904924f8098706857acc56336e2aee557df8bb039f565de"
+        }
+      ]
+    },
+    "study/95s/row/759cca1b890f5ff5bcd7@ed056e187aa12a764478c5ad447bbef6c120c9364ca93ae1db022c4b5e925e43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "The anthracyclines are associated with a",
+      "sha256": "dec37d3dcdbe2f2b89ac94f7ee59ece497b2d9e9a48424ad9579c9be8dc7736a"
+    },
+    "study/95s/row/6d8c5b661ad896932fcf@ec48d25071373f06116abefbcc844314753f7ca1d98951c9d9611610a05a8966": {
+      "source": "Harrison 22e",
+      "locator": "p. 823",
+      "firstSix": "Approximately 50 of ET patients express",
+      "sha256": "0e12f47f167572154174ec49c81219b8bb60f9705dba7e68086b40e72288eba6"
+    },
+    "study/95s/row/231bcb7c01fd706ac9b1@b0fb5964a8e7308a724221699dcfd18d7f523b4c797440fd36a6ade94de1723b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1496",
+      "firstSix": "One example is a reduced dose",
+      "sha256": "b375a5fa8c72cd882448bef59e45454f092c55d7417151704b38041b13e2a5ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1498",
+          "firstSix": "Some clinical trials have been completed",
+          "sha256": "f6ad76af9c730906807b1dac939d1c5fca88b44efceb289037847525bb871989"
+        }
+      ]
+    },
+    "study/95s/sentence/8cdd7e23ee8f24c0c7ac@8cdd7e23ee8f24c0c7ac8d7da2d21ccf687bbe5ca2d6cfc14c7ae73c4b063728": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "pamidronate aredia ג",
+      "sha256": "edb532e6542efe5b47cb24614110cf561834d31e2e29b93a6e5fbe016b705323",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "בת70 פנתה לברור עקב כאב גב",
+          "sha256": "a3d0ec73dbf5ba08ee4352f87a12e4c0d3cd7b35fdd542aa879cf8e2fcb8307b"
+        }
+      ]
+    },
+    "study/95s/row/c719012e848dfdb6f4ea@32bfdabcafc945a0958e98f0fdebb6462d2c95e545b78875635645478a6e1207": {
+      "source": "basic/2024-09/questions.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Rituximab טרומבוציטופניה 117",
+      "sha256": "61991b7df90925587287b4130ebd18306844eff40aa527eee4f3f1ed1cae1903",
+      "also": [
+        {
+          "source": "basic/2024-09/questions.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "איזה מהבאים מתאר נכון קשר בין",
+          "sha256": "2f362f672cd8566d3b3e6441bcf082b800439a198051d20223695dead6f8a4aa"
+        },
+        {
+          "source": "basic/2024-09/key_after_appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "116א",
+          "sha256": "8aac184af99fa850e1e9b7d16e1628a2ab6fd36fe0a3260094051c5de800e69a"
+        }
+      ]
+    },
+    "study/95s/sentence/1b5e1ca67b28418abfbe@1b5e1ca67b28418abfbeb0d9463bf0d2a41ba6af8e24f56f08e0349ffe3a0aaa": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "MULTIPLE MYELOMA C-MYC 125",
+      "sha256": "01e243d170d78d7ebd2399aca4d2f5e022b721a0a8d4a74e468fcf91e84f01cf",
+      "also": [
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 39",
+          "firstSix": "איזה מהבאים מתאר קשר נכון בין",
+          "sha256": "aef1e9eb59e0db45e00be2623ce4e307e1c331f008a26dcd3642fe96b07ca163"
+        },
+        {
+          "source": "basic/2023/key_after_appeal.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "124א",
+          "sha256": "de1aefd8b71f5003bfa14cb9ede857263dc8530d8e47e4d11026132f3d6ca4ba"
+        }
+      ]
+    },
+    "study/95s/sentence/0a6841bfd9b9851d8266@0a6841bfd9b9851d8266a30ef7bdd342f2a8a35eaa480acde465d9b9646fb72a": {
+      "source": "basic/2025/questions.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "בדיקת דם לשרשראות קלות ב",
+      "sha256": "6d5c7b20ee9fcb681d009775d43fbbbf72babf262980549ca75f57a85ab04ffd",
+      "also": [
+        {
+          "source": "basic/2025/questions.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "איסוף שתן לחלבון כמותי ג",
+          "sha256": "f8c5a17a65d7bd484c87c5a6ee969395076d87135e698a0b1112d8949548315a"
+        },
+        {
+          "source": "basic/2025/questions.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "בדיקת דם לאימונוגלובולינים כמותי ד",
+          "sha256": "4f586fbd5afd40e10973130ed1279ac16fce6929e22546282f88d04f6e870979"
+        }
+      ]
+    },
+    "study/95s/sentence/1801ea23038c9a05853b@1801ea23038c9a05853b05c92efb6e76f50c1432f49bb9556cc61106a5e77a9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "The differential diagnosis for suspected MDS",
+      "sha256": "932477d453112d7d1fb8d0c490dfaf9e25bc58dec3e147c0fb29680938301bd0"
+    },
+    "study/95s/row/d0e9acea427c386ac52c@d0e9acea427c386ac52c39bcdc7ca0d7ce4fd0a09d16e9e5bfc353caebe3363c": {
+      "source": "Harrison 22e",
+      "locator": "p. 765",
+      "firstSix": "Although the precise cutoff is debated",
+      "sha256": "e367d7b6de52c17935592a850fe338a418ab1e802620ca67cc56034476457484",
+      "also": [
+        {
+          "source": "guidelines/IMA-2025-June-Clinic131-iron-deficiency-adults-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "7 אבחון מניעה וטיפול בחסר ברזל",
+          "sha256": "b3f2077cc69a160c3a8f7f762a2ff3fd4907f72465070e4a391b3f4e12fdccdd"
+        },
+        {
+          "source": "guidelines/IMA-2025-June-Clinic131-iron-deficiency-adults-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "חסר ברזל אבסולוטי בחולי דיאליזה 200",
+          "sha256": "710923d162dd5980037c34986ac2ccbd929b2b895a5e16741837dc5ea3e7319f"
+        }
+      ]
+    },
+    "study/95s/sentence/6fb7e3de143dd937ac94@6fb7e3de143dd937ac9437e299e579b737bd2d5eaaa579d9ba3a7d23428d1b31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1494",
+      "firstSix": "Fine-needle aspiration is often helpful as",
+      "sha256": "40b4bf09e3987e9bfba6007381f49b15ff81e10ca3c2f187ae87f75883fd6aef"
+    },
+    "study/95s/row/ae385d099a33d8bef037@ae385d099a33d8bef037318eb6b99267547fb97aa9294efb62dff7f8d55b6252": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "For older frail patients low-dose targeted",
+      "sha256": "a41c3e267ac3146f5a770872aefc1dcfc6055b9a1a1c298bcb5d7a8db0928d63"
+    },
+    "study/95s/row/29cbabe7f5961a353248@70784d0106e7c542a4f603d046f0b50bbeecc069d07183f531ccd71a6d0c58a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "Asymptomatic patients with low burden of",
+      "sha256": "c78bc8796139ad90d9836b774383b3b6c64c5fecacb4a980860d5d8a937cf86b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1499",
+          "firstSix": "Randomized studies have shown that the",
+          "sha256": "86717bb0531822f234729edab55d168dd728db4c2703478e175bd69f0b7b7919"
+        }
+      ]
+    },
+    "study/95s/row/7ddbd33e7e3c38afbccb@7ddbd33e7e3c38afbccbaec32ba5e1f1b4ec68af4901cfc34d627ea7b128c344": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1500",
+      "firstSix": "Once transformation is documented treatment generally",
+      "sha256": "68fbb2382a75237a5ace567028d6dea203e9e04bf13849e4968e4e0e7801cf73",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1500",
+          "firstSix": "Median survival following transformation is reported",
+          "sha256": "af076e1a399934955fd942db66a0cf8bb68e50f059e9b0c9a27dde1ff8a07323"
+        }
+      ]
+    },
+    "study/95s/row/2f577632553ff80fc56f@2f577632553ff80fc56f501cd40c2fd5839d227969387b0d57ab68f244b00183": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "Alkylator-based regimens eg RCHOP and R-CVP",
+      "sha256": "c301ffe25947329f0d95bd456dfb4f93c8297508beb6e05ed2d87020a4a50877",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1499",
+          "firstSix": "Current therapies are not curative so",
+          "sha256": "5730196f94c4332323db95804235c0ce093763366199c9d904f8eb9af59e874b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 864",
+          "firstSix": "For patients with a larger volume",
+          "sha256": "38f395e6f0be114e6d351b2120c57e4e6db05db777a9bed3cb4c5e22db974df5"
+        }
+      ]
+    },
+    "study/95s/sentence/e04755df8d778ede9ef0@09c561b4dca94703c3e69e85b182812ad34fb0a8d46ffa8dcac5d6b60687d9ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Curative treatment includes induction with ATRA",
+      "sha256": "1ee4d6e1bad284ad5cf4349241eae4be5384b87d1453857c56253258d238c3de",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 834",
+          "firstSix": "The prognosis of APL patients changed",
+          "sha256": "60860b6514cf41f96e9c69cc8c8425cf43c8ea157e78623f22a1370422211016"
+        }
+      ]
+    },
+    "study/95s/sentence/a427e5350d76925c0515@a427e5350d76925c0515752d68cbade399f8a6afeb9c14a6fda50178cddd54c4": {
+      "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Vitamin D and calcium supplementation is",
+      "sha256": "8a397bfecfd3ab929ea701ac930124ce37638453331ab47bf14583064b4142d9",
+      "also": [
+        {
+          "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Calcium and Vitamin D supplementation Supplementation",
+          "sha256": "44bdabcd9539be345d86fa1c65ef032ff71a6ade5d491f53b83be62557c4b8e1"
+        },
+        {
+          "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "All patients with MM with osteolytic",
+          "sha256": "14b550e2745f5ff3fb1b88366e7314056fa43bcf61d1437fe32892f93868d364"
+        }
+      ]
+    },
+    "study/95s/row/3eb92a22d5ebd3a6f9ed@9f04f2b36492abdf49d3cd2fb17528437e0161c5ae5e9b00bf04c00e96776397": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "A subcutaneously administered recombinant fusion protein",
+      "sha256": "1fd3e355202a7896487c2200fe5b1ba7cf80c345a607fbe7d374e393f0cfe868"
+    },
+    "study/95s/sentence/84e217103abf7997fe29@84e217103abf7997fe29d77185e34c6e588e6db7e003656ae2b42944ab5b7f07": {
+      "source": "Harrison 22e",
+      "locator": "p. 834",
+      "firstSix": "Glucocorticoids chemotherapy for cytoreduction and/or supportive",
+      "sha256": "a0007a00eb22f3fb8d861bee02b8d572b1ae35f47d5032088e40179aa96b4f85"
+    },
+    "study/95s/row/6d8c5b661ad896932fcf@ac94ad123f91cfec91ec84818100f9f363d70513bc8a7ea2005c6f6422b6556b": {
+      "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json",
+      "locator": "section: Pre-fibrotic /early (Pre-PMF)",
+      "firstSix": "Minimal or absent reticulin fibrosis Presence",
+      "sha256": "de7b1f825ed4064bea0bc7fc0141f3ccfe556acee0e7ba8beb4e4754e8376695",
+      "also": [
+        {
+          "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json",
+          "locator": "section: Essential thrombocythemia (ET)",
+          "firstSix": "No significant increase or left-shift of",
+          "sha256": "a6289919b1dd5d7c33db755cbb8f3723b069977bfb2f12741cae4455d23ba458"
+        }
+      ]
+    },
+    "study/95s/sentence/8aecb5f12e4f43f0a512@8aecb5f12e4f43f0a512d21f681a423d8cbf680d8f8d2cf51d325631b0bbfff0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "The differential diagnosis for suspected MDS",
+      "sha256": "932477d453112d7d1fb8d0c490dfaf9e25bc58dec3e147c0fb29680938301bd0"
+    },
+    "study/95s/sentence/b45b9f1e205cfdab0ed3@b45b9f1e205cfdab0ed3409cd136811e4aa225e40fc268c1613312b7f5d3449b": {
+      "source": "guidelines/PMC6519221-BSH-secondary-erythrocytosis-guideline.xml",
+      "locator": "section: Recommendations: splanchnic vein thrombosis and cerebral vein thrombosis",
+      "firstSix": "Patients presenting with splanchnic vein thrombosis",
+      "sha256": "03dc31ca2f12655a0e26d457d1440c26f685f3ae13960e3e2b1c1dfdbe8789c4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "These patients especially those who have",
+          "sha256": "4cb26d69ba41a2d05139072dea0e2dfdc37954e9667f239699295619cafae643"
+        }
+      ]
+    },
+    "study/95s/row/50e73dee4eafe286f533@50e73dee4eafe286f53323da380d3435d16d2c6f6f84ea83de6711c9de6983c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1500",
+      "firstSix": "Early-stage disease stage I-IIA The standard",
+      "sha256": "b7f506c1c9dabdeda102c046e03ae8e39cd0a3ae40311b16f09572b4280c1c34",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1500",
+          "firstSix": "Thus it is now recommended that",
+          "sha256": "de5b19b76a28464078f3dbd95d62cdb9cb57f977c396e40d001c009a356eded9"
+        }
+      ]
+    },
+    "study/95s/sentence/4a51ded9d224b4b16142@4a51ded9d224b4b16142a960881405c59d80453d9282b097bece93f1ac052bd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "While well tolerated there is an",
+      "sha256": "f2492378821bf876f961bd2df839e81404eb2b6a5d1d3e8a13ad5dfe69855774"
+    },
+    "study/95s/sentence/868f1a88705b577a1ad4@868f1a88705b577a1ad47ec0ec0bb983b49af385bd596b103c48db687cf3a791": {
+      "source": "Harrison 22e",
+      "locator": "p. 821",
+      "firstSix": "A reduction in platelet number may",
+      "sha256": "71a11758005bb5735f4fc9c3ac1c835526f0ebb488181a6cc536f4f37cd3f5a6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 821",
+          "firstSix": "Anagrelide a phosphodiesterase inhibitor can reduce",
+          "sha256": "8d90b82d045dc8a25c34ec5c8e47f6ef7a96a44f4d4e50c316954437e4e924c2"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 820",
+          "firstSix": "Asymptomatic throm bocytosis requires no therapy",
+          "sha256": "24a537d7a4c896ecb72cb1795de6fb5ab882331477d5fbc6896b824aa1e10c92"
+        }
+      ]
+    },
+    "study/95s/sentence/7809e1772b41dba65261@7809e1772b41dba65261de74644887635e55743acffe36e0a77206e90c9480fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 895",
+      "firstSix": "If this material is negative more",
+      "sha256": "3e3416741299fece222cec645e1dfbe0736066400bd06c5c33fb0b64e9460558"
+    },
+    "study/95s/sentence/44153e001cc7842bff1a@44153e001cc7842bff1a8b7788e178f44d2c5067d720d4080129c298873706b7": {
+      "source": "Harrison 22e",
+      "locator": "p. 567",
+      "firstSix": "In hematologic tumors the prototypic agent",
+      "sha256": "7b70ea9f8e0779c8094a47576ea7fe6e16611f568dac413853cd6514c5a45137"
+    },
+    "study/95s/sentence/7acffb0a6a8177e7a58d@7acffb0a6a8177e7a58d7d73b895c3a039060748716caff0d08269d8f44f8a57": {
+      "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Recommendation 1 for hospitalized adult patients",
+      "sha256": "4aa60a5d329bdf647de2b9ec48906991f1b50b3c6e3a118f7eabf9df7938e08c",
+      "also": [
+        {
+          "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Recommendation 2 for hospitalized adult patients",
+          "sha256": "659ed4bd399e2ab10b8cfd384bfa368277b0970a8d2e6633c36ae0bdfe1f5784"
+        }
+      ]
+    },
+    "study/95s/sentence/d4638672449883cbb6a0@d4638672449883cbb6a0c8c37da0e3d7382aebfb10d4466c23c43b166fad2348": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "For frail patients or those with",
+      "sha256": "37dc8cb315e241def2674d26493de9c78e16aace3ddaa2a40930d2014180a11d"
+    },
+    "study/95s/row/29cbabe7f5961a353248@2ab75c68bd833ca9259920de2f2844666d3cb9486ef05fa449add5ee33ae0d71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "Radiation alone may be an option",
+      "sha256": "8909a27c4175414f70e68d58c6bde88afd3f4433215383a7773a10ea572b1120"
+    },
+    "study/95s/row/e03b2a34592b10c5fd24@3723e542040c8fa54e9e058744ebcbf26646464486522862de548775680ca35b": {
+      "source": "Harrison 22e",
+      "locator": "p. 767",
+      "firstSix": "TABLE 102-3 Laboratory Biomarkers for Differential",
+      "sha256": "12aef4d90983c35726dc0b7a9ec4896a89ea0b9e758707ff0989d02a945b6279",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 764",
+          "firstSix": "Similarly in inflammation high hepcidin levels",
+          "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
+        }
+      ]
+    },
+    "study/95s/row/5cbfa82137c95927a065@ce28b8f3cc874239197685a4711ef9393e06b22d8c21ca5ef6c6a93c8fc31d6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "This drug is a standard of",
+      "sha256": "647dd9940b18331b614491f9281aca0be893f367c2ea535e0d641cca73fb3ef0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1486",
+          "firstSix": "Lenalidomide an oral immunomodulatory drug significantly",
+          "sha256": "9f7f51e9fbe3e0f6a1e1a2daf1132b6f275344469ed0d554872995a02f100cb5"
+        }
+      ]
+    },
+    "study/95s/sentence/4229789b8fc28941471f@4229789b8fc28941471f86f9179b4cca8acbc5eafdcace26a529d3bb066366a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 817",
+      "firstSix": "Decitabine is closely related to azacitidine",
+      "sha256": "ff72bd248ee67edf523228c682350db6c307a24259debb95990367f2e2ee9286"
+    },
+    "study/95s/sentence/40d2c5b76499065e9773@40d2c5b76499065e9773995c65855283e2a60d2f6da3be24727508e97083fbd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "Patients in the higher-risk IPSS categories",
+      "sha256": "f1ba35b48a7536593123ee03d294854bd3a2af7c20627f8385bae96b6eeab678"
+    },
+    "study/95s/sentence/8196a0b11303cbc3fd82@8196a0b11303cbc3fd82da15388246f6d2b5eaf2c098b4dc4f736b18734ec561": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "A unique clinical feature of APL",
+      "sha256": "34a1ff5575f04f023a5218c1eedfd847d2d1c61ddb6a957ee1367091881ed90f"
+    },
+    "study/95s/row/e2f21f1c5fb44c681cf2@21c4381b94ba68ff006cd3deed653e68d79ae3cc35725140ccc462f35b71b2e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1498",
+      "firstSix": "DLBCL patients older than age 80",
+      "sha256": "882d50c06249b4112042ee4d69652bc74de151e8656918cbf670c600f733afa2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1498",
+          "firstSix": "Typically full-dose chemotherapy is not feasible",
+          "sha256": "66fff5670fd62e9bdcb4ce6cd05f47f28d16e8dd252ad93d7ae850ccfe1ccbcd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1498",
+          "firstSix": "N 61 70 76 y 87",
+          "sha256": "217f612c66749bf25c616905bf371d919c0095bfd4b985f8def8a190e3178e0c"
+        }
+      ]
+    },
+    "study/95s/row/231bcb7c01fd706ac9b1@60ffcb022ab65f683fabee064af7af496cf07021da968bacf1fd70e797fd8c2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "Infusional doxorubicin and liposomal doxorubicin may",
+      "sha256": "a3a9df7943545701668f8fecd7eb9274d32fc64173b6ddd8a80b7a21eb6d2391",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1498",
+          "firstSix": "TABLE 95-12 REDUCED DOSE OR NONANTHRACYCLINE",
+          "sha256": "8122b78652d4eeb12afc58cd44bd813a44a968ed8964b7acb8eaef145671b8bd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1498",
+          "firstSix": "N 114 100 73 y 64",
+          "sha256": "ccbcc2e9798e3b571377886ace7fc2989d81fe65ed3c1f3ab02accc68ed7eb9a"
+        }
+      ]
+    },
+    "study/95s/row/73032bc660c20a7d15f1@73032bc660c20a7d15f1cd37168a4254a15b1d523698764f7be6821775fc27e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "A frequent presentation is progressive macrocytic",
+      "sha256": "2cafedb1093a023ec31812f869aade647b02611550df8ad14d714c178802d37b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1484",
+          "firstSix": "The differential diagnosis for suspected MDS",
+          "sha256": "932477d453112d7d1fb8d0c490dfaf9e25bc58dec3e147c0fb29680938301bd0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1484",
+          "firstSix": "A bone marrow biopsy with cytogenetic",
+          "sha256": "bd801135cfb0f42d0493d105ed0260f3f3ca865429a37a92b055760c487e2b12"
+        }
+      ]
+    },
+    "study/95s/row/50ca1ceb4eeaa28a14e8@23ef5a64c9c1f43945151ba2b518c176c41390c476438c0f97efb8532f5d147b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "A randomized trial demonstrated that continuous",
+      "sha256": "35f536f42e5bcfb51fd4f82e89ff07741d4e5c4e503a5e04b56c75f8e1c5db48"
+    },
+    "study/95s/row/e2f21f1c5fb44c681cf2@b2b20debfd9bb10b59b483bd6770ae9bf345a245b9b9c8590582029d17b4b62a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1498",
+      "firstSix": "In general the trade-off includes a",
+      "sha256": "5357cb33aec6d7a7a0544fb78cf2f757facebcfbeed7bf8e7c0ccb2ef9231aef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1498",
+          "firstSix": "Reduced Dose or Nonanthracycline-Based Curative Intent",
+          "sha256": "23ee934dc1513ded5e43b5f428c7bcf2f81a7afb0856498e9467c3024fc84a70"
+        }
+      ]
+    },
+    "study/95s/sentence/daa152b2ec4a09acde4b@daa152b2ec4a09acde4b4b02839c2f7aee31a7db24bf4c90fed55c899a17668c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1501",
+      "firstSix": "Monoclonal Gammopathy of Undetermined Significance Definition",
+      "sha256": "b79db4bcda1d5f4d4212241eb04ee38d31c33ba7de0970842d3f9a18f37db7d2"
+    },
+    "study/95s/sentence/02da7c5c1badf4bbf02a@02da7c5c1badf4bbf02ab6425b7b65259c659e0cba231b038123e8d0919c2451": {
+      "source": "Harrison 22e",
+      "locator": "p. 862",
+      "firstSix": "BL is associated with a translocation",
+      "sha256": "bbd04571c53fd38b935b356a5fe84f63377c68c46b160fb5946e23437ddce96b"
+    },
+    "study/95s/sentence/9ab8711883c06ffbfc1d@9ab8711883c06ffbfc1daec7683fe56bc658eed440b35d409b1c47279fecaab7": {
+      "source": "Harrison 22e",
+      "locator": "p. 895",
+      "firstSix": "Once amyloid is found the precursor",
+      "sha256": "a4fd74631e303a022f1a2c898983139976e1539f93d34fe5786efe9b0ddab02e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 896",
+          "firstSix": "CLINICAL SUSPICION OF AMYLOIDOSIS Noninvasive Tissue",
+          "sha256": "8a183de20abbc3ca4d9f4254b4d95e377f2a89711270bb316b3c45d6ea876639"
+        }
+      ]
+    },
+    "study/95s/sentence/98891f7707b891c5df27@98891f7707b891c5df270291ae4762f7520d03fb0498baeff219e059b81e5f99": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "The DL is a sensitive measure",
+      "sha256": "8ac11e8b2eec4810e3a8659c016c7a333c2c49143ccc2857c5912d1099b5a695"
+    },
+    "study/95s/sentence/adcb2a923d9f5d87a376@adcb2a923d9f5d87a376dfaa44fb60c6be7a8b37bc9f436720f11d0e32c1e592": {
+      "source": "Harrison 22e",
+      "locator": "p. 814",
+      "firstSix": "The diagnosis of parvovirus infection requires",
+      "sha256": "7557d2df2b62f9e2c30b441796077e824b338bcb90ee8d604a2a789c8b61ee1f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 815",
+          "firstSix": "commonly absent",
+          "sha256": "d0b24101627a3c3a40434193cd8706f78c72d13adc932c246a0ce372824771aa"
+        }
+      ]
+    },
+    "study/95s/sentence/f5d98e4d7c6c7340e4a8@f5d98e4d7c6c7340e4a8b27f9a590c4700d826ca7b159ba0cd10c614855e1b70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "30 g/L with bone marrow plasma",
+      "sha256": "a91d3c5fd0ba8c865c31d2e5e56037fc41b034f15de94f649853a5c20f261a53"
+    },
+    "study/95s/sentence/6844b2af2f4a2d897cb4@6844b2af2f4a2d897cb493ea60b4b8f7a7cf4664a6b8d540e6860abfc0a2f5be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "CLINICAL FINDINGS 0 Low",
+      "sha256": "979fb2483d518bb3864430449036c0540ba4c7eb2b230c8c5fd37485b9c322fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+          "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+        }
+      ]
+    },
+    "study/95s/row/a61dfa90c1eb654f85d1@8364bc2790264650141275c9d8071b372ff5a91492af8e24af1acc86849f07a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "As with MGUS bone imaging such",
+      "sha256": "8d9739af5d3c40a1dbb70d1fcd94e95b7751a207a4bf606aa191beedbc38ba83"
+    },
+    "study/95s/sentence/0b41a00781021bee33cb@0b41a00781021bee33cb87be852fc2c5c35950d5dae5a377d78d1d5522e00718": {
+      "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json",
+      "locator": "section: Polycythemia vera (PV)",
+      "firstSix": "The current diagnostic parameters for PV",
+      "sha256": "7332f361cd1ca679b852128ce420d855782e9de5db941c5e38005b0def1ffb11"
+    },
+    "study/95s/sentence/d189ca5e71122fa36148@d189ca5e71122fa3614876add5872f079f57bcb019d117611b29bbb145907e6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In addition expression of MDR1 which",
+      "sha256": "24f1cb3cccf678f2f5259524ec05fce17534a2434bb0fea6b7f2038cd5900267",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1488",
+          "firstSix": "Older patients are more likely to",
+          "sha256": "7da937555b8ca3222ff371b0b094c70704d2a2212104ea4231e0255d98003426"
+        }
+      ]
+    },
+    "study/95s/row/153a3e33b45121525b36@153a3e33b45121525b36e0c5e03726a5b3251f00f3bdfbb817215f0757f18ce5": {
+      "source": "guidelines/PMC5505575-IMWG-2014-criteria-imaging-MM-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Definition of multiple myeloma Clonal bone",
+      "sha256": "cfc7f3326f4d6f1c2b31aa349b661624b76a23061e9e2d184ebc49efbe0295c5"
+    },
+    "study/95s/row/cb77defd784509d7ea32@1c5590c726a4f5f95d481c28ba73907d8b5dd91ca1a105d7394655278669810d": {
+      "source": "Harrison 22e",
+      "locator": "p. 892",
+      "firstSix": "Bisphosphonates e.g pamidronate 90 mg or",
+      "sha256": "a77135fc3c0217d69a63daef372ddd5f6db316660adcefc4524d8437005e186b",
+      "also": [
+        {
+          "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "In patients with severe renal impairment",
+          "sha256": "4c05dff0827ce55a973ec261637acbe37a3213d2ee44d2482019f3fcc4e3efa2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1505",
+          "firstSix": "Prevention of complications Skeletal-Related Events Intravenous",
+          "sha256": "b7541aa870285fee7a5cc03eca15e9ca01e971000e89f2203088befd16250a56"
+        }
+      ]
+    },
+    "study/95s/row/5cbfa82137c95927a065@f7d11ada6226a3e53833b85c93f9d27f66b36ef9a7dca1545dfc1e5681748ba0": {
+      "source": "guidelines/PMC9252913-WHO-2022-myeloid-fulltext.xml",
+      "locator": "section: Myelodysplastic neoplasms",
+      "firstSix": "An additional modification is a clarified",
+      "sha256": "f004f988b18a320eeac85fb5680a4fc0e238787a5bfe096ddc9ec98213d63b0b"
+    },
+    "study/95s/row/759cca1b890f5ff5bcd7@50b2d0b1bc06c6157f44899eead79e3ae8c2c100831b9fd54e4c6a9881cba3be": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "Anthracycline-related CHF is often irreversible and",
+      "sha256": "3ddce0520a9e24c952be206b306fdeb5cfd9ac374c335a69f66b2a4111a39d22"
+    },
+    "study/95s/sentence/8d2a1220649e46aa9547@8d2a1220649e46aa9547131e5ae1e176f3a13031771ea27baf42ba25ef6c372a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "AML have a higher percentage of",
+      "sha256": "34679323a023bd86e2e0cd732d5316a1626168f5d485d1d2b4ad29088f63e860",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1385",
+          "firstSix": "Among the findings to date are",
+          "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
+        }
+      ]
+    },
+    "study/95s/sentence/185e01258d33024fc401@185e01258d33024fc40179cb8aa2b06a7efefb8bd8b5399d99d626e96dc6dd7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Impaired cognition modified Mini Mental Status",
+      "sha256": "07e9c3fcbbc7e5ff3adaac91bccc66f323b8efbdfce05eabcccc2aa24be73eed",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "For example in a prospective study",
+          "sha256": "5ae9d117aacc998329a66cdea0ecf9c8d68d566353c87d228f7efa0051968923"
+        }
+      ]
+    },
+    "study/95s/row/b87943d02eff481705ae@7f75a4704b82b4859c031b8400298ad8e75e40fd2f105082062eb2e66e4d6dd5": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "1 focal lesion on MRI studiese",
+      "sha256": "a910ebb1d805944b8568b40f02ff2ce8f4f0a2a1ec185ac33be99769e4e24e9d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 888",
+          "firstSix": "The involved free light chain must",
+          "sha256": "589501f1171310e64adb45d9dc811fa5e6f61ef3bfdba8bd7b082cf0e1e9cd04"
+        }
+      ]
+    },
+    "study/95s/sentence/a9a8c59b431604e7982c@a9a8c59b431604e7982cf49b97db0218cebd782d4d9e3369cd43a3b3d32628f8": {
+      "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Vaccination for influenza varicella zoster inactivated",
+      "sha256": "534c33813e4bf1e42b70b5f486c3f8e34f34df05df649ad0076746dcde6742b5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1505",
+          "firstSix": "Infection Prophylaxis Patients with multiple myeloma",
+          "sha256": "4598ebae6d2f64c6f47f3ea510509017e5c3d3b78b1ae133e6a5d6498a9a4cf7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 893",
+          "firstSix": "The pneumococcal conjugate vaccines are more",
+          "sha256": "5b15eb9d31c8c3b8476c333e2693e93709d31ae514cbb5cee6685adce66e8892"
+        }
+      ]
+    },
+    "study/95s/row/5ae0291622658fe59c03@425fed2ac1a6db9421e6aeeea8b87b83846eaf17b06362835b8adaeb5d3243b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "Those most likely to benefit have",
+      "sha256": "61197611119da4081ceb1d6707b6d68a6e0a529b04fa9709a8086bb4250efe21"
+    },
+    "study/95s/sentence/2ed0cd7c0b85d907916b@2ed0cd7c0b85d907916bbc54430804dce8be6ae16ef8227902a05a5162919fc2": {
+      "source": "guidelines/FDA-label-bleomycin-6824b1e1-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "Recent studies have suggested that sequential",
+      "sha256": "df94a53477cc810848396a95820123f7b741fe4cbd775552ef5f0bb4bb207a3d",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-bleomycin-6824b1e1-openFDA.json",
+          "locator": "section: adverse_reactions",
+          "firstSix": "It is recommended that the DL",
+          "sha256": "3996845a1c40b07ba9154b50590fce520633bbaefc091a3fcef5afc713a5027c"
+        }
+      ]
+    },
+    "study/95s/row/3eb92a22d5ebd3a6f9ed@b49b46d3f3503f8cda02a36f8c3859dc3c8990e609e7b16578681a87e94a03d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "A subcutaneously administered recombinant fusion protein",
+      "sha256": "1fd3e355202a7896487c2200fe5b1ba7cf80c345a607fbe7d374e393f0cfe868"
+    },
+    "study/95s/row/c719012e848dfdb6f4ea@d3936a673ca43a2b406f2b0a64cf55c688e410fead8ac064c49142ed8da3e7dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 579",
+      "firstSix": "Antibody-based drugs such as rituximab result",
+      "sha256": "2569c9c4cfc5bb10c01de6a08299f829bc2c5e21b7e01d813e4709c4f3e172b1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 579",
+          "firstSix": "Rituximab and other B cell depleting",
+          "sha256": "8348163bd33f34be9df93e1d49117353004654355c47fc36d471471881d11ddb"
+        }
+      ]
+    },
+    "study/95s/sentence/9cffa132b6a6ebcbc778@9cffa132b6a6ebcbc7783e2d2502474680dd23a30c6e29b926dbb6b0edbbbe92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "Select fit older adults generally under",
+      "sha256": "b48ce085e4ee779d9f39f7268a60ea1e2dddb5ce1e72fc0efe64e0baf5605302"
+    },
+    "study/95s/row/4ed7e09b558c37c07b7e@982b905e2f822cac41cb775987d4af8c2703be967b529a48ce773e1bad59b24e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "Denosumab the RANK ligand inhibitor is",
+      "sha256": "dc632ca4568d650ec092367ad688dff1cbe51ac390a436f861688cdf42f57006",
+      "also": [
+        {
+          "source": "guidelines/EHA-EMN-2025-multiple-myeloma-guideline-Dimopoulos.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "A study from the IMWG with",
+          "sha256": "cdc3c2f80afb3fec45b4777a229597787e3f8949aea7a34523c408359e4fdd9f"
+        },
+        {
+          "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "3 Prevention of skeletal related events",
+          "sha256": "3b2753f29997c39fa24aa9675cc316f01eeacbd5c3d7fd6948b4765da70157ba"
+        }
+      ]
+    },
+    "study/95s/row/a61dfa90c1eb654f85d1@169d49cfbff821eafd5fd58c860052e7b648e77590e78fad7b40df69a7b2e3d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
+      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1503",
+          "firstSix": "End-organ damage related to the paraprotein",
+          "sha256": "f06a331fef82ed9e1ba427ee250058fa6e67e0e8dad2cc4396e8fa836de34b4f"
+        }
+      ]
+    },
+    "study/95s/sentence/bd2577073b2e84fd1d07@bd2577073b2e84fd1d073a85942b17f69b73794555d2346081f26745955eaa37": {
+      "source": "Harrison 22e",
+      "locator": "p. 755",
+      "firstSix": "Common radiation-related solid tumors include central",
+      "sha256": "f06e916974da37dcc925eda39ef3eba8e1f7839f171e1d8914a49df12f0b1976",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 755",
+          "firstSix": "The risk of second malignancies from",
+          "sha256": "8cb114491226b4564866c13d972e92b54afb759cf4c3de8f431f201fd57164c2"
+        }
+      ]
+    },
+    "study/95s/row/5cbfa82137c95927a065@42cc8f002b975c4c2ec3e4f902f026b91585c3fe7cb9526fa9912cf4ef6870b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 817",
+      "firstSix": "Toxicities include myelosuppression worsening thrombocytopenia and",
+      "sha256": "9bc08a4ccbcbd832af026f2bb3441dfa35ff82642b5d17bb971e364210e50bd9"
+    },
+    "study/95s/sentence/76c08dd822406aa9eea4@76c08dd822406aa9eea4a22e0ac2302151f509c35c9371606c40cd93010468ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "Approximately 25 of such patients are",
+      "sha256": "f15bd2ff7a934ca90667f55732bff177cb225eac177e2b0f7b52f07ab6c8828c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1490",
+          "firstSix": "Classic findings on the peripheral smear",
+          "sha256": "1c00abb5070190d202139c0aa1eb344aa675a812d6fae030bc314565334e98d1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+          "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+        }
+      ]
+    },
+    "study/95s/sentence/ec1358864911931a1735@ec1358864911931a1735015c5470ebf367ceb297016195536b19c7642b00d0e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "Supportive care aimed at controlling symptoms",
+      "sha256": "d6f7c41dddcf5060b7bc94319092904484d2da4857ae2d3661ed6dc89040d0e0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1485",
+          "firstSix": "Supportive care often includes red cell",
+          "sha256": "5895bb1a80c892e7cdc4f73de4d2aaeca511a4e2e2e9ba5307e1cb12f2a24002"
+        }
+      ]
+    },
+    "study/95s/sentence/4e5b5628cc6ada1516ae@4e5b5628cc6ada1516aec3c8c52b11930f9d4a1f051799637cfc1668adf81d91": {
+      "source": "Harrison 22e",
+      "locator": "p. 854",
+      "firstSix": "Bone marrow biopsy is not undertaken",
+      "sha256": "cfc6a0687796c9a089759b5247a078c51ea61717f4276c56ac599263b82b1fe6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1490",
+          "firstSix": "Bone marrow studies are usually not",
+          "sha256": "8f9df9da297fe6c57b076504f89e2b6fa99c46d108b302a42d045837838543d9"
+        }
+      ]
+    },
+    "study/95s/sentence/6f86fa3fc6fc74a0c66f@6f86fa3fc6fc74a0c66f66216d190d412293226b46c914a55a4f8d9dd4963f84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1490",
+      "firstSix": "Adherence to daily administration is critical",
+      "sha256": "7d1c272f870899118512505526a326ca80ae4a30c1fb3345c14d0f566668043c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1490",
+          "firstSix": "PCR techniques provide a highly sensitive",
+          "sha256": "79b992545964fbdd04f663c8329966706d1e5506a8034c892e1dc32c7516cc6b"
+        }
+      ]
+    },
+    "study/95s/sentence/fe00caff34e0436314b6@fe00caff34e0436314b67fc6b2c247553d6a8cbb44bc5925db3936aadfc6be0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "The presence of the Philadelphia chromosome",
+      "sha256": "046222aed6bd834c0fc9bc9a3c4d734687cfd9f93f2838bb3b480f50aa593275",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "Diagnosis can be made on peripheral",
+          "sha256": "7c5bc9471c628e7b086a4152d8380cff7d09a6a020e8d5c482e1fa4b8aedd70b"
+        }
+      ]
+    },
+    "study/95s/sentence/be6d56c99103ec40e4d3@be6d56c99103ec40e4d30e3f90e892a0b0bb4f4484b9b8cd7cd7789a325f7e2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 841",
+      "firstSix": "Suggested conditions to attempt TFR include",
+      "sha256": "291952a0b8017a3fd39da475cdbc57085174b090cb90febc26c6784e5c4c633a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 841",
+          "firstSix": "Once TFR is attempted patients should",
+          "sha256": "be79a904d7881384f4de8a490d7d1795f5d7321f59cd153a969e75918c814d64"
+        }
+      ]
+    },
+    "study/95s/sentence/8addd3ad32ad719a2696@8addd3ad32ad719a269637f8eb9b8e5c38bc23f1b16b1a91bc7f4ce9c00615ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "Classic peripheral blood findings associated with",
+      "sha256": "914a599a5b4d44a64a283778655962e5c2acbaebc95404ab8239994dca26ca41"
+    },
+    "study/95s/sentence/ea7b07702e2417071f94@ea7b07702e2417071f9453914337f6cd86e6ec9331aece673ed9d325bfdd37b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1386",
+      "firstSix": "Compared to younger patients leukemic blasts",
+      "sha256": "05a72df2af1c73a3c949e95fd8f472ddefe40740d6c967252fb8ffe2b4af7fb4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1386",
+          "firstSix": "Gene-expression studies have demonstrated that older",
+          "sha256": "3242cc17dd10a5715817ad209b89ef92f6d93308ce724f026505c137e6f4926d"
+        }
+      ]
+    },
+    "study/95s/row/5ae0291622658fe59c03@184fde1be3e4e06fa756588e8ff71f50af9f43f3d79a74e27266527cc9538d3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "Iron chelation therapy should be initiated",
+      "sha256": "2a047992d3a72e1c242f2bb60e141da7a2bc80479ea5a8a9ba373e0119e02d77"
+    },
+    "study/95s/sentence/2be24e49d73a963e34bc@2be24e49d73a963e34bc47e3e830ecb6bac28647ba5457af7888a357f9aea260": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Higher-intensity therapy such as allogeneic stem",
+      "sha256": "057308668ff4c1c87085b7c634fe1de8367cce72aa7732846b25bb2b4482192a"
+    },
+    "study/95s/row/e03b2a34592b10c5fd24@a0019889019dca6f5f6310c7249656520c25bb4edd336e96a12c0d04bd9abc58": {
+      "source": "Harrison 22e",
+      "locator": "p. 769",
+      "firstSix": "E TREATMENT Treatment of the underlying",
+      "sha256": "5e167d4fce29543a6a3b9c4df3ab94387f21975c0957b3da63613136708364d6"
+    },
+    "study/95s/sentence/975fe4938f012cd1820e@975fe4938f012cd1820e3097cc37eed8392c62eca28973801fe6b2e2c1b70a8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "Treatment is directed at the malignant",
+      "sha256": "29f9bd2ee6b693a09768d7f85ad91af0d6cff137fd1e71af79e8c1d79edb40fb"
+    },
+    "study/95s/sentence/809ddc8836f6c74804d5@809ddc8836f6c74804d5c038140160f17eb64a9bdb4276fd798559d1a39a9d19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1492",
+      "firstSix": "Broadly speaking lymphomas can be characterized",
+      "sha256": "91791134e7462a944d38ab1cd1d7eec0b8e6bdd853aa1f355584d771341f37b7"
+    },
+    "study/95s/sentence/73d41500dc1026ffa89f@73d41500dc1026ffa89fa5ee69997bb1da67abaee94df74008fa9881e437ea8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 893",
+      "firstSix": "Control of serious hyperviscosity symptoms such",
+      "sha256": "8a06f3b81105ae4309ef90b3fe659650a284a9b6a1055e65b119320e695b0fcc"
+    },
+    "study/95s/sentence/0a0c2b07171b2a932a0d@0a0c2b07171b2a932a0dc92bb3f0d648eec37fbe76704a2963f665a320f4fd8c": {
+      "source": "Harrison 22e",
+      "locator": "p. 887",
+      "firstSix": "Hyperviscosity may lead to headache fatigue",
+      "sha256": "5cb0ef6a4e5ff0201f848262abe6072cf9fb5cb24000c517705873f9ed1b22db"
+    },
+    "study/95s/sentence/6a4d92866fb5a5c6c475@6a4d92866fb5a5c6c4755587bf6ba5ec81374ff3e4bd3fd056d507d34d408308": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1494",
+      "firstSix": "Functional imaging eg positron emission tomography",
+      "sha256": "40e32331afab38b900b1e2d57f0cc64ae2e61c4eb261dc0d2036bc2140fb9fe8"
+    },
+    "study/95s/sentence/583d39dd4e2951623127@583d39dd4e2951623127662a00a789993bf70479ded981589a780d352a0fa69d": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "If there is curative potential even",
+      "sha256": "a0b837df6c5df28fd31d0e96d26fb15524d05d7e7eff2e8682830bce882f33ed"
+    },
+    "study/95s/sentence/206818d3d7b08d10525f@206818d3d7b08d10525fbbade1cdefd0e938651955fd81d701434e05c75dafcc": {
+      "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Reduce VELCADE to 1 mg/m 2",
+      "sha256": "d0c9b4de77e8d64eded4e9ea46aa0f23aad42bb0a7968295cee1012642679743",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "When toxicity resolves reinitiate with a",
+          "sha256": "6d722b0d45d47c262c401e19fdeba19689a0747b8f09f1454adc9ca45136f8a8"
+        }
+      ]
+    },
+    "study/95s/sentence/ca398231100c59397682@ca398231100c59397682f0f1adec5c203ef5b9ba65888aec40bd1cf32a6e6546": {
+      "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 5 Recommended Dose Modification for",
+      "sha256": "40231fe340ed22a65901d3c1e8c8e98b9257b2c476a1cf40d25f050938171ad2",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Reduce VELCADE to 1 mg/m 2",
+          "sha256": "d0c9b4de77e8d64eded4e9ea46aa0f23aad42bb0a7968295cee1012642679743"
+        }
+      ]
+    },
+    "study/95s/sentence/fd9173f5944e8724de48@fd9173f5944e8724de4870a55ac61d22c7c11269216cc4456fb16d93afeb3c86": {
+      "source": "guidelines/PMC12310532-Apperley-2025-ELN-CML-recommendations-Leukemia-fulltext.xml",
+      "locator": "section: Milestones of response",
+      "firstSix": "First no decision to switch treatment",
+      "sha256": "3277554bb1c5e962eb3aa95551142c6e58b5570e27e435d98f2f3446a6997db9",
+      "also": [
+        {
+          "source": "guidelines/PMC12310532-Apperley-2025-ELN-CML-recommendations-Leukemia-fulltext.xml",
+          "locator": "section: Milestones of response",
+          "firstSix": "In contrast a rising RT-qPCR without",
+          "sha256": "6a07276300afcd05b7be9093c360a3fdcaad031ee5ccb3dcb870a26f8110e55d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1490",
+          "firstSix": "Adherence to daily administration is critical",
+          "sha256": "7d1c272f870899118512505526a326ca80ae4a30c1fb3345c14d0f566668043c"
+        }
+      ]
+    },
+    "study/95s/sentence/45d8db268026d57d4e93@45d8db268026d57d4e93d7a92fac8c023e892a2ae3fa07746f7d1741433b0305": {
+      "source": "guidelines/PMC9252913-WHO-2022-myeloid-fulltext.xml",
+      "locator": "section: Myelodysplastic neoplasms",
+      "firstSix": "An additional modification is a clarified",
+      "sha256": "f004f988b18a320eeac85fb5680a4fc0e238787a5bfe096ddc9ec98213d63b0b",
+      "also": [
+        {
+          "source": "guidelines/PMC9252913-WHO-2022-myeloid-fulltext.xml",
+          "locator": "section: Myelodysplastic neoplasms",
+          "firstSix": "The boundary between MDS and AML",
+          "sha256": "d1cec3fb4da7f876ac367282a940bbf649a420ee663e5c20e4476125e521669d"
+        }
+      ]
+    },
+    "study/95s/sentence/80312a4c3c2eee931bf6@80312a4c3c2eee931bf6a9742c512d972929ede11b530cac49b8758391848381": {
+      "source": "Harrison 22e",
+      "locator": "p. 894",
+      "firstSix": "Rituximab can produce an IgM flare",
+      "sha256": "9274e5ff3d601cfe6f71f722994c24b0c58d0d6a690db5d66ab901b2bfe5113e"
+    },
+    "study/95s/sentence/94f34a8abf0651c1ffe7@94f34a8abf0651c1ffe770acd589db5c2356b7e52ce72b402b5948dcd7bb2036": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Standard first-line regimens for older adults",
+      "sha256": "9f64ce8b2b7f83fa44a78d6bbe7a14a52dd3930d9398e0c2e1441be4cde419a9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "Cardiovascular toxicities are also a known",
+          "sha256": "4b30934193eaf67c2960fdbebc6d2ea6e4d8c597892759b71d1afee338ef3c3c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1491",
+          "firstSix": "While well tolerated there is an",
+          "sha256": "f2492378821bf876f961bd2df839e81404eb2b6a5d1d3e8a13ad5dfe69855774"
+        }
+      ]
+    },
+    "study/95s/sentence/aee204c5890ac22478e3@aee204c5890ac22478e394ec0f2ce39adb1ecd84b8294d1b1ef4f63596e3047e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Geriatric assessment measures including dependence in",
+      "sha256": "997e5164beda7430a5899ac67dfa37f3da0b631b49688a3c796d8b24a2f0e301"
+    },
+    "study/95s/sentence/6c4814beeeaad9753b3b@6c4814beeeaad9753b3b76f28f0fd7d9f35443e9146d78ccf250f57b5b0f0b80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "At least one of the following",
+      "sha256": "fe56d531f1f17f475f4b94c54a8f6430e7af8f555205f6fb67a472cfbb148e1e"
+    },
+    "study/95s/row/6d8c5b661ad896932fcf@a69c53bb18d03921eee67877867f9c236c337536da4d8314d05bb219200febe0": {
+      "source": "Harrison 22e",
+      "locator": "p. 823",
+      "firstSix": "Approximately 50 of ET patients express",
+      "sha256": "0e12f47f167572154174ec49c81219b8bb60f9705dba7e68086b40e72288eba6"
+    },
+    "study/95s/row/cb77defd784509d7ea32@776c973b8a202031b96024503b63a610ee141d7611c75855cb07aabcaba90800": {
+      "source": "Harrison 22e",
+      "locator": "p. 892",
+      "firstSix": "Osteonecrosis of the jaw and renal",
+      "sha256": "0a4f32af065b377e0349e90376e821995b419974248bd35dd22c29349d490952"
+    },
+    "study/95s/row/50ca1ceb4eeaa28a14e8@fef16896de8e94c388c9b70cad6356472e4ed160b8a66b60c29fb529017f057e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "Lenalidomide's toxicities include venous thromboembolism and",
+      "sha256": "054ed0f6a11c00326ef75f1348af0969702dd7e4426bf361281cbc02e5bc2ec8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 892",
+          "firstSix": "Lenalidomide use requires prophylaxis for deep-vein",
+          "sha256": "32d49878247967f5d4bd504dcf3933c24ec487d3d1e0fbf97a3d6af74e8dda1f"
+        }
+      ]
     }
   },
   "corrections": {
@@ -483783,8 +486707,8 @@
       "change": "00c16aa7cf9cf4db2fe04f54f828eaa317582f40288dd083ce174c6c7b820991"
     },
     "study/95s": {
-      "issue": "revision-2612/r6/95s",
-      "change": "9939fa05e963a781912bbc14ca270ab3c47a7469b235553998085996e14a8d09"
+      "issue": "summary2-2612/s95/95s",
+      "change": "cbd7a0148218ab103083fa9fe803e2a8174f4b89810a3aa020fa2cfd0d2234f2"
     },
     "study/96s": {
       "issue": "lost-facts-2612/96s",
