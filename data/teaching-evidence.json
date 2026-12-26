@@ -112432,12 +112432,6 @@
       "firstSix": "Noncardiac causes include respiratory causes acute",
       "sha256": "957dcfb1fdabc3ce1df19067f5b520ba6a8a71228f6fb3234b47a99e990bef62"
     },
-    "study/46s/sentence/3b10d6d7eece82e84e67@3b10d6d7eece82e84e67c0745c274dbdba10f22a191ec083ebdc158cc408e96e": {
-      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
-      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
-      "firstSix": "If indirect calorimetry is unavailable use",
-      "sha256": "1f134dde2147e1a9ccee54acc4854c10eb6918880cbd86ade527732eecee9158"
-    },
     "study/46s/sentence/fc17b7105898e8dbee17@fc17b7105898e8dbee17e4600f48f0e169267c8be21bbbe4ab42f2111716e7d2": {
       "source": "Hazzard 8e",
       "locator": "p. 692",
@@ -123205,12 +123199,6 @@
       "firstSix": "The goal is to keep the",
       "sha256": "36122fb52d53ed0e921111aeffd2a194912cfaeb1b848ae438da887651e32417"
     },
-    "study/46s/sentence/25c5cb5235b7fd3b05ce@25c5cb5235b7fd3b05ce38698b21d8933bc4a2ee8eb392e44d26e18472cac416": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Tube feeding formulas also contribute to",
-      "sha256": "9812835349ed98f3714f1ec3fb7f863d01e3d56f0dcb41a2c435572bb5760cb7"
-    },
     "study/46s/sentence/67d03bd8adfe461d0c3b@67d03bd8adfe461d0c3bad413221c8ceaa3863f8b2311768a3e14084b8c895d4": {
       "source": "Hazzard 8e",
       "locator": "p. 697",
@@ -123253,41 +123241,11 @@
       "firstSix": "DEFINITION A PI is localized damage",
       "sha256": "8b1d6f892b22835fe5c32d8bd7cd14cf599776973733b99eec2a2fb76c2bc7ce"
     },
-    "study/46s/sentence/7418545ef26639321b5b@7418545ef26639321b5b654e82f24dc59ed192301da3b180af6dc184ec0b29be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 679",
-      "firstSix": "The injury occurs because of intense",
-      "sha256": "2c9d729d39ea3a4d78a0499b87c14129721362ff4cf6295bee2e65129ffc90c5"
-    },
     "study/46s/sentence/8260f713b528a0bcbf70@8260f713b528a0bcbf7069258789af6267819a1dded1e2474983e40f2a0abf8c": {
       "source": "Hazzard 8e",
       "locator": "p. 679",
       "firstSix": "The most common bony prominences are",
       "sha256": "16dc146d9eaf57d0814326f7b58c2721e2c76b3fb023c8f891be80424893468a"
-    },
-    "study/46s/sentence/08dbfbbe9dc5b89eb28a@08dbfbbe9dc5b89eb28add3c5d7e4ddc25c6b6af4819f943902b5ffaba82c248": {
-      "source": "Hazzard 8e",
-      "locator": "p. 679",
-      "firstSix": "About 70 of PIs occur in",
-      "sha256": "43d127c9f8a1604354c9f90b0303f985054b3649467825707967560d8616c1b3"
-    },
-    "study/46s/sentence/4c1f8998d3850532d8cf@4c1f8998d3850532d8cfefd947ff994e469a8ec86c12bfc68881230da45c6445": {
-      "source": "Hazzard 8e",
-      "locator": "p. 680",
-      "firstSix": "When the PI is the source",
-      "sha256": "9e88bf707c3f993c75288d81d8121b79e42353c8878bb3e467ed753cd659d1b6"
-    },
-    "study/46s/sentence/a95031d4e20b116e465d@a95031d4e20b116e465d36ea54dc62fe90b4e0a872da983de9cba7587767467d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 680",
-      "firstSix": "Further septicemia is reported in 40",
-      "sha256": "dce9630848b15f3a07949eb8a06ada49a792e0f006c65e0fc0fec194c97ea682"
-    },
-    "study/46s/sentence/0361268923d648d318c8@0361268923d648d318c81ef610e1bb18764c70a175a793304c294efdf3354945": {
-      "source": "Hazzard 8e",
-      "locator": "p. 680",
-      "firstSix": "Clinicians should be aware that transient",
-      "sha256": "b00e4548c1fcfa3625c9e71cafd2ba0282427e089c053e8d3f74d97e65f134c8"
     },
     "study/46s/sentence/adb364b6700ab51d0a38@adb364b6700ab51d0a38db2f4fa31d2699f18b60144b42ebab8f08d355a7c944": {
       "source": "Hazzard 8e",
@@ -123295,29 +123253,11 @@
       "firstSix": "Nursing home residents whose PI healed",
       "sha256": "114175ce0e801429a9021fe963d4f97c0b0e40b466f64367c3b37483d7d64e45"
     },
-    "study/46s/sentence/fa68602abc2d564b79f5@fa68602abc2d564b79f5823b1c923b5826766d8b6ec189b6fdf5d5b4c28bf8a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 680",
-      "firstSix": "Hospital-acquired PI development is associated with",
-      "sha256": "07f16ad6557f79967d19b5fbcfc92422443fb9eecd42f347e79f542496873dcf"
-    },
     "study/46s/sentence/02adb90ebcb2afca51c3@02adb90ebcb2afca51c3c083d790a81147aa0df10617210ab67290209ab57e16": {
       "source": "Hazzard 8e",
       "locator": "p. 681",
       "firstSix": "Muscle tissue is metabolically active and",
       "sha256": "2fd9690475af7dc8b2e27c0ba9ca4383b0f4f264961a0cc7cccce439003fb2e1"
-    },
-    "study/46s/sentence/69078a6c92003006b9b3@69078a6c92003006b9b315821c4855a837ca4ba70e88791b7b4295fd0c27074f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Observations of an entire muscle have",
-      "sha256": "95f0bcd7ed9b4c353e4470c1a64b3f5dc7fca2a18442adaae8f14b54c468090c"
-    },
-    "study/46s/sentence/58af3ba29070c9d2a58f@58af3ba29070c9d2a58f4111a0c621f1d6b10bf2447daccd1f49fbf83fb94f38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "These inflammatory changes with tissue edema",
-      "sha256": "598e52242a39ff41bbfc3d7a07fbc86a6d1120a3fc67f8c5e3572851a173cc8f"
     },
     "study/46s/sentence/742b2a4dd02c8e17ad40@742b2a4dd02c8e17ad401a2c35ebbe9eb4888bebb32a77c83a55255f8fe2d1d0": {
       "source": "Hazzard 8e",
@@ -123325,125 +123265,11 @@
       "firstSix": "High-pressure body areas in the semi-reclined",
       "sha256": "b3a914858a01fb4bac8988b2c649bd8006055489b7dd0b5b5d2627f56e72c4c9"
     },
-    "study/46s/sentence/91c190410595bebc87df@91c190410595bebc87df133039484033a66f363f4bbde38f57dc94e8000744a6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "In the erect sitting position the",
-      "sha256": "3444c2878e44aed71b0f34bfb4e60352d8c5c629676613bcb00cdf836afc0b84"
-    },
-    "study/46s/sentence/f66521e8b3c3444e9f2c@f66521e8b3c3444e9f2c0c65086dee12580c396256f8f575b6e6b11d25a3671f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Scar tissue has a tensile strength",
-      "sha256": "7691774cb86c3cd10763abded25c7a239285dce4b5c5f20bd5d6d39927f7c5d3"
-    },
-    "study/46s/sentence/b6651194a2fc6b8dce0b@b6651194a2fc6b8dce0bb96ece34dc0449c2df655e6f4c5cf22b71f487f0c9fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Reduced tolerance for pressure from comorbid",
-      "sha256": "44ad3a286659ec89c4594d47c67a282c881354c17f043681828c7c94633325e7"
-    },
     "study/46s/sentence/be7f779b1ef400e321a9@be7f779b1ef400e321a93e838ead119c3cb7a8350802deabe0921e2c8b386a4e": {
       "source": "Hazzard 8e",
       "locator": "p. 682",
       "firstSix": "Severely restricted mobility is the most",
       "sha256": "f4bebd73c2a3a4003ffeff5e325eb535a04d7b3c94678861fa73915c2fe14fbd"
-    },
-    "study/46s/sentence/2783f74c28e85cd618e1@2783f74c28e85cd618e1271a30842f24f97aaadbd88d3b0470bfa7af0e4ad660": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Demographic characteristics African-American race and advanced",
-      "sha256": "43e973b1d6de88f7e08f46a724a3b42a0e00e16932c16a8031250d130cfd5194"
-    },
-    "study/46s/sentence/f2a5978a505b4a32b488@f2a5978a505b4a32b488ebd05e53541318cd33d129586614afe499a7628d7695": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "Use of risk assessment tools is",
-      "sha256": "e490e74301aa70bcd57820941a29a9d9e193c211dcd7e24354858cef70816fac"
-    },
-    "study/46s/sentence/67b6ba0342d06247081b@67b6ba0342d06247081bba3aa5d1f343f7715d66e4f8f6853702b57397506468": {
-      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
-      "locator": "section: 3D: The Braden Scale for Predicting Pressure Sore Risk",
-      "firstSix": "The scale consists of six subscales",
-      "sha256": "de36b53e9055e0b43a0baeb31b453df88589e2afc778a360d3a749ef4fb98dfc"
-    },
-    "study/46s/sentence/0b5f5186a505551a2d9c@0b5f5186a505551a2d9c08899a2fa65d08dae92814dd4bac7ecb3509c998430b": {
-      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
-      "locator": "section: 3D: The Braden Scale for Predicting Pressure Sore Risk",
-      "firstSix": "Generally a score of 18 or",
-      "sha256": "ee6523145380694359598bf37863ead4fc6e37ee8a829e4c8085eafb4a4317e9"
-    },
-    "study/46s/sentence/c8fb19aeb490e325b2a3@c8fb19aeb490e325b2a3a9931ecda66c6c0dce366029646b29a056b76b8484b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "This tool is scored in six",
-      "sha256": "07f15b9691972a90d4ce12bbee97ce47ba9b29368c0504afb795751e44dda6b8"
-    },
-    "study/46s/sentence/2cda880faf728b65c813@2cda880faf728b65c813cc633e7c62d9811bf95b8abcacb103638141f462a8ba": {
-      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
-      "locator": "section: 3E: Norton Scale",
-      "firstSix": "The five subscale scores of the",
-      "sha256": "00cb2017e7fe8650d0dad858db00c0dc87991794993e9f3240829b43b9356ba6"
-    },
-    "study/46s/sentence/8c8c171a7c63e22f53a2@8c8c171a7c63e22f53a21e3ec52eedf6d88f0efe1d2f324cc9b8ebebc97dd90b": {
-      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
-      "locator": "section: 3E: Norton Scale",
-      "firstSix": "Generally a score of 14 or",
-      "sha256": "73ec0b0eb8c782acea6e10ceb2d14ff648f7c89b9d320fbcece1e41fce2a77ca"
-    },
-    "study/46s/sentence/344531dee9cf2e6cd797@344531dee9cf2e6cd7976355ed27c09d981d74e30cce5f04c2a8ed21811c9aec": {
-      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
-      "locator": "section: 3E: Norton Scale",
-      "firstSix": "Physical condition Mental condition Activity Mobility",
-      "sha256": "90d1566d4b41f59ecc0bb82e6d1fc83082f5a00250835855a22c0db69592b76f"
-    },
-    "study/46s/sentence/0d26a5d10219804b8b0c@0d26a5d10219804b8b0c71f96e77e01414daa5874a7f748661cd9f42ca50677d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "In acute care hospitals risk assessment",
-      "sha256": "a6aa8ce8eec726b0e94575afe028f0252d9cd950054d90b8dbbdcc527c7a9360"
-    },
-    "study/46s/sentence/bb8c9245239fbacaf612@bb8c9245239fbacaf612fa84b8cdc0adf6416800860f5ca3dadde49504897445": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "In home health settings risk assessment",
-      "sha256": "355b6ab1202fca29c70efc61ac24e1052ad335855c69ed6fc79a26362893255f"
-    },
-    "study/46s/sentence/e7d6103c95cd972c7792@e7d6103c95cd972c7792f36da7c2918295011b564e16b3a5140a09500e57b816": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "Nursing home residents should be reassessed",
-      "sha256": "6ebb7951ea6584aabc25e6517fd4d6056b97ba1897c7db0cbe346f0bc2195371"
-    },
-    "study/46s/sentence/dd013ac6bf3441ac2679@dd013ac6bf3441ac267935f6a634c59c76852d02942beca9bb0b9972fb2205c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "Whenever the patient's condition changes in",
-      "sha256": "e9000e177dad2dd73f6c576b67f9e3ae45ca49258fcee5ea42e303d0425e1ecd"
-    },
-    "study/46s/sentence/538a2560331a0ce1a40e@538a2560331a0ce1a40eb177b7c11ab39e28780e8b10e6b9f968856e7a1d9ba0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "The recommended time interval for full",
-      "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a"
-    },
-    "study/46s/sentence/e2d46aa49dc379678441@e2d46aa49dc379678441c95c14e526ffcc4c0de764e0dd0038fbc509b97f46fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Individuals at risk for PI development",
-      "sha256": "1518459322a25e759241a37d6e0defba58a935ed721e7d911c7f84e14f425cdb"
-    },
-    "study/46s/sentence/6b84d9c3a595a725a719@6b84d9c3a595a725a7198cbdc1b4970cbbe0f3c8a51edff904383e486c4acb9d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Use of footstools and the foot",
-      "sha256": "390dff33d4927e77a8ebad85ae5cc1e0a44ad6137ae45537cfda58fe9252ed36"
-    },
-    "study/46s/sentence/8eacacf1853767239443@8eacacf1853767239443e859e959a5092e6fddfbca5cf8e284b2f1333fe234dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "High-risk patients for PI development during",
-      "sha256": "e67b6a8f6af18557d51876a506781d1b17452c5f760bf754a7f2ce52f98571c7"
     },
     "study/46s/sentence/f8cea614161111efca08@f8cea614161111efca083191e5889797f48869d7ab8a84d4e8b79a6354152068": {
       "source": "Hazzard 8e",
@@ -123451,41 +123277,11 @@
       "firstSix": "familiar with the position required should",
       "sha256": "2770ce6071bf7d2f76e6050f53c1a0904e24e39e2a45d431b3604b81ca89e75b"
     },
-    "study/46s/sentence/7b4108e17de1ba24e22e@7b4108e17de1ba24e22e598d89e4eb9a653875e44dc8d9e5063a530bf94cc194": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
-    },
-    "study/46s/sentence/42fce3730c610661c4dc@42fce3730c610661c4dc74bbe68c874b5db86e9b0f3162c1f148f851bfbc6322": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
-      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
-    },
-    "study/46s/sentence/dbe8c587c0610d06eac4@dbe8c587c0610d06eac4da5b43cb43ff20d95b1dd8e54b18e2b7692d10f59e34": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Modifying to a 40-degree lateral position",
-      "sha256": "6a4cd97d67a6d4fcb898c451eb37d8729cee2082d1de8dc68dcbd4b1130df8b4"
-    },
     "study/46s/sentence/6d5464e89104c383f765@6d5464e89104c383f7655c57b4e8e6692ffcb21d6f75b3451a3d138176dd344f": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: RESULTS",
       "firstSix": "Ring cushions doughnut-type devices that increase",
       "sha256": "8ba42a0088327939187e265f864669093590d849aec6c32ac1cb88633cbd7744"
-    },
-    "study/46s/sentence/8c755b42de08c689df71@8c755b42de08c689df71dd1a4ab45351cacdcd4f4f7b32bf4bcf49e0e138b933": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Nutrition Malnutrition and/or weight loss has",
-      "sha256": "89edae8948c0d964bde1c99f24d9ee96fbf9c5551a1e0f15c9d8e631c8a0e70a"
-    },
-    "study/46s/sentence/82ca220f29f8d566380d@82ca220f29f8d566380d14a91a3cde46b166a5a3b96d1c8e52de0fdb31e06926": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Modest evidence exists to support providing",
-      "sha256": "fe77fed3756c1b0b2dfb8ed64da29c72d5a7c9d42094afe8f97ede9fab252d3c"
     },
     "study/46s/sentence/4cea1b795c3f1986fcdb@4cea1b795c3f1986fcdbdd0829d19f85a8edad8a0418c8e7a33d6c5eab7f206f": {
       "source": "Hazzard 8e",
@@ -123493,143 +123289,11 @@
       "firstSix": "However these laboratory values should not",
       "sha256": "6ad49547ebd089661ec5001af3c68169f1d689c846806673eab04b6e108d6072"
     },
-    "study/46s/sentence/4eab934b60a3418ad6a0@4eab934b60a3418ad6a0800874ab61c3c6220b403ae9f05707da703779480858": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Of these ultrasound thermography and surface",
-      "sha256": "b864cfaf325a091cfc0640ced4b71528a77939bbf7ce63865d35df606408602d"
-    },
-    "study/46s/sentence/dc8650fb3ef26223f8b6@dc8650fb3ef26223f8b62204988aaebdc1a251cf5b56b19c0a2e8a59055c7834": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Devices to measure these charges are",
-      "sha256": "6258a45ec019137055484d75b70235f9c460f71e9924f1a25dc6836bb4d9e415"
-    },
-    "study/46s/sentence/a3c4825191e6cbd278b7@a3c4825191e6cbd278b7d5fd0473a6e7b47cf8f8db2b2e173ee35dac60b0621b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "In nursing home residents critical care",
-      "sha256": "3622af9632c114163fea02e0d97d22ac11e796ab18eef22dba91fdbfeb5a9ffc"
-    },
-    "study/46s/sentence/6b809a79e9c4f62f68ab@6b809a79e9c4f62f68abcafe43872c59bc4e6e679e0aa6fc62c7718b5651c7a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Nearly 80 of those with abnormal",
-      "sha256": "b785384639aef945f35a0e25f472989b657e70db5cd3e270e4bc9c23e29cc13d"
-    },
-    "study/46s/sentence/adc90fe9cf0db936bb1a@adc90fe9cf0db936bb1a8ffb3eeab9d5b0c2037646edafce148ac9a74dee8605": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "A study of nursing home residents",
-      "sha256": "60689a1b0a549de1871a22f8b462a057c1f22b0c42e87cb3326eb5c79efe3a74"
-    },
-    "study/46s/row/0aef1b4d86c325e46b93@db452ba6505ab7d40737675f4ef664b1ce3aebf6d2e1d2ad7472ebcb1199b43f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "PRESSURE INJURY STAGE DEFINITION AND CLINICAL",
-      "sha256": "c00693731be3a9f20951a46afc7321aee8b409d6613e13fbfac7e011791404d6"
-    },
-    "study/46s/row/0aef1b4d86c325e46b93@14ed0d6c60510733453825170f5f75d9cf2eae2e6a7fcfbcb666cd61ec90f942": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "This stage of tissue injury is",
-      "sha256": "602830f9ce773670a0caca452e9fa65df94f4d47790512b1590c051f776e471a"
-    },
-    "study/46s/row/0aef1b4d86c325e46b93@d63cbb048f94169c630415d9af1661e235e5a03ca25c86348236a52b10e9488a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "Color changes do not include purple",
-      "sha256": "ca752c03b6fc55631e7440da3600a7eb83c08a36ae53120d2ad932b87017ebbf"
-    },
-    "study/46s/row/55486be611103d88f0bb@e2ba5b5c216203a4b3a17a9f00aef1d627554e8248ed4e6acc1396022f85ff4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "Left medial knee Left lateral heel",
-      "sha256": "aa23810e606adf92cddee803d68314e0c25713ab5a5ebad8fdcbde75eb14afee"
-    },
-    "study/46s/row/55486be611103d88f0bb@c0bd1b6c51a2ece55e210e1b6365d84d01b6890e1bcf799019afc9c7389f8acc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "Granulation tissue slough and eschar are",
-      "sha256": "79d9b25b3c78c667861a9f9642aa71e49e513531c57c0c9675c990a3202ac79a"
-    },
-    "study/46s/row/55486be611103d88f0bb@1c210c02d8ae3327a4425546e9fcd03f6a79595f047673392461b410757e4f0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "If properly treated these wounds should",
-      "sha256": "5278fd53ac046b6dd2fa25e68775caf20ac2a65d0350bd323fa660200b2665fa"
-    },
-    "study/46s/row/55486be611103d88f0bb@854fd236d70c9b5b5bacc48d45927db194b30a731c919370c0c113268059a2f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "This stage should not be used",
-      "sha256": "778f0816d41ef72a671850b09b4af4fa1a466ef9dffcdbe8c3a5a6670bdb183f"
-    },
-    "study/46s/row/2669dda46cf8eae7d4bb@df0605edf7ef7c606938ba3350f9bf9db6fa336b74cd50728aa1f8206c4aa6f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "Stage 3 Full-thickness loss of skin",
-      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
-    },
-    "study/46s/row/2669dda46cf8eae7d4bb@0758e079bfaa30133135e8599d7a89bc47d723e054d21295310826bbf2bf1610": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "Fascia muscle tendon ligament cartilage and/or",
-      "sha256": "51ebc385aac62ff937aa9da0b6f3b3cf0b91fb4c973120b43fc38b906a7125b6"
-    },
-    "study/46s/row/034f8670304ffdb9bbb0@612a17eaa73117990ac271d2710fad5d7342342185ddbc5ba18f73ed8dc8e9af": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "Stage 4 Full-thickness skin and tissue",
-      "sha256": "309ba40a928ea72117099f14a06da7559d7811638223114f43e99fe5307fbd6c"
-    },
-    "study/46s/row/034f8670304ffdb9bbb0@1610985d4746dde9c4f692648ccd642f04b7014f09dc5fbe07603aeb6b09fb20": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Osteomyelitis is a common outcome when",
-      "sha256": "50c125ad6ae52bd64771f51d77d2bfaff479cdf5978264e2e39a44f5a3a575d9"
-    },
-    "study/46s/row/28618af85dba02679bca@b6a7926fde2fafa1b54cb8bdb2e0490ba0123ee3b1574a7aabb4fefc5fd071ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "Sacrum Unstageable Full-thickness skin and tissue",
-      "sha256": "94af29bebd5524df3410c0bab8b71765a1a377915d009b59546201a38ec540e2"
-    },
-    "study/46s/row/28618af85dba02679bca@b53d001840b68140f8f39f614925dc33c5006ee5c63e26818c226336687fb951": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "If slough or eschar is removed",
-      "sha256": "d2b3ef6f159e42680e39005fdeac3527e696122da6d532475259c6ee043939f3"
-    },
-    "study/46s/row/28618af85dba02679bca@ba9dbd3be5fedbec720e9d3d72b1cc70c6c6a084c32fe582d8ec004b516e18f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "Stable eschar ie dry adherent intact",
-      "sha256": "c1e70b2acb6edb2d9398931202fb3139d93d332ce83c4659f407ec452c1f6635"
-    },
-    "study/46s/row/96bb4bae68b59aa433fa@05c125d8a4a40a207756b2de2edf73adfad09faa693a24af19ac8f130c0c9ad8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "Right greater trochanter Deep tissue pressure",
-      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
-    },
-    "study/46s/row/96bb4bae68b59aa433fa@66e1f309619caca86f11540f0ee08313a707fef20bfa8f44e8be0a35d88087cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "The wound may evolve rapidly to",
-      "sha256": "58763f25a40915575905e733d9147d0cee2d14579646e3bb7fc148943f4af0d6"
-    },
     "study/46s/sentence/20c62c1fbc16eecea72a@20c62c1fbc16eecea72a4a8c28af24505b1f8616ff2702d5f4886eed4234cd29": {
       "source": "Hazzard 8e",
       "locator": "p. 687",
       "firstSix": "These PI cannot be staged using",
       "sha256": "32f727a30f1c3aef20709c5e897e98868bcbd21d7370411a5be357731d64ccd6"
-    },
-    "study/46s/sentence/c70df4c44e1c783e13f3@c70df4c44e1c783e13f33ef886bdff6c8f8a3e5997334a93af1d72df4243d87f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "Skin failure/terminal ulcers Clinicians have long",
-      "sha256": "9792d908d32a86a0700579d8c2256e2b38dc78296e644e1bef35049e771d7d11"
     },
     "study/46s/sentence/e0adacec6f8933bdffa2@e0adacec6f8933bdffa23e409a2d1249ed06fde7b60f6953cacb02feabb3baf9": {
       "source": "Hazzard 8e",
@@ -123637,233 +123301,17 @@
       "firstSix": "Continued MANAGEMENT OF PRESSURE INJURY Pressure",
       "sha256": "0aa7eb8e710e3d4dda01e5ff05034a3c667a54f789a8284955558dc3adcbbdc1"
     },
-    "study/46s/sentence/6630be49fd821ce68ec0@6630be49fd821ce68ec07c74eb4765f9b3db9d9ee987d33eed288881f8bd2755": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "Pressure redistribution in these patients is",
-      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
-    },
-    "study/46s/sentence/07229be40b925c9e4392@07229be40b925c9e439240f7f06af38f8a00ca850ee859c4d8bd86e47828c38a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 689",
-      "firstSix": "Similar to the PUSH tool once",
-      "sha256": "c3bd9a78c54ef59dcd5e18879b5b0ca3278e8007e2964f14d46a1df8a143f99a"
-    },
     "study/46s/sentence/bb913c8f6123b76ff28f@bb913c8f6123b76ff28f56a15aaccb86f93a257d8b43f8127c041ee95eb9dfc9": {
       "source": "Hazzard 8e",
       "locator": "p. 689",
       "firstSix": "Improvement rates for stage 3 and",
       "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
     },
-    "study/46s/sentence/e947cfc64f8627175b5a@e947cfc64f8627175b5a75cbbfb12527650835cd7748c0b82f03eddd3407e1de": {
-      "source": "Hazzard 8e",
-      "locator": "p. 689",
-      "firstSix": "In general the patient should not",
-      "sha256": "12351117d172d9b9d54fa12815112eb1471d621840910cf666d41178eba2c93d"
-    },
-    "study/46s/sentence/7d854b36eca4799fdc9f@7d854b36eca4799fdc9f9274816c83c6976e405149a258b413cbac79465aa12f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "These patients require upscaled beds side",
-      "sha256": "7eb5b4648c840df53f5fc6758491cca9f73bd61764be2e337ec451ac793c5d13"
-    },
-    "study/46s/sentence/41bc86658e33c82f75fd@41bc86658e33c82f75fdf4d889c6aa56c49412f2a66bb0d3d1f2421727c299a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Use of reactive support surfaces such",
-      "sha256": "7c70b1c09368cfd84f30642e720ce254cc5768238956c57def2323f1c4a2e23d"
-    },
-    "study/46s/sentence/d89e6214ac7d7c51e00d@d89e6214ac7d7c51e00dfa3527732e2f7047389b62f079dbc0c399cfbce5b75e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Healing full-thickness injury is aided by",
-      "sha256": "fb5ff1873877b04f1929e1fd2d6baee04c1e1aa29799717d68912a445a26eb24"
-    },
-    "study/46s/sentence/442e7fbf6c9b13bc5598@38f1022dcd1780c40801ac541adf5b27daba4b6b1c166df44946cf73c4587be0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "One retrospective multisite comparison study showed",
-      "sha256": "39364cffc41c85c6263707bfd3506248a30af8a531bd74269645a11f31c71ef5"
-    },
-    "study/46s/sentence/40427f09c7fa37820d8c@40427f09c7fa37820d8c0617f17ffb5bf11645dd1944725022c7c9278062a0e9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Providing 30 to 35 kcal/kg of",
-      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
-    },
-    "study/46s/sentence/af1c135a054e74914bbe@af1c135a054e74914bbeb37ca4ded8a88fb87a7b20784f183eaaa3e65dfcc676": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "The preferred method of feeding is",
-      "sha256": "2f11fd127926d80e912c5d56e1e95db230b727b866eb77a1cb9b6818944ea066"
-    },
-    "study/46s/sentence/4b307ece59bc5db3b563@4b307ece59bc5db3b563ac15eb981cf95e5489921bb317f250fb0cfa20a25771": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "High energy high protein supplements are",
-      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
-    },
-    "study/46s/sentence/f56e34f041fc96a7baa4@f56e34f041fc96a7baa4cb8bdecd073d5759df90e86b8a05740128f86eef771e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "No evidence exists for use of",
-      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
-    },
-    "study/46s/sentence/181fca8efabea486cd51@181fca8efabea486cd51f4dba5c7e203148f459b3349b81337d029f6117efaa5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Megestrol acetate Megace has never been",
-      "sha256": "74dfaa41cfb9e4f581ac1bc0824876de62a29a3f6eb13eabae6fb3286b83e353"
-    },
-    "study/46s/sentence/615a81ced5b016744bcc@615a81ced5b016744bcc1eb65c48d80acf83c70e7f83e064d7c611b4cb2900e5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "However providing tube feeding to persons",
-      "sha256": "790b9cec02b8d6c8cc3f470ecb8e24854637a0a14c488949115de4ef45fc9267"
-    },
-    "study/46s/sentence/b0538659326fd8f72dc2@b0538659326fd8f72dc279e28e47c2ac531a6c67ef1b5f3203a280955653447b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Individuals receiving enteral nutrition via a",
-      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
-    },
-    "study/46s/sentence/35510fd3cbb65ddd1df8@35510fd3cbb65ddd1df8665d8e41ae5e2da7a2cd668fe0ea7d7cdf02ce58b93a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "For wounds with large amounts of",
-      "sha256": "9187de10ba2bd86971458fb21ab91ed0ebf5ebb06704a7c20b06598f37609eae"
-    },
-    "study/46s/sentence/a0417addba1f837dcbdd@a0417addba1f837dcbddc1721a17c348f6626b4d8987c4631f31f63517216212": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Antiseptic cleansing solutions include hypochlorous acid",
-      "sha256": "40e64a5e8e2b90f3d1c52374fb6e86a793180866c5a6c0b63ae1debd9c442c07"
-    },
-    "study/46s/sentence/8f9f7faef807deb72144@8f9f7faef807deb721443b81b924bfa267152786a7219c7e9e5818fb62ed5555": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "As noted above regular gauze should",
-      "sha256": "5c8f24688f00be7749df06152e00aed6a738ba62375bf28cf420f200b99cfabb"
-    },
-    "study/46s/sentence/6098f5951faa76b31266@6098f5951faa76b3126651deae438230491b089861ce91141270f1ab72103062": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Controlled trials suggest that the use",
-      "sha256": "ac0176826cd8bfdc1808d0d54e7db8088e22ffc8a1d808dadc6f97bf038567b4"
-    },
-    "study/46s/sentence/a5634d8662cd1e2317b3@a5634d8662cd1e2317b3cdf85f14c33ce8fc6cd9b5d00508c8f790c60c73c090": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "These dressings are changed every 3",
-      "sha256": "a617c5702c908bc8f9e0623e7cb7342fb180701c6ca2d30fc8ab6bdc47cba338"
-    },
-    "study/46s/sentence/cdcc1794dd2ba3842c85@cdcc1794dd2ba3842c85c6ce841a47dcc80d9f67055e6ccfa317eb3b121052bc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Nonabsorbent so can lead to wound",
-      "sha256": "deef0391686c1b913972b9a812af7469259f90a12c2b6076179ea56efc0a19b8"
-    },
-    "study/46s/row/dd8fb173a94c3117c66f@336a7842d6db3bef9e9e4140dfacc666530d0dd2ad427b5b9b16ef281650cc42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Moisture vapor transmission rates MVTR vary",
-      "sha256": "8f3a85b4006d63de05789d8d0e48a5dfb10b43b93eb6714335d355582e76a9c4"
-    },
-    "study/46s/row/dd8fb173a94c3117c66f@21bb2bdf53d0ca16384a5e44a7ca59b3239cdc6edb605bb00f7d65866fe223f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Nonabsorbent so can lead to wound",
-      "sha256": "deef0391686c1b913972b9a812af7469259f90a12c2b6076179ea56efc0a19b8"
-    },
-    "study/46s/row/9d90b482a6aab4ceed60@a18354aabfca9aa840074cff89cd7680cec123b9307bb3949741a0197ccb51d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Controlled trials suggest that the use",
-      "sha256": "ac0176826cd8bfdc1808d0d54e7db8088e22ffc8a1d808dadc6f97bf038567b4"
-    },
-    "study/46s/row/9d90b482a6aab4ceed60@0da5eefda453f1474516688382d936b034815e123e6ec866b4f4557f34a8c769": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Not indicated for heavy exudate limited",
-      "sha256": "70426fba1d66978298c5dee06640b3f2d35d3ee4d54b249484cd9c57c85a152c"
-    },
-    "study/46s/row/9d90b482a6aab4ceed60@46682ecdbb3a0cb40e5d3369d82a6d3c8bd417f9c6183093c9f2a64cc3946d2f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Use with close supervision on immunosuppressed",
-      "sha256": "d00f169faa9bf400cf6f327b6f51821e94551a4169ca3869494a5ef321f48490"
-    },
-    "study/46s/row/a99dfcd026e008b2a1ff@8cddb7c5993f34cc6e34f1842baaf2373dd45307c8acfb8a0548f64a2be25e8c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Cooling effect can help relieve wound",
-      "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403"
-    },
-    "study/46s/row/a99dfcd026e008b2a1ff@3ebac635dd43866d98018495863b3520518840fe9f3ded18007b81625904b7ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Requires secondary dressing or tape to",
-      "sha256": "d4e6d3e870a0f769f667c7eaa02b9a2006997305b72449efe3eeeb9d896209d6"
-    },
-    "study/46s/row/d57554abd8fc7d40f0a0@3ebac635dd43866d98018495863b3520518840fe9f3ded18007b81625904b7ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Requires secondary dressing or tape to",
-      "sha256": "d4e6d3e870a0f769f667c7eaa02b9a2006997305b72449efe3eeeb9d896209d6"
-    },
-    "study/46s/row/d57554abd8fc7d40f0a0@7a3a967e388523fb8dde08316e2688581b4d7e76d1f4871b7d007a9d7b39269f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Some require wound irrigation for nontraumatic",
-      "sha256": "8dc22743aab685c009298514d8a718eef733b74c2249cfd9543c8c74b50913f5"
-    },
-    "study/46s/row/d57554abd8fc7d40f0a0@3c49cb026a1bb6a58452a058412bc1187bcbdbd674a1e3363b913370869cdd23": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Hemostatic properties",
-      "sha256": "f617153e4f36021c2ee22e0cda2827c4117fa5d8f3a16dc7d4cb7032347262a1"
-    },
-    "study/46s/row/d57554abd8fc7d40f0a0@06deec41428283e6b9418d47cb35ad55c080bee778109992551265f0d3a56c96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "May dry out should not be",
-      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
-    },
-    "study/46s/row/603fe60282f88f430e5f@18ffe486e8b9825864e5826e9c004b31a7a123a80bece13a61217613619a1869": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "May dry out should not be",
-      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
-    },
-    "study/46s/row/603fe60282f88f430e5f@5fc1407b74c0cfb41f6e5c78f0fda60edfb9d0ac91cf435314f6037937254a96": {
-      "source": "guidelines/PolyMem-Pad-or-Roll-Dressing-IFU-5930-Ferris.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "DESCRIPTION PolyMem polymeric membrane dressings are",
-      "sha256": "c05d10ab94ba419a84bb898885876ea557f7fc985bc48df129be5722e6ca78b1"
-    },
-    "study/46s/row/df9e317d6ee684a756ea@df9e317d6ee684a756eabc2afd90651e6b39420d1752c725d472a653066156f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Topical cadexomer iodine silver honey or",
-      "sha256": "611082be07be252c179c7473155422f5160ed2d2debd5b245a1e8ce032f6db30"
-    },
     "study/46s/sentence/f08c4c38dc32c8bd7384@9d0bf9846aa21e35ebaa5189f5e135a91b2a915736e4287423a8591bdab8d3cd": {
       "source": "Hazzard 8e",
       "locator": "p. 693",
       "firstSix": "PIs are typically colonized with greater",
       "sha256": "1e2ef366a52a625612d98f99a896e4622e6843e6611157229e3273764a9ed37f"
-    },
-    "study/46s/sentence/8e9520c504aaf1a4627a@8e9520c504aaf1a4627a8ade5f203fb6fc0b95d0b321b80a7ecc546e40d6501e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Clinical studies show 60 of chronic",
-      "sha256": "fc370ce05ddd094c4e40551c2f0cd71fd8af840d14d9b218176f59c64046ae6b"
-    },
-    "study/46s/sentence/398fb5cc88538ba57e9e@398fb5cc88538ba57e9e52a1e284fe9c6699eb690110d465d059569542c49564": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Tissue biopsy or quantitative swab technique",
-      "sha256": "4691f87392165054f6bb0f5ca4d709e8bce7fbe78225b0ef50c8274157cd42c8"
     },
     "study/46s/sentence/671681310f6fc212340c@671681310f6fc212340c78034b06e16dff9282b09e3906edcc22e51a065b8a0d": {
       "source": "Hazzard 8e",
@@ -123876,204 +123324,6 @@
       "locator": "p. 695",
       "firstSix": "Osteomyelitis has been reported in 32",
       "sha256": "01f8146822138525c6cef8a215f81552370a7ffd9159b446388936644be173ff"
-    },
-    "study/46s/sentence/9f4a29e282236d3d91ab@9f4a29e282236d3d91ab0a20c44185f1374987cbc00fd812e2b257ef5d575153": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "The strongest clinical indicator of osteomyelitis",
-      "sha256": "cb2b5dc624519283a99676eb4871f4355793be9a9484ad16f72fcddc651ffe81"
-    },
-    "study/46s/sentence/46da4330647108441ea3@46da4330647108441ea3b74935ea9870ca2387616e2eab80ce298e3564743661": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Most infections are polymicrobial with a",
-      "sha256": "7a5855040ad737aef2a7fc1293417114aa31fc0c5e0723ebc6ea3e0043cb4a7d"
-    },
-    "study/46s/sentence/e60970cbceeb4f9a49f8@e60970cbceeb4f9a49f806cce52bb779ffbe58f2dee78a11eaccc22e6c9cc264": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Plain film x-ray is useful in",
-      "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
-    },
-    "study/46s/sentence/d7bfc441d879885d8eb7@d7bfc441d879885d8eb70557b83b1fedac79cb3f3ea3840572412470b42f94de": {
-      "source": "Harrison 22e",
-      "locator": "p. 1038",
-      "firstSix": "Fever may be blunted in patients",
-      "sha256": "2ed0bce245d7288fc75c132bb82550397e33297df232c8c6613e77bb09040bc0"
-    },
-    "study/46s/sentence/8d074ddece96606726f7@8d074ddece96606726f7a14c96e6ec59acc3729b3500c0932cb71c336e93d553": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Clinicians should institute systemic antibiotics for",
-      "sha256": "4b864bb9a153aa4819223db06aaed4424c2d2437a8bb3fa66358414656c8781b"
-    },
-    "study/46s/sentence/e9e26ed6b7685df62dd6@e9e26ed6b7685df62dd6cf1c95eb9ca426236a64815b1136f8131a3a00dc07cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "For oral therapy for methicillin-sensitive Streptococcus",
-      "sha256": "f15490f664e812c8424ebbca19180579bc232799f7b172db667898cd04abb06e"
-    },
-    "study/46s/sentence/4e9169e5a4236508f5d1@4e9169e5a4236508f5d1089a94c752dc94c6f08093d7bddc6f8e3e4edea1423d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "For suspected MRSA clindamycin amoxicillin with",
-      "sha256": "b3cea765e73e6c4871041e6f0d8ce2ec8e34448bcf510af5e032a249c500b464"
-    },
-    "study/46s/sentence/62c752b07ce272a75c73@62c752b07ce272a75c73aab49e4c39ae71932decea15160a7fcf2a5ea700b4ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Because of the high mortality of",
-      "sha256": "c76719e82d3b8890355c4def00477a46d04ca2c49f0674b47afc2b3ec921cb62"
-    },
-    "study/46s/sentence/c8f98c5bae10a0dbdbb3@c8f98c5bae10a0dbdbb39a49aa1dd7884990cafcd41f2bf2dc855d679377b4fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "When parenteral therapy is indicated many",
-      "sha256": "3160b5a252ae0850674e71551b9e588bf1bc60e32becc17e689bd429f7607f73"
-    },
-    "study/46s/sentence/881c2b4837a82b4690b2@881c2b4837a82b4690b2aaed23ee363f7c01511923137f1599bca0311dd24778": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Vancomycin may be required for MRSA",
-      "sha256": "2b40f9c25b59cba5dbcabd982c0c0735e0b20e890368fa788c11d5882f55e47c"
-    },
-    "study/46s/sentence/61fcc6e11273a05ed740@61fcc6e11273a05ed740072406e259ce2c0b42f39776dd121a80c11f36076a00": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "If anaerobic infection is suspected metronidazole",
-      "sha256": "965a1f83383e0dd6c195e5f2a2911eabb88a26543048fa276a03c261b6e76b5e"
-    },
-    "study/46s/row/f43b24852c642ef73b43@bdd1e4020359d750d1444df7d34d1c45798ae31b4c1a9bb4a01f0c72587217eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "A PI should be surgically debrided",
-      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
-    },
-    "study/46s/row/f43b24852c642ef73b43@d5d863c16e1d0e88868c19172c1eec0e57e1a76bf810ae94ecda506d42ff7a1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Debridement of wounds may be done",
-      "sha256": "2fcb1b0c97f04f26b3ca706fc8bd86eee0a4bf72616a4c8b85002343b5f5c194"
-    },
-    "study/46s/row/f43b24852c642ef73b43@ac8dbf535dc91832f563deb20b55d8abefc50bd7573aa392591223437e3cda73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Relative contraindications include anticoagulant therapy and",
-      "sha256": "69e69da2f787df3b93ebc1be7da8ec73d42846817c82a0e8bf09fa2b28fb0070"
-    },
-    "study/46s/row/989a36632e8e21f39680@ec1398a5951e3c5af68aac50e54b15ef0ab1f55edfa90684c0ba0ac0bc9bc11a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "A monofilament/microfiber debridement pad removes slough",
-      "sha256": "d04bb479a89debf42fe42d35ac4e0a4f84dc0784883791342cbe023ba3af7397"
-    },
-    "study/46s/row/989a36632e8e21f39680@b132546bcbc601a3a005028c62d4656a4a96b3e8b25a5586a248fb8a9f1192db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Grossly infected PI can be surgically",
-      "sha256": "91941ebcc4a1bea0f7b3933e0138ce3571fc75c32c334fc5a5c6c7b6df1897c3"
-    },
-    "study/46s/row/989a36632e8e21f39680@276e17f971f53ea436e2f670fafcefb3f70a8be0c0f45072d9918b2be24349bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Wet-todry and wet-to-moist gauze dressings continue",
-      "sha256": "7e9605a50ea9f9c57bcb529f0a28f540969dd1d07a7bc19923bad4f89da56556"
-    },
-    "study/46s/row/b2c98ee27150fc4b3a95@84660b40919aea24867b2df2883a8d411885bdf4669027913eb9b30604a4b46b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "A common practice is to use",
-      "sha256": "2c741c3e5569d8ae8fe30a34bd3379f91c58eee6f27a9f0a6fb06de43910c84a"
-    },
-    "study/46s/row/b2c98ee27150fc4b3a95@b3c60a24058fbed1bc63680903a6a2410ebb7b19340e77cce1317996a697a374": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Debridement with enzymatic ointments is faster",
-      "sha256": "8550a541d590bcff7bab250e0694c8e27296515b75c06270a4a80d57d47b4087"
-    },
-    "study/46s/row/b2c98ee27150fc4b3a95@1610797af61c5cf4b1b238792db39494c87ba5867780320aa79d028b208ba4fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Nanocrystalline silver can be inhibited when",
-      "sha256": "63a1b74781442cb9059cca8cfcd2838c59cfec8073a8b4e2ff37a0357171c001"
-    },
-    "study/46s/row/f46ccf15a530f8ac5a31@3440f827ffedc6d40465ad29dc6772a4d54216f942f1e49393b37e38bf5c85c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Use of occlusive dressings maintains a",
-      "sha256": "793147c1fc4c3da067575f796ddb2bddc364f469141508f6c1a91e920f2d2f17"
-    },
-    "study/46s/row/f46ccf15a530f8ac5a31@e417f1bfad3c3cc67c1445a2f2c299f921ce1d46907c7a6c9d945912f423b4f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Autolytic debridement is contraindicated in the",
-      "sha256": "c9a3b5ffaecbad4128a1703e8e5da9d691d7a53cefea8503e30d281dd57b887f"
-    },
-    "study/46s/row/5622d0cc738a27e6fa4c@5ed7284a467942b73770fc1a6f9cdb73af2547fdada19073311527aea8b2f37e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Biosurgery is the application of maggots",
-      "sha256": "b3a0b6d11505f64e335be8e54f25f2a663d89e150240858ebfb56928a06f9677"
-    },
-    "study/46s/row/5622d0cc738a27e6fa4c@40e22161e41847c3c2e508ccad98c0fe2bf1e3e98ea30e87882c542b6ec06ef7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Comparative controlled studies evaluating the use",
-      "sha256": "bd6618c38bbbfa73e5f545aab35b206408b8978af10bec0a3db3597f9b3ea640"
-    },
-    "study/46s/row/5622d0cc738a27e6fa4c@93c0c508aeb4cc52a78990d9cd3ee154a5ea255a111f29db3349d03a64ae4a22": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Biosurgery may not be acceptable to",
-      "sha256": "02a60aa03bd36ec61bf895300285171c43653dd0f882eff48de079b8e1e31b5e"
-    },
-    "study/46s/sentence/e0ac9e025ee6d468d3cf@e0ac9e025ee6d468d3cf63ab2dc23695e5437aa13035fb75adb023bb34d7fe69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "These fairly novel approaches to PI",
-      "sha256": "b56a3329a04cfdfdfe0e235d59108618afac74e45dab381d0a9c21e0328be9bd"
-    },
-    "study/46s/sentence/781908390df06753ab7f@781908390df06753ab7f60755f6a18f630022234edaf06cd05dd1d2a82b9ec17": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Compelling evidence exists for the use",
-      "sha256": "1f9d3f3379b0b34de2cce90540872d170cfbcbedda6f31b3ba99adb0f360b068"
-    },
-    "study/46s/sentence/5576f416ee79c8739565@5576f416ee79c87395653da85e8f7c64c696159fbdba426c42c2241e1d940b09": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "Conditional recommendation Very low Supported by",
-      "sha256": "2f45d606d73e1491a481b0a5eaa37453f1f4276dc778b03b43347bcff0998ecb"
-    },
-    "study/46s/sentence/9e6c52b034d6e5413fe4@9e6c52b034d6e5413fe4d9842cea0374d89da76a2867179536e746ec19dfd927": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "NCLFUS must begin while the deep",
-      "sha256": "b707eb8635985033f54f165f5c646a5a99605d67ffe5a78e980a3cef090c72b2"
-    },
-    "study/46s/sentence/67ca5f0623003a0e0266@67ca5f0623003a0e02660351cb33e3b3f06f526f19e165776750192c80e4f801": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "NPWT is intended for use in",
-      "sha256": "3b1a415f0dc60ce62eb8ccffd1c93b49e0230940ca7fded3dcfb9046135c2e43"
-    },
-    "study/46s/sentence/f36f16fbc9d36f8140ca@f36f16fbc9d36f8140ca6aca0d554f02eed4f84feb349ee1eb58d14040753146": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Thus the long-term outcomes have not",
-      "sha256": "8643603270e942c73d5b43fd7536a1aba13e6bbb917f0a41b60d68bc34d8a5e0"
-    },
-    "study/46s/sentence/e9d9081fa8b45bfdfdd0@e9d9081fa8b45bfdfdd0b7bb2f68a7b27193af94d99f12417e252336192cf29b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Surgical complication rates including dehiscence infection",
-      "sha256": "e4c345c92f27dbdc95c582120a6c528d9080b995f9e66256c189eb5d02189b7e"
-    },
-    "study/46s/sentence/c6c0789a0dc605c2c931@c6c0789a0dc605c2c931618e3cdc69ee443c3fa1bf14edb3c5057f5c334f315e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Pharmacologic strategies for severe wound pain",
-      "sha256": "9bd6c6b3bfddc48eae0a1c0632831106876bc64be6974c6e088723952b598e81"
     },
     "study/46s/sentence/ae063b07b0d6711dd810@ae063b07b0d6711dd8108fbc4be79abb47b03375342dfbf52042d4e35c233be3": {
       "source": "Hazzard 8e",
@@ -124152,12 +123402,6 @@
       "locator": "PDF p. 2",
       "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
       "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702"
-    },
-    "study/46s/sentence/be5c52cb9b07edb95a08@be5c52cb9b07edb95a0826a199a7fd7b028b252a53149b8e58f0d584b3b99536": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 35",
-      "firstSix": "מי מהחולים הבאים מתאים לאשפוז במחלקה",
-      "sha256": "336b3f778b7a495127d83c9aae3bc40ec5b22de82992ff02170bf194befcde18"
     },
     "study/46s/sentence/afaddef352885abc3bb6@afaddef352885abc3bb6863e34e6340bf7d82b8e2dfa838ce565e3861c4ea02e": {
       "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
@@ -154718,101 +153962,17 @@
       "firstSix": "ED C can be first choice",
       "sha256": "0ad42fd6c36cbdc5c62410bc17e34dba0ba296103b39fb375d1976b3106f1cf0"
     },
-    "study/46s/sentence/2746ee106adfb08c7ef1@2746ee106adfb08c7ef1a4053b8101dd345aac3f869e8741ce320d4e9afa0c33": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "Intensive care unit patients with sepsis",
-      "sha256": "5c645bb986bc62d1d21e14004a839204f3c3ae2597f1bb2a70be2c2bbaf589ad"
-    },
-    "study/46s/sentence/d51df2daacd86915d482@d51df2daacd86915d4820ecb714c48e41a8e5fb5ff06c5ad9a91dce0b5fa2855": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Patients admitted with any diagnosis reducing",
-      "sha256": "835466c12329b73f822739c6753cfd30674bb6c4530103a5fcdf550d09699836"
-    },
     "study/46s/sentence/e3f3c210f1f7f2e48d73@e3f3c210f1f7f2e48d730e292cfffc6880e7dd1432cddaa458b1b59c9e14a7cc": {
       "source": "Hazzard 8e",
       "locator": "p. 684",
       "firstSix": "Position the patient at a 30-degree",
       "sha256": "bf6549cf8a1e83537047e794c0ffd492a2246985d874be5a7b0b475777fff773"
     },
-    "study/46s/sentence/584d9915a02bc72663e6@584d9915a02bc72663e667c990980bff276b45cd2cafa4cb3c430b0b306d66eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Turning sheets and overlays are useful",
-      "sha256": "d0c9471510214986144f8bbd17958f2c50f72548a785cadf5783e8f537bae3e9"
-    },
     "study/46s/sentence/97ae29ac04c339d8f3ae@97ae29ac04c339d8f3ae136d258fd8f7380c3ef8671c4ee180d1930fa553a6c5": {
       "source": "Hazzard 8e",
       "locator": "p. 684",
       "firstSix": "When possible individuals who are able",
       "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
-    },
-    "study/46s/sentence/a8a78ea2040def548247@a8a78ea2040def548247eafcb300bfd8906a6936999b4850a97cfb1e66fdadcd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "If the PI is on the",
-      "sha256": "bc635940867e2318980e07ab39773e551f793e9337d4953da0eb5a364e7b0e8f"
-    },
-    "study/46s/sentence/d1b0b753adcd4b6f7bcb@d1b0b753adcd4b6f7bcbcff4ac53a5ee5e0d56fb7bdd05c768db05c904e7ee2c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "When PI occurs on the ischium",
-      "sha256": "e49193a5f390c02813f78b75014997d9e3d81ffb72b3255ed8f8d4331ff74c56"
-    },
-    "study/46s/sentence/91351b40cb145f6cb140@91351b40cb145f6cb140c8d8aa50fa7656213a9c714b154ebbba91020d171bdb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "PI on the heel should be",
-      "sha256": "831d3c8d185dd3d6d80e076015cf39268e0d0028d1436e88056c12e4244d53fb"
-    },
-    "study/46s/sentence/32402701059dcd99a4bc@32402701059dcd99a4bcf7e9e31e3874d135b2bed5c24dc1ee044b24342de2ad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Cadexomer iodine medical-grade honey silver and",
-      "sha256": "44e549682a1b01dbf6f04273d38400a385451ac5e8c7340ce5ce7bfcf3b99dd8"
-    },
-    "study/46s/sentence/06662a3c76b3e3aefcb0@06662a3c76b3e3aefcb09f5e5e373d605f9ee258355813774b224af70aca7f8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Mupirocin is effective against MRSA",
-      "sha256": "72a75fe9c55870cc9c0dc4fe9a09aacab8fd68f822044d13a8047ca27856f985"
-    },
-    "study/46s/sentence/fca3eb0b82d5be168454@fca3eb0b82d5be1684542bf0853682b95d49be7cc62adcac1caa40066a03ff5b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Plain film x-ray is useful in",
-      "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
-    },
-    "study/46s/sentence/2377982d64751cce34dc@2377982d64751cce34dc1e2ff2f046c7627f53f284bf826d90097f219e1bb414": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Management of osteomyelitis includes surgical debridement",
-      "sha256": "d73ff8a59648f016a9c4a1bf117db929aa070c306fb4924afee5da2802888574"
-    },
-    "study/46s/sentence/51d5904b35c1a666b52e@51d5904b35c1a666b52e9fa82e2e0b9696b7755bce490e67e3c28e206c601ce7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "A PI should be surgically debrided",
-      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
-    },
-    "study/46s/sentence/605a485c671a74c502e0@605a485c671a74c502e036b04dc05736568a6914af2d9b4cae5479974d47536a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "The odor can be concealed with",
-      "sha256": "95fdfaee1f44f02654cd13746bfc66b813098eb6734ed29f59390855eba79a78"
-    },
-    "study/46s/sentence/d376c944120d3e583ead@d376c944120d3e583ead834a0d77f9598fd330d8c3405bb3b1402b5eeff46949": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Palliative PI care may include adequate",
-      "sha256": "1f93affc185f51264517745d8bbf2f6334df41b3e95c58b71f3af9aa054787bd"
-    },
-    "study/46s/sentence/a306058f008729752922@a306058f008729752922c0e448447955c9d2a4857f7bf39806e8e7a2af76bf0f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Providing pain medication 30 to 40",
-      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
     },
     "study/61s/sentence/39fe429e8bb06352290b@39fe429e8bb06352290bde16175c5b29fc5189437dcb911724c4f79bd5fce755": {
       "source": "hams/Hams8e-ch53-Parkinson-s-Disease.pdf",
@@ -155485,42 +154645,6 @@
       "locator": "p. 1328",
       "firstSix": "TEST PROS LIMITS H pylori stool",
       "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
-    },
-    "study/46s/sentence/b2348e6aacd709d283a8@b2348e6aacd709d283a8b06966202aa43b6d44c1676895a93bb8b0fbfd337b4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "On the other hand clinicians should",
-      "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979"
-    },
-    "study/46s/sentence/9a9cf16419d9a48efdfc@9a9cf16419d9a48efdfcb0bb80f569c64209ec5139988a2b65db2fcaa68ce1f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "The general time frame is to",
-      "sha256": "6cb14632b767210b3bac699b1591ef1c503e7d5a6045ec68112485669aea3405"
-    },
-    "study/46s/sentence/3072bed83bd05cd63af3@3072bed83bd05cd63af3c9389d05722f7ba56c78c978ec6f5036698450658018": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Moist wound healing allows wounds to",
-      "sha256": "02b2b175747b541b1678f1a0fcd06d37e31dfebc2b2259c98e9e54bec3822dba"
-    },
-    "study/46s/sentence/fe193223127ab8e5be3e@fe193223127ab8e5be3e936fdd0fde9dcaabb299c215e19900250dfc4e562755": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Further while recurrence of PI at",
-      "sha256": "7d1c675a1490f595e78d05d195f63465944b5377a45ee1b343579f5cd1cee2cd"
-    },
-    "study/46s/sentence/a4d8e047d2ccea85af1f@a4d8e047d2ccea85af1f03483a7fa9c9282897bcdcb8b637655ac9529144b3d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Two options have been successful for",
-      "sha256": "3aeeb3ce3cbf893329d85fa64be1dec1954874c3518bebfa23cde1f246b41cd0"
-    },
-    "study/46s/sentence/889bcdac5ab140929d32@889bcdac5ab140929d32f17d94893722dde0766613d7eee5cb37a2bd566b609d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "PI should be dressed with highly",
-      "sha256": "177ba2f0bbec9a177f56a3748f17133dea5ce59dca4c5aed710bd39bfe99976a"
     },
     "study/47s/sentence/edaa0f5ecddf278f27c7@edaa0f5ecddf278f27c71d90be0508695afa8b18fb1958c5be02fb240ff3cd12": {
       "source": "Hazzard 8e",
@@ -159058,18 +158182,6 @@
       "sha256": "48bec913835da7f6ff0206729157110a305906d1ad8976ee0a4bf294e41a235b"
     },
     "study/46s/sentence/205bc903b3b00d46a844@205bc903b3b00d46a8443060f8a1fd3472bb07a1104717bef7ff97b3a23cb56b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Systemic antibiotics should be initiated for",
-      "sha256": "e2b5d8559f9292e5cbed3fb3bebb6f5bb86a91cbb64af1c6cff2403a1da295cb"
-    },
-    "study/46s/sentence/a139da4b291329a7c414@a139da4b291329a7c414c88ebbae0ccf517ca33e2998edae5066038efdd15de5": {
-      "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "In the Recommendation Table 2 Recommendations",
-      "sha256": "eac7263db44cfee854d7555493aa4af1f56e0106c1b3e1108524a46770170bc3"
-    },
-    "study/46s/sentence/4d75fac626b045709308@4d75fac626b0457093083512f8063ba382f40e7bb2a585e9208318645db49ae7": {
       "source": "Hazzard 8e",
       "locator": "p. 697",
       "firstSix": "Systemic antibiotics should be initiated for",
@@ -263096,12 +262208,6 @@
       "firstSix": "בן78 פאראפלג סובל מפצע לחץUNSTAGABLE בסאקרום",
       "sha256": "6b4bf35714b78c2fb3e5d8f16a3dd8398869930ba3fa753cdc07ad274be67411"
     },
-    "study/46s/sentence/1b8f83bd897142c9f54c@1b8f83bd897142c9f54c32d62f504ab2f5e26f7f4ba8f7d1cb71ef81cb040de7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Because of the high mortality of",
-      "sha256": "c76719e82d3b8890355c4def00477a46d04ca2c49f0674b47afc2b3ec921cb62"
-    },
     "study/46s/sentence/bff60900c2c3501e0e5f@bff60900c2c3501e0e5ff030001cfbdffc392f29fdac51a40129f8fd3f63dacd": {
       "source": "subspecialty/2026_paper.pdf",
       "locator": "PDF p. 4",
@@ -263216,12 +262322,6 @@
       "firstSix": "Deep tissue PI is almost always",
       "sha256": "6dd665a07bf291388e02aed39aa0bace3f5aedc4cfba171a0f7906897d9f4961"
     },
-    "study/46s/row/776d974f6aa21cb92a56@9be92d19ca414169442b6c017f0af75578372c4ddda6e8d9135473c4e0e04562": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Cooling effect can help relieve wound",
-      "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403"
-    },
     "study/46s/sentence/3ff519bd6c19b3067bd5@3ff519bd6c19b3067bd595f2078934a5e287ceb777a195d9ad8e6f0b8f1ad838": {
       "source": "subspecialty/2024a_paper.pdf",
       "locator": "PDF p. 14",
@@ -263233,12 +262333,6 @@
       "locator": "p. 689",
       "firstSix": "Improvement rates for stage 3 and",
       "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@adeb9ba764a29cf2a37c30eacbd393261144c4122e6beaef0a3d0a4361db53fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Candidiasis may present from inappropriate usage",
-      "sha256": "408f0c3affdf0b93e05bb0354894c1d64a3a02bb5699270102d90c1dab58a5d1"
     },
     "study/46s/row/3f441988141aefbcd74f@c518d44230afdc21e9bb527adbd97a23a6c9fe6a016de9b8ab1b6fbef0279365": {
       "source": "Hazzard 8e",
@@ -263252,12 +262346,6 @@
       "firstSix": "Providing pain medication 30 to 40",
       "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
     },
-    "study/46s/row/776d974f6aa21cb92a56@b88727696911b15f6b548e8f468e48f79557a8b7f1c60fa0dac827bbd9106065": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "חבישה מסוג שלFOAM למשל פולימם ד",
-      "sha256": "6653496831c0b2261fc4809db1c32c44ce936ae4a49a02242d52e312863d1d7f"
-    },
     "study/46s/sentence/d9f46940a239056d6a50@d9f46940a239056d6a501e72ce34c223cd7e5911337a8fa7836c49f3ced047a2": {
       "source": "Hazzard 8e",
       "locator": "p. 687",
@@ -263270,12 +262358,6 @@
       "firstSix": "Right greater trochanter Deep tissue pressure",
       "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
     },
-    "study/46s/row/776d974f6aa21cb92a56@e40d1deed1c495b279cd92833c0d24bd03922151a857fa075c19c9ce107f2bd9": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "חבישה שומרת לחות כגוןHydrogel ג",
-      "sha256": "d2fcf321e87e12880ae06b2170591e5ef14d0b9a846e93e060860cabd53f0b1b"
-    },
     "study/46s/row/41b9e4c9a7d093cd9737@bc7cd2e50d1eabd79b30d34add5235bf5dec33130cf3a8dba0b0227151ffc666": {
       "source": "Hazzard 8e",
       "locator": "p. 684",
@@ -263287,18 +262369,6 @@
       "locator": "p. 684",
       "firstSix": "Use of footstools and the foot",
       "sha256": "390dff33d4927e77a8ebad85ae5cc1e0a44ad6137ae45537cfda58fe9252ed36"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@0bdebbe85d156dd08e9b9aa96dedd1fc0934aa5bdeb66ada4f5cd9de3a1a64cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "Not indicated for moderate to heavy",
-      "sha256": "8d81afcec4ee931360e36c61e3552b48c7a9230f911cb7de1238effbf532573b"
-    },
-    "study/46s/row/776d974f6aa21cb92a56@f0764bcea5e99bc95654f8233cbc1df5585b8a3e25eeb0880f78536decaa65af": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "May dry out should not be",
-      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
     },
     "study/46s/row/d333efc4195bc8b82cab@0f3127640172fef3f5f754ed4f3351d31ad62626051f2bdff8afd69d47c4268a": {
       "source": "Hazzard 8e",
@@ -416806,22 +415876,6 @@
         }
       ]
     },
-    "study/46s/sentence/53d097867199a60910a9@53d097867199a60910a9476d860b67b5a961559493ae877c6d4c07a3476f1850": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Cleansing Lavage The use of low-pressure",
-      "sha256": "595ff535ee34de53cd5554f1072b99f4a3c516a4d060910e47bb7990a21a5088",
-      "conversions": [
-        {
-          "from": "4 psi",
-          "to": "28 kPa"
-        },
-        {
-          "from": "15 psi",
-          "to": "103 kPa"
-        }
-      ]
-    },
     "study/51s/row/57a599adefc1074d207f@01738536fad83ae21756c608fe0c605fdc8fa7c81600fe78e7eded5643c5a1f1": {
       "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
       "locator": "PDF p. 11",
@@ -417343,26 +416397,6 @@
       "locator": "p. 658",
       "firstSix": "One popular theoretical model for insomnia",
       "sha256": "785d779d8c187208d1ee62f7532d89dd2c657321d951746399b063c8c053995d"
-    },
-    "study/46s/sentence/8916b02334674c041a29@8916b02334674c041a2989d5e96ed1fc7078e405b548a2bbd718e160a1b32f51": {
-      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Implementation considerations",
-      "firstSix": "Initially limit time sitting out of",
-      "sha256": "b22c9a81e69ba0fd79bf8e6603ca286bb0a7b2ee723a5caaa10a3849d602e9e4",
-      "also": [
-        {
-          "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-          "locator": "PDF p. 18",
-          "firstSix": "Strong recommendation Moderate Supported by Tiers",
-          "sha256": "cd0ae6212ba85831424538e7fc80dc019ad7b2112fb81d32edaac9b04926212f"
-        }
-      ]
-    },
-    "study/46s/sentence/c7c393af9734ba6b2a62@c7c393af9734ba6b2a62ce2a81505ff60b454b7569fbdc7363ae64137d29bdd8": {
-      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Implementation considerations",
-      "firstSix": "Initially limit time sitting out of",
-      "sha256": "b22c9a81e69ba0fd79bf8e6603ca286bb0a7b2ee723a5caaa10a3849d602e9e4"
     },
     "study/50s/sentence/a7b3624c9135e407bf2d@a7b3624c9135e407bf2d12a8f464be617ba5f40cb647512298e1e9f1c9d78749": {
       "source": "guidelines/Delbaere-2010-AgeAgeing-FES-I-comprehensive-longitudinal-validation-author-manuscript-Ghent.pdf",
@@ -425583,6 +424617,2466 @@
           "locator": "p. 961",
           "firstSix": "TABLE 62-1 EMBOLIC STROKE CLASSIFICATION Cardiac",
           "sha256": "6bfa0300911791881d2bc00769544f701f44e94587a81a4604246ef13865c064"
+        }
+      ]
+    },
+    "study/46s/row/a94a7202731bb75b2596@a5960277627855bdb929f73509e9d148af8d73be713b2824d073f733fdf478cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "study/46s/sentence/6fddb4704b66282e63c8@6fddb4704b66282e63c87e6eb47bf3b0cab63e25c89f65006f5d81bc7f3f3962": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Deep tissue PI is almost always",
+      "sha256": "6dd665a07bf291388e02aed39aa0bace3f5aedc4cfba171a0f7906897d9f4961"
+    },
+    "study/46s/sentence/a374484d115d9594f89b@a374484d115d9594f89b808ec4c5e31a9e7d5dd2ad63eb2d190b9be1dcc7f7a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Signs of healing include the wound",
+      "sha256": "058d87f9bbf9a6b9ae23ed34982b4a4dad2873173f0f728b4702059bf36936bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "0 Closed/Resurfaced the wound is completely",
+          "sha256": "1b828c4f1a409975a2bd781625d34c33931f9db1894271dc6f59bd9da45bd67c"
+        }
+      ]
+    },
+    "study/46s/sentence/755289f13cd07e14a4bf@755289f13cd07e14a4bf2073980dfaca5f593dad5c119641c7d30c025b7409d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "PI on the heel should be",
+      "sha256": "831d3c8d185dd3d6d80e076015cf39268e0d0028d1436e88056c12e4244d53fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "Pillows are unreliable often collapse under",
+          "sha256": "e9f0583c54c00e61d365982c3b7701dd33682c1bcd02a63790011f31b0a78c7e"
+        }
+      ]
+    },
+    "study/46s/sentence/f6979bc050978335e76e@f6979bc050978335e76ec704a5a0af003e052ba6d6f43995d2b1ed9a312b5b72": {
+      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+      "locator": "section: 3D: The Braden Scale for Predicting Pressure Sore Risk",
+      "firstSix": "A lower Braden score indicates higher",
+      "sha256": "7e17a412903bee65acfbb3d809e863d89c84ae2fe20b64bfcc2dcd2dba524826",
+      "also": [
+        {
+          "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+          "locator": "section: 3E: Norton Scale",
+          "firstSix": "A lower Norton score indicates higher",
+          "sha256": "6fad7e6df388a752f8c3b4ae75fd5caf446e47b340ac10352aab93a6326ef4b6"
+        }
+      ]
+    },
+    "study/46s/sentence/eb3824a58517854bc43c@eb3824a58517854bc43ca8f9b65a4b7ed00b7ca4d761c209542f1a78295904d8": {
+      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
+      "locator": "section: Implementation considerations",
+      "firstSix": "Initially limit time sitting out of",
+      "sha256": "b22c9a81e69ba0fd79bf8e6603ca286bb0a7b2ee723a5caaa10a3849d602e9e4",
+      "also": [
+        {
+          "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
+          "locator": "section: Implementation considerations",
+          "firstSix": "Cushion properties and features Select a",
+          "sha256": "10adbe1da99bd201b6b2b7a3dfeeb2a0079649d5e1e1dc0f1b18462f68307a3f"
+        },
+        {
+          "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
+          "locator": "section: Implementation considerations",
+          "firstSix": "Avoid seating an individual at risk",
+          "sha256": "56ae2bf918bbb3c1e8c2004949d1b1d6949be2c27c10d792bc062bffea1dc161"
+        }
+      ]
+    },
+    "study/46s/sentence/82ef12981faba485fb6e@82ef12981faba485fb6e2aaad41555112e20bcf6a1b2cc87b4426d7d9ca74b7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Advanced Wound Therapy Evidence supporting use",
+      "sha256": "ea62464ebdf71e0cb79ac0a8dc113496c3011c672f65d073a0a4b8fb968f5e90"
+    },
+    "study/46s/sentence/74e2d0ed3d30bab0d1cc@74e2d0ed3d30bab0d1ccab9127732f27d49532a9958392390fe629edf26b40b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Plain film x-ray is useful in",
+      "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
+    },
+    "study/46s/row/0f8e7568f7ac89ab261c@3440f827ffedc6d40465ad29dc6772a4d54216f942f1e49393b37e38bf5c85c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Use of occlusive dressings maintains a",
+      "sha256": "793147c1fc4c3da067575f796ddb2bddc364f469141508f6c1a91e920f2d2f17",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "פצע עם רקמה נמקית חלקית ג",
+          "sha256": "1add2c9cf4d5e75bd4dd1be76f7a4ccfa70bbc400959428f4e7bf4a314f17580"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "Autolytic debridement is contraindicated in the",
+          "sha256": "c9a3b5ffaecbad4128a1703e8e5da9d691d7a53cefea8503e30d281dd57b887f"
+        }
+      ]
+    },
+    "study/46s/sentence/54970f38ae6e0a2a39fb@54970f38ae6e0a2a39fbec604ab9eb99839b125eb4072365685ac3acfb16bcec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Biofilm is not visible to the",
+      "sha256": "a479141501b093f5bcacb3c46f683e77084ceae26a728bde4f21c03b690e5500",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 695",
+          "firstSix": "The nature of the EPS makes",
+          "sha256": "858cb575e528d7b9c7d10b429877aece8d33567b4bcec5cc65d39ea49eee7366"
+        }
+      ]
+    },
+    "study/46s/sentence/74d76458def37e6ab9b6@74d76458def37e6ab9b6041081b02a51c3a69bcb8d5fb353bb0ac779f94c723f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "These dressings are changed every 3",
+      "sha256": "a617c5702c908bc8f9e0623e7cb7342fb180701c6ca2d30fc8ab6bdc47cba338",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 693",
+          "firstSix": "Controlled trials suggest that the use",
+          "sha256": "ac0176826cd8bfdc1808d0d54e7db8088e22ffc8a1d808dadc6f97bf038567b4"
+        }
+      ]
+    },
+    "study/46s/sentence/7772029014f2d6cdddca@7772029014f2d6cdddcaa6bce44f03d040710c8f4a50a830ea3bc49ee3241a5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Prompt cleansing after incontinent episodes with",
+      "sha256": "5ecbfadf3daae80c75858c4d4b834200790373e101458f4b6a6a8cc189f0ba4b"
+    },
+    "study/46s/row/0f8e7568f7ac89ab261c@063fbafe95a8a1018acd2dc010bcf108cb58cf329a3394db0aaca730b77283fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Autolytic debridement is contraindicated in the",
+      "sha256": "c9a3b5ffaecbad4128a1703e8e5da9d691d7a53cefea8503e30d281dd57b887f"
+    },
+    "study/46s/sentence/ead55b35ed44b32222d0@ead55b35ed44b32222d0974233bb911d425cc5f8550976003438b54d42c7e60f": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Stable eschar i.e dry adherent intact",
+      "sha256": "5fa753cf39f65a10cdd35a629c2c1880d3ef476addd27d98d53a2fad6a14f0fd"
+    },
+    "study/46s/row/e371300e064f70fbdaaa@a1b986d0ad5cdfe046268348063209b9bb1dd68434e7b035784e0cd9c7e5e927": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "Other types of dressings include hydrocolloid",
+      "sha256": "e74d5f4bf7a93451472b0002cdb7ce2218f5a6e246ca541114dc4292857946ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+          "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
+        }
+      ]
+    },
+    "study/46s/sentence/25f7aab47c8d9a219fd4@25f7aab47c8d9a219fd4e9c3d9c8a5d5095a5bbb0d76a31cbff31a9eed743fba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "EMLA cream reduces debridement pain scores",
+      "sha256": "d291f35071b2f48b5d5718ef8eaa1b6986b4055bbaa57e441fd3147d37cd209f"
+    },
+    "study/46s/row/a0fc4cdc1a7574bc7872@f453c9c77ededa8f71726a597572d6ab7b33a839f06219c02f8e530202e25fd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Enzymatic debridement involves applying a concentrated",
+      "sha256": "d02c8e088af1805fb9b35960de05413e805fc73e4b43af0cb695e830c48d072b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "The main enzymatic ointment available in",
+          "sha256": "41d4c8e2802d96339fe68894b9c1586c38c4ee231dcc7b28c47c54254d6645a3"
+        },
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Osmotic Hyperosmotic dressings honey gels help",
+          "sha256": "a3e34fb3940559b8aa6859527bc7b8ff288b3fb32cb79d44025c5663f6d13a43"
+        }
+      ]
+    },
+    "study/46s/sentence/7ef25c0280ffd0d51a3f@7ef25c0280ffd0d51a3fad69b51e5650177d7cff88955402a1932827dfa8d89a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Whenever the patient's condition changes in",
+      "sha256": "e9000e177dad2dd73f6c576b67f9e3ae45ca49258fcee5ea42e303d0425e1ecd"
+    },
+    "study/46s/sentence/8d5e3a5bb2180e555abc@8d5e3a5bb2180e555abcd1fa7af1ddaa30e80be98e8087615748be52644c584f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Tissue types seen in wounds are",
+      "sha256": "faa81df6b97f0c10f65dce7f7d95315b63f8a3116d3d08fdd57017de9805ee65"
+    },
+    "study/46s/sentence/5f93b2d4104d70e38906@5f93b2d4104d70e38906c8b20dbfc9f758c476e8279dd88454c0f3096c2412c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Many elders struggle with poorly fitted",
+      "sha256": "643d7c49b0e808e679cf7ac460c96f33ae26a9cce15ed9625d7df072de7d7ce8"
+    },
+    "study/46s/sentence/e034d889aebec9456c29@e034d889aebec9456c290d76514bcd366eefab52c9ec1f911d2368fbf853d386": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Pharmacologic strategies for severe wound pain",
+      "sha256": "9bd6c6b3bfddc48eae0a1c0632831106876bc64be6974c6e088723952b598e81"
+    },
+    "study/46s/sentence/aa14723d47d73273bb0e@aa14723d47d73273bb0eef9a19193f838eeb2f76303e6f590160d2fdc9e8cf27": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: SURGICAL TREATMENT",
+      "firstSix": "Level I no change Principle revised",
+      "sha256": "59d858ed6e8a542113011c9fb4b0dae101a385a2602e2540e6fdb9cc27612289"
+    },
+    "study/46s/sentence/d7432f9df7c972b4364f@d7432f9df7c972b4364fffe7c42dc515f551e1e1a7329e4d21cc5c14b89f5b51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "2 Granulation Tissue pink or beefy",
+      "sha256": "45b0cf2c63942cf8940d424488c7719985234ddf468c3e8d35ee52e5bb4d6079",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "3 Slough yellow or white tissue",
+          "sha256": "8ebe48be395b0197f1fd0dcc99a18d03ba13a131f81dbcd4ce87cd34f99f1bf6"
+        }
+      ]
+    },
+    "study/46s/sentence/cddbdbe6d0d3c82847bb@cddbdbe6d0d3c82847bbfc06d459facd0611aa4b367fef14b113b336d9ac83c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Even though heel ankle and elbow",
+      "sha256": "2890bf70fe51831f2f406fbfdd82a4e078964c7bafe87af116e955933426c434"
+    },
+    "study/46s/sentence/0eacd94cf0a75b14ba3f@0eacd94cf0a75b14ba3fdef04651fdc967b8af569efbb59b5ba284d8d8b0311d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "In home health settings risk assessment",
+      "sha256": "355b6ab1202fca29c70efc61ac24e1052ad335855c69ed6fc79a26362893255f"
+    },
+    "study/46s/sentence/16ca9520c4b8b24a8e31@16ca9520c4b8b24a8e31a9e29a339eb7720fa0207a2b20b70030c793a6a89714": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "In acute care hospitals risk assessment",
+      "sha256": "a6aa8ce8eec726b0e94575afe028f0252d9cd950054d90b8dbbdcc527c7a9360"
+    },
+    "study/46s/sentence/73bd763855f381141f8c@73bd763855f381141f8cdae00e43ab29a3dd7241ff53d0b27b440388374e88aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Cooling effect can help relieve wound",
+      "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "Use of hydrogels hydrocolloids alginates polymeric",
+          "sha256": "c8ddeb781cafea25f7ae8e238bf3419c5df4a47f7afad51ef314bdea32dd2467"
+        }
+      ]
+    },
+    "study/46s/row/9943bea2c38dd7fede41@f4b3059b19c6d4d04f819ee47956c6ee86612597b459e98e4a494a696e2219fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Hyperbaric oxygen therapy HBOT delivered within",
+      "sha256": "63b6aae74d25e139a7c6c47be2813a9fa0b966ae3f9f344daae3cd6cdf357498",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 695",
+          "firstSix": "HBOT can also be utilized to",
+          "sha256": "0a841683efb061870d3ae0ab1585603b1f6611940270f262bbd06f63339215bf"
+        }
+      ]
+    },
+    "study/46s/sentence/758c30427615ba3a730a@758c30427615ba3a730a83feb207e51af3b413421938152ba0e9d43aae097f2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "Evidence on the efficacy of extra",
+          "sha256": "be0823b760c7c2944908ecc4fd9d19fc70e7a22225230a50ce7fd3e48e03343f"
+        }
+      ]
+    },
+    "study/46s/sentence/8537ff9c1379d6fa28fc@8537ff9c1379d6fa28fc99b9af7a73ad63cdd8e25473e43e0e98a691ba27c105": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "However many patients kick the pillows",
+      "sha256": "f4de8ba5112a089814207b5ab0aaea473762805136ac7f9007ac70b88badf6d7"
+    },
+    "study/46s/sentence/80312bf3fe64adf20bae@80312bf3fe64adf20baeb70daaf0559d86b8ae4e8664ab0252221f9275568042": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Full-body change of position involves standing",
+      "sha256": "7fb89bc21e73d32823dc04f166590c03755636f4d578b93d8e3a91f0622b3b43",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "This process can be labeled Stand",
+          "sha256": "f610842d1d63ec4505739db3e6a0e4137dd44bd073a860d2f60d75e94e0012bb"
+        }
+      ]
+    },
+    "study/46s/sentence/cc89226b334cb2453f47@cc89226b334cb2453f47a09ca04180eb2a5dcc77a9d943c89d32c210a2564d20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the leg cannot be placed",
+      "sha256": "0b11221addd6320b45e56efe1692f9190eef56b82c5023227f15cf4ef4080dc1"
+    },
+    "study/46s/row/f30cf2b1795fad1f6d64@7ebe92701544123c55f38e1c97923fc27923c058736cc2094af604910dee9010": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "If slough or eschar obscures the",
+      "sha256": "9c555d0485ed8c6d38528628bdf121086aae1a61a626402c887d78bc98dd2361"
+    },
+    "study/46s/sentence/e873bf7eed9d1521efec@e873bf7eed9d1521efecb89ba1c11421b93e5f07f72b46a70f54e11c6a9246c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "When exposure to fecal matter cannot",
+      "sha256": "d1c310310cf8d2c4ab30bbca3acb699545fda3a709e3b36a029e515dccee0b99"
+    },
+    "study/46s/sentence/d208047ac43de32473ec@d208047ac43de32473ec6600521204fad4cc90563a5c283964d058c69a627c0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "If the individual's condition is such",
+      "sha256": "4f4da50f3fd74ccb7f2ec949da045d14adc5188e4e71c26d58510db292338839"
+    },
+    "study/46s/sentence/3bd82c6a3b0fe8d959a6@3bd82c6a3b0fe8d959a613ab4529f72cf0a2af3182293365ff782f41886e9313": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "A daily multivitamin and mineral supplement",
+      "sha256": "a111d55f6ded3f5bd308ee01fc5080be86238aa4dc81ea4ef67a7a2ffc8b79fd"
+    },
+    "study/46s/sentence/98075287eea06f8e4117@98075287eea06f8e4117af5bde51a72badd04ae067610d35a3af7738f360a456": {
+      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "54 67 Intertriginous Dermatitis Intertriginous dermatitis",
+      "sha256": "1c4455c40ef68824fcaa70ec2d472d4d3f004167327bf36a2d3186d7007053da",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 687",
+          "firstSix": "This stage should not be used",
+          "sha256": "778f0816d41ef72a671850b09b4af4fa1a466ef9dffcdbe8c3a5a6670bdb183f"
+        }
+      ]
+    },
+    "study/46s/sentence/5e634970b703724ce8b5@5e634970b703724ce8b5f6f5d2c0822168a293a4a94063f67497aa08b9d12d68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Presence of blanchable erythema or changes",
+      "sha256": "5481e9f689aa93360bfbb6c2dc953a3fe96f0caf020a88bb52a3567e50cb90e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 687",
+          "firstSix": "PRESSURE INJURY STAGE DEFINITION AND CLINICAL",
+          "sha256": "c00693731be3a9f20951a46afc7321aee8b409d6613e13fbfac7e011791404d6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 686",
+          "firstSix": "Both increased and decreased skin temperature",
+          "sha256": "2fcf0a6cf7a1dbc8bd8521dbe0eb7c4e9276abe16ea3b1f2f8051c1eade89eda"
+        }
+      ]
+    },
+    "study/46s/sentence/52d1108c1bb122de20c7@52d1108c1bb122de20c7db36462d0905234237b5b1c59911bb930574a1990f04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Incontinence assessment and management with scheduled",
+      "sha256": "e06055f384c38b0c27562e7274f211fecc60ca8b2a10dfaf7b49ddbb999c407e"
+    },
+    "study/46s/sentence/6ec6a62f241a2744933f@6ec6a62f241a2744933faeb9ff76a5c9b2b8c56069de5bf73245e78c33a8fccd": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Modifying to a 40-degree lateral position",
+      "sha256": "6a4cd97d67a6d4fcb898c451eb37d8729cee2082d1de8dc68dcbd4b1130df8b4",
+      "also": [
+        {
+          "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "30-degree lateral positioning may not be",
+          "sha256": "7f412a31976ef42de58ff5e1fb7dee94882e912121d721ef2cf18bbc42582d5f"
+        }
+      ]
+    },
+    "study/46s/sentence/3972d25ac1beb4719465@3972d25ac1beb4719465ddbfc61ce754a816830611ebae5721b6baefe9917e91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Further while recurrence of PI at",
+      "sha256": "7d1c675a1490f595e78d05d195f63465944b5377a45ee1b343579f5cd1cee2cd"
+    },
+    "study/46s/sentence/40c75c827a2687342e97@40c75c827a2687342e9738b9fea762b020f070bcb0d092bb39131d53b53e66ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Routine skin inspection should occur daily",
+      "sha256": "9feda2216ca49a54cbfefe0032f183c7b75df6075157118a827341be130a6c77"
+    },
+    "study/46s/row/a0fc4cdc1a7574bc7872@e4732fde4d5603e76ac20ae1e65bab0fb17e35fcd1c73f7ec3ea3f29cdc0f430": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Nanocrystalline silver can be inhibited when",
+      "sha256": "63a1b74781442cb9059cca8cfcd2838c59cfec8073a8b4e2ff37a0357171c001"
+    },
+    "study/46s/sentence/819fbb63a8b524eef1b0@819fbb63a8b524eef1b0ce27a27e2de93923ac8fb9ba3249bac6df545bdc4d93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "When PI occurs on the ischium",
+      "sha256": "e49193a5f390c02813f78b75014997d9e3d81ffb72b3255ed8f8d4331ff74c56",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "Usually a compromise is best for",
+          "sha256": "eea1a921953efeb56370e558d49861b1a1f3c0e134a0b1474c0e5abdc0ef882f"
+        }
+      ]
+    },
+    "study/46s/sentence/c76a743f38cc77e0a380@c76a743f38cc77e0a3805050da100dd4fa9a2bda47f519dd664c888f6aaafac9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Tube feeding formulas also contribute to",
+      "sha256": "9812835349ed98f3714f1ec3fb7f863d01e3d56f0dcb41a2c435572bb5760cb7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1359",
+          "firstSix": "Enteral nutrition Constipation is a recognized",
+          "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
+        }
+      ]
+    },
+    "study/46s/row/0f8e7568f7ac89ab261c@94da91879b52f7e056e59726ff30c0f63a6dfd2331a00d6c16367a0e6c2d88ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Autolytic debridement will be slower to",
+      "sha256": "dc9cefbdbc934a5aedfedcdcc9f23c343b8f11f975ed9b7bf6533252ff1fdd75"
+    },
+    "study/46s/sentence/01482f939923544b549b@01482f939923544b549ba580b6914272ea184e99e20ad244181d5f3680bb3b2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "The wound may evolve rapidly to",
+      "sha256": "58763f25a40915575905e733d9147d0cee2d14579646e3bb7fc148943f4af0d6"
+    },
+    "study/46s/sentence/ae10771860ed9805e636@ae10771860ed9805e6367878a8222a891f2a0b29b9f989eb2d57bbfe695576c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "study/46s/sentence/da6f172bf9697c86d5db@da6f172bf9697c86d5db68ac4c5a6719be4026160a9e949c4ec78e0f468caed5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Regardless of the type of topical",
+      "sha256": "45deda3469b87743b758140f5e368c00b0d186f3ca4b2b099016d4b25aa445f7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 695",
+          "firstSix": "Cadexomer iodine medical-grade honey silver and",
+          "sha256": "44e549682a1b01dbf6f04273d38400a385451ac5e8c7340ce5ce7bfcf3b99dd8"
+        }
+      ]
+    },
+    "study/46s/row/03a37d58ea764a9a8ef0@01eb9988158e8ccc528849482c429d4565a49b4ef8078191013c7ac27ee344a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "If properly treated these wounds should",
+      "sha256": "5278fd53ac046b6dd2fa25e68775caf20ac2a65d0350bd323fa660200b2665fa"
+    },
+    "study/46s/sentence/dddcdfcc6d036b2f412f@dddcdfcc6d036b2f412f9d919ae8968506cdf3d1f0e1e394da4384e49a91d89d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Prevention should still consist of use",
+      "sha256": "4cb93008379d27900f24d19ff3bb3108bd7d510842b7f2098b43119c2cf3525f"
+    },
+    "study/46s/sentence/a6c11a3881ad6ad1ce6b@a6c11a3881ad6ad1ce6bab6a69ce5500a6e7cc15264c389a8385f431ceaedfbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "PI-related pain can be minimized by",
+      "sha256": "bd58f38cca63bd827983b0a3a5154e1a08ba835e4d2dbd5040cc2e330a868a6e"
+    },
+    "study/46s/sentence/2b3824637de67ab29d63@2b3824637de67ab29d633fc41af7a640d56ed9952a8a27791e80dc5082dbe0d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Stable eschar ie dry adherent intact",
+      "sha256": "c1e70b2acb6edb2d9398931202fb3139d93d332ce83c4659f407ec452c1f6635"
+    },
+    "study/46s/sentence/12d57f7f7b1014df78c5@12d57f7f7b1014df78c5397ac84b33b571cc93337924b8c8064f6252ec4fa396": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Turning sheets and overlays are useful",
+      "sha256": "d0c9471510214986144f8bbd17958f2c50f72548a785cadf5783e8f537bae3e9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Turning sheets draw sheets and pillows",
+          "sha256": "b7309a5516ef711a0a95ad4f0b1cb8053d939c694723bfc541b9afbd33bcc0fc"
+        }
+      ]
+    },
+    "study/46s/row/a16742fe15f680454e87@f6f6cf55980ac4488ce61df034c43a3213a461a73caf8909d9d7df3e134ed4c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Not indicated for moderate to heavy",
+      "sha256": "8d81afcec4ee931360e36c61e3552b48c7a9230f911cb7de1238effbf532573b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 693",
+          "firstSix": "Use with close supervision on immunosuppressed",
+          "sha256": "d00f169faa9bf400cf6f327b6f51821e94551a4169ca3869494a5ef321f48490"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 693",
+          "firstSix": "Controlled trials suggest that the use",
+          "sha256": "ac0176826cd8bfdc1808d0d54e7db8088e22ffc8a1d808dadc6f97bf038567b4"
+        }
+      ]
+    },
+    "study/46s/row/3ab53ea8cc2b9afb153d@bbeb9249660f338237bd64b3ef77c190539c0650d30deaab3c49a4b50e8806fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "NCLFUS must begin while the deep",
+      "sha256": "b707eb8635985033f54f165f5c646a5a99605d67ffe5a78e980a3cef090c72b2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "Noncontact low frequency ultrasound therapy NCLFUS",
+          "sha256": "3f36e710ae30966e5625235c16af24ffaec395bbf79bda32eb335507ddbd54b9"
+        }
+      ]
+    },
+    "study/46s/sentence/5a78a710029c07e1051c@5a78a710029c07e1051ccfb41fe76f8b4b951e0a9d2e004816130a073ea194ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "In the erect sitting position the",
+      "sha256": "3444c2878e44aed71b0f34bfb4e60352d8c5c629676613bcb00cdf836afc0b84"
+    },
+    "study/46s/sentence/caf4d9fc7432f8be5047@caf4d9fc7432f8be5047d4f0e312c5fbada4050dd0db4f29850f98b5f2a3d74e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Plain film x-ray is useful in",
+      "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
+    },
+    "study/46s/row/52b84eb387f4a5bd61ee@6b13abaea683b269f9faebabccc3702108441628fe38468ba9252a40a0a9fe7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Biosurgery is the application of maggots",
+      "sha256": "b3a0b6d11505f64e335be8e54f25f2a663d89e150240858ebfb56928a06f9677"
+    },
+    "study/46s/row/832a1debc9fb001b440e@e8d7afbfc925c329dc7a7f3e9fcc4e8d0e256bac233f0387f7261e368a06480e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Color changes do not include purple",
+      "sha256": "ca752c03b6fc55631e7440da3600a7eb83c08a36ae53120d2ad932b87017ebbf"
+    },
+    "study/46s/row/759c964a36456e07c270@09f34e4139bacdbb8fdc2b8c57394cef6c0b09c7d96cb38eb434dc4f3fd48ef9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A monofilament/microfiber debridement pad removes slough",
+      "sha256": "d04bb479a89debf42fe42d35ac4e0a4f84dc0784883791342cbe023ba3af7397"
+    },
+    "study/46s/row/eef7a93786dd3e81eef2@2604156bf422434ea6739e0c3ed831032550d6579bd3e27b8cf98962b636e252": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Moisture vapor transmission rates MVTR vary",
+      "sha256": "8f3a85b4006d63de05789d8d0e48a5dfb10b43b93eb6714335d355582e76a9c4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 693",
+          "firstSix": "Indicated for minimal exudate does not",
+          "sha256": "976c401970ec3d413401529d90d53c102b2b00611035f5d9dcc26fea24ce3840"
+        }
+      ]
+    },
+    "study/46s/row/c5f8960186cd7dd9ca80@c5f8960186cd7dd9ca80143a2d9515e565b677d0ba5cf0153b312702fefdd984": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+    },
+    "study/46s/row/4f2d3b3ed9f98a336db8@4f2d3b3ed9f98a336db8ccb60a7365a62af42a3345e8b44fa7ebc6b6508ce2c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Waterproof inert Hydrofibers Pads wafers ropes",
+      "sha256": "64aae1e8ebeebb339ffdb356d929b2d16543b61d8164f009fd56ae2e879d7a39",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "Hemostatic properties",
+          "sha256": "f617153e4f36021c2ee22e0cda2827c4117fa5d8f3a16dc7d4cb7032347262a1"
+        }
+      ]
+    },
+    "study/46s/row/ed956e4fd711d2bfb2f4@e6fa3b20ee68ef8aedb500bc8be8c9246eb99f036140b15d47be70dc07c6f494": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Some require wound irrigation for nontraumatic",
+      "sha256": "8dc22743aab685c009298514d8a718eef733b74c2249cfd9543c8c74b50913f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "Hemostatic properties",
+          "sha256": "f617153e4f36021c2ee22e0cda2827c4117fa5d8f3a16dc7d4cb7032347262a1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "May dry out should not be",
+          "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+        }
+      ]
+    },
+    "study/46s/sentence/5a8276653ce3e0c98b3f@5a8276653ce3e0c98b3f8653b54d39c2a213064471746f65b2f36e52d2e8f75c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Reddened areas should not be massaged",
+      "sha256": "fb256bd6555cdc8d9dedc27c7e307f240cb4e4de61d14ea6c0f97d94a583872a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 685",
+          "firstSix": "Massage can further impair the perfusion",
+          "sha256": "d8dd11a3f46c496d6721ed06c9c9572a3ffcce60a7018fec0a6f4ac0fa9d4fa8"
+        }
+      ]
+    },
+    "study/46s/sentence/8f41988910c0927f4992@8f41988910c0927f4992dd0711ded188831e55635df1df5d711b8cfa22e97d4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Repositioning for preventing PI at the",
+      "sha256": "55acd9744f31461ebd91542d2f4daee5d23523f7293f881a3418a0d8361d0687",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Elevating the lower leg and calf",
+          "sha256": "f1decbe32d9c105375e5a4cbfd651c717ce4826eafee0822839c0f71eef4d1ba"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Patients with arterial disease should have",
+          "sha256": "9e9f0c9459b50b2504e83b3fe981202cf9d43d11ab55beee35a3b7b687ce70a5"
+        }
+      ]
+    },
+    "study/46s/sentence/0522e732427538a00cd3@0522e732427538a00cd34578f1ebb3bebbc5fba910f04f86f66ee0e5b49404b7": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
+      "firstSix": "If indirect calorimetry is unavailable use",
+      "sha256": "1f134dde2147e1a9ccee54acc4854c10eb6918880cbd86ade527732eecee9158"
+    },
+    "study/46s/sentence/e6a2745d88146b4ca877@e6a2745d88146b4ca877945d6ddca2876c7c9ad5f6ef91b49c78a9964d287642": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: INFECTION",
+      "firstSix": "Avoid wound cleansing with antiseptic agents",
+      "sha256": "9004607e7d5ec2af7da95826e19f4ab444f07fa8689b11ac6d827163a6d5985d"
+    },
+    "study/46s/sentence/de05934cd17a4644231a@de05934cd17a4644231a06de03bebd2e5e544e4639254a883e4dcbb4b8972374": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "In the Recommendation Table 2 Recommendations",
+      "sha256": "eac7263db44cfee854d7555493aa4af1f56e0106c1b3e1108524a46770170bc3",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Populations at risk of infective endocarditis",
+          "sha256": "3d144fb41ca603a58c31b340345fb6e109edea0d12b5116300d3ba6092df30e8"
+        },
+        {
+          "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Patients with recurrent IE more frequently",
+          "sha256": "2a074fcda2fea7fd2768caca275c60036d61cca128503c8332164d2743591260"
+        }
+      ]
+    },
+    "study/46s/sentence/0681051fa5d801755bed@0681051fa5d801755bede886061e2483e0e30ceaea514aae13b907b68dccebea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Nursing home residents should be reassessed",
+      "sha256": "6ebb7951ea6584aabc25e6517fd4d6056b97ba1897c7db0cbe346f0bc2195371"
+    },
+    "study/46s/sentence/7c72b506f2a1351b48b8@7c72b506f2a1351b48b84b10838438e3a359b6b75b056edf223025b783fb4470": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "If necrotic tissue subcutaneous tissue granulation",
+      "sha256": "50537372e950000b2d7dfeacca8dc4adabd84a5805fb3b0eac1ecf807db9e8cd"
+    },
+    "study/46s/sentence/3c9307f83b056516ac13@3c9307f83b056516ac1396d1b697c0298e5b3cc3f8e829a31dea1fac3075cdb4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 679",
+      "firstSix": "About 70 of PIs occur in",
+      "sha256": "43d127c9f8a1604354c9f90b0303f985054b3649467825707967560d8616c1b3"
+    },
+    "study/46s/sentence/9328ac56c568cb35b196@9328ac56c568cb35b1962c2a0ab4e5a83100b5616e04cf3b1138ea4622c94cc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the PI is on the",
+      "sha256": "bc635940867e2318980e07ab39773e551f793e9337d4953da0eb5a364e7b0e8f"
+    },
+    "study/46s/sentence/367ed586f6c4d10c1862@367ed586f6c4d10c1862e31232e360ca1d7dbf1ac27948961795cd1a0ef00591": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Individuals at risk for PI development",
+      "sha256": "1518459322a25e759241a37d6e0defba58a935ed721e7d911c7f84e14f425cdb"
+    },
+    "study/46s/sentence/9a2e948f4d9964a5048e@9a2e948f4d9964a5048e7e87fad520e830b61646214b3bd82b3ad2e7eb9b14c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "In the erect sitting position the",
+      "sha256": "3444c2878e44aed71b0f34bfb4e60352d8c5c629676613bcb00cdf836afc0b84",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "The rationale behind the shorter time",
+          "sha256": "98ff83c39db9b4b99a4c95940958031255aaa9518855bbbb0702583e43cafe65"
+        }
+      ]
+    },
+    "study/46s/row/f30cf2b1795fad1f6d64@1b9397b020a485806d815d20654d5d83ac9c87435e20f3f60264fc8b3f876857": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Slough and/or eschar may be visible",
+      "sha256": "787086c76f50d0ada427d47306786942084ddf94951edfb72d571339fba0817f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 687",
+          "firstSix": "Undermining and tunneling may occur",
+          "sha256": "7dab07216e28e1a55e5b9c88e3554f7e74a48d99665cd6f5a96a09f56750e53a"
+        }
+      ]
+    },
+    "study/46s/row/832a1debc9fb001b440e@db452ba6505ab7d40737675f4ef664b1ce3aebf6d2e1d2ad7472ebcb1199b43f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "PRESSURE INJURY STAGE DEFINITION AND CLINICAL",
+      "sha256": "c00693731be3a9f20951a46afc7321aee8b409d6613e13fbfac7e011791404d6"
+    },
+    "study/46s/row/f30cf2b1795fad1f6d64@df0605edf7ef7c606938ba3350f9bf9db6fa336b74cd50728aa1f8206c4aa6f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Stage 3 Full-thickness loss of skin",
+      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
+    },
+    "study/46s/row/73049b667a339d1ea115@612a17eaa73117990ac271d2710fad5d7342342185ddbc5ba18f73ed8dc8e9af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Stage 4 Full-thickness skin and tissue",
+      "sha256": "309ba40a928ea72117099f14a06da7559d7811638223114f43e99fe5307fbd6c"
+    },
+    "study/46s/sentence/58a04e11b3f210b9fd34@58a04e11b3f210b9fd34e96e732d3b02452c96bfbd04a33361f92458ac511abb": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "לקחת דגימת עצם לתרבית להתחיל טיפול",
+      "sha256": "8c1c67338eaa6996f23a0ac89c4ff3e0eaa4ceef7d421d648764432c8519c52e",
+      "also": [
+        {
+          "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+          "locator": "section: INFECTION",
+          "firstSix": "LIT REV Guideline 3.8 Once confirmed",
+          "sha256": "fc3a8717f3185aedab5bbfea534611a2dcb735312e5dff8634b75c307816c4ab"
+        }
+      ]
+    },
+    "study/46s/sentence/cf415a08b5f8032290db@cf415a08b5f8032290db01afb9875384690e41c5c359b5d213ff13843fb6441f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "High-risk patients for PI development during",
+      "sha256": "e67b6a8f6af18557d51876a506781d1b17452c5f760bf754a7f2ce52f98571c7"
+    },
+    "study/46s/row/6e2d0657f0883e37213c@6e2d0657f0883e37213c41c098929b06b6a15e70f422e180d3049dcecec28685": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "It is the most rapid form",
+          "sha256": "f646b796df87ba9b69273a23c3b2cbc31f9309cc5c91830f9c1c8c2a22b8cf67"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "Debridement of wounds may be done",
+          "sha256": "2fcb1b0c97f04f26b3ca706fc8bd86eee0a4bf72616a4c8b85002343b5f5c194"
+        }
+      ]
+    },
+    "study/46s/sentence/a3eb516fd355628913a9@a3eb516fd355628913a983a96b85b4a87a078c48f833e5ed16802d05a007c691": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: INFECTION",
+      "firstSix": "STAT Guideline 3.7 Obtain bone biopsy",
+      "sha256": "0b4e493a9be80a71ab74082d52258d53ddfa87806750325dd8c7d8501a7c92cd",
+      "also": [
+        {
+          "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+          "locator": "section: SURGICAL TREATMENT",
+          "firstSix": "When possible antibiotic therapy should be",
+          "sha256": "28dc052889a134fef0fbbb84d5a17a57ea98bd46ed492e7d8d0526a00d79ff5b"
+        }
+      ]
+    },
+    "study/46s/sentence/5e998b4569ec3a0eed07@5e998b4569ec3a0eed07eee6a8f103f29378c4669b90f8c900b78103fd51690e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Position the patient at a 30-degree",
+      "sha256": "bf6549cf8a1e83537047e794c0ffd492a2246985d874be5a7b0b475777fff773",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Maintain the head of the bed",
+          "sha256": "853b6b3e2a43fbd86f3dae209713763dd60a97ac611a2b78369831d1ffeb2450"
+        }
+      ]
+    },
+    "study/46s/sentence/3d5ef90d4d728c4570f8@3d5ef90d4d728c4570f886a574e97543a6aff99abbeabbed5295dd725b757bc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "The BWAT evaluates 13 wound characteristics",
+      "sha256": "1bbf1f4fad0cdbcb3f6e0e0de63424c4bcd6e84470c2f4f3a428a1adfe7e0014"
+    },
+    "study/46s/sentence/5affa0a27bffb1a2b16e@5affa0a27bffb1a2b16e38318b2dc35e6dbf08cea6d2bd3c935da87b02e7ce04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "The PUSH tool incorporates surface area",
+      "sha256": "a2e6ebff331cb4b5cdadb9d527152b1c9555dbe043118084ad1c5f62d8004b2c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "Categorize the ulcer with respect to",
+          "sha256": "81c5231785e57e3a48aada7c23c8b98add62b27bcda2afbaa71736354eea9e5d"
+        }
+      ]
+    },
+    "study/46s/row/a94a7202731bb75b2596@9acffb69cf384f762b55f583cdf059c0779e04e756c67de0f55ef293d1810bd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "study/46s/sentence/d822ae6df9c41b0ee5cb@d822ae6df9c41b0ee5cbce5b82f5979e34b2c0a8d5622aef6b52e79a4e0b6328": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "בן78 פאראפלג סובל מפצע לחץUNSTAGABLE בסאקרום",
+      "sha256": "6b4bf35714b78c2fb3e5d8f16a3dd8398869930ba3fa753cdc07ad274be67411",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 688",
+          "firstSix": "If slough or eschar is removed",
+          "sha256": "d2b3ef6f159e42680e39005fdeac3527e696122da6d532475259c6ee043939f3"
+        }
+      ]
+    },
+    "study/46s/sentence/d7f910dc459d906b2c22@d7f910dc459d906b2c2285938588b42e64915a6471145f3efde735d1b6120911": {
+      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
+      "locator": "section: Implementation considerations",
+      "firstSix": "Initially limit time sitting out of",
+      "sha256": "b22c9a81e69ba0fd79bf8e6603ca286bb0a7b2ee723a5caaa10a3849d602e9e4"
+    },
+    "study/46s/sentence/ba310aa9a6c1cccb5a51@ba310aa9a6c1cccb5a5157ee84060d2e1809416ac3a5e1479499eea3fe27242d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "These patients require upscaled beds side",
+      "sha256": "7eb5b4648c840df53f5fc6758491cca9f73bd61764be2e337ec451ac793c5d13",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "Trochanteric PI occurs in patients with",
+          "sha256": "1a9e62daf8ffd73426f1326291b295b0d64bc42024dcc950640f0749d7bf3ded"
+        }
+      ]
+    },
+    "study/46s/sentence/31c51b8b17b2b7e18144@31c51b8b17b2b7e1814462792b3db8f722232eac7e7e047079fc7dfb1d90e865": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "The recommended time interval for full",
+      "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 683",
+          "firstSix": "Turning and Repositioning Patients at risk",
+          "sha256": "580f5d7649ff06dc778dc9650579dcf471808602466b414fc4996bead3ae3d32"
+        }
+      ]
+    },
+    "study/46s/row/0b29d518a97e3db2b97a@b6a7926fde2fafa1b54cb8bdb2e0490ba0123ee3b1574a7aabb4fefc5fd071ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Sacrum Unstageable Full-thickness skin and tissue",
+      "sha256": "94af29bebd5524df3410c0bab8b71765a1a377915d009b59546201a38ec540e2"
+    },
+    "study/46s/sentence/ad45b9ec4dbb6e6317eb@ad45b9ec4dbb6e6317eb81fd149dc1a618d9dce9f60cbd86d5b5a61685f336e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2181",
+          "firstSix": "Other types of dressings include hydrocolloid",
+          "sha256": "e74d5f4bf7a93451472b0002cdb7ce2218f5a6e246ca541114dc4292857946ab"
+        }
+      ]
+    },
+    "study/46s/sentence/a60024d5eac80378a80f@a60024d5eac80378a80f354758d4c7134d936e415853c6808a61199806b2f624": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: INFECTION",
+      "firstSix": "Heel ulcers with dry eschar should",
+      "sha256": "ccb97021346bf07297d04d2eba67652f0e59d4b8f7eb9e6900b87fbf133577e7"
+    },
+    "study/46s/sentence/cee682d4113cce5fb0fa@cee682d4113cce5fb0fa815537c0accc0c2c6540efc72156f38b806801a2de11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Unstable Eschar Wet tissue that is",
+      "sha256": "f04e660b36c635ddb147b139453ffc997be16ca3284d25fc103a67a8c91cc09b",
+      "also": [
+        {
+          "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+          "locator": "section: INFECTION",
+          "firstSix": "Heel ulcers with dry eschar should",
+          "sha256": "ccb97021346bf07297d04d2eba67652f0e59d4b8f7eb9e6900b87fbf133577e7"
+        }
+      ]
+    },
+    "study/46s/sentence/3d2372b6f11dc1403c65@3d2372b6f11dc1403c6554131dcf4f2bc849de8b039f817e4c47b1133cdcfe6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Patients with significant comorbid burden or",
+      "sha256": "53179b0fbb278375aed8041ae2322c0da7a9c1759968530331fc2ced4536dd71",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "פצעי לחץ מרובים במטופל עם כשל",
+          "sha256": "5ef3328910806803b58ac5ae88402b1c4bfc32aacfb7917facb76bef333ccfa6"
+        }
+      ]
+    },
+    "study/46s/sentence/64b00ea6bb17dd0910b8@64b00ea6bb17dd0910b82c7bdaab1c4f6a828b8a35a86412e38b78df1c95ff4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "For this reason stable eschar on",
+      "sha256": "aeb534fc05d8c4df0c3b08f252c34b321861cfc97fa7127a3027b2f370ab0eee"
+    },
+    "study/46s/sentence/73924e92710e40b5aefb@73924e92710e40b5aefba58634ec6e937cfe40ea657a554ce6d888e7b1517915": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Demographic characteristics African-American race and advanced",
+      "sha256": "43e973b1d6de88f7e08f46a724a3b42a0e00e16932c16a8031250d130cfd5194"
+    },
+    "study/46s/sentence/11c316de799759c1c8ff@11c316de799759c1c8ff0a7da2e6082d30162dc181872b3d6df29fd7b46b7bc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "study/46s/sentence/52c8e02987ccb1b0eef9@52c8e02987ccb1b0eef9c7c966aebf03c92a159aafda37fbcf03f4838dbcd48d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "study/46s/sentence/c858e0757ad818857195@c858e0757ad8188571951d651b59e4722d55cb33ed0ab236fd2e1500abe52190": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Patients admitted with any diagnosis reducing",
+      "sha256": "835466c12329b73f822739c6753cfd30674bb6c4530103a5fcdf550d09699836"
+    },
+    "study/46s/sentence/47d9684583f021a60a7d@47d9684583f021a60a7de75d2abe4ab756f7e57b373362b19d0e37d058ce4e11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Intensive care unit patients with sepsis",
+      "sha256": "5c645bb986bc62d1d21e14004a839204f3c3ae2597f1bb2a70be2c2bbaf589ad"
+    },
+    "study/46s/sentence/831b8b732ed67928eb0d@831b8b732ed67928eb0d499ac57e4b90fb9aac570ad7251d4b6953e7b924f916": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Lack of sensation from neurologic disease",
+      "sha256": "5d93e9f66f18de927ed04145e7820067930a3fae113dc813f35bd000b9ccee34",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 682",
+          "firstSix": "Stroke degenerative neurologic disease and spinal",
+          "sha256": "1f509a9513e5f9ed55fb66ffb958b4c4704bc2bc6bbebb3c2d4cd6bd6c0a9e71"
+        }
+      ]
+    },
+    "study/46s/sentence/25920ec9eb33dc886fd5@25920ec9eb33dc886fd5bfb563e0fdf6e72177ddf6c1e4945b75e5949af456fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "Protein calorie malnutrition in which the",
+      "sha256": "7e30d457fc1d1eabc8e4b55a3803f805db633dfee7a6093615b43c95a51b4fec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 681",
+          "firstSix": "However obesity also creates risk for",
+          "sha256": "2a89ff01e51f095a432aec7b8b10684164bcdec9da2fec9a818ffe4c00ca7788"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 681",
+          "firstSix": "The soft tissue of the severely",
+          "sha256": "99742718437a235ea8bbfe88b05e7122da9db9967621e3a35d06738e0baeb693"
+        }
+      ]
+    },
+    "study/46s/sentence/f3d3f05d68f1b67c6c38@f3d3f05d68f1b67c6c38168466585a06c7502aeb958f946c4ce477cb653835ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "study/46s/sentence/ec261491485cad339631@ec261491485cad339631d8e031ed93b1a7e50e3b05f011ef5cbc9b414ec13ae1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "study/46s/row/759c964a36456e07c270@276e17f971f53ea436e2f670fafcefb3f70a8be0c0f45072d9918b2be24349bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "It is not recommended in clinical",
+      "sha256": "3cd4f25ba38e8a191a2ab916a12753d2e35594d2c6826f5a0a5dd68f4bf885e1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "Wet-todry and wet-to-moist gauze dressings continue",
+          "sha256": "7e9605a50ea9f9c57bcb529f0a28f540969dd1d07a7bc19923bad4f89da56556"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "This method of debridement should be",
+          "sha256": "c0098bbe40aaea0bf137509df61e9a8aa6efa7d9ab189354e8500fca9365de5d"
+        }
+      ]
+    },
+    "study/46s/row/3ab53ea8cc2b9afb153d@c3df2b932875774d83738a5d5a95431178964aa3cb29d0b91961bfa0e020a5af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Noncontact low frequency ultrasound therapy NCLFUS",
+      "sha256": "3f36e710ae30966e5625235c16af24ffaec395bbf79bda32eb335507ddbd54b9"
+    },
+    "study/46s/row/832a1debc9fb001b440e@cf0ebab6113179879561e7ed70303956e58f7b63d734c1ad408fe6d639ef6ddd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "This stage of tissue injury is",
+      "sha256": "602830f9ce773670a0caca452e9fa65df94f4d47790512b1590c051f776e471a"
+    },
+    "study/46s/row/a0fc4cdc1a7574bc7872@f90086052bea33fd004c2d3ece25b1329cfff0164fa97f2352ddaf42ec7726d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "bed quickly is important and more",
+      "sha256": "aa67ed0f8c5ef259f89804afac59cd4571a8a8254a18d17baa954fa577dc4424",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Osmotic Hyperosmotic dressings honey gels help",
+          "sha256": "a3e34fb3940559b8aa6859527bc7b8ff288b3fb32cb79d44025c5663f6d13a43"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "It is the most rapid form",
+          "sha256": "f646b796df87ba9b69273a23c3b2cbc31f9309cc5c91830f9c1c8c2a22b8cf67"
+        }
+      ]
+    },
+    "study/46s/row/03a37d58ea764a9a8ef0@b6e2e54f56f0a8344a1a7f38bb6a34bcc1c11938313dc9f59ffc97bd01d8f032": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Granulation tissue slough and eschar are",
+      "sha256": "79d9b25b3c78c667861a9f9642aa71e49e513531c57c0c9675c990a3202ac79a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 687",
+          "firstSix": "Adipose fat is not visible and",
+          "sha256": "f72c9c07eac238222630a69499b09edacec39909f60201aaddf68fb25a07958a"
+        }
+      ]
+    },
+    "study/46s/row/f30cf2b1795fad1f6d64@f80e2e6cbcd1a3fba298ceadf7d2571fdedb32a3ed81983ff6e35a88136dfc94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Fascia muscle tendon ligament cartilage and/or",
+      "sha256": "51ebc385aac62ff937aa9da0b6f3b3cf0b91fb4c973120b43fc38b906a7125b6"
+    },
+    "study/46s/row/9943bea2c38dd7fede41@68b6b80ed9e54276aaf28ad5aa2247eb068cd87ce23df9310f4e8703fd554c22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Hyperbaric oxygen therapy HBOT delivered within",
+      "sha256": "63b6aae74d25e139a7c6c47be2813a9fa0b966ae3f9f344daae3cd6cdf357498"
+    },
+    "study/46s/row/a94a7202731bb75b2596@6b824d754714e164ea65364d19238848aca687ae877249986f322fff57f9905e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Pain and temperature change often precede",
+      "sha256": "1f1f7108a194265a044c93e9bdef7f1e05d1b2f76ed8e068f933d9cf6b8a4c37"
+    },
+    "study/46s/row/0f8e7568f7ac89ab261c@0fbd47e031597d31775337616d1a1272e754f7ae59bb1c0535f1a8cf6e5e0d35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Autolytic debridement is the process of",
+      "sha256": "28e4030e561c56c994afafad421e2f5025d85b2a9c368bdefbc90c86cd6def99"
+    },
+    "study/46s/row/52b84eb387f4a5bd61ee@1707c1a42221374f4f829edb932f0da43f1a4caca2c68c57ad40f1942a37b0af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Comparative controlled studies evaluating the use",
+      "sha256": "bd6618c38bbbfa73e5f545aab35b206408b8978af10bec0a3db3597f9b3ea640"
+    },
+    "study/46s/sentence/4261090b5e10d5aa27ee@4261090b5e10d5aa27eed0e7aa88dbff38abd3dcde78546f6aa1edf89005dd28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Differential diagnoses of deep tissue PI",
+      "sha256": "bbd057e1a44b2dc30b6e3e9369d26b6e3ae7ecf954aa1b7d888aaec8574c9816"
+    },
+    "study/46s/sentence/ed8dad73774be4419a3a@ed8dad73774be4419a3a9f45cfe38defca9bbdb7d293e5a1a96284113480470d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "This stage should not be used",
+      "sha256": "778f0816d41ef72a671850b09b4af4fa1a466ef9dffcdbe8c3a5a6670bdb183f",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "74 Skin tears can also occur",
+          "sha256": "5c8b773b273f4359e5b77e3b98442da3ab092ac5919fd69cacfd4b9e0cfa0b83"
+        }
+      ]
+    },
+    "study/46s/row/01d77aebe606e7958788@3887116003a0d15033f831e2fcac476982b81f01dfa47c462927b0975ce6d759": {
+      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+      "locator": "section: 3E: Norton Scale",
+      "firstSix": "Generally a score of 14 or",
+      "sha256": "73ec0b0eb8c782acea6e10ceb2d14ff648f7c89b9d320fbcece1e41fce2a77ca"
+    },
+    "study/46s/row/1fab2edf01b1f3585907@925717e0703185e6acb8e99b7d8026de0159cbddbf6e2f7563b8ce126297a3fe": {
+      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+      "locator": "section: 3D: The Braden Scale for Predicting Pressure Sore Risk",
+      "firstSix": "Generally a score of 18 or",
+      "sha256": "ee6523145380694359598bf37863ead4fc6e37ee8a829e4c8085eafb4a4317e9"
+    },
+    "study/46s/row/1fab2edf01b1f3585907@c24c44adf9a0eb25eb8e6655c9a2558f13d4cc9138333297adc91d09c1abed2a": {
+      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+      "locator": "section: 3D: The Braden Scale for Predicting Pressure Sore Risk",
+      "firstSix": "The scale consists of six subscales",
+      "sha256": "de36b53e9055e0b43a0baeb31b453df88589e2afc778a360d3a749ef4fb98dfc",
+      "also": [
+        {
+          "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+          "locator": "section: 4B: Staff Roles",
+          "firstSix": "Wound care team Wound Care Physician",
+          "sha256": "702128b1db0a7602342005890cfaf77cae1c908b34b02365d370f3d23bad8ea4"
+        }
+      ]
+    },
+    "study/46s/sentence/07a190e4b82c6838425f@07a190e4b82c6838425f96edfd4430fd96c5521ec93d03fc6bcd8f78ec156a4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "Chronic friction injuries can develop and",
+      "sha256": "32efbdf1c15e46fda2884deca2b4f0400b2a14dc4a26f470a40b5cfa05854d32",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 681",
+          "firstSix": "The tissue becomes hyperkeratotic and often",
+          "sha256": "8eb217befa1d14399cbb43f9ed2d34543dd6b266afea23388529f407321f1ea8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 681",
+          "firstSix": "These tissue changes are not classified",
+          "sha256": "1a86d6e2769cc1b13e7614ab68ba0e27157355a5a79cf6bd340c1d7f7109182e"
+        }
+      ]
+    },
+    "study/46s/row/a94a7202731bb75b2596@c60479c305737c49f630f5d93894c47e05f3261c8a656b859e5571b0b80d8418": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "study/46s/row/1dd89e4a429b2589ab8f@1dd89e4a429b2589ab8fecdfa4b2465dbeac88e889715a282cbe0fff28fc63d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Healing full-thickness injury is aided by",
+      "sha256": "fb5ff1873877b04f1929e1fd2d6baee04c1e1aa29799717d68912a445a26eb24",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "TABLE 33.2 Support Surfaces for Pressure",
+          "sha256": "2b72fb685f402e05da2a76c3745534cd394f635fdc0c25fa8c35c97d51913442"
+        }
+      ]
+    },
+    "study/46s/row/e371300e064f70fbdaaa@fb494c6416d07ca257af89f8e143003e8217876a5e906375bbb2dcbb9a8f9bcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
+    },
+    "study/46s/row/35a0b38ad010824de0ac@7eae4d6ce42883676cc4d538869cc5a94115a6ddb0762eac97cbac5f5f0ea1f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "In general active support surfaces are",
+      "sha256": "35340d6d663b24a5714381b78b2445101bb30030bc485d2ca6b0a211a5a1e537",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "An alternating air mattress is an",
+          "sha256": "f54efee99788d98aee4881a4b30597bbe642bc84c98e66a35b3fe04f33191c0a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Active surfaces reduce pressure by periodically",
+          "sha256": "096e8132d58da3d6d9ad4e9db4477ef358176142a9d9b533046f0874ed13110b"
+        }
+      ]
+    },
+    "study/46s/sentence/124b812885e12680cbde@124b812885e12680cbdefe771ebb4d04d8254e5cd2bb0f12d10de1dd040dc6a5": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.3.2 פ צעJלחץJ פצעיםJבדרגהJ3-4 J",
+      "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4",
+      "also": [
+        {
+          "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "אמותJמידהJלאשפוזJמ טופלJבמחלקהJלסיעודJמורכבJ JJ 4.1 ה מטופלJמוגדרJכסיעודיJאוJתשושJנפשJ",
+          "sha256": "dec658a49909d43560d96f96d8881c2ccf8e27543fdf5b10ca052f24933a82c7"
+        }
+      ]
+    },
+    "study/46s/row/eef7a93786dd3e81eef2@85d77b5932a992c27a738a1e292c5dba990e6c3826c6f9278ca76403a0df9fac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Nonabsorbent so can lead to wound",
+      "sha256": "deef0391686c1b913972b9a812af7469259f90a12c2b6076179ea56efc0a19b8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 693",
+          "firstSix": "Indicated for minimal exudate does not",
+          "sha256": "976c401970ec3d413401529d90d53c102b2b00611035f5d9dcc26fea24ce3840"
+        }
+      ]
+    },
+    "study/46s/sentence/4acd1c452a2a25f25290@4acd1c452a2a25f2529094b955da62c5b06a70a79e97f700f0489cc7e964d426": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Urinary incontinence leads to moisture-associated skin",
+      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
+    },
+    "study/46s/sentence/74a23749796d2bad6285@74a23749796d2bad628580a03df574e17bdc0fec678657dd8f4aa53382a53f6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "The injury is not restaged unless",
+      "sha256": "385a2aadd2f5f9155836650f033d0543307bbde9d1423a0a2bdfc4b65356c512",
+      "also": [
+        {
+          "source": "guidelines/NPIAP-reverse-staging-position-statement.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "A Stage IV pressure ulcer cannot",
+          "sha256": "0e0213427b360bc3ffb5c7e409a65e2d02562987f3e4a9de0c6561868e64f20b"
+        }
+      ]
+    },
+    "study/46s/row/01d77aebe606e7958788@104b22bd13445295a271ccda4dd6cdcf892525b45f658baf1e874a0d305eb2e2": {
+      "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+      "locator": "section: 3E: Norton Scale",
+      "firstSix": "The five subscale scores of the",
+      "sha256": "00cb2017e7fe8650d0dad858db00c0dc87991794993e9f3240829b43b9356ba6",
+      "also": [
+        {
+          "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
+          "locator": "section: 3E: Norton Scale",
+          "firstSix": "Physical condition Mental condition Activity Mobility",
+          "sha256": "90d1566d4b41f59ecc0bb82e6d1fc83082f5a00250835855a22c0db69592b76f"
+        }
+      ]
+    },
+    "study/46s/sentence/d478a3713b120379c87b@d478a3713b120379c87b03c2e792db3740aa93596adc88bfc7a6248d0cfc6c60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "This stage should not be used",
+      "sha256": "778f0816d41ef72a671850b09b4af4fa1a466ef9dffcdbe8c3a5a6670bdb183f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 681",
+          "firstSix": "These tissue changes are not classified",
+          "sha256": "1a86d6e2769cc1b13e7614ab68ba0e27157355a5a79cf6bd340c1d7f7109182e"
+        }
+      ]
+    },
+    "study/46s/row/ed956e4fd711d2bfb2f4@b68cb9e50c16b517554cd1b98782e16ed34c2c46aaef1e8e4156e48100f738d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+    },
+    "study/46s/sentence/0feeef3ea2e1c5487567@0feeef3ea2e1c54875675acdd890e1c6b6f6224e744ef123aef9087d9a71a795": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "PI risk assessment should be performed",
+      "sha256": "c6354af78369655bb0433266c4ebcdb91bc49c50258547c79bced0ca2c6163a1"
+    },
+    "study/46s/row/03a37d58ea764a9a8ef0@363abaee99a54e5522619779eea17d5e601885f29e59a427e8e096b28ffb9f97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Left medial knee Left lateral heel",
+      "sha256": "aa23810e606adf92cddee803d68314e0c25713ab5a5ebad8fdcbde75eb14afee",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 687",
+          "firstSix": "The wound bed is viable pink",
+          "sha256": "7798c81a2d6833a657cf7d9fd882744375264fd8940ba6296e873677bbeb27c6"
+        }
+      ]
+    },
+    "study/46s/sentence/53767f4c4dcf4553e52b@53767f4c4dcf4553e52b075bc0f8b2d3e3b69099114df4f2673642dbac6ca529": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "The stage is determined on initial",
+      "sha256": "4e8bbef12b2703e53ea54e93994f010add541ce14169f2fbe53071fd4b4dd553",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 688",
+          "firstSix": "Stage 4 Full-thickness skin and tissue",
+          "sha256": "309ba40a928ea72117099f14a06da7559d7811638223114f43e99fe5307fbd6c"
+        }
+      ]
+    },
+    "study/46s/row/a16742fe15f680454e87@da485c75fcb4ec31297106658649895a4d65e4d9677de71df82c1494a60d34fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Use with close supervision on immunosuppressed",
+      "sha256": "d00f169faa9bf400cf6f327b6f51821e94551a4169ca3869494a5ef321f48490"
+    },
+    "study/46s/sentence/6cb8019b07ee1f40ae76@6cb8019b07ee1f40ae7629af5452d07941839317322d5ab8ebbd3b9318bb242b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "This stage should not be used",
+      "sha256": "778f0816d41ef72a671850b09b4af4fa1a466ef9dffcdbe8c3a5a6670bdb183f"
+    },
+    "study/46s/row/b838e9aca860f775e8cf@b838e9aca860f775e8cff017df413e65827b3caed302a7a721dad55d3ccfa886": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "This mattress is adequate for the",
+      "sha256": "fdca72abaf2edd03f42d404588dee5c541b639101c6eee7ac32d5fee60fe02e1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Support Surfaces Most institutions that care",
+          "sha256": "7662ec7750a50bf3dec30023b8ddb101cc282fd760e43684d3e0704f6dbafe37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Reactive surfaces reduce pressure by immersion",
+          "sha256": "7d3c42d211d215464980b689aac341be82bade4372947a0064f85ce524849da1"
+        }
+      ]
+    },
+    "study/46s/sentence/3c7640104ed69b3e8f26@3c7640104ed69b3e8f2627db7498fdb4fad86e86752fb6e2ce56bd88b570b065": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "High-risk patients include",
+      "sha256": "035c81e02962056a2bc6dc4a1589d00c94e97c373bd02e258794ad3c36fc7ce6"
+    },
+    "study/46s/sentence/330c36d2d32fe1640499@330c36d2d32fe16404998ea207b7f0420852a25709d97c3575041031d52077c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "The higher the risk the more",
+      "sha256": "3c80cfdb48b73aa5666366e25f8aa408a081c10fa77df792b148d5488dcd6abc"
+    },
+    "study/46s/sentence/ed9ae59815b89b800616@ed9ae59815b89b800616795d939d065e686a123015bb4d408a441acd44fecfc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the PI is on the",
+      "sha256": "bc635940867e2318980e07ab39773e551f793e9337d4953da0eb5a364e7b0e8f"
+    },
+    "study/46s/row/73049b667a339d1ea115@9148624eb7d3935aed6d832f26f7fabf60ddcfce3fe841933f840a9db901394e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Osteomyelitis is a common outcome when",
+      "sha256": "50c125ad6ae52bd64771f51d77d2bfaff479cdf5978264e2e39a44f5a3a575d9"
+    },
+    "study/46s/row/0b29d518a97e3db2b97a@7fa009950f3c445cb21abadba8d9f7dbc76e25bbd70a67c56de0d8f9c7fffea4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "If slough or eschar is removed",
+      "sha256": "d2b3ef6f159e42680e39005fdeac3527e696122da6d532475259c6ee043939f3"
+    },
+    "study/46s/sentence/eccb2b3a510a80eefafd@eccb2b3a510a80eefafdbe46df50e589be465e36047a67700fc097faebe1233c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "For example the abdominal pannus is",
+      "sha256": "75c68d1294a3f3be7e53615cebee359f538628a664cdeea3fffdaaebd71dcc92",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 681",
+          "firstSix": "The soft tissue of the severely",
+          "sha256": "99742718437a235ea8bbfe88b05e7122da9db9967621e3a35d06738e0baeb693"
+        }
+      ]
+    },
+    "study/46s/sentence/42e7dda265383d4de896@42e7dda265383d4de8969297156ad0f27ec255ad7f761af763c3c4dfc2b4d170": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "For wounds with large amounts of",
+      "sha256": "9187de10ba2bd86971458fb21ab91ed0ebf5ebb06704a7c20b06598f37609eae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "Antiseptic cleansing solutions include hypochlorous acid",
+          "sha256": "40e64a5e8e2b90f3d1c52374fb6e86a793180866c5a6c0b63ae1debd9c442c07"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "The general time frame is to",
+          "sha256": "6cb14632b767210b3bac699b1591ef1c503e7d5a6045ec68112485669aea3405"
+        }
+      ]
+    },
+    "study/46s/sentence/b6506416dfb9aaeea4a4@b6506416dfb9aaeea4a4d47bd73c10301fae3463c34a7f60c141278f5db4acad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "In general the patient should not",
+      "sha256": "12351117d172d9b9d54fa12815112eb1471d621840910cf666d41178eba2c93d"
+    },
+    "study/46s/sentence/640daa5d053fbe1fd913@640daa5d053fbe1fd9137e1a09627100c09ef583c3aa7559378b062718bf1e49": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "מתן טיפול אנטיביוטי ב CEFAMEZIN היעיל",
+      "sha256": "f8db6bc1075a58080f79d49ca64f62f278f19a0d72cfee7bc04ba56d293be3d4",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "טיפול אנטיביוטי סיסטמי מותאם לרגישות החיידקים",
+          "sha256": "5fc4706a578c4f8aa6dfcbdd4b716c28c9b22a4fee26f796550625af82f44eb7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1175",
+          "firstSix": "The first generation cefazolin cefadroxil and",
+          "sha256": "3d1510873489e03acdd12d37ed01f9386480f41c6e68c34cc5e1ca789706eab4"
+        }
+      ]
+    },
+    "study/46s/sentence/4f3969d909c60190c4b6@4f3969d909c60190c4b6037539a4b5d30bebc5310cf942236c8f8de39a893128": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Wound Bed Preparation",
+      "firstSix": "Charcoal/activated charcoal applied over the dressing",
+      "sha256": "eadf8db90e72da810335143a22be33794e845791d2ab622596e415d71df54853"
+    },
+    "study/46s/sentence/d14cb0c888d2d613450b@d14cb0c888d2d613450b3da2cdfacca286386c31173fbe89bcd4f96da4e032f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "PI should be dressed with highly",
+      "sha256": "177ba2f0bbec9a177f56a3748f17133dea5ce59dca4c5aed710bd39bfe99976a"
+    },
+    "study/46s/sentence/113d2035b68d24b4cad6@113d2035b68d24b4cad641eff5caf4ab370fbdbf929e2a2f3439dcde1fd80828": {
+      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "52 The cut-off point for contraindication",
+      "sha256": "3473ba10787673762c778ad4ba147f17b732cbb6419b44c4b2238ed5045ed27d"
+    },
+    "study/46s/sentence/987c0719872010b2a376@987c0719872010b2a3769b4a128a50c5f8b3817bb08ad917acc6c619d1cacef6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Flap surgery is considered when patients",
+      "sha256": "b333e47b2a06920e5fa2c171a1127fe387bf506c4c322c5dd4e34ecfa16ca3e9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "Expectations of the operation and the",
+          "sha256": "9013051fa7791f2ef659771661f0a5820ce492f0f1c952f0879d869dd91f55be"
+        }
+      ]
+    },
+    "study/46s/sentence/12cfc4074cc5158044ec@12cfc4074cc5158044ec1de081f5561416f9dc6e0b09c7bcbaf9c66cee610e06": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: SURGICAL TREATMENT",
+      "firstSix": "The NICE guidelines 2014 EPUAP NPIAP",
+      "sha256": "10133587c0f560ce14f36db49ed0f772c39e61684add0bb1e44458bb3ad5e586",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 695",
+          "firstSix": "Pressure Injury Infection Infection is a",
+          "sha256": "4e0e5a5f71cf1769872725605bc3d5b6cc1d23f1a44cae14d5bf4f4b7cdfff12"
+        },
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בן 78 הסובל מדמנציה מתקדמת מאושפז",
+          "sha256": "e0d8821628912c709ee50b8acca7a827b47ab0d5b1ee0f0632c493177510a85d"
+        }
+      ]
+    },
+    "study/46s/sentence/d37068fce558ee615b69@d37068fce558ee615b699e5ce1c73b1e2d7d9583d9f33b5b810c38ccd6eb9f78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Tissue biopsy or quantitative swab technique",
+      "sha256": "4691f87392165054f6bb0f5ca4d709e8bce7fbe78225b0ef50c8274157cd42c8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 695",
+          "firstSix": "Tissue biopsy is the gold standard",
+          "sha256": "55418afe85246ecb19cfbc4cc9df2f115ed9371e6416b6d44b82ca9dfcb19a1a"
+        }
+      ]
+    },
+    "study/46s/sentence/44cf2785f344e9346ca9@44cf2785f344e9346ca9a964eec84554759f475709296030c4702ec617d23668": {
+      "source": "guidelines/PubMed-19072244-High-2009-IDSA-LTC-fever-guideline-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Most residents are older and have",
+      "sha256": "a408e7068bfc412a0968cec8eddd38900158c0a5e9f911766a90da2b1cec50e3",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "כעבור שבועיים עדיין הפרשה מרובה עם",
+          "sha256": "53b5287a7d5426e1fc3897bac02b3b2433a4c49b76b2f52fddb03c54ff23ea27"
+        }
+      ]
+    },
+    "study/46s/row/47d6c8236fec46408af8@9be92d19ca414169442b6c017f0af75578372c4ddda6e8d9135473c4e0e04562": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "Other types of dressings include hydrocolloid",
+      "sha256": "c804fcfee76e6dea41a98a1e983f6fa9ebf246bb09ef7998a74d5b60eee05ddf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+          "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
+        }
+      ]
+    },
+    "study/46s/row/0068a373f8ef2faeb7b2@8d489d2aa67a6502b67b2dc8fce063581d11974c745352848b5f88749085f9a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Compelling evidence exists for the use",
+      "sha256": "1f9d3f3379b0b34de2cce90540872d170cfbcbedda6f31b3ba99adb0f360b068"
+    },
+    "study/46s/row/27b8a20384aefc4309a0@27b8a20384aefc4309a0c44f73f48dc50d8b796c43af404f9d808db1b911479b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "However providing tube feeding to persons",
+      "sha256": "790b9cec02b8d6c8cc3f470ecb8e24854637a0a14c488949115de4ef45fc9267",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "Individuals receiving enteral nutrition via a",
+          "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+        },
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "28 29 For patients who cannot",
+          "sha256": "d273b303cb211a50bf1cf3c1c7a45df44fa44faae709b0b2e067421a749995e7"
+        }
+      ]
+    },
+    "study/46s/sentence/f6d3bf634b3f678ec22d@f6d3bf634b3f678ec22d71e8b0133fe39cfe7c178e8f9d8433fe39cad0e7e0c7": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "חלבון90 גר ליום",
+      "sha256": "a92e3e9d5e64051be0af4de8530bf720705254fcb9d7912785ae8a11ef87c38d",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "משקל60 ק גBMI 20",
+          "sha256": "9005d5832e32bf0f7eea147cb5be924baa9487b924028a3b88ae89d4c0db6793"
+        },
+        {
+          "source": "subspecialty/2024a_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "90ד",
+          "sha256": "49baf001bdc2cc26deea729008dd66c308041d95548e8673227db38c996e22b6"
+        }
+      ]
+    },
+    "study/46s/sentence/85893bbf26dfee4f57ec@85893bbf26dfee4f57ecc733ca0d61abf18fe0e0e61cd7939fd8e810da9a516d": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Hydrocolloids כגוןGranuflex ב",
+      "sha256": "4482148aa5fc54c9fc86eda077a536d1a159b1361a1ef1c3758930f96a4b7268",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Hydrogels כגוןHydrogel ג",
+          "sha256": "f6c0aa4f06af4084a564ab1790bc99fabbb63b491e7192d272db0876dadf50cc"
+        },
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "53א ב",
+          "sha256": "e393855c07a2b1edaf195a0a6b2b9c53d2d9ead91ae0a820542da045a88811ca"
+        }
+      ]
+    },
+    "study/46s/sentence/3365a45986713b16fca3@3365a45986713b16fca32cbb3b3f04305564b6e64d87b85f785b3d75cf4dfb48": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "תמיסתNaCl 0.9 ג",
+      "sha256": "e727b58c634d48c8d62997cb50fafe8e8787d81325b722d8e7ed292735811149",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Polydin 10",
+          "sha256": "1fc8669e169a5100ccac856904976a7be148e2aa84420e24e4e6b011b2f9610b"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "40ב",
+          "sha256": "c337d599005e789cf9f999cf7e6f6ae1b4b13330415d3d233e8fc2506f355e86"
+        }
+      ]
+    },
+    "study/46s/sentence/1001e7e5229687baec4d@1001e7e5229687baec4d1f96b36d912a1d73471518231f8cc825856035491c56": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "מה מהבאים לא מוכר כסיבוך של",
+      "sha256": "29ef137136c71b4784ef057901baf7111daeb4cf85f3e70604e97d0751a42e15",
+      "also": [
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "97א ב ג ד כל התשובות",
+          "sha256": "47743f600d4424e37ddc5999f569d54d1f2b76bbe5f60bad97b0d1cfeccf3f6f"
+        }
+      ]
+    },
+    "study/46s/sentence/2aab53954d8cde4dbbd4@2aab53954d8cde4dbbd4f5a8dd77f666d378029a55c19f2ba032925d396f1eea": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "בן 82 עם קרצינומה גרורתית של",
+      "sha256": "48ae6fcab6b2cf2d751d19f5afa6d48434988e63f274270e0d00f2d3a3b226cd",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "שימוש טופיקלי בתכשירMetronidazole ג",
+          "sha256": "db71e314fb94a9949d6b3919f3d025d31bcfb7c37c47a5e758c267bf07e52657"
+        },
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "ביצוע הטריה כירורגית של הפצע ד",
+          "sha256": "a71dade8626d38010a93c64b1c5a7d2c8de649d7e10e21e863b267136cb773c0"
+        }
+      ]
+    },
+    "study/46s/sentence/35f3bcb2a8c72ccc185f@35f3bcb2a8c72ccc185f526771f289adb1e83a03755d5c11438cd9a478d52716": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "כעבור שבועיים עדיין הפרשה מרובה עם",
+      "sha256": "53b5287a7d5426e1fc3897bac02b3b2433a4c49b76b2f52fddb03c54ff23ea27",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "אנטיביוטיקה רחבת טווח ג",
+          "sha256": "304d1bf61f945d52c1adfca66dae920d8bd91c457e075bd1abe83e23c1940258"
+        }
+      ]
+    },
+    "study/46s/sentence/5d1724c1c6566e3f0af4@5d1724c1c6566e3f0af4f32a915a0fc8dd58e36fd4248c2252263d8c96928a56": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בן 78 עם פצע לחץ בעקב",
+      "sha256": "321fbb78f80302039b07e32a729b27ba5eca589e066cfbd96dc2f15a06b04019",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "בבדיקה סביב הפצע אודם וחום מקומי",
+          "sha256": "a573b137b8e6025142d1ef65d19a8356f30f7007dca35fb5cb71e8e958217bc5"
+        },
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "לקחת דגימת עצם לתרבית להתחיל טיפול",
+          "sha256": "8c1c67338eaa6996f23a0ac89c4ff3e0eaa4ceef7d421d648764432c8519c52e"
+        }
+      ]
+    },
+    "study/46s/sentence/e2e3b19fd4dca4d5ef38@e2e3b19fd4dca4d5ef3872cf48f6c6e2560bc47cef256d6e5157847e745e41ae": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "במהלך הורדה לישיבה בכסא או כורסא",
+      "sha256": "958adb9b3c3852352e28664799984068ee6210462901bd32b0f9ecb1e7ffe1cc",
+      "also": [
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ד",
+          "sha256": "275afe78a5b814f5dc1cf07cb95604e8b255a5a427f1422008803ef82f27fe9a"
+        }
+      ]
+    },
+    "study/46s/sentence/f9a3290aa70f05ea601e@f9a3290aa70f05ea601e4381c8c0aa805cc604089fdbf963f88b982f527a06a3": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "הטרייה כירורגית של הרקמה הלבנה ושימוש",
+      "sha256": "fd9f11eb200e3ecb0e436837e794f52735c75874500f988c60a106fc748e54cd",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "שימוש בחבישה בעלת כושר ספיגה גדול",
+          "sha256": "eb1645fb0b754d9021391b200f93fefec01b062c30e2e139d0db823630403917"
+        },
+        {
+          "source": "subspecialty/2023_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "32ד",
+          "sha256": "793348196f04d9ef51c787c166c55d3e6ab773feea14433ef343a07d2e7c5901"
+        }
+      ]
+    },
+    "study/46s/sentence/4d41dde0d4536295e409@4d41dde0d4536295e409c56c0246ba3478bbbb54a70ba091618deec9a8e9058c": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "במטופל עם פצע לחץ ללא חסרים",
+      "sha256": "8d3a0dd318b133e653cce32d9ae92fcc75d2ffc10bdf67b0727d630fbd67e4e3",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "אבץ 76",
+          "sha256": "7aa446bcf2659127d868d78ba7e6b892729f0594dbc6dd1757cbe678d9781ef9"
+        },
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "75ד",
+          "sha256": "2b4129e1a6c4de9ae0a2accc31cad5f387e4aeacad9aaa51eacec215b734975a"
+        }
+      ]
+    },
+    "study/46s/row/a417de060d87b59dc772@201bba0eb7975f98fd42e900277bab916bf120f2f2ccac9b67760a7826d110cd": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "הטיפול בVAC לחץ שלילי הוא טיפול",
+      "sha256": "ce2347430ff446cd621945f96f95d4368822cd0d1513c76cbb4c1160096ee0dd",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "איזה מהחבישות הבאות יכולה להקל על",
+          "sha256": "a9fd13c551ab4aa76268777d606279113902ede1bc0e5ce4ed96c8ff87acfff5"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "NEGATIVE PRESSURE WOUND THERAPY VAC ב",
+          "sha256": "8b96d847c3c14d94c488104beadcc8a03cefd87de96ceb9c046598bfaa4e8e89"
+        }
+      ]
+    },
+    "study/46s/sentence/5d79ef11c43f6b9b0a17@5d79ef11c43f6b9b0a17136b3d324a001c384aa87664408e322a7c09b721b9f2": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "איזה מהחבישות הבאות יכולה להקל על",
+      "sha256": "a9fd13c551ab4aa76268777d606279113902ede1bc0e5ce4ed96c8ff87acfff5",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "י חב שה עם פחם 68",
+          "sha256": "bbe54b9371ca75573767359da85d9a75f5e3f27b5852a31d94d4f222ab8be376"
+        },
+        {
+          "source": "subspecialty/2026_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "67ב",
+          "sha256": "95fda3781f0b6f276a7598cb0d8632622e6f06df76edfde8269fafdb8506e747"
+        }
+      ]
+    },
+    "study/46s/sentence/e153a9676a12e9faba85@e153a9676a12e9faba8513368f229fb94bd0902700b7f661ea6b12fbfdce9b39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "study/46s/sentence/8e8b106fd3c3dcfa9b4e@8e8b106fd3c3dcfa9b4e43fae933c6bcb2f6426b5222bc26eea7aa8be90b7ab6": {
+      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Diverting colostomy may be required prior",
+      "sha256": "67dfc62a7f399bfeccd2110b07bd81683ea7e5c7e00ee51c748bb5f0dfab23f0"
+    },
+    "study/46s/sentence/7d163144f162918fb0e7@7d163144f162918fb0e70a4608ff29ecf849ab3973e9206941ce171fac54525a": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "חבישה מסוג שלFOAM למשל פולימם ד",
+      "sha256": "6653496831c0b2261fc4809db1c32c44ce936ae4a49a02242d52e312863d1d7f",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "חבישה מסוג ג'ל אנזימתי פלמינל",
+          "sha256": "5ce76a44d5292bf29667f4f26c05ae52cb3d5c3e15e2adc93c127f5fcbb1fc3e"
+        },
+        {
+          "source": "basic/2022/key_after_appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "25ג ד",
+          "sha256": "f8d83eb4219e0f3d5b839293cbba6e790dae01537987c22b65b61a0844f03fff"
+        }
+      ]
+    },
+    "study/46s/sentence/d7830f9c6f0a244c3f8a@d7830f9c6f0a244c3f8a5d430f44d9fe5075a2fd5b6568aed97e649f1a693ad9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
+      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
+    },
+    "study/46s/sentence/b768ebe160b856999d6e@b768ebe160b856999d6e9499af2767e98475675eb1f33f68d476c2f3d22a5538": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: DRESSINGS",
+      "firstSix": "EXP Guideline 5.3 Select a dressing",
+      "sha256": "5e674f567067d504eed83e7c1c7a5adcded114b85f7b759c1f27fceaa28540d6",
+      "also": [
+        {
+          "source": "guidelines/FlenHealth-Flaminal-FAQ.html",
+          "locator": "section: Flaminal ®",
+          "firstSix": "Maceration can also be reduced by",
+          "sha256": "d977282b4467ed3c0af2d4fabe514188cbcf56abfedb02813c89366d1a1d565f"
+        }
+      ]
+    },
+    "study/46s/sentence/ecce6d2aab637fa94fbd@ecce6d2aab637fa94fbda65fafe997aebd898b19c419aa9f9f1482fdf9c7556b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "The preferred method of feeding is",
+          "sha256": "2f11fd127926d80e912c5d56e1e95db230b727b866eb77a1cb9b6818944ea066"
+        }
+      ]
+    },
+    "study/46s/row/70f81d75579013b9eccd@70f81d75579013b9eccdc1dd945e80ea520598469ccd1ade0c5876e89eb50d59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Some require wound irrigation for nontraumatic",
+      "sha256": "8dc22743aab685c009298514d8a718eef733b74c2249cfd9543c8c74b50913f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "Waterproof inert Hydrofibers Pads wafers ropes",
+          "sha256": "64aae1e8ebeebb339ffdb356d929b2d16543b61d8164f009fd56ae2e879d7a39"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "Topical cadexomer iodine silver honey or",
+          "sha256": "611082be07be252c179c7473155422f5160ed2d2debd5b245a1e8ce032f6db30"
+        }
+      ]
+    },
+    "study/46s/sentence/01b6bd3c2f24d9c34525@01b6bd3c2f24d9c3452582f260fbd667b365918aae2b95edea3731055873d335": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Possible sensitivity to adhesive backing",
+      "sha256": "26bf031613482920f92b09cdc3bfad3ea37fd33724db74554a38ca31d91f58c2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 693",
+          "firstSix": "Moisture vapor transmission rates MVTR vary",
+          "sha256": "8f3a85b4006d63de05789d8d0e48a5dfb10b43b93eb6714335d355582e76a9c4"
+        }
+      ]
+    },
+    "study/46s/sentence/b2e9e7d76b3c682eddaa@b2e9e7d76b3c682eddaa8cc0f8203c4620d55284588b4de7edd6ad0dc3409143": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2181",
+          "firstSix": "Other types of dressings include hydrocolloid",
+          "sha256": "c804fcfee76e6dea41a98a1e983f6fa9ebf246bb09ef7998a74d5b60eee05ddf"
+        }
+      ]
+    },
+    "study/46s/sentence/5881c5774309724f8902@5881c5774309724f89028498c715df51d807fe63c0a0ff6bd2967fb7073770bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the patient refuses to stay",
+      "sha256": "fd7ddfd975153dcf38ef6a7ceda9f1fe7d9abae8675be1ba76eaa6b2c380b858",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "These devices do not replace turning",
+          "sha256": "3fa618cdcd58ea475824618e324d0a8a85f0453d5148b1cb7308bc1bba715cbc"
+        }
+      ]
+    },
+    "study/46s/sentence/50d335d634bd477d6e14@50d335d634bd477d6e14aef71a25ea7eb5e381ea2d8967efee59f0e2130f9174": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Tissue biopsy is the gold standard",
+      "sha256": "55418afe85246ecb19cfbc4cc9df2f115ed9371e6416b6d44b82ca9dfcb19a1a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 695",
+          "firstSix": "Tissue biopsy or quantitative swab technique",
+          "sha256": "4691f87392165054f6bb0f5ca4d709e8bce7fbe78225b0ef50c8274157cd42c8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 695",
+          "firstSix": "Levine's technique uses light pressure on",
+          "sha256": "ae486b0ca3667fc22ba3b39fc3f44364a82f3af3e3291ea7013b903ae4299579"
+        }
+      ]
+    },
+    "study/46s/sentence/7c37198a6b5191cbbddd@7c37198a6b5191cbbddd48beec1e238fb0ddb327c5e345381724e1f187b30a9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Providing pain medication 30 to 40",
+      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
+    },
+    "study/46s/sentence/9e117d96a104de7a40d0@9e117d96a104de7a40d0af6e56084f878582ffb79f68544029c45e4c8a8a4d23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Because of the high mortality of",
+      "sha256": "c76719e82d3b8890355c4def00477a46d04ca2c49f0674b47afc2b3ec921cb62"
+    },
+    "study/46s/row/47d6c8236fec46408af8@ed010ffaf2288056352b1193a70a61e556d30fe1be01bd90e3175a05098c26c0": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "הפצע מפריש בכמות קטנה",
+      "sha256": "9a00f11e13e0917f50c7f95d49a94dab12c3eae3ff90e6cc1158c6a50a727c5d",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "חבישה מסוג שלFOAM למשל פולימם ד",
+          "sha256": "6653496831c0b2261fc4809db1c32c44ce936ae4a49a02242d52e312863d1d7f"
+        },
+        {
+          "source": "basic/2022/key_after_appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "25ג ד",
+          "sha256": "f8d83eb4219e0f3d5b839293cbba6e790dae01537987c22b65b61a0844f03fff"
+        }
+      ]
+    },
+    "study/46s/row/47d6c8236fec46408af8@e40d1deed1c495b279cd92833c0d24bd03922151a857fa075c19c9ce107f2bd9": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "חבישה שומרת לחות כגוןHydrogel ג",
+      "sha256": "d2fcf321e87e12880ae06b2170591e5ef14d0b9a846e93e060860cabd53f0b1b"
+    },
+    "study/46s/sentence/77ddad4320c9241d32b3@77ddad4320c9241d32b3feca7f9cc4eec36dee557f914e29be637059d995d40b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 679",
+      "firstSix": "The injury occurs because of intense",
+      "sha256": "2c9d729d39ea3a4d78a0499b87c14129721362ff4cf6295bee2e65129ffc90c5"
+    },
+    "study/46s/row/e4eb8b9f376253c4e994@e4eb8b9f376253c4e994ab43d86f49932d426b6acdb963ee51af8aeca8f31b6b": {
+      "source": "guidelines/FlenHealth-Flaminal-FAQ.html",
+      "locator": "section: Flaminal ®",
+      "firstSix": "Flaminal Hydro is indicated for slightly",
+      "sha256": "bfa61dc839ae855f7dea065998bb324625d69b131628914b24e83a814176a987",
+      "also": [
+        {
+          "source": "guidelines/FlenHealth-Flaminal-FAQ.html",
+          "locator": "section: Flaminal ®",
+          "firstSix": "Furthermore it will aid debridement of",
+          "sha256": "f808afe80fef76804e406e826f156c0c35e8e2d7f1df6ecf7eec9aa4c473a106"
+        },
+        {
+          "source": "guidelines/PolyMem-Pad-or-Roll-Dressing-IFU-5930-Ferris.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "absorb fluid and provide a moist",
+          "sha256": "d0f8a313955b6bc4cc423f60e9e823753e1e8e978f0036d29b23fde869784262"
+        }
+      ]
+    },
+    "study/46s/row/47d6c8236fec46408af8@60592e0bded23381e02489ab3b4964aea366bbaec38b447e717f3dc19e62de26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Not indicated for moderate to heavy",
+      "sha256": "8d81afcec4ee931360e36c61e3552b48c7a9230f911cb7de1238effbf532573b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+          "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
+        }
+      ]
+    },
+    "study/46s/row/47d6c8236fec46408af8@8122ed450a5ec4ab0c3c28970d12d91096df5eff52eae2a61541a400007b637e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "Waterproof inert Hydrofibers Pads wafers ropes",
+          "sha256": "64aae1e8ebeebb339ffdb356d929b2d16543b61d8164f009fd56ae2e879d7a39"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "Some require wound irrigation for nontraumatic",
+          "sha256": "8dc22743aab685c009298514d8a718eef733b74c2249cfd9543c8c74b50913f5"
+        }
+      ]
+    },
+    "study/46s/sentence/536804bd62ed239a11a6@536804bd62ed239a11a6a5c69d397c1b07db73964a7877f164c0f9d83a7a1525": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Nanocrystalline silver can be inhibited when",
+      "sha256": "63a1b74781442cb9059cca8cfcd2838c59cfec8073a8b4e2ff37a0357171c001",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Biodegradable alginate dressings made from brown",
+          "sha256": "d5af329f03ae2c53daed57cdafe65fcf613185adc2e2915001b637f9ec6a7c8e"
+        }
+      ]
+    },
+    "study/46s/row/a417de060d87b59dc772@03052da5ec84cc40bedf71d284b14523976d785d59b7ed64675d0368a06431b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "PI that has failed to improve",
+      "sha256": "9002ffe31671d2d457b0ca5ac7eabaf27166b72951f8045d337a1b8d3332a5f1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "Therefore NPWT therapy should begin after",
+          "sha256": "f154ba0c5a249307442c48e8fec8e2182d67cb66510dbf9e8f0e06c7993d0a12"
+        }
+      ]
+    },
+    "study/46s/sentence/5df6313d6f326885d2e8@5df6313d6f326885d2e87c2ac7b2a2c20fe33589da57e2ddef739376b0b9fa1e": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: WOUND BED PREPARATION",
+      "firstSix": "However there is currently no evidence",
+      "sha256": "8254a1616afd36faf7e2adb1bba795a0b0e7b450886d32cfb4edcf3eac369b7a"
+    },
+    "study/46s/sentence/0e39e17b3889d4d74667@0e39e17b3889d4d74667d7c95b7d7a3209b8f1f97e8ac1332e0d0381d801bc89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Modest evidence exists to support providing",
+      "sha256": "fe77fed3756c1b0b2dfb8ed64da29c72d5a7c9d42094afe8f97ede9fab252d3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 685",
+          "firstSix": "There are no studies that show",
+          "sha256": "acd5455c7cb888889efbab9816648b0e90ef97fff67960b845b4c47cff52644f"
+        }
+      ]
+    },
+    "study/46s/sentence/4519f5c1835a01b54aa3@4519f5c1835a01b54aa30da4a5699ee6870ece74c017954f1bbcb780f2bfdb45": {
+      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Air-fluidized or low-air-loss beds are commonly",
+      "sha256": "06a01ab4c437a124b1cd1a12800d45eae20b2d50a7088971ee6bb67707d03e19",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "The patient cannot be pulled or",
+          "sha256": "490988d14af347a4378d758b6cbbcc57c3aab896bc772a84c6097c6cc2f60605"
+        },
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "If fecal incontinence is likely the",
+          "sha256": "8fb50fccfcc0a5e167e6ff476badda61ef1e33d8a78ba59e9d5270866fda1037"
+        }
+      ]
+    },
+    "study/46s/sentence/35d58ce4c496e408a1d2@35d58ce4c496e408a1d2d3135780105c2c6957ba297b2215be6e0533af62c60e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "These antiseptic agents have been shown",
+      "sha256": "1e95c7ebf07962aff31cee8e1f4d230f8380defe3a9ed553be8d298b78bb068a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "On the other hand clinicians should",
+          "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "Hydrogen peroxide should not be used",
+          "sha256": "c2d8016700d080bd573e94a9d559000da51b8d835e627404b262e9ca9cd2df1c"
+        }
+      ]
+    },
+    "study/46s/sentence/4384ecfb43a2f536c3ed@4384ecfb43a2f536c3edd9ccc5b23f6702bcbecac997a87336a648f81d9141e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Use of footstools and the foot",
+      "sha256": "390dff33d4927e77a8ebad85ae5cc1e0a44ad6137ae45537cfda58fe9252ed36"
+    },
+    "study/46s/sentence/63c4944117f838fc54ef@63c4944117f838fc54ef2c762a8d846dc858198b4d1971691783eed0bdf0ab7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "The preferred method of feeding is",
+      "sha256": "2f11fd127926d80e912c5d56e1e95db230b727b866eb77a1cb9b6818944ea066"
+    },
+    "study/46s/sentence/f35258c393dbf967f6bf@f35258c393dbf967f6bf4134e812aef408c6c34b6cc9a2931bb78d993ddcb2f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Management of osteomyelitis includes surgical debridement",
+      "sha256": "d73ff8a59648f016a9c4a1bf117db929aa070c306fb4924afee5da2802888574",
+      "also": [
+        {
+          "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+          "locator": "section: INFECTION",
+          "firstSix": "However acute osteomyelitis in pressure ulcers",
+          "sha256": "1261d148b78a57a7c241e89ba31a19107d3069812fa71876f3ba8e5fc8b6af4d"
+        }
+      ]
+    },
+    "study/46s/sentence/158fec6ceae2d8df003f@158fec6ceae2d8df003fd4e34e908fb2095f696a62fa0531e4c5a733b9b8615f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "Septicemia is the most severe complication",
+      "sha256": "0236e37dc5d214bef8e78585f696a38df7cb3ded75dca3163709e27c9230b723",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 680",
+          "firstSix": "When the PI is the source",
+          "sha256": "9e88bf707c3f993c75288d81d8121b79e42353c8878bb3e467ed753cd659d1b6"
+        }
+      ]
+    },
+    "study/46s/sentence/31dd3bf359ffd882f7a4@31dd3bf359ffd882f7a48cf19bc51b8f2820ecfaa16a7c6b2ae3b52a08b50221": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Use of prophylactic silicone foam dressings",
+      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+    },
+    "study/46s/sentence/61f6b13ff5152fc34c6c@61f6b13ff5152fc34c6c21127945fc396dbc1e935932dcb3e1c1808af77f553a": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "בן82 מאושפז במחלקה לסיעוד מורכב עקב",
+      "sha256": "01b0f3a834534ff65847d6d25478a8ee35d18d9ecf665213d44e249aed33ed36",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "HYDROFIBER עם יוני כסף",
+          "sha256": "eb9a9955ac30b3f32453a03a891907bfb486480aa59335cdd51b68762e0e586a"
+        },
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "47ד",
+          "sha256": "e14cd42abceb36b24aa43c8ff43c4c804f9389ea162e0f84af6bd759590ed1ec"
+        }
+      ]
+    },
+    "study/46s/row/2b2d949b0917939f1ca8@2b2d949b0917939f1ca89f8576280244cd12d0d406c7797d35ecd1be4458c837": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "For this reason stable eschar on",
+      "sha256": "aeb534fc05d8c4df0c3b08f252c34b321861cfc97fa7127a3027b2f370ab0eee",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "When the patient has poor arterial",
+          "sha256": "a021c3bd0adaa903dbcb4ceb4e1bdbb5af24824f44af4408cf9f25c3b3d55b66"
+        },
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "The eschar will lift at the",
+          "sha256": "eeb5546b341ffbe00f32295ca6b466ebc19643d35b7b64d353b08589f2963acb"
+        }
+      ]
+    },
+    "study/46s/row/bfd511a80ce58a246bf7@bfd511a80ce58a246bf703d2e35da1247be62b98e33d796069a91467af2f64f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Use of reactive support surfaces such",
+      "sha256": "7c70b1c09368cfd84f30642e720ce254cc5768238956c57def2323f1c4a2e23d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Reactive surfaces reduce pressure by immersion",
+          "sha256": "7d3c42d211d215464980b689aac341be82bade4372947a0064f85ce524849da1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "Active surfaces reduce pressure by periodically",
+          "sha256": "096e8132d58da3d6d9ad4e9db4477ef358176142a9d9b533046f0874ed13110b"
+        }
+      ]
+    },
+    "study/46s/sentence/4d62904ef665e84b2c32@4d62904ef665e84b2c3253d88653f96df49cde72e3e2bafabcdd3b26ddea4d4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Biofilm is not visible to the",
+      "sha256": "a479141501b093f5bcacb3c46f683e77084ceae26a728bde4f21c03b690e5500"
+    },
+    "study/46s/sentence/7166ea95534977384224@7166ea95534977384224bc971d09f87742a0b26f42ecb0b34276aa0922566a72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Table 46-2 presents general characteristics of",
+      "sha256": "892341f8884fb824d42c7cadeca083bfa09d289be0b7594a67643ced1eaeebd9"
+    },
+    "study/46s/sentence/e7bb438b2ade5fe706d4@e7bb438b2ade5fe706d4218e9d5d3556b5803c07b57605127dd10caac312f457": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: INFECTION",
+      "firstSix": "Furthermore tap water is also appropriate",
+      "sha256": "825d5fe87dcb974995e344ad067126edeec4c5e55d104bf781b3c81cf71c9d76"
+    },
+    "study/46s/sentence/095cb935872bc53c3a8d@095cb935872bc53c3a8dfc351a4469f2208a505ad680af7338074e4e9f00bd1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "The strongest clinical indicator of osteomyelitis",
+      "sha256": "cb2b5dc624519283a99676eb4871f4355793be9a9484ad16f72fcddc651ffe81"
+    },
+    "study/46s/sentence/c2e04d962e58ed87e2ec@c2e04d962e58ed87e2ec4069fc10c48b4a06cd07ae74e163268bc88bfbb0f88b": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בבדיקה סביב הפצע אודם וחום מקומי",
+      "sha256": "a573b137b8e6025142d1ef65d19a8356f30f7007dca35fb5cb71e8e958217bc5",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "ספירת דם ללא לויקוציטוזיסCRP מוגבר מצורף",
+          "sha256": "285a14ab338a5c703bd67638c236d3caec3e08d6f779bd90b76515cd57e42c8d"
+        }
+      ]
+    },
+    "study/46s/sentence/3ad3593b94f9ad947172@3ad3593b94f9ad9471727a597ea5a92b27e84c0acacf9d27d09072d9604c90a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "כלכלה פומית עשירת אנרגיה וחלבון ג",
+          "sha256": "536a7d880533b73d8bd5c378428a76df240905c83d911a0543c92b9c1864e19c"
+        }
+      ]
+    },
+    "study/46s/sentence/40c26bb4771bc30304d9@40c26bb4771bc30304d9242abe8960fc7c19b6d382dbde02c294c8f5b757a5ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Odorous drainage should be treated with",
+      "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
+    },
+    "study/46s/sentence/0815a116f6943955f1c6@0815a116f6943955f1c6938c555654d77a0d77770b5c52097a850a347c6fd80a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "However providing tube feeding to persons",
+      "sha256": "790b9cec02b8d6c8cc3f470ecb8e24854637a0a14c488949115de4ef45fc9267"
+    },
+    "study/46s/sentence/da547f9a7cb07bad8292@da547f9a7cb07bad8292dee2c5ef4b9a03bbef11b63cb822400f9dc0031056dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Randomized controlled trials as well as",
+      "sha256": "62c1cc96b7a51eca014212bdb144ee34d595240855d90312f1ce4e19c9db1529",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "As PIs are healing dressings with",
+          "sha256": "a2d57f9f2504bc6e712f2af80aef629234eafc26f7825ca60e6b636eb2f4d568"
+        }
+      ]
+    },
+    "study/46s/sentence/12962896cd1e929501ce@12962896cd1e929501cef1a2b9e815d93e4b219626cf0833e94bf94b87375b6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "The sudden entry of oxygen into",
+      "sha256": "da8dccd3745ff17992c5178696eb29f6b009c0b4ab3ba29623bfd54c85b667a0"
+    },
+    "study/46s/sentence/c5862c8c642b50237521@c5862c8c642b5023752116b7a210110f8399c34e77f79cdaf98bee42262d422b": {
+      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Dressings for wounds with slough should",
+      "sha256": "fcc7706f13b0e4dba544ee4b5430b96a61e10094f226798527897b51b38483f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "3 Slough yellow or white tissue",
+          "sha256": "8ebe48be395b0197f1fd0dcc99a18d03ba13a131f81dbcd4ce87cd34f99f1bf6"
+        }
+      ]
+    },
+    "study/46s/sentence/75d08c9d29807f8fcaa4@75d08c9d29807f8fcaa4883dd1baf9eb41e2b68e96085e16589ce31269ceb81c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Debridement of wounds may be done",
+      "sha256": "2fcb1b0c97f04f26b3ca706fc8bd86eee0a4bf72616a4c8b85002343b5f5c194",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "Patients with significant comorbid burden or",
+          "sha256": "53179b0fbb278375aed8041ae2322c0da7a9c1759968530331fc2ced4536dd71"
+        }
+      ]
+    },
+    "study/46s/sentence/de7e06650350dac2b555@de7e06650350dac2b5555553e68832ced30c8b3f81f930afd366e4e1c54bddcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "All persons who have had a",
+      "sha256": "88eaeb165fdcb535280f2d3d78e2c8761617b01f9538e111a125974a86def24b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 682",
+          "firstSix": "Scar tissue has a tensile strength",
+          "sha256": "7691774cb86c3cd10763abded25c7a239285dce4b5c5f20bd5d6d39927f7c5d3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 682",
+          "firstSix": "Previous full-thickness injury that has closed",
+          "sha256": "197f90dd3fddb610a02377a3e2cae09cd0182ce174460cde7951d9be17e92572"
+        }
+      ]
+    },
+    "study/46s/row/a417de060d87b59dc772@d91d7f500dcaa7c848654346427f86b3e615b496fd176be9097f47b22c44753e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "It has its greatest efficacy in",
+      "sha256": "192177332d80d3bd3e6db96ea906f0b2c11ee6e085ce7131a9a906ae32e2f11c"
+    },
+    "study/46s/row/0068a373f8ef2faeb7b2@a29f447d84fd78f9b20cbbf6885e037fb021c85850f9e578c82b9d3e1a3917b1": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Conditional recommendation Very low Supported by",
+      "sha256": "2f45d606d73e1491a481b0a5eaa37453f1f4276dc778b03b43347bcff0998ecb"
+    },
+    "study/46s/sentence/0a10459f5f49425bc841@0a10459f5f49425bc841c9d0e36ee1de2fc8f5719dba123881dc8c5ac8a39252": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.2 J Jבנוסף Jקיים Jעומס",
+      "sha256": "1af3fb105d0240135b2bafb21950559cecf4c6d8a22beba0ba92ce5e5f1eb5f7",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "מי מהחולים הבאים מתאים לאשפוז במחלקה",
+          "sha256": "336b3f778b7a495127d83c9aae3bc40ec5b22de82992ff02170bf194befcde18"
+        },
+        {
+          "source": "subspecialty/2022_key.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "98ד",
+          "sha256": "9a55beec7e2f288a4b051fc512061e9f0ea4ba5885a799a4159d3413b326674d"
+        }
+      ]
+    },
+    "study/46s/sentence/53f6ffc35f125e768679@53f6ffc35f125e76867956b4633760cdbedcde57d9575a1b91ac91544ca9c1e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Because of the high mortality of",
+      "sha256": "c76719e82d3b8890355c4def00477a46d04ca2c49f0674b47afc2b3ec921cb62",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "אנטיביוטיקה רחבת טווח ג",
+          "sha256": "304d1bf61f945d52c1adfca66dae920d8bd91c457e075bd1abe83e23c1940258"
         }
       ]
     }
@@ -457845,8 +459339,8 @@
       "change": "0b8f9bc31e8f4b49701c4b851817a51b3305f4084338166efc243ef8d5ec1b5c"
     },
     "study/46s": {
-      "issue": "lost-facts-2612/46s",
-      "change": "f429eab2a1955b6b0bb2f7279612c84303a90dac88bdc5d6a111c5d071650b82"
+      "issue": "summary2-2612/s46/46s",
+      "change": "7bb102694575d0502ef1e819e58c42514bb9dc0a1f907565b0b0ede0cdd299b7"
     },
     "study/47s": {
       "issue": "Audit-B-metric",
