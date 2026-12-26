@@ -411768,6 +411768,252 @@
       "locator": "section: Antihypertensive Classes and OH",
       "firstSix": "Indeed in observational studies peripheral α-blockers",
       "sha256": "2d0e4cbc73b985deede0e7e42315c28c2b31efe19763a7ec5c1f3f74a7e92f39"
+    },
+    "study/88s/sentence/f02b00f5454b53482e32@f02b00f5454b53482e32156c07b13505275a9aec20b248a812193e42ee27a1d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 554",
+      "firstSix": "Radiation of the head and neck",
+      "sha256": "e97a63e8d8b29b1c426d6bb3435195cceca4e3e3665b8b70bf4268bdac0326fb"
+    },
+    "study/91s/sentence/f410d8976d5fb7dfdbc4@f410d8976d5fb7dfdbc4c77b6ebcc84959c4e3e978521e149cae253490dbb1e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "iid TABLE 78-3 Clinical Impact on",
+      "sha256": "709d604cb0bbcf30ae4c2feaf28cc61719a53219efbf46dd59d5c3e7831a88ac"
+    },
+    "study/95s/sentence/0b18a827c545a77e4555@0b18a827c545a77e455531992307508649cf2d77b4e4a8f858a1dfdcdd52582a": {
+      "source": "Harrison 22e",
+      "locator": "p. 567",
+      "firstSix": "In hematologic tumors the prototypic agent",
+      "sha256": "fb7358de57da65bfa38b5394267811bee3019ebde59b659a3fa84567c10e18d5"
+    },
+    "study/51s/sentence/eecc0f4a4d547727b64e@eecc0f4a4d547727b64e0b2ff80e7262742e1726774b32d0a8a8cceccdf61787": {
+      "source": "Harrison 22e",
+      "locator": "p. 3292",
+      "firstSix": "However even asymptomatic vertebral fractures are",
+      "sha256": "7f3c81fd37c5c4eb931c8b25bf4dcfa493ef36d4eeb2613ea7900467fc5fde73"
+    },
+    "study/99s/sentence/2055956f30798914f9fe@2055956f30798914f9fe03b75c11cf5d289944ed9331ddafff45da743ca322cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3197",
+      "firstSix": "A random plasma glu cose concentration",
+      "sha256": "857c2ebcb154dc313a1381a348e3352c739dd87386917bd9323017863b6cb51f"
+    },
+    "study/27s/sentence/df3366350d1d44683e74@df3366350d1d44683e745c44c29721767a2be4ef089e61aa6202acaa22faafd4": {
+      "source": "guidelines/PubMed-28463896-Columbo-2018-AnnSurg-antiplatelet-bleeding-noncardiac-surgery-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The RR of bleeding requiring reintervention",
+      "sha256": "52d9fe3d8720c9987824e5a8f62cba78c5c22d0d792e464cdca795d17ef5ffd1"
+    },
+    "study/27s/sentence/51959e6840d1e72f9271@51959e6840d1e72f9271c2f48cf7fd8814a644e90bd0213c2c10c733e9f73516": {
+      "source": "Harrison 22e",
+      "locator": "p. 944",
+      "firstSix": "To reduce the risk of bleeding",
+      "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc"
+    },
+    "study/85s/sentence/8e51d09aee9d8a803628@8e51d09aee9d8a803628e9bbe6d6a0aeea925f7ae4a20fdc5c6c371c76f61792": {
+      "source": "Harrison 22e",
+      "locator": "p. 2533",
+      "firstSix": "Ulcers that recur after partial gastric",
+      "sha256": "91734f68c139a814ae99ff5db1f6639e71bf16a925784e96d96f4aa0379705a7"
+    },
+    "study/77s/sentence/343e95a1ffcc36fe5669@343e95a1ffcc36fe566933ff76073a9c0a363c8cd6adcead60533611e328c1d1": {
+      "source": "basic/2022/questions.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "השכיחות באנשים מעל גיל80 הוא סביב10",
+      "sha256": "40070d4923cf821e63aef3c8fc19e8685dc08c9057e00406a749658025ac45df"
+    },
+    "study/77s/sentence/d8670f904ec6ad867ea1@d8670f904ec6ad867ea1224a550169137007238e87d1901b93971ac6f793973a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "The prevalence in humans over age",
+      "sha256": "0762ad96bf71a4f43de66a422b28e052d0b4b0f9e257da85eba9c47611d7129a"
+    },
+    "study/101s/sentence/492af94962cde6097b82@492af94962cde6097b82ab964968d7b3e07c0f3356959c7beba10e6fcf5a48ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "The most common histopathologic type of",
+      "sha256": "627aecf9cfaa6766554d376af9689a8d152a353efb269335ffe23a1dc436b3f4"
+    },
+    "study/60s/sentence/7e9a9beaa0eff8ea90e2@7e9a9beaa0eff8ea90e238e68e8acdd6b18dbec7cda258275562c20feaa04eb4": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.2 QT-Prolongation and Torsade de Pointes",
+      "sha256": "c6990158b57a466959fe93b1935429a7522fb4ad3a4b72db33dd9aef884c157a"
+    },
+    "study/75s/sentence/2a444642313bdd1a1b1e@2a444642313bdd1a1b1e288ef6cbab6d26fcc40ef55514e34dc522aca9766dec": {
+      "source": "Harrison 22e",
+      "locator": "p. 285",
+      "firstSix": "The obstructive form of hypertrophic cardiomyopathy",
+      "sha256": "5b6f42b739241063e03d26e8a1f3b7a9d35c00c9f5dee94b9043e5e9c7ad4128"
+    },
+    "study/75s/sentence/33cb24e00d4cd9e446f4@33cb24e00d4cd9e446f41d8331f77a5adda15ea643ad35e05ecce95ebc1cc478": {
+      "source": "Harrison 22e",
+      "locator": "p. 2053",
+      "firstSix": "Auscultation S is generally absent soft",
+      "sha256": "db6eca599c2526b915a98c9e6bd23ac2dc01350c41d89218bfb15998553c5734"
+    },
+    "study/75s/sentence/b9502bdfe8a3260802d9@b9502bdfe8a3260802d901c91b02a7d85f4fb92de8b95601469e5e48ce525850": {
+      "source": "Harrison 22e",
+      "locator": "p. 1867",
+      "firstSix": "Two exceptions are the systolic murmur",
+      "sha256": "f5133f16faa15401c27475c86946c48bd65fadf649153d6b5c89be0b8591b873"
+    },
+    "study/76s/sentence/52cc0b38142daf4fc295@52cc0b38142daf4fc2955d6807dda5b8aa8b194f4f070e94e873333ce74168c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1998",
+      "firstSix": "Another trial CONFIRM-HE enrolled similar patients",
+      "sha256": "70ba9867c43fef5e205965628c0e6620cef7be9e5df0a4547324e7efd5fbf56b"
+    },
+    "study/80s/sentence/845d406bfa2ac5e50de8@845d406bfa2ac5e50de8b8d51c959b7997661afcd9a169c54ba63992f522534e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "2206 Restriction due to Restriction due",
+      "sha256": "b1b815bd77b697592647f2d5bdee8d607f527358ee25abca399eeacee9de3ceb"
+    },
+    "study/86s/sentence/5596156ddf36955527f6@5596156ddf36955527f6dd0650ab6cec2b22e820a38711839e9df9e4b166504b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2699",
+      "firstSix": "Patients with severe alcohol-associated hepatitis AH",
+      "sha256": "d0f686f74e94624ad8c5a781a0134cc261ad1669c51477907964f5f4a5b38e34"
+    },
+    "study/86s/sentence/ddf2321a21475d525ad4@ddf2321a21475d525ad4a12870867ee495f1235d6e7d487443ef2e9a616988e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2699",
+      "firstSix": "In patients diagnosed with alcohol-associated hepatitis",
+      "sha256": "d56e75b4dbc6874c6044ace1051cd0dea7526b3999f7927d8a6862d30dc0628c"
+    },
+    "study/95s/sentence/23921f5cc57eee783d7e@23921f5cc57eee783d7ebf3fd5d0020427778aa3923817ae80dbafaec5ac7233": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "A patient with MGUS and severe",
+      "sha256": "39aef310f10d3872865f0b64e47e136e3d7965b61db37eaeb986718312c1ee1b"
+    },
+    "study/96s/sentence/8c51f22f097aa1cc75e5@8c51f22f097aa1cc75e5075bf5354509a3a747e346f09b829116721698dadfc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 437",
+      "firstSix": "Platelet clumping visible on the smear",
+      "sha256": "1e0650197a8b48f6ce5e58dc2d1a162984b34225ba4f0faeefd1ac6c8354c328"
+    },
+    "study/98s/sentence/759561ed07007ee1351d@759561ed07007ee1351d55622180bdcba59a8f8f698b8f3ad79a5bdad60eb3b7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3040",
+      "firstSix": "Near-total thyroid ectomy rapidly decreases thyroid",
+      "sha256": "7c59dda4d767017f58e3f8c6a3778d1a56c95fefb63d49e8d236bb2fbe27de83"
+    },
+    "study/99s/sentence/4901286284f2b4c786ea@4901286284f2b4c786ea42bed9ae2eb33c0b0905547116b663aef2e26b50d08a": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Insulin",
+      "firstSix": "If HHS is present with no",
+      "sha256": "fcd2223aa4e5faede2f09b17d7b9e48aa0292187baae06e99cb3dca5782ba3c9"
+    },
+    "study/99s/sentence/c67f724ad61a6f6b9da3@c67f724ad61a6f6b9da3255dd052e74dae7d73b83deee0d5e73868b8f052fefb": {
+      "source": "guidelines/PubMed-27633186-Marso-2016-NEJM-SUSTAIN-6-semaglutide-CV-outcomes-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "In patients with type 2 diabetes",
+      "sha256": "61f424db7f615e7d0f6ba30f7e1ee99eeba7585187b652be23ba9c9228af0a02"
+    },
+    "study/99s/sentence/637046a15ea9c4da2483@637046a15ea9c4da248308a94e43abf07c34f336a26d8f1926391c5a5ec0420e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3213",
+      "firstSix": "In similar patient populations semaglutide treatment",
+      "sha256": "3026d0eea19654cec63b08adf44ff26d9d7701f2ca81fd59df837909407c6741"
+    },
+    "study/99s/sentence/c8c1cb8e918fd4efe505@c8c1cb8e918fd4efe505d62dc0bd5b991f04726b43db7392a7582f2f3ac316a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "Fluid replacement should initially stabilize the",
+      "sha256": "5edb25b49c5449d65ea0526acc0ff7b22050ceec3a7b3f817079dfe3beb823b8"
+    },
+    "study/99s/sentence/faf862422ca6fb8fa29c@faf862422ca6fb8fa29c196906a5dc5f564e67c3f66c674d4b7e581268a185f7": {
+      "source": "guidelines/FDA-label-Jardiance-empagliflozin-Boehringer-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Serious genitourinary infections including urosepsis pyelonephritis",
+      "sha256": "15a35de7b66683c9ce8868118b85ca4e03dc1cb6a04f89870512378210997179"
+    },
+    "study/99s/sentence/5036310ba34abb734319@5036310ba34abb7343197597eae2fa6160c10c8df25aff86d188bab7b1c8666d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "A reasonable regimen for HHS begins",
+      "sha256": "a2290f3342b39775b4b8f03bbd7b13aa5d84fb60e38046d7a1266ef75b934d2f"
+    },
+    "study/99s/sentence/17a4075a98167c58bd8d@17a4075a98167c58bd8d161c35bc9ea9ff5361b7bd4a727c7c39c87eaa596861": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "Underlying or precipitating problems should be",
+      "sha256": "c902f7be5128263b344a601c858e15082d8ff9414981f94629183d9a44da8882"
+    },
+    "study/99s/sentence/63d1d7cd00869823512d@63d1d7cd00869823512d0d2138d99ce80d729d1b43b8580ba561b8d51985a676": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "Fluid replacement should initially stabilize the",
+      "sha256": "5edb25b49c5449d65ea0526acc0ff7b22050ceec3a7b3f817079dfe3beb823b8"
+    },
+    "study/95s/sentence/37afcc9ef09aff80562b@37afcc9ef09aff80562b47d32f0c0609f2b592469258282aea130ebd053e98b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "A nonproductive cough may be an",
+      "sha256": "73c203eca8596b7c3af2ea0ee4d07c977578467bbab5e297924906f832381cbb"
+    },
+    "study/95s/sentence/e3c4f474e8c53f48800d@e3c4f474e8c53f48800d84e90d9b17b9f97136ab13ee39dd98b260078754332c": {
+      "source": "Harrison 22e",
+      "locator": "p. 823",
+      "firstSix": "Approximately 50 of ET patients express",
+      "sha256": "0e12f47f167572154174ec49c81219b8bb60f9705dba7e68086b40e72288eba6"
+    },
+    "study/95s/sentence/84cdfb6df0d56751d855@84cdfb6df0d56751d855b674100492a1c8bb0a6eb44bed2bb7c8f9cf0e8a958b": {
+      "source": "guidelines/FDA-label-bleomycin-6824b1e1-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "The most frequent presentation is pneumonitis",
+      "sha256": "47682244a8c505bd7f8449a9481cdc78a7954059fcac4e5e64b51a99d0119a0c"
+    },
+    "study/88s/sentence/77c37b68c5f753a6ed1e@77c37b68c5f753a6ed1edc806c9d02f89311557904d6e5195c02c0c98551141b": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "PULMONARY DYSFUNCTION Radiation-induced lung injury presents",
+      "sha256": "5e0aaf1dfd8f23920d8f9a5ca71d7c583017bbffa2ce52453f27b2e6f2b71acd"
+    },
+    "study/44s/sentence/8a0d5d8ffb2b16979610@8a0d5d8ffb2b169796108690c1b612d265ceee71e90deafa3dc92ca1fd9a8dc9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2281",
+      "firstSix": "TABLE 308-3 Side Effects of Continuous",
+      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
+    },
+    "study/44s/sentence/b7ad90630c34000b57b9@b7ad90630c34000b57b968091965c4dabbdbd9d7a3734f9ef6810b417b5c3ca0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2281",
+      "firstSix": "TABLE 308-3 Side Effects of Continuous",
+      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
+    },
+    "study/H382s/sentence/5ce04804f9c22ead0f2c@5ce04804f9c22ead0f2c8c32fd0b0a58c19eaa1bf6fba3bb39f21a53d14dc31a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1055",
+      "firstSix": "Synovial cell counts averaging 100 000/uL",
+      "sha256": "80f41cf861d286293c035f7a5b846d6a38209ddfdb510026637007ed5c892aae"
+    },
+    "study/H382s/sentence/eb7675bc50c8ea35fd5a@eb7675bc50c8ea35fd5ab81dd28453bcb9fd71bba1cf166b82fb6f07f15bde31": {
+      "source": "Harrison 22e",
+      "locator": "p. 1055",
+      "firstSix": "Gram stain is positive in about",
+      "sha256": "09602547ab9d3ecf712c01ad1fdb3abfa211b48f8d1f8655a1a61c1181bf33ae"
+    },
+    "study/104s/sentence/5f9504ceb6fee7eb7020@5f9504ceb6fee7eb7020824d71d26dd4f5bc8df6f45c8e3e63fb51d81f47ea9b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1051",
+      "firstSix": "FOLLICULITIS Table 134-1 Hair follicles serve",
+      "sha256": "26a9351d93a920ea2d19858a5ea712f4130c14c4154d78975f2144b2f55589f0"
+    },
+    "study/84s/sentence/c72b697ed816259e42b6@c72b697ed816259e42b60ddce136e056d350cb089e4a829d7daf2b6ded303386": {
+      "source": "Harrison 22e",
+      "locator": "p. 2557",
+      "firstSix": "Laboratory Endoscopic and Radiographic Features Active",
+      "sha256": "d264bd18126ae065c81b5b121174fb805005486a6f4cafad078150e42916f91f"
+    },
+    "study/92s/sentence/b631705745bcbfc84226@b631705745bcbfc842265f53feeffa243fcc7150a32675da54aa944cc47f48d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 518",
+      "firstSix": "However the rate of extracolonic findings",
+      "sha256": "32b246f388a5adff9656520a98e418596a4afa33346a237d2ec898cf9058729a"
     }
   },
   "corrections": {
@@ -443532,8 +443778,8 @@
       "change": "8f0cb84739c01c9fe13dbc7b21eff4d236cd4a6d25d1a779f66e8bd2e92b14e5"
     },
     "study/27s": {
-      "issue": "revision-2612/r5/27s",
-      "change": "cec3eb45d453d7afcf6101793add3efcb39e948a46874f8e29edfcd5b9e16a58"
+      "issue": "C58",
+      "change": "a63ee2841200eb5f5b003d0fd6f507a7c5f331b8e00d1b33114b29a52406093e"
     },
     "study/28s": {
       "issue": "revision-2612/r13/28s",
@@ -443868,8 +444114,8 @@
       "change": "91b907e25bdebff70553e8ff942269919da7727163579021f8d8920c0cb7c438"
     },
     "study/H382s": {
-      "issue": "prose-2512/s23/H382s",
-      "change": "cd571173aa0814a456ca97d217d6842eb57af16e718a845cdbdd00cf6cabe476"
+      "issue": "C58",
+      "change": "13876fdecc008c1d3557f8856ec62ff69f531085137c7745f8e74f48b8b679ea"
     },
     "study/H384s": {
       "issue": "r2-pg3#70/71/72/73",
@@ -444020,8 +444266,8 @@
       "change": "8a3ec6a8c691eec21604384f7a5a8ae550ba1a77b744b66b8e2b5a331e2a957b"
     },
     "study/44s": {
-      "issue": "revision-2612/r4/44s",
-      "change": "f0dd371975317334ff1ad08b126ed70100dbe570b6f3b2645c311a9a8639b75d"
+      "issue": "C58",
+      "change": "e5dcfa3d6dc2b9d35c09fdba6cf63cef701640e681e1743ff7482154e63dda8f"
     },
     "study/45s": {
       "issue": "revision-2612/r1/45s",
@@ -444356,8 +444602,8 @@
       "change": "90daedc421c8bec6c12d80dae609efe43619d4b4688c55c7b9bf8c2ad6d72c6b"
     },
     "study/99s": {
-      "issue": "revision-2612/r3/99s",
-      "change": "7652f12c79e3d2ece34435be5b01d8a712614aaa34a669e9c39e941ff0e86200"
+      "issue": "C58",
+      "change": "7a83cb5b16cb50bf6da9e8b9201115b52772fe54ad66bfa648ced4edd8492d27"
     },
     "question/mcq-8189ba5dc91eed96d307ed2b": {
       "issue": "retired-twin/mcq-8189ba5dc91eed96d307ed2b",

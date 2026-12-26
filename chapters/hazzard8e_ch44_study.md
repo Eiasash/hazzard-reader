@@ -91,7 +91,7 @@ Attended in-laboratory **polysomnography (PSG)** is the gold standard to measure
 CPAP is cost-effective over age 65 and well tolerated past age 80. Mild-to-moderate dementia is no contraindication. Roughly 50% to 70% remain adherent at 1 year. Boost adherence with these measures:
 
 - Early follow-up and desensitization
-- Mask comfort and humidification
+- Mask comfort and humidification. For nasal congestion with CPAP, try heated humidification or a saline nasal spray<span class="study-source-link"> (Harrison 22e, Table 308-3)</span>.
 - Expiratory pressure relief
 
 Cheyne-Stokes CSA often responds to CPAP or oxygen; others need bilevel pressure with a backup respiratory rate. Obesity-hypoventilation syndrome usually responds to CPAP alone. Hazzard advises against **adaptive servo-ventilation (ASV)** in heart failure with left ventricular ejection fraction (LVEF) below 45%. ASV increases mortality in these patients; the American Academy of Sleep Medicine (AASM) still allows it, but only in experienced centers with close follow-up<span class="study-source-link"> (AASM, 2025)</span>.

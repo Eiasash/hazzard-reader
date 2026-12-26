@@ -18,7 +18,7 @@ In established AS, average progression is **0.3 m/s per year** in peak jet veloc
 
 ### Physical exam and hypertrophy
 
-After a long asymptomatic latency, exam reveals a **harsh, late-peaking systolic murmur** at the right second interspace. This murmur radiates to the carotids, and the second heart sound (S2) may split paradoxically. Carotid upstroke is weak and delayed (pulsus parvus et tardus), though vascular aging can blunt it.
+After a long asymptomatic latency, exam reveals a **harsh, late-peaking systolic murmur** at the right second interspace. This murmur radiates to the carotids, and the second heart sound (S2) may split paradoxically. Carotid upstroke is weak and delayed (pulsus parvus et tardus), though vascular aging can blunt it. Obstructive hypertrophic cardiomyopathy produces a midsystolic murmur, usually loudest along the left sternal border or toward the apex.
 
 Compensatory left ventricular hypertrophy (LVH) preserves early systolic contraction and appears on echocardiogram, electrocardiogram (ECG), and chest radiograph. Most patients with severe AS show LVH on ECG, though its absence does not exclude severe obstruction (Harrison 22e, pp. 2037–2038). Older women are prone to excessive LVH, which may contribute to higher perioperative morbidity and mortality.
 
@@ -299,7 +299,7 @@ Mitral regurgitation (MR) is systolic backflow from the LV into the LA. Primary 
 
 Chronic MVP causes palpitations, AF, panic attacks, atypical chest pain, dyspnea, fatigue, or heart failure. Stopping caffeine, tobacco, alcohol, and stimulants may ease anxiety.
 
-Examination shows an **apical holosystolic murmur** radiating to the left axilla. The murmur may soften in severe MR as LA and LV pressures equalize. A third heart sound (S3) appears with cardiac enlargement.
+Examination shows an **apical holosystolic murmur** radiating to the left axilla. The murmur may soften in severe MR as LA and LV pressures equalize. A third heart sound (S3) appears with cardiac enlargement. In chronic severe MR, the first heart sound may be soft or buried in the holosystolic murmur. During Valsalva strain, most murmurs soften, but the murmur of mitral valve prolapse lengthens and often grows louder as prolapse starts earlier.
 
 ### Diagnosis and grading
 

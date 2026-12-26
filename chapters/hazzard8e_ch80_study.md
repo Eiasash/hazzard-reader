@@ -76,6 +76,8 @@ A reduced **FEV1/FVC ratio** shows airflow obstruction, because narrowed airways
 
 Static volumes require inert gas dilution or body plethysmography, which relates pressure and volume changes. **Functional residual capacity (FRC)** is the resting volume after quiet exhalation. At FRC, inward lung recoil balances outward chest-wall pull. Diffusing capacity of the lung for carbon monoxide (DLCO) uses trace carbon monoxide to estimate alveolar–capillary oxygen uptake.
 
+In a patient with airflow obstruction, a large rise in FEV1 after bronchodilation with normal TLC and preserved DLCO favors asthma over severe emphysema.
+
 ### Airflow and spirometry with aging
 
 Accumulated airway damage thickens the bronchi, smooth-muscle tone rises, and diaphragmatic weakness with age limits inspiration. **FEV1** falls by an estimated 25 to 30 mL/year starting at ages 35–40. The decline can double to 60 mL/year after age 70. Because FVC falls less than FEV1, the FEV1/FVC ratio declines with normal aging.

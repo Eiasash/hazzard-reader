@@ -97,7 +97,7 @@ Circulating platelets have a normal **lifespan of 7 to 10 days**. Thrombocytopen
 | Increased destruction | Primary or secondary ITP, systemic lupus erythematosus (SLE), antiphospholipid syndrome (APS), heparin-induced thrombocytopenia (HIT), drug-induced thrombocytopenia (DITP), infection, DIC, mechanical valves, thrombotic thrombocytopenic purpura (TTP) |
 | Sequestration / other | Chronic liver disease, hypersplenism, spurious thrombocytopenia (pseudothrombocytopenia), dilutional thrombocytopenia after massive packed red blood cell resuscitation |
 
-**Spurious thrombocytopenia (pseudothrombocytopenia)** occurs in about 0.1% of adult blood samples. It results from platelet clumping in ethylenediaminetetraacetic acid (EDTA) tubes. Confirm clumps on the peripheral smear and repeat the platelet count in citrate.
+**Spurious thrombocytopenia (pseudothrombocytopenia)** occurs in about 0.1% of adult blood samples. It results from platelet clumping in ethylenediaminetetraacetic acid (EDTA) tubes. Confirm clumps on the peripheral smear and repeat the platelet count in citrate. The exam credited thrombocytosis for the abundant platelets, but check several fields before calling the count high because a single clump can give a falsely low automated count.
 
 **Primary ITP** is an autoimmune diagnosis of exclusion defined by isolated thrombocytopenia (`<100 × 10⁹/L`). Its incidence is 2 to 5 per 100,000 and rises with age. Petechiae, purpura, and epistaxis typically appear below `30 × 10⁹/L`. However, many patients remain asymptomatic at 10 to 30 × 10⁹/L.
 

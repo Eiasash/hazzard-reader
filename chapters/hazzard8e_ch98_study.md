@@ -26,7 +26,7 @@ Amiodarone is 37% organic iodide by weight and inhibits T4 5'-deiodinase. Euthyr
 
 Amiodarone causes thyrotoxicosis by two distinct mechanisms that dictate therapy. Direct **destructive thyroiditis** releases preformed hormone from a previously normal gland and responds acutely to corticosteroids. Iodine-driven synthesis in nodular or Graves disease requires methimazole, while β-blockers control hyperadrenergic symptoms.
 
-The cause is often hard to distinguish at presentation, and unlabeled iodide in amiodarone makes radioiodine scanning impossible. Patients may therefore start both corticosteroids and methimazole, and amiodarone usually continues given its long tissue persistence; decide this together with cardiology<span class="study-source-link"> (ETA, 2018)</span>. If methimazole was started alone, add a corticosteroid when tests do not improve within 4 to 6 weeks<span class="study-source-link"> (ETA, 2018)</span>.
+The cause is often hard to distinguish at presentation, and unlabeled iodide in amiodarone makes radioiodine scanning impossible. Patients may therefore start both corticosteroids and methimazole, and amiodarone usually continues given its long tissue persistence; decide this together with cardiology<span class="study-source-link"> (ETA, 2018)</span>. If methimazole was started alone, add a corticosteroid when tests do not improve within 4 to 6 weeks<span class="study-source-link"> (ETA, 2018)</span>. If surgery is safe, near-total thyroidectomy can rapidly lower thyroid hormone levels and provide lasting control of amiodarone-induced thyrotoxicosis.
 
 ### Drug interactions across the thyroid axis
 

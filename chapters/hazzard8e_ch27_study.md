@@ -402,7 +402,7 @@ Make sure that the bleeding has stopped before you restart the anticoagulant.
 
 Clopidogrel irreversibly blocks platelet P2Y12 receptors, and enoxaparin cannot substitute for it against stent thrombosis. Stent thrombosis risk is greatest during the 4 to 6 weeks after stent implantation (Harrison [p. 3908]). Delay elective surgery 14 days after balloon angioplasty and 30 days after a bare-metal stent (BMS).
 
-Wait 6 months after a drug-eluting stent (DES) for stable CAD, or 12 months after an ACS DES. Time-sensitive surgery can be considered 3 months after a DES when its benefit outweighs the cardiac risk. Stop **clopidogrel** 5 to 7 days before elective surgery, such as knee arthroplasty 2 years after stenting. Continue aspirin unless bleeding would be catastrophic, and restart the P2Y12 inhibitor promptly.
+Wait 6 months after a drug-eluting stent (DES) for stable CAD, or 12 months after an ACS DES. Time-sensitive surgery can be considered 3 months after a DES when its benefit outweighs the cardiac risk. For elective knee replacement long after stenting, continuing **clopidogrel** can be reasonable if bleeding risk is acceptable. If interruption is needed, stop clopidogrel 5 to 7 days before surgery<span class="study-source-link"> (June 2022 Subspecialty Q11, answers A and C. Columbo et al., Ann Surg 2018. Harrison 22e, pp. 944, 3908)</span>. Continue aspirin unless bleeding would be catastrophic, and restart the P2Y12 inhibitor promptly.
 
 ### Diabetes drugs and thromboprophylaxis
 

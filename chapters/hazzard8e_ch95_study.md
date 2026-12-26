@@ -186,7 +186,7 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 - **Lineage split:** blast phase is **85% myeloid** and **15% lymphoid**; always confirm *BCR::ABL1* `t(9;22)`.
 - **Memory hook:** blasts climb by tens: under **10** is **C**hronic (**C**alm), **10–19** is **A**ccelerated (**A**larm), **20** or more is **B**last (**B**lown).
 
-Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than a decade, replacing interferon-α plus low-dose cytarabine. Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and deeper responses than imatinib without an overall-survival advantage. Daily adherence and serial PCR monitoring are essential. Allogeneic HSCT has a minimal role in older chronic-phase patients.
+Imatinib blocks the BCR–ABL tyrosine kinase produced by the Philadelphia chromosome in chronic myeloid leukemia<span class="study-source-link"> (Harrison 22e, p. 567)</span>. Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than a decade, replacing interferon-α plus low-dose cytarabine. Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and deeper responses than imatinib without an overall-survival advantage. Daily adherence and serial PCR monitoring are essential. Allogeneic HSCT has a minimal role in older chronic-phase patients.
 
 **Tyrosine kinase inhibitor toxicities and selection in CML**
 
@@ -202,6 +202,10 @@ Asciminib is a further first-line choice where available, and with a T315I mutat
 <div hidden data-study-aid="CML and TKI therapy" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard p. 1489–1490</a>; Harrison 22e p. 838 (accelerated-phase thrombocytopenia unrelated to therapy), pp. 839–840</p>
+
+## Other myeloproliferative neoplasms
+
+About half of patients with **essential thrombocythemia** have a JAK2 mutation<span class="study-source-link"> (Harrison 22e, p. 823)</span>.
 
 ## Chronic lymphocytic leukemia
 
@@ -333,6 +337,8 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 
 **Hodgkin lymphoma** shows a bimodal age distribution (20s–30s and 60s–70s; median 39 years) with CD15+, CD30+ Reed-Sternberg cells. Outcomes are poorer at age 60 years or older. Drop bleomycin after 2 cycles of ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) in older adults with stage I–IIA disease. This prevents pulmonary toxicity, while advanced-stage (III/IV) disease uses ABVD or brentuximab vedotin plus AVD.
 
+Bleomycin pneumonitis may progress to pulmonary fibrosis. A dry cough can be an early sign<span class="study-source-link"> (Harrison 22e, p. 754 and bleomycin prescribing information)</span>.
+
 > Current practice (not the book): Exam: ABVD, or brentuximab vedotin plus AVD, for advanced Hodgkin lymphoma. Now: nivolumab plus AVD, which holds the disease longer with fewer side effects than brentuximab vedotin plus AVD. <span class="study-source-link">— N Engl J Med, 2024; Harrison 22e, p. 870, 2025</span>
 
 <div hidden data-study-aid="DLBCL follicular Hodgkin therapy" data-reader-metadata="study-aid"></div>
@@ -372,6 +378,8 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 | Light-chain MGUS | Abnormal FLC ratio, no heavy chain, urine <500 mg/24 h, <10% marrow cells | No CRAB; 0.3%/year progression |
 | Smoldering multiple myeloma (SMM) | IgG or IgA of at least 30 g/L, or urine M-protein of at least 500 mg in 24 hours, and/or 10% to under 60% marrow cells. | No CRAB or SLiM biomarkers (sixty percent plasma cells, light-chain ratio, magnetic resonance imaging [MRI] lesions).<br>About 50% progress within 5 years.<br>Monitor every 3 to 6 months. |
 | Multiple myeloma (MM) | ≥10% clonal marrow plasma cells (or plasmacytoma) | Attributable CRAB damage OR ≥1 SLiM biomarker |
+
+In MGUS, consider treatment for severe polyneuropathy when the clone is the likely cause, especially if no other cause is found.
 
 **How to read International Myeloma Working Group (IMWG) plasma cell disorder boundaries**
 

@@ -224,7 +224,7 @@ Figure 85-10 (p. 1323): possible mechanisms behind the adverse events linked to 
 
 ## Peptic ulcer disease
 
-A **peptic ulcer** is a mucosal defect deeper than a superficial erosion in the stomach or duodenum. Gastric ulcers occur in the fundus, body, or antrum. Prepyloric ulcers lie within 3 cm of the pyloric ring, and pyloric ulcers occur in the ring. Duodenal ulcers occur in the duodenal bulb or second portion.
+A **peptic ulcer** is a mucosal defect deeper than a superficial erosion in the stomach or duodenum. Gastric ulcers occur in the fundus, body, or antrum. Prepyloric ulcers lie within 3 cm of the pyloric ring, and pyloric ulcers occur in the ring. Duodenal ulcers occur in the duodenal bulb or second portion. After partial gastrectomy, a recurrent ulcer often forms where the stomach joins the intestine (a marginal ulcer)<span class="study-source-link"> (Harrison 22e, p. 2533)</span>.
 
 Worldwide prevalence is 0.1%–4.7% and annual incidence is 0.19%–0.3%. Duodenal ulcers are more common in Western populations, whereas gastric ulcers predominate in Asia. Although overall rates are falling, ulcer incidence and severe complications rise steeply with age, especially in men. Hospitalization and mortality peak in adults aged 65 and older, rising sharply above age 75.
 
