@@ -12482,18 +12482,6 @@
       "firstSix": "Long-term ICS use in COPD has",
       "sha256": "f671e0c013ce0d5adcd37e5f1e9e50c51eae9530595441a22a944c37bd9cc744"
     },
-    "question/mcq-09467962fb342d44fd6b55fc/key-note@3c94992468d091845ee5923351fcbbcb73f87622122a973186d49bf2396dd333": {
-      "firstSix": "יחולו בשינויים המחויבים לפי הענין27-ו לא",
-      "locator": "PDF p. 15",
-      "sha256": "f77069d0a40445eb79791aacb810bc637149f7d9e32c6a2db414a8677db53c70",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-09467962fb342d44fd6b55fc/key-note@b24a3df173f7e9d813ffc00b1db4a294995c83bf1064ebc873b9b5c4ddfa8956": {
-      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
-      "locator": "PDF p. 6",
-      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-09467962fb342d44fd6b55fc/option/0@52e82b955941678b7f58aeeda2f50e0d0d107ad811b02a5735460a3ef2d2e40d": {
       "firstSix": "הטיפול למטפל אחר על פי הסדר",
       "locator": "PDF p. 30",
@@ -18453,12 +18441,6 @@
       "sha256": "67c6b19da59bdda63b248b93c2c01b570033758081a8b03961c1bf991757b7a0",
       "source": "law/shnaton-2024.pdf"
     },
-    "question/mcq-180704b480f1812b1672abc2/option/1@f2546ffbca544d989a24c9c0567fc184f165e34a3abb68d346799e3824c23cac": {
-      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
-      "locator": "PDF p. 134",
-      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace",
-      "source": "law/shnaton-2024.pdf"
-    },
     "question/mcq-180704b480f1812b1672abc2/option/2@6673ec2f9e717947ccbe549c7ab78db9576dfdca646deac963636d682b313a72": {
       "firstSix": "2014-2010 11.8 13.1 8.8 9.6 6.7",
       "locator": "PDF p. 145",
@@ -23573,12 +23555,6 @@
       "locator": "p. 736",
       "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-265a3f4cda33cedc748cb1e7/opening@e7f02f36208c61593a99c02637bc902ce5feeb0f4c6d4f24863336f158cd4799": {
-      "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
-      "locator": "PDF p. 13",
-      "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3",
-      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf"
     },
     "question/mcq-266010b4282eb26c3746598a/opening@efd93cd54edcdb9b0bcecdaad3e9ec72d7d57ba28a1f74e9e8d0001c7370456d": {
       "source": "Harrison 22e",
@@ -40410,18 +40386,6 @@
       "sha256": "6405faedc329a1ea182bf0d9e4ddcc28aed02146633100d2a393d488a55fba2c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-53129c84f608ac807da5bc14/opening@342f8ba53be8d154e8e025916edfa5d63c2cab293de5e233b686e5dffdc2685e": {
-      "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
-      "locator": "PDF p. 224",
-      "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d",
-      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf"
-    },
-    "question/mcq-53129c84f608ac807da5bc14/opening@eb41ca14d6f11a88d28c49bf74a14d45963f394154cb910e6130c78ffb0f3e9d": {
-      "firstSix": "לאחר כארבעים שנים בהן אחוז מקבלי",
-      "locator": "PDF p. 188",
-      "sha256": "36cc5a1a0237c482b623c6fc80c01b643ef4dc4e21643eb82191daab9b0aab78",
-      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf"
-    },
     "question/mcq-5328e0900608490555ea8562/option/1@f4ed4bed5ec4506f27c8fb791f069febc0b6f4ef0e66995478bfc0700619bcc1": {
       "source": "Harrison 22e",
       "locator": "p. 386",
@@ -47377,12 +47341,6 @@
       "firstSix": "הגנה על הנפגע זקן שקיים לגביו",
       "sha256": "706c4d34ca7c28e414a623202b80f3cc10acd86ceaaa2ae59baefef9f7c5be5c"
     },
-    "question/mcq-632ba530eb4611e16d60adfe/option/1@b0a334964571e21995b57deb181726fb113ccbb5ea32e4388b5784435ca62339": {
-      "source": "required-reading/9Procedurefortreatingelderly.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "הגנה על הנפגע זקן שקיים לגביו",
-      "sha256": "706c4d34ca7c28e414a623202b80f3cc10acd86ceaaa2ae59baefef9f7c5be5c"
-    },
     "question/mcq-632ba530eb4611e16d60adfe/option/2@f08fcc678b319ae78a6e5c6795dfb29a0b775a16d27f9feca3c012305bdb1cec": {
       "firstSix": "Fractures burns contusions and lacerations in",
       "locator": "p. 722",
@@ -50467,12 +50425,6 @@
       "firstSix": "Arthroscopic drainage and lavage may be",
       "sha256": "d6074b5d787afa444a11d1b63fafab8f0b708ca1d9884a2a420b1297c01b5aff"
     },
-    "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/2@3f6682a972eca07d4f2f646015a8e7bfd64282a71259274cbcd99673167651ab": {
-      "firstSix": "לפי נתוני הסקר החברתי ממוצע לשנים2020",
-      "locator": "PDF p. 136",
-      "sha256": "1132086c247b01dde91e7e9088269585a0e6040c1cc13f82f77b144a9c7c841e",
-      "source": "law/shnaton-2024.pdf"
-    },
     "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/2@c0aece631b2e0a6d9b5eb522ee73f0588f1c24528759eac9557cdd41cda7f33b": {
       "firstSix": "158 בני65 בישר אל 2024 לוח2.16",
       "locator": "PDF p. 160",
@@ -51876,42 +51828,6 @@
       "locator": "p. 1012",
       "firstSix": "And as discussed below major depression",
       "sha256": "bc507a9d7df67232c8ab5df201ad1714202f138486366d98ec36fae562f6c25f"
-    },
-    "question/mcq-6f21fad051c4bdf45e220b18/opening@7f49d6e0febff178165e22c9a11e0ac8b991ca182e05f7daa9981b2385e5eb32": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 288",
-      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
-      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
-    },
-    "question/mcq-6f21fad051c4bdf45e220b18/opening@8212576c487a7626e752e6bb6ac5b357f85255305e2dd133bcad749d6d67302a": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 288",
-      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
-      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
-    },
-    "question/mcq-6f21fad051c4bdf45e220b18/option/0@d42155a5ccb271461a089176a01868c3af72c6bb3f339ef570fd46e40b481b35": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 288",
-      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
-      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
-    },
-    "question/mcq-6f21fad051c4bdf45e220b18/option/1@b0a7d3458b1f2a2421df2da1333ebeb3537a31f632db4cad9addcc4bf7cc7682": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 270",
-      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
-      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98"
-    },
-    "question/mcq-6f21fad051c4bdf45e220b18/option/2@f57854cd4c6e983590a35beee722baad12fb422cddfcc0c5893c8682d0798514": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 134",
-      "firstSix": "שיעור המוגבלים בהליכה או בעלייה במדרגות",
-      "sha256": "910a44fabad25b400f8b3d1a6f4c8258591a090b5d6e233bc4491864eed1f421"
-    },
-    "question/mcq-6f21fad051c4bdf45e220b18/option/3@64d6ee9f2899b61ff7e8453d404fc48407fb597dcad5ca6898ea38e7b78e56d8": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 288",
-      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
-      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
     },
     "question/mcq-6f28148135257446abfb6753/opening@a4e3aae68b708936b3b395b2e20dabfc7f3e019465abb321c55b6b30cfb8eafa": {
       "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json",
@@ -54006,12 +53922,6 @@
       "locator": "p. 771",
       "firstSix": "However usually 2 years between tests",
       "sha256": "33d3834fc4525abbcd99a9f61784c6d5c062d70953bbd85fffb7c8e89fcbdde4"
-    },
-    "question/mcq-7425037b62dd263eb00a7790/option/2@414b388bf7bedb0bdea781c634a92cb0b0b7893fc198fc89019e367ba3f8d9b1": {
-      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
-      "locator": "PDF p. 32",
-      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
     },
     "question/mcq-7425037b62dd263eb00a7790/option/3@753b7dbf7c13a633743a6078a6b35d711535f2ff94b01f63a8189a827c845fec": {
       "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
@@ -57060,12 +56970,6 @@
       "locator": "p. 1296",
       "firstSix": "While dialysis patients should understand that",
       "sha256": "ea9a868b51bf06166698df16cfe2ed8e89d8806a262b44e041df36ff1e13de63"
-    },
-    "question/mcq-7bd5c333fb742a1192c41f33/option/1@ce9f51b3473d1f17680e5a7b296153dd3e4f9a47399d4584ad6474af7b45d278": {
-      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
-      "locator": "PDF p. 12",
-      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-7bd5c333fb742a1192c41f33/option/3@2739c895d722b754e3f0071b2bfc18053d7aca52b2e99a42a203eba19667bfdc": {
       "firstSix": "important to document the decisional capacity",
@@ -72422,12 +72326,6 @@
       "sha256": "acfca9518ebc781c1472b39346aab361e79546f46dc92ae2ab3e348e199468e1",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
-    "question/mcq-a5af01dd00d786e51c85ce5b/option/3@c9fcc8f38020542c8d7249d82e7896f23c45e9c1cfa2d0cd4b6891d81c1999b0": {
-      "firstSix": "א1 הנוטה למות תוך איזון ראוי",
-      "locator": "PDF p. 1",
-      "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-a5b5ae007163272b7919d999/option/0@8d7509eb9ba71e35e5464cf47e2dbc27f6d9332e86bcaf1fec7d706c37bd9d68": {
       "source": "Hazzard 8e",
       "locator": "p. 782",
@@ -76392,12 +76290,6 @@
       "firstSix": "אי ספיקה נשימתית המצריכה שימוש בחמצן",
       "locator": "section: נשימה",
       "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5",
-      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
-    },
-    "question/mcq-b057a2ce63d661c48b469edf/option/3@88f97bb47f40bcce965c4d53879d9035bd485ff44f7c95268b96c04108c172cb": {
-      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
-      "locator": "section: עצבים שריר- שלד",
-      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
       "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
     },
     "question/mcq-b05da4df5691426eedd44d74/option/0@c10d7f05a86c5b8bb4dd3a3004ec6a310f617ed69e5b48c378aa4e521f5b2e1e": {
@@ -84356,12 +84248,6 @@
       "firstSix": "Listeria Meningitis Meningitis due to L",
       "sha256": "f95df20f9e956a8a7ff13b27c725d4ca1ad956cd6c5443220cfb58f1ddcaccaf"
     },
-    "question/mcq-c67df43fb4f95364375f911d/option/0@50975a3fd63f47a6bffdf7f649237394aafb697abfb7f34aa3a5ee76ad52bb59": {
-      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
-      "locator": "PDF p. 137",
-      "sha256": "c7f222dc85dd4c4eb8d0543baeca4fb6cdc8b09df0a6610a3f9e28d23eb8aae6",
-      "source": "law/shnaton-2024.pdf"
-    },
     "question/mcq-c67df43fb4f95364375f911d/option/1@acd94f882e4d43f5a2990036e46f2875d9cc8d582e2e2c49f4c7210bbb418835": {
       "firstSix": "שיעור האשפוז עולה עם הגיל מ",
       "locator": "PDF p. 137",
@@ -92091,24 +91977,6 @@
       "firstSix": "Thus in a patient with diabetes",
       "sha256": "53fd353671ff61504fa401f8706e7ea686d28eed191068c1e2d1c47b157f31f4"
     },
-    "question/mcq-dc794bb08255721e56f05ae8/option/0@3f311709d6161362d40c29460cda21bcf523121543999117e78595bcbe8e572e": {
-      "firstSix": "אוכלוסיית בני65 גדלה לא רק במונחים",
-      "locator": "PDF p. 50",
-      "sha256": "cb0e1d6f39206c8b69df748dae2f0b3bdc3b80ac0605f97a46539e198ae72fe1",
-      "source": "law/shnaton-2024.pdf"
-    },
-    "question/mcq-dc794bb08255721e56f05ae8/option/0@c3ffba313bc9a4644d136f16e70fb945447b5b4adf4dbbbf0c473540a47775c7": {
-      "firstSix": "160 בני65 בישר אל 2024 לוח2.17",
-      "locator": "PDF p. 162",
-      "sha256": "f1717784659c34dfae32f3aff1c39646121ee08de8e00726550ef522c8b70ec2",
-      "source": "law/shnaton-2024.pdf"
-    },
-    "question/mcq-dc794bb08255721e56f05ae8/option/2@30b56e266677d72bc9ea2c3dae3b02094aecf72f7db4a3eb324425edf09127a3": {
-      "firstSix": "318 בני65 בישראל 2024 לוח27 4",
-      "locator": "PDF p. 320",
-      "sha256": "34fd3f4e389a10db178f547191003c545345c85febb1cae775a433bdebe08752",
-      "source": "law/shnaton-2024.pdf"
-    },
     "question/mcq-dc79d60152ef26691bb19936/opening@3c58156ccff878629e008cdc47bfc3ae9bcb771fa54171c84126814df6c2f367": {
       "source": "Harrison 22e",
       "locator": "p. 3218",
@@ -95776,12 +95644,6 @@
       "sha256": "4750806cf76659372ef1d494254477f6581911312f65bfeca5b76cf905e61603",
       "source": "law/shnaton-2024.pdf"
     },
-    "question/mcq-e5e171a0f9f64094a50ab544/option/1@f0f695c2e4735e1b5de326d48c882981ab19e434734b1307613350d3e2dd8254": {
-      "firstSix": "166 בני65 בישר אל 2024 לוח2.23",
-      "locator": "PDF p. 168",
-      "sha256": "4a9f11dc3ec9e200ea294e478f0486e8d5cf9b9f53359ed3c3d6a601f55e56ec",
-      "source": "law/shnaton-2024.pdf"
-    },
     "question/mcq-e5e171a0f9f64094a50ab544/option/1@ff48a79b2e4ef8287469e64c811a95152443d9d7e4d474381eb36a2383def780": {
       "firstSix": "לפי תחזיות האוכלוסייה ה מבוססות על",
       "locator": "PDF p. 57",
@@ -95792,18 +95654,6 @@
       "firstSix": "בנובמבר שנת2023 היו56.1 מבני65 מבוטחים ב",
       "locator": "PDF p. 139",
       "sha256": "05d5eee55b1b93bd6c9e9951c53c7f78cdb87a734778bc2c8c11c6aa80f10223",
-      "source": "law/shnaton-2024.pdf"
-    },
-    "question/mcq-e5e171a0f9f64094a50ab544/option/2@db34f5b6f218168aee59d2c24789b162bd7359265a049695a6b72bdf3e767a05": {
-      "firstSix": "מאפיינים בריאותיים של בני65 177 לוח",
-      "locator": "PDF p. 179",
-      "sha256": "8eec5af1afa424145f612aaa1fa1d7571f1c08864257509d684e574f2d143cf8",
-      "source": "law/shnaton-2024.pdf"
-    },
-    "question/mcq-e5e171a0f9f64094a50ab544/option/3@6ec1d534b83a041e30284497487cdaa0d315a63532de7331caa1a19d1aa15e0a": {
-      "firstSix": "מאפיינים בריאותיים של בני65 167 לוח2.24",
-      "locator": "PDF p. 169",
-      "sha256": "5a59668d6bbe01fc507fa8eb6a1dab2d055a2a63f3e8fd79aa2e95b369d25224",
       "source": "law/shnaton-2024.pdf"
     },
     "question/mcq-e5e171a0f9f64094a50ab544/option/3@cc618611e8c046983460cc1411e74fba0fa28bff69e675b18795b6e3a6cc7e6d": {
@@ -96345,18 +96195,6 @@
       "locator": "section: Biological staging with amyloid PET and tau PET",
       "sha256": "722e530a1115431a8cdf289b8e073c658e8dc0550e0aff0d41c21a634b64f7db",
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml"
-    },
-    "question/mcq-e72e8a76b8db84bd613defc5/current-practice@435a60e380ae8dcf4c0a3c593f01963fa3e6edfa380a256bf35b6b58eff50baa": {
-      "firstSix": "על אף האמור בסעיף קטן א",
-      "locator": "PDF p. 5",
-      "sha256": "4317392e675aeb8d644bf1ac5c62fabf4e9f4750193a6890fc12aef29b2ec4cd",
-      "source": "law-sources-2026/amend16.pdf"
-    },
-    "question/mcq-e72e8a76b8db84bd613defc5/current-practice@a3a11111862cf4509211586f5c42bb7ee0ee322edae88e615aa527c4b71d33ff": {
-      "firstSix": "ספר החוקיספז 9413 םיקוחה רספר ס",
-      "locator": "PDF p. 2",
-      "sha256": "a014eab307935639a4c1c89d440bdddd038df2dd1630ca4a95dfe8b6196447a2",
-      "source": "law-sources-2026/amend16.pdf"
     },
     "question/mcq-e72e8a76b8db84bd613defc5/option/3@225c129fc652607410f5c2b1f2eb00d97cdb208453ce1d83f6ac4fb92aa13c7d": {
       "firstSix": "חוק הכשרות המשפטית והאפוטרופסות תשכ ב",
@@ -156240,12 +156078,6 @@
       "firstSix": "For anemic patients reticulocyte counts and",
       "sha256": "873d9b268e7a4589a6c0913d5151054a6d93a40859ed482bf7a8e9e864be37ac"
     },
-    "question/mcq-34851c7f12c60ea021445215/option/0@e5f7f64149625519411fb59f1fb7cd129febd3e972924fe5bf073946e71e99bb": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
-      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
-    },
     "question/mcq-34851c7f12c60ea021445215/option/1@ccc760fb78cbada961323777dec908155b9b9a667f7c05f8887a040fb5afbc1c": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 18",
@@ -156281,12 +156113,6 @@
       "locator": "PDF p. 44",
       "firstSix": "א33 אלא אם כן ראה כי",
       "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189"
-    },
-    "question/mcq-34851c7f12c60ea021445215/opening@32407b1bda6453afc3bffec65a92d989a0f8cfe8454532cbd7f11c3ab25fe01a": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
-      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
     },
     "question/mcq-34851c7f12c60ea021445215/opening@d601f1c6a66e9ad40ee1cca0ca5cfe627155586a3a73955d6328b02b94c615e0": {
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
@@ -165174,18 +165000,6 @@
       "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
       "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
     },
-    "question/mcq-5ad0bdc999886ea23dd577f8/option/3@87c3d16ff2f0e272aeeba2af0810c5ee305ac0ed9ce41dde4f0e917d02a9694f": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "חולים רופא אישי רופא שיש לו",
-      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39"
-    },
-    "question/mcq-5ad0bdc999886ea23dd577f8/option/3@83669210b84c12fc5b0cc4f80fe060e01c5424b213d7abbf626a25dd4a38bb3f": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
-      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
-    },
     "question/mcq-46770db589a259ce0b35d4b0/opening@8bd380a437e14a7bf1b88d48c8cdc73b16346c32833746664f464c119d2eaf81": {
       "source": "required-reading/6Activating.md",
       "locator": "section: גוף המכתב",
@@ -165193,12 +165007,6 @@
       "sha256": "f5d14cab04863a4c2db87e1c308f0909ba80d10ea296bc3ff77fe84fd79d504c"
     },
     "question/mcq-46770db589a259ce0b35d4b0/option/2@1b20df770afbc3ad38e15ef2794304e00612ac58d365bab37512cbf2e898b1dd": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
-      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
-    },
-    "question/mcq-46770db589a259ce0b35d4b0/option/2@eed0460ab228706be0dd9d4d9e32dbe84b0e9969e9f76c8ee9d466fdb909ed84": {
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
       "locator": "PDF p. 32",
       "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
@@ -165270,18 +165078,6 @@
       "firstSix": "בשיעור הפריון7 נרשמה מגמה הפוכה עלייה",
       "sha256": "8cfdf4a2b6e1f7bd68fb5b29a8e0f43f5daa5039616f6ddcfbd140a73c322f94"
     },
-    "question/mcq-265a3f4cda33cedc748cb1e7/trap@6ed53a88ad7f5de652da5bda5fc23c39a607afc3169121a5ef13675e11101fb2": {
-      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
-      "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3"
-    },
-    "question/mcq-265a3f4cda33cedc748cb1e7/trap@2f9ba1671604e9fb1e35897b695419b7b7349c0d6784342702f183bff386f993": {
-      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
-      "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3"
-    },
     "question/mcq-2a733ae05cc2358d92d04f65/opening@2a422a224be5e613bdf2d05a8749a537bb22e593d8134f498e2e1ed7f2234f69": {
       "source": "required-reading/5MedicalGuardianHospitalization.pdf",
       "locator": "PDF p. 4",
@@ -165348,19 +165144,7 @@
       "firstSix": "ייפוי כוח מתמשך נכנס לתוקף במועד",
       "sha256": "f5d14cab04863a4c2db87e1c308f0909ba80d10ea296bc3ff77fe84fd79d504c"
     },
-    "question/mcq-30ca809d5327e7a3f40fa96f/option/2@cca639162efd5dc7553afb9c7bb386bd6797efd28a838717254b2f306cb1ebb3": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
-      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
-    },
     "question/mcq-30ca809d5327e7a3f40fa96f/opening@a16114b093017d6ded60ad70b9a81c6e9d797032fdcd26ea4a2909f6d6c0996d": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
-      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
-    },
-    "question/mcq-30ca809d5327e7a3f40fa96f/option/2@599983527e5d359470b745ef0318bf0124b9ca1a1aaa8a3f07d07fc09aef9a10": {
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
       "locator": "PDF p. 32",
       "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
@@ -165377,12 +165161,6 @@
       "locator": "PDF p. 4",
       "firstSix": "5.3 JJמצביםJשאינםJמונעיםJואינםJJדוחיםJטיפולJשיקומי א.JJ פצעJלחץJJאשרJלאJמונעJאתJביצועJטיפולJשיקומיJאיננוJמהווהJהתוויתJנגד להפניהJלמסגרתJשיקומית",
       "sha256": "8674781637d480038204e2a36402fd3ff7c0cde38e6585bd30a9d352113d2114"
-    },
-    "question/mcq-09467962fb342d44fd6b55fc/opening@1105b1eec63cc8940484fd2d2baea03c7779b45efb631a0ceaa055cd810380a7": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
-      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e"
     },
     "question/mcq-09467962fb342d44fd6b55fc/option/2@f8b19ac4982efd24cf7aacb7a4135f7d05d97f2e7b507e91f80306b3a93eb61e": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
@@ -165401,12 +165179,6 @@
       "locator": "PDF p. 1",
       "firstSix": "א1 הנוטה למות תוך איזון ראוי",
       "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b"
-    },
-    "question/mcq-09467962fb342d44fd6b55fc/opening@0ecd32b7fd866cbdadc2f141d1b7f68c080f3c24600c98920166e30b36ff5183": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
-      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
     },
     "question/mcq-09467962fb342d44fd6b55fc/option/2@76726d40d0c2e83432d7f97e5256ad547efa81adba4ebe31f1ac8973b47c76be": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
@@ -165486,18 +165258,6 @@
       "firstSix": "ניצולי השואה מבוגרים יותר מכלל אוכלוסיית",
       "sha256": "ec6b536480fb922014dd6e6a5a161f72e3b10e8d38dfe44517b87c75730677b3"
     },
-    "question/mcq-7425037b62dd263eb00a7790/trap@66f4e1800460d6bdf9d2e5dde4e8771957e2ef46aae4550918742b228bf4defb": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
-      "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2"
-    },
-    "question/mcq-7425037b62dd263eb00a7790/trap@4f88611a8bb80b19ddd4652adad5b85d0d93b588a1ae7fb4bb99f7ce0a43ea19": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
-      "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2"
-    },
     "question/mcq-e67fa2aa6374604736fbf3dd/trap@f5e2d2bb3845107acdca10e5ca5c746554ebb1fb68f2fb7619f11a0f521bc3f9": {
       "source": "law/ng-0-2-1.pdf",
       "locator": "PDF p. 2",
@@ -165558,18 +165318,6 @@
       "firstSix": "Fractures may result from osteoporosis or",
       "sha256": "deb0e5454b206b53c1317f79ece449115a8f7accdd4de6d116be8213b736eabf"
     },
-    "question/mcq-6f21fad051c4bdf45e220b18/trap@70e6b1f9ed5075ee6ce1d6f9e6d0fb80016a4868b83347f6000aa17589ef9400": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 288",
-      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
-      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
-    },
-    "question/mcq-6f21fad051c4bdf45e220b18/trap@94b21a4facdf229f021772e5f774d879b781a797d3a0fe63721dbc4bc561fce7": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 270",
-      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
-      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98"
-    },
     "question/mcq-ddef9cf1f78256b78075c984/trap@508c99f6fce5b6a17471d293a0877c22820a90996e78574684d4c2db2e881f99": {
       "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
       "locator": "PDF p. 2",
@@ -165582,18 +165330,6 @@
       "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
       "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
     },
-    "question/mcq-fb612354b8ab97a21a687655/opening@19f34b8bd1424854000767443fae1147616679683c3db129fb205fe54ce55fb5": {
-      "source": "law/ng-0-2-1.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
-      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
-    },
-    "question/mcq-fb612354b8ab97a21a687655/opening@9d008f888fc530a80dafb6b35eb09be5ec066c5ea307acfe6ee452cb8f7c4d09": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "Unstageable A PI that is most",
-      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608"
-    },
     "question/mcq-fb612354b8ab97a21a687655/trap@34362e6a9cc8466aa77a263d32ef08941c69187152f671dfeb13423ff2d0c9d9": {
       "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
       "locator": "PDF p. 2",
@@ -165605,18 +165341,6 @@
       "locator": "PDF p. 3",
       "firstSix": "מטופל J הזקוקJלהנשמהJממושכתJ הנשמהJמלאכותיתJע יJמכשיר J",
       "sha256": "de6f5df3650abd2fe173ad8e64f313ec721bcaf6ce764f9fc415ad6671c2cc43"
-    },
-    "question/mcq-fb612354b8ab97a21a687655/option/3@8fa4ff78f7aa05f7eab379c556112764dc1f369c0d3adc948df456a510a5194f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "Unstageable A PI that is most",
-      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608"
-    },
-    "question/mcq-fb612354b8ab97a21a687655/option/3@818c46300e1634ab3bb6f300362cf76bd1f913fb43d9dc992c98789f2d8f2084": {
-      "source": "law/ng-0-2-1.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
-      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
     },
     "question/mcq-693f1143542d4d4e9cf87a06/trap@024dc04c38f7873df5c25324338409bbdb771e4a8f69c7b7bb24e36cd72f5dac": {
       "source": "law/ng-0-2-1.pdf",
@@ -165641,18 +165365,6 @@
       "locator": "PDF p. 10",
       "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
       "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
-    },
-    "question/mcq-6bdf0a9ecbc4429ad722fe0c/trap@5cfbb9361f875e44525e3aff952778c7f91483ca8198e522fd3bef46b9c83095": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 160",
-      "firstSix": "158 בני65 בישר אל 2024 לוח2.16",
-      "sha256": "ed5a01e55981846bf8d32686f644ae59bf5f259838b8c7b3e1cc1870c7856892"
-    },
-    "question/mcq-6bdf0a9ecbc4429ad722fe0c/trap@c8c57be1134e9ba2edb4afef5b4930d09a9fd8607efc68f2717de40628e1a57f": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 160",
-      "firstSix": "158 בני65 בישר אל 2024 לוח2.16",
-      "sha256": "ed5a01e55981846bf8d32686f644ae59bf5f259838b8c7b3e1cc1870c7856892"
     },
     "question/mcq-7bd5c333fb742a1192c41f33/trap@c135d429af6ff5f2a0eaecaefe0f030dacc3bda6e82b23e283500036d57058b2": {
       "source": "Hazzard 8e",
@@ -165720,18 +165432,6 @@
       "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
       "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784"
     },
-    "question/mcq-971cda5e21170c33b0d0b53a/trap@31c063fe5e67de6281317fd13c79174f5aeca6b28a2beb34dd31ffb11cdcd12e": {
-      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "J Jסמכויות J JJ ה סמכוי",
-      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
-    },
-    "question/mcq-971cda5e21170c33b0d0b53a/trap@4ac22168671a77de04ce09827f319ca608817ac63c93f88bad3ec3fb1d5a7e39": {
-      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "J Jסמכויות J JJ ה סמכוי",
-      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
-    },
     "question/mcq-b548e0a478043a7ca7d21e89/opening@cc4e5ae7d23f6b81b7144f9d2039ace1e75c477d19c6642ffb3c6aa6dac78f96": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 6",
@@ -165767,12 +165467,6 @@
       "locator": "PDF p. 10",
       "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
       "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
-    },
-    "question/mcq-f6c1d45922e1027bb5ab4324/trap@d2fee03a80af398ee4b3fe412f13bfddf6aabf10a7e0ae48b1264be8491f22c5": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "ג.JJ הזנהJאנטראליתJJבאמצעותJזונדהJאוJגסטרוסטוםJאשרJלאJמונעתJאתJביצוע טיפולJשיקומיJאיננהJמהווהJהתוויתJנגדJלהפניהJלמסגרתJשיקומית",
-      "sha256": "1ab8c5016bfcc8bcebe50d16a89c193f70bb3b5a28d86d6be232c6a64c982673"
     },
     "question/mcq-4b44b39c5b0c8af6453401f9/trap@4bb498de9f13a9ba159504dbaeaa285c39f843f98c8fd418b30cb912f2e2afca": {
       "source": "law/ng-0-4-4.pdf",
@@ -165834,12 +165528,6 @@
       "firstSix": "במקרים אלה על מיופה הכוח להציג",
       "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
     },
-    "question/mcq-2420c29631c2ef60e0dcfac5/option/0@8daba06bdea9ec028de7cecdde886f3769397c229bc78c4e8a01eaf42f1fe724": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "א33 אלא אם כן ראה כי",
-      "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189"
-    },
     "question/mcq-2420c29631c2ef60e0dcfac5/trap@14849256b96e8313a5046ecca317f3616371538490449383ff1955c8c6bc8af8": {
       "source": "required-reading/6Activating.md",
       "locator": "section: גוף המכתב",
@@ -165852,12 +165540,6 @@
       "firstSix": "ג.JJ הזנהJאנטראליתJJבאמצעותJזונדהJאוJגסטרוסטוםJאשרJלאJמונעתJאתJביצוע טיפולJשיקומיJאיננהJמהווהJהתוויתJנגדJלהפניהJלמסגרתJשיקומית",
       "sha256": "1ab8c5016bfcc8bcebe50d16a89c193f70bb3b5a28d86d6be232c6a64c982673"
     },
-    "question/mcq-ab246d8a80dcfd2a5a047994/opening@3a20402819af640ecb03cabac3ffa3eeee0517765c428a498297a2440d0a36d0": {
-      "source": "law/ng-0-2-1.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
-      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
-    },
     "question/mcq-ab246d8a80dcfd2a5a047994/trap@56b5764102b5765aba135e4b8c2deb972834604381c08cca14b58cc41ae2a789": {
       "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
       "locator": "PDF p. 2",
@@ -165869,36 +165551,6 @@
       "locator": "PDF p. 3",
       "firstSix": "מטופליםJשאינםJמתאימיםJלאשפוזJבמחלקהJלסיעוד J-מורכב א מטופלJסיעודיJלאJמורכ ב",
       "sha256": "8038115758400cf94a67b3bb418e573134a7f9957f4943c2055e23679fb8e6bf"
-    },
-    "question/mcq-ab246d8a80dcfd2a5a047994/opening@f71fe5fb05f465c6273b889eaa7b6e2aea1e2a6b4ff8753a3256046d34d09bd9": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "מטופליםJשאינםJמתאימיםJלאשפוזJבמחלקהJלסיעוד J-מורכב א מטופלJסיעודיJלאJמורכ ב",
-      "sha256": "8038115758400cf94a67b3bb418e573134a7f9957f4943c2055e23679fb8e6bf"
-    },
-    "question/mcq-53129c84f608ac807da5bc14/trap@3513a4322c136bc301d2819be763217f9db72a390e09c093d7d79d49791c2b82": {
-      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
-      "locator": "PDF p. 224",
-      "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
-      "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d"
-    },
-    "question/mcq-53129c84f608ac807da5bc14/trap@e198c54d497e4d7998306493e598a88123ca3818d4929aa29068d40001b3fcf9": {
-      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
-      "locator": "PDF p. 224",
-      "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
-      "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d"
-    },
-    "question/mcq-e72e8a76b8db84bd613defc5/trap@8f5945600aba781dd524e8a69a995059fdfacc1655ee36e533314ec5ce5c0a84": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "אדם רשאי להביע את רצונו מראש",
-      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a"
-    },
-    "question/mcq-e72e8a76b8db84bd613defc5/trap@964a1a09a139b4cfea761ff5cf92042eb1ee9c022a8d1c188962dfd896ee9b83": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "א8 הנוטה למות אם נוכח כי",
-      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
     },
     "question/mcq-3743629a1b555477421d2cd9/trap@62298fbed886e6b2cecb25112811a1d6f45ef397a48dee98f76b2e275d07a9b9": {
       "source": "law/ng-0-2-1.pdf",
@@ -165960,42 +165612,6 @@
       "firstSix": "בבחינת שיעור ה אשפוז של בני65",
       "sha256": "6c3caea7a902b8ec993d6cca294f4daf3df13370e646549df7e10c95f991cbf4"
     },
-    "question/mcq-b68a3e95e9873facb2f5f6cc/trap@f1cfaeac44403021caa5d96351eac918a1cc7290d973238ad6422cac07f54e2a": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "J J ב הגבלהJזמניתJJכגוןJהנחיהJלעיכובJדריכהJלמשלJלאחרJהתערבותJכירורגית JJ JJJJJלא",
-      "sha256": "c0c6385d16dea0ec6facf2ce7f5823c8cda1857f3cf4723957d16516daa47cc9"
-    },
-    "question/mcq-b68a3e95e9873facb2f5f6cc/trap@6e5cc468d7068f1d3c50ee23aba6351b4ed0455065467e8994deaac9afd1bff8": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
-      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
-    },
-    "question/mcq-c67df43fb4f95364375f911d/opening@57b830fa1f22d87eda1e3c4d967eae2e8aabb7679c81425bb14c84a98e70fa8b": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "p. 135",
-      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
-      "sha256": "c7f222dc85dd4c4eb8d0543baeca4fb6cdc8b09df0a6610a3f9e28d23eb8aae6"
-    },
-    "question/mcq-c67df43fb4f95364375f911d/opening@64727dca7c5ceb87eb10f85cce34a5555b34dced59f3d66f559845b8255ba151": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "p. 135",
-      "firstSix": "מתוך כלל הביקורים במחלקות לרפואה דחופה",
-      "sha256": "e811ef1d4f7d08633a1b9d94409735b8ee8cfdc7e960095bb31dd30683586d85"
-    },
-    "question/mcq-c67df43fb4f95364375f911d/trap@4852d266817b9f50f6dec82bea2ebc5f7d1ec5c243ac9876830144cf52bc9f40": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 169",
-      "firstSix": "מאפיינים בריאותיים של בני65 167 לוח2.24",
-      "sha256": "5a59668d6bbe01fc507fa8eb6a1dab2d055a2a63f3e8fd79aa2e95b369d25224"
-    },
-    "question/mcq-c67df43fb4f95364375f911d/trap@ef15fd99927439aff9fa3cc65eb6f6d092d771036d35869c3350cf5d9b08cf0c": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 170",
-      "firstSix": "168 בני65 בישר אל 2024 לוח2.25",
-      "sha256": "5085901b9f1762090c65ed7f338b0b38c9d4df85701cb9a1c19277754dec219a"
-    },
     "question/mcq-632ba530eb4611e16d60adfe/option/0@b4b46bd4a3519a2a00290ffa314951b871eacaf6cfb705b8d46415174e13f27b": {
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
       "locator": "PDF p. 65",
@@ -166020,18 +165636,6 @@
       "firstSix": "שחרור מבית החולים 10.1 שחרור הזקן",
       "sha256": "20ce1cbf069aa1e40cc02b00a1948a7c1162dae7cbcf347ca2f95292229e2ca2"
     },
-    "question/mcq-ecd64ab60c729ac9474151bc/trap@4f6ded973fda43c08e97c4bbf31ab5c86f10c26714d4cc4103e6e37f6d7a61f7": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
-      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8"
-    },
-    "question/mcq-ecd64ab60c729ac9474151bc/option/3@92c563847d0ef51b99caa373fc5b7ccdb7857b65235ffb2b39a4d31f5d58b657": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "על אף האמור בסעיף קטן א",
-      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
-    },
     "question/mcq-ecd64ab60c729ac9474151bc/key-note@20680b07b086fb673ce47eb9258f1acb2aacc93a7732278642d6f6a668085138": {
       "source": "required-reading/6Activating.md",
       "locator": "section: גוף המכתב",
@@ -166049,12 +165653,6 @@
       "locator": "section: גוף המכתב",
       "firstSix": "במקרים אלה על מיופה הכוח להציג",
       "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
-    },
-    "question/mcq-ecd64ab60c729ac9474151bc/option/3@fbba7c8823037fcd26dc1cd80ee4bfa52521e9e5da915c01d823b0bdb6c84c36": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "על אף האמור בסעיף קטן א",
-      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
     },
     "question/mcq-ecd64ab60c729ac9474151bc/option/2@9a387b0691401e1cb948b53977d364fb4f70ebb99dc1b04d4213a14a96f7f5c6": {
       "source": "required-reading/6Activating.md",
@@ -166074,53 +165672,11 @@
       "firstSix": "עם זאת במקרים דחופים וחריגים בהם",
       "sha256": "ec10a74c3b5f50bb2fd105cc8ddfccce29581e9ee68d837b2a332020660c5ef6"
     },
-    "question/mcq-ecd64ab60c729ac9474151bc/trap@1d5fd5f4c3337db888ec9edff4291d71f318b68983b3bb930fa9b92352d17faf": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "13 על אף הוראות סעיף 15",
-      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
-    },
     "question/mcq-ecd64ab60c729ac9474151bc/key-note@68c9851391b78b8f44b828961d2a14fc341a858816f842d0fe8a13b135ac508d": {
       "source": "required-reading/7Temporarydecision.pdf",
       "locator": "PDF p. 2",
       "firstSix": "אם קיים יופעל ייפוי הכוח תחילה",
       "sha256": "a731f363c391a300116772f2bdbe1f8a780e8db51f1aad652815c502944c8de7"
-    },
-    "question/mcq-180704b480f1812b1672abc2/trap@64730d4398cf953d1ab136e2801ef83fb404a0c252397243e4c60e857bb4dcbc": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 134",
-      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
-      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
-    },
-    "question/mcq-180704b480f1812b1672abc2/trap@2d7a16ad1528cc7779c2a95aa9be6081ef90850087b64f1e028ac319b66280af": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 134",
-      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
-      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
-    },
-    "question/mcq-b057a2ce63d661c48b469edf/trap@7852bc8c4888cfac2a96ac798642ef5f52405853231717023c7d9eb3508c7903": {
-      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md",
-      "locator": "section: עצבים שריר- שלד",
-      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
-      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918"
-    },
-    "question/mcq-b057a2ce63d661c48b469edf/option/1@6f31723d78f780a4bccf51afaf5f2bf8537c10359d2da28ffef19ab18423dba4": {
-      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md",
-      "locator": "section: נשימה",
-      "firstSix": "אי ספיקה נשימתית המצריכה שימוש בחמצן",
-      "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5"
-    },
-    "question/mcq-b057a2ce63d661c48b469edf/trap@33c97e9f93a962fcd158c5da96b9cebd9446a014cd2bdf564c2bde09a05d8249": {
-      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md",
-      "locator": "section: נשימה",
-      "firstSix": "אי ספיקה נשימתית המצריכה שימוש בחמצן",
-      "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5"
-    },
-    "question/mcq-b057a2ce63d661c48b469edf/option/1@617cf3aa91e22a137bd1e7a9279bc5691cf9cf06d6923621bc3a46ede9210700": {
-      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md",
-      "locator": "section: נשימה",
-      "firstSix": "אי ספיקה נשימתית המצריכה שימוש בחמצן",
-      "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5"
     },
     "question/mcq-9976242ecf825d241593f4bd/trap@cb0b6dc1139e825b31df16bc51eef5f31deaf9c792354b0d2a0d88fe9cc79cde": {
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
@@ -166241,18 +165797,6 @@
       "locator": "PDF p. 6",
       "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
       "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
-    },
-    "question/mcq-c96af8d727732c9078673e23/trap@078e66a549012659a6ee3e168180abc61eeae8f052058b847cd2f473249c2e4a": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
-      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
-    },
-    "question/mcq-c96af8d727732c9078673e23/trap@178cab77a05686254dc924ff7ed0d723a678f0214b6444a448eed96209fe2c00": {
-      "source": "guidelines/IMA-2020-position-paper-ICD-deactivation-Ne158_Defibrillator.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "מחדשICD-ניתן להפעיל את ה שכן פעולת",
-      "sha256": "27ae0c23d40235ac851eaaba0f540f776341be7defd8c9c76e02fef7f7eb1854"
     },
     "question/mcq-1bbe7663ed422d20fc60e429/trap@4c9e719ba5b471fa9930f847c28258151ea8bfffa72bf81d8876379dc07dda22": {
       "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
@@ -206867,47 +206411,11 @@
       "firstSix": "Patients may endorse depressive symptoms during",
       "sha256": "28227f0ef79159e7f9cef9b6a3ab575e870a7a77abe2b3c8fcffe8a8f95be934"
     },
-    "question/mcq-9356163afe4cd0cf36ad01a6/trap@e87942433ba65b9e7bba7a18619f54e8d877b9cd4ebfcb2c84c99372adb20eb0": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
-    "question/mcq-46770db589a259ce0b35d4b0/trap@e56fcd3b5d80c276e63fb489c5a1d1c3d323792db6faa8c29c817580c5580ddc": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
-    "question/mcq-64017e896e68192670a11fe2/trap@8bdb7a4b4efa765d8f251ac70c17c9f565f351e7640ef6ec3bc97e5c597c98fe": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
     "question/mcq-658204486ccbe771d799fa34/trap@414a8d601ec4a83c44640cf1b2092814299eb1b5ec8e5048a2e524871f4b00ec": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
-    "question/mcq-30ca809d5327e7a3f40fa96f/trap@03787832c2506ff0a98dbbeaa814aff9a185193c37345e830ee1755aba2b8fae": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "בחינת שלב א בגריאטריה2020 65",
-      "sha256": "5010cd13fd157b98b952c924e42fc109dfd78096bb21ec792c1b5693cc2a88a6"
-    },
-    "question/mcq-4f69e7c2f0d4c3517a8f1e6b/trap@9bd23ccbb7002405d147a49df892cfc284d17ccba6a66ff57f5e16f63cb11aaa": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "בחינת שלב א בגריאטריה2020 21",
-      "sha256": "444b6b1d648961ed0d406413d2cfc3cd4e0f81b4a6490ca3c3c3cf2d0ba4fca8"
-    },
-    "question/mcq-914ae4da60a23fa3609f9656/trap@55c28e2bf4ea755dcc4032a660dedad145d7042faf1ee55076d27dcdbe693495": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 33",
-      "firstSix": "בחינת שלב א בגריאטריה2020 79",
-      "sha256": "35e4b2e7635e2e3c0bfb3f50e10f7abfdd87fc449d6b7a5c706c9f61f759d69d"
     },
     "question/mcq-c5345b7ff1fe72dfb2afcbb8/trap@fd58372fc35a4374890cc2de760513a6673aa60faea5485bd98421e5ebe68c00": {
       "source": "subspecialty/2024b_key-after-appeal.pdf",
@@ -306269,18 +305777,6 @@
       "firstSix": "A serum ferritin less than 30",
       "sha256": "24fde806d3b965e2b06b813b847eb6be482ba370aae224e7480d322539a277d3"
     },
-    "question/mcq-ab246d8a80dcfd2a5a047994/option/1@3ddc10116a409f1b17d06dcb4750384bca41bbd318a8bb3ad511fbaec191fd38": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "JJ 4.3.2 פ צעJלחץJ פצעיםJבדרגהJ3-4 J",
-      "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4"
-    },
-    "question/mcq-ab246d8a80dcfd2a5a047994/option/1@14105e08e18cadbfdbbfb6b6b028b1c6f4358a45fe8b8c341811596428516b95": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "JJ 4.2 J Jבנוסף Jקיים Jעומס",
-      "sha256": "1af3fb105d0240135b2bafb21950559cecf4c6d8a22beba0ba92ce5e5f1eb5f7"
-    },
     "question/mcq-172d42c25d100b9c49976bb4/option/2@ff985235502474c0d5a3d738dfbd5aa65d3df2ba9f91c5581dd27f7e38728732": {
       "source": "Hazzard 8e",
       "locator": "p. 634",
@@ -311832,12 +311328,6 @@
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
     "question/mcq-92187e5ab10d4fe7ecd14771/trap@ab46d1d7ce7112000f6ae1f02339408bd4ec9ccd52ef97538e721dfeb6c98d52": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
-      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
-    },
-    "question/mcq-f6c1d45922e1027bb5ab4324/trap@f477deea66879217efea31ee319bf75883884adac0d791f5dd9a725209d41740": {
       "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
       "locator": "PDF p. 4",
       "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
@@ -464157,6 +463647,2502 @@
       "locator": "p. 1707",
       "firstSix": "LTC residents especially those with a",
       "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "question/mcq-09467962fb342d44fd6b55fc/key-note@b535cf080a84ca8092ef1e105ca5f1b6c9b34d54c2b7c5a1c6728cfe37f7cf02": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "א29 אלה אינו יכול דרך קבע",
+      "sha256": "042015939f36c36033aa36419b26b21bf9b23b660160ca6c5e39d9e936026c5a"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/trap@d379f59d4085bad7d2186ad0fc1b460818454fd81d8ba2ee7034c6165bc2dd0a": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 292",
+      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 274",
+          "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+          "sha256": "e8c853fa05ac9b1a01edb432a629e98bf87cb5bb2469e995d658d3b41f813890"
+        }
+      ]
+    },
+    "question/mcq-7425037b62dd263eb00a7790/trap@f8cf5a97b30b8c0c24d43172bece42516d75bdd67fa95e06469854ad4696388c": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "also": [
+        {
+          "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "א32 לפעול בשמו של הממנה רק",
+          "sha256": "55866ced6bf3ddb9c9f3d7b6ebe55f9934ab906d1b98800f55989613706b9328"
+        },
+        {
+          "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
+          "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2"
+        }
+      ]
+    },
+    "question/mcq-b68a3e95e9873facb2f5f6cc/trap@5779754ea3b823f12967c66a06b15b743d7734e45c2a28ffa227e0e71486a06e": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.3 JJמצביםJשאינםJמונעיםJואינםJJדוחיםJטיפולJשיקומי א.JJ פצעJלחץJJאשרJלאJמונעJאתJביצועJטיפולJשיקומיJאיננוJמהווהJהתוויתJנגד להפניהJלמסגרתJשיקומית",
+      "sha256": "8674781637d480038204e2a36402fd3ff7c0cde38e6585bd30a9d352113d2114",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "J J ב הגבלהJזמניתJJכגוןJהנחיהJלעיכובJדריכהJלמשלJלאחרJהתערבותJכירורגית JJ JJJJJלא",
+          "sha256": "c0c6385d16dea0ec6facf2ce7f5823c8cda1857f3cf4723957d16516daa47cc9"
+        }
+      ]
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/trap@2fd0dc2f7f83e4f7a8f448e0aa027954d1468be161fecd66e64671e61dc65e73": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a"
+    },
+    "question/mcq-c96af8d727732c9078673e23/trap@4bfae0b254bc3dae2205a6156f6f3801efa30f556c684fd9b2084f453d51828e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Palliative טיפול מקל טיפול מקל פליאטיבי",
+      "sha256": "32f0074d65d6b1c0a4b688a4e421173e4c67969b14313d39d44ccc5e765cba38"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/trap@355ff178022986b8c748f70c29b1186e42ac460d5f59ceb14e8c39d883039fc7": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "also": [
+        {
+          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+          "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8"
+        },
+        {
+          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "א16 מוסמך להסכים במקומו לקבלת טיפול",
+          "sha256": "da2676e2f84f954666855a3d2da18fa2e39b85f1da1c44f95461d85741c5502b"
+        }
+      ]
+    },
+    "question/mcq-53129c84f608ac807da5bc14/trap@34e12660ab24d57056ce14eac3731d5dc44d836a773b56403be30f2f209e4d72": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 224",
+      "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
+      "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d"
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/trap@aa474ab57b88713a184a3d0c4e562be85136c23cea311bd4e695f661b1201fb8": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 160",
+      "firstSix": "158 בני65 בישר אל 2024 לוח2.16",
+      "sha256": "ed5a01e55981846bf8d32686f644ae59bf5f259838b8c7b3e1cc1870c7856892"
+    },
+    "question/mcq-c67df43fb4f95364375f911d/trap@8a46d58a0f180baaa3ecdcb76d18c115072606ac801b0f12f3aec23d4cf418ff": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 170",
+      "firstSix": "168 בני65 בישר אל 2024 לוח2.25",
+      "sha256": "5085901b9f1762090c65ed7f338b0b38c9d4df85701cb9a1c19277754dec219a"
+    },
+    "question/mcq-64017e896e68192670a11fe2/trap@022d6634619e54825a37a7b1e7b2bf234fb4b7df287e718c6202071da3de5c6f": {
+      "source": "law/files_circulars_mr_mr20_2009.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי תחום",
+      "sha256": "186b1dd5876834bae41e522ca7a8dabb8c3dd79dff597b913db1bdc147b79265",
+      "also": [
+        {
+          "source": "law/ng-3-4-2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "3 הגדרת מושגים 3.1 קוד מימון",
+          "sha256": "e771c6d30ae8d4b5cbe2602ac06b696753458a235a63d3bf9f506738b5d33b5b"
+        }
+      ]
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/key-note@bd4ecfc22a75bab03ae638b4fbe15917c2d9f4c9aed3bc01413a1fbc213f1a46": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "לאחר 5 ימים יש לצרף אישור",
+      "sha256": "80700dfb72d744a4d56ebd9acee968213dd605735fa7f7a9be87f335e348ead4"
+    },
+    "question/mcq-7425037b62dd263eb00a7790/option/2@0aab1dfff591cc4b0d4134e63877bf727fffc2dcbc97754d795a22ccd03e744e": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "א32 הכללי ההפקדה תהיה במסירת עותק",
+      "sha256": "b3238cf125451e52c48427f438a399245cc5879adb6caa4c955caba6b83e8ab5",
+      "also": [
+        {
+          "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+          "locator": "PDF p. 32",
+          "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+          "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+        }
+      ]
+    },
+    "question/mcq-92187e5ab10d4fe7ecd14771/option/3@ab58ff3de9fb28bc39381c97c79f34bbb318c8da7ff66b120ab3cc1adb119bc8": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
+    },
+    "question/mcq-7bd5c333fb742a1192c41f33/option/1@f35029907996f63454ba1a07318fe3c20a4a322878d44014108954d5e3a6e8b3": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+    },
+    "question/mcq-914ae4da60a23fa3609f9656/trap@7e3285bb4809b1ac6eaf86429946d4596593e39b9f15864faeed90e7366f5fe3": {
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-f6c1d45922e1027bb5ab4324/option/0@75eded417ad2afb0bc4e4da9af39f3ab7fc808d4267c76fc3416f280fa199cd0": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "קוויםJמ נחיםJבשיקוליםJלמתןJשיקו ם א מצבJויציבותJרפואיתJ JJישקלוJהתוויותJנגדJJכבעיותJחריפותJחמורותJהמונעות",
+      "sha256": "2a7a92525a699a7a22abeb57d2e9636c99a3f4d9e541186a3348d0271793f3de"
+    },
+    "question/mcq-b68a3e95e9873facb2f5f6cc/option/3@a7e842fa3731213436e0937ad2af283b2c535ed89fa59cc6795b1d2c13bda676": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "קוויםJמ נחיםJבשיקוליםJלמתןJשיקו ם א מצבJויציבותJרפואיתJ JJישקלוJהתוויותJנגדJJכבעיותJחריפותJחמורותJהמונעות",
+      "sha256": "2a7a92525a699a7a22abeb57d2e9636c99a3f4d9e541186a3348d0271793f3de"
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/current-practice@efe6dee413bdad8bb16c4e022cc9104b87847688d82690c9c25569a0a473ffc1": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "483 ספר החוקיספז 9413 םיקוחה רספר",
+      "sha256": "62f9b9305fcc573c9b4b6cddfee5d6f33d4c616c2821434176b9e1cad1e74ee4",
+      "also": [
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "אופן קביעת מקבל החלטות זמני למטופל",
+          "sha256": "2da1cee69391d7a23b525d0b752e9e8ea72b997ab567a4a22b159ad4501a9965"
+        }
+      ]
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/option/2@0b305fde1469e9700a16d17685914f40a108b50d027205262d51f840be51db2f": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "אם הממנה קבע בייפוי הכוח כי",
+      "sha256": "864b539abc8a275261aa5e3485d406eaa8699eace4e9df9ebb4c907ce9518b7a"
+    },
+    "question/mcq-e9726c2e2313e5408517930a/option/3@b69aa350f1ce1bc454fb7626390b6258fb4cf36a066f15b1fb6345f71d04cdeb": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "JJההחלטהJעלJמתןJJשיקוםJויעדיו-JתיקבעJע יJרופאJמומחהJבגריאטר יה J אוJמומחהJ בשיקום",
+      "sha256": "da0c047e5f845e55a3d4ce36c58395148c0cb504afb5db7066d133e78f569beb"
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/option/0@d2935371f21759fbabeb24d5d4a78e83f4d40e01dc52939940a6b96df03d856c": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "נמנעים ללא סיבה סבירה מלמלא את",
+      "sha256": "636cbd0b75d9068b6cb903adaae13356ef1859d0eee5c176818527bfa8e30059"
+    },
+    "question/mcq-9356163afe4cd0cf36ad01a6/option/3@f89586eda6bd4ba9d26f5ec016d6dabf404b5be03cfd76d0d412eb43801ce9c1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784"
+    },
+    "question/mcq-180704b480f1812b1672abc2/trap@46e31e0929a4d3d11e699b613f2a6ad638e484c5f1f1193132e905f0e386366f": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 134",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 134",
+          "firstSix": "כלומר א י שה שהגיעה לגיל65",
+          "sha256": "ba5963a6dcc48f524834ada2fb2fea1988114ffb7b169d36498068d2ec5531ed"
+        }
+      ]
+    },
+    "question/mcq-e8ba38432f0a33923c977eb3/option/1@66712ba63a4a1e852bd1bb228e2717053269d7571de51a726508f5b1674fa314": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א20 רפואי לאחר בכל אחד מאלה",
+      "sha256": "116f824de62af276459874a8a339fb8423c17751e2d9b8a6436afe8d37a5e430",
+      "also": [
+        {
+          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "חלה על המטפל או על המוסד",
+          "sha256": "7928bd7550ee8ffff2a81b563a25a182d2d0e2c8ef7a4a5f2381a083776b32fd"
+        },
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "תימסר הודעה לשרותי רווחה בתאום עם",
+          "sha256": "2e881d79d62ce8659a001a55dca9b3146c4f29179710ea7139a78651982db6e1"
+        }
+      ]
+    },
+    "question/mcq-6e0a38035542e644273558de/option/1@95f0fa98e5bd15672a4c32b8f6aaf59d2f5e3ad9e7a9bae1aaac50df9ecae651": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "firstSix": "מאז 1975 עלתה תוחלת החיים בישראל",
+      "sha256": "8f530f97f27181498dc30a45ec34a2754a2281e24ebec0803949ea28d733cead"
+    },
+    "question/mcq-c94fa29e4b2ba5f1c341cbc1/current-practice@ea880dfa07d252f29dbffffcf295693390513053407da4a1f21699727077a4d3": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "14.4 20.4 22.3 28.3 24.6 23.4",
+      "sha256": "2446faec3aeecdf50d58398f244b3773197986da52977f1edc2bf2ae248f5f98",
+      "also": [
+        {
+          "source": "law/shnaton-2025.pdf",
+          "locator": "PDF p. 67",
+          "firstSix": "מאפיינים דמוגרפיים של בני65 65 לוח1.4",
+          "sha256": "774a870222d503749d7f81dfb05cad5cc22864bd7994be67f59e024ea7d60927"
+        }
+      ]
+    },
+    "question/mcq-e5e171a0f9f64094a50ab544/option/3@55f4a03ee4e6ead23098ecdd08eb6302aae0dca8846ec87156b52158eb4e6305": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 169",
+      "firstSix": "מאפיינים בריאותיים של בני65 167 לוח2.24",
+      "sha256": "5a59668d6bbe01fc507fa8eb6a1dab2d055a2a63f3e8fd79aa2e95b369d25224"
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/1@ae543438bf171beb7d1c5ae564e6f6770d60baa91926b81c15bc8c3787c4f536": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 136",
+      "firstSix": "שיעור המוגבלים בהליכה או בעלייה במדרגות",
+      "sha256": "54168c75e1946192aebbe8f00364aced209317c07f46c56bc50d1c5381ef4273"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/3@c879745df70f26257bdd82b614abe91b7a1be9f74fe20d74a5ee194915155963": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "אחוז בני 65 המקבלים גמלת סיעוד",
+      "sha256": "bd9fb79a4f75afe9cedacbdcce10eba0749ffac03e84abc7a9de40119f131569",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 292",
+          "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+          "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+        }
+      ]
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/opening@6d71d41ca2dcdc2a66f7777edd1b85780a152c8438c98c6c9cacb36cda3a74aa": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 292",
+      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 274",
+          "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+          "sha256": "e8c853fa05ac9b1a01edb432a629e98bf87cb5bb2469e995d658d3b41f813890"
+        }
+      ]
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/opening@d6ef9b857225630fc49bdc9802a4629a7811014726a815ef80264ca0a672e46a": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "also": [
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "ב מתקיים בו אחד או יותר",
+          "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83"
+        }
+      ]
+    },
+    "question/mcq-c96af8d727732c9078673e23/trap@4a9d15693c0deb069f93a131dc1453e6f6d9e5d98d7daf0708cbdca039914c60": {
+      "source": "guidelines/IMA-2020-position-paper-ICD-deactivation-Ne158_Defibrillator.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מחדשICD-ניתן להפעיל את ה שכן פעולת",
+      "sha256": "27ae0c23d40235ac851eaaba0f540f776341be7defd8c9c76e02fef7f7eb1854",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+          "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+        }
+      ]
+    },
+    "question/mcq-09467962fb342d44fd6b55fc/key-note@01e9bd83074084619788a0041a4c95d843354f980812a3013447314994091064": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "יחולו בשינויים המחויבים לפי הענין27-ו לא",
+      "sha256": "f77069d0a40445eb79791aacb810bc637149f7d9e32c6a2db414a8677db53c70"
+    },
+    "question/mcq-c96af8d727732c9078673e23/trap@03dd20dec13ef9881fc2d78faa12beee96f8f1371e46e8be0d209349ed2c265f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/current-practice@87412e5a776760b77251c957d37e6ba4fbf22dc85704565bc7dd769a7c612cd0": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "עם זאת במקרים דחופים וחריגים בהם",
+      "sha256": "ec10a74c3b5f50bb2fd105cc8ddfccce29581e9ee68d837b2a332020660c5ef6",
+      "also": [
+        {
+          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "על אף האמור בסעיף קטן א",
+          "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
+        }
+      ]
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/option/3@2eaddabf2af6ca97e25fd8247ca194c8ef51baa454aed4d084fa664baf4e51ad": {
+      "source": "required-reading/12 AppendixReporting12B.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "להיכנס ולצאת מכלי רכב סיבולתStamina גופנית",
+      "sha256": "42f1c0641fe6377b7f1ea10cbd73b7471fda5f6b8d807640c8a8818102d1e523",
+      "also": [
+        {
+          "source": "required-reading/11 Reportformformedical risktodriving.md",
+          "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+          "firstSix": "שבץ מוחי שיתוק חולשה קבועים בגפה/יים",
+          "sha256": "9f0efad62f6bebc16984d85b58f50d6dbfcc93155e1fc8672e1d3619c092ad01"
+        },
+        {
+          "source": "required-reading/11 Reportformformedical risktodriving.md",
+          "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+          "firstSix": "Foot drop אחר פרט לחץ או",
+          "sha256": "324b76e8c7d824e1c8cb4e2f7cd7ca2b24923eadfac43b799393cba486bcf666"
+        }
+      ]
+    },
+    "question/mcq-a5af01dd00d786e51c85ce5b/option/3@19d76e282b3da169d061898a0e824fc4e58100dd5192ce066af3f6f2e9369702": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "א1 הנוטה למות תוך איזון ראוי",
+      "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b",
+      "also": [
+        {
+          "source": "guidelines/Israel-Official-Gazette-6628-dying-patient-regulations-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "פרק ג קביעת אדם קרוב קביעת",
+          "sha256": "ff7904f37429323b8d82bbc15ee7c29209fe95a3c17bcf4721b30f3d03f56ddd"
+        }
+      ]
+    },
+    "question/mcq-e8ba38432f0a33923c977eb3/option/0@748e1173c359dacb00d51b60485fb52006b43e1b4221ac265ca937881e859b54": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "א33 אלא אם כן ראה כי",
+      "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189"
+    },
+    "question/mcq-09467962fb342d44fd6b55fc/key-note@5757b89a05bc3390c7492bb6fb803310b679490799df90c1e058386243b7201e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "יחולו בשינויים המחויבים לפי הענין27-ו לא",
+      "sha256": "f77069d0a40445eb79791aacb810bc637149f7d9e32c6a2db414a8677db53c70"
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/0@b7f19033c6ce5e276e88380690e364f978044681c6629cf6d453bfc20d51ef94": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 292",
+      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/3@d3270006a38d88cbf340c89485f72c4ae96676392cf6334f7a2e3f1362ddcfb0": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 292",
+      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+    },
+    "question/mcq-09467962fb342d44fd6b55fc/opening@196cca5312ddb34311f16feb61dc0d07182ffa565c65ad2bb97fe7fd25d3daa1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-dc794bb08255721e56f05ae8/option/1@c9d00b447a9898d7eb1cc55f67a518a604514c254d83347c3936063ae4570829": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 179",
+      "firstSix": "מאפיינים בריאותיים של בני65 177 לוח",
+      "sha256": "8eec5af1afa424145f612aaa1fa1d7571f1c08864257509d684e574f2d143cf8"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/option/1@1461b3527aeb78d88c46c425750046b461991212879650f37fc5cff04c99645b": {
+      "source": "required-reading/11 Reportformformedical risktodriving.md",
+      "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+      "firstSix": "נשימה אי ספיקה נשימתית המצריכה שימוש",
+      "sha256": "40a22ce020ea204984d319eb43a4a43ac1a97095968e8d51a6a8922fe3f9b4c6"
+    },
+    "question/mcq-e8ba38432f0a33923c977eb3/current-practice@d5db52ae02971e0010badcf76492ebed4c57d985f8c29396716fb6f6a678481d": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "חובה עליהם לדווח על כך בהקדם",
+          "sha256": "f06c0e8590812ecc5dd9155ed12736d4ba58a5b91de180c81d820a1ecb73b224"
+        }
+      ]
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/option/2@7ea70937b410941c0a425e4250a9ccd12831fbf6c6add2588fc80138c2c200cc": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-265a3f4cda33cedc748cb1e7/trap@9871856a657a561c321a2cfb2d91c9abbc586a2fe8bd756dd40a2d8f70895244": {
+      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
+      "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3"
+    },
+    "question/mcq-265a3f4cda33cedc748cb1e7/opening@0e6a63039d6ae2871371e75c39b7c34d4feebcc4e92e556d36370e1aaf332b17": {
+      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
+      "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3"
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/0@4714af25a182e69f9ecfe9487c64319df1897a974a8712265aac1ffa34fc1784": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "אחוז בני 65 המקבלים גמלת סיעוד",
+      "sha256": "795a2c22afffcee52adc60cb11981ef8d7abcbdfe545680627a8249ce1b93977",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 292",
+          "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+          "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+        }
+      ]
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/0@22f77a8429d917ad858aa662a131f803cde2f2f758d3907eb9b9878c92e66f7b": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 292",
+      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+    },
+    "question/mcq-dc794bb08255721e56f05ae8/option/3@eac10a1f34e07649ecde80694c608bac0e41f9ce3385a3431a4438a85a202f3e": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "אחוז בני 65 המקבלים גמלת סיעוד",
+      "sha256": "0e220d7366a57e06a3fdbd391ce9ab3ff1ef375bd223b18647d64acac6287284",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 292",
+          "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+          "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+        },
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 65",
+          "firstSix": "מאפיינים דמוגרפיים של בני65 63 לוח1.2",
+          "sha256": "555410b325989a5a57b7f7f7e747797dcc60d6c922ccf6f06fe5f1f9356aaefd"
+        }
+      ]
+    },
+    "question/mcq-dc794bb08255721e56f05ae8/option/2@ac5bfdf80133e09117d4ba20f35175a90acac19d55ec38b1b9907eeb4ae3526e": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 320",
+      "firstSix": "318 בני65 בישראל 2024 לוח27 4",
+      "sha256": "34fd3f4e389a10db178f547191003c545345c85febb1cae775a433bdebe08752"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/1@ee596d09fd8cdbbfd3b0fd5088a6c07db8d15f1f89f3ad9442657aec8aad51b6": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 274",
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "sha256": "e8c853fa05ac9b1a01edb432a629e98bf87cb5bb2469e995d658d3b41f813890",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 274",
+          "firstSix": "בסוף שנת2022 שהו1.8 מבני65 במוסד לטיפול",
+          "sha256": "de3bf45f1201a4125e702d99b97bdc7d546dda4288dbf2f1ecedad09a4cdb84e"
+        }
+      ]
+    },
+    "question/mcq-c94fa29e4b2ba5f1c341cbc1/current-practice@f6836b872790e1834cef7fc5e084cc89ac2c83ed1a1bd6e5e89f74f5b676d342": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "כלומר אוכלוסיית בני65 עצמה הזדקנה אף",
+      "sha256": "a81aa752a41a3b7547eaab6c040c98fcd15356e75029fc5f63e45e3a618972f9",
+      "also": [
+        {
+          "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "בשיעור הפריון7 נרשמה מגמה הפוכה עלייה",
+          "sha256": "8cfdf4a2b6e1f7bd68fb5b29a8e0f43f5daa5039616f6ddcfbd140a73c322f94"
+        }
+      ]
+    },
+    "question/mcq-265a3f4cda33cedc748cb1e7/current-practice@e568b1cafee139238aaab8e3a2f8267f08a73813673091e9c85ce71aefef5100": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 266",
+      "firstSix": "אחוז בני65 הרשומים במחלקות לשירותים חברתיים",
+      "sha256": "780b01f8ee6bc0124cc6849bdc7cae435274fd64cf469bafd71af330186992e7",
+      "also": [
+        {
+          "source": "law/shnaton-2025.pdf",
+          "locator": "PDF p. 266",
+          "firstSix": "כן הוצגו הנתונים במידת האפשר לפי",
+          "sha256": "85f9a9a3ccca0966338627aae47662f7fb0221b5892bcae38a87aea808112f19"
+        },
+        {
+          "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
+          "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3"
+        }
+      ]
+    },
+    "question/mcq-7425037b62dd263eb00a7790/option/2@6f4aa7df31eb4fdc643e7235ba49c85a7fae9c18c9ba49771b691cb558ac65c8": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-92187e5ab10d4fe7ecd14771/option/3@d6baa6af1ba8b70d23f0f9a0aced688f255ea0fbb2e97bcff96970a458b58ff9": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/trap@8bc37373cb6460bf5579ff7e0a9019bde2d9818833fba4ce09c76044b01f9311": {
+      "source": "required-reading/11 Reportformformedical risktodriving.md",
+      "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+      "firstSix": "Foot drop אחר פרט לחץ או",
+      "sha256": "324b76e8c7d824e1c8cb4e2f7cd7ca2b24923eadfac43b799393cba486bcf666",
+      "also": [
+        {
+          "source": "required-reading/11 Reportformformedical risktodriving.md",
+          "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+          "firstSix": "שבץ מוחי שיתוק חולשה קבועים בגפה/יים",
+          "sha256": "9f0efad62f6bebc16984d85b58f50d6dbfcc93155e1fc8672e1d3619c092ad01"
+        },
+        {
+          "source": "required-reading/11 Reportformformedical risktodriving.md",
+          "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+          "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+          "sha256": "d1a910b5df098a8b754da0fddc0c6e9f0070aa51f3eae26bc42bf2d9f2c44469"
+        }
+      ]
+    },
+    "question/mcq-fb612354b8ab97a21a687655/option/3@2d8f76f904ef8002ab593ce8d3a99a539d3d317fba2714bd6f7473c31afeb782": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-dc794bb08255721e56f05ae8/option/0@896f4ab48265be834fba205b31658bc2ad7f694f6d919521b80ef5d89e8d5780": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "אחוז בני 65 בקרב הרוגים ופצועים",
+      "sha256": "a074c7fb438cd971bab5ccee5a7522f39d3dc5c750ae7296dcfb0eca3cadab15",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 162",
+          "firstSix": "160 בני65 בישר אל 2024 לוח2.17",
+          "sha256": "f1717784659c34dfae32f3aff1c39646121ee08de8e00726550ef522c8b70ec2"
+        },
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 50",
+          "firstSix": "אוכלוסיית בני65 גדלה לא רק במונחים",
+          "sha256": "cb0e1d6f39206c8b69df748dae2f0b3bdc3b80ac0605f97a46539e198ae72fe1"
+        }
+      ]
+    },
+    "question/mcq-180704b480f1812b1672abc2/option/2@25c80f0e1cd00c26d94d4dce33fc052318e9187f04be349d82d582413f42bb69": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 133",
+      "firstSix": "מידע זה חשוב לתכנון ולבחינה של",
+      "sha256": "67c6b19da59bdda63b248b93c2c01b570033758081a8b03961c1bf991757b7a0"
+    },
+    "question/mcq-914ae4da60a23fa3609f9656/option/1@38619abfe7d5a08014b483c9a56d5d92d258f230752c97964d2f6fc606ba4db3": {
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "במקרים Jבהם Jיוגדר Jמטופל J J",
+          "sha256": "9e9c89e04962516b558916256b1f7b0f6b650614a554a9a6aab48f711701272f"
+        }
+      ]
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/3@09d16eca8ff1e123017011624f8159add44b302a56ec1a8630b256407578e0b8": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 256",
+      "firstSix": "254 בני65 בישראל 2024 לוח3.42 בני65",
+      "sha256": "aff92076c5c7892bb0d71f8f7c85d47cec68b4ece0454478c61e6eb8f0e7cd36"
+    },
+    "question/mcq-4f69e7c2f0d4c3517a8f1e6b/trap@c47fc91f86d5bf42238104a5726d5f81dbbd0c54eaa4aa8e96eca17d565dad85": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/option/3@718c0b424e7ca11376938b96bdf40634bb442a65fc01c1b5fb5ee5d2becf9664": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב מתקיים בו אחד או יותר",
+      "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83",
+      "also": [
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "2 אין לו שליטה על הסוגרים",
+          "sha256": "0833f986acdc672fda1eeb3dd8c00a08997462fcc551f41f1a4314957dcd66ba"
+        },
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "3 הוא מתהלך בקושי רק עקב",
+          "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+        }
+      ]
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/current-practice@eb3048060097dbaece746e6cc25b8491d473559cfb64f9f603f3f636e9ae9245": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "481 ספר החוקיספז 9413 םיקוחה רספר",
+      "sha256": "253b1f2f425f0eba1155d279599f1d38400a25974e9068275d57ca9a094cd901"
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/current-practice@159b7580d035d743592d21b2f994797b8ea5fab7ca3c29c03b9a297ff3182210": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "קבע רופא מומחה כאמור בסעיף קטן",
+      "sha256": "a780e7ccfd6067801bc4cef22abe406f28af37b41cfb415d4364fa59886baa5e",
+      "also": [
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "481 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "253b1f2f425f0eba1155d279599f1d38400a25974e9068275d57ca9a094cd901"
+        },
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "483 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "62f9b9305fcc573c9b4b6cddfee5d6f33d4c616c2821434176b9e1cad1e74ee4"
+        }
+      ]
+    },
+    "question/mcq-34851c7f12c60ea021445215/current-practice@159b7580d035d743592d21b2f994797b8ea5fab7ca3c29c03b9a297ff3182210": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "קבע רופא מומחה כאמור בסעיף קטן",
+      "sha256": "a780e7ccfd6067801bc4cef22abe406f28af37b41cfb415d4364fa59886baa5e",
+      "also": [
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "481 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "253b1f2f425f0eba1155d279599f1d38400a25974e9068275d57ca9a094cd901"
+        },
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "483 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "62f9b9305fcc573c9b4b6cddfee5d6f33d4c616c2821434176b9e1cad1e74ee4"
+        }
+      ]
+    },
+    "question/mcq-46770db589a259ce0b35d4b0/current-practice@62c6c2b55d32d5e8f14c96b02f38c8fb1c73c4870faf653b2aec76adf6a71636": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "קבע רופא מומחה כאמור בסעיף קטן",
+      "sha256": "a780e7ccfd6067801bc4cef22abe406f28af37b41cfb415d4364fa59886baa5e",
+      "also": [
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "481 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "253b1f2f425f0eba1155d279599f1d38400a25974e9068275d57ca9a094cd901"
+        },
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "483 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "62f9b9305fcc573c9b4b6cddfee5d6f33d4c616c2821434176b9e1cad1e74ee4"
+        }
+      ]
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/current-practice@830955ec1484cc75e20e0b7b434a71471f31759417880700dc31381bcaa16636": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "של קופת החולים או מי שהוא",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "also": [
+        {
+          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "הובא לידיעתו של העובד הסוציאלי במוסד",
+          "sha256": "7652fd9da84f16ca74bfd97b1a86a089688586ad3f94f48504923a97ce19a8d0"
+        }
+      ]
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/current-practice@72bda69eabb4f469416dd341b203ce38c49bb85eb4e3abb6a5e28dc27ddce035": {
+      "source": "subspecialty/2026_key-after-appeal.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "46ג",
+      "sha256": "1eef1bcd6723740cc25e4b3d8bf75553ad7032f9aa791f913e27f1ae03e348fe",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "במקרים אלה על מיופה הכוח להציג",
+          "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
+        }
+      ]
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/1@7de5969032c6329741476a902c4d035c4b1e517e9219f7f60e04b6fbdf640652": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 160",
+      "firstSix": "158 בני65 בישר אל 2024 לוח2.16",
+      "sha256": "ed5a01e55981846bf8d32686f644ae59bf5f259838b8c7b3e1cc1870c7856892",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 161",
+          "firstSix": "כולל אלה שאינם יכולים כלל לבצע",
+          "sha256": "51c011f7e8e10e3e818d457e1bf7653ab8579a15d3fb54d42c8c9c39a79ac9fa"
+        }
+      ]
+    },
+    "question/mcq-e9726c2e2313e5408517930a/option/3@a57eafac43fdcc34e0edfc12bf3bf986e35a631b18e96f68dc74f5a7e177997d": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "JJההחלטהJעלJמתןJJשיקוםJויעדיו-JתיקבעJע יJרופאJמומחהJבגריאטר יה J אוJמומחהJ בשיקום",
+      "sha256": "da0c047e5f845e55a3d4ce36c58395148c0cb504afb5db7066d133e78f569beb"
+    },
+    "question/mcq-b68a3e95e9873facb2f5f6cc/option/3@fca2ca5a1d012cea71c515af6be12fcc321f8fef9fc4f61f491103f77afce8d2": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/option/3@2ecc90e958bd1cb61932da03075737f092aac8b8bdf15f3e569a0b89e0adebd3": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
+    },
+    "question/mcq-09467962fb342d44fd6b55fc/option/2@14284e6521982a0a9728f190f01ac6e6f7fa6642a43427af9cce22d0a30bb02b": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-347194b95c71c6d4fcbb34f4/option/3@d2b0c6079b6433807bc0b4a043418541b4efe6a9a459cc9ffd79896df50fc82d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a"
+    },
+    "question/mcq-c67df43fb4f95364375f911d/option/0@9a06e36db2cb73eedf6abe05b94e6f89c5f7885f9742509452b56fab87ef16f7": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 137",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "c7f222dc85dd4c4eb8d0543baeca4fb6cdc8b09df0a6610a3f9e28d23eb8aae6"
+    },
+    "question/mcq-9356163afe4cd0cf36ad01a6/option/3@0563ff98c497e8b7de3bc963a82cc83aa6a26eeedcfbd48881fdd8f2835557cd": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-e8ba38432f0a33923c977eb3/option/3@b46ab54cdec5201b88173ba90775f833c8f94ba3b5ec045d6efafa37c32a3413": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הגדרה כשל או סירוב למלא מחוייבויות",
+      "sha256": "1e109f9e6d96b148b205dbb53e4c3a28b83ee7f308cf4254a6b3c4f11808294a",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "שעקב עיסוקם במקצועם או בתפקידים היה",
+          "sha256": "482e85ff060dc01a8b6c8ca13e33fe407eb02c8f7e11960d14f375ea20c6d246"
+        }
+      ]
+    },
+    "question/mcq-ba59a9ce44a01ad7c2566471/option/2@3758f891fa98aa9426a62c00855d97a1754550ba2c61d447b75965f6248dd77a": {
+      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "ניצולי השואה מבוגרים יותר מכלל אוכלוסיית",
+      "sha256": "ec6b536480fb922014dd6e6a5a161f72e3b10e8d38dfe44517b87c75730677b3"
+    },
+    "question/mcq-8ceb825522dee040d6bc0a79/option/0@e7e7ecf3155cc5c66cce4688d57da1c688c08d720d213e824eb88c06299b290c": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+          "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+        }
+      ]
+    },
+    "question/mcq-5ad0bdc999886ea23dd577f8/opening@a101c38af84463a64e112e038d5da8cbf5ad0f5c1df99030a1d88d6c05725270": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "חולים רופא אישי רופא שיש לו",
+          "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39"
+        }
+      ]
+    },
+    "question/mcq-4f69e7c2f0d4c3517a8f1e6b/trap@654d8fc0560c5345f9642b73f0d6df88bdf88e99a6a53cd69dade8ddcf8ff962": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-9356163afe4cd0cf36ad01a6/trap@dfef4b2175cc77928a85a9aad30f46d8597e083417cfd6189bd4525aa6623e0a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+          "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784"
+        }
+      ]
+    },
+    "question/mcq-a5af01dd00d786e51c85ce5b/option/3@4d0b7463173b184c3c7e35d9ce6302c5cc9feea6a63feff64837997ea60e096f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "א1 הנוטה למות תוך איזון ראוי",
+      "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b",
+      "also": [
+        {
+          "source": "guidelines/Israel-Official-Gazette-6628-dying-patient-regulations-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "פרק ג קביעת אדם קרוב קביעת",
+          "sha256": "ff7904f37429323b8d82bbc15ee7c29209fe95a3c17bcf4721b30f3d03f56ddd"
+        }
+      ]
+    },
+    "question/mcq-584efd4ae05bbe5c48d0409f/option/0@8e43d4a434c669b02ace66797f82d74bc70998fac7388df1241bda7122280f2e": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "קוויםJמ נחיםJבשיקוליםJלמתןJשיקו ם א מצבJויציבותJרפואיתJ JJישקלוJהתוויותJנגדJJכבעיותJחריפותJחמורותJהמונעות",
+      "sha256": "2a7a92525a699a7a22abeb57d2e9636c99a3f4d9e541186a3348d0271793f3de"
+    },
+    "question/mcq-347194b95c71c6d4fcbb34f4/option/3@144e99ed21303666b1cfb6cb7eed09d9ea471202f9254827ce379240b1cc37a7": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+          "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+        },
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+          "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+        }
+      ]
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/option/1@55c29cbd0aec0b9b4d2c107b0cf99a6a4cfb2d8fefe1e17b57e07e0819a216ed": {
+      "source": "required-reading/11 Reportformformedical risktodriving.md",
+      "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+      "firstSix": "נשימה אי ספיקה נשימתית המצריכה שימוש",
+      "sha256": "40a22ce020ea204984d319eb43a4a43ac1a97095968e8d51a6a8922fe3f9b4c6"
+    },
+    "question/mcq-f6c1d45922e1027bb5ab4324/trap@059374bf3baa092dc8e9b1670564b328d0ff174d7a6e83b7005bf30e073a8da2": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג.JJ הזנהJאנטראליתJJבאמצעותJזונדהJאוJגסטרוסטוםJאשרJלאJמונעתJאתJביצוע טיפולJשיקומיJאיננהJמהווהJהתוויתJנגדJלהפניהJלמסגרתJשיקומית",
+      "sha256": "1ab8c5016bfcc8bcebe50d16a89c193f70bb3b5a28d86d6be232c6a64c982673",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "5.3 JJמצביםJשאינםJמונעיםJואינםJJדוחיםJטיפולJשיקומי א.JJ פצעJלחץJJאשרJלאJמונעJאתJביצועJטיפולJשיקומיJאיננוJמהווהJהתוויתJנגד להפניהJלמסגרתJשיקומית",
+          "sha256": "8674781637d480038204e2a36402fd3ff7c0cde38e6585bd30a9d352113d2114"
+        },
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+          "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
+        }
+      ]
+    },
+    "question/mcq-7bd5c333fb742a1192c41f33/option/1@fa85bd4d7b799152307b91ae79574893e43721020320c7695df30b380239e9d0": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Palliative טיפול מקל טיפול מקל פליאטיבי",
+      "sha256": "32f0074d65d6b1c0a4b688a4e421173e4c67969b14313d39d44ccc5e765cba38",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+          "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1296",
+          "firstSix": "Kappaopioid agonists have demonstrated efficacy reducing",
+          "sha256": "30773ce831e105ac5a1a1460487b80bfcf7860cf6c424ffe83b554411e9ba75a"
+        }
+      ]
+    },
+    "question/mcq-7425037b62dd263eb00a7790/trap@84c57147a80c446f71cd60c1715753d7b8ffd4d7a21582d5867f0dbe0542fd03": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "בייפוי כוח מתמשך יפרט הממנה את",
+      "sha256": "901b60ccced61bad429c3a4818f807c71943e3466afbf41e86009542742216b7",
+      "also": [
+        {
+          "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
+          "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2"
+        }
+      ]
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/option/1@4fec718b4b532e2d837b0c564b5c2115791a649652439d7f9dba7d9442748e2a": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0"
+    },
+    "question/mcq-8ceb825522dee040d6bc0a79/option/0@78e7e4576641d0c215074a22ae9a44394ae6cb3d52b0198b0696f8a13a9f31bd": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/option/1@b56fea93f273ac95e74bfb21edb0502e06439329f605cc423775ce4c5710fb1b": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "o פצע בדרגה 3 כיב שטחי",
+      "sha256": "3725c8a782871571cad7834115de9300aed6f472261f13481d98ac36f74dfa60"
+    },
+    "question/mcq-92187e5ab10d4fe7ecd14771/option/2@58c6c617b8dbe38269a5872c2553848271c34d4d987f510b1d73e19065d65ff3": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שיקוםJנוירולוגיJJלאחרJפגיעותJנוירולוגיותJבמוח.J J J J J JמחלותJאוJחבלות",
+      "sha256": "58d269a8f95b2d933f8c4cca1857079534c356e09f69866c5171f498cf762047"
+    },
+    "question/mcq-34851c7f12c60ea021445215/opening@ce59e1c1b3ced2e922b1477a9c00bb370ec848b64a21f284502a56df08d63a71": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "אדם רשאי להביע את רצונו מראש",
+          "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a"
+        }
+      ]
+    },
+    "question/mcq-09467962fb342d44fd6b55fc/key-note@a3ff582a2bd4aa08dc4663e4a6e003b9fb647f76878a3f734d657c1567fe7055": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-fb612354b8ab97a21a687655/opening@6ccb45c306582af8a062a97e85a7c8a569be1cb0fd6d0e92f03c7e9a5a2d0803": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Unstageable A PI that is most",
+      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608",
+      "also": [
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+          "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+        }
+      ]
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/option/2@f41af5af5769e26cba4760fbaff548a8acd248a216f5424f123b2276ef3c10a4": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "כאמור אין צורך להמתין לקבלת מסמך",
+      "sha256": "f876dadc88d99f639fadec1f4c79b52e0204994786d682eca519c12778c8c980"
+    },
+    "question/mcq-e5e171a0f9f64094a50ab544/option/2@fc5e5f7d44441c10035385979ad98708d23b28d49d03856dfc7e4aef1a1dc574": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 179",
+      "firstSix": "מאפיינים בריאותיים של בני65 177 לוח",
+      "sha256": "8eec5af1afa424145f612aaa1fa1d7571f1c08864257509d684e574f2d143cf8"
+    },
+    "question/mcq-8ceb825522dee040d6bc0a79/option/0@22c336ffef4741e790db80734eb836fed4918ea070404bdd8f722285003da6fd": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "question/mcq-c67df43fb4f95364375f911d/opening@5bb9639c5e3173e942469e42acb7947d7a108622e7cb6b14c23a57f285808d13": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 137",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "c7f222dc85dd4c4eb8d0543baeca4fb6cdc8b09df0a6610a3f9e28d23eb8aae6",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 137",
+          "firstSix": "מתוך כלל הביקורים במחלקות לרפואה דחופה",
+          "sha256": "e811ef1d4f7d08633a1b9d94409735b8ee8cfdc7e960095bb31dd30683586d85"
+        }
+      ]
+    },
+    "question/mcq-fb612354b8ab97a21a687655/option/3@9f38ee1104c8466f51d5c41a459cafbfbb5434a74ffbd5c903207b7eeb7e7911": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Unstageable A PI that is most",
+      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608",
+      "also": [
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+          "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+        }
+      ]
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/opening@eabc78d62b6e5d78fa974c30457fdf5d10e24ad1f9f4fced7f6492cbdd63e5bc": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.2 J Jבנוסף Jקיים Jעומס",
+      "sha256": "1af3fb105d0240135b2bafb21950559cecf4c6d8a22beba0ba92ce5e5f1eb5f7",
+      "also": [
+        {
+          "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "מטופליםJשאינםJמתאימיםJלאשפוזJבמחלקהJלסיעוד J-מורכב א מטופלJסיעודיJלאJמורכ ב",
+          "sha256": "8038115758400cf94a67b3bb418e573134a7f9957f4943c2055e23679fb8e6bf"
+        },
+        {
+          "source": "law/ng-3-4-2.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+          "sha256": "c417ad03f986b8577cfbe362a49fb6792bd594efe817c5f04364e3f1f1b31934"
+        }
+      ]
+    },
+    "question/mcq-e5e171a0f9f64094a50ab544/option/2@63b14b1906c3cba93ab37abdbcda3b0edb2c297530cb9936cb11f49bb4257bd3": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 179",
+      "firstSix": "מאפיינים בריאותיים של בני65 177 לוח",
+      "sha256": "8eec5af1afa424145f612aaa1fa1d7571f1c08864257509d684e574f2d143cf8"
+    },
+    "question/mcq-92187e5ab10d4fe7ecd14771/option/2@5f29530211d9db90d9a76d5776bce8550d990d7b838c2009b831b4e9cb43ba00": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "קוויםJמ נחיםJבשיקוליםJלמתןJשיקו ם א מצבJויציבותJרפואיתJ JJישקלוJהתוויותJנגדJJכבעיותJחריפותJחמורותJהמונעות",
+      "sha256": "2a7a92525a699a7a22abeb57d2e9636c99a3f4d9e541186a3348d0271793f3de"
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/trap@dc71b7f39b77174e7f568573f2deec60959abd753dc64b221179e7bb9a03d7a4": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-c67df43fb4f95364375f911d/option/2@46e29a09a95f4dcb3e3a143b98e36dcc912b14687a174939178d643b56ba29ac": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 171",
+      "firstSix": "מאפיינים בריאותיים של בני65 169 לוח",
+      "sha256": "d878b2854f5ee7a2dcd6afbe703a4d04f0ca98fa1e3d85101b17f115ff70ba16",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 138",
+          "firstSix": "המחלקות שבהן משך השהייה של בני65",
+          "sha256": "c93d6de0858d9dfa7fd5fae85991efc9d7cdf6623d6643de6ad57d271a2d34e6"
+        }
+      ]
+    },
+    "question/mcq-e8ba38432f0a33923c977eb3/option/3@42377fbfaaaca1e4810e8d64a4d5153a0db6284888c9cd22d0b0b5bd153a4a4a": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שחרור הזקן מבית החולים יעשה בעצה",
+      "sha256": "3192daaf6ad1f282036e05db7072642e0315d89240a3cdc4cc218fdf51494b0f"
+    },
+    "question/mcq-c94fa29e4b2ba5f1c341cbc1/current-practice@ea5ccc9e7203db24a057532e8de3e1c5bee27dbb77688a108d85df332a6ced30": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "14.4 20.4 22.3 28.3 24.6 23.4",
+      "sha256": "2446faec3aeecdf50d58398f244b3773197986da52977f1edc2bf2ae248f5f98",
+      "also": [
+        {
+          "source": "law/shnaton-2025.pdf",
+          "locator": "PDF p. 67",
+          "firstSix": "מאפיינים דמוגרפיים של בני65 65 לוח1.4",
+          "sha256": "774a870222d503749d7f81dfb05cad5cc22864bd7994be67f59e024ea7d60927"
+        },
+        {
+          "source": "law/shnaton-2025.pdf",
+          "locator": "PDF p. 67",
+          "firstSix": "48.8 90.1 139.0 216.2 277.4 281.0",
+          "sha256": "af1029e7dbc89de0d70a50cbec1377147722c6625434cfc816474b8b263e730c"
+        }
+      ]
+    },
+    "question/mcq-c67df43fb4f95364375f911d/option/0@868b5316e40beab34d60f8ce3395a1fe8e8658677428a7ab0922273d3fbafd90": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 137",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "c7f222dc85dd4c4eb8d0543baeca4fb6cdc8b09df0a6610a3f9e28d23eb8aae6"
+    },
+    "question/mcq-fb612354b8ab97a21a687655/option/3@6e7348cd1b4bd0c0b034f71e3c69e0abd9008d6de354f948768c7cc0e3b48cf8": {
+      "source": "required-reading/1GeriatricsDivisionBroad.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "לא כולל מטופל ששוחרר לביתו לתקופה",
+      "sha256": "333ebad1054eae465f1c6f5eae5dcc0f9b43fc6f7998ac3966c7bcd502aa0c11"
+    },
+    "question/mcq-180704b480f1812b1672abc2/option/1@003c43e8e419d20334b986269e467514d02d57dc878b4087d6d2a987db20859d": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 133",
+      "firstSix": "מידע זה חשוב לתכנון ולבחינה של",
+      "sha256": "67c6b19da59bdda63b248b93c2c01b570033758081a8b03961c1bf991757b7a0",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 134",
+          "firstSix": "כלומר א י שה שהגיעה לגיל65",
+          "sha256": "ba5963a6dcc48f524834ada2fb2fea1988114ffb7b169d36498068d2ec5531ed"
+        },
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 140",
+          "firstSix": "138 בני65 בישר אל 2024 תוחלת",
+          "sha256": "1fc7d3a723e0a950eafa7fc6d8c5111653b3d77501ee962d2bfb8d64b4cd6f32"
+        }
+      ]
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/option/2@1c7f3e1f61fac2d8eeb9425a7695a964c82f7a0412ed2e5ed8213cfa65f7b3a3": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750",
+      "also": [
+        {
+          "source": "required-reading/5MedicalGuardianHospitalization.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "JJ 2 J J J JהמטופלJאינוJיכולJלתת",
+          "sha256": "22a9d2e89e83afcfaebe71b3826605d46659479b33356334167242c64e807042"
+        }
+      ]
+    },
+    "question/mcq-46770db589a259ce0b35d4b0/option/2@b5c0b176c084c9dba78c162a6d593186f0c54178f619be3cf3ac19fc1df563d1": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/current-practice@65cc01ef4df727237e5d9f9e1b520f7eda5db680c1e6b0b29e06b2f239142296": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "כאמור אין צורך להמתין לקבלת מסמך",
+      "sha256": "f876dadc88d99f639fadec1f4c79b52e0204994786d682eca519c12778c8c980",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "במקרים אלה על מיופה הכוח להציג",
+          "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
+        }
+      ]
+    },
+    "question/mcq-46770db589a259ce0b35d4b0/current-practice@65cc01ef4df727237e5d9f9e1b520f7eda5db680c1e6b0b29e06b2f239142296": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "כאמור אין צורך להמתין לקבלת מסמך",
+      "sha256": "f876dadc88d99f639fadec1f4c79b52e0204994786d682eca519c12778c8c980",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "במקרים אלה על מיופה הכוח להציג",
+          "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
+        }
+      ]
+    },
+    "question/mcq-34851c7f12c60ea021445215/current-practice@ed488ccbc522d32c841fbffb9b8a22df477690510d60974e2ed83dfaa6fedee9": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "כאמור אין צורך להמתין לקבלת מסמך",
+      "sha256": "f876dadc88d99f639fadec1f4c79b52e0204994786d682eca519c12778c8c980",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "במקרים אלה על מיופה הכוח להציג",
+          "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
+        }
+      ]
+    },
+    "question/mcq-46770db589a259ce0b35d4b0/current-practice@6ed79fcafb536df13245d4108a5bac161d7b83ed1a542e82f6b2271d845dc848": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+      "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "יוער כי מדובר במקרים חריגים בלבד",
+          "sha256": "202e14b41597086c8567b1a309bbb2529611770eae422249cd8a59674ccf3d3d"
+        }
+      ]
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/current-practice@3b45ff4c9be49710c10ff20c2d5a8882d10506ec4c6efa38f4910d9156157bc2": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+      "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "יוער כי מדובר במקרים חריגים בלבד",
+          "sha256": "202e14b41597086c8567b1a309bbb2529611770eae422249cd8a59674ccf3d3d"
+        }
+      ]
+    },
+    "question/mcq-34851c7f12c60ea021445215/current-practice@379e9f75192e4581fedc7330adf87294a2932a673fe785db13c5e2917c9d27ba": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+      "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "יוער כי מדובר במקרים חריגים בלבד",
+          "sha256": "202e14b41597086c8567b1a309bbb2529611770eae422249cd8a59674ccf3d3d"
+        }
+      ]
+    },
+    "question/mcq-265a3f4cda33cedc748cb1e7/current-practice@90126cf810af4fb35e1c467fb4623ec5d3701bf46131e83c75af4fde5cf1d5e0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 266",
+      "firstSix": "אחוז בני65 הרשומים במחלקות לשירותים חברתיים",
+      "sha256": "780b01f8ee6bc0124cc6849bdc7cae435274fd64cf469bafd71af330186992e7",
+      "also": [
+        {
+          "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
+          "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3"
+        }
+      ]
+    },
+    "question/mcq-53129c84f608ac807da5bc14/option/1@e7c6b01d6580f1f2fc60c3d0ca883f46cca88f16b92ebe404104851299783733": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 188",
+      "firstSix": "לאחר כארבעים שנים בהן אחוז מקבלי",
+      "sha256": "36cc5a1a0237c482b623c6fc80c01b643ef4dc4e21643eb82191daab9b0aab78",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 224",
+          "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
+          "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d"
+        }
+      ]
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/option/1@f142c41246749a7638df4d30161560b126d8243b99a47b4aba3c613970de68ae": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "יש לדווח על מצבים כרוניים קבועים",
+      "sha256": "e22d4655f2b3994146da04b30bcc237f76b205fa18382dba36ae63981a141b43",
+      "also": [
+        {
+          "source": "required-reading/11 Reportformformedical risktodriving.md",
+          "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+          "firstSix": "נשימה אי ספיקה נשימתית המצריכה שימוש",
+          "sha256": "40a22ce020ea204984d319eb43a4a43ac1a97095968e8d51a6a8922fe3f9b4c6"
+        }
+      ]
+    },
+    "question/mcq-e8ba38432f0a33923c977eb3/current-practice@65dc6e28611cf3f3383da5f41e26b6a5b49b09c935173c35d5242f5f3eb739c2": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "חובה עליהם לדווח על כך בהקדם",
+          "sha256": "f06c0e8590812ecc5dd9155ed12736d4ba58a5b91de180c81d820a1ecb73b224"
+        }
+      ]
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/option/3@fe3f4b3c9f2996d9861b105519d9b6a853ef3521f25dd7dbed294ce8fc027687": {
+      "source": "required-reading/11 Reportformformedical risktodriving.md",
+      "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "sha256": "d1a910b5df098a8b754da0fddc0c6e9f0070aa51f3eae26bc42bf2d9f2c44469",
+      "also": [
+        {
+          "source": "required-reading/11 Reportformformedical risktodriving.md",
+          "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+          "firstSix": "שבץ מוחי שיתוק חולשה קבועים בגפה/יים",
+          "sha256": "9f0efad62f6bebc16984d85b58f50d6dbfcc93155e1fc8672e1d3619c092ad01"
+        }
+      ]
+    },
+    "question/mcq-e5e171a0f9f64094a50ab544/option/1@7b192b889397eecc0545f9ca13fb00a689f38ccb71f5ee74414366ad2d3dc697": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 168",
+      "firstSix": "166 בני65 בישר אל 2024 לוח2.23",
+      "sha256": "4a9f11dc3ec9e200ea294e478f0486e8d5cf9b9f53359ed3c3d6a601f55e56ec"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/1@1266a518dddbf0d19f1d9428183ab112149fb96ebec8c6e66bbdc47fde3d868a": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 274",
+      "firstSix": "בני85 מהווים44.1 מכלל דיירי המוסדות בגיל65",
+      "sha256": "076183c8e3b73cccdf90091e0caf7a1627eda398dc75da1d0e3476eae3bc9cd9"
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/current-practice@cfb0b1352f36a7623310ed86312161d0817cf3a27a87dffde0d8a89514b21e43": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+      "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "יוער כי מדובר במקרים חריגים בלבד",
+          "sha256": "202e14b41597086c8567b1a309bbb2529611770eae422249cd8a59674ccf3d3d"
+        }
+      ]
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/current-practice@cfb0b1352f36a7623310ed86312161d0817cf3a27a87dffde0d8a89514b21e43": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+      "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "יוער כי מדובר במקרים חריגים בלבד",
+          "sha256": "202e14b41597086c8567b1a309bbb2529611770eae422249cd8a59674ccf3d3d"
+        }
+      ]
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/current-practice@cfb0b1352f36a7623310ed86312161d0817cf3a27a87dffde0d8a89514b21e43": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+      "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "יוער כי מדובר במקרים חריגים בלבד",
+          "sha256": "202e14b41597086c8567b1a309bbb2529611770eae422249cd8a59674ccf3d3d"
+        }
+      ]
+    },
+    "question/mcq-dc794bb08255721e56f05ae8/option/3@eb43e0b177d3c908fff0b07567d9a6e11de8865a423906d123b4c541771c147e": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 292",
+      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+    },
+    "question/mcq-ba59a9ce44a01ad7c2566471/option/2@eb6d7e4f80f973122156f697f96fb37cb85a83b86970d409ef539e2bdb7cfc9e": {
+      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "ניצולי השואה מבוגרים יותר מכלל אוכלוסיית",
+      "sha256": "ec6b536480fb922014dd6e6a5a161f72e3b10e8d38dfe44517b87c75730677b3"
+    },
+    "question/mcq-09467962fb342d44fd6b55fc/opening@c8c50a7318d9a6509b3d0b0132625c1dd25d87265f737370a8b68f68d329fc98": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
+      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+          "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+        },
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "א1 הנוטה למות תוך איזון ראוי",
+          "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b"
+        }
+      ]
+    },
+    "question/mcq-34851c7f12c60ea021445215/option/0@a9e8a858142a4c33623a019829ae54fca8088a943b98dbfe1e0304c8f56d5f66": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-f6c1d45922e1027bb5ab4324/option/0@c2fcdf03c22e68843820f2fb61dfa0de5c87abe2b2f43210778e2f3f60ea4896": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
+    },
+    "question/mcq-4f69e7c2f0d4c3517a8f1e6b/option/3@90e7e11b691cf30c9556e055840176729f6a469954091b1f2d5980a9f5bcd9d6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784"
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/option/3@74d2de1e871861fe55ecffab16a5bf7b316b9beb9312818ce3db21e2f26c7cd7": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "also": [
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "ב מתקיים בו אחד או יותר",
+          "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83"
+        },
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "3 הוא מתהלך בקושי רק עקב",
+          "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+        }
+      ]
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/2@049564cc02b06d7b48ce6bb6c8ae6f2571e6f0edc57d0069ef6f0186840385e7": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 136",
+      "firstSix": "שיעור המוגבלים בהליכה או בעלייה במדרגות",
+      "sha256": "54168c75e1946192aebbe8f00364aced209317c07f46c56bc50d1c5381ef4273"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/0@2d32061de14881a10e17a9449090c9822540b7c47179549a41c129f680237fe5": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 292",
+      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+    },
+    "question/mcq-34851c7f12c60ea021445215/option/0@0c0d0c5cbdff92a16c3bdcf679627494da27ead09a016c996b36400f70613f9f": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/option/1@2b3da406dc584712d9a8ed4157d5cb6bd5acad2f04266f7f15f9289fc6cada36": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-34851c7f12c60ea021445215/option/0@39b9a7bd0152493a68b652ae2f9a58919ff26984f5669f193672d27ef2c1099d": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "היה הממנה אדם שאינו מסוגל להבין",
+      "sha256": "bdcf5ac9849b689d7d90bba0af55c3d8979105016ae2be413acbfa6b0b8be32f",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+          "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8"
+        }
+      ]
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/option/2@3785ea109a1b073832f6c8f03bafc38cfa4df9e48b1b9023845e613e2180b2cc": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "היה הממנה אדם שאינו מסוגל להבין",
+      "sha256": "bdcf5ac9849b689d7d90bba0af55c3d8979105016ae2be413acbfa6b0b8be32f",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+          "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8"
+        }
+      ]
+    },
+    "question/mcq-5ad0bdc999886ea23dd577f8/option/0@0bf61d3625129d9b2935401f191f5ada06014e9f05beb8abce5a158ac30ade18": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Palliative טיפול מקל טיפול מקל פליאטיבי",
+      "sha256": "32f0074d65d6b1c0a4b688a4e421173e4c67969b14313d39d44ccc5e765cba38",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+          "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+        },
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+          "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+        }
+      ]
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/trap@fa9fb7cb0a526c04771c6b1ab869b6bfa6b29c2ae749cb65d6750384d951c8c4": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-dc794bb08255721e56f05ae8/option/1@eaf0fb2bf7156a666248bd00fab32d6d50ba10c93f6b0203eaf112553e16b3c4": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 179",
+      "firstSix": "מאפיינים בריאותיים של בני65 177 לוח",
+      "sha256": "8eec5af1afa424145f612aaa1fa1d7571f1c08864257509d684e574f2d143cf8"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/option/3@953c1180fde9b350aff79a74b81a16219f3a4805758ab9a914f6a59e8fbc4d84": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
+      "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670",
+      "also": [
+        {
+          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "של קופת החולים או מי שהוא",
+          "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc"
+        }
+      ]
+    },
+    "question/mcq-b548e0a478043a7ca7d21e89/option/2@1ee5886f51651cfce2225e8948bf25db22d78481698fe589b6a3b1d48697c854": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "חולים רופא אישי רופא שיש לו",
+          "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39"
+        },
+        {
+          "source": "guidelines/Israel-Official-Gazette-6628-dying-patient-regulations-Hebrew.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "חולה הנוטה למות הרוצה לקבל רק",
+          "sha256": "3c9b9eeaf13debc780f2c5f37f534902dc4e3f38936415644e68e382529e2e6f"
+        }
+      ]
+    },
+    "question/mcq-584efd4ae05bbe5c48d0409f/option/0@1c1315f1e19a5b6d1c7a7429b4eff3ed34b3193ff13305d618c52c74c8f75491": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "קוויםJמ נחיםJבשיקוליםJלמתןJשיקו ם א מצבJויציבותJרפואיתJ JJישקלוJהתוויותJנגדJJכבעיותJחריפותJחמורותJהמונעות",
+      "sha256": "2a7a92525a699a7a22abeb57d2e9636c99a3f4d9e541186a3348d0271793f3de"
+    },
+    "question/mcq-914ae4da60a23fa3609f9656/option/1@baa15843fd91bc8bae667364c8a419a97aa4813a64e7e2f2a1abe3f086d45e1f": {
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/option/0@cb05629cab2e17643f11c7dca8adb70bf26b2bccd2f2d5bbce455d5003e69033": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "also": [
+        {
+          "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "א33 אלא אם כן ראה כי",
+          "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189"
+        }
+      ]
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/option/3@7b616ae43ea1487daefb241a5260807b887c0bf5b3cde858e0ae75ea658c39cb": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "כאמור אין צורך להמתין לקבלת מסמך",
+      "sha256": "f876dadc88d99f639fadec1f4c79b52e0204994786d682eca519c12778c8c980"
+    },
+    "question/mcq-5ad0bdc999886ea23dd577f8/option/3@9a1219e0209ded0b06d2d55ee744db68b3b47a939b50e248cdba8cb2ccbbb838": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "חולים רופא אישי רופא שיש לו",
+          "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39"
+        }
+      ]
+    },
+    "question/mcq-1491a19270cfe5e385a4c663/option/3@a771ce13ba81df1b0562534e8d39f69076f9b8414c55ee0a5c17a26be3a312b5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+          "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e"
+        }
+      ]
+    },
+    "question/mcq-34851c7f12c60ea021445215/opening@c8f016815cade08bc42321c176b062128a9dd3f92c303be18b940b62a74babd8": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/current-practice@c8a20609855574d21b7bb9baa5982b728f8387d664807f95e4e9f6622342a782": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "לאחר 5 ימים יש לצרף אישור",
+      "sha256": "80700dfb72d744a4d56ebd9acee968213dd605735fa7f7a9be87f335e348ead4"
+    },
+    "question/mcq-34851c7f12c60ea021445215/current-practice@c8a20609855574d21b7bb9baa5982b728f8387d664807f95e4e9f6622342a782": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "לאחר 5 ימים יש לצרף אישור",
+      "sha256": "80700dfb72d744a4d56ebd9acee968213dd605735fa7f7a9be87f335e348ead4"
+    },
+    "question/mcq-46770db589a259ce0b35d4b0/current-practice@c8a20609855574d21b7bb9baa5982b728f8387d664807f95e4e9f6622342a782": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "לאחר 5 ימים יש לצרף אישור",
+      "sha256": "80700dfb72d744a4d56ebd9acee968213dd605735fa7f7a9be87f335e348ead4"
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/option/2@9d156ab7bbb828f56e3fafd4987dee985896304529b524c4a423882e25848732": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "לאחר 5 ימים יש לצרף אישור",
+      "sha256": "80700dfb72d744a4d56ebd9acee968213dd605735fa7f7a9be87f335e348ead4"
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/option/2@8ec075072674e76ad4f01865407de6ad56e5af46ef81bf96ebb61506b2665f43": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "לאחר 5 ימים יש לצרף אישור",
+      "sha256": "80700dfb72d744a4d56ebd9acee968213dd605735fa7f7a9be87f335e348ead4"
+    },
+    "question/mcq-e8ba38432f0a33923c977eb3/option/0@a5c693be4ea48db6f96f13cabd99201df97a80f897c30b684c7e3877f7077424": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "היה פקיד סעד סבור כי שלומו",
+      "sha256": "6473bfdcbc807479b1fd034c6cc6dfe972e1701f921f5a7e4d4d358889fb95ad"
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/option/1@42ce2e9aa8d66660e81a5b601f26b4442b3ced3937e0b52dc69ce26729eb0d32": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "שחרור הזקן מבית החולים יעשה בעצה",
+          "sha256": "3192daaf6ad1f282036e05db7072642e0315d89240a3cdc4cc218fdf51494b0f"
+        }
+      ]
+    },
+    "question/mcq-e9726c2e2313e5408517930a/option/3@90216b39881ffe2fd3ea16eae7791c85e00a808c8fd6c4ce36e35051b9a32b8f": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "JJההחלטהJעלJמתןJJשיקוםJויעדיו-JתיקבעJע יJרופאJמומחהJבגריאטר יה J אוJמומחהJ בשיקום",
+      "sha256": "da0c047e5f845e55a3d4ce36c58395148c0cb504afb5db7066d133e78f569beb"
+    },
+    "question/mcq-e5e171a0f9f64094a50ab544/option/1@3cb76223d62ebeafda38c7328aab287f5c781a3d5b89658d8312208b3184cb72": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 168",
+      "firstSix": "166 בני65 בישר אל 2024 לוח2.23",
+      "sha256": "4a9f11dc3ec9e200ea294e478f0486e8d5cf9b9f53359ed3c3d6a601f55e56ec",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 57",
+          "firstSix": "לפי תחזיות האוכלוסייה ה מבוססות על",
+          "sha256": "713ad8d1999bcdc4b0ee959080febb16d8638b4116d6d5cefddf407353db7b85"
+        }
+      ]
+    },
+    "question/mcq-fb612354b8ab97a21a687655/opening@dd03470567ed496046f3cdad2e480c7b481efaa1f440b55785053c3c47c0dba0": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "also": [
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+          "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+        }
+      ]
+    },
+    "question/mcq-ba59a9ce44a01ad7c2566471/opening@614fdd5e99409ff6131a98cf36a28a53a3334a345e313b7069e81b43232c9b3d": {
+      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "ניצולי השואה מבוגרים יותר מכלל אוכלוסיית",
+      "sha256": "ec6b536480fb922014dd6e6a5a161f72e3b10e8d38dfe44517b87c75730677b3"
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/current-practice@a5a35c9bc25594e9adab16772c25ab48383567a521c301951093b4c3289521ff": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "קבע רופא מומחה כאמור בסעיף קטן",
+      "sha256": "a780e7ccfd6067801bc4cef22abe406f28af37b41cfb415d4364fa59886baa5e",
+      "also": [
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "481 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "253b1f2f425f0eba1155d279599f1d38400a25974e9068275d57ca9a094cd901"
+        },
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "483 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "62f9b9305fcc573c9b4b6cddfee5d6f33d4c616c2821434176b9e1cad1e74ee4"
+        }
+      ]
+    },
+    "question/mcq-b68a3e95e9873facb2f5f6cc/option/3@ae5b47969f28c387fc91e618d3a3dcd76ac064748304251c94b2d8d5cf637ae2": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Jהטיפול J Jהשיקומי Jיינתן Jבפועל Jרק",
+      "sha256": "ea7070552ee52aaeadedada15bfdf89945787a98528ef8d3e4d3c2b3e0240539"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/current-practice@2a6a8c80a226ed46a774b26ac78fb171ed815610dc3db7b8299fcfc1ad5544b4": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אם קיים יופעל ייפוי הכוח תחילה",
+      "sha256": "a731f363c391a300116772f2bdbe1f8a780e8db51f1aad652815c502944c8de7",
+      "also": [
+        {
+          "source": "required-reading/7Temporarydecision.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "P.O.B 1176 9101002 Jerusalem Medical.directorate moh.gov.il",
+          "sha256": "70cfaa03e3ddeecdcf77a67baedb51503115896efc2ad330df99b28082429972"
+        }
+      ]
+    },
+    "question/mcq-4f69e7c2f0d4c3517a8f1e6b/option/3@7c50b3c08b758522d70878d4f4438e00af496c7ce5f0cf02951dd6514ee439b6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-971cda5e21170c33b0d0b53a/trap@e5d9185232fe9043215a770769c807705ba6f55e1fd8688760f5ed2b28e392d9": {
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/trap@2edf523af12756aabb9cc111cf8b96f2bdd6e4a1edd380d16a7ce50d5b2d72fa": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "א8 הנוטה למות אם נוכח כי",
+          "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+        }
+      ]
+    },
+    "question/mcq-5ad0bdc999886ea23dd577f8/option/0@5f2aff83dd403679c9a337ae9b442de338e3c7214cfff60ef36664a20300d0e5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א23 שניתן כדי להקל על כאבו",
+      "sha256": "84f4a8df29ee8432363db930f6adfaaee58c9c8d5092209a3b2b125f2eea46b7"
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/current-practice@57edfc41c9df012f54171886a1de877c2932fedca4250c0e507d01047527ec9c": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "קבע רופא מומחה כאמור בסעיף קטן",
+      "sha256": "a780e7ccfd6067801bc4cef22abe406f28af37b41cfb415d4364fa59886baa5e",
+      "also": [
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "אישור מקבל החלטות זמני יעמוד בתוקפו",
+          "sha256": "f861e7cca82b3a9fac42dbebdf59672db47e12fa1245e4b853891a5ce2078bee"
+        },
+        {
+          "source": "required-reading/7Temporarydecision.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "אבקש להביא לידיעתכם ב כי 15.01.2024",
+          "sha256": "582c57822831f4e0c3deb7db10f5431e8225e971bf64d2c1f44ae95582c9abb5"
+        }
+      ]
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/current-practice@30e72e4d3c9e6e7119ad4f1a17013372d3580dfca92c3c759191ac528608b002": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "483 ספר החוקיספז 9413 םיקוחה רספר",
+      "sha256": "62f9b9305fcc573c9b4b6cddfee5d6f33d4c616c2821434176b9e1cad1e74ee4",
+      "also": [
+        {
+          "source": "required-reading/7Temporarydecision.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "אבקש להביא לידיעתכם ב כי 15.01.2024",
+          "sha256": "582c57822831f4e0c3deb7db10f5431e8225e971bf64d2c1f44ae95582c9abb5"
+        },
+        {
+          "source": "required-reading/7Temporarydecision.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "אם קיים יופעל ייפוי הכוח תחילה",
+          "sha256": "a731f363c391a300116772f2bdbe1f8a780e8db51f1aad652815c502944c8de7"
+        }
+      ]
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/current-practice@9dabb7a5147bdcfa761c11e2c88fd8decfa369bd0b239fc47879c4577f0cfc11": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "עם זאת במקרים דחופים וחריגים בהם",
+      "sha256": "ec10a74c3b5f50bb2fd105cc8ddfccce29581e9ee68d837b2a332020660c5ef6",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "במקרים אלה על מיופה הכוח להציג",
+          "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
+        },
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: כותרת המכתב",
+          "firstSix": "ירושלים כ באב התשפ ג 7",
+          "sha256": "6fe33f4d1bf90dd70802bc813e0931a9fe12d312770fe86d526863ca34ef43c2"
+        }
+      ]
+    },
+    "question/mcq-34851c7f12c60ea021445215/current-practice@9dabb7a5147bdcfa761c11e2c88fd8decfa369bd0b239fc47879c4577f0cfc11": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "עם זאת במקרים דחופים וחריגים בהם",
+      "sha256": "ec10a74c3b5f50bb2fd105cc8ddfccce29581e9ee68d837b2a332020660c5ef6",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "במקרים אלה על מיופה הכוח להציג",
+          "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
+        },
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: כותרת המכתב",
+          "firstSix": "ירושלים כ באב התשפ ג 7",
+          "sha256": "6fe33f4d1bf90dd70802bc813e0931a9fe12d312770fe86d526863ca34ef43c2"
+        }
+      ]
+    },
+    "question/mcq-46770db589a259ce0b35d4b0/current-practice@9dabb7a5147bdcfa761c11e2c88fd8decfa369bd0b239fc47879c4577f0cfc11": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "עם זאת במקרים דחופים וחריגים בהם",
+      "sha256": "ec10a74c3b5f50bb2fd105cc8ddfccce29581e9ee68d837b2a332020660c5ef6",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "במקרים אלה על מיופה הכוח להציג",
+          "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
+        },
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: כותרת המכתב",
+          "firstSix": "ירושלים כ באב התשפ ג 7",
+          "sha256": "6fe33f4d1bf90dd70802bc813e0931a9fe12d312770fe86d526863ca34ef43c2"
+        }
+      ]
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/2@dcaf8f8f59bbf35e8633a8e2da719276f730d0897ab6d1188cf00ff3179f7d78": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 136",
+      "firstSix": "לפי נתוני הסקר החברתי ממוצע לשנים2020",
+      "sha256": "1132086c247b01dde91e7e9088269585a0e6040c1cc13f82f77b144a9c7c841e",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 136",
+          "firstSix": "שיעור המוגבלים בביצוע פעולות אלו עולה",
+          "sha256": "442a4086114ab5933b9390e8cc51954b2dbded6bad9ac1b801126b63936b234f"
+        }
+      ]
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/option/0@30b6b38cb94d306262842bdf8ea6a7b2389873ec690ba428e0c12eb9ce7add74": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ב דרגתJהתיפקודJהגופניJוהקוגנטיביJלפניJהארועJ JקיומןJשלJמגבל ותJקודמותJ בתפקודJJאינוJמהווהJהתוויתJנגדJלשיקום JJ",
+      "sha256": "f8763761cdcfce4ee280672562fcf0d70df636e6b5958c6ad0399d2873c59c46"
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/opening@ac35a685dd0eb900d854436c181afc60b114508b061e69d6ae19ead8da796ab4": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 136",
+      "firstSix": "שיעור המוגבלים בהליכה או בעלייה במדרגות",
+      "sha256": "54168c75e1946192aebbe8f00364aced209317c07f46c56bc50d1c5381ef4273",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 136",
+          "firstSix": "לפי נתוני הסקר החברתי ממוצע לשנים2020",
+          "sha256": "1132086c247b01dde91e7e9088269585a0e6040c1cc13f82f77b144a9c7c841e"
+        }
+      ]
+    },
+    "question/mcq-46770db589a259ce0b35d4b0/trap@499bdd883ef25400ebc2355f10a0ca154ac24a0171ca2299a9a70a2795e43dee": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-180704b480f1812b1672abc2/option/1@5c0a449cd271d548e26d4dbbc446956373a7518ba5296ead09210d8511daadce": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 134",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 134",
+          "firstSix": "כלומר א י שה שהגיעה לגיל65",
+          "sha256": "ba5963a6dcc48f524834ada2fb2fea1988114ffb7b169d36498068d2ec5531ed"
+        }
+      ]
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/option/3@19f53c5b57b646e9a84392bf7596a67a31e4bc2b90b88fda1a09f7d56b8a7ab4": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "also": [
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "2 אין לו שליטה על הסוגרים",
+          "sha256": "0833f986acdc672fda1eeb3dd8c00a08997462fcc551f41f1a4314957dcd66ba"
+        },
+        {
+          "source": "law/ng-0-2-1.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "3 הוא מתהלך בקושי רק עקב",
+          "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+        }
+      ]
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/option/1@e628720710ac56bfc8b1af8630efd7be421a0a2a6e2c6b1638aebb0015a65932": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-a5af01dd00d786e51c85ce5b/option/1@617cdf774154871d5704af1ff9ab8e388c4891de5d53b8f229c780e08361d1b2": {
+      "source": "guidelines/Israel-Official-Gazette-6628-dying-patient-regulations-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "סייג לאדם קרוב.13 לא יראו אדם",
+      "sha256": "4275acfa6382b08e635cf7eed515d080fc3fd6c866ff1402ffa4ecea92988de7"
+    },
+    "question/mcq-e8ba38432f0a33923c977eb3/option/0@942dbaff46aeefd8ccd365ca91f1c9b041d784ac1f489d4c31ff6b2ae03198e1": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "נמנעים ללא סיבה סבירה מלמלא את",
+      "sha256": "636cbd0b75d9068b6cb903adaae13356ef1859d0eee5c176818527bfa8e30059",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "כאשר הפגיעה בחסר ישע היא על",
+          "sha256": "ff92dc0ab830a31215fad87fab7281a7f8f55f0fb655e7c01660482cd763cc79"
+        },
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "זקן שקיים לגביו חשד כי הוא",
+          "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0"
+        }
+      ]
+    },
+    "question/mcq-265a3f4cda33cedc748cb1e7/current-practice@8e2bc362561e33380332511ac49388ccb5a124b849b5917d8f4f5184aca959ff": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 266",
+      "firstSix": "עקב כך ישנה ירידה מאז2019 במספר",
+      "sha256": "b82d2a013430e35245b2596562e85855312269a6b578a3e3d15ff0eea442c4a6",
+      "also": [
+        {
+          "source": "law/shnaton-2025.pdf",
+          "locator": "PDF p. 266",
+          "firstSix": "בשנת2019 התפקיד שהיה למחלקות לשירותים חברתיים",
+          "sha256": "123898351793424c05c5cba95379d79469ecc1152cf743b78e01e6c32cced42f"
+        }
+      ]
+    },
+    "question/mcq-b68a3e95e9873facb2f5f6cc/trap@3ff8347d2da43b72e995a25b8547736fbd2a925fc2f39cbf35b8b209bec6c375": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "J J ב הגבלהJזמניתJJכגוןJהנחיהJלעיכובJדריכהJלמשלJלאחרJהתערבותJכירורגית JJ JJJJJלא",
+      "sha256": "c0c6385d16dea0ec6facf2ce7f5823c8cda1857f3cf4723957d16516daa47cc9"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/trap@803bd5ec994c965c9ed4b964156bcec399837d8add72331638086b161ec406d8": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "also": [
+        {
+          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+          "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8"
+        }
+      ]
+    },
+    "question/mcq-c67df43fb4f95364375f911d/trap@37990548f5b446121981252a8fe81910e174529f8841a93464fa00bbe73b5f9f": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 169",
+      "firstSix": "מאפיינים בריאותיים של בני65 167 לוח2.24",
+      "sha256": "5a59668d6bbe01fc507fa8eb6a1dab2d055a2a63f3e8fd79aa2e95b369d25224"
+    },
+    "question/mcq-c96af8d727732c9078673e23/trap@8581db24a9ca7294d5755e969226030cfbba92f1769c7ef4fe03439edf24ec2a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+    },
+    "question/mcq-7425037b62dd263eb00a7790/trap@80692bced21c830f62fef2d6cc6157010302d8f743a633af8d6f06ef75c8fc94": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
+      "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2"
+    },
+    "question/mcq-b68a3e95e9873facb2f5f6cc/trap@05b3887538853a737c8c52cecb152b4574961498fcfda6d41318ed8b2dcf8005": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "לכלJמטופלJת יקבעJתכניתJטיפולJכוללנית JJ תכניתJהטיפולJתהיהJמשולבתJ אינטגרטיבית J",
+      "sha256": "5d1cc002bddc8f280eb758755022e434e6ff889f3a28517d04e3ce960ae31588",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "J J ב הגבלהJזמניתJJכגוןJהנחיהJלעיכובJדריכהJלמשלJלאחרJהתערבותJכירורגית JJ JJJJJלא",
+          "sha256": "c0c6385d16dea0ec6facf2ce7f5823c8cda1857f3cf4723957d16516daa47cc9"
+        }
+      ]
+    },
+    "question/mcq-30ca809d5327e7a3f40fa96f/trap@6e325694f57fb6565a88bd033bb9d079d436486332378e1d67ce7eed78cb1cd6": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-f6c1d45922e1027bb5ab4324/option/0@b2e894f8b7f2923eff0e8a41b9f2bb966166c97b060600d8a562929d6c12e6aa": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Jהטיפול J Jהשיקומי Jיינתן Jבפועל Jרק",
+      "sha256": "ea7070552ee52aaeadedada15bfdf89945787a98528ef8d3e4d3c2b3e0240539"
+    },
+    "question/mcq-ab246d8a80dcfd2a5a047994/option/0@00fc8f7ca967c4d54668824b13b13a860dcdb8f56b6fd8c0457907432a8ffba4": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "8 מטופל שיקומי מטופל הזקוק לטיפול",
+      "sha256": "981f87479963442129540be6324a2ed573ddb45bf1bc457ff0e0b142eff916c3"
+    },
+    "question/mcq-265a3f4cda33cedc748cb1e7/option/0@ac628b825a07f743c1d9998ca5c36d7b84a3842ee481a693ef02b773f8e175fa": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 266",
+      "firstSix": "אחוז בני65 הרשומים במחלקות לשירותים חברתיים",
+      "sha256": "780b01f8ee6bc0124cc6849bdc7cae435274fd64cf469bafd71af330186992e7",
+      "also": [
+        {
+          "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
+          "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3"
+        }
+      ]
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/option/3@55a8ccc59f54b2b03447f0c428e9a22baff97f51a25e45d252866f78583f4815": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 192",
+      "firstSix": "לפי הסקר החברתי ממוצע לשנים 2022-2020",
+      "sha256": "d600d24c08499417ded63e87a536097808d0bf7106065982edd9e9374fe5c784"
+    },
+    "question/mcq-6e0a38035542e644273558de/option/3@186afc692155b3d0d15e51ffb5f4d318ab7eb45efd58ff3d6eff6444267ec71e": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "firstSix": "מאז 1975 עלתה תוחלת החיים בישראל",
+      "sha256": "8f530f97f27181498dc30a45ec34a2754a2281e24ebec0803949ea28d733cead"
+    },
+    "question/mcq-5ad0bdc999886ea23dd577f8/option/3@0d8c106fab7809d87f4b42788ac38962d7fc84ee237cd69bdc3872131a737d27": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+          "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+        }
+      ]
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/option/3@e9bc7bf79a003d778aa69247f02f1ae98e4387f35954a1e1e937f3cf00e7e1b4": {
+      "source": "required-reading/11 Reportformformedical risktodriving.md",
+      "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+      "firstSix": "שבץ מוחי שיתוק חולשה קבועים בגפה/יים",
+      "sha256": "9f0efad62f6bebc16984d85b58f50d6dbfcc93155e1fc8672e1d3619c092ad01",
+      "also": [
+        {
+          "source": "required-reading/11 Reportformformedical risktodriving.md",
+          "locator": "section: טופס דיווח על מצב רפואי העלול לסכן בנהיגה (ייצוא טקסט מקובץ הסילבוס 11, docx)",
+          "firstSix": "Foot drop אחר פרט לחץ או",
+          "sha256": "324b76e8c7d824e1c8cb4e2f7cd7ca2b24923eadfac43b799393cba486bcf666"
+        }
+      ]
+    },
+    "question/mcq-c94fa29e4b2ba5f1c341cbc1/current-practice@a657381bf7e2b51fa489e91cb0700a9e85c7d6f42b431a9275a831e071283f32": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 127",
+      "firstSix": "מאפיינים דמוגרפיים של בני65 125 לוח1.42ב",
+      "sha256": "5ccfb1889c2b1dd16dd8f515e6a0b0a296885c9f8cdc9c76828757edcf88dfc6",
+      "also": [
+        {
+          "source": "law/shnaton-2025.pdf",
+          "locator": "PDF p. 51",
+          "firstSix": "כלומר אוכלוסיית בני65 עצמה הזדקנה אף",
+          "sha256": "a81aa752a41a3b7547eaab6c040c98fcd15356e75029fc5f63e45e3a618972f9"
+        }
+      ]
+    },
+    "question/mcq-5ad0bdc999886ea23dd577f8/option/3@da6c05bb5bcca71425b6b024f453d3c319f85919f8ab6f05b82b77dc37ddf268": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+          "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+        }
+      ]
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/trap@9d506e036b7729c2c56863379ef7d6e07dbb9bf5591d25d5a3c543f0967a6908": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 136",
+      "firstSix": "לפי נתוני הסקר החברתי ממוצע לשנים2020",
+      "sha256": "1132086c247b01dde91e7e9088269585a0e6040c1cc13f82f77b144a9c7c841e",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 192",
+          "firstSix": "לפי הסקר החברתי ממוצע לשנים 2022-2020",
+          "sha256": "d600d24c08499417ded63e87a536097808d0bf7106065982edd9e9374fe5c784"
+        }
+      ]
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/trap@f8694a354ad00d4a4c43d17c9d30c2bc707024c42bd150fda91bacb2edb0b543": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 274",
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "sha256": "e8c853fa05ac9b1a01edb432a629e98bf87cb5bb2469e995d658d3b41f813890"
+    },
+    "question/mcq-180704b480f1812b1672abc2/trap@47efb9f54ec22fd6ad0cad838d6ddbe40f1f90d9bbe7c0116336d4961cf2a7b8": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 140",
+      "firstSix": "138 בני65 בישר אל 2024 תוחלת",
+      "sha256": "1fc7d3a723e0a950eafa7fc6d8c5111653b3d77501ee962d2bfb8d64b4cd6f32",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 134",
+          "firstSix": "כלומר א י שה שהגיעה לגיל65",
+          "sha256": "ba5963a6dcc48f524834ada2fb2fea1988114ffb7b169d36498068d2ec5531ed"
+        },
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 134",
+          "firstSix": "בגיל75 תוחלת החיים לנשים היא13.7 שנים",
+          "sha256": "a90818131a95df2cbd94cbbb904225982632d7d74a5f8b02e31db0edc8e84a8f"
+        }
+      ]
+    },
+    "question/mcq-46770db589a259ce0b35d4b0/trap@0ad4d87e29897f583563554a67f3eea0813a58a8b3b2e4e74e0e4341448cc873": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+          "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+        }
+      ]
+    },
+    "question/mcq-265a3f4cda33cedc748cb1e7/trap@6624649c98ad5a42c188ee706a1a0ee8faf65a042f4d1b3873e6802a7fecd607": {
+      "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "מאז תחילת שנות השמונים של-במסגרת חוץ",
+      "sha256": "73b4c7625150ba2d9f877ffd26ec1e5d1fff0e9a959cab98cdff24c4799d05e3"
+    },
+    "question/mcq-53129c84f608ac807da5bc14/trap@d3820104d89e442daaf5db9ce23fd9a17a8acf0c4296be7cda6cfe3d4c66de70": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 224",
+      "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
+      "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 50",
+          "firstSix": "אוכלוסיית בני65 גדלה לא רק במונחים",
+          "sha256": "cb0e1d6f39206c8b69df748dae2f0b3bdc3b80ac0605f97a46539e198ae72fe1"
+        }
+      ]
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/trap@e564fc34951b7360979924a438b8b695f72d6d50eace469d82387fe659cc4cdf": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a"
+    },
+    "question/mcq-4f69e7c2f0d4c3517a8f1e6b/trap@91d492f0711e15fe876103b4b7cac943fd52ffa7c0f0c2c388cf7843bbc3cc64": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-f6c1d45922e1027bb5ab4324/trap@335f7fd95e5975b92524a67e31c3ec06226862073f052b8accdb0201d3231a47": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג.JJ הזנהJאנטראליתJJבאמצעותJזונדהJאוJגסטרוסטוםJאשרJלאJמונעתJאתJביצוע טיפולJשיקומיJאיננהJמהווהJהתוויתJנגדJלהפניהJלמסגרתJשיקומית",
+      "sha256": "1ab8c5016bfcc8bcebe50d16a89c193f70bb3b5a28d86d6be232c6a64c982673",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "5.3 JJמצביםJשאינםJמונעיםJואינםJJדוחיםJטיפולJשיקומי א.JJ פצעJלחץJJאשרJלאJמונעJאתJביצועJטיפולJשיקומיJאיננוJמהווהJהתוויתJנגד להפניהJלמסגרתJשיקומית",
+          "sha256": "8674781637d480038204e2a36402fd3ff7c0cde38e6585bd30a9d352113d2114"
+        }
+      ]
+    },
+    "question/mcq-971cda5e21170c33b0d0b53a/trap@cdac86e3a3e6119d9061a5ae4bb4d4cd9e00c253e7fd679daaad136d7a9a9a6c": {
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/trap@0bfcf08f6526936e4835199738fdba88f99efe25745ac288476758ebe2ab7cae": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-914ae4da60a23fa3609f9656/trap@e65470b5f449d1d96c6bde28003664e6f02627a54f86e81c7f360a82df413d2b": {
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-64017e896e68192670a11fe2/trap@c5fb25b8d4cfe5221f829ad6d33bafc9236c3466eb3a7a490210213d969c84fa": {
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-9356163afe4cd0cf36ad01a6/trap@780a03a2a53d1815a059f59e012c78f45167bb36c49835c74bb5c0ae21b3af18": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+          "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784"
+        }
+      ]
+    },
+    "question/mcq-6bdf0a9ecbc4429ad722fe0c/trap@739ba08b3822963a99ed9a9a73b711bae16947cbcc55274371032fc659f8e030": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 160",
+      "firstSix": "158 בני65 בישר אל 2024 לוח2.16",
+      "sha256": "ed5a01e55981846bf8d32686f644ae59bf5f259838b8c7b3e1cc1870c7856892"
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/current-practice@36d0d682da78114520ff3877d782ca088b6a325a7d34990e84c86c2588dc092e": {
+      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ספר החוקיספז 9413 םיקוחה רספר ס",
+      "sha256": "a014eab307935639a4c1c89d440bdddd038df2dd1630ca4a95dfe8b6196447a2",
+      "also": [
+        {
+          "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "481 ספר החוקיספז 9413 םיקוחה רספר",
+          "sha256": "253b1f2f425f0eba1155d279599f1d38400a25974e9068275d57ca9a094cd901"
+        }
+      ]
+    },
+    "question/mcq-1491a19270cfe5e385a4c663/option/3@d3400f5707c06a139119388bd84b371cb091962e9a8f2dbbf6d060a1fa528e55": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+          "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e"
+        }
+      ]
+    },
+    "question/mcq-914ae4da60a23fa3609f9656/option/1@2b923d388095c0ad62704099884e175c8acdf0436ba4815359649d4d131b509c": {
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "במקרים Jבהם Jיוגדר Jמטופל J J",
+      "sha256": "9e9c89e04962516b558916256b1f7b0f6b650614a554a9a6aab48f711701272f",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "J Jסמכויות J JJ ה סמכוי",
+          "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+        }
+      ]
+    },
+    "question/mcq-4f69e7c2f0d4c3517a8f1e6b/option/3@fba10f76cabfe8b3d1376d986e1048c2035bade53de264cac832ec19a41f6705": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+          "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+        }
+      ]
+    },
+    "question/mcq-265a3f4cda33cedc748cb1e7/current-practice@663a689d67c74c02eaad6947d8447173ab0e8884d5e57a1d20cfa37cf7938f80": {
+      "source": "guidelines/Israel-official-btl-annual-report-2025-ltc-insurance-20261226.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "המשך7 לוח2025 בדצמבר29.6 ול2024 בדצמבר29.1 בהדרגה",
+      "sha256": "1f25c4a2b570c24e6b8634601bbdb07a914ba1802d79d605e715499f0a259d1d",
+      "also": [
+        {
+          "source": "guidelines/Israel-official-btl-annual-report-2025-ltc-insurance-20261226.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "2025-2015 זכאים לגמלת סיעוד ושיעורם בכלל",
+          "sha256": "2e2f17037b177c0501745fdf1a984cf13583134e823e4f39e45781ca1d50842a"
+        }
+      ]
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/2@0d33950dc0bc2b6b280e0a3c44efa1040964d4d09d266bf78970e7bca65302d8": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 160",
+      "firstSix": "158 בני65 בישר אל 2024 לוח2.16",
+      "sha256": "ed5a01e55981846bf8d32686f644ae59bf5f259838b8c7b3e1cc1870c7856892",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 136",
+          "firstSix": "לפי נתוני הסקר החברתי ממוצע לשנים2020",
+          "sha256": "1132086c247b01dde91e7e9088269585a0e6040c1cc13f82f77b144a9c7c841e"
+        }
+      ]
+    },
+    "question/mcq-dc794bb08255721e56f05ae8/option/2@72da519afb4568308df19923251386a4792b58e4c8ceaad624d30aa3088728a6": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 320",
+      "firstSix": "318 בני65 בישראל 2024 לוח27 4",
+      "sha256": "34fd3f4e389a10db178f547191003c545345c85febb1cae775a433bdebe08752"
+    },
+    "question/mcq-6e0a38035542e644273558de/option/1@ae45d08038a2237262f63365db0fad97c1c1657c901bec2372fe7f3f9c46aa02": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "firstSix": "מאז 1975 עלתה תוחלת החיים בישראל",
+      "sha256": "8f530f97f27181498dc30a45ec34a2754a2281e24ebec0803949ea28d733cead"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/current-practice@242fd71f1d245a2c6b7395daf13b5903f07338a00f2afb1b3eee3346787f9ca1": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "אבקש להביא לידיעתכם ב כי 15.01.2024",
+      "sha256": "582c57822831f4e0c3deb7db10f5431e8225e971bf64d2c1f44ae95582c9abb5",
+      "also": [
+        {
+          "source": "required-reading/7Temporarydecision.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "תיקון החוק נועד לתת חלופה לפניה",
+          "sha256": "2720b281eb1675587e660026bb1e3a49c52f4a390881ebd7ae46cfccbc020f73"
+        }
+      ]
+    },
+    "question/mcq-e72e8a76b8db84bd613defc5/current-practice@3bbf657e1597f2f0162026d5f549730312eeb2c28ab8198e75686dff790a7a76": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "כאמור אין צורך להמתין לקבלת מסמך",
+      "sha256": "f876dadc88d99f639fadec1f4c79b52e0204994786d682eca519c12778c8c980",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: גוף המכתב",
+          "firstSix": "עם זאת במקרים דחופים וחריגים בהם",
+          "sha256": "ec10a74c3b5f50bb2fd105cc8ddfccce29581e9ee68d837b2a332020660c5ef6"
+        }
+      ]
+    },
+    "question/mcq-2420c29631c2ef60e0dcfac5/current-practice@ff8f9c6598aba21826fede2a34a2951a69f024082fe5cda23e151b8cb33e2fd1": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "עם זאת במקרים דחופים וחריגים בהם",
+      "sha256": "ec10a74c3b5f50bb2fd105cc8ddfccce29581e9ee68d837b2a332020660c5ef6",
+      "also": [
+        {
+          "source": "required-reading/6Activating.md",
+          "locator": "section: כותרת המכתב",
+          "firstSix": "ירושלים כ באב התשפ ג 7",
+          "sha256": "6fe33f4d1bf90dd70802bc813e0931a9fe12d312770fe86d526863ca34ef43c2"
+        }
+      ]
     }
   },
   "corrections": {
@@ -467641,8 +469627,8 @@
       "change": "61e1869ed02135a47a48e04f214bfdcef8a1be9819b2715716d87add599a2c5c"
     },
     "question/mcq-09467962fb342d44fd6b55fc": {
-      "issue": "LW002",
-      "change": "99e32d7b4c1ed0155a86d3c51ba92c0cf50c512c80c5febd0e0640db2a5bd502"
+      "issue": "law-2612/slaw2/mcq-09467962fb342d44fd6b55fc",
+      "change": "be0360c9429e717736e3decb8954d322446d5867cf65e636806dc208a722147f"
     },
     "question/mcq-0947b48e79a07efcdf863ce7": {
       "issue": "leftovers-2412/mcq-0947b48e79a07efcdf863ce7",
@@ -468689,8 +470675,8 @@
       "change": "4132f8cd3903f784ad2064a5858dd51be3ba3889fd2bcadbaedad4173fe7f1fd"
     },
     "question/mcq-1491a19270cfe5e385a4c663": {
-      "issue": "LW002",
-      "change": "003b77be46cb6a87c7395b482daf53af4bcda894325613b227d5755240ee028b"
+      "issue": "law-2612/slaw2/mcq-1491a19270cfe5e385a4c663",
+      "change": "1afc51c0980a29c5cb28f1ec25b47aacc36ca98e02d188b13ba05c2e13b40898"
     },
     "question/mcq-14a74b272deb47e84ad4ed44": {
       "issue": "explanation-contrast",
@@ -468953,8 +470939,8 @@
       "change": "85f7276efb5afdafbb9320a53ec2ef040bb99540b1b9f1bebdff25286a671198"
     },
     "question/mcq-180704b480f1812b1672abc2": {
-      "issue": "LW002",
-      "change": "7c30526e4d738a49d75ae8cace86d0907e295732b448f7995c1633aee974b472"
+      "issue": "law-2612/slaw2/mcq-180704b480f1812b1672abc2",
+      "change": "3af5c745cdf24f2c49e6f476a2e52bff6de1dc45ece05dc6eb2c36d00c5f3468"
     },
     "question/mcq-18092a3abbfdda5f808f7057": {
       "issue": "lane-A/over-coverage-later",
@@ -470105,8 +472091,8 @@
       "change": "230469e9f9e51aa1eaff3fef72f898600dcaca60688a478f19a8e29dc8e34ddf"
     },
     "question/mcq-2420c29631c2ef60e0dcfac5": {
-      "issue": "LW002",
-      "change": "bd3410b45e20b225db873429d324fc0f347192067dc39fad70b287e2696fecb9"
+      "issue": "law-2612/slaw2/mcq-2420c29631c2ef60e0dcfac5",
+      "change": "16f639c68b6e29f8058ed2a20ad5db58af199c6e57d75e45f250921a5e1d60e7"
     },
     "question/mcq-2423d6b9a2333827a32b768a": {
       "issue": "parked-unchecked-16.12.2026",
@@ -470273,8 +472259,8 @@
       "change": "ee6b7e1fa40e25a7172f06e35ce49382112555d8deda6ab11f911a9d347c6249"
     },
     "question/mcq-265a3f4cda33cedc748cb1e7": {
-      "issue": "LW002",
-      "change": "f5f331dee1df2300bc702bbc42648d6910584c20dfef8881b698fde94b19a8b5"
+      "issue": "law-2612/slaw2/mcq-265a3f4cda33cedc748cb1e7",
+      "change": "853065d313e6d8d4adc88138d69b188f1600c4f1636b16b0a6cc43c05d5c8ef1"
     },
     "question/mcq-267d9e83001328d9cea1b4e3": {
       "issue": "meaning2-meaning2-b01-mcq-267d9e83001328d9cea1b4e3",
@@ -471225,8 +473211,8 @@
       "change": "7303123f493107c107bb5a28861690103b7f1536a62786d9a54de17352b0707a"
     },
     "question/mcq-30ca809d5327e7a3f40fa96f": {
-      "issue": "C40",
-      "change": "7ba5dc3fb6249ad86e34569afed74a6f170217a9b75995c8b5c6e0c482c92300"
+      "issue": "law-2612/slaw2/mcq-30ca809d5327e7a3f40fa96f",
+      "change": "b868ae686dd1e0d42666dac4b3f651b82f621b072a5de1ac6a502236ae8d3bcb"
     },
     "question/mcq-30d222e604f14f9fad784550": {
       "issue": "parked-unchecked-16.12.2026",
@@ -471553,12 +473539,12 @@
       "change": "371c8f1d941825d6827231fcfe6988841694be43de2542f2a27b0c44b2209c44"
     },
     "question/mcq-347194b95c71c6d4fcbb34f4": {
-      "issue": "LW002",
-      "change": "d5fb03abdb44ce8715ba400354f8643c86a587a8f88eea38ad33723475de8d72"
+      "issue": "law-2612/slaw2/mcq-347194b95c71c6d4fcbb34f4",
+      "change": "5dd0cb78e8f92be0ebd32b96e98fce9aff7115ae606a0da4e066c6206e1b4319"
     },
     "question/mcq-34851c7f12c60ea021445215": {
-      "change": "efb37312c8ead7a1075f861265abe7c0d025e7b124fee376bd73d678f71c7cec",
-      "issue": "EA001"
+      "issue": "law-2612/slaw2/mcq-34851c7f12c60ea021445215",
+      "change": "d7a780f367d5133dc17feb41b7014fb219cc426d0208ed38f1865c293754f43f"
     },
     "question/mcq-348866d453c07503db9bd9e7": {
       "issue": "explanation-contrast",
@@ -473209,8 +475195,8 @@
       "change": "f5d2a04abaadc82877b83a7c2f1cbe5b1cf52f8f3f7e58390a7ec5171cab2ba3"
     },
     "question/mcq-46770db589a259ce0b35d4b0": {
-      "issue": "C40",
-      "change": "a2d0c396d8458a9c9f283e4c9820e5437f9f3e8378a8bbf697eb9e3e1a297dc7"
+      "issue": "law-2612/slaw2/mcq-46770db589a259ce0b35d4b0",
+      "change": "7be368a635490cb0591f5da494e65ffd8200758b31c3e807d4c70f286bd04998"
     },
     "question/mcq-469cc8826e6f0e8d2e6fdc6f": {
       "issue": "explanation-contrast",
@@ -473969,8 +475955,8 @@
       "change": "ecdf394f6f2f219969971c5ba0c6f0db97e25b595d8bf36efdd9b60b2eebccd7"
     },
     "question/mcq-4f69e7c2f0d4c3517a8f1e6b": {
-      "issue": "C40",
-      "change": "c351d56845a7138ed791e65bc13d9dade88df21e4103ef73b3ac7d13ec1774fc"
+      "issue": "law-2612/slaw2/mcq-4f69e7c2f0d4c3517a8f1e6b",
+      "change": "de4f7c1bf0cc4348a16025d68c0dac630d5cfcd2b23102c44b66ee56d20df079"
     },
     "question/mcq-4f72edde12c83ecaea816428": {
       "issue": "official-explanation",
@@ -474333,8 +476319,8 @@
       "change": "a1caf9feed62b2b78e0e2cc57884ac135685e5dbad85948bc7bf33ec7dcbaff3"
     },
     "question/mcq-53129c84f608ac807da5bc14": {
-      "issue": "LW002",
-      "change": "534372ffab173fdf8171925d0282f2027fbf25dda80a01f42d0356405b222f80"
+      "issue": "law-2612/slaw2/mcq-53129c84f608ac807da5bc14",
+      "change": "4077c22d1408af92be8f191315ad04adc2e5f952aaabfe145d0ce6b7fe5e9e97"
     },
     "question/mcq-531c47b20663cad65778d880": {
       "issue": "explanation-contrast",
@@ -474913,8 +476899,8 @@
       "change": "fde4f5b20587308b9b12138e5b679fb576416b7aa807d9eb27637454af7882bf"
     },
     "question/mcq-584efd4ae05bbe5c48d0409f": {
-      "issue": "LW002",
-      "change": "82bef536557bb6701e25a4a056af47dc64220d83616febb7216173ad1d7334f4"
+      "issue": "law-2612/slaw2/mcq-584efd4ae05bbe5c48d0409f",
+      "change": "f44e2dd3317964dca9948e589aa42595695c99d4a2b91278b24b1166c95a2846"
     },
     "question/mcq-585dce5f558f15f19ec19ad6": {
       "issue": "parked-unchecked-16.12.2026",
@@ -475109,8 +477095,8 @@
       "change": "a0a5b022c52db4dbf470a20db7e58b94ce866186b4e9b6d362bf00aaa9eaab7c"
     },
     "question/mcq-5ad0bdc999886ea23dd577f8": {
-      "issue": "LW002",
-      "change": "1d048c1bae91f358f601584308a9e80be06aeb9b6b7475fa05089265e5800896"
+      "issue": "law-2612/slaw2/mcq-5ad0bdc999886ea23dd577f8",
+      "change": "e3e13bfe8fe601686916ae0c6a5922020a4c534496d6f1f86a8f695f84a908d6"
     },
     "question/mcq-5aeaddbf5094f41e25dc455f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -475913,8 +477899,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-632ba530eb4611e16d60adfe": {
-      "issue": "LW002",
-      "change": "e494eb25d4e4fe72e62c1f7797a11a1d479af573047223c3337583ac48b67b50"
+      "issue": "law-2612/slaw2/mcq-632ba530eb4611e16d60adfe",
+      "change": "83ad5cdc3803044660f57f46e379fe647df6d7747d17c98b64b99d2535b91090"
     },
     "question/mcq-6334045bcaf8296d2a9bfc3f": {
       "issue": "rewrite-17/continuity-and-home-care",
@@ -476005,8 +477991,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-64017e896e68192670a11fe2": {
-      "issue": "C40",
-      "change": "e6f840f2ecd5d724999195fc98ed9335a98f24d72b1c9000d1651927062ed1fd"
+      "issue": "law-2612/slaw2/mcq-64017e896e68192670a11fe2",
+      "change": "c89cbea0b9c7f48b0f6166e2e7b485510cf748fdef373f29adea261fd47390cf"
     },
     "question/mcq-64093ba091c33962019fbf0d": {
       "issue": "explanation-contrast",
@@ -476661,8 +478647,8 @@
       "change": "9c805aaca2445f25d24fecb9bb9145b9b6d8c2ce2871996d92eb90837a267a7f"
     },
     "question/mcq-6bdf0a9ecbc4429ad722fe0c": {
-      "issue": "LW002",
-      "change": "2b4ac05a95e04efb41ebd02be8a7cef073918f568d007bfa2a1c8708e8dbca08"
+      "issue": "law-2612/slaw2/mcq-6bdf0a9ecbc4429ad722fe0c",
+      "change": "16de44446e337c55591eb0f7af9c1bd9296e510b7527da506df06fefd48a6171"
     },
     "question/mcq-6be0a8f68c679f087329fc61": {
       "issue": "weakfix-batch02-mcq-6be0a8f68c679f087329fc61",
@@ -476993,8 +478979,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-6f21fad051c4bdf45e220b18": {
-      "issue": "LW002",
-      "change": "3447280f45f1e09c6fa5ddd697b6df25613092e547882463ffa79e450aa86f7c"
+      "issue": "law-2612/slaw2/mcq-6f21fad051c4bdf45e220b18",
+      "change": "8b5834b7f288c1ce62cd7801c358bf926bd6f7e9ceabf61b0078bfef9d1bcf3d"
     },
     "question/mcq-6f26d4d5add36217683324a6": {
       "issue": "parked-unchecked-16.12.2026",
@@ -477433,8 +479419,8 @@
       "change": "72be2804b94de519eb9e9f7ac99b2d0826d1c0943c064cb35285ca76c0fb5129"
     },
     "question/mcq-7425037b62dd263eb00a7790": {
-      "issue": "LW002",
-      "change": "54a08a01593da192a2eb71cfd43adbed8d5270d6b1c73aaef570f4447ed2e5a2"
+      "issue": "law-2612/slaw2/mcq-7425037b62dd263eb00a7790",
+      "change": "23211f3ca6c0a2521e37dd796d0b04a8eba5f1f7b8e0cd0183efc90bba10b252"
     },
     "question/mcq-7429de155600329a3c637350": {
       "issue": "explanation-contrast",
@@ -478153,8 +480139,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-7bd5c333fb742a1192c41f33": {
-      "issue": "LW002",
-      "change": "e4d362b81edad61c782b86d8388542c6d28d74b41a153156c983e9c8d10a86ef"
+      "issue": "law-2612/slaw2/mcq-7bd5c333fb742a1192c41f33",
+      "change": "93dd89cac23696c06f579e7e4b4a027e64f52d9b19f18210ad1b6ce036a9c6b3"
     },
     "question/mcq-7bd72047163aac5d9879301c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -479677,8 +481663,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-8ceb825522dee040d6bc0a79": {
-      "issue": "LW002",
-      "change": "d7a3af2c7332e7c702f809df749c9b292cf24e001055b0f4bb2fa65f8f161a2a"
+      "issue": "law-2612/slaw2/mcq-8ceb825522dee040d6bc0a79",
+      "change": "10f81797ca14b8d0ebb1bd1d6a3387674b04fd8bf38b2cb792a12e8b0abc775f"
     },
     "question/mcq-8cee10b8506b4b71e789a92f": {
       "issue": "C30",
@@ -480085,8 +482071,8 @@
       "change": "add8fcc1c53e4ee78bc1b34e4d07f95c4a61624d941405d396d625e58ac8abbf"
     },
     "question/mcq-914ae4da60a23fa3609f9656": {
-      "issue": "C40",
-      "change": "79eb1b6be0920d9f5d7484d7b46e970718e6fdce17a8a0452387edc2b07318c3"
+      "issue": "law-2612/slaw2/mcq-914ae4da60a23fa3609f9656",
+      "change": "88a173e1611f687f4087232ef15df4707d5f1f4052a487d112ccc5ebaec5062d"
     },
     "question/mcq-914b9824d5bc55319d1431a0": {
       "issue": "parked-unchecked-16.12.2026",
@@ -480149,8 +482135,8 @@
       "change": "7da4140b0f299cf6ab67383ec58ffaa9b55a4c2293f4d1848fb0ead1cafeea0a"
     },
     "question/mcq-92187e5ab10d4fe7ecd14771": {
-      "issue": "LW002",
-      "change": "a53323025dcac12af34f8e35627ad8d6e376dbd41ecd3909ebbec4241973a6d5"
+      "issue": "law-2612/slaw2/mcq-92187e5ab10d4fe7ecd14771",
+      "change": "12e3ef6a312193e58503233b3ec76f6c23189fd3fda184388341a90d926975d4"
     },
     "question/mcq-923d2ebf3ddbd5998c170229": {
       "issue": "explanation-contrast",
@@ -480289,8 +482275,8 @@
       "change": "29f2e80e637a733f313295b41c0e75c2951bc14d3be8442941fe4d95632b0e98"
     },
     "question/mcq-9356163afe4cd0cf36ad01a6": {
-      "issue": "C40",
-      "change": "89e6aa08af948b7227f0177f237a3f7df6db52a517e3b86924e70cfa17c533d7"
+      "issue": "law-2612/slaw2/mcq-9356163afe4cd0cf36ad01a6",
+      "change": "1bf9a70006017a769975f1bb1e9c1504819e2d1e6380ce66a8602b2964be558d"
     },
     "question/mcq-9362dd733db7c14016870170": {
       "issue": "parked-unchecked-16.12.2026",
@@ -480665,8 +482651,8 @@
       "issue": "HS023"
     },
     "question/mcq-971cda5e21170c33b0d0b53a": {
-      "issue": "LW002",
-      "change": "3d2dd50b2ad6cf9c9df34c7939fb2b0688fdda30a900b12fde03109c1c194d96"
+      "issue": "law-2612/slaw2/mcq-971cda5e21170c33b0d0b53a",
+      "change": "edf96ee94695430cbe1d99ec3db9e8fad8786ae06a23594d567ed0d6b02610e1"
     },
     "question/mcq-9724ab48ce97d30511553d4f": {
       "change": "ac49a3078564b268d499c7227f4f9efc888cfa7942292601550b57adcd8e92ef",
@@ -481905,8 +483891,8 @@
       "change": "6a1dbd12a08b8322f86d470e84a0442db98091b792a9d4de7ca716b8b1580a57"
     },
     "question/mcq-a5af01dd00d786e51c85ce5b": {
-      "issue": "LW002",
-      "change": "52eb01f46c0ec0bedfe55c86cd47bb57532c574279b80505b416f2541b33ff9c"
+      "issue": "law-2612/slaw2/mcq-a5af01dd00d786e51c85ce5b",
+      "change": "c90c56a223540022e5b3b84d3d499e91a46eb8afdc7d58c4b53c2004224c53e8"
     },
     "question/mcq-a5c0edf139322b772aaafd82": {
       "change": "3224d441690e10ee1d049884feca3e49038a3500832a8b3c85d949beb8ed24b3",
@@ -482381,8 +484367,8 @@
       "change": "91ddb9871433036318034d7f7c03027de6af479b5127f508d37e7419f6386431"
     },
     "question/mcq-ab246d8a80dcfd2a5a047994": {
-      "issue": "explanation-contrast",
-      "change": "19b3d0ef3e4785307b346d6efb4d8326f0f2e841d41f8abdd94cca88ab4c9135"
+      "issue": "law-2612/slaw2/mcq-ab246d8a80dcfd2a5a047994",
+      "change": "ce4a1047b544c00bcc8a891c7b133809417ced4250197ecf3af994a577dd8975"
     },
     "question/mcq-ab31ff6965b36712559c3147": {
       "issue": "explanation-contrast",
@@ -482833,8 +484819,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-b057a2ce63d661c48b469edf": {
-      "issue": "LW002",
-      "change": "a145cc28d109f9721928dfa44dc4f5e712f086b3e60387cfaf80a343fb08a762"
+      "issue": "law-2612/slaw2/mcq-b057a2ce63d661c48b469edf",
+      "change": "a6c0e05a6433ca95dbecb4dfa64d6d1a0b3a7658ba03098ee17ac76f958b7a5d"
     },
     "question/mcq-b05da4df5691426eedd44d74": {
       "change": "ba4dd40b132c640d6318ad715c3b72fbd0392ebabae15d090965933243e3997c",
@@ -483213,8 +485199,8 @@
       "change": "e053766a3526c00780016022c88fc475a28edf201b1420a48213e8dd989bca26"
     },
     "question/mcq-b548e0a478043a7ca7d21e89": {
-      "issue": "LW002",
-      "change": "1063c4b30a3d392ec40da58f70bb72018d8dad38dde0052b69860a5df17d2bae"
+      "issue": "law-2612/slaw2/mcq-b548e0a478043a7ca7d21e89",
+      "change": "4bf61c5dc736f5a6da3c766d681c000deee16f91d7629dd21fb677c162af60f3"
     },
     "question/mcq-b553d313d7e492f4d6447c08": {
       "issue": "explanation-contrast",
@@ -483301,8 +485287,8 @@
       "change": "a40c37644e0e09b61bc9fdd92b8a733bf37feefc10a7f2b3db7dcbd6eed5f1d1"
     },
     "question/mcq-b68a3e95e9873facb2f5f6cc": {
-      "issue": "LW002",
-      "change": "0941af0496003253d6e4c174396b84d2543034d1321891d3f6645201d4267385"
+      "issue": "law-2612/slaw2/mcq-b68a3e95e9873facb2f5f6cc",
+      "change": "e7fee66afcd41ef814c61926d36a338c764e7726bdd48873fcfadbd2f52ca5fe"
     },
     "question/mcq-b6931bbcf22032132037ce77": {
       "issue": "lost-facts-2612/mcq-b6931bbcf22032132037ce77",
@@ -483685,8 +485671,8 @@
       "change": "454fecf4ee9cee855f35409e433444af913dada37cf9eb20a5ca7babb2bfc2dd"
     },
     "question/mcq-ba59a9ce44a01ad7c2566471": {
-      "issue": "LW002",
-      "change": "7545aadaa91d02934db249c6042a3f09e43cb49339d91f0721e614dfbf68f12f"
+      "issue": "law-2612/slaw2/mcq-ba59a9ce44a01ad7c2566471",
+      "change": "d99bb9dc307c05675216aabd48945566a438cd40d5781a6b5f617d872143c05a"
     },
     "question/mcq-ba5ea5f9914ded295291e8be": {
       "issue": "cover-15/clinical-decision-mcq-ba5ea5f9914ded295291e8be",
@@ -484689,8 +486675,8 @@
       "change": "a3c7d9af306675e94c03db5d76cbfebfa9547c43686c3f00d18f6946efc8545a"
     },
     "question/mcq-c67df43fb4f95364375f911d": {
-      "issue": "LW002",
-      "change": "d11751e5d46a3e51c5679c4474e7abb87cd2a011a30f84b1f242f6397489698e"
+      "issue": "law-2612/slaw2/mcq-c67df43fb4f95364375f911d",
+      "change": "6483530a62f017a13db4d9be95232ce4b3d48124e9d78ded4f9ba43ba85e964a"
     },
     "question/mcq-c6818d990da1a7ac4b1db4da": {
       "issue": "official-explanation",
@@ -484905,8 +486891,8 @@
       "change": "ee8a68405ff5e31b467ffc12c8338cc98d2aecb2a1a20ae256a61590b5198125"
     },
     "question/mcq-c94fa29e4b2ba5f1c341cbc1": {
-      "issue": "LW002",
-      "change": "1555ffbd130971a445920db7dc8d6d8c38694581d15673630bc040329ebe8804"
+      "issue": "law-2612/slaw2/mcq-c94fa29e4b2ba5f1c341cbc1",
+      "change": "7c0972d1b2eca20581e909097ff1c8a9ecc9c8d81ebd13f2eb7738a79650364d"
     },
     "question/mcq-c958701b2b861c1d800d03b3": {
       "issue": "parked-unchecked-16.12.2026",
@@ -484933,8 +486919,8 @@
       "change": "9852e6af7f2fc945c5692203d9725d0605b4cde54c4a0ea3fab102e51de262dd"
     },
     "question/mcq-c96af8d727732c9078673e23": {
-      "issue": "LW002",
-      "change": "70aab90d1ddab7bb27aaf41e28b2778b6589bd47acabc765b135c371699ba95b"
+      "issue": "law-2612/slaw2/mcq-c96af8d727732c9078673e23",
+      "change": "1964f0e3bf2c77c1585843c0cb14451c4ec6163e523163569aa8edf9ab3c855f"
     },
     "question/mcq-c97d4d9e4b8d84832ba06d5f": {
       "issue": "explanation-contrast",
@@ -486597,8 +488583,8 @@
       "change": "a1320941a121c8e72fb42e2522558ceb8f7e55fe0f56b99cfdc09dd436a15c01"
     },
     "question/mcq-dc794bb08255721e56f05ae8": {
-      "issue": "LW002",
-      "change": "4c8f75bb75f1211dcef44a1e8618421ba39cbb4c118fb31d4e052a93f80a6f1d"
+      "issue": "law-2612/slaw2/mcq-dc794bb08255721e56f05ae8",
+      "change": "02c01db893cbd4b4811b4f87ed7d0e0863f4e56848e64e6f936e3c685225735f"
     },
     "question/mcq-dc7ff82449b55e43a32f82c6": {
       "issue": "explanation-contrast",
@@ -487477,8 +489463,8 @@
       "change": "ddc586b8a39f21e9cbb758b9dbdda9307ed3323fd084bf42be9b9076c3357daa"
     },
     "question/mcq-e5e171a0f9f64094a50ab544": {
-      "issue": "LW002",
-      "change": "2d3528ba15aeafc870dc66cc327f1ad1fa3c9eff0c64ddfee349bf0e031af7a5"
+      "issue": "law-2612/slaw2/mcq-e5e171a0f9f64094a50ab544",
+      "change": "17169a418b6050790fb125a7ca2a18ae4ba305ff6343277c766e97791467fdde"
     },
     "question/mcq-e5e7997b7d4c88362701d121": {
       "issue": "fixleft-fixleft-b02-rows101-200-mcq-e5e7997b7d4c88362701d121",
@@ -487609,8 +489595,8 @@
       "change": "e29f5d4396ca30f00162d19b15832a37c8b74aafc2e154a44539d90379911dd9"
     },
     "question/mcq-e72e8a76b8db84bd613defc5": {
-      "issue": "LW002",
-      "change": "536271495e5a19d4c4db03e6f05b5c962b74d0ebd14d8e004f788727349f2622"
+      "issue": "law-2612/slaw2/mcq-e72e8a76b8db84bd613defc5",
+      "change": "063be4d51c47628b48beded2dcab89f0a31f2cc5cdb3e051ace7c28f680d4f2f"
     },
     "question/mcq-e730a75437c9411562ba98b7": {
       "change": "7a91c4adb197eae1961774cb1ab5dbf24f88d4ad110a90c388379e7b8ac88505",
@@ -487753,8 +489739,8 @@
       "change": "1cfc0e72f00c43face66b2f00e92651057c1e35b45496d1334c6934b37f63b1c"
     },
     "question/mcq-e8ba38432f0a33923c977eb3": {
-      "issue": "LW002",
-      "change": "8b59a0a3f9ed6678eb0c488db2f8664b1e8103523330c7c53df13f33f42eae77"
+      "issue": "law-2612/slaw2/mcq-e8ba38432f0a33923c977eb3",
+      "change": "746cd2d748c038584ebcd93987cb0090c6a7510f0d2c4f18de521c89c16fa02e"
     },
     "question/mcq-e8fbf59e92a0a0a40cd5bae1": {
       "issue": "rewrite-19/proximal-loading",
@@ -487813,8 +489799,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-e9726c2e2313e5408517930a": {
-      "issue": "LW002",
-      "change": "dac5fdc16f1ccfc8206abde6e67e58b05903bfd440c663f6f4bbc5b960bd1c43"
+      "issue": "law-2612/slaw2/mcq-e9726c2e2313e5408517930a",
+      "change": "a4af685363d41db7308153a989ff7f03659ce6aec8b9d07af41ca122e3599e62"
     },
     "question/mcq-e98497a1250e0ae6cd89ec5b": {
       "issue": "lost-facts-2612/mcq-e98497a1250e0ae6cd89ec5b",
@@ -488161,8 +490147,8 @@
       "change": "0caaa82302d8f73b5cb45267c5969e7a689faf7d2e1b319dfb1b9578751c0f20"
     },
     "question/mcq-ecd64ab60c729ac9474151bc": {
-      "issue": "lost-facts-2612/mcq-ecd64ab60c729ac9474151bc",
-      "change": "303f3d305ddd754b089143c2068d3fbb66247979af70abc01ef390b7850eb81f"
+      "issue": "law-2612/slaw2/mcq-ecd64ab60c729ac9474151bc",
+      "change": "4094f2fa4719bf1e79725e64f1df7b1321546b73c9f080dd66429fbac79b2e90"
     },
     "question/mcq-ece2bd90f12d03c630b999f9": {
       "issue": "LW002",
@@ -489069,8 +491055,8 @@
       "change": "e56ddfb09fd9bcdb66087248aa033bf1fdc9f1bf14eb321322bb8e451a25b8e3"
     },
     "question/mcq-f6c1d45922e1027bb5ab4324": {
-      "issue": "LW002",
-      "change": "3510e5c69be62a46e3d424b8de05589bf4b551bef2c998411c59afb5f21d5eb1"
+      "issue": "law-2612/slaw2/mcq-f6c1d45922e1027bb5ab4324",
+      "change": "a1296b20ae369d95160a74dc993c15d3af8ef391e996a02eb46057b52ee2f9af"
     },
     "question/mcq-f6c27f096eef8b73ab7c7e44": {
       "change": "2183aada85a4f4537789b16e5424c5d79b5c48541e8f9011546732029e106caa",
@@ -489421,8 +491407,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-fb612354b8ab97a21a687655": {
-      "issue": "LW002",
-      "change": "49fbfb3e4fb724733cbec8324fc2d1a9dc1489ff002feba6a3004c985552cd64"
+      "issue": "law-2612/slaw2/mcq-fb612354b8ab97a21a687655",
+      "change": "6315bee2c4c76250f1973d6d00211f1b28eb4107f76683b5c4d35819c8b462e2"
     },
     "question/mcq-fb7008659f533ecc9b813801": {
       "issue": "explanation-contrast",
@@ -496537,8 +498523,8 @@
       "change": "5c5ccd4fef128d3fc9e57e540abea2d77264fe2ad2cec452b8b9908e81f5b8b7"
     },
     "question/mcq-6e0a38035542e644273558de": {
-      "issue": "LW002",
-      "change": "557e84511c4e5774306ad4c614248f4e87aa22827f372424f4069e63d45ae2eb"
+      "issue": "law-2612/slaw2/mcq-6e0a38035542e644273558de",
+      "change": "f2e4f795487a12168623c1c3c2e62c748126abe82dae167d2b8812a73a6ae6ab"
     },
     "question/mcq-f5025ceee46f239e675bf3b4": {
       "issue": "LW002",
