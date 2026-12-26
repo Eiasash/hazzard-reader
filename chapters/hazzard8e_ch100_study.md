@@ -378,20 +378,20 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 | :--- | :--- | :--- |
 | 10%–15% | Permanent vision loss in giant cell arteritis (GCA), from anterior ischemic optic neuropathy; rarely recovers after a few hours | 2026, 2025 |
 | 1 mg/kg (40 to 60 mg a day) | Oral prednisone for giant cell arteritis (GCA) without visual loss. Start it at once, even before the biopsy. | <span class="exam-chip">2026, 2025</span> |
-| At least 1 cm, better over 2 cm | Length of the temporal artery biopsy. Take it within 1 week of starting steroids. Up to one-third of first biopsies are negative. | <span class="exam-chip">2026, 2025</span> |
+| At least 1 cm, better over 2 cm | Length of the temporal artery biopsy. Take it ideally within 1 week of starting steroids. Up to one-third of first biopsies are negative. | <span class="exam-chip">2026, 2025</span> |
 | 15 mg/kg (1000 mg a day) | Intravenous methylprednisolone for GCA with active visual symptoms. | <span class="exam-chip">2026</span> |
 | 44 | Likelihood ratio for GCA when jaw claudication comes with decreased vision. Jaw claudication alone has a ratio of 6.9. | <span class="exam-chip">2026</span> |
 | About 2 years | Average length of steroid treatment in GCA. Add tocilizumab early after a relapse, or when the risk of steroid side effects is high. | <span class="exam-chip">2025</span> |
 | 20% to 50% | Share of GCA patients who get side effects from corticosteroids. Up to two-thirds flare while the dose comes down or after treatment ends. | <span class="exam-chip">2025</span> |
 | Age 50 or older | Polymyalgia rheumatica (PMR) starts from this age, and 90% of cases after 60. GCA too starts at 50 or later. | <span class="exam-chip">2023, 2022, 2021, 2020</span> |
-| 4 of 6, or 5 of 8 with ultrasound | At this score the criteria classify PMR. Morning stiffness of more than 45 minutes gives 2 points. So does a negative rheumatoid factor and anti-citrullinated peptide antibody. | <span class="exam-chip">2023, 2021</span> |
+| 4 of 6, or 5 of 8 with ultrasound | At this score or higher, the criteria classify PMR. Morning stiffness of more than 45 minutes gives 2 points. So does a negative rheumatoid factor and anti-citrullinated peptide antibody. | <span class="exam-chip">2023, 2021</span> |
 | 75% to 90%, and 50% to 70% | In PMR, shoulder pain is more common than hip pain. A third of patients may have a mild nonerosive arthritis. | <span class="exam-chip">2023, 2020</span> |
 | About 15% | Share of adults with dermatomyositis who have or will get cancer, especially after age 40. Anti-transcriptional intermediary factor 1-gamma (anti-TIF1-γ) is found in 40% to 75% of cancer-associated cases. | <span class="exam-chip">2023</span> |
 | 3 of 5 | The older American College of Rheumatology criteria<span class="study-source-link"> (1990)</span> classify GCA from this number. An erythrocyte sedimentation rate (ESR) of 50 mm/h or more is one of them. So is onset at age 50 or older. Only 50% of positive biopsies show giant cells. | <span class="exam-chip">2022</span> |
-| At least 80% to 90% | Share of PMR patients with a raised acute-phase reactant, the ESR or C-reactive protein. Two-thirds may have a normocytic anemia. | <span class="exam-chip">2021</span> |
+| At least 80% to 90% | Share of PMR patients with a raised acute-phase reactant, the ESR or C-reactive protein. The ESR is above 40 mm/h. Two-thirds may have a normocytic anemia. | <span class="exam-chip">2021</span> |
 | 2 to 1 | Women to men in PMR. | <span class="exam-chip">2020</span> |
 | 5% to 10%, 1% and 0.1% | How often statins cause myalgia with a normal creatine kinase (CK), myositis with a high CK, and rhabdomyolysis, in that order. | <span class="exam-chip">2020</span> |
-| 6 months, up to 4 years | Time on a statin before the symptoms start. They clear 2 to 3 months after it is stopped. | <span class="exam-chip">2020</span> |
+| 6 months, up to 4 years | Median time on a statin before the symptoms start. They clear 2 to 3 months after it is stopped. | <span class="exam-chip">2020</span> |
 | More than 10 times normal | At this CK level the statin is stopped. | — |
 | Over 6% | Creatinuria in a 24-hour urine is above this in steroid myopathy, while CK is normal. | — |
 | Up to 12 times normal | CK in most patients with sporadic inclusion body myositis; about 20% have a normal CK. It is the most common inflammatory myopathy after age 50. Men get it two to three times as often as women. | — |

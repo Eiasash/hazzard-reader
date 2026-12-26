@@ -394,11 +394,11 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | Age 13–15 to 64–65 yr | One-time routine HIV screening in Hazzard (up to 75 in one recommendation); test at any age for indicator conditions | — |
 | ~5–7 days | HIV-1 RNA polymerase chain reaction (PCR) detects acute HIV earlier than p24 antigen | — |
 | >500 cells/µL | Target CD4+ count on antiretroviral therapy (ART; start at any CD4) | — |
-| ~6 mo / ≥12 mo | Once suppression is reached in the first 6 to 12 months and CD4 is above 350 to 500 cells/µL, check viral load every 6 months and CD4 once a year or less often. | — |
+| ~6 mo / ≥12 mo | After the first 6 to 12 months of therapy, if the virus is suppressed and CD4 is above 350 to 500 cells/µL, check viral load every 6 months and CD4 once a year or less often. | — |
 | Age 50 yr | Clinical HIV aging onset (~5 yr biologically older; screen bone/frailty) | — |
 | Age 40–75 yr | Pitavastatin 4 mg in HIV at low-to-moderate cardiovascular risk: hazard ratio 0.65 for major events (REPRIEVE 2023) | — |
 | >800% | Protease inhibitors can raise atorvastatin levels by this much. | — |
-| 1 g every 8 h / 500 mg every 8 h | Oral valacyclovir and famciclovir, for 7 days, or for 7 to 10 days with mild immune compromise. | — |
+| 1 g every 8 h / 500 mg every 8 h | Oral valacyclovir or famciclovir, for 7 days, or for 7 to 10 days with mild immune compromise. | — |
 | CrCl 30–49 / 10–25 mL/min | Creatinine clearance (CrCl) cutoffs for valacyclovir q12h / oral acyclovir q8h (labels) | — |
 | CrCl 25–50 / 10–25 mL/min | IV acyclovir spaced to q12h / q24h; infuse over 1 h | — |
 | 40 mg/kg IV q8h | Foscarnet until healed for acyclovir-resistant zoster (nephrotoxic; hydrate) | — |

@@ -609,7 +609,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | >70% | Carotid stenosis typically causing artery-to-artery embolism (ulcerated plaque may embolize at 50%–70%) | 2021 |
 | 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
 | 50–325 mg/day | Aspirin dose for noncardioembolic stroke or TIA | — |
-| Within 2 weeks | Best time for carotid surgery after a small ischemic stroke. After a more extensive stroke, reperfusion injury is a high risk. With moderate stenosis, do not operate if life expectancy is under 5 years. | — |
+| Within 2 weeks | Best time for carotid surgery after a small ischemic stroke. After a more extensive stroke, wait, because the risk of reperfusion injury is high. Moderate stenosis is 50% to 69%. In that case, do not operate if life expectancy is under 5 years. | — |
 | Delayed post-SAH hydrocephalus | May require a ventriculoperitoneal shunt [<a href="?chapter=62#p978">p. 978</a>]. Acute hydrocephalus requires ventricular drainage. | <a class="exam-chip" href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541">2023</a> |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Harrison 22e, p. 3414; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, p. 6; Johnston et al., Lancet, 2007</p>

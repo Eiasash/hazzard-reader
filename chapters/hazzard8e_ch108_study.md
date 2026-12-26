@@ -284,7 +284,7 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| 65 years or older | From this age the risk of severe or fatal influenza is higher. Someone admitted with influenza gets oseltamivir as soon as possible. | — |
+| 65 years or older | From this age the risk of severe or fatal influenza is higher. So treat without waiting for the test result. Someone admitted with influenza gets oseltamivir as soon as possible. | — |
 | Over 95% | Sensitivity of reverse transcriptase polymerase chain reaction (RT-PCR) for influenza. In older adults a rapid antigen test may catch as few as 20%. So a negative rapid test does not rule out influenza. | — |
 | 1 to 4 days | Incubation of influenza, typically 2 days. The patient is contagious from 1 day before the symptoms. Adults shed the virus for 5 or 6 days. | — |
 | 3 to 5 days | Incubation of respiratory syncytial virus (RSV). Adults shed it for 3 to 6 days. | — |
