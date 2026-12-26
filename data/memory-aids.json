@@ -21556,7 +21556,7 @@
       },
       {
         "title": "Overt and subclinical hyperthyroidism",
-        "mnemonic": "Apathetic hyperthyroidism: fast pulse, fatigue, fading weight — apathy and constipation replace sweat and tremor.",
+        "mnemonic": "Apathetic hyperthyroidism: fast pulse, fatigue, fading weight — apathy and constipation rise, sweat and tremor fade.",
         "page": "1550–1551",
         "groups": [
           {
@@ -21586,7 +21586,7 @@
           {
             "title": "",
             "items": [
-              "Clear hypothyroidism in old age: start levothyroxine and aim for a TSH of 4 to 6. Asked in 2025.",
+              "Clear hypothyroidism in old age: start levothyroxine. Past 80, aim for a TSH of up to 4 to 6. Asked in 2025.",
               "Calcium, iron and proton pump inhibitors cut absorption. Carbamazepine, phenytoin and rifampin speed clearance.",
               "Trap: do not use T3 or desiccated thyroid in older adults, because of the cardiac risk."
             ]
