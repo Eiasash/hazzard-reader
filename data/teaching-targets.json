@@ -736,7 +736,7 @@
     "study-target": [
       "57s",
       "full",
-      "comprehension vocabulary rising through middle age and"
+      "loss of grammar is not normal aging"
     ]
   },
   "mcq-2c223c2f36036e7414b416d7": {
@@ -908,7 +908,11 @@
     ]
   },
   "mcq-337fb16dd9a502a6454e5030": {
-    "study-target": null
+    "study-target": [
+      "57s",
+      "full",
+      "influenced by a first impression was credited as normal aging"
+    ]
   },
   "mcq-345208681a53f5565b36e6b5": {
     "study-target": [
@@ -3435,7 +3439,7 @@
     "study-target": [
       "57s",
       "full",
-      "word finding pauses poor sentence repetition intact single words"
+      "lecanemab was tested only in people with poor episodic memory"
     ]
   },
   "mcq-b4e8015cb31d042fb248d48f": {
@@ -3949,7 +3953,7 @@
     "study-target": [
       "57s",
       "full",
-      "care centers on hospice"
+      "disease progresses within months to hyperreflexia incoordination abnormal eye movements"
     ]
   },
   "mcq-d9237aba5608ead24fbab02e": {
@@ -9134,7 +9138,7 @@
     "study-target": [
       "57s",
       "full",
-      "because real world executive functions stay intact"
+      "bills or multistep errands fail dysexecutive syndrome"
     ]
   },
   "mcq-153d22f77559f1a9972b4330": {
@@ -11135,7 +11139,7 @@
     "study-target": [
       "57s",
       "full",
-      "sustained attention stays stable once reaction time"
+      "he clearly cannot stay with one task vigilance"
     ]
   },
   "mcq-1eff23df984fabb21e2a1e36": {
@@ -11373,7 +11377,7 @@
     "study-target": [
       "57s",
       "full",
-      "early speed late visuospatial language"
+      "early stage speed and"
     ]
   },
   "mcq-1ef8d0b36f84ead111f8b161": {
@@ -17563,6 +17567,62 @@
       "99s",
       "full",
       "the kidney clears part of the insulin so the dose must often be cut substantially"
+    ]
+  },
+  "mcq-de043ba5e122226b81f19afc": {
+    "study-target": [
+      "57s",
+      "full",
+      "normal aging and mci were both accepted not dementia"
+    ]
+  },
+  "mcq-4f1b671f9d13f1ba7f55b9b9": {
+    "study-target": [
+      "57s",
+      "full",
+      "consider a ventriculoperitoneal shunt it works best with the full"
+    ]
+  },
+  "mcq-7b2b812163373e9d00543031": {
+    "study-target": [
+      "57s",
+      "full",
+      "is independent but may need some help with complex tasks"
+    ]
+  },
+  "mcq-6e959b7192d8e122edb0cdea": {
+    "study-target": [
+      "57s",
+      "full",
+      "he understands simple but not complex sentences"
+    ]
+  },
+  "mcq-bdc90ebe3c1c31ceaf06284d": {
+    "study-target": [
+      "57s",
+      "full",
+      "exam tau found in almost half of the group"
+    ]
+  },
+  "mcq-fd46d1f8dfade18bbb3c4376": {
+    "study-target": [
+      "57s",
+      "full",
+      "no treatment changes the course so care centers on hospice"
+    ]
+  },
+  "mcq-2a3ea14e94c9dbd28fcf1c08": {
+    "study-target": [
+      "57s",
+      "full",
+      "he may have hallucinations delusions personality or mood change ataxia"
+    ]
+  },
+  "mcq-8e48e83c0431ef1068a73da5": {
+    "study-target": [
+      "57s",
+      "full",
+      "semantic vocabulary general knowledge until very late"
     ]
   }
 }
