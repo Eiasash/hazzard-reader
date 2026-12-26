@@ -142,7 +142,7 @@ Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long
 
 A block that gets worse on exercise lies below the node.
 
-**Which pacemaker?** It relieves symptoms and does not prolong life.
+**Which pacemaker?**
 
 - **Atrial (AAI):** the sinus node is ill and the AV node healthy.
 - **Dual-chamber (DDD):** the AV node is ill too.
