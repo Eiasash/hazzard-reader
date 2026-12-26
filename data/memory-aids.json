@@ -1795,7 +1795,7 @@
             "title": "",
             "items": [
               "In delirium or after a recent stroke, put off any choice that is not urgent. Otherwise an interim surrogate follows the patient's earlier wishes. If these are unknown, protect life and function.",
-              "Substituted judgment decides as the patient would have, and by best interests when the wishes are unknown. It goes together with the assent of the patient, which shows present willingness and comfort.",
+              "Substituted judgment means to decide as the patient would have. When the wishes are unknown, the best interests of the patient decide. It goes together with the assent of the patient, which shows present willingness and comfort.",
               "The risks of research are more abstract, so research needs more capacity than ordinary care. The surrogate consents and the patient assents. Ask why the person is volunteering."
             ]
           }
@@ -4068,7 +4068,7 @@
     "23s": [
       {
         "title": "Unhealthy substance spectrum, alcohol limits, and misuse",
-        "mnemonic": "A standard drink is 14 g. None when driving.",
+        "mnemonic": "A standard drink is 14 g. None when driving, or with drugs that interact.",
         "page": "317–319",
         "groups": [
           {
@@ -4159,7 +4159,7 @@
       },
       {
         "title": "Screening, Brief Intervention, and Referral to Treatment (SBIRT), psychosocial care and acute withdrawal",
-        "mnemonic": "Alcohol withdrawal gets benzodiazepines. Avoid antipsychotics.",
+        "mnemonic": "Alcohol withdrawal gets benzodiazepines and thiamine, and not antipsychotics.",
         "page": "323–324",
         "groups": [
           {
@@ -4176,7 +4176,7 @@
       },
       {
         "title": "Pharmacotherapy for alcohol use disorder (AUD)",
-        "mnemonic": "For alcohol use disorder, start with naltrexone. Acamprosate comes after the patient has stopped.",
+        "mnemonic": "For alcohol use disorder, start with naltrexone, but not with opioids or a failing liver. Acamprosate comes after the patient has stopped.",
         "page": "324–325",
         "groups": [
           {
@@ -4193,7 +4193,7 @@
       },
       {
         "title": "Medications for opioid use disorder, naloxone, and tobacco",
-        "mnemonic": "Buprenorphine has a ceiling. Give naloxone at 50 morphine milligram equivalents a day.",
+        "mnemonic": "Buprenorphine has a ceiling, so it depresses breathing less than methadone. Give a naloxone kit from 50 morphine milligram equivalents a day.",
         "page": "324–326",
         "groups": [
           {
@@ -5844,7 +5844,7 @@
           {
             "title": "",
             "items": [
-              "Presbyphagia is the slower swallow of a healthy older person, and globus is the feeling of a lump. If either is called dysphagia, the patient is overtreated.",
+              "Presbyphagia is the slower swallow of a healthy older person, and globus is the feeling of a lump. Calling either of them dysphagia can lead to overtreatment.",
               "In silent aspiration, material passes below the true vocal folds without a cough or throat clearing. A quiet meal therefore does not rule it out."
             ]
           }
@@ -5981,7 +5981,7 @@
       },
       {
         "title": "Dysphagia symptom localization",
-        "mnemonic": "Mouth packs, throat chokes, chest hangs up.",
+        "mnemonic": "Mouth packs, throat chokes, chest hangs up. Trouble with solids and liquids points to nerve, muscle or motility.",
         "page": "445–447",
         "groups": [
           {
@@ -6005,7 +6005,7 @@
             "title": "",
             "items": [
               "Patients rarely volunteer it: probe with trigger words such as swallowing, chewing, moving food, coughing, choking.",
-              "The evidence does not support routine bedside screening of all inpatients aged 65 or older without stroke or Parkinson disease."
+              "The evidence does not support routine bedside screening of all inpatients aged 65 or older without stroke or Parkinson disease. Such a test can be falsely normal, and it does not show what is wrong with the swallow."
             ]
           }
         ],
@@ -6453,10 +6453,10 @@
           {
             "title": "",
             "items": [
-              "In age-related macular degeneration (AMD), both eyes usually lose the center, and the patient looks with another spot of the retina, the preferred retinal locus (PRL). Some patients do not even know that a scotoma exists.",
+              "Patients with age-related macular degeneration (AMD) who lost the center in both eyes usually look with another spot of the retina, the preferred retinal locus (PRL). Some patients do not even know that a scotoma exists.",
               "In diabetic retinopathy, sudden \"smoky vision\", a \"dropped veil\" or \"black or red strings\" mean a hemorrhage.",
               "Operate on a cataract when it interferes with the patient's life. In most patients an intraocular lens restores normal acuity.",
-              "Glaucoma takes the peripheral field. She may bump into things outside that field. People who suddenly pop into view can startle her."
+              "Glaucoma takes the peripheral field. The patient may bump into things that lie in the lost part. People who suddenly pop into view can startle the patient."
             ]
           }
         ],
@@ -6545,7 +6545,7 @@
             "items": [
               "Loss theory says she must grieve first and only then start rehabilitation. Confidence theory says that successful rehabilitation itself lowers depression.",
               "A patient who picks up a coin but walks into a half-open door has lost the peripheral field and is not pretending.",
-              "At the bedside in palliative care, keep spectacles, magnifiers and other aids within reach and always in the same place.",
+              "At the bedside in palliative care, keep spectacles, magnifiers and other aids within reach and always in the same place. The same is true for the phone and the call bell. Do not move them.",
               "To guide a patient, offer your elbow and walk one step ahead, at the patient's pace."
             ]
           }
@@ -6684,7 +6684,7 @@
             "items": [
               "In the interactive biopsychosocial model (IBM), illness and drugs can harm sexual life, while intimacy, and even aging, may help health. Always ask about the partner's health too.",
               "Trap: an inactive heterosexual couple most often blames the man's health, not hers.",
-              "Older women expect the physician to raise sex. They worry that doctors assume they are asexual, that the exam will hurt, or that their sexual orientation will harm the relationship."
+              "Older women expect the physician to raise sex. They worry that doctors assume they are asexual, that the exam will hurt, or that their sexual orientation will harm the relationship with the doctor."
             ]
           }
         ],
@@ -6769,7 +6769,7 @@
             "title": "",
             "items": [
               "Exam 2021: skin collagen loss tracks years since menopause, not chronological age, and estrogen restores it.",
-              "In the genitourinary syndrome of menopause (GSM) there is less glycogen and there are fewer lactobacilli, so the pH rises and vaginitis follows.",
+              "In the genitourinary syndrome of menopause (GSM) there is less glycogen and there are fewer lactobacilli, so the pH rises and vaginitis becomes more likely.",
               "When symptoms persist, or there is bleeding after sex, examine the patient. Lichen sclerosus, an infection or cancer can look like GSM.",
               "Serum androgen levels do not predict sexual function."
             ]
@@ -6805,7 +6805,7 @@
       },
       {
         "title": "Clinical evaluation, nonhormonal care, and lubricants",
-        "mnemonic": "Water-based lubricants suit most women. Silicone lasts longer, and oil weakens latex.",
+        "mnemonic": "With a tendency to yeast infection, a water-based lubricant is best. Silicone lasts longer, and oil weakens latex.",
         "page": "521–523",
         "groups": [
           {
@@ -20479,7 +20479,7 @@
             "title": "",
             "items": [
               "Quiescent HSCs sit atop multipotent repopulating progenitors (MultiRPs), which self-renew and supply daily blood; the progenitors below them lose self-renewal.",
-              "Aging of the marrow has three marks. When the HSCs decline, blood formation cannot answer to stress. Clonal hematopoiesis raises the risk of myeloid malignancy. The shift toward myeloid cells weakens the immune system.",
+              "Aging of the marrow has three marks. When the HSCs decline, blood formation answers poorly to stress. Clonal hematopoiesis raises the risk of myeloid malignancy. The shift toward myeloid cells weakens the immune system.",
               "Marrow from an older donor engrafts normally, but aged HSCs do poorly when they compete with young ones. Cytopenia therefore probably shows only when the marrow is under stress from bleeding, infection or inflammation."
             ]
           }
@@ -20489,7 +20489,7 @@
       },
       {
         "title": "Clonal hematopoiesis (CHIP) and immunosenescence",
-        "mnemonic": "Clonal hematopoiesis is a first hit on the way to leukemia.",
+        "mnemonic": "Clonal hematopoiesis is a first hit for leukemia, but most cases never get there.",
         "page": "1474–1476",
         "groups": [
           {
@@ -20540,7 +20540,7 @@
       },
       {
         "title": "Bone marrow niches, stromal aging, and inflammaging",
-        "mnemonic": "Near the arterioles stem cells sleep. Near the sinusoids they are active and myeloid.",
+        "mnemonic": "Near the arterioles stem cells sleep, and lymphoid cells are made. Near the sinusoids they are active and myeloid.",
         "page": "1478–1480",
         "groups": [
           {
