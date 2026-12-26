@@ -562,12 +562,10 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   const previous=neighbor(wrap,'previousElementSibling');
   if(previous?.matches('h2,h3,h4,p:has(>strong:only-child)')&&
      tableText(previous).trim()===display.trim()&&!subject.matches('[data-marked],:has([data-marked])')){
-    // A short section name shares its line with the two buttons. Sections still lists the heading.
-    if(previous.matches('h2')&&display==='Key numbers'&&!previous.matches('[data-marked],:has([data-marked])'))previous.classList.add('heading-in-table-title');
-    else{
-      subject.classList.add('sr-only');
-      title.classList.add('reading-actions-only');
-    }
+    subject.classList.add('sr-only');
+    title.classList.add('reading-actions-only');
+    // This short heading leaves room for the two buttons on its own line.
+    if(previous.matches('h2')&&display==='Key numbers')previous.classList.add('heading-beside-actions');
   }
   wrap.prepend(title);
   if(source&&subject!==source){

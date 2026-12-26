@@ -260,7 +260,7 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #notebookBackupWarning button {display:inline;padding:.2em;border:0;background:transparent;color:var(--accent);text-decoration:none}
 #backupOverview {font:600 var(--type-control)/1.4 var(--ui)}
 
-.sr-only,.heading-in-table-title,.reading-copy .caption-in-image:not(:has([data-marked])) {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.sr-only,.reading-copy .caption-in-image:not(:has([data-marked])) {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 .sim-tools {display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .sim-tools>button {white-space:nowrap}
 #settingsOfflineStatus {margin-block-start:auto;padding-block:8px;border-top:1px solid var(--rule)}
@@ -2203,6 +2203,10 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 
 #copy .reading-table-title.reading-actions-only .reading-table-subject {display:none}
 #copy .reading-table-title.reading-actions-only {min-height:36px}
+#copy.reading-copy h2.heading-beside-actions {margin-block-end:0}
+#copy h2.heading-beside-actions + .table-wrap {margin-block-start:0}
+#copy h2.heading-beside-actions + .table-wrap > .reading-actions-only {margin-block:-50px 16px;pointer-events:none}
+#copy h2.heading-beside-actions + .table-wrap > .reading-actions-only button {pointer-events:auto}
 #copy table.visual-grid[data-grouped-rows] :is(td,th)[hidden] {display:none!important}
 #copy table.visual-grid[data-grouped-rows] tr[data-group-band] td {font-weight:700;background:var(--table-head);color:var(--title)}
 
