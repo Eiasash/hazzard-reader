@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1036",
+      "date": "2026-12-26",
+      "changes": [
+        "A finished test now lists each question by its first words, so that you see at once which one you missed.",
+        "Create a test: the filter line names the chapter and the exam you chose.",
+        "Medicines: a search by brand shows the brand's name once, not once for every strength."
+      ]
+    },
+    {
       "version": "v1035",
       "date": "2026-12-26",
       "changes": [
