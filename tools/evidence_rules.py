@@ -204,7 +204,7 @@ def beside(text, number, units):
     """Does this number stand in the text with one of these units, also as the lower end of a range (10 to 20 lb)?"""
     text = normalized(text).casefold()
     return any(value(match[0]) == number and re.match(
-        r"(?:\s*(?:-|to|or|and)\s*[\d.,]+)?[\s-]*(?:" + "|".join(map(re.escape, sorted(units, key=len, reverse=True)))
+        r"(?:\s*(?:[-–—−]|to|or|and)\s*[\d.,]+)?[\s-]*(?:" + "|".join(map(re.escape, sorted(units, key=len, reverse=True)))
         + r")(?![^\W\d_])", text[match.end():]) for match in NUMBER.finditer(text))
 
 
@@ -220,18 +220,23 @@ METRIC = {"kg": {"kg", "kilogram", "kilograms"}, "g": {"g", "gram", "grams"}, "m
 
 
 def metric(pair, claim, text, source):
-    """A unit of the American source in the metric unit of the page: 10 lb is 4.5 kg, 101.5 °F is 38.6 °C."""
+    """A unit of the American source in the metric unit of the page: 10 lb is 4.5 kg, 101.5 °F is 38.6 °C.
+    A plus sign on both sides marks a rise: +2.4 °F is +1.3 °C."""
     if not isinstance(pair, dict) or set(pair) != {"from", "to"}:
         return None
-    sides = [re.fullmatch(r"([\d.,]+)\s*-?(\D+)", normalized(str(pair[name])).casefold()) for name in ("from", "to")]
+    raw = [normalized(str(pair[name])).casefold() for name in ("from", "to")]
+    rise = all(text.startswith("+") for text in raw)
+    sides = [re.fullmatch(r"([\d.,]+)\s*-?(\D+)", text.lstrip("+") if rise else text) for text in raw]
     if not all(sides) or not (sides[0][2] in US or sides[0][2] == "°f"):
         return None
     amount, result, unit = value(sides[0][1]), value(sides[1][1]), sides[1][2]
     if sides[0][2] == "°f":
-        exact, wanted, printed = (amount - 32) * 5 / 9, "°c", {"°f", "° f", "degrees fahrenheit"}
+        exact, wanted, printed = (amount - (0 if rise else 32)) * 5 / 9, "°c", {"°f", "° f", "degrees fahrenheit"}
     else:
         wanted, size = US[sides[0][2]]
         exact, printed = amount * size, {name for name, row in US.items() if row == (wanted, size)}
+        # Drinks are printed in plain ounces, pressures in pounds per square inch.
+        printed |= {"ml": {"oz", "ounce", "ounces"}, "kpa": {"lb per square inch", "pounds per square inch"}}.get(wanted, set())
     step = Decimal(1).scaleb(result.as_tuple().exponent)
     near = exact.quantize(step, rounding=ROUND_HALF_UP) == result or wanted != "°c" and abs(exact - result) <= exact / 50
     tokens = {token for token in claim if token[0] == result and token[1] in METRIC[wanted] | {""}}
