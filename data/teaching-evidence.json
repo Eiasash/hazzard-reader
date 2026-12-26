@@ -520501,12 +520501,6 @@
       "firstSix": "Most patients with lumbar disc disease",
       "sha256": "d2c458b42a9851ade6e8d516da473032c47e98822df36cb61cc29ebd9badc0ec"
     },
-    "study/102s/sentence/7063c3628c7d9d614341@7063c3628c7d9d6143418f60d2522096b88f199e46e4969bf76f786e003850ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Spinal involvement is characterized by the",
-      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
-    },
     "study/102s/sentence/21b1e3f67d2ab988bd18@21b1e3f67d2ab988bd1884722572b1c32e73d2ccc0bfb15fb82de78b594fb1b7": {
       "source": "Hazzard 8e",
       "locator": "p. 1066",
@@ -520624,26 +520618,6 @@
           "locator": "PDF p. 2",
           "firstSix": "65ד",
           "sha256": "a9e1eea85554525ae2f3206b3fd8747959a60413e7487fa9b1775235c1c753d1"
-        }
-      ]
-    },
-    "study/102s/sentence/7d14a16ee20a778a66c5@7d14a16ee20a778a66c594acba21e6134d30c3b1675c8ce4b9c0df5886263d76": {
-      "source": "basic/2023/key_after_appeal.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "141ג",
-      "sha256": "f05f4a752646e317a7c27c21cfc3bfb2a6500d1d980a3fd36922b2c6354dc4b3",
-      "also": [
-        {
-          "source": "basic/2023/questions.pdf",
-          "locator": "PDF p. 44",
-          "firstSix": "מה מהווה דגל אדום המחשיד למחלה",
-          "sha256": "3d7e1305dad06bfc04e75503b9dd519e5966f2b26d1373583fef16dd5dbd6e35"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1630",
-          "firstSix": "Tumors usually present with a gradual",
-          "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95"
         }
       ]
     },
@@ -521599,26 +521573,6 @@
         }
       ]
     },
-    "study/102s/sentence/37c11519905ed0426e76@37c11519905ed0426e76e7d675be2a05f76c2b22d6f9e88f7c13ecad134b6a9a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "The Spine Patient Outcomes Research Trial",
-      "sha256": "bb3604a20bbb702d5ab51dc5404e0b2dc42cd9221e197b92b73997595d595ee1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1639",
-          "firstSix": "It is unclear how results would",
-          "sha256": "c5aa7058f9319ad874056714248f7926ef8173d67891e5a25b1213fe3e4100d1"
-        },
-        {
-          "source": "guidelines/PubMed-17119140-Weinstein-2006-JAMA-SPORT-disc-herniation-abstract.txt",
-          "locator": "section: DESIGN, SETTING, AND PATIENTS",
-          "firstSix": "Patients were 501 surgical candidates mean",
-          "sha256": "cce0afb65025b10572b712045fc96f73e0b4a9ceee0a11f62f504310a31484df"
-        }
-      ]
-    },
     "study/102s/sentence/fbe4eb9ebe2170cbfa27@fbe4eb9ebe2170cbfa277f5ce6cd08027e9da3cfba483e9fc96efcf382e6327b": {
       "source": "Hazzard 8e",
       "locator": "p. 1635",
@@ -521632,12 +521586,6 @@
           "sha256": "0191273dd02fa615b4c5263088b4d06650a2892a4ed1ce59115f537a6039f0ca"
         }
       ]
-    },
-    "study/102s/sentence/acb12945d951600202df@f797598ee4b063eb5d32d241da965da9ac21c64bc20a475e92522e3f41eba0ca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Spinal involvement is characterized by the",
-      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
     },
     "study/102s/sentence/2ddd772f8428d6d19c7b@2ddd772f8428d6d19c7b264600fab3ff939037e4802d5beb41bdbf8062a39472": {
       "source": "articles/1_AGS-Beers-2023.pdf",
@@ -522880,6 +522828,32 @@
           "locator": "p. 1631",
           "firstSix": "lasts longer than 4 weeks and",
           "sha256": "d76d7e7b066531a03d0a01bea3506fdac2e3a32f991511f9ee8c0c724a86099e"
+        }
+      ]
+    },
+    "study/102s/sentence/bba7b86698b96607d6c8@bba7b86698b96607d6c86886ab4d3af3821f5035bbde9c879c9084351987da2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Spinal involvement is characterized by the",
+      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
+    },
+    "study/102s/sentence/f650cc8ed2ab0f0937b7@f650cc8ed2ab0f0937b7b7d3cea2d370bf61f5a4395b87f2b3e326570beb05ab": {
+      "source": "basic/2023/key_after_appeal.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "141ג",
+      "sha256": "f05f4a752646e317a7c27c21cfc3bfb2a6500d1d980a3fd36922b2c6354dc4b3",
+      "also": [
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "מה מהווה דגל אדום המחשיד למחלה",
+          "sha256": "3d7e1305dad06bfc04e75503b9dd519e5966f2b26d1373583fef16dd5dbd6e35"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1630",
+          "firstSix": "Tumors usually present with a gradual",
+          "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95"
         }
       ]
     }
