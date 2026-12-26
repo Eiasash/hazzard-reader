@@ -244,7 +244,60 @@
   }
   // Use the same current wording, eligibility and last grade as Progress.
   // The screen itself needs chapter titles only. Read the catalogue on export.
-  async function studyIndex(days,full){
+  // Read the protected log only on demand. Question and event identities stay
+  // in the notebook. What leaves this function is a count by topic or time.
+  function attempts(m,index,today){
+    const hour=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',hour:'2-digit',hourCycle:'h23'});
+    const start=Date.parse(today)-6*86400000,stop=Date.parse(today);
+    const answer={answers:0,firstRight:0,firstWrong:0,repeatedOpen:0,slowRight:0,unknownAnswerTime:0,
+      firstByHour:{},firstBySittingMinute:{},byTopic:{},afterMiss:{},nextAfterSlowRight:{}};
+    const by=(map,k)=>map[k]||={right:0,wrong:0};
+    const outcome=(row,e)=>add(row,e[1]==='c'?'right':'wrong',1);
+    const nextResult=(map,name,e)=>{
+      const row=map[name]||={right:0,wrong:0,pending:0};
+      if(e)outcome(row,e);else row.pending++;
+    };
+    for(const q of m.questions){
+      const list=m.s.log.value[q.id];
+      if(!list?.length||!m.answered(q))continue;
+      const first=HazzardMCQ.firstAttempt(list,q,m.standing(q));
+      const current=q.kind==='practice'&&first?list.slice(list.indexOf(first)):list;
+      const valid=current.filter(e=>e[4]==='answer'&&!e[5]&&e[1]!=='u');
+      if(!valid.length)continue;
+      const key=q.topic??'unknown';
+      const topic=answer.byTopic[key]||={firstRight:0,firstWrong:0,repeatedOpen:0,afterMiss:{},slowRight:0};
+      if(valid.at(-1)[1]==='w'){
+        add(index.openMisses,key,1);
+        if(valid.filter(e=>e[1]==='w').length>=2){answer.repeatedOpen++;topic.repeatedOpen++;}
+      }
+      for(const [i,e] of valid.entries()){
+        const ms=e[0]*60000,d=Date.parse(HazzardReview.day(ms));
+        if(d<start||d>stop)continue;
+        answer.answers++;
+        const next=valid[i+1];
+        if(e===first){
+          const label=e[1]==='c'?'firstRight':'firstWrong';
+          answer[label]++;topic[label]++;
+          outcome(by(answer.firstByHour,hour.format(ms)),e);
+          outcome(by(answer.firstBySittingMinute,e[8]??'unknown'),e);
+        }
+        if(e[6]==null)answer.unknownAnswerTime++;
+        else if(e[1]==='c'&&e[6]>=30){
+          answer.slowRight++;topic.slowRight++;
+          nextResult(answer.nextAfterSlowRight,'all',next);
+        }
+        if(e[1]!=='w')continue;
+        const exposure=e[7]==null?'unknown':e[7]>=5?'read':'skipped';
+        const passage=e[9]==null?'unknown':e[9]?'opened':'notOpened';
+        for(const map of [answer.afterMiss,topic.afterMiss]){
+          const group=map[exposure]||={};
+          nextResult(group,passage,next);
+        }
+      }
+    }
+    return answer;
+  }
+  async function studyIndex(days,full,today){
     const chapters={};
     const chapter=id=>{
       if(id&&!Object.hasOwn(chapters,id))chapters[id]=window.HazzardChapterLabel?.(id)||id;
@@ -254,19 +307,22 @@
       for(const entry of [...(row.marks||[]),...(row.opened||[])])chapter(entry.ch);
     }
     const index={chapters,topics:{},openMisses:null};
-    if(!full)return index;
+
     try{
       const [{stats}]=await Promise.all([HazzardStudyHome.libraryStats(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
       for(const [key,name] of entries(stats.topics))index.topics[key]=HazzardMCQ.topicName(name);
       const m=HazzardStats.model(stats);
       if(m.ready&&m.s.log.ok){
-        const misses={};
-        for(const q of m.questions){
-          if(!m.answered(q))continue;
-          const a=m.standing(q);
-          if(a?.checked&&!m.rightNow(q,a))add(misses,q.topic??'unknown',1);
+        index.openMisses={};
+        index.outcomes=attempts(m,index,today);
+        if(full){
+          const opened=new Set(days.filter(row=>!row.d.startsWith('W')&&Date.parse(today)-Date.parse(row.d)<30*86400000)
+            .flatMap(row=>Object.keys(row.r||{}).map(place=>place.split('/')[0])));
+          const yieldByChapter={};
+          for(const q of m.questions)if(q.kind==='past')add(yieldByChapter,q.chapter,1);
+          index.highYieldNotOpened30d=entries(yieldByChapter).filter(([id,n])=>n>=10&&!opened.has(id))
+            .sort((a,b)=>b[1]-a[1]).map(([id])=>window.HazzardChapterLabel?.(id)||id);
         }
-        index.openMisses=misses;
       }
     }catch{} // Offline or unreadable grades leave the current miss count unknown.
     return index;
@@ -336,38 +392,54 @@
     for(let offset=length-1;offset>=0;offset--)minutesByDay[new Date(stop-offset*86400000).toISOString().slice(0,10)]=null;
     const time={},controls={},quick={},wait={},left={},miss={},questions={},explanations={},duration={};
     let answers=0,sittings=0,seconds=0;
-    const observed=[];
+    const observed=[],opened=new Set(),read=new Set();
+    let checks=0,unknownSittings=0;const untilReadingSec={},tapsToStudy={};
     for(const row of days){
       if(!Object.hasOwn(minutesByDay,row.d))continue;
       observed.push(row);
-      let active=0;
       for(const [name,s] of entries(row.s)){
-        active+=s.t||0;if(name!=='Home'){add(time,name,s.t);add(quick,name,s.b);add(wait,name,s.w);}
+        if(!['Home','Backup','Settings','Diagnostics','What’s new','Chapters','Practice','Guide'].includes(name)){add(time,name,s.t);add(quick,name,s.b);add(wait,name,s.w);}
       }
-      seconds+=active;minutesByDay[row.d]=tenth(active/60);
+      let studied=0;
+      for(const [place,r] of entries(row.r)){
+        const [chapter,tab]=place.split('/');
+        if(tab==='Questions'||chapter==='Medicines')continue;
+        if(r.n)opened.add(chapter);
+        if(r.studied||r.read||r.studied==null&&r.t>=5)read.add(chapter);
+      }
       merge(controls,row.c);
-      for(const [,elapsed,n,,screen,,end] of row.i||[]){
+      for(const [,elapsed,n,,screen,,end,reading,delay,taps] of row.i||[]){
+        if(!n&&!reading){if(reading==null)unknownSittings++;else checks++;continue;}
+        studied+=elapsed||0;
+        if(delay!=null)add(untilReadingSec,Math.round(delay),1);
+        if(taps!=null)add(tapsToStudy,taps,1);
         sittings++;answers+=n;
         if(elapsed!=null)add(duration,elapsed,1);
         if(end==='set')add(left,screen,1);
       }
+      seconds+=studied;
+      if(studied)minutesByDay[row.d]=tenth(studied/60);
       for(const q of values(row.q)){merge(questions,q.a);merge(explanations,q.e)}
       for(const [box,x] of entries(row.x))add(miss,box,x.miss);
     }
     if(!observed.length)return null;
     for(const name of Object.keys(time))time[name]=tenth(time[name]);
-    return {study:studySummary(observed,index),minutesByDay,activeSec:tenth(seconds),sittings,medianSittingSec:median(duration),answers,
+    return {study:studySummary(observed,index),checks,unknownSittings,
+      openedWithoutReading:[...opened].filter(id=>!read.has(id)).map(id=>index.chapters[id]||id),
+      firstStudy:{seconds:untilReadingSec,taps:tapsToStudy},minutesByDay,activeSec:tenth(seconds),sittings,medianSittingSec:median(duration),answers,
       answersPerSitting:sittings?tenth(answers/sittings):null,
       medianQuestionSec:median(questions),medianExplanationSec:median(explanations),
       topScreensSec:ranked(time,10),topControls:ranked(controls,10),unusedControls:known.filter(name=>!controls[name]),
       quickExits:ranked(quick),unfinishedSets:ranked(left),noResults:ranked(miss),waitsOver1s:ranked(wait)};
   }
   const legend={
-    time:'Israel dates, including today. Seconds in view stop after 60 s idle. Null means unknown, absent counts in recorded rows mean zero.',
+    outcomes:'Last seven study days. Repeated open misses use the full current-wording log, including removed reviews. Reading means at least 5 visible seconds. Slow means at least 30 seconds before a correct answer. Unknown means no observation. Next grade may still be pending.',
+    landings:'Counts by source, stayed for five active seconds or returned sooner. Resumes compare the last observed section or live question after the break.',
+    time:'Jerusalem study days from 04:00, including today. Seconds in view stop after 60 s idle. Null means unknown, absent counts in recorded rows mean zero.',
     summary:'7d and 30d before file trimming. Ranked lists give names and counts unless marked Sec. Quick exits within 3 s. Controls include zeros across all retained rows.',
     days:'d date or W + week start. c control counts. f trouble counts by screen and kind. end next steps by result screen.',
     s:'Screens. n opens, t seconds, m median and h longest visit in seconds, b quick exits, f five most frequent origins, w waits over 1 s, z total wait seconds.',
-    i:'Sittings by start date, 10 min gap. [hour, active seconds, answers, screens visited, last screen, questions left, ending]. set means unfinished, open is still in progress.',
+    i:'Sittings by start date, 10 min gap. [hour, active seconds, answers, screens visited, last screen, questions left, ending, reading seconds, seconds and taps before study]. Only sittings with reading or answers enter the study median. set means unfinished, open is still in progress.',
     q:'Set/source. n grades, a seconds to answer, e seconds on explanation, p furthest quarter, each as value to count. right/wrong first tries. Other keys count actions.',
     study:'Top chapters [title, seconds, answers, new marks, days]. once counts one tab or question open. returnDays excludes the first day. Other lists show names and counts or seconds.',
     sections:'[chapter/tab, printed heading, seconds or count]. Passed means skipped without a view. Times split by share of visible text.',
@@ -384,9 +456,9 @@
     const source=await HazzardDebug.usage();
     if(!source)return {schema:1,unavailable:'Usage unknown'};
     const {today,days,known}=source;
-    const index=await studyIndex(days,full);
+    const index=await studyIndex(days,full,today);
     const summary={'7d':period(source,7,index)};
-    if(!full)return {summary,days};
+    if(!full)return {summary,days,outcomes:index.outcomes};
     summary['30d']=period(source,30,index);
     const controls=Object.fromEntries(known.map(name=>[name,0]));
     for(const day of days)merge(controls,day.c);
@@ -428,25 +500,31 @@
         td.textContent=item;
       }
     }
-    const chapters=week?.study.topChapters||[];
+    const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
     table.tHead.hidden=!chapters.length;
-    if(!week)row('Usage',usage?.days?'No activity recorded yet':'Unknown');
+    row('Answers',result?.answers??week?.answers??'Unknown');
+    row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
+    row('Still wrong after two or more misses',result?String(result.repeatedOpen):'Unknown');
+    if(!week||!week.sittings)row('Study on this phone',usage?.days?'No study sittings recorded yet':'Unknown');
     else{
       for(const [name,time,answers,marks] of chapters.slice(0,3))row(name,time>0&&time<3?'<0.1':tenth(time/60),answers,marks);
       const days=values(week.minutesByDay).filter(n=>n!==null).length;
       row('Study time',(week.activeSec>0&&week.activeSec<3?'<0.1':tenth(week.activeSec/60))+' min in '+days+(days===1?' day':' days'));
       row('Sittings',week.sittings+(week.sittings?' · median '+seconds(week.medianSittingSec):''));
-      row('Answers',week.answers+(week.answersPerSitting==null?'':' · '+week.answersPerSitting+' per sitting'));
-      row('Median time','Question '+seconds(week.medianQuestionSec)+' · Explanation '+seconds(week.medianExplanationSec));
+      if(week.medianQuestionSec!=null||week.medianExplanationSec!=null)
+        row('Median time','Question '+seconds(week.medianQuestionSec)+' · Explanation '+seconds(week.medianExplanationSec));
       row('Most time',leader(week.topScreensSec));
-      row('Most used',leader(week.topControls)+' · '+week.unusedControls.length+' unused');
-      const quick=sum(week.quickExits),left=sum(week.unfinishedSets);
-      row('Left early',quick+(quick===1?' visit':' visits')+' within 3 s · '+left+(left===1?' unfinished set':' unfinished sets'));
       row('Searches',sum(week.noResults)+' with no result');
       row('Waits over 1 s',sum(week.waitsOver1s));
     }
+    row('Opened without reading',week?.openedWithoutReading.join(', ')||(usage?.days?'None':'Unknown'));
     table.tBodies[0]?.remove();table.append(body);
   }
+  HazzardDebug.exportReport=async()=>{
+    const [report,usage]=await Promise.all([capture(),usageReport()]);
+    if(!usage||usage.unavailable)throw Error(H.trouble.diagnostics);
+    return JSON.parse(serialize(report,usage));
+  };
   function start(){
     const section=document.getElementById('readerDebug');if(!section)return;
     section.insertAdjacentHTML('beforeend',`
@@ -455,8 +533,8 @@
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
       <table><caption>Last 7 days</caption><thead hidden><tr><th scope="col">Chapter</th><th scope="col">Min</th><th scope="col">Questions</th><th scope="col">Marks</th></tr></thead></table>
-      <p>Usage is kept on this phone only and is part of the file you save.</p>
-      <p role="status">Up to 512 KiB. Includes usage totals, recent screens, actions and timings. No answer choices, notes or typed text.</p>
+      <p>Save file includes your notes, answers and diagnostics. Copy shares only errors and timings.</p>
+      <p role="status"></p>
       <textarea aria-label="Select diagnostics to copy" readonly hidden></textarea><pre></pre>`);
     const table=section.querySelector('table'),dialog=section.querySelector('dialog');
     const status=section.querySelector('[role=status]'),pre=section.querySelector('pre'),area=section.querySelector('textarea');
@@ -489,22 +567,23 @@
           }catch{status.textContent='The log could not be fully cleared. Try again.'}
           describe(await safely(H.totals));showWeek(table,await safely(()=>usageReport(false)));return;
         }
-        status.textContent='Measuring cached files…';
-        const [report,usage]=await Promise.all([capture(),safely(usageReport)]);
-        describe(report.records);showWeek(table,usage);
-        const json=serialize(report,usage);
-        // Laying out months of daily rows can block Back long after the file is ready.
-        const preview=JSON.parse(json);
-        delete preview.usage;
-        pre.textContent=JSON.stringify(preview,null,2);
-        if(action==='copy'){
-          try{await navigator.clipboard.writeText(json);status.textContent='Copied. Usage details are in the copy.'}
-          catch{area.hidden=false;area.value=json;area.select();status.textContent='Select and copy the diagnostics below, including usage details.'}
-        }else{
-          const url=URL.createObjectURL(new Blob([json],{type:'application/json'})),a=document.createElement('a');
-          a.href=url;a.download='hazzard-debug-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';a.click();
-          setTimeout(()=>URL.revokeObjectURL(url),60000);status.textContent='Diagnostics downloaded. Usage details are in the file.';
+        if(action==='save'){
+          status.textContent='Preparing backup…';
+          await HazzardDebug.saveNotebook();
+          status.textContent=document.querySelector('#backupStatus')?.textContent||'';
+          return;
         }
+        status.textContent='Preparing errors and timings…';
+        const report=await capture();
+        // The clipboard is for a support conversation. Omit usage, the backup,
+        // storage keys and the sequence of controls and screens.
+        const {schema,capturedAt,pageVersion,workers,performance}=report;
+        const errors=Array.isArray(report.errors)?report.errors.map(({before,...entry})=>entry):[];
+        const {actions,events,...timings}=performance||{};
+        const json=technicalJSON({schema,capturedAt,pageVersion,workers,performance:timings,errors});
+        pre.textContent=JSON.stringify(JSON.parse(json),null,2);
+        try{await navigator.clipboard.writeText(json);status.textContent='Errors and timings copied.'}
+        catch{area.hidden=false;area.value=json;area.select();status.textContent='Select and copy the errors and timings below.'}
       }catch{status.textContent=HazzardHealth.trouble.diagnostics}finally{busy=false}
     });
   }

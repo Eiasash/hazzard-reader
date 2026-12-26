@@ -58,6 +58,7 @@
       const bottom=Math.min(innerHeight,host.getBoundingClientRect().bottom,
         one('#appTabs')?.getBoundingClientRect().top||innerHeight,
         view.read?innerHeight:host.querySelector(':scope>.mcq-actions')?.getBoundingClientRect().top||innerHeight);
+      if(view.phase==='explanation')u.exposure(r.height>0&&r.top<bottom&&r.bottom>0);
       if(r.height>0&&r.top<bottom&&r.bottom>0)u.quarter(Math.min(4,Math.ceil(4*(bottom-r.top)/r.height)));
     });
     // Read geometry only once a scroll settles, never inside the scroll event.
@@ -125,7 +126,7 @@
       painting=requestAnimationFrame(()=>{painting=0;inspect()});
     }
     function shown(host,q,position,total,chosen,review,left){
-      const old=frames.get(host),token=old?.position===position?old.token:{};
+      const old=frames.get(host),token=old?.position===position&&old.q?.id===q?.id?old.token:{};
       frames.set(host,{q,review,total,source:source(q.kind,q.source==='harrison-rq'),position,token,chosen,left:typeof left==='function'?left():left});
       refresh();
     }
@@ -317,7 +318,7 @@
     addEventListener('hazzard-answers-saved',safe(({detail})=>{if(detail&&Object.hasOwn(detail,'first'))u.answer(detail.first)}));
     addEventListener('hazzard-flashcards-change',refresh);
     addEventListener('hazzard-today-progress',()=>{if(view.kind==='today'||view.kind==='quick')refresh()});
-    return {tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
+    return {answerClock:safe(u.answerClock),trackAttempt:safe(u.trackAttempt),tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
       note:safe(note),changed:safe(changed),bookChanges:safe(bookChanges),removed:safe(removed),bookmark:safe(bookmark),
       opened:safe(opened),media:safe(media),card:safe(card)};
   }
@@ -414,7 +415,7 @@
     ['#fastScrollTop','jump to top'],['#fastScrollBottom','jump to end'],['#fastScrollTrack','fast scroll'],
     ['#guideSectionsButton','guide sections'],['#guideSectionsList a','guide section'],['[data-panel=contents]','sections'],
     ['.section-group-toggle,[data-group-toggle]','section group'],['.reader-section-link,[data-jump]','jump to section'],
-    ['#readerSectionOutline button','outline'],['#panelExpand','expand panel'],['#closePanel','close panel'],
+    ['#readerSectionOutline button','outline'],['#edgeSections','sections'],['#panelExpand','expand panel'],['#closePanel','close panel'],
     ['.companion-collapse,[data-companion-toggle]','toggle companion'],['.companion-open','open companion'],
     ['[data-read-toggle]','mark as read'],['.reading-toggle~a','next chapter'],['.exam-count-toggle','asked questions'],
     ['#chapterRows .chapter-name','open chapter'],['#chapterRows a','chapter questions'],['[data-retry]','retry chapters'],
@@ -424,6 +425,7 @@
     ['#chapterSearch','chapters search'],['#notebookSearch','notebook search'],['#drugSearch','medicines search'],
     ['#findText','page search'],['[data-chapter-question-search]','question search'],['.question-search input','find questions'],
     ['.directory-topic-sheet input[type=search]','topic search'],
+    ['[data-source=book]','Book table'],['[data-source=summary]','Summary table'],
     ['.open-table','table viewer'],['.table-bookmark','bookmark'],
     ['[data-layout=grid]','table grid'],['[data-layout=cards]','table cards'],['.table-close','close table'],['.table-fit','fit table'],
     ['.zoom-actual','actual size'],['.zoom-fit','fit image'],['.zoom-close','close image'],['.zoom-in,[data-zoom=in]','zoom in'],
@@ -440,12 +442,17 @@
     ...byControl('debug',{copy:'copy log',save:'save log',clear:'clear log',errors:'clear errors',all:'clear errors and usage',cancel:'cancel clear'}),
     ['.tip','help'],['.sheet-close','close sheet'],['.sheet-row','sheet choice'],['[data-panel]','panel'],
     ['.memory-hook>summary','memory aid'],['.cram-card>summary','key numbers chapter'],['summary','section'],['a[href],[role=link]','link'],['textarea','edit note'],['input','field'],['select','select'],
-    ['button,[role=button]','button']
+    ['.question-navigator button','question navigator'],['.directory-filter button','question filters'],
+    ['.choice-chips button','choose filter'],['.settings-group button','settings action'],
+    ['.practice-card button','start practice'],['#copy button','chapter control'],
+    ['#mcqViewport button','question control'],['#panel button','panel action'],
+    ['#notebook button','notebook action'],['dialog button','dialog action'],
+    ['button,[role=button]','reader control']
   ];
   function controlFor(target){
     const el=target?.closest?.('button,a[href],summary,[role=button],[role=link],select,input,textarea,[data-mark-key],[data-answer-highlight],[data-range],[data-marked],#fastScrollTrack');
     if(!el||el.disabled)return [];
-    return [el,controls.find(([selector])=>el.matches(selector))?.[1]||'button'];
+    return [el,controls.find(([selector])=>el.matches(selector))?.[1]||'reader control'];
   }
   // The clock is monotonic. Only the calendar and the gap across a restart use wall time.
   // A running visit needs no timer. On the next event, charge at most the first idle minute.
@@ -453,7 +460,8 @@
     const clock=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'});
     const date=ms=>{
       const p=Object.fromEntries(clock.formatToParts(ms).map(x=>[x.type,x.value]));
-      return {d:p.year+'-'+p.month+'-'+p.day,hour:+p.hour};
+      const d=window.HazzardReview?.day(ms)||new Date(Date.UTC(+p.year,+p.month-1,+p.day-(+p.hour<4))).toISOString().slice(0,10);
+      return {d,hour:+p.hour};
     };
     const minute=60000,gap=10*minute,day=86400000;
     const seconds=ms=>Math.round(ms/100)/10;
@@ -469,6 +477,32 @@
     let at=performance.now(),wall=Date.now(),last=at,writeAt=at,studyTime=0;
     let cal=date(wall),phaseTime=0,depth=0,chosen=false,offer,channel;
     const searches=new Map();
+    // Only this live view knows the attempt ID. Usage receives totals only.
+    let attempt,exposure=0,watching=false,returnTo,arrival;
+    const readyToRead=5000;
+    let sitting=0,taps=0,started=false;
+    function answerClock(q){
+      tick();
+      if(!meta.q||meta.q.id!==q.id||meta.phase!=='question'||!meta.kind)return null;
+      return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
+    }
+    function trackAttempt(id,token){attempt={id,token,opened:false};exposure=0;watching=false;}
+    function saveExposure(){
+      if(!attempt)return;
+      window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,Math.round(exposure/1000),attempt.opened);
+    }
+    function firstStudy(){
+      if(!part||started)return;
+      started=true;part.i[8]=seconds(sitting);part.i[9]=taps;
+    }
+    function closeArrival(){
+      if(!arrival)return;
+      inc(bucket(row(),'landings',arrival.kind),studyTime-arrival.at<readyToRead?'back':'stayed');
+      arrival=null;
+    }
+    function arrive(kind){closeArrival();arrival={kind,at:studyTime,name};}
+    function heading(){return focus.reduce((a,b)=>!a||b.share>a.share?b:a,null)?.title}
+
     const row=(d=cal.d)=>data.days[d]||={d};
     const screenRow=()=>bucket(row(),'s',name);
     const questions=(kind=meta.kind,source=meta.source)=>bucket(row(),'q',kind+'/'+(source||'unknown'));
@@ -476,7 +510,7 @@
     function start(){
       if(!active||!name)return;
       if(!part){
-        part={d:cal.d,start:wall,stop:wall,i:[cal.hour,0,0,[],name,null,'other']};
+        part={d:cal.d,start:wall,stop:wall,i:[cal.hour,0,0,[],name,null,'other',0,null,null]};
         data.sits.push(part);
       }
       const i=part.i;
@@ -496,7 +530,12 @@
       if(!visit)return;
       const o=screenRow();
       bump(o,'v',visit.ms);
-      if(visit.ms<=3000)inc(o,'b');
+      if(meta.read&&focus.length){
+        const title=heading();
+        if(title)inc(bucket(reading(),'h',title),'exit');
+      }
+      if(arrival&&arrival.name===name)closeArrival();
+      if(meta.phase&&visit.ms<=3000)inc(o,'b');
       from=name;visit=null;
     }
     function endPhase(){
@@ -504,6 +543,9 @@
         const q=questions();
         bump(q,'e',phaseTime);
         if(depth)inc(q.p||={},depth);
+      }
+      if(meta.phase==='explanation'){
+        saveExposure();attempt=null;watching=false;exposure=0;
       }
       phaseTime=depth=0;chosen=false;
     }
@@ -517,12 +559,22 @@
         inc(questionTab(meta.q),'t',ms);
         inc(subject(meta.q),meta.phase==='explanation'?'e':'t',ms);
       }
+      sitting+=ms;
+      if(meta.read&&!meta.read.endsWith('/Questions')){
+        if(!visit.studied&&visit.ms+ms>=readyToRead){
+          visit.studied=true;inc(reading(),'studied');firstStudy();
+          part.i[7]+=visit.ms;
+        }
+        if(visit.studied)part.i[7]+=ms;
+      }
+      if(meta.phase==='explanation'&&watching)exposure+=ms;
+      if(arrival&&studyTime+ms-arrival.at>=readyToRead){inc(bucket(row(),'landings',arrival.kind),'stayed');arrival=null;}
       visit.ms+=ms;studyTime+=ms;phaseTime+=ms;part.i[1]+=ms;
     }
     function tick(input=false){
       const now=performance.now(),stamp=Date.now(),elapsed=now-at;
       const ms=active?Math.max(0,Math.min(elapsed,last+minute-at)):0;
-      // A changed clock must never extend a visit. Split real activity at Israel midnight.
+      // A changed clock must never extend a visit. Split real activity at the Jerusalem study-day boundary.
       if(Math.floor(stamp/minute)!==Math.floor(wall/minute)){
         const next=date(stamp);
         if(next.d!==cal.d&&ms&&Math.abs(stamp-wall-elapsed)<2000){
@@ -530,7 +582,10 @@
           charge(split);cal=next;charge(ms-split);
         }else{charge(ms);cal=next}
       }else charge(ms);
-      if(now-last>=gap){leave();endPhase();part=null;searches.clear()}
+      if(now-last>=gap){
+        if(meta.read||meta.q)returnTo={name,heading:heading(),token:meta.token};
+        leave();endPhase();part=null;searches.clear();started=false;sitting=taps=0;
+      }
       wall=stamp;at=now;
       if(input)last=now;
       if(active&&now-last<minute){
@@ -540,8 +595,19 @@
     }
     function screen(next,info={}){
       tick();
-      if(name!==next)leave();
+      if(returnTo){
+        if(returnTo.name!==next)inc(bucket(row(),'resumes',returnTo.name),'differentScreen');
+        else if(returnTo.token)inc(bucket(row(),'resumes',next),info.token===returnTo.token?'samePlace':'differentPlace');
+        else if(returnTo.heading)inc(bucket(row(),'resumes',next),heading()===returnTo.heading?'samePlace':'differentPlace');
+        else inc(bucket(row(),'resumes',next),'unknown');
+        returnTo=null;
+      }
+      if(name!==next){
+        if(arrival?.pending){arrival.name=next;arrival.pending=false;}
+        leave();
+      }
       if(meta.read!==info.read)resetSections();
+      if(meta.phase==='explanation'&&info.phase!=='explanation')watching=false;
       if(info.q&&info.token!==meta.token&&active){
         inc(subject(info.q),'n');
         const tab=questionTab(info.q);inc(tab,'n');
@@ -561,7 +627,7 @@
       tick();
       if(!kind||!n)return;
       const q=questions(kind,source);
-      if(part)part.i[2]+=n;
+      firstStudy();if(part)part.i[2]+=n;
       inc(q,'n',n);
       if(right)inc(q,'right',right);
       if(wrong)inc(q,'wrong',wrong);
@@ -630,13 +696,49 @@
       title=title||null;
       const entry=list.find(r=>r.ch===ch&&r.title===title&&r.type===type);
       if(entry)entry.n++;else list.push({ch,type,title,n:1});
+      if(type==='table')tableOpen(ch,title);
+    }
+    // Watch only the current viewer. Its contents can switch between
+    // Summary and Book without closing the dialog.
+    let table;
+    function tableOpen(ch,title){
+      requestAnimationFrame(()=>{
+        const dialog=document.querySelector('#tableViewer[open]');
+        if(!dialog)return;
+        const stage=dialog.lastElementChild;
+        const source=()=>dialog.querySelector('.table-versions [aria-pressed=true]')?.dataset.source;
+        const metric=key=>{
+          const list=row().tables||=[];
+          const layout=dialog.dataset.layout==='cards'?'cards':'grid';
+          const view=source()==='book'?'Book':source()==='summary'?'Summary':meta.read?.split('/')[1]||'Questions';
+          let data=list.find(e=>e.ch===ch&&e.title===title&&e.layout===layout&&e.view===view);
+          if(!data)list.push(data={ch,title,layout,view});
+          inc(data,key);
+        };
+        if(table?.dialog===dialog){table.changed();return;}
+        const start=performance.now(),events=new AbortController(),opts={signal:events.signal,passive:true};
+        let x=stage.scrollLeft,swiped=false;
+        table={dialog,changed:()=>metric('chosen')};
+        metric('opens');
+        stage.addEventListener('touchstart',()=>{x=stage.scrollLeft;},opts);
+        stage.addEventListener('scrollend',()=>{
+          if(!swiped&&Math.abs(stage.scrollLeft-x)>12){metric('sideways');swiped=true;}
+        },opts);
+        dialog.addEventListener('click',e=>{
+          if(e.target.closest('[data-layout],[data-source]'))metric('chosen');
+        },opts);
+        dialog.addEventListener('close',()=>{
+          if(performance.now()-start<5000)metric('closedWithin5s');
+          events.abort();table=null;
+        },opts);
+      });
     }
     document.addEventListener('change',event=>{
       const el=event.target;
       if(meta.read&&el.matches?.('[data-read-toggle]')&&el.checked)inc(reading(),'read');
     });
     const track={
-      mark,opened,sections,gradedTopic,chapter,headingFor:node=>window.HazzardSections?.headingFor(node),
+      answerClock,trackAttempt,mark,opened,sections,gradedTopic,chapter,headingFor:node=>window.HazzardSections?.headingFor(node),
       screen,chosen:chosenNow,grades,
       answer(outcome){
         chosenNow();
@@ -647,8 +749,9 @@
         if(meta.kind)inc(questions(),key,n);
         else if(meta.read)inc(reading(),key,n);
       },
+      exposure(visible){tick();watching=visible;},
       quarter(n){
-        if(meta.phase==='explanation')depth=Math.max(depth,n);
+        if(meta.phase==='explanation'){watching=true;depth=Math.max(depth,n);}
         if(meta.read){const r=reading();r.p=Math.max(r.p||0,n)}
       },
       startSearch(box){
@@ -669,6 +772,7 @@
         tick();
         const s=searches.get(box);if(!s?.done||s.hit)return;
         const x=bucket(row(),'x',box);
+        arrive('search');arrival.pending=true;
         inc(x,'hit');inc(x,'t',studyTime-s.start);s.hit=true;
       },
       end(step){if(name)inc(bucket(row(),'end',name),step)}
@@ -679,9 +783,9 @@
     function merge(to,delta,group){
       for(const [k,v] of Object.entries(delta)){
         if(!group&&k==='d')continue;
-        if(!group&&(k==='marks'||k==='opened')){
+        if(!group&&(k==='marks'||k==='opened'||k==='tables')){
           const list=to[k]||=[];
-          const fields=k==='marks'?['ch','tab','h','topic','c']:['ch','type','title'];
+          const fields=k==='marks'?['ch','tab','h','topic','c']:k==='tables'?['ch','title','view','layout']:['ch','type','title'];
           for(const entry of v){
             const match=list.find(x=>fields.every(f=>x[f]===entry[f]));
             if(match){for(const [key,n] of Object.entries(entry))if(!fields.includes(key))inc(match,key,n)}
@@ -702,6 +806,10 @@
       for(const {d,start,stop,i} of batch.sits){
         const prev=db.tail,prior=prev&&db.days[prev.d]?.i?.at(-1);
         if(prior&&start-prev.stop<gap&&stop-prev.start>=0){
+          if(prior[8]==null&&i[8]!=null){
+            prior[8]=seconds(prior[1])+i[8];prior[9]=i[9];
+          }
+          prior[7]=(prior[7]||0)+i[7];
           prior[1]+=i[1];prior[2]+=i[2];
           prior[3]=[...new Set([...prior[3],...i[3]])];
           if(stop>=prev.stop)prior.splice(4,3,...i.slice(4));
@@ -763,11 +871,12 @@
       tick();active=false;
     }
     function hide(){
-      pause();leave();endPhase();flush();
+      pause();leave();saveExposure();watching=false;flush();
     }
     function resume(){
       if(document.hidden||active||!document.hasFocus())return;
       tick(true);active=true;start();channel?.postMessage('active');
+      requestAnimationFrame(()=>window.HazzardDebug?.study?.scroll());
     }
     addEventListener('blur',pause);
     addEventListener('focus',resume);
@@ -775,6 +884,7 @@
     addEventListener('pageshow',resume);
     document.addEventListener('visibilitychange',()=>document.hidden?hide():resume());
     function reset(){
+      attempt=arrival=returnTo=null;started=watching=false;exposure=sitting=taps=0;
       data=local();part=visit=from=null;phaseTime=depth=studyTime=0;chosen=false;searches.clear();
       at=last=writeAt=performance.now();wall=Date.now();cal=date(wall);
     }
@@ -809,7 +919,7 @@
         if(o.e!=null)o.e=seconds(o.e);
         for(const h of Object.values(o.h||{}))h.t=seconds(h.t||0);
       }
-      for(const i of r.i||[])i[1]=seconds(i[1]);
+      for(const i of r.i||[]){i[1]=seconds(i[1]);if(i[7]!=null)i[7]=seconds(i[7]);}
       return r;
     }
     async function report(){
@@ -825,27 +935,43 @@
     }
     // Only fixed selectors can name a missed target. Never derive a name from HTML,
     // a user-edited note, the contents of a link, or the ID of a question.
+    const names=['Answer choice','Question text','Answer explanation','Answer result','Question','Question topic',
+      'Question toolbar','Question page','Table title','Table','Table rows','Study section',
+      'Memory hook','Key numbers','Chapter tabs','Notebook entry','Chapter row','Card actions',
+      'Practice set','Settings row','Flashcard','Medicine row','Reader notice','Chapter header','Bottom tabs',
+      'Question area','Marking tools','Reading area','Side panel','Home','Chapter list'];
     const owners=['.mcq-choice','.mcq-stem','.mcq-explanation','.mcq-feedback','.mcq-question','.mcq-topic',
       '.mcq-toolbar','.mcq-page','.reading-table-title','.reading-table-frame','.reading-table','.study-block',
       '.memory-hook','.key-numbers','.chapter-switch','.notebook-row','.chapter-row','.card-actions',
       '.practice-card','.settings-row','.flashcard','.drug-row','#readerNotice','#chapterHeader','#appTabs',
       '#mcqViewport','#markBar','#readerScroll','#panel','#desk','#library'];
     const target=owners.join(',');
-    let clicked,clickedAt=-Infinity,backAt=-Infinity,headerAt=-Infinity,tapAt,waiting;
+    let closingAt=-Infinity,clicked,clickedAt=-Infinity,backAt=-Infinity,headerAt=-Infinity,tapAt,waiting;
     function back(now){
       if(now-backAt<=3000)fault('back twice');
       backAt=now;
     }
     addEventListener('popstate',e=>{
       const now=performance.now(),idx=e.state?.hazzardTrail?.index;
-      if(now-headerAt>600&&idx<window.HazzardRouter?.trail?.().cursor)back(now);
+      if(now-closingAt>1200&&now-headerAt>600&&idx<window.HazzardRouter?.trail?.().cursor)back(now);
     },true);
     function tap(el,label,node){
       activity();if(!active)return;
+      taps++;
+      if(el?.matches('a[href]')&&el.closest('.mcq-question,.sim-page')&&el.origin===location.origin&&el.search.includes('chapter=')){
+        if(attempt)attempt.opened=true;
+        arrive('answer link');arrival.pending=true;
+      }else if(label==='jump to section'){arrive('Sections');arrival.pending=true;}
+      else if(label==='reading link'||label==='reading chapter'||label==='page link'){arrive('reading link');arrival.pending=true;}
+      if(label==='font size')inc(bucket(row(),'sizes',name),['small','medium','large'].includes(el.dataset.size)?el.dataset.size:'other');
       if(!el){
         const owner=node.closest?.(target);
-        fault('miss '+(owners.find(s=>owner?.matches(s))||'other'));
+        const spot=names[owners.findIndex(s=>owner?.matches(s))];
+        fault('miss '+(spot&&spot!=='Side panel'?spot:name||'Reader background'));
         return;
+      }
+      if(el.matches('.table-close,.zoom-close,.sheet-close,#closePanel,button[value=cancel]')||label.startsWith('close ')){
+        closingAt=at;backAt=-Infinity;
       }
       inc(row().c||={},label);
       if(clicked===el&&at-clickedAt<=600)fault('repeat '+label);
@@ -867,7 +993,13 @@
       const ms=r.start+r.settledMs-waiting.start;
       if(ms<=1000||ms>=minute)return;
       const o=screenRow();
-      if(!waiting.logged)inc(o,'w');
+      if(!waiting.logged){
+        inc(o,'w');
+        const assets=performance.getEntriesByType('resource').filter(e=>e.startTime>=r.start&&e.responseEnd<=r.start+r.settledMs)
+          .sort((a,b)=>b.duration-a.duration);
+        const step=assets[0]?.duration>500?H.pathOnly(assets[0].name):r.firstRenderMs>1000?'opening screen':'layout';
+        inc(bucket(row(),'waits',name),step||'loading');
+      }
       inc(o,'z',ms-waiting.logged);waiting.logged=ms;
     }
     function offered(version){

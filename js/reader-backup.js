@@ -19,6 +19,7 @@ function mergeNotebookValue(key,current,incoming,paper){
   if(key===removals.key)return removals.merge(current,incoming);
   if(key===HazzardExamAttempts.KEY)return HazzardExamAttempts.merge(current,incoming);
   if(key===HazzardMCQ.SETTINGS_KEY)return HazzardMCQ.mergeSettings(current,incoming);
+  if(key===HazzardMCQ.LOG_KEY)return HazzardMCQ.mergeLog(current??HazzardMCQ.emptyLog(),incoming);
   if(current===null)return incoming;
   if(key===HazzardStorage.explanationFlags.key){
     const items={...current.items};
@@ -30,7 +31,6 @@ function mergeNotebookValue(key,current,incoming,paper){
   }
   if(key===HazzardMCQ.KEY)return HazzardMCQ.mergeStore(current,incoming);
   if(key===HazzardMCQ.PAPER_KEY)return HazzardMCQ.mergePaper(current,incoming);
-  if(key===HazzardMCQ.LOG_KEY)return HazzardMCQ.mergeLog(current,incoming);
   if(key===HazzardMCQ.BAD_KEY)return HazzardMCQ.mergeBad(current,incoming);
   if(key===HazzardMCQ.SAVED_KEY)return HazzardMCQ.mergeSaved(current,incoming);
   if(key===HazzardMCQ.FLAGS_KEY)return HazzardMCQ.mergeFlags(current,incoming);
@@ -81,9 +81,6 @@ function validDeviceFileValue(key,raw){
   if(key===LAST_BACKUP_KEY)return /^\d+$/.test(raw);
   if(key===HazzardMCQ.MIGRATION_KEY)return raw==='1';
   if(key==='hazzard-whats-new-seen-v1')return /^v\d+$/.test(raw);
-  try{const value=JSON.parse(raw);
-    if(key==='hazzard-debug-log-v1')return isRecord(value)&&value.schema===1&&Array.isArray(value.entries);
-  }catch{}
   return false;
 }
 function downloadableNotebook(){
@@ -263,11 +260,38 @@ confirmSent.onclick=()=>{
     }
   }).catch(()=>{});
 }
- function canShareNotebook(){
-   return !!navigator.share&&!!navigator.canShare?.({files:[new File(['{}'],'notebook.txt',{type:'text/plain'})]});
- }
+function shareableNotebook(contents,stem){
+  if(!navigator.share)return;
+  // Some Android share sheets accept only plain text. Keep the same JSON bytes.
+  for(const [ext,type] of [['.json','application/json'],['.json','text/plain'],['.txt','text/plain']]){
+    try{
+      const file=new File([contents],stem+ext,{type});
+      if(navigator.canShare?.({files:[file]}))return file;
+    }catch{} // A rejected file type must not break the other backup controls.
+  }
+}
+// Only a requested file carries diagnostics. A slow or failed report must not
+// prevent a backup or outlast the tap that opened the native share sheet.
+async function notebookFile(notebook){
+  // Keep send receipts comparable to the on-device rows, even when the file
+  // needs a legacy-readable representation of the attempt times.
+  const key=HazzardMCQ.LOG_KEY;
+  if(Object.hasOwn(notebook.storage,key)&&HazzardMCQ.portableLog){
+    const log=HazzardMCQ.portableLog(notebook.storage[key]);
+    if(typeof log==='string')notebook={...notebook,storage:{...notebook.storage,[key]:log}};
+  }
+  let timer;
+  try{
+    const report=HazzardLoadScript('js/reader-debug-export.js').then(()=>HazzardDebug.exportReport());
+    const diagnostics=await Promise.race([report,new Promise(resolve=>{timer=setTimeout(resolve,3000)})]);
+    if(isRecord(diagnostics)&&Number.isInteger(diagnostics.schema)&&diagnostics.capturedAt&&isRecord(diagnostics.usage)){
+      return {json:JSON.stringify({...notebook,diagnostics}),notice:''};
+    }
+  }catch{}finally{clearTimeout(timer)}
+  return {json:JSON.stringify(notebook),notice:' Diagnostics were unavailable and left out.'};
+}
  const sendNotebook=$('#sendNotebook');
- sendNotebook.hidden=!canShareNotebook();
+ sendNotebook.hidden=!shareableNotebook('{}','notebook');
  async function exportBackup(send,confirmed=false){
   if(exportBusy)return;
   exportBusy=true;
@@ -286,30 +310,32 @@ confirmSent.onclick=()=>{
     const kept=(notebook.unsaved?' Some recent practice changes are not saved on this phone yet; the file keeps a separate copy of them.':'')+(notebook.pendingNotes?' '+(notebook.pendingNotes.length===1?'An unsaved note is':notebook.pendingNotes.length+' unsaved notes are')+' kept separately in the file.':'');
     notebook.storage[LAST_BACKUP_KEY]=String(at);
     const stem='hazzard-notebook-'+backupDate(at).filename+'-'+crypto.randomUUID().slice(0,6);
-    const json=new Blob([JSON.stringify(notebook,null,2)]);
+    const {json,notice}=await notebookFile(notebook);
      if(send){
-       // Android Chrome accepts plain text attachments; the notebook payload is still JSON.
-       const payload={files:[new File([json],stem+'.txt',{type:'text/plain'})]};
+       let file;
        try{
-         if(!navigator.canShare?.(payload))throw Error(HazzardHealth.trouble.share);
-         await navigator.share(payload);
+         file=shareableNotebook(json,stem);
+         if(!file)throw Error(HazzardHealth.trouble.share);
+         await navigator.share({files:[file]});
        }catch(error){notebookStatus(error.name==='AbortError'?'Sharing canceled.':HazzardHealth.trouble.share);return;}
+       const operation='Share sheet opened.'+notice;
+       try{pendingSend={name:file.name,fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}
+       catch{notebookStatus(operation+' '+HazzardHealth.trouble.backupCount);return}
+       showPendingSend();
+       try{sessionStorage.setItem(BACKUP_SENT_KEY,JSON.stringify(pendingSend))}
+       catch{try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}notebookStatus(operation+' After sending, confirm in this tab before reloading.');return}
+       notebookStatus(operation+' After sending the file, confirm below.'+kept);
      }else{
        downloadBackup(new File([json],stem+'.json',{type:'application/json'}));exportedBackupFile=at;
        let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' '+HazzardHealth.trouble.backupDate;}
-       refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Keep the file somewhere safe.'+kept+dateNote);return;
+       refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Check Downloads.'+notice+kept+dateNote);
      }
-     const operation='Share sheet opened.';
-     try{pendingSend={name:stem+'.txt',fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}
-    catch{notebookStatus(operation+' '+HazzardHealth.trouble.backupCount);return}
-    showPendingSend();
-    try{sessionStorage.setItem(BACKUP_SENT_KEY,JSON.stringify(pendingSend))}
-    catch{try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}notebookStatus(operation+' After sending, confirm in this tab before reloading.');return}
-    notebookStatus(operation+' After sending the file, confirm below.'+kept);
   }catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.backup))}
   finally{exportBusy=false;for(const button of buttons)button.disabled=false}
 }
-$('#backupNotebook').onclick=()=>exportBackup(false);
+const saveFile=()=>exportBackup(false);
+$('#backupNotebook').onclick=saveFile;
+if(window.HazzardDebug)HazzardDebug.saveNotebook=saveFile;
  sendNotebook.onclick=()=>exportBackup(true);
 // Validate the separate drafts before combining them with any regular store.
 function practiceDrafts(drafts){
@@ -364,13 +390,23 @@ function restorePendingNotes(notes,storage){
   return kept;
 }
 $('#restoreNotebook').onclick=()=>$('#notebookBackupFile').click();
+function readBackup(text){
+  try{return JSON.parse(text)}catch{
+    // Diagnostics are written last. If that tail was cut short, accept only
+    // a complete, independently parseable notebook, with all usual checks.
+    const start=text.search(/,\s*"diagnostics"\s*:/);
+    if(start>=0)try{return JSON.parse(text.slice(0,start)+',"diagnostics":null}')}catch{}
+    throw Error(HazzardHealth.trouble.wrongFile);
+  }
+}
 async function restoreFile(event){
   const file=event.target.files?.[0];if(!file)return;
   const restoreButton=$('#restoreNotebook');setButtonUnavailable(restoreButton,'Restoring the selected file…');
   notebookStatus('Restoring the selected file…');
   try{
-    let backup;try{backup=JSON.parse(await file.text())}catch{throw new Error(HazzardHealth.trouble.wrongFile)}
+    const backup=readBackup(await file.text());
     if(backup?.format!=='hazzard-notebook-backup'||backup.version!==1||!isRecord(backup.storage))throw new Error(HazzardHealth.trouble.wrongFile);
+    const diagnosticsNote=Object.hasOwn(backup,'diagnostics')?' Diagnostics were left out.':'';
     if(reader.mcq?.hasUnsaved)throw new Error(HazzardHealth.trouble.pendingGrade);
     await HazzardMCQ.loadAliases();
     HazzardStorage.invalidateStudyValues();
@@ -381,6 +417,8 @@ async function restoreFile(event){
     // count as absent when applying removals or recovering damaged local data.
     const incomingValues=new Map();
     for(const [key,raw] of Object.entries(backup.storage)){
+      // Older notebooks also carried the device's original local error log.
+      if(/^hazzard-debug-log-v1(?:-unreadable-[0-9-]+)?$/.test(key)){delete backup.storage[key];continue;}
       if(deviceFileKeys.has(key)||recoveryFileKey(key)){
         if(validDeviceFileValue(key,raw))continue;
       }else{
@@ -496,6 +534,7 @@ async function restoreFile(event){
       return HazzardStorage.storeLabel(key);
     }))];
     notebookStatus((changes.length?'Backup merged.':keptNotes.length||unreadableInFile.size||damagedCount?'Saved items checked.':'Everything in this backup is already saved.')+
+      diagnosticsNote+
       (damagedCount?' Kept '+damagedCount+(damagedCount===1?' damaged entry':' damaged entries')+' aside. Keep the original file.':'')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(skipped.length?' Skipped unreadable data from the file: '+skipped.join(', ')+'. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.restore))}
@@ -591,5 +630,5 @@ function showKeptBackupItems(notes){
     }
     return paneReady;
   }
-return {restoreFile,showSettings,saveFile:()=>exportBackup(false)};
+return {restoreFile,showSettings,saveFile};
 };

@@ -927,7 +927,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             const prevRev=HazzardReview.withGradeTime(review.items[id],prevAns,q),correct=(q.accepted||[q.c]).includes(prior.selected);
             const unsure=!!prevRev?.unsure;
             review.items[id]=HazzardReview.result(prevRev,{correct,unsure},at);
-            const log=logAction(q,'answer',crypto.randomUUID(),at,previousAnswers);
+            const log=logAction(q,'answer',null,at,previousAnswers);
             if(!log)throw Error(HazzardHealth.trouble.logSave);
             log.entry[1]=correct?'c':'w';
             (attempts.items[id]||=[]).push(log.entry);
@@ -2121,9 +2121,13 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(previousAnswer?.at||0)+1,(localNew?.at||0)+1);
         const nextState=grade(q,chosenIndex,at,previousAnswer);
          const todayTag=overdueMode?'review:'+(todaySession()?.run?todaySession().run+':':''):(bonusMode?'bonus:':inBatch?'review:':'new:')+(todayRun?todayRun.run+':':'');
-         const eventId=(todayMode&&!priorDay()?'today:'+todayTag:'')+crypto.randomUUID();
-        const log=annulledMock?null:logAction(q,'answer',eventId,at);
-        if(log)log.entry[1]=isCorrect?'c':'w';
+         const eventId=(todayMode&&!priorDay()?'today:'+todayTag:'')+HazzardMCQ.attemptCode(at);
+        const log=annulledMock?null:logAction(q,'answer',eventId,at,{[q.id]:previousAnswer});
+        if(log){
+          log.entry[1]=isCorrect?'c':'w';
+          const timing=window.HazzardDebug?.study?.answerClock(q);
+          if(timing)log.entry.push(...timing);
+        }
         try{
           const merged=mergeStore(baseStore,{version:1,answers:{[q.id]:nextState}});
           HazzardStorage.setItem(KEY,JSON.stringify(merged));
@@ -2165,6 +2169,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(isCorrect)todayMisses.delete(q.id);else todayMisses.set(q.id,at);
           persistTodaySession();
         }
+        if(log?.entry.length===10)window.HazzardDebug?.study?.trackAttempt(q.id,eventId);
         HazzardMCQ.gradesSaved({[q.id]:nextState},{first:log?.entry[2]?(isCorrect?'right':'wrong'):null});
         const y=host.scrollTop;render('answer');host.scrollTop=y;
         host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});

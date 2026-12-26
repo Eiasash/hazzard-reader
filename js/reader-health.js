@@ -103,7 +103,7 @@ self.HazzardHealth = (() => {
     try{return context?.()||{};}catch{return {};}
   }
   const reasons=['Wrong offline file list','Missing offline file','Invalid offline file','Hash mismatch','Update incomplete','Offline download interrupted','Failed to fetch','Failed to register a ServiceWorker','Release changed','Download failed','Network request failed','HTTP error','ResizeObserver loop','Script error','An offline download is already running in another tab'];
-  // Only worker install errors carry messages. Keep known browser/installer
+  // Report only recognised reader messages and known browser/installer
   // diagnostics, never arbitrary exception strings or request parameters.
   const installMessages=[...reasons,'Invalid offline pack','Incomplete offline pack index',
     'Invalid packed length','Invalid unpacked length','Incomplete offline pack','Offline pack index mismatch',
@@ -128,10 +128,8 @@ self.HazzardHealth = (() => {
     if(typeof data.cache==='string'&&/^hazzard-shell-v\d+-sources(?:-alternate)?$/.test(data.cache))out.cache=data.cache;
     if(data.path)out.path=pathOnly(data.path);
     if(data.frameSource==='handler')out.frameSource='handler';
-    if(data.source==='update install'){
-      const message=installMessage(data.message);
-      if(message)out.message=message;
-    }
+    const message=installMessage(data.message)||Object.values(trouble).find(text=>typeof text==='string'&&text===data.message);
+    if(message)out.message=message;
     if(reasons.includes(data.reason))out.reason=data.reason;
     if(Array.isArray(data.before)){
       out.before=data.before.slice(-6).filter(e=>e&&label(e.route)&&label(e.tab)&&label(e.action)&&label(e.type))
@@ -148,7 +146,13 @@ self.HazzardHealth = (() => {
     return out;
   }
   function cleanError(row){
-    return {at:date(row?.at),source:label(row?.source)?row.source:'unknown',type:errorType({name:row?.type}),...details(row||{})};
+    const item={at:date(row?.at),source:label(row?.source)?row.source:'unknown',type:errorType({name:row?.type}),...details(row||{})};
+    item.count=Number.isSafeInteger(row?.count)&&row.count>0?row.count:1;
+    item.firstAt=date(row?.firstAt)||item.at;
+    // Never forward a browser exception's free text. A known failure is
+    // identified by its operation and the nearest local code location.
+    item.message ||= item.reason||item.source+' · '+item.type;
+    return item;
   }
   const date=value=>typeof value==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/.test(value)?value:null;
   // Update the last failure and recent phases atomically in the existing diagnostic record.
@@ -192,6 +196,31 @@ self.HazzardHealth = (() => {
       }
     }catch{}
   }
+  const failureKey=r=>JSON.stringify([r.version,r.route,r.tab,r.action,r.source,r.type,r.message,r.path,r.line,r.column,r.frames?.[0]]);
+  const keepError=(row,since)=>!!(date(row?.at)&&row.at>=since&&(!version(row.version)||Number(row.version.slice(1))>=700));
+  function recordFailure(store,row){
+    const since=new Date(Date.now()-30*86400000).toISOString();
+    const incoming=failureKey(row),seen=store.openCursor();
+    let oldest,entries=0;
+    seen.onsuccess=()=>{
+      const cursor=seen.result;
+      if(!cursor){
+        if(entries>=200&&oldest)store.delete(oldest.key);
+        store.add(row);return;
+      }
+      const older=cleanError(cursor.value);
+      if(!keepError(older,since))cursor.delete();
+      else if(failureKey(older)===incoming){
+        row.count+=older.count;
+        row.firstAt=older.firstAt<row.firstAt?older.firstAt:row.firstAt;
+        cursor.delete();
+      }else{
+        if(!oldest||older.at<oldest.at)oldest={at:older.at,key:cursor.key};
+        entries++;
+      }
+      cursor.continue();
+    };
+  }
   async function error(source,e,extra={}){
     const message=typeof e?.message==='string'?e.message:'';
     const reason=reasons.find(code=>message.startsWith(code));
@@ -199,16 +228,12 @@ self.HazzardHealth = (() => {
       hidden:self.document?.hidden,...current(),reason,frames:frames(e?.stack),...extra});
     self.HazzardDebug?.failure?.(row.type);
     await storage(row);
-    const log=write('errors',s=>{
-      s.add(row);
-      const count=s.count();
-      count.onsuccess=()=>{if(count.result>200){const keys=s.getAllKeys(null,count.result-200);keys.onsuccess=()=>keys.result.forEach(k=>s.delete(k))}};
-    });
+    const log=write('errors',store=>recordFailure(store,row));
     if(['update save','update activation','update install','worker activate','offline download','update repair'].includes(source))
       return Promise.all([log,trace(source+' failed',row,row)]);
     return log;
   }
-  // A device can skip releases. Retain its two most recent builds, never the
+  // Keep the two latest installation receipts. Error details have their own 30-day window across releases. Avoid the
   // untraceable history before v700. Only the diagnostics database is opened.
   // Serialize this with worker writes so a failed update cannot lose its record.
   async function release(current,via){
@@ -227,10 +252,8 @@ self.HazzardHealth = (() => {
           const start=known.find(r=>r.version===current)?.at||now();
           if(via&&!known.some(r=>r.version===current))history.put({version:current,at:start,via});
           for(const entry of list.result)if(!keep.has(entry.version))history.delete(entry.version);
-          // Older pages omitted the build. Their timestamp must fall in the
-          // retained interval. Never infer a release from the export date.
-          const since=prior?.at||start;
-          const recent=row=>version(row?.version)?keep.has(row.version):!!(date(row?.at)&&date(since)&&row.at>=since);
+          const since=new Date(Date.now()-30*86400000).toISOString();
+          const recent=row=>keepError(row,since);
           const cursor=errors.openCursor();
           cursor.onsuccess=()=>{
             const c=cursor.result;if(!c)return;
@@ -254,7 +277,15 @@ self.HazzardHealth = (() => {
   }
   async function rows(name){
     const list=await database.run(name,'readonly',tx=>tx.objectStore(name).getAll());
-    return name==='errors'?list.map(cleanError):list;
+    if(name!=='errors')return list;
+    const failures=new Map(),since=new Date(Date.now()-30*86400000).toISOString();
+    for(const entry of list){
+      if(!keepError(entry,since))continue;
+      const row=cleanError(entry),key=failureKey(row),prior=failures.get(key);
+      if(prior){row.count+=prior.count;row.firstAt=prior.firstAt<row.firstAt?prior.firstAt:row.firstAt;}
+      failures.set(key,row);
+    }
+    return [...failures.values()];
   }
   // Plain sentences for the screen. Raw browser text stays out of view; callers log the cause with error().
   // A refused localStorage write means the browser's own limit for the notebook, whatever space the phone has.
