@@ -2,16 +2,52 @@
 
 # Oncologic Emergencies
 
-**Oncologic emergencies fall into three groups—structural-obstructive lesions, metabolic/hormonal derangements, and treatment-related complications—where minutes-to-hours decisions preserve neurologic function, circulation, and renal survival.** In older adults with cancer, rapid recognition must also separate true oncologic emergencies from common nonmalignant mimics (catheter-related SVC thrombosis, osteoporotic vertebral collapse, radiation/drug pericarditis, and benign bowel adhesions).
+**Which organ is at risk now?** In a patient with cancer, look for obstruction, a metabolic or hormonal disturbance, or a complication of treatment. Prompt action can preserve neurologic function, circulation or kidney function.
+
+Also consider causes unrelated to tumor growth. A catheter can occlude the superior vena cava, osteoporosis can cause vertebral collapse and adhesions can obstruct the bowel. Drugs and radiation can cause pericarditis.
 
 ## Thoracic structural emergencies: SVCS, pericardial tamponade, airway, and hemoptysis
 
-- **Superior vena cava syndrome (SVCS):** Impaired venous return from head, neck, and upper extremities. **Primary lung cancer accounts for ~85% of malignant SVCS** (especially small-cell and squamous cell), whereas **mediastinal lymph node metastases cause only a small proportion**. **Benign causes now account for ≥40% of all cases**—driven by central venous catheters and pacemaker/ICD leads, plus fibrosing mediastinitis from **prior chest irradiation**, histoplasmosis, or Behçet's syndrome. In young men with a mediastinal mass, consider lymphoma vs primary mediastinal germ cell tumor (Hodgkin lymphoma rarely causes SVCS) (p. 585).
-  - *Presentation & imaging:* Facial/periorbital and neck swelling, dyspnea, cough, dilated neck and anterior chest collaterals, bilateral breast edema, and occasionally **"downhill" esophageal varices** (cephalad-to-caudad flow); symptoms worsen supine or bending forward and are milder if obstruction lies above the azygos vein. **Cerebral or laryngeal edema** signals poor prognosis; seizures usually reflect **brain metastases** (especially in SCLC). <br><br>**Contrast CT** confirms diminished central opacification with collaterals (± hepatic **"hot quadrate"** sign); CXR shows right superior mediastinal widening (pleural effusion in 25%, usually right-sided; normal CXR does not exclude SVCS); MRI has 100% sensitivity/specificity (pp. 585–586).
-  - *Management:* **Tracheal obstruction is the one potentially life-threatening complication** demanding emergent therapy (avoid sedatives/general anesthesia in patients with positional cardiorespiratory compromise). **In stable patients without known malignancy, obtain a tissue diagnosis first** (e.g., **EBUS- or EUS-guided needle aspiration**) before empiric radiation or steroids. <br><br>**Local radiation therapy** is primary for **non-small-cell lung cancer (NSCLC)** and metastatic solid tumors; **chemotherapy** is primary for **SCLC, lymphoma, and germ cell tumors**; **glucocorticoids** have a limited role outside **mediastinal lymphoma**. <br><br>**Endovascular self-expanding stents** provide rapid relief in severe symptoms (cerebral/laryngeal edema, postural hypotension) or recurrence (10–30%)—monitor for acute heart failure/pulmonary edema from sudden venous return. For catheter thrombosis, remove catheter + anticoagulate (or give early fibrinolysis to salvage the catheter) (p. 586).
+**Superior vena cava syndrome (SVCS)** impairs venous return from the head, neck and arms. First determine whether the cause is malignant.
+
+- **Lung cancer** accounts for about 85% of malignant cases, especially small-cell and squamous cancers. Mediastinal nodal metastases cause only a small proportion.
+- **Nonmalignant causes** account for at least 40% of all cases. Check for a central venous catheter, pacemaker or ICD leads. Fibrosing mediastinitis can follow chest irradiation, histoplasmosis or Behçet disease.
+- In a young man with a mediastinal mass, consider lymphoma or a primary mediastinal germ cell tumor. Hodgkin lymphoma rarely causes SVCS.
+
+**Look at the face and neck.** Patients develop periorbital, facial and neck swelling with dyspnea or cough. Look for dilated veins over the neck and anterior chest and bilateral breast edema. Downhill esophageal varices can occur when blood flows from above downward.
+
+Symptoms worsen lying flat or bending forward. Obstruction above the azygos vein is usually milder. Cerebral or laryngeal edema signals a poor prognosis. Seizures more often reflect brain metastases, especially in small-cell lung cancer.
+
+- **Contrast CT** shows reduced central venous opacification and collateral vessels. The liver can show a hot quadrate sign.
+- **Chest x-ray:** look for right superior mediastinal widening. A pleural effusion occurs in 25%, usually on the right. A normal film does not exclude SVCS.
+- **MRI:** Harrison reports 100% sensitivity and specificity.
+
+**Is the airway threatened?** Tracheal obstruction is the immediate life-threatening complication. Avoid sedatives and general anesthesia when positioning compromises breathing or circulation.
+
+- **Stable, no known cancer:** obtain tissue before empiric radiation or steroids. Endobronchial or esophageal ultrasound can guide needle aspiration.
+- **Non-small-cell lung cancer or metastatic solid tumors:** local radiation is the main treatment.
+- **Small-cell lung cancer, lymphoma or germ cell tumor:** chemotherapy is the main treatment. Steroids have a limited role outside mediastinal lymphoma.
+- **Severe symptoms or recurrence:** self-expanding endovascular stents can give rapid relief. Consider early stenting for cerebral or laryngeal edema or postural hypotension. SVCS recurs in 10% to 30%. Watch for acute heart failure or pulmonary edema as venous return rises suddenly.
+- **Catheter thrombosis:** Harrison describes catheter removal with anticoagulation. Early fibrinolysis may salvage the catheter.
 - **Pericardial disease in cancer (p. 587).** Malignant pericardial involvement is found at 5%–10% of cancer autopsies, especially with lung or breast cancer, leukemia or lymphoma. Most pericardial metastases cause no symptoms. Conversely, roughly half of symptomatic pericardial disease in patients with cancer has a nonmalignant cause. Consider irradiation up to 20 years earlier, medication toxicity, hypothyroidism, infection or autoimmune disease. A high diagnostic yield of cytology in malignant effusions does not mean most cancer patients with pericarditis have malignant cells.
-  - *Diagnosis & treatment:* CXR and ECG are abnormal in **90%** (half nonspecific; enlarged silhouette, low voltage, tachycardia); **echocardiography** is the most helpful test. **Pericardial fluid cytology is diagnostic in most malignant effusions** (and predicts very poor survival), whereas **fluid tumor markers are NOT helpful**; pericardioscopy with targeted biopsy adds the highest yield. <br><br>**Emergent hemodynamic tamponade requires immediate pericardiocentesis** (~20% recurrence; **sclerotherapy** with bleomycin, mitomycin C, or tetracycline reduces recurrence; subxiphoid pericardiotomy takes ~45 min under local anesthesia; thoracoscopic fenestration has **60%** malignant recurrence). Up to **10%** of surgical drainage patients develop paradoxical **postoperative low cardiac output syndrome** (p. 587).
-- **Upper airway obstruction & massive hemoptysis:** Malignant airway obstruction (invasion from lung > esophageal/thyroid/lymphoma) causes dyspnea, stridor, and wheezing; cool humidified O2, glucocorticoids, and **Heliox** temporize; **tracheostomy** is lifesaving proximal to the larynx, while **bronchoscopic debulking/ablation/stenting** or RT relieves distal lesions (p. 592). <br><br>**Massive hemoptysis (>200–600 mL/24 h or life-threatening)** occurs in up to 20% of lung cancers (also *Aspergillus* cavitation after neutropenia recovery, or anti-VEGF **bevacizumab/ramucirumab** in squamous NSCLC or cavitary/prior ≥2.5 mL bleeding): place **bleeding side down**, protect airway, and perform **bronchial artery embolization** (first-line definitive control in **75–90%**; rebleeding in 20–50% without surgery) (pp. 591–592).
+
+**Which test helps most?** Echocardiography is the most useful investigation. Chest x-ray and ECG are abnormal in 90% of patients, but half the abnormalities are nonspecific. Look for an enlarged cardiac silhouette, low voltage and tachycardia.
+
+- **Malignant effusion:** fluid cytology usually establishes the diagnosis. Malignant cells predict very poor survival. Fluid tumor markers do not help. Pericardioscopy with targeted biopsy increases the yield.
+- **Unstable tamponade:** drain immediately by pericardiocentesis. About 20% recur after catheter drainage. Sclerotherapy with bleomycin, mitomycin C or tetracycline reduces recurrence.
+- Subxiphoid pericardiotomy takes about 45 minutes under local anesthesia. After thoracoscopic fenestration, 60% of malignant effusions recur.
+- After surgical drainage, up to 10% develop a paradoxical low cardiac output syndrome.
+
+**Airway obstruction** can cause stridor, dyspnea and wheezing. Lung cancer is the commonest malignant cause. Also consider esophageal or thyroid cancer and lymphoma.
+
+- Cool humidified oxygen, glucocorticoids and heliox can buy time.
+- Proximal to the larynx, tracheostomy may save the patient. For a distal obstruction, consider bronchoscopic debulking, ablation or stenting, or radiotherapy.
+
+**Hemoptysis:** up to 20% of lung cancer patients have hemoptysis. Harrison describes massive bleeding as over 200 to 600 mL in 24 hours. **Any life-threatening bleed counts as massive**, regardless of volume.
+
+- Protect the airway. Place the patient with the bleeding side down if known.
+- Bronchial artery embolization is first-line definitive control, effective in 75% to 90%. Without surgery, 20% to 50% rebleed.
+- Consider an Aspergillus cavity during recovery from neutropenia. Bevacizumab and ramucirumab increase risk in non-small-cell lung cancer, especially squamous cancer. Cavitation or a previous bleed of at least 2.5 mL in the last 3 months increases risk.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In SVCS, <strong>primary lung cancer</strong> (~85% of malignant cases)—NOT metastatic disease—dominates malignant causes, and stable patients without known cancer need <strong>biopsy (EBUS) before empiric radiation</strong>. In pericardial effusion, order <strong>fluid cytology</strong>, not fluid tumor markers.</p></div>
 
@@ -20,13 +56,51 @@
 
 ## Neurologic emergencies: spinal cord compression, brain metastases, and seizures
 
-- **Malignant spinal cord compression (MSCC):** Extradural tumor indenting the thecal sac occurs in **5–10%** of cancer patients (first sign of cancer in ~10%; lung most common, followed by breast, prostate, and multiple myeloma). Site distribution: **thoracic spine 70%**, lumbosacral **20%**, cervical **10%**; **multiple epidural sites occur in 25%** (especially breast and prostate) (pp. 588–589).
-  - *Clinical clues:* **Localized back pain** commonly precedes neurologic deficits by days to months. It worsens with movement, coughing, sneezing and lying supine. Cervical or lumbar radicular pain can be unilateral or bilateral. Thoracic pain is usually bilateral and band-like. Neck flexion or extension can provoke an electric sensation down the back or limbs. <br><br>**Distal weakness can be an examination finding**, but pain is usually the first symptom. Look for spasticity, brisk reflexes and an extensor plantar response. The upper sensory level is often one or two vertebrae below the compression. <br><br>Sphincter dysfunction is usually late and predicts a worse outcome. Saddle anesthesia, reduced reflexes and bladder or bowel dysfunction suggest cauda equina involvement (pp. 588–589).
-  - *Action sequence (Fig. 80-2):* Ambulatory status and sphincter control at treatment start strongly govern outcome. When exam suggests myelopathy, **give high-dose IV dexamethasone immediately** (first step!), then obtain **urgent whole-spine MRI** (imaging of choice to capture the 25% with multifocal epidural disease; T1 shows marrow/extradural mass, T2/gadolinium shows intramedullary lesions). Plain spine films are insensitive ("winking owl" pedicle erosion is earliest; **~20% of vertebral collapse in older adults is osteoporotic**, not malignant) (p. 589).
-  - *Therapy (NOMS framework — Neurologic, Oncologic, Mechanical, Systemic):* Most patients receive **glucocorticoids + radiotherapy**, whereas **mechanical instability or retropulsed bone** warrants upfront surgery and high-grade **radioresistant** compression requires **separation surgery** (creating a **2-mm** margin) before ablative radiation. Safe delivery of **SBRT** requires a **2–3 mm** margin away from the spinal cord. **Bisphosphonates/denosumab** help prevent SCC; vertebroplasty/kyphoplasty palliates stable painful compression fractures (~10% symptomatic cement leakage) (pp. 589–590).
-- **Increased intracranial pressure (brain metastases):** Present at death in **~25%** of cancer patients (lung, breast, melanoma; **hemorrhage** most frequent in **melanoma, germ cell, and renal cell** cancers; gadolinium **MRI > CT**). Give **dexamethasone** initially for symptomatic edema; consider **bevacizumab** if unable to wean steroids or if on immunotherapy (to avoid blunting antitumor response). Treat a **single metastasis** with controlled systemic disease by **surgical resection + cavity SRS**, and **1–4 metastases** with **SRS** (avoiding cognitive dysfunction of whole-brain RT) (p. 590).
-- **Neoplastic meningitis:** Incidence **3–8%** (melanoma, lobular/triple-negative breast, EGFR/ALK NSCLC, lymphoma, acute leukemia); presents with multifocal cranial/spinal deficits. **CSF cytology is false-negative in up to 40%** (repeat LP if negative; CSF protein almost always elevated); perform **whole-spine MRI** (~20% have cord nodules); median survival **10–12 weeks**. Treat with intrathecal chemotherapy (methotrexate, cytarabine, thiotepa), focal RT for bulky/flow-obstructing lesions, or CNS-penetrant TKIs (pp. 590–591).
-- **Seizures:** Most common cause is CNS metastasis (presenting symptom in 6–29%; ~10% eventually seize; frontal/temporal/parietal > occipital; melanoma and low-grade gliomas frequent). Also watch for **CAR-T/bispecific neurotoxicity** and **RPLS** (posterior white-matter vasogenic edema, hypertension, visual changes, seizures). **Prophylactic anticonvulsants are NOT recommended** (withdraw postcraniotomy AEDs within 2 weeks). First-line therapy for confirmed seizures is **levetiracetam** (preferred), **lacosamide**, or **lamotrigine**—none induce hepatic **CYP450** (unlike phenytoin, which alters chemo and targeted-drug metabolism) (p. 591).
+**Can this be malignant spinal cord compression?** An extradural tumor can indent the thecal sac. Cord compression affects 5% to 10% of cancer patients and is the first sign of cancer in about 10%. Lung cancer is the most common source, followed by breast cancer, prostate cancer and multiple myeloma.
+
+The thoracic spine accounts for 70% of cases, the lumbosacral spine for 20% and the cervical spine for 10%. A quarter have multiple epidural sites, especially with breast or prostate cancer.
+  - *Clinical clues:* **Localized back pain** commonly precedes neurologic deficits by days to months. It worsens with movement, coughing, sneezing and lying supine. Cervical or lumbar radicular pain can be unilateral or bilateral. Thoracic pain is usually bilateral and band-like. Neck flexion or extension can provoke an electric sensation down the back or limbs.
+
+**Distal weakness can be an examination finding**, but pain is usually the first symptom. Look for spasticity, brisk reflexes and an extensor plantar response. The upper sensory level is often one or two vertebrae below the compression.
+
+Sphincter dysfunction is usually late and predicts a worse outcome. Saddle anesthesia, reduced reflexes and bladder or bowel dysfunction suggest cauda equina involvement (pp. 588–589).
+
+**Myelopathy on examination: act immediately.** Walking ability and sphincter control when treatment starts strongly predict the outcome.
+
+1. **Start high-dose IV dexamethasone immediately.**
+2. **Obtain urgent whole-spine MRI.** Multiple epidural sites occur in 25%, so imaging only the painful level can miss disease.
+3. Look for marrow replacement and extradural tumor on T1 images. T2 and gadolinium-enhanced images help detect intramedullary disease.
+
+Plain films are insensitive. Pedicle erosion, the winking owl sign, is an early finding. About 20% of vertebral collapse in older adults reflects osteoporosis rather than tumor.
+
+**Who needs surgery first?** Use NOMS to assess neurologic impairment, oncologic sensitivity to radiation, mechanical stability and systemic fitness. Most patients receive glucocorticoids and radiotherapy.
+
+- **Instability or retropulsed bone** calls for surgery first.
+- **High-grade compression from a radioresistant tumor:** separation surgery creates a 2 mm margin before stereotactic body radiotherapy (SBRT). Safe SBRT requires 2 to 3 mm of clearance from the cord.
+- **Painful but stable compression fracture:** vertebroplasty or kyphoplasty may relieve pain. Cement leakage causes symptoms in about 10%.
+- Bisphosphonates and denosumab help prevent cord compression.
+
+**Raised intracranial pressure from brain metastases**
+
+About 25% of cancer patients have brain metastases at death. Common sources are lung cancer, breast cancer and melanoma. Hemorrhage is especially likely with melanoma, germ cell tumors and renal cell cancer. Prefer gadolinium-enhanced MRI to CT.
+
+- **Symptomatic edema:** start dexamethasone. Consider bevacizumab if steroids cannot be withdrawn or if immunotherapy makes suppression of the antitumor response a concern.
+- **Single lesion with controlled systemic disease:** consider resection followed by stereotactic radiosurgery (SRS) to the cavity.
+- **One to four lesions with stable systemic disease:** SRS avoids the cognitive effects of whole-brain radiation.
+
+**Neoplastic meningitis** affects 3% to 8% of cancer patients. Suspect it when deficits involve several cranial nerves or spinal levels. Consider melanoma, lobular or triple-negative breast cancer, EGFR- or ALK-driven non-small-cell lung cancer, lymphoma and acute leukemia.
+
+- **CSF cytology can be falsely negative in up to 40%.** Repeat lumbar puncture if negative. CSF protein is almost always high.
+- Obtain MRI of the whole spine. About 20% have cord nodules.
+- Median survival is 10 to 12 weeks. Options include intrathecal methotrexate, cytarabine or thiotepa and, where indicated, CNS-penetrating tyrosine kinase inhibitors. Use focal radiotherapy for bulky disease or lesions obstructing CSF flow.
+
+**Seizures in a patient with cancer**
+
+CNS metastases are the most common cause. Seizures are the presenting symptom in 6% to 29% of cases. About 10% of patients with CNS metastases develop seizures during their illness. Risk is greater with frontal, temporal or parietal lesions than with occipital lesions. Melanoma and low-grade gliomas are frequent causes.
+
+- Also consider neurotoxicity from CAR-T cells or bispecific antibodies. Hypertension, visual symptoms, seizures and posterior white matter vasogenic edema suggest reversible posterior leukoencephalopathy syndrome (RPLS).
+- **No routine anticonvulsant prophylaxis.** Withdraw postoperative prophylaxis within 2 weeks of craniotomy.
+- **After a seizure:** prefer levetiracetam. Lacosamide and lamotrigine are alternatives. Unlike phenytoin, these agents do not induce hepatic CYP450 enzymes that alter the metabolism of chemotherapy and targeted drugs.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Back pain <em>relieved</em> by lying flat argues <strong>against</strong> MSCC (epidural metastasis worsens supine). In suspected MSCC, give <strong>IV dexamethasone first</strong>, then obtain a <strong>whole-spine MRI</strong>—not a thoracic-only MRI.</p></div>
 
@@ -37,21 +111,51 @@
 
 ## Abdominal, urinary, biliary, leukostasis, and metabolic/endocrine emergencies
 
-- **Malignant intestinal obstruction:** Common in colorectal and ovarian cancer (peritoneal carcinomatosis causes multifocal obstruction; **melanoma** has a predilection for isolated resectable small-bowel lesions; SCLC can cause paraneoplastic pseudoobstruction). **25–30% of obstructions in cancer patients are benign** (adhesions, vinca alkaloid/opioid ileus). **Acute cecal dilation >12–14 cm** is a surgical emergency (rupture risk); CT distinguishes malignant (abrupt transition, mass) vs benign (smooth transition). Median survival is **3–4 months** and surgical mortality is **10–20%**; palliate with NG decompression, venting gastrostomy, self-expanding metal stents, **octreotide**, and glucocorticoids (p. 587).
-- **Urinary & biliary obstruction:** Urinary obstruction (prostate/cervical cancer, pelvic radiation fibrosis) causes flank pain, rising creatinine, or anuria/polyuria; **renal ultrasound** is safest/cheapest. Perform immediate **ureteral stent or percutaneous nephrostomy** (high pyelonephritis risk) for flank pain, sepsis, or fistula (p. 588). Malignant biliary obstruction is usually **painless jaundice**; palliate with endoscopic/radiographic stenting (or EUS-guided drainage if ERCP fails) **only for intractable pruritus, severe malabsorption, or infection** (p. 588).
-- **Pulmonary & intracerebral leukostasis:** Potentially fatal in acute leukemia when hyperleukocytosis exceeds **>100,000/μL** (AML chapter [p. 828]; oncologic emergencies text [p. 591] misprints "/mL"), causing early CNS bleeding, stupor/stroke, and pulmonary leukostasis. Hyperleukocytosis occurs in **5–13% of AML** and **10–30% of ALL**, but **leukostasis is rare in ALL, CLL, and CML**. **ABG PaO2 is spuriously low** from ex vivo WBC O2 consumption—use **pulse oximetry**. Treat urgently with **hydroxyurea**, prompt induction chemotherapy, and **leukapheresis** if symptomatic; avoid volume depletion and unnecessary RBC transfusions (raise viscosity) (p. 591).
-- **Metabolic & endocrine emergencies:** **Hypercalcemia** is the most common paraneoplastic syndrome; **SIADH** is the most common cause of cancer hyponatremia (p. 592).
-  - *Lactic acidosis:* Non-hypoxemic Warburg-type acidosis (lactate **10–20 mmol/L**) in leukemia/lymphoma or extensive liver tumor; treat underlying cancer ± bicarbonate (if severe), RRT, and thiamine; poor prognosis (p. 592).
-  - *Hypoglycemia:* Large mesenchymal, hepatoma, or adrenocortical tumors secreting **incompletely processed "big" IGF-II** (elevated IGF-II:IGF-I ratio, suppressed insulin, C-peptide, GH, and β-hydroxybutyrate). Distinguish from **pseudohypoglycemia** (ex vivo glucose consumption in hyperleukocytosis) (pp. 592–593).
-  - *Adrenal insufficiency:* Nonspecific nausea, anorexia, orthostatic hypotension; caused by bilateral adrenal metastases, sepsis/anticoagulation hemorrhage, rapid steroid taper, **megestrol acetate** (suppresses cortisol/ACTH while paradoxically causing Cushingoid hyperglycemia), or **immune checkpoint inhibitors** (**ipilimumab / anti-CTLA-4** causes autoimmune **hypophysitis** at **6–12 weeks**, usually permanent; PD-1/PD-L1 causes rare hypophysitis ~1% and adrenalitis). Sample cortisol/ACTH and treat adrenal crisis immediately (p. 593).
+**Bowel obstruction in cancer is not always malignant.** About 25% to 30% of obstructions are benign. Check for adhesions and ileus from opioids or vinca alkaloids.
+
+- Colorectal and ovarian cancers often obstruct the bowel. Peritoneal carcinomatosis may obstruct several sites. Melanoma can produce an isolated resectable small bowel lesion. Small-cell lung cancer can cause paraneoplastic pseudo-obstruction.
+- **CT:** a mass or abrupt transition favors malignancy. A smooth transition favors a benign cause.
+- **Acute cecal dilation above 12 to 14 cm** is a surgical emergency because of the risk of rupture.
+
+Median survival is 3 to 4 months and operative mortality is 10% to 20%. Palliative options include nasogastric decompression, a venting gastrostomy or a self-expanding metal stent. Octreotide and glucocorticoids may help.
+
+**Which obstruction needs drainage?**
+
+- **Urinary:** consider prostate or cervical cancer and fibrosis after pelvic radiation. Look for flank pain, rising creatinine, anuria or polyuria. Start with renal ultrasound, the safest and least expensive test.
+- **Flank pain, sepsis or a fistula** calls for immediate urinary drainage by ureteral stent or percutaneous nephrostomy. Watch for pyelonephritis after nephrostomy.
+- **Biliary:** painless jaundice is typical. Drain for palliation **only** if pruritus resists treatment, malabsorption is severe or infection develops. Use endoscopic or image-guided stenting. If ERCP fails, consider drainage under endoscopic ultrasound guidance.
+
+**Leukostasis: look at the lungs and brain.** In acute leukemia a white cell count above 100,000/μL can accompany fatal pulmonary leukostasis or early intracranial bleeding. Watch for stupor and stroke. The correct unit is per microliter<span class="study-source-link"> (Harrison p. 828, correcting p. 591)</span>.
+
+Hyperleukocytosis occurs in 5% to 13% of AML and 10% to 30% of ALL. Leukostasis itself is rare in ALL, CLL and CML.
+
+- Use pulse oximetry. White cells can consume oxygen in the blood sample and give a falsely low arterial oxygen tension.
+- Harrison describes urgent cytoreduction with hydroxyurea, prompt induction therapy and leukapheresis for symptomatic patients.
+- Avoid volume depletion and unnecessary red cell transfusions, which increase viscosity.
+
+**Metabolic and endocrine emergencies**
+
+Hypercalcemia is the most common paraneoplastic syndrome. SIADH is the commonest cause of hyponatremia in cancer.
+
+- **Lactic acidosis without hypoxemia:** the Warburg effect can raise lactate to 10 to 20 mmol/L in leukemia, lymphoma or extensive tumor involvement of the liver. Treat the underlying cancer. Bicarbonate for severe acidosis, renal replacement therapy and thiamine are additional options. Prognosis is poor.
+- **Hypoglycemia:** large mesenchymal tumors, hepatomas and adrenocortical tumors can secrete incompletely processed “big” IGF-II. Look for a high IGF-II to IGF-I ratio with low insulin, C-peptide, growth hormone and beta-hydroxybutyrate.
+- **Pseudohypoglycemia:** very high white cell counts can lower glucose in the sample after collection.
+- **Adrenal insufficiency:** nausea, anorexia and orthostatic hypotension may be the only clues. Check cortisol and ACTH, but treat suspected adrenal crisis immediately.
+- Consider bilateral adrenal metastases, adrenal hemorrhage with sepsis or anticoagulation, and a rapid steroid taper. **Megestrol acetate** suppresses cortisol and ACTH despite possible Cushingoid features and hyperglycemia.
+- **Checkpoint inhibitors:** ipilimumab blocks CTLA-4 and can cause autoimmune hypophysitis, usually after 6 to 12 weeks. Pituitary dysfunction is often permanent. PD-1 or PD-L1 inhibitors can cause hypophysitis in about 1% and can also cause adrenalitis.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 80, pp. 587–588, 591–593; also p. 828.</p>
 
 ## Tumor lysis syndrome (TLS)
 
-**TLS is the classic metabolic tetrad of hyperuricemia, hyperkalemia, hyperphosphatemia, and hypocalcemia—often with acute renal failure and acidosis—occurring during or 1–5 days after therapy for rapidly proliferating malignancies** (Burkitt lymphoma, ALL, AML, aggressive lymphomas, **venetoclax** in lymphoid neoplasms, monoclonal antibodies, or steroids; rarely spontaneous) (p. 593).
+**Tumor lysis syndrome (TLS): uric acid, potassium and phosphate rise while calcium falls.** AKI and acidosis often follow. Look for TLS during treatment or **1 to 5 days afterward**. Rarely it occurs spontaneously.
 
-- **Mechanisms & diagnostic clues:** Nucleic acid breakdown elevates uric acid (tubular precipitation + vasoconstriction; **urinary uric acid:creatinine ratio >1** confirms acute hyperuricemic nephropathy vs <1 in other AKI). Phosphate released from tumor cells causes **hyperphosphatemia**, which produces a **reciprocal hypocalcemia** (tetany, nephrocalcinosis). Massive intracellular K+ release causes life-threatening **hyperkalemia** and ventricular arrhythmias. High tumor burden, baseline renal dysfunction, and **LDH >1500 U/L** predict high TLS risk (p. 593).
+Risk is high with rapidly proliferating cancers such as Burkitt lymphoma, other aggressive lymphomas, ALL and AML. Consider venetoclax in lymphoid malignancies, monoclonal antibodies and glucocorticoids as potential triggers.
+
+- **Uric acid:** nucleic acid breakdown releases uric acid, which can precipitate in tubules and cause vasoconstriction. Harrison gives a urine uric acid to creatinine ratio **above 1** in acute hyperuricemic nephropathy and below 1 in other causes of AKI.
+- **Phosphate:** release from tumor cells lowers calcium and may cause tetany or nephrocalcinosis.
+- **Potassium:** rapid release from cells can cause fatal ventricular arrhythmias.
+- **High risk:** a large tumor burden, impaired kidney function at baseline and LDH above 1,500 units/L.
 - **Lab pitfalls:** High WBC/platelet counts cause **pseudohyperkalemia** (follow **plasma** K+; normal ECG). **Rasburicase** causes ex vivo degradation of uric acid at room temperature. **Cool blood samples immediately** to deactivate the enzyme and prevent spuriously low uric acid readings <span class="study-source-link">(pp. 593–594)</span>.
 
 **Preventing and treating tumor lysis**
@@ -72,11 +176,46 @@
 
 ## Treatment-related organ toxicities: typhlitis, CRS, HUS, pneumonitis, and cystitis
 
-- **Neutropenic enterocolitis (typhlitis):** Inflammation and necrosis of the **cecum** (may involve small bowel, appendix, or colon) complicating acute leukemia or **5-fluorouracil, taxanes, irinotecan, vinorelbine, platinums, sacituzumab govitecan**, and high-dose chemotherapy. Presents with **fever, neutropenia, RLQ pain/rebound, tense distended abdomen, watery diarrhea (sloughed mucosa), and bacteremia**. <br><br>Plain abdominal films are unhelpful; **CT** shows marked **cecal wall thickening**, edema, mesenteric stranding, ascites, and **pneumatosis intestinalis** (more specific for typhlitis/ischemia; combined small + large bowel favors typhlitis; ultrasound wall thickness **>10 mm** predicts higher mortality). <br><br>Add *C. difficile* coverage if pseudomembranous colitis cannot be excluded. Manage medically with **prompt broad-spectrum antibiotics, bowel rest, NG suction, and myeloid growth factors**; reserve **surgery** for perforation, peritonitis, gangrenous bowel, or uncontrolled GI bleeding (p. 597).
-- **Antibody infusion reactions & cytokine release syndrome (CRS):** Initial monoclonal antibody infusions (rituximab, blinatumomab, etc.) cause fever/chills in up to 50% and bronchospasm/hypotension in 1%. **CRS is the most common acute toxicity of CAR-T cell therapy** (driven by TNF-α, IFN-γ, **IL-6**, IL-10; may include cardiac dysfunction, neurotoxicity, or severe HLH/MAS). Treat severe CRS with intensive support plus **tocilizumab** (anti-IL-6 receptor; alternatives siltuximab, anakinra) (pp. 594–595).
-- **Hemolytic-uremic syndrome (HUS):** Driven by malignancy or chemotherapy—most commonly **mitomycin** (dose-related) and **gemcitabine** (no clear cumulative dose link), plus cisplatin, bleomycin (with Raynaud's), and proteasome/VEGF inhibitors—typically **4–8 weeks** after last dose. Features MAHA (schistocytes, **negative Coombs**, high LDH, low haptoglobin), **platelets <100,000/μL**, subacute AKI, hypertension, and pulmonary edema (**blood transfusions rapidly worsen hemolysis, hypertension, and renal failure**). Plasma exchange performs poorly; **rituximab** and complement C5 blockers (**eculizumab, ravulizumab**—mandate prior **Neisseria meningitidis** vaccination) are used (p. 595).
-- **Pulmonary infiltrates & drug/radiation pneumonitis:** Cytotoxic pneumonitis (bleomycin, methotrexate, gemcitabine, taxanes) -> **use the lowest FiO2** sufficient to maintain saturation (high O2 potentiates drug/radiation lung injury). Targeted agents (TKIs, mTOR inhibitors, trastuzumab-deruxtecan) can cause fatal ILD (exception: **osimertinib transient pulmonary opacities** are asymptomatic GGOs that resolve during continued therapy). **Immune checkpoint inhibitor (ICI) pneumonitis** occurs in **~10%** (lower-lobe GGO/nodules mimicking COVID-19) -> withdraw drug + **high-dose glucocorticoids**. <br><br>**Radiation pneumonitis** develops **2–6 months** post-RT, confined to the radiation field: asymptomatic infiltrates need no therapy, whereas symptomatic patients need **prednisone tapered slowly** (abrupt withdrawal causes rebound) (pp. 595–596).
-- **Hemorrhagic cystitis & drug hypersensitivity:** **Cyclophosphamide and ifosfamide** are metabolized to bladder-toxic **acrolein**. Prevent injury with a high urine flow. **Mesna** detoxifies the metabolites. It is usually given three times on the day of ifosfamide, each dose **20%** of the total ifosfamide dose. For refractory bleeding, irrigate the bladder with alum or formalin. NAC may also be an effective irrigant. Carboprost can inhibit the bleeding. In BMT, early cystitis is drug-related while **late cystitis is viral (BKV or adenovirus type 11)**; hyperbaric O2 aids BKV, cyclophosphamide, and pelvic radiation cystitis (≤5%) (p. 597). <br><br>Hypersensitivity to **taxanes** occurs on the **1st or 2nd dose** (premedicate with H1/H2 blockers + glucocorticoids), whereas **platinum** hypersensitivity occurs after **prolonged exposure** (carboplatin skin testing); elevated **tryptase** confirms mast-cell/IgE activation, and selected IgE-mediated reactions can undergo ICU rapid desensitization (pp. 597–598).
+**Fever, neutropenia and right lower quadrant pain suggest typhlitis.** Check for rebound tenderness, a tense distended abdomen, watery diarrhea with sloughed mucosa and bacteremia. Inflammation and necrosis begin in the cecum and may involve the appendix, small bowel or other parts of the colon.
+
+Consider neutropenic enterocolitis in acute leukemia and after high-dose chemotherapy, fluorouracil, taxanes, irinotecan, vinorelbine, platinum drugs or sacituzumab govitecan.
+
+- **CT** can show a thick edematous cecal wall, mesenteric stranding and ascites. Plain films help little. Pneumatosis suggests typhlitis or ischemia. Combined small and large bowel involvement favors typhlitis.
+- **Ultrasound:** bowel wall thickness over 10 mm predicts higher mortality.
+- **Start medical treatment promptly:** broad-spectrum antibiotics, bowel rest and nasogastric suction. Myeloid growth factors may help. Cover *C. difficile* if pseudomembranous colitis cannot be excluded.
+- **Reserve surgery** for perforation, peritonitis, gangrene or uncontrolled gastrointestinal bleeding.
+
+**Infusion reaction or cytokine release syndrome?**
+
+- **Initial antibody infusion:** with agents such as rituximab or blinatumomab, up to half of patients develop fever or chills. Bronchospasm and hypotension occur in 1%.
+- **Cytokine release syndrome (CRS)** is the most common acute toxicity of CAR-T therapy. Mediators include TNF-alpha, interferon gamma, IL-6 and IL-10. Look for cardiac dysfunction, neurotoxicity and severe hemophagocytic lymphohistiocytosis or macrophage activation syndrome.
+- **Severe CRS:** provide intensive support and use the IL-6 receptor blocker tocilizumab. Other options include siltuximab and anakinra.
+
+**Hemolytic uremic syndrome (HUS)** can arise from malignancy or chemotherapy. Look for it **4 to 8 weeks after the last dose**, sometimes later.
+
+- **Drugs:** mitomycin and gemcitabine are the commonest causes. Risk relates to the cumulative dose for mitomycin but the relationship is unclear for gemcitabine. Other causes include cisplatin, bleomycin with Raynaud phenomenon, and proteasome or VEGF inhibitors.
+- **Blood:** look for microangiopathic hemolytic anemia with schistocytes, a negative Coombs test, high LDH and low haptoglobin. Platelets are usually below 100,000/μL.
+- **Kidney and circulation:** look for subacute AKI, hypertension and pulmonary edema. Transfusion can rapidly worsen hemolysis, hypertension and kidney failure.
+- **Treatment:** plasma exchange performs poorly. Options include rituximab and the C5 inhibitors eculizumab and ravulizumab. Give meningococcal vaccination before either C5 inhibitor.
+
+**Which treatment caused the pulmonary infiltrates?**
+
+- **Cytotoxic pneumonitis:** consider bleomycin, methotrexate, gemcitabine or taxanes. Use the lowest inspired oxygen concentration that maintains adequate saturation. Excess oxygen can amplify drug or radiation injury.
+- **Targeted drugs:** tyrosine kinase inhibitors, mTOR inhibitors and trastuzumab deruxtecan can cause fatal interstitial lung disease. A distinct pattern with osimertinib is asymptomatic, transient ground-glass opacities that resolve during continued treatment.
+- **Immune checkpoint inhibitor pneumonitis** occurs in about 10%. Lower-lobe nodules or ground-glass changes can mimic COVID-19. Management includes withholding the drug and high-dose glucocorticoids.
+- **Radiation pneumonitis** usually appears 2 to 6 months after treatment and stays within the radiation field. Asymptomatic infiltrates need no therapy. For symptoms, give prednisone and taper slowly to avoid rebound.
+
+**Hemorrhagic cystitis**
+
+- Cyclophosphamide and ifosfamide produce acrolein, which injures the bladder. Maintain high urine flow. Mesna detoxifies the metabolites. On the day of ifosfamide, each of the usual **three mesna doses is 20% of the total ifosfamide dose**.
+- For refractory bleeding, options include bladder irrigation with alum or formalin. N-acetylcysteine irrigation may help. Carboprost can inhibit bleeding.
+- **After bone marrow transplantation:** early cystitis usually reflects drugs, while late disease suggests BK virus or adenovirus type 11. Hyperbaric oxygen can help with BK virus, cyclophosphamide or radiation cystitis. Hemorrhagic cystitis affects up to 5% after pelvic irradiation.
+
+**When did the hypersensitivity reaction occur?**
+
+- **Taxanes:** usually on the first or second dose. Premedicate with H1 and H2 blockers and glucocorticoids.
+- **Platinum compounds:** usually after prolonged exposure. Skin testing can help assess carboplatin reactions.
+- Elevated tryptase supports mast cell activation. Selected patients with IgE-mediated reactions may undergo rapid desensitization in intensive care.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Neutropenic fever + RLQ peritonitis + CT cecal wall thickening/pneumatosis after 5-FU or leukemia therapy is <strong>typhlitis</strong>—start broad-spectrum antibiotics, bowel rest, and NG suction rather than rushing straight to appendectomy unless perforation, gangrene, or uncontrolled hemorrhage occurs.</p></div>
 

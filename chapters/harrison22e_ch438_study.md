@@ -2,20 +2,35 @@
 
 # Ischemic Stroke
 
-**In an acute ischemic stroke, act fast to save the tissue that can still recover.** Do an urgent CT, and give thrombolysis or thrombectomy to the right patient. Care in a stroke unit and rehabilitation improve the outcome. <br><br>Then find the cause, to prevent the next stroke. Look above all for atrial fibrillation and carotid stenosis, and treat the risk factors, first of all hypertension. From about age 70, endarterectomy does less harm than a stent.
+**In an acute ischemic stroke, act fast to save the tissue that can still recover.** Do an urgent CT, and give thrombolysis or thrombectomy to the right patient. Care in a stroke unit and rehabilitation improve the outcome.
+
+Then find the cause, to prevent the next stroke. Look above all for atrial fibrillation and carotid stenosis, and treat the risk factors, first of all hypertension. From about age 70, endarterectomy does less harm than a stent.
 
 ## Pathophysiology and acute medical support
 
-Blood flow decides whether brain tissue survives. When it stops completely, neurons and glia die **within 4 to 10 minutes**. Below 16 to 18 mL/100 g per minute, infarction comes within an hour. Below 20 mL/100 g per minute there is ischemia without infarction, unless it lasts for hours or days. <br><br>Around the dead core lies the **ischemic penumbra**. This tissue does not work, but it can still recover. CT or MR perfusion shows it. It dies if the flow is not restored, so saving it is the goal of treatment. <br><br>Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamate, oxygen radicals and inflammation then add to the damage.
+Blood flow decides whether brain tissue survives. When it stops completely, neurons and glia die **within 4 to 10 minutes**. Below 16 to 18 mL/100 g per minute, infarction comes within an hour. Below 20 mL/100 g per minute there is ischemia without infarction, unless it lasts for hours or days.
 
-**Emergency stabilization (Fig. 438-2):** Secure ABCs, check **fingerstick glucose**, establish **last seen normal** time, and obtain an **emergent noncontrast head CT** to exclude hemorrhage. **Only brain imaging and fingerstick glucose are required prior to IV thrombolysis**—never delay thrombolysis waiting for ECG, chest x-ray, or routine blood labs.
+Around the dead core lies the **ischemic penumbra**. This tissue does not work, but it can still recover. CT or MR perfusion shows it. It dies if the flow is not restored, so saving it is the goal of treatment.
 
-- **Acute blood pressure management:**
-  - *Thrombolysis planned:* Lower BP to **<185/110 mmHg** with IV antihypertensives before giving a plasminogen activator; sustained BP **>185/110 mmHg** despite treatment precludes thrombolysis.
-  - *No thrombolysis planned:* Allow **permissive hypertension** to support collateral flow; treat only if BP exceeds **220/120 mmHg**, or with malignant hypertension or acute myocardial ischemia (a β₁-blocker such as **esmolol** can lower heart rate and cardiac demand while preserving BP). Routine lowering below these limits can worsen outcomes.
-- **Fever and glucose:** Fever and hyperglycemia (**>200 mg/dL [11.1 mmol/L]**) worsen ischemic injury. Treat fever with antipyretics and surface cooling, and maintain serum glucose between **60 and 180 mg/dL (3.3–10.0 mmol/L)** (more intensive glucose control does not improve outcomes).
-- **Cerebral edema and surgical decompression:** Edema causes obtundation or herniation in 5% to 10% of patients. It peaks on the second or third day, and can press on the brain for about 10 days. Hypertonic saline or mannitol may help, but avoid hypovolemia. **Hemicraniectomy cuts mortality by 50%**, and the survivors do better. Patients over 60 gain less, but still clearly. <br><br>A **cerebellar infarct** can look like labyrinthitis, with vertigo and vomiting. Head or neck pain suggests a vertebral dissection. Even a little edema there can block the CSF or press on the brainstem. If the patient gets worse, do a **suboccipital decompression** before the brainstem is compressed.
-- **Stroke unit, DVT, neuroprotection and rehabilitation:** Care in a stroke unit, followed by rehabilitation, lowers mortality and improves the outcome. To prevent DVT, subcutaneous heparin is safe. **Pneumatic compression stockings** also work, and are a safe alternative. <br><br>No neuroprotective drug has been proven to help in humans. Hypothermia has not been studied enough in stroke, and it brings more pneumonia. <br><br>Start physical, occupational and speech therapy early. Constrained movement therapy can improve a weak side even years after the stroke. An SSRI may help to prevent depression after a stroke.
+Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamate, oxygen radicals and inflammation then add to the damage.
+
+**What must happen before IV thrombolysis?**
+
+- Check the airway, breathing and circulation. Check blood pressure and establish when the patient was **last known well**.
+- Check **fingerstick glucose** and obtain an urgent **noncontrast head CT** to exclude hemorrhage.
+- In an otherwise eligible patient, only brain imaging and fingerstick glucose are routinely required before treatment. Do not delay for an ECG, chest x-ray or routine blood tests.
+
+**Should you lower the blood pressure now?**
+
+- **Before thrombolysis**, use IV treatment if needed to bring BP below **185/110 mm Hg**. If BP remains above that limit despite treatment, withhold thrombolysis.
+- **Without thrombolysis**, higher pressure may maintain collateral flow. Treat only if BP exceeds **220/120 mm Hg**, or if there is malignant hypertension or acute myocardial ischemia. Routine lowering below those limits can worsen the outcome.
+- **With myocardial ischemia**, a cardioselective beta blocker such as esmolol can reduce heart rate and cardiac oxygen demand while preserving blood pressure.
+- **Fever and glucose:** fever and glucose above 200 mg/dL (11.1 mmol/L) worsen ischemic injury. Treat fever with antipyretics and surface cooling. Keep glucose between 60 and 180 mg/dL (3.3 to 10.0 mmol/L). More intensive control does not improve outcomes.
+- **Cerebral edema and surgical decompression:** Edema causes obtundation or herniation in 5% to 10% of patients. It peaks on the second or third day, and can press on the brain for about 10 days. Hypertonic saline or mannitol may help, but avoid hypovolemia. **Hemicraniectomy cuts mortality by 50%**, and the survivors do better. Patients over 60 gain less, but still clearly.
+- A **cerebellar infarct** can look like labyrinthitis, with vertigo and vomiting. Head or neck pain suggests a vertebral dissection. Even a little edema there can block the CSF or press on the brainstem. If the patient gets worse, do a **suboccipital decompression** before the brainstem is compressed.
+- **Stroke unit, DVT, neuroprotection and rehabilitation:** Care in a stroke unit, followed by rehabilitation, lowers mortality and improves the outcome. To prevent DVT, subcutaneous heparin is safe. **Pneumatic compression stockings** also work, and are a safe alternative.
+- No neuroprotective drug has been proven to help in humans. Hypothermia has not been studied enough in stroke, and it brings more pneumonia.
+- Start physical, occupational and speech therapy early. Constrained movement therapy can improve a weak side even years after the stroke. An SSRI may help to prevent depression after a stroke.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> The <strong>220/120 mmHg</strong> permissive hypertension ceiling applies <em>only</em> when thrombolysis is not planned. For an acute stroke within 4.5 h presenting at 206/114 mmHg, lower BP below <strong>185/110 mmHg</strong> with IV therapy and administer thrombolysis—do not withhold thrombolysis unless hypertension stays &gt;185/110 mmHg despite treatment.</p></div>
 
@@ -25,14 +40,32 @@ Blood flow decides whether brain tissue survives. When it stops completely, neur
 
 ### Intravenous thrombolysis (Table 438-1)
 
-- **Eligibility & window:** Clinical stroke diagnosis, age **≥18 years**, CT showing **no hemorrhage and no edema >1/3 of the MCA territory**, and treatment within **≤4.5 h** of symptom onset (defined as **last seen normal**; bedtime for wake-up stroke; advanced MRI selection can identify candidates beyond 4.5 h).
-  - *What the trials showed:* In **NINDS** (within 3 hours), 44% had only minimal disability with rtPA, against 32% with placebo. Symptomatic brain hemorrhage occurred in 6.4%, against 0.6%. <br><br>**ECASS III** tested 3 to 4.5 hours. It left out patients over 80, and diabetic patients with an earlier stroke. A good outcome at 90 days was seen in 52.4% with rtPA, against 45.2%. Symptomatic hemorrhage was 2.4%, against 0.2%.
-  - *Minor nondisabling stroke (NIHSS 0–5):* Responds to acute aspirin or short-term dual antiplatelet therapy (aspirin + clopidogrel) as well as IV rtPA.
-- **Regimens:**
-  - **IV rtPA:** **0.9 mg/kg** (max **90 mg**)—**10%** as bolus, remainder over **60 min** (a **0.6 mg/kg** dose is commonly used in Japan/Asia for lower hemorrhage risk with similar efficacy).
-  - **IV tenecteplase:** **0.25 mg/kg** (max **25 mg**) as a single **5-s IV push** (off-label)—avoids a 1-h infusion and simplifies transfer to thrombectomy centers.
-- **Do not give it (Table 438-1)** when the blood pressure stays above **185/110 mm Hg** in spite of treatment, or with: a bleeding tendency, a recent head injury or intracerebral hemorrhage, **major surgery in the last 14 days**, **gastrointestinal bleeding in the last 21 days**, or a recent myocardial infarction.
-- **While you give it:** Place **two peripheral IV lines**, and avoid arterial and central lines. Check the blood pressure often with a cuff. Give **no other antithrombotic for 24 hours**, and no urethral catheter for at least 2 hours.
+**Who is eligible for IV thrombolysis?** Harrison’s table requires a clinical diagnosis of stroke and an age of at least 18 years. CT must show no hemorrhage and no edema involving more than a third of the MCA territory.
+
+- **Time from last known well:** the standard treatment window is 4.5 hours. For a wake-up stroke, use bedtime if that is when the patient was last well.
+- **Beyond 4.5 hours:** advanced MRI can identify patients who may still benefit.
+- **NINDS, within 3 hours:** only minimal disability remained in 44% with rtPA and 32% with placebo. Symptomatic intracranial hemorrhage occurred in 6.4% and 0.6%, respectively.
+- **ECASS III, 3 to 4.5 hours:** the trial excluded patients over 80 and those with both diabetes and a previous stroke. At 90 days, 52.4% had a good outcome with rtPA and 45.2% with placebo. Symptomatic hemorrhage occurred in 2.4% and 0.2%, respectively.
+- **Minor nondisabling stroke (NIHSS 0 to 5):** early aspirin or a short course of aspirin with clopidogrel appears as effective as IV rtPA in this group.
+
+**Which IV regimen?**
+
+- **Alteplase (rtPA):** 0.9 mg/kg IV, up to 90 mg. Give 10% as a bolus and infuse the remainder over 60 minutes.
+- **Lower dose:** Japan and some other Asian countries use 0.6 mg/kg. Harrison reports less hemorrhage with similar efficacy.
+- **Tenecteplase:** 0.25 mg/kg IV, up to 25 mg, as a single push over 5 seconds. Avoiding an hour-long infusion simplifies transfer for thrombectomy. Harrison describes this use as off-label at the time of publication.
+
+**Other reasons to withhold thrombolysis** <span class="study-source-link">(Table 438-1)</span>
+
+- Bleeding diathesis, recent head injury or intracerebral hemorrhage.
+- Major surgery in the past **14 days** or GI bleeding in the past **21 days**.
+- Recent myocardial infarction.
+
+**During thrombolysis**
+
+- Place two peripheral IV lines. Avoid arterial and central lines.
+- Check blood pressure frequently with a cuff.
+- Give no other antithrombotic for 24 hours.
+- Avoid urethral catheterization for at least 2 hours.
 
   > Current practice (not the book): Exam: Harrison lists stopping the infusion, giving cryoprecipitate and repeating brain imaging for neurological decline or uncontrolled blood pressure<span class="study-source-link"> (Table 438-1, p. 3441)</span>. Now: on neurological deterioration or acute hypertension, **stop any ongoing alteplase infusion and obtain an emergency head CT**. Cryoprecipitate is part of the protocol for **symptomatic intracranial bleeding** after thrombolysis. <span class="study-source-link">— AHA/ASA, 2026, Tables 5 and 7</span>
 
@@ -42,7 +75,8 @@ Blood flow decides whether brain tissue survives. When it stops completely, neur
   - *Within 6 hours:* The combined trials showed a large benefit (odds ratio 2.49). 46% were independent afterwards, against 26.5% with medical care alone. A newer meta-analysis also shows lower mortality. **Time decides:** over 80% did well when the vessel was open within 1 hour of arrival, but only one-third after 6 hours.
   - *Later than 6 hours:* It still works when CT or MR perfusion shows good collaterals. These patients can be treated within 24 hours. Harrison reports a good outcome in 47% versus 13% in **DAWN**. For **DEFUSE 3**, up to 16 hours, Harrison reports 45% versus 17%. <a href="?chapter=62s&amp;focus=full#thrombectomy-window">Thrombectomy windows and trial results in Hazzard</a>. For the basilar artery, nonrandomized data support it up to 24 hours.
 - **Aspirin in the acute stroke:** It is the **only antiplatelet drug proven to work in acute ischemic stroke**. Give it within 48 hours. One large trial gave 300 mg a day. The other gave 160 mg a day. Aspirin did not cause more hemorrhagic strokes. For every 1000 patients treated, it prevents about 9 early deaths or repeat strokes, and about 13 fewer are dead or dependent at 6 months.
-- **Anticoagulation in the acute stroke:** Do **not** give heparin routinely in atherothrombotic stroke. It brings no benefit and more bleeding. In arterial dissection it is probably no better than aspirin. <br><br>The **exception is venous sinus thrombosis**: IV heparin lowers illness and death there, **even when there is bleeding in the brain**.
+- **Anticoagulation in the acute stroke:** Do **not** give heparin routinely in atherothrombotic stroke. It brings no benefit and more bleeding. In arterial dissection it is probably no better than aspirin.
+- The **exception is venous sinus thrombosis**: IV heparin lowers illness and death there, **even when there is bleeding in the brain**.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Age &gt;65, prior stroke 12 months ago, or GI bleeding / major surgery <strong>3 months</strong> ago are <em>not</em> contraindications to IV rtPA in Table 438-1—the strict windows are <strong>14 days</strong> for major surgery and <strong>21 days</strong> for GI bleeding.</p></div>
 
@@ -52,13 +86,31 @@ Blood flow decides whether brain tissue survives. When it stops completely, neur
 
 After a full workup, nearly **30%** of strokes are still unexplained. Look above all for **atrial fibrillation** and **carotid stenosis**, because we have proven ways to prevent the next stroke in both.
 
-- **Cardioembolism:** It causes about 20% of ischemic strokes. The deficit is sudden and at its worst from the start. The emboli lodge in the internal carotid, the middle or the posterior cerebral artery, and rarely in the anterior. <br><br>**Nonvalvular atrial fibrillation** is the most common cause. The average risk of stroke is about **5% a year**. Intermittent fibrillation is as dangerous as chronic, and monitoring finds it in nearly 20% of unexplained strokes. After an unexplained embolic stroke, monitor for at least 30 days. <br><br>Other sources are a recent transmural infarction of the anterior wall and apex, prosthetic valves, rheumatic heart disease and ischemic cardiomyopathy. <br><br>Symptoms from several places at once suggest **endocarditis**. A septic infarct can bleed, so anticoagulants and thrombolytics are generally **not** given. The emboli can also form mycotic aneurysms that bleed. <br><br>Harrison estimates that about 15% of the general population has a **patent foramen ovale (PFO)**. Bubble-contrast echocardiography shows it. Closing a larger PFO lowers recurrent stroke by about 1% a year when no other cause is found.
-- **Large-vessel disease:** An embolus from artery to artery is a more common mechanism than local thrombosis. **Carotid atherosclerosis** causes about 10% of ischemic strokes. It is called symptomatic after a stroke or TIA in its territory in the last 6 months. With **intracranial atherosclerosis**, about 15% have another stroke each year. <br><br>**Dissection** of a carotid or vertebral artery is a common cause under age 60. It is usually painful, and the pain comes hours or days before the stroke. Injury or spinal manipulation can cause it. So can fibromuscular dysplasia, Marfan disease and Ehlers–Danlos type IV. Most dissections heal by themselves. Antiplatelets and anticoagulants prevented stroke equally well, and only 2% had another stroke. An intracranial dissection can cause a subarachnoid hemorrhage.
-- **Small-vessel (lacunar) stroke:** It accounts for about 20% of strokes. **Hypertension and age** are the main risk factors. <br><br>There are four classic pictures: **pure motor hemiparesis** of face, arm and leg, from the posterior limb of the internal capsule or the pons; **pure sensory stroke**, from the ventral thalamus; **ataxic hemiparesis**, from the ventral pons or the internal capsule; and **dysarthria with a clumsy hand**, from the ventral pons or the genu of the internal capsule. <br><br>A large-vessel source can look the same at first, so still look for emboli from the carotid and the heart. Many small infarcts in the white matter (**leukoaraiosis**) can lead to a subcortical dementia.
+- **Cardioembolism:** It causes about 20% of ischemic strokes. The deficit is sudden and at its worst from the start. The emboli lodge in the internal carotid, the middle or the posterior cerebral artery, and rarely in the anterior. An embolus **3 to 4 mm** across can obstruct the main stem of the middle cerebral artery (MCA) and cause a large infarct.
+- **Nonvalvular atrial fibrillation** is the most common cause. The average risk of stroke is about **5% a year**. Intermittent fibrillation is as dangerous as chronic, and monitoring finds it in nearly 20% of unexplained strokes. After an unexplained embolic stroke, monitor for at least 30 days.
+- Other sources are a recent transmural infarction of the anterior wall and apex, prosthetic valves, rheumatic heart disease and ischemic cardiomyopathy.
+- Symptoms from several places at once suggest **endocarditis**. A septic infarct can bleed, so anticoagulants and thrombolytics are generally **not** given. The emboli can also form mycotic aneurysms that bleed.
+- Harrison estimates that about 15% of the general population has a **patent foramen ovale (PFO)**. Bubble-contrast echocardiography shows it. Closing a larger PFO lowers recurrent stroke by about 1% a year when no other cause is found.
+- **Large-vessel disease:** An embolus from artery to artery is a more common mechanism than local thrombosis. **Carotid atherosclerosis** causes about 10% of ischemic strokes. It is called symptomatic after a stroke or TIA in its territory in the last 6 months. With **intracranial atherosclerosis**, about 15% have another stroke each year.
+- **Dissection** of a carotid or vertebral artery is a common cause under age 60. It is usually painful, and the pain comes hours or days before the stroke. Injury or spinal manipulation can cause it. So can fibromuscular dysplasia, Marfan disease and Ehlers–Danlos type IV. Most dissections heal by themselves. Antiplatelets and anticoagulants prevented stroke equally well, and only 2% had another stroke. An intracranial dissection can cause a subarachnoid hemorrhage.
+- **Small-vessel (lacunar) stroke** accounts for about 20% of strokes. Hypertension and age are the main risk factors. Atherothrombosis or lipohyalinosis can occlude a penetrating artery **30 to 300 μm** wide. The resulting lacunar infarct measures **3 mm to 2 cm** across.
+
+**Localize the four classic lacunar syndromes**
+
+- **Pure motor hemiparesis** of the face, arm and leg points to the posterior limb of the internal capsule or the pons.
+- **Pure sensory stroke** points to the ventral thalamus.
+- **Ataxic hemiparesis** suggests the ventral pons or internal capsule.
+- **Dysarthria with a clumsy hand** suggests the ventral pons or the genu of the internal capsule.
+
+A large-vessel source can look the same at first, so still look for emboli from the carotid and the heart. Many small infarcts in the white matter (**leukoaraiosis**) can lead to a subcortical dementia.
 - **Less common & prothrombotic causes (Table 438-2):**
   - **Antiphospholipid syndrome (APS).** Recurrent unexplained ischemic strokes with persistent thrombocytopenia warrant evaluation for APS (June 2026 Q107). Harrison lists APS as an uncommon stroke mechanism in **Table 438-2 on p. 3444**. Hazzard 8e links antiphospholipid antibodies to the stroke workup and lists APS among causes of platelet destruction (pp. 964, 1513, Table 96-3). Thrombocytopenia alone cannot establish the diagnosis. For secondary prevention in established APS, Harrison describes warfarin with a target international normalized ratio of 2–3 (pp. 3447, 3451).
-  - **Venous sinus thrombosis:** Think of it with oral contraceptives, pregnancy and the weeks after birth, inflammatory bowel disease, meningitis or dehydration. Thrombophilia is another cause, such as factor V Leiden or a lack of protein C, protein S or antithrombin III. The prothrombin mutation together with oral contraceptives carries a very high risk. <br><br>The patient has a headache, and may have paraparesis and seizures. MR or CT venography shows the clot. Give IV heparin, even if there is bleeding. Then give an oral anticoagulant for 3 to 6 months, or without an end date if thrombophilia is found. <br><br>**COVID-19** is another matter: it may cause an ischemic stroke by blocking a large artery.
-  - **Vasculitis and similar diseases:** **Giant cell arteritis** can cause blindness, but **rarely a stroke**. In vasculitis of the brain, a biopsy or angiography is usually needed. Look for an infection such as tuberculosis before you give glucocorticoids, often together with cyclophosphamide. <br><br>**PRES** shows edema in the occipital lobes that does not keep to a single vascular territory. **RCVS** begins with a sudden, severe headache that looks like a subarachnoid hemorrhage. Oral calcium channel blockers may help. <br><br>**Moyamoya** gives a "puff of smoke" on angiography. Its vessels can bleed, so anticoagulation is risky. **CADASIL** is autosomal dominant, from a *Notch-3* mutation. It usually begins in the fourth or fifth decade. It causes small-vessel strokes, dementia and white matter changes in the anterior temporal lobes. About 40% have migraine with aura.
+  - **Venous sinus thrombosis:** Think of it with oral contraceptives, pregnancy and the weeks after birth, inflammatory bowel disease, meningitis or dehydration. Thrombophilia is another cause, such as factor V Leiden or a lack of protein C, protein S or antithrombin III. The prothrombin mutation together with oral contraceptives carries a very high risk.
+  - The patient has a headache, and may have paraparesis and seizures. MR or CT venography shows the clot. Give IV heparin, even if there is bleeding. Then give an oral anticoagulant for 3 to 6 months, or without an end date if thrombophilia is found.
+  - **COVID-19** is another matter: it may cause an ischemic stroke by blocking a large artery.
+  - **Vasculitis and similar diseases:** **Giant cell arteritis** can cause blindness, but **rarely a stroke**. In vasculitis of the brain, a biopsy or angiography is usually needed. Look for an infection such as tuberculosis before you give glucocorticoids, often together with cyclophosphamide.
+  - **PRES** shows edema in the occipital lobes that does not keep to a single vascular territory. **RCVS** begins with a sudden, severe headache that looks like a subarachnoid hemorrhage. Oral calcium channel blockers may help.
+  - **Moyamoya** gives a "puff of smoke" on angiography. Its vessels can bleed, so anticoagulation is risky. **CADASIL** is autosomal dominant, from a *Notch-3* mutation. It usually begins in the fourth or fifth decade. It causes small-vessel strokes, dementia and white matter changes in the anterior temporal lobes. About 40% have migraine with aura.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 438, pp. 3443–3448, 3451–3452; Figs. 438-4–438-6; Table 438-2.</p>
 
@@ -66,7 +118,9 @@ After a full workup, nearly **30%** of strokes are still unexplained. Look above
 
 ## Transient ischemic attack and ABCD² risk stratification
 
-A TIA produces brief stroke symptoms (**<24 h**, most **<1 h**) *without* relevant brain infarction on imaging; if imaging shows acute infarction, the event is a **stroke** regardless of symptom duration (conversely, normal imaging never excludes TIA). Because **3-month stroke risk after TIA is ~10–15%**—clustered mainly in the **first 2 days**—urgent evaluation mirrors acute ischemic stroke.
+**An acute infarct on imaging makes this a stroke**, even if the symptoms have already resolved. In a transient ischemic attack (TIA), symptoms last less than 24 hours and usually less than an hour. Normal imaging does not exclude a TIA.
+
+Evaluate a TIA as urgently as a stroke. The risk of stroke is **10% to 15% in the first 3 months**, with most events in the **first 2 days**.
 
 **ABCD² score for 3-month stroke risk after TIA (Table 438-5)**
 
@@ -84,7 +138,16 @@ A TIA produces brief stroke symptoms (**<24 h**, most **<1 h**) *without* releva
 - **Unilateral weakness vs speech alone:** Unilateral weakness scores **2 points**, whereas isolated speech disturbance without weakness scores **1 point**.
 - **Duration boundary:** Harrison Table 438-5 prints **>60 min** for 2 points and **10–59 min** for 1 point (clinically, events lasting ≥60 min are commonly scored 2 points).
 
-**Treating a TIA:** Do not give thrombolysis while the symptoms are improving. A short admission lets you give it at once if they come back. <br><br>Give **two antiplatelet drugs for 21 to 30 days**, and then aspirin alone. One choice is **aspirin with clopidogrel** (600 mg first, then 75 mg a day). It lowered strokes in 90 days from 11.7% to 8.2%, without more major bleeding. It does not help carriers of a CYP2C19 variant, who cannot activate clopidogrel. <br><br>The other choice is **aspirin with ticagrelor** (180 mg first, then 90 mg twice a day). The CYP2C19 variant, which is common in Asian patients, does not affect it.
+**What should you do after a TIA?** A resolved deficit does not warrant thrombolysis. A short admission allows immediate reassessment for thrombolysis if disabling symptoms return.
+
+**Which clopidogrel loading dose?**
+
+- **300 mg in the Chinese trial.** Patients entered within 24 hours of a TIA or minor ischemic stroke. They took clopidogrel 75 mg daily after the loading dose, with aspirin 75 mg daily for the first 21 days.
+- At 90 days, stroke risk fell from **11.7% to 8.2%** compared with aspirin alone, without more major hemorrhage. The benefit was limited to patients without the CYP2C19 variant that impairs clopidogrel activation.
+- **600 mg in the authors’ regimen.** After a noncardioembolic TIA or minor ischemic stroke, the authors give aspirin with clopidogrel, then continue clopidogrel at **75 mg daily** alongside aspirin.
+- **Ticagrelor instead of clopidogrel:** give 180 mg once, then 90 mg twice daily with aspirin. The CYP2C19 variant, common in Asian populations, does not affect ticagrelor.
+
+The authors continue **dual antiplatelet therapy for 21 to 30 days**, then aspirin alone at **81 mg daily**.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not award the ABCD² blood pressure point for a medical history of hypertension alone—score <strong>+1</strong> only if the <strong>presenting BP</strong> exceeds 140/90 mmHg.</p></div>
 
@@ -99,21 +162,33 @@ A TIA produces brief stroke symptoms (**<24 h**, most **<1 h**) *without* releva
 The risk of ischemic stroke rises with age, **hypertension**, diabetes, smoking, **low HDL**, **high LDL** and a high lipoprotein(a). It is much higher after an earlier stroke or TIA. Heart disease such as atrial fibrillation or a recent infarction raises it, and so do oral contraceptives, hormone replacement and a clotting tendency.
 
 - **Hypertension is the most important risk factor.** Treat it to below **130/80 mm Hg**. In SPRINT, a systolic below 120 lowered strokes and heart attacks by 43%, without more falls or syncope. Patients with an earlier stroke were not in that trial. In the first days or weeks after a stroke, a higher pressure is allowed. The evidence is strongest for thiazides and ACE inhibitors.
-- **Lipids:** Give a **high-intensity statin**, such as atorvastatin 80 mg or rosuvastatin 40 mg. The goal is an **LDL below 70 mg/dL**, unless the stroke has another cause than atherothrombosis. If the patient does not tolerate a statin, give a PCSK9 inhibitor.
+- **Lipids:** give a high-intensity statin, such as atorvastatin 80 mg or rosuvastatin 40 mg. After an atherothrombotic stroke, aim for LDL below 70 mg/dL. Use a PCSK9 inhibitor if the patient cannot tolerate a statin.
+- **Primary prevention:** in JUPITER, patients had high C-reactive protein despite LDL below 130 mg/dL. Rosuvastatin reduced first strokes by **51%**, without increasing intracranial hemorrhage.
 - **Smoking and diabetes:** One year after a patient stops smoking, the risk is halved. After 5 years it is back to normal. Pioglitazone does not prevent strokes in patients with type 2 diabetes, but it lowers vascular events in patients with a stroke and prediabetes.
 
 ### Antiplatelets vs anticoagulants (Table 438-3)
 
 - **Antiplatelets, after a stroke or TIA that did not come from the heart:** The risk of another stroke is 8% to 10% a year. These drugs lower it by about 25% to 30%.
-  - **Aspirin** blocks platelets for as long as they live, about 8 days. High doses are not proven to be better than low ones. The authors give 325 mg once, and then 81 mg a day.
+  - **Aspirin:** the maintenance range for prevention is **50 to 325 mg daily**. The authors give **325 mg once**, then **81 mg daily**. Aspirin inhibits platelets for their entire lifespan, about 8 days. Higher doses have no proven advantage.
   - **Clopidogrel** was only slightly better than aspirin. In rare cases it causes thrombotic thrombocytopenic purpura. **Aspirin 25 mg with extended-release dipyridamole 200 mg** is another first-line choice. It prevented strokes as well as clopidogrel. Headache is the main side effect of dipyridamole.
   - **How long to give two drugs:** **21 to 30 days** after a TIA or a minor stroke (NIHSS below 5). **At least 3 months** when an artery inside the skull, or one that leads to it, is narrowed by more than 50% on the side of the infarct. **Do not give aspirin with clopidogrel for long.** In small-vessel stroke it did not prevent more strokes, and it caused more bleeding and deaths.
-- **Anticoagulation in cardioembolism (Table 438-3):**
-  - **Nonvalvular AF:** Calculate **CHA₂DS₂-VASc** (**1 pt** each for CHF, HTN, DM, vascular disease, age 65–74, female sex; **2 pts** for **age ≥75** and **prior stroke/TIA**). With a score of 0, give aspirin or nothing. With a score of 1, give aspirin or an anticoagulant, and **from 2 points an anticoagulant**. It lowers strokes by about **67%**, which clearly outweighs a risk of major bleeding of 1% to 3% a year.
-  - **DOACs are preferred in nonvalvular atrial fibrillation:** They need no blood monitoring and do not depend on vitamin K in the food. Give **apixaban** 5 mg twice a day, or 2.5 mg twice a day when age, weight and kidney function call for it. It prevented more strokes than warfarin, with 1% less major bleeding. Rivaroxaban, edoxaban and dabigatran are other choices. <br><br>Idarucizumab reverses dabigatran. Andexanet alfa reverses apixaban and rivaroxaban. <br><br>When the patient cannot take an anticoagulant, aspirin with clopidogrel works better than aspirin alone, but it causes more major bleeding. Closing the **left atrial appendage** is another choice.
-  - **Mandatory VKA (warfarin) indications:** **Mechanical heart valves** (aortic low-risk INR **2.5 [2–3]**; mitral or high-risk INR **3.0 [2.5–3.5]**; DOACs ineffective/unstudied), **rheumatic mitral valve disease** with AF/clot/LA >55 mm, and **antiphospholipid syndrome** (INR 2–3).
-  - **After a heart attack:** With an anterior Q-wave infarction, a weak left ventricle or a clot in it, anticoagulate for **3 months**. Go on for life if atrial fibrillation persists. **Stroke with cancer:** apixaban 5 mg twice a day.
-  - **A stroke that did not come from the heart:** Warfarin is **not** better than aspirin, and it causes more bleeding. In an embolic stroke without a clear source (**ESUS**), factor Xa inhibitors were **no better** than antiplatelets, even with a diseased atrium.
+- **Preventing cardioembolic stroke** <span class="study-source-link">(Table 438-3)</span>
+  - **Nonvalvular AF:** calculate CHA₂DS₂-VASc. Give **1 point each** for heart failure, hypertension, diabetes, vascular disease, age 65 to 74 and female sex. Give **2 points each** for age 75 or older and prior stroke or TIA.
+  - Anticoagulation reduces the risk of stroke by about 67%. The annual risk of major bleeding is 1% to 3%.
+
+> Current practice (not the book): Exam: Harrison lists aspirin or no treatment at 0 points, aspirin or anticoagulation at 1 point, and anticoagulation from 2 points.<br>Now: **aspirin is not a substitute for anticoagulation** in eligible patients. The 2023 US guideline recommends anticoagulation at an annual thromboembolic risk of at least 2%, typically a score of 2 or more in men or 3 or more in women. At 1 point in men or 2 in women, anticoagulation is reasonable. <span class="study-source-link">ACC/AHA/ACCP/HRS, 2023, antithrombotic therapy.</span>
+
+  - **Nonvalvular AF:** prefer a DOAC when the patient is eligible. Choices include apixaban, rivaroxaban, edoxaban and dabigatran. Dietary vitamin K does not determine their effect, and no routine INR testing is needed to titrate the dose.
+  - **Apixaban:** the usual dose is 5 mg twice daily. Reduce to 2.5 mg twice daily if **at least two** apply: age 80 or older, weight 60 kg or less, serum creatinine 1.5 mg/dL or higher.
+  - In ARISTOTLE, apixaban reduced stroke or systemic embolism compared with warfarin. The annual rate of major bleeding was about 1 percentage point lower.
+  - **Reversal:** idarucizumab reverses dabigatran. Harrison lists andexanet alfa for apixaban and rivaroxaban.
+  - **If anticoagulation is impossible**, adding clopidogrel to aspirin prevented more vascular events than aspirin alone but caused more major bleeding. Left atrial appendage closure is another option.
+  - **Mechanical valves require a vitamin K antagonist such as warfarin.** DOACs are unsuitable. In a low-risk patient with a mechanical aortic valve, target INR 2.5 (range 2 to 3). With a mechanical mitral valve or additional risk factors, target INR 3.0 (range 2.5 to 3.5).
+  - **Rheumatic mitral valve disease:** Harrison lists warfarin for AF, prior embolism, a left atrial appendage thrombus or a left atrial diameter above 55 mm.
+  - **Antiphospholipid syndrome:** target INR 2 to 3 with warfarin.
+  - **After myocardial infarction:** Harrison describes 3 months of anticoagulation for an anterior Q-wave infarct, substantial left ventricular dysfunction, heart failure, mural thrombosis or AF. Continue lifelong if atrial fibrillation persists.
+  - **Stroke associated with cancer:** the Harrison authors describe using apixaban 5 mg twice daily.
+  - **Noncardioembolic stroke:** warfarin causes more bleeding than aspirin without preventing more strokes. After embolic stroke of undetermined source (ESUS), factor Xa inhibitors were no better than antiplatelets, even in patients with atrial disease.
 
 ### Carotid and intracranial atherosclerosis revascularization
 
@@ -146,7 +221,7 @@ The risk of ischemic stroke rises with age, **hypertension**, diabetes, smoking,
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Blood flow and infarction | Without any flow, tissue dies in 4 to 10 minutes.<br>Below 16 to 18 mL/100 g per minute, infarction comes within an hour.<br>Below 20, ischemia can still be reversed. | <span class="study-source-link">p. 3439</span> |
-| Blood pressure in acute stroke | Below **185/110 mm Hg** before thrombolysis. Without thrombolysis, treat only above **220/120 mm Hg**. | <span class="study-source-link">pp. 3440–3441</span> |
+| Blood pressure in acute stroke | **Before thrombolysis:** below 185/110 mm Hg.<br>**Without thrombolysis:** treat above 220/120 mm Hg or for malignant hypertension or acute myocardial ischemia. | <span class="study-source-link">pp. 3440–3441</span> |
 | Glucose and brain edema | Keep glucose between **60 and 180 mg/dL (3.3 to 10.0 mmol/L)**.<br>Severe edema comes in 5% to 10%.<br>It peaks on the second or third day.<br>Hemicraniectomy cuts mortality by **50%**. | <span class="study-source-link">pp. 3440–3441</span> |
 | IV thrombolysis | Give it within **4.5 hours**. rtPA **0.9 mg/kg**, up to 90 mg: 10% at once and the rest over 60 minutes.<br>Or tenecteplase **0.25 mg/kg**, up to 25 mg, over 5 seconds.<br>Not after major surgery in the last 14 days or gastrointestinal bleeding in the last 21 days. | <span class="study-source-link">p. 3441 (Table 438-1)</span> |
 | Mechanical thrombectomy | **Early window:** within 6 hours for eligible carotid or middle cerebral artery occlusions.<br>Independence reached 46% versus 26.5% with medical care.<br>**From 6 to 24 hours:** select by imaging.<br>For basilar occlusion, nonrandomized data supported safety up to 24 hours. | <span class="study-source-link">pp. 3440–3442</span> |
