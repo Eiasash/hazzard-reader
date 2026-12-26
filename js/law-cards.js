@@ -133,7 +133,12 @@ window.HazzardLawCards = (() => {
       // A review's source chapter alone does not cite a past-paper lesson.
       const cardId = question?.source === 'harrison-rq' ? null : question?.chapter;
       const harrisonCards = data.cards.filter(card => teaches(card) && isHarrisonCard(card) && (card.id === cardId || card.questions.some(q => q.id === id)));
-      if (citations) for (const card of harrisonCards.filter(card => !harrisonCards.some(other => other.id === card.id + '-cited-pages'))) {
+      // Read the summary opens the line that decides. The short card is the way only when there is no such line,
+      // and a chapter has one card there, from the newer edition.
+      const subject = card => card.title.replace(/^.*?ch\. ?\d+ *[-–] */,'');
+      const newer = card => card.id.startsWith('ima-harrison-21e-') && harrisonCards.some(other => other.id.startsWith('ima-harrison-22e-') && subject(other) === subject(card));
+      const passage = host.querySelector('.answer-study-link[href*="studyQ="]');
+      if (citations && !passage) for (const card of harrisonCards.filter(card => !newer(card) && !harrisonCards.some(other => other.id === card.id + '-cited-pages'))) {
         if (host.querySelector('[data-harrison-card="' + card.id + '"],a[href$="#law-card-' + card.id + '"]')) continue;
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;
         const link = document.createElement('a');
