@@ -77,7 +77,7 @@ Do not measure reverse T3. Do not give T4 or T3 either; it brings no benefit. Du
 
 ## Thyroid dysfunction
 
-Suspected thyroid disease is classified biochemically regardless of symptom severity. Measure **TSH first**, then check free T4 to separate subclinical from overt dysfunction. Subclinical disease has normal free T4, whereas overt disease has abnormal free T4 and always requires treatment.
+Suspected thyroid disease is classified biochemically regardless of symptom severity. Measure **TSH first**, then free T4 if TSH is abnormal. If TSH is low and free T4 is normal, **check T3**. High T3 alone can mean overt thyrotoxicosis. Overt thyroid dysfunction requires treatment.
 
 ![Figure 98-3: Classification of thyroid dysfunction using TSH and free T4 testing (p. 1548)](hazzard8e_ch98_figure98-3.webp)
 
@@ -85,9 +85,9 @@ Suspected thyroid disease is classified biochemically regardless of symptom seve
 
 - **What it is for:** classifies suspected thyroid dysfunction in two laboratory steps.
 - **Step 1, thyroid-stimulating hormone (TSH):** low points to hyperthyroidism (the pituitary is trying to slow the gland), normal means euthyroid, high points to hypothyroidism (the pituitary is pushing the gland).
-- **Step 2, free thyroxine (free T4), only when TSH is abnormal:** with a low TSH, a high free T4 is overt and a normal free T4 subclinical hyperthyroidism; with a high TSH, a low free T4 is overt and a normal free T4 subclinical hypothyroidism.
-- **Exam trap:** "subclinical" and "overt" are laboratory labels, not symptom labels: a patient with symptoms and a normal free T4 is still "subclinical".
-- **Memory hook:** TSH is the **thermostat**: it reads **opposite** to the gland (low TSH, hot thyroid; high TSH, cold thyroid), and free T4 then says **over** (out of range) or **sub** (still in range).
+- **If TSH is abnormal, check free thyroxine (free T4).** With high TSH, low free T4 indicates overt primary hypothyroidism. High TSH with normal free T4 indicates subclinical hypothyroidism. With low TSH, high free T4 or high T3 indicates overt hyperthyroidism.
+- **Exam trap:** with low TSH, call it subclinical hyperthyroidism only if both free T4 and T3 are normal. Symptoms alone do not decide.
+- **Memory hook:** TSH is the thermostat. Low TSH suggests a hot thyroid, high TSH a cold one. On the hot side, remember T3.
 
 ### Hyperthyroidism: presentation and diagnosis
 
@@ -340,7 +340,8 @@ no: Take an FNA under ultrasound guidance if the nodule meets the criteria. Afte
 | Subclinical hypothyroidism at 65 or older | Persistent TSH 10 mU/L or higher: treat with 25 to 50 μg/day.<br>TSH 7.0 to 9.9: consider treatment. Below 7: test once a year. | <span class="study-source-link"><a href="?chapter=98#p1554">p. 1554</a></span> |
 | Repeating a high TSH before treating | TSH 4.5 to 14.9 mU/L: repeat in 1 to 3 months.<br>TSH 15 mU/L or higher: repeat in 1 to 2 weeks. | <span class="study-source-link"><a href="?chapter=98#p1553">p. 1553</a>, <a href="?chapter=98#p1554">p. 1554</a></span> |
 | Too much or too little levothyroxine | As many as 40% on replacement may have a low TSH: atrial fibrillation and bone loss.<br>Missing one 112 μg tablet a week averages 96 μg a day. | <span class="study-source-link"><a href="?chapter=98#p1552">p. 1552</a></span> |
-| Subclinical hyperthyroidism | Repeat in 3 to 6 months. More than 50% persist.<br>Hazzard treats persistent cases.<br>Now: over 65, treat below TSH 0.1 mU/L. | <span class="study-source-link"><a href="?chapter=98#p1551">p. 1551</a></span> |
+| Low TSH: overt or subclinical | Subclinical means normal free T4 and normal T3. A high T3 alone is overt disease.<br>Subclinical disease that persists is linked to atrial fibrillation, fracture and dementia. | <span class="study-source-link"><a href="?chapter=98#p1550">p. 1550</a>, <a href="?chapter=98#p1551">p. 1551</a></span> |
+| Treating subclinical hyperthyroidism | Repeat in 3 to 6 months. More than 50% persist.<br>Hazzard treats persistent cases.<br>Now: over 65, treat below TSH 0.1 mU/L. | <span class="study-source-link"><a href="?chapter=98#p1551">p. 1551</a></span> |
 | Antithyroid drugs | Methimazole is preferred: propylthiouracil risks liver failure.<br>Rash occurs in 4% to 6%.<br>Agranulocytosis occurs in 0.1% to 0.5%.<br>Graves disease recurs in over 60%. | <span class="study-source-link"><a href="?chapter=98#p1550">p. 1550</a></span> |
 
 Figure 98-3 (p. 1548): reading thyroid-stimulating hormone (TSH) and free thyroxine (T4) together.

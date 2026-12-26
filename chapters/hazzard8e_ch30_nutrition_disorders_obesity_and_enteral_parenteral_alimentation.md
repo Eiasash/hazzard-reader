@@ -415,7 +415,7 @@ Many older adults, including those who are healthy and living independently as w
 | Vitamin B<sub>12</sub> (cobalamin) | 2.4 μg | <sup>b</sup> |
 | Folic acid (folate) | 400 μg | 1000 μg |
 | Vitamin C (ascorbic acid) | 90 mg (males)<br>75 mg (females) (increase by 35 mg for smokers) | 2000 mg |
-| Calcium | 1000–1200 mg | 2500 mg |
+| Calcium | 1000–1200 mg | 2500 mg<br>**Over age 50: 2000 mg/day** (text, p. 420) |
 | Selenium | 55 μg | 400 μg |
 
 <sup>a</sup>The recommended daily intake is the daily intake that will fulfill the nutritional needs of most healthy adults. The tolerable upper limit (UL) is the highest level of daily nutrient intake that is likely to pose no adverse health risk in most people. As intake above the UL occurs, there is an increasing risk of adverse effects.

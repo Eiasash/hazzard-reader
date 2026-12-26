@@ -311,9 +311,9 @@ When **MRSA or *Staphylococcus aureus*** grows without an indwelling catheter, e
 
 Obtain a urine culture before treating older adults for acute simple cystitis because multidrug-resistant organisms (MDROs) are common. Guide empiric therapy by prior culture results from the past 6 to 24 months or local resistance rates. Avoid empiric TMP-SMX when local uropathogen resistance **exceeds 20%**. Always verify creatinine clearance (CrCl) before dosing.
 
-**Oral antibiotic dosing and cautions for simple cystitis**
+**Short courses for women with uncomplicated cystitis**
 
-| Oral agent | Standard dose (CrCl > 60 mL/min) | Key limits and cautions |
+| Oral agent | Women with uncomplicated cystitis (CrCl >60 mL/min) | Key limits and cautions |
 | --- | --- | --- |
 | Nitrofurantoin monohydrate/macrocrystals (first-line) | 100 mg twice daily, 5 days | Avoid if CrCl < 30 mL/min, for prophylaxis, or upper-tract UTI |
 | TMP-SMX (first-line) | 160/800 mg twice daily, 3 days | Avoid if local resistance > 20%, raises potassium and warfarin effect |
@@ -322,13 +322,24 @@ Obtain a urine culture before treating older adults for acute simple cystitis be
 | Cefpodoxime / Cefixime | 100 mg twice daily / 400 mg daily, 5–7 days | Second-line cephalosporins when susceptible |
 | Ciprofloxacin (second-line) | 250 mg twice daily, 3 days | Reserve only: tendon rupture, aortic dissection, QT prolongation, *Clostridioides difficile* |
 
+```chart
+type: bar
+title: Simple cystitis in women, with longer courses by risk (days)
+Fosfomycin 3 g (reserve single dose) | 1 | p. 1708
+TMP-SMX 160/800 mg twice daily | 3 | p. 1708
+Ciprofloxacin 250 mg (second-line only) | 3 | p. 1709
+Nitrofurantoin 100 mg twice daily | 5 | p. 1708
+Amoxicillin-clavulanate (up to, second-line) | 7 | p. 1709
+High-risk cystitis (≤72 h response) | 7 | p. 1710
+```
+
 ![Table 106-6: Commonly used oral antibiotics for treatment of urinary tract infection (p. 1709)](hazzard8e_ch106_table-106-6_p1709.webp)
 
 ### Renal cutoffs, safety, and interactions
 
 Avoid nitrofurantoin when **CrCl is below 30 mL/min** and for long-term suppression. Prolonged use risks pulmonary fibrosis, hepatotoxicity, and peripheral neuropathy. *E. coli* resistance stays below 10%, though *Proteus*, *Pseudomonas*, and some *Klebsiella* resist it intrinsically.
 
-Neither nitrofurantoin nor fosfomycin achieves adequate renal parenchymal penetration for complicated UTI. TMP-SMX raises serum creatinine by roughly 20% and potentiates sulfonylurea hypoglycemia. It raises the international normalized ratio (INR) with warfarin: avoid the pair when possible<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>, otherwise monitor closely and usually cut the warfarin dose by at least 50%. Single-dose fosfomycin keeps activity against many MDROs, with extra doses every 2 to 3 days beyond 3 days.
+Neither nitrofurantoin nor fosfomycin achieves adequate renal parenchymal penetration for complicated UTI. TMP-SMX raises serum creatinine by roughly 20% and potentiates sulfonylurea hypoglycemia. TMP-SMX can raise the international normalized ratio (INR) in patients on warfarin. Avoid the combination when possible<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. If both are needed, monitor the INR closely and adjust warfarin individually. The book describes a reduction of at least 50% in most cases during the antibiotic course. Single-dose fosfomycin keeps activity against many MDROs, with extra doses every 2 to 3 days beyond 3 days.
 
 <a id="p1709"></a>
 
@@ -359,18 +370,7 @@ Several underlying conditions predispose older adults to treatment failure or co
 
 Male sex alone does not make a UTI complicated, and afebrile men with bladder-confined symptoms can receive the same first-line drugs. Send a urine culture in men and assess carefully for upper-tract infection or prostatitis.
 
-Acute bacterial prostatitis requires at least 2 and up to 4 weeks of a fluoroquinolone or TMP-SMX (Harrison [p. 1094]). Chronic bacterial prostatitis typically requires a 4- to 6-week antibiotic course (Harrison [p. 1094]). For most older men with simple cystitis, 7 days suffices if response occurs within 72 hours.
-
-```chart
-type: bar
-title: Standard oral cystitis courses by agent (days)
-Fosfomycin 3 g (reserve single dose) | 1 | p. 1708
-TMP-SMX 160/800 mg twice daily | 3 | p. 1708
-Ciprofloxacin 250 mg (second-line only) | 3 | p. 1709
-Nitrofurantoin 100 mg twice daily | 5 | p. 1708
-Amoxicillin-clavulanate (up to, second-line) | 7 | p. 1709
-High-risk cystitis (≤72 h response) | 7 | p. 1710
-```
+Acute bacterial prostatitis requires at least 2 and up to 4 weeks of a fluoroquinolone or TMP-SMX (Harrison [p. 1094]). Chronic bacterial prostatitis typically requires a 4- to 6-week antibiotic course (Harrison [p. 1094]). **Most older men with simple cystitis need 7 days** if they improve within 72 hours.
 
 <p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e, pp. 1093–1094 · IDSA AMR Guidance 2026 · AGS Beers Criteria 2023 (Table 6)</p>
 
@@ -417,7 +417,7 @@ no: A stable patient with support at home can be treated as an outpatient. Where
 Drug selection in PALTC follows community guidelines with four key adjustments. Address each factor before choosing an antimicrobial regimen:
 - Consult facility antibiograms for higher local resistance and narrow therapy to cultures.
 - Dose by glomerular filtration rate (GFR) for altered body composition and clearance.
-- Check polypharmacy interactions, such as cutting warfarin by at least 50% when starting TMP-SMX.
+- Check for interactions. If warfarin and TMP-SMX must be used together, monitor the INR closely and adjust warfarin to the result.
 - Adopt a consensus-based clinical algorithm (such as Loeb, AHRQ Situation-Background-Assessment-Recommendation [SBAR], IOU, or International Delphi) that fits facility workflows, since no tool proved superior.
 
 ### Warning signs, pathway, and duration
@@ -593,12 +593,12 @@ If preferences remain unclear, review infection severity and life expectancy wit
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Bacteria in urine without symptoms | Do not screen and do not treat, even in diabetes, in long-term care or with a catheter.<br>The exception is a urologic procedure that injures the mucosa. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2026</span> |
+| Bacteria in urine without symptoms | Do not screen and do not treat, even in diabetes, in long-term care (LTC) or with a catheter.<br>The exception is a urologic procedure that injures the mucosa. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2026</span> |
 | Before urologic procedures | Screen if endoscopy will injure the mucosa. Give 1 or 2 doses. Start 30 to 60 minutes before.<br>Exam: nephrostomy change too. Now: only if infection is suspected. | <span class="study-source-link"><a href="?chapter=106#p1707">p. 1707</a>, <a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2023, 2022, 2021</span> |
 | Pyelonephritis with vomiting | Start ceftriaxone or ertapenem into a vein, and admit.<br>No nitrofurantoin and no oral fosfomycin. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a></span> · <span class="exam-chip">2025</span> |
 | Vague decline or a fall | No urine test for a change in behavior (except delirium), a fall, functional decline or poor appetite.<br>If the patient is stable, antibiotics can wait for up to 1 week. | <span class="study-source-link"><a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1705">p. 1705</a></span> |
 | Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
-| Catheter-associated infection: when | The catheter is still in place, or it was removed within the last 48 hours. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a></span> · <span class="exam-chip">2024</span> |
+| Catheter infection (CAUTI): when | The catheter is still in place, or it was removed within the last 48 hours. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a></span> · <span class="exam-chip">2024</span> |
 | Catheter urine culture cutoff | Infectious Diseases Society of America: 10³ colony-forming units (cfu)/mL or more.<br>The long-term care society AMDA asks for 10⁵, but warns that some have only 10². | <span class="study-source-link"><a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2024</span> |
 | Nitrofurantoin for simple cystitis | A first-line choice: 100 mg twice a day for 5 days. Resistance of *E. coli* to it remains below 10%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
 | Trimethoprim-sulfamethoxazole for cystitis | First-line: 160/800 mg twice a day for 3 days. Avoid it as a first guess where resistance is above 20%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2020</span> |

@@ -2628,8 +2628,7 @@
             "title": "",
             "items": [
               "Training in geriatric care, the right staff and protocols that fit local resources matter more than the building.",
-              "Geriatric Emergency Department Accreditation (GEDA) requires hospital-wide quality improvement; the geriatric model adds seven psychosocial domains to rapid single-complaint emergency care.",
-              "Non-skid floors, handrails, aisle lighting and commodes aim to prevent falls. Soundproof curtains, large clocks, signs and skylights that show day and night aim to prevent delirium."
+              "Non-skid floors, handrails and aisle lighting aim to prevent falls. Large clocks and day-night lighting aim to prevent delirium."
             ]
           }
         ],
@@ -2651,9 +2650,9 @@
           {
             "title": "",
             "items": [
-              "Between 6% and 38% of adults over 65 in the emergency department (ED) have delirium on arrival or develop it there. The hypoactive form is more common than the hyperactive form, but it is recognized far less often.",
-              "Male sex, dementia, immobility, sensory loss and psychoactive drugs make a patient vulnerable. ED delirium goes with longer stays, decline and depression, and a patient sent home untreated comes back.",
-              "Clinical judgment misses cases, unfamiliar inpatient scales hinder handoffs, and antipsychotics are kept for significant distress or risk of harm after de-escalation fails (American Psychiatric Association 2025, not the book)."
+              "Delirium in the emergency department goes with depression after discharge from hospital. Asked in 2023.",
+              "Dementia, immobility, sensory loss, male sex and psychoactive drugs make a patient vulnerable.",
+              "If distress or danger persists despite de-escalation, consider short-term haloperidol, usually 1 week or less (NICE, not the book)."
             ]
           }
         ],
@@ -2675,9 +2674,8 @@
           {
             "title": "",
             "items": [
-              "In the 4 'A's Test (4AT), abnormal alertness scores 4, and so does an acute change. Orientation and attention score up to 2 each. A total of 4 or more means possible delirium, and 1 to 3 means possible cognitive impairment.",
-              "Delirium Triage Screen rules out; brief Confusion Assessment Method (bCAM) requires acute fluctuation (collateral history) plus inattention, then abnormal arousal or disorganized thinking.",
-              "On the Richmond Agitation-Sedation Scale (RASS), a drowsy patient (–1) keeps eye contact for more than 10 seconds. In light sedation (–2) it lasts less than 10 seconds."
+              "Without the history of how the change started, CAM cannot be completed and delirium cannot be diagnosed. Asked in 2024.",
+              "A positive Delirium Triage Screen is not a diagnosis. Go on to the brief Confusion Assessment Method."
             ]
           }
         ],
@@ -2704,9 +2702,9 @@
           {
             "title": "",
             "items": [
-              "Abbreviated Mental Test-4 (AMT4) asks age, birthday, place, and year—never name; used in 4AT, dementia, and abuse screens, not depression.",
-              "When delirium is excluded, about 31% of ED patients over 65 still give concern for dementia. On the caregiver's questionnaire, a score of 2 or more means a high risk of dementia. This questionnaire, the caregiver Alzheimer's Disease-8 (cAD8), works at every level of education, while the AMT4 and the Ottawa 3DY often miss dementia in highly educated people.",
-              "A positive screen is not a diagnosis, and it probably does not call for an automatic admission. Adapt the discharge to a patient who may have cognitive trouble. Check that the patient understands the discharge instructions, the drugs and the follow-up."
+              "The AMT4 asks orientation questions. The name is not one of them. Asked in 2023. Again in 2024.",
+              "The AMT4 is not part of screening for depression or suicide risk. Asked in 2026.",
+              "A positive screen is not a diagnosis. Check that the patient understands the discharge instructions, the drugs and the follow-up."
             ]
           }
         ],
@@ -2738,9 +2736,8 @@
           {
             "title": "",
             "items": [
-              "Elder abuse is often hidden and underreported due to fear of retribution; interview privately and coordinate multidisciplinary teams.",
-              "After a short memory test, the Senior Aid tool asks 6 questions about the last 6 months. If you are not confident that the patient can report abuse, do the physical examination.",
-              "Israeli rules mandate prompt welfare or police reporting, at least 24-hour admission when needed for harm, and welfare-consulted discharge despite guardian refusal."
+              "Suspected neglect by the son who is guardian: admit for at least 24 hours and report it. Asked in 2026.",
+              "Trap: dehydration, poor medical control or malnutrition may point to neglect, even without injury."
             ]
           }
         ],
@@ -2762,9 +2759,9 @@
           {
             "title": "",
             "items": [
-              "Adults over 65 make up one-fourth of trauma admissions. A third of community elders fall each year, rising to 50% over age 80. Yet 36% to 50% of them fall again, return to the ED, or die within 1 year of the first fall.",
-              "The STRIDE trial in primary care did not prevent the first injurious fall. An ED trial that cut risky drugs did not reduce falls at 1 year. Another ED program, with physical therapy and pharmacy, did cut return visits at 6 months, both for falls and overall.",
-              "Degenerative cervical stenosis with hyperextension causes central cord syndrome, not anterior cord syndrome; anticoagulants, osteoporosis, and brain atrophy amplify ground-level fall injuries."
+              "Stopping risky drugs alone in the emergency department did not reduce falls at 1 year.",
+              "The STRIDE trial in primary care did not prevent the first serious fall injury.",
+              "Trap: hyperextension with cervical stenosis causes central cord syndrome, not anterior cord syndrome."
             ]
           }
         ],
@@ -2780,9 +2777,9 @@
           {
             "title": "",
             "items": [
-              "General vulnerability screens do not separate high risk from low risk. The Clinical Frailty Scale appears to predict death within 30 days.",
-              "The EQUiPPED program (Enhancing Quality of Provider Practices for Older Adults in the Emergency Department) makes prescribing safer by education, feedback and computer decision support.",
-              "An observation unit can replace an admission, because it gives time to see the response to treatment, to finish tests and to plan the transition. In two observational studies, transitional care nurses cut admissions but raised return visits within 72 hours."
+              "General vulnerability screens do not separate high risk from low risk.",
+              "The EQUiPPED program makes prescribing safer by education, feedback and computer decision support.",
+              "An observation unit gives time to see the response to treatment, finish tests and plan the transition."
             ]
           }
         ],
@@ -2803,9 +2800,7 @@
           {
             "title": "",
             "items": [
-              "In Israel, emergency visits per 1,000 rise roughly 2.5 times from ages 65–74 to 85 and older.",
-              "Adults aged 65+ account for roughly 23.3% of Israeli emergency visits, and about 22.2% of their visits are 30-day returns.",
-              "Adults aged 65+ represent nearly 38.8% of general hospital admissions, with internal medicine taking the largest share at 44.0%."
+              "People 85 and older visit the emergency department about 2.5 times as often as those 65 to 74. Asked in 2026."
             ]
           }
         ],
@@ -9603,7 +9598,7 @@
             "title": "",
             "items": [
               "The diagnostic combination is reduced handgrip strength plus low lean mass. Asked in 2021.",
-              "SDOC leaves lean mass by dual-energy X-ray absorptiometry (DXA) out, because it did not predict outcomes.",
+              "The Sarcopenia Definition and Outcomes Consortium (SDOC), a North American consensus, leaves out lean mass by DXA, because it did not predict outcomes.",
               "Trap: the original European Working Group (EWGSOP) definition set no cut-off points."
             ]
           }
@@ -10069,7 +10064,7 @@
           {
             "title": "",
             "items": [
-              "Trap: the T-score compares with young adults and sets the WHO category; a low age-matched Z-score instead prompts a secondary-cause search."
+              "Trap: the T-score compares with young adults and sets the WHO category. A low age-matched Z-score prompts a search for a secondary cause."
             ]
           }
         ],
@@ -10336,7 +10331,7 @@
             "items": [
               "After long alendronate treatment, with no fracture and a low but not osteoporotic density: stop it. Asked in 2021.",
               "After long alendronate treatment, a possible complication is an atypical femoral fracture. Asked in 2026.",
-              "Jaw osteonecrosis is a possible side effect of denosumab. Asked in 2022."
+              "Osteonecrosis of the jaw (ONJ) is a possible side effect of denosumab. Asked in 2022."
             ]
           }
         ],
@@ -10385,9 +10380,9 @@
           {
             "title": "",
             "items": [
-              "Age is the strongest risk factor for osteoarthritis (OA). Over a lifetime, 1 in 2 people get symptomatic knee OA. OA of the hip or knee goes with a 20% higher mortality, partly because these people move less.",
-              "Obesity raises the risk of OA in the knee, and also in the hand and foot, while the data for the hip are less consistent. Losing weight from obese to normal would cut new knee OA by an estimated 21% in men and 33% in women.",
-              "Joint injury, varus (bow-legged) alignment and a weak quadriceps promote knee OA, but walking or jogging for pleasure does not seem to. Genes matter too: 90 sites are known, each with a small effect."
+              "Excess weight is a risk factor for osteoarthritis of the fingers too. Asked in 2020.",
+              "Age is the strongest risk factor. Over a lifetime, 1 in 2 people get symptomatic knee osteoarthritis.",
+              "Joint injury, varus alignment and a weak quadriceps promote knee osteoarthritis. Recreational walking and jogging do not seem to."
             ]
           }
         ],
@@ -10409,9 +10404,9 @@
           {
             "title": "",
             "items": [
-              "Primary osteoarthritis (OA) includes nodal hand OA, which is common in middle-aged women with a family history, and erosive OA of the fingers. Secondary OA follows another disease, such as trauma, crystals, hemochromatosis or hyperparathyroidism.",
-              "The classification criteria are for studies, not for diagnosis, and they leave out secondary OA. They use age over 50, morning stiffness under 30 minutes, osteophytes and normal inflammatory tests.",
-              "When repair fails, the enzymes that digest cartilage, the matrix metalloproteinases, take over. Interleukin-1 rises as well, while the growth factors that build cartilage fall. Cartilage is lost, the bone under it becomes denser, the synovium thickens and osteophytes form."
+              "The classification criteria are designed for research, not for bedside diagnosis.",
+              "Secondary osteoarthritis follows trauma, crystals, hemochromatosis or hyperparathyroidism.",
+              "Nodal generalized osteoarthritis usually occurs in middle-aged women with a family history."
             ]
           }
         ],
@@ -10427,9 +10422,9 @@
           {
             "title": "",
             "items": [
-              "The pain of osteoarthritis (OA) gets worse with use and better with rest. Stiffness for more than an hour, or pain that improves with activity, suggests an inflammatory arthritis instead.",
-              "In the hand, look for Heberden nodes (distal finger joints) and Bouchard nodes (proximal finger joints), and for a squared thumb base. A knee with OA can form a Baker cyst. In the hip, internal rotation is limited early, and the gait becomes antalgic.",
-              "In the foot, the joint at the base of the big toe is hit most often. OA of the neck can send pain down the arm. Lumbar stenosis eases when the patient leans forward and gets worse when the patient bends backward."
+              "Acquired lumbar stenosis comes most often from osteoarthritis. Asked in 2022.",
+              "Heberden nodes sit at the distal finger joints, and Bouchard nodes at the proximal ones.",
+              "In the hip, internal rotation is limited early, and the gait becomes antalgic."
             ]
           }
         ],
@@ -10451,9 +10446,9 @@
           {
             "title": "",
             "items": [
-              "Osteoarthritis (OA) is usually a clinical diagnosis, once other arthritis, referred pain and bursitis are excluded. An X-ray can show a narrowed joint space, osteophytes, sclerosis and cysts, but it is not needed for the diagnosis, and neither is an MRI.",
-              "When more than two metacarpophalangeal joints are involved, think of another arthritis. Erosive OA shows the \"gull-wing\" deformity on an X-ray of the hand. Narrowing of the spinal foramina is seen best on computed tomography (CT).",
-              "Do not order inflammatory or autoimmune blood tests routinely, only when the picture suggests such a disease. The joint fluid in OA often has fewer than 2000 white cells/mm3, and it has no crystals."
+              "The knee film that confirms it shows tibiofemoral narrowing and osteophytes. Asked in 2024.",
+              "In old age a raised sedimentation rate is less specific and can occur without active joint disease. Asked in 2024.",
+              "Arthrocentesis may help in a patient with presumed osteoarthritis."
             ]
           }
         ],
@@ -10480,9 +10475,9 @@
           {
             "title": "",
             "items": [
-              "Aerobic exercise and strength training help osteoarthritis (OA) of the knee and hip equally well, and tai chi helps too. An overweight patient should aim to lose more than 5% of body weight within 20 weeks.",
-              "The cane goes in the hand opposite the bad joint. It reaches about the greater trochanter, so that the elbow bends 15 to 20 degrees. A tibiofemoral brace helps an unstable knee, an orthosis helps the thumb base, and a rocker sole takes pressure off the big-toe joint.",
-              "Limit heat or cold to 20 minutes at a time. Wedged insoles have shown no clear benefit, and the guideline advises against transcutaneous electrical nerve stimulation (TENS)."
+              "Local heat or cold can help osteoarthritis of the hand. Asked in 2025.",
+              "A knee brace stabilizes the knee and prevents falls. Asked in 2022.",
+              "Trap: the guideline advises against transcutaneous electrical nerve stimulation (TENS), and wedged insoles have shown no clear benefit."
             ]
           }
         ],
@@ -10509,10 +10504,9 @@
           {
             "title": "",
             "items": [
-              "Start with a topical nonsteroidal anti-inflammatory drug (NSAID) in osteoarthritis (OA) of the hand and knee, and also of the foot, but not of the hip, because that joint lies too deep. Acetaminophen adds little. Chapter 52 uses 3 g/day for OA. The general adult ceiling across products is 4 g/day, with lower limits for liver disease or alcohol use.",
-              "If that is not enough, an oral NSAID comes first among the pills. A proton pump inhibitor lowers only the stomach risk, so the risk to the kidney and the heart remains. Avoid NSAIDs when the estimated glomerular filtration rate is below 30.",
-              "Duloxetine has moderate efficacy, and tramadol is linked with a higher mortality. A steroid injection into the joint works for up to 2 months. Do not give more than three in 6 months. Glucosamine is no better than placebo, and hyaluronic acid has shown no clear benefit.",
-              "Trap: diclofenac gel is not for anyone who has ever had an allergic reaction to another pain reliever. Tramadol should be avoided in patients with a history of seizures."
+              "A proton pump inhibitor helps protect against gastrointestinal bleeding from NSAIDs. Asked in 2024.",
+              "Tramadol goes with higher mortality. In stage IV kidney disease, a steroid injection can relieve the knee. Asked in 2024.",
+              "Trap: diclofenac gel is not for anyone who has had an allergic reaction to another pain reliever."
             ]
           }
         ],
@@ -10544,9 +10538,9 @@
           {
             "title": "",
             "items": [
-              "In most studies arthroscopic debridement of the knee is no better than placebo. A tibial osteotomy suits a bow-legged knee when the other knee is healthy. It can delay a joint replacement, although about 25% fail within 10 years. After a partial (unicompartmental) knee replacement the patient recovers faster than after a total replacement, but the new joint lasts less long and needs revision more often.",
-              "After a joint replacement most of the gain comes in 3 to 6 months, and it levels off after 9 to 12 months. The implant typically lasts 15 years or more. Even so, 20% to 30% of patients are not satisfied. Age, obesity or other diseases alone should not rule out surgery.",
-              "Trapeziectomy is the operation for the thumb base. A silicone implant is used in the proximal finger joints, except in the second finger, where the joint is fused, as are the distal joints. To prevent OA, aim for a normal weight and at least 150 minutes of moderate activity a week."
+              "A tibial osteotomy suits a bow-legged knee and delays replacement, although about 25% fail within 10 years.",
+              "Trapeziectomy is the preferred operation for the thumb base.",
+              "Trap: age, obesity or other diseases alone should not block a referral for surgery."
             ]
           }
         ],
@@ -11751,7 +11745,7 @@
           {
             "title": "",
             "items": [
-              "SNAP means signs of neurodegeneration without significant amyloid.",
+              "SNAP, suspected non-Alzheimer pathophysiology, means signs of neurodegeneration without significant amyloid.",
               "LATE is limbic-predominant age-related TDP-43 encephalopathy. It is found in 5% to 50% of autopsies past age 80. The LATE consensus says over 20%, up to 50%."
             ]
           }
@@ -11767,7 +11761,7 @@
           {
             "title": "",
             "items": [
-              "Only Wernicke–Korsakoff loses both recognition and remote memory; persistent alcohol dementia spares language and often recognition."
+              "Only Wernicke–Korsakoff loses both recognition and remote memory. Persistent alcohol dementia spares language and often recognition."
             ]
           }
         ],
@@ -12320,7 +12314,7 @@
             "title": "",
             "items": [
               "Lost empathy, or lost words with spared memory, is frontotemporal dementia. Asked in 2023. Again in 2024.",
-              "A raised plasma p-tau 217 is a Core 1 marker of Alzheimer disease. Asked in 2026.",
+              "A raised plasma p-tau 217 is a Core 1 marker of Alzheimer disease. Now a raised triage test still needs confirmation. Asked in 2026.",
               "Trap: in cerebrospinal fluid, amyloid-β42 falls while phosphorylated tau rises."
             ]
           }
@@ -13322,7 +13316,7 @@
             "items": [
               "Poor attention for months and several lacunes on imaging fit vascular dementia. Asked in 2026.",
               "Lacunes with a positive tau in the cerebrospinal fluid mean mixed dementia. Asked in 2026.",
-              "Trap: gait and urinary symptoms no longer count, and major depression no longer excludes it."
+              "Trap: for vascular cognitive impairment (VCI), gait and urinary symptoms no longer count, and major depression no longer excludes it."
             ]
           }
         ],
@@ -15408,8 +15402,8 @@
           {
             "title": "",
             "items": [
-              "Trap: aging itself causes no disease; it lowers the threshold for disease and worsens it once started.",
-              "Trap: blood pressure rising with age is partly lifestyle: it rises in westernized Yekwana but not in isolated Yanomami Amerindians."
+              "Aging itself causes no disease. It lowers the threshold for disease and worsens it once started.",
+              "Trap: the rise of blood pressure with age is partly lifestyle. It rises in westernized Yekwana, not in isolated Yanomami."
             ]
           }
         ],
@@ -15424,19 +15418,14 @@
           {
             "title": "",
             "items": [
-              "Exam trap: The big loss of pacemaker cells is in the sinoatrial node, not in the AV node. Calcium reuptake into the sarcoplasmic reticulum falls; it does not rise.",
-              "Trap: the old sinoatrial node appears more sensitive to calcium-channel blockers (shown in guinea pigs)."
+              "Calcium reuptake into the sarcoplasmic reticulum falls. It does not rise.",
+              "The old sinoatrial node appears more sensitive to calcium-channel blockers, as shown in guinea pigs.",
+              "Trap: the big loss of pacemaker cells is in the sinoatrial node, not in the AV node."
             ]
           }
         ],
         "source": "Hazzard 8e, p1116–1117",
-        "tested": [
-          {
-            "sitting": "2026-Jun",
-            "number": 48,
-            "questionId": "mcq-9cd512aa5d4da9861ca5104a"
-          }
-        ],
+        "tested": [],
         "revisionGroup": "Cellular changes of the aging heart"
       },
       {
@@ -15447,8 +15436,9 @@
           {
             "title": "",
             "items": [
-              "Diffuse interstitial fibrosis can accompany aging, whereas senile cardiac amyloid more likely reflects a disease process.",
-              "Trap: echocardiographic fat stripes over the right ventricle and atrioventricular groove are not a pericardial effusion."
+              "With age, interstitial collagen builds up as diffuse fibrosis in the myocardium. Asked in 2026.",
+              "Exertional dyspnea and leg edema in old age can come from cardiac amyloid or myocardial fibrosis. Asked in 2023.",
+              "Trap: fat stripes on echocardiography over the right ventricle and atrioventricular groove are not a pericardial effusion."
             ]
           }
         ],
@@ -15458,6 +15448,11 @@
             "sitting": "2023-Jun",
             "number": 1,
             "questionId": "mcq-d852902c476364b525be2fb0"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 48,
+            "questionId": "mcq-9cd512aa5d4da9861ca5104a"
           }
         ],
         "revisionGroup": "Cellular changes of the aging heart"
@@ -15470,8 +15465,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): left atrial dilation and a leftward axis are aging; a thinning atrial septum is not, because the septum thickens.",
-              "Trap: left atrial size tracks filling pressure but cannot by itself diagnose heart failure with preserved ejection fraction."
+              "A dilated left atrium and a leftward axis are changes of aging. Asked in 2024.",
+              "Trap: left atrial size cannot by itself diagnose heart failure with preserved ejection fraction."
             ]
           }
         ],
@@ -15493,9 +15488,9 @@
           {
             "title": "",
             "items": [
-              "Mild leaks of several valves are normal aging. Coronary atheroma, in contrast, is always disease. Mönckeberg calcification of the media probably reflects aging.",
-              "Trap: aortic sclerosis only simulates disease, yet carries excess cardiovascular mortality.",
-              "Trap: a thin, hypermobile atrial septum in an older adult is abnormal: look for an aneurysm, patent foramen ovale or atrial septal defect with agitated saline."
+              "Valve regurgitation, such as mild mitral regurgitation, counts as a normal change of aging. Asked in 2021. Again in 2022.",
+              "Atheroma in the coronary arteries is disease, not age. Asked in 2020.",
+              "Trap: a thin, hypermobile atrial septum is abnormal. Look for an aneurysm or a patent foramen ovale with agitated saline."
             ]
           }
         ],
@@ -15527,8 +15522,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2025): left ventricular stiffness rises and diastolic relaxation slows; PR and QRS prolong (they do not shorten), with left axis deviation.",
-              "Trap: the fall in maximal heart rate is not reversed by training and is not from weak sympathetic drive (norepinephrine is higher)."
+              "The left ventricle becomes stiffer and diastolic relaxation slows. Asked in 2025.",
+              "Trap: training does not reverse the fall in maximal heart rate. Its cause is not weak sympathetic drive: norepinephrine is higher."
             ]
           }
         ],
@@ -15550,8 +15545,8 @@
           {
             "title": "",
             "items": [
-              "Wording trap: report \"delayed relaxation\" or \"normal for age\", not \"impaired relaxation\".",
-              "Trap: old hearts lose ischemic preconditioning and may need higher doses of atropine and dobutamine, yet slip more easily into drug-induced bradycardia and atrioventricular block."
+              "Write \"delayed relaxation\" or \"normal for age\", not \"impaired relaxation\".",
+              "Old hearts may need higher doses of atropine and dobutamine. Yet they are at greater risk of drug-induced bradycardia or high-grade atrioventricular block."
             ]
           }
         ],
@@ -15566,8 +15561,8 @@
           {
             "title": "",
             "items": [
-              "Trap: peak arteriovenous oxygen difference is unchanged with age; only the rest-to-peak reserve shrinks.",
-              "Aerobic training raises VO₂max by 15% or more in older adults, mainly through leg arterial blood flow."
+              "The peak arteriovenous oxygen difference is unchanged with age. Only the reserve from rest to peak shrinks.",
+              "Aerobic training raises maximal oxygen consumption by 15% or more in older adults, mainly through leg arterial blood flow."
             ]
           }
         ],
@@ -15582,8 +15577,8 @@
           {
             "title": "",
             "items": [
-              "Trap: aged arteries still relax fully to nitroprusside (a direct nitric oxide donor) but less to acetylcholine: the defect is endothelial.",
-              "Trap: classic antihypertensives do not lower pulse-wave velocity directly; aerobic training does."
+              "Old arteries still relax fully to nitroprusside but less to acetylcholine: the defect is in the endothelium.",
+              "Trap: classic antihypertensive drugs showed no effect on pulse-wave velocity."
             ]
           }
         ],
@@ -16314,8 +16309,8 @@
           {
             "title": "",
             "items": [
-              "Trap: older adults with vasovagal syncope often lack the classic sweating, warmth, pallor and post-event fatigue.",
-              "A pause (cardioinhibitory vasovagal or carotid sinus) may answer to pacing; a pure pressure fall (vasodepressor) needs counterpressure, salt and fluids."
+              "A pause (cardioinhibitory vasovagal or carotid sinus) may answer to pacing. A pure pressure fall (vasodepressor) needs counterpressure, salt and fluids.",
+              "Trap: older adults with vasovagal syncope often lack the classic sweating, warmth, pallor and post-event fatigue."
             ]
           }
         ],
@@ -16331,8 +16326,8 @@
           {
             "title": "",
             "items": [
-              "A long pause after an irregular atrial rhythm, with near-fainting, points to the tachycardia-bradycardia syndrome of a diseased sinus node. It is often a reason for a pacemaker.",
-              "Pacing sinus node dysfunction treats symptoms and quality of life; atrial-based pacing cuts AF and pacemaker syndrome but not mortality or stroke."
+              "Near-fainting with a long pause after an irregular atrial rhythm is tachycardia-bradycardia syndrome. It calls for a pacemaker. Asked in 2023.",
+              "Pacing for sinus node dysfunction treats symptoms and quality of life. Atrial-based pacing cuts AF and pacemaker syndrome, but not mortality or stroke."
             ]
           }
         ],
@@ -16354,8 +16349,9 @@
           {
             "title": "",
             "items": [
-              "After transcatheter aortic valve replacement, a new LBBB or a longer PR needs bradycardia surveillance after discharge.",
-              "Switching off a pacemaker near death: patient or surrogate decides; a dependent patient may die at once, others need comfort care."
+              "The book: near death, a pacemaker may be switched off on written request with a do-not-resuscitate order. A dependent patient may die at once.",
+              "Israel: only a defibrillator's shocks may be switched off near death. Continuous pacing in a dependent patient goes on.",
+              "After transcatheter aortic valve replacement (TAVR), a new left bundle branch block or a longer PR needs bradycardia surveillance after discharge."
             ]
           }
         ],
@@ -16371,10 +16367,9 @@
           {
             "title": "",
             "items": [
-              "Beta-blockers and non-dihydropyridine calcium channel blockers slow the AV node. So they can cause conduction disturbances, above all at higher doses.",
-              "In heart failure or with a low ejection fraction, choose amiodarone or dofetilide for rhythm control. Dronedarone and the class Ic drugs are contraindicated there.",
-              "Digoxin leaves the body mainly through the kidney. If kidney function worsens, for example after a heart failure admission, stop it for now and restart it at a lower dose.",
-              "Trap: neither AV-node ablation nor catheter ablation changes the anticoagulation decision."
+              "In NYHA class IV heart failure, amiodarone keeps the rhythm. Beta-blockers can impair conduction, above all at higher doses. Asked in 2024.",
+              "With a reduced ejection fraction, dofetilide or amiodarone can be used. Asked in 2026.",
+              "A high digoxin level with weak kidneys: stop it for now and restart lower. Do not exceed 0.125 mg a day. Asked in 2021."
             ]
           }
         ],
@@ -16411,9 +16406,9 @@
           {
             "title": "",
             "items": [
-              "A woman of 65 to 74 with diabetes and hypertension has a CHA₂DS₂-VASc score of 4, which means a stroke risk of about 4% a year.",
-              "Hypertension counts in both scores, HAS-BLED and CHA₂DS₂-VASc.",
-              "Valvular AF means moderate to severe mitral stenosis or a mechanical valve. It takes warfarin whatever the CHA₂DS₂-VASc score is. It does so also when kidney function is poor, because apixaban is only for nonvalvular AF. Severe native aortic stenosis does not count as valvular AF, so apixaban is allowed."
+              "Moderate mitral stenosis takes warfarin. Severe aortic stenosis is not valvular, so apixaban is allowed. Asked in 2024. Again in 2023.",
+              "A woman of 73 with diabetes and hypertension has 4 points, about 4% a year. Asked in 2024.",
+              "Hypertension is an item of HAS-BLED. Heart failure is not. Asked in 2025."
             ]
           }
         ],
@@ -16450,9 +16445,9 @@
           {
             "title": "",
             "items": [
-              "Exams 2020, 2025: AF during pneumonia that reverts to sinus rhythm, old MI on aspirin, one trip-and-fall: stop aspirin, start apixaban 5 mg twice daily.",
-              "Exam 2026: the 2023 Beers Criteria prefer apixaban to rivaroxaban (less major and gastrointestinal bleeding).",
-              "Israel: the Israeli apixaban physician guide also lowers the dose at CrCl 15–29 and does not recommend it below 15 or on dialysis, unlike Table 77-8."
+              "Fibrillation in pneumonia, an old infarction and one trip: stop aspirin, start apixaban 5 mg twice daily. Asked in 2025. Again in 2020.",
+              "For long-term treatment the Beers Criteria prefer apixaban to rivaroxaban, which bleeds more. Asked in 2026.",
+              "Israel: lower the apixaban dose at a clearance of 15 to 29. It is not recommended below 15 or on dialysis."
             ]
           }
         ],
@@ -16484,7 +16479,7 @@
           {
             "title": "",
             "items": [
-              "Trap: after an embolic stroke of undetermined source, empiric anticoagulation is not recommended; look for AF with a loop recorder first."
+              "Trap: after an embolic stroke of undetermined source, empiric anticoagulation is not recommended. Look for AF with a loop recorder first."
             ]
           }
         ],
@@ -16500,9 +16495,9 @@
           {
             "title": "",
             "items": [
-              "Trap: pre-excited tachycardia takes no AV-nodal blocker (beta-blocker, diltiazem, verapamil, amiodarone, digoxin); flutter keeps the AF anticoagulation rules.",
-              "After a heart attack, an implantable defibrillator (ICD) is for an ejection fraction of 35% or less with NYHA class II or III. Wait more than 40 days after the attack, or more than 90 days after revascularization.",
-              "Israel (Israeli Medical Association, 2020): near death, an ICD's shocks may be switched off while pacing continues; this does not permit stopping continuous pacing in a dependent patient."
+              "An implanted defibrillator (ICD) fits an ejection fraction of 35% with class III, half a year after infarction. Asked in 2023.",
+              "Flutter keeps the anticoagulation rules of atrial fibrillation.",
+              "Trap: a pre-excited tachycardia takes no AV-nodal blocker: no beta-blocker, diltiazem, verapamil, amiodarone or digoxin."
             ]
           }
         ],
@@ -17328,7 +17323,7 @@
           {
             "title": "",
             "items": [
-              "Chronic bronchitis is a clinical label (cough and sputum 3 months a year, 2 years running); the obstruction itself sits in small airways."
+              "Chronic bronchitis is a clinical label: cough and sputum for 3 months a year, 2 years running. The obstruction itself sits in small airways."
             ]
           }
         ],
@@ -17452,7 +17447,7 @@
           {
             "title": "",
             "items": [
-              "A LAMA usually comes first because it cuts flares more than a LABA; keep the rescue SABA."
+              "A LAMA usually comes first because it cuts flares more than a LABA. Keep the rescue short-acting β2-agonist (SABA)."
             ]
           }
         ],
@@ -17668,7 +17663,8 @@
           {
             "title": "",
             "items": [
-              "Trap: the chapter's Key Clinical Points claim universal decline, but population data show many older adults keep their filtration."
+              "A smaller kidney volume is a mark of kidney aging. Proteinuria and a rising creatinine are not. Asked in 2024.",
+              "Trap: not every older adult loses filtration. About 30% show no measurable decline."
             ]
           }
         ],
@@ -17690,7 +17686,9 @@
           {
             "title": "",
             "items": [
-              "Reserve, not baseline, fails: older kidneys handle salt or water loads and deficits poorly, so replace fluids cautiously."
+              "About two-thirds of people show a fall in kidney function with age. Asked in 2022.",
+              "Aging raises renal vascular resistance and lowers renal blood flow. Asked in 2020.",
+              "Reserve fails, not the baseline: salt or water loads and deficits are handled poorly, so replace fluids cautiously."
             ]
           }
         ],
@@ -17717,7 +17715,9 @@
           {
             "title": "",
             "items": [
-              "Cockcroft–Gault with creatinine in µmol/L uses [(140 − age) × kg × 1.23 (men) or × 1.04 (women)] ÷ creatinine; MDRD was never validated in the very old or frail, and measured urine creatinine clearance beats the formulas in the frail."
+              "A creatinine rise in old age is not explained by aging, because muscle mass falls too. Asked in 2025.",
+              "The first rise in creatinine, from 0.8 to 1.5 mg/dL, costs more filtration than the later ones. Asked in 2020.",
+              "Trap: MDRD was never validated in very old or frail people."
             ]
           }
         ],
@@ -17744,7 +17744,8 @@
           {
             "title": "",
             "items": [
-              "Below 60 the bands step down by 15s; current Kidney Disease: Improving Global Outcomes (KDIGO) guidance adds albuminuria categories (A1–A3) to the GFR stage."
+              "Current guidance adds an albuminuria category, A1 to A3, to the filtration stage.",
+              "Trap: an eGFR from 45 to 59 is stage 3A, not a mild reduction."
             ]
           }
         ],
@@ -17766,7 +17767,8 @@
           {
             "title": "",
             "items": [
-              "Trap: sustained proteinuria in an older adult is never normal aging and needs a full work-up (transient or orthostatic is benign); rat aging studies mislead here."
+              "Proteinuria is not expected with age. Basement membrane thickening is. Asked in 2023.",
+              "Trap: aging rats develop proteinuria on their own, so rat studies mislead."
             ]
           }
         ],
@@ -17803,8 +17805,9 @@
           {
             "title": "",
             "items": [
-              "Trap: in malnutrition or alcoholism a near-normal potassium can hide a deep deficit; start replacement before refeeding, aggressive insulin, or bicarbonate.",
-              "Exam electrocardiogram (Harrison): broad flat T waves, ST depression, prominent U waves."
+              "Extreme weakness, ileus and polyuria point to low potassium. Asked in 2024.",
+              "On the ECG look for broad flat T waves, ST depression and prominent U waves. Asked in 2023.",
+              "Trap: in malnutrition or alcoholism a near-normal potassium can hide a deep deficit. Replace before refeeding."
             ]
           }
         ],
@@ -17836,7 +17839,9 @@
           {
             "title": "",
             "items": [
-              "Also think of type IV renal tubular acidosis and episodic adrenal insufficiency (fatigue, volume depletion, corrects with saline)."
+              "In a well patient a high potassium may be false, as with thrombocytosis or hemolysis. Confirm it with a plasma potassium. Asked in 2024.",
+              "Normal-gap acidosis with high potassium: hypoaldosteronism, also called type 4 renal tubular acidosis. Asked in 2024. Again in 2025.",
+              "Episodic high potassium with fatigue and volume depletion that saline corrects: consider adrenal insufficiency."
             ]
           }
         ],
@@ -17868,7 +17873,8 @@
           {
             "title": "",
             "items": [
-              "Current practice: no routine IV bicarbonate; use patiromer or sodium zirconium cyclosilicate rather than polystyrene resins."
+              "An IV bicarbonate bolus is not part of acute treatment. Asked in 2024.",
+              "Now use patiromer or sodium zirconium cyclosilicate rather than polystyrene resins."
             ]
           }
         ],
@@ -17890,8 +17896,9 @@
           {
             "title": "",
             "items": [
-              "Podocytes cannot divide, so as the tuft grows they detach and bare basement membrane seeds sclerosis; in rats calorie restriction, far more than protein restriction, prevents it.",
-              "Normal aging, not disease: basement-membrane thickening, benign mesangial expansion, proximal tubular hypertrophy with distal diverticula, and arteriovenous shunts that keep medullary flow."
+              "Podocytes cannot divide. As the tuft grows they detach, and bare basement membrane starts sclerosis.",
+              "In rats, calorie restriction prevents it, far more than protein restriction.",
+              "Normal aging includes basement membrane thickening, benign mesangial expansion and arteriovenous shunts."
             ]
           }
         ],
@@ -17923,6 +17930,7 @@
           {
             "title": "",
             "items": [
+              "Many centers routinely offer transplantation to otherwise healthy people in their late sixties and early seventies.",
               "Trap: ACE inhibitors or angiotensin receptor blockers protect the kidney little unless blood pressure is controlled."
             ]
           }
@@ -18084,7 +18092,7 @@
           {
             "title": "",
             "items": [
-              "Consider corticosteroids within 14 days of the first symptoms of interstitial nephritis.",
+              "Consider corticosteroids within 14 days of the first symptoms of acute interstitial nephritis (AIN).",
               "Suspect renal artery stenosis when hypertension starts after age 50 or resists treatment.",
               "Trap: eosinophils in blood or urine lack accuracy for interstitial nephritis."
             ]
@@ -18143,7 +18151,7 @@
             "items": [
               "Bone pain and fractures are more common in older than in younger dialysis patients. Asked in 2026.",
               "For itch on hemodialysis, give low-dose gabapentin. Asked in 2024. Again in 2026.",
-              "Malnutrition is common in kidney failure: follow the albumin and involve a dietitian. Asked in 2025."
+              "Malnutrition is common in end-stage kidney disease (ESKD): follow the albumin and involve a dietitian. Asked in 2025."
             ]
           }
         ],
@@ -19094,7 +19102,7 @@
             "items": [
               "Tube and electrolytes first, then neostigmine, then endoscopy. Asked in 2022. Again in 2025.",
               "A swollen, painful belly with a dilated colon after hip surgery is Ogilvie syndrome. Asked in 2024.",
-              "Trap: air in the rectum implies that nothing blocks the colon. Stool on the film suggests impaction. A bent inner tube suggests volvulus."
+              "Trap: air in the rectum suggests Ogilvie syndrome. It does not exclude a blockage. Stool on the film suggests impaction, and a bent inner tube volvulus."
             ]
           }
         ],
@@ -19202,9 +19210,8 @@
           {
             "title": "",
             "items": [
-              "Age is the top cancer risk; incidence dips slightly in the very oldest, while mortality rises and five-year survival falls for most cancers.",
-              "Aging and cancer share their hallmarks, but the damage pulls them in opposite directions. From the first mutated cell to a tumor that can be found takes an estimated 10% to 30% of the maximum lifespan.",
-              "Seven links: long exposure, altered carcinogen susceptibility, decreased deoxyribonucleic acid (DNA) repair, oncogene or suppressor hits, telomere shortening, immune decline, and senescence-associated secretory phenotype."
+              "Age is the top cancer risk. Incidence dips slightly in the very oldest, while mortality keeps rising.",
+              "From the first mutated cell to a detectable tumor takes an estimated 10% to 30% of the maximum lifespan."
             ]
           }
         ],
@@ -19219,9 +19226,9 @@
           {
             "title": "",
             "items": [
-              "Screening is often missing where it would help, and common where it cannot. In a nursing-home resident with severe disability it can cause net harm through further tests and treatment.",
-              "In one study, 48% of the patients came within 2 months of the first symptom, but 19% waited at least 12 weeks. Do not put weight loss down to social or psychological causes, or anemia to an old disease.",
-              "In older patients melanoma has grown deeper by the time it is found, while lung cancer is more often still localized. Breast cancer is more often estrogen receptor–positive. Acute myelogenous leukemia more often has a poor karyotype and follows a myelodysplastic syndrome, and its cells are harder to kill."
+              "At 72 with diabetes, breast screening still helps. With end-stage heart failure at 77, colon screening does not. Asked in 2022.",
+              "In older adults AML often follows a myelodysplastic syndrome, which makes the prognosis poor. Asked in 2025.",
+              "Trap: do not put weight loss down to social or psychological causes, or anemia to an old disease."
             ]
           }
         ],
@@ -19249,8 +19256,8 @@
             "title": "",
             "items": [
               "No biomarker measures physiologic age well enough, so the clinical assessment stays the gold standard.",
-              "Brief screens pick who needs the full assessment; Cancer and Aging Research Group (CARG) and Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scores predict chemotherapy toxicity instead.",
-              "Handing over results is not enough: toxicity fell only when the team acted on the deficits (GAP70+ and GAIN trials)."
+              "Brief screens pick who needs the full assessment. The CARG and CRASH scores predict chemotherapy toxicity instead.",
+              "Handing over the results is not enough. Toxicity fell only when the team acted on the deficits."
             ]
           }
         ],
@@ -19265,9 +19272,9 @@
           {
             "title": "",
             "items": [
-              "Impaired healing favors elective over emergency surgery, with geriatric comanagement; severe radiation pneumonitis is commoner in older lung-cancer patients.",
-              "Dose renally cleared cytotoxics by creatinine clearance, not creatinine; expect worse neurotoxicity, cardiotoxicity, mucositis, and cytochrome P450 interactions with oral targeted drugs.",
-              "Tamoxifen raises the risk of clots and stroke, and aromatase inhibitors raise the risk of fractures. Androgen deprivation often weakens memory. Severe toxicity from a checkpoint inhibitor is as common as in younger adults, but survival after it is worse."
+              "Before androgen deprivation therapy, tell the patient that it can raise the risk of dementia. Asked in 2022.",
+              "Dose renally cleared cytotoxic drugs by creatinine clearance, not by creatinine.",
+              "Impaired healing favors elective over emergency surgery, with geriatric comanagement."
             ]
           }
         ],
@@ -19289,9 +19296,9 @@
           {
             "title": "",
             "items": [
-              "Older adults underreport symptoms, so assess them routinely; exercise is among the most effective treatments for cancer fatigue.",
-              "Exclude thyroid, vitamin B12, calcium and liver mimics before calling it depression; start a selective serotonin reuptake inhibitor, or mirtazapine when appetite and sleep also suffer (Beers 2023: avoid paroxetine, which Hazzard still lists).",
-              "Near death, artificial fluids or feeds do not prolong life and can cause congestion; swabs or ice chips ease the dry mouth."
+              "In a worn-out patient with lung cancer who eats little, mirtazapine is reasonable if there is depression. Asked in 2025.",
+              "Depression with normal sleep and appetite in bladder cancer: start an SSRI first. Asked in 2024.",
+              "Nausea not helped by ondansetron or metoclopramide: haloperidol. Asked in 2024."
             ]
           }
         ],
@@ -19322,9 +19329,9 @@
           {
             "title": "",
             "items": [
-              "Israel offers biennial mammography at ages 50 to 74, colonoscopy for positive fecal occult blood, and life expectancy at 65 exceeds 20 years.",
-              "High-risk smokers get low-dose computed tomography lung screening at ages 65 to 74 from September 2025, expanding to 60 to 74 in 2026.",
-              "Ministry geriatric assessment triggers include recurrent falls, unexplained functional decline, six or more drugs, or repeat hospitalizations; Ichilov's oncogeriatric clinic serves patients over 70."
+              "Israel offers mammography every two years at ages 50 to 74.",
+              "Low-dose CT of the lungs is for ages 60 to 74 with 20 pack-years, every two years.",
+              "The Ministry advises a full geriatric assessment with six or more regular drugs, recurrent falls, repeat hospitalizations or a new unexplained decline."
             ]
           }
         ],
@@ -20753,9 +20760,9 @@
           {
             "title": "",
             "items": [
-              "About 80% of myelodysplastic syndromes (MDS) occur past age 70; confirm with marrow cytogenetics, then score cytogenetics, blasts, hemoglobin, platelets, and neutrophils.",
-              "Needing help with daily activities predicts shorter survival. In lower-risk MDS, erythropoietin works best when the serum level is under 500 milliunits per milliliter. Lenalidomide is for transfusion-dependent isolated 5q deletion.",
-              "Adjust lenalidomide even for mild kidney impairment. In higher-risk disease, azacitidine improves survival, even past 75. Stem cell transplant is the only cure. With reduced-intensity conditioning, it is considered for selected patients."
+              "A neutrophil count below 800 is part of the prognostic score. Asked in 2024.",
+              "An enlarged spleen is not a prognostic variable. Asked in 2026.",
+              "In higher-risk disease, azacitidine improves survival, even past 75. Stem cell transplant is the only cure."
             ]
           }
         ],
@@ -20782,9 +20789,9 @@
           {
             "title": "",
             "items": [
-              "Untreated acute myeloid leukemia (AML) carries a median survival under 2 months; in older adults treated intensively, impaired cognition and physical performance predict worse survival.",
-              "Fit older adults get intensive induction (or liposomal cytarabine-daunorubicin for secondary AML); unfit adults get venetoclax plus azacitidine (median survival 15 months against 10).",
-              "Acute promyelocytic leukemia (APL) carries t(15;17). It presents with bleeding from disseminated intravascular coagulation (DIC). This bleeding is a frequent cause of early death. Start all-trans retinoic acid (ATRA) immediately. Remission and disease-free survival are about 90%."
+              "Frequent preceding MDS worsens the prognosis of AML in older adults. Asked in 2025.",
+              "Unfit adults get venetoclax plus azacitidine. Fit older adults get intensive induction.",
+              "Trap: promyelocytic leukemia bleeds from disseminated intravascular coagulation. Start retinoic acid at once."
             ]
           }
         ],
@@ -20806,9 +20813,9 @@
           {
             "title": "",
             "items": [
-              "Philadelphia chromosome t(9;22) defines chronic myelogenous leukemia (CML); about 85% present in chronic phase (<10% blasts), whereas blast phase has ≥20%.",
-              "Second-generation tyrosine kinase inhibitors give faster and better responses than imatinib, with no proven gain in overall survival. Choose by comorbidity, such as heart failure, QT prolongation and thrombosis.",
-              "Imatinib has the longest safety record. Daily adherence and serial polymerase chain reaction monitoring are critical. Stem cell transplant has a minimal role in older adults."
+              "The Philadelphia chromosome t(9;22) defines chronic myelogenous leukemia. Blast phase means 20% blasts or more.",
+              "Second-generation tyrosine kinase inhibitors (TKI) work faster than imatinib, with no proven gain in overall survival. Choose by heart failure, QT prolongation and thrombosis.",
+              "Imatinib has the longest safety record. Daily adherence and serial polymerase chain reaction monitoring are critical."
             ]
           }
         ],
@@ -20830,9 +20837,9 @@
           {
             "title": "",
             "items": [
-              "Smudge cells are typical of chronic lymphocytic leukemia (CLL). CD5 and CD23 on flow cytometry confirm it. Observe Rai stage 0. In stage III or IV (anemia or thrombocytopenia), treatment improves survival.",
-              "Bruton tyrosine kinase inhibitors and venetoclax lead first-line care. Deletions of 11q and 17p carry a worse prognosis. Watch for bleeding. Also watch for atrial fibrillation, heart failure and hypertension.",
-              "For new anemia, check reticulocytes and direct Coombs testing to spot autoimmune hemolysis. Give pneumococcal vaccine early. Recurrent infections are the commonest cause of death."
+              "Lymphocytosis in a well patient with normal hemoglobin and platelets: home, with hematology follow-up. Asked in 2020.",
+              "CLL carries a higher risk of Coombs-positive hemolytic anemia. With new anemia, check reticulocytes and a direct Coombs test. Asked in 2024.",
+              "Observe Rai stage 0. Bruton tyrosine kinase inhibitors and venetoclax lead first-line care."
             ]
           }
         ],
@@ -20859,9 +20866,9 @@
           {
             "title": "",
             "items": [
-              "Fine-needle aspiration cannot subtype lymphoma; obtain excisional or core biopsy. B symptoms: fever >38°C, night sweats, or >10% weight loss over 6 months.",
-              "Chromosome 14, the heavy-chain chromosome, drives Burkitt t(8;14) with MYC. It drives follicular t(14;18) with BCL-2. It drives mantle cell t(11;14) with cyclin D1. Mucosa-associated lymphoid tissue lymphoma has t(11;18). Anaplastic large-cell lymphoma has t(2;5).",
-              "Lugano staging uses positron emission tomography (PET). In Hodgkin and most diffuse large B-cell lymphomas, a routine marrow biopsy may not be needed if PET shows no bone lesions. Also assess fitness."
+              "Burkitt lymphoma carries t(8;14). Asked in 2023.",
+              "Fine-needle aspiration cannot subtype lymphoma. Obtain an excisional or core biopsy.",
+              "B symptoms: fever above 38 °C, night sweats, or over 10% weight loss over 6 months."
             ]
           }
         ],
@@ -20883,9 +20890,9 @@
           {
             "title": "",
             "items": [
-              "First-line chemoimmunotherapy (R-CHOP) gives 60% to 70% overall survival in diffuse large B-cell lymphoma. Consider a steroid prephase. Consider a reduced dose from age 80. Keep lifetime doxorubicin at 400 milligrams per square meter or less.",
-              "Watching asymptomatic, low-burden follicular lymphoma does not cost survival. Treat when the tumor burden is high. Rapid nodal growth or hypercalcemia can signal aggressive transformation. So can a high lactate dehydrogenase (LDH).",
-              "Hodgkin lymphoma shows bimodal peaks with CD15- and CD30-positive Reed-Sternberg cells; drop bleomycin after two cycles in older adults to prevent pulmonary toxicity."
+              "First-line R-CHOP gives 60% to 70% overall survival in diffuse large B-cell lymphoma (DLBCL). Consider a reduced dose from age 80.",
+              "Watching asymptomatic, low-burden follicular lymphoma does not cost survival.",
+              "Keep lifetime doxorubicin at 400 mg per square meter or less."
             ]
           }
         ],
@@ -20901,9 +20908,9 @@
           {
             "title": "",
             "items": [
-              "Electrophoresis can miss light-chain myeloma; add immunofixation, 24-hour urine testing, and free light chains, whose kappa-to-lambda ratio stays near normal in kidney disease.",
-              "Monoclonal gammopathy of undetermined significance stays under 30 grams per liter and 10% marrow cells. Smoldering myeloma reaches either one without organ damage. About 10% a year progress at first.",
-              "Myeloma needs ≥60% (book >60%) plasma cells or attributable hypercalcemia, renal insufficiency, anemia, or bone lesions (CRAB); nuclear bone scans are generally negative."
+              "An IgG protein under 30 g/L points to MGUS, not myeloma. Asked in 2023.",
+              "Anemia, high calcium and no spike on electrophoresis: test serum free light chains. Asked in 2025.",
+              "A myeloma-defining biomarker can take the place of CRAB damage."
             ]
           }
         ],
@@ -20930,9 +20937,9 @@
           {
             "title": "",
             "items": [
-              "Weekly low-dose dexamethasone gives better survival than high-dose. Adjust lenalidomide for kidney impairment. Weekly subcutaneous bortezomib needs no renal adjustment. It needs herpes zoster prophylaxis.",
-              "Prevent myeloma fractures with intravenous bisphosphonates or denosumab in renal impairment, vaccinate against pneumococcus and influenza, and radiate solitary plasmacytoma for cure.",
-              "Light-chain amyloidosis features albuminuria, heart failure, macroglossia, and periorbital purpura; aspirate abdominal fat, type the amyloid deposit, and stage using cardiac markers."
+              "Myeloma with lytic lesions and a vertebral fracture needs an intravenous bisphosphonate such as pamidronate. Asked in 2021.",
+              "Adjust lenalidomide for kidney impairment. Bortezomib needs no renal adjustment, but it needs herpes zoster prophylaxis.",
+              "Light-chain amyloidosis brings albuminuria, heart failure, macroglossia and periorbital purpura. Aspirate abdominal fat."
             ]
           }
         ],
@@ -20957,7 +20964,8 @@
             "title": "",
             "items": [
               "Platelets stick to von Willebrand factor through glycoprotein Ib-alpha and aggregate on fibrinogen through glycoprotein IIb/IIIa.",
-              "Tissue factor with factor VIIa activates factors IX and X, which starts clotting. A trace of thrombin then amplifies it. The intrinsic tenase and prothrombinase complexes make the thrombin burst. Antithrombin, protein C and S, and tissue factor pathway inhibitor limit it. Plasmin breaks fibrin into D-dimer."
+              "Tissue factor with factor VIIa starts clotting. A trace of thrombin amplifies it, and a thrombin burst follows.",
+              "Antithrombin, protein C and S, and tissue factor pathway inhibitor limit it. Plasmin breaks fibrin into D-dimer."
             ]
           }
         ],
@@ -20972,9 +20980,9 @@
           {
             "title": "",
             "items": [
-              "Aging tilts toward clotting (fibrinogen and von Willebrand factor rise each decade). Petechiae and gum bleeding point to platelets; deep bruises, hematomas and bleeding after procedures point to factors.",
-              "A long prothrombin time (PT) alone points to warfarin, vitamin K deficiency from poor intake, or factor VII deficiency. A long activated partial thromboplastin time (aPTT) alone points to heparin prophylaxis, deficiency of factor VIII, IX, XI or XII, von Willebrand disease, or lupus anticoagulant. Lupus anticoagulant clots and does not bleed. Exam: bleeding after surgery with an isolated long aPTT means factor XI deficiency.",
-              "Think of acquired hemophilia A when an older adult has new soft-tissue or gut bleeding without trauma. The aPTT alone is long. A mixing study does not correct it after incubation. Mortality is more than 20% if the diagnosis is delayed or missed."
+              "A long prothrombin time alone points to warfarin, poor vitamin K intake or factor VII. A lupus anticoagulant clots and does not bleed.",
+              "Prolonged bleeding after surgery with an isolated long aPTT means factor XI deficiency. Asked in 2023.",
+              "Think of acquired hemophilia A with new soft-tissue or gut bleeding and a long aPTT that mixing does not correct."
             ]
           }
         ],
@@ -20996,10 +21004,9 @@
           {
             "title": "",
             "items": [
-              "Drug-induced thrombocytopenia is the commonest cause in older adults, usually in week 1.",
+              "A platelet crash on day 5 of trimethoprim-sulfamethoxazole (TMP-SMX) is immune recall, not marrow suppression. Asked in 2026.",
               "Before anything else, exclude clumping in the tube (about 0.1% of samples): look at the smear and redraw in citrate.",
-              "Primary immune thrombocytopenia is a diagnosis of exclusion; a marrow test is needed only when another cell line is unexplained.",
-              "Trap: platelets that crash on day 5 of trimethoprim–sulfamethoxazole mean anamnestic immune recall, not marrow suppression, which starts after 2 weeks."
+              "Drug-induced thrombocytopenia is the commonest cause in older adults, usually in week 1."
             ]
           }
         ],
@@ -21021,9 +21028,9 @@
           {
             "title": "",
             "items": [
-              "Heparin-induced thrombocytopenia clots rather than bleeds: a new thrombosis with a platelet fall supports it (exam). Antibodies target platelet factor 4–heparin, not glycoprotein IIb/IIIa. Onset is earlier only after heparin in about the last 100 days.",
-              "Score (4Ts), confirm (serotonin release assay), stop all heparin, give no platelets, delay warfarin; use argatroban (suits severe kidney disease), bivalirudin, fondaparinux or a direct oral anticoagulant.",
-              "Nitrates, calcium channel blockers and selective serotonin reuptake inhibitors impair platelets: more bleeding, not more clots."
+              "With falling platelets on heparin, a new deep vein thrombosis supports the diagnosis. Asked in 2022.",
+              "Score with the 4Ts and confirm with a serotonin release assay. Stop all heparin, give no platelets and delay warfarin.",
+              "Then use argatroban (suits severe kidney disease), bivalirudin, fondaparinux or a direct oral anticoagulant."
             ]
           }
         ],
@@ -21045,9 +21052,9 @@
           {
             "title": "",
             "items": [
-              "Venous thromboembolism rises from 2–3 to about 7 per 1,000 a year after 70; recent hospitalization is the top trigger. Cancer raises the risk four- to sevenfold. Hormone therapy raises it nearly threefold, especially in the first year. Exam trap: escitalopram does not raise deep vein thrombosis risk.",
-              "Factor V Leiden heads the inherited list and is found in 5% of White people. It raises the risk three- to fivefold. Prothrombin G20210A comes second. It is found in about 2% and triples the risk. Neoplasms with the Janus kinase-2 (JAK2) V617F mutation clot the splanchnic veins.",
-              "Antiphospholipid syndrome: think of it when unexplained low platelets meet thrombosis (exam: second stroke with platelets around 100); routine antibody screening without thrombosis is not recommended."
+              "Escitalopram does not raise the risk of deep vein thrombosis. It impairs platelets: more bleeding, not more clots. Asked in 2025.",
+              "A second stroke with platelets around 100 should raise suspicion of antiphospholipid syndrome. Asked in 2026.",
+              "Cancer raises the risk of venous thromboembolism (VTE) four- to sevenfold. Hormone therapy raises it nearly threefold, especially in the first year."
             ]
           }
         ],
@@ -21074,9 +21081,9 @@
           {
             "title": "",
             "items": [
-              "When deep vein thrombosis is unlikely, check D-dimer first. When it is likely, do compression ultrasound first. If that is negative, check D-dimer. If the D-dimer is positive, repeat the scan in 1 week.",
-              "Wells pulmonary embolism scores 3 for clot signs or 'embolism most likely', 1.5 for heart rate >100, recent immobility or surgery, or prior clot, 1 for hemoptysis or cancer; oxygen saturation is not scored (trap).",
-              "Computed tomographic pulmonary angiography is first-choice imaging; use a ventilation–perfusion scan when contrast is unsafe. Age-adjusted D-dimer now has a deep vein thrombosis trial too (ADJUST-DVT, 2026)."
+              "After recent hip surgery, hemoptysis and a fast pulse give the strongest suspicion of embolism. Asked in 2021.",
+              "When DVT is unlikely, check D-dimer first. When it is likely, do compression ultrasound first.",
+              "Trap: oxygen saturation is not in the Wells score."
             ]
           }
         ],
@@ -21098,9 +21105,9 @@
           {
             "title": "",
             "items": [
-              "Unfractionated heparin suits kidney failure or high bleeding risk because it reverses fast. Compared with it, low-molecular-weight heparin causes fewer clots, less major bleeding and lower mortality. No warfarin loading doses.",
-              "At age ≥75, direct oral anticoagulants beat warfarin on recurrence (relative risk 0.55) and major bleeding (0.39).",
-              "Systemic thrombolysis only with hypotension (systolic <90 mm Hg or a ≥40 mm Hg fall); age >75 is a relative contraindication. For proximal deep vein thrombosis, catheter thrombolysis did not lower post-thrombotic syndrome and caused more major bleeding (ATTRACT)."
+              "Unfractionated heparin suits kidney failure or high bleeding risk because it reverses fast. Give no warfarin loading dose.",
+              "At age 75 and over, direct oral anticoagulants beat warfarin on recurrence and major bleeding.",
+              "Systemic thrombolysis is only for hemodynamic compromise. Age over 75 is a relative contraindication."
             ]
           }
         ],
@@ -21115,9 +21122,9 @@
           {
             "title": "",
             "items": [
-              "Anticoagulated older adults have a major bleed at a rate of 3% to 5% a year, against 1% to 2% in younger people. HAS-BLED points to fixable risks (unneeded antiplatelets or anti-inflammatories, blood pressure, falls, gastroprotection, labile warfarin); it should not be used to withhold anticoagulation.",
-              "Protamine reverses heparin, and low-molecular-weight heparin only partly. For warfarin, vitamin K takes about 24 hours, and four-factor prothrombin complex concentrate reverses it immediately. Idarucizumab reverses dabigatran. Andexanet was approved for rivaroxaban and apixaban. Today four-factor concentrate is used instead, because andexanet raised thrombosis.",
-              "Padua: any 3-point item plus age ≥70 already reaches the high-risk 4 (exam: compare totals). Active ulcer, platelets <50 × 10⁹/L or age >85 favor mechanical prophylaxis alone."
+              "Active cancer plus recent surgery tops the Padua score. Asked in 2021.",
+              "For warfarin, vitamin K takes about 24 hours and four-factor concentrate works at once. Idarucizumab reverses dabigatran.",
+              "For rivaroxaban or apixaban, four-factor concentrate is now used, because andexanet raised thrombosis."
             ]
           }
         ],
@@ -21558,7 +21565,7 @@
             "items": [
               "Some older patients present with confusion, which young patients do not. Asked in 2023.",
               "Thyroiditis leaks stored hormone, so antithyroid drugs do not work. Use an anti-inflammatory drug, and a beta-blocker for symptoms.",
-              "Trap: persistent subclinical hyperthyroidism is not harmless. It is linked to atrial fibrillation, fracture and dementia."
+              "Trap: with a low TSH and a normal free T4, check T3 before you call it subclinical."
             ]
           }
         ],
@@ -22271,7 +22278,7 @@
             "items": [
               "Late-onset RA often brings dry eyes and mouth, and no rheumatoid nodules. Asked in 2021. Again in 2023.",
               "A raised ESR or RF alone proves little in old age. A positive RF still means worse disease. Asked in 2024.",
-              "RS3PE: pitting edema of hands and feet, mostly in older men. It responds to low-dose prednisone."
+              "RS3PE is remitting seronegative symmetric synovitis with pitting edema, mostly in older men. It responds to low-dose prednisone."
             ]
           }
         ],
@@ -22309,7 +22316,7 @@
             "title": "",
             "items": [
               "The book starts methotrexate alone. Now EULAR adds a short course of glucocorticoids.",
-              "Trap: after a serious infection in the past year, add a conventional DMARD rather than a biologic, and do not start glucocorticoids."
+              "Trap: after a serious infection in the past year, add a conventional disease-modifying drug (DMARD) rather than a biologic, and do not start glucocorticoids."
             ]
           }
         ],
@@ -22492,8 +22499,8 @@
           {
             "title": "",
             "items": [
-              "Sitting, or leaning on a walker, eases stenosis pain. Asked in 2025. Again in 2026.",
-              "In the history, look for leg pain with numbness, cramps and burning. Asked in 2023.",
+              "Leg pain with numbness, cramps and burning eases on sitting, or on leaning on a walker. Asked in 2023. Again in 2025. Again in 2026.",
+              "The exam: lying on the back, where the spine extends, worsens it. The book: lying down usually eases it. Asked in 2020.",
               "The commonest cause of acquired stenosis is osteoarthritis. Asked in 2022."
             ]
           }
@@ -24341,7 +24348,7 @@
       },
       {
         "title": "התעמרות בזקנים ודיווח נהיגה",
-        "mnemonic": "יש יסוד? שוברים סוד: בחסר ישע מדווחים ומאשפזים, ובנהיגה רק כרוני מדווחים.",
+        "mnemonic": "יש יסוד? שוברים סוד. חשד סביר לעבירה בחסר ישע בידי האחראי עליו מחייב דיווח מיידי לפקיד סעד או למשטרה. אם הפגיעה מצריכה אשפוז, מאשפזים ל־24 שעות לפחות או נוקטים אמצעי הגנה מיידיים אחרים.",
         "source": "חוק העונשין (סעיף 368ד, תיקון 152); חוזרי מנכ״ל 22/03 ו־20/2012; פקודת התעבורה (סעיף 12ב) וחוזר 6/2023 (עדכון 24.08.2023)",
         "revisionGroup": "התעמרות ונהיגה",
         "groups": [

@@ -424,7 +424,7 @@ Table 47-12 lists the drugs used to treat incontinence. In general, carefully se
 
 > *[sic — The p712 row labels Estring as estradiol acetate. Estring contains estradiol and releases approximately 7.5 micrograms daily for 90 days.]* [Estring prescribing information, Description](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=110b9865-5a07-4d45-b560-e89947f12600).
 
-> *[sic — the p712 mirabegron row prints "CrCl 15–20"; the prescribing information caps the dose at 25 mg for eGFR 15–29 mL/min/1.73 m², and use is not recommended below eGFR 15, on dialysis or with Child-Pugh C.]* [Myrbetriq prescribing information, Tables 2–3](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba9e9e15-e666-4c56-9271-2e24739cfa2d).
+> *[sic — the p712 mirabegron row prints "CrCl 15–20"; the prescribing information caps the dose at 25 mg for eGFR 15–29 mL/min/1.73 m², and use is not recommended below eGFR 15, on dialysis or with Child-Pugh C.]* [Myrbetriq prescribing information, Tables 2–3](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba9e9e15-e666-4c56-9271-2e24739cfa2d). **Vibegron.** The renal and hepatic advice in the row follows the [Gemtesa prescribing information, sections 8.6 and 8.7](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25f21d25-14f8-4fda-91f6-7aa8b68aa1c8).
 
 | Drugs | Dosages | Mechanisms of action | Potential adverse effects |
 |---|---|---|---|
@@ -441,8 +441,8 @@ Table 47-12 lists the drugs used to treat incontinence. In general, carefully se
 | Trospium chloride (Sanctura) | 20 mg bid<br>20 mg once daily qhs with CrCl < 30 or in patients > 75 yo<br>Give on an empty stomach > 1 h before a meal |  | Anticholinergic |
 | Trospium chloride (Sanctura XR) | 60 mg q am<br>Give on an empty stomach > 1 h before a meal |  | Avoid in severe renal impairment or reduced hepatic function |
 | **Beta-3-agonist** |  | Inhibits bladder contraction |  |
-| Mirabegron (Myrbetriq) | 25–50 mg qd |  | Beta-3-agonist, max 25 mg/d with CrCl 15–20, reduced hepatic function (hypertension, tachycardia) |
-| Vibegron (Gemtesa) | 75 mg qd |  | Beta-3-agonist, avoid in severe renal or hepatic impairment; headache |
+| Mirabegron (Myrbetriq) | 25–50 mg qd |  | Beta-3-agonist (hypertension, tachycardia). **Label correction.** Maximum 25 mg once daily at eGFR 15–29 mL/min/1.73 m² or with Child-Pugh B. Use is not recommended below eGFR 15, on dialysis or with Child-Pugh C. *[sic — The printed renal range is “CrCl 15–20”.]* |
+| Vibegron (Gemtesa) | 75 mg qd |  | Beta-3-agonist (headache). **Exam:** avoid in severe renal or hepatic impairment.<br>**Now:** no adjustment at eGFR 15 to below 90 mL/min/1.73 m² or with Child-Pugh A or B. Use is not recommended below eGFR 15, on dialysis or with Child-Pugh C. |
 | **Vaginal Estrogenᵃ** |  | Strengthen periurethral tissues and reduces inflammation from atrophic vaginitis | Contraindicated in women with a personal history of gynecologic cancer, relative contraindication in women with a personal history breast cancer |
 | Topical | 0.5–1.0 g per application |  |  |
 | Vaginal ring (Estring) (estradiol acetate) | One ring every 3 mo |  |  |

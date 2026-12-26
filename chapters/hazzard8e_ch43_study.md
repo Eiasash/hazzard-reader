@@ -174,7 +174,7 @@ Most care-home residents carry high fall risk, so regular assessment of all resi
 - Impulsivity
 - Poor standing balance
 - Walking-frame use
-- A prior fall
+- A fall in the past year
 - Antidepressant, hypnotic, or anxiolytic use
 
 Six-month fall risk climbs from 0% with zero factors to 100% with six or more. Final tool choice across settings depends on time, equipment, and resident ability.
@@ -183,7 +183,7 @@ Six-month fall risk climbs from 0% with zero factors to 100% with six or more. F
 
 ```flow
 Hospital inpatient aged 65 or over, or 50 to 64 with a risk factor, or care-home resident?
-yes: Assume the risk is high. Assess every such inpatient fully, and care-home residents regularly, for example with CaHFRiS
+yes: For the exam, Hazzard gives CaHFRiS as a care-home screen. NICE now recommends a comprehensive assessment in hospital and residential care. Do not use a score to predict falls.
 no: Ask about falls in the past 12 months. Test balance and mobility with the Alternate Step Test, the Sit to Stand Test or the SPPB. More than 10 seconds for the Alternate Step Test is impaired. So is more than 12 seconds for the Sit to Stand Test. -> After a fall in the past year with poor balance or gait, do a full multifactorial assessment
 Then build a personal prevention plan that covers vision, strength, coordination, balance, gait, medications and the environment
 ```
@@ -276,9 +276,9 @@ Direct multifactorial delivery appears to outperform referral to routine service
 **Targeted fall-prevention intervention pathway**
 
 ```flow
-Frail after discharge, in a subacute hospital or in a care home, rather than living in the community?
-yes: Avoid a home exercise program after discharge; one raised falls by 43%. Give supervised exercise or multifactorial care in the institution instead
-no: In the community, start exercise that strongly challenges balance, three or more hours a week, or rapid stepping. Offer surgery for the first cataract, single-lens distance glasses to active outdoor wearers of multifocals, and podiatry that also covers footwear and foot exercises. Add home safety by an occupational therapist for people at high risk or with severe visual loss. Give multifactorial care directly, not by referral. -> When falls keep recurring without a cause and gait and balance are intact, look for cardioinhibitory carotid sinus hypersensitivity, which pacing helps
+Is the patient in a subacute hospital or a care home?
+yes: In subacute care, train balance and mobility. In a care home, combine progressive resistance and balance exercises.
+no: After discharge, a frail patient may need education or a broader prevention plan alongside exercise. One home program increased falls by 43% in recently discharged patients. -> In the community, start exercise that strongly challenges balance, three or more hours a week, or rapid stepping. Offer surgery for the first cataract, single-lens distance glasses to active outdoor wearers of multifocals, and podiatry that also covers footwear and foot exercises. Add home safety by an occupational therapist for people at high risk or with severe visual loss. Give multifactorial care directly, not by referral. -> When falls keep recurring without a cause and gait and balance are intact, look for cardioinhibitory carotid sinus hypersensitivity, which pacing helps
 ```
 
 ```chart

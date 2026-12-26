@@ -142,7 +142,7 @@ Because no objective test exists, RLS is a **clinical diagnosis**. Patients may 
 
 Check **serum ferritin** in every patient with RLS or PLMD. Hazzard advises iron replacement below 75 µg/L, a much higher threshold than general iron deficiency. Intravenous (IV) iron has evidence below 300 µg/L in moderate-to-severe RLS. Clinicians usually reserve IV iron for malabsorption; in end-stage renal disease, use IV iron sucrose when ferritin is below 200 µg/L and transferrin saturation below 20%<span class="study-source-link"> (AASM, 2025)</span>.
 
-> Current practice (not the book): Exam: iron when ferritin is below 75 µg/L, IV usually only for malabsorption. Now: also when transferrin saturation is below 20%; oral or IV at ferritin up to 75 µg/L, IV only at 75 to 100 µg/L. <span class="study-source-link">— AASM, 2025</span>
+> Current practice (not the book): Exam: replace iron when ferritin is below 75 µg/L. Hazzard usually reserves IV iron for malabsorption. Now: check transferrin saturation too. Offer oral or IV iron if ferritin is ≤75 µg/L or saturation is <20%. If iron is indicated and ferritin is >75 to 100 µg/L, use IV iron only. <span class="study-source-link">— AASM, 2025</span>
 
 ### Pharmacologic therapy
 
@@ -154,10 +154,10 @@ Off-label gabapentin and pregabalin are widely used and also treat comorbid neur
 
 **Restless legs syndrome medications, doses, and cautions**
 
-| Drug class | Agents and Hazzard daily doses | Clinical role and key cautions |
+| Drug class | Agents and daily doses | Clinical role and key cautions |
 | --- | --- | --- |
 | Alpha-2-delta ligands | Gabapentin enacarbil 600–1,200 mg, gabapentin 100–1,800 mg, pregabalin 300 mg | First-line option favored by recent guidelines, helps neuropathy, renal adjustment, drowsiness and suicidality |
-| Dopamine agonists | Ropinirole 0.25–4 mg, pramipexole 0.125–2 mg, rotigotine patch | Take 2 hours before bed, augmentation and disinhibition |
+| Dopamine agonists | Ropinirole 0.25–4 mg or a rotigotine patch. For pramipexole, start 0.125 mg once daily, 2–3 hours before bed. For RLS the label stops at 0.5 mg. The 2 mg upper dose in the book is an error for RLS<span class="study-source-link"> (pramipexole label, §2.3)</span>. | Watch for augmentation and disinhibition. |
 | Levodopa | Carbidopa/levodopa 25/100 to 25/200 mg | Occasional use only, high augmentation |
 | Benzodiazepines | Clonazepam 0.25–2 mg, temazepam 15–30 mg | Limited evidence, falls and cognitive risk |
 | Low-dose opioids | Codeine 30–60 mg, tramadol 50–100 mg, oxycodone/hydrocodone 5–15 mg, methadone 5–10 mg | Refractory RLS only, avoid with other central nervous system depressants |
@@ -173,13 +173,14 @@ Address reversible triggers before escalating drugs. Follow these nonpharmacolog
 - Avoid sleep deprivation, caffeine, and alcohol
 - Encourage moderate exercise, yoga, massage, and pneumatic compression
 
-**RLS evaluation and management algorithm**
+**RLS in adults without end-stage renal disease, current approach**
 
 ```flow
-Evening leg urge relieved by movement: diagnose RLS clinically and check serum ferritin (p. 652)
-Serum ferritin <75 µg/L? (p. 652)
-yes: Start iron replacement; IV iron is usually reserved for malabsorption (p. 652)
-no: Consider an α2δ ligand first. A dopamine agonist is given with caution, in a limited dose. In moderate to severe RLS, newer evidence supports IV iron when the ferritin is below 300 mcg/L.
+An evening urge to move the legs that improves with movement suggests RLS. Check ferritin and transferrin saturation.
+Is ferritin ≤75 µg/L or transferrin saturation <20%?
+yes: Offer iron. At ferritin ≤75 µg/L use oral or IV iron. For ferritin >75 to 100 µg/L use IV iron only.
+no: Address triggers such as caffeine and medicines that worsen symptoms.
+If symptoms still need medication, prefer gabapentin or pregabalin (α2δ ligands). Limit dopamine agonists because of augmentation.
 Augmentation on dopamine agonist (earlier onset or upper-body spread)? (p. 652)
 yes: Switch to another class of drug, which is preferred. In a patient on an SSRI or SNRI, consider bupropion instead.
 no: Continue lowest effective dose plus exercise and trigger avoidance (p. 653)
@@ -440,7 +441,7 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 | Poor sleep with dementia in a home | First: more bright light by day.<br>Nighttime melatonin and acupressure also look promising. | <span class="study-source-link"><a href="?chapter=44#p662">p. 662</a></span> · <span class="exam-chip">2026</span> |
 | First drugs for restless legs | Alpha-2-delta ligands such as gabapentin are favored.<br>Magnesium is not recommended to start treatment. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a></span> · <span class="exam-chip">2024</span> |
 | Long-term hypnotic with falls | Taper gradually and add cognitive behavioral therapy for insomnia (CBT-I). Never stop at once. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>, <a href="?chapter=44#p662">p. 662</a></span> · <span class="exam-chip">2020</span> |
-| Iron in restless legs syndrome (RLS) | With a ferritin below 75 mcg/L, give iron.<br>Newer evidence: intravenous iron below 300 mcg/L in moderate to severe disease.<br>It is usually kept for iron malabsorption. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a></span> |
+| Iron in restless legs syndrome (RLS) | Exam: a ferritin below 75 mcg/L, usually by mouth.<br>Now: also a transferrin saturation below 20%. Ferritin 75 to 100: by vein only. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a></span> |
 | What hypnotics gain | Z-drugs only slightly shorten the time to fall asleep.<br>Benzodiazepines: about 10 minutes sooner, and 30 to 60 minutes more sleep. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a></span> · <span class="exam-chip">2020</span> |
 | Sleep apnea without snoring | Night urination with morning headache calls for a sleep study. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a></span> · <span class="exam-chip">2021</span> |
 | Blood pressure drug that disturbs sleep | With insomnia on several antihypertensives, review the beta-blocker first. | <span class="study-source-link"><a href="?chapter=44#p657">p. 657</a></span> · <span class="exam-chip">2022</span> |
@@ -450,8 +451,8 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 | Central sleep apnea in heart failure | An estimated 50% or more of stable heart failure patients have some form of SDB.<br>No adaptive servo-ventilation (ASV) if the ejection fraction is below 45%. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a>, <a href="?chapter=44#p649">p. 649</a></span> |
 | Hypoglossal nerve stimulation | For patients who cannot tolerate CPAP, with a body mass index (BMI) under 32 kg/m².<br>Now: BMI up to 40, if the airway anatomy is suitable. | <span class="study-source-link"><a href="?chapter=44#p650">p. 650</a></span> |
 | Gabapentinoid doses | Gabapentin enacarbil 600 to 1,200 mg a day.<br>Gabapentin 100 to 1,800 mg a day.<br>Pregabalin 300 mg a day. | <span class="study-source-link"><a href="?chapter=44#p653">p. 653</a></span> |
-| Dopamine agonists in restless legs | Ropinirole 0.25 to 4 mg, pramipexole 0.125 to 2 mg, about 2 hours before bed.<br>Augmentation: 2% to 15% a year on long-acting agents. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a></span> |
-| Periodic limb movement disorder | At least 15 movements an hour on polysomnography, with disturbed sleep. Exclude RLS, RBD and narcolepsy.<br>Up to 45% of older adults have the movements, often without symptoms. | <span class="study-source-link"><a href="?chapter=44#p651">p. 651</a>, <a href="?chapter=44#p652">p. 652</a></span> |
+| Dopamine agonists in restless legs | Ropinirole 0.25 to 4 mg, 2 hours before bed.<br>Pramipexole 0.125 to 0.5 mg. The book's 2 mg is an error here.<br>Augmentation: 2% to 15% a year on long-acting agents. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a></span> |
+| Periodic limb movement disorder (PLMD) | At least 15 movements an hour on polysomnography, with disturbed sleep. Exclude RLS, RBD and narcolepsy.<br>Up to 45% of older adults have the movements, often without symptoms. | <span class="study-source-link"><a href="?chapter=44#p651">p. 651</a>, <a href="?chapter=44#p652">p. 652</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–663</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Tables 44-6</a>–<a href="?chapter=44#book-table-44-9">44-9</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7049069651d5b4f5ebce9c85,mcq-722507b469ee330def4732a6,mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06,mcq-b279e83e228404a30ed965fe,mcq-c6818d990da1a7ac4b1db4da,mcq-bec9f7bc700b6732cb9a08cd,mcq-9263ca029323c02206b33370,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

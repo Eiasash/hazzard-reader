@@ -143,6 +143,8 @@ body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardVie
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
   details[open]>summary:not([hidden]),#desk details[open]>summary:not([hidden]) {--fold-angle:45deg}
 body #panel :is(#cramBody) .reading-sources>summary {display:block!important;padding-inline-start:20px!important}
+/* Sources carries its link sign: no fold arrow is drawn on top of it. */
+body #panel #cramBody details.reading-sources>summary:not([hidden])::before {content:none}
 html body #reader #copy.reading-copy [class].reading-source-former:not(.reading-revealed-target),
 html body #tableViewer .reading-source-former:not(.reading-revealed-target) {display:none!important}
 body #reader #copy .reading-page-anchor::before {content:none}

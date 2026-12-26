@@ -353,7 +353,7 @@ Table 47-9 (p. 709): first treatments for each type of incontinence.
 - **Bladder diaries and questionnaires:** Tracking fluid types (caffeinated and carbonated beverages, late-evening fluids), voided volumes, and leaks over a few days guides behavioral adjustments—and in one study of postprostatectomy UI, keeping a voiding diary itself had a therapeutic benefit.
 - **Urodynamics:** Not recommended for initial evaluation; reserve for complex cases, diagnostic uncertainty, failed therapy, or pre-surgery, noting no consistent correlation between urodynamic results and stress UI surgical success.
 
-<figure><img src="hams8e_ch37_box-37-1_f605df4f.webp" alt="Box 37.1"><figcaption>ICIQ-UI Short Form questionnaire (printed as Box 37.1, UDI-6, in Ham's 8e, p. 394)</figcaption></figure>
+<figure><img src="hams8e_ch37_box-37-1_f605df4f.webp" alt="Box 37.1"><figcaption>ICIQ-UI Short Form questionnaire. Ham’s labels Box 37.1 as UDI-6<span class="study-source-link"> (Ham's 8e, p. 394)</span>.</figcaption></figure>
 
 **Example of a bladder diary**
 

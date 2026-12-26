@@ -155,7 +155,7 @@ ICA microemboli to the **ophthalmic artery** cause transient monocular vision lo
 
 Proximal posterior cerebral artery (PCA) or top-of-the-basilar occlusion injures the midbrain and thalamus. Bilateral ptosis, upgaze paralysis, and reduced consciousness suggest Artery of Percheron occlusion. Distal occipital PCA infarction causes contralateral homonymous hemianopia, whereas medial temporal ischemia causes memory loss or delirium. A **fetal PCA** arises directly from the ICA in up to 30% of people [p. 958].
 
-### Stroke Rehabilitation Clinician Handbook: Clinical consequences and localization (Teasell et al. 2020; not from Hazzard)
+### Stroke Rehabilitation Clinician Handbook (2020) — Clinical consequences and localization
 
 ACA infarcts represent **less than 3%** of strokes. Typical clinical features include:
 
@@ -431,7 +431,7 @@ Clarify the patient's pre-stroke function, goals, and acceptable outcomes when d
 
 Plan recovery around meaningful tasks with physical, occupational, and speech-language assessment. Three recovery trials showed oral **fluoxetine** did not improve function and increased fractures. Routine fluoxetine for motor recovery is therefore discouraged. For deep vein thrombosis (DVT) prophylaxis, Hazzard uses subcutaneous heparin or pneumatic compression, then early ambulation; avoid high-intensity mobilization in the first 24 hours if the patient needs help to sit, stand or walk<span class="study-source-link"> (NICE, 2019)</span>.
 
-### Stroke Rehabilitation Clinician Handbook: Recovery, rehabilitation, cognition, and complications (Teasell et al. 2020; not from Hazzard)
+### Stroke Rehabilitation Clinician Handbook (2020) — Recovery, rehabilitation, cognition, and complications
 
 #### Recovery timelines, organized care, and limb rehabilitation (Chs. 2–4)
 
@@ -605,7 +605,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | ABCD² score after a transient ischemic attack (TIA) | 4 or more: elevated risk of another stroke.<br>1 point each: age over 60, pressure over 140/90, diabetes, speech trouble alone, 10 to 59 minutes.<br>2 points each: weak on one side, 60 minutes or more. | <span class="exam-chip">2022</span> |
 | Carotid surgery after a stroke | Best within 2 weeks of a small stroke. After a large stroke, wait.<br>The benefit is high at 70% to 99% stenosis, modest at 50% to 69%.<br>Not if life expectancy is under 5 years. | <span class="study-source-link"><a href="?chapter=62#p972">p. 972</a></span> · <span class="exam-chip">2023</span> |
 | Carotid stenosis that sends emboli | Usually above 70%. An ulcerated plaque may send them at 50% to 70%. | <span class="exam-chip">2021</span> |
-| After a subarachnoid hemorrhage | Rebleeding is most frequent in the first 72 hours.<br>Vasospasm usually develops on days 4 to 14.<br>Hydrocephalus comes in the first day or two, or days to weeks later. | <span class="exam-chip">2023</span> |
+| After a subarachnoid hemorrhage (SAH) | Rebleeding is most frequent in the first 72 hours.<br>Vasospasm usually develops on days 4 to 14.<br>Hydrocephalus comes in the first day or two, or days to weeks later. | <span class="exam-chip">2023</span> |
 | Nimodipine | After a subarachnoid hemorrhage, 60 mg by mouth every 4 hours.<br>It reduces delayed ischemia and mortality. | <span class="study-source-link"><a href="?chapter=62#p978">p. 978</a></span> |
 | Size of a brain hemorrhage | Cerebellar, larger than 3 cm and getting worse: evacuate early.<br>Supratentorial, larger than 5 cm: poor prognosis. | <span class="study-source-link"><a href="?chapter=62#p976">p. 976</a>, <a href="?chapter=62#p977">p. 977</a></span> |
 | Lacunes that prove vascular disease | Two or more outside the brainstem.<br>One is enough in a strategic place, or with extensive white matter hyperintensities. | <span class="exam-chip">2026</span> |

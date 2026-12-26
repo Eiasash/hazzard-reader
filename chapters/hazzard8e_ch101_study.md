@@ -279,7 +279,9 @@ Serositis | 32% | p. 1621
 Glomerulonephritis | 24% | p. 1621
 ```
 
-The 2019 EULAR/ACR classification criteria are unvalidated in LOL. They require an **ANA titer ≥1:80** plus clinical, renal, immunologic, and complement domains. Low-titer ANA appears in up to one-third of older adults, giving poor specificity. Specific anti-double-stranded DNA (31% to 86%) and anti-Smith (0% to 24%) antibodies are often negative. After the ANA, classification needs **at least 10 weighted points**, including at least one clinical criterion<span class="study-source-link"> (EULAR/ACR, 2019)</span>.
+The 2019 EULAR/ACR classification criteria are unvalidated in LOL. Entry requires an **ANA titer ≥1:80** at least once or an equivalent positive test. Classification then requires **at least 10 weighted points** including a clinical criterion<span class="study-source-link"> (EULAR/ACR, 2019)</span>. Count only the highest scoring item in each domain. Kidney involvement and low complement can contribute but neither is required.
+
+Low-titer ANA appears in up to one-third of older adults, giving poor specificity. Specific anti-double-stranded DNA (31% to 86%) and anti-Smith (0% to 24%) antibodies are often negative.
 
 Long-term antimalarials are foundational: hydroxychloroquine 5 mg/kg of actual body weight daily for every patient<span class="study-source-link"> (EULAR, 2024)</span>, or compounded **quinacrine** if it is precluded; avoid nonsteroidal anti-inflammatory drugs (NSAIDs) in renal lupus. Keep maintenance prednisone at 5 mg/day or less, and stop it when possible<span class="study-source-link"> (EULAR, 2024)</span>. Reserve systemic steroids for severe disease, giving intravenous methylprednisolone 1 g/day up to 3 days in fulminant flares. Do not withhold cyclophosphamide, mycophenolate mofetil, azathioprine, or rituximab for major organ disease.
 
@@ -417,7 +419,7 @@ Extensive **occult malignancy** screening is not recommended without worsening n
 | Hypertrophic osteoarthropathy | Most common, usually lung cancer (ankles, wrists, knees, and fingers, responding to vagotomy and atropine) |
 | Carcinomatous polyarthritis | Acute asymmetric seronegative LORA-like arthritis (breast in women, lung in men) |
 | Cancer-linked PMR-like syndrome | Younger onset, asymmetric, constitutional symptoms, lower ESR, incomplete prednisone response |
-| Lambert-Eaton syndrome | Small-cell lung cancer (ptosis, distal weakness, characteristic electromyogram) |
+| Lambert-Eaton syndrome | Think small-cell lung cancer. Weakness usually starts in the proximal legs. Reduced reflexes and autonomic symptoms are clues. Ptosis, distal involvement and characteristic electromyography help distinguish it from inflammatory myopathies<span class="study-source-link"> (Harrison 22e, p. 3628 and Hazzard p. 1626)</span>. |
 | Bilateral palmar fasciitis and polyarthritis | Gynecologic or ovarian carcinoma with poor prognosis |
 | Panniculitis with synovitis and serositis | Pancreatic cancer |
 | POEMS syndrome | Myeloma or plasma cell dyscrasia (polyneuropathy, organomegaly, endocrinopathy, monoclonal protein, skin changes) |
@@ -493,7 +495,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination, but do not use
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Late-onset rheumatoid arthritis | After age 60, men and women alike.<br>Acute, in 2 to 6 large proximal joints, like polymyalgia rheumatica.<br>Dry eyes and mouth are common. No nodules. | <span class="study-source-link"><a href="?chapter=101#p1610">p. 1610</a></span> · <span class="exam-chip">2023, 2021</span> |
+| Late-onset rheumatoid arthritis (LORA) | After age 60, men and women alike.<br>Acute, in 2 to 6 large proximal joints, like polymyalgia rheumatica.<br>Dry eyes and mouth are common. No nodules. | <span class="study-source-link"><a href="?chapter=101#p1610">p. 1610</a></span> · <span class="exam-chip">2023, 2021</span> |
 | Anti-CCP or rheumatoid factor | Anti-cyclic citrullinated peptide (anti-CCP) is as sensitive as rheumatoid factor (RF), at 70% to 78%.<br>It is more specific, at 88% to 96%, and does not appear to rise with age. | <span class="study-source-link"><a href="?chapter=101#p1608">p. 1608</a></span> · <span class="exam-chip">2024</span> |
 | Who enters the criteria | At least 1 joint with definite synovitis that no other disease explains better.<br>Then 6 points or more mean definite rheumatoid arthritis. | <span class="study-source-link"><a href="?chapter=101#p1607">p. 1607</a>, <a href="?chapter=101#p1608">p. 1608</a></span> · <span class="exam-chip">2024</span> |
 | Criteria points: joints | 1 large joint: 0. Several large joints: 1.<br>1 to 3 small joints: 2. 4 to 10 small joints: 3.<br>More than 10 joints, at least 1 small: 5. | <span class="study-source-link"><a href="?chapter=101#p1608">p. 1608</a></span> · <span class="exam-chip">2024</span> |

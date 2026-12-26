@@ -232,7 +232,7 @@ Acute colonic pseudo-obstruction (Ogilvie syndrome) is massive functional coloni
 
 Expect severe distension and failure to pass flatus or stool, though some have only mild distension. Look for **cecal diameter ≥10 cm** with rectal air. By comparison, mechanical megacolon reaches ≥12 cm and chronic megacolon exceeds 6.5 cm.
 
-<span data-exam-ids="mcq-e4acb3e9acd387f3ab55774a" data-reader-metadata="exam"></span>Air in the rectum implies that nothing blocks the colon: think **pseudo-obstruction**, and correct **potassium** and magnesium first.
+<span data-exam-ids="mcq-e4acb3e9acd387f3ab55774a" data-reader-metadata="exam"></span>Rectal gas suggests **pseudo-obstruction**. It cannot exclude a mechanical blockage. Use imaging, usually CT, to check for a blockage. Correct **potassium** and magnesium early.
 
 **Easily confused: pseudo-obstruction, fecal impaction or sigmoid volvulus**
 
@@ -242,7 +242,7 @@ Expect severe distension and failure to pass flatus or stool, though some have o
 | **What blocks the colon** | Nothing, excess sympathetic tone stops it | Impacted stool | The twisted sigmoid |
 | **X-ray** | Cecum 10 cm or more, air in the rectum | Stool in the colon or rectum | "Bent inner tube" |
 | **Low potassium** | Look for it and correct it, with magnesium | Slows the gut | Look for it |
-| **First treatment** | Nothing by mouth, flatus tube, then neostigmine | Manual disimpaction first for firm rectal impaction (followed by phosphate enema); daily oil retention enemas if obstructing colonic impaction, or tap-water enemas then PEG if unobstructed | Sigmoidoscopic deflation, colectomy if it fails |
+| **First treatment** | Uncomplicated cases: nothing by mouth, flatus tube and electrolyte replacement. Reserve neostigmine for persistent dilatation if safe. | Manual disimpaction first for firm rectal impaction (followed by phosphate enema); daily oil retention enemas if obstructing colonic impaction, or tap-water enemas then PEG if unobstructed | Sigmoidoscopic deflation, colectomy if it fails |
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1361">Hazzard pp. 1361–1362</a>, <a href="?chapter=87#p1378">p. 1378</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310</a>; Harrison 22e, p. 2493</p>
 
@@ -262,7 +262,7 @@ Second, give neostigmine (1–2 mg intravenously or subcutaneously) after exclud
 - Bradycardia or beta-blockers
 - Active peptic ulcer
 
-Move to neostigmine after at most 72 hours of failed conservative care, and give 2 mg intravenously over 3 to 5 minutes with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>. Refer to surgery for a cecum above 12 cm, ischemia, peritonitis, or perforation<span class="study-source-link"> (ASGE, 2020)</span>.
+Move to neostigmine after at most 72 hours of failed conservative care, and give 2 mg intravenously over 3 to 5 minutes with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>. If the cecum exceeds 12 cm or the patient deteriorates, seek urgent surgical assessment. A large diameter alone does not mandate surgery. Ischemia, peritonitis or perforation requires urgent surgical management<span class="study-source-link"> (ASGE, 2020)</span>.
 
 Third, perform endoscopic decompression if medical therapy fails, and follow it with polyethylene glycol (PEG) to prevent recurrence.
 
@@ -276,11 +276,14 @@ Sigmoid volvulus stems from chronic constipation, Parkinson disease, neuropathic
 
 ```flow
 Distension after surgery or in acute illness, with a cecum of 10 cm or more: suspect Ogilvie syndrome.
-Give nothing by mouth, place a rectal tube, and correct potassium and magnesium.
-Is the colon still dilated, with no mechanical obstruction and no cardiac contraindication?
-yes: Give neostigmine. If the colon stays dilated, decompress it by endoscopy.
-no: If the colon stays dilated, decompress it by endoscopy.
-Once it has resolved, give PEG; it makes a recurrence less likely.
+Ischemia, peritonitis or perforation requires urgent surgical management.
+If the cecum exceeds 12 cm or the patient deteriorates, get urgent surgical assessment. Diameter alone does not mandate an operation.
+Exclude mechanical obstruction by imaging. If present, treat the cause and stop here.
+In uncomplicated pseudo-obstruction, give nothing by mouth, place a rectal tube and correct potassium and magnesium.
+Does dilatation persist despite supportive care?
+yes: Give neostigmine with cardiac monitoring unless contraindicated. If contraindicated or ineffective, consider colonoscopic decompression. If these measures fail, proceed to surgery.
+no: No further decompression is needed.
+After resolution, give PEG to reduce recurrence.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356</a>, <a href="?chapter=87#p1361">p. 1361–1363</a>, <a href="?chapter=87#p1365">p. 1365</a>, <a href="?chapter=87#p1376">p. 1376–1377</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310–1311</a>; <a href="?chapter=87#book-table-87-3">Table 87-3</a>; ASGE guideline on acute colonic pseudo-obstruction and volvulus (Naveed et al., <em>Gastrointest Endosc</em> 2020); WSES sigmoid volvulus consensus (PMC10186802, 2023)</p>
@@ -457,7 +460,7 @@ Give arachis or mineral-oil retention enemas for colonic impactions. For outlet 
 
 ### Newer agents, opioid-induced constipation, and refractory options
 
-**Secretagogues** are barely absorbed and do not prolong the corrected QT interval (QTc). Their main side effect is diarrhea. Lubiprostone (24 μg twice daily) activates type-2 chloride channels (ClC-2) and improved symptoms in older-adult secondary analyses, with good tolerance. Linaclotide lacks geriatric trials, whereas plecanatide (3–6 mg) improved stool consistency in 451 patients over 65.
+**Secretagogues** are barely absorbed and do not prolong the corrected QT interval (QTc). Their main side effect is diarrhea. Lubiprostone (24 μg twice daily) activates type-2 chloride channels (ClC-2) and improved symptoms in older-adult secondary analyses, with good tolerance. Linaclotide lacks geriatric trials. Plecanatide trials compared 3 mg and 6 mg with placebo. Of 451 participants over 65, 287 received plecanatide. Stool consistency improved with treatment.
 
 Linaclotide and plecanatide activate guanylate cyclase C, raising cyclic guanosine monophosphate (cGMP). This stimulates cystic fibrosis transmembrane conductance regulator (CFTR) secretion. The selective 5-hydroxytryptamine type 4 (5-HT4) enterokinetic **prucalopride** uses non-cytochrome P450 3A4 (CYP3A4) pathways. In a 13-trial meta-analysis, 5-HT4 agonists beat placebo on all outcomes, and prucalopride beat placebo in the two older-adult studies. It has no major cardiovascular events or QTc prolongation.
 
@@ -470,7 +473,7 @@ Recommended options include naldemedine (52% vs 35%, RR 1.51), naloxegol (42% vs
 | Drug or class | Mechanism | Geriatric dose and evidence |
 | --- | --- | --- |
 | Lubiprostone | Activates ClC-2 chloride channels | 24 μg twice daily; effective and well tolerated in older adults |
-| Plecanatide | Activates guanylate cyclase C (cGMP/CFTR) | 3–6 mg; improved consistency (451 adults >65) |
+| Plecanatide | Activates guanylate cyclase C (cGMP/CFTR). | Adult dose: 3 mg by mouth once daily<span class="study-source-link"> (Trulance label, §2.1)</span>. The 6 mg dose was a trial arm. Stool consistency improved in the older subgroup. |
 | Linaclotide | Activates guanylate cyclase C (cGMP/CFTR) | Lacks geriatric trials |
 | Prucalopride | Selective 5-HT4 agonist (non-CYP3A4) | Beat placebo in two older-adult trials; no QTc risk |
 | Tenapanor | Inhibits NHE3 exchanger | Studied in younger adults (mean age 45) |
@@ -508,10 +511,12 @@ Hazzard's treatment algorithm clears impaction first, stops culprit drugs, and o
 **Impaction and outlet-delay stepwise flow**
 
 ```flow
-Suspect impaction or rectal outlet delay? Examine the rectum first. If the colon is blocked, first give a daily oil retention enema until there are no signs of obstruction. Only then give a laxative by mouth.
+Suspect impaction or outlet delay? Examine the rectum first. Clear a large firm rectal impaction by hand before any enema or suppository.
+If obstruction is due to confirmed colonic fecal impaction, give daily oil retention enemas until signs of obstruction resolve. Only then start an oral laxative.
+For any other cause of obstruction, stop here and treat the cause.
 Is it outlet delay, without hard stool?
 yes: Give a glycerin suppository first, at best after breakfast. If it does not work, change to bisacodyl suppositories.
-no: Clear a hard rectal impaction by hand before any enema or suppository. Tap water enemas are the safest for regular use. Never give soapsuds. An impaction higher up is cleared with PEG, 0.5 to 2 L a day, if the toilet is easy to reach. Senna plus an osmotic laxative then keeps the bowel open.
+no: Tap water enemas are the safest for regular use. Never give soapsuds. Once obstruction is excluded or resolved, an impaction higher up is cleared with PEG, 0.5 to 2 L a day, if the toilet is easy to reach. Senna plus an osmotic laxative then keeps the bowel open.
 ```
 
 Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every laxative, suppository and enema.
@@ -559,7 +564,8 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 | Black coffee | It raises rectosigmoid motility within 4 minutes in young healthy volunteers. | <span class="study-source-link"><a href="?chapter=87#p1360">p. 1360</a></span> · <span class="exam-chip">2024</span> |
 | Lactulose and sorbitol | Sugars that are not absorbed. Colonic bacteria split lactulose.<br>15 to 30 mL once or twice daily. They act in 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> · <span class="exam-chip">2021</span> |
 | Polyethylene glycol dose | Maintenance is half to two sachets a day.<br>Disimpaction: 1 L (8 sachets) a day for 3 days resolved it in 89%. | <span class="study-source-link"><a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
-| Suppositories and enemas | Suppository: push it in far enough to stay. It acts in 5 to 45 minutes.<br>Tap water, 500 mL, is the safest regular enema. No soapsuds.<br>Obstructing impaction: oil enema first. | <span class="study-source-link"><a href="?chapter=87#p1367">p. 1367</a>, <a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
+| Suppositories and enemas | Suppository: push it in far enough to stay. It acts in 5 to 45 minutes.<br>Tap water, 500 mL, is the safest regular enema. No soapsuds. | <span class="study-source-link"><a href="?chapter=87#p1367">p. 1367</a>, <a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
+| Impaction: what comes first | Large and hard in the rectum: clear it by hand.<br>Higher up and confirmed to obstruct: oil retention enemas, before any laxative by mouth. | <span class="study-source-link"><a href="?chapter=87#p1310">p. 1310</a>, <a href="?chapter=87#p1378">p. 1378</a>, <a href="?chapter=87#p1379">p. 1379</a></span> |
 | Senna and bisacodyl dose | Senna 20 mg daily was safe over age 80. It acts in 8 to 12 hours.<br>Bisacodyl: 5 to 10 mg by mouth up to 3 times a week. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a>, <a href="?chapter=87#p1373">p. 1373</a></span> |
 | Fiber and psyllium | Raise fiber slowly to 20 to 35 g a day, from 3 to 4 g.<br>Psyllium: 5 mL up to 3 times a day. It may impact if fluids are low. | <span class="study-source-link"><a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1375">p. 1375</a></span> |
 | Biofeedback for dyssynergia | In a single trial, 80% improved, versus 22% on laxatives.<br>It is not feasible in significant cognitive impairment. | <span class="study-source-link"><a href="?chapter=87#p1371">p. 1371</a></span> |

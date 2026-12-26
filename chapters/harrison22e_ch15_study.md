@@ -2,7 +2,7 @@
 
 # Chest Discomfort
 
-**In older adults and women, myocardial ischemia frequently presents without classic substernal chest pain—appearing instead as isolated dyspnea, fatigue, diaphoresis, faintness, or nausea ("anginal equivalents")—while age ≥76 years alone scores 16 points on EDACS, already not low risk (≥16)** [p. 108]. Mastering the four-tier triage ladder, classic syndrome differentiation, AMI likelihood ratios, high-sensitivity troponin classification, and noninvasive imaging selection directly covers the high-yield exam core.
+**Older adults and women may have myocardial ischemia without classic substernal chest pain.** Breathlessness, fatigue, sweating, faintness or nausea may be the only symptom. Age adds points to EDACS, but the full history can also subtract points. Interpret the total with the troponin result [p. 108].
 
 ## Triage framework, epidemiology, and the 4-tier diagnostic ladder
 
@@ -73,7 +73,7 @@ Quality or severity alone **never** establishes or excludes myocardial ischemia,
 
 - **Electrocardiography (p. 107):** Obtain within **10 min** of presentation to spot immediate-reperfusion STEMI; repeat serially every **30–60 min** in suspected ACS, and add **right-sided leads** if standard 12-lead is nondiagnostic. ST-segment depression or symmetric T-wave inversions **≥0.2 mV** indicate ischemia and elevated risk of death/recurrent ischemia—yet resting ECG sensitivity for ischemia can be **as low as 20%**. Classic non-ACS mimics: **pericarditis** (diffuse non-coronary ST elevation + **PR-segment depression**), **PE** (most commonly **sinus tachycardia**; rightward axis shift / **S₁Q₃T₃**), LVH, myocarditis, electrolyte/metabolic abnormalities, and **hyperventilation/panic disorder** (nonspecific ST–T changes).
 - **Chest radiography (p. 107):** Routine in acute ED chest pain (selective in outpatients). Most useful for pneumonia, pneumothorax, and pulmonary edema (often unremarkable in ACS); specific clues include **widened mediastinum** (aortic dissection), **Hampton's hump or Westermark's sign** (PE), and **pericardial calcification** (chronic pericarditis).
-- **Cardiac troponin & adjunct labs (p. 107):** Preferred MI biomarker (avoid ordering without ACS suspicion unless risk-stratifying PE or HF; initial levels may be normal even in STEMI). **High-sensitivity cTn (hs-cTn)** is preferred: draw at presentation and repeat at **1–3 h** (rapid **1–2 h** delta protocols perform well; conventional assays require **3–6 h**, with later draws if clinical suspicion persists). If presenting **>2–3 h** after symptom onset, a single very low hs-cTn excludes MI with **NPV >99%**. Add **D-dimer** for PE exclusion and **BNP** for heart failure when clinically relevant.
+- **Cardiac troponin & adjunct labs (p. 107):** Preferred MI biomarker (avoid ordering without ACS suspicion unless risk-stratifying PE or HF; initial levels may be normal even in STEMI). **High-sensitivity cTn (hs-cTn)** is preferred: draw at presentation and repeat at **1–3 h** (rapid **1–2 h** delta protocols perform well; conventional assays require **3–6 h**, with later draws if clinical suspicion persists). In a patient presenting **more than 2–3 hours after symptom onset**, a very low initial hs-cTn **may be enough** to rule out MI (negative predictive value **>99%**). Add **D-dimer** for PE exclusion and **BNP** for heart failure when clinically relevant.
 
 | Elevated cTn pattern (Fig. 15-3, p. 107) | Clinical ischemia present? | Classification & typical examples |
 | :--- | :--- | :--- |
@@ -101,7 +101,7 @@ Integrated **clinical decision pathways (CDPs)** combining clinical variables (t
   - **Cardiac MRI (CMR):** Pharmacologic stress perfusion, early gadolinium necrosis mapping, and distinguishing **ischemic vs nonischemic injury** when cTn is elevated without definite CAD; accurate for aortic dissection though CT/TEE are more practical acutely.
 - **Outpatient evaluation (p. 109):** Lower pretest probability makes ED decision-aids yield lower PPV in the clinic—emphasize history, exam, and ECG. **If clinical suspicion for ACS is high enough to order cardiac troponin, refer the patient to the ED.**
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> In older adults, <strong>age ≥76 years alone scores ≥16 on EDACS</strong> (automatically "not low risk"), and <strong>age ≥65 scores 2/3 of the HEART low-risk ceiling</strong> (p. 108). Also never use <strong>TIMI or GRACE</strong> to rule out ACS in undifferentiated chest pain, never order <strong>outpatient troponin</strong> when ACS is suspected (send to ED), and choose <strong>stress imaging over CCTA</strong> in known obstructive CAD (pp. 108–109).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> At ages <strong>76–80</strong>, age contributes <strong>16 EDACS points</strong>. Subtract 4 for pain on inspiration and 6 for pain reproduced by palpation. Use the full score. The low-risk rule requires an EDACS total of <strong>0–15</strong> and troponin below the assay’s limit of quantification [p. 108]. Also never use <strong>TIMI or GRACE</strong> to rule out ACS in undifferentiated chest pain, never order <strong>outpatient troponin</strong> when ACS is suspected (send to ED), and choose <strong>stress imaging over CCTA</strong> in known obstructive CAD (pp. 108–109).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 15, pp. 108–109; Fig. 15-4.</p>
 
@@ -114,8 +114,8 @@ Integrated **clinical decision pathways (CDPs)** combining clinical variables (t
 | Irreversible myocardial injury onset & typical angina/MI durations | Injury ≥20 min; stable angina 2–10 min; MI usually ≥30 min; GERD 10–60 min; spasm 2–30 min; PUD 60–90 min post-meal | pp. 102–104 · 2023 |
 | AMI likelihood ratios (Fig. 15-2) | Bilateral arm radiation ~4.1, exertion ~2.4, left arm ~2.3, diaphoresis ~2.0, nausea ~1.9; sharp/positional/palpation ~0.3, pleuritic ~0.2, inframammary ~0.8 | p. 105 · 2026 |
 | Initial & serial ECG timing, ischemic T-wave depth, resting sensitivity | First ECG ≤10 min; serial q30–60 min; symmetric T-wave inversion ≥0.2 mV; resting sensitivity as low as 20% | p. 107 |
-| Serial cardiac troponin intervals & single-draw rule-out | hs-cTn repeat at 1–3 h (1–2 h rapid protocol); conventional 3–6 h; single very low hs-cTn >2–3 h after onset → NPV >99% | p. 107 |
-| Integrated CDP + serial hs-cTn miss rate & low-risk cutoffs | Miss rate <0.5%; modified HEART 0–3 (60-d NPV 99.55%); EDACS 0–15 (60-d NPV 99.49%) | p. 108 |
+| Troponin testing | Repeat hs-cTn at 1–3 hours or conventional troponin at 3–6 hours. Rapid hs-cTn protocols use 1–2 hours. If presentation is more than 2–3 hours after symptom onset, a very low initial hs-cTn may rule out MI (negative predictive value >99%). | [p. 107] |
+| Clinical decision pathways with serial high-sensitivity troponin | The miss rate for acute coronary syndrome is <0.5%. If troponin is below the limit of quantification, the low-risk scores are modified HEART **0–3** or EDACS **0–15**. The respective 60-day negative predictive values are **99.55%** and **99.49%**. | [p. 108] |
 | Outpatient chest-pain prevalence & prior primary-care visit before MI | Lifetime prevalence 20–40%; >25% of MI patients saw primary care within prior month | p. 109 |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 15, pp. 102–109.</p>
@@ -145,9 +145,9 @@ Integrated **clinical decision pathways (CDPs)** combining clinical variables (t
 
 </details>
 
-<details class="study-self-check" data-check-key="h15:recall-4"><summary>When is a single presentation hs-cTn sufficient to exclude MI, and what are the repeat intervals for hs-cTn vs conventional cTn?</summary>
+<details class="study-self-check" data-check-key="h15:recall-4"><summary>When might a very low initial hs-cTn rule out MI? When should you repeat high-sensitivity or conventional troponin?</summary>
 
-<strong>In patients presenting >2–3 h after symptom onset</strong>, a single very low hs-cTn excludes MI with <strong>NPV >99%</strong>. Otherwise, repeat <strong>hs-cTn at 1–3 h</strong> (rapid 1–2 h protocols perform well) vs <strong>3–6 h for conventional assays</strong>. (Harrison 22e, p. 107)
+For patients presenting <strong>more than 2–3 hours after symptom onset</strong>, a very low initial hs-cTn <strong>may</strong> rule out MI (negative predictive value >99%). Repeat hs-cTn after <strong>1–3 hours</strong> or conventional troponin after <strong>3–6 hours</strong>. Rapid hs-cTn protocols use 1–2 hours [p. 107].
 
 </details>
 

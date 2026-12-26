@@ -157,7 +157,7 @@ Older adults frequently present with atypical geriatric syndromes or established
 
 ### Initial and annual complication screening
 
-T2D onset is often unknown, so screen for complications at diagnosis. **Albuminuria** is often the earliest kidney sign and predicts cardiovascular and renal prognosis. It also tracks treatment response when confirmed on 2 of 3 samples over 3 to 6 months. Elevated serum creatinine signals established, irreversible kidney damage.
+T2D onset is often unknown, so screen for complications at diagnosis. **Albuminuria** is often the earliest kidney sign and predicts cardiovascular and renal prognosis. It also tracks treatment response when confirmed on 2 of 3 samples over 3 to 6 months. In established diabetic kidney disease, a raised creatinine can signal substantial damage and a worse prognosis. Compare with earlier results and consider acute kidney injury before assuming chronic damage<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 **Annual microvascular complication screening exams in diabetes**
 
@@ -452,7 +452,11 @@ Insulin has virtually no pharmacokinetic interactions and suits organ failure or
 | Premixed NPH/Regular 70/30 | About 30 min | 4–12 h | 18–24 h |
 | Premixed analogs (lispro 50/50, 75/25; aspart 70/30) | 5–15 min | 1–5 / 1–6 / 1–4 h | 11–22 / 13–22 / up to 24 h |
 
-Total daily needs run 0.5–1.0 units/kg in thin T1D up to 1.0–2.0 units/kg in T2D. **Start low at 0.1 to 0.2 units/kg/day** (10–20 units daily). Increase by 2 to 5 units every 3 to 5 days (7 days for long-acting analogs), watching lows as resolving glucotoxicity restores sensitivity.
+**Starting basal insulin in type 2 diabetes.** For most insulin-naive patients, start long-acting basal insulin once daily at **0.1 to 0.2 units/kg/day**. The book gives 10 to 20 units daily as an example, depending on the degree of obesity. Kidney impairment can lower insulin needs.
+
+Increase by 2 to 5 units every 3 to 5 days (7 days for long-acting analogs), watching lows as resolving glucotoxicity restores sensitivity.
+
+**Total daily insulin needs** are usually 0.5 to 1.0 units/kg in a thin person with type 1 diabetes. A patient with insulin-resistant type 2 diabetes may eventually need 1.0 to 2.0 units/kg daily.
 
 Routine follow-up every 1 to 3 months checks logs, lows, cognition, function, weight, BP, A1C, and electrolytes. Never withhold therapy for **symptomatic hyperglycemia** (polydipsia, weight loss, A1C 11%) due to age or dementia. Starting once-daily basal insulin relieves symptoms safely without complex sliding scales.
 
@@ -461,7 +465,7 @@ When insulin exceeds what the patient or caregiver can manage in type 2 diabetes
 **Basal insulin initiation and titration flow**
 
 ```flow
-When other drugs do not reach the goal, add basal insulin once a day.
+In type 2 diabetes, add basal insulin once daily when other drugs do not reach the goal.
 Choose a long-acting analog, which causes fewer lows at night.
 Teach the patient and the family, and start low, at 0.1 to 0.2 units/kg a day. That is usually 10 to 20 units daily, depending on the degree of obesity.
 Raise it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog.
@@ -564,7 +568,7 @@ In the last days, if insulin is stopped in type 2 diabetes, check urine glucose 
 | A1C in poor health | Below 8.5%, with fasting glucose 100 to 180 mg/dL.<br>On insulin, a sulfonylurea or a glinide, stay between 8.0% and 8.5%. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2025, 2022</span> |
 | Kidney limits of the drugs | Metformin: not with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m².<br>SGLT2 inhibitors: the same limit in the book. Now they are started from 20. | <span class="study-source-link"><a href="?chapter=99#p1577">p. 1577</a>, <a href="?chapter=99#p1578">p. 1578</a>, <a href="?chapter=99#p1580">p. 1580</a>, ADA, 2027</span> · <span class="exam-chip">2026, 2024, 2023</span> |
 | Simplifying mealtime insulin | In type 2 diabetes, at 10 units a dose or less, stop it and add a noninsulin drug.<br>Above 10 units a dose, halve it and add a noninsulin drug.<br>The basal insulin goes on. | <span class="study-source-link">ADA Standards of Care 2027, Section 13</span> · <span class="exam-chip">2023</span> |
-| Starting basal insulin | Begin with 0.1 to 0.2 units/kg a day. That is usually 10 to 20 units, given once a day.<br>Change it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog. | <span class="study-source-link"><a href="?chapter=99#p1581">p. 1581</a>, <a href="?chapter=99#p1582">p. 1582</a></span> · <span class="exam-chip">2023</span> |
+| Starting basal insulin | Type 2 diabetes: begin with 0.1 to 0.2 units/kg once a day. The book's example is 10 to 20 units.<br>Change it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog. | <span class="study-source-link"><a href="?chapter=99#p1581">p. 1581</a>, <a href="?chapter=99#p1582">p. 1582</a></span> · <span class="exam-chip">2023</span> |
 | Glucose at the end of life | Keep it between 108 and 270 mg/dL.<br>From 350 mg/dL it may bring thirst, dehydration, infections, incontinence and falls. | <span class="study-source-link"><a href="?chapter=99#p1586">p. 1586</a></span> · <span class="exam-chip">2025</span> |
 | A1C in intermediate health | Below 8.0%, with fasting glucose 90 to 150 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.5% to 8.0%, with fasting glucose 100 to 150 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> |
 | Diagnosis | Diabetes: A1C of 6.5%, fasting glucose of 126 mg/dL or 2-hour glucose of 200 mg/dL, or more.<br>Prediabetes: A1C 5.7% to 6.4%, fasting 100 to 125 or 2-hour 140 to 199 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1560">p. 1560</a></span> · <span class="exam-chip">2021</span> |
