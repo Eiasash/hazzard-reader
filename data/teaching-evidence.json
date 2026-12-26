@@ -109384,29 +109384,11 @@
       "firstSix": "Weak Screen for hyponatraemia at baseline",
       "sha256": "0ee27f664165262e5429ccbbf16c4f935703c5889e47b9115f3a48d6a14a2e00"
     },
-    "study/39s/row/e947dc8302a826b5d035@e947dc8302a826b5d035a2f7ad44fcb6f462b3368c05bf187cda17348575ab4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
-      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
-    },
     "study/39s/sentence/19e78e1164f83b25a41b@19e78e1164f83b25a41b9f518285c510922706df7d00fa2d103780fbe344ce03": {
       "source": "Hazzard 8e",
       "locator": "p. 582",
       "firstSix": "Under basal conditions overall SNS activity",
       "sha256": "94e0910cb4c1daa76649c200d46a274d56ad57b3c18a175a44240509499f8511"
-    },
-    "study/39s/sentence/1d43eba0ca43eb3ae75f@1d43eba0ca43eb3ae75f61956aafab94ee8021e4032337bd15643b4dbc65e6f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 582",
-      "firstSix": "For example assuming the upright posture",
-      "sha256": "85f4119905ea43e11ce61e12a521d4262e743989ae4807ebaa7fdbe73b206e8e"
-    },
-    "study/39s/sentence/20664463fce34f751b1a@20664463fce34f751b1a7718c35a9c3ca5b12ece50c1b86a81f07ecb4d523236": {
-      "source": "Harrison 22e",
-      "locator": "p. 351",
-      "firstSix": "Treatment of acute symptomatic hyponatremia should",
-      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
     },
     "study/39s/sentence/2852ee22e88f0242af23@2852ee22e88f0242af23d82d0b663c931404cc943d9472aac94dbffee9c9e514": {
       "source": "Hazzard 8e",
@@ -109414,29 +109396,11 @@
       "firstSix": "Frank heatstroke is defined clinically as",
       "sha256": "b80833f7317bfd47b087fbc7ea7538c7135a2e5700251eaf0586509a1bb28943"
     },
-    "study/39s/sentence/35ecfdf9b50b81da802a@35ecfdf9b50b81da802a2b0c8333014400f1e031b3808a6f3e9d470a4e1648e8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3775",
-      "firstSix": "The safety of immersion cooling is",
-      "sha256": "04265e7ef07d0bd2065992574e3133e41ac7f41a71539e963c2e53bea3d70395"
-    },
     "study/39s/sentence/48c9d99e52b2f59e9190@48c9d99e52b2f59e91902f444ddc35b26afd60249e66fa5343592ef5f6e7a0b2": {
       "source": "Hazzard 8e",
       "locator": "p. 587",
       "firstSix": "Patients afflicted with SIADH with a",
       "sha256": "fb2dccef54c25ee01f637062226b2e6f05a514bc485369280f2bb0caf6e6221f"
-    },
-    "study/39s/sentence/55267d6027c9028cc64a@55267d6027c9028cc64a285d4a2e9e7118687530b66e22b71da719f8eb83088a": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "We recommend prompt i.v infusion of",
-      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
-    },
-    "study/39s/sentence/7a4bbbc9f7ea21bf5a63@7a4bbbc9f7ea21bf5a6354f50572411feccb87fa2c3ad6065d4578d928bdf362": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1194",
-      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
-      "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
     },
     "study/39s/sentence/8044a917356bb4792407@8044a917356bb4792407a0ec19e8a5549a2561af68fef6fa72a842effbeeb775": {
       "source": "Hazzard 8e",
@@ -109444,35 +109408,11 @@
       "firstSix": "For individuals in more severe hypothermia",
       "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
     },
-    "study/39s/sentence/b9549df9005199f85f0f@b9549df9005199f85f0f8883cfe8f5d6efac2b6c9936574af60a39d5634813b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 589",
-      "firstSix": "Medications that may contribute to volume",
-      "sha256": "0225ecef98cc001997d1037946f1f22c3861ab6d1d227a0156ec257c4dd16885"
-    },
     "study/39s/sentence/c0b0d5cbdfdc5d9042f2@c0b0d5cbdfdc5d9042f24b10f77ac9e8dae8107ee582dbe65208d091f13db094": {
       "source": "Hazzard 8e",
       "locator": "p. 585",
       "firstSix": "Other effective cooling techniques include ice",
       "sha256": "252aba5be47540200c0b411d24ab1ad777102782f2aed79f9458f51d3dcf326a"
-    },
-    "study/39s/sentence/ca8c902b8cdcd6bb49f4@ca8c902b8cdcd6bb49f47214b88ea091ee36ec8e8b4b59effdc8d82be9cd6a59": {
-      "source": "Harrison 22e",
-      "locator": "p. 3774",
-      "firstSix": "Aggressive cooling of non responders is",
-      "sha256": "5f996596d445ff500e8c45585893941050cadb043777d1be79c4a4a00471aaef"
-    },
-    "study/39s/sentence/d43e84bb59dcb805ff5f@d43e84bb59dcb805ff5fc2d59ea52214d0f7dc1214e5130dc32775f7642b31b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 581",
-      "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
-      "sha256": "b4ed2f3cfe1407f131e160dd2ddc787ac2c3a17f6822328dbe8818dcceb5d2ec"
-    },
-    "study/39s/sentence/f1550f4c9f9fb8c2261f@f1550f4c9f9fb8c2261f7b13a8e9044404f8b94788516f224b70a30fcce60575": {
-      "source": "Harrison 22e",
-      "locator": "p. 3770",
-      "firstSix": "Active rewarming is necessary under the",
-      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3"
     },
     "study/3s/sentence/9175911c1d9a83ce0969@9175911c1d9a83ce096904a044cd2a07d5bc3c31b9768754d5a723b765e5bd05": {
       "source": "Hazzard 8e",
@@ -119640,12 +119580,6 @@
       "locator": "p. 233",
       "firstSix": "מאפיינים חברתיים וכלכליים של בני65 233",
       "sha256": "1a789f96c39c77e5c68131d7a503be8e4519276e74f7616dd8205a2c41a2207e"
-    },
-    "study/39s/sentence/89d97d29470ddfb9eb69@89d97d29470ddfb9eb69562d9adef6baeda9975689e7f07115692df9a620cfb2": {
-      "source": "Harrison 22e",
-      "locator": "p. 351",
-      "firstSix": "The rate of correction should be",
-      "sha256": "93c27935b19ef363ba19b0a93d6ab0c2bf42211ece62d058b0a1b57e3d5d9b53"
     },
     "study/74s/row/88972048996ee0622344@8f3bfb317f6cb917e86b98c02c7bde7a3087ba038afb0ecf8f29fbd8009783fe": {
       "source": "Hazzard 8e",
@@ -145591,42 +145525,6 @@
       "firstSix": "Anticholinergic and Antidopaminergic Medications Anticholinergic While",
       "sha256": "9f083fa8d347e8b333b956d796cd4fc0d8714ef066a42aeb75509d2534fba255"
     },
-    "study/39s/sentence/5ee81ef140543467ea45@5ee81ef140543467ea459b230476161ac258d2bf2b2fa978c1b7f60fccc7a221": {
-      "source": "Hazzard 8e",
-      "locator": "p. 575",
-      "firstSix": "Finally the full impact of aging",
-      "sha256": "f01fb2e8002c96cdb010f9dda4ca1c8082a8ad9b38bfa7f66cff54c67770abf7"
-    },
-    "study/39s/sentence/de24e348d83d0da00a25@de24e348d83d0da00a2563ad1a0d4a3d2dfb1612965a713b9cdd69c707b538c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 580",
-      "firstSix": "Even healthy older adults may exhibit",
-      "sha256": "f6e47adb8684b6ced82624b5424c2823fb9231f42b7aa7cb28df27590d939281"
-    },
-    "study/39s/diagram/17d2e3c397ac6b1e457d@055b9d110f80daefee63219509f2cb655e95579dd2ae47ae51009e463536aac7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "The water deficit can be estimated",
-      "sha256": "73c58fbe7ff5256c6d4a2d4af87c633dde126fe218b0ed4fc161ae878e9b680e"
-    },
-    "study/39s/diagram/17d2e3c397ac6b1e457d@be628f447bb1570f0fdc1340e1abb0db94050536ec8eb4cd46e936657f08460c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "If not then the deficit will",
-      "sha256": "eb5761741eaaf9ecee0384699f164f0cfa3ff4e773b3706f4ff7561bfd9ba4bc"
-    },
-    "study/39s/diagram/17d2e3c397ac6b1e457d@37bb786116ddaecbc7758f030bd6b6de2e99f29151d61b078e963710c8972ead": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "If the degree of volume depletion",
-      "sha256": "bc3d101ac94ee810810befb25bdfd3817a8e519f3cdc0b4b113555b91aa613e4"
-    },
-    "study/39s/diagram/17d2e3c397ac6b1e457d@0eb7464b28e9d8d53e811d82f0d2203dca37963c91c0a19e19850e2bf3265b71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "Serum sodium should be carefully monitored",
-      "sha256": "636db344412d5447f7feaed9b8e0373fb9b02fb709ac23949c9f033003206d0e"
-    },
     "study/92s/sentence/e92de48fefee74ba0043@e92de48fefee74ba004356a4547e1939fd39ec6583c6def504ee0825f16ff863": {
       "source": "Hazzard 8e",
       "locator": "p. 1435",
@@ -152415,95 +152313,11 @@
       "firstSix": "Sexual activity is reasonable in patients",
       "sha256": "15c6b0351c64a149d7b2fab021d28b89edcf86b7ca681daa479ce8b649363067"
     },
-    "study/39s/diagram/cf7de6c688ffaa877a35@125e49b7ccf2624a7226e41432eb457e15675766f9fcb0e1d09afd51c753a41e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Renal Diluting Capacity Ability of the",
-      "sha256": "f5b61d4be9144407ee080d229a3d563b982e076e135a6c259d8e6ad7e015135c"
-    },
-    "study/39s/sentence/30b2b149a4559ff862e3@30b2b149a4559ff862e35583419184be3c62a2fc85d2358429358171ae6c115e": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "In moderate hyponatraemia we do not",
-      "sha256": "fa25ae50663e0ab07bb6dd0f31e6e0f3844fe3f6da5d87c63092bc950a8f5a3f"
-    },
-    "study/39s/diagram/cf7de6c688ffaa877a35@7ff6117c6dec93c16b2e9ee1611f5fc7f6c2971d5637f081e23dd4eae9ed9ed1": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "Hyponatraemia with severe symptoms 7.1.1",
-      "sha256": "eaa8d0291b1f28581b67d3002866397b030f3511cad77ee79e834d5fdb43f308"
-    },
-    "study/39s/diagram/4da525cf2f5b4c271e0e@dc6c2f0db254c87ffcc45529fc137fef10048645a045de27dafae409dd472b32": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "In all circumstances frequent monitoring of",
-      "sha256": "fe3714856e2a567b65320c1942ac249ea2e669c3cdb1523f23abf45944639c4c"
-    },
-    "study/39s/diagram/4da525cf2f5b4c271e0e@256f1a2cec934b8414bc424d2054bb6b26ad576ccc89f4775d6a87059133cf6e": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "In moderate or profound hyponatraemia we",
-      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba"
-    },
-    "study/39s/sentence/841b02ea3ccaaab393c1@841b02ea3ccaaab393c1d24918227cc4fb77480d4caed4e84879109f6ba27375": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "In moderate or profound hyponatraemia we",
-      "sha256": "f8f703456c6c0505f09534c52e8c2c994e5195dde7bab9238860a99983998b52"
-    },
-    "study/39s/diagram/cf7de6c688ffaa877a35@103a56364915e6b215c1d34bffaadb7c960bcc9a8bac2e5e3860f852137eb1dc": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "We recommend prompt i.v infusion of",
-      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
-    },
-    "study/39s/diagram/4da525cf2f5b4c271e0e@1b729bc417cb208117d561569eb722faab4dd37b1f4afa9e38f73886539111e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Most instances of hyponatremia are mild",
-      "sha256": "c92019efbaf0888e1370284ca3a71e956c292b99ca37479a1ea139c86cb2dac6"
-    },
-    "study/39s/diagram/4da525cf2f5b4c271e0e@c35e772620223fed6caabb4539d894ff2dabb5c4daa0d58a8cd5b5313654dfb4": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "In moderate or profound hyponatraemia we",
-      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba"
-    },
-    "study/39s/diagram/cf7de6c688ffaa877a35@548d4131ece8eddf9cebdcce981b4b322cd4e0f92d69aa2c893fbba58722acf1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "The goal for treatment is to",
-      "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
-    },
     "study/39s/sentence/85ed18d4805dc86108c7@85ed18d4805dc86108c7d017b56010ae3e0b897ef1b57f10123778dfdd92f99e": {
       "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
       "locator": "PDF p. 28",
       "firstSix": "Hyponatraemia with severe symptoms 7.1.1",
       "sha256": "eaa8d0291b1f28581b67d3002866397b030f3511cad77ee79e834d5fdb43f308"
-    },
-    "study/39s/sentence/186564be61234b08ca45@186564be61234b08ca456d6a8189478e5557dbdf456b744fe8668b10bcb13359": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "We recommend prompt i.v infusion of",
-      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
-    },
-    "study/39s/diagram/4da525cf2f5b4c271e0e@767cf9f9ae21f1e40b8d0303541d9b55f4a4a7f7e0b2d134a19ca0fbcec84051": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
-      "sha256": "aae5b489afec081176a94af7a0eb78942d81745697c01531c630d46a388db93c"
-    },
-    "study/39s/diagram/4da525cf2f5b4c271e0e@ba6944471bfc5535751a23b26728512b0d977a1c2f33d59b1ce64c217e8c39d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Hypovolemic individuals will respond to 0.9",
-      "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
-    },
-    "study/39s/diagram/4da525cf2f5b4c271e0e@cb140e1a2233519c38ad6d3731a38204322962a35ebcb6bd2432726c01684d58": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
-      "sha256": "aae5b489afec081176a94af7a0eb78942d81745697c01531c630d46a388db93c"
     },
     "study/42s/sentence/51b267d9be51d07ac53a@51b267d9be51d07ac53af674d8b61bd7a8987a91de6cdb51aba2783bbe7c5727": {
       "source": "Hazzard 8e",
@@ -244275,18 +244089,6 @@
       "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
       "sha256": "3551c00ad5f9effd7ebad53a4e01d1a58e1beb503fadc7a4f53fc4a1b625deb8"
     },
-    "study/39s/row/64107b99268c18a37a86@816e96116040672c34c982d46ee449dd6de5d66d9af301d234358754b42ae4ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 589",
-      "firstSix": "A low urine sodium concentration of",
-      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
-    },
-    "study/39s/row/0617a54dfd409965df09@7d28f8e743589620ee52155b1033f08c6d56c9686e925b0ebeda6973cb713034": {
-      "source": "Hazzard 8e",
-      "locator": "p. 589",
-      "firstSix": "If isolated mineralocorticoid deficiency is diagnosed",
-      "sha256": "46ea12d479affc890aad7bb795746e1d6e81ec5d8642fb17edb641c4737970ec"
-    },
     "study/39s/sentence/aacbb8bf7c9d321be208@aacbb8bf7c9d321be20826fcf32cc9dc3f33853a75fe9879e03f5c0ba4b02c9a": {
       "source": "Hazzard 8e",
       "locator": "p. 585",
@@ -244329,12 +244131,6 @@
       "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
       "sha256": "3551c00ad5f9effd7ebad53a4e01d1a58e1beb503fadc7a4f53fc4a1b625deb8"
     },
-    "study/39s/row/fe502093bf66e8eba574@45cde2cfe944a4c481f162d7687427d18b01336d9aeb7691956bff4332cc3355": {
-      "source": "Hazzard 8e",
-      "locator": "p. 582",
-      "firstSix": "For example a diminished sensitivity to",
-      "sha256": "9fa88597a07905dfd413e36e0087b6000e8532e83a51fcb4e415055a114a7e37"
-    },
     "study/39s/row/8dbe25f8b951d68df3ef@a61780f18d1bc8d7945b114dc032ace7d8ff1c6b2653a10b86b67a96e501d1ee": {
       "source": "Hazzard 8e",
       "locator": "p. 586",
@@ -244346,12 +244142,6 @@
       "locator": "p. 586",
       "firstSix": "As a general rule the more",
       "sha256": "025b30551bacf246b8d7c816331aad310c231b3b9ebe87de282dfd02b316fe46"
-    },
-    "study/39s/row/e2da9f58ae437a314f63@59a4a1f629955d716ca4832f682e3428fe4a16151622cc5de677d3059643a2e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
-      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
     },
     "study/39s/row/cb217112bdf5f1f26a73@f2d2649413f0f77bdf47a0cf9d39458051cde413d517cf94db1772495acb0c3e": {
       "source": "Hazzard 8e",
@@ -244407,12 +244197,6 @@
       "firstSix": "TABLE 39-6 RISK FACTORS FOR ORTHOSTATIC",
       "sha256": "39432728ea406b197a540c029f80055dbc5ec1663ce6e22bca69528f107dfe4f"
     },
-    "study/39s/row/def72576cb36e66f1a5e@2d33b277b20e321cdca339a9cad1556e01b7f259c15b87f812ed2caf2b893ffd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "The water deficit can be estimated",
-      "sha256": "73c58fbe7ff5256c6d4a2d4af87c633dde126fe218b0ed4fc161ae878e9b680e"
-    },
     "study/39s/sentence/4f2f81cceef746544f17@4f2f81cceef746544f17a95eeb1ecd75ce0b9aa144a4e83f2fac7cfea2b67453": {
       "source": "Hazzard 8e",
       "locator": "p. 586",
@@ -244449,12 +244233,6 @@
       "firstSix": "If the cardiovascular status is in",
       "sha256": "a5c81d7856de6c8483e32c88b246e84e5ba931fbd64da002f439fd6b4284af2f"
     },
-    "study/39s/row/9fdc10cbf85bdf9e9e1b@e883ea698f8c064ce52825059dbf0968e1328c35aec6a69de77b8e105489082b": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "We recommend limiting the increase in",
-      "sha256": "c62b255dca0ae363ec8475f32df2679e9734d37f081127c486627abab51fb6c7"
-    },
     "study/39s/sentence/3d24f9e6b98dbabb4344@3d24f9e6b98dbabb4344fcfdd7b817b0dc5c1537d97e54177531dd88e633e33e": {
       "source": "Hazzard 8e",
       "locator": "p. 587",
@@ -244473,29 +244251,11 @@
       "firstSix": "Homeostenosis reflects a narrowing of the",
       "sha256": "6920133e21586f93306d9267bb88ece497bd482e78844328c4710599c8531a9d"
     },
-    "study/39s/row/9fdc10cbf85bdf9e9e1b@cea83afce0b495d4f6842cac56e37e45587a2abb1566542521423ea865912e75": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "The goal for treatment is to",
-      "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
-    },
-    "study/39s/row/fe502093bf66e8eba574@8de5ff99a82e966002ba28ed233bfa2b2399346dbcc2c2749c6846ceed098d4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 582",
-      "firstSix": "For clinical purposes hypothermia is generally",
-      "sha256": "f6691edf262deee4eeb47c112754b340aba9dacb7b70c54ac8dbd7256cba09b1"
-    },
     "study/39s/row/8a04291dea35dd979de1@85dfb57ed46a371b5a10da7326359274c94f5dca68030ecaa3bbbeb1e861b08d": {
       "source": "Hazzard 8e",
       "locator": "p. 588",
       "firstSix": "Once the volume status is established",
       "sha256": "ae9db2459204a684235bf0e48a4e6d1d705a85d2edbf700d27e89430474d2d0a"
-    },
-    "study/39s/row/64107b99268c18a37a86@89c2dc1e307590b08427276726e40993f6e1a3daa80d615cc353bc9208e9fc84": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Hypovolemia is suggested by a low",
-      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701"
     },
     "study/39s/sentence/6f959622b19075d258ae@6f959622b19075d258ae99c40a2aea16c6b71a82174b3faf85e36c71508196d2": {
       "source": "Hazzard 8e",
@@ -244558,12 +244318,6 @@
       "firstSix": "Homeostenosis reflects a narrowing of the",
       "sha256": "6920133e21586f93306d9267bb88ece497bd482e78844328c4710599c8531a9d"
     },
-    "study/39s/row/e2da9f58ae437a314f63@2ed6a8f48e8ee9af85cc1e4c92becfce2becafe69caf2ad882c02ab274a0f4a5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3770",
-      "firstSix": "Active rewarming is necessary under the",
-      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3"
-    },
     "study/39s/sentence/e3c390ae9bb216301f41@e3c390ae9bb216301f4128afa23cbc5828f385ce6dfa5d8ffef8368f5fb5106b": {
       "source": "Harrison 22e",
       "locator": "p. 3770",
@@ -244581,12 +244335,6 @@
       "locator": "p. 1194",
       "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
       "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
-    },
-    "study/39s/row/def72576cb36e66f1a5e@dd599b3c9adf248fb48c3833682ea60f9e5c940cb44078ad0a010070002b129e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "If not then the deficit will",
-      "sha256": "eb5761741eaaf9ecee0384699f164f0cfa3ff4e773b3706f4ff7561bfd9ba4bc"
     },
     "study/39s/row/1ca56f532e0479d6150d@392c4e0615d3ae2a42a98505f7094d52dd6fbebe3afce0d166718f7a90a9a1f0": {
       "source": "Hazzard 8e",
@@ -244612,12 +244360,6 @@
       "firstSix": "Nevertheless diabetes malnutrition medications as well",
       "sha256": "88c384eb4734c3b716844c0af5171457196363598d4362eb5495ce24bc35f19e"
     },
-    "study/39s/sentence/0e08d865aaff2904c541@0e08d865aaff2904c5412d82f9043cdace01a7db82b4f73c480b0536b72c029b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "In contrast the renin response to",
-      "sha256": "7734fba6851a726602c6646b7d0178957086e05a59c7b3530779404e0f30a6af"
-    },
     "study/39s/sentence/2a775b0b3efac90a00b1@2a775b0b3efac90a00b114763dd0a05901bd6d94abd0c84f54daf51044038a10": {
       "source": "Hazzard 8e",
       "locator": "p. 589",
@@ -244636,12 +244378,6 @@
       "firstSix": "For patients who are only mildly",
       "sha256": "247a6461f98bafda32dcf0906b6ae349762b4361a994f26310d1ffd863d0f130"
     },
-    "study/39s/row/e2da9f58ae437a314f63@be93d3ad0c2114dcfbc8510eb44e4fb1467b2759f232fba424f625cb4b4e532c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 584",
-      "firstSix": "For individuals in more severe hypothermia",
-      "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
-    },
     "study/39s/sentence/79d578fcf2b0822b3e21@79d578fcf2b0822b3e21761b2e7b04ccd17f112646440b67b8ce9e0ad3e14a8d": {
       "source": "Hazzard 8e",
       "locator": "p. 587",
@@ -244659,12 +244395,6 @@
       "locator": "p. 586",
       "firstSix": "A simple equation to estimate the",
       "sha256": "54df789c57422997ab1d08bc7379b8021ba64e3f1157e0bd56ceaf7e2db32a91"
-    },
-    "study/39s/row/e2da9f58ae437a314f63@ab9dfe382c1f67f69b5cd4f0992c9433de475e90229b88fd48d3c3db307eb944": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
-      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
     },
     "study/39s/sentence/f77a580d0f49c670e94e@f77a580d0f49c670e94eb0a3e307552aef9a3249e75ed9553a2fea28622597bb": {
       "source": "Hazzard 8e",
@@ -244702,12 +244432,6 @@
       "firstSix": "Procedures such as chest compression or",
       "sha256": "d62eb7eec02864817a7fd9b2e684fd6c7fe160e3b2c04f1a963f3a7a67101e4d"
     },
-    "study/39s/row/def72576cb36e66f1a5e@cb1b33ecfd336d48deb89b9558f08e4bf6d502c7a94785135f38956327c6e9d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "The water deficit can be estimated",
-      "sha256": "73c58fbe7ff5256c6d4a2d4af87c633dde126fe218b0ed4fc161ae878e9b680e"
-    },
     "study/39s/sentence/5f662fc2d9cfe21bcae2@5f662fc2d9cfe21bcae2330c07d816e8c4188b373e5fc0b718853b3290a30427": {
       "source": "Hazzard 8e",
       "locator": "p. 581",
@@ -244719,24 +244443,6 @@
       "locator": "p. 587",
       "firstSix": "For example a prevalence of between",
       "sha256": "e4851c1e466737d4f22dd797cf89cff43d0028bcce6e040d5de9b80444ef43be"
-    },
-    "study/39s/row/616450d6f1e9ffce9277@7f74e35cd67342d633a6537f9de7ce88312337452199fd82887e2ab5ae069f35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 589",
-      "firstSix": "A blood urea nitrogen BUN creatinine",
-      "sha256": "f703b69ef36e25d858a16ddefe5044429fa303d6ffcec3beeaa650d748cc074d"
-    },
-    "study/39s/row/64107b99268c18a37a86@907ed6fb65df489e76aa57e757d0b359548e9a932d44126e5959641a0fc7b070": {
-      "source": "Hazzard 8e",
-      "locator": "p. 589",
-      "firstSix": "A low urine sodium concentration of",
-      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
-    },
-    "study/39s/sentence/0943d1726d3a4fec6df2@0943d1726d3a4fec6df268a5b57b1cff51854fdbc38e83ae579dfd5d30c16a5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Hypovolemia is suggested by a low",
-      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701"
     },
     "study/39s/row/1ca56f532e0479d6150d@8def37c45ffbe2fda8563f501a59ef18d59b79fb0c805eafeedd739c883c2a5f": {
       "source": "Hazzard 8e",
@@ -464139,6 +463845,1924 @@
           "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
         }
       ]
+    },
+    "study/39s/row/317dc8efbf91a5db7601@317dc8efbf91a5db7601fd192c09b886640fd61702b10cac5d6a0b396a376d68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 584",
+          "firstSix": "For individuals in more severe hypothermia",
+          "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 583",
+          "firstSix": "However cardiopulmonary resuscitation may be required",
+          "sha256": "00d5946b92bb72760e166f7b6b8137d66adbe6521497e83d223aed4f8223fd01"
+        }
+      ]
+    },
+    "study/39s/sentence/aafc7577f1fc533c1ef8@aafc7577f1fc533c1ef8bbc27cce196a251d63070795a6f7fac066691ea06945": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "If the measurement of serum osmolality",
+      "sha256": "d6fb119823cc152c7d35ae7456f032c348a7d302388f861d7f7f5170b17be6d9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "Most clinical laboratories measure plasma Na",
+          "sha256": "fdcc8e43a3ca2341541a1b2cc729edb5417b379af5fac3501cbe92542f381875"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "This correction factor can be inaccurate",
+          "sha256": "37b735b4986b7ce82272e8b72889b4c748141541f43609e3caefe2369120a61f"
+        }
+      ]
+    },
+    "study/39s/sentence/66e59cd1e0152126f1ed@66e59cd1e0152126f1ed2d6dccbbe3dfac228672e7c7994648a7a26e3ad122ec": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "Fifth measure urine volume UV and",
+      "sha256": "009a526ad2f3e2557d5f67bf09274cea6c04e0e0768d9eca318462167cc881da",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "More rarely partial or complete central",
+          "sha256": "db97e446bab41d6732a5a8d8c08fa58af4d9c83dd09caafd423bd82cc50b08f8"
+        }
+      ]
+    },
+    "study/39s/sentence/daf33354d1e6c52982e8@daf33354d1e6c52982e8d2a625c23323dadd90a747953cb1aef7c278c3da0fb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 579",
+      "firstSix": "For example an infection involving the",
+      "sha256": "de98f0f3b0a06a9ee8b2927b986ab5b048faa1be527f5a9cba34f127f47483a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 579",
+          "firstSix": "The underlying urinary tract infection may",
+          "sha256": "91b0ed8bcc0619753f6add7aaf016d883b47a3e094283c7b74314edc74974ac0"
+        }
+      ]
+    },
+    "study/39s/row/f690a6294a6f463a38d0@f690a6294a6f463a38d00d56efcf8b094363495b90cca1f3af6ece86f4d8b5d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 581",
+      "firstSix": "HOMEOSTATIC CHALLENGE SELECTED BIOMARKERS UNDER BASAL",
+      "sha256": "2941f1c8701457110b69ed1bd7b1a6c28a813597fd1c9a0a41b743f923867757",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "While secretion of arginine vasopressin AVP",
+          "sha256": "dbb139fe4689b977485c7e7a6fa7e93f0818666c16304e089ddfb79248731afa"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "Moreover renal responsiveness to AVP may",
+          "sha256": "4ca7650fcd2aa14a3d21f487d47610e386bf7d50ada9adb3dab61e61b2061045"
+        }
+      ]
+    },
+    "study/39s/sentence/8c2152db8d364b5d6459@8c2152db8d364b5d64598f0ee772740355084cad24ab4640698df98e304a1491": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "A serum TSH is the initial",
+      "sha256": "3ac250eab9b26523457e290b1ca9b7b6361f2930d2b7bd3c9fdc67872886dfaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "TABLE 98-6 CAUSES OF HYPOTHYROIDISM IN",
+          "sha256": "0e1b807349bb2fd7fb25bc0bd470472c30726fb472183500193324f5b15a6a48"
+        }
+      ]
+    },
+    "study/39s/sentence/f6c420ada9a31d95325e@f6c420ada9a31d95325e28b1c7adb36a3a9aa25439f9983f86ad8a9d672e8be4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 578",
+      "firstSix": "To that end the term allostatic",
+      "sha256": "0b41b1bff0c4917be6f1e3da886f9ed8cc4530c0a65cee6d5c8120b66f69107c"
+    },
+    "study/39s/sentence/888bb6d4ff6b98a7a708@888bb6d4ff6b98a7a70840005c07346425c64e57e2ab1dbe6c236eb7c87b226e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 579",
+      "firstSix": "One of the primary goals of",
+      "sha256": "9ca9a260e8050e88120fa2972b3dc852c7145ee7d3ea82455f641b38e8277d09",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 576",
+          "firstSix": "Homeostenosis reflects a narrowing of the",
+          "sha256": "6920133e21586f93306d9267bb88ece497bd482e78844328c4710599c8531a9d"
+        }
+      ]
+    },
+    "study/39s/sentence/a380ede59bd97c0b5745@a380ede59bd97c0b5745e4a1df104f08cc994616940dbbce70f745d4368701be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Anticholinergic agents used for urge incontinence",
+      "sha256": "431cf8b5ba1d9b1ed2ecf304aa01788be272d9ca07fb2c61ca1a6fcd11c9040c"
+    },
+    "study/39s/sentence/3c136f5fab1150f58254@3c136f5fab1150f582544ff221a8a7d0c4415fe260525c0682555f8eff3b4166": {
+      "source": "Hazzard 8e",
+      "locator": "p. 590",
+      "firstSix": "Anticholinergic and Antidopaminergic Medications Anticholinergic While",
+      "sha256": "9f083fa8d347e8b333b956d796cd4fc0d8714ef066a42aeb75509d2534fba255",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 590",
+          "firstSix": "For example subjects with Alzheimer disease",
+          "sha256": "86b93d60701f02eecbea5a7cb58875dad963e60175821a1d6ce22a1f61381039"
+        }
+      ]
+    },
+    "study/39s/sentence/2ba33c054e931cd50481@2ba33c054e931cd50481a71dbf258e721027ac13a7f0c86c7cd79f84be3fb6bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "While ECG monitoring is necessary central",
+      "sha256": "b7cd36248f2727d422ab85ee08a01c83732e62d16a6ff1d020a22d248c323498"
+    },
+    "study/39s/sentence/71e53e8d3bbc4fe9bdc5@71e53e8d3bbc4fe9bdc51cba5b74aab0bdbc532bb75d14481bf3e0ed02205d6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Procedures such as chest compression or",
+      "sha256": "d62eb7eec02864817a7fd9b2e684fd6c7fe160e3b2c04f1a963f3a7a67101e4d"
+    },
+    "study/39s/sentence/af6814f79abdff174616@af6814f79abdff1746164a162d20ca7c5d34d93faf4a31ed91f7c7e4494b3212": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A blood urea nitrogen BUN creatinine",
+      "sha256": "f703b69ef36e25d858a16ddefe5044429fa303d6ffcec3beeaa650d748cc074d"
+    },
+    "study/39s/sentence/45cde2cfe944a4c481f1@45cde2cfe944a4c481f162d7687427d18b01336d9aeb7691956bff4332cc3355": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Pathophysiology While basal body temperature remains",
+      "sha256": "cdb1acf38fee641592d3d7f58320bd5ef8614d5de741d40d3ef955176e325c7e"
+    },
+    "study/39s/row/8dcab54351df82a76e97@d30d13285340f60108b118cd4e0685fb3cbb4d6560c4bd586952b1989af1e2c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 581",
+      "firstSix": "HOMEOSTATIC CHALLENGE SELECTED BIOMARKERS UNDER BASAL",
+      "sha256": "2941f1c8701457110b69ed1bd7b1a6c28a813597fd1c9a0a41b743f923867757",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "Bladder Filling and Bladder Outlet Obstruction",
+          "sha256": "d575ff11008b15679d69e76269f19ed8486c50572ba18bf3919c5afb542ea928"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "Normally during a compensatory phase bladder",
+          "sha256": "00da3a57a54983e298500fa0cad36433ceb653e465fad2eb03ae44dc70c84b53"
+        }
+      ]
+    },
+    "study/39s/row/61378c0659cdd4d015be@61378c0659cdd4d015be3f09a8181fd37eb7645705bd2f32ef64e69bc6a6f4f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 581",
+      "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
+      "sha256": "3551c00ad5f9effd7ebad53a4e01d1a58e1beb503fadc7a4f53fc4a1b625deb8"
+    },
+    "study/39s/row/381df35a34edcdfac4fd@381df35a34edcdfac4fdbabb3cff3225beb34cae024c589d49e83a019a3d8596": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "With aging body fat increases with",
+      "sha256": "77a5d8918eb501a7f4440a5fbe4b601f535c2cb893a50d3ed0c2bb2c640da77a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "As a result of these declines",
+          "sha256": "1e337df61c70d830cdd27991ac21e4cb2bdb9302098905abb461d835574660e4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "At the same time in most",
+          "sha256": "d5ea1ecf85a0248934afec8424635f37142e26e60bf852edbe3627249a2abdab"
+        }
+      ]
+    },
+    "study/39s/sentence/6b55a5942df4b219e0a5@6b55a5942df4b219e0a5f05a79dd5d6b6addfdaf607b3f804ee3e2a06bccfece": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "242 Essential criteria Effective serum osmolality",
+      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "If urine osmolality is 100 mOsm/kg",
+          "sha256": "6436b34e00fe4d31224364b0b6ffaa78063e99c53e1ec6bcd9f8a102bdc1612c"
+        }
+      ]
+    },
+    "study/39s/sentence/aa229c730cf891bdf72f@aa229c730cf891bdf72f3ce2418e7b44a681da810fc57f3d6a0f364ccc4d1397": {
+      "source": "Harrison 22e",
+      "locator": "p. 3771",
+      "firstSix": "Hypothermia obscures most of the symptoms",
+      "sha256": "0a28e865b58bdf8d95c30b89634d8ebc5e6044b967af064854af330293946ce2"
+    },
+    "study/39s/sentence/f1fafae2310ef288d214@f1fafae2310ef288d214a0e23e4be5a0cd5ea49907e3139ffbf13a7966dcdb28": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "We suggest immediate treatment with a",
+      "sha256": "2da5d59bbfd0c2ea3d387cedce60716ae37d5a5e359eb837d22cbdc3100af299",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Severity Symptom Moderately severe Nausea without",
+          "sha256": "a7926c6db6b8cdb24d102dffafcb6f7c4cd410364191d093c1fcf214f079d236"
+        }
+      ]
+    },
+    "study/39s/sentence/acf58da66c3c8824ccd9@acf58da66c3c8824ccd948b1285580f4932c13169fd49e82873c752da17f36c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "ECLS options Table 477-3 should be",
+      "sha256": "42e3a2d5856b43fccc2e6238d301e6331a5317f4a4df874a30f084c448f01003"
+    },
+    "study/39s/sentence/cab07fdd1346c7566bb1@cab07fdd1346c7566bb186443063d486f567f1e08d505f881a1edc7892295b21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Most instances of hyponatremia are mild",
+      "sha256": "c92019efbaf0888e1370284ca3a71e956c292b99ca37479a1ea139c86cb2dac6"
+    },
+    "study/39s/sentence/6800875c6e917221e027@6800875c6e917221e027f369f6a998e31357840e0b602b669b4d1a95fcd4a7e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 581",
+      "firstSix": "Second most of the changes reported",
+      "sha256": "f4c6bbe49f6559447ff220d68cc35e269776ce7157abe2fb2aef1aadd7adbe0d"
+    },
+    "study/39s/sentence/ede2f97ace0e3f0a8dc9@ede2f97ace0e3f0a8dc93f26844466f6d50c27288e1f728e9825fc886c73c016": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Anticholinergic agents used for urge incontinence",
+      "sha256": "431cf8b5ba1d9b1ed2ecf304aa01788be272d9ca07fb2c61ca1a6fcd11c9040c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 585",
+          "firstSix": "Finally neuroleptic medications have been associated",
+          "sha256": "f68a6534b6682b3c74ab22f2e19c4e50f7f7adb5362feafaddd8cec77fa45ce8"
+        }
+      ]
+    },
+    "study/39s/sentence/abd76ed42e6bf5df15ef@abd76ed42e6bf5df15ef85c50c550f2163575256b54ae37fcfa1f2f5d4467865": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
+      "sha256": "54559e54981e70bd42b8cfb9e704a278a9b8c0cdc494ab3b49ec0966d092afb8"
+    },
+    "study/39s/sentence/d139a70ce0dc192a1501@d139a70ce0dc192a15010142dade39049796511084daeb5555ffe8731c1ce153": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "With immobilization muscle mass can be",
+      "sha256": "9ad4b32452095c0d1e4169dd64aa018f56cb01f2d7ab82d0546b0865d8b184f8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 590",
+          "firstSix": "of up to 5 a week",
+          "sha256": "6dc77697980f01a63f2f5495442b90e954d3bf9fe1bc987542484d31eda689fb"
+        }
+      ]
+    },
+    "study/39s/sentence/88c7625439cc47f96e49@88c7625439cc47f96e490d0c26f6a3f7058f164d26a5bf3de89dda8e6d16f2fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 590",
+      "firstSix": "In many cases early or preclinical",
+      "sha256": "79d83e9dbc5a57c6264f91f2ecc428060415f24772ea27e49e344b3a1656c93f"
+    },
+    "study/39s/sentence/0fb92eef5ec5b9965a92@0fb92eef5ec5b9965a928592158a0337b2757b265d1a8548fc018ed6fbfc2058": {
+      "source": "Hazzard 8e",
+      "locator": "p. 590",
+      "firstSix": "Strategies which can diminish the impact",
+      "sha256": "8be93f2fde0c692a1f1f2afcb62ac1beefee68dcc7c564cd9c671b460eac7301"
+    },
+    "study/39s/sentence/6c04521eed9786c43a11@6c04521eed9786c43a11c0a9cd452a9319ae58e2900a570336279b253b110ec9": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "בבדיקה גופנית ללא סימני אגירת נוזלים",
+      "sha256": "28b09c5109524a921c4154e884d50dcc0b446430c5a0097a9664f6022570fe5c",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "מטופלת תרופתית ב CIPRALEX ECITRALOPAM ASPIRIN",
+          "sha256": "10b20f36dcaba4f104cdb0bba236801462558baec44e0ab1c3bfa65d9609e421"
+        },
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "שתיה מרובה 88",
+          "sha256": "940857cc12dd948bab3b9d9ffd13ec1f0a54bbccd11b2b36a360f993572ad706"
+        }
+      ]
+    },
+    "study/39s/sentence/0c36d2f6fbaa0a7230df@0c36d2f6fbaa0a7230df63f245dd64e6eefa9551ec0a3569c2e080cead3e0fe4": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "בת93 אובחנה עם היפותרמיה 32 מעלות",
+      "sha256": "62cbae48765d38371f620d68b6dd0aa82118fda3ac9f02baa420d0a2e17f8ee6",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "ירידה ביכולת יצירת חום במנגנון צמרמורתShivering",
+          "sha256": "230bc0360e903ee69b96cd4fd49136029a1221950e329852cfdd5528f7248290"
+        },
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ב",
+          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
+        }
+      ]
+    },
+    "study/39s/sentence/98701ef653dd64dc1cf2@98701ef653dd64dc1cf2d927c46133d884396d0b64073855d74df03e5ab097d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Overly rapid correction of hyponatremia 8-10",
+      "sha256": "c0ccdfbd4d8ee4668c1836ad9c27c1e2577fbf7d233af00ff3ef33e67f0b5633",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "However even appropriately slow correction can",
+          "sha256": "6d19b0b9fb74ee5877016a4486a443d4ea74bf70834b40bb6dc0817ce0b09f20"
+        }
+      ]
+    },
+    "study/39s/sentence/1a040ef887c3c1ae6a5a@1a040ef887c3c1ae6a5a0bbea632d94773b476912c82501a4da1cd5a74712f58": {
+      "source": "guidelines/FDA-fludrocortisone-adverse-reactions-2026-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "ADVERSE REACTIONS Most adverse reactions are",
+      "sha256": "2d576c9f86f8b8a242adfcd6d2891c1dabe58f5750ec56168c3e89ef60eeef0f"
+    },
+    "study/39s/row/7bcb115ed44f04b4b09d@704f0df7ba7cc0766ef2805c88f9a5bc977c55b7dbb3db6f338884e269affc35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
+      "sha256": "6fcef90ba1bb86d0fe660e37907be62a31ca0861ffdb603a9412027918e0700f"
+    },
+    "study/39s/sentence/51977ded9b591b73b3d7@51977ded9b591b73b3d7ecf33e370f861972d07b7c099b9a7c5d39e316dd3998": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "In moderate or profound hyponatraemia we",
+      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "In moderate or profound hyponatraemia we",
+          "sha256": "f8f703456c6c0505f09534c52e8c2c994e5195dde7bab9238860a99983998b52"
+        },
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "We define mild hyponatraemia as a",
+          "sha256": "48bb03d61e5ae4169d6564f19e0c25ed2ce0a9b872e12b3deda532759c522a74"
+        }
+      ]
+    },
+    "study/39s/sentence/08175a16eb3c7c77a809@08175a16eb3c7c77a8091cc771c153bc5b7a2a8d99dc5b923fe4ef1589560e08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "For example while meal ingestion induces",
+      "sha256": "e012ed904e2e369cd8edc94ac16eff933fc5b6e2edf3cea3f3ce0419441117d1"
+    },
+    "study/39s/sentence/091a532ea40a107fe9c8@091a532ea40a107fe9c8933540cab3a58edb4ba1850794011103e2ed3d774be2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "At the same time in most",
+      "sha256": "d5ea1ecf85a0248934afec8424635f37142e26e60bf852edbe3627249a2abdab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "With aging body fat increases with",
+          "sha256": "77a5d8918eb501a7f4440a5fbe4b601f535c2cb893a50d3ed0c2bb2c640da77a"
+        }
+      ]
+    },
+    "study/39s/sentence/84341be70f6a29a43a4e@84341be70f6a29a43a4e270543b847ca2b260c1100c350ed992ca431fd1496a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "This translates into adding 2.4 mmol/l",
+          "sha256": "03b7958e345a62750d9ada2bf8eeb53097f1f5ecfaa3b6948094cae86dcce8ce"
+        }
+      ]
+    },
+    "study/39s/sentence/2c21a1465e6f171818ed@2c21a1465e6f171818edacd8d8006744296fa7c0b64d8075b120d2bfd366e870": {
+      "source": "Harrison 22e",
+      "locator": "p. 3774",
+      "firstSix": "Although there is no single specific",
+      "sha256": "1d2921894cdd9fb57ec8947c5839a8e8b0ead17a7de4108eaa83f7ebd5bcae28"
+    },
+    "study/39s/sentence/c4888bbe61994c001ef5@c4888bbe61994c001ef591a6f02c969ae94dbef6b9f9c7145cb306466e6bac60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "As for hyponatremia correction of hypernatremia",
+      "sha256": "a567295cdb8f57f79bc2660997a03d5e4543e5c7c21306fae981fb02ab7177a1"
+    },
+    "study/39s/sentence/063fa9fe3ede52bd0389@063fa9fe3ede52bd0389036d43e5b11af88afb9f7efc2def955e310c42b85636": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Relevant mechanisms include a decreased sensation",
+      "sha256": "0ec666ac21fe4eb894e3993da6d0dd70350ba571d9abc9efbd75432a34279b6c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 583",
+          "firstSix": "Challenging the diagnosis is the nonspecific",
+          "sha256": "b50d6c61398613ef5a80c2e654008789c61ff63bdb20d32904f44357dd13245a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 582",
+          "firstSix": "As a result already compromised compensatory",
+          "sha256": "62b7212ef204fd0aebdc5913f008eeded25b1b699eb66e5f089e5300cdd420ca"
+        }
+      ]
+    },
+    "study/39s/sentence/db06ca41367d355002b9@db06ca41367d355002b9e977b5fa23856dabab2e85918e70c07356ec1d037631": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Relevant mechanisms include a decreased sensation",
+      "sha256": "0ec666ac21fe4eb894e3993da6d0dd70350ba571d9abc9efbd75432a34279b6c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 583",
+          "firstSix": "Challenging the diagnosis is the nonspecific",
+          "sha256": "b50d6c61398613ef5a80c2e654008789c61ff63bdb20d32904f44357dd13245a"
+        }
+      ]
+    },
+    "study/39s/row/808ff0269c212c477148@808ff0269c212c4771480dd5c47a464c436d622aaf02f6b6af1bbbfc61fb25d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 581",
+      "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
+      "sha256": "3551c00ad5f9effd7ebad53a4e01d1a58e1beb503fadc7a4f53fc4a1b625deb8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 584",
+          "firstSix": "Sweating responses to thermal pharmacologic and",
+          "sha256": "41a57cece4befc041e953a1ff7046ed9253b4adaf47c2ae8c596ef1bc9b19b0f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 584",
+          "firstSix": "Moreover older adults require higher body",
+          "sha256": "a704bc3bb0e2b3a7e0269aed223001c269cf69e2082eb96bc30556b8696966fd"
+        }
+      ]
+    },
+    "study/39s/sentence/3d48c0d339953ba6482c@3d48c0d339953ba6482ca6f1b6c7c59ed48fd637452ef0b26615f047e85c3d27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Frank heatstroke is defined clinically as",
+      "sha256": "b80833f7317bfd47b087fbc7ea7538c7135a2e5700251eaf0586509a1bb28943",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 585",
+          "firstSix": "TABLE 39-5 CLINICAL FEATURES OF HYPERTHERMIA",
+          "sha256": "150462b1ef5e7f867caf53d6358b6ab6bd917d401508c034abf8ba0ec6532fc1"
+        }
+      ]
+    },
+    "study/39s/sentence/812465b7c0bc6442fa87@812465b7c0bc6442fa87eaa78b42631d64df168de2ba9ca283629e3e041e6e64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the cardiovascular status is in",
+      "sha256": "a5c81d7856de6c8483e32c88b246e84e5ba931fbd64da002f439fd6b4284af2f"
+    },
+    "study/39s/sentence/6d63ecd119252b80efa0@6d63ecd119252b80efa0669a686ec558dcdc124288b7cc4459308ce48e81fde5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "Homeostenosis reflects a narrowing of the",
+      "sha256": "6920133e21586f93306d9267bb88ece497bd482e78844328c4710599c8531a9d",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "ירידה הדרגתית בטווח התקין של התפקוד",
+          "sha256": "53a899e002852d520e63ed7cb139a6c646f61a40007503bd4a26d4910c1029b3"
+        }
+      ]
+    },
+    "study/39s/row/a807de366352d9faf271@a807de366352d9faf2712ea4160ee01415692fa3725bde292080cff6b73467b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "In contrast the renin response to",
+      "sha256": "7734fba6851a726602c6646b7d0178957086e05a59c7b3530779404e0f30a6af",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "Interestingly despite the overall tendency for",
+          "sha256": "ce6eb848888a8342698b5c4e4c31809aa4f397104fd91c4720cec394def9fd22"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "These alterations in hormone balance would",
+          "sha256": "2c8a379a83addee911dcbbef0db7ff8b4cab6f4fae2bb5d4c46b7c1810bb5557"
+        }
+      ]
+    },
+    "study/39s/row/7bcb115ed44f04b4b09d@0f420820609c822240c90f67b667137a40f3152a8e3f268137d3e55fd173420b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypervolemic hyponatremia is suggested by the",
+      "sha256": "43517991d32fa8612b8a4f8123e9665a6b3ca94d1e8e79c6594c9967699fc2b0"
+    },
+    "study/39s/row/e0ed528b4eaae000f89b@e0ed528b4eaae000f89bc2938942373d440b57b22925c40e5c6d13cff35e7a1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 581",
+      "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
+      "sha256": "3551c00ad5f9effd7ebad53a4e01d1a58e1beb503fadc7a4f53fc4a1b625deb8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "In contrast most healthy older adults",
+          "sha256": "28f435f2cbff61cba6c526e2ae7e97a989d30681cab973c432a41921b66d4662"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "Nevertheless diabetes malnutrition medications as well",
+          "sha256": "88c384eb4734c3b716844c0af5171457196363598d4362eb5495ce24bc35f19e"
+        }
+      ]
+    },
+    "study/39s/row/13d5cb415735cfb9ed81@13d5cb415735cfb9ed81419426d096b1aeb480fb82b4c96568c289d709659c5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the cardiovascular status is in",
+      "sha256": "a5c81d7856de6c8483e32c88b246e84e5ba931fbd64da002f439fd6b4284af2f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "Once the volume status is established",
+          "sha256": "ae9db2459204a684235bf0e48a4e6d1d705a85d2edbf700d27e89430474d2d0a"
+        }
+      ]
+    },
+    "study/39s/sentence/7b1487c3dce7ebb5cb15@7b1487c3dce7ebb5cb152c5a69fff239c95fcbdce0cf11f3bb3cfe25db1e5905": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Patients with reduced circulating volume Advice",
+      "sha256": "3de7ffedfa26f103dd57348569b36ff25b7a7f54add16fb201f8654ba7878abf",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "If urine output suddenly increases we",
+          "sha256": "c47e399e89328ef5711e0831399ebc4314194c5089c32fbb0cbf089785ffadfa"
+        },
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "If vasopressin activity is suddenly suppressed",
+          "sha256": "4a3bb3d03337a376c39c251bbb69461533af929ef0803f30627b911e8a3db43b"
+        }
+      ]
+    },
+    "study/39s/sentence/6b71076402f9b7baaf51@6b71076402f9b7baaf51530aea635cf3590a81b1ac2f473706e1a7b1161db95b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
+      "sha256": "54559e54981e70bd42b8cfb9e704a278a9b8c0cdc494ab3b49ec0966d092afb8"
+    },
+    "study/39s/sentence/04f4e083e74c237f75fb@04f4e083e74c237f75fb94594d2ceb87c149886d944153e93c44915b9e16267a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3775",
+      "firstSix": "The safety of immersion cooling is",
+      "sha256": "04265e7ef07d0bd2065992574e3133e41ac7f41a71539e963c2e53bea3d70395"
+    },
+    "study/39s/sentence/0503b5606fb561a63b53@0503b5606fb561a63b53c4c6a71187654981ef2050e437a87a7b5ed089758bc4": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The rate of correction should be",
+      "sha256": "93c27935b19ef363ba19b0a93d6ab0c2bf42211ece62d058b0a1b57e3d5d9b53",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 587",
+          "firstSix": "The goal for treatment is to",
+          "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
+        }
+      ]
+    },
+    "study/39s/sentence/ef140d02d76ab7172ee0@ef140d02d76ab7172ee0e6a72fdd86a6b545d77272f6cd9258cc1d064ec355f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 579",
+      "firstSix": "For example the coexistence of congestive",
+      "sha256": "f76e34e64851f2b579b5ca9b379d3700ae2a54dc4e6e7b59b64859b3877163d6"
+    },
+    "study/39s/sentence/9def26a29cd7c08c47b1@9def26a29cd7c08c47b1bc6cea06e1fa8906e3fd73c30ddd7d2202868c199325": {
+      "source": "Harrison 22e",
+      "locator": "p. 3774",
+      "firstSix": "E HEAT EXHAUSTION The physiologic hallmarks",
+      "sha256": "99d17246199fb3b2c89aa83d6fe4c47277bc4bd6287054dc80fbb1e596860f4a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3774",
+          "firstSix": "Some patients with heat exhaustion develop",
+          "sha256": "80091bb0e8553e88c56c6a3c528e04e267252590843285785c7f6058bac719f5"
+        }
+      ]
+    },
+    "study/39s/sentence/046e2e9be2fad61a687c@046e2e9be2fad61a687c2f86dd02e30f9c8e9964235bcaf3dc58fa8be49fcbd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1566",
+      "firstSix": "Older patients with type 2 diabetes",
+      "sha256": "89f04ee7565fab3d2851b1c6615f928f7c53d0012c5c08f78f2080d195d2e877",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1566",
+          "firstSix": "The classical clinical hallmarks of diabetes",
+          "sha256": "4e1268e9befdc793bc3fb9861d2b50d48b41035d461c02714d8eda57841b2f3b"
+        }
+      ]
+    },
+    "study/39s/sentence/dfc009d63dccca6417e1@dfc009d63dccca6417e1d3712ada8394968a8ed6a7e00e89e5989c9ba1bff246": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "Clinicians need to have a high",
+      "sha256": "a8955ca292a59b61ea1cc6e429a1ea400746f756e68ab5efc109b9213df9000e"
+    },
+    "study/39s/sentence/def22a5b8c19d67509ae@def22a5b8c19d67509ae4bbadccde3517b4aa3981d6baf527888f7d671d7838b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "Insulin is ineffective at temperatures below",
+      "sha256": "5185f4ea1fce4ac13597a181b0645997c97b1e6493cc6044f7288954fdfc77e0"
+    },
+    "study/39s/sentence/57bdb276f2d054d8a92e@57bdb276f2d054d8a92eeb59d87ec7f85de57540593a68312c74f14dcbee61ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 578",
+      "firstSix": "From a resilience perspective this means",
+      "sha256": "10fa6f49b35b9b4537e6995eba3631e53c312a5f226812a6fada05bb772a0302"
+    },
+    "study/39s/sentence/6d68ef20791b5ae3ef8e@6d68ef20791b5ae3ef8e915eb1b300fad8bddfcda5b7f6ae2b4ac444c3ba729b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
+      "sha256": "6fcef90ba1bb86d0fe660e37907be62a31ca0861ffdb603a9412027918e0700f"
+    },
+    "study/39s/sentence/b0d057479dedb35d57bd@b0d057479dedb35d57bd1e27276ccefef4fe998df69c300df8ad6ab0d85fc094": {
+      "source": "Harrison 22e",
+      "locator": "p. 3016",
+      "firstSix": "Primary deficiency of AVP secretion was",
+      "sha256": "a48d5add3eacb2dcdafa6fce88438ee0f3324bf9652cf301e7e60b8a06e02df5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3016",
+          "firstSix": "Renal insensitivity to the antidiuretic action",
+          "sha256": "477d8137870e40e6f928c4a01f470e0c89a90dcb35276f162db0c1294fc5ed09"
+        }
+      ]
+    },
+    "study/39s/sentence/554a366eb20d90ed6d8c@554a366eb20d90ed6d8c367ff177eb44df55d8cf07e02f6f96170c002c7c9f59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 580",
+      "firstSix": "Even healthy older adults may exhibit",
+      "sha256": "f6e47adb8684b6ced82624b5424c2823fb9231f42b7aa7cb28df27590d939281"
+    },
+    "study/39s/sentence/0ed0b1d45af690dbd2c5@0ed0b1d45af690dbd2c5c469650144175128c83d26acee3cb27386a4d779f66c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1566",
+      "firstSix": "Other older patients may present with",
+      "sha256": "d90329508a8aa6e74b58cdf796a358a641b0cad1526b1b185cb1d2ef66ee1dfc"
+    },
+    "study/39s/sentence/62dfa2e53b39ece82f1b@62dfa2e53b39ece82f1b10b59fa301c9365d02915af75cbcb7c74fd09d43f833": {
+      "source": "Hazzard 8e",
+      "locator": "p. 575",
+      "firstSix": "Walter Bradford Cannon 1871 1945 OVERVIEW",
+      "sha256": "b74831e368211c6893ffffa66050c6ff7abc8799caaaa95f1598eeeaa07e3766"
+    },
+    "study/39s/sentence/de4b6d0f1e0bb3df96be@de4b6d0f1e0bb3df96beadeadf34972252e6597e5ff0a9702db9946f05dc6b19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "There may be decreased synthesis and",
+      "sha256": "400f509138a64b17f91a1c444b742351d7e1207535e06b55dc58d96bf91e8448"
+    },
+    "study/39s/sentence/ff256c9984806ca98af9@ff256c9984806ca98af97b91764ffe43c06b0caca282e35e498221df95681038": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "General Support Severe hypothermia is associated",
+      "sha256": "7b0f1e3faf5a8a75a3d6419afbbe05bf6c7866f7fd0243ad9abe51cd4efea2e7"
+    },
+    "study/39s/sentence/43817c61e5632cac0508@43817c61e5632cac050871d3acabdc2674685372cbc32f0e46750c1bac7916a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Decreases in lean body mass with",
+      "sha256": "8f2a42230e8acfaacbca76b0bc6de2322125abb3b96056949bac35f8ff8b2a8a"
+    },
+    "study/39s/sentence/ce309f657893064157bc@ce309f657893064157bcc8e521664f7183ee2a0ca0818400a0b377f67744fec3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Older individuals with reduced thirst sensation",
+      "sha256": "b06e64025fb0c8096e56c93ecee575b6abedc063e843dda7a7f174ebe1c10372",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "One common clinical scenario associated with",
+          "sha256": "826b0afdbb4eb3d82d594d7f211c678a98673d867822c0f185f4820c70ca00ff"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "Other situations include severe diarrhea leading",
+          "sha256": "ed6c4a75f242bb3e76157c3fb12e5ec3170708ec104d57a1ea400b670e6b0382"
+        }
+      ]
+    },
+    "study/39s/row/21530115fe6873350bca@0f1098e0151c215281a2d1daf1bcd2f28f2d02d4bb4335a835030e3aa1c45cc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
+      "sha256": "6fcef90ba1bb86d0fe660e37907be62a31ca0861ffdb603a9412027918e0700f"
+    },
+    "study/39s/sentence/2df9b0ef92c5e6933df9@2df9b0ef92c5e6933df9ba855fb760d594accef4300dba0e5a61a58132f0c611": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A blood urea nitrogen BUN creatinine",
+      "sha256": "f703b69ef36e25d858a16ddefe5044429fa303d6ffcec3beeaa650d748cc074d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "Conversely poor protein intake could result",
+          "sha256": "daf71be9247054848b7c27a4bc07e749e027f2e03114d77a525d2fb8d15990e9"
+        }
+      ]
+    },
+    "study/39s/row/21530115fe6873350bca@e8ac26bf1087175061356b351764df9aa81037b6eb73b75700ad6b53559697ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemia is suggested by a low",
+      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "Therefore the urine Na concentration is",
+          "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
+        }
+      ]
+    },
+    "study/39s/sentence/2405a6ad491af2724d4d@2405a6ad491af2724d4d35d0237575024fbaec76379945434c84d5c44a525ea6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
+      "sha256": "6fcef90ba1bb86d0fe660e37907be62a31ca0861ffdb603a9412027918e0700f"
+    },
+    "study/39s/sentence/2b2422874b9f2e0fed98@2b2422874b9f2e0fed985d47fdc6034667b00e261d4d6d6aa0fdbdfb28888f41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Finally individuals who present with hypothermia",
+      "sha256": "52d09b25b3b3181c98ea6c82f0df90b08a24c381215f85f9b16c12e6c41f022b"
+    },
+    "study/39s/sentence/3823084a85ea3d3aa8b7@3823084a85ea3d3aa8b7d245308580bcb89a7346db307a9858515bea50f3ac4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Unexplained Syncope While evaluating unexplained syncope",
+      "sha256": "bad39242804bd7b6cae021d024ef8c4fbce131b4d9185997dc8435b625fd44ad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "Although patients often spend several days",
+          "sha256": "98d7b793e8f49531b099973a087a8841d994bafcc557dc10a6680b653caaa8aa"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 668",
+          "firstSix": "Postprandial hypotension PPH PPH an often",
+          "sha256": "2a7e3640a9da0668a4bf114b41ca4448a36ee6dad8c276523df112cc5fe206fd"
+        }
+      ]
+    },
+    "study/39s/sentence/affa00459a5aaf3509b1@affa00459a5aaf3509b110524dd0af2ac2fa06bef876e6ffc9070b8ac842dc3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 584",
+          "firstSix": "For patients who are only mildly",
+          "sha256": "247a6461f98bafda32dcf0906b6ae349762b4361a994f26310d1ffd863d0f130"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 584",
+          "firstSix": "For individuals in more severe hypothermia",
+          "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
+        }
+      ]
+    },
+    "study/39s/sentence/4b666668e58b4dc3cb6b@4b666668e58b4dc3cb6b2e266199e2e3cef6193dac07134f10684c98c4cfafce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Medications that may contribute to volume",
+      "sha256": "0225ecef98cc001997d1037946f1f22c3861ab6d1d227a0156ec257c4dd16885"
+    },
+    "study/39s/row/e65a58e9ce957ae0adca@1d62d59f3d2f02ba8fc203555bce1a498da1a10f2116fe0aeb5c9fc74522c5cb": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "242 Essential criteria Effective serum osmolality",
+      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
+    },
+    "study/39s/sentence/cabe5bf7f03f98489a31@cabe5bf7f03f98489a31eb2a0ce29c890dd0ac60ab8b6a7b6de5f264142f2b64": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "Active rewarming is necessary under the",
+      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3"
+    },
+    "study/39s/sentence/2df9098eba0e85fffeb2@2df9098eba0e85fffeb237dffbeac2953c61459a1201ceabaa38e3b2e10749f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3775",
+      "firstSix": "Cool water 15 C 60 F",
+      "sha256": "fc35ac7e6b0d6cefebefed6e30cdcc0405b4ba69664f0241b5d36680021aab65",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3775",
+          "firstSix": "Cold packs applied to the neck",
+          "sha256": "10d31bb51bfdedc608a6e5be7a6f57c311cc0bfc568ff36174f45638460443ef"
+        }
+      ]
+    },
+    "study/39s/sentence/0fdda0416e658ab9f367@0fdda0416e658ab9f367bce636fd9fb487c911be8a36949864c108be749ec817": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "Thoracostomy tubes should not be placed",
+      "sha256": "d39fe7407e80c088dcb1e04e7b401f8fbdf66d8f097d9dd601dc7e81cbaf46e9"
+    },
+    "study/39s/sentence/188b34a96d4f3c3854fb@188b34a96d4f3c3854fbcc9a05ffde1f9cf9f804397dbe33075bcd8f0b3e43a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "Diminished physiological reserve Physiological reserves blue",
+      "sha256": "9bca96279e812dfd1cea09b585bec808e911880a6e5c6c9ef9687b2ca74674ee"
+    },
+    "study/39s/sentence/20965aebba1508ddcac4@20965aebba1508ddcac4c9b83a5a410c3e4649c83e71dc9c582347d10c231476": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "Diminished physiological reserve Physiological reserves blue",
+      "sha256": "9bca96279e812dfd1cea09b585bec808e911880a6e5c6c9ef9687b2ca74674ee"
+    },
+    "study/39s/sentence/e3fe8b05668c7e6b5a74@e3fe8b05668c7e6b5a74e3c460a2ff85305d0d31b06a5c25ec7f5b5df4fc0901": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "Decreased resilience Resilience represents the ability",
+      "sha256": "cdf50472e82540f0194a13385fc090a714da837a83dd71d30cfbc660e6bc56c8"
+    },
+    "study/39s/sentence/fbca6ca46fd5cd882efb@fbca6ca46fd5cd882efb289692d670e8bfa5e66347dbc995919c44c39327cf18": {
+      "source": "guidelines/PMC8744717-2021-accidental-hypothermia-update-fulltext.xml",
+      "locator": "section: 5.2. In-Hospital Treatment",
+      "firstSix": "If a patient fails to rewarm",
+      "sha256": "e6800c4cb6ab84cde0bef853ce4c13081da7d88032661c65c638db9fd65ddfd9",
+      "also": [
+        {
+          "source": "guidelines/PMC8744717-2021-accidental-hypothermia-update-fulltext.xml",
+          "locator": "section: 5.2. In-Hospital Treatment",
+          "firstSix": "Signs of failure to rewarm include",
+          "sha256": "d714bc39fc1023e46f016740a27767b9d00ae3bd46d87787703a93100c9f9729"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3770",
+          "firstSix": "Active external rewarming is best accomplished",
+          "sha256": "7229ec5eae0007f028d0e21e85a7615fbe3599ef120df74ef9eb158831de5955"
+        }
+      ]
+    },
+    "study/39s/sentence/db9d1e33721110f3aac7@db9d1e33721110f3aac7bfb6cb25f818b84847a6677f6b51a93ea190e38a3412": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Rhabdomyolysis disseminated intravascular coagulation and acute",
+      "sha256": "bdd588c4ac3d9d267d3558c49a98e0ab26846c2eff1ffedd1f850f05c360a24f"
+    },
+    "study/39s/sentence/49f58de8cf90361b5ec8@49f58de8cf90361b5ec8fbab240067cdf6df1411a3a339255b691470a9caca6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "The most common cause of hyponatremia",
+      "sha256": "8c64826b4d43c05499709598b9323f888714a30b23dcd23af97e3e26593fab4d"
+    },
+    "study/39s/row/e65a58e9ce957ae0adca@cc9a90351ce6c95aaac5c58594ffcb6433c3d5bbeccd0811b91fe3c2d8b030ec": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "242 Essential criteria Effective serum osmolality",
+      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
+    },
+    "study/39s/sentence/0097bc6a8c15c4f4e9e6@0097bc6a8c15c4f4e9e60efd355c4e52052779f77295bb5f751a8a0dc4ba6f85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "Serum sodium may also be low",
+      "sha256": "22d9db9c1f506c0562e6f8ecb049c6086fd281a403f5d5b2e57b3e72c3db3695",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "In these instances a measured serum",
+          "sha256": "f63e8fc10d000d0b056cb195d765ffbfdc3c0bbd3b81bb9a639104a948281624"
+        }
+      ]
+    },
+    "study/39s/sentence/95c55bc431ca27137079@95c55bc431ca27137079a8a47c15d8190bb3998136706617c5abeaeb81e8c523": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "As a result such patients require",
+      "sha256": "15078d2807a143e69ccc67002e418190bfabbc22438b4f118c48013241e57d61"
+    },
+    "study/39s/sentence/aa0da66c3f6f2275eef7@aa0da66c3f6f2275eef773ef89bedef38321ded93677c17ea28612d6403ae983": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "study/39s/sentence/4b3df11716564b70b2ab@4b3df11716564b70b2ab149aa46139a7fc73080cb8962e86b4660dd8cf23ee32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
+      "sha256": "54559e54981e70bd42b8cfb9e704a278a9b8c0cdc494ab3b49ec0966d092afb8"
+    },
+    "study/39s/sentence/bdf58933762897ed56e4@bdf58933762897ed56e407bd77243e72faf4ac4aa00a90895e7cfff4587ce766": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "In particular primary adrenal insufficiency or",
+      "sha256": "5da1b529481892194bfc5efb11f4f0aa49c030d48eb254e664504babf994acde",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "Frank hyperkalemia may be present but",
+          "sha256": "c266c240ec07bf1ce1cdfa07816ca48a4cae6db98b34f12a8c0e9b13bb4ae9b7"
+        }
+      ]
+    },
+    "study/39s/sentence/4a8863beeb4f5136a738@4a8863beeb4f5136a738bd48a0aa96fdb919e6e72e96fbe85937016338d74014": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "In moderate hyponatraemia we do not",
+      "sha256": "fa25ae50663e0ab07bb6dd0f31e6e0f3844fe3f6da5d87c63092bc950a8f5a3f",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "In profound hyponatraemia we recommend against",
+          "sha256": "e4e096fce8383cea0f89014b278e5a263c907c89adc938bf54557330c8a59c71"
+        }
+      ]
+    },
+    "study/39s/sentence/9911ee7834779add65dc@9911ee7834779add65dccca2b2a64a26faa262c7678145b58de65dd0de902243": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Frank hyperkalemia may be present but",
+      "sha256": "c266c240ec07bf1ce1cdfa07816ca48a4cae6db98b34f12a8c0e9b13bb4ae9b7"
+    },
+    "study/39s/sentence/748a470e4f104711ab12@748a470e4f104711ab120faf8055f487c02967550fda2fad4715fd60e8cb4fb7": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Therefore a key concept in sodium",
+      "sha256": "13d1246e63fc4bc96193c37274e0c365774dcc0099d55ce1d051a21934d17c75",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "In contrast abnormalities in sodium homeostasis",
+          "sha256": "dbc5b0be1d9a6462b5b6180d3476caa6398921a267c9158722dccb1055fdbac8"
+        }
+      ]
+    },
+    "study/39s/row/7bcb115ed44f04b4b09d@b8204e7fa31a55e27256ef3f77b4dca408a28d71327a3c4e2d400bba7c1bbdcc": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Urine sodium concentration can also be",
+      "sha256": "211b73542a262e6f7754be4ccff028c70e8b0c04298751bbbb05c0581cab9eef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 587",
+          "firstSix": "Hypervolemic individuals such as those with",
+          "sha256": "a07465e5e014179c76e34545a65834d823ea16836f546b7a122ec8eaff643b8b"
+        }
+      ]
+    },
+    "study/39s/sentence/51be77a08f8cae850329@51be77a08f8cae850329fc9dbb0b46782226cc585e55636d3df4fe4455b77f24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Medications that may contribute to volume",
+      "sha256": "0225ecef98cc001997d1037946f1f22c3861ab6d1d227a0156ec257c4dd16885",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "Even in the absence of heart",
+          "sha256": "1b2a9b67bb61d38aa5a41ca7251a0b984fd4fbe56c7ebe9edd37e333ef737793"
+        }
+      ]
+    },
+    "study/39s/sentence/f498764284a8e54ad7d6@f498764284a8e54ad7d678519d7a91341bb42aad649827a4ca78ef918ede53e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Medications that may contribute to volume",
+      "sha256": "0225ecef98cc001997d1037946f1f22c3861ab6d1d227a0156ec257c4dd16885",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1580",
+          "firstSix": "However they can cause fluid retention",
+          "sha256": "ea6d20e8f7e9794c659cf061b12b4d292f6f12ab3f3b784d213ce06abcad8839"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1580",
+          "firstSix": "This class of drugs appears to",
+          "sha256": "3bb9caa3830b7679d529e828d404c1723b8ad5c5aa77cfd70948c685803bc1d1"
+        }
+      ]
+    },
+    "study/39s/sentence/3c2f8cfab4adfb4c0ead@3c2f8cfab4adfb4c0eada7ebc11b6777bf17b55fcf9156f637500886d89ca4ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 587",
+          "firstSix": "The goal for treatment is to",
+          "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
+        }
+      ]
+    },
+    "study/39s/sentence/044de526c7dacc41dbe9@044de526c7dacc41dbe90fbb127ba556f79f34336f8aa6ff5309a8eebbf5d409": {
+      "source": "Hazzard 8e",
+      "locator": "p. 575",
+      "firstSix": "Given the importance of temperature and",
+      "sha256": "154e0f400e44d0fbef37a6cef67a3dde2c8486bfcfbd8f348e6cfe0b996e050e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 575",
+          "firstSix": "Describe the impact of aging on",
+          "sha256": "d4deaf74f2c3da480c3cfd18b9491477cdbfe2aab9c4624c1ab285e8197a8f83"
+        }
+      ]
+    },
+    "study/39s/sentence/72f38bcbdba0fd056487@72f38bcbdba0fd05648743e2a6e5bc3f6de7415865c4d9866aa686526eb22d74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "When administering thyroid hormone for suspected",
+      "sha256": "4099d95966d9b6c327ba4ffb0b66d650fdaf0f470e758832815c103cf8b8c289"
+    },
+    "study/39s/sentence/5a50edc60731329aa4ae@5a50edc60731329aa4ae848b5294bf80b6270786c6532baef3b58521ee84122e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Laboratory findings suggestive of volume depletion",
+      "sha256": "dd35e4246363b0bcad477e6e1541dce807e96bd4d2094e462e47e0076844c84b"
+    },
+    "study/39s/sentence/3f1129c0c585a1885710@3f1129c0c585a1885710b4e04e8ee0e48ced5dda6d421cdc5b1869f41855efee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Immediate on-site management must include removal",
+      "sha256": "ccd317e9cc369c6f92cfb2d3815c5c349aeea60e3feefc3fef4cf5dd3f1d1172"
+    },
+    "study/39s/sentence/ab499d1092023bf48d6d@ab499d1092023bf48d6d21dbe3e5b843af5b506d82e60e83ff0501d1659b843e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A low urine sodium concentration of",
+      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
+    },
+    "study/39s/sentence/89bd7f7ffe76a08f5f50@89bd7f7ffe76a08f5f50e01e706f1f0ca2b6c3533e9533c5ebea636e00716315": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "Active external rewarming is best accomplished",
+      "sha256": "7229ec5eae0007f028d0e21e85a7615fbe3599ef120df74ef9eb158831de5955",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3770",
+          "firstSix": "Truncal heat application reduces the risk",
+          "sha256": "cc875f23899f3eb536d437b6abbb50c8396a434e24b3e62225d29c20631423bf"
+        }
+      ]
+    },
+    "study/39s/sentence/c8001109ee56f78bed6a@c8001109ee56f78bed6a6c9117b09c4d6fa3f1c8b89408e880810973d0d9a335": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "Volume depletion as well as hypoxemia",
+      "sha256": "41151dc15091cde6fc7f33aed8855d2ce973b6e42f4832c9ab24143d9311f74c",
+      "also": [
+        {
+          "source": "guidelines/PMC8744717-2021-accidental-hypothermia-update-fulltext.xml",
+          "locator": "section: 5.2. In-Hospital Treatment",
+          "firstSix": "During rewarming hypothermia-induced vasoconstriction that previously",
+          "sha256": "03ddcf2a8335a952b6f5bb83c19c9180175637041167f98919a3f3c57c6d0321"
+        },
+        {
+          "source": "guidelines/PMC8744717-2021-accidental-hypothermia-update-fulltext.xml",
+          "locator": "section: 5.2. In-Hospital Treatment",
+          "firstSix": "Volume should be replaced to avoid",
+          "sha256": "d0359c97996b6871857ccd8df8a72197c968d5811d79083a28193c4a3f16d86a"
+        }
+      ]
+    },
+    "study/39s/sentence/3dcd3fbb502ceed3447f@3dcd3fbb502ceed3447f22094beb11ed5bea10e45841a8ec42f16e4600b4bc7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "When a stressor or a combination",
+      "sha256": "11aa85c06e5cdbbbd31f4cacd24a2a919d2be04e5c55107685c45b7cdc48ffd5"
+    },
+    "study/39s/sentence/08d9e63de342a526e3f6@08d9e63de342a526e3f613c25be2ff7547ce7af1c07a03fbbab2dec5c43d5c59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Pathophysiology While basal body temperature remains",
+      "sha256": "cdb1acf38fee641592d3d7f58320bd5ef8614d5de741d40d3ef955176e325c7e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 582",
+          "firstSix": "Relevant mechanisms include a decreased sensation",
+          "sha256": "0ec666ac21fe4eb894e3993da6d0dd70350ba571d9abc9efbd75432a34279b6c"
+        }
+      ]
+    },
+    "study/39s/row/21530115fe6873350bca@c2dae54c1407ccd3576781024c31ba7c5a602d4c46b85cc62b023c40b91ef50f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemic individuals will respond to 0.9",
+      "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
+    },
+    "study/39s/row/7bcb115ed44f04b4b09d@f0fb39125a1735019759eb28a4ea5d3f1bc25f13fa0da0ec4402beff9acd23b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypervolemic individuals such as those with",
+      "sha256": "a07465e5e014179c76e34545a65834d823ea16836f546b7a122ec8eaff643b8b"
+    },
+    "study/39s/row/e65a58e9ce957ae0adca@616112284d42d51cc8fe0fbaab09b02b2f9b58314b8ed50f213890b64187c963": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "First the presence and/or severity of",
+      "sha256": "f24f40e77b483a95f36986c307a4b25c8610f4cfdab5fb02b08266796eea1de0"
+    },
+    "study/39s/row/8dcab54351df82a76e97@8c860d1805e7e7aa197e607f4d533fdeefafd85a940b472cef0ec0859ad33333": {
+      "source": "Hazzard 8e",
+      "locator": "p. 581",
+      "firstSix": "HOMEOSTATIC CHALLENGE SELECTED BIOMARKERS UNDER BASAL",
+      "sha256": "2941f1c8701457110b69ed1bd7b1a6c28a813597fd1c9a0a41b743f923867757",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "During a subsequent decompensation phase the",
+          "sha256": "c0acbec3924c0cd1ccf8585ad1295a701477dbbedaf5b8c562c64ebaee2efa74"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "Aging appears to increase the likelihood",
+          "sha256": "01e878ef9776f02df5a4405868561c72db9c5049bb5dcbff6c722fb42277f2b0"
+        }
+      ]
+    },
+    "study/39s/sentence/2c7b38efcade8e70c4ca@2c7b38efcade8e70c4ca8f117e112e999e5f3c07fbf5e21f7867858d364f5ab4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "The goal for treatment is to",
+      "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 587",
+          "firstSix": "Severe symptomatic hyponatremia is a medical",
+          "sha256": "5e1e80186a268f4cafbb7cf65f3f8e323feb27065e4444564eebdfa748233d4a"
+        }
+      ]
+    },
+    "study/39s/sentence/adabdded2369883ed35b@adabdded2369883ed35bf4d224f41173b451496d078455ff14bbd8c43316b489": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemia is suggested by a low",
+      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "Patients with hyponatremia due to decreased",
+          "sha256": "8ee06d3c700c2b0ec6d3a4a0a681fd0e54ff64c3b33c33f5c47fe948913b0a3b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "Of note patients with hypovolemia and",
+          "sha256": "11e98d0e9665f5f32b51b8307cb37cd3a721e60d4f67911f2a5f5d00c8e68760"
+        }
+      ]
+    },
+    "study/39s/sentence/4ff537275dddc322ab22@4ff537275dddc322ab222f310c41eb8c92106c650e2d37219a2b05b6e257d4f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "In contrast the renin response to",
+      "sha256": "7734fba6851a726602c6646b7d0178957086e05a59c7b3530779404e0f30a6af",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "These alterations in hormone balance would",
+          "sha256": "2c8a379a83addee911dcbbef0db7ff8b4cab6f4fae2bb5d4c46b7c1810bb5557"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "A major consequence of aging is",
+          "sha256": "7bc20219c9eef05f752c876b9dbda758e7cf5f0d8b8314abbc4878b3d65da7e3"
+        }
+      ]
+    },
+    "study/39s/row/e81e8458e5378988ce8c@e81e8458e5378988ce8c316ac9474bdf72136b685915a689fcf271c6abe93148": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 584",
+          "firstSix": "For individuals in more severe hypothermia",
+          "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3769",
+          "firstSix": "TABLE 477-2 Physiologic Changes Associated with",
+          "sha256": "a6a117e07fd9653ac1229dc1c9375aa366831c4410a053aae756402a2c055332"
+        }
+      ]
+    },
+    "study/39s/sentence/ae63237aee9fdacde471@ae63237aee9fdacde471e7a12e4ca8a6367072de7bf363526f8b7fe72db88255": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "It is imperative to correct hypernatremia",
+      "sha256": "4f47da6dbed039507bad951747ddadc58a11378d90cda22276450b6173b344ed"
+    },
+    "study/39s/sentence/f81b2fc62b72abbbbb3e@f81b2fc62b72abbbbb3ea62a4674d2826646cde033e386e89abd7c5f7769d1c6": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Introduction Hyponatraemia defined as a serum",
+      "sha256": "2e26e61d91dc598926754033a4ee0d50fe813bf785eb0430eefeab5e0c75766b"
+    },
+    "study/39s/sentence/02a160540f63e18c2ecc@02a160540f63e18c2ecc60f9953bc1c5c8f7edc6f4609343b70d6feb8b02de92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Clinical presentation Clinical features of acute",
+      "sha256": "7e88874a02d8a70ccbd90bfde287396530d177f2b7dac8fa48ecd743fbb6dd07"
+    },
+    "study/39s/row/434d68a9412e453ad765@816e96116040672c34c982d46ee449dd6de5d66d9af301d234358754b42ae4ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A low urine sodium concentration of",
+      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
+    },
+    "study/39s/row/b5556c6d40e26d4d3e3c@6bf25372be6b9fe698f415f078edfc0d11952e2d2ae0fa1dbbb57ab0a9581d78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "If isolated mineralocorticoid deficiency is diagnosed",
+      "sha256": "46ea12d479affc890aad7bb795746e1d6e81ec5d8642fb17edb641c4737970ec"
+    },
+    "study/39s/row/7a70122e9835a736dcb9@4a81a8bcb4070170149ca5f33cc147c668c8673cf256572eb8dd1962cf0353da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A blood urea nitrogen BUN creatinine",
+      "sha256": "f703b69ef36e25d858a16ddefe5044429fa303d6ffcec3beeaa650d748cc074d"
+    },
+    "study/39s/row/f82037847860d7a931a1@45cde2cfe944a4c481f162d7687427d18b01336d9aeb7691956bff4332cc3355": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Pathophysiology While basal body temperature remains",
+      "sha256": "cdb1acf38fee641592d3d7f58320bd5ef8614d5de741d40d3ef955176e325c7e"
+    },
+    "study/39s/row/ef6eee77f5eee9f9c884@59a4a1f629955d716ca4832f682e3428fe4a16151622cc5de677d3059643a2e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "study/39s/row/b5fe1ac5138d303fd38c@57a60659b0bb73463ff5bd864919a5e1a358358c9aa1fc34ec4fa92f780ae6c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "In contrast both systems demonstrate somewhat",
+      "sha256": "83ed70d6ddef06af92c448e775c8f3e94c34ed0e91deb14ae0024c3ef109ba2e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 581",
+          "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
+          "sha256": "3551c00ad5f9effd7ebad53a4e01d1a58e1beb503fadc7a4f53fc4a1b625deb8"
+        }
+      ]
+    },
+    "study/39s/sentence/7066e1958b7513a9f9e9@7066e1958b7513a9f9e9ec8e17003c55c3f0555a585ebe3332dbdac53341004e": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Therefore the urine Na concentration is",
+      "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 587",
+          "firstSix": "Hypovolemic individuals will respond to 0.9",
+          "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 587",
+          "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
+          "sha256": "6fcef90ba1bb86d0fe660e37907be62a31ca0861ffdb603a9412027918e0700f"
+        }
+      ]
+    },
+    "study/39s/sentence/feb70a864533ad752d62@feb70a864533ad752d623cfc211354df192793646b513ecce56bf993da5644f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Cool intravenous fluids should be considered",
+      "sha256": "2cf04d8fdb6866c43be1314d7bf62cd2ac95e84e42118572d70503d4b6bc6f64"
+    },
+    "study/39s/sentence/c95eef3b6a160a6092c6@c95eef3b6a160a6092c69d7a7088fcbf466818c3abb46e41d33271093d2b5780": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Therefore the urine Na concentration is",
+      "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
+    },
+    "study/39s/sentence/10c9650f22d3b937083c@10c9650f22d3b937083c5cb0d2ef78691cd6c5dba9ba238eefac74dd5cc6d29c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "Such drugs may accumulate as metabolism",
+      "sha256": "c928f115389cc40167b9b32c773f1bc6570d2b5c27f1f1d47aceb3f6541d0dea"
+    },
+    "study/39s/sentence/559a427c98d4b140c3fb@559a427c98d4b140c3fba3eb6f4ab34e6c52ab64fd85bbf5d1d4fadefbc30a07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "A history of previous thyroid disease",
+      "sha256": "a5b0a25917efdc01f3e2aca63b493fae9498d5910ab4c899c170340613788da2"
+    },
+    "study/39s/sentence/55a646ce4b2dfc085688@55a646ce4b2dfc08568884f58b15f081c651e6df1d41bf5d5ad93c42138b60d5": {
+      "source": "basic/2025/questions.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "לא ידוע מעברו על פגיעה כלייתית",
+      "sha256": "05e9f53058f555c89f59b78990aa72c0bebf44f0cf0d16c6be4e41dc2ec456c6",
+      "also": [
+        {
+          "source": "basic/2025/questions.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "1 ליטר תמיסת0.9 Sodium Chloride ג",
+          "sha256": "76bb13c3467267ac4d8a2eaa57ea6b34a87866a5e24aafbefbe7d124d6b21efb"
+        },
+        {
+          "source": "basic/2025/questions.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "1 ליטר תמיסת0.9 Sodium Chloride למשך",
+          "sha256": "892cf66149cf295e43f09a473de79d5d04be1d5ec874a62eff7a6de0e9c37c76"
+        }
+      ]
+    },
+    "study/39s/sentence/bbdfe38e1ab74bae733b@bbdfe38e1ab74bae733bb3377c30a985edeaaae3d03b2bbeacc9fffe7b57d7ad": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "3 Total solute excretion Uosm 24",
+      "sha256": "dd1358676389929eb0a86e2ebdad36baf7a42c2d971b1e925e04306ba756049e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "If the hypernatremic person has polyuria",
+          "sha256": "b9feb790410d151b65e7d5726dc69673f77977a1d3dde163924cda034481b3e9"
+        }
+      ]
+    },
+    "study/39s/row/c5e31deeee0d5277a2b5@7665bd3ea5cce3c55a0c5a4217b6ef5ed785b906555ef22af22182c09d20372c": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Hyponatraemia primarily caused by excess water",
+      "sha256": "803999523ca4c490bbaa023f62ea1ba05c396e4abdf27e2b9ddd2e5df3a2a653",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "Urine osmolality Although there are no",
+          "sha256": "ed3a2bac7f5196417a6a9c1b273ba905f093f031668ce1741069eece68d5d2d8"
+        },
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "If urine osmolality is 100 mOsm/kg",
+          "sha256": "6436b34e00fe4d31224364b0b6ffaa78063e99c53e1ec6bcd9f8a102bdc1612c"
+        }
+      ]
+    },
+    "study/39s/row/a547452fe978b56d7fbd@2d33b277b20e321cdca339a9cad1556e01b7f259c15b87f812ed2caf2b893ffd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "The water deficit can be estimated",
+      "sha256": "73c58fbe7ff5256c6d4a2d4af87c633dde126fe218b0ed4fc161ae878e9b680e"
+    },
+    "study/39s/sentence/47bb83a39e1a92bdbc3b@47bb83a39e1a92bdbc3b9aa47573d12d5a7c9003f7d1580b39267ea30e376c23": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "We recommend prompt i.v infusion of",
+      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 30",
+          "firstSix": "We suggest repeating the 150 ml",
+          "sha256": "0fc9a4fc2d2ded08ed180715982bac072f6da35b35d36de63f7c4561f18bc831"
+        }
+      ]
+    },
+    "study/39s/sentence/e5d9f81bcb9108adb78e@e5d9f81bcb9108adb78eada8c47d73bc7ddc0a8696882e2da6368b48517c89ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Management Emergency Care Severe hypothermia represents",
+      "sha256": "d6de089a938112faf1b63abb0eaf46979636155ea55a155301244958080d2e55",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 583",
+          "firstSix": "Early cardiac monitoring is essential since",
+          "sha256": "bae6d196738da04d0078d9b724f9875707427e4642be31f19c37360abacd2266"
+        }
+      ]
+    },
+    "study/39s/row/c7b47b1714d1fd5be71e@e883ea698f8c064ce52825059dbf0968e1328c35aec6a69de77b8e105489082b": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "We recommend limiting the increase in",
+      "sha256": "c62b255dca0ae363ec8475f32df2679e9734d37f081127c486627abab51fb6c7"
+    },
+    "study/39s/row/c7b47b1714d1fd5be71e@0a2eada8405349e3a6470699d87688b5476d9877cfbc6f70369abc4ae3695947": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "The goal for treatment is to",
+      "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
+    },
+    "study/39s/sentence/420dbf9b8771365e0096@420dbf9b8771365e00963a6b52e550d77e38e9e5876f83eff3d6339307ea1932": {
+      "source": "Harrison 22e",
+      "locator": "p. 3217",
+      "firstSix": "mmol/L mg/dL 33.3-66.6 600-1200 5.5-13.9 100-250",
+      "sha256": "1fca94c05b91da9f77ca9a0a157c263c4412afbfafc8cf593a36c5665259a13e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1585",
+          "firstSix": "Hyperosmolar coma which occurs primarily in",
+          "sha256": "57feb48579bff3d72f25d95a2a5a86894a1c579a942aa44536dab8f07b6c4967"
+        }
+      ]
+    },
+    "study/39s/row/f82037847860d7a931a1@8bd748221df15b70518901daa5fdaa79f97a740b900285eb4d52d0c76cd869f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "For clinical purposes hypothermia is generally",
+      "sha256": "f6691edf262deee4eeb47c112754b340aba9dacb7b70c54ac8dbd7256cba09b1",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "בת93 אובחנה עם היפותרמיה 32 מעלות",
+          "sha256": "62cbae48765d38371f620d68b6dd0aa82118fda3ac9f02baa420d0a2e17f8ee6"
+        },
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "ירידה ביכולת יצירת חום במנגנון צמרמורתShivering",
+          "sha256": "230bc0360e903ee69b96cd4fd49136029a1221950e329852cfdd5528f7248290"
+        }
+      ]
+    },
+    "study/39s/sentence/bf3ba2599414d543e9f5@bf3ba2599414d543e9f54d23954cdca89fca743915f172c6acb33ba552055ae4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "If the index of suspicion is",
+      "sha256": "c06849fe70125a93a736f969bef6e6ef86ddd7c2f78607cbde0d48212180828c"
+    },
+    "study/39s/row/434d68a9412e453ad765@385988037f016ba173f1ac59579274611498ad14634bb8d30cf430771de909e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemia is suggested by a low",
+      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "Patients with hyponatremia due to decreased",
+          "sha256": "8ee06d3c700c2b0ec6d3a4a0a681fd0e54ff64c3b33c33f5c47fe948913b0a3b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "Therefore the urine Na concentration is",
+          "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
+        }
+      ]
+    },
+    "study/39s/sentence/c4e91137f6c81d262c75@c4e91137f6c81d262c75b12efbb1fc857051d57b52c7829b75047378fa486dda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "As noted older individuals have more",
+      "sha256": "498b150b7ac1651ff7b2df07c04debbb9c2bea94933e224974a78efbd6ac7667",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "The former defect predisposes the older",
+          "sha256": "9338f0f6f3eb6d4b252baab25f00b9fe8d28197cce4bc998b49e16d42192b5a6"
+        }
+      ]
+    },
+    "study/39s/sentence/c258930effa462f84b4b@c258930effa462f84b4b122fff1f371276db37deb77b51c8000939927639913c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "Further testing and therapy then should",
+      "sha256": "9cf0f3a8c5aefd8353c1ea2c483fad07c2d7105436f40010f1befd2649258973",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "Serum sodium may also be low",
+          "sha256": "22d9db9c1f506c0562e6f8ecb049c6086fd281a403f5d5b2e57b3e72c3db3695"
+        }
+      ]
+    },
+    "study/39s/sentence/fbbe6fb4f93fd8a5449a@fbbe6fb4f93fd8a5449ae416169839beed606590c32dea99d368706fb1a8eb55": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Patients with hyponatremia due to decreased",
+      "sha256": "8ee06d3c700c2b0ec6d3a4a0a681fd0e54ff64c3b33c33f5c47fe948913b0a3b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "Therefore the urine Na concentration is",
+          "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
+        }
+      ]
+    },
+    "study/39s/sentence/c475cd053284ba713617@c475cd053284ba713617b9349f006584b855540bd2e74c4994b96e20eb23a31c": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "We define mild hyponatraemia as a",
+      "sha256": "48bb03d61e5ae4169d6564f19e0c25ed2ce0a9b872e12b3deda532759c522a74",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "We define moderate hyponatraemia as a",
+          "sha256": "2638ba8bb330cce5c1b5198878461866cf864ab68c1e295c04af74a30dac7591"
+        },
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "We define profound hyponatraemia as a",
+          "sha256": "bb20539cf6d50852cfdd917d68926c306d0ce372becbed982eb5646d605c3d3f"
+        }
+      ]
+    },
+    "study/39s/sentence/4306f0162e44458601b3@4306f0162e44458601b391e91ef0cfc5f0d58693511c490e588301d6055078df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Irrespective of the technique chosen speed",
+      "sha256": "18929ace0c3b5cbb9660db87407408d1a321498a1838c2aec52fdff07eff5ab0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3775",
+          "firstSix": "E COOLING STRATEGIES Endotracheal intubation and",
+          "sha256": "466671633997efdc3cefbecf09d00dfa6c462ea9a5886d71055e3bb64d73d2d6"
+        }
+      ]
+    },
+    "study/39s/sentence/45dbcdc38a5b939b1a1b@45dbcdc38a5b939b1a1b7b0efcc18bc8eaed24f3a465e2de9caa762e88402f12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "TABLE 98-6 CAUSES OF HYPOTHYROIDISM IN",
+      "sha256": "0e1b807349bb2fd7fb25bc0bd470472c30726fb472183500193324f5b15a6a48"
+    },
+    "study/39s/row/ef6eee77f5eee9f9c884@bf96692656be7b587eaa4f40913e92eb7d1d0b24f6d81ed4b6ce68ac4e5c8d67": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "Active rewarming is necessary under the",
+      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3770",
+          "firstSix": "Active external rewarming is best accomplished",
+          "sha256": "7229ec5eae0007f028d0e21e85a7615fbe3599ef120df74ef9eb158831de5955"
+        }
+      ]
+    },
+    "study/39s/sentence/6c5b41dfac493fb716ac@6c5b41dfac493fb716ac9bd9a43893e302621d6f423bd4b51421dce1919fa5be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the hypernatremic person has polyuria",
+      "sha256": "b9feb790410d151b65e7d5726dc69673f77977a1d3dde163924cda034481b3e9"
+    },
+    "study/39s/sentence/ad8cd1f0bcbec8c1a42f@ad8cd1f0bcbec8c1a42f41bf6b8ad054df7b38c318c566e7bc88993307bfd360": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "If frank adrenal insufficiency is diagnosed",
+      "sha256": "fcf8a856b1fefc78f5382c3ca0bd347b07575671f49e674593cecc84912c4132",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Compared to patients with secondary hypoadrenalism",
+          "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a"
+        }
+      ]
+    },
+    "study/39s/row/ef6eee77f5eee9f9c884@be93d3ad0c2114dcfbc8510eb44e4fb1467b2759f232fba424f625cb4b4e532c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "For individuals in more severe hypothermia",
+      "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
+    },
+    "study/39s/sentence/9305cfb1c7cf58427856@9305cfb1c7cf58427856afb53ad61fca9dc4f17c5b6e0a9856da73f53a1ce590": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Severe symptomatic hyponatremia is a medical",
+      "sha256": "5e1e80186a268f4cafbb7cf65f3f8e323feb27065e4444564eebdfa748233d4a",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Severity Symptom Moderately severe Nausea without",
+          "sha256": "a7926c6db6b8cdb24d102dffafcb6f7c4cd410364191d093c1fcf214f079d236"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "Patients with acute hyponatremia Table 56-2",
+          "sha256": "a0b00249884c8e30ce25dc914800e6d065cd6683ba346824d91cc60abccdaa53"
+        }
+      ]
+    },
+    "study/39s/sentence/54f2f295534d7eccfd0a@54f2f295534d7eccfd0a53be933055186260f22b6df991aa1e8ba87f7eec02e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Under normal conditions significant or symptomatic",
+      "sha256": "031eb7791bfdc55d1fb63d71d24d26d857ebe157f4e14aec877cc0dcd7951c8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 585",
+          "firstSix": "TABLE 39-6 RISK FACTORS FOR ORTHOSTATIC",
+          "sha256": "39432728ea406b197a540c029f80055dbc5ec1663ce6e22bca69528f107dfe4f"
+        }
+      ]
+    },
+    "study/39s/row/a547452fe978b56d7fbd@4d7b42872bd418590a63f9f626efbb6df33f76ef5ebcd4d9637dba6bca7371c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "The water deficit can be estimated",
+      "sha256": "73c58fbe7ff5256c6d4a2d4af87c633dde126fe218b0ed4fc161ae878e9b680e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "If not then the deficit will",
+          "sha256": "eb5761741eaaf9ecee0384699f164f0cfa3ff4e773b3706f4ff7561bfd9ba4bc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "If the cardiovascular status is in",
+          "sha256": "a5c81d7856de6c8483e32c88b246e84e5ba931fbd64da002f439fd6b4284af2f"
+        }
+      ]
+    },
+    "study/39s/row/ef6eee77f5eee9f9c884@ab9dfe382c1f67f69b5cd4f0992c9433de475e90229b88fd48d3c3db307eb944": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "study/39s/sentence/ab9a860bc7cf73538286@ab9a860bc7cf735382866cf7849d78f520dd8765aede0d5c0e2d2a5ae82b808a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Medications that may contribute to volume",
+      "sha256": "0225ecef98cc001997d1037946f1f22c3861ab6d1d227a0156ec257c4dd16885",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1560",
+          "firstSix": "TABLE 99-2 DRUGS THAT MAY INCREASE",
+          "sha256": "ed542c19c71c553a961e06099140dafd017ed87e6426dc0d2732e332866a4e87"
+        }
+      ]
+    },
+    "study/39s/sentence/f44a736fb4f65a12df74@f44a736fb4f65a12df740fe22d07473bfc2aa71331c8d4b247bc72618396f705": {
+      "source": "Harrison 22e",
+      "locator": "p. 3775",
+      "firstSix": "To avoid hypothermic afterdrop continued cooling",
+      "sha256": "9276b5f7626b74b897a0d8c791e5dba224d9aa87f4836dff2a358234274757b0"
+    },
+    "study/39s/row/b5fe1ac5138d303fd38c@2a51ff93508ffd3cc99cdb0bbd8ca548c1657f570b031157e5ff59d9e626304b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "This basal activity increase is manifested",
+      "sha256": "aecacab2fedbf235b9485e4cf47de0830f18388f6977e09ca5f4bafc836bb5fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 582",
+          "firstSix": "For example assuming the upright posture",
+          "sha256": "85f4119905ea43e11ce61e12a521d4262e743989ae4807ebaa7fdbe73b206e8e"
+        }
+      ]
+    },
+    "study/39s/sentence/2d79a9afcc3e4aaecf3a@2d79a9afcc3e4aaecf3a054c774c465f1d26ff1b06a8ff5f1c9e83a3873e3e19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
+      "sha256": "6128e141fd9b9b83442b7b14c85101783de52d0da15c669a80927a8c1862926d"
+    },
+    "study/39s/sentence/f4fe188922b920db3543@f4fe188922b920db3543fa6801e40871d2322309293a784f55a1e9867350273c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "As noted older individuals have more",
+      "sha256": "498b150b7ac1651ff7b2df07c04debbb9c2bea94933e224974a78efbd6ac7667",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "The former defect predisposes the older",
+          "sha256": "9338f0f6f3eb6d4b252baab25f00b9fe8d28197cce4bc998b49e16d42192b5a6"
+        }
+      ]
+    },
+    "study/39s/sentence/d2af713c02e60be0e3f0@d2af713c02e60be0e3f0091e57490b8636b341c1ad13a403aba7dfc127142f04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A low urine sodium concentration of",
+      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
+    },
+    "study/39s/sentence/f305efed967b4074968d@f305efed967b4074968db2bc622fef2355f3508b62e7096c00f19c2690e03f28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Other contributing physiologic risk factors for",
+      "sha256": "754bcb18fd832f2cd7e4e87f0c575c8768358587b4a374d0f1d6fc3e91317b80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 582",
+          "firstSix": "Relevant mechanisms include a decreased sensation",
+          "sha256": "0ec666ac21fe4eb894e3993da6d0dd70350ba571d9abc9efbd75432a34279b6c"
+        }
+      ]
+    },
+    "study/39s/sentence/b00a0d7bbaa2f52950e9@b00a0d7bbaa2f52950e98337d5b32f49488e4ff6f74cecf7428f53ebb04c96f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "The treatment of volume depletion is",
+      "sha256": "1a6b52d7add3c5c5e5d0fbd2322bac1940bebde5c7d0287828dbf7446b4491be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "Management Treatment of volume depletion in",
+          "sha256": "c591699380a3fc9e8add8c4c8eb3e105fb0b85625030fa1813621a59fedc2eef"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "As noted older individuals have more",
+          "sha256": "498b150b7ac1651ff7b2df07c04debbb9c2bea94933e224974a78efbd6ac7667"
+        }
+      ]
+    },
+    "study/39s/sentence/7467b86ad9adad7654cf@7467b86ad9adad7654cf395ed76066d11e80099e9b34c51e567fe8d758e7171f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "This is accompanied by decreased capacity",
+      "sha256": "4ce2f7ccf9059836e0fc014c407976608f2bd5da5387b9b8361b03a7ff32dfbe"
+    },
+    "study/39s/sentence/9710913d54922daa6e66@9710913d54922daa6e664eeebf17f847a1d2016165c4b8e89cb1c2d874ba64b3": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "If Uosm is between 300 and",
+      "sha256": "5b08349cda2ad3c32f09605285924d6ce9a5599b9cb56909e169ed6da5258693"
+    },
+    "study/39s/row/434d68a9412e453ad765@907ed6fb65df489e76aa57e757d0b359548e9a932d44126e5959641a0fc7b070": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A low urine sodium concentration of",
+      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
+    },
+    "study/39s/sentence/3cb361053fe06299e3d0@3cb361053fe06299e3d0b602717169070bb718e8f689ee00586a3160b9c6d673": {
+      "source": "Hazzard 8e",
+      "locator": "p. 580",
+      "firstSix": "For example aging increases interindividual and",
+      "sha256": "8ed066bb4f81f7882f9fc39eb84d6e31341632fb82c2c6c159b71811f476311f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 580",
+          "firstSix": "Note that complexity and variability are",
+          "sha256": "3b3ebb78a418bdd851c68ec7a36b09ff298acdc018ac9300e266e011c0b2dce2"
+        }
+      ]
+    },
+    "study/39s/sentence/91725cf9ec325d3e5bf8@91725cf9ec325d3e5bf85087f68a0984e4b25cca21d690efd8976d10fe1c49cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "In all circumstances frequent monitoring of",
+      "sha256": "fe3714856e2a567b65320c1942ac249ea2e669c3cdb1523f23abf45944639c4c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 587",
+          "firstSix": "The goal for treatment is to",
+          "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
+        }
+      ]
+    },
+    "study/39s/sentence/41652f799922956542f7@41652f799922956542f78217240db49a4ceca28e4b87c5c9ddb691b37c721b27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "In contrast the renin response to",
+      "sha256": "7734fba6851a726602c6646b7d0178957086e05a59c7b3530779404e0f30a6af",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "Moreover renal responsiveness to AVP may",
+          "sha256": "4ca7650fcd2aa14a3d21f487d47610e386bf7d50ada9adb3dab61e61b2061045"
+        }
+      ]
+    },
+    "study/39s/row/c5e31deeee0d5277a2b5@e10229ccc0e5cd8cee4bbcb2e7a844c6b11bdbcb5a5aaf8d9a4e12282f7780f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Patients with hyponatremia due to decreased",
+      "sha256": "8ee06d3c700c2b0ec6d3a4a0a681fd0e54ff64c3b33c33f5c47fe948913b0a3b",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "This is seen in patients with",
+          "sha256": "ad6bf95bd873afef1b86d19aef70e4522f8518363968fbd147aec3bed996a969"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 587",
+          "firstSix": "In contrast individuals who are already",
+          "sha256": "fe635ecaceae98f4611c0aa7c98d632a14550356be1b24f5baf3bc62a0593692"
+        }
+      ]
+    },
+    "study/39s/row/c5e31deeee0d5277a2b5@0c10094489eb2215527e08d10ae6def52e7c25beef1a40adfc554697a18cb3cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "In contrast individuals who are already",
+      "sha256": "fe635ecaceae98f4611c0aa7c98d632a14550356be1b24f5baf3bc62a0593692"
     }
   },
   "corrections": {
@@ -495931,8 +497555,8 @@
       "change": "141b7a303fa550745637a905aa1b1a792e7827c4033415503d48b6fc5cb71ded"
     },
     "study/39s": {
-      "issue": "revision-2612/r7/39s",
-      "change": "99bcae963e80ac3dc9294ed50e3d17e2cc7fd6b33e60b0361e5a5bae11870e67"
+      "issue": "summary2-2612/s39/39s",
+      "change": "d83d7573bbff9068dbe4717c95368682b32c863d44c78b4408755d9b7f3cb092"
     },
     "study/3s": {
       "issue": "revision-2612/r10/3s",
