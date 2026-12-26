@@ -2,6 +2,23 @@
  "schema": 1,
  "releases": [
   {
+   "version": "v1030",
+   "date": "2026-12-26",
+   "changes": [
+    "In Settings, the line under the exam date counts your days off too. It now says by which date you finish all new questions, or how many you reach by the exam.",
+    "In a list of questions, a practice question no longer shows its source, which could give the answer away."
+   ]
+  },
+  {
+   "version": "v1029",
+   "date": "2026-12-26",
+   "changes": [
+    "Today, Next and Quick 4: the topic above a question now appears after you answer, because its name sometimes gave the answer away.",
+    "Phone turned sideways with a question open: Home, Chapters, Practice and Settings can be tapped again.",
+    "iPhone: the Start button is back under the list of a chapter's questions."
+   ]
+  },
+  {
    "version": "v1028",
    "date": "2026-12-26",
    "changes": [

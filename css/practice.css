@@ -72,7 +72,8 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #statsViewport .stats-page>#questions {margin-block:var(--s2)}
 #statsViewport .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1)}
 #statsViewport .question-tests a {display:flex;justify-content:center;text-align:start}
-#statsViewport:has(#questions .directory-start:not([hidden])) {padding-block-end:70px}
+/* The sticky Start row stands on the scroller's lower edge; the page inside keeps its own end space. */
+#statsViewport:has(#questions .directory-tools) {padding-block-end:0}
 #statsViewport .directory-weak summary.all-topics {min-height:var(--tap);align-items:center}
 #statsViewport .topic-performance-row small {white-space:normal;overflow-wrap:normal}
 #statsViewport .directory-weak .topic-performance-row {gap:1px;padding:6px 0;min-height:44px}
@@ -109,6 +110,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
   body:has(#readerViewport:not([hidden],[inert]) > #mcqViewport.question-run:not([hidden]) > :is(.mcq-actions,.sim-actions)) {
     & #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
     &:not(:has(dialog[open])) #bottomSlot {inset-inline-end:50%}
+    & #bottomSlot #appTabs {padding-inline:max(2px,env(safe-area-inset-left,0px)) 2px}
     & #mcqViewport.question-run {
       --question-actions-height:calc(49px + env(safe-area-inset-bottom,0px));
     }
