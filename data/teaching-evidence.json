@@ -489572,12 +489572,6 @@
         }
       ]
     },
-    "study/15s/sentence/6aac4eb8399ee4511543@6aac4eb8399ee451154322f89b3fd61c30098ccdf7091545c02fa8d58376ce33": {
-      "source": "law-sources-2026/mk20_2012.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "חובת הדיווח גוברת על כל הוראה",
-      "sha256": "689048e39a934c9af6c5db3b0fa7ea84033ef034dde2f5e433e4bb3652fc8b04"
-    },
     "study/15s/sentence/3f915d917cf14f7882cb@3f915d917cf14f7882cba40937c59f41e31681a4a7fc22156d067b81d563f520": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 2",
@@ -489598,13 +489592,19 @@
         }
       ]
     },
-    "study/15s/sentence/9861789efd1dc3860dba@9861789efd1dc3860dba2b8b9f0f2e652ff33c890d9320e2c6b351ec1f18a0b1": {
+    "study/15s/sentence/f8860947cb95b556f04d@f8860947cb95b556f04da48ca420e5602558b0b7f8551db62475656ac4594e92": {
+      "source": "law-sources-2026/mk20_2012.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "חובת הדיווח גוברת על כל הוראה",
+      "sha256": "689048e39a934c9af6c5db3b0fa7ea84033ef034dde2f5e433e4bb3652fc8b04"
+    },
+    "study/15s/sentence/b1f3aa6c20474b85288d@b1f3aa6c20474b85288dd40da6f085531e4cf4337f30155d4de0000332382804": {
       "source": "Hazzard 8e",
       "locator": "p. 211",
       "firstSix": "1 Drowsy not alert but awake",
       "sha256": "76d1fc9232c1496b1f9d8721aeb044118a38bee23fbf00f1bcaf8bc0cf1716c9"
     },
-    "study/15s/sentence/d3883b4665be0da63dd9@d3883b4665be0da63dd90e34d0f2650852c1516426dd8db4f86909cae143e909": {
+    "study/15s/sentence/d2c12ffb2fc11a407c9f@d2c12ffb2fc11a407c9f99bac8e0c6f651bcad9285c4df2e0e4665ddb81e5127": {
       "source": "Hazzard 8e",
       "locator": "p. 211",
       "firstSix": "2 Light sedation briefly awakens with",
@@ -525878,7 +525878,7 @@
     },
     "study/15s": {
       "issue": "t2-2612/s15/15s",
-      "change": "68cc7637a6b5c15fc0f2c830562827ee76ccf2fddb4caf8c39a025eb916a63b2"
+      "change": "e505f19a687b660e9c0315cc7306532195d844bef08d8f994fca27a07c99bef3"
     },
     "study/16s": {
       "issue": "lost-facts-2612/16s",
