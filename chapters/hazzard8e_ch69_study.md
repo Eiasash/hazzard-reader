@@ -29,6 +29,7 @@ Three mechanisms are often the cause. Neurologic disorders cause breathlessness 
 - In heart failure, recent weight gain, raised neck veins and crackles point to congestion<span class="study-source-link"> (ESC, 2021)</span>. Give a loop diuretic.
 - In COPD, a bronchodilator such as a beta-agonist may help.
 - Drain a pleural effusion again only if the relief it gives is worth the burden.
+- A systemic corticosteroid is only for selected causes with inflammation or obstruction, such as radiation pneumonitis or a tumor that narrows the airway. The evidence is limited (Li et al., 2026).
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1072">Hazzard pp. 1072–1074</a>, <a href="?chapter=76#p1173">Ch. 76 pp. 1173</a>, <a href="?chapter=76#p1177">1177</a>, <a href="?chapter=76#p1182">1182</a>; Harrison 22e, p. 83; ESC heart failure guideline, 2021</p>
 
@@ -40,10 +41,10 @@ Three mechanisms are often the cause. Neurologic disorders cause breathlessness 
 
 | His oxygen | What you give | What it brings |
 | --- | --- | --- |
-| COPD, low at rest | Oxygen for **at least 16 hours a day**, if PaO₂ is at most 55 mm Hg or saturation at most 88%.<br>At most 59 mm Hg or 89% is enough with heart failure or cor pulmonale, pulmonary hypertension, or a hematocrit above 55%.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">All the limits</a> | Better quality of life.<br>In severe hypoxemia at rest, longer life. |
+| COPD, low at rest | Oxygen for **at least 16 hours a day**, if PaO₂ is at most 55 mm Hg or saturation at most 88%.<br>At most 59 mm Hg or 89% is enough with heart failure or cor pulmonale, pulmonary hypertension, or a hematocrit above 55%.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">All the limits</a> | Better quality of life and longer life. |
 | Low only on walking | Consider oxygen for the walk, if saturation falls to 88% or less, in COPD or pulmonary fibrosis<span class="study-source-link"> (ATS, 2020)</span>. | Only if he breathes easier or walks farther. |
 | COPD, only moderately low | Long-term oxygen is not suggested at rest. | No clear benefit in survival or quality of life, at rest or on effort. |
-| Advanced cancer, low | Oxygen. | It helped them more in two studies. |
+| Advanced cancer, low | Oxygen. | It helped them more than air in two studies. |
 | Advanced illness, not low | Moving air: fan or open window.<br>Judge any oxygen early, by his relief. | In one trial, oxygen helped no more than air by cannula. |
 
 **Exam:** "oxygen only if the saturation is below 90%" was a wrong choice for a breathless man at 92%.
@@ -146,19 +147,19 @@ It may ease anxiety, but it does not reliably relieve breathlessness itself<span
 
 **Constipation affects up to 70% to 100% of palliative care patients.** Review baseline bowel habits and ask about bloating or reduced stool frequency.
 
-Any patient who needs an opioid every day starts a **laxative** with it.
+Any patient who needs an opioid every day starts a **stimulant laxative**, such as senna, on the first day. Polyethylene glycol is another choice.
 
 If only liquid stool leaks, suspect overflow around impacted stool and **examine the rectum first**. Constipation can also cause nausea. <a href="?chapter=87s&amp;focus=full">Overflow and impaction</a>.
 
 ### What stays and what stops
 
-**Exam:** an intravenous diuretic can be palliative care.
+**Exam:** a woman of 87 with advanced heart failure and failing kidneys refuses dialysis and wants comfort care only. An intravenous diuretic can be part of it.
 
 It relieves breathlessness from pulmonary edema in heart failure. In advanced COPD, inhalers and other treatments that relieve symptoms continue.
 
 In the last days of life, avoid tests that are unlikely to change his care, unless there is a clinical need<span class="study-source-link"> (NICE NG31, 2015)</span>.
 
-**Exam:** following kidney function and electrolytes every day was a wrong choice.
+**Exam:** for the same woman, following kidney function and electrolytes every day was a wrong choice.
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1075">Hazzard p. 1075</a>, <a href="?chapter=76#p1182">Ch. 76 p. 1182</a>, <a href="?chapter=81#p1262">Ch. 81 pp. 1262</a>, <a href="?chapter=81#p1264">1264</a>, <a href="?chapter=87#p1363">Ch. 87 p. 1363</a>; Harrison 22e, pp. 82–83; NICE care of dying adults guideline NG31, 2015</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-436c68e83cfd3b4ab7732abc">Asked 1x · 2021</a></p>
