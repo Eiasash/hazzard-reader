@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1032",
+      "date": "2026-12-26",
+      "changes": [
+        "Doses and kidney limits stand beside the drug: enoxaparin, apixaban (with the Israeli rule), mirabegron, vibegron, glipizide, saxagliptin, gabapentin and pregabalin.",
+        "Decisions in order, one step at a time: severe hyponatremia, acute dizziness, pseudo-obstruction of the colon, bleeding from the stomach, a COPD flare, restless legs and low TSH.",
+        "Walking and stairs in the Functional Independence Measure are scored the same way in Rehabilitation and Hip Fractures."
+      ]
+    },
+    {
       "version": "v1031",
       "date": "2026-12-26",
       "changes": [
