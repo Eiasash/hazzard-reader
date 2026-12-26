@@ -28805,42 +28805,6 @@
       "firstSix": "In a 2018 systematic review and",
       "sha256": "f80bd1c5bbd65ffa8713435aa177504dd8a0e62e046edc6ac7d549e82efb1cb2"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/opening@043a531dc3839b5b433b99af60ede68171585d7e8ce5e3bdf4b336df6a5e3313": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "Because many older adults are taking",
-      "sha256": "18043e40adbcca9fb718760f4c726e1b56e442cc1d2b6c3fbe74168801ff968b"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/opening@14849f0995feb17c4e215a36b6fc96bc3fbcb608cad20a66a5c0cad28ffa5b96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "In a 2018 systematic review and",
-      "sha256": "f80bd1c5bbd65ffa8713435aa177504dd8a0e62e046edc6ac7d549e82efb1cb2"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/0@57962ec354be5e014ac15b8051af55de5813a5d2c4c4b9d1e69208d2883b9cb4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "While this does not necessarily preclude",
-      "sha256": "a5419b2760717d8bc4ad9220d675a4eb3eb6ef8295460572721e5db183e5afac"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/0@aad5b46bb3fb5adb502a189d5ab0d38c570de82e49563a49c0efa6b395adf909": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "While this does not necessarily preclude",
-      "sha256": "a5419b2760717d8bc4ad9220d675a4eb3eb6ef8295460572721e5db183e5afac"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/1@a4cd35d90e785404e9c8d959eff53edf43a40317405375c67a4865d911522566": {
-      "source": "guidelines/PubMed-34623788-Neuman-2021-NEJM-REGAIN-spinal-vs-general-hip-fracture-abstract.txt",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "The incidence of postoperative delirium was",
-      "sha256": "3164e06dcef684aaa4c221982403b8c5f0917b774d1092ea5b0f1b87082f428d"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/1@aa011aca84ac844a867cdf431c07f076188e5846e475961cd7b324afe405d410": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "While this does not necessarily preclude",
-      "sha256": "a5419b2760717d8bc4ad9220d675a4eb3eb6ef8295460572721e5db183e5afac"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/option/2@71774c98237010a4fcba0593c7e227674085ec078b59b677110923650e819d80": {
       "source": "Hazzard 8e",
       "locator": "p. 388",
@@ -28852,18 +28816,6 @@
       "locator": "p. 388",
       "firstSix": "As RA has been linked to",
       "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/trap@52e69cd2e5ddcde459ef9d77b7bff97678d036889f08c7bf38ac780b67ff5473": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "Because many older adults are taking",
-      "sha256": "18043e40adbcca9fb718760f4c726e1b56e442cc1d2b6c3fbe74168801ff968b"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/trap@f91cfe2a14999d28c59abfe80470bb91d37a1274c5ae4f67900d040f326513ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "While this does not necessarily preclude",
-      "sha256": "a5419b2760717d8bc4ad9220d675a4eb3eb6ef8295460572721e5db183e5afac"
     },
     "question/mcq-1022c846920c65105d58e1d0/opening@1a89e1fd370a9cda89e324c5b1a15e75ad42f0451e2ee2298092f869693c10b8": {
       "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
@@ -73593,12 +73545,6 @@
       "locator": "p. 796",
       "firstSix": "Older women lose nearly 3 of",
       "sha256": "1cd34df6e370ba295ed93e8a748be99f105b17c265ce9924a876808f09a1efc5"
-    },
-    "question/mcq-37a5db1377bb0057632d6ee0/option/3@a451a06719c734bfb420ed1528ee35059c98bf564df36f47de4f11b4dbaecc9a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 796",
-      "firstSix": "This is 12.5 times more than",
-      "sha256": "e58a7914277cdd96bed53ee0800d38e0cede025eaf5a702610b37d1f1fdf29c6"
     },
     "question/mcq-37a5db1377bb0057632d6ee0/trap@b8b8723493b7be3dfb4d01a0510fe31fef8bf839351e185774deef876d24eb41": {
       "source": "Hazzard 8e",
@@ -129602,24 +129548,6 @@
       "firstSix": "Given the decreased mobility and frequency",
       "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
     },
-    "question/mcq-67088690f11bae0070a29f5f/option/0@5aa240d3bea46c9aecc7ab317b09345808fa0bd57246ded3aee71f19a4013a4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Given the decreased mobility and frequency",
-      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
-    },
-    "question/mcq-67088690f11bae0070a29f5f/option/0@f8a8574576537a15c479cf05d4bee9d709fae5cb7a98e7ff6e66a3903fde2583": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Given the decreased mobility and frequency",
-      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
-    },
-    "question/mcq-67088690f11bae0070a29f5f/option/1@87536bd526969e769a28ce9de19608b5a486ef92805f7d3403f3e6eb0a348ac8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Given the decreased mobility and frequency",
-      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
-    },
     "question/mcq-67088690f11bae0070a29f5f/option/1@895effd33f976eee9ac4510602fdd9c650fe4d1cd58711a8ac7b6b059400c84a": {
       "source": "Hazzard 8e",
       "locator": "p. 801",
@@ -129649,18 +129577,6 @@
       "locator": "p. 801",
       "firstSix": "Multidisciplinary fall risk assessment eg home",
       "sha256": "2e979e55dad1d9361014d71b4818fc27245a7eb0e2ba38353a296a9691faf98a"
-    },
-    "question/mcq-67088690f11bae0070a29f5f/trap@0155591283e71853147ac5514e50279d10389d1e8b3b623fe07be605ef9c814e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Given the decreased mobility and frequency",
-      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
-    },
-    "question/mcq-67088690f11bae0070a29f5f/trap@68fb74a6df19f5e6990569e4ba823ed566f4096dd5c999cb44af55fa9d020c75": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Given the decreased mobility and frequency",
-      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
     },
     "question/mcq-671857a7ebdd0d03980da6ff/opening@b38cdf986369e9f56dce869115a4001c9b1c2a97ba84a576347d7f8e8fc29853": {
       "source": "Hazzard 8e",
@@ -213159,12 +213075,6 @@
       "source": "Hazzard 8e"
     },
     "question/mcq-aef3c629ece2ab30b9a741de/option/1@5914b3424e6302da441e3c7acf0e9d97b5cc7b0ad15ea4a14b05a2baf2ca5e26": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Up to 50 of older adults",
-      "sha256": "71be56b4cae18a239fd6d4b3dbfc540ffdef3bc5676ae7e31b4b4368497618d0"
-    },
-    "question/mcq-aef3c629ece2ab30b9a741de/option/1@691125a1bf46619b4fc4edde02b02ff839c8c5afe1feaa29080843930e32b86d": {
       "source": "Hazzard 8e",
       "locator": "p. 801",
       "firstSix": "Up to 50 of older adults",
@@ -506791,20 +506701,6 @@
         }
       ]
     },
-    "study/53s/row/4aa4043f873e2882cc12@cf4ba98b040eb66b50b8d6a62404c5762abf03447baa65db80456462ae31c4eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Most hip fracture patients plateau in",
-      "sha256": "37854a13ed5a48b81b86589d7a09d149c153266c62bb3d601450948f4ecb7a7d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 801",
-          "firstSix": "The occurrence of complications may alter",
-          "sha256": "6e1e3dd37b1e4148804d7671beba74491f78f930bdce13f9166b3de5fad41dfd"
-        }
-      ]
-    },
     "study/53s/sentence/9f0883939b342fe0a6f4@9f0883939b342fe0a6f4670b724fa18cec49730881f75a63696ec606d47356ea": {
       "source": "Hazzard 8e",
       "locator": "p. 801",
@@ -506896,26 +506792,6 @@
           "locator": "p. 799",
           "firstSix": "Figure 53-4 shows the proportion of",
           "sha256": "4b8c7318de3902babb80860046a00b39ba1a2441cde589f037624a04af6199b8"
-        }
-      ]
-    },
-    "study/53s/sentence/f4706c2658ba9af2bc33@f4706c2658ba9af2bc3327f8829ff9f14452e40b0683e23f6cc85794716daab6": {
-      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
-      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 797",
-          "firstSix": "No differences have been found in",
-          "sha256": "582858b6b44f353f13cb2a84acb8fe3436fee2202a0fd4dc08d7ae2c35683ba0"
-        },
-        {
-          "source": "guidelines/PubMed-34623788-Neuman-2021-NEJM-REGAIN-spinal-vs-general-hip-fracture-abstract.txt",
-          "locator": "section: CONCLUSIONS",
-          "firstSix": "The incidence of postoperative delirium was",
-          "sha256": "3164e06dcef684aaa4c221982403b8c5f0917b774d1092ea5b0f1b87082f428d"
         }
       ]
     },
@@ -507520,12 +507396,6 @@
       "locator": "p. 796",
       "firstSix": "In addition the prevalence of vitamin",
       "sha256": "daeb91fc0eed6e3a43a49075d07a273bd7e58e8085ecf1dd8e0233d2f333589f"
-    },
-    "study/53s/row/4aa4043f873e2882cc12@2791d4269d68440710da6e6612c1fdbb3386a99946ca46073990c0ddd4cd3860": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Up to 50 of older adults",
-      "sha256": "71be56b4cae18a239fd6d4b3dbfc540ffdef3bc5676ae7e31b4b4368497618d0"
     },
     "study/53s/row/64ab92b94b39d5c7dbff@64ab92b94b39d5c7dbff8be40cc9a4137d68bb8e8881c4bfbaa70bec2041c818": {
       "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
@@ -520556,6 +520426,222 @@
       "locator": "PDF p. 39",
       "firstSix": "Recommendation Table 6 Recommendations for implan",
       "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
+    },
+    "question/mcq-67088690f11bae0070a29f5f/option/0@c762df3bc9422b52693c76391626d0aaa54f16fb5acb98e872876fc952c79a9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Given the decreased mobility and frequency",
+      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
+    },
+    "study/53s/row/81ba2b6c9b457490d252@d9fe9f6800a78e51eedeb9f980e425893066590728eaefbfdf73265f4c035e9c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Even among patients who were community-dwelling",
+      "sha256": "756a5033fcd57c6dd6719e564093d34d6305eca38f74e05f3370ecd399377264"
+    },
+    "question/mcq-aef3c629ece2ab30b9a741de/option/1@d785f35953c680ea5fd6d82f630e8b93f974393757fea804e053fa09e47124fd": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Even among patients who were community-dwelling",
+      "sha256": "756a5033fcd57c6dd6719e564093d34d6305eca38f74e05f3370ecd399377264"
+    },
+    "question/mcq-67088690f11bae0070a29f5f/option/1@6b8d94685d9594871cbb3b29961f959f684da5fe333c7199c553bd145479f756": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1380",
+      "firstSix": "Interventions for constipation such as senna",
+      "sha256": "348b97595e0ef8cd5659aa7363f60f7578795d3e7f7d452dd5b19dca4016e421"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/opening@1dad158f878a7626366333881714c622faf357aa40bbb24bdf8a74b66dc7677e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "No differences have been found in",
+      "sha256": "582858b6b44f353f13cb2a84acb8fe3436fee2202a0fd4dc08d7ae2c35683ba0",
+      "also": [
+        {
+          "source": "guidelines/PubMed-34623788-Neuman-2021-NEJM-REGAIN-spinal-vs-general-hip-fracture-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "The incidence of postoperative delirium was",
+          "sha256": "3164e06dcef684aaa4c221982403b8c5f0917b774d1092ea5b0f1b87082f428d"
+        }
+      ]
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/1@3f3de0fe021d135c5706599555ddc7a7a151cd08c2f25471dd12c9845b32097b": {
+      "source": "guidelines/PubMed-34623788-Neuman-2021-NEJM-REGAIN-spinal-vs-general-hip-fracture-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "The incidence of postoperative delirium was",
+      "sha256": "3164e06dcef684aaa4c221982403b8c5f0917b774d1092ea5b0f1b87082f428d"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/0@99d366bdc7cfb9b9d598b96efa0177793cbe1d704d6bad56c403d02e5475b62d": {
+      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Four consensus statements were achieved peripheral",
+      "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/0@399a16cd4ce69b856004da25c693d90ae7136c616a491be53f9d0b9519328649": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 388",
+          "firstSix": "While this does not necessarily preclude",
+          "sha256": "a5419b2760717d8bc4ad9220d675a4eb3eb6ef8295460572721e5db183e5afac"
+        }
+      ]
+    },
+    "question/mcq-67088690f11bae0070a29f5f/option/0@93a1f27d1a446c491b6307ec898497ff9aab43531feeb64e52a6f739746fccbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Given the decreased mobility and frequency",
+      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
+    },
+    "study/53s/row/81ba2b6c9b457490d252@cf4ba98b040eb66b50b8d6a62404c5762abf03447baa65db80456462ae31c4eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Most hip fracture patients plateau in",
+      "sha256": "37854a13ed5a48b81b86589d7a09d149c153266c62bb3d601450948f4ecb7a7d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 801",
+          "firstSix": "The occurrence of complications may alter",
+          "sha256": "6e1e3dd37b1e4148804d7671beba74491f78f930bdce13f9166b3de5fad41dfd"
+        }
+      ]
+    },
+    "study/53s/sentence/19d8866563d85a147683@19d8866563d85a14768306303a4c34481e6caa6587ce21fbe4a1423fcbfe992d": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Perform surgery on the day of",
+      "sha256": "ddfce6e1e93cc8f6880ba313fae4b58d825a05be5fba3461e9926b05f1a679b5"
+    },
+    "study/53s/sentence/8f69ff0589a58514d0e0@8f69ff0589a58514d0e0b963a1da5f3353627db2087ca98263b0469f1733e31d": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 797",
+          "firstSix": "No differences have been found in",
+          "sha256": "582858b6b44f353f13cb2a84acb8fe3436fee2202a0fd4dc08d7ae2c35683ba0"
+        },
+        {
+          "source": "guidelines/PubMed-34623788-Neuman-2021-NEJM-REGAIN-spinal-vs-general-hip-fracture-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "The incidence of postoperative delirium was",
+          "sha256": "3164e06dcef684aaa4c221982403b8c5f0917b774d1092ea5b0f1b87082f428d"
+        }
+      ]
+    },
+    "question/mcq-67088690f11bae0070a29f5f/trap@756ece52c9cecf2d373e004036a95e02d6d52a3735eb7f9ddc41a15402bde1de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Given the decreased mobility and frequency",
+      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
+    },
+    "question/mcq-aef3c629ece2ab30b9a741de/option/1@ea547173b2604fa9ebff3f9a0613b5f9d7b0ee923384f1e2079ff6055cb6f8a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Up to 50 of older adults",
+      "sha256": "71be56b4cae18a239fd6d4b3dbfc540ffdef3bc5676ae7e31b4b4368497618d0"
+    },
+    "question/mcq-37a5db1377bb0057632d6ee0/option/3@2c86f734474482586a3c67ba8dcc8a17dff668c3d0041457f1251a74ec467423": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "This is 12.5 times more than",
+      "sha256": "e58a7914277cdd96bed53ee0800d38e0cede025eaf5a702610b37d1f1fdf29c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 796",
+          "firstSix": "Older women lose nearly 3 of",
+          "sha256": "1cd34df6e370ba295ed93e8a748be99f105b17c265ce9924a876808f09a1efc5"
+        }
+      ]
+    },
+    "question/mcq-37a5db1377bb0057632d6ee0/option/3@d500331f5b7cfe65a249b21ecebc0ea53fef35d9391faf0af93c45aa3bcdd379": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "Older women lose nearly 3 of",
+      "sha256": "1cd34df6e370ba295ed93e8a748be99f105b17c265ce9924a876808f09a1efc5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 796",
+          "firstSix": "This is 12.5 times more than",
+          "sha256": "e58a7914277cdd96bed53ee0800d38e0cede025eaf5a702610b37d1f1fdf29c6"
+        }
+      ]
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/2@c83345d0bbb85c245044c147beda9fc5e8895f93835f073a39af885bf309b11b": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/1@39007803f3788359234c3f94a80cee4e4cef2b3cc1f7a9efa667263269fc039b": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "also": [
+        {
+          "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Consider checking apixaban or aXa plasma",
+          "sha256": "40626ba34630ce5ff2ea6b1a15e77ea83d67f94215c40c6c92ca56555affa337"
+        }
+      ]
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/trap@76d06623ea8871d114462f6e9c16f4bcf47530904d40ed99a8337017c2801bc3": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/trap@3ea52f68841e24a934958e811eb418fe70c4283a35825e2d7fb6d1b847b7fbd0": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Perform surgery on the day of",
+      "sha256": "ddfce6e1e93cc8f6880ba313fae4b58d825a05be5fba3461e9926b05f1a679b5",
+      "also": [
+        {
+          "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+          "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483"
+        }
+      ]
+    },
+    "study/53s/row/81ba2b6c9b457490d252@05c6db98b31349283de37ac8bac95813ab5a95dad029f0f9a4a495c30a5e4839": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Up to 50 of older adults",
+      "sha256": "71be56b4cae18a239fd6d4b3dbfc540ffdef3bc5676ae7e31b4b4368497618d0"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/opening@d1c5d5503e5a5fd7d15fec74af9ce65c805c0dea137dbd9862b646726015cf53": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "also": [
+        {
+          "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "The updated recommendations are clearly denoted",
+          "sha256": "a917b0e81429ea531e96244811516d33aea9e8c2a56c5288b235d94c48e8add5"
+        }
+      ]
+    },
+    "question/mcq-67088690f11bae0070a29f5f/trap@4c6bac53dd83b8923b72937af792148a613b997f3d972230c4a2fafcb0f18fa6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Given the decreased mobility and frequency",
+      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
     }
   },
   "corrections": {
@@ -524984,8 +525070,8 @@
       "change": "4d49a7733960e231e050a951a770409f27e1b9eaedf09c8b378b39058663a5a3"
     },
     "question/mcq-10163f2b99f5abe875d7d917": {
-      "issue": "explanation-contrast",
-      "change": "e186c9764bd8270110107161bf8798052a7b75bbd839c9fd187b5411c5def734"
+      "issue": "t3-2612/s53/mcq-10163f2b99f5abe875d7d917",
+      "change": "8f67be787754b63b3987ff18e8115a8e9d44b835ccfb6b7d18ec014611047721"
     },
     "question/mcq-1022c846920c65105d58e1d0": {
       "issue": "explanation-contrast",
@@ -529328,8 +529414,8 @@
       "change": "b00ccb57252e65036393cc71a37ac5657873d86285b900858281218649fbfab3"
     },
     "question/mcq-37a5db1377bb0057632d6ee0": {
-      "issue": "explanation-contrast",
-      "change": "25b2ddca7abcc018b871fd33386ad4880cd08ee95384862e16810630af91a175"
+      "issue": "t3-2612/s53/mcq-37a5db1377bb0057632d6ee0",
+      "change": "5f97c5944dd8b0eb83b545ba9f7d3103e6d7a0ec379b0a7bf275cba866f648a8"
     },
     "question/mcq-37b319d5146d3ff138924418": {
       "issue": "parked-unchecked-16.12.2026",
@@ -534516,8 +534602,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-67088690f11bae0070a29f5f": {
-      "issue": "explanation-contrast",
-      "change": "ad42c52e4ed933dcd0992af363434699b12e2087c8f2e22f267e76751b8040e3"
+      "issue": "t3-2612/s53/mcq-67088690f11bae0070a29f5f",
+      "change": "bb84d67591a27c08322d9f7028861eb8e675928ba9dac2b55ed12706bd22c94b"
     },
     "question/mcq-6713dfe35a4e4b3d06814a91": {
       "issue": "weakfix-batch02-mcq-6713dfe35a4e4b3d06814a91",
@@ -542208,8 +542294,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-aef3c629ece2ab30b9a741de": {
-      "issue": "explanation-contrast",
-      "change": "374da196631078b6b7d948b2f61b7453479511e6a24feb820210c6f93b1cefda"
+      "issue": "t3-2612/s53/mcq-aef3c629ece2ab30b9a741de",
+      "change": "31138c3f6ffdb52a80647a9727f8e1c2408e5fd0ed7abab95636ccb8f36b5a24"
     },
     "question/mcq-af169ed5aa333e9821bb8daf": {
       "issue": "parked-unchecked-16.12.2026",
@@ -556992,8 +557078,8 @@
       "change": "192ddfbd04ad5b4340ff9fb99b810be52fb0c991c9cbc9ca425c7f7e00f683fd"
     },
     "study/53s": {
-      "issue": "law-2612/s53/53s",
-      "change": "bc2a83fdb04e470316e4db6c49bc280e63bdb65cd8dd269415c9038e1bd3ec5d"
+      "issue": "t3-2612/s53/53s",
+      "change": "00b35b9d9e4fde3ab54e02c5bd2d6736075c6776e8399ba062f26c29dbe80e26"
     },
     "study/54s": {
       "issue": "lost-facts-2612/54s",
