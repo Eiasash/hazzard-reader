@@ -1421,7 +1421,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     // The heading says the verdict too: whole above the strip it stands, half behind it it waits for the first scroll.
     if(head.getBoundingClientRect().bottom<=button.getBoundingClientRect().top)word.remove();
     else strip.dataset.rest='';
-    button.onclick=()=>section.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+    window.HazzardDebug?.study?.strip('strip');
+    button.onclick=()=>{window.HazzardDebug?.study?.strip('stripTap');section.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});};
     host.addEventListener('scroll',check,{passive:true});
   }
   function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false,actions='',verdict=null}={}){

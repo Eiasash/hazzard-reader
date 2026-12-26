@@ -8,7 +8,8 @@
     const observer=new PerformanceObserver(list=>list.getEntries().forEach(callback));
     observer.observe({type:kind,buffered:true});return true;
   }
-  // Never collect DOM text, values, raw URLs, arguments, answer indices or error messages.
+  // Never collect DOM text, values, raw URLs, arguments, answer indices or error messages. The one exception: the words of
+  // the last 50 searches that found nothing, on this device and in the reader's own saved file.
   const events=[], opens=[], stalls=[], restores=[], timing={};
   const keep=(list,item,max=30)=>{list.push(item);if(list.length>max)list.shift();return item};
   const stamp=()=>new Date().toISOString();
@@ -158,7 +159,7 @@
     function commit(empty=search?.empty??null){
       if(!search)return;
       clearTimeout(search.timer);
-      u.search(search.box,search.length,empty);
+      u.search(search.box,search.length,empty,search.text);
       search=null;
     }
     function hit(el){
@@ -181,7 +182,7 @@
       const length=input.value.length;
       if(!length){if(search)commit();refresh();return;}
       if(!search){u.startSearch(box);refresh();}
-      search={input,box,length};
+      search={input,box,length,text:input.value};
       search.timer=setTimeout(safe(()=>{
         search.waited=true;
         if(box==='Topics')matches(input,input.closest('dialog')?.querySelector('.directory-topic-list .topic-row:not([hidden])')?1:0);
@@ -322,7 +323,7 @@
     addEventListener('hazzard-today-progress',()=>{if(view.kind==='today'||view.kind==='quick')refresh()});
     return {refresh,answerClock:safe(u.answerClock),trackAttempt:safe(u.trackAttempt),tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
       note:safe(note),changed:safe(changed),bookChanges:safe(bookChanges),removed:safe(removed),bookmark:safe(bookmark),
-      opened:safe(opened),media:safe(media),card:safe(card)};
+      opened:safe(opened),media:safe(media),card:safe(card),strip:safe(u.strip)};
   }
   function destination(url){
     const p=url.searchParams,id=p.get('chapter'),panel=p.get('panel'),tab=p.get('tab');
@@ -484,7 +485,7 @@
     // Only this live view knows the attempt ID. Usage receives totals only.
     let frameAttempts=new WeakMap(),attempt,watching=false,returnTo,recentReturn,arrival;
     const readyToRead=5000;
-    let sitting=0,taps=0,started=false;
+    let sitting=0,taps=0,started=false,graded=null,answeredAt=-Infinity;
     function answerClock(q){
       tick();
       if(!meta.q||meta.q.id!==(q.id||q)||meta.phase!=='question'||!meta.kind)return null;
@@ -546,6 +547,7 @@
       if(meta.phase==='explanation'&&meta.kind&&phaseTime>0){
         const q=questions();
         bump(q,'e',phaseTime);
+        if(graded)bump(q,graded==='right'?'er':'ew',phaseTime);
         if(depth)inc(q.p||={},depth);
       }
       if(meta.phase==='explanation'){
@@ -627,6 +629,7 @@
         if(info.total>0)tab.p=Math.max(tab.p||0,Math.ceil(4*(info.position+1)/info.total));
       }
       if(meta.phase!==info.phase||meta.token!==info.token||meta.kind!==info.kind)endPhase();
+      if(info.token!==meta.token)graded=null;
       name=next;meta=info;
       // List hides the explanation. Resume the same grade only while that
       // question frame is still alive, without counting time in the sheet.
@@ -761,7 +764,7 @@
       answerClock,trackAttempt,mark,opened,sections,gradedTopic,chapter,headingFor:node=>window.HazzardSections?.headingFor(node),
       screen,chosen:chosenNow,grades,
       answer(outcome){
-        chosenNow();
+        chosenNow();graded=outcome;answeredAt=performance.now();
         gradedTopic(meta.q,outcome,meta.review);
         grades(meta.kind,meta.source,1,Number(outcome==='right'),Number(outcome==='wrong'));
       },
@@ -769,6 +772,8 @@
         if(meta.kind)inc(questions(),key,n);
         else if(meta.read)inc(reading(),key,n);
       },
+      // Once for each answer, not again when the reader looks back.
+      strip(key){if(key==='stripTap'||performance.now()-answeredAt<3000)track.count(key);},
       exposure(visible){tick();watching=visible;},
       quarter(n){
         if(meta.phase==='explanation'){watching=true;depth=Math.max(depth,n);}
@@ -778,13 +783,19 @@
         tick();lookedAgain();
         if(searches.get(box)?.done||!searches.has(box))searches.set(box,{start:studyTime});
       },
-      search(box,letters,empty){
+      search(box,letters,empty,text){
         tick();
         const s=searches.get(box)||{start:studyTime};
         if(s.done)return;
         const x=bucket(row(),'x',box);
         inc(x,'n');inc(x,'l',letters);
-        if(empty===true)inc(x,'miss');
+        if(empty===true){
+          inc(x,'miss');
+          // One word typed with pauses is one search.
+          const list=data.lost||=[],before=list.at(-1),words=text.trim().slice(0,60);
+          if(before?.[1]===box&&words.startsWith(before[2]))list.pop();
+          list.push([cal.d,box,words]);
+        }
         if(empty===null)inc(x,'unknown');
         s.done=true;searches.set(box,s);
       },
@@ -845,6 +856,7 @@
           db.tail={d,start,stop};
         }
       }
+      if(batch.lost)db.lost=[...(db.lost||[]),...batch.lost].slice(-50);
       if(batch.update)db.update=batch.update;
       if(db.update&&batch.returned&&batch.returned.version!==db.update.version){
         const dt=batch.returned.at-db.update.at;
@@ -978,7 +990,7 @@
         const latest=db.tail&&db.days[db.tail.d]?.i?.at(-1);
         if(latest&&wall-db.tail.stop>=0&&wall-db.tail.stop<gap)latest[6]='open';
         const days=Object.values(db.days).sort((a,b)=>a.d.replace(/^W/,'').localeCompare(b.d.replace(/^W/,''))).map(describe);
-        return {today:cal.d,known:[...new Set(controls.map(c=>c[1]))],days,omitted:db.omitted};
+        return {today:cal.d,known:[...new Set(controls.map(c=>c[1]))],days,omitted:db.omitted,lost:db.lost||[]};
       }catch{return null}
     }
     // Only fixed selectors can name a missed target. Never derive a name from HTML,

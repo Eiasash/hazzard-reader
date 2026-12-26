@@ -311,7 +311,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          const url=new URL(location.href);
          if(directoryPick&&cur&&url.searchParams.get('q')!==cur.id)url.searchParams.set('q',cur.id);
          const sessionKey=directoryRun||directoryPick||sitting?url.search:params.get('session');
-         const sessionView={sessionKey,id:cur?.id||null,finished:fixedPractice&&position>=visible().length,scroll:Math.max(0,host.scrollTop),retryAnswers:freshSitting()||retakes.size?[...retryAnswers]:null};
+         const sessionView={sessionKey,id:cur?.id||null,finished:fixedPractice&&position>=visible().length,scroll:Math.max(0,host.scrollTop),back:lookingBack,retryAnswers:freshSitting()||retakes.size?[...retryAnswers]:null};
          try{
            if(url.href!==location.href)HazzardRouter.commitUI(url,{...history.state,sessionView},true);
            else HazzardScreenResume.keep({sessionView});
@@ -327,7 +327,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(todayMode){
          const id=visible()[position]?.id;
          todayActive=id||null;persistTodaySession();
-         try{HazzardScreenResume.keep({reviewView:{id,finished:position>=visible().length,scroll:host.scrollTop,run:todayRun?.run}});}catch{storageError=HazzardHealth.trouble.position;}
+         try{HazzardScreenResume.keep({reviewView:{id,finished:position>=visible().length,scroll:host.scrollTop,back:lookingBack,run:todayRun?.run}});}catch{storageError=HazzardHealth.trouble.position;}
          return;
        }
       const view=viewState();if(!view)return;
@@ -1840,6 +1840,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const rv=todayMode?history.state?.reviewView:null;
           const hasSnapScroll=snapMcq&&!snapMcq.browsing&&snapMatchesTarget&&Number.isFinite(snapMcq.scrollTop);
           if(rv?.finished&&rv.run===todayRun?.run&&visible().every(doneInSet))position=visible().length;
+          // Looking back goes on after a reload or a return from another tab.
+          lookingBack=!changedSlot&&!!(rv?.run===todayRun?.run&&rv?.back||sessionViewState?.back);
           if(changedSlot){
             render();host.scrollTop=0;return;
           }
