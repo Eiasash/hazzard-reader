@@ -196,7 +196,7 @@ const orderedChapters=[...chapterCatalog.values()].sort((a,b)=>chapterNumberOrde
 const summaryId=c=>c.number==='articles'?'articles':c.number==='law'?'laws':c.number+'s';
 const summaryChapters=()=>orderedChapters.filter(c=>c.number==='articles'||manifestChapters.some(s=>String(s.number)===summaryId(c)));
 function nextChapterQuestions(chapter){
-  const list=summaryChapters().filter(c=>rankedChapterId(String(c.number))),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
+  const list=summaryChapters().filter(c=>c.hasQuestions!==false&&rankedChapterId(String(c.number))),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
   return next?'?chapter='+summaryId(next)+'&view=questions':'';
 }
 const CHAPTER_SORT_KEY='hazzard-chapters-sort-v1';

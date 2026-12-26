@@ -1561,7 +1561,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const [chapterData,previews]=(/^\d+$/.test(chapter)||(lawChapter||articleChapter)&&(browsing||directoryPick||directoryRun))?await Promise.all([
           HazzardEvidence.forChapter(chapter),browsing||directoryPick||directoryRun?HazzardQuestionData.chapterStems(chapter):null
         ]):[];
-        const compactBank=bankMode||mockMode||lawChapter||articleChapter;
+        const harrison=/^H([0-9]+)$/.exec(chapter);
+        const compactBank=bankMode||mockMode||lawChapter||articleChapter||!!harrison;
         const chapterIds=chapterData?.currentChapters?.[chapter];
         if(chapterIds||compactBank){
            const requested=params.get('q');
@@ -1570,9 +1571,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            [context]=await Promise.all([HazzardStudyHome.reviewContext(linked),(lawChapter||articleChapter)?loadAliases():null]);
            ({toc,topics,collections}=context);
            directoryMembers=HazzardPracticeDirectory.chapterMembership(context);
+           // The reference supplement also contains links to related reading.
+           // Use the same assignment as the chapter filter and Progress.
+           if(harrison)directoryMembers.set(chapter,directoryMembers.get('ima-harrison-22e-ch'+harrison[1])||new Set());
            const assigned=directoryMembers.get(chapter)||new Set();
-           if(chapterData&&/^\d+$/.test(chapter))for(const id of Object.keys(chapterData.questions||{}))assigned.add(currentId(id));
-           if(chapterData&&/^\d+$/.test(chapter))directoryMembers.set(chapter,assigned);
            items=crossChapter||!directoryMembers.has(chapter)?context.catalog:context.catalog.filter(q=>assigned.has(q.id));
           // Each hydrated official item carries the same bibliography as the full reference map.
           evidence={study:context.evidence.study,studyPassages:context.evidence.studyPassages||{},questions:{...chapterData?.questions}};
@@ -1794,6 +1796,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          if(retrySession&&!weakTopic&&visible().every(doneInSet)&&!sessionViewState?.id)position=visible().length;
          if(mockMode&&!building&&paper&&params.get('run')==='1'&&!reviewingPaper)position=paper.position;
         if(directoryPick&&target&&!directoryRows.some(q=>q.id===currentId(target))){
+          // Preserve a saved link to a case that moved since the last
+          // visit without putting it back in the unrelated chapter.
+          const priorQuestion=context?.catalog.find(q=>q.id===currentId(target)&&!q.retired);
+          const {topics}=HazzardPracticeDirectory.restoreFilters(chapter,params);
+          if(priorQuestion&&!HazzardPracticeDirectory.selected([priorQuestion],{topics},directoryMembers).length){
+            HazzardRouter.go('?chapter=bank&q='+encodeURIComponent(currentId(target)),{replace:true});
+            return;
+          }
           host.innerHTML='<div class="mcq-page"><p>This question no longer matches the list.</p><a data-directory-back href="'+escape(directoryURL())+'">Return to questions</a></div>';return;
         }
         const first=target?items.find(q=>q.id===currentId(target)):visible()[position];

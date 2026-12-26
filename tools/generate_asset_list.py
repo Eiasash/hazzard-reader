@@ -213,6 +213,12 @@ self_graded_question = re.compile(
     r'^\*\*\d+\.\s+[\s\S]+?\*\*[ \t]*\n+[ \t]*<details><summary>[^<]*</summary>[\s\S]*?</details>',
     re.MULTILINE,
 )
+# Only show a Questions tab on a Harrison lesson with a study set.
+assignments = question_files['data/mcq/reader-chapters.json']
+question_chapters = {str(q.get('studyChapter', assignments.get(q['id'], [q.get('chapter')])[0]))
+                     for q in question_files['data/mcq/catalog.json'] if not q.get('retired')}
+study_refs = json.loads((ROOT/'data/mcq/exam-references.json').read_bytes())['study']
+question_chapters.update(ch for ch,record in study_refs.items() if record['ids'])
 pack_chapters = {}
 for chapter in manifest['chapters']:
     path = 'chapters/' + chapter['file']
@@ -221,6 +227,16 @@ for chapter in manifest['chapters']:
     if base_chapter != 'articles':
         base_chapter = base_chapter.removesuffix('s')
     pack_chapters[path] = base_chapter
+    if base_chapter.isdigit():
+        if base_chapter not in question_chapters:
+            chapter['hasQuestions'] = False
+        else:
+            chapter.pop('hasQuestions', None)
+    if re.fullmatch(r'H[0-9]+', base_chapter):
+        if 'ima-harrison-22e-ch'+base_chapter[1:] in question_chapters:
+            chapter['hasQuestions'] = True
+        else:
+            chapter.pop('hasQuestions', None)
     text = (ROOT / path).read_text(encoding='utf-8')
     if chapter['kind'] == 'study':
         count = (len(re.findall(r'<details\b[^>]*\bdata-check-key=', text))
