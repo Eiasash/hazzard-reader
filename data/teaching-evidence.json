@@ -18659,18 +18659,6 @@
       "firstSix": "The published report from the conference",
       "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
     },
-    "question/mcq-07a0a9e2878a95719dcccce2/option/0@2ac45bd796e8e781c1900586b7dd5d3824640643001918208ab2ec65dece08cc": {
-      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "In all patients 65 years of",
-      "sha256": "150a6c4beaa17033c6d7e7780a177968a13b581977095ad0af0ea7546e31534b"
-    },
-    "question/mcq-07a0a9e2878a95719dcccce2/option/0@f9a84960e5e5500e38eea72f442443c2dd7ebfd8be8809d7acc7cac6f7c96925": {
-      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "In all patients 65 years of",
-      "sha256": "150a6c4beaa17033c6d7e7780a177968a13b581977095ad0af0ea7546e31534b"
-    },
     "question/mcq-07a0a9e2878a95719dcccce2/option/1@50fe566662aef95e2323652d57d2fced3e9aef96a41a0fd604939118bd1de089": {
       "source": "Hazzard 8e",
       "locator": "p. 617",
@@ -27785,30 +27773,6 @@
       "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
       "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
     },
-    "question/mcq-0e6d84b15f6cc59dec2289b4/opening@1f58862148de60d9dcfac539708eb1b415f51d0af27ee15609a6417c36ef46b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Weight loss unintentional sarcopenia loss of",
-      "sha256": "70f5f9493cbcdc7bd30f8f22a9cf703322bf45f50576b04d928a3065d988991c"
-    },
-    "question/mcq-0e6d84b15f6cc59dec2289b4/opening@642fd6e40deab76c1426c3fbffa6070bc2fabb788996f155212e2249616ffd1c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "question/mcq-0e6d84b15f6cc59dec2289b4/option/0@113929f6bb0c2dfc688cac628a9bed800b5823b8057ba32d888320f271b146a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "question/mcq-0e6d84b15f6cc59dec2289b4/option/0@837762df9479a7e49dd5af57b15b4e2a994c7d8e8b870d98fc74b4b66700975b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
     "question/mcq-0e6d84b15f6cc59dec2289b4/option/1@39eef234d19824de943e52d4017d61ed7a2d076f03b5a1f852393aaef1632efa": {
       "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
       "locator": "section: Geriatric syndromes",
@@ -27832,18 +27796,6 @@
       "locator": "p. 621",
       "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
       "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "question/mcq-0e6d84b15f6cc59dec2289b4/option/3@585dceb0a02a137754c4de8794a60d4ac8ae89ed4b777b8ddbdeec5a36ad5b49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "The first problem is the lack",
-      "sha256": "1ffb1b3efa6faeb8c8acc80c502601e900e543125311a8d9c22c39a3978482e8"
-    },
-    "question/mcq-0e6d84b15f6cc59dec2289b4/option/3@a34f15ea1e934f26bc9b60393cb11780c4f2e452b42d94ccca605361497fe9a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "The first problem is the lack",
-      "sha256": "1ffb1b3efa6faeb8c8acc80c502601e900e543125311a8d9c22c39a3978482e8"
     },
     "question/mcq-0e6d84b15f6cc59dec2289b4/trap@7c2213dd6c41d3540797e4d7ce5b0f8fdc1590bc34b3953ca65aa7528d686e09": {
       "source": "Hazzard 8e",
@@ -55172,18 +55124,6 @@
       "firstSix": "In particular the phenotype of frailty",
       "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
     },
-    "question/mcq-2711da3e1a8f5a56075b9070/option/2@254babe0470a6dc3924062d308bf3d0324d7fb1590d59c1f2ec0370a8f60bd44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Interestingly it is becoming clear that",
-      "sha256": "d96e3ad1fc54e22f4ea41c338cd99e15775cb9a87671e8a6df73d3be6d35815d"
-    },
-    "question/mcq-2711da3e1a8f5a56075b9070/option/2@b811759df808aa6abd3a1d124259e51d918601c6f75cb19892779d48196d5e40": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Interestingly it is becoming clear that",
-      "sha256": "d96e3ad1fc54e22f4ea41c338cd99e15775cb9a87671e8a6df73d3be6d35815d"
-    },
     "question/mcq-2711da3e1a8f5a56075b9070/option/3@1c02161469fa1e2320c0358249895d73da24135fe4ca49ef601df4384c775065": {
       "source": "Hazzard 8e",
       "locator": "p. 627",
@@ -69777,12 +69717,6 @@
       "locator": "p. 617",
       "firstSix": "There was consensus that because frailty",
       "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
-    },
-    "question/mcq-3366943ea6366a3318654eaa/trap@e58021ff35382ee68bbc46afd3285033b3d95ea50f54e1e411277612d8b43595": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "The published report from the conference",
-      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
     },
     "question/mcq-337fb16dd9a502a6454e5030/key-note@606f83f03f026e04932ea056c40720500ae55624231a5800b4c4f03b52c051c1": {
       "firstSix": "No support for this prediction was",
@@ -105764,18 +105698,6 @@
       "firstSix": "Subsequent changes include a decrease in",
       "sha256": "0c1070f1855d5b5e4493beba0572260e2b16fb54d8c54c83fb44f3790c44275a"
     },
-    "question/mcq-5243aa556e0d2320e60b280e/opening@3b425d6862f5519fdd638dec0443224c3b4b4109ebc65ad8bc5d1c6a5dfa01cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Weakness Grip strength lowest 20 by",
-      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
-    },
-    "question/mcq-5243aa556e0d2320e60b280e/opening@cb5f93905a85a4dc2cb0c6f66dce96caaf55e601fc9a8bb223a72b3b4aac8374": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Walking time/15 ft slowest 20 by",
-      "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918"
-    },
     "question/mcq-5243aa556e0d2320e60b280e/option/0@2eb59cdf634c27e0a7c3726d0ac53ae1463b84bc7a475cc7986cc562a04d9c0d": {
       "source": "Hazzard 8e",
       "locator": "p. 620",
@@ -122489,12 +122411,6 @@
       "sha256": "63ec20b487c3831b3b876bf7d5fa370a82034310ee2ec7cb7127a89262e3f954"
     },
     "question/mcq-5ee6f14e2cfd067882a05ec6/opening@d0adccabf1d24220e6f0c0238475191fbf52825085cc10c19277ff87748c030a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Walking time/15 ft slowest 20 by",
-      "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918"
-    },
-    "question/mcq-5ee6f14e2cfd067882a05ec6/option/0@788077fbd0f76d27f67d52fd486666474d0df5d9d507ecf7b661c372f6225aac": {
       "source": "Hazzard 8e",
       "locator": "p. 620",
       "firstSix": "Walking time/15 ft slowest 20 by",
@@ -148982,18 +148898,6 @@
       "locator": "p. 620",
       "firstSix": "Weakness Grip strength lowest 20 by",
       "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
-    },
-    "question/mcq-7444d692ff82667f2d542ca2/option/3@0207d69f404faa5a49e7b7a35de5381e9d0d9235ef975f48127a862c51243783": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Low activity kcal/wk lowest 20 males",
-      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
-    },
-    "question/mcq-7444d692ff82667f2d542ca2/option/3@bf6831cca93859b97bb77a3e6fda6633de6658fc4556b531c2e735b64f2c0964": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
     },
     "question/mcq-7444d692ff82667f2d542ca2/trap@44cb919e159bf577037d1eaeeeff8d34b910ab79e301a0ca9a53c7ca2414c8fa": {
       "source": "Hazzard 8e",
@@ -218976,12 +218880,6 @@
       "firstSix": "Weight loss of 5 or more",
       "sha256": "fe10780934a219e13c9b56a8a6e1dde75d3ea6abc36e303ebf246dfc0718f26d"
     },
-    "question/mcq-b04539f909c763ab6b570e67/option/0@b3b1f65744a50a36d5cb0f9d52f524e1034cf0f89d775d3c189c3e209e350f05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "The CGA identifies clinically significant aging-related",
-      "sha256": "806f1ef7fe3d579d454ad6adf365aa5c9e795c744dd894aa39041e5eb93b854d"
-    },
     "question/mcq-b04539f909c763ab6b570e67/option/1@593f781fe66466bdb62af8735331a0840e9a3ea02f1804561490488ee603a0b0": {
       "source": "Hazzard 8e",
       "locator": "p. 620",
@@ -218993,12 +218891,6 @@
       "locator": "section: RECOMMENDATIONS",
       "firstSix": "GAM includes using GA findings to",
       "sha256": "0368cdb84254613fa14f92b128014142b6b571a73923c9a4d6acdfdf08a45195"
-    },
-    "question/mcq-b04539f909c763ab6b570e67/option/3@c3f706a03b23f4c9499b74a45857e64bd9c6334676cc7a5ec9362616527d0ce1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "The CGA identifies clinically significant aging-related",
-      "sha256": "806f1ef7fe3d579d454ad6adf365aa5c9e795c744dd894aa39041e5eb93b854d"
     },
     "question/mcq-b04539f909c763ab6b570e67/trap@90824fe20135297e97b03a2f7ed3ad740e1c1ffda5357c21a5f0c1bd375fd0e2": {
       "source": "Hazzard 8e",
@@ -487424,12 +487316,6 @@
       "firstSix": "For individuals screened as positive for",
       "sha256": "948a37f9f60d9d7edebd2209810764feeddaa6ce45029bda43734fb254215015"
     },
-    "study/42s/row/e9b4a4cc6056875794ab@cc182312bbee4cddae4daf4703d7b7522eb865443395947311ab67ce3c98cab9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 627",
-      "firstSix": "Consequently it is difficult to predict",
-      "sha256": "7d25e39ffdcfbe5e18c6906fa004def316479938dd4f08f01c9988128c2e7612"
-    },
     "study/42s/row/8a546ca3d4590edb0f88@472aaeccd1597647ea212f8dcef9dfd591d8436100e68385a976e3e1c26f4841": {
       "source": "Hazzard 8e",
       "locator": "p. 125",
@@ -488584,12 +488470,6 @@
         }
       ]
     },
-    "study/42s/row/e9b4a4cc6056875794ab@05c88d22cd8857392065fc3e07c62adf82d209cee8feee094198a996468bf729": {
-      "source": "Hazzard 8e",
-      "locator": "p. 627",
-      "firstSix": "In these cases the conceptual framework",
-      "sha256": "768d9e90b0b24b6b24d7a2b151b856df3846dba144c7a01c25fa260cf0758d3b"
-    },
     "study/42s/row/2c349e57ea153a61d27d@3ee2cac3d6ed2e64ef03c23b49061dc16820506905d0d3d1656b0dc89479bfaa": {
       "source": "Hazzard 8e",
       "locator": "p. 628",
@@ -488713,6 +488593,262 @@
       "locator": "p. 617",
       "firstSix": "The published report from the conference",
       "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
+    },
+    "question/mcq-07a0a9e2878a95719dcccce2/option/0@f33152e6399fe231b656c43ccadbc86f01fa6412b6f29ebef482aac962a5765b": {
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
+    },
+    "question/mcq-07a0a9e2878a95719dcccce2/option/0@07033f3b0410aa70ed79d93c485e2093fdb8ef10cddcd0ef1b4e03fe725a8124": {
+      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "In all patients 65 years of",
+      "sha256": "150a6c4beaa17033c6d7e7780a177968a13b581977095ad0af0ea7546e31534b"
+    },
+    "study/42s/row/d2060c0728e3267eaa6c@cc182312bbee4cddae4daf4703d7b7522eb865443395947311ab67ce3c98cab9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Consequently it is difficult to predict",
+      "sha256": "7d25e39ffdcfbe5e18c6906fa004def316479938dd4f08f01c9988128c2e7612"
+    },
+    "question/mcq-0e6d84b15f6cc59dec2289b4/option/3@169e1cdab488e60d5a912480b05fe4958ddbc4b366be220d90b29649a07f7e3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/2@0e7bf24665faa131ba8361e56347e840c05de1777ea02bb1aea94a88314e45d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Interestingly it is becoming clear that",
+      "sha256": "d96e3ad1fc54e22f4ea41c338cd99e15775cb9a87671e8a6df73d3be6d35815d"
+    },
+    "question/mcq-b04539f909c763ab6b570e67/option/0@30b983a1f5a039528414668fc7cbafb1e0be3457ae749d97c875a2c9beadc4eb": {
+      "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "The Expert Panel reiterates its overarching",
+      "sha256": "942f516624085b31d60e9a25e96c045e4cfa01eb95056a303b1f0409529e1038",
+      "also": [
+        {
+          "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt",
+          "locator": "section: RECOMMENDATIONS",
+          "firstSix": "A GA should include high priority",
+          "sha256": "1596151014b5bb66e3c05d5e169a64b964d9ca500988078bf73db4f19bc839a1"
+        }
+      ]
+    },
+    "question/mcq-0e6d84b15f6cc59dec2289b4/opening@6fb1e3708418bc30e05b65f88cbed86eb34cf3139b652cb74e50bb513599d237": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 619",
+          "firstSix": "In particular the phenotype of frailty",
+          "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+        }
+      ]
+    },
+    "question/mcq-7444d692ff82667f2d542ca2/option/3@a5c8b7a1fdb941a1498cb7000f1e14b55e633ad9d71b851b41e14c96062f0139": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "question/mcq-b04539f909c763ab6b570e67/option/3@5d0cee284493e284d87e6877ef13e53fed793974917a793d8061bf677252447e": {
+      "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "A GA should include high priority",
+      "sha256": "1596151014b5bb66e3c05d5e169a64b964d9ca500988078bf73db4f19bc839a1"
+    },
+    "question/mcq-0e6d84b15f6cc59dec2289b4/option/0@acd2482cee0d320c938b5300a9fd6fc89076cb8e07873c7457426de346522822": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 619",
+          "firstSix": "In particular the phenotype of frailty",
+          "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+        }
+      ]
+    },
+    "question/mcq-0e6d84b15f6cc59dec2289b4/option/3@e38f312ea4ff93af406b3d7bd78c76056c9b7834d7984bfd976e20d09e44857d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "The first problem is the lack",
+          "sha256": "1ffb1b3efa6faeb8c8acc80c502601e900e543125311a8d9c22c39a3978482e8"
+        }
+      ]
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/2@7aeda88507078c4617a3ba07f38df6d871417d49c5832c96816b01a7bf076a56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Moreover frailty increases the risk of",
+      "sha256": "07a5a7d186b7b341cacf2a464b304b6b6342888bd9fc4d7154012b36b7290931",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 626",
+          "firstSix": "Interestingly it is becoming clear that",
+          "sha256": "d96e3ad1fc54e22f4ea41c338cd99e15775cb9a87671e8a6df73d3be6d35815d"
+        }
+      ]
+    },
+    "question/mcq-5243aa556e0d2320e60b280e/option/2@cb5f93905a85a4dc2cb0c6f66dce96caaf55e601fc9a8bb223a72b3b4aac8374": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Walking time/15 ft slowest 20 by",
+      "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/trap@bce578be5291db47c8329bc963f549acd85aa7add9568dd92afbc2544168146d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Specific guidelines on how the presence",
+      "sha256": "21e3bc4a7934c6c4947bc0086180818903033f1a39fd6db476818725694faad8"
+    },
+    "question/mcq-b04539f909c763ab6b570e67/option/0@4cb4944fd2dc2aa7f0f55dd4f6edcac88db1c19ebda20685547c2d92f7fe6b64": {
+      "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "A GA should include high priority",
+      "sha256": "1596151014b5bb66e3c05d5e169a64b964d9ca500988078bf73db4f19bc839a1"
+    },
+    "question/mcq-7444d692ff82667f2d542ca2/option/3@440247d9685ec3ee9f9fa6d93fe37980caf0a8dd90bb62476fdb93ea35fd3d69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "study/42s/row/d2060c0728e3267eaa6c@29c62bfdf6b44fb9c118fbaa51d233fe932463c1397afa1c9b31b8c0060fde34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In these cases the conceptual framework",
+      "sha256": "768d9e90b0b24b6b24d7a2b151b856df3846dba144c7a01c25fa260cf0758d3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 627",
+          "firstSix": "Even in very old patients with",
+          "sha256": "65660713bc765385bffc5cc02a8f8ca4a9c5dd514825260fe7897a57b2fdf57a"
+        }
+      ]
+    },
+    "question/mcq-5ee6f14e2cfd067882a05ec6/option/0@b46ce6a85cca6b677e4bf9c442b05708f4d13e47dccaf4a5a1f15c453c33969c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "gender body mass index 3",
+      "sha256": "951ec4f72c36a2ad812c751429d1954cdf72f5e5ecbff07069cfe065255f5a58",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "Walking time/15 ft slowest 20 by",
+          "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918"
+        }
+      ]
+    },
+    "question/mcq-7444d692ff82667f2d542ca2/option/3@f8654d473560b508768f261a426595e38a531719f48e973d25dec6d194cc848e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "There was consensus that because frailty",
+      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 619",
+          "firstSix": "In particular the phenotype of frailty",
+          "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+        }
+      ]
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/0@a9e5376113ef8699e4e2fb16fbf2fc68e98963d0535ed8e668455ab83a13f313": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "question/mcq-0e6d84b15f6cc59dec2289b4/option/0@41edacd4369d45049c3ac14b808d0c6e3c885e649838a7d54c882b53ea8662e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/trap@5ca595c299d0197014d7abbc5a13924cc34f314182e6272de868a3435b56908b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "There was consensus that because frailty",
+      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
+    },
+    "question/mcq-5243aa556e0d2320e60b280e/opening@6d15bff2739519c8b3e313f94edf78267f34f3af5fcabf7b312b10bbb02e11af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "Weakness Grip strength lowest 20 by",
+          "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+        }
+      ]
+    },
+    "question/mcq-07a0a9e2878a95719dcccce2/current-practice@f54b1a51c5ed687c73b79246f57f0c8c8f8f0def32b179844ff4b46cd0d1c493": {
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
+    },
+    "question/mcq-b04539f909c763ab6b570e67/option/3@4b11637a73c9fa63ab1f546140117b4b2c430dc6273e278df9121e5c4d938af7": {
+      "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "A GA should include high priority",
+      "sha256": "1596151014b5bb66e3c05d5e169a64b964d9ca500988078bf73db4f19bc839a1"
+    },
+    "question/mcq-0e6d84b15f6cc59dec2289b4/opening@d3c40b73b0a51543037385097025a1cc48758492d7bf55d9feeeaa16282927c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 619",
+          "firstSix": "In particular the phenotype of frailty",
+          "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+        }
+      ]
+    },
+    "question/mcq-5243aa556e0d2320e60b280e/opening@539e804488f363a2234dbe3baf1f32089ae966bf572385eb7886e804ae43f6f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "Weakness Grip strength lowest 20 by",
+          "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+        }
+      ]
+    },
+    "study/42s/row/d2060c0728e3267eaa6c@ee15462afa313a8b4abe4e0c9876838050767b539df4f585c6712bd0ac198318": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Thus as described in detail in",
+      "sha256": "80e50c1f8605adc726f23049862278ec10c1d5f1dfebfb4f11c3860857425bc1"
     }
   },
   "corrections": {
@@ -489513,7 +489649,7 @@
       "change": "2b9ff670eaeebc8e499cd90faefb535e48485923fb4955c0b85d27d6d3058fbe"
     },
     "flashcard/ch42-study-recall-8": {
-      "issue": "law-2612/s42/ch42-study-recall-8",
+      "issue": "t2-2612/s42/ch42-study-recall-8",
       "change": "81d5270b55383a5e2c6b6e29b7374c60f619dcd17593c5f146a70ed7274fddb9"
     },
     "flashcard/ch42-study-recall-9": {
@@ -492217,8 +492353,8 @@
       "change": "293eb1e716e25ef0bde513e834fbef95e5cacc57b27af95529eec70b0c8d1500"
     },
     "question/mcq-07a0a9e2878a95719dcccce2": {
-      "change": "0f3101749c881da9d8c3df03b800698c35897823a34565271a8b6113fb27409f",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s42/mcq-07a0a9e2878a95719dcccce2",
+      "change": "4a3ff34d573b98deb6a0a3ea062ad1afc5e57320eabf543f9251c1cfc1f4ab40"
     },
     "question/mcq-07b0bf7d0797d1c50f04d65f": {
       "change": "7a3709fc55b7e6603ff4726129c0555206e266bcf294d1eb0f02a2de872fac51",
@@ -493005,8 +493141,8 @@
       "change": "04118ad182a47efe17c47a4ef530a92432ff7114209d5248a152410f5269b760"
     },
     "question/mcq-0e6d84b15f6cc59dec2289b4": {
-      "issue": "explanation-contrast",
-      "change": "19a8880c90fd651d27b9176ea974bc87fc08ac1d0d5b41d81d9b5dc9a5d1466c"
+      "issue": "t2-2612/s42/mcq-0e6d84b15f6cc59dec2289b4",
+      "change": "e2e4b5ffd03e9714ddadadd7e6f80a4c68117d924ab673e4ceee753608c06d0e"
     },
     "question/mcq-0e7c860e8f2e9076d408c9f1": {
       "issue": "explanation-contrast",
@@ -495641,8 +495777,8 @@
       "change": "21d2e7b771871e9e7c1271533336cfcec5c973de1674e421eb270bf260c34438"
     },
     "question/mcq-2711da3e1a8f5a56075b9070": {
-      "change": "dd1e22325e947f0d498c2bbcb995bf86fc779f1f7e4555fa97dec1fd9826245c",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s42/mcq-2711da3e1a8f5a56075b9070",
+      "change": "727a8fcd76201892ce9cfeb6cf7d5acb9db70f011a2355a64128eda4f12e840b"
     },
     "question/mcq-2729df99277594e5fa154b44": {
       "change": "e48ce83456c15c52e84313c0cb172d5e5526ecdd743603137c8e677968913e15",
@@ -497001,8 +497137,8 @@
       "change": "814597c8997ac871a959ec9b87243b3bec0f2235f9e5a602a4d859f561df49a0"
     },
     "question/mcq-3366943ea6366a3318654eaa": {
-      "change": "13c89497aadd595e2bcead1150b0a1d08ac8b0a913557f3c6fa81f118f300dd4",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s42/mcq-3366943ea6366a3318654eaa",
+      "change": "c994134e3d471056280fb3727ca75d04955dfe78041779d98c55a4f2dec99fb4"
     },
     "question/mcq-337fb16dd9a502a6454e5030": {
       "issue": "explanation-contrast",
@@ -497921,8 +498057,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-3b8faf6e64daca2d45b372a4": {
-      "change": "9b919896442dc9353cf30f195143c8bcca836054a65a2b04869df11ed466dc12",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s42/mcq-3b8faf6e64daca2d45b372a4",
+      "change": "ba0a6824ac5e09182f9a087b77411cbc28ecf03d62a7dd8f19f32fb2a0d5085a"
     },
     "question/mcq-3b97a125f61107a4640a8723": {
       "issue": "parked-unchecked-16.12.2026",
@@ -500365,8 +500501,8 @@
       "change": "5e4a1fb47b6ba178ac7750df5e9012f9888483dea4c16658ab7cd468e8d085f5"
     },
     "question/mcq-5243aa556e0d2320e60b280e": {
-      "issue": "explanation-contrast",
-      "change": "cf54624a421cf157fe30d6e89bdca45778a81a1d8353fc6446c9b066f5f57338"
+      "issue": "t2-2612/s42/mcq-5243aa556e0d2320e60b280e",
+      "change": "d32f9e55df277c4cd7a2a4ad21ea7ee28241d2929b0efd40f2b34ecfbd118a72"
     },
     "question/mcq-5245fce4d0e63cdf82c219df": {
       "issue": "explanation-contrast",
@@ -501833,8 +501969,8 @@
       "change": "29c0da66238ce503c658a3c09b214e69aa4d9262b8be328960c46f28f7e14297"
     },
     "question/mcq-5ee6f14e2cfd067882a05ec6": {
-      "issue": "explanation-contrast",
-      "change": "7187df87df884b6658f11c7f5d839e07144d46e3cc94c1b71a25cb8d58b34247"
+      "issue": "t2-2612/s42/mcq-5ee6f14e2cfd067882a05ec6",
+      "change": "6b21041da497bf120dee9d9fa4073cefe42f4046a7d67e44ca4b71f9e767779f"
     },
     "question/mcq-5eeb6d81c3deb30e27068493": {
       "issue": "explanation-contrast",
@@ -504145,8 +504281,8 @@
       "change": "31ccba98d5e390c49670218265bc2df5e252decf4580f3cb1f5864363dd17b54"
     },
     "question/mcq-7444d692ff82667f2d542ca2": {
-      "issue": "explanation-contrast",
-      "change": "19e7f844e9cb342effcb2905ef0280909a7ddec5f8bcdaf1ce29359c36f3b573"
+      "issue": "t2-2612/s42/mcq-7444d692ff82667f2d542ca2",
+      "change": "b85396802f7d870b5f2473021ec05809643545fbc246c4d610d95d07a401ae9c"
     },
     "question/mcq-74628953771900ca63df669a": {
       "issue": "explanation-contrast",
@@ -510505,8 +510641,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-b04539f909c763ab6b570e67": {
-      "change": "148dda156324b9a2a154210e7bf40435e43f95912aa4cb9fb87561bc521d04de",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s42/mcq-b04539f909c763ab6b570e67",
+      "change": "a984f70499a6df3b2ff3361000d28a5a8651b07c1d65d011d4590298aefab919"
     },
     "question/mcq-b046169147b22d2fe8792920": {
       "issue": "explanation-contrast",
@@ -525101,7 +525237,7 @@
       "change": "7148b5e88ac70ad88a23e95808f17159feaa2b4fd967d7d4473d901ccb456b27"
     },
     "study/42s": {
-      "issue": "law-2612/s42/42s",
+      "issue": "t2-2612/s42/42s",
       "change": "6e29ab67d56962485cbad8480052b04e2a197aa89c37af46156a395d47e34460"
     },
     "study/43s": {
