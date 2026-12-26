@@ -247,6 +247,8 @@ _INSPECT = r"""([view, retiredLabels]) => {
   }
   if (['Revision','Summary','Book','Articles','Harrison','Law'].includes(view)) {
     const endFold = ':is([data-reading-extra=hams],.chapter-sources,.chapter-misprints,.earlier-text)';
+    // The long tables of a law or an article may stand closed under their own article, never anywhere else.
+    const lookup = ['Articles','Law'].includes(view) ? '#copy .law-lesson > details.reading-extra.reading-guide' : '#no-lookup';
     const media = all('#copy table,#copy img[alt],#copy .reading-table-frame > svg').filter(item =>
       visible(item) && (item.matches('table,svg') || /^(?:(?:Table|Figure)\b|Fig\.)/i.test(item.alt) ||
         !!item.closest('figure.reading-table-frame')));
@@ -255,8 +257,8 @@ _INSPECT = r"""([view, retiredLabels]) => {
       for (let sibling=fold.nextElementSibling; sibling; sibling=sibling.nextElementSibling) {
         if (visible(sibling)) later.push(sibling);
       }
-      check(fold.matches(endFold) && !fold.open && later.every(e => e.matches(endFold)),
-            'READING only closed end disclosures in the reading column');
+      check(!fold.open && (fold.matches(lookup) || fold.matches(endFold) && later.every(e => e.matches(endFold))),
+            'READING only closed end disclosures and closed article lookups in the reading column');
     }
     for (const guide of all('#copy [data-content-block="how-to-read"]')) {
       check(!visible(guide) || guide.matches('button') && text(guide),
