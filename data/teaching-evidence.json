@@ -521483,20 +521483,6 @@
         }
       ]
     },
-    "study/97s/sentence/8b13870624f19cd03451@8b13870624f19cd034510ec7ee99bb5122467750d4c2d8ba4feba9f7d16d75c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "Acetaminophen treatment prior to and a",
-      "sha256": "fbc644bc6630675ed93b21e107322b16f50065fd889b7daadab125704539bf21",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1542",
-          "firstSix": "Zoledronic acid may induce a transient",
-          "sha256": "1a1b767cafc05c8e7dd9a9566ce572f22290dc056f39b4590e6473fc7e1084c6"
-        }
-      ]
-    },
     "study/97s/sentence/f9b7815b16797c087474@f9b7815b16797c0874740ae3aea1e76c51fb6456baa031fc976c097281ed3cb6": {
       "source": "Hazzard 8e",
       "locator": "p. 1535",
@@ -523526,6 +523512,34 @@
           "locator": "p. 1537",
           "firstSix": "Some patients with primary hyperparathyroidism may",
           "sha256": "6fba91a67b3913b65cbb22410a9d9de05e74ae74ede181989231216f98027fb4"
+        }
+      ]
+    },
+    "study/97s/sentence/281a6de5d4d6122d924c@281a6de5d4d6122d924cf66c7cff4fc7841cb001d009fd267740f1406035d7aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Acetaminophen treatment prior to and a",
+      "sha256": "fbc644bc6630675ed93b21e107322b16f50065fd889b7daadab125704539bf21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1542",
+          "firstSix": "Zoledronic acid may induce a transient",
+          "sha256": "1a1b767cafc05c8e7dd9a9566ce572f22290dc056f39b4590e6473fc7e1084c6"
+        }
+      ]
+    },
+    "study/97s/sentence/f5447b13ef9cf71489f1@f5447b13ef9cf71489f1d9f198ecb10e3b470563758417b09bbb8b37d4ec9dfe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "In older people thin skin and",
+      "sha256": "ed5eadda8602bb974337e2879c1ab36178456615d58466a0283752095fb89a9d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1530",
+          "firstSix": "These symptoms are much less specific",
+          "sha256": "daffc85b71942099a2ca00e7a17d4d36966e6d8862f64bd41a7eb7a50260cf38"
         }
       ]
     }
@@ -560157,7 +560171,7 @@
     },
     "study/97s": {
       "issue": "law-2612/s97/97s",
-      "change": "63b234bc25557129ccdd086d7343bf7a28496c6777f9237af992a8c3932ad526"
+      "change": "f941860dbedb25044b52a2364bdc208140be8696b686159940955c2be80b7cb6"
     },
     "study/98s": {
       "issue": "law-2612/s98/98s",
