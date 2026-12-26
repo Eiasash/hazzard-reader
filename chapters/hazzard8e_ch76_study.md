@@ -366,7 +366,7 @@ Ivabradine inhibits the sinoatrial *I*f current to cut HF admissions when sinus 
 
 Routine warfarin is not recommended without AF, prior embolus, LV/LA thrombus, or rheumatic mitral disease, and aspirin's value is unestablished in older HF patients without established vascular disease or diabetes. In WARCEF, patients over 60 gained no benefit from warfarin over aspirin, and warfarin caused more major bleeding.
 
-In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk. Iron deficiency in HF now means a transferrin saturation below 20%<span class="study-source-link"> (ESC, 2026)</span>.
+In CONFIRM-HF, iron deficiency meant ferritin below 100 ng/mL or ferritin of 100–300 ng/mL with transferrin saturation below 20%. In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk. Iron deficiency in HF now means a transferrin saturation below 20%<span class="study-source-link"> (ESC, 2026)</span>.
 
 **Alternative, symptom-relief, and rate-control HFrEF drug limits**
 

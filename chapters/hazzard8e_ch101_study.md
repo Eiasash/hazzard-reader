@@ -429,6 +429,8 @@ Extensive **occult malignancy** screening is not recommended without worsening n
 
 Autoimmune diseases and immunosuppressants both carry distinct malignancy risks. **Dermatomyositis carries a 4- to 5-fold cancer risk**, marked by older age, digital vasculitis, or normal creatine kinase. It associates with breast, lung, gynecologic, gastrointestinal, and endemic nasopharyngeal cancers.
 
+Diffuse large B-cell lymphoma is the most common lymphoma in rheumatoid arthritis.
+
 **Rheumatic diseases, therapies, and cancer risk associations**
 
 | Condition or drug | Cancer association and clinical pearl |

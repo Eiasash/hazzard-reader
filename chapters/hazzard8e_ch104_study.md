@@ -233,6 +233,8 @@ Avoid antibiotics in Shiga-toxin diarrhea. Antibiotics risk triggering hemolytic
 
 Neuropathic ulcers without inflammation need no antibiotics. Uncomplicated mild-to-moderate cellulitis can receive single-dose dalbavancin or oritavancin without admission.
 
+*Staphylococcus aureus* is the usual cause of localized folliculitis<span class="study-source-link"> (Harrison 22e, p. 1051)</span>.
+
 For cystitis, fosfomycin and pivmecillinam are further options, and nitrofurantoin is avoided when creatinine clearance is below 30 mL/min; none of the three treats pyelonephritis<span class="study-source-link"> (Harrison 22e, pp. 1093–1094, 2025)</span>. Reduce the TMP-SMX dose at a creatinine clearance of 15 to 29 mL/min and avoid it below that<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 In severe pneumonia not caused by influenza, consider a systemic corticosteroid, which European guidance limits to patients in shock<span class="study-source-link"> (ATS, 2025; ERS/ESICM, 2023)</span>.

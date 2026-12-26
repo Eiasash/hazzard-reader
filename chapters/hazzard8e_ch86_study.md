@@ -65,6 +65,8 @@ Routine Alcohol Use Disorders Identification Test (AUDIT and AUDIT-C) screening 
 
 **Abstinence from alcohol** is the cornerstone of ALD therapy, yet formal addiction treatment is rarely offered. Sustained abstinence yields marked hepatic recovery, even after ascites or variceal hemorrhage. Brief corticosteroids offer modest short-term benefit in severe AH. Overall, ALD remains the leading indication for liver transplantation in North America and Europe.
 
+In alcohol-associated hepatitis, calculate the Maddrey score from bilirubin (mg/dL) plus 4.6 times the prolongation of prothrombin time above control (seconds). If the Maddrey score is at least 32 or the MELD score exceeds 20, check for contraindications before giving steroids.
+
 <p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337–1340</a></p>
 
 ## Viral hepatitis

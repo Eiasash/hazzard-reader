@@ -270,7 +270,7 @@ SCLC is staged clinically as limited-stage (LS-SCLC) or extensive-stage (ES-SCLC
 
 ### First-line systemic and combined-modality therapy
 
-**Platinum plus etoposide** is the systemic backbone in both LS- and ES-SCLC. Carboplatin may substitute for cisplatin when poorly tolerated. Standard LS-SCLC therapy uses early concurrent chemoradiation, improving control and survival over sequential therapy despite more esophagitis.
+Chemotherapy alone can occasionally cure small-cell lung cancer<span class="study-source-link"> (Harrison 22e, p. 558, Table 78-3)</span>. **Platinum plus etoposide** is the systemic backbone in both LS- and ES-SCLC. Carboplatin may substitute for cisplatin when poorly tolerated. Standard LS-SCLC therapy uses early concurrent chemoradiation, improving control and survival over sequential therapy despite more esophagitis.
 
 In ES-SCLC, adding a PD-L1 inhibitor to platinum–etoposide improves OS regardless of PD-L1 score. **IMpower133** established atezolizumab followed by maintenance atezolizumab (median OS 12.3 vs 10.3 months, HR 0.70). Benefit persisted at age `≥65` years (46% of patients, HR 0.53). CASPIAN similarly proved survival benefit with durvalumab, including in older adults.
 

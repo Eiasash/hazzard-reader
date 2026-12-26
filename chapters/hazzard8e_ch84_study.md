@@ -238,7 +238,7 @@ Diagnostic delay is common, so first exclude infection via stool cultures, ova a
 
 UC causes continuous mucosal inflammation extending proximally from the rectum. Distal disease in older adults is often mild with fewer systemic features. However, older patients more often present with a **severe, high-mortality first attack**.
 
-Bloody diarrhea, tenesmus, urgency, and incontinence are typical. Always exclude ischemic colitis, radiation proctocolitis, diverticulitis, infection, and cancer.
+Bloody diarrhea, tenesmus, urgency, and incontinence are typical. Always exclude ischemic colitis, radiation proctocolitis, diverticulitis, infection, and cancer. In active ulcerative colitis, platelets and inflammatory markers may rise as hemoglobin falls<span class="study-source-link"> (Harrison 22e, p. 2557)</span>.
 
 Flexible sigmoidoscopy with biopsy usually suffices for diagnosis (<a href="?chapter=84#book-figure-84-4">Figure 84-4</a>), whereas complete colonoscopy waits until inflammation resolves. **Toxic megacolon** is more common in older adults. Suspect it when diarrhea paradoxically improves alongside abdominal distention, tympany, fever, and leukocytosis. Diagnose it by plain radiograph or CT, and never attempt colonoscopy due to perforation risk.
 

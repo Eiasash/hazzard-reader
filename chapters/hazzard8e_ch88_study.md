@@ -231,7 +231,9 @@ Emergency surgery sharply increases complications. Preventive elective surgery, 
 
 **Radiation therapy (RT)** serves curative, palliative, or adjunctive goals. SIOG guidelines recommend baseline comorbidity and geriatric assessment before treatment. Normal-tissue radiation effects may increase by 10% to 15% in older adults.
 
-Oral and pharyngeal RT causes taste loss, mucosal dryness, and salivary gland involution that threaten nutrition. Nausea or weakness also risks missed fractions. Severe **radiation pneumonitis** occurs more often in older lung-cancer patients. Whole-brain RT risks depression, fatigue, and cognitive decline.
+Oral and pharyngeal RT causes taste loss, mucosal dryness, and salivary gland involution that threaten nutrition. Nausea or weakness also risks missed fractions. Severe **radiation pneumonitis** occurs more often in older lung-cancer patients. Whole-brain RT risks depression, fatigue, and cognitive decline. Radiation to the head and neck can damage the retina and cause blindness<span class="study-source-link"> (Harrison 22e, p. 554)</span>.
+
+Chest irradiation can cause pneumonitis followed by pulmonary fibrosis<span class="study-source-link"> (Harrison 22e, pp. 596 and 754)</span>.
 
 **Tailored radiotherapy approaches for older adults by site**
 

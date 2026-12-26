@@ -21,7 +21,7 @@ Prior **gestational diabetes mellitus (GDM)** leaves 5% to 10% with persistent T
 
 ### How to diagnose diabetes and resolve discordant tests
 
-Standard diagnostic cutoffs apply unchanged at every age because they predict microvascular injury equally well. A **hemoglobin A1C (A1C) ≥6.5%** predicts diabetic retinopathy at about 10%, matching glucose criteria. An 8-hour fast defines fasting plasma glucose (FPG), and a 75-g glucose load defines the 2-hour test. Intermediate values define prediabetes.
+Standard diagnostic cutoffs apply unchanged at every age because they predict microvascular injury equally well. A **hemoglobin A1C (A1C) ≥6.5%** predicts diabetic retinopathy at about 10%, matching glucose criteria. An 8-hour fast defines fasting plasma glucose (FPG), and a 75-g glucose load defines the 2-hour test. Intermediate values define prediabetes. A random plasma glucose of at least 200 mg/dL with classic symptoms such as thirst and frequent urination establishes diabetes<span class="study-source-link"> (Harrison 22e, p. 3197)</span>.
 
 ![Table 99-1: Diagnostic cutoffs for diabetes, prediabetes, and normal glycemia across all adult ages (p. 1560)](hazzard8e_ch99_table99-1_p1560.webp)
 
@@ -413,9 +413,13 @@ Metformin suppresses hepatic glucose production and is first-line, with extended
 
 SGLT-2, the transporter these drugs block, carries 90% of proximal tubular glucose reabsorption; the inhibitors improve CVD, HF, and CKD outcomes. Adverse effects include volume depletion, polyuria, genital yeast infections, UTIs, rare DKA (stop the drug 3–4 days before elective surgery<span class="study-source-link">; ADA, 2027</span>), and canagliflozin fractures; **hypomagnesemia is not characteristic**.
 
+Serious urinary infections, including pyelonephritis and urosepsis, have occurred with empagliflozin<span class="study-source-link"> (Jardiance prescribing information, 2026)</span>.
+
 ### Incretins, sulfonylureas, and other oral agents
 
 The GLP-1 agonists **liraglutide, semaglutide, and dulaglutide** cut CVD events and may slow CKD without renal dose adjustment; semaglutide or tirzepatide is also used in obesity with symptomatic heart failure and preserved ejection fraction<span class="study-source-link"> (ADA, 2027; ESC, 2026)</span>. Avoid exenatide and lixisenatide below eGFR 30. Watch nausea, vomiting, tachycardia, possible pancreatitis, rodent thyroid C-cell tumors, and frail weight loss. DPP-4 inhibitors are weight-neutral and cardiovascularly safe, and linagliptin needs no renal adjustment.
+
+In patients with type 2 diabetes at high cardiovascular risk, semaglutide reduced cardiovascular events. The same trial found more retinopathy complications with semaglutide<span class="study-source-link"> (SUSTAIN-6 and Harrison 22e, p. 3213)</span>.
 
 Avoid **glyburide** and all sulfonylureas in renal or liver failure, watching thiazide hyponatremia. Never combine repaglinide with gemfibrozil, or thiazolidinediones with HF.
 
@@ -508,7 +512,9 @@ Diabetic ketoacidosis and the hyperosmolar state require distinct urgent priorit
 | Hydration and kidneys | Hyperglycemia, hyperosmolarity, and volume depletion | Marked hyperglycemia, hyperosmolality, severe volume depletion, renal insufficiency |
 | Urgent priority | Immediate insulin, vigorous fluids and salt, treat illness, watch heart failure | Volume and sodium replacement first, initial insulin, treat precipitant |
 
-In HHS, **intravenous volume and sodium replacement** alongside precipitant treatment leads priority while starting insulin. Monitor closely as hydration and kidney function recover because glucose can fall precipitously into hypoglycemia. Rehydrate older adults cautiously, in smaller boluses with frequent hemodynamic checks, because fluid overload and heart failure are a risk.
+In HHS, **intravenous volume and sodium replacement** comes first. Treat the precipitating illness. Rehydrate older adults cautiously, in smaller boluses with frequent hemodynamic checks, because fluid overload and heart failure are a risk. Monitor closely as hydration and kidney function recover because glucose can fall precipitously into hypoglycemia.
+
+> Current practice (not the book): Exam: initial 0.9% saline. The credited regimen included an intravenous insulin bolus. Now: for HHS without acidosis and with at most mild or moderate ketonemia, start an insulin infusion at 0.05 units/kg/h without a routine bolus<span class="study-source-link"> (Harrison 22e, p. 3219 and hyperglycemic crises consensus, 2024)</span>.
 
 Diagnose DKA with glucose ≥200 mg/dL (or known diabetes), β-hydroxybutyrate ≥3.0 mmol/L, and pH <7.3 or bicarbonate <18 mmol/L. Diagnose HHS with glucose ≥600 mg/dL, effective osmolality >300 or total osmolality >320 mOsm/kg, β-hydroxybutyrate <3.0 mmol/L, pH ≥7.3, and bicarbonate ≥15 mmol/L<span class="study-source-link"> (ADA/EASD consensus, 2024)</span>.
 

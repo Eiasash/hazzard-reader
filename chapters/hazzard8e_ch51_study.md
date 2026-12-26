@@ -142,7 +142,7 @@ Chronic steroids also suppress the hypothalamic-pituitary-adrenal axis. For feve
 
 ### Clinical risk factors and fracture calculators
 
-**Age** outweighs BMD as a fracture predictor. At the same T-score, an 80-year-old has over twice the 10-year risk of a 50-year-old. A recent fracture adds risk equal to 10 years of aging. Half of patients refracture within 10 years, and half of those within 2 years.
+**Age** outweighs BMD as a fracture predictor. At the same T-score, an 80-year-old has over twice the 10-year risk of a 50-year-old. A recent fracture adds risk equal to 10 years of aging. Half of patients refracture within 10 years, and half of those within 2 years. Even a painless vertebral fracture raises the risk of another fracture<span class="study-source-link"> (Harrison 22e, pp. 3292–3293)</span>.
 
 ![Table 51-4: Risk factors for osteoporotic fracture (p. 769)](hazzard8e_ch51_table51-4_p769.webp)
 

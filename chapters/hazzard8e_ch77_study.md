@@ -197,7 +197,7 @@ Deactivation needs a written request plus a do-not-resuscitate (DNR) order; the 
 
 ## Atrial fibrillation: rate, rhythm, and ablation
 
-Atrial fibrillation (AF) is the most common arrhythmia in older adults. Its prevalence and incidence rise steadily with age. Management combines rate or rhythm control, stroke prevention, and risk-factor modification:
+Atrial fibrillation (AF) is the most common arrhythmia in older adults. Its prevalence and incidence rise steadily with age. For people over 80 the exam accepted a prevalence of about 10%. Harrison puts it closer to 20%<span class="study-source-link"> (June 2022 Basic Q149, answer A. Harrison 22e, p. 1947)</span>. Management combines rate or rhythm control, stroke prevention, and risk-factor modification:
 
 - Symptoms: palpitations, fatigue, lightheadedness, dyspnea, chest discomfort, HF, or syncope
 - Baseline tests: ECG, echocardiogram, complete blood count, metabolic panel, and thyroid function
