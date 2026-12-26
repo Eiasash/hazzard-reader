@@ -409,7 +409,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Onset and trajectory of age-related GFR loss** | Kidney mass shrinks and GFR/RBF fall **~10% per decade after the fourth decade**, with **~30%** showing no measurable decline | Kidney volume and nephron loss begin after **age 30** (accelerating after **45–50**); normal GFR (**125 mL/min** or **180 L/day** at age 30) falls roughly **1 mL/min/1.73 m²/year** from the third decade, may quicken after **65–70**, and exceeds **40 mL/min/1.73 m²** lost by age 70 while **single-nephron GFR stays steady** |
+| **Onset and trajectory of age-related GFR loss** | Kidney mass shrinks and GFR/RBF fall **~10% per decade after the fourth decade**, with **~30%** showing no measurable decline | Kidney volume and nephron loss begin after **age 30** (accelerating after **45–50**);<br>**normal GFR** (**125 mL/min** or **180 L/day** at age 30) falls roughly **1 mL/min/1.73 m²/year** from the third decade,<br>may quicken after **65–70**, and exceeds **40 mL/min/1.73 m²** lost by age 70<br>while **single-nephron GFR stays steady** |
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related nephron and GFR loss timeline (From Ham's 8e, pp. 555–556)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Age 30: normal GFR ~125 mL/min (180 L/day); renal volume and nephron count begin to decline (~1 mL/min/1.73 m²/year)

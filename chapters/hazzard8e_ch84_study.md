@@ -336,7 +336,7 @@ Hazzard (<a href="?chapter=84#book-table-84-13">Table 84-13</a>) prints a greate
 | Stage | Criteria | Management |
 |---|---|---|
 | **Mild** | Segmental non-isolated-right colitis; no moderate risk factors | Observation and supportive care |
-| **Moderate** | Up to 3 of: male sex, systolic blood pressure **below 90 mm Hg**, heart rate **above 100/min**, pain without bleeding, blood urea nitrogen (BUN) **above 20 mg/dL (7.1 mmol/L)**, hemoglobin **below 12 g/dL (120 g/L)**, lactate dehydrogenase (LDH) **above 350 U/L**, sodium **below 136 mmol/L**, WBC **above 15 × 10⁹/L**, or mucosal ulceration | Volume resuscitation, broad-spectrum antibiotics, surgical consultation |
+| **Moderate** | **Up to 3 of:**<br>male sex,<br>systolic blood pressure **below 90 mm Hg**,<br>heart rate **above 100/min**,<br>pain without bleeding,<br>blood urea nitrogen (BUN) **above 20 mg/dL (7.1 mmol/L)**,<br>hemoglobin **below 12 g/dL (120 g/L)**,<br>lactate dehydrogenase (LDH) **above 350 U/L**,<br>sodium **below 136 mmol/L**,<br>WBC **above 15 × 10⁹/L**,<br>or mucosal ulceration | Volume resuscitation, broad-spectrum antibiotics, surgical consultation |
 | **Severe** | More than 3 moderate criteria, or any of: peritoneal signs, pneumatosis, portal venous gas, gangrene, pancolitis, or isolated right colon ischemia | Emergent surgical consultation, ICU care, hemodynamic support, broad-spectrum antibiotics |
 
 **How to read colon ischemia severity stages (Table 84-13)**
@@ -481,7 +481,7 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 | --- | --- | --- |
 | **Late-onset IBD proportion** | Late-onset disease accounts for ~**12%** of ulcerative colitis and **16%** of Crohn disease | **25%–30%** of new IBD diagnoses occur in adults over age **60** |
 | **Crohn disease first-line therapy** | Lists aminosalicylates (sulfasalazine, mesalamine), corticosteroids, metronidazole, and ciprofloxacin as core therapies | Recommends **biologics** first-line; notes mesalamine is inadequate for Crohn disease, and corticosteroids and antibiotics should no longer be mainstays |
-| **Refractory ulcerative colitis escalation** | Lists azathioprine or 6-mercaptopurine when unresponsive to aminosalicylates | Uses mesalamine first-line for mild-to-moderate UC (adding short-term systemic or enteral corticosteroids for induction if needed), escalates inadequate responders to **advanced therapies**, and limits **thiopurines and methotrexate** to adjunctive roles in severe disease |
+| **Refractory ulcerative colitis escalation** | Lists azathioprine or 6-mercaptopurine when unresponsive to aminosalicylates | Uses **mesalamine first-line** for mild-to-moderate UC (adding short-term systemic or enteral corticosteroids for induction if needed),<br>escalates inadequate responders to **advanced therapies**,<br>and limits **thiopurines and methotrexate** to adjunctive roles in severe disease |
 
 - **Epidemiology, triggers, and diagnostic markers:** Older-adult IBD prevalence estimates reach **10%–15%** in Western countries (lower elsewhere), driven by age-related immune changes plus environmental triggers—notably prior **antibiotic use**.
 - Initial laboratory evaluation includes CBC (leukocytosis, anemia, **thrombocytosis**), liver function tests (screening for coexisting liver inflammation), **CRP and ESR**, and **fecal calprotectin** to gauge intestinal inflammation; formal diagnosis requires endoscopic histology showing features of **chronicity**.

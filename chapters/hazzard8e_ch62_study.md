@@ -260,7 +260,7 @@ no: Admit to the intensive care unit for acute ICH; stop antithrombotics, revers
 | **Cervical arterial dissection** | Most common "other" cause;<br>ICA (~2 cm above bifurcation) causes unilateral neck pain and Horner syndrome;<br>vertebral causes occipital pain and lateral medullary ischemia |
 | **Giant cell arteritis** | Transient monocular blindness, vertebrobasilar predilection; urgent erythrocyte sedimentation rate and C-reactive protein |
 | **Reversible cerebral vasoconstriction syndrome** | Recurrent thunderclap headaches; linked to selective serotonin reuptake inhibitors (SSRIs) and sympathomimetics |
-| **Other arteriopathies & thrombosis** | Primary central nervous system angiitis, cerebral venous sinus thrombosis, cancer-associated thrombosis, Binswanger subcortical leukoencephalopathy, and cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL, Notch3) |
+| **Other arteriopathies & thrombosis** | Primary central nervous system angiitis, cerebral venous sinus thrombosis,<br>cancer-associated thrombosis, Binswanger subcortical leukoencephalopathy,<br>and cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL, Notch3) |
 
 ### Intravenous thrombolysis
 
@@ -289,9 +289,13 @@ The Stroke Hyperglycemia Insulin Network Effort (SHINE) trial studied 1,151 pati
 
 ### Thrombectomy and swelling
 
-A 5-trial meta-analysis (1,287 patients) of mechanical thrombectomy achieved 71% recanalization. Thrombectomy achieved **46%** versus 26.5% 90-day functional independence. For anterior large-vessel occlusion within 8 hours, the number needed to treat for one patient to have reduced disability was 2.6, and benefit persisted in octogenarians.
+<span id="thrombectomy-window"></span>**Assess for thrombectomy immediately.** For an anterior circulation large-vessel occlusion, Harrison describes the early window as within **6 hours**. Beyond that, the trials selected patients by imaging and time since last known well.
 
-In extended windows, DAWN (6 to 24 hours, 207 patients) achieved 49% versus 13% independence. DEFUSE 3 (6 to 16 hours, 182 patients) achieved 41% versus 15% independence. Favorable collaterals never justify delay, and older age alone does not negate benefit.
+**Why does Hazzard say 8 hours?** That was the early trial window in the book. Across five trials involving 1,287 patients, 71% of the thrombectomy group achieved recanalization. The 90-day rates of independence were 46% with thrombectomy and 26.5% with medical care. The number needed to treat for less disability was 2.6. Benefit persisted in octogenarians.
+
+**Imaging selected the later cases.** From last known well, DAWN enrolled at 6 to 24 hours and DEFUSE 3 at 6 to 16 hours.
+
+**Hazzard trial figures:** in DAWN (207 patients), 49% regained independence with thrombectomy versus 13% with medical care. In DEFUSE 3 (182 patients), the corresponding rates were 41% and 15%. Favorable collaterals are no reason to delay treatment. Age alone does not exclude an older adult.
 
 ```chart
 type: bar
@@ -599,7 +603,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Alteplase: window and dose | Within 4.5 hours of onset, for a disabling stroke.<br>0.9 mg/kg: 10% as a bolus, the rest over 1 hour.<br>Now tenecteplase 0.25 mg/kg as a single bolus is an equal choice. | <span class="study-source-link"><a href="?chapter=62#p967">p. 967</a>, <a href="?chapter=62#p954">p. 954</a></span> |
-| Clot retrieval: window | Within 8 hours for a blocked large artery of the anterior circulation.<br>From 6 to 24 hours if imaging shows tissue that can still be saved. | <span class="study-source-link"><a href="?chapter=62#p968">p. 968</a>, <a href="?chapter=62#p969">p. 969</a></span> |
+| Mechanical thrombectomy | **Harrison:** early treatment within 6 hours for eligible anterior circulation occlusions.<br>**Hazzard:** early trials included patients up to 8 hours.<br>**Imaging selection:** DAWN 6 to 24 hours and DEFUSE 3 6 to 16 hours from last known well. | <span class="study-source-link"><a href="?chapter=62#p968">p. 968</a>, <a href="?chapter=62#p969">p. 969</a></span> |
 | Blood pressure in ischemic stroke | After thrombolysis, keep it below 180/105 mmHg for at least 24 hours.<br>Without reperfusion, allow up to 220 mmHg systolic for the first 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=62#p969">p. 969</a>, <a href="?chapter=62#p970">p. 970</a></span> |
 | Blood pressure in a brain hemorrhage | Lower the systolic pressure to about 140 mmHg. From above 220, aim for 140 to 160.<br>Now the target is 130 to 140 mmHg. | <span class="study-source-link"><a href="?chapter=62#p977">p. 977</a></span> |
 | ABCD² score after a transient ischemic attack (TIA) | 4 or more: elevated risk of another stroke.<br>1 point each: age over 60, pressure over 140/90, diabetes, speech trouble alone, 10 to 59 minutes.<br>2 points each: weak on one side, 60 minutes or more. | <span class="exam-chip">2022</span> |
@@ -674,7 +678,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 | Territory | Key clinical features |
 | --- | --- |
-| **Middle cerebral artery (MCA)** | Gaze deviation (printed as "contralateral" in Ham's Table 56.1; Hazzard and Ham's own case note gaze prefers the injured hemisphere), contralateral homonymous hemianopia, contralateral face/arm/leg hemiparesis (arm > leg), left-hemisphere aphasia, right-hemisphere dyspraxia and hemineglect |
+| **Middle cerebral artery (MCA)** | **Gaze deviation** (printed as "contralateral" in Ham's Table 56.1; Hazzard and Ham's own case note gaze prefers the injured hemisphere),<br>**contralateral homonymous hemianopia**, contralateral face/arm/leg hemiparesis (arm > leg),<br>**left-hemisphere aphasia**, **right-hemisphere dyspraxia** and hemineglect |
 | **Anterior cerebral artery (ACA)** | Cognitive changes (confusion, disorientation, memory loss), abulia or apathy, euphoria or disinhibition, contralateral hemiparesis (leg > arm), impaired bladder control |
 | **Posterior circulation (PCA, basilar, vertebral)** | Dizziness and vertigo, nausea and vomiting, diplopia/nystagmus/dysconjugate gaze, dysarthria/dysphagia/hoarseness, limb and truncal ataxia, crossed face-and-body signs, altered consciousness, amnesia, and behavioral changes |
 | **Lacunar syndromes** | Pure sensory stroke, pure motor stroke, sensorimotor stroke, dysarthria–clumsy hand syndrome, ataxic hemiparesis |
