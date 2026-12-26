@@ -497,7 +497,9 @@ window.HazzardPracticeDirectory = (() => {
     };
     list.append(empty);sheet.append(header,list);picker.append(trigger,sheet);
     refresh();
-    return {picker,refresh,showPool};
+    // The closed filter names the one chapter chosen, or how many.
+    const label=()=>state.topics.length===1&&byId.get(state.topics[0])?.title.replace(/^Ch\. \S+ · /,'')||selection.textContent;
+    return {picker,refresh,showPool,label};
   }
   function controls(rows,state,{topics=[],members,onChange,search=false,sittings=false,lists=false}){
     const form=element('div','question-filters');
@@ -530,11 +532,11 @@ window.HazzardPracticeDirectory = (() => {
     const detail=element('small');
     trigger.append(element('span','','Filter'),detail);
     const done=element('button','primary directory-filter-done','Show questions');done.type='button';done.onclick=()=>sheet.close();
-    const describe=()=>{detail.textContent=(state.kind==='all'?'Past exams and practice':state.kind==='past'?'Past exams':'Practice')+' · '+(state.track==='Basic'?'Basic':state.track==='Subspec'?'Subspecialty':'All exams')+(state.picture?' · Pictures':'')+(state.topics.length?' · Topics':'')+(state.sitting?' · '+state.sitting:'');};
+    const describe=()=>{detail.textContent=(state.kind==='all'?'Past exams and practice':state.kind==='past'?'Past exams':'Practice')+' · '+(state.track==='Basic'?'Basic':state.track==='Subspec'?'Subspecialty':'All exams')+(state.picture?' · Pictures':'')+(state.topics.length&&topicList?' · '+topicList.label():'')+(state.sitting?' · '+(/^\d{4}$/.test(state.sitting)?state.sitting:sittingName(state.sitting)):'');};
     trigger.onclick=()=>{describe();HazzardControls.show(sheet);};
     form.append(modeControl(state,onChange,true),trigger,sheet);
     filters.append(element('h3','','Questions from'),row);
-    sheet.append(filters,done);describe();
+    sheet.append(filters,done);describe();sheet.addEventListener('close',describe);
     if(sittings){
       const exams=[...new Set(rows.filter(q=>q.kind==='past').map(q=>q.t.replace(/-Basic$/,'-Subspec')))];
       exams.sort((a,b)=>HazzardEvidence.sittingDate(b)-HazzardEvidence.sittingDate(a));

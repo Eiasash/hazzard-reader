@@ -831,15 +831,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const blank=pending.length;
       const pct=total?Math.round(100*correct/total):0;
       const groups=new Map();
-      const questions=list.map((q,i)=>{
-        const answer=stateFor(q),scored=isScoredMockQuestion(q),right=scored&&!missed.has(q.id);
+      for(const q of list){
+        if(!isScoredMockQuestion(q))continue;
         const title=chapterLabel(q,chapterTitles)||'Other questions',id=String(q.chapter||'');
-        if(scored){
-          const g=groups.get(id)||{title,id,total:0,right:0};g.total++;if(right)g.right++;groups.set(id,g);
-        }
-        const status=!scored?'Not scored':!answer.checked?'Unanswered':right?'Correct':'Missed';
-        return '<li><button data-mcq="review" data-review-position="'+i+'"><span>'+(!scored?'–':!answer.checked?'○':right?'✓':'✕')+' Q'+(i+1)+'</span> '+escape(title)+'<small>'+status+'</small></button></li>';
-      }).join('');
+        const g=groups.get(id)||{title,id,total:0,right:0};g.total++;if(!missed.has(q.id))g.right++;groups.set(id,g);
+      }
       const chapters=[...groups.values()].sort((a,b)=>a.right/a.total-b.right/b.total||a.title.localeCompare(b.title)).map(g=>{
         const url=/^\d+$/.test(g.id)||g.id==='law'?'?chapter='+g.id+'s&amp;focus=revision':g.id==='articles'?'?chapter=articles':'';
         return '<li><span>'+escape(g.title)+' · '+g.right+'/'+g.total+'</span>'+(url?'<a href="'+url+'">Revision</a>':'')+'</li>';
@@ -851,7 +847,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const elapsed=paper.startedAt&&paper.finishedAt?'<p>Time taken · '+HazzardPlan.clock(Math.max(0,Math.round(taken)))+'</p>':'';
        return HazzardSetComplete.html({screen:'Test result',title:'Your score',score:correct+' / '+total,notes:'<p>'+pct+'% correct · '+(missedCount-blank)+' missed · '+blank+' unanswered</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':''),steps:[{label:'Review answers',attrs:'data-mcq="review"'},
          missedCount?{label:(blank?'Retry missed or unanswered':'Retry missed')+' ('+missedCount+')',attrs:'data-mcq="retry-missed"'}:null,
-         {label:'Create a test',attrs:'data-mcq="builder"'},HazzardSetComplete.practice()]})+'<section class="result-details"><h2>By chapter</h2><ul>'+chapters+'</ul><h2>Questions</h2><ol>'+questions+'</ol></section>';
+         {label:'Create a test',attrs:'data-mcq="builder"'},HazzardSetComplete.practice()]})+'<section class="result-details"><h2>By chapter</h2><ul>'+chapters+'</ul><h2>Questions</h2><ol class="directory-list"></ol></section>';
     }
 
     // What a finished set offers next (after Review mistakes), most useful first. Today's cards and the review queue list their own.
@@ -1222,11 +1218,19 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(!q){syncCompanionMetadata(null);const canClear=bankMode&&(filter!=='all'||topic!=='all'||year.length||level.length||savedOnly);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered.':savedOnly?'No saved questions are ready.':HazzardMCQ.noMatches)+'</p>'+(canClear?'<button type="button" data-mcq="clear-filters">Clear filters</button>':'');return;}
       if(mockMode&&paper.finished&&!reviewingPaper){
         syncCompanionMetadata(null);content.innerHTML=score(list);
-        const results=content.querySelector('.result-details ol');
-        const rows=[...results.children];
+        // The same rows as every other list of questions, so that a missed one is known by its first words.
+        const results=content.querySelector('.result-details ol'),directory=HazzardPracticeDirectory;
         if(resultMenu.paper!==paper.startedAt){resultMenu.paper=paper.startedAt;resultMenu.unansweredOnly=false;}
-        results.before(HazzardMCQ.questionMenu(rows,row=>list[Number(row.querySelector('button').dataset.reviewPosition)],
-          shown=>results.replaceChildren(...shown),resultMenu,HazzardMCQ.NEVER_ANSWERED));
+        directory.fullStems(list).catch(()=>{}).then(()=>{
+          if(!results.isConnected)return;
+          const rows=list.map((q,i)=>{
+            const row=directory.row(q,{answer:stateFor(q),note:isScoredMockQuestion(q)?'':'Not scored'});
+            Object.assign(row.firstElementChild.dataset,{mcq:'review',reviewPosition:i});
+            return row;
+          });
+          results.before(HazzardMCQ.questionMenu(rows,row=>list[Number(row.firstElementChild.dataset.reviewPosition)],
+            shown=>results.replaceChildren(...shown),resultMenu,HazzardMCQ.NEVER_ANSWERED));
+        });
         return;
       }
       pinnedQuestionId=q.id;
