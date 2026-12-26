@@ -4286,7 +4286,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Adding venlafaxine to his tramadol can cause serotonin syndrome.**\n\n**A. אי ספיקה כלייתית מהווה קונטראינדיקציה למתן MIRTAZAPINE (MIRO ).** Renal impairment slows mirtazapine clearance. At this level, consider a lower dose rather than ruling out the drug.\n**B. טיפול ב- SSRI's בקשישים כרוך בסיכון מוגבר להתאבדות.** In antidepressant trials, suicidal thoughts or behavior did not increase in patients aged 65 and older. The excess risk was in those aged 24 or younger.\n**C. טיפול ב- Venlafaxine בשילוב עם Tramadol יכול לגרום ל- Serotonin Syndrome.** His back-pain prescription already contains a serotonergic drug, tramadol. Review the analgesic before adding another drug that increases serotonin activity.\n**D. התועלת של פסיכותרפיה בזקנים עם דיכאון אינה משמעותית.** Cognitive behavioral or interpersonal therapy can improve mood in older adults. His mild cognitive impairment does not establish that he cannot participate.\n\nTrap: Renal impairment may change the mirtazapine dose. His clearance of 35 mL/min is above the tramadol adjustment threshold of 30 mL/min. The interaction with venlafaxine still matters.\n\nReference · Hazzard 8e, pp. 1014–1015, 1653. Effexor XR 2023 §5.2, tramadol 2025 §5.9 and Remeron 2025 §§5.1, 8.6. American Geriatrics Society Beers Criteria 2023, Table 6.",
+    "explanation": "**Adding venlafaxine to his tramadol can cause serotonin syndrome.**\n\n**A. אי ספיקה כלייתית מהווה קונטראינדיקציה למתן MIRTAZAPINE (MIRO ).** Renal impairment slows mirtazapine clearance. The kidneys do not rule the drug out, though he may need a lower dose. What stands in its way here is tramadol: together they raise the risk of serotonin syndrome.\n**B. טיפול ב- SSRI's בקשישים כרוך בסיכון מוגבר להתאבדות.** In antidepressant trials, suicidal thoughts or behavior did not increase in patients aged 65 and older. The excess risk was in those aged 24 or younger.\n**C. טיפול ב- Venlafaxine בשילוב עם Tramadol יכול לגרום ל- Serotonin Syndrome.** His back-pain prescription already contains a serotonergic drug, tramadol. SSRIs and mirtazapine carry the same risk with it, so review the analgesic before adding any of them.\n**D. התועלת של פסיכותרפיה בזקנים עם דיכאון אינה משמעותית.** Cognitive behavioral or interpersonal therapy can improve mood in older adults. His mild cognitive impairment does not establish that he cannot participate.\n\nTrap: Renal impairment may change the mirtazapine dose. His clearance of 35 mL/min is above the tramadol adjustment threshold of 30 mL/min. Whatever his kidneys allow, venlafaxine, an SSRI or mirtazapine still interacts with his tramadol.\n\nReference · Hazzard 8e, pp. 1014–1015, 1653. Effexor XR 2023 §5.2, tramadol 2025 §5.9 and Remeron 2025 §§5.1, 8.6. American Geriatrics Society Beers Criteria 2023, Table 6.",
     "ref": "Hazzard 7e · p. 1077-1078",
     "images": [],
     "topic": 7,
@@ -4304,7 +4304,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אי ספיקה כלייתית מהווה קונטראינדיקציה למתן MIRTAZAPINE (MIRO ).** Renal impairment slows mirtazapine clearance. At this level, consider a lower dose rather than ruling out the drug."
+          "body": ". אי ספיקה כלייתית מהווה קונטראינדיקציה למתן MIRTAZAPINE (MIRO ).** Renal impairment slows mirtazapine clearance. The kidneys do not rule the drug out, though he may need a lower dose. What stands in its way here is tramadol: together they raise the risk of serotonin syndrome."
         }
       ],
       [
@@ -4318,7 +4318,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב- Venlafaxine בשילוב עם Tramadol יכול לגרום ל- Serotonin Syndrome.** His back-pain prescription already contains a serotonergic drug, tramadol. Review the analgesic before adding another drug that increases serotonin activity."
+          "body": ". טיפול ב- Venlafaxine בשילוב עם Tramadol יכול לגרום ל- Serotonin Syndrome.** His back-pain prescription already contains a serotonergic drug, tramadol. SSRIs and mirtazapine carry the same risk with it, so review the analgesic before adding any of them."
         }
       ],
       [
@@ -4354,7 +4354,7 @@
         ]
       },
       {
-        "text": "\nTrap: Renal impairment may change the mirtazapine dose. His clearance of 35 mL/min is above the tramadol adjustment threshold of 30 mL/min. The interaction with venlafaxine still matters.\n\nReference · Hazzard 8e, pp. 1014–1015, 1653. Effexor XR 2023 §5.2, tramadol 2025 §5.9 and Remeron 2025 §§5.1, 8.6. American Geriatrics Society Beers Criteria 2023, Table 6."
+        "text": "\nTrap: Renal impairment may change the mirtazapine dose. His clearance of 35 mL/min is above the tramadol adjustment threshold of 30 mL/min. Whatever his kidneys allow, venlafaxine, an SSRI or mirtazapine still interacts with his tramadol.\n\nReference · Hazzard 8e, pp. 1014–1015, 1653. Effexor XR 2023 §5.2, tramadol 2025 §5.9 and Remeron 2025 §§5.1, 8.6. American Geriatrics Society Beers Criteria 2023, Table 6."
       }
     ]
   },
@@ -189504,7 +189504,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The initial Mini-Mental State Examination shows 24/30, with errors on the date, two subtractions, two of three words and one command step. Antidepressant treatment could explain the rise to 28/30 a year later as concentration improved after bereavement.**\n\n**A. מעכבי אצטיל כולין.** In Alzheimer disease these drugs delay the progression of symptoms and do not significantly improve cognition, so they do not explain a recovery to 28 of 30.\n**B. נוגדי דיכאון.** Treating depression, a potentially reversible cause of cognitive impairment, explains why his score returned to near normal after a year.\n**C. קנאביס רפואי.** Older adults use cannabis as a sleep aid or for chronic pain; it does not treat the depression that underlay his cognitive complaints.\n**D. תרגול קוגניטיבי.** Training can improve some cognitive functions, but it leaves untreated the depression that followed his bereavement and drove his poor concentration.\n\nTrap: Before attributing the low score to Alzheimer disease, ask how soon the memory problems began after bereavement.\n\nReference · Hazzard 8e, pp. 320, 849, 861, 911, 1008–1009. June 2022 subspecialty image booklet, figure 3, initial Mini-Mental State Examination.",
+    "explanation": "**New forgetfulness and poor concentration that begin after the death of a wife may be depression, which can look like early dementia. An antidepressant explains why the score was nearly normal a year later.**\n\n**A. מעכבי אצטיל כולין.** In Alzheimer disease these drugs delay the progression of symptoms and do not significantly improve cognition, so they do not explain a recovery to 28 of 30.\n**B. נוגדי דיכאון.** Treating depression, a potentially reversible cause of cognitive impairment, explains why his score returned to near normal after a year. The initial Mini-Mental State Examination shows 24/30, with errors on the date, two subtractions, two of three words and one command step.\n**C. קנאביס רפואי.** Older adults use cannabis as a sleep aid or for chronic pain; it does not treat the depression that underlay his cognitive complaints.\n**D. תרגול קוגניטיבי.** Training can improve some cognitive functions, but it leaves untreated the depression that followed his bereavement and drove his poor concentration.\n\nTrap: Before attributing the low score to Alzheimer disease, ask how soon the memory problems began after bereavement. Keep checking his memory after he recovers, because late-onset depression is also a risk factor for dementia.\n\nReference · Hazzard 8e, pp. 320, 849, 861, 905, 911, 1008–1009. June 2022 subspecialty image booklet, figure 3, initial Mini-Mental State Examination.",
     "ref": "Hazzard 7e · p. 1072",
     "images": [
       "data/mcq/images/0a9740e814bf27942dc7.png"
@@ -189531,7 +189531,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". נוגדי דיכאון.** Treating depression, a potentially reversible cause of cognitive impairment, explains why his score returned to near normal after a year."
+          "body": ". נוגדי דיכאון.** Treating depression, a potentially reversible cause of cognitive impairment, explains why his score returned to near normal after a year. The initial Mini-Mental State Examination shows 24/30, with errors on the date, two subtractions, two of three words and one command step."
         }
       ],
       [
@@ -189551,7 +189551,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The initial Mini-Mental State Examination shows 24/30, with errors on the date, two subtractions, two of three words and one command step. Antidepressant treatment could explain the rise to 28/30 a year later as concentration improved after bereavement.**\n"
+        "text": "**New forgetfulness and poor concentration that begin after the death of a wife may be depression, which can look like early dementia. An antidepressant explains why the score was nearly normal a year later.**\n"
       },
       {
         "options": [
@@ -189574,7 +189574,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before attributing the low score to Alzheimer disease, ask how soon the memory problems began after bereavement.\n\nReference · Hazzard 8e, pp. 320, 849, 861, 911, 1008–1009. June 2022 subspecialty image booklet, figure 3, initial Mini-Mental State Examination."
+        "text": "\nTrap: Before attributing the low score to Alzheimer disease, ask how soon the memory problems began after bereavement. Keep checking his memory after he recovers, because late-onset depression is also a risk factor for dementia.\n\nReference · Hazzard 8e, pp. 320, 849, 861, 905, 911, 1008–1009. June 2022 subspecialty image booklet, figure 3, initial Mini-Mental State Examination."
       }
     ]
   },
@@ -206986,7 +206986,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Minor depression and no depression both earned credit. The marked symptoms occur on only several days, so the frequency criteria favor no depressive syndrome on this screen.**\n\n**A. Major Depression.** Major depression requires five qualifying symptoms, including depressed mood or loss of interest. This response pattern does not meet that threshold.\n**B. Minor Depression.** Minor depression requires qualifying symptoms including low mood or loss of interest. His reduced interest occurred on several days, short of the required frequency of more than half the days.\n**C. דיסתימיה.** Persistent depressive symptoms over two years would suggest dysthymia. The history spans only two months.\n**D. ללא דיכאון.** The frequency threshold is not met. His reported difficulty functioning still deserves clinical assessment.\n\nTrap: The major depression threshold counts qualifying symptoms. Adding the numerical values in the boxes gives a severity score, a different measure. A total of 10 or more usually means major depression. His is 3.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The three symptoms occurred on only several days, for a total score of 3. None reaches the frequency required for minor depression. The functional difficulty still calls for clinical assessment.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2.",
+    "explanation": "**On the Patient Health Questionnaire (PHQ-9) every symptom except thoughts of self-harm counts only on more than half the days. His three symptoms came on only several days, so the form does not show depression.**\n\n**A. Major Depression.** Major depression requires five qualifying symptoms, including depressed mood or loss of interest. This response pattern does not meet that threshold.\n**B. Minor Depression.** Minor depression requires qualifying symptoms including low mood or loss of interest. His reduced interest occurred on several days, short of the required frequency of more than half the days.\n**C. דיסתימיה.** Persistent depressive symptoms over two years would suggest dysthymia. The history spans only two months.\n**D. ללא דיכאון.** The frequency threshold is not met. His reported difficulty functioning still deserves clinical assessment.\n\nTrap: The major depression threshold counts qualifying symptoms. Adding the numerical values in the boxes gives a severity score, a different measure. A total of 10 or more usually means major depression. His is 3.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The three symptoms occurred on only several days, for a total score of 3. None reaches the frequency required for minor depression. The functional difficulty still calls for clinical assessment.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2. Patient Health Questionnaire Instruction Manual, PDF p. 4.",
     "ref": "Hazzard 8e · p. 1011",
     "images": [
       "data/mcq/images/2024-may-q16-source.png"
@@ -207046,7 +207046,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Minor depression and no depression both earned credit. The marked symptoms occur on only several days, so the frequency criteria favor no depressive syndrome on this screen.**\n"
+        "text": "**On the Patient Health Questionnaire (PHQ-9) every symptom except thoughts of self-harm counts only on more than half the days. His three symptoms came on only several days, so the form does not show depression.**\n"
       },
       {
         "options": [
@@ -207069,7 +207069,7 @@
         ]
       },
       {
-        "text": "\nTrap: The major depression threshold counts qualifying symptoms. Adding the numerical values in the boxes gives a severity score, a different measure. A total of 10 or more usually means major depression. His is 3.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The three symptoms occurred on only several days, for a total score of 3. None reaches the frequency required for minor depression. The functional difficulty still calls for clinical assessment.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2."
+        "text": "\nTrap: The major depression threshold counts qualifying symptoms. Adding the numerical values in the boxes gives a severity score, a different measure. A total of 10 or more usually means major depression. His is 3.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The three symptoms occurred on only several days, for a total score of 3. None reaches the frequency required for minor depression. The functional difficulty still calls for clinical assessment.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2. Patient Health Questionnaire Instruction Manual, PDF p. 4."
       }
     ]
   },
@@ -208214,7 +208214,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**More than half of depressed patients can achieve remission with electroconvulsive therapy. Most studies report remission above 60%.**\n\n**A. מדובר בטיפול חד פעמי.** An initial course usually involves repeated treatments each week for two to four weeks.\n**B. קיימת פגיעה בזיכרון לטווח קצר שאינה הפיכה.** Short-term memory impairment usually resolves within weeks after the course ends.\n**C. ביותר ממחצית המטופלים צפויה הפוגה (רמיסיה).** The reported remission rates support this expectation, although recovery cannot be guaranteed for an individual.\n**D. קשישים יגיבו פחות טוב לנזעי חשמל ביחס לצעירים.** Older patients may respond even better than younger patients to this treatment.\n\nTrap: Short-term memory usually improves, but some patients report persistent gaps in memories of personal events. Discuss both when counseling the family.\n\nReference · Hazzard 8e, p. 1014; Lam et al., Can J Psychiatry 2024, Glutamate Modulators, and Electroconvulsive Therapy, medications and cognitive effects following Table 8.1.",
+    "explanation": "**More than half of depressed patients can achieve remission with electroconvulsive therapy. Most studies report remission above 60%.**\n\n**A. מדובר בטיפול חד פעמי.** It is a course: usually 6 to 12 sessions, two or three a week.\n**B. קיימת פגיעה בזיכרון לטווח קצר שאינה הפיכה.** Short-term memory impairment usually resolves within weeks after the course ends.\n**C. ביותר ממחצית המטופלים צפויה הפוגה (רמיסיה).** The reported remission rates support this expectation, although recovery cannot be guaranteed for an individual.\n**D. קשישים יגיבו פחות טוב לנזעי חשמל ביחס לצעירים.** Older patients may respond even better than younger patients to this treatment.\n\nTrap: Short-term memory usually improves, but some patients report persistent gaps in memories of personal events. Discuss both when counseling the family.\n\nReference · Hazzard 8e, p. 1014; American Psychiatric Association, What is Electroconvulsive Therapy; Lam et al., Can J Psychiatry 2024, Glutamate Modulators, and Electroconvulsive Therapy, medications and cognitive effects following Table 8.1.",
     "ref": "Hazzard 8e · p. 1014",
     "images": [],
     "topic": 7,
@@ -208232,7 +208232,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מדובר בטיפול חד פעמי.** An initial course usually involves repeated treatments each week for two to four weeks."
+          "body": ". מדובר בטיפול חד פעמי.** It is a course: usually 6 to 12 sessions, two or three a week."
         }
       ],
       [
@@ -208282,7 +208282,7 @@
         ]
       },
       {
-        "text": "\nTrap: Short-term memory usually improves, but some patients report persistent gaps in memories of personal events. Discuss both when counseling the family.\n\nReference · Hazzard 8e, p. 1014; Lam et al., Can J Psychiatry 2024, Glutamate Modulators, and Electroconvulsive Therapy, medications and cognitive effects following Table 8.1."
+        "text": "\nTrap: Short-term memory usually improves, but some patients report persistent gaps in memories of personal events. Discuss both when counseling the family.\n\nReference · Hazzard 8e, p. 1014; American Psychiatric Association, What is Electroconvulsive Therapy; Lam et al., Can J Psychiatry 2024, Glutamate Modulators, and Electroconvulsive Therapy, medications and cognitive effects following Table 8.1."
       }
     ]
   },
@@ -212221,7 +212221,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Disturbed sleep and vivid dreams can follow abrupt withdrawal of an SSRI.**\n\n**א. עליית חום ועלית CPK.** Fever with a high CPK suggests a different syndrome, particularly after exposure to dopamine blockers.\n**ב. יובש בפה ובריריות.** Dry mouth can occur during antidepressant treatment. It is not the characteristic withdrawal pattern.\n**ג. אצירת שתן.** Urinary retention suggests impaired bladder emptying from medicines with anticholinergic effects.\n**ד. חלומות רעים והפרעות שינה.** Ask about insomnia, unusually vivid dreams, dizziness and shock-like sensations after stopping the drug.\n\nTrap: Chills and sweating during withdrawal can resemble an acute illness. Fever with muscle injury needs a different explanation.\n\nReference · Hazzard 8e, pp. 703, 929, 1015–1016, Table 60-9; Harrison 22e, p. 3517.",
+    "explanation": "**Disturbed sleep and vivid dreams can follow abrupt withdrawal of an SSRI.**\n\n**א. עליית חום ועלית CPK.** Fever and a very high CPK with rigid muscles suggest neuroleptic malignant syndrome, from antipsychotics or from stopping a dopaminergic drug abruptly in Parkinson disease. Serotonin syndrome can look alike, often with myoclonus, but an SSRI brings it on while it is taken.\n**ב. יובש בפה ובריריות.** Dry mouth can occur during antidepressant treatment. It is not the characteristic withdrawal pattern.\n**ג. אצירת שתן.** Urinary retention suggests impaired bladder emptying from medicines with anticholinergic effects.\n**ד. חלומות רעים והפרעות שינה.** Insomnia and vivid dreams are typical when an SSRI is stopped, together with dizziness, sweating and shock-like sensations.\n\nTrap: Chills and sweating during withdrawal can resemble an acute illness. Fever with muscle injury needs a different explanation.\n\nReference · Hazzard 8e, pp. 703, 929, 1015–1016, Table 60-9; Harrison 22e, p. 3517.",
     "ref": "Hazzard 8e · p. 1015",
     "images": [],
     "topic": 7,
@@ -212239,7 +212239,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". עליית חום ועלית CPK.** Fever with a high CPK suggests a different syndrome, particularly after exposure to dopamine blockers."
+          "body": ". עליית חום ועלית CPK.** Fever and a very high CPK with rigid muscles suggest neuroleptic malignant syndrome, from antipsychotics or from stopping a dopaminergic drug abruptly in Parkinson disease. Serotonin syndrome can look alike, often with myoclonus, but an SSRI brings it on while it is taken."
         }
       ],
       [
@@ -212260,7 +212260,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". חלומות רעים והפרעות שינה.** Ask about insomnia, unusually vivid dreams, dizziness and shock-like sensations after stopping the drug."
+          "body": ". חלומות רעים והפרעות שינה.** Insomnia and vivid dreams are typical when an SSRI is stopped, together with dizziness, sweating and shock-like sensations."
         }
       ]
     ],
@@ -237731,7 +237731,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Placebo responses in antidepressant trials are often substantial. The difference between drug and placebo can be particularly small in milder depression.**\n\n**A. לתרופות נוגדות דיכאון יש מינון טיפולי אחיד.** Tolerability and response vary between patients, so a single treatment dose does not fit everyone.\n**B. בדיכאון מינורי מומלץ מינון נמוך של תרופות נוגדות דיכאון.** Starting at a low dose can improve tolerability when medication is indicated. It does not establish benefit for minor depression.\n**C. לתרופות נוגדות דיכאון יעילות גבוהה במטופלים עם דמנציה.** Trials in dementia have often been negative. Continue an antidepressant only if the patient has a measurable benefit.\n**D. לטיפול נוגד דיכאון יש אפקט פלסבו גבוה.** Placebo response rates are often quite large, and in many studies the drug gave no significant benefit over placebo.\n\nTrap: This question also appeared in June 2025. Both papers credited the large placebo response, even though the choices about dosing differed.\n\nReference · Hazzard 8e, pp. 1014–1015. June 2025 subspecialty paper, Q69, PDF p. 20 and final key p. 3.",
+    "explanation": "**Placebo responses in antidepressant trials are often substantial. The difference between drug and placebo can be particularly small in milder depression.**\n\n**A. לתרופות נוגדות דיכאון יש מינון טיפולי אחיד.** Tolerability and response vary between patients, so a single treatment dose does not fit everyone.\n**B. בדיכאון מינורי מומלץ מינון נמוך של תרופות נוגדות דיכאון.** Starting at a low dose can improve tolerability when medication is indicated. It does not establish benefit for minor depression.\n**C. לתרופות נוגדות דיכאון יעילות גבוהה במטופלים עם דמנציה.** Trials in dementia have often been negative. Continue an antidepressant only if the patient has a measurable benefit.\n**D. לטיפול נוגד דיכאון יש אפקט פלסבו גבוה.** Placebo response rates are often quite large, and in many studies the drug gave no significant benefit over placebo.\n\nTrap: It is tempting to choose a low dose for minor depression, because older patients start low. A low start helps a patient who needs the drug to stay on it, but in minor depression no benefit has been shown. This question also appeared in June 2025. Both papers credited the large placebo response, even though the choices about dosing differed.\n\nReference · Hazzard 8e, pp. 1014–1015. June 2025 subspecialty paper, Q69, PDF p. 20 and final key p. 3.",
     "ref": "Hazzard 8e · ch. 65 · pp. 114-115 (as printed)",
     "images": [],
     "topic": 7,
@@ -237801,7 +237801,7 @@
         ]
       },
       {
-        "text": "\nTrap: This question also appeared in June 2025. Both papers credited the large placebo response, even though the choices about dosing differed.\n\nReference · Hazzard 8e, pp. 1014–1015. June 2025 subspecialty paper, Q69, PDF p. 20 and final key p. 3."
+        "text": "\nTrap: It is tempting to choose a low dose for minor depression, because older patients start low. A low start helps a patient who needs the drug to stay on it, but in minor depression no benefit has been shown. This question also appeared in June 2025. Both papers credited the large placebo response, even though the choices about dosing differed.\n\nReference · Hazzard 8e, pp. 1014–1015. June 2025 subspecialty paper, Q69, PDF p. 20 and final key p. 3."
       }
     ]
   },
@@ -241692,7 +241692,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Modern electroconvulsive therapy is generally safe in older people, with few adverse effects. Short-term memory problems usually resolve within weeks.**\n\n**A. טיפול ב-ECT פחות יעיל בזקנים לעומת צעירים.** Older patients seem to be even more responsive to electroconvulsive therapy than younger adults. Doubtful benefit applies instead to antidepressants in dementia, whose usefulness is considered questionable on the basis of a large number of negative studies.\n**B. טיפול ב-ECT בטוח עם מעט תופעות לוואי.** In its current form, electroconvulsive therapy is a safe treatment with few side effects. It should be considered as an early option in severe or psychotic depression and in patients who have had a limited response to medication.\n**C. טיפול ב-ECT גורם לירידה בזיכרון לטווח ארוך.** Short-term memory usually recovers within weeks. Some patients report lasting gaps in personal memories, so discuss that risk before treatment.\n**D. שיעור תסמיני הדיכאון גבוה אחרי טיפול ב-ECT.** A successful course relieves depressive symptoms, so persistent severe depression is not the expected outcome.\n\nTrap: The need for maintenance treatment can reflect later relapse even when depression initially responded well.\n\nReference · Hazzard 8e, pp. 1014–1015; Lam et al., Can J Psychiatry 2024, Electroconvulsive Therapy, cognitive effects following Table 8.1.",
+    "explanation": "**Modern electroconvulsive therapy is generally safe in older people, with few adverse effects. Short-term memory problems usually resolve within weeks.**\n\n**A. טיפול ב-ECT פחות יעיל בזקנים לעומת צעירים.** Older patients seem to be even more responsive to electroconvulsive therapy than younger adults. Doubtful benefit applies instead to antidepressants in dementia, whose usefulness is considered questionable on the basis of a large number of negative studies.\n**B. טיפול ב-ECT בטוח עם מעט תופעות לוואי.** In its current form, electroconvulsive therapy is a safe treatment with few side effects. It should be considered as an early option in severe or psychotic depression and in patients who have had a limited response to medication.\n**C. טיפול ב-ECT גורם לירידה בזיכרון לטווח ארוך.** Long-term decline is not the expected result: at least a month after the course, performance on cognitive tests is unchanged or improved. Short-term memory usually recovers within weeks. Some patients report lasting gaps in personal memories, so discuss that risk before treatment.\n**D. שיעור תסמיני הדיכאון גבוה אחרי טיפול ב-ECT.** A successful course relieves depressive symptoms, so persistent severe depression is not the expected outcome.\n\nTrap: The need for maintenance treatment can reflect later relapse even when depression initially responded well.\n\nReference · Hazzard 8e, pp. 1014–1015; Lam et al., Can J Psychiatry 2024, Electroconvulsive Therapy, cognitive effects following Table 8.1.",
     "ref": "Hazzard 8e · p. 1014",
     "images": [],
     "topic": 7,
@@ -241724,7 +241724,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב-ECT גורם לירידה בזיכרון לטווח ארוך.** Short-term memory usually recovers within weeks. Some patients report lasting gaps in personal memories, so discuss that risk before treatment."
+          "body": ". טיפול ב-ECT גורם לירידה בזיכרון לטווח ארוך.** Long-term decline is not the expected result: at least a month after the course, performance on cognitive tests is unchanged or improved. Short-term memory usually recovers within weeks. Some patients report lasting gaps in personal memories, so discuss that risk before treatment."
         }
       ],
       [
@@ -243998,7 +243998,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Both accepted approaches include follow-up, either for possible minor depression or to investigate another cause of fatigue. Her four symptoms occurred only on several days, favoring the search for another cause.**\n\n**A. מדובר ב- Dysthymia, מומלץ התחלת טיפול תרופתי.** Her recent change does not establish the two years of symptoms required for dysthymia. Antidepressant treatment would require a clearer indication.\n**B. מדובר ב- Minor Depression מומלץ מעקב בלבד.** The household difficulty supports follow-up. For minor depression, symptoms such as low mood must occur more often than she marked.\n**C. יש לחפש גורם אחר לעייפות, מעקב בלבד.** With no qualifying item and a total of 4, the score points to no significant depression, so another cause of her fatigue is sought while she is followed.\n**D. מדובר ב- Dysthymia, מומלץ טיפול פסיכותרפי.** Psychotherapy can be appropriate for dysthymia, but her low mood is occasional and the required duration is missing.\n\nTrap: Dysthymia requires a prolonged history of low mood. Difficulty doing housework shows functional impact, but it cannot replace the symptom criteria.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. A score of four with no symptom meeting the frequency threshold favors looking for another cause of fatigue. Counting occasional symptoms as diagnostic would overstate the evidence for minor depression.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2.",
+    "explanation": "**On the PHQ-9 every symptom except thoughts of self-harm counts only on more than half the days. Her four symptoms came on only several days, so look for another cause of the fatigue and follow her.**\n\n**A. מדובר ב- Dysthymia, מומלץ התחלת טיפול תרופתי.** Her recent change does not establish the two years of symptoms required for dysthymia. Antidepressant treatment would require a clearer indication.\n**B. מדובר ב- Minor Depression מומלץ מעקב בלבד.** Minor depression needs two to four symptoms on more than half the days, one of them low mood or loss of interest. None of hers is that frequent, but if it were minor depression, follow-up without a drug would be right as well.\n**C. יש לחפש גורם אחר לעייפות, מעקב בלבד.** With no qualifying item and a total of 4, the score points to no significant depression, so another cause of her fatigue is sought while she is followed.\n**D. מדובר ב- Dysthymia, מומלץ טיפול פסיכותרפי.** Psychotherapy can be appropriate for dysthymia, but her low mood is occasional and the required duration is missing.\n\nTrap: Dysthymia requires a prolonged history of low mood. Difficulty doing housework shows functional impact, but it cannot replace the symptom criteria.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. A score of four with no symptom meeting the frequency threshold favors looking for another cause of fatigue. Counting occasional symptoms as diagnostic would overstate the evidence for minor depression.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2. Patient Health Questionnaire Instruction Manual, PDF p. 4.",
     "ref": "Hazzard 8e · p. 1011 · Figure 65-2",
     "images": [
       "data/mcq/images/e593944d41b1cb011a61.png"
@@ -244036,7 +244036,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מדובר ב- Minor Depression מומלץ מעקב בלבד.** The household difficulty supports follow-up. For minor depression, symptoms such as low mood must occur more often than she marked."
+          "body": ". מדובר ב- Minor Depression מומלץ מעקב בלבד.** Minor depression needs two to four symptoms on more than half the days, one of them low mood or loss of interest. None of hers is that frequent, but if it were minor depression, follow-up without a drug would be right as well."
         }
       ],
       [
@@ -244056,7 +244056,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Both accepted approaches include follow-up, either for possible minor depression or to investigate another cause of fatigue. Her four symptoms occurred only on several days, favoring the search for another cause.**\n"
+        "text": "**On the PHQ-9 every symptom except thoughts of self-harm counts only on more than half the days. Her four symptoms came on only several days, so look for another cause of the fatigue and follow her.**\n"
       },
       {
         "options": [
@@ -244079,7 +244079,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dysthymia requires a prolonged history of low mood. Difficulty doing housework shows functional impact, but it cannot replace the symptom criteria.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. A score of four with no symptom meeting the frequency threshold favors looking for another cause of fatigue. Counting occasional symptoms as diagnostic would overstate the evidence for minor depression.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2."
+        "text": "\nTrap: Dysthymia requires a prolonged history of low mood. Difficulty doing housework shows functional impact, but it cannot replace the symptom criteria.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. A score of four with no symptom meeting the frequency threshold favors looking for another cause of fatigue. Counting occasional symptoms as diagnostic would overstate the evidence for minor depression.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2. Patient Health Questionnaire Instruction Manual, PDF p. 4."
       }
     ]
   },
@@ -245085,7 +245085,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Placebo response in antidepressant trials can be substantial, especially in milder depression. Improvement after starting treatment does not establish how much of the benefit came from the drug.**\n\n**A. כדי להגיע לתגובה טיפולית חשוב להגיע למינון מטרה של התרופה.** A fixed minimum effective dose has not been established for every antidepressant. Assess response rather than treating a target dose as the goal.\n**B. בטיפול בדיכאון מינורי מומלץ מינון נמוך של תרופות לעומת דיכאון מג'ורי מינון גבוה.** A low dose is not an established treatment for minor depression. It can be a starting point when treating major depression.\n**C. תרופות נוגדות דיכאון יעילות מאוד במטופלים עם דמנציה.** Benefit for depression in dementia is uncertain. Continue treatment only if it produces a measurable benefit.\n**D. לטיפול נוגד דיכאון יש אפקט פלסבו גבוה.** Placebo response rates are often quite large, especially in milder cases, and in many studies the drug gave no significant benefit over placebo.\n\nTrap: In June 2026 the choices about dosing changed, but the paper again credited the large placebo response to antidepressants.\n\nReference · Hazzard 8e, pp. 929, 1014–1015. June 2026 subspecialty paper, Q87, PDF p. 30 and final key p. 3.",
+    "explanation": "**Placebo response in antidepressant trials can be substantial, especially in milder depression. Improvement after starting treatment does not establish how much of the benefit came from the drug.**\n\n**A. כדי להגיע לתגובה טיפולית חשוב להגיע למינון מטרה של התרופה.** A fixed minimum effective dose has not been established for every antidepressant. Assess response rather than treating a target dose as the goal.\n**B. בטיפול בדיכאון מינורי מומלץ מינון נמוך של תרופות לעומת דיכאון מג'ורי מינון גבוה.** A low dose is not an established treatment for minor depression. It can be a starting point when treating major depression.\n**C. תרופות נוגדות דיכאון יעילות מאוד במטופלים עם דמנציה.** Benefit for depression in dementia is uncertain. Continue treatment only if it produces a measurable benefit.\n**D. לטיפול נוגד דיכאון יש אפקט פלסבו גבוה.** Placebo response rates are often quite large, especially in milder cases, and in many studies the drug gave no significant benefit over placebo.\n\nTrap: It is tempting to aim for a target dose, because a tolerated drug is raised before it is changed. But no fixed dose must be reached: the best dose is the one that works for this patient. In June 2026 the choices about dosing changed, but the paper again credited the large placebo response to antidepressants.\n\nReference · Hazzard 8e, pp. 929, 1014–1015. Harrison 22e, p. 3666. June 2026 subspecialty paper, Q87, PDF p. 30 and final key p. 3.",
     "ref": "Hazzard 8e · p. 1014-1015",
     "images": [],
     "topic": 7,
@@ -245153,7 +245153,7 @@
         ]
       },
       {
-        "text": "\nTrap: In June 2026 the choices about dosing changed, but the paper again credited the large placebo response to antidepressants.\n\nReference · Hazzard 8e, pp. 929, 1014–1015. June 2026 subspecialty paper, Q87, PDF p. 30 and final key p. 3."
+        "text": "\nTrap: It is tempting to aim for a target dose, because a tolerated drug is raised before it is changed. But no fixed dose must be reached: the best dose is the one that works for this patient. In June 2026 the choices about dosing changed, but the paper again credited the large placebo response to antidepressants.\n\nReference · Hazzard 8e, pp. 929, 1014–1015. Harrison 22e, p. 3666. June 2026 subspecialty paper, Q87, PDF p. 30 and final key p. 3."
       }
     ]
   },
@@ -534484,7 +534484,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Choose a one-week supply of sertraline with close psychiatric follow-up. Her previous overdose and current suicidal thoughts make the toxicity of amitriptyline especially concerning.**\n\n**A. Amitriptyline, one-week supply.** Limiting the supply helps, but tricyclics such as amitriptyline carry the greatest risk in overdose. Her previous benefit does not offset that toxicity.\n**B. Sertraline, one-month supply.** Choosing the safer drug does not remove the need to limit the number of tablets immediately available.\n**C. Sertraline, one-week supply.** Review her mood and suicidal thoughts within a week of starting treatment and after dose increases.\n**D. Amitriptyline, one-month supply.** She requests this supply, but tricyclics carry the greatest risk in overdose. A month's supply at home adds to that danger.\n\nTrap: A one-month supply cannot be made safe simply by arranging frequent appointments. Include medicines she already has at home in the safety plan.\n\nReference · Hazzard 8e, pp. 929, 1012–1014 and NICE NG222, recommendations 1.2.12 and 1.4.22–1.4.23.",
+    "explanation": "**Choose a one-week supply of sertraline with close psychiatric follow-up. Her previous overdose and current suicidal thoughts make the toxicity of amitriptyline especially concerning.**\n\n**A. Amitriptyline, one-week supply.** Limiting the supply helps, but tricyclics such as amitriptyline carry the greatest risk in overdose. Her previous benefit does not offset that toxicity.\n**B. Sertraline, one-month supply.** Choosing the safer drug does not remove the need to limit the number of tablets immediately available.\n**C. Sertraline, one-week supply.** Prescribe for no more than 1 week until the suicidal risk has decreased, and see her at least weekly. Review her mood and suicidal thoughts within a week of starting treatment and after dose increases.\n**D. Amitriptyline, one-month supply.** She requests this supply, but tricyclics carry the greatest risk in overdose. A month's supply at home adds to that danger.\n\nTrap: A one-month supply cannot be made safe simply by arranging frequent appointments. Include medicines she already has at home in the safety plan.\n\nReference · Hazzard 8e, pp. 929, 1012–1014 and 1031 and NICE NG222, recommendations 1.2.12 and 1.4.22–1.4.23.",
     "ref": "Hazzard 8e, pp. 929, 1012–1014 and NICE NG222, recommendations 1.2.12 and 1.4.22–1.4.23",
     "images": [],
     "topic": 7,
@@ -534520,7 +534520,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sertraline, one-week supply.** Review her mood and suicidal thoughts within a week of starting treatment and after dose increases."
+          "body": ". Sertraline, one-week supply.** Prescribe for no more than 1 week until the suicidal risk has decreased, and see her at least weekly. Review her mood and suicidal thoughts within a week of starting treatment and after dose increases."
         }
       ],
       [
@@ -534556,7 +534556,7 @@
         ]
       },
       {
-        "text": "\nTrap: A one-month supply cannot be made safe simply by arranging frequent appointments. Include medicines she already has at home in the safety plan.\n\nReference · Hazzard 8e, pp. 929, 1012–1014 and NICE NG222, recommendations 1.2.12 and 1.4.22–1.4.23."
+        "text": "\nTrap: A one-month supply cannot be made safe simply by arranging frequent appointments. Include medicines she already has at home in the safety plan.\n\nReference · Hazzard 8e, pp. 929, 1012–1014 and 1031 and NICE NG222, recommendations 1.2.12 and 1.4.22–1.4.23."
       }
     ],
     "content_changed": true
@@ -566553,7 +566553,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A specific suicide plan and access to a firearm call for immediate action to restrict access. Assess safety urgently even if he denies any intention to act now.**\n\n**A. Refer him for ongoing mental health care.** Referral supports ongoing assessment and care but may not be immediately available, so it leaves the rifle in the cupboard. It would lead if he voiced thoughts of death without a plan or means at hand.\n**B. Admit him to a psychiatric ward today.** An imminent plan with ready access to lethal means weighs strongly toward admission. Also consider admission for severe depression if a crisis team cannot support him safely at home.\n**C. Explore his plan and access to means.** Assessing thoughts, intent, plan and access to lethal means is the minimum for every depressed older patient, but here the plan and the means are already known. It would be right if he only voiced a wish to die without details.\n**D. Ask a relative to remove the firearm.** He has a specified plan and the means at hand, and removing the firearm can decrease immediate risk. Involve his son now to arrange safe removal and confirm that access is restricted.\n\nTrap: An absence of immediate intent does not rule out psychiatric admission. Ask whether he can be kept safe at home even with urgent support.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018. NICE NG222, recommendations 1.16.10–12.",
+    "explanation": "**A specific suicide plan and access to a firearm call for immediate action to restrict access. Assess safety urgently even if he denies any intention to act now.**\n\n**A. Refer him for ongoing mental health care.** Referral supports ongoing assessment and care but may not be immediately available, so it leaves the rifle in the cupboard. It would lead if he voiced thoughts of death without a plan or means at hand.\n**B. Admit him to a psychiatric ward today.** Admission is considered above all when the plan is imminent and the means are at hand. He does not want to act now, and the son he lives with can remove the rifle today. It would be right if he meant to act now or could not be kept safe at home.\n**C. Explore his plan and access to means.** Assessing thoughts, intent, plan and access to lethal means is the minimum for every depressed older patient, but here the plan and the means are already known. It would be right if he only voiced a wish to die without details.\n**D. Ask a relative to remove the firearm.** He has a specified plan and the means at hand, and removing the firearm can decrease immediate risk. Involve his son now to arrange safe removal and confirm that access is restricted.\n\nTrap: It is tempting to admit him because there is a rifle in the cupboard. His plan is not for today, and the rifle can leave the house today. If he comes to mean it now, or cannot be kept safe at home, consider admission.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018. NICE NG222, recommendations 1.16.10–12.",
     "ref": "Hazzard 8e, ch. 65, pp. 1008, 1018",
     "images": [],
     "topic": 7,
@@ -566573,7 +566573,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Admit him to a psychiatric ward today.** An imminent plan with ready access to lethal means weighs strongly toward admission. Also consider admission for severe depression if a crisis team cannot support him safely at home."
+          "body": ". Admit him to a psychiatric ward today.** Admission is considered above all when the plan is imminent and the means are at hand. He does not want to act now, and the son he lives with can remove the rifle today. It would be right if he meant to act now or could not be kept safe at home."
         }
       ],
       [
@@ -566616,7 +566616,7 @@
         ]
       },
       {
-        "text": "\nTrap: An absence of immediate intent does not rule out psychiatric admission. Ask whether he can be kept safe at home even with urgent support.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018. NICE NG222, recommendations 1.16.10–12."
+        "text": "\nTrap: It is tempting to admit him because there is a rifle in the cupboard. His plan is not for today, and the rifle can leave the house today. If he comes to mean it now, or cannot be kept safe at home, consider admission.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018. NICE NG222, recommendations 1.16.10–12."
       }
     ],
     "sourceChecked": {
@@ -568457,7 +568457,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Recurrence of major depression is most likely. Tearfulness, disturbed sleep and loss of usual activities appeared months after the last dose following full remission.**\n\n**A. Recurrence of major depression.** If depression returns after stopping treatment, discuss whether longer-term maintenance would help.\n**B. Antidepressant discontinuation syndrome.** Paroxetine's short half-life makes withdrawal a concern, particularly when symptoms appear close to dose reduction.\n**C. Normal variation in mood.** Normal mood variation is less persuasive when sleep and participation in valued activities both deteriorate.\n**D. Treatment-resistant depression.** She previously achieved full remission on paroxetine, which argues against resistance to treatment.\n\nTrap: Ask about physical clues to antidepressant discontinuation syndrome, such as dizziness or shock-like sensations during tapering.\n\nReference · Hazzard 8e, pp. 929, 1016.",
+    "explanation": "**Recurrence of major depression is most likely. Tearfulness, disturbed sleep and loss of usual activities appeared months after the last dose following full remission.**\n\n**A. Recurrence of major depression.** Low mood, poor sleep and lost activities three months after the last dose are her earlier illness, which often returns even after full remission. If depression returns after stopping treatment, discuss whether longer-term maintenance would help.\n**B. Antidepressant discontinuation syndrome.** Withdrawal may appear within a few days of reducing or stopping the drug, and paroxetine causes it more often than others. Her symptoms came three months after the last dose.\n**C. Normal variation in mood.** Normal mood variation is less persuasive when sleep and participation in valued activities both deteriorate.\n**D. Treatment-resistant depression.** She previously achieved full remission on paroxetine, which argues against resistance to treatment.\n\nTrap: Ask about physical clues to antidepressant discontinuation syndrome, such as dizziness or shock-like sensations during tapering.\n\nReference · Hazzard 8e, pp. 929, 1016. NICE NG222, recommendations 1.4.14 and 1.4.18.",
     "ref": "Hazzard 8e, pp. 929, 1016",
     "images": [],
     "topic": 7,
@@ -568470,14 +568470,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recurrence of major depression.** If depression returns after stopping treatment, discuss whether longer-term maintenance would help."
+          "body": ". Recurrence of major depression.** Low mood, poor sleep and lost activities three months after the last dose are her earlier illness, which often returns even after full remission. If depression returns after stopping treatment, discuss whether longer-term maintenance would help."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Antidepressant discontinuation syndrome.** Paroxetine's short half-life makes withdrawal a concern, particularly when symptoms appear close to dose reduction."
+          "body": ". Antidepressant discontinuation syndrome.** Withdrawal may appear within a few days of reducing or stopping the drug, and paroxetine causes it more often than others. Her symptoms came three months after the last dose."
         }
       ],
       [
@@ -568520,7 +568520,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ask about physical clues to antidepressant discontinuation syndrome, such as dizziness or shock-like sensations during tapering.\n\nReference · Hazzard 8e, pp. 929, 1016."
+        "text": "\nTrap: Ask about physical clues to antidepressant discontinuation syndrome, such as dizziness or shock-like sensations during tapering.\n\nReference · Hazzard 8e, pp. 929, 1016. NICE NG222, recommendations 1.4.14 and 1.4.18."
       }
     ],
     "sourceChecked": {
@@ -570484,7 +570484,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Refer her to a geriatric psychiatrist. The previous admission for mania suggests bipolar depression and changes the risks of treatment.**\n\n**A. Start an antidepressant and monitor her yourself.** Treatment in primary care may suit uncomplicated depression. Her history of mania changes the medication decision.\n**B. Refer her to a psychologist for psychotherapy.** Talking therapy may help if she wants it. Therapy alone would leave the risks of treating bipolar depression unaddressed.\n**C. Refer her to a social worker for group activities.** Reduced contact with friends deserves attention, but this step does not address a bipolar-related episode. It would fit loneliness or dissatisfaction that falls short of a depressive disorder.\n**D. Refer her to a geriatric psychiatrist for care.** The admission for mania places this depressive episode in the setting of bipolar disorder, which favours subspecialty management.\n\nTrap: Before agreeing to start an antidepressant at her usual clinic, ask what led to the old admission. Mania matters even decades later.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019.",
+    "explanation": "**Refer her to a geriatric psychiatrist. The previous admission for mania suggests bipolar depression and changes the risks of treatment.**\n\n**A. Start an antidepressant and monitor her yourself.** After a past mania an antidepressant may bring on mania again or worsen the illness, so do not start one yourself. Treatment in primary care may suit uncomplicated depression.\n**B. Refer her to a psychologist for psychotherapy.** Talking therapy may help if she wants it. Therapy alone would leave the risks of treating bipolar depression unaddressed.\n**C. Refer her to a social worker for group activities.** Reduced contact with friends deserves attention, but this step does not address a bipolar-related episode. It would fit loneliness or dissatisfaction that falls short of a depressive disorder.\n**D. Refer her to a geriatric psychiatrist for care.** The admission for mania places this depressive episode in the setting of bipolar disorder, which favours subspecialty management.\n\nTrap: Before agreeing to start an antidepressant at her usual clinic, ask what led to the old admission. Mania matters even decades later.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019. Harrison 22e, p. 3668.",
     "ref": "Hazzard 8e, ch. 65, pp. 1008 and 1019",
     "images": [],
     "topic": 7,
@@ -570497,7 +570497,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start an antidepressant and monitor her yourself.** Treatment in primary care may suit uncomplicated depression. Her history of mania changes the medication decision."
+          "body": ". Start an antidepressant and monitor her yourself.** After a past mania an antidepressant may bring on mania again or worsen the illness, so do not start one yourself. Treatment in primary care may suit uncomplicated depression."
         }
       ],
       [
@@ -570547,7 +570547,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before agreeing to start an antidepressant at her usual clinic, ask what led to the old admission. Mania matters even decades later.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019."
+        "text": "\nTrap: Before agreeing to start an antidepressant at her usual clinic, ask what led to the old admission. Mania matters even decades later.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019. Harrison 22e, p. 3668."
       }
     ],
     "sourceChecked": {
@@ -647680,7 +647680,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Continue sertraline 50 mg each morning and agree on a review. Ten days is too soon to judge a well-tolerated treatment.**\n\n**A. Switch to a different antidepressant.** Most antidepressants take 6 to 8 weeks to produce measurable benefit in the comparison used here.\n**B. Continue sertraline at the current dose.** Explain when improvement may appear and address her doubts so she can continue the trial.\n**C. Increase the sertraline dose.** Reassess by 4 weeks. If there is still no early improvement and tolerability remains good, consider increasing the dose.\n**D. Continue sertraline and add aripiprazole.** An adjunct is more useful after a partial response to an adequate, well-tolerated first trial.\n\nTrap: Before switching antidepressants, ask whether the obstacle is poor tolerance or simply too little time. She reports no adverse effects.\n\nReference · Hazzard 8e, Ch. 65, p. 1014 and Lam et al., Can J Psychiatry 2024, sections 7d and 7e.",
+    "explanation": "**Continue sertraline 50 mg each morning and agree on a review. Ten days is too soon to judge a well-tolerated treatment.**\n\n**A. Switch to a different antidepressant.** Ten days says little, because most antidepressants take 6 to 8 weeks to have a measurable effect. A switch would fit a side effect that she cannot accept.\n**B. Continue sertraline at the current dose.** Explain when improvement may appear and address her doubts so she can continue the trial.\n**C. Increase the sertraline dose.** Reassess by 4 weeks. If there is still no early improvement and tolerability remains good, consider increasing the dose.\n**D. Continue sertraline and add aripiprazole.** An adjunct is more useful after a partial response to an adequate, well-tolerated first trial.\n\nTrap: Before switching antidepressants, ask whether the obstacle is poor tolerance or simply too little time. She reports no adverse effects.\n\nReference · Hazzard 8e, Ch. 65, p. 1014 and Lam et al., Can J Psychiatry 2024, sections 7d and 7e.",
     "explanationParts": [
       {
         "text": "**Continue sertraline 50 mg each morning and agree on a review. Ten days is too soon to judge a well-tolerated treatment.**\n"
@@ -647714,7 +647714,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch to a different antidepressant.** Most antidepressants take 6 to 8 weeks to produce measurable benefit in the comparison used here."
+          "body": ". Switch to a different antidepressant.** Ten days says little, because most antidepressants take 6 to 8 weeks to have a measurable effect. A switch would fit a side effect that she cannot accept."
         }
       ],
       [
@@ -717803,7 +717803,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange regular follow-up because her symptoms are mild and she prefers to wait. Safety or self-harm concerns would rule out this approach.**\n\n**A. Start an antidepressant medication.** Medication is an option if symptoms worsen or she later wants active treatment.\n**B. Begin structured individual psychotherapy.** Psychotherapy can improve coping and mood when she is ready to begin treatment.\n**C. Schedule periodic follow-up check-ins.** Reassess her mood and daily function and ask again whether she wants treatment.\n**D. Recommend regular physical exercise.** Physical activity can support mood alongside continued clinical review of her depression.\n\nTrap: Exercise may help mood, but recommending activity alone does not ensure anyone reassesses her symptoms.\n\nReference · Hazzard 8e, Ch. 65, p. 1014.",
+    "explanation": "**Arrange regular follow-up because her symptoms are mild and she prefers to wait. Safety or self-harm concerns would rule out this approach.**\n\n**A. Start an antidepressant medication.** Medication is an option if symptoms worsen or she later wants active treatment.\n**B. Begin structured individual psychotherapy.** Psychotherapy can improve coping and mood when she is ready to begin treatment.\n**C. Schedule periodic follow-up check-ins.** Reassess her mood and daily function and ask again whether she wants treatment.\n**D. Recommend regular physical exercise.** Exercise does not appear to treat depression, although people who exercise more often have lower rates of onset or recurrence. Recommend it beside the follow-up visits, not in their place.\n\nTrap: It is tempting to recommend exercise because it is harmless and she wants no treatment today. But then nobody checks whether she gets worse.\n\nCurrent practice: Since 2022 NICE lists group exercise among the first-line options below a PHQ-9 of 16, for a person who wants treatment.\n\nReference · Hazzard 8e, Ch. 65, p. 1014. NICE NG222, recommendation 1.5.2 and Table 1.",
     "explanationParts": [
       {
         "text": "**Arrange regular follow-up because her symptoms are mild and she prefers to wait. Safety or self-harm concerns would rule out this approach.**\n"
@@ -717829,7 +717829,7 @@
         ]
       },
       {
-        "text": "\nTrap: Exercise may help mood, but recommending activity alone does not ensure anyone reassesses her symptoms.\n\nReference · Hazzard 8e, Ch. 65, p. 1014."
+        "text": "\nTrap: It is tempting to recommend exercise because it is harmless and she wants no treatment today. But then nobody checks whether she gets worse.\n\nCurrent practice: Since 2022 NICE lists group exercise among the first-line options below a PHQ-9 of 16, for a person who wants treatment.\n\nReference · Hazzard 8e, Ch. 65, p. 1014. NICE NG222, recommendation 1.5.2 and Table 1."
       }
     ],
     "optionRationales": [
@@ -717858,7 +717858,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Recommend regular physical exercise.** Physical activity can support mood alongside continued clinical review of her depression."
+          "body": ". Recommend regular physical exercise.** Exercise does not appear to treat depression, although people who exercise more often have lower rates of onset or recurrence. Recommend it beside the follow-up visits, not in their place."
         }
       ]
     ],
@@ -734925,7 +734925,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Distressing symptoms after a long paroxetine taper with stable mood suggest withdrawal. A single 20 mg dose of long-acting fluoxetine can ease the final step.**\n\n**A. Resume daily paroxetine 20 mg indefinitely.** Indefinite maintenance antidepressant therapy is reserved for patients with multiple prior depressive episodes or true depressive recurrence after stopping medication. This patient had a first episode and shows stable mood rather than relapse.\n**B. Restart paroxetine for a 2-to-4-week taper.** Most SSRIs can be tapered over 2 to 4 weeks to minimize withdrawal distress. Because withdrawal emerged despite an already prolonged gradual taper, repeating a standard taper is less helpful than a long-acting bridge.\n**C. Give a single fluoxetine 20 mg dose.** If withdrawal symptoms occur even after a long taper, a single dose of fluoxetine 20 mg can smooth the final stage of discontinuation. The long half-life of fluoxetine lets this dose wear off gradually.\n**D. Remain off medication and monitor symptoms.** Monitoring and reassurance may suffice for mild withdrawal symptoms. Here, distressing shock-like sensations and dizziness warrant active relief of withdrawal.\n\nTrap: Restarting paroxetine for a 2-to-4-week taper overlooks her previous long taper. Patients taking 40 to 60 mg of fluoxetine daily still need gradual withdrawal.\n\nReference · Hazzard 8e, Ch. 65, p. 1016. NICE NG222, recommendations 1.4.18 and 1.4.20.",
+    "explanation": "**Distressing symptoms after a long paroxetine taper with stable mood suggest withdrawal. A single 20 mg dose of long-acting fluoxetine can ease the final step.**\n\n**A. Resume daily paroxetine 20 mg indefinitely.** Indefinite maintenance antidepressant therapy is reserved for patients with multiple prior depressive episodes or true depressive recurrence after stopping medication. This patient had a first episode and shows stable mood rather than relapse.\n**B. Restart paroxetine for a 2-to-4-week taper.** Most SSRIs can be tapered over 2 to 4 weeks to minimize withdrawal distress. She already had a long taper, so 2 to 4 weeks would be no slower than the one that failed. Going back to paroxetine would fit more severe symptoms, followed by a slower taper.\n**C. Give a single fluoxetine 20 mg dose.** If withdrawal symptoms occur even after a long taper, a single dose of fluoxetine 20 mg can smooth the final stage of discontinuation. The long half-life of fluoxetine lets this dose wear off gradually.\n**D. Remain off medication and monitor symptoms.** Monitoring and reassurance may suffice for mild withdrawal symptoms. Here, distressing shock-like sensations and dizziness warrant active relief of withdrawal.\n\nTrap: Restarting paroxetine for a 2-to-4-week taper overlooks her previous long taper. Patients taking 40 to 60 mg of fluoxetine daily still need gradual withdrawal.\n\nKey note: Hazzard offers a single dose of fluoxetine 20 mg when symptoms appear even with a long taper, whereas NICE advises, for more severe symptoms, going back to the previous dose and then reducing it more slowly.\n\nReference · Hazzard 8e, Ch. 65, p. 1016. NICE NG222, recommendations 1.4.18, 1.4.20 and 1.4.21.",
     "explanationParts": [
       {
         "text": "**Distressing symptoms after a long paroxetine taper with stable mood suggest withdrawal. A single 20 mg dose of long-acting fluoxetine can ease the final step.**\n"
@@ -734951,7 +734951,7 @@
         ]
       },
       {
-        "text": "\nTrap: Restarting paroxetine for a 2-to-4-week taper overlooks her previous long taper. Patients taking 40 to 60 mg of fluoxetine daily still need gradual withdrawal.\n\nReference · Hazzard 8e, Ch. 65, p. 1016. NICE NG222, recommendations 1.4.18 and 1.4.20."
+        "text": "\nTrap: Restarting paroxetine for a 2-to-4-week taper overlooks her previous long taper. Patients taking 40 to 60 mg of fluoxetine daily still need gradual withdrawal.\n\nKey note: Hazzard offers a single dose of fluoxetine 20 mg when symptoms appear even with a long taper, whereas NICE advises, for more severe symptoms, going back to the previous dose and then reducing it more slowly.\n\nReference · Hazzard 8e, Ch. 65, p. 1016. NICE NG222, recommendations 1.4.18, 1.4.20 and 1.4.21."
       }
     ],
     "optionRationales": [
@@ -734966,7 +734966,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restart paroxetine for a 2-to-4-week taper.** Most SSRIs can be tapered over 2 to 4 weeks to minimize withdrawal distress. Because withdrawal emerged despite an already prolonged gradual taper, repeating a standard taper is less helpful than a long-acting bridge."
+          "body": ". Restart paroxetine for a 2-to-4-week taper.** Most SSRIs can be tapered over 2 to 4 weeks to minimize withdrawal distress. She already had a long taper, so 2 to 4 weeks would be no slower than the one that failed. Going back to paroxetine would fit more severe symptoms, followed by a slower taper."
         }
       ],
       [
