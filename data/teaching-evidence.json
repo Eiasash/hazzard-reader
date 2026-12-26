@@ -26586,12 +26586,6 @@
       "firstSix": "As much as 30 to 40",
       "sha256": "4e482b1be3334d7da8bfe1bbf5e4dc3650e35b4ade073492ba23aae009736973"
     },
-    "question/mcq-0d89a920015148db0dbaa4e4/option/2@644c01a51a10d05d030a9fec8ee4c4c49addf8b14dc4f3f121c1e283c08f5e37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1169",
-      "firstSix": "As much as 30 to 40",
-      "sha256": "4e482b1be3334d7da8bfe1bbf5e4dc3650e35b4ade073492ba23aae009736973"
-    },
     "question/mcq-0d89a920015148db0dbaa4e4/option/3@37893d0e650a5bfbdcd5f48c05190c63d642abe3a608b699a15acf15942ea669": {
       "source": "Hazzard 8e",
       "locator": "p. 1201",
@@ -27245,18 +27239,6 @@
       "locator": "p. 1188",
       "firstSix": "Thus digoxin does not appear to",
       "sha256": "b3b955129d93d379ce84853dc835de73ff1126bf427f9f9dcb8fa19521bd93de"
-    },
-    "question/mcq-0e0f6104914f1574748f70fe/trap@303b116301f55cdae95f8fc2f96104c232e09f63fa61fbec2fbad5b09fd99e0f": {
-      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "The effect was mainly dri ven",
-      "sha256": "e32cc2fed3178c998086136f4271315d0e6fe48675972d143014bfa80f330be3"
-    },
-    "question/mcq-0e0f6104914f1574748f70fe/trap@c243b52cb571015c8814a20d1cf52bb5c7ea07cb8a9eb38e1600d8719e299aae": {
-      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "The effect was mainly dri ven",
-      "sha256": "e32cc2fed3178c998086136f4271315d0e6fe48675972d143014bfa80f330be3"
     },
     "question/mcq-0e29c83fa4e034cec7a58761/opening@9decb53b8eb3a3b1fd139520bbe8efa0da2ad073133bcefa91d039bd0781c2b1": {
       "source": "Hazzard 8e",
@@ -90292,18 +90274,6 @@
       "firstSix": "In patients with permanent AF who",
       "sha256": "f1843cf1edc115b3495ae784935a1e72820739c4c5f8f5226e95a428518d8053"
     },
-    "question/mcq-4498892d6cc7cc15dd7d8520/trap@aa69b3a466f581cda56eab367c099b33b2dae550edc295f7833385bd6ec9f163": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Long-Term Rate Control",
-      "firstSix": "For patients with AF in whom",
-      "sha256": "95e7d82262cee736ab31281979d94dbbbb6da7face03da7376935016e387e1a3"
-    },
-    "question/mcq-4498892d6cc7cc15dd7d8520/trap@ea85dd3be1f5004733b15794a1a18faee316c89c3079d10c31da89178e67c1f3": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Long-Term Rate Control",
-      "firstSix": "For patients with AF in whom",
-      "sha256": "95e7d82262cee736ab31281979d94dbbbb6da7face03da7376935016e387e1a3"
-    },
     "question/mcq-44c394a12508a38bc52abbe3/opening@e8b54ca7b9c37d37d931736053aec092e484faa59bc7c651e7189d5ecb4cbe73": {
       "source": "Hazzard 8e",
       "locator": "p. 684",
@@ -90939,18 +90909,6 @@
       "locator": "p. 1175",
       "firstSix": "Alternatively radionuclide angiography can provide an",
       "sha256": "96e6c1eb8cc1f09f8ab7b0705ed26e613f1910558a3118e5b697585fd21f5522"
-    },
-    "question/mcq-450e96358cf19520498e3e31/option/1@5b2cf218d4355d8ae5f9d7f2aa7d5821815e33e03bc9ee2a3bdd3ec61b772483": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1175",
-      "firstSix": "Magnetic resonance imaging provides more detail",
-      "sha256": "dbdb4a89c94bab06035d73333375cf31e32150ad3cb3e4222bdd3b277269a762"
-    },
-    "question/mcq-450e96358cf19520498e3e31/option/1@8796370a07c231c632d15f7c2547637e4db13cf96dce00058610077e58a2281d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1175",
-      "firstSix": "Magnetic resonance imaging provides more detail",
-      "sha256": "dbdb4a89c94bab06035d73333375cf31e32150ad3cb3e4222bdd3b277269a762"
     },
     "question/mcq-450e96358cf19520498e3e31/option/2@76bb8d7c1c88ff68f9595f05487c3694b0a8f33475c18abaa52de11732f4a989": {
       "source": "Hazzard 8e",
@@ -132935,12 +132893,6 @@
       "firstSix": "Valves such as On-X Cryolife Kennesaw",
       "sha256": "0efa0e8d116d9745a9d70461c20d35cdfe6f9a19b06a299f6a39a233b1dfbc69"
     },
-    "question/mcq-677f5b3ac5c4b5025d0c0ac7/option/2@990e40beac96428e7aec7864bc9eb3b9537eef33e336ea7a063d782555006980": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1183",
-      "firstSix": "However in the absence of atrial",
-      "sha256": "0f90b272cea3a586a8d585e1519581a651b3bef5cafc15c06f09faeb65a1c879"
-    },
     "question/mcq-677f5b3ac5c4b5025d0c0ac7/option/3@ee9a3f28bc7ffd88159943b0b203fc27d34150229fbcd7b75302a93d816373ed": {
       "source": "Hazzard 8e",
       "locator": "p. 1183",
@@ -154488,12 +154440,6 @@
       "locator": "p. 1189",
       "firstSix": "LVADs improve symptoms exercise tolerance quality",
       "sha256": "f567d3d847962c1019de568d524b12b2caee117b110e0a3207a440977d22cf49"
-    },
-    "question/mcq-78efef2ee60d19f031350bbc/trap@330444fe0df49e0b3c90c4ede49db59c8071cf9d0f79d912256d8d7b06a82abd": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 30",
-      "firstSix": "בחינת שלב א בגריאטריה2020 72",
-      "sha256": "a800b995373f64b74202bce147618b0b3f0293faba034714ede14e89a4b6c87a"
     },
     "question/mcq-7919554f728bb3d43c7118a9/opening@ba14f15f3a22aea9ae1b98be1590a8b7f0b1e55b52e73dc815678889433d4e1b": {
       "source": "guidelines/FDA-label-Plavix-clopidogrel-Sanofi-2025-openFDA.json",
@@ -176550,18 +176496,6 @@
       "firstSix": "Aldosterone antagonist Block aldosterone receptor activation",
       "sha256": "9034f0010e54f2a93d11ec5fb5338151a9362cb09105aa94ec53578e45db3bb5"
     },
-    "question/mcq-8c5c05e0956051d1b98307be/trap@a426f57bc916646d49ac4d3019eb56fb0d064df3971d7dd9b5d374d4d8cca1fd": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
-      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
-    },
-    "question/mcq-8c5c05e0956051d1b98307be/trap@fde4a2aac6b38735420ce6ead19cdf980bf32fb204ffa7e547a7404bf02b4cb5": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
-      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
-    },
     "question/mcq-8c6249eede6e862a64792745/opening@016ef3bc6c3079fdf476075d5403827c6b309917cce6e531272bb4f971ed9846": {
       "source": "Hazzard 8e",
       "locator": "p. 1141",
@@ -181278,12 +181212,6 @@
       "firstSix": "Older adults are at increased risk",
       "sha256": "09684274ae625c4847617676d98430a3f32e5bde2928967f0c78e27fc7958701"
     },
-    "question/mcq-90485e4483873748aac6335d/option/0@779e7f115f3dc666a37e14211f826f28c2e2147c62dd4285453051b336b23b1b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2032",
-      "firstSix": "Lactate dehydrogenase is an excellent although",
-      "sha256": "1cbffcab958e6515554ae25dd07f27ac4791a74875de49d89558a682c912cf8c"
-    },
     "question/mcq-90485e4483873748aac6335d/option/1@8c98d0995e0413769b8da622a926d5123522c71c93d9821ba45773ad29074c46": {
       "source": "Harrison 22e",
       "locator": "p. 2032",
@@ -181295,12 +181223,6 @@
       "locator": "p. 2032",
       "firstSix": "Infection is common most often involving",
       "sha256": "26f7a43c7164fe4de348ed7df7a843cad8c5c8942daa5fd06752f17f8e6848c6"
-    },
-    "question/mcq-90485e4483873748aac6335d/option/2@c62bde5a717122674e7fc270be2629f1854fbe3c380991a76b123ac99dcaca7f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2032",
-      "firstSix": "Strokes can occur with the HeartMate",
-      "sha256": "bdc0c4eb4c6d94d9aa9a7a3cfbd95593ebaaf5e8db3cdb65ec9d3c75a8d49117"
     },
     "question/mcq-90485e4483873748aac6335d/option/3@d9e81e5379c6dd910e333c1e4b0fd852fda7489c44e98cc3504ed64cf91da581": {
       "source": "Harrison 22e",
@@ -193517,12 +193439,6 @@
       "firstSix": "The most common precipitant in patients",
       "sha256": "e861ab2da54c515d97e8c7b8853045bf799bb521924cb84a544753edfd20e32a"
     },
-    "question/mcq-99dfdc7aaaa879002dbadef2/option/1@200658f8282aeec3d98747b1bcd0ad41055258ecc1d4c9ed2d5e0075e33d10ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1173",
-      "firstSix": "Even β-blockers including ophthalmologic agents and",
-      "sha256": "2a30ba890c8c45a488831307af6b079e3724b9ba4912f052ab170f9986070e65"
-    },
     "question/mcq-99dfdc7aaaa879002dbadef2/option/2@5c68cba5236ee94e508d0b3cb90901862c51397d882326a5ad109b0f2924b435": {
       "source": "Hazzard 8e",
       "locator": "p. 1173",
@@ -203895,18 +203811,6 @@
       "locator": "p. 1184",
       "firstSix": "Patients with left bundle branch block",
       "sha256": "fb9782bad8b2113a9a668177e4fe90652b6a15e3b31060970af0cd1f6faedd8b"
-    },
-    "question/mcq-a3664574a3c4d9ccca273700/option/0@5398fc672b78575578f9e8e024363b91a1ff3f80fc003bfa300c59dd59541873": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "In contrast to ICDs which reduce",
-      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
-    },
-    "question/mcq-a3664574a3c4d9ccca273700/option/0@a083879e7d112df976a36cdefeb2f761d6becc19776dafec2c905c6f3cd863a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "In contrast to ICDs which reduce",
-      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
     },
     "question/mcq-a3664574a3c4d9ccca273700/option/1@784cc043b08d49f01ba882229d9b4792aaea7064ae8e12eb7d662fbf808c1fcb": {
       "source": "Hazzard 8e",
@@ -215229,12 +215133,6 @@
       "firstSix": "Table 35 Red flags for most",
       "sha256": "968f5444b93b16d04285268240a21d8abd514fbb918b62e8ad5c95ad211214c6"
     },
-    "question/mcq-ad8f9b04acffdb6278c04c33/opening@6dec20e525be708d2ee1c49e3e551f6ad5fdac90c1f408f7f69c0d55a1ce9532": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 88",
-      "firstSix": "Table 35 Red flags for most",
-      "sha256": "968f5444b93b16d04285268240a21d8abd514fbb918b62e8ad5c95ad211214c6"
-    },
     "question/mcq-ad8f9b04acffdb6278c04c33/opening@9530246ae4733040f84a6b2c3fa592ee8782a0ad818f2e4f00b8c4c0a268a323": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 88",
@@ -215265,12 +215163,6 @@
       "firstSix": "Men are almost 20 times more",
       "sha256": "24832cf16d13cbaf17b8ce2e7399b5807c387f624f992efc5567eb15f962879e"
     },
-    "question/mcq-ad8f9b04acffdb6278c04c33/option/2@612ff95555601e56db87f2f28116a13dde427fd09c539d6f601c3e857e3dc8db": {
-      "firstSix": "Table 35 Red flags for most",
-      "locator": "PDF p. 88",
-      "sha256": "968f5444b93b16d04285268240a21d8abd514fbb918b62e8ad5c95ad211214c6",
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf"
-    },
     "question/mcq-ad8f9b04acffdb6278c04c33/option/3@3f7fe37a6a0486eb41a5ee5c54dc0b38c407bac8ab3d502b3332649251b93a15": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 88",
@@ -215284,12 +215176,6 @@
       "sha256": "968f5444b93b16d04285268240a21d8abd514fbb918b62e8ad5c95ad211214c6"
     },
     "question/mcq-ad8f9b04acffdb6278c04c33/trap@5cf2845dce54e689533bf1637017213a8463bb5d9c7c2d9447d0259fc1c74724": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 88",
-      "firstSix": "Table 35 Red flags for most",
-      "sha256": "968f5444b93b16d04285268240a21d8abd514fbb918b62e8ad5c95ad211214c6"
-    },
-    "question/mcq-ad8f9b04acffdb6278c04c33/trap@bbc72f07900b035fb2c6396f110bbea68208d64fda893b292c007f12d594b1dd": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 88",
       "firstSix": "Table 35 Red flags for most",
@@ -254405,12 +254291,6 @@
       "firstSix": "Vaccinations have been shown to be",
       "sha256": "45f3d928994d172c9b74ce11d917a68f1dce84da2067b26b36c5640bd727d493"
     },
-    "question/mcq-d034cd9715f2f2dd845cca98/option/0@050974e95715de324a209c4d2122ebb415a2a7534ec3c78bd2f3dcef1c3d7f07": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1176",
-      "firstSix": "By virtue of age and their",
-      "sha256": "0b0d4082cac37f530b404287d8ea9b2cdc5804537b4bb337104b14b2b006716a"
-    },
     "question/mcq-d034cd9715f2f2dd845cca98/trap@8c2aacc8b39bcf13df7d138a516cb56c000e67de8fa7b3f88a299d97f4e38854": {
       "source": "Hazzard 8e",
       "locator": "p. 1182",
@@ -286370,18 +286250,6 @@
       "firstSix": "LVADs improve symptoms exercise tolerance quality",
       "sha256": "f567d3d847962c1019de568d524b12b2caee117b110e0a3207a440977d22cf49"
     },
-    "question/mcq-eb45fa8e6fd33a1b05b2b1d4/option/0@36bfd8fbe63543cc829e99c73a225cf4c86f28645bc5522b0aab337e135d3f8c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1190",
-      "firstSix": "availability coupled with issues of immunosuppression",
-      "sha256": "50b20b8001fa9bdb070a89b5caffdeebb378c153afd09d554c6ca1bdf9f43c57"
-    },
-    "question/mcq-eb45fa8e6fd33a1b05b2b1d4/option/0@873fef101633ac15b86ce2c669d823d1cd64dfd8abaeb47e806c8a447f856504": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1190",
-      "firstSix": "availability coupled with issues of immunosuppression",
-      "sha256": "50b20b8001fa9bdb070a89b5caffdeebb378c153afd09d554c6ca1bdf9f43c57"
-    },
     "question/mcq-eb45fa8e6fd33a1b05b2b1d4/option/1@4105860e3a52d99138c67dee491cae99afc0b1169e12898f04d0261e2e9b869a": {
       "source": "Hazzard 8e",
       "locator": "p. 1189",
@@ -286411,12 +286279,6 @@
       "locator": "p. 1190",
       "firstSix": "For these reasons it is essential",
       "sha256": "7bd78a14aa09e1398e20f82e1ba16f1f52f9d6f52a9c97d7c0132e0ed3535891"
-    },
-    "question/mcq-eb45fa8e6fd33a1b05b2b1d4/trap@8cdd327cee4ad12fd18e311d26ada2f01d429e3295d475bbaf0215c353ae892d": {
-      "source": "subspecialty/2025_key-after-appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
     "question/mcq-eb47440c5f32121d9311f418/opening@ae276fcddf81da142d715d156c8ddeaff4760aff63161fab9fa664480b34f73f": {
       "source": "Hazzard 8e",
@@ -289861,18 +289723,6 @@
       "locator": "PDF p. 2",
       "firstSix": "45א",
       "sha256": "400d856de404d2f83f8f46a4049ff19916efa743871c90de06f9a45a1d777360"
-    },
-    "question/mcq-edd8a3bd4e1d30138e1e61de/opening@bcadaa3c21534eb0ed7d40ef583d579040c9d14799c03b9cf657543401a11eb1": {
-      "firstSix": "Over a median of 26.2 months",
-      "locator": "p. 1188",
-      "sha256": "a03eda3bb01812582a97b136d3802f5f1457de0230a28c5654a222e78cc5c666",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-edd8a3bd4e1d30138e1e61de/opening@f35236996fe7facd09eb6e68cb6501a00f43385c476a361e5d2166197362d818": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1188",
-      "firstSix": "Over a median of 26.2 months",
-      "sha256": "a03eda3bb01812582a97b136d3802f5f1457de0230a28c5654a222e78cc5c666"
     },
     "question/mcq-edd8a3bd4e1d30138e1e61de/option/1@4f7ef252b82380176b1e7be85b7ffa0324297915028e6f756c482172f17fdb48": {
       "firstSix": "Mortality did not differ between groups",
@@ -406078,18 +405928,6 @@
         }
       ]
     },
-    "study/76s/row/cd072d9f7556dc049499@5e9b6301c2c3233c669308d851b65a0ae3f82925b9eddc4d2182bdb10d86f215": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1180",
-      "firstSix": "The most common side effect from",
-      "sha256": "2bd344b4197a090df288ce88831bf0e0fa60f94b6b6300248decd55a6d383d7b"
-    },
-    "study/76s/row/cd072d9f7556dc049499@7a5e31dba68bb365b30197dc5ea7a0a41df7b0793decb4519b1e3c0f02e832d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1180",
-      "firstSix": "Indications for downward titration or discontinuation",
-      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
-    },
     "study/76s/row/cda47b94381c20b4b23e@cda47b94381c20b4b23eb772ad0b4628576c5323a87ed3566f088e02766e8138": {
       "source": "Hazzard 8e",
       "locator": "p. 1179",
@@ -487813,6 +487651,372 @@
       "locator": "PDF p. 9",
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
+    },
+    "study/76s/row/4ca6deb8fb35ebbd190d@5e9b6301c2c3233c669308d851b65a0ae3f82925b9eddc4d2182bdb10d86f215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "The most common side effect from",
+      "sha256": "2bd344b4197a090df288ce88831bf0e0fa60f94b6b6300248decd55a6d383d7b"
+    },
+    "question/mcq-677f5b3ac5c4b5025d0c0ac7/option/2@cf841d5f72fe5c79e3fb6fbfe1d6a4a989d786b33187b93b621687cfbd2faeb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Aspirin is justified in patients with",
+      "sha256": "b3f9290ed95cb5aef0e94f1821a741d41177aeb93bc427de112ee7051168c3c3"
+    },
+    "question/mcq-4498892d6cc7cc15dd7d8520/trap@7769bae9633d5ed4f79cce3182822c1666a222a137fef5ca8c80fffd661943e9": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Long-Term Rate Control",
+      "firstSix": "In patients with AF and LVEF",
+      "sha256": "c9a3e3017a335baad36f9f2898432dcd1fc5efbad270825f293a264c9c02da03"
+    },
+    "question/mcq-ad8f9b04acffdb6278c04c33/option/2@e0685e87f7d2583e70276b3314fff80ac525bcbe899ef227b14a5825778e40b2": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 75",
+      "firstSix": "Diuretics remain central for congestion management",
+      "sha256": "a205798a92ef0139fc91e323e17ae8bf0e4f9003347f9807e0bc2e550d0a6169"
+    },
+    "study/76s/sentence/43dbdb38f83a51f82a78@43dbdb38f83a51f82a78514124f40fce1182bdfb0d2228ee29b19901ecafb706": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Indications for downward titration or discontinuation",
+      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
+    },
+    "question/mcq-99dfdc7aaaa879002dbadef2/option/1@750e3e404673f02f17c95310a9e163db78c9e0cb00cfd84c5329679556e59c29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Calcium channel blockers Non-dihydropyridine calcium channel",
+      "sha256": "854bfa9e83082d1fd68960f6b9d257972d648e39bb5224f8fb6676b95064f005",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+          "locator": "PDF p. 42",
+          "firstSix": "Second-generation dihydropyridine calcium channel blockers including",
+          "sha256": "483374ed98b9010600a40b7d9f04f6e201ab1d8f27287e7f8d80e6ed73c94e95"
+        }
+      ]
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/trap@8b8e2ccc76d59881deac2b5951f103badfa1550f6aa5f6d44cc822b9a4a8f6a2": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "EMPEROR-Preserved Empagliflozin Outcome Trial in Patients",
+      "sha256": "ee4b2e039dcce5731d3e56b5c7c83e06fb93eda105f788e7b3563a72b0245f6d"
+    },
+    "study/76s/sentence/fc209c11e39e792a5d39@fc209c11e39e792a5d39f689fdcc58009ea3a3bcad997accd1e925c906e250b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "In addition to improvements in symptoms",
+      "sha256": "76a48ee791e06d22709aca8cb6cfa88392bd75b59b4e9d33964e18884e6dc6a8"
+    },
+    "question/mcq-eb45fa8e6fd33a1b05b2b1d4/option/0@adb6ea3ece128741c2c82ac57a563993d9119056c506fe88f8b9f5f1216ad97b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1190",
+      "firstSix": "Nonetheless among carefully selected patients greater",
+      "sha256": "2684b16c1d37513fee0c22e4ae9916fd5910d41edea4a22cc35b21654d9524dd"
+    },
+    "question/mcq-677f5b3ac5c4b5025d0c0ac7/option/2@8d85822671474982f39ae26b3fc56e6474885c9cf81691358d7f991fec6868bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Based on currently available data anticoagulation",
+      "sha256": "a9ebb469113a892571e6bca3d7b2a899a910e785af5c9bce9a77176bbd4bc8d3"
+    },
+    "question/mcq-0d89a920015148db0dbaa4e4/option/2@62d9a481859faf9d8c2aeb740d4f2b7edac2d27322e137c2155e7013a0d58094": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "As much as 30 to 40",
+      "sha256": "4e482b1be3334d7da8bfe1bbf5e4dc3650e35b4ade073492ba23aae009736973"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/trap@09eb299f9374067f3921b81df091381099e14fc725a219d4d704ec9a6cfc1a03": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 66",
+      "firstSix": "An increase in serum creatinine of",
+      "sha256": "184e6002a37236e5d06f69b69e4ef2e035173066ff5d80b6dbcf912461315c02"
+    },
+    "question/mcq-99dfdc7aaaa879002dbadef2/option/1@99f1c6234b544a22e64a07dccf5a15dbc16a91d7433bab87cab5db14235f228d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Even β-blockers including ophthalmologic agents and",
+      "sha256": "2a30ba890c8c45a488831307af6b079e3724b9ba4912f052ab170f9986070e65"
+    },
+    "question/mcq-d034cd9715f2f2dd845cca98/key-note@38d941838ed63423dfed740b3a82ee1fae92a5b4dff03848f9eba63ba402ca6f": {
+      "source": "guidelines/PubMed-36400089-Loeb-2022-IVVE-influenza-vaccine-HF-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "The secondary outcomes of all-cause hospitalisations",
+      "sha256": "e0fbf22a6daaa131dbb8985e90e2e8cf27fd7199a11eb947cf50b90a33ec7a10",
+      "also": [
+        {
+          "source": "guidelines/PubMed-36400089-Loeb-2022-IVVE-influenza-vaccine-HF-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "In a prespecified analysis in which",
+          "sha256": "0de876e52305ab2680fe3f053ee84208eddf569d8564d5fba494bbd419cfb505"
+        }
+      ]
+    },
+    "study/76s/sentence/7a4db635e53c4a83cd6d@7a4db635e53c4a83cd6deed44c27fe3a9ba397016d70bd7cf205e43d973f9741": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "question/mcq-4498892d6cc7cc15dd7d8520/trap@55b27c580242f18b8cc7c5ea801f13d5fed112fbae4fccf6904fa375a661e4d3": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Long-Term Rate Control",
+      "firstSix": "In patients with permanent AF who",
+      "sha256": "f1843cf1edc115b3495ae784935a1e72820739c4c5f8f5226e95a428518d8053"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/trap@65e9f5579ee0c58d3c98cc12ad042eca4b24c15f831394d46192a722c0411162": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "ARNi therapy is also recommended as",
+      "sha256": "1cd27f773dae26f57729643cb9dca541f7448eac0a196d226d7d01c5aaee0ade"
+    },
+    "question/mcq-eb45fa8e6fd33a1b05b2b1d4/trap@e9a7e1d55856b0a763f1f25cb8d1a4dc785dab697ee93f1131b674ea035c9b9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "Nonetheless extensive clinical experience indicates that",
+      "sha256": "257dc247ca2fd7ad634c942504364bde2e87d6bc4233e655d4bfaaee0013c902"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/trap@d23e63ecc6e042e1bb015d5c50fc0471ccc0d3a144008f99546a9a1375e3ae96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Indications for downward titration or discontinuation",
+      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
+    },
+    "question/mcq-ad8f9b04acffdb6278c04c33/trap@27763f97aed40f27bb07c11faee112060ab56deefb6cd8fae063d976c6ae48c8": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 75",
+      "firstSix": "Diuretics remain central for congestion management",
+      "sha256": "a205798a92ef0139fc91e323e17ae8bf0e4f9003347f9807e0bc2e550d0a6169"
+    },
+    "question/mcq-78efef2ee60d19f031350bbc/trap@1c53c351b7ab42954eb8e1461397e78ce3ae2b259d885bac21a53645f8f8a0a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "CRT is indicated in patients with",
+      "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1184",
+          "firstSix": "In the COAPT trial among patients",
+          "sha256": "68dce7960c47c379ba320f862b1f3ed3a8282e94519edf0767f7613c8cb7b42e"
+        }
+      ]
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/1@2a3c8a2335403ce91cffbcb68952be9a50a17a588fd8275e8ae963ce2e9775a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Magnetic resonance imaging provides more detail",
+      "sha256": "dbdb4a89c94bab06035d73333375cf31e32150ad3cb3e4222bdd3b277269a762"
+    },
+    "question/mcq-edd8a3bd4e1d30138e1e61de/opening@a3d9f4ba848cfc2ea081419fafa3a81c034c84064a39afbf4a687216dcb18f31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Over a median of 26.2 months",
+      "sha256": "a03eda3bb01812582a97b136d3802f5f1457de0230a28c5654a222e78cc5c666"
+    },
+    "question/mcq-eb45fa8e6fd33a1b05b2b1d4/option/0@68d5bb24c56d6ec0164fa0ff462fccd0a6b9689286d0d77e2a5dd00de55cd3fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1190",
+      "firstSix": "availability coupled with issues of immunosuppression",
+      "sha256": "50b20b8001fa9bdb070a89b5caffdeebb378c153afd09d554c6ca1bdf9f43c57"
+    },
+    "study/76s/row/4ca6deb8fb35ebbd190d@86fb5174e9431cfc3d024a0414a5521bc1b2c3ed84038817e5bcdaa932d7270b": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 66",
+      "firstSix": "An increase in serum creatinine of",
+      "sha256": "184e6002a37236e5d06f69b69e4ef2e035173066ff5d80b6dbcf912461315c02"
+    },
+    "study/76s/sentence/4c85ee4bb004b0d3b3b0@4c85ee4bb004b0d3b3b0880b3f367050ba2b33e2ebdbb47e10abec900544d2cf": {
+      "source": "guidelines/PubMed-38451843-Cochrane-heart-failure-exercise-rehabilitation-2024.xml",
+      "locator": "section: AUTHORS' CONCLUSIONS",
+      "firstSix": "Compared to no exercise control whilst",
+      "sha256": "d4deae4c533ce1381b776cf4296c99a13c92664c5726efcd7235324f1205fb65"
+    },
+    "study/76s/sentence/4b00ed688275f735561a@9dce667a3e045e4c8c25795afbe78679a1448311beb50b76e741461dfac0e03d": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 66",
+      "firstSix": "An increase in serum creatinine of",
+      "sha256": "184e6002a37236e5d06f69b69e4ef2e035173066ff5d80b6dbcf912461315c02"
+    },
+    "question/mcq-edd8a3bd4e1d30138e1e61de/option/0@b3ae8f39ebba17c304acb4888cb5a44830887ccfc69102fc452aa301e4e392de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Treatment of Heart Failure With Preserved",
+      "sha256": "04c43d1755dd2ea4328b8c8bc0ee8c98f8be049edd2b45564fda63712979fa72"
+    },
+    "question/mcq-90485e4483873748aac6335d/option/0@84ce2e25179f5e413f554a647adf42a2c7770b9717345b095f9d7b7af243ae45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "Older adults are at increased risk",
+      "sha256": "09684274ae625c4847617676d98430a3f32e5bde2928967f0c78e27fc7958701"
+    },
+    "question/mcq-a3664574a3c4d9ccca273700/option/0@b59c7cc3efac689e549d3df511e50da1b7143a48ed3bd83445979acfede43be5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "In contrast to ICDs which reduce",
+      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
+    },
+    "question/mcq-78efef2ee60d19f031350bbc/trap@f935e992beea4c34e2b20515237608f31bc4d078327a91fbd0033d03df96e33a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "CRT is indicated in patients with",
+      "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1184",
+          "firstSix": "In the COAPT trial among patients",
+          "sha256": "68dce7960c47c379ba320f862b1f3ed3a8282e94519edf0767f7613c8cb7b42e"
+        }
+      ]
+    },
+    "question/mcq-0d89a920015148db0dbaa4e4/option/2@dac5241e38bab50afbd006daf8885a44b4cc8991fdff846e3cfcf3dd9e0fbdfd": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Prevention of Thromboembolism in the Setting of Cardioversion",
+      "firstSix": "In patients with AF duration of",
+      "sha256": "e42ed401da0b4cc2210bffd08fc5e1599b20316fdd6da1dd7cb624312932e371"
+    },
+    "question/mcq-ad8f9b04acffdb6278c04c33/option/2@7fdafaf945cc7cc7ea3a41cb6fdd085aff9ca100de97e525aba37d35b9571eb8": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 75",
+      "firstSix": "Diuretics remain central for congestion management",
+      "sha256": "a205798a92ef0139fc91e323e17ae8bf0e4f9003347f9807e0bc2e550d0a6169"
+    },
+    "question/mcq-90485e4483873748aac6335d/option/2@1e3fd18df8dea4efad5781fe2fdef520816ef4788cc724aaa35bd82980ff2643": {
+      "source": "Harrison 22e",
+      "locator": "p. 2032",
+      "firstSix": "Strokes can occur with the HeartMate",
+      "sha256": "bdc0c4eb4c6d94d9aa9a7a3cfbd95593ebaaf5e8db3cdb65ec9d3c75a8d49117",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1189",
+          "firstSix": "Older adults are at increased risk",
+          "sha256": "09684274ae625c4847617676d98430a3f32e5bde2928967f0c78e27fc7958701"
+        }
+      ]
+    },
+    "question/mcq-a3664574a3c4d9ccca273700/option/0@91ad7243423e56168f436be7dcb01fc8416ac6db9d3bd02e6cdfffc2091521be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "In contrast to ICDs which reduce",
+      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
+    },
+    "question/mcq-edd8a3bd4e1d30138e1e61de/option/0@cbc7c012a914509b7f95c96daf5d049dee350b18d774bb24f6b14fecfda26669": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Over a median of 26.2 months",
+      "sha256": "a03eda3bb01812582a97b136d3802f5f1457de0230a28c5654a222e78cc5c666",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1188",
+          "firstSix": "The effects of empagliflozin appeared consistent",
+          "sha256": "27a03af3e38ae64018196badcff6f85d3431306bd9f71299b55a6b24ac23552f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1188",
+          "firstSix": "Emperor-Preserved assigned 5988 patients with class",
+          "sha256": "2eb4b61b24960880ddfbf87c857aae09564c499ba1e19f1a358a9f3485351864"
+        }
+      ]
+    },
+    "question/mcq-d034cd9715f2f2dd845cca98/key-note@2e20b4d04b4cc4f6db7e005bf6ebdd6ebf2cca7bf8d025525a43954287980aa1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1176",
+      "firstSix": "Specifically influenza vaccination is associated with",
+      "sha256": "40c4383c0799518b67134dd91bb7bf7554ec3ba235da73febab29b47c0379120"
+    },
+    "question/mcq-eb45fa8e6fd33a1b05b2b1d4/trap@e3600a2586d6afe759988e9d612f8c698576ba91f32ce1b8e1f3c41b07f087e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "The use of intravenous inotropic agents",
+      "sha256": "bee9f402001c0c459194916c80d1cfd1a3d7652172ebb4d265f2abfed4991f13"
+    },
+    "study/76s/sentence/bfa33408adea4c3ea650@bfa33408adea4c3ea650d32736ec246d50163fd8bcda841d5f287faf1c0b0bd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rhythm control is preferred in older",
+      "sha256": "f503c993b60994c936206bd411f68cde611ceb77549a16879213cb5afeba941c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1201",
+          "firstSix": "Approaches to rhythm control includes AAD",
+          "sha256": "7a3c4febc7d8db873f0424ab23727e65d4252423fb8deecada407b209f759af9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1169",
+          "firstSix": "Thus older individuals become increasingly reliant",
+          "sha256": "b6ab1f1e082167af365a6373b7725330d1a5525ccbd8e2d8d6d68a7def8e2dae"
+        }
+      ]
+    },
+    "question/mcq-d034cd9715f2f2dd845cca98/option/0@5501d17789e93b218e4c989fde4e8622d726b5eba12ddb41bc99fc26d6908f6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1176",
+      "firstSix": "By virtue of age and their",
+      "sha256": "0b0d4082cac37f530b404287d8ea9b2cdc5804537b4bb337104b14b2b006716a"
+    },
+    "question/mcq-d034cd9715f2f2dd845cca98/option/0@cf4c90684af08a2bf9f14e2dad656cff847bb638b1d90b2da2fd70390f18cdfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1176",
+      "firstSix": "Specifically influenza vaccination is associated with",
+      "sha256": "40c4383c0799518b67134dd91bb7bf7554ec3ba235da73febab29b47c0379120",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1176",
+          "firstSix": "Vaccinations have been shown to be",
+          "sha256": "45f3d928994d172c9b74ce11d917a68f1dce84da2067b26b36c5640bd727d493"
+        }
+      ]
+    },
+    "study/76s/sentence/9f6420b71e4ca1b7003b@9f6420b71e4ca1b7003bf74e8de3cf3f0d1c206654d2017fdd11dc17356f55df": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Prevention of Thromboembolism in the Setting of Cardioversion",
+      "firstSix": "In patients with AF duration of",
+      "sha256": "e42ed401da0b4cc2210bffd08fc5e1599b20316fdd6da1dd7cb624312932e371"
+    },
+    "study/76s/row/4ca6deb8fb35ebbd190d@7a5e31dba68bb365b30197dc5ea7a0a41df7b0793decb4519b1e3c0f02e832d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Indications for downward titration or discontinuation",
+      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/trap@a3ae2d5801075b897563234f29e8cd8cc378f1fe7446480b683df1c120ecf56c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "However in the phase III PARAGON",
+      "sha256": "d8208524d9b9373259d3fb0ff7215cc5cec468662560439f48cbf838cda7e183"
+    },
+    "question/mcq-edd8a3bd4e1d30138e1e61de/opening@7886b44c98737f572a87b7202bf516e98bd6c352ce5458e35a321cae840683d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1185",
+      "firstSix": "Preserved 5988 Empagliflozin 40 72 Reduced",
+      "sha256": "f9141e2f6ff49f9a2438c5d253db5e1e9dbcc3ed6437eeee8f01c95981eddb3a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1188",
+          "firstSix": "Over a median of 26.2 months",
+          "sha256": "a03eda3bb01812582a97b136d3802f5f1457de0230a28c5654a222e78cc5c666"
+        }
+      ]
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/1@fdfad348bfb9c675b0b2f63024cb2148b9d48b0f370c638643236e99e7e2b5e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Magnetic resonance imaging provides more detail",
+      "sha256": "dbdb4a89c94bab06035d73333375cf31e32150ad3cb3e4222bdd3b277269a762"
+    },
+    "question/mcq-4498892d6cc7cc15dd7d8520/trap@5e08cac61a4b8e7fe65862420a6e22c9d7c82dc96620f7280403b0f8f2631b5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Subsequent analyses based on data from",
+      "sha256": "78f79ae57a526ee3b154896c615c69b94f6d1ab3115ab4af47bd591e6ea9a82c"
     }
   },
   "corrections": {
@@ -492005,8 +492209,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-0d89a920015148db0dbaa4e4": {
-      "change": "450015cf74f15dde41815b690c5a52850f2d7c29fcbe58e4da78b8dd01f3eb1a",
-      "issue": "explanation-contrast"
+      "issue": "t4-2612/s76/mcq-0d89a920015148db0dbaa4e4",
+      "change": "63a876fc4132b7856e646efb06bf34d90485afaac4ab284ab25eff9613b2a5c2"
     },
     "question/mcq-0d90e2fabfce03a264839cb0": {
       "issue": "explanation-contrast",
@@ -492061,8 +492265,8 @@
       "change": "48b53012fb473c226bc4797bf46c19b9fe9bad452b3c2ade0ce0c8d61a1f1c1c"
     },
     "question/mcq-0e0f6104914f1574748f70fe": {
-      "issue": "explanation-contrast",
-      "change": "87be2f10608274afcd2fe4b46e35682b119d45877af6fbb3dba4173513af596e"
+      "issue": "t4-2612/s76/mcq-0e0f6104914f1574748f70fe",
+      "change": "67a6dc45d064c29eb042b25526463348af7d6106a5e7a774750ac128b1b514e8"
     },
     "question/mcq-0e187820c91518e1eaa80a7c": {
       "issue": "approved-surplus-mcq-0e187820c91518e1eaa80a7c",
@@ -497993,8 +498197,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-4498892d6cc7cc15dd7d8520": {
-      "issue": "explanation-contrast",
-      "change": "4007d0c6fc4b413834bbecb6f730d27690d7912e817cf5bf630fa4e30297da3a"
+      "issue": "t4-2612/s76/mcq-4498892d6cc7cc15dd7d8520",
+      "change": "87f5e314b3b370506aa6b5b982e050090bac1c91bf5eb11062d0c264ca8f63b7"
     },
     "question/mcq-449c9723e6df2dbb2903b1df": {
       "issue": "parked-unchecked-16.12.2026",
@@ -498053,8 +498257,8 @@
       "change": "dc74d46dd2c64922317e0a3e133c576c66c63e919ae7125c63dfb6ef6c566419"
     },
     "question/mcq-450e96358cf19520498e3e31": {
-      "issue": "lost-facts-2612/mcq-450e96358cf19520498e3e31",
-      "change": "1cf9dcc18a02b145f2725ac201b6048513cce7d9200acbaec6d8919276de9396"
+      "issue": "t4-2612/s76/mcq-450e96358cf19520498e3e31",
+      "change": "de030360c484a3e1ee1861fb28115ebd65832ea485b4c554b516f96124a7d9c1"
     },
     "question/mcq-451247c9890caf3f339aeb4d": {
       "issue": "explanation-contrast",
@@ -501829,8 +502033,8 @@
       "change": "b2872162b481f975f44a9a62e589794360157029c807482336c7a50e2e5a622d"
     },
     "question/mcq-677f5b3ac5c4b5025d0c0ac7": {
-      "issue": "lost-facts-2612/mcq-677f5b3ac5c4b5025d0c0ac7",
-      "change": "754ec9a0e2c13404f809ea2844e333026f0f3f6d11a1bfce53372cda8ede9e38"
+      "issue": "t4-2612/s76/mcq-677f5b3ac5c4b5025d0c0ac7",
+      "change": "584532010d8fb8251893300042a421bed405e868b77384dfadccbb5d11c1eb5c"
     },
     "question/mcq-678806c4c281c1ce1b8af42f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -503737,8 +503941,8 @@
       "change": "82f38e4961632cba1126a159c186dcd6404be1dffecb2b9ac577b64650320d98"
     },
     "question/mcq-78efef2ee60d19f031350bbc": {
-      "issue": "lost-facts-2612/mcq-78efef2ee60d19f031350bbc",
-      "change": "abab620f1d5055c731d4d7a1a918440104e1818e6613259ec6af36632c932e63"
+      "issue": "t4-2612/s76/mcq-78efef2ee60d19f031350bbc",
+      "change": "c4e8e0a88c0c5b0ea216726da006ecd08362c794b2fff2f7ba1a177dfb661ee3"
     },
     "question/mcq-7919554f728bb3d43c7118a9": {
       "change": "cc8fdb79d31d5d0cf196d52b841d300a47736cd214d5ee4aeb02db43956652d9",
@@ -505737,8 +505941,8 @@
       "change": "a1b4071834ce3d04b517fe2d8b8614a571019d3ac17fa80fc45159e5e74a2a38"
     },
     "question/mcq-8c5c05e0956051d1b98307be": {
-      "issue": "lost-facts-2612/mcq-8c5c05e0956051d1b98307be",
-      "change": "1cd9f7b187eb9b9a2cb7dc8cbbd32ba1c47d8e3ae39af9c34f565208fde581e9"
+      "issue": "t4-2612/s76/mcq-8c5c05e0956051d1b98307be",
+      "change": "38458afd7161b0d25da48f6bac721f29c27c25377e6eae5f3a810aac6113f567"
     },
     "question/mcq-8c6249eede6e862a64792745": {
       "issue": "explanation-contrast",
@@ -506173,8 +506377,8 @@
       "change": "b3d08c6f9f4ee8b8cc235c9a2ee1298285eeaef10248dd35f672d27e85893978"
     },
     "question/mcq-90485e4483873748aac6335d": {
-      "issue": "explanation-contrast",
-      "change": "dea3a3472ed7114f2aaa40bfbd4e80e9c4f621f6acd6be0ffc0540c882d52607"
+      "issue": "t4-2612/s76/mcq-90485e4483873748aac6335d",
+      "change": "3b29e9206c305488a3a02525a9ce29b3db64ebf403a6b50f7e3d1ae15c002771"
     },
     "question/mcq-904f270b9ec501a587e9861b": {
       "issue": "official-explanation",
@@ -507261,8 +507465,8 @@
       "change": "29dd4e5630cb91f75f04e9b8cde283f1cfa8ecd66b150d7d9ca312547feb8f07"
     },
     "question/mcq-99dfdc7aaaa879002dbadef2": {
-      "change": "e610b31c668d798e2a75c545b6ccb82e2a6b3f94467a07b8181385e7b67d128b",
-      "issue": "explanation-contrast"
+      "issue": "t4-2612/s76/mcq-99dfdc7aaaa879002dbadef2",
+      "change": "2655d6976b241b8a62488bcf5ac51b5b6ed9f6729481915c8983251897e7d90b"
     },
     "question/mcq-99e871e034eb992ca64c5fff": {
       "issue": "explanation-contrast",
@@ -508225,8 +508429,8 @@
       "change": "489b943f2a381dcab7d02a8c04d34cc1ea1e13269ce349622d56a8db8a76bbc6"
     },
     "question/mcq-a3664574a3c4d9ccca273700": {
-      "change": "61a0ff2b0be71133681eae218b53915f3aadca9f1b715fb5aaf98a62ed7e2350",
-      "issue": "explanation-contrast"
+      "issue": "t4-2612/s76/mcq-a3664574a3c4d9ccca273700",
+      "change": "634fc405734c6aeea86632f1ff7cd2374fe7ea38731c8b5474345abf41a8aebc"
     },
     "question/mcq-a376379ab85d259bddec6181": {
       "change": "5a810c03d66d18857d2b6701a0458d9132d9f1e5ea537ea5245d84b080a4bc7d",
@@ -509289,8 +509493,8 @@
       "change": "9addbe031adfa9db1e8db7a4b7976c045250da690d427877079f8a33e7061ecc"
     },
     "question/mcq-ad8f9b04acffdb6278c04c33": {
-      "issue": "explanation-contrast",
-      "change": "382d7491823501275e2cf6d35f7ee6c5ed596d3d5b77b1649dc9de3b52eef2b2"
+      "issue": "t4-2612/s76/mcq-ad8f9b04acffdb6278c04c33",
+      "change": "04876d7f28f683d88a2487d3d0a370871c5519273883839a59ac0ba9759082d5"
     },
     "question/mcq-ad91fc8f51e598787b6d06c6": {
       "issue": "parked-unchecked-16.12.2026",
@@ -512865,8 +513069,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-d034cd9715f2f2dd845cca98": {
-      "issue": "official-explanation",
-      "change": "aafc84d762df559d06dbe702d4ce64b71f7f76fe77148a62f29d1cf9d7622ad1"
+      "issue": "t4-2612/s76/mcq-d034cd9715f2f2dd845cca98",
+      "change": "3258eddeecdb6fe868a6a7473145cae5846beb007a073161bea3db9a519469f2"
     },
     "question/mcq-d03f4f9a09bf98c280eabd51": {
       "issue": "explanation-contrast",
@@ -515821,8 +516025,8 @@
       "change": "600bb6db81c79c11dfc0ad0af2084b97d65a2a312bd86db2c217cb444824c8fb"
     },
     "question/mcq-eb45fa8e6fd33a1b05b2b1d4": {
-      "issue": "explanation-contrast",
-      "change": "e99fd939aceff789198e3cc388403f4591f014948246f5f3076e49fadee66b53"
+      "issue": "t4-2612/s76/mcq-eb45fa8e6fd33a1b05b2b1d4",
+      "change": "abb186b12060514460ee2078544a84b6e4032305255f873ec8973420e2c9fa80"
     },
     "question/mcq-eb47440c5f32121d9311f418": {
       "issue": "explanation-contrast",
@@ -516137,8 +516341,8 @@
       "change": "bee44e3ed2a76ae48d0bc34dc984a71760ebc4883a2bae28df186da3b6e733d2"
     },
     "question/mcq-edd8a3bd4e1d30138e1e61de": {
-      "change": "ffadd91664e2ad7f1322b4093c9c42bd7484aaf0b9e8c248c492bd13b30e2096",
-      "issue": "CL030"
+      "issue": "t4-2612/s76/mcq-edd8a3bd4e1d30138e1e61de",
+      "change": "4b168ac1529b9b08c0c0fb38be55bd9888e080d0543c0f76c3c749b5390e8d07"
     },
     "question/mcq-edd8a68dfbe51469e43da126": {
       "issue": "lost-facts-2612/mcq-edd8a68dfbe51469e43da126",
@@ -524349,8 +524553,8 @@
       "change": "24a80a2c78218c96ec3ed101203714f149c78d6256da5634772a2ac7ea23ec19"
     },
     "study/76s": {
-      "issue": "summary2-2612/s76/76s",
-      "change": "610bce31e82efff32b21dbaeafe08d09f2a6a3f1bf50aba396ab4547dc4bae00"
+      "issue": "t4-2612/s76/76s",
+      "change": "7d210baac5b7c805b0fa82693baffada9fba6f2a696547dbdf2cd461dc352c3c"
     },
     "study/77s": {
       "issue": "lost-facts-2612/77s",
