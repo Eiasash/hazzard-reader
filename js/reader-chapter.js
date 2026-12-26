@@ -128,7 +128,7 @@ const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimarySc
   document.addEventListener('touchstart',e=>{
     tabSwipe=null;
     if(e.touches.length!==1||reader.currentView!=='reader'||!reader.readingPage||panel.open||$('#statsViewport')||document.querySelector('dialog[open],#mcqViewport[data-timed-exam]:not([hidden])')||!findBar.hidden||!markBar.hidden)return;
-    if(readingTools?.readerInputState.stroke?.selecting||document.body.classList.contains('marking')||window.browserSelectsReaderText?.())return;
+    if(readingTools?.readerInputState.stroke?.selecting||document.body.classList.contains('marking'))return;
     const sel=window.getSelection();
     if(sel&&!sel.isCollapsed&&sel.toString().trim())return;
     const t=e.touches[0],vw=window.visualViewport?.width||window.innerWidth;

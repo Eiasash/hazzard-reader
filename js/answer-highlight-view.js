@@ -190,6 +190,15 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     return {region:index===null?'main':'option',...(index===null?{}:{optionIndex:index}),
       ...(prompt?{prompt:true}:{}),...(local?{language:language(q)}:{})};
   }
+  function numberItem(value,id){
+    const mark=value.items[id];mark.number=1;
+    const pts=questionPoints(value),self=pts.find(p=>p.id===id);
+    if(!self)return;
+    const others=pts.filter(p=>p.id!==id);
+    mark.colour=pointRunColour(others,self.start,self.end)||mark.colour;
+    mark.number=nextPointNumber(others,self.start,self.end);
+    renumberPointRun(pts,id,'updatedAt');
+  }
   function changeRegion(value,source,{option,start,end},colour){
     const regionIx=source.find(r=>r.option===option).ix,text=regionIx.s,items=[];
     for(const [id,item] of Object.entries(value.items)){
@@ -206,7 +215,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       }
       return {changed:false};
     }
-    const reusedIds=new Set();
+    const reusedIds=new Set(),created=[];
     for(const piece of plan.create){
       const group=piece.group||[];
       const chosen=group.find(i=>!reusedIds.has(i.id)&&window.HazzardFlashcardReading?.hasHighlight(HazzardFlashcardReading.highlightId('bank','answer',i.id)))
@@ -221,6 +230,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       value.items[id]={...rest,questionId:current.q.id,...anchor(current.q,option,regionIx,left),
         text:text.slice(left,right),prefix:text.slice(Math.max(0,left-48),left),suffix:text.slice(right,right+48),
         at:fields.at??now,updatedAt:Math.max(now,(value.items[id]?.updatedAt||0)+1),removed:false};
+      created.push(id);
     }
     for(const piece of plan.create){
       const fields={colour};
@@ -228,22 +238,23 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       if(piece.notes.length)fields.note=piece.notes.join('\n');
       put(piece.start,piece.end,fields,piece.reuseId);
     }
-    return {changed:true,consumedIds:new Set(plan.consumed.map(i=>i.id))};
+    return {changed:true,consumedIds:new Set(plan.consumed.map(i=>i.id)),created};
   }
-  function saveSelection(colour,stroke){
+  function saveSelection(colour,stroke,number=false){
     if(!stroke||!available()||stroke.questionId!==current.q.id||stroke.language!==language(current.q))return false;
-    const value=read(),before=structuredClone(value.items),consumed=new Set();
+    const value=read(),before=structuredClone(value.items),consumed=new Set(),created=[];
     let changed=false,existing;
     for(const part of stroke.parts){
       const result=changeRegion(value,stroke.source,part,colour);
       if(result.open)existing??=result;
       if(!result.changed)continue;
-      changed=true;
+      changed=true;created.push(...result.created);
       for(const id of result.consumedIds)consumed.add(id);
     }
     if(!changed)return existing||false;
+    if(number)for(const id of created)numberItem(value,id);
     write(value,consumed);
-    return undoAnswerChange(before,value);
+    return Object.assign(undoAnswerChange(before,value),{created});
   }
   function eraseRange(range){
     const stroke=selection(range);
@@ -330,16 +341,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
           if(prevPts)renumberAfterPointRemoval(prevPts,id,'updatedAt');
         }else if(!mark.number){
           value.items[id]=next;
-          const pts=questionPoints(value),self=pts.find(p=>p.id===id);
-          if(self){
-            const otherPts=pts.filter(p=>p.id!==id);
-            const runColour=pointRunColour(otherPts,self.start,self.end);
-            if(runColour)next.colour=runColour;
-            next.number=nextPointNumber(otherPts,self.start,self.end);
-            renumberPointRun(pts,id,'updatedAt');
-          }else{
-            next.number=1;
-          }
+          numberItem(value,id);
         }else{
           value.items[id]=next;
         }
@@ -360,7 +362,10 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     const value=read(),mark=value.items[id];
     if(!mark||mark.removed||mark.updatedAt!==original.updatedAt)throw Error(HazzardHealth.trouble.changedHighlight);
     const before=structuredClone(value.items);
-    restartPointsFrom(questionPoints(value),id,'updatedAt');
+    if(mark.restart){
+      delete mark.restart;mark.updatedAt=Math.max(Date.now(),mark.updatedAt+1);
+      renumberPointRun(questionPoints(value),id,'updatedAt');
+    }else restartPointsFrom(questionPoints(value),id,'updatedAt');
     write(value);return undoAnswerChange(before,value);
   }
   function undoAnswerChange(before,value){
