@@ -4928,7 +4928,9 @@
           {
             "title": "",
             "items": [
-              "Age over 65 is itself a risk factor for perioperative stroke, and an earlier stroke predicts cardiac events. The aging conduction system makes drug-induced bradycardia and high-grade atrioventricular block more likely."
+              "Cardiac causes make up 25% to 30% of perioperative deaths. Asked in 2020.",
+              "A previous stroke predicts cardiac events. Normal systolic function does not remove the risk. Asked in 2023.",
+              "The aging conduction system makes drug-induced bradycardia and high-grade atrioventricular block more likely."
             ]
           }
         ],
@@ -4954,7 +4956,10 @@
         "groups": [
           {
             "title": "",
-            "items": []
+            "items": [
+              "Severe hip arthritis and poor capacity call for a drug stress test, if it changes care. Asked in 2022.",
+              "Creatinine above 2.0 mg/dL counts in the cardiac risk index. Prediabetes and right bundle-branch block do not. Asked in 2021."
+            ]
           }
         ],
         "source": "Hazzard 8e, Table 27-4, p377, 380–381; Harrison 22e, pp. 3905–3908; Lee 1999; ESC noncardiac surgery guideline 2022; AHA/ACC 2026",
@@ -4979,7 +4984,10 @@
         "groups": [
           {
             "title": "",
-            "items": []
+            "items": [
+              "Less blood flow to the dermis slows wound healing. Asked in 2024.",
+              "More ventilation-perfusion mismatch raises the risk of respiratory failure. Asked in 2025."
+            ]
           }
         ],
         "source": "Hazzard 8e, Table 27-3, p375–376; Harrison 22e, p. 488",
@@ -5019,7 +5027,8 @@
           {
             "title": "",
             "items": [
-              "Changes of the upper gut with age may raise the risk of aspiration around surgery: hiatal hernia, a weak lower esophageal sphincter, slow gastric emptying and reflux. A stroke may raise it too."
+              "A hiatal hernia raises the risk of aspiration. So may reflux, slow gastric emptying or a stroke. Asked in 2026.",
+              "A very frail patient with cholecystitis gets gallbladder drainage. Asked in 2021."
             ]
           }
         ],
@@ -5074,7 +5083,8 @@
           {
             "title": "",
             "items": [
-              "Postoperative shoulder pain losing both active and passive motion with unrevealing imaging is adhesive capsulitis (frozen shoulder), treated with physical therapy as most improve in 1 to 3 years."
+              "Shoulder pain with active and passive motion lost and normal imaging is adhesive capsulitis. Asked in 2026.",
+              "Physical therapy anchors the care. Most patients improve on their own, 1 to 3 years after onset."
             ]
           }
         ],
@@ -5123,7 +5133,9 @@
         "groups": [
           {
             "title": "",
-            "items": []
+            "items": [
+              "Rivaroxaban is stopped before surgery and restarted later, with no heparin bridge. Asked in 2024."
+            ]
           }
         ],
         "source": "Hazzard 8e, p380, 1522; Harrison 22e, pp. 952–953; BRIDGE 2015; PAUSE 2019; CHEST 2022; AHA/ASA 2026",
@@ -5143,7 +5155,11 @@
         "groups": [
           {
             "title": "",
-            "items": []
+            "items": [
+              "Two years after a stent, clopidogrel may be stopped 5 to 7 days before, or continued. Asked in 2022.",
+              "Active cancer plus recent surgery tops the Padua score. Asked in 2021.",
+              "Stop a sodium-glucose cotransporter-2 (SGLT2) inhibitor 3 to 4 days before planned surgery."
+            ]
           }
         ],
         "source": "Harrison 22e, pp. 944, 953, 3908; Hazzard 8e, p. 1522; Columbo 2018; AHA/ACC 2026; Jardiance label; Lavon 2022",
@@ -9570,8 +9586,8 @@
           {
             "title": "",
             "items": [
-              "Trap: strength falls much faster than mass, so weakness, not thin muscle, drives disability.",
-              "Trap: type II (fast) fibers go first; surviving motor neurons reinnervate them and make them slower."
+              "Weakness, not thin muscle, drives disability: strength falls much faster than mass.",
+              "Type II (fast) fibers go first. Surviving motor neurons reinnervate them and make them slower."
             ]
           }
         ],
@@ -9586,8 +9602,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2021): the diagnostic combination is reduced handgrip strength plus low lean mass.",
-              "Trap: the original European Working Group on Sarcopenia in Older People (EWGSOP, 2010) set no cut-off points; the Sarcopenia Definition and Outcomes Consortium (SDOC) leaves lean mass by dual-energy X-ray absorptiometry (DXA) out because it did not predict outcomes."
+              "The diagnostic combination is reduced handgrip strength plus low lean mass. Asked in 2021.",
+              "SDOC leaves lean mass by dual-energy X-ray absorptiometry (DXA) out, because it did not predict outcomes.",
+              "Trap: the original European Working Group (EWGSOP) definition set no cut-off points."
             ]
           }
         ],
@@ -9609,8 +9626,8 @@
           {
             "title": "",
             "items": [
-              "Trap: mass-only definitions give a far higher community prevalence than definitions that add function.",
-              "Trap: falls and fractures rise only slightly (evidence not unequivocal); effects on nursing-home admission and costs are unknown."
+              "Definitions by mass alone give a far higher community prevalence than definitions that add function.",
+              "Falls and fractures rise only slightly, and the evidence is not clear-cut."
             ]
           }
         ],
@@ -9625,8 +9642,8 @@
           {
             "title": "",
             "items": [
-              "Trap: nutrition alone gives mixed results, perhaps because it cannot fix the neural side; exercise works on both nerve and muscle.",
-              "Trap: muscle-bone cross-talk (myostatin, irisin, osteocalcin) is shown, but its role in causing sarcopenia is not established."
+              "Nutrition alone gives mixed results, perhaps because it cannot repair the neural side. Exercise works on both nerve and muscle.",
+              "Trap: muscle-bone cross-talk is shown, but its role in causing sarcopenia is not established."
             ]
           }
         ],
@@ -9641,8 +9658,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): stairs are climbed up, not down, and repositioning in bed is not an item.",
-              "Trap: screening is not proven cost-effective; when weakness, slowness, wasting, falls or trouble rising are present, skip the form and test strength."
+              "The questionnaire includes falls. Asked in 2024.",
+              "With weakness, slowness, wasting, falls or trouble rising, test strength without the form.",
+              "Trap: stairs are climbed up, not down, and repositioning in bed is not an item."
             ]
           }
         ],
@@ -9664,8 +9682,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2023): handgrip measures strength, DXA and bioelectrical impedance measure mass, and the Short Physical Performance Battery measures performance.",
-              "Trap: low grip has other causes (hand osteoarthritis, low motivation, neurologic disease), yet it predicts poor outcomes whatever the cause, so treatment starts anyway."
+              "Bioelectrical impedance analysis (BIA) measures muscle mass. Handgrip measures strength. Asked in 2023.",
+              "Low grip has other causes, such as hand osteoarthritis or neurologic disease, yet it predicts poor outcomes. So start treatment anyway."
             ]
           }
         ],
@@ -9692,7 +9710,8 @@
           {
             "title": "",
             "items": [
-              "Trap: mass is an optional confirming step; it also falls in malnutrition and cachexia, so low mass alone is not sarcopenia."
+              "Low strength makes sarcopenia probable. Low muscle quantity or quality confirms it.",
+              "Trap: mass also falls in malnutrition and cachexia, so low mass alone is not sarcopenia."
             ]
           }
         ],
@@ -9714,8 +9733,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): the Short Physical Performance Battery assesses sarcopenia performance; the Barthel Index covers basic daily activities, the Functional Independence Measure rehabilitation disability, and Timed Up and Go mobility and falls.",
-              "Trap: gait speed is an outcome for FNIH, a core criterion for the original EWGSOP and the Asian Working Group (AWGS), and a severity marker for EWGSOP2 and AWGS 2019."
+              "The Short Physical Performance Battery is the test meant to assess sarcopenia. Asked in 2024.",
+              "Barthel covers basic daily activities and the Functional Independence Measure rehabilitation disability. Timed Up and Go covers mobility and falls.",
+              "Trap: in EWGSOP2, performance shows how severe sarcopenia is. It does not make the diagnosis."
             ]
           }
         ],
@@ -9742,7 +9762,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2020): an acutely bedbound older patient needs physiotherapy with progressive resistance exercise; hospital admission and bed-rest orders are themselves iatrogenic causes."
+              "An acutely bedbound older patient can gain muscle mass with physiotherapy. Asked in 2020.",
+              "Hospital admission and bed-rest orders are themselves iatrogenic causes."
             ]
           }
         ],
@@ -9764,7 +9785,7 @@
           {
             "title": "",
             "items": [
-              "Exam link (2026): low muscle mass with normal grip and gait plus poor intake means malnutrition, not sarcopenia.",
+              "Low muscle mass with normal grip and gait plus poor intake means malnutrition, not sarcopenia. Asked in 2026.",
               "Trap: cachexia will not respond to sarcopenia treatment, and mild sarcopenia need not cause frailty."
             ]
           }
@@ -9787,8 +9808,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): the proven intervention is resistance exercise; walking, swimming, dancing or cycling alone do not treat sarcopenia.",
-              "Start under a physical or exercise therapist, then move to unsupervised or group sessions; supervision and peers help adherence."
+              "The proven intervention is resistance exercise. Asked in 2024.",
+              "Walking, swimming, dancing or cycling alone do not treat sarcopenia.",
+              "Start under a physical or exercise therapist, then move to unsupervised or group sessions."
             ]
           }
         ],
@@ -9815,8 +9837,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): for an otherwise healthy older adult, choose the healthy-adult protein target, not the disease or sepsis band.",
-              "Trap: leucine and beta-hydroxy beta-methylbutyrate (HMB) helped only inside complete oral supplements; their isolated effect is unknown."
+              "An older adult without other disease needs 1 to 1.2 g/kg of protein a day. Asked in 2024.",
+              "Trap: leucine and beta-hydroxy beta-methylbutyrate (HMB) helped only inside complete oral supplements. Their isolated effect is unknown."
             ]
           }
         ],
@@ -9843,8 +9865,8 @@
           {
             "title": "",
             "items": [
-              "Trap: testosterone (in men with low levels) and myostatin blockers raise mass more than function.",
-              "Trap: judge response by physical performance; mass gains are hard to measure and seldom matter to patients."
+              "Testosterone in men with low levels and myostatin blockers raise mass more than function.",
+              "Judge response by physical performance. Mass gains are hard to measure and seldom matter to patients."
             ]
           }
         ],
@@ -17918,8 +17940,8 @@
           {
             "title": "",
             "items": [
-              "Exam 2020: normal kidney aging brings higher renal vascular resistance and lower renal blood flow (Ch. 82).",
-              "Exam 2020: creatinine 0.8 → 1.5 mg/dL (71 → 133 µmol/L) costs more GFR than 3 → 5.5 mg/dL, because GFR falls hyperbolically as creatinine rises."
+              "Normal kidney aging brings higher renal vascular resistance and lower renal blood flow. Asked in 2020.",
+              "The first rise in creatinine, from 0.8 to 1.5 mg/dL, costs more filtration than the later ones. Asked in 2020."
             ]
           }
         ],
@@ -17946,7 +17968,9 @@
           {
             "title": "",
             "items": [
-              "Exam: blood pressure 120–130/<90 mm Hg and a low-protein diet in advanced CKD; now: systolic below 120 mm Hg if tolerated, protein not that low, and a gliflozin (such as empagliflozin) also without diabetes."
+              "An ACE inhibitor or ARB lowers blood pressure and proteinuria.",
+              "Now: a gliflozin also without diabetes, if eGFR is 20 or more with albuminuria of 200 mg/g or more, or with heart failure.",
+              "Trap: a very low protein diet needs regular monitoring to prevent malnutrition."
             ]
           }
         ],
@@ -17962,8 +17986,9 @@
           {
             "title": "",
             "items": [
-              "Exam 2026: advanced cirrhosis suggests prerenal AKI; a prolonged seizure (myoglobin) is intrinsic and fecal impaction is postrenal.",
-              "Exam 2024 trap: malignant hypertension itself is intrinsic (arteriolar injury), although acute cardiac failure from it is listed as prerenal; hepatorenal syndrome, hemolytic–uremic syndrome and hypercalcemia are intrinsic."
+              "Advanced cirrhosis points to a prerenal cause. Asked in 2026.",
+              "Hemolytic-uremic syndrome is an intrinsic cause. Asked in 2024.",
+              "Trap: myoglobin after a long seizure injures the kidney itself. Fecal impaction is postrenal."
             ]
           }
         ],
@@ -17990,8 +18015,9 @@
           {
             "title": "",
             "items": [
-              "Exam 2022: of a patient's home drugs, escitalopram, a selective serotonin reuptake inhibitor, is the one not linked to AKI; NSAIDs, diuretics, ACEIs, ARBs and antibiotics are.",
-              "Exam 2021: oliguric AKI after fluids, now hypoxic with lung congestion = volume overload; give diuretics for overload, not to push urine output."
+              "Escitalopram is not linked to acute kidney injury. NSAIDs, diuretics, ACE inhibitors, ARBs and antibiotics are. Asked in 2022.",
+              "Little urine, low oxygen and lung congestion after fluids: overload is the reason to dialyze. Asked in 2021.",
+              "Trap: diuretics help overload, but pushing the urine output does not improve outcomes."
             ]
           }
         ],
@@ -18018,7 +18044,8 @@
           {
             "title": "",
             "items": [
-              "Trap: postinfectious glomerulonephritis in older adults is not the benign childhood illness; older men and people with diabetes or cancer are at risk, and few recover fully."
+              "Postinfectious glomerulonephritis comes 10 to 14 days after an infection. Older men and patients with diabetes or cancer are at risk.",
+              "Trap: postinfectious glomerulonephritis is not the benign childhood illness. Only about 20% recover completely."
             ]
           }
         ],
@@ -18034,7 +18061,8 @@
           {
             "title": "",
             "items": [
-              "Exam 2024: commonest cause of nephrotic syndrome in older adults = diabetic nephropathy, because typical diabetic patients are rarely biopsied."
+              "The commonest cause of nephrotic syndrome in older adults is diabetic nephropathy. Asked in 2024.",
+              "Typical diabetic patients are rarely biopsied, so biopsy series look different."
             ]
           }
         ],
@@ -18056,7 +18084,9 @@
           {
             "title": "",
             "items": [
-              "Trap: blood eosinophilia and urine eosinophils both lack diagnostic accuracy for acute interstitial nephritis; NSAID-induced interstitial nephritis can bring nephrotic syndrome."
+              "Consider corticosteroids within 14 days of the first symptoms of interstitial nephritis.",
+              "Suspect renal artery stenosis when hypertension starts after age 50 or resists treatment.",
+              "Trap: eosinophils in blood or urine lack accuracy for interstitial nephritis."
             ]
           }
         ],
@@ -18089,7 +18119,7 @@
           {
             "title": "",
             "items": [
-              "Exam 2023: creatinine 6 mg/dL (530 µmol/L) → burr cells (echinocytes) on the smear."
+              "With kidney failure, expect burr cells (echinocytes) on the smear. Asked in 2023."
             ]
           }
         ],
@@ -18111,10 +18141,9 @@
           {
             "title": "",
             "items": [
-              "Exam 2026: older vs younger dialysis patients: more bone pain, fractures and calcification; same hyperphosphatemia and osteodystrophy.",
-              "Exam 2024: vitamin C is metabolized to oxalate and causes calcium oxalate arthritis on dialysis.",
-              "Exams 2024, 2026: uremic itch on hemodialysis → low-dose gabapentin; avoid diphenhydramine and hydroxyzine (anticholinergic).",
-              "Exam 2025: malnutrition is common in ESKD: track albumin with weight and diet history, with a renal dietitian."
+              "Bone pain and fractures are more common in older than in younger dialysis patients. Asked in 2026.",
+              "For itch on hemodialysis, give low-dose gabapentin. Asked in 2024. Again in 2026.",
+              "Malnutrition is common in kidney failure: follow the albumin and involve a dietitian. Asked in 2025."
             ]
           }
         ],
@@ -18161,7 +18190,8 @@
           {
             "title": "",
             "items": [
-              "Exam 2023: a competent 88-year-old asks to stop hemodialysis: first make sure depression is not driving the request, then document capacity and involve family."
+              "A competent patient asks to stop: first make sure depression is not driving it. Asked in 2023.",
+              "Then document capacity, involve family as desired, and arrange palliative or hospice care."
             ]
           }
         ],
@@ -18187,7 +18217,9 @@
           {
             "title": "",
             "items": [
-              "Israel: a competent patient may refuse dialysis (Patient's Rights Act 1996, section 13); under the Dying Patient Act 2005, not renewing a cyclic treatment such as hemodialysis is allowed, but stopping continuous treatment that may cause death is not."
+              "In Israel dialysis, like any treatment, needs informed consent, so a competent patient may refuse it.",
+              "Under the Dying Patient Act, a cyclic treatment such as hemodialysis may be left unrenewed.",
+              "Trap: stopping a continuous treatment that may cause death is not allowed."
             ]
           }
         ],
@@ -21109,7 +21141,8 @@
           {
             "title": "",
             "items": [
-              "Start thyroid hormone, hydrocortisone or testosterone slightly below the full dose, because the body clears them more slowly with age. Do not give testosterone, growth hormone (GH) or dehydroepiandrosterone (DHEA) to reverse aging."
+              "Start thyroid hormone, hydrocortisone or testosterone slightly below the full dose, because the body clears them more slowly with age.",
+              "Do not give testosterone, growth hormone (GH) or dehydroepiandrosterone (DHEA) to reverse aging."
             ]
           }
         ],
@@ -21125,7 +21158,8 @@
           {
             "title": "",
             "items": [
-              "Exam trap: Risperidone raises prolactin, unlike most of the newer atypical antipsychotics. Verapamil raises it too, unlike the other calcium channel blockers."
+              "Risperidone can raise the prolactin level. Asked in 2023.",
+              "Verapamil raises it too, unlike the other calcium channel blockers."
             ]
           }
         ],
@@ -21147,7 +21181,8 @@
           {
             "title": "",
             "items": [
-              "Exam trap: With age there is more antidiuretic hormone (ADH), and still older people dry out. They feel less thirst, their renin and aldosterone are lower, and the kidney responds less to ADH. Follow the sodium when you give desmopressin for nocturnal polyuria."
+              "With age aldosterone is low and the kidney responds poorly to antidiuretic hormone (ADH). Both favor dehydration. Asked in 2020.",
+              "Follow the sodium when you give desmopressin for nocturnal polyuria."
             ]
           }
         ],
@@ -21169,7 +21204,9 @@
           {
             "title": "",
             "items": [
-              "In older people Cushing syndrome usually comes from treatment. Ask about tablets, injections, high-dose inhalers and creams, and about natural remedies that hold adrenal extract. Refer a suspected endogenous Cushing syndrome."
+              "The most common cause in older people is corticosteroid treatment. Asked in 2025.",
+              "Ask about tablets, injections, high-dose inhalers and creams, and about natural remedies that hold adrenal extract.",
+              "Refer a suspected endogenous Cushing syndrome."
             ]
           }
         ],
@@ -21191,7 +21228,9 @@
           {
             "title": "",
             "items": [
-              "Suspect it when long steroid treatment was stopped abruptly. Suspect it too after severe hypotension in a patient on an anticoagulant. Primary disease loses aldosterone as well, so dizziness, hypotension and hyperkalemia are more likely. Secondary disease spares aldosterone. The corticotropin stimulation test makes the diagnosis."
+              "Weakness, weight loss, low sodium and high potassium: expect a reduced response to ACTH. Asked in 2020.",
+              "With adrenal insufficiency, triple the usual dose during a febrile illness. Asked in 2023.",
+              "Suspect it when long steroid treatment was stopped abruptly, or after severe hypotension in a patient on an anticoagulant."
             ]
           }
         ],
@@ -21218,8 +21257,9 @@
           {
             "title": "",
             "items": [
-              "Exam trap: Even a patient on low-dose prednisone needs more on sick days. Only above 10 mg of prednisone or 1 mg of dexamethasone a day do sick days need no increase. Intensive care and major surgery still need stress doses.",
-              "Exam trap: Unexplained shock after surgery or trauma in a patient on long-term steroids suggests adrenal crisis. Give hydrocortisone 100 mg IV or IM at once, then 200 mg over 24 hours."
+              "On prednisone 5 mg for months, raise the dose during a febrile illness. Asked in 2026.",
+              "After a fall, shock in a patient who takes prednisone calls for intravenous hydrocortisone. Asked in 2022.",
+              "Trap: intensive care and major surgery need stress doses, whatever the maintenance dose."
             ]
           }
         ],
@@ -21255,7 +21295,8 @@
           {
             "title": "",
             "items": [
-              "Exam trap: Aldosterone excess wastes potassium, so a high potassium does not fit it. In a well patient with severe thrombocytosis it is probably false. Confirm it with a plasma potassium."
+              "A high potassium in a routine test can come from thrombocytosis. Asked in 2024.",
+              "Trap: aldosterone excess wastes potassium. Confirm a suspected false high value with a plasma potassium."
             ]
           }
         ],
@@ -21286,7 +21327,9 @@
           {
             "title": "",
             "items": [
-              "Avoid long-acting undecanoate and pellets, because they cannot be withdrawn quickly. Stop the treatment if 6 months bring no benefit."
+              "Metastatic prostate cancer is a contraindication to testosterone. Asked in 2025.",
+              "Avoid long-acting undecanoate and pellets, because they cannot be withdrawn quickly.",
+              "Stop the treatment if 6 months bring no benefit."
             ]
           }
         ],
@@ -21308,7 +21351,9 @@
           {
             "title": "",
             "items": [
-              "Exam trap: High calcium with a high parathyroid hormone (PTH) in renal failure is tertiary hyperparathyroidism. With a suppressed PTH it is malignancy, such as myeloma. Primary disease is a single adenoma in 80%."
+              "Confusion, kidney failure, high calcium and a low PTH: think of multiple myeloma. Asked in 2024.",
+              "A high PTH with kidney failure fits tertiary hyperparathyroidism. Asked in 2023.",
+              "Trap: a suppressed PTH means a PTH-independent cause. Look for malignancy first, and remember thiazides."
             ]
           }
         ],
@@ -21331,7 +21376,15 @@
         "title": "Hyperparathyroidism workup",
         "mnemonic": "Most patients feel nothing. Measure parathyroid hormone to sort high calcium.",
         "page": "1537–1538",
-        "groups": [],
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Primary hyperparathyroidism can explain cognitive decline. Asked in 2023.",
+              "It can also cause proximal leg weakness and constipation."
+            ]
+          }
+        ],
         "source": "Hazzard 8e, p1537",
         "tested": [
           {
@@ -21350,7 +21403,9 @@
           {
             "title": "",
             "items": [
-              "Referring to an experienced parathyroid surgeon is the single most important determinant of complication-free surgical success."
+              "A T-score of −2.1 is not an indication for surgery. Asked in 2024.",
+              "A 24-hour urine calcium above 400 mg is an indication. Asked in 2025.",
+              "An experienced parathyroid surgeon is the most important determinant of success."
             ]
           }
         ],
@@ -21377,7 +21432,9 @@
           {
             "title": "",
             "items": [
-              "Measure 25-hydroxyvitamin D. Above 20 ng/mL is sufficient for bone, and below 12 ng/mL is a deficiency. For a frail patient at high risk of falls or fractures, the American Geriatrics Society wants more than 30 ng/mL. Up to 4000 IU a day is safe. The first sign of too much is calcium in the urine."
+              "Measure 25-hydroxyvitamin D. Above 20 ng/mL is sufficient for bone, and below 12 ng/mL is a deficiency.",
+              "For a frail patient at high risk of falls or fractures, the American Geriatrics Society wants more than 30 ng/mL.",
+              "Up to 4000 IU a day is safe. The first sign of too much is calcium in the urine."
             ]
           }
         ],
@@ -21389,7 +21446,14 @@
         "title": "Paget bone disease",
         "mnemonic": "Paget aches at night and under load. Zoledronic acid needs a clearance of at least 35.",
         "page": "1540–1542",
-        "groups": [],
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Bone pain that is worse at night is typical. Asked in 2024."
+            ]
+          }
+        ],
         "source": "Hazzard 8e, p1541–1542",
         "tested": [
           {
@@ -22161,7 +22225,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): anti-cyclic citrullinated peptide (anti-CCP) beats rheumatoid factor on specificity, not sensitivity.",
+              "Anti-CCP is as sensitive as rheumatoid factor in rheumatoid arthritis, and more specific. Asked in 2024.",
+              "Long synovitis of both hands, a raised CRP and a positive RF fit the diagnosis. Asked in 2024.",
               "Trap: pain or positive serology without a swollen joint does not enter the criteria."
             ]
           }
@@ -22204,8 +22269,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2021, 2023, 2024): late-onset RA starts in large proximal joints such as the shoulders and mimics polymyalgia rheumatica; anti-CCP helps tell them apart.",
-              "Exam link (2024): a high erythrocyte sedimentation rate or a positive rheumatoid factor alone proves little in an older adult, because both rise with age."
+              "Late-onset RA often brings dry eyes and mouth, and no rheumatoid nodules. Asked in 2021. Again in 2023.",
+              "A raised ESR or RF alone proves little in old age. A positive RF still means worse disease. Asked in 2024.",
+              "RS3PE: pitting edema of hands and feet, mostly in older men. It responds to low-dose prednisone."
             ]
           }
         ],
@@ -22242,6 +22308,7 @@
           {
             "title": "",
             "items": [
+              "The book starts methotrexate alone. Now EULAR adds a short course of glucocorticoids.",
               "Trap: after a serious infection in the past year, add a conventional DMARD rather than a biologic, and do not start glucocorticoids."
             ]
           }
@@ -22257,7 +22324,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): before biologics, screen for latent tuberculosis (skin test or interferon-gamma release assay plus chest radiograph) and hepatitis B; treat latent tuberculosis at least 1 month first."
+              "Before an anti-TNF drug, do a Mantoux test for latent tuberculosis. Asked in 2024.",
+              "Trap: from age 65, a JAK inhibitor is now used only when no other drug suits."
             ]
           }
         ],
@@ -22273,13 +22341,15 @@
       },
       {
         "title": "Biologic safety and vaccines",
-        "mnemonic": "Hold methotrexate for two weeks after the flu shot.",
+        "mnemonic": "Flu shot, then two weeks without methotrexate, if the arthritis allows it.",
         "page": "1617–1619",
         "groups": [
           {
             "title": "",
             "items": [
-              "CONSIDER = Comorbidities, Opportunistic infections, Novel presentation, Screening, Immunization, Drug dosing, Evaluate, Remaining lifespan."
+              "Two weeks without methotrexate after the flu vaccine may improve the response. The exam also accepted no change. Asked in 2024.",
+              "CONSIDER = Comorbidities, Opportunistic infections, Novel presentation, Screening, Immunization, Drug dosing, Evaluate, Remaining lifespan.",
+              "Trap: avoid all live vaccines during biologic therapy."
             ]
           }
         ],
@@ -22301,7 +22371,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2023): late-onset lupus is milder on skin and kidney but brings more cytopenias, pneumonitis and serositis."
+              "Blood involvement is more common in older than in younger patients. Asked in 2023.",
+              "Trap: a low-titer ANA says little, because up to one-third of older adults have it."
             ]
           }
         ],
@@ -22323,8 +22394,9 @@
           {
             "title": "",
             "items": [
-              "Trap: when the parotid is swollen, biopsy the parotid rather than a minor salivary gland.",
-              "Trap: anti-tumor necrosis factor (TNF) agents are not recommended for sicca."
+              "For the dry eyes of Sjögren syndrome, an anti-TNF drug is not recommended. Asked in 2026.",
+              "A monoclonal IgM spike may herald lymphoma.",
+              "Trap: when the parotid is swollen, biopsy the parotid rather than a minor salivary gland."
             ]
           }
         ],
@@ -22346,8 +22418,8 @@
           {
             "title": "",
             "items": [
-              "Trap: classic drug-induced lupus (procainamide, hydralazine) rarely involves kidney or brain; antihistone antibodies, not anti-double-stranded DNA, are the clue.",
-              "Hypertrophic osteoarthropathy is the commonest paraneoplastic rheumatic syndrome, usually with lung cancer."
+              "Hypertrophic osteoarthropathy is the commonest paraneoplastic rheumatic syndrome, usually with lung cancer.",
+              "Trap: classic drug-induced lupus (procainamide, hydralazine) rarely involves the kidney or brain. Antihistone antibodies are the clue."
             ]
           }
         ],
@@ -22364,7 +22436,8 @@
           {
             "title": "",
             "items": [
-              "Trap: call low back pain 'nonspecific' only after infection, tumor, fragility fracture, stenosis, and hip or inflammatory mimics are excluded; in older adults it is usually episodic, not constant."
+              "In older adults it is typically recurrent or episodic rather than constant.",
+              "Trap: call back pain nonspecific only after tumor, infection, fragility fracture, stenosis and hip disease are excluded."
             ]
           }
         ],
@@ -22379,8 +22452,9 @@
           {
             "title": "",
             "items": [
-              "Night pain beyond 4 weeks suggests tumor; unremitting pain not relieved by rest suggests infection even without fever; a normal spine and hip exam points to a visceral source.",
-              "Trap: pain on movement that eases with rest is mechanical; pain at night or at rest is a red flag; pain that exercise eases is inflammatory."
+              "Pain that worsens at night is a red flag for serious disease. Asked in 2023.",
+              "Progressive pain that position does not change, with a normal spine and hip exam, points to a visceral source.",
+              "Trap: pain that exercise eases is inflammatory."
             ]
           }
         ],
@@ -22402,7 +22476,8 @@
           {
             "title": "",
             "items": [
-              "Osteoporotic collapse rarely causes neurologic signs, so new dermatomal sensory loss, focal weakness, or clonus may mean retropulsed fragments: urgent magnetic resonance imaging (MRI) or computed tomography (CT) and a spine surgeon."
+              "The first radiograph can look normal: the vertebra may collapse days to weeks later.",
+              "Trap: collapse rarely causes neurologic signs. New sensory loss, weakness or clonus may mean bone in the canal, so call a spine surgeon."
             ]
           }
         ],
@@ -22417,7 +22492,9 @@
           {
             "title": "",
             "items": [
-              "Trap: lumbar spinal stenosis should not hurt when moving from lying to sitting or when bending and lifting; that pattern means mechanical back pain."
+              "Sitting, or leaning on a walker, eases stenosis pain. Asked in 2025. Again in 2026.",
+              "In the history, look for leg pain with numbness, cramps and burning. Asked in 2023.",
+              "The commonest cause of acquired stenosis is osteoarthritis. Asked in 2022."
             ]
           }
         ],
@@ -22459,7 +22536,9 @@
           {
             "title": "",
             "items": [
-              "Disc herniation becomes uncommon after 55 as the nucleus pulposus dries; diffuse idiopathic skeletal hyperostosis (DISH) mostly brings stiffness, not pain, and needs no specific therapy."
+              "Disc herniation becomes uncommon after 55, as the nucleus pulposus loses water.",
+              "Most studies find no link between DISH and back pain. It needs no therapy.",
+              "Trap: stenosis should not hurt on moving from lying to sitting or on lifting."
             ]
           }
         ],
@@ -22474,7 +22553,8 @@
           {
             "title": "",
             "items": [
-              "Severe persistent pain with a normal spine, sacrum, hip, and motor exam is a warning: search for tumor or infection."
+              "Poorly localized pain that creeps up slowly in old age: osteoarthritis, or a compression fracture. Asked in 2024.",
+              "Test L4 and L5 with hip abduction and ankle dorsiflexion, L5 and S1 with hip extension and foot eversion."
             ]
           }
         ],
@@ -22496,7 +22576,9 @@
           {
             "title": "",
             "items": [
-              "Two weeks of pain alone is not a red flag, but over 6 weeks is; degenerative MRI findings are near-universal in pain-free older adults, so match the scan to the history."
+              "Severe COPD that depends on steroids is a red flag. Asked in 2022.",
+              "Back pain for 2 weeks, by itself, is not a red flag. Asked in 2024.",
+              "A bone scan and MRI without a fracture make a tiny hidden fracture unlikely. Asked in 2021."
             ]
           }
         ],
@@ -22528,7 +22610,9 @@
           {
             "title": "",
             "items": [
-              "Avoid complete bed rest and long-term bracing. The book allows opioids, a tricyclic or an anticonvulsant with caution. The World Health Organization now advises against them, and against muscle relaxants, as routine care for chronic primary low back pain. Routine vertebroplasty brings little pain relief."
+              "Start without drugs: physical therapy, exercise, cognitive behavioral therapy, acupuncture or massage.",
+              "The book allows opioids, a tricyclic or an anticonvulsant with caution.",
+              "Trap: the World Health Organization now advises against them, and muscle relaxants, as routine care for chronic primary low back pain."
             ]
           }
         ],
@@ -22543,7 +22627,9 @@
           {
             "title": "",
             "items": [
-              "Epidural steroids add little over lidocaine; decompression does best with good self-rated health and low cardiovascular comorbidity, and the randomized Spine Patient Outcomes Research Trial (SPORT) benefit converged by years 6 to 8."
+              "Consider decompression when moderate to severe neurogenic claudication persists despite full conservative care.",
+              "Good self-rated health and low cardiovascular comorbidity predict success.",
+              "Trap: the gain of surgery may not last. In the Maine study it was no longer significant after 10 years."
             ]
           }
         ],
@@ -22824,7 +22910,9 @@
         "groups": [
           {
             "title": "",
-            "items": []
+            "items": [
+              "An albumin below 3 g/dL weakens the response to vaccines. A lack of vitamin B12 weakens it to the pneumococcal vaccine. Asked in 2021."
+            ]
           }
         ],
         "source": "Hazzard 8e, Key Clinical Point 1, pp1667–1669; ASPEN; IDSA LTC Fever Guideline",
@@ -22845,7 +22933,8 @@
           {
             "title": "",
             "items": [
-              "Do not swab skin wounds, and culture the urine of a patient with a long-term catheter only if you suspect a symptomatic infection. Delirium alone with bacteriuria: observe, and look for other causes."
+              "With a long-term catheter, culture the urine only if you suspect a symptomatic infection.",
+              "Delirium alone with bacteriuria: observe, and look for other causes."
             ]
           }
         ],
@@ -22860,8 +22949,9 @@
           {
             "title": "",
             "items": [
-              "Give vancomycin plus piperacillin-tazobactam or carbapenem ideally within 1 hour for septic shock or probable sepsis (within 3 hours for possible sepsis without shock), with a conditionally suggested initial mean arterial pressure target of 60 to 65 mm Hg in septic shock at 65 or older.",
-              "Empiric native therapy uses vancomycin plus ceftriaxone while prosthetic uses vancomycin plus gentamicin (± rifampin, which may be delayed)."
+              "Septic shock without a clear focus: vancomycin into a vein plus piperacillin-tazobactam or a carbapenem.",
+              "In septic shock at age 65 or older, aim first for a mean arterial pressure of 60 to 65 mmHg.",
+              "Empirical cover for a native valve is vancomycin plus ceftriaxone. A prosthetic valve gets vancomycin plus gentamicin."
             ]
           }
         ],
@@ -22876,7 +22966,7 @@
           {
             "title": "",
             "items": [
-              "Function—never age alone—guides surgery: retain implants under 3 weeks of symptoms or 30 days post-implant (2 weeks intravenous, then 24 weeks knee or 12-plus other oral)."
+              "In a stable patient, take joint fluid and tissue cultures before any antibiotic."
             ]
           }
         ],
@@ -22891,7 +22981,8 @@
           {
             "title": "",
             "items": [
-              "Severe hospital-acquired pneumonia pairs intravenous vancomycin with cefepime, piperacillin-tazobactam, or meropenem (oral vancomycin stays in gut), while cystitis avoids nitrofurantoin below creatinine clearance 30 mL/min and trimethoprim-sulfamethoxazole below 15 mL/min."
+              "Severe pneumonia soon after C. difficile: vancomycin and piperacillin-tazobactam into a vein. Oral vancomycin was accepted too. Asked in 2023.",
+              "Cystitis: no nitrofurantoin below creatinine clearance 30 mL/min. No trimethoprim-sulfamethoxazole below 15 mL/min."
             ]
           }
         ],
@@ -22913,7 +23004,9 @@
           {
             "title": "",
             "items": [
-              "Fulminant shock or ileus needs enteral vancomycin 500 mg every 6 hours plus intravenous metronidazole, while fecal microbiota transplant cures 80% to 90% of relapses (current guidelines oppose routine prophylaxis)."
+              "Fulminant disease with low blood pressure: oral vancomycin plus metronidazole into a vein. Asked in 2020.",
+              "A stable patient with a positive toxin after cefuroxime starts oral vancomycin. Asked in 2022.",
+              "Relapse is more likely in old age. Before a later antibiotic, the exam accepted both vancomycin prophylaxis and none. Asked in 2025. Again in 2026."
             ]
           }
         ],
@@ -22950,8 +23043,9 @@
           {
             "title": "",
             "items": [
-              "Classic fever, cough, night sweats, and apical cavities often fade, so suspect tuberculosis in seniors with dizziness, generalized pain, mental dullness, widespread lung infiltrates, and low serum albumin.",
-              "Neither test distinguishes latent from active tuberculosis (exclude active disease first), and regimens stay unchanged with age though isoniazid hepatotoxicity reaches up to 4% to 5% over 65 versus under 1% younger."
+              "A tuberculin skin test can be positive after BCG vaccination. Asked in 2025.",
+              "Isoniazid liver toxicity reaches 4% to 5% after age 65, against under 1% in younger adults.",
+              "Trap: neither the skin test nor the blood test separates latent from active tuberculosis."
             ]
           }
         ],
@@ -22973,7 +23067,9 @@
           {
             "title": "",
             "items": [
-              "If initial workup is unrevealing, pursue chest/abdominal/pelvic computed tomography—or consider temporal artery biopsy directly if sedimentation rate is high—knowing steroids beyond a few days can blunt biopsy and positron emission tomography (in small studies, 64% to 82% temporal, maxillary, or vertebral artery uptake in arteritis)."
+              "Autoimmune disease is commoner than in the young. The commonest single cause is temporal arteritis or polymyalgia rheumatica. Asked in 2021. Again in 2026.",
+              "Deep vein thrombosis is one cause of fever of unknown origin. Asked in 2024.",
+              "Trap: when giant cell arteritis threatens vision, start the steroid at once, before the biopsy."
             ]
           }
         ],
@@ -23005,7 +23101,9 @@
           {
             "title": "",
             "items": [
-              "High-dose influenza boosts response, while adjuvanted zoster and messenger RNA coronavirus vaccines reach 90% or more efficacy (over 80% in frail seniors); caregiver cocooning protects homes, and unknown history means vaccinating."
+              "If it is unclear whether the patient had the pneumococcal vaccine, a repeat dose is allowed. Asked in 2020.",
+              "High-dose influenza vaccine boosts the response. Adjuvanted zoster and mRNA coronavirus vaccines reach 90% efficacy or more.",
+              "Vaccinate family members, caregivers and nursing-home staff too."
             ]
           }
         ],
@@ -23310,7 +23408,7 @@
           {
             "title": "",
             "items": [
-              "Acute simple cystitis stays in the bladder. Fever, rigors, flank pain or pyelonephritis mean that the infection has gone beyond it. Sometimes there are no cystitis symptoms at all."
+              "Fever, rigors, flank pain or pyelonephritis mean that the infection has gone beyond the bladder. Sometimes there are no cystitis symptoms at all."
             ]
           }
         ],
@@ -23352,8 +23450,9 @@
           {
             "title": "",
             "items": [
-              "Emptying the bladder is the main defense, because it flushes germs out. Staphylococcus aureus without a catheter suggests the rare spread from the blood.",
-              "One infection before menopause raised the risk afterward about fourfold (odds ratio 4.20). Diabetes is the strongest comorbidity (odds ratio 2.78). A high postvoid residual does not consistently predict infection."
+              "Resistant Staphylococcus aureus in the urine can come from a bacteremia that started elsewhere. Asked in 2023.",
+              "One infection before menopause raised the later risk about fourfold. Diabetes is the strongest comorbidity.",
+              "Trap: a high postvoid residual alone does not reliably predict infection."
             ]
           }
         ],
@@ -23375,8 +23474,9 @@
           {
             "title": "",
             "items": [
-              "Screen none, treat none: not in diabetes, catheters, long-term care, spinal cord injury or before nonurologic surgery.",
-              "Unless a scope breaks mucosa: culture before endoscopic urologic procedures with mucosal trauma, such as transurethral prostate resection, and give targeted doses."
+              "Weakness and decline without fever or urinary symptoms, with E. coli in the culture, gets no antibiotic. Asked in 2026.",
+              "Culture without complaints only before an invasive urologic procedure, such as cystoscopy for a suspected bladder mass. Asked in 2022. Again in 2023.",
+              "Before an elective nephrostomy change, take a culture even without symptoms. Now only if infection is suspected. Asked in 2021."
             ]
           }
         ],
@@ -23414,7 +23514,8 @@
             "title": "",
             "items": [
               "New urinary symptoms in a cognitively intact patient call for urinalysis, culture and antibiotics.",
-              "With vague decline and no warning signs (fever, rigors, acute delirium, unstable vitals), give fluids and review the drugs before any urine test."
+              "With vague decline, give fluids and review the drugs before any urine test.",
+              "Trap: the wait is only without warning signs: fever, rigors, acute delirium or unstable vital signs."
             ]
           }
         ],
@@ -23436,7 +23537,9 @@
           {
             "title": "",
             "items": [
-              "McGeer monitors: surveillance only. Loeb launches: without a catheter, acute dysuria alone or fever (37.8 °C, or 1.3 °C above baseline) plus a new urinary sign; with a catheter, fever, rigors, new delirium or costovertebral angle tenderness."
+              "In a febrile nursing-home resident, gross hematuria or urinary retention points to the urinary tract. Asked in 2020.",
+              "Loeb without a catheter: acute dysuria alone, or fever plus a new urinary sign.",
+              "With a catheter: fever, rigors, new delirium or costovertebral angle tenderness."
             ]
           }
         ],
@@ -23463,7 +23566,8 @@
           {
             "title": "",
             "items": [
-              "Odor or cloudiness cannot separate colonization from infection. Older patients with a catheter often present only with fever (33%) or a change in mental status (13%). A surgical drain does not count as a catheter."
+              "A catheter with delirium, suprapubic tenderness and purulent urine is a catheter-associated infection. Asked in 2024.",
+              "Older patients with a catheter often present only with fever (33%) or a change in mental status (13%)."
             ]
           }
         ],
@@ -23479,13 +23583,13 @@
       },
       {
         "title": "UTI microbiology",
-        "mnemonic": "Mixed means mess: a mixed growth is a contaminated sample. Escherichia coli rules the rest.",
+        "mnemonic": "A mix of skin germs usually means a dirty sample. A chronic catheter can truly grow several germs.",
         "page": "1702, 1707",
         "groups": [
           {
             "title": "",
             "items": [
-              "Over 95% of uncomplicated infections are due to a single organism. Skin flora, especially several species together, usually means contamination.",
+              "Over 95% of uncomplicated infections are due to a single organism.",
               "Staphylococcus aureus in the urine should make you think of bacteremia, also when it is methicillin-resistant (MRSA)."
             ]
           }
@@ -23508,8 +23612,9 @@
           {
             "title": "",
             "items": [
-              "Avoid nitrofurantoin when creatinine clearance is below 30 mL/min. Avoid trimethoprim-sulfamethoxazole as a first guess where local resistance exceeds 20%. Fluoroquinolones stay second-line.",
-              "Under 7 days suffices for simple cystitis; complicating factors or older men need 7 days if improving within 72 hours, 10–14 days if delayed."
+              "For simple cystitis, nitrofurantoin for 5 days comes first. Asked in 2020.",
+              "Gradual dyspnea with fine crackles on both sides during prophylaxis points to nitrofurantoin. Asked in 2021.",
+              "Under 7 days suffices for simple cystitis. Complicating factors or older men need 7 days if improving within 72 hours."
             ]
           }
         ],
@@ -23541,7 +23646,8 @@
           {
             "title": "",
             "items": [
-              "Nitrofurantoin and fosfomycin do not penetrate the kidney well enough for complicated infection. Where fluoroquinolone resistance exceeds 10%, first give a long-acting parenteral dose (ceftriaxone or ertapenem). Do the same before any other empirical oral drug.",
+              "Fever, vomiting and dysuria with poor kidney function: ceftriaxone into a vein. Asked in 2025.",
+              "Before any empirical oral drug except a fluoroquinolone, first give a long-acting parenteral dose.",
               "Admit for persistent vomiting, suspected sepsis, uncertain diagnosis, obstruction or significant frailty."
             ]
           }
@@ -23558,14 +23664,15 @@
       },
       {
         "title": "LTC UTI treatment",
-        "mnemonic": "Falls alone: watch. Sulfa halves the warfarin dose.",
+        "mnemonic": "Falls alone: watch. Sulfa with warfarin: follow the INR closely, and usually cut warfarin at least 50%.",
         "page": "1711–1712",
         "groups": [
           {
             "title": "",
             "items": [
-              "Look for infection with fever, hypothermia, hypotension, hyperglycemia or clear-cut delirium. Falls, anorexia or functional decline without urinary signs get active monitoring, not antibiotics.",
-              "Sulfa halves warfarin: trimethoprim-sulfamethoxazole usually needs at least a 50% warfarin cut for the whole course."
+              "Look for infection with fever, hypothermia, hypotension, hyperglycemia or clear-cut delirium.",
+              "Falls, anorexia or functional decline without urinary signs get active monitoring, not antibiotics.",
+              "Trap: avoid trimethoprim-sulfamethoxazole with warfarin when possible (Beers Criteria)."
             ]
           }
         ],
@@ -23588,7 +23695,8 @@
             "title": "",
             "items": [
               "Topical vaginal estrogen reduces recurrences after menopause.",
-              "Long antibiotics backfire: 30 days or more of prophylaxis brought more admissions, resistance and Clostridioides difficile in one cohort. Exam: too little evidence for methenamine or D-mannose; now: methenamine matched low-dose antibiotics in women and D-mannose missed."
+              "Prophylaxis of 30 days or more brought more admissions, resistance and Clostridioides difficile in one cohort.",
+              "Exam: too little evidence for methenamine or D-mannose. Now: methenamine matched low-dose antibiotics in women, and D-mannose missed."
             ]
           }
         ],
@@ -23603,7 +23711,9 @@
           {
             "title": "",
             "items": [
-              "Avoid the catheter, and take it out as soon as you can. Use the smallest catheter, keep the system closed, and hang the bag below the bladder. Change it for infection, obstruction or a broken system, not by the calendar."
+              "Avoid the catheter, and take it out as soon as you can.",
+              "Use the smallest catheter, keep the system closed, and hang the bag below the bladder.",
+              "Change it for infection, obstruction or a broken system, not by the calendar."
             ]
           }
         ],
@@ -23618,8 +23728,9 @@
           {
             "title": "",
             "items": [
-              "Someone treated for a urinary infection is over four times more likely to develop a resistant organism within 1 month. The resistance lasts up to 12 months in many patients.",
-              "Antibiotic stewardship has seven core elements for hospitals and nursing homes. Outpatient care has four. Hospice alone is no reason to refuse a work-up. If the goal is comfort, treating the symptoms may be enough."
+              "After a urinary antibiotic, resistance is over four times more likely within 1 month. It lasts up to 12 months in many patients.",
+              "Hospice alone is no reason to refuse a work-up. If the goal is comfort, treating the symptoms may be enough.",
+              "Antibiotic stewardship has seven core elements for hospitals and nursing homes. Outpatient care has four."
             ]
           }
         ],
