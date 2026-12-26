@@ -726,7 +726,7 @@
           if(dragging&&!swiped&&Math.abs(stage.scrollLeft-x)>12){metric('sideways');swiped=true;}
         },opts);
         dialog.addEventListener('click',e=>{
-          if(e.target.closest('[data-layout],[data-source]'))metric('chosen');
+          if(e.target.closest('button[data-layout],button[data-source]'))metric('chosen');
         },opts);
         dialog.addEventListener('close',()=>{
           if(performance.now()-start<5000)metric('closedWithin5s');
@@ -893,7 +893,7 @@
     }
     function pause(){
       if(!active)return;
-      tick();active=false;
+      tick();watchingTap?.stop();active=false;
     }
     function hide(){
       pause();leave();saveExposure();watching=false;flush();
