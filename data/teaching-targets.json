@@ -458,7 +458,7 @@
     "study-target": [
       "articles",
       "full",
-      "note that the 2020 exam paired a1c"
+      "the exam paired a1c below 7 5"
     ]
   },
   "mcq-1bf1380c0631972e43b35fdc": {
@@ -1763,7 +1763,7 @@
     "study-target": [
       "articles",
       "full",
-      "assess medical psychological functional and social circumstances"
+      "screen cognition from age 65 at the first visit"
     ]
   },
   "mcq-5e5f55bf19cc80f1c05a891f": {
@@ -2459,7 +2459,7 @@
     "study-target": [
       "articles",
       "full",
-      "displaced femoral neck fragility fractures in older"
+      "joint replacement is usually preferred in older adults"
     ]
   },
   "mcq-869dc3c1df55e49dcae5adad": {
@@ -3330,7 +3330,7 @@
     "study-target": [
       "articles",
       "full",
-      "antimicrobials for pneumonia were associated with longer"
+      "antibiotic use was associated with longer survival but more discomfort"
     ]
   },
   "mcq-b05da4df5691426eedd44d74": {
@@ -4728,6 +4728,48 @@
       "H79s",
       "full",
       "t cell immunodeficiency systemic corticosteroids"
+    ]
+  },
+  "mcq-41801a51f42bd3a029dbbe1f": {
+    "study-target": [
+      "H143s",
+      "full",
+      "otitis sinusitis or mastoiditis add metronidazole"
+    ]
+  },
+  "mcq-0f58d7c1b64726e652d34e73": {
+    "study-target": [
+      "H142s",
+      "full",
+      "if symptoms worsen weeks after initial recovery evaluate for post hsv anti nmda receptor encephalitis"
+    ]
+  },
+  "mcq-ed4d4d852ff7e9ad76b212f7": {
+    "study-target": [
+      "H79s",
+      "full",
+      "indications to add a glycopeptide e g vancomycin empirically"
+    ]
+  },
+  "mcq-d133c03d652a1ea53a4e91fc": {
+    "study-target": [
+      "H133s",
+      "full",
+      "ecg gated cardiac cta is inferior to tee for vegetations perforation paravalvular leak but superior for pseudoaneurysm or abscess"
+    ]
+  },
+  "mcq-29f0937ec839e073e672b689": {
+    "study-target": [
+      "H133s",
+      "full",
+      "suspected with persistent fever new av block or pericarditis"
+    ]
+  },
+  "mcq-23a0dc71041dec776c3c9072": {
+    "study-target": [
+      "84s",
+      "full",
+      "plus intravenous metronidazole 500 mg every 8 hours"
     ]
   }
 }
