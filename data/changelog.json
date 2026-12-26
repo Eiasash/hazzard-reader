@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1075",
+      "date": "2026-12-26",
+      "changes": [
+        "Heart Failure has a new Summary, in the order in which you meet the patient and the exam asks.",
+        "Diabetes Mellitus has a new Summary. It opens with how tight the goal should be for this patient, then which drug suits him, insulin, low and very high glucose. The exam's numbers stand beside today's.",
+        "Four Harrison lessons in the order in which you need them: Gout, Cirrhosis, Acidosis and Alkalosis, Anemia and Polycythemia. Where practice has changed, both rules stand there.",
+        "465 explanations use the names of the ward: HbA1c, TSH, eGFR, MRI, INR. The choices keep the names that the exam prints.",
+        "Tables: DKA, HHS and other short names keep their capitals in the column names, and a table without a name of its own takes the name of its section.",
+        "A red Exam trap box with several paragraphs has one straight edge."
+      ]
+    },
+    {
       "version": "v1074",
       "date": "2026-12-26",
       "changes": [
