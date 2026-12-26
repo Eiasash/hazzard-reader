@@ -862,7 +862,7 @@ function parallelColumns(table,layout){
   const heads=[...table.tHead?.rows||[]],bottom=heads.at(-1);
   if(!bottom||bottom.cells.length<2)return;
   const allRows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
-  if(!allRows.length||allRows.length>1&&!layout)return;
+  if(!allRows.length||!layout&&(allRows.length>1||tableHeadings.get(table)?.joinedRows))return;
   if(layout?.groups){pairedParallelLists(table,heads,allRows,layout);return;}
   const same=(a,b)=>a.toLowerCase()===b.toLowerCase();
   const boundary=layout?.before&&allRows.find(row=>same(tableText(row.cells[0]),layout.before));
@@ -2014,9 +2014,10 @@ function mountTables(root,chapter,route,title,kind='table',reopen=true,groups){
   if(ordinal&&!groups)paintTableBookmarks(root);
   if(reopen){reopenSavedTable(root,route);}
 }
+const comparesEditions=caption=>/^where hazzard and ham.s differ/i.test(caption);
 function combineComparisons(root){
   const boxes=[...root.querySelectorAll('.reading-table-frame')].filter(box=>
-    /^where hazzard and ham.s differ/i.test(tableText(box.querySelector('.reading-table-subject'))));
+    comparesEditions(tableText(box.querySelector('.reading-table-subject'))));
   if(!boxes.length)return;
   const [first,...others]=boxes,table=first.querySelector('table');
   if(!table)return;
@@ -2289,7 +2290,14 @@ async function installTableViewer(){
   const groups=new Map();
   mountTables(reader.copy,reader.cid,route,null,'table',false,groups);
   mountTables(reader.copy,reader.cid,route,null,'scan',false,groups);
-  const mounted=[...groups.values()].map(parts=>mountReadingTable(parts,tables));
+  // These fragments become one table. A single topic must keep the same three
+  // cells as the longer fragments, or it will fill only their first column.
+  const parts=[...groups.values()];
+  const comparisons=parts.map(group=>group[0]).filter(item=>!item.scan&&comparesEditions(item.caption));
+  if(comparisons.length>1&&comparisons.some(({table})=>table.tBodies[0]?.rows.length>1)){
+    for(const {table} of comparisons)tableHeadings.get(table).joinedRows=true;
+  }
+  const mounted=parts.map(group=>mountReadingTable(group,tables));
   if(/^\d+s$/.test(reader.cid))linkSummaryTables(copy,mounted,reader.cid.slice(0,-1),tables);
   for(const figure of copy.querySelectorAll('figure:not(.reading-table-frame)'))mountFigure(figure);
   if(groups.size)paintTableBookmarks(reader.copy);

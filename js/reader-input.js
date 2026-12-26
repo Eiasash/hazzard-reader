@@ -115,8 +115,9 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   }
   // Dismissal owns the whole contact, including the compatibility click.
   // Let the browser pan on touchmove; a tap must not fall through to a link,
-  // another mark, or a destination tab after the footer changes underneath it.
-  let dismissedContact=false,strokeClick=false,openerTarget=null,openedMarkAt=0;
+  // or a destination tab after the footer changes underneath it. Two touches go on:
+  // a hold marks the next words, and a tap on another mark opens that one.
+  let dismissedContact=false,closedMark=null,strokeClick=false,openerTarget=null,openedMarkAt=0;
   const outside=target=>state.mark&&!target.closest?.('#markBar');
   document.addEventListener('pointerdown',event=>{
     if(!event.isPrimary||event.button!==0)return;
@@ -124,15 +125,18 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     if(event.pointerType==='mouse'&&event.timeStamp-openedMarkAt<400&&event.target.closest?.('[data-marked],[data-mark-key]'))return;
     if(!outside(event.target))return;
     if(isReaderControl(event.target)){close();return;}
-    dismissedContact=true;close();
+    dismissedContact=true;closedMark=state.mark.id;close();
     event.preventDefault();event.stopImmediatePropagation();
   },true);
   document.addEventListener('touchstart',event=>{
-    if(event.touches.length===1&&outside(event.target)){if(isReaderControl(event.target)){close();return;}dismissedContact=true;close();}
-    if(dismissedContact)event.stopImmediatePropagation();
+    if(event.touches.length===1&&outside(event.target)){if(isReaderControl(event.target)){close();return;}dismissedContact=true;closedMark=state.mark.id;close();}
+    if(dismissedContact&&event.touches.length>1)event.stopImmediatePropagation();
   },{capture:true,passive:true});
   document.addEventListener('touchend',event=>{
     if(!dismissedContact)return;
+    const s=state.stroke;
+    if(s&&(s.selecting||!s.moved&&s.hit&&s.hit[1]!==closedMark)){dismissedContact=false;return;}
+    cancel();
     if(event.cancelable)event.preventDefault();
     event.stopImmediatePropagation();
   },{capture:true,passive:false});
