@@ -2,7 +2,11 @@
 
 # Geriatrics Around the World
 
-Rapid global aging is testing health systems everywhere, yet geriatric medicine remains a small and unevenly organized specialty. Two realities anchor this chapter: because geriatricians' backgrounds and training vary widely around the world, their skillsets and professional roles vary just as widely; and in most countries, there are still not enough geriatricians to serve vulnerable older adults. Understanding how demographic pressure, training pathways, clinical settings, standardized assessments, and national policies fit together lets a clinician compare systems without misreading denominators or mistaking a policy title for bedside access.
+Rapid global aging is testing health systems everywhere, yet geriatric medicine remains a small and unevenly organized specialty.
+
+Two realities anchor this chapter: because geriatricians' backgrounds and training vary widely around the world, their skillsets and professional roles vary just as widely; and in most countries, there are still not enough geriatricians to serve vulnerable older adults.
+
+Understanding how demographic pressure, training pathways, clinical settings, standardized assessments, and national policies fit together lets a clinician compare systems without misreading denominators or mistaking a policy title for bedside access.
 
 ## Global population aging and the decline of the disease model
 
@@ -95,11 +99,11 @@ Shared instruments deliver clinical continuity by tracking changes in function, 
 **Workflow — moving from single-disease care to geriatric continuum assessment (p. 180)**
 
 ```flow
-Complex older adult with multimorbidity and geriatric syndromes (p. 180)
-Does single-disease acute treatment alone restore daily function (p. 179)?
-yes: Continue organ-based care while monitoring social and physical context (p. 180)
-no: Perform geriatric diagnostic review and targeted rehabilitation across settings (p. 180)
-Adopt compatible standardized instruments such as interRAI across home, hospital, and long-term care (p. 181)
+The older adult has several diseases and geriatric syndromes
+Does treating a single acute disease bring back daily function?
+yes: Go on with the care of that organ, and watch the social and physical situation
+no: Do a geriatric diagnostic review, and rehabilitate in each place of care
+Use the same kind of standardized tool, such as interRAI, at home, in hospital and in long-term care
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–181</a>, <a href="?chapter=13#p189">p. 189</a>.</p>
@@ -168,11 +172,11 @@ Even where national ratios appear high, **geographic maldistribution** persists.
 **Workflow — interpreting national geriatrician workforce and training data (p. 181)**
 
 ```flow
-Verify postgraduate training pathway (1-4 years post-IM/FM or 4-5 years combined) and exam status (p. 181)
+Look at the training: 1-4 years after internal or family medicine, or 4-5 years combined, and whether there is an exam
 Check denominator age (65+ vs 75+) and clinical role (consultative vs direct long-term care) (p. 181)
-Is geriatrician density high nationally with urban academic concentration (p. 186)?
-yes: Address rural and smaller-facility access gaps and coordinate across care settings (p. 186)
-no: Expand certified training programs and non-physician geriatrics specialization (p. 181)
+Are there many geriatricians in the country, but mostly in cities and academic centers?
+yes: Close the gaps in rural areas and smaller hospitals, and link the places of care
+no: Train more geriatricians, and train other professions in geriatrics
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–186</a>, <a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, <a href="?chapter=13#book-table-13-1">Table 13-1</a></p>
@@ -275,20 +279,20 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 3×, then >3× | Older population tripled over the past 50 years; projected to more than triple again over the next 50 | — |
-| 171 → 327 / 249 → 1,175 million | Adults aged ≥65 in developed / developing countries, 2000 → 2050 (Figure 13-1) | — |
-| 37 → 121 / 34 → 305 million | Adults aged ≥80 in developed (about 3×) / developing (about 9×) countries, 2000 → 2050 | — |
+| Threefold, then more than threefold | The older population tripled over the past 50 years. It is projected to more than triple again over the next 50. | — |
+| 171 to 327 million, and 249 to 1,175 million | Adults aged 65 or older in developed and in developing countries, from 2000 to 2050 (Figure 13-1). | — |
+| 37 to 121 million, and 34 to 305 million | Adults aged 80 or older from 2000 to 2050, about 3 times as many in developed and 9 times in developing countries. | — |
 | 63 countries; 0 of 28 | Survey respondents; low-income countries among them | — |
 | 87% (55/63) / 62% | Surveyed countries requiring certified geriatrics training / a standardized exam | — |
-| 1–4 years / 4–5 years | Geriatrics training after internal medicine (IM) or family medicine (FM) residency / combined IM and geriatrics after medical school | — |
-| 2 per 100,000 aged ≥75 | Royal College of Physicians consultative criterion, as cited by Hazzard (see Book quirks) | — |
+| 1 to 4 years, or 4 to 5 years | Geriatrics training after internal medicine (IM) or family medicine (FM) residency. The longer figure is for combined IM and geriatrics after medical school. | — |
+| 2 per 100,000 aged 75 or older | Royal College of Physicians consultative criterion, as cited by Hazzard (see Book quirks). | — |
 | >100 / <1 per 100,000 aged ≥65 | Geriatrician density: Israel, Argentina, Belgium, Portugal / 14 of 63 countries | — |
 | 97% / 87% / 81% / 68% / 62% / 59% | Practice sites: hospital / outpatient / long-term care / home / post-acute and rehabilitation / hospice and palliative care | — |
 | 63% / 38% / 35% | Hospital collaborative teams: orthopedics / emergency / cancer | — |
 | 87% / 69% / 55% / 29% | Outpatient clinics: general geriatrics / dementia / falls / incontinence | — |
 | 98% / 53% / 45% | Countries with salaried geriatricians / fee-for-service payment / geriatrician assessment sometimes required for paid services | — |
-| Age ≥70 years | Germany: geriatricians obligatory in hip fracture care (United Kingdom: all hip fracture patients) | — |
-| Age ≥90 years | Israel: Social Security (National Insurance) can pay geriatricians to assess home-service eligibility (functional impairment) | — |
+| Age 70 or older | Germany: geriatricians are obligatory in hip fracture care (United Kingdom: all hip fracture patients). | — |
+| Age 90 or older | Israel: Social Security (National Insurance) can pay geriatricians to assess home-service eligibility in functional impairment. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard pp. 179–189</a></p>
 

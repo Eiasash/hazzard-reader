@@ -2,13 +2,17 @@
 
 # Age-Friendly Care
 
-An aging population with complex multimorbidity and a constrained health care workforce demands a shift away from fragmented, disease-centered encounters toward a unifying functional standard. Age-Friendly Health Systems (AFHS) pair high-functioning interprofessional teams with four evidence-based elements—the **4Ms**: **What Matters, Medication, Mentation, and Mobility**—delivered together as a set across every setting and care transition to improve patient experience, population health, and value.
+An aging population with complex multimorbidity and a constrained health care workforce demands a shift away from fragmented, disease-centered encounters toward a unifying functional standard.
+
+Age-Friendly Health Systems (AFHS) pair high-functioning interprofessional teams with four evidence-based elements—the **4Ms**: **What Matters, Medication, Mentation, and Mobility**—delivered together as a set across every setting and care transition to improve patient experience, population health, and value.
 
 ## Interprofessional teams and the Age-Friendly Health Systems movement
 
 ### The Triple Aim, the AFHS framework, and team outcomes
 
-Older adults with multiple chronic conditions and functional decline require reliable **interprofessional team (IPT)** care. Patients and families expect respect, compassion, clarity about future health, and trust in their clinicians. Geriatric IPT care is associated with better function and cognition, less depression, and better well-being, and has been shown to cut readmissions and outpatient visits. Specialized teams targeting heart failure, stroke, myocardial infarction, or dementia likewise improve outcomes.
+Older adults with multiple chronic conditions and functional decline require reliable **interprofessional team (IPT)** care. Patients and families expect respect, compassion, clarity about future health, and trust in their clinicians.
+
+Geriatric IPT care is associated with better function and cognition, less depression, and better well-being, and has been shown to cut readmissions and outpatient visits. Specialized teams targeting heart failure, stroke, myocardial infarction, or dementia likewise improve outcomes.
 
 Workforce shortages spurred **Age-Friendly Health Systems (AFHS)** (<a href="?chapter=12#book-figure-12-1">Figure 12-1</a>). The John A. Hartford Foundation and the Institute for Healthcare Improvement (IHI) founded the initiative. It grew from the IHI Triple Aim: better care experience, population health, and lower per capita cost.
 
@@ -119,7 +123,9 @@ Complex regimens erode adherence across five barrier categories: patient, medica
 - **American Geriatrics Society (AGS) Beers Criteria:** identify drugs generally best avoided in older adults due to high risk of adverse effects.
 - **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START) improved prescribing and lowered falls and all-cause mortality.
 
-By the Beers Criteria, do not start aspirin for primary prevention or a sulfonylurea as first- or second-line therapy; in atrial fibrillation or venous thromboembolism, do not start warfarin when a direct oral anticoagulant is possible, and avoid long-term rivaroxaban, because apixaban is safer<span class="study-source-link"> (American Geriatrics Society [AGS], 2023)</span>. Also avoid baclofen when the estimated glomerular filtration rate (eGFR) is below 60 mL/min, and remember that opioids can worsen delirium<span class="study-source-link"> (AGS, 2023)</span>.
+By the Beers Criteria, do not start aspirin for primary prevention or a sulfonylurea as first- or second-line therapy; in atrial fibrillation or venous thromboembolism, do not start warfarin when a direct oral anticoagulant is possible, and avoid long-term rivaroxaban, because apixaban is safer<span class="study-source-link"> (American Geriatrics Society [AGS], 2023)</span>.
+
+Also avoid baclofen when the estimated glomerular filtration rate (eGFR) is below 60 mL/min, and remember that opioids can worsen delirium<span class="study-source-link"> (AGS, 2023)</span>.
 
 Explicit lists and alerts flag review opportunities rather than automatic stops. Clinicians must weigh each drug's indication, prognosis, function, and patient preference. They should also communicate changes so stopped agents are not restarted.
 
@@ -186,10 +192,10 @@ A positive screen triggers fuller assessment and a follow-up treatment plan rath
 **Algorithm — Mentation assessment across delirium, dementia, and depression (p. 175–176)**
 
 ```flow
-Establish baseline mood, cognition, and daily function with family or caregiver input (p. 175–176)
-Acute fluctuating disturbance in attention and awareness over hours to days (p. 176)?
-yes: Evaluate urgently for underlying medical illness or medication toxicity, and apply t-HELP mobilization, orientation, sensory, and hydration protocols (p. 176)
-no: Evaluate progressive ADL-limiting decline for person-centered dementia care, and screen annually or when symptomatic for depression with PHQ-2, PHQ-9, or GDS (p. 175–176)
+Learn from the family or caregiver what mood, thinking and daily function are normal for the patient
+Has attention and awareness changed within hours to days, and does it fluctuate?
+yes: Look at once for a medical illness or a drug that harms. Follow t-HELP: movement, orientation, glasses and hearing aids, and fluids
+no: If a slow decline limits ADL, look for dementia and give person-centered care. Screen for depression every year or when there are symptoms, with the PHQ-2, PHQ-9 or GDS
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=12#p175">Hazzard p. 175–176</a> · <a href="?chapter=12#book-table-12-2">Table 12-2</a></p>
@@ -230,7 +236,9 @@ Institutional data from July 2015 to June 2016 highlight the severe clinical tol
 | Discharged home | 30% | 70% |
 | Mortality | 10% | Less than 1% |
 
-These observational gaps may partly reflect differences in baseline frailty and illness severity rather than delirium alone. Separately, ADAPT implementation shortened stays among delirium patients from **16 to 10.6 days** and reduced delirium-attributable hospital days. The hospital has since taken steps to scale up the program, with potential expansion to post-acute and home care and a focus on underserved primary care clinics.
+These observational gaps may partly reflect differences in baseline frailty and illness severity rather than delirium alone. Separately, ADAPT implementation shortened stays among delirium patients from **16 to 10.6 days** and reduced delirium-attributable hospital days.
+
+The hospital has since taken steps to scale up the program, with potential expansion to post-acute and home care and a focus on underserved primary care clinics.
 
 ```chart
 type: bar
@@ -277,12 +285,12 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 
 <div lang="he" dir="rtl">
 <p dir="rtl"><strong>אשפוז בגיל המבוגר.</strong> בשנת 2023 בני 65 ומעלה היוו 38.8% מהאשפוזים במחלקות כלליות בישראל. משך השהייה הממוצע שלהם היה 4.7 ימים. <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל, 2025, עמ׳ 134</a></p>
-<p><strong>הערכה גריאטרית מקיפה וצוות רב-מקצועי בישראל.</strong> לפי דף משרד הבריאות בנושא ייעוץ רפואי גריאטרי (18 בדצמבר 2023), ייעוץ גריאטרי והערכה גריאטרית כוללנית כלולים בסל הבריאות באחריות קופות החולים בהפניית רופא המשפחה. ההערכה מתבצעת בידי צוות רב-מקצועי בראשות רופא מומחה בגריאטריה, בהשתתפות אח או אחות מוסמכים בוגרי קורס על-בסיסי בגריאטריה, עובד או עובדת סוציאלית המתמחים בזקנה, ובמידת הצורך גם פיזיותרפיסטים, מרפאים בעיסוק, קלינאי תקשורת, תזונאים, רוקחים קליניים ורופאים מומחים נוספים.</p>
+<p><strong>הערכה גריאטרית מקיפה וצוות רב-מקצועי בישראל.</strong> לפי דף משרד הבריאות בנושא ייעוץ רפואי גריאטרי (18 בדצמבר 2023), ייעוץ גריאטרי והערכה גריאטרית כוללנית כלולים בסל הבריאות באחריות קופות החולים בהפניית רופא המשפחה.<br><br>ההערכה מתבצעת בידי צוות רב-מקצועי בראשות רופא מומחה בגריאטריה, בהשתתפות אח או אחות מוסמכים בוגרי קורס על-בסיסי בגריאטריה, עובד או עובדת סוציאלית המתמחים בזקנה, ובמידת הצורך גם פיזיותרפיסטים, מרפאים בעיסוק, קלינאי תקשורת, תזונאים, רוקחים קליניים ורופאים מומחים נוספים.</p>
 
-<p>השירות מיועד במיוחד למטופלים בסיכון גבוה להידרדרות בריאותית ותפקודית, למי שמתמודדים עם תסמונות גריאטריות שלא אובחנו וטופלו (כגון נפילות חוזרות וירידה חדשה ולא מוסברת בתפקוד), לנוטלים בקביעות <strong>6 תרופות או יותר</strong>, לסובלים מאשפוזים חוזרים ולנזקקים לפניות מרובות למומחים. ההערכה כוללת סקירת תרופות ותוספי תזונה (כולל המלצות להפסקת תרופות), תזונה, קוגניציה, תפקוד יומיומי, מצב נפשי וחברתי, ובמידת הצורך סקירת סביבת המגורים; ההמלצות מועברות חזרה לרופא המשפחה. הדף מציין כי כיום אין בישראל התמחות מוכרת בפסיכוגריאטריה.</p>
+<p>השירות מיועד במיוחד למטופלים בסיכון גבוה להידרדרות בריאותית ותפקודית, למי שמתמודדים עם תסמונות גריאטריות שלא אובחנו וטופלו (כגון נפילות חוזרות וירידה חדשה ולא מוסברת בתפקוד), לנוטלים בקביעות <strong>6 תרופות או יותר</strong>, לסובלים מאשפוזים חוזרים ולנזקקים לפניות מרובות למומחים.<br><br>ההערכה כוללת סקירת תרופות ותוספי תזונה (כולל המלצות להפסקת תרופות), תזונה, קוגניציה, תפקוד יומיומי, מצב נפשי וחברתי, ובמידת הצורך סקירת סביבת המגורים; ההמלצות מועברות חזרה לרופא המשפחה. הדף מציין כי כיום אין בישראל התמחות מוכרת בפסיכוגריאטריה.</p>
 <p><strong>תכנון טיפול מוקדם ושרשרת ההסכמה הרפואית.</strong> בניגוד למסמך אחיד אחד, הדין הישראלי מפריד בין החלטות רפואיות שוטפות לבין החלטות סוף חיים: בגיר בעל כשירות רשאי למנות מיופה כוח לענייני בריאות באמצעות <strong>ייפוי כוח מתמשך</strong> (חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב–1962, סעיפים 32א–32ב) או <strong>ייפוי כוח רפואי בלבד</strong> (סעיף 32טו, שניתן לחתום עליו גם בפני רופא, אח מוסמך, עובד סוציאלי או פסיכולוג).</p>
 
-<p>ואולם מיופה כוח מתמשך <strong>אינו מוסמך</strong> לבצע פעולה או להביע רצון לפי חוק החולה הנוטה למות (סעיף 32ו(ב)(5)) — לשם כך נדרשים הנחיות רפואיות מקדימות או ייפוי כוח נפרד לפי סעיף 37 לחוק החולה הנוטה למות, תשס״ו–2005. לבגיר המסוגל להחליט בעזרת סיוע קיימת גם חלופת <strong>תמיכה בקבלת החלטות</strong> (סעיף 67ב), שבה התומך מסייע בהנגשת מידע ומימוש החלטות בעוד האדם עצמו נשאר בעל הסמכות להחליט.</p>
+<p>ואולם מיופה כוח מתמשך <strong>אינו מוסמך</strong> לבצע פעולה או להביע רצון לפי חוק החולה הנוטה למות (סעיף 32ו(ב)(5)) — לשם כך נדרשים הנחיות רפואיות מקדימות או ייפוי כוח נפרד לפי סעיף 37 לחוק החולה הנוטה למות, תשס״ו–2005.<br><br>לבגיר המסוגל להחליט בעזרת סיוע קיימת גם חלופת <strong>תמיכה בקבלת החלטות</strong> (סעיף 67ב), שבה התומך מסייע בהנגשת מידע ומימוש החלטות בעוד האדם עצמו נשאר בעל הסמכות להחליט.</p>
 <p><strong>נגישות כלכלית לתרופות.</strong> לצד בדיקת עלות התרופות במסגרת המרכיב התרופתי של ה-4Ms, דף משרד הבריאות ״תרופות והשתתפות עצמית״ (16 בנובמבר 2026) מפרט זכאות להנחות בקניית תרופות בין היתר לאזרחים ותיקים מגיל <strong>72 ומעלה</strong>, למקבלי קצבת זקנה עם השלמת הכנסה, למקבלי קצבת זקנה לנכה, לוותיקי מלחמת העולם השנייה ולניצולי שואה, ומפנה למאגר התרופות של משרד הבריאות ולאתר ״כל הבריאות״ לבירור חלופות, מחירים והשתתפות עצמית.</p>
 </div>
 

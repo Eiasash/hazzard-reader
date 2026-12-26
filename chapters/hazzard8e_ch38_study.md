@@ -111,7 +111,9 @@ Screen for late fluid intake, diabetes, and obstructive sleep apnea (OSA). Conti
 - Substance withdrawal: alcohol, opioids, or benzodiazepines
 - Mobilized leg edema: heart failure, gabapentin, pregabalin, thiazolidinediones, nonsteroidal anti-inflammatory drugs (NSAIDs), or dihydropyridine calcium channel blockers
 
-Desmopressin for nocturnal polyuria is mainly for men under 65; from that age use only a low dose, and never when serum sodium is below normal<span class="study-source-link"> (European Association of Urology [EAU], 2026)</span>. Check sodium before treatment, on days 3 and 7, at 1 month and then periodically, and stop the drug if it falls below normal<span class="study-source-link"> (EAU, 2026)</span>. The AGS Beers Criteria avoid desmopressin for nocturia or nocturnal polyuria because of high hyponatremia risk<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+Desmopressin for nocturnal polyuria is mainly for men under 65; from that age use only a low dose, and never when serum sodium is below normal<span class="study-source-link"> (European Association of Urology [EAU], 2026)</span>.
+
+Check sodium before treatment, on days 3 and 7, at 1 month and then periodically, and stop the drug if it falls below normal<span class="study-source-link"> (EAU, 2026)</span>. The AGS Beers Criteria avoid desmopressin for nocturia or nocturnal polyuria because of high hyponatremia risk<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 ### The frequency-volume chart
 
@@ -140,10 +142,10 @@ Pressure-flow voiding studies separate high-pressure, low-flow obstruction from 
 **Algorithm — preoperative urodynamics in frail men or neurologic disease (p. 562)**
 
 ```flow
-Frail older man (especially with Parkinson disease or spinal cord injury) desiring surgery or failing medical therapy: perform filling cystometry and pressure-flow voiding study (p. 562)
-Does pressure-flow study show high bladder pressure with low flow (BOO) and preserved detrusor function (p. 562)?
-yes: Confirmed bladder outlet obstruction without detrusor overactivity or underactivity predicts best symptomatic relief from surgery (p. 568)
-no: Impaired detrusor contractility (such as DHIC) contributes to urgency and retention, expect smaller surgical benefit and counsel accordingly (p. 562)
+This is a frail older man who wants surgery or in whom drugs failed. Do a filling cystometry and a pressure-flow study, above all in Parkinson disease or spinal cord injury
+Is the bladder pressure high with a low flow, and does the detrusor still work?
+yes: The bladder outlet is obstructed. Without an overactive or a weak detrusor, surgery relieves the symptoms best
+no: A weak detrusor (as in DHIC) adds to the urgency and retention. Expect less benefit from surgery, and tell the patient so
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=38#exam-p562-mcq-e2d127b4b2b341b7154a9425">Hazzard p. 562</a>, <a href="?chapter=38#p568">p. 568</a>; <a href="?chapter=47#p701">Hazzard Ch. 47, p. 701</a>.</p>
@@ -152,7 +154,9 @@ no: Impaired detrusor contractility (such as DHIC) contributes to urgency and re
 
 ### Watchful waiting and behavioral measures
 
-Fewer than **10% of men** need upfront surgery, and no treatment prolongs life or guarantees a permanent cure. Active observation suits men with uncomplicated mild-to-moderate symptoms who prefer avoiding medication and can attend follow-up. In one program, self-management through education, fluid timing, and voiding habits cut medication or surgery need by 30%–50% versus standard care. Only 17% of placebo patients progressed by 4 years in the Medical Therapy of Prostatic Symptoms (MTOPS) trial.
+Fewer than **10% of men** need upfront surgery, and no treatment prolongs life or guarantees a permanent cure. Active observation suits men with uncomplicated mild-to-moderate symptoms who prefer avoiding medication and can attend follow-up.
+
+In one program, self-management through education, fluid timing, and voiding habits cut medication or surgery need by 30%–50% versus standard care. Only 17% of placebo patients progressed by 4 years in the Medical Therapy of Prostatic Symptoms (MTOPS) trial.
 
 A 556-man randomized trial compared watchful waiting with TURP over 3 years. Symptom scores fell **38% with watchful waiting versus 66% with TURP**. One-third crossed over to surgery, with no difference in sexual function or well-being. Absolute watchful-waiting failures remained low: retention 2.9%, PVR above 350 mL 5.8%, and worsening LUTS 4.3%.
 
@@ -173,10 +177,10 @@ Incontinence with a distended bladder signals overflow leakage, which storage dr
 **Algorithm — initial evaluation, urology referral, and stepped care for male LUTS (p. 565)**
 
 ```flow
-Score LUTS with IPSS/AUASI, review medications, examine patient, and obtain urinalysis (p. 559) -> Address non-prostate causes (nocturnal polyuria, sleep apnea, edema, anticholinergics, cold remedies) (p. 561)
-Urinary retention (PVR >250–300 mL), recurrent UTIs, bladder stones, hematuria, or new renal impairment present (p. 565)?
-yes: Refer promptly to urology for specialist evaluation and intervention (p. 565)
-no: Mild-moderate uncomplicated LUTS gets watchful waiting and self-management, bothersome LUTS gets tailored medical therapy (p. 566)
+Score the symptoms with the IPSS/AUASI, review the drugs, examine the patient and test the urine -> Treat causes outside the prostate: nocturnal polyuria, sleep apnea, edema, anticholinergics and cold remedies
+Is there retention (a residual above 250 to 300 mL), repeated infection, a bladder stone, hematuria or new kidney failure?
+yes: Refer to a urologist promptly
+no: Mild or moderate symptoms without complications get watchful waiting and self-management. Symptoms that bother get drug treatment that fits the patient
 ```
 
 Frail men can still benefit from treatment when aligned with goals. Some need postoperative nursing for PVR checks and physical therapy.
@@ -192,7 +196,7 @@ Match medical therapy to the patient's primary goal. Choose between rapid sympto
 | Drug class and daily dose | Speed and primary effect | Key caveats and harms |
 | :--- | :--- | :--- |
 | α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment), alfuzosin 10 mg with meal | 2–4 weeks; relaxes smooth muscle without shrinking gland or preventing AUR | Hypotension, dizziness, ejaculatory effects, intraoperative floppy iris syndrome (IFIS); not very effective for nocturia |
-| 5α-reductase inhibitors (5-ARIs: finasteride 5 mg, dutasteride 0.5 mg) | 6–10 months; shrinks gland ≤ 30% over 6 months; cuts AUR and surgery | Lifetime use needed; lowers PSA 40%–60%; sexual dysfunction, gynecomastia |
+| 5α-reductase inhibitors (5-ARIs: finasteride 5 mg, dutasteride 0.5 mg). | Works in 6 to 10 months. It shrinks the gland by at most 30% over 6 months. It cuts AUR and surgery. | Lifetime use needed; lowers PSA 40%–60%; sexual dysfunction, gynecomastia |
 | Daily tadalafil 5 mg | Modest IPSS fall; treats concurrent erectile dysfunction (ED) | No peak-flow gain; nitrates contraindicated; additive hypotension with α-blockers |
 | Add-on antimuscarinics or β3-agonists (mirabegron) | Modest reduction in storage frequency | Anticholinergic cognitive harm and retention risk; hypertension with mirabegron |
 
@@ -220,11 +224,17 @@ In REDUCE (Reduction by Dutasteride of Prostate Cancer Events), 4-year progressi
 
 Because 5-ARIs lower PSA by 40%–60%, establish a new PSA baseline after at least 6 months. Sexual dysfunction with finasteride is 8 percentage points higher than with placebo (absolute difference). These include reduced libido (~6%), impotence (~8%), decreased ejaculate volume, and gynecomastia.
 
-No link exists with osteoporosis or hip fracture, and cohort data on depression conflict; finasteride can cause suicidal thoughts, so tell the patient to report any mood change<span class="study-source-link"> (European Medicines Agency, 2025)</span>. The Prostate Cancer Prevention Trial (PCPT) and REDUCE initially noted more high-grade tumors. However, with longer follow-up the excess was no longer statistically significant, and overall and prostate cancer mortality did not differ. The label still warns of high-grade cancer, and 5-ARIs are not approved for cancer prevention.
+No link exists with osteoporosis or hip fracture, and cohort data on depression conflict; finasteride can cause suicidal thoughts, so tell the patient to report any mood change<span class="study-source-link"> (European Medicines Agency, 2025)</span>.
+
+The Prostate Cancer Prevention Trial (PCPT) and REDUCE initially noted more high-grade tumors. However, with longer follow-up the excess was no longer statistically significant, and overall and prostate cancer mortality did not differ. The label still warns of high-grade cancer, and 5-ARIs are not approved for cancer prevention.
 
 ### Phosphodiesterase type 5 inhibitors, bladder relaxants, and phytotherapy
 
-Daily tadalafil 5 mg treats LUTS and erectile dysfunction (ED) together, whereas nitrates are strictly contraindicated. Adding a phosphodiesterase type 5 (PDE5) inhibitor to an α-blocker adds only ~1.7 IPSS points while increasing hypotension. This gain is below the 3-point clinical threshold, so the book says not to combine them; European guidance allows the pair, mainly for men who also want better erections<span class="study-source-link"> (EAU, 2026)</span>. Short-term trials of add-on antimuscarinics or mirabegron generally enrolled men with PVR below 200 mL.
+Daily tadalafil 5 mg treats LUTS and erectile dysfunction (ED) together, whereas nitrates are strictly contraindicated.
+
+Adding a phosphodiesterase type 5 (PDE5) inhibitor to an α-blocker adds only ~1.7 IPSS points while increasing hypotension. This gain is below the 3-point clinical threshold, so the book says not to combine them; European guidance allows the pair, mainly for men who also want better erections<span class="study-source-link"> (EAU, 2026)</span>.
+
+Short-term trials of add-on antimuscarinics or mirabegron generally enrolled men with PVR below 200 mL.
 
 > Current practice (not the book): Exam: for storage symptoms give mirabegron or vibegron only together with an α-blocker; alone they are not effective. Now: either one alone is recommended for moderate-to-severe storage symptoms. <span class="study-source-link">— EAU male LUTS guideline, 2026</span>
 
@@ -277,16 +287,16 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| < 1/3 bladder volume | Emptied during involuntary contractions on urodynamics in detrusor hyperactivity with impaired contractility (DHIC) | 2024 |
+| Less than a third of the bladder volume | Emptied by the involuntary contractions on urodynamics in detrusor hyperactivity with impaired contractility (DHIC). | <span class="exam-chip">2024</span> |
 | 5 mg/day | Finasteride daily dose (inhibits type II 5α-reductase) | 2022 |
 | 0.5 mg/day | Dutasteride daily dose (inhibits types I and II 5α-reductase) | 2022 |
-| ≤ 30% | Maximum prostate shrinkage from 5α-reductase inhibitors (5-ARIs) | 2022 |
+| Up to 30% | Maximum prostate shrinkage from 5α-reductase inhibitors over 6 months. | <span class="exam-chip">2022</span> |
 | 6–10 months | Lower urinary tract symptom (LUTS) improvement with 5-ARIs may take 6–10 months (shrinks over 6 months) | 2022 |
 | 8% excess | Sexual dysfunction rate above placebo with finasteride (absolute difference) | 2022 |
-| > 250–300 mL | Postvoiding residual (PVR) threshold for prompt referral (urinary retention) | — |
-| > 12 mL/s | Normal peak flow (voided ≥ 150 mL); excludes obstruction | — |
+| Above 250 to 300 mL | Postvoiding residual (PVR) that means urinary retention and prompt referral. | — |
+| Above 12 mL/s | Normal peak flow with at least 150 mL voided, which excludes obstruction. | — |
 | 0–7 / 8–19 / 20–35 | International Prostate Symptom Score (IPSS): mild, moderate, and severe LUTS | — |
-| AUASI ≥ 8 | American Urological Association Symptom Index (AUASI): moderate-to-severe LUTS; consider surgery if medical therapy fails | — |
+| AUASI of 8 or more | Moderate to severe LUTS on the American Urological Association Symptom Index (AUASI). Consider surgery if medical therapy fails. | — |
 | > 33% (> 65 y) | Overnight share of 24-h urine defining nocturnal polyuria | — |
 | 2–4 weeks | α1-blocker onset of action | — |
 | 0.4–0.8 mg / 8 mg / 10 mg | Daily doses: tamsulosin / silodosin / alfuzosin (intraoperative floppy iris syndrome [IFIS], orthostasis risk) | — |
@@ -368,7 +378,9 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 ### Prostatitis
 
-- **Epidemiology and NIH classification:** Lifetime reported prostatitis approaches **25%** in men over age 65. **Acute and chronic bacterial prostatitis** (NIH Categories I and II; chronic defined as **≥3 months**) are most easily recognized yet account for only **10%** of cases, whereas **90%** of symptomatic men have **chronic prostatitis/chronic pelvic pain syndrome (CP/CPPS, Category III)** (inflammatory vs. noninflammatory based on leukocytes in prostatic secretions, post-massage urine, or semen). **Category IV** (asymptomatic inflammatory prostatitis found incidentally on biopsy or semen analysis) requires **no treatment**.
+- **Epidemiology and NIH classification:** Lifetime reported prostatitis approaches **25%** in men over age 65.
+- **Acute and chronic bacterial prostatitis** (NIH Categories I and II; chronic defined as **≥3 months**) are most easily recognized yet account for only **10%** of cases, whereas **90%** of symptomatic men have **chronic prostatitis/chronic pelvic pain syndrome (CP/CPPS, Category III)** (inflammatory vs. noninflammatory based on leukocytes in prostatic secretions, post-massage urine, or semen).
+- **Category IV** (asymptomatic inflammatory prostatitis found incidentally on biopsy or semen analysis) requires **no treatment**.
 - **Diagnosis and safety caveats:** **Acute bacterial prostatitis** presents with acute dysuria, frequency, fever/chills, possible sepsis, and a swollen, tender prostate, but lacks pyelonephritis signs (flank/back pain, nausea, vomiting); **prostatic massage and expression of prostatic secretions are contraindicated** due to bacteremia and sepsis risk. <br><br>**Chronic bacterial prostatitis** is the **most frequent cause of recurrent UTIs in men**, typically from the same organism (*E. coli*, other gram-negatives, or *Enterococcus*); cultures between episodes help confirm the prostate as the nidus. <br><br>The simpler **two-glass test** (pre- and post-prostatic massage urine) has similar diagnostic accuracy to the **four-glass test**. Quantify CP/CPPS symptoms with the **NIH-CPSI** (4 pain, 2 urinary, and 3 quality-of-life items).
 - **Management by subtype:**
   - **Acute bacterial prostatitis:** Severe infection may require high-dose parenteral bactericidal therapy (broad-spectrum penicillin, third-generation cephalosporin, or fluoroquinolone, ± initial aminoglycoside); oral therapy typically uses a fluoroquinolone or TMP-SMX. After urologic procedures, consider **multidrug-resistant organism** coverage. Treat for **2–4 weeks** based on systemic recovery and normalization of infection markers.
@@ -381,11 +393,15 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 ## Israeli context
 
-**מה מודדים בבירור אורודינמי?** במדריך מכבי מוסבר שבשלב המילוי מודדים לחצים ושואלים את הנבדק אילו תחושות הוא חש. כשהשלפוחית מלאה, הוא מתבקש להשתין למתקן שמודד את עוצמת הזרם ואת נפח השתן. בתשאול על תסמינים אפשר להיעזר גם ביומן שבו המטופל מתעד את זמני ההשתנה וקשיים כגון זרם שנפסק ומתחדש. [מכבי שירותי בריאות, הגדלה שפירה של הערמונית, 08.02.2022, סעיפי האבחון ״ניהול יומן״ ו״בדיקת אורודינמיקה״](https://www.maccabi4u.co.il/healthguide/medicalconditions/benignprostatehyperplasiabph/).
+**מה מודדים בבירור אורודינמי?** במדריך מכבי מוסבר שבשלב המילוי מודדים לחצים ושואלים את הנבדק אילו תחושות הוא חש. כשהשלפוחית מלאה, הוא מתבקש להשתין למתקן שמודד את עוצמת הזרם ואת נפח השתן.
+
+בתשאול על תסמינים אפשר להיעזר גם ביומן שבו המטופל מתעד את זמני ההשתנה וקשיים כגון זרם שנפסק ומתחדש. [מכבי שירותי בריאות, הגדלה שפירה של הערמונית, 08.02.2022, סעיפי האבחון ״ניהול יומן״ ו״בדיקת אורודינמיקה״](https://www.maccabi4u.co.il/healthguide/medicalconditions/benignprostatehyperplasiabph/).
 
 **מתי לפנות בדחיפות?** לפי מכבי, דם בשתן מחייב פנייה דחופה לרופא. חוסר יכולת פתאומי להטיל שתן, במיוחד עם כאב בבטן התחתונה ושלפוחית תפוחה, מתאים לאצירת שתן חריפה. מצב זה מחייב פנייה דחופה לחדר מיון, שם אפשר לנקז את השלפוחית בצנתר. [מכבי שירותי בריאות, ״סימפטומים״ ו״סיבוכים – אצירת שתן חריפה״](https://www.maccabi4u.co.il/healthguide/medicalconditions/benignprostatehyperplasiabph/).
 
-**סחרחורת בתחילת טיפול בטרזוסין.** בעלון טרזוסין אריסטו מצוין שהסיכון לירידת לחץ דם עולה אחרי המנה הראשונה, אחרי העלאת מינון ובחידוש טיפול לאחר הפסקה של יותר מיומיים. העלון מנחה לקום בהדרגה ולבצע מעקב לחץ דם. לאחר הפסקה כזו מתחילים מחדש במינון של 1 מ״ג בערב ומעלים בהדרגה לפי הנחיית הרופא. לקראת ניתוח קטרקט יש לדווח לרופא העיניים גם על טיפול בטרזוסין בעבר. [עלון טרזוסין אריסטו 2 מ״ג באתר כללית, סעיף 2 ״אמצעי זהירות ואזהרות״, עמ׳ 1–2, וסעיף 3 ״משך הטיפול״, עמ׳ 3–4](https://www.clalit.co.il/he/medical/pharmacy/Documents/terazosin_aristo_heb_novolog.PDF).
+**סחרחורת בתחילת טיפול בטרזוסין.** בעלון טרזוסין אריסטו מצוין שהסיכון לירידת לחץ דם עולה אחרי המנה הראשונה, אחרי העלאת מינון ובחידוש טיפול לאחר הפסקה של יותר מיומיים. העלון מנחה לקום בהדרגה ולבצע מעקב לחץ דם.
+
+לאחר הפסקה כזו מתחילים מחדש במינון של 1 מ״ג בערב ומעלים בהדרגה לפי הנחיית הרופא. לקראת ניתוח קטרקט יש לדווח לרופא העיניים גם על טיפול בטרזוסין בעבר. [עלון טרזוסין אריסטו 2 מ״ג באתר כללית, סעיף 2 ״אמצעי זהירות ואזהרות״, עמ׳ 1–2, וסעיף 3 ״משך הטיפול״, עמ׳ 3–4](https://www.clalit.co.il/he/medical/pharmacy/Documents/terazosin_aristo_heb_novolog.PDF).
 
 ## Test yourself
 
