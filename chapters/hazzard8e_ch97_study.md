@@ -25,12 +25,16 @@ He may have fatigue, poor appetite, nausea, weight loss, diffuse abdominal pain,
 
 | Compare | Primary: the adrenal fails | Secondary: pituitary or steroid drug |
 |---|---|---|
-| Hormones lost | Cortisol and aldosterone | Secondary disease removes cortisol but spares aldosterone. |
-| Potassium | **High** | Normal |
-| Sodium | Low | May be low too |
-| Skin | Long-standing primary disease can also darken palmar creases, buccal mucosa, gums and nipples. | Pale |
-| ACTH in blood | High | Low or inappropriately normal |
-| Cause in old age | Bleeding into both adrenals, perhaps more often on an anticoagulant.<br>Autoimmune disease and tuberculosis are rare. | Long steroid treatment.<br>Then a pituitary mass, radiation or head injury. |
+| **Lost** | Cortisol, aldosterone | Cortisol only |
+| **Potassium** | **High** | Normal |
+| **Sodium** | Low | May be low too |
+| **Skin** | May darken | Pale |
+| **ACTH** | High | Low or inappropriately normal |
+| **Cause in old age** | Bleeding into both adrenals | Long steroid treatment |
+
+Secondary disease removes cortisol but spares aldosterone. Long-standing primary disease can also darken palmar creases, buccal mucosa, gums and nipples.
+
+Bleeding into both adrenals comes perhaps more often on an anticoagulant. Autoimmune disease and tuberculosis are rare. The secondary form also comes from a pituitary mass, radiation or head injury.
 
 ### The test
 
@@ -46,15 +50,25 @@ Once insufficiency is proved, measure ACTH. If it is high, test adrenal autoanti
 
 Even prednisone 5 mg or dexamethasone 0.75 mg a day is more than many older patients need. Such a dose can do harm within weeks and suppress his adrenal, so in illness he needs more.
 
-**Steroid doses**
+**He takes hydrocortisone because his own is missing**
 
-| Situation | Hydrocortisone as replacement | Long-term prednisone |
-|---|---|---|
-| Every day | 15 to 20 mg in all: 20 mg once, or 15 mg on waking and 5 mg at lunch.<br>A later dose may keep him awake.<br>A higher dose may bring signs of Cushing syndrome, such as weak thighs. | 10 mg equals about 40 mg of hydrocortisone. |
-| Fever, or another minor illness in a stable patient | **Exam:** from 38.6 °C, triple it (60 mg a day) for 3 days, then see a doctor if not better.<br>**Now:** double (40 mg a day) is usually enough. | **Exam:** more than usual, by the same rule, unless he exceeds 10 mg a day (dexamethasone 1 mg).<br>**Now:** below 10 mg, take 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course. From 10 mg (dexamethasone 1 mg), usually no increase. |
-| Local anesthesia | 40 mg in all. | Below 10 mg: 10 mg in all, one hour before. |
-| Cannot take or keep tablets | Hydrocortisone 100 mg IM at once. | The same, whatever his dose. |
-| Operation, or admission with infection | Under general or regional anesthesia, surgery needs stress-dose hydrocortisone: 100 mg IV at induction, then 200 mg over 24 hours.<br>On admission, the same at once. | The same, also when he stopped within the past year without proven recovery.<br>On prednisone 50 mg (hydrocortisone 200 mg) or more: usually no increase, if absorbed. |
+| Situation | Dose |
+|---|---|
+| **Every day** | 15 to 20 mg in all: 20 mg once, or 15 mg on waking and 5 mg at lunch.<br>A later dose may keep him awake. A higher dose may bring signs of Cushing syndrome, such as weak thighs. |
+| **Fever, or another minor illness in a stable patient** | **Exam:** from 38.6 °C, triple it (60 mg a day) for 3 days, then see a doctor if not better (2023).<br>**Now:** double (40 mg a day) is usually enough. |
+| **Local anesthesia** | 40 mg in all. |
+| **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once. |
+| **Operation, or admission with infection** | Under general or regional anesthesia, surgery needs stress-dose hydrocortisone: 100 mg IV at induction, then 200 mg over 24 hours.<br>On admission, the same at once. |
+
+**He takes prednisone for another disease**
+
+| Situation | Dose |
+|---|---|
+| **To compare** | Prednisone 10 mg equals about 40 mg of hydrocortisone. |
+| **Fever, or another minor illness** | **Exam:** more than usual, by the same rule, unless he exceeds 10 mg a day, or dexamethasone 1 mg (2026).<br>**Now:** below 10 mg, take 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course. From 10 mg (dexamethasone 1 mg), usually no increase. |
+| **Local anesthesia** | Below 10 mg: 10 mg in all, one hour before. |
+| **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once, whatever his dose. |
+| **Operation, or admission with infection** | The same hydrocortisone as above, also when he stopped within the past year without proven recovery.<br>On prednisone 50 mg (hydrocortisone 200 mg) or more: usually no increase, if absorbed. |
 
 <span class="study-source-link">(ESE/Endocrine Society, 2024)</span>
 
@@ -104,38 +118,38 @@ If still high, measure **intact PTH** first, then 25-hydroxyvitamin D for accomp
 
 **The causes by the PTH**
 
-| PTH | Usual cause | Also think of |
-|---|---|---|
-| High or high-normal | **Primary hyperparathyroidism** | Tertiary hyperparathyroidism<br>Lithium<br>Familial hypocalciuric hypercalcemia: 24-hour urine calcium and creatinine rule it out<br>Rarely, ectopic PTH |
-| Low | **Malignancy** leads, via multiple myeloma osteolysis or bone metastases<br>PTH-related peptide: squamous lung, kidney, breast, bladder, ovary<br>1,25-dihydroxyvitamin D: lymphoma | Thiazide, milk-alkali syndrome<br>Too much vitamin D or A<br>Granulomatous disease<br>Acute kidney injury<br>Immobility with cancer or Paget disease<br>Hyperthyroidism, adrenal insufficiency |
+| PTH | Think of |
+|---|---|
+| **High or high-normal** | Usually **primary hyperparathyroidism**.<br>Also tertiary hyperparathyroidism, lithium and, rarely, ectopic PTH.<br>Familial hypocalciuric hypercalcemia: 24-hour urine calcium and creatinine rule it out. |
+| **Low** | **Malignancy** leads, via multiple myeloma osteolysis or bone metastases.<br>PTH-related peptide: squamous lung, kidney, breast, bladder, ovary.<br>1,25-dihydroxyvitamin D: lymphoma.<br>Also a thiazide, milk-alkali syndrome, too much vitamin D or A, granulomatous disease, acute kidney injury, immobility with cancer or Paget disease, hyperthyroidism, adrenal insufficiency. |
 
-- **Exam:** Acute confusion, creatinine 3, calcium 11.5 and a low PTH: look for **multiple myeloma**, not tertiary hyperparathyroidism.
+- **Exam:** acute confusion, creatinine 3, calcium 11.5 and a low PTH: look for **multiple myeloma**, not tertiary hyperparathyroidism (2024).
 - A low PTH makes cancer the first thing to look for, also in known primary hyperparathyroidism.
 - A high 1,25-dihydroxyvitamin D does not exclude cancer: lymphoma makes it.
 - A high PTH on a thiazide points to primary hyperparathyroidism underneath.
 - High calcium in old records suggests primary hyperparathyroidism, not cancer.
 
-**Three kinds of hyperparathyroidism**
+**Three kinds of hyperparathyroidism, all with a high PTH**
 
-| Kind | Calcium with the high PTH | How it comes about |
-|---|---|---|
-| Primary | High, occasionally normal | The gland acts by itself, a single adenoma in 80%<br>The commonest cause of high calcium in outpatients; in hospital it is cancer |
-| Secondary | Low-normal or normal | The gland answers a low calcium, as in vitamin D deficiency or kidney disease |
-| Tertiary | High | After long, severe secondary disease, as in kidney disease stage 5, the overgrown gland acts by itself<br>Calcium already high before the kidneys failed suggests primary disease |
+| Kind | Calcium, and how it comes about |
+|---|---|
+| **Primary** | Calcium high, occasionally normal.<br>The gland acts by itself, a single adenoma in 80%.<br>The commonest cause of high calcium in outpatients; in hospital it is cancer. |
+| **Secondary** | Calcium low-normal or normal.<br>The gland answers a low calcium, as in vitamin D deficiency or kidney disease. |
+| **Tertiary** | Calcium high.<br>After long, severe secondary disease, as in kidney disease stage 5, the overgrown gland acts by itself.<br>Calcium already high before the kidneys failed suggests primary disease. |
 
 ## Primary hyperparathyroidism: who needs surgery
 
 About 80% have no symptoms. An older patient may have fatigue, **proximal weakness**, mostly in the legs, constipation, depression, or new or worse **cognitive impairment**.
 
-**Exam:** Cognitive decline fits; distal weakness, chest pain and diarrhea do not.
+**Exam:** cognitive decline fits; distal weakness, chest pain and diarrhea do not (Basic, 2023).
 
 **Any one of these is enough to consider surgery**
 
-| Look at | Exam | Now |
-|---|---|---|
-| Calcium or symptoms | >1 mg/dL above upper limit, symptoms, or the patient's wish, knowing risks and benefits | The same<br>Age under 50 alone<span class="study-source-link"> (Fifth International Workshop, 2022)</span> |
-| Bone | T-score below −2.5 at any site, the radius too<br>A vertebral fracture | Exactly −2.5 counts too |
-| Kidney | Creatinine clearance <60 mL/min, urine calcium >400 mg in 24 hours<br>A stone or nephrocalcinosis on imaging, even silent | Urine calcium >300 mg in men, >250 mg in women<br>Harrison also asks for raised stone risk |
+| Look at | Enough is |
+|---|---|
+| **Calcium or symptoms** | **Exam:** >1 mg/dL above upper limit, symptoms, or the patient's wish, knowing risks and benefits.<br>**Now:** also age under 50 alone<span class="study-source-link"> (Fifth International Workshop, 2022)</span>. |
+| **Bone** | **Exam:** T-score below −2.5 at any site, the radius too, or a vertebral fracture.<br>**Now:** exactly −2.5 counts too. |
+| **Kidney** | **Exam:** creatinine clearance <60 mL/min, urine calcium >400 mg in 24 hours, or a stone or nephrocalcinosis on imaging, even silent.<br>**Now:** urine calcium >300 mg in men, >250 mg in women. Harrison also asks for raised stone risk. |
 
 **Not a reason:** a T-score of −2.1 (osteopenia), a high coronary calcium score, or Chvostek and Trousseau signs, which mean low calcium.
 
@@ -151,7 +165,7 @@ Cinacalcet lowers calcium, though tolerance is often poor. It is for selected pa
 
 ## Dry, low sodium, or a potassium of 6.4
 
-**Why he dries out.** **Exam:** with age **aldosterone is low and the kidney answers antidiuretic hormone (ADH) poorly**. ADH itself rises. Thirst is weaker, so he dries out and his sodium may rise. Immobile or demented patients are at extra risk: they cannot reach water or drink less.
+**Why he dries out.** **Exam:** with age **aldosterone is low and the kidney answers antidiuretic hormone (ADH) poorly** (2020). ADH itself rises. Thirst is weaker, so he dries out and his sodium may rise. Immobile or demented patients are at extra risk: they cannot reach water or drink less.
 
 **Low sodium** is the most common electrolyte disorder in older people, and SIADH is its most common cause. Age predisposes, but most of it comes from other diseases and drugs, such as SSRIs, SNRIs, tricyclics, phenothiazines and carbamazepine.
 
@@ -251,11 +265,18 @@ From age 65, do not treat a low level routinely. Offer it for symptoms with clea
 
 **Follow-up**
 
-| What | When | Then |
-|---|---|---|
-| Symptoms | 3 to 12 months, then yearly. | Stop by 6 months if no benefit despite proper use and a normal level.<br>Look for another cause. |
-| Hematocrit | Before, at 3 to 6 months, yearly. | Above 54%, reduce the dose, or stop until normal and restart lower.<br>Look for sleep apnea and lung disease. |
-| PSA | Only if he chose screening, under 70, with at least 10 years to live. Otherwise neither PSA nor a rectal examination to look for cancer.<br>Before, at 3 to 12 months, then as usual. | Stop and refer to the urologist:<br>confirmed PSA above 4 ng/mL<br>rise over 1.4 ng/mL within 12 months of treatment<br>nodule or induration<br>IPSS above 19 |
+| What | When, and then |
+|---|---|
+| **Symptoms** | At 3 to 12 months, then yearly.<br>Stop by 6 months if no benefit despite proper use and a normal level. Look for another cause. |
+| **Hematocrit** | Before, at 3 to 6 months, yearly.<br>Above 54%, reduce the dose, or stop until normal and restart lower. Look for sleep apnea and lung disease. |
+| **PSA** | Only if he chose screening, under 70, with at least 10 years to live: before, at 3 to 12 months, then as usual.<br>Otherwise neither PSA nor a rectal examination to look for cancer. |
+
+**Stop and refer to the urologist** with any of these:
+
+- confirmed PSA above 4 ng/mL
+- rise over 1.4 ng/mL within 12 months of treatment
+- nodule or induration
+- IPSS above 19
 
 ## High prolactin, or a mass in the pituitary
 
@@ -271,11 +292,11 @@ After menopause a high prolactin does no known harm by itself.
 
 **What each level means**
 
-| Prolactin (ng/mL) | Think of | Do |
-|---|---|---|
-| Mild: 20 to 50 | Drug<br>Hypothyroidism<br>Sampling stress | Repeat after 15 min sitting, check TSH and drugs.<br>The drug may go on: lowering prolactin rarely helps.<br>Refer a man with low testosterone whose LH and FSH are not high: look for another cause. |
-| Modest: 50 to 250 | Prolactinoma<br>Several causes | Endocrinologist: other pituitary hormones and imaging, before testosterone or cabergoline. |
-| Severe: above 250 | Nearly always a large prolactinoma | Endocrinologist: imaging and other pituitary hormones. |
+| Prolactin (ng/mL) | Think of, and do |
+|---|---|
+| **Mild: 20 to 50** | A drug, hypothyroidism or sampling stress.<br>Repeat after 15 min sitting, check TSH and drugs.<br>The drug may go on: lowering prolactin rarely helps.<br>Refer a man with low testosterone whose LH and FSH are not high: look for another cause. |
+| **Modest: 50 to 250** | A prolactinoma or several causes.<br>Endocrinologist: other pituitary hormones and imaging, before testosterone or cabergoline. |
+| **Severe: above 250** | Nearly always a large prolactinoma.<br>Endocrinologist: imaging and other pituitary hormones. |
 
 **Dopamine agonists shrink large prolactinomas.** When shrinking helps, they come first, even if the optic chiasm is compressed and he is fit for surgery.
 
@@ -306,14 +327,14 @@ Most adrenal masses found by chance are benign and make no hormone. Those that m
 
 **Adrenal mass found by chance on a CT**
 
-| What you find | What it means | What next |
-|---|---|---|
-| 10 Hounsfield units (HU) or less | If homogeneous on CT without contrast, it is fat: neither cancer nor pheochromocytoma. | **Exam:** most experts repeat imaging until growth is under 5 mm in 12 months. Cancer is then very unlikely.<br>**Now:** no further imaging, whatever its size<span class="study-source-link"> (ESE/ENSAT, 2023)</span>. |
-| Above 10 HU | It may be a pheochromocytoma. | Test for it once he is well (below). Repeat imaging by the same exam rule. |
-| Over 4 cm | Cancer is more likely. | If it is also inhomogeneous or above 20 HU, it usually needs surgery<span class="study-source-link"> (ESE/ENSAT, 2023)</span>. |
-| It grows | Above 10 HU, growth of at least 5 mm and over 20% within 12 months suggests cancer. | Discuss surgery, even if it makes no hormone. |
-| Hypertension or low potassium | It may be primary aldosteronism, even with normal pressure if the low potassium is unexplained. | Measure aldosterone and renin. |
-| Any mass | It may make slightly too much cortisol. | **Exam:** testing is controversial.<br>**Now:** 1 mg dexamethasone overnight, except in frail patients with a short life expectancy. Cortisol above **1.8 µg/dL** is abnormal<span class="study-source-link"> (ESE/ENSAT, 2023)</span>: look for hypertension, diabetes, high lipids and osteoporosis. |
+| What you find | What it means, and what next |
+|---|---|
+| **10 Hounsfield units (HU) or less** | If homogeneous on CT without contrast, it is fat: neither cancer nor pheochromocytoma.<br>**Exam:** most experts repeat imaging until growth is under 5 mm in 12 months. Cancer is then very unlikely.<br>**Now:** no further imaging, whatever its size<span class="study-source-link"> (ESE/ENSAT, 2023)</span>. |
+| **Above 10 HU** | It may be a pheochromocytoma. Test for it once he is well (below).<br>Repeat imaging by the same exam rule. |
+| **Over 4 cm** | Cancer is more likely. If it is also inhomogeneous or above 20 HU, it usually needs surgery<span class="study-source-link"> (ESE/ENSAT, 2023)</span>. |
+| **It grows** | Above 10 HU, growth of at least 5 mm and over 20% within 12 months suggests cancer. Discuss surgery, even if it makes no hormone. |
+| **Hypertension or low potassium** | It may be primary aldosteronism, even with normal pressure if the low potassium is unexplained. Measure aldosterone and renin. |
+| **Any mass** | It may make slightly too much cortisol.<br>**Exam:** testing is controversial.<br>**Now:** 1 mg dexamethasone overnight, except in frail patients with a short life expectancy. Cortisol above **1.8 µg/dL** is abnormal<span class="study-source-link"> (ESE/ENSAT, 2023)</span>: look for hypertension, diabetes, high lipids and osteoporosis. |
 
 ### Primary aldosteronism
 
@@ -360,13 +381,13 @@ Below 20 ng/mL, with or at risk of osteoporosis or falls, check:
 
 <span id="vitamin-d-treatment"></span>**Vitamin D dose**
 
-| Situation | Level and signs | Dose |
-|---|---|---|
-| Mild to moderate deficiency | Below 30 ng/mL, down to 15 to 20.<br>Usually no symptoms. | D2 or D3 **800 to 1,000 IU daily**. |
-| Severe deficiency | Below 15, or below 20 at high risk of fractures or falls.<br>When it is chronic, with secondary hyperparathyroidism, it may bring cramps from low calcium, bone pain, fractures from osteomalacia, weak muscles and falls. | D3 2,000 IU daily for 6 to 12 months.<br>Or D2 50,000 IU **weekly** for 8 to 12 weeks, then D3 800 to 1,000 IU daily. |
-| Malabsorption | It stays low despite tablets. | Much higher D3 and calcium doses. |
-| Kidney disease stage 5 | The kidney activates too little. | May need calcitriol: refer. |
-| Too much | **High calcium in the urine first**, later in blood.<br>Early toxicity above 90 ng/mL, severe above 150. | Safe limit: D3 4,000 IU daily. |
+| Situation | Level, signs and dose |
+|---|---|
+| **Mild to moderate deficiency** | Below 30 ng/mL, down to 15 to 20. Usually no symptoms.<br>D2 or D3 **800 to 1,000 IU daily**. |
+| **Severe deficiency** | Below 15, or below 20 at high risk of fractures or falls.<br>When it is chronic, with secondary hyperparathyroidism, it may bring cramps from low calcium, bone pain, fractures from osteomalacia, weak muscles and falls.<br>D3 2,000 IU daily for 6 to 12 months. Or D2 50,000 IU **weekly** for 8 to 12 weeks, then D3 800 to 1,000 IU daily. |
+| **Malabsorption** | It stays low despite tablets.<br>Much higher D3 and calcium doses. |
+| **Kidney disease stage 5** | The kidney activates too little.<br>May need calcitriol: refer. |
+| **Too much** | **High calcium in the urine first**, later in blood.<br>Early toxicity above 90 ng/mL, severe above 150.<br>Safe limit: D3 4,000 IU daily. |
 
 Calcium should total **1,000 to 1,200 mg daily** with food (about 250 per dairy serving). <a href="?chapter=51s&amp;focus=full">Osteoporosis</a> has its own targets and warns against high single doses.
 

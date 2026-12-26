@@ -520057,26 +520057,6 @@
       "firstSix": "Recommendation Table 6 Recommendations for implan",
       "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
     },
-    "study/97s/row/40fde84fcc874d4f75e3@19a59bce818860e13e8d92046ee6441f379c00b8002f22a4461fbdad7417a307": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Low radiodensity due to fat content",
-      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257",
-      "also": [
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Abstract",
-          "firstSix": "Regarding the criteria of benign adrenal",
-          "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "There is no consensus on follow-up",
-          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-        }
-      ]
-    },
     "study/97s/sentence/2fdf536fc079942e1ae4@2fdf536fc079942e1ae468a915bdf33f51134aa764dbf55f99fd13a7505ef0ac": {
       "source": "Hazzard 8e",
       "locator": "p. 1542",
@@ -520102,26 +520082,6 @@
           "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab"
         }
       ]
-    },
-    "study/97s/row/3590f744fb69d3822d94@2e124067d36809e8a041fd997ef157eac2a69544774e27970a5d24183d9664d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "20 mg daily higher dosages may",
-      "sha256": "95da69ebfa1288a9e3bdf2308110449d17dcab78aa9dbfce459aaca1c15f2794",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1530",
-          "firstSix": "The most suggestive symptoms of Cushing",
-          "sha256": "e442e935e87b145d11446979830a090ab9661c4f4821a8d81845860ec7417d4e"
-        }
-      ]
-    },
-    "study/97s/row/3590f744fb69d3822d94@ce980725cc4da56003529dcdbef9da8d0c9f9d59045f3275dc9cba1d3177d528": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1531",
-      "firstSix": "A late dose may cause insomnia",
-      "sha256": "1f43f44b267d38cb1aee74c966740f82302ae3a1ae43d433cb5678aab7405e4c"
     },
     "study/97s/sentence/20d72e4ee4acbb8905ef@20d72e4ee4acbb8905ef8951891b6061ca505a8d125e8d4f0130ddca5bda33e9": {
       "source": "Hazzard 8e",
@@ -520211,20 +520171,6 @@
       "firstSix": "In the occasional patient with a",
       "sha256": "a8aaf32849bea9fb6dda277f3334f0c500a1d61d79f27eb4e2d8cfebef34f1b6"
     },
-    "study/97s/row/e0a9fa97ff5d0d39bc15@e0a9fa97ff5d0d39bc15299158af680412f1d6887cb9c20f915fe214578cb49e": {
-      "source": "Harrison 22e",
-      "locator": "p. 3068",
-      "firstSix": "Once adrenal insufficiency is confirmed measurement",
-      "sha256": "4660ebe14bd34ffe921cb2a10074371e2f6c3c4b25265abb345946eb4f8a0df9",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3070",
-          "firstSix": "3070 2 S a a fz",
-          "sha256": "b8cfc160ff1a113134589c2927d40ded44232278621580d52a9a6f4028ebbce2"
-        }
-      ]
-    },
     "study/97s/sentence/cee4f552dcfaff8d77bd@cee4f552dcfaff8d77bd281db59e4c9e46b27e9f71918a4e9c6d295b66a68ed8": {
       "source": "Hazzard 8e",
       "locator": "p. 1529",
@@ -520248,26 +520194,6 @@
       "locator": "p. 1537",
       "firstSix": "Clinical presentation The majority 80 of",
       "sha256": "2fcda3ee1f362fe2748d3a3cf97d81e11e003c57e12e0ee81191ad0f626195e1"
-    },
-    "study/97s/row/0647db9a9f6a7f102592@808ea917d23119c3e39ec9b106db537704dd7df65f321d95f3f2ef6d608dfecb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Adrenal incidentalomas of higher density must",
-      "sha256": "35de989434a957c68b41dee2fe739c1a511a452912f441cf70abbfe11232fc15",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3064",
-          "firstSix": "after 6-12 months e 1 mg-DST",
-          "sha256": "baedf139374115d8c077a74a85ff3b66b5de89d6a04cf3a53d7b342d842d3ade"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1533",
-          "firstSix": "Screening for pheochromocytoma is done by",
-          "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58"
-        }
-      ]
     },
     "study/97s/sentence/b8f3b0a0cf3a400dd688@d0bb645474fa2faaafecacd5f32e56a0e0b84cc7a407fd0f83b78cecd040e1b0": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
@@ -520419,26 +520345,6 @@
         }
       ]
     },
-    "study/97s/row/be3c37b5e038e3c5fbc9@36a724f68cfbf630b7281083d597b332e538a7a4e748ecb25932441cfb34f38d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Finally there is controversy about the",
-      "sha256": "74b7a1371fe0205bb27c521327250c21ac3468a44c33c5110adf9d5be4598d13",
-      "also": [
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Initially hormonal evaluation",
-          "firstSix": "A notable addition to the 2023",
-          "sha256": "f1c12f6e506e4db0b418b5b77ef0e913eb7ebba7e74ae12a7e32996f6a39d588"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3063",
-          "firstSix": "Cortisol excess is the most observed",
-          "sha256": "1a54af3269247bf663613854ade2930abd99551ba517a5489806b7651acdda9f"
-        }
-      ]
-    },
     "study/97s/sentence/29a1b79acb15fa0eea20@29a1b79acb15fa0eea20c4dca83f5f97e7a8f19043e4ccd42f795c056d1439c9": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
@@ -520485,20 +520391,6 @@
         }
       ]
     },
-    "study/97s/row/1a0897869cff9ea0a519@8b02d663289f4ee54e9a5c561b6f6df4da374c021ac388a055c72258b7107c72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1531",
-      "firstSix": "The most common cause of primary",
-      "sha256": "94b780f98c0e21b1269db3d350135f6f463e2db7cc243b818ff6884d0a7cd212",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1531",
-          "firstSix": "Primary adrenal insufficiency due to tuberculosis",
-          "sha256": "fde4518f91b713ef95a9677ef4e0e83ff2d10f999891dffe52a5f604919c73b3"
-        }
-      ]
-    },
     "study/97s/sentence/8d55a7cf4f0a7c4c15b2@8d55a7cf4f0a7c4c15b2752f4c841c12905e03b87d2fef0f0ce39087a36c8821": {
       "source": "Hazzard 8e",
       "locator": "p. 1535",
@@ -520524,12 +520416,6 @@
           "sha256": "ffd8c39f1d245407f96fc27efec8779181f1af0633e1f7db60e7f1d283782cf9"
         }
       ]
-    },
-    "study/97s/row/7dc3bb65efdd14df8664@cf80a4e23be77c04e68310ce057f19645d99dc455e2904f39a54f31d23ac6266": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "In men who desire prostate cancer",
-      "sha256": "e2e2128af2abc5c792acbf326dfffe56961c9d99ef9d5e38206e15483fae60e4"
     },
     "study/97s/sentence/5cda9bf9bb17cac9cc48@5cda9bf9bb17cac9cc48de673d2918d7c0abedaa278a1071024a4fea48f09996": {
       "source": "Hazzard 8e",
@@ -520571,45 +520457,11 @@
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
     },
-    "study/97s/row/8abad72322f4c618c22a@8abad72322f4c618c22a94f9f86559d3146f38fc6d57f25ee6cf800a71bc56a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
-      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
-      "also": [
-        {
-          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
-          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-          "firstSix": "Thus surgery is mandatory for symptomatic",
-          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
-        }
-      ]
-    },
     "study/97s/row/d296a366f94e5ea749e3@d296a366f94e5ea749e324a51c9d65ebe65220766f4337512e692e77334d3463": {
       "source": "Hazzard 8e",
       "locator": "p. 1530",
       "firstSix": "Low-trauma fractures and osteoporosis with densitometry",
       "sha256": "4172325430d564cde593a91c3ab3956e16c712a42ec870645cde068d8bab9324"
-    },
-    "study/97s/row/5645e7bcacbac7e0c911@5645e7bcacbac7e0c91132e89d1330460b9b97565121b6dac22ddaecb448df78": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
-      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "Off-guidelines surgery is considered for some",
-          "sha256": "00a51bae6858cdfa9373c4495948b8bdca3dc473f0540a60e4100d84e39fdcee"
-        },
-        {
-          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
-          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-          "firstSix": "Thus surgery is mandatory for symptomatic",
-          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
-        }
-      ]
     },
     "study/97s/sentence/44c8096407f1ca834736@44c8096407f1ca8347363f3d34da47193a08c5b9a65fc49375fe634dc02513e3": {
       "source": "Hazzard 8e",
@@ -520624,38 +520476,6 @@
           "sha256": "a0e277eeac540e7f8159de82dbae785a0b8304a2514e11055256a92998f09af0"
         }
       ]
-    },
-    "study/97s/row/40fde84fcc874d4f75e3@60531836d53b15c7cffc1ff424ca39ce41d83222551bafcce3557fa9a8a8c504": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "There is no consensus on follow-up",
-      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-    },
-    "study/97s/row/16d0d96242bb28ea2251@2bfce78faae101f30c2fe3e8c93f638e52a611fb413865973669927d02e40e59": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The patient should take 100 mg",
-      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1531",
-          "firstSix": "Give hydrocortisone 100 mg IM Sick",
-          "sha256": "9f0d022d6cc507f822ced076fe4e32718e6c04f7b072ce7546fd04856b1a947b"
-        },
-        {
-          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-          "locator": "section: Rationale",
-          "firstSix": "For patients with persistent vomiting or",
-          "sha256": "56d1915d26e79dfcaa3784f30dc009061982bbb68e5f19ab2d4032ae820272d4"
-        }
-      ]
-    },
-    "study/97s/row/1a0897869cff9ea0a519@0822ce8a040d6fbacc64598c55a33f51c28e6dfdbdddf326e324628a7c8f9253": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1531",
-      "firstSix": "On the other hand primary hypoadrenalism",
-      "sha256": "e75c807bb025b261e79bb4286bb7aa23386d03c5ee60e5eae8a62abfcb78fd1f"
     },
     "study/97s/sentence/c0fe6ebc9840c7fb540f@c0fe6ebc9840c7fb540f832ab6e9db113c8f442da50601a08e8b4bfce154123d": {
       "source": "Hazzard 8e",
@@ -520712,20 +520532,6 @@
       "locator": "p. 1533",
       "firstSix": "Hypokalemia that inhibits aldosterone and stimulates",
       "sha256": "d8bda5cf6f2f89135c97dd446cb948c16c6118af0eeb7de896dba2771ad23f98"
-    },
-    "study/97s/row/be3c37b5e038e3c5fbc9@80cdeebc60435ee7c6eddd154110181e031c884e9b7062e843eb46e366ebea3c": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Terminology: mild autonomous cortisol secretion",
-      "firstSix": "Therefore the 2023 ESE guideline defines",
-      "sha256": "4abc8a6f5515e23deb423b059f6ab70b245f65d7e6a14db14372cc8c1fe852d7",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3064",
-          "firstSix": "Clinically overt hormone No evidence fascia",
-          "sha256": "326e11076f4764c18d2e47aaed2b8be4b8006e08423330d5b7152d5b526829ca"
-        }
-      ]
     },
     "study/97s/sentence/771eb34d3063629f2d87@771eb34d3063629f2d8777f36a0fa872a7a9e4f4b793faa22796353b95345c9f": {
       "source": "Hazzard 8e",
@@ -520847,59 +520653,11 @@
         }
       ]
     },
-    "study/97s/row/787d8972d558574a60ca@84a91fb80291b284a8b3467b4f5b137905f32e7e4344d94dcea24342feee4277": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Early biochemical indications of vitamin D",
-      "sha256": "97ccb85fe56b0d57abe094a664b0c90cd014f3ec6c446d5ba42396214b82ad21",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "The risk of vitamin D toxicity",
-          "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
-        }
-      ]
-    },
     "study/97s/sentence/9624ebc8419718448f17@9624ebc8419718448f170de1589c5c60461ce963797d48203afd476d0e8c50c3": {
       "source": "Hazzard 8e",
       "locator": "p. 1530",
       "firstSix": "Daily dosages of prednisone as low",
       "sha256": "d3f1279fdef3185509daf3a08d953b6c35477462dace6b218eda3ecce7da3bf4"
-    },
-    "study/97s/row/3590f744fb69d3822d94@d8b911cd999ee93542b1894ccb0f572b987e9b233897cc88e4390c70501c295c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1531",
-      "firstSix": "TABLE 97-3 KEY POINTS IN THE",
-      "sha256": "f66cd75ea0a60e591045fca157546bfb5994828986562931cabf4666e62a5076",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1531",
-          "firstSix": "Typical regimens 20 mg once daily",
-          "sha256": "0f96f5103fce9f511824cc8dd404b9caf7d34d1a38264e2a9ec21d7032613f4b"
-        }
-      ]
-    },
-    "study/97s/sentence/4d8b66d7f9e1306720f4@4d8b66d7f9e1306720f4a8b1b35a2fcf21f0431e9d943b04c9224307ed241552": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "בבדיקות המעבדה קריאטינין3 mg/dL רמת סידן11.5",
-      "sha256": "f613b7643f0f5e8a9c81270492eac60a746321ac42437d02146cf806d40f340d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-          "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
-        },
-        {
-          "source": "subspecialty/2024a_paper.pdf",
-          "locator": "PDF p. 15",
-          "firstSix": "MULTIPLE MYELOMA",
-          "sha256": "534a6c990cf6413d788c58b4347e0a4a9d201bc806c5d78e25060918d44433b6"
-        }
-      ]
     },
     "study/97s/sentence/441de4aa15fca8750cc0@441de4aa15fca8750cc077f811ef8b57d3f464044e848553705191d88a28affb": {
       "source": "Hazzard 8e",
@@ -520918,26 +520676,6 @@
           "locator": "p. 1539",
           "firstSix": "Based on the minimal 25-hydroxyvitamin D",
           "sha256": "2a295b942bcdc12af89d24a8302541c850b658879180642c5758e885394d1ccd"
-        }
-      ]
-    },
-    "study/97s/sentence/6570ad6701735df04a09@6570ad6701735df04a0948d90e49d63d2d161447864d8ce08ae93beb3f6977d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1537",
-      "firstSix": "In older patients development or worsening",
-      "sha256": "efa2e5fdae7f1646f50c739430e710879963b486d5fd5f26ecbc945624513784",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1537",
-          "firstSix": "Some older patients with mild to",
-          "sha256": "94eb4722b365749bc7c8b6516663070ec604f79a4e1a7a936bba615fd2662f5a"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1537",
-          "firstSix": "Some patients with primary hyperparathyroidism may",
-          "sha256": "6fba91a67b3913b65cbb22410a9d9de05e74ae74ede181989231216f98027fb4"
         }
       ]
     },
@@ -520975,46 +520713,6 @@
       "firstSix": "In discussing the benefits and risks",
       "sha256": "3397e953d2c3fdd74e6987b3ecd5959043c11200702310ef6ee6a52a70a287a5"
     },
-    "study/97s/sentence/98ea4446ffca2b2f68f3@98ea4446ffca2b2f68f3e7b55e48ea501cf9e69f43af72f54890b4c254255361": {
-      "source": "Hazzard 8e",
-      "locator": "p. 588",
-      "firstSix": "In contrast the renin response to",
-      "sha256": "7734fba6851a726602c6646b7d0178957086e05a59c7b3530779404e0f30a6af",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 586",
-          "firstSix": "Moreover renal responsiveness to AVP may",
-          "sha256": "4ca7650fcd2aa14a3d21f487d47610e386bf7d50ada9adb3dab61e61b2061045"
-        }
-      ]
-    },
-    "study/97s/row/662cce9d1edf6a901741@2ce048ce48dc476f031631d915160a50345fbb52564ac3a8341ac2bec4890ffa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The geriatrician should also reinforce the",
-      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "The patient should seek medical evaluation",
-          "sha256": "932bb0d90a919f6680d778c0c97bfb3a926a276b35d007379ef3694115e229a1"
-        },
-        {
-          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-          "locator": "section: Rationale",
-          "firstSix": "Therefore patients with current or recent",
-          "sha256": "aa72d809d7013d8a4f337ea9fd8f1ec8e7083ebb92793ba3369d970333ec58a4"
-        }
-      ],
-      "conversions": [
-        {
-          "from": "101.5°F",
-          "to": "38.6 °C"
-        }
-      ]
-    },
     "study/97s/sentence/dae621d6003529954e5a@dae621d6003529954e5ad31ddf8c3f0bcac1b854fffa38659cff10ca6e390d16": {
       "source": "Hazzard 8e",
       "locator": "p. 1538",
@@ -521032,12 +520730,6 @@
       "locator": "p. 1539",
       "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
       "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
-    },
-    "study/97s/row/662cce9d1edf6a901741@26116062f578bd01e37ce3da481bc06df23bef57be35da32af2b917cab550858": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Table 8.Suggested glucocorticoid regimens in patients",
-      "sha256": "f4bf33ba7ce210eae86e617211d7a33330f947726fce280b63fde0be8afbb8ba"
     },
     "study/97s/sentence/639c05137226ab243fa9@639c05137226ab243fa942f8e00d78aa23bc5f60869552a4fa16da1507d87240": {
       "source": "guidelines/EndocrineSociety-2018-Bhasin-testosterone-guideline-fulltext.pdf",
@@ -521169,12 +520861,6 @@
         }
       ]
     },
-    "study/97s/row/258252fb1085e747349a@1d62dae5968183a039aa8c8264b8afe475e4f238874c7ef162670bda82869443": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1535",
-      "firstSix": "Patients treated with testosterone should have",
-      "sha256": "fd8666c6555804fabde2a47c066bced13ecda8cc0410e9c2a288efdec0139863"
-    },
     "study/97s/sentence/d1600c1c15a45c8553e9@d1600c1c15a45c8553e9ffa9767e53fc8dd8604c20bb56750052df07d3b2d4e8": {
       "source": "Hazzard 8e",
       "locator": "p. 1542",
@@ -521186,26 +520872,6 @@
       "locator": "p. 1538",
       "firstSix": "It is useful to search laboratory",
       "sha256": "9243e03072569e83af944768ddcc187deae4109ac8743d3d4b9e23669c19823d"
-    },
-    "study/97s/row/6ac272a0ad0e15621a9b@6ac272a0ad0e15621a9bcf254bd7ddd319afb8cb1579d77123a206d9ec8532b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "cancer 1 25 OH vitamin D-dependent",
-          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "Finally 24-hour urine calcium and creatinine",
-          "sha256": "4564b2b5d9e638d5b730e5e8f9c27c78b01a202ba3c9c918abd8da5a6b2430e1"
-        }
-      ]
     },
     "study/97s/sentence/48b603e9a92b9f3d1529@48b603e9a92b9f3d152946a9787172de1dc8431c4d4a20f5e88dc7a2a27cb7e9": {
       "source": "Hazzard 8e",
@@ -521224,40 +520890,6 @@
           "locator": "p. 1526",
           "firstSix": "The sole or primary manifestation of",
           "sha256": "5438b4efd83466af9bc43887a51fdac111d3e862c63765721811a76ec862ae1d"
-        }
-      ]
-    },
-    "study/97s/row/1beea4eab5d799442bef@1beea4eab5d799442befc8b2e6571c0f90463ca81ca71121ae1ab5e7c450d462": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1531",
-      "firstSix": "Compared to patients with secondary hypoadrenalism",
-      "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1531",
-          "firstSix": "Patients with secondary adrenal insufficiency due",
-          "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "For patients with primary adrenal insufficiency",
-          "sha256": "b7719cab273fe38f491018061351e3ba5724592cad2a6130b2369fe23b8905ed"
-        }
-      ]
-    },
-    "study/97s/row/43441ae8d6326c1dea19@214d4c6ef67acd3b390602dcc1e9d6c53521781210fdb0b63b09d4cf680cf88d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "For example a patient with adrenal",
-      "sha256": "84b2cc0bce757c883b953fff7796aa9733e5c062470591f0895bd31f61ad342f",
-      "also": [
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Initially hormonal evaluation",
-          "firstSix": "All guidelines recommend obtaining the plasma",
-          "sha256": "5a28e98de21344251b36faff09377d2756a673203b7aa0465848c7406c2b8986"
         }
       ]
     },
@@ -521443,26 +521075,6 @@
         }
       ]
     },
-    "study/97s/row/6a36a3426d19760c3859@2d156b995d2f3209a139913eb22c04c0646d073a20c8077b9479e7cfa75dcfb2": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Indeterminate adrenal masses: an individualized approach in a multidisciplinary team meeting",
-      "firstSix": "However in the ESE guideline growth",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "There is no consensus on follow-up",
-          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-        },
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Benign adrenal masses: homogeneous and ≤10 HU on unenhanced CT, irrespective of size",
-          "firstSix": "Evidence indicates that values of 10",
-          "sha256": "9825f26eef5ed59e98486269b551a5b06f4cbef327b09cff9c3d76456bb17994"
-        }
-      ]
-    },
     "study/97s/sentence/99152bc314c89257e8d5@99152bc314c89257e8d51e01a4adda4e349ae12a035ae407fd5ae0a5c35cea58": {
       "source": "Hazzard 8e",
       "locator": "p. 1539",
@@ -521517,40 +521129,6 @@
         }
       ]
     },
-    "study/97s/row/3cdb0c31e21008364cd4@57a1b5ed1e1807251627d8709e20158dc0e91aa30fe814744d44f5d9e4fd5ed3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with CKD stage 5 may",
-      "sha256": "022a6cc4be5c8066179384bba69bc28945ef2efb4a1752b089d11523db13a667",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "Older persons demonstrate numerous risk factors",
-          "sha256": "aa06d5a5e6c569b000e2d9cf144aa4bd6e596e542fbdba09f11ee00aa74bf827"
-        }
-      ]
-    },
-    "study/97s/row/0a279e206c8042aecbf7@0a279e206c8042aecbf71a65f01a219e10b908c52fa2ab1c7f730d6558efb255": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
-      "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3278",
-          "firstSix": "TABLE 422-2 Guidelines for Surgery in",
-          "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "In these patients monitoring should include",
-          "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
-        }
-      ]
-    },
     "study/97s/sentence/80495fb34f9a34ec0e34@80495fb34f9a34ec0e34d283c1f8eb3193b9846d1882c29eaaa077a1a684833a": {
       "source": "Hazzard 8e",
       "locator": "p. 1530",
@@ -521577,29 +521155,11 @@
       "firstSix": "Older persons demonstrate numerous risk factors",
       "sha256": "aa06d5a5e6c569b000e2d9cf144aa4bd6e596e542fbdba09f11ee00aa74bf827"
     },
-    "study/97s/row/5ebc2a38e8ffa7acdae9@db3c9be7f3c365224700f6c4408e31a2818aa17de77c5e9d666364bfd158d2ff": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Continue glucocorticoids in patients who remain",
-      "sha256": "a735126ba487d755e512e6a1bb99585e0b53fd2e25e29f8f1d22624a50535a20"
-    },
-    "study/97s/row/46b53ead658a4ceca088@caf8a6e43ec316453903024ed074c74d6198c7be4c9221b5fa3d1bbb8c2a9774": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1535",
-      "firstSix": "If symptomatic improvement does not occur",
-      "sha256": "a868457ba154f08771a4747cb8acb192d53dab2b5b679f4cf08edcb188f234b0"
-    },
     "study/97s/sentence/ecd7a6d2a027e63ea063@ecd7a6d2a027e63ea063181d8d0a3e6a24715531187dd8f010052a1b0ef64d6b": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
       "locator": "section: Rationale",
       "firstSix": "Therefore timely therapy is essential and",
       "sha256": "a6f6d3e91fb2ddf15d0cceadf6dee1d3aba41b098bf62c9e53d750876bb52f99"
-    },
-    "study/97s/row/258252fb1085e747349a@0542ac9850f0bf116dbd31364665532eda1ed8cf9d476c53ccb0f59ca37a9e11": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "Patients who develop erythrocytosis should be",
-      "sha256": "53b2b1686b602575ca6c5ed07959d82f5eb1c7c539eef71fba32b202ef102d41"
     },
     "study/97s/sentence/19e66d3e1d96134af2cf@19e66d3e1d96134af2cfe4ace8b6897efd71d31bae166ba574ebfb150e4fcd2b": {
       "source": "Harrison 22e",
@@ -521655,39 +521215,11 @@
         }
       ]
     },
-    "study/97s/row/e3863feffc7e8dbe4998@e3863feffc7e8dbe4998b238039cb3b0491ccf8c7e545f4dc6be7ed24ef3c653": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1538",
-          "firstSix": "cancer 1 25 OH vitamin D-dependent",
-          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
-        }
-      ]
-    },
     "study/97s/sentence/02e723f1da89495343a0@02e723f1da89495343a0458f35c9d9009bf519f57118f0d2535ce7c91963cdff": {
       "source": "Hazzard 8e",
       "locator": "p. 1538",
       "firstSix": "Treatment Management of older patients with",
       "sha256": "a27166e9afbb15517e63452cd01f16cb84b1f68adc9880faa62b55c8956a1587"
-    },
-    "study/97s/row/97f8b46a4b45791135ef@899df927714051114e9e44e2326600adb611dfe9d6676cbf044a29a113cb1841": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Individuals with gastrointestinal malabsorption require much",
-      "sha256": "b874a36f65cf9a2f281ad7d48405bf7048ba3d20039ac132545f50cbdefb0819",
-      "also": [
-        {
-          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-          "locator": "PDF p. 16",
-          "firstSix": "Adults with ongoing malabsorption may require",
-          "sha256": "19b4b68e6db7cc15f7b2997586e7dab6bc454f11c40da8c5c14e3d36f284dfe8"
-        }
-      ]
     },
     "study/97s/sentence/777591fb9a5b9ea978cb@777591fb9a5b9ea978cb195a98b6c3e4c4bf6718fe2a3aa2a7383b8c18168e6c": {
       "source": "Harrison 22e",
@@ -521733,51 +521265,11 @@
       "firstSix": "The clinical significance of mild abnormalities",
       "sha256": "a8d0fb0f4f2ee8abe5c33f453f1d7f16ce63331f4f50dcb0a74998a6d2d67988"
     },
-    "study/97s/row/f2340920e85537c42dc0@353dc275797d5f8dd528b6f886a9dcf93e718e5e8eac027e108337d45c6cbd29": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Older patients with mild to moderate",
-      "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1526",
-          "firstSix": "Vitamin D deficiency is defined by",
-          "sha256": "cac09733e5b61d837368659ab8c0ed1c7b846af4493c7ec1ef822d1860a89f28"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "Clinical manifestations Most patients with mild",
-          "sha256": "1a55306524d1ec60b8bb2b0b87108b6f8e4a1c869377ddbe7e58734a84657e28"
-        }
-      ]
-    },
     "study/97s/sentence/7c1de4326f84a764a61b@7c1de4326f84a764a61b9054a7951903a2ccec6ddde8ded2d595f4fccd0f9e02": {
       "source": "Hazzard 8e",
       "locator": "p. 1542",
       "firstSix": "Treatment Treatment is not needed for",
       "sha256": "b029d15ee9c2f230215edcde6f353b8db9d1d8761234b83b40e42e30c339ac9c"
-    },
-    "study/97s/row/54cd8b53dd5ee21db2f2@c78177f403e643f8c17d35ffda18aee792a27bb4aa2f211b3fb6a43a1869d32e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "Patients 65 years or older with",
-      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "Serum prolactin measurement should be repeated",
-          "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "Women and eugonadal men 65 years",
-          "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
-        }
-      ]
     },
     "study/97s/sentence/d78872a9663caeaa3ce4@d78872a9663caeaa3ce4a1a52bbed34a8afb0428dba04ba7f591e7ac4b7a5c10": {
       "source": "Hazzard 8e",
@@ -521790,20 +521282,6 @@
           "locator": "p. 1527",
           "firstSix": "TABLE 97-1 COMMON CAUSES OF HYPERPROLACTINEMIA",
           "sha256": "57b9a4b50fac17e547e46c834e7821285806076b3dfc9be270f683a77d4a44de"
-        }
-      ]
-    },
-    "study/97s/row/4ebbaa5a66a07bf330cf@4ebbaa5a66a07bf330cf166e3f5096c7a898f9f17b82aa20fa226bff9761bbd3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "Patients 65 years or older with",
-      "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "These patients should be referred to",
-          "sha256": "f3f6330401b9fd9667845ee8d2e12ea8de3535787f8505a4a797ecf94f6398d1"
         }
       ]
     },
@@ -521907,20 +521385,6 @@
         }
       ]
     },
-    "study/97s/row/be3c37b5e038e3c5fbc9@f12a65981d8fdaf412f0719822fc3087dd2746f93b3f8af937674f2dc956c668": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Initially hormonal evaluation",
-      "firstSix": "All guidelines recommend a clinical assessment",
-      "sha256": "438f08e5ec0e2f426b300a45a5d18647f7645dc14a7f6a1d4acbb8e79b291b70",
-      "also": [
-        {
-          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-          "locator": "section: Initially hormonal evaluation",
-          "firstSix": "A notable addition to the 2023",
-          "sha256": "f1c12f6e506e4db0b418b5b77ef0e913eb7ebba7e74ae12a7e32996f6a39d588"
-        }
-      ]
-    },
     "study/97s/sentence/cc430f6a8324e154e165@cc430f6a8324e154e165fbe41c6427595f68340c8bbeb1fef28bb1c208843018": {
       "source": "Harrison 22e",
       "locator": "p. 3314",
@@ -521940,34 +521404,6 @@
       "locator": "section: RESULTS",
       "firstSix": "No clinical trial evidence was found",
       "sha256": "5a9f7d7aca86235d2bc05f5253fba146a81b77a5db8f53a30358c9f668519a14"
-    },
-    "study/97s/row/662cce9d1edf6a901741@e1a7b228add9a1f3e2e01b53b62d83fe601c20e793bd484b3d08d4ba8bb11c8b": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Continue for 2-5 days until well",
-      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117",
-      "also": [
-        {
-          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-          "locator": "section: Rationale",
-          "firstSix": "Continue for 2-5 days until well",
-          "sha256": "aa45c84f205a7aa64488a3d6c1f7254a667375b7d21f0b2f77dc16c77c34f3ac"
-        }
-      ]
-    },
-    "study/97s/row/662cce9d1edf6a901741@27bec8926d5d97aed09a1a2d437c0cd45f27ddccfb13acf85045c31014fee318": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "The recommended stress dose of hydrocortisone",
-      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3069",
-          "firstSix": "These gener ally consist of doubling",
-          "sha256": "20f9b233d31d407e4beead36e21d3ad8006aff1b68627a8a0fdef3726696fc8c"
-        }
-      ]
     },
     "study/97s/sentence/270f11cd3d6034348d66@270f11cd3d6034348d66a368c1515ab979ce9ccf3c2d42e402b2260153f20cef": {
       "source": "guidelines/PMC4880116-Bornstein-2016-ES-primary-adrenal-insufficiency-guideline-fulltext-headed.md",
@@ -521995,12 +521431,6 @@
         }
       ]
     },
-    "study/97s/row/40fde84fcc874d4f75e3@19a19dd4b636c3c2115e732334e59b0138292ddec3821559f57a0f325f1dfb3a": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Regarding the criteria of benign adrenal",
-      "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
-    },
     "study/97s/sentence/de9ca2923e2a7230e000@de9ca2923e2a7230e0003a93b65b2d7685083d1144d041e1f9309bb993429da3": {
       "source": "guidelines/PubMed-40658480-Adler-2025-Endocrine-Society-primary-aldosteronism-guideline-abstract.txt",
       "locator": "section: RESULTS",
@@ -522019,49 +521449,17 @@
       "firstSix": "Because older patients are less likely",
       "sha256": "2c4e0b5e1e4185558dbd711b9cc7b6b217b4971ce5625a335d5e062dcb66d99f"
     },
-    "study/97s/row/6c1d68b74c14a6d08a1a@e702001b5bfffd9105c7e63d7cf9b2e5c16a529e998ed39b5ee9b6c405c6ed30": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Moderate and major stress If the",
-      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1",
-      "also": [
-        {
-          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-          "locator": "section: Rationale",
-          "firstSix": "If symptoms do not resolve or",
-          "sha256": "3bc1546f8cc3c586de6b5f267526ffcaecce1f0feb98fd81091e6accc24ac305"
-        }
-      ]
-    },
     "study/97s/sentence/c63aa47d5658e0145dcf@c63aa47d5658e0145dcf500e73f06df6480b8f623881e6c9f271534756a28228": {
       "source": "Hazzard 8e",
       "locator": "p. 1530",
       "firstSix": "In older patients being treated with",
       "sha256": "ce79716b71685812f359e540531aa972e2576b2648305f6c630d32798965c3cd"
     },
-    "study/97s/row/6c1d68b74c14a6d08a1a@8a164c91c6f7f3f12d35470867bd6ec5955b91dba4151547a1d97fabf8c1dcaa": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Moderate and major stress If the",
-      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
-    },
     "study/97s/sentence/374b07cc0a0196cc5376@374b07cc0a0196cc53766fa369be4c48412250edc2f1922a83909887fe193e6b": {
       "source": "Harrison 22e",
       "locator": "p. 3068",
       "firstSix": "Once adrenal insufficiency is confirmed measurement",
       "sha256": "4660ebe14bd34ffe921cb2a10074371e2f6c3c4b25265abb345946eb4f8a0df9"
-    },
-    "study/97s/row/6c1d68b74c14a6d08a1a@c539aea36d5bb3b17456eda0684734f3126743e65ac7968b95cfda0a8233b4e4": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "The duration and dose of the",
-      "sha256": "7251e58b07acc0e1cf7c8279890094d935b33908a4a98955f190273640c03a6e"
-    },
-    "study/97s/row/994e411703109e25260f@59263cb4c872247775c82347e7257c4b3bfb8ea2ffc9abfb1a8dfb73e6dbe1fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Alternatively severely vitamin D deficient patients",
-      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
     },
     "study/97s/sentence/b64876ecb95003f18bd9@b64876ecb95003f18bd92149d41bfcc6299c526a64568140c13b91f37b2678c9": {
       "source": "Hazzard 8e",
@@ -522083,38 +521481,6 @@
       "firstSix": "TABLE 97-2 MEDICATIONS ASSOCIATED WITH HYPERPROLACTINEMIA",
       "sha256": "c03b1bc9696c528b6c62462128c0efae6ff3e868f304284f851c388be8cb1287"
     },
-    "study/97s/row/7dc3bb65efdd14df8664@8a084418a53f1119a456222288cf016b3ecb317b677422f7615f5b0dacf9fb47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "Monitoring of prostate-specific antigen PSA and",
-      "sha256": "72495a54b7e3ec2ee8f75db61de3f81980972189df12b72c445e5b983cf8015a"
-    },
-    "study/97s/row/c65c62e051436f371925@2330ec6a6d11b56967da3f777313b76e9b9584f3b1243121d36ef34a4b3a7d50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Masses greater than 4 cm are",
-      "sha256": "6ab2a8f94e91e92ca7c743e8c8ebd8622ba0fbac25379880f7479535284a3d11",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3065",
-          "firstSix": "In adrenal masses with suspicious imaging",
-          "sha256": "668312080af03cc5df31ec6ccceae424f57825e36c69662b54fcda6c0e8610a8"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3064",
-          "firstSix": "after 3-6 months No further imaging",
-          "sha256": "9c677a8600c35553a6a24fa9e4f7b51a3cda620f3d6c19ac1d5980a4becab7ad"
-        }
-      ],
-      "conversions": [
-        {
-          "from": "40 mm",
-          "to": "4 cm"
-        }
-      ]
-    },
     "study/97s/sentence/3e6e59678eaea45c0113@3e6e59678eaea45c0113a10c2d743679d1cc56604e98ee5e3567bf44bd0aeb4e": {
       "source": "guidelines/PubMed-29562364-Bhasin-2018-ES-testosterone-guideline-abstract.txt",
       "locator": "section: CONCLUSIONS",
@@ -522126,26 +521492,6 @@
           "locator": "p. 1534",
           "firstSix": "Testosterone should be used with caution",
           "sha256": "1fdce0b9ed09bd382a9ef93854452dc0417ffdfec7b108fc4b72374edabe643f"
-        }
-      ]
-    },
-    "study/97s/row/7dc3bb65efdd14df8664@7fb3debff5a37d2e1592c853ed05970ae924beacd736ec1cd9d399196352bca1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "Monitoring of prostate-specific antigen PSA and",
-      "sha256": "72495a54b7e3ec2ee8f75db61de3f81980972189df12b72c445e5b983cf8015a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1536",
-          "firstSix": "In men who desire prostate cancer",
-          "sha256": "e2e2128af2abc5c792acbf326dfffe56961c9d99ef9d5e38206e15483fae60e4"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1536",
-          "firstSix": "In men younger than 70 years",
-          "sha256": "c0c79d3497f89828f18689751088649014d11f578d7565d566589dfa59a63734"
         }
       ]
     },
@@ -522221,26 +521567,6 @@
       "firstSix": "Compared to patients with secondary hypoadrenalism",
       "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a"
     },
-    "study/97s/row/8dcfe6c87d311e69f310@8dcfe6c87d311e69f310f421862a8b19d302a438d7b02ddd9f973bf52434b33b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "Primary Hyperparathyroidism Background Primary hyperparathyroidism is",
-      "sha256": "2bee63ad193e9438991cc773cb9d2bcbec3d00c2c91432bce3ffa1ab6208117c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1536",
-          "firstSix": "The etiology of primary hyperparathyroidism is",
-          "sha256": "679969c08fd1e5b2eb7b5cefc8d705d9aca58d8a1678dcf54061a317f64ca48c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1536",
-          "firstSix": "Primary hyperparathyroidism is the most common",
-          "sha256": "565692528be64767c84876543006251517906f968530aa7fdb4577904c23ffa8"
-        }
-      ]
-    },
     "study/97s/sentence/885b7db1843fc55571a0@885b7db1843fc55571a00f8f47f786b8609e2a4852296c63334f42f3d26c0b6c": {
       "source": "Hazzard 8e",
       "locator": "p. 1528",
@@ -522252,20 +521578,6 @@
       "locator": "section: RESULTS",
       "firstSix": "In individuals receiving MRA therapy we",
       "sha256": "d077b598a76abddb44c31e558f84e64813ca2acd8556e992276eafa72adf2380"
-    },
-    "study/97s/row/54cd8b53dd5ee21db2f2@51d638153a0177d9d8076ed7f9116527b3c5da595107169dad601cfb516afbcc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "Mild hyperprolactinemia rarely causes hypogonadotropic hypogonadism",
-      "sha256": "93d13847b79ce48c683a1f973331bd218d8616ed931b3fd5861c8896019ff329",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1534",
-          "firstSix": "Serum luteinizing hormone LH and folliclestimulating",
-          "sha256": "c4b3c384c50769ff4d7c1d3fd862c81b1f63204140d55ef86054f1e6508f1250"
-        }
-      ]
     },
     "study/97s/sentence/fd14b3e467665b39587a@fd14b3e467665b39587a2acc2b5a9185c6f3a932aef7e2a7acf58fa39ee17613": {
       "source": "Hazzard 8e",
@@ -522327,12 +521639,6 @@
       "firstSix": "Therefore it is crucial to repeat",
       "sha256": "d5521da3ce9137aec5a744ae6cbfd17bd69de4cab775c305e0f80fac7f6954af"
     },
-    "study/97s/row/0647db9a9f6a7f102592@985bbe08375b250c8b8abb561591a77234a716e16478a8fcd313f701b07cca7d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "There is no consensus on follow-up",
-      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
-    },
     "study/97s/sentence/af5cb7272f6098157a1b@af5cb7272f6098157a1bdd63863cb67cabd7f4f028dba505eab9dfdc4437f779": {
       "source": "Hazzard 8e",
       "locator": "p. 1526",
@@ -522379,46 +521685,6 @@
         }
       ]
     },
-    "study/97s/row/83b5470335a70628184d@83b5470335a70628184d72d1d43cb884ee61d7d5e2bca8072d0870e8010a89a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "In contrast to primary hyperparathyroidism serum",
-      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
-    },
-    "study/97s/row/994e411703109e25260f@30ba52d7a58d0ba0913d32b5a23d9a53f6e1750d721481593ca42d08968e35b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with severe vitamin D deficiency",
-      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "Alternatively severely vitamin D deficient patients",
-          "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "with secondary hyperparathyroidism may have cramps",
-          "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb"
-        }
-      ]
-    },
-    "study/97s/row/d1394c5dc98bdb770138@d1394c5dc98bdb7701385e85d6bcf48213797f62cf30de6449b840918cad7a5b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "Virtually all patients 65 years or",
-      "sha256": "58b5982fa1d4b9d68c489b759d319e6cd959a68780527dc80db20438436c87b1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "These patients should be referred to",
-          "sha256": "eadebada4cfeed1a08c0b928a1f4016f9b952e27beaea4184425d52885f81752"
-        }
-      ]
-    },
     "study/97s/sentence/fec246da176c2e362875@fec246da176c2e362875f7c431e9df34c1120988d4cf31892e98f0648cc52661": {
       "source": "Hazzard 8e",
       "locator": "p. 1535",
@@ -522438,12 +521704,6 @@
           "sha256": "d5a0a4a61de18e835f32f3e7deb3769c50edc9feeadc90ff354aa59eef565c7c"
         }
       ]
-    },
-    "study/97s/row/8925fefd65cf96265479@0f24a27744116de0676a2bed8b9e45e10a921f6551c5ce89d16f1ac7cab54e8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1531",
-      "firstSix": "Patients with long-standing primary adrenal insufficiency",
-      "sha256": "9f7ecef0000046941aefa78d472d70973ae330b25fefe89f86dd765cfff166c8"
     },
     "study/97s/sentence/4ab76906135789dde7ae@4ab76906135789dde7ae7cab44a9a47d78463294bce75d9fb18f258dccfa8219": {
       "source": "Hazzard 8e",
@@ -522490,12 +521750,6 @@
       "locator": "p. 1533",
       "firstSix": "The only medication that must be",
       "sha256": "4b13a8b64024a124838e2c86dd2f58587c45eb044e40ccd3cfb26059884f190e"
-    },
-    "study/97s/sentence/f9d91a2884caea3a1b49@f9d91a2884caea3a1b49168f90ac874cc7e4154a4112fe66be73fda4fea54d52": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The geriatrician should also reinforce the",
-      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
     },
     "study/97s/sentence/de2643fc52dacb646b77@de2643fc52dacb646b7770ef66acbbafa899d1a4e257fee7faf219e6d08861ad": {
       "source": "Hazzard 8e",
@@ -522585,23 +521839,11 @@
       "firstSix": "The most common causes of chronic",
       "sha256": "cdf3280da6bd4ac4181064f00708b23d930e203aec47f223893b8b47f9d097d6"
     },
-    "study/97s/row/46b53ead658a4ceca088@9f1a21454ba263806fcd7b0f85e1674ee15b0fec9428d225633e0d08509cb76d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1535",
-      "firstSix": "Change in symptoms and signs of",
-      "sha256": "f155e900f06dd47c75f62efef4b06dc1499f70da604f4b64295ada7edc81b166"
-    },
     "study/97s/sentence/bcb8524b50bd4782510e@bcb8524b50bd4782510e256169a71efd99f250e0e4a3759ef6db5e5e94e076d9": {
       "source": "Hazzard 8e",
       "locator": "p. 776",
       "firstSix": "It is also contraindicated in Paget",
       "sha256": "0717b8ea9390a9a6932374478c7750da9abbb333d917797b18f71440af5e4682"
-    },
-    "study/97s/row/bddaa0f70a2e6244157e@bddaa0f70a2e6244157e426af47b0596f9c578025871d6bfc82e52b3078debd1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
-      "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
     },
     "study/97s/sentence/1246108825183038efca@1246108825183038efcadbcf961235b2db6012b713486eb652297ee1dfcd01fd": {
       "source": "guidelines/PubMed-38828931-Demay-2024-ES-vitamin-D-prevention-guideline-abstract.txt",
@@ -522649,34 +521891,6 @@
       "firstSix": "Corrected serum total calcium should be",
       "sha256": "6a0a560a0d4fa002f2b89c4b955491b34e124a2a03aeb931693a6993dd0571dc"
     },
-    "study/97s/row/54cd8b53dd5ee21db2f2@3b334dbacec4c13baf0a8dfc430f89542a9914977e25d42951070d472dce6d60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1528",
-      "firstSix": "The patient's medication list should be",
-      "sha256": "6835d87dcecedd16732edce71bd16674d45aa6d84e5bf9c559cd3e94e6be0643",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1528",
-          "firstSix": "Patients 65 years or older with",
-          "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7"
-        }
-      ]
-    },
-    "study/97s/row/1a0897869cff9ea0a519@1976b97f0993cfb5788156511fded1ca9490ed1d76268953d812562a81be784d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1529",
-      "firstSix": "The most common causes of chronic",
-      "sha256": "cdf3280da6bd4ac4181064f00708b23d930e203aec47f223893b8b47f9d097d6",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1529",
-          "firstSix": "Evaluation and management The most common",
-          "sha256": "88ee0c40bcedfa4a226fe200fc762af29ccef2bd2e0c7a407a9a944b57903374"
-        }
-      ]
-    },
     "study/97s/row/9784508ae999104ac03b@9784508ae999104ac03b17a51b237f689d394ce19e672e101a4b108c95f1685e": {
       "source": "Hazzard 8e",
       "locator": "p. 1530",
@@ -522721,20 +521935,6 @@
       "firstSix": "The most common secretory adrenal incidentalomas",
       "sha256": "335b2e87e505c31e99d6070e1673ed802b28249bb0cc82a824f8a4d703a44136"
     },
-    "study/97s/sentence/ddb630ac33f24524ed25@ddb630ac33f24524ed2548b6828b34b08901a4bf4bf9113b47a4f74ae1b01d40": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "In contrast to primary hyperparathyroidism serum",
-      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1536",
-          "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
-          "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
-        }
-      ]
-    },
     "study/97s/sentence/7b321e811b8999bc6db5@7b321e811b8999bc6db52f36e020acd3f6edfc794e850fce35d43c07ea9011be": {
       "source": "Hazzard 8e",
       "locator": "p. 1526",
@@ -522760,26 +521960,6 @@
       "locator": "p. 1529",
       "firstSix": "ADH is regulated by small changes",
       "sha256": "c442d6222b9c82cd9465d89ddc0ade7cd692a851c0f110c6784462d0911fdbd3"
-    },
-    "study/97s/row/787d8972d558574a60ca@13059328f546cac62c94591c0f830b00d73452a24fc0212a8e5fcf39e872805b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "The first indication of over-treatment with",
-      "sha256": "f4d267b2b11f488882d77d013120f2aacf62b263a71fcea609f5244b6ef80ebf",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "Early biochemical indications of vitamin D",
-          "sha256": "97ccb85fe56b0d57abe094a664b0c90cd014f3ec6c446d5ba42396214b82ad21"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1540",
-          "firstSix": "The risk of vitamin D toxicity",
-          "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
-        }
-      ]
     },
     "study/97s/sentence/f450ecbda0ca85ea3243@f450ecbda0ca85ea32437274f5cab9b79297360bc91fd4e2d2a3c3f74ff33e17": {
       "source": "Harrison 22e",
@@ -522812,12 +521992,6 @@
       "locator": "p. 3057",
       "firstSix": "These tests may include increased 24-h",
       "sha256": "094ea1c716e74320b9b58c227c216f2dc41b334ee7ff2178be6033df3e5da2fd"
-    },
-    "study/97s/row/f2340920e85537c42dc0@71620cc8b5062afea6a5f796257ab648bc7be70fba81a906525cd6dd84643cd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Clinical manifestations Most patients with mild",
-      "sha256": "1a55306524d1ec60b8bb2b0b87108b6f8e4a1c869377ddbe7e58734a84657e28"
     },
     "study/97s/sentence/23656a620018b6016c42@23656a620018b6016c42341ebc4f869e512d3b0ffcf78cffddc642648a8056da": {
       "source": "Hazzard 8e",
@@ -522876,20 +522050,6 @@
       "locator": "p. 1528",
       "firstSix": "Evaluation and management The key factors",
       "sha256": "c98ee7d96c546e5c8bbfd1f3771a07491ecf5476e6c5e9d61db63302a1028b85"
-    },
-    "study/97s/row/994e411703109e25260f@edc4cb3f206cd8d4d108c5dc49b6db04ae512b2c67ab3113ca2c508c34ab7d13": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "with secondary hyperparathyroidism may have cramps",
-      "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1539",
-          "firstSix": "Patients with chronic severe vitamin D",
-          "sha256": "0a75b1c7575bc508ca37a54c227e7910e3658df3c642099e75b3119c79303cf4"
-        }
-      ]
     },
     "study/97s/sentence/ccc076119561e8d321d0@ccc076119561e8d321d0eecee6dab178f9efc783452a98318367b624db739cf3": {
       "source": "Hazzard 8e",
@@ -523023,21 +522183,67 @@
       "firstSix": "Testosterone should be used with caution",
       "sha256": "1fdce0b9ed09bd382a9ef93854452dc0417ffdfec7b108fc4b72374edabe643f"
     },
-    "study/97s/row/3590f744fb69d3822d94@d42983e7ae6f248e8aa39961121ab554fc5bb9ea074dd727518ffa54e89e3dc6": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "In patients using other glucocorticoid formulations",
-      "sha256": "1b9d9a6466218d07c9b7d89a4bcc5b796c51f198dfa0be5c95f59b70703109e5",
+    "study/97s/row/3dfb74e97ed4a2fe4f72@19a59bce818860e13e8d92046ee6441f379c00b8002f22a4461fbdad7417a307": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Low radiodensity due to fat content",
+      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257",
       "also": [
         {
-          "source": "Harrison 22e",
-          "locator": "p. 3069",
-          "firstSix": "There are no well established dose",
-          "sha256": "9f7ac4ee948e2c010f62d334ebd6f0fd6e97ea117c4bd5bee10c1ffca102fd0d"
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "Regarding the criteria of benign adrenal",
+          "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "There is no consensus on follow-up",
+          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
         }
       ]
     },
-    "study/97s/row/258252fb1085e747349a@ec503523a76295ff81f522cf8ced4a8e60b2dde58b9a4f7ff6f0e589a8ae5569": {
+    "study/97s/row/45dec162dea3feff1f57@2e124067d36809e8a041fd997ef157eac2a69544774e27970a5d24183d9664d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "20 mg daily higher dosages may",
+      "sha256": "95da69ebfa1288a9e3bdf2308110449d17dcab78aa9dbfce459aaca1c15f2794",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1530",
+          "firstSix": "The most suggestive symptoms of Cushing",
+          "sha256": "e442e935e87b145d11446979830a090ab9661c4f4821a8d81845860ec7417d4e"
+        }
+      ]
+    },
+    "study/97s/row/45dec162dea3feff1f57@ce980725cc4da56003529dcdbef9da8d0c9f9d59045f3275dc9cba1d3177d528": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "A late dose may cause insomnia",
+      "sha256": "1f43f44b267d38cb1aee74c966740f82302ae3a1ae43d433cb5678aab7405e4c"
+    },
+    "study/97s/row/c6a12f19d1ed61c42bd3@808ea917d23119c3e39ec9b106db537704dd7df65f321d95f3f2ef6d608dfecb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Adrenal incidentalomas of higher density must",
+      "sha256": "35de989434a957c68b41dee2fe739c1a511a452912f441cf70abbfe11232fc15",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3064",
+          "firstSix": "after 6-12 months e 1 mg-DST",
+          "sha256": "baedf139374115d8c077a74a85ff3b66b5de89d6a04cf3a53d7b342d842d3ade"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1533",
+          "firstSix": "Screening for pheochromocytoma is done by",
+          "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58"
+        }
+      ]
+    },
+    "study/97s/row/642d63e3594e56d887d7@914f54f133338811b941ed6d65894f311f6b488102dac7ba7d2d1d68bc6a12fd": {
       "source": "Hazzard 8e",
       "locator": "p. 1535",
       "firstSix": "If a hematocrit greater than 54",
@@ -523051,57 +522257,225 @@
         }
       ]
     },
-    "study/97s/row/5ebc2a38e8ffa7acdae9@3b2fba3c2e21dadc2b87d938cb65d351dbecef19f6333498e251719f2c7573dc": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Continue increased dose in patients who",
-      "sha256": "d1fb8e3b3194e7d995ba1e54a02e6d807045b7d0c761bc3cee969f6aaab624f6"
-    },
-    "study/97s/row/f2340920e85537c42dc0@a9d625c7221b63c7e31acefc2ec0e293edb928b6432b5c4fb867ca68e50b8295": {
+    "study/97s/row/4833cca9318dcd87988a@c7fca9505d6feab1f926c9964744000e95f5c9c2d2a5de563a05165196b518b5": {
       "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Older patients with mild to moderate",
-      "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040"
+      "locator": "p. 1536",
+      "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
+      "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
     },
-    "study/97s/row/994e411703109e25260f@7b207498b45d7bce6d4e5f12f57281199c4e3ea06015792621a92d73c07cfd97": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with severe vitamin D deficiency",
-      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f"
-    },
-    "study/97s/row/6a36a3426d19760c3859@16ee4f220f417fa950a5684db7448b3b2a99b230e7371204fa69a5d0c829c1c9": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: Indeterminate adrenal masses: an individualized approach in a multidisciplinary team meeting",
-      "firstSix": "Surgical treatment is considered if the",
-      "sha256": "7f6656ca4ba750668ef9a4faa288a29799c67c87dfcee5fe1d119d613866d77b"
-    },
-    "study/97s/row/662cce9d1edf6a901741@90b0755921ddaf9edd091441cdb338fa88987f676a5e8937ef1cfd94857a6745": {
+    "study/97s/row/228b56f8679de6a50329@36a724f68cfbf630b7281083d597b332e538a7a4e748ecb25932441cfb34f38d": {
       "source": "Hazzard 8e",
       "locator": "p. 1532",
-      "firstSix": "The management of sick days is",
-      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858",
+      "firstSix": "Finally there is controversy about the",
+      "sha256": "74b7a1371fe0205bb27c521327250c21ac3468a44c33c5110adf9d5be4598d13",
       "also": [
         {
-          "source": "Hazzard 8e",
-          "locator": "p. 1532",
-          "firstSix": "The geriatrician should also reinforce the",
-          "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Initially hormonal evaluation",
+          "firstSix": "A notable addition to the 2023",
+          "sha256": "f1c12f6e506e4db0b418b5b77ef0e913eb7ebba7e74ae12a7e32996f6a39d588"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3063",
+          "firstSix": "Cortisol excess is the most observed",
+          "sha256": "1a54af3269247bf663613854ade2930abd99551ba517a5489806b7651acdda9f"
         }
       ]
     },
-    "study/97s/row/40fde84fcc874d4f75e3@e2def0e605f0bbc3929a10d60d6898fe06de41eb3761625269904d6678bc73a3": {
+    "study/97s/sentence/8b02d663289f4ee54e9a@8b02d663289f4ee54e9a5c561b6f6df4da374c021ac388a055c72258b7107c72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "The most common cause of primary",
+      "sha256": "94b780f98c0e21b1269db3d350135f6f463e2db7cc243b818ff6884d0a7cd212",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Primary adrenal insufficiency due to tuberculosis",
+          "sha256": "fde4518f91b713ef95a9677ef4e0e83ff2d10f999891dffe52a5f604919c73b3"
+        }
+      ]
+    },
+    "study/97s/row/3dfb74e97ed4a2fe4f72@60531836d53b15c7cffc1ff424ca39ce41d83222551bafcce3557fa9a8a8c504": {
       "source": "Hazzard 8e",
       "locator": "p. 1532",
       "firstSix": "There is no consensus on follow-up",
       "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
     },
-    "study/97s/row/be3c37b5e038e3c5fbc9@f3a72ab45e6559f320fc441d5b645620e62a92bc014e5c47165fdf42fc5f9d19": {
+    "study/97s/row/e27655b1957f4ea5905b@e27655b1957f4ea5905b00e962e2b8970780ef9e9e3624934fe55e8207d95686": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The patient should take 100 mg",
+      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Give hydrocortisone 100 mg IM Sick",
+          "sha256": "9f0d022d6cc507f822ced076fe4e32718e6c04f7b072ce7546fd04856b1a947b"
+        },
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Rationale",
+          "firstSix": "For patients with persistent vomiting or",
+          "sha256": "56d1915d26e79dfcaa3784f30dc009061982bbb68e5f19ab2d4032ae820272d4"
+        }
+      ]
+    },
+    "study/97s/row/2bfce78faae101f30c2f@2bfce78faae101f30c2fe3e8c93f638e52a611fb413865973669927d02e40e59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The patient should take 100 mg",
+      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Give hydrocortisone 100 mg IM Sick",
+          "sha256": "9f0d022d6cc507f822ced076fe4e32718e6c04f7b072ce7546fd04856b1a947b"
+        },
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Rationale",
+          "firstSix": "For patients with persistent vomiting or",
+          "sha256": "56d1915d26e79dfcaa3784f30dc009061982bbb68e5f19ab2d4032ae820272d4"
+        }
+      ]
+    },
+    "study/97s/row/b148060c837ae863b556@b148060c837ae863b556bf23671cb26a628dcff6d5f215cf80e1be2e72453e4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "On the other hand primary hypoadrenalism",
+      "sha256": "e75c807bb025b261e79bb4286bb7aa23386d03c5ee60e5eae8a62abfcb78fd1f"
+    },
+    "study/97s/row/228b56f8679de6a50329@80cdeebc60435ee7c6eddd154110181e031c884e9b7062e843eb46e366ebea3c": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Terminology: mild autonomous cortisol secretion",
+      "firstSix": "Therefore the 2023 ESE guideline defines",
+      "sha256": "4abc8a6f5515e23deb423b059f6ab70b245f65d7e6a14db14372cc8c1fe852d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3064",
+          "firstSix": "Clinically overt hormone No evidence fascia",
+          "sha256": "326e11076f4764c18d2e47aaed2b8be4b8006e08423330d5b7152d5b526829ca"
+        }
+      ]
+    },
+    "study/97s/row/fd34c200fba073a3fca4@7cc7b6c64814e54fb3969926c832c6435d45ef71dce70717193f29436f9a9e0f": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Indeterminate adrenal masses: an individualized approach in a multidisciplinary team meeting",
+      "firstSix": "Surgical treatment is considered if the",
+      "sha256": "7f6656ca4ba750668ef9a4faa288a29799c67c87dfcee5fe1d119d613866d77b"
+    },
+    "study/97s/row/9591565478bf584f342a@84a91fb80291b284a8b3467b4f5b137905f32e7e4344d94dcea24342feee4277": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Early biochemical indications of vitamin D",
+      "sha256": "97ccb85fe56b0d57abe094a664b0c90cd014f3ec6c446d5ba42396214b82ad21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "The risk of vitamin D toxicity",
+          "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
+        }
+      ]
+    },
+    "study/97s/row/45dec162dea3feff1f57@d8b911cd999ee93542b1894ccb0f572b987e9b233897cc88e4390c70501c295c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "TABLE 97-3 KEY POINTS IN THE",
+      "sha256": "f66cd75ea0a60e591045fca157546bfb5994828986562931cabf4666e62a5076",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Typical regimens 20 mg once daily",
+          "sha256": "0f96f5103fce9f511824cc8dd404b9caf7d34d1a38264e2a9ec21d7032613f4b"
+        }
+      ]
+    },
+    "study/97s/row/3dfb74e97ed4a2fe4f72@bd3803512d77c9045b32cea6cc66fc2437f5bf4d37a3118787b7054ef631f3c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "There is no consensus on follow-up",
+      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+    },
+    "study/97s/row/228b56f8679de6a50329@475d2ac9e9975a16903b1d26ffae3c191e9aa610bc279652b5d50a95f13c21aa": {
       "source": "Hazzard 8e",
       "locator": "p. 1532",
       "firstSix": "Finally there is controversy about the",
       "sha256": "74b7a1371fe0205bb27c521327250c21ac3468a44c33c5110adf9d5be4598d13"
     },
-    "study/97s/row/c65c62e051436f371925@6dc733b3fbab1d7d998a673d45613855f9f4eb2e8eef52877ef480561cd99425": {
+    "study/97s/sentence/8ee413e662f6f2aa2bbd@8ee413e662f6f2aa2bbd5203940763310c3635470ffe23b2d7c36a7c26758ba0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "In contrast the renin response to",
+      "sha256": "7734fba6851a726602c6646b7d0178957086e05a59c7b3530779404e0f30a6af",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "Moreover renal responsiveness to AVP may",
+          "sha256": "4ca7650fcd2aa14a3d21f487d47610e386bf7d50ada9adb3dab61e61b2061045"
+        }
+      ]
+    },
+    "study/97s/row/f17a8631dd019f128fc6@de2d55e25b7f497168bece8e52d638ebdaaea23a6c2e2a6d4f969e95f6aa4011": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "The patient should seek medical evaluation",
+          "sha256": "932bb0d90a919f6680d778c0c97bfb3a926a276b35d007379ef3694115e229a1"
+        },
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Rationale",
+          "firstSix": "Therefore patients with current or recent",
+          "sha256": "aa72d809d7013d8a4f337ea9fd8f1ec8e7083ebb92793ba3369d970333ec58a4"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "101.5°F",
+          "to": "38.6 °C"
+        }
+      ]
+    },
+    "study/97s/row/97a79f7030c28350a8ca@26116062f578bd01e37ce3da481bc06df23bef57be35da32af2b917cab550858": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "Table 8.Suggested glucocorticoid regimens in patients",
+      "sha256": "f4bf33ba7ce210eae86e617211d7a33330f947726fce280b63fde0be8afbb8ba"
+    },
+    "study/97s/row/642d63e3594e56d887d7@1d62dae5968183a039aa8c8264b8afe475e4f238874c7ef162670bda82869443": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1535",
+      "firstSix": "Patients treated with testosterone should have",
+      "sha256": "fd8666c6555804fabde2a47c066bced13ecda8cc0410e9c2a288efdec0139863"
+    },
+    "study/97s/row/527b005e646cffdadaf4@214d4c6ef67acd3b390602dcc1e9d6c53521781210fdb0b63b09d4cf680cf88d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "For example a patient with adrenal",
+      "sha256": "84b2cc0bce757c883b953fff7796aa9733e5c062470591f0895bd31f61ad342f",
+      "also": [
+        {
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Initially hormonal evaluation",
+          "firstSix": "All guidelines recommend obtaining the plasma",
+          "sha256": "5a28e98de21344251b36faff09377d2756a673203b7aa0465848c7406c2b8986"
+        }
+      ]
+    },
+    "study/97s/row/164f8d6d0b0a5917904c@63a88ef6ccfbc8c13e808f307a3fcd0808c3bb47fe694c387e07434c0964cba0": {
       "source": "Harrison 22e",
       "locator": "p. 3065",
       "firstSix": "In adrenal masses with suspicious imaging",
@@ -523115,19 +522489,739 @@
         }
       ]
     },
-    "study/97s/row/1a0897869cff9ea0a519@e929eda035f626f73eed2f709ab6cc27e8ad34a169107444781feee54df3010e": {
+    "study/97s/row/fd34c200fba073a3fca4@2d156b995d2f3209a139913eb22c04c0646d073a20c8077b9479e7cfa75dcfb2": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Indeterminate adrenal masses: an individualized approach in a multidisciplinary team meeting",
+      "firstSix": "However in the ESE guideline growth",
+      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "There is no consensus on follow-up",
+          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+        },
+        {
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Benign adrenal masses: homogeneous and ≤10 HU on unenhanced CT, irrespective of size",
+          "firstSix": "Evidence indicates that values of 10",
+          "sha256": "9825f26eef5ed59e98486269b551a5b06f4cbef327b09cff9c3d76456bb17994"
+        }
+      ]
+    },
+    "study/97s/row/e3a71c93fb79485df42e@57a1b5ed1e1807251627d8709e20158dc0e91aa30fe814744d44f5d9e4fd5ed3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Patients with CKD stage 5 may",
+      "sha256": "022a6cc4be5c8066179384bba69bc28945ef2efb4a1752b089d11523db13a667",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Older persons demonstrate numerous risk factors",
+          "sha256": "aa06d5a5e6c569b000e2d9cf144aa4bd6e596e542fbdba09f11ee00aa74bf827"
+        }
+      ]
+    },
+    "study/97s/row/db3c9be7f3c365224700@db3c9be7f3c365224700f6c4408e31a2818aa17de77c5e9d666364bfd158d2ff": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "Continue glucocorticoids in patients who remain",
+      "sha256": "a735126ba487d755e512e6a1bb99585e0b53fd2e25e29f8f1d22624a50535a20"
+    },
+    "study/97s/row/2820dc4db0b1904c06ef@caf8a6e43ec316453903024ed074c74d6198c7be4c9221b5fa3d1bbb8c2a9774": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1535",
+      "firstSix": "If symptomatic improvement does not occur",
+      "sha256": "a868457ba154f08771a4747cb8acb192d53dab2b5b679f4cf08edcb188f234b0"
+    },
+    "study/97s/row/642d63e3594e56d887d7@0542ac9850f0bf116dbd31364665532eda1ed8cf9d476c53ccb0f59ca37a9e11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Patients who develop erythrocytosis should be",
+      "sha256": "53b2b1686b602575ca6c5ed07959d82f5eb1c7c539eef71fba32b202ef102d41"
+    },
+    "study/97s/row/5339da2c8669479a5007@1869ecf77b2290f3ed822d670739f5c49d40cfce7891732956d4af90c44620e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        }
+      ]
+    },
+    "study/97s/row/c923d548dfd5c08c89cf@899df927714051114e9e44e2326600adb611dfe9d6676cbf044a29a113cb1841": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Individuals with gastrointestinal malabsorption require much",
+      "sha256": "b874a36f65cf9a2f281ad7d48405bf7048ba3d20039ac132545f50cbdefb0819",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Adults with ongoing malabsorption may require",
+          "sha256": "19b4b68e6db7cc15f7b2997586e7dab6bc454f11c40da8c5c14e3d36f284dfe8"
+        }
+      ]
+    },
+    "study/97s/row/4d08c20b25c85a76a3c0@353dc275797d5f8dd528b6f886a9dcf93e718e5e8eac027e108337d45c6cbd29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Older patients with mild to moderate",
+      "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1526",
+          "firstSix": "Vitamin D deficiency is defined by",
+          "sha256": "cac09733e5b61d837368659ab8c0ed1c7b846af4493c7ec1ef822d1860a89f28"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Clinical manifestations Most patients with mild",
+          "sha256": "1a55306524d1ec60b8bb2b0b87108b6f8e4a1c869377ddbe7e58734a84657e28"
+        }
+      ]
+    },
+    "study/97s/row/7db2dc1170c65da218d6@cec94bbb40c131af742f2f527544ef0569c20aed369227fb715d69eba30d6795": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Serum prolactin measurement should be repeated",
+          "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Women and eugonadal men 65 years",
+          "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
+        }
+      ]
+    },
+    "study/97s/row/55f40f83aec9c2ca090b@322800a32e213dff68f3da0134759df2e7527809fa097c6d2b8ceb2f7f49afca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "These patients should be referred to",
+          "sha256": "f3f6330401b9fd9667845ee8d2e12ea8de3535787f8505a4a797ecf94f6398d1"
+        }
+      ]
+    },
+    "study/97s/row/228b56f8679de6a50329@f12a65981d8fdaf412f0719822fc3087dd2746f93b3f8af937674f2dc956c668": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Initially hormonal evaluation",
+      "firstSix": "All guidelines recommend a clinical assessment",
+      "sha256": "438f08e5ec0e2f426b300a45a5d18647f7645dc14a7f6a1d4acbb8e79b291b70",
+      "also": [
+        {
+          "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+          "locator": "section: Initially hormonal evaluation",
+          "firstSix": "A notable addition to the 2023",
+          "sha256": "f1c12f6e506e4db0b418b5b77ef0e913eb7ebba7e74ae12a7e32996f6a39d588"
+        }
+      ]
+    },
+    "study/97s/row/97a79f7030c28350a8ca@e1a7b228add9a1f3e2e01b53b62d83fe601c20e793bd484b3d08d4ba8bb11c8b": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "Continue for 2-5 days until well",
+      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Rationale",
+          "firstSix": "Continue for 2-5 days until well",
+          "sha256": "aa45c84f205a7aa64488a3d6c1f7254a667375b7d21f0b2f77dc16c77c34f3ac"
+        }
+      ]
+    },
+    "study/97s/row/f17a8631dd019f128fc6@27bec8926d5d97aed09a1a2d437c0cd45f27ddccfb13acf85045c31014fee318": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "The recommended stress dose of hydrocortisone",
+      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3069",
+          "firstSix": "These gener ally consist of doubling",
+          "sha256": "20f9b233d31d407e4beead36e21d3ad8006aff1b68627a8a0fdef3726696fc8c"
+        }
+      ]
+    },
+    "study/97s/row/3dfb74e97ed4a2fe4f72@19a19dd4b636c3c2115e732334e59b0138292ddec3821559f57a0f325f1dfb3a": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Regarding the criteria of benign adrenal",
+      "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
+    },
+    "study/97s/row/3f723ae229eb8c0f3f7c@e702001b5bfffd9105c7e63d7cf9b2e5c16a529e998ed39b5ee9b6c405c6ed30": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "Moderate and major stress If the",
+      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Rationale",
+          "firstSix": "If symptoms do not resolve or",
+          "sha256": "3bc1546f8cc3c586de6b5f267526ffcaecce1f0feb98fd81091e6accc24ac305"
+        }
+      ]
+    },
+    "study/97s/row/fd8de55a689a2c44bd5c@8a164c91c6f7f3f12d35470867bd6ec5955b91dba4151547a1d97fabf8c1dcaa": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "Moderate and major stress If the",
+      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
+    },
+    "study/97s/row/fd8de55a689a2c44bd5c@d43a1cc10f0246d70408a69a989ffb2a5e6edf790250811264b19ece4956105a": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "The duration and dose of the",
+      "sha256": "7251e58b07acc0e1cf7c8279890094d935b33908a4a98955f190273640c03a6e"
+    },
+    "study/97s/row/3f723ae229eb8c0f3f7c@c539aea36d5bb3b17456eda0684734f3126743e65ac7968b95cfda0a8233b4e4": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "The duration and dose of the",
+      "sha256": "7251e58b07acc0e1cf7c8279890094d935b33908a4a98955f190273640c03a6e"
+    },
+    "study/97s/row/24b723fe6cf2d0a984b6@59263cb4c872247775c82347e7257c4b3bfb8ea2ffc9abfb1a8dfb73e6dbe1fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Alternatively severely vitamin D deficient patients",
+      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
+    },
+    "study/97s/row/fbdbbaa76eef3dd6643e@8a084418a53f1119a456222288cf016b3ecb317b677422f7615f5b0dacf9fb47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Monitoring of prostate-specific antigen PSA and",
+      "sha256": "72495a54b7e3ec2ee8f75db61de3f81980972189df12b72c445e5b983cf8015a"
+    },
+    "study/97s/row/164f8d6d0b0a5917904c@2330ec6a6d11b56967da3f777313b76e9b9584f3b1243121d36ef34a4b3a7d50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Masses greater than 4 cm are",
+      "sha256": "6ab2a8f94e91e92ca7c743e8c8ebd8622ba0fbac25379880f7479535284a3d11",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3065",
+          "firstSix": "In adrenal masses with suspicious imaging",
+          "sha256": "668312080af03cc5df31ec6ccceae424f57825e36c69662b54fcda6c0e8610a8"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3064",
+          "firstSix": "after 3-6 months No further imaging",
+          "sha256": "9c677a8600c35553a6a24fa9e4f7b51a3cda620f3d6c19ac1d5980a4becab7ad"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "40 mm",
+          "to": "4 cm"
+        }
+      ]
+    },
+    "study/97s/row/fbdbbaa76eef3dd6643e@3595215e84de89ae671c1afe99b84c3001e0ac44e7d20bbc381405025a4a7741": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Monitoring of prostate-specific antigen PSA and",
+      "sha256": "72495a54b7e3ec2ee8f75db61de3f81980972189df12b72c445e5b983cf8015a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "In men who desire prostate cancer",
+          "sha256": "e2e2128af2abc5c792acbf326dfffe56961c9d99ef9d5e38206e15483fae60e4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "In men younger than 70 years",
+          "sha256": "c0c79d3497f89828f18689751088649014d11f578d7565d566589dfa59a63734"
+        }
+      ]
+    },
+    "study/97s/row/7db2dc1170c65da218d6@51d638153a0177d9d8076ed7f9116527b3c5da595107169dad601cfb516afbcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Mild hyperprolactinemia rarely causes hypogonadotropic hypogonadism",
+      "sha256": "93d13847b79ce48c683a1f973331bd218d8616ed931b3fd5861c8896019ff329",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1534",
+          "firstSix": "Serum luteinizing hormone LH and folliclestimulating",
+          "sha256": "c4b3c384c50769ff4d7c1d3fd862c81b1f63204140d55ef86054f1e6508f1250"
+        }
+      ]
+    },
+    "study/97s/row/c6a12f19d1ed61c42bd3@985bbe08375b250c8b8abb561591a77234a716e16478a8fcd313f701b07cca7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "There is no consensus on follow-up",
+      "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+    },
+    "study/97s/row/24b723fe6cf2d0a984b6@30ba52d7a58d0ba0913d32b5a23d9a53f6e1750d721481593ca42d08968e35b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Patients with severe vitamin D deficiency",
+      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "Alternatively severely vitamin D deficient patients",
+          "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "with secondary hyperparathyroidism may have cramps",
+          "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb"
+        }
+      ]
+    },
+    "study/97s/row/5e5a3875bb4a3cb72659@d1fda09075eed9fe0a4ebf9d4444a45c037577f517ad3add5b1d311cf1c993bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Virtually all patients 65 years or",
+      "sha256": "58b5982fa1d4b9d68c489b759d319e6cd959a68780527dc80db20438436c87b1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "These patients should be referred to",
+          "sha256": "eadebada4cfeed1a08c0b928a1f4016f9b952e27beaea4184425d52885f81752"
+        }
+      ]
+    },
+    "study/97s/row/2820dc4db0b1904c06ef@b49f7ad7692466e1deb232b1a05563800caf7fa65bfe9e39eb6f624765484b31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1535",
+      "firstSix": "If symptomatic improvement does not occur",
+      "sha256": "a868457ba154f08771a4747cb8acb192d53dab2b5b679f4cf08edcb188f234b0"
+    },
+    "study/97s/row/c6a12f19d1ed61c42bd3@e60662a474ddf6d943330016b9522e1d20ad805fc071416e99d6fcec5685767f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Screening for pheochromocytoma is done by",
+      "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "There is no consensus on follow-up",
+          "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7"
+        }
+      ]
+    },
+    "study/97s/row/7db2dc1170c65da218d6@3b334dbacec4c13baf0a8dfc430f89542a9914977e25d42951070d472dce6d60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "The patient's medication list should be",
+      "sha256": "6835d87dcecedd16732edce71bd16674d45aa6d84e5bf9c559cd3e94e6be0643",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Patients 65 years or older with",
+          "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7"
+        }
+      ]
+    },
+    "study/97s/row/9591565478bf584f342a@13059328f546cac62c94591c0f830b00d73452a24fc0212a8e5fcf39e872805b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "The first indication of over-treatment with",
+      "sha256": "f4d267b2b11f488882d77d013120f2aacf62b263a71fcea609f5244b6ef80ebf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "Early biochemical indications of vitamin D",
+          "sha256": "97ccb85fe56b0d57abe094a664b0c90cd014f3ec6c446d5ba42396214b82ad21"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "The risk of vitamin D toxicity",
+          "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
+        }
+      ]
+    },
+    "study/97s/row/4d08c20b25c85a76a3c0@71620cc8b5062afea6a5f796257ab648bc7be70fba81a906525cd6dd84643cd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Clinical manifestations Most patients with mild",
+      "sha256": "1a55306524d1ec60b8bb2b0b87108b6f8e4a1c869377ddbe7e58734a84657e28"
+    },
+    "study/97s/row/24b723fe6cf2d0a984b6@edc4cb3f206cd8d4d108c5dc49b6db04ae512b2c67ab3113ca2c508c34ab7d13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "with secondary hyperparathyroidism may have cramps",
+      "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Patients with chronic severe vitamin D",
+          "sha256": "0a75b1c7575bc508ca37a54c227e7910e3658df3c642099e75b3119c79303cf4"
+        }
+      ]
+    },
+    "study/97s/row/5339da2c8669479a5007@56aeb33ab836cfd76250720ad0cc9663d9e993ab23ac9112676c4ce61696a9ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "cancer 1 25 OH vitamin D-dependent",
+      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3281",
+          "firstSix": "A third mechanism leading to malignancy-associated",
+          "sha256": "c04bfa67a564bec7cfd0f701e8da03c31115fb139a5d869f0065eef80a0969d0"
+        }
+      ]
+    },
+    "study/97s/row/07a709b7f0fc0bd49df0@07a709b7f0fc0bd49df0909cd27578439673030980efd9de850544f617b4395e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3068",
+      "firstSix": "Once adrenal insufficiency is confirmed measurement",
+      "sha256": "4660ebe14bd34ffe921cb2a10074371e2f6c3c4b25265abb345946eb4f8a0df9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3070",
+          "firstSix": "3070 2 S a a fz",
+          "sha256": "b8cfc160ff1a113134589c2927d40ded44232278621580d52a9a6f4028ebbce2"
+        }
+      ]
+    },
+    "study/97s/row/5339da2c8669479a5007@8784801bcce0c896d0a93a845c82c2689163fcd26d24f642b852b1c2ab2c8c68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        }
+      ]
+    },
+    "study/97s/row/9d4621f5671d6c20a2cc@f1fc78a975c47b3f560dbe1dd709a5f1207457d8d9481f6a654e13f3e56b4a1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "cancer 1 25 OH vitamin D-dependent",
+      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+    },
+    "study/97s/sentence/970b6654f56e9b8bdc16@970b6654f56e9b8bdc169f22ca65443ed29f4f2ceb6a84323f305961ae88c68f": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
-      "firstSix": "Secondary hypoadrenalism due to iatrogenic suppression",
-      "sha256": "96398290b5a47ba8277e754177735e371ce200439be6edc0d2075afaa366c352"
+      "firstSix": "On the other hand primary hypoadrenalism",
+      "sha256": "e75c807bb025b261e79bb4286bb7aa23386d03c5ee60e5eae8a62abfcb78fd1f"
     },
-    "study/97s/row/3cdb0c31e21008364cd4@cfa502f04cfa099dec409c04c13be65e41e3864fa2ef39c67e11c994cd851620": {
+    "study/97s/row/ace8de7266eb51bfa1ea@f8c348d26d987a36bc141a862949f5aa62423f81f321fc555f2286ba55a0e7dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
+      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
+      "also": [
+        {
+          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+          "firstSix": "Thus surgery is mandatory for symptomatic",
+          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+        }
+      ]
+    },
+    "study/97s/row/4833cca9318dcd87988a@d5d5a3dd66919fcdc470137701fc87962258f362b8939620324855b6a375c6d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
+      "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
+    },
+    "study/97s/row/87a056ae7fad30d479e2@0305283db94dd970b7cc2b194233081076c3032a05bbcc2fa0d300b591bcad21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "TABLE 97-10 INDICATIONS FOR PARATHYROIDECTOMY IN",
+      "sha256": "a3414211d0882dc3a5d17e9ba75919ff4e47e2b381685997807c0f7fc222b2dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "Off-guidelines surgery is considered for some",
+          "sha256": "00a51bae6858cdfa9373c4495948b8bdca3dc473f0540a60e4100d84e39fdcee"
+        },
+        {
+          "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+          "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+          "firstSix": "Thus surgery is mandatory for symptomatic",
+          "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+        }
+      ]
+    },
+    "study/97s/row/4d08c20b25c85a76a3c0@b2e3f92ae08ba8565bb128ac300ca361edcecd8af8858844b2ff7d1835c8d95a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Older patients with mild to moderate",
+      "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040"
+    },
+    "study/97s/row/24b723fe6cf2d0a984b6@cd458ecb7af18980c59bd4431dd9ff8b6bba13fdc277b6eaec479b3e1c1c2d4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Patients with severe vitamin D deficiency",
+      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f"
+    },
+    "study/97s/row/5e5a3875bb4a3cb72659@b3bb0a5f1e6a764231b83c7371f73b5942e2a3cab4d51a6fbc75d8f2b7a496ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Virtually all patients 65 years or",
+      "sha256": "58b5982fa1d4b9d68c489b759d319e6cd959a68780527dc80db20438436c87b1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "These patients should be referred to",
+          "sha256": "eadebada4cfeed1a08c0b928a1f4016f9b952e27beaea4184425d52885f81752"
+        }
+      ]
+    },
+    "study/97s/row/55f40f83aec9c2ca090b@f920ec90b95528d587bdd829efc1adc8bad1d4483e4a6a12246a6465c6d31c6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "These patients should be referred to",
+          "sha256": "f3f6330401b9fd9667845ee8d2e12ea8de3535787f8505a4a797ecf94f6398d1"
+        }
+      ]
+    },
+    "study/97s/sentence/b64cabf5525915f5bbbc@b64cabf5525915f5bbbc9ee9b8d27a31ef7f1e140eb78b7c4f125b29d52d93c2": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "בבדיקות המעבדה קריאטינין3 mg/dL רמת סידן11.5",
+      "sha256": "f613b7643f0f5e8a9c81270492eac60a746321ac42437d02146cf806d40f340d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+          "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
+        },
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "MULTIPLE MYELOMA",
+          "sha256": "534a6c990cf6413d788c58b4347e0a4a9d201bc806c5d78e25060918d44433b6"
+        }
+      ]
+    },
+    "study/97s/sentence/834f7781d8a3ac226993@834f7781d8a3ac2269933f5bf0b255afd8c89ba5536a5c33aef0188d58a6621d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1537",
+      "firstSix": "In older patients development or worsening",
+      "sha256": "efa2e5fdae7f1646f50c739430e710879963b486d5fd5f26ecbc945624513784",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1537",
+          "firstSix": "Some older patients with mild to",
+          "sha256": "94eb4722b365749bc7c8b6516663070ec604f79a4e1a7a936bba615fd2662f5a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1537",
+          "firstSix": "Some patients with primary hyperparathyroidism may",
+          "sha256": "6fba91a67b3913b65cbb22410a9d9de05e74ae74ede181989231216f98027fb4"
+        }
+      ]
+    },
+    "study/97s/row/9d4621f5671d6c20a2cc@95d053222ed77ffe5621ed8f1113ca13bfe72601441147460878ffc8c325ba9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "Finally 24-hour urine calcium and creatinine",
+          "sha256": "4564b2b5d9e638d5b730e5e8f9c27c78b01a202ba3c9c918abd8da5a6b2430e1"
+        }
+      ]
+    },
+    "study/97s/row/97a79f7030c28350a8ca@8624003945f0a5ff788cf6bea87d78179b2e17a22f42b93fedc364c09f29b774": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "The geriatrician should also reinforce the",
+          "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "The patient should seek medical evaluation",
+          "sha256": "932bb0d90a919f6680d778c0c97bfb3a926a276b35d007379ef3694115e229a1"
+        }
+      ]
+    },
+    "study/97s/row/310b804e205c022df66d@fe807c4e3ce2245fc1dc9f5f39bb077e3faef3b1545b993ec9214b8de9efc48f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
+      "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3278",
+          "firstSix": "TABLE 422-2 Guidelines for Surgery in",
+          "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "In these patients monitoring should include",
+          "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+        }
+      ]
+    },
+    "study/97s/sentence/0ac5c8299e795ea7aeee@0ac5c8299e795ea7aeee505e5bb60fa09cfc8de96230a29f220086de741fd39f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "TABLE 97-3 KEY POINTS IN THE",
+      "sha256": "cebc6c35de3e537e768a9842d8b6ce1b5d8b37bab9c410a3c28709e2aeb1d818"
+    },
+    "study/97s/sentence/8f29cec64cc09458a093@8f29cec64cc09458a0930dfe7db0560c6e915f6f0204522f410056b58a48e887": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "study/97s/row/9d4621f5671d6c20a2cc@0d2a2e67c45c7bbc5603d6a8699387fb15b51244e1712bbb3c2fab50b365276a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "If PTH-dependent hypercalcemia is established with",
+      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+          "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
+        }
+      ]
+    },
+    "study/97s/sentence/7421d282247cbf36785b@7421d282247cbf36785ba02a60d2a61d2e73cd290c674c9eca8f3b894d50e902": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1534",
+      "firstSix": "Testosterone should be used with caution",
+      "sha256": "1fdce0b9ed09bd382a9ef93854452dc0417ffdfec7b108fc4b72374edabe643f"
+    },
+    "study/97s/row/310b804e205c022df66d@6d7fd136dd6fa287282588092171abfcf6f84bc222e3082fe9e89941620757be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
+      "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3278",
+          "firstSix": "TABLE 422-2 Guidelines for Surgery in",
+          "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "In these patients monitoring should include",
+          "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+        }
+      ]
+    },
+    "study/97s/row/b90a701f0c1fbe251da7@b90a701f0c1fbe251da730ca7c6b18f15368cafdef932ee9fa4e161322a06ba6": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "Continue increased dose in patients who",
+      "sha256": "d1fb8e3b3194e7d995ba1e54a02e6d807045b7d0c761bc3cee969f6aaab624f6",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Rationale",
+          "firstSix": "Continue glucocorticoids in patients who remain",
+          "sha256": "a735126ba487d755e512e6a1bb99585e0b53fd2e25e29f8f1d22624a50535a20"
+        }
+      ]
+    },
+    "study/97s/sentence/58d55b0e05ce5272ec07@58d55b0e05ce5272ec0726484d626d957ba5e8e0ad1b8cb427298da176fa42d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Patients with long-standing primary adrenal insufficiency",
+      "sha256": "9f7ecef0000046941aefa78d472d70973ae330b25fefe89f86dd765cfff166c8"
+    },
+    "study/97s/row/281b6d085503ec6b4b3d@281b6d085503ec6b4b3d156138c86793913fbcc4080bfe790688ec7e0a012c84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Compared to patients with secondary hypoadrenalism",
+      "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Patients with secondary adrenal insufficiency due",
+          "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "For patients with primary adrenal insufficiency",
+          "sha256": "b7719cab273fe38f491018061351e3ba5724592cad2a6130b2369fe23b8905ed"
+        }
+      ]
+    },
+    "study/97s/row/e3a71c93fb79485df42e@9b8fe10d2ac97781f42606b695b5969ff0b1cfd97cfeea327dcb40868a0b94ee": {
       "source": "Hazzard 8e",
       "locator": "p. 1540",
       "firstSix": "Patients with CKD stage 5 may",
       "sha256": "022a6cc4be5c8066179384bba69bc28945ef2efb4a1752b089d11523db13a667"
     },
-    "study/97s/row/43441ae8d6326c1dea19@b04aafbfe640964edcd186a7b2bacf770324c5bd95849d7a2cffcc4caa035227": {
+    "study/97s/row/527b005e646cffdadaf4@b62cd5667e554f9bfd3dbb0ac44b46c3a1432f97eae0fb2e98ecbfe178d70e1d": {
       "source": "Hazzard 8e",
       "locator": "p. 1532",
       "firstSix": "For example a patient with adrenal",
@@ -523141,61 +523235,267 @@
         }
       ]
     },
-    "study/97s/row/97f8b46a4b45791135ef@657f12ace49f54f5633d31671430d8161a47af1db52750328eaee2fba3c3df53": {
+    "study/97s/row/c923d548dfd5c08c89cf@7fe458a985402f85ce9c324f23f2add35e072c9ef16aae4f923b320b91fe7f06": {
       "source": "Hazzard 8e",
       "locator": "p. 1540",
       "firstSix": "Individuals with gastrointestinal malabsorption require much",
       "sha256": "b874a36f65cf9a2f281ad7d48405bf7048ba3d20039ac132545f50cbdefb0819"
     },
-    "study/97s/row/8925fefd65cf96265479@27396a3816cb8f3d4ea7ce842e69ce294a4aea5a4a29178bbf79a15d0a2c186c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3067",
-      "firstSix": "Conversely in secondary adrenal insufficiency the",
-      "sha256": "fd76019bb2f02547fdc2b805e24c5ea33f71af33c87665577df2452b8b25c19e"
+    "study/97s/row/87a056ae7fad30d479e2@8622c0868d468ec95040d9cd660ab5f82e183f3a697a66bb369cbd52f2f5d010": {
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
     },
-    "study/97s/row/787d8972d558574a60ca@f5dc8d9d5bad10ff8168b4f92bea83e82a521e613b22511628a41edd214c4b5f": {
+    "study/97s/row/ace8de7266eb51bfa1ea@e18fab243fe594b5728d3bfbbfa5ea1f8bf6ae2d7ca7cf2f2c17bafc173ee13c": {
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a"
+    },
+    "study/97s/row/310b804e205c022df66d@932384cddaf78990c884b87c8e3ef655a044e77f5f37d113058d65561d374a42": {
+      "source": "Harrison 22e",
+      "locator": "p. 3278",
+      "firstSix": "TABLE 422-2 Guidelines for Surgery in",
+      "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
+    },
+    "study/97s/row/5339da2c8669479a5007@b267d9ecb5091c6bb6ea4115d675f19edc6be38f11ad8c2db3270dee541676d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        }
+      ]
+    },
+    "study/97s/row/ebd246820861409c7ac8@79a05f864a48ab5dd65bc76e22ce56e06c1d6b36f937610ec229dac6107eaf27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Primary Hyperparathyroidism Background Primary hyperparathyroidism is",
+      "sha256": "2bee63ad193e9438991cc773cb9d2bcbec3d00c2c91432bce3ffa1ab6208117c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "The etiology of primary hyperparathyroidism is",
+          "sha256": "679969c08fd1e5b2eb7b5cefc8d705d9aca58d8a1678dcf54061a317f64ca48c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "Primary hyperparathyroidism is the most common",
+          "sha256": "565692528be64767c84876543006251517906f968530aa7fdb4577904c23ffa8"
+        }
+      ]
+    },
+    "study/97s/row/7db2dc1170c65da218d6@1384a8122ea0b7867946126c5a187787fda1decd1991cb4051179fe8013e253d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Serum prolactin measurement should be repeated",
+          "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1528",
+          "firstSix": "Women and eugonadal men 65 years",
+          "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
+        }
+      ]
+    },
+    "study/97s/row/9591565478bf584f342a@9ce98ed08e48440747d9eef179318e08c16ad9598d76f8b24ca951612fea1e70": {
       "source": "Hazzard 8e",
       "locator": "p. 1540",
       "firstSix": "The risk of vitamin D toxicity",
       "sha256": "75ac8bacda853cbc30b84eb8601c6edb65c7893d7571cc137c5b100f2e0c25f6"
     },
-    "study/97s/row/7dc3bb65efdd14df8664@9ca2bbee6d94cf95187f765b497948467a4f16a4d177e474949dc1edd28dc80b": {
+    "study/97s/sentence/e0b3ddb59cf8aedb22ff@e0b3ddb59cf8aedb22ff6f8d9dbf989a25dc268dc9f6b48fdc986b607087c063": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Compared to patients with secondary hypoadrenalism",
+      "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Patients with secondary adrenal insufficiency due",
+          "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "For patients with primary adrenal insufficiency",
+          "sha256": "b7719cab273fe38f491018061351e3ba5724592cad2a6130b2369fe23b8905ed"
+        }
+      ]
+    },
+    "study/97s/row/f7d8a136804050c345ca@1cf8367c4ed026b6811d120c03c09b4ef8f0594d726a535b7d7c21590a8ea2aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "study/97s/row/f0bae8ef2555b57d4ed3@f0bae8ef2555b57d4ed37f192e0fc05d20a68aeb487036b418a5fdcfa8e73e21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Patients with long-standing primary adrenal insufficiency",
+      "sha256": "9f7ecef0000046941aefa78d472d70973ae330b25fefe89f86dd765cfff166c8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3067",
+          "firstSix": "Conversely in secondary adrenal insufficiency the",
+          "sha256": "fd76019bb2f02547fdc2b805e24c5ea33f71af33c87665577df2452b8b25c19e"
+        }
+      ]
+    },
+    "study/97s/sentence/0147a0a7e0a6e4b9cbca@0147a0a7e0a6e4b9cbca48c00545ba2fdb57ac3b0f9e58950ebf168f7e49d111": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In patients who develop a confirmed",
+      "sha256": "1c0c86fad3db86b00f8dc8717218e722f624b418271589a4f5928eb5fde8ed03",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1526",
+          "firstSix": "Parathyroid surgery should be considered in",
+          "sha256": "970e303c1463c121efe90c512b84f35651596f22d044eb0c3e61347e63995097"
+        }
+      ]
+    },
+    "study/97s/row/2820dc4db0b1904c06ef@f268220cc93cff8248e3eec907dea43f63e2241a56a644aed38fe41969a4a7f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1535",
+      "firstSix": "Change in symptoms and signs of",
+      "sha256": "f155e900f06dd47c75f62efef4b06dc1499f70da604f4b64295ada7edc81b166"
+    },
+    "study/97s/row/4833cca9318dcd87988a@1bc8fcf2c41b522a39d2eaee7729a141d5c67107d690bc414809b03edfc1691c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
+      "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
+    },
+    "study/97s/row/ebd246820861409c7ac8@76d56f716435b11ffb0e0056b04bfa68e57684c4221964d3b0c3c1d0cff58e5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Primary Hyperparathyroidism Background Primary hyperparathyroidism is",
+      "sha256": "2bee63ad193e9438991cc773cb9d2bcbec3d00c2c91432bce3ffa1ab6208117c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "The etiology of primary hyperparathyroidism is",
+          "sha256": "679969c08fd1e5b2eb7b5cefc8d705d9aca58d8a1678dcf54061a317f64ca48c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "Primary hyperparathyroidism is the most common",
+          "sha256": "565692528be64767c84876543006251517906f968530aa7fdb4577904c23ffa8"
+        }
+      ]
+    },
+    "study/97s/row/ebd246820861409c7ac8@44d66466bba36a10699b31c64d0bd3ed6e03de957cc57a1186723bed66db154d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Primary Hyperparathyroidism Background Primary hyperparathyroidism is",
+      "sha256": "2bee63ad193e9438991cc773cb9d2bcbec3d00c2c91432bce3ffa1ab6208117c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "The etiology of primary hyperparathyroidism is",
+          "sha256": "679969c08fd1e5b2eb7b5cefc8d705d9aca58d8a1678dcf54061a317f64ca48c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "Primary hyperparathyroidism is the most common",
+          "sha256": "565692528be64767c84876543006251517906f968530aa7fdb4577904c23ffa8"
+        }
+      ]
+    },
+    "study/97s/row/f7d8a136804050c345ca@2c9dd97e323c013f3d404f5d7eaa0dd8749d9a057d621d512a04e48049d60154": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "study/97s/sentence/f97a4bcee73836293b62@f97a4bcee73836293b62d32300923074d774c69f341d24e2a11b2fdd2a32f183": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "The most common causes of chronic",
+      "sha256": "cdf3280da6bd4ac4181064f00708b23d930e203aec47f223893b8b47f9d097d6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1529",
+          "firstSix": "Evaluation and management The most common",
+          "sha256": "88ee0c40bcedfa4a226fe200fc762af29ccef2bd2e0c7a407a9a944b57903374"
+        }
+      ]
+    },
+    "study/97s/sentence/f9748fcef536afe7b5db@f9748fcef536afe7b5dbe71300335ef9f68c7f664984f5ebe30329f33dd8c5c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1536",
+          "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
+          "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3282",
+          "firstSix": "Commonly thiazides are associated with aggravation",
+          "sha256": "0a8c1286d862ded08db3230544c8ba1fcbaba5fb285fe12e6cb7ca00ae017d6f"
+        }
+      ]
+    },
+    "study/97s/row/f1529564d26d89121963@f1529564d26d8912196363bc5fc28d0b880342a60639f90c7bdf71665af09126": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Rationale",
+      "firstSix": "In patients using other glucocorticoid formulations",
+      "sha256": "1b9d9a6466218d07c9b7d89a4bcc5b796c51f198dfa0be5c95f59b70703109e5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3069",
+          "firstSix": "There are no well established dose",
+          "sha256": "9f7ac4ee948e2c010f62d334ebd6f0fd6e97ea117c4bd5bee10c1ffca102fd0d"
+        }
+      ]
+    },
+    "study/97s/sentence/dd402c808c1d826199fa@dd402c808c1d826199fa929f030f5b7e6ebf64265ddef8dcc379cf5625d2fe6e": {
       "source": "Hazzard 8e",
       "locator": "p. 1536",
       "firstSix": "In patients who develop a confirmed",
       "sha256": "1c0c86fad3db86b00f8dc8717218e722f624b418271589a4f5928eb5fde8ed03"
     },
-    "study/97s/row/46b53ead658a4ceca088@a80227464d3af0c3aacd68672b655772bb0172c81dccf93acfe807145afef4dd": {
+    "study/97s/sentence/59ea87394b76978a90cb@59ea87394b76978a90cb28431519687d6f094e49ec4a54ad38cd0970f4b30387": {
       "source": "Hazzard 8e",
-      "locator": "p. 1535",
-      "firstSix": "If symptomatic improvement does not occur",
-      "sha256": "a868457ba154f08771a4747cb8acb192d53dab2b5b679f4cf08edcb188f234b0"
+      "locator": "p. 1536",
+      "firstSix": "In patients who develop a confirmed",
+      "sha256": "1c0c86fad3db86b00f8dc8717218e722f624b418271589a4f5928eb5fde8ed03"
     },
-    "study/97s/row/0647db9a9f6a7f102592@9ea5daec4b4c93af3d0e2d69945d7cf1152c064888084e111350f4b8d97a40ae": {
+    "study/97s/sentence/609b447d77bfe8604d63@609b447d77bfe8604d63280ccb8d2b55463c44f44bd70ec4aaa921c17dd22a92": {
       "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Adrenal incidentalomas of higher density must",
-      "sha256": "35de989434a957c68b41dee2fe739c1a511a452912f441cf70abbfe11232fc15"
-    },
-    "study/97s/row/6c1d68b74c14a6d08a1a@d3056464adbc33fe0c641e63131153767e6fe1781b40aebd32b7320c1c354d6d": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Summary of Recommendations",
-      "firstSix": "Recommendations on diagnosis and therapy of",
-      "sha256": "4b5f0ce8cd5ea394ec3f11da5c8100697392e70c2b775da33301ba918e67ffe9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1531",
-          "firstSix": "The key questions for the geriatrician",
-          "sha256": "cfa948ec8aad1309e1dc927b7cb641a14b0ca5cbf44bee8887950e15d7dbc7c6"
-        }
-      ]
-    },
-    "study/97s/row/16d0d96242bb28ea2251@c6bb299e7eea3c6325fd3696b5f1ff212c10b808e0a8c26e494f1f3aba7e66b8": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
-      "firstSix": "Moderate and major stress If the",
-      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
+      "locator": "p. 1536",
+      "firstSix": "In patients who develop a confirmed",
+      "sha256": "1c0c86fad3db86b00f8dc8717218e722f624b418271589a4f5928eb5fde8ed03"
     }
   },
   "corrections": {
@@ -559825,7 +560125,7 @@
     },
     "study/97s": {
       "issue": "law-2612/s97/97s",
-      "change": "01cd93141f92b931fd73f270cf3e3e07c61f193725f1cc31b891aa914fda1e50"
+      "change": "9c2d10b2d983146250d7af89b24a2774848ee5b3336fb5ca733cdaacf6128a8f"
     },
     "study/98s": {
       "issue": "law-2612/s98/98s",
