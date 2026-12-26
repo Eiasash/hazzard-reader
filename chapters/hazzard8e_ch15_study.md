@@ -42,7 +42,10 @@ The Ultra-Brief CAM starts with two questions, the day of the week and the month
 
 ### RASS and bCAM
 
-The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable). **–1 is drowsy:** to your voice he keeps eye contact for **more than 10 seconds**. **–2 is light sedation:** less than 10 seconds.
+The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable).
+
+- **–1, drowsy:** to your voice he keeps eye contact for **more than 10 seconds**.
+- **–2, light sedation:** less than 10 seconds.
 
 A validated two-step ED protocol starts with the **Delirium Triage Screen (DTS)**. The DTS is positive if RASS is not 0 or "LUNCH" backward has over 1 error. A negative DTS makes delirium unlikely, and a positive one leads to bCAM.
 
@@ -157,7 +160,8 @@ If the patient reports reliably, integrate answers, complaint, and observations,
 ### In Israel: examine, report, protect
 
 - Examine privately in the patient's language, call social work immediately, document, and photograph injuries with consent.
-- **Report as soon as possible to a welfare officer or the police** when you have reasonable grounds to suspect that the person responsible for a helpless patient (חסר ישע) harmed or neglected him<span class="study-source-link"> (<a href="?chapter=law#law-abuse-22-2003">Israeli law</a>)</span>. The duty comes before confidentiality and before his own objection. A doctor who does not report faces six months in prison.
+- **Report as soon as possible to a welfare officer or the police** when you have reasonable grounds to suspect that the person responsible for a helpless patient (חסר ישע) harmed or neglected him<span class="study-source-link"> (<a href="?chapter=law#law-abuse-22-2003">Israeli law</a>)</span>.
+- The duty to report comes before confidentiality and before his own objection. A doctor who does not report faces six months in prison.
 - The person responsible can be his guardian, an adult child, or an adult who lives with him and on whom he depends.
 - If he needs admission because of the harm, **admit him for at least 24 hours** or protect him at once in another way. Report as well.
 - Discharge only after consulting the welfare officer and treating team.
