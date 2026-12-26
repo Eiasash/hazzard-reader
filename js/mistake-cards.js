@@ -125,27 +125,27 @@ window.HazzardMistakeCards = (() => {
     return saved;
   }
   // Saved questions have their own list. Only unresolved first misses belong here.
-  function topicPractice(topic,{kind,track}){
-    const key=topic.id+':'+kind+':'+track;
+  function topicPractice(topic){
+    const key=topic.id+':all:all';
     return topic.misses.length?HazzardMCQ.sessionURL(topic.misses)+'&retry=1&weakTopic='+encodeURIComponent(key)+'&weakTopics='+encodeURIComponent(topic.name):'';
   }
   // After a topic (or the weak-topic mix, no topic): the next one down Weak spots with questions left, and the topic's Summary.
   async function afterTopic(id=''){
     await HazzardLoadScript('js/stats.js');
-    const {rows,topics,choice}=await HazzardStats.weakSpots(),at=rows.findIndex(row=>row.id===id),topic=topics.find(row=>row.id===id);
-    const next=[...rows.slice(at+1),...rows.slice(0,Math.max(0,at))].find(row=>row.id!==id);
-    return {next:next?{label:'Next weak spot: '+next.name,href:topicPractice(next,choice)}:null,
+    const {topics}=await HazzardStats.weakSpots(),at=topics.findIndex(row=>row.id===id),topic=topics[at];
+    const next=[...topics.slice(at+1),...topics.slice(0,Math.max(0,at))].find(row=>row.misses.length);
+    return {next:next?{label:'Next weak spot: '+next.name,href:topicPractice(next)}:null,
       summary:topic?{href:HazzardStats.summaryURL(topic)}:null};
   }
 
-  // The Weak spots filter of the Questions panel: its topic rows, their concept cards and All topics.
+  // Weak in the Questions panel: the topics with mistakes by their share of the exam, and their concept cards.
   async function renderList(host,current){
     try{
       const data=await load();
       if(!host.isConnected)return;
       const S=HazzardStats,opened=new Set(HazzardScreenResume.get('weak-spots')?.opened||[]);
       const results=document.createElement('div'),more=document.createElement('details');
-      more.className='stats-more';more.innerHTML='<summary class="all-topics">All topics · Priority</summary>';
+      more.className='stats-more';more.innerHTML='<summary class="all-topics">All '+current.rows.length+' topics</summary>';
       function remember(){HazzardScreenResume.set('weak-spots',{opened:[...opened]});}
       function concepts(ids){
         const missed=new Set(ids),groups=new Map();
@@ -160,13 +160,12 @@ window.HazzardMistakeCards = (() => {
           .sort((a,b)=>a.card.lang.localeCompare(b.card.lang)||b.ids.size-a.ids.size||a.card.title.localeCompare(b.card.title));
       }
       function draw(){
-        const {rows,topics,choice}=current;
-        const list=more.open?topics:rows;
+        const {rows}=current,list=more.open?rows:rows.slice(0,5);
         // One list serves both views. The disclosure follows the short list.
         if(more.open)more.append(results);else more.before(results);
-        more.hidden=!topics.length;
+        more.hidden=rows.length<=5;
         const items=list.map(topic=>{
-          const href=topicPractice(topic,choice);
+          const href=topicPractice(topic);
           const cards=topic.misses.length>1?concepts(topic.misses):[];
           return '<div class="weak-topic">'+S.topicRow(topic,href)+
             (cards.length?'<details class="weak-concepts" data-weak-topic="'+escape(topic.id)+'"'+(opened.has(topic.id)?' open':'')+'><summary>Concept cards · '+cards.length+'</summary><ul class="directory-list">'+
