@@ -364,7 +364,7 @@
   function period({today,days},length,index){
     const minutesByDay={},stop=Date.parse(today);
     for(let offset=length-1;offset>=0;offset--)minutesByDay[new Date(stop-offset*86400000).toISOString().slice(0,10)]=null;
-    const time={},controls={},wait={},left={},miss={},questions={},explanations={},duration={};
+    const time={},controls={},wait={},left={},miss={},questions={},explanations={},afterRight={},afterWrong={},duration={};
     let answers=0,sittings=0,seconds=0;
     const observed=[],opened=new Set(),read=new Set();
     let checks=0,unknownSittings=0;const untilReadingSec={},tapsToStudy={};
@@ -393,7 +393,7 @@
       }
       seconds+=studied;
       if(studied)minutesByDay[row.d]=tenth(studied/60);
-      for(const q of values(row.q)){merge(questions,q.a);merge(explanations,q.e)}
+      for(const q of values(row.q)){merge(questions,q.a);merge(explanations,q.e);merge(afterRight,q.er);merge(afterWrong,q.ew)}
       for(const [box,x] of entries(row.x))add(miss,box,x.miss);
     }
     if(!observed.length)return null;
@@ -402,7 +402,7 @@
       openedWithoutReading:[...opened].filter(id=>!read.has(id)).map(id=>index.chapters[id]||id),
       firstStudy:{seconds:untilReadingSec,taps:tapsToStudy},minutesByDay,activeSec:tenth(seconds),sittings,medianSittingSec:median(duration),answers,
       answersPerSitting:sittings?tenth(answers/sittings):null,
-      medianQuestionSec:median(questions),medianExplanationSec:median(explanations),
+      medianQuestionSec:median(questions),medianExplanationSec:median(explanations),medianAfterRightSec:median(afterRight),medianAfterWrongSec:median(afterWrong),
       topScreensSec:ranked(time,10),topControls:ranked(controls,10),
       unfinishedSets:ranked(left),noResults:ranked(miss),waitsOver1s:ranked(wait)};
   }
@@ -414,7 +414,7 @@
     days:'d date or W + week start. c control counts. f trouble counts by screen and kind. end next steps by result screen.',
     s:'Screens. n opens, t seconds, m median and h longest visit in seconds, b quick exits, f five most frequent origins, w waits over 1 s, z total wait seconds.',
     i:'Sittings by start date, 10 min gap. [hour, active seconds, answers, screens visited, last screen, questions left, ending, reading seconds, seconds and taps before study]. Only sittings with reading or answers enter the study median. set means unfinished, open is still in progress.',
-    q:'Set/source. n grades, a seconds to answer, e seconds on explanation, p furthest quarter, each as value to count. right/wrong first tries. Other keys count actions.',
+    q:'Set/source. n grades, a seconds to answer, e seconds on explanation, er and ew the same after a right and a wrong first try, p furthest quarter, each as value to count. strip times the reason stood at the edge, stripTap taps on it. right/wrong first tries. Other keys count actions.',
     study:'Top chapters [title, seconds, answers, new marks, days]. once counts one tab or question open. returnDays excludes the first day. Other lists show names and counts or seconds.',
     sections:'[chapter/tab, printed heading, seconds or count]. Passed means skipped without a view. Times split by share of visible text.',
     persistent:'[topic, seconds, open misses]. At least three misses, split at the median time among timed topics. Unseen means no recorded visit.',
@@ -426,6 +426,7 @@
     sizes:'New text size by screen. A visit to a reading tab lasting 5 active seconds counts as reading.',
     waits:'Waits longer than one second by the slowest observed resource kind or display phase.',
     x:'Search by box. n searches, miss no result, unknown outcome unavailable, hit result opened, t total seconds to open, l letters typed.',
+    searchesWithoutResult:'[day, box, words], the last 50.',
     u:'Updates. offer offered, take accepted, back seconds to resume by count.',
     omitted:'localRows dropped for local storage limits. days and weeks left out to fit this file.'
   };
@@ -439,7 +440,7 @@
     summary['30d']=period(source,30,index);
     const controls=Object.fromEntries(known.map(name=>[name,0]));
     for(const day of days)merge(controls,day.c);
-    return {schema:1,today,summary,legend,...index,controls,
+    return {schema:1,today,summary,legend,...index,controls,searchesWithoutResult:source.lost,
       omitted:{localRows:source.omitted||0,days:0,weeks:0},days};
   }
   function serialize(out,usage){
@@ -520,7 +521,7 @@
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
       <table><caption>Last 7 days</caption></table>
-      <p>Save file includes your notes, answers and diagnostics. Copy shares only errors and timings.</p>
+      <p>Save file includes your notes, answers and diagnostics, with the words of your last 50 searches that found nothing. Copy shares only errors and timings.</p>
       <p role="status"></p>
       <textarea aria-label="Select diagnostics to copy" readonly hidden></textarea><pre></pre>`);
     const table=section.querySelector('table'),dialog=section.querySelector('dialog');
