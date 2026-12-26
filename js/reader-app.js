@@ -307,8 +307,20 @@ let scrollIntentUntil=0;
 const undoToast=document.createElement('div');undoToast.id='markUndoToast';undoToast.hidden=true;
 undoToast.innerHTML='<span class="sr-only" role="status"></span><button class="quiet" type="button" aria-label="Undo" title="Undo">'+HazzardIcon('undo')+'</button>';
 chapterHeader.append(undoToast);
-let undoAction;
-function clearMarkUndo(){undoAction=null;undoToast.hidden=true;}
+let undoAction,undoStays=false;
+function clearMarkUndo(){undoAction=null;undoStays=false;undoToast.hidden=true;}
+// Beside Done it waits as long as the strip does.
+function expireMarkUndo(){if(undoToast.closest('#numberHint:not([hidden])'))undoStays=true;else clearMarkUndo();}
+// Undo stands where the thumb is: beside Done in the strip above the tabs, otherwise just above the tabs, the menu or
+// the question's own row. Cards, the Notebook and the lists keep it in the header.
+function placeUndo(){
+  if(undoToast.hidden)return;
+  const strip=document.getElementById('numberHint'),reading=currentView==='reader'&&!panel.open&&!document.body.matches('.flashcards-open,.nav-page-open');
+  const place=!reading?chapterHeader:strip&&!strip.hidden&&markBar.hidden?strip:document.body;
+  if(undoToast.parentElement===place)return;
+  if(undoStays){clearMarkUndo();return;}
+  if(place===strip)strip.lastElementChild.before(undoToast);else place.append(undoToast);
+}
 function offerMarkUndo(action,message){
   if(!action)return;
   // Start the Undo window after the flashcard decision closes.
@@ -317,10 +329,10 @@ function offerMarkUndo(action,message){
     decision.addEventListener('close',()=>offerMarkUndo(action,message),{once:true});
     return;
   }
-  undoAction=action;undoToast.hidden=false;
+  undoAction=action;undoStays=false;undoToast.hidden=false;placeUndo();
   undoToast.querySelector('[role=status]').textContent=message;
-  setHeaderHidden(false);
-  HazzardTransient.arm('#markUndoToast',clearMarkUndo,7000);
+  if(chapterHeader.contains(undoToast))setHeaderHidden(false);
+  HazzardTransient.arm('#markUndoToast',expireMarkUndo,7000);
 }
 HazzardControls.offerUndo=offerMarkUndo;
 undoToast.querySelector('button').onclick=()=>{
@@ -390,7 +402,7 @@ function loadReadingTools(){
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
-    markBar, clearMarkUndo, offerMarkUndo, readerScroll,
+    markBar, clearMarkUndo, offerMarkUndo, placeUndo, readerScroll,
     readerActions, readingResume, markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
     holdReadingAnchor, saveDisplay, readingText, disableTextDrag, syncMarkingUI, readingReturnAnchor,
@@ -662,7 +674,7 @@ function renderScreen(state,snap=null){
   if(state?.hazzardStats){hidePanel();return renderStatistics(state.hazzardPane,snap);}
   closeStatistics();
   const id=state?.hazzardView||'reader',changed=id!==currentView;
-  if(state?.hazzardPane||id!=='reader'){readingTools?.finishNativeSelection();readingTools?.clearEraseMode();}
+  if(state?.hazzardPane||id!=='reader')readingTools?.clearEraseMode();
   hidePanel();currentView=id;if(id==='library')chapterSearch.routeChapterSort();syncLibraryHeader();
   for(const v of ['reader','desk','library'])$('#'+v).hidden=v!==id;
   $('#readerViewport').hidden=id!=='reader';
@@ -703,7 +715,6 @@ function renderScreen(state,snap=null){
 }
 function navigateUI(id,pane=null,find=false,replace=false,extraState={}){
   if(closingHistory)return;
-  readingTools?.finishNativeSelection();
   if(!replace&&panel.open&&panel.dataset.currentPane==='contents'&&pane!=='contents')replace=true;
   // Opening a Home URL does not mean the chapter underneath it was read.
   if(panel.open&&panel.dataset.currentPane==='cram')rememberCramPlace();
@@ -756,7 +767,7 @@ function setPanelExpanded(expanded){
 $('#panelExpand').onclick=()=>{setPanelExpanded(panel.dataset.expanded!=='true');viewport()};
 new ResizeObserver(viewport).observe(panel);
 
-document.addEventListener('contextmenu',event=>{if(event.target.closest?.('#copy,.mcq-explanation')&&window.isReaderControl&&matchMedia('(pointer:coarse)').matches&&!browserSelectsReaderText()&&!isReaderControl(event.target))event.preventDefault();},true);
+document.addEventListener('contextmenu',event=>{if(event.target.closest?.('#copy,.mcq-explanation')&&window.isReaderControl&&matchMedia('(pointer:coarse)').matches&&!isReaderControl(event.target))event.preventDefault();},true);
 // A dismissing tap is consumed: it must never also mark the text underneath.
 document.addEventListener('pointerdown',e=>{outsideStarted=panel.open&&!panel.contains(e.target)},true);
 document.addEventListener('click',e=>{if(panel.open&&panel.dataset.primary!=='true'&&!panel.contains(e.target)&&!e.target.closest('#appTabs,#chapterHeader,#findBar,#markBar,#readerUpdateButton')&&(outsideStarted||e.detail===0)){outsideStarted=false;e.preventDefault();e.stopImmediatePropagation();closePanel()}},true);
@@ -943,8 +954,8 @@ document.addEventListener('keydown',e=>{
 });
 // The selected long-press gesture owns the entire interaction, from press to release.
 const readingText='#copy,.mcq-explanation,[data-mark-prompt] :is(.mcq-stem,.mcq-option .mcq-mixed)';
-document.addEventListener('dragstart',e=>{if(e.target.closest?.(readingText)&&window.isReaderControl&&!browserSelectsReaderText()&&!isReaderControl(e.target))e.preventDefault();},true);
-document.addEventListener('selectstart',e=>{if(e.target.closest?.(readingText)&&window.isReaderControl&&!browserSelectsReaderText()&&!isReaderControl(e.target))e.preventDefault();},true);
+document.addEventListener('dragstart',e=>{if(e.target.closest?.(readingText)&&window.isReaderControl&&!isReaderControl(e.target))e.preventDefault();},true);
+document.addEventListener('selectstart',e=>{if(e.target.closest?.(readingText)&&window.isReaderControl&&!isReaderControl(e.target))e.preventDefault();},true);
 
 document.addEventListener('pointerdown',e=>{
   const root=e.target.closest?.(readingText);if(!root)return;
@@ -962,7 +973,7 @@ function syncMarkingUI(){
   document.documentElement.style.setProperty('--current-mark',erasing||underline?'transparent':'var(--hl-'+colour+')');
   markBar.hidden=panel.open||currentView!=='reader'||$('#highlightEditor').hidden;
   if(markBar.hidden&&markBar._watcher){markBar._watcher.destroy();markBar._watcher=null;}
-  document.body.classList.toggle('mark-bar-open',!markBar.hidden);
+  document.body.classList.toggle('mark-bar-open',!markBar.hidden);placeUndo();
 }
 // Opening Questions directly mounts a chapter shell without the reading text.
 function chapterScreen(){
@@ -1753,7 +1764,7 @@ const desktopPersistentBars=matchMedia('(min-width: 900px) and (hover: hover) an
 function setHeaderHidden(topHidden){
   if(desktopPersistentBars.matches||questionScreenOpen()&&!$('#mcqViewport')?.matches('.is-directory,:has(.sim-result-breakdown)'))topHidden=false;
   if(currentView==='library'||currentView==='desk'||panel.open||(currentView==='reader'&&cid==='drugs'))topHidden=false;
-  if(topHidden&&(document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])')||!undoToast.hidden||!markBar.hidden||!findBar.hidden)){
+  if(topHidden&&(document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])')||!undoToast.hidden&&chapterHeader.contains(undoToast)||!markBar.hidden||!findBar.hidden)){
     topHidden=false;
   }
   const active=document.activeElement;
@@ -1912,7 +1923,7 @@ window.visualViewport?.addEventListener('scroll',()=>followScroll(document.scrol
 document.addEventListener('reader-scroll-bars',event=>setHeaderHidden(event.detail===true));
 document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();if(questionScreenOpen())setHeaderHidden(false);});
 // Pull-down and automatic updates both wait for the same gestures, editors and open dialogs.
-window.HazzardBusyReading=()=>readingTools?.readerInputState.stroke?.selecting || window.browserSelectsReaderText?.() ||
+window.HazzardBusyReading=()=>readingTools?.readerInputState.stroke?.selecting ||
   !window.getSelection()?.isCollapsed || !!document.querySelector(
     'dialog[open]:not(#panel),.list-sheet[open],[popover]:popover-open,#highlightEditor:not([hidden]),.note-sheet-open,'+
     '#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden]),body.marking');
@@ -2555,7 +2566,7 @@ function disposeQuestions(){
   readerScroll.hidden=false;readerScroll.style.visibility='';readerScroll.inert=false;questionRoute='';
 }
 function leaveRoute(){
-  flushPendingNote();readingTools?.finishNativeSelection();readingTools?.clearEraseMode();
+  flushPendingNote();readingTools?.clearEraseMode();
   readingTools?.visiblePlates.disconnect();
   if(!activeURL)return;
   copy._drugsRemember?.();
