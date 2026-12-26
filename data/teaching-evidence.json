@@ -148538,12 +148538,6 @@
       "firstSix": "The presenting symptoms of MSA are",
       "sha256": "1949ad7644fbd5411f2c4f8461b780fff4a2eefef472df0beb65c0ed5edd1e9b"
     },
-    "study/65s/sentence/81bc10665e849bfd91de@81bc10665e849bfd91de259f5c870d77c69ffc10cff26c1b73f82e0d0bfbfc7f": {
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "For the ultra-brief measures PHQ-2 and",
-      "sha256": "caf6f10e161aa008339153b75c907e19e91700b878bc1385f099559178845144"
-    },
     "study/67s/sentence/afabcd6b64b724139b50@afabcd6b64b724139b5007d5f98b0d41fb3c166e1ab96b37839a118c08a8ad58": {
       "source": "Hazzard 8e",
       "locator": "p. 1047",
@@ -168024,12 +168018,6 @@
       "firstSix": "As a review by Shelton succinctly",
       "sha256": "e0d9ed0904f5b8d70aa190b049660566c44f37dae428110e849d8700c48b5da8"
     },
-    "study/65s/row/27250d63bfcf5f00e70f@9aff084203d994087d93239f78482ba54b13f3ff234ded9e1dfaa7ab3abb59e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Citalopram 5 10 20 GI distress",
-      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024"
-    },
     "study/65s/row/0addf0722d4a192781b7@093e6f0bf806ad61e84f087c11a9f318fee41bb1251931c4be7af72a31ce7b92": {
       "source": "Hazzard 8e",
       "locator": "p. 1016",
@@ -168054,12 +168042,6 @@
       "firstSix": "In its current form ECT is",
       "sha256": "fdf76e2a04da72d3b1f5466eacff8ba8b60818bc23d87e9720bb70de01401966"
     },
-    "study/65s/row/033e3cdb0db930ce27b6@d1ea82fb988848fc0f4eff0a1f0e387836f4d0de6020844e366ae2335106c28f": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "להעלות מינוןESCITALOPRAM ל 10 מ ג",
-      "sha256": "42ca6776bdb1ee441a511f9a64625d732427aeb02607fc6c05c479104ca84aff"
-    },
     "study/65s/row/7105dd5b708efb6e139e@5290888a15398a508965579ecec9001be990a9b94103c1df2965c3883ffa0e00": {
       "source": "Hazzard 8e",
       "locator": "p. 1011",
@@ -168071,12 +168053,6 @@
       "locator": "p. 80",
       "firstSix": "DSM-V has defined this complex bereavement",
       "sha256": "66b9c73ae39ee954c83cf9eb9559e5e19e26538c73cc94c778bcbfed33383bec"
-    },
-    "study/65s/row/04898d49a6ba38cb2d1f@68c3661c410f05eeb3465d558a25e4cc3ac5e30016b2b8eb1789bc2cf9d329f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "The time frames are not exact",
-      "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf"
     },
     "study/65s/sentence/11a7207e753924ac9c6b@11a7207e753924ac9c6bd24a0432f3cab18f7fb104a3d6b6a645be385436a895": {
       "source": "Hazzard 8e",
@@ -168186,18 +168162,6 @@
       "firstSix": "It remains by far the most",
       "sha256": "e19d298401797561d7a38ef59fae23e37ac719b3f416e315fbd08677257cc71d"
     },
-    "study/65s/row/5981c8b7fe212dfd06e6@47792aaf086317be9fe166410d8639dcbc0ea95aaa20fe6880167edceada31c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Escitalopram 5 10 GI distress sexual",
-      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a"
-    },
-    "study/65s/row/5981c8b7fe212dfd06e6@277317e23b7a4150f1c9bd51f130ffd7e6bcde9f5e69b2a63cb0c7b2043ed880": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Sertraline 25 200 GI distress sexual",
-      "sha256": "ad4ede983187d5c2db80dbb8db7c392bab01c2932b6cd94eeda4771061fe492e"
-    },
     "study/65s/sentence/1a35e1fb57e3aead30ff@1a35e1fb57e3aead30ff3c352d1014bb203379f1960649289d37c27688710aab": {
       "source": "Hazzard 8e",
       "locator": "p. 1013",
@@ -168222,35 +168186,17 @@
       "firstSix": "The typical effects include sweating chills",
       "sha256": "da67a4d7704826ddfbb4466db9b4a69b78119116b3ccf01b30345dd65242edfd"
     },
-    "study/65s/row/f1121b5ef65e29524d48@35742d2f22af4351fbb7d93ea19d100d122ba9cb161fe6feecf7fd053f004735": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1013",
-      "firstSix": "Hopelessness Demographics eg male Caucasian Impulsivity/agitation/anxiety",
-      "sha256": "0b07ae9a59dcc755cb23e9a71ec863a06f40a5bcd27f9db4220748425db957d9"
-    },
     "study/65s/sentence/6e4fde1f0d703b4b0f0b@6e4fde1f0d703b4b0f0b047c7a0f36cbb36a6235ff01420d963b0469134041aa": {
       "source": "subspecialty/2025_paper.pdf",
       "locator": "PDF p. 17",
       "firstSix": "יש לחפש גורם אחר לעייפות מעקב",
       "sha256": "3dae3ee5d4ee7086ff1cc880b8d69c23a359dd82304f5ca6a2f9a63d2ca9ebe5"
     },
-    "study/65s/row/5981c8b7fe212dfd06e6@de426e9abb2d5a90cf9bd498a4efb45526b0b690e71aa65323a17215a0941f5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
-    },
     "study/65s/row/9cb066f084cabec62793@0c50e1039b4d31a60c70e08161ef17b4ad45931de1fe5d7d1f9f494201558f8a": {
       "source": "subspecialty/2022_paper.pdf",
       "locator": "PDF p. 18",
       "firstSix": "היותה אישה ג",
       "sha256": "80363b93ed87cf94e888d8e6d3da20ce601014d0b51e0030dce66c3a8b2174d9"
-    },
-    "study/65s/row/5981c8b7fe212dfd06e6@2316e51428fa3c56b6f9950204fc1fb4c27c8b59eee4f472acb0bcbd9711760b": {
-      "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Elderly patients 65 years of age",
-      "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
     },
     "study/65s/row/27c5d62a30055f9f1b40@fbe5d659421b9e5f8be6a23a7dbe6ae4b55c9249942a59a2d610e24810640ff3": {
       "source": "Hazzard 8e",
@@ -168264,12 +168210,6 @@
       "firstSix": "The placebo effect is powerful In",
       "sha256": "286e8e0ac17439b1dc390e0720075909bbebff0bf1a1b6de409f66b7ff47b344"
     },
-    "study/65s/row/033e3cdb0db930ce27b6@274b5b65c78cc5074ce2bfcdaa82ab3953015ce4cf4c69d38c73a915b807a95e": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "מומלץ להעלות מינון שלSERTRALINE LUSTRAL בהדרגה",
-      "sha256": "91df916926ca840662a2474f9031baa98ca2a4505c55c71eff00b3abc8af7b5e"
-    },
     "study/65s/row/91b592962512804ec64f@3a8ab9b458a38d1f9f6b57381c20063730f9833c9596db0f0aca750991aa93d1": {
       "source": "Hazzard 8e",
       "locator": "p. 1061",
@@ -168281,18 +168221,6 @@
       "locator": "p. 1018",
       "firstSix": "If patients indicate that they have",
       "sha256": "20e5319e51f84cd3cca0eadd44c8203151ceda461294a799382ba23df7110d99"
-    },
-    "study/65s/sentence/b156df61c2fba808ff01@b156df61c2fba808ff01cb8a4881a3f137ad94fb453231c552da6c0f22e3cde4": {
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.4.18",
-      "firstSix": "When reducing a person's dose of",
-      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
-    },
-    "study/65s/row/04898d49a6ba38cb2d1f@c5d58fc0426557219d85ec16624e59561c477a631ef8df5b1b75e03c4e5ab5d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "The time frames are not exact",
-      "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf"
     },
     "study/65s/sentence/bbf209e89b5ab2e6d1d6@bbf209e89b5ab2e6d1d6dcff822e6c25e6174304e39553bc9ad7ccab15bb6a5c": {
       "source": "subspecialty/2025_paper.pdf",
@@ -168317,12 +168245,6 @@
       "locator": "p. 1011",
       "firstSix": "plus question 2 mood with symptoms",
       "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
-    },
-    "study/65s/row/04898d49a6ba38cb2d1f@a339dcf9b3ac5ec9decc0c20574f63f6df08b7cca9408d8f2c4fcb7659d38b06": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "If withdrawal symptoms happen even with",
-      "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
     },
     "study/53s/row/fd05835c653c729f71ef@8269116d62f49fdc8e63579df41d1e7440f485658eee2e0153c8639887024b55": {
       "source": "Hazzard 8e",
@@ -463968,77 +463890,17 @@
         }
       ]
     },
-    "study/65s/row/6d0e4148bb46f98a78fd@cecc85fecc484e29e4370431adf02552cc6c88489ba3dcb661f5e14f92f83f28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "If patients indicate that they have",
-      "sha256": "20e5319e51f84cd3cca0eadd44c8203151ceda461294a799382ba23df7110d99",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1018",
-          "firstSix": "Some patients may need to be",
-          "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1018",
-          "firstSix": "Finding out if the patient has",
-          "sha256": "05b65d1007e8b0f260b5efa863e515878539a42582a875c08951d95a6c674f61"
-        }
-      ]
-    },
     "study/65s/sentence/55fb6d17861c6022d39a@55fb6d17861c6022d39a502f750cd0437f1be90878621ad877193432ac9bb8b4": {
       "source": "Hazzard 8e",
       "locator": "p. 123",
       "firstSix": "A score of greater than or",
       "sha256": "1c9a264a850c56f65dd94c50cd73b8288e2e70e2ec35c157fff4f5f37a9a0a15"
     },
-    "study/65s/row/832431b733519286c73f@df35acb1c7e2f7245e5bdf0614ff8ea30796db6aad4d8064081230ffc79a9970": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "Patients with suicidal ideation who are",
-      "sha256": "5b40b93702051e947890f41a1d236a63d6d77c43e377a08a06f58f4d6bba45e5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1030",
-          "firstSix": "Management and Treatment of Suicidal Patients",
-          "sha256": "9a7fc09fc73e78a596ed121fb931273a116d72d219c4e98817a643ce223ae738"
-        }
-      ]
-    },
     "study/65s/sentence/5025358ffb271df8deb2@5025358ffb271df8deb22582e0d1744fdb03bf5a5d87f3d2960746e35be4cfa1": {
       "source": "Hazzard 8e",
       "locator": "p. 1007",
       "firstSix": "Multiple studies demonstrate that around 5",
       "sha256": "524ae4ba65f08d867ca8dca6bb29f5ec5d4fccf1cf29847e0d13b3fd8a57cc02"
-    },
-    "study/65s/row/4e5b69a074e1a35b6387@4e5b69a074e1a35b638783c19c0964fdcba3d2bd9ef7d46d0f5558a98c47ef83": {
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.4.20",
-      "firstSix": "If a person has mild withdrawal",
-      "sha256": "58d4254753db577a4add03588ec61d07d3be95e5b7464011a4e7c1aeafe5ca80",
-      "also": [
-        {
-          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-          "locator": "section: 1.4.21",
-          "firstSix": "If a person has more severe",
-          "sha256": "ba656b21b21e8dc3565dc0f67510af80a2d64d26ca45cb3ea161386243938d00"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1016",
-          "firstSix": "In this background the only settings",
-          "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
-        }
-      ]
-    },
-    "study/65s/row/e9e203848b6a1d92a90c@eb2355ab8658ec79422b2447e0f128de11f35dd131746026fb824b3fd006773d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "PHQ-9 Instructions for Use Using the",
-      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
     },
     "study/65s/sentence/116548734e2a9ddddf2a@116548734e2a9ddddf2af25bc9dfcc237b092423033d43176e1069c1a87496dc": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -464060,20 +463922,6 @@
       "firstSix": "Appreciating this point is especially important",
       "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
     },
-    "study/65s/sentence/af883d1161216e3b6ef5@af883d1161216e3b6ef5152823db28e3dd02ea1507b95724349b1fa945fe4ad0": {
-      "source": "guidelines/Medsafe-2012-neuroleptic-malignant-syndrome-serotonin-syndrome.html",
-      "locator": "section: Neuroleptic Malignant Syndrome or Serotonin Syndrome?",
-      "firstSix": "Serotonergic agents either alone in high",
-      "sha256": "69b29f588596d237fdb923cd07d3056a0e0dabdd9647d9f270264b6ebe68b1cc",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
-          "locator": "section: warnings_and_cautions",
-          "firstSix": "Serotonin Syndrome Increased risk when co-administered",
-          "sha256": "789d4e615996f12fb527cf9c0115b80d2cca78d955cbd24568a06a242a48779e"
-        }
-      ]
-    },
     "study/65s/sentence/ab48f3612b507298fcd5@ab48f3612b507298fcd52bf6e3ca800b487fdb2757e55a08f393667039b3da79": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.9.1",
@@ -464087,50 +463935,6 @@
           "sha256": "2a09e5961569ddba7ef6034b2d59bf8f77bffbc865fa8f27360f3be956494ad1"
         }
       ]
-    },
-    "study/65s/sentence/6e2ec8bb7160fd53949c@6e2ec8bb7160fd53949cb8a26d40f94793f401efb94ffa58db08952198a0c4e5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1008",
-      "firstSix": "At minimum this should entail evaluation",
-      "sha256": "edcc9d3e504f61491035fb65dd5a7075784354d154f30e0f56b4842c17143526"
-    },
-    "study/65s/sentence/0986c1852b7e79e701ca@0986c1852b7e79e701ca4d816e9c87476fca7027f542c9f9192d6476f27445cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1008",
-      "firstSix": "All depressed older patients should be",
-      "sha256": "c088b73bb585ca03a110cd063842f1e53415c20180cee7dceb9a16002d9465b0",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1030",
-          "firstSix": "Contrary to the common belief asking",
-          "sha256": "ddeeecfccd90ccf5191c7e38f9bb6dd4c420171253c0c14b3de18eb19dc08f9b"
-        }
-      ]
-    },
-    "study/65s/sentence/dce7688811dd5f28d84e@dce7688811dd5f28d84e2e65a9d078052ffc7a1d1a5ed3d853c2c788ebb4c3d3": {
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
-      "locator": "section: Q.3.h. Are Antidepressants Associated With an Increased Risk of Suicide?",
-      "firstSix": "When examining the risk of suicidal",
-      "sha256": "3743d584f3d38d4cee128a58928e7c2029f12ef235d4b2d15ef1ac95da40b620"
-    },
-    "study/65s/sentence/7a623bdd2241a04d57c3@7a623bdd2241a04d57c35c38d433d6b3e1e2276faa4f6bfe42f1b9d83115f359": {
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.4.23",
-      "firstSix": "Do not routinely start treatment with",
-      "sha256": "381b7602167a8ad1ff8cb820bfad0e941aadbfeffdf12cd56626e409e0302719"
-    },
-    "study/65s/sentence/17b1d4e74e95bdf8ecee@17b1d4e74e95bdf8ecee967bd66bfc1a76a9c3e50b6219eb0f3888ac23c195a1": {
-      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "virtually identical to unipolar depression and",
-      "sha256": "7cea9b17d69b18127e1383b19c1dec5c93cdd43505ba826df0b7fb980d509094"
-    },
-    "study/65s/sentence/b6288d97a05eb44a69a5@b6288d97a05eb44a69a59156bdf8145520d4f880062f635c1afa8ccbf855d914": {
-      "source": "Hazzard 8e",
-      "locator": "p. 136",
-      "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
-      "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
     },
     "study/65s/sentence/75200fa988cd8d160023@75200fa988cd8d160023f5c82d6e96ff8df893823d70c02fbabf911542422fbf": {
       "source": "Hazzard 8e",
@@ -464151,26 +463955,6 @@
       "locator": "p. 1019",
       "firstSix": "Medically complex or cognitively impaired patients",
       "sha256": "0853a010163c1de1e3f6cfec09fd4fd7ebc15ee732dba7ed9d4c5473e8dd8a2f"
-    },
-    "study/65s/row/1fc0f9b7dd02d4dc9fb6@1fc0f9b7dd02d4dc9fb6cea6e1d6483a0ed0030da149489972634ddb3fc43e4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Some SSRIs such as paroxetine have",
-      "sha256": "b62a08d99ce4ecb4f4fca2f225b38bb4ae79f16288e96bc9363f16f241ee0b4d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 929",
-          "firstSix": "Paroxetine CR 10 12.5 40 50",
-          "sha256": "25453686afefeec2673f5f7dc7a5f84b94ab69728257c413df42f17990fe07fc"
-        },
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 3",
-          "firstSix": "Moderate Strong Kidney/urinary tract Urinary incontinence",
-          "sha256": "3fedbf1a29e19d81def4e321add96883d6eb178020b757e80720755aa4633a2e"
-        }
-      ]
     },
     "study/65s/sentence/895bdb85754ec2b69cb2@895bdb85754ec2b69cb22477bc2ae9485c433790a1df1b4fe73239c4c2721b84": {
       "source": "Hazzard 8e",
@@ -464207,10 +463991,10 @@
       ]
     },
     "study/65s/sentence/c2667e06355d762bfb25@c2667e06355d762bfb258f531ee54b8977f2b83b4fe1e052a98fc37bc20e8a7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Citalopram 5 10 20 GI distress",
-      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024",
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "3 Recommended Dosage for Speci fic",
+      "sha256": "b81e1d18d8afe41f42540a2c0c395377cbf8762e0387b8f07426c1591a0dd1ae",
       "also": [
         {
           "source": "Hazzard 8e",
@@ -464221,28 +464005,8 @@
         {
           "source": "Hazzard 8e",
           "locator": "p. 929",
-          "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-          "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
-        }
-      ]
-    },
-    "study/65s/row/5c5828a4aa7fb935930e@aab3551b2574dfa979787ff3cfe997ea4e1369a7f8ca7f4af02f6280f9fe258d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "Antidepressants do not generally work in",
-      "sha256": "c85893f15cb35e51de201f1254e535b3a600339b85db781b8e958de94136ce24",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 925",
-          "firstSix": "Psychotropics should be used only after",
-          "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1015",
-          "firstSix": "Insofar as polypharmacy is a significant",
-          "sha256": "e9a04acc6cd8676eca41460f174be931b9decfb3b5f711e570373830560cddf1"
+          "firstSix": "Sertraline 25 200 GI distress sexual",
+          "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34"
         }
       ]
     },
@@ -464286,32 +464050,6 @@
         }
       ]
     },
-    "study/65s/sentence/1661050b2cd11c0722c0@1661050b2cd11c0722c0fba43b68fca673198cd492f4c97545e21c66759d3591": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1012",
-      "firstSix": "Nevertheless even in this gold standard",
-      "sha256": "ee33094bb61d9c1b3943c50fb1bcf9c217d31cbe646e2e840e96e59b8c1c7985"
-    },
-    "study/65s/sentence/c4dd7baac7c093eb6abf@c4dd7baac7c093eb6abfda3d63f95ad3f13ab6bb03298e3f4e75ab3519671d49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Although it does not appear that",
-      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
-    },
-    "study/65s/sentence/7284df5d88771c33ca38@7284df5d88771c33ca3843232b4d381629686069d4f2601cb5bff204cedaa813": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1011",
-          "firstSix": "PHQ-9 Instructions for Use Using the",
-          "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
-        }
-      ]
-    },
     "study/65s/sentence/44d72b45eb9de457e73a@44d72b45eb9de457e73a82b857a591e1eabbb85f164a0b512e8c53ef989b7fcc": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 28",
@@ -464323,34 +464061,6 @@
           "locator": "PDF p. 28",
           "firstSix": "מומלץ להעלות מינון שלSERTRALINE LUSTRAL בהדרגה",
           "sha256": "91df916926ca840662a2474f9031baa98ca2a4505c55c71eff00b3abc8af7b5e"
-        }
-      ]
-    },
-    "study/65s/sentence/22c88046b3b161f5e136@22c88046b3b161f5e1368bd68e5cdc8a3aef2ed3b791c12713bbc4bc15c5e8b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Delirium is characterized by acute onset",
-      "sha256": "ec507612a9730f8f1923209780d4d9a681786506a2852d791d3971aba4a3db7f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 923",
-          "firstSix": "Providers should rule out delirium first",
-          "sha256": "a371003d7b6eeeb437ad94290c62e5eb1eab52a93e8a8b47a8bcdfc301d6fb54"
-        }
-      ]
-    },
-    "study/65s/row/040f5fd9d4e28d3018fa@d3691b969178d81f6b349db92069f4713cc44db1fd8e8e80bd06f74afb5a95a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
-      "also": [
-        {
-          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "FOR OFFICE CODING Maj Dep Syn",
-          "sha256": "95494c757f072efefab909cfc4ff60bb89320092bdfe1cd8dce6d42ebe0126d9"
         }
       ]
     },
@@ -464392,12 +464102,6 @@
       "firstSix": "They should also be informed that",
       "sha256": "a7017eeeb3d1693028a2fe37dc7c98708d45bae56cec0da6f60fe39ea408af0f"
     },
-    "study/65s/row/9cf9319b3e84b8ee1900@603de2f0c8a2495e6e32c50d692c21af9c02eabb7c357ac88aca4dd14c0dadc8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1024",
-      "firstSix": "Feelings of self-worth are often preserved",
-      "sha256": "d7a4cb44ce9af04c666adec05b7a9368f0b439d7820b8d288d4254268ba1322b"
-    },
     "study/65s/sentence/8b5d27f584531cf89f14@8b5d27f584531cf89f14c1bb466cf6758a869bd6e7380adc7369b6a0fe03a1b3": {
       "source": "Hazzard 8e",
       "locator": "p. 1015",
@@ -464429,12 +464133,6 @@
           "sha256": "1153db525adebb3063d0293cef934266771b2b6984a2acb28f52e06f4541b7ac"
         }
       ]
-    },
-    "study/65s/row/040f5fd9d4e28d3018fa@7ed14a04d705ea15e1a5df12b152368a28945728ca61fb2e05f09a714ffa4a90": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
     },
     "study/65s/sentence/ccbd45487f251cdd0d19@ccbd45487f251cdd0d1998bfe58500dc959f92f5d1ce576f0e1e44ec5715dea8": {
       "source": "Hazzard 8e",
@@ -464484,12 +464182,6 @@
         }
       ]
     },
-    "study/65s/sentence/4d51dc13b6da6e8c0271@4d51dc13b6da6e8c027129c90480066cf98fd65201446bad9061867123db4a8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "Often other behavioral interventions in particular",
-      "sha256": "877df5c317620ebf6c7347ffcc387d85c58b12124fd93964da3d74597d8de2b1"
-    },
     "study/65s/sentence/03d8214a5ced8e51b445@03d8214a5ced8e51b4457fb43f39d2263416691e782ae2968afe97367f86dbba": {
       "source": "Hazzard 8e",
       "locator": "p. 1009",
@@ -464538,34 +464230,6 @@
       "firstSix": "Polymorphic VT that occurs in the",
       "sha256": "7fb146421fae29095bb7f7baeea580f429b18de5c061de25bbc9e92c145bdea5"
     },
-    "study/65s/sentence/abc3f407fa39b702126e@abc3f407fa39b702126e935f438c6008696ce0863842b8ab7d2efb4decc42f4c": {
-      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Although hyperactive delirium may present with",
-      "sha256": "6c59988410f164a8d685f558f778061c73b9994280490344f85c24329e42ed39",
-      "also": [
-        {
-          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "Antidepressants have no role in this",
-          "sha256": "883d8ea84629c38cc9fe161768aa0be9f7eca93fe8b36d350163f50688a60afc"
-        }
-      ]
-    },
-    "study/65s/row/7dfd63c6a4eadee30fb8@7dfd63c6a4eadee30fb81d8a3e408448e673d408223d63e1e3bde98e0b292ea3": {
-      "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
-      "locator": "section: WARNING",
-      "firstSix": "8.6 Renal or Hepatic Impairment The",
-      "sha256": "64c394ee7e91a8328798c110645423e6d0b94e2af84f9777f07c9086cff55c86",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
-          "locator": "section: WARNING",
-          "firstSix": "Dosage decrease may be necessary when",
-          "sha256": "298284e18393714d47472d39ea1e552ee76c5284b03c1e1066e5c6f67c940d22"
-        }
-      ]
-    },
     "study/65s/sentence/fe57e32f38fefe7d6201@fe57e32f38fefe7d62019b5940dccf00fc56e0dceacc4a65a912cffb9e6b7ce5": {
       "source": "Hazzard 8e",
       "locator": "p. 1007",
@@ -464612,40 +464276,6 @@
         }
       ]
     },
-    "study/65s/row/140d30150db7d4092459@140d30150db7d40924592b26bc56cf7c99e14e2a0b2bc63af3ff8b1faf92557b": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
-      "also": [
-        {
-          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-          "locator": "section: 1.4.24",
-          "firstSix": "When prescribing antidepressant medication for older",
-          "sha256": "46a7f22411fb08a428b7d8f3117436838dc054a347f82099c2354987f10eec3f"
-        }
-      ]
-    },
-    "study/65s/row/f32529c0e687195a6778@dac09f1bcd25f07e3f687908d29963503f7cef908a10f9861488e8fb0325e063": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1012",
-          "firstSix": "Recognize that antidepressant medications involve risks",
-          "sha256": "322fa1ffeb20036ab233653e736256cee28e96a6d0871a707ca846e57b715d59"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1012",
-          "firstSix": "And as discussed below major depression",
-          "sha256": "bc507a9d7df67232c8ab5df201ad1714202f138486366d98ec36fae562f6c25f"
-        }
-      ]
-    },
     "study/65s/sentence/4d90a71ac1de833e1d07@4d90a71ac1de833e1d070f12c280f467faffbca5437697e7e545c820ac829d28": {
       "source": "Harrison 22e",
       "locator": "p. 3517",
@@ -464657,54 +464287,6 @@
           "locator": "section: Neuroleptic Malignant Syndrome or Serotonin Syndrome?",
           "firstSix": "Table 1 Characteristics of NMS and",
           "sha256": "3c960f2b73d1e266dee29037fa6aa203d016cad6666f82836f1d862382393bff"
-        }
-      ]
-    },
-    "study/65s/sentence/77fc81f193d9d6a03d9d@77fc81f193d9d6a03d9d7831b41a0495bbc23f638fc2a213b893015babd844f6": {
-      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "The initial view was that patients",
-      "sha256": "74980ab21d6b995b23bebb6c1b197b25792a918778baee530e9588882894d121",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 905",
-          "firstSix": "Treating depression and anxiety may lead",
-          "sha256": "7fcaa156d0328834d62322d31521f7798acae0df7f13d490b89ae84d34ae9f26"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 136",
-          "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
-          "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
-        }
-      ]
-    },
-    "study/65s/row/e9e203848b6a1d92a90c@be3c5d36e513875a98b6be897cd3786461844b940fdb93b76c2d38cdd61ec56f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "Antidepressants treat major not minor depression",
-      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1012",
-          "firstSix": "Although subsyndromal depression seems to have",
-          "sha256": "4694d4a7fee1465b71dffb02d8b3c8aadfb2f50de8e0b6a653fc62b615e1d846"
-        }
-      ]
-    },
-    "study/65s/row/5791e9f965dc74a5135f@5791e9f965dc74a5135fcd9cdf0958ebaa734b69617817c60876a63e5dc46ce9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
-      "also": [
-        {
-          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
-          "locator": "PDF p. 7",
-          "firstSix": "PHQ-9 Scores and Proposed Treatment Actions",
-          "sha256": "e5cb4b6d09ebe319e856e4acd2b7e5da1d878eab2f426287ead7690d084499c2"
         }
       ]
     },
@@ -464731,46 +464313,6 @@
           "locator": "section: Table 1",
           "firstSix": "Group exercise A group physical activity",
           "sha256": "b04dd09fba675442aacf72a3288bc1ad572cec250409a7d012d7fc0b4cb1ca93"
-        }
-      ]
-    },
-    "study/65s/sentence/8cbe77b60db6706b8ba2@8cbe77b60db6706b8ba2fead88f3843cc6b7b77cb8fe3c39e7be13c910a2046d": {
-      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
-      "locator": "section: New data for QT prolongation with citalopram and escitalopram",
-      "firstSix": "The maximum dose of both medicines",
-      "sha256": "a3f53d60248a3e716f6a5daf64fe35824fdc2856722235e1015eb368e9adc6d2",
-      "also": [
-        {
-          "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "Elderly patients 65 years of age",
-          "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
-        },
-        {
-          "source": "guidelines/MoH-IL-Cipralex-escitalopram-physician-leaflet-2021-05-Rishum_21_551514721.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "Elderly patients 65 years of age",
-          "sha256": "3e41187c3390231a65a034fcc2463c037dbf5c8c99c18d425d9108ebe19b737d"
-        }
-      ]
-    },
-    "study/65s/row/444004b0afd229e58b04@7d7b197c62ce6574a13ae79d9df898fc096a352ea6a00ad1a5d947c751f69bbe": {
-      "source": "guidelines/PMC10881750-prolonged-grief-diagnosis-criteria-fulltext.xml",
-      "locator": "section: Introduction",
-      "firstSix": "The DSM-5-TR specifies that the loss",
-      "sha256": "a2dbec264cfd8ed7aec5a307114380829f6f5efc7a6e9298dad7b847d5793dcd",
-      "also": [
-        {
-          "source": "guidelines/PMC10881750-prolonged-grief-diagnosis-criteria-fulltext.xml",
-          "locator": "section: Introduction",
-          "firstSix": "A PGDICD-11 diagnosis however only requires",
-          "sha256": "77b129a76f2f2718c5ab23924974ecf31b7413fc589a526eb8f26c654ca0ab1a"
-        },
-        {
-          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "A working group for the International",
-          "sha256": "86f12673dec11222a05cba4aa1b754b6a840e7291daa831f85ce1383a6656438"
         }
       ]
     },
@@ -464806,43 +464348,25 @@
         }
       ]
     },
-    "study/65s/sentence/252b5083cb6fc8b2789d@252b5083cb6fc8b2789d4a593467e329297cbc04369c3b41acd39cce71bdfa19": {
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "PHQ-9 Scores and Proposed Treatment Actions",
-      "sha256": "e5cb4b6d09ebe319e856e4acd2b7e5da1d878eab2f426287ead7690d084499c2"
-    },
     "study/65s/sentence/7e40681af2d3f7144cb7@7e40681af2d3f7144cb78589c0941b3dd2147283c18ee81cc75ef4521f9f8e8b": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.4.18",
       "firstSix": "When reducing a person's dose of",
       "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
     },
-    "study/65s/sentence/ec14952e7d6ef6082999@ec14952e7d6ef60829993413a9e27db8ebe7190592455f01ae8e88a32634eb78": {
-      "source": "guidelines/PubMed-21216470-Kersting-2011-JAffectDisord-complicated-grief-prevalence-population-sample-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Predictors of higher risk for developing",
-      "sha256": "af78ccd92fa1ff66f5ace33b2b063c0f0f158a18e973598a0ffd913749008f10",
-      "also": [
-        {
-          "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
-          "locator": "section: COMPLICATED GRIEF IN OLDER ADULTS",
-          "firstSix": "CG is associated with female gender",
-          "sha256": "c5bcbc1fe594a3d032953793b7e9c52367489b253a9bdaf4af1c7ccd8c875540"
-        },
-        {
-          "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
-          "locator": "section: COMPLICATED GRIEF IN OLDER ADULTS",
-          "firstSix": "A history of anxiety disorders or",
-          "sha256": "12bdf1279bf97e48c0cee0aa749b43c350a49ae625ea4a2f1e658fdbb76fb9b1"
-        }
-      ]
-    },
     "study/65s/sentence/947fa5e37d4620f84e62@947fa5e37d4620f84e627f492123d546f7a3a25b601bf9e123cfab24dd3a0b35": {
       "source": "Hazzard 8e",
       "locator": "p. 1014",
       "firstSix": "If no improvements have occurred after",
-      "sha256": "35cf272397c1c5b86c95a3707014b32e7e3939b3153ad6c35fbcc6378fef6002"
+      "sha256": "35cf272397c1c5b86c95a3707014b32e7e3939b3153ad6c35fbcc6378fef6002",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1012",
+          "firstSix": "If a treatment does not work",
+          "sha256": "301e9145ec3008157e5387196076f3436fb5296181236299179fb4532b08a717"
+        }
+      ]
     },
     "study/65s/sentence/fc8d13dc269b30a85247@fc8d13dc269b30a85247886d18e3711140a5ebc98fe3e4f115205e8dafd34ceb": {
       "source": "Hazzard 8e",
@@ -464896,32 +464420,6 @@
         }
       ]
     },
-    "study/65s/row/aeb598e7074b13323a2a@aeb598e7074b13323a2abfd9ee97f73c20c0d98fe9f9297aa577df44d8c9d036": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "The typical effects include sweating chills",
-      "sha256": "da67a4d7704826ddfbb4466db9b4a69b78119116b3ccf01b30345dd65242edfd",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1016",
-          "firstSix": "and shock-like sensations",
-          "sha256": "fb4b3c6380e8d14388e2400473e3174a2c3680d1d5e65914f8b6d452a3c5c340"
-        },
-        {
-          "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
-          "locator": "section: Table 6.3.",
-          "firstSix": "Discontinuation symptoms generally have an earlier",
-          "sha256": "ea0546704e9766292a5e85b79f42aabcb383916e6442fb5ce9357bbffea6dafd"
-        }
-      ]
-    },
-    "study/65s/sentence/7b176769ceb359c8e446@7b176769ceb359c8e44658c434d6b6a52750066da4de7013f87a68f140345a03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "They are considered first-line therapy for",
-      "sha256": "4ea6794426b7928aa934d65a2dc0bde6e23aa76aab7ea0991e86ad21b151e4f4"
-    },
     "study/65s/row/0651f09bc16f3a032906@0651f09bc16f3a0329062b47e9fea1aff3c9574d947f69ac380299da47539f7a": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.4.14",
@@ -464948,20 +464446,6 @@
       "firstSix": "It is now known that even",
       "sha256": "446c2d6d3eeb271dfa176aa7f19920914b95552504f86a1076c52997c8bbdd04"
     },
-    "study/65s/sentence/2a44862fa8bc6c8912ac@2a44862fa8bc6c8912ace9ee6da8374d0b2fee0a11743289d728d89cc1a88259": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "The typical effects include sweating chills",
-      "sha256": "da67a4d7704826ddfbb4466db9b4a69b78119116b3ccf01b30345dd65242edfd",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3659",
-          "firstSix": "TCAs and Tetracyclics 10-80 50-200 20-60",
-          "sha256": "625eb03e88acd39f72e2a7315939afb2221fc6fdf5176242cfa0d83311043177"
-        }
-      ]
-    },
     "study/65s/sentence/158ab39b69d0054f3620@158ab39b69d0054f3620dd37c976b086b287e83159dd7d9fae8fa551720e06a7": {
       "source": "Hazzard 8e",
       "locator": "p. 1016",
@@ -464973,20 +464457,6 @@
       "locator": "PDF p. 7",
       "firstSix": "A commonly used scale is the",
       "sha256": "88506761eb486631437e82d9293512bd8618e55369485b3c173fd3bf7db8f3a1"
-    },
-    "study/65s/sentence/7c74b9cb885bb22dc53d@7c74b9cb885bb22dc53d1367a2d5d8a4ed58a620f9c711b56db626dc0625f702": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "PHQ-9 Instructions for Use Using the",
-      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1011",
-          "firstSix": "Add these together to calculate the",
-          "sha256": "cedee95ee7e103bf06fedd3379d2d97f594a4fd2f028912a272887a30c6e76da"
-        }
-      ]
     },
     "study/65s/sentence/349f22840ec54950d88d@349f22840ec54950d88df7dbc40fbf9c0d59fce3b4392d3d3b7e005d8e6cd697": {
       "source": "Hazzard 8e",
@@ -465020,57 +464490,17 @@
         }
       ]
     },
-    "study/65s/sentence/5f831326263bdea0bdc2@5f831326263bdea0bdc2d1590817feb077673b633daf309259a4c214ec2684f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "The placebo effect is powerful In",
-      "sha256": "286e8e0ac17439b1dc390e0720075909bbebff0bf1a1b6de409f66b7ff47b344",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1014",
-          "firstSix": "This appears especially so in less",
-          "sha256": "32401dcc16a1454dc03739f93502905132833fbb8da3fae39800fba37743be6d"
-        }
-      ]
-    },
-    "study/65s/sentence/dafc068ba3ee637f3098@dafc068ba3ee637f30982aec706f28c00565f0970b1ae9cd3d99e1567f3de2bd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "PHQ-9 Instructions for Use Using the",
-      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
-    },
-    "study/65s/sentence/c923a56a6cd93cd0633c@c923a56a6cd93cd0633c76be8950538dde1c9fca80069c213cd6b12c5e400df8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 136",
-      "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
-      "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e",
-      "also": [
-        {
-          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
-          "locator": "PDF p. 9",
-          "firstSix": "Medical Condition Lab Test Hypo Hyperthyroidism",
-          "sha256": "5aac02a2adf568d0fe8e5a807f218c747ec824e0db3dd29a86ea1e2d1d715bcd"
-        }
-      ]
-    },
     "study/65s/row/2dddc015ab69d6655299@2dddc015ab69d6655299f821c456ee1dc5623aa83abf7fadc6dcb382f298ad24": {
       "source": "Hazzard 8e",
       "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
-    },
-    "study/65s/sentence/0f505e30aa86b6ed8cf3@0f505e30aa86b6ed8cf3bb45588f9a876edb61ae92112c911184bbc0a00cb793": {
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.4.16",
-      "firstSix": "When stopping a person's antidepressant medication",
-      "sha256": "4a6caeb05f6d6cf8d40978bff0bcac1ef890f97c411d2a9962d16e1bd67a49a2",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
       "also": [
         {
-          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-          "locator": "section: 1.4.18",
-          "firstSix": "When reducing a person's dose of",
-          "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+          "source": "Hazzard 8e",
+          "locator": "p. 1011",
+          "firstSix": "plus question 2 mood with symptoms",
+          "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
         }
       ]
     },
@@ -465094,37 +464524,11 @@
       "firstSix": "When prescribing antidepressant medication ensure people",
       "sha256": "f06047ed16cd6a3ce6d6723dc02fcb807dac7b826ae6ef47269f657f2acf8588"
     },
-    "study/65s/row/e9e203848b6a1d92a90c@9238f9f32e5e8e0c5742746d626e974208c81fdce9e34219427b4f5133797129": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "PHQ-9 Instructions for Use Using the",
-      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
-    },
     "study/65s/sentence/b679f602b502c24f262c@b679f602b502c24f262cf5a2337df59532d2f744bbfcd69fa6fa2f48ab95fc8c": {
       "source": "Harrison 22e",
       "locator": "p. 3666",
       "firstSix": "A rational approach to selecting which",
       "sha256": "f7b8b87bd964fb554e4db91ee412e019ee0921e5d73310f8f312fab6f6a4c3dd"
-    },
-    "study/65s/sentence/b9511c910fb142adb5b6@b9511c910fb142adb5b6edea643010187c3d24d37843abff64be27327ed2c27d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "Antidepressants treat major not minor depression",
-      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1008",
-          "firstSix": "Two core features of geriatric depression",
-          "sha256": "8d611a77b9b8320889cf75e55202289d3bab4df74cb530bf1bda7268b25432b3"
-        },
-        {
-          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-          "locator": "section: 1.5.2",
-          "firstSix": "Discuss treatment options with people with",
-          "sha256": "e5e0e70ad1a9aa12da1a9b6270651bb0e1aa68d83203eb7053d283b8cf716580"
-        }
-      ]
     },
     "study/65s/sentence/46fe854be950541e5e73@46fe854be950541e5e73a56d43a81f8f481492b03390924ba4482444211daafc": {
       "source": "Hazzard 8e",
@@ -465208,26 +464612,6 @@
       "firstSix": "Several factors are associated with increased",
       "sha256": "f0f40c06167f6580dde84c188e2f249f2b0a1c3b5b96ccf77cc6b6f92e868282"
     },
-    "study/65s/sentence/4123bab8f53ef3ef2990@4123bab8f53ef3ef29900b1851cc10f1c856102cf11caa9925901f66e2bb42b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "Several factors are associated with increased",
-      "sha256": "f0f40c06167f6580dde84c188e2f249f2b0a1c3b5b96ccf77cc6b6f92e868282"
-    },
-    "study/65s/sentence/bd82571e5da83f7c28bf@bd82571e5da83f7c28bfc0dd3cbeb3d8f7be0c121c5874f3425c683518db72e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1030",
-      "firstSix": "Generally the greater is the number",
-      "sha256": "a94201f85135fdb50df04edf8cf8b6540108ade587819c3e5c012a7c68c4f70e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1013",
-          "firstSix": "Hopelessness Demographics eg male Caucasian Impulsivity/agitation/anxiety",
-          "sha256": "0b07ae9a59dcc755cb23e9a71ec863a06f40a5bcd27f9db4220748425db957d9"
-        }
-      ]
-    },
     "study/65s/sentence/c59fe5ff0cbe0dd35420@c59fe5ff0cbe0dd354209e580c6f045d686520387d15b76d13d746be5c9d516c": {
       "source": "Hazzard 8e",
       "locator": "p. 1008",
@@ -465254,26 +464638,6 @@
       "firstSix": "Management and Treatment of Suicidal Patients",
       "sha256": "9a7fc09fc73e78a596ed121fb931273a116d72d219c4e98817a643ce223ae738"
     },
-    "study/65s/row/fe13e1ce8c6db55d041e@1bddb500a2923e24d525b1bb93ad42fe0d741bfcf11b662317f45b124a320cac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 900",
-      "firstSix": "CLINICAL PRESENTATION The most common clinical",
-      "sha256": "05c3bb3e89c580e1f327176e77d5200d6f68321bd4f23ffbb538f329774e31d5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 900",
-          "firstSix": "Many patients are not aware of",
-          "sha256": "7db46a420bda74810d0b0a1c43e6d04dfa7c2179a62e441889494485dcbdf3f8"
-        }
-      ]
-    },
-    "study/65s/row/258added7632200c9cf4@4d0bcd01997348cbac8eb40aad4773e8b7177b4bd2f5038a5913e63dd7883a21": {
-      "source": "Hazzard 8e",
-      "locator": "p. 921",
-      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
-      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
-    },
     "study/65s/sentence/457b25c2a11b82e1f850@457b25c2a11b82e1f850d8ca34e03679b616bd082253a5141d0146e33c0bda4d": {
       "source": "Hazzard 8e",
       "locator": "p. 905",
@@ -465285,40 +464649,6 @@
       "locator": "p. 1008",
       "firstSix": "It is associated with disability cognitive",
       "sha256": "1f2a51df586838d62997c422853b053f8195ab257bc72be1f0aca7a0cdfa8572"
-    },
-    "study/65s/row/ac8c44d3bf1e237a9b46@6f02d088fb2782c90d67cc6ed8de191dccfc008b40109337d497e4bd7c2afea0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1008",
-      "firstSix": "Two core features of geriatric depression",
-      "sha256": "8d611a77b9b8320889cf75e55202289d3bab4df74cb530bf1bda7268b25432b3",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 905",
-          "firstSix": "Older patients with depression frequently complain",
-          "sha256": "a974cc55d6fc3a96577fbf0f7eff2cefb8c647251788438b3151481427dc1470"
-        }
-      ]
-    },
-    "study/65s/row/f32529c0e687195a6778@5dc7fdbbc532e0dc7cb7d154e01fda3d0dd7a1807f772d3324ba2dd8174e2a6c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1012",
-      "firstSix": "Recognize that antidepressant medications involve risks",
-      "sha256": "322fa1ffeb20036ab233653e736256cee28e96a6d0871a707ca846e57b715d59",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1012",
-          "firstSix": "And as discussed below major depression",
-          "sha256": "bc507a9d7df67232c8ab5df201ad1714202f138486366d98ec36fae562f6c25f"
-        }
-      ]
-    },
-    "study/65s/row/9cf9319b3e84b8ee1900@25183d63b96a813403d6b6de46d29ae89b2a5080062cfb2023250659d25b8e3f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1024",
-      "firstSix": "While a longing to be reunited",
-      "sha256": "674e112f29e3c051868aaea5449c287a5af36424fc8d4c072c0f65d1fbbeaa83"
     },
     "study/65s/row/727307ea22482fd0744d@8032f273fcf23fedbe816db877d1fe637c0390d17455f209898aa0f43f0859ff": {
       "source": "Hazzard 8e",
@@ -465334,49 +464664,11 @@
         }
       ]
     },
-    "study/65s/row/444004b0afd229e58b04@10535a9d72a385d3489911d9222ba33fbad80d2f0bbcd218763e0da6568c32f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 80",
-      "firstSix": "Estimates suggest that 9 to 25",
-      "sha256": "89133605331c1fbca5ccb3edd3a35a10f75a054031ada6cf439e0a64d1f03916"
-    },
     "study/65s/sentence/65445aab3e8660e801d8@65445aab3e8660e801d81155ea750f72f901662ff4a8f4715c71f873f63edc98": {
       "source": "Hazzard 8e",
       "locator": "p. 1011",
       "firstSix": "PHQ-9 Instructions for Use Using the",
       "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
-    },
-    "study/65s/row/6d0e4148bb46f98a78fd@67d12c8584526ddf1158c276c099403e6f628ed664645066d9a07d1ceb90a9a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "Finding out if the patient has",
-      "sha256": "05b65d1007e8b0f260b5efa863e515878539a42582a875c08951d95a6c674f61",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1018",
-          "firstSix": "Some patients may need to be",
-          "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1018",
-          "firstSix": "Hospitalization can provide a safe environment",
-          "sha256": "3325795d6c051c447b2531242d8b14c9d2655a3d03f7722756705e7f4dbe28d4"
-        }
-      ]
-    },
-    "study/65s/row/832431b733519286c73f@40047ce30fc66439475f2dfa7db00cc84df9b64335f99c82cd6266c015248cd4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1030",
-      "firstSix": "Management and Treatment of Suicidal Patients",
-      "sha256": "9a7fc09fc73e78a596ed121fb931273a116d72d219c4e98817a643ce223ae738"
-    },
-    "study/65s/row/258added7632200c9cf4@11b44f28510b1f1c291f05bc49503df18ea36efb460979b7b24a49502e016e40": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "Methylphenidate has been associated with significant",
-      "sha256": "ac7058c366fc2b2481d09b5fb40077ac657bd0bb9ac5d2433641f1b3e9de8a2f"
     },
     "study/65s/sentence/ab90a64051ce0a8133ed@ab90a64051ce0a8133edb9d7067ee5691b3a1f41a96c99b9860ab7c7b8b8065e": {
       "source": "Hazzard 8e",
@@ -465396,7 +464688,967 @@
       "firstSix": "plus question 2 mood with symptoms",
       "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
     },
-    "study/65s/row/5c5828a4aa7fb935930e@30b0f6486e11ca0e9159f1a20aa6a1dd113a7863e38f496788679c6336774855": {
+    "study/65s/row/3c18520a6740597f3c44@f40a33a8c0518ce6839df357e4f1cdc2b6bb6762bb64ded7e72f95006bd3403d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "If patients indicate that they have",
+      "sha256": "20e5319e51f84cd3cca0eadd44c8203151ceda461294a799382ba23df7110d99",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1018",
+          "firstSix": "Some patients may need to be",
+          "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1018",
+          "firstSix": "Finding out if the patient has",
+          "sha256": "05b65d1007e8b0f260b5efa863e515878539a42582a875c08951d95a6c674f61"
+        }
+      ]
+    },
+    "study/65s/row/73910fa40f1819cc7450@73910fa40f1819cc7450dba5195e857c61c611c3872649c646245ee4b2430624": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Patients with suicidal ideation who are",
+      "sha256": "5b40b93702051e947890f41a1d236a63d6d77c43e377a08a06f58f4d6bba45e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1030",
+          "firstSix": "Management and Treatment of Suicidal Patients",
+          "sha256": "9a7fc09fc73e78a596ed121fb931273a116d72d219c4e98817a643ce223ae738"
+        },
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.2.9",
+          "firstSix": "If a person with depression presents",
+          "sha256": "eff6cc05e5cfa0bdeb07560c72d5a3a7c8a19f38b1fe77a80fc0d4d5a5120802"
+        }
+      ]
+    },
+    "study/65s/row/bf7e9455767cb3292f8b@bf7e9455767cb3292f8b98f160e029d9572b98ff07db4909bc27379836afdf0f": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.20",
+      "firstSix": "If a person has mild withdrawal",
+      "sha256": "58d4254753db577a4add03588ec61d07d3be95e5b7464011a4e7c1aeafe5ca80",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.4.21",
+          "firstSix": "If a person has more severe",
+          "sha256": "ba656b21b21e8dc3565dc0f67510af80a2d64d26ca45cb3ea161386243938d00"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1016",
+          "firstSix": "In this background the only settings",
+          "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
+        }
+      ]
+    },
+    "study/65s/sentence/aea0327a95ccbcaaca05@aea0327a95ccbcaaca05892dde28508f7eaf45a8cc70019626815fed5297aef3": {
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "BOX 22.3 Suicide in Older Adults",
+      "sha256": "d3282980218a9c527edeb25ce38665ab1002e37c2990cee390b8958ff5f592c8",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "End-of-life issues Adapted from de Mendonça",
+          "sha256": "da681a729ccfb7529b45631b903c5bc8dbaa24fdc0e49eef6ceeaff7f19d046e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1013",
+          "firstSix": "Hopelessness Demographics eg male Caucasian Impulsivity/agitation/anxiety",
+          "sha256": "0b07ae9a59dcc755cb23e9a71ec863a06f40a5bcd27f9db4220748425db957d9"
+        }
+      ]
+    },
+    "study/65s/row/f745c49306473f5f8bb7@31a0b5c541d0a0c1e1757f8422c9ef095705662aa70b670b1755a9edb0e7448e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
+    },
+    "study/65s/row/ad30bceecff1e35927df@1bddb500a2923e24d525b1bb93ad42fe0d741bfcf11b662317f45b124a320cac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "CLINICAL PRESENTATION The most common clinical",
+      "sha256": "05c3bb3e89c580e1f327176e77d5200d6f68321bd4f23ffbb538f329774e31d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 900",
+          "firstSix": "Many patients are not aware of",
+          "sha256": "7db46a420bda74810d0b0a1c43e6d04dfa7c2179a62e441889494485dcbdf3f8"
+        }
+      ]
+    },
+    "study/65s/sentence/71ab8d95204ca64e1cdc@71ab8d95204ca64e1cdceb8c9dbb3276286d378423720b210c9b8ef67945d5a4": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Serotonin Syndrome Increased risk when co-administered",
+      "sha256": "789d4e615996f12fb527cf9c0115b80d2cca78d955cbd24568a06a242a48779e",
+      "also": [
+        {
+          "source": "guidelines/Medsafe-2012-neuroleptic-malignant-syndrome-serotonin-syndrome.html",
+          "locator": "section: Neuroleptic Malignant Syndrome or Serotonin Syndrome?",
+          "firstSix": "Serotonergic agents either alone in high",
+          "sha256": "69b29f588596d237fdb923cd07d3056a0e0dabdd9647d9f270264b6ebe68b1cc"
+        }
+      ]
+    },
+    "study/65s/row/b76ef6cada53daeaef36@4d0bcd01997348cbac8eb40aad4773e8b7177b4bd2f5038a5913e63dd7883a21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "study/65s/sentence/57b62eb5a2ebc58bb0c6@57b62eb5a2ebc58bb0c6ee02c6b3dbd122671b444c57cef4841577d47718012c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1008",
+      "firstSix": "All depressed older patients should be",
+      "sha256": "c088b73bb585ca03a110cd063842f1e53415c20180cee7dceb9a16002d9465b0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1008",
+          "firstSix": "At minimum this should entail evaluation",
+          "sha256": "edcc9d3e504f61491035fb65dd5a7075784354d154f30e0f56b4842c17143526"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1030",
+          "firstSix": "Contrary to the common belief asking",
+          "sha256": "ddeeecfccd90ccf5191c7e38f9bb6dd4c420171253c0c14b3de18eb19dc08f9b"
+        }
+      ]
+    },
+    "study/65s/sentence/15a1877afaf9554878fc@15a1877afaf9554878fcde49a594f03811910d07e618777ed6d4f9838bc27c49": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.h. Are Antidepressants Associated With an Increased Risk of Suicide?",
+      "firstSix": "When examining the risk of suicidal",
+      "sha256": "3743d584f3d38d4cee128a58928e7c2029f12ef235d4b2d15ef1ac95da40b620"
+    },
+    "study/65s/sentence/786c49468ffd01526bfb@786c49468ffd01526bfb0a6b80dd961b2a4a2cad83541dfe2fc7fa93faa812eb": {
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "virtually identical to unipolar depression and",
+      "sha256": "7cea9b17d69b18127e1383b19c1dec5c93cdd43505ba826df0b7fb980d509094",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "It is also important to avoid",
+          "sha256": "db0fa114421234f8079502b0df8bed578a83ac19f19921caa1a556b51cd62d97"
+        }
+      ]
+    },
+    "study/65s/sentence/7dbded6f4572bb63f36c@7dbded6f4572bb63f36cdd372fb3edfe81a1b24ddf54e1a44c90e87335148ba0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
+      "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
+    },
+    "study/65s/sentence/363ef79b15912575bf71@363ef79b15912575bf71bafa99f75263b3cdd3048f1b00a4ce58bfbac5324b95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1013",
+      "firstSix": "Hopelessness Demographics eg male Caucasian Impulsivity/agitation/anxiety",
+      "sha256": "0b07ae9a59dcc755cb23e9a71ec863a06f40a5bcd27f9db4220748425db957d9",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Previous suicide attempts",
+          "sha256": "0fc918400cdc81276cdfa5bc1536400cc36d24f745591f1e300259bc97850ccf"
+        },
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Financial restriction",
+          "sha256": "5fb1d0cda3a1d5f92a1fb2b4dbcccabadca2a806b2c868d0ef87c825c63f8e5e"
+        }
+      ]
+    },
+    "study/65s/sentence/ba55da684839cba9b5d2@ba55da684839cba9b5d298b52d730bf51e97c26430a368d16069b58ee6c4315c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Nevertheless even in this gold standard",
+      "sha256": "ee33094bb61d9c1b3943c50fb1bcf9c217d31cbe646e2e840e96e59b8c1c7985",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1012",
+          "firstSix": "This real-world rate is considerably lower",
+          "sha256": "44fc093c1318d453540d4b1b8a8a75a3a774b5bb5af351e8f6730a42377b2755"
+        }
+      ]
+    },
+    "study/65s/sentence/91ebf6864473ce6a6d49@91ebf6864473ce6a6d495eff74b57755fe92baf99450e0f11fd097bd807e725b": {
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Complicated Grief An evolving concept in",
+      "sha256": "0792263709b743aee111ed6958028e102a041c0b4e50c25cb441db3ed47d65f0",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Although both diagnoses carry some level",
+          "sha256": "92f5715002ea072698a767b135a6faabd15178d9a5bdde0c2496efeb6854a42e"
+        },
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Studies show that CGT has better",
+          "sha256": "ae8bc44789a7dd4c89468f0bc8f8e975846f7557c733d099a929bce9ad4427c8"
+        }
+      ]
+    },
+    "study/65s/row/61d5791a10c795fcbfdb@61d5791a10c795fcbfdb9a55cee55df441153b9cb3ef2d26bc2b8143df6f48a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Paroxetine CR 10 12.5 40 50",
+      "sha256": "25453686afefeec2673f5f7dc7a5f84b94ab69728257c413df42f17990fe07fc",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Moderate Strong Kidney/urinary tract Urinary incontinence",
+          "sha256": "3fedbf1a29e19d81def4e321add96883d6eb178020b757e80720755aa4633a2e"
+        },
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 32",
+          "firstSix": "יש עדיפות למתן Citalopram על פני",
+          "sha256": "5acfd86e133f1b4513db558daea75409e75299c050cb289f3ab9fdcb340d55b2"
+        }
+      ]
+    },
+    "study/65s/row/9a12793ee6fd5e5df400@b590789f3a5261faf5fdece9bf267688a0b4f23bbb2e1384da89cf19aae507b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Antidepressants do not generally work in",
+      "sha256": "c85893f15cb35e51de201f1254e535b3a600339b85db781b8e958de94136ce24",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 925",
+          "firstSix": "Psychotropics should be used only after",
+          "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1015",
+          "firstSix": "Insofar as polypharmacy is a significant",
+          "sha256": "e9a04acc6cd8676eca41460f174be931b9decfb3b5f711e570373830560cddf1"
+        }
+      ]
+    },
+    "study/65s/row/ccb2ee8504aaeaa25de6@4bccbd67b87227a0d3d4beea3073d11ee3eac81207ef638707078cae5cb90f13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1008",
+      "firstSix": "Two core features of geriatric depression",
+      "sha256": "8d611a77b9b8320889cf75e55202289d3bab4df74cb530bf1bda7268b25432b3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 905",
+          "firstSix": "Older patients with depression frequently complain",
+          "sha256": "a974cc55d6fc3a96577fbf0f7eff2cefb8c647251788438b3151481427dc1470"
+        }
+      ]
+    },
+    "study/65s/sentence/a68c6b1acdaf407bc217@a68c6b1acdaf407bc217809325d99d23459564e128c0729fc69050789c8e93f9": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "סוכרת לא מאוזנת ב",
+      "sha256": "be61c752e95c65710097ff3b88ad6294f105be5c2c67f322363257cfbf284060",
+      "also": [
+        {
+          "source": "subspecialty/2023_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "65ב ד",
+          "sha256": "fbd35b0102e1362b07da28199cee9a4fa6b0b1f7985481ae34bc4de8bd7bf502"
+        }
+      ]
+    },
+    "study/65s/row/6e67a312490321fbe749@045779b6f6affd7f2a791ea5dbec53b21f15caab79d880a96897c754cf400ddb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Recognize that antidepressant medications involve risks",
+      "sha256": "322fa1ffeb20036ab233653e736256cee28e96a6d0871a707ca846e57b715d59",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1011",
+          "firstSix": "plus question 2 mood with symptoms",
+          "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+        },
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.4.24",
+          "firstSix": "When prescribing antidepressant medication for older",
+          "sha256": "46a7f22411fb08a428b7d8f3117436838dc054a347f82099c2354987f10eec3f"
+        }
+      ]
+    },
+    "study/65s/sentence/3dd6bcee228680677b2d@3dd6bcee228680677b2db8bbc5c7b91f6721f96441fa3cf7c37ca3ddcd767df3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Although it does not appear that",
+      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
+    },
+    "study/65s/sentence/e008a14317cb165c84cb@e008a14317cb165c84cbfcd222b3b13f95409a82d2b4b6f04c602e38c613203e": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "המטופלת מדווחת על מצב רוח ירוד",
+      "sha256": "343e6a2b578486415e942e26b26e4cbaa71a861b39d799234696945147d6b417",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "הטיפול בבעלה הסיע ודי 66",
+          "sha256": "9e33cbd6acb836f3d455f6ba1f24315dd55593bd5dac6adf14f62440f264ee90"
+        },
+        {
+          "source": "subspecialty/2023_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "65ב ד",
+          "sha256": "fbd35b0102e1362b07da28199cee9a4fa6b0b1f7985481ae34bc4de8bd7bf502"
+        }
+      ]
+    },
+    "study/65s/sentence/5435e296650fa14204ab@5435e296650fa14204ab700f2fbe6de3916580a024187d42614ae78c2403f7a2": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "מדובר בMinor Depression מומלץ מעקב בלבד",
+      "sha256": "fb5f98618358edcd9b9341bc15dfce819a4b446a8d091f4b8ebf98510d16d930",
+      "also": [
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "57ב ג",
+          "sha256": "d32afc947a8187e92eddb75a8243a11e31bbef6ba4b2b1f83ac07422c27a58df"
+        },
+        {
+          "source": "subspecialty/2024a_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "16ב ד",
+          "sha256": "0ad10e3a29c614c4c33cde0e8291c5f9fe7a021914595e78e91eb1cada8bbf82"
+        }
+      ]
+    },
+    "study/65s/sentence/4822e141e6d4c720c21b@4822e141e6d4c720c21b6726fe1c23b7b74d6a4e3d63757dc33ddb992a8c66d3": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "איזה טיפול סביר שקיבל א",
+      "sha256": "f2cb3bf464c2dc72bbcaefb58cabc8d9dec4ac2151573d0ebb5003750da117d6",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "נוגדי דיכאון ג",
+          "sha256": "9860e253cc7ea9b487d2eb6fac66b8ffcaaac2eb1c588d71fafeb8b3cdc1f81c"
+        },
+        {
+          "source": "subspecialty/2022_key.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "19ב",
+          "sha256": "8e1de678e796e855168dd54fac683bc2117ef19f31a7708604bf8304fca3d0d3"
+        }
+      ]
+    },
+    "study/65s/sentence/74a22525f0a2d109f875@74a22525f0a2d109f875195ad1239d8bb64d5b39e683a1247584492028cc9a16": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "דליריום משני לטיפול ב Paroxetine ב",
+      "sha256": "3d5cb96379158330d7b3fe3d4e366776045a978d4fd91f3758dad8edba7c1cd4",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "Serotonin Syndrome משני לטיפול ב Citalopram",
+          "sha256": "9e210b4eb6bc3c1c442655feeef395a7127abcc96eff3b1cde88e26e7d15a796"
+        },
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "94א ד",
+          "sha256": "9d502c9db6706dc99adf62e113583c343ea7a83f1aad0e92ea11ed02fcda987a"
+        }
+      ]
+    },
+    "study/65s/sentence/0cfb2ff90509196eb15c@0cfb2ff90509196eb15c5b3ccd4e2fb184e29fe623c1e97a37bd6f8be3f27f2e": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "אילו תסמינים צפויים בהפסקה אקוטית של",
+      "sha256": "9f9d716fc557e19f49dc0379b12ee7e9b9de8e7fb0aa14424652969d0cbc696d",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "יובש בפה ובריריות ג",
+          "sha256": "1afcbabf3d11f3a5189f8d07697f4bc454ffb18757199a36415fc7c1e0a5fdd7"
+        },
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "אצירת שתן ד",
+          "sha256": "db29ab8ce9b9a453619160f7e71c52e75aed6b0eda1499541960604783789238"
+        }
+      ]
+    },
+    "study/65s/sentence/d0c3593be8cb0a3bb284@d0c3593be8cb0a3bb284631e897927be206b649c0481a210b3dc6c7a4c37ea96": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "דיכאון יכול להיות תופעת לוואי שכיחה",
+      "sha256": "87ca32d2256b0d1f083b4b337428aead3e904bbd7cec641def1f208820cec537",
+      "also": [
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "79ד",
+          "sha256": "690426e7d1fe801642261f3500d3948b00c56cd90b4673d96781404ece3f1871"
+        }
+      ]
+    },
+    "study/65s/sentence/589cc494fec2ce923bf0@589cc494fec2ce923bf03902ffb3d2fcf66681b72dbe712e500b3de0b04917d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Delirium is characterized by acute onset",
+      "sha256": "ec507612a9730f8f1923209780d4d9a681786506a2852d791d3971aba4a3db7f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "Cognitive deficits in delirium typically include",
+          "sha256": "7c6c7a87816a77a88324876e6a12ca9018d6a861225114c0f04abfcb6fd11771"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "Providers should rule out delirium first",
+          "sha256": "a371003d7b6eeeb437ad94290c62e5eb1eab52a93e8a8b47a8bcdfc301d6fb54"
+        }
+      ]
+    },
+    "study/65s/row/3ccb71a84003e3325876@1b0095e0cbcb839a9645dc37828b517657c5a727e0494903958266cb104a4e62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
+      "also": [
+        {
+          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "FOR OFFICE CODING Maj Dep Syn",
+          "sha256": "95494c757f072efefab909cfc4ff60bb89320092bdfe1cd8dce6d42ebe0126d9"
+        }
+      ]
+    },
+    "study/65s/sentence/8f871b3653448131e6b5@8f871b3653448131e6b5d0e7dc63a45b43373a927c6fd2b6d25518ed2d46688c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "If withdrawal symptoms happen even with",
+      "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1016",
+          "firstSix": "As a review by Shelton succinctly",
+          "sha256": "e0d9ed0904f5b8d70aa190b049660566c44f37dae428110e849d8700c48b5da8"
+        },
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.4.18",
+          "firstSix": "When reducing a person's dose of",
+          "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+        }
+      ]
+    },
+    "study/65s/row/f02763f088fdf8b5def5@603de2f0c8a2495e6e32c50d692c21af9c02eabb7c357ac88aca4dd14c0dadc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1024",
+      "firstSix": "Feelings of self-worth are often preserved",
+      "sha256": "d7a4cb44ce9af04c666adec05b7a9368f0b439d7820b8d288d4254268ba1322b"
+    },
+    "study/65s/row/e2b8fa9621c4333b8b20@68c3661c410f05eeb3465d558a25e4cc3ac5e30016b2b8eb1789bc2cf9d329f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "The time frames are not exact",
+      "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1016",
+          "firstSix": "If withdrawal symptoms happen even with",
+          "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
+        },
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.4.16",
+          "firstSix": "When stopping a person's antidepressant medication",
+          "sha256": "4a6caeb05f6d6cf8d40978bff0bcac1ef890f97c411d2a9962d16e1bd67a49a2"
+        }
+      ]
+    },
+    "study/65s/row/3ccb71a84003e3325876@7ed14a04d705ea15e1a5df12b152368a28945728ca61fb2e05f09a714ffa4a90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+    },
+    "study/65s/sentence/8ebe5a4cef6b7b68298f@8ebe5a4cef6b7b68298fb2359b750004b0d59be77b54f25ea84a076946183bd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Often other behavioral interventions in particular",
+      "sha256": "877df5c317620ebf6c7347ffcc387d85c58b12124fd93964da3d74597d8de2b1"
+    },
+    "study/65s/sentence/c3c03bfb3f3c0f03d82e@c3c03bfb3f3c0f03d82eb109fd53798505e32289e687bd1e438c310fd2146cba": {
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Although hyperactive delirium may present with",
+      "sha256": "6c59988410f164a8d685f558f778061c73b9994280490344f85c24329e42ed39",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Antidepressants have no role in this",
+          "sha256": "883d8ea84629c38cc9fe161768aa0be9f7eca93fe8b36d350163f50688a60afc"
+        }
+      ]
+    },
+    "study/65s/row/f632c2c7cd45593e49cf@f632c2c7cd45593e49cfd1e44ed6e2254adb07b5c53bd440e5dfa53f28e3096b": {
+      "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+      "locator": "section: WARNING",
+      "firstSix": "Dosage decrease may be necessary when",
+      "sha256": "298284e18393714d47472d39ea1e552ee76c5284b03c1e1066e5c6f67c940d22",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+          "locator": "section: WARNING",
+          "firstSix": "8.6 Renal or Hepatic Impairment The",
+          "sha256": "64c394ee7e91a8328798c110645423e6d0b94e2af84f9777f07c9086cff55c86"
+        }
+      ]
+    },
+    "study/65s/row/2c2fc44b321237ee8659@2c2fc44b321237ee8659852fc0fb360061c267ed77623fed241a703a13e742cb": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.4.24",
+          "firstSix": "When prescribing antidepressant medication for older",
+          "sha256": "46a7f22411fb08a428b7d8f3117436838dc054a347f82099c2354987f10eec3f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "Hyponatremia may occur with SSRI treatment",
+          "sha256": "8f9063438e709c83768cc73c778de5837a7605dff0631060cc3a89126f0663ce"
+        }
+      ]
+    },
+    "study/65s/row/6e67a312490321fbe749@dac09f1bcd25f07e3f687908d29963503f7cef908a10f9861488e8fb0325e063": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1012",
+          "firstSix": "Recognize that antidepressant medications involve risks",
+          "sha256": "322fa1ffeb20036ab233653e736256cee28e96a6d0871a707ca846e57b715d59"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1012",
+          "firstSix": "And as discussed below major depression",
+          "sha256": "bc507a9d7df67232c8ab5df201ad1714202f138486366d98ec36fae562f6c25f"
+        }
+      ]
+    },
+    "study/65s/sentence/3d2a7902b428bf8e8ad1@3d2a7902b428bf8e8ad151912a8469031a3ba57b5b0960804407dedebc8a9c9a": {
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "The initial view was that patients",
+      "sha256": "74980ab21d6b995b23bebb6c1b197b25792a918778baee530e9588882894d121",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 905",
+          "firstSix": "Treating depression and anxiety may lead",
+          "sha256": "7fcaa156d0328834d62322d31521f7798acae0df7f13d490b89ae84d34ae9f26"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
+          "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
+        }
+      ]
+    },
+    "study/65s/row/f745c49306473f5f8bb7@be3c5d36e513875a98b6be897cd3786461844b940fdb93b76c2d38cdd61ec56f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Antidepressants treat major not minor depression",
+      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1012",
+          "firstSix": "Although subsyndromal depression seems to have",
+          "sha256": "4694d4a7fee1465b71dffb02d8b3c8aadfb2f50de8e0b6a653fc62b615e1d846"
+        }
+      ]
+    },
+    "study/65s/row/b4517a6004fd067689d6@b4517a6004fd067689d6adb2a1a74f65e1617e0d89c59a97e5050912970fc69e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "יש לחפש גורם אחר לעייפות מעקב",
+          "sha256": "3dae3ee5d4ee7086ff1cc880b8d69c23a359dd82304f5ca6a2f9a63d2ca9ebe5"
+        },
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "57ב ג",
+          "sha256": "d32afc947a8187e92eddb75a8243a11e31bbef6ba4b2b1f83ac07422c27a58df"
+        }
+      ]
+    },
+    "study/65s/row/f02763f088fdf8b5def5@2a3bf59801b482b558a172bcf0ee54d6cf0365058e67141623789808d9cac51f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1024",
+      "firstSix": "While a longing to be reunited",
+      "sha256": "674e112f29e3c051868aaea5449c287a5af36424fc8d4c072c0f65d1fbbeaa83"
+    },
+    "study/65s/sentence/cc6f68b7225d7dd361aa@cc6f68b7225d7dd361aa9e79152811e4389d25cdfb7b08f3eda60cdc01ee07ed": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: New data for QT prolongation with citalopram and escitalopram",
+      "firstSix": "The maximum dose of both medicines",
+      "sha256": "a3f53d60248a3e716f6a5daf64fe35824fdc2856722235e1015eb368e9adc6d2",
+      "also": [
+        {
+          "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Elderly patients 65 years of age",
+          "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
+        },
+        {
+          "source": "guidelines/MoH-IL-Cipralex-escitalopram-physician-leaflet-2021-05-Rishum_21_551514721.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Elderly patients 65 years of age",
+          "sha256": "3e41187c3390231a65a034fcc2463c037dbf5c8c99c18d425d9108ebe19b737d"
+        }
+      ]
+    },
+    "study/65s/row/84edfd7dadcd6481051b@489274827c72457627596444fbf8ae768061f5f01278d7e9a4969bfacacb8990": {
+      "source": "guidelines/PMC10881750-prolonged-grief-diagnosis-criteria-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "The DSM-5-TR specifies that the loss",
+      "sha256": "a2dbec264cfd8ed7aec5a307114380829f6f5efc7a6e9298dad7b847d5793dcd",
+      "also": [
+        {
+          "source": "guidelines/PMC10881750-prolonged-grief-diagnosis-criteria-fulltext.xml",
+          "locator": "section: Introduction",
+          "firstSix": "In ICD-11 however the grief reaction",
+          "sha256": "b1534bf2961721dc20c66f071963ca8814efeed9b8f4e58a7111d7182b436476"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 80",
+          "firstSix": "DSM-V has defined this complex bereavement",
+          "sha256": "66b9c73ae39ee954c83cf9eb9559e5e19e26538c73cc94c778bcbfed33383bec"
+        }
+      ]
+    },
+    "study/65s/sentence/121b6a000ca53d324b51@121b6a000ca53d324b514c66461d529d65b52aa6da240c91b428dfa69f8e481c": {
+      "source": "guidelines/PubMed-21216470-Kersting-2011-JAffectDisord-complicated-grief-prevalence-population-sample-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Predictors of higher risk for developing",
+      "sha256": "af78ccd92fa1ff66f5ace33b2b063c0f0f158a18e973598a0ffd913749008f10",
+      "also": [
+        {
+          "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+          "locator": "section: COMPLICATED GRIEF IN OLDER ADULTS",
+          "firstSix": "CG is associated with female gender",
+          "sha256": "c5bcbc1fe594a3d032953793b7e9c52367489b253a9bdaf4af1c7ccd8c875540"
+        },
+        {
+          "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+          "locator": "section: COMPLICATED GRIEF IN OLDER ADULTS",
+          "firstSix": "A history of anxiety disorders or",
+          "sha256": "12bdf1279bf97e48c0cee0aa749b43c350a49ae625ea4a2f1e658fdbb76fb9b1"
+        }
+      ]
+    },
+    "study/65s/row/84edfd7dadcd6481051b@10535a9d72a385d3489911d9222ba33fbad80d2f0bbcd218763e0da6568c32f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "Estimates suggest that 9 to 25",
+      "sha256": "89133605331c1fbca5ccb3edd3a35a10f75a054031ada6cf439e0a64d1f03916"
+    },
+    "study/65s/sentence/0f5876c0869d2ff90228@0f5876c0869d2ff9022895513c4a9a56f0790de7436e3d2b9dd1fc3296217916": {
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "However in 2012 the US Food",
+      "sha256": "a3cdbbbeec72184f1ecbfb3865d8c91ea150b530442aa61a21124b1a14514835",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "The FDA also suggests more frequent",
+          "sha256": "4ba1f60ac7f42fee37987f840afffe8828231b72110e01b423c9e093c717249b"
+        },
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "The latter recommendations may be relevant",
+          "sha256": "6d6aaf5e07d22c6397d02004ef3bde8f2a3b13a1bb8ba6841e248edb10205ba0"
+        }
+      ]
+    },
+    "study/65s/sentence/c808a75276d64d88b565@c808a75276d64d88b565e1ac8d874785766f42fbb460b7ab7f57a36d276d003c": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For the ultra-brief measures PHQ-2 and",
+      "sha256": "caf6f10e161aa008339153b75c907e19e91700b878bc1385f099559178845144"
+    },
+    "study/65s/row/d7bd180cf2dcfa39fb79@ee5743fd4e8469411e1569f78594f5ad14005ef6b098b611cc9f1194c5569d94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Escitalopram 5 10 GI distress sexual",
+      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Sertraline 25 200 GI distress sexual",
+          "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+          "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+        }
+      ]
+    },
+    "study/65s/sentence/ddfa36c67378057e0594@ddfa36c67378057e05941bf3229f31c5f034d780b0102cb8baceae678086c7cb": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "PHQ-9 Scores and Proposed Treatment Actions",
+      "sha256": "e5cb4b6d09ebe319e856e4acd2b7e5da1d878eab2f426287ead7690d084499c2"
+    },
+    "study/65s/sentence/92df360443c606bfe2e8@92df360443c606bfe2e8b920d71c0e0e0a02140834871ce8b14f99a8c9b14b06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
+    },
+    "study/65s/row/cc25d176e0412a1d78ea@cc25d176e0412a1d78eab5f700edb7a85a1f05126e83ecacc9b82d0a927a97e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "The typical effects include sweating chills",
+      "sha256": "da67a4d7704826ddfbb4466db9b4a69b78119116b3ccf01b30345dd65242edfd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1016",
+          "firstSix": "and shock-like sensations",
+          "sha256": "fb4b3c6380e8d14388e2400473e3174a2c3680d1d5e65914f8b6d452a3c5c340"
+        },
+        {
+          "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+          "locator": "section: Table 6.3.",
+          "firstSix": "Discontinuation symptoms generally have an earlier",
+          "sha256": "ea0546704e9766292a5e85b79f42aabcb383916e6442fb5ce9357bbffea6dafd"
+        }
+      ]
+    },
+    "study/65s/sentence/c65f1b761c510aec7960@c65f1b761c510aec7960bd82f349c10c71df6633f13f77b5cf6f1535fc89a7d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Slow up-titration may have benefits Older",
+      "sha256": "1153db525adebb3063d0293cef934266771b2b6984a2acb28f52e06f4541b7ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1015",
+          "firstSix": "More likely the patient receives more",
+          "sha256": "5d74bf3dc68714f9fc1e25d8e11ce02e9b8a19b649d28155461e74926a6e440f"
+        }
+      ]
+    },
+    "study/65s/sentence/1214fb18c8a53db02615@1214fb18c8a53db02615e4cf76c056be610637e35d6cdbbb0aa5e4054f2f056b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "They are considered first-line therapy for",
+      "sha256": "4ea6794426b7928aa934d65a2dc0bde6e23aa76aab7ea0991e86ad21b151e4f4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "Some SSRIs such as paroxetine have",
+          "sha256": "b62a08d99ce4ecb4f4fca2f225b38bb4ae79f16288e96bc9363f16f241ee0b4d"
+        }
+      ]
+    },
+    "study/65s/row/3616d765724a41d3b37e@0f922c39cbdd87ecdd068825deecac55bce5a34cb5311cdcab3cc9cbc5b32850": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1013",
+      "firstSix": "Hopelessness Demographics eg male Caucasian Impulsivity/agitation/anxiety",
+      "sha256": "0b07ae9a59dcc755cb23e9a71ec863a06f40a5bcd27f9db4220748425db957d9"
+    },
+    "study/65s/sentence/61a7a617a29d9b4ceb16@61a7a617a29d9b4ceb16be5de027e784e79dbf37470052dfec1278117dd6b8dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "The placebo effect is powerful In",
+      "sha256": "286e8e0ac17439b1dc390e0720075909bbebff0bf1a1b6de409f66b7ff47b344",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1014",
+          "firstSix": "This appears especially so in less",
+          "sha256": "32401dcc16a1454dc03739f93502905132833fbb8da3fae39800fba37743be6d"
+        }
+      ]
+    },
+    "study/65s/sentence/8dab39b9a2ccbc8a3861@8dab39b9a2ccbc8a386144f44fbcc5d9847272c4df2977c50be9a33b9e8d4972": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1011",
+          "firstSix": "Add these together to calculate the",
+          "sha256": "cedee95ee7e103bf06fedd3379d2d97f594a4fd2f028912a272887a30c6e76da"
+        }
+      ]
+    },
+    "study/65s/sentence/3f52ebc5684ed88a4219@3f52ebc5684ed88a4219d97e31059199e8b089094ed3e9313cbd96bc17cdda2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
+      "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Medical Condition Lab Test Hypo Hyperthyroidism",
+          "sha256": "5aac02a2adf568d0fe8e5a807f218c747ec824e0db3dd29a86ea1e2d1d715bcd"
+        }
+      ]
+    },
+    "study/65s/sentence/da62a29c054b0f4ae6e2@da62a29c054b0f4ae6e2e85e06b1e576bd130e23d0940a9c335aab2d83432bd1": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.16",
+      "firstSix": "When stopping a person's antidepressant medication",
+      "sha256": "4a6caeb05f6d6cf8d40978bff0bcac1ef890f97c411d2a9962d16e1bd67a49a2",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.4.18",
+          "firstSix": "When reducing a person's dose of",
+          "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+        }
+      ]
+    },
+    "study/65s/row/e75696e734ef5401cc96@28d2788a425f6c0b081c312dfc6be2c335d28b18b650ac8b12f3845408abc8eb": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "בת79 ברקע סוכרת מאוזנת והיפותירואידיזם הופנתה",
+      "sha256": "41a89f39a6dd5850055e17cc58a2e42fc6cdaaaa022342e7f6f66b392427d4ea",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "מומלץ להעלות מינון שלSERTRALINE LUSTRAL בהדרגה",
+          "sha256": "91df916926ca840662a2474f9031baa98ca2a4505c55c71eff00b3abc8af7b5e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Escitalopram 5 10 GI distress sexual",
+          "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a"
+        }
+      ]
+    },
+    "study/65s/sentence/2e9ad66349938a9a2fd5@2e9ad66349938a9a2fd5f4863fc353684ff13b1367099ebf96567a1bd56c6d41": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
+    "study/65s/row/b76ef6cada53daeaef36@8619bf71b90aeee4c77590720efa06fc7fe1a61d81f5f80a77b3ed0b986da7cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "Methylphenidate has been associated with significant",
+      "sha256": "ac7058c366fc2b2481d09b5fb40077ac657bd0bb9ac5d2433641f1b3e9de8a2f"
+    },
+    "study/65s/row/e2b8fa9621c4333b8b20@c5d58fc0426557219d85ec16624e59561c477a631ef8df5b1b75e03c4e5ab5d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "The time frames are not exact",
+      "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf"
+    },
+    "study/65s/sentence/e2aff2ea268ba491f0b9@e2aff2ea268ba491f0b944ca3d54a3a17ebcc9b92dd863270ea6e423246e7c2f": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.23",
+      "firstSix": "Do not routinely start treatment with",
+      "sha256": "381b7602167a8ad1ff8cb820bfad0e941aadbfeffdf12cd56626e409e0302719"
+    },
+    "study/65s/row/f745c49306473f5f8bb7@9238f9f32e5e8e0c5742746d626e974208c81fdce9e34219427b4f5133797129": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
+    },
+    "study/65s/sentence/3765aebe0be2643a573d@3765aebe0be2643a573dea93c328711190c8f211e578046545c3be0abc4c9308": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Antidepressants treat major not minor depression",
+      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.5.2",
+          "firstSix": "Discuss treatment options with people with",
+          "sha256": "e5e0e70ad1a9aa12da1a9b6270651bb0e1aa68d83203eb7053d283b8cf716580"
+        }
+      ]
+    },
+    "study/65s/row/3c18520a6740597f3c44@d62419a33c9848e1de30d2a43f31c61e09a1e81e059f298f6692423143644f6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Some patients may need to be",
+      "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1018",
+          "firstSix": "Finding out if the patient has",
+          "sha256": "05b65d1007e8b0f260b5efa863e515878539a42582a875c08951d95a6c674f61"
+        }
+      ]
+    },
+    "study/65s/row/9a12793ee6fd5e5df400@98812420e7c0f419f0002bcf8b23dcb26898e5b70bbf545cde3cb052d17793a5": {
       "source": "Hazzard 8e",
       "locator": "p. 925",
       "firstSix": "Psychotropics should be used only after",
@@ -465410,7 +465662,45 @@
         }
       ]
     },
-    "study/65s/row/ac8c44d3bf1e237a9b46@b54687f8c2f326b1f1a55af3d906d8d324bdd643fc19d2e1a5754546bdc1208f": {
+    "study/65s/sentence/6888c6ad4f6570e2a1ce@6888c6ad4f6570e2a1ce72517b4c502e9eeeca5c7d271ac7ed6e5c9d4d45d5e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Several factors are associated with increased",
+      "sha256": "f0f40c06167f6580dde84c188e2f249f2b0a1c3b5b96ccf77cc6b6f92e868282"
+    },
+    "study/65s/diagram/0638542109f44c81b0da@0638542109f44c81b0da684a680352f0c96f02c18cab2b648713e41a09c0f23f": {
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "virtually identical to unipolar depression and",
+      "sha256": "7cea9b17d69b18127e1383b19c1dec5c93cdd43505ba826df0b7fb980d509094",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Many medical conditions affect mood and",
+          "sha256": "a9f91ef8283236515620ea87f36faeff3018e71190bb5cc59b3505e766568048"
+        },
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "These should be ruled out before",
+          "sha256": "70f871191a31e7acf5d9daccab3e1c2886b81905c30401dbf1420591a4b98edf"
+        }
+      ]
+    },
+    "study/65s/sentence/eef3ea19b57474019a7a@eef3ea19b57474019a7a9492bbe67dfed4d4df1f03f2f21e8bf87a2ef0d72bd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1030",
+      "firstSix": "Generally the greater is the number",
+      "sha256": "a94201f85135fdb50df04edf8cf8b6540108ade587819c3e5c012a7c68c4f70e"
+    },
+    "study/65s/row/f02763f088fdf8b5def5@ad969037cc135d2bbcc0cf02d27a8082ffdfa70eacc8750438f0a56d77b2f1bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1024",
+      "firstSix": "While a longing to be reunited",
+      "sha256": "674e112f29e3c051868aaea5449c287a5af36424fc8d4c072c0f65d1fbbeaa83"
+    },
+    "study/65s/row/ccb2ee8504aaeaa25de6@b54687f8c2f326b1f1a55af3d906d8d324bdd643fc19d2e1a5754546bdc1208f": {
       "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
       "locator": "PDF p. 7",
       "firstSix": "Depressed patients often show decreased effort",
@@ -465424,29 +465714,23 @@
         }
       ]
     },
-    "study/65s/row/258added7632200c9cf4@296a35e45e2fadba006f8fa6dad6d7a3083fbc5bd38a4692fc6e142316e262f7": {
-      "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
-      "locator": "section: 2. Defining Apathy in Alzheimer’s Disease",
-      "firstSix": "However apathy is a distinct neuropsychiatric",
-      "sha256": "58651dd7c28676c241c4b4c8cd55ede0c90e179ade901b26f6392d0437a70b3e"
-    },
-    "study/65s/row/444004b0afd229e58b04@96a5b648d741a2399ebbe7391dff59257289c9b28160d840f5e4687846bdd4a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 80",
-      "firstSix": "DSM-V has defined this complex bereavement",
-      "sha256": "66b9c73ae39ee954c83cf9eb9559e5e19e26538c73cc94c778bcbfed33383bec"
-    },
-    "study/65s/row/fe13e1ce8c6db55d041e@df7d1c57c176a6eab5467ba2fb72c18c1ab1f79228cefabff566d47367a26b08": {
+    "study/65s/row/ad30bceecff1e35927df@c63034608682760087cf58b76b2f8869426cf140c57de365e3f7dc03a18cb34d": {
       "source": "Hazzard 8e",
       "locator": "p. 900",
       "firstSix": "For some patients memory loss symptoms",
       "sha256": "07c1b3d8303b1dc4a4065df2e888561de803134361e92aa72cf65952b2e8a3a6"
     },
-    "study/65s/row/9cf9319b3e84b8ee1900@8f3d82eb4183a08a63b45ee095b4eca31866665db9d41db5d9eee47569740e03": {
+    "study/65s/row/b76ef6cada53daeaef36@296a35e45e2fadba006f8fa6dad6d7a3083fbc5bd38a4692fc6e142316e262f7": {
+      "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
+      "locator": "section: 2. Defining Apathy in Alzheimer’s Disease",
+      "firstSix": "However apathy is a distinct neuropsychiatric",
+      "sha256": "58651dd7c28676c241c4b4c8cd55ede0c90e179ade901b26f6392d0437a70b3e"
+    },
+    "study/65s/row/84edfd7dadcd6481051b@142a65e072152721a481e39a87ab18e2f4bd152982a25e29643ca1cfed3851cd": {
       "source": "Hazzard 8e",
-      "locator": "p. 1024",
-      "firstSix": "While a longing to be reunited",
-      "sha256": "674e112f29e3c051868aaea5449c287a5af36424fc8d4c072c0f65d1fbbeaa83"
+      "locator": "p. 80",
+      "firstSix": "DSM-V has defined this complex bereavement",
+      "sha256": "66b9c73ae39ee954c83cf9eb9559e5e19e26538c73cc94c778bcbfed33383bec"
     }
   },
   "corrections": {
@@ -497296,7 +497580,7 @@
     },
     "study/65s": {
       "issue": "law-2612/s65/65s",
-      "change": "852d25b21a51f13f850be27d0211e176eea40d3dc36e97a865242686f2a60a4f"
+      "change": "90ceef4ac603ec63121f619d872dcea43070a295a5d4fd06fe7b00416126019d"
     },
     "study/66s": {
       "issue": "lost-facts-2612/66s",
