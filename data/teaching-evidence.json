@@ -522808,6 +522808,32 @@
           "sha256": "eeac67c23dfaf2df28c09c731be35545f0b7be12a557d0d1d46a6d22b2228cdc"
         }
       ]
+    },
+    "study/102s/row/3cf5b1257a8eb0c66e17@0a8c9327447c8f5e4fe7023ef69dd51d551ecb7ecb72902df2bdca23f2fbb925": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "While CT myelography provides useful information",
+      "sha256": "76d6b41cb5a972091ac891dab4739e21b0b1956eea7890ecc280800563c08c08",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1636",
+          "firstSix": "CT myelography is infrequently used for",
+          "sha256": "a5a17fbccfc57dd5178924617fb044f3ea76097f4539149cb6bf339458875bbd"
+        }
+      ]
+    },
+    "study/102s/row/bd62fa042b520c07e7a3@a902aa9bf4f7c851a636d0e6227f1e4d850565b792d651a3dd9deed2ef2ae78a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "A CT scan is a poor",
+      "sha256": "6ef1cda90a1853440b5d00cc45f114a0443ab4ee9499fcbc05f106bfb6967581"
+    },
+    "study/102s/row/d8010b8524a844e224f0@5437da65e4940be0204ea625f8b6460a865f69493d776dd67130798d17dd0f56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "EMG identifies lower motor neuron dysfunction",
+      "sha256": "60def1f6a6156641363d09ad24ac86fe41c7e00ed5f34ae1634afb85e9566712"
     }
   },
   "corrections": {
