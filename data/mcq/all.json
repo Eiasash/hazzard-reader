@@ -4741,7 +4741,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Exam: Support the weak shoulder and start range-of-motion exercises to prevent subluxation and contractures. Now: consider a sling only during the flaccid stage if no other support is possible.**\n\n**A. הטיפול כולל מתלה תומך למניעת תת-פריקה ותרגולים למניעת קונטרקטורות.** Proper positioning prevents joint subluxation, while early range-of-motion exercises prevent contractures and spasticity.\n**B. מדובר ברוב המקרים בכאב ממקור מרכזי ולכן טיפול ב- PREGABALIN (LYRICA) יכול לעזור.** Pregabalin can treat central poststroke pain. First exclude other causes of pain in her weak shoulder.\n**C. אם לא משתפר ספונטנית לאחר חצי שנה, יש מקום לטיפול בגירוי חשמלי מקומי.** Electrical stimulation may relieve shoulder pain for up to six months after treatment. That is a possible duration of benefit, not a delay before starting.\n**D. מומלץ להפחית את אינטנסיביות הטיפול השיקומי עד להפחתת הכאב.** Continue appropriate movement because early range-of-motion exercises help prevent contractures and spasticity.\n\nTrap: Changes in muscle tone after stroke can contribute to shoulder pain. Check local causes before prescribing pregabalin for central pain.\n\nReference · Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations, Rehabilitation, 2025, part 2, PDF pp. 24, 78; NICE NG128, recommendation 1.7.3.",
+    "explanation": "**Position and support the weak shoulder so that it does not slip out of the joint. Start range-of-motion exercises early to prevent contractures.**\n\n**A. הטיפול כולל מתלה תומך למניעת תת-פריקה ותרגולים למניעת קונטרקטורות.** A sling may help to prevent subluxation, and it is reasonable once the shoulder is subluxed. Early range-of-motion exercises prevent contractures and spasticity.\n**B. מדובר ברוב המקרים בכאב ממקור מרכזי ולכן טיפול ב- PREGABALIN (LYRICA) יכול לעזור.** Shoulder pain after a stroke often has several causes, such as the weakness itself, spasticity or an injury of the joint, so it cannot be called mostly central. Pregabalin fits central poststroke pain, once other causes have been excluded.\n**C. אם לא משתפר ספונטנית לאחר חצי שנה, יש מקום לטיפול בגירוי חשמלי מקומי.** Electrical stimulation may relieve shoulder pain for up to six months after treatment. That is a possible duration of benefit, not a delay before starting.\n**D. מומלץ להפחית את אינטנסיביות הטיפול השיקומי עד להפחתת הכאב.** Continue appropriate movement because early range-of-motion exercises help prevent contractures and spasticity.\n\nTrap: Changes in muscle tone after stroke can contribute to shoulder pain. Check local causes before prescribing pregabalin for central pain.\n\nReference · Hazzard 8e, Ch. 55, p. 831; AHA/ASA stroke rehabilitation guideline, 2026, PDF p. 19; Canadian Stroke Best Practice Recommendations, Rehabilitation, 2025, part 2, PDF pp. 24, 29, 78.",
     "ref": "Hazzard 7e · p. 437",
     "images": [],
     "topic": 36,
@@ -4759,14 +4759,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטיפול כולל מתלה תומך למניעת תת-פריקה ותרגולים למניעת קונטרקטורות.** Proper positioning prevents joint subluxation, while early range-of-motion exercises prevent contractures and spasticity."
+          "body": ". הטיפול כולל מתלה תומך למניעת תת-פריקה ותרגולים למניעת קונטרקטורות.** A sling may help to prevent subluxation, and it is reasonable once the shoulder is subluxed. Early range-of-motion exercises prevent contractures and spasticity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מדובר ברוב המקרים בכאב ממקור מרכזי ולכן טיפול ב- PREGABALIN (LYRICA) יכול לעזור.** Pregabalin can treat central poststroke pain. First exclude other causes of pain in her weak shoulder."
+          "body": ". מדובר ברוב המקרים בכאב ממקור מרכזי ולכן טיפול ב- PREGABALIN (LYRICA) יכול לעזור.** Shoulder pain after a stroke often has several causes, such as the weakness itself, spasticity or an injury of the joint, so it cannot be called mostly central. Pregabalin fits central poststroke pain, once other causes have been excluded."
         }
       ],
       [
@@ -4786,7 +4786,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Exam: Support the weak shoulder and start range-of-motion exercises to prevent subluxation and contractures. Now: consider a sling only during the flaccid stage if no other support is possible.**\n"
+        "text": "**Position and support the weak shoulder so that it does not slip out of the joint. Start range-of-motion exercises early to prevent contractures.**\n"
       },
       {
         "options": [
@@ -4809,7 +4809,7 @@
         ]
       },
       {
-        "text": "\nTrap: Changes in muscle tone after stroke can contribute to shoulder pain. Check local causes before prescribing pregabalin for central pain.\n\nReference · Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations, Rehabilitation, 2025, part 2, PDF pp. 24, 78; NICE NG128, recommendation 1.7.3."
+        "text": "\nTrap: Changes in muscle tone after stroke can contribute to shoulder pain. Check local causes before prescribing pregabalin for central pain.\n\nReference · Hazzard 8e, Ch. 55, p. 831; AHA/ASA stroke rehabilitation guideline, 2026, PDF p. 19; Canadian Stroke Best Practice Recommendations, Rehabilitation, 2025, part 2, PDF pp. 24, 29, 78."
       }
     ]
   },
@@ -51860,7 +51860,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Apply a warm pack before hand exercises. Superficial heat can ease stiffness in her fingers, which are neither hot nor swollen.**\n\n**A. Warm pack to the hands.** Heat makes connective tissues more extensible. This can help her start moving her stiff fingers.\n**B. Cold pack to the hands.** Cold can relieve pain during an acute inflammatory flare. Avoid it in people with Raynaud disease.\n**C. Ultrasound over the hands.** Ultrasound delivers heat deeper in the tissues. Her superficial finger joints are within reach of a warm pack.\n**D. No thermal agent beforehand.** Impaired sensation would increase the risk of an unnoticed thermal injury. Her hand sensation is intact.\n\nTrap: Look for active swelling when considering a cold pack. Heat increases local blood flow and can aggravate edema.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826.",
+    "explanation": "**Apply a warm pack before hand exercises. Superficial heat can ease stiffness in her fingers, which are neither hot nor swollen.**\n\n**A. Warm pack to the hands.** Heat makes connective tissues more extensible. This can help her start moving her stiff fingers.\n**B. Cold pack to the hands.** Cold makes joints stiffer, and stiffness is her complaint. It would fit a painful, hot and swollen joint, because it eases pain for a short time, but not in a patient with Raynaud disease.\n**C. Ultrasound over the hands.** Ultrasound delivers heat deeper in the tissues. Her superficial finger joints are within reach of a warm pack.\n**D. No thermal agent beforehand.** Impaired sensation would increase the risk of an unnoticed thermal injury. Her hand sensation is intact.\n\nTrap: Look for active swelling when considering a cold pack. Heat increases local blood flow and can aggravate edema.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826.",
     "ref": "Hazzard 8e, Ch. 55, pp. 825, 826",
     "images": [],
     "topic": 36,
@@ -51889,7 +51889,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cold pack to the hands.** Cold can relieve pain during an acute inflammatory flare. Avoid it in people with Raynaud disease."
+          "body": ". Cold pack to the hands.** Cold makes joints stiffer, and stiffness is her complaint. It would fit a painful, hot and swollen joint, because it eases pain for a short time, but not in a patient with Raynaud disease."
         }
       ],
       [
@@ -52046,7 +52046,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Weakness that appears in warm water and recovers after cooling is heat sensitivity in multiple sclerosis, so cooler water lets training continue. A pool of 26.5 to 30 °C keeps buoyancy while limiting heat load.**\n\n**A. Cooler water.** Her weakness reverses within an hour of leaving warm water, the pattern of heat sensitivity, and cooler water is advised for multiple sclerosis. The water still unloads her painful knees.\n**B. Shorter sessions.** Her legs weaken within minutes of entering the warm pool. She may develop symptoms even during a brief session.\n**C. Exercise on land.** Land exercise would avoid the heat, but she cannot walk far on land. Buoyancy still helps her painful knees.\n**D. A rest day between sessions.** Rest days give time to recover after hard training. Her legs recover within the hour, so the next day is not the problem.\n\nTrap: A rest day is not enough if weakness persists after cooling. Persistent or unusually severe symptoms warrant assessment for a relapse.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826, Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3, and review of multiple sclerosis relapse, PMC8780774, sections 2.1 and 2.2.",
+    "explanation": "**Weakness that appears in warm water and recovers after cooling is heat sensitivity in multiple sclerosis. She needs a cool pool, below 32.2 °C and preferably 26.5 to 30 °C, where the water still carries her.**\n\n**A. Cooler water.** Her weakness reverses within an hour of leaving warm water, the pattern of heat sensitivity, and cooler water is advised for multiple sclerosis. The water still unloads her painful knees.\n**B. Shorter sessions.** Her legs weaken within minutes of entering the warm pool. She may develop symptoms even during a brief session.\n**C. Exercise on land.** Land exercise would avoid the heat, but she cannot walk far on land. Buoyancy still helps her painful knees.\n**D. A rest day between sessions.** Rest days give time to recover after hard training. Her legs recover within the hour, so the next day is not the problem.\n\nTrap: A rest day is not enough if weakness persists after cooling. Persistent or unusually severe symptoms warrant assessment for a relapse.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826, Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3, and review of multiple sclerosis relapse, PMC8780774, sections 2.1 and 2.2.",
     "ref": "Hazzard 8e, Ch. 55, pp. 825, 826, Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3, and review of multiple sclerosis relapse, PMC8780774, sections 2.1 and 2.2",
     "images": [],
     "topic": 36,
@@ -52095,7 +52095,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Weakness that appears in warm water and recovers after cooling is heat sensitivity in multiple sclerosis, so cooler water lets training continue. A pool of 26.5 to 30 °C keeps buoyancy while limiting heat load.**\n"
+        "text": "**Weakness that appears in warm water and recovers after cooling is heat sensitivity in multiple sclerosis. She needs a cool pool, below 32.2 °C and preferably 26.5 to 30 °C, where the water still carries her.**\n"
       },
       {
         "options": [
@@ -208126,7 +208126,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Before fitting a prosthesis for a unilateral leg amputation, choose a standard pick-up walker. Its stable frame allows movement without bearing weight on the affected side.**\n\n**A. רולטור (ROLLATOR).** A rollator provides a resting seat for people limited by breathlessness. Its wheels and hand brakes make it less stable and more demanding to control.\n**B. הליכון עם 4 גלגלים (4 – WHEELED ROLLING WALKER).** The four-wheeled walker is another name for a rollator. Large wheels help outdoors but offer less stability than a fixed frame.\n**C. הליכון עם 2 גלגלים (2 – WHEELED ROLLING WALKER).** A two-wheeled frame is useful in deconditioning or Parkinson disease because the user can roll it forward.\n**D. הליכון סטנדרטי ללא גלגלים (STANDART \"PICK-UP\" WALKER).** The stationary frame supports both arms while the patient moves without a prosthesis. Check that the patient can lift the frame and advance it safely.\n\nTrap: A two-wheeled rolling walker saves arm effort. That matters if the patient cannot repeatedly lift a frame, so check upper limb strength before prescribing.\n\nReference · Hazzard 8e, pp. 827–828, Table 55-5.",
+    "explanation": "**Before fitting a prosthesis for a unilateral leg amputation, choose a standard pick-up walker. Its stable frame allows movement without bearing weight on the affected side.**\n\n**A. רולטור (ROLLATOR).** A rollator provides a resting seat for people limited by breathlessness. Its wheels and hand brakes make it less stable and more demanding to control.\n**B. הליכון עם 4 גלגלים (4 – WHEELED ROLLING WALKER).** The four-wheeled walker is another name for a rollator. Large wheels help outdoors but offer less stability than a fixed frame.\n**C. הליכון עם 2 גלגלים (2 – WHEELED ROLLING WALKER).** A frame with two front wheels is less stable than one without wheels, and on one leg he has to lean on it with his whole weight. It suits deconditioning or Parkinson disease, where the user can roll it forward.\n**D. הליכון סטנדרטי ללא גלגלים (STANDART \"PICK-UP\" WALKER).** The stationary frame supports both arms while the patient moves without a prosthesis. Check that the patient can lift the frame and advance it safely.\n\nTrap: It is tempting to choose the two-wheeled walker, because lifting a frame at each step is tiring. But without weight on the amputated side he needs the frame that is the most stable.\n\nReference · Hazzard 8e, pp. 827–828, Table 55-5.",
     "ref": "Hazzard 8e · p. 828 · Table 55-5",
     "images": [],
     "topic": 36,
@@ -208158,7 +208158,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הליכון עם 2 גלגלים (2 – WHEELED ROLLING WALKER).** A two-wheeled frame is useful in deconditioning or Parkinson disease because the user can roll it forward."
+          "body": ". הליכון עם 2 גלגלים (2 – WHEELED ROLLING WALKER).** A frame with two front wheels is less stable than one without wheels, and on one leg he has to lean on it with his whole weight. It suits deconditioning or Parkinson disease, where the user can roll it forward."
         }
       ],
       [
@@ -208194,7 +208194,7 @@
         ]
       },
       {
-        "text": "\nTrap: A two-wheeled rolling walker saves arm effort. That matters if the patient cannot repeatedly lift a frame, so check upper limb strength before prescribing.\n\nReference · Hazzard 8e, pp. 827–828, Table 55-5."
+        "text": "\nTrap: It is tempting to choose the two-wheeled walker, because lifting a frame at each step is tiring. But without weight on the amputated side he needs the frame that is the most stable.\n\nReference · Hazzard 8e, pp. 827–828, Table 55-5."
       }
     ]
   },
@@ -241163,7 +241163,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Choose the woman who gets breathless on exertion from pulmonary fibrosis. A rollator gives her a seat for rest breaks during a walk.**\n\n**A. בת 72 הסובלת מ- Lewy Body Dementia.** With Lewy body dementia, check that she can use the hand brakes reliably. A diagnosis alone cannot establish safe use.\n**B. בן 77, שמור קוגניטיבית, לאחר שבץ, סובל מפרזיס ביד ורגל ימין.** Right hand weakness may interfere with braking. A quad cane in the stronger hand can support a person with hemiparesis.\n**C. בן 85 הסובל ממחלת פרקינסון.** For Parkinson disease, a rolling walker with two fixed wheels supports both sides without having to lift the frame.\n**D. בת 88 הסובלת מ- Pulmonary Fibrosis וקוצר נשימה במאמץ.** Her limiting symptom is exertional breathlessness. Large wheels help outdoors and the seat lets her stop to rest.\n\nTrap: Easy turning can make a rollator look attractive in Parkinson disease, but using its hand brakes may be difficult. Exertional breathlessness is a better reason to choose it because the seat allows rest breaks.\n\nReference · Hazzard 8e, pp. 827–828, Table 55-5.",
+    "explanation": "**Choose the woman who gets breathless on exertion from pulmonary fibrosis. A rollator gives her a seat for rest breaks during a walk.**\n\n**A. בת 72 הסובלת מ- Lewy Body Dementia.** A rollator is less stable than the other walkers, and its hand brakes ask for skill and coordination. Dementia with Lewy bodies impairs attention and often brings parkinsonism, so she may not manage the brakes safely.\n**B. בן 77, שמור קוגניטיבית, לאחר שבץ, סובל מפרזיס ביד ורגל ימין.** Right hand weakness may interfere with braking. A quad cane in the stronger hand can support a person with hemiparesis.\n**C. בן 85 הסובל ממחלת פרקינסון.** For Parkinson disease, a rolling walker with two fixed wheels supports both sides without having to lift the frame.\n**D. בת 88 הסובלת מ- Pulmonary Fibrosis וקוצר נשימה במאמץ.** Her limiting symptom is exertional breathlessness. Large wheels help outdoors and the seat lets her stop to rest.\n\nTrap: Easy turning can make a rollator look attractive in Parkinson disease, but using its hand brakes may be difficult. Exertional breathlessness is a better reason to choose it because the seat allows rest breaks.\n\nReference · Hazzard 8e, ch. 55, pp. 827–828, Table 55-5; Hazzard 8e, p. 984.",
     "ref": "Hazzard 8e · p. 827-828",
     "images": [],
     "topic": 36,
@@ -241181,7 +241181,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בת 72 הסובלת מ- Lewy Body Dementia.** With Lewy body dementia, check that she can use the hand brakes reliably. A diagnosis alone cannot establish safe use."
+          "body": ". בת 72 הסובלת מ- Lewy Body Dementia.** A rollator is less stable than the other walkers, and its hand brakes ask for skill and coordination. Dementia with Lewy bodies impairs attention and often brings parkinsonism, so she may not manage the brakes safely."
         }
       ],
       [
@@ -241231,7 +241231,7 @@
         ]
       },
       {
-        "text": "\nTrap: Easy turning can make a rollator look attractive in Parkinson disease, but using its hand brakes may be difficult. Exertional breathlessness is a better reason to choose it because the seat allows rest breaks.\n\nReference · Hazzard 8e, pp. 827–828, Table 55-5."
+        "text": "\nTrap: Easy turning can make a rollator look attractive in Parkinson disease, but using its hand brakes may be difficult. Exertional breathlessness is a better reason to choose it because the seat allows rest breaks.\n\nReference · Hazzard 8e, ch. 55, pp. 827–828, Table 55-5; Hazzard 8e, p. 984."
       }
     ]
   },
@@ -259008,7 +259008,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Add a modified lap tray to support her flaccid arm in the wheelchair. Protect the shoulder before pain develops.**\n\n**A. A shoulder sling for the weak side.** Consider a sling in this flaccid phase only when other support is impossible. The ward can provide an alternative.\n**B. Early range-of-motion arm exercises.** Daily movement helps prevent contracture and spasticity. She already receives it but still needs support between sessions.\n**C. A positioning plan for time in bed.** Support in bed is useful when resting. It cannot prevent the hand from slipping during seated meals.\n**D. A modified lap tray while seated.** Her flaccid arm is slipping off the armrest, leaving the shoulder unprotected. The tray holds the shoulder in neutral rotation and the forearm midway between supination and pronation.\n\nTrap: Before reaching for a shoulder sling, check where her elbow and forearm rest during meals. Support needs to continue when she sits in the wheelchair.\n\nReference · Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24.",
+    "explanation": "**Add a modified lap tray to support her flaccid arm in the wheelchair. Protect the shoulder before pain develops.**\n\n**A. A shoulder sling for the weak side.** A sling is reasonable once the shoulder is subluxed, and it helps mainly while walking. Her arm slips while she sits in the wheelchair, where a lap tray carries it.\n**B. Early range-of-motion arm exercises.** Daily movement helps prevent contracture and spasticity. She already receives it but still needs support between sessions.\n**C. A positioning plan for time in bed.** Support in bed is useful when resting. It cannot prevent the hand from slipping during seated meals.\n**D. A modified lap tray while seated.** Her flaccid arm is slipping off the armrest, leaving the shoulder unprotected. The tray holds the shoulder in neutral rotation and the forearm midway between supination and pronation.\n\nTrap: Before reaching for a shoulder sling, check where her elbow and forearm rest during meals. Support needs to continue when she sits in the wheelchair.\n\nReference · Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24; AHA/ASA stroke rehabilitation guideline 2026, PDF pp. 19–20.",
     "ref": "Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24",
     "images": [],
     "topic": 36,
@@ -259031,7 +259031,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A shoulder sling for the weak side.** Consider a sling in this flaccid phase only when other support is impossible. The ward can provide an alternative."
+          "body": ". A shoulder sling for the weak side.** A sling is reasonable once the shoulder is subluxed, and it helps mainly while walking. Her arm slips while she sits in the wheelchair, where a lap tray carries it."
         }
       ],
       [
@@ -259081,7 +259081,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before reaching for a shoulder sling, check where her elbow and forearm rest during meals. Support needs to continue when she sits in the wheelchair.\n\nReference · Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24."
+        "text": "\nTrap: Before reaching for a shoulder sling, check where her elbow and forearm rest during meals. Support needs to continue when she sits in the wheelchair.\n\nReference · Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24; AHA/ASA stroke rehabilitation guideline 2026, PDF pp. 19–20."
       }
     ],
     "content_changed": true,
@@ -573521,7 +573521,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Passive elevation beyond 90 degrees requires both upward rotation of the scapula and external rotation of the humerus.**\n\n**A. Rotate the arm externally, then continue.** Turning the humerus out supplies only one requirement while his shoulder blade remains fixed.\n**B. Continue to the painless limit of 115 degrees.** His sensory loss means he cannot reliably warn his wife that movement is unsafe.\n**C. Limit passive elevation to 90 degrees.** With neither protective rotation present, show his wife where to stop as she helps him dress.\n**D. Suspend passive shoulder exercises.** Early range-of-motion work helps prevent contractures, and only the unsafe part of this movement requires restriction.\n\nTrap: A painless limit of 115 degrees offers no protection when he cannot feel the arm.\n\nReference · Hazzard 8e, p. 831, Stroke Rehabilitation Clinician Handbook 2020, Part 4, PDF p. 48 and Canadian Stroke Best Practice Recommendations 2025, Part 2, PDF p. 24.",
+    "explanation": "**Beyond 90 degrees, passive lifting is safe only if the shoulder blade turns upward and the upper arm turns outward. Neither happens here, so his wife should stop at 90 degrees.**\n\n**A. Rotate the arm externally, then continue.** Turning the humerus out supplies only one requirement while his shoulder blade remains fixed.\n**B. Continue to the painless limit of 115 degrees.** His sensory loss means he cannot reliably warn his wife that movement is unsafe.\n**C. Limit passive elevation to 90 degrees.** With neither protective rotation present, show his wife where to stop as she helps him dress.\n**D. Suspend passive shoulder exercises.** Early range-of-motion work helps prevent contractures, and only the unsafe part of this movement requires restriction.\n\nTrap: A painless limit of 115 degrees offers no protection when he cannot feel the arm.\n\nReference · Hazzard 8e, p. 831, Stroke Rehabilitation Clinician Handbook 2020, Part 4, PDF p. 48 and Canadian Stroke Best Practice Recommendations 2025, Part 2, PDF p. 24.",
     "ref": "Hazzard 8e, p. 831, Stroke Rehabilitation Clinician Handbook 2020, Part 4, PDF p. 48 and Canadian Stroke Best Practice Recommendations 2025, Part 2, PDF p. 24",
     "images": [],
     "topic": 20,
@@ -573561,7 +573561,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Passive elevation beyond 90 degrees requires both upward rotation of the scapula and external rotation of the humerus.**\n"
+        "text": "**Beyond 90 degrees, passive lifting is safe only if the shoulder blade turns upward and the upper arm turns outward. Neither happens here, so his wife should stop at 90 degrees.**\n"
       },
       {
         "options": [
@@ -580842,7 +580842,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Start timed voiding and monitor postvoid residuals. His early leakage warrants help reaching the toilet on schedule and a check that the bladder empties.**\n\n**A. Start an antimuscarinic drug.** Antimuscarinic treatment can add confusion and constipation. Begin with supported toileting while assessing emptying.\n**B. Insert an indwelling catheter.** Urgency with leakage alone does not establish retention. Measure the residual before considering drainage.\n**C. Start pelvic floor muscle training.** Pelvic floor training needs motivation and the ability to practice regularly. A schedule can begin while he still needs mobility support.\n**D. Start a timed voiding schedule.** Offer the toilet at planned times and check how much urine remains after voiding.\n\nTrap: Before starting an antimuscarinic drug, consider the time course. Leakage affects 50% to 70% in the first month after stroke but falls to general population levels by six months.\n\nReference · Hazzard 8e, ch. 55, p. 831, and ch. 47, pp. 709 and 712.",
+    "explanation": "**Start timed voiding and monitor postvoid residuals. His early leakage warrants help reaching the toilet on schedule and a check that the bladder empties.**\n\n**A. Start an antimuscarinic drug.** Antimuscarinic treatment can add confusion and constipation. Begin with supported toileting while assessing emptying.\n**B. Insert an indwelling catheter.** Urgency with leakage alone does not establish retention. Measure the residual before considering drainage.\n**C. Start pelvic floor muscle training.** Pelvic floor training can help urge leakage, but after a stroke it is an option for the chronic phase. He is only three weeks after it, when timed voiding with a check of the residual comes first.\n**D. Start a timed voiding schedule.** Offer the toilet at planned times and check how much urine remains after voiding.\n\nTrap: Before starting an antimuscarinic drug, consider the time course. Leakage affects 50% to 70% in the first month after stroke but falls to general population levels by six months.\n\nReference · Hazzard 8e, ch. 55, p. 831, and ch. 47, pp. 709 and 712; AHA/ASA stroke rehabilitation guideline 2026, PDF p. 17.",
     "ref": "Hazzard 8e, Ch. 55, p. 831",
     "images": [],
     "topic": 36,
@@ -580878,7 +580878,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start pelvic floor muscle training.** Pelvic floor training needs motivation and the ability to practice regularly. A schedule can begin while he still needs mobility support."
+          "body": ". Start pelvic floor muscle training.** Pelvic floor training can help urge leakage, but after a stroke it is an option for the chronic phase. He is only three weeks after it, when timed voiding with a check of the residual comes first."
         }
       ],
       [
@@ -580914,7 +580914,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before starting an antimuscarinic drug, consider the time course. Leakage affects 50% to 70% in the first month after stroke but falls to general population levels by six months.\n\nReference · Hazzard 8e, ch. 55, p. 831, and ch. 47, pp. 709 and 712."
+        "text": "\nTrap: Before starting an antimuscarinic drug, consider the time course. Leakage affects 50% to 70% in the first month after stroke but falls to general population levels by six months.\n\nReference · Hazzard 8e, ch. 55, p. 831, and ch. 47, pp. 709 and 712; AHA/ASA stroke rehabilitation guideline 2026, PDF p. 17."
       }
     ],
     "content_changed": true
@@ -663582,7 +663582,7 @@
     "id": "mcq-8daf3cd2dd4012fec67804e0",
     "sourceIndex": 41108,
     "kind": "practice",
-    "q": "A 79-year-old man with intact cognition and stable cardiopulmonary status has a healed vascular below-knee amputation and asks about a prosthesis. He requires daily caregiver assistance to transfer from bed and to dress. Which rehabilitation plan is most appropriate?",
+    "q": "A 79-year-old man with intact cognition and stable cardiopulmonary status has a healed vascular below-knee amputation and asks about a prosthesis. After a full course of strength and endurance training, he still requires daily caregiver assistance to transfer from bed and to dress. Which rehabilitation plan is most appropriate?",
     "o": [
       "Preprosthetic strength and endurance training",
       "Prosthetic fitting and alignment check",
@@ -663594,7 +663594,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Plan primary wheelchair mobility for now. Needing daily help with transfers and dressing makes independent prosthesis use unlikely despite good cognition and medical stability.**\n\n**A. Preprosthetic strength and endurance training.** Strength and endurance training can prepare a suitable candidate for fitting. First assess whether he can manage basic daily tasks.\n**B. Prosthetic fitting and alignment check.** Alignment and gait training come after the decision to fit a prosthesis. He still needs hands-on help with basic activities.\n**C. Primary mobility using a wheelchair.** A wheelchair can provide mobility now while rehabilitation addresses his continuing need for help with transfers.\n**D. Part-time wheelchair use for outings.** Selective wheelchair use for outings suits someone who can already walk shorter distances. His mobility needs extend to routine activities at home.\n\nTrap: Before scheduling preprosthetic training, check what he can actually do with dressing and transfers. A healed residual limb alone does not establish readiness.\n\nReference · Hazzard 8e, Ch. 55, pp. 828–829.",
+    "explanation": "**Plan primary wheelchair mobility for now. Needing daily help with transfers and dressing makes independent prosthesis use unlikely despite good cognition and medical stability.**\n\n**A. Preprosthetic strength and endurance training.** This training prepares a patient who is going to receive a prosthesis, and he has completed it. He still needs daily help with transfers and dressing, and such a patient is usually not a good candidate.\n**B. Prosthetic fitting and alignment check.** Alignment and gait training come after the decision to fit a prosthesis. He still needs hands-on help with basic activities.\n**C. Primary mobility using a wheelchair.** A wheelchair can provide mobility now while rehabilitation addresses his continuing need for help with transfers.\n**D. Part-time wheelchair use for outings.** Selective wheelchair use for outings suits someone who can already walk shorter distances. His mobility needs extend to routine activities at home.\n\nTrap: Before scheduling preprosthetic training, check what he can actually do with dressing and transfers. A healed residual limb alone does not establish readiness.\n\nReference · Hazzard 8e, Ch. 55, pp. 828–829.",
     "explanationParts": [
       {
         "text": "**Plan primary wheelchair mobility for now. Needing daily help with transfers and dressing makes independent prosthesis use unlikely despite good cognition and medical stability.**\n"
@@ -663628,7 +663628,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Preprosthetic strength and endurance training.** Strength and endurance training can prepare a suitable candidate for fitting. First assess whether he can manage basic daily tasks."
+          "body": ". Preprosthetic strength and endurance training.** This training prepares a patient who is going to receive a prosthesis, and he has completed it. He still needs daily help with transfers and dressing, and such a patient is usually not a good candidate."
         }
       ],
       [
@@ -663664,8 +663664,10 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 55, pp. 828–829",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
-    }
+      "release": "v1082",
+      "changedAt": "2026-12-27T00:20:03+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-8ef0b07fdbb38b4543f69299",
@@ -793783,7 +793785,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**On foam with eyes open, balance relies more on vision and the vestibular system because the surface gives less reliable information.**\n\n**A. Vestibular and somatosensory.** Closing the eyes removes visual input and makes this pair more important.\n**B. Visual and vestibular.** The eyes and inner ear provide orientation when the surface underfoot shifts.\n**C. Visual and somatosensory.** Vision and touch can compensate for peripheral sensory loss with good lighting and cane contact.\n**D. Somatosensory alone.** Touching a stable surface can reduce sway. Foam does not provide that same stable reference.\n\nTrap: To decide whether somatosensory input must compensate, ask what was removed. Closing the eyes and changing the floor challenge different systems.\n\nReference · Hazzard 8e, Ch. 55, p. 825; Hazzard 8e, p. 755.",
+    "explanation": "**On foam with eyes open, balance relies more on vision and the vestibular system because the surface gives less reliable information.**\n\n**A. Vestibular and somatosensory.** Closing the eyes removes visual input and makes this pair more important.\n**B. Visual and vestibular.** The eyes and inner ear provide orientation when the surface underfoot shifts.\n**C. Visual and somatosensory.** Foam makes the information from the feet unreliable, so the somatosensory system is the one he has to do without. Vision and touch help a patient with a peripheral sensory disorder, through good lighting and a cane.\n**D. Somatosensory alone.** Touching a stable surface can reduce sway. Foam does not provide that same stable reference.\n\nTrap: To decide whether somatosensory input must compensate, ask what was removed. Closing the eyes and changing the floor challenge different systems.\n\nReference · Hazzard 8e, Ch. 55, p. 825; Hazzard 8e, p. 755.",
     "ref": "Hazzard 8e, Ch. 55, p. 825; Hazzard 8e, p. 755",
     "images": [],
     "topic": 36,
@@ -793816,7 +793818,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Visual and somatosensory.** Vision and touch can compensate for peripheral sensory loss with good lighting and cane contact."
+          "body": ". Visual and somatosensory.** Foam makes the information from the feet unreliable, so the somatosensory system is the one he has to do without. Vision and touch help a patient with a peripheral sensory disorder, through good lighting and a cane."
         }
       ],
       [
