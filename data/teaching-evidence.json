@@ -466725,51 +466725,11 @@
       "firstSix": "The FTD-MND syndrome is typically characterized",
       "sha256": "38428a5034e8b2372dec625f49b18def7abdb671a36fc8a66b80714e3b53f340"
     },
-    "study/57s/sentence/e0c1b9a4f20d19229227@e0c1b9a4f20d1922922749f7cbec819e11f1f1a74f14644f49b10fe3d7f702fa": {
-      "source": "Harrison 22e",
-      "locator": "p. 3488",
-      "firstSix": "Although CBS was once thought to",
-      "sha256": "d353ccd507d0a72fdf127225545f1134ad78721c758225be598ff97c2e97f8d2"
-    },
     "study/57s/row/9ee5cb9b125062302844@be3e706efc4a475b80e3ee16a4296b5cc81f608db069d45b5123d30070f6a49c": {
       "source": "Hazzard 8e",
       "locator": "p. 874",
       "firstSix": "FTLD-Motor Neuron Disease Frontotemporal dementia with",
       "sha256": "278ece67c279cd41e7e7a0ea8c163eddd95439e3c8fead3c8e7aca772ba35dfe"
-    },
-    "study/57s/row/49df99caa39a0d8d1521@b1a7f4306eab30cce5dbbdd69442492e869204f3245be37745008d763a745b8d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 873",
-      "firstSix": "FTLD onset occurs at slightly younger",
-      "sha256": "9484703e7bdc36545eb86aeb4ee17af2176991c198223128f93c97d3fbb51dbf",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 873",
-          "firstSix": "As with AD FTLD patients show",
-          "sha256": "76197da85baccc409ee5aa4c0442b6bf440cca3531b390d8f3abdb6f5bd0b1b1"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 989",
-          "firstSix": "TABLE 63-4 SYMPTOMS IN BEHAVIORAL VARIANT",
-          "sha256": "bf170792fa162987be7a414ccc7cf1ad8b17392a981f9711d5c0a6bbc7a4ae92"
-        }
-      ]
-    },
-    "study/57s/row/49df99caa39a0d8d1521@4b97d5630f4d4dcbaf7339d5befef37a66a9c8a4f97ff61bdb043f7542fb17f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 873",
-      "firstSix": "This variant most often presents initially",
-      "sha256": "fdc37c3887d5669587b0528e1a07aae0511fcc2be92d44cede56ed6745b03561",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 989",
-          "firstSix": "Neuropsychological testing demonstrates abnormalities in executive",
-          "sha256": "b84a0096a327ef9c2cb9eb7b8a53db477faa31f5c694ba4c9c5745f830bb77ac"
-        }
-      ]
     },
     "study/57s/row/0e2a3056dcb6f8cd4c60@dc5ce36d217fffadcf121203dab2961ba08fc3cef8f9787ef056155dc5197b68": {
       "source": "Hazzard 8e",
@@ -466808,26 +466768,6 @@
           "locator": "PDF p. 2",
           "firstSix": "58א ד",
           "sha256": "b9b68650354d796bcd13acfd1d202381d2bd3641ab200e9bb0bfc7a3a0a25bcb"
-        }
-      ]
-    },
-    "study/57s/row/49df99caa39a0d8d1521@c9853130b3e8680ad3a19cbd6804b345ef3dcc5f3f22bf976dbdf3cc4a302d62": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "משקעיTAU ג",
-      "sha256": "d661d9b601c83f73251a474e9b35d6e8879e289b3f561243620bc799e357cb01",
-      "also": [
-        {
-          "source": "subspecialty/2024a_key.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "31ב",
-          "sha256": "cae54386d5f044375322324e7b5cf652a8473f3b93ca552be04c9f4f2b105153"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 987",
-          "firstSix": "The neuropathologic basis for nearly one-half",
-          "sha256": "adb0c5b05ca2ca1319a6ac8f4cc093aaadd0a3d05f00fb569501deec4b82481d"
         }
       ]
     },
@@ -466949,12 +466889,6 @@
         }
       ]
     },
-    "study/57s/row/0df75b61593fc9a925b6@d3986b07d4cffb74bf68a1323805ad0f5da2a1bc67acefc5759fe38a27e23bd9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 874",
-      "firstSix": "In contrast to AD memory is",
-      "sha256": "7ecec6130f5ecec09fa6380ff67ed51dab9e4caac600c7c9e7ca143da8a6f84d"
-    },
     "study/57s/row/500f19894b5a23812ffd@b3999b6137185f3ad3c117a9dec548bbc24210f4f2d7888674114b59633cc713": {
       "source": "Hazzard 8e",
       "locator": "p. 988",
@@ -466974,26 +466908,6 @@
       "locator": "p. 874",
       "firstSix": "Progressive Supranuclear Palsy Although Lewy bodies",
       "sha256": "a5c58eec67edb49dc06f4c01ee398bc6ecd28bb2f7b7cdc40fcffa7c73089740"
-    },
-    "study/57s/row/0df75b61593fc9a925b6@f1e41467699bc91808538c3f3a4311eb6b942441a631f95ef78c624db15a7ff8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3488",
-      "firstSix": "Patients typically present with asymmetric rigidity",
-      "sha256": "6fbd8c39bd3c2112f0cf6a4278c24d3e353b0272e516617e9f03ffd14f70cf28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 874",
-          "firstSix": "CBS is characterized by progressive asymmetric",
-          "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3488",
-          "firstSix": "Although CBS was once thought to",
-          "sha256": "d353ccd507d0a72fdf127225545f1134ad78721c758225be598ff97c2e97f8d2"
-        }
-      ]
     },
     "study/57s/row/87280047d5d925df3784@4e2fbc4e11105305efe041baad0796e608383970624eff191acd856e6deedc8d": {
       "source": "Hazzard 8e",
@@ -467047,27 +466961,13 @@
       "firstSix": "TABLE 57-3 EARLY COGNITIVE SYMPTOMS ASSOCIATED",
       "sha256": "7fa36932b4b05a218fcf96d5fb2ad4dc5041dd703301b5e87d3d4d667843bf93"
     },
-    "study/57s/row/0df75b61593fc9a925b6@0ea7cee8f40d34c8d4cd88cca86a81c2a019b50d10ed326b537e46609a181bc5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 874",
-      "firstSix": "CBS is characterized by progressive asymmetric",
-      "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 874",
-          "firstSix": "A range of language abnormalities including",
-          "sha256": "cf4dcd4356fa4f0040d864a43c02fefd7c38a09b47e33b502a8c8614a7d2173b"
-        }
-      ]
-    },
     "study/57s/row/87280047d5d925df3784@89d6705d542269b79db4200b824457f0bcb79bda7de04f4c4db18628b1df5820": {
       "source": "Hazzard 8e",
       "locator": "p. 987",
       "firstSix": "Called logopenic aphasia by Gorno-Tempini and",
       "sha256": "28dd61025777de8ba69af52ecdd4ffbf82f459931ee32f8e7986a9bc2259743b"
     },
-    "study/57s/row/0df75b61593fc9a925b6@03202a10703ad8638ed4abb13809d44e2c1cdfa01f5df1ffb3c5ef1a92abcace": {
+    "study/57s/row/5ae9b8b33edc2ed03381@03202a10703ad8638ed4abb13809d44e2c1cdfa01f5df1ffb3c5ef1a92abcace": {
       "source": "Hazzard 8e",
       "locator": "p. 988",
       "firstSix": "Most patients show tau pathology at",
@@ -467087,7 +466987,113 @@
         }
       ]
     },
-    "study/57s/row/5ae9b8b33edc2ed03381@03202a10703ad8638ed4abb13809d44e2c1cdfa01f5df1ffb3c5ef1a92abcace": {
+    "study/57s/row/291dd823ed38fc6b6256@434e276955907d3ce3b55ddd9e528bce866824a3cfe54a9e684f52408c97c8bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "TABLE 63-4 SYMPTOMS IN BEHAVIORAL VARIANT",
+      "sha256": "bf170792fa162987be7a414ccc7cf1ad8b17392a981f9711d5c0a6bbc7a4ae92",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 873",
+          "firstSix": "This variant most often presents initially",
+          "sha256": "fdc37c3887d5669587b0528e1a07aae0511fcc2be92d44cede56ed6745b03561"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 989",
+          "firstSix": "Neuropsychological testing demonstrates abnormalities in executive",
+          "sha256": "b84a0096a327ef9c2cb9eb7b8a53db477faa31f5c694ba4c9c5745f830bb77ac"
+        }
+      ]
+    },
+    "study/57s/row/291dd823ed38fc6b6256@c9853130b3e8680ad3a19cbd6804b345ef3dcc5f3f22bf976dbdf3cc4a302d62": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "משקעיTAU ג",
+      "sha256": "d661d9b601c83f73251a474e9b35d6e8879e289b3f561243620bc799e357cb01",
+      "also": [
+        {
+          "source": "subspecialty/2024a_key.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "31ב",
+          "sha256": "cae54386d5f044375322324e7b5cf652a8473f3b93ca552be04c9f4f2b105153"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 987",
+          "firstSix": "The neuropathologic basis for nearly one-half",
+          "sha256": "adb0c5b05ca2ca1319a6ac8f4cc093aaadd0a3d05f00fb569501deec4b82481d"
+        }
+      ]
+    },
+    "study/57s/sentence/5a0fb13cec9f50afee1d@5a0fb13cec9f50afee1da246dde7c9f9a7d0812c02b8a1aaa05fa44059beef5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "In contrast to AD memory is",
+      "sha256": "7ecec6130f5ecec09fa6380ff67ed51dab9e4caac600c7c9e7ca143da8a6f84d"
+    },
+    "study/57s/sentence/c78b8e9258a4ee924799@c78b8e9258a4ee9247993996b404757defbc7032584d0877a18da65bbdd4d6f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3488",
+      "firstSix": "Although CBS was once thought to",
+      "sha256": "d353ccd507d0a72fdf127225545f1134ad78721c758225be598ff97c2e97f8d2"
+    },
+    "study/57s/row/49858fd5c6f6c4905e0e@f1e41467699bc91808538c3f3a4311eb6b942441a631f95ef78c624db15a7ff8": {
+      "source": "Harrison 22e",
+      "locator": "p. 3488",
+      "firstSix": "Patients typically present with asymmetric rigidity",
+      "sha256": "6fbd8c39bd3c2112f0cf6a4278c24d3e353b0272e516617e9f03ffd14f70cf28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 874",
+          "firstSix": "CBS is characterized by progressive asymmetric",
+          "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3488",
+          "firstSix": "Although CBS was once thought to",
+          "sha256": "d353ccd507d0a72fdf127225545f1134ad78721c758225be598ff97c2e97f8d2"
+        }
+      ]
+    },
+    "study/57s/sentence/16c381e9475387fe3d85@16c381e9475387fe3d859b66d82121a8d7ca395728fb496e9aa78a7d3d46948c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 873",
+      "firstSix": "FTLD onset occurs at slightly younger",
+      "sha256": "9484703e7bdc36545eb86aeb4ee17af2176991c198223128f93c97d3fbb51dbf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 873",
+          "firstSix": "As with AD FTLD patients show",
+          "sha256": "76197da85baccc409ee5aa4c0442b6bf440cca3531b390d8f3abdb6f5bd0b1b1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 989",
+          "firstSix": "TABLE 63-4 SYMPTOMS IN BEHAVIORAL VARIANT",
+          "sha256": "bf170792fa162987be7a414ccc7cf1ad8b17392a981f9711d5c0a6bbc7a4ae92"
+        }
+      ]
+    },
+    "study/57s/row/49858fd5c6f6c4905e0e@0ea7cee8f40d34c8d4cd88cca86a81c2a019b50d10ed326b537e46609a181bc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "CBS is characterized by progressive asymmetric",
+      "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 874",
+          "firstSix": "A range of language abnormalities including",
+          "sha256": "cf4dcd4356fa4f0040d864a43c02fefd7c38a09b47e33b502a8c8614a7d2173b"
+        }
+      ]
+    },
+    "study/57s/row/49858fd5c6f6c4905e0e@03202a10703ad8638ed4abb13809d44e2c1cdfa01f5df1ffb3c5ef1a92abcace": {
       "source": "Hazzard 8e",
       "locator": "p. 988",
       "firstSix": "Most patients show tau pathology at",
@@ -498935,7 +498941,7 @@
     },
     "study/57s": {
       "issue": "law-2612/s57/57s",
-      "change": "977d9bc5a8c5a872cddbab5c8753b5e0a0b29579a7e4c3930e4966292bd06b41"
+      "change": "eb0e7982aeec55212590aa80d7f9c43874b14d183e7f061fc636d4b824311897"
     },
     "study/5s": {
       "issue": "revision-2612/r11/5s",
