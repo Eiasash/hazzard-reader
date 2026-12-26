@@ -401,8 +401,7 @@ def main():
             ctx = browser.new_context(viewport={'width':WIDTH,'height':HEIGHT},device_scale_factor=SCALE,color_scheme=theme,has_touch=True,service_workers='block')
             page = ctx.new_page()
             page.goto(url+'?tab=settings')
-            page.locator('[data-theme-choice='+theme+']').click()
-            page.locator('[data-size=small]').click()
+            page.evaluate("theme=>localStorage.setItem('stage-a-display-v4',JSON.stringify({size:'small',theme,font:'noto',guideOpened:true}))",theme)
             page.set_default_timeout(15_000)
             for number,(title,text,height,targets) in enumerate(steps(page,url),1):
                 anchor='step-%d' % number

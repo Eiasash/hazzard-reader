@@ -2593,8 +2593,7 @@
       "tables": [],
       "chapters": [
         "88"
-      ],
-      "bankChapter": "88"
+      ]
     },
     "mcq-04351e8011b5f96dae499b8d": {
       "sitting": "2021-Dec",
@@ -4387,8 +4386,7 @@
       "tables": [],
       "chapters": [
         "66"
-      ],
-      "bankChapter": "66"
+      ]
     },
     "mcq-f61f4503b91e103bbd6d96d0": {
       "sitting": "2022-Jun",
@@ -12735,7 +12733,6 @@
       "chapters": [
         "10"
       ],
-      "bankChapter": "10",
       "relatedTeaching": [
         {
           "chapter": "72",
@@ -25874,7 +25871,9 @@
         "mcq-d999fc66e84432d68688a775",
         "mcq-05456f388b60d0b72b35923e",
         "mcq-a699e7fd3c5f532783da5870",
+        "mcq-6592a4a2447a4a4222a125e5",
         "mcq-4b2eecbd346cf984c3b9e3ed",
+        "mcq-5b7cd8474f47b3387f03b012",
         "mcq-efa1a6064be7ba2a539f8ad4",
         "mcq-241d17b10ca8797e300714dc",
         "mcq-8ba7d7954ed6189c4c1f69cc",
@@ -25889,11 +25888,11 @@
         "mcq-80f153dd89506d38a83cdd6b"
       ],
       "before": 21,
-      "past": 16,
+      "past": 18,
       "resolved": 10,
       "fallback": 0,
       "practice": 71,
-      "chapterLinked": 6
+      "chapterLinked": 8
     },
     "66": {
       "ids": [
