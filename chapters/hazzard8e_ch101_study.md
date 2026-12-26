@@ -32,7 +32,7 @@ Swollen small joints of both hands still fit RA.
 | **Anti-CCP** | It is as sensitive but **more specific** (88% to 96%), and stable with normal aging.<br>It also marks erosive disease and may precede clinical onset by years. |
 | **ESR** | It rises with age, above all in women, so it does not prove active joint disease. |
 
-**Exam:** RF is too unspecific to diagnose RA, and it is common in healthy old people: both were accepted (Basic, 2024).
+**Exam:** RF is too unspecific to diagnose RA, and it is common in healthy old people: both were accepted (Basic exam, 2024).
 
 RF becomes more common after 60, reaching 30% by age 90. Tuberculosis and hepatitis give low titers, not high ones.
 
@@ -105,6 +105,8 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 **Now, in Israel:** PCV20 at least 2 weeks before the drug, or as soon as possible if missed. Recombinant [zoster vaccine](?chapter=107s&focus=full) from age 18, at least 1 month before<span class="study-source-link"> (Ministry of Health, 2025, 2026)</span>.
 
 **On prednisone 20 mg a day or more** give the influenza vaccine now, other nonlive vaccines once below 20 mg.
+
+**Already on rituximab.** Give the influenza vaccine on time. Give the other nonlive ones when the next dose is due, and that dose 2 weeks later<span class="study-source-link"> (ACR, 2022)</span>.
 
 **A dirty wound after rituximab.** Within 24 weeks give tetanus immunoglobulin. Later, a [booster](?chapter=16s&focus=full) if the last was 5 or more years ago<span class="study-source-link"> (CDC, 2026)</span>.
 
@@ -200,7 +202,7 @@ ECG complexes that change in height from beat to beat (electrical alternans) mea
 | Antibodies | ANA in all<br>Antihistone in over 90% with hydralazine or procainamide | Anti-double-stranded DNA in 31% to 86%<br>Anti-Smith in 0% to 24% |
 | What to do | **Stop the drug**<br>Usually settles within weeks | Treatment below |
 
-**Exam:** low blood counts may be more common than in the young. So may serositis and interstitial pneumonitis. As many men as women is late-onset rheumatoid arthritis, not lupus (2023).
+**Exam:** low blood counts, serositis and interstitial pneumonitis may be more common than in the young. As many men as women is late-onset rheumatoid arthritis, not lupus (2023).
 
 **[Drugs](?chapter=22s&focus=full) with the strongest link**
 
@@ -219,7 +221,7 @@ The classification criteria need an ANA of at least 1:80 and **10 points** (only
 
 - **Everyone:** hydroxychloroquine, 5 mg/kg of real body weight daily<span class="study-source-link"> (EULAR, 2024)</span>. If the retina forbids it, quinacrine.
 - Keep maintenance prednisone at 5 mg/day or less, and stop it when possible<span class="study-source-link"> (EULAR, 2024)</span>.
-- **Severe disease** of lung, heart, kidney or blood: systemic steroids.
+- **Severe disease** of lung, heart, kidney or blood: systemic steroids. If it worsens fast: methylprednisolone **1 g IV a day**, up to 3 days.
 - **Major organ involved:** do not withhold cyclophosphamide because of age.
 - **Kidney disease:** no NSAID.
 
