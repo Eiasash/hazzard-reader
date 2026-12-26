@@ -94,7 +94,7 @@ Co-prescribing multiplies adverse events, compounded by multiple prescribers, bo
 | Alcohol and nitrates | Hypotension. |
 | Opioids and sedatives | Excessive sedation and respiratory depression. |
 | Alcohol and benzodiazepines | Magnified injury and cognitive impairment. |
-| Smoking + cytochrome P450 (CYP450) 1A2 substrates (clozapine, olanzapine, theophylline) | Smoking lowers drug levels; stopping, including during a hospital stay, raises them. Watch for toxicity and review the dose |
+| Smoking + cytochrome P450 (CYP450) 1A2 substrates (clozapine, olanzapine, theophylline) | Smoking lowers drug levels;<br>stopping, including during a hospital stay, raises them.<br>Watch for toxicity and review the dose |
 
 ### Benzodiazepines and physical dependence
 Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzodiazepines **even when cognition is intact**. This rule includes clonazepam because benzodiazepines increase delirium, cognitive impairment, falls, fractures, and crashes. Acceptable exceptions include:
@@ -133,7 +133,7 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 | Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40) | ≥5 unhealthy drinking (≥8 adult AUD) | Past-year screen; 3-item AUDIT-Consumption (AUDIT-C, 0–12) uses ≥3 |
 | Michigan Alcohol Screening Test–Geriatric Version (MAST-G; 24 yes/no items) | ≥5 (Short MAST-G [SMAST-G] ≥2) | Tailored to late-life stressors; 95% sensitivity, 78% specificity |
 | Comorbidity Alcohol Risk Evaluation Tool (CARET) | Algorithm-based risk | Integrates quantity, alcohol-worsened conditions, interacting drugs, and driving risk; 91% sensitivity, 68% specificity |
-| CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD; misses binge use and cannot distinguish current from past use; CAGE-AID unvalidated in older adults |
+| CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD;<br>misses binge use and cannot distinguish current from past use;<br>CAGE-AID unvalidated in older adults |
 | Multi-substance tools (NIDA Quick Screen V1.0, TAPS, WHO ASSIST) | Any positive screen | Not specifically validated in older adults; cover past-year alcohol, tobacco, prescription misuse, and illicit drugs |
 
 **How to read older-adult alcohol screening thresholds**
@@ -209,9 +209,9 @@ Evidence-based medications are severely underutilized in older adults. Approved 
 
 | AUD medication | Dose | Key profile and contraindications |
 |---|---|---|
-| Naltrexone | 50–100 mg orally daily or 380 mg deep gluteal intramuscular (IM) monthly. | It is the only AUD drug tested in short-term older-adult RCTs. It can be started while the patient still drinks. It is safe with HIV medicines. It needs at least 7 to 10 opioid-free days.<br><br>Avoid it in decompensated cirrhosis, acute hepatitis or liver failure, and use it with caution in hepatitis or compensated cirrhosis. Side effects: nausea, vomiting, headache, fatigue, somnolence. It can also cause injection-site reactions. |
-| Acamprosate | 666 mg orally three times daily (333 mg three times daily if creatinine clearance [CrCl] 30–50 mL/min). | It eases protracted withdrawal. It works best after initial abstinence. Like naltrexone, it can reduce craving. It is safe in liver disease and with opioids. It can be combined with naltrexone. Avoid it if CrCl is under 30 mL/min. Taking it three times a day challenges adherence. Side effects: diarrhea, nausea, myalgia, rash, dizziness. |
-| Disulfiram | 250 mg orally daily (range 125–500 mg). | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol. It requires at least 12 hours of abstinence and full consent. The reaction can still occur up to 14 days after the last dose. Avoid it in liver or cardiovascular disease. It is generally not recommended in older adults. |
+| Naltrexone | 50–100 mg orally daily or 380 mg deep gluteal intramuscular (IM) monthly. | It is the only AUD drug tested in short-term older-adult RCTs.<br>It can be started while the patient still drinks.<br>It is safe with HIV medicines.<br>It needs at least 7 to 10 opioid-free days.<br><br>Avoid it in decompensated cirrhosis, acute hepatitis or liver failure, and use it with caution in hepatitis or compensated cirrhosis.<br>Side effects: nausea, vomiting, headache, fatigue, somnolence.<br>It can also cause injection-site reactions. |
+| Acamprosate | 666 mg orally three times daily (333 mg three times daily if creatinine clearance [CrCl] 30–50 mL/min). | It eases protracted withdrawal.<br>It works best after initial abstinence.<br>Like naltrexone, it can reduce craving.<br>It is safe in liver disease and with opioids.<br>It can be combined with naltrexone.<br>Avoid it if CrCl is under 30 mL/min. Taking it three times a day challenges adherence.<br>Side effects: diarrhea, nausea, myalgia, rash, dizziness. |
+| Disulfiram | 250 mg orally daily (range 125–500 mg). | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol.<br>It requires at least 12 hours of abstinence and full consent.<br>The reaction can still occur up to 14 days after the last dose.<br>Avoid it in liver or cardiovascular disease.<br>It is generally not recommended in older adults. |
 
 > Current practice (not the book): Exam: naltrexone needs 7 to 10 opioid-free days. Now: that interval is for short-acting opioids; wait up to 14 days after methadone or buprenorphine. <span class="study-source-link">— naltrexone label, 2026</span>
 
@@ -232,8 +232,8 @@ In general avoid disulfiram in older adults, because its reaction is dangerous i
 | MOUD option | Regimen and route | Geriatric advantages and risks |
 |---|---|---|
 | Methadone | Full, long-acting μ-opioid agonist via licensed opioid treatment programs (OTPs) | Slight retention advantage over buprenorphine, but higher overdose/respiratory depression risk, QTc prolongation, and CYP450 interactions. Causes sedation, constipation, weight gain, edema, amenorrhea, reduced libido, and lower bone density. |
-| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1. Typical buprenorphine maintenance is 16 to 24 mg daily. The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk. Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias. It needs no renal dose adjustment. Naloxone deters injection misuse.<br><br>The book lists buprenorphine–naloxone as FDA approved for pain<span class="study-source-link"> (Hazzard Table 23-4, p. 325)</span>. The Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic. The combination is not recommended in severe hepatic impairment. |
-| Extended-release naltrexone | 380 mg deep gluteal IM monthly. | It is a full opioid antagonist. It needs at least 7 to 10 opioid-free days. It suits patients with both AUD and opioid use disorder (OUD). It is contraindicated when opioids are needed for pain. Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
+| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1.<br>Typical buprenorphine maintenance is 16 to 24 mg daily.<br>The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk.<br>Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias.<br>It needs no renal dose adjustment.<br>Naloxone deters injection misuse.<br><br>The book lists buprenorphine–naloxone as FDA approved for pain<span class="study-source-link"> (Hazzard Table 23-4, p. 325)</span>.<br>The Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic.<br>The combination is not recommended in severe hepatic impairment. |
+| Extended-release naltrexone | 380 mg deep gluteal IM monthly. | It is a full opioid antagonist.<br>It needs at least 7 to 10 opioid-free days.<br>It suits patients with both AUD and opioid use disorder (OUD).<br>It is contraindicated when opioids are needed for pain.<br>Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
 
 > Current practice (not the book): Exam: buprenorphine may need a lower dose in severe hepatic impairment. Now: in Israel, Suboxone (buprenorphine–naloxone) is contraindicated there; in mild to moderate impairment, start with a lower dose and titrate carefully. <span class="study-source-link">— Suboxone leaflet, Israeli drug registry, 2021</span>
 
@@ -303,7 +303,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Heavy weekly drinking** | Prior older-adult limit **≤3 drinks/day** and **≤7 drinks/week** [[p. 317](?chapter=23#p317)]. Replaced in Hazzard by **≤2 drinks/day** (men) or **≤1/day** (women) on drinking days [[p. 317](?chapter=23#p317)]. Current Dietary Guidelines advise less alcohol overall without fixed limits. | Defines heavy weekly drinking as **≥8 drinks/week** for women and **≥15 drinks/week** for men (adult thresholds). Test questions still cite ≤7/week and ≤3/day for older adults |
+| **Heavy weekly drinking** | Prior older-adult limit **≤3 drinks/day** and **≤7 drinks/week** [[p. 317](?chapter=23#p317)].<br>Replaced in Hazzard by **≤2 drinks/day** (men) or **≤1/day** (women) on drinking days [[p. 317](?chapter=23#p317)].<br>Current Dietary Guidelines advise less alcohol overall without fixed limits. | Defines heavy weekly drinking as **≥8 drinks/week** for women and **≥15 drinks/week** for men (adult thresholds). Test questions still cite ≤7/week and ≤3/day for older adults |
 | **Benzodiazepine use prevalence** | Estimated **13%** among older adults (up to one-third long term) | Approximately **9%** of adults aged **65–80** use benzodiazepines (higher than in younger adults) |
 
 - **Alcohol and binge drinking:** **10%–15%** of adults over age 65 report problematic drinking behaviors, and in survey data **12.8%** of older adults reported binge drinking (≥4 drinks on one occasion for women or ≥5 for men on ≥1 day) in the past 30 days.
@@ -451,7 +451,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 | Support group | Structure and focus |
 | --- | --- |
-| **Alcoholics Anonymous (AA)** | Most widely used mutual help group (in-person and online); 12-step model with a spiritual component; sponsorship is central but optional |
+| **Alcoholics Anonymous (AA)** | Most widely used mutual help group (in-person and online);<br>12-step model with a spiritual component;<br>sponsorship is central but optional |
 | **LifeRing** | Secular peer support network focused on abstinence from alcohol and other drugs |
 | **Secular Organizations for Sobriety** | Local and online secular network supporting sobriety |
 | **SMART Recovery** | Research-based group building four skills: motivation to abstain, coping with urges, problem-solving, and lifestyle balance |

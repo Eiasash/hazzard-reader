@@ -63,7 +63,7 @@ Microscopically, all major brain cell populations remodel with age (<a href="?ch
 
 | Structural category | Hallmarks of the aging brain (Table 56-1) |
 | --- | --- |
-| Neurons and synapses | Neuronal loss. Dendritic branches and spines are reduced, but cell bodies are unchanged. Synapses are fewer and altered in shape. |
+| Neurons and synapses | Neuronal loss.<br>Dendritic branches and spines are reduced, but cell bodies are unchanged.<br>Synapses are fewer and altered in shape. |
 | Glia and organelles | There are more activated astrocytes and microglia, and mitochondria change shape. |
 | Protein deposits | Parenchymal amyloid plaques (β-amyloid); intraneuronal NFTs (phosphorylated tau) |
 | Macroscopic & vascular | Reduced gray-matter volumes; increased atherosclerosis and arteriosclerosis |

@@ -27,7 +27,7 @@ Initial liver tests (ALT, AST, AlkP, total/direct bilirubin, albumin, PT/INR ± 
 
 | Liver disease (Table 347-3, p. 2630) | Key diagnostic test(s) | Pattern & immunoglobulin / clinical pearl |
 | :--- | :--- | :--- |
-| **Viral hepatitis (A–E)** | **HAV:** Anti-HAV IgM. **Acute HBV:** HBsAg + anti-HBc IgM. **Chronic HBV:** HBsAg + HBeAg and/or HBV DNA. **HCV:** Anti-HCV + HCV RNA. **HDV:** HBsAg + anti-HDV. **HEV:** Anti-HEV IgM + HEV RNA | Predominantly hepatocellular (can be mixed/cholestatic); chronic HEV occurs mainly in immunosuppressed hosts |
+| **Viral hepatitis (A–E)** | **HAV:** Anti-HAV IgM.<br>**Acute HBV:** HBsAg + anti-HBc IgM.<br>**Chronic HBV:** HBsAg + HBeAg and/or HBV DNA.<br>**HCV:** Anti-HCV + HCV RNA.<br>**HDV:** HBsAg + anti-HDV.<br>**HEV:** Anti-HEV IgM + HEV RNA | Predominantly hepatocellular (can be mixed/cholestatic); chronic HEV occurs mainly in immunosuppressed hosts |
 | **Autoimmune hepatitis** | **ANA or SMA** (also anti-LKM, p. 2631), **elevated IgG**, and compatible histology | Hepatocellular pattern; **diffuse polyclonal IgG increase (>100%)** alerts to autoimmune hepatitis (Ch. 348, p. 2636) |
 | **Primary biliary cholangitis (PBC)** | **Antimitochondrial antibody (AMA)**, **elevated IgM**, and compatible histology | Chronic cholestatic pattern; pruritus often precedes jaundice (p. 2628) |
 | **Primary sclerosing cholangitis (PSC)** | **P-ANCA**, cholangiography (ERCP/MRCP) | Chronic cholestatic pattern; ERCP superior to MRCP for PSC assessment (p. 2631) |
@@ -122,10 +122,10 @@ Initial liver tests (ALT, AST, AlkP, total/direct bilirubin, albumin, PT/INR ± 
 | Adequate liver biopsy size for fibrosis staging | 1.5–2 cm length with 10 portal tracts | Ch. 347, p. 2632 |
 | FIB-4 and transient elastography (TE) cutoffs (adv. fibrosis / cirrhosis) | FIB-4: >1.45 / >3.25; TE: >7.3 kPa / >15 kPa (9–26.5 kPa) | Ch. 347, p. 2632 |
 | Child-Pugh classes (total score 5–15) | Class A: 5–6 (compensated); Class B: 7–9 (decompensated ≥7); Class C: 10–15 | Ch. 347, p. 2633 |
-| Direct bilirubin fraction separating unconjugated vs conjugated | With less than 15% direct, the bilirubin counts as all indirect. Then think of hemolysis or Gilbert syndrome. Above 15%, look for a cause in the liver or bile ducts. | <span class="study-source-link">Ch. 348, p. 2634</span> |
+| Direct bilirubin fraction separating unconjugated vs conjugated | With less than 15% direct, the bilirubin counts as all indirect.<br>Then think of hemolysis or Gilbert syndrome.<br>Above 15%, look for a cause in the liver or bile ducts. | <span class="study-source-link">Ch. 348, p. 2634</span> |
 | AST:ALT ratio in alcohol-related liver disease | >2:1 suggestive, >3:1 highly suggestive (AST rarely >300 IU/L) | Ch. 348, p. 2635 |
 | Physiological AlkP elevation in adults >60 years | 1–1.5× normal | Ch. 348, p. 2635 |
-| Albumin vs Factor VII half-life & poor-prognosis PT prolongation | Albumin lasts 18–20 days. In hepatitis, an albumin below 3 g/dL suggests chronic disease. Factor VII lasts 6 h. A PT more than 5 s above control that parenteral vitamin K does not correct is a poor sign. | <span class="study-source-link">Ch. 348, pp. 2635–2636</span> |
+| Albumin vs Factor VII half-life & poor-prognosis PT prolongation | Albumin lasts 18–20 days.<br>In hepatitis, an albumin below 3 g/dL suggests chronic disease.<br>Factor VII lasts 6 h. A PT more than 5 s above control that parenteral vitamin K does not correct is a poor sign. | <span class="study-source-link">Ch. 348, pp. 2635–2636</span> |
 | Autoimmune hepatitis serology & IgG elevation | ANA or SMA + elevated IgG (polyclonal >100% increase) | Ch. 347, p. 2630; Ch. 348, p. 2636 · 2026 |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 347, pp. 2627–2633; Ch. 348, pp. 2633–2636.</p>

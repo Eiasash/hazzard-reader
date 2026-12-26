@@ -206,7 +206,7 @@ Isolated brainstem strokes typically spare cognition and language. Instead, they
 | **Medial medullary / Jackson** | Medial medullary: ipsilateral tongue palsy, contralateral hemiparesis, dorsal column loss; Jackson: hoarseness with trapezius and sternocleidomastoid weakness |
 | **Superior & anterior inferior cerebellar** | Superior cerebellar: ipsilateral ataxia (with or without Horner syndrome) and contralateral pain/temperature loss; anterior inferior cerebellar: ipsilateral deafness, facial palsy, vertigo, ataxia, Horner syndrome |
 | **Lower pontine** | Raymond (CN VI palsy + contralateral hemiparesis), Millard-Gubler (facial palsy + crossed hemiparesis), Foville (ipsilateral gaze palsy + crossed hemiparesis) |
-| **Midbrain & tectal** | Parinaud (vertical gaze palsy); Weber (CN III palsy + contralateral hemiparesis); Benedikt or Claude (adds tremor and ataxia) |
+| **Midbrain & tectal** | Parinaud (vertical gaze palsy);<br>Weber (CN III palsy + contralateral hemiparesis);<br>Benedikt or Claude (adds tremor and ataxia) |
 | **PCA syndromes** | Homonymous hemianopia, memory loss, alexia without agraphia (splenium), thalamic pain, or cortical blindness with intact pupillary reflexes (bilateral) |
 
 Lacunar infarcts occur most often in the lenticular nuclei and putamen (**65%**). They produce four classic syndromes: pure motor, pure sensory, dysarthria–clumsy hand, and ataxic hemiparesis.
@@ -257,7 +257,7 @@ no: Admit to the intensive care unit for acute ICH; stop antithrombotics, revers
 
 | Uncommon cause | Key clinical features |
 | --- | --- |
-| **Cervical arterial dissection** | Most common "other" cause; ICA (~2 cm above bifurcation) causes unilateral neck pain and Horner syndrome; vertebral causes occipital pain and lateral medullary ischemia |
+| **Cervical arterial dissection** | Most common "other" cause;<br>ICA (~2 cm above bifurcation) causes unilateral neck pain and Horner syndrome;<br>vertebral causes occipital pain and lateral medullary ischemia |
 | **Giant cell arteritis** | Transient monocular blindness, vertebrobasilar predilection; urgent erythrocyte sedimentation rate and C-reactive protein |
 | **Reversible cerebral vasoconstriction syndrome** | Recurrent thunderclap headaches; linked to selective serotonin reuptake inhibitors (SSRIs) and sympathomimetics |
 | **Other arteriopathies & thrombosis** | Primary central nervous system angiitis, cerebral venous sinus thrombosis, cancer-associated thrombosis, Binswanger subcortical leukoencephalopathy, and cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL, Notch3) |
@@ -559,7 +559,7 @@ Strong social support predicts 65% higher Barthel scores in severe stroke. Conve
 | --- | --- |
 | **A.1 (Stroke-related)** | Abrupt cognitive decline linked to ≥1 stroke persisting **>3 months** (with stroke history or focal signs; covert lesions count) |
 | **A.2 (Subcortical / non-stroke)** | Gradual decline predominantly in **attention/processing speed** or **executive function**; memory shows retrieval rather than storage failure |
-| **B (Neuroimaging; ≥1 of 4)** | Multiple or strategic/extensive infarcts; **≥2 non-brainstem lacunes** (1 if strategic or with extensive white matter hyperintensities [WMH]); **Fazekas 2–3** confluent white matter hyperintensities (periventricular 3 or deep 2–3); or **≥2 hemorrhages** (or 1 large, lobar, or strategic) |
+| **B (Neuroimaging; ≥1 of 4)** | Multiple or strategic/extensive infarcts;<br>**≥2 non-brainstem lacunes** (1 if strategic or with extensive white matter hyperintensities [WMH]);<br>**Fazekas 2–3** confluent white matter hyperintensities (periventricular 3 or deep 2–3);<br>or **≥2 hemorrhages** (or 1 large, lobar, or strategic) |
 
 **How to read VasCog-2-WSO Step 2 etiology criteria**
 
@@ -696,7 +696,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 | Category | Criterion or cutoff |
 | --- | --- |
-| **Eligibility (0–3 h)** | Age ≥18 years with acute ischemic stroke symptoms; severe symptoms are not a contraindication; treat mild but *disabling* symptoms |
+| **Eligibility (0–3 h)** | Age ≥18 years with acute ischemic stroke symptoms;<br>severe symptoms are not a contraindication;<br>treat mild but *disabling* symptoms |
 | **Eligibility (0–4.5 h)** | Age ≥18 years with acute ischemic stroke symptoms and no 3–4.5-hour contraindications |
 | **Contraindication — severity/time** | Mild nondisabling symptoms (**NIHSS <5**) or last known well **>3 or >4.5 hours** |
 | **Contraindication — CT findings** | Intracranial hemorrhage or extensive cerebral infarction on CT |

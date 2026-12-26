@@ -202,7 +202,7 @@ If the patient reports reliably, integrate answers, complaint, and observations,
 
 | Suspicion tier | Physical assessment findings |
 | --- | --- |
-| **Highly suggestive** | Unusual, multiple, or large bruises; intentional burns or patterned injuries; intentional abrasions/lacerations; neglect |
+| **Highly suggestive** | Unusual, multiple, or large bruises;<br>intentional burns or patterned injuries;<br>intentional abrasions/lacerations; neglect |
 | **May suggest** | Dehydration, poor medical control, malnutrition, swollen or tender areas |
 | **Specific circumstances** | Genital trauma or infection (sexual abuse), concerning fractures, unusual delay in seeking care |
 

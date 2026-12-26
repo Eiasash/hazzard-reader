@@ -495,14 +495,14 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 
 | Route | Regimen | Level of evidence | 2015 NeuPSIG line | Key cautions and notes |
 | --- | --- | --- | --- | --- |
-| **Oral** | **Gabapentin, pregabalin** | A | First line | Side effects: dizziness, peripheral edema, sedation, weight gain; adjust dose in renal insufficiency; taper gradually over **7 days** when discontinuing |
-| **Oral** | **TCAs** (e.g., amitriptyline, desipramine, nortriptyline) | A | First line | Anticholinergic side effects (blurred vision, constipation, dry mouth, sedation, urinary retention, weight gain, fall risk); taper gradually; avoid in cardiac arrhythmias, glaucoma, seizure disorder, or suicidal risk; avoid concomitant tramadol, SSRIs, or SNRIs (serotonin syndrome risk) |
+| **Oral** | **Gabapentin, pregabalin** | A | First line | Side effects: dizziness, peripheral edema, sedation, weight gain;<br>adjust dose in renal insufficiency;<br>taper gradually over **7 days** when discontinuing |
+| **Oral** | **TCAs** (e.g., amitriptyline, desipramine, nortriptyline) | A | First line | Anticholinergic side effects (blurred vision, constipation, dry mouth, sedation, urinary retention, weight gain, fall risk);<br>taper gradually; avoid in cardiac arrhythmias, glaucoma, seizure disorder, or suicidal risk;<br>avoid concomitant tramadol, SSRIs, or SNRIs (serotonin syndrome risk) |
 | **Oral** | **SNRIs** (e.g., duloxetine, venlafaxine) | D | First line | Not studied specifically in PHN (efficacy extrapolated from other neuropathic pain); avoid concomitant TCAs (serotonin syndrome risk) |
 | **Oral** | **Opioids** | C | Third line | Controversial, mixed evidence; uncertain benefit-to-risk balance; long-term risks include potential diversion or abuse |
 | **Oral** | **Acetaminophen** | X | — | Generally considered ineffective for neuropathic pain (not comprehensively evaluated in RCTs) |
 | **Oral** | **NSAIDs** | X | — | Generally considered ineffective for neuropathic pain (not comprehensively evaluated in RCTs) |
 | **Oral** | **Antiviral therapy** | X | — | Not indicated for established PHN |
-| **Topical** | **Capsaicin** | A | Second line | Side effects: erythema, pain on application, rash; avoid eyes and mucous membranes; **8% patch** applied by trained clinicians **every 3 months**; OTC strengths (**0.025%–0.25%**) are unreviewed/unapproved |
+| **Topical** | **Capsaicin** | A | Second line | Side effects: erythema, pain on application, rash;<br>avoid eyes and mucous membranes;<br>**8% patch** applied by trained clinicians **every 3 months**;<br>OTC strengths (**0.025%–0.25%**) are unreviewed/unapproved |
 | **Topical** | **Lidocaine 5% patch** (up to 3 patches/day) | A | First line (low AE profile) or second line | Side effects: blisters, local erythema, rash; avoid in patients allergic to amide local anesthetics |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 504–505</p>

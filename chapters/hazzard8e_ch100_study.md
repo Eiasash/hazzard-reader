@@ -145,8 +145,8 @@ Endocrine, metabolic, and infiltrative disorders are reversible or systemic mimi
 
 | Condition | Clinical and laboratory profile | Course and treatment |
 | :--- | :--- | :--- |
-| **Hypothyroidism** | ~7% prevalence in older adults (women > men); neuromuscular symptoms in up to 80% (weakness in 53% >70 years); myalgias with normal CK, stiffness or cramps, elevated-CK myopathy, rare rhabdomyolysis, pseudomyotonia | Rapid improvement with thyroid replacement; most recover by 6 months, up to 10% remain weak at 1 year |
-| **Hyperthyroidism** | Up to 4% prevalence in older adults (adults >60 years account for 10%–17% of all hyperthyroid patients and 35% of thyrotoxicosis); insidious proximal weakness disproportionate to atrophy; paradoxically normal or minimally elevated CK | Improves with control of underlying thyroid hormone excess |
+| **Hypothyroidism** | ~7% prevalence in older adults (women > men);<br>neuromuscular symptoms in up to 80% (weakness in 53% >70 years);<br>myalgias with normal CK, stiffness or cramps, elevated-CK myopathy, rare rhabdomyolysis, pseudomyotonia | Rapid improvement with thyroid replacement; most recover by 6 months, up to 10% remain weak at 1 year |
+| **Hyperthyroidism** | Up to 4% prevalence in older adults (adults >60 years account for 10%–17% of all hyperthyroid patients and 35% of thyrotoxicosis);<br>insidious proximal weakness disproportionate to atrophy;<br>paradoxically normal or minimally elevated CK | Improves with control of underlying thyroid hormone excess |
 | **Osteomalacia** | Usually vitamin D deficiency; bone pain or tenderness with or without fractures, proximal weakness, waddling gait, typically normal CK, myopathic EMG | Responds to vitamin D replacement with calcium and phosphate as indicated |
 | **Amyloid myopathy** | Classic pseudohypertrophy, palpable nodules, and "wooden consistency" firmness; or progressive proximal weakness, dysphagia, elevated CK, inflammatory EMG | Biopsy shows extracellular amyloid around myofibers and small vessels |
 
@@ -212,7 +212,7 @@ Three late-onset proximal dystrophies show normal or mild CK elevation, nonspeci
 | Dystrophy | Inheritance and genetics | Key clinical features |
 | :--- | :--- | :--- |
 | **Facioscapulohumeral dystrophy (FSHD)** | Autosomal dominant; confirmed by blood genetic testing | Facial weakness (sparing extraocular and pharyngeal muscles) descending to scapular winging and pelvic girdle; early tibialis anterior weakness, sensorineural hearing loss, retinal vasculopathy |
-| **Oculopharyngeal muscular dystrophy (OPMD)** | Autosomal dominant (complete penetrance); polyalanine mutation in poly(A)-binding protein nuclear 1 (*PABPN1*) | Bilateral (possibly asymmetric) ptosis and dysphagia preceding late proximal limb weakness; filamentous intranuclear inclusions; treated with ptosis repair and cricopharyngeal myotomy |
+| **Oculopharyngeal muscular dystrophy (OPMD)** | Autosomal dominant (complete penetrance); polyalanine mutation in poly(A)-binding protein nuclear 1 (*PABPN1*) | Bilateral (possibly asymmetric) ptosis and dysphagia preceding late proximal limb weakness;<br>filamentous intranuclear inclusions;<br>treated with ptosis repair and cricopharyngeal myotomy |
 | **Limb-girdle muscular dystrophy (LGMD)** | Autosomal dominant (incomplete penetrance) or recessive across ≥19 genes (calpain 3, caveolin, dysferlin, lamin, sarcoglycans, telethonin) | Scapular and pelvic girdle weakness (legs earlier and worse than arms); dysrhythmia or contractures suggest laminopathy |
 
 **Late-onset mitochondrial myopathy** causes insidious proximal lower-limb weakness and fatigability with mildly elevated CK and a myopathic EMG. Muscle biopsy demonstrates excessive ragged red fibers from exaggerated age-related accumulation of mitochondrial deoxyribonucleic acid (mtDNA) mutations.

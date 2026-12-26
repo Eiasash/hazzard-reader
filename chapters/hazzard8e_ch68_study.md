@@ -368,8 +368,8 @@ Muscle relaxants treat acute spasm or nocturnal jaw clenching, yet avoid cyclobe
 | Duloxetine | 20–60 mg once daily. Start 30 mg once daily for one week (Cymbalta FDA label). | Raises blood pressure. Avoid if CrCl <30 mL/min (AGS Beers Criteria) |
 | Venlafaxine | 37.5–75 mg once daily | Taper over 4 weeks, avoid after falls |
 | Amitriptyline or nortriptyline | 10–50 mg at bedtime | Anticholinergic delirium, avoid in older adults |
-| Gabapentin | 100 mg bedtime up to 900 mg TID. | Exam: Hazzard lists renal impairment as a contraindication<span class="study-source-link"> [p. 1063](?chapter=68#p1063)</span>. Now: reduce the dose if CrCl <60 mL/min (AGS Beers Criteria). Avoid combining with opioids except when replacing or reducing an opioid. |
-| Pregabalin | 25 mg bedtime up to 75 mg TID. | Exam: Hazzard lists renal impairment as a contraindication<span class="study-source-link"> [p. 1063](?chapter=68#p1063)</span>. Now: reduce the dose if CrCl <60 mL/min (AGS Beers Criteria). Watch for dizziness and falls. |
+| Gabapentin | 100 mg bedtime up to 900 mg TID. | Exam: Hazzard lists renal impairment as a contraindication<span class="study-source-link"> [p. 1063](?chapter=68#p1063)</span>.<br>Now: reduce the dose if CrCl <60 mL/min (AGS Beers Criteria).<br>Avoid combining with opioids except when replacing or reducing an opioid. |
+| Pregabalin | 25 mg bedtime up to 75 mg TID. | Exam: Hazzard lists renal impairment as a contraindication<span class="study-source-link"> [p. 1063](?chapter=68#p1063)</span>.<br>Now: reduce the dose if CrCl <60 mL/min (AGS Beers Criteria).<br>Watch for dizziness and falls. |
 | Carbamazepine | Hazzard lists 200–400 mg twice daily, up to 1,200 mg daily. For trigeminal neuralgia, start tablets at 100 mg twice daily<span class="study-source-link"> (Tegretol label)</span>. | Check sodium, levels, CBC, liver/renal tests, HLA |
 | Oxcarbazepine | 150–300 mg twice daily (max 2,400 mg/day) | Check sodium, levels, CBC, liver/renal tests |
 | Clonazepam or diazepam | 0.5 mg bedtime or 2–2.5 mg twice daily | Falls and dependence, never mix with opioids |
@@ -624,7 +624,7 @@ With all opioids: start a daily stimulant or osmotic laxative (skip docusate) an
 | **Anticonvulsant** | **Gabapentin** | 100–300 mg at bedtime; increase by 100–300 mg q3d up to 1,800–3,600 mg/day in 3 divided doses | Drowsiness, dizziness, fatigue, nausea, edema, weight gain; renally cleared (reduce in renal failure) |
 | **Anticonvulsant** | **Pregabalin** | 50–75 mg 2–3×/day to start; up to 200 mg 3×/day | Drowsiness, dizziness, fatigue, nausea, sedation, edema, weight gain; renally cleared (reduce in renal failure) |
 | **Antidepressant (SNRI)** | **Duloxetine** | Start 20–30 mg/day; increase to 60 mg/day with food if tolerated | Nausea (take with food), dry mouth, constipation, dizziness, insomnia, hyponatremia; serotonin syndrome caution with SSRIs |
-| **Antidepressant (SNRI)** | **Venlafaxine** | Start 37.5 mg/day; increase weekly to max 225 mg/day | Headache, nausea, sweating, sedation, hypertension, seizures; serotonergic <150 mg/day, mixed >150 mg/day; serotonin syndrome caution with SSRIs |
+| **Antidepressant (SNRI)** | **Venlafaxine** | Start 37.5 mg/day; increase weekly to max 225 mg/day | Headache, nausea, sweating, sedation, hypertension, seizures;<br>serotonergic <150 mg/day, mixed >150 mg/day;<br>serotonin syndrome caution with SSRIs |
 | **Opioid** | **Buprenorphine patch** | 5 mcg/h q7d (may need q5d for end-of-dose failure) | Partial agonist; reduced risk of respiratory depression |
 | **Opioid** | **Fentanyl patch** | 12.5–25 mcg/h q3d (may need q48h for end-of-dose failure) | Cannot use in opioid-naive patients (<60 mg/day oral morphine equivalent) |
 | **Opioid** | **Hydrocodone** | 5 mg q6h | Often combined with nonopioids, limiting total daily dose |
@@ -632,7 +632,7 @@ With all opioids: start a daily stimulant or osmotic laxative (skip docusate) an
 | **Opioid** | **Methadone** | 2.5 mg q6–12h | Highly variable half-life (toxicity risk); may help neuropathic pain; prescribe only with pain or palliative specialist |
 | **Opioid** | **Morphine** | 7.5 mg q2–6h | Lowest pill is 15 mg (7.5 mg often used if opioid-naive); avoid in renal insufficiency/failure (caution if GFR <50) |
 | **Opioid** | **Oxycodone** | 5 mg q4–6h | Available as short-acting single agent, acetaminophen combination, ER, or oral solution |
-| **Opioid** | **Tramadol** | 50 mg q4–6h; max 400 mg/day (300 mg/day in older adults) | Weak opioid plus serotonergic/noradrenergic activity; lowers seizure threshold; serotonin syndrome risk; available ER and with acetaminophen |
+| **Opioid** | **Tramadol** | 50 mg q4–6h; max 400 mg/day (300 mg/day in older adults) | Weak opioid plus serotonergic/noradrenergic activity;<br>lowers seizure threshold;<br>serotonin syndrome risk;<br>available ER and with acetaminophen |
 | **Opioid (avoid)** | **Meperidine** | Do not use | High risk of neuroexcitatory toxicity (delirium, seizures) |
 | **Opioid (avoid)** | **Codeine** | Not recommended | Excess constipation and sedation; 8%–10% of Caucasian adults cannot metabolize it to morphine |
 

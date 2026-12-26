@@ -140,7 +140,7 @@ Three perioperative models target surgical older adults at complementary clinica
 | --- | --- | --- |
 | **Orthogeriatric hip fracture co-management (AGS CoCare: Ortho)** | Daily co-management by geriatricians or trained clinicians with orthopedic surgeons | Faster surgery, shorter stay, fewer 30-day readmissions and complications, lower in-hospital mortality (RR 0.60) and long-term mortality (RR 0.83) |
 | **Geriatric Surgery Verification (American College of Surgeons [ACS] GSV)** | Hospital-wide surgical episode standards | Aligns care with patient goals, vulnerability screening, drug optimization, ICU goal review, and transitions |
-| **Duke Perioperative Optimization of Senior Health (POSH)** | Interdisciplinary preoperative clinic for high-risk elective surgery | Median stay 4 vs. 6 days; 7-day readmissions 2.8% vs. 9.9%; 30-day 7.8% vs. 18.3%; complications 0.9 vs. 1.4; home self-care 62.3% vs. 51.1% |
+| **Duke Perioperative Optimization of Senior Health (POSH)** | Interdisciplinary preoperative clinic for high-risk elective surgery | Median stay 4 vs. 6 days;<br>7-day readmissions 2.8% vs. 9.9%;<br>30-day 7.8% vs. 18.3%; complications 0.9 vs. 1.4;<br>home self-care 62.3% vs. 51.1% |
 
 **Algorithm — selecting a hospital-based geriatric care model (p. 194, 197–200)**
 

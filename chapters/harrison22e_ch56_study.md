@@ -102,7 +102,7 @@ In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to 
 
 | Stage | Intervention & dose (pp. 360–361) | Onset / duration & key caveats |
 | :--- | :--- | :--- |
-| **1. Cardiac membrane stabilization** | **IV 10% calcium gluconate 10 mL** (or 3–4 mL CaCl2) over **2–3 min** with telemetry | Onset **1–3 min**, lasts **30–60 min**; raises action potential threshold (repeat if ECG persists/recurs). Caution with **digoxin** (if required, infuse 10 mL in 100 mL D5W over 20–30 min) |
+| **1. Cardiac membrane stabilization** | **IV 10% calcium gluconate 10 mL** (or 3–4 mL CaCl2) over **2–3 min** with telemetry | Onset **1–3 min**, lasts **30–60 min**;<br>raises action potential threshold (repeat if ECG persists/recurs).<br>Caution with **digoxin** (if required, infuse 10 mL in 100 mL D5W over 20–30 min) |
 | **2. Rapid intracellular shift** | **IV regular insulin 10 U** + **50 mL D50W (25 g glucose)**; **nebulized albuterol 10–20 mg** in 4 mL NS over 10 min | Insulin: onset **10–20 min**, peak **30–60 min**, lasts **4–6 h** (follow with D10W 50–75 mL/h; omit D50W if glucose ≥200–250 mg/dL; **never give D50W without insulin**). Albuterol: onset **30 min**, peak **90 min**, lasts **2–6 h** (**~20% of ESRD resistant**—never use alone; tachycardia/cardiac caution) |
 | **3. Potassium removal** | **Patiromer** (Ca2+ exchange) or **sodium zirconium cyclosilicate** (Na+/H+ exchange); **IV furosemide** (± 0.9% NS if hypovolemic); **hemodialysis** | Newer binders lack **SPS** risk of fatal **intestinal necrosis** (avoid SPS 15–30 g + sorbitol when alternatives exist; patiromer causes **hypomagnesemia**). **Hemodialysis** is the most effective/reliable removal method (peritoneal dialysis far less effective) |
 

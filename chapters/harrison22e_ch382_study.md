@@ -125,9 +125,9 @@ Order laboratory tests to **confirm a clinical suspicion—never to screen vague
 | Modality | Key indications (Table 382-5, pp. 2947–2948) | Key caveats |
 | :--- | :--- | :--- |
 | **Ultrasound (with power Doppler)** | Baker cysts, rotator cuff tears, bursitis/tendinitis (including PMR), enthesitis, carpal tunnel syndrome, cartilage urate/CPPD deposition, early synovitis/erosions, guided aspiration/injection | Operator dependent; no radiation |
-| **CT / Dual-energy CT (DECT)** | CT: axial joints (zygapophyseal, SI, hip), spinal stenosis vs disk herniation, stress fracture, osteoid osteoma; HRCT for ILD. **DECT:** highly sensitive/specific for **uric acid deposition / tophus localization** (Fig. 382-7) | Ionizing radiation; DECT not widely available |
+| **CT / Dual-energy CT (DECT)** | CT: axial joints (zygapophyseal, SI, hip), spinal stenosis vs disk herniation, stress fracture, osteoid osteoma;<br>HRCT for ILD.<br>**DECT:** highly sensitive/specific for **uric acid deposition / tophus localization** (Fig. 382-7) | Ionizing radiation; DECT not widely available |
 | **MRI** | **Preferred for complex MSK/trauma:** osteonecrosis (Fig. 382-8), osteomyelitis, septic/prosthetic joint, sacroiliitis, meniscal/rotator cuff tears, spinal cord/nerve roots, marrow/muscle pathology | High cost, longer time; no ionizing radiation; sensitive but nonspecific for marrow fat changes |
-| **Scintigraphy & FDG-PET/CT** | Scintigraphy (99mTc): whole-body Paget/metastases or occult arthritis; 111In-WBC/67Ga largely replaced by MRI except suspected septic/prosthetic joint. **FDG-PET/CT:** undiagnosed fever, systemic illness, **large-vessel vasculitis** | Ionizing radiation; low specificity (scintigraphy); FDG-PET very expensive, better for inflammation than structural damage |
+| **Scintigraphy & FDG-PET/CT** | Scintigraphy (99mTc): whole-body Paget/metastases or occult arthritis;<br>111In-WBC/67Ga largely replaced by MRI except suspected septic/prosthetic joint.<br>**FDG-PET/CT:** undiagnosed fever, systemic illness, **large-vessel vasculitis** | Ionizing radiation; low specificity (scintigraphy); FDG-PET very expensive, better for inflammation than structural damage |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 382, pp. 2946–2948; Table 382-5; Figs. 382-7, 382-8.</p>
 

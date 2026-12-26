@@ -106,7 +106,7 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 
 | Test (time) | Protocol | Cutoff and clinical meaning |
 | --- | --- | --- |
-| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit. More than 12 seconds prompts further evaluation. At more than 15 seconds, Table 8-3 gives 88% sensitivity and 94% specificity. |
+| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit.<br>More than 12 seconds prompts further evaluation.<br>At more than 15 seconds, Table 8-3 gives 88% sensitivity and 94% specificity. |
 | Gait speed | Time a 10-meter walk. Taking more than 13 seconds, slower than 0.8 meters a second, predicts recurrent falls (likelihood ratio [LR] 2.0, 95% confidence interval [CI] 1.5 to 2.7). |
 | Short Physical Performance Battery (SPPB; 5–7 min) | Combines chair stands, standing balance, and gait speed | Scored 0 (worst) to 12 (best) |
 | Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if ≤ 15 cm, 2.0 if 15 to < 25 cm |
@@ -159,10 +159,10 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 
 | Screen (time) | Sensitivity / specificity | Features and limitations |
 | --- | --- | --- |
-| Mini-Cog (2–4 min) | 76% / 89% | Little education or language bias. It combines 3-item recall with clock drawing. Different word lists may affect failure rates. The clock drawing needs an in-person visit. |
+| Mini-Cog (2–4 min) | 76% / 89% | Little education or language bias.<br>It combines 3-item recall with clock drawing.<br>Different word lists may affect failure rates.<br>The clock drawing needs an in-person visit. |
 | Memory Impairment Screen (MIS; 4 min) | 87% / 97% | Little education bias. It tests verbal memory only. It does not test executive function or visuospatial skills. |
 | General Practitioner Assessment of Cognition (GPCOG; 2–5 min patient, 1–3 min informant) | 96% / 62% | Little education bias; indeterminate score needs informant input; informant section alone has low specificity |
-| Brief Alzheimer Screen (BAS; under 5 min) | 92% / 97% | It needs no visual tasks. Clinicians find the items hard to remember. It is insensitive to mild cognitive impairment (MCI). |
+| Brief Alzheimer Screen (BAS; under 5 min) | 92% / 97% | It needs no visual tasks.<br>Clinicians find the items hard to remember.<br>It is insensitive to mild cognitive impairment (MCI). |
 | Mini-Mental State Examination (MMSE; 7–10 min) | 88% / 94% | Requires purchase; affected by education and age |
 | Montreal Cognitive Assessment (MoCA; 10–15 min) | 94% / 94% | It was designed for MCI. It requires paid certification. Schooling of 12 years or less biases the result. |
 | Rowland Universal Dementia Assessment Scale (RUDAS; 10 min) | 89% / 98% | Easily translated for diverse groups; needs in-person testing and education adjustment for cube drawing |

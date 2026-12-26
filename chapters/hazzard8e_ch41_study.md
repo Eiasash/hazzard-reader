@@ -129,7 +129,7 @@ A landmark illustration (<a href="?chapter=41#book-table-41-1">Table 41-1</a>) a
 | 7 PM | Ipratropium MDI; calcium + vitamin D 500 mg; metformin 850 mg; naproxen 250 mg; lovastatin 40 mg | None |
 | 11 PM and as needed | Ipratropium MDI at 11 PM; as-needed albuterol MDI | Avoid COPD triggers; proper footwear; limit alcohol; maintain normal weight |
 | All-day exercise | None | Joint protection, energy conservation, strengthening, aerobic, and range-of-motion (ROM) exercises; conflicting advice (non-weight-bearing for severe foot disease versus weight-bearing for osteoporosis) |
-| Periodic care | Pneumonia and yearly influenza vaccines | Visit: glucose review, foot exam, blood pressure (BP). Quarterly: hemoglobin A1c (HbA1c). Biannual: liver function tests (LFTs). Yearly: creatinine, electrolytes, microalbuminuria, cholesterol, eye exam. Every 2 years: dual-energy x-ray absorptiometry (DEXA). Referrals: pulmonary rehab, physical therapy, nutrition, multi-condition education |
+| Periodic care | Pneumonia and yearly influenza vaccines | Visit: glucose review, foot exam, blood pressure (BP).<br>Quarterly: hemoglobin A1c (HbA1c).<br>Biannual: liver function tests (LFTs).<br>Yearly: creatinine, electrolytes, microalbuminuria, cholesterol, eye exam.<br>Every 2 years: dual-energy x-ray absorptiometry (DEXA).<br>Referrals: pulmonary rehab, physical therapy, nutrition, multi-condition education |
 
 The schedule shows the workload and is not a prescription to copy: in older adults avoid sulfonylureas such as glyburide, do not start aspirin for primary prevention, and avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 

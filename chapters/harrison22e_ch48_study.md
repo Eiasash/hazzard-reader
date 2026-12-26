@@ -36,7 +36,7 @@ In older adults, managing **nausea, vomiting, and indigestion** hinges on three 
 | **Antidopaminergics** *(antiemetic)* | Central D₂ (**prochlorperazine, thiethylperazine, haloperidol**) | Drug-, toxin-, metabolic-, chemo-induced emesis; acute **CHS** (IV/IM haloperidol) | Cross BBB → anxiety, mood shifts, movement disorders, hyperprolactinemia |
 | **5-HT₃ antagonists** *(antiemetic)* | 5-HT₃ blockade (**ondansetron, granisetron**) | Chemo-, radiation-, postoperative, and opioid-induced emesis | **QTc prolongation / arrhythmia risk**; no prokinetic effect |
 | **NK₁ antagonists / Cannabinoids** *(antiemetic)* | NK₁ (**aprepitant, fosaprepitant, netupitant, rolapitant**); CB₁ (**THC, cannabidiol**) | Chemo-induced emesis (delayed = NK₁); aprepitant/CBD also benefit gastroparesis; aprepitant helps CVS | Combine **5-HT₃ + NK₁ + glucocorticoid** for highly emetogenic chemo |
-| **Neuromodulators** *(antiemetic)* | **TCAs** (amitriptyline, nortriptyline), **mirtazapine, olanzapine, gabapentin** | TCAs: **CNVS, CVS** (*failed controlled trial in gastroparesis*); olanzapine/gabapentin: chemo; mirtazapine: functional dyspepsia | **TCAs prolong QTc** |
+| **Neuromodulators** *(antiemetic)* | **TCAs** (amitriptyline, nortriptyline), **mirtazapine, olanzapine, gabapentin** | TCAs: **CNVS, CVS** (*failed controlled trial in gastroparesis*);<br>olanzapine/gabapentin: chemo;<br>mirtazapine: functional dyspepsia | **TCAs prolong QTc** |
 | **Prokinetic: Metoclopramide** | **5-HT₄ agonist + D₂ antagonist** | **Gastroparesis** (stimulates gastric emptying) | **Irreversible tardive dyskinesia—particularly in older patients** (explain & document risk) |
 | **Prokinetic: Erythromycin** | **Motilin agonist** | Short-term **gastroparesis** | Long-term benefit limited by **tolerance**; **QTc prolongation** |
 | **Prokinetic: Domperidone** | **Peripheral D₂ antagonist** | **Gastroparesis** | Limited BBB entry (rare dystonias) but **hyperprolactinemia** (porous pituitary BBB) & **QTc prolongation** |
@@ -95,13 +95,13 @@ In older adults, managing **nausea, vomiting, and indigestion** hinges on three 
 | :--- | :--- | :--- |
 | Population prevalence of weekly nausea / nausea + vomiting | 1.9% nausea alone; 1.1% nausea + vomiting | p. 297 |
 | Idiopathic gastroparesis postviral fraction | ~15–20% | p. 297 |
-| Cyclic vomiting syndrome prevalence & CHS criteria | Cyclic vomiting syndrome (CVS) has a prevalence of 1.4%. Cannabinoid hyperemesis syndrome (CHS) follows more than 1 year of heavy cannabis use, at least 4 days weekly. It resolves after at least 6 months without cannabis. | <span class="study-source-link">p. 298</span> |
+| Cyclic vomiting syndrome prevalence & CHS criteria | Cyclic vomiting syndrome (CVS) has a prevalence of 1.4%.<br>Cannabinoid hyperemesis syndrome (CHS) follows more than 1 year of heavy cannabis use, at least 4 days weekly.<br>It resolves after at least 6 months without cannabis. | <span class="study-source-link">p. 298</span> |
 | Postoperative & 1st-trimester pregnancy nausea rates | 25% of surgeries; 70% of 1st-trimester pregnancies | p. 298 |
 | Gastroparesis vs pyloric obstruction vomiting timing | Within 1 hour of eating (days-old food if severe delay) | p. 298 |
 | Weekly heartburn/regurgitation prevalence & GERD accuracy | 18–28% weekly; 70% sensitivity and specificity | p. 300 |
 | GERD esophageal ulcers & Barrett's metaplasia rates | 5% esophageal ulcers; 8–20% Barrett's metaplasia | p. 300 |
 | Functional dyspepsia share, prevalence, & duration | 70–80% of dyspepsia; 7.2% (PDS 6.1%, EPS 2.4%, overlap 1.3%); ≥6 mo | p. 300 |
-| Functional dyspepsia physiologic abnormalities | Fundic accommodation is impaired in about 40%. Gastric emptying is delayed in about 30% and rapid in 5%. About 30% have visceral hypersensitivity. Onset after a viral illness is reported by 20%. | <span class="study-source-link">p. 300</span> |
+| Functional dyspepsia physiologic abnormalities | Fundic accommodation is impaired in about 40%.<br>Gastric emptying is delayed in about 30% and rapid in 5%.<br>About 30% have visceral hypersensitivity.<br>Onset after a viral illness is reported by 20%. | <span class="study-source-link">p. 300</span> |
 | Empiric PPI duration & PPI nonresponse rate in GERD | Treat for 4–8 weeks. Up to one-third do not respond. | <span class="study-source-link">p. 301</span> |
 | Barrett's screening endoscopy & unexplained dyspepsia age cutoffs | Barrett's: heartburn >5 y especially age >50; Dyspepsia EGD: age >60 | p. 301 |
 | Wireless pH monitoring duration & *H. pylori* eradication test | 48–96 h wireless pH; confirm *H. pylori* cure at 4–6 wk | p. 301 |

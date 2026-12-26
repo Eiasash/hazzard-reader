@@ -352,7 +352,7 @@ That equals 70 to 84 g/day for a 70-kg adult. Disease targets reach up to 1.5 g/
 | Healthy older adult | 1.0 to 1.2 g/kg/day (formerly 0.8 g/kg/day) |
 | Acute or chronic disease | Up to 1.5 g/kg/day |
 | Severe stress or sepsis | 1.4 to 1.8 g/kg/day (not for uncomplicated sarcopenia) |
-| Chronic kidney disease (CKD) stages G3–G5 without dialysis | Exam: 0.5–0.6 (or 0.3–0.4) g/kg/day in stages 4–5<span class="study-source-link"> [Ch. 83]</span>. Now: 0.8 g/kg/day<span class="study-source-link"> (KDIGO, 2024)</span>. In CKD that may progress, avoid more than 1.3 g/kg/day. In frailty or sarcopenia, consider a higher target<span class="study-source-link"> (KDIGO, 2024)</span>. |
+| Chronic kidney disease (CKD) stages G3–G5 without dialysis | Exam: 0.5–0.6 (or 0.3–0.4) g/kg/day in stages 4–5<span class="study-source-link"> [Ch. 83]</span>.<br>Now: 0.8 g/kg/day<span class="study-source-link"> (KDIGO, 2024)</span>.<br>In CKD that may progress, avoid more than 1.3 g/kg/day.<br>In frailty or sarcopenia, consider a higher target<span class="study-source-link"> (KDIGO, 2024)</span>. |
 
 ### Supplements, nutrients, and timing
 

@@ -81,7 +81,7 @@ Choosing among SAVR, TAVR, and palliative care requires shared decision-making w
 | Option | Benefits and trade-offs | Favored patient profile |
 | :--- | :--- | :--- |
 | SAVR | Prolongs life, fewer pacemakers and vascular events, longer stay | Longer life expectancy, low frailty, concomitant CAD (eg, three-vessel disease needing CABG) or valve disease, TAVR-unsuited anatomy |
-| TAVR | As good as SAVR in low, intermediate and high-risk patients. Less stroke, major bleeding and AF, and faster recovery. More pacemakers, paravalvular leak and vascular complications. | Shorter life expectancy, severe lung/liver/renal disease, mobility limits, prior chest irradiation, prohibitive risk (Society of Thoracic Surgeons [STS] >50%) |
+| TAVR | As good as SAVR in low, intermediate and high-risk patients.<br>Less stroke, major bleeding and AF, and faster recovery.<br>More pacemakers, paravalvular leak and vascular complications. | Shorter life expectancy, severe lung/liver/renal disease, mobility limits, prior chest irradiation, prohibitive risk (Society of Thoracic Surgeons [STS] >50%) |
 | Palliative care | Temporary symptom relief only; avoids procedural stroke, pacemaker, and vascular risk | Life expectancy <1 year, severe dementia, severe frailty, multiorgan failure, futile goals |
 
 TAVR, also called transcatheter aortic valve implantation (TAVI), increases permanent pacemaker and paravalvular leak rates. Its frame sits near the conduction system and may seal incompletely against a calcified annulus. Pre-deployment BAV is increasingly skipped in favor of single-step deployment.
@@ -329,9 +329,9 @@ Follow asymptomatic primary MR with TTE every 3 to 5 years (mild) or 1 to 2 year
 
 | Strength | MR surgical indication |
 | :--- | :--- |
-| Indicated | Symptomatic chronic severe primary MR (LVEF >30%); asymptomatic severe MR with LVEF <60% (table 30%–60%) or LVESD ≥40 mm; severe primary MR during cardiac surgery; acute MR |
-| Considered | Asymptomatic severe MR with normal LV and high repair certainty; new-onset AF or resting pulmonary hypertension (add maze and LA appendage closure); moderate primary MR during surgery; severe secondary MR |
-| Possible | Symptomatic primary MR (LVEF ≤30%); selected rheumatic repair; NYHA III–IV secondary MR; moderate secondary MR during surgery |
+| Indicated | Symptomatic chronic severe primary MR (LVEF >30%);<br>asymptomatic severe MR with LVEF <60% (table 30%–60%) or LVESD ≥40 mm;<br>severe primary MR during cardiac surgery; acute MR |
+| Considered | Asymptomatic severe MR with normal LV and high repair certainty;<br>new-onset AF or resting pulmonary hypertension (add maze and LA appendage closure);<br>moderate primary MR during surgery;<br>severe secondary MR |
+| Possible | Symptomatic primary MR (LVEF ≤30%);<br>selected rheumatic repair;<br>NYHA III–IV secondary MR;<br>moderate secondary MR during surgery |
 
 Replacement **must not be performed** for isolated primary MR involving under half the posterior leaflet unless repair fails. In the book, percutaneous options are still under investigation: an edge-to-edge mitral clip, an annular constraint device, and artificial chords.
 

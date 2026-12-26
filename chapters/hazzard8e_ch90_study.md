@@ -217,7 +217,7 @@ No definitive randomized trials prove one local modality superior. A 2991-patien
 | Modality | Logistics and candidacy | Key adverse effects |
 | --- | --- | --- |
 | Radical prostatectomy | It is a single operation. The man must be able to have major pelvic surgery. | The main side effect is urinary incontinence, and rates vary by surgeon. Impotence affects up to 50%. |
-| External beam radiation therapy | Daily visits for 8 to 9 weeks (conventional). | Bladder irritation is short-term, and long-term incontinence is rare. Bowel dysfunction can occur. Impotence affects up to 50% and tends to come later than after surgery. |
+| External beam radiation therapy | Daily visits for 8 to 9 weeks (conventional). | Bladder irritation is short-term, and long-term incontinence is rare.<br>Bowel dysfunction can occur.<br>Impotence affects up to 50% and tends to come later than after surgery. |
 | Brachytherapy | Single procedure; prostate under 60 g. | Impotence up to 50%. Urinary frequency and urgency for several months. More complications after prior TURP. |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1414">Hazzard p. 1414–1415</a>; Harrison 22e, p. 700 (brachytherapy)</p>
@@ -356,10 +356,10 @@ Docetaxel was the first chemotherapy proven to prolong survival in CRPC and rema
 | Agent | Role in metastatic CRPC (mCRPC) | Key toxicities and caveats |
 | --- | --- | --- |
 | Abiraterone (+ prednisone) | Irreversible CYP17 inhibitor; improves survival and delays skeletal-related events (SREs) | Mineralocorticoid excess: edema (31%), hypokalemia (17%), hypertension (10%); liver and cardiac monitoring |
-| Enzalutamide | An androgen-receptor antagonist given without prednisone. It improves survival. | It causes fatigue, headaches and hot flashes. Seizures occur in about 1%, so use it with caution in a known seizure disorder. Stop it for good after a seizure<span class="study-source-link"> (Xtandi label, 2026)</span>. |
-| Radium-223 | Bone-seeking alpha emitter for mCRPC. Indicated for symptomatic bone metastases without known visceral metastases (FDA label). EMA restricts use to after docetaxel and at least one androgen-receptor targeted agent. In one trial, median survival rose by 3.6 months. | It delays the first SRE and improves pain. Adding it to abiraterone plus prednisone gave more fractures without benefit |
-| Sipuleucel-T | Autologous cellular immunotherapy for asymptomatic or minimally symptomatic mCRPC. It adds 4.1 months of survival. | Mononuclear blood cells are collected by leukapheresis. The activated product is given back three times. It prolongs survival without lowering PSA or changing progression-free survival. |
-| Poly (ADP-ribose) polymerase (PARP) inhibitors | Olaparib for homologous recombination repair (HRR)-mutated mCRPC; rucaparib for BRCA-mutated disease; also approved in combination: olaparib with abiraterone, talazoparib with enzalutamide<span class="study-source-link"> (Harrison 22e, p. 703, 2025)</span> | Anemia, nausea, decreased appetite, fatigue |
+| Enzalutamide | An androgen-receptor antagonist given without prednisone. It improves survival. | It causes fatigue, headaches and hot flashes.<br>Seizures occur in about 1%, so use it with caution in a known seizure disorder.<br>Stop it for good after a seizure<span class="study-source-link"> (Xtandi label, 2026)</span>. |
+| Radium-223 | Bone-seeking alpha emitter for mCRPC.<br>Indicated for symptomatic bone metastases without known visceral metastases (FDA label).<br>EMA restricts use to after docetaxel and at least one androgen-receptor targeted agent.<br>In one trial, median survival rose by 3.6 months. | It delays the first SRE and improves pain. Adding it to abiraterone plus prednisone gave more fractures without benefit |
+| Sipuleucel-T | Autologous cellular immunotherapy for asymptomatic or minimally symptomatic mCRPC. It adds 4.1 months of survival. | Mononuclear blood cells are collected by leukapheresis.<br>The activated product is given back three times.<br>It prolongs survival without lowering PSA or changing progression-free survival. |
+| Poly (ADP-ribose) polymerase (PARP) inhibitors | Olaparib for homologous recombination repair (HRR)-mutated mCRPC;<br>rucaparib for BRCA-mutated disease;<br>also approved in combination: olaparib with abiraterone, talazoparib with enzalutamide<span class="study-source-link"> (Harrison 22e, p. 703, 2025)</span> | Anemia, nausea, decreased appetite, fatigue |
 
 Radioactive lutetium (vipivotide tetraxetan), aimed at PSMA, prolongs survival in PSMA-positive mCRPC after conventional treatments<span class="study-source-link"> (Harrison 22e, p. 703, 2025)</span>.
 
@@ -384,7 +384,7 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 | --- | --- | --- |
 | Mechanism and dose | An intravenous bisphosphonate. The dose is 4 mg if creatinine clearance is above 60 mL/min. | A subcutaneous antibody against the receptor activator of nuclear factor-kappa B (RANK) ligand. The dose is 120 mg every 4 weeks. |
 | Efficacy in mCRPC | Proven superior to other bisphosphonates. The median time to the first SRE was 17.1 months. | It delayed the first SRE longer, to a median of 20.7 months. Overall survival was similar. |
-| Renal rules | Reduce the dose for a clearance of 30 to 60 mL/min (3.5, 3.3 or 3.0 mg). Check creatinine before each dose. It is not recommended in severe renal impairment. | It can cause severe or fatal hypocalcemia. The risk rises with creatinine clearance below 30 mL/min or on dialysis (Xgeva label). Chronic kidney disease-mineral and bone disorder (CKD-MBD) markedly raises the risk (Prolia label). |
+| Renal rules | Reduce the dose for a clearance of 30 to 60 mL/min (3.5, 3.3 or 3.0 mg).<br>Check creatinine before each dose.<br>It is not recommended in severe renal impairment. | It can cause severe or fatal hypocalcemia.<br>The risk rises with creatinine clearance below 30 mL/min or on dialysis (Xgeva label).<br>Chronic kidney disease-mineral and bone disorder (CKD-MBD) markedly raises the risk (Prolia label). |
 | Supportive measures | Hold for creatinine rise ≥ 0.5 mg/dL (44 µmol/L) or ≥ 1.0 mg/dL (88 µmol/L) if baseline abnormal; daily calcium 500 mg, vitamin D 400 IU | Correct hypocalcemia first; give calcium and vitamin D; monitor calcium closely in early weeks |
 | Osteonecrosis of the jaw | About 1% in the head-to-head trial. Send the patient to the dentist before starting. | About 2% in the head-to-head trial. Avoid invasive dental procedures. |
 

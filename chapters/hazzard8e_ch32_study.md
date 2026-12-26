@@ -277,9 +277,9 @@ Under Israel's National Health Insurance Law, residents aged **72 years and olde
 
 | Coverage tier | Included services and limits |
 | :--- | :--- |
-| No copayment (age 72+) | Annual periodic exam with counseling and treatment plan; pair of bitewing radiographs; scaling once every 6 months; first 4 denture adjustment visits |
-| Reduced copayment (age 72+) | Emergency care; panoramic or status radiographs (every 2 years); root planing (up to 4 quadrants every 2 years); annual fluoride; restorations, extractions, and root canals |
-| Prosthetics and mobile care (age 72+) | Immediate dentures; complete dentures every 7 years per jaw (up to 9 adjustments, up to 4 mandibular support implants); partial dentures every 4 years per jaw (up to 3 abutment crowns); mobile clinics for centers with 150 or more older adults |
+| No copayment (age 72+) | Annual periodic exam with counseling and treatment plan;<br>pair of bitewing radiographs;<br>scaling once every 6 months;<br>first 4 denture adjustment visits |
+| Reduced copayment (age 72+) | Emergency care; panoramic or status radiographs (every 2 years);<br>root planing (up to 4 quadrants every 2 years);<br>annual fluoride; restorations, extractions, and root canals |
+| Prosthetics and mobile care (age 72+) | Immediate dentures; complete dentures every 7 years per jaw (up to 9 adjustments, up to 4 mandibular support implants);<br>partial dentures every 4 years per jaw (up to 3 abutment crowns);<br>mobile clinics for centers with 150 or more older adults |
 | Oncology dental preparation (any age) | 50% covered for restorative and prosthetic care before chemotherapy or radiotherapy. 50% copayment for preventive, restorative, and prosthetic preparation before bisphosphonates or denosumab for myeloma or bone metastases |
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a> · Israel National Health Insurance Law (1994), Second Schedule, Part Two, s. 11</p>
@@ -306,8 +306,8 @@ Hazzard notes that antibiotic premedication is often considered for endocarditis
 
 | Prophylaxis element | Specific criteria or regimen |
 | :--- | :--- |
-| Highest-risk cardiac conditions | Prior infective endocarditis; prosthetic valves (surgical or transcatheter) or prosthetic valve repair material; untreated cyanotic congenital heart disease, or repair with shunts, conduits, or residual defects; ventricular assist devices. Consider it after transcatheter mitral or tricuspid repair; it may be considered after heart transplant |
-| Procedures needing prophylaxis | Dental extractions; periodontal, implant, or other oral surgery and oral biopsies; scaling and root canal treatment. Other situations do not need it |
+| Highest-risk cardiac conditions | Prior infective endocarditis;<br>prosthetic valves (surgical or transcatheter) or prosthetic valve repair material;<br>untreated cyanotic congenital heart disease, or repair with shunts, conduits, or residual defects;<br>ventricular assist devices.<br>Consider it after transcatheter mitral or tricuspid repair;<br>it may be considered after heart transplant |
+| Procedures needing prophylaxis | Dental extractions; periodontal, implant, or other oral surgery and oral biopsies;<br>scaling and root canal treatment.<br>Other situations do not need it |
 | Standard adult oral regimen (30–60 min prior) | Amoxicillin 2 g orally |
 | Unable to take oral (30–60 min prior) | Ampicillin 2 g, or cefazolin/ceftriaxone 1 g intramuscularly or intravenously |
 | Penicillin-allergic oral (30–60 min prior) | Cephalexin 2 g (avoid if anaphylaxis, angioedema, or urticaria), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg (clindamycin not recommended) |

@@ -226,7 +226,7 @@ The six main categories of low-vision aids match optical properties to daily tas
 |---|---|---|
 | Relative distance magnification | Spectacle-mounted high-plus lenses; stand and handheld magnifiers | Spectacle mounts free both hands for sustained reading; stand/handheld suit brief tasks (wear **bifocals** with stand magnifiers) |
 | Relative size magnification | Large-print books and newspapers, large phone dials, enlarged signage | Enlarges the physical target without narrowing the lens field |
-| Angular magnification (telescopes) | Galilean or Keplerian handheld, spectacle-mounted, and short-focus telescopes | Handheld for distant spotting; spectacle-mounted for television or permitted bioptic driving; short-focus for cards or sheet music |
+| Angular magnification (telescopes) | Galilean or Keplerian handheld, spectacle-mounted, and short-focus telescopes | Handheld for distant spotting;<br>spectacle-mounted for television or permitted bioptic driving;<br>short-focus for cards or sheet music |
 | Electronic magnification | Closed-circuit television (CCTV) monitors and split-screen workstations | Provides the **highest magnification**, widest field, and color/contrast enhancement |
 | Field-expansion devices | Reverse telescopes, horizontal minifiers, base-out prisms, hemianopic mirrors | Used for restricted peripheral fields with preserved acuity (glaucoma, hemianopsia) |
 | Nonoptical and universal aids | Task lamps, filters, pinhole glasses, felt-tip pens, stencils, voice-over, spoken global positioning system (GPS) | Optimize refractive correction for smartphone/tablet viewing distance; older cognitively intact adults can master built-in accessibility tools |
@@ -449,11 +449,11 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 | Condition | Signs and symptoms | Primary-care management |
 | --- | --- | --- |
-| **Blepharitis** | Red eye, no red flags, flaky lash deposits, worse on waking | Warm compresses (clean washcloth, tap water) 3–5 min BID; lid scrubs (2 drops baby shampoo in 2 oz water) BID if oily; preservative-free lubricating drops BID–TID |
+| **Blepharitis** | Red eye, no red flags, flaky lash deposits, worse on waking | Warm compresses (clean washcloth, tap water) 3–5 min BID;<br>lid scrubs (2 drops baby shampoo in 2 oz water) BID if oily;<br>preservative-free lubricating drops BID–TID |
 | **Subconjunctival hemorrhage** | Very localized redness, completely asymptomatic | No treatment necessary; monitor for change or worsening |
 | **Stye (hordeolum)** | Painful, red, indurated eyelid lump | Warm compresses or oral antibiotics; emergency referral for preseptal/orbital cellulitis signs (severe pain, worsening swelling, conjunctival congestion, vision/pupil change, pain on eye movements) |
 | **Chalazion** | Painless, freely mobile, solid eyelid lump | Warm compresses BID–QID; refer to ophthalmology if no improvement after **4–8 weeks** |
-| **Viral or bacterial conjunctivitis** | Conjunctival congestion, discharge, foreign-body sensation, no red flags | Swab discharge; viral = profuse tearing, minimal exudate (highly contagious: hand hygiene, no shared towels or communal activities while discharge persists); bacterial = moderate tearing, profuse exudate (topical antibiotics); cool compresses and artificial tears |
+| **Viral or bacterial conjunctivitis** | Conjunctival congestion, discharge, foreign-body sensation, no red flags | Swab discharge; viral = profuse tearing, minimal exudate (highly contagious: hand hygiene, no shared towels or communal activities while discharge persists);<br>bacterial = moderate tearing, profuse exudate (topical antibiotics);<br>cool compresses and artificial tears |
 | **Allergic conjunctivitis** | Conjunctival congestion, discharge, foreign-body sensation, no red flags (>1 week) | Cool compresses, artificial tears, topical antihistamines (ketotifen), NSAIDs (ketorolac), mast-cell stabilizers (nedocromil, cromolyn); eye care provider referral |
 
 - **Acute vision loss:** **Sudden painless unilateral or bilateral vision loss** requires **immediate neuroimaging** to evaluate for stroke within the thrombolytic window, plus urgent ophthalmology evaluation (central retinal vein occlusion, retinal detachment). Painful vision loss requires urgent referral to exclude infectious or inflammatory causes.
@@ -465,7 +465,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 | **Retinal detachment** | Flashes, floaters, decreased vision, "curtain over vision" |
 | **Acute angle-closure glaucoma** | Eye pain or headache, ocular hyperemia, dilated pupil, decreased vision, nausea, vomiting |
 | **Ischemic optic neuropathy** | Sudden painless complete or partial vision loss in one eye |
-| **Central or branch retinal artery occlusion; giant cell arteritis** | Sudden painless monocular or hemifield vision loss; probe for jaw claudication, headache, transient diplopia; artery occlusion requires **stroke protocol evaluation within 2 weeks** |
+| **Central or branch retinal artery occlusion; giant cell arteritis** | Sudden painless monocular or hemifield vision loss;<br>probe for jaw claudication, headache, transient diplopia;<br>artery occlusion requires **stroke protocol evaluation within 2 weeks** |
 | **Central or branch retinal vein occlusion** | Sudden painless blurring or vision loss (diffuse in central; superior or inferior in branch) |
 | **Scleritis** | Eye redness, severe pain and/or tenderness, decreased vision |
 | **Anterior uveitis** | Photophobia, eye redness, decreased vision |

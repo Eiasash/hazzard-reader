@@ -212,7 +212,7 @@ Ageism encompasses stereotypes, prejudice, and discrimination toward older adult
 | Category | Forms observed in daily life |
 | :--- | :--- |
 | Exposure to ageist messages (2 forms) | Jokes about old age or older people; messages portraying older adults or aging as unattractive or undesirable |
-| Interpersonal ageism (5 forms) | Assuming difficulty with phones or computers, hearing or seeing, or remembering or understanding; assuming the person does nothing valuable; insisting on helping with tasks they can do alone |
+| Interpersonal ageism (5 forms) | Assuming difficulty with phones or computers, hearing or seeing, or remembering or understanding;<br>assuming the person does nothing valuable;<br>insisting on helping with tasks they can do alone |
 | Internalized ageism (2 forms) | Believing that feeling lonely, depressed, sad, or worried is simply part of getting older |
 
 **How to read the everyday ageism categories**

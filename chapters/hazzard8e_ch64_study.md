@@ -186,7 +186,7 @@ Preliminary criteria came from **68** men with CTE aged 17 to 98 years (mean 59.
 | Stage I | Mild | 1–2 isolated sulcal-depth perivascular epicenters (usually frontal; also temporal or parietal), occasional subpial thorny astrocytes, sparse locus coeruleus NFTs |
 | Stage II | Mild | ≥ 3 larger multiregional lesions, superficial NFTs in adjacent sulcal walls and gyral crests, more locus coeruleus and nucleus basalis of Meynert NFTs; medial temporal lobe spared |
 | Stage III | Severe | Confluent sulcal patches, superficial NFTs, substantial medial temporal spread (CA4, CA2, CA1, entorhinal/perirhinal cortex, amygdala), substantia nigra, thalamus, hypothalamus (<a href="?chapter=64#book-figure-64-4">Figure 64-4</a>) |
-| Stage IV | Severe | Dense cortex, medial temporal, diencephalon (mammillary bodies), brainstem, cerebellar dentate, basis pontis, and spinal cord lesions; neuronal/myelin loss, gliosis, widespread TDP-43; calcarine cortex usually spared (<a href="?chapter=64#book-figure-64-5">Figure 64-5</a>) |
+| Stage IV | Severe | Dense cortex, medial temporal, diencephalon (mammillary bodies), brainstem, cerebellar dentate, basis pontis, and spinal cord lesions;<br>neuronal/myelin loss, gliosis, widespread TDP-43;<br>calcarine cortex usually spared (<a href="?chapter=64#book-figure-64-5">Figure 64-5</a>) |
 
 **How to read McKee CTE pathological stages (I–IV; Table 64-1)**
 
