@@ -33,7 +33,7 @@ In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common.
 
 **Malignant hypertension** injures the small renal vessels, but the book lists the acute heart failure it causes as prerenal.
 
-**Exam:** hemolytic-uremic syndrome was credited as intrinsic. After appeal, this heart failure was credited too. Hypocalcemia was a wrong choice: it often follows AKI.
+**Exam:** hemolytic-uremic syndrome was credited as intrinsic. After appeal, this heart failure was credited too. Hypocalcemia was a wrong choice: it often follows AKI<span class="study-source-link"> (May 2024)</span>.
 
 **Hepatorenal syndrome** is intrinsic in the book's table, but hard to tell from prerenal injury.
 
@@ -127,7 +127,7 @@ Up to 40% of patients with kidney failure itch, and it can spoil their sleep. Th
 - Keep the skin protected and moist. Capsaicin or pramoxine lotion may be added.
 - **Low-dose gabapentin** reduces uremic itch on hemodialysis.
 
-With gabapentin, watch for sedation, dizziness and falls, and for respiratory depression together with an opioid<span class="study-source-link"> (Neurontin label, 2022)</span>. Hazzard's perioperative table says to avoid it in end-stage kidney disease<span class="study-source-link"> (<a href="?chapter=28#p392">p. 392</a>)</span>. **Exam:** for itch on hemodialysis, low-dose gabapentin is credited.
+With gabapentin, watch for sedation, dizziness and falls, and for respiratory depression together with an opioid<span class="study-source-link"> (Neurontin label, 2022)</span>. Hazzard's perioperative table says to avoid it in end-stage kidney disease<span class="study-source-link"> (<a href="?chapter=28#p392">p. 392</a>)</span>. **Exam:** for itch on hemodialysis, low-dose gabapentin is credited<span class="study-source-link"> (May 2024, June 2026)</span>.
 
 Intravenous difelikefalin, a kappa-opioid agonist, also reduced itch in trials. Avoid the anticholinergic drugs diphenhydramine and hydroxyzine if at all possible.
 
@@ -153,7 +153,7 @@ Look from time to time for cognitive impairment. <a href="?chapter=42s&amp;focus
 **Older against younger patients on dialysis**
 
 - **More in the older patient:** bone pain, pathologic fracture, vascular or metastatic calcification, and in women lower bone mineral content.
-- **The same at any age:** high phosphate, the severity of renal osteodystrophy, and the active vitamin D level.
+- **The same at any age:** high phosphate, the severity of renal osteodystrophy, and the active vitamin D level. Treatment is similar too.
 
 Parathyroid hormone (PTH) can rise from a GFR of about 40 mL/min. Retained phosphate and too little ionized calcium or active vitamin D let it rise.
 
@@ -169,7 +169,7 @@ Monitor phosphate, 25-hydroxyvitamin D and PTH. If phosphate is high, start with
 | Severe, progressive PTH rise<br>stage 4 or 5, not on dialysis | **Calcitriol** may be used, with great care, if vitamin D supplements fail. In milder disease before dialysis it is not routine<span class="study-source-link"> (KDIGO, 2017)</span>. | High calcium **and** high phosphate. |
 | PTH still high on dialysis<br>phosphate controlled | A **calcimimetic** or parathyroidectomy. | More active vitamin D can raise calcium. |
 
-**Alendronate is contraindicated below an eGFR of 35 mL/min.** **Exam:** giving it for falls on dialysis was wrong.
+**Alendronate is contraindicated below an eGFR of 35 mL/min.** **Exam:** giving it for falls on dialysis was wrong<span class="study-source-link"> (June 2025)</span>.
 
 ### Joints
 
@@ -252,7 +252,7 @@ There are few absolute contraindications. Some propose to withhold dialysis in:
 
 Separately, unsafe or violent behavior may harm other patients' care.
 
-**Exam:** a dialysis patient had mild dementia but walked alone with a walker. Planning to stop was a wrong choice.
+**Exam:** planning to stop dialysis was a wrong choice in mild dementia, in a patient who walks alone with a walker<span class="study-source-link"> (June 2025)</span>.
 
 ### Access, transplant or conservative care
 
@@ -306,7 +306,7 @@ Edema and high blood pressure occur in both.
 
 **Diabetic nephropathy** is the commonest cause of nephrotic syndrome in the general adult population (United States). Biopsies show other diseases first, because typical diabetes is rarely biopsied.
 
-**Exam:** the commonest cause in older adults is **diabetic nephropathy**, not membranous nephropathy.
+**Exam:** the commonest cause in older adults is **diabetic nephropathy**, not membranous nephropathy<span class="study-source-link"> (May 2024)</span>.
 
 In older adults biopsied for isolated nephrotic syndrome, **membranous nephropathy** leads with 30% to 40%, and minimal change disease follows with about 15%. When the syndrome seems primary, about 10% of biopsies show amyloidosis, most often the primary type.
 
@@ -475,7 +475,7 @@ Raise it to the highest approved dose he tolerates. A creatinine rise of up to *
 
 In type 2 diabetes with CKD, both **SGLT2 inhibitors** and GLP-1 receptor agonists lower kidney risks.
 
-**Exam:** Starting empagliflozin was right in diabetes with albuminuria and an eGFR of 40. The book's diabetes chapter calls the class contraindicated below 30, but this chapter recommends it at any stage if tolerated.
+**Exam:** Starting empagliflozin was right in diabetes with albuminuria and an eGFR of 40<span class="study-source-link"> (May 2024)</span>. The book's diabetes chapter calls the class contraindicated below 30, but this chapter recommends it at any stage if tolerated.
 
 **Now:** In type 2 diabetes, start at an eGFR of 20 or more and, if he tolerates it, continue until dialysis or transplant<span class="study-source-link"> (ADA, 2027; KDIGO, 2024)</span>. Without diabetes, give it at an eGFR of 20 or more with an ACR of 200 mg/g or more, or with heart failure whatever the albuminuria. With a lower ACR and an eGFR of 20 to 45 the advice is weaker<span class="study-source-link"> (KDIGO, 2024)</span>.
 
@@ -483,7 +483,7 @@ In type 2 diabetes with CKD, both **SGLT2 inhibitors** and GLP-1 receptor agonis
 
 - **NSAIDs:** avoid them. They can impair glomerular perfusion and filtration, especially alongside an ACE inhibitor or ARB.
 - **Statin, alone or with ezetimibe:** this chapter recommends it for high lipids in older adults with an eGFR below 60. KDIGO recommends it at that eGFR from age 50. This does not cover chronic dialysis or a transplant<span class="study-source-link"> (2024)</span>.
-- **Metformin:** at most 1000 mg a day at an eGFR of 30 to 44, and contraindicated below 30<span class="study-source-link"> (EMA, 2016)</span>. <a href="?chapter=99s&amp;focus=full">Diabetes drugs and glucose goals</a>.
+- **Metformin:** do not start it below an eGFR of 45. If he already takes it, at most 1000 mg a day at 30 to 44, and stop it below 30<span class="study-source-link"> (ADA, 2027; EMA, 2016)</span>. <a href="?chapter=99s&amp;focus=full">Diabetes drugs and glucose goals</a>.
 - **Salt:** a low-salt diet may slow CKD.
 
 ### Protein
@@ -564,21 +564,21 @@ The GFR falls with age in most people, even without other disease. **Renal vascu
 |---|---|---|
 | When to start dialysis in acute kidney injury (AKI) | Overload, hyperkalemia or acidosis that threatens life and does not yield to drugs, or uremic symptoms.<br>The creatinine number does not decide. | <span class="study-source-link"><a href="?chapter=83#p1283">p. 1283</a></span> · <span class="exam-chip">2021</span> |
 | Prerenal causes of acute kidney injury | Fluid loss, bleeding, sepsis and heart failure.<br>Advanced liver disease and malnutrition belong here. | <span class="study-source-link"><a href="?chapter=83#p1281">p. 1281</a>, <a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Intrinsic causes of acute kidney injury | Glomerulonephritis, drugs and contrast.<br>Hemolytic-uremic syndrome, hepatorenal syndrome, hypercalcemia and myoglobin too. | <span class="study-source-link"><a href="?chapter=83#p1281">p. 1281</a>, <a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Intrinsic causes of acute kidney injury | Glomerulonephritis, drugs and contrast.<br>Hemolytic-uremic syndrome, hepatorenal syndrome, hypercalcemia and myoglobin too.<br>**Exam:** acute heart failure from malignant hypertension was credited too. | <span class="study-source-link"><a href="?chapter=83#p1281">p. 1281</a>, <a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Drugs behind acute kidney injury | NSAIDs double the risk after age 65.<br>Also diuretics, antibiotics, ACE inhibitors and ARBs. | <span class="study-source-link"><a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2022</span> |
-| Uremic itch on hemodialysis | Low-dose gabapentin. Watch for sedation and falls.<br>Avoid diphenhydramine and hydroxyzine.<br>Dry, cracked skin: emollients; on red skin only, briefly a mild topical steroid. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> · <span class="exam-chip">2026, 2024, 2022</span> |
+| Uremic itch on hemodialysis | Low-dose gabapentin. Watch for sedation and falls.<br>Avoid diphenhydramine and hydroxyzine.<br>Dry, cracked skin: emollients; on red skin only, briefly a mild topical steroid. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a>, DermNet 2014</span> · <span class="exam-chip">2026, 2024, 2022</span> |
 | A patient who asks to stop dialysis | Rule out depression and burdens that can be eased.<br>Document that he can decide; involve family and friends.<br>Cognitively intact patients have the right to stop. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a>, <a href="?chapter=83#p1297">p. 1297</a></span> · <span class="exam-chip">2023</span> |
 | Nephrotic syndrome in older adults | **Exam:** diabetic nephropathy, the commonest cause in adults overall.<br>Biopsies of older adults: membranous 30% to 40%, minimal change 15%.<br>Amyloidosis about 10%, mostly primary. | <span class="study-source-link"><a href="?chapter=83#p1285">p. 1285</a>, <a href="?chapter=83#p1285">p. 1285</a>, <a href="?chapter=83#p1286">p. 1286</a></span> · <span class="exam-chip">2024</span> |
 | Drugs to stop by kidney function | Alendronate: not below an eGFR of 35 mL/min.<br>Metformin: stop below 30. | <span class="study-source-link"><a href="?chapter=51#p774">Ch. 51, p. 774</a>, <a href="?chapter=99#p1577">Ch. 99, p. 1577</a></span> · <span class="exam-chip">2025</span> |
 | Bones and crystals on dialysis | Older patients have more bone pain, fractures and calcification.<br>Vitamin C is metabolized to oxalate, which dialysis clears poorly. Crystal arthritis can follow. | <span class="study-source-link"><a href="?chapter=83#p1295">p. 1295</a>, Harrison 22e, p. 2962</span> · <span class="exam-chip">2026, 2024</span> |
 | Definition of chronic kidney disease (CKD) | eGFR below 60 mL/min/1.73 m², an albumin-to-creatinine ratio of 30 mg/g or more, or another marker of damage.<br>It must last more than 3 months. | <span class="study-source-link"><a href="?chapter=83#p1278">p. 1278</a></span> |
 | Stages of chronic kidney disease | G1 90 or more, G2 60 to 89, G3a 45 to 59.<br>G3b 30 to 44, G4 15 to 29, G5 below 15.<br>Albumin: A1 below 30, A2 30 to 300, A3 above 300 mg/g. | <span class="study-source-link"><a href="?chapter=83#p1279">p. 1279</a></span> |
-| Blood pressure in CKD | **Exam:** systolic 120 to 130 mm Hg, diastolic below 90 mm Hg.<br>With diabetes, below 130/80 mm Hg.<br>**KDIGO:** systolic below 120 mm Hg if tolerated, with standardized office measurement; less strict with frailty or falls.<br>Avoid combining an ACE inhibitor with an ARB. | <span class="study-source-link"><a href="?chapter=83#p1279">p. 1279</a>, KDIGO 2024</span> |
+| Blood pressure in CKD | **Exam:** systolic 120 to 130 mm Hg, diastolic below 90 mm Hg.<br>With diabetes, below 130/80 mm Hg.<br>**KDIGO:** systolic below 120 mm Hg if tolerated, with standardized office measurement; less strict with frailty or falls.<br>Avoid combining an ACE inhibitor with an ARB. | <span class="study-source-link"><a href="?chapter=83#p1279">p. 1279</a>, <a href="?chapter=83#p1286">p. 1286</a>, KDIGO 2024</span> |
 | Protein in CKD | **Exam:** 0.5 to 0.6 g/kg/day may delay kidney failure in stages 4 and 5.<br>Monitor for malnutrition.<br>**KDIGO:** 0.8 g/kg/day in stages G3 to G5, not on dialysis; consider more with frailty or sarcopenia. | <span class="study-source-link"><a href="?chapter=83#p1280">p. 1280</a>; KDIGO 2024</span> |
 | When to refer and to talk about dialysis | Refer to a nephrologist when eGFR is below 30.<br>Talk about dialysis below about 20.<br>Advance care planning belongs to stages 4 and 5. | <span class="study-source-link"><a href="?chapter=83#p1290">p. 1290</a>, <a href="?chapter=83#p1280">p. 1280</a>, <a href="?chapter=83#p1297">p. 1297</a></span> |
 | Starting or trying chronic dialysis | An early start, at a GFR of 10 to 15, is no better than waiting until 7.<br>A trial usually lasts 4 to 6 weeks.<br>Uremic symptoms may take as long as 3 to 4 weeks to clear. | <span class="study-source-link"><a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1293">p. 1293</a></span> |
 | Survival on dialysis in advanced age | Octogenarians and nonagenarians: 54% are alive after 1 year.<br>Nursing home residents: 87% die or lose function within 1 year. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> |
-| Anemia of chronic kidney disease | Anemia often develops at a GFR around 35 mL/min.<br>**Exam:** hemoglobin target near 11.5 g/dL.<br>**KDIGO:** on an ESA, below 11.5 g/dL.<br>**Exam:** functional iron deficiency in kidney failure means ferritin below 500 ng/mL or TSAT below 30%.<br>**Now:** in anemia on hemodialysis, consider iron when ferritin is 500 ng/mL or less and TSAT is 30% or less. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a></span> |
+| Anemia of chronic kidney disease | Anemia often develops at a GFR around 35 mL/min.<br>**Exam:** hemoglobin target near 11.5 g/dL.<br>**KDIGO:** on an ESA, below 11.5 g/dL.<br>**Exam:** functional iron deficiency in kidney failure means ferritin below 500 ng/mL or TSAT below 30%.<br>**Now:** in anemia on hemodialysis, consider iron when ferritin is 500 ng/mL or less and TSAT is 30% or less. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a>, KDIGO 2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51, p. 774</a>; <a href="?chapter=99#p1577">Ch. 99, p. 1577</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-8d91e921a4f3e6b38cc30ba0,mcq-eb4176cd70d5d177aafe8cc6,mcq-7f71419177e54d446b41de5d,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-afc82d0e912ff00e3c80ab3e,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
@@ -658,7 +658,7 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 
 אצל מטופל יציב מטבולית השוהה במכון מעל שלושה חודשים, נבדקת הערכה תזונתית לפחות אחת לשנה. הערכה נוספת נדרשת בשינוי מצב, בחריגת בדיקות או לפי בקשת המטופל או המשפחה. אצל מטופל לא יציב נדרשת **הערכה חודשית** או לפי שיקול דעת התזונאי, ובתיעוד נבדקים גם יכולת קנייה, בישול, לעיסה, בליעה וצריכה בפועל.
 
-בהנחיות משרד הבריאות מובחנים שני מצבים בסוף החיים. בתנאי החוק, מותר להימנע מחידוש טיפול מחזורי בעל נקודת סיום ברורה, אך אסור להפסיק טיפול רציף העלול לגרום מוות. כשאדם מסוגל להביע את רצונו, מבררים אותו ישירות. במבקש להפסיק דיאליזה חשוב לברר את **סיבת הבקשה והסבל הניתן להקלה**.
+בתנאי החוק, מותר להימנע מחידוש טיפול מחזורי בעל נקודת סיום ברורה, אך אסור להפסיק טיפול רציף העלול לגרום מוות. כשאדם מסוגל להביע את רצונו, מבררים אותו ישירות. במבקש להפסיק דיאליזה חשוב לברר אם יש **דיכאון או סבל הניתן להקלה**.
 
 לפי חוק זכויות החולה (תשנ״ו–1996, סעיף 13), אין לתת טיפול רפואי ללא הסכמה מדעת, ולכן **מטופל בר־דעת רשאי לסרב לדיאליזה**. לפי סעיף 15(2), טיפול בניגוד לרצון מטופל בסכנה חמורה מותר רק באישור ועדת אתיקה לאחר שמיעתו ובהתקיים כל תנאי החוק.
 
@@ -678,10 +678,10 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 
 סעיף 3 מבחין בין **טיפול רפואי מחזורי** הניתן בהפסקות ברורות בין מחזורים (או תוכנן מראש כמחזורי) לבין טיפול רפואי רציף הניתן ללא הפסקות. החוק אוסר לחלוטין על המתה במעשה (סעיף 19) ועל סיוע להתאבדות (סעיף 20).
 
-סעיף 21 אוסר להפסיק טיפול רציף בחולה הנוטה למות אם ההפסקה עלולה לגרום מוות, בין שהוא כשיר ובין שלא. לעומת זאת, סעיף 21 **מתיר להימנע מחידוש טיפול מחזורי** (כגון המודיאליזה), וכן מחידוש טיפול רציף שנפסק שלא במכוון או כדין, בכפוף לסעיפים 15–18.
+סעיף 21 אוסר להפסיק טיפול רציף בחולה הנוטה למות אם ההפסקה עלולה לגרום מוות, בין שהוא כשיר ובין שלא. לעומת זאת, סעיף 21 **מתיר להימנע מחידוש טיפול מחזורי**, וכן מחידוש טיפול רציף שנפסק שלא במכוון או כדין, בכפוף לסעיפים 15–18. **בבחינה:** דיאליזה אינה טיפול רציף, ומכבדים בקשה של חולה נוטה למות כשיר שלא לחדש אותה<span class="study-source-link"> (2020)</span>.
 
 - **חולה נוטה למות בעל כשרות (סעיפים 5(א), 15):** מכבדים ישירות את רצונו המפורש שלא להאריך חיים, ללא צורך במיופה כוח. עם זאת, יש לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (גם מלאכותית), טיפולים שגרתיים וטיפול מקל.
-- **חולה נוטה למות שאינו כשיר בסבל משמעותי (סעיפים 5(ב)–(ג), 16):** כשנקבע רצון שלא להאריך חיים (הנחיות מקדימות, מיופה כוח, ועדה או רופא אחראי לפי עמדת קרוב), נמנעים מטיפולי הבעיה חשוכת המרפא. דיאליזה מנויה במפורש לצד החייאה, הנשמה, ניתוח, כימותרפיה והקרנות. מנגד, אין להימנע מטיפול נלווה, מטיפול מקל וממזון ונוזלים גם באופן מלאכותי, ללא חריג בסעיף זה (ראו להלן לגבי נוזלים בשלב הסופי והנחיות הוועדה הארצית למזון ונוזלים).
+- **חולה נוטה למות שאינו כשיר בסבל משמעותי (סעיפים 5(ב)–(ג), 16):** כשנקבע רצון שלא להאריך חיים (הנחיות מקדימות, מיופה כוח, ועדה או רופא אחראי לפי הצהרת קרוב על רצון החולה), נמנעים מטיפולי הבעיה חשוכת המרפא. דיאליזה מנויה במפורש לצד החייאה, הנשמה, ניתוח, כימותרפיה והקרנות. מנגד, אין להימנע מטיפול נלווה, מטיפול מקל וממזון ונוזלים גם באופן מלאכותי, ללא חריג בסעיף זה (ראו להלן לגבי נוזלים בשלב הסופי והנחיות הוועדה הארצית למזון ונוזלים).
 - **חולה בשלב סופי שאינו כשיר (תוחלת חיים עד שבועיים, סעיף 17):** בסבל משמעותי ואם נקבע שאינו רוצה בהארכת חייו, נמנעים מכל טיפול, לרבות נלווה. חריג יחיד הוא מתן נוזלים (אף מלאכותית), שאין להימנע ממנו אלא אם הרופא האחראי קבע שנוזלים גורמים סבל או נזק.
 
 #### חובת הטיפול המקל, הנחיות מקדימות, ייפוי כוח ומחלוקות
