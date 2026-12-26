@@ -268,11 +268,15 @@ Consider kidney biopsy when histology will alter care. Before ordering a biopsy 
 
 **Corticosteroids** anchor treatment, requiring close monitoring for relapse during tapering and withdrawal. Consider cyclophosphamide for crescentic or proliferative disease, hemoptysis, severe hemolytic anemia, or thrombocytopenia. Recent studies suggest rituximab has equivalent potency. Use the lowest effective dose alongside supportive care.
 
+When an infected vascular graft causes glomerulonephritis, the priority is to eradicate infection, usually with antibiotics as for endocarditis.
+
 ### Nephrotic syndrome presentation and causes
 
 Nephrotic syndrome reflects podocyte and slit-diaphragm injury. It is defined by proteinuria **above 3 g/day** with hypoalbuminemia, edema, and dyslipidemia. Clinicians often overlook it in older adults, whose edema and low albumin are put down to other causes. Others present with asymptomatic albuminuria, hyperlipidemia, or, rarely, a thrombotic event; renal vein thrombosis should especially raise suspicion.
 
 Obtain a urinalysis for every patient with new leg edema. If albuminuria appears, check kidney function, serum albumin, and lipids. Order renal ultrasound to check for enlarged kidneys in diabetic or HIV nephropathy, amyloidosis, or infiltration. Consult nephrology, consider biopsy, and screen for **occult malignancy** because membranous nephropathy and minimal change disease can be paraneoplastic.
+
+With nephrotic syndrome, positive anti-PLA2R antibodies and normal creatinine, membranous nephropathy may be diagnosed without biopsy if no other cause is found.
 
 Clinical prevalence differs sharply from biopsy series because typical diabetic patients are rarely biopsied. Clinically, **diabetic nephropathy** may be the commonest cause of nephrotic syndrome in adults. Reserve biopsy for atypical diabetes features:
 
@@ -294,7 +298,7 @@ In older adults biopsied for isolated nephrotic syndrome, three diagnoses compri
 
 Treatment combines disease-specific immunosuppression with supportive care. Induction and maintenance options include pulse then oral steroids, anti-CD20 antibodies, calcineurin inhibitors, or mycophenolate mofetil. Use an ACEI or ARB to reduce proteinuria.
 
-Restrict dietary sodium **below 2 g/day**, and reverse edema slowly with loop diuretics to prevent hypovolemia and AKI. Consider anticoagulation after a thrombotic event; hyperlipidemia usually resolves with remission. Discuss prognosis early given high infectious, cardiovascular, and ESKD risks.
+Restrict dietary sodium **below 2 g/day**, and reverse edema slowly with loop diuretics to prevent hypovolemia and AKI. Consider anticoagulation after a thrombotic event; hyperlipidemia usually resolves with remission. Discuss prognosis early given high infectious, cardiovascular, and ESKD risks. In selected patients with membranous nephropathy and severe hypoalbuminemia, consider preventive anticoagulation, although its use remains controversial.
 
 ### Diabetic nephropathy
 
@@ -368,6 +372,8 @@ In the Cardiovascular Outcomes in Renal Atherosclerotic Lesions (CORAL) trial, s
 In bilateral non-occlusive or solitary-kidney stenosis, surgery improves function in 75% to 89%. However, **revascularization is not worthwhile once serum creatinine exceeds 4 mg/dL (354 µmol/L)** due to advanced parenchymal injury. Even bilateral total occlusion may stay salvageable via collaterals when kidney length exceeds 9 cm.
 
 Nearly half of occluded cases with creatinine below 3 mg/dL (265 µmol/L) achieve over 20% creatinine reduction. Collateral clues include retrograde angiographic filling, preserved glomeruli, and scintigraphic uptake. Use percutaneous transluminal renal angioplasty (PTRA) with stenting for ostial lesions. Reserve surgery for complex anatomy or failed angioplasty.
+
+A sawtooth narrowing in the distal renal artery suggests fibromuscular dysplasia. In these patients angioplasty can improve or even normalize blood pressure<span class="study-source-link"> (Harrison 22e, p. 2139)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1287">p. 1287–1289</a>, <a href="?chapter=83#book-table-83-3">Table 83-3</a>; Harrison 22e, p. 2381</p>
 

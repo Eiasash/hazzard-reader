@@ -57,13 +57,19 @@ The new names are metabolic dysfunction-associated steatotic liver disease (MASL
 
 ### Alcohol-associated liver disease and alcohol use disorder
 
-**Alcohol-associated liver disease (ALD)** spans steatosis, cirrhosis, portal hypertension, liver failure, and HCC. Unlike NAFLD, ALD can also cause alcoholic hepatitis (AH). This acute syndrome of jaundice and systemic inflammation risks acute-on-chronic liver failure and death.
+**Alcohol-associated liver disease (ALD)** spans steatosis, cirrhosis, portal hypertension, liver failure, and HCC. Unlike NAFLD, ALD can also cause alcoholic hepatitis (AH). This acute syndrome of jaundice and systemic inflammation risks acute-on-chronic liver failure and death. In suspected alcohol-associated hepatitis, an AST above 400 IU/L is atypical and warrants a transjugular liver biopsy to confirm the diagnosis.
 
 Almost 50% of adults over 65 years and nearly 25% over 85 years drink alcohol. **Alcohol use disorder (AUD)** affects 1% to 3% of older adults overall. Rates reach up to 30% in older medical inpatients and up to 50% in psychiatric inpatients.
 
 Routine Alcohol Use Disorders Identification Test (AUDIT and AUDIT-C) screening greatly improves recognition of AUD, which these settings often miss.
 
 **Abstinence from alcohol** is the cornerstone of ALD therapy, yet formal addiction treatment is rarely offered. Sustained abstinence yields marked hepatic recovery, even after ascites or variceal hemorrhage. Brief corticosteroids offer modest short-term benefit in severe AH. Overall, ALD remains the leading indication for liver transplantation in North America and Europe.
+
+In alcohol-associated hepatitis, calculate the Maddrey score from bilirubin (mg/dL) plus 4.6 times the prolongation of prothrombin time above control (seconds). If the Maddrey score is at least 32 or the MELD score exceeds 20, check for contraindications before giving steroids.
+
+Once infection is controlled, if steroids are indicated for severe alcohol-associated hepatitis but oral treatment is unsafe, give intravenous methylprednisolone 32 mg daily.
+
+Check the Lille score on day 7 of steroid treatment for severe alcohol-associated hepatitis. Below 0.45, complete 28 days in total. At 0.45 or above, stop steroids.
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337–1340</a></p>
 

@@ -287,6 +287,8 @@ Carboplatin and cisplatin both cause myelosuppression. Cisplatin also causes sub
 
 **Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
 
+Hold trastuzumab for a substantial fall in ejection fraction. Unlike anthracycline injury, the dysfunction is usually reversible and does not depend on cumulative dose<span class="study-source-link"> (Harrison 22e, p. 754)</span>.
+
 Check the ejection fraction before trastuzumab and every 3 months during it<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>. If it falls by at least 10 points to below 50%, suspend trastuzumab and repeat the test in about 3 weeks<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>.
 
 Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity profiles:

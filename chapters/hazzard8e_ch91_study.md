@@ -81,6 +81,8 @@ For an asymptomatic solitary brain metastasis after curative-intent early NSCLC,
 
 SCLC classically causes **syndrome of inappropriate antidiuretic hormone secretion (SIADH)** and neurologic syndromes. It also causes ectopic adrenocorticotropic hormone (ACTH) or Cushing syndrome with prominent hypokalemia. Lambert–Eaton myasthenic syndrome (LEMS) targets presynaptic P/Q-type voltage-gated calcium channels and impairs acetylcholine release. These autoantibodies appear in ~85% of all LEMS cases and virtually all paraneoplastic cases.
 
+In small-cell lung cancer, if sodium fails to rise after 3 to 4 days of adequate fluid restriction, check plasma atrial natriuretic peptide for another cause of hyponatremia<span class="study-source-link"> (Harrison 22e, p. 619)</span>.
+
 **LEMS** produces proximal limb weakness, depressed or absent reflexes, and autonomic symptoms (dry mouth, orthostasis, impotence). Electrophysiology shows incremental compound muscle action potentials at 20–50 Hz or after brief exercise. Treatment addresses the underlying SCLC alongside 3,4-diaminopyridine and pyridostigmine.
 
 Squamous cell carcinoma causes humoral hypercalcemia via **parathyroid hormone–related peptide (PTHrP)**. Hypertrophic pulmonary osteoarthropathy causes periostitis and clubbing in 1%–10%, predominantly with adenocarcinoma. Hypercoagulability also commonly causes venous thromboembolism (VTE) in advanced lung cancer.
@@ -104,6 +106,8 @@ Surgeons perform either wedge resection or lobectomy. Otherwise, choose the leas
 | Suspected hilar or mediastinal nodes | EBUS, endoscopic ultrasound (EUS), navigational bronchoscopy, or surgical mediastinoscopy (especially when EBUS/EUS yield is uncertain, such as left upper lobe NSCLC) |
 | Accessible distant lesion | Percutaneous biopsy (establishes histology and stage IV simultaneously) |
 | Suspected malignant pleural effusion | Thoracentesis cytology; a single negative test does not exclude pleural disease and warrants repeat thoracentesis or thoracoscopy |
+
+Sample mediastinal nodes for a tumor in the inner third of the lung even when imaging shows no enlarged nodes<span class="study-source-link"> (Harrison 22e, p. 620)</span>.
 
 ### Anatomic staging and brain imaging
 
@@ -241,6 +245,8 @@ Start palliative care early, and use a geriatric assessment to weigh the treatme
 
 ### Immune-related adverse events and contraindications
 
+With checkpoint inhibitors, early tumor enlargement may reflect inflammation. If the patient remains clinically stable, repeat imaging before concluding that treatment has failed<span class="study-source-link"> (Harrison 22e, p. 555)</span>.
+
 Autoimmune toxicity from an **immune checkpoint inhibitor (ICI)** can affect multiple organs. Most immune-related adverse events (irAEs) respond to corticosteroids and holding the ICI. Rates of irAEs are similar in adults aged `>75` years (CheckMate 153/171). Commonly involved organs include:
 - Skin, colon, and thyroid
 - Lung, pituitary, and liver
@@ -270,7 +276,7 @@ SCLC is staged clinically as limited-stage (LS-SCLC) or extensive-stage (ES-SCLC
 
 ### First-line systemic and combined-modality therapy
 
-**Platinum plus etoposide** is the systemic backbone in both LS- and ES-SCLC. Carboplatin may substitute for cisplatin when poorly tolerated. Standard LS-SCLC therapy uses early concurrent chemoradiation, improving control and survival over sequential therapy despite more esophagitis.
+Chemotherapy alone can occasionally cure small-cell lung cancer<span class="study-source-link"> (Harrison 22e, p. 558, Table 78-3)</span>. **Platinum plus etoposide** is the systemic backbone in both LS- and ES-SCLC. Carboplatin may substitute for cisplatin when poorly tolerated. Standard LS-SCLC therapy uses early concurrent chemoradiation, improving control and survival over sequential therapy despite more esophagitis.
 
 In ES-SCLC, adding a PD-L1 inhibitor to platinum–etoposide improves OS regardless of PD-L1 score. **IMpower133** established atezolizumab followed by maintenance atezolizumab (median OS 12.3 vs 10.3 months, HR 0.70). Benefit persisted at age `≥65` years (46% of patients, HR 0.53). CASPIAN similarly proved survival benefit with durvalumab, including in older adults.
 

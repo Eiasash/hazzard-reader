@@ -51,6 +51,10 @@ A total score of **6 or more out of 10** classifies definite RA. Validation coho
 
 Weighted equally with rheumatoid factor (RF), **anti-cyclic citrullinated peptide (anti-CCP)** antibodies target citrullinated synovial proteins. Anti-CCP matches immunoglobulin M (IgM) RF in sensitivity at 70% to 78%, while specificity reaches 88% to 96%. Unlike RF, anti-CCP stays stable with normal aging. It also marks erosive disease and may precede clinical onset by years.
 
+Subacute endocarditis can also cause a positive RF, so obtain blood cultures when joint symptoms accompany a new murmur.
+
+Hepatitis C can mimic RA in the small joints of the hands, often with positive RF and negative anti-CCP.
+
 ### Geriatric evaluation and laboratory testing
 
 Assess cognition, function, social support, falls, continence, and sensory loss at baseline. Family history is less informative in late-onset RA. Key geriatric mimics include:
@@ -65,17 +69,19 @@ Baseline tests include a complete blood count, liver and renal panels, RF, anti-
 
 ### Radiographic evaluation
 
-Patients with RA lasting over 10 years risk **atlantoaxial (C1–C2) instability**. Obtain cervical films before endotracheal intubation, because neck extension can compress the brainstem or spinal cord.
+Patients with RA lasting over 10 years risk **atlantoaxial (C1–C2) instability**. Obtain cervical films before endotracheal intubation, because neck extension can compress the brainstem or spinal cord. Progressive instability can cause slowly worsening weakness or numbness in both the hands and legs from cervical cord compression.
 
 ![Figure 101-3: Radiographic atlantoaxial subluxation, bare-area erosions, and advanced hand rheumatoid arthritis (p. 1612)](hazzard8e_ch101_figure101-3.webp)
 
 A is the neck in flexion, with a wide gap between the atlas and the odontoid process. B shows early erosions of the bare areas in the finger joints. C shows advanced disease of the hand.
 
-Early radiographs show periarticular osteoporosis and bare-area erosions. Isolated first and second metacarpophalangeal erosions suggest calcium pyrophosphate deposition disease, hyperparathyroidism, or hemochromatosis. Weight-bearing semiflexed knee films show lateral-compartment narrowing without osteophytes. Routine peripheral magnetic resonance imaging (MRI) is discouraged for monitoring.
+Early radiographs show periarticular osteoporosis and bare-area erosions. Isolated first and second metacarpophalangeal erosions suggest calcium pyrophosphate deposition disease, hyperparathyroidism, or hemochromatosis. Weight-bearing semiflexed knee films show lateral-compartment narrowing without osteophytes. Routine peripheral magnetic resonance imaging (MRI) is discouraged for monitoring. Early in RA, bone marrow edema on MRI can predict later erosions even when plain films are normal.
 
 ### Extra-articular disease
 
-Subcutaneous **rheumatoid nodules** occur over pressure points in up to 40% of seropositive White patients. They do not track disease activity and may enlarge during methotrexate therapy.
+Subcutaneous **rheumatoid nodules** occur over pressure points in up to 40% of seropositive White patients. They do not track disease activity and may enlarge during methotrexate therapy. Although nodules are more common in highly active RA, look for swollen joints and rising inflammatory markers before attributing new nodules to a flare.
+
+Fever above 38.3°C in rheumatoid arthritis should prompt a search for infection or systemic vasculitis.
 
 **Extra-articular rheumatoid arthritis features and clinical patterns**
 
@@ -86,6 +92,10 @@ Subcutaneous **rheumatoid nodules** occur over pressure points in up to 40% of s
 | Rheumatoid vasculitis | Cutaneous ulcers, nail-fold infarcts, or mononeuritis multiplex |
 | **Felty syndrome** | Chronic erosive RA, splenomegaly, neutropenia, lymphoproliferative cancer risk, splenic-sequestration thrombocytopenia |
 | Hematologic anemia | Mild normocytic anemia common; exclude methotrexate toxicity or nonsteroidal anti-inflammatory drug (NSAID) bleeding |
+
+If neutropenia and splenomegaly appear early in RA with a persistent lymphocyte clone, consider T-cell large granular lymphocyte leukemia.
+
+In RA, symmetric ground-glass opacities with fine reticulation and traction bronchiectasis favor nonspecific interstitial pneumonia.
 
 Table 101-3 (p. 1611): the four functional classes in rheumatoid arthritis, by what the patient can still do.
 
@@ -144,6 +154,8 @@ Modern RA care uses early **treat-to-target** therapy aiming for clinical remiss
 - Tailored physical and occupational therapy plus adaptive devices.
 - Fall training, structured exercise, and depression support.
 
+When advanced RA limits walking despite control of inflammation, consider joint replacement for a severely damaged hip or knee.
+
 Disease-modifying antirheumatic drugs (DMARDs) divide into conventional synthetic (csDMARDs), biologic (bDMARDs), and targeted synthetic (tsDMARDs) classes. In DMARD-naive moderate-to-high activity RA, 2021 ACR guidelines strongly prefer **methotrexate monotherapy** without glucocorticoids. Start methotrexate orally and switch subcutaneously if needed. In low activity, prefer hydroxychloroquine over other csDMARDs, sulfasalazine over methotrexate, and methotrexate over leflunomide.
 
 > Current practice (not the book): Exam: start methotrexate alone, without glucocorticoids, not even short term. Now: start methotrexate, ideally together with a short course of glucocorticoids. <span class="study-source-link">— EULAR, 2025 update</span>
@@ -160,7 +172,7 @@ no: Add bDMARD or tsDMARD over triple therapy, switch class if biologic fails, a
 
 ![Table 101-5: 2021 ACR pharmacologic management guidelines across RA activity and comorbidities (p. 1616)](hazzard8e_ch101_table101-5_p1616.webp)
 
-Comorbidities guide targeted drug choices in older adults. In **New York Heart Association (NYHA) class III or IV heart failure**, choose a non-TNF biologic or tsDMARD. Key comorbidity preferences include:
+Comorbidities guide targeted drug choices in older adults. In **New York Heart Association (NYHA) class III or IV heart failure**, choose a non-TNF biologic or tsDMARD. If methotrexate alone fails, adding abatacept is a non-TNF option when advanced heart failure and previous thrombosis limit other choices. Key comorbidity preferences include:
 
 - **Subcutaneous nodules, mild stable lung disease, or uncomplicated fatty liver:** prefer methotrexate.
 - **Lymphoproliferative disorders:** prefer rituximab.
@@ -188,6 +200,8 @@ Biologics act within weeks across seropositive and seronegative RA and may relie
 | JAK inhibitors (tofacitinib, baricitinib, upadacitinib) | Oral targeted synthetic DMARDs | Elevated lipids, herpes zoster, infections, gastrointestinal perforation, more cardiovascular disease and cancer than with TNF inhibitors |
 
 Avoid tocilizumab in diverticulitis because of bowel perforation risk. **Rituximab** treats refractory RA, rheumatoid vasculitis, RA-interstitial lung disease, and hepatitis C virus cryoglobulinemia. Because rituximab depletes B cells and immunoglobulins, consider *Pneumocystis jirovecii* prophylaxis.
+
+In older adults, tofacitinib carries a higher risk of thrombosis than TNF inhibitors.
 
 > Current practice (not the book): Exam: if methotrexate fails, add a biologic or a JAK inhibitor. Now: from age 65, in smokers, and with cardiovascular or cancer risk, a JAK inhibitor only when no other drug suits. <span class="study-source-link">— European Medicines Agency, 2026; Harrison 22e, p. 2886, 2025</span>
 
@@ -428,6 +442,8 @@ Extensive **occult malignancy** screening is not recommended without worsening n
 ### Malignancy risk and cancer-therapy syndromes
 
 Autoimmune diseases and immunosuppressants both carry distinct malignancy risks. **Dermatomyositis carries a 4- to 5-fold cancer risk**, marked by older age, digital vasculitis, or normal creatine kinase. It associates with breast, lung, gynecologic, gastrointestinal, and endemic nasopharyngeal cancers.
+
+Diffuse large B-cell lymphoma is the most common lymphoma in rheumatoid arthritis.
 
 **Rheumatic diseases, therapies, and cancer risk associations**
 

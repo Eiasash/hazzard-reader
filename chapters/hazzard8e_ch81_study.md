@@ -149,7 +149,7 @@ Up to two-thirds of patients show partial bronchodilator reversibility. Pre-bron
 
 Spirometry alone misses disease burden and prognosis. Complete assessment pairs physiologic testing with symptom scores and routine lab checks:
 
-- **Lung physiology and imaging:** Annual spirometry, static lung volumes, hemoglobin-adjusted DLCO, echocardiography, and chest computed tomography (CT).
+- **Lung physiology and imaging:** Annual spirometry, static lung volumes, hemoglobin-adjusted DLCO, echocardiography, and chest computed tomography (CT). When a stable patient’s chest radiograph shows a very lucent area with few lung markings, use chest CT to confirm emphysema and identify giant bullae.
 - **Symptoms and exercise:** Use the Medical Research Council (MRC) scale, COPD Assessment Test (CAT), or Clinical COPD Questionnaire (CCQ). Also check oxygenation and 6-minute walk capacity.
 - **Exercise mechanics:** Pulmonary limitation means peak minute ventilation ≥85% of MBC with flow limitation >80% of tidal volume.
 - **Labs and indices:** Check blood eosinophils, serum AAT level and phenotype, and prognostic scores. BODE scores body mass index (BMI), obstruction, dyspnea, and exercise. ADO scores age, dyspnea, and obstruction, while COTE scores comorbidities.
@@ -241,7 +241,7 @@ ICS adverse effects depend on dose and duration. Technique, frailty, and calcium
 
 ### Oral and add-on maintenance therapies
 
-Reserve oral and biologic therapies for persistent symptoms or flares despite optimal inhaled treatment. Each agent carries distinct geriatric risks:
+Reserve oral and biologic therapies for persistent symptoms or flares despite optimal inhaled treatment. Daily azithromycin can reduce flares, particularly in older former smokers with milder COPD. Avoid it if the QTc is prolonged. Each agent carries distinct geriatric risks:
 
 **Adjunctive oral and airway therapies in stable COPD**
 
@@ -318,7 +318,7 @@ Pulse oxygen saturation (SpO₂) and arterial oxygen guide LTOT dosing. For the 
 
 Address practical home oxygen hazards routinely. Tubing can cause falls, smoking or flames risk explosion, and rollator walkers carry portable cylinders safely.
 
-Consider chronic nocturnal noninvasive ventilation (NIV) after prior assisted ventilation. Also consider NIV for sustained nocturnal hypoventilation (>5 minutes despite ≥2 L/min oxygen). Adjust ventilator settings to lower PaCO₂. **Contraindications to NPPV** include:
+Before starting long-term nocturnal NIV for stable COPD with persistent hypercapnia, arrange a sleep study to exclude obstructive sleep apnea. Consider chronic nocturnal noninvasive ventilation (NIV) after prior assisted ventilation. Also consider NIV for sustained nocturnal hypoventilation (>5 minutes despite ≥2 L/min oxygen). Adjust ventilator settings to lower PaCO₂. **Contraindications to NPPV** include:
 
 - **Unstable or obstructed airway:** Cardiorespiratory arrest, unstable vitals, airway-protection failure, or high aspiration risk.
 - **Mental status or anatomy:** Severe encephalopathy, combativeness, facial trauma, mask intolerance, or recent gastroesophageal surgery.
@@ -350,7 +350,7 @@ PR improves exercise capacity and quality of life. Key benefits and referral rul
 
 ### Volume reduction and lung transplantation
 
-Selected severe emphysema patients may receive lung volume reduction surgery (LVRS), bronchoscopic valves or coils, or lung transplantation. Median survival after lung transplantation is 5 to 6 years.
+Selected severe emphysema patients may receive lung volume reduction surgery (LVRS), bronchoscopic valves or coils, or lung transplantation. After endobronchial valve placement, sudden breathlessness should prompt urgent assessment for pneumothorax, especially in the first 3 days. Median survival after lung transplantation is 5 to 6 years.
 
 *Exam trap:* **Avoid surgical LVRS** in high-risk homogeneous emphysema with severely reduced FEV₁ or DLCO.
 
@@ -379,7 +379,7 @@ Predominant bacteria are *Haemophilus influenzae*, *Moraxella catarrhalis*, and 
 
 ### Excluding mimics and microbiologic testing
 
-Diagnosis is clinical, so always rule out acute mimics. Targeted tests also guide viral and antibiotic decisions:
+Obtain an arterial blood gas promptly for new drowsiness or confusion during a COPD flare to check for carbon dioxide retention. Diagnosis is clinical, so always rule out acute mimics. Targeted tests also guide viral and antibiotic decisions:
 
 - **Cardiopulmonary mimics:** Rule out pneumonia, pulmonary embolism, heart failure, and tracheobronchomalacia.
 - **Systemic mimics:** Rule out sepsis and anemia.

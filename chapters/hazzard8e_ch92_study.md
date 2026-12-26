@@ -74,6 +74,8 @@ Distinguish asymptomatic screening from diagnostic workup. Screening imposes an 
 | **Multitarget stool deoxyribonucleic acid (DNA)** | **92.3%** cancer, **42.4%** advanced precancer sensitivity | Not recommended at **85 or older** due to limited data |
 | **Blood methylated septin 9** | Lower specificity in older adults | Not recommended because false positives rise with age |
 
+CT colonography may reveal incidental findings outside the colon that lead to further tests of uncertain benefit<span class="study-source-link"> (Harrison 22e, p. 518)</span>.
+
 Colonoscopy completion falls with age (78%–86% at 70 or older, 52%–95% at 80 or older). Capsule endoscopy requires bowel preparation (carrying electrolyte risk) and follow-up colonoscopy if positive.
 
 Hazzard's textbook schedule starts average-risk screening at age **50**. Options are flexible sigmoidoscopy, barium enema, or CT colonography every 5 years, or colonoscopy every 10 years. People with prior adenomas, CRC, or family history follow surveillance protocols. The US Preventive Services Task Force (USPSTF) suggests individualizing CRC screening at ages 76 to 85 and stopping at age 86 or older.
